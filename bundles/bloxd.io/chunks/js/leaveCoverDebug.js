@@ -1,358 +1,358 @@
 export const id = 53;
 export const ids = [53];
 export const modules = {
-  7495: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      HOTBAR_SELECTOR: () => mI,
-      POINTER_MARGIN_PX: () => CI,
-      RECHECK_MS: () => dI,
-      iframeHost: () => sI,
-      isNear: () => OI,
-      leaveCoverLine: () => lI,
-      overlaps: () => DI,
-      resetLeaveCoverDebugForTest: () => ZI,
-      startLeaveCoverDebug: () => QI,
-      startLeaveCoverProbe: () => jI,
-      whereIs: () => FI
+  7685: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      HOTBAR_SELECTOR: () => AV,
+      POINTER_MARGIN_PX: () => tV,
+      RECHECK_MS: () => OV,
+      iframeHost: () => cV,
+      isNear: () => CV,
+      leaveCoverLine: () => BV,
+      overlaps: () => DV,
+      resetLeaveCoverDebugForTest: () => EV,
+      startLeaveCoverDebug: () => rV,
+      startLeaveCoverProbe: () => uV,
+      whereIs: () => aV
     });
-    var AI = eI(7500),
-      XI = eI(1615),
-      aI = eI(7507),
-      KI = eI(2265);
-    const SI = 80;
+    var kV = FV(7692),
+      iV = FV(1754),
+      lV = FV(7694),
+      fV = FV(2399);
+    const KV = 80;
 
-    function fI(II) {
-      const LI = II.trim().replace(/[\s=]+/g, ".").slice(0, SI);
-      return "" === LI ? "-" : LI
+    function yV(VV) {
+      const GV = VV.trim().replace(/[\s=]+/g, ".").slice(0, KV);
+      return "" === GV ? "-" : GV
     }
 
-    function GI(II) {
-      const LI = Number.parseFloat(II.opacity);
-      return Number.isNaN(LI) ? 1 : LI
+    function IV(VV) {
+      const GV = Number.parseFloat(VV.opacity);
+      return Number.isNaN(GV) ? 1 : GV
     }
 
-    function uI(II, LI) {
-      return String(Number(II.toFixed(LI)))
+    function dV(VV, GV) {
+      return String(Number(VV.toFixed(GV)))
     }
-    const yI = {
+    const XV = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function TI(II, LI) {
-      const eI = LI.getComputedStyle(II);
-      let AI = GI(eI);
-      for (let XI = II.parentElement; null !== XI; XI = XI.parentElement) AI *= GI(LI.getComputedStyle(XI));
+    function MV(VV, GV) {
+      const FV = GV.getComputedStyle(VV);
+      let kV = IV(FV);
+      for (let iV = VV.parentElement; null !== iV; iV = iV.parentElement) kV *= IV(GV.getComputedStyle(iV));
       return {
-        opacity: `${fI(eI.opacity)}/${uI(AI,2)}`,
-        visibility: fI(eI.visibility),
-        display: fI(eI.display)
+        opacity: `${yV(FV.opacity)}/${dV(kV,2)}`,
+        visibility: yV(FV.visibility),
+        display: yV(FV.display)
       }
     }
 
-    function HI(II) {
-      const LI = II.getBoundingClientRect();
-      return `${Math.round(LI.width)}x${Math.round(LI.height)}`
+    function LV(VV) {
+      const GV = VV.getBoundingClientRect();
+      return `${Math.round(GV.width)}x${Math.round(GV.height)}`
     }
 
-    function vI() {
-      if ((0, KI.d)()) return "showing";
-      const II = (0, KI.c)();
-      return null === II ? "-" : JI(II.endedAt)
+    function jV() {
+      if ((0, fV.e)()) return "showing";
+      const VV = (0, fV.d)();
+      return null === VV ? "-" : eV(VV.endedAt)
     }
 
-    function cI() {
-      const II = (0, KI.l)();
-      return null === II ? "-" : uI(II / 1e3, 1)
+    function RV() {
+      const VV = (0, fV.s)();
+      return null === VV ? "-" : dV(VV / 1e3, 1)
     }
 
-    function JI(II) {
-      return uI(Math.max(0, performance.now() - II) / 1e3, 1)
+    function eV(VV) {
+      return dV(Math.max(0, performance.now() - VV) / 1e3, 1)
     }
 
-    function BI() {
+    function gV() {
       const {
-        waiting: II,
-        newest: LI
-      } = (0, aI.f)();
-      if (II) return "waiting";
-      if (null === LI || null === LI.opened) return "-";
-      const eI = `${LI.opened.why}.${JI(LI.opened.at)}`;
-      return null === LI.shown ? eI : `${eI}>${LI.shown.why}.${JI(LI.shown.at)}`
+        waiting: VV,
+        newest: GV
+      } = (0, lV.g)();
+      if (VV) return "waiting";
+      if (null === GV || null === GV.opened) return "-";
+      const FV = `${GV.opened.why}.${eV(GV.opened.at)}`;
+      return null === GV.shown ? FV : `${FV}>${GV.shown.why}.${eV(GV.shown.at)}`
     }
-    const hI = 3;
+    const YV = 3;
 
-    function pI() {
-      const II = (0, aI.j)();
-      if (null === II) return "-";
-      if (0 === II.length) return "none";
-      const LI = II.slice(0, hI).map((II => `${II.width}x${II.height}.${II.state}.${uI(II.playedS,1)}`)),
-        eI = II.length - LI.length;
-      return LI.join("+") + (eI > 0 ? `+${eI}more` : "")
+    function wV() {
+      const VV = (0, lV.m)();
+      if (null === VV) return "-";
+      if (0 === VV.length) return "none";
+      const GV = VV.slice(0, YV).map((VV => `${VV.width}x${VV.height}.${VV.state}.${dV(VV.playedS,1)}`)),
+        FV = VV.length - GV.length;
+      return GV.join("+") + (FV > 0 ? `+${FV}more` : "")
     }
 
-    function zI(II) {
-      const LI = II.getElementById(aI.i),
-        eI = II.defaultView;
-      if (null === LI || null === eI) return "-";
-      const AI = TI(LI, eI),
-        XI = fI(eI.getComputedStyle(LI).pointerEvents || "auto"),
-        KI = LI.hasAttribute(aI.m) ? ".waiting" : "";
-      return `${HI(LI)}.${AI.display}.${AI.visibility}.${AI.opacity}.${XI}${KI}`
+    function oV(VV) {
+      const GV = VV.getElementById(lV.j),
+        FV = VV.defaultView;
+      if (null === GV || null === FV) return "-";
+      const kV = MV(GV, FV),
+        iV = yV(FV.getComputedStyle(GV).pointerEvents || "auto"),
+        fV = GV.hasAttribute(lV.n) ? ".waiting" : "";
+      return `${LV(GV)}.${kV.display}.${kV.visibility}.${kV.opacity}.${iV}${fV}`
     }
-    const dI = 2e3,
-      CI = 32,
-      wI = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      mI = ".HotBarContainer",
-      UI = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const OV = 2e3,
+      tV = 32,
+      qV = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      AV = ".HotBarContainer",
+      TV = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function sI(II, LI) {
-      const eI = II.getAttribute("src");
-      if (null === eI || "" === eI.trim()) return "none";
+    function cV(VV, GV) {
+      const FV = VV.getAttribute("src");
+      if (null === FV || "" === FV.trim()) return "none";
       try {
-        const II = new URL(eI, LI);
-        return "http:" === II.protocol || "https:" === II.protocol ? II.hostname : II.protocol.replace(":", "")
+        const VV = new URL(FV, GV);
+        return "http:" === VV.protocol || "https:" === VV.protocol ? VV.hostname : VV.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function WI(II) {
-      const LI = II.closest(`#${aI.i}`);
-      return null === LI ? "no" : LI === II ? "self" : "inside"
+    function pV(VV) {
+      const GV = VV.closest(`#${lV.j}`);
+      return null === GV ? "no" : GV === VV ? "self" : "inside"
     }
 
-    function FI(II, LI) {
-      return null !== II.closest(wI) ? "banner" : null !== LI && LI.contains(II) ? "app" : "body"
+    function aV(VV, GV) {
+      return null !== VV.closest(qV) ? "banner" : null !== GV && GV.contains(VV) ? "app" : "body"
     }
 
-    function lI(II, LI, eI, AI, XI) {
-      var aI, KI, SI;
-      if (null === II || function(II, LI, eI) {
-          return II === LI || LI.contains(II) || "hotbar" === eI && null !== II.closest(UI)
-        }(II, LI, XI)) return null;
-      const GI = II.ownerDocument.defaultView,
-        uI = null === GI || void 0 === GI ? void 0 : GI.getComputedStyle(II),
-        JI = null === GI ? yI : TI(II, GI),
-        hI = "IFRAME" === II.tagName ? II : II.contains(LI) ? null : II.querySelector("iframe"),
-        dI = null === hI || null === GI ? yI : TI(hI, GI);
-      var CI;
-      return `${XI} covered ${[["trigger",AI],["where",FI(II,eI)],["tag",II.tagName.toLowerCase()],["id",fI(II.id)],["class",fI(null!==(aI=II.getAttribute("class"))&&void 0!==aI?aI:"")],["z",fI(null!==(KI=null===uI||void 0===uI?void 0:uI.zIndex)&&void 0!==KI?KI:"")],["position",fI(null!==(SI=null===uI||void 0===uI?void 0:uI.position)&&void 0!==SI?SI:"")],["size",HI(II)],["iframe",null===hI?"-":fI(sI(hI,II.ownerDocument.baseURI))],["preroll",WI(II)],["opacity",JI.opacity],["visibility",JI.visibility],["display",JI.display],["frameSize",null===hI?"-":HI(hI)],["frameOpacity",dI.opacity],["frameVisibility",dI.visibility],["frameDisplay",dI.display],...(CI=II.ownerDocument,[["adEndedAgo",vI()],["adRequestedAgo",cI()],["gate",BI()],["adVideo",pI()],["prerollLayer",zI(CI)]])].map((II=>{let[LI,eI]=II;return`${LI}=${eI}`})).join(" ")}`
+    function BV(VV, GV, FV, kV, iV) {
+      var lV, fV, KV;
+      if (null === VV || function(VV, GV, FV) {
+          return VV === GV || GV.contains(VV) || "hotbar" === FV && null !== VV.closest(TV)
+        }(VV, GV, iV)) return null;
+      const IV = VV.ownerDocument.defaultView,
+        dV = null === IV || void 0 === IV ? void 0 : IV.getComputedStyle(VV),
+        eV = null === IV ? XV : MV(VV, IV),
+        YV = "IFRAME" === VV.tagName ? VV : VV.contains(GV) ? null : VV.querySelector("iframe"),
+        OV = null === YV || null === IV ? XV : MV(YV, IV);
+      var tV;
+      return `${iV} covered ${[["trigger",kV],["where",aV(VV,FV)],["tag",VV.tagName.toLowerCase()],["id",yV(VV.id)],["class",yV(null!==(lV=VV.getAttribute("class"))&&void 0!==lV?lV:"")],["z",yV(null!==(fV=null===dV||void 0===dV?void 0:dV.zIndex)&&void 0!==fV?fV:"")],["position",yV(null!==(KV=null===dV||void 0===dV?void 0:dV.position)&&void 0!==KV?KV:"")],["size",LV(VV)],["iframe",null===YV?"-":yV(cV(YV,VV.ownerDocument.baseURI))],["preroll",pV(VV)],["opacity",eV.opacity],["visibility",eV.visibility],["display",eV.display],["frameSize",null===YV?"-":LV(YV)],["frameOpacity",OV.opacity],["frameVisibility",OV.visibility],["frameDisplay",OV.display],...(tV=VV.ownerDocument,[["adEndedAgo",jV()],["adRequestedAgo",RV()],["gate",gV()],["adVideo",wV()],["prerollLayer",oV(tV)]])].map((VV=>{let[GV,FV]=VV;return`${GV}=${FV}`})).join(" ")}`
     }
 
-    function nI(II) {
-      const LI = II.getBoundingClientRect();
-      return 0 === LI.width || 0 === LI.height ? null : {
-        x: LI.left + LI.width / 2,
-        y: LI.top + LI.height / 2
+    function mV(VV) {
+      const GV = VV.getBoundingClientRect();
+      return 0 === GV.width || 0 === GV.height ? null : {
+        x: GV.left + GV.width / 2,
+        y: GV.top + GV.height / 2
       }
     }
 
-    function DI(II, LI) {
-      const eI = II.getBoundingClientRect(),
-        AI = LI.getBoundingClientRect();
-      return Math.max(eI.left, AI.left) < Math.min(eI.right, AI.right) && Math.max(eI.top, AI.top) < Math.min(eI.bottom, AI.bottom)
+    function DV(VV, GV) {
+      const FV = VV.getBoundingClientRect(),
+        kV = GV.getBoundingClientRect();
+      return Math.max(FV.left, kV.left) < Math.min(FV.right, kV.right) && Math.max(FV.top, kV.top) < Math.min(FV.bottom, kV.bottom)
     }
 
-    function OI(II, LI, eI, AI) {
-      const XI = II.getBoundingClientRect();
-      return LI >= XI.left - AI && LI <= XI.right + AI && eI >= XI.top - AI && eI <= XI.bottom + AI
+    function CV(VV, GV, FV, kV) {
+      const iV = VV.getBoundingClientRect();
+      return GV >= iV.left - kV && GV <= iV.right + kV && FV >= iV.top - kV && FV <= iV.bottom + kV
     }
 
-    function MI(II) {
-      (0, XI.l)("leavecover", II)
+    function UV(VV) {
+      (0, iV.l)("leavecover", VV)
     }
-    const NI = new Set;
+    const JV = new Set;
 
-    function ZI() {
-      NI.clear()
+    function EV() {
+      JV.clear()
     }
 
-    function jI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : MI;
-      const AI = II.ownerDocument,
-        XI = AI.defaultView;
-      if (null === XI) return () => {};
-      const aI = (II, LI, XI, aI) => {
-          if (null === II) return;
-          const KI = AI.getElementById("root"),
-            SI = `${aI}.${FI(II,KI)}`,
-            fI = lI(II, LI, KI, XI, aI);
-          null === fI || NI.has(SI) || (NI.add(SI), eI(fI))
+    function uV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UV;
+      const kV = VV.ownerDocument,
+        iV = kV.defaultView;
+      if (null === iV) return () => {};
+      const lV = (VV, GV, iV, lV) => {
+          if (null === VV) return;
+          const fV = kV.getElementById("root"),
+            KV = `${lV}.${aV(VV,fV)}`,
+            yV = BV(VV, GV, fV, iV, lV);
+          null === yV || JV.has(KV) || (JV.add(KV), FV(yV))
         },
-        KI = eI => {
-          const XI = II.isConnected ? nI(II) : null;
-          null !== XI && aI(AI.elementFromPoint(XI.x, XI.y), II, eI, LI)
+        fV = FV => {
+          const iV = VV.isConnected ? mV(VV) : null;
+          null !== iV && lV(kV.elementFromPoint(iV.x, iV.y), VV, FV, GV)
         };
-      let SI = null;
-      const fI = II => {
-          SI = {
-            x: II.clientX,
-            y: II.clientY
+      let KV = null;
+      const yV = VV => {
+          KV = {
+            x: VV.clientX,
+            y: VV.clientY
           }
         },
-        GI = "inventory" === LI || "chest" === LI,
-        uI = (II, LI, eI) => {
-          const AI = nI(LI),
-            XI = null !== AI && OI(II, AI.x, AI.y, 0),
-            KI = SI,
-            fI = null !== KI && OI(LI, KI.x, KI.y, CI);
-          DI(II, LI) && (XI || fI) && aI(II, LI, "blurIframe", eI)
+        IV = "inventory" === GV || "chest" === GV,
+        dV = (VV, GV, FV) => {
+          const kV = mV(GV),
+            iV = null !== kV && CV(VV, kV.x, kV.y, 0),
+            fV = KV,
+            yV = null !== fV && CV(GV, fV.x, fV.y, tV);
+          DV(VV, GV) && (iV || yV) && lV(VV, GV, "blurIframe", FV)
         };
-      let yI = null;
-      const TI = () => {
-          yI = setTimeout((() => {
-            yI = null;
-            const eI = AI.activeElement;
-            if ("IFRAME" !== (null === eI || void 0 === eI ? void 0 : eI.tagName) || !II.isConnected) return;
-            uI(eI, II, LI);
-            const XI = GI ? AI.querySelector(mI) : null;
-            null !== XI && uI(eI, XI, "hotbar")
+      let XV = null;
+      const MV = () => {
+          XV = setTimeout((() => {
+            XV = null;
+            const FV = kV.activeElement;
+            if ("IFRAME" !== (null === FV || void 0 === FV ? void 0 : FV.tagName) || !VV.isConnected) return;
+            dV(FV, VV, GV);
+            const iV = IV ? kV.querySelector(AV) : null;
+            null !== iV && dV(FV, iV, "hotbar")
           }), 0)
         },
-        HI = XI.requestAnimationFrame((() => {
-          KI("open")
+        LV = iV.requestAnimationFrame((() => {
+          fV("open")
         })),
-        vI = setTimeout((() => {
-          KI("recheck")
-        }), dI),
-        cI = GI ? II => {
-          fI(II);
-          const LI = AI.querySelector(mI);
-          null !== LI && OI(LI, II.clientX, II.clientY, 0) && aI(AI.elementFromPoint(II.clientX, II.clientY), LI, "pointerup" === II.type ? "pointerup" : "pointerdown", "hotbar")
-        } : fI;
-      return XI.addEventListener("pointermove", fI, {
+        jV = setTimeout((() => {
+          fV("recheck")
+        }), OV),
+        RV = IV ? VV => {
+          yV(VV);
+          const GV = kV.querySelector(AV);
+          null !== GV && CV(GV, VV.clientX, VV.clientY, 0) && lV(kV.elementFromPoint(VV.clientX, VV.clientY), GV, "pointerup" === VV.type ? "pointerup" : "pointerdown", "hotbar")
+        } : yV;
+      return iV.addEventListener("pointermove", yV, {
         capture: !0,
         passive: !0
-      }), XI.addEventListener("pointerdown", cI, {
+      }), iV.addEventListener("pointerdown", RV, {
         capture: !0,
         passive: !0
-      }), XI.addEventListener("pointerup", cI, {
+      }), iV.addEventListener("pointerup", RV, {
         capture: !0,
         passive: !0
-      }), XI.addEventListener("blur", TI), () => {
-        XI.cancelAnimationFrame(HI), clearTimeout(vI), null !== yI && clearTimeout(yI), XI.removeEventListener("pointermove", fI, {
+      }), iV.addEventListener("blur", MV), () => {
+        iV.cancelAnimationFrame(LV), clearTimeout(jV), null !== XV && clearTimeout(XV), iV.removeEventListener("pointermove", yV, {
           capture: !0
-        }), XI.removeEventListener("pointerdown", cI, {
+        }), iV.removeEventListener("pointerdown", RV, {
           capture: !0
-        }), XI.removeEventListener("pointerup", cI, {
+        }), iV.removeEventListener("pointerup", RV, {
           capture: !0
-        }), XI.removeEventListener("blur", TI)
+        }), iV.removeEventListener("blur", MV)
       }
     }
 
-    function QI() {
-      (0, AI.e)(((II, LI) => jI(II, LI)))
+    function rV() {
+      (0, kV.g)(((VV, GV) => uV(VV, GV)))
     }
   },
-  7500: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => aI,
-      e: () => XI
+  7692: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => lV,
+      g: () => iV
     });
-    let AI = null;
+    let kV = null;
 
-    function XI(II) {
-      AI = II
+    function iV(VV) {
+      kV = VV
     }
 
-    function aI() {
-      return AI
+    function lV() {
+      return kV
     }
   },
-  7507: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => pI,
-      f: () => yI,
-      i: () => XI,
-      j: () => TI,
-      m: () => aI,
-      p: () => JI
+  7694: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => wV,
+      g: () => XV,
+      j: () => iV,
+      m: () => MV,
+      n: () => lV,
+      q: () => eV
     });
-    var AI = eI(7516);
-    const XI = "preroll",
-      aI = "data-preroll-waiting",
-      KI = 1e4,
-      SI = /click the play icon/i,
-      fI = 200;
-    let GI = 0,
-      uI = null;
+    var kV = FV(7699);
+    const iV = "preroll",
+      lV = "data-preroll-waiting",
+      fV = 1e4,
+      KV = /click the play icon/i,
+      yV = 200;
+    let IV = 0,
+      dV = null;
 
-    function yI() {
+    function XV() {
       return {
-        waiting: GI > 0,
-        newest: uI
+        waiting: IV > 0,
+        newest: dV
       }
     }
 
-    function TI() {
-      const II = document.getElementById(XI);
-      return null === II ? null : HI(II).filter(vI).map((II => ({
-        width: II.clientWidth,
-        height: II.clientHeight,
-        state: II.ended ? "ended" : cI(II) ? "playing" : "paused",
-        playedS: II.currentTime
+    function MV() {
+      const VV = document.getElementById(iV);
+      return null === VV ? null : LV(VV).filter(jV).map((VV => ({
+        width: VV.clientWidth,
+        height: VV.clientHeight,
+        state: VV.ended ? "ended" : RV(VV) ? "playing" : "paused",
+        playedS: VV.currentTime
       })))
     }
 
-    function HI(II) {
-      const LI = [...II.querySelectorAll("video")];
-      for (const eI of II.querySelectorAll("iframe")) {
-        let II = null;
+    function LV(VV) {
+      const GV = [...VV.querySelectorAll("video")];
+      for (const FV of VV.querySelectorAll("iframe")) {
+        let VV = null;
         try {
-          II = eI.contentDocument
+          VV = FV.contentDocument
         } catch {}
-        null !== II && LI.push(...HI(II))
+        null !== VV && GV.push(...LV(VV))
       }
-      return LI
+      return GV
     }
 
-    function vI(II) {
-      return II.clientWidth > 1 && II.clientHeight > 1
+    function jV(VV) {
+      return VV.clientWidth > 1 && VV.clientHeight > 1
     }
 
-    function cI(II) {
-      return !II.paused && II.currentTime > 0
+    function RV(VV) {
+      return !VV.paused && VV.currentTime > 0
     }
-    const JI = 6e4,
-      BI = 1e3,
-      hI = 5e3;
+    const eV = 6e4,
+      gV = 1e3,
+      YV = 5e3;
 
-    function pI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KI,
-        eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
-      const yI = document.getElementById(XI);
-      if (null === yI) return II(!0), () => {};
-      const TI = {
+    function wV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fV,
+        FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : eV;
+      const XV = document.getElementById(iV);
+      if (null === XV) return VV(!0), () => {};
+      const MV = {
         opened: null,
         shown: null
       };
-      uI = TI;
-      let pI = !1;
-      const zI = II => {
-        pI || (pI = !0, TI.opened = {
-          why: II,
+      dV = MV;
+      let wV = !1;
+      const oV = VV => {
+        wV || (wV = !0, MV.opened = {
+          why: VV,
           at: performance.now()
-        }, clearTimeout(VI), GI--, 0 === GI && yI.removeAttribute(aI))
+        }, clearTimeout(WV), IV--, 0 === IV && XV.removeAttribute(lV))
       };
-      let dI = !1;
-      const CI = LI => {
-          if (dI) return;
-          dI = !0, clearInterval(OI), clearTimeout(EI), DI.disconnect(), UI.clear();
-          for (const II of ZI) II.removeEventListener("resize", NI);
-          window.removeEventListener("orientationchange", NI), FI.abort();
-          const eI = pI;
-          zI(LI), "ended" !== LI && (eI && (TI.shown = {
-            why: LI,
+      let OV = !1;
+      const tV = GV => {
+          if (OV) return;
+          OV = !0, clearInterval(CV), clearTimeout(vV), DV.disconnect(), TV.clear();
+          for (const VV of EV) VV.removeEventListener("resize", JV);
+          window.removeEventListener("orientationchange", JV), aV.abort();
+          const FV = wV;
+          oV(GV), "ended" !== GV && (FV && (MV.shown = {
+            why: GV,
             at: performance.now()
-          }), II(!0))
+          }), VV(!0))
         },
-        wI = new WeakSet,
-        mI = new WeakSet,
-        UI = new Set,
-        sI = II => {
-          DI.observe(II, {
+        qV = new WeakSet,
+        AV = new WeakSet,
+        TV = new Set,
+        cV = VV => {
+          DV.observe(VV, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -360,107 +360,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        WI = new WeakSet,
-        FI = new AbortController,
-        lI = II => {
-          if (dI) return;
-          WI.has(II) || (WI.add(II), II.addEventListener("load", (() => {
-            lI(II)
+        pV = new WeakSet,
+        aV = new AbortController,
+        BV = VV => {
+          if (OV) return;
+          pV.has(VV) || (pV.add(VV), VV.addEventListener("load", (() => {
+            BV(VV)
           }), {
-            signal: FI.signal
+            signal: aV.signal
           }));
-          let LI = null;
+          let GV = null;
           try {
-            LI = II.contentDocument
+            GV = VV.contentDocument
           } catch {}
-          if (null !== LI && !UI.has(LI)) {
-            UI.add(LI), sI(LI);
-            for (const II of LI.querySelectorAll("iframe")) lI(II)
+          if (null !== GV && !TV.has(GV)) {
+            TV.add(GV), cV(GV);
+            for (const VV of GV.querySelectorAll("iframe")) BV(VV)
           }
         },
-        nI = II => {
-          let LI = !1;
-          for (const XI of II) {
-            var eI;
-            "characterData" === XI.type && SI.test(null !== (eI = XI.target.textContent) && void 0 !== eI ? eI : "") && (LI = !0), "attributes" === XI.type && (null === XI.oldValue || XI.target.hasAttribute("autoplay") || wI.add(XI.target));
-            for (const II of XI.addedNodes) {
-              var AI;
-              if (SI.test(null !== (AI = II.textContent) && void 0 !== AI ? AI : "") && (LI = !0), "IFRAME" === II.nodeName) lI(II);
-              else if (II.nodeType === Node.ELEMENT_NODE)
-                for (const LI of II.querySelectorAll("iframe")) lI(LI)
+        mV = VV => {
+          let GV = !1;
+          for (const iV of VV) {
+            var FV;
+            "characterData" === iV.type && KV.test(null !== (FV = iV.target.textContent) && void 0 !== FV ? FV : "") && (GV = !0), "attributes" === iV.type && (null === iV.oldValue || iV.target.hasAttribute("autoplay") || qV.add(iV.target));
+            for (const VV of iV.addedNodes) {
+              var kV;
+              if (KV.test(null !== (kV = VV.textContent) && void 0 !== kV ? kV : "") && (GV = !0), "IFRAME" === VV.nodeName) BV(VV);
+              else if (VV.nodeType === Node.ELEMENT_NODE)
+                for (const GV of VV.querySelectorAll("iframe")) BV(GV)
             }
           }
-          LI && CI("clickToPlay")
+          GV && tV("clickToPlay")
         },
-        DI = new MutationObserver(nI);
-      sI(yI);
-      for (const AI of yI.querySelectorAll("iframe")) lI(AI);
-      GI++, yI.setAttribute(aI, "");
-      const OI = setInterval((() => {
-        if (nI(DI.takeRecords()), !dI) {
-          for (const II of yI.querySelectorAll("iframe")) lI(II);
-          if ((0, AI.d)(yI)) CI("frame");
+        DV = new MutationObserver(mV);
+      cV(XV);
+      for (const kV of XV.querySelectorAll("iframe")) BV(kV);
+      IV++, XV.setAttribute(lV, "");
+      const CV = setInterval((() => {
+        if (mV(DV.takeRecords()), !OV) {
+          for (const VV of XV.querySelectorAll("iframe")) BV(VV);
+          if ((0, kV.e)(XV)) tV("frame");
           else
-            for (const II of HI(yI))
-              if (II.autoplay ? mI.add(II) : mI.has(II) && wI.add(II), vI(II) && (cI(II) || wI.has(II) && !II.autoplay)) return void CI("video")
+            for (const VV of LV(XV))
+              if (VV.autoplay ? AV.add(VV) : AV.has(VV) && qV.add(VV), jV(VV) && (RV(VV) || qV.has(VV) && !VV.autoplay)) return void tV("video")
         }
-      }), fI);
-      let MI = -1 / 0;
-      const NI = () => {
-          MI = Date.now()
+      }), yV);
+      let UV = -1 / 0;
+      const JV = () => {
+          UV = Date.now()
         },
-        ZI = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const AI of ZI) AI.addEventListener("resize", NI);
-      window.addEventListener("orientationchange", NI);
-      const jI = Date.now(),
-        QI = jI + LI + hI,
-        iI = () => {
-          const LI = MI + BI - Date.now();
-          LI > 0 && Date.now() < QI ? VI = setTimeout(iI, Math.min(LI, QI - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-jI)/1e3}s, letting it take clicks`), zI("bound"), II(!1))
+        EV = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const kV of EV) kV.addEventListener("resize", JV);
+      window.addEventListener("orientationchange", JV);
+      const uV = Date.now(),
+        rV = uV + GV + YV,
+        ZV = () => {
+          const GV = UV + gV - Date.now();
+          GV > 0 && Date.now() < rV ? WV = setTimeout(ZV, Math.min(GV, rV - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-uV)/1e3}s, letting it take clicks`), oV("bound"), VV(!1))
         };
-      let VI = setTimeout(iI, LI);
-      const EI = setTimeout((() => {
-        CI("ended")
-      }), Math.max(LI, eI));
+      let WV = setTimeout(ZV, GV);
+      const vV = setTimeout((() => {
+        tV("ended")
+      }), Math.max(GV, FV));
       return () => {
-        CI("ended")
+        tV("ended")
       }
     }
   },
-  7516: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => SI,
-      g: () => aI,
-      j: () => AI
+  7699: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      i: () => lV,
+      l: () => kV
     });
-    const AI = .05,
-      XI = .25;
+    const kV = .05,
+      iV = .25;
 
-    function aI(II, LI) {
-      const eI = Number.parseFloat(LI.getComputedStyle(II).opacity);
-      return Number.isNaN(eI) ? 1 : eI
+    function lV(VV, GV) {
+      const FV = Number.parseFloat(GV.getComputedStyle(VV).opacity);
+      return Number.isNaN(FV) ? 1 : FV
     }
 
-    function KI(II, LI, eI) {
-      let AI = 1,
-        XI = II;
-      for (; null !== XI;) AI *= aI(XI, eI), XI = XI === LI ? null : XI.parentElement;
-      return AI
+    function fV(VV, GV, FV) {
+      let kV = 1,
+        iV = VV;
+      for (; null !== iV;) kV *= lV(iV, FV), iV = iV === GV ? null : iV.parentElement;
+      return kV
     }
 
-    function SI(II) {
-      const LI = II.ownerDocument.defaultView;
-      if (null === LI) return !1;
-      const eI = LI.innerWidth * LI.innerHeight * XI;
-      for (const XI of II.querySelectorAll("iframe")) {
-        var aI;
-        if (!(XI.clientWidth * XI.clientHeight < eI || !1 === (null === (aI = XI.checkVisibility) || void 0 === aI ? void 0 : aI.call(XI, {
+    function KV(VV) {
+      const GV = VV.ownerDocument.defaultView;
+      if (null === GV) return !1;
+      const FV = GV.innerWidth * GV.innerHeight * iV;
+      for (const iV of VV.querySelectorAll("iframe")) {
+        var lV;
+        if (!(iV.clientWidth * iV.clientHeight < FV || !1 === (null === (lV = iV.checkVisibility) || void 0 === lV ? void 0 : lV.call(iV, {
             visibilityProperty: !0
-          }))) && KI(XI, II, LI) >= AI) return !0
+          }))) && fV(iV, VV, GV) >= kV) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

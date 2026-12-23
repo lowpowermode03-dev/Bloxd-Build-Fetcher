@@ -1,238 +1,3 @@
-.GameBackgroundScreen.GiftOpeningScreen {
-  z-index: 17
-}
-
-.GiftOpening {
-  color: #fff;
-  inset: 0;
-  overflow: hidden;
-  position: fixed
-}
-
-.GiftOpening .GiftOpeningBackdrop {
-  animation: fadeIn .3s ease-out;
-  background: radial-gradient(circle at 50% 58%, color-mix(in srgb, var(--gift-tier) 28%, #0d1030) 0, #070818 55%, #020208 100%);
-  inset: 0;
-  position: absolute
-}
-
-.GiftOpening .GiftOpeningRays {
-  background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gift-tier) 45%, transparent) 0deg 7deg, transparent 7deg 30deg);
-  height: 90vmax;
-  left: 50%;
-  -webkit-mask-image: radial-gradient(closest-side, #000 0, rgba(0, 0, 0, .5) 42%, transparent 100%);
-  mask-image: radial-gradient(closest-side, #000 0, rgba(0, 0, 0, .5) 42%, transparent 100%);
-  opacity: 0;
-  pointer-events: none;
-  position: absolute;
-  top: 50%;
-  transition: opacity .4s ease-out;
-  translate: -50% -50%;
-  width: 90vmax
-}
-
-.GiftOpening.GiftOpeningPhase_card .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_done .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_reveal .GiftOpeningRays {
-  animation: giftOpeningRaysTurn 5s cubic-bezier(.2, .6, .3, 1) both;
-  opacity: 1
-}
-
-.GiftOpening.GiftOpeningPhase_card .GiftOpeningRays:after,
-.GiftOpening.GiftOpeningPhase_done .GiftOpeningRays:after,
-.GiftOpening.GiftOpeningPhase_reveal .GiftOpeningRays:after {
-  animation: giftOpeningRaysTurnBack 5s cubic-bezier(.2, .6, .3, 1) both
-}
-
-.GiftOpening.GiftOpeningPhase_card.GiftOpeningTier1 .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_done.GiftOpeningTier1 .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_reveal.GiftOpeningTier1 .GiftOpeningRays {
-  opacity: .5
-}
-
-.GiftOpening.GiftOpeningTier3 .GiftOpeningRays:after {
-  background: repeating-conic-gradient(from 15deg, rgba(255, 240, 200, .22) 0deg 3deg, transparent 3deg 22deg);
-  content: "";
-  inset: 0;
-  position: absolute
-}
-
-.GiftOpening .GiftOpeningStage {
-  height: min(80vmin, 31rem);
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: 52%;
-  transform: translate(-50%, -50%);
-  width: min(62vmin, 24rem)
-}
-
-.GiftOpening .GiftOpeningCharacter {
-  inset: 0;
-  opacity: 0;
-  position: absolute;
-  transform-origin: 50% 85%
-}
-
-.GiftOpening .GiftOpeningCharacter .CharCustomisationPreview {
-  height: 100%;
-  outline: none;
-  width: 100%
-}
-
-.GiftOpening .GiftOpeningCharacter .GiftOpeningHead {
-  aspect-ratio: 1;
-  font-size: calc(min(62vmin, 24rem)*.45/1.5);
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 45%
-}
-
-.GiftOpening .GiftOpeningBadge {
-  align-items: center;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--gift-tier) 60%, transparent), transparent);
-  color: #ffd572;
-  display: flex;
-  font-size: 1.6rem;
-  height: 3.2rem;
-  justify-content: center;
-  position: absolute;
-  right: 8%;
-  top: 12%;
-  width: 3.2rem
-}
-
-.GiftOpening .GiftOpeningBadge img,
-.GiftOpening .GiftOpeningBadge svg {
-  height: 2rem;
-  width: 2rem
-}
-
-.GiftOpening .GiftOpeningBox {
-  bottom: 2%;
-  font-size: min(20vmin, 8rem);
-  left: 50%;
-  position: absolute;
-  transform: translateX(-50%)
-}
-
-.GiftOpening .GiftOpeningBox.GiftOpeningBoxIdle .GiftBoxBody {
-  animation: giftOpeningBob 1.2s ease-in-out infinite
-}
-
-.GiftOpening .GiftOpeningBox.GiftOpeningBoxIdle .GiftBoxSeam {
-  animation: giftOpeningSeamBreathe 1.25s ease-in-out infinite
-}
-
-.GiftOpening .GiftOpeningBeam {
-  background: linear-gradient(to top, #fff, var(--gift-tier) 25%, transparent);
-  bottom: calc(2% + min(20vmin, 8rem)*.8);
-  filter: blur(.4rem);
-  height: 120%;
-  left: 50%;
-  mix-blend-mode: screen;
-  opacity: 0;
-  position: absolute;
-  transform: translateX(-50%) scaleY(0);
-  transform-origin: 50% 100%;
-  width: calc(min(20vmin, 8rem)*.9)
-}
-
-.GiftOpening .GiftOpeningRing {
-  border: .25rem solid var(--gift-tier);
-  border-radius: 50%;
-  bottom: calc(2% + min(20vmin, 8rem)*.75);
-  box-shadow: 0 0 1rem var(--gift-tier), inset 0 0 1rem var(--gift-tier);
-  height: calc(min(20vmin, 8rem)*1.4);
-  left: 50%;
-  opacity: 0;
-  position: absolute;
-  transform: translate(-50%, -50%) scale(.2);
-  transform-origin: 50% 50%;
-  width: calc(min(20vmin, 8rem)*1.4)
-}
-
-.GiftOpening .GiftOpeningFx {
-  height: 100%;
-  inset: 0;
-  pointer-events: none;
-  position: absolute;
-  visibility: hidden;
-  width: 100%
-}
-
-.GiftOpening .GiftOpeningFlash {
-  background: #fff;
-  inset: 0;
-  opacity: 0;
-  pointer-events: none;
-  position: absolute
-}
-
-.GiftOpening .GiftOpeningTap {
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  inset: 0;
-  position: absolute
-}
-
-@media(max-height:520px)and (min-aspect-ratio:4/3) {
-
-  .GiftOpening .GiftOpeningRays,
-  .GiftOpening .GiftOpeningStage {
-    left: 34%
-  }
-
-  .GiftOpening .GiftOpeningBackdrop {
-    background: radial-gradient(circle at 34% 58%, color-mix(in srgb, var(--gift-tier) 28%, #0d1030) 0, #070818 55%, #020208 100%)
-  }
-}
-
-@media(max-aspect-ratio:3/4) {
-
-  .GiftOpening .GiftOpeningRays,
-  .GiftOpening .GiftOpeningStage {
-    top: 44%
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-
-  .GiftOpening .GiftOpeningBox .GiftBoxBody,
-  .GiftOpening .GiftOpeningBox .GiftBoxSeam,
-  .GiftOpening .GiftOpeningRays,
-  .GiftOpening .GiftOpeningRays:after {
-    animation: none !important
-  }
-}
-
-@keyframes giftOpeningBob {
-  50% {
-    transform: translateY(-3px)
-  }
-}
-
-@keyframes giftOpeningSeamBreathe {
-  50% {
-    opacity: .18
-  }
-}
-
-@keyframes giftOpeningRaysTurn {
-  to {
-    rotate: 50deg
-  }
-}
-
-@keyframes giftOpeningRaysTurnBack {
-  to {
-    rotate: -100deg
-  }
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -332,360 +97,527 @@
   }
 }
 
-.GiftOpening .GiftOpeningTitle {
-  animation: giftOpeningSlideIn .35s ease-out both;
-  font-size: 1.5rem;
-  left: 50%;
-  position: absolute;
-  text-align: center;
-  top: max(6vh, 2.5rem);
-  transform: translateX(-50%);
-  width: min(90vw, 30rem)
+.GameBackgroundScreen.GemsBoughtScreen {
+  z-index: 22
 }
 
-.GiftOpening .GiftOpeningTitle .GiftOpeningIntroMessage {
-  font-size: 1.2rem;
-  margin-top: .5rem
-}
-
-.GiftOpening .GiftOpeningHint {
-  animation: fadeIn .3s ease-out both, giftOpeningPulse 1.25s ease-in-out .3s infinite;
-  bottom: max(10vh, 4rem);
-  font-size: 1.3rem;
-  left: 50%;
-  position: absolute;
-  transform: translateX(-50%)
-}
-
-.GiftOpening .GiftOpeningCard {
-  bottom: max(15vh, 6.5rem);
-  left: 50%;
-  opacity: 0;
-  pointer-events: none;
-  position: absolute;
-  text-align: center;
-  transform: translate(-50%, 1.5rem);
-  transition: opacity .3s ease-out, transform .3s ease-out;
-  width: min(90vw, 26rem)
-}
-
-.GiftOpening .GiftOpeningCard.GiftOpeningCardShown {
-  opacity: 1;
-  transform: translate(-50%)
-}
-
-.GiftOpening .GiftOpeningCard .GiftOpeningItem {
-  font-size: 1.7rem
-}
-
-.GiftOpening .GiftOpeningCard .GiftOpeningCardMessage {
-  font-size: 1.2rem;
-  margin-top: .4rem
-}
-
-.GiftOpening .GiftOpeningCard .GiftOpeningFrom {
-  color: #d2d2d2;
-  font-size: 1.1rem;
-  margin-top: .3rem
-}
-
-.GiftOpening .GiftOpeningSkip {
-  font-size: 1.1rem;
-  min-height: 44px;
-  min-width: 44px;
-  position: absolute;
-  right: max(2vw, .75rem);
-  top: calc(max(2vh, .75rem) + var(--boxOffset, 0px))
-}
-
-.GiftOpening .GiftOpeningButtons {
-  grid-gap: 1rem;
-  animation: giftOpeningSlideIn .3s ease-out both;
-  bottom: max(5vh, 1.5rem);
-  display: grid;
-  gap: 1rem;
-  grid-auto-columns: minmax(9rem, 1fr);
-  grid-auto-flow: column;
-  left: 50%;
-  max-width: calc(100vw - 2rem);
-  position: absolute;
-  transform: translateX(-50%);
-  width: max-content
-}
-
-.GiftOpening .GiftOpeningButtons .GiftOpeningButton {
-  font-size: 1.4rem
-}
-
-@media(max-height:520px)and (min-aspect-ratio:4/3) {
-
-  .GiftOpening .GiftOpeningButtons,
-  .GiftOpening .GiftOpeningCard,
-  .GiftOpening .GiftOpeningHint,
-  .GiftOpening .GiftOpeningTitle {
-    left: 72%
-  }
-
-  .GiftOpening .GiftOpeningHint {
-    bottom: 18%
-  }
-
-  .GiftOpening .GiftOpeningTitle {
-    top: 30%;
-    width: min(44vw, 24rem)
-  }
-
-  .GiftOpening .GiftOpeningCard {
-    bottom: auto;
-    top: 30%;
-    width: min(44vw, 24rem)
-  }
-
-  .GiftOpening .GiftOpeningButtons {
-    bottom: 14%
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .GiftOpening .GiftOpeningHint {
-    animation: none
-  }
-}
-
-@keyframes giftOpeningSlideIn {
-  0% {
-    opacity: 0;
-    translate: 0 .75rem
-  }
-}
-
-@keyframes giftOpeningPulse {
-  50% {
-    opacity: .55
-  }
-}
-
-.GiftBox {
-  --gift-paper: #e63946;
-  --gift-ribbon: #ffd166;
-  height: 1.7em;
-  position: relative;
-  width: 1.7em
-}
-
-.GiftBox .GiftBoxPlinth {
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--gift-tier) 75%, #fff), color-mix(in srgb, var(--gift-tier) 35%, transparent) 60%, transparent);
-  border-radius: 50%;
-  bottom: .05em;
-  height: .42em;
-  left: 50%;
-  opacity: .85;
-  position: absolute;
-  transform: translateX(-50%);
-  width: 1.9em
-}
-
-.GiftBox .GiftBoxBody {
-  align-items: center;
-  display: flex;
+.GemsBought {
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28147,141,233%29%27 stop-opacity=%270.5%27/><stop offset=%271%27 stop-color=%27rgb%28147,141,233%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --pileGlow: rgba(243, 138, 182, .18);
+  --ring: #6b62e1;
+  color: #fff;
   inset: 0;
-  justify-content: center;
-  perspective: 9em;
-  position: absolute;
-  transform-origin: 50% 85%
-}
-
-.GiftBox .GiftBoxCube {
-  height: 1em;
-  position: relative;
-  transform: rotateX(-22deg) rotateY(-38deg);
-  transform-style: preserve-3d;
-  width: 1em
-}
-
-.GiftBox .GiftBoxFace {
-  backface-visibility: hidden;
-  background: var(--gift-paper);
   overflow: hidden;
+  position: fixed;
+  text-align: center;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+.GemsBought.GemsBought_tier2,
+.GemsBought.GemsBought_tier3 {
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28164,158,236%29%27 stop-opacity=%270.55%27/><stop offset=%271%27 stop-color=%27rgb%28164,158,236%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --pileGlow: rgba(243, 138, 182, .28)
+}
+
+.GemsBought.GemsBought_tier4,
+.GemsBought.GemsBought_tier5 {
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --pileGlow: rgba(243, 138, 182, .4);
+  --ring: #ffce5b
+}
+
+.GemsBought .GemsBoughtBackdrop {
+  animation: gemsBoughtFade .25s ease-out both;
+  background: radial-gradient(circle at 50% 42%, #1c4d8f 0, transparent 60%), #171d33;
+  inset: 0;
   position: absolute
 }
 
-.GiftBox .GiftBoxFace:after {
-  background: var(--gift-ribbon);
-  bottom: 0;
-  box-shadow: 0 0 .03em rgba(0, 0, 0, .35);
-  content: "";
+.GemsBought .GemsBoughtStage {
+  contain: layout;
+  height: min(46vmin, 17rem);
   left: 50%;
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  width: .16em
-}
-
-.GiftBox .GiftBoxFront,
-.GiftBox .GiftBoxSide {
-  height: .8em;
-  left: 0;
-  top: .2em;
-  width: 1em
-}
-
-.GiftBox .GiftBoxFront {
-  transform: translateZ(.5em)
-}
-
-.GiftBox .GiftBoxSide {
-  filter: brightness(.75);
-  transform: rotateY(90deg) translateZ(.5em)
-}
-
-.GiftBox .GiftBoxLid {
-  inset: 0;
-  position: absolute;
-  transform: translateY(-.36em);
-  transform-style: preserve-3d
-}
-
-.GiftBox .GiftBoxLidFront,
-.GiftBox .GiftBoxLidSide {
-  filter: brightness(1.05);
-  height: .26em;
-  left: -.05em;
-  top: .37em;
-  width: 1.1em
-}
-
-.GiftBox .GiftBoxLidFront {
-  transform: translateZ(.55em)
-}
-
-.GiftBox .GiftBoxLidSide {
-  filter: brightness(.8);
-  transform: rotateY(90deg) translateZ(.55em)
-}
-
-.GiftBox .GiftBoxLidTop {
-  filter: brightness(1.15);
-  height: 1.1em;
-  left: -.05em;
-  top: -.05em;
-  transform: rotateX(90deg) translateZ(.13em);
-  width: 1.1em
-}
-
-.GiftBox .GiftBoxLidTop:before {
-  background: var(--gift-ribbon);
-  content: "";
-  height: .16em;
-  left: 0;
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%)
-}
-
-.GiftBox .GiftBoxBow {
-  height: .4em;
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%) translateY(-.28em) rotateY(38deg);
-  width: .7em
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowLoop {
-  border: .07em solid var(--gift-ribbon);
-  border-radius: 50% 50% 45% 45%;
-  box-sizing: border-box;
-  height: .26em;
-  position: absolute;
-  top: .04em;
-  width: .34em
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowLeft {
-  left: .02em;
-  transform: rotate(-22deg)
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowRight {
-  right: .02em;
-  transform: rotate(22deg)
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowKnot {
-  background: var(--gift-ribbon);
-  filter: brightness(.9);
-  height: .13em;
-  left: 50%;
-  position: absolute;
-  top: .13em;
-  transform: translateX(-50%);
-  width: .13em
-}
-
-.GiftBox .GiftBoxSeam {
-  background: radial-gradient(closest-side, #fff, var(--gift-tier) 45%, transparent);
-  border-radius: 50%;
-  filter: blur(.02em);
-  height: .22em;
-  left: 50%;
-  mix-blend-mode: screen;
-  opacity: 0;
   pointer-events: none;
   position: absolute;
-  top: 47%;
-  transform: translate(-50%, -50%);
-  width: 1.4em
+  top: 40%;
+  translate: -50% -50%;
+  width: min(46vmin, 17rem)
 }
 
-.GiftBox .GiftBoxPrint {
-  color: #fff;
-  font-size: .22em;
-  left: 0;
-  letter-spacing: .2em;
-  position: absolute;
-  right: 0;
-  text-align: center;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 1
-}
-
-.GiftBox .GiftBoxCracks {
-  fill: none;
-  stroke: rgba(20, 12, 6, .85);
-  stroke-width: 3;
-  height: 100%;
-  inset: 0;
+.GemsBought .GemsBoughtRays {
+  background: var(--rays) center/100% 100%;
+  height: 260%;
+  left: 50%;
   opacity: 0;
   position: absolute;
-  width: 100%;
-  z-index: 1
+  top: 50%;
+  translate: -50% -50%;
+  width: 260%
 }
 
-.GiftBoxWrap_classic {
-  --gift-paper: repeating-linear-gradient(45deg, #e63946 0 0.1em, #fff4f0 0.1em 0.2em);
-  --gift-ribbon: #ffd166
+.GemsBought .GemsBoughtGlow {
+  background: radial-gradient(closest-side, var(--pileGlow), transparent);
+  inset: -15%;
+  position: absolute
 }
 
-.GiftBoxWrap_blocks {
-  --gift-paper: radial-gradient(#6d4426 18%, transparent 20%) 0 0 /0.2em 0.2em, linear-gradient(#6abe30 0 24%, #8a5a33 24%);
-  --gift-ribbon: #7ff3f0
+.GemsBought .GemsBoughtRing {
+  background: radial-gradient(closest-side, transparent 62%, var(--ring) 72%, #fff 76%, transparent 86%);
+  inset: 0;
+  opacity: 0;
+  position: absolute
 }
 
-.GiftBoxWrap_blocks .GiftBoxLidFront,
-.GiftBoxWrap_blocks .GiftBoxLidSide,
-.GiftBoxWrap_blocks .GiftBoxLidTop {
-  --gift-paper: radial-gradient(#4f9a20 20%, transparent 22%) 0 0 /0.18em 0.18em, #6abe30
+.GemsBought .GemsBoughtShards {
+  left: 50%;
+  position: absolute;
+  top: 50%
 }
 
-.GiftBoxWrap_sweater {
-  --gift-paper: repeating-linear-gradient(90deg, transparent 0 0.06em, rgba(0, 0, 0, .08) 0.06em 0.07em), linear-gradient(#c1121f 0 30%, #fff 30% 36%, #2d6a4f 36% 64%, #fff 64% 70%, #c1121f 70%);
-  --gift-ribbon: #f8f9fa
+.GemsBought .GemsBoughtShard {
+  height: 1.6rem;
+  left: 0;
+  margin: -.8rem 0 0 -.8rem;
+  position: absolute;
+  rotate: var(--angle);
+  top: 0;
+  width: 1.6rem
 }
 
-.GiftBoxWrap_festive {
-  --gift-paper: radial-gradient(circle, #2fa155 20%, transparent 22%) 0 0 /0.2em 0.2em, #1f7a3a;
-  --gift-ribbon: #e63946
+.GemsBought .GemsBoughtShard .PremiumCurrencyIcon {
+  display: block;
+  height: 100%;
+  opacity: 0;
+  rotate: calc(var(--angle)*-1);
+  width: 100%
+}
+
+.GemsBought .GemsBoughtPileDrop {
+  bottom: 0;
+  left: 50%;
+  opacity: 0;
+  position: absolute;
+  transform-origin: 50% 100%;
+  translate: -50% 0
+}
+
+.GemsBought .GemsBoughtPile {
+  display: block;
+  filter: drop-shadow(0 .6rem 1.2rem rgba(23, 29, 51, .6));
+  height: min(34vmin, 12rem);
+  max-width: calc(min(46vmin, 17rem)*1.6);
+  width: auto
+}
+
+.GemsBought .GemsBoughtText {
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: calc(40% + min(46vmin, 17rem)*.5 + .6rem);
+  translate: -50% 0;
+  width: min(90vw, 26rem)
+}
+
+.GemsBought .GemsBoughtTitle {
+  font-size: 1.4rem;
+  opacity: 0
+}
+
+.GemsBought .GemsBoughtAmount {
+  font-feature-settings: "tnum";
+  align-items: center;
+  color: #ffce5b;
+  display: inline-flex;
+  font-size: 3.6rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  gap: .6rem;
+  isolation: isolate;
+  line-height: 1;
+  margin-top: .2rem;
+  position: relative;
+  text-shadow: -2px -2px 0 #b3820e, -2px -1px 0 #b3820e, -2px 0 0 #b3820e, -2px 1px 0 #b3820e, -2px 2px 0 #b3820e, -1px -2px 0 #b3820e, -1px -1px 0 #b3820e, -1px 0 0 #b3820e, -1px 1px 0 #b3820e, -1px 2px 0 #b3820e, 0 -2px 0 #b3820e, 0 -1px 0 #b3820e, 0 0 0 #b3820e, 0 1px 0 #b3820e, 0 2px 0 #b3820e, 1px -2px 0 #b3820e, 1px -1px 0 #b3820e, 1px 0 0 #b3820e, 1px 1px 0 #b3820e, 1px 2px 0 #b3820e, 2px -2px 0 #b3820e, 2px -1px 0 #b3820e, 2px 0 0 #b3820e, 2px 1px 0 #b3820e, 2px 2px 0 #b3820e
+}
+
+.GemsBought .GemsBoughtAmount .svg-inline--fa,
+.GemsBought .GemsBoughtAmount.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.GemsBought .GemsBoughtAmount .svg-inline--fa path:only-of-type,
+.GemsBought .GemsBoughtAmount.svg-inline--fa path:only-of-type {
+  stroke: #b3820e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.GemsBought .GemsBoughtAmount {
+  opacity: 0
+}
+
+.GemsBought .GemsBoughtAmount .PremiumCurrencyIcon {
+  height: 3rem;
+  width: 3rem
+}
+
+.GemsBought .GemsBoughtAmountFlash {
+  background: radial-gradient(closest-side, var(--pileGlow), transparent);
+  inset: -40% -15%;
+  opacity: 0;
+  position: absolute;
+  z-index: -1
+}
+
+.GemsBought.GemsBoughtBig .GemsBoughtAmountFlash {
+  background: radial-gradient(closest-side, rgba(255, 206, 91, .55), transparent)
+}
+
+.GemsBought .GemsBoughtName {
+  font-size: 1.3rem;
+  margin-top: .35rem;
+  opacity: 0
+}
+
+.GemsBought .GemsBoughtBonus {
+  font-size: 1rem;
+  margin: .8rem auto 0;
+  opacity: 0;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.GemsBought .GemsBoughtFlyingGem {
+  height: 2rem;
+  left: 0;
+  margin: -1rem 0 0 -1rem;
+  opacity: .01;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 2rem;
+  will-change: transform, opacity
+}
+
+.GemsBought .GemsBoughtFlyingGem .PremiumCurrencyIcon {
+  display: block;
+  height: 100%;
+  width: 100%
+}
+
+.GemsBought .GemsBoughtWallet {
+  background: rgba(23, 29, 51, .92);
+  border: 2px solid #6b62e1;
+  opacity: .01;
+  padding: .35rem .8rem;
+  pointer-events: none;
+  position: fixed;
+  right: max(.8rem, env(safe-area-inset-right));
+  top: max(.8rem, env(safe-area-inset-top));
+  will-change: opacity
+}
+
+.GemsBought .GemsBoughtWallet .PremiumCurrencyAmountBalance {
+  font-size: 1.6rem
+}
+
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtWallet,
+.GemsBought.GemsBoughtOwnWallet.GemsBought_fly .GemsBoughtWallet {
+  opacity: 1;
+  transition: opacity .15s ease-out
+}
+
+.GemsBought .GemsBoughtTap {
+  background: none;
+  border: none;
+  cursor: pointer;
+  inset: 0;
+  position: absolute
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtRays,
+.GemsBought.GemsBought_fly .GemsBoughtRays,
+.GemsBought.GemsBought_load .GemsBoughtRays,
+.GemsBought.GemsBought_show .GemsBoughtRays {
+  animation: gemsBoughtRaysTurn 2.4s cubic-bezier(.2, .9, .3, 1) both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtRing,
+.GemsBought.GemsBought_fly .GemsBoughtRing,
+.GemsBought.GemsBought_load .GemsBoughtRing,
+.GemsBought.GemsBought_show .GemsBoughtRing {
+  animation: gemsBoughtRing .6s ease-out .24s both
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtRingSecond,
+.GemsBought.GemsBought_fly .GemsBoughtRingSecond,
+.GemsBought.GemsBought_load .GemsBoughtRingSecond,
+.GemsBought.GemsBought_show .GemsBoughtRingSecond {
+  animation-delay: .36s
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought.GemsBought_fly .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought.GemsBought_load .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought.GemsBought_show .GemsBoughtShard .PremiumCurrencyIcon {
+  animation: gemsBoughtShard .9s cubic-bezier(.2, .9, .3, 1) calc(.24s + var(--delay)) both
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtPileDrop,
+.GemsBought.GemsBought_fly .GemsBoughtPileDrop,
+.GemsBought.GemsBought_load .GemsBoughtPileDrop,
+.GemsBought.GemsBought_show .GemsBoughtPileDrop {
+  animation: gemsBoughtDrop .34s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtTitle,
+.GemsBought.GemsBought_fly .GemsBoughtTitle,
+.GemsBought.GemsBought_load .GemsBoughtTitle,
+.GemsBought.GemsBought_show .GemsBoughtTitle {
+  animation: gemsBoughtRise .35s cubic-bezier(.2, .9, .3, 1) .2s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtAmount,
+.GemsBought.GemsBought_fly .GemsBoughtAmount,
+.GemsBought.GemsBought_load .GemsBoughtAmount,
+.GemsBought.GemsBought_show .GemsBoughtAmount {
+  animation: gemsBoughtStamp .4s cubic-bezier(.2, .9, .3, 1) .34s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtAmountFlash,
+.GemsBought.GemsBought_fly .GemsBoughtAmountFlash,
+.GemsBought.GemsBought_load .GemsBoughtAmountFlash,
+.GemsBought.GemsBought_show .GemsBoughtAmountFlash {
+  animation: gemsBoughtFlash .32s ease-out .54s both
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtName,
+.GemsBought.GemsBought_fly .GemsBoughtName,
+.GemsBought.GemsBought_load .GemsBoughtName,
+.GemsBought.GemsBought_show .GemsBoughtName {
+  animation: gemsBoughtRise .35s cubic-bezier(.2, .9, .3, 1) .6s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtBonus,
+.GemsBought.GemsBought_fly .GemsBoughtBonus,
+.GemsBought.GemsBought_load .GemsBoughtBonus,
+.GemsBought.GemsBought_show .GemsBoughtBonus {
+  animation: gemsBoughtStamp .34s cubic-bezier(.2, .9, .3, 1) .72s both;
+  opacity: 1
+}
+
+.GemsBought .GemsBoughtAmount,
+.GemsBought .GemsBoughtAmountFlash,
+.GemsBought .GemsBoughtBackdrop,
+.GemsBought .GemsBoughtBonus,
+.GemsBought .GemsBoughtName,
+.GemsBought .GemsBoughtPileDrop,
+.GemsBought .GemsBoughtRays,
+.GemsBought .GemsBoughtRing,
+.GemsBought .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought .GemsBoughtStage,
+.GemsBought .GemsBoughtText,
+.GemsBought .GemsBoughtTitle {
+  will-change: transform, opacity
+}
+
+.GemsBought.GemsBought_load :not(.GemsBoughtBackdrop) {
+  animation-play-state: paused !important
+}
+
+.GemsBought.GemsBought_load .GemsBoughtRing {
+  animation-fill-mode: forwards
+}
+
+.GemsBought.GemsBoughtBig.GemsBought_show .GemsBoughtStage,
+.GemsBought.GemsBoughtBig.GemsBought_show .GemsBoughtText {
+  animation: gemsBoughtKick .12s ease-out .56s
+}
+
+.GemsBought.GemsBought_fly .GemsBoughtStage,
+.GemsBought.GemsBought_fly .GemsBoughtText {
+  opacity: 0;
+  transform: translateY(-1.5rem) scale(.92);
+  transition: opacity .14s ease-in, transform .26s ease-in
+}
+
+.GemsBought.GemsBought_fly .GemsBoughtBackdrop {
+  opacity: 0;
+  transition: opacity .3s ease-in .12s
+}
+
+.GemsBought.GemsBought_exit {
+  opacity: 0;
+  transition: opacity .26s ease-in
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtStage,
+.GemsBought.GemsBought_exit .GemsBoughtText {
+  transform: translateY(-1.5rem) scale(.92);
+  transition: transform .26s ease-in
+}
+
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtBackdrop,
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtStage,
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtText {
+  opacity: 0;
+  transition: none
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .GemsBought.GemsBought_exit *,
+  .GemsBought.GemsBought_exit .GemsBoughtBackdrop,
+  .GemsBought.GemsBought_show *,
+  .GemsBought.GemsBought_show .GemsBoughtBackdrop {
+    animation: none !important;
+    transition: none !important
+  }
+
+  .GemsBought.GemsBought_exit .GemsBoughtRing,
+  .GemsBought.GemsBought_exit .GemsBoughtShards,
+  .GemsBought.GemsBought_show .GemsBoughtRing,
+  .GemsBought.GemsBought_show .GemsBoughtShards {
+    opacity: 0
+  }
+}
+
+@keyframes gemsBoughtFade {
+  0% {
+    opacity: 0
+  }
+}
+
+@keyframes gemsBoughtRaysTurn {
+  0% {
+    opacity: 0;
+    rotate: -50deg;
+    scale: .6
+  }
+
+  20% {
+    opacity: 1
+  }
+}
+
+@keyframes gemsBoughtRing {
+  0% {
+    opacity: 1;
+    scale: .3
+  }
+
+  to {
+    opacity: 0;
+    scale: 1.8
+  }
+}
+
+@keyframes gemsBoughtShard {
+  0% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  15% {
+    opacity: 1;
+    scale: 1
+  }
+
+  70% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    scale: .5;
+    translate: calc(min(38vmin, 15rem)*var(--reach)*var(--reachScale)) 0
+  }
+}
+
+@keyframes gemsBoughtDrop {
+  0% {
+    animation-timing-function: cubic-bezier(.55, 0, 1, .45);
+    opacity: .01;
+    scale: .9;
+    translate: -50% -16vmin
+  }
+
+  70% {
+    animation-timing-function: ease-out;
+    opacity: 1;
+    scale: 1.12 .86;
+    translate: -50% 0
+  }
+
+  85% {
+    animation-timing-function: ease-out;
+    scale: .96 1.05
+  }
+
+  to {
+    scale: 1;
+    translate: -50% 0
+  }
+}
+
+@keyframes gemsBoughtRise {
+  0% {
+    opacity: 0;
+    translate: 0 .8rem
+  }
+}
+
+@keyframes gemsBoughtStamp {
+  0% {
+    opacity: 0;
+    scale: var(--stampFrom)
+  }
+
+  60% {
+    opacity: 1;
+    scale: .92
+  }
+
+  to {
+    scale: 1
+  }
+}
+
+@keyframes gemsBoughtFlash {
+  0% {
+    opacity: 0;
+    scale: .6
+  }
+
+  25% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    scale: 1.35
+  }
+}
+
+@keyframes gemsBoughtKick {
+  50% {
+    transform: translateY(3px)
+  }
+}
+
+@media(max-height:500px) {
+  .GemsBought .GemsBoughtStage {
+    top: 33%
+  }
+
+  .GemsBought .GemsBoughtText {
+    top: calc(33% + min(46vmin, 17rem)*.5 + .4rem)
+  }
 }

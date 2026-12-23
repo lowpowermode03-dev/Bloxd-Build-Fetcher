@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  65860: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Gm
+  65734: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => GG
     });
-    const Qk = {
+    const kV = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,279 +15,279 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var hk = Gk(68),
-      ck = Gk(65363),
-      xk = Gk(450);
-    const Hk = ["Basic", "Rare", "Super"];
+    var iV = FV(76),
+      lV = FV(65248),
+      fV = FV(169);
+    const KV = ["Basic", "Rare", "Super"];
 
-    function Jk(kk, mk) {
-      return `${"Basic"===mk?"":`${mk} `}${"Simple"===kk?"":`${kk} `}Lucky Block`
+    function yV(VV, GV) {
+      return `${"Basic"===GV?"":`${GV} `}${"Simple"===VV?"":`${VV} `}Lucky Block`
     }
-    const dk = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((kk => Hk.map((mk => [Jk(kk, mk), {
-      category: kk,
-      rarity: mk
+    const IV = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((VV => KV.map((GV => [yV(VV, GV), {
+      category: VV,
+      rarity: GV
     }])))));
-    dk.keys();
+    IV.keys();
 
-    function Zk(kk) {
-      return dk.get(kk)
+    function dV(VV) {
+      return IV.get(VV)
     }
-    const jk = "Obsidian",
-      Mk = ["Cobweb"],
-      nk = [...["Red", "Blue", "Green", "Yellow"].map((kk => `${(0,xk.I)(kk)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", jk, ...Mk];
+    const XV = "Obsidian",
+      MV = ["Cobweb"],
+      LV = [...["Red", "Blue", "Green", "Yellow"].map((VV => `${(0,fV.E)(VV)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", XV, ...MV];
 
-    function ek(kk) {
-      return nk.includes(kk)
+    function jV(VV) {
+      return LV.includes(VV)
     }
-    var Xk = Gk(745);
+    var RV = FV(472);
 
-    function Uk(kk, mk) {
-      const Gk = Zk(kk);
-      if (Gk) {
-        const kk = Zk(mk);
-        if (!kk) return;
-        const Qk = Hk.length - 1 - Hk.indexOf(kk.rarity);
-        return (kk.category === Gk.category ? 0 : 1) * Hk.length + Qk
+    function eV(VV, GV) {
+      const FV = dV(VV);
+      if (FV) {
+        const VV = dV(GV);
+        if (!VV) return;
+        const kV = KV.length - 1 - KV.indexOf(VV.rarity);
+        return (VV.category === FV.category ? 0 : 1) * KV.length + kV
       }
-      if (!ek(kk)) return;
-      if (mk === kk) return 0;
-      const Qk = kk => ek(kk) && !Mk.includes(kk) && kk !== jk;
-      return Qk(kk) && Qk(mk) ? 1 : void 0
+      if (!jV(VV)) return;
+      if (GV === VV) return 0;
+      const kV = VV => jV(VV) && !MV.includes(VV) && VV !== XV;
+      return kV(VV) && kV(GV) ? 1 : void 0
     }
-    const gk = [...Array.from({
-      length: Xk.n - Xk.k
-    }, ((kk, mk) => Xk.k + mk)), ...Array.from({
-      length: Xk.k
-    }, ((kk, mk) => mk))];
-    class lk {
-      constructor(kk) {
-        this.inventory = kk, this.pending = new Map
+    const gV = [...Array.from({
+      length: RV.m - RV.i
+    }, ((VV, GV) => RV.i + GV)), ...Array.from({
+      length: RV.i
+    }, ((VV, GV) => GV))];
+    class YV {
+      constructor(VV) {
+        this.inventory = VV, this.pending = new Map
       }
-      onPlace(kk) {
-        var mk;
-        const Gk = this.inventory.selectedSlot(),
-          Qk = this.inventory.itemAt(Gk);
-        (null === Qk || void 0 === Qk ? void 0 : Qk.name) === kk && (null !== (mk = Qk.amount) && void 0 !== mk ? mk : 1) <= 1 && pk(kk) && this.pending.set(Gk, kk)
+      onPlace(VV) {
+        var GV;
+        const FV = this.inventory.selectedSlot(),
+          kV = this.inventory.itemAt(FV);
+        (null === kV || void 0 === kV ? void 0 : kV.name) === VV && (null !== (GV = kV.amount) && void 0 !== GV ? GV : 1) <= 1 && wV(VV) && this.pending.set(FV, VV)
       }
-      onDrop(kk, mk) {
-        mk < Xk.k && null === this.inventory.itemAt(mk) && pk(kk) && this.refill(mk, kk)
+      onDrop(VV, GV) {
+        GV < RV.i && null === this.inventory.itemAt(GV) && wV(VV) && this.refill(GV, VV)
       }
-      kM() {
-        const kk = [...this.pending];
+      PX() {
+        const VV = [...this.pending];
         this.pending.clear();
-        for (const [mk, Gk] of kk) null === this.inventory.itemAt(mk) && this.refill(mk, Gk)
+        for (const [GV, FV] of VV) null === this.inventory.itemAt(GV) && this.refill(GV, FV)
       }
-      refill(kk, mk) {
-        const Gk = function(kk, mk, Gk, Qk) {
-          let hk, ck = 1 / 0;
-          for (const xk of gk) {
-            if (xk === mk) continue;
-            const Hk = Qk(xk);
-            if (!Hk || xk < Xk.k && mk !== Gk) continue;
-            const Jk = Uk(kk, Hk.name);
-            void 0 !== Jk && Jk < ck && (hk = xk, ck = Jk)
+      refill(VV, GV) {
+        const FV = function(VV, GV, FV, kV) {
+          let iV, lV = 1 / 0;
+          for (const fV of gV) {
+            if (fV === GV) continue;
+            const KV = kV(fV);
+            if (!KV || fV < RV.i && GV !== FV) continue;
+            const yV = eV(VV, KV.name);
+            void 0 !== yV && yV < lV && (iV = fV, lV = yV)
           }
-          return hk
-        }(mk, kk, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== Gk && this.inventory.swap(kk, Gk)
+          return iV
+        }(GV, VV, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== FV && this.inventory.swap(VV, FV)
       }
     }
 
-    function pk(kk) {
-      return !!Zk(kk) || ek(kk)
+    function wV(VV) {
+      return !!dV(VV) || jV(VV)
     }
-    var qk = Gk(65372),
-      Ck = Gk(87),
-      Rk = Gk(1291),
-      Pk = Gk.n(Rk);
-    const Lk = "Lucky Clover",
-      ik = {
+    var oV = FV(65257),
+      OV = FV(89),
+      tV = FV(1414),
+      qV = FV.n(tV);
+    const AV = "Lucky Clover",
+      TV = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function Ik(kk) {
-      return ik[kk][0]
+    function cV(VV) {
+      return TV[VV][0]
     }
 
-    function Tk(kk) {
-      return Hk.filter((mk => kk >= Ik(mk)))
+    function pV(VV) {
+      return KV.filter((GV => VV >= cV(GV)))
     }
-    var vk = Gk(439),
-      Sk = Gk(4249),
-      uk = Gk(1298),
-      Dk = Gk(1307),
-      ak = Gk(5408),
-      wk = Gk(2748),
-      Ek = Gk(42350),
-      Yk = Gk(1807);
-    var Ok = Gk(4513),
-      Kk = Gk(1322);
-    const bk = {
-      Basic: xk.t.whiteUiText,
-      Rare: xk.t.goldUiText,
-      Super: xk.t.cyanUiText
+    var aV = FV(481),
+      BV = FV(4304),
+      mV = FV(1422),
+      DV = FV(1428),
+      CV = FV(5400),
+      UV = FV(2812),
+      JV = FV(42367),
+      EV = FV(1897);
+    var uV = FV(4576),
+      rV = FV(1444);
+    const ZV = {
+      Basic: fV.s.whiteUiText,
+      Rare: fV.s.goldUiText,
+      Super: fV.s.cyanUiText
     };
-    let tk = 1;
+    let WV = 1;
 
-    function Bk() {
-      const kk = (0, Sk.n)("currencyAmounts"),
-        mk = null === kk || void 0 === kk ? void 0 : kk.Clovers;
-      return !mk || mk.hidden ? null : (0, Kk.jsx)(Ek.g, {
-        children: (0, Kk.jsx)(Nk, {
-          amount: mk.amount
+    function vV() {
+      const VV = (0, BV.l)("currencyAmounts"),
+        GV = null === VV || void 0 === VV ? void 0 : VV.Clovers;
+      return !GV || GV.hidden ? null : (0, rV.jsx)(JV.f, {
+        children: (0, rV.jsx)(SV, {
+          amount: GV.amount
         })
       })
     }
 
-    function Nk(kk) {
-      var mk, Gk, Qk;
+    function SV(VV) {
+      var GV, FV, kV;
       let {
-        amount: ck
-      } = kk;
-      const Jk = (0, uk.j)(),
-        dk = (0, ak.e)(),
-        [Zk, jk] = (0, hk.useState)(ck),
-        [Mk, nk] = (0, hk.useState)(null),
-        [ek, Xk] = (0, hk.useState)(0),
-        [Uk, gk] = (0, hk.useState)([]),
-        lk = (0, hk.useRef)(ck),
-        pk = (0, hk.useRef)(!1),
-        qk = (0, hk.useRef)(null),
-        Rk = (0, Dk.g)(Jk, vk.p.SHOP);
-      (0, hk.useEffect)((() => {
-        const kk = lk.current;
-        if (lk.current = ck, ck <= kk || Rk) return void jk(ck);
-        const mk = dk || Uk.length > 0 || (0, Ok.c)() ? 0 : (Gk = ck - kk, Qk = !pk.current, Gk <= 0 || !Qk && Gk < 40 ? 0 : Math.min(4, Math.ceil(Gk / 30)));
-        var Gk, Qk;
-        if (pk.current = !0, Tk(ck).length > Tk(kk).length && Xk(tk++), mk > 0) {
-          const kk = [];
-          for (let Gk = 0; Gk < mk; Gk++) kk.push({
-            id: tk++,
+        amount: lV
+      } = VV;
+      const yV = (0, mV.k)(),
+        IV = (0, CV.d)(),
+        [dV, XV] = (0, iV.useState)(lV),
+        [MV, LV] = (0, iV.useState)(null),
+        [jV, RV] = (0, iV.useState)(0),
+        [eV, gV] = (0, iV.useState)([]),
+        YV = (0, iV.useRef)(lV),
+        wV = (0, iV.useRef)(!1),
+        oV = (0, iV.useRef)(null),
+        tV = (0, DV.l)(yV, aV.j.SHOP);
+      (0, iV.useEffect)((() => {
+        const VV = YV.current;
+        if (YV.current = lV, lV <= VV || tV) return void XV(lV);
+        const GV = IV || eV.length > 0 || (0, uV.e)() ? 0 : (FV = lV - VV, kV = !wV.current, FV <= 0 || !kV && FV < 40 ? 0 : Math.min(4, Math.ceil(FV / 30)));
+        var FV, kV;
+        if (wV.current = !0, pV(lV).length > pV(VV).length && RV(WV++), GV > 0) {
+          const VV = [];
+          for (let FV = 0; FV < GV; FV++) VV.push({
+            id: WV++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * Gk
+            delayMs: 70 * FV
           });
-          gk((mk => [...mk, ...kk]))
+          gV((GV => [...GV, ...VV]))
         }
-        const hk = mk > 0 ? 600 : 0;
-        nk({
-          id: tk++,
-          delayMs: hk
+        const iV = GV > 0 ? 600 : 0;
+        LV({
+          id: WV++,
+          delayMs: iV
         });
-        const Hk = performance.now() + hk;
-        let Jk = 0;
-        const Zk = mk => {
-          const Gk = xk.d.clamp((mk - Hk) / 600, 0, 1);
-          jk(Math.round(kk + (ck - kk) * Gk)), Gk < 1 && (Jk = requestAnimationFrame(Zk))
+        const KV = performance.now() + iV;
+        let yV = 0;
+        const dV = GV => {
+          const FV = fV.b.clamp((GV - KV) / 600, 0, 1);
+          XV(Math.round(VV + (lV - VV) * FV)), FV < 1 && (yV = requestAnimationFrame(dV))
         };
-        return Jk = requestAnimationFrame(Zk), () => {
-          cancelAnimationFrame(Jk)
+        return yV = requestAnimationFrame(dV), () => {
+          cancelAnimationFrame(yV)
         }
-      }), [ck, Rk]);
-      const ik = function(kk) {
-          var mk;
-          const Gk = null !== (mk = Hk.find((mk => kk < Ik(mk)))) && void 0 !== mk ? mk : "Super";
+      }), [lV, tV]);
+      const TV = function(VV) {
+          var GV;
+          const FV = null !== (GV = KV.find((GV => VV < cV(GV)))) && void 0 !== GV ? GV : "Super";
           return {
-            rarity: Gk,
-            progress: xk.d.clamp(kk / Ik(Gk), 0, 1)
+            rarity: FV,
+            progress: fV.b.clamp(VV / cV(FV), 0, 1)
           }
-        }(Zk),
-        Sk = Tk(Zk).at(-1);
-      return (0, Kk.jsxs)(Kk.Fragment, {
-        children: [(0, Kk.jsx)("div", {
+        }(dV),
+        BV = pV(dV).at(-1);
+      return (0, rV.jsxs)(rV.Fragment, {
+        children: [(0, rV.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, Kk.jsxs)("div", {
-            className: Pk()("LuckyCloverWallet", {
-              Capped: Sk && "Basic" !== Sk
+          children: (0, rV.jsxs)("div", {
+            className: qV()("LuckyCloverWallet", {
+              Capped: BV && "Basic" !== BV
             }),
-            style: Sk && {
-              "--luckyTierColour": bk[Sk]
+            style: BV && {
+              "--luckyTierColour": ZV[BV]
             },
-            children: [(0, Kk.jsx)("div", {
+            children: [(0, rV.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${ik.progress})`
+                transform: `scaleX(${TV.progress})`
               }
-            }), ek > 0 && (0, Kk.jsx)("div", {
+            }), jV > 0 && (0, rV.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(mk=null===Mk||void 0===Mk?void 0:Mk.delayMs)&&void 0!==mk?mk:0}ms`
+                animationDelay: `${null!==(GV=null===MV||void 0===MV?void 0:MV.delayMs)&&void 0!==GV?GV:0}ms`
               }
-            }, ek), (0, Kk.jsx)("div", {
-              ref: qk,
-              className: Pk()("LuckyCloverWalletIcon", Mk && "Bounce"),
+            }, jV), (0, rV.jsx)("div", {
+              ref: oV,
+              className: qV()("LuckyCloverWalletIcon", MV && "Bounce"),
               style: {
-                animationDelay: `${null!==(Qk=null===Mk||void 0===Mk?void 0:Mk.delayMs)&&void 0!==Qk?Qk:0}ms`
+                animationDelay: `${null!==(kV=null===MV||void 0===MV?void 0:MV.delayMs)&&void 0!==kV?kV:0}ms`
               },
-              children: (0, Kk.jsx)(wk.b, {
-                itemName: Lk,
+              children: (0, rV.jsx)(UV.e, {
+                itemName: AV,
                 amount: 0
               })
-            }, null !== (Gk = null === Mk || void 0 === Mk ? void 0 : Mk.id) && void 0 !== Gk ? Gk : 0), (0, Kk.jsx)("span", {
+            }, null !== (FV = null === MV || void 0 === MV ? void 0 : MV.id) && void 0 !== FV ? FV : 0), (0, rV.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: Zk
-            }), Sk && (0, Kk.jsx)(Yk.c, {
+              children: dV
+            }), BV && (0, rV.jsx)(EV.e, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, Ck.createPortal)(Uk.map((kk => (0, Kk.jsx)(Wk, {
-          flyer: kk,
-          target: qk,
+        }), (0, OV.createPortal)(eV.map((VV => (0, rV.jsx)(PV, {
+          flyer: VV,
+          target: oV,
           onDone: () => {
-            gk((mk => mk.filter((mk => mk.id !== kk.id))))
+            gV((GV => GV.filter((GV => GV.id !== VV.id))))
           }
-        }, kk.id))), document.body)]
+        }, VV.id))), document.body)]
       })
     }
 
-    function Wk(kk) {
+    function PV(VV) {
       let {
-        flyer: mk,
-        target: Gk,
-        onDone: Qk
-      } = kk;
-      const ck = (0, hk.useRef)(null);
-      return (0, hk.useEffect)((() => {
-        var kk;
-        const hk = null === (kk = Gk.current) || void 0 === kk ? void 0 : kk.getBoundingClientRect();
-        if (!ck.current || !hk) return void Qk();
+        flyer: GV,
+        target: FV,
+        onDone: kV
+      } = VV;
+      const lV = (0, iV.useRef)(null);
+      return (0, iV.useEffect)((() => {
+        var VV;
+        const iV = null === (VV = FV.current) || void 0 === VV ? void 0 : VV.getBoundingClientRect();
+        if (!lV.current || !iV) return void kV();
         const {
-          x: xk,
-          y: Hk
-        } = mk, Jk = xk + 140 * (Math.random() - .5), dk = Hk - 30 - 40 * Math.random(), Zk = ck.current.offsetWidth || hk.width, jk = hk.left + (hk.width - Zk) / 2, Mk = hk.top + (hk.height - Zk) / 2, nk = ck.current.animate([{
-          transform: `translate(${xk}px, ${Hk}px) scale(0.3)`,
+          x: fV,
+          y: KV
+        } = GV, yV = fV + 140 * (Math.random() - .5), IV = KV - 30 - 40 * Math.random(), dV = lV.current.offsetWidth || iV.width, XV = iV.left + (iV.width - dV) / 2, MV = iV.top + (iV.height - dV) / 2, LV = lV.current.animate([{
+          transform: `translate(${fV}px, ${KV}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${Jk}px, ${dk}px) scale(1.3)`,
+          transform: `translate(${yV}px, ${IV}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${jk}px, ${Mk}px) scale(${hk.width/Zk})`,
+          transform: `translate(${XV}px, ${MV}px) scale(${iV.width/dV})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: mk.delayMs,
+          delay: GV.delayMs,
           fill: "backwards"
         });
-        return nk.onfinish = Qk, () => {
-          nk.cancel()
+        return LV.onfinish = kV, () => {
+          LV.cancel()
         }
-      }), []), (0, Kk.jsx)("div", {
-        ref: ck,
+      }), []), (0, rV.jsx)("div", {
+        ref: lV,
         className: "LuckyCloverFlying",
-        children: (0, Kk.jsx)(wk.b, {
-          itemName: Lk,
+        children: (0, rV.jsx)(UV.e, {
+          itemName: AV,
           amount: 0
         })
       })
     }
-    var Vk = Gk(27);
-    const zk = "luckyGearUpgradeView",
-      Ak = {
+    var HV = FV(27);
+    const nV = "luckyGearUpgradeView",
+      xV = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -295,13 +295,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function yk(kk) {
-      var mk;
-      return null !== (mk = Ak[kk.split(" ")[0]]) && void 0 !== mk ? mk : "#e07bff"
+    function sV(VV) {
+      var GV;
+      return null !== (GV = xV[VV.split(" ")[0]]) && void 0 !== GV ? GV : "#e07bff"
     }
-    class Fk {
-      constructor(kk, mk) {
-        this.selectedSlot = kk, this.itemAt = mk, this.rings = [], this.unseen = new Map, this.view = {
+    class NV {
+      constructor(VV, GV) {
+        this.selectedSlot = VV, this.itemAt = GV, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -309,167 +309,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      fj(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [Gk, Qk, hk] of kk) this.rings.push({
+      WX(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [FV, kV, iV] of VV) this.rings.push({
           id: this.nextId++,
-          slot: Gk,
-          colour: yk(hk),
-          until: mk + 1200
-        }), Gk !== this.selectedSlot() && this.unseen.set(Gk, {
-          from: Qk,
-          to: hk
+          slot: FV,
+          colour: sV(iV),
+          until: GV + 1200
+        }), FV !== this.selectedSlot() && this.unseen.set(FV, {
+          from: kV,
+          to: iV
         });
-        this.Ij()
+        this.wX()
       }
-      kM() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      PX() {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const mk = this.rings.filter((mk => mk.until > kk));
-        let Gk = mk.length !== this.rings.length;
-        this.rings = mk;
-        for (const [Qk, {
-            from: hk,
-            to: ck
+        const GV = this.rings.filter((GV => GV.until > VV));
+        let FV = GV.length !== this.rings.length;
+        this.rings = GV;
+        for (const [kV, {
+            from: iV,
+            to: lV
           }] of this.unseen) {
-          const kk = this.itemAt(Qk);
-          (Qk === this.selectedSlot() || kk !== ck && kk !== hk) && (this.unseen.delete(Qk), Gk = !0)
+          const VV = this.itemAt(kV);
+          (kV === this.selectedSlot() || VV !== lV && VV !== iV) && (this.unseen.delete(kV), FV = !0)
         }
-        Gk && this.Ij()
+        FV && this.wX()
       }
-      Ij() {
+      wX() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, Vk.l.Ij(zk, this.view)
+        }, HV.i.wX(nV, this.view)
       }
     }
-    var fk = Gk(1905),
-      rk = Gk(65783);
+    var zV = FV(1966),
+      bV = FV(65657);
 
-    function sk(kk) {
+    function hV(VV) {
       let {
-        ring: mk
-      } = kk;
-      const [Gk, Qk] = (0, hk.useState)(null);
-      return (0, hk.useLayoutEffect)((() => {
-        var kk, Gk;
-        Qk(null !== (kk = null === (Gk = (0, rk.d)(mk.slot)) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect()) && void 0 !== kk ? kk : null)
-      }), [mk]), Gk ? (0, Kk.jsx)("div", {
+        ring: GV
+      } = VV;
+      const [FV, kV] = (0, iV.useState)(null);
+      return (0, iV.useLayoutEffect)((() => {
+        var VV, FV;
+        kV(null !== (VV = null === (FV = (0, bV.e)(GV.slot)) || void 0 === FV ? void 0 : FV.getBoundingClientRect()) && void 0 !== VV ? VV : null)
+      }), [GV]), FV ? (0, rV.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: Gk.left,
-          top: Gk.top,
-          width: Gk.width,
-          height: Gk.height,
-          "--ringColour": mk.colour,
+          left: FV.left,
+          top: FV.top,
+          width: FV.width,
+          height: FV.height,
+          "--ringColour": GV.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function km(kk) {
+    function QV(VV) {
       let {
-        slot: mk
-      } = kk;
-      const [Gk, Qk] = (0, hk.useState)(null);
-      return (0, hk.useLayoutEffect)((() => {
-        const kk = new MutationObserver((() => {
-          hk()
+        slot: GV
+      } = VV;
+      const [FV, kV] = (0, iV.useState)(null);
+      return (0, iV.useLayoutEffect)((() => {
+        const VV = new MutationObserver((() => {
+          iV()
         }));
-        let Gk = null;
-        const hk = () => {
-          var hk, ck;
-          const xk = null !== (hk = null !== (ck = document.querySelector(".BottomMiddleElements")) && void 0 !== ck ? ck : document.querySelector(".InGameUi")) && void 0 !== hk ? hk : document.body;
-          xk !== Gk && (kk.disconnect(), kk.observe(xk, {
+        let FV = null;
+        const iV = () => {
+          var iV, lV;
+          const fV = null !== (iV = null !== (lV = document.querySelector(".BottomMiddleElements")) && void 0 !== lV ? lV : document.querySelector(".InGameUi")) && void 0 !== iV ? iV : document.body;
+          fV !== FV && (VV.disconnect(), VV.observe(fV, {
             childList: !0,
             subtree: !0
-          }), Gk = xk), Qk((0, rk.d)(mk))
+          }), FV = fV), kV((0, bV.e)(GV))
         };
-        return hk(), () => {
-          kk.disconnect()
+        return iV(), () => {
+          VV.disconnect()
         }
-      }), [mk]), Gk ? (0, Ck.createPortal)((0, Kk.jsx)("div", {
+      }), [GV]), FV ? (0, OV.createPortal)((0, rV.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), Gk) : null
+      }), FV) : null
     }
 
-    function mm(kk) {
+    function VG(VV) {
       let {
-        controller: mk
-      } = kk;
-      const Gk = (0, fk.k)(zk, mk.getView());
-      return (0, Kk.jsxs)(Kk.Fragment, {
-        children: [Gk.rings.map((kk => (0, Kk.jsx)(sk, {
-          ring: kk
-        }, kk.id))), Gk.unseenSlots.map((kk => (0, Kk.jsx)(km, {
-          slot: kk
-        }, kk)))]
+        controller: GV
+      } = VV;
+      const FV = (0, zV.f)(nV, GV.getView());
+      return (0, rV.jsxs)(rV.Fragment, {
+        children: [FV.rings.map((VV => (0, rV.jsx)(hV, {
+          ring: VV
+        }, VV.id))), FV.unseenSlots.map((VV => (0, rV.jsx)(QV, {
+          slot: VV
+        }, VV)))]
       })
     }
-    const Gm = function(kk, mk, Gk, xk) {
-      let Hk, {
-        localPlayerId: Jk
-      } = xk;
-      const dk = new qk.c({
+    const GG = function(VV, GV, FV, fV) {
+      let KV, {
+        localPlayerId: yV
+      } = fV;
+      const IV = new oV.c({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        Zk = new lk({
-          itemAt: kk => Hk.getItemSlot(Jk, kk),
-          selectedSlot: () => Hk.getSelectedInventorySlotI(Jk),
-          swap: (kk, mk) => {
-            Hk.swapInventorySlots(kk, mk)
+        dV = new YV({
+          itemAt: VV => KV.getItemSlot(yV, VV),
+          selectedSlot: () => KV.getSelectedInventorySlotI(yV),
+          swap: (VV, GV) => {
+            KV.swapInventorySlots(VV, GV)
           }
         }),
-        jk = new Fk((() => Hk.getSelectedInventorySlotI(Jk)), (kk => {
-          var mk;
-          return null === (mk = Hk.getItemSlot(Jk, kk)) || void 0 === mk ? void 0 : mk.name
+        XV = new NV((() => KV.getSelectedInventorySlotI(yV)), (VV => {
+          var GV;
+          return null === (GV = KV.getItemSlot(yV, VV)) || void 0 === GV ? void 0 : GV.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, ck.c)()
+          placeAgainstBeds: (0, lV.d)()
         },
-        onCreate: kk => {
-          Hk = kk, dk.open(Hk, (0, hk.createElement)(hk.Fragment, null, (0, hk.createElement)(Bk), (0, hk.createElement)(mm, {
-            controller: jk
+        onCreate: VV => {
+          KV = VV, IV.open(KV, (0, iV.createElement)(iV.Fragment, null, (0, iV.createElement)(vV), (0, iV.createElement)(VG, {
+            controller: XV
           })))
         },
         onClose: () => {
-          dk.close()
+          IV.close()
         },
-        kM: () => {
-          Zk.kM(), jk.kM()
+        PX: () => {
+          dV.PX(), XV.PX()
         },
-        onReceivedMessageFromServer: (kk, mk) => {
-          "luckyGearUpgrade" !== kk ? dk.fj(kk, mk) : jk.fj(mk)
+        onReceivedMessageFromServer: (VV, GV) => {
+          "luckyGearUpgrade" !== VV ? IV.WX(VV, GV) : XV.WX(GV)
         },
-        onPlayerChangeBlock: (kk, mk, Gk, Qk, hk, ck) => {
-          "Air" !== ck && Zk.onPlace(ck)
+        onPlayerChangeBlock: (VV, GV, FV, kV, iV, lV) => {
+          "Air" !== lV && dV.onPlace(lV)
         },
-        onPlayerDropItem: (kk, mk, Gk, Qk) => {
-          Zk.onDrop(mk, Qk)
+        onPlayerDropItem: (VV, GV, FV, kV) => {
+          dV.onDrop(GV, kV)
         },
-        onPlayerAltAction: (kk, mk, Gk, hk, ck, xk) => {
-          if (!xk || "Mesh" !== Hk.getEntityType(xk)) return;
-          const Jk = Hk.getEntityName(xk),
-            dk = Object.values(Qk).find((kk => kk.name === Jk));
-          dk && Hk.openShop(kk, !1, dk.shopTab)
+        onPlayerAltAction: (VV, GV, FV, iV, lV, fV) => {
+          if (!fV || "Mesh" !== KV.getEntityType(fV)) return;
+          const yV = KV.getEntityName(fV),
+            IV = Object.values(kV).find((VV => VV.name === yV));
+          IV && KV.openShop(VV, !1, IV.shopTab)
         }
       }
     }
   },
-  65783: (kk, mk, Gk) => {
-    function Qk(kk) {
-      return document.querySelector(`.HotBar [data-inven-idx="${kk}"]`)
+  65657: (VV, GV, FV) => {
+    function kV(VV) {
+      return document.querySelector(`.HotBar [data-inven-idx="${VV}"]`)
     }
-    Gk.d(mk, {
-      d: () => Qk
+    FV.d(GV, {
+      e: () => kV
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

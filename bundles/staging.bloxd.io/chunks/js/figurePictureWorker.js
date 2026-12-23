@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var II = __webpack_require__.u,
-        LI = __webpack_require__.e,
-        eI = {},
-        AI = {};
-      __webpack_require__.u = function(LI) {
-        return II(LI) + (eI.hasOwnProperty(LI) ? "?" + eI[LI] : "")
-      }, __webpack_require__.e = function(XI) {
-        return LI(XI).catch((function(LI) {
-          var aI = AI.hasOwnProperty(XI) ? AI[XI] : 4;
-          if (aI < 1) {
-            var KI = II(XI);
-            if (LI.message = "Loading chunk " + XI + " failed after 4 retries.\n(" + KI + ")", LI.request = KI, eI[XI] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete AI[XI]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === LI.code) {
-              var SI = __webpack_require__.miniCssF(XI);
-              LI.message = LI.message.replace("Loading chunk", "Loading CSS chunk").replace(KI, SI), LI.request = SI, "function" === typeof reportError ? reportError(LI) : console.error(LI);
-              var fI = [];
-              return __webpack_require__.f.j(XI, fI), Promise.all(fI)
+      var VV = __webpack_require__.u,
+        GV = __webpack_require__.e,
+        FV = {},
+        kV = {};
+      __webpack_require__.u = function(GV) {
+        return VV(GV) + (FV.hasOwnProperty(GV) ? "?" + FV[GV] : "")
+      }, __webpack_require__.e = function(iV) {
+        return GV(iV).catch((function(GV) {
+          var lV = kV.hasOwnProperty(iV) ? kV[iV] : 4;
+          if (lV < 1) {
+            var fV = VV(iV);
+            if (GV.message = "Loading chunk " + iV + " failed after 4 retries.\n(" + fV + ")", GV.request = fV, FV[iV] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete kV[iV]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === GV.code) {
+              var KV = __webpack_require__.miniCssF(iV);
+              GV.message = GV.message.replace("Loading chunk", "Loading CSS chunk").replace(fV, KV), GV.request = KV, "function" === typeof reportError ? reportError(GV) : console.error(GV);
+              var yV = [];
+              return __webpack_require__.f.j(iV, yV), Promise.all(yV)
             }
-            throw LI
+            throw GV
           }
-          return new Promise((function(II) {
-            var LI = 4 - aI + 1;
+          return new Promise((function(VV) {
+            var GV = 4 - lV + 1;
             setTimeout((function() {
-              var LI = "cache-bust=" + Date.now();
-              eI[XI] = LI, AI[XI] = aI - 1, II(__webpack_require__.e(XI))
-            }), function(II) {
-              return 500 * Math.pow(2, II)
-            }(LI))
+              var GV = "cache-bust=" + Date.now();
+              FV[iV] = GV, kV[iV] = lV - 1, VV(__webpack_require__.e(iV))
+            }), function(VV) {
+              return 500 * Math.pow(2, VV)
+            }(GV))
           }))
         }))
       }
     }
   })();
-  const II = {
-      draw(II, LI, eI, AI) {
-        const XI = new OffscreenCanvas(eI, AI),
-          aI = XI.getContext("2d", {
+  const VV = {
+      draw(VV, GV, FV, kV) {
+        const iV = new OffscreenCanvas(FV, kV),
+          lV = iV.getContext("2d", {
             willReadFrequently: !0
           });
-        return aI ? (aI.drawImage(II, LI.x, 0, LI.width, II.height, 0, 0, eI, AI), {
-          pixels: aI.getImageData(0, 0, eI, AI).data,
+        return lV ? (lV.drawImage(VV, GV.x, 0, GV.width, VV.height, 0, 0, FV, kV), {
+          pixels: lV.getImageData(0, 0, FV, kV).data,
           encode: async () => {
-            const II = await XI.convertToBlob({
+            const VV = await iV.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((LI, eI) => {
-              const AI = new FileReader;
-              AI.onload = () => {
-                LI(AI.result)
-              }, AI.onerror = () => {
-                var II;
-                eI(null !== (II = AI.error) && void 0 !== II ? II : new Error("the picture did not encode"))
-              }, AI.readAsDataURL(II)
+            return new Promise(((GV, FV) => {
+              const kV = new FileReader;
+              kV.onload = () => {
+                GV(kV.result)
+              }, kV.onerror = () => {
+                var VV;
+                FV(null !== (VV = kV.error) && void 0 !== VV ? VV : new Error("the picture did not encode"))
+              }, kV.readAsDataURL(VV)
             }))
           }
         }) : null
       }
     },
-    LI = globalThis.WorkerGlobalScope;
-  void 0 !== LI && globalThis instanceof LI && function(II, LI) {
-    let eI = Promise.resolve();
-    II.onmessage = AI => {
+    GV = globalThis.WorkerGlobalScope;
+  void 0 !== GV && globalThis instanceof GV && function(VV, GV) {
+    let FV = Promise.resolve();
+    VV.onmessage = kV => {
       let {
-        data: XI
-      } = AI;
-      eI = eI.then((async () => {
+        data: iV
+      } = kV;
+      FV = FV.then((async () => {
         const {
-          id: eI,
-          bitmap: AI,
-          crop: aI,
-          width: KI,
-          height: SI
-        } = XI;
+          id: FV,
+          bitmap: kV,
+          crop: lV,
+          width: fV,
+          height: KV
+        } = iV;
         try {
-          const XI = LI.draw(AI, aI, KI, SI),
-            fI = null !== XI && function(II) {
-              for (let LI = 3; LI < II.length; LI += 4)
-                if (0 !== II[LI]) return !0;
+          const iV = GV.draw(kV, lV, fV, KV),
+            yV = null !== iV && function(VV) {
+              for (let GV = 3; GV < VV.length; GV += 4)
+                if (0 !== VV[GV]) return !0;
               return !1
-            }(XI.pixels) ? await XI.encode() : null;
-          II.postMessage({
+            }(iV.pixels) ? await iV.encode() : null;
+          VV.postMessage({
             type: "pictured",
-            id: eI,
-            url: fI
+            id: FV,
+            url: yV
           })
-        } catch (fI) {
-          II.postMessage({
+        } catch (yV) {
+          VV.postMessage({
             type: "failed",
-            message: String(fI)
+            message: String(yV)
           })
         } finally {
-          AI.close()
+          kV.close()
         }
       }))
-    }, II.postMessage({
+    }, VV.postMessage({
       type: "started"
     })
-  }(globalThis, II)
+  }(globalThis, VV)
 })();

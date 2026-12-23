@@ -1,427 +1,1277 @@
 export const id = 278;
-export const ids = [278];
+export const ids = [277, 278];
 export const modules = {
-  38875: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      encode: () => Ek
+  42021: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      GiftOpening: () => fG
     });
-    var Qk = (kk => (kk[kk.Border = -1] = "Border", kk[kk.Data = 0] = "Data", kk[kk.Function = 1] = "Function", kk[kk.Position = 2] = "Position", kk[kk.Timing = 3] = "Timing", kk[kk.Alignment = 4] = "Alignment", kk))(Qk || {});
-    const hk = [1, 0],
-      ck = [2, 3],
-      xk = [3, 2],
-      Hk = {
-        L: [0, 1],
-        M: hk,
-        Q: ck,
-        H: xk
-      },
-      Jk = /^\d*$/,
-      dk = /^[A-Z0-9 $%*+./:-]*$/,
-      Zk = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      jk = 1,
-      Mk = 40,
-      nk = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      ek = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Xk {
-      constructor(kk, mk, Gk, Qk) {
-        if (this.version = kk, this.ecc = mk, kk < jk || kk > Mk) throw new RangeError("Version value out of range");
-        if (Qk < -1 || Qk > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * kk + 17;
-        const hk = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let xk = 0; xk < this.size; xk++) this.modules.push(hk.slice()), this.types.push(hk.map((() => 0)));
-        this.drawFunctionPatterns();
-        const ck = this.addEccAndInterleave(Gk);
-        if (this.drawCodewords(ck), -1 === Qk) {
-          let kk = 1e9;
-          for (let mk = 0; mk < 8; mk++) {
-            this.applyMask(mk), this.drawFormatBits(mk);
-            const Gk = this.getPenaltyScore();
-            Gk < kk && (Qk = mk, kk = Gk), this.applyMask(mk)
-          }
-        }
-        this.mask = Qk, this.applyMask(Qk), this.drawFormatBits(Qk)
-      }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(kk, mk) {
-        return kk >= 0 && kk < this.size && mk >= 0 && mk < this.size && this.modules[mk][kk]
-      }
-      drawFunctionPatterns() {
-        for (let Gk = 0; Gk < this.size; Gk++) this.setFunctionModule(6, Gk, Gk % 2 === 0, Qk.Timing), this.setFunctionModule(Gk, 6, Gk % 2 === 0, Qk.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const kk = this.getAlignmentPatternPositions(),
-          mk = kk.length;
-        for (let Gk = 0; Gk < mk; Gk++)
-          for (let Qk = 0; Qk < mk; Qk++) 0 === Gk && 0 === Qk || 0 === Gk && Qk === mk - 1 || Gk === mk - 1 && 0 === Qk || this.drawAlignmentPattern(kk[Gk], kk[Qk]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(kk) {
-        const mk = this.ecc[1] << 3 | kk;
-        let Gk = mk;
-        for (let hk = 0; hk < 10; hk++) Gk = Gk << 1 ^ 1335 * (Gk >>> 9);
-        const Qk = 21522 ^ (mk << 10 | Gk);
-        for (let hk = 0; hk <= 5; hk++) this.setFunctionModule(8, hk, gk(Qk, hk));
-        this.setFunctionModule(8, 7, gk(Qk, 6)), this.setFunctionModule(8, 8, gk(Qk, 7)), this.setFunctionModule(7, 8, gk(Qk, 8));
-        for (let hk = 9; hk < 15; hk++) this.setFunctionModule(14 - hk, 8, gk(Qk, hk));
-        for (let hk = 0; hk < 8; hk++) this.setFunctionModule(this.size - 1 - hk, 8, gk(Qk, hk));
-        for (let hk = 8; hk < 15; hk++) this.setFunctionModule(8, this.size - 15 + hk, gk(Qk, hk));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let kk = this.version;
-        for (let Gk = 0; Gk < 12; Gk++) kk = kk << 1 ^ 7973 * (kk >>> 11);
-        const mk = this.version << 12 | kk;
-        for (let Gk = 0; Gk < 18; Gk++) {
-          const kk = gk(mk, Gk),
-            Qk = this.size - 11 + Gk % 3,
-            hk = Math.floor(Gk / 3);
-          this.setFunctionModule(Qk, hk, kk), this.setFunctionModule(hk, Qk, kk)
-        }
-      }
-      drawFinderPattern(kk, mk) {
-        for (let Gk = -4; Gk <= 4; Gk++)
-          for (let hk = -4; hk <= 4; hk++) {
-            const ck = Math.max(Math.abs(hk), Math.abs(Gk)),
-              xk = kk + hk,
-              Hk = mk + Gk;
-            xk >= 0 && xk < this.size && Hk >= 0 && Hk < this.size && this.setFunctionModule(xk, Hk, 2 !== ck && 4 !== ck, Qk.Position)
-          }
-      }
-      drawAlignmentPattern(kk, mk) {
-        for (let Gk = -2; Gk <= 2; Gk++)
-          for (let hk = -2; hk <= 2; hk++) this.setFunctionModule(kk + hk, mk + Gk, 1 !== Math.max(Math.abs(hk), Math.abs(Gk)), Qk.Alignment)
-      }
-      setFunctionModule(kk, mk, Gk) {
-        let hk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Qk.Function;
-        this.modules[mk][kk] = Gk, this.types[mk][kk] = hk
-      }
-      addEccAndInterleave(kk) {
-        const mk = this.version,
-          Gk = this.ecc;
-        if (kk.length !== Dk(mk, Gk)) throw new RangeError("Invalid argument");
-        const Qk = ek[Gk[0]][mk],
-          hk = nk[Gk[0]][mk],
-          ck = Math.floor(uk(mk) / 8),
-          xk = Qk - ck % Qk,
-          Hk = Math.floor(ck / Qk),
-          Jk = [],
-          dk = function(kk) {
-            if (kk < 1 || kk > 255) throw new RangeError("Degree out of range");
-            const mk = [];
-            for (let Qk = 0; Qk < kk - 1; Qk++) mk.push(0);
-            mk.push(1);
-            let Gk = 1;
-            for (let Qk = 0; Qk < kk; Qk++) {
-              for (let kk = 0; kk < mk.length; kk++) mk[kk] = wk(mk[kk], Gk), kk + 1 < mk.length && (mk[kk] ^= mk[kk + 1]);
-              Gk = wk(Gk, 2)
-            }
-            return mk
-          }(hk);
-        for (let jk = 0, Mk = 0; jk < Qk; jk++) {
-          const mk = kk.slice(Mk, Mk + Hk - hk + (jk < xk ? 0 : 1));
-          Mk += mk.length;
-          const Gk = ak(mk, dk);
-          jk < xk && mk.push(0), Jk.push(mk.concat(Gk))
-        }
-        const Zk = [];
-        for (let jk = 0; jk < Jk[0].length; jk++) Jk.forEach(((kk, mk) => {
-          (jk !== Hk - hk || mk >= xk) && Zk.push(kk[jk])
-        }));
-        return Zk
-      }
-      drawCodewords(kk) {
-        if (kk.length !== Math.floor(uk(this.version) / 8)) throw new RangeError("Invalid argument");
-        let mk = 0;
-        for (let Gk = this.size - 1; Gk >= 1; Gk -= 2) {
-          6 === Gk && (Gk = 5);
-          for (let Qk = 0; Qk < this.size; Qk++)
-            for (let hk = 0; hk < 2; hk++) {
-              const ck = Gk - hk,
-                xk = 0 === (Gk + 1 & 2) ? this.size - 1 - Qk : Qk;
-              !this.types[xk][ck] && mk < 8 * kk.length && (this.modules[xk][ck] = gk(kk[mk >>> 3], 7 - (7 & mk)), mk++)
-            }
-        }
-      }
-      applyMask(kk) {
-        if (kk < 0 || kk > 7) throw new RangeError("Mask value out of range");
-        for (let mk = 0; mk < this.size; mk++)
-          for (let Gk = 0; Gk < this.size; Gk++) {
-            let Qk;
-            switch (kk) {
-              case 0:
-                Qk = (Gk + mk) % 2 === 0;
-                break;
-              case 1:
-                Qk = mk % 2 === 0;
-                break;
-              case 2:
-                Qk = Gk % 3 === 0;
-                break;
-              case 3:
-                Qk = (Gk + mk) % 3 === 0;
-                break;
-              case 4:
-                Qk = (Math.floor(Gk / 3) + Math.floor(mk / 2)) % 2 === 0;
-                break;
-              case 5:
-                Qk = Gk * mk % 2 + Gk * mk % 3 === 0;
-                break;
-              case 6:
-                Qk = (Gk * mk % 2 + Gk * mk % 3) % 2 === 0;
-                break;
-              case 7:
-                Qk = ((Gk + mk) % 2 + Gk * mk % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[mk][Gk] && Qk && (this.modules[mk][Gk] = !this.modules[mk][Gk])
-          }
-      }
-      getPenaltyScore() {
-        let kk = 0;
-        for (let Qk = 0; Qk < this.size; Qk++) {
-          let mk = !1,
-            Gk = 0;
-          const hk = [0, 0, 0, 0, 0, 0, 0];
-          for (let ck = 0; ck < this.size; ck++) this.modules[Qk][ck] === mk ? (Gk++, 5 === Gk ? kk += 3 : Gk > 5 && kk++) : (this.finderPenaltyAddHistory(Gk, hk), mk || (kk += 40 * this.finderPenaltyCountPatterns(hk)), mk = this.modules[Qk][ck], Gk = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(mk, Gk, hk)
-        }
-        for (let Qk = 0; Qk < this.size; Qk++) {
-          let mk = !1,
-            Gk = 0;
-          const hk = [0, 0, 0, 0, 0, 0, 0];
-          for (let ck = 0; ck < this.size; ck++) this.modules[ck][Qk] === mk ? (Gk++, 5 === Gk ? kk += 3 : Gk > 5 && kk++) : (this.finderPenaltyAddHistory(Gk, hk), mk || (kk += 40 * this.finderPenaltyCountPatterns(hk)), mk = this.modules[ck][Qk], Gk = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(mk, Gk, hk)
-        }
-        for (let Qk = 0; Qk < this.size - 1; Qk++)
-          for (let mk = 0; mk < this.size - 1; mk++) {
-            const Gk = this.modules[Qk][mk];
-            Gk === this.modules[Qk][mk + 1] && Gk === this.modules[Qk + 1][mk] && Gk === this.modules[Qk + 1][mk + 1] && (kk += 3)
-          }
-        let mk = 0;
-        for (const Qk of this.modules) mk = Qk.reduce(((kk, mk) => kk + (mk ? 1 : 0)), mk);
-        const Gk = this.size * this.size;
-        return kk += 10 * (Math.ceil(Math.abs(20 * mk - 10 * Gk) / Gk) - 1), kk
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const kk = Math.floor(this.version / 7) + 2,
-            mk = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * kk - 2)),
-            Gk = [6];
-          for (let Qk = this.size - 7; Gk.length < kk; Qk -= mk) Gk.splice(1, 0, Qk);
-          return Gk
-        }
-      }
-      finderPenaltyCountPatterns(kk) {
-        const mk = kk[1],
-          Gk = mk > 0 && kk[2] === mk && kk[3] === 3 * mk && kk[4] === mk && kk[5] === mk;
-        return (Gk && kk[0] >= 4 * mk && kk[6] >= mk ? 1 : 0) + (Gk && kk[6] >= 4 * mk && kk[0] >= mk ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(kk, mk, Gk) {
-        return kk && (this.finderPenaltyAddHistory(mk, Gk), mk = 0), mk += this.size, this.finderPenaltyAddHistory(mk, Gk), this.finderPenaltyCountPatterns(Gk)
-      }
-      finderPenaltyAddHistory(kk, mk) {
-        0 === mk[0] && (kk += this.size), mk.pop(), mk.unshift(kk)
-      }
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(1565),
+      KV = FV(21),
+      yV = FV(1996),
+      IV = FV(4554),
+      dV = FV(7017),
+      XV = FV(1979),
+      MV = FV(1897),
+      LV = FV(4260),
+      jV = FV(4544),
+      RV = FV(4254),
+      eV = FV(1472),
+      gV = FV(6095),
+      YV = FV(1444);
+    const wV = {
+      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
+      sweater: "\u2744"
+    };
+
+    function oV(VV) {
+      let {
+        wrap: GV,
+        className: FV,
+        rootRef: kV,
+        bodyRef: iV,
+        lidRef: fV,
+        seamRef: KV
+      } = VV;
+      const yV = wV[GV];
+      return (0, YV.jsxs)("div", {
+        className: lV()("GiftBox", `GiftBoxWrap_${GV}`, FV),
+        ref: kV,
+        children: [(0, YV.jsx)("div", {
+          className: "GiftBoxPlinth"
+        }), (0, YV.jsxs)("div", {
+          className: "GiftBoxBody",
+          ref: iV,
+          children: [(0, YV.jsxs)("div", {
+            className: "GiftBoxCube",
+            children: [(0, YV.jsxs)("div", {
+              className: "GiftBoxFace GiftBoxFront",
+              children: [yV && (0, YV.jsx)("span", {
+                className: "GiftBoxPrint",
+                children: yV
+              }), "blocks" === GV && (0, YV.jsxs)("svg", {
+                className: "GiftBoxCracks",
+                viewBox: "0 0 100 80",
+                "aria-hidden": !0,
+                children: [(0, YV.jsx)("polyline", {
+                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
+                }), (0, YV.jsx)("polyline", {
+                  points: "44,18 24,26 14,44"
+                }), (0, YV.jsx)("polyline", {
+                  points: "56,30 78,36 90,58"
+                })]
+              })]
+            }), (0, YV.jsx)("div", {
+              className: "GiftBoxFace GiftBoxSide"
+            }), (0, YV.jsxs)("div", {
+              className: "GiftBoxLid",
+              ref: fV,
+              children: [(0, YV.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidFront"
+              }), (0, YV.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidSide"
+              }), (0, YV.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidTop"
+              }), (0, YV.jsxs)("div", {
+                className: "GiftBoxBow",
+                children: [(0, YV.jsx)("div", {
+                  className: "GiftBoxBowLoop GiftBoxBowLeft"
+                }), (0, YV.jsx)("div", {
+                  className: "GiftBoxBowLoop GiftBoxBowRight"
+                }), (0, YV.jsx)("div", {
+                  className: "GiftBoxBowKnot"
+                })]
+              })]
+            })]
+          }), (0, YV.jsx)("div", {
+            className: "GiftBoxSeam",
+            ref: KV
+          })]
+        })]
+      })
+    }
+    var OV = FV(6782),
+      tV = FV(5099),
+      qV = FV(4052);
+
+    function AV(VV, GV) {
+      const [FV] = GV.cosmeticPacks;
+      return void 0 !== FV ? (0, qV.d)(FV) : GV.superDays > 0 ? VV("paymentHistory:superRankDays", {
+        count: GV.superDays
+      }) : GV.hyperDays > 0 ? VV("paymentHistory:hyperRankDays", {
+        count: GV.hyperDays
+      }) : void 0 !== GV.seasonPassLevel ? VV("paymentHistory:seasonPassLevel", {
+        level: GV.seasonPassLevel
+      }) : VV("paymentHistory:premiumCurrency", {
+        count: GV.premiumCurrency
+      })
     }
 
-    function Uk(kk, mk, Gk) {
-      if (mk < 0 || mk > 31 || kk >>> mk !== 0) throw new RangeError("Value out of range");
-      for (let Qk = mk - 1; Qk >= 0; Qk--) Gk.push(kk >>> Qk & 1)
-    }
-
-    function gk(kk, mk) {
-      return 0 !== (kk >>> mk & 1)
-    }
-    class lk {
-      constructor(kk, mk, Gk) {
-        if (this.mode = kk, this.numChars = mk, this.bitData = Gk, mk < 0) throw new RangeError("Invalid argument");
-        this.bitData = Gk.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const pk = [1, 10, 12, 14],
-      qk = [2, 9, 11, 13],
-      Ck = [4, 8, 16, 16];
-
-    function Rk(kk, mk) {
-      return kk[Math.floor((mk + 7) / 17) + 1]
-    }
-
-    function Pk(kk) {
-      const mk = [];
-      for (const Gk of kk) Uk(Gk, 8, mk);
-      return new lk(Ck, kk.length, mk)
-    }
-
-    function Lk(kk) {
-      if (!Ik(kk)) throw new RangeError("String contains non-numeric characters");
-      const mk = [];
-      for (let Gk = 0; Gk < kk.length;) {
-        const Qk = Math.min(kk.length - Gk, 3);
-        Uk(Number.parseInt(kk.substring(Gk, Gk + Qk), 10), 3 * Qk + 1, mk), Gk += Qk
-      }
-      return new lk(pk, kk.length, mk)
-    }
-
-    function ik(kk) {
-      if (!Tk(kk)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const mk = [];
-      let Gk;
-      for (Gk = 0; Gk + 2 <= kk.length; Gk += 2) {
-        let Qk = 45 * Zk.indexOf(kk.charAt(Gk));
-        Qk += Zk.indexOf(kk.charAt(Gk + 1)), Uk(Qk, 11, mk)
-      }
-      return Gk < kk.length && Uk(Zk.indexOf(kk.charAt(Gk)), 6, mk), new lk(qk, kk.length, mk)
-    }
-
-    function Ik(kk) {
-      return Jk.test(kk)
-    }
-
-    function Tk(kk) {
-      return dk.test(kk)
-    }
-
-    function vk(kk, mk) {
-      let Gk = 0;
-      for (const Qk of kk) {
-        const kk = Rk(Qk.mode, mk);
-        if (Qk.numChars >= 1 << kk) return Number.POSITIVE_INFINITY;
-        Gk += 4 + kk + Qk.bitData.length
-      }
-      return Gk
-    }
-
-    function Sk(kk) {
-      kk = encodeURI(kk);
-      const mk = [];
-      for (let Gk = 0; Gk < kk.length; Gk++) "%" !== kk.charAt(Gk) ? mk.push(kk.charCodeAt(Gk)) : (mk.push(Number.parseInt(kk.substring(Gk + 1, Gk + 3), 16)), Gk += 2);
-      return mk
-    }
-
-    function uk(kk) {
-      if (kk < jk || kk > Mk) throw new RangeError("Version number out of range");
-      let mk = (16 * kk + 128) * kk + 64;
-      if (kk >= 2) {
-        const Gk = Math.floor(kk / 7) + 2;
-        mk -= (25 * Gk - 10) * Gk - 55, kk >= 7 && (mk -= 36)
-      }
-      return mk
-    }
-
-    function Dk(kk, mk) {
-      return Math.floor(uk(kk) / 8) - nk[mk[0]][kk] * ek[mk[0]][kk]
-    }
-
-    function ak(kk, mk) {
-      const Gk = mk.map((kk => 0));
-      for (const Qk of kk) {
-        const kk = Qk ^ Gk.shift();
-        Gk.push(0), mk.forEach(((mk, Qk) => Gk[Qk] ^= wk(mk, kk)))
-      }
-      return Gk
-    }
-
-    function wk(kk, mk) {
-      if (kk >>> 8 !== 0 || mk >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Gk = 0;
-      for (let Qk = 7; Qk >= 0; Qk--) Gk = Gk << 1 ^ 285 * (Gk >>> 7), Gk ^= (mk >>> Qk & 1) * kk;
-      return Gk
-    }
-
-    function Ek(kk, mk) {
+    function TV(VV) {
+      var GV, FV;
       const {
-        ecc: Gk = "L",
-        boostEcc: Jk = !1,
-        minVersion: dk = 1,
-        maxVersion: Zk = 40,
-        maskPattern: nk = -1,
-        border: ek = 1
-      } = mk || {}, gk = "string" === typeof kk ? "" === (lk = kk) ? [] : Ik(lk) ? [Lk(lk)] : Tk(lk) ? [ik(lk)] : [Pk(Sk(lk))] : Array.isArray(kk) ? [Pk(kk)] : void 0;
-      var lk;
-      if (!gk) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof kk);
-      const pk = function(kk, mk) {
-          let Gk, Qk, Hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Jk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            dk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Zk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(jk <= Hk && Hk <= Jk && Jk <= Mk) || dk < -1 || dk > 7) throw new RangeError("Invalid value");
-          for (Gk = Hk;; Gk++) {
-            const hk = 8 * Dk(Gk, mk),
-              ck = vk(kk, Gk);
-            if (ck <= hk) {
-              Qk = ck;
-              break
+        t: kV
+      } = (0, fV.D)(), iV = (0, tV.h)(null !== (GV = VV.message) && void 0 !== GV ? GV : "");
+      return null === iV ? null : kV(iV.key, {
+        name: VV.recipientName,
+        tier: null !== (FV = VV.tierLabel) && void 0 !== FV ? FV : ""
+      })
+    }
+
+    function cV(VV) {
+      let {
+        gift: GV,
+        shown: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, fV.D)(), iV = TV(GV);
+      return (0, YV.jsxs)("div", {
+        className: lV()("GiftOpeningCard", {
+          GiftOpeningCardShown: FV
+        }),
+        children: [(0, YV.jsx)("div", {
+          className: "GiftOpeningItem SmallTextBold",
+          children: AV(kV, GV.items)
+        }), null !== iV && (0, YV.jsx)("div", {
+          className: "GiftOpeningCardMessage SmallTextLight",
+          children: iV
+        }), (0, YV.jsx)("div", {
+          className: "GiftOpeningFrom SmallTextLight",
+          children: GV.senderName
+        })]
+      })
+    }
+
+    function pV(VV) {
+      let {
+        gift: GV
+      } = VV;
+      const FV = TV(GV);
+      return null === FV ? null : (0, YV.jsx)("div", {
+        className: "GiftOpeningIntroMessage SmallTextLight",
+        children: `"${FV}"`
+      })
+    }
+
+    function aV(VV) {
+      let {
+        gift: GV,
+        preview: FV,
+        analyticsValue: kV,
+        onReplay: iV,
+        onClose: lV
+      } = VV;
+      const {
+        t: IV
+      } = (0, fV.D)(), {
+        gameState: dV
+      } = (0, KV.l)(["gameState"]), LV = !FV && GV.items.cosmeticPacks.length > 0 && !(0, KV.f)(dV);
+      return (0, YV.jsxs)("div", {
+        className: "GiftOpeningButtons",
+        children: [FV && (0, YV.jsxs)(XV.d, {
+          className: "GiftOpeningButton",
+          touchPressOn: "pointerup",
+          onClick: iV,
+          children: [(0, YV.jsx)(MV.e, {
+            name: "rotate-right"
+          }), " ", IV("giftOpening:replay")]
+        }), LV && (0, YV.jsx)(XV.d, {
+          className: "GiftOpeningButton",
+          padDefaultFocus: !0,
+          touchPressOn: "pointerup",
+          onClick: () => {
+            (0, yV.reportAnalyticsClick)({
+              id: "gift.open_customise",
+              value: kV
+            }), (0, qV.f)(), lV()
+          },
+          children: IV("general:customize")
+        }), (0, YV.jsx)(XV.d, {
+          className: "GiftOpeningButton",
+          padDefaultFocus: !LV,
+          touchPressOn: "pointerup",
+          onClick: lV,
+          children: IV(FV ? "giftOpening:back" : "giftOpening:done")
+        })]
+      })
+    }
+    var BV = FV(38965);
+    const mV = {
+        1: "harp_pling",
+        2: "exp_levelup",
+        3: "trumpetFlare"
+      },
+      DV = {
+        wobble: "chestClose",
+        pop: "chestOpen",
+        sparkle: "exp_collect"
+      },
+      CV = {
+        wobble: .55,
+        pop: .8,
+        sparkle: .4,
+        sting: .7
+      };
+
+    function UV(VV, GV) {
+      return "sting" === VV ? mV[GV] : DV[VV]
+    }
+
+    function JV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      try {
+        BV.soundManager.play(UV(VV, GV), CV[VV]).rate(Math.pow(2, 2 * FV / 12))
+      } catch (kV) {
+        console.warn("[gift-opening] a sound failed to play", kV)
+      }
+    }
+    const EV = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class uV {
+      constructor(VV, GV) {
+        this.parts = VV, this.options = GV, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+      }
+      setPhase(VV) {
+        this.phase = VV, this.options.onPhase(VV)
+      }
+      at(VV, GV) {
+        this.timers.push(setTimeout(GV, VV))
+      }
+      animate(VV, GV, FV) {
+        this.animations.push(VV.animate(GV, {
+          fill: "forwards",
+          ...FV
+        }))
+      }
+      markOpened() {
+        this.opened || (this.opened = !0, this.options.onOpened())
+      }
+      arrive() {
+        const {
+          timeline: VV,
+          reducedMotion: GV
+        } = this.options, FV = GV ? [{
+          opacity: 0
+        }, {
+          opacity: 1
+        }] : [{
+          transform: "translateY(-140%) scale(0.9)",
+          opacity: 0,
+          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
+        }, {
+          transform: "translateY(0) scale(1.14, 0.86)",
+          opacity: 1,
+          offset: .68
+        }, {
+          transform: "scale(0.95, 1.07)",
+          offset: .84
+        }, {
+          transform: "none"
+        }];
+        this.animate(this.parts.body, FV, {
+          duration: GV ? 200 : VV.arriveMs,
+          fill: "none"
+        }), this.at(GV ? 200 : VV.arriveMs, (() => {
+          this.setPhase("wait")
+        }))
+      }
+      tap() {
+        switch (this.phase) {
+          case "wait":
+            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
+          case "charge":
+            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
+          case "reveal":
+          case "card":
+            return void this.skip()
+        }
+      }
+      openQuietly() {
+        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
+          opacity: 1
+        }, {
+          opacity: 0
+        }], {
+          duration: 300
+        }), this.animate(this.parts.character, [{
+          opacity: 0,
+          transform: "scale(0.95)"
+        }, {
+          opacity: 1,
+          transform: "none"
+        }], {
+          duration: 300
+        }), JV("sting", this.options.tier), this.at(300, (() => {
+          this.setPhase("done")
+        }))
+      }
+      charge() {
+        const {
+          timeline: VV,
+          tier: GV,
+          fx: FV
+        } = this.options;
+        this.setPhase("charge");
+        const kV = VV.wobbles,
+          iV = VV.burstAt,
+          lV = (VV.chargeMs - 80) / kV.length,
+          fV = [{
+            transform: "none",
+            offset: 0
+          }, {
+            transform: "scale(1.06, 0.92)",
+            offset: 80 / iV
+          }];
+        kV.forEach(((VV, FV) => {
+          const kV = 80 + FV * lV;
+          fV.push({
+            transform: `rotate(${VV}deg) translateX(${.3*VV}px)`,
+            offset: (kV + .3 * lV) / iV
+          }), fV.push({
+            transform: `rotate(${-VV}deg) translateX(${.3*-VV}px)`,
+            offset: (kV + .75 * lV) / iV
+          }), this.at(kV, (() => {
+            JV("wobble", GV, FV)
+          }))
+        })), fV.push({
+          transform: "rotate(0deg)",
+          offset: VV.chargeMs / iV
+        }), fV.push({
+          transform: "scale(1.12, 0.84)",
+          offset: (VV.chargeMs + 40) / iV
+        }), fV.push({
+          transform: "scale(1.12, 0.84)",
+          offset: 1
+        }), this.animate(this.parts.body, fV, {
+          duration: iV
+        });
+        const KV = [{
+          opacity: 0,
+          transform: "translate(-50%, -50%) scale(0.6)"
+        }];
+        kV.forEach(((VV, GV) => {
+          const FV = (GV + 1) / (kV.length + .5);
+          KV.push({
+            opacity: FV,
+            transform: `translate(-50%, -50%) scale(${.7+.5*FV})`,
+            offset: (80 + (GV + 1) * lV) / iV
+          })
+        })), KV.push({
+          opacity: 1,
+          transform: "translate(-50%, -50%) scale(1.3)"
+        }), this.animate(this.parts.seam, KV, {
+          duration: iV,
+          easing: "linear"
+        });
+        const yV = this.parts.box.querySelector(".GiftBoxCracks");
+        yV && this.animate(yV, [{
+          opacity: 0
+        }, {
+          opacity: 1
+        }], {
+          duration: iV,
+          easing: "steps(3, end)"
+        });
+        const {
+          x: IV,
+          y: dV
+        } = this.boxCentre();
+        null === FV || void 0 === FV || FV.charge(IV, dV, VV.chargeMs), this.at(iV, (() => {
+          this.burst(iV)
+        }))
+      }
+      boxCentre() {
+        const VV = this.parts.box.getBoundingClientRect();
+        return {
+          x: VV.left + VV.width / 2,
+          y: VV.top + .45 * VV.height,
+          floorY: VV.bottom
+        }
+      }
+      burst(VV) {
+        const {
+          timeline: GV,
+          tier: FV,
+          fx: kV
+        } = this.options;
+        if (this.popped) return;
+        this.popped = !0, this.markOpened();
+        const iV = GV => Math.max(0, GV - VV),
+          lV = {
+            duration: 620,
+            easing: EV
+          };
+        this.animate(this.parts.lid, [{
+          transform: "translateY(-0.36em)"
+        }, {
+          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
+          offset: .55
+        }, {
+          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
+        }], lV);
+        for (const IV of this.parts.lid.querySelectorAll(":scope > *")) this.animate(IV, [{
+          opacity: 1
+        }, {
+          opacity: 1,
+          offset: .55
+        }, {
+          opacity: 0
+        }], lV);
+        if (this.animate(this.parts.body, [{
+            transform: "scale(1.12, 0.84)"
+          }, {
+            transform: "scale(0.94, 1.1)",
+            offset: .35
+          }, {
+            transform: "none"
+          }], {
+            duration: 260,
+            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }), this.animate(this.parts.seam, [{
+            opacity: 1,
+            transform: "translate(-50%, -50%) scale(1.3)"
+          }, {
+            opacity: 0,
+            transform: "translate(-50%, -50%) scale(3)"
+          }], {
+            duration: 380,
+            easing: EV
+          }), GV.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            opacity: 0
+          }, {
+            opacity: GV.flashAlpha,
+            offset: .2
+          }, {
+            opacity: 0
+          }], {
+            duration: 320,
+            easing: "ease-out"
+          }), this.animate(this.parts.ring, [{
+            opacity: .9,
+            transform: "translate(-50%, -50%) scale(0.2)"
+          }, {
+            opacity: 0,
+            transform: "translate(-50%, -50%) scale(3.6)"
+          }], {
+            duration: 520,
+            easing: EV
+          }), this.animate(this.parts.beam, [{
+            opacity: 0,
+            transform: "translateX(-50%) scaleY(0)"
+          }, {
+            opacity: 1,
+            transform: "translateX(-50%) scaleY(1)",
+            offset: .25
+          }, {
+            opacity: 0,
+            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
+          }], {
+            duration: 900,
+            easing: EV
+          }), GV.kickPx > 0) {
+          const VV = GV.kickPx;
+          this.animate(this.parts.shake, [{
+            transform: "none"
+          }, {
+            transform: `translate(${VV}px, ${-VV}px)`
+          }, {
+            transform: `translate(${.7*-VV}px, ${.5*VV}px)`
+          }, {
+            transform: `translate(${.4*VV}px, ${.3*VV}px)`
+          }, {
+            transform: "none"
+          }], {
+            duration: 300,
+            easing: "linear",
+            fill: "none"
+          })
+        }
+        JV("pop", FV), JV("sparkle", FV, 2);
+        const {
+          x: fV,
+          y: KV,
+          floorY: yV
+        } = this.boxCentre();
+        null === kV || void 0 === kV || kV.burst(fV, KV, GV.burstParticles, yV), this.at(iV(GV.revealAt), (() => {
+          this.reveal()
+        })), this.at(iV(GV.cardAt), (() => {
+          this.setPhase("card")
+        })), this.at(iV(GV.buttonsAt), (() => {
+          this.setPhase("done")
+        }))
+      }
+      reveal() {
+        const {
+          timeline: VV,
+          tier: GV,
+          fx: FV
+        } = this.options;
+        this.setPhase("reveal"), this.animate(this.parts.character, [{
+          opacity: 0,
+          transform: "translateY(30%) scale(0.5)"
+        }, {
+          opacity: 1,
+          transform: "translateY(-4%) scale(1.08)",
+          offset: .6
+        }, {
+          opacity: 1,
+          transform: "none"
+        }], {
+          duration: 520,
+          easing: EV
+        }), this.animate(this.parts.body, [{
+          opacity: 1,
+          transform: "none"
+        }, {
+          opacity: 0,
+          transform: "translateY(25%) scale(0.85)"
+        }], {
+          duration: 420,
+          delay: 120,
+          easing: "ease-in"
+        }), JV("sting", GV), null === FV || void 0 === FV || FV.linger(this.boxCentre().x, VV.buttonsAt - VV.revealAt + 1500, VV.rain)
+      }
+      skip() {
+        var VV;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (VV = this.options.fx) || void 0 === VV || VV.clear());
+        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
+      }
+      cancelAnimations() {
+        for (const VV of this.animations) VV.cancel();
+        this.animations = []
+      }
+      clearTimers() {
+        for (const VV of this.timers) clearTimeout(VV);
+        this.timers = []
+      }
+      dispose() {
+        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+      }
+    }
+    var rV = FV(5102);
+    const ZV = {
+      2: 500,
+      3: 1200
+    };
+    const WV = {
+      1: {
+        arriveMs: 450,
+        wobbles: [5, 9],
+        chargeMs: 500,
+        hitStopMs: 80,
+        revealAt: 700,
+        cardAt: 1050,
+        buttonsAt: 2400,
+        burstParticles: 50,
+        flashAlpha: .25,
+        kickPx: 0,
+        rain: !1
+      },
+      2: {
+        arriveMs: 450,
+        wobbles: [4, 7, 11],
+        chargeMs: 720,
+        hitStopMs: 100,
+        revealAt: 950,
+        cardAt: 1300,
+        buttonsAt: 3e3,
+        burstParticles: 90,
+        flashAlpha: .35,
+        kickPx: 0,
+        rain: !1
+      },
+      3: {
+        arriveMs: 450,
+        wobbles: [4, 8, 13],
+        chargeMs: 780,
+        hitStopMs: 140,
+        revealAt: 1050,
+        cardAt: 1450,
+        buttonsAt: 3400,
+        burstParticles: 140,
+        flashAlpha: .4,
+        kickPx: 4,
+        rain: !0
+      }
+    };
+
+    function vV(VV) {
+      const GV = WV[VV];
+      return {
+        ...GV,
+        burstAt: GV.chargeMs + GV.hitStopMs
+      }
+    }
+    const SV = {
+      1: "#5ab8ff",
+      2: "#b673ff",
+      3: "#ffc83d"
+    };
+
+    function PV(VV, GV, FV) {
+      const kV = document.createElement("canvas"),
+        iV = Math.ceil(VV * GV);
+      kV.width = iV, kV.height = iV;
+      const lV = kV.getContext("2d");
+      return lV && FV(lV, iV), {
+        image: kV
+      }
+    }
+
+    function HV(VV, GV) {
+      return PV(16, GV, ((GV, FV) => {
+        GV.fillStyle = VV, GV.fillRect(.3 * FV, 0, .4 * FV, FV)
+      }))
+    }
+
+    function nV(VV, GV, FV) {
+      return PV(14, FV, ((FV, kV) => {
+        FV.fillStyle = GV, FV.fillRect(0, 0, kV, kV), FV.fillStyle = VV, FV.fillRect(0, 0, kV, .35 * kV)
+      }))
+    }
+
+    function xV(VV, GV) {
+      return PV(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, GV, ((GV, FV) => {
+        const kV = FV / 2;
+        GV.fillStyle = VV, GV.beginPath();
+        for (let VV = 0; VV < 10; VV++) {
+          const FV = VV % 2 === 0 ? kV : .45 * kV,
+            iV = -Math.PI / 2 + VV * Math.PI / 5;
+          GV.lineTo(kV + Math.cos(iV) * FV, kV + Math.sin(iV) * FV)
+        }
+        GV.closePath(), GV.fill()
+      }))
+    }
+
+    function sV(VV, GV) {
+      return PV(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, GV, ((GV, FV) => {
+        const kV = GV.createRadialGradient(FV / 2, FV / 2, 0, FV / 2, FV / 2, FV / 2);
+        kV.addColorStop(0, "rgba(255,255,255,1)"), kV.addColorStop(.25, VV), kV.addColorStop(1, "rgba(0,0,0,0)"), GV.fillStyle = kV, GV.fillRect(0, 0, FV, FV)
+      }))
+    }
+    const NV = {
+      classic: VV => [HV("#e63946", VV), HV("#ffffff", VV), HV("#ffd166", VV), HV("#2a9d8f", VV), xV("#ffd166", VV, 14)],
+      blocks: VV => [nV("#6abe30", "#8a5a33", VV), nV("#8a5a33", "#6d4426", VV), nV("#9da3a6", "#7b8083", VV), nV("#7ff3f0", "#3fb7c0", VV)],
+      sweater: VV => [sV("#ffffff", VV, 18), sV("#dff3ff", VV, 12), xV("#ffffff", VV, 12)],
+      festive: VV => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((GV => function(VV, GV) {
+        return PV(26, GV, ((GV, FV) => {
+          GV.font = `${Math.round(.8*FV)}px sans-serif`, GV.textAlign = "center", GV.textBaseline = "middle", GV.fillText(VV, FV / 2, FV / 2 + .05 * FV)
+        }))
+      }(GV, VV)))
+    };
+    const zV = {
+      classic: {
+        gravity: 1e3,
+        speed: [380, 760],
+        lifeMs: [1e3, 1500],
+        drag: .35,
+        bounce: !1,
+        flutter: !0
+      },
+      blocks: {
+        gravity: 1500,
+        speed: [320, 700],
+        lifeMs: [1100, 1500],
+        drag: .6,
+        bounce: !0,
+        flutter: !1
+      },
+      sweater: {
+        gravity: 260,
+        speed: [200, 480],
+        lifeMs: [1600, 2200],
+        drag: .2,
+        bounce: !1,
+        flutter: !1
+      },
+      festive: {
+        gravity: 900,
+        speed: [360, 700],
+        lifeMs: [1100, 1500],
+        drag: .35,
+        bounce: !1,
+        flutter: !1
+      }
+    };
+
+    function bV(VV) {
+      let [GV, FV] = VV;
+      return GV + Math.random() * (FV - GV)
+    }
+
+    function hV(VV) {
+      return VV[Math.floor(Math.random() * VV.length)]
+    }
+    class QV {
+      constructor(VV, GV) {
+        var FV, kV, iV;
+        this.canvas = VV, this.options = GV, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.PX = VV => {
+          const GV = Math.min(VV - this.lastAt, 50);
+          this.lastAt = VV, this.spawnLingering(GV), this.step(GV), this.draw();
+          const FV = VV < this.embersUntil || VV < this.rainUntil;
+          this.frame = this.particles.length > 0 || FV ? requestAnimationFrame(this.PX) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = VV.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, GV.phone ? 1.5 : 2), this.sprites = (FV = GV.wrap, kV = SV[GV.tier], iV = this.scale, {
+          burst: NV[FV](iV),
+          spark: sV(kV, iV),
+          rain: [xV("#ffc83d", iV, 16), HV("#ffc83d", iV), HV("#fff1b8", iV)]
+        }), this.resize()
+      }
+      resize() {
+        const {
+          clientWidth: VV,
+          clientHeight: GV
+        } = this.canvas;
+        this.canvas.width = Math.round(VV * this.scale), this.canvas.height = Math.round(GV * this.scale)
+      }
+      count(VV) {
+        return Math.round(this.options.phone ? VV / 2 : VV)
+      }
+      add(VV) {
+        this.particles.push({
+          motion: "fall",
+          hC: 0,
+          vy: 0,
+          gravity: 0,
+          drag: 0,
+          rotation: Math.random() * Math.PI * 2,
+          spin: 0,
+          flutterSpeed: 0,
+          fromX: VV.x,
+          fromY: VV.y,
+          toX: VV.x,
+          toY: VV.y,
+          floorY: 1 / 0,
+          additive: !1,
+          ...VV,
+          flutter: Math.random() * Math.PI * 2,
+          ageMs: 0
+        }), this.wake()
+      }
+      charge(VV, GV, FV) {
+        for (let kV = 0; kV < this.count(18 + 8 * this.options.tier); kV++) {
+          const kV = Math.random() * Math.PI * 2,
+            iV = bV([120, 240]);
+          this.add({
+            sprite: this.sprites.spark,
+            motion: "converge",
+            x: VV,
+            y: GV,
+            fromX: VV + Math.cos(kV) * iV,
+            fromY: GV + Math.sin(kV) * iV,
+            size: bV([.5, 1]),
+            lifeMs: FV * bV([.55, 1]),
+            additive: !0
+          })
+        }
+      }
+      burst(VV, GV, FV, kV) {
+        const iV = zV[this.options.wrap];
+        for (let lV = 0; lV < this.count(FV); lV++) {
+          const FV = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            lV = bV(iV.speed);
+          this.add({
+            sprite: hV(this.sprites.burst),
+            x: VV + 30 * (Math.random() - .5),
+            y: GV,
+            hC: Math.cos(FV) * lV,
+            vy: Math.sin(FV) * lV,
+            gravity: iV.gravity,
+            drag: iV.drag,
+            spin: 14 * (Math.random() - .5),
+            flutterSpeed: iV.flutter ? bV([8, 16]) : 0,
+            size: bV([.7, 1.15]),
+            lifeMs: bV(iV.lifeMs),
+            floorY: iV.bounce ? kV : 1 / 0
+          })
+        }
+        for (let lV = 0; lV < this.count(16 + 8 * this.options.tier); lV++) {
+          const FV = Math.random() * Math.PI * 2,
+            kV = bV([300, 900]);
+          this.add({
+            sprite: this.sprites.spark,
+            x: VV,
+            y: GV,
+            hC: Math.cos(FV) * kV,
+            vy: Math.sin(FV) * kV,
+            gravity: 200,
+            drag: .05,
+            size: bV([.4, .9]),
+            lifeMs: bV([350, 700]),
+            additive: !0
+          })
+        }
+      }
+      linger(VV, GV, FV) {
+        const kV = performance.now();
+        this.embersX = VV, this.embersUntil = kV + GV, this.rainUntil = FV ? kV + Math.min(GV, 1800) : 0, this.wake()
+      }
+      spawnLingering(VV) {
+        const {
+          clientWidth: GV,
+          clientHeight: FV
+        } = this.canvas, kV = performance.now(), iV = (kV < this.embersUntil ? this.count(14) : 0) + (kV < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += iV * VV / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, kV < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: hV(this.sprites.rain),
+          x: Math.random() * GV,
+          y: -20,
+          hC: 60 * (Math.random() - .5),
+          vy: bV([160, 320]),
+          gravity: 500,
+          drag: .2,
+          spin: 8 * (Math.random() - .5),
+          flutterSpeed: bV([6, 12]),
+          size: bV([.6, 1]),
+          lifeMs: 2200
+        }) : this.add({
+          sprite: this.sprites.spark,
+          motion: "float",
+          x: this.embersX + (Math.random() - .5) * Math.min(GV, 420),
+          y: FV * bV([.55, .8]),
+          hC: 20 * (Math.random() - .5),
+          vy: -bV([30, 70]),
+          drag: .6,
+          size: bV([.3, .6]),
+          lifeMs: bV([1200, 2e3]),
+          additive: !0
+        })
+      }
+      clear() {
+        var VV;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (VV = this.context) || void 0 === VV || VV.clearRect(0, 0, this.canvas.width, this.canvas.height)
+      }
+      stop() {
+        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
+      }
+      wake() {
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.PX), this.canvas.style.visibility = "visible")
+      }
+      step(VV) {
+        const GV = VV / 1e3;
+        let FV = 0;
+        for (const kV of this.particles)
+          if (kV.ageMs += VV, !(kV.ageMs >= kV.lifeMs)) {
+            if ("converge" === kV.motion) {
+              const VV = kV.ageMs / kV.lifeMs,
+                GV = VV * VV * VV;
+              kV.x = kV.fromX + (kV.toX - kV.fromX) * GV, kV.y = kV.fromY + (kV.toY - kV.fromY) * GV
+            } else {
+              const VV = Math.pow(1 - kV.drag, GV);
+              kV.hC *= VV, kV.vy = kV.vy * VV + kV.gravity * GV, kV.x += kV.hC * GV, kV.y += kV.vy * GV, kV.y > kV.floorY && kV.vy > 0 && (kV.y = kV.floorY, kV.vy *= -.35, kV.hC *= .6, kV.floorY = 1 / 0)
             }
-            if (Gk >= Jk) throw new RangeError("Data too long")
+            kV.rotation += kV.spin * GV, kV.flutter += kV.flutterSpeed * GV, this.particles[FV++] = kV
+          } this.particles.length = FV
+      }
+      draw() {
+        const VV = this.context;
+        if (VV) {
+          VV.setTransform(1, 0, 0, 1, 0, 0), VV.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const GV of this.particles) {
+            const FV = GV.ageMs / GV.lifeMs,
+              kV = "converge" === GV.motion ? .35 + .65 * FV : Math.min(1, 4 * (1 - FV)),
+              iV = GV.size,
+              lV = Math.cos(GV.rotation) * iV,
+              fV = Math.sin(GV.rotation) * iV,
+              KV = 0 === GV.flutterSpeed ? 1 : Math.cos(GV.flutter);
+            VV.globalAlpha = kV, VV.globalCompositeOperation = GV.additive ? "lighter" : "source-over", VV.setTransform(lV * KV, fV * KV, -fV, lV, GV.x * this.scale, GV.y * this.scale);
+            const {
+              image: yV
+            } = GV.sprite;
+            VV.drawImage(yV, -yV.width / 2, -yV.height / 2)
           }
-          for (const jk of [hk, ck, xk]) Zk && Qk <= 8 * Dk(Gk, jk) && (mk = jk);
-          const nk = [];
-          for (const hk of kk) {
-            Uk(hk.mode[0], 4, nk), Uk(hk.numChars, Rk(hk.mode, Gk), nk);
-            for (const kk of hk.getData()) nk.push(kk)
+          VV.globalAlpha = 1, VV.globalCompositeOperation = "source-over"
+        }
+      }
+    }
+    var VG = FV(4207),
+      GG = FV(2091),
+      FG = FV(2099),
+      kG = FV(3309);
+    var iG = FV(4576);
+    const lG = 5e3;
+
+    function fG(VV) {
+      let {
+        request: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, fV.D)(), {
+        userContext: iV
+      } = (0, eV.e)(), {
+        gift: wV,
+        preview: tV
+      } = GV, {
+        isTouchScreen: qV
+      } = (0, KV.l)(["isTouchScreen"]), AV = function(VV) {
+        var GV;
+        const FV = rV.i.find((GV => GV.id === VV));
+        return null !== (GV = null === FV || void 0 === FV ? void 0 : FV.id) && void 0 !== GV ? GV : "classic"
+      }(wV.wrap), TV = (mV = wV.gems) >= ZV[3] ? 3 : mV >= ZV[2] ? 2 : 1;
+      var mV;
+      const DV = `${AV}:t${TV}`,
+        [CV] = (0, kV.useState)((() => function(VV, GV) {
+          const [FV] = VV.cosmeticPacks;
+          let kV = null;
+          if ((0, VG.d)(VV) ? kV = "rank" : void 0 === FV && VV.premiumCurrency > 0 && (kV = "gems"), void 0 === FV) return {
+            cosmetics: GV,
+            badge: kV
+          };
+          const iV = (0, GG.c)(FV),
+            lV = void 0 === iV ? void 0 : FG.b[iV];
+          if (void 0 !== lV) return {
+            cosmetics: lV.cosmetics,
+            badge: kV
+          };
+          const fV = {
+              ...GV
+            },
+            KV = new Set;
+          for (const yV of (0, kG.k)(FV)) {
+            const [VV, GV] = yV.split("|");
+            KV.has(VV) || (KV.add(VV), fV[VV] = GV)
           }
-          const ek = 8 * Dk(Gk, mk);
-          Uk(0, Math.min(4, ek - nk.length), nk), Uk(0, (8 - nk.length % 8) % 8, nk);
-          for (let hk = 236; nk.length < ek; hk ^= 253) Uk(hk, 8, nk);
-          const gk = Array.from({
-            length: Math.ceil(nk.length / 8)
-          }, (() => 0));
-          return nk.forEach(((kk, mk) => gk[mk >>> 3] |= kk << 7 - (7 & mk))), new Xk(Gk, mk, gk, dk)
-        }(gk, Hk[Gk], dk, Zk, nk, Jk),
-        qk = function(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!mk) return kk;
-          const {
-            size: Gk
-          } = kk, hk = Gk + 2 * mk;
-          kk.size = hk, kk.data.forEach((kk => {
-            for (let Gk = 0; Gk < mk; Gk++) kk.unshift(!1), kk.push(!1)
-          }));
-          for (let Qk = 0; Qk < mk; Qk++) kk.data.unshift(Array.from({
-            length: hk
-          }, (kk => !1))), kk.data.push(Array.from({
-            length: hk
-          }, (kk => !1)));
-          const ck = Qk.Border;
-          kk.types.forEach((kk => {
-            for (let Gk = 0; Gk < mk; Gk++) kk.unshift(ck), kk.push(ck)
-          }));
-          for (let Qk = 0; Qk < mk; Qk++) kk.types.unshift(Array.from({
-            length: hk
-          }, (kk => ck))), kk.types.push(Array.from({
-            length: hk
-          }, (kk => ck)));
-          return kk
-        }({
-          version: pk.version,
-          maskPattern: pk.mask,
-          size: pk.size,
-          data: pk.modules,
-          types: pk.types
-        }, ek);
-      return mk?.invert && (qk.data = qk.data.map((kk => kk.map((kk => !kk))))), mk?.onEncoded?.(qk), qk
+          return {
+            cosmetics: fV,
+            badge: kV
+          }
+        }(wV.items, {
+          ...iV.getPlayerCosmetics()
+        }))),
+        [JV, EV] = (0, kV.useState)("arrive"),
+        [WV, PV] = (0, kV.useState)(0),
+        [HV, nV] = (0, kV.useState)(!1),
+        [xV, sV] = (0, kV.useState)(!1),
+        [NV, zV] = (0, kV.useState)(!1),
+        bV = (0, kV.useRef)(null),
+        hV = (0, kV.useRef)(null),
+        fG = {
+          box: (0, kV.useRef)(null),
+          body: (0, kV.useRef)(null),
+          lid: (0, kV.useRef)(null),
+          seam: (0, kV.useRef)(null),
+          character: (0, kV.useRef)(null),
+          ring: (0, kV.useRef)(null),
+          beam: (0, kV.useRef)(null),
+          flash: (0, kV.useRef)(null),
+          shake: (0, kV.useRef)(null),
+          canvas: (0, kV.useRef)(null)
+        };
+      (0, gV.e)("paused"), (0, kV.useEffect)((() => {
+        const VV = setTimeout((() => {
+          zV(!0)
+        }), lG);
+        return () => {
+          clearTimeout(VV)
+        }
+      }), []), (0, kV.useEffect)((() => {
+        const VV = (0, iG.e)(),
+          FV = fG.canvas.current,
+          kV = FV && !VV ? new QV(FV, {
+            wrap: AV,
+            tier: TV,
+            phone: qV
+          }) : null,
+          iV = () => {
+            null === kV || void 0 === kV || kV.resize()
+          };
+        window.addEventListener("resize", iV),
+          function(VV) {
+            for (const GV of ["wobble", "pop", "sparkle", "sting"]) BV.soundManager.preload(UV(GV, VV))
+          }(TV), EV("arrive");
+        const lV = new uV({
+          box: fG.box.current,
+          body: fG.body.current,
+          lid: fG.lid.current,
+          seam: fG.seam.current,
+          character: fG.character.current,
+          ring: fG.ring.current,
+          beam: fG.beam.current,
+          flash: fG.flash.current,
+          shake: fG.shake.current
+        }, {
+          tier: TV,
+          timeline: vV(TV),
+          reducedMotion: VV,
+          fx: kV,
+          onPhase: EV,
+          onOpened: () => {
+            var VV;
+            tV || ((0, yV.reportAnalyticsClick)({
+              id: "gift.open_anim",
+              value: DV
+            }), null === (VV = GV.onOpened) || void 0 === VV || VV.call(GV))
+          }
+        });
+        return hV.current = lV, lV.arrive(), () => {
+          window.removeEventListener("resize", iV), lV.dispose(), kV && (! function(VV) {
+            if (VV.frameMs.length < 10) return;
+            const GV = [...VV.frameMs].sort(((VV, GV) => VV - GV)),
+              FV = {
+                frames: GV.length,
+                medianFps: Math.round(1e3 / Math.max(GV[Math.floor(GV.length / 2)], 1)),
+                p95FrameMs: Math.round(GV[Math.floor(.95 * GV.length)])
+              };
+            window.giftOpeningFrames = FV, console.info("[gift-opening] frames", FV)
+          }(kV), kV.stop())
+        }
+      }), [WV]);
+      const KG = () => {
+          (0, OV.e)(GV)
+        },
+        yG = () => {
+          var VV;
+          tV || (0, yV.reportAnalyticsClick)({
+            id: "gift.open_skip",
+            value: `${DV}:${JV}`
+          }), null === (VV = hV.current) || void 0 === VV || VV.skip()
+        },
+        IG = HV || NV,
+        dG = "arrive" === JV || "wait" === JV || "charge" === JV,
+        XG = "charge" === JV || "reveal" === JV || "card" === JV || "wait" === JV && IG,
+        MG = {
+          "--gift-tier": SV[TV]
+        };
+      return (0, YV.jsx)(dV.d, {
+        className: "GiftOpeningScreen",
+        close: "done" === JV ? KG : XG ? yG : () => {},
+        togglePointerLock: !0,
+        forcePointerUnlock: !0,
+        globallyUniqueKey: "giftOpening",
+        closeOnPressBackground: !1,
+        children: (0, YV.jsxs)("div", {
+          className: lV()("GiftOpening", `GiftOpeningTier${TV}`, `GiftOpeningPhase_${JV}`),
+          style: MG,
+          ref: fG.shake,
+          children: [(0, YV.jsx)("div", {
+            className: "GiftOpeningBackdrop"
+          }), (0, YV.jsx)("div", {
+            className: "GiftOpeningRays"
+          }), (0, YV.jsxs)("div", {
+            className: "GiftOpeningStage",
+            children: [(0, YV.jsx)("div", {
+              className: "GiftOpeningBeam",
+              ref: fG.beam
+            }), (0, YV.jsxs)("div", {
+              className: "GiftOpeningCharacter",
+              ref: fG.character,
+              children: [(0, YV.jsx)(jV.b, {
+                ref: bV,
+                framing: "store",
+                owner: "other",
+                turntableFromYaw: dG ? null : IV.e.store.yaw,
+                onReady: () => {
+                  var VV, GV;
+                  null === (VV = bV.current) || void 0 === VV || VV.resetCamera(), null === (GV = bV.current) || void 0 === GV || GV.setAllCosmetics(CV.cosmetics)
+                },
+                onDrawn: () => {
+                  nV(!0)
+                },
+                onSetupFailed: () => {
+                  sV(!0)
+                }
+              }), !dG && xV && (0, YV.jsx)("div", {
+                className: "GiftOpeningHead",
+                children: (0, YV.jsx)(RV.d, {
+                  cosmetics: CV.cosmetics
+                })
+              }), CV.badge && (0, YV.jsx)("div", {
+                className: "GiftOpeningBadge",
+                children: "gems" === CV.badge ? (0, YV.jsx)(LV.l, {}) : (0, YV.jsx)(MV.e, {
+                  name: "bolt"
+                })
+              })]
+            }), (0, YV.jsx)(oV, {
+              wrap: AV,
+              className: lV()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === JV
+              }),
+              rootRef: fG.box,
+              bodyRef: fG.body,
+              lidRef: fG.lid,
+              seamRef: fG.seam
+            }), (0, YV.jsx)("div", {
+              className: "GiftOpeningRing",
+              ref: fG.ring
+            })]
+          }), (0, YV.jsx)("canvas", {
+            className: "GiftOpeningFx",
+            ref: fG.canvas
+          }), (0, YV.jsx)("div", {
+            className: "GiftOpeningFlash",
+            ref: fG.flash
+          }), dG && (0, YV.jsxs)("div", {
+            className: "GiftOpeningTitle",
+            children: [(0, YV.jsx)("div", {
+              className: "SmallTextBold",
+              children: FV("giftOpening:sentYou", {
+                name: wV.senderName
+              })
+            }), (0, YV.jsx)(pV, {
+              gift: wV
+            })]
+          }), "wait" === JV && IG && (0, YV.jsx)("div", {
+            className: "GiftOpeningHint SmallTextBold",
+            children: FV("giftOpening:tapToOpen")
+          }), (0, YV.jsx)(cV, {
+            gift: wV,
+            shown: "card" === JV || "done" === JV
+          }), "done" !== JV && (0, YV.jsx)("button", {
+            type: "button",
+            className: "GiftOpeningTap",
+            "data-pad-default-focus": !0,
+            "aria-label": FV("giftOpening:tapToOpen"),
+            onClick: () => {
+              var VV;
+              ("wait" !== JV || IG) && (null === (VV = hV.current) || void 0 === VV || VV.tap())
+            }
+          }), XG && (0, YV.jsxs)(XV.e, {
+            className: "GiftOpeningSkip",
+            onClick: yG,
+            children: [FV("giftOpening:skip"), " ", (0, YV.jsx)(MV.e, {
+              name: "arrow-right"
+            })]
+          }), "done" === JV && (0, YV.jsx)(aV, {
+            gift: wV,
+            preview: tV,
+            analyticsValue: DV,
+            onReplay: () => {
+              PV(WV + 1)
+            },
+            onClose: KG
+          })]
+        })
+      })
+    }
+  },
+  38965: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      soundManager: () => gV,
+      soundVolumes: () => RV
+    });
+    var kV = FV(13507),
+      iV = FV(7941),
+      lV = FV(13505),
+      fV = FV(38968),
+      KV = FV(39006),
+      yV = FV(27),
+      IV = FV(21),
+      dV = FV(38974),
+      XV = FV(38976),
+      MV = FV(38978),
+      LV = FV(38986),
+      jV = FV(39001);
+    const RV = {
+      gunHeadshot: .96,
+      bulletShellBounce: .18,
+      firstPersonReload: .24,
+      thirdPersonReload: .08,
+      gunShot: .4
+    };
+    class eV {
+      constructor(VV, GV) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new KV.e, this._volumeMultiplier.setMultiplierType("globalVolume", GV), this._howl = (0, fV.countDecodesAs)(new iV.Howl({
+          src: [...(0, kV.v)(VV).src],
+          pool: 15
+        }), "sound")
+      }
+      play() {
+        const VV = this._howl.play(lV.d);
+        (0, lV.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), VV);
+        const GV = {
+          stop: () => {
+            var FV;
+            return null === (FV = this.liveHowl()) || void 0 === FV || FV.stop(VV), GV
+          },
+          fade: (FV, kV, iV) => {
+            var lV;
+            return null === (lV = this.liveHowl()) || void 0 === lV || lV.fade(FV, kV, iV, VV), GV
+          },
+          rate: FV => {
+            var kV;
+            return null === (kV = this.liveHowl()) || void 0 === kV || kV.rate(FV, VV), GV
+          },
+          setRelativeVolume: FV => {
+            if (FV > 1) throw new Error("Volume should be <= 1");
+            const kV = IV.e.get("soundOnFromAd") ? FV : 0,
+              iV = this.liveHowl();
+            return iV && (0, lV.f)(iV, Math.min(1, kV * this._volumeMultiplier.getTotalMultipliedVal()), VV), GV
+          }
+        };
+        return GV
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, lV.g)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(VV) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", VV), this._howl.volume(VV)
+      }
+    }
+    const gV = new class {
+      constructor() {
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, yV.i.subscribe("appManagerUpdated|soundVolume", (VV => {
+          for (const GV of Object.values(this.stereoSounds)) GV.setGlobalVolume(VV)
+        }))
+      }
+      play(VV, GV) {
+        const FV = this.loadSound(this.stereoSounds, VV).play();
+        return FV.setRelativeVolume(GV), FV
+      }
+      preload(VV) {
+        const GV = (0, kV.n)(VV) ? [VV] : (0, kV.y)(VV);
+        if (0 === GV.length) throw new Error(`Invalid sound name ${VV} (no sound has it or starts with it)`);
+        for (const FV of GV) this.loadSound(this.stereoSounds, FV)
+      }
+      preloadAtIdle(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MV.c;
+        const FV = VV.filter((VV => !this.idlePreloads.has(VV)));
+        for (const iV of FV) this.idlePreloads.add(iV);
+        const kV = this.idlePreloadGeneration;
+        (0, XV.b)(FV, {
+          ...GV,
+          uG: () => kV !== this.idlePreloadGeneration,
+          fetchFile: VV => {
+            this.idlePreloads.delete(VV);
+            try {
+              return this.preload(VV), Promise.resolve()
+            } catch (GV) {
+              return Promise.reject(GV)
+            }
+          }
+        })
+      }
+      loadSound(VV, GV) {
+        const FV = VV[GV];
+        if (FV) return FV;
+        const iV = this.makeSound(VV, GV);
+        for (const fV of null !== (lV = (0, kV.r)(GV)) && void 0 !== lV ? lV : []) {
+          var lV;
+          VV[fV] || this.makeSound(VV, fV)
+        }
+        return iV
+      }
+      makeSound(VV, GV) {
+        (0, LV.e)(GV);
+        const FV = new eV(GV, IV.e.get("soundVolume"));
+        return VV[GV] = FV, FV
+      }
+      freeSoundsAfterGame() {
+        (0, jV.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const [VV, GV] of Object.entries(this.stereoSounds)) !dV.e.has((0, kV.j)(VV)) && GV.loaded() && (GV.unloadOnceIdle(), delete this.stereoSounds[VV])
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

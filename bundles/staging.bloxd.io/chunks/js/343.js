@@ -1,1435 +1,1127 @@
 export const id = 343;
 export const ids = [343];
 export const modules = {
-  43890: (II, LI, eI) => {
-    eI.d(LI, {
-      $c: () => fL,
-      $d: () => VI,
-      Bb: () => ee,
-      Bf: () => Ue,
-      C: () => rI,
-      Cd: () => CI,
-      Cf: () => le,
-      Cg: () => we,
-      D: () => qL,
-      Db: () => Le,
-      Dc: () => rL,
-      Dd: () => MI,
-      De: () => KA,
-      Eb: () => HL,
-      Ef: () => We,
-      F: () => TI,
-      Fc: () => EI,
-      Fd: () => OI,
-      Ff: () => se,
-      Fg: () => ze,
-      Ge: () => oe,
-      Gg: () => te,
-      H: () => XL,
-      Hb: () => SL,
-      Hc: () => RI,
-      Hd: () => ZI,
-      He: () => Be,
-      Hf: () => IA,
-      Hg: () => he,
-      Ie: () => de,
-      Kb: () => XI,
-      Kc: () => tL,
-      Kf: () => SA,
-      Kg: () => Re,
-      L: () => WI,
-      Ld: () => NI,
-      Mb: () => BI,
-      Me: () => Ye,
-      N: () => lI,
-      Nf: () => eA,
-      Ng: () => Te,
-      Ob: () => hL,
-      Oc: () => AL,
-      Og: () => ve,
-      Pb: () => PI,
-      Pd: () => vL,
-      Pe: () => He,
-      Pf: () => XA,
-      R: () => FI,
-      Rf: () => LA,
-      Sb: () => Ie,
-      Sc: () => yL,
-      Se: () => ge,
-      Td: () => fI,
-      U: () => xL,
-      Uc: () => sI,
-      Uf: () => AA,
-      V: () => HI,
-      Vf: () => aA,
-      W: () => YI,
-      Wb: () => nI,
-      Wd: () => uI,
-      We: () => qe,
-      Xc: () => GL,
-      Xd: () => JL,
-      Xe: () => Oe,
-      Zb: () => kI,
-      Zd: () => RL,
-      Ze: () => Ne,
-      Zf: () => Pe,
-      _: () => GA,
-      _b: () => bI,
-      ad: () => eL,
-      af: () => Me,
-      ag: () => Ce,
-      c: () => aI,
-      cb: () => oL,
-      cc: () => LL,
-      cd: () => UI,
-      cg: () => Je,
-      db: () => gI,
-      de: () => TL,
-      df: () => ke,
-      ec: () => cL,
-      ed: () => zI,
-      ef: () => De,
-      g: () => KI,
-      gg: () => be,
-      hb: () => bL,
-      he: () => gL,
-      hg: () => je,
-      ic: () => qI,
-      id: () => AI,
-      if: () => ie,
-      ig: () => Qe,
-      j: () => wI,
-      kb: () => kL,
-      ke: () => VL,
-      kf: () => ne,
-      lc: () => DI,
-      m: () => jI,
-      md: () => mI,
-      mf: () => xe,
-      mg: () => pe,
-      nd: () => KL,
-      nf: () => Ee,
-      o: () => Ge,
-      ob: () => tI,
-      od: () => JI,
-      oe: () => IL,
-      pb: () => PL,
-      pc: () => aL,
-      qd: () => cI,
-      qf: () => Ve,
-      qg: () => re,
-      r: () => Se,
-      rb: () => QI,
-      s: () => SI,
-      sc: () => hI,
-      sd: () => vI,
-      se: () => oI,
-      tb: () => Ae,
-      te: () => xI,
-      tf: () => fA,
-      u: () => EL,
-      ub: () => Xe,
-      ue: () => dI,
-      uf: () => me,
-      ug: () => ce,
-      vc: () => pI,
-      vd: () => ae,
-      ve: () => yI,
-      wc: () => uL,
-      xf: () => Fe,
-      y: () => YL,
-      yb: () => iI,
-      yg: () => Ze,
-      zc: () => GI,
-      zd: () => Ke,
-      ze: () => fe
+  43970: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => yV,
+      h: () => KV,
+      i: () => fV
     });
-    const AI = -2147483648,
-      XI = 12,
-      aI = 12,
-      KI = 4095,
-      SI = {
-        Lifeform: 1,
-        Throwable: 2,
-        Mesh: 3,
-        Audio: 4,
-        Item: 5
-      },
-      fI = {
-        Alive: 1,
-        Crouching: 2,
-        OnGround: 4,
-        InFluid: 8,
-        Spectating: 16,
-        AttemptingBreak: 32,
-        Aiming: 64,
-        FirstPerson: 128,
-        Replay: 256,
-        Breaking: 512,
-        CursorAim: 1024,
-        FreeCam: 2048,
-        ZoomFirstPerson: 4096,
-        JumpHeld: 8192,
-        Flying: 16384,
-        CanFly: 32768,
-        PadSneakToggled: 65536,
-        DropAhead: 131072,
-        FreeCamMoves: 262144
-      },
-      GI = {
-        None: 0,
-        Entity: 1,
-        Open: 2,
-        Close: 3,
-        Milk: 4,
-        Shear: 5,
-        Tame: 6,
-        TameWith: 7,
-        Feed: 8,
-        Ride: 9
-      },
-      uI = {
-        Off: 0,
-        Key: 1,
-        Touch: 2
-      },
-      yI = {
-        Alive: 16
-      },
-      TI = 32,
-      HI = {
-        Stored: 1,
-        Unloaded: 2,
-        ResetAll: 4
-      },
-      vI = {
-        opacity: 0,
-        zIndex: 1,
-        overlayColour: 2,
-        canAttack: 3,
-        canSee: 4,
-        interactable: 5,
-        interactionPrompt: 6,
-        showDamageAmounts: 7,
-        lockHeadToBody: 8,
-        killfeedColour: 9,
-        meshScaling: 10,
-        colorInLobbyLeaderboard: 11,
-        lobbyLeaderboardValues: 12,
-        lobbyLeaderboardTags: 13,
-        nameTagInfo: 14,
-        hasPriorityNametag: 15,
-        alwaysInInterest: 16,
-        multilineTextBox: 17,
-        ranks: 18,
-        nameColour: 19,
-        hideNameSeed: 20,
-        _leaderboardAround: 21,
-        _invincible: 22,
-        _isAlive: 23,
-        _invisibleEffect: 24,
-        _glowingEffect: 25,
-        _armourReductionSum: 26,
-        _protectionEnchantSum: 27,
-        _receivingDamageMultiplier: 28
-      },
-      cI = 4294967295,
-      JI = 0,
-      BI = 4294967295,
-      hI = 4,
-      pI = 123,
-      zI = -2147483648,
-      dI = {
-        Off: 0,
-        All: 1,
-        Filter: 2
-      },
-      CI = 51,
-      wI = 5,
-      mI = 4294967295,
-      UI = 4294967295,
-      sI = 128,
-      WI = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
-      FI = 16,
-      lI = 255,
-      nI = {
-        Off: 0,
-        On: 1,
-        Keep: 2
-      },
-      DI = {
-        AltVeto: 1,
-        AltAction: 2,
-        Click: 3,
-        ChangeBlock: 4,
-        DropItem: 5,
-        Tick: 6,
-        Message: 7,
-        Create: 8,
-        Director: 11
-      },
-      OI = {
-        Hotbar: 256,
-        Drop: 257
-      },
-      MI = {
-        Down: 1,
-        Next: 2,
-        Stack: 4,
-        Repeat: 8
-      },
-      NI = {
-        Rate: 0,
-        Gyro: 1
-      },
-      ZI = {
-        Active: 1,
-        JumpHeld: 2,
-        JumpPressed: 4,
-        Running: 8,
-        SprintHeld: 16,
-        SneakHeld: 32,
-        SneakHoldMode: 64,
-        Peek: 128,
-        EndToggle: 256
-      },
-      jI = {
-        Prevent: 0,
-        Allow: 1,
-        PreventPlacement: 2
-      },
-      QI = {
-        None: 0,
-        Pose: 1,
-        FaceMovement: 2,
-        FaceCamera: 3,
-        FaceCursor: 4
-      },
-      iI = {
-        LookPointed: 1,
-        Held: 2
-      },
-      VI = 3,
-      EI = {
-        Synced: 0,
-        ChestOpened: 1,
-        ChestClosed: 2,
-        ChestRefreshed: 3,
-        EnchantingTable: 4,
-        HotbarRequest: 5,
-        Scrolled: 6,
-        NumberKey: 7,
-        DropRequested: 8
-      },
-      xI = {
-        ToggleMenu: 0,
-        EditBoard: 1,
-        EditCodeBlock: 2,
-        ViewCodeBlock: 3,
-        EditCustomLobbyBlock: 4,
-        OpenIronChest: 5,
-        EditNameTag: 6,
-        EditBook: 7,
-        CantChangeBlock: 8,
-        MiddleBarStart: 9,
-        MiddleBarStop: 10,
-        AimingOverlay: 11,
-        BottomMessage: 12,
-        Hitmarker: 13,
-        ShotsLeft: 14,
-        Crosshair: 15,
-        ChargeStage: 16,
-        EmoteWheelClose: 17,
-        BlockMined: 18
-      },
-      YI = {
-        Alt: 1,
-        Up: 2,
-        HasPos: 4,
-        AttackOnly: 8
-      },
-      rI = {
-        Solid: 1,
-        Fluid: 2,
-        PlaceOver: 4
-      },
-      RI = {
-        Stackable: 1
-      },
-      qI = {
-        granule: 1,
-        wood: 2,
-        rock: 3,
-        cuttable: 4
-      },
-      tI = {
-        Detail: 1,
-        RoomForOne: 2
-      },
-      gI = {
-        HaveIngredients: 1,
-        Listed: 2
-      },
-      PI = {
-        HasOpts: 1
-      },
-      bI = {
-        Flat: 0,
-        Chevrons: 1,
-        FurnaceFire: 2,
-        FlatOpaque: 3,
-        FlatOnTop: 4
-      },
-      kI = {
-        Up: 1,
-        Down: 2
-      },
-      oI = {
-        TwoD: 1,
-        Loop: 2
-      },
-      IL = {
-        StopAfter: 1
-      },
-      LL = {
-        Anchor: 1,
-        Visible: 2,
-        UvOffset: 4,
-        Visibility: 8,
-        Scale: 16
-      },
-      eL = {
-        Pose: 1,
-        Visible: 2,
-        Clip: 4,
-        Perch: 8,
-        Opacity: 16
-      },
-      AL = 255,
-      XL = 65535,
-      aL = 255,
-      KL = 65535,
-      SL = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
-      fL = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
-      GL = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
-      uL = {
-        Bytes: 16,
-        Hidden: 2147483648,
-        Max: 262144
-      },
-      yL = 4294967295,
-      TL = 4294967295,
-      HL = 255,
-      vL = {
-        PresetNone: 65535,
-        HasBox: 1,
-        Anchored: 1,
-        Local: 2,
-        MaxOpts: 4096,
-        MaxBurst: 2e3,
-        MaxPoints: 512,
-        PointBytes: 16,
-        MaxKey: 1073741823,
-        MaxLiveKeys: 256
-      },
-      cL = {
-        critical: 123
-      },
-      JL = 4294967295,
-      BL = {
-        BYTES: 4,
-        gy: (II, LI) => II.getUint32(LI + 0, !0)
-      },
-      hL = {
-        BYTES: 12,
-        serverId: (II, LI) => II.getInt32(LI + 0, !0),
-        index: (II, LI) => II.getUint32(LI + 4, !0),
-        kind: (II, LI) => II.getUint16(LI + 8, !0)
-      },
-      pL = {
-        BYTES: 20,
-        pos: (II, LI, eI) => II.getInt32(LI + 0 + 4 * eI, !0),
-        actual: (II, LI) => II.getUint32(LI + 12, !0),
-        dataLen: (II, LI) => II.getUint32(LI + 16, !0)
-      },
-      zL = {
-        BYTES: 20,
-        what: (II, LI) => II.getUint8(LI + 0),
-        value: (II, LI) => II.getInt16(LI + 2, !0),
-        pos: (II, LI, eI) => II.getInt32(LI + 4 + 4 * eI, !0),
-        block: (II, LI) => II.getUint32(LI + 16, !0)
-      },
-      dL = {
-        BYTES: 4,
-        item: (II, LI) => II.getUint16(LI + 0, !0),
-        slot: (II, LI) => II.getUint8(LI + 2)
-      },
-      CL = {
-        BYTES: 16,
-        target: (II, LI) => II.getInt32(LI + 0, !0),
-        damage: (II, LI) => II.getFloat32(LI + 4, !0),
-        distance: (II, LI) => II.getFloat32(LI + 8, !0),
-        crit: (II, LI) => II.getUint8(LI + 12)
-      },
-      wL = {
-        BYTES: 4,
-        slot: (II, LI) => II.getUint16(LI + 0, !0)
-      },
-      mL = {
-        BYTES: 20,
-        what: (II, LI) => II.getUint8(LI + 0),
-        value: (II, LI) => II.getInt16(LI + 2, !0),
-        pos: (II, LI, eI) => II.getInt32(LI + 4 + 4 * eI, !0),
-        block: (II, LI) => II.getUint32(LI + 16, !0)
-      },
-      UL = {
-        BYTES: 12,
-        serverId: (II, LI) => II.getInt32(LI + 0, !0),
-        index: (II, LI) => II.getUint32(LI + 4, !0),
-        what: (II, LI) => II.getUint16(LI + 8, !0)
-      },
-      sL = {
-        BYTES: 24,
-        cx: (II, LI) => II.getInt32(LI + 0, !0),
-        cy: (II, LI) => II.getInt32(LI + 4, !0),
-        cz: (II, LI) => II.getInt32(LI + 8, !0),
-        slot: (II, LI) => II.getUint32(LI + 12, !0),
-        generation: (II, LI) => II.getUint32(LI + 16, !0),
-        flags: (II, LI) => II.getUint32(LI + 20, !0)
-      },
-      WL = {
-        BYTES: 44,
-        pos: (II, LI, eI) => II.getFloat64(LI + 0 + 8 * eI, !0),
-        sound: (II, LI) => II.getUint16(LI + 24, !0),
-        flags: (II, LI) => II.getUint16(LI + 26, !0),
-        handle: (II, LI) => II.getUint32(LI + 28, !0),
-        volume: (II, LI) => II.getFloat32(LI + 32, !0),
-        rate: (II, LI) => II.getFloat32(LI + 36, !0),
-        refDist: (II, LI) => II.getFloat32(LI + 40, !0)
-      },
-      FL = {
-        BYTES: 28,
-        pos: (II, LI, eI) => II.getFloat64(LI + 0 + 8 * eI, !0),
-        handle: (II, LI) => II.getUint32(LI + 24, !0)
-      },
-      lL = {
-        BYTES: 16,
-        handle: (II, LI) => II.getUint32(LI + 0, !0),
-        volume: (II, LI) => II.getFloat32(LI + 4, !0),
-        rate: (II, LI) => II.getFloat32(LI + 8, !0),
-        refDist: (II, LI) => II.getFloat32(LI + 12, !0)
-      },
-      nL = {
-        BYTES: 12,
-        handle: (II, LI) => II.getUint32(LI + 0, !0),
-        to: (II, LI) => II.getFloat32(LI + 4, !0),
-        ms: (II, LI) => II.getUint16(LI + 8, !0),
-        flags: (II, LI) => II.getUint16(LI + 10, !0)
-      },
-      DL = {
-        BYTES: 4,
-        handle: (II, LI) => II.getUint32(LI + 0, !0)
-      },
-      OL = {
-        BYTES: 8,
-        reason: (II, LI) => II.getUint8(LI + 0),
-        code: (II, LI) => II.getUint8(LI + 1),
-        version: (II, LI) => II.getUint32(LI + 4, !0)
-      },
-      ML = {
-        BYTES: 4,
-        key: (II, LI) => II.getUint8(LI + 0),
-        tag: (II, LI) => II.getUint8(LI + 1)
-      },
-      NL = {
-        BYTES: 16,
-        save: (II, LI) => II.getUint32(LI + 0, !0),
-        index: (II, LI) => II.getUint32(LI + 4, !0),
-        ptr: (II, LI) => II.getUint32(LI + 8, !0),
-        len: (II, LI) => II.getUint32(LI + 12, !0)
-      },
-      ZL = {
-        BYTES: 16,
-        save: (II, LI) => II.getUint32(LI + 0, !0),
-        kind: (II, LI) => II.getUint8(LI + 4),
-        parts: (II, LI) => II.getUint32(LI + 8, !0),
-        bytes: (II, LI) => II.getUint32(LI + 12, !0)
-      },
-      jL = {
-        BYTES: 4,
-        totalTicks: (II, LI) => II.getUint32(LI + 0, !0)
-      },
-      QL = {
-        BYTES: 24,
-        what: (II, LI) => II.getUint8(LI + 0),
-        int: (II, LI) => II.getInt32(LI + 4, !0),
-        x: (II, LI) => II.getFloat64(LI + 8, !0),
-        y: (II, LI) => II.getFloat64(LI + 16, !0)
-      },
-      iL = {
-        BYTES: 8,
-        what: (II, LI) => II.getUint8(LI + 0),
-        kind: (II, LI) => II.getUint8(LI + 1),
-        save: (II, LI) => II.getUint32(LI + 4, !0)
-      },
-      VL = {
-        BYTES: 4,
-        Xy: (II, LI) => II.getUint16(LI + 0, !0)
-      },
-      EL = {
-        BYTES: 360,
-        eye: (II, LI, eI) => II.getFloat64(LI + 0 + 8 * eI, !0),
-        localPos: (II, LI, eI) => II.getFloat64(LI + 24 + 8 * eI, !0),
-        SLI: (II, LI, eI) => II.getFloat64(LI + 48 + 8 * eI, !0),
-        viewProj: (II, LI, eI) => II.getFloat32(LI + 72 + 4 * eI, !0),
-        origin: (II, LI, eI) => II.getInt32(LI + 136 + 4 * eI, !0),
-        heading: (II, LI) => II.getFloat32(LI + 148, !0),
-        pitch: (II, LI) => II.getFloat32(LI + 152, !0),
-        tanHalfFovX: (II, LI) => II.getFloat32(LI + 156, !0),
-        tanHalfFovY: (II, LI) => II.getFloat32(LI + 160, !0),
-        viewportCss: (II, LI, eI) => II.getFloat32(LI + 164 + 4 * eI, !0),
-        localVel: (II, LI, eI) => II.getFloat32(LI + 172 + 4 * eI, !0),
-        actionDir: (II, LI, eI) => II.getFloat32(LI + 184 + 4 * eI, !0),
-        localId: (II, LI) => II.getInt32(LI + 196, !0),
-        playerFlags: (II, LI) => II.getUint32(LI + 200, !0),
-        targetBlock: (II, LI, eI) => II.getInt32(LI + 204 + 4 * eI, !0),
-        targetAdjacent: (II, LI, eI) => II.getInt32(LI + 216 + 4 * eI, !0),
-        targetBlockId: (II, LI) => II.getUint32(LI + 228, !0),
-        targetNormal: (II, LI, eI) => II.getInt8(LI + 232 + 1 * eI),
-        targetFlags: (II, LI) => II.getUint8(LI + 235),
-        pickedEntity: (II, LI) => II.getInt32(LI + 236, !0),
-        breakingPos: (II, LI, eI) => II.getInt32(LI + 240 + 4 * eI, !0),
-        breakingProgress: (II, LI) => II.getFloat32(LI + 252, !0),
-        vF: (II, LI) => II.getUint16(LI + 256, !0),
-        selectedSlot: (II, LI) => II.getUint8(LI + 258),
-        heldFlags: (II, LI) => II.getUint8(LI + 259),
-        heldAttrVersion: (II, LI) => II.getUint32(LI + 260, !0),
-        inventoryVersion: (II, LI) => II.getUint32(LI + 264, !0),
-        effectsVersion: (II, LI) => II.getUint32(LI + 268, !0),
-        entitiesVersion: (II, LI) => II.getUint32(LI + 272, !0),
-        entRenderPtr: (II, LI) => II.getUint32(LI + 276, !0),
-        entCapacity: (II, LI) => II.getUint32(LI + 280, !0),
-        frameMs: (II, LI) => II.getFloat32(LI + 284, !0),
-        fps: (II, LI) => II.getFloat32(LI + 288, !0),
-        entVisPtr: (II, LI) => II.getUint32(LI + 292, !0),
-        momentumFrac: (II, LI) => II.getFloat32(LI + 296, !0),
-        chunkSlotsPtr: (II, LI) => II.getUint32(LI + 300, !0),
-        chunkSlotsLen: (II, LI) => II.getUint32(LI + 304, !0),
-        walkThroughPtr: (II, LI) => II.getUint32(LI + 308, !0),
-        walkThroughLen: (II, LI) => II.getUint32(LI + 312, !0),
-        audioViewPtr: (II, LI) => II.getUint32(LI + 316, !0),
-        inventoryViewPtr: (II, LI) => II.getUint32(LI + 320, !0),
-        eventOverflowGen: (II, LI) => II.getUint32(LI + 324, !0),
-        eventOverflowMask: (II, LI) => II.getUint32(LI + 328, !0),
-        promptEntity: (II, LI) => II.getInt32(LI + 332, !0),
-        replayViewPtr: (II, LI) => II.getUint32(LI + 336, !0),
-        slotIcon: (II, LI) => II.getUint32(LI + 340, !0),
-        localDeaths: (II, LI) => II.getUint32(LI + 344, !0),
-        cameraFar: (II, LI) => II.getFloat32(LI + 348, !0),
-        gliderBoostFuel: (II, LI) => II.getUint32(LI + 352, !0),
-        interactLabel: (II, LI) => II.getUint16(LI + 356, !0),
-        interactIcon: (II, LI) => II.getUint16(LI + 358, !0)
-      },
-      xL = {
-        BYTES: 16,
-        voxelsPtr: (II, LI) => II.getUint32(LI + 0, !0),
-        version: (II, LI) => II.getUint32(LI + 4, !0),
-        generation: (II, LI) => II.getUint32(LI + 8, !0),
-        held: (II, LI) => II.getUint32(LI + 12, !0)
-      },
-      YL = {
-        BYTES: 64,
-        listener: (II, LI, eI) => II.getFloat64(LI + 0 + 8 * eI, !0),
-        forward: (II, LI, eI) => II.getFloat32(LI + 24 + 4 * eI, !0),
-        up: (II, LI, eI) => II.getFloat32(LI + 36 + 4 * eI, !0),
-        dropped: (II, LI) => II.getUint32(LI + 48, !0),
-        unfollowed: (II, LI) => II.getUint32(LI + 52, !0),
-        underwater: (II, LI) => II.getUint32(LI + 56, !0),
-        waterNear: (II, LI) => II.getUint32(LI + 60, !0)
-      },
-      rL = {
-        BYTES: 8,
-        item: (II, LI) => II.getUint16(LI + 0, !0),
-        amount: (II, LI) => II.getUint16(LI + 2, !0),
-        attrVersion: (II, LI) => II.getUint32(LI + 4, !0)
-      },
-      RL = {
-        BYTES: 76,
-        version: (II, LI) => II.getUint32(LI + 0, !0),
-        state: (II, LI) => II.getUint8(LI + 4),
-        cameraMode: (II, LI) => II.getUint8(LI + 5),
-        gy: (II, LI) => II.getUint32(LI + 8, !0),
-        totalTicks: (II, LI) => II.getUint32(LI + 12, !0),
-        speed: (II, LI) => II.getFloat32(LI + 16, !0),
-        markIn: (II, LI) => II.getUint32(LI + 20, !0),
-        markOut: (II, LI) => II.getUint32(LI + 24, !0),
-        editVersion: (II, LI) => II.getUint32(LI + 28, !0),
-        drops: (II, LI, eI) => II.getUint32(LI + 32 + 4 * eI, !0)
-      },
-      qL = {
-        BYTES: 6,
-        flags: (II, LI) => II.getUint8(LI + 0),
-        harvestType: (II, LI) => II.getUint8(LI + 1),
-        harvestLevel: (II, LI) => II.getUint8(LI + 2),
-        attachedTop: (II, LI) => II.getUint16(LI + 4, !0)
-      },
-      tL = {
-        BYTES: 3,
-        flags: (II, LI) => II.getUint8(LI + 0),
-        harvests: (II, LI) => II.getUint8(LI + 1),
-        level: (II, LI) => II.getUint8(LI + 2)
-      },
-      gL = {
-        BYTES: 12,
-        item: (II, LI) => II.getUint32(LI + 0, !0),
-        amount: (II, LI) => II.getFloat64(LI + 4, !0)
-      },
-      PL = {
-        BYTES: 16,
-        recipes: (II, LI) => II.getUint32(LI + 0, !0),
-        ingredients: (II, LI) => II.getUint32(LI + 4, !0),
-        craftAllTimes: (II, LI) => II.getUint32(LI + 8, !0),
-        flags: (II, LI) => II.getUint32(LI + 12, !0)
-      },
-      bL = {
-        BYTES: 10,
-        item: (II, LI) => II.getUint16(LI + 0, !0),
-        recipe: (II, LI) => II.getUint16(LI + 2, !0),
-        produces: (II, LI) => II.getUint16(LI + 4, !0),
-        requires: (II, LI) => II.getUint16(LI + 6, !0),
-        flags: (II, LI) => II.getUint8(LI + 8)
-      },
-      kL = {
-        BYTES: 4,
-        amount: (II, LI) => II.getUint16(LI + 0, !0),
-        items: (II, LI) => II.getUint16(LI + 2, !0)
-      },
-      oL = {
-        BYTES: 8,
-        amount: (II, LI) => II.getUint32(LI + 0, !0),
-        item: (II, LI) => II.getUint16(LI + 4, !0),
-        from: (II, LI) => II.getUint16(LI + 6, !0)
-      },
-      Ie = {
-        BYTES: 16,
-        serverId: (II, LI) => II.getInt32(LI + 0, !0),
-        len: (II, LI) => II.getUint32(LI + 4, !0),
-        kind: (II, LI) => II.getUint16(LI + 8, !0),
-        variation: (II, LI) => II.getUint16(LI + 10, !0),
-        pose: (II, LI) => II.getUint8(LI + 12),
-        meta: (II, LI) => II.getUint8(LI + 13),
-        mesh: (II, LI) => II.getUint8(LI + 14),
-        flags: (II, LI) => II.getUint8(LI + 15)
-      },
-      Le = {
-        BYTES: 104,
-        terrainOpaque: (II, LI) => II.getUint32(LI + 0, !0),
-        terrainTransparent: (II, LI) => II.getUint32(LI + 4, !0),
-        terrainPack: (II, LI) => II.getUint32(LI + 8, !0),
-        earthSky: (II, LI) => II.getUint32(LI + 12, !0),
-        skyMeshes: (II, LI) => II.getUint32(LI + 16, !0),
-        regular: (II, LI) => II.getUint32(LI + 20, !0),
-        thin: (II, LI) => II.getUint32(LI + 24, !0),
-        line: (II, LI) => II.getUint32(LI + 28, !0),
-        text: (II, LI) => II.getUint32(LI + 32, !0),
-        particles: (II, LI) => II.getUint32(LI + 36, !0),
-        terrainParts: (II, LI) => II.getUint32(LI + 40, !0),
-        terrainCompiling: (II, LI) => II.getUint32(LI + 44, !0),
-        ringCopiesMax: (II, LI) => II.getUint32(LI + 48, !0),
-        ringBusyWrites: (II, LI) => II.getUint32(LI + 52, !0),
-        glCalls: (II, LI) => II.getUint32(LI + 56, !0),
-        glDraws: (II, LI) => II.getUint32(LI + 60, !0),
-        glBufferBinds: (II, LI) => II.getUint32(LI + 64, !0),
-        glRangeBinds: (II, LI) => II.getUint32(LI + 68, !0),
-        glAttributes: (II, LI) => II.getUint32(LI + 72, !0),
-        glUniforms: (II, LI) => II.getUint32(LI + 76, !0),
-        glBufferWrites: (II, LI) => II.getUint32(LI + 80, !0),
-        glBufferBytes: (II, LI) => II.getUint32(LI + 84, !0),
-        glTextureUploads: (II, LI) => II.getUint32(LI + 88, !0),
-        glTextureBytes: (II, LI) => II.getUint32(LI + 92, !0),
-        glPrograms: (II, LI) => II.getUint32(LI + 96, !0),
-        glTextureBinds: (II, LI) => II.getUint32(LI + 100, !0)
-      },
-      ee = {
-        BYTES: 16,
-        fov: (II, LI) => II.getFloat32(LI + 0, !0),
-        baseFov: (II, LI) => II.getFloat32(LI + 4, !0),
-        aspect: (II, LI) => II.getFloat32(LI + 8, !0),
-        bodyHeading: (II, LI) => II.getFloat32(LI + 12, !0)
-      },
-      Ae = {
-        BYTES: 32,
-        eye: (II, LI, eI) => II.getFloat64(LI + 0 + 8 * eI, !0),
-        heading: (II, LI) => II.getFloat32(LI + 24, !0),
-        pitch: (II, LI) => II.getFloat32(LI + 28, !0)
-      },
-      Xe = {
-        BYTES: 56,
-        feet: (II, LI, eI) => II.getFloat64(LI + 0 + 8 * eI, !0),
-        eyeHeight: (II, LI) => II.getFloat32(LI + 24, !0),
-        heading: (II, LI) => II.getFloat32(LI + 28, !0),
-        headingIsDrawn: (II, LI) => II.getUint32(LI + 32, !0),
-        pitch: (II, LI) => II.getFloat32(LI + 36, !0),
-        lookHeading: (II, LI) => II.getFloat32(LI + 40, !0),
-        armourWorn: (II, LI) => II.getUint32(LI + 44, !0),
-        opacity: (II, LI) => II.getFloat32(LI + 48, !0)
-      },
-      ae = 32,
-      Ke = 63,
-      Se = {
-        TickEnd: 32,
-        EntitySpawned: 33,
-        EntityDespawned: 34,
-        ChangeBlockFail: 39,
-        ChangeBlockFailEnd: 46,
-        InventoryEvent: 48,
-        HeldItemChanged: 49,
-        ShotDamage: 50,
-        EnchantOffer: 51,
-        UiEvent: 52,
-        EntityInfoChanged: 53,
-        ChunkSlot: 55,
-        PlaySound: 40,
-        SoundPos: 41,
-        SoundSet: 42,
-        SoundFade: 43,
-        SoundStop: 44,
-        SoundReset: 45,
-        ReplayFailed: 56,
-        ReplayOption: 57,
-        ReplayFilePart: 58,
-        ReplayFileReady: 59,
-        ReplayOpened: 60,
-        ReplayUiEvent: 61,
-        RecorderEvent: 62
-      };
+    var kV = FV(43974),
+      iV = FV(7861),
+      lV = FV(43977);
 
-    function fe(II, LI, eI, AI, XI) {
-      var aI, KI, SI, fI, GI, uI, yI, TI, HI, vI, cI, JI, BI, hI, pI, zI, dI, CI, wI, mI, UI, sI, WI, FI, lI;
-      switch (II) {
-        case 32:
-          return 4 === AI && (null === (aI = XI.tickEnd) || void 0 === aI || aI.call(XI, BL.gy(LI, eI)), !0);
-        case 33:
-          return 12 === AI && (null === (KI = XI.entitySpawned) || void 0 === KI || KI.call(XI, hL.serverId(LI, eI), hL.index(LI, eI), hL.kind(LI, eI)), !0);
-        case 34:
-          return 12 === AI && (null === (SI = XI.entityDespawned) || void 0 === SI || SI.call(XI, hL.serverId(LI, eI), hL.index(LI, eI), hL.kind(LI, eI)), !0);
-        case 39:
-          return !(AI < 20) && (null === (fI = XI.changeBlockFail) || void 0 === fI || fI.call(XI, pL.pos(LI, eI, 0), pL.pos(LI, eI, 1), pL.pos(LI, eI, 2), pL.actual(LI, eI), pL.dataLen(LI, eI), eI + 20, AI - 20), !0);
-        case 46:
-          return 0 === AI && (null === (GI = XI.changeBlockFailEnd) || void 0 === GI || GI.call(XI), !0);
-        case 48:
-          return 20 === AI && (null === (uI = XI.inventoryEvent) || void 0 === uI || uI.call(XI, zL.what(LI, eI), zL.value(LI, eI), zL.pos(LI, eI, 0), zL.pos(LI, eI, 1), zL.pos(LI, eI, 2), zL.block(LI, eI)), !0);
-        case 49:
-          return 4 === AI && (null === (yI = XI.heldItemChanged) || void 0 === yI || yI.call(XI, dL.item(LI, eI), dL.slot(LI, eI)), !0);
-        case 50:
-          return 16 === AI && (null === (TI = XI.shotDamage) || void 0 === TI || TI.call(XI, CL.target(LI, eI), CL.damage(LI, eI), CL.distance(LI, eI), CL.crit(LI, eI)), !0);
-        case 51:
-          return !(AI < 4) && (null === (HI = XI.enchantOffer) || void 0 === HI || HI.call(XI, wL.slot(LI, eI), eI + 4, AI - 4), !0);
-        case 52:
-          return !(AI < 20) && (null === (vI = XI.uiEvent) || void 0 === vI || vI.call(XI, mL.what(LI, eI), mL.value(LI, eI), mL.pos(LI, eI, 0), mL.pos(LI, eI, 1), mL.pos(LI, eI, 2), mL.block(LI, eI), eI + 20, AI - 20), !0);
-        case 53:
-          return 12 === AI && (null === (cI = XI.entityInfoChanged) || void 0 === cI || cI.call(XI, UL.serverId(LI, eI), UL.index(LI, eI), UL.what(LI, eI)), !0);
-        case 55:
-          return 24 === AI && (null === (JI = XI.chunkSlot) || void 0 === JI || JI.call(XI, sL.cx(LI, eI), sL.cy(LI, eI), sL.cz(LI, eI), sL.slot(LI, eI), sL.generation(LI, eI), sL.flags(LI, eI)), !0);
-        case 40:
-          return 44 === AI && (null === (BI = XI.playSound) || void 0 === BI || BI.call(XI, WL.pos(LI, eI, 0), WL.pos(LI, eI, 1), WL.pos(LI, eI, 2), WL.sound(LI, eI), WL.flags(LI, eI), WL.handle(LI, eI), WL.volume(LI, eI), WL.rate(LI, eI), WL.refDist(LI, eI)), !0);
-        case 41:
-          return 28 === AI && (null === (hI = XI.soundPos) || void 0 === hI || hI.call(XI, FL.pos(LI, eI, 0), FL.pos(LI, eI, 1), FL.pos(LI, eI, 2), FL.handle(LI, eI)), !0);
-        case 42:
-          return 16 === AI && (null === (pI = XI.soundSet) || void 0 === pI || pI.call(XI, lL.handle(LI, eI), lL.volume(LI, eI), lL.rate(LI, eI), lL.refDist(LI, eI)), !0);
-        case 43:
-          return 12 === AI && (null === (zI = XI.soundFade) || void 0 === zI || zI.call(XI, nL.handle(LI, eI), nL.to(LI, eI), nL.ms(LI, eI), nL.flags(LI, eI)), !0);
-        case 44:
-          return 4 === AI && (null === (dI = XI.soundStop) || void 0 === dI || dI.call(XI, DL.handle(LI, eI)), !0);
-        case 45:
-          return 0 === AI && (null === (CI = XI.soundReset) || void 0 === CI || CI.call(XI), !0);
-        case 56:
-          return 8 === AI && (null === (wI = XI.replayFailed) || void 0 === wI || wI.call(XI, OL.reason(LI, eI), OL.code(LI, eI), OL.version(LI, eI)), !0);
-        case 57:
-          return !(AI < 4) && (null === (mI = XI.replayOption) || void 0 === mI || mI.call(XI, ML.key(LI, eI), ML.tag(LI, eI), eI + 4, AI - 4), !0);
-        case 58:
-          return 16 === AI && (null === (UI = XI.replayFilePart) || void 0 === UI || UI.call(XI, NL.save(LI, eI), NL.index(LI, eI), NL.ptr(LI, eI), NL.len(LI, eI)), !0);
-        case 59:
-          return 16 === AI && (null === (sI = XI.replayFileReady) || void 0 === sI || sI.call(XI, ZL.save(LI, eI), ZL.kind(LI, eI), ZL.parts(LI, eI), ZL.bytes(LI, eI)), !0);
-        case 60:
-          return !(AI < 4) && (null === (WI = XI.replayOpened) || void 0 === WI || WI.call(XI, jL.totalTicks(LI, eI), eI + 4, AI - 4), !0);
-        case 61:
-          return !(AI < 24) && (null === (FI = XI.replayUiEvent) || void 0 === FI || FI.call(XI, QL.what(LI, eI), QL.int(LI, eI), QL.x(LI, eI), QL.y(LI, eI), eI + 24, AI - 24), !0);
-        case 62:
-          return 8 === AI && (null === (lI = XI.recorderEvent) || void 0 === lI || lI.call(XI, iL.what(LI, eI), iL.kind(LI, eI), iL.save(LI, eI)), !0);
+    function fV(VV) {
+      return VV.payloadKind === iV.vc.Msgpack ? (0, kV.e)(VV.payload) : void 0
+    }
+
+    function KV(VV, GV) {
+      if (GV.payloadKind === iV.vc.Bytes || GV.payloadKind === iV.vc.MsgpackBin) return (0, lV.b)(VV, GV.payload)
+    }
+
+    function yV(VV) {
+      return null !== VV && "object" === typeof VV
+    }
+  },
+  43980: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => XV,
+      i: () => MV,
+      l: () => LV,
+      o: () => dV,
+      s: () => eV
+    });
+    var kV = FV(7861),
+      iV = FV(41782);
+    const lV = new Map,
+      fV = new Set,
+      KV = new Set;
+    let yV = 0,
+      IV = 0;
+
+    function dV(VV, GV) {
+      let FV = lV.get(VV);
+      return FV || (FV = new Set, lV.set(VV, FV)), FV.add(GV), () => {
+        FV.delete(GV)
+      }
+    }
+
+    function XV() {
+      return 0 !== yV
+    }
+
+    function MV(VV) {
+      return fV.add(VV), () => {
+        fV.delete(VV)
+      }
+    }
+
+    function LV(VV) {
+      return KV.add(VV), () => {
+        KV.delete(VV)
+      }
+    }
+    const jV = "A raw message listener threw";
+
+    function RV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fV;
+      for (const kV of GV) try {
+        kV()
+      } catch (FV) {
+        VV ? (0, iV.p)(FV, jV) : console.error(jV, FV)
+      }
+    }
+    const eV = {
+      fire: function(VV) {
+        if ("connection" === VV.type) {
+          const GV = VV.phase === kV.P.Activated && VV.conn !== yV && VV.conn > IV,
+            FV = (VV.phase === kV.P.Left || VV.phase === kV.P.Closed) && VV.conn === yV;
+          return void(GV || FV ? (yV = GV ? VV.conn : 0, RV(!0)) : VV.phase === kV.P.Resumed && 0 !== yV && VV.conn > IV && (yV = VV.conn, RV(!0, KV)))
+        }
+        const GV = lV.get(VV.Nd);
+        if (GV && VV.conn === yV && 0 !== yV)
+          for (const kV of GV) try {
+            kV(VV)
+          } catch (FV) {
+            (0, iV.p)(FV, jV)
+          }
+      },
+      close: function(VV) {
+        IV = Math.max(IV, VV, yV), 0 !== yV && (yV = 0, RV(!1))
+      }
+    }
+  },
+  43974: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      i: () => dV
+    });
+    const kV = new TextDecoder;
+
+    function iV(VV) {
+      const GV = new lV(VV),
+        FV = GV.value();
+      if (GV.at !== VV.length) throw new Error(`msgpack: ${VV.length-GV.at} bytes after the value`);
+      return FV
+    }
+    class lV {
+      constructor(VV) {
+        this.bytes = VV, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(VV.buffer, VV.byteOffset, VV.byteLength)
+      }
+      value() {
+        const VV = this.u8();
+        if (VV <= 127) return VV;
+        if (VV >= 224) return VV - 256;
+        if (VV >= 128 && VV <= 143) return this.map(15 & VV);
+        if (VV >= 144 && VV <= 159) return this.array(15 & VV);
+        if (VV >= 160 && VV <= 191) return this.str(31 & VV);
+        switch (VV) {
+          case 192:
+            return null;
+          case 194:
+            return !1;
+          case 195:
+            return !0;
+          case 196:
+            return this.bin(this.u8());
+          case 197:
+            return this.bin(this.u16());
+          case 198:
+            return this.bin(this.u32());
+          case 199:
+            return this.ext(this.u8());
+          case 200:
+            return this.ext(this.u16());
+          case 201:
+            return this.ext(this.u32());
+          case 202:
+            return this.view.getFloat32(this.take(4), !1);
+          case 203:
+            return this.view.getFloat64(this.take(8), !1);
+          case 204:
+            return this.u8();
+          case 205:
+            return this.u16();
+          case 206:
+            return this.u32();
+          case 207:
+            return this.int64(!1);
+          case 208:
+            return this.view.getInt8(this.take(1));
+          case 209:
+            return this.view.getInt16(this.take(2), !1);
+          case 210:
+            return this.view.getInt32(this.take(4), !1);
+          case 211:
+            return this.int64(!0);
+          case 212:
+            return this.ext(1);
+          case 213:
+            return this.ext(2);
+          case 214:
+            return this.ext(4);
+          case 215:
+            return this.ext(8);
+          case 216:
+            return this.ext(16);
+          case 217:
+            return this.str(this.u8());
+          case 218:
+            return this.str(this.u16());
+          case 219:
+            return this.str(this.u32());
+          case 220:
+            return this.array(this.u16());
+          case 221:
+            return this.array(this.u32());
+          case 222:
+            return this.map(this.u16());
+          case 223:
+            return this.map(this.u32());
+          default:
+            throw new Error(`msgpack: unknown byte 0x${VV.toString(16)} at ${this.at-1}`)
+        }
+      }
+      take(VV) {
+        const GV = this.at;
+        if (GV + VV > this.bytes.length) throw new Error(`msgpack: ${VV} bytes past the end at ${GV}`);
+        return this.at = GV + VV, GV
+      }
+      u8() {
+        return this.view.getUint8(this.take(1))
+      }
+      u16() {
+        return this.view.getUint16(this.take(2), !1)
+      }
+      u32() {
+        return this.view.getUint32(this.take(4), !1)
+      }
+      int64(VV) {
+        const GV = this.take(8);
+        return VV ? this.view.getBigInt64(GV, !1) : this.view.getBigUint64(GV, !1)
+      }
+      str(VV) {
+        const GV = this.take(VV),
+          FV = this.bytes;
+        if (VV < 16) {
+          let iV = "";
+          for (let lV = GV; lV < GV + VV; lV++) {
+            const fV = FV[lV];
+            if (fV >= 128) return kV.decode(FV.subarray(GV, GV + VV));
+            iV += String.fromCharCode(fV)
+          }
+          return iV
+        }
+        return kV.decode(FV.subarray(GV, GV + VV))
+      }
+      bin(VV) {
+        const GV = this.take(VV);
+        return this.bytes.subarray(GV, GV + VV)
+      }
+      enter() {
+        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
+      }
+      array(VV) {
+        this.enter();
+        const GV = [];
+        for (let FV = 0; FV < VV; FV++) GV.push(this.value());
+        return this.depth--, GV
+      }
+      map(VV) {
+        this.enter();
+        const GV = {};
+        for (let FV = 0; FV < VV; FV++) {
+          const VV = this.value(),
+            FV = this.value();
+          GV["__proto__" === VV ? "__proto_" : String(VV)] = FV
+        }
+        return this.depth--, GV
+      }
+      ext(VV) {
+        const GV = this.view.getInt8(this.take(1)),
+          FV = this.take(VV);
+        if (0 !== GV) {
+          if (-1 === GV) {
+            if (1 === VV) return new Date(NaN);
+            if (4 === VV) return new Date(1e3 * this.view.getUint32(FV, !1));
+            if (8 === VV) {
+              const VV = this.view.getUint32(FV, !1),
+                GV = VV >>> 2,
+                kV = 4294967296 * (3 & VV) + this.view.getUint32(FV + 4, !1);
+              return new Date(1e3 * kV + GV / 1e6)
+            }
+            if (12 === VV) {
+              const VV = this.view.getUint32(FV, !1),
+                GV = 4294967296 * this.view.getInt32(FV + 4, !1) + this.view.getUint32(FV + 8, !1);
+              return new Date(1e3 * GV + VV / 1e6)
+            }
+          }
+          throw new Error(`msgpack: ext type ${GV} of ${VV} bytes`)
+        }
+      }
+    }
+    const fV = new TextEncoder,
+      KV = -(2n ** 63n),
+      yV = 2n ** 63n - 1n,
+      IV = 2n ** 64n - 1n;
+
+    function dV(VV) {
+      const GV = new XV;
+      return GV.value(VV, 0), GV.bytes()
+    }
+    class XV {
+      constructor() {
+        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
+      }
+      bytes() {
+        return this.buf.subarray(0, this.at)
+      }
+      value(VV, GV) {
+        if (GV > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof VV) {
+          case "undefined":
+            return this.u8(212), this.u8(0), void this.u8(0);
+          case "boolean":
+            return void this.u8(VV ? 195 : 194);
+          case "number":
+            return void this.number(VV);
+          case "bigint":
+            return void this.bigint(VV);
+          case "string":
+            return void this.string(VV);
+          case "object":
+            if (null === VV) this.u8(192);
+            else if (VV instanceof Uint8Array) this.head(VV.length, 196, -1, 197, 198), this.room(VV.length), this.buf.set(VV, this.at), this.at += VV.length;
+            else if (Array.isArray(VV)) {
+              this.head(VV.length, 220, 144, 220, 221);
+              for (const FV of VV) this.value(FV, GV + 1)
+            } else {
+              var FV, kV;
+              if (Object.getPrototypeOf(VV) !== Object.prototype && null !== Object.getPrototypeOf(VV)) throw new Error(`msgpack: can't encode a ${null!==(FV=null===(kV=VV.constructor)||void 0===kV?void 0:kV.name)&&void 0!==FV?FV:"object"}`);
+              {
+                const FV = Object.keys(VV);
+                this.head(FV.length, 222, 128, 222, 223);
+                for (const kV of FV) this.string(kV), this.value(VV[kV], GV + 1)
+              }
+            }
+            return;
+          default:
+            throw new Error("msgpack: can't encode a " + typeof VV)
+        }
+      }
+      number(VV) {
+        Number.isInteger(VV) && VV >= -2147483648 && VV <= 4294967295 ? VV >= 0 ? VV < 128 ? this.u8(VV) : VV < 256 ? (this.u8(204), this.u8(VV)) : VV < 65536 ? (this.u8(205), this.u16(VV)) : (this.u8(206), this.u32(VV)) : VV >= -32 ? this.u8(VV + 256) : VV >= -128 ? (this.u8(208), this.u8(VV + 256)) : VV >= -32768 ? (this.u8(209), this.u16(VV + 65536)) : (this.u8(210), this.u32(VV >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, VV, !1), this.at += 8)
+      }
+      bigint(VV) {
+        const GV = VV >= KV && VV <= yV;
+        if (!GV && (VV < 0n || VV > IV)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(GV ? 211 : 207), this.room(8), GV ? this.view.setBigInt64(this.at, VV, !1) : this.view.setBigUint64(this.at, VV, !1), this.at += 8
+      }
+      string(VV) {
+        const GV = fV.encode(VV);
+        this.head(GV.length, 217, 160, 218, 219), this.room(GV.length), this.buf.set(GV, this.at), this.at += GV.length
+      }
+      head(VV, GV, FV, kV, iV) {
+        FV >= 0 && VV < (160 === FV ? 32 : 16) ? this.u8(FV | VV) : GV !== kV && VV < 256 ? (this.u8(GV), this.u8(VV)) : VV < 65536 ? (this.u8(kV), this.u16(VV)) : (this.u8(iV), this.u32(VV))
+      }
+      room(VV) {
+        if (this.at + VV <= this.buf.length) return;
+        let GV = 2 * this.buf.length;
+        for (; GV < this.at + VV;) GV *= 2;
+        const FV = new Uint8Array(GV);
+        FV.set(this.buf.subarray(0, this.at)), this.buf = FV, this.view = new DataView(FV.buffer)
+      }
+      u8(VV) {
+        this.room(1), this.buf[this.at++] = VV
+      }
+      u16(VV) {
+        this.room(2), this.view.setUint16(this.at, VV, !1), this.at += 2
+      }
+      u32(VV) {
+        this.room(4), this.view.setUint32(this.at, VV, !1), this.at += 4
+      }
+    }
+  },
+  43977: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => fV
+    });
+    var kV = FV(43966);
+    const iV = new TextDecoder("utf-8", {
+      ignoreBOM: !0
+    });
+    class lV {
+      constructor(VV) {
+        this.buf = VV, this.at = 0, this.view = null
+      }
+      bool() {
+        return 0 !== this.u8()
+      }
+      long() {
+        let VV = this.u8(),
+          GV = 127 & VV,
+          FV = 128;
+        for (; 128 & VV;) {
+          if (FV > 2 ** 63) throw new RangeError("avro: varint too long");
+          VV = this.u8(), GV += (127 & VV) * FV, FV *= 128
+        }
+        return GV % 2 === 1 ? -(GV + 1) / 2 : GV / 2
+      }
+      float() {
+        const VV = this.take(4);
+        return this.floats().getFloat32(VV, !0)
+      }
+      double() {
+        const VV = this.take(8);
+        return this.floats().getFloat64(VV, !0)
+      }
+      str() {
+        const VV = this.size(),
+          GV = this.take(VV),
+          FV = GV + VV;
+        if (VV <= 32) {
+          let VV = "";
+          for (let kV = GV; kV < FV; kV++) {
+            const lV = this.buf[kV];
+            if (lV >= 128) return iV.decode(this.buf.subarray(GV, FV));
+            VV += String.fromCharCode(lV)
+          }
+          return VV
+        }
+        return iV.decode(this.buf.subarray(GV, FV))
+      }
+      bytes() {
+        return this.fixed(this.size())
+      }
+      fixed(VV) {
+        const GV = this.take(VV);
+        return this.buf.slice(GV, GV + VV)
+      }
+      index(VV) {
+        const GV = this.long();
+        if (!(GV >= 0 && GV < VV)) throw new RangeError(`avro: index ${GV} of ${VV}`);
+        return GV
+      }
+      TX(VV) {
+        const GV = [];
+        for (let FV = this.long(); 0 !== FV; FV = this.long()) {
+          FV = this.block(FV);
+          for (let kV = 0; kV < FV; kV++) GV.push(VV(this))
+        }
+        return GV
+      }
+      map(VV) {
+        const GV = {};
+        for (let FV = this.long(); 0 !== FV; FV = this.long()) {
+          FV = this.block(FV);
+          for (let kV = 0; kV < FV; kV++) {
+            GV[this.str()] = VV(this)
+          }
+        }
+        return GV
+      }
+      end() {
+        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
+      }
+      block(VV) {
+        let GV = VV;
+        if (GV < 0 && (GV = -GV, this.long()), GV > this.buf.length - this.at) throw new RangeError(`avro: block of ${GV} items in ${this.buf.length-this.at} bytes`);
+        return GV
+      }
+      floats() {
+        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
+      }
+      size() {
+        const VV = this.long();
+        if (VV < 0) throw new RangeError(`avro: length ${VV}`);
+        return VV
+      }
+      u8() {
+        const VV = this.buf[this.at];
+        if (void 0 === VV) throw new RangeError("avro: truncated");
+        return this.at++, VV
+      }
+      take(VV) {
+        const GV = this.at;
+        if (VV > this.buf.length - GV) throw new RangeError("avro: truncated");
+        return this.at = GV + VV, GV
+      }
+    }
+
+    function fV(VV, GV) {
+      const FV = new lV(GV),
+        iV = (0, kV.cb)(VV, FV);
+      return FV.end(), iV
+    }
+  },
+  43966: (VV, GV, FV) => {
+    FV.d(GV, {
+      $: () => yV,
+      C: () => pV,
+      E: () => iV,
+      F: () => KV,
+      I: () => LV,
+      L: () => TV,
+      O: () => AV,
+      P: () => tV,
+      R: () => dV,
+      S: () => XV,
+      T: () => cV,
+      W: () => jV,
+      X: () => wV,
+      Y: () => RV,
+      cb: () => aV,
+      d: () => OV,
+      g: () => eV,
+      k: () => gV,
+      m: () => YV,
+      o: () => qV,
+      p: () => kV,
+      r: () => lV,
+      v: () => oV,
+      w: () => MV,
+      x: () => IV,
+      z: () => fV
+    });
+    const kV = 2,
+      iV = 12,
+      lV = 27,
+      fV = 40,
+      KV = 52,
+      yV = 59,
+      IV = 63,
+      dV = 83,
+      XV = 84,
+      MV = 89,
+      LV = 91,
+      jV = 93,
+      RV = 94,
+      eV = 95,
+      gV = 97,
+      YV = 101,
+      wV = 102,
+      oV = 73,
+      OV = 16,
+      tV = 86,
+      qV = 60,
+      AV = 17,
+      TV = 56,
+      cV = 100,
+      pV = 81;
+
+    function aV(VV, GV) {
+      switch (VV) {
+        case kV:
+          return function(VV) {
+            return {
+              Ei: NV(VV),
+              Zi: VV.float(),
+              Wi: VV.long()
+            }
+          }(GV);
+        case iV:
+          return function(VV) {
+            return {
+              rG: UV(VV),
+              ZG: UV(VV)
+            }
+          }(GV);
+        case lV:
+          return function(VV) {
+            return {
+              ml: VV.bool(),
+              Dl: UV(VV)
+            }
+          }(GV);
+        case fV:
+          return GV.str();
+        case KV:
+          return function(VV) {
+            return {
+              id: VV.long(),
+              xi: fG(VV)
+            }
+          }(GV);
+        case yV:
+          return function(VV) {
+            return {
+              eG: UV(VV),
+              gG: yG(VV)
+            }
+          }(GV);
+        case IV:
+          return GV.str();
+        case dV:
+        case XV:
+          return GV.long();
+        case MV:
+          return function(VV) {
+            return {
+              IV: VV.long(),
+              dV: VV.bool(),
+              XV: VV.float()
+            }
+          }(GV);
+        case LV:
+          return GV.long();
+        case jV:
+          return function(VV) {
+            return {
+              GV: VV.bool(),
+              FV: XG(VV)
+            }
+          }(GV);
+        case RV:
+          return function(VV) {
+            return {
+              id: VV.str(),
+              position: dG(VV),
+              Ql: MG(VV),
+              style: WV(VV),
+              Gf: VV.bool()
+            }
+          }(GV);
+        case eV:
+          return function(VV) {
+            return {
+              id: UV(VV)
+            }
+          }(GV);
+        case gV:
+          return function(VV) {
+            return {
+              Cl: VV.long(),
+              Ul: VV.str(),
+              Jl: iG(VV),
+              El: iG(VV),
+              ul: UV(VV),
+              rl: UV(VV),
+              Zl: UV(VV),
+              Wl: UV(VV),
+              vl: UV(VV),
+              Sl: iG(VV),
+              Pl: iG(VV),
+              Hl: UV(VV),
+              nl: UV(VV),
+              xl: UV(VV)
+            }
+          }(GV);
+        case YV:
+          return GV.str();
+        case wV:
+          return GV.long();
+        case oV:
+          return function(VV) {
+            return {
+              hk: VV.long(),
+              Qk: VV.str(),
+              Vi: VV.float()
+            }
+          }(GV);
+        case OV:
+          return function(VV) {
+            return {
+              WG: VV.bool(),
+              vG: UV(VV),
+              SG: VV.str(),
+              PG: jG(VV),
+              HG: jG(VV),
+              nG: VV.bool(),
+              xG: VV.long(),
+              sG: RG(VV)
+            }
+          }(GV);
+        case tV:
+          return function(VV) {
+            return {
+              VV: UV(VV)
+            }
+          }(GV);
+        case qV:
+          return function(VV) {
+            return {
+              kV: VV.str(),
+              iV: VV.str(),
+              lV: eG(VV),
+              fV: VV.str(),
+              KV: hV(VV),
+              yV: VV.float()
+            }
+          }(GV);
+        case AV:
+          return function(VV) {
+            return {
+              kV: VV.str(),
+              iV: VV.str(),
+              lV: eG(VV)
+            }
+          }(GV);
+        case TV:
+          return function(VV) {
+            return VV.TX(gG)
+          }(GV);
+        case cV:
+          return function(VV) {
+            return {
+              tV: wG(VV),
+              pV: PV(VV)
+            }
+          }(GV);
+        case pV:
+          return function(VV) {
+            return {
+              AF: VV.bool(),
+              TF: UV(VV),
+              cF: OG(VV),
+              aF: uG(VV),
+              jk: VV.bool()
+            }
+          }(GV);
         default:
-          return !1
+          throw new Error(`no reader for to-client message ${VV}`)
       }
     }
-    const Ge = {
-      SetChunkAddDistance: 2,
-      WatchEntityInfo: 66,
-      EventResync: 67,
-      WatchPromptPick: 68,
-      SetLocalDbId: 69,
-      SetAltVeto: 128,
-      EnchantOfferRequest: 130,
-      ClearPickupDelay: 131,
-      SyncOpMarker: 132,
-      SetHooks: 133,
-      SetPublicLobby: 144,
-      ClickCodeBlock: 145,
-      Send: 256,
-      Leave: 257,
-      SetPaused: 258,
-      ParticleBurst: 320,
-      ParticleStart: 321,
-      ParticleUpdate: 322,
-      ParticleStop: 323,
-      ParticleEmitPoints: 324,
-      ParticleStopAll: 325,
-      InstancePool: 384,
-      InstanceCommit: 385,
-      GameMeshCreate: 386,
-      GameMeshSet: 387,
-      GameMeshDispose: 388,
-      SetNametagOffset: 389,
-      SetFacingTolerance: 390,
-      SetGroundArrowStyle: 391,
-      InstancePoolDispose: 392,
-      MobModel: 393,
-      MobModelSet: 394,
-      MobModelDispose: 398,
-      CosmeticModel: 399,
-      SetLavaLights: 400,
-      ThirdPersonFor: 448,
-      FreecamMove: 450,
-      ScriptedRelease: 451,
-      SetZoom: 452,
-      SwapZoom: 453,
-      FreecamCmd: 454,
-      SecondCentres: 455,
-      SetCameraFar: 456,
-      HighlightCell: 457,
-      CameraTurn: 458,
-      PredictFollowTarget: 459,
-      RecorderOption: 530,
-      RecorderFlyingText: 531,
-      RecorderPlayerKilled: 532,
-      RecorderKillfeed: 533,
-      Respawn: 576,
-      BindCustomButtonKeys: 577,
-      PressCustomButton: 578,
-      PadMove: 579
-    };
-    let ue = new Uint8Array(0);
 
-    function ye(II) {
-      return ue.buffer !== II.buffer && (ue = new Uint8Array(II.buffer)), ue
-    }
-
-    function Te(II, LI, eI) {
-      const AI = II.iy(66, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint8(AI + 0, eI), !0
-    }
-
-    function He(II, LI, eI) {
-      const AI = II.iy(67, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function ve(II, LI, eI) {
-      const AI = II.iy(68, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint8(AI + 0, eI), !0
-    }
-
-    function ce(II, LI, eI, AI) {
-      const XI = II.iy(69, LI, 4 + AI.length);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setUint8(XI + 0, eI), ye(aI).set(AI, aI.byteOffset + XI + 4), !0
-    }
-
-    function Je(II, LI, eI, AI, XI) {
-      const aI = II.iy(128, LI, 4 + XI.length);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setUint8(aI + 0, eI), KI.setUint16(aI + 2, AI, !0), ye(KI).set(XI, KI.byteOffset + aI + 4), !0
-    }
-
-    function Be(II, LI, eI) {
-      const AI = II.iy(131, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setInt32(AI + 0, eI, !0), !0
-    }
-
-    function he(II, LI, eI) {
-      const AI = II.iy(132, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function pe(II, LI, eI) {
-      const AI = II.iy(133, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function ze(II, LI, eI) {
-      const AI = II.iy(144, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint8(AI + 0, eI), !0
-    }
-
-    function de(II, LI, eI, AI, XI) {
-      const aI = II.iy(145, LI, 12);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setInt32(aI + 0, eI, !0), KI.setInt32(aI + 4, AI, !0), KI.setInt32(aI + 8, XI, !0), !0
-    }
-
-    function Ce(II, LI, eI, AI) {
-      const XI = II.iy(256, LI, 4 + AI.length);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setUint16(XI + 0, eI, !0), ye(aI).set(AI, aI.byteOffset + XI + 4), !0
-    }
-
-    function we(II, LI, eI) {
-      const AI = II.iy(258, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint8(AI + 0, eI), !0
-    }
-
-    function me(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-      const GI = II.iy(320, LI, 48 + fI.length);
-      if (GI < 0) return !1;
-      const uI = II.view;
-      uI.setUint32(GI + 0, eI, !0), uI.setUint16(GI + 4, AI, !0), uI.setUint16(GI + 6, XI, !0), uI.setUint32(GI + 8, aI, !0);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat64(GI + 12 + 8 * yI, KI[yI], !0);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat32(GI + 36 + 4 * yI, SI[yI], !0);
-      return ye(uI).set(fI, uI.byteOffset + GI + 48), !0
-    }
-
-    function Ue(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-      const GI = II.iy(321, LI, 48 + fI.length);
-      if (GI < 0) return !1;
-      const uI = II.view;
-      uI.setUint32(GI + 0, eI, !0), uI.setInt32(GI + 4, AI, !0), uI.setUint16(GI + 8, XI, !0), uI.setUint16(GI + 10, aI, !0);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat64(GI + 12 + 8 * yI, KI[yI], !0);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat32(GI + 36 + 4 * yI, SI[yI], !0);
-      return ye(uI).set(fI, uI.byteOffset + GI + 48), !0
-    }
-
-    function se(II, LI, eI, AI, XI, aI, KI) {
-      const SI = II.iy(322, LI, 44 + KI.length);
-      if (SI < 0) return !1;
-      const fI = II.view;
-      fI.setUint32(SI + 0, eI, !0), fI.setUint32(SI + 4, AI, !0);
-      for (let GI = 0; GI < 3; GI++) fI.setFloat64(SI + 8 + 8 * GI, XI[GI], !0);
-      for (let GI = 0; GI < 3; GI++) fI.setFloat32(SI + 32 + 4 * GI, aI[GI], !0);
-      return ye(fI).set(KI, fI.byteOffset + SI + 44), !0
-    }
-
-    function We(II, LI, eI) {
-      const AI = II.iy(323, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function Fe(II, LI, eI, AI, XI, aI) {
-      const KI = II.iy(324, LI, 32 + aI.length);
-      if (KI < 0) return !1;
-      const SI = II.view;
-      SI.setUint32(KI + 0, eI, !0), SI.setUint32(KI + 4, AI, !0);
-      for (let fI = 0; fI < 3; fI++) SI.setFloat64(KI + 8 + 8 * fI, XI[fI], !0);
-      return ye(SI).set(aI, SI.byteOffset + KI + 32), !0
-    }
-
-    function le(II, LI) {
-      return !(II.iy(325, LI, 0) < 0)
-    }
-
-    function ne(II, LI, eI, AI, XI, aI) {
-      const KI = II.iy(384, LI, 16);
-      if (KI < 0) return !1;
-      const SI = II.view;
-      return SI.setUint32(KI + 0, eI, !0), SI.setUint32(KI + 4, AI, !0), SI.setFloat32(KI + 8, XI, !0), SI.setFloat32(KI + 12, aI, !0), !0
-    }
-
-    function De(II, LI, eI, AI, XI, aI, KI) {
-      const SI = II.iy(385, LI, 36 + KI.length);
-      if (SI < 0) return !1;
-      const fI = II.view;
-      fI.setUint32(SI + 0, eI, !0), fI.setUint32(SI + 4, AI, !0);
-      for (let GI = 0; GI < 3; GI++) fI.setFloat64(SI + 8 + 8 * GI, XI[GI], !0);
-      return fI.setUint32(SI + 32, aI, !0), ye(fI).set(KI, fI.byteOffset + SI + 36), !0
-    }
-
-    function Oe(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-      const GI = II.iy(386, LI, 56 + fI.length);
-      if (GI < 0) return !1;
-      const uI = II.view;
-      uI.setUint32(GI + 0, eI, !0), uI.setUint8(GI + 4, AI);
-      for (let yI = 0; yI < 4; yI++) uI.setFloat32(GI + 8 + 4 * yI, XI[yI], !0);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat64(GI + 24 + 8 * yI, aI[yI], !0);
-      return uI.setUint32(GI + 48, KI, !0), uI.setUint32(GI + 52, SI, !0), ye(uI).set(fI, uI.byteOffset + GI + 56), !0
-    }
-
-    function Me(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-      const GI = II.iy(387, LI, 56);
-      if (GI < 0) return !1;
-      const uI = II.view;
-      uI.setUint32(GI + 0, eI, !0), uI.setUint16(GI + 4, AI, !0), uI.setUint8(GI + 6, XI);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat64(GI + 8 + 8 * yI, aI[yI], !0);
-      for (let yI = 0; yI < 2; yI++) uI.setFloat32(GI + 32 + 4 * yI, KI[yI], !0);
-      uI.setFloat32(GI + 40, SI, !0);
-      for (let yI = 0; yI < 3; yI++) uI.setFloat32(GI + 44 + 4 * yI, fI[yI], !0);
-      return !0
-    }
-
-    function Ne(II, LI, eI) {
-      const AI = II.iy(388, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function Ze(II, LI, eI, AI) {
-      const XI = II.iy(389, LI, 8);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setInt32(XI + 0, eI, !0), aI.setFloat32(XI + 4, AI, !0), !0
-    }
-
-    function je(II, LI, eI, AI) {
-      const XI = II.iy(390, LI, 8);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setInt32(XI + 0, eI, !0), aI.setFloat32(XI + 4, AI, !0), !0
-    }
-
-    function Qe(II, LI, eI, AI, XI, aI) {
-      const KI = II.iy(391, LI, 12);
-      if (KI < 0) return !1;
-      const SI = II.view;
-      return SI.setFloat32(KI + 0, eI, !0), SI.setFloat32(KI + 4, AI, !0), SI.setUint8(KI + 8, XI), SI.setUint8(KI + 9, aI), !0
-    }
-
-    function ie(II, LI, eI) {
-      const AI = II.iy(392, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function Ve(II, LI, eI, AI, XI) {
-      const aI = II.iy(393, LI, 12);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setUint32(aI + 0, eI, !0), KI.setUint16(aI + 4, AI, !0), KI.setFloat32(aI + 8, XI, !0), !0
-    }
-
-    function Ee(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI, yI, TI) {
-      const HI = II.iy(394, LI, 60 + TI.length);
-      if (HI < 0) return !1;
-      const vI = II.view;
-      vI.setUint32(HI + 0, eI, !0), vI.setUint16(HI + 4, AI, !0), vI.setUint8(HI + 6, XI), vI.setUint8(HI + 7, aI);
-      for (let cI = 0; cI < 3; cI++) vI.setFloat64(HI + 8 + 8 * cI, KI[cI], !0);
-      vI.setFloat32(HI + 32, SI, !0), vI.setInt32(HI + 36, fI, !0);
-      for (let cI = 0; cI < 3; cI++) vI.setFloat32(HI + 40 + 4 * cI, GI[cI], !0);
-      return vI.setFloat32(HI + 52, uI, !0), vI.setFloat32(HI + 56, yI, !0), ye(vI).set(TI, vI.byteOffset + HI + 60), !0
-    }
-
-    function xe(II, LI, eI) {
-      const AI = II.iy(398, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setUint32(AI + 0, eI, !0), !0
-    }
-
-    function Ye(II, LI, eI, AI, XI) {
-      const aI = II.iy(399, LI, 12);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setUint32(aI + 0, eI, !0), KI.setUint32(aI + 4, AI, !0), KI.setFloat32(aI + 8, XI, !0), !0
-    }
-
-    function re(II, LI, eI) {
-      const AI = II.iy(400, LI, 128);
-      if (AI < 0) return !1;
-      const XI = II.view;
-      for (let aI = 0; aI < 32; aI++) XI.setFloat32(AI + 0 + 4 * aI, eI[aI], !0);
-      return !0
-    }
-
-    function Re(II, LI, eI) {
-      const AI = II.iy(448, LI, 4);
-      if (AI < 0) return !1;
-      return II.view.setFloat32(AI + 0, eI, !0), !0
-    }
-
-    function qe(II, LI, eI, AI) {
-      const XI = II.iy(450, LI, 12);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      for (let KI = 0; KI < 2; KI++) aI.setFloat32(XI + 0 + 4 * KI, eI[KI], !0);
-      return aI.setUint8(XI + 8, AI), !0
-    }
-
-    function te(II, LI, eI, AI) {
-      const XI = II.iy(452, LI, 8);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setFloat32(XI + 0, eI, !0), aI.setUint8(XI + 4, AI), !0
-    }
-
-    function ge(II, LI, eI, AI, XI) {
-      const aI = II.iy(454, LI, 4);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setUint8(aI + 0, eI), KI.setUint8(aI + 1, AI), KI.setUint8(aI + 2, XI), !0
-    }
-
-    function Pe(II, LI, eI, AI) {
-      const XI = II.iy(455, LI, 40);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      for (let KI = 0; KI < 9; KI++) aI.setInt32(XI + 0 + 4 * KI, eI[KI], !0);
-      return aI.setUint32(XI + 36, AI, !0), !0
-    }
-
-    function be(II, LI, eI, AI) {
-      const XI = II.iy(456, LI, 8);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setFloat32(XI + 0, eI, !0), aI.setUint8(XI + 4, AI), !0
-    }
-
-    function ke(II, LI, eI, AI, XI) {
-      const aI = II.iy(457, LI, 16);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      for (let SI = 0; SI < 3; SI++) KI.setInt32(aI + 0 + 4 * SI, eI[SI], !0);
-      for (let SI = 0; SI < 3; SI++) KI.setInt8(aI + 12 + 1 * SI, AI[SI]);
-      return KI.setUint8(aI + 15, XI), !0
-    }
-
-    function oe(II, LI, eI, AI) {
-      const XI = II.iy(458, LI, 16);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      for (let KI = 0; KI < 3; KI++) aI.setFloat32(XI + 0 + 4 * KI, eI[KI], !0);
-      return aI.setFloat32(XI + 12, AI, !0), !0
-    }
-
-    function IA(II, LI, eI, AI, XI) {
-      const aI = II.iy(459, LI, 12);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setInt32(aI + 0, eI, !0), KI.setUint32(aI + 4, AI, !0), KI.setUint8(aI + 8, XI), !0
-    }
-
-    function LA(II, LI, eI, AI) {
-      const XI = II.iy(530, LI, 4 + AI.length);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setUint8(XI + 0, eI), ye(aI).set(AI, aI.byteOffset + XI + 4), !0
-    }
-
-    function eA(II, LI, eI, AI, XI, aI) {
-      const KI = II.iy(531, LI, 12 + aI.length);
-      if (KI < 0) return !1;
-      const SI = II.view;
-      return SI.setFloat32(KI + 0, eI, !0), SI.setFloat32(KI + 4, AI, !0), SI.setUint32(KI + 8, XI, !0), ye(SI).set(aI, SI.byteOffset + KI + 12), !0
-    }
-
-    function AA(II, LI, eI, AI, XI, aI) {
-      const KI = II.iy(532, LI, 12 + aI.length);
-      if (KI < 0) return !1;
-      const SI = II.view;
-      return SI.setInt32(KI + 0, eI, !0), SI.setInt32(KI + 4, AI, !0), SI.setUint32(KI + 8, XI, !0), ye(SI).set(aI, SI.byteOffset + KI + 12), !0
-    }
-
-    function XA(II, LI, eI, AI, XI) {
-      const aI = II.iy(533, LI, 8 + XI.length);
-      if (aI < 0) return !1;
-      const KI = II.view;
-      return KI.setInt32(aI + 0, eI, !0), KI.setInt32(aI + 4, AI, !0), ye(KI).set(XI, KI.byteOffset + aI + 8), !0
-    }
-
-    function aA(II, LI) {
-      return !(II.iy(576, LI, 0) < 0)
-    }
-
-    function KA(II, LI, eI, AI, XI, aI) {
-      const KI = II.iy(577, LI, 36 + aI.length);
-      if (KI < 0) return !1;
-      const SI = II.view;
-      SI.setUint8(KI + 0, eI);
-      for (let fI = 0; fI < 16; fI++) SI.setUint8(KI + 4 + 1 * fI, AI[fI]);
-      for (let fI = 0; fI < 16; fI++) SI.setUint8(KI + 20 + 1 * fI, XI[fI]);
-      return ye(SI).set(aI, SI.byteOffset + KI + 36), !0
-    }
-
-    function SA(II, LI, eI, AI) {
-      const XI = II.iy(578, LI, 4 + AI.length);
-      if (XI < 0) return !1;
-      const aI = II.view;
-      return aI.setUint8(XI + 0, eI), ye(aI).set(AI, aI.byteOffset + XI + 4), !0
-    }
-
-    function fA(II, LI, eI, AI, XI, aI, KI, SI) {
-      const fI = II.iy(579, LI, 36);
-      if (fI < 0) return !1;
-      const GI = II.view;
-      return GI.setFloat64(fI + 0, eI, !0), GI.setFloat64(fI + 8, AI, !0), GI.setFloat64(fI + 16, XI, !0), GI.setFloat64(fI + 24, aI, !0), GI.setUint16(fI + 32, KI, !0), GI.setUint8(fI + 34, SI), !0
-    }
-    class GA {
-      constructor(II, LI) {
-        this.core = II, this.afterCall = LI
+    function BV(VV) {
+      return {
+        entityName: VV.str()
       }
-      canModify(II, LI, eI) {
-        const AI = this.core.Vk(II, LI, eI);
-        return this.afterCall(), AI
+    }
+
+    function mV(VV) {
+      const GV = VV.index(4);
+      return 0 === GV ? VV.str() : 1 === GV ? VV.long() : 2 === GV ? VV.bool() : BV(VV)
+    }
+
+    function DV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return VV.map(mV)
+      }(VV)
+    }
+
+    function CV(VV) {
+      return {
+        translationKey: VV.str(),
+        params: DV(VV)
       }
-      terrainBlocked(II, LI, eI, AI, XI) {
-        const aI = this.core.pII(II, LI, eI, AI, XI);
-        return this.afterCall(), aI
+    }
+
+    function UV(VV) {
+      return 0 === VV.index(2) ? null : VV.str()
+    }
+
+    function JV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          color: UV(VV),
+          colour: UV(VV),
+          fontSize: UV(VV)
+        }
+      }(VV)
+    }
+
+    function EV(VV) {
+      return {
+        icon: VV.str(),
+        style: JV(VV)
       }
-      pT(II, LI, eI, AI) {
-        const XI = this.core.k_(II, LI, eI, AI);
-        return this.afterCall(), XI
+    }
+
+    function uV(VV) {
+      const GV = VV.index(3);
+      return 0 === GV ? {
+        string: VV.str()
+      } : 1 === GV ? {
+        styledEntityName: BV(VV)
+      } : {
+        styledTranslatedText: CV(VV)
       }
-      blockData(II, LI, eI) {
-        const AI = this.core.Gk(II, LI, eI);
-        return this.afterCall(), AI
+    }
+
+    function rV(VV) {
+      const GV = VV.index(3);
+      return 0 === GV ? null : 1 === GV ? VV.str() : VV.long()
+    }
+
+    function ZV(VV) {
+      return 0 === VV.index(2) ? null : VV.float()
+    }
+
+    function WV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          color: UV(VV),
+          colour: UV(VV),
+          fontWeight: rV(VV),
+          fontStyle: UV(VV),
+          fontSize: UV(VV),
+          opacity: ZV(VV)
+        }
+      }(VV)
+    }
+
+    function vV(VV) {
+      return {
+        str: uV(VV),
+        style: WV(VV),
+        clickableUrl: UV(VV)
       }
-      cameraSweep(II, LI, eI, AI, XI, aI, KI) {
-        const SI = this.core.Qk(II, LI, eI, AI, XI, aI, KI);
-        return this.afterCall(), SI
+    }
+
+    function SV(VV) {
+      return VV.str()
+    }
+
+    function PV(VV) {
+      return VV.TX(SV)
+    }
+
+    function HV(VV) {
+      return 0 === VV.index(2) ? null : PV(VV)
+    }
+
+    function nV(VV) {
+      return {
+        type: VV.str(),
+        progress: VV.float(),
+        width: UV(VV),
+        height: UV(VV),
+        colours: HV(VV),
+        backgroundColour: UV(VV)
       }
-      hasServerTarget(II) {
-        const LI = this.core.o4(II);
-        return this.afterCall(), LI
+    }
+
+    function xV(VV) {
+      return {
+        type: VV.str(),
+        action: VV.str(),
+        style: WV(VV)
       }
-      entityInteractable(II) {
-        const LI = this.core.w6(II);
-        return this.afterCall(), LI
+    }
+
+    function sV(VV) {
+      const GV = VV.index(7);
+      return 0 === GV ? {
+        string: VV.str()
+      } : 1 === GV ? {
+        entityName: BV(VV)
+      } : 2 === GV ? {
+        translatedText: CV(VV)
+      } : 3 === GV ? {
+        styledIcon: EV(VV)
+      } : 4 === GV ? {
+        ui: vV(VV)
+      } : 5 === GV ? {
+        styledProgressBar: nV(VV)
+      } : {
+        styledKeyBinding: xV(VV)
       }
-      entityCrouching(II) {
-        const LI = this.core.i9(II);
-        return this.afterCall(), LI
+    }
+
+    function NV(VV) {
+      return VV.TX(sV)
+    }
+    const zV = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+
+    function bV(VV) {
+      return zV[VV.index(5)]
+    }
+
+    function hV(VV) {
+      return 0 === VV.index(2) ? null : VV.double()
+    }
+
+    function QV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          bi: hV(VV),
+          Qi: VV.double(),
+          Vl: VV.double(),
+          Gl: VV.bool(),
+          description: NV(VV),
+          Fl: VV.str(),
+          scale: hV(VV),
+          rotation: hV(VV)
+        }
+      }(VV)
+    }
+
+    function VG(VV) {
+      return 0 === VV.index(2) ? null : VV.bool()
+    }
+
+    function GG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          il: VV.double(),
+          icon: VV.str(),
+          label: NV(VV),
+          fl: VV.bool(),
+          scale: hV(VV),
+          rotation: hV(VV),
+          Kl: VG(VV)
+        }
+      }(VV)
+    }
+
+    function FG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          bi: hV(VV),
+          Il: VV.double(),
+          dl: VV.double(),
+          Xl: VV.double(),
+          gravity: VV.double(),
+          Ml: VV.double(),
+          Ll: VV.double(),
+          jl: VV.double(),
+          Gl: VV.bool(),
+          description: NV(VV),
+          icon: UV(VV)
+        }
+      }(VV)
+    }
+
+    function kG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          speed: VV.double(),
+          el: VV.double(),
+          label: NV(VV),
+          icon: UV(VV),
+          scale: hV(VV),
+          rotation: hV(VV)
+        }
+      }(VV)
+    }
+
+    function iG(VV) {
+      return 0 === VV.index(2) ? null : VV.long()
+    }
+
+    function lG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          Yl: VV.long(),
+          wl: VV.double(),
+          ol: VV.double(),
+          Ol: iG(VV),
+          label: NV(VV),
+          icon: UV(VV)
+        }
+      }(VV)
+    }
+
+    function fG(VV) {
+      return {
+        type: bV(VV),
+        progressBar: QV(VV),
+        timedClick: GG(VV),
+        gravityBar: FG(VV),
+        precisionBar: kG(VV),
+        rhythmClick: lG(VV)
       }
-      entityDrawn(II) {
-        const LI = this.core.I6(II);
-        return this.afterCall(), LI
+    }
+    const KG = ["playerGone", "rateLimited"];
+
+    function yG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return KG[VV.index(2)]
+      }(VV)
+    }
+
+    function IG(VV) {
+      return VV.float()
+    }
+
+    function dG(VV) {
+      return VV.TX(IG)
+    }
+
+    function XG(VV) {
+      return 0 === VV.index(2) ? null : dG(VV)
+    }
+
+    function MG(VV) {
+      return 0 === VV.index(2) ? null : NV(VV)
+    }
+
+    function LG(VV) {
+      return VV.long()
+    }
+
+    function jG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return VV.TX(LG)
+      }(VV)
+    }
+
+    function RG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          LV: VV.str(),
+          wV: VV.long()
+        }
+      }(VV)
+    }
+
+    function eG(VV) {
+      const GV = VV.index(3);
+      return 0 === GV ? null : 1 === GV ? VV.str() : CV(VV)
+    }
+
+    function gG(VV) {
+      return {
+        yi: VV.str(),
+        Ii: VV.str(),
+        di: VV.str()
       }
-      predictServerPosition(II, LI, eI, AI) {
-        const XI = this.core.m_(II, LI, eI, AI);
-        return this.afterCall(), XI
+    }
+
+    function YG(VV) {
+      return {
+        qV: VV.str(),
+        AV: UV(VV),
+        TV: UV(VV),
+        cV: PV(VV)
       }
-      setOtherEntitySetting(II, LI, eI) {
-        const AI = this.core.XII(II, LI, eI);
-        return this.afterCall(), AI
+    }
+
+    function wG(VV) {
+      return VV.TX(YG)
+    }
+
+    function oG(VV) {
+      return {
+        pF: VV.str(),
+        x: VV.long(),
+        y: VV.long(),
+        z: VV.long()
       }
-      entityInfoBatch(II) {
-        const LI = this.core.H6(II);
-        return this.afterCall(), LI
+    }
+
+    function OG(VV) {
+      return VV.TX(oG)
+    }
+
+    function tG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          zF: VV.float(),
+          bF: VV.long(),
+          hF: VV.long()
+        }
+      }(VV)
+    }
+
+    function qG(VV) {
+      return {
+        blockName: VV.str(),
+        vF: VV.bool(),
+        SF: VV.bool(),
+        PF: VV.bool(),
+        HF: VV.float(),
+        nF: VV.float(),
+        xF: VV.long(),
+        sF: tG(VV)
       }
-      entityName(II) {
-        const LI = this.core.H0(II);
-        return this.afterCall(), LI
+    }
+
+    function AG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return VV.TX(qG)
+      }(VV)
+    }
+
+    function TG(VV) {
+      return {
+        rF: VV.str(),
+        ZF: AG(VV)
       }
-      hasEffect(II, LI) {
-        const eI = this.core.q4(II, LI);
-        return this.afterCall(), eI
+    }
+
+    function cG(VV) {
+      return {
+        blockName: VV.str(),
+        frequency: VV.float()
       }
-      scratchPtr() {
-        const II = this.core.r_();
-        return this.afterCall(), II
+    }
+
+    function pG(VV) {
+      return VV.TX(cG)
+    }
+
+    function aG(VV) {
+      return {
+        Gk: VV.str(),
+        Fk: VV.str(),
+        frequency: VV.float(),
+        kk: pG(VV)
       }
-      invSwap(II, LI) {
-        const eI = this.core.L_(II, LI);
-        return this.afterCall(), eI
+    }
+
+    function BG(VV) {
+      return VV.TX(aG)
+    }
+
+    function mG(VV) {
+      return {
+        blockName: VV.str(),
+        radius: VV.long(),
+        Kk: VV.long(),
+        DF: VV.long(),
+        CF: VV.long(),
+        yk: VV.float()
       }
-      invMove(II, LI, eI) {
-        const AI = this.core.K3(II, LI, eI);
-        return this.afterCall(), AI
+    }
+
+    function DG(VV) {
+      return VV.TX(mG)
+    }
+
+    function CG(VV) {
+      return {
+        DF: VV.long(),
+        CF: VV.long(),
+        UF: VV.long(),
+        JF: VV.bool(),
+        EF: TG(VV),
+        QF: BG(VV),
+        lk: DG(VV)
       }
-      invQuickMove(II, LI, eI, AI) {
-        const XI = this.core.J3(II, LI, eI, AI);
-        return this.afterCall(), XI
-      }
-      invRemove(II, LI, eI) {
-        const AI = this.core.Y1(II, LI, eI);
-        return this.afterCall(), AI
-      }
-      invEnchant(II, LI, eI, AI, XI) {
-        const aI = this.core.R7(II, LI, eI, AI, XI);
-        return this.afterCall(), aI
-      }
-      craft(II, LI, eI) {
-        const AI = this.core.craft(II, LI, eI);
-        return this.afterCall(), AI
-      }
-      salvage(II, LI, eI) {
-        const AI = this.core.salvage(II, LI, eI);
-        return this.afterCall(), AI
-      }
-      selectSlot(II) {
-        const LI = this.core.R_(II);
-        return this.afterCall(), LI
-      }
-      closeChest() {
-        const II = this.core.Yk();
-        return this.afterCall(), II
-      }
-      itemAttributesBatch(II) {
-        const LI = this.core.e_(II);
-        return this.afterCall(), LI
-      }
-      itemNames() {
-        const II = this.core.dD();
-        return this.afterCall(), II
-      }
-      blockProps() {
-        const II = this.core.Zk();
-        return this.afterCall(), II
-      }
-      itemProps() {
-        const II = this.core.S_();
-        return this.afterCall(), II
-      }
-      salvageRecipe(II) {
-        const LI = this.core.Y_(II);
-        return this.afterCall(), LI
-      }
-      craftingView(II, LI, eI) {
-        const AI = this.core.I5(II, LI, eI);
-        return this.afterCall(), AI
-      }
-      directorView() {
-        const II = this.core.G9();
-        return this.afterCall(), II
-      }
-      directorDefaultPose() {
-        const II = this.core.B5();
-        return this.afterCall(), II
-      }
-      directorEntity(II) {
-        const LI = this.core.Y5(II);
-        return this.afterCall(), LI
-      }
-      directorPose(II, LI, eI, AI, XI, aI) {
-        const KI = this.core.o5(II, LI, eI, AI, XI, aI);
-        return this.afterCall(), KI
-      }
-      passTimings(II) {
-        const LI = this.core.J_(II);
-        return this.afterCall(), LI
-      }
-      drawCensus() {
-        const II = this.core.J9();
-        return this.afterCall(), II
-      }
+    }
+
+    function UG(VV) {
+      return VV.TX(CG)
+    }
+
+    function JG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          name: VV.str(),
+          Mk: UV(VV)
+        }
+      }(VV)
+    }
+
+    function EG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          terrain: JG(VV),
+          Lk: DG(VV)
+        }
+      }(VV)
+    }
+
+    function uG(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return {
+          layers: UG(VV),
+          Ik: EG(VV)
+        }
+      }(VV)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

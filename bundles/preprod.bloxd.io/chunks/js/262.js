@@ -1,105 +1,152 @@
 export const id = 262;
 export const ids = [262];
 export const modules = {
-  66103: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      closeLobbyPromoPopup: () => ik,
-      openLobbyPromoPopup: () => Lk
+  13515: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      openRankBenefitPopup: () => JV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(2019),
-      xk = Gk(4143),
-      Hk = Gk(3300),
-      Jk = Gk(1935),
-      dk = Gk(4915),
-      Zk = Gk(1424),
-      jk = Gk(1757),
-      Mk = Gk(1807),
-      nk = Gk(4204),
-      ek = Gk(1913),
-      Xk = Gk(1355),
-      Uk = Gk(4984),
-      gk = Gk(3240),
-      lk = Gk(13496),
-      pk = Gk(3231),
-      qk = Gk(4980),
-      Ck = Gk(1322);
-    let Rk = null;
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(430),
+      KV = FV(2102),
+      yV = FV(4198),
+      IV = FV(4776),
+      dV = FV(1996),
+      XV = FV(2727),
+      MV = FV(4964),
+      LV = FV(1565),
+      jV = FV(1863),
+      RV = FV(1870),
+      eV = FV(4260),
+      gV = FV(1979),
+      YV = FV(1472),
+      wV = FV(5329),
+      oV = FV(5259),
+      OV = FV(2718),
+      tV = FV(2841),
+      qV = FV(3993),
+      AV = FV(4955),
+      TV = FV(13522),
+      cV = FV(13524),
+      pV = FV(2674),
+      aV = FV(5653);
+    let BV = null;
+    var mV = FV(1444);
+    let DV = null;
+    const CV = 4;
 
-    function Pk(kk) {
-      var mk, Gk;
+    function UV(VV) {
+      var GV, FV;
       let {
-        pack: Qk,
-        close: jk
-      } = kk;
+        popup: kV,
+        placement: dV,
+        closePopup: jV
+      } = VV;
       const {
-        t: Rk
-      } = (0, Zk.F)(), {
-        userContext: Pk
-      } = (0, Xk.b)(), Lk = ck.b[Qk], ik = null !== (mk = null === (Gk = (0, xk.f)((0, xk.b)(Qk))) || void 0 === Gk ? void 0 : Gk.price) && void 0 !== mk ? mk : null, Ik = (0, Hk.v)(Qk, Pk.getOwnedCosmeticPacks()), Tk = (0, gk.l)(Qk);
-      return (0, Ck.jsxs)("div", {
-        className: hk()("LobbyPromo", `LobbyPromo-${Lk.tier}`),
-        children: [(0, Ck.jsx)(ek.g, {
-          className: "LobbyPromoExit",
-          onClick: jk
-        }), (0, Ck.jsxs)("div", {
-          className: "LobbyPromoArt",
-          children: [(0, Ck.jsx)("div", {
-            className: "LobbyPromoGlow"
-          }), Tk && (0, Ck.jsx)("img", {
-            className: "LobbyPromoFigure",
-            src: Tk,
-            alt: Lk.displayName,
-            draggable: !1
-          })]
-        }), (0, Ck.jsxs)("div", {
-          className: "LobbyPromoInfo",
-          children: [(0, Ck.jsx)(qk.e, {
-            tier: Lk.tier,
-            className: "LobbyPromoTier"
-          }), (0, Ck.jsx)("h2", {
-            className: "LobbyPromoName",
-            children: Lk.displayName
-          }), (0, Ck.jsx)(Uk.e, {
-            pack: Qk,
-            className: "LobbyPromoPerks",
-            withAura: !0
-          }), Ik ? (0, Ck.jsxs)("div", {
-            className: "LobbyPromoOwned",
-            children: [(0, Ck.jsx)(Mk.c, {
-              name: "check"
-            }), " ", Rk("general:owned")]
-          }) : null !== ik && (0, Ck.jsx)("div", {
-            className: "LobbyPromoBuy",
-            children: (0, Ck.jsxs)(ek.k, {
-              padDefaultFocus: !0,
+        t: cV
+      } = (0, LV.D)(), {
+        userContext: pV
+      } = (0, YV.e)(), aV = (0, OV.f)(), BV = pV.getPlayerRanks().includes(fV.e.rank), DV = (0, lV.useRef)(BV), [UV, JV] = (0, lV.useState)(XV.subscriptionsSold), EV = aV && (0, XV.subscriptionsSold)() && UV, uV = null !== (GV = kV.noteKey) && void 0 !== GV ? GV : aV ? function(VV) {
+        return "homes" !== VV.benefit ? null : "rankBenefit:homeLockedTitle" === VV.titleKey ? "rankBenefit:homeLockedHint" : VV.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(kV) : null, rV = aV && (0, KV.f)(fV.e.id, Date.now()), ZV = (0, oV.h)(rV && EV), WV = (0, oV.f)(aV), vV = function(VV, GV) {
+        return null === GV ? `rankBenefitPopup:${VV}` : `rankBenefitPopup:${VV}:${GV}`
+      }(kV.benefit, dV), SV = aV ? EV || !rV ? "cancel" : "content" : "confirm";
+
+      function PV() {
+        const VV = yV.o.id;
+        (0, TV.c)(jV, {
+          productId: VV,
+          logIn: (VV, GV) => {
+            (0, qV.t)(kV.benefit, vV), (0, MV.f)(VV, GV)
+          },
+          source: vV,
+          doneValue: "self:superRank",
+          pointerKey: "rankBenefitBuy",
+          failedPointerKey: "rankBenefitBuyFailed",
+          onRefused: GV => {
+            GV === IV.d.rankTierNotSold && (0, AV.b)(VV)
+          }
+        })
+      }
+      return (0, lV.useEffect)((() => {
+        BV && !DV.current && jV(), DV.current = BV
+      }), [BV, jV]), (0, mV.jsxs)(RV.k, {
+        className: "RankBenefitPopup",
+        title: kV.titleKey,
+        subtitle: aV ? kV.textKey : null !== (FV = kV.textKeyNoPurchase) && void 0 !== FV ? FV : kV.textKey,
+        textOpts: {
+          title: kV.params,
+          subtitle: kV.params
+        },
+        confirm: aV ? void 0 : {
+          text: "general:ok",
+          onClick: jV
+        },
+        padStartsOn: SV,
+        cancel: aV ? {
+          text: "rankBenefit:notNow",
+          onClick: jV
+        } : void 0,
+        footer: aV && (0, mV.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            jV(), (0, qV.t)(kV.benefit, vV)
+          },
+          children: cV("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, mV.jsx)(tV.c, {
+          className: "RankBenefitPopupLogo"
+        }), kV.details && (0, mV.jsx)("ul", {
+          className: iV()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: kV.details.length > CV
+          }),
+          children: kV.details.map((VV => (0, mV.jsx)("li", {
+            children: VV
+          }, VV)))
+        }), uV && (0, mV.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: cV(uV, kV.params)
+        }), aV && (0, mV.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, mV.jsx)(wV.e, {
+            onOfferedChange: JV,
+            gold: !0,
+            source: vV,
+            inPopup: !0,
+            lapsed: kV.lapsed,
+            prefetch: !0
+          }), ZV && (0, mV.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, mV.jsx)(oV.c, {
+              days: yV.o.product.days,
+              price: yV.o.price,
+              onClick: PV
+            })
+          }), rV && !ZV && (0, mV.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, mV.jsxs)(gV.e, {
+              className: iV()({
+                GemSalientB: WV
+              }),
+              padDefaultFocus: "content" === SV,
               touchPressOn: "pointerup",
-              onClick: function() {
-                (0, Jk.reportAnalyticsClick)({
-                  id: "lobby_promo.buy",
-                  value: Qk
-                }), (0, lk.c)(jk, {
-                  productId: (0, xk.b)(Qk),
-                  logIn: (kk, mk) => {
-                    (0, pk.p)({
-                      mode: "self",
-                      source: "lobbyPromo",
-                      openItem: Qk,
-                      highlight: Qk
-                    }), (0, dk.f)(kk, mk)
-                  },
-                  source: "lobbyPromo",
-                  doneValue: `self:${Qk}`,
-                  pointerKey: "lobbyPromoBuy",
-                  failedPointerKey: "lobbyPromoBuyFailed"
-                })
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
               },
-              children: [(0, Ck.jsxs)("span", {
-                className: "LobbyPromoBuyLabel",
-                children: [Rk("general:buy"), " \xb7"]
-              }), (0, Ck.jsx)(nk.f, {
-                amount: ik
+              onClick: PV,
+              children: [(0, mV.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: cV("store:buyDays", {
+                  days: yV.o.product.days
+                })
+              }), (0, mV.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, mV.jsx)(eV.j, {
+                  amount: yV.o.price
+                })]
               })]
             })
           })]
@@ -107,74 +154,100 @@ export const modules = {
       })
     }
 
-    function Lk(kk) {
-      if (null !== Rk) return;
-      (0, Jk.reportAnalyticsClick)({
-        id: "lobby_promo.shown",
-        value: kk
+    function JV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const FV = function(VV, GV, FV) {
+        return null !== GV || VV.onlyWhereSold && !FV() ? void 0 !== VV.limitLine && GV !== VV.benefit ? {
+          kind: "line",
+          line: VV.limitLine
+        } : {
+          kind: "drop"
+        } : {
+          kind: "open"
+        }
+      }(VV, DV, OV.e);
+      if ("open" !== FV.kind) return void("line" === FV.kind && function(VV) {
+        var GV;
+        aV.e.addMessage({
+          content: [VV]
+        });
+        const FV = null !== (GV = pV.b.get("middleTextLower")) && void 0 !== GV ? GV : "";
+        let kV = FV;
+        null !== BV && (clearTimeout(BV.timer), FV === BV.line && (kV = BV.replaced)), pV.b.apply({
+          middleTextLower: VV
+        });
+        const iV = setTimeout((() => {
+          BV = null, pV.b.get("middleTextLower") === VV && pV.b.apply({
+            middleTextLower: kV
+          })
+        }), cV.g);
+        BV = {
+          line: VV,
+          replaced: kV,
+          timer: iV
+        }
+      }(FV.line));
+      DV = VV.benefit, (0, dV.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: VV.benefit
       });
-      const mk = jk.NotificationProvider.showCustomPopup({
-        body: mk => (0, Ck.jsx)(Pk, {
-          pack: kk,
-          close: mk
+      jV.NotificationProvider.showCustomPopup({
+        body: FV => (0, mV.jsx)(UV, {
+          popup: VV,
+          placement: GV,
+          closePopup: FV
         }),
-        middleScreenPopupClassName: "LobbyPromoPanel",
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
         disableExitButton: !0,
-        unlockPointerKey: "lobbyPromo"
-      });
-      Rk = mk, mk.getResult().finally((() => {
-        Rk === mk && (Rk = null)
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        DV = null
       }))
     }
-
-    function ik() {
-      var kk;
-      null === (kk = Rk) || void 0 === kk || kk.tearDownNotification()
-    }
   },
-  13496: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Zk
+  13522: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => dV
     });
-    var Qk = Gk(1935),
-      hk = Gk(1542),
-      ck = Gk(1757),
-      xk = Gk(4650),
-      Hk = Gk(4726),
-      Jk = Gk(4910);
-    let dk = !1;
+    var kV = FV(1996),
+      iV = FV(1690),
+      lV = FV(1863),
+      fV = FV(4713),
+      KV = FV(4784),
+      yV = FV(4962);
+    let IV = !1;
 
-    function Zk(kk, mk) {
-      dk ? kk() : ((0, hk.C)(mk.pointerKey), kk(), async function(kk) {
+    function dV(VV, GV) {
+      IV ? VV() : ((0, iV.w)(GV.pointerKey), VV(), async function(VV) {
         let {
-          productId: mk,
-          logIn: Gk,
-          source: Zk,
-          doneValue: jk,
-          pointerKey: Mk,
-          failedPointerKey: nk,
-          onRefused: ek
-        } = kk;
-        dk = !0;
+          productId: GV,
+          logIn: FV,
+          source: dV,
+          doneValue: XV,
+          pointerKey: MV,
+          failedPointerKey: LV,
+          onRefused: jV
+        } = VV;
+        IV = !0;
         try {
-          const kk = await (0, Hk.f)(mk, null, Gk, Zk);
-          if (!kk) return;
-          const hk = await xk.premiumCurrencyWalletStore.purchase(mk, null, kk, Zk);
-          if (null !== hk) return null === ek || void 0 === ek || ek(hk), void ck.NotificationProvider.showAlertPopup({
-            title: hk,
+          const VV = await (0, KV.g)(GV, null, FV, dV);
+          if (!VV) return;
+          const iV = await fV.premiumCurrencyWalletStore.purchase(GV, null, VV, dV);
+          if (null !== iV) return null === jV || void 0 === jV || jV(iV), void lV.NotificationProvider.showAlertPopup({
+            title: iV,
             confirmText: "general:ok",
-            unlockPointerKey: nk
+            unlockPointerKey: LV
           });
-          (0, Qk.reportAnalyticsClick)({
+          (0, kV.reportAnalyticsClick)({
             id: "store.purchase_done",
-            value: jk
-          }), (0, Jk.d)(mk)
+            value: XV
+          }), (0, yV.b)(GV)
         } finally {
-          dk = !1, (0, hk.y)(Mk)
+          IV = !1, (0, iV.u)(MV)
         }
-      }(mk))
+      }(GV))
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

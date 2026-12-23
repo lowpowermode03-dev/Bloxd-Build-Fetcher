@@ -1,30 +1,30 @@
 export const id = 77;
 export const ids = [77];
 export const modules = {
-  55396: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      startPageTexturePackFeed: () => xk
+  55278: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      startPageTexturePackFeed: () => fV
     });
-    var Qk = Gk(1439),
-      hk = Gk(39),
-      ck = Gk(55384);
+    var kV = FV(1572),
+      iV = FV(36),
+      lV = FV(55270);
 
-    function xk(kk, mk) {
-      const Gk = new ck.c({
-        store: hk.f,
-        warn: kk,
-        oneShot: mk,
-        fetchLatest: async kk => {
-          const mk = await fetch(`${Qk.clientSideServerUrls.texturePackUrl}/${kk}.json`, {
+    function fV(VV, GV) {
+      const FV = new lV.c({
+        store: iV.g,
+        warn: VV,
+        oneShot: GV,
+        fetchLatest: async VV => {
+          const GV = await fetch(`${kV.clientSideServerUrls.texturePackUrl}/${VV}.json`, {
             cache: "reload"
           });
-          if (!mk.ok) throw new Error(`fetching texture pack ${kk} answered HTTP ${mk.status}`);
-          return await mk.json()
+          if (!GV.ok) throw new Error(`fetching texture pack ${VV} answered HTTP ${GV.status}`);
+          return await GV.json()
         }
       });
-      return (0, ck.g)(Gk), Gk
+      return (0, lV.f)(FV), FV
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

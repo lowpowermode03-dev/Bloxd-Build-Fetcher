@@ -1,230 +1,236 @@
 export const id = 105;
 export const ids = [105, 281, 282];
 export const modules = {
-  39115: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk,
-      e: () => xk,
-      f: () => Hk,
-      i: () => ck
+  39251: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => yV,
+      i: () => fV,
+      l: () => KV,
+      o: () => lV
     });
-    var Qk = Gk(450),
-      hk = Gk(39117);
+    var kV = FV(169),
+      iV = FV(39253);
 
-    function ck(kk) {
-      return Object.entries(kk).sort(((kk, mk) => mk[1] - kk[1]))
+    function lV(VV) {
+      return Object.entries(VV).sort(((VV, GV) => GV[1] - VV[1]))
     }
 
-    function xk(kk, mk) {
-      var Gk, Qk;
-      return null !== (Gk = null === mk || void 0 === mk || null === (Qk = mk[kk]) || void 0 === Qk ? void 0 : Qk.icon) && void 0 !== Gk ? Gk : `${kk} Enchantment`
+    function fV(VV, GV) {
+      var FV, kV;
+      return null !== (FV = null === GV || void 0 === GV || null === (kV = GV[VV]) || void 0 === kV ? void 0 : kV.icon) && void 0 !== FV ? FV : `${VV} Enchantment`
     }
 
-    function Hk(kk, mk) {
-      var Gk;
-      return `${kk}\xa0${null!==(Gk=(0,Qk.D)(mk))&&void 0!==Gk?Gk:mk}`
+    function KV(VV, GV) {
+      var FV;
+      return `${VV}\xa0${null!==(FV=(0,kV.A)(GV))&&void 0!==FV?FV:GV}`
     }
 
-    function Jk(kk, mk, Gk) {
-      const Jk = ck(mk),
-        dk = (0, Qk.mb)(kk);
-      dk.push(kk ? "\n\n" : "\n");
-      for (const [Qk, hk] of Jk) dk.push({
-        icon: xk(Qk, Gk),
+    function yV(VV, GV, FV) {
+      const yV = lV(GV),
+        IV = (0, kV.lb)(VV);
+      IV.push(VV ? "\n\n" : "\n");
+      for (const [kV, iV] of yV) IV.push({
+        icon: fV(kV, FV),
         style: {
           fontSize: "1.5rem"
         }
-      }), dk.push({
-        str: `${Hk(Qk,hk)}\n`
+      }), IV.push({
+        str: `${KV(kV,iV)}\n`
       });
-      dk.push({
+      IV.push({
         str: "\n"
       });
-      for (const [Qk, ck] of Jk) {
-        var Zk, jk;
-        const kk = xk(Qk, Gk),
-          mk = null !== (Zk = null === Gk || void 0 === Gk || null === (jk = Gk[Qk]) || void 0 === jk ? void 0 : jk.description) && void 0 !== Zk ? Zk : (0, hk.h)(Qk);
-        dk.push({
-          icon: kk,
+      for (const [kV, lV] of yV) {
+        var dV, XV;
+        const VV = fV(kV, FV),
+          GV = null !== (dV = null === FV || void 0 === FV || null === (XV = FV[kV]) || void 0 === XV ? void 0 : XV.description) && void 0 !== dV ? dV : (0, iV.e)(kV);
+        IV.push({
+          icon: VV,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), dk.push({
-          str: mk,
+        }), IV.push({
+          str: GV,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), dk.push({
+        }), IV.push({
           str: "\n"
         })
       }
-      return dk
+      return IV
     }
   },
-  39184: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Xk,
-      e: () => jk,
-      h: () => Mk,
-      j: () => Zk,
-      n: () => gk,
-      q: () => ek,
-      s: () => nk,
-      u: () => Uk,
-      x: () => lk
+  39322: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => RV,
+      e: () => XV,
+      i: () => MV,
+      l: () => dV,
+      n: () => gV,
+      q: () => jV,
+      s: () => LV,
+      u: () => eV,
+      w: () => YV
     });
-    var Qk = Gk(732),
-      hk = Gk(767),
-      ck = Gk(3305),
-      xk = Gk(4991),
-      Hk = Gk(39186),
-      Jk = Gk(6444);
-    const dk = 420,
-      Zk = 200,
-      jk = .146,
-      Mk = 16;
+    var kV = FV(460),
+      iV = FV(799),
+      lV = FV(3315),
+      fV = FV(5025),
+      KV = FV(39330),
+      yV = FV(6476);
+    const IV = 420,
+      dV = 200,
+      XV = .146,
+      MV = 16;
 
-    function nk(kk, mk) {
-      const Gk = (kk - 2 * Mk) / Jk.b,
-        Qk = Math.floor(Math.min(mk, dk, Gk));
-      return Qk >= Zk ? Qk : 0
+    function LV(VV, GV) {
+      const FV = (VV - 2 * MV) / yV.e,
+        kV = Math.floor(Math.min(GV, IV, FV));
+      return kV >= dV ? kV : 0
     }
 
-    function ek(kk, mk) {
-      const Gk = kk.slice(-Qk.e.length),
-        hk = new Uint32Array(Qk.e.length);
-      for (let xk = 0; xk < Qk.e.length; xk++) {
-        var ck;
-        const kk = null !== (ck = Gk[xk]) && void 0 !== ck ? ck : null,
-          Qk = null === kk ? void 0 : mk(kk.name);
-        void 0 !== Qk && (hk[xk] = Qk | pk(kk) << 16)
+    function jV(VV, GV) {
+      const FV = VV.slice(-kV.e.length),
+        iV = new Uint32Array(kV.e.length);
+      for (let fV = 0; fV < kV.e.length; fV++) {
+        var lV;
+        const VV = null !== (lV = FV[fV]) && void 0 !== lV ? lV : null,
+          kV = null === VV ? void 0 : GV(VV.name);
+        void 0 !== kV && (iV[fV] = kV | wV(VV) << 16)
       }
-      return hk
+      return iV
     }
-    const Xk = 15;
+    const RV = 15;
 
-    function Uk(kk, mk, Gk) {
-      return Gk || !kk && !mk ? "still" : kk && mk ? "glint_animated" : kk ? "glint" : "animated"
-    }
-
-    function gk(kk) {
-      return kk.some((kk => kk >>> 16 > 0))
+    function eV(VV, GV, FV) {
+      return FV || !VV && !GV ? "still" : VV && GV ? "glint_animated" : VV ? "glint" : "animated"
     }
 
-    function lk(kk) {
-      const mk = void 0 !== kk.pet && null !== (0, Hk.h)(kk.pet),
-        Gk = void 0 !== kk.aura && null !== (0, Hk.d)(kk.aura);
-      return !(!mk && !Gk) || hk.s.some((mk => {
-        var Gk, Qk;
-        const hk = kk[mk],
-          Hk = void 0 === hk || null === (Gk = (0, ck.h)(mk, hk)) || void 0 === Gk ? void 0 : Gk.attachments;
-        return null !== (Qk = null === Hk || void 0 === Hk ? void 0 : Hk.some((kk => {
-          var mk;
-          return void 0 !== kk.animation || void 0 !== (0, xk.c)(null !== (mk = kk.texture) && void 0 !== mk ? mk : kk.modelGlb)
-        }))) && void 0 !== Qk && Qk
+    function gV(VV) {
+      return VV.some((VV => VV >>> 16 > 0))
+    }
+
+    function YV(VV) {
+      const GV = void 0 !== VV.pet && null !== (0, KV.h)(VV.pet),
+        FV = void 0 !== VV.aura && null !== (0, KV.g)(VV.aura);
+      return !(!GV && !FV) || iV.p.some((GV => {
+        var FV, kV;
+        const iV = VV[GV],
+          KV = void 0 === iV || null === (FV = (0, lV.f)(GV, iV)) || void 0 === FV ? void 0 : FV.attachments;
+        return null !== (kV = null === KV || void 0 === KV ? void 0 : KV.some((VV => {
+          var GV;
+          return void 0 !== VV.animation || void 0 !== (0, fV.b)(null !== (GV = VV.texture) && void 0 !== GV ? GV : VV.modelGlb)
+        }))) && void 0 !== kV && kV
       }))
     }
 
-    function pk(kk) {
-      var mk, Gk;
-      const Qk = null === kk || void 0 === kk || null === (mk = kk.attributes) || void 0 === mk || null === (Gk = mk.customAttributes) || void 0 === Gk ? void 0 : Gk.enchantmentTier,
-        hk = "string" === typeof Qk ? /^Tier ([1-5])$/.exec(Qk) : null;
-      return null === hk ? 0 : Number(hk[1])
+    function wV(VV) {
+      var GV, FV;
+      const kV = null === VV || void 0 === VV || null === (GV = VV.attributes) || void 0 === GV || null === (FV = GV.customAttributes) || void 0 === FV ? void 0 : FV.enchantmentTier,
+        iV = "string" === typeof kV ? /^Tier ([1-5])$/.exec(kV) : null;
+      return null === iV ? 0 : Number(iV[1])
     }
   },
-  39125: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Mk,
-      f: () => Ck,
-      i: () => pk,
-      k: () => Zk,
-      m: () => qk,
-      q: () => nk,
-      s: () => Xk,
-      u: () => lk,
-      v: () => jk,
-      w: () => ek
+  39257: (VV, GV, FV) => {
+    FV.d(GV, {
+      B: () => eV,
+      d: () => jV,
+      h: () => qV,
+      l: () => OV,
+      o: () => XV,
+      p: () => MV,
+      q: () => tV,
+      r: () => RV,
+      s: () => gV,
+      t: () => oV,
+      x: () => LV
     });
-    var Qk = Gk(732),
-      hk = Gk(439),
-      ck = Gk(745),
-      xk = Gk(450),
-      Hk = Gk(3907),
-      Jk = Gk(39130),
-      dk = Gk(39115);
+    var kV = FV(460),
+      iV = FV(481),
+      lV = FV(472),
+      fV = FV(169),
+      KV = FV(3963),
+      yV = FV(39259),
+      IV = FV(5190),
+      dV = FV(39251);
 
-    function Zk(kk, mk) {
-      var Gk;
+    function XV(VV, GV) {
+      var FV;
       let {
-        player: Qk,
-        chestOrCreative: hk
-      } = kk;
-      var ck;
-      return mk < Qk.length ? null !== (ck = Qk[mk]) && void 0 !== ck ? ck : null : null !== (Gk = hk[mk - Qk.length]) && void 0 !== Gk ? Gk : null
+        player: kV,
+        chestOrCreative: iV
+      } = VV;
+      var lV;
+      return GV < kV.length ? null !== (lV = kV[GV]) && void 0 !== lV ? lV : null : null !== (FV = iV[GV - kV.length]) && void 0 !== FV ? FV : null
     }
 
-    function jk(kk, mk) {
-      var Gk, hk;
-      const ck = kk.player.length;
-      if (mk >= ck || !kk.chest) return [0, ck - Qk.e.length];
-      const [xk, Hk] = null !== (Gk = null === (hk = (0, Jk.e)(kk.chest.type)) || void 0 === hk ? void 0 : hk.quickMoveRange) && void 0 !== Gk ? Gk : [0, kk.chest.numSlots];
-      return [ck + xk, ck + Hk]
+    function MV(VV, GV) {
+      return VV.creative && !VV.chest && GV >= VV.player.length
     }
 
-    function Mk(kk) {
-      var mk;
-      return null !== (mk = kk.amount) && void 0 !== mk ? mk : 0
+    function LV(VV, GV) {
+      var FV, iV;
+      const lV = VV.player.length;
+      if (GV >= lV || !VV.chest) return [0, lV - kV.e.length];
+      const [fV, KV] = null !== (FV = null === (iV = (0, yV.e)(VV.chest.type)) || void 0 === iV ? void 0 : iV.quickMoveRange) && void 0 !== FV ? FV : [0, VV.chest.numSlots];
+      return [lV + fV, lV + KV]
     }
 
-    function nk(kk) {
-      return 0 === kk.button || void 0 === kk.button
+    function jV(VV) {
+      var GV;
+      return null !== (GV = VV.amount) && void 0 !== GV ? GV : 0
     }
 
-    function ek(kk) {
-      return !!kk.shiftKey
+    function RV(VV) {
+      return 0 === VV.button || void 0 === VV.button
     }
 
-    function Xk(kk) {
-      return "touches" in kk || "touch" === kk.pointerType || "pen" === kk.pointerType
-    }
-    const Uk = new Set,
-      gk = 50;
-
-    function lk(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = kk[mk]) || void 0 === Gk ? void 0 : Gk.displayName;
-      return (0, ck.F)(Qk) ? "string" !== typeof mk ? "" : (!Uk.has(mk) && Uk.size < gk && (Uk.add(mk), console.warn(`No item called "${mk}", so its hover shows the name as given`)), mk) : Qk
+    function eV(VV) {
+      return !!VV.shiftKey
     }
 
-    function pk(kk, mk, Gk) {
-      var Qk, Jk, Zk, jk, Mk, nk, ek, Xk, Uk, gk, pk, qk, Ck, Rk;
-      const Pk = kk.attributes,
-        Lk = null !== (Qk = null === (Jk = mk[kk.name]) || void 0 === Jk ? void 0 : Jk.rootName) && void 0 !== Qk ? Qk : kk.name,
-        ik = null !== (Zk = null !== (jk = Pk.customDisplayName) && void 0 !== jk ? jk : null === (Mk = mk[kk.name]) || void 0 === Mk ? void 0 : Mk.displayName) && void 0 !== Zk ? Zk : lk(mk, Lk);
-      let Ik = ik;
-      const Tk = null === (nk = Pk.customAttributes) || void 0 === nk ? void 0 : nk.enchantmentTier;
-      Tk && (Ik = (0, xk.mb)(ik, {
-        colour: xk.cb[Tk]
+    function gV(VV) {
+      return "touches" in VV || "touch" === VV.pointerType || "pen" === VV.pointerType
+    }
+    const YV = new Set,
+      wV = 50;
+
+    function oV(VV, GV) {
+      var FV;
+      const kV = null === (FV = VV[GV]) || void 0 === FV ? void 0 : FV.displayName;
+      return (0, lV.E)(kV) ? "string" !== typeof GV ? "" : (!YV.has(GV) && YV.size < wV && (YV.add(GV), console.warn(`No item called "${GV}", so its hover shows the name as given`)), GV) : kV
+    }
+
+    function OV(VV, GV, FV) {
+      var kV, yV, XV, MV, LV, jV, RV, eV, gV, YV, wV, OV, tV, qV;
+      const AV = VV.attributes,
+        TV = null !== (kV = null === (yV = GV[VV.name]) || void 0 === yV ? void 0 : yV.rootName) && void 0 !== kV ? kV : VV.name,
+        cV = null !== (XV = null !== (MV = AV.customDisplayName) && void 0 !== MV ? MV : null === (LV = GV[VV.name]) || void 0 === LV ? void 0 : LV.displayName) && void 0 !== XV ? XV : oV(GV, TV);
+      let pV = cV;
+      const aV = null === (jV = AV.customAttributes) || void 0 === jV ? void 0 : jV.enchantmentTier;
+      aV && (pV = (0, fV.lb)(cV, {
+        colour: fV.db[aV]
       }));
-      const vk = null !== (ek = null !== (Xk = null !== (Uk = function(kk, mk) {
-        var Gk;
-        if (void 0 === kk || null !== (Gk = mk.customAttributes) && void 0 !== Gk && Gk.author) return kk;
-        const Qk = (0, hk.zc)(kk);
-        return Qk.every((kk => "string" === typeof kk)) ? kk : Qk.map((kk => "string" === typeof kk ? kk : {
-          icon: kk.icon,
+      const BV = null !== (RV = null !== (eV = null !== (gV = function(VV, GV) {
+        var FV;
+        if (void 0 === VV || null !== (FV = GV.customAttributes) && void 0 !== FV && FV.author) return VV;
+        const kV = (0, iV.Vc)(VV);
+        return kV.every((VV => "string" === typeof VV)) ? VV : kV.map((VV => "string" === typeof VV ? VV : {
+          icon: VV.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(Pk.customDescription, Pk)) && void 0 !== Uk ? Uk : null === (gk = mk[kk.name]) || void 0 === gk ? void 0 : gk.description) && void 0 !== Xk ? Xk : null === (pk = mk[Lk]) || void 0 === pk ? void 0 : pk.description) && void 0 !== ek ? ek : "";
-      let Sk = vk;
-      if (null !== (qk = Pk.customAttributes) && void 0 !== qk && qk.enchantments) Sk = (0, dk.b)(vk, Pk.customAttributes.enchantments, Pk.customAttributes.enchantmentData);
-      else if (Gk[Lk]) Sk = (0, xk.mb)(vk), Sk.push({
+      }(AV.customDescription, AV)) && void 0 !== gV ? gV : null === (YV = GV[VV.name]) || void 0 === YV ? void 0 : YV.description) && void 0 !== eV ? eV : null === (wV = GV[TV]) || void 0 === wV ? void 0 : wV.description) && void 0 !== RV ? RV : "";
+      let mV = BV;
+      if (null !== (OV = AV.customAttributes) && void 0 !== OV && OV.enchantments) mV = (0, dV.e)(BV, AV.customAttributes.enchantments, AV.customAttributes.enchantmentData);
+      else if (FV[TV]) mV = (0, fV.lb)(BV), mV.push({
         str: "\n"
-      }), Sk.push({
+      }), mV.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -232,1022 +238,1081 @@ export const modules = {
           opacity: .75
         }
       });
-      else if (null !== (Ck = Pk.customAttributes) && void 0 !== Ck && Ck.mobSettings) {
-        var uk, Dk;
-        const kk = Pk.customAttributes.mobSettings;
-        var ak, wk;
-        if (Sk = [], (0, ck.F)(Pk.customAttributes.health) || (Sk.push({
+      else if (null !== (tV = AV.customAttributes) && void 0 !== tV && tV.mobSettings) {
+        var DV, CV;
+        const VV = AV.customAttributes.mobSettings;
+        var UV, JV;
+        if (mV = [], (0, lV.E)(AV.customAttributes.health) || (mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
-          }), Sk.push({
-            str: Pk.customAttributes.health.toString()
-          }), (0, ck.F)(kk.maxHealth) || (Sk.push({
+          }), mV.push({
+            str: AV.customAttributes.health.toString()
+          }), (0, lV.E)(VV.maxHealth) || (mV.push({
             str: "/"
-          }), Sk.push({
-            str: kk.maxHealth.toString()
-          }))), !(0, ck.F)(kk.attackDamage) && kk.attackDamage > 0 && (Sk.push({
+          }), mV.push({
+            str: VV.maxHealth.toString()
+          }))), !(0, lV.E)(VV.attackDamage) && VV.attackDamage > 0 && (mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
-          }), Sk.push({
-            str: kk.attackDamage.toString()
-          })), !(0, ck.F)(kk.secondaryAttackDamage) && kk.secondaryAttackDamage > 0 && (Sk.push({
+          }), mV.push({
+            str: VV.attackDamage.toString()
+          })), !(0, lV.E)(VV.secondaryAttackDamage) && VV.secondaryAttackDamage > 0 && (mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
-          }), Sk.push({
-            str: kk.secondaryAttackDamage.toString()
-          })), (0, ck.F)(kk.baseRunningSpeed) || (Sk.push({
+          }), mV.push({
+            str: VV.secondaryAttackDamage.toString()
+          })), (0, lV.E)(VV.baseRunningSpeed) || (mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
-          }), Sk.push({
-            str: kk.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === kk.metaInfo) Sk.push({
+          }), mV.push({
+            str: VV.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === VV.metaInfo) mV.push({
           str: "\n"
-        }), Sk.push({
+        }), mV.push({
           str: {
             translationKey: "general:has"
           }
-        }), Sk.push({
+        }), mV.push({
           str: " "
-        }), Sk.push({
-          icon: null !== (ak = null === (wk = kk.tameInfo) || void 0 === wk ? void 0 : wk.saddleItemName) && void 0 !== ak ? ak : "Saddle",
+        }), mV.push({
+          icon: null !== (UV = null === (JV = VV.tameInfo) || void 0 === JV ? void 0 : JV.saddleItemName) && void 0 !== UV ? UV : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (Sk.push({
+        if (mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             str: "\n"
-          }), kk.petInfo && null !== (uk = kk.tameInfo) && void 0 !== uk && uk.supportsFriendship) {
-          const mk = Hk.e.getIconsFromFriendshipPoints(kk.petInfo.friendshipPoints);
-          for (const kk of mk) Sk.push({
-            icon: kk,
+          }), VV.petInfo && null !== (DV = VV.tameInfo) && void 0 !== DV && DV.supportsFriendship) {
+          const GV = KV.e.getIconsFromFriendshipPoints(VV.petInfo.friendshipPoints);
+          for (const VV of GV) mV.push({
+            icon: VV,
             style: {
               fontSize: "1.5em"
             }
           });
-          Sk.push({
+          mV.push({
             str: "\n"
           });
-          const Gk = Hk.e.getMobHungerLevel(kk.petInfo.lastFedAt);
-          for (const kk of Hk.e.hungerLevelIcons[Gk]) Sk.push({
-            icon: kk,
+          const FV = KV.e.getMobHungerLevel(VV.petInfo.lastFedAt, (0, IV.u)());
+          for (const VV of KV.e.hungerLevelIcons[FV]) mV.push({
+            icon: VV,
             style: {
               fontSize: "1.5em"
             }
           });
-          Sk.push({
+          mV.push({
             str: " "
-          }), Sk.push({
-            str: Hk.e.hungerLevelTranslations[Gk],
+          }), mV.push({
+            str: KV.e.hungerLevelTranslations[FV],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (kk.tameInfo && null !== (Dk = kk.tameInfo) && void 0 !== Dk && Dk.supportsFriendship) {
-          var Ek, Yk;
-          let mk = null !== (Ek = kk.tameInfo.likedFoods) && void 0 !== Ek ? Ek : [];
-          Sk.push({
+        if (VV.tameInfo && null !== (CV = VV.tameInfo) && void 0 !== CV && CV.supportsFriendship) {
+          var EV, uV;
+          let GV = null !== (EV = VV.tameInfo.likedFoods) && void 0 !== EV ? EV : [];
+          mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Hk.e.feedTextColours[Hk.e.MobFoodType.Superliked]
+              color: KV.e.feedTextColours[KV.e.MobFoodType.Superliked]
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
-          }), null !== (Yk = kk.petInfo) && void 0 !== Yk && Yk.superlikedFoodKnown ? (Sk.push({
-            icon: kk.petInfo.superlikedFood,
+          }), null !== (uV = VV.petInfo) && void 0 !== uV && uV.superlikedFoodKnown ? (mV.push({
+            icon: VV.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), mk = mk.filter((mk => mk !== kk.petInfo.superlikedFood))) : Sk.push({
+          }), GV = GV.filter((GV => GV !== VV.petInfo.superlikedFood))) : mV.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), Sk.push({
+          }), mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Hk.e.feedTextColours[Hk.e.MobFoodType.Liked]
+              color: KV.e.feedTextColours[KV.e.MobFoodType.Liked]
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
           });
-          for (const kk of mk) Sk.push({
-            icon: kk,
+          for (const VV of GV) mV.push({
+            icon: VV,
             style: {
               fontSize: "1.5em"
             }
           });
-          Sk.push({
+          mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Hk.e.feedTextColours[Hk.e.MobFoodType.Neutral]
+              color: KV.e.feedTextColours[KV.e.MobFoodType.Neutral]
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
           });
-          for (const Gk of null !== (Ok = kk.tameInfo.neutralFoods) && void 0 !== Ok ? Ok : []) {
-            var Ok;
-            Sk.push({
-              icon: Gk,
+          for (const FV of null !== (rV = VV.tameInfo.neutralFoods) && void 0 !== rV ? rV : []) {
+            var rV;
+            mV.push({
+              icon: FV,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          Sk.push({
+          mV.push({
             str: "\n"
-          }), Sk.push({
+          }), mV.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Hk.e.feedTextColours[Hk.e.MobFoodType.Disliked]
+              color: KV.e.feedTextColours[KV.e.MobFoodType.Disliked]
             }
-          }), Sk.push({
+          }), mV.push({
             str: " "
           });
-          for (const Gk of null !== (Kk = kk.tameInfo.dislikedFoods) && void 0 !== Kk ? Kk : []) {
-            var Kk;
-            Sk.push({
-              icon: Gk,
+          for (const FV of null !== (ZV = VV.tameInfo.dislikedFoods) && void 0 !== ZV ? ZV : []) {
+            var ZV;
+            mV.push({
+              icon: FV,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        Sk.length > 0 ? (Sk.shift(), Sk.unshift(...(0, xk.mb)(vk))) : Sk = (0, xk.mb)(vk)
+        mV.length > 0 ? (mV.shift(), mV.unshift(...(0, fV.lb)(BV))) : mV = (0, fV.lb)(BV)
       }
       return {
-        name: Ik,
-        desc: Sk,
-        fontStyle: null !== (Rk = Pk.customAttributes) && void 0 !== Rk && Rk.author ? "italic" : "normal"
+        name: pV,
+        desc: mV,
+        fontStyle: null !== (qV = AV.customAttributes) && void 0 !== qV && qV.author ? "italic" : "normal"
       }
     }
 
-    function qk(kk, mk, Gk, Qk) {
-      const hk = Zk(kk, Gk),
-        ck = Zk(kk, Qk);
-      if (!hk) return !1;
-      const xk = mk[hk.name].armourReduction,
-        Hk = mk[ck.name].armourReduction;
-      if (Hk === xk) {
-        var Jk, dk, jk, Mk;
-        const kk = null !== (Jk = null === (dk = hk.attributes.customAttributes) || void 0 === dk ? void 0 : dk.enchantmentTier) && void 0 !== Jk ? Jk : "Tier 0",
-          mk = null !== (jk = null === (Mk = ck.attributes.customAttributes) || void 0 === Mk ? void 0 : Mk.enchantmentTier) && void 0 !== jk ? jk : "Tier 0";
-        return parseInt(kk.replace("Tier ", "")) >= parseInt(mk.replace("Tier ", ""))
+    function tV(VV, GV, FV, kV) {
+      const iV = XV(VV, FV),
+        lV = XV(VV, kV);
+      if (!iV) return !1;
+      const fV = GV[iV.name].armourReduction,
+        KV = GV[lV.name].armourReduction;
+      if (KV === fV) {
+        var yV, IV, dV, MV;
+        const VV = null !== (yV = null === (IV = iV.attributes.customAttributes) || void 0 === IV ? void 0 : IV.enchantmentTier) && void 0 !== yV ? yV : "Tier 0",
+          GV = null !== (dV = null === (MV = lV.attributes.customAttributes) || void 0 === MV ? void 0 : MV.enchantmentTier) && void 0 !== dV ? dV : "Tier 0";
+        return parseInt(VV.replace("Tier ", "")) >= parseInt(GV.replace("Tier ", ""))
       }
-      return xk > Hk
+      return fV > KV
     }
 
-    function Ck(kk) {
-      let mk;
-      if ("number" === typeof kk) {
-        const Gk = document.querySelector(`[data-inven-idx="${kk}"]`);
-        if (!Gk) return null;
-        mk = Gk.getBoundingClientRect()
-      } else mk = kk.getBoundingClientRect();
+    function qV(VV) {
+      let GV;
+      if ("number" === typeof VV) {
+        const FV = document.querySelector(`[data-inven-idx="${VV}"]`);
+        if (!FV) return null;
+        GV = FV.getBoundingClientRect()
+      } else GV = VV.getBoundingClientRect();
       return {
-        x: mk.left + mk.width / 2,
-        y: mk.top + mk.height / 2
+        x: GV.left + GV.width / 2,
+        y: GV.top + GV.height / 2
       }
     }
   },
-  38996: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => nk,
-      g: () => ek,
-      h: () => Xk
+  39135: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => LV,
+      e: () => jV,
+      g: () => RV
     });
-    var Qk = Gk(1500),
-      hk = Gk(68),
-      ck = Gk(39004),
-      xk = Gk(1707),
-      Hk = Gk(6948),
-      Jk = Gk(4188),
-      dk = Gk(110),
-      Zk = Gk(2629),
-      jk = Gk(1922),
-      Mk = Gk(1322);
+    var kV = FV(1649),
+      iV = FV(76),
+      lV = FV(39138),
+      fV = FV(1832),
+      KV = FV(7017),
+      yV = FV(4248),
+      IV = FV(116),
+      dV = FV(2696),
+      XV = FV(1988),
+      MV = FV(1444);
 
-    function nk(kk) {
+    function LV(VV) {
       let {
-        show: mk,
-        onClose: Gk
-      } = kk;
+        show: GV,
+        onClose: FV
+      } = VV;
       const {
-        requestedGameNameWithVariation: hk,
-        lobbyName: ck,
-        shownLobbyName: xk
-      } = (0, Zk.l)("connectedGame"), nk = (0, Jk.b)(hk, ck, !1);
-      return dk.featureFlags.canUseInviteLinks && (0, Mk.jsx)(Hk.b, {
+        requestedGameNameWithVariation: iV,
+        lobbyName: lV,
+        shownLobbyName: fV
+      } = (0, dV.i)("connectedGame"), LV = (0, yV.d)(iV, lV, !1);
+      return IV.featureFlags.canUseInviteLinks && (0, MV.jsx)(KV.d, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: mk,
-        close: Gk,
+        show: GV,
+        close: FV,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, Mk.jsxs)(Qk.c, {
+        children: (0, MV.jsxs)(kV.e, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, Mk.jsx)("div", {
+          children: [(0, MV.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, Mk.jsxs)("div", {
+          }), (0, MV.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, Mk.jsx)("div", {
+            children: [(0, MV.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === nk ? (0, Mk.jsx)(jk.b, {}) : nk, (0, Mk.jsx)("br", {}), "Lobby Name: ", xk, (0, Mk.jsx)("br", {}), (0, Mk.jsx)("br", {}), (0, Mk.jsx)("br", {}), (0, Mk.jsx)("div", {
+            }), "Game: ", null === LV ? (0, MV.jsx)(XV.c, {}) : LV, (0, MV.jsx)("br", {}), "Lobby Name: ", fV, (0, MV.jsx)("br", {}), (0, MV.jsx)("br", {}), (0, MV.jsx)("br", {}), (0, MV.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, Mk.jsx)(ek, {})]
+          }), (0, MV.jsx)(jV, {})]
         })
       })
     }
 
-    function ek() {
-      var kk;
-      const mk = null !== (kk = Xk(dk.featureFlags.canUseInviteLinks)) && void 0 !== kk ? kk : "Loading Link...";
-      return dk.featureFlags.canUseInviteLinks && (0, Mk.jsx)(ck.c, {
-        text: mk
+    function jV() {
+      var VV;
+      const GV = null !== (VV = RV(IV.featureFlags.canUseInviteLinks)) && void 0 !== VV ? VV : "Loading Link...";
+      return IV.featureFlags.canUseInviteLinks && (0, MV.jsx)(lV.c, {
+        text: GV
       })
     }
 
-    function Xk(kk) {
-      const [mk, Gk] = (0, hk.useState)(null);
-      return (0, hk.useEffect)((() => {
-        if (!kk) return;
-        let mk = !0;
-        return (0, xk.G)().then((kk => {
-          mk && Gk(kk)
-        })).catch((kk => {
-          console.error("Failed to get invite link:", kk)
+    function RV(VV) {
+      const [GV, FV] = (0, iV.useState)(null);
+      return (0, iV.useEffect)((() => {
+        if (!VV) return;
+        let GV = !0;
+        return (0, fV.E)().then((VV => {
+          GV && FV(VV)
+        })).catch((VV => {
+          console.error("Failed to get invite link:", VV)
         })), () => {
-          mk = !1
+          GV = !1
         }
-      }), [kk]), mk
+      }), [VV]), GV
     }
   },
-  38949: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => gk
+  39069: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => gV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(87),
-      Hk = Gk(38952),
-      Jk = Gk(38935),
-      dk = Gk(10438),
-      Zk = Gk(5296),
-      jk = Gk(5066),
-      Mk = Gk(1347),
-      nk = Gk(38955),
-      ek = Gk(1111),
-      Xk = Gk(5306),
-      Uk = Gk(1322);
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(89),
+      KV = FV(39073),
+      yV = FV(39059),
+      IV = FV(10465),
+      dV = FV(5288),
+      XV = FV(5086),
+      MV = FV(1463),
+      LV = FV(39077),
+      jV = FV(1186),
+      RV = FV(5293),
+      eV = FV(1444);
 
-    function gk(kk) {
+    function gV(VV) {
       let {
-        tabs: mk,
-        value: Gk,
-        onChange: Qk,
-        ariaLabel: gk,
-        reselectable: lk,
-        rowRef: pk,
-        swipeable: qk = !1,
-        dropdown: Ck = !1
-      } = kk;
-      const Rk = (0, ck.useRef)(null),
-        Pk = null !== pk && void 0 !== pk ? pk : Rk,
+        tabs: GV,
+        value: FV,
+        onChange: kV,
+        ariaLabel: gV,
+        reselectable: YV,
+        rowRef: wV,
+        swipeable: oV = !1,
+        dropdown: OV = !1
+      } = VV;
+      const tV = (0, lV.useRef)(null),
+        qV = null !== wV && void 0 !== wV ? wV : tV,
         {
-          tabs: Lk,
-          body: ik,
-          pageTabs: Ik
-        } = (0, ck.useContext)(Jk.h);
-      (0, dk.d)(ik, qk && null !== Lk, (kk => {
-        const hk = mk.findIndex((kk => kk.value === Gk)),
-          ck = mk[hk + kk];
-        void 0 !== ck && Qk(ck.value)
+          tabs: AV,
+          body: TV,
+          pageTabs: cV
+        } = (0, lV.useContext)(yV.h);
+      (0, IV.e)(TV, oV && null !== AV, (VV => {
+        const iV = GV.findIndex((VV => VV.value === FV)),
+          lV = GV[iV + VV];
+        void 0 !== lV && kV(lV.value)
       }));
-      const Tk = (0, ek.i)(Mk.s),
-        vk = mk.length > 1 && (Tk || Ck || Ik),
-        Sk = Ik && mk.length < 2;
-      if ((0, nk.d)(Pk, {
-          attached: null !== Lk && !Sk
-        }), (0, ck.useLayoutEffect)((() => {
-          const kk = Pk.current,
-            mk = null === kk || void 0 === kk ? void 0 : kk.querySelector(".SegmentedToggleOptionSelected");
-          kk && mk && (0, Xk.c)(kk, mk, "x")
-        }), [Gk, Lk, Pk, vk]), null === Lk || Sk) return null;
-      const uk = mk.map((kk => ({
-        value: kk.value,
-        label: (0, Uk.jsxs)("span", {
+      const pV = (0, jV.g)(MV.v),
+        aV = GV.length > 1 && (pV || OV || cV),
+        BV = cV && GV.length < 2;
+      if ((0, LV.b)(qV, {
+          attached: null !== AV && !BV
+        }), (0, lV.useLayoutEffect)((() => {
+          const VV = qV.current,
+            GV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".SegmentedToggleOptionSelected");
+          VV && GV && (0, RV.d)(VV, GV, "x")
+        }), [FV, AV, qV, aV]), null === AV || BV) return null;
+      const mV = GV.map((VV => ({
+        value: VV.value,
+        label: (0, eV.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": kk.value,
-          children: [(0, Uk.jsx)("span", {
+          "data-menu-tab": VV.value,
+          children: [(0, eV.jsx)("span", {
             className: "MenuBarTabIcon",
-            children: (0, Uk.jsx)(Hk.d, {
-              icon: kk.icon
+            children: (0, eV.jsx)(KV.d, {
+              icon: VV.icon
             })
-          }), (0, Uk.jsx)("span", {
+          }), (0, eV.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: kk.label
+            children: VV.label
           })]
         }),
-        ariaLabel: kk.label
+        ariaLabel: VV.label
       })));
-      return (0, xk.createPortal)((0, Uk.jsxs)("div", {
-        ref: Pk,
-        className: hk()({
-          MenuBarTabsDropdown: vk,
-          MenuBarTabs: !vk
+      return (0, fV.createPortal)((0, eV.jsxs)("div", {
+        ref: qV,
+        className: iV()({
+          MenuBarTabsDropdown: aV,
+          MenuBarTabs: !aV
         }),
-        children: [vk && (0, Uk.jsx)(Zk.b, {
-          options: uk,
-          value: Gk,
+        children: [aV && (0, eV.jsx)(dV.b, {
+          options: mV,
+          value: FV,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: kk => {
-            Qk(kk.value)
+          onChange: VV => {
+            kV(VV.value)
           }
-        }), !vk && (0, Uk.jsx)(jk.d, {
-          options: uk,
-          value: Gk,
+        }), !aV && (0, eV.jsx)(XV.c, {
+          options: mV,
+          value: FV,
           padTabs: "2",
-          ariaLabel: gk,
-          reselectable: lk,
-          onChange: Qk
+          ariaLabel: gV,
+          reselectable: YV,
+          onChange: kV
         })]
-      }), Lk)
+      }), AV)
     }
   },
-  38941: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ek,
-      g: () => Xk
+  39062: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => jV,
+      e: () => RV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(38935),
-      Hk = Gk(38949),
-      Jk = Gk(38960),
-      dk = Gk(38962),
-      Zk = Gk(1347),
-      jk = Gk(1111),
-      Mk = Gk(5306),
-      nk = Gk(1322);
-    const ek = (0, ck.forwardRef)((function(kk, mk) {
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(39059),
+      KV = FV(39069),
+      yV = FV(39081),
+      IV = FV(39087),
+      dV = FV(1463),
+      XV = FV(1186),
+      MV = FV(5293),
+      LV = FV(1444);
+    const jV = (0, lV.forwardRef)((function(VV, GV) {
       let {
-        className: Gk,
-        bleed: Qk = !1,
-        clearFoot: ck = !1,
-        ...xk
-      } = kk;
-      return (0, nk.jsx)("div", {
-        ref: mk,
-        className: hk()("FullScreenMenu", {
-          FullScreenMenuBleed: Qk,
-          FullScreenMenuClearFoot: ck
-        }, Gk),
-        ...xk
+        className: FV,
+        bleed: kV = !1,
+        clearFoot: lV = !1,
+        ...fV
+      } = VV;
+      return (0, LV.jsx)("div", {
+        ref: GV,
+        className: iV()("FullScreenMenu", {
+          FullScreenMenuBleed: kV,
+          FullScreenMenuClearFoot: lV
+        }, FV),
+        ...fV
       })
     }));
 
-    function Xk(kk) {
+    function RV(VV) {
       let {
-        tabs: mk,
-        value: Gk,
-        onChange: Qk,
-        ariaLabel: ek,
-        reselectable: Xk = !1,
-        swipeable: Uk = !1,
-        tabsRef: gk,
-        tallTabs: lk = !1,
-        children: pk
-      } = kk;
-      const qk = (0, jk.i)(Zk.g),
+        tabs: GV,
+        value: FV,
+        onChange: kV,
+        ariaLabel: jV,
+        reselectable: RV = !1,
+        swipeable: eV = !1,
+        tabsRef: gV,
+        tallTabs: YV = !1,
+        children: wV
+      } = VV;
+      const oV = (0, XV.g)(dV.j),
         {
-          pageTabs: Ck
-        } = (0, ck.useContext)(xk.h);
-      (0, xk.l)(!qk && !Ck);
-      const Rk = (0, ck.useRef)(null),
-        Pk = (0, ck.useCallback)((kk => {
-          Rk.current = kk, null === gk || void 0 === gk || gk(kk)
-        }), [gk]);
-      return (0, ck.useLayoutEffect)((() => {
-        const kk = Rk.current,
-          mk = null === kk || void 0 === kk ? void 0 : kk.querySelector(".ActiveMenuSideBarBodyTab");
-        kk && mk && (0, Mk.c)(kk, mk, "y")
-      }), [Gk, qk]), (0, nk.jsxs)("div", {
-        className: hk()("TabbedMenu", {
-          TabbedMenuTabsInBar: qk,
-          TabbedMenuUnderBar: Ck && !qk
+          pageTabs: OV
+        } = (0, lV.useContext)(fV.h);
+      (0, fV.j)(!oV && !OV);
+      const tV = (0, lV.useRef)(null),
+        qV = (0, lV.useCallback)((VV => {
+          tV.current = VV, null === gV || void 0 === gV || gV(VV)
+        }), [gV]);
+      return (0, lV.useLayoutEffect)((() => {
+        const VV = tV.current,
+          GV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".ActiveMenuSideBarBodyTab");
+        VV && GV && (0, MV.d)(VV, GV, "y")
+      }), [FV, oV]), (0, LV.jsxs)("div", {
+        className: iV()("TabbedMenu", {
+          TabbedMenuTabsInBar: oV,
+          TabbedMenuUnderBar: OV && !oV
         }),
-        children: [qk && (0, nk.jsx)(Hk.e, {
-          tabs: mk,
-          value: Gk,
-          onChange: Qk,
-          ariaLabel: ek,
-          reselectable: Xk,
-          swipeable: Uk,
+        children: [oV && (0, LV.jsx)(KV.d, {
+          tabs: GV,
+          value: FV,
+          onChange: kV,
+          ariaLabel: jV,
+          reselectable: RV,
+          swipeable: eV,
           dropdown: !0
-        }), !qk && (0, nk.jsxs)("div", {
+        }), !oV && (0, LV.jsxs)("div", {
           className: "TabbedMenuSide",
-          children: [!Ck && (0, nk.jsx)(Jk.e, {
+          children: [!OV && (0, LV.jsx)(yV.d, {
             place: "tabs"
-          }), (0, nk.jsx)("div", {
-            ref: Pk,
+          }), (0, LV.jsx)("div", {
+            ref: qV,
             className: "TabbedMenuTabs",
-            children: (0, nk.jsx)(dk.b, {
-              items: mk.map((kk => ({
-                id: kk.value,
-                title: kk.label,
-                icon: kk.icon,
+            children: (0, LV.jsx)(IV.d, {
+              items: GV.map((VV => ({
+                id: VV.value,
+                title: VV.label,
+                icon: VV.icon,
                 redDot: !1
               }))),
-              selectedItemId: Gk,
-              ariaLabel: ek,
-              onClick: kk => {
-                (kk !== Gk || Xk) && Qk(kk)
+              selectedItemId: FV,
+              ariaLabel: jV,
+              onClick: VV => {
+                (VV !== FV || RV) && kV(VV)
               },
-              tall: lk
+              tall: YV
             })
           })]
-        }), (0, nk.jsx)("div", {
+        }), (0, LV.jsx)("div", {
           className: "TabbedMenuContent",
           "data-pad-tab-panel": !0,
-          children: pk
+          children: wV
         })]
       })
     }
   },
-  38960: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Xk,
-      e: () => Uk
+  39081: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => RV,
+      d: () => eV
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(19),
-      Hk = Gk(12959),
-      Jk = Gk(1298),
-      dk = Gk(1311),
-      Zk = Gk(1307),
-      jk = Gk(1424),
-      Mk = Gk(1807),
-      nk = Gk(1913),
-      ek = Gk(1322);
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(21),
+      KV = FV(12985),
+      yV = FV(1422),
+      IV = FV(1434),
+      dV = FV(1428),
+      XV = FV(1565),
+      MV = FV(1897),
+      LV = FV(1979),
+      jV = FV(1444);
 
-    function Xk(kk) {
+    function RV(VV) {
       let {
-        className: mk,
-        labelClassName: Gk,
-        quiet: Qk,
-        titled: hk,
-        analyticsClick: ck
-      } = kk;
+        className: GV,
+        labelClassName: FV,
+        quiet: kV,
+        titled: iV,
+        analyticsClick: lV
+      } = VV;
       const {
-        t: xk
-      } = (0, jk.F)(), Jk = xk("settingsMenu:exitGame");
-      return (0, ek.jsx)(nk.S, {
-        quiet: Qk,
-        className: mk,
-        analyticsClick: ck,
-        title: hk ? Jk : void 0,
+        t: fV
+      } = (0, XV.D)(), yV = fV("settingsMenu:exitGame");
+      return (0, jV.jsx)(LV.N, {
+        quiet: kV,
+        className: GV,
+        analyticsClick: lV,
+        title: iV ? yV : void 0,
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, Hk.e)()
+          (0, KV.c)()
         },
-        children: (0, ek.jsxs)("span", {
-          className: Gk,
-          children: [(0, ek.jsx)(Mk.c, {
+        children: (0, jV.jsxs)("span", {
+          className: FV,
+          children: [(0, jV.jsx)(MV.e, {
             name: "right-from-bracket"
-          }), (0, ek.jsx)("span", {
+          }), (0, jV.jsx)("span", {
             className: "LeaveLobbyText",
-            children: Jk
+            children: yV
           })]
         })
       })
     }
-    const Uk = (0, Qk.memo)((function(kk) {
+    const eV = (0, kV.memo)((function(VV) {
       let {
-        place: mk
-      } = kk;
+        place: GV
+      } = VV;
       const {
-        gameState: Gk
-      } = (0, xk.o)(["gameState"]), Qk = (0, Zk.G)((0, dk.d)((0, Jk.j)()));
-      return "inGame" !== Gk || "page" !== (null === Qk || void 0 === Qk ? void 0 : Qk.kind) ? null : (0, ek.jsx)(Xk, {
+        gameState: FV
+      } = (0, fV.l)(["gameState"]), kV = (0, dV.Q)((0, IV.d)((0, yV.k)()));
+      return "inGame" !== FV || "page" !== (null === kV || void 0 === kV ? void 0 : kV.kind) ? null : (0, jV.jsx)(RV, {
         quiet: !0,
-        className: ck()("MenuPageLeave", {
-          MenuPageLeaveInBar: "bar" === mk,
-          MenuPageLeaveOnTabs: "tabs" === mk
+        className: lV()("MenuPageLeave", {
+          MenuPageLeaveInBar: "bar" === GV,
+          MenuPageLeaveOnTabs: "tabs" === GV
         }),
         labelClassName: "MenuPageLeaveLabel",
-        titled: "bar" === mk,
+        titled: "bar" === GV,
         analyticsClick: {
           id: "menu.leave_lobby",
-          value: (0, Zk.n)(Qk)
+          value: (0, dV.q)(kV)
         }
       })
     }))
   },
-  39353: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Uk,
-      g: () => gk,
-      i: () => Jk,
-      m: () => Zk,
-      n: () => Mk,
-      r: () => Xk
+  39508: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => eV,
+      f: () => gV,
+      j: () => yV,
+      l: () => dV,
+      p: () => MV,
+      t: () => RV
     });
-    var Qk = Gk(68),
-      hk = Gk(1544),
-      ck = Gk(19);
-    let xk = !1;
-    const Hk = new hk.e;
+    var kV = FV(76),
+      iV = FV(1692),
+      lV = FV(21);
+    let fV = !1;
+    const KV = new iV.b;
 
-    function Jk() {
-      const [kk, mk] = (0, Qk.useState)(xk);
-      return (0, Qk.useEffect)((() => (mk(xk), Hk.add(mk))), []), kk
+    function yV() {
+      const [VV, GV] = (0, kV.useState)(fV);
+      return (0, kV.useEffect)((() => (GV(fV), KV.add(GV))), []), VV
     }
-    const dk = 800;
+    const IV = 800;
 
-    function Zk(kk) {
-      return pk(kk + dk)
+    function dV(VV) {
+      return wV(VV + IV)
     }
-    const jk = 600;
+    const XV = 600;
 
-    function Mk(kk) {
-      return pk(kk + jk)
+    function MV(VV) {
+      return wV(VV + XV)
     }
-    let nk = 0,
-      ek = 0;
+    let LV = 0,
+      jV = 0;
 
-    function Xk(kk) {
-      (0, Qk.useEffect)((() => {
-        if (kk) return lk(nk + 1, ek), () => {
-          lk(nk - 1, ek)
+    function RV(VV) {
+      (0, kV.useEffect)((() => {
+        if (VV) return YV(LV + 1, jV), () => {
+          YV(LV - 1, jV)
         }
-      }), [kk])
+      }), [VV])
     }
 
-    function Uk(kk) {
-      (0, Qk.useEffect)((() => {
-        if (kk) return ck.b.set({
+    function eV(VV) {
+      (0, kV.useEffect)((() => {
+        if (VV) return lV.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          ck.b.set({
+          lV.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [kk])
+      }), [VV])
     }
 
-    function gk(kk) {
-      (0, Qk.useEffect)((() => {
-        if (kk) return lk(nk, ek + 1), () => {
-          lk(nk, ek - 1)
+    function gV(VV) {
+      (0, kV.useEffect)((() => {
+        if (VV) return YV(LV, jV + 1), () => {
+          YV(LV, jV - 1)
         }
-      }), [kk])
+      }), [VV])
     }
 
-    function lk(kk, mk) {
-      nk = kk, ek = mk, ck.b.set({
-        isUiHiddenByPostMatch: kk > 0
+    function YV(VV, GV) {
+      LV = VV, jV = GV, lV.e.set({
+        isUiHiddenByPostMatch: VV > 0
       });
-      const Gk = kk + mk > 0;
-      Gk !== xk && (xk = Gk, Hk.forEach((kk => {
-        kk(Gk)
+      const FV = VV + GV > 0;
+      FV !== fV && (fV = FV, KV.forEach((VV => {
+        VV(FV)
       })))
     }
 
-    function pk(kk) {
-      const [mk, Gk] = (0, Qk.useState)(null);
-      return (0, Qk.useEffect)((() => {
-        const mk = kk - performance.now();
-        if (mk <= 0) return void Gk(kk);
-        const Qk = window.setTimeout((() => {
-          Gk(kk)
-        }), mk);
+    function wV(VV) {
+      const [GV, FV] = (0, kV.useState)(null);
+      return (0, kV.useEffect)((() => {
+        const GV = VV - performance.now();
+        if (GV <= 0) return void FV(VV);
+        const kV = window.setTimeout((() => {
+          FV(VV)
+        }), GV);
         return () => {
-          window.clearTimeout(Qk)
+          window.clearTimeout(kV)
         }
-      }), [kk]), mk === kk || performance.now() >= kk
+      }), [VV]), GV === VV || performance.now() >= VV
     }
   },
-  39094: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => dk
+  39236: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => IV
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(2629),
-      Hk = Gk(1322);
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(2696),
+      KV = FV(1444);
 
-    function Jk(kk) {
-      const mk = Math.floor(kk / 3600),
-        Gk = Math.floor(kk % 3600 / 60),
-        Qk = Math.floor(kk % 60),
-        hk = `${Gk.toString().padStart(2,"0")}:${Qk.toString().padStart(2,"0")}`;
-      return mk > 0 ? `${mk}:${hk}` : hk
+    function yV(VV) {
+      const GV = Math.floor(VV / 3600),
+        FV = Math.floor(VV % 3600 / 60),
+        kV = Math.floor(VV % 60),
+        iV = `${FV.toString().padStart(2,"0")}:${kV.toString().padStart(2,"0")}`;
+      return GV > 0 ? `${GV}:${iV}` : iV
     }
-    const dk = (0, Qk.memo)((function(kk) {
+    const IV = (0, kV.memo)((function(VV) {
       let {
-        className: mk
-      } = kk;
+        className: GV
+      } = VV;
       const {
-        recording: Gk,
-        seconds: Qk
-      } = (0, xk.l)("replayRecorder");
-      return Gk ? (0, Hk.jsxs)("div", {
-        className: ck()("RecordingIndicator", mk),
+        recording: FV,
+        seconds: kV
+      } = (0, fV.i)("replayRecorder");
+      return FV ? (0, KV.jsxs)("div", {
+        className: lV()("RecordingIndicator", GV),
         "data-camera-keeper": "",
-        children: [(0, Hk.jsx)("span", {
+        children: [(0, KV.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, Hk.jsx)("span", {
+        }), (0, KV.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, Hk.jsx)("span", {
+        }), (0, KV.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Jk(Qk)
+          children: yV(kV)
         })]
       }) : null
     }))
   },
-  39351: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      f: () => Hk,
-      j: () => xk
+  39504: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => lV,
+      f: () => KV,
+      i: () => fV
     });
-    var Qk = Gk(1757),
-      hk = Gk(10170);
-    const ck = "Failed to load recording";
+    var kV = FV(1863),
+      iV = FV(10210);
+    const lV = "Failed to load recording";
 
-    function xk(kk, mk, Gk) {
-      var ck;
-      console.error(mk), Qk.NotificationProvider.showAlertPopup({
-        title: kk,
-        subtitle: null !== (ck = (0, hk.n)(mk)) && void 0 !== ck ? ck : Gk,
+    function fV(VV, GV, FV) {
+      var lV;
+      console.error(GV), kV.NotificationProvider.showAlertPopup({
+        title: VV,
+        subtitle: null !== (lV = (0, iV.h)(GV)) && void 0 !== lV ? lV : FV,
         confirmText: "OK"
       })
     }
 
-    function Hk(kk) {
-      xk(ck, kk, hk.c.cantOpen.text)
+    function KV(VV) {
+      fV(lV, VV, iV.b.cantOpen.text)
     }
   },
-  39345: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => ck
+  39499: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => lV
     });
-    var Qk = Gk(2629),
-      hk = Gk(6585);
+    var kV = FV(2696),
+      iV = FV(6640);
 
-    function ck() {
-      const kk = (0, hk.i)(),
-        mk = (0, Qk.j)("replay", (kk => null !== kk));
-      return kk || mk
+    function lV() {
+      const VV = (0, iV.n)(),
+        GV = (0, kV.g)("replay", (VV => null !== VV));
+      return VV || GV
     }
   },
-  39312: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk
+  7988: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => MV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1322);
-    const xk = 21,
-      Hk = 2 * Math.PI * xk;
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(1897),
+      fV = FV(1988),
+      KV = FV(5241),
+      yV = FV(862),
+      IV = FV(5179),
+      dV = FV(6555),
+      XV = FV(1444);
 
-    function Jk(kk) {
+    function MV(VV) {
       let {
-        tier: mk,
-        state: Gk,
-        progress: Qk,
-        size: Jk = "large"
-      } = kk;
-      const dk = hk()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Jk,
-        SeasonPassTierNodeLarge: "large" === Jk,
-        SeasonPassTierNodeReached: "reached" === Gk,
-        SeasonPassTierNodeEarning: "earning" === Gk
+        game: GV
+      } = VV;
+      const FV = (0, yV.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kV = (0, IV.h)(GV, FV),
+        MV = (0, KV.g)(kV),
+        LV = void 0 !== MV.blurhash;
+      return (0, XV.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [MV.isLoading && !LV && (0, XV.jsx)(fV.c, {
+          loaderType: "Secondary"
+        }), !MV.failed && (null !== MV.src || LV) && (0, XV.jsx)("div", {
+          className: iV()("SchematicImage", dV.h, {
+            SchematicImageFadeIn: MV.fadeIn && !LV
+          }),
+          style: (0, dV.g)(MV),
+          children: (0, XV.jsx)(dV.d, {
+            image: MV
+          })
+        }), MV.failed && (0, XV.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, XV.jsx)(lV.e, {
+            name: "face-dizzy"
+          })
+        })]
+      })
+    }
+  },
+  39455: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => yV
+    });
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(1444);
+    const fV = 21,
+      KV = 2 * Math.PI * fV;
+
+    function yV(VV) {
+      let {
+        tier: GV,
+        state: FV,
+        progress: kV,
+        size: yV = "large"
+      } = VV;
+      const IV = iV()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === yV,
+        SeasonPassTierNodeLarge: "large" === yV,
+        SeasonPassTierNodeReached: "reached" === FV,
+        SeasonPassTierNodeEarning: "earning" === FV
       });
-      if ("earning" !== Gk || "large" === Jk) return (0, ck.jsx)("span", {
-        className: dk,
-        children: (0, ck.jsx)("span", {
+      if ("earning" !== FV || "large" === yV) return (0, lV.jsx)("span", {
+        className: IV,
+        children: (0, lV.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: mk
+          children: GV
         })
       });
-      const Zk = Math.max(0, Math.min(1, Qk));
-      return (0, ck.jsxs)("span", {
-        className: dk,
+      const dV = Math.max(0, Math.min(1, kV));
+      return (0, lV.jsxs)("span", {
+        className: IV,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Zk),
-        children: [(0, ck.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * dV),
+        children: [(0, lV.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, ck.jsx)("circle", {
+          children: [(0, lV.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, ck.jsx)("circle", {
+          }), (0, lV.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: xk
-          }), (0, ck.jsx)("circle", {
+            r: fV
+          }), (0, lV.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: xk,
-            strokeDasharray: `${Zk*Hk} ${Hk}`,
+            r: fV,
+            strokeDasharray: `${dV*KV} ${KV}`,
             transform: "rotate(-90 28 28)"
-          }), (0, ck.jsx)("circle", {
+          }), (0, lV.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, ck.jsx)("span", {
+        }), (0, lV.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: mk
+          children: GV
         })]
       })
     }
   },
-  8039: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Uk
+  8111: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => eV
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(7991),
-      Hk = Gk(1922),
-      Jk = Gk(1424),
-      dk = Gk(6147),
-      Zk = Gk(6296),
-      jk = Gk(1807),
-      Mk = Gk(6154),
-      nk = Gk(8048),
-      ek = Gk(8064),
-      Xk = Gk(1322);
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(8070),
+      KV = FV(1988),
+      yV = FV(1565),
+      IV = FV(6152),
+      dV = FV(6328),
+      XV = FV(1897),
+      MV = FV(6159),
+      LV = FV(8115),
+      jV = FV(8133),
+      RV = FV(1444);
 
-    function Uk(kk) {
+    function eV(VV) {
       let {
-        folderName: mk,
-        onTexturePackUpdated: hk,
-        disabled: Uk = !1,
-        maxFileSizeMb: gk,
-        packOwner: lk
-      } = kk;
+        folderName: GV,
+        onTexturePackUpdated: iV,
+        disabled: eV = !1,
+        maxFileSizeMb: gV,
+        packOwner: YV
+      } = VV;
       const {
-        t: pk
-      } = (0, Jk.F)(), [qk, Ck] = (0, Qk.useState)(!1), [Rk, Pk] = (0, Qk.useState)(null), [Lk, ik] = (0, Qk.useState)(null), Ik = (0, Qk.useRef)(null);
-      async function Tk(kk) {
-        Ck(!0);
+        t: wV
+      } = (0, yV.D)(), [oV, OV] = (0, kV.useState)(!1), [tV, qV] = (0, kV.useState)(null), [AV, TV] = (0, kV.useState)([]), cV = (0, kV.useRef)(null);
+      async function pV(VV) {
+        OV(!0), TV([]), cV.current = null;
         try {
-          const mk = await (0, dk.o)(kk);
-          if ("customGame" === lk && (0, Zk.h)(mk)) return void Pk(pk(Zk.b));
-          if (void 0 !== gk) {
-            const kk = JSON.stringify(mk).length / 1048576;
-            if (kk > gk) return void Pk(pk("customTexturePack:packTooBig", {
-              size: kk.toFixed(1),
-              max: gk
+          const {
+            texturePackJson: GV,
+            warnings: kV
+          } = await (0, IV.l)(VV);
+          if ("customGame" === YV && (0, dV.l)(GV)) return void qV(wV(dV.c));
+          if (void 0 !== gV) {
+            const VV = JSON.stringify(GV).length / 1048576;
+            if (VV > gV) return void qV(wV("customTexturePack:packTooBig", {
+              size: VV.toFixed(1),
+              max: gV
             }))
           }
-          Pk(null), ik(null), hk(mk), Ik.current = mk,
-            function(kk, mk) {
-              const Qk = kk.modelOverrides;
-              Qk && Gk.e(298).then((() => Gk(39384))).then((Gk => {
+          qV(null);
+          const lV = kV.map((VV => {
+            let {
+              translationKey: GV,
+              params: FV
+            } = VV;
+            return (0, LV.f)(wV, GV, FV)
+          }));
+          TV(lV), iV(GV), cV.current = GV,
+            function(VV, GV) {
+              const kV = VV.modelOverrides;
+              kV && FV.e(297).then((() => FV(39537))).then((FV => {
                 let {
-                  packDisplayName: hk,
-                  refusedPackModels: ck,
-                  packModelSummary: xk
-                } = Gk;
-                const Hk = hk(kk.metaData);
-                mk(xk(Hk, ck(Hk, Qk, !1)))
-              })).catch((kk => {
-                console.error("Checking the texture pack's models failed:", kk)
+                  packDisplayName: iV,
+                  refusedPackModels: lV,
+                  packModelSummary: fV
+                } = FV;
+                const KV = iV(VV.metaData),
+                  yV = fV(KV, lV(KV, kV, !1));
+                yV && GV(yV)
+              })).catch((VV => {
+                console.error("Checking the texture pack's models failed:", VV)
               }))
-            }(mk, (kk => {
-              Ik.current === mk && ik(kk)
+            }(GV, (VV => {
+              cV.current === GV && TV([...lV, VV])
             }))
-        } catch (mk) {
-          if (mk instanceof Mk.d) {
-            const kk = "customTexturePack:invalidPack" !== mk.translationKey || (0, ek.d)() ? mk.translationKey : "customTexturePack:invalidPackZip";
-            Pk((0, nk.i)(pk, kk, mk.params))
-          } else console.error("Couldn't read the texture pack", mk), Pk(pk("customTexturePack:errorTitle"))
+        } catch (GV) {
+          if (GV instanceof MV.b) {
+            const VV = "customTexturePack:invalidPack" !== GV.translationKey || (0, jV.c)() ? GV.translationKey : "customTexturePack:invalidPackZip";
+            qV((0, LV.f)(wV, VV, GV.params))
+          } else console.error("Couldn't read the texture pack", GV), qV(wV("customTexturePack:errorTitle"))
         } finally {
-          Ck(!1)
+          OV(!1)
         }
       }
       const {
-        getRootProps: vk,
-        getInputProps: Sk,
-        isDragActive: uk,
-        open: Dk
-      } = (0, xk.d)({
-        onDrop: Tk,
+        getRootProps: aV,
+        getInputProps: BV,
+        isDragActive: mV,
+        open: DV
+      } = (0, fV.c)({
+        onDrop: pV,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Uk
+        disabled: eV
       });
-      return (0, Xk.jsxs)("div", {
+      return (0, RV.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Xk.jsxs)("div", {
+        children: [(0, RV.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [pk("settingsMenu:customTextureWarning"), ".", (0, Xk.jsx)("br", {}), pk("settingsMenu:viewDocumentation"), ":", " ", (0, Xk.jsx)("a", {
+          children: [wV("settingsMenu:customTextureWarning"), ".", (0, RV.jsx)("br", {}), wV("settingsMenu:viewDocumentation"), ":", " ", (0, RV.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Rk && (0, Xk.jsxs)("div", {
+        }), tV && (0, RV.jsxs)("div", {
           className: "CustomTextureError",
-          children: [pk("general:error"), ": ", Rk]
-        }), Lk && (0, Xk.jsx)("div", {
-          className: "CustomTextureError",
-          children: Lk
-        }), (0, Xk.jsxs)("div", {
-          ...vk({
-            className: ck()("CustomTextureFolderUpload", {
-              ActiveDrag: uk,
-              Disabled: Uk
+          children: [wV("general:error"), ": ", tV]
+        }), AV.length > 0 && (0, RV.jsxs)("div", {
+          className: "CustomTexturePackWarnings",
+          children: [(0, RV.jsx)("div", {
+            children: wV("customTexturePack:loadedWithSkips")
+          }), AV.map((VV => (0, RV.jsx)("div", {
+            children: VV
+          }, VV)))]
+        }), (0, RV.jsxs)("div", {
+          ...aV({
+            className: lV()("CustomTextureFolderUpload", {
+              ActiveDrag: mV,
+              Disabled: eV
             })
           }),
-          children: [(0, Xk.jsx)("input", {
-            ...Sk({
+          children: [(0, RV.jsx)("input", {
+            ...BV({
               webkitdirectory: "true"
             })
-          }), qk && (0, Xk.jsx)("div", {
+          }), oV && (0, RV.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Xk.jsx)(Hk.b, {})
-          }), !qk && !uk && mk && (0, Xk.jsxs)(Xk.Fragment, {
-            children: [(0, Xk.jsx)("div", {
+            children: (0, RV.jsx)(KV.c, {})
+          }), !oV && !mV && GV && (0, RV.jsxs)(RV.Fragment, {
+            children: [(0, RV.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Xk.jsx)(jk.c, {
+              children: (0, RV.jsx)(XV.e, {
                 name: "folder-image"
               })
-            }), (0, Xk.jsx)("div", {
+            }), (0, RV.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: mk
+              children: GV
             })]
-          }), !qk && (uk || !mk) && (0, Xk.jsxs)(Xk.Fragment, {
-            children: [(0, Xk.jsx)("div", {
+          }), !oV && (mV || !GV) && (0, RV.jsxs)(RV.Fragment, {
+            children: [(0, RV.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Xk.jsx)(jk.c, {
+              children: (0, RV.jsx)(XV.e, {
                 name: "up-from-bracket"
               })
-            }), (0, Xk.jsx)("div", {
+            }), (0, RV.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: pk((0, ek.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: wV((0, jV.c)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !qk && (0, Xk.jsx)(ek.b, {
-            disabled: Uk,
-            openFolderPicker: Dk,
-            onFiles: kk => {
-              Tk(kk)
+          }), !oV && (0, RV.jsx)(jV.b, {
+            disabled: eV,
+            openFolderPicker: DV,
+            onFiles: VV => {
+              pV(VV)
             }
           })]
         })]
       })
     }
   },
-  8064: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      d: () => dk
+  8133: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      c: () => IV
     });
-    var Qk = Gk(68),
-      hk = Gk(1913),
-      ck = Gk(1424),
-      xk = Gk(110),
-      Hk = Gk(6081),
-      Jk = Gk(1322);
+    var kV = FV(76),
+      iV = FV(1979),
+      lV = FV(1565),
+      fV = FV(116),
+      KV = FV(6088),
+      yV = FV(1444);
 
-    function dk() {
-      return !(0, xk.isMobile)()
+    function IV() {
+      return !(0, fV.isMobile)()
     }
 
-    function Zk(kk) {
+    function dV(VV) {
       let {
-        disabled: mk,
-        openFolderPicker: Gk,
-        onFiles: xk
-      } = kk;
+        disabled: GV,
+        openFolderPicker: FV,
+        onFiles: fV
+      } = VV;
       const {
-        t: Zk
-      } = (0, ck.F)(), jk = (0, Qk.useRef)(null);
-      return (0, Jk.jsxs)("div", {
+        t: dV
+      } = (0, lV.D)(), XV = (0, kV.useRef)(null);
+      return (0, yV.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Jk.jsx)("input", {
-          ref: jk,
+        children: [(0, yV.jsx)("input", {
+          ref: XV,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(kk) {
-            const mk = Array.from(kk.target.files);
-            kk.target.value = "", xk(mk)
+          onChange: function(VV) {
+            const GV = Array.from(VV.target.files);
+            VV.target.value = "", fV(GV)
           }
-        }), dk() && (0, Jk.jsx)(hk.d, {
-          disabled: mk,
-          onClick: Gk,
-          children: Zk("general:chooseFolder")
-        }), (0, Jk.jsx)(hk.d, {
-          disabled: mk,
+        }), IV() && (0, yV.jsx)(iV.d, {
+          disabled: GV,
+          onClick: FV,
+          children: dV("general:chooseFolder")
+        }), (0, yV.jsx)(iV.d, {
+          disabled: GV,
           onClick: () => {
-            (0, Hk.f)(jk.current)
+            (0, KV.d)(XV.current)
           },
-          children: Zk("general:chooseZip")
+          children: dV("general:chooseZip")
         })]
       })
     }
   },
-  8032: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Xk,
-      g: () => Uk
+  8107: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => RV,
+      d: () => eV
     });
-    var Qk = Gk(6147),
-      hk = Gk(3021),
-      ck = Gk(68),
-      xk = Gk(1291),
-      Hk = Gk.n(xk),
-      Jk = Gk(1500),
-      dk = Gk(1922),
-      Zk = Gk(6143),
-      jk = Gk(1757),
-      Mk = Gk(8039),
-      nk = Gk(8072),
-      ek = Gk(1322);
+    var kV = FV(6152),
+      iV = FV(3054),
+      lV = FV(76),
+      fV = FV(1414),
+      KV = FV.n(fV),
+      yV = FV(1649),
+      IV = FV(1988),
+      dV = FV(6143),
+      XV = FV(1863),
+      MV = FV(8111),
+      LV = FV(8140),
+      jV = FV(1444);
 
-    function Xk() {
-      var kk;
-      const [, mk] = (0, ck.useReducer)((kk => kk + 1), 0);
+    function RV() {
+      var VV;
+      const [, GV] = (0, lV.useReducer)((VV => VV + 1), 0);
 
-      function Gk(kk) {
-        Zk.b.setFromJson(kk, "player");
-        const Gk = Zk.b.saveTexturePack(),
-          Qk = Zk.b.toJson();
-        Gk.then((kk => {
-          kk && (0, nk.d)(Qk)
-        })), mk()
+      function FV(VV) {
+        dV.e.setFromJson(VV, "player");
+        const FV = dV.e.saveTexturePack(),
+          kV = dV.e.toJson();
+        FV.then((VV => {
+          VV && (0, LV.d)(kV)
+        })), GV()
       }
-      async function xk(kk) {
-        if (Zk.b.getId() !== kk.metaData.id) {
-          if (Zk.b.getId() === hk.o.CUSTOM && Zk.b.getFromFolderName()) {
-            const kk = jk.NotificationProvider.showPromptPopup({
+      async function fV(VV) {
+        if (dV.e.getId() !== VV.metaData.id) {
+          if (dV.e.getId() === iV.r.CUSTOM && dV.e.getFromFolderName()) {
+            const VV = XV.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -1256,27 +1321,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await kk.getResult()) return
+            if (!0 !== await VV.getResult()) return
           }
-          Gk(kk)
+          FV(VV)
         }
       }
-      const Hk = Qk.e,
-        Jk = [Hk, ...Object.values(hk.o).filter((kk => kk !== Hk))];
-      return (0, ek.jsx)(ek.Fragment, {
-        children: (0, ek.jsxs)("div", {
+      const KV = kV.e,
+        yV = [KV, ...Object.values(iV.r).filter((VV => VV !== KV))];
+      return (0, jV.jsx)(jV.Fragment, {
+        children: (0, jV.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, ek.jsx)("div", {
+          children: [(0, jV.jsx)("div", {
             className: "TexturePackList",
-            children: Jk.map((kk => (0, ek.jsx)(Uk, {
-              id: kk,
-              isSelected: kk === Zk.b.getId(),
-              setSelected: xk
-            }, kk)))
-          }), Zk.b.getId() === hk.o.CUSTOM && (0, ek.jsx)(Mk.d, {
-            folderName: null !== (kk = Zk.b.getFromFolderName()) && void 0 !== kk ? kk : null,
-            onTexturePackUpdated: function(kk) {
-              Gk(kk)
+            children: yV.map((VV => (0, jV.jsx)(eV, {
+              id: VV,
+              isSelected: VV === dV.e.getId(),
+              setSelected: fV
+            }, VV)))
+          }), dV.e.getId() === iV.r.CUSTOM && (0, jV.jsx)(MV.c, {
+            folderName: null !== (VV = dV.e.getFromFolderName()) && void 0 !== VV ? VV : null,
+            onTexturePackUpdated: function(VV) {
+              FV(VV)
             },
             packOwner: "player"
           })]
@@ -1284,219 +1349,238 @@ export const modules = {
       })
     }
 
-    function Uk(kk) {
+    function eV(VV) {
       let {
-        id: mk,
-        isSelected: Gk,
-        setSelected: xk,
-        disabled: Zk = !1
-      } = kk;
-      const [jk, Mk] = (0, ck.useState)(!0), [nk, Xk] = (0, ck.useState)(""), [Uk, gk] = (0, ck.useState)(""), [lk, pk] = (0, ck.useState)(""), qk = (0, ck.useRef)({});
-      return (0, ck.useEffect)((() => {
-        (0, Qk.l)(mk).then((kk => {
-          var mk;
-          kk && (qk.current = kk, Mk(!1), Xk(qk.current.metaData.name), gk(qk.current.metaData.author), pk(null !== (mk = qk.current.metaData.previewImage) && void 0 !== mk ? mk : ""))
-        })).catch((kk => {
-          console.warn(`Failed to fetch texture pack ${mk}`, kk)
+        id: GV,
+        isSelected: FV,
+        setSelected: fV,
+        disabled: dV = !1
+      } = VV;
+      const [XV, MV] = (0, lV.useState)(!0), [LV, RV] = (0, lV.useState)(""), [eV, gV] = (0, lV.useState)(""), [YV, wV] = (0, lV.useState)(""), oV = (0, lV.useRef)({});
+      return (0, lV.useEffect)((() => {
+        (0, kV.j)(GV).then((VV => {
+          var GV;
+          VV && (oV.current = VV, MV(!1), RV(oV.current.metaData.name), gV(oV.current.metaData.author), wV(null !== (GV = oV.current.metaData.previewImage) && void 0 !== GV ? GV : ""))
+        })).catch((VV => {
+          console.warn(`Failed to fetch texture pack ${GV}`, VV)
         }))
-      }), [mk]), (0, ek.jsxs)(Jk.c, {
+      }), [GV]), (0, jV.jsxs)(yV.e, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Zk || void 0,
-        className: Hk()("TexturePack", {
-          Selected: Gk,
-          Custom: mk === hk.o.CUSTOM,
-          Disabled: Zk
+        "aria-disabled": dV || void 0,
+        className: KV()("TexturePack", {
+          Selected: FV,
+          Custom: GV === iV.r.CUSTOM,
+          Disabled: dV
         }),
         onClick: () => {
-          jk || Zk || xk(qk.current)
+          XV || dV || fV(oV.current)
         },
-        children: [(0, ek.jsx)("div", {
+        children: [(0, jV.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: lk ? `url(${lk})` : void 0
+            backgroundImage: YV ? `url(${YV})` : void 0
           }
-        }), jk && (0, ek.jsx)("div", {
+        }), XV && (0, jV.jsx)("div", {
           className: "TexturePackName",
-          children: (0, ek.jsx)(dk.b, {})
-        }), !jk && nk && (0, ek.jsx)("div", {
+          children: (0, jV.jsx)(IV.c, {})
+        }), !XV && LV && (0, jV.jsx)("div", {
           className: "TexturePackName",
-          children: nk
-        }), !jk && Uk && (0, ek.jsx)("div", {
+          children: LV
+        }), !XV && eV && (0, jV.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Uk
+          children: eV
         })]
       })
     }
   },
-  8048: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      e: () => xk,
-      i: () => ck
+  8115: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      d: () => fV,
+      f: () => lV
     });
-    var Qk = Gk(8050);
-    const hk = [kk => kk.strict ? "strict" : "nonStrict", kk => kk.program];
+    var kV = FV(8120);
+    const iV = [VV => VV.strict ? "strict" : "nonStrict", VV => VV.program];
 
-    function ck(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Qk = {};
-      for (const hk in Gk) Qk[hk] = `\0${hk}\0`;
-      return kk(mk, Qk).replace(/\0(\w+)\0/g, ((kk, mk) => Gk[mk]))
+    function lV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kV = {};
+      for (const iV in FV) kV[iV] = `\0${iV}\0`;
+      return VV(GV, kV).replace(/\0(\w+)\0/g, ((VV, GV) => FV[GV]))
     }
 
-    function xk(kk) {
-      return null === kk.file ? null : kk.line > 0 ? `${kk.file}:${kk.line}` : kk.file
+    function fV(VV) {
+      return null === VV.file ? null : VV.line > 0 ? `${VV.file}:${VV.line}` : VV.file
     }
 
-    function Hk(kk) {
-      const mk = new Map(kk.map((kk => [Jk(kk).join("."), kk])));
-      if (0 === mk.size) return [];
-      const Gk = Zk([...mk.values()]);
-      return 0 === Gk[0].length ? [] : Gk
+    function KV(VV) {
+      const GV = new Map(VV.map((VV => [yV(VV).join("."), VV])));
+      if (0 === GV.size) return [];
+      const FV = dV([...GV.values()]);
+      return 0 === FV[0].length ? [] : FV
     }
 
-    function Jk(kk) {
-      return hk.map((mk => mk(kk)))
+    function yV(VV) {
+      return iV.map((GV => GV(VV)))
     }
-    const dk = hk.map((kk => new Set(Qk.f.map(kk)).size));
+    const IV = iV.map((VV => new Set(kV.f.map(VV)).size));
 
-    function Zk(kk) {
-      const mk = hk.map((mk => new Set(kk.map(mk)))),
-        Gk = mk.reduce(((kk, mk) => kk * mk.size), 1),
-        Qk = mk.every(((kk, mk) => 1 === kk.size || kk.size === dk[mk]));
-      if (Gk === kk.length && Qk) return [hk.filter(((kk, Gk) => 1 === mk[Gk].size)).map((mk => mk(kk[0])))];
-      let ck = null;
-      for (let xk = 0; xk < hk.length; xk++) {
-        if (1 === mk[xk].size) continue;
-        const Gk = jk(kk, hk[xk]).flatMap(Zk);
-        (null === ck || Gk.length < ck.length) && (ck = Gk)
+    function dV(VV) {
+      const GV = iV.map((GV => new Set(VV.map(GV)))),
+        FV = GV.reduce(((VV, GV) => VV * GV.size), 1),
+        kV = GV.every(((VV, GV) => 1 === VV.size || VV.size === IV[GV]));
+      if (FV === VV.length && kV) return [iV.filter(((VV, FV) => 1 === GV[FV].size)).map((GV => GV(VV[0])))];
+      let lV = null;
+      for (let fV = 0; fV < iV.length; fV++) {
+        if (1 === GV[fV].size) continue;
+        const FV = XV(VV, iV[fV]).flatMap(dV);
+        (null === lV || FV.length < lV.length) && (lV = FV)
       }
-      return ck
+      return lV
     }
 
-    function jk(kk, mk) {
-      const Gk = new Map;
-      for (const hk of kk) {
-        var Qk;
-        const kk = mk(hk);
-        Gk.set(kk, [...null !== (Qk = Gk.get(kk)) && void 0 !== Qk ? Qk : [], hk])
+    function XV(VV, GV) {
+      const FV = new Map;
+      for (const iV of VV) {
+        var kV;
+        const VV = GV(iV);
+        FV.set(VV, [...null !== (kV = FV.get(VV)) && void 0 !== kV ? kV : [], iV])
       }
-      return [...Gk.values()]
+      return [...FV.values()]
     }
   },
-  39004: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Jk
+  39138: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => yV
     });
-    var Qk = Gk(5436),
-      hk = Gk(1424),
-      ck = Gk(5482),
-      xk = Gk(1913),
-      Hk = Gk(1322);
+    var kV = FV(5448),
+      iV = FV(1565),
+      lV = FV(5488),
+      fV = FV(1979),
+      KV = FV(1444);
 
-    function Jk(kk) {
+    function yV(VV) {
       let {
-        text: mk,
-        shareLabel: Gk
-      } = kk;
+        text: GV,
+        shareLabel: FV
+      } = VV;
       const {
-        t: Jk
-      } = (0, hk.F)(), [dk, Zk] = (0, ck.m)(), jk = void 0 !== Gk && (0, ck.i)();
-      return (0, Hk.jsxs)("div", {
+        t: yV
+      } = (0, iV.D)(), [IV, dV] = (0, lV.j)(), XV = void 0 !== FV && (0, lV.f)();
+      return (0, KV.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, Hk.jsx)("div", {
+        children: [(0, KV.jsx)("div", {
           className: "CopyTextRowText",
-          children: mk
-        }), (0, Hk.jsx)(xk.d, {
+          children: GV
+        }), (0, KV.jsx)(fV.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            jk ? (0, ck.k)(mk, {
+            XV ? (0, lV.g)(GV, {
               useShareSheet: !0,
-              onOutcome: kk => {
-                "copied" === kk && Zk()
+              onOutcome: VV => {
+                "copied" === VV && dV()
               }
-            }) : ((0, Qk.g)(mk).catch((kk => {
-              console.error("Failed to copy text:", kk)
-            })), Zk())
+            }) : ((0, kV.f)(GV).catch((VV => {
+              console.error("Failed to copy text:", VV)
+            })), dV())
           },
-          disabled: dk,
-          children: dk ? Jk("general:copied") : jk ? Gk : Jk("general:copy")
+          disabled: IV,
+          children: IV ? yV("general:copied") : XV ? FV : yV("general:copy")
         })]
       })
     }
   },
-  38962: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk
+  39246: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1807),
-      xk = Gk(2847),
-      Hk = Gk(1913),
-      Jk = Gk(38952),
-      dk = Gk(1322);
+    var kV = FV(7025),
+      iV = FV(7008);
 
-    function Zk(kk) {
+    function lV(VV) {
       let {
-        items: mk,
-        link: Gk,
-        onClick: Qk,
-        selectedItemId: Zk,
-        padStartsOnTab: jk = !0,
-        ariaLabel: Mk,
-        tall: nk = !1
-      } = kk;
-      return (0, dk.jsxs)("div", {
-        className: hk()("MenuSideBarBody", {
-          MenuSideBarBodyTall: nk
+        children: GV,
+        showing: FV,
+        globallyUniqueKey: lV,
+        alwaysMountChildren: fV = !1,
+        doGameplayStartStopOnShow: KV = !0,
+        keepsMovement: yV = !1
+      } = VV;
+      return (0, iV.e)(!0, FV, lV, yV), (0, kV.d)(KV, FV), FV || fV ? GV : null
+    }
+  },
+  39087: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => dV
+    });
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(1897),
+      fV = FV(2899),
+      KV = FV(1979),
+      yV = FV(39073),
+      IV = FV(1444);
+
+    function dV(VV) {
+      let {
+        items: GV,
+        link: FV,
+        onClick: kV,
+        selectedItemId: dV,
+        padStartsOnTab: XV = !0,
+        ariaLabel: MV,
+        tall: LV = !1
+      } = VV;
+      return (0, IV.jsxs)("div", {
+        className: iV()("MenuSideBarBody", {
+          MenuSideBarBodyTall: LV
         }),
         "data-pad-tabs": "2",
-        children: [(0, dk.jsx)("div", {
+        children: [(0, IV.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": Mk,
-          children: mk.map((kk => (0, dk.jsxs)("button", {
+          "aria-label": MV,
+          children: GV.map((VV => (0, IV.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": kk.id,
-            "data-pad-selected": Zk === kk.id ? "true" : void 0,
-            "data-pad-default-focus": jk && Zk === kk.id || void 0,
-            "aria-pressed": Zk === kk.id,
-            className: hk()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: Zk === kk.id
+            "data-menu-tab": VV.id,
+            "data-pad-selected": dV === VV.id ? "true" : void 0,
+            "data-pad-default-focus": XV && dV === VV.id || void 0,
+            "aria-pressed": dV === VV.id,
+            className: iV()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: dV === VV.id
             }),
-            onMouseDown: Hk.lb,
+            onMouseDown: KV.gb,
             onClick: () => {
-              Qk(kk.id)
+              kV(VV.id)
             },
-            children: [void 0 !== kk.icon && (0, dk.jsx)("div", {
+            children: [void 0 !== VV.icon && (0, IV.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, dk.jsx)(Jk.d, {
-                icon: kk.icon
+              children: (0, IV.jsx)(yV.d, {
+                icon: VV.icon
               })
-            }), (0, dk.jsx)("div", {
+            }), (0, IV.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: kk.title
-            }), kk.redDot && (0, dk.jsx)(xk.d, {
+              children: VV.title
+            }), VV.redDot && (0, IV.jsx)(fV.e, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, kk.id)))
-        }), Gk && (0, dk.jsxs)("div", {
-          ...(0, Hk.pb)(),
+          }, VV.id)))
+        }), FV && (0, IV.jsxs)("div", {
+          ...(0, KV.ib)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: Gk.onClick,
-          children: [(0, dk.jsx)("div", {
+          onClick: FV.onClick,
+          children: [(0, IV.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, dk.jsx)(ck.c, {
-              name: Gk.faIcon
+            children: (0, IV.jsx)(lV.e, {
+              name: FV.faIcon
             })
-          }), (0, dk.jsx)("div", {
-            children: Gk.title
-          }), (0, dk.jsx)(ck.c, {
+          }), (0, IV.jsx)("div", {
+            children: FV.title
+          }), (0, IV.jsx)(lV.e, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1504,633 +1588,633 @@ export const modules = {
       })
     }
   },
-  39193: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk
+  39335: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => KV
     });
-    var Qk = Gk(757),
-      hk = Gk(2629),
-      ck = Gk(4249),
-      xk = Gk(4188);
+    var kV = FV(167),
+      iV = FV(2696),
+      lV = FV(4304),
+      fV = FV(4248);
 
-    function Hk() {
+    function KV() {
       const {
-        requestedGameNameWithVariation: kk,
-        gameNameWithVariation: mk,
-        lobbyName: Gk
-      } = (0, hk.l)("connectedGame"), Hk = (0, xk.b)(kk, Gk, !1), Jk = (0, ck.n)("customVariationTitle") || (0, Qk.r)(mk || kk || "");
-      return null !== Hk && Jk ? `${Hk} ${Jk}` : Hk
+        requestedGameNameWithVariation: VV,
+        gameNameWithVariation: GV,
+        lobbyName: FV
+      } = (0, iV.i)("connectedGame"), KV = (0, fV.d)(VV, FV, !1), yV = (0, lV.l)("customVariationTitle") || (0, kV.r)(GV || VV || "");
+      return null !== KV && yV ? `${KV} ${yV}` : KV
     }
   },
-  39327: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk
+  39474: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
     });
-    var Qk = Gk(68),
-      hk = Gk(19),
-      ck = Gk(1905);
+    var kV = FV(76),
+      iV = FV(21),
+      lV = FV(1966);
 
-    function xk(kk) {
-      const [mk, Gk] = (0, Qk.useState)((() => hk.b.get("clientEscMenuOptions")[kk]));
-      return (0, ck.h)("appManagerUpdated|clientEscMenuOptions", (mk => {
-        Gk(mk[kk])
-      })), mk
+    function fV(VV) {
+      const [GV, FV] = (0, kV.useState)((() => iV.e.get("clientEscMenuOptions")[VV]));
+      return (0, lV.d)("appManagerUpdated|clientEscMenuOptions", (GV => {
+        FV(GV[VV])
+      })), GV
     }
   },
-  10306: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck
+  10336: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => lV
     });
-    var Qk = Gk(68),
-      hk = Gk(39);
+    var kV = FV(76),
+      iV = FV(36);
 
-    function ck(kk, mk) {
-      var Gk;
-      const [ck, xk] = (0, Qk.useState)(null !== (Gk = hk.j.getItem(kk)) && void 0 !== Gk ? Gk : mk);
-      return [ck, mk => {
-        hk.j.setItem(kk, mk), xk(mk)
+    function lV(VV, GV) {
+      var FV;
+      const [lV, fV] = (0, kV.useState)(null !== (FV = iV.j.getItem(VV)) && void 0 !== FV ? FV : GV);
+      return [lV, GV => {
+        iV.j.setItem(VV, GV), fV(GV)
       }]
     }
   },
-  39201: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk
+  39343: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => KV
     });
-    var Qk = Gk(68),
-      hk = Gk(932);
-    const ck = 2e3,
-      xk = 1e3;
+    var kV = FV(76),
+      iV = FV(971);
+    const lV = 2e3,
+      fV = 1e3;
 
-    function Hk(kk) {
+    function KV(VV) {
       let {
-        idleOnly: mk = !1
+        idleOnly: GV = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const [Gk, Hk] = (0, Qk.useState)(kk);
-      return kk && !Gk && Hk(!0), (0, Qk.useEffect)((() => {
-        if (Gk) return;
-        if (mk) return (0, hk.e)() ? (0, hk.h)((() => {
-          Hk(!0)
+      const [FV, KV] = (0, kV.useState)(VV);
+      return VV && !FV && KV(!0), (0, kV.useEffect)((() => {
+        if (FV) return;
+        if (GV) return (0, iV.c)() ? (0, iV.d)((() => {
+          KV(!0)
         })) : void 0;
-        let kk = !0;
-        const Qk = () => {
-            kk && (kk = !1, Hk(!0))
+        let VV = !0;
+        const kV = () => {
+            VV && (VV = !1, KV(!0))
           },
-          Jk = "function" === typeof window.requestIdleCallback,
-          dk = Jk ? window.requestIdleCallback(Qk, {
-            timeout: ck
+          yV = "function" === typeof window.requestIdleCallback,
+          IV = yV ? window.requestIdleCallback(kV, {
+            timeout: lV
           }) : void 0,
-          Zk = setTimeout(Qk, Jk ? ck : xk);
+          dV = setTimeout(kV, yV ? lV : fV);
         return () => {
-          kk = !1, clearTimeout(Zk), void 0 !== dk && window.cancelIdleCallback(dk)
+          VV = !1, clearTimeout(dV), void 0 !== IV && window.cancelIdleCallback(IV)
         }
-      }), [Gk, mk]), Gk
+      }), [FV, GV]), FV
     }
   },
-  39338: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => hk
+  39486: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV
     });
-    var Qk = Gk(68);
+    var kV = FV(76);
 
-    function hk(kk, mk) {
-      (0, Qk.useLayoutEffect)((() => {
-        if (!mk) return;
-        const Gk = document.documentElement.classList;
-        return Gk.add(kk), () => {
-          Gk.remove(kk)
+    function iV(VV, GV) {
+      (0, kV.useLayoutEffect)((() => {
+        if (!GV) return;
+        const FV = document.documentElement.classList;
+        return FV.add(VV), () => {
+          FV.remove(VV)
         }
-      }), [kk, mk])
+      }), [VV, GV])
     }
   },
-  38955: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
+  39077: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV
     });
-    var Qk = Gk(68);
+    var kV = FV(76);
 
-    function hk(kk) {
+    function iV(VV) {
       let {
-        attached: mk = !0,
-        onWheel: Gk
+        attached: GV = !0,
+        onWheel: FV
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const hk = (0, Qk.useRef)(Gk);
-      hk.current = Gk, (0, Qk.useEffect)((() => {
-        if (!mk) return;
-        const Gk = kk.current;
+      const iV = (0, kV.useRef)(FV);
+      iV.current = FV, (0, kV.useEffect)((() => {
+        if (!GV) return;
+        const FV = VV.current;
 
-        function Qk(kk) {
-          var mk;
-          null === (mk = hk.current) || void 0 === mk || mk.call(hk), Math.abs(kk.deltaY) <= Math.abs(kk.deltaX) || Gk.scrollWidth <= Gk.clientWidth || (kk.preventDefault(), Gk.scrollLeft += kk.deltaY)
+        function kV(VV) {
+          var GV;
+          null === (GV = iV.current) || void 0 === GV || GV.call(iV), Math.abs(VV.deltaY) <= Math.abs(VV.deltaX) || FV.scrollWidth <= FV.clientWidth || (VV.preventDefault(), FV.scrollLeft += VV.deltaY)
         }
-        return Gk.addEventListener("wheel", Qk, {
+        return FV.addEventListener("wheel", kV, {
           passive: !1
         }), () => {
-          Gk.removeEventListener("wheel", Qk)
+          FV.removeEventListener("wheel", kV)
         }
-      }), [kk, mk])
+      }), [VV, GV])
     }
   },
-  39159: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      e: () => jk
+  39288: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      d: () => XV
     });
-    var Qk = Gk(12840),
-      hk = Gk(27),
-      ck = Gk(1905),
-      xk = Gk(39139),
-      Hk = Gk(39151);
-    const Jk = "bedwarsShopKey";
-    let dk = null;
+    var kV = FV(12876),
+      iV = FV(27),
+      lV = FV(1966),
+      fV = FV(39265),
+      KV = FV(39278);
+    const yV = "bedwarsShopKey";
+    let IV = null;
 
-    function Zk(kk, mk) {
-      const Gk = (0, Hk.C)(kk, (kk => (0, xk.f)(mk, kk, (0, Qk.d)(kk, null))));
-      JSON.stringify(Gk) !== JSON.stringify(dk) && (dk = Gk, hk.l.Ij(Jk, Gk, !0))
+    function dV(VV, GV) {
+      const FV = (0, KV.J)(VV, (VV => (0, fV.h)(GV, VV, (0, kV.e)(VV, null))));
+      JSON.stringify(FV) !== JSON.stringify(IV) && (IV = FV, iV.i.wX(yV, FV, !0))
     }
 
-    function jk() {
-      return (0, ck.k)(Jk, dk)
+    function XV() {
+      return (0, lV.f)(yV, IV)
     }
   },
-  39151: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => uk,
-      E: () => Lk,
-      H: () => Pk,
-      K: () => Ck,
-      M: () => pk,
-      b: () => Uk,
-      c: () => Jk,
-      d: () => Mk,
-      e: () => ik,
-      g: () => nk,
-      k: () => Rk,
-      m: () => jk,
-      p: () => dk,
-      s: () => Zk,
-      v: () => Tk,
-      y: () => gk
+  39278: (VV, GV, FV) => {
+    FV.d(GV, {
+      D: () => dV,
+      F: () => pV,
+      H: () => gV,
+      J: () => mV,
+      M: () => AV,
+      Q: () => qV,
+      S: () => OV,
+      W: () => wV,
+      e: () => eV,
+      i: () => yV,
+      k: () => MV,
+      o: () => TV,
+      s: () => LV,
+      t: () => tV,
+      v: () => XV,
+      z: () => IV
     });
-    var Qk = Gk(39155),
-      hk = Gk(39139),
-      ck = Gk(1347);
-    const xk = {
+    var kV = FV(39280),
+      iV = FV(39265),
+      lV = FV(1463);
+    const fV = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      Hk = {
+      KV = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function Jk(kk, mk) {
-      return (0, ck.s)(kk, mk) ? "upright" : (0, ck.k)(kk, mk) ? "phone" : "wide"
+    function yV(VV, GV) {
+      return (0, lV.v)(VV, GV) ? "upright" : (0, lV.m)(VV, GV) ? "phone" : "wide"
     }
 
-    function dk(kk) {
-      return null === kk || "recycle" === kk
+    function IV(VV) {
+      return null === VV || "recycle" === VV
     }
 
-    function Zk(kk) {
-      return "done" === kk || "lost" === kk
+    function dV(VV) {
+      return "done" === VV || "lost" === VV
     }
 
-    function jk(kk) {
-      return Object.keys(kk).some((mk => !!kk[mk].bedwars))
+    function XV(VV) {
+      return Object.keys(VV).some((GV => !!VV[GV].bedwars))
     }
 
-    function Mk(kk) {
-      const mk = [],
-        Gk = [];
-      for (const Qk of (0, hk.l)(kk)) {
-        const hk = kk[Qk].bedwars;
-        hk ? mk.push({
-          categoryKey: Qk,
-          tab: hk.tab
-        }) : Gk.push({
-          categoryKey: Qk,
+    function MV(VV) {
+      const GV = [],
+        FV = [];
+      for (const kV of (0, iV.q)(VV)) {
+        const iV = VV[kV].bedwars;
+        iV ? GV.push({
+          categoryKey: kV,
+          tab: iV.tab
+        }) : FV.push({
+          categoryKey: kV,
           tab: null
         })
       }
-      return [...mk, ...Gk]
+      return [...GV, ...FV]
     }
 
-    function nk(kk) {
-      return Mk(kk).map((kk => {
+    function LV(VV) {
+      return MV(VV).map((VV => {
         let {
-          categoryKey: mk
-        } = kk;
-        return mk
+          categoryKey: GV
+        } = VV;
+        return GV
       }))
     }
 
-    function ek(kk, mk) {
-      var Gk, Qk;
-      return null !== (Gk = null === (Qk = Mk(kk).find((kk => {
+    function jV(VV, GV) {
+      var FV, kV;
+      return null !== (FV = null === (kV = MV(VV).find((VV => {
         let {
-          tab: Gk
-        } = kk;
-        return mk(Gk)
-      }))) || void 0 === Qk ? void 0 : Qk.categoryKey) && void 0 !== Gk ? Gk : null
+          tab: FV
+        } = VV;
+        return GV(FV)
+      }))) || void 0 === kV ? void 0 : kV.categoryKey) && void 0 !== FV ? FV : null
     }
 
-    function Xk(kk) {
-      for (const Gk in kk) {
-        var mk;
-        const Qk = null === (mk = kk[Gk].bedwars) || void 0 === mk ? void 0 : mk.grid;
-        if (Qk) return Qk
+    function RV(VV) {
+      for (const FV in VV) {
+        var GV;
+        const kV = null === (GV = VV[FV].bedwars) || void 0 === GV ? void 0 : GV.grid;
+        if (kV) return kV
       }
       return null
     }
 
-    function Uk(kk, mk) {
-      const Gk = Xk(kk);
-      return Gk ? "upright" === mk ? {
-        ...Hk,
-        columns: Gk.uprightColumns,
+    function eV(VV, GV) {
+      const FV = RV(VV);
+      return FV ? "upright" === GV ? {
+        ...KV,
+        columns: FV.uprightColumns,
         fullTiles: !0
-      } : "phone" === mk ? {
-        columns: Gk.columns,
+      } : "phone" === GV ? {
+        columns: FV.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...xk,
-        columns: Gk.columns
-      } : "upright" === mk ? Hk : xk
+        ...fV,
+        columns: FV.columns
+      } : "upright" === GV ? KV : fV
     }
 
-    function gk(kk, mk) {
-      return Xk(kk) ? mk.maxRows : Math.min(mk.maxRows, function(kk, mk) {
+    function gV(VV, GV) {
+      return RV(VV) ? GV.maxRows : Math.min(GV.maxRows, function(VV, GV) {
         let {
-          columns: Gk
-        } = mk, Qk = 1;
+          columns: FV
+        } = GV, kV = 1;
         for (const {
-            categoryKey: hk,
-            tab: ck
+            categoryKey: iV,
+            tab: lV
           }
-          of Mk(kk)) dk(ck) || (Qk = Math.max(Qk, qk(kk[hk].items, Gk)));
-        return Qk
-      }(kk, mk))
+          of MV(VV)) IV(lV) || (kV = Math.max(kV, oV(VV[iV].items, FV)));
+        return kV
+      }(VV, GV))
     }
 
-    function lk(kk, mk, Gk) {
-      const Qk = new Map;
+    function YV(VV, GV, FV) {
+      const kV = new Map;
       for (const {
-          categoryKey: hk,
-          tab: ck
+          categoryKey: iV,
+          tab: lV
         }
-        of Mk(kk)) {
-        if (dk(ck)) continue;
-        const xk = kk[hk].items,
-          Hk = Math.max(1, qk(xk, mk.columns, Ck(kk, hk, Gk))),
-          Jk = Rk(xk) ? Hk : 0;
-        Qk.set(`${Hk}:${Jk}`, {
-          rows: Hk,
-          chipRows: Jk
+        of MV(VV)) {
+        if (IV(lV)) continue;
+        const fV = VV[iV].items,
+          KV = Math.max(1, oV(fV, GV.columns, OV(VV, iV, FV))),
+          yV = tV(fV) ? KV : 0;
+        kV.set(`${KV}:${yV}`, {
+          rows: KV,
+          chipRows: yV
         })
       }
-      return [...Qk.values()]
+      return [...kV.values()]
     }
 
-    function pk(kk, mk, Gk) {
-      return `max(${[{rows:gk(kk,mk),chipRows:0},...lk(kk,mk,Gk)].map((kk=>{let{rows:mk,chipRows:Gk}=kk;return`
+    function wV(VV, GV, FV) {
+      return `max(${[{rows:gV(VV,GV),chipRows:0},...YV(VV,GV,FV)].map((VV=>{let{rows:GV,chipRows:FV}=VV;return`
       $ {
-        mk
+        GV
       }*
       var (--bwTileH) + $ {
-        Gk
+        FV
       }*
       var (--bwChipH) + $ {
-        mk - 1
+        GV - 1
       }*
       var (--bwGap)`})).join(", ")})`
     }
 
-    function qk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Qk = null !== Gk && void 0 !== Gk ? Gk : Math.ceil(Lk(kk).length / mk);
-      return ik(kk).length > 0 ? Qk + 1 : Qk
+    function oV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kV = null !== FV && void 0 !== FV ? FV : Math.ceil(AV(VV).length / GV);
+      return TV(VV).length > 0 ? kV + 1 : kV
     }
 
-    function Ck(kk, mk, Gk) {
-      var Qk;
-      const hk = Xk(kk);
-      return "upright" === Gk && hk && null !== (Qk = kk[mk].bedwars) && void 0 !== Qk && Qk.transposeUpright ? hk.columns : null
+    function OV(VV, GV, FV) {
+      var kV;
+      const iV = RV(VV);
+      return "upright" === FV && iV && null !== (kV = VV[GV].bedwars) && void 0 !== kV && kV.transposeUpright ? iV.columns : null
     }
 
-    function Rk(kk) {
-      return Object.values(kk).some((kk => {
-        var mk;
-        return void 0 !== (null === (mk = kk.bedwars) || void 0 === mk ? void 0 : mk.chipIn)
+    function tV(VV) {
+      return Object.values(VV).some((VV => {
+        var GV;
+        return void 0 !== (null === (GV = VV.bedwars) || void 0 === GV ? void 0 : GV.chipIn)
       }))
     }
 
-    function Pk(kk, mk) {
-      const Gk = kk.bedwars;
-      return null !== Gk && void 0 !== Gk && Gk.lost ? "lost" : !1 === kk.canBuy || null !== Gk && void 0 !== Gk && Gk.tiers && Gk.tiers.owned >= Gk.tiers.total ? "done" : mk ? "buy" : "short"
+    function qV(VV, GV) {
+      const FV = VV.bedwars;
+      return null !== FV && void 0 !== FV && FV.lost ? "lost" : !1 === VV.canBuy || null !== FV && void 0 !== FV && FV.tiers && FV.tiers.owned >= FV.tiers.total ? "done" : GV ? "buy" : "short"
     }
 
-    function Lk(kk) {
-      return (0, hk.l)(kk).filter((mk => {
-        var Gk;
-        return !(null !== (Gk = kk[mk].bedwars) && void 0 !== Gk && Gk.board)
+    function AV(VV) {
+      return (0, iV.q)(VV).filter((GV => {
+        var FV;
+        return !(null !== (FV = VV[GV].bedwars) && void 0 !== FV && FV.board)
       }))
     }
 
-    function ik(kk) {
-      const mk = [];
-      for (const hk of Qk.g)
-        for (const Qk in kk) {
-          var Gk;
-          (null === (Gk = kk[Qk].bedwars) || void 0 === Gk ? void 0 : Gk.board) === hk && mk.push({
-            stat: hk,
-            itemKey: Qk
+    function TV(VV) {
+      const GV = [];
+      for (const iV of kV.f)
+        for (const kV in VV) {
+          var FV;
+          (null === (FV = VV[kV].bedwars) || void 0 === FV ? void 0 : FV.board) === iV && GV.push({
+            stat: iV,
+            itemKey: kV
           })
         }
-      return mk
+      return GV
     }
-    const Ik = ["quickBuy", "luckyBlocks"];
+    const cV = ["quickBuy", "luckyBlocks"];
 
-    function Tk(kk) {
-      return null !== kk && Ik.includes(kk)
-    }
-
-    function vk(kk) {
-      var mk;
-      return null !== (mk = ek(kk, Tk)) && void 0 !== mk ? mk : ek(kk, (kk => "upgrades" === kk))
+    function pV(VV) {
+      return null !== VV && cV.includes(VV)
     }
 
-    function Sk(kk, mk) {
-      const Gk = ek(kk, Tk);
-      return null !== Gk && Object.values(kk[Gk].items).some(mk)
+    function aV(VV) {
+      var GV;
+      return null !== (GV = jV(VV, pV)) && void 0 !== GV ? GV : jV(VV, (VV => "upgrades" === VV))
     }
 
-    function uk(kk, mk) {
-      return jk(kk) ? {
-        opens: vk(kk),
-        goldDot: Sk(kk, mk)
+    function BV(VV, GV) {
+      const FV = jV(VV, pV);
+      return null !== FV && Object.values(VV[FV].items).some(GV)
+    }
+
+    function mV(VV, GV) {
+      return XV(VV) ? {
+        opens: aV(VV),
+        goldDot: BV(VV, GV)
       } : null
     }
   },
-  39075: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => gk
+  39209: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => gV
     });
-    Gk(39081);
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(39066);
+    FV(39215);
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(39207);
 
-    function Hk(kk, mk) {
-      return Math.max(1, Math.round(kk * mk))
+    function KV(VV, GV) {
+      return Math.max(1, Math.round(VV * GV))
     }
 
-    function Jk(kk, mk) {
-      const Gk = mk * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Qk = function(kk, mk) {
-          if (kk.lines) return Hk(kk.lineThickness, mk) % 2;
-          if (kk.dot) return Hk(kk.dotSize, mk) % 2;
-          return dk(kk, mk) % 2
-        }(kk, mk),
-        hk = Zk(kk.lineThickness * Gk, Qk),
-        ck = Hk(kk.lineLength, Gk),
-        xk = Math.round(kk.gap * Gk),
-        Jk = kk.outline > 0 ? Hk(kk.outline, Gk) : 0,
-        Mk = [];
-      if (kk.lines && (Mk.push({
-          x: hk + xk,
+    function yV(VV, GV) {
+      const FV = GV * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        kV = function(VV, GV) {
+          if (VV.lines) return KV(VV.lineThickness, GV) % 2;
+          if (VV.dot) return KV(VV.dotSize, GV) % 2;
+          return IV(VV, GV) % 2
+        }(VV, GV),
+        iV = dV(VV.lineThickness * FV, kV),
+        lV = KV(VV.lineLength, FV),
+        fV = Math.round(VV.gap * FV),
+        yV = VV.outline > 0 ? KV(VV.outline, FV) : 0,
+        MV = [];
+      if (VV.lines && (MV.push({
+          x: iV + fV,
           y: 0,
-          w: ck,
-          h: hk,
+          w: lV,
+          h: iV,
           arm: "right"
-        }), Mk.push({
-          x: -xk - ck,
+        }), MV.push({
+          x: -fV - lV,
           y: 0,
-          w: ck,
-          h: hk,
+          w: lV,
+          h: iV,
           arm: "left"
-        }), Mk.push({
+        }), MV.push({
           x: 0,
-          y: hk + xk,
-          w: hk,
-          h: ck,
+          y: iV + fV,
+          w: iV,
+          h: lV,
           arm: "down"
-        }), kk.tStyle || Mk.push({
+        }), VV.tStyle || MV.push({
           x: 0,
-          y: -xk - ck,
-          w: hk,
-          h: ck,
+          y: -fV - lV,
+          w: iV,
+          h: lV,
           arm: "up"
-        }), 0 === xk && Mk.push({
+        }), 0 === fV && MV.push({
           x: 0,
           y: 0,
-          w: hk,
-          h: hk
-        })), kk.dot) {
-        const mk = Zk(kk.dotSize * Gk, Qk),
-          ck = kk.lines && 0 === xk && kk.dotSize > kk.lineThickness ? Math.max(mk, hk + 2) : mk,
-          Hk = (hk - ck) / 2;
-        Mk.push({
-          x: Hk,
-          y: Hk,
-          w: ck,
-          h: ck
+          w: iV,
+          h: iV
+        })), VV.dot) {
+        const GV = dV(VV.dotSize * FV, kV),
+          lV = VV.lines && 0 === fV && VV.dotSize > VV.lineThickness ? Math.max(GV, iV + 2) : GV,
+          KV = (iV - lV) / 2;
+        MV.push({
+          x: KV,
+          y: KV,
+          w: lV,
+          h: lV
         })
       }
-      const nk = Mk.map((kk => ({
-        ...kk,
-        x: kk.x - Jk,
-        y: kk.y - Jk,
-        w: kk.w + 2 * Jk,
-        h: kk.h + 2 * Jk
+      const LV = MV.map((VV => ({
+        ...VV,
+        x: VV.x - yV,
+        y: VV.y - yV,
+        w: VV.w + 2 * yV,
+        h: VV.h + 2 * yV
       })));
-      let ek = null,
-        Xk = null;
-      if (kk.circle) {
-        const mk = Hk(kk.circleThickness, Gk),
-          ck = function(kk, mk) {
-            return kk + (kk % 2 === mk ? 0 : 1)
-          }(dk(kk, Gk), Qk),
-          xk = (hk - ck) / 2;
-        ek = jk(xk, ck, mk), Jk > 0 && (Xk = jk(xk - Jk, ck + 2 * Jk, mk + 2 * Jk))
+      let jV = null,
+        RV = null;
+      if (VV.circle) {
+        const GV = KV(VV.circleThickness, FV),
+          lV = function(VV, GV) {
+            return VV + (VV % 2 === GV ? 0 : 1)
+          }(IV(VV, FV), kV),
+          fV = (iV - lV) / 2;
+        jV = XV(fV, lV, GV), yV > 0 && (RV = XV(fV - yV, lV + 2 * yV, GV + 2 * yV))
       }
       return {
-        cell: hk,
-        fills: Mk,
-        outlines: Jk > 0 ? nk : [],
-        ring: ek,
-        ringOutline: Xk
+        cell: iV,
+        fills: MV,
+        outlines: yV > 0 ? LV : [],
+        ring: jV,
+        ringOutline: RV
       }
     }
 
-    function dk(kk, mk) {
-      return Math.round(kk.circleRadius * mk * 2 + Hk(kk.circleThickness, mk))
+    function IV(VV, GV) {
+      return Math.round(VV.circleRadius * GV * 2 + KV(VV.circleThickness, GV))
     }
 
-    function Zk(kk, mk) {
-      return Math.max(2 - mk, 2 * Math.round((kk - mk) / 2) + mk)
+    function dV(VV, GV) {
+      return Math.max(2 - GV, 2 * Math.round((VV - GV) / 2) + GV)
     }
 
-    function jk(kk, mk, Gk) {
-      const Qk = 2 * Gk >= mk - 1;
+    function XV(VV, GV, FV) {
+      const kV = 2 * FV >= GV - 1;
       return {
-        x: kk,
-        y: kk,
-        size: mk,
-        border: Math.min(Gk, Math.floor(mk / 2)),
-        filled: Qk
+        x: VV,
+        y: VV,
+        size: GV,
+        border: Math.min(FV, Math.floor(GV / 2)),
+        filled: kV
       }
     }
-    var Mk = Gk(1322);
-    const nk = 1.4,
-      ek = .999,
-      Xk = .001;
+    var MV = FV(1444);
+    const LV = 1.4,
+      jV = .999,
+      RV = .001;
 
-    function Uk(kk) {
-      return String(kk ? ek : Xk)
+    function eV(VV) {
+      return String(VV ? jV : RV)
     }
 
-    function gk(kk) {
-      return "classic" === kk.settings.style ? (0, Mk.jsx)(qk, {
-        ...kk
-      }) : (0, Mk.jsx)(Tk, {
-        ...kk
+    function gV(VV) {
+      return "classic" === VV.settings.style ? (0, MV.jsx)(oV, {
+        ...VV
+      }) : (0, MV.jsx)(pV, {
+        ...VV
       })
     }
-    const lk = .125;
+    const YV = .125;
 
-    function pk(kk, mk) {
-      const Gk = {};
-      if (kk.color !== xk.h.color && (Gk.color = (0, xk.l)(kk.color)), kk.opacity !== xk.h.opacity && (Gk.opacity = kk.opacity / 100), kk.outline !== xk.h.outline || kk.outlineColor !== xk.h.outlineColor) {
-        const mk = kk.outline,
-          Qk = (0, xk.l)(kk.outlineColor);
-        Gk.textShadow = mk > 0 ? `-${mk}px 0 ${Qk}, 0 ${mk}px ${Qk}, ${mk}px 0 ${Qk}, 0 -${mk}px ${Qk}` : "none"
+    function wV(VV, GV) {
+      const FV = {};
+      if (VV.color !== fV.h.color && (FV.color = (0, fV.m)(VV.color)), VV.opacity !== fV.h.opacity && (FV.opacity = VV.opacity / 100), VV.outline !== fV.h.outline || VV.outlineColor !== fV.h.outlineColor) {
+        const GV = VV.outline,
+          kV = (0, fV.m)(VV.outlineColor);
+        FV.textShadow = GV > 0 ? `-${GV}px 0 ${kV}, 0 ${GV}px ${kV}, ${GV}px 0 ${kV}, 0 -${GV}px ${kV}` : "none"
       }
-      if (kk.size !== xk.h.size) {
-        const Qk = kk.size / 100;
-        Gk.fontSize = mk ? `calc(max(1.3rem, 18px) * ${Qk})` : `calc(1.3rem * ${Qk})`, Gk.marginTop = `-${lk}em`, Gk.transformOrigin = `50% calc(50% + ${lk}em)`
+      if (VV.size !== fV.h.size) {
+        const kV = VV.size / 100;
+        FV.fontSize = GV ? `calc(max(1.3rem, 18px) * ${kV})` : `calc(1.3rem * ${kV})`, FV.marginTop = `-${YV}em`, FV.transformOrigin = `50% calc(50% + ${YV}em)`
       }
-      return Gk
+      return FV
     }
 
-    function qk(kk) {
+    function oV(VV) {
       let {
-        settings: mk,
-        touch: Gk,
-        inPreview: Qk,
-        inEditor: xk,
-        pressed: Hk = !1,
-        pressRef: Jk
-      } = kk;
-      const dk = (0, ck.useRef)(null),
-        Zk = (0, ck.useRef)(null),
-        jk = void 0 !== Jk && mk.growOnClick;
-      (0, ck.useLayoutEffect)((() => {
-        if (Jk && jk) return Jk.current = kk => {
-          dk.current && Zk.current && (dk.current.style.opacity = Uk(!kk), Zk.current.style.opacity = Uk(kk))
+        settings: GV,
+        touch: FV,
+        inPreview: kV,
+        inEditor: fV,
+        pressed: KV = !1,
+        pressRef: yV
+      } = VV;
+      const IV = (0, lV.useRef)(null),
+        dV = (0, lV.useRef)(null),
+        XV = void 0 !== yV && GV.growOnClick;
+      (0, lV.useLayoutEffect)((() => {
+        if (yV && XV) return yV.current = VV => {
+          IV.current && dV.current && (IV.current.style.opacity = eV(!VV), dV.current.style.opacity = eV(VV))
         }, () => {
-          Jk.current = null
+          yV.current = null
         }
-      }), [Jk, jk]);
-      const ek = kk => (0, Mk.jsx)("div", {
-        className: hk()("Crosshair", {
-          Touch: Gk,
-          CrosshairInPreview: Qk,
-          CrosshairInEditor: xk || Qk
+      }), [yV, XV]);
+      const jV = VV => (0, MV.jsx)("div", {
+        className: iV()("Crosshair", {
+          Touch: FV,
+          CrosshairInPreview: kV,
+          CrosshairInEditor: fV || kV
         }),
         style: {
-          transform: kk ? `scale(${nk})` : "scale(1)",
-          ...pk(mk, Gk)
+          transform: VV ? `scale(${LV})` : "scale(1)",
+          ...wV(GV, FV)
         },
         children: "+"
       });
-      return jk ? (0, Mk.jsxs)(Mk.Fragment, {
-        children: [(0, Mk.jsx)("div", {
+      return XV ? (0, MV.jsxs)(MV.Fragment, {
+        children: [(0, MV.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: dk,
+          ref: IV,
           style: {
-            opacity: Uk(!Hk)
+            opacity: eV(!KV)
           },
-          children: ek(!1)
-        }), (0, Mk.jsx)("div", {
+          children: jV(!1)
+        }), (0, MV.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: Zk,
+          ref: dV,
           style: {
-            opacity: Uk(Hk)
+            opacity: eV(KV)
           },
-          children: ek(!0)
+          children: jV(!0)
         })]
-      }) : ek(Hk && mk.growOnClick)
+      }) : jV(KV && GV.growOnClick)
     }
 
-    function Ck(kk, mk) {
-      return kk / mk + "px"
+    function OV(VV, GV) {
+      return VV / GV + "px"
     }
 
-    function Rk(kk, mk, Gk, Qk) {
+    function tV(VV, GV, FV, kV) {
       return {
-        ...ik(kk, mk, Gk),
-        width: Ck(kk.w, Gk),
-        height: Ck(kk.h, Gk),
-        background: Qk
+        ...TV(VV, GV, FV),
+        width: OV(VV.w, FV),
+        height: OV(VV.h, FV),
+        background: kV
       }
     }
 
-    function Pk(kk, mk, Gk) {
+    function qV(VV, GV, FV) {
       return {
-        left: Ck(kk.x, mk),
-        top: Ck(kk.y, mk),
-        width: Ck(kk.size, mk),
-        height: Ck(kk.size, mk),
-        borderWidth: Ck(kk.border, mk),
-        borderColor: Gk,
-        background: kk.filled ? Gk : void 0
+        left: OV(VV.x, GV),
+        top: OV(VV.y, GV),
+        width: OV(VV.size, GV),
+        height: OV(VV.size, GV),
+        borderWidth: OV(VV.border, GV),
+        borderColor: FV,
+        background: VV.filled ? FV : void 0
       }
     }
-    const Lk = {
+    const AV = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function ik(kk, mk, Gk) {
-      const [Qk, hk] = kk.arm ? Lk[kk.arm] : [0, 0], ck = Math.round(mk * Gk);
+    function TV(VV, GV, FV) {
+      const [kV, iV] = VV.arm ? AV[VV.arm] : [0, 0], lV = Math.round(GV * FV);
       return {
-        left: Ck(kk.x + Qk * ck, Gk),
-        top: Ck(kk.y + hk * ck, Gk)
+        left: OV(VV.x + kV * lV, FV),
+        top: OV(VV.y + iV * lV, FV)
       }
     }
 
-    function Ik(kk) {
-      return kk.arm ? {
-        "data-arm": kk.arm,
-        "data-x": kk.x,
-        "data-y": kk.y
+    function cV(VV) {
+      return VV.arm ? {
+        "data-arm": VV.arm,
+        "data-x": VV.x,
+        "data-y": VV.y
       } : {}
     }
 
-    function Tk(kk) {
+    function pV(VV) {
       let {
-        settings: mk,
-        inPreview: Gk,
-        inEditor: Qk,
-        pressed: Hk = !1,
-        spread: dk,
-        spreadRef: Zk
-      } = kk;
-      const jk = (0, ck.useRef)(null),
+        settings: GV,
+        inPreview: FV,
+        inEditor: kV,
+        pressed: KV = !1,
+        spread: IV,
+        spreadRef: dV
+      } = VV;
+      const XV = (0, lV.useRef)(null),
         {
-          box: ek,
-          dpr: Xk
-        } = function(kk) {
-          const [mk, Gk] = (0, ck.useState)({
+          box: jV,
+          dpr: RV
+        } = function(VV) {
+          const [GV, FV] = (0, lV.useState)({
             box: {
               left: 0,
               top: 0,
@@ -2139,200 +2223,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, ck.useLayoutEffect)((() => {
-            const mk = kk.current;
-            if (!mk) return;
-            const Qk = () => {
-              const kk = mk.getBoundingClientRect(),
-                Qk = window.devicePixelRatio || 1;
-              Gk((mk => mk.dpr === Qk && mk.box.left === kk.left && mk.box.top === kk.top && mk.box.width === kk.width && mk.box.height === kk.height ? mk : {
+          return (0, lV.useLayoutEffect)((() => {
+            const GV = VV.current;
+            if (!GV) return;
+            const kV = () => {
+              const VV = GV.getBoundingClientRect(),
+                kV = window.devicePixelRatio || 1;
+              FV((GV => GV.dpr === kV && GV.box.left === VV.left && GV.box.top === VV.top && GV.box.width === VV.width && GV.box.height === VV.height ? GV : {
                 box: {
-                  left: kk.left,
-                  top: kk.top,
-                  width: kk.width,
-                  height: kk.height
+                  left: VV.left,
+                  top: VV.top,
+                  width: VV.width,
+                  height: VV.height
                 },
-                dpr: Qk
+                dpr: kV
               }))
             };
-            Qk();
-            const hk = new ResizeObserver(Qk);
-            return hk.observe(mk), window.addEventListener("resize", Qk), window.addEventListener("scroll", Qk, !0), () => {
-              hk.disconnect(), window.removeEventListener("resize", Qk), window.removeEventListener("scroll", Qk, !0)
+            kV();
+            const iV = new ResizeObserver(kV);
+            return iV.observe(GV), window.addEventListener("resize", kV), window.addEventListener("scroll", kV, !0), () => {
+              iV.disconnect(), window.removeEventListener("resize", kV), window.removeEventListener("scroll", kV, !0)
             }
-          }), [kk]), mk
-        }(jk),
-        Uk = (0, ck.useRef)(Xk);
-      Uk.current = Xk;
-      const gk = Jk(mk, Xk, Hk && mk.growOnClick ? nk : 1),
-        lk = function(kk, mk, Gk) {
-          const Qk = Math.round((kk.left + kk.width / 2) * Gk - mk / 2),
-            hk = Math.round((kk.top + kk.height / 2) * Gk - mk / 2);
+          }), [VV]), GV
+        }(XV),
+        eV = (0, lV.useRef)(RV);
+      eV.current = RV;
+      const gV = yV(GV, RV, KV && GV.growOnClick ? LV : 1),
+        YV = function(VV, GV, FV) {
+          const kV = Math.round((VV.left + VV.width / 2) * FV - GV / 2),
+            iV = Math.round((VV.top + VV.height / 2) * FV - GV / 2);
           return {
-            x: Qk / Gk - kk.left,
-            y: hk / Gk - kk.top
+            x: kV / FV - VV.left,
+            y: iV / FV - VV.top
           }
-        }(ek, gk.cell, Xk),
-        pk = (0, xk.l)(mk.color),
-        qk = (0, xk.l)(mk.outlineColor),
-        Ck = (0, ck.useRef)(0);
-      (0, ck.useLayoutEffect)((() => {
-        if (Zk) return Zk.current = kk => {
-          var mk;
-          Ck.current = kk, null === (mk = jk.current) || void 0 === mk || mk.querySelectorAll("[data-arm]").forEach((mk => {
-            Object.assign(mk.style, ik(function(kk) {
+        }(jV, gV.cell, RV),
+        wV = (0, fV.m)(GV.color),
+        oV = (0, fV.m)(GV.outlineColor),
+        OV = (0, lV.useRef)(0);
+      (0, lV.useLayoutEffect)((() => {
+        if (dV) return dV.current = VV => {
+          var GV;
+          OV.current = VV, null === (GV = XV.current) || void 0 === GV || GV.querySelectorAll("[data-arm]").forEach((GV => {
+            Object.assign(GV.style, TV(function(VV) {
               return {
-                x: Number(kk.dataset.x),
-                y: Number(kk.dataset.y),
-                arm: kk.dataset.arm
+                x: Number(VV.dataset.x),
+                y: Number(VV.dataset.y),
+                arm: VV.dataset.arm
               }
-            }(mk), kk, Uk.current))
+            }(GV), VV, eV.current))
           }))
         }, () => {
-          Zk.current = null
+          dV.current = null
         }
-      }), [Zk]);
-      const Lk = null !== dk && void 0 !== dk ? dk : Ck.current;
-      return (0, Mk.jsx)("div", {
-        ref: jk,
-        className: hk()("CrosshairShapes", {
-          CrosshairInPreview: Gk,
-          CrosshairInEditor: Qk || Gk,
-          CrosshairSpreads: void 0 !== Zk
+      }), [dV]);
+      const AV = null !== IV && void 0 !== IV ? IV : OV.current;
+      return (0, MV.jsx)("div", {
+        ref: XV,
+        className: iV()("CrosshairShapes", {
+          CrosshairInPreview: FV,
+          CrosshairInEditor: kV || FV,
+          CrosshairSpreads: void 0 !== dV
         }),
-        children: (0, Mk.jsx)("div", {
+        children: (0, MV.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: lk.x,
-            top: lk.y,
-            opacity: mk.opacity / 100
+            left: YV.x,
+            top: YV.y,
+            opacity: GV.opacity / 100
           },
-          children: (0, Mk.jsxs)("div", {
+          children: (0, MV.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [gk.ringOutline && (0, Mk.jsx)("div", {
+            children: [gV.ringOutline && (0, MV.jsx)("div", {
               className: "CrosshairRing",
-              style: Pk(gk.ringOutline, Xk, qk)
-            }), gk.outlines.map(((kk, mk) => (0, Mk.jsx)("div", {
+              style: qV(gV.ringOutline, RV, oV)
+            }), gV.outlines.map(((VV, GV) => (0, MV.jsx)("div", {
               className: "CrosshairPart",
-              ...Ik(kk),
-              style: Rk(kk, Lk, Xk, qk)
-            }, `o${mk}`))), gk.ring && (0, Mk.jsx)("div", {
+              ...cV(VV),
+              style: tV(VV, AV, RV, oV)
+            }, `o${GV}`))), gV.ring && (0, MV.jsx)("div", {
               className: "CrosshairRing",
-              style: Pk(gk.ring, Xk, pk)
-            }), gk.fills.map(((kk, mk) => (0, Mk.jsx)("div", {
+              style: qV(gV.ring, RV, wV)
+            }), gV.fills.map(((VV, GV) => (0, MV.jsx)("div", {
               className: "CrosshairPart",
-              ...Ik(kk),
-              style: Rk(kk, Lk, Xk, pk)
-            }, `f${mk}`)))]
+              ...cV(VV),
+              style: tV(VV, AV, RV, wV)
+            }, `f${GV}`)))]
           })
         })
       })
     }
   },
-  39083: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Zk,
-      f: () => Uk,
-      h: () => Xk
+  39222: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => dV,
+      f: () => eV,
+      i: () => RV
     });
-    var Qk = Gk(39066);
-    const hk = "XH1-",
-      ck = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      xk = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      Hk = ["color", "outlineColor"],
-      Jk = 1 + 3 * Hk.length + xk.length + 1,
-      dk = Math.ceil(8 * Jk / Math.log2(62)),
-      Zk = hk.length + dk;
+    var kV = FV(39207);
+    const iV = "XH1-",
+      lV = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      fV = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      KV = ["color", "outlineColor"],
+      yV = 1 + 3 * KV.length + fV.length + 1,
+      IV = Math.ceil(8 * yV / Math.log2(62)),
+      dV = iV.length + IV;
 
-    function jk(kk) {
-      let mk = 90;
-      for (const Gk of kk) mk = 31 * mk + Gk & 255;
-      return mk
+    function XV(VV) {
+      let GV = 90;
+      for (const FV of VV) GV = 31 * GV + FV & 255;
+      return GV
     }
-    const Mk = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      nk = BigInt(Mk.length);
+    const MV = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      LV = BigInt(MV.length);
 
-    function ek(kk, mk) {
-      let Gk = 0n;
-      for (const hk of kk) {
-        const kk = Mk.indexOf(hk);
-        if (kk < 0) return null;
-        Gk = Gk * nk + BigInt(kk)
+    function jV(VV, GV) {
+      let FV = 0n;
+      for (const iV of VV) {
+        const VV = MV.indexOf(iV);
+        if (VV < 0) return null;
+        FV = FV * LV + BigInt(VV)
       }
-      if (Gk >> BigInt(8 * mk) !== 0n) return null;
-      const Qk = [];
-      for (let hk = 0; hk < mk; hk++) Qk.unshift(Number(0xffn & Gk)), Gk >>= 8n;
-      return Qk
+      if (FV >> BigInt(8 * GV) !== 0n) return null;
+      const kV = [];
+      for (let iV = 0; iV < GV; iV++) kV.unshift(Number(0xffn & FV)), FV >>= 8n;
+      return kV
     }
 
-    function Xk(kk) {
-      let mk = "shapes" === kk.style ? 1 : 0;
-      ck.forEach(((Gk, Qk) => {
-        kk[Gk] && (mk |= 1 << Qk + 1)
+    function RV(VV) {
+      let GV = "shapes" === VV.style ? 1 : 0;
+      lV.forEach(((FV, kV) => {
+        VV[FV] && (GV |= 1 << kV + 1)
       }));
-      const Gk = [mk];
-      for (const hk of Hk) {
-        const mk = (0, Qk.i)(hk, kk[hk]);
-        Gk.push(mk >> 16 & 255, mk >> 8 & 255, 255 & mk)
+      const FV = [GV];
+      for (const iV of KV) {
+        const GV = (0, kV.l)(iV, VV[iV]);
+        FV.push(GV >> 16 & 255, GV >> 8 & 255, 255 & GV)
       }
-      for (const hk of xk) {
+      for (const iV of fV) {
         const {
-          min: mk,
-          step: ck
-        } = Qk.d[hk];
-        Gk.push(Math.round(((0, Qk.i)(hk, kk[hk]) - mk) / ck))
+          min: GV,
+          step: lV
+        } = kV.e[iV];
+        FV.push(Math.round(((0, kV.l)(iV, VV[iV]) - GV) / lV))
       }
-      return Gk.push(jk(Gk)), hk + function(kk, mk) {
-        let Gk = 0n;
-        for (const hk of kk) Gk = Gk << 8n | BigInt(hk);
-        let Qk = "";
-        for (let hk = 0; hk < mk; hk++) Qk = Mk[Number(Gk % nk)] + Qk, Gk /= nk;
-        return Qk
-      }(Gk, dk)
+      return FV.push(XV(FV)), iV + function(VV, GV) {
+        let FV = 0n;
+        for (const iV of VV) FV = FV << 8n | BigInt(iV);
+        let kV = "";
+        for (let iV = 0; iV < GV; iV++) kV = MV[Number(FV % LV)] + kV, FV /= LV;
+        return kV
+      }(FV, IV)
     }
 
-    function Uk(kk) {
-      for (const mk of kk.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${dk}})`, "gi"))) {
-        const kk = gk(ek(mk[1], Jk));
-        if (kk) return kk
+    function eV(VV) {
+      for (const GV of VV.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${IV}})`, "gi"))) {
+        const VV = gV(jV(GV[1], yV));
+        if (VV) return VV
       }
       return null
     }
 
-    function gk(kk) {
-      if (!kk || kk.length !== Jk || jk(kk.slice(0, -1)) !== kk[kk.length - 1]) return null;
-      const mk = kk[0],
-        Gk = {
-          ...Qk.h,
-          style: 1 & mk ? "shapes" : "classic"
+    function gV(VV) {
+      if (!VV || VV.length !== yV || XV(VV.slice(0, -1)) !== VV[VV.length - 1]) return null;
+      const GV = VV[0],
+        FV = {
+          ...kV.h,
+          style: 1 & GV ? "shapes" : "classic"
         };
-      ck.forEach(((kk, Qk) => {
-        Gk[kk] = 0 !== (mk & 1 << Qk + 1)
+      lV.forEach(((VV, kV) => {
+        FV[VV] = 0 !== (GV & 1 << kV + 1)
       }));
-      let hk = 1;
-      for (const Qk of Hk) Gk[Qk] = kk[hk] << 16 | kk[hk + 1] << 8 | kk[hk + 2], hk += 3;
-      for (const ck of xk) {
+      let iV = 1;
+      for (const kV of KV) FV[kV] = VV[iV] << 16 | VV[iV + 1] << 8 | VV[iV + 2], iV += 3;
+      for (const lV of fV) {
         const {
-          min: mk,
-          step: xk
-        } = Qk.d[ck];
-        Gk[ck] = (0, Qk.i)(ck, mk + kk[hk] * xk), hk++
+          min: GV,
+          step: fV
+        } = kV.e[lV];
+        FV[lV] = (0, kV.l)(lV, GV + VV[iV] * fV), iV++
       }
-      return Gk
+      return FV
     }
   },
-  39066: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk,
-      h: () => hk,
-      i: () => ck,
-      l: () => dk,
-      n: () => Jk,
-      r: () => Zk,
-      s: () => Hk,
-      t: () => xk
+  39207: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV,
+      h: () => iV,
+      l: () => lV,
+      m: () => IV,
+      p: () => yV,
+      q: () => dV,
+      u: () => KV,
+      x: () => fV
     });
-    const Qk = {
+    const kV = {
         opacity: {
           min: 5,
           max: 100,
@@ -2389,7 +2473,7 @@ export const modules = {
           step: 1
         }
       },
-      hk = Object.freeze({
+      iV = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -2410,114 +2494,114 @@ export const modules = {
         forGuns: !1
       });
 
-    function ck(kk, mk) {
-      var Gk;
+    function lV(VV, GV) {
+      var FV;
       const {
-        min: ck,
-        max: xk,
-        step: Hk
-      } = Qk[kk];
-      if (!Number.isFinite(mk)) return hk[kk];
-      const Jk = (null !== (Gk = String(Hk).split(".")[1]) && void 0 !== Gk ? Gk : "").length,
-        dk = Number((Math.round(mk / Hk) * Hk).toFixed(Jk));
-      return Math.min(xk, Math.max(ck, dk))
+        min: lV,
+        max: fV,
+        step: KV
+      } = kV[VV];
+      if (!Number.isFinite(GV)) return iV[VV];
+      const yV = (null !== (FV = String(KV).split(".")[1]) && void 0 !== FV ? FV : "").length,
+        IV = Number((Math.round(GV / KV) * KV).toFixed(yV));
+      return Math.min(fV, Math.max(lV, IV))
     }
 
-    function xk(kk, mk, Gk) {
-      const Qk = "number" === typeof Gk ? ck(mk, Gk) : Gk;
+    function fV(VV, GV, FV) {
+      const kV = "number" === typeof FV ? lV(GV, FV) : FV;
       return {
-        ...kk,
-        [mk]: Qk
+        ...VV,
+        [GV]: kV
       }
     }
 
-    function Hk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(hk).every((Qk => Gk.includes(Qk) || kk[Qk] === mk[Qk]))
+    function KV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(iV).every((kV => FV.includes(kV) || VV[kV] === GV[kV]))
     }
 
-    function Jk(kk) {
-      return Hk(kk, hk)
+    function yV(VV) {
+      return KV(VV, iV)
     }
 
-    function dk(kk) {
-      return `#${kk.toString(16).padStart(6,"0")}`
+    function IV(VV) {
+      return `#${VV.toString(16).padStart(6,"0")}`
     }
 
-    function Zk(kk) {
-      const mk = /^#?([0-9a-f]{6})$/i.exec(kk.trim());
-      return mk ? parseInt(mk[1], 16) : null
+    function dV(VV) {
+      const GV = /^#?([0-9a-f]{6})$/i.exec(VV.trim());
+      return GV ? parseInt(GV[1], 16) : null
     }
   },
-  39090: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Zk,
-      f: () => jk,
-      g: () => Mk,
-      k: () => nk
+  39227: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      e: () => XV,
+      f: () => MV,
+      i: () => LV
     });
-    var Qk = Gk(68),
-      hk = Gk(39),
-      ck = Gk(39083),
-      xk = Gk(39066);
-    const Hk = "crosshairCode";
-    let Jk = null;
-    const dk = new Set;
+    var kV = FV(76),
+      iV = FV(36),
+      lV = FV(39222),
+      fV = FV(39207);
+    const KV = "crosshairCode";
+    let yV = null;
+    const IV = new Set;
 
-    function Zk() {
-      if (null === Jk) {
-        var kk;
-        const mk = hk.j.getItem(Hk);
-        Jk = null !== (kk = "string" === typeof mk ? (0, ck.f)(mk) : null) && void 0 !== kk ? kk : xk.h
+    function dV() {
+      if (null === yV) {
+        var VV;
+        const GV = iV.j.getItem(KV);
+        yV = null !== (VV = "string" === typeof GV ? (0, lV.f)(GV) : null) && void 0 !== VV ? VV : fV.h
       }
-      return Jk
+      return yV
     }
 
-    function jk(kk) {
-      Jk = kk, (0, xk.n)(kk) ? hk.j.removeItem(Hk) : hk.j.setItem(Hk, (0, ck.h)(kk));
-      for (const mk of dk) mk()
+    function XV(VV) {
+      yV = VV, (0, fV.p)(VV) ? iV.j.removeItem(KV) : iV.j.setItem(KV, (0, lV.i)(VV));
+      for (const GV of IV) GV()
     }
 
-    function Mk(kk) {
-      return dk.add(kk), () => {
-        dk.delete(kk)
+    function MV(VV) {
+      return IV.add(VV), () => {
+        IV.delete(VV)
       }
     }
 
-    function nk() {
-      const [kk, mk] = (0, Qk.useState)(Zk);
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          mk(Zk())
+    function LV() {
+      const [VV, GV] = (0, kV.useState)(dV);
+      return (0, kV.useEffect)((() => {
+        const VV = () => {
+          GV(dV())
         };
-        return kk(), Mk(kk)
-      }), []), kk
+        return VV(), MV(VV)
+      }), []), VV
     }
   },
-  39025: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return mk || "hotbar" !== kk
+  39162: (VV, GV, FV) => {
+    function kV(VV, GV) {
+      return GV || "hotbar" !== VV
     }
 
-    function hk(kk, mk) {
-      const Gk = kk.hudInfoPosition;
-      return null !== Gk && Qk(Gk, mk) ? Gk : mk ? "bottomLeft" : "topLeft"
+    function iV(VV, GV) {
+      const FV = VV.hudInfoPosition;
+      return null !== FV && kV(FV, GV) ? FV : "bottomLeft"
     }
-    Gk.d(mk, {
-      e: () => Qk,
-      h: () => hk
+    FV.d(GV, {
+      c: () => kV,
+      d: () => iV
     })
   },
-  38935: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      g: () => Hk,
-      h: () => ck,
-      l: () => Jk
+  39059: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      e: () => KV,
+      h: () => lV,
+      j: () => yV
     });
-    var Qk = Gk(68),
-      hk = Gk(87);
-    const ck = (0, Qk.createContext)({
+    var kV = FV(76),
+      iV = FV(89);
+    const lV = (0, kV.createContext)({
         page: null,
         tabs: null,
         body: {
@@ -2525,361 +2609,361 @@ export const modules = {
         },
         pageTabs: !1
       }),
-      xk = (0, Qk.createContext)((() => {
+      fV = (0, kV.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function Hk(kk) {
+    function KV(VV) {
       let {
-        children: mk
-      } = kk;
-      const Gk = (0, Qk.useContext)(ck).page;
-      return null === Gk ? null : (0, hk.createPortal)(mk, Gk)
+        children: GV
+      } = VV;
+      const FV = (0, kV.useContext)(lV).page;
+      return null === FV ? null : (0, iV.createPortal)(GV, FV)
     }
 
-    function Jk(kk) {
-      const mk = (0, Qk.useContext)(xk);
-      (0, Qk.useLayoutEffect)((() => {
-        if (kk) return mk((kk => kk + 1)), () => {
-          mk((kk => kk - 1))
+    function yV(VV) {
+      const GV = (0, kV.useContext)(fV);
+      (0, kV.useLayoutEffect)((() => {
+        if (VV) return GV((VV => VV + 1)), () => {
+          GV((VV => VV - 1))
         }
-      }), [kk, mk])
+      }), [VV, GV])
     }
   },
-  38952: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck
+  39073: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => lV
     });
-    var Qk = Gk(1807),
-      hk = Gk(1322);
+    var kV = FV(1897),
+      iV = FV(1444);
 
-    function ck(kk) {
+    function lV(VV) {
       let {
-        icon: mk
-      } = kk;
-      return "string" === typeof mk ? (0, hk.jsx)(Qk.c, {
-        name: mk
-      }) : (0, hk.jsx)(mk, {})
+        icon: GV
+      } = VV;
+      return "string" === typeof GV ? (0, iV.jsx)(kV.e, {
+        name: GV
+      }) : (0, iV.jsx)(GV, {})
     }
   },
-  39016: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      d: () => Qk
+  39157: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV,
+      e: () => kV
     });
-    const Qk = "image/jpeg",
-      hk = "jpg"
+    const kV = "image/jpeg",
+      iV = "jpg"
   },
-  39021: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      f: () => dk,
-      g: () => Zk
+  39160: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => yV,
+      e: () => IV,
+      f: () => dV
     });
-    var Qk = Gk(2231),
-      hk = Gk(6213),
-      ck = Gk(110),
-      xk = Gk(2316),
-      Hk = Gk(39016);
+    var kV = FV(2366),
+      iV = FV(6223),
+      lV = FV(116),
+      fV = FV(2435),
+      KV = FV(39157);
 
-    function Jk() {
-      return !(0, ck.isMobileApp)() || Qk.appBridge.supports("photos")
+    function yV() {
+      return !(0, lV.isMobileApp)() || kV.appBridge.supports("photos")
     }
-    async function dk(kk) {
-      var mk, Gk;
-      if ((0, ck.isMobileApp)()) {
+    async function IV(VV) {
+      var GV, FV;
+      if ((0, lV.isMobileApp)()) {
         const {
-          saved: mk
-        } = await Qk.appBridge.request("photos.save", {
-          data: await (0, hk.i)(kk),
-          mimeType: Hk.d
+          saved: GV
+        } = await kV.appBridge.request("photos.save", {
+          data: await (0, iV.e)(VV),
+          mimeType: KV.e
         });
-        return mk ? "saved" : "denied"
+        return GV ? "saved" : "denied"
       }
-      return (0, ck.isIOS)() && null !== (mk = (Gk = navigator).canShare) && void 0 !== mk && mk.call(Gk, {
-        files: [kk]
-      }) ? Zk(kk) : ((0, xk.c)(kk, kk.name), "saved")
+      return (0, lV.isIOS)() && null !== (GV = (FV = navigator).canShare) && void 0 !== GV && GV.call(FV, {
+        files: [VV]
+      }) ? dV(VV) : ((0, fV.c)(VV, VV.name), "saved")
     }
-    async function Zk(kk) {
+    async function dV(VV) {
       try {
         return await navigator.share({
-          files: [kk]
+          files: [VV]
         }), "shared"
-      } catch (mk) {
-        if (mk instanceof DOMException && "AbortError" === mk.name) return "Nm";
-        if (mk instanceof DOMException && "NotAllowedError" === mk.name) return "needsTap";
-        throw mk
+      } catch (GV) {
+        if (GV instanceof DOMException && "AbortError" === GV.name) return "uG";
+        if (GV instanceof DOMException && "NotAllowedError" === GV.name) return "needsTap";
+        throw GV
       }
     }
   },
-  39014: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ek,
-      f: () => Xk,
-      i: () => Uk,
-      m: () => gk
+  39153: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => jV,
+      e: () => RV,
+      g: () => eV,
+      j: () => gV
     });
-    var Qk = Gk(19),
-      hk = Gk(38964),
-      ck = Gk(2113),
-      xk = Gk(12919);
-    const Hk = 64,
-      Jk = 8;
-    async function dk(kk) {
+    var kV = FV(21),
+      iV = FV(39091),
+      lV = FV(2208),
+      fV = FV(12947);
+    const KV = 64,
+      yV = 8;
+    async function IV(VV) {
       try {
-        const mk = await createImageBitmap(kk, {
-          resizeWidth: Hk,
-          resizeHeight: Hk,
+        const GV = await createImageBitmap(VV, {
+          resizeWidth: KV,
+          resizeHeight: KV,
           resizeQuality: "high"
         });
         try {
-          const kk = document.createElement("canvas");
-          kk.width = Hk, kk.height = Hk;
-          const Gk = kk.getContext("2d", {
+          const VV = document.createElement("canvas");
+          VV.width = KV, VV.height = KV;
+          const FV = VV.getContext("2d", {
             willReadFrequently: !0
           });
-          return Gk.drawImage(mk, 0, 0, Hk, Hk),
-            function(kk) {
-              for (let mk = 0; mk < kk.length; mk += 4)
-                if (kk[mk] > Jk || kk[mk + 1] > Jk || kk[mk + 2] > Jk) return !1;
+          return FV.drawImage(GV, 0, 0, KV, KV),
+            function(VV) {
+              for (let GV = 0; GV < VV.length; GV += 4)
+                if (VV[GV] > yV || VV[GV + 1] > yV || VV[GV + 2] > yV) return !1;
               return !0
-            }(Gk.getImageData(0, 0, Hk, Hk).data)
+            }(FV.getImageData(0, 0, KV, KV).data)
         } finally {
-          mk.close()
+          GV.close()
         }
-      } catch (mk) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", mk), !1
+      } catch (GV) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", GV), !1
       }
     }
-    var Zk = Gk(39016);
-    const jk = 8294400,
-      Mk = .92,
-      nk = 3;
-    class ek extends Error {
-      constructor(kk) {
-        super(`The photo came out blank ${kk} times`), this.name = "BlankPhotoError"
+    var dV = FV(39157);
+    const XV = 8294400,
+      MV = .92,
+      LV = 3;
+    class jV extends Error {
+      constructor(VV) {
+        super(`The photo came out blank ${VV} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Xk() {
-      (0, ck.h)(), Qk.b.set({
+    function RV() {
+      (0, lV.g)(), kV.e.set({
         screenshotMode: !0
       })
     }
 
-    function Uk() {
-      Qk.b.set({
+    function eV() {
+      kV.e.set({
         screenshotMode: !1
       })
     }
-    async function gk() {
-      const kk = performance.now(),
-        mk = await async function(kk, mk) {
-          let Gk = 0;
-          for (; Gk < nk;) {
-            let hk;
+    async function gV() {
+      const VV = performance.now(),
+        GV = await async function(VV, GV) {
+          let FV = 0;
+          for (; FV < LV;) {
+            let iV;
             try {
-              hk = await kk()
-            } catch (Qk) {
-              if (0 === Gk) throw Qk;
+              iV = await VV()
+            } catch (kV) {
+              if (0 === FV) throw kV;
               return {
                 outcome: "failed",
-                error: Qk,
-                blanks: Gk
+                error: kV,
+                blanks: FV
               }
             }
-            if (!await mk(hk)) return {
+            if (!await GV(iV)) return {
               outcome: "saved",
-              blob: hk,
-              blanks: Gk
+              blob: iV,
+              blanks: FV
             };
-            Gk++
+            FV++
           }
           return {
             outcome: "refused",
-            blanks: Gk
+            blanks: FV
           }
         }((async () => {
           const {
-            width: kk,
-            height: mk,
-            scale: Gk
-          } = function(kk, mk, Gk) {
-            const Qk = Math.max(1, kk),
-              hk = Math.max(1, mk),
-              ck = Math.min(Math.max(1, Gk), Math.sqrt(jk / (Qk * hk)));
+            width: VV,
+            height: GV,
+            scale: FV
+          } = function(VV, GV, FV) {
+            const kV = Math.max(1, VV),
+              iV = Math.max(1, GV),
+              lV = Math.min(Math.max(1, FV), Math.sqrt(XV / (kV * iV)));
             return {
-              width: Math.round(Qk * ck),
-              height: Math.round(hk * ck),
-              scale: ck
+              width: Math.round(kV * lV),
+              height: Math.round(iV * lV),
+              scale: lV
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await hk.devTools.capturePhoto(kk, mk, {
-            scale: Gk,
-            type: Zk.d,
-            quality: Mk
+          return (await iV.devTools.capturePhoto(VV, GV, {
+            scale: FV,
+            type: dV.e,
+            quality: MV
           })).blob
-        }), dk);
-      if (mk.blanks > 0) {
-        const Qk = (0, xk.c)();
-        Gk.e(352).then((() => Gk(44558))).then((Gk => {
+        }), IV);
+      if (GV.blanks > 0) {
+        const kV = (0, fV.b)();
+        FV.e(351).then((() => FV(44568))).then((FV => {
           let {
-            reportBlankPhoto: hk
-          } = Gk;
-          hk(mk.blanks, mk.outcome, kk, Qk)
-        })).catch((kk => {
-          console.warn("Screenshot mode: couldn't report a blank photo", kk)
+            reportBlankPhoto: iV
+          } = FV;
+          iV(GV.blanks, GV.outcome, VV, kV)
+        })).catch((VV => {
+          console.warn("Screenshot mode: couldn't report a blank photo", VV)
         }))
       }
-      switch (mk.outcome) {
+      switch (GV.outcome) {
         case "saved":
-          return new File([mk.blob], function(kk) {
-            const mk = kk => String(kk).padStart(2, "0"),
-              Gk = `${kk.getFullYear()}${mk(kk.getMonth()+1)}${mk(kk.getDate())}`,
-              Qk = `${mk(kk.getHours())}${mk(kk.getMinutes())}${mk(kk.getSeconds())}`;
-            return `bloxd-${Gk}-${Qk}.${Zk.c}`
+          return new File([GV.blob], function(VV) {
+            const GV = VV => String(VV).padStart(2, "0"),
+              FV = `${VV.getFullYear()}${GV(VV.getMonth()+1)}${GV(VV.getDate())}`,
+              kV = `${GV(VV.getHours())}${GV(VV.getMinutes())}${GV(VV.getSeconds())}`;
+            return `bloxd-${FV}-${kV}.${dV.b}`
           }(new Date), {
-            type: Zk.d
+            type: dV.e
           });
         case "refused":
-          throw new ek(mk.blanks);
+          throw new jV(GV.blanks);
         case "failed":
-          throw mk.error
+          throw GV.error
       }
     }
   },
-  39139: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      f: () => ck,
-      i: () => hk,
-      k: () => Jk,
-      l: () => xk
+  39265: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      h: () => lV,
+      l: () => iV,
+      n: () => yV,
+      q: () => fV
     });
-    var Qk = Gk(745);
+    var kV = FV(472);
 
-    function hk(kk, mk) {
-      return !(0, Qk.F)(mk) && !(0, Qk.F)(kk) && mk in kk
+    function iV(VV, GV) {
+      return !(0, kV.E)(GV) && !(0, kV.E)(VV) && GV in VV
     }
 
-    function ck(kk, mk, Gk) {
-      var hk, ck;
-      return (isNaN(Gk) || (0, Qk.F)(mk.currency) || !(0, Qk.F)(kk) && mk.currency in kk && Gk <= kk[mk.currency].amount) && (null === (hk = mk.canBuy) || void 0 === hk || hk) && !(null !== (ck = mk.hidden) && void 0 !== ck && ck)
+    function lV(VV, GV, FV) {
+      var iV, lV;
+      return (isNaN(FV) || (0, kV.E)(GV.currency) || !(0, kV.E)(VV) && GV.currency in VV && FV <= VV[GV.currency].amount) && (null === (iV = GV.canBuy) || void 0 === iV || iV) && !(null !== (lV = GV.hidden) && void 0 !== lV && lV)
     }
 
-    function xk(kk) {
-      return kk ? Object.keys(kk).sort(((mk, Gk) => {
-        var Qk, hk, ck, xk;
-        const Hk = (null !== (Qk = null === (hk = kk[Gk]) || void 0 === hk ? void 0 : hk.sortPriority) && void 0 !== Qk ? Qk : 0) - (null !== (ck = null === (xk = kk[mk]) || void 0 === xk ? void 0 : xk.sortPriority) && void 0 !== ck ? ck : 0);
-        return 0 !== Hk ? Hk : mk.localeCompare(Gk)
+    function fV(VV) {
+      return VV ? Object.keys(VV).sort(((GV, FV) => {
+        var kV, iV, lV, fV;
+        const KV = (null !== (kV = null === (iV = VV[FV]) || void 0 === iV ? void 0 : iV.sortPriority) && void 0 !== kV ? kV : 0) - (null !== (lV = null === (fV = VV[GV]) || void 0 === fV ? void 0 : fV.sortPriority) && void 0 !== lV ? lV : 0);
+        return 0 !== KV ? KV : GV.localeCompare(FV)
       })) : []
     }
-    const Hk = 3e3,
-      Jk = "openShopOnCategory"
+    const KV = 3e3,
+      yV = "openShopOnCategory"
   },
-  39012: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => jk,
-      f: () => Mk,
-      g: () => Zk,
-      i: () => ek
+  39146: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => XV,
+      e: () => MV,
+      f: () => dV,
+      h: () => jV
     });
-    var Qk = Gk(68),
-      hk = Gk(5656),
-      ck = Gk(19),
-      xk = Gk(2579),
-      Hk = Gk(1707),
-      Jk = Gk(1754),
-      dk = Gk(1905);
+    var kV = FV(76),
+      iV = FV(5661),
+      lV = FV(21),
+      fV = FV(2645),
+      KV = FV(1832),
+      yV = FV(1858),
+      IV = FV(1966);
 
-    function Zk() {
-      const [kk, mk] = (0, Qk.useState)(Hk.E);
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          mk((0, Hk.E)())
+    function dV() {
+      const [VV, GV] = (0, kV.useState)(KV.C);
+      return (0, kV.useEffect)((() => {
+        const VV = () => {
+          GV((0, KV.C)())
         };
-        return kk(), (0, Jk.i)(kk)
-      }), []), kk
+        return VV(), (0, yV.e)(VV)
+      }), []), VV
     }
 
-    function jk() {
-      return null === (0, Hk.E)() && ck.b.get("clientEscMenuOptions").showChat
+    function XV() {
+      return null === (0, KV.C)() && lV.e.get("clientEscMenuOptions").showChat
     }
 
-    function Mk() {
-      return (0, ck.o)(["clientEscMenuOptions"]), Zk(), jk()
+    function MV() {
+      return (0, lV.l)(["clientEscMenuOptions"]), dV(), XV()
     }
 
-    function nk(kk) {
-      xk.gameBridge.send("setServerCookie", {
-        key: hk.c,
-        value: String(kk)
+    function LV(VV) {
+      fV.gameBridge.send("setServerCookie", {
+        key: iV.d,
+        value: String(VV)
       })
     }
 
-    function ek() {
-      const kk = !Mk();
-      (0, Qk.useEffect)((() => {
-        nk(kk)
-      }), [kk]), (0, dk.h)("gameConnectionResumed", (() => {
-        nk(kk)
+    function jV() {
+      const VV = !MV();
+      (0, kV.useEffect)((() => {
+        LV(VV)
+      }), [VV]), (0, IV.d)("gameConnectionResumed", (() => {
+        LV(VV)
       }))
     }
   },
-  39335: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Jk,
-      f: () => Hk
+  39478: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => yV,
+      f: () => KV
     });
-    var Qk = Gk(68),
-      hk = Gk(7598),
-      ck = Gk(110),
-      xk = Gk(2629);
+    var kV = FV(76),
+      iV = FV(7692),
+      lV = FV(116),
+      fV = FV(2696);
 
-    function Hk(kk, mk, Gk, xk) {
-      (0, Qk.useEffect)((() => {
-        var Qk;
-        const Hk = (0, hk.d)();
-        if (!mk || null === Hk || (0, ck.isMobileApp)()) return;
-        const Jk = null === (Qk = kk.current) || void 0 === Qk ? void 0 : Qk.querySelector(Gk);
-        return Jk ? Hk(Jk, xk) : void 0
-      }), [kk, mk, Gk, xk])
+    function KV(VV, GV, FV, fV) {
+      (0, kV.useEffect)((() => {
+        var kV;
+        const KV = (0, iV.c)();
+        if (!GV || null === KV || (0, lV.isMobileApp)()) return;
+        const yV = null === (kV = VV.current) || void 0 === kV ? void 0 : kV.querySelector(FV);
+        return yV ? KV(yV, fV) : void 0
+      }), [VV, GV, FV, fV])
     }
 
-    function Jk(kk) {
-      const mk = (0, Qk.useRef)(null);
-      return Hk(mk, kk, ".InvenBody", (0, xk.j)("inventory", (kk => null !== kk.chest)) ? "chest" : "inventory"), mk
-    }
-  },
-  7598: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck,
-      g: () => hk
-    });
-    let Qk = null;
-
-    function hk(kk) {
-      Qk = kk
-    }
-
-    function ck() {
-      return Qk
+    function yV(VV) {
+      const GV = (0, kV.useRef)(null);
+      return KV(GV, VV, ".InvenBody", (0, fV.g)("inventory", (VV => null !== VV.chest)) ? "chest" : "inventory"), GV
     }
   },
-  38971: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  7692: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => lV,
+      g: () => iV
     });
-    const Qk = new Set(["chunkBorders"])
+    let kV = null;
+
+    function iV(VV) {
+      kV = VV
+    }
+
+    function lV() {
+      return kV
+    }
   },
-  38964: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      coreDevTools: () => hk,
-      devTools: () => ck
+  39098: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
     });
-    var Qk = Gk(1553);
-    const hk = {
-      tools: Gk(38971).d,
+    const kV = new Set(["chunkBorders"])
+  },
+  39091: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      coreDevTools: () => iV,
+      devTools: () => lV
+    });
+    var kV = FV(1695);
+    const iV = {
+      tools: FV(39098).e,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -2893,84 +2977,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const ck = new class {
+    const lV = new class {
       constructor() {
-        this.host = hk
+        this.host = iV
       }
-      setHost(kk) {
-        this.host = null !== kk && void 0 !== kk ? kk : hk
+      setHost(VV) {
+        this.host = null !== VV && void 0 !== VV ? VV : iV
       }
-      supports(kk) {
-        return this.host.tools.has(kk)
+      supports(VV) {
+        return this.host.tools.has(VV)
       }
-      downloadScene(kk, mk) {
-        return this.host.downloadScene(kk, mk)
+      downloadScene(VV, GV) {
+        return this.host.downloadScene(VV, GV)
       }
-      setAmbientLightIntensity(kk) {
-        return this.host.setAmbientLightIntensity(kk)
+      setAmbientLightIntensity(VV) {
+        return this.host.setAmbientLightIntensity(VV)
       }
-      capturePhoto(kk, mk, Gk) {
-        return this.host.capturePhoto(kk, mk, Gk)
+      capturePhoto(VV, GV, FV) {
+        return this.host.capturePhoto(VV, GV, FV)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, Qk.T)((() => {
-      ck.setHost(hk)
+    (0, kV.gb)((() => {
+      lV.setHost(iV)
     }))
   },
-  39223: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      d: () => dk
+  39353: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV,
+      c: () => IV
     });
-    var Qk = Gk(2024),
-      hk = Gk(4504);
+    var kV = FV(2099),
+      iV = FV(4554);
 
-    function ck(kk) {
-      var mk;
+    function lV(VV) {
+      var GV;
       return {
-        ...hk.e.store,
-        yaw: hk.e.store.yaw + (null !== (mk = Qk.c[kk].previewYaw) && void 0 !== mk ? mk : 0)
+        ...iV.e.store,
+        yaw: iV.e.store.yaw + (null !== (GV = kV.b[VV].previewYaw) && void 0 !== GV ? GV : 0)
       }
     }
 
-    function xk(kk, mk) {
-      kk instanceof Promise ? kk.then(mk).catch((kk => {
-        console.error("Couldn't open the preview", kk)
-      })) : mk(kk)
+    function fV(VV, GV) {
+      VV instanceof Promise ? VV.then(GV).catch((VV => {
+        console.error("Couldn't open the preview", VV)
+      })) : GV(VV)
     }
-    class Hk {
-      constructor(kk) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, xk(kk, (kk => {
-          this.closed ? kk.close() : (this.opened = kk, null !== this.size && kk.resize(this.size.width, this.size.height), null !== this.view && kk.show(this.view))
+    class KV {
+      constructor(VV) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, fV(VV, (VV => {
+          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(this.size.width, this.size.height), null !== this.view && VV.show(this.view))
         }))
       }
-      show(kk) {
-        var mk;
-        this.view = kk, null === (mk = this.opened) || void 0 === mk || mk.show(kk)
+      show(VV) {
+        var GV;
+        this.view = VV, null === (GV = this.opened) || void 0 === GV || GV.show(VV)
       }
-      resize(kk, mk) {
-        var Gk;
+      resize(VV, GV) {
+        var FV;
         this.size = {
-          width: kk,
-          height: mk
-        }, null === (Gk = this.opened) || void 0 === Gk || Gk.resize(kk, mk)
+          width: VV,
+          height: GV
+        }, null === (FV = this.opened) || void 0 === FV || FV.resize(VV, GV)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var VV;
+        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
       }
     }
-    class Jk {
-      constructor(kk) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(kk).then((kk => kk.ready)), xk(kk, (kk => {
-          if (this.closed) kk.close();
+    class yV {
+      constructor(VV) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(VV).then((VV => VV.ready)), fV(VV, (VV => {
+          if (this.closed) VV.close();
           else {
-            this.opened = kk, null !== this.size && kk.resize(...this.size);
-            for (const [mk, Gk] of this.cosmetics) kk.setCosmetic(mk, Gk);
-            null !== this.armour && kk.setArmour(this.armour), this.still && kk.setStill(!0), this.sceneShown && kk.showScene(!0), this.parked && kk.setParked(!0)
+            this.opened = VV, null !== this.size && VV.resize(...this.size);
+            for (const [GV, FV] of this.cosmetics) VV.setCosmetic(GV, FV);
+            null !== this.armour && VV.setArmour(this.armour), this.still && VV.setStill(!0), this.sceneShown && VV.showScene(!0), this.parked && VV.setParked(!0)
           }
         }))
       }
@@ -2978,85 +3062,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var kk, mk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk ? void 0 : mk.isReady()) && void 0 !== kk && kk
+        var VV, GV;
+        return null !== (VV = null === (GV = this.opened) || void 0 === GV ? void 0 : GV.isReady()) && void 0 !== VV && VV
       }
-      setCosmetic(kk, mk) {
-        var Gk;
-        this.cosmetics.set(kk, mk), null === (Gk = this.opened) || void 0 === Gk || Gk.setCosmetic(kk, mk)
+      setCosmetic(VV, GV) {
+        var FV;
+        this.cosmetics.set(VV, GV), null === (FV = this.opened) || void 0 === FV || FV.setCosmetic(VV, GV)
       }
-      setNametag(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setNametag(kk)
+      setNametag(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.setNametag(VV)
       }
-      playEmote(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.playEmote(kk)
+      playEmote(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.playEmote(VV)
       }
-      setArmour(kk) {
-        var mk;
-        this.armour = kk, null === (mk = this.opened) || void 0 === mk || mk.setArmour(kk)
+      setArmour(VV) {
+        var GV;
+        this.armour = VV, null === (GV = this.opened) || void 0 === GV || GV.setArmour(VV)
       }
-      showScene(kk) {
-        var mk;
-        this.sceneShown = kk, null === (mk = this.opened) || void 0 === mk || mk.showScene(kk)
+      showScene(VV) {
+        var GV;
+        this.sceneShown = VV, null === (GV = this.opened) || void 0 === GV || GV.showScene(VV)
       }
-      setParked(kk) {
-        var mk;
-        this.parked = kk, null === (mk = this.opened) || void 0 === mk || mk.setParked(kk)
+      setParked(VV) {
+        var GV;
+        this.parked = VV, null === (GV = this.opened) || void 0 === GV || GV.setParked(VV)
       }
-      setStill(kk) {
-        var mk;
-        this.still = kk, null === (mk = this.opened) || void 0 === mk || mk.setStill(kk)
+      setStill(VV) {
+        var GV;
+        this.still = VV, null === (GV = this.opened) || void 0 === GV || GV.setStill(VV)
       }
-      setOrbit(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setOrbit(kk)
+      setOrbit(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.setOrbit(VV)
       }
       resetCamera() {
-        var kk;
-        null === (kk = this.opened) || void 0 === kk || kk.resetCamera()
+        var VV;
+        null === (VV = this.opened) || void 0 === VV || VV.resetCamera()
       }
-      setZoom(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setZoom(kk)
+      setZoom(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.setZoom(VV)
       }
-      async untilDrawn(kk) {
-        var mk;
-        await this.ready, await (null === (mk = this.opened) || void 0 === mk ? void 0 : mk.untilDrawn(kk))
+      async untilDrawn(VV) {
+        var GV;
+        await this.ready, await (null === (GV = this.opened) || void 0 === GV ? void 0 : GV.untilDrawn(VV))
       }
       async untilShown() {
-        var kk, mk;
-        await this.ready, await (null === (kk = this.opened) || void 0 === kk || null === (mk = kk.untilShown) || void 0 === mk ? void 0 : mk.call(kk))
+        var VV, GV;
+        await this.ready, await (null === (VV = this.opened) || void 0 === VV || null === (GV = VV.untilShown) || void 0 === GV ? void 0 : GV.call(VV))
       }
       drawWaitState() {
-        var kk, mk, Gk;
+        var VV, GV, FV;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (kk = null === (mk = (Gk = this.opened).drawWaitState) || void 0 === mk ? void 0 : mk.call(Gk)) && void 0 !== kk ? kk : {}
+        } : null !== (VV = null === (GV = (FV = this.opened).drawWaitState) || void 0 === GV ? void 0 : GV.call(FV)) && void 0 !== VV ? VV : {}
       }
       cantDraw() {
-        var kk, mk, Gk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk || null === (Gk = mk.cantDraw) || void 0 === Gk ? void 0 : Gk.call(mk)) && void 0 !== kk && kk
+        var VV, GV, FV;
+        return null !== (VV = null === (GV = this.opened) || void 0 === GV || null === (FV = GV.cantDraw) || void 0 === FV ? void 0 : FV.call(GV)) && void 0 !== VV && VV
       }
       resize() {
-        for (var kk, mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-        this.size = Gk, null === (kk = this.opened) || void 0 === kk || kk.resize(...Gk)
+        for (var VV, GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        this.size = FV, null === (VV = this.opened) || void 0 === VV || VV.resize(...FV)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var VV;
+        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
       }
     }
-    const dk = new class {
+    const IV = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(kk) {
-        this.host = kk
+      setHost(VV) {
+        this.host = VV
       }
-      setDefaultHost(kk) {
-        this.makeDefault = kk
+      setDefaultHost(VV) {
+        this.makeDefault = VV
       }
       hostNow() {
         return this.current()
@@ -3068,142 +3152,142 @@ export const modules = {
         }
         return this.host
       }
-      openMob(kk) {
-        return new Hk(this.current().openMob(kk))
+      openMob(VV) {
+        return new KV(this.current().openMob(VV))
       }
-      openPet(kk) {
-        return new Hk(this.current().openPet(kk))
+      openPet(VV) {
+        return new KV(this.current().openPet(VV))
       }
-      openMobLineup(kk) {
-        return new Hk(this.current().openMobLineup(kk))
+      openMobLineup(VV) {
+        return new KV(this.current().openMobLineup(VV))
       }
       client() {
         return this.current().client
       }
-      openCharacter(kk, mk) {
-        return new Jk(this.current().openCharacter(kk, mk))
+      openCharacter(VV, GV) {
+        return new yV(this.current().openCharacter(VV, GV))
       }
     }
   },
-  39215: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk.c,
-      f: () => ck,
-      g: () => Qk.d
+  39350: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => kV.b,
+      e: () => lV,
+      f: () => kV.c
     });
-    var Qk = Gk(39223);
-    class hk {
+    var kV = FV(39353);
+    class iV {
       constructor() {
         this.client = "wasm"
       }
-      open(kk) {
-        return Gk.e(228).then((() => Gk(13108))).then((kk => kk.loadWasmPreviews())).then((() => {
-          const mk = Qk.d.hostNow();
-          if (mk === this) throw new Error("the wasm client's previews set no host");
-          return kk(mk)
+      open(VV) {
+        return FV.e(229).then((() => FV(13140))).then((VV => VV.loadWasmPreviews())).then((() => {
+          const GV = kV.c.hostNow();
+          if (GV === this) throw new Error("the wasm client's previews set no host");
+          return VV(GV)
         }))
       }
-      openMob(kk) {
-        return this.open((mk => mk.openMob(kk)))
+      openMob(VV) {
+        return this.open((GV => GV.openMob(VV)))
       }
-      openPet(kk) {
-        return this.open((mk => mk.openPet(kk)))
+      openPet(VV) {
+        return this.open((GV => GV.openPet(VV)))
       }
-      openMobLineup(kk) {
-        return this.open((mk => mk.openMobLineup(kk)))
+      openMobLineup(VV) {
+        return this.open((GV => GV.openMobLineup(VV)))
       }
-      openCharacter(kk, mk) {
-        return this.open((Gk => Gk.openCharacter(kk, mk)))
+      openCharacter(VV, GV) {
+        return this.open((FV => FV.openCharacter(VV, GV)))
       }
     }
 
-    function ck(kk) {
-      return Qk.d.openMobLineup(kk)
+    function lV(VV) {
+      return kV.c.openMobLineup(VV)
     }
-    Qk.d.setDefaultHost((() => new hk))
+    kV.c.setDefaultHost((() => new iV))
   },
-  39130: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => hk,
-      g: () => ck
+  39259: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      f: () => lV
     });
-    const Qk = new Map;
+    const kV = new Map;
 
-    function hk(kk) {
-      var mk;
-      return null === kk ? null : null !== (mk = Qk.get(kk)) && void 0 !== mk ? mk : null
+    function iV(VV) {
+      var GV;
+      return null === VV ? null : null !== (GV = kV.get(VV)) && void 0 !== GV ? GV : null
     }
 
-    function ck(kk, mk) {
-      return Qk.set(kk, mk), () => {
-        Qk.get(kk) === mk && Qk.delete(kk)
+    function lV(VV, GV) {
+      return kV.set(VV, GV), () => {
+        kV.get(VV) === GV && kV.delete(VV)
       }
     }
   },
-  8079: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return xk(kk, mk)
+  8143: (VV, GV, FV) => {
+    function kV(VV, GV) {
+      return fV(VV, GV)
     }
 
-    function hk(kk, mk) {
-      return xk(ck(kk), ck(mk))
+    function iV(VV, GV) {
+      return fV(lV(VV), lV(GV))
     }
 
-    function ck(kk) {
-      var mk, Gk, Qk, hk, ck;
+    function lV(VV) {
+      var GV, FV, kV, iV, lV;
       return {
-        textureOverrides: null !== (mk = kk.textureOverrides) && void 0 !== mk ? mk : {},
-        modelOverrides: null !== (Gk = kk.modelOverrides) && void 0 !== Gk ? Gk : {},
-        skyBoxes: null !== (Qk = kk.skyBoxes) && void 0 !== Qk ? Qk : {},
-        customCss: null !== (hk = kk.customCss) && void 0 !== hk ? hk : {
+        textureOverrides: null !== (GV = VV.textureOverrides) && void 0 !== GV ? GV : {},
+        modelOverrides: null !== (FV = VV.modelOverrides) && void 0 !== FV ? FV : {},
+        skyBoxes: null !== (kV = VV.skyBoxes) && void 0 !== kV ? kV : {},
+        customCss: null !== (iV = VV.customCss) && void 0 !== iV ? iV : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (ck = kk.animations) && void 0 !== ck ? ck : {}
+        animations: null !== (lV = VV.animations) && void 0 !== lV ? lV : {}
       }
     }
 
-    function xk(kk, mk) {
-      if (kk === mk) return !0;
-      if ("object" !== typeof kk || "object" !== typeof mk || null === kk || null === mk || Array.isArray(kk) !== Array.isArray(mk)) return !1;
-      const Gk = kk,
-        Qk = mk,
-        hk = Object.keys(Gk);
-      return hk.length === Object.keys(Qk).length && hk.every((kk => Object.prototype.hasOwnProperty.call(Qk, kk) && xk(Gk[kk], Qk[kk])))
+    function fV(VV, GV) {
+      if (VV === GV) return !0;
+      if ("object" !== typeof VV || "object" !== typeof GV || null === VV || null === GV || Array.isArray(VV) !== Array.isArray(GV)) return !1;
+      const FV = VV,
+        kV = GV,
+        iV = Object.keys(FV);
+      return iV.length === Object.keys(kV).length && iV.every((VV => Object.prototype.hasOwnProperty.call(kV, VV) && fV(FV[VV], kV[VV])))
     }
-    Gk.d(mk, {
-      e: () => hk,
-      f: () => Qk
+    FV.d(GV, {
+      b: () => iV,
+      c: () => kV
     })
   },
-  8072: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => Hk
+  8140: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      h: () => KV
     });
-    var Qk = Gk(3021),
-      hk = Gk(8079);
-    let ck = null;
+    var kV = FV(3054),
+      iV = FV(8143);
+    let lV = null;
 
-    function xk(kk) {
-      ck = {
-        pack: kk.metaData.id === Qk.c ? null : kk
+    function fV(VV) {
+      lV = {
+        pack: VV.metaData.id === kV.d ? null : VV
       }
     }
 
-    function Hk(kk) {
-      return !(null === ck || !(0, hk.f)(ck.pack, kk)) && (ck = null, !0)
+    function KV(VV) {
+      return !(null === lV || !(0, iV.c)(lV.pack, VV)) && (lV = null, !0)
     }
   },
-  39155: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk,
-      g: () => hk
+  39280: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV,
+      f: () => iV
     });
-    const Qk = "bedwarsQuickBuy",
-      hk = ["damage", "protection", "generator"]
+    const kV = "bedwarsQuickBuy",
+      iV = ["damage", "protection", "generator"]
   },
-  39081: () => {}
+  39215: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

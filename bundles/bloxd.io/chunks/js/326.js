@@ -1,776 +1,1251 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  43264: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      default: () => tI
+  42626: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => OV,
+      g: () => oV
     });
-    eI(9343);
-    var AI = eI(73),
-      XI = eI(43272),
-      aI = eI(43531),
-      KI = eI(43634),
-      SI = eI(43656),
-      fI = eI(43660),
-      GI = eI(43736),
-      uI = eI(43738),
-      yI = eI(43742),
-      TI = eI(43778),
-      HI = (eI(43786), eI(424)),
-      vI = eI(896),
-      cI = eI(1438),
-      JI = eI(26),
-      BI = eI(5594),
-      hI = eI(1853),
-      pI = eI(1771),
-      zI = eI(9335),
-      dI = eI(9351),
-      CI = eI(43791),
-      wI = eI(42406),
-      mI = eI(1336);
-    const UI = 1.2,
-      sI = .2,
-      WI = new Set(["Escape", "KeyG"]),
-      FI = {
-        ArrowLeft: -1,
-        ArrowRight: 1
-      },
-      lI = "ArrowUp",
-      nI = new Set([...Object.keys(FI), lI, "ArrowDown"]),
-      DI = 32,
-      OI = 1,
-      MI = 10,
-      NI = "F4",
-      ZI = "Period",
-      jI = Math.PI / 2 - .001,
-      QI = Math.PI / 6,
-      iI = Math.PI / 6,
-      VI = 1.08,
-      EI = [{
-        name: "X",
-        direction: [1, 0, 0],
-        colour: "#e5534b"
-      }, {
-        name: "Y",
-        direction: [0, 1, 0],
-        colour: "#57ab5a"
-      }, {
-        name: "Z",
-        direction: [0, 0, 1],
-        colour: "#539bf5"
-      }],
-      xI = 24,
-      YI = 7,
-      rI = 4,
-      RI = .01,
-      qI = 4;
+    var kV = FV(4008),
+      iV = FV(1966),
+      lV = FV(76),
+      fV = FV(42628),
+      KV = FV(3981),
+      yV = FV(1690),
+      IV = FV(2645),
+      dV = FV(2605),
+      XV = FV(1979),
+      MV = FV(1565),
+      LV = FV(42632),
+      jV = FV(1414),
+      RV = FV.n(jV),
+      eV = FV(1832),
+      gV = FV(1897),
+      YV = FV(1664),
+      wV = FV(1444);
+    const oV = "SleepingOverlay";
 
-    function tI(II) {
-      let {
-        heatmap: LI,
-        scale: eI,
-        fullyOpaqueFrom: OI,
-        bounds: QI,
-        fitBounds: iI,
-        schematic: VI,
-        controls: EI,
-        onStepTime: xI,
-        onShowAllTime: YI,
-        onTogglePlaying: rI,
-        getReadout: qI = null
-      } = II;
+    function OV() {
       const {
-        t: tI
-      } = (0, cI.C)(), {
-        clientEscMenuOptions: aL
-      } = (0, JI.n)(["clientEscMenuOptions"]), fL = (0, AI.useRef)(null), GL = (0, AI.useRef)(null), uL = (0, AI.useRef)(null), yL = (0, BI.c)(fL), [TL, HL] = (0, AI.useState)(!1), [vL, cL] = (0, AI.useState)(!1), [JL, BL] = (0, AI.useState)(!0), hL = (0, AI.useRef)(!1), [pL, zL] = (0, AI.useState)(!1), dL = vL || !JL && pL, [CL, wL] = (0, AI.useState)(!1), [mL, UL] = (0, AI.useState)(!0), [sL, WL] = (0, AI.useState)(null), FL = QI.min, [lL, nL] = (0, AI.useState)(FL);
-      lL[0] === FL[0] && lL[1] === FL[1] && lL[2] === FL[2] || (nL(FL), null !== sL && WL({
-        ...sL,
-        position: KL(sL.position, KL(lL, SL(FL, -1)))
-      }));
-      const DL = (0, AI.useMemo)((() => function(II) {
-          return [II.max[0] - II.min[0] + 1, II.max[1] - II.min[1] + 1, II.max[2] - II.min[2] + 1]
-        }(QI)), [QI]),
-        OL = (0, AI.useMemo)((() => function(II, LI) {
-          const eI = [],
-            AI = [];
-          for (const [XI, aI] of Object.entries(II.frequencies)) {
-            const II = Number(XI);
-            for (const [XI, KI] of Object.entries(aI)) {
-              const aI = Number(XI);
-              for (const [XI, SI] of Object.entries(KI)) SI <= 0 || (eI.push(II - LI[0], aI - LI[1], Number(XI) - LI[2]), AI.push(SI))
-            }
-          }
-          return {
-            positions: Int32Array.from(eI),
-            values: Float64Array.from(AI),
-            count: AI.length
-          }
-        }(LI, FL)), [LI, FL]),
-        ML = UI * aL.cameraFOV / 100,
-        NL = yL.height > 0 ? yL.width / yL.height : 1,
-        ZL = (0, AI.useMemo)((() => function(II, LI) {
-          return {
-            min: [II.min[0] - LI[0], II.min[1] - LI[1], II.min[2] - LI[2]],
-            max: [II.max[0] - LI[0] + 1, II.max[1] - LI[1] + 1, II.max[2] - LI[2] + 1]
-          }
-        }(iI, FL)), [iI, FL]),
-        jL = eL(ZL, NL, ML),
-        QL = null !== sL && void 0 !== sL ? sL : jL,
-        iL = (0, AI.useRef)({
-          fittedView: jL,
-          fieldOfView: ML,
-          mouseSensitivity: aL.mouseSensitivity,
-          canLock: JL
-        });
-      iL.current = {
-        fittedView: jL,
-        fieldOfView: ML,
-        mouseSensitivity: aL.mouseSensitivity,
-        canLock: JL
-      };
-      const VL = (0, AI.useMemo)((() => {
-          if (!dL) return null;
-          const II = (II, eI, AI) => {
-              var XI, aI, KI;
-              return null !== (XI = null === (aI = LI.frequencies[II + FL[0]]) || void 0 === aI || null === (KI = aI[eI + FL[1]]) || void 0 === KI ? void 0 : KI[AI + FL[2]]) && void 0 !== XI ? XI : 0
-            },
-            AI = function(II, LI, eI, AI) {
-              let XI = 0,
-                aI = 1 / 0;
-              for (const yI of [0, 1, 2]) {
-                if (0 === LI[yI]) {
-                  if (II[yI] < 0 || II[yI] > eI[yI]) return null;
-                  continue
-                }
-                const AI = (0 - II[yI]) / LI[yI],
-                  KI = (eI[yI] - II[yI]) / LI[yI];
-                XI = Math.max(XI, Math.min(AI, KI)), aI = Math.min(aI, Math.max(AI, KI))
-              }
-              if (XI > aI) return null;
-              const KI = [0, 1, 2].map((AI => Math.min(eI[AI] - 1, Math.max(0, Math.floor(II[AI] + LI[AI] * XI))))),
-                SI = [0, 1, 2].map((II => Math.sign(LI[II]))),
-                fI = [0, 1, 2].map((eI => {
-                  if (0 === SI[eI]) return 1 / 0;
-                  return ((SI[eI] > 0 ? KI[eI] + 1 : KI[eI]) - II[eI]) / LI[eI]
-                })),
-                GI = [0, 1, 2].map((II => 0 === SI[II] ? 1 / 0 : Math.abs(1 / LI[II])));
-              let uI = null;
-              for (;;) {
-                const II = AI(KI[0], KI[1], KI[2]);
-                if (II >= 1) return KI;
-                II > 0 && (uI = [KI[0], KI[1], KI[2]]);
-                const LI = fI[0] < fI[1] ? fI[0] < fI[2] ? 0 : 2 : fI[1] < fI[2] ? 1 : 2;
-                if (fI[LI] > aI) return uI;
-                if (KI[LI] += SI[LI], fI[LI] += GI[LI], KI[LI] < 0 || KI[LI] >= eI[LI]) return uI
-              }
-            }(QL.position, IL(QL), DL, ((LI, AI, XI) => (0, zI.x)(II(LI, AI, XI), eI, OI)));
-          return null === AI ? null : {
-            x: AI[0] + FL[0],
-            y: AI[1] + FL[1],
-            z: AI[2] + FL[2],
-            value: II(AI[0], AI[1], AI[2])
-          }
-        }), [dL, LI, FL, QL, DL, eI, OI]),
-        {
-          keyHandlers: EL
-        } = (0, dI.h)({
-          isEnabled: dL,
-          claimedKeyCodes: nI,
-          rM: II => {
-            WL((LI => function(II, LI) {
-              const eI = [Math.sin(II.heading), 0, Math.cos(II.heading)],
-                AI = KL(KL(SL(eI, LI.forward), SL(LL(II.heading), LI.right)), [0, LI.up, 0]);
-              return {
-                ...II,
-                position: KL(II.position, AI)
-              }
-            }(null !== LI && void 0 !== LI ? LI : iL.current.fittedView, II)))
-          },
-          onZoomChange: wL
-        });
-      (0, AI.useEffect)((() => {
-        const II = GL.current;
-        if (!II) return;
-        let LI;
-        try {
-          LI = function(II, LI) {
-            const eI = new XI.c(II, !0, {
-                stencil: !1
-              }, !0),
-              AI = new aI.d(eI),
-              [HI, vI, cI] = zI.Q;
-            AI.clearColor = new GI.f(HI / 255, vI / 255, cI / 255, 1);
-            const JI = new KI.c("Heatmap3DCamera", uI.c.Zero(), AI);
-            JI.fov = LI, JI.minZ = .05;
-            const BI = new SI.b("Heatmap3DLight", new uI.c(.4, 1, -.6), AI);
-            BI.diffuse = GI.e.White(), BI.groundColor = GI.e.Black(), BI.specular = GI.e.Black();
-            const hI = new fI.b("Heatmap3DCellMaterial", AI);
-            hI.diffuseColor = new GI.e(.4, .4, .4), hI.emissiveColor = new GI.e(.62, .62, .62), hI.specularColor = GI.e.Black();
-            const pI = (0, yI.e)("Heatmap3DCells", {
-              size: 1
-            }, AI);
-            pI.material = hI, pI.VZ = !1, pI.GV = !0, pI.isVisible = !1;
-            const dI = (0, yI.e)("Heatmap3DTranslucentCells", {
-              size: 1
-            }, AI);
-            dI.material = hI, dI.hasVertexAlpha = !0, dI.VZ = !1, dI.GV = !0, dI.isVisible = !1;
-            const CI = new fI.b("Heatmap3DSchematicMaterial", AI);
-            CI.diffuseColor = new GI.e(.6, .6, .6), CI.emissiveColor = new GI.e(.4, .4, .4), CI.specularColor = GI.e.Black();
-            const wI = (0, yI.e)("Heatmap3DSchematicBlocks", {
-              size: 1
-            }, AI);
-            wI.material = CI, wI.VZ = !1, wI.GV = !0, wI.isVisible = !1;
-            const mI = (0, TI.d)("Heatmap3DTarget", {
-              lines: oI([-.52, -.52, -.52], [.52, .52, .52])
-            }, AI);
-            return mI.color = new GI.e(.06, .14, .23), mI.renderingGroupId = 1, mI.VZ = !1, mI.isVisible = !1, {
-              engine: eI,
-              IS: AI,
-              camera: JI,
-              cells: pI,
-              translucentCells: dI,
-              translucent: {
-                eD: new Float32Array(0),
-                colours: new Float32Array(0),
-                count: 0
-              },
-              translucentSortedFrom: null,
-              schematicBlocks: wI,
-              targetOutline: mI,
-              chunkGrid: null,
-              chunkGridCentre: null,
-              chunkGridOrigin: null,
-              targetFieldOfView: LI,
-              needsRender: !0
-            }
-          }(II, iL.current.fieldOfView)
-        } catch (eI) {
-          return console.error("Failed to start the 3D heatmap", eI), void HL(!0)
-        }
-        return uL.current = LI, LI.engine.runRenderLoop((() => {
-          const II = LI.camera;
-          II.fov !== LI.targetFieldOfView && (II.fov += (LI.targetFieldOfView - II.fov) * (II.fov > LI.targetFieldOfView ? .3 : .2), Math.abs(LI.targetFieldOfView - II.fov) < 5e-4 && (II.fov = LI.targetFieldOfView), LI.needsRender = !0), LI.needsRender && (LI.IS.render(), LI.needsRender = !LI.IS.isReady() || !LI.engine.areAllEffectsReady())
-        })), () => {
-          uL.current = null, LI.engine.dispose()
-        }
-      }), []), (0, AI.useEffect)((() => {
-        const II = GL.current;
-        if (!II) return;
-        const LI = () => {
-            hL.current = !1, cL(document.pointerLockElement === II)
-          },
-          eI = () => {
-            hL.current && (hL.current = !1, BL(!1))
-          },
-          AI = LI => {
-            const eI = !iL.current.canLock && document.activeElement === II && 0 !== (1 & LI.buttons);
-            if (document.pointerLockElement !== II && !eI) return;
-            const AI = iL.current.mouseSensitivity * wI.f;
-            WL((II => function(II, LI, eI) {
-              const AI = 2 * Math.PI;
-              return {
-                ...II,
-                heading: ((II.heading + LI) % AI + AI) % AI,
-                pitch: Math.max(-jI, Math.min(jI, II.pitch + eI))
-              }
-            }(null !== II && void 0 !== II ? II : iL.current.fittedView, LI.movementX * AI, LI.movementY * AI)))
-          };
-        return document.addEventListener("pointerlockchange", LI), document.addEventListener("pointerlockerror", eI), document.addEventListener("pointermove", AI), () => {
-          document.removeEventListener("pointerlockchange", LI), document.removeEventListener("pointerlockerror", eI), document.removeEventListener("pointermove", AI), document.pointerLockElement === II && (0, CI.d)()
-        }
-      }), []), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && 0 !== yL.width && 0 !== yL.height && (II.engine.resize(), II.needsRender = !0)
-      }), [yL.width, yL.height]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && (II.targetFieldOfView = ML * (CL ? sI : 1))
-      }), [ML, CL]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && function(II, LI, eI, AI) {
-          const XI = [],
-            aI = [],
-            KI = [],
-            SI = [];
-          for (let fI = 0; fI < LI.count; fI++) {
-            const II = LI.values[fI],
-              GI = (0, zI.x)(II, eI, AI);
-            if (GI <= 0) continue;
-            const [uI, yI, TI] = (0, zI.q)((0, zI.I)(II, eI)), HI = GI >= 1;
-            (HI ? XI : KI).push(LI.positions[3 * fI] + .5, LI.positions[3 * fI + 1] + .5, LI.positions[3 * fI + 2] + .5), (HI ? aI : SI).push(uI / 255, yI / 255, TI / 255, GI)
-          }
-          bI(II.cells, Float32Array.from(XI), Float32Array.from(aI), aI.length / 4), II.translucent = {
-            eD: Float32Array.from(KI),
-            colours: Float32Array.from(SI),
-            count: SI.length / 4
-          }, II.translucentSortedFrom = null, kI(II), II.needsRender = !0
-        }(II, OL, eI, OI)
-      }), [OL, eI, OI]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && function(II, LI) {
-          II.chunkGridOrigin = LI, II.chunkGridCentre = null, PI(II)
-        }(II, QI.min)
-      }), [QI]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && function(II, LI, eI) {
-          const AI = [],
-            XI = [];
-          if (null !== LI) {
-            const {
-              positions: II,
-              colours: aI,
-              count: KI
-            } = LI.surface;
-            for (let LI = 0; LI < KI; LI++) {
-              const KI = [II[3 * LI], II[3 * LI + 1], II[3 * LI + 2]];
-              [0, 1, 2].every((II => KI[II] >= eI.min[II] - DI && KI[II] <= eI.max[II] + DI)) && (AI.push(KI[0] - eI.min[0] + .5, KI[1] - eI.min[1] + .5, KI[2] - eI.min[2] + .5), XI.push(aI[3 * LI] / 255, aI[3 * LI + 1] / 255, aI[3 * LI + 2] / 255, 1))
-            }
-          }
-          bI(II.schematicBlocks, Float32Array.from(AI), Float32Array.from(XI), XI.length / 4), II.needsRender = !0
-        }(II, VI, QI)
-      }), [VI, QI]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && null !== II.chunkGrid && (II.chunkGrid.isVisible = mL, II.needsRender = !0)
-      }), [mL, QI]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && function(II, LI, eI) {
-          const {
-            camera: AI
-          } = II;
-          AI.position.set(LI.position[0], LI.position[1], LI.position[2]), AI.rotation.set(LI.pitch, LI.heading, 0);
-          const XI = (MI + 1) * vI.i.jy * Math.sqrt(3);
-          AI.maxZ = Math.max(XI, Math.hypot(...KL(LI.position, SL(XL({
-            min: [0, 0, 0],
-            max: eI
-          }), -1))) + 2 * Math.hypot(...eI)), PI(II), kI(II), II.needsRender = !0
-        }(II, QL, DL)
-      }), [QL, DL]), (0, AI.useEffect)((() => {
-        const II = uL.current;
-        null !== II && (II.targetOutline.isVisible = null !== VL, null !== VL && II.targetOutline.position.set(VL.x - FL[0] + .5, VL.y - FL[1] + .5, VL.z - FL[2] + .5), II.needsRender = !0)
-      }), [VL, FL]);
-      return (0, mI.jsxs)("div", {
-        className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: fL,
-        children: [(0, mI.jsx)("canvas", {
-          className: "StudioHeatmapMapCanvas",
-          ref: GL,
-          style: {
-            width: `${yL.width}px`,
-            height: `${yL.height}px`
-          },
-          tabIndex: 0,
-          "aria-label": tI("3D heatmap"),
-          onClick: () => {
-            const II = GL.current;
-            if (null === II) return;
-            if (II.focus({
-                preventScroll: !0
-              }), vL || !JL) return;
-            const LI = II.requestPointerLock();
-            LI instanceof Promise ? LI.catch((II => {
-              II instanceof DOMException && ("WrongDocumentError" === II.name || "NotSupportedError" === II.name) && BL(!1)
-            })) : hL.current = !0
-          },
-          ...EL,
-          onKeyDown: II => {
-            if (dL && WI.has(II.code)) return II.preventDefault(), void(() => {
-              const II = GL.current;
-              null !== II && document.pointerLockElement === II ? (0, CI.d)() : null === II || void 0 === II || II.blur()
-            })();
-            const LI = FI[II.code];
-            return dL && void 0 !== LI ? (II.preventDefault(), void xI(LI)) : dL && (0, dI.e)("replayPlayPause", II.code) && !(0, dI.e)("Zoom", II.code) ? (II.preventDefault(), void(II.repeat || rI())) : dL && II.code === lI ? (II.preventDefault(), void YI()) : dL && II.code === ZI ? (II.preventDefault(), void WL(null)) : dL && II.code === NI ? (II.preventDefault(), void UL((II => !II))) : void EL.onKeyDown(II)
-          },
-          onFocus: () => {
-            zL(!0)
-          },
-          onBlur: () => {
-            zL(!1), EL.onBlur()
-          }
-        }), TL && (0, mI.jsx)("div", {
-          className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: tI("3D view isn't available in this browser.")
-        }), dL && (0, mI.jsx)("div", {
-          className: "StudioHeatmap3DCrosshair"
-        }), (0, mI.jsx)("div", {
-          className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: QL.position.map(((II, LI) => (II + FL[LI]).toFixed(2))).join(" ")
-        }), mL && (0, mI.jsx)(gI, {
-          heading: QL.heading,
-          pitch: QL.pitch,
-          onViewFrom: II => {
-            const LI = SL(II, -1),
-              eI = 0 === LI[1] ? {
-                heading: Math.atan2(LI[0], LI[2]),
-                pitch: 0
-              } : {
-                heading: QL.heading,
-                pitch: LI[1] < 0 ? jI : -jI
-              };
-            WL(eL(ZL, NL, ML, eI))
-          },
-          onTurn: (II, LI) => {
-            WL((eI => function(II, LI, eI, AI) {
-              return AL(II, LI, {
-                heading: II.heading + eI * RI,
-                pitch: Math.max(-jI, Math.min(jI, II.pitch + AI * RI))
-              })
-            }(null !== eI && void 0 !== eI ? eI : iL.current.fittedView, XL(ZL), II, LI)))
-          },
-          onFlip: () => {
-            WL((II => function(II, LI) {
-              return AL(II, LI, {
-                heading: II.heading + Math.PI,
-                pitch: -II.pitch
-              })
-            }(null !== II && void 0 !== II ? II : iL.current.fittedView, XL(ZL))))
-          }
-        }), null !== VL && (0, mI.jsx)("div", {
-          className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === qI ? tI("studio:heatmapBlockReadout", {
-            x: VL.x,
-            y: VL.y,
-            z: VL.z,
-            count: (0, HI.D)(VL.value)
-          }) : qI(VL.x, VL.y, VL.z, VL.value)
-        }), (0, mI.jsxs)("div", {
-          className: "StudioHeatmapMapControls",
-          children: [EI, (0, mI.jsx)(hI.W, {
-            active: null === sL,
-            onClick: () => {
-              WL(null)
-            },
-            children: (0, mI.jsx)(pI.d, {
-              name: "eye"
-            })
-          })]
-        })]
-      })
-    }
+        t: VV
+      } = (0, MV.D)(), [GV, FV] = (0, lV.useState)(!1), [jV, OV] = (0, lV.useState)(null), [qV, AV] = (0, lV.useState)(1), [TV, cV] = (0, lV.useState)(!1), [pV, aV] = (0, lV.useState)(!1), BV = (0, lV.useRef)(0), mV = (0, lV.useRef)(!1), DV = (0, lV.useRef)(!1), CV = (0, lV.useRef)(), UV = (0, lV.useRef)(null);
 
-    function gI(II) {
-      let {
-        heading: LI,
-        pitch: eI,
-        onViewFrom: XI,
-        onTurn: aI,
-        onFlip: KI
-      } = II;
-      const {
-        t: SI
-      } = (0, cI.C)(), fI = (0, AI.useRef)(null), GI = IL({
-        heading: LI,
-        pitch: eI
-      }), uI = LL(LI), yI = GL(GI, uI), TI = xI + YI + 2, HI = EI.flatMap((II => [1, -1].map((LI => {
-        const eI = SL(II.direction, LI);
-        return {
-          ...II,
-          sign: LI,
-          direction: eI,
-          endX: TI + fL(eI, uI) * xI,
-          endY: TI - fL(eI, yI) * xI,
-          depth: fL(eI, GI)
-        }
-      })))).sort(((II, LI) => LI.depth - II.depth));
-      return (0, mI.jsxs)("svg", {
-        className: "StudioHeatmap3DGizmo",
-        width: 2 * TI,
-        height: 2 * TI,
-        "aria-hidden": !0,
-        onPointerDown: II => {
-          var LI, eI;
-          II.currentTarget.setPointerCapture(II.pointerId);
-          const AI = II.target,
-            XI = AI.getAttribute("data-end");
-          fI.current = {
-            pointerId: II.pointerId,
-            x: II.clientX,
-            y: II.clientY,
-            travel: 0,
-            side: null === XI ? null : null !== (LI = null === (eI = HI[Number(XI)]) || void 0 === eI ? void 0 : eI.direction) && void 0 !== LI ? LI : null,
-            isOnMiddle: AI.hasAttribute("data-middle")
+      function JV() {
+        const VV = null !== jV && void 0 !== jV ? jV : "Rested Speed";
+        IV.gameBridge.send("wakeUp", pV ? VV : null), UV.current = null, FV(!1), OV(null), AV(1), cV(!1), aV(!1)
+      }
+
+      function EV() {
+        return !TV && (JV(), !0)
+      }
+      return (0, iV.d)("PlayerPhysicsTypeUpdate", (VV => {
+        VV !== UV.current && (UV.current = VV, VV === fV.s.SLEEPING ? (DV.current || (BV.current = IV.gameBridge.lookup("cameraZoom", null), DV.current = !0), mV.current = !0, IV.gameBridge.send("setCameraZoom", 3), FV(!0), AV(function() {
+          for (const VV of IV.gameBridge.lookup("blocksStandingOn", null)) {
+            if (LV.b.leafBeds.includes(VV)) return console.log(`Found leaf bed: ${VV}`), 1;
+            if (LV.b.woolBeds.includes(VV)) return console.log(`Found woold bed: ${VV}`), 2;
+            if (LV.b.strongBeds.includes(VV)) return console.log(`Found strong bed ${VV}`), 3
           }
-        },
-        onPointerMove: II => {
-          const LI = fI.current;
-          if (null === LI || LI.pointerId !== II.pointerId) return;
-          const eI = II.clientX - LI.x,
-            AI = II.clientY - LI.y;
-          LI.x = II.clientX, LI.y = II.clientY, LI.travel += Math.abs(eI) + Math.abs(AI), LI.travel >= qI && aI(eI, AI)
-        },
-        onPointerUp: II => {
-          const LI = fI.current;
-          fI.current = null, null === LI || LI.pointerId !== II.pointerId || LI.travel >= qI || (null !== LI.side ? XI(LI.side) : LI.isOnMiddle && KI())
-        },
-        onPointerCancel: () => {
-          fI.current = null
-        },
-        children: [HI.map(((II, LI) => {
-          const eI = II.sign > 0;
-          return (0, mI.jsxs)("g", {
-            children: [(0, mI.jsx)("line", {
-              x1: TI,
-              y1: TI,
-              x2: II.endX,
-              y2: II.endY,
-              stroke: II.colour,
-              strokeOpacity: eI ? 1 : .5,
-              strokeWidth: 2,
-              strokeLinecap: "round"
-            }), (0, mI.jsx)("circle", {
-              className: "StudioHeatmap3DGizmoEnd",
-              "data-end": LI,
-              cx: II.endX,
-              cy: II.endY,
-              r: eI ? YI : YI - 1,
-              fill: II.colour,
-              fillOpacity: eI ? 1 : .3,
-              stroke: II.colour,
-              strokeWidth: eI ? 0 : 1.5,
-              children: (0, mI.jsx)("title", {
-                children: `${SI("View from")} ${eI?"+":"\u2212"}${II.name}`
-              })
-            }), eI && (0, mI.jsx)("text", {
-              pointerEvents: "none",
-              x: II.endX,
-              y: II.endY,
-              fill: "#151515",
-              fontSize: 9,
-              fontWeight: "bold",
-              textAnchor: "middle",
-              dominantBaseline: "central",
-              children: II.name
+          return 1
+        }())) : (DV.current = !1, FV(!1), OV(null), AV(1)))
+      })), (0, lV.useEffect)((() => () => {
+        (0, yV.u)(oV)
+      }), []), (0, lV.useEffect)((() => {
+        GV ? (0, yV.w)(oV) : ((0, yV.u)(oV), mV.current && (IV.gameBridge.send("setCameraZoom", BV.current), mV.current = !1))
+      }), [GV]), (0, YV.v)("overlay", CV, EV, GV), (0, wV.jsx)(kV.b, {
+        className: "SleepingOverlay",
+        "data-camera-keeper": "",
+        in: GV,
+        timeout: 300,
+        nodeRef: CV,
+        unmountOnExit: !0,
+        children: (0, wV.jsx)("div", {
+          ref: CV,
+          onClick: VV => {
+            EV() && VV.stopPropagation()
+          },
+          children: (0, wV.jsxs)("div", {
+            className: "SleepingOverlayBody",
+            children: [(0, wV.jsx)("div", {
+              className: "SleepingOverlayPerkList",
+              children: KV.g.map((GV => (0, wV.jsxs)(tV, {
+                restedEffect: GV,
+                Mf: jV,
+                setChosenRestedEffect: OV,
+                children: [(0, wV.jsxs)("div", {
+                  className: "SleepingOverlayPerkTitle",
+                  children: [(0, wV.jsx)(dV.c, {
+                    text: [{
+                      icon: GV
+                    }]
+                  }), KV.d[GV].shortName]
+                }), (0, wV.jsx)("div", {
+                  className: "SleepingOverlayPerkDescription",
+                  children: VV(KV.d[GV].description, {
+                    time: KV.d[GV].effectLevelDurations[qV] / 6e4
+                  })
+                })]
+              }, GV)))
+            }), (0, wV.jsxs)("div", {
+              className: "SleepingOverlayPerkBottom",
+              children: [(0, wV.jsx)("div", {
+                className: "SleepingOverlayPerkBottomSide"
+              }), (0, wV.jsxs)(XV.d, {
+                className: "SleepingOverlayWakeUpButton",
+                onClick: VV => {
+                  pV ? JV() : (cV(!0), (0, eV.rb)((() => {
+                    cV(!1), aV(!0)
+                  }), !0)), VV.stopPropagation()
+                },
+                loading: TV,
+                children: [!pV && (0, wV.jsxs)(wV.Fragment, {
+                  children: [(0, wV.jsx)(gV.e, {
+                    name: "film"
+                  }), " ", VV("classicGame:watchAdToGetRestedPerk")]
+                }), pV && VV("classicGame:wakeUp")]
+              }), (0, wV.jsxs)("div", {
+                className: "SleepingOverlayPerkBottomSide",
+                children: [(0, wV.jsx)("div", {
+                  className: RV()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === qV
+                  }),
+                  children: (0, wV.jsx)(dV.c, {
+                    text: [{
+                      icon: "Leaf Bed"
+                    }]
+                  })
+                }), (0, wV.jsx)("div", {
+                  className: RV()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === qV
+                  }),
+                  children: (0, wV.jsx)(dV.c, {
+                    text: [{
+                      icon: "Red Bed"
+                    }]
+                  })
+                }), (0, wV.jsx)("div", {
+                  className: RV()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === qV
+                  }),
+                  children: (0, wV.jsx)(dV.c, {
+                    text: [{
+                      icon: "Red Strongbed"
+                    }]
+                  })
+                })]
+              })]
             })]
-          }, `${eI?"+":"-"}${II.name}`)
-        })), (0, mI.jsx)("circle", {
-          className: "StudioHeatmap3DGizmoEnd",
-          "data-middle": !0,
-          cx: TI,
-          cy: TI,
-          r: rI,
-          fill: "#d0d0d0",
-          fillOpacity: .85,
-          children: (0, mI.jsx)("title", {
-            children: SI("View from the opposite side")
           })
-        })]
+        })
       })
     }
-
-    function PI(II) {
-      var LI, eI, AI;
-      const {
-        chunkGridOrigin: XI,
-        camera: aI
-      } = II;
-      if (null === XI) return;
-      const KI = [aI.position.x, aI.position.y, aI.position.z],
-        SI = [0, 2].map((II => Math.floor((KI[II] + XI[II]) / vI.i.jy))),
-        fI = II.chunkGridCentre;
-      if (null !== fI && fI.every(((II, LI) => II === SI[LI]))) return;
-      const yI = null === (LI = null === (eI = II.chunkGrid) || void 0 === eI ? void 0 : eI.isVisible) || void 0 === LI || LI;
-      null === (AI = II.chunkGrid) || void 0 === AI || AI.dispose();
-      const [HI, cI] = [0, 2].map(((II, LI) => {
-        const eI = [];
-        for (let AI = SI[LI] - MI; AI <= SI[LI] + MI + 1; AI++) eI.push(AI * vI.i.jy - XI[II]);
-        return eI
-      })), JI = -XI[1], BI = [];
-      for (const GI of cI) BI.push([new uI.c(HI[0], JI, GI), new uI.c(HI[HI.length - 1], JI, GI)]);
-      for (const GI of HI) BI.push([new uI.c(GI, JI, cI[0]), new uI.c(GI, JI, cI[cI.length - 1])]);
-      const hI = (0, TI.d)("Heatmap3DChunkGrid", {
-        lines: BI
-      }, II.IS);
-      hI.color = new GI.e(.45, .6, .78), hI.VZ = !1, hI.isVisible = yI, II.chunkGrid = hI, II.chunkGridCentre = SI, II.needsRender = !0
-    }
-
-    function bI(II, LI, eI, AI) {
-      II.cV("matrix", function(II, LI) {
-        const eI = new Float32Array(16 * LI);
-        for (let AI = 0; AI < LI; AI++) {
-          const LI = 16 * AI;
-          eI[LI] = 1, eI[LI + 5] = 1, eI[LI + 10] = 1, eI[LI + 12] = II[3 * AI], eI[LI + 13] = II[3 * AI + 1], eI[LI + 14] = II[3 * AI + 2], eI[LI + 15] = 1
-        }
-        return eI
-      }(LI, AI), 16, !0), II.cV("color", eI, 4, !0), II.isVisible = AI > 0
-    }
-
-    function kI(II) {
-      const {
-        camera: LI,
-        translucent: eI
-      } = II, AI = [LI.position.x, LI.position.y, LI.position.z], XI = II.translucentSortedFrom;
-      if (null !== XI && Math.hypot(AI[0] - XI[0], AI[1] - XI[1], AI[2] - XI[2]) < OI) return;
-      II.translucentSortedFrom = AI;
-      const aI = new Float64Array(eI.count),
-        KI = new Uint32Array(eI.count);
-      for (let GI = 0; GI < eI.count; GI++) {
-        const II = eI.eD[3 * GI] - AI[0],
-          LI = eI.eD[3 * GI + 1] - AI[1],
-          XI = eI.eD[3 * GI + 2] - AI[2];
-        aI[GI] = II * II + LI * LI + XI * XI, KI[GI] = GI
+    const tV = (0, lV.memo)((function(VV) {
+      let {
+        children: GV,
+        restedEffect: FV,
+        Mf: kV,
+        setChosenRestedEffect: iV
+      } = VV;
+      return FV === kV ? (0, wV.jsx)(XV.h, {
+        onClick: VV => {
+          VV.stopPropagation()
+        },
+        children: GV
+      }) : (0, wV.jsx)(XV.e, {
+        onClick: VV => {
+          iV(FV), VV.stopPropagation()
+        },
+        children: GV
+      })
+    }))
+  },
+  43941: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      startWasmPadGameplay: () => xG
+    });
+    var kV = FV(12999);
+    var iV = FV(27),
+      lV = FV(12894),
+      fV = FV(12907),
+      KV = FV(12250),
+      yV = FV(12288),
+      IV = FV(12265),
+      dV = FV(12225);
+    class XV {
+      constructor() {
+        this.fullTiltSinceMs = null
       }
-      KI.sort(((II, LI) => aI[LI] - aI[II]));
-      const SI = new Float32Array(3 * eI.count),
-        fI = new Float32Array(4 * eI.count);
-      KI.forEach(((II, LI) => {
-        SI.set(eI.eD.subarray(3 * II, 3 * II + 3), 3 * LI), fI.set(eI.colours.subarray(4 * II, 4 * II + 4), 4 * LI)
-      })), bI(II.translucentCells, SI, fI, eI.count), II.needsRender = !0
+      update(VV, GV, FV) {
+        const kV = (0, dV.h)(VV, GV.lookDeadzone);
+        if (Math.hypot(kV.x, kV.y) < .9 || Math.abs(kV.x) < Math.abs(kV.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = FV);
+        const iV = (lV = GV.lookSensitivityX, Math.min(1, 100 / lV));
+        var lV;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (FV - this.fullTiltSinceMs - 250 * iV) / (200 * iV)))
+      }
+      reset() {
+        this.fullTiltSinceMs = null
+      }
     }
-
-    function oI(II, LI) {
-      const eI = (eI, AI, XI) => new uI.c(0 === eI ? II[0] : LI[0], 0 === AI ? II[1] : LI[1], 0 === XI ? II[2] : LI[2]),
-        AI = [];
-      for (const XI of [0, 1])
-        for (const II of [0, 1]) AI.push([eI(0, XI, II), eI(1, XI, II)], [eI(XI, 0, II), eI(XI, 1, II)], [eI(XI, II, 0), eI(XI, II, 1)]);
-      return AI
-    }
-
-    function IL(II) {
-      return [Math.sin(II.heading) * Math.cos(II.pitch), -Math.sin(II.pitch), Math.cos(II.heading) * Math.cos(II.pitch)]
-    }
-
-    function LL(II) {
-      return [Math.cos(II), 0, -Math.sin(II)]
-    }
-
-    function eL(II, LI, eI) {
-      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: QI,
-        pitch: iI
+    const MV = (VV, GV, FV, kV, iV) => {
+        let lV = 1;
+        return "boost" === FV.lookCurve ? lV = VV.update(GV, FV, iV) : VV.reset(),
+          function(VV, GV) {
+            let {
+              yawBoost: FV = 1,
+              aiming: kV = !1
+            } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+            const iV = (0, dV.d)((0, dV.h)(VV, GV.lookDeadzone), GV.lookCurve),
+              lV = 220 * Math.PI / 180,
+              fV = kV ? GV.aimLookSensitivity / 100 : 1,
+              KV = GV.lookSensitivityX / 100 * fV,
+              yV = GV.lookSensitivityY / 100 * fV;
+            return {
+              yawRadPerSec: iV.x * lV * KV * FV * (GV.invertLookX ? -1 : 1),
+              pitchRadPerSec: iV.y * lV * .7 * yV * (GV.invertLookY ? -1 : 1)
+            }
+          }(GV, FV, {
+            yawBoost: lV,
+            aiming: kV
+          })
+      },
+      LV = (VV, GV) => GV ? {
+        move: VV.rightStick,
+        look: VV.leftStick
+      } : {
+        move: VV.leftStick,
+        look: VV.rightStick
       };
-      const XI = [II.max[0] - II.min[0], II.max[1] - II.min[1], II.max[2] - II.min[2]],
-        aI = IL(AI),
-        KI = LL(AI.heading),
-        SI = GL(aI, KI),
-        fI = Math.tan(eI / 2),
-        GI = fI * LI;
-      let uI = 1;
-      for (const yI of [-XI[0] / 2, XI[0] / 2])
-        for (const II of [-XI[1] / 2, XI[1] / 2])
-          for (const LI of [-XI[2] / 2, XI[2] / 2]) {
-            const eI = [yI, II, LI],
-              AI = fL(eI, aI);
-            uI = Math.max(uI, Math.abs(fL(eI, KI)) / GI - AI, Math.abs(fL(eI, SI)) / fI - AI)
+    var jV = FV(1690),
+      RV = FV(6640),
+      eV = FV(42626),
+      gV = FV(2399),
+      YV = FV(1558),
+      wV = FV(12301),
+      oV = FV(12805),
+      OV = FV(12922);
+    const tV = {
+        emoteWheel: lV.c,
+        quickChatWheel: oV.c,
+        actionWheel: OV.l
+      },
+      qV = Object.keys(tV),
+      AV = "dead",
+      TV = VV => (0, jV.q)().includes(VV),
+      cV = [{
+        isOpen: lV.d,
+        openButton: () => (0, KV.i)("emoteWheel"),
+        aim: VV => {
+          iV.i.wX("emoteWheelPadAim", VV)
+        },
+        commit: VV => {
+          iV.i.wX("requestEmoteWheelPadCommit", VV)
+        },
+        close: () => {
+          iV.i.wX("requestEmoteWheelClose")
+        }
+      }, {
+        isOpen: oV.c,
+        openButton: () => (0, KV.i)("chat"),
+        aim: VV => {
+          iV.i.wX(oV.g, VV)
+        },
+        commit: VV => {
+          iV.i.wX(oV.m, VV)
+        },
+        close: () => {
+          iV.i.wX(oV.k)
+        },
+        keptOpenBy: [AV]
+      }, {
+        isOpen: OV.l,
+        openButton: () => (0, KV.i)("actionButton"),
+        aim: VV => {
+          iV.i.wX(OV.b, VV)
+        },
+        commit: VV => {
+          iV.i.wX(OV.f, VV)
+        },
+        close: () => {
+          iV.i.wX(OV.c)
+        }
+      }],
+      pV = () => {
+        var VV;
+        return null !== (VV = cV.find((VV => VV.isOpen()))) && void 0 !== VV ? VV : null
+      },
+      aV = VV => (0, KV.K)(VV.openButton()),
+      BV = (VV, GV) => !(0, dV.K)(VV.frame.values, GV);
+    var mV = FV(21),
+      DV = FV(2208),
+      CV = FV(6659),
+      UV = FV(12794),
+      JV = FV(12293),
+      EV = FV(1909),
+      uV = FV(2359),
+      rV = FV(12758),
+      ZV = FV(12917),
+      WV = FV(2645),
+      vV = FV(12838),
+      SV = FV(12835),
+      PV = FV(12796);
+    class HV {
+      constructor() {
+        this.lostAtMs = null
+      }
+      update(VV, GV) {
+        return VV ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= GV, GV - this.lostAtMs >= 250)
+      }
+      reset() {
+        this.lostAtMs = null
+      }
+    }
+    class nV {
+      constructor(VV, GV) {
+        this.press = VV, this.release = GV, this.downAtMs = null, this.token = null, this.latched = !1
+      }
+      update(VV, GV, FV, kV) {
+        if (VV && null === this.downAtMs) return this.downAtMs = FV, this.latched = kV, void(this.token = this.press(kV));
+        null !== this.downAtMs && (this.latched ? VV && this.end() : !GV && FV - this.downAtMs >= 40 && this.end())
+      }
+      isLatched() {
+        return null !== this.downAtMs && this.latched
+      }
+      unlatch() {
+        this.latched = !1
+      }
+      cancel() {
+        null !== this.downAtMs && this.end()
+      }
+      end() {
+        const VV = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(VV)
+      }
+    }
+    const xV = {
+        kind: "specialAction",
+        action: "SpecialAction2"
+      },
+      sV = VV => {
+        let GV = null;
+        const FV = new PV.e,
+          kV = () => {
+            GV && (((VV, GV, FV) => {
+              switch (FV.kind) {
+                case "reload":
+                  return void GV.specialActionUp("SpecialAction1");
+                case "specialAction":
+                  return void GV.specialActionUp(FV.action);
+                case "customButton":
+                  return void WV.gameBridge.send("pressCustomButton", {
+                    id: FV.id,
+                    down: !1
+                  });
+                case "touchButton":
+                  VV.pressTouchButton(!1)
+              }
+            })(VV, GV.bodies, GV.action), GV = null)
+          },
+          lV = (FV, iV, lV, fV) => {
+            kV(), GV = {
+              action: iV,
+              bodies: FV,
+              heldBy: lV,
+              atMs: fV
+            }, ((VV, GV, FV) => {
+              switch (FV.kind) {
+                case "reload":
+                  return GV.reloadGun(), void GV.specialActionDown("SpecialAction1");
+                case "specialAction":
+                  return void GV.specialActionDown(FV.action);
+                case "customButton":
+                  return void WV.gameBridge.send("pressCustomButton", {
+                    id: FV.id,
+                    down: !0
+                  });
+                case "touchButton":
+                  VV.pressTouchButton(!0)
+              }
+            })(VV, FV, iV)
+          };
+        return {
+          update: (fV, IV, XV, MV) => {
+            var LV;
+            const jV = (0, vV.j)(VV.contextActionInputs()),
+              RV = null !== (LV = jV[0]) && void 0 !== LV ? LV : xV;
+            (0, SV.e)((0, vV.f)(RV) ? RV : null);
+            const eV = (0, vV.b)(jV);
+            (0, SV.g)(eV);
+            const gV = (0, KV.i)("actionButton");
+            if (eV) {
+              const VV = FV.update(IV.wasPressed(gV), IV.isHeld(gV), XV, MV);
+              "tap" === VV ? lV(fV, RV, [gV], XV) : "hold" === VV && (yV.d.consumeButton(gV), iV.i.wX(OV.i, jV))
+            } else FV.release(), IV.wasPressed(gV) && lV(fV, RV, [gV], XV);
+            GV && XV - GV.atMs >= 40 && !GV.heldBy.some((VV => (0, dV.K)(IV.frame.values, VV))) && kV()
+          },
+          pressPicked: (VV, GV) => {
+            lV(VV, GV, [(0, KV.i)("menuConfirm"), (0, KV.i)("actionButton")], performance.now())
+          },
+          release: () => {
+            FV.release(), kV(), (0, SV.e)(null), (0, SV.g)(!1)
           }
-      return {
-        position: KL([II.min[0] + XI[0] / 2, II.min[1] + XI[1] / 2, II.min[2] + XI[2] / 2], SL(aI, -uI * VI)),
-        heading: AI.heading,
-        pitch: AI.pitch
+        }
+      };
+    var NV = FV(12218);
+    var zV = FV(12854),
+      bV = FV(481),
+      hV = FV(4327),
+      QV = FV(12281),
+      VG = FV(12993);
+    class GG {
+      constructor() {
+        this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
+      }
+      lostToPadScreen() {
+        this.regainPending = !0
+      }
+      filter(VV, GV) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = GV, this.graceEndsMs = GV + 500);
+        const FV = GV < this.graceEndsMs;
+        return FV && (VV.sneakPressed || VV.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, GV + 300))), VV.sneakHeld ? FV && VV.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: VV.sneakHeld && !this.ignoringHeld,
+          sneakPressed: VV.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: VV.sneakTogglePressed && !FV
+        }
       }
     }
-
-    function AL(II, LI, eI) {
-      const AI = aL(II),
-        XI = aL(eI),
-        aI = KL(II.position, SL(LI, -1)),
-        KI = [0, 1, 2].reduce(((II, LI) => KL(II, SL(XI[LI], fL(aI, AI[LI])))), [0, 0, 0]);
-      return {
-        position: KL(LI, KI),
-        heading: eI.heading,
-        pitch: eI.pitch
+    var FG = FV(12973),
+      kG = FV(12856),
+      iG = FV(12863),
+      lG = FV(12868);
+    class fG {
+      constructor(VV) {
+        this.bodies = VV, this.gesture = new PV.e, this.zoomBodies = null
+      }
+      update(VV, GV, FV, kV, iV) {
+        if (!iV) return this.release(), VV.wasPressed(GV);
+        if (null !== this.zoomBodies) return VV.isHeld(GV) || this.endZoom(), !1;
+        const lV = this.gesture.update(VV.wasPressed(GV), VV.isHeld(GV), FV, kV);
+        return "hold" === lV && VV.isHeld(GV) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === lV
+      }
+      release() {
+        this.gesture.release(), this.endZoom()
+      }
+      endZoom() {
+        var VV;
+        null === (VV = this.zoomBodies) || void 0 === VV || VV.zoom(!1), this.zoomBodies = null
       }
     }
+    var KG = FV(12764),
+      yG = FV(12816);
+    const IG = () => KG.c[(0, IV.i)().tapHoldTime].wheelMs,
+      dG = () => ((0, UV.d)(), (0, yG.e)("controllerMenuKey")),
+      XG = (VV, GV, FV) => new nV((FV => {
+        const kV = VV.bodies();
+        return {
+          bodies: kV,
+          press: GV(kV, FV)
+        }
+      }), (VV => {
+        let {
+          bodies: GV,
+          press: kV
+        } = VV;
+        FV(GV, kV)
+      })),
+      MG = {
+        running: !1,
+        latchedAtMs: -1 / 0
+      },
+      LG = VV => {
+        const GV = {
+          x: 0,
+          y: 0,
+          magnitude: 0,
+          headingOffset: 0,
+          jumpHeld: !1,
+          jumpPressed: !1,
+          running: !1,
+          sprintHeld: !1
+        };
+        let FV = MG;
+        const lV = new GG,
+          fV = iV.i.subscribe("appManagerUpdated|activeInputDevice", (GV => {
+            VV.deviceChanged(GV)
+          }));
+        let XV = null,
+          MV = 0;
+        const jV = () => {
+          XV = null, (0, kG.c)(null)
+        };
+        let cV = !1;
+        const pV = new HV,
+          aV = VV.look,
+          BV = new PV.e,
+          UV = new PV.e,
+          WV = sV(VV),
+          vV = iV.i.subscribe(OV.j, (GV => {
+            WV.pressPicked(VV.bodies(), GV)
+          })),
+          SV = XG(VV, ((VV, GV) => VV.primaryFireDown(!GV)), ((VV, GV) => {
+            VV.primaryFireUp(GV)
+          })),
+          nV = XG(VV, (VV => VV.altFireDown()), ((VV, GV) => {
+            VV.altFireUp(GV)
+          }));
+        let xV = !1,
+          yG = -1 / 0,
+          LG = !1,
+          jG = !1;
+        const RG = (0, rV.b)(dV.Y),
+          eG = (0, rV.b)(dV.Y),
+          gG = new PV.e;
+        let YG = !1;
+        const wG = new fG((() => VV.bodies())),
+          oG = () => {
+            RG.reset(), eG.reset(), gG.release(), wG.release(), (0, lG.f)(!1), aV.release(), SV.cancel(), (0, iG.g)(!1), nV.cancel(), WV.release(), BV.release(), UV.release(), jV()
+          },
+          OG = function() {
+            let kV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            oG(), LG = !1, kV || (xV = !1, FV = MG, Object.assign(GV, {
+              x: 0,
+              y: 0,
+              magnitude: 0,
+              headingOffset: 0,
+              jumpHeld: !1,
+              jumpPressed: !1,
+              running: !1,
+              sprintHeld: !1
+            }), VV.stopMoving())
+          };
+        let tG = !1;
+        const qG = function(kV, fV, yV) {
+            let XV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, EV.h)()) return void(tG || (tG = !0, xV = !1, VV.stopMoving()));
+            tG = !1;
+            const MV = (0, IV.i)(),
+              LV = ((VV, GV) => {
+                const FV = (0, dV.h)(VV, GV),
+                  kV = Math.min(1, Math.hypot(FV.x, FV.y));
+                return {
+                  magnitude: kV,
+                  speed: Math.min(1, kV / .8),
+                  headingOffset: 0 === kV ? 0 : Math.atan2(FV.x, -FV.y),
+                  x: FV.x,
+                  y: FV.y
+                }
+              })(fV, MV.moveDeadzone),
+              jV = (0, KV.i)("sprint");
+            FV = ((VV, GV) => {
+              let {
+                sprintPressed: FV,
+                magnitude: kV,
+                autoSprint: iV,
+                nowMs: lV
+              } = GV;
+              const fV = FV ? lV : VV.latchedAtMs,
+                KV = (VV => {
+                  let {
+                    running: GV,
+                    magnitude: FV,
+                    sprintPressed: kV,
+                    autoSprint: iV
+                  } = VV;
+                  return !(FV < .5) && (!!kV || !!(iV && FV >= .9) || GV)
+                })({
+                  running: VV.running,
+                  magnitude: kV,
+                  sprintPressed: lV - fV <= 1e3,
+                  autoSprint: iV
+                });
+              return {
+                running: KV,
+                latchedAtMs: KV ? -1 / 0 : fV
+              }
+            })(FV, {
+              sprintPressed: kV.wasPressed(jV),
+              magnitude: LV.magnitude,
+              autoSprint: MV.autoSprint,
+              nowMs: yV
+            }), GV.running = FV.running, GV.sprintHeld = kV.isHeld(jV), GV.x = LV.x, GV.y = LV.y, GV.magnitude = LV.speed, GV.headingOffset = LV.headingOffset, LV.magnitude > 0 && (!xV || yV - yG >= 1e3) && (yG = yV, iV.i.wX("stickMoved")), xV = LV.magnitude > 0;
+            const RV = (0, KV.i)("jump");
+            if (GV.jumpHeld = kV.isHeld(RV), GV.jumpPressed = kV.wasPressed(RV), GV.jumpPressed && VV.bodies().jumpDown(), XV) return void VV.move(GV, null);
+            const eV = (0, KV.i)("sneak"),
+              gV = lV.filter({
+                sneakHeld: kV.isHeld(eV),
+                sneakPressed: kV.wasPressed(eV),
+                sneakTogglePressed: wG.update(kV, (0, KV.i)("sneakToggle"), yV, IG(), VV.zoomAllowed())
+              }, yV);
+            VV.move(GV, {
+              ...gV,
+              mode: MV.sneakMode
+            })
+          },
+          AG = (VV, GV) => {
+            const FV = (0, KV.i)("chat");
+            if ("off" === (0, IV.i)().quickChat) return void(VV.wasPressed(FV) && (yV.d.consumeButton(FV), iV.i.wX(zV.b)));
+            const kV = BV.update(VV.wasPressed(FV), VV.isHeld(FV), GV, IG());
+            "tap" === kV || "hold" === kV && null === (0, uV.d)() ? iV.i.wX(zV.b) : "hold" === kV && (yV.d.consumeButton(FV), iV.i.wX(oV.p))
+          },
+          TG = (GV, FV) => {
+            ((VV, GV) => {
+              const FV = (0, ZV.d)(),
+                kV = (0, KV.i)("emoteWheel");
+              if ("wheel" === (0, IV.i)().emoteButton) return VV.wasPressed(kV) && (yV.d.consumeButton(kV), iV.i.wX("requestEmoteWheelPadOpen", !0)), (0, ZV.d)() !== FV;
+              const lV = UV.update(VV.wasPressed(kV), VV.isHeld(kV), GV, IG());
+              return "tap" === lV ? iV.i.wX("requestEmoteRepeatLast") : "hold" === lV && (yV.d.consumeButton(kV), iV.i.wX("requestEmoteWheelPadOpen", !1)), (0, ZV.d)() !== FV
+            })(GV, FV) || AG(GV, FV), GV.wasPressed((0, KV.i)("inventory")) && (yV.d.consumeButton((0, KV.i)("inventory")), (0, DV.K)(dG(), "inventory", VV.hasFullInventory())), GV.wasPressed((0, KV.i)("pause")) && (yV.d.consumeButton((0, KV.i)("pause")), (0, CV.g)(dG())), GV.wasPressed((0, KV.i)("leaderboard")) && !(0, RV.g)() && (yV.d.consumeButton((0, KV.i)("leaderboard")), ((VV, GV) => {
+              if ("shop" === (0, QV.e)()) return iV.i.wX(VG.k), void(0, DV.N)(VV, bV.j.SHOP, !0);
+              (0, DV.Q)(VV, GV, (0, hV.t)())
+            })(dG(), VV.hasLobbyTab()))
+          },
+          cG = (GV, FV) => {
+            const kV = VV.bodies();
+            ((GV, FV) => {
+              const kV = (0, KV.i)("attack"),
+                iV = GV.wasPressed(kV);
+              iV && !SV.isLatched() && (cV = VV.targetsBlock()), SV.update(iV, GV.isHeld(kV), FV, "toggle" === (0, IV.i)().attackMode), SV.isLatched() && cV ? pV.update(VV.targetsBlock(), FV) && SV.unlatch() : pV.reset(), (0, iG.g)(SV.isLatched())
+            })(GV, FV), nV.update(GV.wasPressed((0, KV.i)("use")), GV.isHeld((0, KV.i)("use")), FV, !1), RG.update(GV.isHeld((0, KV.i)("hotbarPrevious")), FV) && VV.scrollHotbar(-1), eG.update(GV.isHeld((0, KV.i)("hotbarNext")), FV) && VV.scrollHotbar(1), ((GV, FV, kV) => {
+              const iV = (0, KV.i)("perspective"),
+                lV = (0, KV.i)("pickBlock"),
+                fV = VV.pickBlockAllowed();
+              (0, lG.f)(fV && !YG && VV.targetsBlock());
+              const yV = () => {
+                FV.pickBlock() && (YG = !0, (0, lG.f)(!1))
+              };
+              if (!fV || lV !== iV) return gG.release(), GV.wasPressed(iV) && FV.swapCameraZoom(), void(fV && GV.wasPressed(lV) && yV());
+              const IV = gG.update(GV.wasPressed(lV), GV.isHeld(lV), kV, IG());
+              "tap" === IV ? yV() : "hold" === IV && FV.swapCameraZoom()
+            })(GV, kV, FV), ((GV, FV, kV) => {
+              const iV = (0, KV.i)("drop");
+              if (GV.wasPressed(iV)) {
+                FV.dropItem(!1);
+                const VV = (0, IV.i)();
+                "off" !== VV.buttonRepeat && (XV = kV, MV = KG.c[VV.tapHoldTime].dropStackMs, (0, kG.c)(MV))
+              }
+              null !== XV && (!GV.isHeld(iV) || VV.selectedSlotEmpty() ? jV() : kV - XV >= MV && (jV(), FV.dropItem(!0)))
+            })(GV, kV, FV), WV.update(kV, GV, FV, IG()), TG(GV, FV)
+          },
+          pG = yV.d.register({
+            name: "gameplay",
+            isActive: () => {
+              const GV = xV && "keyboardMouse" === mV.e.get("activeInputDevice") && !(0, JV.F)(),
+                FV = (0, JV.j)() ? [AV] : [];
+              return ((0, JV.j)() || GV) && (0, wV.g)(FV) && VV.hasPlayer()
+            },
+            onFrame: VV => {
+              const GV = performance.now(),
+                FV = (0, IV.i)(),
+                iV = ((VV, GV) => GV ? {
+                  ...VV,
+                  isHeld: FV => FV !== GV && VV.isHeld(FV),
+                  wasPressed: FV => FV !== GV && VV.wasPressed(FV),
+                  wasReleased: FV => FV !== GV && VV.wasReleased(FV),
+                  value: FV => FV === GV ? 0 : VV.value(FV)
+                } : VV)(VV, ((VV, GV, FV) => FV && VV.gyroAiming && "button" === VV.gyroActivation && VV.gyroButton !== GV ? VV.gyroButton : null)(FV, (0, KV.i)("pause"), (0, kV.d)().isSupported())),
+                fV = LV(iV, FV.swapSticks);
+              return (0, JV.j)() ? (LG = !1, (0, wV.g)() ? (jG = !1, aV.update(fV.look, FV, iV.isHeld((0, KV.i)("use"))), qG(iV, fV.move, GV), void cG(iV, GV)) : (jG || (jG = !0, lV.lostToPadScreen(), OG()), void AG(iV, GV))) : (LG || (oG(), LG = !0), void qG(iV, fV.move, GV))
+            },
+            onDeactivate: VV => {
+              (0, JV.j)() && lV.lostToPadScreen(), OG(VV)
+            },
+            onPeekFrame: GV => {
+              (0, JV.j)() && (0, wV.g)(qV) && VV.hasPlayer() ? qG(GV, LV(GV, (0, IV.i)().swapSticks).move, performance.now(), !0) : OG()
+            }
+          }),
+          aG = (VV => {
+            const GV = [(0, wV.o)(AV, (() => VV.hasPlayer() && VV.isPlayerDead())), (0, wV.o)("sleeping", (() => TV(eV.g))), (0, wV.o)("turnstile", (() => TV(YV.g))), (0, wV.o)("videoAd", gV.e), (0, wV.o)("replay", (() => (0, RV.g)() || VV.isReplayMode())), (0, wV.o)("freeCamera", (() => VV.isFreeCameraOn())), ...Object.entries(tV).map((VV => {
+              let [GV, FV] = VV;
+              return (0, wV.o)(GV, FV)
+            }))];
+            return () => {
+              for (const VV of GV) VV()
+            }
+          })(VV),
+          BG = (() => {
+            const VV = iV.i.subscribe(NV.d, (VV => {
+              !VV && (0, JV.j)() && "inGame" === mV.e.get("gameState") && iV.i.wX("showBottomMessage", {
+                message: [{
+                  translationKey: "controller:disconnected"
+                }],
+                timeoutLength: 3e3,
+                type: "Warning"
+              })
+            }));
+            return () => {
+              iV.i.unsubscribe(VV)
+            }
+          })();
+        return () => {
+          OG(), VV.uninstall(), (0, FG.d)(!1), (0, lG.f)(!1), iV.i.unsubscribe(fV), iV.i.unsubscribe(vV), pG(), aG(), BG(), aV.uninstall()
+        }
+      };
+    var jG = FV(44028),
+      RG = FV(2674),
+      eG = FV(43945),
+      gG = FV(7867),
+      YG = FV(7847),
+      wG = FV(43949),
+      oG = FV(41823),
+      OG = FV(7885),
+      tG = FV(44019),
+      qG = FV(4277),
+      AG = FV(4360);
+    const TG = VV => {
+        const GV = OG.e.indexOf(VV);
+        if (GV < 0) throw new Error(`No core action "${VV}"`);
+        return GV
+      },
+      cG = TG("primary-fire"),
+      pG = TG("alt-fire"),
+      aG = TG("mid-fire"),
+      BG = TG("jump"),
+      mG = TG("ReloadGun"),
+      DG = TG("SwapCameraZoom"),
+      CG = TG("Zoom"),
+      UG = TG("TouchAction1"),
+      JG = {
+        SpecialAction1: TG("SpecialAction1"),
+        SpecialAction2: TG("SpecialAction2")
+      },
+      EG = (VV, GV) => {
+        (0, qG.u)(gG.T.PadAction, VV, 0, 0, (0, qG.r)(GV, performance.now()))
+      },
+      uG = VV => {
+        EG(VV, eG.id.Down)
+      },
+      rG = VV => {
+        EG(VV, 0)
+      },
+      ZG = VV => {
+        uG(VV), rG(VV)
+      },
+      WG = () => {
+        const VV = (0, oG.g)();
+        return null !== VV && void 0 !== VV && VV.isCoreRunning ? VV : null
+      },
+      vG = VV => eG.w.playerFlags(VV.api.apiView, 0),
+      SG = VV => null !== VV && eG.w.targetBlockId(VV.api.apiView, 0) !== eG.Vc,
+      PG = () => {
+        const VV = (0, kV.d)(),
+          GV = new XV;
+        let FV = !1;
+        const iV = (VV, GV) => {
+            (0, qG.u)(gG.T.PadLook, eG.md.Rate, VV, GV, 0)
+          },
+          lV = () => {
+            FV = !1, GV.reset(), iV(0, 0)
+          };
+        return {
+          update: (kV, lV, fV) => {
+            FV || (VV.discardPending(), FV = !0);
+            const KV = MV(GV, kV, lV, fV, performance.now());
+            iV(KV.yawRadPerSec, KV.pitchRadPerSec);
+            const yV = VV.drainLookDelta();
+            0 === yV.WU && 0 === yV.PU || (0, qG.u)(gG.T.PadLook, eG.md.Gyro, yV.WU, yV.PU, 0)
+          },
+          release: lV,
+          uninstall: lV
+        }
+      },
+      HG = () => {
+        const VV = WG();
+        return null !== VV && 0 !== (vG(VV) & eG.ud.PadSneakToggled)
+      },
+      nG = () => {
+        const VV = (VV => {
+          const GV = VV => function() {
+            return (0, tG.c)(), VV(...arguments)
+          };
+          return {
+            primaryFireDown: GV((VV => (EG(cG, eG.id.Down | (VV ? eG.id.Repeat : 0)), 0))),
+            primaryFireUp: GV((() => {
+              rG(cG)
+            })),
+            altFireDown: GV((() => (uG(pG), 0))),
+            altFireUp: GV((() => {
+              rG(pG)
+            })),
+            jumpDown: GV((() => {
+              ZG(BG)
+            })),
+            specialActionDown: GV((VV => {
+              uG(JG[VV])
+            })),
+            specialActionUp: GV((VV => {
+              rG(JG[VV])
+            })),
+            reloadGun: GV((() => {
+              ZG(mG)
+            })),
+            dropItem: GV((VV => {
+              EG(eG.kd.Drop, eG.id.Down | (VV ? eG.id.Stack : 0))
+            })),
+            swapCameraZoom: GV((() => {
+              ZG(DG)
+            })),
+            zoom: GV((VV => {
+              VV ? uG(CG) : rG(CG)
+            })),
+            pickBlock: GV((() => (ZG(aG), SG(VV()))))
+          }
+        })(WG);
+        let GV = !1,
+          FV = null;
+        const kV = () => {
+          var VV;
+          null === (VV = FV) || void 0 === VV || VV(), FV = null
+        };
+        return {
+          bodies: () => VV,
+          look: PG(),
+          move: (VV, FV) => {
+            var iV;
+            kV();
+            const {
+              bits: lV,
+              flips: fV
+            } = (VV => {
+              if (null === VV) return {
+                bits: eG.ld.Peek,
+                flips: 0
+              };
+              const GV = VV.sneakHeld ? eG.ld.SneakHeld : 0;
+              return "hold" === VV.mode ? {
+                bits: GV | eG.ld.SneakHoldMode,
+                flips: VV.sneakTogglePressed ? 1 : 0
+              } : {
+                bits: GV,
+                flips: VV.sneakPressed || VV.sneakTogglePressed ? 1 : 0
+              }
+            })(FV);
+            null !== (iV = WG()) && void 0 !== iV && iV.padMove(VV.x, VV.y, VV.magnitude, VV.headingOffset, (VV => eG.ld.Active | (VV.jumpHeld ? eG.ld.JumpHeld : 0) | (VV.jumpPressed ? eG.ld.JumpPressed : 0) | (VV.running ? eG.ld.Running : 0) | (VV.sprintHeld ? eG.ld.SprintHeld : 0))(VV) | lV, fV) && (GV = !0), (0, FG.d)(HG())
+          },
+          stopMoving: () => {
+            var VV;
+            GV && (GV = !(null !== (VV = WG()) && void 0 !== VV && VV.padMove(0, 0, 0, 0, 0, 0)), kV(), FV = (0, YG.t)((() => {
+              kV(), (0, FG.d)(HG())
+            })))
+          },
+          uninstall: kV,
+          deviceChanged: VV => {
+            var FV;
+            "touch" === VV ? ((0, FG.d)(!1), null !== (FV = WG()) && void 0 !== FV && FV.padMove(0, 0, 0, 0, eG.ld.EndToggle, 0) && (GV = !1)) : "gamepad" === VV && (0, FG.d)(HG())
+          },
+          hasPlayer: () => null !== WG(),
+          isPlayerDead: () => {
+            var VV;
+            return !1 === (null === (VV = WG()) || void 0 === VV ? void 0 : VV.localPlayerAlive())
+          },
+          isReplayMode: () => {
+            const VV = WG();
+            return null !== VV && 0 !== (vG(VV) & eG.ud.Replay)
+          },
+          isFreeCameraOn: () => {
+            const VV = WG();
+            return null !== VV && 0 !== (vG(VV) & eG.ud.FreeCam)
+          },
+          targetsBlock: () => SG(WG()),
+          selectedSlotEmpty: () => {
+            var VV;
+            return !(null !== (VV = WG()) && void 0 !== VV && VV.items.held())
+          },
+          pickBlockAllowed: () => (0, jG.h)((VV => RG.b.get(VV))) && !!RG.b.get("canPickBlocks"),
+          zoomAllowed: () => !!RG.b.get("canUseZoomKey"),
+          scrollHotbar: VV => {
+            EG(eG.kd.Hotbar, eG.id.Down | (VV > 0 ? eG.id.Next : 0))
+          },
+          hasFullInventory: wG.s,
+          hasLobbyTab: () => (0, AG.b)({
+            lobbyLeaderboardInfo: RG.b.get("lobbyLeaderboardInfo"),
+            lobbyManage: RG.b.get("lobbyManage")
+          }),
+          contextActionInputs: () => {
+            var VV, GV, FV, kV;
+            const iV = WG();
+            return {
+              holdingGun: !1 !== (null === iV || void 0 === iV ? void 0 : iV.localPlayerAlive()) && "Gun" === (null === iV || void 0 === iV || null === (VV = iV.items.held()) || void 0 === VV || null === (GV = VV.typeObj) || void 0 === GV ? void 0 : GV.type),
+              customButtons: null !== (FV = RG.b.get("customButtons")) && void 0 !== FV ? FV : null,
+              touchscreenActionButton: null !== (kV = RG.b.get("touchscreenActionButton")) && void 0 !== kV ? kV : null
+            }
+          },
+          pressTouchButton: VV => {
+            VV ? uG(UG) : rG(UG)
+          }
+        }
+      },
+      xG = () => {
+        const VV = LG(nG()),
+          GV = (() => {
+            let VV = null,
+              GV = !1,
+              FV = !1;
+            return yV.d.register({
+              name: "wheel",
+              isActive: () => null !== pV(),
+              peek: () => {
+                const VV = pV();
+                return VV && aV(VV) ? null : {
+                  over: "gameplay",
+                  stick: (0, IV.i)().swapSticks ? "right" : "left"
+                }
+              },
+              onFrame: kV => {
+                var iV;
+                const lV = pV();
+                if (!lV) return;
+                if (null !== (0, wV.c)([...qV, ...null !== (iV = lV.keptOpenBy) && void 0 !== iV ? iV : []])) return void lV.close();
+                const dV = lV.openButton(),
+                  XV = LV(kV.frame, (0, IV.i)().swapSticks),
+                  MV = aV(lV) ? XV.move : XV.look;
+                VV !== lV ? (VV = lV, GV = !BV(kV, dV) || Math.hypot(MV.x, MV.y) >= fV.z, FV = !1) : FV && (FV = !1, BV(kV, dV) && (GV = !1)), lV.aim(MV);
+                const jV = (0, KV.i)("menuConfirm"),
+                  RV = (0, KV.i)("menuBack");
+                return kV.wasPressed(RV) ? (yV.d.consumeButton(RV), void lV.close()) : kV.wasPressed(jV) || kV.wasPressed(dV) ? (yV.d.consumeButton(jV), yV.d.consumeButton(dV), void lV.commit(!1)) : void(GV && BV(kV, dV) && (GV = !1, lV.commit(!0)))
+              },
+              onDeactivate: () => {
+                FV = null !== VV && pV() === VV, FV || (VV = null, GV = !1)
+              }
+            })
+          })(),
+          FV = null;
+        return () => {
+          VV(), GV(), null === FV || void 0 === FV || FV()
+        }
+      }
+  },
+  44019: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      e: () => lV,
+      h: () => iV
+    });
+    let kV = null;
 
-    function XL(II) {
-      return SL(KL(II.min, II.max), .5)
+    function iV(VV) {
+      kV = VV
     }
 
-    function aL(II) {
-      const LI = IL(II),
-        eI = LL(II.heading);
-      return [LI, eI, GL(LI, eI)]
+    function lV(VV) {
+      kV === VV && (kV = null)
     }
 
-    function KL(II, LI) {
-      return [II[0] + LI[0], II[1] + LI[1], II[2] + LI[2]]
-    }
-
-    function SL(II, LI) {
-      return [II[0] * LI, II[1] * LI, II[2] * LI]
-    }
-
-    function fL(II, LI) {
-      return II[0] * LI[0] + II[1] * LI[1] + II[2] * LI[2]
-    }
-
-    function GL(II, LI) {
-      return [II[1] * LI[2] - II[2] * LI[1], II[2] * LI[0] - II[0] * LI[2], II[0] * LI[1] - II[1] * LI[0]]
+    function fV() {
+      var VV;
+      null === (VV = kV) || void 0 === VV || VV()
     }
   },
-  42406: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => AI,
-      f: () => XI,
-      i: () => TI,
-      l: () => yI,
-      o: () => SI,
-      r: () => vI,
-      t: () => cI,
-      v: () => GI,
-      x: () => fI,
-      y: () => uI
+  43954: (VV, GV, FV) => {
+    FV.d(GV, {
+      A: () => TV,
+      D: () => qV,
+      H: () => BV,
+      L: () => oV,
+      M: () => OV,
+      P: () => eV,
+      R: () => cV,
+      V: () => DV,
+      W: () => jV,
+      _: () => uV,
+      ab: () => YV,
+      bb: () => gV,
+      db: () => wV,
+      e: () => iV,
+      g: () => UV,
+      hb: () => tV,
+      i: () => CV,
+      l: () => mV,
+      m: () => LV,
+      n: () => RV,
+      p: () => aV,
+      s: () => EV,
+      v: () => AV,
+      y: () => JV,
+      z: () => pV
     });
-    const AI = Math.PI / 2 - .001,
-      XI = .0066 * Math.PI / 180,
-      aI = 2 * Math.PI,
-      KI = 1e-9;
+    var kV = FV(3940);
+    const iV = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      CreatorPurchaseAnswer: 99,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
 
-    function SI(II, LI) {
-      LI.heading = II.heading, LI.pitch = II.pitch
+    function lV(VV, GV) {
+      return !ArrayBuffer.isView(VV) || VV instanceof DataView ? Array.isArray(VV) ? VV.map((VV => GV(VV))) : VV : Array.from(VV, (VV => GV(VV)))
     }
 
-    function fI(II, LI) {
-      const eI = LI - II;
-      return eI - aI * Math.floor((eI + Math.PI) / aI)
+    function fV(VV) {
+      if ("string" !== typeof VV) return VV;
+      for (let GV = 0; GV < VV.length; GV++) {
+        const FV = VV.charCodeAt(GV);
+        if (FV >= 55296 && FV <= 57343) return yV.decode(KV.encode(VV))
+      }
+      return VV
+    }
+    const KV = new TextEncoder,
+      yV = new TextDecoder;
+
+    function IV(VV) {
+      return VV
+    }
+    let dV;
+
+    function XV(VV) {
+      return null === VV || "object" !== typeof VV ? VV : [fV(VV.policy), fV(VV.Bf)]
     }
 
-    function GI(II) {
-      if (!Number.isFinite(II)) return II;
-      const LI = II - aI * Math.floor(II / aI);
-      return LI < aI ? LI : 0
+    function MV(VV) {
+      return null === VV || "object" !== typeof VV ? VV : [lV(VV.PG, IV), lV(VV.WK, IV)]
     }
 
-    function uI(II, LI) {
-      return II + fI(II, LI)
+    function LV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.Nd), fV(GV.zd)];
+      var GV
     }
 
-    function yI(II) {
-      return Math.max(-AI, Math.min(AI, II))
+    function jV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [GV.id, GV.accepted];
+      var GV
     }
 
-    function TI(II, LI, eI) {
-      const AI = Math.cos(LI);
-      return eI[0] = AI * Math.sin(II), eI[1] = -Math.sin(LI), eI[2] = AI * Math.cos(II), eI
+    function RV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [GV.Cl, fV(GV.Ul), GV.Jl, fV(GV.rl), GV.Sl, GV.Pl, GV.kX, fV(GV.iX), fV(GV.lX)];
+      var GV
     }
 
-    function HI(II, LI, eI, AI) {
-      const XI = Math.sqrt(II * II + eI * eI);
-      return XI < KI && Math.abs(LI) < KI || (XI >= KI && (AI.heading = Math.atan2(II, eI)), AI.pitch = yI(Math.atan2(-LI, XI) + 0)), AI
+    function eV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [lV(GV.qf, IV), GV.Af];
+      var GV
     }
 
-    function vI(II, LI) {
-      return HI(II[0], II[1], II[2], LI)
+    function gV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [lV(GV.Pf, (VV => fV(VV))), fV(GV.Hf), GV.nf];
+      var GV
     }
 
-    function cI(II, LI, eI) {
-      return HI(LI[0] - II[0], LI[1] - II[1], LI[2] - II[2], eI)
+    function YV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [lV(GV.Lf, IV), fV(GV.jf), fV(GV.Rf), GV.ef];
+      var GV
+    }
+
+    function wV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.Ii), fV(GV.di)];
+      var GV
+    }
+
+    function oV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.Qd)];
+      var GV
+    }
+
+    function OV(VV) {
+      return fV(VV)
+    }
+
+    function tV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.GK), fV(GV.FK), fV(GV.policy), fV(GV.Bf), lV(GV.kK, (VV => fV(VV)))];
+      var GV
+    }
+
+    function qV(VV) {
+      return XV(VV)
+    }
+
+    function AV(VV) {
+      return XV(VV)
+    }
+
+    function TV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.Ff)];
+      var GV
+    }
+
+    function cV(VV) {
+      return VV
+    }
+
+    function pV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.wy), fV(GV.oy)];
+      var GV
+    }
+
+    function aV(VV) {
+      return fV(VV)
+    }
+
+    function BV(VV) {
+      return MV(VV)
+    }
+
+    function mV(VV) {
+      return MV(VV)
+    }
+
+    function DV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.Mf)];
+      var GV
+    }
+
+    function CV(VV) {
+      return (dV ??= (0, kV.d)().map((VV => VV.name)), dV).map((GV => {
+        return "string" === typeof(FV = VV[GV]) ? fV(FV) : lV(FV, IV);
+        var FV
+      }))
+    }
+
+    function UV(VV) {
+      return fV(VV)
+    }
+
+    function JV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.RX), fV(GV.eX)];
+      var GV
+    }
+
+    function EV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [fV(GV.xK), GV.accepted, GV.sK];
+      var GV
+    }
+
+    function uV(VV) {
+      return null === (GV = VV) || "object" !== typeof GV ? GV : [GV.sf, GV.Nf, GV.zf];
+      var GV
     }
   },
-  43791: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI
+  44028: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => kV,
+      h: () => iV
     });
-    var AI = eI(4100),
-      XI = eI(4102);
+    const kV = ["creative", "useCreativeInventory"];
 
-    function aI() {
-      document.pointerLockElement && document.exitPointerLock()
+    function iV(VV) {
+      return Boolean(VV("creative")) || Boolean(VV("useCreativeInventory"))
+    }
+  },
+  42640: (VV, GV, FV) => {
+    function kV(VV) {
+      return VV.includes("Leaf Bed")
     }
 
-    function KI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aI;
-      (0, XI.i)(AI.g.PointerLock, AI.k.Releasing, 0, 0, 0), II()
+    function iV(VV) {
+      return / Bed(?: Head)?(?:\||$)/.test(VV) && !kV(VV)
     }
+
+    function lV(VV) {
+      return VV.includes(" Strongbed")
+    }
+
+    function fV(VV) {
+      return kV(VV) || iV(VV) || lV(VV)
+    }
+    FV.d(GV, {
+      b: () => fV,
+      f: () => kV,
+      h: () => lV,
+      k: () => iV
+    })
+  },
+  42632: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => KV
+    });
+    var kV = FV(42640),
+      iV = FV(9799);
+    let lV = null;
+
+    function fV() {
+      if (null !== lV) return lV;
+      const VV = [],
+        GV = [],
+        FV = [],
+        fV = [];
+      for (const lV of Object.keys(iV.r))(0, kV.f)(lV) ? VV.push(lV) : (0, kV.k)(lV) && GV.push(lV), (0, kV.h)(lV) && FV.push(lV), (lV.includes(" Bed Head") || lV.includes(" Strongbed Head")) && fV.push(lV);
+      return lV = {
+        leafBeds: VV,
+        woolBeds: GV,
+        strongBeds: FV,
+        beds: [...VV, ...GV, ...FV],
+        bedHeads: fV
+      }, lV
+    }
+    const KV = {
+      get leafBeds() {
+        return fV().leafBeds
+      },
+      get woolBeds() {
+        return fV().woolBeds
+      },
+      get strongBeds() {
+        return fV().strongBeds
+      },
+      get beds() {
+        return fV().beds
+      },
+      get bedHeads() {
+        return fV().bedHeads
+      },
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  42628: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      f: () => iV,
+      i: () => yV,
+      m: () => lV,
+      o: () => IV,
+      s: () => kV,
+      t: () => KV
+    });
+    let kV = function(VV) {
+        return VV[VV.DEFAULT = 0] = "DEFAULT", VV[VV.BOAT = 1] = "BOAT", VV[VV.GLIDER = 2] = "GLIDER", VV[VV.BALLOON = 3] = "BALLOON", VV[VV.SLEEPING = 4] = "SLEEPING", VV[VV.RIDING_MOB = 5] = "RIDING_MOB", VV[VV.CAR = 6] = "CAR", VV[VV.HOVERCRAFT = 7] = "HOVERCRAFT", VV
+      }({}),
+      iV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.OBSIDIAN = 1] = "OBSIDIAN", VV[VV.SPEED = 2] = "SPEED", VV
+      }({}),
+      lV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.IRON = 1] = "IRON", VV[VV.GOLD = 2] = "GOLD", VV[VV.DIAMOND = 3] = "DIAMOND", VV
+      }({}),
+      fV = function(VV) {
+        return VV[VV.YELLOW = 0] = "YELLOW", VV[VV.WHITE = 1] = "WHITE", VV[VV.RED = 2] = "RED", VV[VV.PURPLE = 3] = "PURPLE", VV[VV.PINK = 4] = "PINK", VV[VV.ORANGE = 5] = "ORANGE", VV[VV.MAGENTA = 6] = "MAGENTA", VV[VV.LIME = 7] = "LIME", VV[VV.LIGHT_GRAY = 8] = "LIGHT_GRAY", VV[VV.LIGHT_BLUE = 9] = "LIGHT_BLUE", VV[VV.GREEN = 10] = "GREEN", VV[VV.GRAY = 11] = "GRAY", VV[VV.CYAN = 12] = "CYAN", VV[VV.BROWN = 13] = "BROWN", VV[VV.BLUE = 14] = "BLUE", VV[VV.BLACK = 15] = "BLACK", VV
+      }({}),
+      KV = function(VV) {
+        return VV[VV.ROTATION_1 = 0] = "ROTATION_1", VV[VV.ROTATION_2 = 1] = "ROTATION_2", VV[VV.ROTATION_3 = 2] = "ROTATION_3", VV[VV.ROTATION_4 = 3] = "ROTATION_4", VV
+      }({}),
+      yV = function(VV) {
+        return VV[VV.KART = 0] = "KART", VV[VV.OFF_ROADER = 1] = "OFF_ROADER", VV[VV.CAR = 2] = "CAR", VV[VV.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", VV[VV.ARMORED_CAR = 4] = "ARMORED_CAR", VV[VV.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", VV[VV.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", VV[VV.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", VV
+      }({});
+    kV.DEFAULT, kV.BOAT, iV.SPEED, kV.GLIDER, lV.DIAMOND, kV.BALLOON, fV.BLACK, kV.SLEEPING, KV.ROTATION_4, kV.RIDING_MOB, kV.CAR, yV.MOONSTONE_MINING_DRILL, kV.HOVERCRAFT;
+    let IV = function(VV) {
+      return VV[VV.NORMAL = 0] = "NORMAL", VV[VV.GLIDING = 1] = "GLIDING", VV[VV.FLOATING = 2] = "FLOATING", VV
+    }({})
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

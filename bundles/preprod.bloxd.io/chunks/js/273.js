@@ -1,611 +1,795 @@
 export const id = 273;
 export const ids = [273];
 export const modules = {
-  39309: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => qk,
-      g: () => Ck,
-      i: () => pk
+  42001: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      isMoreOptionsInFooter: () => nV,
+      isOnboardingShort: () => xV,
+      showOnboardingPopup: () => sV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(2031),
-      xk = Gk(711),
-      Hk = Gk(4143),
-      Jk = Gk(1424),
-      dk = Gk(2672),
-      Zk = Gk(1913),
-      jk = Gk(2786),
-      Mk = Gk(3231),
-      nk = Gk(3317),
-      ek = Gk(4684),
-      Xk = Gk(3942),
-      Uk = Gk(4904),
-      gk = Gk(5365),
-      lk = Gk(1322);
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(1565),
+      KV = FV(1669),
+      yV = FV(1863),
+      IV = FV(2972),
+      dV = FV(1979),
+      XV = FV(1683),
+      MV = FV(1186),
+      LV = FV(6732),
+      jV = FV(2099),
+      RV = FV(169),
+      eV = FV(2091),
+      gV = FV(3315),
+      YV = FV(1475),
+      wV = FV(38945),
+      oV = FV(4254),
+      OV = FV(3024),
+      tV = FV(1472),
+      qV = FV(1897),
+      AV = FV(1444);
+    const TV = "OnboardingMorePanel";
 
-    function pk(kk, mk) {
-      (0, dk.usePurchasesAllowed)(), (0, Uk.j)();
-      const Gk = mk && (0, ck.h)(xk.f.id, Date.now());
-      return (0, Xk.k)() && (!kk || Gk)
-    }
-
-    function qk(kk) {
+    function cV(VV) {
       let {
-        waitingCount: mk,
-        hasHyperRank: Gk,
-        accruing: Qk
-      } = kk;
+        open: GV,
+        onToggle: FV
+      } = VV;
       const {
-        t: dk
-      } = (0, Jk.F)(), Mk = pk(Gk, Qk), Xk = Qk && (0, ck.h)(xk.f.id, Date.now()), Uk = (0, gk.d)(Mk && Xk);
-      if (!Mk) return null;
-      const qk = () => {
-          (0, ek.e)({
-            productId: Hk.g.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        Rk = hk()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: Uk
-        });
-      return Gk ? (0, lk.jsxs)("div", {
-        className: Rk,
-        children: [(0, lk.jsxs)(Zk.r, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: qk,
-          children: [nk.e, " ", dk("homePage:giftHyperRank")]
-        }), Uk && (0, lk.jsx)(gk.b, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, lk.jsxs)("div", {
-        className: Rk,
-        children: [mk > 0 && (0, lk.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === mk ? dk("seasonPass:hyperRewardWaiting") : dk("seasonPass:hyperRewardsWaiting", {
-            count: mk
-          })
-        }), (0, lk.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, lk.jsxs)(Zk.r, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              Ck("seasonPass")
-            },
-            children: [(0, lk.jsx)(jk.d, {}), " ", dk("homePage:getHyperRank")]
-          }), mk > 0 && (0, lk.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: mk
-          })]
-        }), Xk && (0, lk.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, lk.jsxs)(Zk.ab, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: dk("homePage:giftHyperRank"),
-            onClick: qk,
-            children: [nk.e, Uk ? (0, lk.jsxs)(lk.Fragment, {
-              children: [(0, lk.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", dk("homePage:giftHyperRank")]
-              }), (0, lk.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", dk("general:gift")]
-              })]
-            }) : (0, lk.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", dk("general:gift")]
-            })]
-          }), Uk && (0, lk.jsx)(gk.b, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
-        })]
-      })
-    }
-
-    function Ck(kk) {
-      (0, ck.h)(xk.f.id, Date.now()) ? (0, ek.e)({
-        productId: Hk.g.id,
-        start: "me",
-        source: kk
-      }) : (0, Mk.p)({
-        mode: "self",
-        source: kk,
-        openItem: "superRank"
-      })
-    }
-  },
-  39291: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => fk,
-      g: () => Vk,
-      k: () => Wk,
-      l: () => Nk
-    });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(5214),
-      Hk = Gk(4504),
-      Jk = Gk(722);
-    var dk = Gk(1424),
-      Zk = Gk(1757),
-      jk = Gk(5175),
-      Mk = Gk(5372),
-      nk = Gk(5399),
-      ek = Gk(5240),
-      Xk = Gk(1807),
-      Uk = Gk(1533),
-      gk = Gk(4493),
-      lk = Gk(4922),
-      pk = Gk(1355),
-      qk = Gk(4969),
-      Ck = Gk(2786),
-      Rk = Gk(5236),
-      Pk = Gk(2672),
-      Lk = Gk(2132),
-      ik = Gk(4204),
-      Ik = Gk(1913),
-      Tk = Gk(2948),
-      vk = Gk(6624),
-      Sk = Gk(38809),
-      uk = Gk(4576),
-      Dk = Gk(3940),
-      ak = Gk(1322);
-
-    function wk(kk) {
-      let {
-        reward: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, dk.F)(), {
-        userContext: Qk
-      } = (0, pk.b)(), hk = (0, Dk.e)(), ck = Qk.getOwnedCosmeticPacks(), xk = (0, jk.w)(mk);
-      if ("cosmetic" !== mk.kind || null === mk.pack || !ck.includes(mk.pack) || null === xk) return null;
-      const Hk = function(kk, mk, Gk) {
-        if (0 === Object.keys(Gk.cosmetics).length) return null === Gk.emote ? null : (0, uk.x)(kk).includes(Gk.emote) ? [] : [
-          ["emote", (0, uk.k)(kk, Gk.emote)]
-        ];
-        return (0, uk.u)(kk, Gk.cosmetics, mk)
-      }(Qk, ck, xk);
-      if (null === Hk) return null;
-      const Jk = 0 === Hk.length;
-      return (0, ak.jsxs)(Ik.d, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: Jk,
+        t: kV
+      } = (0, fV.D)();
+      return (0, AV.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": GV,
+        "aria-controls": GV ? TV : void 0,
         onClick: () => {
-          (0, Sk.c)(Qk, Hk), hk()
+          GV || (0, LV.m)("more"), FV()
         },
-        children: [Jk && (0, ak.jsx)(Xk.c, {
-          name: "check"
-        }), Gk(Jk ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
-    }
-    var Ek = Gk(39300),
-      Yk = Gk(39309),
-      Ok = Gk(5238);
-
-    function Kk(kk) {
-      let {
-        reward: mk,
-        rewardKey: Gk,
-        tileState: hk,
-        claiming: ck,
-        hasHyperRank: xk,
-        skipPrice: Hk,
-        confirmedSkipPrice: Jk,
-        boostChoice: Zk,
-        onClaim: jk,
-        closePreview: Mk,
-        reopenPreview: nk
-      } = kk;
-      const {
-        t: ek,
-        selectedLanguage: Uk
-      } = (0, dk.F)(), gk = (0, Pk.usePurchasesAllowed)(), [lk, pk] = (0, Qk.useState)(!1), [qk, Rk] = (0, Qk.useState)(null), Sk = (0, Qk.useRef)(!1), uk = (0, Qk.useRef)(!0), Dk = (0, Qk.useRef)(Gk);
-      Dk.current = Gk;
-      const {
-        tier: Kk
-      } = Gk, bk = (0, Ok.d)(mk);
-      (0, Qk.useEffect)((() => (uk.current = !0, () => {
-        uk.current = !1
-      })), []), (0, Qk.useEffect)((() => {
-        null === Jk || Sk.current || (Sk.current = !0, pk(!0), (0, Ek.e)(Kk, Jk).then((kk => {
-          uk.current ? (pk(!1), Rk(kk)) : null !== kk && Lk.i.showMessage({
-            translationKey: kk
-          })
-        })))
-      }), [Jk, Kk]);
-      return (0, ak.jsxs)(ak.Fragment, {
-        children: [(0, ak.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === hk && (0, ak.jsx)(wk, {
-            reward: mk
-          }), "claimable" === hk && (0, ak.jsx)(Ik.k, {
-            loading: ck,
-            padDefaultFocus: !0,
-            onClick: () => {
-              jk(Zk ? "use" : void 0)
-            },
-            children: ek(Zk ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== Hk || lk) && (0, ak.jsx)(Ik.k, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: lk,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== Hk && (async kk => {
-                Mk();
-                const Gk = await (0, Ek.b)(ek, Uk.code, mk, Kk, kk);
-                nk(Gk ? kk : null)
-              })(Hk)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${Kk}:${Hk}`
-            },
-            children: (0, ak.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [ek("seasonPass:skipToTier", {
-                tier: Kk
-              }), (0, ak.jsx)("span", {
-                children: "\xb7"
-              }), (0, ak.jsx)(ik.f, {
-                amount: null !== Hk && void 0 !== Hk ? Hk : Jk
-              })]
-            })
-          }), !xk && gk && (0, ak.jsxs)(Ik.r, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              Mk(), (0, Yk.g)(`seasonPassLocked:${bk}`)
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: bk
-            },
-            children: [(0, ak.jsx)(Ck.d, {}), " ", ek("homePage:getHyperRank")]
-          })]
-        }), "claimable" === hk && Zk && (0, ak.jsxs)(Tk.b, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: ck,
-          onClick: () => {
-            const kk = Gk;
-            jk("save").then((mk => {
-              const Gk = Dk.current;
-              mk && uk.current && Gk.tier === kk.tier && Gk.track === kk.track && Mk()
-            }))
-          },
-          children: [(0, ak.jsx)(vk.e, {}), ek("seasonPass:saveForLater")]
-        }), null !== qk && (0, ak.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, ak.jsx)(Xk.c, {
-            name: "triangle-exclamation"
-          }), " ", ek(qk)]
+        children: [kV("homePage:onboardingMoreOptions"), (0, AV.jsx)(qV.e, {
+          name: GV ? "caret-up" : "caret-down"
         })]
       })
     }
-    var bk = Gk(5395),
-      tk = Gk(4873);
-    let Bk = null;
+    const pV = Object.entries(jV.b).filter((VV => {
+      let [, GV] = VV;
+      return "default" === GV.cosmeticPack
+    }));
 
-    function Nk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      Wk((0, ak.jsx)(Ak, {
-        reward: kk,
-        rewardKey: mk,
-        confirmedSkipPrice: Gk
-      }))
+    function aV(VV) {
+      return eV.b.default.colourGroups[VV].colours.map(((VV, GV) => {
+        let {
+          rbg: FV,
+          order: kV
+        } = VV;
+        return {
+          rbg: FV,
+          order: kV,
+          index: GV
+        }
+      })).sort(((VV, GV) => VV.order - GV.order))
+    }
+    const BV = aV("eyes"),
+      mV = aV("skin");
+
+    function DV(VV, GV) {
+      var FV;
+      if (void 0 === GV || "default" !== (null === (FV = (0, gV.f)(VV, GV)) || void 0 === FV ? void 0 : FV.cosmeticPack)) return null;
+      const kV = (0, gV.e)(GV);
+      return kV && [kV[0], Number(kV[1])]
     }
 
-    function Wk(kk) {
-      const mk = Zk.NotificationProvider.showCustomPopup({
-        body: kk
-      });
-      Bk = mk, mk.getResult().finally((() => {
-        Bk === mk && (Bk = null)
-      }))
+    function CV(VV, GV, FV) {
+      return `${VV}_${GV}_${FV}`
     }
 
-    function Vk() {
-      var kk;
-      null === (kk = Bk) || void 0 === kk || kk.tearDownNotification()
-    }
-    const zk = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function Ak(kk) {
-      var mk;
+    function UV(VV) {
       let {
-        reward: Gk,
-        rewardKey: hk,
-        confirmedSkipPrice: Hk
-      } = kk;
+        label: GV,
+        colours: FV,
+        picked: kV,
+        onPick: iV
+      } = VV;
       const {
-        t: Jk,
-        selectedLanguage: Zk
-      } = (0, dk.F)(), {
-        userContext: gk
-      } = (0, pk.b)(), qk = (0, nk.h)("listen"), Pk = "loaded" === qk.status ? qk.view : null, Lk = (0, jk.A)(Gk), ik = (0, Qk.useMemo)((() => null === Lk ? (0, jk.w)(Gk) : null), [Gk, Lk]), {
-        tier: Ik,
-        track: Tk
-      } = hk, vk = null !== Pk && Ik === Pk.config.tierCount, Sk = null !== (mk = null === Pk || void 0 === Pk ? void 0 : Pk.tileState(hk)) && void 0 !== mk ? mk : null, uk = (0, ek.e)((0, jk.q)(Gk)), Dk = (0, bk.D)(), wk = "superGemBonus" === Gk.kind && "claimed" === Sk ? Gk.bundleSku : null, {
-        bonuses: Ek,
-        loading: Yk
-      } = (0, tk.b)(null !== wk), Ok = null === wk ? void 0 : Ek.get(wk), Bk = (null === Ok || void 0 === Ok ? void 0 : Ok.track) === Tk ? "held" : Sk;
-      return (0, ak.jsxs)("div", {
-        className: ck()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${Tk}`, {
-          SeasonPassRewardPreviewFinal: vk
+        t: KV
+      } = (0, fV.D)();
+      return (0, AV.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, AV.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: GV
+        }), (0, AV.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": GV,
+          children: FV.map(((VV, GV) => {
+            let {
+              rbg: FV,
+              index: fV
+            } = VV;
+            return (0, AV.jsx)("button", {
+              type: "button",
+              className: lV()("OnboardingSwatch", {
+                OnboardingSwatchSelected: fV === kV
+              }),
+              style: {
+                backgroundColor: `rgb(${FV.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": fV === kV,
+              "aria-label": KV("homePage:onboardingColour", {
+                number: GV + 1
+              }),
+              onClick: () => {
+                iV(fV)
+              }
+            }, fV)
+          }))
+        })]
+      })
+    }
+
+    function JV(VV) {
+      let {
+        moreOptions: GV,
+        onToggleMoreOptions: FV,
+        moreOptionsBelowPresets: iV
+      } = VV;
+      const {
+        t: KV
+      } = (0, fV.D)(), {
+        userContext: yV,
+        isUserContextUpdating: IV
+      } = (0, tV.e)(), [, dV] = (0, kV.useReducer)((VV => VV + 1), 0), XV = (0, kV.useRef)({}), MV = (0, kV.useRef)(null), jV = (0, kV.useRef)({}), eV = (0, OV.d)(), gV = {
+        ...yV.getPlayerCosmetics(),
+        ...MV.current
+      }, qV = (0, kV.useRef)(null);
+      (0, kV.useEffect)((() => {
+        var VV;
+        GV && (null === (VV = qV.current) || void 0 === VV || VV.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [GV]);
+      const aV = (VV, GV) => {
+          (0, wV.e)(VV, Object.entries(GV)), eV.current ? dV() : VV.publishUpdateIfCurrent()
+        },
+        JV = function(VV) {
+          let {
+            isDefault: GV = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const FV = {
+            ...!IV && yV.isLoggedIn() ? jV.current : MV.current,
+            ...VV
+          };
+          if (!IV) return MV.current = null, jV.current = {}, void aV(yV, FV);
+          MV.current = FV, GV || (jV.current = {
+            ...jV.current,
+            ...VV
+          }), dV(), YV.userContextManager.getCurrentUserContext().then((VV => {
+            if (MV.current !== FV) return;
+            MV.current = null;
+            const GV = jV.current;
+            jV.current = {};
+            const kV = VV.isLoggedIn() ? GV : FV;
+            0 !== Object.keys(kV).length ? aV(VV, kV) : eV.current && dV()
+          })).catch((VV => {
+            console.warn("Couldn't put on the onboarding look held for the account", VV), MV.current === FV && (MV.current = null, jV.current = {}, eV.current && dV())
+          }))
+        },
+        EV = (0, kV.useRef)(!1);
+      (0, kV.useEffect)((() => {
+        EV.current || (EV.current = !0, !IV && yV.isLoggedIn() || JV((0, RV.Rb)(pV)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, kV.useEffect)((() => () => {
+        yV.publishUpdateIfCurrent()
+      }), [yV]);
+      const uV = DV("eyes", gV.eyes),
+        rV = DV("skin", gV.skin);
+      return (0, AV.jsxs)(AV.Fragment, {
+        children: [(0, AV.jsx)("div", {
+          className: "OnboardingPresets",
+          children: pV.map(((VV, GV) => {
+            let [FV, {
+              cosmetics: kV
+            }] = VV;
+            const iV = function(VV, GV) {
+              return Object.entries(GV).every((GV => {
+                let [FV, kV] = GV;
+                return "skin" === FV || ("eyes" === FV ? (null === (iV = DV("eyes", VV.eyes)) || void 0 === iV ? void 0 : iV[0]) === (null === (lV = DV("eyes", kV)) || void 0 === lV ? void 0 : lV[0]) : VV[FV] === kV);
+                var iV, lV
+              }))
+            }(gV, kV);
+            return (0, AV.jsx)("button", {
+              type: "button",
+              className: lV()("OnboardingPreset", {
+                OnboardingPresetSelected: iV
+              }),
+              "aria-label": KV("homePage:onboardingPreset", {
+                number: GV + 1
+              }),
+              "aria-pressed": iV,
+              onClick: () => {
+                (0, LV.m)(`preset.${FV}`);
+                const {
+                  eyes: VV,
+                  skin: GV
+                } = XV.current;
+                JV({
+                  ...kV,
+                  ...void 0 !== VV && {
+                    eyes: CV("eyes", DV("eyes", kV.eyes)[0], VV)
+                  },
+                  ...void 0 !== GV && {
+                    skin: CV("skin", "0", GV)
+                  }
+                })
+              },
+              children: (0, AV.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${FV}_preview.png)`
+                }
+              })
+            }, FV)
+          }))
+        }), iV && (0, AV.jsx)(cV, {
+          open: GV,
+          onToggle: FV
+        }), GV && (0, AV.jsxs)("div", {
+          ref: qV,
+          id: TV,
+          className: "OnboardingMore",
+          children: [(0, AV.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, AV.jsx)(oV.d, {
+              cosmetics: gV
+            })
+          }), (0, AV.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, AV.jsx)(UV, {
+              label: KV("homePage:onboardingEyeColour"),
+              colours: BV,
+              picked: null === uV || void 0 === uV ? void 0 : uV[1],
+              onPick: VV => {
+                var GV;
+                (0, LV.m)("eyes"), XV.current.eyes = VV, JV({
+                  eyes: CV("eyes", null !== (GV = null === uV || void 0 === uV ? void 0 : uV[0]) && void 0 !== GV ? GV : "0", VV)
+                })
+              }
+            }), (0, AV.jsx)(UV, {
+              label: KV("homePage:onboardingSkinColour"),
+              colours: mV,
+              picked: null === rV || void 0 === rV ? void 0 : rV[1],
+              onPick: VV => {
+                (0, LV.m)("skin"), XV.current.skin = VV, JV({
+                  skin: CV("skin", "0", VV)
+                })
+              }
+            })]
+          })]
+        })]
+      })
+    }
+    var EV = FV(838),
+      uV = FV(2954);
+
+    function rV(VV) {
+      let {
+        disabled: GV,
+        loading: FV,
+        onPress: kV,
+        held: iV
+      } = VV;
+      const {
+        t: KV
+      } = (0, fV.D)();
+      return (0, AV.jsxs)("div", {
+        className: lV()("OnboardingSignIn", {
+          OnboardingSignInHeld: iV
         }),
-        children: [(0, ak.jsx)(Uk.d, {
-          children: (0, jk.o)(Gk, Jk, Zk.code)
-        }), (0, ak.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, ak.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: Jk("seasonPass:previewTier", {
-              tier: Ik
-            })
-          }), (0, ak.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === Tk ? (0, ak.jsx)(Ck.d, {}) : (0, ak.jsx)(Xk.c, {
-              name: "star"
-            }), Jk("hyper" === Tk ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), vk && (0, ak.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: Jk("seasonPass:finalReward")
-          })]
-        }), (0, ak.jsxs)("div", {
-          className: ck()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== uk.src
-          }),
-          style: null !== uk.src ? {
-            "--previewGameArt": `url("${uk.src}")`
-          } : void 0,
-          children: [null !== Lk && (0, ak.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, ak.jsx)(lk.d, {
-              profileEffect: Lk,
-              name: gk.getPlayerName(),
-              cosmetics: gk.getPlayerCosmetics()
-            })
-          }), null !== ik && (0, ak.jsx)(fk, {
-            outfit: ik
-          }), null === Lk && null === ik && (0, ak.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, ak.jsx)(Rk.b, {
-              reward: Gk
-            })
-          })]
-        }), null !== Pk && null !== Sk && "empty" !== Sk && (0, ak.jsxs)(ak.Fragment, {
-          children: [!Yk && null !== Bk && "empty" !== Bk && (0, ak.jsxs)("div", {
-            className: ck()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${Bk}`),
-            children: [(0, ak.jsx)(Xk.c, {
-              name: zk[Bk]
-            }), yk(Jk, Pk, hk, Bk, Gk)]
-          }), (0, ak.jsx)(Kk, {
-            reward: Gk,
-            rewardKey: hk,
-            tileState: Sk,
-            claiming: "loaded" === qk.status && qk.claimingKeys.has((0, Mk.s)(hk)),
-            hasHyperRank: Pk.state.hasHyperRank,
-            skipPrice: (0, Mk.n)(Pk) && ("free" === Tk || Pk.state.hasHyperRank) ? (0, xk.j)(Pk.config, Pk.state.xp, Ik) : null,
-            confirmedSkipPrice: Hk,
-            boostChoice: (0, Mk.r)(Gk, Pk, Dk),
-            onClaim: kk => nk.d.claim(hk, kk),
-            closePreview: Vk,
-            reopenPreview: kk => {
-              Nk(Gk, hk, kk)
-            }
-          })]
+        "aria-hidden": iV || void 0,
+        children: [(0, AV.jsx)(qV.e, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, AV.jsx)("div", {
+          className: "OnboardingSignInText",
+          children: KV("appPrompts:signInTitleOptional")
+        }), (0, AV.jsx)(dV.d, {
+          className: "OnboardingSignInButton",
+          disabled: GV || iV,
+          loading: FV,
+          onClick: kV,
+          children: KV("appPrompts:signInAction")
         })]
       })
     }
+    var ZV = FV(1634),
+      WV = FV(21),
+      vV = FV(38937),
+      SV = FV(1988),
+      PV = FV(2351);
 
-    function yk(kk, mk, Gk, Qk, hk) {
-      let {
-        tier: ck,
-        track: xk
-      } = Gk;
-      const Hk = "hyper" === xk && !mk.state.hasHyperRank;
-      switch (Qk) {
-        case "held":
-          return "superGemBonus" === hk.kind ? kk("superGemBonuses:previewHeld", {
-            bonus: hk.bonusGems.toLocaleString()
-          }) : kk("seasonPass:claimed");
-        case "claimed":
-          return kk("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === hk.kind ? kk("superGemBonuses:previewClaimable") : kk("seasonPass:previewClaimable");
-        case "needsHyper":
-          return kk("seasonPass:previewNeedsHyper");
-        default:
-          return (0, Mk.n)(mk) ? kk(Hk ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: ck
-          }) : kk("seasonPass:seasonOver")
+    function HV(VV) {
+      const {
+        t: GV
+      } = (0, fV.D)(), {
+        userContext: FV,
+        isUserContextUpdating: iV
+      } = (0, tV.e)(), lV = iV ? null : FV.getPlayerName(), KV = (0, kV.useRef)(null), [yV, IV] = (0, kV.useState)((() => null === lV ? (0, ZV.g)() : null)), [XV, MV] = (0, kV.useState)(null), [jV, RV] = (0, kV.useState)(!1), [eV, gV] = (0, kV.useState)(!1), YV = (0, kV.useRef)("tX"), wV = (0, OV.d)(), oV = (0, kV.useRef)(null !== yV), TV = (0, kV.useRef)(!1), cV = (0, kV.useRef)(null), pV = null !== yV && void 0 !== yV ? yV : lV, aV = (0, kV.useRef)(null), BV = VV => {
+        KV.current && (KV.current.value = VV), IV(VV)
+      }, mV = (0, kV.useRef)(!1);
+      (0, kV.useEffect)((() => {
+        var VV, GV;
+        !eV && mV.current && (mV.current = !1, null === (VV = KV.current) || void 0 === VV || VV.focus(), null === (GV = KV.current) || void 0 === GV || GV.select())
+      }), [eV]);
+      const DV = (0, kV.useRef)(null);
+      (0, kV.useEffect)((() => {
+        var VV;
+        null !== XV && (null === (VV = DV.current) || void 0 === VV || VV.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [XV]);
+      const CV = (VV, GV) => {
+        const FV = document.activeElement === KV.current || mV.current;
+        gV(!0), MV(null), VV.then((VV => {
+          wV.current && (gV(!1), mV.current = FV, GV(VV))
+        }))
+      };
+      (0, kV.useEffect)((() => {
+        var VV, GV;
+        WV.e.get("isTouchScreen") || (null === (VV = KV.current) || void 0 === VV || VV.focus(), null === (GV = KV.current) || void 0 === GV || GV.select())
+      }), []);
+      const UV = () => {
+          (0, LV.n)(YV.current), VV()
+        },
+        JV = (VV, GV) => {
+          var FV, kV;
+          if (cV.current === VV) return YV.current = null !== (FV = null === (kV = aV.current) || void 0 === kV ? void 0 : kV.outcome) && void 0 !== FV ? FV : "tX", void UV();
+          cV.current = VV, MV(GV)
+        },
+        EV = VV => "refused" === VV.outcome ? VV.message : GV((0, vV.e)(VV.failure)),
+        uV = VV => !(VV.length >= ZV.o) && (MV({
+          kind: "error",
+          message: GV("homePage:changeNameMinLengthError", {
+            length: ZV.o
+          })
+        }), !0),
+        rV = VV => {
+          var kV, iV, fV;
+          VV.toLowerCase() !== (null === (kV = null !== (iV = null === (fV = aV.current) || void 0 === fV ? void 0 : fV.name) && void 0 !== iV ? iV : lV) || void 0 === kV ? void 0 : kV.toLowerCase()) ? uV(VV) || CV((0, vV.d)(FV, VV), (FV => {
+            "taken" !== FV.outcome ? "refused" !== FV.outcome && "failed" !== FV.outcome ? FV.name !== VV ? (YV.current = "suffixed", aV.current = {
+              name: FV.name,
+              outcome: YV.current
+            }, BV(FV.name), MV({
+              kind: "suffixed",
+              taken: VV,
+              name: FV.name
+            })) : UV() : JV(VV, {
+              kind: "error",
+              message: EV(FV)
+            }) : JV(VV, {
+              kind: "error",
+              message: GV("homePage:onboardingNameAllTaken")
+            })
+          })) : UV()
+        };
+      (0, kV.useEffect)((() => {
+        if (!eV || null !== lV || !TV.current) return;
+        const VV = setTimeout((() => {
+          TV.current = !1, gV(!1), JV(pV, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(VV)
+        }
+      }), [eV, lV]), (0, kV.useEffect)((() => {
+        if (null === lV) return;
+        const VV = oV.current && "tX" === YV.current && FV.isLoggedIn();
+        oV.current = !1, cV.current = null, "noAccount" === (null === XV || void 0 === XV ? void 0 : XV.kind) && MV(null), VV && BV(lV), TV.current && (TV.current = !1, gV(!1), rV(VV ? lV : pV))
+      }), [lV]);
+      const HV = "error" === (null === XV || void 0 === XV ? void 0 : XV.kind) ? XV.message : "noAccount" === (null === XV || void 0 === XV ? void 0 : XV.kind) ? GV("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, AV.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: DV,
+          onFocus: VV => {
+            VV.target === KV.current && RV(!0)
+          },
+          children: [(0, AV.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: GV("general:name")
+          }), null === pV && (0, AV.jsx)(SV.c, {}), null !== pV && (0, AV.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, AV.jsx)(PV.c, {
+              className: "OnboardingNameInput",
+              ariaLabel: GV("general:name"),
+              maxLength: ZV.k,
+              defaultValue: pV,
+              domRef: KV,
+              forcedText: eV ? pV : null,
+              onEnter: () => {
+                var VV;
+                null === (VV = KV.current) || void 0 === VV || VV.blur()
+              },
+              onValueChange: VV => {
+                const FV = (0, ZV.u)(VV);
+                FV !== VV && KV.current && (KV.current.value = FV), MV(FV !== VV ? {
+                  kind: "error",
+                  message: GV("homePage:nameCharacters")
+                } : null), FV !== pV && (YV.current = "changed"), IV(FV)
+              }
+            }), (0, AV.jsx)(dV.d, {
+              className: "OnboardingRandomName",
+              ariaLabel: GV("homePage:onboardingRandomName"),
+              disabled: eV,
+              onClick: () => {
+                (() => {
+                  if (MV(null), null === lV || FV.isLoggedIn()) return BV((0, ZV.g)()), void(YV.current = "rolled");
+                  CV((0, vV.j)(FV), (VV => {
+                    var GV, kV;
+                    if ("refused" === VV.outcome || "failed" === VV.outcome) return BV(FV.getPlayerName()), YV.current = null !== (GV = null === (kV = aV.current) || void 0 === kV ? void 0 : kV.outcome) && void 0 !== GV ? GV : "tX", void MV({
+                      kind: "error",
+                      message: EV(VV)
+                    });
+                    YV.current = "rolled", aV.current = {
+                      name: VV.name,
+                      outcome: "rolled"
+                    }, BV(VV.name)
+                  }))
+                })()
+              },
+              children: (0, AV.jsx)(qV.e, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === XV || void 0 === XV ? void 0 : XV.kind) && (0, AV.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: GV("homePage:onboardingNameSuffixed", {
+              taken: XV.taken,
+              name: XV.name
+            })
+          }), null !== HV && (0, AV.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: HV
+          })]
+        }),
+        submit: () => {
+          if (!eV && null !== pV) {
+            if (null === lV) {
+              if (uV(pV)) return;
+              return mV.current = document.activeElement === KV.current, TV.current = !0, gV(!0), void MV(null)
+            }
+            rV(pV)
+          }
+        },
+        busy: eV,
+        ready: null !== pV,
+        hadFocus: jV
       }
     }
 
-    function Fk(kk) {
-      return void 0 !== kk && !((mk = kk).endsWith("_none") || mk === Jk.g);
-      var mk
+    function nV(VV) {
+      return VV < 500
     }
 
-    function fk(kk) {
+    function xV(VV) {
+      return VV < 320
+    }
+
+    function sV() {
+      const VV = {
+          finished: !1,
+          signIn: !1
+        },
+        GV = {
+          press: null
+        };
+      return yV.NotificationProvider.showCustomPopup({
+        body: FV => (0, AV.jsx)(NV, {
+          onFinish: GV => {
+            VV.finished || ((0, LV.i)(), GV && (0, LV.y)(), VV.finished = !0, VV.signIn = GV, FV())
+          },
+          doneRef: GV
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var VV;
+          null === (VV = GV.press) || void 0 === VV || VV.call(GV)
+        },
+        onClose: () => {
+          VV.finished || (0, LV.f)(), VV.signIn && (0, IV.d)()
+        }
+      })
+    }
+
+    function NV(VV) {
       let {
-        outfit: mk,
-        fallback: Gk
-      } = kk;
+        onFinish: GV,
+        doneRef: FV
+      } = VV;
       const {
-        userContext: hk
-      } = (0, pk.b)(), ck = (0, Qk.useRef)(null), {
-        previewEmote: xk,
-        playEmote: Jk
-      } = (0, qk.h)(), [dk, Zk] = (0, Qk.useState)(!1), jk = mk.emote, Mk = Fk(mk.cosmetics.cape) || Fk(mk.cosmetics.back) ? Hk.e.showcase.yaw : null;
-      return dk && void 0 !== Gk ? Gk : (0, ak.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, ak.jsx)(gk.b, {
-          ref: ck,
-          framing: "showcase",
-          forcedCosmetics: mk.cosmetics,
-          turntableFromYaw: Mk,
-          ij: xk.id,
-          emotePlaySeq: xk.seq,
-          onReady: () => {
-            var kk, mk;
-            null === (kk = ck.current) || void 0 === kk || kk.resetCamera(), null === (mk = ck.current) || void 0 === mk || mk.setAllCosmetics(hk.getPlayerCosmetics())
-          },
-          onDrawn: () => {
-            null !== jk && Jk(jk)
-          },
-          onSetupFailed: () => {
-            Zk(!0)
-          }
-        })
+        t: iV
+      } = (0, fV.D)(), [yV, IV] = (0, kV.useState)(!1), jV = (0, kV.useRef)(!1), RV = HV((() => {
+        GV(jV.current)
+      })), eV = VV => {
+        jV.current = VV, IV(VV), RV.submit()
+      };
+      (0, kV.useEffect)((() => {
+        !RV.busy && yV && IV(!1)
+      }), [RV.busy, yV]);
+      const gV = RV.busy ? yV ? "signIn" : "done" : null,
+        YV = VV => ({
+          loading: gV === VV,
+          disabled: !RV.ready || null !== gV && gV !== VV
+        }),
+        wV = RV.ready && !RV.busy ? () => {
+          eV(!1)
+        } : null,
+        oV = function() {
+          const VV = "one_screen_signin" === EV.e.onboarding_popup_v1,
+            [GV, FV] = (0, kV.useState)(null),
+            iV = (0, OV.d)();
+          (0, kV.useEffect)((() => {
+            VV && (0, uV.h)().then((VV => {
+              iV.current && FV(VV)
+            }))
+          }), [VV, iV]);
+          const {
+            userContext: lV,
+            isUserContextUpdating: fV
+          } = (0, tV.e)(), [KV, yV] = (0, kV.useState)(!fV);
+          (0, kV.useEffect)((() => {
+            fV || yV(!0)
+          }), [fV]);
+          const IV = KV && lV.isLoggedIn(),
+            dV = VV && !0 === GV && KV && !IV,
+            XV = VV && !1 !== GV && !IV && (null === GV || !KV),
+            MV = (0, kV.useRef)(!1);
+          return (0, kV.useEffect)((() => {
+            dV && !MV.current && (MV.current = !0, (0, LV.u)())
+          }), [dV]), dV ? "shown" : XV ? "held" : null
+        }();
+      (0, kV.useEffect)((() => (FV.press = wV, () => {
+        FV.press = null
+      })));
+      const [qV, TV] = (0, kV.useState)(!1), pV = function(VV) {
+        const [GV, FV] = (0, kV.useState)(!1);
+        return (0, kV.useLayoutEffect)((() => {
+          if (VV) return (0, KV.c)((VV => {
+            let {
+              height: GV
+            } = VV;
+            FV(xV(GV))
+          }))
+        }), [VV]), VV && GV
+      }(RV.hadFocus), aV = (0, kV.useRef)(null);
+      (0, kV.useLayoutEffect)((() => {
+        pV && aV.current && (aV.current.scrollTop = 0)
+      }), [pV]);
+      const BV = (0, MV.g)(((VV, GV) => nV(GV))) || pV,
+        mV = () => {
+          TV(!qV)
+        };
+      return (0, kV.useEffect)((() => {
+        (0, LV.q)()
+      }), []), (0, AV.jsxs)("div", {
+        className: lV()("Onboarding", {
+          OnboardingShort: pV
+        }),
+        children: [(0, AV.jsx)(XV.d, {
+          children: iV("homePage:onboardingTitle")
+        }), (0, AV.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: aV,
+          children: [RV.field, null !== oV && (0, AV.jsx)(rV, {
+            ...YV("signIn"),
+            onPress: () => {
+              eV(!0)
+            },
+            held: "held" === oV
+          }), (0, AV.jsx)(JV, {
+            moreOptions: qV,
+            onToggleMoreOptions: mV,
+            moreOptionsBelowPresets: !BV
+          })]
+        }), (0, AV.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [BV && (0, AV.jsx)(cV, {
+            open: qV,
+            onToggle: mV
+          }), (0, AV.jsx)(dV.h, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...YV("done"),
+            onClick: () => {
+              eV(!1)
+            },
+            children: iV("homePage:onboardingDone")
+          })]
+        })]
       })
     }
   },
-  39300: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      e: () => jk
+  38945: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      i: () => fV
     });
-    Gk(5370);
-    var Qk = Gk(1935),
-      hk = Gk(4650),
-      ck = Gk(5175),
-      xk = Gk(5399),
-      Hk = Gk(4726),
-      Jk = Gk(5236),
-      dk = Gk(1322);
-
-    function Zk(kk, mk, Gk, Qk, hk) {
-      const xk = (0, dk.jsxs)(dk.Fragment, {
-        children: [(0, dk.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, dk.jsx)(Jk.b, {
-            reward: Gk
-          })
-        }), (0, dk.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, dk.jsx)("b", {
-            children: kk("seasonPass:skipCardTitle", {
-              tier: Qk
-            })
-          }), (0, dk.jsx)("span", {
-            children: kk("seasonPass:skipCardDetail", {
-              reward: (0, ck.o)(Gk, kk, mk)
-            })
-          })]
-        })]
-      });
-      return (0, Hk.g)(kk("seasonPass:skipTitle"), xk, hk, "seasonPassSkip")
-    }
-    async function jk(kk, mk) {
-      const Gk = await xk.d.skipToTier(kk, mk);
-      return hk.premiumCurrencyWalletStore.refresh(), null === Gk && (0, Qk.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${kk}:${mk}`
-      }), Gk
-    }
-  },
-  38809: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      d: () => xk
-    });
-    var Qk = Gk(2579),
-      hk = Gk(1958);
-    const ck = new class {
+    var kV = FV(2645),
+      iV = FV(2019);
+    const lV = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(kk, mk) {
-        kk !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = kk;
-        for (const [Qk, hk] of mk) this.pending.set(Qk, hk);
+      save(VV, GV) {
+        VV !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = VV;
+        for (const [kV, iV] of GV) this.pending.set(kV, iV);
         if (null !== this.timer) return;
-        const Gk = this.lastSentAt + 1100 - Date.now();
-        Gk <= 0 ? this.send(kk) : (this.timer = setTimeout((() => {
+        const FV = this.lastSentAt + 1100 - Date.now();
+        FV <= 0 ? this.send(VV) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Gk), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), FV), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(kk) {
-        const mk = Array.from(this.pending, (kk => {
-          let [mk, Gk] = kk;
+      send(VV) {
+        const GV = Array.from(this.pending, (VV => {
+          let [GV, FV] = VV;
           return {
-            Vk: mk,
-            zk: Gk
+            Ii: GV,
+            di: FV
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Gk = ++this.sends;
+        const FV = ++this.sends;
         for (const {
-            Vk: hk
+            Ii: iV
           }
-          of mk) this.latestSend.set(hk, Gk);
-        const Qk = kk => {
+          of GV) this.latestSend.set(iV, FV);
+        const kV = VV => {
             for (const {
-                Vk: Qk
+                Ii: kV
               }
-              of mk) this.latestSend.get(Qk) === Gk && (kk ? this.unsaved.delete(Qk) : this.unsaved.set(Qk, Gk))
+              of GV) this.latestSend.get(kV) === FV && (VV ? this.unsaved.delete(kV) : this.unsaved.set(kV, FV))
           },
-          ck = this.heldWaiters;
+          lV = this.heldWaiters;
         this.heldWaiters = [];
-        const xk = hk.b.updateCosmetics(kk, mk).then((() => (Qk(!0), !0)), (kk => (console.error("Failed to update cosmetics", kk), Qk(!1), !1))),
-          Hk = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([Hk, xk]).then((kk => {
-          let [mk, Gk] = kk;
-          return this.sendsInFlight--, mk && Gk
-        })), this.inFlight.then((kk => {
-          for (const mk of ck) mk(kk)
+        const fV = iV.e.updateCosmetics(VV, GV).then((() => (kV(!0), !0)), (VV => (console.error("Failed to update cosmetics", VV), kV(!1), !1))),
+          KV = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([KV, fV]).then((VV => {
+          let [GV, FV] = VV;
+          return this.sendsInFlight--, GV && FV
+        })), this.inFlight.then((VV => {
+          for (const GV of lV) GV(VV)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(kk) {
-        return [...this.unsaved.values()].some((mk => mk > kk))
+      failedSince(VV) {
+        return [...this.unsaved.values()].some((GV => GV > VV))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((kk => {
-          this.heldWaiters.push(kk)
+        return null === this.timer ? this.inFlight : new Promise((VV => {
+          this.heldWaiters.push(VV)
         }))
       }
     };
 
-    function xk() {
-      const kk = ck.sendCount;
+    function fV() {
+      const VV = lV.sendCount;
       return {
         whenSaved: async () => {
-          const mk = await ck.whenSaved();
-          return ck.failedSince(kk) ? "failed" : mk ? "saved" : "unsaved"
+          const GV = await lV.whenSaved();
+          return lV.failedSince(VV) ? "failed" : GV ? "saved" : "unsaved"
         }
       }
     }
 
-    function Hk(kk, mk) {
-      for (const [Gk, Qk] of mk) kk.setPlayerCosmetics(Gk, Qk);
-      if (null === Qk.gameBridge.latest("connectedGame").websocketUrl) ck.save(kk, mk);
+    function KV(VV, GV) {
+      for (const [FV, kV] of GV) VV.setPlayerCosmetics(FV, kV);
+      if (null === kV.gameBridge.latest("connectedGame").websocketUrl) lV.save(VV, GV);
       else
-        for (const [Gk, hk] of mk) Qk.gameBridge.send("updateMyCosmetic", {
-          Vk: Gk,
-          zk: hk
+        for (const [FV, iV] of GV) kV.gameBridge.send("updateMyCosmetic", {
+          Ii: FV,
+          di: iV
         })
     }
   },
-  39316: () => {},
-  39319: () => {}
+  38937: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => YV,
+      e: () => IV,
+      g: () => RV,
+      j: () => jV
+    });
+    var kV = FV(453),
+      iV = FV(1634),
+      lV = FV(1572),
+      fV = FV(1475),
+      KV = FV(2421);
+    const yV = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
+
+    function IV(VV) {
+      return yV[VV]
+    }
+
+    function dV(VV) {
+      return (0, KV.e)(VV) ? "outdated" : VV instanceof kV.e ? 429 === VV.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function XV(VV, GV, FV) {
+      return (0, fV.postJsonWithMetricsCookiesAndJsonResponse)(`${lV.clientSideServerUrls.indexUrl}${GV}`, FV, {
+        retries: 3
+      }, VV.getMetricsCookies()).catch((VV => (console.error("Bad response from the server when trying to change name:", GV, VV), {
+        outcome: "failed",
+        failure: dV(VV)
+      })))
+    }
+
+    function MV(VV) {
+      return "outcome" in VV && "failed" === VV.outcome
+    }
+
+    function LV(VV) {
+      return console.error("Error when trying to get with new name from DB", VV), {
+        outcome: "refused",
+        message: VV
+      }
+    }
+    async function jV(VV) {
+      const GV = await XV(VV, "/index/name/random", {});
+      return MV(GV) ? GV : "err" in GV ? LV(GV.err) : (VV.setPlayerName(GV.name), {
+        outcome: "changed",
+        name: GV.name
+      })
+    }
+    async function RV(VV, GV) {
+      const FV = await XV(VV, "/index/name/update", {
+        name: GV
+      });
+      return MV(FV) ? FV : "err" in FV ? LV(FV.err) : FV.nameExists ? {
+        outcome: "taken"
+      } : (VV.setPlayerName(GV), {
+        outcome: "changed",
+        name: GV
+      })
+    }
+
+    function eV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const kV = 1 === GV ? 1 : 10 ** (GV - 1),
+        lV = String(kV + Math.floor(FV() * (10 ** GV - kV)));
+      return `${VV.slice(0,iV.k-GV)}${lV}`
+    }
+    const gV = [1, 2, 3, 4];
+    async function YV(VV, GV) {
+      const FV = await RV(VV, GV);
+      if ("taken" !== FV.outcome) return FV;
+      for (const kV of gV) {
+        const FV = eV(GV, kV),
+          iV = await RV(VV, FV);
+        if ("taken" !== iV.outcome) return iV
+      }
+      return {
+        outcome: "taken"
+      }
+    }
+  }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

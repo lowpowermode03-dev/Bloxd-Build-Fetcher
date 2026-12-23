@@ -1,155 +1,320 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  54666: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      PostMatchWinners: () => HI
+  42055: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV,
+      g: () => lV
     });
-    var AI = eI(73),
-      XI = eI(1309),
-      aI = eI.n(XI),
-      KI = eI(39272),
-      SI = eI(42041),
-      fI = eI(42058),
-      GI = eI(2593),
-      uI = eI(9911),
-      yI = eI(9906),
-      TI = eI(1336);
-    const HI = (0, AI.memo)((function(II) {
-      var LI, eI;
-      let {
-        view: XI
-      } = II;
-      const HI = (0, GI.m)("players"),
-        vI = (0, AI.useRef)(null),
-        cI = XI.winners.slice(0, (0, uI.z)(XI)),
-        JI = XI.winners.length - cI.length,
-        BI = (0, AI.useMemo)((() => cI.map((II => ({
-          cosmetics: (0, uI.h)(II, HI.byId),
-          size: 1.15,
-          vF: null,
-          animation: SI.j
-        })))), [XI.report]),
-        hI = (0, AI.useMemo)((() => ({
-          figures: BI,
-          shown: BI.map((() => !0))
-        })), [BI]);
-      return (0, fI.e)(vI, KI.e, hI), (0, TI.jsxs)("div", {
-        className: "PostMatchWinners",
-        style: {
-          "--figures": cI.length,
-          "--teamColour": null !== (LI = null === (eI = cI[0]) || void 0 === eI ? void 0 : eI.colour) && void 0 !== LI ? LI : void 0
-        },
-        children: [(0, TI.jsx)("div", {
-          className: "PostMatchWinnersStage",
-          children: (0, TI.jsx)("div", {
-            className: "PostMatchWinnersFigures MobPreview",
-            ref: vI
-          })
-        }), (0, TI.jsx)("div", {
-          className: "PostMatchWinnersNames",
-          children: cI.map((II => (0, TI.jsxs)("div", {
-            className: aI()("PostMatchWinnersName", {
-              IsLocal: II.isLocal
-            }),
-            children: [(0, TI.jsx)("span", {
-              className: "PostMatchWinnersNameText SmallTextBold",
-              children: II.name
-            }), (0, TI.jsx)(yI.e, {
-              row: II
-            })]
-          }, II.index)))
-        }), JI > 0 && (0, TI.jsxs)("div", {
-          className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", JI]
-        })]
-      })
-    }))
-  },
-  42058: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => aI
-    });
-    var AI = eI(73),
-      XI = eI(5594);
+    const kV = new WeakMap;
 
-    function aI(II, LI, eI) {
-      const aI = (0, AI.useRef)(null),
-        {
-          width: KI,
-          height: SI
-        } = (0, XI.c)(II);
-      (0, AI.useEffect)((() => {
-        const eI = LI(II.current);
-        return aI.current = eI, () => {
-          eI.close(), aI.current = null
-        }
-      }), [II, LI]), (0, AI.useEffect)((() => {
-        KI <= 0 || SI <= 0 || aI.current.resize(KI, SI)
-      }), [KI, SI]), (0, AI.useEffect)((() => {
-        aI.current.show(eI)
-      }), [eI])
-    }
-  },
-  42041: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => TI,
-      g: () => yI,
-      j: () => fI
-    });
-    var AI = eI(42056),
-      XI = eI(42047);
-
-    function aI(II, LI) {
-      let [eI, AI, XI] = II;
-      return [0, .5, 1].map((II => ({
-        timeFraction: II,
-        rotation: {
-          Da: "catmull-rom-spline",
-          point: [eI, AI, XI + (.5 === II ? LI : 0)]
-        }
-      })))
+    function iV(VV, GV) {
+      return kV.set(VV, GV), VV
     }
 
-    function KI(II, LI, eI) {
-      return {
-        sa: 3200,
-        loop: !0,
-        Fa: {
-          Root: {
-            timeline: [0, .5, 1].map((II => ({
-              timeFraction: II,
-              position: {
-                Da: "catmull-rom-spline",
-                point: [0, .5 === II ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((II => ({
-              timeFraction: II,
-              rotation: {
-                Da: "catmull-rom-spline",
-                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: aI(II, eI)
-          },
-          ArmRightMesh: {
-            timeline: aI(LI, -eI)
-          }
+    function lV(VV) {
+      var GV;
+      return null !== (GV = kV.get(VV)) && void 0 !== GV ? GV : null
+    }
+  },
+  42060: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV
+    });
+    let kV = function(VV) {
+        return VV[VV.Linear = 0] = "Linear", VV[VV.CatmullRomSpline = 1] = "CatmullRomSpline", VV
+      }({}),
+      iV = function(VV) {
+        return VV[VV.NoLoop = 0] = "NoLoop", VV[VV.LoopOnLastFrame = 1] = "LoopOnLastFrame", VV[VV.HoldOnLastFrame = 2] = "HoldOnLastFrame", VV
+      }({});
+    var lV = FV(169),
+      fV = FV(2603);
+
+    function KV(VV) {
+      if ("vV" in VV) return AV.createAnimationScript(VV);
+      return new IV(VV).createAnimationScript()
+    }
+    class yV {
+      createAnimationScript(VV) {
+        const {
+          vV: GV,
+          loop: FV,
+          PV: kV
+        } = VV;
+        return {
+          vV: Math.round(GV),
+          SV: this.createLoopMode(null !== FV && void 0 !== FV && FV),
+          PV: this.createNodeSkeletonAnimationScript(null !== kV && void 0 !== kV ? kV : null)
         }
       }
+      createLoopMode(VV) {
+        switch (VV) {
+          case !1:
+            return iV.NoLoop;
+          case !0:
+            return iV.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return iV.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${VV}`)
+      }
+      createNodeSkeletonAnimationScript(VV) {
+        if (null === VV) return null;
+        const GV = {};
+        for (const FV in VV) {
+          const kV = VV[FV];
+          GV[FV] = this.createNodeAnimationScript(kV)
+        }
+        return GV
+      }
+      createNodeAnimationScript(VV) {
+        const {
+          timeline: GV
+        } = VV, FV = GV.filter((VV => Number.isFinite(VV.timeFraction)));
+        return FV.sort(((VV, GV) => VV.timeFraction - GV.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(FV, "rotation", MV),
+          position: this.createTimelineFromKeyframes(FV, "position", jV),
+          scale: this.createTimelineFromKeyframes(FV, "scale", jV, eV)
+        }
+      }
+      createTimelineFromKeyframes(VV, GV, FV) {
+        let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : VV => VV;
+        const iV = [];
+        for (const IV of VV) {
+          const VV = IV[GV];
+          if (VV) {
+            const GV = this.createAnimationFrameWithoutPrecomputes(IV.timeFraction, VV, kV);
+            dV(GV) && iV.push(GV)
+          }
+        }
+        const lV = [];
+        for (let IV = 0; IV < iV.length; IV++) {
+          var fV, KV, yV;
+          const VV = iV[IV],
+            GV = null !== (fV = iV[IV - 1]) && void 0 !== fV ? fV : VV,
+            kV = null !== (KV = iV[IV + 1]) && void 0 !== KV ? KV : VV,
+            dV = null !== (yV = iV[IV + 2]) && void 0 !== yV ? yV : kV;
+          lV.push({
+            ...VV,
+            ...FV(GV.post, GV.timeFraction, VV.post, VV.timeFraction, kV.pre, kV.timeFraction, dV.pre, dV.timeFraction)
+          })
+        }
+        return lV
+      }
+      createAnimationFrameWithoutPrecomputes(VV, GV, FV) {
+        let kV, iV, lV = null;
+        var fV;
+        if ("object" === typeof GV && "point" in GV) lV = null !== (fV = GV.xV) && void 0 !== fV ? fV : null, kV = GV.point, iV = GV.point;
+        else if ("object" === typeof GV && "pre" in GV) {
+          var KV;
+          lV = null !== (KV = GV.xV) && void 0 !== KV ? KV : null, kV = GV.pre, iV = GV.post
+        } else kV = GV, iV = GV;
+        return {
+          timeFraction: VV,
+          xV: this.createLerpMode(lV),
+          pre: FV(kV),
+          post: FV(iV)
+        }
+      }
+      createLerpMode(VV) {
+        return null === VV ? kV.Linear : yV.LERP_MODE_SCHEMA_MAPPING[VV]
+      }
     }
-    const SI = KI([0, 0, 0], [0, 0, 0], .07),
-      fI = (0, XI.d)((0, AI.e)(SI), "mobIdle"),
-      GI = KI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      uI = KI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      yI = (0, XI.d)((0, AI.e)(GI), "gunReady"),
-      TI = (0, XI.d)((0, AI.e)(uI), "gunAimed")
+    yV.LERP_MODE_SCHEMA_MAPPING = {
+      linear: kV.Linear,
+      "catmull-rom-spline": kV.CatmullRomSpline
+    };
+    class IV {
+      constructor(VV) {
+        this.animationSchema = VV
+      }
+      createAnimationScript() {
+        const {
+          animation_length: VV,
+          loop: GV,
+          bones: FV
+        } = this.animationSchema;
+        return {
+          vV: Math.round(1e3 * VV),
+          SV: this.createLoopMode(null !== GV && void 0 !== GV && GV),
+          PV: this.createNodeSkeletonAnimationScript(null !== FV && void 0 !== FV ? FV : null)
+        }
+      }
+      createLoopMode(VV) {
+        switch (VV) {
+          case !1:
+            return iV.NoLoop;
+          case !0:
+            return iV.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return iV.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${VV}`)
+      }
+      createNodeSkeletonAnimationScript(VV) {
+        if (null === VV) return null;
+        const GV = {};
+        for (const FV in VV) {
+          const kV = VV[FV];
+          GV[FV] = this.createNodeAnimationScript(kV)
+        }
+        return GV
+      }
+      createNodeAnimationScript(VV) {
+        const {
+          rotation: GV,
+          position: FV,
+          scale: kV
+        } = VV;
+        return {
+          rotation: this.createAnimationTimeline(null !== GV && void 0 !== GV ? GV : null, YV, MV, !0),
+          position: this.createAnimationTimeline(null !== FV && void 0 !== FV ? FV : null, oV, jV, !1),
+          scale: this.createAnimationTimeline(null !== kV && void 0 !== kV ? kV : null, RV, jV, !1)
+        }
+      }
+      createAnimationTimeline(VV, GV, FV, kV) {
+        if (null === VV) return [];
+        (Array.isArray(VV) || "number" === typeof VV) && (VV = {
+          "0.0": VV
+        });
+        const iV = Object.entries(VV).map((VV => {
+          let [FV, kV] = VV;
+          const iV = Number(FV) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(iV, kV, GV)
+        })).filter(dV);
+        iV.sort(((VV, GV) => VV.timeFraction - GV.timeFraction)), kV && function(VV) {
+          for (let GV = 1; GV < VV.length; GV++) {
+            const FV = VV[GV - 1].post,
+              kV = VV[GV],
+              iV = OV(kV.pre),
+              lV = OV(kV.post),
+              fV = qV(FV, kV.pre);
+            qV(FV, iV) < fV && (VV[GV] = {
+              ...kV,
+              pre: iV,
+              post: lV
+            })
+          }
+        }(iV);
+        const lV = [];
+        for (let IV = 0; IV < iV.length; IV++) {
+          var fV, KV, yV;
+          const VV = iV[IV],
+            GV = null !== (fV = iV[IV - 1]) && void 0 !== fV ? fV : VV,
+            kV = null !== (KV = iV[IV + 1]) && void 0 !== KV ? KV : VV,
+            dV = null !== (yV = iV[IV + 2]) && void 0 !== yV ? yV : kV;
+          lV.push({
+            ...VV,
+            ...FV(GV.post, GV.timeFraction, VV.post, VV.timeFraction, kV.pre, kV.timeFraction, dV.pre, dV.timeFraction)
+          })
+        }
+        return lV
+      }
+      createAnimationFrameWithoutPrecomputes(VV, GV, FV) {
+        let kV, iV, lV = null;
+        if ("object" === typeof GV && "post" in GV) {
+          var fV;
+          lV = null !== (fV = GV.lerp_mode) && void 0 !== fV ? fV : null, iV = FV(GV.post), kV = void 0 !== GV.pre ? FV(GV.pre) : iV
+        } else {
+          const VV = FV(GV);
+          iV = VV, kV = VV
+        }
+        return {
+          timeFraction: VV,
+          xV: this.createLerpMode(lV),
+          pre: kV,
+          post: iV
+        }
+      }
+      createLerpMode(VV) {
+        return null === VV ? kV.Linear : IV.LERP_MODE_SCHEMA_MAPPING[VV]
+      }
+    }
+
+    function dV(VV) {
+      return Number.isFinite(VV.timeFraction) && XV(VV.pre) && XV(VV.post)
+    }
+
+    function XV(VV) {
+      return Number.isFinite(VV[0]) && Number.isFinite(VV[1]) && Number.isFinite(VV[2])
+    }
+
+    function MV(VV, GV, FV, kV, iV, lV, fV, KV) {
+      const yV = lV - GV,
+        IV = lV - kV,
+        dV = KV - kV,
+        XV = [null, null, null];
+      for (let MV = 0; MV < XV.length; MV++) XV[MV] = LV(VV[MV], FV[MV], iV[MV], fV[MV], yV, dV);
+      return {
+        sV: IV,
+        NV: XV
+      }
+    }
+
+    function LV(VV, GV, FV, kV, iV, fV) {
+      return {
+        bV: lV.b.computeShortestRotation(VV, FV) / iV,
+        hV: lV.b.computeShortestRotation(GV, kV) / fV,
+        delta: lV.b.computeShortestRotation(GV, FV)
+      }
+    }
+
+    function jV(VV, GV, FV, kV, iV, lV, fV, KV) {
+      const yV = lV - GV,
+        IV = lV - kV,
+        dV = KV - kV,
+        XV = [null, null, null];
+      for (let MV = 0; MV < XV.length; MV++) XV[MV] = {
+        bV: (iV[MV] - VV[MV]) / yV,
+        hV: (fV[MV] - FV[MV]) / dV,
+        delta: iV[MV] - FV[MV]
+      };
+      return {
+        sV: IV,
+        NV: XV
+      }
+    }
+
+    function RV(VV) {
+      return eV("number" === typeof VV ? [VV, VV, VV] : VV)
+    }
+
+    function eV(VV) {
+      return [gV(VV[0]), gV(VV[1]), gV(VV[2])]
+    }
+
+    function gV(VV) {
+      return Number.isFinite(VV) ? Math.min(16, Math.max(-16, VV)) : VV
+    }
+
+    function YV(VV) {
+      const [GV, FV, kV] = VV, iV = -(0, fV.k)(GV), KV = -(0, fV.k)(FV), yV = (0, fV.k)(kV), IV = lV.b.quaternionFromEulerZYX(iV, KV, yV);
+      return lV.b.eulerYXZFromQuaternion(IV)
+    }
+    IV.LERP_MODE_SCHEMA_MAPPING = {
+      linear: kV.Linear,
+      catmullrom: kV.CatmullRomSpline
+    };
+    const wV = 1 / 16;
+
+    function oV(VV) {
+      return [-VV[0] * wV, VV[1] * wV, VV[2] * wV]
+    }
+
+    function OV(VV) {
+      const [GV, FV, kV] = VV;
+      return [GV >= 0 ? Math.PI - GV : -Math.PI - GV, tV(FV + Math.PI), tV(kV + Math.PI)]
+    }
+
+    function tV(VV) {
+      return lV.b.mod(VV + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function qV(VV, GV) {
+      return Math.abs(lV.b.computeShortestRotation(VV[0], GV[0])) + Math.abs(lV.b.computeShortestRotation(VV[1], GV[1])) + Math.abs(lV.b.computeShortestRotation(VV[2], GV[2]))
+    }
+    const AV = new yV
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

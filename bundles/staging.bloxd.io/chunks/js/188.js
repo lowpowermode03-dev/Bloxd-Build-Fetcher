@@ -1,583 +1,360 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  9964: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => XI
+  10278: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => IV,
+      d: () => KV
     });
-    var AI = eI(9968);
-
-    function XI() {
-      return (0, AI.g)("Leave current game and play recording?")
-    }
-  },
-  9956: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => TI,
-      f: () => vI,
-      j: () => HI,
-      l: () => cI
-    });
-    var AI = eI(73),
-      XI = eI(2532),
-      aI = eI(9960),
-      KI = eI(441);
-    const SI = "Someone";
-    class fI {
-      constructor(II, LI) {
-        this.found = II, this.scope = LI, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = II.me, this.myTeam = null === II.me ? void 0 : II.teams.get(II.me), this.subject = II.ownRecording || "me" === LI ? II.me : null
-      }
-      shows(II) {
-        const {
-          me: LI,
-          myTeam: eI
-        } = this, AI = "me" === this.scope;
-        switch (II.kind) {
-          case "kill":
-            return !AI || II.killer === LI || II.victim === LI;
-          case "death":
-            return !AI || II.victim === LI;
-          case "bed":
-            return !AI || II.breaker === LI || II.team === eI;
-          case "feed":
-            return !AI || II.actor === LI || II.targetId === LI;
-          case "armour":
-            return !AI && !this.found.ownRecording || II.player === LI;
-          case "upgrade":
-            return !AI && !this.found.ownRecording || II.team === eI
-        }
-      }
-      marker(II) {
-        const {
-          subject: LI
-        } = this, eI = null === LI ? void 0 : this.myTeam;
-        switch (II.kind) {
-          case "kill": {
-            const eI = II.streak > 0 ? ` \xb7 ${II.streak} kill streak` : "",
-              AI = `${II.finalKill?"Final kill: ":""}${this.name(II.killer)} eliminated ${this.name(II.victim,"you")}${eI}`;
-            if (II.victim === LI) return {
-              gy: II.gy,
-              icon: "skull",
-              tone: "bad",
-              label: AI
-            };
-            const XI = II.finalKill ? "star" : II.streak > 0 ? "fire" : "swords";
-            return {
-              gy: II.gy,
-              icon: XI,
-              tone: II.killer === LI ? "good" : "neutral",
-              label: AI
-            }
-          }
-          case "death":
-            return {
-              gy: II.gy, icon: "skull", tone: II.victim === LI ? "bad" : "neutral", label: `${this.name(II.victim)} died`
-            };
-          case "bed": {
-            var AI;
-            const XI = null === II.breaker ? null !== (AI = II.breakerName) && void 0 !== AI ? AI : "Something" : this.name(II.breaker),
-              aI = II.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,KI.F)(II.team)} bed`,
-              SI = II.team === eI ? "bad" : II.breaker === LI && null !== LI ? "good" : "neutral";
-            return {
-              gy: II.gy,
-              icon: "hammer",
-              tone: SI,
-              label: `${XI} broke ${aI}`
-            }
-          }
-          case "feed": {
-            const LI = null === II.targetId ? II.targetName : this.name(II.targetId, "you"),
-              eI = null === LI ? "" : ` \u2192 ${LI}`,
-              AI = "" === II.withItem ? "" : ` (${II.withItem})`;
-            return {
-              gy: II.gy,
-              icon: "flag",
-              tone: "neutral",
-              label: `${this.name(II.actor)}${eI}${AI}`
-            }
-          }
-          case "armour":
-            return {
-              gy: II.gy, icon: "shield", tone: II.player === LI ? "good" : "neutral", label: `${this.name(II.player)} got ${II.material} armour`
-            };
-          case "upgrade": {
-            const LI = II.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,KI.F)(II.team)} team`;
-            return {
-              gy: II.gy,
-              icon: "angles-up",
-              tone: II.team === eI ? "good" : "neutral",
-              label: `${LI} upgraded armour to ${II.tier}`
-            }
-          }
-        }
-      }
-      name(II) {
-        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return II === this.me && this.found.ownRecording ? LI : this.found.names.get(II) || SI
-      }
-    }
-    var GI = eI(1570);
-    const uI = new class {
-      constructor(II, LI, eI) {
-        this.scan = II, this.replayId = LI, this.playbackMark = eI, this.listeners = new GI.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
-      }
-      async open(II, LI) {
-        var eI, AI;
-        const XI = ++this.opens;
-        this.opening.add(XI), this.crop = null;
-        const aI = this.startScan(II, XI);
-        try {
-          await LI()
-        } catch (GI) {
-          var KI;
-          throw this.opening.delete(XI), null === (KI = this.scanning.get(XI)) || void 0 === KI || KI.abort(), this.showSettled(), GI
-        }
-        this.opening.delete(XI);
-        const SI = this.replayId(),
-          fI = this.playbackMark();
-        null !== SI && XI > (null !== (eI = null === (AI = this.settled) || void 0 === AI ? void 0 : AI.open) && void 0 !== eI ? eI : this.shownOpen) && (this.settled = {
-          open: XI,
-          replayId: SI,
-          scan: aI,
-          openedMark: fI
-        }), this.showSettled()
-      }
-      noteCrop(II, LI, eI) {
-        var AI;
-        const XI = (null === (AI = this.shown) || void 0 === AI ? void 0 : AI.replayId) === II ? this.shown : null;
-        this.crop = XI && {
-          fromId: II,
-          scan: XI.scan,
-          crops: [...XI.crops, {
-            start: LI,
-            end: eI
-          }]
-        }, this.noteReplayId(this.replayId())
-      }
-      noteReplayId(II) {
-        const {
-          crop: LI
-        } = this;
-        null !== LI && null !== II && II !== LI.fromId && (this.crop = null, this.show(II, LI.scan, LI.crops, null))
-      }
-      momentsFor(II) {
-        return null !== this.shown && this.shown.replayId === II ? this.shown.moments : null
-      }
-      scopeFor(II) {
-        return null !== this.shown && this.shown.replayId === II ? this.shown.scan.scope : null
-      }
-      openedMarkFor(II) {
-        return null !== this.shown && this.shown.replayId === II ? this.shown.openedMark : null
-      }
-      chooseScope(II, LI) {
-        var eI;
-        (null === (eI = this.shown) || void 0 === eI ? void 0 : eI.replayId) === II && (this.shown.scan.scope = LI, this.changed())
-      }
-      subscribe(II) {
-        return this.listeners.add(II)
-      }
-      startScan(II, LI) {
-        const eI = {
-            found: null,
-            scope: null
-          },
-          AI = new AbortController;
-        return this.scanning.set(LI, AI), this.scan(II, AI.signal).then((II => {
-          var LI;
-          eI.found = II, (null === (LI = this.shown) || void 0 === LI ? void 0 : LI.scan) === eI && this.show(this.shown.replayId, eI, this.shown.crops, this.shown.openedMark)
-        }), (II => {
-          console.error(II)
-        })).finally((() => {
-          this.scanning.delete(LI)
-        })), eI
-      }
-      showSettled() {
-        const {
-          settled: II
-        } = this;
-        if (null !== II && ![...this.opening].some((LI => LI > II.open)) && (this.settled = null, this.replayId() === II.replayId)) {
-          for (const [LI, eI] of this.scanning) LI < II.open && eI.abort();
-          this.shownOpen = II.open, this.show(II.replayId, II.scan, [], II.openedMark)
-        }
-      }
-      show(II, LI, eI, AI) {
-        const XI = LI.found && eI.reduce(((II, LI) => function(II, LI, eI) {
-          const AI = II.moments.filter((II => II.gy >= LI && II.gy <= eI)).map((II => ({
-            ...II,
-            gy: II.gy - LI
-          })));
-          return {
-            ...II,
-            moments: AI
-          }
-        }(II, LI.start, LI.end)), LI.found);
-        this.shown = {
-          replayId: II,
-          scan: LI,
-          crops: eI,
-          moments: XI,
-          openedMark: AI
-        }, this.changed()
-      }
-      changed() {
-        this.listeners.forEach((II => {
-          II()
-        }))
-      }
-    }((async function(II, LI) {
-      var AI;
-      if (II.byteLength > (null !== (AI = (0, aI.b)().maxBytes) && void 0 !== AI ? AI : 1 / 0)) return null;
-      const XI = II.slice(),
-        KI = await eI.e(300).then((() => eI(43816)));
-      if (LI.aborted) return null;
-      const SI = new KI.default;
-      return new Promise(((II, eI) => {
-        LI.addEventListener("abort", (() => {
-          SI.terminate(), II(null)
-        })), SI.onmessage = LI => {
-          SI.terminate(), II(LI.data)
-        }, SI.onerror = II => {
-          SI.terminate(), eI(new Error(`Reading the replay's moments failed: ${II.message}`))
-        }, SI.postMessage(XI, [XI.buffer])
-      }))
-    }), (() => {
-      var II, LI;
-      return null !== (II = null === (LI = XI.gameBridge.latest("replay")) || void 0 === LI ? void 0 : LI.id) && void 0 !== II ? II : null
-    }), (() => {
-      var II, LI;
-      return null !== (II = null === (LI = XI.gameBridge.latest("replayEdits")) || void 0 === LI ? void 0 : LI.playbackMark) && void 0 !== II ? II : null
-    }));
-    let yI = !1;
-
-    function TI() {
-      return yI
-    }
-    async function HI(II, LI) {
-      const eI = yI;
-      yI = void 0 !== LI.matchKey;
-      try {
-        await uI.open(II, (() => (0, aI.b)().open(II, LI)))
-      } catch (AI) {
-        throw yI = eI, AI
-      }
-    }
-
-    function vI(II, LI, eI) {
-      uI.noteCrop(II, LI, eI)
-    }
-
-    function cI(II) {
-      const [, LI] = (0, AI.useReducer)((II => II + 1), 0);
-      (0, AI.useEffect)((() => (LI(), uI.subscribe(LI))), []), (0, AI.useEffect)((() => {
-        uI.noteReplayId(II)
-      }), [II]);
-      const eI = uI.momentsFor(II),
-        XI = uI.openedMarkFor(II),
-        aI = uI.scopeFor(II),
-        KI = null === eI || null === eI.me ? "all" : null !== aI && void 0 !== aI ? aI : eI.ownRecording ? "me" : "all",
-        GI = (0, AI.useMemo)((() => null === eI ? [] : function(II, LI) {
-          const eI = new fI(II, null === II.me ? "all" : LI);
-          return II.moments.filter((II => eI.shows(II))).map((II => eI.marker(II)))
-        }(eI, KI)), [eI, KI]),
-        yI = (0, AI.useCallback)((LI => {
-          null !== II && uI.chooseScope(II, LI)
-        }), [II]);
-      return (0, AI.useMemo)((() => {
-        if (null === eI || 0 === eI.moments.length) return null;
-        const II = null === eI.me ? null : eI.ownRecording ? "Me" : eI.names.get(eI.me) || SI,
-          LI = eI.ownRecording ? null : XI;
-        return {
-          markers: GI,
-          followed: II,
-          scope: KI,
-          onScopeChange: yI,
-          gameMark: LI
-        }
-      }), [eI, GI, yI, XI, KI])
-    }
-  },
-  9928: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => zI,
-      f: () => vI,
-      j: () => cI,
-      m: () => JI
-    });
-    var AI = eI(2532),
-      XI = eI(2562),
-      aI = eI(9930),
-      KI = eI(9938),
-      SI = eI(6448),
-      fI = eI(9956),
-      GI = eI(9964),
-      uI = eI(9971),
-      yI = eI(2089);
-    let TI = !1;
-    const HI = new Set;
-
-    function vI(II) {
-      return HI.has(II)
-    }
-    async function cI(II, LI) {
-      const eI = await (0, aI.e)(II).catch((LI => {
-        throw LI instanceof Error && LI.message === KI.b.matchNotKept.text && HI.add(II), LI
-      }));
-      if ("start" === LI.from) return void await pI(eI, {
-        fromStart: !0
-      });
-      const AI = LI.followEntityId;
-      await pI(null === AI ? eI : {
-        bytes: eI.bytes,
-        source: {
-          ...eI.source,
-          followEntityId: AI
-        }
-      }, {
-        fromStart: !1
-      })
-    }
-    async function JI(II, LI) {
-      if (!TI && BI(II)) {
-        TI = !0;
-        try {
-          if (!await (0, GI.d)() || !BI(II)) return;
-          const AI = await (0, aI.e)(II).catch((LI => {
-            var eI;
-            LI instanceof Error && LI.message === KI.b.matchNotKept.text && (HI.add(II), (null === (eI = XI.c.values.matchReplay) || void 0 === eI ? void 0 : eI.key) === II && XI.c.apply({
-              matchReplay: null
-            }));
-            throw LI
-          }));
-          if (!BI(II)) return;
-          (0, yI.l)();
-          const {
-            pathname: SI,
-            search: fI
-          } = window.location;
-          SI.startsWith("/play/") && (0, uI.j)(SI + fI);
-          try {
-            await pI({
-              bytes: AI.bytes,
-              source: {
-                ...AI.source,
-                followEntityId: LI
-              }
-            }, {
-              fromStart: !1
-            })
-          } catch (eI) {
-            throw hI() && (0, uI.j)("/"), eI
-          }
-        } finally {
-          TI = !1
-        }
-      }
-    }
-
-    function BI(II) {
-      var LI;
-      return (null === (LI = XI.c.values.matchReplay) || void 0 === LI ? void 0 : LI.key) === II && hI() && !(0, SI.e)()
-    }
-
-    function hI() {
-      const {
-        websocketUrl: II,
-        replay: LI
-      } = AI.gameBridge.latest("connectedGame");
-      return null !== II && !LI
-    }
-    async function pI(II, LI) {
-      let {
-        fromStart: eI
-      } = LI;
-      await dI({
-        bytes: II.bytes,
-        source: eI ? {
-          ...II.source,
-          fromStart: eI
-        } : II.source
-      }), AI.gameBridge.send("setReplayPlaying", !0)
-    }
-    async function zI(II) {
-      await dI(II);
-      const {
-        fromStart: LI,
-        followEntityId: eI,
-        matchKey: XI
-      } = II.source;
-      !0 !== LI && null === (null !== eI && void 0 !== eI ? eI : null) && void 0 === XI || AI.gameBridge.send("setReplayPlaying", !0)
-    }
-    async function dI(II) {
-      let {
-        bytes: LI,
-        source: eI
-      } = II;
-      (0, SI.g)(!0), await (0, fI.j)(LI, eI), !0 === eI.fromStart && AI.gameBridge.send("playReplayFromStart", null)
-    }
-  },
-  9930: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => vI,
-      f: () => HI,
-      g: () => TI,
-      h: () => uI,
-      i: () => yI
-    });
-    var AI = eI(9947),
-      XI = eI(707),
-      aI = eI(1905),
-      KI = eI(131),
-      SI = eI(1374),
-      fI = eI(9938);
-    const GI = "~potg";
-
-    function uI(II, LI) {
-      return "start" === LI.from ? II : null !== LI.followEntityId && AI.c.test(LI.followEntityId) ? `${II}${GI}~${LI.followEntityId}` : `${II}${GI}`
-    }
-
-    function yI() {
-      const II = KI.currentUrl.getSearchParam(KI.MATCH_REPLAY_PARAM);
-      return null === II ? null : (KI.currentUrl.removeSearchParam(KI.MATCH_REPLAY_PARAM), function(II) {
-        const LI = II.indexOf(GI),
-          eI = LI < 0 ? II : II.slice(0, LI);
-        if (!(0, AI.k)(eI)) return null;
-        if (LI < 0) return {
-          key: eI,
-          start: {
-            from: "start"
-          }
-        };
-        const XI = II.slice(LI + GI.length);
-        return "" === XI || XI.startsWith("~") ? {
-          key: eI,
-          start: {
-            from: "playOfTheGame",
-            followEntityId: AI.c.test(XI.slice(1)) ? XI.slice(1) : null
-          }
-        } : null
-      }(II))
-    }
-
-    function TI() {
-      return KI.currentUrl.getSearchParam(KI.MATCH_REPLAY_PARAM)
-    }
-
-    function HI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI();
-      if (null === LI) return II;
-      const eI = new URL(II, window.location.origin);
-      return eI.searchParams.set(KI.MATCH_REPLAY_PARAM, LI), eI.pathname + eI.search + eI.hash
-    }
-    async function vI(II) {
-      (0, fI.f)(fI.b.matchDownloading);
-      try {
-        return {
-          bytes: await aI.b.getMatchReplay(await SI.userContextManager.getCurrentUserContext(), II),
-          source: {
-            fileName: II.slice(II.lastIndexOf("/") + 1),
-            matchKey: II
-          }
-        }
-      } catch (LI) {
-        const II = LI instanceof XI.d && 435 === LI.httpCode && (0, AI.i)(LI.responseBody) ? fI.b.matchNotKept : fI.b.matchDownloadFailed;
-        throw new Error(II.text, {
-          cause: LI
-        })
-      } finally {
-        (0, fI.e)(fI.b.matchDownloading)
-      }
-    }
-  },
-  9971: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => SI,
-      f: () => aI,
-      j: () => XI
-    });
-    let AI = "/";
-
-    function XI(II) {
-      AI = II
-    }
-
-    function aI() {
-      return AI
-    }
-    let KI = !1;
-    async function SI(II, LI) {
-      if (!KI) {
-        KI = !0;
-        try {
-          const [{
-            reloadBloxd: AI
-          }, {
-            NotificationProvider: XI
-          }] = await Promise.all([Promise.resolve().then((() => eI(2294))), Promise.resolve().then((() => eI(1736)))]);
-          if (!II || !0 === await XI.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              tone: "destructive",
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void AI(LI)
-        } catch (AI) {
-          console.error("Leaving the replay failed", AI)
-        }
-        KI = !1
-      }
-    }
-  },
-  9968: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => aI,
-      g: () => KI
-    });
-    var AI = eI(2532),
-      XI = eI(1736);
-    async function aI(II) {
-      return !0 === await XI.NotificationProvider.showPromptPopup({
-        title: II,
-        confirmText: "general:yes",
-        cancelText: "general:no"
-      }).getResult()
-    }
-    async function KI(II) {
-      return null === AI.gameBridge.latest("connectedGame").websocketUrl || aI(II)
-    }
-  },
-  9947: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => uI,
-      e: () => KI,
-      i: () => XI,
-      k: () => TI
-    });
-    const AI = {
-      reason: "matchNotKept"
+    var kV = FV(2019),
+      iV = FV(10237),
+      lV = FV(10247),
+      fV = FV(10242);
+    const KV = {
+      save: fV.j,
+      remove: fV.h
     };
 
-    function XI(II) {
-      return "object" === typeof II && null !== II && II.reason === AI.reason
+    function yV(VV) {
+      const GV = new Error(`Social answered with no ${VV}`);
+      return console.error(GV), GV
     }
-    const aI = "replays/m/",
-      KI = 7776e6,
-      SI = "A-Za-z0-9_",
-      fI = new RegExp(`^${aI.replace(/\//g,"\\/")}\\d{8}\\/[${SI}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function GI(II) {
-      return "string" === typeof II && fI.test(II)
+    function IV(VV, GV, FV) {
+      return {
+        async getPage(FV, lV) {
+          const fV = await kV.e.getMatchHistory(VV, GV, FV, lV);
+          if (!(0, iV.n)(fV)) throw yV("match history page");
+          return fV
+        },
+        async getReport(lV) {
+          const fV = await kV.e.getMatchReport(VV, lV, FV ? null : GV);
+          if (!(0, iV.s)(fV)) throw yV("match report");
+          return fV
+        },
+        saver: FV && (0, lV.c)(VV.type) ? KV : null
+      }
     }
-    const uI = /^[0-9A-Za-z_-]{1,24}$/;
-    const yI = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${fI.source})|(${yI.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+  },
+  10237: (VV, GV, FV) => {
+    FV.d(GV, {
+      A: () => aV,
+      C: () => pV,
+      F: () => BV,
+      G: () => wV,
+      K: () => tV,
+      O: () => qV,
+      Q: () => mV,
+      T: () => AV,
+      c: () => YV,
+      g: () => jV,
+      k: () => TV,
+      n: () => RV,
+      p: () => OV,
+      r: () => gV,
+      s: () => eV,
+      v: () => cV,
+      y: () => oV
+    });
+    var kV = FV(169),
+      iV = FV(162),
+      lV = FV(453),
+      fV = FV(10212),
+      KV = FV(138),
+      yV = FV(146),
+      IV = FV(10203),
+      dV = FV(10189),
+      XV = FV(10196);
+    const MV = {
+        win: "matchHistory:win",
+        loss: "matchHistory:loss",
+        draw: "matchHistory:draw"
+      },
+      LV = {
+        finalKills: {
+          icon: "skull",
+          labelKey: "postMatch:finalKills",
+          shortLabelKey: "matchHistory:finalsShort"
+        },
+        bedKills: {
+          icon: "bed",
+          labelKey: "postMatch:bedsBroken",
+          shortLabelKey: "matchHistory:bedsShort"
+        }
+      };
 
-    function TI(II) {
-      return GI(II) || function(II) {
-        return "string" === typeof II && yI.test(II)
-      }(II)
+    function jV(VV) {
+      const GV = null === VV.team ? void 0 : (0, kV.hb)(VV.team),
+        FV = void 0 === GV ? null : (0, XV.d)(GV);
+      return {
+        result: VV.result,
+        resultKey: null === VV.result ? null : MV[VV.result],
+        teamColour: FV,
+        teamName: null === FV ? null : VV.team,
+        place: VV.left ? null : VV.place,
+        kd: (lV = VV.kills, fV = VV.deaths, null === lV || null === fV ? null : {
+          kills: lV,
+          deaths: fV,
+          ratio: 0 === fV ? 0 === lV ? "0.00" : null : (lV / fV).toFixed(2)
+        }),
+        stats: VV.stats.flatMap((VV => {
+          const GV = (0, iV.d)(LV, VV.key);
+          return void 0 === GV ? [] : [{
+            key: VV.key,
+            value: VV.value,
+            ...GV
+          }]
+        })),
+        award: VV.award,
+        potg: null !== VV.potgEntityId,
+        saved: VV.saved,
+        left: VV.left
+      };
+      var lV, fV
     }
-  }
+
+    function RV(VV) {
+      return Array.isArray(null === VV || void 0 === VV ? void 0 : VV.entries)
+    }
+
+    function eV(VV) {
+      const GV = VV,
+        FV = null === GV || void 0 === GV ? void 0 : GV.report;
+      return void 0 !== (null === GV || void 0 === GV ? void 0 : GV.potg) && [null === FV || void 0 === FV ? void 0 : FV.players, null === FV || void 0 === FV ? void 0 : FV.winnerIndices, null === FV || void 0 === FV ? void 0 : FV.svpIndices, null === FV || void 0 === FV ? void 0 : FV.columns, null === FV || void 0 === FV ? void 0 : FV.advanced].every((VV => Array.isArray(VV)))
+    }
+
+    function gV(VV) {
+      return VV instanceof lV.e && 435 === VV.httpCode && (0, fV.g)(VV.responseBody)
+    }
+
+    function YV(VV) {
+      const GV = Math.max(0, Math.round(VV / 1e3)),
+        FV = Math.floor(GV / 3600),
+        kV = Math.floor(GV % 3600 / 60),
+        iV = String(GV % 60).padStart(2, "0");
+      return FV > 0 ? `${FV}:${String(kV).padStart(2,"0")}:${iV}` : `${kV}:${iV}`
+    }
+
+    function wV(VV, GV, FV) {
+      return (0, kV.R)(VV, GV, FV)
+    }
+
+    function oV(VV) {
+      var GV, FV;
+      const kV = yV.d,
+        lV = null !== (GV = (0, iV.d)(kV, VV)) && void 0 !== GV ? GV : (0, iV.d)(kV, VV.split("_")[0]);
+      return null !== (FV = null === lV || void 0 === lV ? void 0 : lV.title) && void 0 !== FV ? FV : null
+    }
+
+    function OV(VV, GV, FV) {
+      return !GV && VV + fV.e < FV
+    }
+
+    function tV(VV, GV) {
+      return null !== GV && void 0 !== GV ? GV : VV
+    }
+
+    function qV(VV, GV, FV) {
+      var kV;
+      const iV = null !== (kV = FV.saved.get(VV)) && void 0 !== kV ? kV : GV;
+      return null !== iV && FV.removed.has(iV) ? null : iV
+    }
+
+    function AV(VV, GV) {
+      const FV = qV(VV.key, VV.savedKey, GV),
+        kV = null !== FV;
+      return kV === VV.saved && FV === VV.savedKey ? VV : {
+        ...VV,
+        saved: kV,
+        savedKey: FV
+      }
+    }
+
+    function TV(VV) {
+      var GV, FV;
+      const kV = null === VV.ownerIndex ? void 0 : VV.report.players[VV.ownerIndex],
+        iV = null === VV.viewerIndex || VV.viewerIndex === VV.ownerIndex ? void 0 : VV.report.players[VV.viewerIndex];
+      return (0, dV.j)(VV.report, null !== (GV = null === kV || void 0 === kV ? void 0 : kV.id) && void 0 !== GV ? GV : null, null !== (FV = null === iV || void 0 === iV ? void 0 : iV.id) && void 0 !== FV ? FV : null)
+    }
+
+    function cV(VV) {
+      return null !== VV.potg && null !== VV.potg.playerIndex && VV.potg.playerIndex === VV.viewerIndex
+    }
+
+    function pV(VV) {
+      var GV, FV, kV, iV;
+      const lV = null !== (GV = null === (FV = VV.potg) || void 0 === FV ? void 0 : FV.playerIndex) && void 0 !== GV ? GV : null;
+      return null === lV ? null : null !== (kV = null === (iV = VV.report.players[lV]) || void 0 === iV ? void 0 : iV.name) && void 0 !== kV ? kV : null
+    }
+
+    function aV(VV) {
+      var GV;
+      return null === VV.potg ? null : null !== (GV = Reflect.get(VV.potg, "entityId")) && void 0 !== GV ? GV : null
+    }
+
+    function BV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kV = (0, KV.b)(GV);
+      return (0, IV.h)(kV, (0, IV.m)(VV, null === FV ? {
+        from: "start"
+      } : {
+        from: "playOfTheGame",
+        followEntityId: FV
+      }))
+    }
+
+    function mV(VV) {
+      return void 0 === VV.highlights || !0 === VV.savedMatchesHidden ? null : VV.highlights
+    }
+  },
+  10247: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => iV,
+      d: () => lV
+    });
+    var kV = FV(1227);
+
+    function iV(VV) {
+      return null !== VV && VV !== kV.d.ANONYMOUS
+    }
+
+    function lV(VV) {
+      switch (VV) {
+        case "saved":
+          return {
+            saved: !0, disabled: !0, loading: !1, note: null
+          };
+        case "saving":
+          return {
+            saved: !1, disabled: !1, loading: !0, note: null
+          };
+        case "full":
+          return {
+            saved: !1, disabled: !1, loading: !1, note: {
+              key: "matchHistory:savedFull"
+            }
+          };
+        case "notKept":
+          return {
+            saved: !1, disabled: !0, loading: !1, note: {
+              key: "matchHistory:saveNotKept"
+            }
+          };
+        case "dailyLimit":
+          return {
+            saved: !1, disabled: !0, loading: !1, note: {
+              key: "matchHistory:saveDailyLimit"
+            }
+          };
+        case "failed":
+          return {
+            saved: !1, disabled: !1, loading: !1, note: {
+              key: "matchHistory:saveFailed"
+            }
+          };
+        case "idle":
+          return {
+            saved: !1, disabled: !1, loading: !1, note: null
+          }
+      }
+    }
+  },
+  10242: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => dV,
+      g: () => XV,
+      h: () => yV,
+      j: () => KV,
+      n: () => MV
+    });
+    var kV = FV(2019),
+      iV = FV(1475),
+      lV = FV(76),
+      fV = FV(1692);
+    async function KV(VV) {
+      try {
+        return await kV.e.saveMatchHighlight(await iV.userContextManager.getCurrentUserContext(), VV)
+      } catch (GV) {
+        return console.warn("Couldn't save the match", GV), {
+          error: "failed"
+        }
+      }
+    }
+    async function yV(VV) {
+      try {
+        return await kV.e.removeMatchHighlight(await iV.userContextManager.getCurrentUserContext(), VV), !0
+      } catch (GV) {
+        return console.warn("Couldn't remove the saved match", GV), !1
+      }
+    }
+    const IV = new class {
+      constructor(VV) {
+        this.value = VV, this.listeners = new fV.b
+      }
+      get() {
+        return this.value
+      }
+      set(VV) {
+        this.value = VV, this.listeners.forEach((VV => {
+          VV()
+        }))
+      }
+      subscribe(VV) {
+        return this.listeners.add(VV)
+      }
+    }({
+      saved: new Map,
+      removed: new Set,
+      version: 0
+    });
+
+    function dV(VV, GV) {
+      const {
+        saved: FV,
+        removed: kV,
+        version: iV
+      } = IV.get(), lV = new Set(kV);
+      lV.delete(GV), IV.set({
+        saved: new Map(FV).set(VV, GV),
+        removed: lV,
+        version: iV + 1
+      })
+    }
+
+    function XV(VV) {
+      const {
+        saved: GV,
+        removed: FV,
+        version: kV
+      } = IV.get();
+      IV.set({
+        saved: GV,
+        removed: new Set(FV).add(VV),
+        version: kV + 1
+      })
+    }
+
+    function MV() {
+      return function(VV) {
+        const [GV, FV] = (0, lV.useState)((() => VV.get()));
+        return (0, lV.useEffect)((() => {
+          const GV = () => {
+            FV((() => VV.get()))
+          };
+          return GV(), VV.subscribe(GV)
+        }), [VV]), GV
+      }(IV)
+    }
+  },
+  10263: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      g: () => kV
+    });
+    const kV = 3,
+      iV = 20
+  },
+  10176: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

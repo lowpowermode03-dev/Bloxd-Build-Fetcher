@@ -1,503 +1,503 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  7475: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => ce,
-      f: () => Ie,
-      j: () => bL,
-      k: () => OL,
-      o: () => ve,
-      s: () => He,
-      v: () => VL
+  7670: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => RF,
+      e: () => VF,
+      g: () => bG,
+      h: () => CG,
+      k: () => jF,
+      l: () => LF,
+      m: () => WG
     });
-    var AI = eI(3261);
-    const XI = Function.prototype.toString,
-      aI = RegExp.prototype.exec,
-      KI = Reflect.apply,
-      SI = Function.prototype.call,
-      fI = Function.prototype.apply,
-      GI = Function.prototype.bind,
-      uI = Object.defineProperty,
-      yI = Uint8Array;
-    let TI, HI;
+    var kV = FV(3374);
+    const iV = Function.prototype.toString,
+      lV = RegExp.prototype.exec,
+      fV = Reflect.apply,
+      KV = Function.prototype.call,
+      yV = Function.prototype.apply,
+      IV = Function.prototype.bind,
+      dV = Object.defineProperty,
+      XV = Uint8Array;
+    let MV, LV;
     try {
-      TI = globalThis.crypto, HI = void 0 === TI || null === TI ? void 0 : TI.getRandomValues
+      MV = globalThis.crypto, LV = void 0 === MV || null === MV ? void 0 : MV.getRandomValues
     } catch {}
-    const vI = "bloxdBindApply";
-    let cI;
+    const jV = "bloxdBindApply";
+    let RV;
     try {
-      const II = SI;
-      uI(II, vI, {
+      const VV = KV;
+      dV(VV, jV, {
         __proto__: null,
-        value: GI,
+        value: IV,
         configurable: !0
       });
       try {
-        cI = II[vI](fI)
+        RV = VV[jV](yV)
       } finally {
-        delete II[vI]
+        delete VV[jV]
       }
     } catch {}
-    const JI = 16,
-      BI = 256,
-      hI = 0,
-      pI = 1,
-      zI = 2,
-      dI = 3;
-    let CI, wI = hI,
-      mI = KI,
-      UI = 0;
+    const eV = 16,
+      gV = 256,
+      YV = 0,
+      wV = 1,
+      oV = 2,
+      OV = 3;
+    let tV, qV = YV,
+      AV = fV,
+      TV = 0;
 
-    function sI(II, LI) {
-      return II === `function ${LI}() { [native code] }` || II === `function ${LI}() {\n    [native code]\n}`
+    function cV(VV, GV) {
+      return VV === `function ${GV}() { [native code] }` || VV === `function ${GV}() {\n    [native code]\n}`
     }
-    const WI = 0,
-      FI = 1,
-      lI = 2;
-    let nI = WI;
+    const pV = 0,
+      aV = 1,
+      BV = 2;
+    let mV = pV;
 
-    function DI(II, LI, eI) {
-      if (nI === lI && wI === pI && ! function() {
-          const II = CI;
-          return UI >= BI && (mI(HI, TI, [II]), UI = 0), II[UI++] < 256 / JI
-        }()) return function(II, LI, eI) {
-        return mI(II, LI, eI ?? 0)
+    function DV(VV, GV, FV) {
+      if (mV === BV && qV === wV && ! function() {
+          const VV = tV;
+          return TV >= gV && (AV(LV, MV, [VV]), TV = 0), VV[TV++] < 256 / eV
+        }()) return function(VV, GV, FV) {
+        return AV(VV, GV, FV ?? 0)
       }(...arguments);
-      if (nI === WI || wI === zI) return KI(II, LI, eI);
-      let AI;
-      nI = WI;
+      if (mV === pV || qV === oV) return fV(VV, GV, FV);
+      let kV;
+      mV = pV;
       try {
-        wI === hI && (wI = dI, wI = function() {
-          const II = KI(XI, KI, []);
-          if (sI(II, "apply")) return zI;
-          if (null === KI(aI, /\(\.\.\.arguments\)/, [II]) && null === KI(aI, /^function\s*\(\.\.\.[\w$]+\)/, [II])) return zI;
-          if ("function" !== typeof cI || "function" !== typeof SI || "function" !== typeof fI || "function" !== typeof GI || "function" !== typeof uI || "function" !== typeof HI || "function" !== typeof yI || !sI(KI(XI, SI, []), "call") || !sI(KI(XI, fI, []), "apply") || !sI(KI(XI, GI, []), "bind") || !sI(KI(XI, uI, []), "defineProperty") || !sI(KI(XI, HI, []), "getRandomValues") || !sI(KI(XI, yI, []), "Uint8Array")) return zI;
-          const LI = cI,
-            eI = {},
-            AI = function(II) {
-              return this === eI && II === eI
+        qV === YV && (qV = OV, qV = function() {
+          const VV = fV(iV, fV, []);
+          if (cV(VV, "apply")) return oV;
+          if (null === fV(lV, /\(\.\.\.arguments\)/, [VV]) && null === fV(lV, /^function\s*\(\.\.\.[\w$]+\)/, [VV])) return oV;
+          if ("function" !== typeof RV || "function" !== typeof KV || "function" !== typeof yV || "function" !== typeof IV || "function" !== typeof dV || "function" !== typeof LV || "function" !== typeof XV || !cV(fV(iV, KV, []), "call") || !cV(fV(iV, yV, []), "apply") || !cV(fV(iV, IV, []), "bind") || !cV(fV(iV, dV, []), "defineProperty") || !cV(fV(iV, LV, []), "getRandomValues") || !cV(fV(iV, XV, []), "Uint8Array")) return oV;
+          const GV = RV,
+            FV = {},
+            kV = function(VV) {
+              return this === FV && VV === FV
             };
           try {
-            if (!0 !== LI(AI, eI, [eI])) return zI;
-            const II = new yI(BI);
-            LI(HI, TI, [II]), CI = II
+            if (!0 !== GV(kV, FV, [FV])) return oV;
+            const VV = new XV(gV);
+            GV(LV, MV, [VV]), tV = VV
           } catch {
-            return zI
+            return oV
           }
-          return mI = LI, pI
-        }()), AI = KI(II, LI, eI)
-      } catch (vI) {
-        throw wI = zI, vI
+          return AV = GV, wV
+        }()), kV = fV(VV, GV, FV)
+      } catch (jV) {
+        throw qV = oV, jV
       }
-      return nI = lI, AI
+      return mV = BV, kV
     }
-    let OI = KI;
+    let CV = fV;
 
-    function MI() {
-      return (OI === KI ? 0 : 3) + nI
-    }
-
-    function NI() {
-      const II = MI();
-      return OI = KI, II
+    function UV() {
+      return (CV === fV ? 0 : 3) + mV
     }
 
-    function ZI(II) {
-      OI = II >= 3 ? DI : KI, nI = II % 3
-    }
-    const jI = Function.prototype.toString,
-      QI = Object.getOwnPropertyDescriptor,
-      iI = Object.prototype.hasOwnProperty,
-      VI = RegExp.prototype.exec,
-      EI = TextEncoder.prototype.encodeInto,
-      xI = String.prototype.startsWith,
-      YI = Number.prototype.toString,
-      rI = WeakMap.prototype.get,
-      RI = WeakMap.prototype.set,
-      qI = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      tI = new TextEncoder,
-      gI = new Uint8Array(1024),
-      PI = 9999999,
-      bI = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      kI = new WeakMap;
-
-    function oI(II) {
-      if ("function" !== typeof II) return "#a0.0";
-      const LI = OI(rI, kI, [II]);
-      if (void 0 !== LI) return LI;
-      const eI = OI(jI, II, []),
-        AI = eI.length > PI ? PI : eI.length,
-        XI = `#${function(II,LI){const eI=OI(VI,qI,[LI]);if(null===eI)return"s";const AI=eI[1];if("ProxyObject"===AI)return"p";if(""!==AI)return OI(xI,AI,["bound "])?"b":"n";try{const LI=QI(II,"name"),eI=void 0!==LI&&OI(iI,LI,["value"])?LI.value:void 0;return"string"===typeof eI&&OI(xI,eI,["bound "])?"b":"p"}catch{return"p"}}(II,eI)}${AI}.${function(II){const{written:LI}=OI(EI,tI,[II,gI]);let eI=2166136261;for(let AI=0;AI<LI;AI++)eI=(eI^gI[AI])>>>0,eI=eI+(eI<<1)+(eI<<4)+(eI<<7)+(eI<<8)+(eI<<24)>>>0;return OI(YI,eI,[36])}(eI)}`;
-      return OI(RI, kI, [II, XI]), XI
-    }
-    var IL = eI(3275);
-
-    function LL(II, LI) {
-      return "load" === LI ? `wb:${II}` : `wb:${II}:${LI}`
+    function JV() {
+      const VV = UV();
+      return CV = fV, VV
     }
 
-    function eL(II) {
-      if (II.length < 2 || "w" !== II[0] || "b" !== II[1]) return null;
-      if (2 === II.length) return "load";
-      if (3 === II.length || ":" !== II[2]) return null;
-      let LI = 3;
-      for (; LI < II.length && ":" !== II[LI];) LI++;
-      return LI === II.length ? "load" : AL(II, LI + 1, "ahead") ? "ahead" : AL(II, LI + 1, "reload") ? "reload" : "optional"
+    function EV(VV) {
+      CV = VV >= 3 ? DV : fV, mV = VV % 3
+    }
+    const uV = Function.prototype.toString,
+      rV = Object.getOwnPropertyDescriptor,
+      ZV = Object.prototype.hasOwnProperty,
+      WV = RegExp.prototype.exec,
+      vV = TextEncoder.prototype.encodeInto,
+      SV = String.prototype.startsWith,
+      PV = Number.prototype.toString,
+      HV = WeakMap.prototype.get,
+      nV = WeakMap.prototype.set,
+      xV = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      sV = new TextEncoder,
+      NV = new Uint8Array(1024),
+      zV = 9999999,
+      bV = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      hV = new WeakMap;
+
+    function QV(VV) {
+      if ("function" !== typeof VV) return "#a0.0";
+      const GV = CV(HV, hV, [VV]);
+      if (void 0 !== GV) return GV;
+      const FV = CV(uV, VV, []),
+        kV = FV.length > zV ? zV : FV.length,
+        iV = `#${function(VV,GV){const FV=CV(WV,xV,[GV]);if(null===FV)return"s";const kV=FV[1];if("ProxyObject"===kV)return"p";if(""!==kV)return CV(SV,kV,["bound "])?"b":"n";try{const GV=rV(VV,"name"),FV=void 0!==GV&&CV(ZV,GV,["value"])?GV.value:void 0;return"string"===typeof FV&&CV(SV,FV,["bound "])?"b":"p"}catch{return"p"}}(VV,FV)}${kV}.${function(VV){const{written:GV}=CV(vV,sV,[VV,NV]);let FV=2166136261;for(let kV=0;kV<GV;kV++)FV=(FV^NV[kV])>>>0,FV=FV+(FV<<1)+(FV<<4)+(FV<<7)+(FV<<8)+(FV<<24)>>>0;return CV(PV,FV,[36])}(FV)}`;
+      return CV(nV, hV, [VV, iV]), iV
+    }
+    var VG = FV(3382);
+
+    function GG(VV, GV) {
+      return "load" === GV ? `wb:${VV}` : `wb:${VV}:${GV}`
     }
 
-    function AL(II, LI, eI) {
-      if (II.length - LI !== eI.length) return !1;
-      for (let AI = 0; AI < eI.length; AI++)
-        if (II[LI + AI] !== eI[AI]) return !1;
+    function FG(VV) {
+      if (VV.length < 2 || "w" !== VV[0] || "b" !== VV[1]) return null;
+      if (2 === VV.length) return "load";
+      if (3 === VV.length || ":" !== VV[2]) return null;
+      let GV = 3;
+      for (; GV < VV.length && ":" !== VV[GV];) GV++;
+      return GV === VV.length ? "load" : kG(VV, GV + 1, "ahead") ? "ahead" : kG(VV, GV + 1, "reload") ? "reload" : "optional"
+    }
+
+    function kG(VV, GV, FV) {
+      if (VV.length - GV !== FV.length) return !1;
+      for (let kV = 0; kV < FV.length; kV++)
+        if (VV[GV + kV] !== FV[kV]) return !1;
       return !0
     }
 
-    function XL(II) {
-      return "load" === eL(II)
+    function iG(VV) {
+      return "load" === FG(VV)
     }
-    const aL = Function.prototype.toString,
-      KL = Object.getOwnPropertyDescriptor,
-      SL = RegExp.prototype.exec,
-      fL = Object.prototype.hasOwnProperty,
-      GL = Set.prototype.has,
-      uL = WeakMap.prototype.get,
-      yL = WeakMap.prototype.set,
-      TL = Reflect.get,
-      HL = Object.getPrototypeOf,
-      vL = Date.now,
-      cL = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const lG = Function.prototype.toString,
+      fG = Object.getOwnPropertyDescriptor,
+      KG = RegExp.prototype.exec,
+      yG = Object.prototype.hasOwnProperty,
+      IG = Set.prototype.has,
+      dG = WeakMap.prototype.get,
+      XG = WeakMap.prototype.set,
+      MG = Reflect.get,
+      LG = Object.getPrototypeOf,
+      jG = Date.now,
+      RG = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
 
-    function JL(II, LI, eI) {
+    function eG(VV, GV, FV) {
       return {
-        code: II,
-        holder: LI,
-        key: eI,
+        code: VV,
+        holder: GV,
+        key: FV,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${eI}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${FV}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function BL() {
-      return cL
+    function gG() {
+      return RG
     }
-    const hL = cL?.Instance.prototype,
-      pL = cL?.Memory.prototype;
+    const YG = RG?.Instance.prototype,
+      wG = RG?.Memory.prototype;
 
-    function zL() {
-      return pL
+    function oG() {
+      return wG
     }
-    let dL, CL;
+    let OG, tG;
     try {
-      const II = globalThis.crypto,
-        LI = II?.subtle;
-      dL = II ? HL(II) : void 0, CL = LI ? HL(LI) : void 0
+      const VV = globalThis.crypto,
+        GV = VV?.subtle;
+      OG = VV ? LG(VV) : void 0, tG = GV ? LG(GV) : void 0
     } catch {}
 
-    function wL(II, LI) {
-      for (let eI = II; void 0 !== eI && null !== eI; eI = HL(eI)) {
-        const II = KL(eI, LI);
-        if (II) return II
+    function qG(VV, GV) {
+      for (let FV = VV; void 0 !== FV && null !== FV; FV = LG(FV)) {
+        const VV = fG(FV, GV);
+        if (VV) return VV
       }
     }
-    const mL = [JL("in", BL, "instantiate", {
+    const AG = [eG("in", gG, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), JL("is", BL, "instantiateStreaming", {
+    }), eG("is", gG, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), JL("co", BL, "compile", {
+    }), eG("co", gG, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), JL("cs", BL, "compileStreaming", {
+    }), eG("cs", gG, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), JL("mo", BL, "Module", {
+    }), eG("mo", gG, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), JL("it", BL, "Instance", {
+    }), eG("it", gG, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), JL("me", BL, "Memory", {
+    }), eG("me", gG, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), JL("ex", (function() {
-      return hL
+    }), eG("ex", (function() {
+      return YG
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), JL("bu", zL, "buffer", {
+    }), eG("bu", oG, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), JL("gr", zL, "grow", {
+    }), eG("gr", oG, "grow", {
       tier: "punished"
-    }), JL("rc", (function() {
+    }), eG("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), JL("cr", (function() {
+    }), "clone"), eG("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), JL("su", (function() {
-      return dL
+    }), eG("su", (function() {
+      return OG
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), JL("dg", (function() {
-      return CL
+    }), eG("dg", (function() {
+      return tG
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function UL(II) {
-      let LI;
+    function TG(VV) {
+      let GV;
       try {
-        const eI = TL(globalThis, II);
-        LI = "function" === typeof eI ? eI.prototype : void 0
+        const FV = MG(globalThis, VV);
+        GV = "function" === typeof FV ? FV.prototype : void 0
       } catch {}
-      return () => LI
+      return () => GV
     }
 
-    function sL(II, LI, eI) {
-      return eI.map((eI => JL(II, LI, eI)))
+    function cG(VV, GV, FV) {
+      return FV.map((FV => eG(VV, GV, FV)))
     }
-    const WL = JL("rx", UL("HTMLCanvasElement"), "getContext"),
-      FL = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      lL = {
-        webgpu: [...sL("gd", UL("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...sL("gq", UL("GPUQueue"), ["submit", "writeBuffer"]), ...sL("ge", UL("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...sL("gp", UL("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), WL],
-        webgl: [...sL("g2", UL("WebGL2RenderingContext"), [...FL, "drawArraysInstanced", "drawElementsInstanced"]), WL],
-        webgl1: [...sL("g1", UL("WebGLRenderingContext"), FL), WL]
+    const pG = eG("rx", TG("HTMLCanvasElement"), "getContext"),
+      aG = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      BG = {
+        webgpu: [...cG("gd", TG("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...cG("gq", TG("GPUQueue"), ["submit", "writeBuffer"]), ...cG("ge", TG("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...cG("gp", TG("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), pG],
+        webgl: [...cG("g2", TG("WebGL2RenderingContext"), [...aG, "drawArraysInstanced", "drawElementsInstanced"]), pG],
+        webgl1: [...cG("g1", TG("WebGLRenderingContext"), aG), pG]
       };
-    let nL = [];
-    const DL = new WeakMap;
+    let mG = [];
+    const DG = new WeakMap;
 
-    function OL(II, LI) {
-      const eI = NI();
+    function CG(VV, GV) {
+      const FV = JV();
       try {
-        OI(yL, DL, [II, LI])
+        CV(XG, DG, [VV, GV])
       } finally {
-        ZI(eI)
+        EV(FV)
       }
     }
 
-    function ML(II) {
+    function UG(VV) {
       try {
-        const LI = ye(II),
-          eI = OI(uL, DL, [LI]);
-        return oL(eI, II) ? NL(II, !0) : `${NL(II,!1)}${oI(eI??LI)}`
+        const GV = XF(VV),
+          FV = CV(dG, DG, [GV]);
+        return QG(FV, VV) ? JG(VV, !0) : `${JG(VV,!1)}${QV(FV??GV)}`
       } catch {
-        return `${NL(II,!1)}${oI(void 0)}`
+        return `${JG(VV,!1)}${QV(void 0)}`
       }
     }
 
-    function NL(II, LI) {
+    function JG(VV, GV) {
       let {
-        code: eI,
-        key: AI
-      } = II;
-      return `wh:${eI}${LI?"-dbg":""}:${AI}`
+        code: FV,
+        key: kV
+      } = VV;
+      return `wh:${FV}${GV?"-dbg":""}:${kV}`
     }
 
-    function ZL(II) {
-      return Object.values(lL).flatMap((LI => LI.map((LI => NL(LI, II)))))
+    function EG(VV) {
+      return Object.values(BG).flatMap((GV => GV.map((GV => JG(GV, VV)))))
     }
-    const jL = new Set(ZL(!0)),
-      QL = new Set([...ZL(!1), ...jL]),
-      iL = NL(WL, !1);
+    const uG = new Set(EG(!0)),
+      rG = new Set([...EG(!1), ...uG]),
+      ZG = JG(pG, !1);
 
-    function VL(II) {
-      nL = lL[II]
-    }
-
-    function EL(II) {
-      return OI(GL, QL, [II])
+    function WG(VV) {
+      mG = BG[VV]
     }
 
-    function xL(II) {
-      return new Set(mL.filter((LI => LI.tier === II)).map((II => `wh:${II.code}`)))
-    }
-    const YL = xL("punished"),
-      rL = !1,
-      RL = new Set(IL.c),
-      qL = xL("weighted");
-
-    function tL(II) {
-      return OI(GL, qL, [II])
+    function vG(VV) {
+      return CV(IG, rG, [VV])
     }
 
-    function gL(II) {
-      return OI(GL, RL, [II])
+    function SG(VV) {
+      return new Set(AG.filter((GV => GV.tier === VV)).map((VV => `wh:${VV.code}`)))
+    }
+    const PG = SG("punished"),
+      HG = !1,
+      nG = new Set(VG.d),
+      xG = SG("weighted");
+
+    function sG(VV) {
+      return CV(IG, xG, [VV])
     }
 
-    function PL(II) {
-      return XL(II) || OI(GL, YL, [II])
+    function NG(VV) {
+      return CV(IG, nG, [VV])
     }
 
-    function bL(II) {
-      const LI = NI();
+    function zG(VV) {
+      return iG(VV) || CV(IG, PG, [VV])
+    }
+
+    function bG(VV) {
+      const GV = JV();
       try {
-        return XL(II) || rL && PL(II)
+        return iG(VV) || HG && zG(VV)
       } finally {
-        ZI(LI)
+        EV(GV)
       }
     }
 
-    function kL(II, LI) {
+    function hG(VV, GV) {
       let {
-        isGetter: eI
-      } = LI;
-      const AI = KL(II, eI ? "get" : "value");
-      return void 0 === AI ? void 0 : AI.value
+        isGetter: FV
+      } = GV;
+      const kV = fG(VV, FV ? "get" : "value");
+      return void 0 === kV ? void 0 : kV.value
     }
 
-    function oL(II, LI) {
+    function QG(VV, GV) {
       let {
-        isConstructor: eI,
-        native: AI
-      } = LI;
-      return "function" === typeof II && (!(!eI && OI(fL, II, ["prototype"])) && null !== OI(SL, AI, [OI(aL, II, [])]))
+        isConstructor: FV,
+        native: kV
+      } = GV;
+      return "function" === typeof VV && (!(!FV && CV(yG, VV, ["prototype"])) && null !== CV(KG, kV, [CV(lG, VV, [])]))
     }
 
-    function Ie(II, LI) {
-      return oL(II, JL("", (() => {}), LI, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function VF(VV, GV) {
+      return QG(VV, eG("", (() => {}), GV, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let Le = null,
-      ee = null;
-    const Ae = {
+    let GF = null,
+      FF = null;
+    const kF = {
       __proto__: null
     };
-    let Xe = 0,
-      ae = null;
-    const Ke = 24,
-      Se = 2e4;
+    let iF = 0,
+      lF = null;
+    const fF = 24,
+      KF = 2e4;
 
-    function fe() {
+    function yF() {
       try {
-        return globalThis.WebAssembly === cL
+        return globalThis.WebAssembly === RG
       } catch {
         return !1
       }
     }
 
-    function Ge(II) {
+    function IF(VV) {
       try {
-        return function(II) {
+        return function(VV) {
           const {
-            holder: LI,
-            key: eI,
-            onNamespace: AI,
-            inSecureContext: XI
-          } = II, aI = LI(), KI = wL(aI, eI);
-          if (!KI) return !(XI && !0 === globalThis.isSecureContext);
-          const SI = kL(KI, II);
-          if (!oL(SI, II)) return !1;
-          if (AI) {
-            const LI = globalThis.WebAssembly;
-            if (LI !== aI && null !== LI && ("object" === typeof LI || "function" === typeof LI)) {
-              const AI = TL(LI, eI);
-              return AI === SI || void 0 === AI || oL(AI, II)
+            holder: GV,
+            key: FV,
+            onNamespace: kV,
+            inSecureContext: iV
+          } = VV, lV = GV(), fV = qG(lV, FV);
+          if (!fV) return !(iV && !0 === globalThis.isSecureContext);
+          const KV = hG(fV, VV);
+          if (!QG(KV, VV)) return !1;
+          if (kV) {
+            const GV = globalThis.WebAssembly;
+            if (GV !== lV && null !== GV && ("object" === typeof GV || "function" === typeof GV)) {
+              const kV = MG(GV, FV);
+              return kV === KV || void 0 === kV || QG(kV, VV)
             }
           }
           return !0
-        }(II)
+        }(VV)
       } catch {
         return !1
       }
     }
 
-    function ue(II) {
-      const LI = `wh:${II.code}`;
-      if ("punished" === II.tier) return LI;
+    function dF(VV) {
+      const GV = `wh:${VV.code}`;
+      if ("punished" === VV.tier) return GV;
       try {
-        return `${LI}${oI(ye(II))}`
+        return `${GV}${QV(XF(VV))}`
       } catch {
-        return `${LI}${oI(void 0)}`
+        return `${GV}${QV(void 0)}`
       }
     }
 
-    function ye(II) {
-      const LI = wL(II.holder(), II.key),
-        eI = void 0 === LI ? void 0 : kL(LI, II);
-      return II.onNamespace && !fe() && oL(eI, II) ? TL(globalThis.WebAssembly, II.key) : eI
+    function XF(VV) {
+      const GV = qG(VV.holder(), VV.key),
+        FV = void 0 === GV ? void 0 : hG(GV, VV);
+      return VV.onNamespace && !yF() && QG(FV, VV) ? MG(globalThis.WebAssembly, VV.key) : FV
     }
 
-    function Te(II) {
-      if (PL(II)) return 5;
-      const LI = function(II) {
-        const LI = OI(VI, bI, [II]);
-        return null === LI ? II : LI[1]
-      }(II);
-      return tL(LI) ? 4 : gL(II) ? 3 : EL(LI) ? function(II) {
-        return OI(GL, jL, [II])
-      }(LI) ? -1 : LI === iL ? 0 : 1 : 2
+    function MF(VV) {
+      if (zG(VV)) return 5;
+      const GV = function(VV) {
+        const GV = CV(WV, bV, [VV]);
+        return null === GV ? VV : GV[1]
+      }(VV);
+      return sG(GV) ? 4 : NG(VV) ? 3 : vG(GV) ? function(VV) {
+        return CV(IG, uG, [VV])
+      }(GV) ? -1 : GV === ZG ? 0 : 1 : 2
     }
 
-    function He() {
-      const II = function() {
-        const II = MI();
-        return wI === hI || wI === pI ? (OI = DI, nI = FI) : OI = KI, II
+    function LF() {
+      const VV = function() {
+        const VV = UV();
+        return qV === YV || qV === wV ? (CV = DV, mV = aV) : CV = fV, VV
       }();
       try {
-        if (null === Le || !PL(Le)) {
-          const II = function() {
-            if (void 0 === cL) return null;
-            let II = fe() ? null : "wh:wa";
-            const LI = LI => {
-              null !== LI && (null === II || Te(LI) > Te(II)) && (II = LI)
+        if (null === GF || !zG(GF)) {
+          const VV = function() {
+            if (void 0 === RG) return null;
+            let VV = yF() ? null : "wh:wa";
+            const GV = GV => {
+              null !== GV && (null === VV || MF(GV) > MF(VV)) && (VV = GV)
             };
-            for (let eI = 0; eI < mL.length; eI++) {
-              const II = mL[eI];
-              void 0 === II || Ge(II) || LI(ue(II))
+            for (let FV = 0; FV < AG.length; FV++) {
+              const VV = AG[FV];
+              void 0 === VV || IF(VV) || GV(dF(VV))
             }
-            LI((0, IL.h)());
-            for (let eI = 0; eI < nL.length; eI++) {
-              const II = nL[eI];
-              void 0 === II || Ge(II) || LI(ML(II))
+            GV((0, VG.p)());
+            for (let FV = 0; FV < mG.length; FV++) {
+              const VV = mG[FV];
+              void 0 === VV || IF(VV) || GV(UG(VV))
             }
-            return II
+            return VV
           }();
-          (null === Le || null !== II && Te(II) > Te(Le)) && (Le = II)
+          (null === GF || null !== VV && MF(VV) > MF(GF)) && (GF = VV)
         }
       } finally {
-        ZI(II)
+        EV(VV)
       }
     }
 
-    function ve(II, LI) {
-      if ("load" === LI) return void(ee ??= LL(II, LI));
-      const eI = LL(II, LI);
-      for (let AI = 0; AI < Xe; AI++)
-        if (Ae[AI] === eI) return;
-      Xe < Ke && (Ae[Xe++] = eI)
+    function jF(VV, GV) {
+      if ("load" === GV) return void(FF ??= GG(VV, GV));
+      const FV = GG(VV, GV);
+      for (let kV = 0; kV < iF; kV++)
+        if (kF[kV] === FV) return;
+      iF < fF && (kF[iF++] = FV)
     }
 
-    function ce() {
-      let II = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== ee) return ee;
-      if (II && He(), null !== Le) return Le;
-      if (void 0 === cL) return "wn:unsupported";
-      const LI = (0, AI.m)();
-      return null === LI ? function(II) {
-        if (0 === Xe) return null;
-        if (II || null === ae) {
-          let II = 0;
+    function RF() {
+      let VV = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== FF) return FF;
+      if (VV && LF(), null !== GF) return GF;
+      if (void 0 === RG) return "wn:unsupported";
+      const GV = (0, kV.s)();
+      return null === GV ? function(VV) {
+        if (0 === iF) return null;
+        if (VV || null === lF) {
+          let VV = 0;
           try {
-            II = (vL() / Se | 0) % Xe
+            VV = (jG() / KF | 0) % iF
           } catch {}
-          ae = Ae[II] ?? Ae[0]
+          lF = kF[VV] ?? kF[0]
         }
-        return ae
-      }(II) : `wn:${LI}`
+        return lF
+      }(VV) : `wn:${GV}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

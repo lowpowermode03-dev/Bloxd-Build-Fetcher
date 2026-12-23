@@ -1,311 +1,353 @@
 export const id = 17;
 export const ids = [17];
 export const modules = {
-  39228: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => KI
-    });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(1336);
+  65449: (VV, GV, FV) => {
+    var kV = {
+      "./breach-zero-uncaught.webp": 65452,
+      "./breach-zero.webp": 65461,
+      "./brood-father-uncaught.webp": 65467,
+      "./brood-father.webp": 65472,
+      "./carousel-uncaught.webp": 65476,
+      "./carousel.webp": 65478,
+      "./deadlock-uncaught.webp": 65484,
+      "./deadlock.webp": 65489,
+      "./doom-warlord-uncaught.webp": 65497,
+      "./doom-warlord.webp": 65505,
+      "./frost-revenant-uncaught.webp": 65512,
+      "./frost-revenant.webp": 65517,
+      "./hollow-choir-uncaught.webp": 65522,
+      "./hollow-choir.webp": 65524,
+      "./magma-warden-uncaught.webp": 65531,
+      "./magma-warden.webp": 65538,
+      "./patient-zero-uncaught.webp": 65544,
+      "./patient-zero.webp": 65550,
+      "./siege-engine-uncaught.webp": 65556,
+      "./siege-engine.webp": 65565,
+      "./warp-stalker-uncaught.webp": 65573,
+      "./warp-stalker.webp": 65577
+    };
 
-    function KI(II) {
+    function iV(VV) {
+      var GV = lV(VV);
+      return FV(GV)
+    }
+
+    function lV(VV) {
+      if (!FV.o(kV, VV)) {
+        var GV = new Error("Cannot find module '" + VV + "'");
+        throw GV.code = "MODULE_NOT_FOUND", GV
+      }
+      return kV[VV]
+    }
+    iV.keys = function() {
+      return Object.keys(kV)
+    }, iV.resolve = lV, VV.exports = iV, iV.id = 65449
+  },
+  39297: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV
+    });
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(1444);
+
+    function fV(VV) {
       let {
-        owned: LI,
-        total: eI
-      } = II;
-      return eI <= 1 ? null : (0, aI.jsx)("span", {
+        owned: GV,
+        total: FV
+      } = VV;
+      return FV <= 1 ? null : (0, lV.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: eI
-        }, ((II, eI) => (0, aI.jsx)("span", {
-          className: XI()("TierPip", {
-            Filled: eI < LI
+          length: FV
+        }, ((VV, FV) => (0, lV.jsx)("span", {
+          className: iV()("TierPip", {
+            Filled: FV < GV
           })
-        }, eI)))
+        }, FV)))
       })
     }
   },
-  38957: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => mI,
-      i: () => CI,
-      m: () => wI,
-      o: () => vI
+  39026: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => AV,
+      h: () => tV,
+      i: () => qV,
+      k: () => jV
     });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(73),
-      KI = eI(97),
-      SI = eI(1750),
-      fI = eI(1853),
-      GI = eI(1745),
-      uI = eI(1543),
-      yI = eI(1438),
-      TI = eI(38961),
-      HI = eI(1336);
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(89),
+      KV = FV(1880),
+      yV = FV(1979),
+      IV = FV(1878),
+      dV = FV(1664),
+      XV = FV(1565),
+      MV = FV(39031),
+      LV = FV(1444);
 
-    function vI(II) {
-      const [LI, eI] = (0, aI.useState)((() => (0, TI.m)(II)));
-      return (0, aI.useEffect)((() => (eI((0, TI.m)(II)), (0, TI.F)((() => {
-        eI((0, TI.m)(II))
-      })))), [II]), LI
+    function jV(VV) {
+      const [GV, FV] = (0, lV.useState)((() => (0, MV.r)(VV)));
+      return (0, lV.useEffect)((() => (FV((0, MV.r)(VV)), (0, MV.Q)((() => {
+        FV((0, MV.r)(VV))
+      })))), [VV]), GV
     }
 
-    function cI(II, LI) {
-      "function" === typeof II ? II(LI) : II && (II.current = LI)
+    function RV(VV, GV) {
+      "function" === typeof VV ? VV(GV) : VV && (VV.current = GV)
     }
 
-    function JI(II) {
+    function eV(VV) {
       let {
-        tutorial: LI,
-        step: eI,
-        enabled: AI = !0
-      } = II;
-      const XI = vI(LI);
-      return AI && XI === eI
+        tutorial: GV,
+        step: FV,
+        enabled: kV = !0
+      } = VV;
+      const iV = jV(GV);
+      return kV && iV === FV
     }
 
-    function BI(II, LI) {
-      const eI = (0, TI.o)(II),
-        AI = eI.indexOf(LI);
-      return !eI.slice(AI + 1).some((LI => (0, TI.t)(II, LI)))
+    function gV(VV, GV) {
+      const FV = (0, MV.u)(VV),
+        kV = FV.indexOf(GV);
+      return !FV.slice(kV + 1).some((GV => (0, MV.D)(VV, GV)))
     }
 
-    function hI(II, LI, eI, AI) {
+    function YV(VV, GV, FV, kV) {
       let {
-        tutorial: XI,
-        step: aI,
-        waitForClick: KI = !1,
-        onPrevious: SI
-      } = II;
-      const fI = LI && (0, TI.r)(XI, aI),
-        GI = LI && !BI(XI, aI),
-        yI = KI ? AI : eI;
-      let HI = null;
-      fI ? HI = () => {
-        null === SI || void 0 === SI || SI(), (0, TI.p)(XI, aI)
-      } : GI && (HI = () => {
-        (0, TI.l)(XI)
-      }), (0, uI.p)("popup", null !== yI && void 0 !== yI ? yI : eI, HI, LI && null !== yI, null, fI ? void 0 : "controller:menusSkipTutorial")
+        tutorial: iV,
+        step: lV,
+        waitForClick: fV = !1,
+        onPrevious: KV
+      } = VV;
+      const yV = GV && (0, MV.z)(iV, lV),
+        IV = GV && !gV(iV, lV),
+        XV = fV ? kV : FV;
+      let LV = null;
+      yV ? LV = () => {
+        null === KV || void 0 === KV || KV(), (0, MV.w)(iV, lV)
+      } : IV && (LV = () => {
+        (0, MV.n)(iV)
+      }), (0, dV.v)("popup", null !== XV && void 0 !== XV ? XV : FV, LV, GV && null !== XV, null, yV ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function pI(II) {
+    function wV(VV) {
       let {
-        tutorial: LI,
-        step: eI,
-        text: AI,
-        waitForClick: XI = !1,
-        onPrevious: aI
-      } = II;
+        tutorial: GV,
+        step: FV,
+        text: kV,
+        waitForClick: iV = !1,
+        onPrevious: lV
+      } = VV;
       const {
-        t: KI
-      } = (0, yI.C)(), SI = BI(LI, eI);
-      return (0, HI.jsxs)(HI.Fragment, {
-        children: [(0, HI.jsx)("div", {
+        t: fV
+      } = (0, XV.D)(), KV = gV(GV, FV);
+      return (0, LV.jsxs)(LV.Fragment, {
+        children: [(0, LV.jsx)("div", {
           className: "TutorialStepText",
-          children: AI
-        }), (0, HI.jsxs)("div", {
+          children: kV
+        }), (0, LV.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, TI.r)(LI, eI) && (0, HI.jsx)(fI.g, {
+          children: [(0, MV.z)(GV, FV) && (0, LV.jsx)(yV.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === aI || void 0 === aI || aI(), (0, TI.p)(LI, eI)
+              null === lV || void 0 === lV || lV(), (0, MV.w)(GV, FV)
             },
-            children: KI("tutorial:back")
-          }), !XI && (0, HI.jsx)(fI.f, {
+            children: fV("tutorial:back")
+          }), !iV && (0, LV.jsx)(yV.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, TI.f)(eI)
+              (0, MV.i)(FV)
             },
             padDefaultFocus: !0,
-            children: KI(SI ? "tutorial:done" : "tutorial:next")
-          }), !SI && (0, HI.jsx)(fI.g, {
+            children: fV(KV ? "tutorial:done" : "tutorial:next")
+          }), !KV && (0, LV.jsx)(yV.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, TI.l)(LI)
+              (0, MV.n)(GV)
             },
-            children: KI("tutorial:skip")
+            children: fV("tutorial:skip")
           })]
         })]
       })
     }
-    const zI = 6;
+    const oV = 6;
 
-    function dI(II) {
+    function OV(VV) {
       let {
-        rect: LI,
-        margin: eI
-      } = II;
-      const AI = Math.max(0, LI.top - eI),
-        XI = LI.bottom + eI,
-        aI = Math.max(0, LI.left - eI),
-        KI = LI.right + eI;
-      return (0, HI.jsxs)(HI.Fragment, {
-        children: [(0, HI.jsx)("div", {
+        rect: GV,
+        margin: FV
+      } = VV;
+      const kV = Math.max(0, GV.top - FV),
+        iV = GV.bottom + FV,
+        lV = Math.max(0, GV.left - FV),
+        fV = GV.right + FV;
+      return (0, LV.jsxs)(LV.Fragment, {
+        children: [(0, LV.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: AI
+            height: kV
           }
-        }), (0, HI.jsx)("div", {
+        }), (0, LV.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: XI,
+            top: iV,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, HI.jsx)("div", {
+        }), (0, LV.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: AI,
+            top: kV,
             left: 0,
-            width: aI,
-            height: XI - AI
+            width: lV,
+            height: iV - kV
           }
-        }), (0, HI.jsx)("div", {
+        }), (0, LV.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: AI,
-            left: KI,
+            top: kV,
+            left: fV,
             right: 0,
-            height: XI - AI
+            height: iV - kV
           }
         })]
       })
     }
 
-    function CI(II) {
+    function tV(VV) {
       let {
-        target: LI,
-        placement: eI,
-        boxRef: AI,
-        className: fI,
-        spotlight: uI = !0,
-        spotlightMargin: yI = zI,
-        children: TI
-      } = II;
+        target: GV,
+        placement: FV,
+        boxRef: kV,
+        className: yV,
+        spotlight: dV = !0,
+        spotlightMargin: XV = oV,
+        children: MV
+      } = VV;
       const {
-        getArrowProps: vI,
-        getTooltipProps: cI,
-        setTooltipRef: JI,
-        setTriggerRef: BI,
-        update: hI
-      } = (0, SI.e)({
-        placement: eI,
+        getArrowProps: jV,
+        getTooltipProps: RV,
+        setTooltipRef: eV,
+        setTriggerRef: gV,
+        update: YV
+      } = (0, KV.c)({
+        placement: FV,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, yI]
+        offset: [0, XV]
       });
-      (0, aI.useLayoutEffect)((() => {
-        BI(LI)
-      }), [LI, BI]);
-      const pI = function(II, LI) {
-        const [eI, AI] = (0, aI.useState)(null);
-        return (0, aI.useEffect)((() => {
-          if (!LI || !II) return void AI(null);
-          let eI = 0,
-            XI = null;
-          const aI = () => {
-            const LI = II.getBoundingClientRect();
-            XI && LI.left === XI.left && LI.top === XI.top && LI.width === XI.width && LI.height === XI.height || (XI = LI, AI(LI)), eI = requestAnimationFrame(aI)
+      (0, lV.useLayoutEffect)((() => {
+        gV(GV)
+      }), [GV, gV]);
+      const wV = function(VV, GV) {
+        const [FV, kV] = (0, lV.useState)(null);
+        return (0, lV.useEffect)((() => {
+          if (!GV || !VV) return void kV(null);
+          let FV = 0,
+            iV = null;
+          const lV = () => {
+            const GV = VV.getBoundingClientRect();
+            iV && GV.left === iV.left && GV.top === iV.top && GV.width === iV.width && GV.height === iV.height || (iV = GV, kV(GV)), FV = requestAnimationFrame(lV)
           };
-          return aI(), () => {
-            cancelAnimationFrame(eI)
+          return lV(), () => {
+            cancelAnimationFrame(FV)
           }
-        }), [II, LI]), eI
-      }(LI, uI);
-      (0, aI.useEffect)((() => {
-        null === hI || void 0 === hI || hI()
-      }), [pI, hI]), (0, aI.useEffect)((() => {
-        if (uI || !LI || !hI) return;
-        const II = new ResizeObserver((() => {
-          hI()
+        }), [VV, GV]), FV
+      }(GV, dV);
+      (0, lV.useEffect)((() => {
+        null === YV || void 0 === YV || YV()
+      }), [wV, YV]), (0, lV.useEffect)((() => {
+        if (dV || !GV || !YV) return;
+        const VV = new ResizeObserver((() => {
+          YV()
         }));
-        return II.observe(LI), LI.parentElement && II.observe(LI.parentElement), () => {
-          II.disconnect()
+        return VV.observe(GV), GV.parentElement && VV.observe(GV.parentElement), () => {
+          VV.disconnect()
         }
-      }), [LI, uI, hI]), (0, aI.useEffect)((() => {
-        uI && (null === LI || void 0 === LI || LI.scrollIntoView({
+      }), [GV, dV, YV]), (0, lV.useEffect)((() => {
+        dV && (null === GV || void 0 === GV || GV.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [LI, uI]);
-      const CI = (0, aI.useCallback)((II => {
-        JI(II), AI && (AI.current = II)
-      }), [JI, AI]);
-      return (0, KI.createPortal)((0, HI.jsxs)(HI.Fragment, {
-        children: [pI && (0, HI.jsx)(dI, {
-          rect: pI,
-          margin: yI
-        }), (0, HI.jsxs)("div", {
-          ref: CI,
-          ...cI({
-            className: XI()("tooltip-container SmallTextLight TutorialStep", fI)
+      }), [GV, dV]);
+      const tV = (0, lV.useCallback)((VV => {
+        eV(VV), kV && (kV.current = VV)
+      }), [eV, kV]);
+      return (0, fV.createPortal)((0, LV.jsxs)(LV.Fragment, {
+        children: [wV && (0, LV.jsx)(OV, {
+          rect: wV,
+          margin: XV
+        }), (0, LV.jsxs)("div", {
+          ref: tV,
+          ...RV({
+            className: iV()("tooltip-container SmallTextLight TutorialStep", yV)
           }),
-          children: [TI, (0, HI.jsx)("div", {
-            ...vI({
+          children: [MV, (0, LV.jsx)("div", {
+            ...jV({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, GI.h)())
+      }), (0, IV.n)())
     }
-    const wI = (0, aI.forwardRef)((function(II, LI) {
+    const qV = (0, lV.forwardRef)((function(VV, GV) {
       let {
-        placement: eI = "right",
-        children: AI,
-        ...XI
-      } = II;
-      const KI = JI(XI),
-        SI = (0, aI.useRef)(null),
-        fI = (0, aI.useRef)(null);
-      hI(XI, KI, SI, fI);
-      const [GI, uI] = (0, aI.useState)(null), yI = AI.ref, TI = (0, aI.useCallback)((II => {
-        fI.current = II, uI(II), cI(LI, II), cI(yI, II)
-      }), [LI, yI]);
-      return (0, HI.jsxs)(HI.Fragment, {
-        children: [(0, aI.cloneElement)(AI, {
-          ref: TI
-        }), KI && (0, HI.jsx)(CI, {
-          target: GI,
-          placement: eI,
-          boxRef: SI,
-          children: (0, HI.jsx)(pI, {
-            ...XI
+        placement: FV = "right",
+        children: kV,
+        ...iV
+      } = VV;
+      const fV = eV(iV),
+        KV = (0, lV.useRef)(null),
+        yV = (0, lV.useRef)(null);
+      YV(iV, fV, KV, yV);
+      const [IV, dV] = (0, lV.useState)(null), XV = kV.ref, MV = (0, lV.useCallback)((VV => {
+        yV.current = VV, dV(VV), RV(GV, VV), RV(XV, VV)
+      }), [GV, XV]);
+      return (0, LV.jsxs)(LV.Fragment, {
+        children: [(0, lV.cloneElement)(kV, {
+          ref: MV
+        }), fV && (0, LV.jsx)(tV, {
+          target: IV,
+          placement: FV,
+          boxRef: KV,
+          children: (0, LV.jsx)(wV, {
+            ...iV
           })
         })]
       })
     }));
 
-    function mI(II) {
-      const LI = JI(II),
-        eI = (0, aI.useRef)(null);
-      return hI(II, LI, eI, null), LI ? (0, KI.createPortal)((0, HI.jsx)("div", {
+    function AV(VV) {
+      const GV = eV(VV),
+        FV = (0, lV.useRef)(null);
+      return YV(VV, GV, FV, null), GV ? (0, fV.createPortal)((0, LV.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, HI.jsx)("div", {
-          ref: eI,
+        children: (0, LV.jsx)("div", {
+          ref: FV,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, HI.jsx)(pI, {
-            ...II
+          children: (0, LV.jsx)(wV, {
+            ...VV
           })
         })
-      }), (0, GI.h)()) : null
+      }), (0, IV.n)()) : null
     }
   },
-  65792: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => AI
+  65581: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => kV
     });
-    class AI {
-      constructor(II, LI, eI) {
-        this.zy = II, this.beforeOpen = LI, this.afterClose = eI, this.open = !1, this.Av = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.Av && (this.open = !0, this.beforeOpen(this), this.emit())
+    class kV {
+      constructor(VV, GV, FV) {
+        this.wX = VV, this.beforeOpen = GV, this.afterClose = FV, this.open = !1, this.jj = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.jj && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -318,234 +360,234 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(II) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(II)
+      closePanel(VV) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(VV)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.Av = !0
+        this.open = !1, this.emit(), this.jj = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.Av || (this.snapshot = this.buildSnapshot(), this.zy(this.snapshot))
+        this.jj || (this.snapshot = this.buildSnapshot(), this.wX(this.snapshot))
       }
     }
   },
-  65648: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      default: () => ue
+  65442: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => dF
     });
-    var AI = eI(73);
-    var XI = eI(26),
-      aI = eI(2700),
-      KI = eI(29),
-      SI = eI(4155),
-      fI = eI(1309),
-      GI = eI.n(fI),
-      uI = eI(1840),
-      yI = eI(1438),
-      TI = eI(6828),
-      HI = eI(1871),
-      vI = eI(1853),
-      cI = eI(2706),
-      JI = eI(1745),
-      BI = eI(2492),
-      hI = eI(2593),
-      pI = eI(162);
-    const zI = eI(65654),
-      dI = Object.fromEntries(zI.keys().map((II => [II.replace(/^\.\/(.*)\.webp$/, "$1"), zI(II)]))),
-      CI = new Set;
+    var kV = FV(76);
+    var iV = FV(21),
+      lV = FV(2803),
+      fV = FV(27),
+      KV = FV(4327),
+      yV = FV(1414),
+      IV = FV.n(yV),
+      dV = FV(1966),
+      XV = FV(1565),
+      MV = FV(7017),
+      LV = FV(1990),
+      jV = FV(1979),
+      RV = FV(2812),
+      eV = FV(1878),
+      gV = FV(2605),
+      YV = FV(2696),
+      wV = FV(162);
+    const oV = FV(65449),
+      OV = Object.fromEntries(oV.keys().map((VV => [VV.replace(/^\.\/(.*)\.webp$/, "$1"), oV(VV)]))),
+      tV = new Set;
 
-    function wI(II, LI) {
-      const eI = LI ? II : `${II}-uncaught`,
-        AI = (0, pI.b)(dI, eI);
-      return void 0 !== AI || CI.has(eI) || (CI.add(eI), console.warn(`Containment Breach has no mugshot ${eI}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), AI
+    function qV(VV, GV) {
+      const FV = GV ? VV : `${VV}-uncaught`,
+        kV = (0, wV.d)(OV, FV);
+      return void 0 !== kV || tV.has(FV) || (tV.add(FV), console.warn(`Containment Breach has no mugshot ${FV}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), kV
     }
-    var mI = eI(1336);
-    const UI = "containmentBreach",
-      sI = "Gold Coin";
+    var AV = FV(1444);
+    const TV = "containmentBreach",
+      cV = "Gold Coin";
 
-    function WI(II) {
+    function pV(VV) {
       let {
-        open: LI,
-        onDismiss: eI,
-        title: AI,
-        className: XI,
-        decor: aI,
-        headerExtra: KI,
-        status: SI,
-        statusRefused: fI = !1,
-        children: uI
-      } = II;
-      const yI = `${XI}Title`;
-      return (0, mI.jsx)(TI.b, {
-        show: LI,
-        close: eI,
+        open: GV,
+        onDismiss: FV,
+        title: kV,
+        className: iV,
+        decor: lV,
+        headerExtra: fV,
+        status: KV,
+        statusRefused: yV = !1,
+        children: dV
+      } = VV;
+      const XV = `${iV}Title`;
+      return (0, AV.jsx)(MV.d, {
+        show: GV,
+        close: FV,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, mI.jsxs)("section", {
-          className: GI()("ContainmentBoardPanel", XI),
+        children: (0, AV.jsxs)("section", {
+          className: IV()("ContainmentBoardPanel", iV),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": yI,
-          children: [aI && (0, mI.jsx)("div", {
+          "aria-labelledby": XV,
+          children: [lV && (0, AV.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: aI
-          }), (0, mI.jsxs)("header", {
+            children: lV
+          }), (0, AV.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, mI.jsx)("h2", {
-              id: yI,
+            children: [(0, AV.jsx)("h2", {
+              id: XV,
               className: "VisuallyHidden",
-              children: AI
-            }), KI, (0, mI.jsx)(vI.i, {
-              onClick: eI
+              children: kV
+            }), fV, (0, AV.jsx)(jV.g, {
+              onClick: FV
             })]
-          }), (0, mI.jsx)("div", {
+          }), (0, AV.jsx)("div", {
             className: "BoardBody",
-            children: uI
-          }), void 0 !== SI && (0, mI.jsx)("footer", {
-            className: GI()("BoardStatus", {
-              Refused: fI
+            children: dV
+          }), void 0 !== KV && (0, AV.jsx)("footer", {
+            className: IV()("BoardStatus", {
+              Refused: yV
             }),
-            children: SI
+            children: KV
           })]
         })
       })
     }
 
-    function FI(II) {
+    function aV(VV) {
       let {
-        itemName: LI
-      } = II;
-      return (0, mI.jsx)(cI.b, {
-        itemName: LI,
+        itemName: GV
+      } = VV;
+      return (0, AV.jsx)(RV.e, {
+        itemName: GV,
         amount: 0
       })
     }
 
-    function lI(II) {
+    function BV(VV) {
       let {
-        anomalyId: LI,
-        caught: eI
-      } = II;
-      const XI = (0, AI.useRef)(null);
-      return (0, HI.e)(XI, !eI), (0, mI.jsx)("span", {
-        ref: XI,
-        className: GI()("BoardMugshot", {
-          Uncaught: !eI
+        anomalyId: GV,
+        caught: FV
+      } = VV;
+      const iV = (0, kV.useRef)(null);
+      return (0, LV.d)(iV, !FV), (0, AV.jsx)("span", {
+        ref: iV,
+        className: IV()("BoardMugshot", {
+          Uncaught: !FV
         }),
-        children: (0, mI.jsx)("img", {
-          src: wI(LI, eI),
+        children: (0, AV.jsx)("img", {
+          src: qV(GV, FV),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function nI(II) {
+    function mV(VV) {
       let {
-        itemName: LI,
-        amount: eI,
-        held: AI,
-        inTile: XI = !1
-      } = II;
-      return (0, mI.jsx)(JI.c, {
+        itemName: GV,
+        amount: FV,
+        held: kV,
+        inTile: iV = !1
+      } = VV;
+      return (0, AV.jsx)(eV.i, {
         delayShow: 200,
-        hoverOnly: XI,
+        hoverOnly: iV,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, mI.jsx)(OI, {
-          itemName: LI,
-          amount: eI,
-          held: AI
+        tooltipInner: (0, AV.jsx)(CV, {
+          itemName: GV,
+          amount: FV,
+          held: kV
         }),
-        children: (0, mI.jsxs)("span", {
-          className: GI()("BoardChip", {
-            Short: void 0 !== AI && AI < eI
+        children: (0, AV.jsxs)("span", {
+          className: IV()("BoardChip", {
+            Short: void 0 !== kV && kV < FV
           }),
-          children: [(0, mI.jsx)("span", {
+          children: [(0, AV.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, mI.jsx)(FI, {
-              itemName: LI
+            children: (0, AV.jsx)(aV, {
+              itemName: GV
             })
-          }), eI.toLocaleString()]
+          }), FV.toLocaleString()]
         })
       })
     }
-    const DI = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const DV = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function OI(II) {
-      var LI;
+    function CV(VV) {
+      var GV;
       let {
-        itemName: eI,
-        amount: AI,
-        held: XI
-      } = II;
+        itemName: FV,
+        amount: kV,
+        held: iV
+      } = VV;
       const {
-        t: aI
-      } = (0, yI.C)(), KI = (0, hI.i)("itemInfo", (II => II[eI])), {
-        lore: SI,
-        droppedBy: fI
-      } = function(II) {
-        if ("string" !== typeof II) return {
-          lore: II,
+        t: lV
+      } = (0, XV.D)(), fV = (0, YV.g)("itemInfo", (VV => VV[FV])), {
+        lore: KV,
+        droppedBy: yV
+      } = function(VV) {
+        if ("string" !== typeof VV) return {
+          lore: VV,
           droppedBy: null
         };
-        const LI = DI.exec(II);
-        return null === LI ? {
-          lore: II,
+        const GV = DV.exec(VV);
+        return null === GV ? {
+          lore: VV,
           droppedBy: null
         } : {
-          lore: "" === LI[1] ? void 0 : LI[1],
-          droppedBy: LI[2]
+          lore: "" === GV[1] ? void 0 : GV[1],
+          droppedBy: GV[2]
         }
-      }(null === KI || void 0 === KI ? void 0 : KI.description);
-      return (0, mI.jsxs)("div", {
+      }(null === fV || void 0 === fV ? void 0 : fV.description);
+      return (0, AV.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, mI.jsxs)("div", {
+        children: [(0, AV.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, mI.jsx)("span", {
+          children: [(0, AV.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, mI.jsx)(FI, {
-              itemName: eI
+            children: (0, AV.jsx)(aV, {
+              itemName: FV
             })
-          }), (0, mI.jsx)(BI.b, {
-            text: null !== (LI = null === KI || void 0 === KI ? void 0 : KI.displayName) && void 0 !== LI ? LI : eI,
+          }), (0, AV.jsx)(gV.c, {
+            text: null !== (GV = null === fV || void 0 === fV ? void 0 : fV.displayName) && void 0 !== GV ? GV : FV,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== SI || null !== fI) && (0, mI.jsxs)("div", {
+        }), (void 0 !== KV || null !== yV) && (0, AV.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== SI && (0, mI.jsx)(BI.b, {
-            text: SI,
+          children: [void 0 !== KV && (0, AV.jsx)(gV.c, {
+            text: KV,
             className: "BoardChipTooltipDescription"
-          }), null !== fI && (0, mI.jsxs)("span", {
+          }), null !== yV && (0, AV.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, mI.jsx)("span", {
+            children: [(0, AV.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: aI(`${UI}:chipDroppedBy`)
-            }), fI]
+              children: lV(`${TV}:chipDroppedBy`)
+            }), yV]
           })]
-        }), void 0 !== XI && (0, mI.jsxs)("div", {
-          className: GI()("BoardChipTooltipHeld", {
-            Short: XI < AI
+        }), void 0 !== iV && (0, AV.jsxs)("div", {
+          className: IV()("BoardChipTooltipHeld", {
+            Short: iV < kV
           }),
-          children: [(0, mI.jsx)("span", {
+          children: [(0, AV.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: aI(`${UI}:chipYouHave`)
-          }), (0, mI.jsxs)("span", {
+            children: lV(`${TV}:chipYouHave`)
+          }), (0, AV.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, mI.jsx)("span", {
+            children: [(0, AV.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: XI.toLocaleString()
-            }), ` / ${AI.toLocaleString()}`]
-          }), (0, mI.jsx)("span", {
+              children: iV.toLocaleString()
+            }), ` / ${kV.toLocaleString()}`]
+          }), (0, AV.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, mI.jsx)("span", {
+            children: (0, AV.jsx)("span", {
               style: {
-                width: (AI > 0 ? 100 * Math.min(1, XI / AI) : 100) + "%"
+                width: (kV > 0 ? 100 * Math.min(1, iV / kV) : 100) + "%"
               }
             })
           })]
@@ -553,81 +595,81 @@ export const modules = {
       })
     }
 
-    function MI(II) {
+    function UV(VV) {
       let {
-        icon: LI,
-        name: eI,
-        selected: AI,
-        locked: XI,
-        className: aI,
-        buttonRef: KI,
-        onSelect: SI,
-        children: fI
-      } = II;
-      return (0, mI.jsxs)("button", {
-        ref: KI,
+        icon: GV,
+        name: FV,
+        selected: kV,
+        locked: iV,
+        className: lV,
+        buttonRef: fV,
+        onSelect: KV,
+        children: yV
+      } = VV;
+      return (0, AV.jsxs)("button", {
+        ref: fV,
         type: "button",
-        className: GI()("BoardTile", aI, {
-          Selected: AI,
-          Locked: XI
+        className: IV()("BoardTile", lV, {
+          Selected: kV,
+          Locked: iV
         }),
-        onClick: SI,
-        children: [(0, mI.jsx)("span", {
+        onClick: KV,
+        children: [(0, AV.jsx)("span", {
           className: "BoardTileIcon",
-          children: LI
-        }), (0, mI.jsx)("span", {
+          children: GV
+        }), (0, AV.jsx)("span", {
           className: "BoardTileName",
-          children: eI
-        }), fI]
+          children: FV
+        }), yV]
       })
     }
 
-    function NI(II) {
+    function JV(VV) {
       let {
-        icon: LI,
-        name: eI,
-        children: AI
-      } = II;
-      return (0, mI.jsxs)("header", {
+        icon: GV,
+        name: FV,
+        children: kV
+      } = VV;
+      return (0, AV.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, mI.jsx)("span", {
+        children: [(0, AV.jsx)("span", {
           className: "BoardDetailIcon",
-          children: LI
-        }), (0, mI.jsxs)("div", {
+          children: GV
+        }), (0, AV.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, mI.jsx)("h3", {
-            children: eI
-          }), (0, mI.jsx)("span", {
+          children: [(0, AV.jsx)("h3", {
+            children: FV
+          }), (0, AV.jsx)("span", {
             className: "BoardDetailStatus",
-            children: AI
+            children: kV
           })]
         })]
       })
     }
 
-    function ZI(II) {
+    function EV(VV) {
       let {
-        coins: LI,
-        children: eI
-      } = II;
-      return (0, mI.jsxs)("div", {
+        coins: GV,
+        children: FV
+      } = VV;
+      return (0, AV.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, mI.jsx)(nI, {
-          itemName: sI,
-          amount: LI
-        }), eI]
+        children: [(0, AV.jsx)(mV, {
+          itemName: cV,
+          amount: GV
+        }), FV]
       })
     }
-    var jI = eI(65792);
-    const QI = "containmentCodexView";
-    class iI extends jI.c {
+    var uV = FV(65581);
+    const rV = "containmentCodexView";
+    class ZV extends uV.c {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = II => {
-          this.selectedId = II, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = VV => {
+          this.selectedId = VV, this.emit()
         }
       }
-      Ry(II) {
-        this.entries = II.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      WX(VV) {
+        this.entries = VV.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -637,55 +679,55 @@ export const modules = {
         }
       }
     }
-    const VI = {
-        codexAnyDifficulty: `${UI}:codexNeedsAny`,
-        codexNormalOnly: `${UI}:codexNeedsNormal`,
-        codexHardOnly: `${UI}:codexNeedsHard`
+    const WV = {
+        codexAnyDifficulty: `${TV}:codexNeedsAny`,
+        codexNormalOnly: `${TV}:codexNeedsNormal`,
+        codexHardOnly: `${TV}:codexNeedsHard`
       },
-      EI = {
+      vV = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      xI = {
-        codexContained: `${UI}:codexContainedBadge`,
-        codexEncountered: `${UI}:codexEncounteredBadge`,
-        codexUnidentified: `${UI}:codexUnidentifiedBadge`
+      SV = {
+        codexContained: `${TV}:codexContainedBadge`,
+        codexEncountered: `${TV}:codexEncounteredBadge`,
+        codexUnidentified: `${TV}:codexUnidentifiedBadge`
       },
-      YI = ["94%", "81%", "88%", "46%", "72%"];
+      PV = ["94%", "81%", "88%", "46%", "72%"];
 
-    function rI(II) {
+    function HV(VV) {
       let {
-        entry: LI
-      } = II;
+        entry: GV
+      } = VV;
       const {
-        t: eI
-      } = (0, yI.C)();
-      return (0, mI.jsx)("span", {
-        className: GI()("BoardBadge", EI[LI.codexEntryState]),
-        children: eI(xI[LI.codexEntryState])
+        t: FV
+      } = (0, XV.D)();
+      return (0, AV.jsx)("span", {
+        className: IV()("BoardBadge", vV[GV.codexEntryState]),
+        children: FV(SV[GV.codexEntryState])
       })
     }
 
-    function RI(II) {
+    function nV(VV) {
       const {
-        t: LI
-      } = (0, yI.C)();
-      return "codexUnidentified" === II.codexEntryState ? LI(`${UI}:codexUnidentifiedName`) : II.codexEntryName
+        t: GV
+      } = (0, XV.D)();
+      return "codexUnidentified" === VV.codexEntryState ? GV(`${TV}:codexUnidentifiedName`) : VV.codexEntryName
     }
 
-    function qI(II) {
+    function xV(VV) {
       let {
-        entry: LI
-      } = II;
-      return "codexUnidentified" === LI.codexEntryState ? (0, mI.jsx)(FI, {
+        entry: GV
+      } = VV;
+      return "codexUnidentified" === GV.codexEntryState ? (0, AV.jsx)(aV, {
         itemName: "Book"
-      }) : (0, mI.jsxs)("span", {
+      }) : (0, AV.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, mI.jsx)(lI, {
-          anomalyId: LI.codexEntryId,
-          caught: "codexContained" === LI.codexEntryState
-        }), (0, mI.jsx)("img", {
+        children: [(0, AV.jsx)(BV, {
+          anomalyId: GV.codexEntryId,
+          caught: "codexContained" === GV.codexEntryState
+        }), (0, AV.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -694,27 +736,27 @@ export const modules = {
       })
     }
 
-    function tI(II) {
+    function sV(VV) {
       let {
-        entry: LI,
-        selected: eI,
-        onSelect: AI
-      } = II;
-      const XI = "codexUnidentified" === LI.codexEntryState;
-      return (0, mI.jsxs)(MI, {
-        icon: (0, mI.jsx)(qI, {
-          entry: LI
+        entry: GV,
+        selected: FV,
+        onSelect: kV
+      } = VV;
+      const iV = "codexUnidentified" === GV.codexEntryState;
+      return (0, AV.jsxs)(UV, {
+        icon: (0, AV.jsx)(xV, {
+          entry: GV
         }),
-        name: RI(LI),
-        selected: eI,
-        locked: XI,
-        className: GI()("CodexFolder", EI[LI.codexEntryState]),
+        name: nV(GV),
+        selected: FV,
+        locked: iV,
+        className: IV()("CodexFolder", vV[GV.codexEntryState]),
         onSelect: () => {
-          AI(LI.codexEntryId)
+          kV(GV.codexEntryId)
         },
-        children: [!XI && (0, mI.jsx)(rI, {
-          entry: LI
-        }), XI && (0, mI.jsx)("img", {
+        children: [!iV && (0, AV.jsx)(HV, {
+          entry: GV
+        }), iV && (0, AV.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -723,179 +765,179 @@ export const modules = {
       })
     }
 
-    function gI(II) {
+    function NV(VV) {
       let {
-        count: LI
-      } = II;
-      const eI = [];
-      for (let AI = Math.min(LI, 25); AI > 0; AI -= 5) eI.push(Math.min(AI, 5));
-      return (0, mI.jsx)("span", {
+        count: GV
+      } = VV;
+      const FV = [];
+      for (let kV = Math.min(GV, 25); kV > 0; kV -= 5) FV.push(Math.min(kV, 5));
+      return (0, AV.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: eI.map(((II, LI) => (0, mI.jsx)("span", {
-          className: GI()("CodexTallyGroup", {
-            Gate: 5 === II
+        children: FV.map(((VV, GV) => (0, AV.jsx)("span", {
+          className: IV()("CodexTallyGroup", {
+            Gate: 5 === VV
           }),
           children: Array.from({
-            length: Math.min(II, 4)
-          }, ((II, LI) => (0, mI.jsx)("span", {
+            length: Math.min(VV, 4)
+          }, ((VV, GV) => (0, AV.jsx)("span", {
             className: "CodexTallyMark"
-          }, LI)))
-        }, LI)))
+          }, GV)))
+        }, GV)))
       })
     }
 
-    function PI(II) {
+    function zV(VV) {
       let {
-        contained: LI,
-        total: eI
-      } = II;
+        contained: GV,
+        total: FV
+      } = VV;
       const {
-        t: AI
-      } = (0, yI.C)();
-      return (0, mI.jsxs)("div", {
+        t: kV
+      } = (0, XV.D)();
+      return (0, AV.jsxs)("div", {
         className: "CodexProgress",
-        children: [AI(`${UI}:codexProgress`, {
-          contained: String(LI),
-          total: String(eI)
-        }), (0, mI.jsx)("span", {
+        children: [kV(`${TV}:codexProgress`, {
+          contained: String(GV),
+          total: String(FV)
+        }), (0, AV.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, mI.jsx)("span", {
+          children: (0, AV.jsx)("span", {
             style: {
-              width: LI / eI * 100 + "%"
+              width: GV / FV * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function bI(II) {
+    function bV(VV) {
       let {
-        entry: LI,
-        fileNumber: eI
-      } = II;
+        entry: GV,
+        fileNumber: FV
+      } = VV;
       const {
-        t: AI
-      } = (0, yI.C)(), XI = "codexContained" === LI.codexEntryState;
-      return (0, mI.jsx)("section", {
+        t: kV
+      } = (0, XV.D)(), iV = "codexContained" === GV.codexEntryState;
+      return (0, AV.jsx)("section", {
         className: "BoardDetail",
-        children: (0, mI.jsxs)("article", {
-          className: GI()("CodexDossier", EI[LI.codexEntryState]),
-          children: [(0, mI.jsx)("span", {
+        children: (0, AV.jsxs)("article", {
+          className: IV()("CodexDossier", vV[GV.codexEntryState]),
+          children: [(0, AV.jsx)("span", {
             className: "CodexFileNumber",
-            children: AI(`${UI}:codexFileNumber`, {
-              number: String(eI).padStart(3, "0")
+            children: kV(`${TV}:codexFileNumber`, {
+              number: String(FV).padStart(3, "0")
             })
-          }), (0, mI.jsx)(NI, {
-            icon: (0, mI.jsx)(qI, {
-              entry: LI
+          }), (0, AV.jsx)(JV, {
+            icon: (0, AV.jsx)(xV, {
+              entry: GV
             }),
-            name: RI(LI),
-            children: (0, mI.jsx)(rI, {
-              entry: LI
+            name: nV(GV),
+            children: (0, AV.jsx)(HV, {
+              entry: GV
             })
-          }), XI && (0, mI.jsxs)(mI.Fragment, {
-            children: [(0, mI.jsx)("p", {
+          }), iV && (0, AV.jsxs)(AV.Fragment, {
+            children: [(0, AV.jsx)("p", {
               className: "BoardDescription",
-              children: LI.codexEntryLore
-            }), (0, mI.jsxs)("p", {
+              children: GV.codexEntryLore
+            }), (0, AV.jsxs)("p", {
               className: "CodexTally",
-              children: [AI(`${UI}:codexContainments`, {
-                count: String(LI.codexEntryContainedCount)
-              }), (0, mI.jsx)(gI, {
-                count: LI.codexEntryContainedCount
+              children: [kV(`${TV}:codexContainments`, {
+                count: String(GV.codexEntryContainedCount)
+              }), (0, AV.jsx)(NV, {
+                count: GV.codexEntryContainedCount
               })]
-            }), (0, mI.jsx)("span", {
+            }), (0, AV.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: AI(`${UI}:codexContainedBadge`)
+              children: kV(`${TV}:codexContainedBadge`)
             })]
-          }), !XI && (0, mI.jsxs)(mI.Fragment, {
-            children: [(0, mI.jsxs)("div", {
+          }), !iV && (0, AV.jsxs)(AV.Fragment, {
+            children: [(0, AV.jsxs)("div", {
               className: "CodexRedaction",
-              children: [YI.map((II => (0, mI.jsx)("span", {
+              children: [PV.map((VV => (0, AV.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: II
+                  width: VV
                 }
-              }, II))), (0, mI.jsx)("p", {
+              }, VV))), (0, AV.jsx)("p", {
                 className: "CodexRedacted",
-                children: AI(`${UI}:codexRedacted`)
+                children: kV(`${TV}:codexRedacted`)
               })]
-            }), "" !== LI.codexEntryHint && (0, mI.jsxs)("aside", {
+            }), "" !== GV.codexEntryHint && (0, AV.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, mI.jsx)("h4", {
-                children: AI(`${UI}:codexHintLabel`)
-              }), (0, mI.jsx)("p", {
-                children: LI.codexEntryHint
+              children: [(0, AV.jsx)("h4", {
+                children: kV(`${TV}:codexHintLabel`)
+              }), (0, AV.jsx)("p", {
+                children: GV.codexEntryHint
               })]
-            }), (0, mI.jsx)("p", {
+            }), (0, AV.jsx)("p", {
               className: "CodexClearance",
-              children: AI(VI[LI.codexEntryDifficulty])
+              children: kV(WV[GV.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function kI(II) {
+    function hV(VV) {
       let {
-        controller: LI
-      } = II;
-      const eI = (0, uI.m)(QI, LI.getSnapshot()),
+        controller: GV
+      } = VV;
+      const FV = (0, dV.f)(rV, GV.getSnapshot()),
         {
-          t: AI
-        } = (0, yI.C)();
-      if (0 === eI.entries.length) return null;
-      const XI = eI.entries.find((II => II.codexEntryId === eI.selectedId)),
-        aI = eI.entries.filter((II => "codexContained" === II.codexEntryState)).length,
-        KI = eI.entries.map((II => II.codexEntryId)).sort().indexOf(XI.codexEntryId) + 1;
-      return (0, mI.jsxs)(WI, {
-        open: eI.open,
-        onDismiss: LI.dismiss,
-        title: AI(`${UI}:codexTitle`),
+          t: kV
+        } = (0, XV.D)();
+      if (0 === FV.entries.length) return null;
+      const iV = FV.entries.find((VV => VV.codexEntryId === FV.selectedId)),
+        lV = FV.entries.filter((VV => "codexContained" === VV.codexEntryState)).length,
+        fV = FV.entries.map((VV => VV.codexEntryId)).sort().indexOf(iV.codexEntryId) + 1;
+      return (0, AV.jsxs)(pV, {
+        open: FV.open,
+        onDismiss: GV.dismiss,
+        title: kV(`${TV}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, mI.jsx)(PI, {
-          contained: aI,
-          total: eI.entries.length
+        headerExtra: (0, AV.jsx)(zV, {
+          contained: lV,
+          total: FV.entries.length
         }),
-        children: [(0, mI.jsx)("div", {
+        children: [(0, AV.jsx)("div", {
           className: "BoardTiles",
-          children: eI.entries.map((II => (0, mI.jsx)(tI, {
-            entry: II,
-            selected: II === XI,
-            onSelect: LI.select
-          }, II.codexEntryId)))
-        }), (0, mI.jsx)(bI, {
-          entry: XI,
-          fileNumber: KI
+          children: FV.entries.map((VV => (0, AV.jsx)(sV, {
+            entry: VV,
+            selected: VV === iV,
+            onSelect: GV.select
+          }, VV.codexEntryId)))
+        }), (0, AV.jsx)(bV, {
+          entry: iV,
+          fileNumber: fV
         })]
       })
     }
-    var oI = eI(441),
-      IL = eI(39228);
-    class LL extends jI.c {
-      constructor(II, LI, eI, AI, XI, aI) {
-        super(II, LI, eI), this.requests = AI, this.toRequest = XI, this.predict = aI, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = II => {
-          this.selectedId = II, this.emit()
-        }, this.act = (II, LI) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(II, LI), this.rollBack)) return;
-          const eI = this.predict(this.board, II, LI);
-          null !== eI && (this.board = eI.board, this.notice = eI.notice, this.emit())
+    var QV = FV(169),
+      VG = FV(39297);
+    class GG extends uV.c {
+      constructor(VV, GV, FV, kV, iV, lV) {
+        super(VV, GV, FV), this.requests = kV, this.toRequest = iV, this.predict = lV, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = VV => {
+          this.selectedId = VV, this.emit()
+        }, this.act = (VV, GV) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(VV, GV), this.rollBack)) return;
+          const FV = this.predict(this.board, VV, GV);
+          null !== FV && (this.board = FV.board, this.notice = FV.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = AI.subscribe((() => {
+        }, this.unsubscribeRequests = kV.subscribe((() => {
           this.emit()
         }))
       }
-      Ry(II) {
-        const LI = this.messageOpens(II);
-        if (LI && this.open) return this.board === this.confirmed && (this.board = II), this.confirmed = II, void this.emit();
-        this.board = II, this.confirmed = II;
-        const eI = this.requests.settle();
-        if (LI) return this.notice = null, this.selectedId = this.openingSelection(II), void this.show();
-        const AI = this.messageNotice(II);
-        (null !== AI || eI) && (this.notice = AI), this.emit()
+      WX(VV) {
+        const GV = this.messageOpens(VV);
+        if (GV && this.open) return this.board === this.confirmed && (this.board = VV), this.confirmed = VV, void this.emit();
+        this.board = VV, this.confirmed = VV;
+        const FV = this.requests.settle();
+        if (GV) return this.notice = null, this.selectedId = this.openingSelection(VV), void this.show();
+        const kV = this.messageNotice(VV);
+        (null !== kV || FV) && (this.notice = kV), this.emit()
       }
       dispose() {
         this.unsubscribeRequests(), super.dispose()
@@ -905,159 +947,159 @@ export const modules = {
       }
     }
 
-    function eL(II, LI) {
-      return II.loadoutCoins >= LI.loadoutCostCoins && LI.loadoutCostParts.every((LI => function(II, LI) {
-        return AL(II, LI).loadoutHeldPartAmount
-      }(II, LI.loadoutPartCurrency) >= LI.loadoutPartAmount))
+    function FG(VV, GV) {
+      return VV.loadoutCoins >= GV.loadoutCostCoins && GV.loadoutCostParts.every((GV => function(VV, GV) {
+        return kG(VV, GV).loadoutHeldPartAmount
+      }(VV, GV.loadoutPartCurrency) >= GV.loadoutPartAmount))
     }
 
-    function AL(II, LI) {
-      return II.loadoutHeldParts.find((II => II.loadoutHeldPartCurrency === LI))
+    function kG(VV, GV) {
+      return VV.loadoutHeldParts.find((VV => VV.loadoutHeldPartCurrency === GV))
     }
 
-    function XL(II, LI) {
-      return II.loadoutSlots.find((II => II.loadoutSlotKind === LI))
+    function iG(VV, GV) {
+      return VV.loadoutSlots.find((VV => VV.loadoutSlotKind === GV))
     }
 
-    function aL(II) {
-      return II.loadoutPerks.filter((II => II.loadoutPerkEquipped)).length >= II.loadoutMaxPerks
+    function lG(VV) {
+      return VV.loadoutPerks.filter((VV => VV.loadoutPerkEquipped)).length >= VV.loadoutMaxPerks
     }
 
-    function KL(II, LI, eI) {
-      for (const XI of II.loadoutSlots) {
-        const AI = XI.loadoutSlotOptions.find((II => II.loadoutOptionId === eI));
-        if (AI) return "loadoutArmour" === XI.loadoutSlotKind ? fL(II, XI, AI, LI) : SL(II, XI, AI, LI)
+    function fG(VV, GV, FV) {
+      for (const iV of VV.loadoutSlots) {
+        const kV = iV.loadoutSlotOptions.find((VV => VV.loadoutOptionId === FV));
+        if (kV) return "loadoutArmour" === iV.loadoutSlotKind ? yG(VV, iV, kV, GV) : KG(VV, iV, kV, GV)
       }
-      const AI = II.loadoutPerks.find((II => II.loadoutPerkId === eI));
-      return AI ? function(II, LI, eI) {
-        const AI = LI.loadoutPerkOwned,
-          XI = LI.loadoutPerkEquipped,
-          aI = LI.loadoutPerkName,
-          KI = aL(II);
-        if ("loadoutUnlock" === eI) {
-          if (AI || !eL(II, LI.loadoutPerkCost)) return null;
-          const eI = {
-            ...LI,
+      const kV = VV.loadoutPerks.find((VV => VV.loadoutPerkId === FV));
+      return kV ? function(VV, GV, FV) {
+        const kV = GV.loadoutPerkOwned,
+          iV = GV.loadoutPerkEquipped,
+          lV = GV.loadoutPerkName,
+          fV = lG(VV);
+        if ("loadoutUnlock" === FV) {
+          if (kV || !FG(VV, GV.loadoutPerkCost)) return null;
+          const FV = {
+            ...GV,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !KI
+            loadoutPerkEquipped: !fV
           };
           return {
-            board: uL(yL(II, LI.loadoutPerkCost), eI),
-            notice: TL(KI ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", aI)
+            board: dG(XG(VV, GV.loadoutPerkCost), FV),
+            notice: MG(fV ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", lV)
           }
         }
-        if ("loadoutUpgrade" === eI || !AI || "loadoutEquip" === eI === XI || !XI && KI) return null;
+        if ("loadoutUpgrade" === FV || !kV || "loadoutEquip" === FV === iV || !iV && fV) return null;
         return {
-          board: uL(II, {
-            ...LI,
-            loadoutPerkEquipped: !XI
+          board: dG(VV, {
+            ...GV,
+            loadoutPerkEquipped: !iV
           }),
-          notice: TL(XI ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", aI)
+          notice: MG(iV ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", lV)
         }
-      }(II, AI, LI) : null
+      }(VV, kV, GV) : null
     }
 
-    function SL(II, LI, eI, AI) {
-      const XI = eI.loadoutOptionOwnedTier,
-        aI = eI.loadoutOptionName;
-      if ("loadoutEquip" === AI) return 0 === XI ? null : {
-        board: GL(II, LI, eI.loadoutOptionId, null),
-        notice: TL("loadoutNoticeEquipped", aI)
+    function KG(VV, GV, FV, kV) {
+      const iV = FV.loadoutOptionOwnedTier,
+        lV = FV.loadoutOptionName;
+      if ("loadoutEquip" === kV) return 0 === iV ? null : {
+        board: IG(VV, GV, FV.loadoutOptionId, null),
+        notice: MG("loadoutNoticeEquipped", lV)
       };
-      const KI = "loadoutUnlock" === AI;
-      if (KI && 0 !== XI || "loadoutUpgrade" === AI && (0 === XI || XI >= eI.loadoutOptionTiers.length) || "loadoutUnequip" === AI) return null;
-      const SI = eI.loadoutOptionTiers[XI].loadoutTierCost;
-      if (!eL(II, SI)) return null;
-      const fI = {
-          ...eI,
-          loadoutOptionOwnedTier: XI + 1
+      const fV = "loadoutUnlock" === kV;
+      if (fV && 0 !== iV || "loadoutUpgrade" === kV && (0 === iV || iV >= FV.loadoutOptionTiers.length) || "loadoutUnequip" === kV) return null;
+      const KV = FV.loadoutOptionTiers[iV].loadoutTierCost;
+      if (!FG(VV, KV)) return null;
+      const yV = {
+          ...FV,
+          loadoutOptionOwnedTier: iV + 1
         },
-        GI = KI ? eI.loadoutOptionId : LI.loadoutSlotEquippedId;
+        IV = fV ? FV.loadoutOptionId : GV.loadoutSlotEquippedId;
       return {
-        board: GL(yL(II, SI), LI, GI, fI),
-        notice: KI ? TL("loadoutNoticeUnlocked", aI) : TL("loadoutNoticeUpgraded", aI, XI + 1)
+        board: IG(XG(VV, KV), GV, IV, yV),
+        notice: fV ? MG("loadoutNoticeUnlocked", lV) : MG("loadoutNoticeUpgraded", lV, iV + 1)
       }
     }
 
-    function fL(II, LI, eI, AI) {
-      const XI = eI.loadoutOptionOwnedTier > 0,
-        aI = eI.loadoutOptionName;
-      if ("loadoutEquip" === AI && XI) return {
-        board: GL(II, LI, eI.loadoutOptionId, null),
-        notice: TL("loadoutNoticeEquipped", aI)
+    function yG(VV, GV, FV, kV) {
+      const iV = FV.loadoutOptionOwnedTier > 0,
+        lV = FV.loadoutOptionName;
+      if ("loadoutEquip" === kV && iV) return {
+        board: IG(VV, GV, FV.loadoutOptionId, null),
+        notice: MG("loadoutNoticeEquipped", lV)
       };
-      const KI = eI.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== AI || XI || !eL(II, KI) ? null : {
-        board: GL(yL(II, KI), LI, eI.loadoutOptionId, {
-          ...eI,
+      const fV = FV.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== kV || iV || !FG(VV, fV) ? null : {
+        board: IG(XG(VV, fV), GV, FV.loadoutOptionId, {
+          ...FV,
           loadoutOptionOwnedTier: 1
         }),
-        notice: TL("loadoutNoticeUnlocked", aI)
+        notice: MG("loadoutNoticeUnlocked", lV)
       }
     }
 
-    function GL(II, LI, eI, AI) {
-      const XI = {
-        ...LI,
-        loadoutSlotEquippedId: eI,
-        loadoutSlotOptions: LI.loadoutSlotOptions.map((II => null !== AI && II.loadoutOptionId === AI.loadoutOptionId ? AI : II))
+    function IG(VV, GV, FV, kV) {
+      const iV = {
+        ...GV,
+        loadoutSlotEquippedId: FV,
+        loadoutSlotOptions: GV.loadoutSlotOptions.map((VV => null !== kV && VV.loadoutOptionId === kV.loadoutOptionId ? kV : VV))
       };
       return {
-        ...II,
-        loadoutSlots: II.loadoutSlots.map((II => II === LI ? XI : II))
+        ...VV,
+        loadoutSlots: VV.loadoutSlots.map((VV => VV === GV ? iV : VV))
       }
     }
 
-    function uL(II, LI) {
+    function dG(VV, GV) {
       return {
-        ...II,
-        loadoutPerks: II.loadoutPerks.map((II => II.loadoutPerkId === LI.loadoutPerkId ? LI : II))
+        ...VV,
+        loadoutPerks: VV.loadoutPerks.map((VV => VV.loadoutPerkId === GV.loadoutPerkId ? GV : VV))
       }
     }
 
-    function yL(II, LI) {
+    function XG(VV, GV) {
       return {
-        ...II,
-        loadoutCoins: II.loadoutCoins - LI.loadoutCostCoins,
-        loadoutHeldParts: II.loadoutHeldParts.map((II => {
-          const eI = LI.loadoutCostParts.find((LI => LI.loadoutPartCurrency === II.loadoutHeldPartCurrency));
-          return eI ? {
-            ...II,
-            loadoutHeldPartAmount: II.loadoutHeldPartAmount - eI.loadoutPartAmount
-          } : II
+        ...VV,
+        loadoutCoins: VV.loadoutCoins - GV.loadoutCostCoins,
+        loadoutHeldParts: VV.loadoutHeldParts.map((VV => {
+          const FV = GV.loadoutCostParts.find((GV => GV.loadoutPartCurrency === VV.loadoutHeldPartCurrency));
+          return FV ? {
+            ...VV,
+            loadoutHeldPartAmount: VV.loadoutHeldPartAmount - FV.loadoutPartAmount
+          } : VV
         }))
       }
     }
 
-    function TL(II, LI) {
+    function MG(VV, GV) {
       return {
-        loadoutNoticeKey: II,
+        loadoutNoticeKey: VV,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: LI,
+        loadoutNoticeName: GV,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const HL = "containmentLoadoutView";
-    class vL extends LL {
-      constructor(II, LI, eI, AI) {
-        super(II, LI, eI, AI, ((II, LI) => ({
+    const LG = "containmentLoadoutView";
+    class jG extends GG {
+      constructor(VV, GV, FV, kV) {
+        super(VV, GV, FV, kV, ((VV, GV) => ({
           messageType: "containmentLoadoutAction",
           data: {
-            loadoutAction: II,
-            loadoutOptionId: LI
+            loadoutAction: VV,
+            loadoutOptionId: GV
           }
-        })), KL), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = II => {
-          this.slot = II, this.selectedId = cL(this.board, II), this.emit()
+        })), fG), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = VV => {
+          this.slot = VV, this.selectedId = RG(this.board, VV), this.emit()
         }
       }
-      messageOpens(II) {
-        return II.loadoutMessageOpens
+      messageOpens(VV) {
+        return VV.loadoutMessageOpens
       }
-      messageNotice(II) {
-        return II.loadoutNotice
+      messageNotice(VV) {
+        return VV.loadoutNotice
       }
-      openingSelection(II) {
-        return cL(II, this.slot)
+      openingSelection(VV) {
+        return RG(VV, this.slot)
       }
       buildSnapshot() {
         return {
@@ -1071,754 +1113,754 @@ export const modules = {
       }
     }
 
-    function cL(II, LI) {
-      if ("loadoutPerks" === LI) {
-        var eI;
-        const LI = II.loadoutPerks;
-        return (null !== (eI = LI.find((II => II.loadoutPerkEquipped))) && void 0 !== eI ? eI : LI[0]).loadoutPerkId
+    function RG(VV, GV) {
+      if ("loadoutPerks" === GV) {
+        var FV;
+        const GV = VV.loadoutPerks;
+        return (null !== (FV = GV.find((VV => VV.loadoutPerkEquipped))) && void 0 !== FV ? FV : GV[0]).loadoutPerkId
       }
-      return XL(II, LI).loadoutSlotEquippedId
+      return iG(VV, GV).loadoutSlotEquippedId
     }
-    const JL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var BL = eI(38957),
-      hL = eI(1543);
-    const pL = {
-        loadoutPrimary: `${UI}:loadoutSlotPrimary`,
-        loadoutSecondary: `${UI}:loadoutSlotSecondary`,
-        loadoutOffensive: `${UI}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${UI}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${UI}:loadoutSlotArmour`,
-        loadoutPerks: `${UI}:loadoutSlotPerks`
+    const eG = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var gG = FV(39026),
+      YG = FV(1664);
+    const wG = {
+        loadoutPrimary: `${TV}:loadoutSlotPrimary`,
+        loadoutSecondary: `${TV}:loadoutSlotSecondary`,
+        loadoutOffensive: `${TV}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${TV}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${TV}:loadoutSlotArmour`,
+        loadoutPerks: `${TV}:loadoutSlotPerks`
       },
-      zL = {
+      oG = {
         section: "right",
-        Xv: "bottom",
+        Rj: "bottom",
         act: "top"
       },
-      dL = (0, AI.createContext)({
+      OG = (0, kV.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function CL() {
+    function tG() {
       const {
-        step: II,
-        targetRef: LI
-      } = (0, AI.useContext)(dL);
-      return (eI, AI) => (null === II || void 0 === II ? void 0 : II.kind) === eI && II.id === AI ? LI : void 0
+        step: VV,
+        targetRef: GV
+      } = (0, kV.useContext)(OG);
+      return (FV, kV) => (null === VV || void 0 === VV ? void 0 : VV.kind) === FV && VV.id === kV ? GV : void 0
     }
 
-    function wL(II, LI) {
-      const eI = LI.loadoutTargetId;
-      if ("loadoutPerks" === LI.loadoutTargetSection) {
-        const LI = II.loadoutPerks.find((II => II.loadoutPerkId === eI));
+    function qG(VV, GV) {
+      const FV = GV.loadoutTargetId;
+      if ("loadoutPerks" === GV.loadoutTargetSection) {
+        const GV = VV.loadoutPerks.find((VV => VV.loadoutPerkId === FV));
         return {
-          name: LI.loadoutPerkName,
-          owned: LI.loadoutPerkOwned,
-          equipped: LI.loadoutPerkEquipped
+          name: GV.loadoutPerkName,
+          owned: GV.loadoutPerkOwned,
+          equipped: GV.loadoutPerkEquipped
         }
       }
-      const AI = XL(II, LI.loadoutTargetSection),
-        XI = AI.loadoutSlotOptions.find((II => II.loadoutOptionId === eI));
+      const kV = iG(VV, GV.loadoutTargetSection),
+        iV = kV.loadoutSlotOptions.find((VV => VV.loadoutOptionId === FV));
       return {
-        name: XI.loadoutOptionName,
-        owned: XI.loadoutOptionOwnedTier > 0,
-        equipped: AI.loadoutSlotEquippedId === eI
+        name: iV.loadoutOptionName,
+        owned: iV.loadoutOptionOwnedTier > 0,
+        equipped: kV.loadoutSlotEquippedId === FV
       }
     }
 
-    function mL(II, LI, eI, AI) {
-      const [XI, aI] = II(`${UI}:${LI}`, {
-        [eI]: "\x01"
+    function AG(VV, GV, FV, kV) {
+      const [iV, lV] = VV(`${TV}:${GV}`, {
+        [FV]: "\x01"
       }).split("\x01");
-      return (0, mI.jsxs)(mI.Fragment, {
-        children: [XI, (0, mI.jsx)("span", {
+      return (0, AV.jsxs)(AV.Fragment, {
+        children: [iV, (0, AV.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: AI
-        }), aI]
+          children: kV
+        }), lV]
       })
     }
 
-    function UL(II) {
+    function TG(VV) {
       let {
-        view: LI,
-        onDismiss: eI,
-        children: XI
-      } = II;
+        view: GV,
+        onDismiss: FV,
+        children: iV
+      } = VV;
       const {
-        t: aI
-      } = (0, yI.C)(), KI = LI.loadout, SI = LI.open ? KI.loadoutWalkthrough.map((II => ({
-        target: II,
-        info: wL(KI, II)
-      }))).find((II => {
+        t: lV
+      } = (0, XV.D)(), fV = GV.loadout, KV = GV.open ? fV.loadoutWalkthrough.map((VV => ({
+        target: VV,
+        info: qG(fV, VV)
+      }))).find((VV => {
         let {
-          info: LI
-        } = II;
-        return !LI.equipped
+          info: GV
+        } = VV;
+        return !GV.equipped
       })) : void 0;
-      let fI = null,
-        GI = null;
-      if (void 0 !== SI) {
+      let yV = null,
+        IV = null;
+      if (void 0 !== KV) {
         const {
-          target: II,
-          info: eI
-        } = SI;
-        LI.slot !== II.loadoutTargetSection ? (fI = {
+          target: VV,
+          info: FV
+        } = KV;
+        GV.slot !== VV.loadoutTargetSection ? (yV = {
           kind: "section",
-          id: II.loadoutTargetSection
-        }, GI = mL(aI, "loadoutWalkthroughSection", "section", aI(pL[II.loadoutTargetSection]))) : LI.selectedId !== II.loadoutTargetId ? (fI = {
-          kind: "Xv",
-          id: II.loadoutTargetId
-        }, GI = mL(aI, "loadoutWalkthroughPick", "name", eI.name)) : (fI = {
+          id: VV.loadoutTargetSection
+        }, IV = AG(lV, "loadoutWalkthroughSection", "section", lV(wG[VV.loadoutTargetSection]))) : GV.selectedId !== VV.loadoutTargetId ? (yV = {
+          kind: "Rj",
+          id: VV.loadoutTargetId
+        }, IV = AG(lV, "loadoutWalkthroughPick", "name", FV.name)) : (yV = {
           kind: "act",
-          id: II.loadoutTargetId
-        }, GI = mL(aI, eI.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", eI.name))
+          id: VV.loadoutTargetId
+        }, IV = AG(lV, FV.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", FV.name))
       }
-      const uI = null === fI ? null : function(II) {
-          return `${II.kind}:${II.id}`
-        }(fI),
-        [TI, HI] = (0, AI.useState)(null),
-        vI = (0, AI.useCallback)((II => {
-          HI((LI => null !== II ? {
-            key: uI,
-            node: II
-          } : (null === LI || void 0 === LI ? void 0 : LI.key) === uI ? null : LI))
-        }), [uI]),
-        cI = null !== uI && (null === TI || void 0 === TI ? void 0 : TI.key) === uI ? TI.node : null;
-      return (0, mI.jsxs)(dL.Provider, {
+      const dV = null === yV ? null : function(VV) {
+          return `${VV.kind}:${VV.id}`
+        }(yV),
+        [MV, LV] = (0, kV.useState)(null),
+        jV = (0, kV.useCallback)((VV => {
+          LV((GV => null !== VV ? {
+            key: dV,
+            node: VV
+          } : (null === GV || void 0 === GV ? void 0 : GV.key) === dV ? null : GV))
+        }), [dV]),
+        RV = null !== dV && (null === MV || void 0 === MV ? void 0 : MV.key) === dV ? MV.node : null;
+      return (0, AV.jsxs)(OG.Provider, {
         value: {
-          step: fI,
-          targetRef: vI
+          step: yV,
+          targetRef: jV
         },
-        children: [XI, null !== fI && null !== cI && (0, mI.jsx)(sL, {
-          target: cI,
-          placement: zL[fI.kind],
-          onDismiss: eI,
-          children: GI
-        }, uI)]
+        children: [iV, null !== yV && null !== RV && (0, AV.jsx)(cG, {
+          target: RV,
+          placement: oG[yV.kind],
+          onDismiss: FV,
+          children: IV
+        }, dV)]
       })
     }
 
-    function sL(II) {
+    function cG(VV) {
       let {
-        target: LI,
-        placement: eI,
-        onDismiss: XI,
-        children: aI
-      } = II;
+        target: GV,
+        placement: FV,
+        onDismiss: iV,
+        children: lV
+      } = VV;
       const {
-        t: KI
-      } = (0, yI.C)(), SI = (0, AI.useRef)(LI);
-      return SI.current = LI, (0, hL.p)("popup", SI, XI), (0, mI.jsxs)(BL.i, {
-        target: LI,
-        placement: eI,
+        t: fV
+      } = (0, XV.D)(), KV = (0, kV.useRef)(GV);
+      return KV.current = GV, (0, YG.v)("popup", KV, iV), (0, AV.jsxs)(gG.h, {
+        target: GV,
+        placement: FV,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, mI.jsxs)("div", {
+        children: [(0, AV.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, mI.jsx)("img", {
+          children: [(0, AV.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: JL,
+            src: eG,
             alt: "",
             draggable: !1
-          }), (0, mI.jsx)("span", {
+          }), (0, AV.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: KI(`${UI}:operatorName`)
-          }), (0, mI.jsx)(vI.i, {
-            onClick: XI,
-            ariaLabel: KI(`${UI}:loadoutWalkthroughClose`),
+            children: fV(`${TV}:operatorName`)
+          }), (0, AV.jsx)(jV.g, {
+            onClick: iV,
+            ariaLabel: fV(`${TV}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, mI.jsx)("p", {
+        }), (0, AV.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: aI
+          children: lV
         })]
       })
     }
-    const WL = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const pG = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function FL(II) {
+    function aG(VV) {
       let {
-        cost: LI,
-        loadout: eI
-      } = II;
+        cost: GV,
+        loadout: FV
+      } = VV;
       const {
-        t: AI
-      } = (0, yI.C)();
-      return LI.loadoutCostCoins <= 0 && 0 === LI.loadoutCostParts.length ? (0, mI.jsx)("span", {
+        t: kV
+      } = (0, XV.D)();
+      return GV.loadoutCostCoins <= 0 && 0 === GV.loadoutCostParts.length ? (0, AV.jsx)("span", {
         className: "LoadoutCost",
-        children: AI(`${UI}:loadoutFree`)
-      }) : (0, mI.jsxs)("span", {
+        children: kV(`${TV}:loadoutFree`)
+      }) : (0, AV.jsxs)("span", {
         className: "LoadoutCost",
-        children: [LI.loadoutCostCoins > 0 && (0, mI.jsx)(nI, {
-          itemName: sI,
-          amount: LI.loadoutCostCoins,
-          held: eI.loadoutCoins
-        }), LI.loadoutCostParts.map((II => {
-          const LI = AL(eI, II.loadoutPartCurrency);
-          return (0, mI.jsx)(nI, {
-            itemName: LI.loadoutHeldPartItem,
-            amount: II.loadoutPartAmount,
-            held: LI.loadoutHeldPartAmount
-          }, II.loadoutPartCurrency)
+        children: [GV.loadoutCostCoins > 0 && (0, AV.jsx)(mV, {
+          itemName: cV,
+          amount: GV.loadoutCostCoins,
+          held: FV.loadoutCoins
+        }), GV.loadoutCostParts.map((VV => {
+          const GV = kG(FV, VV.loadoutPartCurrency);
+          return (0, AV.jsx)(mV, {
+            itemName: GV.loadoutHeldPartItem,
+            amount: VV.loadoutPartAmount,
+            held: GV.loadoutHeldPartAmount
+          }, VV.loadoutPartCurrency)
         }))]
       })
     }
-    const lL = {
-      loadoutStatFireRate: `${UI}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${UI}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${UI}:loadoutUnitSeconds`
+    const BG = {
+      loadoutStatFireRate: `${TV}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${TV}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${TV}:loadoutUnitSeconds`
     };
 
-    function nL(II) {
-      return "loadoutStatPotency" === II.loadoutStatKind ? (0, oI.G)(II.loadoutStatValue) : String(II.loadoutStatValue)
+    function mG(VV) {
+      return "loadoutStatPotency" === VV.loadoutStatKind ? (0, QV.A)(VV.loadoutStatValue) : String(VV.loadoutStatValue)
     }
 
-    function DL(II) {
-      var LI;
+    function DG(VV) {
+      var GV;
       let {
-        option: eI
-      } = II;
+        option: FV
+      } = VV;
       const {
-        t: AI
-      } = (0, yI.C)(), XI = eI.loadoutOptionTiers, aI = null === (LI = XI[0]) || void 0 === LI ? void 0 : LI.loadoutTierStats.map((II => II.loadoutStatKind));
-      if (!aI || 0 === aI.length) return null;
-      const KI = eI.loadoutOptionOwnedTier,
-        SI = (II, LI) => {
-          var eI;
-          return null === (eI = XI[II]) || void 0 === eI ? void 0 : eI.loadoutTierStats.find((II => II.loadoutStatKind === LI))
+        t: kV
+      } = (0, XV.D)(), iV = FV.loadoutOptionTiers, lV = null === (GV = iV[0]) || void 0 === GV ? void 0 : GV.loadoutTierStats.map((VV => VV.loadoutStatKind));
+      if (!lV || 0 === lV.length) return null;
+      const fV = FV.loadoutOptionOwnedTier,
+        KV = (VV, GV) => {
+          var FV;
+          return null === (FV = iV[VV]) || void 0 === FV ? void 0 : FV.loadoutTierStats.find((VV => VV.loadoutStatKind === GV))
         };
-      return (0, mI.jsxs)("table", {
+      return (0, AV.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, mI.jsx)("thead", {
-          children: (0, mI.jsxs)("tr", {
-            children: [(0, mI.jsx)("th", {}), XI.map(((II, LI) => (0, mI.jsx)("th", {
-              className: GI()({
-                Current: LI + 1 === KI,
-                Next: LI === KI
+        children: [(0, AV.jsx)("thead", {
+          children: (0, AV.jsxs)("tr", {
+            children: [(0, AV.jsx)("th", {}), iV.map(((VV, GV) => (0, AV.jsx)("th", {
+              className: IV()({
+                Current: GV + 1 === fV,
+                Next: GV === fV
               }),
-              children: AI(`${UI}:loadoutTier`, {
-                tier: (0, oI.G)(LI + 1)
+              children: kV(`${TV}:loadoutTier`, {
+                tier: (0, QV.A)(GV + 1)
               })
-            }, LI)))]
+            }, GV)))]
           })
-        }), (0, mI.jsx)("tbody", {
-          children: aI.map((II => {
-            const LI = lL[II];
-            return (0, mI.jsxs)("tr", {
-              children: [(0, mI.jsxs)("th", {
+        }), (0, AV.jsx)("tbody", {
+          children: lV.map((VV => {
+            const GV = BG[VV];
+            return (0, AV.jsxs)("tr", {
+              children: [(0, AV.jsxs)("th", {
                 scope: "row",
-                children: [AI(`${UI}:${II}`), LI && (0, mI.jsx)("span", {
+                children: [kV(`${TV}:${VV}`), GV && (0, AV.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: AI(LI)
+                  children: kV(GV)
                 })]
-              }), XI.map(((LI, eI) => {
-                const AI = SI(eI, II),
-                  XI = eI > 0 ? SI(eI - 1, II) : void 0,
-                  aI = AI && XI ? AI.loadoutStatValue - XI.loadoutStatValue : 0,
-                  fI = WL.has(II) ? aI < 0 : aI > 0,
-                  uI = eI === KI;
-                return (0, mI.jsxs)("td", {
-                  className: GI()({
-                    Current: eI + 1 === KI,
-                    Next: uI,
-                    Gain: fI,
-                    Owned: eI < KI
+              }), iV.map(((GV, FV) => {
+                const kV = KV(FV, VV),
+                  iV = FV > 0 ? KV(FV - 1, VV) : void 0,
+                  lV = kV && iV ? kV.loadoutStatValue - iV.loadoutStatValue : 0,
+                  yV = pG.has(VV) ? lV < 0 : lV > 0,
+                  dV = FV === fV;
+                return (0, AV.jsxs)("td", {
+                  className: IV()({
+                    Current: FV + 1 === fV,
+                    Next: dV,
+                    Gain: yV,
+                    Owned: FV < fV
                   }),
-                  children: [uI && fI && (0, mI.jsx)("span", {
+                  children: [dV && yV && (0, AV.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: aI < 0 ? "\u25bc" : "\u25b2"
-                  }), AI ? nL(AI) : "-"]
-                }, eI)
+                    children: lV < 0 ? "\u25bc" : "\u25b2"
+                  }), kV ? mG(kV) : "-"]
+                }, FV)
               }))]
-            }, II)
+            }, VV)
           }))
         })]
       })
     }
 
-    function OL(II) {
+    function CG(VV) {
       let {
-        view: LI,
-        controller: eI,
-        slot: AI,
-        option: XI
-      } = II;
+        view: GV,
+        controller: FV,
+        slot: kV,
+        option: iV
+      } = VV;
       const {
-        t: aI
-      } = (0, yI.C)(), KI = LI.loadout, SI = XI.loadoutOptionOwnedTier, fI = XI.loadoutOptionTiers.length, GI = AI.loadoutSlotEquippedId === XI.loadoutOptionId, uI = SI < fI ? XI.loadoutOptionTiers[SI].loadoutTierCost : null, TI = null !== uI && eL(KI, uI), HI = XI.loadoutOptionId, cI = CL();
-      return (0, mI.jsxs)(mI.Fragment, {
-        children: [(0, mI.jsx)(NL, {
-          icon: XI.loadoutOptionIcon,
-          name: XI.loadoutOptionName,
-          status: 0 === SI ? aI(`${UI}:loadoutLocked`) : fI > 1 ? aI(`${UI}:loadoutTier`, {
-            tier: (0, oI.G)(SI)
+        t: lV
+      } = (0, XV.D)(), fV = GV.loadout, KV = iV.loadoutOptionOwnedTier, yV = iV.loadoutOptionTiers.length, IV = kV.loadoutSlotEquippedId === iV.loadoutOptionId, dV = KV < yV ? iV.loadoutOptionTiers[KV].loadoutTierCost : null, MV = null !== dV && FG(fV, dV), LV = iV.loadoutOptionId, RV = tG();
+      return (0, AV.jsxs)(AV.Fragment, {
+        children: [(0, AV.jsx)(JG, {
+          icon: iV.loadoutOptionIcon,
+          name: iV.loadoutOptionName,
+          status: 0 === KV ? lV(`${TV}:loadoutLocked`) : yV > 1 ? lV(`${TV}:loadoutTier`, {
+            tier: (0, QV.A)(KV)
           }) : null,
-          locked: 0 === SI,
-          equipped: GI
-        }), (0, mI.jsx)("p", {
+          locked: 0 === KV,
+          equipped: IV
+        }), (0, AV.jsx)("p", {
           className: "BoardDescription",
-          children: XI.loadoutOptionDescription
-        }), (0, mI.jsx)(DL, {
-          option: XI
-        }), (0, mI.jsxs)("div", {
-          ref: cI("act", HI),
+          children: iV.loadoutOptionDescription
+        }), (0, AV.jsx)(DG, {
+          option: iV
+        }), (0, AV.jsxs)("div", {
+          ref: RV("act", LV),
           className: "BoardActions",
-          children: [null !== uI && (0, mI.jsxs)("div", {
+          children: [null !== dV && (0, AV.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, mI.jsx)(FL, {
-              cost: uI,
-              loadout: KI
-            }), (0, mI.jsx)(vI.k, {
-              disabled: !TI || LI.pending,
+            children: [(0, AV.jsx)(aG, {
+              cost: dV,
+              loadout: fV
+            }), (0, AV.jsx)(jV.h, {
+              disabled: !MV || GV.pending,
               onClick: () => {
-                eI.act(0 === SI ? "loadoutUnlock" : "loadoutUpgrade", HI)
+                FV.act(0 === KV ? "loadoutUnlock" : "loadoutUpgrade", LV)
               },
-              children: 0 === SI ? aI(`${UI}:loadoutUnlock`) : aI(`${UI}:loadoutUpgrade`, {
-                tier: (0, oI.G)(SI + 1)
+              children: 0 === KV ? lV(`${TV}:loadoutUnlock`) : lV(`${TV}:loadoutUpgrade`, {
+                tier: (0, QV.A)(KV + 1)
               })
             })]
-          }), null === uI && fI > 1 && (0, mI.jsx)("span", {
+          }), null === dV && yV > 1 && (0, AV.jsx)("span", {
             className: "BoardHint",
-            children: aI(`${UI}:loadoutMaxed`)
-          }), SI > 0 && !GI && (0, mI.jsx)(vI.f, {
-            disabled: LI.pending,
+            children: lV(`${TV}:loadoutMaxed`)
+          }), KV > 0 && !IV && (0, AV.jsx)(jV.d, {
+            disabled: GV.pending,
             onClick: () => {
-              eI.act("loadoutEquip", HI)
+              FV.act("loadoutEquip", LV)
             },
-            children: aI(`${UI}:loadoutEquip`)
+            children: lV(`${TV}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function ML(II) {
+    function UG(VV) {
       let {
-        view: LI,
-        controller: eI,
-        perk: AI
-      } = II;
+        view: GV,
+        controller: FV,
+        perk: kV
+      } = VV;
       const {
-        t: XI
-      } = (0, yI.C)(), aI = LI.loadout, KI = aL(aI), SI = AI.loadoutPerkId, fI = CL();
-      return (0, mI.jsxs)(mI.Fragment, {
-        children: [(0, mI.jsx)(NL, {
-          icon: AI.loadoutPerkIcon,
-          name: AI.loadoutPerkName,
-          status: AI.loadoutPerkOwned ? null : XI(`${UI}:loadoutLocked`),
-          locked: !AI.loadoutPerkOwned,
-          equipped: AI.loadoutPerkEquipped
-        }), (0, mI.jsx)("p", {
+        t: iV
+      } = (0, XV.D)(), lV = GV.loadout, fV = lG(lV), KV = kV.loadoutPerkId, yV = tG();
+      return (0, AV.jsxs)(AV.Fragment, {
+        children: [(0, AV.jsx)(JG, {
+          icon: kV.loadoutPerkIcon,
+          name: kV.loadoutPerkName,
+          status: kV.loadoutPerkOwned ? null : iV(`${TV}:loadoutLocked`),
+          locked: !kV.loadoutPerkOwned,
+          equipped: kV.loadoutPerkEquipped
+        }), (0, AV.jsx)("p", {
           className: "BoardDescription",
-          children: AI.loadoutPerkDescription
-        }), (0, mI.jsxs)("div", {
-          ref: fI("act", SI),
+          children: kV.loadoutPerkDescription
+        }), (0, AV.jsxs)("div", {
+          ref: yV("act", KV),
           className: "BoardActions",
-          children: [!AI.loadoutPerkOwned && (0, mI.jsxs)("div", {
+          children: [!kV.loadoutPerkOwned && (0, AV.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, mI.jsx)(FL, {
-              cost: AI.loadoutPerkCost,
-              loadout: aI
-            }), (0, mI.jsx)(vI.k, {
-              disabled: !eL(aI, AI.loadoutPerkCost) || LI.pending,
+            children: [(0, AV.jsx)(aG, {
+              cost: kV.loadoutPerkCost,
+              loadout: lV
+            }), (0, AV.jsx)(jV.h, {
+              disabled: !FG(lV, kV.loadoutPerkCost) || GV.pending,
               onClick: () => {
-                eI.act("loadoutUnlock", SI)
+                FV.act("loadoutUnlock", KV)
               },
-              children: XI(`${UI}:loadoutUnlock`)
+              children: iV(`${TV}:loadoutUnlock`)
             })]
-          }), AI.loadoutPerkOwned && !AI.loadoutPerkEquipped && (0, mI.jsx)(vI.f, {
-            disabled: KI || LI.pending,
+          }), kV.loadoutPerkOwned && !kV.loadoutPerkEquipped && (0, AV.jsx)(jV.d, {
+            disabled: fV || GV.pending,
             onClick: () => {
-              eI.act("loadoutEquip", SI)
+              FV.act("loadoutEquip", KV)
             },
-            children: XI(`${UI}:loadoutEquip`)
-          }), AI.loadoutPerkOwned && !AI.loadoutPerkEquipped && KI && (0, mI.jsx)("span", {
+            children: iV(`${TV}:loadoutEquip`)
+          }), kV.loadoutPerkOwned && !kV.loadoutPerkEquipped && fV && (0, AV.jsx)("span", {
             className: "BoardHint",
-            children: XI(`${UI}:loadoutSocketsFullHint`)
-          }), AI.loadoutPerkEquipped && (0, mI.jsx)(vI.W, {
-            disabled: LI.pending,
+            children: iV(`${TV}:loadoutSocketsFullHint`)
+          }), kV.loadoutPerkEquipped && (0, AV.jsx)(jV.W, {
+            disabled: GV.pending,
             onClick: () => {
-              eI.act("loadoutUnequip", SI)
+              FV.act("loadoutUnequip", KV)
             },
-            children: XI(`${UI}:loadoutUnequip`)
+            children: iV(`${TV}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function NL(II) {
+    function JG(VV) {
       let {
-        icon: LI,
-        name: eI,
-        status: AI,
-        locked: XI,
-        equipped: aI
-      } = II;
+        icon: GV,
+        name: FV,
+        status: kV,
+        locked: iV,
+        equipped: lV
+      } = VV;
       const {
-        t: KI
-      } = (0, yI.C)();
-      return (0, mI.jsxs)(NI, {
-        icon: (0, mI.jsx)(FI, {
-          itemName: LI
+        t: fV
+      } = (0, XV.D)();
+      return (0, AV.jsxs)(JV, {
+        icon: (0, AV.jsx)(aV, {
+          itemName: GV
         }),
-        name: eI,
-        children: [null !== AI && (0, mI.jsx)("span", {
-          className: GI()("LoadoutStatusText", {
-            Locked: XI
+        name: FV,
+        children: [null !== kV && (0, AV.jsx)("span", {
+          className: IV()("LoadoutStatusText", {
+            Locked: iV
           }),
-          children: AI
-        }), aI && (0, mI.jsx)("span", {
+          children: kV
+        }), lV && (0, AV.jsx)("span", {
           className: "BoardBadge",
-          children: KI(`${UI}:loadoutEquippedBadge`)
+          children: fV(`${TV}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function ZL(II) {
+    function EG(VV) {
       let {
-        view: LI,
-        controller: eI
-      } = II;
-      const AI = LI.loadout;
-      if ("loadoutPerks" === LI.slot) {
-        const II = AI.loadoutPerks.find((II => II.loadoutPerkId === LI.selectedId));
-        return (0, mI.jsx)("section", {
+        view: GV,
+        controller: FV
+      } = VV;
+      const kV = GV.loadout;
+      if ("loadoutPerks" === GV.slot) {
+        const VV = kV.loadoutPerks.find((VV => VV.loadoutPerkId === GV.selectedId));
+        return (0, AV.jsx)("section", {
           className: "BoardDetail",
-          children: II && (0, mI.jsx)(ML, {
-            view: LI,
-            controller: eI,
-            perk: II
+          children: VV && (0, AV.jsx)(UG, {
+            view: GV,
+            controller: FV,
+            perk: VV
           })
         })
       }
-      const XI = XL(AI, LI.slot),
-        aI = XI.loadoutSlotOptions.find((II => II.loadoutOptionId === LI.selectedId));
-      return (0, mI.jsx)("section", {
+      const iV = iG(kV, GV.slot),
+        lV = iV.loadoutSlotOptions.find((VV => VV.loadoutOptionId === GV.selectedId));
+      return (0, AV.jsx)("section", {
         className: "BoardDetail",
-        children: aI && (0, mI.jsx)(OL, {
-          view: LI,
-          controller: eI,
-          slot: XI,
-          option: aI
+        children: lV && (0, AV.jsx)(CG, {
+          view: GV,
+          controller: FV,
+          slot: iV,
+          option: lV
         })
       })
     }
 
-    function jL(II) {
+    function uG(VV) {
       let {
-        view: LI,
-        controller: eI
-      } = II;
+        view: GV,
+        controller: FV
+      } = VV;
       const {
-        t: AI
-      } = (0, yI.C)(), XI = LI.loadout, aI = CL();
-      return (0, mI.jsxs)("nav", {
+        t: kV
+      } = (0, XV.D)(), iV = GV.loadout, lV = tG();
+      return (0, AV.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": AI(`${UI}:loadoutKit`),
-        children: [XI.loadoutSlots.map((II => {
-          const XI = II.loadoutSlotOptions.find((LI => LI.loadoutOptionId === II.loadoutSlotEquippedId));
-          return (0, mI.jsxs)("button", {
-            ref: aI("section", II.loadoutSlotKind),
+        "aria-label": kV(`${TV}:loadoutKit`),
+        children: [iV.loadoutSlots.map((VV => {
+          const iV = VV.loadoutSlotOptions.find((GV => GV.loadoutOptionId === VV.loadoutSlotEquippedId));
+          return (0, AV.jsxs)("button", {
+            ref: lV("section", VV.loadoutSlotKind),
             type: "button",
-            className: GI()("LoadoutKitSlot", {
-              Selected: LI.slot === II.loadoutSlotKind
+            className: IV()("LoadoutKitSlot", {
+              Selected: GV.slot === VV.loadoutSlotKind
             }),
             onClick: () => {
-              eI.selectSlot(II.loadoutSlotKind)
+              FV.selectSlot(VV.loadoutSlotKind)
             },
-            children: [(0, mI.jsx)("span", {
+            children: [(0, AV.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: XI && (0, mI.jsx)(FI, {
-                itemName: XI.loadoutOptionIcon
+              children: iV && (0, AV.jsx)(aV, {
+                itemName: iV.loadoutOptionIcon
               })
-            }), (0, mI.jsxs)("span", {
+            }), (0, AV.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, mI.jsxs)("span", {
+              children: [(0, AV.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, mI.jsx)("span", {
+                children: [(0, AV.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: AI(pL[II.loadoutSlotKind])
-                }), XI && (0, mI.jsx)(IL.b, {
-                  owned: XI.loadoutOptionOwnedTier,
-                  total: XI.loadoutOptionTiers.length
+                  children: kV(wG[VV.loadoutSlotKind])
+                }), iV && (0, AV.jsx)(VG.d, {
+                  owned: iV.loadoutOptionOwnedTier,
+                  total: iV.loadoutOptionTiers.length
                 })]
-              }), (0, mI.jsx)("span", {
+              }), (0, AV.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === XI || void 0 === XI ? void 0 : XI.loadoutOptionName
+                children: null === iV || void 0 === iV ? void 0 : iV.loadoutOptionName
               })]
             })]
-          }, II.loadoutSlotKind)
-        })), (0, mI.jsx)(QL, {
-          view: LI,
-          controller: eI
+          }, VV.loadoutSlotKind)
+        })), (0, AV.jsx)(rG, {
+          view: GV,
+          controller: FV
         })]
       })
     }
 
-    function QL(II) {
+    function rG(VV) {
       let {
-        view: LI,
-        controller: eI
-      } = II;
+        view: GV,
+        controller: FV
+      } = VV;
       const {
-        t: AI
-      } = (0, yI.C)(), XI = LI.loadout, aI = XI.loadoutPerks.filter((II => II.loadoutPerkEquipped)), KI = CL();
-      return (0, mI.jsxs)("button", {
-        ref: KI("section", "loadoutPerks"),
+        t: kV
+      } = (0, XV.D)(), iV = GV.loadout, lV = iV.loadoutPerks.filter((VV => VV.loadoutPerkEquipped)), fV = tG();
+      return (0, AV.jsxs)("button", {
+        ref: fV("section", "loadoutPerks"),
         type: "button",
-        className: GI()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === LI.slot
+        className: IV()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === GV.slot
         }),
         onClick: () => {
-          eI.selectSlot("loadoutPerks")
+          FV.selectSlot("loadoutPerks")
         },
-        children: [(0, mI.jsxs)("span", {
+        children: [(0, AV.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, mI.jsx)("span", {
+          children: [(0, AV.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: AI(pL.loadoutPerks)
-          }), (0, mI.jsx)("span", {
+            children: kV(wG.loadoutPerks)
+          }), (0, AV.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: AI(`${UI}:loadoutPerkCount`, {
-              equipped: String(aI.length),
-              max: String(XI.loadoutMaxPerks)
+            children: kV(`${TV}:loadoutPerkCount`, {
+              equipped: String(lV.length),
+              max: String(iV.loadoutMaxPerks)
             })
           })]
-        }), (0, mI.jsx)("span", {
+        }), (0, AV.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: XI.loadoutMaxPerks
-          }, ((II, LI) => {
-            const eI = aI[LI];
-            return (0, mI.jsxs)("span", {
-              className: GI()("LoadoutSocket", {
-                Filled: eI,
-                Empty: !eI
+            length: iV.loadoutMaxPerks
+          }, ((VV, GV) => {
+            const FV = lV[GV];
+            return (0, AV.jsxs)("span", {
+              className: IV()("LoadoutSocket", {
+                Filled: FV,
+                Empty: !FV
               }),
-              children: [(0, mI.jsx)("span", {
+              children: [(0, AV.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: eI && (0, mI.jsx)(FI, {
-                  itemName: eI.loadoutPerkIcon
+                children: FV && (0, AV.jsx)(aV, {
+                  itemName: FV.loadoutPerkIcon
                 })
-              }), (0, mI.jsx)("span", {
+              }), (0, AV.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: eI ? eI.loadoutPerkName : AI(`${UI}:loadoutPerkSocketEmpty`)
+                children: FV ? FV.loadoutPerkName : kV(`${TV}:loadoutPerkSocketEmpty`)
               })]
-            }, LI)
+            }, GV)
           }))
         })]
       })
     }
 
-    function iL(II) {
+    function ZG(VV) {
       let {
-        icon: LI,
-        name: eI,
-        selected: AI,
-        equipped: XI,
-        locked: aI,
-        ownedTier: KI,
-        tiers: SI,
-        buttonRef: fI,
-        onSelect: GI
-      } = II;
+        icon: GV,
+        name: FV,
+        selected: kV,
+        equipped: iV,
+        locked: lV,
+        ownedTier: fV,
+        tiers: KV,
+        buttonRef: yV,
+        onSelect: IV
+      } = VV;
       const {
-        t: uI
-      } = (0, yI.C)();
-      return (0, mI.jsxs)(MI, {
-        icon: (0, mI.jsx)(FI, {
-          itemName: LI
+        t: dV
+      } = (0, XV.D)();
+      return (0, AV.jsxs)(UV, {
+        icon: (0, AV.jsx)(aV, {
+          itemName: GV
         }),
-        name: eI,
-        selected: AI,
-        locked: aI,
-        buttonRef: fI,
-        onSelect: GI,
-        children: [XI && (0, mI.jsx)("span", {
+        name: FV,
+        selected: kV,
+        locked: lV,
+        buttonRef: yV,
+        onSelect: IV,
+        children: [iV && (0, AV.jsx)("span", {
           className: "BoardBadge",
-          children: uI(`${UI}:loadoutEquippedBadge`)
-        }), aI && (0, mI.jsx)("span", {
+          children: dV(`${TV}:loadoutEquippedBadge`)
+        }), lV && (0, AV.jsx)("span", {
           className: "BoardBadge Muted",
-          children: uI(`${UI}:loadoutLocked`)
-        }), !aI && (0, mI.jsx)(IL.b, {
-          owned: KI,
-          total: SI
+          children: dV(`${TV}:loadoutLocked`)
+        }), !lV && (0, AV.jsx)(VG.d, {
+          owned: fV,
+          total: KV
         })]
       })
     }
 
-    function VL(II) {
+    function WG(VV) {
       let {
-        view: LI,
-        controller: eI
-      } = II;
-      const AI = LI.loadout,
-        XI = CL();
-      if ("loadoutPerks" === LI.slot) return (0, mI.jsx)("div", {
+        view: GV,
+        controller: FV
+      } = VV;
+      const kV = GV.loadout,
+        iV = tG();
+      if ("loadoutPerks" === GV.slot) return (0, AV.jsx)("div", {
         className: "BoardTiles",
-        children: AI.loadoutPerks.map((II => (0, mI.jsx)(iL, {
-          icon: II.loadoutPerkIcon,
-          name: II.loadoutPerkName,
-          selected: LI.selectedId === II.loadoutPerkId,
-          equipped: II.loadoutPerkEquipped,
-          locked: !II.loadoutPerkOwned,
+        children: kV.loadoutPerks.map((VV => (0, AV.jsx)(ZG, {
+          icon: VV.loadoutPerkIcon,
+          name: VV.loadoutPerkName,
+          selected: GV.selectedId === VV.loadoutPerkId,
+          equipped: VV.loadoutPerkEquipped,
+          locked: !VV.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: XI("Xv", II.loadoutPerkId),
+          buttonRef: iV("Rj", VV.loadoutPerkId),
           onSelect: () => {
-            eI.select(II.loadoutPerkId)
+            FV.select(VV.loadoutPerkId)
           }
-        }, II.loadoutPerkId)))
+        }, VV.loadoutPerkId)))
       });
-      const aI = XL(AI, LI.slot);
-      return (0, mI.jsx)("div", {
+      const lV = iG(kV, GV.slot);
+      return (0, AV.jsx)("div", {
         className: "BoardTiles",
-        children: aI.loadoutSlotOptions.map((II => (0, mI.jsx)(iL, {
-          icon: II.loadoutOptionIcon,
-          name: II.loadoutOptionName,
-          selected: LI.selectedId === II.loadoutOptionId,
-          equipped: aI.loadoutSlotEquippedId === II.loadoutOptionId,
-          locked: 0 === II.loadoutOptionOwnedTier,
-          ownedTier: II.loadoutOptionOwnedTier,
-          tiers: II.loadoutOptionTiers.length,
-          buttonRef: XI("Xv", II.loadoutOptionId),
+        children: lV.loadoutSlotOptions.map((VV => (0, AV.jsx)(ZG, {
+          icon: VV.loadoutOptionIcon,
+          name: VV.loadoutOptionName,
+          selected: GV.selectedId === VV.loadoutOptionId,
+          equipped: lV.loadoutSlotEquippedId === VV.loadoutOptionId,
+          locked: 0 === VV.loadoutOptionOwnedTier,
+          ownedTier: VV.loadoutOptionOwnedTier,
+          tiers: VV.loadoutOptionTiers.length,
+          buttonRef: iV("Rj", VV.loadoutOptionId),
           onSelect: () => {
-            eI.select(II.loadoutOptionId)
+            FV.select(VV.loadoutOptionId)
           }
-        }, II.loadoutOptionId)))
+        }, VV.loadoutOptionId)))
       })
     }
 
-    function EL(II) {
+    function vG(VV) {
       let {
-        loadout: LI
-      } = II;
-      return (0, mI.jsx)(ZI, {
-        coins: LI.loadoutCoins,
-        children: LI.loadoutHeldParts.filter((II => II.loadoutHeldPartAmount > 0)).map((II => (0, mI.jsx)(nI, {
-          itemName: II.loadoutHeldPartItem,
-          amount: II.loadoutHeldPartAmount
-        }, II.loadoutHeldPartCurrency)))
+        loadout: GV
+      } = VV;
+      return (0, AV.jsx)(EV, {
+        coins: GV.loadoutCoins,
+        children: GV.loadoutHeldParts.filter((VV => VV.loadoutHeldPartAmount > 0)).map((VV => (0, AV.jsx)(mV, {
+          itemName: VV.loadoutHeldPartItem,
+          amount: VV.loadoutHeldPartAmount
+        }, VV.loadoutHeldPartCurrency)))
       })
     }
 
-    function xL(II) {
+    function SG(VV) {
       let {
-        controller: LI
-      } = II;
-      const eI = (0, uI.m)(HL, LI.getSnapshot()),
+        controller: GV
+      } = VV;
+      const FV = (0, dV.f)(LG, GV.getSnapshot()),
         {
-          t: AI
-        } = (0, yI.C)();
-      if (null === eI.loadout) return null;
-      const XI = eI.notice;
-      return (0, mI.jsx)(UL, {
-        view: eI,
-        onDismiss: LI.dismiss,
-        children: (0, mI.jsxs)(WI, {
-          open: eI.open,
-          onDismiss: LI.dismiss,
-          title: AI(`${UI}:loadoutTitle`),
+          t: kV
+        } = (0, XV.D)();
+      if (null === FV.loadout) return null;
+      const iV = FV.notice;
+      return (0, AV.jsx)(TG, {
+        view: FV,
+        onDismiss: GV.dismiss,
+        children: (0, AV.jsxs)(pV, {
+          open: FV.open,
+          onDismiss: GV.dismiss,
+          title: kV(`${TV}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, mI.jsx)(EL, {
-            loadout: eI.loadout
+          headerExtra: (0, AV.jsx)(vG, {
+            loadout: FV.loadout
           }),
-          statusRefused: null === XI || void 0 === XI ? void 0 : XI.loadoutNoticeRefused,
-          status: (0, mI.jsxs)(mI.Fragment, {
-            children: [(0, mI.jsx)("span", {
+          statusRefused: null === iV || void 0 === iV ? void 0 : iV.loadoutNoticeRefused,
+          status: (0, AV.jsxs)(AV.Fragment, {
+            children: [(0, AV.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: AI(`${UI}:loadoutRadioBadge`)
-            }), null !== XI && AI(`${UI}:${XI.loadoutNoticeKey}`, {
-              name: XI.loadoutNoticeName,
-              tier: (0, oI.G)(XI.loadoutNoticeTier),
-              max: String(eI.loadout.loadoutMaxPerks)
+              children: kV(`${TV}:loadoutRadioBadge`)
+            }), null !== iV && kV(`${TV}:${iV.loadoutNoticeKey}`, {
+              name: iV.loadoutNoticeName,
+              tier: (0, QV.A)(iV.loadoutNoticeTier),
+              max: String(FV.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, mI.jsx)(jL, {
-            view: eI,
-            controller: LI
-          }), (0, mI.jsx)(VL, {
-            view: eI,
-            controller: LI
-          }), (0, mI.jsx)(ZL, {
-            view: eI,
-            controller: LI
+          children: [(0, AV.jsx)(uG, {
+            view: FV,
+            controller: GV
+          }), (0, AV.jsx)(WG, {
+            view: FV,
+            controller: GV
+          }), (0, AV.jsx)(EG, {
+            view: FV,
+            controller: GV
           })]
         })
       })
     }
 
-    function YL(II, LI, eI) {
-      const AI = II.locatorEntries.find((II => II.locatorEntryId === eI));
-      if (!AI) return null;
-      const XI = AI.locatorEntryName;
-      if ("locatorDisarm" === LI) return AI.locatorEntryArmed ? {
-        board: rL(II, null),
-        notice: RL("locatorNoticeDisarmed", XI)
+    function PG(VV, GV, FV) {
+      const kV = VV.locatorEntries.find((VV => VV.locatorEntryId === FV));
+      if (!kV) return null;
+      const iV = kV.locatorEntryName;
+      if ("locatorDisarm" === GV) return kV.locatorEntryArmed ? {
+        board: HG(VV, null),
+        notice: nG("locatorNoticeDisarmed", iV)
       } : null;
-      if ("locatorArm" === LI) return AI.locatorEntryOwned && !AI.locatorEntryArmed ? {
-        board: rL(II, eI),
-        notice: RL("locatorNoticeArmed", XI)
+      if ("locatorArm" === GV) return kV.locatorEntryOwned && !kV.locatorEntryArmed ? {
+        board: HG(VV, FV),
+        notice: nG("locatorNoticeArmed", iV)
       } : null;
-      if (AI.locatorEntryOwned || II.locatorCoins < AI.locatorEntryPrice) return null;
-      const aI = rL({
-        ...II,
-        locatorCoins: II.locatorCoins - AI.locatorEntryPrice
-      }, eI);
+      if (kV.locatorEntryOwned || VV.locatorCoins < kV.locatorEntryPrice) return null;
+      const lV = HG({
+        ...VV,
+        locatorCoins: VV.locatorCoins - kV.locatorEntryPrice
+      }, FV);
       return {
         board: {
-          ...aI,
-          locatorEntries: aI.locatorEntries.map((II => II.locatorEntryId === eI ? {
-            ...II,
+          ...lV,
+          locatorEntries: lV.locatorEntries.map((VV => VV.locatorEntryId === FV ? {
+            ...VV,
             locatorEntryOwned: !0
-          } : II))
+          } : VV))
         },
-        notice: RL("locatorNoticeBought", XI)
+        notice: nG("locatorNoticeBought", iV)
       }
     }
 
-    function rL(II, LI) {
+    function HG(VV, GV) {
       return {
-        ...II,
-        locatorEntries: II.locatorEntries.map((II => {
-          const eI = II.locatorEntryId === LI;
-          return II.locatorEntryArmed === eI ? II : {
-            ...II,
-            locatorEntryArmed: eI
+        ...VV,
+        locatorEntries: VV.locatorEntries.map((VV => {
+          const FV = VV.locatorEntryId === GV;
+          return VV.locatorEntryArmed === FV ? VV : {
+            ...VV,
+            locatorEntryArmed: FV
           }
         }))
       }
     }
 
-    function RL(II, LI) {
+    function nG(VV, GV) {
       return {
-        locatorNoticeKey: II,
+        locatorNoticeKey: VV,
         locatorNoticeRefused: !1,
-        locatorNoticeName: LI
+        locatorNoticeName: GV
       }
     }
-    const qL = "containmentLocatorView";
-    class tL extends LL {
-      constructor(II, LI, eI, AI) {
-        super(II, LI, eI, AI, ((II, LI) => ({
+    const xG = "containmentLocatorView";
+    class sG extends GG {
+      constructor(VV, GV, FV, kV) {
+        super(VV, GV, FV, kV, ((VV, GV) => ({
           messageType: "containmentLocatorAction",
           data: {
-            locatorAction: II,
-            locatorAnomalyId: LI
+            locatorAction: VV,
+            locatorAnomalyId: GV
           }
-        })), YL), this.snapshot = this.buildSnapshot()
+        })), PG), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(II) {
-        return II.locatorMessageOpens
+      messageOpens(VV) {
+        return VV.locatorMessageOpens
       }
-      messageNotice(II) {
-        return II.locatorNotice
+      messageNotice(VV) {
+        return VV.locatorNotice
       }
-      openingSelection(II) {
-        var LI;
-        const eI = II.locatorEntries;
-        return (null !== (LI = eI.find((II => II.locatorEntryArmed))) && void 0 !== LI ? LI : eI[0]).locatorEntryId
+      openingSelection(VV) {
+        var GV;
+        const FV = VV.locatorEntries;
+        return (null !== (GV = FV.find((VV => VV.locatorEntryArmed))) && void 0 !== GV ? GV : FV[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1830,605 +1872,563 @@ export const modules = {
         }
       }
     }
-    const gL = {
-        locatorContained: `${UI}:locatorFlavourContained`,
-        locatorEncountered: `${UI}:locatorFlavourEncountered`,
-        locatorUnseen: `${UI}:locatorFlavourUnseen`
+    const NG = {
+        locatorContained: `${TV}:locatorFlavourContained`,
+        locatorEncountered: `${TV}:locatorFlavourEncountered`,
+        locatorUnseen: `${TV}:locatorFlavourUnseen`
       },
-      PL = {
+      zG = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${UI}:locatorAttunedNormal`,
-        codexHardOnly: `${UI}:locatorAttunedHard`
+        codexNormalOnly: `${TV}:locatorAttunedNormal`,
+        codexHardOnly: `${TV}:locatorAttunedHard`
       };
 
-    function bL() {
-      return (0, mI.jsx)(mI.Fragment, {
+    function bG() {
+      return (0, AV.jsx)(AV.Fragment, {
         children: Array.from({
           length: 5
-        }, ((II, LI) => (0, mI.jsx)("span", {
+        }, ((VV, GV) => (0, AV.jsx)("span", {
           className: "LocatorFly",
-          children: (0, mI.jsx)("img", {
+          children: (0, AV.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, LI)))
+        }, GV)))
       })
     }
 
-    function kL(II) {
+    function hG(VV) {
       let {
-        entry: LI
-      } = II;
+        entry: GV
+      } = VV;
       const {
-        t: eI
-      } = (0, yI.C)();
-      return LI.locatorEntryArmed ? (0, mI.jsx)("span", {
+        t: FV
+      } = (0, XV.D)();
+      return GV.locatorEntryArmed ? (0, AV.jsx)("span", {
         className: "BoardBadge Armed",
-        children: eI(`${UI}:locatorArmedBadge`)
-      }) : LI.locatorEntryOwned ? (0, mI.jsx)("span", {
+        children: FV(`${TV}:locatorArmedBadge`)
+      }) : GV.locatorEntryOwned ? (0, AV.jsx)("span", {
         className: "BoardBadge",
-        children: eI(`${UI}:locatorOwnedBadge`)
+        children: FV(`${TV}:locatorOwnedBadge`)
       }) : null
     }
 
-    function oL(II) {
+    function QG(VV) {
       let {
-        entry: LI,
-        coins: eI,
-        inTile: AI = !1
-      } = II;
-      return (0, mI.jsx)(nI, {
-        itemName: sI,
-        amount: LI.locatorEntryPrice,
-        held: eI,
-        inTile: AI
+        entry: GV,
+        coins: FV,
+        inTile: kV = !1
+      } = VV;
+      return (0, AV.jsx)(mV, {
+        itemName: cV,
+        amount: GV.locatorEntryPrice,
+        held: FV,
+        inTile: kV
       })
     }
 
-    function Ie(II) {
+    function VF(VV) {
       let {
-        view: LI,
-        controller: eI,
-        entry: AI
-      } = II;
+        view: GV,
+        controller: FV,
+        entry: kV
+      } = VV;
       const {
-        t: XI
-      } = (0, yI.C)(), aI = AI.locatorEntryId, KI = LI.locators.locatorEntries.find((II => II.locatorEntryArmed && II !== AI));
-      return (0, mI.jsxs)("div", {
+        t: iV
+      } = (0, XV.D)(), lV = kV.locatorEntryId, fV = GV.locators.locatorEntries.find((VV => VV.locatorEntryArmed && VV !== kV));
+      return (0, AV.jsxs)("div", {
         className: "BoardActions",
-        children: [AI.locatorEntryArmed && (0, mI.jsx)(vI.W, {
-          disabled: LI.pending,
+        children: [kV.locatorEntryArmed && (0, AV.jsx)(jV.W, {
+          disabled: GV.pending,
           onClick: () => {
-            eI.act("locatorDisarm", aI)
+            FV.act("locatorDisarm", lV)
           },
-          children: XI(`${UI}:locatorDisarm`)
-        }), AI.locatorEntryOwned && !AI.locatorEntryArmed && (0, mI.jsx)(vI.f, {
-          disabled: LI.pending,
+          children: iV(`${TV}:locatorDisarm`)
+        }), kV.locatorEntryOwned && !kV.locatorEntryArmed && (0, AV.jsx)(jV.d, {
+          disabled: GV.pending,
           onClick: () => {
-            eI.act("locatorArm", aI)
+            FV.act("locatorArm", lV)
           },
-          children: XI(`${UI}:locatorArm`)
-        }), !AI.locatorEntryOwned && (0, mI.jsxs)("div", {
+          children: iV(`${TV}:locatorArm`)
+        }), !kV.locatorEntryOwned && (0, AV.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, mI.jsx)(oL, {
-            entry: AI,
-            coins: LI.locators.locatorCoins
-          }), (0, mI.jsx)(vI.k, {
-            disabled: LI.locators.locatorCoins < AI.locatorEntryPrice || LI.pending,
+          children: [(0, AV.jsx)(QG, {
+            entry: kV,
+            coins: GV.locators.locatorCoins
+          }), (0, AV.jsx)(jV.h, {
+            disabled: GV.locators.locatorCoins < kV.locatorEntryPrice || GV.pending,
             onClick: () => {
-              eI.act("locatorBuy", aI)
+              FV.act("locatorBuy", lV)
             },
-            children: XI(`${UI}:locatorBuy`)
+            children: iV(`${TV}:locatorBuy`)
           })]
-        }), KI && !AI.locatorEntryArmed && (0, mI.jsx)("span", {
+        }), fV && !kV.locatorEntryArmed && (0, AV.jsx)("span", {
           className: "BoardHint",
-          children: XI(`${UI}:locatorReplacesHint`, {
-            name: KI.locatorEntryName
+          children: iV(`${TV}:locatorReplacesHint`, {
+            name: fV.locatorEntryName
           })
         })]
       })
     }
 
-    function Le(II) {
+    function GF(VV) {
       let {
-        entry: LI
-      } = II;
-      return "locatorUnseen" === LI.locatorEntryStanding ? (0, mI.jsx)(FI, {
+        entry: GV
+      } = VV;
+      return "locatorUnseen" === GV.locatorEntryStanding ? (0, AV.jsx)(aV, {
         itemName: "Compass"
-      }) : (0, mI.jsx)(lI, {
-        anomalyId: LI.locatorEntryId,
-        caught: "locatorContained" === LI.locatorEntryStanding
+      }) : (0, AV.jsx)(BV, {
+        anomalyId: GV.locatorEntryId,
+        caught: "locatorContained" === GV.locatorEntryStanding
       })
     }
 
-    function ee(II) {
+    function FF(VV) {
       let {
-        view: LI,
-        controller: eI,
-        entry: AI
-      } = II;
+        view: GV,
+        controller: FV,
+        entry: kV
+      } = VV;
       const {
-        t: XI
-      } = (0, yI.C)(), aI = PL[AI.locatorEntryDifficulty];
-      return (0, mI.jsxs)("section", {
+        t: iV
+      } = (0, XV.D)(), lV = zG[kV.locatorEntryDifficulty];
+      return (0, AV.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, mI.jsxs)("div", {
-          className: GI()("LocatorLabel", {
-            Armed: AI.locatorEntryArmed
+        children: [(0, AV.jsxs)("div", {
+          className: IV()("LocatorLabel", {
+            Armed: kV.locatorEntryArmed
           }),
-          children: [(0, mI.jsx)(NI, {
-            icon: (0, mI.jsx)(Le, {
-              entry: AI
+          children: [(0, AV.jsx)(JV, {
+            icon: (0, AV.jsx)(GF, {
+              entry: kV
             }),
-            name: XI(`${UI}:locatorName`, {
-              name: AI.locatorEntryName
+            name: iV(`${TV}:locatorName`, {
+              name: kV.locatorEntryName
             }),
-            children: (0, mI.jsx)(kL, {
-              entry: AI
+            children: (0, AV.jsx)(hG, {
+              entry: kV
             })
-          }), (0, mI.jsx)("p", {
+          }), (0, AV.jsx)("p", {
             className: "BoardDescription",
-            children: XI(AI.locatorEntryArmed ? `${UI}:locatorFlavourArmed` : gL[AI.locatorEntryStanding])
-          }), null !== aI && (0, mI.jsx)("p", {
+            children: iV(kV.locatorEntryArmed ? `${TV}:locatorFlavourArmed` : NG[kV.locatorEntryStanding])
+          }), null !== lV && (0, AV.jsx)("p", {
             className: "LocatorAttuned",
-            children: XI(aI)
-          }), (0, mI.jsx)("p", {
+            children: iV(lV)
+          }), (0, AV.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: XI(`${UI}:locatorUsage`)
+            children: iV(`${TV}:locatorUsage`)
           })]
-        }), (0, mI.jsx)(Ie, {
-          view: LI,
-          controller: eI,
-          entry: AI
+        }), (0, AV.jsx)(VF, {
+          view: GV,
+          controller: FV,
+          entry: kV
         })]
       })
     }
 
-    function Ae(II) {
+    function kF(VV) {
       let {
-        controller: LI
-      } = II;
-      const eI = (0, uI.m)(qL, LI.getSnapshot()),
+        controller: GV
+      } = VV;
+      const FV = (0, dV.f)(xG, GV.getSnapshot()),
         {
-          t: AI
-        } = (0, yI.C)(),
-        XI = eI.locators;
-      if (null === XI) return null;
-      const aI = XI.locatorEntries.find((II => II.locatorEntryId === eI.selectedId)),
-        KI = eI.notice;
-      return (0, mI.jsxs)(WI, {
-        open: eI.open,
-        onDismiss: LI.dismiss,
-        title: AI(`${UI}:locatorTitle`),
+          t: kV
+        } = (0, XV.D)(),
+        iV = FV.locators;
+      if (null === iV) return null;
+      const lV = iV.locatorEntries.find((VV => VV.locatorEntryId === FV.selectedId)),
+        fV = FV.notice;
+      return (0, AV.jsxs)(pV, {
+        open: FV.open,
+        onDismiss: GV.dismiss,
+        title: kV(`${TV}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, mI.jsx)(bL, {}),
-        headerExtra: (0, mI.jsx)(ZI, {
-          coins: XI.locatorCoins
+        decor: (0, AV.jsx)(bG, {}),
+        headerExtra: (0, AV.jsx)(EV, {
+          coins: iV.locatorCoins
         }),
-        statusRefused: null === KI || void 0 === KI ? void 0 : KI.locatorNoticeRefused,
-        status: (0, mI.jsxs)(mI.Fragment, {
-          children: [(0, mI.jsx)("span", {
+        statusRefused: null === fV || void 0 === fV ? void 0 : fV.locatorNoticeRefused,
+        status: (0, AV.jsxs)(AV.Fragment, {
+          children: [(0, AV.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: AI(`${UI}:locatorKeeperName`)
-          }), null !== KI && AI(`${UI}:${KI.locatorNoticeKey}`, {
-            name: KI.locatorNoticeName
+            children: kV(`${TV}:locatorKeeperName`)
+          }), null !== fV && kV(`${TV}:${fV.locatorNoticeKey}`, {
+            name: fV.locatorNoticeName
           })]
         }),
-        children: [(0, mI.jsx)("div", {
+        children: [(0, AV.jsx)("div", {
           className: "BoardTiles",
-          children: XI.locatorEntries.map((II => (0, mI.jsxs)(MI, {
-            icon: (0, mI.jsx)(Le, {
-              entry: II
+          children: iV.locatorEntries.map((VV => (0, AV.jsxs)(UV, {
+            icon: (0, AV.jsx)(GF, {
+              entry: VV
             }),
-            name: II.locatorEntryName,
-            selected: II === aI,
+            name: VV.locatorEntryName,
+            selected: VV === lV,
             locked: !1,
-            className: GI()("LocatorTag", {
-              Armed: II.locatorEntryArmed
+            className: IV()("LocatorTag", {
+              Armed: VV.locatorEntryArmed
             }),
             onSelect: () => {
-              LI.select(II.locatorEntryId)
+              GV.select(VV.locatorEntryId)
             },
-            children: [(0, mI.jsx)(kL, {
-              entry: II
-            }), !II.locatorEntryOwned && (0, mI.jsx)(oL, {
-              entry: II,
-              coins: XI.locatorCoins,
+            children: [(0, AV.jsx)(hG, {
+              entry: VV
+            }), !VV.locatorEntryOwned && (0, AV.jsx)(QG, {
+              entry: VV,
+              coins: iV.locatorCoins,
               inTile: !0
             })]
-          }, II.locatorEntryId)))
-        }), (0, mI.jsx)(ee, {
-          view: eI,
-          controller: LI,
-          entry: aI
+          }, VV.locatorEntryId)))
+        }), (0, AV.jsx)(FF, {
+          view: FV,
+          controller: GV,
+          entry: lV
         })]
       })
     }
 
-    function Xe(II) {
+    function iF(VV) {
       let {
-        loadout: LI,
-        codex: eI,
-        locator: AI
-      } = II;
-      return (0, mI.jsxs)(mI.Fragment, {
-        children: [(0, mI.jsx)(xL, {
-          controller: LI
-        }), (0, mI.jsx)(kI, {
-          controller: eI
-        }), (0, mI.jsx)(Ae, {
-          controller: AI
+        loadout: GV,
+        codex: FV,
+        locator: kV
+      } = VV;
+      return (0, AV.jsxs)(AV.Fragment, {
+        children: [(0, AV.jsx)(SG, {
+          controller: GV
+        }), (0, AV.jsx)(hV, {
+          controller: FV
+        }), (0, AV.jsx)(kF, {
+          controller: kV
         })]
       })
     }
-    var ae = eI(45216);
-    class Ke {
-      constructor(II) {
-        this.sendMessageToServer = II, this.replyTimer = null, this.listeners = new Set
+    var lF = FV(45286);
+    class fF {
+      constructor(VV) {
+        this.sendMessageToServer = VV, this.replyTimer = null, this.listeners = new Set
       }
       isPending() {
         return null !== this.replyTimer
       }
-      send(II, LI) {
+      send(VV, GV) {
         return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, LI(), this.notify()
-        }), ae.b), this.sendMessageToServer(II), this.notify(), !0)
+          this.replyTimer = null, GV(), this.notify()
+        }), lF.b), this.sendMessageToServer(VV), this.notify(), !0)
       }
       settle() {
         return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
       }
-      subscribe(II) {
-        return this.listeners.add(II), () => {
-          this.listeners.delete(II)
+      subscribe(VV) {
+        return this.listeners.add(VV), () => {
+          this.listeners.delete(VV)
         }
       }
       dispose() {
         this.settle(), this.listeners.clear()
       }
       notify() {
-        for (const II of this.listeners) II()
+        for (const VV of this.listeners) VV()
       }
     }
-    var Se = eI(65801);
-    const fe = new Map([
-      ["npc_general", JL],
-      ["npc_tentacle_guy", Se]
+    var KF = FV(65585);
+    const yF = new Map([
+      ["npc_general", eG],
+      ["npc_tentacle_guy", KF]
     ]);
 
-    function Ge(II) {
-      const LI = fe.get(II);
-      if (void 0 === LI) return null;
-      const eI = document.createElement("img");
-      return eI.src = LI, eI.alt = "", eI.draggable = !1, eI.style.imageRendering = "pixelated", eI
+    function IF(VV) {
+      const GV = yF.get(VV);
+      if (void 0 === GV) return null;
+      const FV = document.createElement("img");
+      return FV.src = GV, FV.alt = "", FV.draggable = !1, FV.style.imageRendering = "pixelated", FV
     }
-    const ue = function() {
-      let II, LI = !1,
-        eI = null,
-        fI = null;
-      const GI = [],
-        uI = II => {
-          for (const LI of GI) LI !== II && LI.close();
-          (0, SI.x)()
+    const dF = function() {
+      let VV, GV = !1,
+        FV = null,
+        yV = null;
+      const IV = [],
+        dV = VV => {
+          for (const GV of IV) GV !== VV && GV.close();
+          (0, KV.C)()
         },
-        yI = II => {
-          II && (0, SI.o)()
+        XV = VV => {
+          VV && (0, KV.o)()
         },
-        TI = new Ke((LI => {
-          II.sendMessageToServer(LI.messageType, LI.data)
+        MV = new fF((GV => {
+          VV.sendMessageToServer(GV.messageType, GV.data)
         })),
-        HI = new vL((II => {
-          KI.i.zy(HL, II, !0)
-        }), uI, yI, TI),
-        vI = new iI((II => {
-          KI.i.zy(QI, II, !0)
-        }), uI, yI),
-        cI = new tL((II => {
-          KI.i.zy(qL, II, !0)
-        }), uI, yI, TI);
-      GI.push(HI, vI, cI);
+        LV = new jG((VV => {
+          fV.i.wX(LG, VV, !0)
+        }), dV, XV, MV),
+        jV = new ZV((VV => {
+          fV.i.wX(rV, VV, !0)
+        }), dV, XV),
+        RV = new sG((VV => {
+          fV.i.wX(xG, VV, !0)
+        }), dV, XV, MV);
+      IV.push(LV, jV, RV);
       return {
-        onCreate: LI => {
-          II = LI, eI = (0, SI.I)(null, {
-            content: (0, AI.createElement)(Xe, {
-              loadout: HI,
-              codex: vI,
-              locator: cI
+        onCreate: GV => {
+          VV = GV, FV = (0, KV.Q)(null, {
+            content: (0, kV.createElement)(iF, {
+              loadout: LV,
+              codex: jV,
+              locator: RV
             }),
             onClose: () => {
-              for (const II of GI) II.close()
+              for (const VV of IV) VV.close()
             }
-          }), fI = (0, aI.f)(Ge)
+          }), yV = (0, lV.d)(IF)
         },
-        onReceivedMessageFromServer: (II, LI) => {
-          "containmentLoadout" === II ? HI.Ry(LI) : "containmentLoadoutClose" === II ? HI.isOpen() && (HI.close(), (0, SI.m)()) : "containmentCodex" === II ? vI.Ry(LI) : "containmentLocator" === II && cI.Ry(LI)
+        onReceivedMessageFromServer: (VV, GV) => {
+          "containmentLoadout" === VV ? LV.WX(GV) : "containmentLoadoutClose" === VV ? LV.isOpen() && (LV.close(), (0, KV.m)()) : "containmentCodex" === VV ? jV.WX(GV) : "containmentLocator" === VV && RV.WX(GV)
         },
-        gy: () => {
-          LI || XI.e.get("loadingOverlayVisible") || (LI = !0, II.sendMessageToServer("containmentEntered", null))
+        PX: () => {
+          GV || iV.e.get("loadingOverlayVisible") || (GV = !0, VV.sendMessageToServer("containmentEntered", null))
         },
         onClose: () => {
-          var II, LI;
-          null === (II = eI) || void 0 === II || II(), eI = null, null === (LI = fI) || void 0 === LI || LI(), fI = null;
-          for (const eI of GI) eI.dispose();
-          TI.dispose()
+          var VV, GV;
+          null === (VV = FV) || void 0 === VV || VV(), FV = null, null === (GV = yV) || void 0 === GV || GV(), yV = null;
+          for (const FV of IV) FV.dispose();
+          MV.dispose()
         }
       }
     }
   },
-  38961: (II, LI, eI) => {
-    eI.d(LI, {
-      A: () => ZI,
-      B: () => jI,
-      E: () => MI,
-      F: () => QI,
-      b: () => fI,
-      f: () => FI,
-      h: () => SI,
-      l: () => OI,
-      m: () => sI,
-      o: () => CI,
-      p: () => DI,
-      r: () => nI,
-      t: () => UI,
-      w: () => NI
+  39031: (VV, GV, FV) => {
+    FV.d(GV, {
+      D: () => TV,
+      F: () => JV,
+      I: () => EV,
+      L: () => uV,
+      O: () => UV,
+      Q: () => rV,
+      e: () => yV,
+      i: () => aV,
+      m: () => KV,
+      n: () => CV,
+      r: () => cV,
+      u: () => tV,
+      w: () => DV,
+      z: () => mV
     });
-    var AI = eI(42);
-    const XI = {
+    var kV = FV(36);
+    const iV = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      aI = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      KI = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      SI = aI.filter((II => "docsButton" !== II)),
-      fI = KI.filter((II => "aiHelperButton" !== II)),
-      GI = "codeEditorTutorials",
-      uI = {
+      lV = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      fV = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      KV = lV.filter((VV => "docsButton" !== VV)),
+      yV = fV.filter((VV => "aiHelperButton" !== VV)),
+      IV = "codeEditorTutorials",
+      dV = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      yI = {
+      XV = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let TI = null,
-      HI = null;
-    const vI = new Set,
-      cI = new Set;
-    let JI = null;
-    const BI = new Set,
-      hI = new Set;
+    let MV = null,
+      LV = null;
+    const jV = new Set,
+      RV = new Set;
+    let eV = null;
+    const gV = new Set,
+      YV = new Set;
 
-    function pI() {
-      hI.forEach((II => {
-        II()
+    function wV() {
+      YV.forEach((VV => {
+        VV()
       }))
     }
 
-    function zI() {
-      if (!TI) {
-        const II = AI.g.getItem(GI);
-        TI = {
+    function oV() {
+      if (!MV) {
+        const VV = kV.j.getItem(IV);
+        MV = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof II && null !== II ? II : {}
+          ..."object" === typeof VV && null !== VV ? VV : {}
         }
       }
-      return TI
+      return MV
     }
 
-    function dI(II) {
-      const LI = zI();
-      LI[II] || (TI = {
-        ...LI,
-        [II]: !0
-      }, AI.g.setItem(GI, TI))
+    function OV(VV) {
+      const GV = oV();
+      GV[VV] || (MV = {
+        ...GV,
+        [VV]: !0
+      }, kV.j.setItem(IV, MV))
     }
 
-    function CI(II) {
-      return "docsOverview" === II ? aI : "aiHelperOverview" === II ? KI : HI ? XI[HI] : []
+    function tV(VV) {
+      return "docsOverview" === VV ? lV : "aiHelperOverview" === VV ? fV : LV ? iV[LV] : []
     }
 
-    function wI(II) {
-      return ("worldCodeButton" !== II || !zI().worldCodeIntroShown) && !BI.has(II)
+    function qV(VV) {
+      return ("worldCodeButton" !== VV || !oV().worldCodeIntroShown) && !gV.has(VV)
     }
 
-    function mI(II) {
-      var LI;
-      return (null === (LI = JI) || void 0 === LI ? void 0 : LI.name) === II ? JI.stepsDone : vI
+    function AV(VV) {
+      var GV;
+      return (null === (GV = eV) || void 0 === GV ? void 0 : GV.name) === VV ? eV.stepsDone : jV
     }
 
-    function UI(II, LI) {
-      if (! function(II) {
-          return JI ? JI.name === II : "welcome" === II
-        }(II) || !wI(LI) || mI(II).has(LI)) return !1;
-      if (JI) return !0;
-      const eI = uI[LI];
-      return eI ? !zI()[eI] || cI.has(LI) : !zI()[yI[II]]
+    function TV(VV, GV) {
+      if (! function(VV) {
+          return eV ? eV.name === VV : "welcome" === VV
+        }(VV) || !qV(GV) || AV(VV).has(GV)) return !1;
+      if (eV) return !0;
+      const FV = dV[GV];
+      return FV ? !oV()[FV] || RV.has(GV) : !oV()[XV[VV]]
     }
 
-    function sI(II) {
-      var LI;
-      return null !== (LI = CI(II).find((LI => UI(II, LI)))) && void 0 !== LI ? LI : null
+    function cV(VV) {
+      var GV;
+      return null !== (GV = tV(VV).find((GV => TV(VV, GV)))) && void 0 !== GV ? GV : null
     }
 
-    function WI(II) {
-      var LI;
-      dI(yI[II]), (null === (LI = JI) || void 0 === LI ? void 0 : LI.name) === II && (JI = null)
+    function pV(VV) {
+      var GV;
+      OV(XV[VV]), (null === (GV = eV) || void 0 === GV ? void 0 : GV.name) === VV && (eV = null)
     }
 
-    function FI(II) {
-      const LI = (JI ? [JI.name] : ["welcome", "docsOverview"]).find((LI => sI(LI) === II));
-      if (!LI) return;
-      mI(LI).add(II);
-      const eI = uI[II];
-      eI && (dI(eI), JI || cI.add(II)), null === sI(LI) && WI(LI), pI()
+    function aV(VV) {
+      const GV = (eV ? [eV.name] : ["welcome", "docsOverview"]).find((GV => cV(GV) === VV));
+      if (!GV) return;
+      AV(GV).add(VV);
+      const FV = dV[VV];
+      FV && (OV(FV), eV || RV.add(VV)), null === cV(GV) && pV(GV), wV()
     }
 
-    function lI(II, LI) {
-      const eI = CI(II),
-        AI = mI(II);
-      for (let XI = eI.indexOf(LI) - 1; XI >= 0; XI--)
-        if (AI.has(eI[XI]) && wI(eI[XI])) return eI[XI];
+    function BV(VV, GV) {
+      const FV = tV(VV),
+        kV = AV(VV);
+      for (let iV = FV.indexOf(GV) - 1; iV >= 0; iV--)
+        if (kV.has(FV[iV]) && qV(FV[iV])) return FV[iV];
       return null
     }
 
-    function nI(II, LI) {
-      return null !== lI(II, LI)
+    function mV(VV, GV) {
+      return null !== BV(VV, GV)
     }
 
-    function DI(II, LI) {
-      const eI = lI(II, LI);
-      eI && (mI(II).delete(eI), pI())
+    function DV(VV, GV) {
+      const FV = BV(VV, GV);
+      FV && (AV(VV).delete(FV), wV())
     }
 
-    function OI(II) {
-      WI(II), "welcome" === II && CI("welcome").forEach((II => {
-        const LI = uI[II];
-        LI && dI(LI)
-      })), pI()
+    function CV(VV) {
+      pV(VV), "welcome" === VV && tV("welcome").forEach((VV => {
+        const GV = dV[VV];
+        GV && OV(GV)
+      })), wV()
     }
 
-    function MI(II) {
-      JI = {
-        name: II,
+    function UV(VV) {
+      eV = {
+        name: VV,
         stepsDone: new Set
-      }, pI()
+      }, wV()
     }
 
-    function NI() {
-      (JI || 0 !== vI.size || 0 !== cI.size) && (JI = null, vI.clear(), cI.clear(), pI())
+    function JV() {
+      (eV || 0 !== jV.size || 0 !== RV.size) && (eV = null, jV.clear(), RV.clear(), wV())
     }
 
-    function ZI(II, LI) {
-      const eI = LI ? II : HI === II ? null : HI;
-      eI !== HI && (HI = eI, pI())
+    function EV(VV, GV) {
+      const FV = GV ? VV : LV === VV ? null : LV;
+      FV !== LV && (LV = FV, wV())
     }
 
-    function jI(II, LI) {
-      BI.has(II) === LI && (LI ? BI.delete(II) : BI.add(II), pI())
+    function uV(VV, GV) {
+      gV.has(VV) === GV && (GV ? gV.delete(VV) : gV.add(VV), wV())
     }
 
-    function QI(II) {
-      return hI.add(II), () => {
-        hI.delete(II)
+    function rV(VV) {
+      return YV.add(VV), () => {
+        YV.delete(VV)
       }
     }
   },
-  65654: (II, LI, eI) => {
-    var AI = {
-      "./breach-zero-uncaught.webp": 65660,
-      "./breach-zero.webp": 65666,
-      "./brood-father-uncaught.webp": 65672,
-      "./brood-father.webp": 65681,
-      "./carousel-uncaught.webp": 65689,
-      "./carousel.webp": 65697,
-      "./deadlock-uncaught.webp": 65702,
-      "./deadlock.webp": 65708,
-      "./doom-warlord-uncaught.webp": 65713,
-      "./doom-warlord.webp": 65722,
-      "./frost-revenant-uncaught.webp": 65725,
-      "./frost-revenant.webp": 65730,
-      "./hollow-choir-uncaught.webp": 65736,
-      "./hollow-choir.webp": 65739,
-      "./magma-warden-uncaught.webp": 65748,
-      "./magma-warden.webp": 65750,
-      "./patient-zero-uncaught.webp": 65754,
-      "./patient-zero.webp": 65762,
-      "./siege-engine-uncaught.webp": 65765,
-      "./siege-engine.webp": 65774,
-      "./warp-stalker-uncaught.webp": 65780,
-      "./warp-stalker.webp": 65785
-    };
-
-    function XI(II) {
-      var LI = aI(II);
-      return eI(LI)
-    }
-
-    function aI(II) {
-      if (!eI.o(AI, II)) {
-        var LI = new Error("Cannot find module '" + II + "'");
-        throw LI.code = "MODULE_NOT_FOUND", LI
-      }
-      return AI[II]
-    }
-    XI.keys = function() {
-      return Object.keys(AI)
-    }, XI.resolve = aI, II.exports = XI, XI.id = 65654
+  65452: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  65660: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  65461: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  65666: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  65467: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  65672: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  65472: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  65681: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  65476: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  65689: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  65478: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  65697: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  65484: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  65702: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  65489: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  65708: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  65497: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  65713: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  65505: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  65722: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  65512: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  65725: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  65517: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  65730: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  65522: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  65736: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  65524: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  65739: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  65531: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  65748: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  65538: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  65750: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  65544: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  65754: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  65550: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  65762: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  65556: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  65765: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  65565: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  65774: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  65573: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
   },
-  65780: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  65577: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   },
-  65785: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
-  },
-  65801: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  65585: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

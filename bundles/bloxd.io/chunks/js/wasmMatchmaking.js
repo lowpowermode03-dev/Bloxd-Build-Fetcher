@@ -1,23 +1,23 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  42725: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      InGameUi: () => XI.b,
-      JoinWaitPrewarm: () => aI.e,
-      LobbyLeaderboard: () => KI.d,
-      loadCharacterCustomisationUI: () => AI.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => AI.loadCharacterPreview,
-      loadGameAheadOfCode: () => AI.loadGameAheadOfCode,
-      matchmakeAndPlay: () => AI.matchmakeAndPlay,
-      matchmakeForAhead: () => AI.matchmakeForAhead,
-      setUpGame: () => AI.setUpGame
+  42707: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      InGameUi: () => iV.b,
+      JoinWaitPrewarm: () => lV.e,
+      LobbyLeaderboard: () => fV.d,
+      loadCharacterCustomisationUI: () => kV.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => kV.loadCharacterPreview,
+      loadGameAheadOfCode: () => kV.loadGameAheadOfCode,
+      matchmakeAndPlay: () => kV.matchmakeAndPlay,
+      matchmakeForAhead: () => kV.matchmakeForAhead,
+      setUpGame: () => kV.setUpGame
     });
-    var AI = eI(42074),
-      XI = eI(42131),
-      aI = eI(42720),
-      KI = eI(42704)
+    var kV = FV(42085),
+      iV = FV(42156),
+      lV = FV(42699),
+      fV = FV(42686)
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

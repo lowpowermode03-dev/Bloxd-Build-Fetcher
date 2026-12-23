@@ -1,776 +1,393 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  55041: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      ReadExrDataAsync: () => Mm,
-      _ExrTextureLoader: () => jm
+  54990: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV
     });
-    var Qk = Gk(43376),
-      hk = Gk(43515),
-      ck = Gk(43612);
-    const xk = 4,
-      Hk = 4,
-      Jk = 1,
-      dk = 2,
-      Zk = 8,
-      jk = 65536,
-      Mk = jk >> 3,
-      nk = 14,
-      ek = 65537,
-      Xk = 1 << nk,
-      Uk = Xk - 1,
-      gk = 59,
-      lk = 63,
-      pk = 2 + lk - gk;
-    var qk, Ck;
-
-    function Rk(kk, mk) {
-      const Gk = new Uint8Array(kk);
-      let Qk = 0;
-      for (; 0 != Gk[mk.value + Qk];) Qk += 1;
-      const hk = (new TextDecoder).decode(Gk.slice(mk.value, mk.value + Qk));
-      return mk.value = mk.value + Qk + 1, hk
+    var kV = FV(43342);
+    const iV = "bakedVertexAnimation",
+      lV = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Pk(kk, mk) {
-      const Gk = kk.getInt32(mk.value, !0);
-      return mk.value += xk, Gk
+  },
+  54950: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "bakedVertexAnimationDeclaration",
+      lV = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Lk(kk, mk) {
-      const Gk = kk.getUint32(mk.value, !0);
-      return mk.value += xk, Gk
+  },
+  54946: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "bonesDeclaration",
+      lV = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function ik(kk, mk) {
-      const Gk = kk.getUint8(mk.value);
-      return mk.value += Jk, Gk
+  },
+  54988: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "bonesVertex",
+      lV = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Ik(kk, mk) {
-      const Gk = kk.getUint16(mk.value, !0);
-      return mk.value += dk, Gk
+  },
+  54999: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "clipPlaneVertex",
+      lV = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Tk(kk, mk) {
-      const Gk = kk[mk.value];
-      return mk.value += Jk, Gk
+  },
+  54972: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "clipPlaneVertexDeclaration",
+      lV = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function vk(kk, mk) {
-      let Gk;
-      return Gk = "getBigInt64" in DataView.prototype ? Number(kk.getBigInt64(mk.value, !0)) : kk.getUint32(mk.value + 4, !0) + Number(kk.getUint32(mk.value, !0) << 32), mk.value += Zk, Gk
+  },
+  54929: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV
+    });
+    var kV = FV(43342);
+    FV(54919), FV(54927);
+    const iV = "defaultUboDeclaration",
+      lV = "layout(std140,column_major) uniform;uniform Material\n{vec4 diffuseLeftColor;vec4 diffuseRightColor;vec4 opacityParts;vec4 reflectionLeftColor;vec4 reflectionRightColor;vec4 refractionLeftColor;vec4 refractionRightColor;vec4 emissiveLeftColor;vec4 emissiveRightColor;vec2 vDiffuseInfos;vec2 vAmbientInfos;vec2 vOpacityInfos;vec2 vEmissiveInfos;vec2 vLightmapInfos;vec2 vSpecularInfos;vec3 vBumpInfos;mat4 diffuseMatrix;mat4 ambientMatrix;mat4 opacityMatrix;mat4 emissiveMatrix;mat4 lightmapMatrix;mat4 specularMatrix;mat4 bumpMatrix;vec2 vTangentSpaceParams;float pointSize;float alphaCutOff;mat4 refractionMatrix;vec4 vRefractionInfos;vec3 vRefractionPosition;vec3 vRefractionSize;vec4 vSpecularColor;vec3 vEmissiveColor;vec4 vDiffuseColor;vec3 vAmbientColor;vec4 cameraInfo;vec4 vTextureRepetitionHexTilingParams;vec2 vReflectionInfos;mat4 reflectionMatrix;vec3 vReflectionPosition;vec3 vReflectionSize;\n#define ADDITIONAL_UBO_DECLARATION\n};\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Sk(kk, mk) {
-      const Gk = kk.getFloat32(mk.value, !0);
-      return mk.value += Hk, Gk
+  },
+  55005: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "fogVertex",
+      lV = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function uk(kk, mk) {
-      return (0, ck.c)(Ik(kk, mk))
+  },
+  54976: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "fogVertexDeclaration",
+      lV = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Dk(kk, mk) {
-      return (0, ck.j)((0, hk.d)(Sk(kk, mk), -ck.g, ck.g))
+  },
+  54938: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "helperFunctions",
+      lV = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function ak(kk, mk, Gk, Qk) {
-      switch (Gk) {
-        case "string":
-        case "stringvector":
-        case "iccProfile":
-          return function(kk, mk, Gk) {
-            const Qk = (new TextDecoder).decode(new Uint8Array(kk).slice(mk.value, mk.value + Gk));
-            return mk.value = mk.value + Gk, Qk
-          }(kk.buffer, mk, Qk);
-        case "chlist":
-          return function(kk, mk, Gk) {
-            const Qk = mk.value,
-              hk = [];
-            for (; mk.value < Qk + Gk - 1;) {
-              const Gk = Rk(kk.buffer, mk),
-                Qk = Pk(kk, mk),
-                ck = ik(kk, mk);
-              mk.value += 3;
-              const xk = Pk(kk, mk),
-                Hk = Pk(kk, mk);
-              hk.push({
-                name: Gk,
-                pixelType: Qk,
-                pLinear: ck,
-                xSampling: xk,
-                ySampling: Hk
-              })
-            }
-            return mk.value += 1, hk
-          }(kk, mk, Qk);
-        case "chromaticities":
-          return function(kk, mk) {
-            return {
-              redX: Sk(kk, mk),
-              redY: Sk(kk, mk),
-              greenX: Sk(kk, mk),
-              greenY: Sk(kk, mk),
-              blueX: Sk(kk, mk),
-              blueY: Sk(kk, mk),
-              whiteX: Sk(kk, mk),
-              whiteY: Sk(kk, mk)
-            }
-          }(kk, mk);
-        case "compression":
-          return function(kk, mk) {
-            return ik(kk, mk)
-          }(kk, mk);
-        case "box2i":
-          return function(kk, mk) {
-            return {
-              xMin: Pk(kk, mk),
-              yMin: Pk(kk, mk),
-              xMax: Pk(kk, mk),
-              yMax: Pk(kk, mk)
-            }
-          }(kk, mk);
-        case "lineOrder":
-          return function(kk, mk) {
-            const Gk = ik(kk, mk);
-            return Ck[Gk]
-          }(kk, mk);
-        case "float":
-          return Sk(kk, mk);
-        case "v2f":
-          return function(kk, mk) {
-            return [Sk(kk, mk), Sk(kk, mk)]
-          }(kk, mk);
-        case "v3f":
-          return function(kk, mk) {
-            return [Sk(kk, mk), Sk(kk, mk), Sk(kk, mk)]
-          }(kk, mk);
-        case "int":
-          return Pk(kk, mk);
-        case "rational":
-          return function(kk, mk) {
-            return [Pk(kk, mk), Lk(kk, mk)]
-          }(kk, mk);
-        case "timecode":
-          return function(kk, mk) {
-            return [Lk(kk, mk), Lk(kk, mk)]
-          }(kk, mk);
-        case "preview":
-          return mk.value += Qk, "skipped";
-        default:
-          return void(mk.value += Qk)
-      }
+  },
+  54955: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "instancesDeclaration",
+      lV = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function wk(kk) {
-      for (let mk = 1; mk < kk.length; mk++) {
-        const Gk = kk[mk - 1] + kk[mk] - 128;
-        kk[mk] = Gk
-      }
+  },
+  54985: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "instancesVertex",
+      lV = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Ek(kk, mk) {
-      let Gk = 0,
-        Qk = Math.floor((kk.length + 1) / 2),
-        hk = 0;
-      const ck = kk.length - 1;
-      for (; !(hk > ck) && (mk[hk++] = kk[Gk++], !(hk > ck));) mk[hk++] = kk[Qk++]
-    }! function(kk) {
-      kk[kk.NO_COMPRESSION = 0] = "NO_COMPRESSION", kk[kk.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", kk[kk.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", kk[kk.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", kk[kk.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", kk[kk.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(qk || (qk = {})),
-    function(kk) {
-      kk[kk.INCREASING_Y = 0] = "INCREASING_Y", kk[kk.DECREASING_Y = 1] = "DECREASING_Y"
-    }(Ck || (Ck = {}));
-    const Yk = 20000630;
-
-    function Ok(kk, mk) {
-      if (kk.getUint32(0, !0) != Yk) throw new Error("Incorrect OpenEXR format");
-      const Gk = kk.getUint8(4),
-        hk = kk.getUint8(5),
-        ck = {
-          singleTile: !!(2 & hk),
-          longName: !!(4 & hk),
-          deepFormat: !!(8 & hk),
-          multiPart: !!(16 & hk)
-        };
-      mk.value = 8;
-      const xk = {};
-      let Hk = !0;
-      for (; Hk;) {
-        const Gk = Rk(kk.buffer, mk);
-        if (Gk) {
-          const hk = Rk(kk.buffer, mk),
-            ck = ak(kk, mk, hk, Lk(kk, mk));
-          void 0 === ck ? Qk.c.Warn(`Unknown header attribute type ${hk}'.`) : xk[Gk] = ck
-        } else Hk = !1
-      }
-      if (0 != (-5 & hk)) throw new Error("Unsupported file format");
-      return {
-        version: Gk,
-        spec: ck,
-        ...xk
-      }
+  },
+  54983: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "logDepthDeclaration",
+      lV = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-    const Kk = 32768,
-      bk = 65535;
-
-    function tk(kk, mk, Gk, Qk, hk) {
-      for (; Gk < kk;) mk = mk << 8 | Tk(Qk, hk), Gk += 8;
-      return {
-        l: mk >> (Gk -= kk) & (1 << kk) - 1,
-        c: mk,
-        lc: Gk
-      }
+  },
+  54963: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "mainUVVaryingDeclaration",
+      lV = "#ifdef MAINUV{X}\nvarying vec2 vMainUV{X};\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Bk(kk, mk, Gk, Qk) {
-      return {
-        c: kk = kk << 8 | Tk(Gk, Qk),
-        lc: mk += 8
-      }
+  },
+  54927: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "meshUboDeclaration",
+      lV = "#ifdef WEBGL2\nuniform mat4 world;uniform float visibility;\n#else\nlayout(std140,column_major) uniform;uniform Mesh\n{mat4 world;float visibility;};\n#endif\n#define WORLD_UBO\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function Nk(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
-      if (kk == mk) {
-        if (Qk < 8) {
-          const kk = Bk(Gk, Qk, hk, ck);
-          Gk = kk.c, Qk = kk.lc
-        }
-        let kk = Gk >> (Qk -= 8);
-        if (kk = new Uint8Array([kk])[0], Hk.value + kk > Jk) return null;
-        const mk = xk[Hk.value - 1];
-        for (; kk-- > 0;) xk[Hk.value++] = mk
-      } else {
-        if (!(Hk.value < Jk)) return null;
-        xk[Hk.value++] = kk
-      }
-      return {
-        c: Gk,
-        lc: Qk
-      }
+  },
+  54919: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "sceneUboDeclaration",
+      lV = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-    const Wk = new Array(59);
-
-    function Vk(kk, mk, Gk, Qk, hk, ck) {
-      const xk = mk;
-      let Hk = 0,
-        Jk = 0;
-      for (; Qk <= hk; Qk++) {
-        if (xk.value - mk.value > Gk) return;
-        let dk = tk(6, Hk, Jk, kk, xk);
-        const Zk = dk.l;
-        if (Hk = dk.c, Jk = dk.lc, ck[Qk] = Zk, Zk == lk) {
-          if (xk.value - mk.value > Gk) throw new Error("Error in HufUnpackEncTable");
-          dk = tk(8, Hk, Jk, kk, xk);
-          let Zk = dk.l + pk;
-          if (Hk = dk.c, Jk = dk.lc, Qk + Zk > hk + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Zk--;) ck[Qk++] = 0;
-          Qk--
-        } else if (Zk >= gk) {
-          let kk = Zk - gk + 2;
-          if (Qk + kk > hk + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; kk--;) ck[Qk++] = 0;
-          Qk--
-        }
-      }! function(kk) {
-        for (let Gk = 0; Gk <= 58; ++Gk) Wk[Gk] = 0;
-        for (let Gk = 0; Gk < ek; ++Gk) Wk[kk[Gk]] += 1;
-        let mk = 0;
-        for (let Gk = 58; Gk > 0; --Gk) {
-          const kk = mk + Wk[Gk] >> 1;
-          Wk[Gk] = mk, mk = kk
-        }
-        for (let Gk = 0; Gk < ek; ++Gk) {
-          const mk = kk[Gk];
-          mk > 0 && (kk[Gk] = mk | Wk[mk]++ << 6)
-        }
-      }(ck)
+  },
+  55012: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV
+    });
+    var kV = FV(43342);
+    const iV = "vertexColorMixing",
+      lV = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvColor=vec4(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvColor*=colorUpdated;\n#else\nvColor.rgb*=colorUpdated.rgb;\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvColor*=instanceColor;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
-
-    function zk(kk) {
-      return 63 & kk
-    }
-
-    function Ak(kk) {
-      return kk >> 6
-    }
-
-    function yk(kk, mk, Gk, Qk, hk, ck) {
-      const xk = Gk.value,
-        Hk = Lk(mk, Gk),
-        Jk = Lk(mk, Gk);
-      Gk.value += 4;
-      const dk = Lk(mk, Gk);
-      if (Gk.value += 4, Hk < 0 || Hk >= ek || Jk < 0 || Jk >= ek) throw new Error("Wrong HUF_ENCSIZE");
-      const Zk = new Array(ek),
-        jk = new Array(Xk);
-      ! function(kk) {
-        for (let mk = 0; mk < Xk; mk++) kk[mk] = {}, kk[mk].len = 0, kk[mk].lit = 0, kk[mk].p = null
-      }(jk);
-      if (Vk(kk, Gk, Qk - (Gk.value - xk), Hk, Jk, Zk), dk > 8 * (Qk - (Gk.value - xk))) throw new Error("Wrong hufUncompress");
-      ! function(kk, mk, Gk, Qk) {
-        for (; mk <= Gk; mk++) {
-          const Gk = Ak(kk[mk]),
-            hk = zk(kk[mk]);
-          if (Gk >> hk) throw new Error("Invalid table entry");
-          if (hk > nk) {
-            const kk = Qk[Gk >> hk - nk];
-            if (kk.len) throw new Error("Invalid table entry");
-            if (kk.lit++, kk.p) {
-              const mk = kk.p;
-              kk.p = new Array(kk.lit);
-              for (let Gk = 0; Gk < kk.lit - 1; ++Gk) kk.p[Gk] = mk[Gk]
-            } else kk.p = new Array(1);
-            kk.p[kk.lit - 1] = mk
-          } else if (hk) {
-            let kk = 0;
-            for (let ck = 1 << nk - hk; ck > 0; ck--) {
-              const ck = Qk[(Gk << nk - hk) + kk];
-              if (ck.len || ck.p) throw new Error("Invalid table entry");
-              ck.len = hk, ck.lit = mk, kk++
-            }
-          }
-        }
-      }(Zk, Hk, Jk, jk),
-      function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
-        let dk = 0,
-          Zk = 0;
-        const jk = xk,
-          Mk = Math.trunc(Qk.value + (hk + 7) / 8);
-        for (; Qk.value < Mk;) {
-          let hk = Bk(dk, Zk, Gk, Qk);
-          for (dk = hk.c, Zk = hk.lc; Zk >= nk;) {
-            const xk = mk[dk >> Zk - nk & Uk];
-            if (xk.len) {
-              Zk -= xk.len;
-              const kk = Nk(xk.lit, ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
-              kk && (dk = kk.c, Zk = kk.lc)
-            } else {
-              if (!xk.p) throw new Error("hufDecode issues");
-              let mk;
-              for (mk = 0; mk < xk.lit; mk++) {
-                const nk = zk(kk[xk.p[mk]]);
-                for (; Zk < nk && Qk.value < Mk;) hk = Bk(dk, Zk, Gk, Qk), dk = hk.c, Zk = hk.lc;
-                if (Zk >= nk && Ak(kk[xk.p[mk]]) == (dk >> Zk - nk & (1 << nk) - 1)) {
-                  Zk -= nk;
-                  const kk = Nk(xk.p[mk], ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
-                  kk && (dk = kk.c, Zk = kk.lc);
-                  break
-                }
-              }
-              if (mk == xk.lit) throw new Error("HufDecode issues")
-            }
-          }
-        }
-        const ek = 8 - hk & 7;
-        for (dk >>= ek, Zk -= ek; Zk > 0;) {
-          const kk = mk[dk << nk - Zk & Uk];
-          if (!kk.len) throw new Error("HufDecode issues");
-          {
-            Zk -= kk.len;
-            const mk = Nk(kk.lit, ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
-            mk && (dk = mk.c, Zk = mk.lc)
-          }
-        }
-      }(Zk, jk, kk, Gk, dk, Jk, ck, hk, {
-        value: 0
-      })
-    }
-
-    function Fk(kk) {
-      return 65535 & kk
-    }
-
-    function fk(kk) {
-      const mk = Fk(kk);
-      return mk > 32767 ? mk - 65536 : mk
-    }
-
-    function rk(kk, mk) {
-      const Gk = fk(kk),
-        Qk = fk(mk),
-        hk = Gk + (1 & Qk) + (Qk >> 1);
-      return {
-        a: hk,
-        b: hk - Qk
-      }
-    }
-
-    function sk(kk, mk) {
-      const Gk = Fk(kk),
-        Qk = Fk(mk),
-        hk = Gk - (Qk >> 1) & bk;
-      return {
-        a: Qk + hk - Kk & bk,
-        b: hk
-      }
-    }
-
-    function km(kk, mk, Gk, Qk, hk, ck, xk) {
-      const Hk = xk < 16384,
-        Jk = Gk > hk ? hk : Gk;
-      let dk, Zk, jk = 1;
-      for (; jk <= Jk;) jk <<= 1;
-      for (jk >>= 1, dk = jk, jk >>= 1; jk >= 1;) {
-        Zk = 0;
-        const xk = Zk + ck * (hk - dk),
-          Jk = ck * jk,
-          Mk = ck * dk,
-          nk = Qk * jk,
-          ek = Qk * dk;
-        let Xk, Uk, gk, lk;
-        for (; Zk <= xk; Zk += Mk) {
-          let hk = Zk;
-          const ck = Zk + Qk * (Gk - dk);
-          for (; hk <= ck; hk += ek) {
-            const Gk = hk + nk,
-              Qk = hk + Jk,
-              ck = Qk + nk;
-            if (Hk) {
-              let xk = rk(kk[hk + mk], kk[Qk + mk]);
-              Xk = xk.a, gk = xk.b, xk = rk(kk[Gk + mk], kk[ck + mk]), Uk = xk.a, lk = xk.b, xk = rk(Xk, Uk), kk[hk + mk] = xk.a, kk[Gk + mk] = xk.b, xk = rk(gk, lk), kk[Qk + mk] = xk.a, kk[ck + mk] = xk.b
-            } else {
-              let xk = sk(kk[hk + mk], kk[Qk + mk]);
-              Xk = xk.a, gk = xk.b, xk = sk(kk[Gk + mk], kk[ck + mk]), Uk = xk.a, lk = xk.b, xk = sk(Xk, Uk), kk[hk + mk] = xk.a, kk[Gk + mk] = xk.b, xk = sk(gk, lk), kk[Qk + mk] = xk.a, kk[ck + mk] = xk.b
-            }
-          }
-          if (Gk & jk) {
-            const Gk = hk + Jk;
-            let Qk;
-            Qk = Hk ? rk(kk[hk + mk], kk[Gk + mk]) : sk(kk[hk + mk], kk[Gk + mk]), Xk = Qk.a, kk[Gk + mk] = Qk.b, kk[hk + mk] = Xk
-          }
-        }
-        if (hk & jk) {
-          let hk = Zk;
-          const ck = Zk + Qk * (Gk - dk);
-          for (; hk <= ck; hk += ek) {
-            const Gk = hk + nk;
-            let Qk;
-            Qk = Hk ? rk(kk[hk + mk], kk[Gk + mk]) : sk(kk[hk + mk], kk[Gk + mk]), Xk = Qk.a, kk[Gk + mk] = Qk.b, kk[hk + mk] = Xk
-          }
-        }
-        dk = jk, jk >>= 1
-      }
-      return Zk
-    }
-
-    function mm(kk) {
-      return new DataView(kk.array.buffer, kk.offset.value, kk.size)
-    }
-
-    function Gm(kk) {
-      const mk = kk.viewer.buffer.slice(kk.offset.value, kk.offset.value + kk.size),
-        Gk = new Uint8Array(function(kk) {
-          let mk = kk.byteLength;
-          const Gk = [];
-          let Qk = 0;
-          const hk = new DataView(kk);
-          for (; mk > 0;) {
-            const kk = hk.getInt8(Qk++);
-            if (kk < 0) {
-              const ck = -kk;
-              mk -= ck + 1;
-              for (let kk = 0; kk < ck; kk++) Gk.push(hk.getUint8(Qk++))
-            } else {
-              const ck = kk;
-              mk -= 2;
-              const xk = hk.getUint8(Qk++);
-              for (let kk = 0; kk < ck + 1; kk++) Gk.push(xk)
-            }
-          }
-          return Gk
-        }(mk)),
-        Qk = new Uint8Array(Gk.length);
-      return wk(Gk), Ek(Gk, Qk), new DataView(Qk.buffer)
-    }
-
-    function Qm(kk) {
-      const mk = kk.array.slice(kk.offset.value, kk.offset.value + kk.size),
-        Gk = fflate.unzlibSync(mk),
-        Qk = new Uint8Array(Gk.length);
-      return wk(Gk), Ek(Gk, Qk), new DataView(Qk.buffer)
-    }
-
-    function hm(kk) {
-      const mk = kk.array.slice(kk.offset.value, kk.offset.value + kk.size),
-        Gk = fflate.unzlibSync(mk),
-        Qk = kk.lines * kk.channels * kk.width,
-        hk = 1 == kk.type ? new Uint16Array(Qk) : new Uint32Array(Qk);
-      let ck = 0,
-        xk = 0;
-      const Hk = new Array(4);
-      for (let Jk = 0; Jk < kk.lines; Jk++)
-        for (let mk = 0; mk < kk.channels; mk++) {
-          let mk = 0;
-          switch (kk.type) {
-            case 1:
-              Hk[0] = ck, Hk[1] = Hk[0] + kk.width, ck = Hk[1] + kk.width;
-              for (let Qk = 0; Qk < kk.width; ++Qk) {
-                mk += Gk[Hk[0]++] << 8 | Gk[Hk[1]++], hk[xk] = mk, xk++
-              }
-              break;
-            case 2:
-              Hk[0] = ck, Hk[1] = Hk[0] + kk.width, Hk[2] = Hk[1] + kk.width, ck = Hk[2] + kk.width;
-              for (let Qk = 0; Qk < kk.width; ++Qk) {
-                mk += Gk[Hk[0]++] << 24 | Gk[Hk[1]++] << 16 | Gk[Hk[2]++] << 8, hk[xk] = mk, xk++
-              }
-          }
-        }
-      return new DataView(hk.buffer)
-    }
-
-    function cm(kk) {
-      const mk = kk.viewer,
-        Gk = {
-          value: kk.offset.value
-        },
-        Qk = new Uint16Array(kk.width * kk.scanlineBlockSize * (kk.channels * kk.type)),
-        hk = new Uint8Array(Mk);
-      let ck = 0;
-      const xk = new Array(kk.channels);
-      for (let dk = 0; dk < kk.channels; dk++) xk[dk] = {}, xk[dk].start = ck, xk[dk].end = xk[dk].start, xk[dk].nx = kk.width, xk[dk].ny = kk.lines, xk[dk].size = kk.type, ck += xk[dk].nx * xk[dk].ny * xk[dk].size;
-      const Hk = Ik(mk, Gk),
-        Jk = Ik(mk, Gk);
-      if (Jk >= Mk) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (Hk <= Jk)
-        for (let dk = 0; dk < Jk - Hk + 1; dk++) hk[dk + Hk] = ik(mk, Gk);
-      const Zk = new Uint16Array(jk),
-        nk = function(kk, mk) {
-          let Gk = 0;
-          for (let hk = 0; hk < jk; ++hk)(0 == hk || kk[hk >> 3] & 1 << (7 & hk)) && (mk[Gk++] = hk);
-          const Qk = Gk - 1;
-          for (; Gk < jk;) mk[Gk++] = 0;
-          return Qk
-        }(hk, Zk),
-        ek = Lk(mk, Gk);
-      yk(kk.array, mk, Gk, ek, Qk, ck);
-      for (let dk = 0; dk < kk.channels; ++dk) {
-        const kk = xk[dk];
-        for (let mk = 0; mk < xk[dk].size; ++mk) km(Qk, kk.start + mk, kk.nx, kk.size, kk.ny, kk.nx * kk.size, nk)
-      }! function(kk, mk, Gk) {
-        for (let Qk = 0; Qk < Gk; ++Qk) mk[Qk] = kk[mk[Qk]]
-      }(Zk, Qk, ck);
-      let Xk = 0;
-      const Uk = new Uint8Array(Qk.buffer.byteLength);
-      for (let jk = 0; jk < kk.lines; jk++)
-        for (let mk = 0; mk < kk.channels; mk++) {
-          const kk = xk[mk],
-            Gk = kk.nx * kk.size,
-            hk = new Uint8Array(Qk.buffer, kk.end * dk, Gk * dk);
-          Uk.set(hk, Xk), Xk += Gk * dk, kk.end += Gk
-        }
-      return new DataView(Uk.buffer)
-    }
-    var xm, Hm = Gk(43628);
-    ! function(kk) {
-      kk[kk.Float = 0] = "Float", kk[kk.HalfFloat = 1] = "HalfFloat"
-    }(xm || (xm = {}));
-    class Jm {}
-    async function dm(kk, mk, Gk, Qk) {
-      const hk = {
-        size: 0,
-        viewer: mk,
-        array: new Uint8Array(mk.buffer),
-        offset: Gk,
-        width: kk.dataWindow.xMax - kk.dataWindow.xMin + 1,
-        height: kk.dataWindow.yMax - kk.dataWindow.yMin + 1,
-        channels: kk.channels.length,
-        channelLineOffsets: {},
-        scanOrder: () => 0,
-        bytesPerLine: 0,
-        outLineWidth: 0,
-        lines: 0,
-        scanlineBlockSize: 0,
-        inputSize: null,
-        type: 0,
-        uncompress: null,
-        getter: () => 0,
-        format: 5,
-        outputChannels: 0,
-        decodeChannels: {},
-        blockCount: null,
-        byteArray: null,
-        linearSpace: !1,
-        textureType: 0
-      };
-      switch (kk.compression) {
-        case qk.NO_COMPRESSION:
-          hk.lines = 1, hk.uncompress = mm;
-          break;
-        case qk.RLE_COMPRESSION:
-          hk.lines = 1, hk.uncompress = Gm;
-          break;
-        case qk.ZIPS_COMPRESSION:
-          hk.lines = 1, hk.uncompress = Qm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
-          break;
-        case qk.ZIP_COMPRESSION:
-          hk.lines = 16, hk.uncompress = Qm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
-          break;
-        case qk.PIZ_COMPRESSION:
-          hk.lines = 32, hk.uncompress = cm;
-          break;
-        case qk.PXR24_COMPRESSION:
-          hk.lines = 16, hk.uncompress = hm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
-          break;
-        default:
-          throw new Error(qk[kk.compression] + " is unsupported")
-      }
-      hk.scanlineBlockSize = hk.lines;
-      const ck = {};
-      for (const Hk of kk.channels) switch (Hk.name) {
-        case "R":
-        case "G":
-        case "B":
-        case "A":
-        case "Y":
-          ck[Hk.name] = !0, hk.type = Hk.pixelType
-      }
-      let xk = !1;
-      if (ck.R && ck.G && ck.B && ck.A) hk.outputChannels = 4, hk.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (ck.R && ck.G && ck.B) xk = !0, hk.outputChannels = 4, hk.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (ck.R && ck.G) hk.outputChannels = 2, hk.decodeChannels = {
-        R: 0,
-        G: 1
-      };
-      else if (ck.R) hk.outputChannels = 1, hk.decodeChannels = {
-        R: 0
-      };
-      else {
-        if (!ck.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        hk.outputChannels = 1, hk.decodeChannels = {
-          Y: 0
-        }
-      }
-      if (1 === hk.type) switch (Qk) {
-        case xm.Float:
-          hk.getter = uk, hk.inputSize = dk;
-          break;
-        case xm.HalfFloat:
-          hk.getter = Ik, hk.inputSize = dk
-      } else {
-        if (2 !== hk.type) throw new Error("Unsupported pixelType " + hk.type + " for " + kk.compression);
-        switch (Qk) {
-          case xm.Float:
-            hk.getter = Sk, hk.inputSize = Hk;
-            break;
-          case xm.HalfFloat:
-            hk.getter = Dk, hk.inputSize = Hk
-        }
-      }
-      hk.blockCount = hk.height / hk.scanlineBlockSize;
-      for (let Hk = 0; Hk < hk.blockCount; Hk++) vk(mk, Gk);
-      const Jk = hk.width * hk.height * hk.outputChannels;
-      switch (Qk) {
-        case xm.Float:
-          hk.byteArray = new Float32Array(Jk), hk.textureType = 1, xk && hk.byteArray.fill(1, 0, Jk);
-          break;
-        case xm.HalfFloat:
-          hk.byteArray = new Uint16Array(Jk), hk.textureType = 2, xk && hk.byteArray.fill(15360, 0, Jk);
-          break;
-        default:
-          throw new Error("Unsupported type: " + Qk)
-      }
-      let Zk = 0;
-      for (const Hk of kk.channels) void 0 !== hk.decodeChannels[Hk.name] && (hk.channelLineOffsets[Hk.name] = Zk * hk.width), Zk += 2 * Hk.pixelType;
-      return hk.bytesPerLine = hk.width * Zk, hk.outLineWidth = hk.width * hk.outputChannels, "INCREASING_Y" === kk.lineOrder ? hk.scanOrder = kk => kk : hk.scanOrder = kk => hk.height - 1 - kk, 4 == hk.outputChannels ? (hk.format = 5, hk.linearSpace = !0) : (hk.format = 6, hk.linearSpace = !1), hk
-    }
-
-    function Zm(kk, mk, Gk, Qk) {
-      const hk = {
-        value: 0
-      };
-      for (let ck = 0; ck < kk.height / kk.scanlineBlockSize; ck++) {
-        const xk = Pk(Gk, Qk) - mk.dataWindow.yMin;
-        kk.size = Lk(Gk, Qk), kk.lines = xk + kk.scanlineBlockSize > kk.height ? kk.height - xk : kk.scanlineBlockSize;
-        const Hk = kk.size < kk.lines * kk.bytesPerLine && kk.uncompress ? kk.uncompress(kk) : mm(kk);
-        Qk.value += kk.size;
-        for (let Gk = 0; Gk < kk.scanlineBlockSize; Gk++) {
-          const Qk = ck * kk.scanlineBlockSize,
-            xk = Gk + kk.scanOrder(Qk);
-          if (xk >= kk.height) continue;
-          const Jk = Gk * kk.bytesPerLine,
-            dk = (kk.height - 1 - xk) * kk.outLineWidth;
-          for (let Gk = 0; Gk < kk.channels; Gk++) {
-            const Qk = mk.channels[Gk].name,
-              ck = kk.channelLineOffsets[Qk],
-              xk = kk.decodeChannels[Qk];
-            if (void 0 !== xk) {
-              hk.value = Jk + ck;
-              for (let mk = 0; mk < kk.width; mk++) {
-                const Gk = dk + mk * kk.outputChannels + xk;
-                kk.byteArray && (kk.byteArray[Gk] = kk.getter(Hk, hk))
-              }
-            }
-          }
-        }
-      }
-    }
-    Jm.DefaultOutputType = xm.HalfFloat, Jm.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class jm {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(kk, mk, Gk, Qk, hk) {
-        throw ".exr not supported in Cube."
-      }
-      loadData(kk, mk, Gk) {
-        const hk = new DataView(kk.buffer),
-          ck = {
-            value: 0
-          },
-          xk = Ok(hk, ck);
-        dm(xk, hk, ck, Jm.DefaultOutputType).then((kk => {
-          Zm(kk, xk, hk, ck);
-          const Qk = xk.dataWindow.xMax - xk.dataWindow.xMin + 1,
-            Hk = xk.dataWindow.yMax - xk.dataWindow.yMin + 1;
-          Gk(Qk, Hk, mk.generateMipMaps, !1, (() => {
-            const Gk = mk.rU();
-            mk.format = xk.format, mk.type = kk.textureType, mk.invertY = !1, mk._gammaSpace = !xk.linearSpace, kk.byteArray && Gk._uploadDataToTextureDirectly(mk, kk.byteArray, 0, 0, void 0, !0)
-          }))
-        })).catch((kk => {
-          Qk.c.Error("Failed to load EXR texture: ", kk)
-        }))
-      }
-    }
-    async function Mm(kk) {
-      const mk = new DataView(kk),
-        Gk = {
-          value: 0
-        },
-        hk = Ok(mk, Gk);
-      try {
-        const kk = await dm(hk, mk, Gk, xm.Float);
-        return Zm(kk, hk, mk, Gk), kk.byteArray ? {
-          width: hk.dataWindow.xMax - hk.dataWindow.xMin + 1,
-          height: hk.dataWindow.yMax - hk.dataWindow.yMin + 1,
-          data: new Float32Array(kk.byteArray)
-        } : (Qk.c.Error("Failed to decode EXR data: No byte array available."), {
-          width: 0,
-          height: 0,
-          data: null
-        })
-      } catch (ck) {
-        Qk.c.Error("Failed to load EXR data: ", ck)
-      }
-      return {
-        width: 0,
-        height: 0,
-        data: null
-      }
+  },
+  54915: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      defaultVertexShader: () => BG
+    });
+    var kV = FV(43342);
+    const iV = "decalVertexDeclaration",
+      lV = "#ifdef DECAL\nuniform vec4 vDecalInfos;uniform mat4 decalMatrix;\n#endif\n";
+    kV.c.IncludesShadersStore[iV] || (kV.c.IncludesShadersStore[iV] = lV);
+    const fV = {
+        name: iV,
+        shader: lV
+      },
+      KV = "defaultVertexDeclaration",
+      yV = "uniform mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nuniform mat4 view;\n#ifdef DIFFUSE\nuniform mat4 diffuseMatrix;uniform vec2 vDiffuseInfos;\n#endif\n#ifdef AMBIENT\nuniform mat4 ambientMatrix;uniform vec2 vAmbientInfos;\n#endif\n#ifdef OPACITY\nuniform mat4 opacityMatrix;uniform vec2 vOpacityInfos;\n#endif\n#ifdef EMISSIVE\nuniform vec2 vEmissiveInfos;uniform mat4 emissiveMatrix;\n#endif\n#ifdef LIGHTMAP\nuniform vec2 vLightmapInfos;uniform mat4 lightmapMatrix;\n#endif\n#if defined(SPECULAR) && defined(SPECULARTERM)\nuniform vec2 vSpecularInfos;uniform mat4 specularMatrix;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform mat4 bumpMatrix;\n#endif\n#ifdef REFLECTION\nuniform mat4 reflectionMatrix;\n#endif\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\n#ifdef DETAIL\nuniform vec4 vDetailInfos;uniform mat4 detailMatrix;\n#endif\nuniform vec4 cameraInfo;uniform vec4 vTextureRepetitionHexTilingParams;\n#include<decalVertexDeclaration>\n#define ADDITIONAL_VERTEX_DECLARATION\n";
+    kV.c.IncludesShadersStore[KV] || (kV.c.IncludesShadersStore[KV] = yV);
+    const IV = {
+      name: KV,
+      shader: yV
+    };
+    var dV = FV(54919),
+      XV = FV(54927),
+      MV = FV(54929);
+    const LV = "uvAttributeDeclaration",
+      jV = "#ifdef UV{X}\nattribute vec2 uv{X};\n#endif\n";
+    kV.c.IncludesShadersStore[LV] || (kV.c.IncludesShadersStore[LV] = jV);
+    const RV = {
+      name: LV,
+      shader: jV
+    };
+    var eV = FV(54938),
+      gV = FV(54946),
+      YV = FV(54950),
+      wV = FV(54955);
+    const oV = "prePassVertexDeclaration",
+      OV = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform mat4 previousViewProjection;varying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[oV] || (kV.c.IncludesShadersStore[oV] = OV);
+    const tV = {
+      name: oV,
+      shader: OV
+    };
+    var qV = FV(54963);
+    const AV = "samplerVertexDeclaration",
+      TV = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying vec2 v_VARYINGNAME_UV;\n#endif\n";
+    kV.c.IncludesShadersStore[AV] || (kV.c.IncludesShadersStore[AV] = TV);
+    const cV = {
+        name: AV,
+        shader: TV
+      },
+      pV = "bumpVertexDeclaration",
+      aV = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL) \nvarying mat3 vTBN;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[pV] || (kV.c.IncludesShadersStore[pV] = aV);
+    const BV = {
+      name: pV,
+      shader: aV
+    };
+    var mV = FV(54972),
+      DV = FV(54976);
+    const CV = "lightVxFragmentDeclaration",
+      UV = "#ifdef LIGHT{X}\nuniform vec4 vLightData{X};uniform vec4 vLightDiffuse{X};\n#ifdef SPECULARTERM\nuniform vec4 vLightSpecular{X};\n#else\nvec4 vLightSpecular{X}=vec4(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\nuniform vec4 shadowsInfo{X};uniform vec2 depthValues{X};\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vec4 vLightDirection{X};uniform vec4 vLightFalloff{X};\n#elif defined(POINTLIGHT{X})\nuniform vec4 vLightFalloff{X};\n#elif defined(HEMILIGHT{X})\nuniform vec3 vLightGround{X};\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vec4 vLightWidth{X};uniform vec4 vLightHeight{X};\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[CV] || (kV.c.IncludesShadersStore[CV] = UV);
+    const JV = {
+        name: CV,
+        shader: UV
+      },
+      EV = "lightVxUboDeclaration",
+      uV = "#ifdef LIGHT{X}\nuniform Light{X}\n{vec4 vLightData;vec4 vLightDiffuse;vec4 vLightSpecular;\n#ifdef SPOTLIGHT{X}\nvec4 vLightDirection;vec4 vLightFalloff;\n#elif defined(POINTLIGHT{X})\nvec4 vLightFalloff;\n#elif defined(HEMILIGHT{X})\nvec3 vLightGround;\n#elif defined(CLUSTLIGHT{X})\nvec2 vSliceData;vec2 vSliceRanges[CLUSTLIGHT_SLICES];\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvec4 vLightWidth;vec4 vLightHeight;\n#endif\nvec4 shadowsInfo;vec2 depthValues;} light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[EV] || (kV.c.IncludesShadersStore[EV] = uV);
+    const rV = {
+        name: EV,
+        shader: uV
+      },
+      ZV = "morphTargetsVertexGlobalDeclaration",
+      WV = "#ifdef MORPHTARGETS\nuniform float morphTargetInfluences[NUM_MORPH_INFLUENCERS];\n#ifdef MORPHTARGETS_TEXTURE \nuniform float morphTargetTextureIndices[NUM_MORPH_INFLUENCERS];uniform vec3 morphTargetTextureInfo;uniform highp sampler2DArray morphTargets;vec3 readVector3FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0).xyz;\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV).xyz;\n#endif\n}\nvec4 readVector4FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0);\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV);\n#endif\n}\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[ZV] || (kV.c.IncludesShadersStore[ZV] = WV);
+    const vV = {
+        name: ZV,
+        shader: WV
+      },
+      SV = "morphTargetsVertexDeclaration",
+      PV = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute vec3 position{X};\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute vec3 normal{X};\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute vec3 tangent{X};\n#endif\n#ifdef MORPHTARGETS_UV\nattribute vec2 uv_{X};\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute vec2 uv2_{X};\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute vec4 color{X};\n#endif\n#elif {X}==0\nuniform float morphTargetCount;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[SV] || (kV.c.IncludesShadersStore[SV] = PV);
+    const HV = {
+      name: SV,
+      shader: PV
+    };
+    var nV = FV(54983);
+    const xV = "morphTargetsVertexGlobal",
+      sV = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nfloat vertexID;\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[xV] || (kV.c.IncludesShadersStore[xV] = sV);
+    const NV = {
+        name: xV,
+        shader: sV
+      },
+      zV = "morphTargetsVertex",
+      bV = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (int i=0; i<NUM_MORPH_INFLUENCERS; i++) {if (float(i)>=morphTargetCount) break;vertexID=float(gl_VertexID)*morphTargetTextureInfo.x;\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(readVector3FromRawSampler(i,vertexID)-position)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(readVector3FromRawSampler(i,vertexID) -normal)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(readVector3FromRawSampler(i,vertexID).xy-uv)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(readVector3FromRawSampler(i,vertexID) -tangent.xyz)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(readVector3FromRawSampler(i,vertexID).xy-uv2)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUV2S\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(readVector4FromRawSampler(i,vertexID)-color)*morphTargetInfluences[i];\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(position{X}-position)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(normal{X}-normal)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(tangent{X}-tangent.xyz)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(uv_{X}-uv)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(uv2_{X}-uv2)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(color{X}-color)*morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[zV] || (kV.c.IncludesShadersStore[zV] = bV);
+    const hV = {
+      name: zV,
+      shader: bV
+    };
+    var QV = FV(54985),
+      VG = FV(54988),
+      GG = FV(54990);
+    const FG = "prePassVertex",
+      kG = "#ifdef PREPASS_DEPTH\nvViewPos=(view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=((view*worldPos).z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nmat4 previousInfluence;previousInfluence=mPreviousBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=mPreviousBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=mPreviousBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=mPreviousBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\nvPreviousPosition=previousViewProjection*finalPreviousWorld*previousInfluence*vec4(positionUpdated,1.0);\n#else\nvPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[FG] || (kV.c.IncludesShadersStore[FG] = kG);
+    const iG = {
+        name: FG,
+        shader: kG
+      },
+      lG = "uvVariableDeclaration",
+      fG = "#if !defined(UV{X}) && defined(MAINUV{X})\nvec2 uv{X}=vec2(0.,0.);\n#endif\n#ifdef MAINUV{X}\nvMainUV{X}=uv{X};\n#endif\n";
+    kV.c.IncludesShadersStore[lG] || (kV.c.IncludesShadersStore[lG] = fG);
+    const KG = {
+        name: lG,
+        shader: fG
+      },
+      yG = "samplerVertexImplementation",
+      IG = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (v_INFONAME_==0.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uvUpdated,1.0,0.0));}\n#ifdef UV2\nelse if (v_INFONAME_==1.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv2Updated,1.0,0.0));}\n#endif\n#ifdef UV3\nelse if (v_INFONAME_==2.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv3,1.0,0.0));}\n#endif\n#ifdef UV4\nelse if (v_INFONAME_==3.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv4,1.0,0.0));}\n#endif\n#ifdef UV5\nelse if (v_INFONAME_==4.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv5,1.0,0.0));}\n#endif\n#ifdef UV6\nelse if (v_INFONAME_==5.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv6,1.0,0.0));}\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[yG] || (kV.c.IncludesShadersStore[yG] = IG);
+    const dG = {
+        name: yG,
+        shader: IG
+      },
+      XG = "bumpVertex",
+      MG = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvec3 tbnNormal=normalize(normalUpdated);vec3 tbnTangent=normalize(tangentUpdated.xyz);vec3 tbnBitangent=cross(tbnNormal,tbnTangent)*tangentUpdated.w;vTBN=mat3(finalWorld)*mat3(tbnTangent,tbnBitangent,tbnNormal);\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[XG] || (kV.c.IncludesShadersStore[XG] = MG);
+    const LG = {
+      name: XG,
+      shader: MG
+    };
+    var jG = FV(54999),
+      RG = FV(55005);
+    const eG = "shadowsVertex",
+      gG = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\nvPositionFromCamera{X}=view*worldPos;for (int i=0; i<SHADOWCSMNUM_CASCADES{X}; i++) {vPositionFromLight{X}[i]=lightMatrix{X}[i]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}[i]=(-vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}[i]=(vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n}\n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvPositionFromLight{X}=lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}=(-vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}=(vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
+    kV.c.IncludesShadersStore[eG] || (kV.c.IncludesShadersStore[eG] = gG);
+    const YG = {
+      name: eG,
+      shader: gG
+    };
+    var wG = FV(55012);
+    const oG = "pointCloudVertex",
+      OG = "#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n";
+    kV.c.IncludesShadersStore[oG] || (kV.c.IncludesShadersStore[oG] = OG);
+    const tG = {
+        name: oG,
+        shader: OG
+      },
+      qG = "logDepthVertex",
+      AG = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
+    kV.c.IncludesShadersStore[qG] || (kV.c.IncludesShadersStore[qG] = AG);
+    const TG = {
+        name: qG,
+        shader: AG
+      },
+      cG = "defaultVertexShader",
+      pG = "#define CUSTOM_VERTEX_EXTENSION\n#include<__decl__defaultVertex>\n#define CUSTOM_VERTEX_BEGIN\nattribute vec3 position;\n#ifdef NORMAL\nattribute vec3 normal;\n#endif\n#ifdef TANGENT\nattribute vec4 tangent;\n#endif\n#ifdef UV1\nattribute vec2 uv;\n#endif\n#include<uvAttributeDeclaration>[2..7]\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\n#include<helperFunctions>\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<instancesDeclaration>\n#include<prePassVertexDeclaration>\n#include<mainUVVaryingDeclaration>[1..7]\n#include<samplerVertexDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail)\n#include<samplerVertexDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient)\n#include<samplerVertexDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity)\n#include<samplerVertexDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive)\n#include<samplerVertexDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap)\n#if defined(SPECULARTERM)\n#include<samplerVertexDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular)\n#endif\n#include<samplerVertexDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal)\nvarying vec3 vPositionW;\n#ifdef NORMAL\nvarying vec3 vNormalW;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vec4 vColor;\n#endif\n#include<bumpVertexDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<__decl__lightVxFragment>[0..maxSimultaneousLights]\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying float vViewDepth;\n#endif\n#include<logDepthDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvec3 positionUpdated=position;\n#ifdef NORMAL\nvec3 normalUpdated=normal;\n#endif\n#ifdef TANGENT\nvec4 tangentUpdated=tangent;\n#endif\n#ifdef UV1\nvec2 uvUpdated=uv;\n#endif\n#ifdef UV2\nvec2 uv2Updated=uv2;\n#endif\n#ifdef VERTEXCOLOR\nvec4 colorUpdated=color;\n#endif\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n#include<instancesVertex>\n#if defined(PREPASS) && ((defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);vPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvec4 worldPos=finalWorld*vec4(positionUpdated,1.0);\n#ifdef NORMAL\nmat3 normalWorld=mat3(finalWorld);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvNormalW=normalUpdated/vec3(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vNormalW=normalize(normalWorld*vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transposeMat3(inverseMat3(normalWorld));\n#endif\nvNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {gl_Position=viewProjection*worldPos;} else {gl_Position=viewProjectionR*worldPos;}\n#else\ngl_Position=viewProjection*worldPos;\n#endif\nvPositionW=vec3(worldPos);\n#ifdef PREPASS\n#include<prePassVertex>\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvDirectionW=normalize(vec3(finalWorld*vec4(positionUpdated,0.0)));\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#ifdef RIGHT_HANDED\nvViewDepth=-(view*worldPos).z;\n#else\nvViewDepth=(view*worldPos).z;\n#endif\n#endif\n#ifndef UV1\nvec2 uvUpdated=vec2(0.,0.);\n#endif\n#ifndef UV2\nvec2 uv2Updated=vec2(0.,0.);\n#endif\n#ifdef MAINUV1\nvMainUV1=uvUpdated;\n#endif\n#ifdef MAINUV2\nvMainUV2=uv2Updated;\n#endif\n#include<uvVariableDeclaration>[3..7]\n#include<samplerVertexImplementation>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_MATRIXNAME_,diffuse,_INFONAME_,DiffuseInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_MATRIXNAME_,detail,_INFONAME_,DetailInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_MATRIXNAME_,ambient,_INFONAME_,AmbientInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_MATRIXNAME_,opacity,_INFONAME_,OpacityInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_MATRIXNAME_,emissive,_INFONAME_,EmissiveInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_MATRIXNAME_,lightmap,_INFONAME_,LightmapInfos.x)\n#if defined(SPECULARTERM)\n#include<samplerVertexImplementation>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_MATRIXNAME_,specular,_INFONAME_,SpecularInfos.x)\n#endif\n#include<samplerVertexImplementation>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_MATRIXNAME_,bump,_INFONAME_,BumpInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_MATRIXNAME_,decal,_INFONAME_,DecalInfos.x)\n#include<bumpVertex>\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<shadowsVertex>[0..maxSimultaneousLights]\n#include<vertexColorMixing>\n#include<pointCloudVertex>\n#include<logDepthVertex>\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    kV.c.ShadersStore[cG] || (kV.c.ShadersStore[cG] = pG);
+    const aG = [fV, IV, dV.e, XV.e, MV.d, RV, eV.c, gV.c, YV.e, wV.e, tV, qV.e, cV, BV, mV.c, DV.e, JV, rV, vV, HV, nV.b, NV, hV, QV.c, VG.b, GG.d, iG, KG, dG, LG, jG.e, RG.c, YG, wG.d, tG, TG];
+    for (const mG of aG) kV.c.IncludesShadersStore[mG.name] || (kV.c.IncludesShadersStore[mG.name] = mG.shader);
+    const BG = {
+      name: cG,
+      shader: pG
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,19 +1,19 @@
 export const id = 394;
 export const ids = [394];
 export const modules = {
-  66292: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      postprocessVertexShader: () => xk
+  66183: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      lod3DPixelShader: () => fV
     });
-    var Qk = Gk(43380);
-    const hk = "postprocessVertexShader",
-      ck = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    Qk.e.ShadersStore[hk] || (Qk.e.ShadersStore[hk] = ck);
-    const xk = {
-      name: hk,
-      shader: ck
+    var kV = FV(43342);
+    const iV = "lod3DPixelShader",
+      lV = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    kV.c.ShadersStore[iV] || (kV.c.ShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

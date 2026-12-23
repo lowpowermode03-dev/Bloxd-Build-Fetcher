@@ -33,93 +33,28 @@
   text-align: center
 }
 
-.StudioLeaderboard .StudioLeaderboardBanner {
-  background-color: rgba(255, 185, 20, .12);
-  border-left: .2rem solid #ffb914;
-  display: flex;
-  flex-direction: column;
-  font-size: .9rem;
-  gap: .35rem;
-  padding: .75rem 1rem
+.StudioGameList .StudioPageHeader .GoldButton .ButtonBody {
+  font-size: 1rem
 }
 
-.StudioLeaderboard .StudioLeaderboardCategories,
-.StudioLeaderboard .StudioLeaderboardScopes {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem
-}
-
-.StudioLeaderboard .StudioLeaderboardScopes+.StudioLeaderboardCategories {
-  margin-top: -1rem
-}
-
-.StudioLeaderboard .StudioLeaderboardTableScroll {
-  overflow-x: auto;
-  overflow-y: hidden
-}
-
-.StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview {
-  background-color: #2e3a66;
-  font-size: .85rem
-}
-
-@media(hover:hover) {
-  .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview:hover {
-    background-color: #394980
-  }
-}
-
-.StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview.pad-focused {
-  background-color: #394980
-}
-
-@media(hover:none) {
-  .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview:active {
-    background-color: #394980
-  }
-}
-
-.StudioLeaderboard .StudioLeaderboardOwner .ProfilePreviewLeft {
-  transform: none
-}
-
-.StudioLeaderboard .StudioLeaderboardEngagementScore {
-  font-weight: 800
-}
-
-.StudioLeaderboard .StudioLeaderboardPosition {
+.StudioGameList .StudioGameListStatusChip {
+  background-color: #394980;
   color: #d2d2d2;
+  display: inline-block;
+  font-size: .85em;
   font-weight: 800;
+  padding: .15rem .6rem;
   white-space: nowrap
 }
 
-.StudioLeaderboard .StudioLeaderboardPosition .StudioLeaderboardPositionItem {
-  -ms-interpolation-mode: nearest-neighbor;
-  height: 1.5rem;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  margin-right: .4rem;
-  vertical-align: -.35rem;
-  width: 1.5rem
+.StudioGameList .StudioGameListStatusChip.StudioGameListStatusChipPublished {
+  background-color: rgba(29, 208, 109, .15);
+  color: #1dd06d
 }
 
-.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition {
-  color: var(--studioTopRankColour)
-}
-
-.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition1 {
-  --studioTopRankColour: #5ce1d8
-}
-
-.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition2 {
-  --studioTopRankColour: #ffb914
-}
-
-.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition3 {
-  --studioTopRankColour: #d2d2d2
+.StudioGameList .StudioGameListStatusChip.StudioGameListStatusChipTakenDown {
+  background-color: hsla(0, 79%, 68%, .15);
+  color: #f39898
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup {
@@ -201,27 +136,6 @@
 .Table {
   border-collapse: collapse;
   width: 100%
-}
-
-.StudioLeaderboardEarnings {
-  white-space: nowrap
-}
-
-.StudioLeaderboardEarnings .StudioLeaderboardEarningsTotal {
-  font-weight: 800
-}
-
-.StudioLeaderboardEarnings .StudioLeaderboardEarningsParts {
-  color: #d2d2d2;
-  display: flex;
-  font-size: max(.75rem, 10px);
-  gap: .6rem
-}
-
-.StudioLeaderboardEarnings .StudioLeaderboardEarningsParts .StudioLeaderboardEarningsPart {
-  align-items: center;
-  display: flex;
-  gap: .2rem
 }
 
 @keyframes rainbowShimmer {

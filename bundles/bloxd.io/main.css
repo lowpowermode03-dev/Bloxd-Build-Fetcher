@@ -8488,7 +8488,8 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
-.LinksPopupLink.LinksPopupInstall {
+.LinksPopupLink.LinksPopupInstall,
+.LinksPopupLink.LinksPopupLinkPick {
   box-sizing: border-box;
   font: inherit;
   width: 100%
@@ -8560,6 +8561,26 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   min-height: 20px;
   min-width: 28.57px;
   width: auto
+}
+
+.AppsPopupQr {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: .4rem
+}
+
+.AppsPopupQr .AppsPopupQrCode {
+  align-items: center;
+  aspect-ratio: 1;
+  background-color: #f6f6f6;
+  display: flex;
+  justify-content: center;
+  width: min(16rem, 60vw, 55vh)
+}
+
+.AppsPopupQr .AppsPopupQrCode path {
+  fill: #101010
 }
 
 .TitleContainer {

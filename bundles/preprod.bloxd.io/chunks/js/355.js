@@ -1,72 +1,40 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  54533: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      harnessPackFiles: () => xk,
-      harnessPresetPack: () => Hk
+  54406: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      checkShaderPackPreset: () => iV,
+      parseShaderPack: () => lV
     });
-    const Qk = "fn bloxdTerrainSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n    out.colour = out.colour.bgr;\n    return out;\n}\n";
-    async function hk(kk) {
-      return [{
-        path: "pack.wgsl",
-        source: (await kk).default
-      }]
-    }
-    const ck = {
-      water: () => hk(Promise.resolve().then((function() {
-        var kk = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/water/pack.wgsl?raw'");
-        throw kk.code = "MODULE_NOT_FOUND", kk
-      }))),
-      sway: () => hk(Promise.resolve().then((function() {
-        var kk = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/sway/pack.wgsl?raw'");
-        throw kk.code = "MODULE_NOT_FOUND", kk
-      }))),
-      crack: () => hk(Promise.resolve().then((function() {
-        var kk = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/crack/pack.wgsl?raw'");
-        throw kk.code = "MODULE_NOT_FOUND", kk
-      }))),
-      vivid: () => hk(Promise.resolve().then((function() {
-        var kk = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/vivid/pack.wgsl?raw'");
-        throw kk.code = "MODULE_NOT_FOUND", kk
-      }))),
-      clouds: async () => {
-        const [kk, mk] = await Promise.all([Promise.resolve().then((function() {
-          var kk = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/pack.wgsl?raw'");
-          throw kk.code = "MODULE_NOT_FOUND", kk
-        })), Promise.resolve().then((function() {
-          var kk = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/clouds.wgsl?raw'");
-          throw kk.code = "MODULE_NOT_FOUND", kk
-        }))]);
-        return [{
-          path: "clouds.wgsl",
-          source: mk.default
-        }, {
-          path: "pack.wgsl",
-          source: kk.default
-        }, {
-          path: "water.wgsl",
-          source: "#define WATER_CLOUDS\n"
-        }]
-      }
-    };
+    var kV = FV(5841);
 
-    function xk(kk) {
-      return "swizzle" === kk ? Promise.resolve([{
-        path: "surface.wgsl",
-        source: Qk
-      }]) : ck[kk]()
+    function iV(VV) {
+      if (!VV.has("shaderPackPreset")) return;
+      if (null === (0, kV.s)(VV)) throw new Error(`Unknown shaderPackPreset "${VV.get("shaderPackPreset")}" - use ${kV.b.join(", ")}`);
+      const GV = (0, kV.k)(VV);
+      if (void 0 !== GV) throw new Error(`shaderPackPreset= runs its own pack: drop ${GV}`)
     }
-    async function Hk() {
-      const [{
-        checkShaderPackPreset: kk
-      }, {
-        loadShaderPackPreset: mk,
-        toStoredPreset: Qk
-      }] = await Promise.all([Gk.e(356).then((() => Gk(54535))), Gk.e(197).then((() => Gk(10381)))]);
-      return kk(new URLSearchParams(location.search)), Qk(await mk("low"), null, "low")
+
+    function lV(VV) {
+      var GV;
+      const FV = VV.get("shaderPackUrl"),
+        iV = null !== (GV = VV.get("shaderPackMode")) && void 0 !== GV ? GV : "strict";
+      if (null === FV) {
+        if (VV.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+        return null
+      }
+      if ("lite" !== VV.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
+      if (! function(VV) {
+          return "strict" === VV || "allow" === VV
+        }(iV)) throw new Error(`Unknown shaderPackMode "${iV}" - use strict or allow`);
+      const lV = (0, kV.n)(VV);
+      if (void 0 !== lV) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${lV.trim()}`);
+      return {
+        url: FV,
+        mode: iV
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

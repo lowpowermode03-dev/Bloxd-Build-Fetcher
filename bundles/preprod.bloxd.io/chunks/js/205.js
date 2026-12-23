@@ -1,174 +1,287 @@
 export const id = 205;
 export const ids = [205];
 export const modules = {
-  54529: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      compilePagePack: () => Zk,
-      prefetchCompiler: () => Jk,
-      reconcileHint: () => dk
+  10397: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => pV,
+      g: () => aV,
+      i: () => AV,
+      l: () => qV
     });
-    var Qk = Gk(10349),
-      hk = Gk(10383),
-      ck = Gk(10371),
-      xk = Gk(10378),
-      Hk = Gk(10381);
+    var kV = FV(5888);
+    const iV = 8,
+      lV = 3,
+      fV = 1,
+      KV = 2,
+      yV = 4,
+      IV = 8,
+      dV = 16,
+      XV = 32,
+      MV = 64,
+      LV = 128,
+      jV = 256,
+      RV = 512,
+      eV = 1024,
+      gV = 2048,
+      YV = 16384,
+      wV = 32768,
+      oV = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", kV.l, kV.j];
 
-    function Jk() {
-      (0, Qk.loadPageShaderPackCompiler)()
+    function OV(VV) {
+      if (!VV) return 0;
+      const GV = oV.indexOf(VV);
+      if (GV <= 0) throw new Error(`"${VV}" is not a shader pack hook function`);
+      return GV
     }
-    async function dk() {
-      const kk = await (0, Qk.loadPageShaderPackCompiler)();
-      await (kk ? (0, hk.reconcileStoredShaderPackHint)(kk) : (0, hk.forgetShaderPackActiveHint)())
+
+    function tV(VV) {
+      if (0 === VV) return null;
+      const GV = oV[VV];
+      if (void 0 === GV) throw new Error(`${VV} is not a shader pack hook function id`);
+      return GV
     }
-    async function Zk(kk) {
-      var mk;
-      const Gk = await (0, Qk.loadPageShaderPackCompiler)();
-      if (!Gk) return {
-        status: "none"
-      };
-      const Jk = await (0, Hk.withCurrentPreset)(kk, Gk);
-      let dk = null;
-      const Zk = () => dk ??= Gk.JN((0, hk.storedShaderPackFiles)(Jk), (0, ck.shaderPackTextures)()),
-        jk = await (0, xk.g)(Jk, Gk, Zk),
-        Mk = (0, hk.storedPackOutcome)(jk, Gk);
-      if ("none" === Mk.kind || void 0 !== (null === (mk = kk.validation) || void 0 === mk ? void 0 : mk.failedInGame)) return {
-        status: "none"
-      };
-      const nk = Zk();
-      if ("blocked" === Mk.kind) return {
-        status: "blocked",
-        messageKey: Mk.messageKey,
-        variants: 0 === nk.errors.length ? nk.variants : null
-      };
-      if (nk.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", nk.errors), {
-        status: "none"
-      };
-      const {
-        name: ek,
-        keepCircleShadows: Xk
-      } = jk.manifest, Uk = (0, Hk.shippedPresetOf)(jk);
+
+    function qV(VV) {
+      const GV = kV.d.length;
       return {
-        status: "active",
-        pack: {
-          name: ek,
-          variants: nk.variants,
-          keepCircleShadows: !0 === Xk,
-          ...Uk && {
-            preset: Uk,
-            presetCopy: jk
-          }
-        }
+        strict: VV >= GV,
+        program: kV.d[VV % GV]
       }
+    }
+
+    function AV(VV) {
+      return Number(VV.strict) * kV.d.length + kV.d.indexOf(VV.program)
+    }
+
+    function TV(VV) {
+      return "" === VV ? [] : VV.split(" ")
+    }
+
+    function cV(VV) {
+      if (null === VV) return 0;
+      if (VV === kV.l) return jV;
+      if (VV === kV.j) return RV;
+      throw new Error(`"${VV}" is not what bloxdSky calls`)
+    }
+
+    function pV(VV) {
+      const GV = {
+        variantFlags: new Uint16Array(iV),
+        hooks: new Uint8Array(iV * lV),
+        moduleCodes: Array(iV).fill(""),
+        reads: Array(2 * iV).fill("")
+      };
+      for (const FV of VV) {
+        const VV = AV(FV.key),
+          kV = (VV, GV) => null === FV.hooks.surface || FV.reads.fragment.includes(VV) ? 0 : GV;
+        GV.variantFlags[VV] = (FV.sceneDepth ? fV : 0) | (FV.movesVertices ? KV : 0) | (FV.sunShadow ? yV : 0) | (FV.airShadow ? IV : 0) | (FV.discards ? dV : 0) | kV("localPosition", XV) | kV("enchantSpeed", MV) | kV("enchantTier", LV) | cV(FV.sky) | (FV.noise ? eV : 0) | (FV.stars ? gV : 0) | (FV.texel ? YV : 0) | (FV.skyCells ? wV : 0), GV.hooks[VV * lV] = OV(FV.hooks.vertex), GV.hooks[VV * lV + 1] = OV(FV.hooks.surface), GV.hooks[VV * lV + 2] = OV(FV.hooks.light), GV.moduleCodes[VV] = FV.moduleCode, GV.reads[2 * VV] = FV.reads.vertex.join(" "), GV.reads[2 * VV + 1] = FV.reads.fragment.join(" ")
+      }
+      if (VV.some((VV => void 0 !== VV.retryModuleCode))) {
+        const FV = Array(iV).fill("");
+        for (const GV of VV) FV[AV(GV.key)] = GV.retryModuleCode ?? "";
+        GV.moduleCodes.push(...FV)
+      }
+      return GV
+    }
+
+    function aV(VV) {
+      const {
+        hooks: GV,
+        moduleCodes: FV,
+        reads: XV
+      } = VV;
+      return Array.from(VV.variantFlags, ((VV, MV) => {
+        const LV = MV * lV,
+          oV = FV[iV + MV];
+        return {
+          key: qV(MV),
+          hooks: {
+            vertex: tV(GV[LV]),
+            surface: tV(GV[LV + 1]),
+            light: tV(GV[LV + 2])
+          },
+          moduleCode: FV[MV],
+          sceneDepth: 0 !== (VV & fV),
+          sunShadow: 0 !== (VV & yV),
+          airShadow: 0 !== (VV & IV),
+          movesVertices: 0 !== (VV & KV),
+          discards: 0 !== (VV & dV),
+          sky: 0 !== (VV & jV) ? kV.l : 0 !== (VV & RV) ? kV.j : null,
+          noise: 0 !== (VV & eV),
+          stars: 0 !== (VV & gV),
+          texel: 0 !== (VV & YV),
+          skyCells: 0 !== (VV & wV),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(FV[MV]),
+          reads: {
+            vertex: TV(XV[2 * MV]),
+            fragment: TV(XV[2 * MV + 1])
+          },
+          ...oV ? {
+            retryModuleCode: oV
+          } : {}
+        }
+      }))
     }
   },
-  10378: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Zk,
-      g: () => nk,
-      i: () => jk
+  41860: (VV, GV, FV) => {
+    FV.d(GV, {
+      C: () => IV,
+      F: () => KV,
+      G: () => yV,
+      J: () => fV,
+      M: () => wV,
+      N: () => eV,
+      Q: () => gV,
+      U: () => YV,
+      e: () => iV,
+      h: () => kV,
+      i: () => RV,
+      m: () => LV,
+      q: () => oV,
+      u: () => dV,
+      y: () => XV,
+      z: () => lV
     });
-    var Qk = Gk(5878),
-      hk = Gk(10381),
-      ck = Gk(10383),
-      xk = Gk(10371),
-      Hk = Gk(787);
-    const Jk = 100,
-      dk = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    const kV = 3,
+      iV = 0,
+      lV = 1,
+      fV = 2,
+      KV = {
+        uniform: 3,
+        JL: 4,
+        special: 5,
+        volume: 6,
+        sampler: 7,
+        entities: 8,
+        entityGrids: 9
+      },
+      yV = 10,
+      IV = {
+        uniform: 11,
+        cube: 12,
+        sampler: 13,
+        lookup: 22,
+        lookupSampler: 23
+      },
+      dV = {
+        texture: 14,
+        sampler: 15
+      },
+      XV = 256,
+      MV = "BloxdPackInputs",
+      LV = "bloxdPackInputs",
+      jV = [{
+        name: "seconds",
+        type: "f32",
+        offset: 0
+      }, {
+        name: "lit",
+        type: "u32",
+        offset: 4
+      }, {
+        name: "renderOffset",
+        type: "vec3i",
+        offset: 16
+      }, {
+        name: "sunDirection",
+        type: "vec3f",
+        offset: 32
+      }, {
+        name: "eyePosition",
+        type: "vec3f",
+        offset: 48
+      }, {
+        name: "shadowDirection",
+        type: "vec3f",
+        offset: 64
+      }],
+      RV = 80;
 
-    function Zk(kk) {
-      var mk;
-      const Gk = null !== (mk = kk.warnings) && void 0 !== mk ? mk : [],
-        Qk = kk.errors.length > 0 && 0 === kk.moreErrors && kk.errors.every((kk => null !== kk.file && dk.some((mk => kk.message.includes(mk))) && Gk.some((mk => mk.file === kk.file && mk.line === kk.line))));
-      return Qk ? {
-        forWarnings: Qk,
-        errors: Gk,
-        warnings: []
-      } : {
-        forWarnings: Qk,
-        errors: kk.errors,
-        warnings: Gk
-      }
-    }
-
-    function jk(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Hk.v)();
-      return Mk(kk, kk.JN(mk, (0, xk.shaderPackTextures)()), Gk, Qk)
-    }
-    async function Mk(kk, mk, Gk, hk) {
-      if (mk.errors.length > 0) return ek(kk, mk.errors, mk);
-      const ck = await
-      function(kk) {
-        return (0, Hk.c)(kk, "validate the shader pack")
-      }(hk);
-      if (!ck) return null;
-      if (void 0 !== Gk && (0, Qk.o)(Gk)) return ek(kk, [], mk);
-      const xk = await async function(kk) {
-        try {
-          return await kk.requestDevice()
-        } catch (mk) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", mk), null
-        }
-      }(ck);
-      if (!xk) return null;
-      let Jk = !1;
-      xk.lost.then((() => {
-        Jk = !0
-      }));
-      try {
-        const Gk = await Promise.all(mk.validationModules.map((mk => async function(kk, mk, Gk) {
-          mk.pushErrorScope("validation");
-          const Qk = mk.createShaderModule({
-              code: Gk.code
-            }),
-            hk = mk.popErrorScope(),
-            {
-              messages: ck
-            } = await Qk.getCompilationInfo(),
-            xk = ck.filter((kk => "error" === kk.type)).map((mk => kk.mapValidationMessage(Gk, mk))),
-            Hk = await hk;
-          Hk && 0 === xk.length && xk.push({
-            file: null,
-            line: 0,
-            message: Hk.message,
-            variants: [Gk.key]
-          });
-          return xk
-        }(kk, xk, mk))));
-        return Jk ? null : ek(kk, kk.lN(Gk.flat()), mk)
-      } catch (dk) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", dk), null
-      } finally {
-        xk.destroy()
-      }
-    }
-    async function nk(kk, mk) {
-      var Gk, Qk;
-      let Jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => mk.JN((0, ck.storedShaderPackFiles)(kk), (0, xk.shaderPackTextures)());
-      if (!(0, ck.shaderPackNeedsCheck)(kk, mk) || (0, ck.isOtherApiVersion)(kk) || null !== (Gk = kk.validation) && void 0 !== Gk && Gk.failedInGame) return kk;
-      const dk = await Mk(mk, Jk(), (0, hk.shippedPresetOf)(kk), (0, Hk.v)());
-      if (!dk) return kk;
-      const Zk = !1 === (null === (Qk = kk.validation) || void 0 === Qk ? void 0 : Qk.ok) && !kk.validation.fromRecheck,
-        jk = {
-          ...kk,
-          validation: Zk ? dk : {
-            ...dk,
-            fromRecheck: !0
-          }
-        };
-      return await (0, ck.replaceShaderPack)(kk, jk, mk) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), jk
+    function eV() {
+      const VV = jV.map((VV => {
+          let {
+            name: GV,
+            type: FV
+          } = VV;
+          return `    ${GV}: ${FV},\n`
+        })).join(""),
+        GV = `@group(${kV})`,
+        FV = dV;
+      return `struct ${MV} {\n${VV}}\n${GV} @binding(${iV}) var<uniform> ${LV}: ${MV};\n${GV} @binding(${FV.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${GV} @binding(${FV.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function ek(kk, mk, Gk) {
-      return {
-        headerVersion: (0, ck.pageShaderPackValidationVersion)(kk),
-        ok: 0 === mk.length,
-        errors: mk.slice(0, Jk),
-        moreErrors: Math.max(0, mk.length - Jk),
-        offInStrict: Gk.offInStrict,
-        warnings: Gk.warnings
+    function gV() {
+      const VV = new Uint8Array(XV * XV * 4);
+      for (let GV = 0; GV < VV.length; GV++) {
+        let FV = GV ^ GV >>> 16;
+        FV = Math.imul(FV, 2146121005), FV ^= FV >>> 15, FV = Math.imul(FV, 2221713035), VV[GV] = (FV ^ FV >>> 16) >>> 24
       }
+      return VV
     }
+
+    function YV(VV, GV) {
+      const FV = new DataView(VV, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, RV),
+        [kV, iV, lV, fV, KV, yV] = jV;
+      FV.setFloat32(kV.offset, GV.seconds, !0), FV.setUint32(iV.offset, GV.lit ? 1 : 0, !0);
+      for (let IV = 0; IV < 3; IV++) FV.setInt32(lV.offset + 4 * IV, GV.renderOffset[IV], !0), FV.setFloat32(fV.offset + 4 * IV, GV.sunDirection[IV], !0), FV.setFloat32(KV.offset + 4 * IV, GV.eyePosition[IV], !0), FV.setFloat32(yV.offset + 4 * IV, GV.shadowDirection[IV], !0)
+    }
+
+    function wV(VV) {
+      const GV = new Uint32Array(Math.max(1, VV.length));
+      return VV.forEach(((VV, FV) => {
+        let {
+          id: kV,
+          rotation: iV
+        } = VV;
+        GV[FV] = 65535 & kV | (3 & iV) << 16
+      })), GV
+    }
+    const oV = {
+      off: 0,
+      strict: 1,
+      allow: 2
+    }
+  },
+  54377: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => iV.e,
+      SHADER_PACK_INPUTS_BINDING: () => fV.e,
+      SHADER_PACK_INPUTS_GROUP: () => fV.h,
+      SHADER_PACK_INPUTS_SIZE: () => fV.i,
+      SHADER_PACK_INPUTS_VAR: () => fV.m,
+      SHADER_PACK_MODES: () => fV.q,
+      SHADER_PACK_NOISE_BINDINGS: () => fV.u,
+      SHADER_PACK_NOISE_SIZE: () => fV.y,
+      SHADER_PACK_PROGRAMS: () => kV.d,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => fV.z,
+      SHADER_PACK_SKY_BINDINGS: () => fV.C,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => fV.F,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => fV.G,
+      SHADER_PACK_TEXTURES_BINDING: () => fV.J,
+      SKY_ACCESSOR: () => kV.g,
+      SKY_DEFAULT_ACCESSOR: () => kV.j,
+      SKY_HOOK: () => kV.l,
+      builtInPresetId: () => iV.f,
+      builtInPresetLevers: () => iV.g,
+      builtInPresetRunsIn: () => iV.h,
+      encodeTextureLayers: () => fV.M,
+      flattenVariants: () => lV.d,
+      hasPlantlessTwin: () => iV.j,
+      isBuiltInPreset: () => iV.m,
+      isVariantOff: () => kV.p,
+      packRunsIn: () => kV.s,
+      pagePackRunsIn: () => iV.q,
+      shaderPackInputsWgsl: () => fV.N,
+      shaderPackNoiseTexels: () => fV.Q,
+      shaderPackVariantKeys: () => kV.t,
+      variantKeyId: () => kV.v,
+      writeShaderPackInputs: () => fV.U
+    });
+    var kV = FV(5888),
+      iV = FV(5880),
+      lV = FV(10397),
+      fV = FV(41860)
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,1205 +1,517 @@
 export const id = 276;
-export const ids = [275, 276];
+export const ids = [276, 277];
 export const modules = {
-  42009: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      GiftOpening: () => KL
+  38956: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      GemsBought: () => HV
     });
-    var AI = eI(73),
-      XI = eI(1309),
-      aI = eI.n(XI),
-      KI = eI(1438),
-      SI = eI(26),
-      fI = eI(1887),
-      GI = eI(4388),
-      uI = eI(6828),
-      yI = eI(1853),
-      TI = eI(1771),
-      HI = eI(4089),
-      vI = eI(4380),
-      cI = eI(4081),
-      JI = eI(1367),
-      BI = eI(5932),
-      hI = eI(1336);
-    const pI = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
-    };
-
-    function zI(II) {
-      let {
-        wrap: LI,
-        className: eI,
-        rootRef: AI,
-        bodyRef: XI,
-        lidRef: KI,
-        seamRef: SI
-      } = II;
-      const fI = pI[LI];
-      return (0, hI.jsxs)("div", {
-        className: aI()("GiftBox", `GiftBoxWrap_${LI}`, eI),
-        ref: AI,
-        children: [(0, hI.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, hI.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: XI,
-          children: [(0, hI.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, hI.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [fI && (0, hI.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: fI
-              }), "blocks" === LI && (0, hI.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, hI.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, hI.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, hI.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, hI.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, hI.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: KI,
-              children: [(0, hI.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, hI.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, hI.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, hI.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, hI.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, hI.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, hI.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
-            })]
-          }), (0, hI.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: SI
-          })]
-        })]
-      })
-    }
-    var dI = eI(6611),
-      CI = eI(4962),
-      wI = eI(3917);
-
-    function mI(II, LI) {
-      const [eI] = LI.cosmeticPacks;
-      return void 0 !== eI ? (0, wI.g)(eI) : LI.superDays > 0 ? II("paymentHistory:superRankDays", {
-        count: LI.superDays
-      }) : LI.hyperDays > 0 ? II("paymentHistory:hyperRankDays", {
-        count: LI.hyperDays
-      }) : void 0 !== LI.seasonPassLevel ? II("paymentHistory:seasonPassLevel", {
-        level: LI.seasonPassLevel
-      }) : II("paymentHistory:premiumCurrency", {
-        count: LI.premiumCurrency
-      })
-    }
-
-    function UI(II) {
-      var LI, eI;
-      const {
-        t: AI
-      } = (0, KI.C)(), XI = (0, CI.g)(null !== (LI = II.message) && void 0 !== LI ? LI : "");
-      return null === XI ? null : AI(XI.key, {
-        name: II.recipientName,
-        tier: null !== (eI = II.tierLabel) && void 0 !== eI ? eI : ""
-      })
-    }
-
-    function sI(II) {
-      let {
-        gift: LI,
-        shown: eI
-      } = II;
-      const {
-        t: AI
-      } = (0, KI.C)(), XI = UI(LI);
-      return (0, hI.jsxs)("div", {
-        className: aI()("GiftOpeningCard", {
-          GiftOpeningCardShown: eI
-        }),
-        children: [(0, hI.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: mI(AI, LI.items)
-        }), null !== XI && (0, hI.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: XI
-        }), (0, hI.jsx)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: LI.senderName
-        })]
-      })
-    }
-
-    function WI(II) {
-      let {
-        gift: LI
-      } = II;
-      const eI = UI(LI);
-      return null === eI ? null : (0, hI.jsx)("div", {
-        className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${eI}"`
-      })
-    }
-
-    function FI(II) {
-      let {
-        gift: LI,
-        preview: eI,
-        analyticsValue: AI,
-        onReplay: XI,
-        onClose: aI
-      } = II;
-      const {
-        t: GI
-      } = (0, KI.C)(), {
-        gameState: uI
-      } = (0, SI.n)(["gameState"]), HI = !eI && LI.items.cosmeticPacks.length > 0 && !(0, SI.i)(uI);
-      return (0, hI.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [eI && (0, hI.jsxs)(yI.f, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: XI,
-          children: [(0, hI.jsx)(TI.d, {
-            name: "rotate-right"
-          }), " ", GI("giftOpening:replay")]
-        }), HI && (0, hI.jsx)(yI.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, fI.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: AI
-            }), (0, wI.l)(), aI()
-          },
-          children: GI("general:customize")
-        }), (0, hI.jsx)(yI.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !HI,
-          touchPressOn: "pointerup",
-          onClick: aI,
-          children: GI(eI ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var lI = eI(38881);
-    const nI = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      DI = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      OI = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
-      };
-
-    function MI(II, LI) {
-      return "sting" === II ? nI[LI] : DI[II]
-    }
-
-    function NI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        lI.soundManager.play(MI(II, LI), OI[II]).rate(Math.pow(2, 2 * eI / 12))
-      } catch (AI) {
-        console.warn("[gift-opening] a sound failed to play", AI)
-      }
-    }
-    const ZI = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class jI {
-      constructor(II, LI) {
-        this.parts = II, this.options = LI, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(II) {
-        this.phase = II, this.options.onPhase(II)
-      }
-      at(II, LI) {
-        this.timers.push(setTimeout(LI, II))
-      }
-      animate(II, LI, eI) {
-        this.animations.push(II.animate(LI, {
-          fill: "forwards",
-          ...eI
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: II,
-          reducedMotion: LI
-        } = this.options, eI = LI ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, eI, {
-          duration: LI ? 200 : II.arriveMs,
-          fill: "none"
-        }), this.at(LI ? 200 : II.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
-        }
-      }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), NI("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
-      }
-      charge() {
-        const {
-          timeline: II,
-          tier: LI,
-          fx: eI
-        } = this.options;
-        this.setPhase("charge");
-        const AI = II.wobbles,
-          XI = II.burstAt,
-          aI = (II.chargeMs - 80) / AI.length,
-          KI = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / XI
-          }];
-        AI.forEach(((II, eI) => {
-          const AI = 80 + eI * aI;
-          KI.push({
-            transform: `rotate(${II}deg) translateX(${.3*II}px)`,
-            offset: (AI + .3 * aI) / XI
-          }), KI.push({
-            transform: `rotate(${-II}deg) translateX(${.3*-II}px)`,
-            offset: (AI + .75 * aI) / XI
-          }), this.at(AI, (() => {
-            NI("wobble", LI, eI)
-          }))
-        })), KI.push({
-          transform: "rotate(0deg)",
-          offset: II.chargeMs / XI
-        }), KI.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (II.chargeMs + 40) / XI
-        }), KI.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, KI, {
-          duration: XI
-        });
-        const SI = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        AI.forEach(((II, LI) => {
-          const eI = (LI + 1) / (AI.length + .5);
-          SI.push({
-            opacity: eI,
-            transform: `translate(-50%, -50%) scale(${.7+.5*eI})`,
-            offset: (80 + (LI + 1) * aI) / XI
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(1565),
+      KV = FV(4576),
+      yV = FV(38965),
+      IV = FV(7017),
+      dV = FV(4260),
+      XV = FV(5064),
+      MV = FV(3258),
+      LV = FV(6095),
+      jV = FV(4847),
+      RV = FV(4722),
+      eV = FV(4713),
+      gV = FV(4725),
+      YV = FV(1444);
+    const wV = (0, kV.forwardRef)((function(VV, GV) {
+        var FV, kV;
+        let {
+          counting: iV
+        } = VV;
+        const lV = null !== (FV = null === (kV = (0, RV.i)(eV.premiumCurrencyWalletStore, !1).data) || void 0 === kV ? void 0 : kV.balance) && void 0 !== FV ? FV : null,
+          fV = (0, gV.h)(gV.d, null !== lV && void 0 !== lV ? lV : 0, iV);
+        return (0, YV.jsx)("div", {
+          ref: GV,
+          className: "GemsBoughtWallet",
+          children: (0, YV.jsx)(dV.j, {
+            className: "PremiumCurrencyAmountBalance",
+            amount: null === lV ? null : fV
           })
-        })), SI.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, SI, {
-          duration: XI,
-          easing: "linear"
-        });
-        const fI = this.parts.box.querySelector(".GiftBoxCracks");
-        fI && this.animate(fI, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: XI,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: GI,
-          y: uI
-        } = this.boxCentre();
-        null === eI || void 0 === eI || eI.charge(GI, uI, II.chargeMs), this.at(XI, (() => {
-          this.burst(XI)
-        }))
-      }
-      boxCentre() {
-        const II = this.parts.box.getBoundingClientRect();
-        return {
-          x: II.left + II.width / 2,
-          y: II.top + .45 * II.height,
-          floorY: II.bottom
-        }
-      }
-      burst(II) {
-        const {
-          timeline: LI,
-          tier: eI,
-          fx: AI
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const XI = LI => Math.max(0, LI - II),
-          aI = {
-            duration: 620,
-            easing: ZI
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], aI);
-        for (const GI of this.parts.lid.querySelectorAll(":scope > *")) this.animate(GI, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], aI);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: ZI
-          }), LI.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: LI.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: ZI
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: ZI
-          }), LI.kickPx > 0) {
-          const II = LI.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${II}px, ${-II}px)`
-          }, {
-            transform: `translate(${.7*-II}px, ${.5*II}px)`
-          }, {
-            transform: `translate(${.4*II}px, ${.3*II}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
-          })
-        }
-        NI("pop", eI), NI("sparkle", eI, 2);
-        const {
-          x: KI,
-          y: SI,
-          floorY: fI
-        } = this.boxCentre();
-        null === AI || void 0 === AI || AI.burst(KI, SI, LI.burstParticles, fI), this.at(XI(LI.revealAt), (() => {
-          this.reveal()
-        })), this.at(XI(LI.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(XI(LI.buttonsAt), (() => {
-          this.setPhase("done")
-        }))
-      }
-      reveal() {
-        const {
-          timeline: II,
-          tier: LI,
-          fx: eI
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: ZI
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), NI("sting", LI), null === eI || void 0 === eI || eI.linger(this.boxCentre().x, II.buttonsAt - II.revealAt + 1500, II.rain)
-      }
-      skip() {
-        var II;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (II = this.options.fx) || void 0 === II || II.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const II of this.animations) II.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const II of this.timers) clearTimeout(II);
-        this.timers = []
-      }
-      dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
-      }
-    }
-    var QI = eI(4971);
-    const iI = {
-      2: 500,
-      3: 1200
-    };
-    const VI = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
-
-    function EI(II) {
-      const LI = VI[II];
-      return {
-        ...LI,
-        burstAt: LI.chargeMs + LI.hitStopMs
-      }
-    }
-    const xI = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function YI(II, LI, eI) {
-      const AI = document.createElement("canvas"),
-        XI = Math.ceil(II * LI);
-      AI.width = XI, AI.height = XI;
-      const aI = AI.getContext("2d");
-      return aI && eI(aI, XI), {
-        image: AI
-      }
-    }
-
-    function rI(II, LI) {
-      return YI(16, LI, ((LI, eI) => {
-        LI.fillStyle = II, LI.fillRect(.3 * eI, 0, .4 * eI, eI)
-      }))
-    }
-
-    function RI(II, LI, eI) {
-      return YI(14, eI, ((eI, AI) => {
-        eI.fillStyle = LI, eI.fillRect(0, 0, AI, AI), eI.fillStyle = II, eI.fillRect(0, 0, AI, .35 * AI)
-      }))
-    }
-
-    function qI(II, LI) {
-      return YI(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, LI, ((LI, eI) => {
-        const AI = eI / 2;
-        LI.fillStyle = II, LI.beginPath();
-        for (let II = 0; II < 10; II++) {
-          const eI = II % 2 === 0 ? AI : .45 * AI,
-            XI = -Math.PI / 2 + II * Math.PI / 5;
-          LI.lineTo(AI + Math.cos(XI) * eI, AI + Math.sin(XI) * eI)
-        }
-        LI.closePath(), LI.fill()
-      }))
-    }
-
-    function tI(II, LI) {
-      return YI(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, LI, ((LI, eI) => {
-        const AI = LI.createRadialGradient(eI / 2, eI / 2, 0, eI / 2, eI / 2, eI / 2);
-        AI.addColorStop(0, "rgba(255,255,255,1)"), AI.addColorStop(.25, II), AI.addColorStop(1, "rgba(0,0,0,0)"), LI.fillStyle = AI, LI.fillRect(0, 0, eI, eI)
-      }))
-    }
-    const gI = {
-      classic: II => [rI("#e63946", II), rI("#ffffff", II), rI("#ffd166", II), rI("#2a9d8f", II), qI("#ffd166", II, 14)],
-      blocks: II => [RI("#6abe30", "#8a5a33", II), RI("#8a5a33", "#6d4426", II), RI("#9da3a6", "#7b8083", II), RI("#7ff3f0", "#3fb7c0", II)],
-      sweater: II => [tI("#ffffff", II, 18), tI("#dff3ff", II, 12), qI("#ffffff", II, 12)],
-      festive: II => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((LI => function(II, LI) {
-        return YI(26, LI, ((LI, eI) => {
-          LI.font = `${Math.round(.8*eI)}px sans-serif`, LI.textAlign = "center", LI.textBaseline = "middle", LI.fillText(II, eI / 2, eI / 2 + .05 * eI)
-        }))
-      }(LI, II)))
-    };
-    const PI = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
-      }
-    };
-
-    function bI(II) {
-      let [LI, eI] = II;
-      return LI + Math.random() * (eI - LI)
-    }
-
-    function kI(II) {
-      return II[Math.floor(Math.random() * II.length)]
-    }
-    class oI {
-      constructor(II, LI) {
-        var eI, AI, XI;
-        this.canvas = II, this.options = LI, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.gy = II => {
-          const LI = Math.min(II - this.lastAt, 50);
-          this.lastAt = II, this.spawnLingering(LI), this.step(LI), this.draw();
-          const eI = II < this.embersUntil || II < this.rainUntil;
-          this.frame = this.particles.length > 0 || eI ? requestAnimationFrame(this.gy) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = II.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, LI.phone ? 1.5 : 2), this.sprites = (eI = LI.wrap, AI = xI[LI.tier], XI = this.scale, {
-          burst: gI[eI](XI),
-          spark: tI(AI, XI),
-          rain: [qI("#ffc83d", XI, 16), rI("#ffc83d", XI), rI("#fff1b8", XI)]
-        }), this.resize()
-      }
-      resize() {
-        const {
-          clientWidth: II,
-          clientHeight: LI
-        } = this.canvas;
-        this.canvas.width = Math.round(II * this.scale), this.canvas.height = Math.round(LI * this.scale)
-      }
-      count(II) {
-        return Math.round(this.options.phone ? II / 2 : II)
-      }
-      add(II) {
-        this.particles.push({
-          motion: "fall",
-          lD: 0,
-          vy: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: II.x,
-          fromY: II.y,
-          toX: II.x,
-          toY: II.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...II,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(II, LI, eI) {
-        for (let AI = 0; AI < this.count(18 + 8 * this.options.tier); AI++) {
-          const AI = Math.random() * Math.PI * 2,
-            XI = bI([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: II,
-            y: LI,
-            fromX: II + Math.cos(AI) * XI,
-            fromY: LI + Math.sin(AI) * XI,
-            size: bI([.5, 1]),
-            lifeMs: eI * bI([.55, 1]),
-            additive: !0
-          })
-        }
-      }
-      burst(II, LI, eI, AI) {
-        const XI = PI[this.options.wrap];
-        for (let aI = 0; aI < this.count(eI); aI++) {
-          const eI = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            aI = bI(XI.speed);
-          this.add({
-            sprite: kI(this.sprites.burst),
-            x: II + 30 * (Math.random() - .5),
-            y: LI,
-            lD: Math.cos(eI) * aI,
-            vy: Math.sin(eI) * aI,
-            gravity: XI.gravity,
-            drag: XI.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: XI.flutter ? bI([8, 16]) : 0,
-            size: bI([.7, 1.15]),
-            lifeMs: bI(XI.lifeMs),
-            floorY: XI.bounce ? AI : 1 / 0
-          })
-        }
-        for (let aI = 0; aI < this.count(16 + 8 * this.options.tier); aI++) {
-          const eI = Math.random() * Math.PI * 2,
-            AI = bI([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: II,
-            y: LI,
-            lD: Math.cos(eI) * AI,
-            vy: Math.sin(eI) * AI,
-            gravity: 200,
-            drag: .05,
-            size: bI([.4, .9]),
-            lifeMs: bI([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(II, LI, eI) {
-        const AI = performance.now();
-        this.embersX = II, this.embersUntil = AI + LI, this.rainUntil = eI ? AI + Math.min(LI, 1800) : 0, this.wake()
-      }
-      spawnLingering(II) {
-        const {
-          clientWidth: LI,
-          clientHeight: eI
-        } = this.canvas, AI = performance.now(), XI = (AI < this.embersUntil ? this.count(14) : 0) + (AI < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += XI * II / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, AI < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: kI(this.sprites.rain),
-          x: Math.random() * LI,
-          y: -20,
-          lD: 60 * (Math.random() - .5),
-          vy: bI([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: bI([6, 12]),
-          size: bI([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(LI, 420),
-          y: eI * bI([.55, .8]),
-          lD: 20 * (Math.random() - .5),
-          vy: -bI([30, 70]),
-          drag: .6,
-          size: bI([.3, .6]),
-          lifeMs: bI([1200, 2e3]),
-          additive: !0
         })
-      }
-      clear() {
-        var II;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (II = this.context) || void 0 === II || II.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.gy), this.canvas.style.visibility = "visible")
-      }
-      step(II) {
-        const LI = II / 1e3;
-        let eI = 0;
-        for (const AI of this.particles)
-          if (AI.ageMs += II, !(AI.ageMs >= AI.lifeMs)) {
-            if ("converge" === AI.motion) {
-              const II = AI.ageMs / AI.lifeMs,
-                LI = II * II * II;
-              AI.x = AI.fromX + (AI.toX - AI.fromX) * LI, AI.y = AI.fromY + (AI.toY - AI.fromY) * LI
-            } else {
-              const II = Math.pow(1 - AI.drag, LI);
-              AI.lD *= II, AI.vy = AI.vy * II + AI.gravity * LI, AI.x += AI.lD * LI, AI.y += AI.vy * LI, AI.y > AI.floorY && AI.vy > 0 && (AI.y = AI.floorY, AI.vy *= -.35, AI.lD *= .6, AI.floorY = 1 / 0)
-            }
-            AI.rotation += AI.spin * LI, AI.flutter += AI.flutterSpeed * LI, this.particles[eI++] = AI
-          } this.particles.length = eI
-      }
-      draw() {
-        const II = this.context;
-        if (II) {
-          II.setTransform(1, 0, 0, 1, 0, 0), II.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const LI of this.particles) {
-            const eI = LI.ageMs / LI.lifeMs,
-              AI = "converge" === LI.motion ? .35 + .65 * eI : Math.min(1, 4 * (1 - eI)),
-              XI = LI.size,
-              aI = Math.cos(LI.rotation) * XI,
-              KI = Math.sin(LI.rotation) * XI,
-              SI = 0 === LI.flutterSpeed ? 1 : Math.cos(LI.flutter);
-            II.globalAlpha = AI, II.globalCompositeOperation = LI.additive ? "lighter" : "source-over", II.setTransform(aI * SI, KI * SI, -KI, aI, LI.x * this.scale, LI.y * this.scale);
-            const {
-              image: fI
-            } = LI.sprite;
-            II.drawImage(fI, -fI.width / 2, -fI.height / 2)
-          }
-          II.globalAlpha = 1, II.globalCompositeOperation = "source-over"
-        }
+      })),
+      oV = 520,
+      OV = 220,
+      tV = 100;
+
+    function qV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      try {
+        const kV = yV.soundManager.play(VV, GV);
+        1 !== FV && kV.rate(FV)
+      } catch (kV) {
+        console.warn("[gems-bought] a sound failed to play", kV)
       }
     }
-    var IL = eI(4040),
-      LL = eI(1968),
-      eL = eI(1977),
-      AL = eI(3197);
-    var XL = eI(4409);
-    const aL = 5e3;
 
-    function KL(II) {
+    function AV(VV) {
+      const GV = VV.getBoundingClientRect();
+      if (0 === GV.width || 0 === GV.height) return !1;
+      for (const FV of document.elementsFromPoint(GV.left + GV.width / 2, GV.top + GV.height / 2))
+        if (null === FV.closest(".GemsBoughtScreen")) {
+          if (VV.contains(FV)) return !0;
+          if (!cV(FV)) return !1
+        } return !1
+    }
+    const TV = .9;
+
+    function cV(VV) {
+      return !(VV instanceof HTMLImageElement || VV instanceof HTMLCanvasElement || VV instanceof HTMLVideoElement || VV instanceof HTMLIFrameElement || VV instanceof SVGElement) && [null, "::before", "::after"].every((GV => function(VV) {
+        var GV;
+        if ("none" !== VV.backgroundImage) return !1;
+        const FV = null === (GV = /rgba?\(([^)]*)\)/.exec(VV.backgroundColor)) || void 0 === GV ? void 0 : GV[1].split(/[\s,/]+/).filter(Boolean)[3];
+        return "transparent" === VV.backgroundColor || void 0 !== FV && Number(FV) < TV
+      }(getComputedStyle(VV, GV))))
+    }
+
+    function pV(VV) {
       let {
-        request: LI
-      } = II;
-      const {
-        t: eI
-      } = (0, KI.C)(), {
-        userContext: XI
-      } = (0, JI.d)(), {
-        gift: pI,
-        preview: CI
-      } = LI, {
-        isTouchScreen: wI
-      } = (0, SI.n)(["isTouchScreen"]), mI = function(II) {
-        var LI;
-        const eI = QI.h.find((LI => LI.id === II));
-        return null !== (LI = null === eI || void 0 === eI ? void 0 : eI.id) && void 0 !== LI ? LI : "classic"
-      }(pI.wrap), UI = (nI = pI.gems) >= iI[3] ? 3 : nI >= iI[2] ? 2 : 1;
-      var nI;
-      const DI = `${mI}:t${UI}`,
-        [OI] = (0, AI.useState)((() => function(II, LI) {
-          const [eI] = II.cosmeticPacks;
-          let AI = null;
-          if ((0, IL.f)(II) ? AI = "rank" : void 0 === eI && II.premiumCurrency > 0 && (AI = "gems"), void 0 === eI) return {
-            cosmetics: LI,
-            badge: AI
-          };
-          const XI = (0, LL.f)(eI),
-            aI = void 0 === XI ? void 0 : eL.c[XI];
-          if (void 0 !== aI) return {
-            cosmetics: aI.cosmetics,
-            badge: AI
-          };
-          const KI = {
-              ...LI
-            },
-            SI = new Set;
-          for (const fI of (0, AL.j)(eI)) {
-            const [II, LI] = fI.split("|");
-            SI.has(II) || (SI.add(II), KI[II] = LI)
-          }
-          return {
-            cosmetics: KI,
-            badge: AI
-          }
-        }(pI.items, {
-          ...XI.getPlayerCosmetics()
-        }))),
-        [NI, ZI] = (0, AI.useState)("arrive"),
-        [VI, YI] = (0, AI.useState)(0),
-        [rI, RI] = (0, AI.useState)(!1),
-        [qI, tI] = (0, AI.useState)(!1),
-        [gI, PI] = (0, AI.useState)(!1),
-        bI = (0, AI.useRef)(null),
-        kI = (0, AI.useRef)(null),
-        KL = {
-          box: (0, AI.useRef)(null),
-          body: (0, AI.useRef)(null),
-          lid: (0, AI.useRef)(null),
-          seam: (0, AI.useRef)(null),
-          character: (0, AI.useRef)(null),
-          ring: (0, AI.useRef)(null),
-          beam: (0, AI.useRef)(null),
-          flash: (0, AI.useRef)(null),
-          shake: (0, AI.useRef)(null),
-          canvas: (0, AI.useRef)(null)
-        };
-      (0, BI.f)("paused"), (0, AI.useEffect)((() => {
-        const II = setTimeout((() => {
-          PI(!0)
-        }), aL);
+        flight: GV,
+        count: FV,
+        total: iV,
+        endAfterMs: lV = tV,
+        takeHeld: fV,
+        onDone: KV
+      } = VV;
+      const yV = (0, kV.useRef)([]),
+        IV = (0, kV.useRef)(KV);
+      IV.current = KV;
+      const XV = (0, kV.useRef)(fV);
+      XV.current = fV;
+      const MV = (0, kV.useRef)(null);
+      return (0, kV.useEffect)((() => {
+        if (null === GV) return;
+        const {
+          landing: VV,
+          fromX: kV,
+          fromY: fV
+        } = GV, KV = VV.getBoundingClientRect(), dV = KV.left + KV.width / 2, LV = KV.top + KV.height / 2, jV = null === MV.current;
+        MV.current ??= XV.current();
+        const RV = MV.current > 0 ? MV.current : iV,
+          eV = Math.floor(RV / FV);
+        let YV, wV = RV;
+        gV.f.addInFlight(gV.d, jV ? RV - MV.current : RV);
+        const tV = yV.current.slice(0, FV).map(((GV, iV) => {
+          const KV = (120 * iV / Math.max(1, FV - 1) - 150) * Math.PI / 180,
+            yV = 70 + 37 * iV % 41,
+            XV = kV + Math.cos(KV) * yV,
+            MV = fV + Math.sin(KV) * yV,
+            jV = iV === FV - 1,
+            RV = GV.animate([{
+              transform: `translate(${kV}px, ${fV}px) scale(0.6)`,
+              opacity: 0,
+              easing: "ease-out"
+            }, {
+              transform: `translate(${XV}px, ${MV}px) scale(1.15)`,
+              opacity: 1,
+              offset: .18,
+              easing: "ease-out"
+            }, {
+              transform: `translate(${XV}px, ${MV+4}px) scale(1)`,
+              opacity: 1,
+              offset: .4,
+              easing: "cubic-bezier(0.55, 0, 1, 0.45)"
+            }, {
+              transform: `translate(${dV}px, ${LV}px) scale(0.55)`,
+              opacity: 1
+            }], {
+              duration: oV,
+              delay: FV > 1 ? OV * iV / (FV - 1) : 0,
+              fill: "both"
+            });
+          return RV.onfinish = () => {
+            GV.style.visibility = "hidden";
+            const kV = jV ? wV : eV;
+            wV -= kV, gV.f.addInFlight(gV.d, -kV), VV.animate([{
+              scale: jV ? "1.22" : "1.12"
+            }, {
+              scale: "1"
+            }], {
+              duration: jV ? 380 : 140,
+              easing: "ease-out"
+            }), qV(jV ? "rpgHandleCoins1" : "pickUp", jV ? .45 : .3, jV ? 1 : 1 + .5 * iV / Math.max(1, FV - 1)), jV && (YV = setTimeout((() => {
+              IV.current()
+            }), lV))
+          }, RV
+        }));
         return () => {
-          clearTimeout(II)
+          clearTimeout(YV);
+          for (const VV of tV) VV.onfinish = null, VV.cancel();
+          gV.f.addInFlight(gV.d, -wV)
         }
-      }), []), (0, AI.useEffect)((() => {
-        const II = (0, XL.e)(),
-          eI = KL.canvas.current,
-          AI = eI && !II ? new oI(eI, {
-            wrap: mI,
-            tier: UI,
-            phone: wI
-          }) : null,
-          XI = () => {
-            null === AI || void 0 === AI || AI.resize()
-          };
-        window.addEventListener("resize", XI),
-          function(II) {
-            for (const LI of ["wobble", "pop", "sparkle", "sting"]) lI.soundManager.preload(MI(LI, II))
-          }(UI), ZI("arrive");
-        const aI = new jI({
-          box: KL.box.current,
-          body: KL.body.current,
-          lid: KL.lid.current,
-          seam: KL.seam.current,
-          character: KL.character.current,
-          ring: KL.ring.current,
-          beam: KL.beam.current,
-          flash: KL.flash.current,
-          shake: KL.shake.current
-        }, {
-          tier: UI,
-          timeline: EI(UI),
-          reducedMotion: II,
-          fx: AI,
-          onPhase: ZI,
-          onOpened: () => {
-            var II;
-            CI || ((0, fI.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: DI
-            }), null === (II = LI.onOpened) || void 0 === II || II.call(LI))
-          }
-        });
-        return kI.current = aI, aI.arrive(), () => {
-          window.removeEventListener("resize", XI), aI.dispose(), AI && (! function(II) {
-            if (II.frameMs.length < 10) return;
-            const LI = [...II.frameMs].sort(((II, LI) => II - LI)),
-              eI = {
-                frames: LI.length,
-                medianFps: Math.round(1e3 / Math.max(LI[Math.floor(LI.length / 2)], 1)),
-                p95FrameMs: Math.round(LI[Math.floor(.95 * LI.length)])
-              };
-            window.giftOpeningFrames = eI, console.info("[gift-opening] frames", eI)
-          }(AI), AI.stop())
+      }), [GV, FV, iV, lV]), (0, YV.jsx)(YV.Fragment, {
+        children: Array.from({
+          length: FV
+        }, ((VV, GV) => (0, YV.jsx)("div", {
+          ref: VV => {
+            yV.current[GV] = VV
+          },
+          className: "GemsBoughtFlyingGem",
+          children: (0, YV.jsx)(dV.l, {})
+        }, GV)))
+      })
+    }
+    var aV = FV(4845);
+    const BV = 2600,
+      mV = 1900,
+      DV = 260,
+      CV = 600,
+      UV = 600,
+      JV = 600,
+      EV = new Set(["Escape", "Enter", " "]),
+      uV = 240,
+      rV = 250,
+      ZV = 580,
+      WV = 920,
+      vV = 1200,
+      SV = [
+        [-90, 1],
+        [-150, .9],
+        [-30, .9],
+        [-120, 1],
+        [-60, 1],
+        [180, .85],
+        [0, .85],
+        [-165, .95],
+        [-15, .95],
+        [-105, .6],
+        [-75, .6],
+        [-135, .7],
+        [-45, .7],
+        [165, .8],
+        [15, .8],
+        [-90, .5]
+      ],
+      PV = [{
+        shards: 6,
+        reach: .8,
+        stampFrom: 1.4,
+        sting: "exp_levelup",
+        big: !1,
+        walletGems: 5
+      }, {
+        shards: 8,
+        reach: .9,
+        stampFrom: 1.4,
+        sting: "exp_levelup",
+        big: !1,
+        walletGems: 6
+      }, {
+        shards: 10,
+        reach: 1,
+        stampFrom: 1.6,
+        sting: "trumpetFlare",
+        big: !1,
+        walletGems: 7
+      }, {
+        shards: 12,
+        reach: 1,
+        stampFrom: 1.6,
+        sting: "trumpetFlare",
+        big: !1,
+        walletGems: 8
+      }, {
+        shards: 14,
+        reach: 1.15,
+        stampFrom: 1.8,
+        sting: "trumpetFlare",
+        big: !0,
+        walletGems: 9
+      }, {
+        shards: 16,
+        reach: 1.15,
+        stampFrom: 1.8,
+        sting: "trumpetFlare",
+        big: !0,
+        walletGems: 10
+      }];
+
+    function HV(VV) {
+      var GV;
+      let {
+        bought: FV
+      } = VV;
+      const {
+        t: iV
+      } = (0, fV.D)(), [RV, eV] = (0, kV.useState)("load"), [oV, OV] = (0, kV.useState)(null), [tV, TV] = (0, kV.useState)(!1), [cV] = (0, kV.useState)(KV.e), HV = (0, kV.useRef)(null), nV = (0, kV.useRef)(null), xV = (0, kV.useRef)(RV);
+      xV.current = RV;
+      const sV = null !== (GV = PV[FV.tier]) && void 0 !== GV ? GV : PV[0],
+        NV = MV.c[FV.tier],
+        zV = FV.bonus > 0 && null !== FV.bonusTrack,
+        [bV, hV] = (0, kV.useState)(cV);
+      (0, LV.e)(bV ? "unseen" : null), (0, kV.useEffect)((() => {
+        const VV = setTimeout((() => {
+          hV(!0)
+        }), rV + 100);
+        return () => {
+          clearTimeout(VV)
         }
-      }), [VI]);
-      const SL = () => {
-          (0, dI.e)(LI)
-        },
-        fL = () => {
-          var II;
-          CI || (0, fI.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${DI}:${NI}`
-          }), null === (II = kI.current) || void 0 === II || II.skip()
-        },
-        GL = rI || gI,
-        uL = "arrive" === NI || "wait" === NI || "charge" === NI,
-        yL = "charge" === NI || "reveal" === NI || "card" === NI || "wait" === NI && GL,
-        TL = {
-          "--gift-tier": xI[UI]
+      }), []);
+      const QV = !cV && void 0 !== FV.heldInWallet,
+        VG = (0, kV.useRef)(null),
+        [GG, FG] = (0, kV.useState)(!1);
+
+      function kG() {
+        var VV;
+        let GV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ("show" !== xV.current) return;
+        const FV = QV ? function() {
+          for (const VV of gV.f.getLandings(gV.d))
+            if (AV(VV)) return VV;
+          return null
+        }() : null;
+        if (QV && null === FV && null === VG.current && !GV) return TV(!0), void setTimeout((() => {
+          fG.current(!0)
+        }));
+        const kV = null !== FV && void 0 !== FV ? FV : QV ? VG.current : null,
+          iV = null === (VV = HV.current) || void 0 === VV ? void 0 : VV.getBoundingClientRect();
+        null !== kV && void 0 !== iV ? (FG(null === FV), OV({
+          landing: kV,
+          fromX: iV.left + iV.width / 2,
+          fromY: iV.top + iV.height / 2
+        }), eV("fly")) : eV("exit")
+      }
+
+      function iG() {
+        const VV = nV.current;
+        "fly" === xV.current ? (0, jV.f)(FV) : "show" === xV.current && null !== VV && performance.now() - VV >= JV && kG()
+      }
+      const lG = (0, kV.useRef)(iG);
+      lG.current = iG;
+      const fG = (0, kV.useRef)(kG);
+      fG.current = kG, (0, kV.useEffect)((() => {
+        const VV = document.activeElement;
+        VV instanceof HTMLElement && !VV.matches("input, textarea, [contenteditable]") && VV.blur();
+        const GV = VV => {
+          (EV.has(VV.key) || "Tab" === VV.key) && (VV.preventDefault(), VV.stopImmediatePropagation(), EV.has(VV.key) && !VV.repeat && lG.current())
         };
-      return (0, hI.jsx)(uI.b, {
-        className: "GiftOpeningScreen",
-        close: "done" === NI ? SL : yL ? fL : () => {},
+        return window.addEventListener("keydown", GV, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("keydown", GV, {
+            capture: !0
+          })
+        }
+      }), []);
+      const [KG, yG] = (0, kV.useState)(!1);
+      (0, kV.useEffect)((() => {
+        let VV = !0;
+        const GV = () => {
+            VV && yG(!0)
+          },
+          FV = setTimeout(GV, UV),
+          kV = HV.current;
+        kV && kV.decode().then(GV, GV);
+        for (const iV of aV.c) yV.soundManager.preload(iV);
+        return () => {
+          VV = !1, clearTimeout(FV)
+        }
+      }), []), (0, kV.useEffect)((() => {
+        KG && bV && eV((VV => "load" === VV ? "show" : VV))
+      }), [KG, bV]), (0, kV.useEffect)((() => {
+        if ("show" === RV) {
+          nV.current = performance.now();
+          const VV = [setTimeout((() => {
+            qV(sV.sting, .7)
+          }), uV), setTimeout((() => {
+            qV("exp_collect", .4)
+          }), ZV), setTimeout((() => {
+            TV(!0)
+          }), vV), setTimeout((() => {
+            zV && qV("harp_pling", .35)
+          }), WV), setTimeout((() => {
+            QV && fG.current()
+          }), mV), setTimeout((() => {
+            eV("exit")
+          }), BV)];
+          return () => {
+            for (const GV of VV) clearTimeout(GV)
+          }
+        }
+        if ("exit" === RV) {
+          const VV = setTimeout((() => {
+            (0, jV.f)(FV)
+          }), cV ? 0 : DV);
+          return () => {
+            clearTimeout(VV)
+          }
+        }
+      }), [RV, sV, zV, FV, cV, QV]);
+      const IG = FV.amount + FV.bonus;
+      return (0, YV.jsx)(IV.d, {
+        className: "GemsBoughtScreen",
+        close: iG,
         togglePointerLock: !0,
         forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
+        globallyUniqueKey: "gemsBought",
         closeOnPressBackground: !1,
-        children: (0, hI.jsxs)("div", {
-          className: aI()("GiftOpening", `GiftOpeningTier${UI}`, `GiftOpeningPhase_${NI}`),
-          style: TL,
-          ref: KL.shake,
-          children: [(0, hI.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, hI.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, hI.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, hI.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: KL.beam
-            }), (0, hI.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: KL.character,
-              children: [(0, hI.jsx)(vI.c, {
-                ref: bI,
-                framing: "store",
-                owner: "other",
-                turntableFromYaw: uL ? null : GI.b.store.yaw,
-                onReady: () => {
-                  var II, LI;
-                  null === (II = bI.current) || void 0 === II || II.resetCamera(), null === (LI = bI.current) || void 0 === LI || LI.setAllCosmetics(OI.cosmetics)
-                },
-                onDrawn: () => {
-                  RI(!0)
-                },
-                onSetupFailed: () => {
-                  tI(!0)
-                }
-              }), !uL && qI && (0, hI.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, hI.jsx)(cI.c, {
-                  cosmetics: OI.cosmetics
-                })
-              }), OI.badge && (0, hI.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === OI.badge ? (0, hI.jsx)(HI.l, {}) : (0, hI.jsx)(TI.d, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, hI.jsx)(zI, {
-              wrap: mI,
-              className: aI()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === NI
-              }),
-              rootRef: KL.box,
-              bodyRef: KL.body,
-              lidRef: KL.lid,
-              seamRef: KL.seam
-            }), (0, hI.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: KL.ring
-            })]
-          }), (0, hI.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: KL.canvas
-          }), (0, hI.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: KL.flash
-          }), uL && (0, hI.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, hI.jsx)("div", {
-              className: "SmallTextBold",
-              children: eI("giftOpening:sentYou", {
-                name: pI.senderName
-              })
-            }), (0, hI.jsx)(WI, {
-              gift: pI
-            })]
-          }), "wait" === NI && GL && (0, hI.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: eI("giftOpening:tapToOpen")
-          }), (0, hI.jsx)(sI, {
-            gift: pI,
-            shown: "card" === NI || "done" === NI
-          }), "done" !== NI && (0, hI.jsx)("button", {
-            type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": eI("giftOpening:tapToOpen"),
-            onClick: () => {
-              var II;
-              ("wait" !== NI || GL) && (null === (II = kI.current) || void 0 === II || II.tap())
+        escDoesExit: !1,
+        children: (0, YV.jsxs)("div", {
+          className: lV()("GemsBought", `GemsBought_${RV}`, `GemsBought_tier${FV.tier}`, {
+            GemsBoughtBig: sV.big,
+            GemsBoughtOwnWallet: GG
+          }),
+          style: {
+            "--reachScale": sV.reach,
+            "--stampFrom": sV.stampFrom
+          },
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-label": iV("gemsBought:label", {
+            amount: IG.toLocaleString()
+          }),
+          children: [(0, YV.jsx)("div", {
+            className: "GemsBoughtBackdrop",
+            onAnimationEnd: VV => {
+              VV.target === VV.currentTarget && hV(!0)
             }
-          }), yL && (0, hI.jsxs)(yI.g, {
-            className: "GiftOpeningSkip",
-            onClick: fL,
-            children: [eI("giftOpening:skip"), " ", (0, hI.jsx)(TI.d, {
-              name: "arrow-right"
+          }), (0, YV.jsxs)("div", {
+            className: "GemsBoughtStage",
+            children: [(0, YV.jsx)("div", {
+              className: "GemsBoughtRays"
+            }), (0, YV.jsx)("div", {
+              className: "GemsBoughtGlow"
+            }), (0, YV.jsx)("div", {
+              className: "GemsBoughtRing"
+            }), sV.big && (0, YV.jsx)("div", {
+              className: "GemsBoughtRing GemsBoughtRingSecond"
+            }), (0, YV.jsx)("div", {
+              className: "GemsBoughtShards",
+              children: SV.slice(0, sV.shards).map(((VV, GV) => {
+                let [FV, kV] = VV;
+                return (0, YV.jsx)("div", {
+                  className: "GemsBoughtShard",
+                  style: {
+                    "--angle": `${FV}deg`,
+                    "--reach": kV,
+                    "--delay": GV % 4 * 25 + "ms"
+                  },
+                  children: (0, YV.jsx)(dV.l, {})
+                }, GV)
+              }))
+            }), (0, YV.jsx)("div", {
+              className: "GemsBoughtPileDrop",
+              children: (0, YV.jsx)("img", {
+                ref: HV,
+                className: "GemsBoughtPile",
+                src: NV,
+                alt: "",
+                draggable: !1
+              })
             })]
-          }), "done" === NI && (0, hI.jsx)(FI, {
-            gift: pI,
-            preview: CI,
-            analyticsValue: DI,
-            onReplay: () => {
-              YI(VI + 1)
-            },
-            onClose: SL
+          }), (0, YV.jsxs)("div", {
+            className: "GemsBoughtText",
+            children: [(0, YV.jsx)("div", {
+              className: "GemsBoughtTitle SmallTextBold",
+              children: iV("gemsBought:title")
+            }), (0, YV.jsxs)("div", {
+              className: "GemsBoughtAmount",
+              children: [(0, YV.jsx)("div", {
+                className: "GemsBoughtAmountFlash"
+              }), (0, YV.jsx)(dV.l, {}), (0, YV.jsx)("span", {
+                children: FV.amount.toLocaleString()
+              })]
+            }), (0, YV.jsx)("div", {
+              className: "GemsBoughtName SmallTextBold",
+              children: iV("gemsBought:superGems")
+            }), zV && (0, YV.jsx)("div", {
+              className: "GemsBoughtBonus",
+              children: (0, YV.jsx)(XV.e, {
+                track: FV.bonusTrack,
+                compact: !0,
+                kicker: iV("seasonPass:title"),
+                name: iV("superGemBonuses:bonus", {
+                  bonus: FV.bonus.toLocaleString()
+                })
+              })
+            })]
+          }), QV && (tV || null !== oV) && (0, YV.jsxs)(YV.Fragment, {
+            children: [(0, YV.jsx)(wV, {
+              ref: VG,
+              counting: GG
+            }), (0, YV.jsx)(pV, {
+              flight: oV,
+              count: sV.walletGems,
+              total: IG,
+              endAfterMs: GG ? CV : void 0,
+              takeHeld: () => (0, jV.G)(FV),
+              onDone: () => {
+                GG ? eV("exit") : (0, jV.f)(FV)
+              }
+            })]
+          }), (0, YV.jsx)("button", {
+            type: "button",
+            className: "GemsBoughtTap",
+            "data-pad-default-focus": !0,
+            "aria-label": iV("gemsBought:tapToContinue"),
+            onClick: iG
           })]
         })
       })
     }
   },
-  38881: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      soundManager: () => BI,
-      soundVolumes: () => cI
+  38965: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      soundManager: () => gV,
+      soundVolumes: () => RV
     });
-    var AI = eI(13280),
-      XI = eI(7735),
-      aI = eI(13274),
-      KI = eI(38887),
-      SI = eI(38941),
-      fI = eI(29),
-      GI = eI(26),
-      uI = eI(38895),
-      yI = eI(38901),
-      TI = eI(38909),
-      HI = eI(38925),
-      vI = eI(38933);
-    const cI = {
+    var kV = FV(13507),
+      iV = FV(7941),
+      lV = FV(13505),
+      fV = FV(38968),
+      KV = FV(39006),
+      yV = FV(27),
+      IV = FV(21),
+      dV = FV(38974),
+      XV = FV(38976),
+      MV = FV(38978),
+      LV = FV(38986),
+      jV = FV(39001);
+    const RV = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class JI {
-      constructor(II, LI) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new SI.g, this._volumeMultiplier.setMultiplierType("globalVolume", LI), this._howl = (0, KI.countDecodesAs)(new XI.Howl({
-          src: [...(0, AI.u)(II).src],
+    class eV {
+      constructor(VV, GV) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new KV.e, this._volumeMultiplier.setMultiplierType("globalVolume", GV), this._howl = (0, fV.countDecodesAs)(new iV.Howl({
+          src: [...(0, kV.v)(VV).src],
           pool: 15
         }), "sound")
       }
       play() {
-        const II = this._howl.play(aI.c);
-        (0, aI.d)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), II);
-        const LI = {
+        const VV = this._howl.play(lV.d);
+        (0, lV.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), VV);
+        const GV = {
           stop: () => {
-            var eI;
-            return null === (eI = this.liveHowl()) || void 0 === eI || eI.stop(II), LI
+            var FV;
+            return null === (FV = this.liveHowl()) || void 0 === FV || FV.stop(VV), GV
           },
-          fade: (eI, AI, XI) => {
-            var aI;
-            return null === (aI = this.liveHowl()) || void 0 === aI || aI.fade(eI, AI, XI, II), LI
+          fade: (FV, kV, iV) => {
+            var lV;
+            return null === (lV = this.liveHowl()) || void 0 === lV || lV.fade(FV, kV, iV, VV), GV
           },
-          rate: eI => {
-            var AI;
-            return null === (AI = this.liveHowl()) || void 0 === AI || AI.rate(eI, II), LI
+          rate: FV => {
+            var kV;
+            return null === (kV = this.liveHowl()) || void 0 === kV || kV.rate(FV, VV), GV
           },
-          setRelativeVolume: eI => {
-            if (eI > 1) throw new Error("Volume should be <= 1");
-            const AI = GI.e.get("soundOnFromAd") ? eI : 0,
-              XI = this.liveHowl();
-            return XI && (0, aI.d)(XI, Math.min(1, AI * this._volumeMultiplier.getTotalMultipliedVal()), II), LI
+          setRelativeVolume: FV => {
+            if (FV > 1) throw new Error("Volume should be <= 1");
+            const kV = IV.e.get("soundOnFromAd") ? FV : 0,
+              iV = this.liveHowl();
+            return iV && (0, lV.f)(iV, Math.min(1, kV * this._volumeMultiplier.getTotalMultipliedVal()), VV), GV
           }
         };
-        return LI
+        return GV
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1208,70 +520,70 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, aI.f)(this._howl, (() => {
+        (0, lV.g)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(II) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", II), this._howl.volume(II)
+      setGlobalVolume(VV) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", VV), this._howl.volume(VV)
       }
     }
-    const BI = new class {
+    const gV = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, fI.i.subscribe("appManagerUpdated|soundVolume", (II => {
-          for (const LI of Object.values(this.stereoSounds)) LI.setGlobalVolume(II)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, yV.i.subscribe("appManagerUpdated|soundVolume", (VV => {
+          for (const GV of Object.values(this.stereoSounds)) GV.setGlobalVolume(VV)
         }))
       }
-      play(II, LI) {
-        const eI = this.loadSound(this.stereoSounds, II).play();
-        return eI.setRelativeVolume(LI), eI
+      play(VV, GV) {
+        const FV = this.loadSound(this.stereoSounds, VV).play();
+        return FV.setRelativeVolume(GV), FV
       }
-      preload(II) {
-        const LI = (0, AI.o)(II) ? [II] : (0, AI.v)(II);
-        if (0 === LI.length) throw new Error(`Invalid sound name ${II} (no sound has it or starts with it)`);
-        for (const eI of LI) this.loadSound(this.stereoSounds, eI)
+      preload(VV) {
+        const GV = (0, kV.n)(VV) ? [VV] : (0, kV.y)(VV);
+        if (0 === GV.length) throw new Error(`Invalid sound name ${VV} (no sound has it or starts with it)`);
+        for (const FV of GV) this.loadSound(this.stereoSounds, FV)
       }
-      preloadAtIdle(II) {
-        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI.g;
-        const eI = II.filter((II => !this.idlePreloads.has(II)));
-        for (const XI of eI) this.idlePreloads.add(XI);
-        const AI = this.idlePreloadGeneration;
-        (0, yI.b)(eI, {
-          ...LI,
-          VL: () => AI !== this.idlePreloadGeneration,
-          fetchFile: II => {
-            this.idlePreloads.delete(II);
+      preloadAtIdle(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MV.c;
+        const FV = VV.filter((VV => !this.idlePreloads.has(VV)));
+        for (const iV of FV) this.idlePreloads.add(iV);
+        const kV = this.idlePreloadGeneration;
+        (0, XV.b)(FV, {
+          ...GV,
+          uG: () => kV !== this.idlePreloadGeneration,
+          fetchFile: VV => {
+            this.idlePreloads.delete(VV);
             try {
-              return this.preload(II), Promise.resolve()
-            } catch (LI) {
-              return Promise.reject(LI)
+              return this.preload(VV), Promise.resolve()
+            } catch (GV) {
+              return Promise.reject(GV)
             }
           }
         })
       }
-      loadSound(II, LI) {
-        const eI = II[LI];
-        if (eI) return eI;
-        const XI = this.makeSound(II, LI);
-        for (const KI of null !== (aI = (0, AI.r)(LI)) && void 0 !== aI ? aI : []) {
-          var aI;
-          II[KI] || this.makeSound(II, KI)
+      loadSound(VV, GV) {
+        const FV = VV[GV];
+        if (FV) return FV;
+        const iV = this.makeSound(VV, GV);
+        for (const fV of null !== (lV = (0, kV.r)(GV)) && void 0 !== lV ? lV : []) {
+          var lV;
+          VV[fV] || this.makeSound(VV, fV)
         }
-        return XI
+        return iV
       }
-      makeSound(II, LI) {
-        (0, HI.e)(LI);
-        const eI = new JI(LI, GI.e.get("soundVolume"));
-        return II[LI] = eI, eI
+      makeSound(VV, GV) {
+        (0, LV.e)(GV);
+        const FV = new eV(GV, IV.e.get("soundVolume"));
+        return VV[GV] = FV, FV
       }
       freeSoundsAfterGame() {
-        (0, vI.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, jV.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [II, LI] of Object.entries(this.stereoSounds)) !uI.d.has((0, AI.i)(II)) && LI.loaded() && (LI.unloadOnceIdle(), delete this.stereoSounds[II])
+        for (const [VV, GV] of Object.entries(this.stereoSounds)) !dV.e.has((0, kV.j)(VV)) && GV.loaded() && (GV.unloadOnceIdle(), delete this.stereoSounds[VV])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

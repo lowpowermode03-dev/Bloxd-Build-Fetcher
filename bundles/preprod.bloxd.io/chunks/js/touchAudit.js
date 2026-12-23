@@ -1,303 +1,303 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  7608: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      startTouchAudit: () => Lk
+  7705: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      startTouchAudit: () => AV
     });
-    var Qk = Gk(19),
-      hk = Gk(1542),
-      ck = Gk(7614);
+    var kV = FV(21),
+      iV = FV(1690),
+      lV = FV(7711);
 
-    function xk(kk, mk) {
+    function fV(VV, GV) {
       return {
-        x: Math.round(.3 * kk),
-        y: Math.round(.2 * mk),
-        w: Math.round(.4 * kk),
-        h: Math.round(.55 * mk)
+        x: Math.round(.3 * VV),
+        y: Math.round(.2 * GV),
+        w: Math.round(.4 * VV),
+        h: Math.round(.55 * GV)
       }
     }
 
-    function Hk(kk, mk) {
-      const Gk = Math.max(kk.x - (mk.x + mk.w), mk.x - (kk.x + kk.w), 0),
-        Qk = Math.max(kk.y - (mk.y + mk.h), mk.y - (kk.y + kk.h), 0);
-      return Math.hypot(Gk, Qk)
+    function KV(VV, GV) {
+      const FV = Math.max(VV.x - (GV.x + GV.w), GV.x - (VV.x + VV.w), 0),
+        kV = Math.max(VV.y - (GV.y + GV.h), GV.y - (VV.y + VV.h), 0);
+      return Math.hypot(FV, kV)
     }
 
-    function Jk(kk, mk) {
-      const Gk = Math.min(kk.x + kk.w, mk.x + mk.w) - Math.max(kk.x, mk.x),
-        Qk = Math.min(kk.y + kk.h, mk.y + mk.h) - Math.max(kk.y, mk.y);
-      return Gk > 0 && Qk > 0 ? Gk * Qk : 0
+    function yV(VV, GV) {
+      const FV = Math.min(VV.x + VV.w, GV.x + GV.w) - Math.max(VV.x, GV.x),
+        kV = Math.min(VV.y + VV.h, GV.y + GV.h) - Math.max(VV.y, GV.y);
+      return FV > 0 && kV > 0 ? FV * kV : 0
     }
 
-    function dk(kk, mk) {
-      let Gk = "ok";
-      for (const Qk of mk)
-        if (Qk.id === kk) {
-          if ("error" === Qk.severity) return "error";
-          Gk = "warn"
-        } return Gk
+    function IV(VV, GV) {
+      let FV = "ok";
+      for (const kV of GV)
+        if (kV.id === VV) {
+          if ("error" === kV.severity) return "error";
+          FV = "warn"
+        } return FV
     }
-    var Zk = Gk(2770);
-    const jk = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      Mk = ".TouchKeyHit.CanvasZone",
-      nk = ".JumpKey, .CrouchKey, .TouchActionKey",
-      ek = "touchAuditLayer",
-      Xk = `#${ek}, .HudPreviewInGameUi`;
+    var dV = FV(2830);
+    const XV = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      MV = ".TouchKeyHit.CanvasZone",
+      LV = ".JumpKey, .CrouchKey, .TouchActionKey",
+      jV = "touchAuditLayer",
+      RV = `#${jV}, .HudPreviewInGameUi`;
 
-    function Uk(kk) {
-      var mk, Gk;
-      const Qk = [...kk.classList].slice(0, 2).map((kk => `.${kk}`)).join(""),
-        hk = (null !== (mk = null !== (Gk = kk.getAttribute("aria-label")) && void 0 !== Gk ? Gk : kk.textContent) && void 0 !== mk ? mk : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${kk.tagName.toLowerCase()}${Qk}${hk?` "${hk}"`:""}`
+    function eV(VV) {
+      var GV, FV;
+      const kV = [...VV.classList].slice(0, 2).map((VV => `.${VV}`)).join(""),
+        iV = (null !== (GV = null !== (FV = VV.getAttribute("aria-label")) && void 0 !== FV ? FV : VV.textContent) && void 0 !== GV ? GV : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${VV.tagName.toLowerCase()}${kV}${iV?` "${iV}"`:""}`
     }
 
-    function gk(kk) {
-      const mk = Math.round(kk.left),
-        Gk = Math.round(kk.top);
+    function gV(VV) {
+      const GV = Math.round(VV.left),
+        FV = Math.round(VV.top);
       return {
-        x: mk,
-        y: Gk,
-        w: Math.round(kk.right) - mk,
-        h: Math.round(kk.bottom) - Gk
+        x: GV,
+        y: FV,
+        w: Math.round(VV.right) - GV,
+        h: Math.round(VV.bottom) - FV
       }
     }
 
-    function lk(kk, mk, Gk) {
-      if (!(0, Zk.c)(kk)) return null;
-      const Qk = kk.getBoundingClientRect(),
-        hk = Qk.right <= 0 || Qk.bottom <= 0 || Qk.left >= mk || Qk.top >= Gk;
-      return Qk.width < 1 || Qk.height < 1 || hk ? null : function(kk, mk) {
-        const Gk = {
-          left: mk.left,
-          top: mk.top,
-          right: mk.right,
-          bottom: mk.bottom
+    function YV(VV, GV, FV) {
+      if (!(0, dV.e)(VV)) return null;
+      const kV = VV.getBoundingClientRect(),
+        iV = kV.right <= 0 || kV.bottom <= 0 || kV.left >= GV || kV.top >= FV;
+      return kV.width < 1 || kV.height < 1 || iV ? null : function(VV, GV) {
+        const FV = {
+          left: GV.left,
+          top: GV.top,
+          right: GV.right,
+          bottom: GV.bottom
         };
-        for (let Qk = kk.parentElement; Qk && Qk !== document.body; Qk = Qk.parentElement) {
-          const kk = getComputedStyle(Qk);
-          if ("visible" === kk.overflowX && "visible" === kk.overflowY) continue;
-          const hk = Qk.getBoundingClientRect();
-          if ("auto" !== kk.overflowX && "scroll" !== kk.overflowX && "auto" !== kk.overflowY && "scroll" !== kk.overflowY) {
-            if (Gk.left = Math.max(Gk.left, hk.left), Gk.top = Math.max(Gk.top, hk.top), Gk.right = Math.min(Gk.right, hk.right), Gk.bottom = Math.min(Gk.bottom, hk.bottom), Gk.right - Gk.left < 1 || Gk.bottom - Gk.top < 1) return null
-          } else if (mk.left < hk.left - 1 || mk.top < hk.top - 1 || mk.right > hk.right + 1 || mk.bottom > hk.bottom + 1) return null
+        for (let kV = VV.parentElement; kV && kV !== document.body; kV = kV.parentElement) {
+          const VV = getComputedStyle(kV);
+          if ("visible" === VV.overflowX && "visible" === VV.overflowY) continue;
+          const iV = kV.getBoundingClientRect();
+          if ("auto" !== VV.overflowX && "scroll" !== VV.overflowX && "auto" !== VV.overflowY && "scroll" !== VV.overflowY) {
+            if (FV.left = Math.max(FV.left, iV.left), FV.top = Math.max(FV.top, iV.top), FV.right = Math.min(FV.right, iV.right), FV.bottom = Math.min(FV.bottom, iV.bottom), FV.right - FV.left < 1 || FV.bottom - FV.top < 1) return null
+          } else if (GV.left < iV.left - 1 || GV.top < iV.top - 1 || GV.right > iV.right + 1 || GV.bottom > iV.bottom + 1) return null
         }
-        return Gk
-      }(kk, Qk)
+        return FV
+      }(VV, kV)
     }
 
-    function pk(kk, mk, Gk) {
-      return document.elementFromPoint(Math.min(mk - 1, Math.max(0, kk.x + kk.w / 2)), Math.min(Gk - 1, Math.max(0, kk.y + kk.h / 2)))
+    function wV(VV, GV, FV) {
+      return document.elementFromPoint(Math.min(GV - 1, Math.max(0, VV.x + VV.w / 2)), Math.min(FV - 1, Math.max(0, VV.y + VV.h / 2)))
     }
 
-    function qk(kk, mk, Gk, Qk) {
-      for (let hk = kk; hk && !hk.contains(mk); hk = hk.parentElement) {
-        if ("none" === getComputedStyle(hk).pointerEvents) continue;
-        const kk = hk.getBoundingClientRect();
-        if (kk.width * kk.height > Gk * Qk * .5) return !0
+    function oV(VV, GV, FV, kV) {
+      for (let iV = VV; iV && !iV.contains(GV); iV = iV.parentElement) {
+        if ("none" === getComputedStyle(iV).pointerEvents) continue;
+        const VV = iV.getBoundingClientRect();
+        if (VV.width * VV.height > FV * kV * .5) return !0
       }
       return !1
     }
 
-    function Ck(kk) {
-      const mk = document.createRange(),
-        Gk = [];
-      for (const hk of kk.childNodes) {
-        var Qk;
-        if (hk.nodeType === Node.TEXT_NODE && null !== (Qk = hk.textContent) && void 0 !== Qk && Qk.trim()) {
-          mk.selectNodeContents(hk);
-          for (const kk of mk.getClientRects()) kk.width >= 1 && kk.height >= 1 && Gk.push(gk(kk))
+    function OV(VV) {
+      const GV = document.createRange(),
+        FV = [];
+      for (const iV of VV.childNodes) {
+        var kV;
+        if (iV.nodeType === Node.TEXT_NODE && null !== (kV = iV.textContent) && void 0 !== kV && kV.trim()) {
+          GV.selectNodeContents(iV);
+          for (const VV of GV.getClientRects()) VV.width >= 1 && VV.height >= 1 && FV.push(gV(VV))
         }
       }
-      return Gk
+      return FV
     }
-    var Rk = Gk(1612);
-    const Pk = {
+    var tV = FV(1754);
+    const qV = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function Lk() {
-      const kk = document.createElement("div");
-      kk.id = ek, kk.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const mk = document.createElement("div"),
-        Gk = document.createElement("pre");
-      Gk.id = "touchAuditReport", Gk.style.cssText = "position:fixed;left:-10000px;top:0", kk.append(mk, Gk), document.body.append(kk);
-      let Zk = "";
-      (0, Rk.j)("touch", (() => Gk.textContent));
-      const Lk = () => {
-        const kk = !(0, hk.F)(),
-          ek = function(kk) {
-            const mk = window.innerWidth,
-              Gk = window.innerHeight,
-              Qk = new Set(document.querySelectorAll(jk)),
-              hk = [],
-              ck = [];
-            for (const jk of document.body.querySelectorAll("*")) {
-              if (jk.closest(Xk)) continue;
-              if ([...jk.childNodes].some((kk => {
-                  var mk;
-                  return kk.nodeType === Node.TEXT_NODE && (null === (mk = kk.textContent) || void 0 === mk ? void 0 : mk.trim())
-                })) && !jk.closest("input, textarea, select") && ck.push(jk), jk.matches(Mk)) {
-                hk.push(jk);
+    function AV() {
+      const VV = document.createElement("div");
+      VV.id = jV, VV.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const GV = document.createElement("div"),
+        FV = document.createElement("pre");
+      FV.id = "touchAuditReport", FV.style.cssText = "position:fixed;left:-10000px;top:0", VV.append(GV, FV), document.body.append(VV);
+      let dV = "";
+      (0, tV.h)("touch", (() => FV.textContent));
+      const AV = () => {
+        const VV = !(0, iV.z)(),
+          jV = function(VV) {
+            const GV = window.innerWidth,
+              FV = window.innerHeight,
+              kV = new Set(document.querySelectorAll(XV)),
+              iV = [],
+              lV = [];
+            for (const XV of document.body.querySelectorAll("*")) {
+              if (XV.closest(RV)) continue;
+              if ([...XV.childNodes].some((VV => {
+                  var GV;
+                  return VV.nodeType === Node.TEXT_NODE && (null === (GV = VV.textContent) || void 0 === GV ? void 0 : GV.trim())
+                })) && !XV.closest("input, textarea, select") && lV.push(XV), XV.matches(MV)) {
+                iV.push(XV);
                 continue
               }
-              const kk = getComputedStyle(jk);
-              if ("none" === kk.pointerEvents) continue;
-              const mk = "pointer" === kk.cursor && (null === jk.parentElement || "pointer" !== getComputedStyle(jk.parentElement).cursor);
-              (Qk.has(jk) || mk) && hk.push(jk)
+              const VV = getComputedStyle(XV);
+              if ("none" === VV.pointerEvents) continue;
+              const GV = "pointer" === VV.cursor && (null === XV.parentElement || "pointer" !== getComputedStyle(XV.parentElement).cursor);
+              (kV.has(XV) || GV) && iV.push(XV)
             }
-            const xk = [],
-              Hk = [],
-              Jk = new Map,
-              dk = new Map;
-            for (const jk of hk) {
-              const Qk = lk(jk, mk, Gk);
-              if (!Qk) continue;
-              const ck = gk(Qk),
-                Zk = pk(ck, mk, Gk);
-              let ek = null;
-              const Xk = jk.matches(Mk) && Zk instanceof HTMLCanvasElement;
-              if (Zk && !jk.contains(Zk) && !Xk) {
-                const Qk = hk.find((kk => kk !== jk && kk.contains(Zk) && !kk.contains(jk)));
-                if (kk && !Qk || qk(Zk, jk, mk, Gk)) {
-                  Hk.push(`${Uk(jk)} under ${Uk(Zk)}`);
+            const fV = [],
+              KV = [],
+              yV = new Map,
+              IV = new Map;
+            for (const XV of iV) {
+              const kV = YV(XV, GV, FV);
+              if (!kV) continue;
+              const lV = gV(kV),
+                dV = wV(lV, GV, FV);
+              let jV = null;
+              const RV = XV.matches(MV) && dV instanceof HTMLCanvasElement;
+              if (dV && !XV.contains(dV) && !RV) {
+                const kV = iV.find((VV => VV !== XV && VV.contains(dV) && !VV.contains(XV)));
+                if (VV && !kV || oV(dV, XV, GV, FV)) {
+                  KV.push(`${eV(XV)} under ${eV(dV)}`);
                   continue
                 }
-                ek = Uk(null !== Qk && void 0 !== Qk ? Qk : Zk)
+                jV = eV(null !== kV && void 0 !== kV ? kV : dV)
               }
-              let Ck = dk.get(jk.parentElement);
-              void 0 === Ck && (Ck = dk.size, dk.set(jk.parentElement, Ck)), Jk.set(jk, xk.length), xk.push({
-                id: xk.length,
-                label: Uk(jk),
-                ...ck,
-                frequent: jk.matches(nk),
-                parent: Ck,
+              let OV = IV.get(XV.parentElement);
+              void 0 === OV && (OV = IV.size, IV.set(XV.parentElement, OV)), yV.set(XV, fV.length), fV.push({
+                id: fV.length,
+                label: eV(XV),
+                ...lV,
+                frequent: XV.matches(LV),
+                parent: OV,
                 ancestors: [],
-                coveredBy: ek
+                coveredBy: jV
               })
             }
-            for (const [jk, Mk] of Jk)
-              for (let kk = jk.parentElement; kk; kk = kk.parentElement) {
-                const mk = Jk.get(kk);
-                void 0 !== mk && xk[Mk].ancestors.push(mk)
+            for (const [XV, MV] of yV)
+              for (let VV = XV.parentElement; VV; VV = VV.parentElement) {
+                const GV = yV.get(VV);
+                void 0 !== GV && fV[MV].ancestors.push(GV)
               }
-            const Zk = [];
-            for (const jk of ck) {
-              if (!lk(jk, mk, Gk)) continue;
-              const kk = Ck(jk);
-              if (0 === kk.length) continue;
-              const Qk = pk(kk[0], mk, Gk);
-              if (Qk && !jk.contains(Qk) && !(Qk instanceof HTMLCanvasElement) && qk(Qk, jk, mk, Gk)) continue;
-              const hk = [];
-              for (let mk = jk; mk; mk = mk.parentElement) {
-                const kk = Jk.get(mk);
-                void 0 !== kk && hk.push(kk)
+            const dV = [];
+            for (const XV of lV) {
+              if (!YV(XV, GV, FV)) continue;
+              const VV = OV(XV);
+              if (0 === VV.length) continue;
+              const kV = wV(VV[0], GV, FV);
+              if (kV && !XV.contains(kV) && !(kV instanceof HTMLCanvasElement) && oV(kV, XV, GV, FV)) continue;
+              const iV = [];
+              for (let GV = XV; GV; GV = GV.parentElement) {
+                const VV = yV.get(GV);
+                void 0 !== VV && iV.push(VV)
               }
-              const ck = "currentCSSZoom" in jk ? jk.currentCSSZoom : 1,
-                xk = Math.round(parseFloat(getComputedStyle(jk).fontSize) * ck * 10) / 10;
-              Zk.push({
-                label: Uk(jk),
-                size: xk,
-                lines: kk,
-                within: hk
+              const lV = "currentCSSZoom" in XV ? XV.currentCSSZoom : 1,
+                fV = Math.round(parseFloat(getComputedStyle(XV).fontSize) * lV * 10) / 10;
+              dV.push({
+                label: eV(XV),
+                size: fV,
+                lines: VV,
+                within: iV
               })
             }
             return {
-              vw: mk,
-              vh: Gk,
-              targets: xk,
-              texts: Zk,
-              underOverlay: Hk
+              vw: GV,
+              vh: FV,
+              targets: fV,
+              texts: dV,
+              underOverlay: KV
             }
-          }(kk),
+          }(VV),
           {
-            vw: Lk,
-            vh: ik,
-            targets: Ik
-          } = ek,
-          Tk = "inGame" === Qk.b.get("gameState") && !kk && Lk > ik,
-          vk = function(kk, mk) {
+            vw: AV,
+            vh: TV,
+            targets: cV
+          } = jV,
+          pV = "inGame" === kV.e.get("gameState") && !VV && AV > TV,
+          aV = function(VV, GV) {
             let {
-              vw: Gk,
-              vh: Qk,
-              targets: hk,
-              texts: dk
-            } = kk;
-            const Zk = [],
-              jk = (kk, mk, Gk, Qk) => {
-                Zk.push({
-                  rule: kk,
-                  severity: mk,
-                  label: Gk.label,
-                  id: Gk.id,
-                  detail: Qk
+              vw: FV,
+              vh: kV,
+              targets: iV,
+              texts: IV
+            } = VV;
+            const dV = [],
+              XV = (VV, GV, FV, kV) => {
+                dV.push({
+                  rule: VV,
+                  severity: GV,
+                  label: FV.label,
+                  id: FV.id,
+                  detail: kV
                 })
               },
-              Mk = xk(Gk, Qk);
-            for (const xk of hk) {
-              const kk = Math.min(xk.w, xk.h);
-              if ((xk.x < -1 || xk.y < -1 || xk.x + xk.w > Gk + 1 || xk.y + xk.h > Qk + 1) && jk("off-screen", "error", xk, `${xk.w}\xd7${xk.h} at ${xk.x},${xk.y} runs off the ${Gk}\xd7${Qk} screen`), null !== xk.coveredBy && jk("covered", "error", xk, `a tap on its centre lands on ${xk.coveredBy}`), kk < ck.c.minTarget ? jk("too-small", xk.ancestors.length > 0 ? "warn" : "error", xk, `${xk.w}\xd7${xk.h}, under ${ck.c.minTarget} px`) : xk.frequent && kk < ck.c.minFrequent && jk("small-frequent", "warn", xk, `pressed constantly but ${xk.w}\xd7${xk.h}, under ${ck.c.minFrequent} px`), mk && xk.frequent) {
-                const kk = xk.x + xk.w / 2,
-                  mk = xk.y + xk.h / 2,
-                  hk = Math.min(Math.hypot(kk, Qk - mk), Math.hypot(Gk - kk, Qk - mk));
-                hk > ck.c.reachPx && jk("out-of-reach", "warn", xk, `centre ${Math.round(hk)} px from the nearer thumb, beyond ${ck.c.reachPx} px`)
+              MV = fV(FV, kV);
+            for (const fV of iV) {
+              const VV = Math.min(fV.w, fV.h);
+              if ((fV.x < -1 || fV.y < -1 || fV.x + fV.w > FV + 1 || fV.y + fV.h > kV + 1) && XV("off-screen", "error", fV, `${fV.w}\xd7${fV.h} at ${fV.x},${fV.y} runs off the ${FV}\xd7${kV} screen`), null !== fV.coveredBy && XV("covered", "error", fV, `a tap on its centre lands on ${fV.coveredBy}`), VV < lV.e.minTarget ? XV("too-small", fV.ancestors.length > 0 ? "warn" : "error", fV, `${fV.w}\xd7${fV.h}, under ${lV.e.minTarget} px`) : fV.frequent && VV < lV.e.minFrequent && XV("small-frequent", "warn", fV, `pressed constantly but ${fV.w}\xd7${fV.h}, under ${lV.e.minFrequent} px`), GV && fV.frequent) {
+                const VV = fV.x + fV.w / 2,
+                  GV = fV.y + fV.h / 2,
+                  iV = Math.min(Math.hypot(VV, kV - GV), Math.hypot(FV - VV, kV - GV));
+                iV > lV.e.reachPx && XV("out-of-reach", "warn", fV, `centre ${Math.round(iV)} px from the nearer thumb, beyond ${lV.e.reachPx} px`)
               }
-              mk && Jk(xk, Mk) > 0 && jk("in-play-area", "warn", xk, "in the middle of the screen, where players look and tap to play")
+              GV && yV(fV, MV) > 0 && XV("in-play-area", "warn", fV, "in the middle of the screen, where players look and tap to play")
             }
-            for (let xk = 0; xk < hk.length; xk++)
-              for (let kk = xk + 1; kk < hk.length; kk++) {
-                const mk = hk[xk],
-                  Gk = hk[kk];
-                if (mk.ancestors.includes(Gk.id) || Gk.ancestors.includes(mk.id)) continue;
-                const Qk = Math.round(Hk(mk, Gk)),
-                  dk = mk.parent === Gk.parent && (0 === Qk || mk.w === Gk.w && mk.h === Gk.h);
-                Jk(mk, Gk) > 1 ? (jk("overlap", "error", mk, `overlaps ${Gk.label}: a tap there is ambiguous`), jk("overlap", "error", Gk, `overlaps ${mk.label}: a tap there is ambiguous`)) : !dk && Qk < ck.c.minGap && (jk("crowded", "warn", mk, `${Qk} px from ${Gk.label}, under ${ck.c.minGap} px`), jk("crowded", "warn", Gk, `${Qk} px from ${mk.label}, under ${ck.c.minGap} px`))
+            for (let fV = 0; fV < iV.length; fV++)
+              for (let VV = fV + 1; VV < iV.length; VV++) {
+                const GV = iV[fV],
+                  FV = iV[VV];
+                if (GV.ancestors.includes(FV.id) || FV.ancestors.includes(GV.id)) continue;
+                const kV = Math.round(KV(GV, FV)),
+                  IV = GV.parent === FV.parent && (0 === kV || GV.w === FV.w && GV.h === FV.h);
+                yV(GV, FV) > 1 ? (XV("overlap", "error", GV, `overlaps ${FV.label}: a tap there is ambiguous`), XV("overlap", "error", FV, `overlaps ${GV.label}: a tap there is ambiguous`)) : !IV && kV < lV.e.minGap && (XV("crowded", "warn", GV, `${kV} px from ${FV.label}, under ${lV.e.minGap} px`), XV("crowded", "warn", FV, `${kV} px from ${GV.label}, under ${lV.e.minGap} px`))
               }
-            for (const xk of dk) {
-              xk.size < ck.c.minText && Zk.push({
+            for (const fV of IV) {
+              fV.size < lV.e.minText && dV.push({
                 rule: "small-text",
                 severity: "warn",
-                label: xk.label,
+                label: fV.label,
                 id: null,
-                detail: `${xk.size} px text, under ${ck.c.minText} px`
+                detail: `${fV.size} px text, under ${lV.e.minText} px`
               });
-              for (const kk of hk) {
-                const mk = xk.lines.some((mk => Jk(mk, kk) > 1));
-                !xk.within.includes(kk.id) && mk && jk("text-over-target", "warn", kk, `${xk.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const VV of iV) {
+                const GV = fV.lines.some((GV => yV(GV, VV) > 1));
+                !fV.within.includes(VV.id) && GV && XV("text-over-target", "warn", VV, `${fV.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return Zk
-          }(ek, Tk);
-        let Sk = `<svg width="${Lk}" height="${ik}" style="position:absolute;inset:0">`;
-        if (Tk) {
-          for (const mk of [0, Lk]) Sk += `<circle cx="${mk}" cy="${ik}" r="${ck.c.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const kk = xk(Lk, ik);
-          Sk += `<rect x="${kk.x}" y="${kk.y}" width="${kk.w}" height="${kk.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return dV
+          }(jV, pV);
+        let BV = `<svg width="${AV}" height="${TV}" style="position:absolute;inset:0">`;
+        if (pV) {
+          for (const GV of [0, AV]) BV += `<circle cx="${GV}" cy="${TV}" r="${lV.e.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const VV = fV(AV, TV);
+          BV += `<rect x="${VV.x}" y="${VV.y}" width="${VV.w}" height="${VV.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        mk.innerHTML = `${Sk}</svg>`;
-        for (const Gk of Ik) {
-          const kk = Pk[dk(Gk.id, vk)],
-            Qk = document.createElement("div");
-          Qk.style.cssText = `position:absolute;left:${Gk.x}px;top:${Gk.y}px;width:${Gk.w}px;height:${Gk.h}px;box-sizing:border-box;border:2px solid ${kk}`;
-          const hk = document.createElement("span");
-          hk.textContent = `${Gk.w}\xd7${Gk.h}`, hk.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${kk};color:#000`, Qk.append(hk), mk.append(Qk)
+        GV.innerHTML = `${BV}</svg>`;
+        for (const FV of cV) {
+          const VV = qV[IV(FV.id, aV)],
+            kV = document.createElement("div");
+          kV.style.cssText = `position:absolute;left:${FV.x}px;top:${FV.y}px;width:${FV.w}px;height:${FV.h}px;box-sizing:border-box;border:2px solid ${VV}`;
+          const iV = document.createElement("span");
+          iV.textContent = `${FV.w}\xd7${FV.h}`, iV.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${VV};color:#000`, kV.append(iV), GV.append(kV)
         }
-        const uk = vk.filter((kk => "error" === kk.severity)),
-          Dk = vk.filter((kk => "warn" === kk.severity)),
-          ak = Ik.map((kk => Math.min(kk.w, kk.h))),
-          wk = `touch audit ${Lk}\xd7${ik}${Tk?", game HUD":""}: ${Ik.length} targets${ak.length>0?`, smallest ${Math.min(...ak)} px`:""}, ${uk.length} errors, ${Dk.length} warnings`;
-        Gk.textContent = [wk, ...[...uk, ...Dk].map((kk => `${kk.severity} ${kk.rule}: ${kk.label}: ${kk.detail}`)), ...ek.underOverlay.map((kk => `left out: ${kk}`)), "targets:", ...Ik.map((kk => `${kk.label} ${kk.w}\xd7${kk.h} at ${kk.x},${kk.y}${kk.frequent?" (frequent)":""}`))].join("\n"), wk !== Zk && (Zk = wk, (0, Rk.m)("touch", wk))
+        const mV = aV.filter((VV => "error" === VV.severity)),
+          DV = aV.filter((VV => "warn" === VV.severity)),
+          CV = cV.map((VV => Math.min(VV.w, VV.h))),
+          UV = `touch audit ${AV}\xd7${TV}${pV?", game HUD":""}: ${cV.length} targets${CV.length>0?`, smallest ${Math.min(...CV)} px`:""}, ${mV.length} errors, ${DV.length} warnings`;
+        FV.textContent = [UV, ...[...mV, ...DV].map((VV => `${VV.severity} ${VV.rule}: ${VV.label}: ${VV.detail}`)), ...jV.underOverlay.map((VV => `left out: ${VV}`)), "targets:", ...cV.map((VV => `${VV.label} ${VV.w}\xd7${VV.h} at ${VV.x},${VV.y}${VV.frequent?" (frequent)":""}`))].join("\n"), UV !== dV && (dV = UV, (0, tV.l)("touch", UV))
       };
-      Lk(), setInterval(Lk, 2e3)
+      AV(), setInterval(AV, 2e3)
     }
   },
-  7614: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk
+  7711: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
     });
-    const Qk = {
+    const kV = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

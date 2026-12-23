@@ -1,355 +1,643 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  10009: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => fI,
-      h: () => SI
+  10169: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => pV,
+      h: () => aV
     });
-    var AI = eI(1905),
-      XI = eI(9974),
-      aI = eI(9985),
-      KI = eI(9979);
-    const SI = {
-      save: KI.m,
-      remove: KI.j
-    };
+    FV(10176);
+    var kV = FV(76),
+      iV = FV(1565),
+      lV = FV(1863),
+      fV = FV(1683),
+      KV = FV(1414),
+      yV = FV.n(KV),
+      IV = FV(1979),
+      dV = FV(1897),
+      XV = FV(1988),
+      MV = FV(10184),
+      LV = FV(10200),
+      jV = FV(10237),
+      RV = FV(10242),
+      eV = FV(1878),
+      gV = FV(1444);
 
-    function fI(II, LI, eI) {
-      return {
-        async getPage(eI, aI) {
-          const KI = await AI.b.getMatchHistory(II, LI, eI, aI);
-          if (!(0, XI.k)(KI)) throw new Error("Social answered with no match history page");
-          return KI
-        },
-        async getReport(aI) {
-          const KI = await AI.b.getMatchReport(II, aI, eI ? null : LI);
-          if (!(0, XI.r)(KI)) throw new Error("Social answered with no match report");
-          return KI
-        },
-        saver: eI && (0, aI.c)(II.type) ? SI : null
-      }
-    }
-  },
-  9974: (II, LI, eI) => {
-    eI.d(LI, {
-      C: () => wI,
-      D: () => nI,
-      H: () => mI,
-      c: () => hI,
-      g: () => vI,
-      j: () => UI,
-      k: () => cI,
-      n: () => dI,
-      p: () => BI,
-      r: () => JI,
-      s: () => sI,
-      t: () => zI,
-      u: () => FI,
-      v: () => WI,
-      x: () => lI,
-      y: () => pI,
-      z: () => CI
-    });
-    var AI = eI(441),
-      XI = eI(162),
-      aI = eI(707),
-      KI = eI(9947),
-      SI = eI(139),
-      fI = eI(146),
-      GI = eI(9930),
-      uI = eI(9911),
-      yI = eI(9924);
-    const TI = {
-        win: "matchHistory:win",
-        loss: "matchHistory:loss",
-        draw: "matchHistory:draw"
-      },
-      HI = {
-        finalKills: {
-          icon: "skull",
-          labelKey: "postMatch:finalKills",
-          shortLabelKey: "matchHistory:finalsShort"
-        },
-        bedKills: {
-          icon: "bed",
-          labelKey: "postMatch:bedsBroken",
-          shortLabelKey: "matchHistory:bedsShort"
-        }
-      };
-
-    function vI(II) {
-      const LI = null === II.team ? void 0 : (0, AI.jb)(II.team),
-        eI = void 0 === LI ? null : (0, yI.c)(LI);
-      return {
-        result: II.result,
-        resultKey: null === II.result ? null : TI[II.result],
-        teamColour: eI,
-        teamName: null === eI ? null : II.team,
-        place: II.left ? null : II.place,
-        kd: (aI = II.kills, KI = II.deaths, null === aI || null === KI ? null : {
-          kills: aI,
-          deaths: KI,
-          ratio: 0 === KI ? 0 === aI ? "0.00" : null : (aI / KI).toFixed(2)
+    function YV(VV) {
+      let {
+        className: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, iV.D)();
+      return (0, gV.jsx)(eV.i, {
+        delayShow: 0,
+        tapToggles: !0,
+        tooltipInner: (0, gV.jsx)("div", {
+          className: "CircleInfoTooltip",
+          children: FV("matchHistory:potgMeaning")
         }),
-        stats: II.stats.flatMap((II => {
-          const LI = (0, XI.b)(HI, II.key);
-          return void 0 === LI ? [] : [{
-            key: II.key,
-            value: II.value,
-            ...LI
-          }]
-        })),
-        award: II.award,
-        potg: null !== II.potgEntityId,
-        saved: II.saved,
-        left: II.left
-      };
-      var aI, KI
+        children: (0, gV.jsx)("button", {
+          type: "button",
+          className: yV()("PotgTerm", GV),
+          "aria-label": FV("matchHistory:potgMeaning"),
+          children: FV("matchHistory:potg")
+        })
+      })
+    }
+    var wV = FV(10247);
+
+    function oV(VV) {
+      let {
+        save: GV,
+        game: FV,
+        className: kV
+      } = VV;
+      const {
+        t: lV
+      } = (0, iV.D)(), {
+        view: fV
+      } = GV;
+      return (0, gV.jsxs)(IV.e, {
+        className: yV()("SaveMatchButton", kV, {
+          Saved: fV.saved
+        }),
+        disabled: fV.disabled,
+        loading: fV.loading,
+        onClick: GV.save,
+        analyticsClick: {
+          id: "match_history.save",
+          value: FV
+        },
+        children: [(0, gV.jsx)(dV.e, {
+          name: "bookmark"
+        }), " ", lV(fV.saved ? "matchHistory:saved" : "matchHistory:save")]
+      })
     }
 
-    function cI(II) {
-      return Array.isArray(null === II || void 0 === II ? void 0 : II.entries)
-    }
-
-    function JI(II) {
-      const LI = II,
-        eI = null === LI || void 0 === LI ? void 0 : LI.report;
-      return void 0 !== (null === LI || void 0 === LI ? void 0 : LI.potg) && [null === eI || void 0 === eI ? void 0 : eI.players, null === eI || void 0 === eI ? void 0 : eI.winnerIndices, null === eI || void 0 === eI ? void 0 : eI.svpIndices, null === eI || void 0 === eI ? void 0 : eI.columns, null === eI || void 0 === eI ? void 0 : eI.advanced].every((II => Array.isArray(II)))
-    }
-
-    function BI(II) {
-      return II instanceof aI.d && 435 === II.httpCode && (0, KI.i)(II.responseBody)
-    }
-
-    function hI(II) {
-      const LI = Math.max(0, Math.round(II / 1e3)),
-        eI = Math.floor(LI / 3600),
-        AI = Math.floor(LI % 3600 / 60),
-        XI = String(LI % 60).padStart(2, "0");
-      return eI > 0 ? `${eI}:${String(AI).padStart(2,"0")}:${XI}` : `${AI}:${XI}`
-    }
-
-    function pI(II, LI, eI) {
-      return (0, AI.Y)(II, LI, eI)
-    }
-
-    function zI(II) {
-      var LI, eI;
-      const AI = fI.d,
-        aI = null !== (LI = (0, XI.b)(AI, II)) && void 0 !== LI ? LI : (0, XI.b)(AI, II.split("_")[0]);
-      return null !== (eI = null === aI || void 0 === aI ? void 0 : aI.title) && void 0 !== eI ? eI : null
-    }
-
-    function dI(II, LI, eI) {
-      return !LI && II + KI.e < eI
-    }
-
-    function CI(II, LI) {
-      return null !== LI && void 0 !== LI ? LI : II
-    }
-
-    function wI(II, LI, eI) {
-      var AI;
-      const XI = null !== (AI = eI.saved.get(II)) && void 0 !== AI ? AI : LI;
-      return null !== XI && eI.removed.has(XI) ? null : XI
-    }
-
-    function mI(II, LI) {
-      const eI = wI(II.key, II.savedKey, LI),
-        AI = null !== eI;
-      return AI === II.saved && eI === II.savedKey ? II : {
-        ...II,
-        saved: AI,
-        savedKey: eI
-      }
-    }
-
-    function UI(II) {
-      var LI, eI;
-      const AI = null === II.ownerIndex ? void 0 : II.report.players[II.ownerIndex],
-        XI = null === II.viewerIndex || II.viewerIndex === II.ownerIndex ? void 0 : II.report.players[II.viewerIndex];
-      return (0, uI.l)(II.report, null !== (LI = null === AI || void 0 === AI ? void 0 : AI.id) && void 0 !== LI ? LI : null, null !== (eI = null === XI || void 0 === XI ? void 0 : XI.id) && void 0 !== eI ? eI : null)
-    }
-
-    function sI(II) {
-      return null !== II.potg && null !== II.potg.playerIndex && II.potg.playerIndex === II.viewerIndex
-    }
-
-    function WI(II) {
-      var LI, eI, AI, XI;
-      const aI = null !== (LI = null === (eI = II.potg) || void 0 === eI ? void 0 : eI.playerIndex) && void 0 !== LI ? LI : null;
-      return null === aI ? null : null !== (AI = null === (XI = II.report.players[aI]) || void 0 === XI ? void 0 : XI.name) && void 0 !== AI ? AI : null
-    }
-
-    function FI(II) {
-      var LI;
-      return null === II.potg ? null : null !== (LI = Reflect.get(II.potg, "entityId")) && void 0 !== LI ? LI : null
-    }
-
-    function lI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const AI = (0, SI.d)(LI);
-      return (0, GI.f)(AI, (0, GI.h)(II, null === eI ? {
-        from: "start"
-      } : {
-        from: "playOfTheGame",
-        followEntityId: eI
-      }))
-    }
-
-    function nI(II) {
-      return void 0 === II.highlights || !0 === II.savedMatchesHidden ? null : II.highlights
-    }
-  },
-  9985: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => XI,
-      d: () => aI
-    });
-    var AI = eI(1160);
-
-    function XI(II) {
-      return null !== II && II !== AI.b.ANONYMOUS
-    }
-
-    function aI(II) {
-      switch (II) {
-        case "saved":
-          return {
-            saved: !0, disabled: !0, loading: !1, note: null
-          };
-        case "saving":
-          return {
-            saved: !1, disabled: !1, loading: !0, note: null
-          };
-        case "full":
-          return {
-            saved: !1, disabled: !1, loading: !1, note: {
-              key: "matchHistory:savedFull"
-            }
-          };
-        case "notKept":
-          return {
-            saved: !1, disabled: !0, loading: !1, note: {
-              key: "matchHistory:saveNotKept"
-            }
-          };
-        case "dailyLimit":
-          return {
-            saved: !1, disabled: !0, loading: !1, note: {
-              key: "matchHistory:saveDailyLimit"
-            }
-          };
-        case "failed":
-          return {
-            saved: !1, disabled: !1, loading: !1, note: {
-              key: "matchHistory:saveFailed"
-            }
-          };
-        case "idle":
-          return {
-            saved: !1, disabled: !1, loading: !1, note: null
-          }
-      }
-    }
-  },
-  9979: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => uI,
-      f: () => yI,
-      j: () => fI,
-      m: () => SI,
-      p: () => TI
-    });
-    var AI = eI(1905),
-      XI = eI(1374),
-      aI = eI(73),
-      KI = eI(1570);
-    async function SI(II) {
-      try {
-        return await AI.b.saveMatchHighlight(await XI.userContextManager.getCurrentUserContext(), II)
-      } catch (LI) {
-        return console.warn("Couldn't save the match", LI), {
-          error: "failed"
+    function OV(VV) {
+      let {
+        source: GV,
+        matchKey: FV,
+        entry: lV,
+        now: fV,
+        goTo: KV
+      } = VV;
+      const {
+        t: yV
+      } = (0, iV.D)(), [dV, MV] = (0, kV.useState)({
+        status: "loading"
+      }), [LV, RV] = (0, kV.useState)(0);
+      return (0, kV.useEffect)((() => {
+        let VV = !1;
+        return MV({
+          status: "loading"
+        }), GV.getReport(FV).then((GV => {
+          VV || MV({
+            status: "loaded",
+            view: GV
+          })
+        }), (GV => {
+          VV || MV({
+            status: (0, jV.r)(GV) ? "gone" : "failed"
+          })
+        })), () => {
+          VV = !0
         }
-      }
-    }
-    async function fI(II) {
-      try {
-        return await AI.b.removeMatchHighlight(await XI.userContextManager.getCurrentUserContext(), II), !0
-      } catch (LI) {
-        return console.warn("Couldn't remove the saved match", LI), !1
-      }
-    }
-    const GI = new class {
-      constructor(II) {
-        this.value = II, this.listeners = new KI.d
-      }
-      get() {
-        return this.value
-      }
-      set(II) {
-        this.value = II, this.listeners.forEach((II => {
-          II()
-        }))
-      }
-      subscribe(II) {
-        return this.listeners.add(II)
-      }
-    }({
-      saved: new Map,
-      removed: new Set,
-      version: 0
-    });
-
-    function uI(II, LI) {
-      const {
-        saved: eI,
-        removed: AI,
-        version: XI
-      } = GI.get(), aI = new Set(AI);
-      aI.delete(LI), GI.set({
-        saved: new Map(eI).set(II, LI),
-        removed: aI,
-        version: XI + 1
+      }), [GV, FV, LV]), (0, gV.jsxs)("div", {
+        className: "MatchReportScreen",
+        children: ["loading" === dV.status && (0, gV.jsx)("div", {
+          className: "MatchReportCentred",
+          children: (0, gV.jsx)(XV.c, {})
+        }), "gone" === dV.status && (0, gV.jsx)("div", {
+          className: "MatchReportCentred SmallTextLight",
+          children: yV("matchHistory:matchGone")
+        }), "failed" === dV.status && (0, gV.jsxs)("div", {
+          className: "MatchReportCentred SmallTextLight",
+          children: [yV("matchHistory:reportFailed"), (0, gV.jsx)(IV.e, {
+            onClick: () => {
+              RV(LV + 1)
+            },
+            children: yV("matchHistory:tryAgain")
+          })]
+        }), "loaded" === dV.status && (0, gV.jsx)(tV, {
+          view: dV.view,
+          entry: lV,
+          now: fV,
+          goTo: KV,
+          saver: GV.saver
+        })]
       })
     }
 
-    function yI(II) {
+    function tV(VV) {
+      var GV;
+      let {
+        view: FV,
+        entry: lV,
+        now: fV,
+        goTo: KV,
+        saver: XV
+      } = VV;
       const {
-        saved: LI,
-        removed: eI,
-        version: AI
-      } = GI.get();
-      GI.set({
-        saved: LI,
-        removed: new Set(eI).add(II),
-        version: AI + 1
+        t: eV,
+        selectedLanguage: wV
+      } = (0, iV.D)(), oV = (0, kV.useMemo)((() => (0, jV.k)(FV)), [FV]), [OV, tV] = (0, kV.useState)(!1), [AV, TV] = (0, kV.useState)(!1), [cV, pV] = (0, kV.useState)(null), aV = (0, jV.O)(FV.key, null !== (GV = null === lV || void 0 === lV ? void 0 : lV.savedKey) && void 0 !== GV ? GV : null, (0, RV.n)()), BV = (0, jV.K)(FV.key, aV), mV = (0, jV.p)(FV.endedAt, null !== aV, fV) || (0, LV.e)(BV), DV = null !== XV ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", CV = (0, jV.y)(FV.game), UV = [null === CV ? FV.game : eV(CV), (0, iV.i)(wV.code, "matchHistory:title", FV.endedAt, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      }), (0, jV.c)(FV.lengthMs)].join(" \xb7 "), JV = oV.advanced.length > 0, EV = (0, jV.C)(FV), uV = (0, jV.v)(FV) ? IV.h : IV.e, rV = VV => {
+        mV ? TV(!0) : KV((0, jV.F)(BV, FV.game, VV))
+      };
+      return (0, gV.jsxs)(gV.Fragment, {
+        children: [(0, gV.jsxs)("div", {
+          className: yV()("MatchReportHeader", `Result-${oV.result}`),
+          children: [(0, gV.jsxs)("div", {
+            className: "MatchReportTitle",
+            children: [(0, gV.jsx)("div", {
+              className: "MatchReportResult FullyFancyText",
+              children: eV(MV.e[oV.result])
+            }), (0, gV.jsx)("div", {
+              className: "MatchReportInfo SmallTextLight",
+              children: UV
+            }), null !== EV && (0, gV.jsxs)("div", {
+              className: "MatchReportPotg SmallTextLight",
+              children: [(0, gV.jsx)(dV.e, {
+                name: "trophy",
+                className: "MatchReportPotgIcon"
+              }), (0, gV.jsx)(YV, {}), (0, gV.jsx)("span", {
+                className: "MatchReportPotgName",
+                children: EV
+              })]
+            })]
+          }), (0, gV.jsxs)("div", {
+            className: "MatchReportActions",
+            children: [(0, gV.jsxs)(IV.e, {
+              className: yV()("MatchReportAction", {
+                Expired: mV
+              }),
+              onClick: () => {
+                rV(null)
+              },
+              title: mV ? eV(DV) : void 0,
+              analyticsClick: {
+                id: "match_history.watch",
+                value: mV ? "expired" : FV.game
+              },
+              children: [(0, gV.jsx)(dV.e, {
+                name: "play"
+              }), " ", eV("matchHistory:watch")]
+            }), null !== FV.potg && (0, gV.jsxs)(uV, {
+              className: yV()("MatchReportAction", {
+                Expired: mV
+              }),
+              onClick: () => {
+                rV((0, jV.A)(FV))
+              },
+              title: eV(mV ? DV : "matchHistory:viewPotg"),
+              ariaLabel: eV("matchHistory:viewPotg"),
+              analyticsClick: {
+                id: "match_history.watch_potg",
+                value: mV ? "expired" : FV.game
+              },
+              children: [(0, gV.jsx)(dV.e, {
+                name: "trophy"
+              }), " ", eV("matchHistory:potg")]
+            }), null !== XV && (null !== aV || !mV) && (0, gV.jsx)(qV, {
+              saver: XV,
+              matchKey: FV.key,
+              game: FV.game,
+              saved: null !== aV,
+              onNote: pV
+            }), JV && (0, gV.jsxs)(IV.e, {
+              className: "MatchReportAction",
+              onClick: () => {
+                tV(!OV)
+              },
+              analyticsClick: {
+                id: "match_history.advanced",
+                value: OV ? "close" : "open"
+              },
+              children: [(0, gV.jsx)(dV.e, {
+                name: OV ? "arrow-left" : "list"
+              }), " ", eV(OV ? "postMatch:backToResults" : "postMatch:advancedStats")]
+            })]
+          }), null !== cV && (0, gV.jsx)("div", {
+            className: "MatchReportExpiredNote SmallTextLight",
+            role: "status",
+            children: cV
+          }), mV && AV && (0, gV.jsx)("div", {
+            className: "MatchReportExpiredNote SmallTextLight",
+            role: "status",
+            children: eV(DV)
+          })]
+        }), (0, gV.jsx)(MV.h, {
+          report: FV.report,
+          view: oV,
+          advancedOpen: OV,
+          lobbyOutfits: !1
+        })]
       })
     }
 
-    function TI() {
-      return function(II) {
-        const [LI, eI] = (0, aI.useState)((() => II.get()));
-        return (0, aI.useEffect)((() => {
-          const LI = () => {
-            eI((() => II.get()))
-          };
-          return LI(), II.subscribe(LI)
-        }), [II]), LI
-      }(GI)
+    function qV(VV) {
+      let {
+        saver: GV,
+        matchKey: FV,
+        game: lV,
+        saved: fV,
+        onNote: KV
+      } = VV;
+      const yV = function(VV, GV, FV) {
+        const {
+          t: lV
+        } = (0, iV.D)(), [fV, KV] = (0, kV.useState)(FV ? "saved" : "idle");
+        (0, kV.useEffect)((() => {
+          KV(FV ? "saved" : "idle")
+        }), [FV]);
+        const yV = (0, wV.d)(fV);
+        return {
+          view: yV,
+          note: null === yV.note ? null : lV(yV.note.key),
+          save: () => {
+            KV("saving"), VV.save(GV).then((VV => {
+              "ok" in VV ? (KV("saved"), (0, RV.e)(GV, VV.clip.key)) : "notPlayed" === VV.error ? KV("failed") : KV(VV.error)
+            }))
+          }
+        }
+      }(GV, FV, fV);
+      return (0, kV.useEffect)((() => {
+        KV(yV.note)
+      }), [yV.note, KV]), (0, gV.jsx)(oV, {
+        save: yV,
+        game: lV,
+        className: "MatchReportAction"
+      })
+    }
+    var AV = FV(10254);
+    const TV = "MatchHistoryPopup";
+
+    function cV(VV) {
+      let {
+        name: GV,
+        isOwnProfile: FV,
+        source: lV,
+        start: KV,
+        goTo: yV,
+        close: IV,
+        back: dV
+      } = VV;
+      const {
+        t: XV
+      } = (0, iV.D)(), [MV, LV] = (0, kV.useState)("match" === KV.kind ? KV.entry : null), [jV] = (0, kV.useState)(Date.now), RV = "list" === KV.kind, eV = (0, kV.useRef)(null), YV = (0, kV.useRef)(0);
+      (0, kV.useLayoutEffect)((() => {
+        null !== eV.current && (eV.current.scrollTop = null === MV ? YV.current : 0)
+      }), [MV]), dV.current = () => !(!RV || null === MV) && (LV(null), !0);
+      return (0, gV.jsxs)("div", {
+        ref: eV,
+        className: "MatchHistoryOverlay",
+        children: [RV && (0, gV.jsxs)("div", {
+          className: "MatchHistoryOverlayList",
+          hidden: null !== MV,
+          children: [(0, gV.jsx)(fV.d, {
+            children: XV("matchHistory:title")
+          }), (0, gV.jsx)(AV.c, {
+            texts: pV(XV, GV, FV),
+            source: lV,
+            now: jV,
+            onOpen: VV => {
+              var GV, FV;
+              YV.current = null !== (GV = null === (FV = eV.current) || void 0 === FV ? void 0 : FV.scrollTop) && void 0 !== GV ? GV : 0, LV(VV)
+            }
+          })]
+        }), null !== MV && (0, gV.jsx)(OV, {
+          source: lV,
+          matchKey: MV.key,
+          entry: MV,
+          now: jV,
+          goTo: VV => {
+            IV(), yV(VV)
+          }
+        }, MV.key)]
+      })
+    }
+
+    function pV(VV, GV, FV) {
+      return {
+        hidden: VV("matchHistory:hidden", {
+          name: GV
+        }),
+        empty: VV(FV ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
+      }
+    }
+
+    function aV(VV) {
+      const GV = {
+        current: () => !1
+      };
+      let FV = () => {};
+      const kV = () => {
+        GV.current() || FV()
+      };
+      lV.NotificationProvider.showCustomPopup({
+        body: kV => (FV = kV, (0, gV.jsx)(cV, {
+          ...VV,
+          close: kV,
+          back: GV
+        })),
+        middleScreenPopupClassName: TV,
+        onExitButton: kV,
+        dismiss: kV
+      })
     }
   },
-  9996: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => XI,
-      c: () => AI
+  10254: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => eV,
+      d: () => RV
     });
-    const AI = 3,
-      XI = 20
-  },
-  9900: () => {}
+    FV(10176);
+    var kV = FV(76),
+      iV = FV(10263),
+      lV = FV(1565),
+      fV = FV(1996),
+      KV = FV(1979),
+      yV = FV(1414),
+      IV = FV.n(yV),
+      dV = FV(1897),
+      XV = FV(10237),
+      MV = FV(10242),
+      LV = FV(1444);
+
+    function jV(VV) {
+      var GV, FV, kV;
+      let {
+        entry: iV,
+        now: KV,
+        onOpen: yV
+      } = VV;
+      const {
+        t: jV,
+        selectedLanguage: RV
+      } = (0, lV.D)(), eV = (0, XV.T)(iV, (0, MV.n)()), gV = (0, XV.g)(eV), YV = (0, lV.p)(RV.code, "homePage:profileTimeAgo"), wV = (0, XV.y)(eV.game), oV = [null === wV ? eV.game : jV(wV), jV("homePage:profileTimeAgo", {
+        time: (0, XV.G)(YV, eV.endedAt, KV)
+      }), (0, XV.c)(eV.lengthMs)].join(" \xb7 ");
+      return (0, LV.jsxs)("button", {
+        type: "button",
+        className: IV()("MatchHistoryRow", `Result-${null!==(GV=gV.result)&&void 0!==GV?GV:"none"}`),
+        onClick: () => {
+          yV(eV)
+        },
+        ...(0, fV.getAnalyticsClickAttributes)({
+          id: "profile.match_history_open",
+          value: eV.game
+        }),
+        children: [(0, LV.jsxs)("span", {
+          className: "MatchHistoryRowMain",
+          children: [(0, LV.jsxs)("span", {
+            className: "MatchHistoryRowTop",
+            children: [null !== gV.resultKey && (0, LV.jsx)("span", {
+              className: "MatchHistoryRowResult",
+              children: jV(gV.resultKey)
+            }), null !== gV.place && (0, LV.jsx)("span", {
+              className: "MatchHistoryRowPlace",
+              children: jV("matchHistory:place", {
+                place: gV.place
+              })
+            }), null !== gV.teamColour && (0, LV.jsx)("span", {
+              className: "MatchHistoryRowTeam",
+              style: {
+                "--teamColour": gV.teamColour
+              },
+              title: null !== (FV = gV.teamName) && void 0 !== FV ? FV : void 0,
+              children: (0, LV.jsx)("span", {
+                className: "VisuallyHidden",
+                children: jV("matchHistory:teamName", {
+                  team: gV.teamName
+                })
+              })
+            }), null !== gV.award && (0, LV.jsx)("span", {
+              className: IV()("PostMatchTag", `Tag-${gV.award}`),
+              children: jV("mvp" === gV.award ? "postMatch:mvp" : "postMatch:svp")
+            }), gV.potg && (0, LV.jsxs)("span", {
+              className: "MatchHistoryRowPotg",
+              title: jV("matchHistory:potgMeaning"),
+              children: [(0, LV.jsx)(dV.e, {
+                name: "trophy"
+              }), " ", jV("matchHistory:potg")]
+            }), gV.left && (0, LV.jsx)("span", {
+              className: "PostMatchTag Tag-left",
+              children: jV("postMatch:left")
+            }), gV.saved && (0, LV.jsxs)("span", {
+              className: "MatchHistoryRowSaved",
+              title: jV("matchHistory:saved"),
+              children: [(0, LV.jsx)(dV.e, {
+                name: "bookmark"
+              }), (0, LV.jsx)("span", {
+                className: "VisuallyHidden",
+                children: jV("matchHistory:saved")
+              })]
+            })]
+          }), (0, LV.jsx)("span", {
+            className: "MatchHistoryRowInfo SmallTextLight",
+            children: oV
+          })]
+        }), null !== gV.kd && (0, LV.jsxs)("span", {
+          className: "MatchHistoryRowKd",
+          children: [(0, LV.jsxs)("span", {
+            className: "MatchHistoryRowKdValue",
+            children: [gV.kd.kills, " / ", gV.kd.deaths]
+          }), (0, LV.jsxs)("span", {
+            className: "MatchHistoryRowKdRatio SmallTextLight",
+            children: [null !== (kV = gV.kd.ratio) && void 0 !== kV ? kV : jV("matchHistory:perfectKd"), " ", jV("matchHistory:kd")]
+          })]
+        }), gV.stats.length > 0 && (0, LV.jsx)("span", {
+          className: "MatchHistoryRowStats",
+          children: gV.stats.map((VV => (0, LV.jsxs)("span", {
+            className: "MatchHistoryRowStat",
+            title: jV(VV.labelKey),
+            children: [(0, LV.jsx)(dV.e, {
+              name: VV.icon,
+              className: "MatchHistoryRowStatIcon"
+            }), (0, LV.jsx)("span", {
+              className: "MatchHistoryRowStatValue",
+              children: VV.value
+            }), (0, LV.jsx)("span", {
+              className: "MatchHistoryRowStatName SmallTextLight",
+              children: jV(VV.labelKey)
+            }), (0, LV.jsx)("span", {
+              className: "MatchHistoryRowStatShortName SmallTextLight",
+              "aria-hidden": !0,
+              children: jV(VV.shortLabelKey)
+            })]
+          }, VV.key)))
+        })]
+      })
+    }
+
+    function RV(VV) {
+      let {
+        className: GV,
+        title: FV,
+        texts: yV,
+        source: IV,
+        onOpen: dV,
+        onSeeMore: XV,
+        seeMoreAnalytics: MV
+      } = VV;
+      const {
+        t: RV
+      } = (0, lV.D)(), [eV, YV] = (0, kV.useState)({
+        status: "loading"
+      }), [wV, oV] = (0, kV.useState)(0), [OV, tV] = (0, kV.useState)(Date.now);
+      (0, kV.useEffect)((() => {
+        let VV = !1;
+        return YV({
+          status: "loading"
+        }), IV.getPage(null, iV.g).then((GV => {
+          VV || (tV(Date.now()), YV({
+            status: "loaded",
+            page: GV
+          }))
+        }), (GV => {
+          console.warn(`Failed to load ${FV}`, GV), VV || YV({
+            status: "failed"
+          })
+        })), () => {
+          VV = !0
+        }
+      }), [IV, wV, FV]);
+      const qV = "loaded" === eV.status ? eV.page : null;
+      return (0, LV.jsxs)("div", {
+        className: `ProfileMatchList ${GV}`,
+        children: [(0, LV.jsx)("div", {
+          className: "ProfileMatchListTitle SmallTextBold",
+          children: FV
+        }), !0 === (null === qV || void 0 === qV ? void 0 : qV.hidden) && (0, LV.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: yV.hidden
+        }), null !== qV && !qV.hidden && 0 === qV.entries.length && (0, LV.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: yV.empty
+        }), "failed" === eV.status && (0, LV.jsxs)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: [RV("matchHistory:loadFailed"), (0, LV.jsx)(KV.e, {
+            onClick: () => {
+              oV(wV + 1)
+            },
+            children: RV("matchHistory:tryAgain")
+          })]
+        }), ("loading" === eV.status || null !== qV && qV.entries.length > 0) && (0, LV.jsxs)("div", {
+          className: "MatchHistoryRows",
+          children: ["loading" === eV.status && (0, LV.jsx)(gV, {
+            count: iV.g
+          }), null === qV || void 0 === qV ? void 0 : qV.entries.slice(0, iV.g).map((VV => (0, LV.jsx)(jV, {
+            entry: VV,
+            now: OV,
+            onOpen: dV
+          }, VV.key)))]
+        }), null !== qV && null !== qV.cursor && qV.entries.length > 0 && (0, LV.jsx)("button", {
+          type: "button",
+          className: "ProfileMatchListSeeMore SmallTextBold",
+          onClick: XV,
+          ...(0, fV.getAnalyticsClickAttributes)(MV),
+          children: RV("matchHistory:seeMore")
+        })]
+      })
+    }
+
+    function eV(VV) {
+      let {
+        texts: GV,
+        source: FV,
+        now: fV,
+        onOpen: yV
+      } = VV;
+      const {
+        t: IV
+      } = (0, lV.D)(), [dV, XV] = (0, kV.useState)({
+        entries: [],
+        cursor: null,
+        status: "loading",
+        hidden: !1
+      }), [MV, RV] = (0, kV.useState)({
+        cursor: null,
+        n: 0
+      });
+      return (0, kV.useEffect)((() => {
+        let VV = !1;
+        return XV((VV => ({
+          ...VV,
+          status: "loading"
+        }))), FV.getPage(MV.cursor, iV.e).then((GV => {
+          VV || XV((VV => ({
+            entries: null === MV.cursor ? GV.entries : [...VV.entries, ...GV.entries],
+            cursor: GV.cursor,
+            status: "loaded",
+            hidden: GV.hidden
+          })))
+        }), (() => {
+          VV || XV((VV => ({
+            ...VV,
+            status: "failed"
+          })))
+        })), () => {
+          VV = !0
+        }
+      }), [FV, MV]), (0, LV.jsxs)("div", {
+        className: "MatchListPaged",
+        children: [dV.hidden && (0, LV.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: GV.hidden
+        }), !dV.hidden && "loaded" === dV.status && 0 === dV.entries.length && (0, LV.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: GV.empty
+        }), (0, LV.jsxs)("div", {
+          className: "MatchHistoryRows",
+          children: [dV.entries.map((VV => (0, LV.jsx)(jV, {
+            entry: VV,
+            now: fV,
+            onOpen: yV
+          }, VV.key))), "loading" === dV.status && (0, LV.jsx)(gV, {
+            count: 0 === dV.entries.length ? 5 : 2
+          })]
+        }), "failed" === dV.status && (0, LV.jsxs)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: [IV("matchHistory:loadFailed"), (0, LV.jsx)(KV.e, {
+            onClick: () => {
+              RV({
+                cursor: MV.cursor,
+                n: MV.n + 1
+              })
+            },
+            children: IV("matchHistory:tryAgain")
+          })]
+        }), "loaded" === dV.status && null !== dV.cursor && (0, LV.jsx)(KV.e, {
+          className: "MatchHistoryShowMore",
+          onClick: () => {
+            RV({
+              cursor: dV.cursor,
+              n: MV.n + 1
+            })
+          },
+          children: IV("matchHistory:loadMore")
+        })]
+      })
+    }
+
+    function gV(VV) {
+      let {
+        count: GV
+      } = VV;
+      return (0, LV.jsx)(LV.Fragment, {
+        children: Array.from({
+          length: GV
+        }, ((VV, GV) => (0, LV.jsx)("div", {
+          className: "MatchHistoryRow Placeholder",
+          "aria-hidden": !0
+        }, GV)))
+      })
+    }
+  }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

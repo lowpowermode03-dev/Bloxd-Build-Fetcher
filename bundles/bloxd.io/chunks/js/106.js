@@ -1,403 +1,403 @@
 export const id = 106;
 export const ids = [106];
 export const modules = {
-  10305: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      AdinPlaySdkAdaptor: () => lI
+  10544: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      AdinPlaySdkAdaptor: () => BV
     });
-    var AI = eI(1704),
-      XI = eI(151),
-      aI = eI(1420),
-      KI = eI(899),
-      SI = eI(5639),
-      fI = eI(5647);
+    var kV = FV(1835),
+      iV = FV(153),
+      lV = FV(1526),
+      fV = FV(950),
+      KV = FV(5778),
+      yV = FV(5786);
 
-    function GI(II) {
-      let LI = 0;
-      II("addEventListener", 2, ((II, eI) => {
-        if (!eI) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === II.gdprApplies && (0, SI.noteNoGdprChoiceComing)();
-        const AI = function(II) {
-          const LI = "useractioncomplete" === II.eventStatus || "tcloaded" === II.eventStatus && !!II.tcString;
-          return II.gdprApplies && LI ? fI.e.every((LI => !0 === II.purpose.consents[LI])) : null
-        }(II);
-        if (null === AI) return;
-        const XI = ++LI;
-        if (!AI) return void(0, SI.updateAnalyticsConsent)(!1);
-        const aI = window.__tcfapi;
-        aI ? aI("getNonIABVendorConsents", 2, ((II, eI) => {
-          var AI;
-          XI === LI && (0, SI.updateAnalyticsConsent)(eI && !0 === (null === (AI = II.nonIabVendorConsents) || void 0 === AI ? void 0 : AI[5]))
+    function IV(VV) {
+      let GV = 0;
+      VV("addEventListener", 2, ((VV, FV) => {
+        if (!FV) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === VV.gdprApplies && (0, KV.noteNoGdprChoiceComing)();
+        const kV = function(VV) {
+          const GV = "useractioncomplete" === VV.eventStatus || "tcloaded" === VV.eventStatus && !!VV.tcString;
+          return VV.gdprApplies && GV ? yV.b.every((GV => !0 === VV.purpose.consents[GV])) : null
+        }(VV);
+        if (null === kV) return;
+        const iV = ++GV;
+        if (!kV) return void(0, KV.updateAnalyticsConsent)(!1);
+        const lV = window.__tcfapi;
+        lV ? lV("getNonIABVendorConsents", 2, ((VV, FV) => {
+          var kV;
+          iV === GV && (0, KV.updateAnalyticsConsent)(FV && !0 === (null === (kV = VV.nonIabVendorConsents) || void 0 === kV ? void 0 : kV[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    var uI = eI(894),
-      yI = eI(5900),
-      TI = eI(1897);
+    var dV = FV(940),
+      XV = FV(6064),
+      MV = FV(2013);
 
-    function HI(II) {
-      const LI = Array.isArray(II) ? II.flat(2)[0] : void 0;
-      if ("string" !== typeof LI) return "";
-      const eI = LI.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
-      return uI.h.test(eI) ? eI : ""
+    function LV(VV) {
+      const GV = Array.isArray(VV) ? VV.flat(2)[0] : void 0;
+      if ("string" !== typeof GV) return "";
+      const FV = GV.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
+      return dV.p.test(FV) ? FV : ""
     }
 
-    function vI(II) {
-      return "number" === typeof II && Number.isSafeInteger(II) && II >= 0 ? II : 0
+    function jV(VV) {
+      return "number" === typeof VV && Number.isSafeInteger(VV) && VV >= 0 ? VV : 0
     }
 
-    function cI(II) {
-      var LI, eI, AI;
-      const XI = "string" === typeof II ? II : "",
-        aI = "" === XI ? null : null !== (LI = null === (eI = document.getElementById(XI)) || void 0 === eI ? void 0 : eI.closest(`[${yI.b}]`)) && void 0 !== LI ? LI : null,
-        KI = null !== (AI = null === aI || void 0 === aI ? void 0 : aI.getAttribute(yI.b)) && void 0 !== AI ? AI : "";
+    function RV(VV) {
+      var GV, FV, kV;
+      const iV = "string" === typeof VV ? VV : "",
+        lV = "" === iV ? null : null !== (GV = null === (FV = document.getElementById(iV)) || void 0 === FV ? void 0 : FV.closest(`[${XV.d}]`)) && void 0 !== GV ? GV : null,
+        fV = null !== (kV = null === lV || void 0 === lV ? void 0 : lV.getAttribute(XV.d)) && void 0 !== kV ? kV : "";
       return {
-        placement: uI.i.test(KI) ? KI : "",
-        adUnit: ((null === aI || void 0 === aI ? void 0 : aI.id) || XI).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, uI.cb)
+        placement: dV.s.test(fV) ? fV : "",
+        adUnit: ((null === lV || void 0 === lV ? void 0 : lV.id) || iV).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, dV.bb)
       }
     }
-    class JI {
+    class eV {
       constructor() {
         this.counts = new Map
       }
-      add(II) {
-        const LI = JSON.stringify(II),
-          eI = this.counts.get(LI);
-        void 0 === eI ? (this.counts.set(LI, {
-          count: II,
+      add(VV) {
+        const GV = JSON.stringify(VV),
+          FV = this.counts.get(GV);
+        void 0 === FV ? (this.counts.set(GV, {
+          count: VV,
           ads: 1
-        }), this.counts.size >= 20 && this.send()) : eI.ads = Math.min(eI.ads + 1, uI._)
+        }), this.counts.size >= 20 && this.send()) : FV.ads = Math.min(FV.ads + 1, dV.ab)
       }
       send() {
         for (const {
-            count: II,
-            ads: LI
+            count: VV,
+            ads: GV
           }
-          of this.counts.values())(0, TI.reportClientAnalyticsEvent)({
+          of this.counts.values())(0, MV.reportClientAnalyticsEvent)({
           type: "adAdvertiser",
-          ...II,
-          count: LI
+          ...VV,
+          count: GV
         });
         this.counts.clear()
       }
     }
-    class BI {
+    class gV {
       constructor() {
         this.domains = new WeakMap
       }
-      requested(II) {
-        const LI = null === II || void 0 === II ? void 0 : II.slot;
-        var eI;
-        "object" === typeof LI && null !== LI && this.domains.set(LI, HI(null === (eI = LI.getTargeting) || void 0 === eI ? void 0 : eI.call(LI, "hb_adomain")))
+      requested(VV) {
+        const GV = null === VV || void 0 === VV ? void 0 : VV.slot;
+        var FV;
+        "object" === typeof GV && null !== GV && this.domains.set(GV, LV(null === (FV = GV.getTargeting) || void 0 === FV ? void 0 : FV.call(GV, "hb_adomain")))
       }
-      rendered(II) {
-        var LI;
-        if ("object" !== typeof II || null === II) return "";
-        const eI = this.domains.get(II);
-        return this.domains.delete(II), null !== eI && void 0 !== eI ? eI : HI(null === (LI = II.getTargeting) || void 0 === LI ? void 0 : LI.call(II, "hb_adomain"))
+      rendered(VV) {
+        var GV;
+        if ("object" !== typeof VV || null === VV) return "";
+        const FV = this.domains.get(VV);
+        return this.domains.delete(VV), null !== FV && void 0 !== FV ? FV : LV(null === (GV = VV.getTargeting) || void 0 === GV ? void 0 : GV.call(VV, "hb_adomain"))
       }
     }
 
-    function hI(II, LI) {
-      return eI => {
+    function YV(VV, GV) {
+      return FV => {
         try {
-          LI(eI)
-        } catch (AI) {
-          console.error(`AD: couldn't count ${II}`, AI)
+          GV(FV)
+        } catch (kV) {
+          console.error(`AD: couldn't count ${VV}`, kV)
         }
       }
     }
 
-    function pI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const LI = new JI,
-        eI = new BI;
-      let AI = !1;
-      const XI = hI("a GPT request", (II => {
-          eI.requested(II)
+    function wV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const GV = new eV,
+        FV = new gV;
+      let kV = !1;
+      const iV = YV("a GPT request", (VV => {
+          FV.requested(VV)
         })),
-        aI = hI("a GPT render", (II => {
-          AI || function(II, LI, eI) {
-            var AI, XI;
-            !1 === (null === eI || void 0 === eI ? void 0 : eI.isEmpty) && II.add({
-              ...cI(null === (AI = eI.slot) || void 0 === AI || null === (XI = AI.getSlotElementId) || void 0 === XI ? void 0 : XI.call(AI)),
+        lV = YV("a GPT render", (VV => {
+          kV || function(VV, GV, FV) {
+            var kV, iV;
+            !1 === (null === FV || void 0 === FV ? void 0 : FV.isEmpty) && VV.add({
+              ...RV(null === (kV = FV.slot) || void 0 === kV || null === (iV = kV.getSlotElementId) || void 0 === iV ? void 0 : iV.call(kV)),
               source: "gpt",
-              advertiserDomain: LI.rendered(eI.slot),
-              gptAdvertiserId: vI(eI.advertiserId),
-              gptOrderId: vI(eI.campaignId)
+              advertiserDomain: GV.rendered(FV.slot),
+              gptAdvertiserId: jV(FV.advertiserId),
+              gptOrderId: jV(FV.campaignId)
             })
-          }(LI, eI, II)
+          }(GV, FV, VV)
         })),
-        KI = function(II, LI, eI) {
-          let AI = 0,
-            XI = null;
-          const aI = () => {
-            XI = null;
-            const KI = LI();
-            "function" === typeof(null === KI || void 0 === KI ? void 0 : KI.push) ? KI.push(eI): ++AI < 120 ? XI = setTimeout(aI, 1e3) : console.warn(`AD: no ${II} to count ads from`)
+        fV = function(VV, GV, FV) {
+          let kV = 0,
+            iV = null;
+          const lV = () => {
+            iV = null;
+            const fV = GV();
+            "function" === typeof(null === fV || void 0 === fV ? void 0 : fV.push) ? fV.push(FV): ++kV < 120 ? iV = setTimeout(lV, 1e3) : console.warn(`AD: no ${VV} to count ads from`)
           };
-          return aI(), () => {
-            null !== XI && clearTimeout(XI)
+          return lV(), () => {
+            null !== iV && clearTimeout(iV)
           }
         }("googletag.cmd", (() => {
-          var LI;
-          return null === (LI = II.googletag) || void 0 === LI ? void 0 : LI.cmd
-        }), hI("GPT's events: no listeners", (() => {
-          var LI, eI, AI, KI;
-          const SI = null === (LI = II.googletag) || void 0 === LI || null === (eI = LI.pubads) || void 0 === eI ? void 0 : eI.call(LI);
-          null === SI || void 0 === SI || null === (AI = SI.addEventListener) || void 0 === AI || AI.call(SI, "slotRequested", XI), null === SI || void 0 === SI || null === (KI = SI.addEventListener) || void 0 === KI || KI.call(SI, "slotRenderEnded", aI)
+          var GV;
+          return null === (GV = VV.googletag) || void 0 === GV ? void 0 : GV.cmd
+        }), YV("GPT's events: no listeners", (() => {
+          var GV, FV, kV, fV;
+          const KV = null === (GV = VV.googletag) || void 0 === GV || null === (FV = GV.pubads) || void 0 === FV ? void 0 : FV.call(GV);
+          null === KV || void 0 === KV || null === (kV = KV.addEventListener) || void 0 === kV || kV.call(KV, "slotRequested", iV), null === KV || void 0 === KV || null === (fV = KV.addEventListener) || void 0 === fV || fV.call(KV, "slotRenderEnded", lV)
         }))),
-        SI = setInterval((() => {
-          LI.send()
+        KV = setInterval((() => {
+          GV.send()
         }), 3e5),
-        fI = (0, TI.onFlushingClientAnalyticsEvents)((() => {
-          LI.send()
+        yV = (0, MV.onFlushingClientAnalyticsEvents)((() => {
+          GV.send()
         }));
       return () => {
-        AI || (AI = !0, KI(), clearInterval(SI), fI(), LI.send())
+        kV || (kV = !0, fV(), clearInterval(KV), yV(), GV.send())
       }
     }
-    var zI = eI(7507),
-      dI = eI(7516),
-      CI = eI(2265);
-    const wI = "data-preroll-unseen";
+    var oV = FV(7694),
+      OV = FV(7699),
+      tV = FV(2399);
+    const qV = "data-preroll-unseen";
 
-    function mI() {
-      const II = document.getElementById(zI.i);
-      if (null === II) return () => {};
-      let LI = !1,
-        eI = null;
-      const AI = () => {
-          if (LI) return;
-          ! function(II) {
-            const LI = II.ownerDocument.defaultView;
-            if (null === LI) return;
-            const eI = (II, AI) => {
-              const XI = AI * (0, dI.g)(II, LI),
-                aI = XI < dI.j;
-              aI !== II.hasAttribute(wI) && (aI ? II.setAttribute(wI, "") : II.removeAttribute(wI));
-              for (const LI of II.children) eI(LI, XI)
+    function AV() {
+      const VV = document.getElementById(oV.j);
+      if (null === VV) return () => {};
+      let GV = !1,
+        FV = null;
+      const kV = () => {
+          if (GV) return;
+          ! function(VV) {
+            const GV = VV.ownerDocument.defaultView;
+            if (null === GV) return;
+            const FV = (VV, kV) => {
+              const iV = kV * (0, OV.i)(VV, GV),
+                lV = iV < OV.l;
+              lV !== VV.hasAttribute(qV) && (lV ? VV.setAttribute(qV, "") : VV.removeAttribute(qV));
+              for (const GV of VV.children) FV(GV, iV)
             };
-            eI(II, 1)
-          }(II);
-          const XI = null !== II.firstElementChild && function() {
-            if ((0, CI.d)()) return !0;
-            const II = (0, CI.c)();
-            return null !== II && performance.now() - II.endedAt < 5e3
+            FV(VV, 1)
+          }(VV);
+          const iV = null !== VV.firstElementChild && function() {
+            if ((0, tV.e)()) return !0;
+            const VV = (0, tV.d)();
+            return null !== VV && performance.now() - VV.endedAt < 5e3
           }();
-          XI && null === eI ? eI = setInterval(AI, 250) : XI || null === eI || (clearInterval(eI), eI = null)
+          iV && null === FV ? FV = setInterval(kV, 250) : iV || null === FV || (clearInterval(FV), FV = null)
         },
-        XI = new MutationObserver(AI);
-      return XI.observe(II, {
+        iV = new MutationObserver(kV);
+      return iV.observe(VV, {
         subtree: !0,
         childList: !0,
         attributeFilter: ["style", "class"]
-      }), (0, CI.i)(AI), AI(), () => {
-        LI = !0, XI.disconnect(), null !== eI && clearInterval(eI)
+      }), (0, tV.n)(kV), kV(), () => {
+        GV = !0, iV.disconnect(), null !== FV && clearInterval(FV)
       }
     }
-    var UI = eI(813),
-      sI = eI(131);
-    const WI = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
-      FI = zI.p;
-    class lI extends AI.d {
+    var TV = FV(862),
+      cV = FV(130);
+    const pV = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
+      aV = oV.q;
+    class BV extends kV.c {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = WI, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = pV, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
       }
       static async setup() {
-        return (0, KI.canonicaliseZonesWhenIdle)(WI), (0, SI.setUpGtag)({
+        return (0, fV.canonicaliseZonesWhenIdle)(pV), (0, KV.setUpGtag)({
             tcfCmp: !0
-          }), mI(), await (0, aI.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), AV(), await (0, lV.e)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void GI(window.__tcfapi);
-            let II = 0;
-            const LI = window.setInterval((() => {
-              II++;
-              const eI = window.__tcfapi;
-              eI ? (window.clearInterval(LI), GI(eI)) : II >= 150 && window.clearInterval(LI)
+            if (window.__tcfapi) return void IV(window.__tcfapi);
+            let VV = 0;
+            const GV = window.setInterval((() => {
+              VV++;
+              const FV = window.__tcfapi;
+              FV ? (window.clearInterval(GV), IV(FV)) : VV >= 150 && window.clearInterval(GV)
             }), 200)
-          }(), pI(), "bloxd" === UI.siteUsed && (0, XI.c)() && "1" === sI.currentUrl.getSearchParam("hash") && eI.e(342).then((() => eI(43877))).then((II => {
+          }(), wV(), "bloxd" === TV.siteUsed && (0, iV.i)() && "1" === cV.currentUrl.getSearchParam("hash") && FV.e(341).then((() => FV(43932))).then((VV => {
             let {
-              startVenatusHashedEmailId: LI
-            } = II;
-            LI()
-          })).catch((II => {
-            console.error("AD: Failed to load the hashed email ID:", II)
-          })), new lI
+              startVenatusHashedEmailId: GV
+            } = VV;
+            GV()
+          })).catch((VV => {
+            console.error("AD: Failed to load the hashed email ID:", VV)
+          })), new BV
       }
-      playRewarded(II, LI) {
+      playRewarded(VV, GV) {
         if (this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const eI = "video_reward";
+          const FV = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: eI
+              alias: FV
             })
-          })), window.adStartSoPause(II, {
-            onFailCb: LI
+          })), window.adStartSoPause(VV, {
+            onFailCb: GV
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), LI()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), GV()
       }
-      playVideoAd(II, LI) {
-        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (LI ? ` (alias: ${LI})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(VV, GV) {
+        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (GV ? ` (alias: ${GV})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: LI
+            alias: GV
           })
-        })), window.adStartSoPause(II)) : (II(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(VV)) : (VV(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      whenVideoAdShows(II) {
-        return (0, zI.e)(II)
+      whenVideoAdShows(VV) {
+        return (0, oV.c)(VV)
       }
       isVideoAdLayerShowing() {
-        const II = document.getElementById(zI.i);
-        return null !== II && II.childElementCount > 0 && "none" !== getComputedStyle(II).display
+        const VV = document.getElementById(oV.j);
+        return null !== VV && VV.childElementCount > 0 && "none" !== getComputedStyle(VV).display
       }
       clearUnseenVideoAd() {
-        const II = document.getElementById(zI.i);
-        if (null === II) return;
-        const LI = () => {
-          null !== II.firstChild && II.replaceChildren(), "none" !== II.style.display && (II.style.display = "none")
+        const VV = document.getElementById(oV.j);
+        if (null === VV) return;
+        const GV = () => {
+          null !== VV.firstChild && VV.replaceChildren(), "none" !== VV.style.display && (VV.style.display = "none")
         };
-        LI(), this.stopKeepingCleared();
-        const eI = new MutationObserver(LI);
-        eI.observe(II, {
+        GV(), this.stopKeepingCleared();
+        const FV = new MutationObserver(GV);
+        FV.observe(VV, {
           childList: !0,
           attributeFilter: ["style"]
         });
-        const AI = setTimeout((() => {
+        const kV = setTimeout((() => {
           this.stopKeepingCleared()
-        }), FI);
+        }), aV);
         this.stopKeepingCleared = () => {
-          eI.disconnect(), clearTimeout(AI), this.stopKeepingCleared = () => {}
+          FV.disconnect(), clearTimeout(kV), this.stopKeepingCleared = () => {}
         }
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(II) {
+      renderBanner(VV) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: LI,
-          alias: eI
-        } = II;
+          divId: GV,
+          alias: FV
+        } = VV;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: LI,
-            alias: eI
+            adUnitName: GV,
+            alias: FV
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(II.divId), eI ? `(alias: ${eI})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(VV.divId), FV ? `(alias: ${FV})` : "")
       }
-      clearBanner(II) {
+      clearBanner(VV) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(II.divId)
-        })), console.log(`AD: Clearing aip banner ad ${II.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(VV.divId)
+        })), console.log(`AD: Clearing aip banner ad ${VV.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(II, LI) {
+      setBannerAutoRefreshEnabled(VV, GV) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(II.divId, LI)
+          window.aipDisplayTag.setAutoRefresh(VV.divId, GV)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(II, LI) {
-            LI.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(VV, GV) {
+            GV.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
     }
   },
-  7507: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => pI,
-      f: () => yI,
-      i: () => XI,
-      j: () => TI,
-      m: () => aI,
-      p: () => JI
+  7694: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => wV,
+      g: () => XV,
+      j: () => iV,
+      m: () => MV,
+      n: () => lV,
+      q: () => eV
     });
-    var AI = eI(7516);
-    const XI = "preroll",
-      aI = "data-preroll-waiting",
-      KI = 1e4,
-      SI = /click the play icon/i,
-      fI = 200;
-    let GI = 0,
-      uI = null;
+    var kV = FV(7699);
+    const iV = "preroll",
+      lV = "data-preroll-waiting",
+      fV = 1e4,
+      KV = /click the play icon/i,
+      yV = 200;
+    let IV = 0,
+      dV = null;
 
-    function yI() {
+    function XV() {
       return {
-        waiting: GI > 0,
-        newest: uI
+        waiting: IV > 0,
+        newest: dV
       }
     }
 
-    function TI() {
-      const II = document.getElementById(XI);
-      return null === II ? null : HI(II).filter(vI).map((II => ({
-        width: II.clientWidth,
-        height: II.clientHeight,
-        state: II.ended ? "ended" : cI(II) ? "playing" : "paused",
-        playedS: II.currentTime
+    function MV() {
+      const VV = document.getElementById(iV);
+      return null === VV ? null : LV(VV).filter(jV).map((VV => ({
+        width: VV.clientWidth,
+        height: VV.clientHeight,
+        state: VV.ended ? "ended" : RV(VV) ? "playing" : "paused",
+        playedS: VV.currentTime
       })))
     }
 
-    function HI(II) {
-      const LI = [...II.querySelectorAll("video")];
-      for (const eI of II.querySelectorAll("iframe")) {
-        let II = null;
+    function LV(VV) {
+      const GV = [...VV.querySelectorAll("video")];
+      for (const FV of VV.querySelectorAll("iframe")) {
+        let VV = null;
         try {
-          II = eI.contentDocument
+          VV = FV.contentDocument
         } catch {}
-        null !== II && LI.push(...HI(II))
+        null !== VV && GV.push(...LV(VV))
       }
-      return LI
+      return GV
     }
 
-    function vI(II) {
-      return II.clientWidth > 1 && II.clientHeight > 1
+    function jV(VV) {
+      return VV.clientWidth > 1 && VV.clientHeight > 1
     }
 
-    function cI(II) {
-      return !II.paused && II.currentTime > 0
+    function RV(VV) {
+      return !VV.paused && VV.currentTime > 0
     }
-    const JI = 6e4,
-      BI = 1e3,
-      hI = 5e3;
+    const eV = 6e4,
+      gV = 1e3,
+      YV = 5e3;
 
-    function pI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KI,
-        eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
-      const yI = document.getElementById(XI);
-      if (null === yI) return II(!0), () => {};
-      const TI = {
+    function wV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fV,
+        FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : eV;
+      const XV = document.getElementById(iV);
+      if (null === XV) return VV(!0), () => {};
+      const MV = {
         opened: null,
         shown: null
       };
-      uI = TI;
-      let pI = !1;
-      const zI = II => {
-        pI || (pI = !0, TI.opened = {
-          why: II,
+      dV = MV;
+      let wV = !1;
+      const oV = VV => {
+        wV || (wV = !0, MV.opened = {
+          why: VV,
           at: performance.now()
-        }, clearTimeout(VI), GI--, 0 === GI && yI.removeAttribute(aI))
+        }, clearTimeout(WV), IV--, 0 === IV && XV.removeAttribute(lV))
       };
-      let dI = !1;
-      const CI = LI => {
-          if (dI) return;
-          dI = !0, clearInterval(OI), clearTimeout(EI), DI.disconnect(), UI.clear();
-          for (const II of ZI) II.removeEventListener("resize", NI);
-          window.removeEventListener("orientationchange", NI), FI.abort();
-          const eI = pI;
-          zI(LI), "ended" !== LI && (eI && (TI.shown = {
-            why: LI,
+      let OV = !1;
+      const tV = GV => {
+          if (OV) return;
+          OV = !0, clearInterval(CV), clearTimeout(vV), DV.disconnect(), TV.clear();
+          for (const VV of EV) VV.removeEventListener("resize", JV);
+          window.removeEventListener("orientationchange", JV), aV.abort();
+          const FV = wV;
+          oV(GV), "ended" !== GV && (FV && (MV.shown = {
+            why: GV,
             at: performance.now()
-          }), II(!0))
+          }), VV(!0))
         },
-        wI = new WeakSet,
-        mI = new WeakSet,
-        UI = new Set,
-        sI = II => {
-          DI.observe(II, {
+        qV = new WeakSet,
+        AV = new WeakSet,
+        TV = new Set,
+        cV = VV => {
+          DV.observe(VV, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -405,107 +405,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        WI = new WeakSet,
-        FI = new AbortController,
-        lI = II => {
-          if (dI) return;
-          WI.has(II) || (WI.add(II), II.addEventListener("load", (() => {
-            lI(II)
+        pV = new WeakSet,
+        aV = new AbortController,
+        BV = VV => {
+          if (OV) return;
+          pV.has(VV) || (pV.add(VV), VV.addEventListener("load", (() => {
+            BV(VV)
           }), {
-            signal: FI.signal
+            signal: aV.signal
           }));
-          let LI = null;
+          let GV = null;
           try {
-            LI = II.contentDocument
+            GV = VV.contentDocument
           } catch {}
-          if (null !== LI && !UI.has(LI)) {
-            UI.add(LI), sI(LI);
-            for (const II of LI.querySelectorAll("iframe")) lI(II)
+          if (null !== GV && !TV.has(GV)) {
+            TV.add(GV), cV(GV);
+            for (const VV of GV.querySelectorAll("iframe")) BV(VV)
           }
         },
-        nI = II => {
-          let LI = !1;
-          for (const XI of II) {
-            var eI;
-            "characterData" === XI.type && SI.test(null !== (eI = XI.target.textContent) && void 0 !== eI ? eI : "") && (LI = !0), "attributes" === XI.type && (null === XI.oldValue || XI.target.hasAttribute("autoplay") || wI.add(XI.target));
-            for (const II of XI.addedNodes) {
-              var AI;
-              if (SI.test(null !== (AI = II.textContent) && void 0 !== AI ? AI : "") && (LI = !0), "IFRAME" === II.nodeName) lI(II);
-              else if (II.nodeType === Node.ELEMENT_NODE)
-                for (const LI of II.querySelectorAll("iframe")) lI(LI)
+        mV = VV => {
+          let GV = !1;
+          for (const iV of VV) {
+            var FV;
+            "characterData" === iV.type && KV.test(null !== (FV = iV.target.textContent) && void 0 !== FV ? FV : "") && (GV = !0), "attributes" === iV.type && (null === iV.oldValue || iV.target.hasAttribute("autoplay") || qV.add(iV.target));
+            for (const VV of iV.addedNodes) {
+              var kV;
+              if (KV.test(null !== (kV = VV.textContent) && void 0 !== kV ? kV : "") && (GV = !0), "IFRAME" === VV.nodeName) BV(VV);
+              else if (VV.nodeType === Node.ELEMENT_NODE)
+                for (const GV of VV.querySelectorAll("iframe")) BV(GV)
             }
           }
-          LI && CI("clickToPlay")
+          GV && tV("clickToPlay")
         },
-        DI = new MutationObserver(nI);
-      sI(yI);
-      for (const AI of yI.querySelectorAll("iframe")) lI(AI);
-      GI++, yI.setAttribute(aI, "");
-      const OI = setInterval((() => {
-        if (nI(DI.takeRecords()), !dI) {
-          for (const II of yI.querySelectorAll("iframe")) lI(II);
-          if ((0, AI.d)(yI)) CI("frame");
+        DV = new MutationObserver(mV);
+      cV(XV);
+      for (const kV of XV.querySelectorAll("iframe")) BV(kV);
+      IV++, XV.setAttribute(lV, "");
+      const CV = setInterval((() => {
+        if (mV(DV.takeRecords()), !OV) {
+          for (const VV of XV.querySelectorAll("iframe")) BV(VV);
+          if ((0, kV.e)(XV)) tV("frame");
           else
-            for (const II of HI(yI))
-              if (II.autoplay ? mI.add(II) : mI.has(II) && wI.add(II), vI(II) && (cI(II) || wI.has(II) && !II.autoplay)) return void CI("video")
+            for (const VV of LV(XV))
+              if (VV.autoplay ? AV.add(VV) : AV.has(VV) && qV.add(VV), jV(VV) && (RV(VV) || qV.has(VV) && !VV.autoplay)) return void tV("video")
         }
-      }), fI);
-      let MI = -1 / 0;
-      const NI = () => {
-          MI = Date.now()
+      }), yV);
+      let UV = -1 / 0;
+      const JV = () => {
+          UV = Date.now()
         },
-        ZI = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const AI of ZI) AI.addEventListener("resize", NI);
-      window.addEventListener("orientationchange", NI);
-      const jI = Date.now(),
-        QI = jI + LI + hI,
-        iI = () => {
-          const LI = MI + BI - Date.now();
-          LI > 0 && Date.now() < QI ? VI = setTimeout(iI, Math.min(LI, QI - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-jI)/1e3}s, letting it take clicks`), zI("bound"), II(!1))
+        EV = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const kV of EV) kV.addEventListener("resize", JV);
+      window.addEventListener("orientationchange", JV);
+      const uV = Date.now(),
+        rV = uV + GV + YV,
+        ZV = () => {
+          const GV = UV + gV - Date.now();
+          GV > 0 && Date.now() < rV ? WV = setTimeout(ZV, Math.min(GV, rV - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-uV)/1e3}s, letting it take clicks`), oV("bound"), VV(!1))
         };
-      let VI = setTimeout(iI, LI);
-      const EI = setTimeout((() => {
-        CI("ended")
-      }), Math.max(LI, eI));
+      let WV = setTimeout(ZV, GV);
+      const vV = setTimeout((() => {
+        tV("ended")
+      }), Math.max(GV, FV));
       return () => {
-        CI("ended")
+        tV("ended")
       }
     }
   },
-  7516: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => SI,
-      g: () => aI,
-      j: () => AI
+  7699: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      i: () => lV,
+      l: () => kV
     });
-    const AI = .05,
-      XI = .25;
+    const kV = .05,
+      iV = .25;
 
-    function aI(II, LI) {
-      const eI = Number.parseFloat(LI.getComputedStyle(II).opacity);
-      return Number.isNaN(eI) ? 1 : eI
+    function lV(VV, GV) {
+      const FV = Number.parseFloat(GV.getComputedStyle(VV).opacity);
+      return Number.isNaN(FV) ? 1 : FV
     }
 
-    function KI(II, LI, eI) {
-      let AI = 1,
-        XI = II;
-      for (; null !== XI;) AI *= aI(XI, eI), XI = XI === LI ? null : XI.parentElement;
-      return AI
+    function fV(VV, GV, FV) {
+      let kV = 1,
+        iV = VV;
+      for (; null !== iV;) kV *= lV(iV, FV), iV = iV === GV ? null : iV.parentElement;
+      return kV
     }
 
-    function SI(II) {
-      const LI = II.ownerDocument.defaultView;
-      if (null === LI) return !1;
-      const eI = LI.innerWidth * LI.innerHeight * XI;
-      for (const XI of II.querySelectorAll("iframe")) {
-        var aI;
-        if (!(XI.clientWidth * XI.clientHeight < eI || !1 === (null === (aI = XI.checkVisibility) || void 0 === aI ? void 0 : aI.call(XI, {
+    function KV(VV) {
+      const GV = VV.ownerDocument.defaultView;
+      if (null === GV) return !1;
+      const FV = GV.innerWidth * GV.innerHeight * iV;
+      for (const iV of VV.querySelectorAll("iframe")) {
+        var lV;
+        if (!(iV.clientWidth * iV.clientHeight < FV || !1 === (null === (lV = iV.checkVisibility) || void 0 === lV ? void 0 : lV.call(iV, {
             visibilityProperty: !0
-          }))) && KI(XI, II, LI) >= AI) return !0
+          }))) && fV(iV, VV, GV) >= kV) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

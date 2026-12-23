@@ -1,842 +1,385 @@
 export const id = 316;
-export const ids = [315, 316];
+export const ids = [316];
 export const modules = {
-  44447: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk,
-      c: () => Hk
+  41993: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => dV,
+      f: () => KV,
+      j: () => IV,
+      m: () => yV,
+      o: () => wV
     });
-    var Qk = Gk(4458),
-      hk = Gk(1424),
-      ck = Gk(41939),
-      xk = Gk(1322);
-
-    function Hk(kk) {
-      return `AchievementDifficulty-${kk}`
+    var kV = FV(479),
+      iV = FV(2435),
+      lV = FV(7867);
+    class fV {
+      constructor(VV, GV) {
+        this.width = VV, this.capacity = GV, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(VV * GV)
+      }
+      push(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const FV = this.data,
+          kV = this.next * this.width;
+        for (let iV = 0; iV < this.width; iV++) FV[kV + iV] = VV[GV + iV];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const FV = [],
+          kV = (this.next - this.size + this.capacity) % this.capacity;
+        for (let iV = 0; iV < this.size; iV++) {
+          const lV = (kV + iV) % this.capacity * this.width;
+          this.data[lV + VV] >= GV && FV.push(Array.from(this.data.subarray(lV, lV + this.width)))
+        }
+        return FV
+      }
+      lines() {
+        return this.rows().map((VV => VV.join(",")))
+      }
     }
+    const KV = 16,
+      yV = {
+        idle: 0,
+        tX: 1,
+        XGV: 2,
+        MGV: 3,
+        Kj: 4
+      },
+      IV = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
+      },
+      dV = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
+      },
+      XV = 12e3,
+      MV = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      LV = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      jV = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      RV = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      eV = ["nowMs", "change", "count"];
 
-    function Jk(kk) {
-      let {
-        difficulty: mk,
-        labelShown: Gk = !0
-      } = kk;
-      const {
-        t: Jk
-      } = (0, hk.F)(), dk = Qk.c.indexOf(mk) + 1;
-      return (0, xk.jsxs)("span", {
-        className: `AchievementDifficultyPips ${Hk(mk)}`,
-        children: [(0, xk.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: Qk.c.map(((kk, mk) => (0, xk.jsx)("span", {
-            className: mk < dk ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, kk)))
-        }), (0, xk.jsx)("span", {
-          className: Gk ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, ck.m)(Jk, mk)
-        })]
-      })
+    function gV(VV) {
+      return "js" === VV ? dV.jsClient : dV.wasmClient
     }
-  },
-  44436: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Hk
-    });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1424),
-      xk = Gk(1322);
-
-    function Hk(kk) {
-      let {
-        value: mk,
-        target: Gk,
-        compact: Qk = !1
-      } = kk;
-      const {
-        t: Hk,
-        selectedLanguage: Jk
-      } = (0, ck.F)(), dk = Hk("achievements:progress", {
-        value: mk.toLocaleString(Jk.code),
-        target: Gk.toLocaleString(Jk.code)
-      });
-      return (0, xk.jsxs)("div", {
-        className: hk()("AchievementProgress", {
-          Compact: Qk
-        }),
-        children: [(0, xk.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": Gk,
-          "aria-valuenow": mk,
-          "aria-valuetext": dk,
-          children: (0, xk.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*mk/Gk)}%`
+    class YV {
+      constructor() {
+        this.steps = new fV(KV, XV), this.events = new fV(LV.length, XV), this.frames = new fV(jV.length, XV), this.cameraSets = new fV(lV.t, 256), this.changes = new fV(eV.length, 256)
+      }
+    }
+    const wV = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(LV.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(VV, GV) {
+        this.startedClient = VV, this.startedAtMs = performance.now(), null !== this.rings ? this.change(gV(VV)) : GV && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(dV.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new YV, null !== this.startedClient && this.changeAt(this.startedAtMs, gV(this.startedClient), 1))
+      }
+      step(VV, GV) {
+        var FV;
+        VV[GV + 6] !== yV.Kj && (null === (FV = this.rings) || void 0 === FV || FV.steps.push(VV, GV))
+      }
+      cameraSet(VV, GV) {
+        var FV;
+        null === (FV = this.rings) || void 0 === FV || FV.cameraSets.push(VV, GV)
+      }
+      mouseMove(VV, GV) {
+        const FV = this.rings;
+        if (null === FV) return;
+        const kV = this.sample;
+        kV[0] = VV.timeStamp, kV[1] = performance.now(), kV[2] = VV.movementX, kV[3] = VV.movementY, kV[4] = GV ? 1 : 0, FV.events.push(kV)
+      }
+      frame(VV, GV, FV, kV) {
+        const iV = this.rings;
+        if (null === iV || kV === IV.none) return;
+        const lV = this.sample;
+        lV[0] = performance.now(), lV[1] = VV, lV[2] = GV, lV[3] = FV, lV[4] = kV, iV.frames.push(lV)
+      }
+      change(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), VV, GV)
+      }
+      changeAt(VV, GV, FV) {
+        const kV = this.rings;
+        if (null === kV) return;
+        const iV = this.sample;
+        iV[0] = VV, iV[1] = GV, iV[2] = FV, kV.changes.push(iV)
+      }
+      dumpText() {
+        var VV, GV;
+        const FV = this.rings;
+        return [`look records (${this.startedClient}): ${MV.join(",")}`, ...null !== (VV = null === FV || void 0 === FV ? void 0 : FV.steps.lines()) && void 0 !== VV ? VV : [], `mousemove events: ${LV.join(",")}`, ...null !== (GV = null === FV || void 0 === FV ? void 0 : FV.events.lines()) && void 0 !== GV ? GV : []].join("\n")
+      }
+      toJson(VV, GV) {
+        var FV;
+        const iV = VV - 6e4,
+          lV = this.rings,
+          fV = function(VV, GV) {
+            var FV;
+            let kV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const lV = null !== (FV = null === VV || void 0 === VV ? void 0 : VV.rows(kV, iV)) && void 0 !== FV ? FV : [];
+            return {
+              columns: GV,
+              fromMs: 0 === lV.length ? null : lV[0][kV],
+              rows: lV
             }
-          })
-        }), (0, xk.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: dk
-        })]
-      })
+          };
+        return {
+          version: kV.e,
+          client: null !== (FV = this.startedClient) && void 0 !== FV ? FV : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: VV,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          kj: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...GV,
+          outcomes: yV,
+          frameKinds: IV,
+          changes: dV,
+          lookSteps: fV(null === lV || void 0 === lV ? void 0 : lV.steps, MV),
+          mouseMoves: fV(null === lV || void 0 === lV ? void 0 : lV.events, LV, 1),
+          frames: fV(null === lV || void 0 === lV ? void 0 : lV.frames, jV),
+          cameraSets: fV(null === lV || void 0 === lV ? void 0 : lV.cameraSets, RV),
+          pageChanges: fV(null === lV || void 0 === lV ? void 0 : lV.changes, eV)
+        }
+      }
+      save(VV) {
+        const GV = JSON.stringify(this.toJson(performance.now(), VV));
+        (0, iV.c)(new Blob([GV], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      }
     }
   },
-  44470: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => dk
+  41987: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      LOOK_DEBUG_HEADER: () => XV,
+      endLookDebugTake: () => YV,
+      noteLookDroppedCopy: () => wV,
+      saveLookCapture: () => oV,
+      startLookDebug: () => gV
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1424),
-      xk = Gk(1807),
-      Hk = Gk(41939),
-      Jk = Gk(1322);
+    var kV = FV(7867),
+      iV = FV(1754),
+      lV = FV(2603);
+    const fV = new Map(Object.entries(kV.y).map((VV => {
+      let [GV, FV] = VV;
+      return [FV, GV]
+    })));
 
-    function dk(kk) {
-      let {
-        rarity: mk,
-        className: Gk
-      } = kk;
-      const {
-        t: Qk,
-        selectedLanguage: dk
-      } = (0, ck.F)();
-      return (0, Jk.jsxs)("span", {
-        className: hk()("AchievementRarityLabel", `AchievementRarity-${mk.tier}`, Gk),
-        children: [(0, Jk.jsx)(xk.c, {
-          name: "gem"
-        }), (0, Hk.q)(Qk, dk.code, mk)]
-      })
+    function KV(VV) {
+      return (0, lV.A)(VV).toFixed(1)
     }
-  },
-  44460: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      D: () => ek,
-      F: () => Zk,
-      e: () => nk,
-      f: () => jk,
-      h: () => Uk,
-      i: () => Hk,
-      m: () => Mk,
-      p: () => gk,
-      t: () => lk,
-      x: () => Xk,
-      z: () => dk
-    });
-    var Qk = Gk(4458),
-      hk = Gk(44426),
-      ck = Gk(44465);
 
-    function xk(kk) {
-      var mk, Gk;
-      const Qk = kk.filter((kk => null !== kk.unlockedAt)),
-        hk = null !== (mk = Qk.at(-1)) && void 0 !== mk ? mk : kk[0],
-        ck = null !== (Gk = kk.slice(null === hk.unlockedAt ? 0 : kk.indexOf(hk) + 1).find((kk => null === kk.unlockedAt))) && void 0 !== Gk ? Gk : null,
-        xk = Qk.filter((kk => kk.toClaim));
-      return {
-        key: kk[0].key,
-        tiers: kk,
-        face: hk,
-        next: ck,
-        toClaim: xk
+    function yV(VV, GV) {
+      return `camera set by ${fV.get(VV[GV+1])}: heading ${`${KV(VV[GV+2])} -> ${KV(VV[GV+4])}`} deg, pitch ${`${KV(VV[GV+3])} -> ${KV(VV[GV+5])}`} deg, at ${VV[GV].toFixed(1)} ms`
+    }
+    var IV = FV(41993),
+      dV = FV(1266);
+    const XV = 2;
+
+    function MV(VV) {
+      return Number.isFinite(VV) ? String(Math.round(10 * VV) / 10) : String(VV)
+    }
+
+    function LV(VV) {
+      return Number.isFinite(VV) ? VV.toFixed(1) : String(VV)
+    }
+    class jV {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.XGV = 0, this.pastLimit = 0, this.lockSkips = 0, this.Kj = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.XGV > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.XGV > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-
-    function Hk(kk) {
-      if (0 === kk.toClaim.length) return null;
-      const mk = kk.toClaim.filter((kk => kk.claimableHere)),
-        Gk = mk.length > 0 ? mk : kk.toClaim;
-      let Qk = 0;
-      for (const hk of Gk) Qk += hk.xp;
-      return {
-        keys: mk.map((kk => kk.key)),
-        xp: Qk,
-        rewards: (0, hk.h)(Gk.map((kk => kk.reward))),
-        here: mk.length > 0
-      }
-    }
-
-    function Jk(kk) {
-      let mk = null;
-      for (const Gk of kk.toClaim) Gk.claimableHere && (null === mk || Gk.unlockedAt > mk) && (mk = Gk.unlockedAt);
-      return mk
-    }
-
-    function dk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return jk((0, ck.o)(kk, mk, Gk).filter((kk => !(0, Qk.fb)(kk.definition, Gk))), (0, Qk.W)(mk))
-    }
-
-    function Zk(kk, mk) {
-      return (0, Qk.$)(kk, mk).length > 0
-    }
-
-    function jk(kk, mk) {
-      const Gk = new Map(kk.map((kk => [kk.id, kk]))),
-        Qk = new Map;
-      for (const ck of mk) {
-        const kk = ck.ids.flatMap((kk => {
-          var mk;
-          return null !== (mk = Gk.get(kk)) && void 0 !== mk ? mk : []
-        }));
-        for (const mk of ck.ids) Qk.set(mk, kk)
-      }
-      const hk = [];
-      for (const ck of kk) {
-        const kk = Qk.get(ck.id);
-        kk ? kk[0] === ck && hk.push(xk(kk)) : hk.push(xk([ck]))
-      }
-      return hk
-    }
-
-    function Mk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const Gk = kk.scopes.filter((kk => kk !== Qk.cb)),
-        hk = kk => {
-          if (kk.scope === Qk.cb) return Gk.length;
-          const mk = Gk.indexOf(kk.scope);
-          return -1 === mk ? Gk.length + 1 : mk
-        };
-      return kk.shown.sets.filter((kk => Zk(kk, mk))).sort(((kk, mk) => hk(kk) - hk(mk)))
-    }
-
-    function nk(kk, mk) {
-      return kk.tiers.some((kk => kk.key === mk))
-    }
-
-    function ek(kk, mk) {
-      var Gk;
-      return null !== (Gk = kk.tiers.find((kk => kk.key === mk))) && void 0 !== Gk ? Gk : kk.face
-    }
-
-    function Xk(kk, mk) {
-      return kk.tiers.filter((kk => kk !== mk))
-    }
-
-    function Uk(kk, mk) {
-      var Gk;
-      return null !== (Gk = kk.find((kk => nk(kk, mk)))) && void 0 !== Gk ? Gk : null
-    }
-
-    function gk(kk) {
-      var mk, Gk;
-      let Qk = null;
-      for (const xk of kk) {
-        var hk;
-        const {
-          next: kk
-        } = xk;
-        if (!kk || !(0, ck.r)(kk)) continue;
-        const mk = null === (hk = Qk) || void 0 === hk ? void 0 : hk.next;
-        (!mk || (0, ck.f)(kk, mk) < 0) && (Qk = xk)
-      }
-      return null !== (mk = null === (Gk = Qk) || void 0 === Gk ? void 0 : Gk.key) && void 0 !== mk ? mk : null
-    }
-
-    function lk(kk, mk) {
-      var Gk, Qk, hk, xk, Hk;
-      let dk = null;
-      for (const ck of mk) {
-        const kk = Jk(ck);
-        null !== kk && (null === dk || kk > dk.at) && (dk = {
-          key: ck.key,
-          at: kk
-        })
-      }
-      if (dk) return dk.key;
-      const Zk = null === (Gk = mk[0]) || void 0 === Gk ? void 0 : Gk.face.scope,
-        jk = void 0 !== Zk && kk.scopes.includes(Zk) ? gk(mk) : null;
-      if (null !== jk) return jk;
-      const Mk = null !== (Qk = null !== (hk = null !== (xk = mk.find((kk => {
-        let {
-          next: mk
-        } = kk;
-        return null !== mk && (0, ck.r)(mk)
-      }))) && void 0 !== xk ? xk : mk.find((kk => {
-        let {
-          next: mk
-        } = kk;
-        return null !== mk && !mk.hidden
-      }))) && void 0 !== hk ? hk : mk.find((kk => {
-        let {
-          next: mk
-        } = kk;
-        return null !== mk
-      }))) && void 0 !== Qk ? Qk : mk[0];
-      return null !== (Hk = null === Mk || void 0 === Mk ? void 0 : Mk.key) && void 0 !== Hk ? Hk : null
-    }
-  },
-  44413: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      d: () => dk,
-      e: () => nk
-    });
-    var Qk = Gk(68),
-      hk = Gk(44422);
-
-    function ck(kk) {
-      let {
-        achRarities: mk
-      } = kk;
-      return new Map(Object.entries(mk).map((kk => {
-        let [mk, {
-          achPercent: Gk,
-          achTier: Qk
-        }] = kk;
-        return [mk, {
-          percent: Gk,
-          tier: Qk
-        }]
-      })))
-    }
-    var xk = Gk(1958),
-      Hk = Gk(1362),
-      Jk = Gk(19);
-
-    function dk() {
-      const [kk, mk] = (0, Qk.useState)((() => hk.achievementClientState.getSnapshot()));
-      return (0, Qk.useEffect)((() => (mk(hk.achievementClientState.getSnapshot()), hk.achievementClientState.subscribe((() => {
-        mk(hk.achievementClientState.getSnapshot())
-      })))), []), kk
-    }
-    const Zk = new class {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = kk, this.now = mk, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
-        }
-      }
-      load() {
-        const kk = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && kk - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = kk, this.fetchRarities().then((kk => {
-          this.mocked || this.set(ck(kk))
-        }), (kk => {
-          console.error("Failed to load achievement rarities", kk)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(kk) {
-        this.mocked = !0, this.set(ck(kk))
-      }
-      set(kk) {
-        this.rarities = kk;
-        for (const mk of this.listeners) mk()
-      }
-    }((async () => xk.b.makeSocialApiRequest("/social/get-achievement-rarity", await Hk.userContextManager.getCurrentUserContext())));
-
-    function jk() {
-      const [kk, mk] = (0, Qk.useState)((() => Zk.get()));
-      return (0, Qk.useEffect)((() => (Zk.load(), mk(Zk.get()), Zk.subscribe((() => {
-        mk(Zk.get())
-      })))), []), kk
-    }
-    const Mk = (0, Qk.createContext)(null);
-
-    function nk() {
-      const kk = (0, Qk.useContext)(Mk),
-        {
-          gameState: mk
-        } = (0, Jk.o)(["gameState"]),
-        {
-          hasRecord: Gk
-        } = dk();
-      return null !== kk && void 0 !== kk ? kk : "inGame" === mk && Gk
-    }
-  },
-  44451: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      e: () => Xk,
-      i: () => qk,
-      l: () => lk,
-      p: () => gk,
-      q: () => Uk,
-      s: () => Ck
-    });
-    var Qk = Gk(68),
-      hk = Gk(4458),
-      ck = Gk(44460),
-      xk = Gk(41939),
-      Hk = Gk(44465);
-    const Jk = 6e4,
-      dk = 60 * Jk,
-      Zk = 24 * dk;
-
-    function jk(kk, mk) {
-      const Gk = kk - mk;
-      return Gk <= 0 ? null : Gk >= Zk ? {
-        unit: "days",
-        count: Math.floor(Gk / Zk)
-      } : Gk >= dk ? {
-        unit: "hours",
-        count: Math.floor(Gk / dk)
-      } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(Gk / Jk))
-      }
-    }
-
-    function Mk(kk) {
-      let {
-        retiresAt: mk
-      } = kk;
-      return void 0 === mk ? null : Date.parse(mk)
-    }
-
-    function nk(kk) {
-      return kk.hidesCountdown ? null : Mk(kk)
-    }
-
-    function ek(kk, mk) {
-      return (0, hk.fb)(kk, mk) ? null : nk(kk)
-    }
-
-    function Xk(kk, mk) {
-      let Gk = null;
-      for (const Qk of kk.tiers) {
-        const kk = null === Qk.unlockedAt ? ek(Qk.definition, mk) : null;
-        null !== kk && (null === Gk || kk < Gk) && (Gk = kk)
-      }
-      return Gk
-    }
-
-    function Uk(kk) {
-      const mk = Object.values(kk.achievements).map((kk => {
-        var mk;
-        return null !== (mk = nk(kk)) && void 0 !== mk ? mk : Number.NaN
-      }));
-      return mk.length > 0 && !Number.isNaN(mk[0]) && mk.every((kk => kk === mk[0])) ? mk[0] : null
-    }
-
-    function gk(kk) {
-      if (void 0 === kk.retiresAt) return null;
-      const mk = void 0 === kk.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(kk.addedAt);
-      return Math.max(mk, Date.parse(kk.retiresAt) - Zk)
-    }
-
-    function lk(kk, mk, Gk, Qk) {
-      let {
-        definition: ck,
-        unlockedAt: Hk
-      } = Gk;
-      const Jk = null === Hk ? ek(ck, Qk) : null,
-        dk = null === Jk ? null : jk(Jk, Qk);
-      if (null !== dk) return (0, xk.o)(kk, mk, dk);
-      if (!(0, hk.fb)(ck, Qk)) return null;
-      const Zk = gk(ck);
-      return null === Zk ? kk("achievements:limitedTime") : kk("achievements:limitedTimeOn", {
-        date: (0, xk.f)(mk, Zk)
-      })
-    }
-
-    function pk(kk, mk, Gk) {
-      const Qk = Object.keys(mk.achievements).filter((kk => (0, hk.fb)(mk.achievements[kk], Gk))).map((Gk => (0, Hk.l)(kk, mk, Gk))).filter((kk => null !== kk.unlockedAt)),
-        xk = Object.keys(mk.counters).map((kk => ({
-          counter: kk,
-          ids: (0, hk.J)(mk, kk)
-        })));
-      return (0, ck.f)(Qk, xk)
-    }
-
-    function qk(kk, mk) {
-      const Gk = [],
-        Qk = [];
-      for (const hk of kk.shown.sets) {
-        const xk = pk(kk, hk, mk);
-        0 !== xk.length && ((0, ck.F)(hk, mk) ? Gk.push(...xk) : Qk.push({
-          set: hk,
-          badges: xk
-        }))
-      }
-      return Gk.length > 0 ? [{
-        set: null,
-        badges: Gk
-      }, ...Qk] : Qk
-    }
-
-    function Ck(kk) {
-      const [mk, Gk] = (0, Qk.useState)(Date.now);
-      let ck = Number.POSITIVE_INFINITY;
-      for (const Qk of kk)
-        for (const kk of Object.values(Qk.achievements)) {
-          const Gk = (0, hk.fb)(kk, mk) ? null : Mk(kk);
-          ck = Math.min(ck, null !== Gk && void 0 !== Gk ? Gk : Number.POSITIVE_INFINITY)
-        }
-      return (0, Qk.useEffect)((() => {
-        if (ck === Number.POSITIVE_INFINITY) return;
-        const kk = setTimeout((() => {
-          Gk(Date.now())
-        }), Math.min(Jk, ck - mk));
-        return () => {
-          clearTimeout(kk)
-        }
-      }), [mk, ck]), mk
-    }
-  },
-  44465: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ek,
-      f: () => Pk,
-      h: () => gk,
-      l: () => nk,
-      m: () => Uk,
-      o: () => pk,
-      q: () => Xk,
-      r: () => Rk,
-      s: () => qk,
-      v: () => ik
-    });
-    var Qk = Gk(151),
-      hk = Gk(4458),
-      ck = Gk(4454),
-      xk = Gk(41925),
-      Hk = Gk(44395),
-      Jk = Gk(41512),
-      dk = Gk(4447);
-    const Zk = new Map;
-
-    function jk(kk) {
-      let mk = Zk.get(kk);
-      if (!mk) {
-        mk = new Map;
-        for (const Gk of (0, hk.W)(kk)) Gk.ids.forEach(((kk, Qk) => {
-          mk.set(kk, {
-            index: Qk + 1,
-            count: Gk.ids.length
-          })
-        }));
-        Zk.set(kk, mk)
-      }
-      return mk
-    }
-
-    function Mk(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = mk.progress) || void 0 === Gk ? void 0 : Gk.counter;
-      return kk.scope === hk.cb && void 0 !== Qk && hk.x.includes(Qk)
-    }
-
-    function nk(kk, mk, Gk) {
-      var Hk, Jk, dk, Zk;
-      const nk = mk.achievements[Gk],
-        ek = (0, ck.g)(mk.scope, Gk),
-        Xk = Object.hasOwn(kk.unlocks, ek) ? kk.unlocks[ek] : null,
-        Uk = kk.unclaimed.includes(ek),
-        gk = null !== (Hk = null === (Jk = nk.progress) || void 0 === Jk ? void 0 : Jk.target) && void 0 !== Hk ? Hk : 0,
-        lk = nk.progress && (0, ck.g)(mk.scope, nk.progress.counter),
-        pk = lk && Object.hasOwn(kk.counters, lk) ? kk.counters[lk] : 0,
-        qk = void 0 !== kk.otherPlayer,
-        Ck = !qk && null === Xk && void 0 !== nk.progress && gk > 1;
-      return {
-        key: ek,
-        scope: mk.scope,
-        id: Gk,
-        definition: nk,
-        difficulty: (0, hk.I)(nk),
-        xp: (0, hk.Y)(nk),
-        unlockedAt: Xk,
-        undated: qk && null !== Xk,
-        toClaim: Uk,
-        claimableHere: Uk && xk.d.isClaimableIn(ek, kk.rewardScopes),
-        reward: xk.d.getReward(ek),
-        progress: Ck ? {
-          value: Math.min(pk, gk),
-          target: gk
-        } : null,
-        tier: null !== (dk = jk(mk).get(Gk)) && void 0 !== dk ? dk : null,
-        hidden: null === Xk && !0 === nk.secret,
-        meta: Mk(mk, nk),
-        progressLimit: (0, hk.M)(mk, nk),
-        companion: null === Xk ? null : null !== (Zk = (0, Qk.e)(kk.companions, ek)) && void 0 !== Zk ? Zk : null,
-        countsIn: (0, hk.F)(mk, Gk),
-        countsInMaxPerMinute: (0, hk.O)(mk, nk)
-      }
-    }
-
-    function ek(kk, mk, Gk) {
-      var hk, ck;
-      const dk = (0, Qk.l)();
-      for (const Qk of mk.achUnlocked) dk[Qk] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: Gk,
-        shown: (0, Hk.e)(xk.d, Gk).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: dk,
-        claims: dk,
-        counters: (0, Qk.l)(),
-        xp: null !== (hk = kk.achXp) && void 0 !== hk ? hk : 0,
-        level: (0, Jk.g)(null !== (ck = kk.achXp) && void 0 !== ck ? ck : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: kk.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, Qk.l)(),
-        otherPlayer: {
-          secrets: mk.achSecrets
-        }
-      }
-    }
-
-    function Xk(kk, mk) {
-      var Gk, hk, ck;
-      return null !== (Gk = (0, Qk.e)(null !== (hk = null === (ck = kk.otherPlayer) || void 0 === ck ? void 0 : ck.secrets) && void 0 !== hk ? hk : {}, mk)) && void 0 !== Gk ? Gk : 0
-    }
-
-    function Uk(kk) {
-      const mk = new Map;
-      for (const {
-          definition: Qk
-        }
-        of kk) {
-        var Gk;
-        if (Qk.hint) mk.set(Qk.hint, (null !== (Gk = mk.get(Qk.hint)) && void 0 !== Gk ? Gk : 0) + 1)
-      }
-      return [...mk]
-    }
-
-    function gk(kk, mk) {
-      const Gk = (0, ck.j)(mk),
-        Qk = Gk && kk.shown.getAchievementSet(Gk.scope);
-      return Qk && Object.hasOwn(Qk.achievements, Gk.name) ? nk(kk, Qk, Gk.name) : null
-    }
-
-    function lk(kk, mk) {
-      return (0, dk.f)(mk) || Object.hasOwn(kk.unlocks, mk)
-    }
-
-    function pk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(mk.achievements).map((Gk => nk(kk, mk, Gk))).filter((mk => lk(kk, mk.key) && (!(0, hk.fb)(mk.definition, Gk) || null !== mk.unlockedAt)))
-    }
-
-    function qk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        Qk = 0,
-        xk = 0,
-        Hk = 0;
-      const Jk = [];
-      for (const dk of (0, hk.$)(mk, Gk)) {
-        const Gk = (0, ck.g)(mk.scope, dk);
-        if (!lk(kk, Gk)) continue;
-        Jk.push(dk);
-        const Zk = (0, hk.Y)(mk.achievements[dk]);
-        Hk += Zk, Object.hasOwn(kk.unlocks, Gk) && (Qk++, xk += Object.hasOwn(kk.claims, Gk) ? Zk : 0)
-      }
-      return Qk = Math.min(Jk.length, Qk + Xk(kk, mk.scope)), {
-        scope: mk.scope,
-        unlocked: Qk,
-        total: Jk.length,
-        toClaim: kk.unclaimed.filter((kk => {
-          const Gk = (0, ck.j)(kk);
-          return (null === Gk || void 0 === Gk ? void 0 : Gk.scope) === mk.scope && Jk.includes(Gk.name)
-        })).length,
-        earnedXp: xk,
-        totalXp: Hk,
-        fraction: 0 === Jk.length ? 0 : Qk / Jk.length,
-        mastered: Jk.length > 0 && Qk === Jk.length
-      }
-    }
-
-    function Ck(kk) {
-      return null === kk.progress ? 0 : kk.progress.value / kk.progress.target
-    }
-
-    function Rk(kk) {
-      return null === kk.unlockedAt && !kk.hidden && !(0, hk.fb)(kk.definition) && null !== kk.progress && kk.progress.value > 0
-    }
-
-    function Pk(kk, mk) {
-      return Ck(mk) - Ck(kk) || kk.xp - mk.xp
-    }
-    const Lk = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
-
-    function ik(kk) {
-      let mk = kk,
-        Gk = "";
-      for (const [Qk, hk] of Lk)
-        for (; mk >= Qk;) Gk += hk, mk -= Qk;
-      return Gk
-    }
-  },
-  41951: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      getPlayerAchievementsRequest: () => Ck,
-      invalidatePlayerAchievements: () => Xk,
-      prefetchPlayerAchievements: () => Rk,
-      usePlayerAchievements: () => Pk
-    });
-    var Qk = Gk(68),
-      hk = Gk(2161),
-      ck = Gk.n(hk),
-      xk = Gk(730),
-      Hk = Gk(745),
-      Jk = Gk(2349),
-      dk = Gk(1958),
-      Zk = Gk(2174),
-      jk = Gk(2168),
-      Mk = Gk(1355);
-    const nk = new(ck())({
-        ttl: 6e4,
-        max: 100
-      }),
-      ek = new Set;
-
-    function Xk() {
-      nk.clear();
-      for (const kk of ek) kk()
-    }
-
-    function Uk(kk) {
-      var mk, Gk, Qk;
-      return `${null!==(mk=kk.playerUrlId)&&void 0!==mk?mk:""}|${null!==(Gk=kk.playerLowerCaseName)&&void 0!==Gk?Gk:""}|${null!==(Qk=kk.achScope)&&void 0!==Qk?Qk:""}|${!0===kk.achAll}`
-    }
-    const gk = new Set([420, 435]),
-      lk = new WeakSet;
-    const pk = 1500;
-
-    function qk(kk, mk) {
-      const Gk = Uk(mk),
-        Qk = nk.get(Gk);
-      if ((null === Qk || void 0 === Qk ? void 0 : Qk.userContext) === kk) return Qk.response;
-      const hk = async function(kk, mk) {
-        try {
-          return await kk()
-        } catch (Qk) {
-          var Gk;
-          if (!(Qk instanceof xk.b) || 429 !== Qk.httpCode) throw Qk;
-          if (await (0, Hk.L)((0, Zk.f)(Math.max(pk, null !== (Gk = Qk.retryAfterMs) && void 0 !== Gk ? Gk : 0))), !mk()) throw lk.add(Qk), Qk;
-          return kk()
-        }
-      }((() => dk.b.makeSocialApiRequest("/social/get-player-achievements", kk, mk)), (() => {
-        var kk;
-        return (null === (kk = nk.get(Gk)) || void 0 === kk ? void 0 : kk.response) === hk
-      })).then((kk => function(kk) {
-        var mk, Gk;
-        return null === kk.achView ? kk : {
-          ...kk,
-          achReleasedScopes: null !== (mk = kk.achReleasedScopes) && void 0 !== mk ? mk : [],
-          achOwnAll: null !== (Gk = kk.achOwnAll) && void 0 !== Gk ? Gk : null
-        }
-      }(kk)));
-      return nk.set(Gk, {
-        userContext: kk,
-        response: hk
-      }), hk.catch((kk => {
-        var mk;
-        ! function(kk) {
-          kk instanceof xk.b && gk.has(kk.httpCode) || kk instanceof Error && lk.has(kk) || (0, Jk.reportClientError)("uncaught", kk, `achievements_${(0,jk.h)(kk)}`)
-        }(kk), (null === (mk = nk.get(Gk)) || void 0 === mk ? void 0 : mk.response) === hk && nk.delete(Gk)
-      })), hk
-    }
-
-    function Ck(kk) {
-      return kk.urlId ? {
-        playerUrlId: kk.urlId
-      } : {
-        playerLowerCaseName: kk.name.toLowerCase()
-      }
-    }
-
-    function Rk(kk, mk) {
-      qk(kk, Ck(mk))
-    }
-
-    function Pk(kk) {
-      const {
-        userContext: mk,
-        isUserContextUpdating: Gk
-      } = (0, Mk.b)(), hk = null === kk || void 0 === kk ? void 0 : kk.playerUrlId, ck = null === kk || void 0 === kk ? void 0 : kk.playerLowerCaseName, xk = null === kk || void 0 === kk ? void 0 : kk.achScope, Hk = null === kk || void 0 === kk ? void 0 : kk.achAll, Jk = kk && Uk(kk), [dk, Zk] = (0, Qk.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [jk, nk] = (0, Qk.useState)(0);
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          nk((kk => kk + 1))
-        };
-        return ek.add(kk), () => {
-          ek.delete(kk)
-        }
-      }), []), (0, Qk.useEffect)((() => {
-        if (null === Jk || Gk) return;
-        let kk = !0;
-        return Zk((kk => kk.key === Jk && kk.userContext === mk && "loaded" === kk.state.status ? kk : {
-          key: Jk,
-          userContext: mk,
-          state: {
-            status: "loading"
+    class RV {
+      constructor() {
+        var VV = this;
+        this.topicOn = (0, iV.o)("look"), this.remote = (0, iV.s)(), this.tally = new jV, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(GV) {
+          let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (IV.o.step(GV, FV), !VV.topicOn) return;
+          const kV = GV[FV],
+            iV = GV[FV + 1],
+            lV = GV[FV + 2],
+            fV = GV[FV + 3],
+            KV = GV[FV + 4],
+            yV = GV[FV + 5],
+            dV = GV[FV + 6],
+            XV = GV[FV + 7],
+            jV = GV[FV + 8],
+            RV = GV[FV + 9],
+            eV = VV.tally;
+          switch (eV.frames++, eV.menuFrames += GV[FV + 10], eV.frozenFrames += GV[FV + 11], eV.locklessFrames += GV[FV + 12], eV.unpointedDrops += GV[FV + 13], eV.menuDrops += GV[FV + 14], eV.frozenDrops += GV[FV + 15], dV) {
+            case IV.m.idle:
+              return void eV.idle++;
+            case IV.m.Kj:
+              return void eV.Kj++;
+            case IV.m.MGV:
+              return eV.lockSkips++, void(0 === lV && 0 === fV || VV.outlier(`lock skip dropped raw (${MV(lV)}, ${MV(fV)}) at ${LV(kV)} ms`))
           }
-        })), qk(mk, {
-          playerUrlId: hk,
-          playerLowerCaseName: ck,
-          achScope: xk,
-          achAll: Hk
-        }).then((Gk => {
-          kk && Zk({
-            key: Jk,
-            userContext: mk,
-            state: {
-              status: "loaded",
-              response: Gk
-            }
-          })
-        })).catch((Gk => {
-          console.error("Failed to load player achievements", Gk), kk && Zk({
-            key: Jk,
-            userContext: mk,
-            state: {
-              status: "failed"
-            }
-          })
-        })), () => {
-          kk = !1
+          eV.looked++, Number.isFinite(iV) && (eV.dtMin = Math.min(eV.dtMin, iV), eV.dtMax = Math.max(eV.dtMax, iV), eV.dtSum += iV, iV > 0 && (eV.peakRate = Math.max(eV.peakRate, Math.hypot(KV, yV) / iV))), eV.raw[0] += lV, eV.raw[1] += fV, 0 === lV && 0 === fV || eV.rawFrames++, eV.turned[0] += KV, eV.turned[1] += yV;
+          const gV = Math.abs(lV) > RV || Math.abs(fV) > RV,
+            YV = `raw (${MV(lV)}, ${MV(fV)}) over ${LV(iV)} ms, limit ${MV(RV)}, filter v (${XV.toFixed(3)}, ${jV.toFixed(3)}) px/ms, at ${LV(kV)} ms`;
+          dV === IV.m.XGV ? (eV.XGV++, VV.outlier(`spike put right: ${YV} -> turned (${MV(KV)}, ${MV(yV)})`)) : gV ? (eV.pastLimit++, VV.outlier(`kept past limit: ${YV}`)) : iV > 50 && (eV.longFrames++, VV.remote || VV.outlier(`long frame: ${YV}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = VV => {
+          this.pointerType = VV.pointerType, this.pointerMoved = "pointermove" === VV.type
+        }, this.onMouseMove = VV => {
+          var GV;
+          const FV = null !== document.pointerLockElement;
+          if (IV.o.mouseMove(VV, FV), !this.topicOn) return;
+          const kV = this.tally,
+            {
+              movementX: iV,
+              movementY: lV
+            } = VV;
+          kV.events++, kV.pointers.set(this.pointerType, (null !== (GV = kV.pointers.get(this.pointerType)) && void 0 !== GV ? GV : 0) + 1);
+          const fV = Math.max(Math.abs(iV), Math.abs(lV));
+          kV.eventMax = Math.max(kV.eventMax, fV), fV > 0 && ("touch" !== this.pointerType || this.pointerMoved) && kV.pointerMoves++, fV >= 200 && (kV.bigEvents++, this.eventOutlier(`big mousemove (${iV}, ${lV}) at ${LV(VV.timeStamp)} ms, lock ${FV?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const VV = document.pointerLockElement;
+          VV ? IV.o.lockGained() : IV.o.change(IV.c.lockLost), this.topicOn && (0, iV.l)("look", `pointer lock ${VV?`gained (${VV.tagName.toLowerCase()})`:"lost"} at ${LV(performance.now())} ms`)
+        }, this.onLockError = () => {
+          IV.o.change(IV.c.lockError), this.topicOn && (0, iV.l)("look", `pointer lock request failed at ${LV(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          IV.o.change("hidden" === document.visibilityState ? IV.c.hidden : IV.c.visible), this.topicOn && (0, iV.l)("look", `page ${document.visibilityState} at ${LV(performance.now())} ms`)
+        }, this.onFocus = () => {
+          IV.o.change(IV.c.focus)
+        }, this.onBlur = () => {
+          IV.o.change(IV.c.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const VV = this.tally;
+          if (this.tally = new jV, !VV.moved()) return;
+          if (this.remote && !VV.hasEvent()) {
+            const GV = performance.now();
+            if (!VV.unlooked() || GV - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = GV
+          }
+          const GV = VV.looked > 0 ? VV.dtSum / VV.looked : NaN,
+            FV = [`${VV.frames} frames (${VV.looked} looked, ${VV.idle} idle${"wasm"===IV.o.client?`, ${VV.Kj} carried`:""})`, `dt avg ${LV(GV)} min ${LV(VV.dtMin)} max ${LV(VV.dtMax)}, ${VV.longFrames} long`, `${VV.events} mousemoves (max ${MV(VV.eventMax)} px, ${VV.bigEvents} big)`, `raw (${MV(VV.raw[0])}, ${MV(VV.raw[1])}) turned (${MV(VV.turned[0])}, ${MV(VV.turned[1])})`, `peak ${VV.peakRate.toFixed(2)} px/ms`, `put right ${VV.XGV}, past limit ${VV.pastLimit}, lock skips ${VV.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          VV.dropped > 0 && FV.push(`${VV.dropped} doubled spike copies dropped`), VV.cameraSets > 0 && FV.push(`${VV.cameraSets} camera sets`), VV.cameraSetsLost > 0 && FV.push(`${VV.cameraSetsLost} camera set records lost`), VV.lost > 0 && FV.push(`${VV.lost} records lost`), VV.suppressed > 0 && FV.push(`${VV.suppressed} outlier lines not shown`), (0, iV.l)("look", `1s: ${FV.join("; ")}`);
+          const kV = [];
+          VV.events > 0 && kV.push(`moves by pointer: ${Array.from(VV.pointers,(VV=>{let[GV,FV]=VV;return`${GV} ${FV}`})).join(", ")}`), "wasm" === IV.o.client && kV.push(`menu ${VV.menuFrames}, frozen ${VV.frozenFrames}, lockless ${VV.locklessFrames} frames`, `moves dropped: unpointed ${VV.unpointedDrops}, menu ${VV.menuDrops}, frozen ${VV.frozenDrops}`), kV.length > 0 && (!this.remote || VV.inputWorthLogging()) && (0, iV.l)("look", `1s input: ${kV.join("; ")}`)
         }
-      }), [Jk, Gk, mk, jk]), dk.key === Jk ? dk.state : {
-        status: "loading"
+      }
+      start(VV, GV) {
+        if (IV.o.start(VV, null !== document.pointerLockElement), this.takes = GV, this.topicOn) {
+          const {
+            screen: GV
+          } = window;
+          (0, iV.l)("look", `start: ${VV} client, dpr ${window.devicePixelRatio}, screen ${GV.width}x${GV.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, (0, dV.e)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const VV of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(VV, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, iV.h)("look", (() => IV.o.dumpText()))
+        }
+      }
+      outlier(VV) {
+        const GV = this.tally;
+        GV.outliers >= 20 ? GV.suppressed++ : (GV.outliers++, (0, iV.l)("look", VV))
+      }
+      eventOutlier(VV) {
+        const GV = this.tally;
+        GV.eventLines >= 10 ? GV.suppressed++ : (GV.eventLines++, (0, iV.l)("look", VV))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const VV = this.takes.look();
+        if (VV.length >= XV) {
+          this.counted(IV.c.stepsLost, VV[0]), this.counted(IV.c.droppedCopies, VV[1]);
+          for (let GV = XV; GV + IV.f <= VV.length; GV += IV.f) this.record(VV, GV)
+        }
+        const GV = this.takes.cameraSets();
+        if (GV.length >= kV.s) {
+          this.counted(IV.c.cameraSetsLost, GV[0]);
+          for (let VV = kV.s; VV + kV.t <= GV.length; VV += kV.t) IV.o.cameraSet(GV, VV), this.topicOn && (this.tally.cameraSets++, this.outlier(yV(GV, VV)))
+        }
+      }
+      droppedCopy() {
+        this.counted(IV.c.droppedCopies, 1)
+      }
+      counted(VV, GV) {
+        if (0 === GV) return;
+        if (IV.o.change(VV, GV), !this.topicOn) return;
+        const FV = this.tally;
+        VV === IV.c.droppedCopies ? FV.dropped += GV : VV === IV.c.stepsLost ? FV.lost += GV : FV.cameraSetsLost += GV
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
       }
     }
-  },
-  42511: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => Qk,
-      i: () => Hk
-    });
-    const Qk = "Plugin|Achievements",
-      hk = 8,
-      ck = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    let eV = null;
 
-    function xk(kk) {
-      return "object" === typeof kk && null !== kk && !Array.isArray(kk)
+    function gV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return eV ??= new RV, eV.start(VV, GV), eV.record
     }
 
-    function Hk(kk) {
-      return xk(kk) && ck.includes(kk.achKind) ? kk : (console.warn("Ignored a malformed achievements message"), null)
+    function YV() {
+      var VV;
+      null === (VV = eV) || void 0 === VV || VV.endTake()
     }
-  },
-  44441: () => {}
+
+    function wV() {
+      var VV;
+      null === (VV = eV) || void 0 === VV || VV.droppedCopy()
+    }
+    async function oV(VV) {
+      var GV;
+      null === (GV = eV) || void 0 === GV || GV.takeRecords();
+      const {
+        clientHintsRead: kV,
+        debugDeviceLines: iV
+      } = await FV.e(38).then((() => FV(10476)));
+      await kV, IV.o.save({
+        ...VV,
+        device: iV()
+      })
+    }
+  }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

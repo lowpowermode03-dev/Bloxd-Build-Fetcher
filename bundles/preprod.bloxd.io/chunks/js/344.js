@@ -1,1127 +1,460 @@
 export const id = 344;
 export const ids = [344];
 export const modules = {
-  44002: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk,
-      d: () => Hk,
-      h: () => xk
+  44201: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV,
+      d: () => YV,
+      f: () => gV,
+      j: () => eV,
+      m: () => RV,
+      n: () => LV
     });
-    var Qk = Gk(44004),
-      hk = Gk(7786),
-      ck = Gk(44008);
+    const kV = 4,
+      iV = 1e4;
+    let lV = 0,
+      fV = 0,
+      KV = 0,
+      yV = 0,
+      IV = 0,
+      dV = 0,
+      XV = !1;
+    const MV = [];
 
-    function xk(kk) {
-      return kk.payloadKind === hk.Dc.Msgpack ? (0, Qk.e)(kk.payload) : void 0
+    function LV(VV) {
+      MV.push(VV), jV()
     }
 
-    function Hk(kk, mk) {
-      if (mk.payloadKind === hk.Dc.Bytes || mk.payloadKind === hk.Dc.MsgpackBin) return (0, ck.c)(kk, mk.payload)
-    }
-
-    function Jk(kk) {
-      return null !== kk && "object" === typeof kk
-    }
-  },
-  44010: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => jk,
-      h: () => Mk,
-      l: () => nk,
-      p: () => Zk,
-      t: () => Uk
-    });
-    var Qk = Gk(7786),
-      hk = Gk(41746);
-    const ck = new Map,
-      xk = new Set,
-      Hk = new Set;
-    let Jk = 0,
-      dk = 0;
-
-    function Zk(kk, mk) {
-      let Gk = ck.get(kk);
-      return Gk || (Gk = new Set, ck.set(kk, Gk)), Gk.add(mk), () => {
-        Gk.delete(mk)
-      }
-    }
-
-    function jk() {
-      return 0 !== Jk
-    }
-
-    function Mk(kk) {
-      return xk.add(kk), () => {
-        xk.delete(kk)
-      }
-    }
-
-    function nk(kk) {
-      return Hk.add(kk), () => {
-        Hk.delete(kk)
-      }
-    }
-    const ek = "A raw message listener threw";
-
-    function Xk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xk;
-      for (const Qk of mk) try {
-        Qk()
-      } catch (Gk) {
-        kk ? (0, hk.o)(Gk, ek) : console.error(ek, Gk)
-      }
-    }
-    const Uk = {
-      fire: function(kk) {
-        if ("connection" === kk.type) {
-          const mk = kk.phase === Qk.X.Activated && kk.conn !== Jk && kk.conn > dk,
-            Gk = (kk.phase === Qk.X.Left || kk.phase === Qk.X.Closed) && kk.conn === Jk;
-          return void(mk || Gk ? (Jk = mk ? kk.conn : 0, Xk(!0)) : kk.phase === Qk.X.Resumed && 0 !== Jk && kk.conn > dk && (Jk = kk.conn, Xk(!0, Hk)))
-        }
-        const mk = ck.get(kk.ej);
-        if (mk && kk.conn === Jk && 0 !== Jk)
-          for (const Qk of mk) try {
-            Qk(kk)
-          } catch (Gk) {
-            (0, hk.o)(Gk, ek)
+    function jV() {
+      if (!XV) {
+        XV = !0;
+        try {
+          for (; dV < kV && MV.length > 0;) {
+            const VV = MV.shift();
+            dV++;
+            let GV = !1;
+            const FV = () => {
+                GV || (GV = !0, clearTimeout(kV), dV--, jV())
+              },
+              kV = setTimeout(FV, iV);
+            VV(FV)
           }
-      },
-      close: function(kk) {
-        dk = Math.max(dk, kk, Jk), 0 !== Jk && (Jk = 0, Xk(!1))
+        } finally {
+          XV = !1
+        }
+      }
+    }
+
+    function RV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      lV += FV, fV += FV * VV, KV += FV * GV
+    }
+
+    function eV() {
+      yV++
+    }
+
+    function gV() {
+      IV++
+    }
+
+    function YV() {
+      return {
+        keptImages: lV,
+        keptImageKiB: Math.round(fV / 1024),
+        keptDecodedKiB: Math.round(KV / 1024),
+        imageRedecodes: yV,
+        imageRedecodeFailures: IV
       }
     }
   },
-  44004: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => hk,
-      h: () => Zk
+  44142: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => tV,
+      f: () => MV,
+      g: () => wV,
+      j: () => OV,
+      m: () => oV,
+      o: () => qV
     });
-    const Qk = new TextDecoder;
+    var kV = FV(922),
+      iV = FV(21),
+      lV = FV(27),
+      fV = FV(6031),
+      KV = FV(1695),
+      yV = FV(39167),
+      IV = FV(1e3),
+      dV = FV(116),
+      XV = FV(913);
 
-    function hk(kk) {
-      const mk = new ck(kk),
-        Gk = mk.value();
-      if (mk.at !== kk.length) throw new Error(`msgpack: ${kk.length-mk.at} bytes after the value`);
-      return Gk
-    }
-    class ck {
-      constructor(kk) {
-        this.bytes = kk, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(kk.buffer, kk.byteOffset, kk.byteLength)
-      }
-      value() {
-        const kk = this.u8();
-        if (kk <= 127) return kk;
-        if (kk >= 224) return kk - 256;
-        if (kk >= 128 && kk <= 143) return this.map(15 & kk);
-        if (kk >= 144 && kk <= 159) return this.array(15 & kk);
-        if (kk >= 160 && kk <= 191) return this.str(31 & kk);
-        switch (kk) {
-          case 192:
-            return null;
-          case 194:
-            return !1;
-          case 195:
-            return !0;
-          case 196:
-            return this.bin(this.u8());
-          case 197:
-            return this.bin(this.u16());
-          case 198:
-            return this.bin(this.u32());
-          case 199:
-            return this.ext(this.u8());
-          case 200:
-            return this.ext(this.u16());
-          case 201:
-            return this.ext(this.u32());
-          case 202:
-            return this.view.getFloat32(this.take(4), !1);
-          case 203:
-            return this.view.getFloat64(this.take(8), !1);
-          case 204:
-            return this.u8();
-          case 205:
-            return this.u16();
-          case 206:
-            return this.u32();
-          case 207:
-            return this.int64(!1);
-          case 208:
-            return this.view.getInt8(this.take(1));
-          case 209:
-            return this.view.getInt16(this.take(2), !1);
-          case 210:
-            return this.view.getInt32(this.take(4), !1);
-          case 211:
-            return this.int64(!0);
-          case 212:
-            return this.ext(1);
-          case 213:
-            return this.ext(2);
-          case 214:
-            return this.ext(4);
-          case 215:
-            return this.ext(8);
-          case 216:
-            return this.ext(16);
-          case 217:
-            return this.str(this.u8());
-          case 218:
-            return this.str(this.u16());
-          case 219:
-            return this.str(this.u32());
-          case 220:
-            return this.array(this.u16());
-          case 221:
-            return this.array(this.u32());
-          case 222:
-            return this.map(this.u16());
-          case 223:
-            return this.map(this.u32());
-          default:
-            throw new Error(`msgpack: unknown byte 0x${kk.toString(16)} at ${this.at-1}`)
-        }
-      }
-      take(kk) {
-        const mk = this.at;
-        if (mk + kk > this.bytes.length) throw new Error(`msgpack: ${kk} bytes past the end at ${mk}`);
-        return this.at = mk + kk, mk
-      }
-      u8() {
-        return this.view.getUint8(this.take(1))
-      }
-      u16() {
-        return this.view.getUint16(this.take(2), !1)
-      }
-      u32() {
-        return this.view.getUint32(this.take(4), !1)
-      }
-      int64(kk) {
-        const mk = this.take(8);
-        return kk ? this.view.getBigInt64(mk, !1) : this.view.getBigUint64(mk, !1)
-      }
-      str(kk) {
-        const mk = this.take(kk),
-          Gk = this.bytes;
-        if (kk < 16) {
-          let hk = "";
-          for (let ck = mk; ck < mk + kk; ck++) {
-            const xk = Gk[ck];
-            if (xk >= 128) return Qk.decode(Gk.subarray(mk, mk + kk));
-            hk += String.fromCharCode(xk)
+    function MV() {
+      var VV;
+      const GV = (0, fV.H)(),
+        FV = function(VV, GV) {
+          return {
+            sampleCount: VV.antiAliasing ? 4 : 1,
+            n: (0, fV.w)(VV.pixelScale, GV),
+            pixelated: (0, fV.t)(VV.pixelSmoothing)
           }
-          return hk
-        }
-        return Qk.decode(Gk.subarray(mk, mk + kk))
-      }
-      bin(kk) {
-        const mk = this.take(kk);
-        return this.bytes.subarray(mk, mk + kk)
-      }
-      enter() {
-        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
-      }
-      array(kk) {
-        this.enter();
-        const mk = [];
-        for (let Gk = 0; Gk < kk; Gk++) mk.push(this.value());
-        return this.depth--, mk
-      }
-      map(kk) {
-        this.enter();
-        const mk = {};
-        for (let Gk = 0; Gk < kk; Gk++) {
-          const kk = this.value(),
-            Gk = this.value();
-          mk["__proto__" === kk ? "__proto_" : String(kk)] = Gk
-        }
-        return this.depth--, mk
-      }
-      ext(kk) {
-        const mk = this.view.getInt8(this.take(1)),
-          Gk = this.take(kk);
-        if (0 !== mk) {
-          if (-1 === mk) {
-            if (1 === kk) return new Date(NaN);
-            if (4 === kk) return new Date(1e3 * this.view.getUint32(Gk, !1));
-            if (8 === kk) {
-              const kk = this.view.getUint32(Gk, !1),
-                mk = kk >>> 2,
-                Qk = 4294967296 * (3 & kk) + this.view.getUint32(Gk + 4, !1);
-              return new Date(1e3 * Qk + mk / 1e6)
-            }
-            if (12 === kk) {
-              const kk = this.view.getUint32(Gk, !1),
-                mk = 4294967296 * this.view.getInt32(Gk + 4, !1) + this.view.getUint32(Gk + 8, !1);
-              return new Date(1e3 * mk + kk / 1e6)
-            }
-          }
-          throw new Error(`msgpack: ext type ${mk} of ${kk} bytes`)
-        }
-      }
+        }(iV.e.get("clientEscMenuOptions"), GV);
+      return FV.sampleCount > 1 && (0, yV.e)() && (FV.sampleCount = 1), FV.n = null !== (VV = (0, yV.t)()) && void 0 !== VV ? VV : FV.n, kV.h.includes((0, dV.getSoftwareRenderer)()) && (FV.sampleCount = 1, FV.n = Math.max(FV.n, (0, fV.w)(XV.s.pixelScale, GV))), FV
     }
-    const xk = new TextEncoder,
-      Hk = -(2n ** 63n),
-      Jk = 2n ** 63n - 1n,
-      dk = 2n ** 64n - 1n;
+    let LV = null,
+      jV = null;
+    const RV = new Set;
+    let eV = null;
 
-    function Zk(kk) {
-      const mk = new jk;
-      return mk.value(kk, 0), mk.bytes()
+    function gV() {
+      for (const VV of RV) VV()
     }
-    class jk {
-      constructor() {
-        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
+
+    function YV() {
+      if (null === LV) {
+        const VV = document.createElement("div");
+        VV.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", VV.setAttribute("aria-hidden", "true"), document.body.append(VV), jV = VV, LV = new fV.d(VV, gV)
       }
-      bytes() {
-        return this.buf.subarray(0, this.at)
-      }
-      value(kk, mk) {
-        if (mk > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof kk) {
-          case "undefined":
-            return this.u8(212), this.u8(0), void this.u8(0);
-          case "boolean":
-            return void this.u8(kk ? 195 : 194);
-          case "number":
-            return void this.number(kk);
-          case "bigint":
-            return void this.bigint(kk);
-          case "string":
-            return void this.string(kk);
-          case "object":
-            if (null === kk) this.u8(192);
-            else if (kk instanceof Uint8Array) this.head(kk.length, 196, -1, 197, 198), this.room(kk.length), this.buf.set(kk, this.at), this.at += kk.length;
-            else if (Array.isArray(kk)) {
-              this.head(kk.length, 220, 144, 220, 221);
-              for (const Gk of kk) this.value(Gk, mk + 1)
-            } else {
-              var Gk, Qk;
-              if (Object.getPrototypeOf(kk) !== Object.prototype && null !== Object.getPrototypeOf(kk)) throw new Error(`msgpack: can't encode a ${null!==(Gk=null===(Qk=kk.constructor)||void 0===Qk?void 0:Qk.name)&&void 0!==Gk?Gk:"object"}`);
-              {
-                const Gk = Object.keys(kk);
-                this.head(Gk.length, 222, 128, 222, 223);
-                for (const Qk of Gk) this.string(Qk), this.value(kk[Qk], mk + 1)
-              }
-            }
-            return;
-          default:
-            throw new Error("msgpack: can't encode a " + typeof kk)
-        }
-      }
-      number(kk) {
-        Number.isInteger(kk) && kk >= -2147483648 && kk <= 4294967295 ? kk >= 0 ? kk < 128 ? this.u8(kk) : kk < 256 ? (this.u8(204), this.u8(kk)) : kk < 65536 ? (this.u8(205), this.u16(kk)) : (this.u8(206), this.u32(kk)) : kk >= -32 ? this.u8(kk + 256) : kk >= -128 ? (this.u8(208), this.u8(kk + 256)) : kk >= -32768 ? (this.u8(209), this.u16(kk + 65536)) : (this.u8(210), this.u32(kk >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, kk, !1), this.at += 8)
-      }
-      bigint(kk) {
-        const mk = kk >= Hk && kk <= Jk;
-        if (!mk && (kk < 0n || kk > dk)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(mk ? 211 : 207), this.room(8), mk ? this.view.setBigInt64(this.at, kk, !1) : this.view.setBigUint64(this.at, kk, !1), this.at += 8
-      }
-      string(kk) {
-        const mk = xk.encode(kk);
-        this.head(mk.length, 217, 160, 218, 219), this.room(mk.length), this.buf.set(mk, this.at), this.at += mk.length
-      }
-      head(kk, mk, Gk, Qk, hk) {
-        Gk >= 0 && kk < (160 === Gk ? 32 : 16) ? this.u8(Gk | kk) : mk !== Qk && kk < 256 ? (this.u8(mk), this.u8(kk)) : kk < 65536 ? (this.u8(Qk), this.u16(kk)) : (this.u8(hk), this.u32(kk))
-      }
-      room(kk) {
-        if (this.at + kk <= this.buf.length) return;
-        let mk = 2 * this.buf.length;
-        for (; mk < this.at + kk;) mk *= 2;
-        const Gk = new Uint8Array(mk);
-        Gk.set(this.buf.subarray(0, this.at)), this.buf = Gk, this.view = new DataView(Gk.buffer)
-      }
-      u8(kk) {
-        this.room(1), this.buf[this.at++] = kk
-      }
-      u16(kk) {
-        this.room(2), this.view.setUint16(this.at, kk, !1), this.at += 2
-      }
-      u32(kk) {
-        this.room(4), this.view.setUint32(this.at, kk, !1), this.at += 4
+      return LV
+    }
+
+    function wV(VV) {
+      const GV = (0, fV.j)(),
+        [FV, kV] = YV().size(GV);
+      return (0, fV.i)(FV, kV, GV, VV.n)
+    }
+
+    function oV(VV) {
+      var GV, FV, kV, iV;
+      const lV = (0, fV.j)(),
+        [yV, IV] = YV().size(lV);
+      if (yV <= 0 || IV <= 0) return null;
+      const dV = (0, fV.i)(yV, IV, lV, MV().n);
+      return (0, fV.g)(VV, dV), VV.style.left = `${null!==(GV=null===(FV=eV)||void 0===FV?void 0:FV.rect.left)&&void 0!==GV?GV:0}px`, VV.style.top = `${null!==(kV=null===(iV=eV)||void 0===iV?void 0:iV.rect.top)&&void 0!==kV?kV:0}px`, (0, KV.tb)(VV.style, eV), dV
+    }
+
+    function OV(VV) {
+      eV = VV, YV(), (0, KV.nb)(jV.style, VV, ""), gV()
+    }
+
+    function tV(VV, GV) {
+      VV.style.imageRendering = (0, fV.K)(GV.pixelated)
+    }
+
+    function qV(VV, GV) {
+      const FV = (0, lV.m)("appManagerUpdated|clientEscMenuOptions", (() => {
+          tV(VV, MV()), GV()
+        })),
+        kV = (0, yV.F)(GV),
+        iV = (0, IV.v)(GV);
+      return YV(), RV.add(GV), () => {
+        FV(), kV(), iV(), RV.delete(GV)
       }
     }
   },
-  44008: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  44198: (VV, GV, FV) => {
+    FV.d(GV, {
+      D: () => vV,
+      E: () => JV,
+      c: () => LV,
+      g: () => RV,
+      h: () => BV,
+      l: () => eV,
+      n: () => rV,
+      q: () => wV,
+      u: () => uV,
+      y: () => EV,
+      z: () => WV
     });
-    var Qk = Gk(43995);
-    const hk = new TextDecoder("utf-8", {
-      ignoreBOM: !0
-    });
-    class ck {
-      constructor(kk) {
-        this.buf = kk, this.at = 0, this.view = null
+    var kV = FV(3376),
+      iV = FV(5913),
+      lV = FV(5921),
+      fV = FV(44201);
+    const KV = 8388608,
+      yV = 65536;
+    const IV = 1e3,
+      dV = 3e4,
+      XV = fV.b,
+      MV = 2,
+      LV = 6e4,
+      jV = 2;
+    class RV extends Error {
+      constructor(VV, GV, FV) {
+        super(`${"fetch"===VV?"fetching":"decoding"} ${GV} failed`, FV), this.stage = VV, this.source = GV, this.name = "ShellImageError"
       }
-      bool() {
-        return 0 !== this.u8()
+    }
+    async function eV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kV.L,
+        FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return oV(await gV(VV, GV), "string" === typeof VV ? VV : null, FV)
+    }
+    async function gV(VV, GV) {
+      if ("string" !== typeof VV) return VV;
+      try {
+        return await GV(VV)
+      } catch (FV) {
+        throw new RV("fetch", VV, {
+          cause: FV
+        })
       }
-      long() {
-        let kk = this.u8(),
-          mk = 127 & kk,
-          Gk = 128;
-        for (; 128 & kk;) {
-          if (Gk > 2 ** 63) throw new RangeError("avro: varint too long");
-          kk = this.u8(), mk += (127 & kk) * Gk, Gk *= 128
-        }
-        return mk % 2 === 1 ? -(mk + 1) / 2 : mk / 2
+    }
+    let YV = null;
+
+    function wV(VV) {
+      YV = VV
+    }
+    async function oV(VV, GV, FV) {
+      const kV = YV,
+        iV = null === kV ? 0 : performance.now();
+      let lV, fV = 0;
+      try {
+        const GV = new Blob([VV.slice()], {
+            type: "image/png"
+          }),
+          iV = createImageBitmap(GV, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            imageOrientation: FV
+          });
+        fV = null === kV ? 0 : performance.now(), lV = await iV
+      } catch (KV) {
+        throw new RV("decode", null !== GV && void 0 !== GV ? GV : `${VV.byteLength} bytes`, {
+          cause: KV
+        })
       }
-      float() {
-        const kk = this.take(4);
-        return this.floats().getFloat32(kk, !0)
+      if (null !== kV) try {
+        kV({
+          url: GV,
+          bytes: VV.byteLength,
+          width: lV.width,
+          height: lV.height,
+          startMs: iV,
+          returnedMs: fV,
+          resolvedMs: performance.now()
+        })
+      } catch (yV) {
+        console.warn("an image decode listener threw", yV)
       }
-      double() {
-        const kk = this.take(8);
-        return this.floats().getFloat64(kk, !0)
+      return lV
+    }
+    async function OV(VV, GV, FV) {
+      const kV = URL.createObjectURL(new Blob([VV.slice()], {
+        type: "image/png"
+      }));
+      try {
+        const VV = new Image;
+        return VV.src = kV, await VV.decode(), await createImageBitmap(VV, {
+          premultiplyAlpha: "none",
+          colorSpaceConversion: "none",
+          imageOrientation: FV
+        })
+      } catch (iV) {
+        throw new RV("decode", null !== GV && void 0 !== GV ? GV : `${VV.byteLength} bytes`, {
+          cause: iV
+        })
+      } finally {
+        URL.revokeObjectURL(kV)
       }
-      str() {
-        const kk = this.size(),
-          mk = this.take(kk),
-          Gk = mk + kk;
-        if (kk <= 32) {
-          let kk = "";
-          for (let Qk = mk; Qk < Gk; Qk++) {
-            const ck = this.buf[Qk];
-            if (ck >= 128) return hk.decode(this.buf.subarray(mk, Gk));
-            kk += String.fromCharCode(ck)
+    }
+    let tV = null;
+    const qV = new Map;
+    let AV = 1;
+    const TV = new Map;
+    const cV = new Map,
+      pV = new Map;
+    let aV = null;
+
+    function BV(VV) {
+      var GV;
+      if (tV = VV, null !== VV) {
+        null === (GV = VV.fn) || void 0 === GV || GV.call(VV, CV);
+        for (const [GV, FV] of qV) mV(VV, GV, FV);
+        qV.clear()
+      }
+    }
+
+    function mV(VV, GV, FV) {
+      TV.has(GV) && void 0 !== VV.vx ? VV.vx(GV, FV) : VV.Rx(GV, FV)
+    }
+
+    function DV(VV, GV) {
+      tV ? mV(tV, VV, GV) : qV.set(VV, GV)
+    }
+
+    function CV(VV) {
+      const GV = TV.get(VV);
+      void 0 !== GV && (GV.wanted = !0, UV(VV, GV))
+    }
+
+    function UV(VV, GV) {
+      if (GV.trying || !GV.wanted || TV.get(VV) !== GV) return;
+      const FV = function(VV) {
+        const GV = null === VV.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          FV = GV && VV.failures >= jV && VV.failures % 2 === 0 ? "image" : "blob";
+        if (VV.unsettled[FV] < MV) return FV;
+        const kV = "image" === FV ? "blob" : "image";
+        return ("blob" === kV || GV) && VV.unsettled[kV] < MV ? kV : null
+      }(GV);
+      null !== FV ? (GV.trying = !0, (0, fV.n)((kV => {
+        TV.get(VV) === GV && GV.wanted ? function(VV, GV, FV, kV) {
+          GV.unsettled[FV]++;
+          let iV = !1;
+          const lV = setTimeout((() => {
+              yV(new Error(`unsettled after ${XV} ms`))
+            }), XV),
+            KV = () => !iV && (iV = !0, clearTimeout(lV), GV.trying = !1, kV(), !0),
+            yV = FV => {
+              KV() && TV.get(VV) === GV && GV.wanted && (GV.failures++, (0, fV.f)(), 1 === GV.failures && console.warn(`shellImages: decoding image ${VV} again failed; trying again until it decodes`, FV), setTimeout((() => {
+                UV(VV, GV)
+              }), Math.min(IV * 2 ** (GV.failures - 1), dV)))
+            };
+          let MV = !0;
+          const jV = () => {
+              MV && (MV = !1, GV.unsettled[FV]--, GV.blocked && (GV.blocked = !1, UV(VV, GV)))
+            },
+            RV = setTimeout(jV, LV),
+            eV = () => {
+              clearTimeout(RV), jV()
+            };
+          (async function(VV, GV) {
+            if (null !== VV.rederive) return VV.rederive();
+            return ("image" === GV ? OV : oV)(VV.bytes, VV.url, VV.orientation)
+          })(GV, FV).then((FV => {
+            KV(), TV.get(VV) === GV && GV.wanted ? (GV.wanted = !1, GV.failures = 0, (0, fV.j)(), DV(VV, FV)) : FV.close(), eV()
+          }), (VV => {
+            yV(VV), eV()
+          }))
+        }(VV, GV, FV, kV) : (GV.trying = !1, kV())
+      }))) : GV.blocked = !0
+    }
+
+    function JV() {
+      var VV;
+      return "function" === typeof(null === (VV = tV) || void 0 === VV ? void 0 : VV.fGV)
+    }
+
+    function EV(VV, GV, FV) {
+      const kV = tV;
+      if (void 0 === (null === kV || void 0 === kV ? void 0 : kV.fGV)) return null;
+      const iV = AV++;
+      return kV.fGV(iV, GV, FV, VV), iV
+    }
+
+    function uV(VV, GV, FV, kV) {
+      const iV = AV++;
+      if ((0, lV.l)()) {
+        const lV = VV.width * VV.height * 4;
+        TV.set(iV, {
+          bytes: GV,
+          rederive: FV,
+          decodedBytes: lV,
+          url: kV,
+          orientation: "none",
+          wanted: !1,
+          trying: !1,
+          unsettled: {
+            blob: 0,
+            image: 0
+          },
+          blocked: !1,
+          failures: 0
+        }), (0, fV.m)(GV.byteLength, lV)
+      }
+      return DV(iV, VV), iV
+    }
+    async function rV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kV.L,
+        iV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        lV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (lV && "string" === typeof GV && function() {
+          if (null === aV) {
+            if ("undefined" === typeof window) return !1;
+            let VV = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === VV) try {
+              VV = window.localStorage.getItem("labAtlasReuse")
+            } catch {}
+            aV = "off" !== VV
           }
-          return kk
-        }
-        return hk.decode(this.buf.subarray(mk, Gk))
-      }
-      bytes() {
-        return this.fixed(this.size())
-      }
-      fixed(kk) {
-        const mk = this.take(kk);
-        return this.buf.slice(mk, mk + kk)
-      }
-      index(kk) {
-        const mk = this.long();
-        if (!(mk >= 0 && mk < kk)) throw new RangeError(`avro: index ${mk} of ${kk}`);
-        return mk
-      }
-      aj(kk) {
-        const mk = [];
-        for (let Gk = this.long(); 0 !== Gk; Gk = this.long()) {
-          Gk = this.block(Gk);
-          for (let Qk = 0; Qk < Gk; Qk++) mk.push(kk(this))
-        }
-        return mk
-      }
-      map(kk) {
-        const mk = {};
-        for (let Gk = this.long(); 0 !== Gk; Gk = this.long()) {
-          Gk = this.block(Gk);
-          for (let Qk = 0; Qk < Gk; Qk++) {
-            mk[this.str()] = kk(this)
+          return aV
+        }()) {
+        const kV = function(VV, GV, FV, kV) {
+          const iV = `${FV} ${VV}`,
+            lV = cV.get(iV);
+          if (void 0 === lV) {
+            const lV = {
+              key: iV,
+              holders: new Set([kV]),
+              loaded: ZV(VV, GV, FV, !0)
+            };
+            return cV.set(iV, lV), lV.loaded.then((VV => {
+              pV.set(VV.id, lV)
+            }), (() => {
+              cV.get(iV) === lV && cV.delete(iV)
+            })), lV.loaded
           }
-        }
-        return mk
+          if (lV.holders.has(kV)) return null;
+          return lV.holders.add(kV), lV.loaded.catch((() => ZV(VV, GV, FV, !0)))
+        }(GV, FV, iV, VV);
+        if (null !== kV) return kV
       }
-      end() {
-        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
-      }
-      block(kk) {
-        let mk = kk;
-        if (mk < 0 && (mk = -mk, this.long()), mk > this.buf.length - this.at) throw new RangeError(`avro: block of ${mk} items in ${this.buf.length-this.at} bytes`);
-        return mk
-      }
-      floats() {
-        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
-      }
-      size() {
-        const kk = this.long();
-        if (kk < 0) throw new RangeError(`avro: length ${kk}`);
-        return kk
-      }
-      u8() {
-        const kk = this.buf[this.at];
-        if (void 0 === kk) throw new RangeError("avro: truncated");
-        return this.at++, kk
-      }
-      take(kk) {
-        const mk = this.at;
-        if (kk > this.buf.length - mk) throw new RangeError("avro: truncated");
-        return this.at = mk + kk, mk
-      }
+      return ZV(GV, FV, iV, lV)
     }
-
-    function xk(kk, mk) {
-      const Gk = new ck(mk),
-        hk = (0, Qk.db)(kk, Gk);
-      return Gk.end(), hk
-    }
-  },
-  43995: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      $: () => pk,
-      C: () => xk,
-      E: () => Tk,
-      F: () => hk,
-      H: () => Hk,
-      I: () => nk,
-      L: () => ik,
-      O: () => Lk,
-      P: () => Rk,
-      Q: () => Zk,
-      T: () => jk,
-      V: () => Ik,
-      Y: () => ek,
-      ab: () => Xk,
-      cb: () => Jk,
-      db: () => vk,
-      e: () => Ck,
-      g: () => Uk,
-      i: () => gk,
-      j: () => lk,
-      m: () => Pk,
-      n: () => Qk,
-      o: () => ck,
-      r: () => qk,
-      v: () => Mk,
-      y: () => dk
-    });
-    const Qk = 2,
-      hk = 12,
-      ck = 27,
-      xk = 40,
-      Hk = 52,
-      Jk = 59,
-      dk = 63,
-      Zk = 83,
-      jk = 84,
-      Mk = 89,
-      nk = 91,
-      ek = 93,
-      Xk = 94,
-      Uk = 95,
-      gk = 97,
-      lk = 101,
-      pk = 102,
-      qk = 73,
-      Ck = 16,
-      Rk = 86,
-      Pk = 60,
-      Lk = 17,
-      ik = 56,
-      Ik = 100,
-      Tk = 81;
-
-    function vk(kk, mk) {
-      switch (kk) {
-        case Qk:
-          return function(kk) {
-            return {
-              Cc: Fk(kk),
-              oc: kk.float(),
-              Rc: kk.long()
-            }
-          }(mk);
-        case hk:
-          return function(kk) {
-            return {
-              Pc: wk(kk),
-              Lc: wk(kk)
-            }
-          }(mk);
-        case ck:
-          return function(kk) {
-            return {
-              Fk: kk.bool(),
-              fk: wk(kk)
-            }
-          }(mk);
-        case xk:
-          return mk.str();
-        case Hk:
-          return function(kk) {
-            return {
-              id: kk.long(),
-              Oh: Hm(kk)
-            }
-          }(mk);
-        case Jk:
-          return function(kk) {
-            return {
-              Fc: wk(kk),
-              fc: dm(kk)
-            }
-          }(mk);
-        case dk:
-          return mk.str();
-        case Zk:
-        case jk:
-          return mk.long();
-        case Mk:
-          return function(kk) {
-            return {
-              iQ: kk.long(),
-              IQ: kk.bool(),
-              TQ: kk.float()
-            }
-          }(mk);
-        case nk:
-          return mk.long();
-        case ek:
-          return function(kk) {
-            return {
-              Im: kk.bool(),
-              Tm: Mm(kk)
-            }
-          }(mk);
-        case Xk:
-          return function(kk) {
-            return {
-              id: kk.str(),
-              position: jm(kk),
-              qQ: nm(kk),
-              style: tk(kk),
-              LQ: kk.bool()
-            }
-          }(mk);
-        case Uk:
-          return function(kk) {
-            return {
-              id: wk(kk)
-            }
-          }(mk);
-        case gk:
-          return function(kk) {
-            return {
-              Am: kk.long(),
-              ym: kk.str(),
-              Fm: cm(kk),
-              fm: cm(kk),
-              rm: wk(kk),
-              sm: wk(kk),
-              kG: wk(kk),
-              mG: wk(kk),
-              GG: wk(kk),
-              QG: cm(kk),
-              hG: cm(kk),
-              cG: wk(kk),
-              xG: wk(kk),
-              HG: wk(kk)
-            }
-          }(mk);
-        case lk:
-          return mk.str();
-        case pk:
-          return mk.long();
-        case qk:
-          return function(kk) {
-            return {
-              gc: kk.long(),
-              lc: kk.str(),
-              qc: kk.float()
-            }
-          }(mk);
-        case Ck:
-          return function(kk) {
-            return {
-              Sm: kk.bool(),
-              um: wk(kk),
-              Dm: kk.str(),
-              am: Xm(kk),
-              wm: Xm(kk),
-              Em: kk.bool(),
-              Ym: kk.long(),
-              Om: Um(kk)
-            }
-          }(mk);
-        case Rk:
-          return function(kk) {
-            return {
-              kk: wk(kk)
-            }
-          }(mk);
-        case Pk:
-          return function(kk) {
-            return {
-              Lk: kk.str(),
-              ik: kk.str(),
-              Ik: gm(kk),
-              Tk: kk.str(),
-              vk: sk(kk),
-              Sk: kk.float()
-            }
-          }(mk);
-        case Lk:
-          return function(kk) {
-            return {
-              Lk: kk.str(),
-              ik: kk.str(),
-              Ik: gm(kk)
-            }
-          }(mk);
-        case ik:
-          return function(kk) {
-            return kk.aj(lm)
-          }(mk);
-        case Ik:
-          return function(kk) {
-            return {
-              OQ: qm(kk),
-              NQ: Wk(kk)
-            }
-          }(mk);
-        case Tk:
-          return function(kk) {
-            return {
-              UG: kk.bool(),
-              gG: wk(kk),
-              lG: om(kk),
-              qG: Km(kk),
-              ZQ: kk.bool()
-            }
-          }(mk);
-        default:
-          throw new Error(`no reader for to-client message ${kk}`)
+    async function ZV(VV, GV, FV, kV) {
+      const IV = "string" === typeof VV ? VV : null,
+        dV = await gV(VV, GV),
+        XV = await oV(dV, IV, FV),
+        {
+          width: MV,
+          height: LV
+        } = XV,
+        jV = AV++,
+        RV = MV * LV * 4;
+      if (kV && RV >= ((0, iV.h)() ? yV : KV) || (0, lV.l)()) {
+        const VV = 0 === dV.byteOffset && dV.byteLength === dV.buffer.byteLength ? dV : dV.slice();
+        TV.set(jV, {
+          bytes: VV,
+          rederive: null,
+          decodedBytes: RV,
+          url: IV,
+          orientation: FV,
+          wanted: !1,
+          trying: !1,
+          unsettled: {
+            blob: 0,
+            image: 0
+          },
+          blocked: !1,
+          failures: 0
+        }), (0, fV.m)(VV.byteLength, RV)
+      }
+      return DV(jV, XV), {
+        id: jV,
+        width: MV,
+        height: LV
       }
     }
 
-    function Sk(kk) {
-      return {
-        entityName: kk.str()
-      }
+    function WV(VV, GV) {
+      const FV = pV.get(GV);
+      void 0 !== FV && (!FV.holders.delete(VV) || FV.holders.size > 0) || SV(GV)
     }
 
-    function uk(kk) {
-      const mk = kk.index(4);
-      return 0 === mk ? kk.str() : 1 === mk ? kk.long() : 2 === mk ? kk.bool() : Sk(kk)
+    function vV(VV) {
+      const GV = pV.get(VV);
+      void 0 !== GV && GV.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${VV} is shared: releaseHeldImage releases it once its last holder does`) : SV(VV)
     }
 
-    function Dk(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return kk.map(uk)
-      }(kk)
-    }
-
-    function ak(kk) {
-      return {
-        translationKey: kk.str(),
-        params: Dk(kk)
-      }
-    }
-
-    function wk(kk) {
-      return 0 === kk.index(2) ? null : kk.str()
-    }
-
-    function Ek(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          color: wk(kk),
-          colour: wk(kk),
-          fontSize: wk(kk)
-        }
-      }(kk)
-    }
-
-    function Yk(kk) {
-      return {
-        icon: kk.str(),
-        style: Ek(kk)
-      }
-    }
-
-    function Ok(kk) {
-      const mk = kk.index(3);
-      return 0 === mk ? {
-        string: kk.str()
-      } : 1 === mk ? {
-        styledEntityName: Sk(kk)
-      } : {
-        styledTranslatedText: ak(kk)
-      }
-    }
-
-    function Kk(kk) {
-      const mk = kk.index(3);
-      return 0 === mk ? null : 1 === mk ? kk.str() : kk.long()
-    }
-
-    function bk(kk) {
-      return 0 === kk.index(2) ? null : kk.float()
-    }
-
-    function tk(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          color: wk(kk),
-          colour: wk(kk),
-          fontWeight: Kk(kk),
-          fontStyle: wk(kk),
-          fontSize: wk(kk),
-          opacity: bk(kk)
-        }
-      }(kk)
-    }
-
-    function Bk(kk) {
-      return {
-        str: Ok(kk),
-        style: tk(kk),
-        clickableUrl: wk(kk)
-      }
-    }
-
-    function Nk(kk) {
-      return kk.str()
-    }
-
-    function Wk(kk) {
-      return kk.aj(Nk)
-    }
-
-    function Vk(kk) {
-      return 0 === kk.index(2) ? null : Wk(kk)
-    }
-
-    function zk(kk) {
-      return {
-        type: kk.str(),
-        progress: kk.float(),
-        width: wk(kk),
-        height: wk(kk),
-        colours: Vk(kk),
-        backgroundColour: wk(kk)
-      }
-    }
-
-    function Ak(kk) {
-      return {
-        type: kk.str(),
-        action: kk.str(),
-        style: tk(kk)
-      }
-    }
-
-    function yk(kk) {
-      const mk = kk.index(7);
-      return 0 === mk ? {
-        string: kk.str()
-      } : 1 === mk ? {
-        entityName: Sk(kk)
-      } : 2 === mk ? {
-        translatedText: ak(kk)
-      } : 3 === mk ? {
-        styledIcon: Yk(kk)
-      } : 4 === mk ? {
-        CQ: Bk(kk)
-      } : 5 === mk ? {
-        styledProgressBar: zk(kk)
-      } : {
-        styledKeyBinding: Ak(kk)
-      }
-    }
-
-    function Fk(kk) {
-      return kk.aj(yk)
-    }
-    const fk = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
-
-    function rk(kk) {
-      return fk[kk.index(5)]
-    }
-
-    function sk(kk) {
-      return 0 === kk.index(2) ? null : kk.double()
-    }
-
-    function km(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          Nh: sk(kk),
-          Wh: kk.double(),
-          Vh: kk.double(),
-          zh: kk.bool(),
-          description: Fk(kk),
-          Ah: kk.str(),
-          scale: sk(kk),
-          rotation: sk(kk)
-        }
-      }(kk)
-    }
-
-    function mm(kk) {
-      return 0 === kk.index(2) ? null : kk.bool()
-    }
-
-    function Gm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          Fh: kk.double(),
-          icon: kk.str(),
-          label: Fk(kk),
-          fh: kk.bool(),
-          scale: sk(kk),
-          rotation: sk(kk),
-          rh: mm(kk)
-        }
-      }(kk)
-    }
-
-    function Qm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          Nh: sk(kk),
-          kc: kk.double(),
-          mc: kk.double(),
-          Gc: kk.double(),
-          gravity: kk.double(),
-          Qc: kk.double(),
-          hc: kk.double(),
-          xc: kk.double(),
-          zh: kk.bool(),
-          description: Fk(kk),
-          icon: wk(kk)
-        }
-      }(kk)
-    }
-
-    function hm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          speed: kk.double(),
-          Jc: kk.double(),
-          label: Fk(kk),
-          icon: wk(kk),
-          scale: sk(kk),
-          rotation: sk(kk)
-        }
-      }(kk)
-    }
-
-    function cm(kk) {
-      return 0 === kk.index(2) ? null : kk.long()
-    }
-
-    function xm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          Zc: kk.long(),
-          jc: kk.double(),
-          Mc: kk.double(),
-          nc: cm(kk),
-          label: Fk(kk),
-          icon: wk(kk)
-        }
-      }(kk)
-    }
-
-    function Hm(kk) {
-      return {
-        type: rk(kk),
-        progressBar: km(kk),
-        timedClick: Gm(kk),
-        gravityBar: Qm(kk),
-        precisionBar: hm(kk),
-        rhythmClick: xm(kk)
-      }
-    }
-    const Jm = ["playerGone", "rateLimited"];
-
-    function dm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return Jm[kk.index(2)]
-      }(kk)
-    }
-
-    function Zm(kk) {
-      return kk.float()
-    }
-
-    function jm(kk) {
-      return kk.aj(Zm)
-    }
-
-    function Mm(kk) {
-      return 0 === kk.index(2) ? null : jm(kk)
-    }
-
-    function nm(kk) {
-      return 0 === kk.index(2) ? null : Fk(kk)
-    }
-
-    function em(kk) {
-      return kk.long()
-    }
-
-    function Xm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return kk.aj(em)
-      }(kk)
-    }
-
-    function Um(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          bm: kk.str(),
-          tm: kk.long()
-        }
-      }(kk)
-    }
-
-    function gm(kk) {
-      const mk = kk.index(3);
-      return 0 === mk ? null : 1 === mk ? kk.str() : ak(kk)
-    }
-
-    function lm(kk) {
-      return {
-        Wk: kk.str(),
-        Vk: kk.str(),
-        zk: kk.str()
-      }
-    }
-
-    function pm(kk) {
-      return {
-        KQ: kk.str(),
-        bQ: wk(kk),
-        tQ: wk(kk),
-        BQ: Wk(kk)
-      }
-    }
-
-    function qm(kk) {
-      return kk.aj(pm)
-    }
-
-    function Cm(kk) {
-      return {
-        pG: kk.str(),
-        x: kk.long(),
-        y: kk.long(),
-        z: kk.long()
-      }
-    }
-
-    function om(kk) {
-      return kk.aj(Cm)
-    }
-
-    function Rm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          WG: kk.float(),
-          VG: kk.long(),
-          zG: kk.long()
-        }
-      }(kk)
-    }
-
-    function Pm(kk) {
-      return {
-        blockName: kk.str(),
-        aG: kk.bool(),
-        wG: kk.bool(),
-        YG: kk.bool(),
-        OG: kk.float(),
-        KG: kk.float(),
-        bG: kk.long(),
-        tG: Rm(kk)
-      }
-    }
-
-    function Lm(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return kk.aj(Pm)
-      }(kk)
-    }
-
-    function im(kk) {
-      return {
-        SG: kk.str(),
-        uG: Lm(kk)
-      }
-    }
-
-    function Im(kk) {
-      return {
-        blockName: kk.str(),
-        frequency: kk.float()
-      }
-    }
-
-    function Tm(kk) {
-      return kk.aj(Im)
-    }
-
-    function Sm(kk) {
-      return {
-        FG: kk.str(),
-        fG: kk.str(),
-        frequency: kk.float(),
-        rG: Tm(kk)
-      }
-    }
-
-    function um(kk) {
-      return kk.aj(Sm)
-    }
-
-    function Dm(kk) {
-      return {
-        blockName: kk.str(),
-        radius: kk.long(),
-        GQ: kk.long(),
-        PG: kk.long(),
-        LG: kk.long(),
-        QQ: kk.float()
-      }
-    }
-
-    function am(kk) {
-      return kk.aj(Dm)
-    }
-
-    function wm(kk) {
-      return {
-        PG: kk.long(),
-        LG: kk.long(),
-        iG: kk.long(),
-        IG: kk.bool(),
-        TG: im(kk),
-        AG: um(kk),
-        kQ: am(kk)
-      }
-    }
-
-    function Em(kk) {
-      return kk.aj(wm)
-    }
-
-    function Ym(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          name: kk.str(),
-          JQ: wk(kk)
-        }
-      }(kk)
-    }
-
-    function Om(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          terrain: Ym(kk),
-          dQ: am(kk)
-        }
-      }(kk)
-    }
-
-    function Km(kk) {
-      return 0 === kk.index(2) ? null : function(kk) {
-        return {
-          layers: Em(kk),
-          hQ: Om(kk)
-        }
-      }(kk)
+    function SV(VV) {
+      var GV;
+      const FV = pV.get(VV);
+      void 0 !== FV && (pV.delete(VV), cV.get(FV.key) === FV && cV.delete(FV.key)),
+        function(VV) {
+          const GV = TV.get(VV);
+          void 0 !== GV && (TV.delete(VV), (0, fV.m)(GV.bytes.byteLength, GV.decodedBytes, -1))
+        }(VV);
+      const kV = qV.get(VV);
+      if (kV) return kV.close(), void qV.delete(VV);
+      null === (GV = tV) || void 0 === GV || GV.Nx(VV)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

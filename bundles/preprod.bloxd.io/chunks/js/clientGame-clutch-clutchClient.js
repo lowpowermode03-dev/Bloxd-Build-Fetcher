@@ -1,22 +1,22 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  65592: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Qk
+  65433: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => kV
     });
-    const Qk = function(kk, mk, Gk) {
-      let Qk;
+    const kV = function(VV, GV, FV) {
+      let kV;
       return {
-        onCreate: kk => {
-          Qk = kk
+        onCreate: VV => {
+          kV = VV
         },
-        onPlayerAltAction: (kk, mk, Gk, hk, ck, xk) => {
-          xk && "Mesh" === Qk.getEntityType(xk) && "Quartermaster" === Qk.getEntityName(xk) && Qk.openShop(kk, !1, "Armoury")
+        onPlayerAltAction: (VV, GV, FV, iV, lV, fV) => {
+          fV && "Mesh" === kV.getEntityType(fV) && "Quartermaster" === kV.getEntityName(fV) && kV.openShop(VV, !1, "Armoury")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

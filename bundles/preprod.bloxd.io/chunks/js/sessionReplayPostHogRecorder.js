@@ -1,276 +1,276 @@
 export const id = 71;
 export const ids = [71];
 export const modules = {
-  42877: () => {
+  42839: () => {
     ! function() {
-      function kk(mk) {
-        return (kk = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
-          return typeof kk
-        } : function(kk) {
-          return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
-        })(mk)
+      function VV(GV) {
+        return (VV = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(VV) {
+          return typeof VV
+        } : function(VV) {
+          return VV && "function" == typeof Symbol && VV.constructor === Symbol && VV !== Symbol.prototype ? "symbol" : typeof VV
+        })(GV)
       }
 
-      function mk(mk, Gk, Qk) {
-        return (Gk = function(mk) {
-          var Gk = function(mk) {
-            if ("object" != kk(mk) || !mk) return mk;
-            var Gk = mk[Symbol.toPrimitive];
-            if (void 0 !== Gk) {
-              var Qk = Gk.call(mk, "string");
-              if ("object" != kk(Qk)) return Qk;
+      function GV(GV, FV, kV) {
+        return (FV = function(GV) {
+          var FV = function(GV) {
+            if ("object" != VV(GV) || !GV) return GV;
+            var FV = GV[Symbol.toPrimitive];
+            if (void 0 !== FV) {
+              var kV = FV.call(GV, "string");
+              if ("object" != VV(kV)) return kV;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(mk)
-          }(mk);
-          return "symbol" == kk(Gk) ? Gk : Gk + ""
-        }(Gk)) in mk ? Object.defineProperty(mk, Gk, {
-          value: Qk,
+            return String(GV)
+          }(GV);
+          return "symbol" == VV(FV) ? FV : FV + ""
+        }(FV)) in GV ? Object.defineProperty(GV, FV, {
+          value: kV,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : mk[Gk] = Qk, mk
+        }) : GV[FV] = kV, GV
       }
 
-      function Gk(kk, mk) {
-        var Gk = Object.keys(kk);
+      function FV(VV, GV) {
+        var FV = Object.keys(VV);
         if (Object.getOwnPropertySymbols) {
-          var Qk = Object.getOwnPropertySymbols(kk);
-          mk && (Qk = Qk.filter((function(mk) {
-            return Object.getOwnPropertyDescriptor(kk, mk).enumerable
-          }))), Gk.push.apply(Gk, Qk)
+          var kV = Object.getOwnPropertySymbols(VV);
+          GV && (kV = kV.filter((function(GV) {
+            return Object.getOwnPropertyDescriptor(VV, GV).enumerable
+          }))), FV.push.apply(FV, kV)
         }
-        return Gk
+        return FV
       }
 
-      function Qk(kk) {
-        for (var Qk = 1; arguments.length > Qk; Qk++) {
-          var hk = null != arguments[Qk] ? arguments[Qk] : {};
-          Qk % 2 ? Gk(Object(hk), !0).forEach((function(Gk) {
-            mk(kk, Gk, hk[Gk])
-          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(kk, Object.getOwnPropertyDescriptors(hk)) : Gk(Object(hk)).forEach((function(mk) {
-            Object.defineProperty(kk, mk, Object.getOwnPropertyDescriptor(hk, mk))
+      function kV(VV) {
+        for (var kV = 1; arguments.length > kV; kV++) {
+          var iV = null != arguments[kV] ? arguments[kV] : {};
+          kV % 2 ? FV(Object(iV), !0).forEach((function(FV) {
+            GV(VV, FV, iV[FV])
+          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(VV, Object.getOwnPropertyDescriptors(iV)) : FV(Object(iV)).forEach((function(GV) {
+            Object.defineProperty(VV, GV, Object.getOwnPropertyDescriptor(iV, GV))
           }))
         }
-        return kk
+        return VV
       }
 
-      function hk(kk, mk, Gk, Qk, hk, ck, xk) {
+      function iV(VV, GV, FV, kV, iV, lV, fV) {
         try {
-          var Hk = kk[ck](xk),
-            Jk = Hk.value
-        } catch (kk) {
-          return void Gk(kk)
+          var KV = VV[lV](fV),
+            yV = KV.value
+        } catch (VV) {
+          return void FV(VV)
         }
-        Hk.done ? mk(Jk) : Promise.resolve(Jk).then(Qk, hk)
+        KV.done ? GV(yV) : Promise.resolve(yV).then(kV, iV)
       }
 
-      function ck(kk) {
+      function lV(VV) {
         return function() {
-          var mk = this,
-            Gk = arguments;
-          return new Promise((function(Qk, ck) {
-            var xk = kk.apply(mk, Gk);
+          var GV = this,
+            FV = arguments;
+          return new Promise((function(kV, lV) {
+            var fV = VV.apply(GV, FV);
 
-            function Hk(kk) {
-              hk(xk, Qk, ck, Hk, Jk, "next", kk)
+            function KV(VV) {
+              iV(fV, kV, lV, KV, yV, "next", VV)
             }
 
-            function Jk(kk) {
-              hk(xk, Qk, ck, Hk, Jk, "throw", kk)
+            function yV(VV) {
+              iV(fV, kV, lV, KV, yV, "throw", VV)
             }
-            Hk(void 0)
+            KV(void 0)
           }))
         }
       }
-      const xk = ["type"];
-      var Hk = function(kk) {
-          return kk[kk.DomContentLoaded = 0] = "DomContentLoaded", kk[kk.Load = 1] = "Load", kk[kk.FullSnapshot = 2] = "FullSnapshot", kk[kk.IncrementalSnapshot = 3] = "IncrementalSnapshot", kk[kk.Meta = 4] = "Meta", kk[kk.Custom = 5] = "Custom", kk[kk.Plugin = 6] = "Plugin", kk
+      const fV = ["type"];
+      var KV = function(VV) {
+          return VV[VV.DomContentLoaded = 0] = "DomContentLoaded", VV[VV.Load = 1] = "Load", VV[VV.FullSnapshot = 2] = "FullSnapshot", VV[VV.IncrementalSnapshot = 3] = "IncrementalSnapshot", VV[VV.Meta = 4] = "Meta", VV[VV.Custom = 5] = "Custom", VV[VV.Plugin = 6] = "Plugin", VV
         }({}),
-        Jk = function(kk) {
-          return kk[kk.Mutation = 0] = "Mutation", kk[kk.MouseMove = 1] = "MouseMove", kk[kk.MouseInteraction = 2] = "MouseInteraction", kk[kk.Scroll = 3] = "Scroll", kk[kk.ViewportResize = 4] = "ViewportResize", kk[kk.Input = 5] = "Input", kk[kk.TouchMove = 6] = "TouchMove", kk[kk.MediaInteraction = 7] = "MediaInteraction", kk[kk.StyleSheetRule = 8] = "StyleSheetRule", kk[kk.CanvasMutation = 9] = "CanvasMutation", kk[kk.Font = 10] = "Font", kk[kk.Log = 11] = "Log", kk[kk.Drag = 12] = "Drag", kk[kk.StyleDeclaration = 13] = "StyleDeclaration", kk[kk.Selection = 14] = "Selection", kk[kk.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", kk[kk.CustomElement = 16] = "CustomElement", kk
+        yV = function(VV) {
+          return VV[VV.Mutation = 0] = "Mutation", VV[VV.MouseMove = 1] = "MouseMove", VV[VV.MouseInteraction = 2] = "MouseInteraction", VV[VV.Scroll = 3] = "Scroll", VV[VV.ViewportResize = 4] = "ViewportResize", VV[VV.Input = 5] = "Input", VV[VV.TouchMove = 6] = "TouchMove", VV[VV.MediaInteraction = 7] = "MediaInteraction", VV[VV.StyleSheetRule = 8] = "StyleSheetRule", VV[VV.CanvasMutation = 9] = "CanvasMutation", VV[VV.Font = 10] = "Font", VV[VV.Log = 11] = "Log", VV[VV.Drag = 12] = "Drag", VV[VV.StyleDeclaration = 13] = "StyleDeclaration", VV[VV.Selection = 14] = "Selection", VV[VV.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", VV[VV.CustomElement = 16] = "CustomElement", VV
         }({}),
-        dk = function(kk) {
-          return kk[kk.MouseUp = 0] = "MouseUp", kk[kk.MouseDown = 1] = "MouseDown", kk[kk.Click = 2] = "Click", kk[kk.ContextMenu = 3] = "ContextMenu", kk[kk.DblClick = 4] = "DblClick", kk[kk.Focus = 5] = "Focus", kk[kk.Blur = 6] = "Blur", kk[kk.TouchStart = 7] = "TouchStart", kk[kk.TouchMove_Departed = 8] = "TouchMove_Departed", kk[kk.TouchEnd = 9] = "TouchEnd", kk[kk.TouchCancel = 10] = "TouchCancel", kk
+        IV = function(VV) {
+          return VV[VV.MouseUp = 0] = "MouseUp", VV[VV.MouseDown = 1] = "MouseDown", VV[VV.Click = 2] = "Click", VV[VV.ContextMenu = 3] = "ContextMenu", VV[VV.DblClick = 4] = "DblClick", VV[VV.Focus = 5] = "Focus", VV[VV.Blur = 6] = "Blur", VV[VV.TouchStart = 7] = "TouchStart", VV[VV.TouchMove_Departed = 8] = "TouchMove_Departed", VV[VV.TouchEnd = 9] = "TouchEnd", VV[VV.TouchCancel = 10] = "TouchCancel", VV
         }({}),
-        Zk = function(kk) {
-          return kk[kk.Mouse = 0] = "Mouse", kk[kk.Pen = 1] = "Pen", kk[kk.Touch = 2] = "Touch", kk
+        dV = function(VV) {
+          return VV[VV.Mouse = 0] = "Mouse", VV[VV.Pen = 1] = "Pen", VV[VV.Touch = 2] = "Touch", VV
         }({}),
-        jk = function(kk) {
-          return kk[kk["2D"] = 0] = "2D", kk[kk.WebGL = 1] = "WebGL", kk[kk.WebGL2 = 2] = "WebGL2", kk
+        XV = function(VV) {
+          return VV[VV["2D"] = 0] = "2D", VV[VV.WebGL = 1] = "WebGL", VV[VV.WebGL2 = 2] = "WebGL2", VV
         }({}),
-        Mk = function(kk) {
-          return kk[kk.Play = 0] = "Play", kk[kk.Pause = 1] = "Pause", kk[kk.Seeked = 2] = "Seeked", kk[kk.VolumeChange = 3] = "VolumeChange", kk[kk.RateChange = 4] = "RateChange", kk
+        MV = function(VV) {
+          return VV[VV.Play = 0] = "Play", VV[VV.Pause = 1] = "Pause", VV[VV.Seeked = 2] = "Seeked", VV[VV.VolumeChange = 3] = "VolumeChange", VV[VV.RateChange = 4] = "RateChange", VV
         }({}),
-        nk = function(kk) {
-          return kk[kk.Document = 0] = "Document", kk[kk.DocumentType = 1] = "DocumentType", kk[kk.Element = 2] = "Element", kk[kk.Text = 3] = "Text", kk[kk.CDATA = 4] = "CDATA", kk[kk.Comment = 5] = "Comment", kk
+        LV = function(VV) {
+          return VV[VV.Document = 0] = "Document", VV[VV.DocumentType = 1] = "DocumentType", VV[VV.Element = 2] = "Element", VV[VV.Text = 3] = "Text", VV[VV.CDATA = 4] = "CDATA", VV[VV.Comment = 5] = "Comment", VV
         }({});
 
-      function ek(kk, mk) {
-        return -1 !== kk.indexOf(mk)
+      function jV(VV, GV) {
+        return -1 !== VV.indexOf(GV)
       }
       "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var Xk = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${Xk.source}`, "i"), new RegExp(Xk.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var Uk = {
+      var RV = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${RV.source}`, "i"), new RegExp(RV.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var eV = {
           Node: ["childNodes", "parentNode", "parentElement", "textContent"],
           ShadowRoot: ["host", "styleSheets"],
           Element: ["shadowRoot"],
           MutationObserver: []
         },
-        gk = {
+        gV = {
           Node: ["contains", "getRootNode"],
           ShadowRoot: ["getSelection"],
           Element: ["querySelector", "querySelectorAll"],
           MutationObserver: ["constructor"]
         },
-        lk = {};
+        YV = {};
 
-      function pk(kk) {
-        if (lk[kk]) return lk[kk];
-        const mk = function(kk) {
-            var mk, Gk;
-            const Qk = null === (mk = globalThis) || void 0 === mk || null === (mk = mk.Zone) || void 0 === mk || null === (Gk = mk.__symbol__) || void 0 === Gk ? void 0 : Gk.call(mk, kk);
-            return Qk && globalThis[Qk] ? globalThis[Qk] : void 0
-          }(kk) || globalThis[kk],
-          Gk = mk.prototype,
-          Qk = kk in Uk ? Uk[kk] : void 0,
-          hk = Boolean(Qk && Qk.every((kk => {
-            var mk;
-            return Boolean(null === (mk = Object.getOwnPropertyDescriptor(Gk, kk)) || void 0 === mk || null === (mk = mk.get) || void 0 === mk ? void 0 : mk.toString().includes("[native code]"))
+      function wV(VV) {
+        if (YV[VV]) return YV[VV];
+        const GV = function(VV) {
+            var GV, FV;
+            const kV = null === (GV = globalThis) || void 0 === GV || null === (GV = GV.Zone) || void 0 === GV || null === (FV = GV.__symbol__) || void 0 === FV ? void 0 : FV.call(GV, VV);
+            return kV && globalThis[kV] ? globalThis[kV] : void 0
+          }(VV) || globalThis[VV],
+          FV = GV.prototype,
+          kV = VV in eV ? eV[VV] : void 0,
+          iV = Boolean(kV && kV.every((VV => {
+            var GV;
+            return Boolean(null === (GV = Object.getOwnPropertyDescriptor(FV, VV)) || void 0 === GV || null === (GV = GV.get) || void 0 === GV ? void 0 : GV.toString().includes("[native code]"))
           }))),
-          ck = kk in gk ? gk[kk] : void 0,
-          xk = Boolean(ck && ck.every((kk => {
-            var mk;
-            return "function" == typeof Gk[kk] && (null === (mk = Gk[kk]) || void 0 === mk ? void 0 : mk.toString().includes("[native code]"))
+          lV = VV in gV ? gV[VV] : void 0,
+          fV = Boolean(lV && lV.every((VV => {
+            var GV;
+            return "function" == typeof FV[VV] && (null === (GV = FV[VV]) || void 0 === GV ? void 0 : GV.toString().includes("[native code]"))
           })));
-        if (hk && xk) return lk[kk] = mk.prototype, mk.prototype;
-        const Hk = document.createElement("iframe");
-        Hk.style.display = "none";
-        let Jk = !1;
+        if (iV && fV) return YV[VV] = GV.prototype, GV.prototype;
+        const KV = document.createElement("iframe");
+        KV.style.display = "none";
+        let yV = !1;
         try {
-          document.body.appendChild(Hk);
-          const Qk = Hk.contentWindow;
-          if (!Qk) return mk.prototype;
-          const hk = Qk[kk].prototype;
-          return hk ? (ek(dk = navigator.userAgent, "AppleWebKit") && !ek(dk, "Chrome") && (Hk.classList.add("rr-block", "ph-no-capture"), Hk.setAttribute("__rrwebUntaintedPrototype", kk), Jk = !0), lk[kk] = hk) : Gk
-        } catch (kk) {
-          return Gk
+          document.body.appendChild(KV);
+          const kV = KV.contentWindow;
+          if (!kV) return GV.prototype;
+          const iV = kV[VV].prototype;
+          return iV ? (jV(IV = navigator.userAgent, "AppleWebKit") && !jV(IV, "Chrome") && (KV.classList.add("rr-block", "ph-no-capture"), KV.setAttribute("__rrwebUntaintedPrototype", VV), yV = !0), YV[VV] = iV) : FV
+        } catch (VV) {
+          return FV
         } finally {
-          !Jk && Hk.parentNode && document.body.removeChild(Hk)
+          !yV && KV.parentNode && document.body.removeChild(KV)
         }
-        var dk
+        var IV
       }
-      var qk = Object.create(null);
+      var oV = Object.create(null);
 
-      function Ck(kk, mk, Gk) {
-        var Qk;
-        const hk = qk[kk],
-          ck = hk[Gk];
-        if (ck) return ck.call(mk);
-        const xk = pk(kk),
-          Hk = null === (Qk = Object.getOwnPropertyDescriptor(xk, Gk)) || void 0 === Qk ? void 0 : Qk.get;
-        return Hk ? (hk[Gk] = Hk, Hk.call(mk)) : mk[Gk]
+      function OV(VV, GV, FV) {
+        var kV;
+        const iV = oV[VV],
+          lV = iV[FV];
+        if (lV) return lV.call(GV);
+        const fV = wV(VV),
+          KV = null === (kV = Object.getOwnPropertyDescriptor(fV, FV)) || void 0 === kV ? void 0 : kV.get;
+        return KV ? (iV[FV] = KV, KV.call(GV)) : GV[FV]
       }
-      qk.Node = Object.create(null), qk.ShadowRoot = Object.create(null), qk.MutationObserver = Object.create(null), qk.Element = Object.create(null);
-      var Rk, Pk = {};
+      oV.Node = Object.create(null), oV.ShadowRoot = Object.create(null), oV.MutationObserver = Object.create(null), oV.Element = Object.create(null);
+      var tV, qV = {};
 
-      function Lk(kk, mk, Gk) {
-        const Qk = `${kk}.${String(Gk)}`;
-        if (Pk[Qk]) return Pk[Qk].bind(mk);
-        const hk = pk(kk)[Gk];
-        return "function" != typeof hk ? mk[Gk] : (Pk[Qk] = hk, hk.bind(mk))
-      }
-
-      function ik() {
-        return pk("MutationObserver").constructor
+      function AV(VV, GV, FV) {
+        const kV = `${VV}.${String(FV)}`;
+        if (qV[kV]) return qV[kV].bind(GV);
+        const iV = wV(VV)[FV];
+        return "function" != typeof iV ? GV[FV] : (qV[kV] = iV, iV.bind(GV))
       }
 
-      function Ik(kk, mk, Gk) {
+      function TV() {
+        return wV("MutationObserver").constructor
+      }
+
+      function cV(VV, GV, FV) {
         try {
-          if (!(mk in kk)) return () => {};
-          const Qk = kk[mk],
-            hk = {
-              next: Qk
+          if (!(GV in VV)) return () => {};
+          const kV = VV[GV],
+            iV = {
+              next: kV
             },
-            ck = Gk((function() {
-              for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-              return hk.next.apply(this, mk)
+            lV = FV((function() {
+              for (var VV = arguments.length, GV = new Array(VV), FV = 0; FV < VV; FV++) GV[FV] = arguments[FV];
+              return iV.next.apply(this, GV)
             }));
-          return "function" == typeof ck && (ck.prototype = ck.prototype || {}, Object.defineProperties(ck, {
+          return "function" == typeof lV && (lV.prototype = lV.prototype || {}, Object.defineProperties(lV, {
             __rrweb_original__: {
               enumerable: !1,
-              value: Qk
+              value: kV
             },
             __rrweb_layer__: {
               enumerable: !1,
-              value: hk
+              value: iV
             }
-          })), kk[mk] = ck, () => {
-            if (kk[mk] === ck) return void(kk[mk] = hk.next);
-            const Gk = kk => {
-              var mk;
-              return "function" == typeof kk ? null !== (mk = kk.__rrweb_layer__) && void 0 !== mk ? mk : kk.__posthog_layer__ : void 0
+          })), VV[GV] = lV, () => {
+            if (VV[GV] === lV) return void(VV[GV] = iV.next);
+            const FV = VV => {
+              var GV;
+              return "function" == typeof VV ? null !== (GV = VV.__rrweb_layer__) && void 0 !== GV ? GV : VV.__posthog_layer__ : void 0
             };
-            let Qk = kk[mk],
-              xk = Gk(Qk);
-            for (; xk;) {
-              if (xk.next === ck) return void(xk.next = hk.next);
-              Qk = xk.next, xk = Gk(Qk)
+            let kV = VV[GV],
+              fV = FV(kV);
+            for (; fV;) {
+              if (fV.next === lV) return void(fV.next = iV.next);
+              kV = fV.next, fV = FV(kV)
             }
           }
-        } catch (kk) {
+        } catch (VV) {
           return () => {}
         }
       }
-      var Tk = {
-        childNodes: kk => Ck("Node", kk, "childNodes"),
-        parentNode: kk => Ck("Node", kk, "parentNode"),
-        parentElement: kk => Ck("Node", kk, "parentElement"),
-        textContent: kk => Ck("Node", kk, "textContent"),
-        isConnected(kk) {
-          if (void 0 === Rk) {
-            var mk;
-            const kk = null === (mk = Object.getOwnPropertyDescriptor(pk("Node"), "isConnected")) || void 0 === mk ? void 0 : mk.get;
-            Rk = (null == kk ? void 0 : kk.toString().includes("[native code]")) ? kk : null
+      var pV = {
+        childNodes: VV => OV("Node", VV, "childNodes"),
+        parentNode: VV => OV("Node", VV, "parentNode"),
+        parentElement: VV => OV("Node", VV, "parentElement"),
+        textContent: VV => OV("Node", VV, "textContent"),
+        isConnected(VV) {
+          if (void 0 === tV) {
+            var GV;
+            const VV = null === (GV = Object.getOwnPropertyDescriptor(wV("Node"), "isConnected")) || void 0 === GV ? void 0 : GV.get;
+            tV = (null == VV ? void 0 : VV.toString().includes("[native code]")) ? VV : null
           }
-          return null == Rk ? void 0 : Rk.call(kk)
+          return null == tV ? void 0 : tV.call(VV)
         },
-        contains: (kk, mk) => Lk("Node", kk, "contains")(mk),
-        getRootNode: kk => Lk("Node", kk, "getRootNode")(),
-        host: kk => kk && "host" in kk ? Ck("ShadowRoot", kk, "host") : null,
-        styleSheets: kk => kk.styleSheets,
-        shadowRoot: kk => kk && "shadowRoot" in kk ? Ck("Element", kk, "shadowRoot") : null,
-        querySelector: (kk, mk) => Lk("Element", kk, "querySelector")(mk),
-        querySelectorAll: (kk, mk) => Lk("Element", kk, "querySelectorAll")(mk),
-        mutationObserver: ik,
-        patch: Ik
+        contains: (VV, GV) => AV("Node", VV, "contains")(GV),
+        getRootNode: VV => AV("Node", VV, "getRootNode")(),
+        host: VV => VV && "host" in VV ? OV("ShadowRoot", VV, "host") : null,
+        styleSheets: VV => VV.styleSheets,
+        shadowRoot: VV => VV && "shadowRoot" in VV ? OV("Element", VV, "shadowRoot") : null,
+        querySelector: (VV, GV) => AV("Element", VV, "querySelector")(GV),
+        querySelectorAll: (VV, GV) => AV("Element", VV, "querySelectorAll")(GV),
+        mutationObserver: TV,
+        patch: cV
       };
 
-      function vk() {
+      function aV() {
         try {
           if ("undefined" != typeof performance && performance.now) return performance.now()
-        } catch (kk) {}
+        } catch (VV) {}
         return Date.now()
       }
-      var Sk = 0,
-        uk = 0;
+      var BV = 0,
+        mV = 0;
 
-      function Dk() {
-        Sk += 1
+      function DV() {
+        BV += 1
       }
 
-      function ak() {
-        return Sk
+      function CV() {
+        return BV
       }
 
-      function wk(kk, mk) {
-        return (mk !== Sk || kk > 6e4) && (uk += 1, !0)
+      function UV(VV, GV) {
+        return (GV !== BV || VV > 6e4) && (mV += 1, !0)
       }
-      var Ek = 0,
-        Yk = 0,
-        Ok = 0,
-        Kk = {
+      var JV = 0,
+        EV = 0,
+        uV = 0,
+        rV = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
@@ -278,15 +278,15 @@ export const modules = {
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
         },
-        bk = null,
-        tk = null,
-        Bk = [],
-        Nk = 0,
-        Wk = 0,
-        Vk = {
+        ZV = null,
+        WV = null,
+        vV = [],
+        SV = 0,
+        PV = 0,
+        HV = {
           slowestBatchMs: 0
         },
-        zk = {
+        nV = {
           deferredCount: 0,
           failedCount: 0,
           abandonedCount: 0,
@@ -294,1040 +294,1040 @@ export const modules = {
           slowestSliceMs: 0
         };
 
-      function Ak(kk) {
-        var mk;
-        (Ek += 1) > 1 || (Kk = {
+      function xV(VV) {
+        var GV;
+        (JV += 1) > 1 || (rV = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        }, Bk = [], Nk = 0, tk = (mk = kk) && mk > 0 ? mk : null, Yk = vk(), Ok = Sk)
+        }, vV = [], SV = 0, WV = (GV = VV) && GV > 0 ? GV : null, EV = aV(), uV = BV)
       }
 
-      function yk() {
-        return 0 === Ek ? bk || {
+      function sV() {
+        return 0 === JV ? ZV || {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        } : (Ek -= 1) > 0 ? Kk : (Kk.durationMs = vk() - Yk, Kk.deferredStylesheetCount = Nk, zk.deferredCount += Nk, tk = null, wk(Kk.durationMs, Ok) ? Kk : bk = Kk)
+        } : (JV -= 1) > 0 ? rV : (rV.durationMs = aV() - EV, rV.deferredStylesheetCount = SV, nV.deferredCount += SV, WV = null, UV(rV.durationMs, uV) ? rV : ZV = rV)
       }
 
-      function Fk(kk, mk, Gk) {
-        let Qk = kk.length;
-        if (Gk >= 32) return Qk;
-        for (let hk = 0; kk.length > hk; hk++) {
-          const ck = kk[hk];
+      function NV(VV, GV, FV) {
+        let kV = VV.length;
+        if (FV >= 32) return kV;
+        for (let iV = 0; VV.length > iV; iV++) {
+          const lV = VV[iV];
           try {
-            const kk = ck.cssRules;
-            if (kk && kk.length) Qk += Fk(kk, mk, Gk + 1);
-            else if (mk && ck.styleSheet) {
-              const kk = ck.styleSheet;
-              if (!mk.has(kk)) {
-                mk.add(kk);
-                const hk = kk.rules || kk.cssRules;
-                hk && (Qk += Fk(hk, mk, Gk + 1))
+            const VV = lV.cssRules;
+            if (VV && VV.length) kV += NV(VV, GV, FV + 1);
+            else if (GV && lV.styleSheet) {
+              const VV = lV.styleSheet;
+              if (!GV.has(VV)) {
+                GV.add(VV);
+                const iV = VV.rules || VV.cssRules;
+                iV && (kV += NV(iV, GV, FV + 1))
               }
             }
-          } catch (kk) {}
+          } catch (VV) {}
         }
-        return Qk
+        return kV
       }
 
-      function fk(kk) {
-        if (0 === Ek) return;
-        const mk = Fk(kk, null, 0);
-        Kk.cssRuleCount += mk, Wk > 0 && (Kk.nonDeferrableCssRuleCount += mk)
+      function zV(VV) {
+        if (0 === JV) return;
+        const GV = NV(VV, null, 0);
+        rV.cssRuleCount += GV, PV > 0 && (rV.nonDeferrableCssRuleCount += GV)
       }
 
-      function rk(kk) {
-        Wk += 1;
+      function bV(VV) {
+        PV += 1;
         try {
-          return kk()
+          return VV()
         } finally {
-          Wk -= 1
+          PV -= 1
         }
       }
 
-      function sk(kk) {
-        Ek > 0 && (Kk.stylesheetMs += kk)
+      function hV(VV) {
+        JV > 0 && (rV.stylesheetMs += VV)
       }
 
-      function km(kk) {
-        if (0 === Ek || null === tk) return !1;
-        const mk = Kk.cssRuleCount - Kk.nonDeferrableCssRuleCount;
-        return mk >= tk || mk + function(kk) {
+      function QV(VV) {
+        if (0 === JV || null === WV) return !1;
+        const GV = rV.cssRuleCount - rV.nonDeferrableCssRuleCount;
+        return GV >= WV || GV + function(VV) {
           try {
-            const mk = kk && (kk.rules || kk.cssRules);
-            if (!mk) return 0;
-            const Gk = new WeakSet;
-            return Gk.add(kk), Fk(mk, Gk, 0)
-          } catch (kk) {
+            const GV = VV && (VV.rules || VV.cssRules);
+            if (!GV) return 0;
+            const FV = new WeakSet;
+            return FV.add(VV), NV(GV, FV, 0)
+          } catch (VV) {
             return 0
           }
-        }(kk) > tk
+        }(VV) > WV
       }
 
-      function mm() {
-        const kk = Bk;
-        return Bk = [], kk
+      function VG() {
+        const VV = vV;
+        return vV = [], VV
       }
 
-      function Gm() {
-        zk.failedCount += 1
+      function GG() {
+        nV.failedCount += 1
       }
 
-      function Qm(kk) {
-        kk > 0 && (zk.abandonedCount += kk)
+      function FG(VV) {
+        VV > 0 && (nV.abandonedCount += VV)
       }
 
-      function hm(kk) {
-        return hm = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
-          return typeof kk
-        } : function(kk) {
-          return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
-        }, hm(kk)
+      function kG(VV) {
+        return kG = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(VV) {
+          return typeof VV
+        } : function(VV) {
+          return VV && "function" == typeof Symbol && VV.constructor === Symbol && VV !== Symbol.prototype ? "symbol" : typeof VV
+        }, kG(VV)
       }
 
-      function cm(kk, mk, Gk) {
-        return (mk = function(kk) {
-          var mk = function(kk) {
-            if ("object" != hm(kk) || !kk) return kk;
-            var mk = kk[Symbol.toPrimitive];
-            if (void 0 !== mk) {
-              var Gk = mk.call(kk, "string");
-              if ("object" != hm(Gk)) return Gk;
+      function iG(VV, GV, FV) {
+        return (GV = function(VV) {
+          var GV = function(VV) {
+            if ("object" != kG(VV) || !VV) return VV;
+            var GV = VV[Symbol.toPrimitive];
+            if (void 0 !== GV) {
+              var FV = GV.call(VV, "string");
+              if ("object" != kG(FV)) return FV;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(kk)
-          }(kk);
-          return "symbol" == hm(mk) ? mk : mk + ""
-        }(mk)) in kk ? Object.defineProperty(kk, mk, {
-          value: Gk,
+            return String(VV)
+          }(VV);
+          return "symbol" == kG(GV) ? GV : GV + ""
+        }(GV)) in VV ? Object.defineProperty(VV, GV, {
+          value: FV,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : kk[mk] = Gk, kk
+        }) : VV[GV] = FV, VV
       }
 
-      function xm(kk) {
-        return kk.nodeType === kk.ELEMENT_NODE
+      function lG(VV) {
+        return VV.nodeType === VV.ELEMENT_NODE
       }
 
-      function Hm(kk) {
-        const mk = kk && "host" in kk && "mode" in kk && Tk.host(kk) || null;
-        return Boolean(mk && "shadowRoot" in mk && Tk.shadowRoot(mk) === kk)
+      function fG(VV) {
+        const GV = VV && "host" in VV && "mode" in VV && pV.host(VV) || null;
+        return Boolean(GV && "shadowRoot" in GV && pV.shadowRoot(GV) === VV)
       }
 
-      function Jm(kk) {
-        return "[object ShadowRoot]" === {}.toString.call(kk)
+      function KG(VV) {
+        return "[object ShadowRoot]" === {}.toString.call(VV)
       }
 
-      function dm(kk) {
-        return kk.includes(" background-clip: text;") && !kk.includes(" -webkit-background-clip: text;") && (kk = kk.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), kk
+      function yG(VV) {
+        return VV.includes(" background-clip: text;") && !VV.includes(" -webkit-background-clip: text;") && (VV = VV.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), VV
       }
 
-      function Zm(kk) {
+      function IG(VV) {
         const {
-          cssText: mk
-        } = kk;
-        if (3 > mk.split('"').length) return mk;
-        const Gk = ["@import", `url(${JSON.stringify(kk.href)})`];
-        return "" === kk.layerName ? Gk.push("layer") : kk.layerName && Gk.push(`layer(${kk.layerName})`), kk.supportsText && Gk.push(`supports(${kk.supportsText})`), kk.media.length && Gk.push(kk.media.mediaText), Gk.join(" ") + ";"
+          cssText: GV
+        } = VV;
+        if (3 > GV.split('"').length) return GV;
+        const FV = ["@import", `url(${JSON.stringify(VV.href)})`];
+        return "" === VV.layerName ? FV.push("layer") : VV.layerName && FV.push(`layer(${VV.layerName})`), VV.supportsText && FV.push(`supports(${VV.supportsText})`), VV.media.length && FV.push(VV.media.mediaText), FV.join(" ") + ";"
       }
-      var jm = 0;
+      var dG = 0;
 
-      function Mm(kk) {
-        const mk = 0 === jm,
-          Gk = mk ? vk() : 0;
-        jm += 1;
+      function XG(VV) {
+        const GV = 0 === dG,
+          FV = GV ? aV() : 0;
+        dG += 1;
         try {
-          const mk = kk.rules || kk.cssRules;
-          if (!mk) return null;
-          fk(mk);
-          let Gk = kk.href;
-          return !Gk && kk.ownerNode && (Gk = kk.ownerNode.baseURI), dm(Array.from(mk, (kk => nm(kk, Gk))).join(""))
-        } catch (kk) {
+          const GV = VV.rules || VV.cssRules;
+          if (!GV) return null;
+          zV(GV);
+          let FV = VV.href;
+          return !FV && VV.ownerNode && (FV = VV.ownerNode.baseURI), yG(Array.from(GV, (VV => MG(VV, FV))).join(""))
+        } catch (VV) {
           return null
         } finally {
-          jm -= 1, mk && sk(vk() - Gk)
+          dG -= 1, GV && hV(aV() - FV)
         }
       }
 
-      function nm(kk, mk) {
-        if (Xm(kk)) {
-          let mk;
+      function MG(VV, GV) {
+        if (jG(VV)) {
+          let GV;
           try {
-            mk = Mm(kk.styleSheet) || Zm(kk)
-          } catch (Gk) {
-            mk = kk.cssText
+            GV = XG(VV.styleSheet) || IG(VV)
+          } catch (FV) {
+            GV = VV.cssText
           }
           try {
-            var Gk;
-            if (mk && (null === (Gk = kk.styleSheet) || void 0 === Gk ? void 0 : Gk.href)) return um(mk, kk.styleSheet.href)
-          } catch (kk) {}
-          return mk
+            var FV;
+            if (GV && (null === (FV = VV.styleSheet) || void 0 === FV ? void 0 : FV.href)) return BG(GV, VV.styleSheet.href)
+          } catch (VV) {}
+          return GV
         } {
-          let Gk = kk.cssText;
-          return Um(kk) && kk.selectorText.includes(":") && (Gk = em(Gk)), mk ? um(Gk, mk) : Gk
+          let FV = VV.cssText;
+          return RG(VV) && VV.selectorText.includes(":") && (FV = LG(FV)), GV ? BG(FV, GV) : FV
         }
       }
 
-      function em(kk) {
-        return kk.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
+      function LG(VV) {
+        return VV.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
       }
 
-      function Xm(kk) {
-        return "styleSheet" in kk
+      function jG(VV) {
+        return "styleSheet" in VV
       }
 
-      function Um(kk) {
-        return "selectorText" in kk
+      function RG(VV) {
+        return "selectorText" in VV
       }
-      var gm = /^-?[A-Za-z_][\w-]*$/,
-        lm = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
-      var pm = class {
+      var eG = /^-?[A-Za-z_][\w-]*$/,
+        gG = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
+      var YG = class {
         constructor() {
-          cm(this, "idNodeMap", new Map), cm(this, "nodeMetaMap", new WeakMap)
+          iG(this, "idNodeMap", new Map), iG(this, "nodeMetaMap", new WeakMap)
         }
-        getId(kk) {
-          var mk, Gk;
-          return kk && null !== (mk = null === (Gk = this.getMeta(kk)) || void 0 === Gk ? void 0 : Gk.id) && void 0 !== mk ? mk : -1
+        getId(VV) {
+          var GV, FV;
+          return VV && null !== (GV = null === (FV = this.getMeta(VV)) || void 0 === FV ? void 0 : FV.id) && void 0 !== GV ? GV : -1
         }
-        hK(kk) {
-          return this.idNodeMap.get(kk) || null
+        QJ(VV) {
+          return this.idNodeMap.get(VV) || null
         }
         getIds() {
           return Array.from(this.idNodeMap.keys())
         }
-        getMeta(kk) {
-          return this.nodeMetaMap.get(kk) || null
+        getMeta(VV) {
+          return this.nodeMetaMap.get(VV) || null
         }
-        removeNodeFromMap(kk) {
-          const mk = this.getId(kk);
-          if (this.idNodeMap.delete(mk), kk.childNodes && kk.childNodes.forEach((kk => this.removeNodeFromMap(kk))), xm(kk)) {
-            const mk = Tk.shadowRoot(kk);
-            mk && this.removeNodeFromMap(mk), "IFRAME" === kk.nodeName && kk.contentDocument && this.removeNodeFromMap(kk.contentDocument)
+        removeNodeFromMap(VV) {
+          const GV = this.getId(VV);
+          if (this.idNodeMap.delete(GV), VV.childNodes && VV.childNodes.forEach((VV => this.removeNodeFromMap(VV))), lG(VV)) {
+            const GV = pV.shadowRoot(VV);
+            GV && this.removeNodeFromMap(GV), "IFRAME" === VV.nodeName && VV.contentDocument && this.removeNodeFromMap(VV.contentDocument)
           }
         }
-        has(kk) {
-          return this.idNodeMap.has(kk)
+        has(VV) {
+          return this.idNodeMap.has(VV)
         }
-        hasNode(kk) {
-          return this.nodeMetaMap.has(kk)
+        hasNode(VV) {
+          return this.nodeMetaMap.has(VV)
         }
-        add(kk, mk) {
-          this.idNodeMap.set(mk.id, kk), this.nodeMetaMap.set(kk, mk)
+        add(VV, GV) {
+          this.idNodeMap.set(GV.id, VV), this.nodeMetaMap.set(VV, GV)
         }
-        replace(kk, mk) {
-          const Gk = this.hK(kk);
-          if (Gk) {
-            const kk = this.nodeMetaMap.get(Gk);
-            kk && this.nodeMetaMap.set(mk, kk)
+        replace(VV, GV) {
+          const FV = this.QJ(VV);
+          if (FV) {
+            const VV = this.nodeMetaMap.get(FV);
+            VV && this.nodeMetaMap.set(GV, VV)
           }
-          this.idNodeMap.set(kk, mk)
+          this.idNodeMap.set(VV, GV)
         }
         reset() {
           this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
         }
       };
 
-      function qm(kk) {
+      function wG(VV) {
         let {
-          element: mk,
-          maskInputOptions: Gk,
-          tagName: Qk,
-          type: hk,
-          value: ck,
-          maskInputFn: xk
-        } = kk, Hk = ck || "";
-        const Jk = hk && Cm(hk);
-        return (Gk[Qk.toLowerCase()] || Jk && Gk[Jk]) && (Hk = xk ? xk(Hk, mk) : "*".repeat(Hk.length)), Hk
+          element: GV,
+          maskInputOptions: FV,
+          tagName: kV,
+          type: iV,
+          value: lV,
+          maskInputFn: fV
+        } = VV, KV = lV || "";
+        const yV = iV && oG(iV);
+        return (FV[kV.toLowerCase()] || yV && FV[yV]) && (KV = fV ? fV(KV, GV) : "*".repeat(KV.length)), KV
       }
 
-      function Cm(kk) {
-        return kk.toLowerCase()
+      function oG(VV) {
+        return VV.toLowerCase()
       }
-      var om = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
+      var OG = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
 
-      function Rm(kk) {
+      function tG(VV) {
         let {
-          element: mk,
-          name: Gk,
-          value: Qk,
-          maskAllElementAttributes: hk,
-          maskAttributeFn: ck,
-          isGenerated: xk = !1
-        } = kk;
-        return Qk ? hk ? xk && om.has(Cm(Gk)) ? Qk : "*".repeat(Qk.length) : ck ? ck(Gk, Qk, mk) : Qk : Qk
+          element: GV,
+          name: FV,
+          value: kV,
+          maskAllElementAttributes: iV,
+          maskAttributeFn: lV,
+          isGenerated: fV = !1
+        } = VV;
+        return kV ? iV ? fV && OG.has(oG(FV)) ? kV : "*".repeat(kV.length) : lV ? lV(FV, kV, GV) : kV : kV
       }
-      var Pm = "__rrweb_original__";
+      var qG = "__rrweb_original__";
 
-      function Lm(kk) {
+      function AG(VV) {
         try {
-          const mk = kk.type;
-          return kk.hasAttribute("data-rr-is-password") ? "password" : mk ? Cm(mk) : null
-        } catch (kk) {
+          const GV = VV.type;
+          return VV.hasAttribute("data-rr-is-password") ? "password" : GV ? oG(GV) : null
+        } catch (VV) {
           return null
         }
       }
-      var im = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-        Im = /^(?:[a-z+]+:)?\/\//i,
-        Tm = /^www\..*/i,
-        Sm = /^(data:)([^,]*),(.*)/i;
+      var TG = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+        cG = /^(?:[a-z+]+:)?\/\//i,
+        pG = /^www\..*/i,
+        aG = /^(data:)([^,]*),(.*)/i;
 
-      function um(kk, mk) {
-        return (kk || "").replace(im, ((kk, Gk, Qk, hk, ck, xk) => {
-          const Hk = Qk || ck || xk,
-            Jk = Gk || hk || "";
-          if (!Hk) return kk;
-          if (Im.test(Hk) || Tm.test(Hk)) return `url(${Jk}${Hk}${Jk})`;
-          if (Sm.test(Hk)) return `url(${Jk}${Hk}${Jk})`;
-          if ("/" === Hk[0]) return `url(${Jk}${function(kk){let mk="";return mk=kk.indexOf("//")>-1?kk.split("/").slice(0,3).join("/"):kk.split("/")[0],mk=mk.split("?")[0],mk}(mk)+Hk}${Jk})`;
-          const dk = mk.split("/"),
-            Zk = Hk.split("/");
-          dk.pop();
-          for (const mk of Zk) "." !== mk && (".." === mk ? dk.pop() : dk.push(mk));
-          return `url(${Jk}${dk.join("/")}${Jk})`
+      function BG(VV, GV) {
+        return (VV || "").replace(TG, ((VV, FV, kV, iV, lV, fV) => {
+          const KV = kV || lV || fV,
+            yV = FV || iV || "";
+          if (!KV) return VV;
+          if (cG.test(KV) || pG.test(KV)) return `url(${yV}${KV}${yV})`;
+          if (aG.test(KV)) return `url(${yV}${KV}${yV})`;
+          if ("/" === KV[0]) return `url(${yV}${function(VV){let GV="";return GV=VV.indexOf("//")>-1?VV.split("/").slice(0,3).join("/"):VV.split("/")[0],GV=GV.split("?")[0],GV}(GV)+KV}${yV})`;
+          const IV = GV.split("/"),
+            dV = KV.split("/");
+          IV.pop();
+          for (const GV of dV) "." !== GV && (".." === GV ? IV.pop() : IV.push(GV));
+          return `url(${yV}${IV.join("/")}${yV})`
         }))
       }
-      var Dm, am, wm = new Map,
-        Em = 1,
-        Ym = new RegExp("[^a-z0-9-_:]");
+      var mG, DG, CG = new Map,
+        UG = 1,
+        JG = new RegExp("[^a-z0-9-_:]");
 
-      function Om() {
-        return Em++
+      function EG() {
+        return UG++
       }
-      var Km = !1,
-        bm = /^[^ \t\n\r\u000c]+/,
-        tm = /^[, \t\n\r\u000c]+/,
-        Bm = new WeakMap;
+      var uG = !1,
+        rG = /^[^ \t\n\r\u000c]+/,
+        ZG = /^[, \t\n\r\u000c]+/,
+        WG = new WeakMap;
 
-      function Nm(kk, mk) {
-        return mk && "" !== mk.trim() ? Wm(kk, mk) : mk
-      }
-
-      function Wm(kk, mk) {
-        let Gk = Bm.get(kk);
-        if (Gk || (Gk = kk.createElement("a"), Bm.set(kk, Gk)), mk) {
-          if (mk.startsWith("blob:") || mk.startsWith("data:")) return mk
-        } else mk = "";
-        return Gk.setAttribute("href", mk), Gk.href
+      function vG(VV, GV) {
+        return GV && "" !== GV.trim() ? SG(VV, GV) : GV
       }
 
-      function Vm(kk, mk) {
-        return (null == mk ? void 0 : mk.maxBase64ImageLength) ? function(kk, mk) {
-          return mk && kk.length > mk ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : kk
-        }(kk, mk.maxBase64ImageLength) : kk
+      function SG(VV, GV) {
+        let FV = WG.get(VV);
+        if (FV || (FV = VV.createElement("a"), WG.set(VV, FV)), GV) {
+          if (GV.startsWith("blob:") || GV.startsWith("data:")) return GV
+        } else GV = "";
+        return FV.setAttribute("href", GV), FV.href
       }
 
-      function zm(kk, mk, Gk, Qk, hk, ck) {
-        if (!Qk) return Qk;
-        if ("src" === Gk || "href" === Gk && ("use" !== mk || "#" !== Qk[0])) {
-          if ("link" === mk && hk) {
-            var xk;
-            const kk = null === (xk = hk.sheet) || void 0 === xk ? void 0 : xk.href;
-            if (kk) return kk
+      function PG(VV, GV) {
+        return (null == GV ? void 0 : GV.maxBase64ImageLength) ? function(VV, GV) {
+          return GV && VV.length > GV ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : VV
+        }(VV, GV.maxBase64ImageLength) : VV
+      }
+
+      function HG(VV, GV, FV, kV, iV, lV) {
+        if (!kV) return kV;
+        if ("src" === FV || "href" === FV && ("use" !== GV || "#" !== kV[0])) {
+          if ("link" === GV && iV) {
+            var fV;
+            const VV = null === (fV = iV.sheet) || void 0 === fV ? void 0 : fV.href;
+            if (VV) return VV
           }
-          const Gk = Nm(kk, Qk);
-          if (Gk.startsWith("data:")) {
-            if ("img" === mk && hk) {
-              let kk = Gk;
-              return ((null == ck ? void 0 : ck.type) || void 0 !== (null == ck ? void 0 : ck.quality)) && (kk = function(kk, mk, Gk, Qk) {
-                if (1e5 > mk.length) return mk;
-                if (!kk.complete || 0 === kk.naturalWidth) return mk;
-                if (kk.naturalWidth > 4096 || kk.naturalHeight > 4096) return mk;
-                const hk = wm.get(mk);
-                if (hk && hk.type === Gk && hk.quality === Qk) return hk.result;
+          const FV = vG(VV, kV);
+          if (FV.startsWith("data:")) {
+            if ("img" === GV && iV) {
+              let VV = FV;
+              return ((null == lV ? void 0 : lV.type) || void 0 !== (null == lV ? void 0 : lV.quality)) && (VV = function(VV, GV, FV, kV) {
+                if (1e5 > GV.length) return GV;
+                if (!VV.complete || 0 === VV.naturalWidth) return GV;
+                if (VV.naturalWidth > 4096 || VV.naturalHeight > 4096) return GV;
+                const iV = CG.get(GV);
+                if (iV && iV.type === FV && iV.quality === kV) return iV.result;
                 try {
-                  const hk = document.createElement("canvas");
-                  hk.width = kk.naturalWidth, hk.height = kk.naturalHeight;
-                  const ck = hk.getContext("2d");
-                  if (!ck) return mk;
-                  ck.drawImage(kk, 0, 0);
-                  const xk = hk.toDataURL(Gk || "image/webp", null != Qk ? Qk : .4),
-                    Hk = mk.length > xk.length ? xk : mk;
-                  if (wm.size >= 10) {
-                    const kk = wm.keys().next().value;
-                    void 0 !== kk && wm.delete(kk)
+                  const iV = document.createElement("canvas");
+                  iV.width = VV.naturalWidth, iV.height = VV.naturalHeight;
+                  const lV = iV.getContext("2d");
+                  if (!lV) return GV;
+                  lV.drawImage(VV, 0, 0);
+                  const fV = iV.toDataURL(FV || "image/webp", null != kV ? kV : .4),
+                    KV = GV.length > fV.length ? fV : GV;
+                  if (CG.size >= 10) {
+                    const VV = CG.keys().next().value;
+                    void 0 !== VV && CG.delete(VV)
                   }
-                  return wm.set(mk, {
-                    type: Gk,
-                    quality: Qk,
-                    result: Hk
-                  }), Hk
-                } catch (kk) {
-                  return mk
+                  return CG.set(GV, {
+                    type: FV,
+                    quality: kV,
+                    result: KV
+                  }), KV
+                } catch (VV) {
+                  return GV
                 }
-              }(hk, Gk, ck.type, ck.quality)), Vm(kk, ck)
+              }(iV, FV, lV.type, lV.quality)), PG(VV, lV)
             }
-            if ("image" === mk) return Vm(Gk, ck)
+            if ("image" === GV) return PG(FV, lV)
           }
-          return Gk
+          return FV
         }
-        if ("xlink:href" === Gk && "#" !== Qk[0]) {
-          const Gk = Nm(kk, Qk);
-          return "image" === mk && Gk.startsWith("data:") ? Vm(Gk, ck) : Gk
+        if ("xlink:href" === FV && "#" !== kV[0]) {
+          const FV = vG(VV, kV);
+          return "image" === GV && FV.startsWith("data:") ? PG(FV, lV) : FV
         }
-        return "background" !== Gk || "table" !== mk && "td" !== mk && "th" !== mk ? "srcset" === Gk ? function(kk, mk) {
-          if ("" === mk.trim()) return mk;
-          let Gk = 0;
+        return "background" !== FV || "table" !== GV && "td" !== GV && "th" !== GV ? "srcset" === FV ? function(VV, GV) {
+          if ("" === GV.trim()) return GV;
+          let FV = 0;
 
-          function Qk(kk) {
-            let Qk;
-            const hk = kk.exec(mk.substring(Gk));
-            return hk ? (Qk = hk[0], Gk += Qk.length, Qk) : ""
+          function kV(VV) {
+            let kV;
+            const iV = VV.exec(GV.substring(FV));
+            return iV ? (kV = iV[0], FV += kV.length, kV) : ""
           }
-          const hk = [];
-          for (; Qk(tm), mk.length > Gk;) {
-            let ck = Qk(bm);
-            if ("," === ck.slice(-1)) ck = Nm(kk, ck.substring(0, ck.length - 1)), hk.push(ck);
+          const iV = [];
+          for (; kV(ZG), GV.length > FV;) {
+            let lV = kV(rG);
+            if ("," === lV.slice(-1)) lV = vG(VV, lV.substring(0, lV.length - 1)), iV.push(lV);
             else {
-              let Qk = "";
-              ck = Nm(kk, ck);
-              let xk = !1;
+              let kV = "";
+              lV = vG(VV, lV);
+              let fV = !1;
               for (;;) {
-                const kk = mk.charAt(Gk);
-                if ("" === kk) {
-                  hk.push((ck + Qk).trim());
+                const VV = GV.charAt(FV);
+                if ("" === VV) {
+                  iV.push((lV + kV).trim());
                   break
                 }
-                if (xk) ")" === kk && (xk = !1);
+                if (fV) ")" === VV && (fV = !1);
                 else {
-                  if ("," === kk) {
-                    Gk += 1, hk.push((ck + Qk).trim());
+                  if ("," === VV) {
+                    FV += 1, iV.push((lV + kV).trim());
                     break
                   }
-                  "(" === kk && (xk = !0)
+                  "(" === VV && (fV = !0)
                 }
-                Qk += kk, Gk += 1
+                kV += VV, FV += 1
               }
             }
           }
-          return hk.join(", ")
-        }(kk, Qk) : "style" === Gk ? um(Qk, Wm(kk)) : "object" === mk && "data" === Gk ? Nm(kk, Qk) : Qk : Nm(kk, Qk)
+          return iV.join(", ")
+        }(VV, kV) : "style" === FV ? BG(kV, SG(VV)) : "object" === GV && "data" === FV ? vG(VV, kV) : kV : vG(VV, kV)
       }
 
-      function Am(kk, mk, Gk) {
-        return ("video" === kk || "audio" === kk) && "autoplay" === Cm(mk)
+      function nG(VV, GV, FV) {
+        return ("video" === VV || "audio" === VV) && "autoplay" === oG(GV)
       }
 
-      function ym(kk) {
-        return "string" == typeof kk && Cm(kk).split(/\s+/).includes("stylesheet")
+      function xG(VV) {
+        return "string" == typeof VV && oG(VV).split(/\s+/).includes("stylesheet")
       }
 
-      function Fm(kk, mk, Gk) {
-        if (!kk) return !1;
-        if (kk.nodeType !== kk.ELEMENT_NODE) return !!Gk && Fm(Tk.parentNode(kk), mk, Gk);
-        for (let Qk = kk.classList.length; Qk--;)
-          if (mk.test(kk.classList[Qk])) return !0;
-        return !!Gk && Fm(Tk.parentNode(kk), mk, Gk)
+      function sG(VV, GV, FV) {
+        if (!VV) return !1;
+        if (VV.nodeType !== VV.ELEMENT_NODE) return !!FV && sG(pV.parentNode(VV), GV, FV);
+        for (let kV = VV.classList.length; kV--;)
+          if (GV.test(VV.classList[kV])) return !0;
+        return !!FV && sG(pV.parentNode(VV), GV, FV)
       }
 
-      function fm(kk, mk, Gk, Qk) {
-        let hk;
-        if (xm(kk)) {
-          if (hk = kk, !Tk.childNodes(hk).length) return !1
+      function NG(VV, GV, FV, kV) {
+        let iV;
+        if (lG(VV)) {
+          if (iV = VV, !pV.childNodes(iV).length) return !1
         } else {
-          if (null === Tk.parentElement(kk)) return !1;
-          hk = Tk.parentElement(kk)
+          if (null === pV.parentElement(VV)) return !1;
+          iV = pV.parentElement(VV)
         }
         try {
-          if ("string" == typeof mk) {
-            if (Qk) {
-              if (hk.closest(`.${mk}`)) return !0
-            } else if (hk.classList.contains(mk)) return !0
-          } else if (Fm(hk, mk, Qk)) return !0;
-          if (Gk)
-            if (Qk) {
-              if (hk.closest(Gk)) return !0
-            } else if (hk.matches(Gk)) return !0
-        } catch (kk) {}
+          if ("string" == typeof GV) {
+            if (kV) {
+              if (iV.closest(`.${GV}`)) return !0
+            } else if (iV.classList.contains(GV)) return !0
+          } else if (sG(iV, GV, kV)) return !0;
+          if (FV)
+            if (kV) {
+              if (iV.closest(FV)) return !0
+            } else if (iV.matches(FV)) return !0
+        } catch (VV) {}
         return !1
       }
 
-      function rm(kk, mk, Gk) {
-        const Qk = kk.removeEventListener;
-        "function" == typeof Qk && Qk.call(kk, mk, Gk)
+      function zG(VV, GV, FV) {
+        const kV = VV.removeEventListener;
+        "function" == typeof kV && kV.call(VV, GV, FV)
       }
-      var sm = new Map;
+      var bG = new Map;
 
-      function kG(kk, mk) {
-        return Array.from(kk.styleSheets).find((kk => kk.href === mk))
+      function hG(VV, GV) {
+        return Array.from(VV.styleSheets).find((VV => VV.href === GV))
       }
 
-      function mG(kk) {
-        return null == kk ? "" : kk.toLowerCase()
+      function QG(VV) {
+        return null == VV ? "" : VV.toLowerCase()
       }
-      var GG = !1,
-        QG = !1;
+      var VF = !1,
+        GF = !1;
 
-      function hG(kk, mk) {
+      function FF(VV, GV) {
         const {
-          doc: Gk,
-          mirror: Qk,
-          blockClass: hk,
-          blockSelector: ck,
-          maskTextClass: xk,
-          maskTextSelector: Hk,
-          skipChild: Jk = !1,
-          inlineStylesheet: dk = !0,
-          maskInputOptions: Zk = {},
-          maskTextFn: jk,
-          maskInputFn: Mk,
-          maskAllElementAttributes: ek = !1,
-          maskAttributeFn: Xk,
-          slimDOMOptions: Uk,
-          dataURLOptions: gk = {},
-          inlineImages: lk = !1,
-          recordCanvas: pk = !1,
-          canvasMaskingConfigured: qk,
-          onSerialize: Ck,
-          onIframeLoad: Rk,
-          iframeLoadTimeout: Pk = 5e3,
-          onIframeListenerRegistered: Lk,
-          onStylesheetLoad: ik,
-          stylesheetLoadTimeout: Ik = 5e3,
-          keepIframeSrcFn: vk = () => !1,
-          newlyAddedElement: Sk = !1,
-          depth: uk = 0,
-          maxDepth: Dk = 50
-        } = mk;
+          doc: FV,
+          mirror: kV,
+          blockClass: iV,
+          blockSelector: lV,
+          maskTextClass: fV,
+          maskTextSelector: KV,
+          skipChild: yV = !1,
+          inlineStylesheet: IV = !0,
+          maskInputOptions: dV = {},
+          maskTextFn: XV,
+          maskInputFn: MV,
+          maskAllElementAttributes: jV = !1,
+          maskAttributeFn: RV,
+          slimDOMOptions: eV,
+          dataURLOptions: gV = {},
+          inlineImages: YV = !1,
+          recordCanvas: wV = !1,
+          canvasMaskingConfigured: oV,
+          onSerialize: OV,
+          onIframeLoad: tV,
+          iframeLoadTimeout: qV = 5e3,
+          onIframeListenerRegistered: AV,
+          onStylesheetLoad: TV,
+          stylesheetLoadTimeout: cV = 5e3,
+          keepIframeSrcFn: aV = () => !1,
+          newlyAddedElement: BV = !1,
+          depth: mV = 0,
+          maxDepth: DV = 50
+        } = GV;
         let {
-          needsMask: ak
-        } = mk, {
-          preserveWhiteSpace: wk = !0
-        } = mk;
-        if (uk >= Dk) return QG = !0, GG || (GG = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${Dk}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
-        ak || (ak = fm(kk, xk, Hk, void 0 === ak)), Ek > 0 && (Kk.nodeCount += 1);
-        const Yk = function(kk, mk) {
+          needsMask: CV
+        } = GV, {
+          preserveWhiteSpace: UV = !0
+        } = GV;
+        if (mV >= DV) return GF = !0, VF || (VF = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${DV}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
+        CV || (CV = NG(VV, fV, KV, void 0 === CV)), JV > 0 && (rV.nodeCount += 1);
+        const EV = function(VV, GV) {
           const {
-            doc: Gk,
-            mirror: Qk,
-            blockClass: hk,
-            blockSelector: ck,
-            needsMask: xk,
-            inlineStylesheet: Hk,
-            maskInputOptions: Jk = {},
-            maskTextFn: dk,
-            maskInputFn: Zk,
-            maskAllElementAttributes: jk = !1,
-            maskAttributeFn: Mk,
-            dataURLOptions: ek = {},
-            inlineImages: Xk,
-            recordCanvas: Uk,
-            canvasMaskingConfigured: gk,
-            keepIframeSrcFn: lk,
-            newlyAddedElement: pk = !1
-          } = mk, qk = function(kk, mk) {
-            if (!mk.hasNode(kk)) return;
-            const Gk = mk.getId(kk);
-            return 1 === Gk ? void 0 : Gk
-          }(Gk, Qk);
-          switch (kk.nodeType) {
-            case kk.DOCUMENT_NODE:
-              return "CSS1Compat" !== kk.compatMode ? {
-                type: nk.Document,
+            doc: FV,
+            mirror: kV,
+            blockClass: iV,
+            blockSelector: lV,
+            needsMask: fV,
+            inlineStylesheet: KV,
+            maskInputOptions: yV = {},
+            maskTextFn: IV,
+            maskInputFn: dV,
+            maskAllElementAttributes: XV = !1,
+            maskAttributeFn: MV,
+            dataURLOptions: jV = {},
+            inlineImages: RV,
+            recordCanvas: eV,
+            canvasMaskingConfigured: gV,
+            keepIframeSrcFn: YV,
+            newlyAddedElement: wV = !1
+          } = GV, oV = function(VV, GV) {
+            if (!GV.hasNode(VV)) return;
+            const FV = GV.getId(VV);
+            return 1 === FV ? void 0 : FV
+          }(FV, kV);
+          switch (VV.nodeType) {
+            case VV.DOCUMENT_NODE:
+              return "CSS1Compat" !== VV.compatMode ? {
+                type: LV.Document,
                 childNodes: [],
-                compatMode: kk.compatMode
+                compatMode: VV.compatMode
               } : {
-                type: nk.Document,
+                type: LV.Document,
                 childNodes: []
               };
-            case kk.DOCUMENT_TYPE_NODE:
+            case VV.DOCUMENT_TYPE_NODE:
               return {
-                type: nk.DocumentType, name: kk.name, publicId: kk.publicId, systemId: kk.systemId, rootId: qk
+                type: LV.DocumentType, name: VV.name, publicId: VV.publicId, systemId: VV.systemId, rootId: oV
               };
-            case kk.ELEMENT_NODE:
-              return function(kk, mk) {
+            case VV.ELEMENT_NODE:
+              return function(VV, GV) {
                 const {
-                  doc: Gk,
-                  blockClass: Qk,
-                  blockSelector: hk,
-                  inlineStylesheet: ck,
-                  maskInputOptions: xk = {},
-                  maskInputFn: Hk,
-                  maskAllElementAttributes: Jk = !1,
-                  maskAttributeFn: dk,
-                  dataURLOptions: Zk = {},
-                  inlineImages: jk,
-                  recordCanvas: Mk,
-                  canvasMaskingConfigured: ek,
-                  keepIframeSrcFn: Xk,
-                  newlyAddedElement: Uk = !1,
-                  rootId: gk
-                } = mk, lk = function(kk, mk, Gk) {
+                  doc: FV,
+                  blockClass: kV,
+                  blockSelector: iV,
+                  inlineStylesheet: lV,
+                  maskInputOptions: fV = {},
+                  maskInputFn: KV,
+                  maskAllElementAttributes: yV = !1,
+                  maskAttributeFn: IV,
+                  dataURLOptions: dV = {},
+                  inlineImages: XV,
+                  recordCanvas: MV,
+                  canvasMaskingConfigured: jV,
+                  keepIframeSrcFn: RV,
+                  newlyAddedElement: eV = !1,
+                  rootId: gV
+                } = GV, YV = function(VV, GV, FV) {
                   try {
-                    if ("string" == typeof mk) {
-                      if (kk.classList.contains(mk)) return !0
+                    if ("string" == typeof GV) {
+                      if (VV.classList.contains(GV)) return !0
                     } else
-                      for (let Gk = kk.classList.length; Gk--;)
-                        if (mk.test(kk.classList[Gk])) return !0;
-                    if (Gk) return kk.matches(Gk)
-                  } catch (kk) {}
+                      for (let FV = VV.classList.length; FV--;)
+                        if (GV.test(VV.classList[FV])) return !0;
+                    if (FV) return VV.matches(FV)
+                  } catch (VV) {}
                   return !1
-                }(kk, Qk, hk), pk = function(kk) {
-                  if (kk instanceof HTMLFormElement) return "form";
-                  const mk = Cm(kk.tagName);
-                  return Ym.test(mk) ? "div" : mk
-                }(kk), qk = new Set;
-                let Ck = {};
-                const Rk = kk.attributes.length;
-                for (let nk = 0; Rk > nk; nk++) {
-                  const mk = kk.attributes[nk];
-                  Am(pk, mk.name) || (Ck[mk.name] = zm(Gk, pk, Cm(mk.name), mk.value, kk, Zk))
+                }(VV, kV, iV), wV = function(VV) {
+                  if (VV instanceof HTMLFormElement) return "form";
+                  const GV = oG(VV.tagName);
+                  return JG.test(GV) ? "div" : GV
+                }(VV), oV = new Set;
+                let OV = {};
+                const tV = VV.attributes.length;
+                for (let LV = 0; tV > LV; LV++) {
+                  const GV = VV.attributes[LV];
+                  nG(wV, GV.name) || (OV[GV.name] = HG(FV, wV, oG(GV.name), GV.value, VV, dV))
                 }
-                if ("link" === pk && ck && !lk && ym(Ck.rel)) {
-                  let mk = kk.sheet;
-                  if (!mk) {
-                    const Qk = function(kk) {
-                      return kk.href
-                    }(kk);
-                    Qk && (mk = kG(Gk, Qk), !mk && Qk.includes(".css")) && (mk = kG(Gk, window.location.origin + "/" + Qk.replace(window.location.href, "")))
+                if ("link" === wV && lV && !YV && xG(OV.rel)) {
+                  let GV = VV.sheet;
+                  if (!GV) {
+                    const kV = function(VV) {
+                      return VV.href
+                    }(VV);
+                    kV && (GV = hG(FV, kV), !GV && kV.includes(".css")) && (GV = hG(FV, window.location.origin + "/" + kV.replace(window.location.href, "")))
                   }
-                  let Qk = null;
-                  mk && (km(mk) ? Ek > 0 && (Bk.push(kk), Nk += 1) : Qk = Mm(mk)), Qk && (delete Ck.rel, delete Ck.href, Ck._cssText = Qk)
+                  let kV = null;
+                  GV && (QV(GV) ? JV > 0 && (vV.push(VV), SV += 1) : kV = XG(GV)), kV && (delete OV.rel, delete OV.href, OV._cssText = kV)
                 }
-                var Pk;
-                if ("style" === pk && kk.sheet && !(kk.innerText || Tk.textContent(kk) || "").trim().length) {
-                  const mk = rk((() => Mm(kk.sheet)));
-                  mk && (Ck._cssText = mk)
+                var qV;
+                if ("style" === wV && VV.sheet && !(VV.innerText || pV.textContent(VV) || "").trim().length) {
+                  const GV = bV((() => XG(VV.sheet)));
+                  GV && (OV._cssText = GV)
                 }
-                if ("input" === pk || "textarea" === pk || "select" === pk) {
-                  const mk = kk.value,
-                    Gk = kk.checked;
-                  "radio" !== Ck.type && "checkbox" !== Ck.type && "submit" !== Ck.type && "button" !== Ck.type && mk ? Ck.value = qm({
-                    element: kk,
-                    type: Lm(kk),
-                    tagName: pk,
-                    value: mk,
-                    maskInputOptions: xk,
-                    maskInputFn: Hk
-                  }) : Gk && (Ck.checked = Gk)
+                if ("input" === wV || "textarea" === wV || "select" === wV) {
+                  const GV = VV.value,
+                    FV = VV.checked;
+                  "radio" !== OV.type && "checkbox" !== OV.type && "submit" !== OV.type && "button" !== OV.type && GV ? OV.value = wG({
+                    element: VV,
+                    type: AG(VV),
+                    tagName: wV,
+                    value: GV,
+                    maskInputOptions: fV,
+                    maskInputFn: KV
+                  }) : FV && (OV.checked = FV)
                 }
-                if ("option" === pk && (kk.selected && !xk.select ? Ck.selected = !0 : delete Ck.selected), "dialog" === pk && kk.open) {
+                if ("option" === wV && (VV.selected && !fV.select ? OV.selected = !0 : delete OV.selected), "dialog" === wV && VV.open) {
                   try {
-                    Ck.rr_open_mode = kk.matches("dialog:modal") ? "modal" : "non-modal"
-                  } catch (kk) {
-                    Ck.rr_open_mode = "modal", Ck.ph_rr_could_not_detect_modal = !0
+                    OV.rr_open_mode = VV.matches("dialog:modal") ? "modal" : "non-modal"
+                  } catch (VV) {
+                    OV.rr_open_mode = "modal", OV.ph_rr_could_not_detect_modal = !0
                   }
-                  qk.add("rr_open_mode")
+                  oV.add("rr_open_mode")
                 }
-                if ("canvas" === pk && Mk && !(null == ek ? void 0 : ek())) try {
-                  if ("2d" === kk.__context)(function(kk) {
-                    const mk = kk.getContext("2d");
-                    if (!mk) return !0;
-                    for (let Gk = 0; kk.width > Gk; Gk += 50)
-                      for (let Qk = 0; kk.height > Qk; Qk += 50) {
-                        const hk = mk.getImageData,
-                          ck = Pm in hk ? hk[Pm] : hk;
-                        let xk;
+                if ("canvas" === wV && MV && !(null == jV ? void 0 : jV())) try {
+                  if ("2d" === VV.__context)(function(VV) {
+                    const GV = VV.getContext("2d");
+                    if (!GV) return !0;
+                    for (let FV = 0; VV.width > FV; FV += 50)
+                      for (let kV = 0; VV.height > kV; kV += 50) {
+                        const iV = GV.getImageData,
+                          lV = qG in iV ? iV[qG] : iV;
+                        let fV;
                         try {
-                          xk = ck.call(mk, Gk, Qk, Math.min(50, kk.width - Gk), Math.min(50, kk.height - Qk))
-                        } catch (kk) {
+                          fV = lV.call(GV, FV, kV, Math.min(50, VV.width - FV), Math.min(50, VV.height - kV))
+                        } catch (VV) {
                           return !1
                         }
-                        if (new Uint32Array(xk.data.buffer).some((kk => 0 !== kk))) return !1
+                        if (new Uint32Array(fV.data.buffer).some((VV => 0 !== VV))) return !1
                       }
                     return !0
-                  })(kk) || (Ck.rr_dataURL = kk.toDataURL(Zk.type, Zk.quality));
-                  else if (!("__context" in kk)) {
-                    const mk = kk.toDataURL(Zk.type, Zk.quality),
-                      Qk = Gk.createElement("canvas");
-                    Qk.width = kk.width, Qk.height = kk.height, mk !== Qk.toDataURL(Zk.type, Zk.quality) && (Ck.rr_dataURL = mk)
+                  })(VV) || (OV.rr_dataURL = VV.toDataURL(dV.type, dV.quality));
+                  else if (!("__context" in VV)) {
+                    const GV = VV.toDataURL(dV.type, dV.quality),
+                      kV = FV.createElement("canvas");
+                    kV.width = VV.width, kV.height = VV.height, GV !== kV.toDataURL(dV.type, dV.quality) && (OV.rr_dataURL = GV)
                   }
-                } catch (kk) {
-                  "SecurityError" === (null == (Pk = kk) ? void 0 : Pk.name) ? Km || (Km = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", Pk)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", Pk)
+                } catch (VV) {
+                  "SecurityError" === (null == (qV = VV) ? void 0 : qV.name) ? uG || (uG = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", qV)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", qV)
                 }
-                let Lk, ik = !1;
-                if ("img" === pk && jk) {
-                  Dm || (Dm = Gk.createElement("canvas"), am = Dm.getContext("2d"));
-                  const mk = kk,
-                    Qk = mk.currentSrc || mk.getAttribute("src") || "<unknown-src>",
-                    hk = mk.crossOrigin,
-                    ck = (mk, Gk) => ik ? Rm({
-                      element: kk,
-                      name: mk,
-                      value: Gk,
-                      maskAllElementAttributes: Jk,
-                      maskAttributeFn: dk
-                    }) : Gk,
-                    xk = () => {
-                      rm(mk, "load", xk);
+                let AV, TV = !1;
+                if ("img" === wV && XV) {
+                  mG || (mG = FV.createElement("canvas"), DG = mG.getContext("2d"));
+                  const GV = VV,
+                    kV = GV.currentSrc || GV.getAttribute("src") || "<unknown-src>",
+                    iV = GV.crossOrigin,
+                    lV = (GV, FV) => TV ? tG({
+                      element: VV,
+                      name: GV,
+                      value: FV,
+                      maskAllElementAttributes: yV,
+                      maskAttributeFn: IV
+                    }) : FV,
+                    fV = () => {
+                      zG(GV, "load", fV);
                       try {
-                        Dm.width = mk.naturalWidth, Dm.height = mk.naturalHeight, am.drawImage(mk, 0, 0);
-                        const kk = Dm.toDataURL(Zk.type, Zk.quality);
-                        Ck.rr_dataURL = ck("rr_dataURL", kk)
-                      } catch (kk) {
-                        if ("anonymous" !== mk.crossOrigin) return mk.crossOrigin = "anonymous", void(mk.complete && 0 !== mk.naturalWidth ? xk() : mk.addEventListener("load", xk));
-                        console.warn(`Cannot inline img src=${Qk}! Error: ${kk}`)
+                        mG.width = GV.naturalWidth, mG.height = GV.naturalHeight, DG.drawImage(GV, 0, 0);
+                        const VV = mG.toDataURL(dV.type, dV.quality);
+                        OV.rr_dataURL = lV("rr_dataURL", VV)
+                      } catch (VV) {
+                        if ("anonymous" !== GV.crossOrigin) return GV.crossOrigin = "anonymous", void(GV.complete && 0 !== GV.naturalWidth ? fV() : GV.addEventListener("load", fV));
+                        console.warn(`Cannot inline img src=${kV}! Error: ${VV}`)
                       }
-                      "anonymous" === mk.crossOrigin && (hk ? Ck.crossOrigin = ck("crossOrigin", hk) : mk.removeAttribute("crossorigin"))
+                      "anonymous" === GV.crossOrigin && (iV ? OV.crossOrigin = lV("crossOrigin", iV) : GV.removeAttribute("crossorigin"))
                     };
-                  mk.complete && 0 !== mk.naturalWidth ? xk() : mk.addEventListener("load", xk)
+                  GV.complete && 0 !== GV.naturalWidth ? fV() : GV.addEventListener("load", fV)
                 }
-                if ("audio" === pk || "video" === pk) {
-                  const mk = Ck;
-                  mk.rr_mediaState = kk.paused ? "paused" : "played", qk.add("rr_mediaState"), mk.rr_mediaCurrentTime = kk.currentTime, mk.rr_mediaPlaybackRate = kk.playbackRate, mk.rr_mediaMuted = kk.muted, mk.rr_mediaLoop = kk.loop, mk.rr_mediaVolume = kk.volume
+                if ("audio" === wV || "video" === wV) {
+                  const GV = OV;
+                  GV.rr_mediaState = VV.paused ? "paused" : "played", oV.add("rr_mediaState"), GV.rr_mediaCurrentTime = VV.currentTime, GV.rr_mediaPlaybackRate = VV.playbackRate, GV.rr_mediaMuted = VV.muted, GV.rr_mediaLoop = VV.loop, GV.rr_mediaVolume = VV.volume
                 }
-                if (Uk || (kk.scrollLeft && (Ck.rr_scrollLeft = kk.scrollLeft), kk.scrollTop && (Ck.rr_scrollTop = kk.scrollTop)), lk) {
-                  var Ik, vk, Sk;
+                if (eV || (VV.scrollLeft && (OV.rr_scrollLeft = VV.scrollLeft), VV.scrollTop && (OV.rr_scrollTop = VV.scrollTop)), YV) {
+                  var cV, aV, BV;
                   const {
-                    width: mk,
-                    height: Qk,
-                    left: hk,
-                    top: ck
-                  } = kk.getBoundingClientRect(), xk = null === (Ik = Gk.defaultView) || void 0 === Ik ? void 0 : Ik.getComputedStyle(kk);
-                  Ck = {
-                    class: Ck.class,
-                    rr_width: `${mk}px`,
-                    rr_height: `${Qk}px`,
-                    rr_left: `${Math.floor(hk+((null===(vk=Gk.defaultView)||void 0===vk?void 0:vk.scrollX)||0))}px`,
-                    rr_top: `${Math.floor(ck+((null===(Sk=Gk.defaultView)||void 0===Sk?void 0:Sk.scrollY)||0))}px`
-                  }, qk.add("rr_width"), qk.add("rr_height"), qk.add("rr_left"), qk.add("rr_top"), xk && (Ck.rr_position = xk.position || "static", qk.add("rr_position"), xk.transform && "none" !== xk.transform && (Ck.rr_transform = xk.transform, qk.add("rr_transform")), xk.display && xk.display.startsWith("inline") && (Ck.rr_display = xk.display, qk.add("rr_display")))
+                    width: GV,
+                    height: kV,
+                    left: iV,
+                    top: lV
+                  } = VV.getBoundingClientRect(), fV = null === (cV = FV.defaultView) || void 0 === cV ? void 0 : cV.getComputedStyle(VV);
+                  OV = {
+                    class: OV.class,
+                    rr_width: `${GV}px`,
+                    rr_height: `${kV}px`,
+                    rr_left: `${Math.floor(iV+((null===(aV=FV.defaultView)||void 0===aV?void 0:aV.scrollX)||0))}px`,
+                    rr_top: `${Math.floor(lV+((null===(BV=FV.defaultView)||void 0===BV?void 0:BV.scrollY)||0))}px`
+                  }, oV.add("rr_width"), oV.add("rr_height"), oV.add("rr_left"), oV.add("rr_top"), fV && (OV.rr_position = fV.position || "static", oV.add("rr_position"), fV.transform && "none" !== fV.transform && (OV.rr_transform = fV.transform, oV.add("rr_transform")), fV.display && fV.display.startsWith("inline") && (OV.rr_display = fV.display, oV.add("rr_display")))
                 }
-                if ("iframe" !== pk || Xk(Ck.src) || (kk.contentDocument || (Ck.rr_src = Ck.src), delete Ck.src), Jk || dk)
-                  for (const [nk, Tk] of Object.entries(Ck)) "string" != typeof Tk && null !== Tk || (Ck[nk] = Rm({
-                    element: kk,
-                    name: nk,
-                    value: Tk,
-                    maskAllElementAttributes: Jk,
-                    maskAttributeFn: dk,
-                    isGenerated: qk.has(nk)
+                if ("iframe" !== wV || RV(OV.src) || (VV.contentDocument || (OV.rr_src = OV.src), delete OV.src), yV || IV)
+                  for (const [LV, pV] of Object.entries(OV)) "string" != typeof pV && null !== pV || (OV[LV] = tG({
+                    element: VV,
+                    name: LV,
+                    value: pV,
+                    maskAllElementAttributes: yV,
+                    maskAttributeFn: IV,
+                    isGenerated: oV.has(LV)
                   }));
-                ik = !0;
+                TV = !0;
                 try {
-                  customElements.get(pk) && (Lk = !0)
-                } catch (kk) {}
+                  customElements.get(wV) && (AV = !0)
+                } catch (VV) {}
                 return {
-                  type: nk.Element,
-                  tagName: pk,
-                  attributes: Ck,
+                  type: LV.Element,
+                  tagName: wV,
+                  attributes: OV,
                   childNodes: [],
-                  isSVG: (uk = kk, Boolean("svg" === uk.tagName || uk.ownerSVGElement) || void 0),
-                  needBlock: lk,
-                  rootId: gk,
-                  isCustom: Lk
+                  isSVG: (mV = VV, Boolean("svg" === mV.tagName || mV.ownerSVGElement) || void 0),
+                  needBlock: YV,
+                  rootId: gV,
+                  isCustom: AV
                 };
-                var uk
-              }(kk, {
-                doc: Gk,
-                blockClass: hk,
-                blockSelector: ck,
-                inlineStylesheet: Hk,
-                maskInputOptions: Jk,
-                maskInputFn: Zk,
-                maskAllElementAttributes: jk,
-                maskAttributeFn: Mk,
-                dataURLOptions: ek,
-                inlineImages: Xk,
-                recordCanvas: Uk,
-                canvasMaskingConfigured: gk,
-                keepIframeSrcFn: lk,
-                newlyAddedElement: pk,
-                rootId: qk
+                var mV
+              }(VV, {
+                doc: FV,
+                blockClass: iV,
+                blockSelector: lV,
+                inlineStylesheet: KV,
+                maskInputOptions: yV,
+                maskInputFn: dV,
+                maskAllElementAttributes: XV,
+                maskAttributeFn: MV,
+                dataURLOptions: jV,
+                inlineImages: RV,
+                recordCanvas: eV,
+                canvasMaskingConfigured: gV,
+                keepIframeSrcFn: YV,
+                newlyAddedElement: wV,
+                rootId: oV
               });
-            case kk.TEXT_NODE:
-              return function(kk, mk) {
+            case VV.TEXT_NODE:
+              return function(VV, GV) {
                 const {
-                  needsMask: Gk,
-                  maskTextFn: Qk,
-                  rootId: hk
-                } = mk, ck = Tk.parentNode(kk), xk = ck && ck.tagName;
-                let Hk = Tk.textContent(kk);
-                const Jk = "STYLE" === xk || void 0,
-                  dk = "SCRIPT" === xk || void 0;
-                if (Jk && Hk) {
+                  needsMask: FV,
+                  maskTextFn: kV,
+                  rootId: iV
+                } = GV, lV = pV.parentNode(VV), fV = lV && lV.tagName;
+                let KV = pV.textContent(VV);
+                const yV = "STYLE" === fV || void 0,
+                  IV = "SCRIPT" === fV || void 0;
+                if (yV && KV) {
                   try {
-                    var Zk;
-                    if (kk.nextSibling || kk.previousSibling);
-                    else if (km(ck.sheet));
-                    else if (null === (Zk = ck.sheet) || void 0 === Zk ? void 0 : Zk.cssRules) {
-                      const kk = Mm(ck.sheet);
-                      kk && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(kk) && (Hk = kk)
+                    var dV;
+                    if (VV.nextSibling || VV.previousSibling);
+                    else if (QV(lV.sheet));
+                    else if (null === (dV = lV.sheet) || void 0 === dV ? void 0 : dV.cssRules) {
+                      const VV = XG(lV.sheet);
+                      VV && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(VV) && (KV = VV)
                     }
-                  } catch (mk) {
-                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${mk}`, kk)
+                  } catch (GV) {
+                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${GV}`, VV)
                   }
-                  Hk = um(Hk, Wm(mk.doc))
+                  KV = BG(KV, SG(GV.doc))
                 }
-                return dk && (Hk = "SCRIPT_PLACEHOLDER"), !Jk && !dk && Hk && Gk && (Hk = Qk ? Qk(Hk, Tk.parentElement(kk)) : Hk.replace(/[\S]/g, "*")), {
-                  type: nk.Text,
-                  textContent: Hk || "",
-                  isStyle: Jk,
-                  rootId: hk
+                return IV && (KV = "SCRIPT_PLACEHOLDER"), !yV && !IV && KV && FV && (KV = kV ? kV(KV, pV.parentElement(VV)) : KV.replace(/[\S]/g, "*")), {
+                  type: LV.Text,
+                  textContent: KV || "",
+                  isStyle: yV,
+                  rootId: iV
                 }
-              }(kk, {
-                doc: Gk,
-                needsMask: xk,
-                maskTextFn: dk,
-                rootId: qk
+              }(VV, {
+                doc: FV,
+                needsMask: fV,
+                maskTextFn: IV,
+                rootId: oV
               });
-            case kk.CDATA_SECTION_NODE:
+            case VV.CDATA_SECTION_NODE:
               return {
-                type: nk.CDATA, textContent: "", rootId: qk
+                type: LV.CDATA, textContent: "", rootId: oV
               };
-            case kk.COMMENT_NODE:
+            case VV.COMMENT_NODE:
               return {
-                type: nk.Comment, textContent: Tk.textContent(kk) || "", rootId: qk
+                type: LV.Comment, textContent: pV.textContent(VV) || "", rootId: oV
               };
             default:
               return !1
           }
-        }(kk, {
-          doc: Gk,
-          mirror: Qk,
-          blockClass: hk,
-          blockSelector: ck,
-          needsMask: ak,
-          inlineStylesheet: dk,
-          maskInputOptions: Zk,
-          maskTextFn: jk,
-          maskInputFn: Mk,
-          maskAllElementAttributes: ek,
-          maskAttributeFn: Xk,
-          dataURLOptions: gk,
-          inlineImages: lk,
-          recordCanvas: pk,
-          canvasMaskingConfigured: qk,
-          keepIframeSrcFn: vk,
-          newlyAddedElement: Sk
+        }(VV, {
+          doc: FV,
+          mirror: kV,
+          blockClass: iV,
+          blockSelector: lV,
+          needsMask: CV,
+          inlineStylesheet: IV,
+          maskInputOptions: dV,
+          maskTextFn: XV,
+          maskInputFn: MV,
+          maskAllElementAttributes: jV,
+          maskAttributeFn: RV,
+          dataURLOptions: gV,
+          inlineImages: YV,
+          recordCanvas: wV,
+          canvasMaskingConfigured: oV,
+          keepIframeSrcFn: aV,
+          newlyAddedElement: BV
         });
-        if (!Yk) return console.warn(kk, "not serialized"), null;
-        let Ok;
-        Ok = Qk.hasNode(kk) ? Qk.getId(kk) : function(kk, mk) {
-          if (mk.comment && kk.type === nk.Comment) return !0;
-          if (kk.type === nk.Element) {
-            if (mk.script && ("script" === kk.tagName || "link" === kk.tagName && ("preload" === kk.attributes.rel && "script" === kk.attributes.as || "modulepreload" === kk.attributes.rel) || "link" === kk.tagName && "prefetch" === kk.attributes.rel && "string" == typeof kk.attributes.href && "js" === function(kk) {
-                var mk;
-                let Gk;
+        if (!EV) return console.warn(VV, "not serialized"), null;
+        let uV;
+        uV = kV.hasNode(VV) ? kV.getId(VV) : function(VV, GV) {
+          if (GV.comment && VV.type === LV.Comment) return !0;
+          if (VV.type === LV.Element) {
+            if (GV.script && ("script" === VV.tagName || "link" === VV.tagName && ("preload" === VV.attributes.rel && "script" === VV.attributes.as || "modulepreload" === VV.attributes.rel) || "link" === VV.tagName && "prefetch" === VV.attributes.rel && "string" == typeof VV.attributes.href && "js" === function(VV) {
+                var GV;
+                let FV;
                 try {
-                  Gk = new URL(kk, window.location.href)
-                } catch (kk) {
+                  FV = new URL(VV, window.location.href)
+                } catch (VV) {
                   return null
                 }
-                const Qk = Gk.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-                return null !== (mk = null == Qk ? void 0 : Qk[1]) && void 0 !== mk ? mk : null
-              }(kk.attributes.href))) return !0;
-            if (mk.headFavicon && ("link" === kk.tagName && "shortcut icon" === kk.attributes.rel || "meta" === kk.tagName && (mG(kk.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === mG(kk.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(mG(kk.attributes.rel))))) return !0;
-            if ("meta" === kk.tagName) {
-              if (mk.headMetaDescKeywords && mG(kk.attributes.name).match(/^description|keywords$/)) return !0;
-              if (mk.headMetaSocial && (mG(kk.attributes.property).match(/^(og|twitter|fb):/) || mG(kk.attributes.name).match(/^(og|twitter):/) || "pinterest" === mG(kk.attributes.name))) return !0;
-              if (mk.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(mG(kk.attributes.name))) return !0;
-              if (mk.headMetaHttpEquiv && void 0 !== kk.attributes["http-equiv"]) return !0;
-              if (mk.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(mG(kk.attributes.name)) || mG(kk.attributes.property).match(/^article:/) || mG(kk.attributes.property).match(/^product:/))) return !0;
-              if (mk.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(mG(kk.attributes.name))) return !0
+                const kV = FV.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+                return null !== (GV = null == kV ? void 0 : kV[1]) && void 0 !== GV ? GV : null
+              }(VV.attributes.href))) return !0;
+            if (GV.headFavicon && ("link" === VV.tagName && "shortcut icon" === VV.attributes.rel || "meta" === VV.tagName && (QG(VV.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === QG(VV.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(QG(VV.attributes.rel))))) return !0;
+            if ("meta" === VV.tagName) {
+              if (GV.headMetaDescKeywords && QG(VV.attributes.name).match(/^description|keywords$/)) return !0;
+              if (GV.headMetaSocial && (QG(VV.attributes.property).match(/^(og|twitter|fb):/) || QG(VV.attributes.name).match(/^(og|twitter):/) || "pinterest" === QG(VV.attributes.name))) return !0;
+              if (GV.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(QG(VV.attributes.name))) return !0;
+              if (GV.headMetaHttpEquiv && void 0 !== VV.attributes["http-equiv"]) return !0;
+              if (GV.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(QG(VV.attributes.name)) || QG(VV.attributes.property).match(/^article:/) || QG(VV.attributes.property).match(/^product:/))) return !0;
+              if (GV.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(QG(VV.attributes.name))) return !0
             }
           }
           return !1
-        }(Yk, Uk) || !wk && Yk.type === nk.Text && !Yk.isStyle && !Yk.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Om();
-        const bk = Object.assign(Yk, {
-          id: Ok
+        }(EV, eV) || !UV && EV.type === LV.Text && !EV.isStyle && !EV.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : EG();
+        const ZV = Object.assign(EV, {
+          id: uV
         });
-        if (Qk.add(kk, bk), -2 === Ok) return null;
-        Ck && Ck(kk);
-        let tk = !Jk;
-        if (bk.type === nk.Element) {
-          tk = tk && !bk.needBlock, delete bk.needBlock;
-          const mk = Tk.shadowRoot(kk);
-          mk && Jm(mk) && (bk.isShadowHost = !0)
+        if (kV.add(VV, ZV), -2 === uV) return null;
+        OV && OV(VV);
+        let WV = !yV;
+        if (ZV.type === LV.Element) {
+          WV = WV && !ZV.needBlock, delete ZV.needBlock;
+          const GV = pV.shadowRoot(VV);
+          GV && KG(GV) && (ZV.isShadowHost = !0)
         }
-        if ((bk.type === nk.Document || bk.type === nk.Element) && tk) {
-          Uk.headWhitespace && bk.type === nk.Element && "head" === bk.tagName && (wk = !1);
-          const mk = {
-            doc: Gk,
-            mirror: Qk,
-            blockClass: hk,
-            blockSelector: ck,
-            needsMask: ak,
-            maskTextClass: xk,
-            maskTextSelector: Hk,
-            skipChild: Jk,
-            inlineStylesheet: dk,
-            maskInputOptions: Zk,
-            maskTextFn: jk,
-            maskInputFn: Mk,
-            maskAllElementAttributes: ek,
-            maskAttributeFn: Xk,
-            slimDOMOptions: Uk,
-            dataURLOptions: gk,
-            inlineImages: lk,
-            recordCanvas: pk,
-            canvasMaskingConfigured: qk,
-            preserveWhiteSpace: wk,
-            onSerialize: Ck,
-            onIframeLoad: Rk,
-            iframeLoadTimeout: Pk,
-            onIframeListenerRegistered: Lk,
-            onStylesheetLoad: ik,
-            stylesheetLoadTimeout: Ik,
-            keepIframeSrcFn: vk,
-            depth: uk + 1,
-            maxDepth: Dk
+        if ((ZV.type === LV.Document || ZV.type === LV.Element) && WV) {
+          eV.headWhitespace && ZV.type === LV.Element && "head" === ZV.tagName && (UV = !1);
+          const GV = {
+            doc: FV,
+            mirror: kV,
+            blockClass: iV,
+            blockSelector: lV,
+            needsMask: CV,
+            maskTextClass: fV,
+            maskTextSelector: KV,
+            skipChild: yV,
+            inlineStylesheet: IV,
+            maskInputOptions: dV,
+            maskTextFn: XV,
+            maskInputFn: MV,
+            maskAllElementAttributes: jV,
+            maskAttributeFn: RV,
+            slimDOMOptions: eV,
+            dataURLOptions: gV,
+            inlineImages: YV,
+            recordCanvas: wV,
+            canvasMaskingConfigured: oV,
+            preserveWhiteSpace: UV,
+            onSerialize: OV,
+            onIframeLoad: tV,
+            iframeLoadTimeout: qV,
+            onIframeListenerRegistered: AV,
+            onStylesheetLoad: TV,
+            stylesheetLoadTimeout: cV,
+            keepIframeSrcFn: aV,
+            depth: mV + 1,
+            maxDepth: DV
           };
-          if (bk.type === nk.Element && "textarea" === bk.tagName && void 0 !== bk.attributes.value);
+          if (ZV.type === LV.Element && "textarea" === ZV.tagName && void 0 !== ZV.attributes.value);
           else
-            for (const Gk of Array.from(Tk.childNodes(kk))) {
-              const kk = hG(Gk, mk);
-              kk && bk.childNodes.push(kk)
+            for (const FV of Array.from(pV.childNodes(VV))) {
+              const VV = FF(FV, GV);
+              VV && ZV.childNodes.push(VV)
             }
-          let Sk = null;
-          if (xm(kk) && (Sk = Tk.shadowRoot(kk)))
-            for (const kk of Array.from(Tk.childNodes(Sk))) {
-              const Gk = hG(kk, mk);
-              Gk && (Jm(Sk) && (Gk.isShadow = !0), bk.childNodes.push(Gk))
+          let BV = null;
+          if (lG(VV) && (BV = pV.shadowRoot(VV)))
+            for (const VV of Array.from(pV.childNodes(BV))) {
+              const FV = FF(VV, GV);
+              FV && (KG(BV) && (FV.isShadow = !0), ZV.childNodes.push(FV))
             }
         }
-        const Wk = Tk.parentNode(kk);
-        if (Wk && Hm(Wk) && Jm(Wk) && (bk.isShadow = !0), bk.type === nk.Element && "iframe" === bk.tagName) {
-          const mk = function(kk, mk, Gk) {
-            const Qk = () => {},
-              hk = kk.contentWindow;
-            if (!hk) return Qk;
-            let ck;
+        const PV = pV.parentNode(VV);
+        if (PV && fG(PV) && KG(PV) && (ZV.isShadow = !0), ZV.type === LV.Element && "iframe" === ZV.tagName) {
+          const GV = function(VV, GV, FV) {
+            const kV = () => {},
+              iV = VV.contentWindow;
+            if (!iV) return kV;
+            let lV;
             try {
-              ck = hk.document.readyState
-            } catch (kk) {
-              return Qk
+              lV = iV.document.readyState
+            } catch (VV) {
+              return kV
             }
-            const xk = () => mk();
-            if ("complete" !== ck) {
-              let Qk = !1,
-                hk = null;
-              const ck = () => {
-                  Qk || (Qk = !0, null !== hk && (clearTimeout(hk), hk = null), rm(kk, "load", Hk), kk.addEventListener("load", xk), mk())
+            const fV = () => GV();
+            if ("complete" !== lV) {
+              let kV = !1,
+                iV = null;
+              const lV = () => {
+                  kV || (kV = !0, null !== iV && (clearTimeout(iV), iV = null), zG(VV, "load", KV), VV.addEventListener("load", fV), GV())
                 },
-                Hk = () => ck();
-              return hk = setTimeout(ck, Gk), kk.addEventListener("load", Hk), () => {
-                null !== hk && (clearTimeout(hk), hk = null), Qk ? rm(kk, "load", xk) : (Qk = !0, rm(kk, "load", Hk))
+                KV = () => lV();
+              return iV = setTimeout(lV, FV), VV.addEventListener("load", KV), () => {
+                null !== iV && (clearTimeout(iV), iV = null), kV ? zG(VV, "load", fV) : (kV = !0, zG(VV, "load", KV))
               }
             }
-            const Hk = "about:blank";
-            let Jk;
+            const KV = "about:blank";
+            let yV;
             try {
-              Jk = hk.location.href
-            } catch (kk) {
-              return Qk
+              yV = iV.location.href
+            } catch (VV) {
+              return kV
             }
-            if (Jk !== Hk || kk.src === Hk || "" === kk.src) {
-              const Gk = setTimeout(mk, 0);
-              return kk.addEventListener("load", xk), () => {
-                clearTimeout(Gk), rm(kk, "load", xk)
+            if (yV !== KV || VV.src === KV || "" === VV.src) {
+              const FV = setTimeout(GV, 0);
+              return VV.addEventListener("load", fV), () => {
+                clearTimeout(FV), zG(VV, "load", fV)
               }
             }
-            return kk.addEventListener("load", xk), () => {
-              rm(kk, "load", xk)
+            return VV.addEventListener("load", fV), () => {
+              zG(VV, "load", fV)
             }
-          }(kk, (() => {
-            const mk = kk.contentDocument;
-            if (mk && Rk) {
-              const Gk = hG(mk, {
-                doc: mk,
-                mirror: Qk,
-                blockClass: hk,
-                blockSelector: ck,
-                needsMask: ak,
-                maskTextClass: xk,
-                maskTextSelector: Hk,
+          }(VV, (() => {
+            const GV = VV.contentDocument;
+            if (GV && tV) {
+              const FV = FF(GV, {
+                doc: GV,
+                mirror: kV,
+                blockClass: iV,
+                blockSelector: lV,
+                needsMask: CV,
+                maskTextClass: fV,
+                maskTextSelector: KV,
                 skipChild: !1,
-                inlineStylesheet: dk,
-                maskInputOptions: Zk,
-                maskTextFn: jk,
-                maskInputFn: Mk,
-                maskAllElementAttributes: ek,
-                maskAttributeFn: Xk,
-                slimDOMOptions: Uk,
-                dataURLOptions: gk,
-                inlineImages: lk,
-                recordCanvas: pk,
-                canvasMaskingConfigured: qk,
-                preserveWhiteSpace: wk,
-                onSerialize: Ck,
-                onIframeLoad: Rk,
-                iframeLoadTimeout: Pk,
-                onIframeListenerRegistered: Lk,
-                onStylesheetLoad: ik,
-                stylesheetLoadTimeout: Ik,
-                keepIframeSrcFn: vk,
-                depth: uk + 1,
-                maxDepth: Dk
+                inlineStylesheet: IV,
+                maskInputOptions: dV,
+                maskTextFn: XV,
+                maskInputFn: MV,
+                maskAllElementAttributes: jV,
+                maskAttributeFn: RV,
+                slimDOMOptions: eV,
+                dataURLOptions: gV,
+                inlineImages: YV,
+                recordCanvas: wV,
+                canvasMaskingConfigured: oV,
+                preserveWhiteSpace: UV,
+                onSerialize: OV,
+                onIframeLoad: tV,
+                iframeLoadTimeout: qV,
+                onIframeListenerRegistered: AV,
+                onStylesheetLoad: TV,
+                stylesheetLoadTimeout: cV,
+                keepIframeSrcFn: aV,
+                depth: mV + 1,
+                maxDepth: DV
               });
-              Gk && Rk(kk, Gk)
+              FV && tV(VV, FV)
             }
-          }), Pk);
-          null == Lk || Lk(kk, mk)
+          }), qV);
+          null == AV || AV(VV, GV)
         }
-        return bk.type === nk.Element && "link" === bk.tagName && ym(bk.attributes.rel) && function(mk, Jk, nk) {
-          if (sm.has(mk)) return;
-          let Lk;
+        return ZV.type === LV.Element && "link" === ZV.tagName && xG(ZV.attributes.rel) && function(GV, yV, LV) {
+          if (bG.has(GV)) return;
+          let AV;
           try {
-            Lk = mk.sheet
-          } catch (kk) {
+            AV = GV.sheet
+          } catch (VV) {
             return
           }
-          if (Lk) return;
-          const Tk = new AbortController;
-          let Sk = !1;
-          const Ek = () => {
-              if (!Sk) {
-                Sk = !0;
+          if (AV) return;
+          const pV = new AbortController;
+          let BV = !1;
+          const JV = () => {
+              if (!BV) {
+                BV = !0;
                 try {
                   (() => {
-                    if (ik) {
-                      const mk = hG(kk, {
-                        doc: Gk,
-                        mirror: Qk,
-                        blockClass: hk,
-                        blockSelector: ck,
-                        needsMask: ak,
-                        maskTextClass: xk,
-                        maskTextSelector: Hk,
+                    if (TV) {
+                      const GV = FF(VV, {
+                        doc: FV,
+                        mirror: kV,
+                        blockClass: iV,
+                        blockSelector: lV,
+                        needsMask: CV,
+                        maskTextClass: fV,
+                        maskTextSelector: KV,
                         skipChild: !1,
-                        inlineStylesheet: dk,
-                        maskInputOptions: Zk,
-                        maskTextFn: jk,
-                        maskInputFn: Mk,
-                        maskAllElementAttributes: ek,
-                        maskAttributeFn: Xk,
-                        slimDOMOptions: Uk,
-                        dataURLOptions: gk,
-                        inlineImages: lk,
-                        recordCanvas: pk,
-                        canvasMaskingConfigured: qk,
-                        preserveWhiteSpace: wk,
-                        onSerialize: Ck,
-                        onIframeLoad: Rk,
-                        iframeLoadTimeout: Pk,
-                        onStylesheetLoad: ik,
-                        stylesheetLoadTimeout: Ik,
-                        keepIframeSrcFn: vk,
-                        depth: uk,
-                        maxDepth: Dk
+                        inlineStylesheet: IV,
+                        maskInputOptions: dV,
+                        maskTextFn: XV,
+                        maskInputFn: MV,
+                        maskAllElementAttributes: jV,
+                        maskAttributeFn: RV,
+                        slimDOMOptions: eV,
+                        dataURLOptions: gV,
+                        inlineImages: YV,
+                        recordCanvas: wV,
+                        canvasMaskingConfigured: oV,
+                        preserveWhiteSpace: UV,
+                        onSerialize: OV,
+                        onIframeLoad: tV,
+                        iframeLoadTimeout: qV,
+                        onStylesheetLoad: TV,
+                        stylesheetLoadTimeout: cV,
+                        keepIframeSrcFn: aV,
+                        depth: mV,
+                        maxDepth: DV
                       });
-                      mk && ik(kk, mk)
+                      GV && TV(VV, GV)
                     }
                   })()
                 } finally {
-                  sm.delete(mk), Tk.abort()
+                  bG.delete(GV), pV.abort()
                 }
               }
             },
-            Yk = setTimeout(Ek, nk);
-          Tk.signal.addEventListener("abort", (() => clearTimeout(Yk)), {
+            EV = setTimeout(JV, LV);
+          pV.signal.addEventListener("abort", (() => clearTimeout(EV)), {
             once: !0
-          }), mk.addEventListener("load", Ek, {
-            signal: Tk.signal,
+          }), GV.addEventListener("load", JV, {
+            signal: pV.signal,
             once: !0
-          }), sm.set(mk, Tk)
-        }(kk, 0, Ik), bk
+          }), bG.set(GV, pV)
+        }(VV, 0, cV), ZV
       }
 
-      function cG(kk) {
-        return !0 === kk || "all" === kk ? {
+      function kF(VV) {
+        return !0 === VV || "all" === VV ? {
           script: !0,
           comment: !0,
           headFavicon: !0,
@@ -1336,38 +1336,38 @@ export const modules = {
           headMetaRobots: !0,
           headMetaHttpEquiv: !0,
           headMetaVerification: !0,
-          headMetaAuthorship: "all" === kk,
-          headMetaDescKeywords: "all" === kk,
-          headTitleMutations: "all" === kk
-        } : !1 === kk ? {} : kk
+          headMetaAuthorship: "all" === VV,
+          headMetaDescKeywords: "all" === VV,
+          headTitleMutations: "all" === VV
+        } : !1 === VV ? {} : VV
       }
-      var xG = class kk {
+      var iF = class VV {
         constructor() {
-          cm(this, "parentElement", null), cm(this, "parentNode", null), cm(this, "ownerDocument", void 0), cm(this, "firstChild", null), cm(this, "lastChild", null), cm(this, "previousSibling", null), cm(this, "nextSibling", null), cm(this, "ELEMENT_NODE", 1), cm(this, "TEXT_NODE", 3), cm(this, "nodeType", void 0), cm(this, "nodeName", void 0), cm(this, "RRNodeType", void 0)
+          iG(this, "parentElement", null), iG(this, "parentNode", null), iG(this, "ownerDocument", void 0), iG(this, "firstChild", null), iG(this, "lastChild", null), iG(this, "previousSibling", null), iG(this, "nextSibling", null), iG(this, "ELEMENT_NODE", 1), iG(this, "TEXT_NODE", 3), iG(this, "nodeType", void 0), iG(this, "nodeName", void 0), iG(this, "RRNodeType", void 0)
         }
         get childNodes() {
-          const kk = [];
-          let mk = this.firstChild;
-          for (; mk;) kk.push(mk), mk = mk.nextSibling;
-          return kk
+          const VV = [];
+          let GV = this.firstChild;
+          for (; GV;) VV.push(GV), GV = GV.nextSibling;
+          return VV
         }
-        contains(mk) {
-          if (!(mk instanceof kk)) return !1;
-          if (mk.ownerDocument !== this.ownerDocument) return !1;
-          if (mk === this) return !0;
-          for (; mk.parentNode;) {
-            if (mk.parentNode === this) return !0;
-            mk = mk.parentNode
+        contains(GV) {
+          if (!(GV instanceof VV)) return !1;
+          if (GV.ownerDocument !== this.ownerDocument) return !1;
+          if (GV === this) return !0;
+          for (; GV.parentNode;) {
+            if (GV.parentNode === this) return !0;
+            GV = GV.parentNode
           }
           return !1
         }
-        appendChild(kk) {
+        appendChild(VV) {
           throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
         }
-        insertBefore(kk, mk) {
+        insertBefore(VV, GV) {
           throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
         }
-        removeChild(kk) {
+        removeChild(VV) {
           throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
         }
         toString() {
@@ -1375,194 +1375,194 @@ export const modules = {
         }
       };
 
-      function HG(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-        const Qk = {
+      function lF(VV, GV) {
+        let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+        const kV = {
           capture: !0,
           passive: !0
         };
-        return Gk.addEventListener(kk, mk, Qk), () => JG(Gk, kk, mk, Qk)
+        return FV.addEventListener(VV, GV, kV), () => fF(FV, VV, GV, kV)
       }
 
-      function JG(kk, mk, Gk, Qk) {
-        dG((() => {
-          const hk = kk.removeEventListener;
-          "function" == typeof hk && (void 0 !== Qk ? hk.call(kk, mk, Gk, Qk) : hk.call(kk, mk, Gk))
+      function fF(VV, GV, FV, kV) {
+        KF((() => {
+          const iV = VV.removeEventListener;
+          "function" == typeof iV && (void 0 !== kV ? iV.call(VV, GV, FV, kV) : iV.call(VV, GV, FV))
         }))
       }
 
-      function dG(kk) {
+      function KF(VV) {
         try {
-          kk()
-        } catch (kk) {
-          if (!(kk instanceof DOMException && "SecurityError" === kk.name)) throw kk
+          VV()
+        } catch (VV) {
+          if (!(VV instanceof DOMException && "SecurityError" === VV.name)) throw VV
         }
       }
 
-      function ZG(kk) {
-        kk.forEach((kk => {
-          if ("function" == typeof kk) try {
-            kk()
-          } catch (kk) {}
+      function yF(VV) {
+        VV.forEach((VV => {
+          if ("function" == typeof VV) try {
+            VV()
+          } catch (VV) {}
         }))
       }
-      var jG = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
-        MG = {
+      var IF = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
+        dF = {
           map: {},
-          getId: () => (console.warn(jG), -1),
-          hK: () => (console.warn(jG), null),
+          getId: () => (console.warn(IF), -1),
+          QJ: () => (console.warn(IF), null),
           removeNodeFromMap() {
-            console.warn(jG)
+            console.warn(IF)
           },
-          has: () => (console.warn(jG), !1),
+          has: () => (console.warn(IF), !1),
           reset() {
-            console.warn(jG)
+            console.warn(IF)
           }
         };
 
-      function nG(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-          Qk = null,
-          hk = 0;
+      function XF(VV, GV) {
+        let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+          kV = null,
+          iV = 0;
         return function() {
-          for (var ck = arguments.length, xk = new Array(ck), Hk = 0; Hk < ck; Hk++) xk[Hk] = arguments[Hk];
-          const Jk = Date.now();
-          hk || !1 !== Gk.leading || (hk = Jk);
-          const dk = mk - (Jk - hk),
-            Zk = this;
-          0 >= dk || dk > mk ? (Qk && (clearTimeout(Qk), Qk = null), hk = Jk, kk.apply(Zk, xk)) : Qk || !1 === Gk.trailing || (Qk = setTimeout((() => {
-            hk = !1 === Gk.leading ? 0 : Date.now(), Qk = null, kk.apply(Zk, xk)
-          }), dk))
+          for (var lV = arguments.length, fV = new Array(lV), KV = 0; KV < lV; KV++) fV[KV] = arguments[KV];
+          const yV = Date.now();
+          iV || !1 !== FV.leading || (iV = yV);
+          const IV = GV - (yV - iV),
+            dV = this;
+          0 >= IV || IV > GV ? (kV && (clearTimeout(kV), kV = null), iV = yV, VV.apply(dV, fV)) : kV || !1 === FV.trailing || (kV = setTimeout((() => {
+            iV = !1 === FV.leading ? 0 : Date.now(), kV = null, VV.apply(dV, fV)
+          }), IV))
         }
       }
 
-      function eG(kk, mk, Gk, Qk) {
-        let hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-        const ck = hk.Object.getOwnPropertyDescriptor(kk, mk),
-          xk = () => eG(kk, mk, ck || {}, !0);
-        if (Qk) return hk.Object.defineProperty(kk, mk, Gk), xk;
-        const Hk = function(kk) {
-          let mk = "function" == typeof kk.setTimeout ? kk.setTimeout : void 0;
+      function MF(VV, GV, FV, kV) {
+        let iV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+        const lV = iV.Object.getOwnPropertyDescriptor(VV, GV),
+          fV = () => MF(VV, GV, lV || {}, !0);
+        if (kV) return iV.Object.defineProperty(VV, GV, FV), fV;
+        const KV = function(VV) {
+          let GV = "function" == typeof VV.setTimeout ? VV.setTimeout : void 0;
           try {
-            var Gk, Qk;
-            const hk = null === (Gk = kk.Zone) || void 0 === Gk || null === (Qk = Gk.__symbol__) || void 0 === Qk ? void 0 : Qk.call(Gk, "setTimeout"),
-              ck = hk ? kk[hk] : void 0;
-            "function" == typeof ck && (mk = ck)
-          } catch (kk) {}
-          if (!mk) return () => {};
-          const hk = mk;
-          return mk => {
+            var FV, kV;
+            const iV = null === (FV = VV.Zone) || void 0 === FV || null === (kV = FV.__symbol__) || void 0 === kV ? void 0 : kV.call(FV, "setTimeout"),
+              lV = iV ? VV[iV] : void 0;
+            "function" == typeof lV && (GV = lV)
+          } catch (VV) {}
+          if (!GV) return () => {};
+          const iV = GV;
+          return GV => {
             try {
-              hk.call(kk, mk, 0)
-            } catch (kk) {}
+              iV.call(VV, GV, 0)
+            } catch (VV) {}
           }
-        }(hk);
-        return hk.Object.defineProperty(kk, mk, {
-          set(kk) {
-            if (Hk((() => {
+        }(iV);
+        return iV.Object.defineProperty(VV, GV, {
+          set(VV) {
+            if (KV((() => {
                 try {
-                  Gk.set.call(this, kk)
-                } catch (kk) {}
-              })), ck && ck.set) {
-              if (ck.get) try {
-                ck.get.call(this)
-              } catch (kk) {
+                  FV.set.call(this, VV)
+                } catch (VV) {}
+              })), lV && lV.set) {
+              if (lV.get) try {
+                lV.get.call(this)
+              } catch (VV) {
                 return
               }
-              ck.set.call(this, kk)
+              lV.set.call(this, VV)
             }
           }
-        }), xk
+        }), fV
       }
-      "undefined" != typeof window && window.Proxy && window.Reflect && (MG = new Proxy(MG, {
-        get: (kk, mk, Gk) => ("map" === mk && console.warn(jG), Reflect.get(kk, mk, Gk))
+      "undefined" != typeof window && window.Proxy && window.Reflect && (dF = new Proxy(dF, {
+        get: (VV, GV, FV) => ("map" === GV && console.warn(IF), Reflect.get(VV, GV, FV))
       }));
-      var XG = Date.now;
+      var LF = Date.now;
 
-      function UG(kk) {
-        var mk, Gk, Qk, hk;
-        const ck = kk.document;
+      function jF(VV) {
+        var GV, FV, kV, iV;
+        const lV = VV.document;
         return {
-          left: ck.scrollingElement ? ck.scrollingElement.scrollLeft : void 0 !== kk.pageXOffset ? kk.pageXOffset : ck.documentElement.scrollLeft || (null == ck ? void 0 : ck.body) && (null === (mk = Tk.parentElement(ck.body)) || void 0 === mk ? void 0 : mk.scrollLeft) || (null == ck || null === (Gk = ck.body) || void 0 === Gk ? void 0 : Gk.scrollLeft) || 0,
-          top: ck.scrollingElement ? ck.scrollingElement.scrollTop : void 0 !== kk.pageYOffset ? kk.pageYOffset : (null == ck ? void 0 : ck.documentElement.scrollTop) || (null == ck ? void 0 : ck.body) && (null === (Qk = Tk.parentElement(ck.body)) || void 0 === Qk ? void 0 : Qk.scrollTop) || (null == ck || null === (hk = ck.body) || void 0 === hk ? void 0 : hk.scrollTop) || 0
+          left: lV.scrollingElement ? lV.scrollingElement.scrollLeft : void 0 !== VV.pageXOffset ? VV.pageXOffset : lV.documentElement.scrollLeft || (null == lV ? void 0 : lV.body) && (null === (GV = pV.parentElement(lV.body)) || void 0 === GV ? void 0 : GV.scrollLeft) || (null == lV || null === (FV = lV.body) || void 0 === FV ? void 0 : FV.scrollLeft) || 0,
+          top: lV.scrollingElement ? lV.scrollingElement.scrollTop : void 0 !== VV.pageYOffset ? VV.pageYOffset : (null == lV ? void 0 : lV.documentElement.scrollTop) || (null == lV ? void 0 : lV.body) && (null === (kV = pV.parentElement(lV.body)) || void 0 === kV ? void 0 : kV.scrollTop) || (null == lV || null === (iV = lV.body) || void 0 === iV ? void 0 : iV.scrollTop) || 0
         }
       }
 
-      function gG() {
+      function RF() {
         return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
       }
 
-      function lG() {
+      function eF() {
         return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
       }
 
-      function pG(kk) {
-        return kk ? kk.nodeType === kk.ELEMENT_NODE ? kk : Tk.parentElement(kk) : null
+      function gF(VV) {
+        return VV ? VV.nodeType === VV.ELEMENT_NODE ? VV : pV.parentElement(VV) : null
       }
 
-      function qG(kk, mk, Gk, Qk) {
-        if (!kk) return !1;
-        const hk = pG(kk);
-        if (!hk) return !1;
+      function YF(VV, GV, FV, kV) {
+        if (!VV) return !1;
+        const iV = gF(VV);
+        if (!iV) return !1;
         try {
-          if ("string" == typeof mk) {
-            if (hk.classList.contains(mk)) return !0;
-            if (Qk && null !== hk.closest("." + mk)) return !0
-          } else if (Fm(hk, mk, Qk)) return !0
-        } catch (kk) {}
-        if (Gk) {
-          if (hk.matches(Gk)) return !0;
-          if (Qk && null !== hk.closest(Gk)) return !0
+          if ("string" == typeof GV) {
+            if (iV.classList.contains(GV)) return !0;
+            if (kV && null !== iV.closest("." + GV)) return !0
+          } else if (sG(iV, GV, kV)) return !0
+        } catch (VV) {}
+        if (FV) {
+          if (iV.matches(FV)) return !0;
+          if (kV && null !== iV.closest(FV)) return !0
         }
         return !1
       }
 
-      function CG(kk, mk, Gk) {
-        return !("TITLE" !== kk.tagName || !Gk.headTitleMutations) || -2 === mk.getId(kk)
+      function wF(VV, GV, FV) {
+        return !("TITLE" !== VV.tagName || !FV.headTitleMutations) || -2 === GV.getId(VV)
       }
 
-      function oG(kk, mk) {
-        if (Hm(kk)) return !1;
-        const Gk = mk.getId(kk);
-        if (!mk.has(Gk)) return !0;
-        const Qk = Tk.parentNode(kk);
-        return (!Qk || Qk.nodeType !== kk.DOCUMENT_NODE) && (!Qk || oG(Qk, mk))
+      function oF(VV, GV) {
+        if (fG(VV)) return !1;
+        const FV = GV.getId(VV);
+        if (!GV.has(FV)) return !0;
+        const kV = pV.parentNode(VV);
+        return (!kV || kV.nodeType !== VV.DOCUMENT_NODE) && (!kV || oF(kV, GV))
       }
 
-      function RG(kk) {
-        return Boolean(kk.changedTouches)
+      function OF(VV) {
+        return Boolean(VV.changedTouches)
       }
 
-      function PG(kk, mk) {
-        return Boolean("IFRAME" === kk.nodeName && mk.getMeta(kk))
+      function tF(VV, GV) {
+        return Boolean("IFRAME" === VV.nodeName && GV.getMeta(VV))
       }
 
-      function LG(kk, mk) {
-        return Boolean("LINK" === kk.nodeName && kk.nodeType === kk.ELEMENT_NODE && kk.getAttribute && "stylesheet" === kk.getAttribute("rel") && mk.getMeta(kk))
+      function qF(VV, GV) {
+        return Boolean("LINK" === VV.nodeName && VV.nodeType === VV.ELEMENT_NODE && VV.getAttribute && "stylesheet" === VV.getAttribute("rel") && GV.getMeta(VV))
       }
 
-      function iG(kk) {
-        return !!kk && (kk instanceof xG && "shadowRoot" in kk ? Boolean(kk.shadowRoot) : Boolean(Tk.shadowRoot(kk)))
+      function AF(VV) {
+        return !!VV && (VV instanceof iF && "shadowRoot" in VV ? Boolean(VV.shadowRoot) : Boolean(pV.shadowRoot(VV)))
       }
-      /[1-9][0-9]{12}/.test(Date.now().toString()) || (XG = () => (new Date).getTime());
-      var IG = class {
+      /[1-9][0-9]{12}/.test(Date.now().toString()) || (LF = () => (new Date).getTime());
+      var TF = class {
         constructor() {
-          cm(this, "id", 1), cm(this, "styleIDMap", new WeakMap), cm(this, "idStyleMap", new Map)
+          iG(this, "id", 1), iG(this, "styleIDMap", new WeakMap), iG(this, "idStyleMap", new Map)
         }
-        getId(kk) {
-          var mk;
-          return null !== (mk = this.styleIDMap.get(kk)) && void 0 !== mk ? mk : -1
+        getId(VV) {
+          var GV;
+          return null !== (GV = this.styleIDMap.get(VV)) && void 0 !== GV ? GV : -1
         }
-        has(kk) {
-          return this.styleIDMap.has(kk)
+        has(VV) {
+          return this.styleIDMap.has(VV)
         }
-        add(kk, mk) {
-          if (this.has(kk)) return this.getId(kk);
-          let Gk;
-          return Gk = void 0 === mk ? this.id++ : mk, this.styleIDMap.set(kk, Gk), this.idStyleMap.set(Gk, kk), Gk
+        add(VV, GV) {
+          if (this.has(VV)) return this.getId(VV);
+          let FV;
+          return FV = void 0 === GV ? this.id++ : GV, this.styleIDMap.set(VV, FV), this.idStyleMap.set(FV, VV), FV
         }
-        getStyle(kk) {
-          return this.idStyleMap.get(kk) || null
+        getStyle(VV) {
+          return this.idStyleMap.get(VV) || null
         }
         reset() {
           this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -1572,97 +1572,97 @@ export const modules = {
         }
       };
 
-      function TG(kk) {
-        var mk;
-        let Gk = null;
-        return "getRootNode" in kk && (null === (mk = Tk.getRootNode(kk)) || void 0 === mk ? void 0 : mk.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && Tk.host(Tk.getRootNode(kk)) && (Gk = Tk.host(Tk.getRootNode(kk))), Gk
+      function cF(VV) {
+        var GV;
+        let FV = null;
+        return "getRootNode" in VV && (null === (GV = pV.getRootNode(VV)) || void 0 === GV ? void 0 : GV.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && pV.host(pV.getRootNode(VV)) && (FV = pV.host(pV.getRootNode(VV))), FV
       }
 
-      function vG(kk) {
-        const mk = kk.ownerDocument;
-        if (!mk) return !1;
-        if (Tk.contains(mk, kk)) return !0;
-        const Gk = Tk.isConnected(kk);
-        return "boolean" == typeof Gk ? Gk : function(kk) {
-          const mk = kk.ownerDocument;
-          if (!mk) return !1;
-          const Gk = function(kk) {
-            let mk, Gk = kk;
-            for (; mk = TG(Gk);) Gk = mk;
-            return Gk
-          }(kk);
-          return Tk.contains(mk, Gk)
-        }(kk)
+      function pF(VV) {
+        const GV = VV.ownerDocument;
+        if (!GV) return !1;
+        if (pV.contains(GV, VV)) return !0;
+        const FV = pV.isConnected(VV);
+        return "boolean" == typeof FV ? FV : function(VV) {
+          const GV = VV.ownerDocument;
+          if (!GV) return !1;
+          const FV = function(VV) {
+            let GV, FV = VV;
+            for (; GV = cF(FV);) FV = GV;
+            return FV
+          }(VV);
+          return pV.contains(GV, FV)
+        }(VV)
       }
 
-      function SG(kk) {
-        return "__ln" in kk
+      function aF(VV) {
+        return "__ln" in VV
       }
-      var uG, DG = class {
+      var BF, mF = class {
           constructor() {
-            cm(this, "length", 0), cm(this, "head", null), cm(this, "tail", null)
+            iG(this, "length", 0), iG(this, "head", null), iG(this, "tail", null)
           }
-          get(kk) {
-            if (kk >= this.length) throw new Error("Position outside of list range");
-            let mk = this.head;
-            for (let Gk = 0; kk > Gk; Gk++) mk = (null == mk ? void 0 : mk.next) || null;
-            return mk
+          get(VV) {
+            if (VV >= this.length) throw new Error("Position outside of list range");
+            let GV = this.head;
+            for (let FV = 0; VV > FV; FV++) GV = (null == GV ? void 0 : GV.next) || null;
+            return GV
           }
-          addNode(kk) {
-            const mk = {
-              value: kk,
+          addNode(VV) {
+            const GV = {
+              value: VV,
               previous: null,
               next: null
             };
-            if (kk.__ln = mk, kk.previousSibling && SG(kk.previousSibling)) {
-              const Gk = kk.previousSibling.__ln.next;
-              mk.next = Gk, mk.previous = kk.previousSibling.__ln, kk.previousSibling.__ln.next = mk, Gk && (Gk.previous = mk)
-            } else if (kk.nextSibling && SG(kk.nextSibling) && kk.nextSibling.__ln.previous) {
-              const Gk = kk.nextSibling.__ln.previous;
-              mk.previous = Gk, mk.next = kk.nextSibling.__ln, kk.nextSibling.__ln.previous = mk, Gk && (Gk.next = mk)
-            } else this.head && (this.head.previous = mk), mk.next = this.head, this.head = mk;
-            null === mk.next && (this.tail = mk), this.length++
+            if (VV.__ln = GV, VV.previousSibling && aF(VV.previousSibling)) {
+              const FV = VV.previousSibling.__ln.next;
+              GV.next = FV, GV.previous = VV.previousSibling.__ln, VV.previousSibling.__ln.next = GV, FV && (FV.previous = GV)
+            } else if (VV.nextSibling && aF(VV.nextSibling) && VV.nextSibling.__ln.previous) {
+              const FV = VV.nextSibling.__ln.previous;
+              GV.previous = FV, GV.next = VV.nextSibling.__ln, VV.nextSibling.__ln.previous = GV, FV && (FV.next = GV)
+            } else this.head && (this.head.previous = GV), GV.next = this.head, this.head = GV;
+            null === GV.next && (this.tail = GV), this.length++
           }
-          removeNode(kk) {
-            const mk = kk.__ln;
-            this.head && (mk.previous ? (mk.previous.next = mk.next, mk.next ? mk.next.previous = mk.previous : this.tail = mk.previous) : (this.head = mk.next, this.head ? this.head.previous = null : this.tail = null), kk.__ln && delete kk.__ln, this.length--)
+          removeNode(VV) {
+            const GV = VV.__ln;
+            this.head && (GV.previous ? (GV.previous.next = GV.next, GV.next ? GV.next.previous = GV.previous : this.tail = GV.previous) : (this.head = GV.next, this.head ? this.head.previous = null : this.tail = null), VV.__ln && delete VV.__ln, this.length--)
           }
         },
-        aG = (kk, mk) => `${kk}@${mk}`,
-        wG = class {
+        DF = (VV, GV) => `${VV}@${GV}`,
+        CF = class {
           constructor() {
-            cm(this, "frozen", !1), cm(this, "locked", !1), cm(this, "texts", []), cm(this, "attributes", []), cm(this, "attributeMap", new WeakMap), cm(this, "generatedAttributes", new WeakMap), cm(this, "removes", []), cm(this, "mapRemoves", new Set), cm(this, "movedMap", {}), cm(this, "addedSet", new Set), cm(this, "movedSet", new Set), cm(this, "droppedSet", new Set), cm(this, "removesSubTreeCache", new Set), cm(this, "mutationCb", void 0), cm(this, "blockClass", void 0), cm(this, "blockSelector", void 0), cm(this, "maskTextClass", void 0), cm(this, "maskTextSelector", void 0), cm(this, "inlineStylesheet", void 0), cm(this, "maskInputOptions", void 0), cm(this, "maskTextFn", void 0), cm(this, "maskInputFn", void 0), cm(this, "maskAllElementAttributes", void 0), cm(this, "maskAttributeFn", void 0), cm(this, "keepIframeSrcFn", void 0), cm(this, "recordCanvas", void 0), cm(this, "canvasMaskingConfigured", void 0), cm(this, "inlineImages", void 0), cm(this, "slimDOMOptions", void 0), cm(this, "dataURLOptions", void 0), cm(this, "doc", void 0), cm(this, "mirror", void 0), cm(this, "iframeManager", void 0), cm(this, "stylesheetManager", void 0), cm(this, "shadowDomManager", void 0), cm(this, "canvasManager", void 0), cm(this, "processedNodeManager", void 0), cm(this, "unattachedDoc", void 0), cm(this, "canvasManagerReleased", !1), cm(this, "processMutations", (kk => {
-              kk.forEach(this.processMutation), this.emit()
-            })), cm(this, "emit", (() => {
+            iG(this, "frozen", !1), iG(this, "locked", !1), iG(this, "texts", []), iG(this, "attributes", []), iG(this, "attributeMap", new WeakMap), iG(this, "generatedAttributes", new WeakMap), iG(this, "removes", []), iG(this, "mapRemoves", new Set), iG(this, "movedMap", {}), iG(this, "addedSet", new Set), iG(this, "movedSet", new Set), iG(this, "droppedSet", new Set), iG(this, "removesSubTreeCache", new Set), iG(this, "mutationCb", void 0), iG(this, "blockClass", void 0), iG(this, "blockSelector", void 0), iG(this, "maskTextClass", void 0), iG(this, "maskTextSelector", void 0), iG(this, "inlineStylesheet", void 0), iG(this, "maskInputOptions", void 0), iG(this, "maskTextFn", void 0), iG(this, "maskInputFn", void 0), iG(this, "maskAllElementAttributes", void 0), iG(this, "maskAttributeFn", void 0), iG(this, "keepIframeSrcFn", void 0), iG(this, "recordCanvas", void 0), iG(this, "canvasMaskingConfigured", void 0), iG(this, "inlineImages", void 0), iG(this, "slimDOMOptions", void 0), iG(this, "dataURLOptions", void 0), iG(this, "doc", void 0), iG(this, "mirror", void 0), iG(this, "iframeManager", void 0), iG(this, "stylesheetManager", void 0), iG(this, "shadowDomManager", void 0), iG(this, "canvasManager", void 0), iG(this, "processedNodeManager", void 0), iG(this, "unattachedDoc", void 0), iG(this, "canvasManagerReleased", !1), iG(this, "processMutations", (VV => {
+              VV.forEach(this.processMutation), this.emit()
+            })), iG(this, "emit", (() => {
               if (this.frozen || this.locked) return;
-              const kk = vk(),
-                mk = ak();
+              const VV = aV(),
+                GV = CV();
               try {
                 this.processBufferedMutations()
               } finally {
-                Gk = vk() - kk, Qk = mk, Ek > 0 || wk(Gk, null != Qk ? Qk : Sk) || Gk > Vk.slowestBatchMs && (Vk.slowestBatchMs = Gk)
+                FV = aV() - VV, kV = GV, JV > 0 || UV(FV, null != kV ? kV : BV) || FV > HV.slowestBatchMs && (HV.slowestBatchMs = FV)
               }
-              var Gk, Qk
-            })), cm(this, "processBufferedMutations", (() => {
-              const kk = [],
-                mk = new Set,
-                Gk = new DG,
-                Qk = kk => {
-                  let mk = kk,
-                    Gk = -2;
-                  for (; - 2 === Gk;) mk = mk && mk.nextSibling, Gk = mk && this.mirror.getId(mk);
-                  return Gk
+              var FV, kV
+            })), iG(this, "processBufferedMutations", (() => {
+              const VV = [],
+                GV = new Set,
+                FV = new mF,
+                kV = VV => {
+                  let GV = VV,
+                    FV = -2;
+                  for (; - 2 === FV;) GV = GV && GV.nextSibling, FV = GV && this.mirror.getId(GV);
+                  return FV
                 };
-              let hk;
-              const ck = ck => {
-                var xk;
-                const Hk = Tk.parentNode(ck);
-                if (!Hk || !vG(ck) || "TEXTAREA" === Hk.tagName) return;
-                if (this.isBlockedAtEmission(Hk)) return;
-                const Jk = Hm(Hk) ? this.mirror.getId(TG(ck)) : this.mirror.getId(Hk),
-                  dk = Qk(ck);
-                if (-1 === Jk || -1 === dk) return Gk.addNode(ck);
-                null !== (xk = hk) && void 0 !== xk || (hk = {
+              let iV;
+              const lV = lV => {
+                var fV;
+                const KV = pV.parentNode(lV);
+                if (!KV || !pF(lV) || "TEXTAREA" === KV.tagName) return;
+                if (this.isBlockedAtEmission(KV)) return;
+                const yV = fG(KV) ? this.mirror.getId(cF(lV)) : this.mirror.getId(KV),
+                  IV = kV(lV);
+                if (-1 === yV || -1 === IV) return FV.addNode(lV);
+                null !== (fV = iV) && void 0 !== fV || (iV = {
                   doc: this.doc,
                   mirror: this.mirror,
                   blockClass: this.blockClass,
@@ -1682,52 +1682,52 @@ export const modules = {
                   recordCanvas: this.recordCanvas,
                   canvasMaskingConfigured: this.canvasMaskingConfigured,
                   inlineImages: this.inlineImages,
-                  onSerialize: kk => {
-                    PG(kk, this.mirror) && this.iframeManager.addIframe(kk), LG(kk, this.mirror) && this.stylesheetManager.trackLinkElement(kk), iG(kk) && !qG(kk, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(Tk.shadowRoot(kk), this.doc)
+                  onSerialize: VV => {
+                    tF(VV, this.mirror) && this.iframeManager.addIframe(VV), qF(VV, this.mirror) && this.stylesheetManager.trackLinkElement(VV), AF(VV) && !YF(VV, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(pV.shadowRoot(VV), this.doc)
                   },
-                  onIframeLoad: (kk, mk) => {
-                    this.iframeManager.attachIframe(kk, mk), this.shadowDomManager.observeAttachShadow(kk)
+                  onIframeLoad: (VV, GV) => {
+                    this.iframeManager.attachIframe(VV, GV), this.shadowDomManager.observeAttachShadow(VV)
                   },
-                  onIframeListenerRegistered: (kk, mk) => {
-                    this.iframeManager.registerLoadListenerDisposer(kk, mk)
+                  onIframeListenerRegistered: (VV, GV) => {
+                    this.iframeManager.registerLoadListenerDisposer(VV, GV)
                   },
-                  onStylesheetLoad: (kk, mk) => {
-                    this.stylesheetManager.attachLinkElement(kk, mk)
+                  onStylesheetLoad: (VV, GV) => {
+                    this.stylesheetManager.attachLinkElement(VV, GV)
                   }
                 });
-                const Zk = hG(ck, hk);
-                Zk && (kk.push({
-                  parentId: Jk,
-                  nextId: dk,
-                  node: Zk
-                }), mk.add(Zk.id))
+                const dV = FF(lV, iV);
+                dV && (VV.push({
+                  parentId: yV,
+                  nextId: IV,
+                  node: dV
+                }), GV.add(dV.id))
               };
-              for (const Jk of this.mapRemoves) this.mapRemoves.delete(Jk), this.mirror.removeNodeFromMap(Jk);
-              for (const Jk of this.movedSet) YG(this.removesSubTreeCache, Jk) && !this.movedSet.has(Tk.parentNode(Jk)) || ck(Jk);
-              for (const Jk of this.addedSet) OG(this.droppedSet, Jk) || YG(this.removesSubTreeCache, Jk) ? OG(this.movedSet, Jk) ? ck(Jk) : this.droppedSet.add(Jk) : ck(Jk);
-              let xk = null;
-              for (; Gk.length;) {
-                let kk = null;
-                if (xk) {
-                  const mk = this.mirror.getId(Tk.parentNode(xk.value)),
-                    Gk = Qk(xk.value); - 1 !== mk && -1 !== Gk && (kk = xk)
+              for (const yV of this.mapRemoves) this.mapRemoves.delete(yV), this.mirror.removeNodeFromMap(yV);
+              for (const yV of this.movedSet) JF(this.removesSubTreeCache, yV) && !this.movedSet.has(pV.parentNode(yV)) || lV(yV);
+              for (const yV of this.addedSet) EF(this.droppedSet, yV) || JF(this.removesSubTreeCache, yV) ? EF(this.movedSet, yV) ? lV(yV) : this.droppedSet.add(yV) : lV(yV);
+              let fV = null;
+              for (; FV.length;) {
+                let VV = null;
+                if (fV) {
+                  const GV = this.mirror.getId(pV.parentNode(fV.value)),
+                    FV = kV(fV.value); - 1 !== GV && -1 !== FV && (VV = fV)
                 }
-                if (!kk) {
-                  let mk = Gk.tail;
-                  for (; mk;) {
-                    const Gk = mk;
-                    if (mk = mk.previous, Gk) {
-                      const mk = this.mirror.getId(Tk.parentNode(Gk.value));
-                      if (-1 === Qk(Gk.value)) continue;
-                      if (-1 !== mk) {
-                        kk = Gk;
+                if (!VV) {
+                  let GV = FV.tail;
+                  for (; GV;) {
+                    const FV = GV;
+                    if (GV = GV.previous, FV) {
+                      const GV = this.mirror.getId(pV.parentNode(FV.value));
+                      if (-1 === kV(FV.value)) continue;
+                      if (-1 !== GV) {
+                        VV = FV;
                         break
                       } {
-                        const mk = Tk.parentNode(Gk.value);
-                        if (mk && mk.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                          const Qk = Tk.host(mk);
-                          if (-1 !== this.mirror.getId(Qk)) {
-                            kk = Gk;
+                        const GV = pV.parentNode(FV.value);
+                        if (GV && GV.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                          const kV = pV.host(GV);
+                          if (-1 !== this.mirror.getId(kV)) {
+                            VV = FV;
                             break
                           }
                         }
@@ -1735,186 +1735,186 @@ export const modules = {
                     }
                   }
                 }
-                if (!kk) {
-                  for (; Gk.head;) Gk.removeNode(Gk.head.value);
+                if (!VV) {
+                  for (; FV.head;) FV.removeNode(FV.head.value);
                   break
                 }
-                xk = kk.previous, Gk.removeNode(kk.value), ck(kk.value)
+                fV = VV.previous, FV.removeNode(VV.value), lV(VV.value)
               }
-              const Hk = {
-                texts: this.texts.filter((kk => !this.isBlockedAtEmission(kk.node))).map((kk => {
-                  const mk = kk.node,
-                    Gk = Tk.parentNode(mk);
-                  return Gk && "TEXTAREA" === Gk.tagName && this.genTextAreaValueMutation(Gk), {
-                    id: this.mirror.getId(mk),
-                    value: kk.value
+              const KV = {
+                texts: this.texts.filter((VV => !this.isBlockedAtEmission(VV.node))).map((VV => {
+                  const GV = VV.node,
+                    FV = pV.parentNode(GV);
+                  return FV && "TEXTAREA" === FV.tagName && this.genTextAreaValueMutation(FV), {
+                    id: this.mirror.getId(GV),
+                    value: VV.value
                   }
-                })).filter((kk => !mk.has(kk.id))).filter((kk => this.mirror.has(kk.id))),
-                attributes: this.attributes.filter((kk => !this.isBlockedAtEmission(kk.node))).map((kk => {
+                })).filter((VV => !GV.has(VV.id))).filter((VV => this.mirror.has(VV.id))),
+                attributes: this.attributes.filter((VV => !this.isBlockedAtEmission(VV.node))).map((VV => {
                   const {
-                    attributes: mk
-                  } = kk;
-                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof mk.style) {
-                    const Gk = JSON.stringify(kk.styleDiff),
-                      Qk = JSON.stringify(kk._unchangedStyles);
-                    mk.style.length > Gk.length && (Gk + Qk).split("var(").length === mk.style.split("var(").length && (mk.style = kk.styleDiff)
+                    attributes: GV
+                  } = VV;
+                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof GV.style) {
+                    const FV = JSON.stringify(VV.styleDiff),
+                      kV = JSON.stringify(VV._unchangedStyles);
+                    GV.style.length > FV.length && (FV + kV).split("var(").length === GV.style.split("var(").length && (GV.style = VV.styleDiff)
                   }
                   if (this.maskAllElementAttributes || this.maskAttributeFn)
-                    for (const [Qk, hk] of Object.entries(mk))
-                      if ("string" == typeof hk || null === hk) {
-                        var Gk;
-                        mk[Qk] = Rm({
-                          element: kk.node,
-                          name: Qk,
-                          value: hk,
+                    for (const [kV, iV] of Object.entries(GV))
+                      if ("string" == typeof iV || null === iV) {
+                        var FV;
+                        GV[kV] = tG({
+                          element: VV.node,
+                          name: kV,
+                          value: iV,
                           maskAllElementAttributes: this.maskAllElementAttributes,
                           maskAttributeFn: this.maskAttributeFn,
-                          isGenerated: null === (Gk = this.generatedAttributes.get(kk.node)) || void 0 === Gk ? void 0 : Gk.has(Qk)
+                          isGenerated: null === (FV = this.generatedAttributes.get(VV.node)) || void 0 === FV ? void 0 : FV.has(kV)
                         })
                       } return {
-                    id: this.mirror.getId(kk.node),
-                    attributes: mk
+                    id: this.mirror.getId(VV.node),
+                    attributes: GV
                   }
-                })).filter((kk => !mk.has(kk.id))).filter((kk => this.mirror.has(kk.id))),
+                })).filter((VV => !GV.has(VV.id))).filter((VV => this.mirror.has(VV.id))),
                 removes: this.removes,
-                adds: kk
+                adds: VV
               };
-              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (Hk.texts.length || Hk.attributes.length || Hk.removes.length || Hk.adds.length) && this.mutationCb(Hk)
-            })), cm(this, "bufferBelongsToIframe", (kk => this.doc === kk.contentDocument)), cm(this, "genTextAreaValueMutation", (kk => {
-              let mk = this.attributeMap.get(kk);
-              mk || (mk = {
-                node: kk,
+              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (KV.texts.length || KV.attributes.length || KV.removes.length || KV.adds.length) && this.mutationCb(KV)
+            })), iG(this, "bufferBelongsToIframe", (VV => this.doc === VV.contentDocument)), iG(this, "genTextAreaValueMutation", (VV => {
+              let GV = this.attributeMap.get(VV);
+              GV || (GV = {
+                node: VV,
                 attributes: {},
                 styleDiff: {},
                 _unchangedStyles: {}
-              }, this.attributes.push(mk), this.attributeMap.set(kk, mk));
-              const Gk = Array.from(Tk.childNodes(kk), (kk => Tk.textContent(kk) || "")).join("");
-              mk.attributes.value = qm({
-                element: kk,
+              }, this.attributes.push(GV), this.attributeMap.set(VV, GV));
+              const FV = Array.from(pV.childNodes(VV), (VV => pV.textContent(VV) || "")).join("");
+              GV.attributes.value = wG({
+                element: VV,
                 maskInputOptions: this.maskInputOptions,
-                tagName: kk.tagName,
-                type: Lm(kk),
-                value: Gk,
+                tagName: VV.tagName,
+                type: AG(VV),
+                value: FV,
                 maskInputFn: this.maskInputFn
               })
-            })), cm(this, "processMutation", (kk => {
-              if (!CG(kk.target, this.mirror, this.slimDOMOptions)) switch (kk.type) {
+            })), iG(this, "processMutation", (VV => {
+              if (!wF(VV.target, this.mirror, this.slimDOMOptions)) switch (VV.type) {
                 case "characterData": {
-                  const mk = Tk.textContent(kk.target);
-                  qG(kk.target, this.blockClass, this.blockSelector, !1) || mk === kk.oldValue || this.texts.push({
-                    value: fm(kk.target, this.maskTextClass, this.maskTextSelector, !0) && mk ? this.maskTextFn ? this.maskTextFn(mk, pG(kk.target)) : mk.replace(/[\S]/g, "*") : mk,
-                    node: kk.target
+                  const GV = pV.textContent(VV.target);
+                  YF(VV.target, this.blockClass, this.blockSelector, !1) || GV === VV.oldValue || this.texts.push({
+                    value: NG(VV.target, this.maskTextClass, this.maskTextSelector, !0) && GV ? this.maskTextFn ? this.maskTextFn(GV, gF(VV.target)) : GV.replace(/[\S]/g, "*") : GV,
+                    node: VV.target
                   });
                   break
                 }
                 case "attributes": {
-                  var mk;
-                  const Qk = kk.target,
-                    hk = Cm(Qk.tagName),
-                    ck = kk.attributeName,
-                    xk = null !== (mk = kk.attributeNamespace) && void 0 !== mk ? mk : null;
-                  let Hk = function(kk, mk, Gk) {
-                      if (!Gk) return mk;
-                      const Qk = kk.getAttributeNodeNS(Gk, mk);
-                      if (Qk) return Qk.name;
-                      if ("http://www.w3.org/1999/xlink" === Gk) return `xlink:${mk}`;
-                      if ("http://www.w3.org/XML/1998/namespace" === Gk) return `xml:${mk}`;
-                      if ("http://www.w3.org/2000/xmlns/" === Gk) return "xmlns" === mk ? mk : `xmlns:${mk}`;
-                      const hk = kk.lookupPrefix(Gk);
-                      return hk ? `${hk}:${mk}` : mk
-                    }(Qk, ck, xk),
-                    Jk = xk ? Qk.getAttributeNS(xk, ck) : kk.target.getAttribute(ck);
-                  if ("value" === Hk) {
-                    const kk = Qk,
-                      mk = Lm(kk);
-                    Jk = qm({
-                      element: kk,
+                  var GV;
+                  const kV = VV.target,
+                    iV = oG(kV.tagName),
+                    lV = VV.attributeName,
+                    fV = null !== (GV = VV.attributeNamespace) && void 0 !== GV ? GV : null;
+                  let KV = function(VV, GV, FV) {
+                      if (!FV) return GV;
+                      const kV = VV.getAttributeNodeNS(FV, GV);
+                      if (kV) return kV.name;
+                      if ("http://www.w3.org/1999/xlink" === FV) return `xlink:${GV}`;
+                      if ("http://www.w3.org/XML/1998/namespace" === FV) return `xml:${GV}`;
+                      if ("http://www.w3.org/2000/xmlns/" === FV) return "xmlns" === GV ? GV : `xmlns:${GV}`;
+                      const iV = VV.lookupPrefix(FV);
+                      return iV ? `${iV}:${GV}` : GV
+                    }(kV, lV, fV),
+                    yV = fV ? kV.getAttributeNS(fV, lV) : VV.target.getAttribute(lV);
+                  if ("value" === KV) {
+                    const VV = kV,
+                      GV = AG(VV);
+                    yV = wG({
+                      element: VV,
                       maskInputOptions: this.maskInputOptions,
-                      tagName: Qk.tagName,
-                      type: mk,
-                      value: Jk,
+                      tagName: kV.tagName,
+                      type: GV,
+                      value: yV,
                       maskInputFn: this.maskInputFn
                     })
                   }
-                  if (qG(kk.target, this.blockClass, this.blockSelector, !1) || Jk === kk.oldValue) return;
-                  let dk = this.attributeMap.get(kk.target);
-                  const Zk = "iframe" === hk && "src" === Hk;
-                  if (Zk && !this.keepIframeSrcFn(Jk) && Qk.contentDocument) return;
-                  if ("type" === Hk && "input" === hk && "password" === (kk.oldValue || "").toLowerCase() && Qk.setAttribute("data-rr-is-password", "true"), !Am(hk, Hk)) {
-                    var Gk;
-                    dk || (dk = {
-                      node: kk.target,
+                  if (YF(VV.target, this.blockClass, this.blockSelector, !1) || yV === VV.oldValue) return;
+                  let IV = this.attributeMap.get(VV.target);
+                  const dV = "iframe" === iV && "src" === KV;
+                  if (dV && !this.keepIframeSrcFn(yV) && kV.contentDocument) return;
+                  if ("type" === KV && "input" === iV && "password" === (VV.oldValue || "").toLowerCase() && kV.setAttribute("data-rr-is-password", "true"), !nG(iV, KV)) {
+                    var FV;
+                    IV || (IV = {
+                      node: VV.target,
                       attributes: {},
                       styleDiff: {},
                       _unchangedStyles: {}
-                    }, this.attributes.push(dk), this.attributeMap.set(kk.target, dk));
-                    const mk = zm(this.doc, hk, Cm(Hk), Jk, Qk, this.dataURLOptions);
-                    if (Zk && !this.keepIframeSrcFn(Jk) && (Hk = "rr_src"), dk.attributes[Hk] = mk, null === (Gk = this.generatedAttributes.get(kk.target)) || void 0 === Gk || Gk.delete(Hk), "style" === Hk) {
+                    }, this.attributes.push(IV), this.attributeMap.set(VV.target, IV));
+                    const GV = HG(this.doc, iV, oG(KV), yV, kV, this.dataURLOptions);
+                    if (dV && !this.keepIframeSrcFn(yV) && (KV = "rr_src"), IV.attributes[KV] = GV, null === (FV = this.generatedAttributes.get(VV.target)) || void 0 === FV || FV.delete(KV), "style" === KV) {
                       if (!this.unattachedDoc) try {
                         this.unattachedDoc = document.implementation.createHTMLDocument()
-                      } catch (kk) {
+                      } catch (VV) {
                         this.unattachedDoc = this.doc
                       }
-                      const mk = this.unattachedDoc.createElement("span"),
-                        Gk = Qk.style;
-                      kk.oldValue && (mk.style.cssText = kk.oldValue);
-                      for (const kk of Array.from(Gk)) {
-                        const Qk = Gk.getPropertyValue(kk),
-                          hk = Gk.getPropertyPriority(kk);
-                        Qk !== mk.style.getPropertyValue(kk) || hk !== mk.style.getPropertyPriority(kk) ? dk.styleDiff[kk] = "" === hk ? Qk : [Qk, hk] : dk._unchangedStyles[kk] = [Qk, hk]
+                      const GV = this.unattachedDoc.createElement("span"),
+                        FV = kV.style;
+                      VV.oldValue && (GV.style.cssText = VV.oldValue);
+                      for (const VV of Array.from(FV)) {
+                        const kV = FV.getPropertyValue(VV),
+                          iV = FV.getPropertyPriority(VV);
+                        kV !== GV.style.getPropertyValue(VV) || iV !== GV.style.getPropertyPriority(VV) ? IV.styleDiff[VV] = "" === iV ? kV : [kV, iV] : IV._unchangedStyles[VV] = [kV, iV]
                       }
-                      for (const kk of Array.from(mk.style)) "" === Gk.getPropertyValue(kk) && (dk.styleDiff[kk] = !1)
-                    } else if ("open" === Hk && "dialog" === hk) {
-                      dk.attributes.rr_open_mode = Qk.matches("dialog:modal") ? "modal" : "non-modal";
-                      let mk = this.generatedAttributes.get(kk.target);
-                      mk || (mk = new Set, this.generatedAttributes.set(kk.target, mk)), mk.add("rr_open_mode")
+                      for (const VV of Array.from(GV.style)) "" === FV.getPropertyValue(VV) && (IV.styleDiff[VV] = !1)
+                    } else if ("open" === KV && "dialog" === iV) {
+                      IV.attributes.rr_open_mode = kV.matches("dialog:modal") ? "modal" : "non-modal";
+                      let GV = this.generatedAttributes.get(VV.target);
+                      GV || (GV = new Set, this.generatedAttributes.set(VV.target, GV)), GV.add("rr_open_mode")
                     }
                   }
                   break
                 }
                 case "childList":
-                  if (qG(kk.target, this.blockClass, this.blockSelector, !0)) return;
-                  if ("TEXTAREA" === kk.target.tagName) return void this.genTextAreaValueMutation(kk.target);
-                  kk.addedNodes.forEach((mk => this.genAdds(mk, kk.target))), kk.removedNodes.forEach((mk => {
-                    const Gk = this.mirror.getId(mk),
-                      Qk = Hm(kk.target) ? this.mirror.getId(Tk.host(kk.target)) : this.mirror.getId(kk.target);
-                    qG(kk.target, this.blockClass, this.blockSelector, !1) || CG(mk, this.mirror, this.slimDOMOptions) || ! function(kk, mk) {
-                      return -1 !== mk.getId(kk)
-                    }(mk, this.mirror) || (this.addedSet.has(mk) ? (EG(this.addedSet, mk), this.droppedSet.add(mk)) : this.addedSet.has(kk.target) && -1 === Gk || oG(kk.target, this.mirror) || (this.movedSet.has(mk) && this.movedMap[aG(Gk, Qk)] ? EG(this.movedSet, mk) : (this.removes.push({
-                      parentId: Qk,
-                      id: Gk,
-                      isShadow: !(!Hm(kk.target) || !Jm(kk.target)) || void 0
-                    }), function(kk, mk) {
-                      const Gk = [kk];
-                      for (; Gk.length;) {
-                        const kk = Gk.pop();
-                        mk.has(kk) || (mk.add(kk), Tk.childNodes(kk).forEach((kk => Gk.push(kk))))
+                  if (YF(VV.target, this.blockClass, this.blockSelector, !0)) return;
+                  if ("TEXTAREA" === VV.target.tagName) return void this.genTextAreaValueMutation(VV.target);
+                  VV.addedNodes.forEach((GV => this.genAdds(GV, VV.target))), VV.removedNodes.forEach((GV => {
+                    const FV = this.mirror.getId(GV),
+                      kV = fG(VV.target) ? this.mirror.getId(pV.host(VV.target)) : this.mirror.getId(VV.target);
+                    YF(VV.target, this.blockClass, this.blockSelector, !1) || wF(GV, this.mirror, this.slimDOMOptions) || ! function(VV, GV) {
+                      return -1 !== GV.getId(VV)
+                    }(GV, this.mirror) || (this.addedSet.has(GV) ? (UF(this.addedSet, GV), this.droppedSet.add(GV)) : this.addedSet.has(VV.target) && -1 === FV || oF(VV.target, this.mirror) || (this.movedSet.has(GV) && this.movedMap[DF(FV, kV)] ? UF(this.movedSet, GV) : (this.removes.push({
+                      parentId: kV,
+                      id: FV,
+                      isShadow: !(!fG(VV.target) || !KG(VV.target)) || void 0
+                    }), function(VV, GV) {
+                      const FV = [VV];
+                      for (; FV.length;) {
+                        const VV = FV.pop();
+                        GV.has(VV) || (GV.add(VV), pV.childNodes(VV).forEach((VV => FV.push(VV))))
                       }
-                    }(mk, this.removesSubTreeCache))), this.mapRemoves.add(mk))
+                    }(GV, this.removesSubTreeCache))), this.mapRemoves.add(GV))
                   }))
               }
-            })), cm(this, "genAdds", ((kk, mk) => {
-              if (!this.processedNodeManager.inOtherBuffer(kk, this)) {
-                if (this.addedSet.has(kk)) return this.addedSet.delete(kk), void this.addedSet.add(kk);
-                if (!this.movedSet.has(kk)) {
-                  if (this.mirror.hasNode(kk)) {
-                    if (CG(kk, this.mirror, this.slimDOMOptions)) return;
-                    this.movedSet.add(kk);
-                    let Gk = null;
-                    mk && this.mirror.hasNode(mk) && (Gk = this.mirror.getId(mk)), Gk && -1 !== Gk && (this.movedMap[aG(this.mirror.getId(kk), Gk)] = !0)
-                  } else this.addedSet.add(kk), this.droppedSet.delete(kk);
-                  if (!qG(kk, this.blockClass, this.blockSelector, !1)) {
-                    if (kk.nodeType === kk.TEXT_NODE) return;
-                    const mk = Tk.childNodes(kk);
-                    for (let kk = 0, Gk = mk.length; Gk > kk; kk++) {
-                      const Gk = mk[kk];
-                      Gk && this.genAdds(Gk)
+            })), iG(this, "genAdds", ((VV, GV) => {
+              if (!this.processedNodeManager.inOtherBuffer(VV, this)) {
+                if (this.addedSet.has(VV)) return this.addedSet.delete(VV), void this.addedSet.add(VV);
+                if (!this.movedSet.has(VV)) {
+                  if (this.mirror.hasNode(VV)) {
+                    if (wF(VV, this.mirror, this.slimDOMOptions)) return;
+                    this.movedSet.add(VV);
+                    let FV = null;
+                    GV && this.mirror.hasNode(GV) && (FV = this.mirror.getId(GV)), FV && -1 !== FV && (this.movedMap[DF(this.mirror.getId(VV), FV)] = !0)
+                  } else this.addedSet.add(VV), this.droppedSet.delete(VV);
+                  if (!YF(VV, this.blockClass, this.blockSelector, !1)) {
+                    if (VV.nodeType === VV.TEXT_NODE) return;
+                    const GV = pV.childNodes(VV);
+                    for (let VV = 0, FV = GV.length; FV > VV; VV++) {
+                      const FV = GV[VV];
+                      FV && this.genAdds(FV)
                     }
-                    if (iG(kk)) {
-                      const mk = Tk.childNodes(Tk.shadowRoot(kk));
-                      for (let Gk = 0, Qk = mk.length; Qk > Gk; Gk++) {
-                        const Qk = mk[Gk];
-                        Qk && (this.processedNodeManager.add(Qk, this), this.genAdds(Qk, kk))
+                    if (AF(VV)) {
+                      const GV = pV.childNodes(pV.shadowRoot(VV));
+                      for (let FV = 0, kV = GV.length; kV > FV; FV++) {
+                        const kV = GV[FV];
+                        kV && (this.processedNodeManager.add(kV, this), this.genAdds(kV, VV))
                       }
                     }
                   }
@@ -1922,9 +1922,9 @@ export const modules = {
               }
             }))
           }
-          init(kk) {
-            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((mk => {
-              this[mk] = kk[mk]
+          init(VV) {
+            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((GV => {
+              this[GV] = VV[GV]
             })), this.canvasManager.acquire()
           }
           freeze() {
@@ -1952,79 +1952,79 @@ export const modules = {
             return this.doc
           }
           destroy() {
-            for (const kk of this.mapRemoves) this.mapRemoves.delete(kk), this.mirror.removeNodeFromMap(kk)
+            for (const VV of this.mapRemoves) this.mapRemoves.delete(VV), this.mirror.removeNodeFromMap(VV)
           }
-          isBlockedAtEmission(kk) {
-            const mk = this.blockClass,
-              Gk = mk && "string" != typeof mk && (mk.global || mk.sticky) ? new RegExp(mk) : null;
-            for (; kk;) {
-              if (Gk && (Gk.lastIndex = 0), qG(kk, Gk || mk, this.blockSelector, !0)) return !0;
-              const Qk = "getRootNode" in kk ? Tk.getRootNode(kk) : null;
-              kk = (null == Qk ? void 0 : Qk.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? Tk.host(Qk) : null
+          isBlockedAtEmission(VV) {
+            const GV = this.blockClass,
+              FV = GV && "string" != typeof GV && (GV.global || GV.sticky) ? new RegExp(GV) : null;
+            for (; VV;) {
+              if (FV && (FV.lastIndex = 0), YF(VV, FV || GV, this.blockSelector, !0)) return !0;
+              const kV = "getRootNode" in VV ? pV.getRootNode(VV) : null;
+              VV = (null == kV ? void 0 : kV.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? pV.host(kV) : null
             }
             return !1
           }
         };
 
-      function EG(kk, mk) {
-        const Gk = [mk];
-        for (; Gk.length;) {
-          const mk = Gk.pop();
-          if (kk.delete(mk), mk.nodeType === mk.TEXT_NODE) continue;
-          const Qk = Tk.childNodes(mk);
-          for (let kk = 0, hk = Qk.length; hk > kk; kk++) {
-            const mk = Qk[kk];
-            mk && Gk.push(mk)
+      function UF(VV, GV) {
+        const FV = [GV];
+        for (; FV.length;) {
+          const GV = FV.pop();
+          if (VV.delete(GV), GV.nodeType === GV.TEXT_NODE) continue;
+          const kV = pV.childNodes(GV);
+          for (let VV = 0, iV = kV.length; iV > VV; VV++) {
+            const GV = kV[VV];
+            GV && FV.push(GV)
           }
         }
       }
 
-      function YG(kk, mk, Gk) {
-        return 0 !== kk.size && function(kk, mk) {
-          const Gk = Tk.parentNode(mk);
-          return !!Gk && kk.has(Gk)
-        }(kk, mk)
+      function JF(VV, GV, FV) {
+        return 0 !== VV.size && function(VV, GV) {
+          const FV = pV.parentNode(GV);
+          return !!FV && VV.has(FV)
+        }(VV, GV)
       }
 
-      function OG(kk, mk) {
-        if (0 === kk.size) return !1;
-        let Gk = Tk.parentNode(mk);
-        for (; Gk;) {
-          if (kk.has(Gk)) return !0;
-          Gk = Tk.parentNode(Gk)
+      function EF(VV, GV) {
+        if (0 === VV.size) return !1;
+        let FV = pV.parentNode(GV);
+        for (; FV;) {
+          if (VV.has(FV)) return !0;
+          FV = pV.parentNode(FV)
         }
         return !1
       }
-      var KG = function(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
-          return uG ? function() {
+      var uF = function(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
+          return BF ? function() {
             try {
-              return kk(...arguments)
-            } catch (kk) {
-              if (uG && !0 === uG(kk, mk)) return;
-              throw kk
+              return VV(...arguments)
+            } catch (VV) {
+              if (BF && !0 === BF(VV, GV)) return;
+              throw VV
             }
-          } : kk
+          } : VV
         },
-        bG = [];
+        rF = [];
 
-      function tG(kk) {
+      function ZF(VV) {
         try {
-          if ("composedPath" in kk) {
-            const mk = kk.composedPath();
-            if (mk.length) return mk[0]
-          } else if ("path" in kk && kk.path.length) return kk.path[0]
-        } catch (kk) {}
-        return kk && kk.target
+          if ("composedPath" in VV) {
+            const GV = VV.composedPath();
+            if (GV.length) return GV[0]
+          } else if ("path" in VV && VV.path.length) return VV.path[0]
+        } catch (VV) {}
+        return VV && VV.target
       }
 
-      function BG(kk, mk) {
-        const Gk = new wG;
-        let Qk;
-        Gk.init(kk);
+      function WF(VV, GV) {
+        const FV = new CF;
+        let kV;
+        FV.init(VV);
         try {
-          Qk = new(ik())(KG(Gk.processMutations.bind(Gk)));
-          const hk = {
+          kV = new(TV())(uF(FV.processMutations.bind(FV)));
+          const iV = {
             attributes: !0,
             attributeOldValue: !0,
             characterData: !0,
@@ -2032,979 +2032,979 @@ export const modules = {
             childList: !0,
             subtree: !0
           };
-          return kk.attributeFilter && kk.attributeFilter.length > 0 && (hk.attributeFilter = kk.attributeFilter), Qk.observe(mk, hk), bG.push(Gk), {
-            observer: Qk,
-            buffer: Gk
+          return VV.attributeFilter && VV.attributeFilter.length > 0 && (iV.attributeFilter = VV.attributeFilter), kV.observe(GV, iV), rF.push(FV), {
+            observer: kV,
+            buffer: FV
           }
-        } catch (kk) {
+        } catch (VV) {
           try {
-            null == Qk || Qk.disconnect(), Gk.destroy(), Gk.reset()
-          } catch (kk) {}
-          throw kk
+            null == kV || kV.disconnect(), FV.destroy(), FV.reset()
+          } catch (VV) {}
+          throw VV
         }
       }
 
-      function NG(kk) {
+      function vF(VV) {
         let {
-          scrollCb: mk,
-          doc: Gk,
-          mirror: Qk,
-          blockClass: hk,
-          blockSelector: ck,
-          sampling: xk
-        } = kk;
-        const Hk = new Map,
-          Jk = kk => {
-            const xk = tG(kk);
-            if (!xk || qG(xk, hk, ck, !0)) return;
-            const Jk = Qk.getId(xk);
-            let dk, Zk;
-            if (xk === Gk && Gk.defaultView) {
-              const kk = UG(Gk.defaultView);
-              dk = kk.left, Zk = kk.top
-            } else dk = xk.scrollLeft, Zk = xk.scrollTop;
-            const jk = `${dk},${Zk}`;
-            Hk.get(Jk) !== jk && (Hk.set(Jk, jk), mk({
-              id: Jk,
-              x: dk,
-              y: Zk
+          scrollCb: GV,
+          doc: FV,
+          mirror: kV,
+          blockClass: iV,
+          blockSelector: lV,
+          sampling: fV
+        } = VV;
+        const KV = new Map,
+          yV = VV => {
+            const fV = ZF(VV);
+            if (!fV || YF(fV, iV, lV, !0)) return;
+            const yV = kV.getId(fV);
+            let IV, dV;
+            if (fV === FV && FV.defaultView) {
+              const VV = jF(FV.defaultView);
+              IV = VV.left, dV = VV.top
+            } else IV = fV.scrollLeft, dV = fV.scrollTop;
+            const XV = `${IV},${dV}`;
+            KV.get(yV) !== XV && (KV.set(yV, XV), GV({
+              id: yV,
+              x: IV,
+              y: dV
             }))
           },
-          dk = [HG("scroll", KG(nG(KG((kk => Jk(kk))), xk.scroll || 100)), Gk)];
-        return "onscrollend" in Gk && dk.push(HG("scrollend", KG(Jk), Gk)), () => dk.forEach((kk => kk()))
+          IV = [lF("scroll", uF(XF(uF((VV => yV(VV))), fV.scroll || 100)), FV)];
+        return "onscrollend" in FV && IV.push(lF("scrollend", uF(yV), FV)), () => IV.forEach((VV => VV()))
       }
 
-      function WG(kk, mk) {
-        for (let Gk = bG.length - 1; Gk >= 0; Gk--) {
-          const Qk = bG[Gk];
-          if (!Qk) continue;
-          let hk = Qk.bufferBelongsToIframe(kk);
-          !hk && mk && mk.has(Qk.bufferDoc()) && (hk = !0), hk && (Qk.reset(), bG.splice(Gk, 1))
+      function SF(VV, GV) {
+        for (let FV = rF.length - 1; FV >= 0; FV--) {
+          const kV = rF[FV];
+          if (!kV) continue;
+          let iV = kV.bufferBelongsToIframe(VV);
+          !iV && GV && GV.has(kV.bufferDoc()) && (iV = !0), iV && (kV.reset(), rF.splice(FV, 1))
         }
       }
-      var VG = ["INPUT", "TEXTAREA", "SELECT"],
-        zG = new WeakMap;
+      var PF = ["INPUT", "TEXTAREA", "SELECT"],
+        HF = new WeakMap;
 
-      function AG(kk) {
-        return function kk(mk, Gk) {
-          if (sG("CSSGroupingRule") && mk.parentRule instanceof CSSGroupingRule || sG("CSSMediaRule") && mk.parentRule instanceof CSSMediaRule || sG("CSSSupportsRule") && mk.parentRule instanceof CSSSupportsRule || sG("CSSConditionRule") && mk.parentRule instanceof CSSConditionRule) {
-            const Qk = Array.from(mk.parentRule.cssRules).indexOf(mk);
-            return Gk.unshift(Qk), kk(mk.parentRule, Gk)
+      function nF(VV) {
+        return function VV(GV, FV) {
+          if (bF("CSSGroupingRule") && GV.parentRule instanceof CSSGroupingRule || bF("CSSMediaRule") && GV.parentRule instanceof CSSMediaRule || bF("CSSSupportsRule") && GV.parentRule instanceof CSSSupportsRule || bF("CSSConditionRule") && GV.parentRule instanceof CSSConditionRule) {
+            const kV = Array.from(GV.parentRule.cssRules).indexOf(GV);
+            return FV.unshift(kV), VV(GV.parentRule, FV)
           }
-          if (mk.parentStyleSheet) {
-            const kk = Array.from(mk.parentStyleSheet.cssRules).indexOf(mk);
-            Gk.unshift(kk)
+          if (GV.parentStyleSheet) {
+            const VV = Array.from(GV.parentStyleSheet.cssRules).indexOf(GV);
+            FV.unshift(VV)
           }
-          return Gk
-        }(kk, [])
+          return FV
+        }(VV, [])
       }
 
-      function yG(kk, mk, Gk) {
-        let Qk, hk;
-        return kk ? (kk.ownerNode ? Qk = mk.getId(kk.ownerNode) : hk = Gk.getId(kk), {
-          styleId: hk,
-          id: Qk
+      function xF(VV, GV, FV) {
+        let kV, iV;
+        return VV ? (VV.ownerNode ? kV = GV.getId(VV.ownerNode) : iV = FV.getId(VV), {
+          styleId: iV,
+          id: kV
         }) : {}
       }
 
-      function FG(kk, mk) {
+      function sF(VV, GV) {
         let {
-          mirror: Gk,
-          stylesheetManager: Qk
-        } = kk;
-        var hk, ck;
-        let xk = null;
-        xk = Gk.getId("#document" === mk.nodeName ? mk : Tk.host(mk));
-        const Hk = "#document" === mk.nodeName ? null === (hk = mk.defaultView) || void 0 === hk ? void 0 : hk.Document : null === (ck = mk.ownerDocument) || void 0 === ck || null === (ck = ck.defaultView) || void 0 === ck ? void 0 : ck.ShadowRoot,
-          Jk = (null == Hk ? void 0 : Hk.prototype) ? Object.getOwnPropertyDescriptor(null == Hk ? void 0 : Hk.prototype, "adoptedStyleSheets") : void 0;
-        return null !== xk && -1 !== xk && Hk && Jk ? (Object.defineProperty(mk, "adoptedStyleSheets", {
-          configurable: Jk.configurable,
-          enumerable: Jk.enumerable,
+          mirror: FV,
+          stylesheetManager: kV
+        } = VV;
+        var iV, lV;
+        let fV = null;
+        fV = FV.getId("#document" === GV.nodeName ? GV : pV.host(GV));
+        const KV = "#document" === GV.nodeName ? null === (iV = GV.defaultView) || void 0 === iV ? void 0 : iV.Document : null === (lV = GV.ownerDocument) || void 0 === lV || null === (lV = lV.defaultView) || void 0 === lV ? void 0 : lV.ShadowRoot,
+          yV = (null == KV ? void 0 : KV.prototype) ? Object.getOwnPropertyDescriptor(null == KV ? void 0 : KV.prototype, "adoptedStyleSheets") : void 0;
+        return null !== fV && -1 !== fV && KV && yV ? (Object.defineProperty(GV, "adoptedStyleSheets", {
+          configurable: yV.configurable,
+          enumerable: yV.enumerable,
           get() {
-            var kk;
-            return null === (kk = Jk.get) || void 0 === kk ? void 0 : kk.call(this)
+            var VV;
+            return null === (VV = yV.get) || void 0 === VV ? void 0 : VV.call(this)
           },
-          set(kk) {
-            let mk;
+          set(VV) {
+            let GV;
             try {
-              var Gk;
-              mk = null === (Gk = Jk.set) || void 0 === Gk ? void 0 : Gk.call(this, kk)
-            } catch (kk) {
-              if (kk && "object" == typeof kk && "NotAllowedError" === kk.name) return;
-              throw kk
+              var FV;
+              GV = null === (FV = yV.set) || void 0 === FV ? void 0 : FV.call(this, VV)
+            } catch (VV) {
+              if (VV && "object" == typeof VV && "NotAllowedError" === VV.name) return;
+              throw VV
             }
-            if (null !== xk && -1 !== xk) try {
-              Qk.adoptStyleSheets(kk, xk)
-            } catch (kk) {}
-            return mk
+            if (null !== fV && -1 !== fV) try {
+              kV.adoptStyleSheets(VV, fV)
+            } catch (VV) {}
+            return GV
           }
-        }), KG((() => {
-          Object.defineProperty(mk, "adoptedStyleSheets", {
-            configurable: Jk.configurable,
-            enumerable: Jk.enumerable,
-            get: Jk.get,
-            set: Jk.set
+        }), uF((() => {
+          Object.defineProperty(GV, "adoptedStyleSheets", {
+            configurable: yV.configurable,
+            enumerable: yV.enumerable,
+            get: yV.get,
+            set: yV.set
           })
         }))) : () => {}
       }
-      var fG = new Set;
+      var NF = new Set;
 
-      function rG(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Gk = kk.doc.defaultView;
-        if (!Gk) return () => {};
-        let hk, ck;
-        ! function(kk, mk) {
+      function zF(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const FV = VV.doc.defaultView;
+        if (!FV) return () => {};
+        let iV, lV;
+        ! function(VV, GV) {
           const {
-            mutationCb: Gk,
-            mousemoveCb: Qk,
-            mouseInteractionCb: hk,
-            scrollCb: ck,
-            viewportResizeCb: xk,
-            inputCb: Hk,
-            mediaInteractionCb: Jk,
-            styleSheetRuleCb: dk,
-            styleDeclarationCb: Zk,
-            canvasMutationCb: jk,
-            fontCb: Mk,
-            selectionCb: nk,
-            customElementCb: ek
-          } = kk;
-          kk.mutationCb = function() {
-            mk.mutation && mk.mutation(...arguments), Gk(...arguments)
-          }, kk.mousemoveCb = function() {
-            mk.mousemove && mk.mousemove(...arguments), Qk(...arguments)
-          }, kk.mouseInteractionCb = function() {
-            mk.mouseInteraction && mk.mouseInteraction(...arguments), hk(...arguments)
-          }, kk.scrollCb = function() {
-            mk.scroll && mk.scroll(...arguments), ck(...arguments)
-          }, kk.viewportResizeCb = function() {
-            mk.viewportResize && mk.viewportResize(...arguments), xk(...arguments)
-          }, kk.inputCb = function() {
-            mk.input && mk.input(...arguments), Hk(...arguments)
-          }, kk.mediaInteractionCb = function() {
-            mk.mediaInteaction && mk.mediaInteaction(...arguments), Jk(...arguments)
-          }, kk.styleSheetRuleCb = function() {
-            mk.styleSheetRule && mk.styleSheetRule(...arguments), dk(...arguments)
-          }, kk.styleDeclarationCb = function() {
-            mk.styleDeclaration && mk.styleDeclaration(...arguments), Zk(...arguments)
-          }, kk.canvasMutationCb = function() {
-            mk.canvasMutation && mk.canvasMutation(...arguments), jk(...arguments)
-          }, kk.fontCb = function() {
-            mk.font && mk.font(...arguments), Mk(...arguments)
-          }, kk.selectionCb = function() {
-            mk.selection && mk.selection(...arguments), nk(...arguments)
-          }, kk.customElementCb = function() {
-            mk.customElement && mk.customElement(...arguments), ek(...arguments)
+            mutationCb: FV,
+            mousemoveCb: kV,
+            mouseInteractionCb: iV,
+            scrollCb: lV,
+            viewportResizeCb: fV,
+            inputCb: KV,
+            mediaInteractionCb: yV,
+            styleSheetRuleCb: IV,
+            styleDeclarationCb: dV,
+            canvasMutationCb: XV,
+            fontCb: MV,
+            selectionCb: LV,
+            customElementCb: jV
+          } = VV;
+          VV.mutationCb = function() {
+            GV.mutation && GV.mutation(...arguments), FV(...arguments)
+          }, VV.mousemoveCb = function() {
+            GV.mousemove && GV.mousemove(...arguments), kV(...arguments)
+          }, VV.mouseInteractionCb = function() {
+            GV.mouseInteraction && GV.mouseInteraction(...arguments), iV(...arguments)
+          }, VV.scrollCb = function() {
+            GV.scroll && GV.scroll(...arguments), lV(...arguments)
+          }, VV.viewportResizeCb = function() {
+            GV.viewportResize && GV.viewportResize(...arguments), fV(...arguments)
+          }, VV.inputCb = function() {
+            GV.input && GV.input(...arguments), KV(...arguments)
+          }, VV.mediaInteractionCb = function() {
+            GV.mediaInteaction && GV.mediaInteaction(...arguments), yV(...arguments)
+          }, VV.styleSheetRuleCb = function() {
+            GV.styleSheetRule && GV.styleSheetRule(...arguments), IV(...arguments)
+          }, VV.styleDeclarationCb = function() {
+            GV.styleDeclaration && GV.styleDeclaration(...arguments), dV(...arguments)
+          }, VV.canvasMutationCb = function() {
+            GV.canvasMutation && GV.canvasMutation(...arguments), XV(...arguments)
+          }, VV.fontCb = function() {
+            GV.font && GV.font(...arguments), MV(...arguments)
+          }, VV.selectionCb = function() {
+            GV.selection && GV.selection(...arguments), LV(...arguments)
+          }, VV.customElementCb = function() {
+            GV.customElement && GV.customElement(...arguments), jV(...arguments)
           }
-        }(kk, mk);
-        const xk = [],
-          Hk = KG((() => {
+        }(VV, GV);
+        const fV = [],
+          KV = uF((() => {
             try {
-              if (ck) try {
-                ck.destroy(), ck.reset()
+              if (lV) try {
+                lV.destroy(), lV.reset()
               } finally {
-                const kk = bG.indexOf(ck); - 1 !== kk && bG.splice(kk, 1)
+                const VV = rF.indexOf(lV); - 1 !== VV && rF.splice(VV, 1)
               }
-              kk.shadowDomManager.resetForDoc(kk.doc), null == hk || hk.disconnect()
+              VV.shadowDomManager.resetForDoc(VV.doc), null == iV || iV.disconnect()
             } finally {
-              ZG(xk)
+              yF(fV)
             }
           })),
-          jk = (kk, mk) => {
-            const Gk = KG((() => {
+          XV = (VV, GV) => {
+            const FV = uF((() => {
               try {
-                return mk()
-              } catch (mk) {
-                throw fG.add(kk), mk
+                return GV()
+              } catch (GV) {
+                throw NF.add(VV), GV
               }
             }))();
-            "function" == typeof Gk && xk.push(Gk)
+            "function" == typeof FV && fV.push(FV)
           };
         try {
-          if (kk.recordDOM && jk("mutation", (() => {
-              const mk = BG(kk, kk.doc);
-              hk = mk.observer, ck = mk.buffer
-            })), jk("move", (() => function(kk) {
+          if (VV.recordDOM && XV("mutation", (() => {
+              const GV = WF(VV, VV.doc);
+              iV = GV.observer, lV = GV.buffer
+            })), XV("move", (() => function(VV) {
               let {
-                mousemoveCb: mk,
-                sampling: Gk,
-                doc: Qk,
-                mirror: hk
-              } = kk;
-              if (!1 === Gk.mousemove) return () => {};
-              const ck = "number" == typeof Gk.mousemove ? Gk.mousemove : 50,
-                xk = "number" == typeof Gk.mousemoveCallback ? Gk.mousemoveCallback : 500;
-              let Hk, dk = [];
-              const Zk = nG(KG((kk => {
-                  const Gk = Date.now() - Hk;
-                  mk(dk.map((kk => (kk.timeOffset -= Gk, kk))), kk), dk = [], Hk = null
-                })), xk),
-                jk = KG(nG(KG((kk => {
-                  const mk = tG(kk),
+                mousemoveCb: GV,
+                sampling: FV,
+                doc: kV,
+                mirror: iV
+              } = VV;
+              if (!1 === FV.mousemove) return () => {};
+              const lV = "number" == typeof FV.mousemove ? FV.mousemove : 50,
+                fV = "number" == typeof FV.mousemoveCallback ? FV.mousemoveCallback : 500;
+              let KV, IV = [];
+              const dV = XF(uF((VV => {
+                  const FV = Date.now() - KV;
+                  GV(IV.map((VV => (VV.timeOffset -= FV, VV))), VV), IV = [], KV = null
+                })), fV),
+                XV = uF(XF(uF((VV => {
+                  const GV = ZF(VV),
                     {
-                      clientX: Gk,
-                      clientY: Qk
-                    } = RG(kk) ? kk.changedTouches[0] : kk;
-                  Hk || (Hk = XG()), dk.push({
-                    x: Gk,
-                    y: Qk,
-                    id: hk.getId(mk),
-                    timeOffset: XG() - Hk
-                  }), Zk("undefined" != typeof DragEvent && kk instanceof DragEvent ? Jk.Drag : kk instanceof MouseEvent ? Jk.MouseMove : Jk.TouchMove)
-                })), ck, {
+                      clientX: FV,
+                      clientY: kV
+                    } = OF(VV) ? VV.changedTouches[0] : VV;
+                  KV || (KV = LF()), IV.push({
+                    x: FV,
+                    y: kV,
+                    id: iV.getId(GV),
+                    timeOffset: LF() - KV
+                  }), dV("undefined" != typeof DragEvent && VV instanceof DragEvent ? yV.Drag : VV instanceof MouseEvent ? yV.MouseMove : yV.TouchMove)
+                })), lV, {
                   trailing: !1
                 })),
-                Mk = [HG("mousemove", jk, Qk), HG("touchmove", jk, Qk), HG("drag", jk, Qk)];
-              return KG((() => {
-                Mk.forEach((kk => kk()))
+                MV = [lF("mousemove", XV, kV), lF("touchmove", XV, kV), lF("drag", XV, kV)];
+              return uF((() => {
+                MV.forEach((VV => VV()))
               }))
-            }(kk))), jk("mouseInteraction", (() => function(kk) {
+            }(VV))), XV("mouseInteraction", (() => function(VV) {
               let {
-                mouseInteractionCb: mk,
-                doc: Gk,
-                mirror: hk,
-                blockClass: ck,
-                blockSelector: xk,
-                sampling: Hk
-              } = kk;
-              if (!1 === Hk.mouseInteraction) return () => {};
-              const Jk = !0 === Hk.mouseInteraction || void 0 === Hk.mouseInteraction ? {} : Hk.mouseInteraction,
-                jk = [];
-              let Mk = null;
-              return Object.keys(dk).filter((kk => Number.isNaN(Number(kk)) && !kk.endsWith("_Departed") && !1 !== Jk[kk])).forEach((kk => {
-                let Hk = Cm(kk);
-                const Jk = (kk => Gk => {
-                  const Hk = tG(Gk);
-                  if (qG(Hk, ck, xk, !0)) return;
-                  let Jk = null,
-                    jk = kk;
-                  if ("pointerType" in Gk) {
-                    switch (Gk.pointerType) {
+                mouseInteractionCb: GV,
+                doc: FV,
+                mirror: iV,
+                blockClass: lV,
+                blockSelector: fV,
+                sampling: KV
+              } = VV;
+              if (!1 === KV.mouseInteraction) return () => {};
+              const yV = !0 === KV.mouseInteraction || void 0 === KV.mouseInteraction ? {} : KV.mouseInteraction,
+                XV = [];
+              let MV = null;
+              return Object.keys(IV).filter((VV => Number.isNaN(Number(VV)) && !VV.endsWith("_Departed") && !1 !== yV[VV])).forEach((VV => {
+                let KV = oG(VV);
+                const yV = (VV => FV => {
+                  const KV = ZF(FV);
+                  if (YF(KV, lV, fV, !0)) return;
+                  let yV = null,
+                    XV = VV;
+                  if ("pointerType" in FV) {
+                    switch (FV.pointerType) {
                       case "mouse":
-                        Jk = Zk.Mouse;
+                        yV = dV.Mouse;
                         break;
                       case "touch":
-                        Jk = Zk.Touch;
+                        yV = dV.Touch;
                         break;
                       case "pen":
-                        Jk = Zk.Pen
+                        yV = dV.Pen
                     }
-                    Jk === Zk.Touch && (dk[kk] === dk.MouseDown ? jk = "TouchStart" : dk[kk] === dk.MouseUp && (jk = "TouchEnd"))
-                  } else RG(Gk) && (Jk = Zk.Touch);
-                  null !== Jk ? (Mk = Jk, (jk.startsWith("Touch") && Jk === Zk.Touch || jk.startsWith("Mouse") && Jk === Zk.Mouse) && (Jk = null)) : dk[kk] === dk.Click && (Jk = Mk, Mk = null);
-                  const nk = RG(Gk) ? Gk.changedTouches[0] : Gk;
-                  if (!nk) return;
-                  const ek = hk.getId(Hk),
+                    yV === dV.Touch && (IV[VV] === IV.MouseDown ? XV = "TouchStart" : IV[VV] === IV.MouseUp && (XV = "TouchEnd"))
+                  } else OF(FV) && (yV = dV.Touch);
+                  null !== yV ? (MV = yV, (XV.startsWith("Touch") && yV === dV.Touch || XV.startsWith("Mouse") && yV === dV.Mouse) && (yV = null)) : IV[VV] === IV.Click && (yV = MV, MV = null);
+                  const LV = OF(FV) ? FV.changedTouches[0] : FV;
+                  if (!LV) return;
+                  const jV = iV.getId(KV),
                     {
-                      clientX: Xk,
-                      clientY: Uk
-                    } = nk;
-                  KG(mk)(Qk({
-                    type: dk[jk],
-                    id: ek,
-                    x: Xk,
-                    y: Uk
-                  }, null !== Jk && {
-                    pointerType: Jk
+                      clientX: RV,
+                      clientY: eV
+                    } = LV;
+                  uF(GV)(kV({
+                    type: IV[XV],
+                    id: jV,
+                    x: RV,
+                    y: eV
+                  }, null !== yV && {
+                    pointerType: yV
                   }))
-                })(kk);
-                if (window.PointerEvent) switch (dk[kk]) {
-                  case dk.MouseDown:
-                  case dk.MouseUp:
-                    Hk = Hk.replace("mouse", "pointer");
+                })(VV);
+                if (window.PointerEvent) switch (IV[VV]) {
+                  case IV.MouseDown:
+                  case IV.MouseUp:
+                    KV = KV.replace("mouse", "pointer");
                     break;
-                  case dk.TouchStart:
-                  case dk.TouchEnd:
+                  case IV.TouchStart:
+                  case IV.TouchEnd:
                     return
                 }
-                jk.push(HG(Hk, Jk, Gk))
-              })), KG((() => {
-                jk.forEach((kk => kk()))
+                XV.push(lF(KV, yV, FV))
+              })), uF((() => {
+                XV.forEach((VV => VV()))
               }))
-            }(kk))), jk("scroll", (() => NG(kk))), jk("viewportResize", (() => function(kk, mk) {
+            }(VV))), XV("scroll", (() => vF(VV))), XV("viewportResize", (() => function(VV, GV) {
               let {
-                viewportResizeCb: Gk
-              } = kk, {
-                win: Qk
-              } = mk, hk = -1, ck = -1;
-              return HG("resize", KG(nG(KG((() => {
-                const kk = gG(),
-                  mk = lG();
-                hk === kk && ck === mk || (Gk({
-                  width: Number(mk),
-                  height: Number(kk)
-                }), hk = kk, ck = mk)
-              })), 200)), Qk)
-            }(kk, {
-              win: Gk
-            }))), jk("input", (() => function(kk) {
+                viewportResizeCb: FV
+              } = VV, {
+                win: kV
+              } = GV, iV = -1, lV = -1;
+              return lF("resize", uF(XF(uF((() => {
+                const VV = RF(),
+                  GV = eF();
+                iV === VV && lV === GV || (FV({
+                  width: Number(GV),
+                  height: Number(VV)
+                }), iV = VV, lV = GV)
+              })), 200)), kV)
+            }(VV, {
+              win: FV
+            }))), XV("input", (() => function(VV) {
               let {
-                inputCb: mk,
-                doc: Gk,
-                mirror: hk,
-                blockClass: ck,
-                blockSelector: xk,
-                ignoreClass: Hk,
-                ignoreSelector: Jk,
-                maskInputOptions: dk,
-                maskInputFn: Zk,
-                sampling: jk,
-                userTriggeredOnInput: Mk
-              } = kk;
+                inputCb: GV,
+                doc: FV,
+                mirror: iV,
+                blockClass: lV,
+                blockSelector: fV,
+                ignoreClass: KV,
+                ignoreSelector: yV,
+                maskInputOptions: IV,
+                maskInputFn: dV,
+                sampling: XV,
+                userTriggeredOnInput: MV
+              } = VV;
 
-              function nk(kk) {
-                let mk = tG(kk);
-                const Qk = kk.isTrusted,
-                  hk = Gk.defaultView;
-                if (mk && hk && !(mk instanceof hk.HTMLElement)) return;
-                const jk = mk && mk.tagName;
-                if (mk && "OPTION" === jk && (mk = Tk.parentElement(mk)), !mk || !jk || 0 > VG.indexOf(jk) || qG(mk, ck, xk, !0)) return;
-                if (mk.classList.contains(Hk) || Jk && mk.matches(Jk)) return;
-                let nk = mk.value,
-                  Xk = !1;
-                const Uk = Lm(mk) || "";
-                "radio" === Uk || "checkbox" === Uk ? Xk = mk.checked : (dk[jk.toLowerCase()] || dk[Uk]) && (nk = qm({
-                  element: mk,
-                  maskInputOptions: dk,
-                  tagName: jk,
-                  type: Uk,
-                  value: nk,
-                  maskInputFn: Zk
-                })), ek(mk, Mk ? {
-                  text: nk,
-                  isChecked: Xk,
-                  userTriggered: Qk
+              function LV(VV) {
+                let GV = ZF(VV);
+                const kV = VV.isTrusted,
+                  iV = FV.defaultView;
+                if (GV && iV && !(GV instanceof iV.HTMLElement)) return;
+                const XV = GV && GV.tagName;
+                if (GV && "OPTION" === XV && (GV = pV.parentElement(GV)), !GV || !XV || 0 > PF.indexOf(XV) || YF(GV, lV, fV, !0)) return;
+                if (GV.classList.contains(KV) || yV && GV.matches(yV)) return;
+                let LV = GV.value,
+                  RV = !1;
+                const eV = AG(GV) || "";
+                "radio" === eV || "checkbox" === eV ? RV = GV.checked : (IV[XV.toLowerCase()] || IV[eV]) && (LV = wG({
+                  element: GV,
+                  maskInputOptions: IV,
+                  tagName: XV,
+                  type: eV,
+                  value: LV,
+                  maskInputFn: dV
+                })), jV(GV, MV ? {
+                  text: LV,
+                  isChecked: RV,
+                  userTriggered: kV
                 } : {
-                  text: nk,
-                  isChecked: Xk
+                  text: LV,
+                  isChecked: RV
                 });
-                const gk = mk.name;
-                "radio" === Uk && gk && Xk && Gk.querySelectorAll(`input[type="radio"][name="${gk}"]`).forEach((kk => {
-                  if (kk !== mk) {
-                    const mk = kk.value;
-                    ek(kk, Mk ? {
-                      text: mk,
-                      isChecked: !Xk,
+                const gV = GV.name;
+                "radio" === eV && gV && RV && FV.querySelectorAll(`input[type="radio"][name="${gV}"]`).forEach((VV => {
+                  if (VV !== GV) {
+                    const GV = VV.value;
+                    jV(VV, MV ? {
+                      text: GV,
+                      isChecked: !RV,
                       userTriggered: !1
                     } : {
-                      text: mk,
-                      isChecked: !Xk
+                      text: GV,
+                      isChecked: !RV
                     })
                   }
                 }))
               }
 
-              function ek(kk, Gk) {
-                const ck = zG.get(kk);
-                if (!ck || ck.text !== Gk.text || ck.isChecked !== Gk.isChecked) {
-                  zG.set(kk, Gk);
-                  const ck = hk.getId(kk);
-                  KG(mk)(Qk(Qk({}, Gk), {}, {
-                    id: ck
+              function jV(VV, FV) {
+                const lV = HF.get(VV);
+                if (!lV || lV.text !== FV.text || lV.isChecked !== FV.isChecked) {
+                  HF.set(VV, FV);
+                  const lV = iV.getId(VV);
+                  uF(GV)(kV(kV({}, FV), {}, {
+                    id: lV
                   }))
                 }
               }
-              const Xk = ("last" === jk.input ? ["change"] : ["input", "change"]).map((kk => HG(kk, KG(nk), Gk))),
-                Uk = Gk.defaultView;
-              if (!Uk) return () => {
-                Xk.forEach((kk => kk()))
+              const RV = ("last" === XV.input ? ["change"] : ["input", "change"]).map((VV => lF(VV, uF(LV), FV))),
+                eV = FV.defaultView;
+              if (!eV) return () => {
+                RV.forEach((VV => VV()))
               };
-              const gk = Uk.Object.getOwnPropertyDescriptor(Uk.HTMLInputElement.prototype, "value");
-              return gk && gk.set && Xk.push(...[
-                [Uk.HTMLInputElement.prototype, "value"],
-                [Uk.HTMLInputElement.prototype, "checked"],
-                [Uk.HTMLSelectElement.prototype, "value"],
-                [Uk.HTMLTextAreaElement.prototype, "value"],
-                [Uk.HTMLSelectElement.prototype, "selectedIndex"],
-                [Uk.HTMLOptionElement.prototype, "selected"]
-              ].map((kk => eG(kk[0], kk[1], {
+              const gV = eV.Object.getOwnPropertyDescriptor(eV.HTMLInputElement.prototype, "value");
+              return gV && gV.set && RV.push(...[
+                [eV.HTMLInputElement.prototype, "value"],
+                [eV.HTMLInputElement.prototype, "checked"],
+                [eV.HTMLSelectElement.prototype, "value"],
+                [eV.HTMLTextAreaElement.prototype, "value"],
+                [eV.HTMLSelectElement.prototype, "selectedIndex"],
+                [eV.HTMLOptionElement.prototype, "selected"]
+              ].map((VV => MF(VV[0], VV[1], {
                 set() {
-                  KG(nk)({
+                  uF(LV)({
                     target: this,
                     isTrusted: !1
                   })
                 }
-              }, !1, Uk)))), KG((() => {
-                ZG(Xk)
+              }, !1, eV)))), uF((() => {
+                yF(RV)
               }))
-            }(kk))), jk("mediaInteraction", (() => function(kk) {
+            }(VV))), XV("mediaInteraction", (() => function(VV) {
               let {
-                mediaInteractionCb: mk,
-                blockClass: Gk,
-                blockSelector: Qk,
-                mirror: hk,
-                sampling: ck,
-                doc: xk
-              } = kk;
-              const Hk = KG((kk => nG(KG((ck => {
-                  const xk = tG(ck);
-                  if (!xk || qG(xk, Gk, Qk, !0)) return;
+                mediaInteractionCb: GV,
+                blockClass: FV,
+                blockSelector: kV,
+                mirror: iV,
+                sampling: lV,
+                doc: fV
+              } = VV;
+              const KV = uF((VV => XF(uF((lV => {
+                  const fV = ZF(lV);
+                  if (!fV || YF(fV, FV, kV, !0)) return;
                   const {
-                    currentTime: Hk,
-                    volume: Jk,
-                    muted: dk,
-                    playbackRate: Zk,
-                    loop: jk
-                  } = xk;
-                  mk({
-                    type: kk,
-                    id: hk.getId(xk),
-                    currentTime: Hk,
-                    volume: Jk,
-                    muted: dk,
-                    playbackRate: Zk,
-                    loop: jk
+                    currentTime: KV,
+                    volume: yV,
+                    muted: IV,
+                    playbackRate: dV,
+                    loop: XV
+                  } = fV;
+                  GV({
+                    type: VV,
+                    id: iV.getId(fV),
+                    currentTime: KV,
+                    volume: yV,
+                    muted: IV,
+                    playbackRate: dV,
+                    loop: XV
                   })
-                })), ck.media || 500))),
-                Jk = [HG("play", Hk(Mk.Play), xk), HG("pause", Hk(Mk.Pause), xk), HG("seeked", Hk(Mk.Seeked), xk), HG("volumechange", Hk(Mk.VolumeChange), xk), HG("ratechange", Hk(Mk.RateChange), xk)];
-              return KG((() => {
-                Jk.forEach((kk => kk()))
+                })), lV.media || 500))),
+                yV = [lF("play", KV(MV.Play), fV), lF("pause", KV(MV.Pause), fV), lF("seeked", KV(MV.Seeked), fV), lF("volumechange", KV(MV.VolumeChange), fV), lF("ratechange", KV(MV.RateChange), fV)];
+              return uF((() => {
+                yV.forEach((VV => VV()))
               }))
-            }(kk))), kk.recordDOM) {
-            const mk = function(kk) {
-              const mk = new Map,
-                Gk = new Set;
-              let Qk = !0;
-              const hk = kk => {
-                  if (Qk) try {
-                    kk()
-                  } catch (kk) {}
+            }(VV))), VV.recordDOM) {
+            const GV = function(VV) {
+              const GV = new Map,
+                FV = new Set;
+              let kV = !0;
+              const iV = VV => {
+                  if (kV) try {
+                    VV()
+                  } catch (VV) {}
                 },
-                ck = kk => {
-                  var Gk;
-                  const Qk = mk.get(kk);
-                  if (Qk) {
-                    for (; null === (Gk = Qk[0]) || void 0 === Gk ? void 0 : Gk.ready;) {
-                      const kk = Qk.shift();
-                      (null == kk ? void 0 : kk.emit) && hk(kk.emit)
+                lV = VV => {
+                  var FV;
+                  const kV = GV.get(VV);
+                  if (kV) {
+                    for (; null === (FV = kV[0]) || void 0 === FV ? void 0 : FV.ready;) {
+                      const VV = kV.shift();
+                      (null == VV ? void 0 : VV.emit) && iV(VV.emit)
                     }
-                    0 === Qk.length && mk.delete(kk)
+                    0 === kV.length && GV.delete(VV)
                   }
                 };
               return {
-                queueMutation(kk, Gk) {
-                  if (!kk) return void hk(Gk);
-                  const Qk = mk.get(kk);
-                  Qk ? (Qk.push({
-                    emit: Gk,
+                queueMutation(VV, FV) {
+                  if (!VV) return void iV(FV);
+                  const kV = GV.get(VV);
+                  kV ? (kV.push({
+                    emit: FV,
                     ready: !0
-                  }), ck(kk)) : hk(Gk)
+                  }), lV(VV)) : iV(FV)
                 },
-                queuePendingMutation(xk, Hk, Jk) {
-                  if (!Qk) return () => {};
-                  let dk = mk.get(xk);
-                  dk || (dk = [], mk.set(xk, dk));
-                  const Zk = {
-                    emit: Hk,
+                queuePendingMutation(fV, KV, yV) {
+                  if (!kV) return () => {};
+                  let IV = GV.get(fV);
+                  IV || (IV = [], GV.set(fV, IV));
+                  const dV = {
+                    emit: KV,
                     ready: !1
                   };
-                  dk.push(Zk);
-                  let jk, Mk = !1,
-                    nk = !1;
-                  const ek = () => {
-                    Mk || nk || (Mk = !0, void 0 !== jk && Gk.delete(jk), Zk.ready = !0, Zk.emit = void 0, ck(xk))
+                  IV.push(dV);
+                  let XV, MV = !1,
+                    LV = !1;
+                  const jV = () => {
+                    MV || LV || (MV = !0, void 0 !== XV && FV.delete(XV), dV.ready = !0, dV.emit = void 0, lV(fV))
                   };
                   try {
-                    jk = kk.setTimeout(ek, 5e3), Mk || nk ? kk.clearTimeout(jk) : Gk.add(jk)
-                  } catch (kk) {
-                    ek()
+                    XV = VV.setTimeout(jV, 5e3), MV || LV ? VV.clearTimeout(XV) : FV.add(XV)
+                  } catch (VV) {
+                    jV()
                   }
-                  return mk => {
-                    !nk && Qk && (nk = !0, void 0 !== jk && (kk.clearTimeout(jk), Gk.delete(jk)), Mk ? mk && hk(Jk) : (Zk.ready = !0, mk || (Zk.emit = void 0), ck(xk)))
+                  return GV => {
+                    !LV && kV && (LV = !0, void 0 !== XV && (VV.clearTimeout(XV), FV.delete(XV)), MV ? GV && iV(yV) : (dV.ready = !0, GV || (dV.emit = void 0), lV(fV)))
                   }
                 },
                 reset() {
-                  Qk = !1, Gk.forEach((mk => kk.clearTimeout(mk))), Gk.clear(), mk.clear()
+                  kV = !1, FV.forEach((GV => VV.clearTimeout(GV))), FV.clear(), GV.clear()
                 }
               }
-            }(Gk);
-            xk.push(mk.reset), jk("styleSheet", (() => function(kk, mk) {
+            }(FV);
+            fV.push(GV.reset), XV("styleSheet", (() => function(VV, GV) {
               let {
-                styleSheetRuleCb: Gk,
-                mirror: Qk,
-                stylesheetManager: hk
-              } = kk, {
-                win: ck,
-                mutationQueue: xk
-              } = mk;
-              if (!ck.CSSStyleSheet || !ck.CSSStyleSheet.prototype) return () => {};
-              const Hk = ck.CSSStyleSheet.prototype.insertRule;
-              ck.CSSStyleSheet.prototype.insertRule = new Proxy(Hk, {
-                apply: KG(((kk, mk, ck) => {
-                  const [Hk] = ck, Jk = kk.apply(mk, ck);
-                  hk.onCssomSheetMutation(mk);
+                styleSheetRuleCb: FV,
+                mirror: kV,
+                stylesheetManager: iV
+              } = VV, {
+                win: lV,
+                mutationQueue: fV
+              } = GV;
+              if (!lV.CSSStyleSheet || !lV.CSSStyleSheet.prototype) return () => {};
+              const KV = lV.CSSStyleSheet.prototype.insertRule;
+              lV.CSSStyleSheet.prototype.insertRule = new Proxy(KV, {
+                apply: uF(((VV, GV, lV) => {
+                  const [KV] = lV, yV = VV.apply(GV, lV);
+                  iV.onCssomSheetMutation(GV);
                   const {
-                    id: dk,
-                    styleId: Zk
-                  } = yG(mk, Qk, hk.styleMirror);
-                  return (dk && -1 !== dk || Zk && -1 !== Zk) && xk.queueMutation(mk, (() => Gk({
-                    id: dk,
-                    styleId: Zk,
+                    id: IV,
+                    styleId: dV
+                  } = xF(GV, kV, iV.styleMirror);
+                  return (IV && -1 !== IV || dV && -1 !== dV) && fV.queueMutation(GV, (() => FV({
+                    id: IV,
+                    styleId: dV,
                     adds: [{
-                      rule: Hk,
-                      index: Jk
+                      rule: KV,
+                      index: yV
                     }]
-                  }))), Jk
+                  }))), yV
                 }), "host")
-              }), ck.CSSStyleSheet.prototype.addRule = function(kk, mk) {
-                let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-                return ck.CSSStyleSheet.prototype.insertRule.apply(this, [`${kk} { ${mk} }`, Gk])
+              }), lV.CSSStyleSheet.prototype.addRule = function(VV, GV) {
+                let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+                return lV.CSSStyleSheet.prototype.insertRule.apply(this, [`${VV} { ${GV} }`, FV])
               };
-              const Jk = ck.CSSStyleSheet.prototype.deleteRule;
-              let dk, Zk;
-              ck.CSSStyleSheet.prototype.deleteRule = new Proxy(Jk, {
-                apply: KG(((kk, mk, ck) => {
-                  const [Hk] = ck, Jk = kk.apply(mk, ck);
-                  hk.onCssomSheetMutation(mk);
+              const yV = lV.CSSStyleSheet.prototype.deleteRule;
+              let IV, dV;
+              lV.CSSStyleSheet.prototype.deleteRule = new Proxy(yV, {
+                apply: uF(((VV, GV, lV) => {
+                  const [KV] = lV, yV = VV.apply(GV, lV);
+                  iV.onCssomSheetMutation(GV);
                   const {
-                    id: dk,
-                    styleId: Zk
-                  } = yG(mk, Qk, hk.styleMirror);
-                  return (dk && -1 !== dk || Zk && -1 !== Zk) && xk.queueMutation(mk, (() => Gk({
-                    id: dk,
-                    styleId: Zk,
+                    id: IV,
+                    styleId: dV
+                  } = xF(GV, kV, iV.styleMirror);
+                  return (IV && -1 !== IV || dV && -1 !== dV) && fV.queueMutation(GV, (() => FV({
+                    id: IV,
+                    styleId: dV,
                     removes: [{
-                      index: Hk
+                      index: KV
                     }]
-                  }))), Jk
+                  }))), yV
                 }), "host")
-              }), ck.CSSStyleSheet.prototype.removeRule = function(kk) {
-                return ck.CSSStyleSheet.prototype.deleteRule.apply(this, [kk])
-              }, ck.CSSStyleSheet.prototype.replace && (dk = ck.CSSStyleSheet.prototype.replace, ck.CSSStyleSheet.prototype.replace = new Proxy(dk, {
-                apply: KG(((kk, mk, ck) => {
-                  const [Hk] = ck, Jk = kk.apply(mk, ck);
+              }), lV.CSSStyleSheet.prototype.removeRule = function(VV) {
+                return lV.CSSStyleSheet.prototype.deleteRule.apply(this, [VV])
+              }, lV.CSSStyleSheet.prototype.replace && (IV = lV.CSSStyleSheet.prototype.replace, lV.CSSStyleSheet.prototype.replace = new Proxy(IV, {
+                apply: uF(((VV, GV, lV) => {
+                  const [KV] = lV, yV = VV.apply(GV, lV);
                   try {
-                    const kk = null == Jk ? void 0 : Jk.then;
-                    if (mk.ownerNode || !Jk || "function" != typeof kk) return Jk;
-                    hk.onCssomSheetMutation(mk);
+                    const VV = null == yV ? void 0 : yV.then;
+                    if (GV.ownerNode || !yV || "function" != typeof VV) return yV;
+                    iV.onCssomSheetMutation(GV);
                     const {
-                      id: ck,
-                      styleId: dk
-                    } = yG(mk, Qk, hk.styleMirror);
-                    if (!(ck && -1 !== ck || dk && -1 !== dk)) return Jk;
-                    const Zk = xk.queuePendingMutation(mk, (() => Gk({
-                      id: ck,
-                      styleId: dk,
-                      replace: Hk
+                      id: lV,
+                      styleId: IV
+                    } = xF(GV, kV, iV.styleMirror);
+                    if (!(lV && -1 !== lV || IV && -1 !== IV)) return yV;
+                    const dV = fV.queuePendingMutation(GV, (() => FV({
+                      id: lV,
+                      styleId: IV,
+                      replace: KV
                     })), (() => {
-                      const kk = Mm(mk);
-                      null !== kk && Gk({
-                        id: ck,
-                        styleId: dk,
-                        replace: kk
+                      const VV = XG(GV);
+                      null !== VV && FV({
+                        id: lV,
+                        styleId: IV,
+                        replace: VV
                       })
                     }));
                     try {
-                      kk.call(Jk, (() => Zk(!0)), (() => Zk(!1)))
-                    } catch (Gk) {
-                      Zk(!1)
+                      VV.call(yV, (() => dV(!0)), (() => dV(!1)))
+                    } catch (FV) {
+                      dV(!1)
                     }
-                  } catch (Gk) {}
-                  return Jk
+                  } catch (FV) {}
+                  return yV
                 }), "host")
-              })), ck.CSSStyleSheet.prototype.replaceSync && (Zk = ck.CSSStyleSheet.prototype.replaceSync, ck.CSSStyleSheet.prototype.replaceSync = new Proxy(Zk, {
-                apply: KG(((kk, mk, ck) => {
-                  const [Hk] = ck, Jk = kk.apply(mk, ck);
-                  hk.onCssomSheetMutation(mk);
+              })), lV.CSSStyleSheet.prototype.replaceSync && (dV = lV.CSSStyleSheet.prototype.replaceSync, lV.CSSStyleSheet.prototype.replaceSync = new Proxy(dV, {
+                apply: uF(((VV, GV, lV) => {
+                  const [KV] = lV, yV = VV.apply(GV, lV);
+                  iV.onCssomSheetMutation(GV);
                   const {
-                    id: dk,
-                    styleId: Zk
-                  } = yG(mk, Qk, hk.styleMirror);
-                  return (dk && -1 !== dk || Zk && -1 !== Zk) && xk.queueMutation(mk, (() => Gk({
-                    id: dk,
-                    styleId: Zk,
-                    replaceSync: Hk
-                  }))), Jk
+                    id: IV,
+                    styleId: dV
+                  } = xF(GV, kV, iV.styleMirror);
+                  return (IV && -1 !== IV || dV && -1 !== dV) && fV.queueMutation(GV, (() => FV({
+                    id: IV,
+                    styleId: dV,
+                    replaceSync: KV
+                  }))), yV
                 }), "host")
               }));
-              const jk = {};
-              kQ("CSSGroupingRule") ? jk.CSSGroupingRule = ck.CSSGroupingRule : (kQ("CSSMediaRule") && (jk.CSSMediaRule = ck.CSSMediaRule), kQ("CSSConditionRule") && (jk.CSSConditionRule = ck.CSSConditionRule), kQ("CSSSupportsRule") && (jk.CSSSupportsRule = ck.CSSSupportsRule));
-              const Mk = {};
-              return Object.entries(jk).forEach((kk => {
-                let [mk, ck] = kk;
-                Mk[mk] = {
-                  insertRule: ck.prototype.insertRule,
-                  deleteRule: ck.prototype.deleteRule
-                }, ck.prototype.insertRule = new Proxy(Mk[mk].insertRule, {
-                  apply: KG(((kk, mk, ck) => {
-                    const [Hk] = ck, Jk = kk.apply(mk, ck);
-                    hk.onCssomSheetMutation(mk.parentStyleSheet);
+              const XV = {};
+              hF("CSSGroupingRule") ? XV.CSSGroupingRule = lV.CSSGroupingRule : (hF("CSSMediaRule") && (XV.CSSMediaRule = lV.CSSMediaRule), hF("CSSConditionRule") && (XV.CSSConditionRule = lV.CSSConditionRule), hF("CSSSupportsRule") && (XV.CSSSupportsRule = lV.CSSSupportsRule));
+              const MV = {};
+              return Object.entries(XV).forEach((VV => {
+                let [GV, lV] = VV;
+                MV[GV] = {
+                  insertRule: lV.prototype.insertRule,
+                  deleteRule: lV.prototype.deleteRule
+                }, lV.prototype.insertRule = new Proxy(MV[GV].insertRule, {
+                  apply: uF(((VV, GV, lV) => {
+                    const [KV] = lV, yV = VV.apply(GV, lV);
+                    iV.onCssomSheetMutation(GV.parentStyleSheet);
                     const {
-                      id: dk,
-                      styleId: Zk
-                    } = yG(mk.parentStyleSheet, Qk, hk.styleMirror);
-                    if (mk.parentStyleSheet && (dk && -1 !== dk || Zk && -1 !== Zk)) {
-                      const kk = [...AG(mk), Jk];
-                      xk.queueMutation(mk.parentStyleSheet, (() => Gk({
-                        id: dk,
-                        styleId: Zk,
+                      id: IV,
+                      styleId: dV
+                    } = xF(GV.parentStyleSheet, kV, iV.styleMirror);
+                    if (GV.parentStyleSheet && (IV && -1 !== IV || dV && -1 !== dV)) {
+                      const VV = [...nF(GV), yV];
+                      fV.queueMutation(GV.parentStyleSheet, (() => FV({
+                        id: IV,
+                        styleId: dV,
                         adds: [{
-                          rule: Hk,
-                          index: kk
+                          rule: KV,
+                          index: VV
                         }]
                       })))
                     }
-                    return Jk
+                    return yV
                   }), "host")
-                }), ck.prototype.deleteRule = new Proxy(Mk[mk].deleteRule, {
-                  apply: KG(((kk, mk, ck) => {
-                    const [Hk] = ck, Jk = kk.apply(mk, ck);
-                    hk.onCssomSheetMutation(mk.parentStyleSheet);
+                }), lV.prototype.deleteRule = new Proxy(MV[GV].deleteRule, {
+                  apply: uF(((VV, GV, lV) => {
+                    const [KV] = lV, yV = VV.apply(GV, lV);
+                    iV.onCssomSheetMutation(GV.parentStyleSheet);
                     const {
-                      id: dk,
-                      styleId: Zk
-                    } = yG(mk.parentStyleSheet, Qk, hk.styleMirror);
-                    if (mk.parentStyleSheet && (dk && -1 !== dk || Zk && -1 !== Zk)) {
-                      const kk = [...AG(mk), Hk];
-                      xk.queueMutation(mk.parentStyleSheet, (() => Gk({
-                        id: dk,
-                        styleId: Zk,
+                      id: IV,
+                      styleId: dV
+                    } = xF(GV.parentStyleSheet, kV, iV.styleMirror);
+                    if (GV.parentStyleSheet && (IV && -1 !== IV || dV && -1 !== dV)) {
+                      const VV = [...nF(GV), KV];
+                      fV.queueMutation(GV.parentStyleSheet, (() => FV({
+                        id: IV,
+                        styleId: dV,
                         removes: [{
-                          index: kk
+                          index: VV
                         }]
                       })))
                     }
-                    return Jk
+                    return yV
                   }), "host")
                 })
-              })), KG((() => {
-                ck.CSSStyleSheet.prototype.insertRule = Hk, ck.CSSStyleSheet.prototype.deleteRule = Jk, dk && (ck.CSSStyleSheet.prototype.replace = dk), Zk && (ck.CSSStyleSheet.prototype.replaceSync = Zk), Object.entries(jk).forEach((kk => {
-                  let [mk, Gk] = kk;
-                  Gk.prototype.insertRule = Mk[mk].insertRule, Gk.prototype.deleteRule = Mk[mk].deleteRule
+              })), uF((() => {
+                lV.CSSStyleSheet.prototype.insertRule = KV, lV.CSSStyleSheet.prototype.deleteRule = yV, IV && (lV.CSSStyleSheet.prototype.replace = IV), dV && (lV.CSSStyleSheet.prototype.replaceSync = dV), Object.entries(XV).forEach((VV => {
+                  let [GV, FV] = VV;
+                  FV.prototype.insertRule = MV[GV].insertRule, FV.prototype.deleteRule = MV[GV].deleteRule
                 }))
               }))
-            }(kk, {
-              win: Gk,
-              mutationQueue: mk
-            }))), jk("adoptedStyleSheet", (() => FG(kk, kk.doc))), jk("styleDeclaration", (() => function(kk, mk) {
+            }(VV, {
+              win: FV,
+              mutationQueue: GV
+            }))), XV("adoptedStyleSheet", (() => sF(VV, VV.doc))), XV("styleDeclaration", (() => function(VV, GV) {
               let {
-                styleDeclarationCb: Gk,
-                mirror: Qk,
-                ignoreCSSAttributes: hk,
-                stylesheetManager: ck
-              } = kk, {
-                win: xk,
-                mutationQueue: Hk
-              } = mk;
-              const Jk = xk.CSSStyleDeclaration.prototype.setProperty;
-              xk.CSSStyleDeclaration.prototype.setProperty = new Proxy(Jk, {
-                apply: KG(((kk, mk, xk) => {
-                  var Jk;
-                  const [dk, Zk, jk] = xk, Mk = kk.apply(mk, xk);
-                  if (hk.has(dk)) return Mk;
-                  const nk = null === (Jk = mk.parentRule) || void 0 === Jk ? void 0 : Jk.parentStyleSheet;
-                  ck.onCssomSheetMutation(nk);
+                styleDeclarationCb: FV,
+                mirror: kV,
+                ignoreCSSAttributes: iV,
+                stylesheetManager: lV
+              } = VV, {
+                win: fV,
+                mutationQueue: KV
+              } = GV;
+              const yV = fV.CSSStyleDeclaration.prototype.setProperty;
+              fV.CSSStyleDeclaration.prototype.setProperty = new Proxy(yV, {
+                apply: uF(((VV, GV, fV) => {
+                  var yV;
+                  const [IV, dV, XV] = fV, MV = VV.apply(GV, fV);
+                  if (iV.has(IV)) return MV;
+                  const LV = null === (yV = GV.parentRule) || void 0 === yV ? void 0 : yV.parentStyleSheet;
+                  lV.onCssomSheetMutation(LV);
                   const {
-                    id: ek,
-                    styleId: Xk
-                  } = yG(nk, Qk, ck.styleMirror);
-                  if (ek && -1 !== ek || Xk && -1 !== Xk) {
-                    const kk = AG(mk.parentRule);
-                    Hk.queueMutation(nk, (() => Gk({
-                      id: ek,
-                      styleId: Xk,
+                    id: jV,
+                    styleId: RV
+                  } = xF(LV, kV, lV.styleMirror);
+                  if (jV && -1 !== jV || RV && -1 !== RV) {
+                    const VV = nF(GV.parentRule);
+                    KV.queueMutation(LV, (() => FV({
+                      id: jV,
+                      styleId: RV,
                       set: {
-                        property: dk,
-                        value: Zk,
-                        priority: jk
+                        property: IV,
+                        value: dV,
+                        priority: XV
                       },
-                      index: kk
+                      index: VV
                     })))
                   }
-                  return Mk
+                  return MV
                 }), "host")
               });
-              const dk = xk.CSSStyleDeclaration.prototype.removeProperty;
-              return xk.CSSStyleDeclaration.prototype.removeProperty = new Proxy(dk, {
-                apply: KG(((kk, mk, xk) => {
-                  var Jk;
-                  const [dk] = xk, Zk = kk.apply(mk, xk);
-                  if (hk.has(dk)) return Zk;
-                  const jk = null === (Jk = mk.parentRule) || void 0 === Jk ? void 0 : Jk.parentStyleSheet;
-                  ck.onCssomSheetMutation(jk);
+              const IV = fV.CSSStyleDeclaration.prototype.removeProperty;
+              return fV.CSSStyleDeclaration.prototype.removeProperty = new Proxy(IV, {
+                apply: uF(((VV, GV, fV) => {
+                  var yV;
+                  const [IV] = fV, dV = VV.apply(GV, fV);
+                  if (iV.has(IV)) return dV;
+                  const XV = null === (yV = GV.parentRule) || void 0 === yV ? void 0 : yV.parentStyleSheet;
+                  lV.onCssomSheetMutation(XV);
                   const {
-                    id: Mk,
-                    styleId: nk
-                  } = yG(jk, Qk, ck.styleMirror);
-                  if (Mk && -1 !== Mk || nk && -1 !== nk) {
-                    const kk = AG(mk.parentRule);
-                    Hk.queueMutation(jk, (() => Gk({
-                      id: Mk,
-                      styleId: nk,
+                    id: MV,
+                    styleId: LV
+                  } = xF(XV, kV, lV.styleMirror);
+                  if (MV && -1 !== MV || LV && -1 !== LV) {
+                    const VV = nF(GV.parentRule);
+                    KV.queueMutation(XV, (() => FV({
+                      id: MV,
+                      styleId: LV,
                       remove: {
-                        property: dk
+                        property: IV
                       },
-                      index: kk
+                      index: VV
                     })))
                   }
-                  return Zk
+                  return dV
                 }), "host")
-              }), KG((() => {
-                xk.CSSStyleDeclaration.prototype.setProperty = Jk, xk.CSSStyleDeclaration.prototype.removeProperty = dk
+              }), uF((() => {
+                fV.CSSStyleDeclaration.prototype.setProperty = yV, fV.CSSStyleDeclaration.prototype.removeProperty = IV
               }))
-            }(kk, {
-              win: Gk,
-              mutationQueue: mk
-            }))), kk.collectFonts && jk("font", (() => function(kk) {
+            }(VV, {
+              win: FV,
+              mutationQueue: GV
+            }))), VV.collectFonts && XV("font", (() => function(VV) {
               let {
-                fontCb: mk,
-                doc: Gk
-              } = kk;
-              const Qk = Gk.defaultView;
-              if (!Qk) return () => {};
-              const hk = [],
-                ck = new WeakMap,
-                xk = Qk.FontFace;
-              Qk.FontFace = function(kk, mk, Gk) {
-                const Qk = new xk(kk, mk, Gk);
-                return ck.set(Qk, {
-                  family: kk,
-                  buffer: "string" != typeof mk,
-                  descriptors: Gk,
-                  fontSource: "string" == typeof mk ? mk : JSON.stringify(Array.from(new Uint8Array(mk)))
-                }), Qk
+                fontCb: GV,
+                doc: FV
+              } = VV;
+              const kV = FV.defaultView;
+              if (!kV) return () => {};
+              const iV = [],
+                lV = new WeakMap,
+                fV = kV.FontFace;
+              kV.FontFace = function(VV, GV, FV) {
+                const kV = new fV(VV, GV, FV);
+                return lV.set(kV, {
+                  family: VV,
+                  buffer: "string" != typeof GV,
+                  descriptors: FV,
+                  fontSource: "string" == typeof GV ? GV : JSON.stringify(Array.from(new Uint8Array(GV)))
+                }), kV
               };
-              const Hk = Ik(Gk.fonts, "add", (function(kk) {
-                return function(Gk) {
-                  return setTimeout(KG((() => {
-                    const kk = ck.get(Gk);
-                    kk && (mk(kk), ck.delete(Gk))
-                  })), 0), kk.apply(this, [Gk])
+              const KV = cV(FV.fonts, "add", (function(VV) {
+                return function(FV) {
+                  return setTimeout(uF((() => {
+                    const VV = lV.get(FV);
+                    VV && (GV(VV), lV.delete(FV))
+                  })), 0), VV.apply(this, [FV])
                 }
               }));
-              return hk.push((() => {
-                Qk.FontFace = xk
-              })), hk.push(Hk), KG((() => {
-                hk.forEach((kk => kk()))
+              return iV.push((() => {
+                kV.FontFace = fV
+              })), iV.push(KV), uF((() => {
+                iV.forEach((VV => VV()))
               }))
-            }(kk)))
+            }(VV)))
           }
-          jk("selection", (() => function(kk) {
+          XV("selection", (() => function(VV) {
             const {
-              doc: mk,
-              mirror: Gk,
-              blockClass: Qk,
-              blockSelector: hk,
-              selectionCb: ck
-            } = kk;
-            let xk = !0;
-            const Hk = KG((() => {
-              const kk = mk.getSelection();
-              if (!kk || xk && (null == kk ? void 0 : kk.isCollapsed)) return;
-              xk = kk.isCollapsed || !1;
-              const Hk = [],
-                Jk = kk.rangeCount || 0;
-              for (let mk = 0; Jk > mk; mk++) {
+              doc: GV,
+              mirror: FV,
+              blockClass: kV,
+              blockSelector: iV,
+              selectionCb: lV
+            } = VV;
+            let fV = !0;
+            const KV = uF((() => {
+              const VV = GV.getSelection();
+              if (!VV || fV && (null == VV ? void 0 : VV.isCollapsed)) return;
+              fV = VV.isCollapsed || !1;
+              const KV = [],
+                yV = VV.rangeCount || 0;
+              for (let GV = 0; yV > GV; GV++) {
                 const {
-                  startContainer: ck,
-                  startOffset: xk,
-                  endContainer: Jk,
-                  endOffset: dk
-                } = kk.getRangeAt(mk);
-                qG(ck, Qk, hk, !0) || qG(Jk, Qk, hk, !0) || Hk.push({
-                  start: Gk.getId(ck),
-                  startOffset: xk,
-                  end: Gk.getId(Jk),
-                  endOffset: dk
+                  startContainer: lV,
+                  startOffset: fV,
+                  endContainer: yV,
+                  endOffset: IV
+                } = VV.getRangeAt(GV);
+                YF(lV, kV, iV, !0) || YF(yV, kV, iV, !0) || KV.push({
+                  start: FV.getId(lV),
+                  startOffset: fV,
+                  end: FV.getId(yV),
+                  endOffset: IV
                 })
               }
-              ck({
-                RM: Hk
+              lV({
+                ranges: KV
               })
             }));
-            return Hk(), HG("selectionchange", Hk)
-          }(kk))), jk("customElement", (() => function(kk) {
+            return KV(), lF("selectionchange", KV)
+          }(VV))), XV("customElement", (() => function(VV) {
             let {
-              doc: mk,
-              customElementCb: Gk
-            } = kk;
-            const Qk = mk.defaultView;
-            return Qk && Qk.customElements ? Ik(Qk.customElements, "define", (function(kk) {
-              return function(mk, Qk, hk) {
+              doc: GV,
+              customElementCb: FV
+            } = VV;
+            const kV = GV.defaultView;
+            return kV && kV.customElements ? cV(kV.customElements, "define", (function(VV) {
+              return function(GV, kV, iV) {
                 try {
-                  Gk({
+                  FV({
                     define: {
-                      name: mk
+                      name: GV
                     }
                   })
-                } catch (kk) {
-                  console.warn(`Custom element callback failed for ${mk}`)
+                } catch (VV) {
+                  console.warn(`Custom element callback failed for ${GV}`)
                 }
-                return kk.apply(this, [mk, Qk, hk])
+                return VV.apply(this, [GV, kV, iV])
               }
             })) : () => {}
-          }(kk)));
-          for (const mk of kk.plugins) jk(`plugin:${mk.name}`, (() => mk.observer(mk.callback, Gk, mk.options)))
-        } catch (kk) {
+          }(VV)));
+          for (const GV of VV.plugins) XV(`plugin:${GV.name}`, (() => GV.observer(GV.callback, FV, GV.options)))
+        } catch (VV) {
           try {
-            Hk()
-          } catch (kk) {}
-          throw kk
+            KV()
+          } catch (VV) {}
+          throw VV
         }
-        return Hk
+        return KV
       }
 
-      function sG(kk) {
-        return void 0 !== window[kk]
+      function bF(VV) {
+        return void 0 !== window[VV]
       }
 
-      function kQ(kk) {
-        return Boolean(void 0 !== window[kk] && window[kk].prototype && "insertRule" in window[kk].prototype && "deleteRule" in window[kk].prototype)
+      function hF(VV) {
+        return Boolean(void 0 !== window[VV] && window[VV].prototype && "insertRule" in window[VV].prototype && "deleteRule" in window[VV].prototype)
       }
-      var mQ = class {
-          constructor(kk) {
-            cm(this, "generateIdFn", void 0), cm(this, "iframeRemoteIdToLocalIdMap", new WeakMap), cm(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = kk
+      var QF = class {
+          constructor(VV) {
+            iG(this, "generateIdFn", void 0), iG(this, "iframeRemoteIdToLocalIdMap", new WeakMap), iG(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = VV
           }
-          getId(kk, mk, Gk, Qk) {
-            if (0 > mk) return mk;
-            const hk = Gk || this.getRemoteIdToLocalIdMap(kk),
-              ck = Qk || this.getLocalIdToRemoteIdMap(kk);
-            let xk = hk.get(mk);
-            return void 0 === xk && (xk = this.generateIdFn(), hk.set(mk, xk), ck.set(xk, mk)), xk
+          getId(VV, GV, FV, kV) {
+            if (0 > GV) return GV;
+            const iV = FV || this.getRemoteIdToLocalIdMap(VV),
+              lV = kV || this.getLocalIdToRemoteIdMap(VV);
+            let fV = iV.get(GV);
+            return void 0 === fV && (fV = this.generateIdFn(), iV.set(GV, fV), lV.set(fV, GV)), fV
           }
-          getIds(kk, mk) {
-            const Gk = this.getRemoteIdToLocalIdMap(kk),
-              Qk = this.getLocalIdToRemoteIdMap(kk);
-            return mk.map((mk => this.getId(kk, mk, Gk, Qk)))
+          getIds(VV, GV) {
+            const FV = this.getRemoteIdToLocalIdMap(VV),
+              kV = this.getLocalIdToRemoteIdMap(VV);
+            return GV.map((GV => this.getId(VV, GV, FV, kV)))
           }
-          getRemoteId(kk, mk, Gk) {
-            var Qk;
-            return "number" != typeof mk || 0 > mk ? mk : null !== (Qk = (Gk || this.getLocalIdToRemoteIdMap(kk)).get(mk)) && void 0 !== Qk ? Qk : -1
+          getRemoteId(VV, GV, FV) {
+            var kV;
+            return "number" != typeof GV || 0 > GV ? GV : null !== (kV = (FV || this.getLocalIdToRemoteIdMap(VV)).get(GV)) && void 0 !== kV ? kV : -1
           }
-          getRemoteIds(kk, mk) {
-            const Gk = this.getLocalIdToRemoteIdMap(kk);
-            return mk.map((mk => this.getRemoteId(kk, mk, Gk)))
+          getRemoteIds(VV, GV) {
+            const FV = this.getLocalIdToRemoteIdMap(VV);
+            return GV.map((GV => this.getRemoteId(VV, GV, FV)))
           }
-          reset(kk) {
-            if (!kk) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
-            this.iframeRemoteIdToLocalIdMap.delete(kk), this.iframeLocalIdToRemoteIdMap.delete(kk)
+          reset(VV) {
+            if (!VV) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
+            this.iframeRemoteIdToLocalIdMap.delete(VV), this.iframeLocalIdToRemoteIdMap.delete(VV)
           }
-          getRemoteIdToLocalIdMap(kk) {
-            let mk = this.iframeRemoteIdToLocalIdMap.get(kk);
-            return mk || (mk = new Map, this.iframeRemoteIdToLocalIdMap.set(kk, mk)), mk
+          getRemoteIdToLocalIdMap(VV) {
+            let GV = this.iframeRemoteIdToLocalIdMap.get(VV);
+            return GV || (GV = new Map, this.iframeRemoteIdToLocalIdMap.set(VV, GV)), GV
           }
-          getLocalIdToRemoteIdMap(kk) {
-            let mk = this.iframeLocalIdToRemoteIdMap.get(kk);
-            return mk || (mk = new Map, this.iframeLocalIdToRemoteIdMap.set(kk, mk)), mk
+          getLocalIdToRemoteIdMap(VV) {
+            let GV = this.iframeLocalIdToRemoteIdMap.get(VV);
+            return GV || (GV = new Map, this.iframeLocalIdToRemoteIdMap.set(VV, GV)), GV
           }
         },
-        GQ = class {
-          constructor(kk) {
-            cm(this, "iframes", new WeakMap), cm(this, "crossOriginIframeMap", new WeakMap), cm(this, "crossOriginIframeMirror", new mQ(Om)), cm(this, "crossOriginIframeStyleMirror", void 0), cm(this, "crossOriginIframeRootIdMap", new WeakMap), cm(this, "mirror", void 0), cm(this, "mutationCb", void 0), cm(this, "wrappedEmit", void 0), cm(this, "loadListener", void 0), cm(this, "pageHideListener", void 0), cm(this, "stylesheetManager", void 0), cm(this, "recordCrossOriginIframes", void 0), cm(this, "messageHandler", void 0), cm(this, "nestedIframeListeners", new Map), cm(this, "attachedWindows", new WeakMap), cm(this, "attachedDocuments", new WeakMap), cm(this, "attachedIframes", new Map), cm(this, "loadListenerDisposers", new WeakMap), cm(this, "iframeElementsById", new Map), cm(this, "pageHideHandlers", new WeakMap), this.mutationCb = kk.mutationCb, this.wrappedEmit = kk.wrappedEmit, this.stylesheetManager = kk.stylesheetManager, this.recordCrossOriginIframes = kk.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new mQ(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = kk.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
+        Vk = class {
+          constructor(VV) {
+            iG(this, "iframes", new WeakMap), iG(this, "crossOriginIframeMap", new WeakMap), iG(this, "crossOriginIframeMirror", new QF(EG)), iG(this, "crossOriginIframeStyleMirror", void 0), iG(this, "crossOriginIframeRootIdMap", new WeakMap), iG(this, "mirror", void 0), iG(this, "mutationCb", void 0), iG(this, "wrappedEmit", void 0), iG(this, "loadListener", void 0), iG(this, "pageHideListener", void 0), iG(this, "stylesheetManager", void 0), iG(this, "recordCrossOriginIframes", void 0), iG(this, "messageHandler", void 0), iG(this, "nestedIframeListeners", new Map), iG(this, "attachedWindows", new WeakMap), iG(this, "attachedDocuments", new WeakMap), iG(this, "attachedIframes", new Map), iG(this, "loadListenerDisposers", new WeakMap), iG(this, "iframeElementsById", new Map), iG(this, "pageHideHandlers", new WeakMap), this.mutationCb = VV.mutationCb, this.wrappedEmit = VV.wrappedEmit, this.stylesheetManager = VV.stylesheetManager, this.recordCrossOriginIframes = VV.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new QF(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = VV.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
           }
-          addIframe(kk) {
-            this.iframes.set(kk, !0), kk.contentWindow && this.crossOriginIframeMap.set(kk.contentWindow, kk)
+          addIframe(VV) {
+            this.iframes.set(VV, !0), VV.contentWindow && this.crossOriginIframeMap.set(VV.contentWindow, VV)
           }
-          registerLoadListenerDisposer(kk, mk) {
-            let Gk = this.loadListenerDisposers.get(kk);
-            Gk || (Gk = new Set, this.loadListenerDisposers.set(kk, Gk)), Gk.add(mk);
-            const Qk = this.mirror.getId(kk); - 1 !== Qk && this.iframeElementsById.set(Qk, kk)
+          registerLoadListenerDisposer(VV, GV) {
+            let FV = this.loadListenerDisposers.get(VV);
+            FV || (FV = new Set, this.loadListenerDisposers.set(VV, FV)), FV.add(GV);
+            const kV = this.mirror.getId(VV); - 1 !== kV && this.iframeElementsById.set(kV, VV)
           }
-          getIframeElementById(kk) {
-            var mk, Gk, Qk;
-            return null !== (mk = null !== (Gk = null === (Qk = this.attachedIframes.get(kk)) || void 0 === Qk ? void 0 : Qk.element) && void 0 !== Gk ? Gk : this.iframeElementsById.get(kk)) && void 0 !== mk ? mk : null
+          getIframeElementById(VV) {
+            var GV, FV, kV;
+            return null !== (GV = null !== (FV = null === (kV = this.attachedIframes.get(VV)) || void 0 === kV ? void 0 : kV.element) && void 0 !== FV ? FV : this.iframeElementsById.get(VV)) && void 0 !== GV ? GV : null
           }
-          forgetIframeId(kk) {
-            this.attachedIframes.delete(kk), this.iframeElementsById.delete(kk)
+          forgetIframeId(VV) {
+            this.attachedIframes.delete(VV), this.iframeElementsById.delete(VV)
           }
-          disposeLoadListeners(kk) {
-            const mk = this.loadListenerDisposers.get(kk);
-            mk && (mk.forEach((kk => dG(kk))), this.loadListenerDisposers.delete(kk))
+          disposeLoadListeners(VV) {
+            const GV = this.loadListenerDisposers.get(VV);
+            GV && (GV.forEach((VV => KF(VV))), this.loadListenerDisposers.delete(VV))
           }
-          removePageHideListener(kk) {
-            const mk = this.pageHideHandlers.get(kk);
-            mk && (mk.forEach((kk => {
+          removePageHideListener(VV) {
+            const GV = this.pageHideHandlers.get(VV);
+            GV && (GV.forEach((VV => {
               let {
-                win: mk,
-                handler: Gk
-              } = kk;
-              JG(mk, "pagehide", Gk)
-            })), this.pageHideHandlers.delete(kk))
+                win: GV,
+                handler: FV
+              } = VV;
+              fF(GV, "pagehide", FV)
+            })), this.pageHideHandlers.delete(VV))
           }
-          addLoadListener(kk) {
-            this.loadListener = kk
+          addLoadListener(VV) {
+            this.loadListener = VV
           }
-          addPageHideListener(kk) {
-            this.pageHideListener = kk
+          addPageHideListener(VV) {
+            this.pageHideListener = VV
           }
           removeLoadListener() {
             this.loadListener = void 0
           }
-          trackIframeContent(kk, mk) {
-            const Gk = this.mirror.getId(kk);
-            return this.attachedIframes.set(Gk, {
-              element: kk,
-              content: mk
-            }), Gk
+          trackIframeContent(VV, GV) {
+            const FV = this.mirror.getId(VV);
+            return this.attachedIframes.set(FV, {
+              element: VV,
+              content: GV
+            }), FV
           }
-          attachIframe(kk, mk) {
-            var Gk;
-            const Qk = this.trackIframeContent(kk, mk);
-            if (kk.contentDocument) {
-              let mk = this.attachedDocuments.get(kk);
-              mk || (mk = new Set, this.attachedDocuments.set(kk, mk)), mk.add(kk.contentDocument)
+          attachIframe(VV, GV) {
+            var FV;
+            const kV = this.trackIframeContent(VV, GV);
+            if (VV.contentDocument) {
+              let GV = this.attachedDocuments.get(VV);
+              GV || (GV = new Set, this.attachedDocuments.set(VV, GV)), GV.add(VV.contentDocument)
             }
             this.mutationCb({
               adds: [{
-                parentId: Qk,
+                parentId: kV,
                 nextId: null,
-                node: mk
+                node: GV
               }],
               removes: [],
               texts: [],
               attributes: [],
               isAttachIframe: !0
             });
-            const hk = kk.contentWindow;
-            if (this.recordCrossOriginIframes && hk && !this.nestedIframeListeners.has(hk)) {
-              const mk = this.handleMessage.bind(this);
-              dG((() => {
-                hk.addEventListener("message", mk), this.nestedIframeListeners.set(hk, mk);
-                let Gk = this.attachedWindows.get(kk);
-                Gk || (Gk = new Set, this.attachedWindows.set(kk, Gk)), Gk.add(hk)
+            const iV = VV.contentWindow;
+            if (this.recordCrossOriginIframes && iV && !this.nestedIframeListeners.has(iV)) {
+              const GV = this.handleMessage.bind(this);
+              KF((() => {
+                iV.addEventListener("message", GV), this.nestedIframeListeners.set(iV, GV);
+                let FV = this.attachedWindows.get(VV);
+                FV || (FV = new Set, this.attachedWindows.set(VV, FV)), FV.add(iV)
               }))
             }
-            dG((() => {
-              const mk = kk.contentWindow;
-              if (!mk) return;
-              let Gk = this.pageHideHandlers.get(kk);
-              if (Gk)
-                for (const kk of Gk)
-                  if (kk.win === mk) return;
-              const Qk = () => {
-                var mk;
-                null === (mk = this.pageHideListener) || void 0 === mk || mk.call(this, kk), kk.contentDocument && this.mirror.removeNodeFromMap(kk.contentDocument)
+            KF((() => {
+              const GV = VV.contentWindow;
+              if (!GV) return;
+              let FV = this.pageHideHandlers.get(VV);
+              if (FV)
+                for (const VV of FV)
+                  if (VV.win === GV) return;
+              const kV = () => {
+                var GV;
+                null === (GV = this.pageHideListener) || void 0 === GV || GV.call(this, VV), VV.contentDocument && this.mirror.removeNodeFromMap(VV.contentDocument)
               };
-              mk.addEventListener("pagehide", Qk), Gk || (Gk = new Set, this.pageHideHandlers.set(kk, Gk)), Gk.add({
-                win: mk,
-                handler: Qk
+              GV.addEventListener("pagehide", kV), FV || (FV = new Set, this.pageHideHandlers.set(VV, FV)), FV.add({
+                win: GV,
+                handler: kV
               })
-            })), null === (Gk = this.loadListener) || void 0 === Gk || Gk.call(this, kk), kk.contentDocument && kk.contentDocument.adoptedStyleSheets && kk.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(kk.contentDocument.adoptedStyleSheets, this.mirror.getId(kk.contentDocument))
+            })), null === (FV = this.loadListener) || void 0 === FV || FV.call(this, VV), VV.contentDocument && VV.contentDocument.adoptedStyleSheets && VV.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(VV.contentDocument.adoptedStyleSheets, this.mirror.getId(VV.contentDocument))
           }
-          handleMessage(kk) {
-            const mk = kk;
-            if ("rrweb" !== mk.data.type || mk.origin !== mk.data.origin) return;
-            if (!kk.source) return;
-            const Gk = this.crossOriginIframeMap.get(kk.source);
-            if (!Gk) return;
-            const Qk = this.transformCrossOriginEvent(Gk, mk.data.event);
-            Qk && this.wrappedEmit(Qk, mk.data.isCheckout)
+          handleMessage(VV) {
+            const GV = VV;
+            if ("rrweb" !== GV.data.type || GV.origin !== GV.data.origin) return;
+            if (!VV.source) return;
+            const FV = this.crossOriginIframeMap.get(VV.source);
+            if (!FV) return;
+            const kV = this.transformCrossOriginEvent(FV, GV.data.event);
+            kV && this.wrappedEmit(kV, GV.data.isCheckout)
           }
-          transformCrossOriginEvent(kk, mk) {
-            switch (mk.type) {
-              case Hk.FullSnapshot: {
-                this.crossOriginIframeMirror.reset(kk), this.crossOriginIframeStyleMirror.reset(kk), this.replaceIdOnNode(mk.data.node, kk);
-                const Gk = mk.data.node.id;
-                return this.crossOriginIframeRootIdMap.set(kk, Gk), this.patchRootIdOnNode(mk.data.node, Gk), this.trackIframeContent(kk, mk.data.node), {
-                  timestamp: mk.timestamp,
-                  type: Hk.IncrementalSnapshot,
+          transformCrossOriginEvent(VV, GV) {
+            switch (GV.type) {
+              case KV.FullSnapshot: {
+                this.crossOriginIframeMirror.reset(VV), this.crossOriginIframeStyleMirror.reset(VV), this.replaceIdOnNode(GV.data.node, VV);
+                const FV = GV.data.node.id;
+                return this.crossOriginIframeRootIdMap.set(VV, FV), this.patchRootIdOnNode(GV.data.node, FV), this.trackIframeContent(VV, GV.data.node), {
+                  timestamp: GV.timestamp,
+                  type: KV.IncrementalSnapshot,
                   data: {
-                    source: Jk.Mutation,
+                    source: yV.Mutation,
                     adds: [{
-                      parentId: this.mirror.getId(kk),
+                      parentId: this.mirror.getId(VV),
                       nextId: null,
-                      node: mk.data.node
+                      node: GV.data.node
                     }],
                     removes: [],
                     texts: [],
@@ -3013,436 +3013,436 @@ export const modules = {
                   }
                 }
               }
-              case Hk.Meta:
-              case Hk.Load:
-              case Hk.DomContentLoaded:
+              case KV.Meta:
+              case KV.Load:
+              case KV.DomContentLoaded:
                 return !1;
-              case Hk.Plugin:
-                return mk;
-              case Hk.Custom:
-                return this.replaceIds(mk.data.payload, kk, ["id", "parentId", "previousId", "nextId"]), mk;
-              case Hk.IncrementalSnapshot:
-                switch (mk.data.source) {
-                  case Jk.Mutation:
-                    return mk.data.adds.forEach((mk => {
-                      this.replaceIds(mk, kk, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(mk.node, kk);
-                      const Gk = this.crossOriginIframeRootIdMap.get(kk);
-                      Gk && this.patchRootIdOnNode(mk.node, Gk)
-                    })), mk.data.removes.forEach((mk => {
-                      this.replaceIds(mk, kk, ["parentId", "id"])
-                    })), mk.data.attributes.forEach((mk => {
-                      this.replaceIds(mk, kk, ["id"])
-                    })), mk.data.texts.forEach((mk => {
-                      this.replaceIds(mk, kk, ["id"])
-                    })), mk;
-                  case Jk.Drag:
-                  case Jk.TouchMove:
-                  case Jk.MouseMove:
-                    return mk.data.positions.forEach((mk => {
-                      this.replaceIds(mk, kk, ["id"])
-                    })), mk;
-                  case Jk.ViewportResize:
+              case KV.Plugin:
+                return GV;
+              case KV.Custom:
+                return this.replaceIds(GV.data.payload, VV, ["id", "parentId", "previousId", "nextId"]), GV;
+              case KV.IncrementalSnapshot:
+                switch (GV.data.source) {
+                  case yV.Mutation:
+                    return GV.data.adds.forEach((GV => {
+                      this.replaceIds(GV, VV, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(GV.node, VV);
+                      const FV = this.crossOriginIframeRootIdMap.get(VV);
+                      FV && this.patchRootIdOnNode(GV.node, FV)
+                    })), GV.data.removes.forEach((GV => {
+                      this.replaceIds(GV, VV, ["parentId", "id"])
+                    })), GV.data.attributes.forEach((GV => {
+                      this.replaceIds(GV, VV, ["id"])
+                    })), GV.data.texts.forEach((GV => {
+                      this.replaceIds(GV, VV, ["id"])
+                    })), GV;
+                  case yV.Drag:
+                  case yV.TouchMove:
+                  case yV.MouseMove:
+                    return GV.data.positions.forEach((GV => {
+                      this.replaceIds(GV, VV, ["id"])
+                    })), GV;
+                  case yV.ViewportResize:
                     return !1;
-                  case Jk.MediaInteraction:
-                  case Jk.MouseInteraction:
-                  case Jk.Scroll:
-                  case Jk.CanvasMutation:
-                  case Jk.Input:
-                    return this.replaceIds(mk.data, kk, ["id"]), mk;
-                  case Jk.StyleSheetRule:
-                  case Jk.StyleDeclaration:
-                    return this.replaceIds(mk.data, kk, ["id"]), this.replaceStyleIds(mk.data, kk, ["styleId"]), mk;
-                  case Jk.Font:
-                    return mk;
-                  case Jk.Selection:
-                    return mk.data.RM.forEach((mk => {
-                      this.replaceIds(mk, kk, ["start", "end"])
-                    })), mk;
-                  case Jk.AdoptedStyleSheet:
-                    var Gk;
-                    return this.replaceIds(mk.data, kk, ["id"]), this.replaceStyleIds(mk.data, kk, ["styleIds"]), null === (Gk = mk.data.styles) || void 0 === Gk || Gk.forEach((mk => {
-                      this.replaceStyleIds(mk, kk, ["styleId"])
-                    })), mk
+                  case yV.MediaInteraction:
+                  case yV.MouseInteraction:
+                  case yV.Scroll:
+                  case yV.CanvasMutation:
+                  case yV.Input:
+                    return this.replaceIds(GV.data, VV, ["id"]), GV;
+                  case yV.StyleSheetRule:
+                  case yV.StyleDeclaration:
+                    return this.replaceIds(GV.data, VV, ["id"]), this.replaceStyleIds(GV.data, VV, ["styleId"]), GV;
+                  case yV.Font:
+                    return GV;
+                  case yV.Selection:
+                    return GV.data.ranges.forEach((GV => {
+                      this.replaceIds(GV, VV, ["start", "end"])
+                    })), GV;
+                  case yV.AdoptedStyleSheet:
+                    var FV;
+                    return this.replaceIds(GV.data, VV, ["id"]), this.replaceStyleIds(GV.data, VV, ["styleIds"]), null === (FV = GV.data.styles) || void 0 === FV || FV.forEach((GV => {
+                      this.replaceStyleIds(GV, VV, ["styleId"])
+                    })), GV
                 }
             }
             return !1
           }
-          replace(kk, mk, Gk, Qk) {
-            for (const hk of Qk)(Array.isArray(mk[hk]) || "number" == typeof mk[hk]) && (mk[hk] = Array.isArray(mk[hk]) ? kk.getIds(Gk, mk[hk]) : kk.getId(Gk, mk[hk]));
-            return mk
+          replace(VV, GV, FV, kV) {
+            for (const iV of kV)(Array.isArray(GV[iV]) || "number" == typeof GV[iV]) && (GV[iV] = Array.isArray(GV[iV]) ? VV.getIds(FV, GV[iV]) : VV.getId(FV, GV[iV]));
+            return GV
           }
-          replaceIds(kk, mk, Gk) {
-            return this.replace(this.crossOriginIframeMirror, kk, mk, Gk)
+          replaceIds(VV, GV, FV) {
+            return this.replace(this.crossOriginIframeMirror, VV, GV, FV)
           }
-          replaceStyleIds(kk, mk, Gk) {
-            return this.replace(this.crossOriginIframeStyleMirror, kk, mk, Gk)
+          replaceStyleIds(VV, GV, FV) {
+            return this.replace(this.crossOriginIframeStyleMirror, VV, GV, FV)
           }
-          replaceIdOnNode(kk, mk) {
-            this.replaceIds(kk, mk, ["id", "rootId"]), "childNodes" in kk && kk.childNodes.forEach((kk => {
-              this.replaceIdOnNode(kk, mk)
+          replaceIdOnNode(VV, GV) {
+            this.replaceIds(VV, GV, ["id", "rootId"]), "childNodes" in VV && VV.childNodes.forEach((VV => {
+              this.replaceIdOnNode(VV, GV)
             }))
           }
-          patchRootIdOnNode(kk, mk) {
-            kk.type === nk.Document || kk.rootId || (kk.rootId = mk), "childNodes" in kk && kk.childNodes.forEach((kk => {
-              this.patchRootIdOnNode(kk, mk)
+          patchRootIdOnNode(VV, GV) {
+            VV.type === LV.Document || VV.rootId || (VV.rootId = GV), "childNodes" in VV && VV.childNodes.forEach((VV => {
+              this.patchRootIdOnNode(VV, GV)
             }))
           }
-          removeIframeById(kk) {
-            const mk = this.attachedIframes.get(kk),
-              Gk = (null == mk ? void 0 : mk.element) || this.iframeElementsById.get(kk) || this.mirror.hK(kk);
-            if (this.iframeElementsById.delete(kk), Gk) {
-              const kk = Gk.contentWindow,
-                mk = this.attachedWindows.get(Gk);
-              mk && (mk.forEach((kk => {
-                const mk = this.nestedIframeListeners.get(kk);
-                mk && (JG(kk, "message", mk), this.nestedIframeListeners.delete(kk)), this.crossOriginIframeMap.delete(kk)
-              })), this.attachedWindows.delete(Gk)), kk && this.nestedIframeListeners.has(kk) && (JG(kk, "message", this.nestedIframeListeners.get(kk)), this.nestedIframeListeners.delete(kk)), kk && this.crossOriginIframeMap.delete(kk), this.iframes.delete(Gk), this.disposeLoadListeners(Gk), this.removePageHideListener(Gk);
-              const Qk = this.attachedDocuments.get(Gk);
-              Qk && (Qk.forEach((kk => {
-                dG((() => this.mirror.removeNodeFromMap(kk)))
-              })), dG((() => WG(Gk, Qk))), this.attachedDocuments.delete(Gk))
+          removeIframeById(VV) {
+            const GV = this.attachedIframes.get(VV),
+              FV = (null == GV ? void 0 : GV.element) || this.iframeElementsById.get(VV) || this.mirror.QJ(VV);
+            if (this.iframeElementsById.delete(VV), FV) {
+              const VV = FV.contentWindow,
+                GV = this.attachedWindows.get(FV);
+              GV && (GV.forEach((VV => {
+                const GV = this.nestedIframeListeners.get(VV);
+                GV && (fF(VV, "message", GV), this.nestedIframeListeners.delete(VV)), this.crossOriginIframeMap.delete(VV)
+              })), this.attachedWindows.delete(FV)), VV && this.nestedIframeListeners.has(VV) && (fF(VV, "message", this.nestedIframeListeners.get(VV)), this.nestedIframeListeners.delete(VV)), VV && this.crossOriginIframeMap.delete(VV), this.iframes.delete(FV), this.disposeLoadListeners(FV), this.removePageHideListener(FV);
+              const kV = this.attachedDocuments.get(FV);
+              kV && (kV.forEach((VV => {
+                KF((() => this.mirror.removeNodeFromMap(VV)))
+              })), KF((() => SF(FV, kV))), this.attachedDocuments.delete(FV))
             }
-            mk && this.attachedIframes.delete(kk)
+            GV && this.attachedIframes.delete(VV)
           }
           cleanupDetachedIframes() {
             if (0 === this.attachedIframes.size) return;
-            const kk = [];
-            this.attachedIframes.forEach(((mk, Gk) => {
-              this.mirror.has(Gk) || kk.push(Gk)
-            })), kk.forEach((kk => this.removeIframeById(kk)))
+            const VV = [];
+            this.attachedIframes.forEach(((GV, FV) => {
+              this.mirror.has(FV) || VV.push(FV)
+            })), VV.forEach((VV => this.removeIframeById(VV)))
           }
           reattachIframes() {
-            this.attachedIframes.forEach(((kk, mk) => {
+            this.attachedIframes.forEach(((VV, GV) => {
               let {
-                content: Gk
-              } = kk;
-              this.mirror.has(mk) ? this.mutationCb({
+                content: FV
+              } = VV;
+              this.mirror.has(GV) ? this.mutationCb({
                 adds: [{
-                  parentId: mk,
+                  parentId: GV,
                   nextId: null,
-                  node: Gk
+                  node: FV
                 }],
                 removes: [],
                 texts: [],
                 attributes: [],
                 isAttachIframe: !0
-              }) : this.attachedIframes.delete(mk)
+              }) : this.attachedIframes.delete(GV)
             }))
           }
           destroy() {
-            this.recordCrossOriginIframes && JG(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((kk, mk) => {
-              JG(mk, "message", kk)
+            this.recordCrossOriginIframes && fF(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((VV, GV) => {
+              fF(GV, "message", VV)
             })), this.nestedIframeListeners.clear();
-            const kk = new Set;
-            this.iframeElementsById.forEach((mk => kk.add(mk))), this.attachedIframes.forEach((mk => {
+            const VV = new Set;
+            this.iframeElementsById.forEach((GV => VV.add(GV))), this.attachedIframes.forEach((GV => {
               let {
-                element: Gk
-              } = mk;
-              return kk.add(Gk)
-            })), kk.forEach((kk => {
-              this.disposeLoadListeners(kk), this.removePageHideListener(kk)
+                element: FV
+              } = GV;
+              return VV.add(FV)
+            })), VV.forEach((VV => {
+              this.disposeLoadListeners(VV), this.removePageHideListener(VV)
             })), this.crossOriginIframeMirror.reset(), this.crossOriginIframeStyleMirror.reset(), this.attachedIframes.clear(), this.crossOriginIframeMap = new WeakMap, this.iframes = new WeakMap, this.crossOriginIframeRootIdMap = new WeakMap, this.loadListenerDisposers = new WeakMap, this.pageHideHandlers = new WeakMap, this.attachedDocuments = new WeakMap, this.attachedWindows = new WeakMap, this.iframeElementsById = new Map
           }
         },
-        QQ = class {
-          constructor(kk) {
-            cm(this, "shadowDoms", new WeakSet), cm(this, "mutationCb", void 0), cm(this, "scrollCb", void 0), cm(this, "bypassOptions", void 0), cm(this, "mirror", void 0), cm(this, "restoreHandlers", []), this.mutationCb = kk.mutationCb, this.scrollCb = kk.scrollCb, this.bypassOptions = kk.bypassOptions, this.mirror = kk.mirror, this.init()
+        Gk = class {
+          constructor(VV) {
+            iG(this, "shadowDoms", new WeakSet), iG(this, "mutationCb", void 0), iG(this, "scrollCb", void 0), iG(this, "bypassOptions", void 0), iG(this, "mirror", void 0), iG(this, "restoreHandlers", []), this.mutationCb = VV.mutationCb, this.scrollCb = VV.scrollCb, this.bypassOptions = VV.bypassOptions, this.mirror = VV.mirror, this.init()
           }
           init() {
             this.reset(), this.patchAttachShadow(Element, document)
           }
-          addShadowRoot(kk, mk) {
-            var Gk, hk;
-            if (!Jm(kk)) return;
-            if (this.shadowDoms.has(kk)) return;
-            this.shadowDoms.add(kk);
-            const ck = null !== (Gk = null === (hk = Tk.host(kk)) || void 0 === hk ? void 0 : hk.ownerDocument) && void 0 !== Gk ? Gk : mk,
+          addShadowRoot(VV, GV) {
+            var FV, iV;
+            if (!KG(VV)) return;
+            if (this.shadowDoms.has(VV)) return;
+            this.shadowDoms.add(VV);
+            const lV = null !== (FV = null === (iV = pV.host(VV)) || void 0 === iV ? void 0 : iV.ownerDocument) && void 0 !== FV ? FV : GV,
               {
-                observer: xk,
-                buffer: Hk
-              } = BG(Qk(Qk({}, this.bypassOptions), {}, {
-                doc: ck,
+                observer: fV,
+                buffer: KV
+              } = WF(kV(kV({}, this.bypassOptions), {}, {
+                doc: lV,
                 mutationCb: this.mutationCb,
                 mirror: this.mirror,
                 shadowDomManager: this
-              }), kk);
+              }), VV);
             this.restoreHandlers.push({
-              doc: ck,
+              doc: lV,
               handler() {
-                xk.disconnect(), Hk.destroy(), Hk.releaseCanvasManager();
-                const kk = bG.indexOf(Hk); - 1 !== kk && bG.splice(kk, 1)
+                fV.disconnect(), KV.destroy(), KV.releaseCanvasManager();
+                const VV = rF.indexOf(KV); - 1 !== VV && rF.splice(VV, 1)
               }
             }), this.restoreHandlers.push({
-              doc: ck,
-              handler: NG(Qk(Qk({}, this.bypassOptions), {}, {
+              doc: lV,
+              handler: vF(kV(kV({}, this.bypassOptions), {}, {
                 scrollCb: this.scrollCb,
-                doc: kk,
+                doc: VV,
                 mirror: this.mirror
               }))
             }), setTimeout((() => {
-              kk.adoptedStyleSheets && kk.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(kk.adoptedStyleSheets, this.mirror.getId(Tk.host(kk))), this.restoreHandlers.push({
-                doc: ck,
-                handler: FG({
+              VV.adoptedStyleSheets && VV.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(VV.adoptedStyleSheets, this.mirror.getId(pV.host(VV))), this.restoreHandlers.push({
+                doc: lV,
+                handler: sF({
                   mirror: this.mirror,
                   stylesheetManager: this.bypassOptions.stylesheetManager
-                }, kk)
+                }, VV)
               })
             }), 0)
           }
-          observeAttachShadow(kk) {
-            dG((() => {
-              const mk = kk.contentWindow,
-                Gk = kk.contentDocument;
-              mk && Gk && this.patchAttachShadow(mk.Element, Gk)
+          observeAttachShadow(VV) {
+            KF((() => {
+              const GV = VV.contentWindow,
+                FV = VV.contentDocument;
+              GV && FV && this.patchAttachShadow(GV.Element, FV)
             }))
           }
-          patchAttachShadow(kk, mk) {
-            const Gk = this;
+          patchAttachShadow(VV, GV) {
+            const FV = this;
             this.restoreHandlers.push({
-              doc: mk,
-              handler: Ik(kk.prototype, "attachShadow", (function(kk) {
-                return function(Qk) {
-                  const hk = kk.call(this, Qk),
-                    ck = Tk.shadowRoot(this);
-                  return ck && vG(this) && Gk.addShadowRoot(ck, mk), hk
+              doc: GV,
+              handler: cV(VV.prototype, "attachShadow", (function(VV) {
+                return function(kV) {
+                  const iV = VV.call(this, kV),
+                    lV = pV.shadowRoot(this);
+                  return lV && pF(this) && FV.addShadowRoot(lV, GV), iV
                 }
               }))
             })
           }
           reset() {
-            this.restoreHandlers.forEach((kk => {
+            this.restoreHandlers.forEach((VV => {
               let {
-                handler: mk
-              } = kk;
+                handler: GV
+              } = VV;
               try {
-                mk()
-              } catch (mk) {}
+                GV()
+              } catch (GV) {}
             })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
           }
-          resetForDoc(kk) {
-            const mk = [];
-            for (const Gk of this.restoreHandlers)
-              if (Gk.doc === kk) try {
-                Gk.handler()
-              } catch (kk) {} else mk.push(Gk);
-            this.restoreHandlers = mk
+          resetForDoc(VV) {
+            const GV = [];
+            for (const FV of this.restoreHandlers)
+              if (FV.doc === VV) try {
+                FV.handler()
+              } catch (VV) {} else GV.push(FV);
+            this.restoreHandlers = GV
           }
         },
-        hQ = "skip-frame";
+        Fk = "skip-frame";
 
-      function cQ(kk) {
-        if ("object" != typeof kk || null === kk) return !1;
+      function kk(VV) {
+        if ("object" != typeof VV || null === VV) return !1;
         const {
-          x: mk,
-          y: Gk,
-          width: Qk,
-          height: hk
-        } = kk;
-        return Number.isFinite(mk) && Number.isFinite(Gk) && Number.isFinite(Qk) && Number.isFinite(hk) && Qk >= 0 && hk >= 0
+          x: GV,
+          y: FV,
+          width: kV,
+          height: iV
+        } = VV;
+        return Number.isFinite(GV) && Number.isFinite(FV) && Number.isFinite(kV) && Number.isFinite(iV) && kV >= 0 && iV >= 0
       }
-      for (var xQ = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", HQ = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), JQ = 0; 64 > JQ; JQ++) HQ[xQ.charCodeAt(JQ)] = JQ;
-      var dQ = function(kk) {
-          var mk, Gk = new Uint8Array(kk),
-            Qk = Gk.length,
-            hk = "";
-          for (mk = 0; Qk > mk; mk += 3) hk += xQ[Gk[mk] >> 2], hk += xQ[(3 & Gk[mk]) << 4 | Gk[mk + 1] >> 4], hk += xQ[(15 & Gk[mk + 1]) << 2 | Gk[mk + 2] >> 6], hk += xQ[63 & Gk[mk + 2]];
-          return Qk % 3 == 2 ? hk = hk.substring(0, hk.length - 1) + "=" : Qk % 3 == 1 && (hk = hk.substring(0, hk.length - 2) + "=="), hk
+      for (var ik = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", lk = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), fk = 0; 64 > fk; fk++) lk[ik.charCodeAt(fk)] = fk;
+      var Kk = function(VV) {
+          var GV, FV = new Uint8Array(VV),
+            kV = FV.length,
+            iV = "";
+          for (GV = 0; kV > GV; GV += 3) iV += ik[FV[GV] >> 2], iV += ik[(3 & FV[GV]) << 4 | FV[GV + 1] >> 4], iV += ik[(15 & FV[GV + 1]) << 2 | FV[GV + 2] >> 6], iV += ik[63 & FV[GV + 2]];
+          return kV % 3 == 2 ? iV = iV.substring(0, iV.length - 1) + "=" : kV % 3 == 1 && (iV = iV.substring(0, iV.length - 2) + "=="), iV
         },
-        ZQ = !1,
-        jQ = new Map,
-        MQ = (kk, mk, Gk) => {
-          if (!kk || !XQ(kk, mk) && "object" != typeof kk) return;
-          const Qk = function(kk, mk) {
-            let Gk = jQ.get(kk);
-            return Gk || (Gk = new Map, jQ.set(kk, Gk)), Gk.has(mk) || Gk.set(mk, []), Gk.get(mk)
-          }(Gk, kk.constructor.name);
-          let hk = Qk.indexOf(kk);
-          return -1 === hk && (hk = Qk.length, Qk.push(kk)), hk
+        yk = !1,
+        Ik = new Map,
+        dk = (VV, GV, FV) => {
+          if (!VV || !Lk(VV, GV) && "object" != typeof VV) return;
+          const kV = function(VV, GV) {
+            let FV = Ik.get(VV);
+            return FV || (FV = new Map, Ik.set(VV, FV)), FV.has(GV) || FV.set(GV, []), FV.get(GV)
+          }(FV, VV.constructor.name);
+          let iV = kV.indexOf(VV);
+          return -1 === iV && (iV = kV.length, kV.push(VV)), iV
         };
 
-      function nQ(kk, mk, Gk, Qk) {
-        if (kk instanceof Array) return kk.map((kk => nQ(kk, mk, Gk, Qk)));
-        if (null === kk) return kk;
-        if (kk instanceof Float32Array || kk instanceof Float64Array || kk instanceof Int32Array || kk instanceof Uint32Array || kk instanceof Uint8Array || kk instanceof Uint16Array || kk instanceof Int16Array || kk instanceof Int8Array || kk instanceof Uint8ClampedArray) return {
-          rr_type: kk.constructor.name,
-          args: [Object.values(kk)]
+      function Xk(VV, GV, FV, kV) {
+        if (VV instanceof Array) return VV.map((VV => Xk(VV, GV, FV, kV)));
+        if (null === VV) return VV;
+        if (VV instanceof Float32Array || VV instanceof Float64Array || VV instanceof Int32Array || VV instanceof Uint32Array || VV instanceof Uint8Array || VV instanceof Uint16Array || VV instanceof Int16Array || VV instanceof Int8Array || VV instanceof Uint8ClampedArray) return {
+          rr_type: VV.constructor.name,
+          args: [Object.values(VV)]
         };
-        if (kk instanceof ArrayBuffer) return {
-          rr_type: kk.constructor.name,
-          base64: dQ(kk)
+        if (VV instanceof ArrayBuffer) return {
+          rr_type: VV.constructor.name,
+          base64: Kk(VV)
         };
-        if (kk instanceof DataView) return {
-          rr_type: kk.constructor.name,
-          args: [nQ(kk.buffer, mk, Gk, Qk), kk.byteOffset, kk.byteLength]
+        if (VV instanceof DataView) return {
+          rr_type: VV.constructor.name,
+          args: [Xk(VV.buffer, GV, FV, kV), VV.byteOffset, VV.byteLength]
         };
-        if (kk instanceof HTMLImageElement) {
-          const mk = kk.constructor.name,
+        if (VV instanceof HTMLImageElement) {
+          const GV = VV.constructor.name,
             {
-              src: Gk
-            } = kk;
+              src: FV
+            } = VV;
           return {
-            rr_type: mk,
-            src: Gk
+            rr_type: GV,
+            src: FV
           }
         }
-        if (kk instanceof HTMLCanvasElement) {
-          const mk = "HTMLImageElement";
-          let Gk;
+        if (VV instanceof HTMLCanvasElement) {
+          const GV = "HTMLImageElement";
+          let FV;
           try {
-            Gk = kk.toDataURL(Qk.type, Qk.quality)
-          } catch (kk) {
-            throw function(kk) {
-              "SecurityError" === (null == kk ? void 0 : kk.name) ? ZQ || (ZQ = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", kk)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", kk)
-            }(kk), kk
+            FV = VV.toDataURL(kV.type, kV.quality)
+          } catch (VV) {
+            throw function(VV) {
+              "SecurityError" === (null == VV ? void 0 : VV.name) ? yk || (yk = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", VV)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", VV)
+            }(VV), VV
           }
           return {
-            rr_type: mk,
-            src: Gk
+            rr_type: GV,
+            src: FV
           }
         }
-        return kk instanceof ImageData ? {
-          rr_type: kk.constructor.name,
-          args: [nQ(kk.data, mk, Gk, Qk), kk.width, kk.height]
-        } : XQ(kk, mk) || "object" == typeof kk ? {
-          rr_type: kk.constructor.name,
-          index: MQ(kk, mk, Gk)
-        } : kk
+        return VV instanceof ImageData ? {
+          rr_type: VV.constructor.name,
+          args: [Xk(VV.data, GV, FV, kV), VV.width, VV.height]
+        } : Lk(VV, GV) || "object" == typeof VV ? {
+          rr_type: VV.constructor.name,
+          index: dk(VV, GV, FV)
+        } : VV
       }
-      var eQ = (kk, mk, Gk, Qk) => kk.map((kk => nQ(kk, mk, Gk, Qk))),
-        XQ = (kk, mk) => {
-          const Gk = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((kk => "function" == typeof mk[kk]));
-          return Boolean(Gk.find((Gk => kk instanceof mk[Gk])))
+      var Mk = (VV, GV, FV, kV) => VV.map((VV => Xk(VV, GV, FV, kV))),
+        Lk = (VV, GV) => {
+          const FV = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((VV => "function" == typeof GV[VV]));
+          return Boolean(FV.find((FV => VV instanceof GV[FV])))
         },
-        UQ = ["webgl", "webgl2"];
+        jk = ["webgl", "webgl2"];
 
-      function gQ(kk) {
-        return "nodeType" in kk
+      function Rk(VV) {
+        return "nodeType" in VV
       }
 
-      function lQ(kk, mk, Gk, hk) {
-        const ck = [];
+      function ek(VV, GV, FV, iV) {
+        const lV = [];
         try {
-          if (hk) {
-            const hk = function(kk, mk, Gk) {
-              const hk = kk.GPUCanvasContext;
-              if ((null == hk ? void 0 : hk.prototype) && "function" == typeof hk.prototype.configure) return Ik(hk.prototype, "configure", (function(hk) {
-                return function(ck) {
-                  const xk = function(kk) {
+          if (iV) {
+            const iV = function(VV, GV, FV) {
+              const iV = VV.GPUCanvasContext;
+              if ((null == iV ? void 0 : iV.prototype) && "function" == typeof iV.prototype.configure) return cV(iV.prototype, "configure", (function(iV) {
+                return function(lV) {
+                  const fV = function(VV) {
                     const {
-                      canvas: mk
-                    } = kk;
-                    return mk && "object" == typeof mk ? mk : null
+                      canvas: GV
+                    } = VV;
+                    return GV && "object" == typeof GV ? GV : null
                   }(this);
-                  if (!xk || gQ(xk) && qG(xk, mk, Gk, !0)) return hk.call(this, ck);
-                  gQ(xk) && !("__context" in xk) && (xk.__context = "webgpu");
-                  const Hk = function(kk) {
-                    const mk = kk.GPUTextureUsage;
-                    return mk ? mk.COPY_SRC | mk.RENDER_ATTACHMENT : null
-                  }(kk);
-                  return hk.call(this, null !== Hk && ck ? Qk(Qk({}, ck), {}, {
-                    usage: "number" == typeof ck.usage ? ck.usage | Hk : Hk
-                  }) : ck)
+                  if (!fV || Rk(fV) && YF(fV, GV, FV, !0)) return iV.call(this, lV);
+                  Rk(fV) && !("__context" in fV) && (fV.__context = "webgpu");
+                  const KV = function(VV) {
+                    const GV = VV.GPUTextureUsage;
+                    return GV ? GV.COPY_SRC | GV.RENDER_ATTACHMENT : null
+                  }(VV);
+                  return iV.call(this, null !== KV && lV ? kV(kV({}, lV), {}, {
+                    usage: "number" == typeof lV.usage ? lV.usage | KV : KV
+                  }) : lV)
                 }
               }))
-            }(kk, mk, Gk);
-            hk && ck.push(hk)
+            }(VV, GV, FV);
+            iV && lV.push(iV)
           }
-          const xk = Ik(kk.HTMLCanvasElement.prototype, "getContext", (function(kk) {
-            return function(Qk) {
-              const ck = function(kk) {
-                return "experimental-webgl" === kk ? "webgl" : kk
-              }(Qk);
-              for (var xk = arguments.length, Hk = new Array(xk > 1 ? xk - 1 : 0), Jk = 1; Jk < xk; Jk++) Hk[Jk - 1] = arguments[Jk];
-              if (!qG(this, mk, Gk, !0) && ("__context" in this || (this.__context = ck), hk && UQ.includes(ck)))
-                if (Hk[0] && "object" == typeof Hk[0]) {
-                  const kk = Hk[0];
-                  kk.preserveDrawingBuffer || (kk.preserveDrawingBuffer = !0)
-                } else Hk.splice(0, 1, {
+          const fV = cV(VV.HTMLCanvasElement.prototype, "getContext", (function(VV) {
+            return function(kV) {
+              const lV = function(VV) {
+                return "experimental-webgl" === VV ? "webgl" : VV
+              }(kV);
+              for (var fV = arguments.length, KV = new Array(fV > 1 ? fV - 1 : 0), yV = 1; yV < fV; yV++) KV[yV - 1] = arguments[yV];
+              if (!YF(this, GV, FV, !0) && ("__context" in this || (this.__context = lV), iV && jk.includes(lV)))
+                if (KV[0] && "object" == typeof KV[0]) {
+                  const VV = KV[0];
+                  VV.preserveDrawingBuffer || (VV.preserveDrawingBuffer = !0)
+                } else KV.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 });
-              return kk.apply(this, [Qk, ...Hk])
+              return VV.apply(this, [kV, ...KV])
             }
           }));
-          ck.push(xk)
-        } catch (kk) {
+          lV.push(fV)
+        } catch (VV) {
           console.warn("failed to patch HTMLCanvasElement.prototype.getContext")
         }
         return () => {
-          ck.forEach((kk => kk()))
+          lV.forEach((VV => VV()))
         }
       }
 
-      function pQ(kk, mk, Gk, Qk, hk, ck, xk) {
-        const Hk = [],
-          Jk = Object.getOwnPropertyNames(kk);
-        for (const dk of Jk)
-          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(dk)) try {
-            if ("function" != typeof kk[dk]) continue;
-            const Jk = Ik(kk, dk, (function(kk) {
+      function gk(VV, GV, FV, kV, iV, lV, fV) {
+        const KV = [],
+          yV = Object.getOwnPropertyNames(VV);
+        for (const IV of yV)
+          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(IV)) try {
+            if ("function" != typeof VV[IV]) continue;
+            const yV = cV(VV, IV, (function(VV) {
               return function() {
-                for (var Hk = arguments.length, Jk = new Array(Hk), Zk = 0; Zk < Hk; Zk++) Jk[Zk] = arguments[Zk];
-                const jk = kk.apply(this, Jk);
-                if (MQ(jk, ck, this), this.canvas && "tagName" in this.canvas && !qG(this.canvas, Qk, hk, !0)) {
-                  let Qk;
+                for (var KV = arguments.length, yV = new Array(KV), dV = 0; dV < KV; dV++) yV[dV] = arguments[dV];
+                const XV = VV.apply(this, yV);
+                if (dk(XV, lV, this), this.canvas && "tagName" in this.canvas && !YF(this.canvas, kV, iV, !0)) {
+                  let kV;
                   try {
-                    Qk = eQ(Jk, ck, this, xk)
-                  } catch (kk) {}
-                  Qk && Gk(this.canvas, {
-                    type: mk,
-                    property: dk,
-                    args: Qk
+                    kV = Mk(yV, lV, this, fV)
+                  } catch (VV) {}
+                  kV && FV(this.canvas, {
+                    type: GV,
+                    property: IV,
+                    args: kV
                   })
                 }
-                return jk
+                return XV
               }
             }));
-            Hk.push(Jk)
-          } catch (ck) {
-            const xk = eG(kk, dk, {
-              set(kk) {
-                this.canvas && "tagName" in this.canvas && !qG(this.canvas, Qk, hk, !0) && Gk(this.canvas, {
-                  type: mk,
-                  property: dk,
-                  args: [kk],
+            KV.push(yV)
+          } catch (lV) {
+            const fV = MF(VV, IV, {
+              set(VV) {
+                this.canvas && "tagName" in this.canvas && !YF(this.canvas, kV, iV, !0) && FV(this.canvas, {
+                  type: GV,
+                  property: IV,
+                  args: [VV],
                   setter: !0
                 })
               }
             });
-            Hk.push(xk)
+            KV.push(fV)
           }
-        return Hk
+        return KV
       }
-      var qQ = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
-        CQ = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", qQ], {
+      var Yk = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
+        wk = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", Yk], {
           type: "text/javascript;charset=utf-8"
         });
 
-      function oQ(kk) {
-        let mk;
+      function Ok(VV) {
+        let GV;
         try {
-          if (mk = CQ && (self.URL || self.webkitURL).createObjectURL(CQ), !mk) throw "";
-          const Gk = new Worker(mk, {
-            name: null == kk ? void 0 : kk.name
+          if (GV = wk && (self.URL || self.webkitURL).createObjectURL(wk), !GV) throw "";
+          const FV = new Worker(GV, {
+            name: null == VV ? void 0 : VV.name
           });
-          return Gk.addEventListener("error", (() => {
-            (self.URL || self.webkitURL).revokeObjectURL(mk)
-          })), Gk
-        } catch (mk) {
-          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(qQ), {
-            name: null == kk ? void 0 : kk.name
+          return FV.addEventListener("error", (() => {
+            (self.URL || self.webkitURL).revokeObjectURL(GV)
+          })), FV
+        } catch (GV) {
+          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Yk), {
+            name: null == VV ? void 0 : VV.name
           })
         }
       }
-      var RQ = "A page CSP that omits blob: from worker-src or script-src blocks it";
+      var tk = "A page CSP that omits blob: from worker-src or script-src blocks it";
 
-      function PQ(kk) {
-        for (var mk = arguments.length, Gk = new Array(mk > 1 ? mk - 1 : 0), Qk = 1; Qk < mk; Qk++) Gk[Qk - 1] = arguments[Qk];
-        console.warn(`[replay] canvas capture: ${kk}`, ...Gk)
+      function qk(VV) {
+        for (var GV = arguments.length, FV = new Array(GV > 1 ? GV - 1 : 0), kV = 1; kV < GV; kV++) FV[kV - 1] = arguments[kV];
+        console.warn(`[replay] canvas capture: ${VV}`, ...FV)
       }
-      var LQ, iQ, IQ, TQ = class {
+      var Ak, Tk, ck, pk = class {
           onFullSnapshot() {
-            var kk;
-            null === (kk = this.resetFrameDedup) || void 0 === kk || kk.call(this)
+            var VV;
+            null === (VV = this.resetFrameDedup) || void 0 === VV || VV.call(this)
           }
           acquire() {
             this.refCount += 1
@@ -3465,66 +3465,66 @@ export const modules = {
           unlock() {
             this.locked = !1
           }
-          constructor(kk) {
-            cm(this, "pendingCanvasMutations", new Map), cm(this, "rafStamps", {
+          constructor(VV) {
+            iG(this, "pendingCanvasMutations", new Map), iG(this, "rafStamps", {
               latestId: 0,
               invokeId: null
-            }), cm(this, "mirror", void 0), cm(this, "mutationCb", void 0), cm(this, "resetObservers", void 0), cm(this, "frozen", !1), cm(this, "locked", !1), cm(this, "rafIdTimestamp", null), cm(this, "rafIdFlush", null), cm(this, "refCount", 0), cm(this, "torndown", !1), cm(this, "resetFrameDedup", null), cm(this, "processMutation", ((kk, mk) => {
-              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(kk) || this.pendingCanvasMutations.set(kk, []), this.pendingCanvasMutations.get(kk).push(mk)
+            }), iG(this, "mirror", void 0), iG(this, "mutationCb", void 0), iG(this, "resetObservers", void 0), iG(this, "frozen", !1), iG(this, "locked", !1), iG(this, "rafIdTimestamp", null), iG(this, "rafIdFlush", null), iG(this, "refCount", 0), iG(this, "torndown", !1), iG(this, "resetFrameDedup", null), iG(this, "processMutation", ((VV, GV) => {
+              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(VV) || this.pendingCanvasMutations.set(VV, []), this.pendingCanvasMutations.get(VV).push(GV)
             }));
             const {
-              sampling: mk = "all",
-              win: Gk,
-              blockClass: Qk,
-              blockSelector: hk,
-              recordCanvas: ck,
-              dataURLOptions: xk,
-              resolutionScale: Hk,
-              canvasMasking: Jk
-            } = kk;
-            this.mutationCb = kk.mutationCb, this.mirror = kk.mirror, ck && "all" === mk && this.initCanvasMutationObserver(Gk, Qk, hk, xk), ck && "number" == typeof mk && this.initCanvasFPSObserver(mk, Gk, Qk, hk, {
-              dataURLOptions: xk,
-              resolutionScale: Hk,
-              canvasMasking: Jk
+              sampling: GV = "all",
+              win: FV,
+              blockClass: kV,
+              blockSelector: iV,
+              recordCanvas: lV,
+              dataURLOptions: fV,
+              resolutionScale: KV,
+              canvasMasking: yV
+            } = VV;
+            this.mutationCb = VV.mutationCb, this.mirror = VV.mirror, lV && "all" === GV && this.initCanvasMutationObserver(FV, kV, iV, fV), lV && "number" == typeof GV && this.initCanvasFPSObserver(GV, FV, kV, iV, {
+              dataURLOptions: fV,
+              resolutionScale: KV,
+              canvasMasking: yV
             })
           }
-          initCanvasFPSObserver(kk, mk, Gk, Qk, hk) {
-            var xk = this;
-            if (!("OffscreenCanvas" in mk)) return void PQ("disabled because this browser does not support OffscreenCanvas");
-            const Hk = "number" == typeof hk.resolutionScale && Number.isFinite(hk.resolutionScale) ? Math.min(1, Math.max(.1, hk.resolutionScale)) : 1,
-              Jk = lQ(mk, Gk, Qk, !0),
-              dk = new Map;
-            let Zk;
+          initCanvasFPSObserver(VV, GV, FV, kV, iV) {
+            var fV = this;
+            if (!("OffscreenCanvas" in GV)) return void qk("disabled because this browser does not support OffscreenCanvas");
+            const KV = "number" == typeof iV.resolutionScale && Number.isFinite(iV.resolutionScale) ? Math.min(1, Math.max(.1, iV.resolutionScale)) : 1,
+              yV = ek(GV, FV, kV, !0),
+              IV = new Map;
+            let dV;
             try {
-              Zk = new oQ
-            } catch (kk) {
-              return PQ(`disabled because the encode worker did not start. ${RQ}`, kk), void Jk()
+              dV = new Ok
+            } catch (VV) {
+              return qk(`disabled because the encode worker did not start. ${tk}`, VV), void yV()
             }
-            let Mk = !1;
-            Zk.onerror = kk => {
-              var mk;
-              Mk = !0, PQ(`stopped because the encode worker failed. ${RQ}`, kk), cancelAnimationFrame(Uk), null === (mk = Zk.terminate) || void 0 === mk || mk.call(Zk), this.resetFrameDedup = null
+            let MV = !1;
+            dV.onerror = VV => {
+              var GV;
+              MV = !0, qk(`stopped because the encode worker failed. ${tk}`, VV), cancelAnimationFrame(eV), null === (GV = dV.terminate) || void 0 === GV || GV.call(dV), this.resetFrameDedup = null
             }, this.resetFrameDedup = () => {
-              Zk.postMessage({
+              dV.postMessage({
                 resetFrameDedup: !0
               })
-            }, Zk.onmessage = kk => {
+            }, dV.onmessage = VV => {
               const {
-                id: mk
-              } = kk.data;
-              if (dk.set(mk, !1), !("base64" in kk.data)) return;
+                id: GV
+              } = VV.data;
+              if (IV.set(GV, !1), !("base64" in VV.data)) return;
               const {
-                base64: Gk,
-                type: Qk,
-                displayWidth: hk,
-                displayHeight: ck
-              } = kk.data;
+                base64: FV,
+                type: kV,
+                displayWidth: iV,
+                displayHeight: lV
+              } = VV.data;
               this.mutationCb({
-                id: mk,
-                type: jk["2D"],
+                id: GV,
+                type: XV["2D"],
                 commands: [{
                   property: "clearRect",
-                  args: [0, 0, hk, ck]
+                  args: [0, 0, iV, lV]
                 }, {
                   property: "drawImage",
                   args: [{
@@ -3533,481 +3533,481 @@ export const modules = {
                       rr_type: "Blob",
                       data: [{
                         rr_type: "ArrayBuffer",
-                        base64: Gk
+                        base64: FV
                       }],
-                      type: Qk
+                      type: kV
                     }]
-                  }, 0, 0, hk, ck]
+                  }, 0, 0, iV, lV]
                 }],
-                displayWidth: hk,
-                displayHeight: ck
+                displayWidth: iV,
+                displayHeight: lV
               })
             };
-            let nk = !1,
-              ek = !1;
-            const Xk = 1e3 / kk;
-            let Uk, gk = 0;
-            const lk = kk => {
-              var Jk;
-              Mk || (gk && Xk > kk - gk || (gk = kk, (() => {
-                const kk = [],
-                  hk = mk => {
+            let LV = !1,
+              jV = !1;
+            const RV = 1e3 / VV;
+            let eV, gV = 0;
+            const YV = VV => {
+              var yV;
+              MV || (gV && RV > VV - gV || (gV = VV, (() => {
+                const VV = [],
+                  iV = GV => {
                     try {
-                      mk.querySelectorAll("canvas").forEach((mk => {
-                        qG(mk, Gk, Qk, !0) || kk.push(mk)
-                      })), mk.querySelectorAll("*").forEach((kk => {
-                        kk.shadowRoot && hk(kk.shadowRoot)
+                      GV.querySelectorAll("canvas").forEach((GV => {
+                        YF(GV, FV, kV, !0) || VV.push(GV)
+                      })), GV.querySelectorAll("*").forEach((VV => {
+                        VV.shadowRoot && iV(VV.shadowRoot)
                       }))
-                    } catch (kk) {}
+                    } catch (VV) {}
                   };
-                return hk(mk.document), kk
-              })().forEach((Jk = ck((function*(kk) {
-                const mk = xk.mirror.getId(kk);
-                if (-1 !== mk && !dk.get(mk) && 0 !== kk.width && 0 !== kk.height) {
-                  dk.set(mk, !0);
+                return iV(GV.document), VV
+              })().forEach((yV = lV((function*(VV) {
+                const GV = fV.mirror.getId(VV);
+                if (-1 !== GV && !IV.get(GV) && 0 !== VV.width && 0 !== VV.height) {
+                  IV.set(GV, !0);
                   try {
-                    if (["webgl", "webgl2"].includes(kk.__context)) {
-                      var Gk, Qk;
-                      const hk = kk.getContext(kk.__context);
-                      if (null == hk || null === (Gk = hk.isContextLost) || void 0 === Gk ? void 0 : Gk.call(hk)) return void dk.set(mk, !1);
-                      !1 === (null == hk || null === (Qk = hk.getContextAttributes()) || void 0 === Qk ? void 0 : Qk.preserveDrawingBuffer) && hk.clear(hk.COLOR_BUFFER_BIT)
+                    if (["webgl", "webgl2"].includes(VV.__context)) {
+                      var FV, kV;
+                      const iV = VV.getContext(VV.__context);
+                      if (null == iV || null === (FV = iV.isContextLost) || void 0 === FV ? void 0 : FV.call(iV)) return void IV.set(GV, !1);
+                      !1 === (null == iV || null === (kV = iV.getContextAttributes()) || void 0 === kV ? void 0 : kV.preserveDrawingBuffer) && iV.clear(iV.COLOR_BUFFER_BIT)
                     }
-                    const ck = kk.clientWidth || kk.width,
-                      xk = kk.clientHeight || kk.height,
-                      Jk = Math.max(1, Math.round(ck * Hk)),
-                      jk = Math.max(1, Math.round(xk * Hk)),
-                      Mk = function(kk, mk, Gk, Qk, hk, ck) {
-                        if (!kk || "function" != typeof kk.regionsFn) return;
-                        let xk;
+                    const lV = VV.clientWidth || VV.width,
+                      fV = VV.clientHeight || VV.height,
+                      yV = Math.max(1, Math.round(lV * KV)),
+                      XV = Math.max(1, Math.round(fV * KV)),
+                      MV = function(VV, GV, FV, kV, iV, lV) {
+                        if (!VV || "function" != typeof VV.regionsFn) return;
+                        let fV;
                         try {
-                          xk = kk.regionsFn(mk)
-                        } catch (kk) {
-                          return hQ
+                          fV = VV.regionsFn(GV)
+                        } catch (VV) {
+                          return Fk
                         }
-                        if (void 0 === xk) return;
-                        if (!Array.isArray(xk) || !xk.every(cQ)) return hQ;
-                        const Hk = Gk / hk,
-                          Jk = Qk / ck;
-                        return xk.filter((kk => kk.width > 0 && kk.height > 0)).map((kk => {
-                          const mk = Math.floor(kk.x * Hk),
-                            Gk = Math.floor(kk.y * Jk);
+                        if (void 0 === fV) return;
+                        if (!Array.isArray(fV) || !fV.every(kk)) return Fk;
+                        const KV = FV / iV,
+                          yV = kV / lV;
+                        return fV.filter((VV => VV.width > 0 && VV.height > 0)).map((VV => {
+                          const GV = Math.floor(VV.x * KV),
+                            FV = Math.floor(VV.y * yV);
                           return {
-                            x: mk,
-                            y: Gk,
-                            width: Math.ceil((kk.x + kk.width) * Hk) - mk,
-                            height: Math.ceil((kk.y + kk.height) * Jk) - Gk
+                            x: GV,
+                            y: FV,
+                            width: Math.ceil((VV.x + VV.width) * KV) - GV,
+                            height: Math.ceil((VV.y + VV.height) * yV) - FV
                           }
                         }))
-                      }(hk.canvasMasking, kk, Jk, jk, ck, xk);
-                    if ("skip-frame" === Mk) return nk || (nk = !0, PQ("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void dk.set(mk, !1);
-                    const ek = yield createImageBitmap(kk, 1 > Hk ? {
-                      resizeWidth: Jk,
-                      resizeHeight: jk,
+                      }(iV.canvasMasking, VV, yV, XV, lV, fV);
+                    if ("skip-frame" === MV) return LV || (LV = !0, qk("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void IV.set(GV, !1);
+                    const jV = yield createImageBitmap(VV, 1 > KV ? {
+                      resizeWidth: yV,
+                      resizeHeight: XV,
                       resizeQuality: "medium"
                     } : {
-                      resizeWidth: Jk,
-                      resizeHeight: jk
+                      resizeWidth: yV,
+                      resizeHeight: XV
                     });
-                    Zk.postMessage({
-                      id: mk,
-                      bitmap: ek,
-                      width: Jk,
-                      height: jk,
-                      displayWidth: ck,
-                      displayHeight: xk,
-                      dataURLOptions: hk.dataURLOptions,
-                      maskRegions: Mk
-                    }, [ek])
-                  } catch (kk) {
-                    ek || (ek = !0, PQ("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", kk)), dk.set(mk, !1)
+                    dV.postMessage({
+                      id: GV,
+                      bitmap: jV,
+                      width: yV,
+                      height: XV,
+                      displayWidth: lV,
+                      displayHeight: fV,
+                      dataURLOptions: iV.dataURLOptions,
+                      maskRegions: MV
+                    }, [jV])
+                  } catch (VV) {
+                    jV || (jV = !0, qk("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", VV)), IV.set(GV, !1)
                   }
                 }
-              })), function(kk) {
-                return Jk.apply(this, arguments)
-              }))), Uk = requestAnimationFrame(lk))
+              })), function(VV) {
+                return yV.apply(this, arguments)
+              }))), eV = requestAnimationFrame(YV))
             };
-            Uk = requestAnimationFrame(lk), this.resetObservers = () => {
-              var kk;
-              Jk(), cancelAnimationFrame(Uk), null === (kk = Zk.terminate) || void 0 === kk || kk.call(Zk), this.resetFrameDedup = null
+            eV = requestAnimationFrame(YV), this.resetObservers = () => {
+              var VV;
+              yV(), cancelAnimationFrame(eV), null === (VV = dV.terminate) || void 0 === VV || VV.call(dV), this.resetFrameDedup = null
             }
           }
-          initCanvasMutationObserver(kk, mk, Gk, Qk) {
+          initCanvasMutationObserver(VV, GV, FV, kV) {
             this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-            const hk = lQ(kk, mk, Gk, !1),
-              ck = function(kk, mk, Gk, Qk, hk) {
-                const ck = [],
-                  xk = Object.getOwnPropertyNames(mk.CanvasRenderingContext2D.prototype);
-                for (const Hk of xk) try {
-                  if ("function" != typeof mk.CanvasRenderingContext2D.prototype[Hk]) continue;
-                  const xk = Ik(mk.CanvasRenderingContext2D.prototype, Hk, (function(ck) {
+            const iV = ek(VV, GV, FV, !1),
+              lV = function(VV, GV, FV, kV, iV) {
+                const lV = [],
+                  fV = Object.getOwnPropertyNames(GV.CanvasRenderingContext2D.prototype);
+                for (const KV of fV) try {
+                  if ("function" != typeof GV.CanvasRenderingContext2D.prototype[KV]) continue;
+                  const fV = cV(GV.CanvasRenderingContext2D.prototype, KV, (function(lV) {
                     return function() {
-                      for (var xk = arguments.length, Jk = new Array(xk), dk = 0; dk < xk; dk++) Jk[dk] = arguments[dk];
-                      return qG(this.canvas, Gk, Qk, !0) || setTimeout((() => {
-                        let Gk;
+                      for (var fV = arguments.length, yV = new Array(fV), IV = 0; IV < fV; IV++) yV[IV] = arguments[IV];
+                      return YF(this.canvas, FV, kV, !0) || setTimeout((() => {
+                        let FV;
                         try {
-                          Gk = eQ(Jk, mk, this, hk)
-                        } catch (kk) {
+                          FV = Mk(yV, GV, this, iV)
+                        } catch (VV) {
                           return
                         }
-                        kk(this.canvas, {
-                          type: jk["2D"],
-                          property: Hk,
-                          args: Gk
+                        VV(this.canvas, {
+                          type: XV["2D"],
+                          property: KV,
+                          args: FV
                         })
-                      }), 0), ck.apply(this, Jk)
+                      }), 0), lV.apply(this, yV)
                     }
                   }));
-                  ck.push(xk)
-                } catch (hk) {
-                  const xk = eG(mk.CanvasRenderingContext2D.prototype, Hk, {
-                    set(mk) {
-                      qG(this.canvas, Gk, Qk, !0) || kk(this.canvas, {
-                        type: jk["2D"],
-                        property: Hk,
-                        args: [mk],
+                  lV.push(fV)
+                } catch (iV) {
+                  const fV = MF(GV.CanvasRenderingContext2D.prototype, KV, {
+                    set(GV) {
+                      YF(this.canvas, FV, kV, !0) || VV(this.canvas, {
+                        type: XV["2D"],
+                        property: KV,
+                        args: [GV],
                         setter: !0
                       })
                     }
                   });
-                  ck.push(xk)
+                  lV.push(fV)
                 }
                 return () => {
-                  ck.forEach((kk => kk()))
+                  lV.forEach((VV => VV()))
                 }
-              }(this.processMutation.bind(this), kk, mk, Gk, Qk),
-              xk = function(kk, mk, Gk, Qk, hk) {
-                const ck = [];
-                return void 0 !== mk.WebGLRenderingContext && ck.push(...pQ(mk.WebGLRenderingContext.prototype, jk.WebGL, kk, Gk, Qk, mk, hk)), void 0 !== mk.WebGL2RenderingContext && ck.push(...pQ(mk.WebGL2RenderingContext.prototype, jk.WebGL2, kk, Gk, Qk, mk, hk)), () => {
-                  ck.forEach((kk => kk()))
+              }(this.processMutation.bind(this), VV, GV, FV, kV),
+              fV = function(VV, GV, FV, kV, iV) {
+                const lV = [];
+                return void 0 !== GV.WebGLRenderingContext && lV.push(...gk(GV.WebGLRenderingContext.prototype, XV.WebGL, VV, FV, kV, GV, iV)), void 0 !== GV.WebGL2RenderingContext && lV.push(...gk(GV.WebGL2RenderingContext.prototype, XV.WebGL2, VV, FV, kV, GV, iV)), () => {
+                  lV.forEach((VV => VV()))
                 }
-              }(this.processMutation.bind(this), kk, mk, Gk, Qk);
+              }(this.processMutation.bind(this), VV, GV, FV, kV);
             this.resetObservers = () => {
-              hk(), ck(), xk()
+              iV(), lV(), fV()
             }
           }
           startPendingCanvasMutationFlusher() {
             this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
           startRAFTimestamping() {
-            const kk = mk => {
-              this.rafStamps.latestId = mk, this.rafIdTimestamp = requestAnimationFrame(kk)
+            const VV = GV => {
+              this.rafStamps.latestId = GV, this.rafIdTimestamp = requestAnimationFrame(VV)
             };
-            this.rafIdTimestamp = requestAnimationFrame(kk)
+            this.rafIdTimestamp = requestAnimationFrame(VV)
           }
           flushPendingCanvasMutations() {
-            this.pendingCanvasMutations.forEach(((kk, mk) => {
-              const Gk = this.mirror.getId(mk);
-              this.flushPendingCanvasMutationFor(mk, Gk)
+            this.pendingCanvasMutations.forEach(((VV, GV) => {
+              const FV = this.mirror.getId(GV);
+              this.flushPendingCanvasMutationFor(GV, FV)
             })), this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
-          flushPendingCanvasMutationFor(kk, mk) {
+          flushPendingCanvasMutationFor(VV, GV) {
             if (this.frozen || this.locked) return;
-            const Gk = this.pendingCanvasMutations.get(kk);
-            if (!Gk || -1 === mk) return;
-            const Qk = Gk.map((kk => function(kk, mk) {
-                if (null == kk) return {};
-                var Gk, Qk, hk = function(kk, mk) {
-                  if (null == kk) return {};
-                  var Gk = {};
-                  for (var Qk in kk)
-                    if ({}.hasOwnProperty.call(kk, Qk)) {
-                      if (mk.includes(Qk)) continue;
-                      Gk[Qk] = kk[Qk]
-                    } return Gk
-                }(kk, mk);
+            const FV = this.pendingCanvasMutations.get(VV);
+            if (!FV || -1 === GV) return;
+            const kV = FV.map((VV => function(VV, GV) {
+                if (null == VV) return {};
+                var FV, kV, iV = function(VV, GV) {
+                  if (null == VV) return {};
+                  var FV = {};
+                  for (var kV in VV)
+                    if ({}.hasOwnProperty.call(VV, kV)) {
+                      if (GV.includes(kV)) continue;
+                      FV[kV] = VV[kV]
+                    } return FV
+                }(VV, GV);
                 if (Object.getOwnPropertySymbols) {
-                  var ck = Object.getOwnPropertySymbols(kk);
-                  for (Qk = 0; ck.length > Qk; Qk++) mk.includes(Gk = ck[Qk]) || {}.propertyIsEnumerable.call(kk, Gk) && (hk[Gk] = kk[Gk])
+                  var lV = Object.getOwnPropertySymbols(VV);
+                  for (kV = 0; lV.length > kV; kV++) GV.includes(FV = lV[kV]) || {}.propertyIsEnumerable.call(VV, FV) && (iV[FV] = VV[FV])
                 }
-                return hk
-              }(kk, xk))),
+                return iV
+              }(VV, fV))),
               {
-                type: hk
-              } = Gk[0];
+                type: iV
+              } = FV[0];
             this.mutationCb({
-              id: mk,
-              type: hk,
-              commands: Qk
-            }), this.pendingCanvasMutations.delete(kk)
+              id: GV,
+              type: iV,
+              commands: kV
+            }), this.pendingCanvasMutations.delete(VV)
           }
         },
-        vQ = class {
-          constructor(kk) {
-            var mk;
-            cm(this, "trackedLinkElements", new WeakSet), cm(this, "pendingDeferredSheets", new Set), cm(this, "mutationCb", void 0), cm(this, "adoptedStyleSheetCb", void 0), cm(this, "maskAllElementAttributes", void 0), cm(this, "maskAttributeFn", void 0), cm(this, "styleMirror", new IG), this.mutationCb = kk.mutationCb, this.adoptedStyleSheetCb = kk.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (mk = kk.maskAllElementAttributes) && void 0 !== mk && mk, this.maskAttributeFn = kk.maskAttributeFn
+        ak = class {
+          constructor(VV) {
+            var GV;
+            iG(this, "trackedLinkElements", new WeakSet), iG(this, "pendingDeferredSheets", new Set), iG(this, "mutationCb", void 0), iG(this, "adoptedStyleSheetCb", void 0), iG(this, "maskAllElementAttributes", void 0), iG(this, "maskAttributeFn", void 0), iG(this, "styleMirror", new TF), this.mutationCb = VV.mutationCb, this.adoptedStyleSheetCb = VV.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (GV = VV.maskAllElementAttributes) && void 0 !== GV && GV, this.maskAttributeFn = VV.maskAttributeFn
           }
-          attachLinkElement(kk, mk) {
-            "_cssText" in mk.attributes && this.mutationCb({
+          attachLinkElement(VV, GV) {
+            "_cssText" in GV.attributes && this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: mk.id,
-                attributes: mk.attributes
+                id: GV.id,
+                attributes: GV.attributes
               }]
-            }), this.trackLinkElement(kk)
+            }), this.trackLinkElement(VV)
           }
-          beginDeferredLinkInlining(kk, mk) {
-            if (-1 === mk || !kk.isConnected) return null;
-            let Gk = null,
-              Qk = null;
+          beginDeferredLinkInlining(VV, GV) {
+            if (-1 === GV || !VV.isConnected) return null;
+            let FV = null,
+              kV = null;
             try {
-              Qk = kk.sheet, Qk && (Gk = function(kk) {
-                const mk = [];
-                let Gk = !1,
-                  Qk = null;
-                const hk = new Map;
+              kV = VV.sheet, kV && (FV = function(VV) {
+                const GV = [];
+                let FV = !1,
+                  kV = null;
+                const iV = new Map;
 
-                function ck(kk) {
-                  const hk = mk.pop();
-                  if ("group" === hk.kind) {
-                    if (null === kk) {
-                      for (; mk.length > 0 && "group" === mk[mk.length - 1].kind;) mk.pop();
-                      return void ck(null)
+                function lV(VV) {
+                  const iV = GV.pop();
+                  if ("group" === iV.kind) {
+                    if (null === VV) {
+                      for (; GV.length > 0 && "group" === GV[GV.length - 1].kind;) GV.pop();
+                      return void lV(null)
                     }
-                    const Gk = mk[mk.length - 1];
-                    return Gk.parts.push(kk), void(Gk.index += 1)
+                    const FV = GV[GV.length - 1];
+                    return FV.parts.push(VV), void(FV.index += 1)
                   }
-                  if (!hk.importRule) return Gk = !0, void(Qk = kk);
-                  xk(mk[mk.length - 1], hk.importRule, kk)
+                  if (!iV.importRule) return FV = !0, void(kV = VV);
+                  fV(GV[GV.length - 1], iV.importRule, VV)
                 }
 
-                function xk(kk, mk, Gk) {
+                function fV(VV, GV, FV) {
                   try {
-                    let hk;
+                    let iV;
                     try {
-                      hk = Gk || Zm(mk)
-                    } catch (kk) {
-                      hk = mk.cssText
+                      iV = FV || IG(GV)
+                    } catch (VV) {
+                      iV = GV.cssText
                     }
                     try {
-                      var Qk;
-                      hk && (null === (Qk = mk.styleSheet) || void 0 === Qk ? void 0 : Qk.href) && (hk = um(hk, mk.styleSheet.href))
-                    } catch (kk) {}
-                    hk && kk.parts.push(hk), kk.index += 1
-                  } catch (kk) {
-                    ck(null)
+                      var kV;
+                      iV && (null === (kV = GV.styleSheet) || void 0 === kV ? void 0 : kV.href) && (iV = BG(iV, GV.styleSheet.href))
+                    } catch (VV) {}
+                    iV && VV.parts.push(iV), VV.index += 1
+                  } catch (VV) {
+                    lV(null)
                   }
                 }
 
-                function Hk(kk) {
-                  const Gk = kk.rules[kk.index];
-                  if ("sheet" === kk.kind && Xm(Gk)) {
-                    const Qk = hk.get(Gk);
-                    return null === Qk ? (kk.parts.push(Gk.cssText), void(kk.index += 1)) : Qk ? void mk.push({
+                function KV(VV) {
+                  const FV = VV.rules[VV.index];
+                  if ("sheet" === VV.kind && jG(FV)) {
+                    const kV = iV.get(FV);
+                    return null === kV ? (VV.parts.push(FV.cssText), void(VV.index += 1)) : kV ? void GV.push({
                       kind: "sheet",
-                      sheet: Qk.sheet,
-                      rules: Qk.rules,
-                      sheetHref: Qk.sheetHref,
+                      sheet: kV.sheet,
+                      rules: kV.rules,
+                      sheetHref: kV.sheetHref,
                       index: 0,
                       parts: [],
-                      importRule: Gk
-                    }) : void xk(kk, Gk, null)
+                      importRule: FV
+                    }) : void fV(VV, FV, null)
                   }
-                  if (function(kk, Gk) {
+                  if (function(VV, FV) {
                       try {
-                        const Qk = function(kk) {
-                          const mk = kk;
-                          if (!mk.cssRules || 0 === mk.cssRules.length) return null;
-                          if (mk.media && "string" == typeof mk.media.mediaText) return `@media ${mk.media.mediaText} {`;
-                          if (Um(kk)) {
-                            if ("number" == typeof mk.type && 1 !== mk.type) return null;
-                            const Gk = mk.style ? mk.style.cssText : "";
-                            return `${kk.selectorText} {${Gk?" "+Gk:""}`
+                        const kV = function(VV) {
+                          const GV = VV;
+                          if (!GV.cssRules || 0 === GV.cssRules.length) return null;
+                          if (GV.media && "string" == typeof GV.media.mediaText) return `@media ${GV.media.mediaText} {`;
+                          if (RG(VV)) {
+                            if ("number" == typeof GV.type && 1 !== GV.type) return null;
+                            const FV = GV.style ? GV.style.cssText : "";
+                            return `${VV.selectorText} {${FV?" "+FV:""}`
                           }
-                          if ("containerName" in mk) return "string" != typeof mk.containerQuery || mk.containerName && !gm.test(mk.containerName) ? null : `@container ${mk.containerName?`${mk.containerName} `:""}${mk.containerQuery} {`;
-                          if ("string" == typeof mk.conditionText) {
-                            let Qk = "";
+                          if ("containerName" in GV) return "string" != typeof GV.containerQuery || GV.containerName && !eG.test(GV.containerName) ? null : `@container ${GV.containerName?`${GV.containerName} `:""}${GV.containerQuery} {`;
+                          if ("string" == typeof GV.conditionText) {
+                            let kV = "";
                             try {
-                              var Gk;
-                              Qk = (null === (Gk = kk.constructor) || void 0 === Gk ? void 0 : Gk.name) || ""
-                            } catch (kk) {
+                              var FV;
+                              kV = (null === (FV = VV.constructor) || void 0 === FV ? void 0 : FV.name) || ""
+                            } catch (VV) {
                               return null
                             }
-                            return "" === Qk || "Object" === Qk || "CSSSupportsRule" === Qk ? `@supports ${mk.conditionText} {` : null
+                            return "" === kV || "Object" === kV || "CSSSupportsRule" === kV ? `@supports ${GV.conditionText} {` : null
                           }
-                          return "string" == typeof mk.name ? "keyText" in mk.cssRules[0] ? gm.test(mk.name) ? `@keyframes ${mk.name} {` : null : "" === mk.name ? "@layer {" : lm.test(mk.name) ? `@layer ${mk.name} {` : null : null
-                        }(kk);
-                        if (null === Qk) return !1;
-                        const hk = Gk.sheetHref;
-                        return mk.push({
+                          return "string" == typeof GV.name ? "keyText" in GV.cssRules[0] ? eG.test(GV.name) ? `@keyframes ${GV.name} {` : null : "" === GV.name ? "@layer {" : gG.test(GV.name) ? `@layer ${GV.name} {` : null : null
+                        }(VV);
+                        if (null === kV) return !1;
+                        const iV = FV.sheetHref;
+                        return GV.push({
                           kind: "group",
-                          rules: Array.from(kk.cssRules),
-                          sheetHref: hk,
+                          rules: Array.from(VV.cssRules),
+                          sheetHref: iV,
                           index: 0,
                           parts: [],
-                          prelude: hk ? um(Qk, hk) : Qk,
-                          fixColons: "sheet" === Gk.kind && Um(kk) && kk.selectorText.includes(":")
+                          prelude: iV ? BG(kV, iV) : kV,
+                          fixColons: "sheet" === FV.kind && RG(VV) && VV.selectorText.includes(":")
                         }), !0
-                      } catch (kk) {
+                      } catch (VV) {
                         return !1
                       }
-                    }(Gk, kk)) return;
-                  let Qk = Gk.cssText;
-                  "sheet" === kk.kind && Um(Gk) && Gk.selectorText.includes(":") && (Qk = em(Qk)), kk.parts.push(kk.sheetHref ? um(Qk, kk.sheetHref) : Qk), kk.index += 1
+                    }(FV, VV)) return;
+                  let kV = FV.cssText;
+                  "sheet" === VV.kind && RG(FV) && FV.selectorText.includes(":") && (kV = LG(kV)), VV.parts.push(VV.sheetHref ? BG(kV, VV.sheetHref) : kV), VV.index += 1
                 }
-                return function(kk) {
+                return function(VV) {
                   try {
-                    const Gk = kk.rules || kk.cssRules;
-                    if (!Gk) return !1;
-                    fk(Gk);
-                    let Qk = kk.href;
-                    !Qk && kk.ownerNode && (Qk = kk.ownerNode.baseURI);
-                    const ck = Array.from(Gk);
-                    return mk.push({
+                    const FV = VV.rules || VV.cssRules;
+                    if (!FV) return !1;
+                    zV(FV);
+                    let kV = VV.href;
+                    !kV && VV.ownerNode && (kV = VV.ownerNode.baseURI);
+                    const lV = Array.from(FV);
+                    return GV.push({
                         kind: "sheet",
-                        sheet: kk,
-                        rules: ck,
-                        sheetHref: Qk,
+                        sheet: VV,
+                        rules: lV,
+                        sheetHref: kV,
                         index: 0,
                         parts: [],
                         importRule: null
                       }),
-                      function(kk, mk) {
-                        const Gk = [{
-                          sheet: mk,
-                          rules: kk,
+                      function(VV, GV) {
+                        const FV = [{
+                          sheet: GV,
+                          rules: VV,
                           index: 0
                         }];
-                        for (; Gk.length > 0;) {
-                          const mk = Gk[Gk.length - 1];
-                          if (mk.index >= mk.rules.length) {
-                            Gk.pop();
+                        for (; FV.length > 0;) {
+                          const GV = FV[FV.length - 1];
+                          if (GV.index >= GV.rules.length) {
+                            FV.pop();
                             continue
                           }
-                          const Qk = mk.rules[mk.index];
-                          if (mk.index += 1, !Xm(Qk) || hk.has(Qk)) continue;
-                          let ck = null;
+                          const kV = GV.rules[GV.index];
+                          if (GV.index += 1, !jG(kV) || iV.has(kV)) continue;
+                          let lV = null;
                           try {
-                            ck = Qk.styleSheet
-                          } catch (kk) {
-                            hk.set(Qk, null);
+                            lV = kV.styleSheet
+                          } catch (VV) {
+                            iV.set(kV, null);
                             continue
                           }
-                          if (ck && !Gk.some((kk => kk.sheet === ck))) try {
-                            const kk = ck.rules || ck.cssRules;
-                            if (!kk) continue;
-                            fk(kk);
-                            let mk = ck.href;
-                            !mk && ck.ownerNode && (mk = ck.ownerNode.baseURI);
-                            const xk = Array.from(kk);
-                            hk.set(Qk, {
-                              sheet: ck,
-                              rules: xk,
-                              sheetHref: mk
-                            }), Gk.push({
-                              sheet: ck,
-                              rules: xk,
+                          if (lV && !FV.some((VV => VV.sheet === lV))) try {
+                            const VV = lV.rules || lV.cssRules;
+                            if (!VV) continue;
+                            zV(VV);
+                            let GV = lV.href;
+                            !GV && lV.ownerNode && (GV = lV.ownerNode.baseURI);
+                            const fV = Array.from(VV);
+                            iV.set(kV, {
+                              sheet: lV,
+                              rules: fV,
+                              sheetHref: GV
+                            }), FV.push({
+                              sheet: lV,
+                              rules: fV,
                               index: 0
                             })
-                          } catch (kk) {}
+                          } catch (VV) {}
                         }
-                      }(ck, kk), !0
-                  } catch (kk) {
+                      }(lV, VV), !0
+                  } catch (VV) {
                     return !1
                   }
-                }(kk) || (Gk = !0), {
-                  advance(kk) {
-                    if (Gk) return !0;
-                    const hk = vk();
-                    let xk = kk > 0 ? kk : 1;
+                }(VV) || (FV = !0), {
+                  advance(VV) {
+                    if (FV) return !0;
+                    const iV = aV();
+                    let fV = VV > 0 ? VV : 1;
                     try {
-                      for (; !Gk && xk > 0;) {
-                        const Gk = mk[mk.length - 1];
-                        if (Gk.index >= Gk.rules.length) {
-                          let mk = null;
+                      for (; !FV && fV > 0;) {
+                        const FV = GV[GV.length - 1];
+                        if (FV.index >= FV.rules.length) {
+                          let GV = null;
                           try {
-                            if ("group" === Gk.kind) {
-                              const kk = Gk.prelude + Gk.parts.join("") + "}";
-                              mk = Gk.fixColons ? em(kk) : kk
-                            } else mk = dm(Gk.parts.join(""))
-                          } catch (kk) {}
-                          ck(mk)
+                            if ("group" === FV.kind) {
+                              const VV = FV.prelude + FV.parts.join("") + "}";
+                              GV = FV.fixColons ? LG(VV) : VV
+                            } else GV = yG(FV.parts.join(""))
+                          } catch (VV) {}
+                          lV(GV)
                         } else {
-                          xk -= 1;
+                          fV -= 1;
                           try {
-                            Hk(Gk)
-                          } catch (kk) {
-                            ck(null)
+                            KV(FV)
+                          } catch (VV) {
+                            lV(null)
                           }
                         }
                       }
-                    } catch (kk) {
-                      Gk = !0, Qk = null
+                    } catch (VV) {
+                      FV = !0, kV = null
                     } finally {
-                      sk(vk() - hk)
+                      hV(aV() - iV)
                     }
-                    return Gk
+                    return FV
                   },
-                  text: () => Gk ? Qk : null,
+                  text: () => FV ? kV : null,
                   remainingRules() {
-                    if (Gk) return 0;
-                    let kk = 0;
-                    for (const Gk of mk) kk += Gk.rules.length - Gk.index;
-                    return kk
+                    if (FV) return 0;
+                    let VV = 0;
+                    for (const FV of GV) VV += FV.rules.length - FV.index;
+                    return VV
                   }
                 }
-              }(Qk))
-            } catch (kk) {}
-            if (!Gk || !Qk) return Gm(), null;
-            const hk = Gk;
-            let ck = !1;
-            const xk = {
-              sheet: Qk,
+              }(kV))
+            } catch (VV) {}
+            if (!FV || !kV) return GG(), null;
+            const iV = FV;
+            let lV = !1;
+            const fV = {
+              sheet: kV,
               invalidate() {
-                ck = !0
+                lV = !0
               }
             };
-            this.pendingDeferredSheets.add(xk);
-            let Hk = !1;
+            this.pendingDeferredSheets.add(fV);
+            let KV = !1;
             return {
-              advance: Gk => {
-                if (Hk) return !0;
-                const Jk = vk(),
-                  dk = ak();
-                let Zk = !0;
+              advance: FV => {
+                if (KV) return !0;
+                const yV = aV(),
+                  IV = CV();
+                let dV = !0;
                 try {
-                  if (ck) return Hk = !0, Gm(), !0;
-                  if (!hk.advance(Gk)) return Zk = !1, !1;
-                  Hk = !0;
-                  const xk = hk.text();
-                  if (!kk.isConnected) return !0;
-                  let Jk = null;
+                  if (lV) return KV = !0, GG(), !0;
+                  if (!iV.advance(FV)) return dV = !1, !1;
+                  KV = !0;
+                  const fV = iV.text();
+                  if (!VV.isConnected) return !0;
+                  let yV = null;
                   try {
-                    Jk = kk.sheet
-                  } catch (kk) {}
-                  return Jk !== Qk ? (Gm(), !0) : xk ? (this.emitCssTextMutation(kk, mk, xk), !0) : (Gm(), !0)
+                    yV = VV.sheet
+                  } catch (VV) {}
+                  return yV !== kV ? (GG(), !0) : fV ? (this.emitCssTextMutation(VV, GV, fV), !0) : (GG(), !0)
                 } finally {
-                  Zk && this.pendingDeferredSheets.delete(xk), wk(jk = vk() - Jk, null != (Mk = dk) ? Mk : Sk) || (zk.totalMs += jk, jk > zk.slowestSliceMs && (zk.slowestSliceMs = jk))
+                  dV && this.pendingDeferredSheets.delete(fV), UV(XV = aV() - yV, null != (MV = IV) ? MV : BV) || (nV.totalMs += XV, XV > nV.slowestSliceMs && (nV.slowestSliceMs = XV))
                 }
-                var jk, Mk
+                var XV, MV
               },
-              remainingRules: () => hk.remainingRules(),
+              remainingRules: () => iV.remainingRules(),
               discard: () => {
-                this.pendingDeferredSheets.delete(xk)
+                this.pendingDeferredSheets.delete(fV)
               }
             }
           }
-          onCssomSheetMutation(kk) {
-            if (kk && 0 !== this.pendingDeferredSheets.size)
-              for (const mk of this.pendingDeferredSheets) mk.sheet === kk && (this.pendingDeferredSheets.delete(mk), mk.invalidate())
+          onCssomSheetMutation(VV) {
+            if (VV && 0 !== this.pendingDeferredSheets.size)
+              for (const GV of this.pendingDeferredSheets) GV.sheet === VV && (this.pendingDeferredSheets.delete(GV), GV.invalidate())
           }
-          inlineDeferredLinkElement(kk, mk) {
-            var Gk;
-            null === (Gk = this.beginDeferredLinkInlining(kk, mk)) || void 0 === Gk || Gk.advance(1 / 0)
+          inlineDeferredLinkElement(VV, GV) {
+            var FV;
+            null === (FV = this.beginDeferredLinkInlining(VV, GV)) || void 0 === FV || FV.advance(1 / 0)
           }
-          emitCssTextMutation(kk, mk, Gk) {
+          emitCssTextMutation(VV, GV, FV) {
             this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: mk,
+                id: GV,
                 attributes: {
-                  _cssText: Rm({
-                    element: kk,
+                  _cssText: tG({
+                    element: VV,
                     name: "_cssText",
-                    value: Gk,
+                    value: FV,
                     maskAllElementAttributes: this.maskAllElementAttributes,
                     maskAttributeFn: this.maskAttributeFn
                   })
@@ -4015,159 +4015,159 @@ export const modules = {
               }]
             })
           }
-          trackLinkElement(kk) {
-            this.trackedLinkElements.has(kk) || (this.trackedLinkElements.add(kk), this.trackStylesheetInLinkElement(kk))
+          trackLinkElement(VV) {
+            this.trackedLinkElements.has(VV) || (this.trackedLinkElements.add(VV), this.trackStylesheetInLinkElement(VV))
           }
-          adoptStyleSheets(kk, mk) {
-            if (0 === kk.length) return;
-            const Gk = {
-                id: mk,
+          adoptStyleSheets(VV, GV) {
+            if (0 === VV.length) return;
+            const FV = {
+                id: GV,
                 styleIds: []
               },
-              Qk = [];
-            for (const hk of kk) {
-              let kk;
-              if (this.styleMirror.has(hk)) kk = this.styleMirror.getId(hk);
+              kV = [];
+            for (const iV of VV) {
+              let VV;
+              if (this.styleMirror.has(iV)) VV = this.styleMirror.getId(iV);
               else {
-                const mk = this.styleMirror.add(hk);
-                kk = mk;
-                const Gk = vk();
+                const GV = this.styleMirror.add(iV);
+                VV = GV;
+                const FV = aV();
                 try {
-                  rk((() => {
+                  bV((() => {
                     try {
-                      const kk = hk.rules || hk.cssRules;
-                      kk && fk(kk)
-                    } catch (kk) {}
-                    Qk.push({
-                      styleId: mk,
-                      rules: Array.from(hk.rules || CSSRule, ((kk, mk) => ({
-                        rule: nm(kk, hk.href),
-                        index: mk
+                      const VV = iV.rules || iV.cssRules;
+                      VV && zV(VV)
+                    } catch (VV) {}
+                    kV.push({
+                      styleId: GV,
+                      rules: Array.from(iV.rules || CSSRule, ((VV, GV) => ({
+                        rule: MG(VV, iV.href),
+                        index: GV
                       })))
                     })
                   }))
                 } finally {
-                  sk(vk() - Gk)
+                  hV(aV() - FV)
                 }
               }
-              Gk.styleIds.push(kk)
+              FV.styleIds.push(VV)
             }
-            Qk.length > 0 && (Gk.styles = Qk), this.adoptedStyleSheetCb(Gk)
+            kV.length > 0 && (FV.styles = kV), this.adoptedStyleSheetCb(FV)
           }
           reset() {
-            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), sm.forEach((kk => kk.abort())), sm.clear()
+            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), bG.forEach((VV => VV.abort())), bG.clear()
           }
-          trackStylesheetInLinkElement(kk) {}
+          trackStylesheetInLinkElement(VV) {}
         },
-        SQ = class {
+        Bk = class {
           constructor() {
-            cm(this, "nodeMap", new WeakMap), cm(this, "active", !1)
+            iG(this, "nodeMap", new WeakMap), iG(this, "active", !1)
           }
-          inOtherBuffer(kk, mk) {
-            const Gk = this.nodeMap.get(kk);
-            return Gk && Array.from(Gk).some((kk => kk !== mk))
+          inOtherBuffer(VV, GV) {
+            const FV = this.nodeMap.get(VV);
+            return FV && Array.from(FV).some((VV => VV !== GV))
           }
-          add(kk, mk) {
+          add(VV, GV) {
             this.active || (this.active = !0, requestAnimationFrame((() => {
               this.nodeMap = new WeakMap, this.active = !1
-            }))), this.nodeMap.set(kk, (this.nodeMap.get(kk) || new Set).add(mk))
+            }))), this.nodeMap.set(VV, (this.nodeMap.get(VV) || new Set).add(GV))
           }
           destroy() {}
         },
-        uQ = !1;
+        mk = !1;
       try {
-        if (2 !== Array.from([1], (kk => 2 * kk))[0]) {
-          var DQ;
-          const kk = document.createElement("iframe");
-          document.body.appendChild(kk), Array.from = (null === (DQ = kk.contentWindow) || void 0 === DQ ? void 0 : DQ.Array.from) || Array.from, document.body.removeChild(kk)
+        if (2 !== Array.from([1], (VV => 2 * VV))[0]) {
+          var Dk;
+          const VV = document.createElement("iframe");
+          document.body.appendChild(VV), Array.from = (null === (Dk = VV.contentWindow) || void 0 === Dk ? void 0 : Dk.Array.from) || Array.from, document.body.removeChild(VV)
         }
-      } catch (kk) {
-        console.debug("Unable to override Array.from", kk)
+      } catch (VV) {
+        console.debug("Unable to override Array.from", VV)
       }
-      var aQ = new pm,
-        wQ = new Set([Jk.Mutation, Jk.MediaInteraction, Jk.StyleSheetRule, Jk.CanvasMutation, Jk.Font, Jk.Log, Jk.StyleDeclaration, Jk.AdoptedStyleSheet]);
+      var Ck = new YG,
+        Uk = new Set([yV.Mutation, yV.MediaInteraction, yV.StyleSheetRule, yV.CanvasMutation, yV.Font, yV.Log, yV.StyleDeclaration, yV.AdoptedStyleSheet]);
 
-      function EQ(kk) {
-        const mk = window;
-        if ("function" == typeof mk.requestIdleCallback) {
-          const Gk = mk.requestIdleCallback(kk, {
+      function Jk(VV) {
+        const GV = window;
+        if ("function" == typeof GV.requestIdleCallback) {
+          const FV = GV.requestIdleCallback(VV, {
             timeout: 2e3
           });
           return {
             cancel() {
-              var kk;
-              return null === (kk = mk.cancelIdleCallback) || void 0 === kk ? void 0 : kk.call(mk, Gk)
+              var VV;
+              return null === (VV = GV.cancelIdleCallback) || void 0 === VV ? void 0 : VV.call(GV, FV)
             }
           }
         }
-        const Gk = setTimeout(kk, 250);
+        const FV = setTimeout(VV, 250);
         return {
-          cancel: () => clearTimeout(Gk)
+          cancel: () => clearTimeout(FV)
         }
       }
 
-      function YQ() {
-        let kk, mk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Gk = !1,
-          hk = !1;
+      function Ek() {
+        let VV, GV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          FV = !1,
+          iV = !1;
         const {
-          emit: ck,
-          checkoutEveryNms: xk,
-          checkoutEveryNth: dk,
-          blockClass: Zk = "rr-block",
-          blockSelector: jk = null,
-          ignoreClass: Mk = "rr-ignore",
-          ignoreSelector: nk = null,
-          maskTextClass: ek = "rr-mask",
-          maskTextSelector: Xk = null,
-          inlineStylesheet: Uk = !0,
-          inlineStylesheetBudgetRules: gk,
-          maskAllInputs: lk,
-          maskInputOptions: pk,
-          slimDOMOptions: qk,
-          maskInputFn: Ck,
-          maskTextFn: Rk,
-          maskAllElementAttributes: Pk = !1,
-          maskAttributeFn: Lk,
-          hooks: ik,
-          packFn: Ik,
-          sampling: vk = {},
-          dataURLOptions: Sk = {},
-          canvasResolutionScale: uk,
-          canvasMasking: ak,
-          mousemoveWait: wk,
-          recordDOM: Ek = !0,
-          recordCanvas: Yk = !1,
-          recordCrossOriginIframes: Ok = !1,
-          recordAfter: Kk = ("DOMContentLoaded" === mk.recordAfter ? mk.recordAfter : "load"),
-          userTriggeredOnInput: bk = !1,
-          collectFonts: tk = !1,
-          inlineImages: Bk = !1,
-          plugins: Nk,
-          keepIframeSrcFn: Wk = () => !1,
-          ignoreCSSAttributes: Vk = new Set([]),
-          attributeFilter: zk,
-          errorHandler: Fk
-        } = mk;
-        ! function(kk) {
-          uG = kk
-        }(Fk);
-        const fk = Qk({
+          emit: lV,
+          checkoutEveryNms: fV,
+          checkoutEveryNth: IV,
+          blockClass: dV = "rr-block",
+          blockSelector: XV = null,
+          ignoreClass: MV = "rr-ignore",
+          ignoreSelector: LV = null,
+          maskTextClass: jV = "rr-mask",
+          maskTextSelector: RV = null,
+          inlineStylesheet: eV = !0,
+          inlineStylesheetBudgetRules: gV,
+          maskAllInputs: YV,
+          maskInputOptions: wV,
+          slimDOMOptions: oV,
+          maskInputFn: OV,
+          maskTextFn: tV,
+          maskAllElementAttributes: qV = !1,
+          maskAttributeFn: AV,
+          hooks: TV,
+          packFn: cV,
+          sampling: aV = {},
+          dataURLOptions: BV = {},
+          canvasResolutionScale: mV,
+          canvasMasking: CV,
+          mousemoveWait: UV,
+          recordDOM: JV = !0,
+          recordCanvas: EV = !1,
+          recordCrossOriginIframes: uV = !1,
+          recordAfter: rV = ("DOMContentLoaded" === GV.recordAfter ? GV.recordAfter : "load"),
+          userTriggeredOnInput: ZV = !1,
+          collectFonts: WV = !1,
+          inlineImages: vV = !1,
+          plugins: SV,
+          keepIframeSrcFn: PV = () => !1,
+          ignoreCSSAttributes: HV = new Set([]),
+          attributeFilter: nV,
+          errorHandler: NV
+        } = GV;
+        ! function(VV) {
+          BF = VV
+        }(NV);
+        const zV = kV({
             type: "image/webp",
             quality: .4,
             maxBase64ImageLength: 1048576
-          }, Sk),
-          rk = !Ok || window.parent === window;
-        let sk = !1;
-        if (!rk) try {
-          window.parent.document && (sk = !1)
-        } catch (mk) {
-          sk = !0
+          }, BV),
+          bV = !uV || window.parent === window;
+        let hV = !1;
+        if (!bV) try {
+          window.parent.document && (hV = !1)
+        } catch (GV) {
+          hV = !0
         }
-        if (rk && !ck) throw new Error("emit function is required");
-        if (!rk && !sk) return () => {};
-        void 0 !== wk && void 0 === vk.mousemove && (vk.mousemove = wk), aQ.reset();
-        const km = !0 === lk ? {
+        if (bV && !lV) throw new Error("emit function is required");
+        if (!bV && !hV) return () => {};
+        void 0 !== UV && void 0 === aV.mousemove && (aV.mousemove = UV), Ck.reset();
+        const QV = !0 === YV ? {
             color: !0,
             date: !0,
             "datetime-local": !0,
@@ -4184,190 +4184,190 @@ export const modules = {
             textarea: !0,
             select: !0,
             password: !0
-          } : void 0 !== pk ? pk : {
+          } : void 0 !== wV ? wV : {
             password: !0
           },
-          Gm = cG(void 0 !== qk && qk);
-        let hm;
+          GG = kF(void 0 !== oV && oV);
+        let kG;
         ! function() {
-          let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-          "NodeList" in kk && !kk.NodeList.prototype.forEach && (kk.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in kk && !kk.DOMTokenList.prototype.forEach && (kk.DOMTokenList.prototype.forEach = [].forEach)
+          let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+          "NodeList" in VV && !VV.NodeList.prototype.forEach && (VV.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in VV && !VV.DOMTokenList.prototype.forEach && (VV.DOMTokenList.prototype.forEach = [].forEach)
         }();
-        let cm = 0;
-        const xm = new Map;
-        let Hm, Jm;
-        const dm = kk => {
-          for (const mk of Nk || []) mk.eventProcessor && (kk = mk.eventProcessor(kk));
-          return Ik && !sk && (kk = Ik(kk)), kk
+        let iG = 0;
+        const lG = new Map;
+        let fG, KG;
+        const yG = VV => {
+          for (const GV of SV || []) GV.eventProcessor && (VV = GV.eventProcessor(VV));
+          return cV && !hV && (VV = cV(VV)), VV
         };
-        LQ = (kk, mk) => {
-          var Gk;
-          const Qk = kk;
-          if (Qk.timestamp = XG(), !(null === (Gk = bG[0]) || void 0 === Gk ? void 0 : Gk.isFrozen()) || Qk.type === Hk.FullSnapshot || Qk.type === Hk.IncrementalSnapshot && wQ.has(Qk.data.source) || bG.forEach((kk => kk.unfreeze())), rk) null == ck || ck(dm(Qk), mk);
-          else if (sk) {
-            const kk = {
+        Ak = (VV, GV) => {
+          var FV;
+          const kV = VV;
+          if (kV.timestamp = LF(), !(null === (FV = rF[0]) || void 0 === FV ? void 0 : FV.isFrozen()) || kV.type === KV.FullSnapshot || kV.type === KV.IncrementalSnapshot && Uk.has(kV.data.source) || rF.forEach((VV => VV.unfreeze())), bV) null == lV || lV(yG(kV), GV);
+          else if (hV) {
+            const VV = {
               type: "rrweb",
-              event: dm(Qk),
+              event: yG(kV),
               origin: window.location.origin,
-              isCheckout: mk
+              isCheckout: GV
             };
-            window.parent.postMessage(kk, "*")
+            window.parent.postMessage(VV, "*")
           }
-          if (Qk.type === Hk.FullSnapshot) hm = Qk, cm = 0;
-          else if (Qk.type === Hk.IncrementalSnapshot) {
-            if (Qk.data.source === Jk.Mutation && Qk.data.isAttachIframe) return;
-            cm++, (dk && cm >= dk || xk && Qk.timestamp - hm.timestamp > xk) && iQ(!0)
+          if (kV.type === KV.FullSnapshot) kG = kV, iG = 0;
+          else if (kV.type === KV.IncrementalSnapshot) {
+            if (kV.data.source === yV.Mutation && kV.data.isAttachIframe) return;
+            iG++, (IV && iG >= IV || fV && kV.timestamp - kG.timestamp > fV) && Tk(!0)
           }
         };
-        const Zm = kk => {
-            if (kk.removes && kk.removes.length > 0) {
-              const mk = kk.adds.length > 0 ? new Set(kk.adds.map((kk => kk.node.id))) : null,
-                Gk = new Set;
-              if (kk.adds.length > 0)
-                for (const Qk of kk.adds) {
-                  const kk = aQ.hK(Qk.node.id);
-                  kk && "IFRAME" === kk.nodeName && Gk.add(kk)
+        const IG = VV => {
+            if (VV.removes && VV.removes.length > 0) {
+              const GV = VV.adds.length > 0 ? new Set(VV.adds.map((VV => VV.node.id))) : null,
+                FV = new Set;
+              if (VV.adds.length > 0)
+                for (const kV of VV.adds) {
+                  const VV = Ck.QJ(kV.node.id);
+                  VV && "IFRAME" === VV.nodeName && FV.add(VV)
                 }
-              kk.removes.forEach((kk => {
+              VV.removes.forEach((VV => {
                 let {
-                  id: Qk
-                } = kk;
-                if (mk && mk.has(Qk)) return;
-                const hk = em.getIframeElementById(Qk);
-                hk && Gk.has(hk) ? em.forgetIframeId(Qk) : (null == Hm || Hm(Qk), em.removeIframeById(Qk))
-              })), null == Jm || Jm(), em.cleanupDetachedIframes()
+                  id: kV
+                } = VV;
+                if (GV && GV.has(kV)) return;
+                const iV = LG.getIframeElementById(kV);
+                iV && FV.has(iV) ? LG.forgetIframeId(kV) : (null == fG || fG(kV), LG.removeIframeById(kV))
+              })), null == KG || KG(), LG.cleanupDetachedIframes()
             }
-            LQ({
-              type: Hk.IncrementalSnapshot,
-              data: Qk({
-                source: Jk.Mutation
-              }, kk)
+            Ak({
+              type: KV.IncrementalSnapshot,
+              data: kV({
+                source: yV.Mutation
+              }, VV)
             })
           },
-          jm = kk => LQ({
-            type: Hk.IncrementalSnapshot,
-            data: Qk({
-              source: Jk.Scroll
-            }, kk)
+          dG = VV => Ak({
+            type: KV.IncrementalSnapshot,
+            data: kV({
+              source: yV.Scroll
+            }, VV)
           }),
-          Mm = kk => LQ({
-            type: Hk.IncrementalSnapshot,
-            data: Qk({
-              source: Jk.CanvasMutation
-            }, kk)
+          XG = VV => Ak({
+            type: KV.IncrementalSnapshot,
+            data: kV({
+              source: yV.CanvasMutation
+            }, VV)
           }),
-          nm = new vQ({
-            mutationCb: Zm,
-            adoptedStyleSheetCb: kk => LQ({
-              type: Hk.IncrementalSnapshot,
-              data: Qk({
-                source: Jk.AdoptedStyleSheet
-              }, kk)
+          MG = new ak({
+            mutationCb: IG,
+            adoptedStyleSheetCb: VV => Ak({
+              type: KV.IncrementalSnapshot,
+              data: kV({
+                source: yV.AdoptedStyleSheet
+              }, VV)
             }),
-            maskAllElementAttributes: Pk,
-            maskAttributeFn: Lk
+            maskAllElementAttributes: qV,
+            maskAttributeFn: AV
           }),
-          em = new GQ({
-            mirror: aQ,
-            mutationCb: Zm,
-            stylesheetManager: nm,
-            recordCrossOriginIframes: Ok,
-            wrappedEmit: LQ
+          LG = new Vk({
+            mirror: Ck,
+            mutationCb: IG,
+            stylesheetManager: MG,
+            recordCrossOriginIframes: uV,
+            wrappedEmit: Ak
           });
-        for (const Qk of Nk || []) Qk.getMirror && Qk.getMirror({
-          nodeMirror: aQ,
-          crossOriginIframeMirror: em.crossOriginIframeMirror,
-          crossOriginIframeStyleMirror: em.crossOriginIframeStyleMirror
+        for (const kV of SV || []) kV.getMirror && kV.getMirror({
+          nodeMirror: Ck,
+          crossOriginIframeMirror: LG.crossOriginIframeMirror,
+          crossOriginIframeStyleMirror: LG.crossOriginIframeStyleMirror
         });
-        const Xm = new SQ,
-          Um = null == ak ? void 0 : ak.configured;
-        IQ = new TQ({
-          recordCanvas: Yk,
-          mutationCb: Mm,
+        const jG = new Bk,
+          RG = null == CV ? void 0 : CV.configured;
+        ck = new pk({
+          recordCanvas: EV,
+          mutationCb: XG,
           win: window,
-          blockClass: Zk,
-          blockSelector: jk,
-          mirror: aQ,
-          sampling: vk.canvas,
-          dataURLOptions: fk,
-          resolutionScale: uk,
-          canvasMasking: ak
+          blockClass: dV,
+          blockSelector: XV,
+          mirror: Ck,
+          sampling: aV.canvas,
+          dataURLOptions: zV,
+          resolutionScale: mV,
+          canvasMasking: CV
         });
-        const gm = new QQ({
-          mutationCb: Zm,
-          scrollCb: jm,
+        const eG = new Gk({
+          mutationCb: IG,
+          scrollCb: dG,
           bypassOptions: {
-            blockClass: Zk,
-            blockSelector: jk,
-            maskTextClass: ek,
-            maskTextSelector: Xk,
-            inlineStylesheet: Uk,
-            maskInputOptions: km,
-            dataURLOptions: fk,
-            maskTextFn: Rk,
-            maskInputFn: Ck,
-            maskAllElementAttributes: Pk,
-            maskAttributeFn: Lk,
-            recordCanvas: Yk,
-            canvasMaskingConfigured: Um,
-            inlineImages: Bk,
-            sampling: vk,
-            slimDOMOptions: Gm,
-            iframeManager: em,
-            stylesheetManager: nm,
-            canvasManager: IQ,
-            keepIframeSrcFn: Wk,
-            processedNodeManager: Xm,
-            attributeFilter: zk
+            blockClass: dV,
+            blockSelector: XV,
+            maskTextClass: jV,
+            maskTextSelector: RV,
+            inlineStylesheet: eV,
+            maskInputOptions: QV,
+            dataURLOptions: zV,
+            maskTextFn: tV,
+            maskInputFn: OV,
+            maskAllElementAttributes: qV,
+            maskAttributeFn: AV,
+            recordCanvas: EV,
+            canvasMaskingConfigured: RG,
+            inlineImages: vV,
+            sampling: aV,
+            slimDOMOptions: GG,
+            iframeManager: LG,
+            stylesheetManager: MG,
+            canvasManager: ck,
+            keepIframeSrcFn: PV,
+            processedNodeManager: jG,
+            attributeFilter: nV
           },
-          mirror: aQ
+          mirror: Ck
         });
-        iQ = function() {
-          let mk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          if (Ek) {
-            Ak(gk);
+        Tk = function() {
+          let GV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (JV) {
+            xV(gV);
             try {
-              if (LQ({
-                  type: Hk.Meta,
+              if (Ak({
+                  type: KV.Meta,
                   data: {
                     href: window.location.href,
-                    width: lG(),
-                    height: gG()
+                    width: eF(),
+                    height: RF()
                   }
-                }, mk), Gk) return;
-              null == kk || kk.cancel(), kk = void 0, nm.reset(), gm.init(), bG.forEach((kk => kk.lock()));
-              let Qk = null,
-                hk = [];
+                }, GV), FV) return;
+              null == VV || VV.cancel(), VV = void 0, MG.reset(), eG.init(), rF.forEach((VV => VV.lock()));
+              let kV = null,
+                iV = [];
               try {
-                Qk = function(kk, mk) {
+                kV = function(VV, GV) {
                   const {
-                    mirror: Gk = new pm,
-                    blockClass: Qk = "rr-block",
-                    blockSelector: hk = null,
-                    maskTextClass: ck = "rr-mask",
-                    maskTextSelector: xk = null,
-                    inlineStylesheet: Hk = !0,
-                    inlineImages: Jk = !1,
-                    recordCanvas: dk = !1,
-                    canvasMaskingConfigured: Zk,
-                    maskAllInputs: jk = !1,
-                    maskTextFn: Mk,
-                    maskInputFn: nk,
-                    maskAllElementAttributes: ek = !1,
-                    maskAttributeFn: Xk,
-                    slimDOM: Uk = !1,
-                    dataURLOptions: gk,
-                    preserveWhiteSpace: lk,
-                    onSerialize: pk,
-                    onIframeLoad: qk,
-                    iframeLoadTimeout: Ck,
-                    onIframeListenerRegistered: Rk,
-                    onStylesheetLoad: Pk,
-                    stylesheetLoadTimeout: Lk,
-                    keepIframeSrcFn: ik = () => !1,
-                    maxDepth: Ik,
-                    inlineStylesheetBudgetRules: Tk
-                  } = mk || {}, vk = !0 === jk ? {
+                    mirror: FV = new YG,
+                    blockClass: kV = "rr-block",
+                    blockSelector: iV = null,
+                    maskTextClass: lV = "rr-mask",
+                    maskTextSelector: fV = null,
+                    inlineStylesheet: KV = !0,
+                    inlineImages: yV = !1,
+                    recordCanvas: IV = !1,
+                    canvasMaskingConfigured: dV,
+                    maskAllInputs: XV = !1,
+                    maskTextFn: MV,
+                    maskInputFn: LV,
+                    maskAllElementAttributes: jV = !1,
+                    maskAttributeFn: RV,
+                    slimDOM: eV = !1,
+                    dataURLOptions: gV,
+                    preserveWhiteSpace: YV,
+                    onSerialize: wV,
+                    onIframeLoad: oV,
+                    iframeLoadTimeout: OV,
+                    onIframeListenerRegistered: tV,
+                    onStylesheetLoad: qV,
+                    stylesheetLoadTimeout: AV,
+                    keepIframeSrcFn: TV = () => !1,
+                    maxDepth: cV,
+                    inlineStylesheetBudgetRules: pV
+                  } = GV || {}, aV = !0 === XV ? {
                     color: !0,
                     date: !0,
                     "datetime-local": !0,
@@ -4384,1403 +4384,1403 @@ export const modules = {
                     textarea: !0,
                     select: !0,
                     password: !0
-                  } : !1 === jk ? {
+                  } : !1 === XV ? {
                     password: !0
-                  } : jk, Sk = cG(Uk);
-                  Ak(Tk);
+                  } : XV, BV = kF(eV);
+                  xV(pV);
                   try {
-                    return hG(kk, {
-                      doc: kk,
-                      mirror: Gk,
-                      blockClass: Qk,
-                      blockSelector: hk,
-                      maskTextClass: ck,
-                      maskTextSelector: xk,
+                    return FF(VV, {
+                      doc: VV,
+                      mirror: FV,
+                      blockClass: kV,
+                      blockSelector: iV,
+                      maskTextClass: lV,
+                      maskTextSelector: fV,
                       skipChild: !1,
-                      inlineStylesheet: Hk,
-                      maskInputOptions: vk,
-                      maskTextFn: Mk,
-                      maskInputFn: nk,
-                      maskAllElementAttributes: ek,
-                      maskAttributeFn: Xk,
-                      slimDOMOptions: Sk,
-                      dataURLOptions: gk,
-                      inlineImages: Jk,
-                      recordCanvas: dk,
-                      canvasMaskingConfigured: Zk,
-                      preserveWhiteSpace: lk,
-                      onSerialize: pk,
-                      onIframeLoad: qk,
-                      iframeLoadTimeout: Ck,
-                      onIframeListenerRegistered: Rk,
-                      onStylesheetLoad: Pk,
-                      stylesheetLoadTimeout: Lk,
-                      keepIframeSrcFn: ik,
+                      inlineStylesheet: KV,
+                      maskInputOptions: aV,
+                      maskTextFn: MV,
+                      maskInputFn: LV,
+                      maskAllElementAttributes: jV,
+                      maskAttributeFn: RV,
+                      slimDOMOptions: BV,
+                      dataURLOptions: gV,
+                      inlineImages: yV,
+                      recordCanvas: IV,
+                      canvasMaskingConfigured: dV,
+                      preserveWhiteSpace: YV,
+                      onSerialize: wV,
+                      onIframeLoad: oV,
+                      iframeLoadTimeout: OV,
+                      onIframeListenerRegistered: tV,
+                      onStylesheetLoad: qV,
+                      stylesheetLoadTimeout: AV,
+                      keepIframeSrcFn: TV,
                       newlyAddedElement: !1,
-                      maxDepth: Ik
+                      maxDepth: cV
                     })
                   } finally {
-                    yk()
+                    sV()
                   }
                 }(document, {
-                  mirror: aQ,
-                  blockClass: Zk,
-                  blockSelector: jk,
-                  maskTextClass: ek,
-                  maskTextSelector: Xk,
-                  inlineStylesheet: Uk,
-                  maskAllInputs: km,
-                  inlineStylesheetBudgetRules: gk,
-                  maskTextFn: Rk,
-                  maskInputFn: Ck,
-                  maskAllElementAttributes: Pk,
-                  maskAttributeFn: Lk,
-                  slimDOM: Gm,
-                  dataURLOptions: fk,
-                  recordCanvas: Yk,
-                  canvasMaskingConfigured: Um,
-                  inlineImages: Bk,
-                  onSerialize(kk) {
-                    PG(kk, aQ) && em.addIframe(kk), LG(kk, aQ) && nm.trackLinkElement(kk), iG(kk) && gm.addShadowRoot(Tk.shadowRoot(kk), document)
+                  mirror: Ck,
+                  blockClass: dV,
+                  blockSelector: XV,
+                  maskTextClass: jV,
+                  maskTextSelector: RV,
+                  inlineStylesheet: eV,
+                  maskAllInputs: QV,
+                  inlineStylesheetBudgetRules: gV,
+                  maskTextFn: tV,
+                  maskInputFn: OV,
+                  maskAllElementAttributes: qV,
+                  maskAttributeFn: AV,
+                  slimDOM: GG,
+                  dataURLOptions: zV,
+                  recordCanvas: EV,
+                  canvasMaskingConfigured: RG,
+                  inlineImages: vV,
+                  onSerialize(VV) {
+                    tF(VV, Ck) && LG.addIframe(VV), qF(VV, Ck) && MG.trackLinkElement(VV), AF(VV) && eG.addShadowRoot(pV.shadowRoot(VV), document)
                   },
-                  onIframeLoad(kk, mk) {
-                    em.attachIframe(kk, mk), gm.observeAttachShadow(kk)
+                  onIframeLoad(VV, GV) {
+                    LG.attachIframe(VV, GV), eG.observeAttachShadow(VV)
                   },
-                  onIframeListenerRegistered(kk, mk) {
-                    em.registerLoadListenerDisposer(kk, mk)
+                  onIframeListenerRegistered(VV, GV) {
+                    LG.registerLoadListenerDisposer(VV, GV)
                   },
-                  onStylesheetLoad(kk, mk) {
-                    nm.attachLinkElement(kk, mk)
+                  onStylesheetLoad(VV, GV) {
+                    MG.attachLinkElement(VV, GV)
                   },
-                  keepIframeSrcFn: Wk
+                  keepIframeSrcFn: PV
                 })
               } finally {
-                hk = mm()
+                iV = VG()
               }
-              if (Gk) return;
-              if (!Qk) return console.warn("Failed to snapshot the document");
-              if (LQ({
-                  type: Hk.FullSnapshot,
+              if (FV) return;
+              if (!kV) return console.warn("Failed to snapshot the document");
+              if (Ak({
+                  type: KV.FullSnapshot,
                   data: {
-                    node: Qk,
-                    initialOffset: UG(window)
+                    node: kV,
+                    initialOffset: jF(window)
                   }
-                }, mk), Gk) return;
-              if (bG.forEach((kk => kk.unlock())), IQ.onFullSnapshot(), hk.length) {
-                const mk = function(kk, mk, Gk) {
-                  let Qk = !1,
-                    hk = null,
-                    ck = 0,
-                    xk = null;
-                  const Hk = () => null !== xk || kk.length > ck,
-                    Jk = () => {
-                      const Gk = kk[ck];
-                      kk[ck] = null, ck += 1, Gk && dG((() => {
-                        xk = mk.beginDeferredLinkInlining(Gk, aQ.getId(Gk))
+                }, GV), FV) return;
+              if (rF.forEach((VV => VV.unlock())), ck.onFullSnapshot(), iV.length) {
+                const GV = function(VV, GV, FV) {
+                  let kV = !1,
+                    iV = null,
+                    lV = 0,
+                    fV = null;
+                  const KV = () => null !== fV || VV.length > lV,
+                    yV = () => {
+                      const FV = VV[lV];
+                      VV[lV] = null, lV += 1, FV && KF((() => {
+                        fV = GV.beginDeferredLinkInlining(FV, Ck.getId(FV))
                       }))
                     },
-                    dk = () => {
-                      if (!xk) return;
-                      const kk = xk;
-                      let mk = !0;
-                      dG((() => {
-                        mk = kk.advance(200)
-                      })), mk && (xk = null)
+                    IV = () => {
+                      if (!fV) return;
+                      const VV = fV;
+                      let GV = !0;
+                      KF((() => {
+                        GV = VV.advance(200)
+                      })), GV && (fV = null)
                     },
-                    Zk = kk => {
-                      if (hk = null, Qk) return;
-                      let mk = 0;
+                    dV = VV => {
+                      if (iV = null, kV) return;
+                      let GV = 0;
                       do {
                         try {
-                          xk || Jk(), dk()
-                        } catch (kk) {
-                          null == xk || xk.discard(), xk = null, Qm(1)
+                          fV || yV(), IV()
+                        } catch (VV) {
+                          null == fV || fV.discard(), fV = null, FG(1)
                         }
-                        mk += 1
-                      } while (!Qk && Hk() && (kk ? !kk.didTimeout && kk.timeRemaining() > 5 : 10 > mk));
-                      Qk || (Hk() ? hk = EQ(Zk) : Gk())
+                        GV += 1
+                      } while (!kV && KV() && (VV ? !VV.didTimeout && VV.timeRemaining() > 5 : 10 > GV));
+                      kV || (KV() ? iV = Jk(dV) : FV())
                     };
-                  return hk = EQ(Zk), {
+                  return iV = Jk(dV), {
                     cancel() {
-                      Qk = !0, null == xk || xk.discard(), xk = null, null == hk || hk.cancel(), hk = null
+                      kV = !0, null == fV || fV.discard(), fV = null, null == iV || iV.cancel(), iV = null
                     },
                     flush() {
-                      if (Qk) return;
-                      Qk = !0, null == hk || hk.cancel(), hk = null;
-                      let mk = 0,
-                        Zk = 0;
-                      for (; Hk() && 50 > mk;) {
-                        xk || Jk();
-                        const Gk = xk;
-                        if (Gk)
-                          if (Math.floor(Gk.remainingRules() / 200) + 1 > 50 - mk) Gk.discard(), xk = null, Zk += 1;
+                      if (kV) return;
+                      kV = !0, null == iV || iV.cancel(), iV = null;
+                      let GV = 0,
+                        dV = 0;
+                      for (; KV() && 50 > GV;) {
+                        fV || yV();
+                        const FV = fV;
+                        if (FV)
+                          if (Math.floor(FV.remainingRules() / 200) + 1 > 50 - GV) FV.discard(), fV = null, dV += 1;
                           else {
                             try {
-                              dk()
-                            } catch (kk) {
-                              null == xk || xk.discard(), xk = null, Zk += 1
+                              IV()
+                            } catch (VV) {
+                              null == fV || fV.discard(), fV = null, dV += 1
                             }
-                            mk += 1
+                            GV += 1
                           }
                       }
-                      if (Hk() || Zk > 0) {
-                        let mk = Zk + (null !== xk ? 1 : 0);
-                        for (let Gk = ck; kk.length > Gk; Gk++) null !== kk[Gk] && (mk += 1);
-                        Qm(mk), null == xk || xk.discard(), xk = null
+                      if (KV() || dV > 0) {
+                        let GV = dV + (null !== fV ? 1 : 0);
+                        for (let FV = lV; VV.length > FV; FV++) null !== VV[FV] && (GV += 1);
+                        FG(GV), null == fV || fV.discard(), fV = null
                       }
-                      Gk()
+                      FV()
                     }
                   }
-                }(hk, nm, (() => {
-                  kk === mk && (kk = void 0)
+                }(iV, MG, (() => {
+                  VV === GV && (VV = void 0)
                 }));
-                kk = mk
+                VV = GV
               }
-              Ok && em.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && nm.adoptStyleSheets(document.adoptedStyleSheets, aQ.getId(document))
+              uV && LG.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && MG.adoptStyleSheets(document.adoptedStyleSheets, Ck.getId(document))
             } finally {
-              yk()
+              sV()
             }
           }
         };
         try {
-          const mk = [];
-          mk.push(HG("pagehide", (() => {
+          const GV = [];
+          GV.push(lF("pagehide", (() => {
             try {
-              null == kk || kk.flush()
-            } catch (mk) {}
-            kk = void 0
+              null == VV || VV.flush()
+            } catch (GV) {}
+            VV = void 0
           }), window));
-          for (const kk of ["visibilitychange", "freeze", "resume"]) mk.push(HG(kk, Dk, document));
-          Hm = kk => {
-            const Gk = xm.get(kk);
-            Gk && (Gk.forEach((kk => {
-              dG(kk);
-              const Gk = mk.indexOf(kk); - 1 !== Gk && mk.splice(Gk, 1)
-            })), xm.delete(kk))
-          }, Jm = () => {
-            for (const [mk] of xm) {
-              const Gk = aQ.hK(mk);
-              if (Gk) try {
-                Gk.contentDocument && Gk.contentDocument.defaultView || null == Hm || Hm(mk)
-              } catch (kk) {
-                null == Hm || Hm(mk)
-              } else null == Hm || Hm(mk)
+          for (const VV of ["visibilitychange", "freeze", "resume"]) GV.push(lF(VV, DV, document));
+          fG = VV => {
+            const FV = lG.get(VV);
+            FV && (FV.forEach((VV => {
+              KF(VV);
+              const FV = GV.indexOf(VV); - 1 !== FV && GV.splice(FV, 1)
+            })), lG.delete(VV))
+          }, KG = () => {
+            for (const [GV] of lG) {
+              const FV = Ck.QJ(GV);
+              if (FV) try {
+                FV.contentDocument && FV.contentDocument.defaultView || null == fG || fG(GV)
+              } catch (VV) {
+                null == fG || fG(GV)
+              } else null == fG || fG(GV)
             }
           };
-          const ck = kk => {
-            var mk;
-            return KG(rG)({
-              mutationCb: Zm,
-              mousemoveCb: (kk, mk) => LQ({
-                type: Hk.IncrementalSnapshot,
+          const lV = VV => {
+            var GV;
+            return uF(zF)({
+              mutationCb: IG,
+              mousemoveCb: (VV, GV) => Ak({
+                type: KV.IncrementalSnapshot,
                 data: {
-                  source: mk,
-                  positions: kk
+                  source: GV,
+                  positions: VV
                 }
               }),
-              mouseInteractionCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.MouseInteraction
-                }, kk)
+              mouseInteractionCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.MouseInteraction
+                }, VV)
               }),
-              scrollCb: jm,
-              viewportResizeCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.ViewportResize
-                }, kk)
+              scrollCb: dG,
+              viewportResizeCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.ViewportResize
+                }, VV)
               }),
-              inputCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.Input
-                }, kk)
+              inputCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.Input
+                }, VV)
               }),
-              mediaInteractionCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.MediaInteraction
-                }, kk)
+              mediaInteractionCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.MediaInteraction
+                }, VV)
               }),
-              styleSheetRuleCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.StyleSheetRule
-                }, kk)
+              styleSheetRuleCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.StyleSheetRule
+                }, VV)
               }),
-              styleDeclarationCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.StyleDeclaration
-                }, kk)
+              styleDeclarationCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.StyleDeclaration
+                }, VV)
               }),
-              canvasMutationCb: Mm,
-              fontCb: kk => LQ({
-                type: Hk.IncrementalSnapshot,
-                data: Qk({
-                  source: Jk.Font
-                }, kk)
+              canvasMutationCb: XG,
+              fontCb: VV => Ak({
+                type: KV.IncrementalSnapshot,
+                data: kV({
+                  source: yV.Font
+                }, VV)
               }),
-              selectionCb(kk) {
-                LQ({
-                  type: Hk.IncrementalSnapshot,
-                  data: Qk({
-                    source: Jk.Selection
-                  }, kk)
+              selectionCb(VV) {
+                Ak({
+                  type: KV.IncrementalSnapshot,
+                  data: kV({
+                    source: yV.Selection
+                  }, VV)
                 })
               },
-              customElementCb(kk) {
-                LQ({
-                  type: Hk.IncrementalSnapshot,
-                  data: Qk({
-                    source: Jk.CustomElement
-                  }, kk)
+              customElementCb(VV) {
+                Ak({
+                  type: KV.IncrementalSnapshot,
+                  data: kV({
+                    source: yV.CustomElement
+                  }, VV)
                 })
               },
-              blockClass: Zk,
-              ignoreClass: Mk,
-              ignoreSelector: nk,
-              maskTextClass: ek,
-              maskTextSelector: Xk,
-              maskInputOptions: km,
-              inlineStylesheet: Uk,
-              sampling: vk,
-              recordDOM: Ek,
-              recordCanvas: Yk,
-              canvasMaskingConfigured: Um,
-              inlineImages: Bk,
-              userTriggeredOnInput: bk,
-              collectFonts: tk,
-              doc: kk,
-              maskInputFn: Ck,
-              maskTextFn: Rk,
-              maskAllElementAttributes: Pk,
-              maskAttributeFn: Lk,
-              keepIframeSrcFn: Wk,
-              blockSelector: jk,
-              slimDOMOptions: Gm,
-              dataURLOptions: fk,
-              mirror: aQ,
-              iframeManager: em,
-              stylesheetManager: nm,
-              shadowDomManager: gm,
-              processedNodeManager: Xm,
-              canvasManager: IQ,
-              ignoreCSSAttributes: Vk,
-              attributeFilter: zk,
-              plugins: (null == Nk || null === (mk = Nk.filter((kk => kk.observer))) || void 0 === mk ? void 0 : mk.map((kk => ({
-                name: kk.name,
-                observer: kk.observer,
-                options: kk.options,
-                callback: mk => LQ({
-                  type: Hk.Plugin,
+              blockClass: dV,
+              ignoreClass: MV,
+              ignoreSelector: LV,
+              maskTextClass: jV,
+              maskTextSelector: RV,
+              maskInputOptions: QV,
+              inlineStylesheet: eV,
+              sampling: aV,
+              recordDOM: JV,
+              recordCanvas: EV,
+              canvasMaskingConfigured: RG,
+              inlineImages: vV,
+              userTriggeredOnInput: ZV,
+              collectFonts: WV,
+              doc: VV,
+              maskInputFn: OV,
+              maskTextFn: tV,
+              maskAllElementAttributes: qV,
+              maskAttributeFn: AV,
+              keepIframeSrcFn: PV,
+              blockSelector: XV,
+              slimDOMOptions: GG,
+              dataURLOptions: zV,
+              mirror: Ck,
+              iframeManager: LG,
+              stylesheetManager: MG,
+              shadowDomManager: eG,
+              processedNodeManager: jG,
+              canvasManager: ck,
+              ignoreCSSAttributes: HV,
+              attributeFilter: nV,
+              plugins: (null == SV || null === (GV = SV.filter((VV => VV.observer))) || void 0 === GV ? void 0 : GV.map((VV => ({
+                name: VV.name,
+                observer: VV.observer,
+                options: VV.options,
+                callback: GV => Ak({
+                  type: KV.Plugin,
                   data: {
-                    plugin: kk.name,
-                    payload: mk
+                    plugin: VV.name,
+                    payload: GV
                   }
                 })
               })))) || []
-            }, ik)
+            }, TV)
           };
-          em.addLoadListener((kk => {
+          LG.addLoadListener((VV => {
             try {
-              const Gk = aQ.getId(kk),
-                Qk = ck(kk.contentDocument);
-              if ("function" == typeof Qk && (mk.push(Qk), -1 !== Gk)) {
-                let kk = xm.get(Gk);
-                kk || (kk = new Set, xm.set(Gk, kk)), kk.add(Qk)
+              const FV = Ck.getId(VV),
+                kV = lV(VV.contentDocument);
+              if ("function" == typeof kV && (GV.push(kV), -1 !== FV)) {
+                let VV = lG.get(FV);
+                VV || (VV = new Set, lG.set(FV, VV)), VV.add(kV)
               }
-            } catch (mk) {
-              console.warn(mk)
+            } catch (GV) {
+              console.warn(GV)
             }
-          })), em.addPageHideListener((kk => {
-            const mk = aQ.getId(kk);
-            null == Hm || Hm(mk), WG(kk)
+          })), LG.addPageHideListener((VV => {
+            const GV = Ck.getId(VV);
+            null == fG || fG(GV), SF(VV)
           }));
-          let xk = -1;
-          const dk = kk => LQ({
-              type: Hk.Custom,
+          let fV = -1;
+          const IV = VV => Ak({
+              type: KV.Custom,
               data: {
                 tag: "rrweb/fullscreen",
-                payload: kk
+                payload: VV
               }
             }),
-            gk = () => {
-              var kk, mk, Gk, Qk;
-              const hk = document,
-                ck = null !== (kk = null !== (mk = null !== (Gk = null !== (Qk = hk.fullscreenElement) && void 0 !== Qk ? Qk : hk.webkitFullscreenElement) && void 0 !== Gk ? Gk : hk.mozFullScreenElement) && void 0 !== mk ? mk : hk.msFullscreenElement) && void 0 !== kk ? kk : null,
-                Hk = ck ? aQ.getId(ck) : -1;
-              Hk !== xk && (-1 !== xk && dk({
-                id: xk,
+            gV = () => {
+              var VV, GV, FV, kV;
+              const iV = document,
+                lV = null !== (VV = null !== (GV = null !== (FV = null !== (kV = iV.fullscreenElement) && void 0 !== kV ? kV : iV.webkitFullscreenElement) && void 0 !== FV ? FV : iV.mozFullScreenElement) && void 0 !== GV ? GV : iV.msFullscreenElement) && void 0 !== VV ? VV : null,
+                KV = lV ? Ck.getId(lV) : -1;
+              KV !== fV && (-1 !== fV && IV({
+                id: fV,
                 enter: !1
-              }), xk = Hk, -1 !== Hk && dk({
-                id: Hk,
+              }), fV = KV, -1 !== KV && IV({
+                id: KV,
                 enter: !0
               }))
             },
-            lk = () => {
-              if (Gk || hk) return;
-              if (hk = !0, iQ(), Gk) return;
-              const kk = ck(document);
-              Gk ? "function" == typeof kk && ZG([kk]) : ("function" == typeof kk && mk.push(kk), mk.push(HG("fullscreenchange", gk)), mk.push(HG("webkitfullscreenchange", gk)), mk.push(HG("mozfullscreenchange", gk)), mk.push(HG("MSFullscreenChange", gk)), uQ = !0)
+            YV = () => {
+              if (FV || iV) return;
+              if (iV = !0, Tk(), FV) return;
+              const VV = lV(document);
+              FV ? "function" == typeof VV && yF([VV]) : ("function" == typeof VV && GV.push(VV), GV.push(lF("fullscreenchange", gV)), GV.push(lF("webkitfullscreenchange", gV)), GV.push(lF("mozfullscreenchange", gV)), GV.push(lF("MSFullscreenChange", gV)), mk = !0)
             };
-          return ["interactive", "complete"].includes(document.readyState) ? lk() : (mk.push(HG("DOMContentLoaded", (() => {
-            LQ({
-              type: Hk.DomContentLoaded,
+          return ["interactive", "complete"].includes(document.readyState) ? YV() : (GV.push(lF("DOMContentLoaded", (() => {
+            Ak({
+              type: KV.DomContentLoaded,
               data: {}
-            }), "DOMContentLoaded" === Kk && setTimeout(lk, 0)
-          }))), mk.push(HG("load", (() => {
-            LQ({
-              type: Hk.Load,
+            }), "DOMContentLoaded" === rV && setTimeout(YV, 0)
+          }))), GV.push(lF("load", (() => {
+            Ak({
+              type: KV.Load,
               data: {}
-            }), "load" === Kk && lk()
+            }), "load" === rV && YV()
           }), window))), () => {
-            Gk = !0;
+            FV = !0;
             try {
-              null == kk || kk.flush()
-            } catch (mk) {}
-            kk = void 0, ZG(mk), Xm.destroy(), em.removeLoadListener(), em.destroy(), xm.clear(), gm.reset(), aQ.reset(), uQ = !1, uG = void 0
+              null == VV || VV.flush()
+            } catch (GV) {}
+            VV = void 0, yF(GV), jG.destroy(), LG.removeLoadListener(), LG.destroy(), lG.clear(), eG.reset(), Ck.reset(), mk = !1, BF = void 0
           }
-        } catch (mk) {
-          console.warn(mk)
+        } catch (GV) {
+          console.warn(GV)
         }
       }
-      YQ.addCustomEvent = (kk, mk) => {
-        if (!uQ) throw new Error("please add custom event after start recording");
-        LQ({
-          type: Hk.Custom,
+      Ek.addCustomEvent = (VV, GV) => {
+        if (!mk) throw new Error("please add custom event after start recording");
+        Ak({
+          type: KV.Custom,
           data: {
-            tag: kk,
-            payload: mk
+            tag: VV,
+            payload: GV
           }
         })
-      }, YQ.freezePage = () => {
-        bG.forEach((kk => kk.freeze()))
-      }, YQ.takeFullSnapshot = kk => {
-        if (!uQ) throw new Error("please take full snapshot after start recording");
-        iQ(kk)
-      }, YQ.isRecording = () => uQ, YQ.mirror = aQ, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var OQ = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${OQ.source}`, "i"), new RegExp(OQ.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var KQ = Object.create(null);
+      }, Ek.freezePage = () => {
+        rF.forEach((VV => VV.freeze()))
+      }, Ek.takeFullSnapshot = VV => {
+        if (!mk) throw new Error("please take full snapshot after start recording");
+        Tk(VV)
+      }, Ek.isRecording = () => mk, Ek.mirror = Ck, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
+      var uk = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${uk.source}`, "i"), new RegExp(uk.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var rk = Object.create(null);
 
-      function bQ(kk) {
-        return bQ = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
-          return typeof kk
-        } : function(kk) {
-          return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
-        }, bQ(kk)
+      function Zk(VV) {
+        return Zk = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(VV) {
+          return typeof VV
+        } : function(VV) {
+          return VV && "function" == typeof Symbol && VV.constructor === Symbol && VV !== Symbol.prototype ? "symbol" : typeof VV
+        }, Zk(VV)
       }
 
-      function tQ(kk, mk, Gk) {
-        return (mk = function(kk) {
-          var mk = function(kk) {
-            if ("object" != bQ(kk) || !kk) return kk;
-            var mk = kk[Symbol.toPrimitive];
-            if (void 0 !== mk) {
-              var Gk = mk.call(kk, "string");
-              if ("object" != bQ(Gk)) return Gk;
+      function Wk(VV, GV, FV) {
+        return (GV = function(VV) {
+          var GV = function(VV) {
+            if ("object" != Zk(VV) || !VV) return VV;
+            var GV = VV[Symbol.toPrimitive];
+            if (void 0 !== GV) {
+              var FV = GV.call(VV, "string");
+              if ("object" != Zk(FV)) return FV;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(kk)
-          }(kk);
-          return "symbol" == bQ(mk) ? mk : mk + ""
-        }(mk)) in kk ? Object.defineProperty(kk, mk, {
-          value: Gk,
+            return String(VV)
+          }(VV);
+          return "symbol" == Zk(GV) ? GV : GV + ""
+        }(GV)) in VV ? Object.defineProperty(VV, GV, {
+          value: FV,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : kk[mk] = Gk, kk
+        }) : VV[GV] = FV, VV
       }
-      KQ.Node = Object.create(null), KQ.ShadowRoot = Object.create(null), KQ.MutationObserver = Object.create(null), KQ.Element = Object.create(null);
-      var BQ = class {
-          constructor(kk) {
-            tQ(this, "fileName", void 0), tQ(this, "functionName", void 0), tQ(this, "lineNumber", void 0), tQ(this, "columnNumber", void 0), this.fileName = kk.fileName || "", this.functionName = kk.functionName || "", this.lineNumber = kk.lineNumber, this.columnNumber = kk.columnNumber
+      rk.Node = Object.create(null), rk.ShadowRoot = Object.create(null), rk.MutationObserver = Object.create(null), rk.Element = Object.create(null);
+      var vk = class {
+          constructor(VV) {
+            Wk(this, "fileName", void 0), Wk(this, "functionName", void 0), Wk(this, "lineNumber", void 0), Wk(this, "columnNumber", void 0), this.fileName = VV.fileName || "", this.functionName = VV.functionName || "", this.lineNumber = VV.lineNumber, this.columnNumber = VV.columnNumber
           }
           toString() {
-            const kk = this.lineNumber || "",
-              mk = this.columnNumber || "";
-            return this.functionName ? `${this.functionName} (${this.fileName}:${kk}:${mk})` : `${this.fileName}:${kk}:${mk}`
+            const VV = this.lineNumber || "",
+              GV = this.columnNumber || "";
+            return this.functionName ? `${this.functionName} (${this.fileName}:${VV}:${GV})` : `${this.fileName}:${VV}:${GV}`
           }
         },
-        NQ = /(^|@)\S+:\d+/,
-        WQ = /^\s*at .*(\S+:\d+|\(native\))/m,
-        VQ = /^(eval@)?(\[native code])?$/,
-        zQ = {
-          parse(kk) {
-            return kk ? void 0 !== kk.stacktrace || void 0 !== kk["opera#sourceloc"] ? this.parseOpera(kk) : kk.stack && kk.stack.match(WQ) ? this.parseV8OrIE(kk) : kk.stack ? this.parseFFOrSafari(kk) : [] : []
+        Sk = /(^|@)\S+:\d+/,
+        Pk = /^\s*at .*(\S+:\d+|\(native\))/m,
+        Hk = /^(eval@)?(\[native code])?$/,
+        nk = {
+          parse(VV) {
+            return VV ? void 0 !== VV.stacktrace || void 0 !== VV["opera#sourceloc"] ? this.parseOpera(VV) : VV.stack && VV.stack.match(Pk) ? this.parseV8OrIE(VV) : VV.stack ? this.parseFFOrSafari(VV) : [] : []
           },
-          extractLocation(kk) {
-            if (-1 === kk.indexOf(":")) return [kk];
-            const mk = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(kk.replace(/[()]/g, ""));
-            if (!mk) throw new Error(`Cannot parse given url: ${kk}`);
-            return [mk[1], mk[2] || void 0, mk[3] || void 0]
+          extractLocation(VV) {
+            if (-1 === VV.indexOf(":")) return [VV];
+            const GV = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(VV.replace(/[()]/g, ""));
+            if (!GV) throw new Error(`Cannot parse given url: ${VV}`);
+            return [GV[1], GV[2] || void 0, GV[3] || void 0]
           },
-          parseV8OrIE(kk) {
-            return kk.stack.split("\n").filter((function(kk) {
-              return !!kk.match(WQ)
-            }), this).map((function(kk) {
-              kk.indexOf("(eval ") > -1 && (kk = kk.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
-              let mk = kk.replace(/^\s+/, "").replace(/\(eval code/g, "(");
-              const Gk = mk.match(/ (\((.+):(\d+):(\d+)\)$)/);
-              mk = Gk ? mk.replace(Gk[0], "") : mk;
-              const Qk = mk.split(/\s+/).slice(1),
-                hk = this.extractLocation(Gk ? Gk[1] : Qk.pop());
-              return new BQ({
-                functionName: Qk.join(" ") || void 0,
-                fileName: ["eval", "<anonymous>"].indexOf(hk[0]) > -1 ? void 0 : hk[0],
-                lineNumber: hk[1],
-                columnNumber: hk[2]
+          parseV8OrIE(VV) {
+            return VV.stack.split("\n").filter((function(VV) {
+              return !!VV.match(Pk)
+            }), this).map((function(VV) {
+              VV.indexOf("(eval ") > -1 && (VV = VV.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
+              let GV = VV.replace(/^\s+/, "").replace(/\(eval code/g, "(");
+              const FV = GV.match(/ (\((.+):(\d+):(\d+)\)$)/);
+              GV = FV ? GV.replace(FV[0], "") : GV;
+              const kV = GV.split(/\s+/).slice(1),
+                iV = this.extractLocation(FV ? FV[1] : kV.pop());
+              return new vk({
+                functionName: kV.join(" ") || void 0,
+                fileName: ["eval", "<anonymous>"].indexOf(iV[0]) > -1 ? void 0 : iV[0],
+                lineNumber: iV[1],
+                columnNumber: iV[2]
               })
             }), this)
           },
-          parseFFOrSafari(kk) {
-            return kk.stack.split("\n").filter((function(kk) {
-              return !kk.match(VQ)
-            }), this).map((function(kk) {
-              if (kk.indexOf(" > eval") > -1 && (kk = kk.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === kk.indexOf("@") && -1 === kk.indexOf(":")) return new BQ({
-                functionName: kk
+          parseFFOrSafari(VV) {
+            return VV.stack.split("\n").filter((function(VV) {
+              return !VV.match(Hk)
+            }), this).map((function(VV) {
+              if (VV.indexOf(" > eval") > -1 && (VV = VV.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === VV.indexOf("@") && -1 === VV.indexOf(":")) return new vk({
+                functionName: VV
               });
               {
-                const mk = /((.*".+"[^@]*)?[^@]*)(?:@)/,
-                  Gk = kk.match(mk),
-                  Qk = Gk && Gk[1] ? Gk[1] : void 0,
-                  hk = this.extractLocation(kk.replace(mk, ""));
-                return new BQ({
-                  functionName: Qk,
-                  fileName: hk[0],
-                  lineNumber: hk[1],
-                  columnNumber: hk[2]
+                const GV = /((.*".+"[^@]*)?[^@]*)(?:@)/,
+                  FV = VV.match(GV),
+                  kV = FV && FV[1] ? FV[1] : void 0,
+                  iV = this.extractLocation(VV.replace(GV, ""));
+                return new vk({
+                  functionName: kV,
+                  fileName: iV[0],
+                  lineNumber: iV[1],
+                  columnNumber: iV[2]
                 })
               }
             }), this)
           },
-          parseOpera(kk) {
-            return !kk.stacktrace || kk.message.indexOf("\n") > -1 && kk.message.split("\n").length > kk.stacktrace.split("\n").length ? this.parseOpera9(kk) : kk.stack ? this.parseOpera11(kk) : this.parseOpera10(kk)
+          parseOpera(VV) {
+            return !VV.stacktrace || VV.message.indexOf("\n") > -1 && VV.message.split("\n").length > VV.stacktrace.split("\n").length ? this.parseOpera9(VV) : VV.stack ? this.parseOpera11(VV) : this.parseOpera10(VV)
           },
-          parseOpera9(kk) {
-            const mk = /Line (\d+).*script (?:in )?(\S+)/i,
-              Gk = kk.message.split("\n"),
-              Qk = [];
-            for (let hk = 2, ck = Gk.length; ck > hk; hk += 2) {
-              const kk = mk.exec(Gk[hk]);
-              kk && Qk.push(new BQ({
-                fileName: kk[2],
-                lineNumber: parseFloat(kk[1])
+          parseOpera9(VV) {
+            const GV = /Line (\d+).*script (?:in )?(\S+)/i,
+              FV = VV.message.split("\n"),
+              kV = [];
+            for (let iV = 2, lV = FV.length; lV > iV; iV += 2) {
+              const VV = GV.exec(FV[iV]);
+              VV && kV.push(new vk({
+                fileName: VV[2],
+                lineNumber: parseFloat(VV[1])
               }))
             }
-            return Qk
+            return kV
           },
-          parseOpera10(kk) {
-            const mk = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
-              Gk = kk.stacktrace.split("\n"),
-              Qk = [];
-            for (let hk = 0, ck = Gk.length; ck > hk; hk += 2) {
-              const kk = mk.exec(Gk[hk]);
-              kk && Qk.push(new BQ({
-                functionName: kk[3] || void 0,
-                fileName: kk[2],
-                lineNumber: parseFloat(kk[1])
+          parseOpera10(VV) {
+            const GV = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
+              FV = VV.stacktrace.split("\n"),
+              kV = [];
+            for (let iV = 0, lV = FV.length; lV > iV; iV += 2) {
+              const VV = GV.exec(FV[iV]);
+              VV && kV.push(new vk({
+                functionName: VV[3] || void 0,
+                fileName: VV[2],
+                lineNumber: parseFloat(VV[1])
               }))
             }
-            return Qk
+            return kV
           },
-          parseOpera11(kk) {
-            return kk.stack.split("\n").filter((function(kk) {
-              return !!kk.match(NQ) && !kk.match(/^Error created at/)
-            }), this).map((function(kk) {
-              const mk = kk.split("@"),
-                Gk = this.extractLocation(mk.pop());
-              return new BQ({
-                functionName: (mk.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
-                fileName: Gk[0],
-                lineNumber: Gk[1],
-                columnNumber: Gk[2]
+          parseOpera11(VV) {
+            return VV.stack.split("\n").filter((function(VV) {
+              return !!VV.match(Sk) && !VV.match(/^Error created at/)
+            }), this).map((function(VV) {
+              const GV = VV.split("@"),
+                FV = this.extractLocation(GV.pop());
+              return new vk({
+                functionName: (GV.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
+                fileName: FV[0],
+                lineNumber: FV[1],
+                columnNumber: FV[2]
               })
             }), this)
           }
         };
 
-      function AQ(kk) {
-        if (!kk || !kk.outerHTML) return "";
-        let mk = "";
-        for (; kk.parentElement;) {
-          let Gk = kk.localName;
-          if (!Gk) break;
-          Gk = Gk.toLowerCase();
-          const Qk = kk.parentElement,
-            hk = [];
-          if (Qk.children && Qk.children.length > 0)
-            for (let kk = 0; Qk.children.length > kk; kk++) {
-              const mk = Qk.children[kk];
-              mk.localName && mk.localName.toLowerCase && mk.localName.toLowerCase() === Gk && hk.push(mk)
+      function xk(VV) {
+        if (!VV || !VV.outerHTML) return "";
+        let GV = "";
+        for (; VV.parentElement;) {
+          let FV = VV.localName;
+          if (!FV) break;
+          FV = FV.toLowerCase();
+          const kV = VV.parentElement,
+            iV = [];
+          if (kV.children && kV.children.length > 0)
+            for (let VV = 0; kV.children.length > VV; VV++) {
+              const GV = kV.children[VV];
+              GV.localName && GV.localName.toLowerCase && GV.localName.toLowerCase() === FV && iV.push(GV)
             }
-          hk.length > 1 && (Gk += `:eq(${hk.indexOf(kk)})`), mk = Gk + (mk ? ">" + mk : ""), kk = Qk
+          iV.length > 1 && (FV += `:eq(${iV.indexOf(VV)})`), GV = FV + (GV ? ">" + GV : ""), VV = kV
         }
-        return mk
+        return GV
       }
 
-      function yQ(kk) {
-        return Array.isArray(kk)
+      function sk(VV) {
+        return Array.isArray(VV)
       }
 
-      function FQ(kk) {
-        return "object" == typeof kk && null !== kk && !yQ(kk)
+      function Nk(VV) {
+        return "object" == typeof VV && null !== VV && !sk(VV)
       }
 
-      function fQ(kk, mk) {
-        if (0 === mk) return !0;
-        const Gk = Object.keys(kk);
-        for (const Qk of Gk)
-          if (FQ(kk[Qk]) && fQ(kk[Qk], mk - 1)) return !0;
+      function zk(VV, GV) {
+        if (0 === GV) return !0;
+        const FV = Object.keys(VV);
+        for (const kV of FV)
+          if (Nk(VV[kV]) && zk(VV[kV], GV - 1)) return !0;
         return !1
       }
 
-      function rQ(kk, mk) {
-        const Gk = {
+      function bk(VV, GV) {
+        const FV = {
           numOfKeysLimit: 50,
           depthOfLimit: 4
         };
-        Object.assign(Gk, mk);
-        const Qk = [],
-          hk = [];
-        return JSON.stringify(kk, (function(kk, mk) {
-          if (Qk.length > 0) {
-            const Gk = Qk.indexOf(this);
-            ~Gk ? Qk.splice(Gk + 1) : Qk.push(this), ~Gk ? hk.splice(Gk, 1 / 0, kk) : hk.push(kk), ~Qk.indexOf(mk) && (mk = Qk[0] === mk ? "[Circular ~]" : "[Circular ~." + hk.slice(0, Qk.indexOf(mk)).join(".") + "]")
-          } else Qk.push(mk);
-          if (null === mk) return mk;
-          if (void 0 === mk) return "undefined";
-          if (FQ(ck = mk) && Object.keys(ck).length > Gk.numOfKeysLimit || "function" == typeof ck || FQ(ck) && fQ(ck, Gk.depthOfLimit)) return function(kk) {
-            let mk = kk.toString();
-            return Gk.stringLengthLimit && mk.length > Gk.stringLengthLimit && (mk = `${mk.slice(0,Gk.stringLengthLimit)}...`), mk
-          }(mk);
-          var ck;
-          if ("bigint" == typeof mk) return mk.toString() + "n";
-          if (mk instanceof Event) {
-            const kk = {};
-            for (const Gk in mk) {
-              const Qk = mk[Gk];
-              kk[Gk] = yQ(Qk) ? AQ(Qk.length ? Qk[0] : null) : Qk
+        Object.assign(FV, GV);
+        const kV = [],
+          iV = [];
+        return JSON.stringify(VV, (function(VV, GV) {
+          if (kV.length > 0) {
+            const FV = kV.indexOf(this);
+            ~FV ? kV.splice(FV + 1) : kV.push(this), ~FV ? iV.splice(FV, 1 / 0, VV) : iV.push(VV), ~kV.indexOf(GV) && (GV = kV[0] === GV ? "[Circular ~]" : "[Circular ~." + iV.slice(0, kV.indexOf(GV)).join(".") + "]")
+          } else kV.push(GV);
+          if (null === GV) return GV;
+          if (void 0 === GV) return "undefined";
+          if (Nk(lV = GV) && Object.keys(lV).length > FV.numOfKeysLimit || "function" == typeof lV || Nk(lV) && zk(lV, FV.depthOfLimit)) return function(VV) {
+            let GV = VV.toString();
+            return FV.stringLengthLimit && GV.length > FV.stringLengthLimit && (GV = `${GV.slice(0,FV.stringLengthLimit)}...`), GV
+          }(GV);
+          var lV;
+          if ("bigint" == typeof GV) return GV.toString() + "n";
+          if (GV instanceof Event) {
+            const VV = {};
+            for (const FV in GV) {
+              const kV = GV[FV];
+              VV[FV] = sk(kV) ? xk(kV.length ? kV[0] : null) : kV
             }
-            return kk
+            return VV
           }
-          return mk instanceof Node ? mk instanceof HTMLElement ? mk ? mk.outerHTML : "" : mk.nodeName : mk instanceof Error ? mk.stack ? mk.stack + "\nEnd of stack for Error object" : mk.name + ": " + mk.message : mk
+          return GV instanceof Node ? GV instanceof HTMLElement ? GV ? GV.outerHTML : "" : GV.nodeName : GV instanceof Error ? GV.stack ? GV.stack + "\nEnd of stack for Error object" : GV.name + ": " + GV.message : GV
         }))
       }
-      var sQ = {
+      var hk = {
         level: ["assert", "clear", "count", "countReset", "debug", "dir", "dirxml", "error", "group", "groupCollapsed", "groupEnd", "info", "log", "table", "time", "timeEnd", "timeLog", "trace", "warn"],
         lengthThreshold: 1e3,
         logger: "console"
       };
 
-      function kh(kk, mk, Gk) {
-        const Qk = Gk ? Object.assign({}, sQ, Gk) : sQ,
-          hk = Qk.logger;
-        if (!hk) return () => {};
-        let ck;
-        ck = "string" == typeof hk ? mk[hk] : hk;
-        let xk = 0,
-          Hk = !1,
-          Jk = !0;
-        const dk = [];
-        if (Qk.level.includes("error")) {
-          const Gk = mk => {
-            const Gk = mk.message;
-            kk({
+      function Qk(VV, GV, FV) {
+        const kV = FV ? Object.assign({}, hk, FV) : hk,
+          iV = kV.logger;
+        if (!iV) return () => {};
+        let lV;
+        lV = "string" == typeof iV ? GV[iV] : iV;
+        let fV = 0,
+          KV = !1,
+          yV = !0;
+        const IV = [];
+        if (kV.level.includes("error")) {
+          const FV = GV => {
+            const FV = GV.message;
+            VV({
               level: "error",
-              trace: zQ.parse(mk.error).map((kk => kk.toString())),
-              payload: [rQ(Gk, Qk.stringifyOptions)]
+              trace: nk.parse(GV.error).map((VV => VV.toString())),
+              payload: [bk(FV, kV.stringifyOptions)]
             })
           };
-          mk.addEventListener("error", Gk), dk.push((() => {
-            mk.removeEventListener("error", Gk)
+          GV.addEventListener("error", FV), IV.push((() => {
+            GV.removeEventListener("error", FV)
           }));
-          const hk = mk => {
-            let Gk, hk;
-            mk.reason instanceof Error ? (Gk = mk.reason, hk = [rQ(`Uncaught (in promise) ${Gk.name}: ${Gk.message}`, Qk.stringifyOptions)]) : (Gk = new Error, hk = [rQ("Uncaught (in promise)", Qk.stringifyOptions), rQ(mk.reason, Qk.stringifyOptions)]), kk({
+          const iV = GV => {
+            let FV, iV;
+            GV.reason instanceof Error ? (FV = GV.reason, iV = [bk(`Uncaught (in promise) ${FV.name}: ${FV.message}`, kV.stringifyOptions)]) : (FV = new Error, iV = [bk("Uncaught (in promise)", kV.stringifyOptions), bk(GV.reason, kV.stringifyOptions)]), VV({
               level: "error",
-              trace: zQ.parse(Gk).map((kk => kk.toString())),
-              payload: hk
+              trace: nk.parse(FV).map((VV => VV.toString())),
+              payload: iV
             })
           };
-          mk.addEventListener("unhandledrejection", hk), dk.push((() => {
-            mk.removeEventListener("unhandledrejection", hk)
+          GV.addEventListener("unhandledrejection", iV), IV.push((() => {
+            GV.removeEventListener("unhandledrejection", iV)
           }))
         }
-        for (const jk of Qk.level) dk.push(Zk(ck, jk));
+        for (const XV of kV.level) IV.push(dV(lV, XV));
         return () => {
-          Jk = !1, dk.forEach((kk => kk()))
+          yV = !1, IV.forEach((VV => VV()))
         };
 
-        function Zk(mk, Gk) {
-          return mk[Gk] ? function(hk, ck) {
+        function dV(GV, FV) {
+          return GV[FV] ? function(iV, lV) {
             try {
-              if (!(ck in hk)) return () => {};
-              const dk = hk[ck],
-                Zk = {
-                  next: dk
+              if (!(lV in iV)) return () => {};
+              const IV = iV[lV],
+                dV = {
+                  next: IV
                 },
-                jk = (hk => function() {
-                  for (var ck = arguments.length, dk = new Array(ck), Zk = 0; Zk < ck; Zk++) dk[Zk] = arguments[Zk];
-                  if (hk.apply(mk, dk), Jk && !("assert" === Gk && dk[0] || Hk)) {
-                    Hk = !0;
+                XV = (iV => function() {
+                  for (var lV = arguments.length, IV = new Array(lV), dV = 0; dV < lV; dV++) IV[dV] = arguments[dV];
+                  if (iV.apply(GV, IV), yV && !("assert" === FV && IV[0] || KV)) {
+                    KV = !0;
                     try {
-                      const mk = zQ.parse(new Error).map((kk => kk.toString())).splice(1),
-                        hk = ("assert" === Gk ? dk.slice(1) : dk).map((kk => rQ(kk, Qk.stringifyOptions)));
-                      xk++, Qk.lengthThreshold > xk ? kk({
-                        level: Gk,
-                        trace: mk,
-                        payload: hk
-                      }) : xk === Qk.lengthThreshold && kk({
+                      const GV = nk.parse(new Error).map((VV => VV.toString())).splice(1),
+                        iV = ("assert" === FV ? IV.slice(1) : IV).map((VV => bk(VV, kV.stringifyOptions)));
+                      fV++, kV.lengthThreshold > fV ? VV({
+                        level: FV,
+                        trace: GV,
+                        payload: iV
+                      }) : fV === kV.lengthThreshold && VV({
                         level: "warn",
                         trace: [],
-                        payload: [rQ("The number of log records reached the threshold.")]
+                        payload: [bk("The number of log records reached the threshold.")]
                       })
-                    } catch (kk) {
-                      hk.apply(mk, ["rrweb logger error:", kk, ...dk])
+                    } catch (VV) {
+                      iV.apply(GV, ["rrweb logger error:", VV, ...IV])
                     } finally {
-                      Hk = !1
+                      KV = !1
                     }
                   }
                 })((function() {
-                  for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-                  return Zk.next.apply(this, mk)
+                  for (var VV = arguments.length, GV = new Array(VV), FV = 0; FV < VV; FV++) GV[FV] = arguments[FV];
+                  return dV.next.apply(this, GV)
                 }));
-              return "function" == typeof jk && (jk.prototype = jk.prototype || {}, Object.defineProperties(jk, {
+              return "function" == typeof XV && (XV.prototype = XV.prototype || {}, Object.defineProperties(XV, {
                 __rrweb_original__: {
                   enumerable: !1,
-                  value: dk
+                  value: IV
                 },
                 __rrweb_layer__: {
                   enumerable: !1,
-                  value: Zk
+                  value: dV
                 }
-              })), hk[ck] = jk, () => {
-                if (hk[ck] === jk) return void(hk[ck] = Zk.next);
-                const kk = kk => {
-                  var mk;
-                  return "function" == typeof kk ? null !== (mk = kk.__rrweb_layer__) && void 0 !== mk ? mk : kk.__posthog_layer__ : void 0
+              })), iV[lV] = XV, () => {
+                if (iV[lV] === XV) return void(iV[lV] = dV.next);
+                const VV = VV => {
+                  var GV;
+                  return "function" == typeof VV ? null !== (GV = VV.__rrweb_layer__) && void 0 !== GV ? GV : VV.__posthog_layer__ : void 0
                 };
-                let mk = hk[ck],
-                  Gk = kk(mk);
-                for (; Gk;) {
-                  if (Gk.next === jk) return void(Gk.next = Zk.next);
-                  mk = Gk.next, Gk = kk(mk)
+                let GV = iV[lV],
+                  FV = VV(GV);
+                for (; FV;) {
+                  if (FV.next === XV) return void(FV.next = dV.next);
+                  GV = FV.next, FV = VV(GV)
                 }
               }
-            } catch (kk) {
+            } catch (VV) {
               return () => {}
             }
-          }(mk, Gk) : () => {}
+          }(GV, FV) : () => {}
         }
       }
-      const mh = "u" > typeof window ? window : void 0,
-        Gh = "u" > typeof globalThis ? globalThis : mh,
-        Qh = null == Gh ? void 0 : Gh.document,
-        hh = null == Gh ? void 0 : Gh.location;
-      null != Gh && Gh.XMLHttpRequest && new Gh.XMLHttpRequest;
-      const ch = "undefined" != typeof globalThis ? globalThis : mh;
-      ch && "undefined" == typeof self && (ch.self = ch), ch && "undefined" == typeof File && (ch.File = function() {});
-      const xh = null != mh ? mh : {},
-        Hh = Object.prototype,
-        Jh = Hh.hasOwnProperty,
-        dh = Hh.toString,
-        Zh = Array.isArray || function(kk) {
-          return "[object Array]" === dh.call(kk)
+      const Vi = "u" > typeof window ? window : void 0,
+        Gi = "u" > typeof globalThis ? globalThis : Vi,
+        Fi = null == Gi ? void 0 : Gi.document,
+        ki = null == Gi ? void 0 : Gi.location;
+      null != Gi && Gi.XMLHttpRequest && new Gi.XMLHttpRequest;
+      const ii = "undefined" != typeof globalThis ? globalThis : Vi;
+      ii && "undefined" == typeof self && (ii.self = ii), ii && "undefined" == typeof File && (ii.File = function() {});
+      const li = null != Vi ? Vi : {},
+        fi = Object.prototype,
+        Ki = fi.hasOwnProperty,
+        yi = fi.toString,
+        Ii = Array.isArray || function(VV) {
+          return "[object Array]" === yi.call(VV)
         },
-        jh = kk => "function" == typeof kk,
-        Mh = kk => kk === Object(kk) && !Zh(kk),
-        nh = kk => void 0 === kk,
-        eh = kk => "[object String]" == dh.call(kk),
-        Xh = kk => null === kk,
-        Uh = kk => nh(kk) || Xh(kk),
-        gh = kk => "[object Number]" == dh.call(kk) && kk == kk,
-        lh = kk => "[object Boolean]" === dh.call(kk),
-        ph = kk => kk instanceof FormData;
+        di = VV => "function" == typeof VV,
+        Xi = VV => VV === Object(VV) && !Ii(VV),
+        Mi = VV => void 0 === VV,
+        Li = VV => "[object String]" == yi.call(VV),
+        ji = VV => null === VV,
+        Ri = VV => Mi(VV) || ji(VV),
+        ei = VV => "[object Number]" == yi.call(VV) && VV == VV,
+        gi = VV => "[object Boolean]" === yi.call(VV),
+        Yi = VV => VV instanceof FormData;
 
-      function qh(kk, mk, Gk, Qk, hk) {
-        return mk > Gk && (Qk.warn("min cannot be greater than max."), mk = Gk), gh(kk) ? kk > Gk ? (Qk.warn(" cannot be  greater than max: " + Gk + ". Using max value instead."), Gk) : mk > kk ? (Qk.warn(" cannot be less than min: " + mk + ". Using min value instead."), mk) : kk : (Qk.warn(" must be a number. using max or fallback. max: " + Gk + ", fallback: " + hk), qh(null != hk ? hk : Gk, mk, Gk, Qk))
+      function wi(VV, GV, FV, kV, iV) {
+        return GV > FV && (kV.warn("min cannot be greater than max."), GV = FV), ei(VV) ? VV > FV ? (kV.warn(" cannot be  greater than max: " + FV + ". Using max value instead."), FV) : GV > VV ? (kV.warn(" cannot be less than min: " + GV + ". Using min value instead."), GV) : VV : (kV.warn(" must be a number. using max or fallback. max: " + FV + ", fallback: " + iV), wi(null != iV ? iV : FV, GV, FV, kV))
       }
-      var Ch = class {
-        constructor(kk) {
-          this.C = {}, this.I = kk.I, this.R = qh(kk.bucketSize, 0, 100, kk.A), this.$ = qh(kk.refillRate, 0, this.R, kk.A), this.O = qh(kk.refillInterval, 0, 864e5, kk.A)
+      var oi = class {
+        constructor(VV) {
+          this.C = {}, this.I = VV.I, this.R = wi(VV.bucketSize, 0, 100, VV.A), this.$ = wi(VV.refillRate, 0, this.R, VV.A), this.O = wi(VV.refillInterval, 0, 864e5, VV.A)
         }
-        F(kk, mk) {
-          const Gk = Math.floor((mk - kk.lastAccess) / this.O);
-          Gk > 0 && (kk.tokens = Math.min(kk.tokens + Gk * this.$, this.R), kk.lastAccess = kk.lastAccess + Gk * this.O)
+        F(VV, GV) {
+          const FV = Math.floor((GV - VV.lastAccess) / this.O);
+          FV > 0 && (VV.tokens = Math.min(VV.tokens + FV * this.$, this.R), VV.lastAccess = VV.lastAccess + FV * this.O)
         }
-        consumeRateLimit(kk) {
-          var mk;
-          const Gk = Date.now(),
-            Qk = String(kk);
-          let hk = this.C[Qk];
-          return hk ? this.F(hk, Gk) : (hk = {
+        consumeRateLimit(VV) {
+          var GV;
+          const FV = Date.now(),
+            kV = String(VV);
+          let iV = this.C[kV];
+          return iV ? this.F(iV, FV) : (iV = {
             tokens: this.R,
-            lastAccess: Gk
-          }, this.C[Qk] = hk), 0 === hk.tokens || (hk.tokens--, 0 === hk.tokens && (null === (mk = this.I) || void 0 === mk || mk.call(this, kk)), 0 === hk.tokens)
+            lastAccess: FV
+          }, this.C[kV] = iV), 0 === iV.tokens || (iV.tokens--, 0 === iV.tokens && (null === (GV = this.I) || void 0 === GV || GV.call(this, VV)), 0 === iV.tokens)
         }
         stop() {
           this.C = {}
         }
       };
 
-      function oh(kk) {
-        return kk ? kk.split("#")[0] : kk
+      function Oi(VV) {
+        return VV ? VV.split("#")[0] : VV
       }
-      const Rh = "NativeGzipValidationError";
-      let Ph;
-      const Lh = kk => {
-          throw function(kk, mk) {
-            const Gk = new Error(mk);
+      const ti = "NativeGzipValidationError";
+      let qi;
+      const Ai = VV => {
+          throw function(VV, GV) {
+            const FV = new Error(GV);
             try {
-              Object.defineProperty(Gk, "name", {
-                value: kk,
+              Object.defineProperty(FV, "name", {
+                value: VV,
                 writable: !0,
                 enumerable: !0,
                 configurable: !0
               })
-            } catch (kk) {}
-            return Gk
-          }(Rh, `Native gzip produced invalid output: ${kk}`)
+            } catch (VV) {}
+            return FV
+          }(ti, `Native gzip produced invalid output: ${VV}`)
         },
-        ih = (Ih = ck((function*(kk, mk) {
-          18 > kk.size && Lh("too-short");
-          const Gk = new Uint8Array(yield kk.slice(0, 10).arrayBuffer());
-          var Qk;
-          (2 > (Qk = Gk).length || 31 !== Qk[0] || 139 !== Qk[1] || 8 !== Gk[2]) && Lh("invalid-header");
-          const hk = new DataView(yield kk.slice(kk.size - 8).arrayBuffer());
-          hk.getUint32(0, !0) !== (kk => {
-            const mk = (() => {
-              if (Ph) return Ph;
-              Ph = [];
-              for (let kk = 0; 256 > kk; kk++) {
-                let mk = kk;
-                for (let kk = 0; 8 > kk; kk++) mk = 1 & mk ? 3988292384 ^ mk >>> 1 : mk >>> 1;
-                Ph[kk] = mk >>> 0
+        Ti = (ci = lV((function*(VV, GV) {
+          18 > VV.size && Ai("too-short");
+          const FV = new Uint8Array(yield VV.slice(0, 10).arrayBuffer());
+          var kV;
+          (2 > (kV = FV).length || 31 !== kV[0] || 139 !== kV[1] || 8 !== FV[2]) && Ai("invalid-header");
+          const iV = new DataView(yield VV.slice(VV.size - 8).arrayBuffer());
+          iV.getUint32(0, !0) !== (VV => {
+            const GV = (() => {
+              if (qi) return qi;
+              qi = [];
+              for (let VV = 0; 256 > VV; VV++) {
+                let GV = VV;
+                for (let VV = 0; 8 > VV; VV++) GV = 1 & GV ? 3988292384 ^ GV >>> 1 : GV >>> 1;
+                qi[VV] = GV >>> 0
               }
-              return Ph
+              return qi
             })();
-            let Gk = 4294967295;
-            for (let Qk = 0; kk.length > Qk; Qk++) Gk = mk[255 & (Gk ^ kk[Qk])] ^ Gk >>> 8;
-            return (4294967295 ^ Gk) >>> 0
-          })(mk) && Lh("invalid-crc");
-          const ck = mk.length >>> 0;
-          hk.getUint32(4, !0) !== ck && Lh("invalid-size")
-        })), function(kk, mk) {
-          return Ih.apply(this, arguments)
+            let FV = 4294967295;
+            for (let kV = 0; VV.length > kV; kV++) FV = GV[255 & (FV ^ VV[kV])] ^ FV >>> 8;
+            return (4294967295 ^ FV) >>> 0
+          })(GV) && Ai("invalid-crc");
+          const lV = GV.length >>> 0;
+          iV.getUint32(4, !0) !== lV && Ai("invalid-size")
+        })), function(VV, GV) {
+          return ci.apply(this, arguments)
         });
-      var Ih;
+      var ci;
 
-      function Th() {
-        return Th = ck((function*(kk) {
-          let mk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-            Gk = arguments.length > 2 ? arguments[2] : void 0;
+      function ai() {
+        return ai = lV((function*(VV) {
+          let GV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+            FV = arguments.length > 2 ? arguments[2] : void 0;
           try {
-            const mk = (new TextEncoder).encode(kk),
-              Gk = new globalThis.CompressionStream("gzip"),
-              hk = Gk.writable.getWriter(),
-              xk = hk.write(mk).then((() => hk.close())).catch((Qk = ck((function*(kk) {
+            const GV = (new TextEncoder).encode(VV),
+              FV = new globalThis.CompressionStream("gzip"),
+              iV = FV.writable.getWriter(),
+              fV = iV.write(GV).then((() => iV.close())).catch((kV = lV((function*(VV) {
                 try {
-                  yield hk.abort(kk)
-                } catch (kk) {}
-                throw kk
-              })), function(kk) {
-                return Qk.apply(this, arguments)
+                  yield iV.abort(VV)
+                } catch (VV) {}
+                throw VV
+              })), function(VV) {
+                return kV.apply(this, arguments)
               })),
-              Hk = new Response(Gk.readable).blob(),
-              [Jk] = yield Promise.all([Hk, xk]);
-            return yield ih(Jk, mk), Jk
-          } catch (kk) {
-            if (null == Gk ? void 0 : Gk.rethrow) throw kk;
-            return mk && console.error("Failed to gzip compress data", kk), null
+              KV = new Response(FV.readable).blob(),
+              [yV] = yield Promise.all([KV, fV]);
+            return yield Ti(yV, GV), yV
+          } catch (VV) {
+            if (null == FV ? void 0 : FV.rethrow) throw VV;
+            return GV && console.error("Failed to gzip compress data", VV), null
           }
-          var Qk
-        })), Th.apply(this, arguments)
+          var kV
+        })), ai.apply(this, arguments)
       }
-      const vh = "0.9.4",
-        Sh = {
+      const Bi = "0.9.4",
+        mi = {
           DEBUG: !1,
-          LIB_VERSION: vh,
+          LIB_VERSION: Bi,
           LIB_NAME: "browser-common",
-          JS_SDK_VERSION: vh
+          JS_SDK_VERSION: Bi
         },
-        uh = function(kk) {
+        Di = function(VV) {
           let {
-            debugEnabled: mk
+            debugEnabled: GV
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Gk = {
-            N(Gk) {
-              let Qk;
+          const FV = {
+            N(FV) {
+              let kV;
               try {
-                Qk = typeof window > "u" ? void 0 : window
-              } catch (kk) {
+                kV = typeof window > "u" ? void 0 : window
+              } catch (VV) {
                 return
               }
-              for (var hk = arguments.length, ck = new Array(hk > 1 ? hk - 1 : 0), xk = 1; xk < hk; xk++) ck[xk - 1] = arguments[xk];
-              Qk && (Sh.DEBUG || Qk.POSTHOG_DEBUG || mk) && !nh(Qk.console) && Qk.console && ("__rrweb_original__" in Qk.console[Gk] ? Qk.console[Gk].__rrweb_original__ : Qk.console[Gk])(kk, ...ck)
+              for (var iV = arguments.length, lV = new Array(iV > 1 ? iV - 1 : 0), fV = 1; fV < iV; fV++) lV[fV - 1] = arguments[fV];
+              kV && (mi.DEBUG || kV.POSTHOG_DEBUG || GV) && !Mi(kV.console) && kV.console && ("__rrweb_original__" in kV.console[FV] ? kV.console[FV].__rrweb_original__ : kV.console[FV])(VV, ...lV)
             },
             debug() {
-              for (var kk = arguments.length, mk = new Array(kk), Qk = 0; Qk < kk; Qk++) mk[Qk] = arguments[Qk];
-              Gk.N("debug", ...mk)
+              for (var VV = arguments.length, GV = new Array(VV), kV = 0; kV < VV; kV++) GV[kV] = arguments[kV];
+              FV.N("debug", ...GV)
             },
             info() {
-              for (var kk = arguments.length, mk = new Array(kk), Qk = 0; Qk < kk; Qk++) mk[Qk] = arguments[Qk];
-              Gk.N("log", ...mk)
+              for (var VV = arguments.length, GV = new Array(VV), kV = 0; kV < VV; kV++) GV[kV] = arguments[kV];
+              FV.N("log", ...GV)
             },
             warn() {
-              for (var kk = arguments.length, mk = new Array(kk), Qk = 0; Qk < kk; Qk++) mk[Qk] = arguments[Qk];
-              Gk.N("warn", ...mk)
+              for (var VV = arguments.length, GV = new Array(VV), kV = 0; kV < VV; kV++) GV[kV] = arguments[kV];
+              FV.N("warn", ...GV)
             },
             error() {
-              for (var kk = arguments.length, mk = new Array(kk), Qk = 0; Qk < kk; Qk++) mk[Qk] = arguments[Qk];
-              Gk.N("error", ...mk)
+              for (var VV = arguments.length, GV = new Array(VV), kV = 0; kV < VV; kV++) GV[kV] = arguments[kV];
+              FV.N("error", ...GV)
             },
             critical() {
-              for (var mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-              console.error(kk, ...Gk)
+              for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+              console.error(VV, ...FV)
             },
-            uninitializedWarning(kk) {
-              Gk.error(`You must initialize PostHog before calling ${kk}`)
+            uninitializedWarning(VV) {
+              FV.error(`You must initialize PostHog before calling ${VV}`)
             },
-            createLogger: (mk, Gk) => uh(`${kk} ${mk}`, Gk)
+            createLogger: (GV, FV) => Di(`${VV} ${GV}`, FV)
           };
-          return Gk
+          return FV
         },
-        Dh = uh("[PostHog.js]"),
-        ah = Dh.createLogger;
+        Ci = Di("[PostHog.js]"),
+        Ui = Ci.createLogger;
 
-      function wh(kk, mk) {
-        if (!Uh(kk))
-          if (Zh(kk)) kk.forEach(mk);
-          else if (ph(kk)) kk.forEach(((kk, Gk) => mk(kk, Gk)));
+      function Ji(VV, GV) {
+        if (!Ri(VV))
+          if (Ii(VV)) VV.forEach(GV);
+          else if (Yi(VV)) VV.forEach(((VV, FV) => GV(VV, FV)));
         else
-          for (const Gk in kk) Jh.call(kk, Gk) && mk(kk[Gk], Gk)
+          for (const FV in VV) Ki.call(VV, FV) && GV(VV[FV], FV)
       }
 
-      function Eh(kk, mk, Gk, Qk) {
+      function Ei(VV, GV, FV, kV) {
         const {
-          capture: hk = !1,
-          passive: ck = !0
-        } = null != Qk ? Qk : {};
-        null == kk || kk.addEventListener(mk, Gk, {
-          capture: hk,
-          passive: ck
+          capture: iV = !1,
+          passive: lV = !0
+        } = null != kV ? kV : {};
+        null == VV || VV.addEventListener(GV, FV, {
+          capture: iV,
+          passive: lV
         })
       }
-      const Yh = ["localhost", "127.0.0.1"],
-        Oh = kk => {
-          const mk = null == Qh ? void 0 : Qh.createElement("a");
-          return nh(mk) ? null : (mk.href = kk, mk)
+      const ui = ["localhost", "127.0.0.1"],
+        ri = VV => {
+          const GV = null == Fi ? void 0 : Fi.createElement("a");
+          return Mi(GV) ? null : (GV.href = VV, GV)
         },
-        Kh = () => {},
-        bh = kk => {
-          var mk;
-          if (jh(kk)) return null !== (mk = kk.__posthog_layer__) && void 0 !== mk ? mk : kk.__rrweb_layer__
+        Zi = () => {},
+        Wi = VV => {
+          var GV;
+          if (di(VV)) return null !== (GV = VV.__posthog_layer__) && void 0 !== GV ? GV : VV.__rrweb_layer__
         };
 
-      function th(kk, mk, Gk) {
+      function vi(VV, GV, FV) {
         try {
-          if (!(mk in kk)) return Kh;
-          const Qk = {
-              next: kk[mk]
+          if (!(GV in VV)) return Zi;
+          const kV = {
+              next: VV[GV]
             },
-            hk = Gk((function() {
-              for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-              return Qk.next.apply(this, mk)
+            iV = FV((function() {
+              for (var VV = arguments.length, GV = new Array(VV), FV = 0; FV < VV; FV++) GV[FV] = arguments[FV];
+              return kV.next.apply(this, GV)
             }));
-          return jh(hk) && (hk.prototype = hk.prototype || {}, Object.defineProperties(hk, {
+          return di(iV) && (iV.prototype = iV.prototype || {}, Object.defineProperties(iV, {
             __posthog_wrapped__: {
               enumerable: !1,
               value: !0
             },
             __posthog_layer__: {
               enumerable: !1,
-              value: Qk
+              value: kV
             }
-          })), kk[mk] = hk, () => {
-            if (kk[mk] === hk) return void(kk[mk] = Qk.next);
-            let Gk = kk[mk],
-              ck = bh(Gk);
-            for (; ck;) {
-              if (ck.next === hk) return void(ck.next = Qk.next);
-              Gk = ck.next, ck = bh(Gk)
+          })), VV[GV] = iV, () => {
+            if (VV[GV] === iV) return void(VV[GV] = kV.next);
+            let FV = VV[GV],
+              lV = Wi(FV);
+            for (; lV;) {
+              if (lV.next === iV) return void(lV.next = kV.next);
+              FV = lV.next, lV = Wi(FV)
             }
           }
-        } catch (kk) {
-          return Kh
+        } catch (VV) {
+          return Zi
         }
       }
 
-      function Bh(kk, mk) {
-        var Gk;
-        const Qk = function(kk) {
+      function Si(VV, GV) {
+        var FV;
+        const kV = function(VV) {
             try {
-              return "string" == typeof kk ? new URL(kk).hostname : "url" in kk ? new URL(kk.url).hostname : kk.hostname
-            } catch (kk) {
+              return "string" == typeof VV ? new URL(VV).hostname : "url" in VV ? new URL(VV.url).hostname : VV.hostname
+            } catch (VV) {
               return null
             }
-          }(kk),
-          hk = {
-            hostname: Qk,
+          }(VV),
+          iV = {
+            hostname: kV,
             isHostDenied: !1
           };
-        if (!(null === (Gk = mk.payloadHostDenyList) || void 0 === Gk ? void 0 : Gk.length) || !(null == Qk ? void 0 : Qk.trim().length)) return hk;
-        for (const ck of mk.payloadHostDenyList)
-          if (Qk.endsWith(ck)) return {
-            hostname: Qk,
+        if (!(null === (FV = GV.payloadHostDenyList) || void 0 === FV ? void 0 : FV.length) || !(null == kV ? void 0 : kV.trim().length)) return iV;
+        for (const lV of GV.payloadHostDenyList)
+          if (kV.endsWith(lV)) return {
+            hostname: kV,
             isHostDenied: !0
           };
-        return hk
+        return iV
       }
 
-      function Nh(kk) {
-        var mk;
-        const Gk = null == mh || null === (mk = mh.location) || void 0 === mk ? void 0 : mk.href;
-        return nh(Gk) ? void 0 : function(kk, mk) {
-          var Gk;
-          const Qk = null == kk || null === (Gk = kk.config) || void 0 === Gk ? void 0 : Gk.get_current_url;
-          if (!jh(Qk)) return mk;
+      function Pi(VV) {
+        var GV;
+        const FV = null == Vi || null === (GV = Vi.location) || void 0 === GV ? void 0 : GV.href;
+        return Mi(FV) ? void 0 : function(VV, GV) {
+          var FV;
+          const kV = null == VV || null === (FV = VV.config) || void 0 === FV ? void 0 : FV.get_current_url;
+          if (!di(kV)) return GV;
           try {
-            const kk = Qk(mk);
-            return eh(kk) && kk ? kk : mk
-          } catch (kk) {
-            return Dh.error("Error in get_current_url, falling back to window.location.href", kk), mk
+            const VV = kV(GV);
+            return Li(VV) && VV ? VV : GV
+          } catch (VV) {
+            return Ci.error("Error in get_current_url, falling back to window.location.href", VV), GV
           }
-        }(kk, Gk)
+        }(VV, FV)
       }
-      const Wh = "$stored_person_properties",
-        Vh = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
-        zh = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
-        Ah = [16, 15, 14, 13],
-        yh = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
-        Fh = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
-        fh = /[0-9A-Za-z_]/;
+      const Hi = "$stored_person_properties",
+        ni = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
+        xi = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
+        si = [16, 15, 14, 13],
+        Ni = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
+        zi = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
+        bi = /[0-9A-Za-z_]/;
 
-      function rh(kk) {
-        let mk = 0,
-          Gk = !1;
-        for (let Qk = kk.length - 1; Qk >= 0; Qk--) {
-          let hk = kk.charCodeAt(Qk) - 48;
-          Gk && (hk *= 2, hk > 9 && (hk -= 9)), mk += hk, Gk = !Gk
+      function Qi(VV) {
+        let GV = 0,
+          FV = !1;
+        for (let kV = VV.length - 1; kV >= 0; kV--) {
+          let iV = VV.charCodeAt(kV) - 48;
+          FV && (iV *= 2, iV > 9 && (iV -= 9)), GV += iV, FV = !FV
         }
-        return mk % 10 == 0
+        return GV % 10 == 0
       }
-      const sh = 1e6;
+      const Vl = 1e6;
 
-      function kc(kk) {
-        var mk;
-        return Math.min(sh, null !== (mk = kk.payloadSizeLimitBytes) && void 0 !== mk ? mk : sh)
+      function Gl(VV) {
+        var GV;
+        return Math.min(Vl, null !== (GV = VV.payloadSizeLimitBytes) && void 0 !== GV ? GV : Vl)
       }
-      const mc = {
+      const Fl = {
           initiatorTypes: ["audio", "beacon", "body", "css", "early-hint", "embed", "fetch", "frame", "iframe", "icon", "image", "img", "input", "link", "navigation", "object", "ping", "script", "track", "video", "xmlhttprequest"],
-          maskRequestFn: kk => kk,
+          maskRequestFn: VV => VV,
           recordHeaders: !1,
           recordBody: !1,
           recordInitialRequests: !1,
           recordPerformance: !1,
           performanceEntryTypeToObserve: ["first-input", "navigation", "paint", "resource"],
-          payloadSizeLimitBytes: sh,
+          payloadSizeLimitBytes: Vl,
           payloadHostDenyList: [".lr-ingest.io", ".ingest.sentry.io", ".clarity.ms", "google-analytics.com", "analytics.google.com", "nr-data.net", "datadoghq.com", "datadoghq.eu", "ddog-gov.com", "segment.io", "rudderstack.com", "amplitude.com", "mixpanel.com", "hotjar.com", "hotjar.io", "fullstory.com"],
           streamNetworkBody: !1
         },
-        Gc = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
-        Qc = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
-        hc = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
-        cc = kk => {
-          Uh(kk) || wh(Object.keys(kk), (mk => {
-            (kk => {
-              const mk = kk.toLowerCase();
-              return Gc.includes(mk) || hc.some((kk => mk.includes(kk)))
-            })(mk) && (kk[mk] = "redacted")
+        kl = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
+        il = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
+        ll = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
+        fl = VV => {
+          Ri(VV) || Ji(Object.keys(VV), (GV => {
+            (VV => {
+              const GV = VV.toLowerCase();
+              return kl.includes(GV) || ll.some((VV => GV.includes(VV)))
+            })(GV) && (VV[GV] = "redacted")
           }))
         },
-        xc = ["/s/", "/e/", "/i/"];
+        Kl = ["/s/", "/e/", "/i/"];
 
-      function Hc(kk, mk, Gk, Qk) {
-        if (Uh(kk)) return kk;
-        let hk = (null == mk ? void 0 : mk["content-length"]) || function(kk) {
-          return new Blob([kk]).size
-        }(kk);
-        return eh(hk) && (hk = parseInt(hk)), hk > Gk ? `[SessionRecording] ${Qk} body too large to record (${hk} bytes)` : kk
+      function yl(VV, GV, FV, kV) {
+        if (Ri(VV)) return VV;
+        let iV = (null == GV ? void 0 : GV["content-length"]) || function(VV) {
+          return new Blob([VV]).size
+        }(VV);
+        return Li(iV) && (iV = parseInt(iV)), iV > FV ? `[SessionRecording] ${kV} body too large to record (${iV} bytes)` : VV
       }
 
-      function Jc(kk, mk) {
-        if (Uh(kk)) return kk;
-        let Gk = kk;
-        return function(kk) {
-          let mk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          if (Uh(kk)) return !1;
-          if (eh(kk)) {
-            if (kk = kk.trim(), mk ? Vh.test((kk || "").replace(/[- ]/g, "")) : function(kk) {
-                let mk;
-                for (zh.lastIndex = 0; mk = zh.exec(kk);) {
-                  const kk = mk[2];
-                  if (!kk) continue;
-                  const Gk = kk.replace(/[- ]/g, "");
-                  for (let mk = 0; Gk.length > mk; mk++)
-                    for (const kk of Ah) {
-                      const Qk = mk + kk;
-                      if (Gk.length >= Qk) {
-                        const kk = Gk.slice(mk, Qk);
-                        if (Vh.test(kk) && rh(kk)) return !0
+      function Il(VV, GV) {
+        if (Ri(VV)) return VV;
+        let FV = VV;
+        return function(VV) {
+          let GV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          if (Ri(VV)) return !1;
+          if (Li(VV)) {
+            if (VV = VV.trim(), GV ? ni.test((VV || "").replace(/[- ]/g, "")) : function(VV) {
+                let GV;
+                for (xi.lastIndex = 0; GV = xi.exec(VV);) {
+                  const VV = GV[2];
+                  if (!VV) continue;
+                  const FV = VV.replace(/[- ]/g, "");
+                  for (let GV = 0; FV.length > GV; GV++)
+                    for (const VV of si) {
+                      const kV = GV + VV;
+                      if (FV.length >= kV) {
+                        const VV = FV.slice(GV, kV);
+                        if (ni.test(VV) && Qi(VV)) return !0
                       }
                     }
                 }
                 return !1
-              }(kk)) return !1;
-            if (mk ? yh.test(kk) : function(kk) {
-                let mk;
-                for (Fh.lastIndex = 0; mk = Fh.exec(kk);) {
-                  const kk = mk[1],
-                    Gk = mk[3];
-                  if (!(kk && Gk && fh.test(kk) && fh.test(Gk))) return !0
+              }(VV)) return !1;
+            if (GV ? Ni.test(VV) : function(VV) {
+                let GV;
+                for (zi.lastIndex = 0; GV = zi.exec(VV);) {
+                  const VV = GV[1],
+                    FV = GV[3];
+                  if (!(VV && FV && bi.test(VV) && bi.test(FV))) return !0
                 }
                 return !1
-              }(kk)) return !1
+              }(VV)) return !1
           }
           return !0
-        }(Gk, !1) || (Gk = "[SessionRecording] " + mk + " body redacted"), wh(Qc, (kk => {
-          (null == Gk ? void 0 : Gk.length) && -1 !== (null == Gk ? void 0 : Gk.indexOf(kk)) && (Gk = "[SessionRecording] " + mk + " body redacted as might contain: " + kk)
-        })), Gk
+        }(FV, !1) || (FV = "[SessionRecording] " + GV + " body redacted"), Ji(il, (VV => {
+          (null == FV ? void 0 : FV.length) && -1 !== (null == FV ? void 0 : FV.indexOf(VV)) && (FV = "[SessionRecording] " + GV + " body redacted as might contain: " + VV)
+        })), FV
       }
-      const dc = new WeakSet,
-        Zc = ah("[Recorder]"),
-        jc = kk => "navigation" === kk.entryType,
-        Mc = kk => "resource" === kk.entryType,
-        nc = () => {};
+      const dl = new WeakSet,
+        Xl = Ui("[Recorder]"),
+        Ml = VV => "navigation" === VV.entryType,
+        Ll = VV => "resource" === VV.entryType,
+        jl = () => {};
 
-      function ec(kk, mk) {
-        var Gk;
-        return jc(mk) && "complete" === (null === (Gk = kk.document) || void 0 === Gk ? void 0 : Gk.readyState) && mk.loadEventEnd > 0
-      }
-
-      function Xc(kk, mk) {
-        return mk.recordInitialRequests ? kk.performance.getEntries().filter((Gk => ec(kk, Gk) || Mc(Gk) && mk.initiatorTypes.includes(Gk.initiatorType))) : mk.performanceEntryTypeToObserve.includes("navigation") ? function(kk) {
-          var mk;
-          return "complete" !== (null === (mk = kk.document) || void 0 === mk ? void 0 : mk.readyState) ? [] : kk.performance.getEntriesByType("navigation").filter((mk => ec(kk, mk)))
-        }(kk) : []
+      function Rl(VV, GV) {
+        var FV;
+        return Ml(GV) && "complete" === (null === (FV = VV.document) || void 0 === FV ? void 0 : FV.readyState) && GV.loadEventEnd > 0
       }
 
-      function Uc(kk, mk) {
-        return !!mk && (lh(mk) || mk[kk])
+      function el(VV, GV) {
+        return GV.recordInitialRequests ? VV.performance.getEntries().filter((FV => Rl(VV, FV) || Ll(FV) && GV.initiatorTypes.includes(FV.initiatorType))) : GV.performanceEntryTypeToObserve.includes("navigation") ? function(VV) {
+          var GV;
+          return "complete" !== (null === (GV = VV.document) || void 0 === GV ? void 0 : GV.readyState) ? [] : VV.performance.getEntriesByType("navigation").filter((GV => Rl(VV, GV)))
+        }(VV) : []
       }
 
-      function gc(kk) {
+      function gl(VV, GV) {
+        return !!GV && (gi(GV) || GV[VV])
+      }
+
+      function Yl(VV) {
         if ("undefined" == typeof Request) return !1;
-        if (kk instanceof Request) return !0;
+        if (VV instanceof Request) return !0;
         try {
-          return "[object Request]" === {}.toString.call(kk)
-        } catch (kk) {
+          return "[object Request]" === {}.toString.call(VV)
+        } catch (VV) {
           return !1
         }
       }
-      const lc = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
+      const wl = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
 
-      function pc(kk) {
+      function ol(VV) {
         let {
-          type: mk,
-          recordBody: Gk,
-          headers: Qk,
-          url: hk
-        } = kk;
+          type: GV,
+          recordBody: FV,
+          headers: kV,
+          url: iV
+        } = VV;
 
-        function ck(kk) {
-          const mk = Object.keys(Qk).find((kk => "content-type" === kk.toLowerCase())),
-            Gk = mk && Qk[mk];
-          return kk.some((kk => null == Gk ? void 0 : Gk.toLowerCase().includes(kk)))
+        function lV(VV) {
+          const GV = Object.keys(kV).find((VV => "content-type" === VV.toLowerCase())),
+            FV = GV && kV[GV];
+          return VV.some((VV => null == FV ? void 0 : FV.toLowerCase().includes(VV)))
         }
-        if (!Gk) return !1;
-        if (function kk(mk) {
+        if (!FV) return !1;
+        if (function VV(GV) {
             try {
-              return "string" == typeof mk ? mk.startsWith("blob:") : mk instanceof URL ? "blob:" === mk.protocol : !!gc(mk) && kk(mk.url)
-            } catch (kk) {
+              return "string" == typeof GV ? GV.startsWith("blob:") : GV instanceof URL ? "blob:" === GV.protocol : !!Yl(GV) && VV(GV.url)
+            } catch (VV) {
               return !1
             }
-          }(hk)) return !1;
-        if (ck(lc)) return !1;
-        if (lh(Gk)) return !0;
-        if (Zh(Gk)) return ck(Gk);
-        const xk = Gk[mk];
-        return lh(xk) ? xk : ck(xk)
+          }(iV)) return !1;
+        if (lV(wl)) return !1;
+        if (gi(FV)) return !0;
+        if (Ii(FV)) return lV(FV);
+        const fV = FV[GV];
+        return gi(fV) ? fV : lV(fV)
       }
 
-      function qc(kk, mk, Gk, Qk, hk) {
-        return Cc.apply(this, arguments)
+      function Ol(VV, GV, FV, kV, iV) {
+        return tl.apply(this, arguments)
       }
 
-      function Cc() {
-        return Cc = ck((function*(kk, mk, Gk, Qk, hk) {
-          let ck = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-          if (ck > 10) return Zc.warn("Failed to get performance entry for request", {
-            url: Gk,
-            initiatorType: mk
+      function tl() {
+        return tl = lV((function*(VV, GV, FV, kV, iV) {
+          let lV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          if (lV > 10) return Xl.warn("Failed to get performance entry for request", {
+            url: FV,
+            initiatorType: GV
           }), null;
-          const xk = function(kk, mk) {
-            for (let Gk = kk.length - 1; Gk >= 0; Gk -= 1)
-              if (mk(kk[Gk])) return kk[Gk]
-          }(kk.performance.getEntriesByName(Gk), (kk => Mc(kk) && kk.initiatorType === mk && (nh(Qk) || kk.startTime >= Qk) && (nh(hk) || hk >= kk.startTime)));
-          return xk || (yield new Promise((kk => setTimeout(kk, 50 * ck))), qc(kk, mk, Gk, Qk, hk, ck + 1))
-        })), Cc.apply(this, arguments)
+          const fV = function(VV, GV) {
+            for (let FV = VV.length - 1; FV >= 0; FV -= 1)
+              if (GV(VV[FV])) return VV[FV]
+          }(VV.performance.getEntriesByName(FV), (VV => Ll(VV) && VV.initiatorType === GV && (Mi(kV) || VV.startTime >= kV) && (Mi(iV) || iV >= VV.startTime)));
+          return fV || (yield new Promise((VV => setTimeout(VV, 50 * lV))), Ol(VV, GV, FV, kV, iV, lV + 1))
+        })), tl.apply(this, arguments)
       }
 
-      function oc(kk) {
+      function ql(VV) {
         let {
-          body: mk,
-          options: Gk,
-          url: Qk
-        } = kk;
-        if (Uh(mk)) return null;
+          body: GV,
+          options: FV,
+          url: kV
+        } = VV;
+        if (Ri(GV)) return null;
         const {
-          hostname: hk,
-          isHostDenied: ck
-        } = Bh(Qk, Gk);
-        if (ck) return hk + " is in deny list";
-        if (eh(mk)) return mk;
-        if ((kk => "u" > typeof Document && kk instanceof Document)(mk)) return mk.textContent;
-        if (ph(mk)) return function(kk) {
-          let mk, Gk, Qk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
-          const hk = [];
-          return wh(kk, (function(kk, Qk) {
-            nh(kk) || nh(Qk) || "undefined" === Qk || (mk = encodeURIComponent((kk => kk instanceof File)(kk) ? kk.name : kk.toString()), Gk = encodeURIComponent(Qk), hk[hk.length] = Gk + "=" + mk)
-          })), hk.join(Qk)
-        }(mk);
-        if (Mh(mk)) try {
-          return JSON.stringify(mk)
-        } catch (mk) {
+          hostname: iV,
+          isHostDenied: lV
+        } = Si(kV, FV);
+        if (lV) return iV + " is in deny list";
+        if (Li(GV)) return GV;
+        if ((VV => "u" > typeof Document && VV instanceof Document)(GV)) return GV.textContent;
+        if (Yi(GV)) return function(VV) {
+          let GV, FV, kV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
+          const iV = [];
+          return Ji(VV, (function(VV, kV) {
+            Mi(VV) || Mi(kV) || "undefined" === kV || (GV = encodeURIComponent((VV => VV instanceof File)(VV) ? VV.name : VV.toString()), FV = encodeURIComponent(kV), iV[iV.length] = FV + "=" + GV)
+          })), iV.join(kV)
+        }(GV);
+        if (Xi(GV)) try {
+          return JSON.stringify(GV)
+        } catch (GV) {
           return "[SessionReplay] Failed to stringify response object"
         }
-        return "[SessionReplay] Cannot read body of type " + toString.call(mk)
+        return "[SessionReplay] Cannot read body of type " + toString.call(GV)
       }
 
-      function Rc(kk, mk) {
+      function Al(VV, GV) {
         let {
-          entry: Gk,
-          method: hk,
-          status: ck,
-          networkRequest: xk,
-          isInitial: Hk,
-          start: Jk,
-          end: dk,
-          url: Zk,
-          initiatorType: jk
-        } = mk;
-        Jk = Gk ? Gk.startTime : Jk, dk = Gk ? Gk.responseEnd : dk;
-        const Mk = Math.floor(Date.now() - kk.performance.now()),
-          nk = Math.floor(Mk + (Jk || 0)),
-          ek = [Qk(Qk({}, Gk ? JSON.parse(JSON.stringify(Gk.toJSON())) : {
-            name: Zk
+          entry: FV,
+          method: iV,
+          status: lV,
+          networkRequest: fV,
+          isInitial: KV,
+          start: yV,
+          end: IV,
+          url: dV,
+          initiatorType: XV
+        } = GV;
+        yV = FV ? FV.startTime : yV, IV = FV ? FV.responseEnd : IV;
+        const MV = Math.floor(Date.now() - VV.performance.now()),
+          LV = Math.floor(MV + (yV || 0)),
+          jV = [kV(kV({}, FV ? JSON.parse(JSON.stringify(FV.toJSON())) : {
+            name: dV
           }), {}, {
-            startTime: nh(Jk) ? void 0 : Math.round(Jk),
-            endTime: nh(dk) ? void 0 : Math.round(dk),
-            timeOrigin: Mk,
-            timestamp: nk,
-            method: hk,
-            initiatorType: jk || (Gk ? Gk.initiatorType : void 0),
-            status: ck,
-            requestHeaders: xk.requestHeaders,
-            requestBody: xk.requestBody,
-            responseHeaders: xk.responseHeaders,
-            responseBody: xk.responseBody,
-            isInitial: Hk
+            startTime: Mi(yV) ? void 0 : Math.round(yV),
+            endTime: Mi(IV) ? void 0 : Math.round(IV),
+            timeOrigin: MV,
+            timestamp: LV,
+            method: iV,
+            initiatorType: XV || (FV ? FV.initiatorType : void 0),
+            status: lV,
+            requestHeaders: fV.requestHeaders,
+            requestBody: fV.requestBody,
+            responseHeaders: fV.responseHeaders,
+            responseBody: fV.responseBody,
+            isInitial: KV
           })];
-        if ((kk => !Xh(kk) && ("navigation" === kk.entryType || "resource" === kk.entryType))(Gk))
-          for (const Qk of Gk.serverTiming || []) ek.push({
-            timeOrigin: Mk,
-            timestamp: nk,
-            startTime: Math.round(Gk.startTime),
-            name: Qk.name,
-            duration: Qk.duration,
+        if ((VV => !ji(VV) && ("navigation" === VV.entryType || "resource" === VV.entryType))(FV))
+          for (const kV of FV.serverTiming || []) jV.push({
+            timeOrigin: MV,
+            timestamp: LV,
+            startTime: Math.round(FV.startTime),
+            name: kV.name,
+            duration: kV.duration,
             entryType: "serverTiming"
           });
-        return ek
+        return jV
       }
-      const Pc = ["video/", "audio/"];
+      const Tl = ["video/", "audio/"];
 
-      function Lc(kk) {
-        return Mh(kk) && jh(kk.getReader) && jh(kk.tee)
+      function cl(VV) {
+        return Xi(VV) && di(VV.getReader) && di(VV.tee)
       }
-      const ic = "[SessionReplay] Timeout while trying to read body",
-        Ic = "[SessionReplay] Failed to read body";
+      const pl = "[SessionReplay] Timeout while trying to read body",
+        al = "[SessionReplay] Failed to read body";
 
-      function Tc(kk) {
-        return `${Ic}: ${kk}`
-      }
-
-      function vc(kk) {
-        return `[SessionReplay] Body too large to record (> ${kk} bytes)`
+      function Bl(VV) {
+        return `${al}: ${VV}`
       }
 
-      function Sc(kk, mk) {
-        if (!mk.streamNetworkBody) return function(kk) {
-          return new Promise((mk => {
-            const Gk = setTimeout((() => mk(ic)), 500);
+      function ml(VV) {
+        return `[SessionReplay] Body too large to record (> ${VV} bytes)`
+      }
+
+      function Dl(VV, GV) {
+        if (!GV.streamNetworkBody) return function(VV) {
+          return new Promise((GV => {
+            const FV = setTimeout((() => GV(pl)), 500);
             try {
-              kk.clone().text().then((kk => mk(kk)), (kk => mk(Tc(kk)))).finally((() => clearTimeout(Gk)))
-            } catch (kk) {
-              clearTimeout(Gk), mk(Ic)
+              VV.clone().text().then((VV => GV(VV)), (VV => GV(Bl(VV)))).finally((() => clearTimeout(FV)))
+            } catch (VV) {
+              clearTimeout(FV), GV(al)
             }
           }))
-        }(kk);
-        const Gk = kc(mk);
-        return function(kk, mk) {
+        }(VV);
+        const FV = Gl(GV);
+        return function(VV, GV) {
           try {
-            var Gk, Qk;
-            const hk = null === (Gk = kk.headers) || void 0 === Gk || null === (Qk = Gk.get) || void 0 === Qk ? void 0 : Qk.call(Gk, "content-length");
-            if (!hk) return !1;
-            const ck = parseInt(hk, 10);
-            return Number.isFinite(ck) && ck > mk
-          } catch (kk) {
+            var FV, kV;
+            const iV = null === (FV = VV.headers) || void 0 === FV || null === (kV = FV.get) || void 0 === kV ? void 0 : kV.call(FV, "content-length");
+            if (!iV) return !1;
+            const lV = parseInt(iV, 10);
+            return Number.isFinite(lV) && lV > GV
+          } catch (VV) {
             return !1
           }
-        }(kk, Gk) ? Promise.resolve(vc(Gk)) : function(kk, mk) {
-          return new Promise((Gk => {
-            let Qk, hk = !1;
+        }(VV, FV) ? Promise.resolve(ml(FV)) : function(VV, GV) {
+          return new Promise((FV => {
+            let kV, iV = !1;
 
-            function ck() {
+            function lV() {
               try {
-                null == Qk || Qk.cancel().catch((() => {}))
-              } catch (kk) {}
+                null == kV || kV.cancel().catch((() => {}))
+              } catch (VV) {}
             }
 
-            function xk(kk) {
-              hk || (hk = !0, clearTimeout(Hk), ck(), Gk(kk))
+            function fV(VV) {
+              iV || (iV = !0, clearTimeout(KV), lV(), FV(VV))
             }
-            const Hk = setTimeout((() => xk(ic)), 500);
-            let Jk;
+            const KV = setTimeout((() => fV(pl)), 500);
+            let yV;
             try {
-              Jk = kk.clone()
-            } catch (kk) {
-              return void xk(Ic)
+              yV = VV.clone()
+            } catch (VV) {
+              return void fV(al)
             }
-            const dk = Jk.body;
-            if (!Lc(dk) || "undefined" == typeof TextDecoder) {
+            const IV = yV.body;
+            if (!cl(IV) || "undefined" == typeof TextDecoder) {
               try {
-                Jk.text().then((kk => xk(kk)), (kk => xk(Tc(kk))))
-              } catch (kk) {
-                xk(Ic)
+                yV.text().then((VV => fV(VV)), (VV => fV(Bl(VV))))
+              } catch (VV) {
+                fV(al)
               }
               return
             }
             try {
-              Qk = dk.getReader()
-            } catch (kk) {
-              return void xk(Ic)
+              kV = IV.getReader()
+            } catch (VV) {
+              return void fV(al)
             }
-            const Zk = [];
-            let jk = 0;
-            ! function kk() {
-              Qk.read().then((Gk => {
+            const dV = [];
+            let XV = 0;
+            ! function VV() {
+              kV.read().then((FV => {
                 let {
-                  done: Qk,
-                  value: Hk
-                } = Gk;
-                if (hk) ck();
-                else if (Qk) xk((new TextDecoder).decode(function(kk, mk) {
-                  const Gk = new Uint8Array(mk);
-                  let Qk = 0;
-                  for (const hk of kk) Gk.set(hk, Qk), Qk += hk.byteLength;
-                  return Gk
-                }(Zk, jk)));
+                  done: kV,
+                  value: KV
+                } = FV;
+                if (iV) lV();
+                else if (kV) fV((new TextDecoder).decode(function(VV, GV) {
+                  const FV = new Uint8Array(GV);
+                  let kV = 0;
+                  for (const iV of VV) FV.set(iV, kV), kV += iV.byteLength;
+                  return FV
+                }(dV, XV)));
                 else {
-                  if (Hk) {
-                    if (jk + Hk.byteLength > mk) return void xk(vc(mk));
-                    jk += Hk.byteLength, Zk.push(Hk)
+                  if (KV) {
+                    if (XV + KV.byteLength > GV) return void fV(ml(GV));
+                    XV += KV.byteLength, dV.push(KV)
                   }
-                  kk()
+                  VV()
                 }
-              }), (kk => xk(Tc(kk))))
+              }), (VV => fV(Bl(VV))))
             }()
           }))
-        }(kk, Gk)
+        }(VV, FV)
       }
 
-      function uc(kk) {
-        return Dc.apply(this, arguments)
+      function Cl(VV) {
+        return Ul.apply(this, arguments)
       }
 
-      function Dc() {
-        return (Dc = ck((function*(kk) {
+      function Ul() {
+        return (Ul = lV((function*(VV) {
           let {
-            r: mk,
-            options: Gk,
-            url: Qk
-          } = kk;
+            r: GV,
+            options: FV,
+            url: kV
+          } = VV;
           const {
-            hostname: hk,
-            isHostDenied: ck
-          } = Bh(Qk, Gk);
-          return ck ? Promise.resolve(hk + " is in deny list") : Sc(mk, Gk)
+            hostname: iV,
+            isHostDenied: lV
+          } = Si(kV, FV);
+          return lV ? Promise.resolve(iV + " is in deny list") : Dl(GV, FV)
         }))).apply(this, arguments)
       }
 
-      function ac(kk) {
-        return wc.apply(this, arguments)
+      function Jl(VV) {
+        return El.apply(this, arguments)
       }
 
-      function wc() {
-        return (wc = ck((function*(kk) {
+      function El() {
+        return (El = lV((function*(VV) {
           let {
-            r: mk,
-            options: Gk,
-            url: Qk
-          } = kk;
-          const hk = function(kk) {
+            r: GV,
+            options: FV,
+            url: kV
+          } = VV;
+          const iV = function(VV) {
             let {
-              r: mk,
-              options: Gk,
-              url: Qk
-            } = kk;
-            var hk;
-            if ("chunked" === mk.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
-            const ck = null === (hk = mk.headers.get("Content-Type")) || void 0 === hk ? void 0 : hk.toLowerCase(),
-              xk = Pc.some((kk => null == ck ? void 0 : ck.startsWith(kk)));
-            if (ck && xk) return `Content-Type ${ck} is not supported`;
+              r: GV,
+              options: FV,
+              url: kV
+            } = VV;
+            var iV;
+            if ("chunked" === GV.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
+            const lV = null === (iV = GV.headers.get("Content-Type")) || void 0 === iV ? void 0 : iV.toLowerCase(),
+              fV = Tl.some((VV => null == lV ? void 0 : lV.startsWith(VV)));
+            if (lV && fV) return `Content-Type ${lV} is not supported`;
             const {
-              hostname: Hk,
-              isHostDenied: Jk
-            } = Bh(Qk, Gk);
-            return Jk ? Hk + " is in deny list" : null
+              hostname: KV,
+              isHostDenied: yV
+            } = Si(kV, FV);
+            return yV ? KV + " is in deny list" : null
           }({
-            r: mk,
-            options: Gk,
-            url: Qk
+            r: GV,
+            options: FV,
+            url: kV
           });
-          return Xh(hk) ? Sc(mk, Gk) : Promise.resolve(hk)
+          return ji(iV) ? Dl(GV, FV) : Promise.resolve(iV)
         }))).apply(this, arguments)
       }
-      let Ec = null;
+      let ul = null;
 
-      function Yc(kk, mk, Gk) {
-        if (!("performance" in mk)) return () => {};
-        if (Ec) return Zc.warn("Network observer already initialised, doing nothing"), () => {};
-        const hk = Gk ? Object.assign({}, mc, Gk) : mc;
-        let xk = !0,
-          Hk = !1;
-        const Jk = mk => {
-            if (!xk) return;
-            const Gk = [];
-            let ck = !1;
-            mk.requests.forEach((kk => {
-              const mk = "serverTiming" === kk.entryType;
-              if (mk && ck) return;
-              let Qk;
+      function rl(VV, GV, FV) {
+        if (!("performance" in GV)) return () => {};
+        if (ul) return Xl.warn("Network observer already initialised, doing nothing"), () => {};
+        const iV = FV ? Object.assign({}, Fl, FV) : Fl;
+        let fV = !0,
+          KV = !1;
+        const yV = GV => {
+            if (!fV) return;
+            const FV = [];
+            let lV = !1;
+            GV.requests.forEach((VV => {
+              const GV = "serverTiming" === VV.entryType;
+              if (GV && lV) return;
+              let kV;
               try {
-                Qk = hk.maskRequestFn(kk)
-              } catch (kk) {
-                return Hk || (Hk = !0, Zc.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(mk || (ck = !0))
+                kV = iV.maskRequestFn(VV)
+              } catch (VV) {
+                return KV || (KV = !0, Xl.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(GV || (lV = !0))
               }
-              mk || (ck = !Qk || (kk => !!kk && dc.has(kk))(Qk)), Qk && Gk.push(Qk)
-            })), Gk.length > 0 && kk(Qk(Qk({}, mk), {}, {
-              requests: Gk
+              GV || (lV = !kV || (VV => !!VV && dl.has(VV))(kV)), kV && FV.push(kV)
+            })), FV.length > 0 && VV(kV(kV({}, GV), {}, {
+              requests: FV
             }))
           },
-          dk = function(kk, mk, Gk) {
+          IV = function(VV, GV, FV) {
             try {
-              kk({
-                requests: Xc(mk, Gk).flatMap((kk => Rc(mk, {
-                  entry: kk,
+              VV({
+                requests: el(GV, FV).flatMap((VV => Al(GV, {
+                  entry: VV,
                   method: void 0,
                   status: void 0,
                   networkRequest: {},
@@ -5788,582 +5788,580 @@ export const modules = {
                 }))),
                 isInitial: !0
               })
-            } catch (kk) {
-              Zc.error("Failed to capture initial performance entries for network capture", kk)
+            } catch (VV) {
+              Xl.error("Failed to capture initial performance entries for network capture", VV)
             }
-            const Qk = mk.PerformanceObserver,
-              hk = null == Qk ? void 0 : Qk.supportedEntryTypes;
-            if (!Qk || !Zh(hk)) return;
-            const ck = hk.filter((kk => Gk.performanceEntryTypeToObserve.includes(kk)));
-            if (!ck.length) return;
-            const xk = new Qk((Qk => {
-              kk({
-                requests: Qk.getEntries().filter((kk => jc(kk) || Mc(kk) && Gk.initiatorTypes.includes(kk.initiatorType) && (kk => !Gk.recordBody && !Gk.recordHeaders || "xmlhttprequest" !== kk.initiatorType && "fetch" !== kk.initiatorType)(kk))).flatMap((kk => Rc(mk, {
-                  entry: kk,
+            const kV = GV.PerformanceObserver,
+              iV = null == kV ? void 0 : kV.supportedEntryTypes;
+            if (!kV || !Ii(iV)) return;
+            const lV = iV.filter((VV => FV.performanceEntryTypeToObserve.includes(VV)));
+            if (!lV.length) return;
+            const fV = new kV((kV => {
+              VV({
+                requests: kV.getEntries().filter((VV => Ml(VV) || Ll(VV) && FV.initiatorTypes.includes(VV.initiatorType) && (VV => !FV.recordBody && !FV.recordHeaders || "xmlhttprequest" !== VV.initiatorType && "fetch" !== VV.initiatorType)(VV))).flatMap((VV => Al(GV, {
+                  entry: VV,
                   method: void 0,
                   status: void 0,
                   networkRequest: {}
                 })))
               })
             }));
-            return xk.observe({
-              entryTypes: ck
+            return fV.observe({
+              entryTypes: lV
             }), () => {
-              xk.disconnect()
+              fV.disconnect()
             }
-          }(Jk, mk, hk),
-          Zk = hk.recordHeaders || hk.recordBody;
-        if (!dk && !Zk) return xk = !1, nc;
-        let jk = () => {},
-          Mk = () => {};
-        return Zk && (jk = function(kk, mk, Gk) {
-          if (!Gk.initiatorTypes.includes("xmlhttprequest")) return () => {};
-          const Qk = Uc("request", Gk.recordHeaders),
-            hk = Uc("response", Gk.recordHeaders),
-            ck = th(mk.XMLHttpRequest.prototype, "open", (ck => function(xk, Hk) {
-              let Jk = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-                dk = arguments.length > 3 ? arguments[3] : void 0,
-                Zk = arguments.length > 4 ? arguments[4] : void 0;
-              const jk = this;
+          }(yV, GV, iV),
+          dV = iV.recordHeaders || iV.recordBody;
+        if (!IV && !dV) return fV = !1, jl;
+        let XV = () => {},
+          MV = () => {};
+        return dV && (XV = function(VV, GV, FV) {
+          if (!FV.initiatorTypes.includes("xmlhttprequest")) return () => {};
+          const kV = gl("request", FV.recordHeaders),
+            iV = gl("response", FV.recordHeaders),
+            lV = vi(GV.XMLHttpRequest.prototype, "open", (lV => function(fV, KV) {
+              let yV = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+                IV = arguments.length > 3 ? arguments[3] : void 0,
+                dV = arguments.length > 4 ? arguments[4] : void 0;
+              const XV = this;
               try {
-                const ck = new Request(Hk),
-                  Jk = {};
-                let dk, Zk;
-                const Mk = {},
-                  nk = jk.setRequestHeader.bind(jk);
-                jk.setRequestHeader = (kk, mk) => (Mk[kk] = mk, nk(kk, mk)), Qk && (Jk.requestHeaders = Mk);
-                const ek = jk.send.bind(jk);
-                jk.send = kk => (pc({
+                const lV = new Request(KV),
+                  yV = {};
+                let IV, dV;
+                const MV = {},
+                  LV = XV.setRequestHeader.bind(XV);
+                XV.setRequestHeader = (VV, GV) => (MV[VV] = GV, LV(VV, GV)), kV && (yV.requestHeaders = MV);
+                const jV = XV.send.bind(XV);
+                XV.send = VV => (ol({
                   type: "request",
-                  headers: Mk,
-                  url: Hk,
-                  recordBody: Gk.recordBody
-                }) && (Jk.requestBody = oc({
-                  body: kk,
-                  options: Gk,
-                  url: Hk
-                })), dk = mk.performance.now(), ek(kk));
-                const Xk = () => {
-                    jk.removeEventListener("readystatechange", Uk), jk.removeEventListener("error", Xk), jk.removeEventListener("abort", Xk), jk.removeEventListener("timeout", Xk)
+                  headers: MV,
+                  url: KV,
+                  recordBody: FV.recordBody
+                }) && (yV.requestBody = ql({
+                  body: VV,
+                  options: FV,
+                  url: KV
+                })), IV = GV.performance.now(), jV(VV));
+                const RV = () => {
+                    XV.removeEventListener("readystatechange", eV), XV.removeEventListener("error", RV), XV.removeEventListener("abort", RV), XV.removeEventListener("timeout", RV)
                   },
-                  Uk = () => {
-                    if (jk.readyState !== jk.DONE) return;
-                    Xk(), Zk = mk.performance.now();
-                    const Qk = {};
-                    jk.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((kk => {
-                      const mk = kk.split(": "),
-                        Gk = mk.shift(),
-                        hk = mk.join(": ");
-                      Gk && (Qk[Gk] = hk)
-                    })), hk && (Jk.responseHeaders = Qk), pc({
+                  eV = () => {
+                    if (XV.readyState !== XV.DONE) return;
+                    RV(), dV = GV.performance.now();
+                    const kV = {};
+                    XV.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((VV => {
+                      const GV = VV.split(": "),
+                        FV = GV.shift(),
+                        iV = GV.join(": ");
+                      FV && (kV[FV] = iV)
+                    })), iV && (yV.responseHeaders = kV), ol({
                       type: "response",
-                      headers: Qk,
-                      url: Hk,
-                      recordBody: Gk.recordBody
-                    }) && (Jk.responseBody = oc({
-                      body: jk.response,
-                      options: Gk,
-                      url: Hk
-                    })), qc(mk, "xmlhttprequest", ck.url, dk, Zk).then((Gk => {
-                      kk({
-                        requests: Rc(mk, {
-                          entry: Gk,
-                          method: xk,
-                          status: null == jk ? void 0 : jk.status,
-                          networkRequest: Jk,
-                          start: dk,
-                          end: Zk,
-                          url: Hk.toString(),
+                      headers: kV,
+                      url: KV,
+                      recordBody: FV.recordBody
+                    }) && (yV.responseBody = ql({
+                      body: XV.response,
+                      options: FV,
+                      url: KV
+                    })), Ol(GV, "xmlhttprequest", lV.url, IV, dV).then((FV => {
+                      VV({
+                        requests: Al(GV, {
+                          entry: FV,
+                          method: fV,
+                          status: null == XV ? void 0 : XV.status,
+                          networkRequest: yV,
+                          start: IV,
+                          end: dV,
+                          url: KV.toString(),
                           initiatorType: "xmlhttprequest"
                         })
                       })
                     })).catch((() => {}))
                   };
-                jk.addEventListener("readystatechange", Uk), jk.addEventListener("error", Xk), jk.addEventListener("abort", Xk), jk.addEventListener("timeout", Xk)
-              } catch (kk) {
-                Zc.error("Failed to instrument XHR for network capture", kk)
+                XV.addEventListener("readystatechange", eV), XV.addEventListener("error", RV), XV.addEventListener("abort", RV), XV.addEventListener("timeout", RV)
+              } catch (VV) {
+                Xl.error("Failed to instrument XHR for network capture", VV)
               }
-              ck.call(jk, xk, Hk.toString(), Jk, dk, Zk)
+              lV.call(XV, fV, KV.toString(), yV, IV, dV)
             }));
           return () => {
-            ck()
+            lV()
           }
-        }(Jk, mk, hk), Mk = !0 === hk.captureFetchSynchronously ? function(kk, mk, Gk) {
-          if (!Gk.initiatorTypes.includes("fetch")) return () => {};
-          const Qk = Uc("request", Gk.recordHeaders),
-            hk = Uc("response", Gk.recordHeaders),
-            xk = th(mk, "fetch", (xk => function(Hk, Jk) {
-              let dk;
+        }(yV, GV, iV), MV = !0 === iV.captureFetchSynchronously ? function(VV, GV, FV) {
+          if (!FV.initiatorTypes.includes("fetch")) return () => {};
+          const kV = gl("request", FV.recordHeaders),
+            iV = gl("response", FV.recordHeaders),
+            fV = vi(GV, "fetch", (fV => function(KV, yV) {
+              let IV;
               try {
-                dk = new Request(Hk, Jk)
-              } catch (kk) {
-                Zc.error("Failed to instrument fetch for network capture", kk);
+                IV = new Request(KV, yV)
+              } catch (VV) {
+                Xl.error("Failed to instrument fetch for network capture", VV);
                 try {
-                  return Promise.resolve(xk(Hk, Jk))
-                } catch (kk) {
-                  return new Promise(((Gk, Qk) => Qk(kk)))
+                  return Promise.resolve(fV(KV, yV))
+                } catch (VV) {
+                  return new Promise(((FV, kV) => kV(VV)))
                 }
               }
-              const Zk = {};
-              let jk, Mk;
-              const nk = ck((function*() {
+              const dV = {};
+              let XV, MV;
+              const LV = lV((function*() {
                   try {
-                    const kk = {};
-                    dk.headers.forEach(((mk, Gk) => {
-                      kk[Gk] = mk
-                    })), Qk && (Zk.requestHeaders = kk), !Lc(null == Jk ? void 0 : Jk.body) && pc({
+                    const VV = {};
+                    IV.headers.forEach(((GV, FV) => {
+                      VV[FV] = GV
+                    })), kV && (dV.requestHeaders = VV), !cl(null == yV ? void 0 : yV.body) && ol({
                       type: "request",
-                      headers: kk,
-                      url: Hk,
-                      recordBody: Gk.recordBody
-                    }) && (Zk.requestBody = yield uc({
-                      r: dk,
-                      options: Gk,
-                      url: Hk
+                      headers: VV,
+                      url: KV,
+                      recordBody: FV.recordBody
+                    }) && (dV.requestBody = yield Cl({
+                      r: IV,
+                      options: FV,
+                      url: KV
                     }))
-                  } catch (kk) {
-                    Zc.error("Failed to record fetch request for network capture", kk)
+                  } catch (VV) {
+                    Xl.error("Failed to record fetch request for network capture", VV)
                   }
                 }))(),
-                ek = (Xk = ck((function*(kk) {
+                jV = (RV = lV((function*(VV) {
                   try {
-                    const mk = {};
-                    kk.headers.forEach(((kk, Gk) => {
-                      mk[Gk] = kk
-                    })), hk && (Zk.responseHeaders = mk), pc({
+                    const GV = {};
+                    VV.headers.forEach(((VV, FV) => {
+                      GV[FV] = VV
+                    })), iV && (dV.responseHeaders = GV), ol({
                       type: "response",
-                      headers: mk,
-                      url: Hk,
-                      recordBody: Gk.recordBody
-                    }) && (Zk.responseBody = yield ac({
-                      r: kk,
-                      options: Gk,
-                      url: Hk
+                      headers: GV,
+                      url: KV,
+                      recordBody: FV.recordBody
+                    }) && (dV.responseBody = yield Jl({
+                      r: VV,
+                      options: FV,
+                      url: KV
                     }))
-                  } catch (kk) {
-                    Zc.error("Failed to record fetch response for network capture", kk)
+                  } catch (VV) {
+                    Xl.error("Failed to record fetch response for network capture", VV)
                   }
-                })), function(kk) {
-                  return Xk.apply(this, arguments)
+                })), function(VV) {
+                  return RV.apply(this, arguments)
                 });
-              var Xk;
+              var RV;
               try {
-                jk = mk.performance.now()
-              } catch (kk) {}
-              let Uk;
+                XV = GV.performance.now()
+              } catch (VV) {}
+              let eV;
               try {
-                Uk = gc(Hk) ? xk(dk) : xk(Hk, Jk)
-              } catch (kk) {
-                Uk = new Promise(((Gk, Qk) => Qk(kk)))
+                eV = Yl(KV) ? fV(IV) : fV(KV, yV)
+              } catch (VV) {
+                eV = new Promise(((FV, kV) => kV(VV)))
               }
-              const gk = Promise.resolve(Uk).then((kk => {
+              const gV = Promise.resolve(eV).then((VV => {
                 try {
-                  Mk = mk.performance.now()
-                } catch (kk) {}
+                  MV = GV.performance.now()
+                } catch (VV) {}
                 return {
                   status: "fulfilled",
-                  response: kk
+                  response: VV
                 }
-              }), (kk => ({
+              }), (VV => ({
                 status: "rejected",
-                error: kk
+                error: VV
               })));
-              return ck((function*() {
-                let Gk;
+              return lV((function*() {
+                let FV;
                 try {
-                  yield nk;
-                  const kk = yield gk;
-                  if ("rejected" === kk.status) throw kk.error;
-                  return Gk = kk.response, yield ek(Gk), Gk
+                  yield LV;
+                  const VV = yield gV;
+                  if ("rejected" === VV.status) throw VV.error;
+                  return FV = VV.response, yield jV(FV), FV
                 } finally {
-                  (Qk = Gk, qc(mk, "fetch", dk.url, jk, Mk).then((Gk => {
-                    kk({
-                      requests: Rc(mk, {
-                        entry: Gk,
-                        method: dk.method,
-                        status: null == Qk ? void 0 : Qk.status,
-                        networkRequest: Zk,
-                        start: jk,
-                        end: Mk,
-                        url: dk.url,
+                  (kV = FV, Ol(GV, "fetch", IV.url, XV, MV).then((FV => {
+                    VV({
+                      requests: Al(GV, {
+                        entry: FV,
+                        method: IV.method,
+                        status: null == kV ? void 0 : kV.status,
+                        networkRequest: dV,
+                        start: XV,
+                        end: MV,
+                        url: IV.url,
                         initiatorType: "fetch"
                       })
                     })
                   }))).catch((() => {}))
                 }
-                var Qk
+                var kV
               }))()
             }));
           return () => {
-            xk()
+            fV()
           }
-        }(Jk, mk, hk) : function(kk, mk, Gk) {
-          if (!Gk.initiatorTypes.includes("fetch")) return () => {};
-          const Qk = Uc("request", Gk.recordHeaders),
-            hk = Uc("response", Gk.recordHeaders),
-            xk = th(mk, "fetch", (xk => function() {
-              var Hk = ck((function*(ck, Hk) {
-                let Jk, dk;
+        }(yV, GV, iV) : function(VV, GV, FV) {
+          if (!FV.initiatorTypes.includes("fetch")) return () => {};
+          const kV = gl("request", FV.recordHeaders),
+            iV = gl("response", FV.recordHeaders),
+            fV = vi(GV, "fetch", (fV => function() {
+              var KV = lV((function*(lV, KV) {
+                let yV, IV;
                 try {
-                  Jk = new Request(ck, Hk)
-                } catch (kk) {
-                  return Zc.error("Failed to instrument fetch for network capture", kk), xk(ck, Hk)
+                  yV = new Request(lV, KV)
+                } catch (VV) {
+                  return Xl.error("Failed to instrument fetch for network capture", VV), fV(lV, KV)
                 }
-                const Zk = {};
-                let jk, Mk;
+                const dV = {};
+                let XV, MV;
                 try {
                   try {
-                    const kk = {};
-                    Jk.headers.forEach(((mk, Gk) => {
-                      kk[Gk] = mk
-                    })), Qk && (Zk.requestHeaders = kk), !Lc(null == Hk ? void 0 : Hk.body) && pc({
+                    const VV = {};
+                    yV.headers.forEach(((GV, FV) => {
+                      VV[FV] = GV
+                    })), kV && (dV.requestHeaders = VV), !cl(null == KV ? void 0 : KV.body) && ol({
                       type: "request",
-                      headers: kk,
-                      url: ck,
-                      recordBody: Gk.recordBody
-                    }) && (Zk.requestBody = yield uc({
-                      r: Jk,
-                      options: Gk,
-                      url: ck
+                      headers: VV,
+                      url: lV,
+                      recordBody: FV.recordBody
+                    }) && (dV.requestBody = yield Cl({
+                      r: yV,
+                      options: FV,
+                      url: lV
                     }))
-                  } catch (kk) {
-                    Zc.error("Failed to record fetch request for network capture", kk)
+                  } catch (VV) {
+                    Xl.error("Failed to record fetch request for network capture", VV)
                   }
-                  jk = mk.performance.now(), dk = gc(ck) ? yield xk(Jk): yield xk(ck, Hk), Mk = mk.performance.now();
+                  XV = GV.performance.now(), IV = Yl(lV) ? yield fV(yV): yield fV(lV, KV), MV = GV.performance.now();
                   try {
-                    const kk = {};
-                    dk.headers.forEach(((mk, Gk) => {
-                      kk[Gk] = mk
-                    })), hk && (Zk.responseHeaders = kk), pc({
+                    const VV = {};
+                    IV.headers.forEach(((GV, FV) => {
+                      VV[FV] = GV
+                    })), iV && (dV.responseHeaders = VV), ol({
                       type: "response",
-                      headers: kk,
-                      url: ck,
-                      recordBody: Gk.recordBody
-                    }) && (Zk.responseBody = yield ac({
-                      r: dk,
-                      options: Gk,
-                      url: ck
+                      headers: VV,
+                      url: lV,
+                      recordBody: FV.recordBody
+                    }) && (dV.responseBody = yield Jl({
+                      r: IV,
+                      options: FV,
+                      url: lV
                     }))
-                  } catch (kk) {
-                    Zc.error("Failed to record fetch response for network capture", kk)
+                  } catch (VV) {
+                    Xl.error("Failed to record fetch response for network capture", VV)
                   }
-                  return dk
+                  return IV
                 } finally {
-                  qc(mk, "fetch", Jk.url, jk, Mk).then((Gk => {
-                    kk({
-                      requests: Rc(mk, {
-                        entry: Gk,
-                        method: Jk.method,
-                        status: null == dk ? void 0 : dk.status,
-                        networkRequest: Zk,
-                        start: jk,
-                        end: Mk,
-                        url: Jk.url,
+                  Ol(GV, "fetch", yV.url, XV, MV).then((FV => {
+                    VV({
+                      requests: Al(GV, {
+                        entry: FV,
+                        method: yV.method,
+                        status: null == IV ? void 0 : IV.status,
+                        networkRequest: dV,
+                        start: XV,
+                        end: MV,
+                        url: yV.url,
                         initiatorType: "fetch"
                       })
                     })
                   })).catch((() => {}))
                 }
               }));
-              return function(kk, mk) {
-                return Hk.apply(this, arguments)
+              return function(VV, GV) {
+                return KV.apply(this, arguments)
               }
             }()));
           return () => {
-            xk()
+            fV()
           }
-        }(Jk, mk, hk)), Ec = () => {
-          xk = !1, null == dk || dk(), jk(), Mk(), Ec = null
-        }, Ec
+        }(yV, GV, iV)), ul = () => {
+          fV = !1, null == IV || IV(), XV(), MV(), ul = null
+        }, ul
       }
-      const Oc = "$replay_override_sampling",
-        Kc = "$replay_override_linked_flag",
-        bc = "$replay_override_url_trigger",
-        tc = "$replay_override_event_trigger",
-        Bc = "$session_is_sampled",
-        Nc = "$session_recording_url_trigger_activated_session",
-        Wc = "$session_recording_event_trigger_activated_session",
-        Vc = "$posthog_sr_group_event_trigger_",
-        zc = "$posthog_sr_group_url_trigger_",
-        Ac = "$sess_rec_flush_size",
-        yc = "$sdk_debug_replay_event_trigger_status",
-        Fc = "$sdk_debug_replay_linked_flag_trigger_status",
-        fc = "$sdk_debug_replay_matched_recording_trigger_groups",
-        rc = "$sdk_debug_replay_pending_trigger_conditions",
-        sc = "$sdk_debug_replay_remote_trigger_matching_config",
-        kx = "$sdk_debug_replay_trigger_groups_count",
-        mx = "$sdk_debug_replay_url_trigger_status",
-        Gx = "$sdk_debug_rrweb_attached",
-        Qx = "$sdk_debug_rrweb_start_attempted",
-        hx = "$session_recording_start_reason",
-        cx = "disabled",
-        xx = "sampled",
-        Hx = "active",
-        Jx = "buffering",
-        dx = "paused",
-        Zx = "rrweb_error",
-        jx = "trigger_activated",
-        Mx = "trigger_pending",
-        nx = "trigger_disabled";
+      const Zl = "$replay_override_sampling",
+        Wl = "$replay_override_linked_flag",
+        vl = "$replay_override_url_trigger",
+        Sl = "$replay_override_event_trigger",
+        Pl = "$session_is_sampled",
+        Hl = "$session_recording_url_trigger_activated_session",
+        nl = "$session_recording_event_trigger_activated_session",
+        xl = "$posthog_sr_group_event_trigger_",
+        sl = "$posthog_sr_group_url_trigger_",
+        Nl = "$sess_rec_flush_size",
+        zl = "$sdk_debug_replay_event_trigger_status",
+        bl = "$sdk_debug_replay_linked_flag_trigger_status",
+        hl = "$sdk_debug_replay_matched_recording_trigger_groups",
+        Ql = "$sdk_debug_replay_pending_trigger_conditions",
+        Vf = "$sdk_debug_replay_remote_trigger_matching_config",
+        Gf = "$sdk_debug_replay_trigger_groups_count",
+        Ff = "$sdk_debug_replay_url_trigger_status",
+        kf = "$sdk_debug_rrweb_attached",
+        lf = "$sdk_debug_rrweb_start_attempted",
+        ff = "$session_recording_start_reason",
+        Kf = "disabled",
+        yf = "sampled",
+        If = "active",
+        df = "buffering",
+        Xf = "paused",
+        Mf = "rrweb_error",
+        Lf = "trigger_activated",
+        jf = "trigger_pending",
+        Rf = "trigger_disabled";
 
-      function ex(kk, mk, Gk, Qk, hk, ck) {
-        return 0 === mk ? nx : (null == kk ? void 0 : kk.get_property(Gk ? Qk + Gk : hk)) === ck ? jx : Mx
+      function ef(VV, GV, FV, kV, iV, lV) {
+        return 0 === GV ? Rf : (null == VV ? void 0 : VV.get_property(FV ? kV + FV : iV)) === lV ? Lf : jf
       }
 
-      function Xx(kk, mk, Gk) {
-        return mk.some((mk => {
-          var Qk;
-          return "regex" === mk.matching && (null !== (Qk = null == Gk ? void 0 : Gk.get(mk.url)) && void 0 !== Qk ? Qk : new RegExp(mk.url)).test(kk)
+      function gf(VV, GV, FV) {
+        return GV.some((GV => {
+          var kV;
+          return "regex" === GV.matching && (null !== (kV = null == FV ? void 0 : FV.get(GV.url)) && void 0 !== kV ? kV : new RegExp(GV.url)).test(VV)
         }))
       }
 
-      function Ux(kk) {
-        return kk.includes("trigger_activated") ? jx : kk.includes("trigger_pending") ? Mx : nx
+      function Yf(VV) {
+        return VV.includes("trigger_activated") ? Lf : VV.includes("trigger_pending") ? jf : Rf
       }
 
-      function gx(kk) {
-        const mk = new Set(kk);
-        switch (mk.delete(nx), mk.size) {
+      function wf(VV) {
+        const GV = new Set(VV);
+        switch (GV.delete(Rf), GV.size) {
           case 0:
-            return nx;
+            return Rf;
           case 1:
-            return Array.from(mk)[0];
+            return Array.from(GV)[0];
           default:
-            return Mx
+            return jf
         }
       }
-      var lx = class {
-          constructor(kk) {
-            this.q = kk
+      var of = class {
+        constructor(VV) {
+          this.q = VV
+        }
+        triggerStatus(VV) {
+          return Yf(this.q.map((GV => GV.triggerStatus(VV))))
+        }
+        triggerStatusNoSideEffects(VV) {
+          return Yf(this.q.map((GV => GV.triggerStatusNoSideEffects(VV))))
+        }
+        stop() {
+          this.q.forEach((VV => VV.stop()))
+        }
+      }, Of = class {
+        constructor(VV) {
+          this.q = VV
+        }
+        triggerStatus(VV) {
+          return wf(this.q.map((GV => GV.triggerStatus(VV))))
+        }
+        triggerStatusNoSideEffects(VV) {
+          return wf(this.q.map((GV => GV.triggerStatusNoSideEffects(VV))))
+        }
+        stop() {
+          this.q.forEach((VV => VV.stop()))
+        }
+      }, tf = class {
+        triggerStatus() {
+          return this.triggerStatusNoSideEffects()
+        }
+        triggerStatusNoSideEffects() {
+          return Lf
+        }
+        stop() {}
+      };
+      const qf = VV => "sessionRecording" in VV;
+      var Af = class {
+          constructor(VV, GV) {
+            this._instance = VV, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = GV
           }
-          triggerStatus(kk) {
-            return Ux(this.q.map((mk => mk.triggerStatus(kk))))
-          }
-          triggerStatusNoSideEffects(kk) {
-            return Ux(this.q.map((mk => mk.triggerStatusNoSideEffects(kk))))
-          }
-          stop() {
-            this.q.forEach((kk => kk.stop()))
-          }
-        },
-        px = class {
-          constructor(kk) {
-            this.q = kk
-          }
-          triggerStatus(kk) {
-            return gx(this.q.map((mk => mk.triggerStatus(kk))))
-          }
-          triggerStatusNoSideEffects(kk) {
-            return gx(this.q.map((mk => mk.triggerStatusNoSideEffects(kk))))
-          }
-          stop() {
-            this.q.forEach((kk => kk.stop()))
-          }
-        },
-        qx = class {
-          triggerStatus() {
-            return this.triggerStatusNoSideEffects()
-          }
-          triggerStatusNoSideEffects() {
-            return jx
-          }
-          stop() {}
-        };
-      const Cx = kk => "sessionRecording" in kk;
-      var ox = class {
-          constructor(kk, mk) {
-            this._instance = kk, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = mk
-          }
-          onConfig(kk) {
-            var mk, Gk;
-            this.j = (Cx(kk) ? Mh(kk.sessionRecording) ? null === (mk = kk.sessionRecording) || void 0 === mk ? void 0 : mk.urlTriggers : [] : null == kk ? void 0 : kk.urlTriggers) || [], this.B = (Cx(kk) ? Mh(kk.sessionRecording) ? null === (Gk = kk.sessionRecording) || void 0 === Gk ? void 0 : Gk.urlBlocklist : [] : null == kk ? void 0 : kk.urlBlocklist) || [], this.G()
+          onConfig(VV) {
+            var GV, FV;
+            this.j = (qf(VV) ? Xi(VV.sessionRecording) ? null === (GV = VV.sessionRecording) || void 0 === GV ? void 0 : GV.urlTriggers : [] : null == VV ? void 0 : VV.urlTriggers) || [], this.B = (qf(VV) ? Xi(VV.sessionRecording) ? null === (FV = VV.sessionRecording) || void 0 === FV ? void 0 : FV.urlBlocklist : [] : null == VV ? void 0 : VV.urlBlocklist) || [], this.G()
           }
           G() {
             this.H.clear(), this.U.clear();
-            for (const kk of this.j)
-              if ("regex" === kk.matching && !this.H.has(kk.url)) try {
-                this.H.set(kk.url, new RegExp(kk.url))
-              } catch (mk) {
-                Dh.error("Invalid URL trigger regex pattern:", kk.url, mk)
+            for (const VV of this.j)
+              if ("regex" === VV.matching && !this.H.has(VV.url)) try {
+                this.H.set(VV.url, new RegExp(VV.url))
+              } catch (GV) {
+                Ci.error("Invalid URL trigger regex pattern:", VV.url, GV)
               }
-            for (const kk of this.B)
-              if ("regex" === kk.matching && !this.U.has(kk.url)) try {
-                this.U.set(kk.url, new RegExp(kk.url))
-              } catch (mk) {
-                Dh.error("Invalid URL blocklist regex pattern:", kk.url, mk)
+            for (const VV of this.B)
+              if ("regex" === VV.matching && !this.U.has(VV.url)) try {
+                this.U.set(VV.url, new RegExp(VV.url))
+              } catch (GV) {
+                Ci.error("Invalid URL blocklist regex pattern:", VV.url, GV)
               }
           }
-          onRemoteConfig(kk) {
-            this.onConfig(kk)
+          onRemoteConfig(VV) {
+            this.onConfig(VV)
           }
-          Z(kk) {
-            return ex(this._instance, this.j.length, this.V, zc, Nc, kk)
+          Z(VV) {
+            return ef(this._instance, this.j.length, this.V, sl, Hl, VV)
           }
-          triggerStatus(kk) {
-            const mk = this.triggerStatusNoSideEffects(kk);
+          triggerStatus(VV) {
+            const GV = this.triggerStatusNoSideEffects(VV);
             return this._instance.register_for_session({
-              [mx]: mk
-            }), mk
+              [Ff]: GV
+            }), GV
           }
-          triggerStatusNoSideEffects(kk) {
-            return this.Z(kk)
+          triggerStatusNoSideEffects(VV) {
+            return this.Z(VV)
           }
           isCurrentUrlBlocked() {
-            const kk = Nh(this._instance);
-            if (!kk) return !1;
+            const VV = Pi(this._instance);
+            if (!VV) return !1;
             try {
-              return Xx(kk, this.B, this.U)
-            } catch (kk) {
+              return gf(VV, this.B, this.U)
+            } catch (VV) {
               return !0
             }
           }
-          checkUrlBlocklist(kk, mk) {
-            const Gk = Nh(this._instance);
-            if (!Gk) return;
-            if (Gk === this.W) return;
-            this.W = Gk;
-            const Qk = this.urlBlocked,
-              hk = Xx(Gk, this.B, this.U);
-            Qk && hk || (hk && !Qk ? kk() : !hk && Qk && mk())
+          checkUrlBlocklist(VV, GV) {
+            const FV = Pi(this._instance);
+            if (!FV) return;
+            if (FV === this.W) return;
+            this.W = FV;
+            const kV = this.urlBlocked,
+              iV = gf(FV, this.B, this.U);
+            kV && iV || (iV && !kV ? VV() : !iV && kV && GV())
           }
-          checkUrlTriggerConditions(kk, mk, Gk, Qk) {
-            const hk = Nh(this._instance);
-            if (!hk) return;
-            if (hk === this.W) return;
-            this.W = hk;
-            const ck = this.urlBlocked,
-              xk = Xx(hk, this.B, this.U);
-            xk && !ck ? kk() : !xk && ck && mk();
-            const Hk = this.Z(Qk) === jx,
-              Jk = Xx(hk, this.j, this.H);
-            !Hk && Jk && Gk("url", hk)
+          checkUrlTriggerConditions(VV, GV, FV, kV) {
+            const iV = Pi(this._instance);
+            if (!iV) return;
+            if (iV === this.W) return;
+            this.W = iV;
+            const lV = this.urlBlocked,
+              fV = gf(iV, this.B, this.U);
+            fV && !lV ? VV() : !fV && lV && GV();
+            const KV = this.Z(kV) === Lf,
+              yV = gf(iV, this.j, this.H);
+            !KV && yV && FV("url", iV)
           }
           stop() {
             this.W = ""
           }
         },
-        Rx = class {
-          constructor(kk) {
-            this._instance = kk, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
+        Tf = class {
+          constructor(VV) {
+            this._instance = VV, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
           }
           triggerStatus() {
-            const kk = this.triggerStatusNoSideEffects();
+            const VV = this.triggerStatusNoSideEffects();
             return this._instance.register_for_session({
-              [Fc]: kk
-            }), kk
+              [bl]: VV
+            }), VV
           }
           triggerStatusNoSideEffects() {
-            let kk = Mx;
-            return Uh(this.linkedFlag) && (kk = nx), this.linkedFlagSeen && (kk = jx), kk
+            let VV = jf;
+            return Ri(this.linkedFlag) && (VV = Rf), this.linkedFlagSeen && (VV = Lf), VV
           }
-          onConfig(kk, mk) {
-            var Gk;
-            if (this.linkedFlag = (Cx(kk) ? Mh(kk.sessionRecording) ? null === (Gk = kk.sessionRecording) || void 0 === Gk ? void 0 : Gk.linkedFlag : null : null == kk ? void 0 : kk.linkedFlag) || null, !Uh(this.linkedFlag) && !this.linkedFlagSeen) {
-              const kk = eh(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
-                Gk = eh(this.linkedFlag) ? null : this.linkedFlag.variant;
-              this.J = this._instance.onFeatureFlags(((Qk, hk) => {
-                let ck = !1;
-                if (Mh(hk) && kk in hk) {
-                  const mk = hk[kk];
-                  ck = lh(mk) ? !0 === mk : Gk ? mk === Gk : !!mk
+          onConfig(VV, GV) {
+            var FV;
+            if (this.linkedFlag = (qf(VV) ? Xi(VV.sessionRecording) ? null === (FV = VV.sessionRecording) || void 0 === FV ? void 0 : FV.linkedFlag : null : null == VV ? void 0 : VV.linkedFlag) || null, !Ri(this.linkedFlag) && !this.linkedFlagSeen) {
+              const VV = Li(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
+                FV = Li(this.linkedFlag) ? null : this.linkedFlag.variant;
+              this.J = this._instance.onFeatureFlags(((kV, iV) => {
+                let lV = !1;
+                if (Xi(iV) && VV in iV) {
+                  const GV = iV[VV];
+                  lV = gi(GV) ? !0 === GV : FV ? GV === FV : !!GV
                 }
-                const xk = ck && !this.linkedFlagSeen;
-                this.linkedFlagSeen = ck, xk && mk(kk, Gk)
+                const fV = lV && !this.linkedFlagSeen;
+                this.linkedFlagSeen = lV, fV && GV(VV, FV)
               }))
             }
           }
-          onRemoteConfig(kk, mk) {
-            this.onConfig(kk, mk)
+          onRemoteConfig(VV, GV) {
+            this.onConfig(VV, GV)
           }
           stop() {
             this.J()
           }
         },
-        Px = class {
-          constructor(kk, mk) {
-            this._instance = kk, this.K = [], this.V = mk
+        pf = class {
+          constructor(VV, GV) {
+            this._instance = VV, this.K = [], this.V = GV
           }
-          onConfig(kk) {
-            var mk;
-            this.K = (Cx(kk) ? Mh(kk.sessionRecording) ? null === (mk = kk.sessionRecording) || void 0 === mk ? void 0 : mk.eventTriggers : [] : null == kk ? void 0 : kk.eventTriggers) || []
+          onConfig(VV) {
+            var GV;
+            this.K = (qf(VV) ? Xi(VV.sessionRecording) ? null === (GV = VV.sessionRecording) || void 0 === GV ? void 0 : GV.eventTriggers : [] : null == VV ? void 0 : VV.eventTriggers) || []
           }
-          onRemoteConfig(kk) {
-            this.onConfig(kk)
+          onRemoteConfig(VV) {
+            this.onConfig(VV)
           }
-          X(kk) {
-            return ex(this._instance, this.K.length, this.V, Vc, Wc, kk)
+          X(VV) {
+            return ef(this._instance, this.K.length, this.V, xl, nl, VV)
           }
-          triggerStatus(kk) {
-            const mk = this.triggerStatusNoSideEffects(kk);
+          triggerStatus(VV) {
+            const GV = this.triggerStatusNoSideEffects(VV);
             return this._instance.register_for_session({
-              [yc]: mk
-            }), mk
+              [zl]: GV
+            }), GV
           }
-          triggerStatusNoSideEffects(kk) {
-            return this.X(kk)
+          triggerStatusNoSideEffects(VV) {
+            return this.X(VV)
           }
-          checkEventTriggerConditions(kk, mk, Gk) {
+          checkEventTriggerConditions(VV, GV, FV) {
             if (0 === this.K.length) return;
-            const Qk = this.X(Gk) === jx,
-              hk = this.K.includes(kk);
-            !Qk && hk && mk("event", kk)
+            const kV = this.X(FV) === Lf,
+              iV = this.K.includes(VV);
+            !kV && iV && GV("event", VV)
           }
           stop() {}
         },
-        Lx = class {
-          constructor(kk, mk, Gk) {
-            if (this._instance = kk, this.group = mk, this.Y = new ox(kk, mk.id), this.tt = new Px(kk, mk.id), this.et = new Rx(kk), mk.conditions.events && mk.conditions.events.length > 0 || mk.conditions.urls && mk.conditions.urls.length > 0 || mk.conditions.flag) {
-              const kk = (mk.conditions.events || []).map((kk => kk.name)),
-                Qk = {
-                  urlTriggers: mk.conditions.urls || [],
-                  eventTriggers: kk,
-                  linkedFlag: mk.conditions.flag || null,
+        af = class {
+          constructor(VV, GV, FV) {
+            if (this._instance = VV, this.group = GV, this.Y = new Af(VV, GV.id), this.tt = new pf(VV, GV.id), this.et = new Tf(VV), GV.conditions.events && GV.conditions.events.length > 0 || GV.conditions.urls && GV.conditions.urls.length > 0 || GV.conditions.flag) {
+              const VV = (GV.conditions.events || []).map((VV => VV.name)),
+                kV = {
+                  urlTriggers: GV.conditions.urls || [],
+                  eventTriggers: VV,
+                  linkedFlag: GV.conditions.flag || null,
                   urlBlocklist: []
                 };
-              this.Y.onConfig(Qk), this.tt.onConfig(Qk), this.et.onConfig(Qk, Gk);
-              const hk = [this.tt, this.Y, this.et];
-              this.nt = "any" === mk.conditions.matchType ? new lx(hk) : new px(hk)
-            } else this.nt = new qx
+              this.Y.onConfig(kV), this.tt.onConfig(kV), this.et.onConfig(kV, FV);
+              const iV = [this.tt, this.Y, this.et];
+              this.nt = "any" === GV.conditions.matchType ? new of(iV) : new Of(iV)
+            } else this.nt = new tf
           }
-          triggerStatus(kk) {
-            return this.nt.triggerStatus(kk)
+          triggerStatus(VV) {
+            return this.nt.triggerStatus(VV)
           }
-          triggerStatusNoSideEffects(kk) {
-            return this.nt.triggerStatusNoSideEffects(kk)
+          triggerStatusNoSideEffects(VV) {
+            return this.nt.triggerStatusNoSideEffects(VV)
           }
-          getPendingTriggerConditions(kk) {
-            return "trigger_pending" !== this.triggerStatusNoSideEffects(kk) ? [] : [{
+          getPendingTriggerConditions(VV) {
+            return "trigger_pending" !== this.triggerStatusNoSideEffects(VV) ? [] : [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(kk)
+              status: this.Y.triggerStatusNoSideEffects(VV)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(kk)
+              status: this.tt.triggerStatusNoSideEffects(VV)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((kk => {
+            }].filter((VV => {
               let {
-                status: mk
-              } = kk;
-              return mk === Mx
-            })).map((kk => {
+                status: GV
+              } = VV;
+              return GV === jf
+            })).map((VV => {
               let {
-                label: mk
-              } = kk;
-              return mk
+                label: GV
+              } = VV;
+              return GV
             }))
           }
-          checkEventTriggerConditions(kk, mk, Gk) {
-            this.tt.checkEventTriggerConditions(kk, mk, Gk)
+          checkEventTriggerConditions(VV, GV, FV) {
+            this.tt.checkEventTriggerConditions(VV, GV, FV)
           }
-          checkUrlTriggerConditions(kk, mk, Gk, Qk) {
-            this.Y.checkUrlTriggerConditions(kk, mk, Gk, Qk)
+          checkUrlTriggerConditions(VV, GV, FV, kV) {
+            this.Y.checkUrlTriggerConditions(VV, GV, FV, kV)
           }
-          activateTrigger(kk, mk) {
-            var Gk;
-            const Qk = "url" === kk ? zc + this.group.id : Vc + this.group.id;
-            null === (Gk = this._instance.persistence) || void 0 === Gk || Gk.register({
-              [Qk]: mk
+          activateTrigger(VV, GV) {
+            var FV;
+            const kV = "url" === VV ? sl + this.group.id : xl + this.group.id;
+            null === (FV = this._instance.persistence) || void 0 === FV || FV.register({
+              [kV]: GV
             })
           }
           stop() {
@@ -6371,368 +6369,368 @@ export const modules = {
           }
         };
 
-      function ix(kk) {
-        if (kk.rrwebError) return Zx;
-        if (!kk.receivedFlags) return Jx;
-        if (!kk.isRecordingEnabled) return cx;
-        if (kk.urlTriggerMatching.urlBlocked) return dx;
-        const mk = !0 === kk.isSampled,
-          Gk = new lx([kk.eventTriggerMatching, kk.urlTriggerMatching, kk.linkedFlagMatching]).triggerStatus(kk.sessionId);
-        return mk ? xx : "trigger_activated" === Gk ? Hx : "trigger_pending" === Gk ? Jx : !1 === kk.isSampled ? cx : Hx
+      function Bf(VV) {
+        if (VV.rrwebError) return Mf;
+        if (!VV.receivedFlags) return df;
+        if (!VV.isRecordingEnabled) return Kf;
+        if (VV.urlTriggerMatching.urlBlocked) return Xf;
+        const GV = !0 === VV.isSampled,
+          FV = new of([VV.eventTriggerMatching, VV.urlTriggerMatching, VV.linkedFlagMatching]).triggerStatus(VV.sessionId);
+        return GV ? yf : "trigger_activated" === FV ? If : "trigger_pending" === FV ? df : !1 === VV.isSampled ? Kf : If
       }
 
-      function Ix(kk) {
-        if (kk.rrwebError) return Zx;
-        if (!kk.receivedFlags) return Jx;
-        if (!kk.isRecordingEnabled) return cx;
-        if (kk.urlTriggerMatching.urlBlocked) return dx;
-        const mk = new px([kk.eventTriggerMatching, kk.urlTriggerMatching, kk.linkedFlagMatching]).triggerStatus(kk.sessionId),
-          Gk = mk !== nx,
-          Qk = lh(kk.isSampled);
-        return Gk && "trigger_pending" === mk ? Jx : Gk && "trigger_disabled" === mk || Qk && !kk.isSampled ? cx : !0 === kk.isSampled ? xx : Hx
+      function mf(VV) {
+        if (VV.rrwebError) return Mf;
+        if (!VV.receivedFlags) return df;
+        if (!VV.isRecordingEnabled) return Kf;
+        if (VV.urlTriggerMatching.urlBlocked) return Xf;
+        const GV = new Of([VV.eventTriggerMatching, VV.urlTriggerMatching, VV.linkedFlagMatching]).triggerStatus(VV.sessionId),
+          FV = GV !== Rf,
+          kV = gi(VV.isSampled);
+        return FV && "trigger_pending" === GV ? df : FV && "trigger_disabled" === GV || kV && !VV.isSampled ? Kf : !0 === VV.isSampled ? yf : If
       }
 
-      function Tx() {
-        const kk = [];
-        return function(mk, Gk) {
-          if (Mh(Gk) || Zh(Gk)) {
-            for (; kk.length > 0 && kk[kk.length - 1] !== this;) kk.pop();
-            return kk.includes(Gk) ? "[Circular]" : (kk.push(Gk), Gk)
+      function Df() {
+        const VV = [];
+        return function(GV, FV) {
+          if (Xi(FV) || Ii(FV)) {
+            for (; VV.length > 0 && VV[VV.length - 1] !== this;) VV.pop();
+            return VV.includes(FV) ? "[Circular]" : (VV.push(FV), FV)
           }
-          return Gk
+          return FV
         }
       }
 
-      function vx(kk) {
+      function Cf(VV) {
         try {
-          const mk = JSON.stringify(kk, Tx());
-          return mk ? new Blob([mk]).size : 0
-        } catch (kk) {
+          const GV = JSON.stringify(VV, Df());
+          return GV ? new Blob([GV]).size : 0
+        } catch (VV) {
           return -1
         }
       }
 
-      function Sx(kk) {
-        if (Xh(kk)) return 4;
-        if (nh(kk)) return 0;
-        switch (typeof kk) {
+      function Uf(VV) {
+        if (ji(VV)) return 4;
+        if (Mi(VV)) return 0;
+        switch (typeof VV) {
           case "string":
-            return kk.length + 2;
+            return VV.length + 2;
           case "number":
-            return String(kk).length;
+            return String(VV).length;
           case "boolean":
-            return kk ? 4 : 5;
+            return VV ? 4 : 5;
           case "object": {
-            if (Zh(kk)) {
-              let mk = 2;
-              for (let Gk = 0; kk.length > Gk; Gk++) {
-                Gk > 0 && (mk += 1);
-                const Qk = kk[Gk];
-                mk += nh(Qk) || Xh(Qk) ? 4 : Sx(Qk)
+            if (Ii(VV)) {
+              let GV = 2;
+              for (let FV = 0; VV.length > FV; FV++) {
+                FV > 0 && (GV += 1);
+                const kV = VV[FV];
+                GV += Mi(kV) || ji(kV) ? 4 : Uf(kV)
               }
-              return mk
+              return GV
             }
-            const mk = kk;
-            let Gk = 2,
-              Qk = !0;
-            for (const kk in mk) {
-              if (!{}.hasOwnProperty.call(mk, kk)) continue;
-              const hk = mk[kk];
-              nh(hk) || (Qk || (Gk += 1), Qk = !1, Gk += kk.length + 3 + Sx(hk))
+            const GV = VV;
+            let FV = 2,
+              kV = !0;
+            for (const VV in GV) {
+              if (!{}.hasOwnProperty.call(GV, VV)) continue;
+              const iV = GV[VV];
+              Mi(iV) || (kV || (FV += 1), kV = !1, FV += VV.length + 3 + Uf(iV))
             }
-            return Gk
+            return FV
           }
           default:
             return 0
         }
       }
 
-      function ux(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
-        if (kk.size >= mk && kk.data.length > 1) {
-          const mk = Math.floor(kk.data.length / 2),
-            Gk = kk.sizes.slice(0, mk),
-            Qk = kk.sizes.slice(mk);
-          return [ux({
-            size: Gk.reduce(((kk, mk) => kk + mk), 0),
-            data: kk.data.slice(0, mk),
-            sizes: Gk,
-            sessionId: kk.sessionId,
-            windowId: kk.windowId
-          }), ux({
-            size: Qk.reduce(((kk, mk) => kk + mk), 0),
-            data: kk.data.slice(mk),
-            sizes: Qk,
-            sessionId: kk.sessionId,
-            windowId: kk.windowId
-          })].flatMap((kk => kk))
+      function Jf(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
+        if (VV.size >= GV && VV.data.length > 1) {
+          const GV = Math.floor(VV.data.length / 2),
+            FV = VV.sizes.slice(0, GV),
+            kV = VV.sizes.slice(GV);
+          return [Jf({
+            size: FV.reduce(((VV, GV) => VV + GV), 0),
+            data: VV.data.slice(0, GV),
+            sizes: FV,
+            sessionId: VV.sessionId,
+            windowId: VV.windowId
+          }), Jf({
+            size: kV.reduce(((VV, GV) => VV + GV), 0),
+            data: VV.data.slice(GV),
+            sizes: kV,
+            sessionId: VV.sessionId,
+            windowId: VV.windowId
+          })].flatMap((VV => VV))
         }
-        return [kk]
+        return [VV]
       }
-      var Dx = Uint8Array,
-        ax = Uint16Array,
-        wx = Uint32Array,
-        Ex = new Dx([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
-        Yx = new Dx([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
-        Ox = new Dx([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
-        Kx = function(kk, mk) {
-          for (var Gk = new ax(31), Qk = 0; 31 > Qk; ++Qk) Gk[Qk] = mk += 1 << kk[Qk - 1];
-          var hk = new wx(Gk[30]);
-          for (Qk = 1; 30 > Qk; ++Qk)
-            for (var ck = Gk[Qk]; Gk[Qk + 1] > ck; ++ck) hk[ck] = ck - Gk[Qk] << 5 | Qk;
-          return [Gk, hk]
+      var Ef = Uint8Array,
+        uf = Uint16Array,
+        rf = Uint32Array,
+        Zf = new Ef([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
+        Wf = new Ef([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
+        vf = new Ef([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
+        Sf = function(VV, GV) {
+          for (var FV = new uf(31), kV = 0; 31 > kV; ++kV) FV[kV] = GV += 1 << VV[kV - 1];
+          var iV = new rf(FV[30]);
+          for (kV = 1; 30 > kV; ++kV)
+            for (var lV = FV[kV]; FV[kV + 1] > lV; ++lV) iV[lV] = lV - FV[kV] << 5 | kV;
+          return [FV, iV]
         },
-        bx = Kx(Ex, 2),
-        tx = bx[1];
-      bx[0][28] = 258, tx[258] = 28;
-      for (var Bx = Kx(Yx, 0)[1], Nx = new ax(32768), Wx = 0; 32768 > Wx; ++Wx) {
-        var Vx = (43690 & Wx) >>> 1 | (21845 & Wx) << 1;
-        Nx[Wx] = ((65280 & (Vx = (61680 & (Vx = (52428 & Vx) >>> 2 | (13107 & Vx) << 2)) >>> 4 | (3855 & Vx) << 4)) >>> 8 | (255 & Vx) << 8) >>> 1
+        Pf = Sf(Zf, 2),
+        Hf = Pf[1];
+      Pf[0][28] = 258, Hf[258] = 28;
+      for (var nf = Sf(Wf, 0)[1], xf = new uf(32768), sf = 0; 32768 > sf; ++sf) {
+        var Nf = (43690 & sf) >>> 1 | (21845 & sf) << 1;
+        xf[sf] = ((65280 & (Nf = (61680 & (Nf = (52428 & Nf) >>> 2 | (13107 & Nf) << 2)) >>> 4 | (3855 & Nf) << 4)) >>> 8 | (255 & Nf) << 8) >>> 1
       }
-      var zx = function(kk, mk, Gk) {
-          for (var Qk = kk.length, hk = 0, ck = new ax(mk); Qk > hk; ++hk) ++ck[kk[hk] - 1];
-          var xk, Hk = new ax(mk);
-          for (hk = 0; mk > hk; ++hk) Hk[hk] = Hk[hk - 1] + ck[hk - 1] << 1;
-          if (Gk) {
-            xk = new ax(1 << mk);
-            var Jk = 15 - mk;
-            for (hk = 0; Qk > hk; ++hk)
-              if (kk[hk])
-                for (var dk = hk << 4 | kk[hk], Zk = mk - kk[hk], jk = Hk[kk[hk] - 1]++ << Zk, Mk = jk | (1 << Zk) - 1; Mk >= jk; ++jk) xk[Nx[jk] >>> Jk] = dk
+      var zf = function(VV, GV, FV) {
+          for (var kV = VV.length, iV = 0, lV = new uf(GV); kV > iV; ++iV) ++lV[VV[iV] - 1];
+          var fV, KV = new uf(GV);
+          for (iV = 0; GV > iV; ++iV) KV[iV] = KV[iV - 1] + lV[iV - 1] << 1;
+          if (FV) {
+            fV = new uf(1 << GV);
+            var yV = 15 - GV;
+            for (iV = 0; kV > iV; ++iV)
+              if (VV[iV])
+                for (var IV = iV << 4 | VV[iV], dV = GV - VV[iV], XV = KV[VV[iV] - 1]++ << dV, MV = XV | (1 << dV) - 1; MV >= XV; ++XV) fV[xf[XV] >>> yV] = IV
           } else
-            for (xk = new ax(Qk), hk = 0; Qk > hk; ++hk) xk[hk] = Nx[Hk[kk[hk] - 1]++] >>> 15 - kk[hk];
-          return xk
+            for (fV = new uf(kV), iV = 0; kV > iV; ++iV) fV[iV] = xf[KV[VV[iV] - 1]++] >>> 15 - VV[iV];
+          return fV
         },
-        Ax = new Dx(288);
-      for (Wx = 0; 144 > Wx; ++Wx) Ax[Wx] = 8;
-      for (Wx = 144; 256 > Wx; ++Wx) Ax[Wx] = 9;
-      for (Wx = 256; 280 > Wx; ++Wx) Ax[Wx] = 7;
-      for (Wx = 280; 288 > Wx; ++Wx) Ax[Wx] = 8;
-      var yx = new Dx(32);
-      for (Wx = 0; 32 > Wx; ++Wx) yx[Wx] = 5;
-      var Fx = zx(Ax, 9, 0),
-        fx = zx(yx, 5, 0),
-        rx = function(kk) {
-          return (kk / 8 | 0) + (7 & kk && 1)
+        bf = new Ef(288);
+      for (sf = 0; 144 > sf; ++sf) bf[sf] = 8;
+      for (sf = 144; 256 > sf; ++sf) bf[sf] = 9;
+      for (sf = 256; 280 > sf; ++sf) bf[sf] = 7;
+      for (sf = 280; 288 > sf; ++sf) bf[sf] = 8;
+      var hf = new Ef(32);
+      for (sf = 0; 32 > sf; ++sf) hf[sf] = 5;
+      var Qf = zf(bf, 9, 0),
+        VK = zf(hf, 5, 0),
+        GK = function(VV) {
+          return (VV / 8 | 0) + (7 & VV && 1)
         },
-        sx = function(kk, mk, Gk) {
-          (null == mk || 0 > mk) && (mk = 0), (null == Gk || Gk > kk.length) && (Gk = kk.length);
-          var Qk = new(kk instanceof ax ? ax : kk instanceof wx ? wx : Dx)(Gk - mk);
-          return Qk.set(kk.subarray(mk, Gk)), Qk
+        FK = function(VV, GV, FV) {
+          (null == GV || 0 > GV) && (GV = 0), (null == FV || FV > VV.length) && (FV = VV.length);
+          var kV = new(VV instanceof uf ? uf : VV instanceof rf ? rf : Ef)(FV - GV);
+          return kV.set(VV.subarray(GV, FV)), kV
         },
-        kH = function(kk, mk, Gk) {
-          var Qk = mk / 8 | 0;
-          kk[Qk] |= Gk <<= 7 & mk, kk[Qk + 1] |= Gk >>> 8
+        kK = function(VV, GV, FV) {
+          var kV = GV / 8 | 0;
+          VV[kV] |= FV <<= 7 & GV, VV[kV + 1] |= FV >>> 8
         },
-        mH = function(kk, mk, Gk) {
-          var Qk = mk / 8 | 0;
-          kk[Qk] |= Gk <<= 7 & mk, kk[Qk + 1] |= Gk >>> 8, kk[Qk + 2] |= Gk >>> 16
+        iK = function(VV, GV, FV) {
+          var kV = GV / 8 | 0;
+          VV[kV] |= FV <<= 7 & GV, VV[kV + 1] |= FV >>> 8, VV[kV + 2] |= FV >>> 16
         },
-        GH = function(kk, mk) {
-          for (var Gk = [], Qk = 0; kk.length > Qk; ++Qk) kk[Qk] && Gk.push({
-            s: Qk,
-            f: kk[Qk]
+        lK = function(VV, GV) {
+          for (var FV = [], kV = 0; VV.length > kV; ++kV) VV[kV] && FV.push({
+            s: kV,
+            f: VV[kV]
           });
-          var hk = Gk.length,
-            ck = Gk.slice();
-          if (!hk) return [new Dx(0), 0];
-          if (1 == hk) {
-            var xk = new Dx(Gk[0].s + 1);
-            return xk[Gk[0].s] = 1, [xk, 1]
+          var iV = FV.length,
+            lV = FV.slice();
+          if (!iV) return [new Ef(0), 0];
+          if (1 == iV) {
+            var fV = new Ef(FV[0].s + 1);
+            return fV[FV[0].s] = 1, [fV, 1]
           }
-          Gk.sort((function(kk, mk) {
-            return kk.f - mk.f
-          })), Gk.push({
+          FV.sort((function(VV, GV) {
+            return VV.f - GV.f
+          })), FV.push({
             s: -1,
             f: 25001
           });
-          var Hk = Gk[0],
-            Jk = Gk[1],
-            dk = 0,
-            Zk = 1,
-            jk = 2;
-          for (Gk[0] = {
+          var KV = FV[0],
+            yV = FV[1],
+            IV = 0,
+            dV = 1,
+            XV = 2;
+          for (FV[0] = {
               s: -1,
-              f: Hk.f + Jk.f,
-              l: Hk,
-              r: Jk
-            }; Zk != hk - 1;) Hk = Gk[Gk[jk].f > Gk[dk].f ? dk++ : jk++], Jk = Gk[dk != Zk && Gk[jk].f > Gk[dk].f ? dk++ : jk++], Gk[Zk++] = {
+              f: KV.f + yV.f,
+              l: KV,
+              r: yV
+            }; dV != iV - 1;) KV = FV[FV[XV].f > FV[IV].f ? IV++ : XV++], yV = FV[IV != dV && FV[XV].f > FV[IV].f ? IV++ : XV++], FV[dV++] = {
             s: -1,
-            f: Hk.f + Jk.f,
-            l: Hk,
-            r: Jk
+            f: KV.f + yV.f,
+            l: KV,
+            r: yV
           };
-          var Mk = ck[0].s;
-          for (Qk = 1; hk > Qk; ++Qk) ck[Qk].s > Mk && (Mk = ck[Qk].s);
-          var nk = new ax(Mk + 1),
-            ek = QH(Gk[Zk - 1], nk, 0);
-          if (ek > mk) {
-            Qk = 0;
-            var Xk = 0,
-              Uk = ek - mk,
-              gk = 1 << Uk;
-            for (ck.sort((function(kk, mk) {
-                return nk[mk.s] - nk[kk.s] || kk.f - mk.f
-              })); hk > Qk; ++Qk) {
-              var lk = ck[Qk].s;
-              if (mk >= nk[lk]) break;
-              Xk += gk - (1 << ek - nk[lk]), nk[lk] = mk
+          var MV = lV[0].s;
+          for (kV = 1; iV > kV; ++kV) lV[kV].s > MV && (MV = lV[kV].s);
+          var LV = new uf(MV + 1),
+            jV = fK(FV[dV - 1], LV, 0);
+          if (jV > GV) {
+            kV = 0;
+            var RV = 0,
+              eV = jV - GV,
+              gV = 1 << eV;
+            for (lV.sort((function(VV, GV) {
+                return LV[GV.s] - LV[VV.s] || VV.f - GV.f
+              })); iV > kV; ++kV) {
+              var YV = lV[kV].s;
+              if (GV >= LV[YV]) break;
+              RV += gV - (1 << jV - LV[YV]), LV[YV] = GV
             }
-            for (Xk >>>= Uk; Xk > 0;) {
-              var pk = ck[Qk].s;
-              mk > nk[pk] ? Xk -= 1 << mk - nk[pk]++ - 1 : ++Qk
+            for (RV >>>= eV; RV > 0;) {
+              var wV = lV[kV].s;
+              GV > LV[wV] ? RV -= 1 << GV - LV[wV]++ - 1 : ++kV
             }
-            for (; Qk >= 0 && Xk; --Qk) {
-              var qk = ck[Qk].s;
-              nk[qk] == mk && (--nk[qk], ++Xk)
+            for (; kV >= 0 && RV; --kV) {
+              var oV = lV[kV].s;
+              LV[oV] == GV && (--LV[oV], ++RV)
             }
-            ek = mk
+            jV = GV
           }
-          return [new Dx(nk), ek]
+          return [new Ef(LV), jV]
         },
-        QH = function(kk, mk, Gk) {
-          return -1 == kk.s ? Math.max(QH(kk.l, mk, Gk + 1), QH(kk.r, mk, Gk + 1)) : mk[kk.s] = Gk
+        fK = function(VV, GV, FV) {
+          return -1 == VV.s ? Math.max(fK(VV.l, GV, FV + 1), fK(VV.r, GV, FV + 1)) : GV[VV.s] = FV
         },
-        hH = function(kk) {
-          for (var mk = kk.length; mk && !kk[--mk];);
-          for (var Gk = new ax(++mk), Qk = 0, hk = kk[0], ck = 1, xk = function(kk) {
-              Gk[Qk++] = kk
-            }, Hk = 1; mk >= Hk; ++Hk)
-            if (kk[Hk] == hk && Hk != mk) ++ck;
+        KK = function(VV) {
+          for (var GV = VV.length; GV && !VV[--GV];);
+          for (var FV = new uf(++GV), kV = 0, iV = VV[0], lV = 1, fV = function(VV) {
+              FV[kV++] = VV
+            }, KV = 1; GV >= KV; ++KV)
+            if (VV[KV] == iV && KV != GV) ++lV;
             else {
-              if (!hk && ck > 2) {
-                for (; ck > 138; ck -= 138) xk(32754);
-                ck > 2 && (xk(ck > 10 ? ck - 11 << 5 | 28690 : ck - 3 << 5 | 12305), ck = 0)
-              } else if (ck > 3) {
-                for (xk(hk), --ck; ck > 6; ck -= 6) xk(8304);
-                ck > 2 && (xk(ck - 3 << 5 | 8208), ck = 0)
+              if (!iV && lV > 2) {
+                for (; lV > 138; lV -= 138) fV(32754);
+                lV > 2 && (fV(lV > 10 ? lV - 11 << 5 | 28690 : lV - 3 << 5 | 12305), lV = 0)
+              } else if (lV > 3) {
+                for (fV(iV), --lV; lV > 6; lV -= 6) fV(8304);
+                lV > 2 && (fV(lV - 3 << 5 | 8208), lV = 0)
               }
-              for (; ck--;) xk(hk);
-              ck = 1, hk = kk[Hk]
-            } return [Gk.subarray(0, Qk), mk]
+              for (; lV--;) fV(iV);
+              lV = 1, iV = VV[KV]
+            } return [FV.subarray(0, kV), GV]
         },
-        cH = function(kk, mk) {
-          for (var Gk = 0, Qk = 0; mk.length > Qk; ++Qk) Gk += kk[Qk] * mk[Qk];
-          return Gk
+        yK = function(VV, GV) {
+          for (var FV = 0, kV = 0; GV.length > kV; ++kV) FV += VV[kV] * GV[kV];
+          return FV
         },
-        xH = function(kk, mk, Gk) {
-          var Qk = Gk.length,
-            hk = rx(mk + 2);
-          kk[hk] = 255 & Qk, kk[hk + 1] = Qk >>> 8, kk[hk + 2] = 255 ^ kk[hk], kk[hk + 3] = 255 ^ kk[hk + 1];
-          for (var ck = 0; Qk > ck; ++ck) kk[hk + ck + 4] = Gk[ck];
-          return 8 * (hk + 4 + Qk)
+        IK = function(VV, GV, FV) {
+          var kV = FV.length,
+            iV = GK(GV + 2);
+          VV[iV] = 255 & kV, VV[iV + 1] = kV >>> 8, VV[iV + 2] = 255 ^ VV[iV], VV[iV + 3] = 255 ^ VV[iV + 1];
+          for (var lV = 0; kV > lV; ++lV) VV[iV + lV + 4] = FV[lV];
+          return 8 * (iV + 4 + kV)
         },
-        HH = function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk, dk, Zk) {
-          kH(mk, Zk++, Gk), ++hk[256];
-          for (var jk = GH(hk, 15), Mk = jk[0], nk = jk[1], ek = GH(ck, 15), Xk = ek[0], Uk = ek[1], gk = hH(Mk), lk = gk[0], pk = gk[1], qk = hH(Xk), Ck = qk[0], Rk = qk[1], Pk = new ax(19), Lk = 0; lk.length > Lk; ++Lk) Pk[31 & lk[Lk]]++;
-          for (Lk = 0; Ck.length > Lk; ++Lk) Pk[31 & Ck[Lk]]++;
-          for (var ik = GH(Pk, 7), Ik = ik[0], Tk = ik[1], vk = 19; vk > 4 && !Ik[Ox[vk - 1]]; --vk);
-          var Sk, uk, Dk, ak, wk = dk + 5 << 3,
-            Ek = cH(hk, Ax) + cH(ck, yx) + xk,
-            Yk = cH(hk, Mk) + cH(ck, Xk) + xk + 14 + 3 * vk + cH(Pk, Ik) + (2 * Pk[16] + 3 * Pk[17] + 7 * Pk[18]);
-          if (Ek >= wk && Yk >= wk) return xH(mk, Zk, kk.subarray(Jk, Jk + dk));
-          if (kH(mk, Zk, 1 + (Ek > Yk)), Zk += 2, Ek > Yk) {
-            Sk = zx(Mk, nk, 0), uk = Mk, Dk = zx(Xk, Uk, 0), ak = Xk;
-            var Ok = zx(Ik, Tk, 0);
-            for (kH(mk, Zk, pk - 257), kH(mk, Zk + 5, Rk - 1), kH(mk, Zk + 10, vk - 4), Zk += 14, Lk = 0; vk > Lk; ++Lk) kH(mk, Zk + 3 * Lk, Ik[Ox[Lk]]);
-            Zk += 3 * vk;
-            for (var Kk = [lk, Ck], bk = 0; 2 > bk; ++bk) {
-              var tk = Kk[bk];
-              for (Lk = 0; tk.length > Lk; ++Lk) kH(mk, Zk, Ok[Bk = 31 & tk[Lk]]), Zk += Ik[Bk], Bk > 15 && (kH(mk, Zk, tk[Lk] >>> 5 & 127), Zk += tk[Lk] >>> 12)
+        dK = function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV) {
+          kK(GV, dV++, FV), ++iV[256];
+          for (var XV = lK(iV, 15), MV = XV[0], LV = XV[1], jV = lK(lV, 15), RV = jV[0], eV = jV[1], gV = KK(MV), YV = gV[0], wV = gV[1], oV = KK(RV), OV = oV[0], tV = oV[1], qV = new uf(19), AV = 0; YV.length > AV; ++AV) qV[31 & YV[AV]]++;
+          for (AV = 0; OV.length > AV; ++AV) qV[31 & OV[AV]]++;
+          for (var TV = lK(qV, 7), cV = TV[0], pV = TV[1], aV = 19; aV > 4 && !cV[vf[aV - 1]]; --aV);
+          var BV, mV, DV, CV, UV = IV + 5 << 3,
+            JV = yK(iV, bf) + yK(lV, hf) + fV,
+            EV = yK(iV, MV) + yK(lV, RV) + fV + 14 + 3 * aV + yK(qV, cV) + (2 * qV[16] + 3 * qV[17] + 7 * qV[18]);
+          if (JV >= UV && EV >= UV) return IK(GV, dV, VV.subarray(yV, yV + IV));
+          if (kK(GV, dV, 1 + (JV > EV)), dV += 2, JV > EV) {
+            BV = zf(MV, LV, 0), mV = MV, DV = zf(RV, eV, 0), CV = RV;
+            var uV = zf(cV, pV, 0);
+            for (kK(GV, dV, wV - 257), kK(GV, dV + 5, tV - 1), kK(GV, dV + 10, aV - 4), dV += 14, AV = 0; aV > AV; ++AV) kK(GV, dV + 3 * AV, cV[vf[AV]]);
+            dV += 3 * aV;
+            for (var rV = [YV, OV], ZV = 0; 2 > ZV; ++ZV) {
+              var WV = rV[ZV];
+              for (AV = 0; WV.length > AV; ++AV) kK(GV, dV, uV[vV = 31 & WV[AV]]), dV += cV[vV], vV > 15 && (kK(GV, dV, WV[AV] >>> 5 & 127), dV += WV[AV] >>> 12)
             }
-          } else Sk = Fx, uk = Ax, Dk = fx, ak = yx;
-          for (Lk = 0; Hk > Lk; ++Lk)
-            if (Qk[Lk] > 255) {
-              var Bk;
-              mH(mk, Zk, Sk[257 + (Bk = Qk[Lk] >>> 18 & 31)]), Zk += uk[Bk + 257], Bk > 7 && (kH(mk, Zk, Qk[Lk] >>> 23 & 31), Zk += Ex[Bk]);
-              var Nk = 31 & Qk[Lk];
-              mH(mk, Zk, Dk[Nk]), Zk += ak[Nk], Nk > 3 && (mH(mk, Zk, Qk[Lk] >>> 5 & 8191), Zk += Yx[Nk])
-            } else mH(mk, Zk, Sk[Qk[Lk]]), Zk += uk[Qk[Lk]];
-          return mH(mk, Zk, Sk[256]), Zk + uk[256]
+          } else BV = Qf, mV = bf, DV = VK, CV = hf;
+          for (AV = 0; KV > AV; ++AV)
+            if (kV[AV] > 255) {
+              var vV;
+              iK(GV, dV, BV[257 + (vV = kV[AV] >>> 18 & 31)]), dV += mV[vV + 257], vV > 7 && (kK(GV, dV, kV[AV] >>> 23 & 31), dV += Zf[vV]);
+              var SV = 31 & kV[AV];
+              iK(GV, dV, DV[SV]), dV += CV[SV], SV > 3 && (iK(GV, dV, kV[AV] >>> 5 & 8191), dV += Wf[SV])
+            } else iK(GV, dV, BV[kV[AV]]), dV += mV[kV[AV]];
+          return iK(GV, dV, BV[256]), dV + mV[256]
         },
-        JH = new wx([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
-        dH = (new Dx(0), function() {
-          for (var kk = new wx(256), mk = 0; 256 > mk; ++mk) {
-            for (var Gk = mk, Qk = 9; --Qk;) Gk = (1 & Gk && 3988292384) ^ Gk >>> 1;
-            kk[mk] = Gk
+        XK = new rf([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
+        MK = (new Ef(0), function() {
+          for (var VV = new rf(256), GV = 0; 256 > GV; ++GV) {
+            for (var FV = GV, kV = 9; --kV;) FV = (1 & FV && 3988292384) ^ FV >>> 1;
+            VV[GV] = FV
           }
-          return kk
+          return VV
         }()),
-        ZH = function(kk, mk, Gk) {
-          for (; Gk; ++mk) kk[mk] = Gk, Gk >>>= 8
+        LK = function(VV, GV, FV) {
+          for (; FV; ++GV) VV[GV] = FV, FV >>>= 8
         };
 
-      function jH(kk, mk) {
-        var Gk = "";
-        if (!mk && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(kk);
-        for (var Qk = 0; kk.length > Qk;) {
-          var hk = kk[Qk++];
-          128 > hk || mk ? Gk += String.fromCharCode(hk) : 224 > hk ? Gk += String.fromCharCode((31 & hk) << 6 | 63 & kk[Qk++]) : 240 > hk ? Gk += String.fromCharCode((15 & hk) << 12 | (63 & kk[Qk++]) << 6 | 63 & kk[Qk++]) : (hk = ((15 & hk) << 18 | (63 & kk[Qk++]) << 12 | (63 & kk[Qk++]) << 6 | 63 & kk[Qk++]) - 65536, Gk += String.fromCharCode(55296 | hk >> 10, 56320 | 1023 & hk))
+      function jK(VV, GV) {
+        var FV = "";
+        if (!GV && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(VV);
+        for (var kV = 0; VV.length > kV;) {
+          var iV = VV[kV++];
+          128 > iV || GV ? FV += String.fromCharCode(iV) : 224 > iV ? FV += String.fromCharCode((31 & iV) << 6 | 63 & VV[kV++]) : 240 > iV ? FV += String.fromCharCode((15 & iV) << 12 | (63 & VV[kV++]) << 6 | 63 & VV[kV++]) : (iV = ((15 & iV) << 18 | (63 & VV[kV++]) << 12 | (63 & VV[kV++]) << 6 | 63 & VV[kV++]) - 65536, FV += String.fromCharCode(55296 | iV >> 10, 56320 | 1023 & iV))
         }
-        return Gk
+        return FV
       }
-      var MH = class {
-        constructor(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          var Gk, Qk, hk, ck;
-          this._rrweb = kk, this.it = mk, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
-            const kk = Date.now(),
-              mk = kk - this.ot;
-            mk > 0 ? (this.ct = Math.min(this.dt, this.ct + mk / 1e3 * this.ht), this.ot = kk) : this.ot = kk
-          }, this.ft = kk => {
-            if (!this.rt[kk]) {
-              var mk, Gk;
-              this.rt[kk] = !0;
-              const Qk = this.vt(kk);
-              null === (mk = (Gk = this.it).onBlockedNode) || void 0 === mk || mk.call(Gk, kk, Qk)
+      var RK = class {
+        constructor(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          var FV, kV, iV, lV;
+          this._rrweb = VV, this.it = GV, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
+            const VV = Date.now(),
+              GV = VV - this.ot;
+            GV > 0 ? (this.ct = Math.min(this.dt, this.ct + GV / 1e3 * this.ht), this.ot = VV) : this.ot = VV
+          }, this.ft = VV => {
+            if (!this.rt[VV]) {
+              var GV, FV;
+              this.rt[VV] = !0;
+              const kV = this.vt(VV);
+              null === (GV = (FV = this.it).onBlockedNode) || void 0 === GV || GV.call(FV, VV, kV)
             }
-          }, this.yt = kk => {
-            const mk = this.vt(kk);
-            if ("svg" !== (null == mk ? void 0 : mk.nodeName) && mk instanceof Element) {
-              const kk = mk.closest("svg");
-              if (kk) return [this._rrweb.mirror.getId(kk), kk]
+          }, this.yt = VV => {
+            const GV = this.vt(VV);
+            if ("svg" !== (null == GV ? void 0 : GV.nodeName) && GV instanceof Element) {
+              const VV = GV.closest("svg");
+              if (VV) return [this._rrweb.mirror.getId(VV), VV]
             }
-            return [kk, mk]
-          }, this.vt = kk => this._rrweb.mirror.hK(kk), this.bt = kk => {
-            var mk, Gk, Qk, hk, ck, xk, Hk, Jk;
-            return (null !== (mk = null === (Gk = kk.removes) || void 0 === Gk ? void 0 : Gk.length) && void 0 !== mk ? mk : 0) + (null !== (Qk = null === (hk = kk.attributes) || void 0 === hk ? void 0 : hk.length) && void 0 !== Qk ? Qk : 0) + (null !== (ck = null === (xk = kk.texts) || void 0 === xk ? void 0 : xk.length) && void 0 !== ck ? ck : 0) + (null !== (Hk = null === (Jk = kk.adds) || void 0 === Jk ? void 0 : Jk.length) && void 0 !== Hk ? Hk : 0)
-          }, this.throttleMutations = kk => {
-            if (3 !== kk.type || 0 !== kk.data.source) return kk;
-            const mk = kk.data,
-              Gk = this.bt(mk);
-            if (mk.attributes) {
-              const kk = mk.attributes.length;
-              mk.attributes = mk.attributes.filter((kk => {
-                const [mk] = this.yt(kk.id);
-                return !this.wt.consumeRateLimit(mk) && kk
+            return [VV, GV]
+          }, this.vt = VV => this._rrweb.mirror.QJ(VV), this.bt = VV => {
+            var GV, FV, kV, iV, lV, fV, KV, yV;
+            return (null !== (GV = null === (FV = VV.removes) || void 0 === FV ? void 0 : FV.length) && void 0 !== GV ? GV : 0) + (null !== (kV = null === (iV = VV.attributes) || void 0 === iV ? void 0 : iV.length) && void 0 !== kV ? kV : 0) + (null !== (lV = null === (fV = VV.texts) || void 0 === fV ? void 0 : fV.length) && void 0 !== lV ? lV : 0) + (null !== (KV = null === (yV = VV.adds) || void 0 === yV ? void 0 : yV.length) && void 0 !== KV ? KV : 0)
+          }, this.throttleMutations = VV => {
+            if (3 !== VV.type || 0 !== VV.data.source) return VV;
+            const GV = VV.data,
+              FV = this.bt(GV);
+            if (GV.attributes) {
+              const VV = GV.attributes.length;
+              GV.attributes = GV.attributes.filter((VV => {
+                const [GV] = this.yt(VV.id);
+                return !this.wt.consumeRateLimit(GV) && VV
               }));
-              const Gk = kk - mk.attributes.length;
-              var Qk, hk;
-              Gk > 0 && (null === (Qk = (hk = this.it).onDroppedAttributeMutations) || void 0 === Qk || Qk.call(hk, Gk))
+              const FV = VV - GV.attributes.length;
+              var kV, iV;
+              FV > 0 && (null === (kV = (iV = this.it).onDroppedAttributeMutations) || void 0 === kV || kV.call(iV, FV))
             }
-            const ck = this.bt(mk);
-            if (0 === ck && Gk !== ck) return;
-            if (this.kt) return kk;
+            const lV = this.bt(GV);
+            if (0 === lV && FV !== lV) return;
+            if (this.kt) return VV;
             this.ut();
-            const xk = Sx(kk);
-            var Hk, Jk;
-            return xk > this.ct ? (null === (Hk = (Jk = this.it).onDroppedOversizedMutation) || void 0 === Hk || Hk.call(Jk, xk), void this._t()) : (this.ct -= xk, kk)
+            const fV = Uf(VV);
+            var KV, yV;
+            return fV > this.ct ? (null === (KV = (yV = this.it).onDroppedOversizedMutation) || void 0 === KV || KV.call(yV, fV), void this._t()) : (this.ct -= fV, VV)
           }, this._t = () => {
             if (this.St) return;
-            const kk = Math.max(0, this.xt - (Date.now() - this.st));
+            const VV = Math.max(0, this.xt - (Date.now() - this.st));
             this.St = setTimeout((() => {
-              var kk, mk;
-              this.St = void 0, this.st = Date.now(), null === (kk = (mk = this.it).requestFullSnapshot) || void 0 === kk || kk.call(mk)
-            }), kk)
-          }, this.wt = new Ch({
-            bucketSize: null !== (Gk = this.it.bucketSize) && void 0 !== Gk ? Gk : 100,
-            refillRate: null !== (Qk = this.it.refillRate) && void 0 !== Qk ? Qk : 10,
+              var VV, GV;
+              this.St = void 0, this.st = Date.now(), null === (VV = (GV = this.it).requestFullSnapshot) || void 0 === VV || VV.call(GV)
+            }), VV)
+          }, this.wt = new oi({
+            bucketSize: null !== (FV = this.it.bucketSize) && void 0 !== FV ? FV : 100,
+            refillRate: null !== (kV = this.it.refillRate) && void 0 !== kV ? kV : 10,
             refillInterval: 1e3,
             I: this.ft,
-            A: Dh
-          }), this.dt = null !== (hk = this.it.bytesBucketSize) && void 0 !== hk ? hk : 0, this.ht = null !== (ck = this.it.bytesRefillRate) && void 0 !== ck ? ck : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
-          const xk = this.it.resyncIntervalMs;
-          this.xt = gh(xk) && Number.isFinite(xk) && xk > 0 ? xk : 3e5
+            A: Ci
+          }), this.dt = null !== (iV = this.it.bytesBucketSize) && void 0 !== iV ? iV : 0, this.ht = null !== (lV = this.it.bytesRefillRate) && void 0 !== lV ? lV : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
+          const fV = this.it.resyncIntervalMs;
+          this.xt = ei(fV) && Number.isFinite(fV) && fV > 0 ? fV : 3e5
         }
         reset() {
           this.rt = {}, this.St && (clearTimeout(this.St), this.St = void 0), this.st = Date.now()
@@ -6741,422 +6739,422 @@ export const modules = {
           this.wt.stop(), this.reset(), this.ct = this.dt, this.ot = Date.now(), this.st = -1 / 0
         }
       };
-      Math.trunc || (Math.trunc = function(kk) {
-        return 0 > kk ? Math.ceil(kk) : Math.floor(kk)
-      }), Number.isInteger || (Number.isInteger = function(kk) {
-        return gh(kk) && isFinite(kk) && Math.floor(kk) === kk
-      }), mh && !nh(mh.crypto) && crypto;
-      let nH = null;
-      const eH = {
+      Math.trunc || (Math.trunc = function(VV) {
+        return 0 > VV ? Math.ceil(VV) : Math.floor(VV)
+      }), Number.isInteger || (Number.isInteger = function(VV) {
+        return ei(VV) && isFinite(VV) && Math.floor(VV) === VV
+      }), Vi && !Mi(Vi.crypto) && crypto;
+      let eK = null;
+      const gK = {
         At() {
-          if (!Xh(nH)) return nH;
-          if (nH = !0, nh(mh)) nH = !1;
+          if (!ji(eK)) return eK;
+          if (eK = !0, Mi(Vi)) eK = !1;
           else try {
-            const kk = "__support__";
-            eH.$t(kk, "xyz"), '"xyz"' !== eH.Ot(kk) && (nH = !1), eH.Pt(kk)
-          } catch (kk) {
-            nH = !1
+            const VV = "__support__";
+            gK.$t(VV, "xyz"), '"xyz"' !== gK.Ot(VV) && (eK = !1), gK.Pt(VV)
+          } catch (VV) {
+            eK = !1
           }
-          return nH
+          return eK
         },
-        Lt(kk) {
-          Dh.error("sessionStorage error: ", kk)
+        Lt(VV) {
+          Ci.error("sessionStorage error: ", VV)
         },
-        Ot(kk) {
+        Ot(VV) {
           try {
-            return null == mh ? void 0 : mh.sessionStorage.getItem(kk)
-          } catch (kk) {
-            eH.Lt(kk)
+            return null == Vi ? void 0 : Vi.sessionStorage.getItem(VV)
+          } catch (VV) {
+            gK.Lt(VV)
           }
           return null
         },
-        Dt(kk) {
+        Dt(VV) {
           try {
-            return JSON.parse(eH.Ot(kk)) || null
-          } catch (kk) {}
+            return JSON.parse(gK.Ot(VV)) || null
+          } catch (VV) {}
           return null
         },
-        $t(kk, mk) {
+        $t(VV, GV) {
           try {
-            return null == mh || mh.sessionStorage.setItem(kk, JSON.stringify(mk)), !0
-          } catch (kk) {
-            eH.Lt(kk)
+            return null == Vi || Vi.sessionStorage.setItem(VV, JSON.stringify(GV)), !0
+          } catch (VV) {
+            gK.Lt(VV)
           }
           return !1
         },
-        Pt(kk) {
+        Pt(VV) {
           try {
-            null == mh || mh.sessionStorage.removeItem(kk)
-          } catch (kk) {
-            eH.Lt(kk)
+            null == Vi || Vi.sessionStorage.removeItem(VV)
+          } catch (VV) {
+            gK.Lt(VV)
           }
         }
       };
-      Sh.DEBUG = !1, Sh.LIB_VERSION = "1.438.7", Sh.LIB_NAME = "web";
-      var XH = Sh,
-        UH = class {
-          constructor(kk) {
-            if (!kk.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
-            this.Ft = kk.get_property.bind(kk), this.Nt = kk.persistence.set_property.bind(kk.persistence)
+      mi.DEBUG = !1, mi.LIB_VERSION = "1.438.7", mi.LIB_NAME = "web";
+      var YK = mi,
+        wK = class {
+          constructor(VV) {
+            if (!VV.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
+            this.Ft = VV.get_property.bind(VV), this.Nt = VV.persistence.set_property.bind(VV.persistence)
           }
-          trackSize(kk, mk) {
-            this.Nt(Ac, {
-              sessionId: kk,
-              size: this.currentTrackedSize(kk) + mk
+          trackSize(VV, GV) {
+            this.Nt(Nl, {
+              sessionId: VV,
+              size: this.currentTrackedSize(VV) + GV
             })
           }
-          currentTrackedSize(kk) {
-            const mk = this.Ft(Ac);
-            return Mh(Gk = mk) && eh(Gk.sessionId) && gh(Gk.size) && mk.sessionId === kk ? mk.size : 0;
-            var Gk
+          currentTrackedSize(VV) {
+            const GV = this.Ft(Nl);
+            return Xi(FV = GV) && Li(FV.sessionId) && ei(FV.size) && GV.sessionId === VV ? GV.size : 0;
+            var FV
           }
         };
 
-      function gH(kk, mk) {
-        return function(kk) {
-          let mk = 0;
-          for (let Gk = 0; kk.length > Gk; Gk++) mk = (mk << 5) - mk + kk.charCodeAt(Gk), mk |= 0;
-          return Math.abs(mk)
-        }(kk) % 100 < qh(100 * mk, 0, 100, Dh)
+      function oK(VV, GV) {
+        return function(VV) {
+          let GV = 0;
+          for (let FV = 0; VV.length > FV; FV++) GV = (GV << 5) - GV + VV.charCodeAt(FV), GV |= 0;
+          return Math.abs(GV)
+        }(VV) % 100 < wi(100 * GV, 0, 100, Ci)
       }
-      const lH = (kk, mk) => {
-          if (!(kk => {
+      const OK = (VV, GV) => {
+          if (!(VV => {
               try {
-                new RegExp(kk)
-              } catch (kk) {
+                new RegExp(VV)
+              } catch (VV) {
                 return !1
               }
               return !0
-            })(mk)) return !1;
+            })(GV)) return !1;
           try {
-            return new RegExp(mk).test(kk)
-          } catch (kk) {
+            return new RegExp(GV).test(VV)
+          } catch (VV) {
             return !1
           }
         },
-        pH = kk => kk.toLowerCase(),
-        qH = {
-          exact: (kk, mk) => mk.some((mk => kk.some((kk => mk === kk)))),
-          is_not: (kk, mk) => mk.every((mk => kk.every((kk => mk !== kk)))),
-          regex: (kk, mk) => mk.some((mk => kk.some((kk => lH(mk, kk))))),
-          not_regex: (kk, mk) => mk.every((mk => kk.every((kk => !lH(mk, kk))))),
-          icontains: (kk, mk) => mk.map(pH).some((mk => kk.map(pH).some((kk => mk.includes(kk))))),
-          not_icontains: (kk, mk) => mk.map(pH).every((mk => kk.map(pH).every((kk => !mk.includes(kk))))),
-          gt: (kk, mk) => mk.some((mk => {
-            const Gk = parseFloat(mk);
-            return !isNaN(Gk) && kk.some((kk => Gk > parseFloat(kk)))
+        tK = VV => VV.toLowerCase(),
+        qK = {
+          exact: (VV, GV) => GV.some((GV => VV.some((VV => GV === VV)))),
+          is_not: (VV, GV) => GV.every((GV => VV.every((VV => GV !== VV)))),
+          regex: (VV, GV) => GV.some((GV => VV.some((VV => OK(GV, VV))))),
+          not_regex: (VV, GV) => GV.every((GV => VV.every((VV => !OK(GV, VV))))),
+          icontains: (VV, GV) => GV.map(tK).some((GV => VV.map(tK).some((VV => GV.includes(VV))))),
+          not_icontains: (VV, GV) => GV.map(tK).every((GV => VV.map(tK).every((VV => !GV.includes(VV))))),
+          gt: (VV, GV) => GV.some((GV => {
+            const FV = parseFloat(GV);
+            return !isNaN(FV) && VV.some((VV => FV > parseFloat(VV)))
           })),
-          lt: (kk, mk) => mk.some((mk => {
-            const Gk = parseFloat(mk);
-            return !isNaN(Gk) && kk.some((kk => Gk < parseFloat(kk)))
+          lt: (VV, GV) => GV.some((GV => {
+            const FV = parseFloat(GV);
+            return !isNaN(FV) && VV.some((VV => FV < parseFloat(VV)))
           }))
         },
-        CH = new Set(["is_not", "not_icontains", "not_regex"]);
+        AK = new Set(["is_not", "not_icontains", "not_regex"]);
 
-      function oH(kk, mk, Gk) {
-        return !kk || 0 === kk.length || kk.every((kk => {
-          const Qk = "person" === kk.type ? Gk : mk,
-            hk = null == Qk ? void 0 : Qk[kk.key],
-            ck = kk.operator || "exact";
-          if (nh(hk) || Xh(hk)) return CH.has(ck);
-          const xk = qH[ck];
-          return !!xk && !nh(kk.value) && !Xh(kk.value) && xk(Zh(kk.value) ? kk.value.map(String) : [String(kk.value)], Zh(hk) ? hk.map(String) : [String(hk)])
+      function TK(VV, GV, FV) {
+        return !VV || 0 === VV.length || VV.every((VV => {
+          const kV = "person" === VV.type ? FV : GV,
+            iV = null == kV ? void 0 : kV[VV.key],
+            lV = VV.operator || "exact";
+          if (Mi(iV) || ji(iV)) return AK.has(lV);
+          const fV = qK[lV];
+          return !!fV && !Mi(VV.value) && !ji(VV.value) && fV(Ii(VV.value) ? VV.value.map(String) : [String(VV.value)], Ii(iV) ? iV.map(String) : [String(iV)])
         }))
       }
-      const RH = ah("[SessionRecording]");
+      const cK = Ui("[SessionRecording]");
 
-      function PH(kk, mk) {
-        return mk ? kk : "!" + kk
+      function pK(VV, GV) {
+        return GV ? VV : "!" + VV
       }
 
-      function LH(kk, mk) {
-        return kk === mk || kk !== "!" + mk && null
+      function aK(VV, GV) {
+        return VV === GV || VV !== "!" + GV && null
       }
-      var iH = class {
-          constructor(kk, mk, Gk, Qk, hk, ck, xk) {
-            this._instance = kk, this.Y = mk, this.tt = Gk, this.et = Qk, this.qt = hk, this.jt = ck, this.Bt = xk, this.zt = null, this.Ht = Ix
+      var BK = class {
+          constructor(VV, GV, FV, kV, iV, lV, fV) {
+            this._instance = VV, this.Y = GV, this.tt = FV, this.et = kV, this.qt = iV, this.jt = lV, this.Bt = fV, this.zt = null, this.Ht = mf
           }
-          onRemoteConfig(kk) {
-            this.zt = gh(kk.sampleRate) ? kk.sampleRate : null, "any" === kk.triggerMatchType ? (this.Ut = new lx([this.tt, this.Y]), this.Ht = ix) : (this.Ut = new px([this.tt, this.Y]), this.Ht = Ix), this._instance.register_for_session({
-              [sc]: kk.triggerMatchType
-            }), this.Y.onConfig(kk), this.tt.onConfig(kk), this.et.onConfig(kk, ((kk, mk) => {
+          onRemoteConfig(VV) {
+            this.zt = ei(VV.sampleRate) ? VV.sampleRate : null, "any" === VV.triggerMatchType ? (this.Ut = new of([this.tt, this.Y]), this.Ht = Bf) : (this.Ut = new Of([this.tt, this.Y]), this.Ht = mf), this._instance.register_for_session({
+              [Vf]: VV.triggerMatchType
+            }), this.Y.onConfig(VV), this.tt.onConfig(VV), this.et.onConfig(VV, ((VV, GV) => {
               this.qt("linked_flag_matched", {
-                flag: kk,
-                variant: mk
+                flag: VV,
+                variant: GV
               }), this.Bt()
             }))
           }
-          getStatus(kk) {
+          getStatus(VV) {
             return this.Ht({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: kk.isSampled,
-              rrwebError: kk.rrwebError,
-              urlTriggerMatching: kk.urlTriggerMatching,
-              eventTriggerMatching: kk.eventTriggerMatching,
-              linkedFlagMatching: kk.linkedFlagMatching,
-              sessionId: kk.sessionId
+              isSampled: VV.isSampled,
+              rrwebError: VV.rrwebError,
+              urlTriggerMatching: VV.urlTriggerMatching,
+              eventTriggerMatching: VV.eventTriggerMatching,
+              linkedFlagMatching: VV.linkedFlagMatching,
+              sessionId: VV.sessionId
             })
           }
-          getMinimumDuration(kk) {
-            const mk = this._instance.get_property("$session_recording_remote_config"),
-              Gk = null == mk ? void 0 : mk.minimumDurationMilliseconds;
-            return gh(Gk) ? Gk : null
+          getMinimumDuration(VV) {
+            const GV = this._instance.get_property("$session_recording_remote_config"),
+              FV = null == GV ? void 0 : GV.minimumDurationMilliseconds;
+            return ei(FV) ? FV : null
           }
-          checkUrlTriggers(kk, mk, Gk, Qk) {
-            this.Y.checkUrlTriggerConditions(mk, Gk, Qk, kk)
+          checkUrlTriggers(VV, GV, FV, kV) {
+            this.Y.checkUrlTriggerConditions(GV, FV, kV, VV)
           }
-          setupEventTriggerListeners(kk, mk, Gk) {
-            if (0 !== this.tt.K.length && Uh(this.Wt)) return this.Wt = kk((kk => {
+          setupEventTriggerListeners(VV, GV, FV) {
+            if (0 !== this.tt.K.length && Ri(this.Wt)) return this.Wt = VV((VV => {
               try {
-                this.tt.checkEventTriggerConditions(kk.event, Gk, mk)
-              } catch (kk) {
-                RH.error("Could not activate event trigger", kk)
+                this.tt.checkEventTriggerConditions(VV.event, FV, GV)
+              } catch (VV) {
+                cK.error("Could not activate event trigger", VV)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(kk) {
-            var mk;
-            const Gk = this.zt;
-            var Qk, hk;
-            if (!gh(Gk)) return null === (Qk = this._instance.persistence) || void 0 === Qk || Qk.unregister("$session_is_sampled"), void(null === (hk = this._instance.persistence) || void 0 === hk || hk.unregister("$replay_sample_rate"));
-            const ck = this._instance.get_property(Bc),
-              xk = this._instance.get_property("$replay_sample_rate"),
-              Hk = LH(ck, kk),
-              Jk = gh(xk) && xk !== Gk,
-              dk = nh(xk) && ck === kk,
-              Zk = Jk || dk || !lh(Hk),
-              jk = Zk ? gH(kk, Gk) : Hk;
-            Zk && (jk ? this.qt("sampled") : RH.warn(`Sample rate (${Gk}) has determined that this sessionId (${kk}) will not be sent to the server.`)), null === (mk = this._instance.persistence) || void 0 === mk || mk.register({
-              $session_is_sampled: PH(kk, jk),
-              $replay_sample_rate: Xh(xk) && ck === kk ? null : Gk
+          makeSamplingDecisions(VV) {
+            var GV;
+            const FV = this.zt;
+            var kV, iV;
+            if (!ei(FV)) return null === (kV = this._instance.persistence) || void 0 === kV || kV.unregister("$session_is_sampled"), void(null === (iV = this._instance.persistence) || void 0 === iV || iV.unregister("$replay_sample_rate"));
+            const lV = this._instance.get_property(Pl),
+              fV = this._instance.get_property("$replay_sample_rate"),
+              KV = aK(lV, VV),
+              yV = ei(fV) && fV !== FV,
+              IV = Mi(fV) && lV === VV,
+              dV = yV || IV || !gi(KV),
+              XV = dV ? oK(VV, FV) : KV;
+            dV && (XV ? this.qt("sampled") : cK.warn(`Sample rate (${FV}) has determined that this sessionId (${VV}) will not be sent to the server.`)), null === (GV = this._instance.persistence) || void 0 === GV || GV.register({
+              $session_is_sampled: pK(VV, XV),
+              $replay_sample_rate: ji(fV) && lV === VV ? null : FV
             })
           }
-          ensureSamplingDecision(kk) {
-            if (!gh(this.zt)) return;
-            const mk = this._instance.get_property(Bc);
-            lh(LH(mk, kk)) || this.makeSamplingDecisions(kk)
+          ensureSamplingDecision(VV) {
+            if (!ei(this.zt)) return;
+            const GV = this._instance.get_property(Pl);
+            gi(aK(GV, VV)) || this.makeSamplingDecisions(VV)
           }
           onFlushComplete() {}
           clearConditionalRecordingPersistence() {
-            var kk, mk, Gk, Qk, hk;
-            null === (kk = this._instance.persistence) || void 0 === kk || kk.unregister("$session_recording_event_trigger_activated_session"), null === (mk = this._instance.persistence) || void 0 === mk || mk.unregister("$session_recording_url_trigger_activated_session"), null === (Gk = this._instance.persistence) || void 0 === Gk || Gk.unregister("$session_is_sampled"), null === (Qk = this._instance.persistence) || void 0 === Qk || Qk.unregister("$replay_sample_rate"), null === (hk = this._instance.persistence) || void 0 === hk || hk.unregister("$session_past_minimum_duration")
+            var VV, GV, FV, kV, iV;
+            null === (VV = this._instance.persistence) || void 0 === VV || VV.unregister("$session_recording_event_trigger_activated_session"), null === (GV = this._instance.persistence) || void 0 === GV || GV.unregister("$session_recording_url_trigger_activated_session"), null === (FV = this._instance.persistence) || void 0 === FV || FV.unregister("$session_is_sampled"), null === (kV = this._instance.persistence) || void 0 === kV || kV.unregister("$replay_sample_rate"), null === (iV = this._instance.persistence) || void 0 === iV || iV.unregister("$session_past_minimum_duration")
           }
-          updateActiveTriggers(kk) {}
-          hasPendingTriggers(kk) {
-            var mk;
-            return (null === (mk = this.Ut) || void 0 === mk ? void 0 : mk.triggerStatus(kk)) === Mx
+          updateActiveTriggers(VV) {}
+          hasPendingTriggers(VV) {
+            var GV;
+            return (null === (GV = this.Ut) || void 0 === GV ? void 0 : GV.triggerStatus(VV)) === jf
           }
-          getPendingTriggerConditions(kk) {
+          getPendingTriggerConditions(VV) {
             return [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(kk)
+              status: this.Y.triggerStatusNoSideEffects(VV)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(kk)
+              status: this.tt.triggerStatusNoSideEffects(VV)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((kk => {
+            }].filter((VV => {
               let {
-                status: mk
-              } = kk;
-              return mk === Mx
-            })).map((kk => {
+                status: GV
+              } = VV;
+              return GV === jf
+            })).map((VV => {
               let {
-                label: mk
-              } = kk;
-              return mk
+                label: GV
+              } = VV;
+              return GV
             }))
           }
           stop() {
-            var kk;
-            null === (kk = this.Wt) || void 0 === kk || kk.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
+            var VV;
+            null === (VV = this.Wt) || void 0 === VV || VV.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
           }
         },
-        IH = class {
-          constructor(kk, mk, Gk, Qk, hk) {
-            this._instance = kk, this.Y = mk, this.qt = Gk, this.Vt = Qk, this.Bt = hk, this.Gt = [], this.Qt = new Map, this.Zt = !1
+        mK = class {
+          constructor(VV, GV, FV, kV, iV) {
+            this._instance = VV, this.Y = GV, this.qt = FV, this.Vt = kV, this.Bt = iV, this.Gt = [], this.Qt = new Map, this.Zt = !1
           }
-          onRemoteConfig(kk) {
-            kk.triggerGroups && 0 !== kk.triggerGroups.length ? (this.Jt(kk.triggerGroups), this._instance.register_for_session({
-              [sc]: "v2_trigger_groups",
-              [kx]: kk.triggerGroups.length
-            }), this.Y.onConfig(kk)) : RH.warn("[V2Strategy] No trigger groups configured")
+          onRemoteConfig(VV) {
+            VV.triggerGroups && 0 !== VV.triggerGroups.length ? (this.Jt(VV.triggerGroups), this._instance.register_for_session({
+              [Vf]: "v2_trigger_groups",
+              [Gf]: VV.triggerGroups.length
+            }), this.Y.onConfig(VV)) : cK.warn("[V2Strategy] No trigger groups configured")
           }
-          getStatus(kk) {
-            return function(kk) {
-              if (kk.rrwebError) return Zx;
-              if (!kk.receivedFlags) return Jx;
-              if (!kk.isRecordingEnabled) return cx;
-              if (kk.urlTriggerMatching.urlBlocked) return dx;
-              const mk = kk.triggerGroupMatchers,
-                Gk = kk.triggerGroupSamplingResults;
-              if (0 === mk.length) return cx;
-              let Qk = !1,
-                hk = !1;
-              for (const ck of mk) {
-                const mk = ck.triggerStatus(kk.sessionId);
-                if ("trigger_activated" === mk) {
-                  const kk = ck.group.id,
-                    mk = Gk.get(kk);
-                  nh(mk) ? Dh.warn("[V2 Triggers] Group activated but no sampling decision found", {
-                    groupId: kk
-                  }) : !0 === mk && (hk = !0)
-                } else "trigger_pending" === mk && (Qk = !0)
+          getStatus(VV) {
+            return function(VV) {
+              if (VV.rrwebError) return Mf;
+              if (!VV.receivedFlags) return df;
+              if (!VV.isRecordingEnabled) return Kf;
+              if (VV.urlTriggerMatching.urlBlocked) return Xf;
+              const GV = VV.triggerGroupMatchers,
+                FV = VV.triggerGroupSamplingResults;
+              if (0 === GV.length) return Kf;
+              let kV = !1,
+                iV = !1;
+              for (const lV of GV) {
+                const GV = lV.triggerStatus(VV.sessionId);
+                if ("trigger_activated" === GV) {
+                  const VV = lV.group.id,
+                    GV = FV.get(VV);
+                  Mi(GV) ? Ci.warn("[V2 Triggers] Group activated but no sampling decision found", {
+                    groupId: VV
+                  }) : !0 === GV && (iV = !0)
+                } else "trigger_pending" === GV && (kV = !0)
               }
-              return hk ? xx : Qk ? Jx : cx
+              return iV ? yf : kV ? df : Kf
             }({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: kk.isSampled,
-              rrwebError: kk.rrwebError,
-              urlTriggerMatching: kk.urlTriggerMatching,
-              eventTriggerMatching: kk.eventTriggerMatching,
-              linkedFlagMatching: kk.linkedFlagMatching,
-              sessionId: kk.sessionId,
+              isSampled: VV.isSampled,
+              rrwebError: VV.rrwebError,
+              urlTriggerMatching: VV.urlTriggerMatching,
+              eventTriggerMatching: VV.eventTriggerMatching,
+              linkedFlagMatching: VV.linkedFlagMatching,
+              sessionId: VV.sessionId,
               triggerGroupMatchers: this.Gt,
               triggerGroupSamplingResults: this.Qt,
-              minimumDuration: this.getMinimumDuration(kk.sessionId)
+              minimumDuration: this.getMinimumDuration(VV.sessionId)
             })
           }
-          getMinimumDuration(kk) {
-            let mk = null;
-            for (const Gk of this.Gt)
-              if ("trigger_activated" === Gk.triggerStatus(kk)) {
-                const kk = Gk.group.minDurationMs;
-                gh(kk) && (Xh(mk) || mk > kk) && (mk = kk)
-              } return mk
+          getMinimumDuration(VV) {
+            let GV = null;
+            for (const FV of this.Gt)
+              if ("trigger_activated" === FV.triggerStatus(VV)) {
+                const VV = FV.group.minDurationMs;
+                ei(VV) && (ji(GV) || GV > VV) && (GV = VV)
+              } return GV
           }
-          checkUrlTriggers(kk, mk, Gk, Qk) {
-            this.Y.checkUrlBlocklist(mk, Gk);
-            for (const hk of this.Gt) hk.checkUrlTriggerConditions(mk, Gk, (mk => {
-              this.Kt(hk, void 0) && (hk.activateTrigger(mk, kk), this.updateActiveTriggers(kk), this.Bt(mk))
-            }), kk)
+          checkUrlTriggers(VV, GV, FV, kV) {
+            this.Y.checkUrlBlocklist(GV, FV);
+            for (const iV of this.Gt) iV.checkUrlTriggerConditions(GV, FV, (GV => {
+              this.Kt(iV, void 0) && (iV.activateTrigger(GV, VV), this.updateActiveTriggers(VV), this.Bt(GV))
+            }), VV)
           }
-          setupEventTriggerListeners(kk, mk, Gk) {
-            return this.Wt = kk((kk => {
-              var Gk;
-              if (this.Zt) return RH.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (Gk = this.Wt) || void 0 === Gk || Gk.call(this), void(this.Wt = void 0);
+          setupEventTriggerListeners(VV, GV, FV) {
+            return this.Wt = VV((VV => {
+              var FV;
+              if (this.Zt) return cK.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (FV = this.Wt) || void 0 === FV || FV.call(this), void(this.Wt = void 0);
               try {
-                for (const Gk of this.Gt) Gk.checkEventTriggerConditions(kk.event, (Qk => {
-                  if (!this.Kt(Gk, kk.properties)) return;
-                  const hk = (Gk.group.conditions.events || []).filter((mk => mk.name === kk.event)),
-                    ck = this._instance.get_property(Wh);
-                  hk.some((mk => !mk.properties || 0 === mk.properties.length || oH(mk.properties, kk.properties, ck))) && (Gk.activateTrigger(Qk, mk), this.updateActiveTriggers(mk), this.Bt(Qk))
-                }), mk)
-              } catch (kk) {
-                RH.error("Could not activate event trigger for trigger groups", kk)
+                for (const FV of this.Gt) FV.checkEventTriggerConditions(VV.event, (kV => {
+                  if (!this.Kt(FV, VV.properties)) return;
+                  const iV = (FV.group.conditions.events || []).filter((GV => GV.name === VV.event)),
+                    lV = this._instance.get_property(Hi);
+                  iV.some((GV => !GV.properties || 0 === GV.properties.length || TK(GV.properties, VV.properties, lV))) && (FV.activateTrigger(kV, GV), this.updateActiveTriggers(GV), this.Bt(kV))
+                }), GV)
+              } catch (VV) {
+                cK.error("Could not activate event trigger for trigger groups", VV)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(kk) {
-            for (const Gk of this.Gt) {
-              var mk;
-              const Qk = Gk.group,
-                hk = Qk.id,
-                ck = Qk.sampleRate,
-                xk = "$posthog_sr_group_sampling_" + hk,
-                Hk = this._instance.get_property(xk);
-              let Jk = null,
-                dk = !1,
-                Zk = !1,
-                jk = !1;
-              if (Mh(Hk)) {
-                const mk = Hk.sessionId,
-                  Gk = Hk.sampleRate,
-                  Qk = Hk.sampled;
-                dk = "string" == typeof mk && mk !== kk, Zk = gh(Gk) && Gk !== ck, Jk = mk === kk && gh(Gk) && Gk === ck && lh(Qk) ? Qk : null
-              } else Jk = Hk === kk || null, dk = "string" == typeof Hk && Hk !== kk, jk = Hk === kk;
-              const Mk = dk || Zk || jk || !lh(Jk),
-                nk = Mk ? gH(kk + hk, ck) : Jk;
-              Mk && this.Vt("triggerGroupSamplingDecisionMade", {
-                group_id: hk,
-                group_name: Qk.name,
-                sampleRate: ck,
-                isSampled: nk
-              }), this.Qt.set(hk, nk), null === (mk = this._instance.persistence) || void 0 === mk || mk.register({
-                [xk]: {
-                  sessionId: kk,
-                  sampleRate: ck,
-                  sampled: nk
+          makeSamplingDecisions(VV) {
+            for (const FV of this.Gt) {
+              var GV;
+              const kV = FV.group,
+                iV = kV.id,
+                lV = kV.sampleRate,
+                fV = "$posthog_sr_group_sampling_" + iV,
+                KV = this._instance.get_property(fV);
+              let yV = null,
+                IV = !1,
+                dV = !1,
+                XV = !1;
+              if (Xi(KV)) {
+                const GV = KV.sessionId,
+                  FV = KV.sampleRate,
+                  kV = KV.sampled;
+                IV = "string" == typeof GV && GV !== VV, dV = ei(FV) && FV !== lV, yV = GV === VV && ei(FV) && FV === lV && gi(kV) ? kV : null
+              } else yV = KV === VV || null, IV = "string" == typeof KV && KV !== VV, XV = KV === VV;
+              const MV = IV || dV || XV || !gi(yV),
+                LV = MV ? oK(VV + iV, lV) : yV;
+              MV && this.Vt("triggerGroupSamplingDecisionMade", {
+                group_id: iV,
+                group_name: kV.name,
+                sampleRate: lV,
+                isSampled: LV
+              }), this.Qt.set(iV, LV), null === (GV = this._instance.persistence) || void 0 === GV || GV.register({
+                [fV]: {
+                  sessionId: VV,
+                  sampleRate: lV,
+                  sampled: LV
                 }
               })
             }
-            this.updateActiveTriggers(kk)
+            this.updateActiveTriggers(VV)
           }
-          ensureSamplingDecision(kk) {}
+          ensureSamplingDecision(VV) {}
           onFlushComplete() {
             this.Zt = !0
           }
           clearConditionalRecordingPersistence() {
-            var kk, mk, Gk;
-            null === (kk = this._instance.persistence) || void 0 === kk || kk.unregister("$session_is_sampled"), null === (mk = this._instance.persistence) || void 0 === mk || mk.unregister("$replay_sample_rate"), null === (Gk = this._instance.persistence) || void 0 === Gk || Gk.unregister("$session_past_minimum_duration");
-            for (const xk of this.Gt) {
-              var Qk, hk, ck;
-              const kk = xk.group.id;
-              null === (Qk = this._instance.persistence) || void 0 === Qk || Qk.unregister("$posthog_sr_group_event_trigger_" + kk), null === (hk = this._instance.persistence) || void 0 === hk || hk.unregister("$posthog_sr_group_url_trigger_" + kk), null === (ck = this._instance.persistence) || void 0 === ck || ck.unregister("$posthog_sr_group_sampling_" + kk)
+            var VV, GV, FV;
+            null === (VV = this._instance.persistence) || void 0 === VV || VV.unregister("$session_is_sampled"), null === (GV = this._instance.persistence) || void 0 === GV || GV.unregister("$replay_sample_rate"), null === (FV = this._instance.persistence) || void 0 === FV || FV.unregister("$session_past_minimum_duration");
+            for (const fV of this.Gt) {
+              var kV, iV, lV;
+              const VV = fV.group.id;
+              null === (kV = this._instance.persistence) || void 0 === kV || kV.unregister("$posthog_sr_group_event_trigger_" + VV), null === (iV = this._instance.persistence) || void 0 === iV || iV.unregister("$posthog_sr_group_url_trigger_" + VV), null === (lV = this._instance.persistence) || void 0 === lV || lV.unregister("$posthog_sr_group_sampling_" + VV)
             }
           }
-          updateActiveTriggers(kk) {
-            const mk = [];
-            for (const Gk of this.Gt) {
-              const Qk = Gk.group,
-                hk = Qk.id,
-                ck = "trigger_activated" === Gk.triggerStatus(kk),
-                xk = !0 === this.Qt.get(hk);
-              ck && mk.push({
-                id: hk,
-                name: Qk.name,
+          updateActiveTriggers(VV) {
+            const GV = [];
+            for (const FV of this.Gt) {
+              const kV = FV.group,
+                iV = kV.id,
+                lV = "trigger_activated" === FV.triggerStatus(VV),
+                fV = !0 === this.Qt.get(iV);
+              lV && GV.push({
+                id: iV,
+                name: kV.name,
                 matched: !0,
-                sampled: xk
+                sampled: fV
               })
             }
             this._instance.register_for_session({
-              [fc]: mk
+              [hl]: GV
             })
           }
-          hasPendingTriggers(kk) {
-            for (const mk of this.Gt)
-              if ("trigger_pending" === mk.triggerStatus(kk)) return !0;
+          hasPendingTriggers(VV) {
+            for (const GV of this.Gt)
+              if ("trigger_pending" === GV.triggerStatus(VV)) return !0;
             return !1
           }
-          getPendingTriggerConditions(kk) {
-            return this.Gt.flatMap((mk => "trigger_pending" !== mk.triggerStatusNoSideEffects(kk) ? [] : mk.getPendingTriggerConditions(kk).map((kk => `trigger group "${mk.group.name}": ${kk}`))))
+          getPendingTriggerConditions(VV) {
+            return this.Gt.flatMap((GV => "trigger_pending" !== GV.triggerStatusNoSideEffects(VV) ? [] : GV.getPendingTriggerConditions(VV).map((VV => `trigger group "${GV.group.name}": ${VV}`))))
           }
           stop() {
-            var kk;
-            null === (kk = this.Wt) || void 0 === kk || kk.call(this), this.Wt = void 0, this.Gt.forEach((kk => kk.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
+            var VV;
+            null === (VV = this.Wt) || void 0 === VV || VV.call(this), this.Wt = void 0, this.Gt.forEach((VV => VV.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
           }
-          Kt(kk, mk) {
-            const Gk = kk.group.conditions.properties;
-            return !Gk || 0 === Gk.length || oH(Gk, mk, this._instance.get_property(Wh))
+          Kt(VV, GV) {
+            const FV = VV.group.conditions.properties;
+            return !FV || 0 === FV.length || TK(FV, GV, this._instance.get_property(Hi))
           }
-          Jt(kk) {
-            this.Gt.forEach((kk => kk.stop())), this.Gt = [], this.Qt.clear();
-            for (const mk of kk) {
-              const kk = new Lx(this._instance, mk, ((kk, Gk) => {
+          Jt(VV) {
+            this.Gt.forEach((VV => VV.stop())), this.Gt = [], this.Qt.clear();
+            for (const GV of VV) {
+              const VV = new af(this._instance, GV, ((VV, FV) => {
                 this.qt("linked_flag_matched", {
-                  flag: kk,
-                  variant: Gk,
-                  group_id: mk.id,
-                  group_name: mk.name
+                  flag: VV,
+                  variant: FV,
+                  group_id: GV.id,
+                  group_name: GV.name
                 }), this.Bt()
               }));
-              this.Gt.push(kk)
+              this.Gt.push(VV)
             }
           }
         };
-      const TH = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
-        vH = 1e5,
-        SH = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
-        uH = [],
-        DH = () => !1,
-        aH = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
-        wH = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
-        EH = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
-        YH = "Accommodation AdministrativeArea Country Place State".split(" "),
-        OH = {
+      const DK = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
+        CK = 1e5,
+        UK = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
+        JK = [],
+        EK = () => !1,
+        uK = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
+        rK = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
+        ZK = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
+        WK = "Accommodation AdministrativeArea Country Place State".split(" "),
+        vK = {
           AggregateOffer: {
             offers: ["Offer"]
           },
@@ -7177,8 +7175,8 @@ export const modules = {
             educationalUse: !0,
             interactivityType: !0,
             aggregateRating: ["AggregateRating"],
-            potentialAction: wH,
-            publisher: EH
+            potentialAction: rK,
+            publisher: ZK
           },
           Event: {
             startDate: !0,
@@ -7191,10 +7189,10 @@ export const modules = {
             itemListElement: ["ListItem"]
           },
           ListItem: {
-            item: uH
+            item: JK
           },
           Offer: {
-            seller: EH
+            seller: ZK
           },
           Organization: {
             name: !0,
@@ -7228,7 +7226,7 @@ export const modules = {
             productionDate: !0,
             releaseDate: !0,
             brand: ["Brand", "Organization"],
-            manufacturer: EH,
+            manufacturer: ZK,
             offers: ["Offer", "AggregateOffer"],
             aggregateRating: ["AggregateRating"]
           },
@@ -7236,416 +7234,416 @@ export const modules = {
             name: !0,
             serviceType: !0,
             category: !0,
-            provider: EH,
-            areaServed: YH,
+            provider: ZK,
+            areaServed: WK,
             offers: ["AggregateOffer", "Offer"],
             aggregateRating: ["AggregateRating"]
           },
           OfferCatalog: {
             name: !0,
-            itemListElement: uH
+            itemListElement: JK
           }
         },
-        KH = [
-          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), OH.CreativeWork],
-          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), OH.Event],
-          [EH, OH.Organization],
-          [YH, OH.Place],
-          ["Car IndividualProduct ProductGroup ProductModel".split(" "), OH.Product]
+        SK = [
+          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), vK.CreativeWork],
+          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), vK.Event],
+          [ZK, vK.Organization],
+          [WK, vK.Place],
+          ["Car IndividualProduct ProductGroup ProductModel".split(" "), vK.Product]
         ];
 
-      function bH(kk, mk) {
-        return Jh.call(kk, mk) ? kk[mk] : void 0
+      function PK(VV, GV) {
+        return Ki.call(VV, GV) ? VV[GV] : void 0
       }
 
-      function tH(kk) {
-        const mk = typeof kk;
-        return Xh(kk) || "string" === mk || "number" === mk || "boolean" === mk
+      function HK(VV) {
+        const GV = typeof VV;
+        return ji(VV) || "string" === GV || "number" === GV || "boolean" === GV
       }
 
-      function BH(kk, mk) {
-        return mk && function(kk) {
-          return eh(kk) && /^(https?:\/\/|\/|\.\.?\/)/i.test(kk.trim())
-        }(kk) ? mk(kk.trim()) || void 0 : kk
+      function nK(VV, GV) {
+        return GV && function(VV) {
+          return Li(VV) && /^(https?:\/\/|\/|\.\.?\/)/i.test(VV.trim())
+        }(VV) ? GV(VV.trim()) || void 0 : VV
       }
 
-      function NH(kk, mk) {
-        return Zh(kk) && kk.every(tH) ? kk.map((kk => BH(kk, mk))).filter((kk => !nh(kk))) : tH(kk) ? BH(kk, mk) : void 0
+      function xK(VV, GV) {
+        return Ii(VV) && VV.every(HK) ? VV.map((VV => nK(VV, GV))).filter((VV => !Mi(VV))) : HK(VV) ? nK(VV, GV) : void 0
       }
 
-      function WH(kk, mk) {
-        if ("string" != typeof kk) return;
-        const Gk = kk.trim(),
-          Qk = Gk.indexOf("#"),
-          hk = 0 > Qk ? Gk : Gk.slice(Qk + 1);
-        if (hk && !(0 > Qk && (/^[a-z][a-z\d+.-]*:/i.test(Gk) || Gk.includes("/") || Gk.includes("?")))) try {
-          return mk(hk) ? hk : void 0
-        } catch (kk) {
+      function sK(VV, GV) {
+        if ("string" != typeof VV) return;
+        const FV = VV.trim(),
+          kV = FV.indexOf("#"),
+          iV = 0 > kV ? FV : FV.slice(kV + 1);
+        if (iV && !(0 > kV && (/^[a-z][a-z\d+.-]*:/i.test(FV) || FV.includes("/") || FV.includes("?")))) try {
+          return GV(iV) ? iV : void 0
+        } catch (VV) {
           return
         }
       }
 
-      function VH(kk) {
-        if (Jh.call(OH, kk)) return OH[kk];
-        for (const [mk, Gk] of KH)
-          if (mk.includes(kk)) return Gk
+      function NK(VV) {
+        if (Ki.call(vK, VV)) return vK[VV];
+        for (const [GV, FV] of SK)
+          if (GV.includes(VV)) return FV
       }
 
-      function zH(kk, mk, Gk) {
-        Object.defineProperty(kk, mk, {
+      function zK(VV, GV, FV) {
+        Object.defineProperty(VV, GV, {
           configurable: !0,
           enumerable: !0,
-          value: Gk,
+          value: FV,
           writable: !0
         })
       }
 
-      function AH(kk, mk, Gk, Qk) {
-        if (Zh(kk)) {
-          const hk = kk.map((kk => AH(kk, mk, Gk, Qk))).filter((kk => !nh(kk)));
-          return hk.length ? hk : void 0
+      function bK(VV, GV, FV, kV) {
+        if (Ii(VV)) {
+          const iV = VV.map((VV => bK(VV, GV, FV, kV))).filter((VV => !Mi(VV)));
+          return iV.length ? iV : void 0
         }
-        return yH(kk, mk, Gk, Qk) || void 0
+        return hK(VV, GV, FV, kV) || void 0
       }
 
-      function yH(kk, mk, Gk, Qk) {
-        if (!Mh(kk) || ! function(kk) {
-            return kk.remainingNodes ? (kk.remainingNodes--, !0) : (kk.exceeded = !0, !1)
-          }(Gk)) return null;
-        const hk = bH(kk, "@type"),
-          ck = function(kk) {
-            const mk = new Set,
-              Gk = "string" == typeof kk ? [kk] : Zh(kk) ? kk : [],
-              Qk = [];
-            for (const hk of Gk) {
-              if ("string" != typeof hk) continue;
-              const kk = hk.replace(/^https?:\/\/schema\.org\//, "");
-              if (100 >= kk.length && SH.test(kk) && !mk.has(kk) && (mk.add(kk), Qk.push(kk), 20 === Qk.length)) break
+      function hK(VV, GV, FV, kV) {
+        if (!Xi(VV) || ! function(VV) {
+            return VV.remainingNodes ? (VV.remainingNodes--, !0) : (VV.exceeded = !0, !1)
+          }(FV)) return null;
+        const iV = PK(VV, "@type"),
+          lV = function(VV) {
+            const GV = new Set,
+              FV = "string" == typeof VV ? [VV] : Ii(VV) ? VV : [],
+              kV = [];
+            for (const iV of FV) {
+              if ("string" != typeof iV) continue;
+              const VV = iV.replace(/^https?:\/\/schema\.org\//, "");
+              if (100 >= VV.length && UK.test(VV) && !GV.has(VV) && (GV.add(VV), kV.push(VV), 20 === kV.length)) break
             }
-            return Qk
-          }(hk),
-          xk = ck.filter((kk => !!VH(kk) && (!Qk || !Qk.length || Qk.includes(kk)))),
-          Hk = {};
-        for (const dk of aH) {
-          const Qk = "@type" === dk ? ck.length ? "string" == typeof hk ? ck[0] : ck : void 0 : "@id" === dk ? WH(bH(kk, dk), mk) : NH(bH(kk, dk), Gk.maskUrl);
-          nh(Qk) || zH(Hk, dk, Qk)
+            return kV
+          }(iV),
+          fV = lV.filter((VV => !!NK(VV) && (!kV || !kV.length || kV.includes(VV)))),
+          KV = {};
+        for (const IV of uK) {
+          const kV = "@type" === IV ? lV.length ? "string" == typeof iV ? lV[0] : lV : void 0 : "@id" === IV ? sK(PK(VV, IV), GV) : xK(PK(VV, IV), FV.maskUrl);
+          Mi(kV) || zK(KV, IV, kV)
         }
-        for (const dk of xk) {
-          const Qk = VH(dk);
-          for (const hk of Object.keys(Qk)) {
-            const ck = bH(kk, hk),
-              xk = Qk[hk];
-            if (!0 === xk) {
-              const kk = NH(ck, Gk.maskUrl);
-              nh(kk) || zH(Hk, hk, kk)
+        for (const IV of fV) {
+          const kV = NK(IV);
+          for (const iV of Object.keys(kV)) {
+            const lV = PK(VV, iV),
+              fV = kV[iV];
+            if (!0 === fV) {
+              const VV = xK(lV, FV.maskUrl);
+              Mi(VV) || zK(KV, iV, VV)
             } else {
-              const kk = AH(ck, mk, Gk, xk);
-              nh(kk) || zH(Hk, hk, kk)
+              const VV = bK(lV, GV, FV, fV);
+              Mi(VV) || zK(KV, iV, VV)
             }
           }
         }
-        const Jk = AH(bH(kk, "@graph"), mk, Gk);
-        return nh(Jk) || zH(Hk, "@graph", Jk), Object.keys(Hk).length ? Hk : null
+        const yV = bK(PK(VV, "@graph"), GV, FV);
+        return Mi(yV) || zK(KV, "@graph", yV), Object.keys(KV).length ? KV : null
       }
 
-      function FH(kk, mk, Gk) {
-        if (!Mh(kk)) return null;
-        const hk = bH(kk, "@context");
-        if ("string" != typeof hk || !/^https?:\/\/schema\.org\/?$/.test(hk)) return null;
-        const ck = yH(kk, mk, Gk);
-        return ck ? Qk({
+      function QK(VV, GV, FV) {
+        if (!Xi(VV)) return null;
+        const iV = PK(VV, "@context");
+        if ("string" != typeof iV || !/^https?:\/\/schema\.org\/?$/.test(iV)) return null;
+        const lV = hK(VV, GV, FV);
+        return lV ? kV({
           "@context": "https://schema.org"
-        }, ck) : null
+        }, lV) : null
       }
 
-      function fH(kk) {
-        var mk;
-        return "SCRIPT" === kk.nodeName && "application/ld+json" === (null === (mk = kk.getAttribute("type")) || void 0 === mk ? void 0 : mk.trim().toLowerCase())
+      function Vy(VV) {
+        var GV;
+        return "SCRIPT" === VV.nodeName && "application/ld+json" === (null === (GV = VV.getAttribute("type")) || void 0 === GV ? void 0 : GV.trim().toLowerCase())
       }
 
-      function rH(kk, mk, Gk) {
-        if ("string" == typeof mk ? kk.classList.contains(mk) : mk && Array.from(kk.classList).some((kk => (mk.lastIndex = 0, mk.test(kk))))) return !0;
+      function Gy(VV, GV, FV) {
+        if ("string" == typeof GV ? VV.classList.contains(GV) : GV && Array.from(VV.classList).some((VV => (GV.lastIndex = 0, GV.test(VV))))) return !0;
         try {
-          return !!Gk && kk.matches(Gk)
-        } catch (kk) {
+          return !!FV && VV.matches(FV)
+        } catch (VV) {
           return !1
         }
       }
 
-      function sH(kk, mk, Gk) {
-        for (let Qk = kk; Qk;) {
-          if (rH(Qk, mk, Gk)) return !0;
-          const kk = Qk.parentNode;
-          Qk = Qk.parentElement || (kk && kk.nodeType === kk.DOCUMENT_FRAGMENT_NODE ? kk.host : null)
+      function Fy(VV, GV, FV) {
+        for (let kV = VV; kV;) {
+          if (Gy(kV, GV, FV)) return !0;
+          const VV = kV.parentNode;
+          kV = kV.parentElement || (VV && VV.nodeType === VV.DOCUMENT_FRAGMENT_NODE ? VV.host : null)
         }
         return !1
       }
 
-      function kJ(kk) {
-        return fH(kk) ? [kk] : kk.nodeType !== kk.ELEMENT_NODE ? [] : Array.from(kk.querySelectorAll("script")).filter(fH)
+      function ky(VV) {
+        return Vy(VV) ? [VV] : VV.nodeType !== VV.ELEMENT_NODE ? [] : Array.from(VV.querySelectorAll("script")).filter(Vy)
       }
 
-      function mJ(kk) {
-        return Mh(kk) ? kk.network_timing : kk
+      function iy(VV) {
+        return Xi(VV) ? VV.network_timing : VV
       }
-      const GJ = ah("[SessionRecording]"),
-        QJ = [1, 2, 3, 4, 5, 6, 7, 12],
-        hJ = kk => ({
-          rrwebMethod: kk,
+      const ly = Ui("[SessionRecording]"),
+        fy = [1, 2, 3, 4, 5, 6, 7, 12],
+        Ky = VV => ({
+          rrwebMethod: VV,
           enqueuedAt: Date.now(),
           attempt: 1
         });
 
-      function cJ() {
-        var kk;
-        return null == xh || null === (kk = xh.__PosthogExtensions__) || void 0 === kk ? void 0 : kk.rrweb
+      function yy() {
+        var VV;
+        return null == li || null === (VV = li.__PosthogExtensions__) || void 0 === VV ? void 0 : VV.rrweb
       }
 
-      function xJ() {
-        var kk;
-        return null === (kk = cJ()) || void 0 === kk ? void 0 : kk.record
+      function Iy() {
+        var VV;
+        return null === (VV = yy()) || void 0 === VV ? void 0 : VV.record
       }
 
-      function HJ(kk) {
+      function dy(VV) {
         try {
-          return JSON.stringify(kk)
-        } catch (mk) {
-          if (mk instanceof RangeError) throw mk;
-          return JSON.stringify(kk, Tx())
+          return JSON.stringify(VV)
+        } catch (GV) {
+          if (GV instanceof RangeError) throw GV;
+          return JSON.stringify(VV, Df())
         }
       }
 
-      function JJ(kk) {
-        return jH(function(kk, mk) {
-          void 0 === mk && (mk = {});
-          var Gk = function() {
-              var kk = 4294967295;
+      function Xy(VV) {
+        return jK(function(VV, GV) {
+          void 0 === GV && (GV = {});
+          var FV = function() {
+              var VV = 4294967295;
               return {
-                p(mk) {
-                  for (var Gk = kk, Qk = 0; mk.length > Qk; ++Qk) Gk = dH[255 & Gk ^ mk[Qk]] ^ Gk >>> 8;
-                  kk = Gk
+                p(GV) {
+                  for (var FV = VV, kV = 0; GV.length > kV; ++kV) FV = MK[255 & FV ^ GV[kV]] ^ FV >>> 8;
+                  VV = FV
                 },
-                d: () => 4294967295 ^ kk
+                d: () => 4294967295 ^ VV
               }
             }(),
-            Qk = kk.length;
-          Gk.p(kk);
-          var hk, ck, xk, Hk, Jk = (Hk = 10 + ((hk = mk).filename && hk.filename.length + 1 || 0), function(kk, mk, Gk, Qk, hk, ck) {
-              var xk = kk.length,
-                Hk = new Dx(Qk + xk + 5 * (1 + Math.floor(xk / 7e3)) + 8),
-                Jk = Hk.subarray(Qk, Hk.length - 8),
-                dk = 0;
-              if (!mk || 8 > xk)
-                for (var Zk = 0; xk >= Zk; Zk += 65535) {
-                  var jk = Zk + 65535;
-                  xk > jk ? dk = xH(Jk, dk, kk.subarray(Zk, jk)) : (Jk[Zk] = ck, dk = xH(Jk, dk, kk.subarray(Zk, xk)))
+            kV = VV.length;
+          FV.p(VV);
+          var iV, lV, fV, KV, yV = (KV = 10 + ((iV = GV).filename && iV.filename.length + 1 || 0), function(VV, GV, FV, kV, iV, lV) {
+              var fV = VV.length,
+                KV = new Ef(kV + fV + 5 * (1 + Math.floor(fV / 7e3)) + 8),
+                yV = KV.subarray(kV, KV.length - 8),
+                IV = 0;
+              if (!GV || 8 > fV)
+                for (var dV = 0; fV >= dV; dV += 65535) {
+                  var XV = dV + 65535;
+                  fV > XV ? IV = IK(yV, IV, VV.subarray(dV, XV)) : (yV[dV] = lV, IV = IK(yV, IV, VV.subarray(dV, fV)))
                 } else {
-                  for (var Mk = JH[mk - 1], nk = Mk >>> 13, ek = 8191 & Mk, Xk = (1 << Gk) - 1, Uk = new ax(32768), gk = new ax(Xk + 1), lk = Math.ceil(Gk / 3), pk = 2 * lk, qk = function(mk) {
-                      return (kk[mk] ^ kk[mk + 1] << lk ^ kk[mk + 2] << pk) & Xk
-                    }, Ck = new wx(25e3), Rk = new ax(288), Pk = new ax(32), Lk = 0, ik = 0, Ik = (Zk = 0, 0), Tk = 0, vk = 0; xk > Zk; ++Zk) {
-                    var Sk = qk(Zk),
-                      uk = 32767 & Zk,
-                      Dk = gk[Sk];
-                    if (Uk[uk] = Dk, gk[Sk] = uk, Zk >= Tk) {
-                      var ak = xk - Zk;
-                      if ((Lk > 7e3 || Ik > 24576) && ak > 423) {
-                        dk = HH(kk, Jk, 0, Ck, Rk, Pk, ik, Ik, vk, Zk - vk, dk), Ik = Lk = ik = 0, vk = Zk;
-                        for (var wk = 0; 286 > wk; ++wk) Rk[wk] = 0;
-                        for (wk = 0; 30 > wk; ++wk) Pk[wk] = 0
+                  for (var MV = XK[GV - 1], LV = MV >>> 13, jV = 8191 & MV, RV = (1 << FV) - 1, eV = new uf(32768), gV = new uf(RV + 1), YV = Math.ceil(FV / 3), wV = 2 * YV, oV = function(GV) {
+                      return (VV[GV] ^ VV[GV + 1] << YV ^ VV[GV + 2] << wV) & RV
+                    }, OV = new rf(25e3), tV = new uf(288), qV = new uf(32), AV = 0, TV = 0, cV = (dV = 0, 0), pV = 0, aV = 0; fV > dV; ++dV) {
+                    var BV = oV(dV),
+                      mV = 32767 & dV,
+                      DV = gV[BV];
+                    if (eV[mV] = DV, gV[BV] = mV, dV >= pV) {
+                      var CV = fV - dV;
+                      if ((AV > 7e3 || cV > 24576) && CV > 423) {
+                        IV = dK(VV, yV, 0, OV, tV, qV, TV, cV, aV, dV - aV, IV), cV = AV = TV = 0, aV = dV;
+                        for (var UV = 0; 286 > UV; ++UV) tV[UV] = 0;
+                        for (UV = 0; 30 > UV; ++UV) qV[UV] = 0
                       }
-                      var Ek = 2,
-                        Yk = 0,
-                        Ok = ek,
-                        Kk = uk - Dk & 32767;
-                      if (ak > 2 && Sk == qk(Zk - Kk))
-                        for (var bk = Math.min(nk, ak) - 1, tk = Math.min(32767, Zk), Bk = Math.min(258, ak); tk >= Kk && --Ok && uk != Dk;) {
-                          if (kk[Zk + Ek] == kk[Zk + Ek - Kk]) {
-                            for (var Nk = 0; Bk > Nk && kk[Zk + Nk] == kk[Zk + Nk - Kk]; ++Nk);
-                            if (Nk > Ek) {
-                              if (Ek = Nk, Yk = Kk, Nk > bk) break;
-                              var Wk = Math.min(Kk, Nk - 2),
-                                Vk = 0;
-                              for (wk = 0; Wk > wk; ++wk) {
-                                var zk = Zk - Kk + wk + 32768 & 32767,
-                                  Ak = zk - Uk[zk] + 32768 & 32767;
-                                Ak > Vk && (Vk = Ak, Dk = zk)
+                      var JV = 2,
+                        EV = 0,
+                        uV = jV,
+                        rV = mV - DV & 32767;
+                      if (CV > 2 && BV == oV(dV - rV))
+                        for (var ZV = Math.min(LV, CV) - 1, WV = Math.min(32767, dV), vV = Math.min(258, CV); WV >= rV && --uV && mV != DV;) {
+                          if (VV[dV + JV] == VV[dV + JV - rV]) {
+                            for (var SV = 0; vV > SV && VV[dV + SV] == VV[dV + SV - rV]; ++SV);
+                            if (SV > JV) {
+                              if (JV = SV, EV = rV, SV > ZV) break;
+                              var PV = Math.min(rV, SV - 2),
+                                HV = 0;
+                              for (UV = 0; PV > UV; ++UV) {
+                                var nV = dV - rV + UV + 32768 & 32767,
+                                  xV = nV - eV[nV] + 32768 & 32767;
+                                xV > HV && (HV = xV, DV = nV)
                               }
                             }
                           }
-                          Kk += (uk = Dk) - (Dk = Uk[uk]) + 32768 & 32767
+                          rV += (mV = DV) - (DV = eV[mV]) + 32768 & 32767
                         }
-                      if (Yk) {
-                        Ck[Ik++] = 268435456 | tx[Ek] << 18 | Bx[Yk];
-                        var yk = 31 & tx[Ek],
-                          Fk = 31 & Bx[Yk];
-                        ik += Ex[yk] + Yx[Fk], ++Rk[257 + yk], ++Pk[Fk], Tk = Zk + Ek, ++Lk
-                      } else Ck[Ik++] = kk[Zk], ++Rk[kk[Zk]]
+                      if (EV) {
+                        OV[cV++] = 268435456 | Hf[JV] << 18 | nf[EV];
+                        var sV = 31 & Hf[JV],
+                          NV = 31 & nf[EV];
+                        TV += Zf[sV] + Wf[NV], ++tV[257 + sV], ++qV[NV], pV = dV + JV, ++AV
+                      } else OV[cV++] = VV[dV], ++tV[VV[dV]]
                     }
                   }
-                  dk = HH(kk, Jk, ck, Ck, Rk, Pk, ik, Ik, vk, Zk - vk, dk)
+                  IV = dK(VV, yV, lV, OV, tV, qV, TV, cV, aV, dV - aV, IV)
                 }
-              return sx(Hk, 0, Qk + rx(dk) + 8)
-            }(ck = kk, null == (xk = mk).level ? 6 : xk.level, null == xk.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(ck.length)))) : 12 + xk.mem, Hk, 0, !0)),
-            dk = Jk.length;
-          return function(kk, mk) {
-            var Gk = mk.filename;
-            if (kk[0] = 31, kk[1] = 139, kk[2] = 8, kk[8] = 2 > mk.level ? 4 : 9 == mk.level ? 2 : 0, kk[9] = 3, 0 != mk.mtime && ZH(kk, 4, Math.floor(new Date(mk.mtime || Date.now()) / 1e3)), Gk) {
-              kk[3] = 8;
-              for (var Qk = 0; Gk.length >= Qk; ++Qk) kk[Qk + 10] = Gk.charCodeAt(Qk)
+              return FK(KV, 0, kV + GK(IV) + 8)
+            }(lV = VV, null == (fV = GV).level ? 6 : fV.level, null == fV.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(lV.length)))) : 12 + fV.mem, KV, 0, !0)),
+            IV = yV.length;
+          return function(VV, GV) {
+            var FV = GV.filename;
+            if (VV[0] = 31, VV[1] = 139, VV[2] = 8, VV[8] = 2 > GV.level ? 4 : 9 == GV.level ? 2 : 0, VV[9] = 3, 0 != GV.mtime && LK(VV, 4, Math.floor(new Date(GV.mtime || Date.now()) / 1e3)), FV) {
+              VV[3] = 8;
+              for (var kV = 0; FV.length >= kV; ++kV) VV[kV + 10] = FV.charCodeAt(kV)
             }
-          }(Jk, mk), ZH(Jk, dk - 8, Gk.d()), ZH(Jk, dk - 4, Qk), Jk
-        }(function(kk) {
-          var mk = kk.length;
-          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(kk);
-          for (var Gk = new Dx(kk.length + (kk.length >>> 1)), Qk = 0, hk = function(kk) {
-              Gk[Qk++] = kk
-            }, ck = 0; mk > ck; ++ck) {
-            if (Qk + 5 > Gk.length) {
-              var xk = new Dx(Qk + 8 + (mk - ck << 1));
-              xk.set(Gk), Gk = xk
+          }(yV, GV), LK(yV, IV - 8, FV.d()), LK(yV, IV - 4, kV), yV
+        }(function(VV) {
+          var GV = VV.length;
+          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(VV);
+          for (var FV = new Ef(VV.length + (VV.length >>> 1)), kV = 0, iV = function(VV) {
+              FV[kV++] = VV
+            }, lV = 0; GV > lV; ++lV) {
+            if (kV + 5 > FV.length) {
+              var fV = new Ef(kV + 8 + (GV - lV << 1));
+              fV.set(FV), FV = fV
             }
-            var Hk = kk.charCodeAt(ck);
-            128 > Hk ? hk(Hk) : 2048 > Hk ? (hk(192 | Hk >>> 6), hk(128 | 63 & Hk)) : Hk > 55295 && 57344 > Hk ? (hk(240 | (Hk = 65536 + (1047552 & Hk) | 1023 & kk.charCodeAt(++ck)) >>> 18), hk(128 | Hk >>> 12 & 63), hk(128 | Hk >>> 6 & 63), hk(128 | 63 & Hk)) : (hk(224 | Hk >>> 12), hk(128 | Hk >>> 6 & 63), hk(128 | 63 & Hk))
+            var KV = VV.charCodeAt(lV);
+            128 > KV ? iV(KV) : 2048 > KV ? (iV(192 | KV >>> 6), iV(128 | 63 & KV)) : KV > 55295 && 57344 > KV ? (iV(240 | (KV = 65536 + (1047552 & KV) | 1023 & VV.charCodeAt(++lV)) >>> 18), iV(128 | KV >>> 12 & 63), iV(128 | KV >>> 6 & 63), iV(128 | 63 & KV)) : (iV(224 | KV >>> 12), iV(128 | KV >>> 6 & 63), iV(128 | 63 & KV))
           }
-          return sx(Gk, 0, Qk)
-        }(HJ(kk))), !0)
+          return FK(FV, 0, kV)
+        }(dy(VV))), !0)
       }
 
-      function dJ(kk) {
-        return ZJ.apply(this, arguments)
+      function My(VV) {
+        return Ly.apply(this, arguments)
       }
 
-      function ZJ() {
-        return ZJ = ck((function*(kk) {
-          const mk = yield function(kk) {
-            return Th.apply(this, arguments)
-          }(HJ(kk), XH.DEBUG, {
+      function Ly() {
+        return Ly = lV((function*(VV) {
+          const GV = yield function(VV) {
+            return ai.apply(this, arguments)
+          }(dy(VV), YK.DEBUG, {
             rethrow: !0
           });
-          return jH(new Uint8Array(yield mk.arrayBuffer()), !0)
-        })), ZJ.apply(this, arguments)
+          return jK(new Uint8Array(yield GV.arrayBuffer()), !0)
+        })), Ly.apply(this, arguments)
       }
-      let jJ, MJ;
-      const nJ = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
-      let eJ = !1;
+      let jy, Ry;
+      const ey = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
+      let gy = !1;
 
-      function XJ(kk) {
-        var mk;
-        return Zh(kk) && 0 === kk.length ? (jJ = null !== (mk = jJ) && void 0 !== mk ? mk : JJ([]), jJ) : JJ(kk)
-      }
-
-      function UJ(kk) {
-        return gJ.apply(this, arguments)
+      function Yy(VV) {
+        var GV;
+        return Ii(VV) && 0 === VV.length ? (jy = null !== (GV = jy) && void 0 !== GV ? GV : Xy([]), jy) : Xy(VV)
       }
 
-      function gJ() {
-        return (gJ = ck((function*(kk) {
-          var mk;
-          return Zh(kk) && 0 === kk.length ? jJ || (MJ = null !== (mk = MJ) && void 0 !== mk ? mk : dJ([]).then((kk => (jJ = kk, kk))).catch((kk => {
-            throw jJ = void 0, MJ = void 0, kk
-          })), MJ) : dJ(kk)
+      function wy(VV) {
+        return oy.apply(this, arguments)
+      }
+
+      function oy() {
+        return (oy = lV((function*(VV) {
+          var GV;
+          return Ii(VV) && 0 === VV.length ? jy || (Ry = null !== (GV = Ry) && void 0 !== GV ? GV : My([]).then((VV => (jy = VV, VV))).catch((VV => {
+            throw jy = void 0, Ry = void 0, VV
+          })), Ry) : My(VV)
         }))).apply(this, arguments)
       }
 
-      function lJ(kk) {
-        return nJ && !eJ && function(kk) {
-          return 2 === kk.type || 3 === kk.type && (0 === kk.data.source || 8 === kk.data.source)
-        }(kk)
+      function Oy(VV) {
+        return ey && !gy && function(VV) {
+          return 2 === VV.type || 3 === VV.type && (0 === VV.data.source || 8 === VV.data.source)
+        }(VV)
       }
 
-      function pJ(kk) {
+      function ty(VV) {
         return {
-          event: kk,
-          size: Sx(kk)
+          event: VV,
+          size: Uf(VV)
         }
       }
 
-      function qJ(kk, mk) {
-        return Qk(Qk({}, kk), {}, {
-          data: mk,
+      function qy(VV, GV) {
+        return kV(kV({}, VV), {}, {
+          data: GV,
           cv: "2024-10"
         })
       }
 
-      function CJ(kk, mk) {
-        return Qk(Qk({}, kk), {}, {
+      function Ay(VV, GV) {
+        return kV(kV({}, VV), {}, {
           cv: "2024-10",
-          data: Qk(Qk({}, kk.data), mk)
+          data: kV(kV({}, VV.data), GV)
         })
       }
 
-      function oJ(kk) {
+      function Ty(VV) {
         try {
-          if (2 === kk.type) return pJ(qJ(kk, JJ(kk.data)));
-          if (3 === kk.type && 0 === kk.data.source) return pJ(CJ(kk, {
-            texts: XJ(kk.data.texts),
-            attributes: XJ(kk.data.attributes),
-            removes: XJ(kk.data.removes),
-            adds: XJ(kk.data.adds)
+          if (2 === VV.type) return ty(qy(VV, Xy(VV.data)));
+          if (3 === VV.type && 0 === VV.data.source) return ty(Ay(VV, {
+            texts: Yy(VV.data.texts),
+            attributes: Yy(VV.data.attributes),
+            removes: Yy(VV.data.removes),
+            adds: Yy(VV.data.adds)
           }));
-          if (3 === kk.type && 8 === kk.data.source) return pJ(CJ(kk, {
-            adds: kk.data.adds ? JJ(kk.data.adds) : void 0,
-            removes: kk.data.removes ? JJ(kk.data.removes) : void 0
+          if (3 === VV.type && 8 === VV.data.source) return ty(Ay(VV, {
+            adds: VV.data.adds ? Xy(VV.data.adds) : void 0,
+            removes: VV.data.removes ? Xy(VV.data.removes) : void 0
           }))
-        } catch (kk) {
-          GJ.warn("could not compress event - will use uncompressed event", kk)
+        } catch (VV) {
+          ly.warn("could not compress event - will use uncompressed event", VV)
         }
         return {
-          event: kk,
-          size: vx(kk)
+          event: VV,
+          size: Cf(VV)
         }
       }
 
-      function RJ() {
-        return (RJ = ck((function*(kk) {
+      function cy() {
+        return (cy = lV((function*(VV) {
           try {
-            if (2 === kk.type) return pJ(qJ(kk, yield dJ(kk.data)));
-            if (3 === kk.type && 0 === kk.data.source) {
-              const [mk, Gk, Qk, hk] = yield Promise.all([UJ(kk.data.texts), UJ(kk.data.attributes), UJ(kk.data.removes), UJ(kk.data.adds)]);
-              return pJ(CJ(kk, {
-                texts: mk,
-                attributes: Gk,
-                removes: Qk,
-                adds: hk
+            if (2 === VV.type) return ty(qy(VV, yield My(VV.data)));
+            if (3 === VV.type && 0 === VV.data.source) {
+              const [GV, FV, kV, iV] = yield Promise.all([wy(VV.data.texts), wy(VV.data.attributes), wy(VV.data.removes), wy(VV.data.adds)]);
+              return ty(Ay(VV, {
+                texts: GV,
+                attributes: FV,
+                removes: kV,
+                adds: iV
               }))
             }
-            if (3 === kk.type && 8 === kk.data.source) {
-              const [mk, Gk] = yield Promise.all([kk.data.adds ? dJ(kk.data.adds) : void 0, kk.data.removes ? dJ(kk.data.removes) : void 0]);
-              return pJ(CJ(kk, {
-                adds: mk,
-                removes: Gk
+            if (3 === VV.type && 8 === VV.data.source) {
+              const [GV, FV] = yield Promise.all([VV.data.adds ? My(VV.data.adds) : void 0, VV.data.removes ? My(VV.data.removes) : void 0]);
+              return ty(Ay(VV, {
+                adds: GV,
+                removes: FV
               }))
             }
-          } catch (mk) {
-            return (kk => {
-              if (!kk || "object" != typeof kk) return !1;
-              const mk = "name" in kk ? String(kk.name) : "";
-              return (kk => !(!kk || "object" != typeof kk) && "NotReadableError" === ("name" in kk ? String(kk.name) : ""))(kk) || mk === Rh
-            })(mk) && (eJ = !0), GJ.warn("could not compress event asynchronously - trying synchronous compression", mk), oJ(kk)
+          } catch (GV) {
+            return (VV => {
+              if (!VV || "object" != typeof VV) return !1;
+              const GV = "name" in VV ? String(VV.name) : "";
+              return (VV => !(!VV || "object" != typeof VV) && "NotReadableError" === ("name" in VV ? String(VV.name) : ""))(VV) || GV === ti
+            })(GV) && (gy = !0), ly.warn("could not compress event asynchronously - trying synchronous compression", GV), Ty(VV)
           }
           return {
-            event: kk,
-            size: vx(kk)
+            event: VV,
+            size: Cf(VV)
           }
         }))).apply(this, arguments)
       }
 
-      function PJ(kk, mk) {
-        return 5 === kk.type && kk.data.tag === mk
+      function py(VV, GV) {
+        return 5 === VV.type && VV.data.tag === GV
       }
 
-      function LJ(kk) {
-        return PJ(kk, "sessionIdle")
+      function ay(VV) {
+        return py(VV, "sessionIdle")
       }
 
-      function iJ(kk) {
-        return PJ(kk, "$session_ending")
+      function By(VV) {
+        return py(VV, "$session_ending")
       }
 
-      function IJ(kk) {
-        return PJ(kk, "$session_starting")
+      function my(VV) {
+        return py(VV, "$session_starting")
       }
-      var TJ = class {
+      var Dy = class {
         get sessionId() {
           return this.Xt
         }
@@ -7657,73 +7655,73 @@ export const modules = {
           return this._instance.config.session_recording.session_idle_threshold_ms || 3e5
         }
         get ee() {
-          return LH(this._instance.get_property(Bc), this.sessionId)
+          return aK(this._instance.get_property(Pl), this.sessionId)
         }
         get zt() {
-          var kk;
-          const mk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.sampleRate;
-          return gh(mk) ? mk : null
+          var VV;
+          const GV = null === (VV = this.ne) || void 0 === VV ? void 0 : VV.sampleRate;
+          return ei(GV) ? GV : null
         }
         get ie() {
-          var kk, mk;
-          return null !== (kk = null === (mk = this.re) || void 0 === mk ? void 0 : mk.getMinimumDuration(this.sessionId)) && void 0 !== kk ? kk : null
+          var VV, GV;
+          return null !== (VV = null === (GV = this.re) || void 0 === GV ? void 0 : GV.getMinimumDuration(this.sessionId)) && void 0 !== VV ? VV : null
         }
-        constructor(kk, mk) {
-          this._instance = kk, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (kk, mk, Gk) => {
-            var Qk, hk, ck, xk;
-            if (!Gk) return;
-            if (kk === this.Xt && mk === this.je) return;
-            const Hk = !Gk.noSessionId && (Gk.activityTimeout || Gk.sessionPastMaximumLength),
-              Jk = this.Xt,
-              dk = this.je;
-            var Zk;
-            if (Hk && this.Vt("$session_ending", {
-                currentSessionId: Jk,
-                currentWindowId: dk,
-                nextSessionId: kk,
-                nextWindowId: mk,
-                changeReason: Gk,
+        constructor(VV, GV) {
+          this._instance = VV, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (VV, GV, FV) => {
+            var kV, iV, lV, fV;
+            if (!FV) return;
+            if (VV === this.Xt && GV === this.je) return;
+            const KV = !FV.noSessionId && (FV.activityTimeout || FV.sessionPastMaximumLength),
+              yV = this.Xt,
+              IV = this.je;
+            var dV;
+            if (KV && this.Vt("$session_ending", {
+                currentSessionId: yV,
+                currentWindowId: IV,
+                nextSessionId: VV,
+                nextWindowId: GV,
+                changeReason: FV,
                 lastActivityTimestamp: this.le,
-                flushed_size: null === (Zk = this.Be) || void 0 === Zk ? void 0 : Zk.currentTrackedSize(Jk)
-              }), null === (Qk = this._instance.persistence) || void 0 === Qk || Qk.unregister("$debug_first_full_snapshot_timestamp"), null === (hk = cJ()) || void 0 === hk || null === (ck = hk.resetMaxDepthState) || void 0 === ck || ck.call(hk), this.Vt("$session_id_change", {
-                sessionId: kk,
-                windowId: mk,
-                changeReason: Gk
-              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === kk && this.je === mk)) {
-              const mk = this.Xt !== kk && !1 !== this.de;
-              this.de = "unknown", this.He(mk)
+                flushed_size: null === (dV = this.Be) || void 0 === dV ? void 0 : dV.currentTrackedSize(yV)
+              }), null === (kV = this._instance.persistence) || void 0 === kV || kV.unregister("$debug_first_full_snapshot_timestamp"), null === (iV = yy()) || void 0 === iV || null === (lV = iV.resetMaxDepthState) || void 0 === lV || lV.call(iV), this.Vt("$session_id_change", {
+                sessionId: VV,
+                windowId: GV,
+                changeReason: FV
+              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === VV && this.je === GV)) {
+              const GV = this.Xt !== VV && !1 !== this.de;
+              this.de = "unknown", this.He(GV)
             }
-            Hk && this.Vt("$session_starting", {
-              previousSessionId: Jk,
-              previousWindowId: dk,
-              nextSessionId: kk,
-              nextWindowId: mk,
-              changeReason: Gk,
+            KV && this.Vt("$session_starting", {
+              previousSessionId: yV,
+              previousWindowId: IV,
+              nextSessionId: VV,
+              nextWindowId: GV,
+              changeReason: FV,
               lastActivityTimestamp: this.le
-            }), null === (xk = this.re) || void 0 === xk || xk.makeSamplingDecisions(kk)
+            }), null === (fV = this.re) || void 0 === fV || fV.makeSamplingDecisions(VV)
           }, this.Ue = !1, this.We = () => {
-            var kk;
-            return (null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.props.$session_past_minimum_duration) === this.Xt
+            var VV;
+            return (null === (VV = this._instance.persistence) || void 0 === VV ? void 0 : VV.props.$session_past_minimum_duration) === this.Xt
           }, this.Ve = () => {
-            var kk, mk;
+            var VV, GV;
             if (0 === this.Rt.data.length) return null;
-            const Gk = null === (kk = this.Rt.data[0]) || void 0 === kk ? void 0 : kk.timestamp,
-              Qk = null === (mk = this.Rt.data[this.Rt.data.length - 1]) || void 0 === mk ? void 0 : mk.timestamp;
-            return gh(Gk) && gh(Qk) ? Qk - Gk : null
+            const FV = null === (VV = this.Rt.data[0]) || void 0 === VV ? void 0 : VV.timestamp,
+              kV = null === (GV = this.Rt.data[this.Rt.data.length - 1]) || void 0 === GV ? void 0 : GV.timestamp;
+            return ei(FV) && ei(kV) ? kV - FV : null
           }, this.Ge = () => {
-            var kk, mk;
-            const Gk = this.ie;
-            if (!gh(Gk)) return !1;
-            if (null === (kk = null === (mk = this._instance.config.session_recording) || void 0 === mk ? void 0 : mk.strictMinimumDuration) || void 0 === kk || !kk) {
-              const kk = this.Qe;
-              return gh(kk) && kk >= 0 && Gk > kk
+            var VV, GV;
+            const FV = this.ie;
+            if (!ei(FV)) return !1;
+            if (null === (VV = null === (GV = this._instance.config.session_recording) || void 0 === GV ? void 0 : GV.strictMinimumDuration) || void 0 === VV || !VV) {
+              const VV = this.Qe;
+              return ei(VV) && VV >= 0 && FV > VV
             }
             if (this.We()) return !1;
-            const Qk = this.Ve();
-            return !!Xh(Qk) || Gk > Qk || (null === (hk = this._instance.persistence) || void 0 === hk || hk.register({
+            const kV = this.Ve();
+            return !!ji(kV) || FV > kV || (null === (iV = this._instance.persistence) || void 0 === iV || iV.register({
               $session_past_minimum_duration: this.Xt
             }), !1);
-            var hk
+            var iV
           }, this.Ze = () => {
             "buffering" !== this.status ? (this.ge && this.ye && this.Je && (this.Ke(void 0), this.be && (this.be = !1, this.jt())), this.Xe(), this.Ye(!0)) : this.tn()
           }, this.en = () => {
@@ -7733,314 +7731,314 @@ export const modules = {
           }, this.rn = () => {
             this.Vt("browser online", {})
           }, this.sn = () => {
-            (null == Qh ? void 0 : Qh.visibilityState) && ("visible" === Qh.visibilityState && (this.Je = !0), this.Vt("window " + Qh.visibilityState, {}))
-          }, this.Je = null == mk || mk;
+            (null == Fi ? void 0 : Fi.visibilityState) && ("visible" === Fi.visibilityState && (this.Je = !0), this.Vt("window " + Fi.visibilityState, {}))
+          }, this.Je = null == GV || GV;
           const {
-            sessionId: Gk,
-            windowId: Qk,
-            sessionStartTimestamp: hk
+            sessionId: FV,
+            windowId: kV,
+            sessionStartTimestamp: iV
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = Gk, this.je = Qk, this._sessionStartTimestamp = hk, this.et = new Rx(this._instance), this.Y = new ox(this._instance), this.tt = new Px(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || GJ.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new UH(this._instance)
+          this.Xt = FV, this.je = kV, this._sessionStartTimestamp = iV, this.et = new Tf(this._instance), this.Y = new Af(this._instance), this.tt = new pf(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || ly.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new wK(this._instance)
         }
-        setDocumentWasEverVisible(kk) {
-          kk && (this.Je = !0)
+        setDocumentWasEverVisible(VV) {
+          VV && (this.Je = !0)
         }
         get ln() {
-          var kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk;
-          const dk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.masking,
-            Zk = {
-              maskAllInputs: null === (mk = this._instance.config.session_recording) || void 0 === mk ? void 0 : mk.maskAllInputs,
-              maskTextSelector: null === (Gk = this._instance.config.session_recording) || void 0 === Gk ? void 0 : Gk.maskTextSelector,
-              blockSelector: null === (Qk = this._instance.config.session_recording) || void 0 === Qk ? void 0 : Qk.blockSelector,
-              maskAllElementAttributes: null === (hk = this._instance.config.session_recording) || void 0 === hk ? void 0 : hk.maskAllElementAttributes
+          var VV, GV, FV, kV, iV, lV, fV, KV, yV;
+          const IV = null === (VV = this.ne) || void 0 === VV ? void 0 : VV.masking,
+            dV = {
+              maskAllInputs: null === (GV = this._instance.config.session_recording) || void 0 === GV ? void 0 : GV.maskAllInputs,
+              maskTextSelector: null === (FV = this._instance.config.session_recording) || void 0 === FV ? void 0 : FV.maskTextSelector,
+              blockSelector: null === (kV = this._instance.config.session_recording) || void 0 === kV ? void 0 : kV.blockSelector,
+              maskAllElementAttributes: null === (iV = this._instance.config.session_recording) || void 0 === iV ? void 0 : iV.maskAllElementAttributes
             },
-            jk = null !== (ck = null == Zk ? void 0 : Zk.maskAllInputs) && void 0 !== ck ? ck : null == dk ? void 0 : dk.maskAllInputs,
-            Mk = null !== (xk = null == Zk ? void 0 : Zk.maskTextSelector) && void 0 !== xk ? xk : null == dk ? void 0 : dk.maskTextSelector,
-            nk = null !== (Hk = null == Zk ? void 0 : Zk.blockSelector) && void 0 !== Hk ? Hk : null == dk ? void 0 : dk.blockSelector,
-            ek = null !== (Jk = null == Zk ? void 0 : Zk.maskAllElementAttributes) && void 0 !== Jk ? Jk : null == dk ? void 0 : dk.maskAllElementAttributes;
-          return nh(jk) && nh(Mk) && nh(nk) && nh(ek) ? void 0 : {
-            maskAllInputs: null == jk || jk,
-            maskTextSelector: Mk,
-            blockSelector: nk,
-            maskAllElementAttributes: ek
+            XV = null !== (lV = null == dV ? void 0 : dV.maskAllInputs) && void 0 !== lV ? lV : null == IV ? void 0 : IV.maskAllInputs,
+            MV = null !== (fV = null == dV ? void 0 : dV.maskTextSelector) && void 0 !== fV ? fV : null == IV ? void 0 : IV.maskTextSelector,
+            LV = null !== (KV = null == dV ? void 0 : dV.blockSelector) && void 0 !== KV ? KV : null == IV ? void 0 : IV.blockSelector,
+            jV = null !== (yV = null == dV ? void 0 : dV.maskAllElementAttributes) && void 0 !== yV ? yV : null == IV ? void 0 : IV.maskAllElementAttributes;
+          return Mi(XV) && Mi(MV) && Mi(LV) && Mi(jV) ? void 0 : {
+            maskAllInputs: null == XV || XV,
+            maskTextSelector: MV,
+            blockSelector: LV,
+            maskAllElementAttributes: jV
           }
         }
         un() {
-          var kk;
+          var VV;
           if (this.xe) return;
-          const mk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.masking;
-          if (Uh(mk)) return;
-          const Gk = this._instance.config.session_recording,
-            Qk = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((kk => {
-              const Qk = null == Gk ? void 0 : Gk[kk],
-                hk = mk[kk];
-              return !nh(Qk) && Qk !== hk
+          const GV = null === (VV = this.ne) || void 0 === VV ? void 0 : VV.masking;
+          if (Ri(GV)) return;
+          const FV = this._instance.config.session_recording,
+            kV = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((VV => {
+              const kV = null == FV ? void 0 : FV[VV],
+                iV = GV[VV];
+              return !Mi(kV) && kV !== iV
             }));
-          0 !== Qk.length && (this.xe = !0, GJ.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + Qk.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
+          0 !== kV.length && (this.xe = !0, ly.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + kV.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
             client: {
-              maskAllInputs: null == Gk ? void 0 : Gk.maskAllInputs,
-              maskTextSelector: null == Gk ? void 0 : Gk.maskTextSelector,
-              blockSelector: null == Gk ? void 0 : Gk.blockSelector,
-              maskAllElementAttributes: null == Gk ? void 0 : Gk.maskAllElementAttributes
+              maskAllInputs: null == FV ? void 0 : FV.maskAllInputs,
+              maskTextSelector: null == FV ? void 0 : FV.maskTextSelector,
+              blockSelector: null == FV ? void 0 : FV.blockSelector,
+              maskAllElementAttributes: null == FV ? void 0 : FV.maskAllElementAttributes
             },
-            project: mk
+            project: GV
           }))
         }
         get cn() {
-          var kk;
-          return qh(null === (kk = this._instance.config.session_recording.canvasCapture) || void 0 === kk ? void 0 : kk.resolutionScale, .1, 1, ah("canvas recording resolution scale"), 1)
+          var VV;
+          return wi(null === (VV = this._instance.config.session_recording.canvasCapture) || void 0 === VV ? void 0 : VV.resolutionScale, .1, 1, Ui("canvas recording resolution scale"), 1)
         }
         get dn() {
-          var kk, mk, Gk, Qk, hk, ck, xk;
-          const Hk = this._instance.config.session_recording.captureCanvas,
-            Jk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.canvasRecording,
-            dk = null !== (mk = null !== (Gk = null == Hk ? void 0 : Hk.recordCanvas) && void 0 !== Gk ? Gk : null == Jk ? void 0 : Jk.enabled) && void 0 !== mk && mk,
-            Zk = null !== (Qk = null !== (hk = null == Hk ? void 0 : Hk.canvasFps) && void 0 !== hk ? hk : null == Jk ? void 0 : Jk.fps) && void 0 !== Qk ? Qk : 4;
-          let jk = null !== (ck = null !== (xk = null == Hk ? void 0 : Hk.canvasQuality) && void 0 !== xk ? xk : null == Jk ? void 0 : Jk.quality) && void 0 !== ck ? ck : .4;
-          if ("string" == typeof jk) {
-            const kk = parseFloat(jk);
-            jk = isNaN(kk) ? .4 : kk
+          var VV, GV, FV, kV, iV, lV, fV;
+          const KV = this._instance.config.session_recording.captureCanvas,
+            yV = null === (VV = this.ne) || void 0 === VV ? void 0 : VV.canvasRecording,
+            IV = null !== (GV = null !== (FV = null == KV ? void 0 : KV.recordCanvas) && void 0 !== FV ? FV : null == yV ? void 0 : yV.enabled) && void 0 !== GV && GV,
+            dV = null !== (kV = null !== (iV = null == KV ? void 0 : KV.canvasFps) && void 0 !== iV ? iV : null == yV ? void 0 : yV.fps) && void 0 !== kV ? kV : 4;
+          let XV = null !== (lV = null !== (fV = null == KV ? void 0 : KV.canvasQuality) && void 0 !== fV ? fV : null == yV ? void 0 : yV.quality) && void 0 !== lV ? lV : .4;
+          if ("string" == typeof XV) {
+            const VV = parseFloat(XV);
+            XV = isNaN(VV) ? .4 : VV
           }
           return {
-            enabled: dk,
-            fps: qh(Zk, 0, 12, ah("canvas recording fps"), 4),
-            quality: qh(jk, 0, 1, ah("canvas recording quality"), .4)
+            enabled: IV,
+            fps: wi(dV, 0, 12, Ui("canvas recording fps"), 4),
+            quality: wi(XV, 0, 1, Ui("canvas recording quality"), .4)
           }
         }
         get hn() {
-          var kk;
-          const mk = !!(null === (kk = this.ne) || void 0 === kk ? void 0 : kk.consoleLogRecordingEnabled),
-            Gk = this._instance.config.enable_recording_console_log;
-          return null != Gk ? Gk : mk
+          var VV;
+          const GV = !!(null === (VV = this.ne) || void 0 === VV ? void 0 : VV.consoleLogRecordingEnabled),
+            FV = this._instance.config.enable_recording_console_log;
+          return null != FV ? FV : GV
         }
-        get wj() {
-          var kk, mk, Gk;
-          const Qk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.networkPayloadCapture,
-            hk = {
-              recordHeaders: null === (mk = this._instance.config.session_recording) || void 0 === mk ? void 0 : mk.recordHeaders,
-              recordBody: null === (Gk = this._instance.config.session_recording) || void 0 === Gk ? void 0 : Gk.recordBody
+        get cX() {
+          var VV, GV, FV;
+          const kV = null === (VV = this.ne) || void 0 === VV ? void 0 : VV.networkPayloadCapture,
+            iV = {
+              recordHeaders: null === (GV = this._instance.config.session_recording) || void 0 === GV ? void 0 : GV.recordHeaders,
+              recordBody: null === (FV = this._instance.config.session_recording) || void 0 === FV ? void 0 : FV.recordBody
             },
-            ck = (null == hk ? void 0 : hk.recordHeaders) || (null == Qk ? void 0 : Qk.recordHeaders),
-            xk = (null == hk ? void 0 : hk.recordBody) || (null == Qk ? void 0 : Qk.recordBody),
-            Hk = mJ(this._instance.config.capture_performance),
-            Jk = mJ(null == Qk ? void 0 : Qk.capturePerformance),
-            dk = !!(lh(Hk) ? Hk : Jk);
-          return ck || xk || dk ? {
-            recordHeaders: ck,
-            recordBody: xk,
-            recordPerformance: dk
+            lV = (null == iV ? void 0 : iV.recordHeaders) || (null == kV ? void 0 : kV.recordHeaders),
+            fV = (null == iV ? void 0 : iV.recordBody) || (null == kV ? void 0 : kV.recordBody),
+            KV = iy(this._instance.config.capture_performance),
+            yV = iy(null == kV ? void 0 : kV.capturePerformance),
+            IV = !!(gi(KV) ? KV : yV);
+          return lV || fV || IV ? {
+            recordHeaders: lV,
+            recordBody: fV,
+            recordPerformance: IV
           } : void 0
         }
         vn() {
-          var kk, mk;
-          const Gk = [],
-            hk = null === (kk = xh.__PosthogExtensions__) || void 0 === kk || null === (kk = kk.rrwebPlugins) || void 0 === kk ? void 0 : kk.getRecordConsolePlugin;
-          hk && this.hn && Gk.push(hk());
-          const ck = null === (mk = xh.__PosthogExtensions__) || void 0 === mk || null === (mk = mk.rrwebPlugins) || void 0 === mk ? void 0 : mk.getRecordNetworkPlugin;
-          if (this.wj && jh(ck))
-            if (!Yh.includes(hh.hostname) || this._forceAllowLocalhostNetworkCapture) {
-              const kk = jh(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
-              Gk.push(ck(Qk(Qk({}, ((kk, mk, Gk) => {
-                const hk = {
-                    payloadSizeLimitBytes: mc.payloadSizeLimitBytes,
-                    performanceEntryTypeToObserve: [...mc.performanceEntryTypeToObserve],
-                    payloadHostDenyList: [...mk.payloadHostDenyList || [], ...mc.payloadHostDenyList]
+          var VV, GV;
+          const FV = [],
+            iV = null === (VV = li.__PosthogExtensions__) || void 0 === VV || null === (VV = VV.rrwebPlugins) || void 0 === VV ? void 0 : VV.getRecordConsolePlugin;
+          iV && this.hn && FV.push(iV());
+          const lV = null === (GV = li.__PosthogExtensions__) || void 0 === GV || null === (GV = GV.rrwebPlugins) || void 0 === GV ? void 0 : GV.getRecordNetworkPlugin;
+          if (this.cX && di(lV))
+            if (!ui.includes(ki.hostname) || this._forceAllowLocalhostNetworkCapture) {
+              const VV = di(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
+              FV.push(lV(kV(kV({}, ((VV, GV, FV) => {
+                const iV = {
+                    payloadSizeLimitBytes: Fl.payloadSizeLimitBytes,
+                    performanceEntryTypeToObserve: [...Fl.performanceEntryTypeToObserve],
+                    payloadHostDenyList: [...GV.payloadHostDenyList || [], ...Fl.payloadHostDenyList]
                   },
-                  ck = !1 !== kk.session_recording.recordHeaders && mk.recordHeaders,
-                  xk = !1 !== kk.session_recording.recordBody && mk.recordBody,
-                  Hk = !1 !== kk.capture_performance && mk.recordPerformance,
-                  Jk = (kk => {
-                    const mk = kc(kk);
-                    return kk => ((null == kk ? void 0 : kk.requestBody) && (kk.requestBody = Hc(kk.requestBody, kk.requestHeaders, mk, "Request")), (null == kk ? void 0 : kk.responseBody) && (kk.responseBody = Hc(kk.responseBody, kk.responseHeaders, mk, "Response")), kk)
-                  })(hk),
-                  dk = mk => {
-                    return Jk(((kk, mk, Gk) => {
-                      var Qk;
-                      if (null == Gk ? void 0 : Gk(kk.name)) return;
-                      const hk = Oh(kk.name);
-                      let ck = 0 === mk.indexOf("http") ? null === (Qk = Oh(mk)) || void 0 === Qk ? void 0 : Qk.pathname : mk;
-                      "/" === ck && (ck = "");
-                      const xk = null == hk ? void 0 : hk.pathname.replace(ck || "", "");
-                      return hk && xk && xc.some((kk => 0 === xk.indexOf(kk))) ? void 0 : kk
-                    })((cc((Qk = mk).requestHeaders), cc(Qk.responseHeaders), Qk), kk.api_host, Gk));
-                    var Qk
+                  lV = !1 !== VV.session_recording.recordHeaders && GV.recordHeaders,
+                  fV = !1 !== VV.session_recording.recordBody && GV.recordBody,
+                  KV = !1 !== VV.capture_performance && GV.recordPerformance,
+                  yV = (VV => {
+                    const GV = Gl(VV);
+                    return VV => ((null == VV ? void 0 : VV.requestBody) && (VV.requestBody = yl(VV.requestBody, VV.requestHeaders, GV, "Request")), (null == VV ? void 0 : VV.responseBody) && (VV.responseBody = yl(VV.responseBody, VV.responseHeaders, GV, "Response")), VV)
+                  })(iV),
+                  IV = GV => {
+                    return yV(((VV, GV, FV) => {
+                      var kV;
+                      if (null == FV ? void 0 : FV(VV.name)) return;
+                      const iV = ri(VV.name);
+                      let lV = 0 === GV.indexOf("http") ? null === (kV = ri(GV)) || void 0 === kV ? void 0 : kV.pathname : GV;
+                      "/" === lV && (lV = "");
+                      const fV = null == iV ? void 0 : iV.pathname.replace(lV || "", "");
+                      return iV && fV && Kl.some((VV => 0 === fV.indexOf(VV))) ? void 0 : VV
+                    })((fl((kV = GV).requestHeaders), fl(kV.responseHeaders), kV), VV.api_host, FV));
+                    var kV
                   },
-                  Zk = jh(kk.session_recording.maskNetworkRequestFn);
-                return Zk && jh(kk.session_recording.maskCapturedNetworkRequestFn) ? Dh.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Zk && (kk.session_recording.maskCapturedNetworkRequestFn = mk => {
-                  const Gk = kk.session_recording.maskNetworkRequestFn({
-                    url: mk.name
+                  dV = di(VV.session_recording.maskNetworkRequestFn);
+                return dV && di(VV.session_recording.maskCapturedNetworkRequestFn) ? Ci.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : dV && (VV.session_recording.maskCapturedNetworkRequestFn = GV => {
+                  const FV = VV.session_recording.maskNetworkRequestFn({
+                    url: GV.name
                   });
-                  return !Gk && mk.isInitial ? Gk : Qk(Qk({}, mk), {}, {
-                    name: null == Gk ? void 0 : Gk.url
+                  return !FV && GV.isInitial ? FV : kV(kV({}, GV), {}, {
+                    name: null == FV ? void 0 : FV.url
                   })
-                }), hk.maskRequestFn = jh(kk.session_recording.maskCapturedNetworkRequestFn) ? mk => {
-                  var Gk, Qk;
-                  const hk = dk(mk);
-                  if (!hk) return;
-                  const ck = hk.isInitial ? {
+                }), iV.maskRequestFn = di(VV.session_recording.maskCapturedNetworkRequestFn) ? GV => {
+                  var FV, kV;
+                  const iV = IV(GV);
+                  if (!iV) return;
+                  const lV = iV.isInitial ? {
                       name: "",
-                      entryType: hk.entryType,
-                      startTime: hk.startTime,
-                      duration: hk.duration,
-                      endTime: hk.endTime,
-                      timeOrigin: hk.timeOrigin,
-                      timestamp: hk.timestamp,
+                      entryType: iV.entryType,
+                      startTime: iV.startTime,
+                      duration: iV.duration,
+                      endTime: iV.endTime,
+                      timeOrigin: iV.timeOrigin,
+                      timestamp: iV.timestamp,
                       isInitial: !0
                     } : void 0,
-                    xk = null === (Gk = (Qk = kk.session_recording).maskCapturedNetworkRequestFn) || void 0 === Gk ? void 0 : Gk.call(Qk, hk);
-                  return Uh(xk) && ck ? (dc.add(ck), ck) : null != xk ? xk : void 0
-                } : kk => function(kk) {
-                  if (!nh(kk)) return kk.requestBody = Jc(kk.requestBody, "Request"), kk.responseBody = Jc(kk.responseBody, "Response"), kk
-                }(dk(kk)), Qk(Qk(Qk({}, mc), hk), {}, {
-                  recordHeaders: ck,
-                  recordBody: xk,
-                  recordPerformance: Hk,
-                  recordInitialRequests: Hk,
-                  streamNetworkBody: !0 === kk.session_recording.streamNetworkBody
+                    fV = null === (FV = (kV = VV.session_recording).maskCapturedNetworkRequestFn) || void 0 === FV ? void 0 : FV.call(kV, iV);
+                  return Ri(fV) && lV ? (dl.add(lV), lV) : null != fV ? fV : void 0
+                } : VV => function(VV) {
+                  if (!Mi(VV)) return VV.requestBody = Il(VV.requestBody, "Request"), VV.responseBody = Il(VV.responseBody, "Response"), VV
+                }(IV(VV)), kV(kV(kV({}, Fl), iV), {}, {
+                  recordHeaders: lV,
+                  recordBody: fV,
+                  recordPerformance: KV,
+                  recordInitialRequests: KV,
+                  streamNetworkBody: !0 === VV.session_recording.streamNetworkBody
                 })
-              })(this._instance.config, this.wj, kk)), {}, {
+              })(this._instance.config, this.cX, VV)), {}, {
                 captureFetchSynchronously: !0 === this._instance.config.__preview_replay_sync_fetch
               })))
-            } else GJ.info("NetworkCapture not started because we are on localhost.");
-          return Gk
+            } else ly.info("NetworkCapture not started because we are on localhost.");
+          return FV
         }
-        pn(kk) {
-          return this._instance.config.disable_capture_url_hashes ? oh(kk) : kk
+        pn(VV) {
+          return this._instance.config.disable_capture_url_hashes ? Oi(VV) : VV
         }
-        mn(kk) {
-          const mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? oh(kk) : this.pn(kk),
-            Gk = this._instance.config.mask_personal_data_properties ? [...TH, ...this._instance.config.custom_personal_data_properties || []] : [];
-          return this.gn(function(kk, mk) {
-            if (!kk || !mk || !mk.length) return kk;
-            const Gk = kk.split("#"),
-              Qk = Gk[1],
-              hk = (Gk[0] || "").split("?"),
-              ck = hk[1],
-              xk = hk[0],
-              Hk = (ck || "").split("&"),
-              Jk = [];
-            for (let Zk = 0; Hk.length > Zk; Zk++) {
-              const kk = Hk[Zk].split("=");
-              Zh(kk) && (mk.includes(kk[0]) ? Jk.push(kk[0] + "=<masked>") : Jk.push(Hk[Zk]))
+        mn(VV) {
+          const GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? Oi(VV) : this.pn(VV),
+            FV = this._instance.config.mask_personal_data_properties ? [...DK, ...this._instance.config.custom_personal_data_properties || []] : [];
+          return this.gn(function(VV, GV) {
+            if (!VV || !GV || !GV.length) return VV;
+            const FV = VV.split("#"),
+              kV = FV[1],
+              iV = (FV[0] || "").split("?"),
+              lV = iV[1],
+              fV = iV[0],
+              KV = (lV || "").split("&"),
+              yV = [];
+            for (let dV = 0; KV.length > dV; dV++) {
+              const VV = KV[dV].split("=");
+              Ii(VV) && (GV.includes(VV[0]) ? yV.push(VV[0] + "=<masked>") : yV.push(KV[dV]))
             }
-            let dk = xk;
-            return null != ck && (dk += "?" + Jk.join("&")), null != Qk && (dk += "#" + Qk), dk
-          }(mk, Gk))
+            let IV = fV;
+            return null != lV && (IV += "?" + yV.join("&")), null != kV && (IV += "#" + kV), IV
+          }(GV, FV))
         }
-        gn(kk) {
-          const mk = this._instance.config.session_recording;
-          if (mk.maskCapturedNetworkRequestFn) {
-            var Gk;
-            const Qk = mk.maskCapturedNetworkRequestFn({
-              name: kk
+        gn(VV) {
+          const GV = this._instance.config.session_recording;
+          if (GV.maskCapturedNetworkRequestFn) {
+            var FV;
+            const kV = GV.maskCapturedNetworkRequestFn({
+              name: VV
             });
-            return null !== (Gk = null == Qk ? void 0 : Qk.name) && void 0 !== Gk ? Gk : null == Qk ? void 0 : Qk.url
+            return null !== (FV = null == kV ? void 0 : kV.name) && void 0 !== FV ? FV : null == kV ? void 0 : kV.url
           }
-          if (mk.maskNetworkRequestFn) {
-            const Gk = mk.maskNetworkRequestFn({
-              url: kk
+          if (GV.maskNetworkRequestFn) {
+            const FV = GV.maskNetworkRequestFn({
+              url: VV
             });
-            return null == Gk ? void 0 : Gk.url
+            return null == FV ? void 0 : FV.url
           }
-          return kk
+          return VV
         }
-        yn(kk) {
+        yn(VV) {
           try {
-            return kk.rrwebMethod(), !0
-          } catch (mk) {
+            return VV.rrwebMethod(), !0
+          } catch (GV) {
             return 10 > this.ce.length ? this.ce.push({
-              enqueuedAt: kk.enqueuedAt || Date.now(),
-              attempt: kk.attempt + 1,
-              rrwebMethod: kk.rrwebMethod
-            }) : GJ.warn("could not emit queued rrweb event.", mk, kk), !1
+              enqueuedAt: VV.enqueuedAt || Date.now(),
+              attempt: VV.attempt + 1,
+              rrwebMethod: VV.rrwebMethod
+            }) : ly.warn("could not emit queued rrweb event.", GV, VV), !1
           }
         }
-        Vt(kk, mk) {
-          return this.yn(hJ((() => xJ().addCustomEvent(kk, mk))))
+        Vt(VV, GV) {
+          return this.yn(Ky((() => Iy().addCustomEvent(VV, GV))))
         }
         bn() {
-          var kk;
-          return this.ae && !0 === (null === (kk = this._instance.config.session_recording) || void 0 === kk ? void 0 : kk.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
+          var VV;
+          return this.ae && !0 === (null === (VV = this._instance.config.session_recording) || void 0 === VV ? void 0 : VV.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
         }
-        wn(kk) {
+        wn(VV) {
           if (!this.bn()) return !1;
           try {
-            const mk = xJ();
-            return !!mk && (mk.addCustomEvent("$json_ld", kk), this.bn())
-          } catch (kk) {
+            const GV = Iy();
+            return !!GV && (GV.addCustomEvent("$json_ld", VV), this.bn())
+          } catch (VV) {
             return !1
           }
         }
         kn() {
-          let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           Promise.resolve().then((() => {
-            var mk;
-            return null === (mk = this._n) || void 0 === mk ? void 0 : mk.scan(kk)
+            var GV;
+            return null === (GV = this._n) || void 0 === GV ? void 0 : GV.scan(VV)
           }))
         }
         Sn() {
           try {
-            if (this._instance.config.capture_pageview || !mh) return;
-            const kk = new URL(mh.location.href),
-              mk = this.mn(kk.origin + kk.pathname + kk.search);
-            this.xn !== mk && (this.xn = mk, this.Vt("$url_changed", {
-              href: mk
+            if (this._instance.config.capture_pageview || !Vi) return;
+            const VV = new URL(Vi.location.href),
+              GV = this.mn(VV.origin + VV.pathname + VV.search);
+            this.xn !== GV && (this.xn = GV, this.Vt("$url_changed", {
+              href: GV
             }))
-          } catch (kk) {}
+          } catch (VV) {}
         }
         Cn() {
           if (this.ce.length) {
-            const kk = [...this.ce];
-            this.ce = [], kk.forEach((kk => {
-              Date.now() - kk.enqueuedAt > 2e3 || this.yn(kk)
+            const VV = [...this.ce];
+            this.ce = [], VV.forEach((VV => {
+              Date.now() - VV.enqueuedAt > 2e3 || this.yn(VV)
             }))
           }
         }
         jt() {
-          return this.yn(hJ((() => xJ().takeFullSnapshot())))
+          return this.yn(Ky((() => Iy().takeFullSnapshot())))
         }
         get In() {
-          var kk, mk, Gk;
-          if ((null === (kk = this.re) || void 0 === kk ? void 0 : kk.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
-            var Qk;
-            const kk = null === (Qk = this._instance.config.session_recording) || void 0 === Qk ? void 0 : Qk.trigger_pending_buffer_interval_millis;
-            return gh(kk) && Number.isFinite(kk) && kk >= 1e3 && 36e5 >= kk ? kk : 6e4
+          var VV, GV, FV;
+          if ((null === (VV = this.re) || void 0 === VV ? void 0 : VV.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
+            var kV;
+            const VV = null === (kV = this._instance.config.session_recording) || void 0 === kV ? void 0 : kV.trigger_pending_buffer_interval_millis;
+            return ei(VV) && Number.isFinite(VV) && VV >= 1e3 && 36e5 >= VV ? VV : 6e4
           }
-          return null !== (mk = null === (Gk = this._instance.config.session_recording) || void 0 === Gk ? void 0 : Gk.full_snapshot_interval_millis) && void 0 !== mk ? mk : 3e5
+          return null !== (GV = null === (FV = this._instance.config.session_recording) || void 0 === FV ? void 0 : FV.full_snapshot_interval_millis) && void 0 !== GV ? GV : 3e5
         }
         Mn() {
           if (this.Tn && clearInterval(this.Tn), !0 === this.de) return;
-          const kk = this.In;
-          kk && (this.Tn = setInterval((() => {
+          const VV = this.In;
+          VV && (this.Tn = setInterval((() => {
             this.jt()
-          }), kk))
+          }), VV))
         }
-        Bt(kk) {
-          "event" === kk && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
+        Bt(VV) {
+          "event" === VV && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
         }
         En() {
-          var kk;
-          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (kk = this._n) || void 0 === kk || kk.scan(), clearInterval(this.Tn), GJ.info("recording paused due to URL blocker"), this.Vt("recording paused", {
+          var VV;
+          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (VV = this._n) || void 0 === VV || VV.scan(), clearInterval(this.Tn), ly.info("recording paused due to URL blocker"), this.Vt("recording paused", {
             reason: "url blocker"
           }))
         }
         An() {
-          var kk;
-          this.Y.urlBlocked && (null === (kk = this._n) || void 0 === kk || kk.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
+          var VV;
+          this.Y.urlBlocked && (null === (VV = this._n) || void 0 === VV || VV.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
             reason: "left blocked url"
-          }), GJ.info("recording resumed"))
+          }), ly.info("recording resumed"))
         }
-        $n(kk, mk) {
-          var Gk;
-          if ("event" === kk && this.Rn(), !this.ue && (null === (Gk = this.re) || void 0 === Gk ? void 0 : Gk.hasPendingTriggers(this.sessionId))) {
+        $n(VV, GV) {
+          var FV;
+          if ("event" === VV && this.Rn(), !this.ue && (null === (FV = this.re) || void 0 === FV ? void 0 : FV.hasPendingTriggers(this.sessionId))) {
             this.ue = !0;
             try {
-              var Qk, hk;
-              const Gk = "url" === kk ? Nc : Wc;
-              null === (Qk = this._instance.persistence) || void 0 === Qk || Qk.register({
-                [Gk]: this.sessionId
-              }), null === (hk = this.re) || void 0 === hk || hk.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(kk + "_trigger_matched", {
-                ["url" === kk ? "matchedUrl" : "matchedEvent"]: mk
+              var kV, iV;
+              const FV = "url" === VV ? Hl : nl;
+              null === (kV = this._instance.persistence) || void 0 === kV || kV.register({
+                [FV]: this.sessionId
+              }), null === (iV = this.re) || void 0 === iV || iV.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(VV + "_trigger_matched", {
+                ["url" === VV ? "matchedUrl" : "matchedEvent"]: GV
               })
             } finally {
               this.ue = !1
@@ -8051,95 +8049,95 @@ export const modules = {
           return !!this.se
         }
         get ne() {
-          const kk = this._instance.get_property("$session_recording_remote_config");
-          if (!kk) return;
-          let mk;
+          const VV = this._instance.get_property("$session_recording_remote_config");
+          if (!VV) return;
+          let GV;
           try {
-            mk = Mh(kk) ? kk : JSON.parse(kk)
-          } catch (kk) {
-            return void GJ.warn("persisted remote config for session recording is invalid and will be ignored", kk)
+            GV = Xi(VV) ? VV : JSON.parse(VV)
+          } catch (VV) {
+            return void ly.warn("persisted remote config for session recording is invalid and will be ignored", VV)
           }
           if (!this.isStarted && !this.Ue) {
-            var Gk;
-            const Qk = null !== (Gk = mk.cache_timestamp) && void 0 !== Gk ? Gk : Date.now();
-            if (Date.now() - Qk > 36e5) return void GJ.info("persisted remote config for session recording is stale and will be ignored", {
-              cacheTimestamp: Qk,
-              persistedConfig: kk
+            var FV;
+            const kV = null !== (FV = GV.cache_timestamp) && void 0 !== FV ? FV : Date.now();
+            if (Date.now() - kV > 36e5) return void ly.info("persisted remote config for session recording is stale and will be ignored", {
+              cacheTimestamp: kV,
+              persistedConfig: VV
             })
           }
-          return mk
+          return GV
         }
-        On(kk, mk, Gk) {
-          this._instance.get_property(kk) && (mk(), Gk())
+        On(VV, GV, FV) {
+          this._instance.get_property(VV) && (GV(), FV())
         }
-        start(kk) {
-          var mk, Gk;
-          const Qk = this.ne;
-          if (!Qk) return void GJ.info("remote config must be stored in persistence before recording can start");
+        start(VV) {
+          var GV, FV;
+          const kV = this.ne;
+          if (!kV) return void ly.info("remote config must be stored in persistence before recording can start");
           if (!this.isStarted) {
-            const kk = !1 !== this.de && !this.we;
-            this.Ke(kk ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = kk, this.be = !1
+            const VV = !1 !== this.de && !this.we;
+            this.Ke(VV ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = VV, this.be = !1
           }
           this.Pe && (this.Pn(), this.tn());
           const {
-            sessionId: hk,
-            windowId: ck,
-            sessionStartTimestamp: xk
+            sessionId: iV,
+            windowId: lV,
+            sessionStartTimestamp: fV
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = hk, this.je = ck, this._sessionStartTimestamp = xk, this.Ln(), null === (mk = this._instance.persistence) || void 0 === mk || mk.unregister("$debug_first_full_snapshot_timestamp"), (null == Qk ? void 0 : Qk.endpoint) && (this.oe = null == Qk ? void 0 : Qk.endpoint), this.re = 2 === (null == Qk ? void 0 : Qk.version) && (null == Qk ? void 0 : Qk.triggerGroups) && Qk.triggerGroups.length > 0 ? new IH(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new iH(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(Qk), null === (Gk = this.Wt) || void 0 === Gk || Gk.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((kk, mk) => this.$n(kk, mk))), this.On(Oc, (() => {
+          this.Xt = iV, this.je = lV, this._sessionStartTimestamp = fV, this.Ln(), null === (GV = this._instance.persistence) || void 0 === GV || GV.unregister("$debug_first_full_snapshot_timestamp"), (null == kV ? void 0 : kV.endpoint) && (this.oe = null == kV ? void 0 : kV.endpoint), this.re = 2 === (null == kV ? void 0 : kV.version) && (null == kV ? void 0 : kV.triggerGroups) && kV.triggerGroups.length > 0 ? new mK(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new BK(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(kV), null === (FV = this.Wt) || void 0 === FV || FV.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((VV, GV) => this.$n(VV, GV))), this.On(Zl, (() => {
             this.overrideSampling()
           }), (() => {
-            var kk;
-            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(Oc)
-          })), this.On(Kc, (() => {
+            var VV;
+            return null === (VV = this._instance.persistence) || void 0 === VV ? void 0 : VV.unregister(Zl)
+          })), this.On(Wl, (() => {
             this.overrideLinkedFlag()
           }), (() => {
-            var kk;
-            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(Kc)
-          })), this.On(tc, (() => {
+            var VV;
+            return null === (VV = this._instance.persistence) || void 0 === VV ? void 0 : VV.unregister(Wl)
+          })), this.On(Sl, (() => {
             this.overrideTrigger("event")
           }), (() => {
-            var kk;
-            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(tc)
-          })), this.On(bc, (() => {
+            var VV;
+            return null === (VV = this._instance.persistence) || void 0 === VV ? void 0 : VV.unregister(Sl)
+          })), this.On(vl, (() => {
             this.overrideTrigger("url")
           }), (() => {
-            var kk;
-            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(bc)
-          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (Eh(mh, "beforeunload", this.Ze), Eh(mh, "pagehide", this.en), Eh(mh, "offline", this.nn), Eh(mh, "online", this.rn), Eh(Qh, "visibilitychange", this.sn), !this.De && jh(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && jh(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
-            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((kk, mk, Gk) => {
-              var Qk;
-              null === (Qk = this.Ne) || void 0 === Qk || Qk.call(this), this.Ne = void 0, this.qe(kk, mk, Gk)
+            var VV;
+            return null === (VV = this._instance.persistence) || void 0 === VV ? void 0 : VV.unregister(vl)
+          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (Ei(Vi, "beforeunload", this.Ze), Ei(Vi, "pagehide", this.en), Ei(Vi, "offline", this.nn), Ei(Vi, "online", this.rn), Ei(Fi, "visibilitychange", this.sn), !this.De && di(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && di(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
+            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((VV, GV, FV) => {
+              var kV;
+              null === (kV = this.Ne) || void 0 === kV || kV.call(this), this.Ne = void 0, this.qe(VV, GV, FV)
             }))
-          })) : jh(this.Yt.on) || GJ.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), Uh(this.Le) && (this.Le = this._instance.on("eventCaptured", (kk => {
+          })) : di(this.Yt.on) || ly.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), Ri(this.Le) && (this.Le = this._instance.on("eventCaptured", (VV => {
             try {
-              if ("$pageview" === kk.event) {
-                const mk = (null == kk ? void 0 : kk.properties.$current_url) ? this.mn(kk.properties.$current_url) : "";
-                if (!mk) return;
+              if ("$pageview" === VV.event) {
+                const GV = (null == VV ? void 0 : VV.properties.$current_url) ? this.mn(VV.properties.$current_url) : "";
+                if (!GV) return;
                 this.Vt("$pageview", {
-                  href: mk
+                  href: GV
                 })
               }
-            } catch (kk) {
-              GJ.error("Could not add $pageview to rrweb session", kk)
+            } catch (VV) {
+              ly.error("Could not add $pageview to rrweb session", VV)
             }
-          }))), "active" === this.status && this.qt(kk || "recording_initialized"))
+          }))), "active" === this.status && this.qt(VV || "recording_initialized"))
         }
         Fn() {
-          var kk, mk, Gk, Qk, hk, ck;
-          null == mh || mh.removeEventListener("beforeunload", this.Ze), null == mh || mh.removeEventListener("pagehide", this.en), null == mh || mh.removeEventListener("offline", this.nn), null == mh || mh.removeEventListener("online", this.rn), null == Qh || Qh.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (kk = this.Le) || void 0 === kk || kk.call(this), this.Le = void 0, null === (mk = this.Wt) || void 0 === mk || mk.call(this), this.Wt = void 0, null === (Gk = this.De) || void 0 === Gk || Gk.call(this), this.De = void 0, null === (Qk = this.Fe) || void 0 === Qk || Qk.call(this), this.Fe = void 0, null === (hk = this.Ne) || void 0 === hk || hk.call(this), this.Ne = void 0, null === (ck = this.re) || void 0 === ck || ck.stop(), this.qn(), this.Pn()
+          var VV, GV, FV, kV, iV, lV;
+          null == Vi || Vi.removeEventListener("beforeunload", this.Ze), null == Vi || Vi.removeEventListener("pagehide", this.en), null == Vi || Vi.removeEventListener("offline", this.nn), null == Vi || Vi.removeEventListener("online", this.rn), null == Fi || Fi.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (VV = this.Le) || void 0 === VV || VV.call(this), this.Le = void 0, null === (GV = this.Wt) || void 0 === GV || GV.call(this), this.Wt = void 0, null === (FV = this.De) || void 0 === FV || FV.call(this), this.De = void 0, null === (kV = this.Fe) || void 0 === kV || kV.call(this), this.Fe = void 0, null === (iV = this.Ne) || void 0 === iV || iV.call(this), this.Ne = void 0, null === (lV = this.re) || void 0 === lV || lV.stop(), this.qn(), this.Pn()
         }
         Pn() {
           this.Oe += 1, this.Ae = [], this.$e = 0, this.jn = void 0, this.Pe = !1
         }
         qn() {
-          var kk, mk;
-          null === (kk = this.Bn) || void 0 === kk || kk.stop(), this.ce = [], null === (mk = this._n) || void 0 === mk || mk.stop(), this._n = void 0, this.ae = !1;
+          var VV, GV;
+          null === (VV = this.Bn) || void 0 === VV || VV.stop(), this.ce = [], null === (GV = this._n) || void 0 === GV || GV.stop(), this._n = void 0, this.ae = !1;
           try {
-            var Gk;
-            null === (Gk = this.se) || void 0 === Gk || Gk.call(this)
-          } catch (kk) {
-            GJ.warn("could not stop rrweb", kk)
+            var FV;
+            null === (FV = this.se) || void 0 === FV || FV.call(this)
+          } catch (VV) {
+            ly.warn("could not stop rrweb", VV)
           }
           this.se = void 0
         }
@@ -8147,17 +8145,17 @@ export const modules = {
           if (!this.jn || 0 === this.$e) return !1;
           if (this.Pe) return !0;
           this.Pe = !0, this.Hn = void 0;
-          const kk = this.Oe;
+          const VV = this.Oe;
           return this.Nn(), this.qn(), this.jn.catch((() => {})).then((() => {
-            kk === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), GJ.info("stopped"))
+            VV === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), ly.info("stopped"))
           })).catch((() => {
-            this.Pe = !1, this.Un(), this.Fn(), GJ.info("stopped")
+            this.Pe = !1, this.Un(), this.Fn(), ly.info("stopped")
           })), !0
         }
         stop() {
           if (this.qn(), this.Ue) this.Xe();
           else if (this.zn()) return;
-          this.Ye(), this.tn(), this.Un(), this.Fn(), GJ.info("stopped")
+          this.Ye(), this.tn(), this.Un(), this.Fn(), ly.info("stopped")
         }
         Un() {
           this.Ke(void 0, {
@@ -8167,205 +8165,205 @@ export const modules = {
         flushBeforeIdentityReset() {
           (this.isStarted || this.Pe) && (this.Xe(), this.Ye())
         }
-        He(kk) {
+        He(VV) {
           this.Ue = !0, this.le = Date.now();
           try {
-            var mk, Gk;
-            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (mk = cJ()) || void 0 === mk || null === (Gk = mk.resetSnapshotCostState) || void 0 === Gk || Gk.call(mk), this.start("session_id_changed")
+            var GV, FV;
+            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (GV = yy()) || void 0 === GV || null === (FV = GV.resetSnapshotCostState) || void 0 === FV || FV.call(GV), this.start("session_id_changed")
           } finally {
             this.Ue = !1
           }
-          this.Ke(kk ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
+          this.Ke(VV ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
         }
-        Ke(kk) {
+        Ke(VV) {
           let {
-            preserveLogDedup: mk = !1
+            preserveLogDedup: GV = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.ge = !nh(kk), this.Hn = kk, nh(kk)) return void(mk || (this.Vn = void 0));
+          if (this.ge = !Mi(VV), this.Hn = VV, Mi(VV)) return void(GV || (this.Vn = void 0));
           if (this.Ue) return;
-          const Gk = `${this.sessionId}:${kk}`;
-          Gk !== this.Vn && (this.Vn = Gk, GJ.info(`holding buffer: ${kk}. nothing is uploaded until the user interacts with the page`))
+          const FV = `${this.sessionId}:${VV}`;
+          FV !== this.Vn && (this.Vn = FV, ly.info(`holding buffer: ${VV}. nothing is uploaded until the user interacts with the page`))
         }
         Rn() {
           this.isStarted || (this.we = !0), this.ge && (this.Ke(void 0), this.ye = !1, this.be && (this.be = !1, this.jt()), this.Gn())
         }
         discard() {
           let {
-            discardProducerEvents: kk = !1
+            discardProducerEvents: VV = !1
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.ge = !0, kk && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), GJ.info("discarded")
+          this.ge = !0, VV && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), ly.info("discarded")
         }
-        Qn(kk, mk, Gk, Qk, hk) {
-          if (-1 === Gk) return this.me += 1, void GJ.warn("could not stringify event - dropping it to keep the rest of the recording");
-          const ck = {
-            $snapshot_bytes: Gk,
-            $snapshot_data: mk,
-            $session_id: Qk,
-            $window_id: hk
+        Qn(VV, GV, FV, kV, iV) {
+          if (-1 === FV) return this.me += 1, void ly.warn("could not stringify event - dropping it to keep the rest of the recording");
+          const lV = {
+            $snapshot_bytes: FV,
+            $snapshot_data: GV,
+            $session_id: kV,
+            $window_id: iV
           };
-          "disabled" !== this.status ? (this.Zn(kk, Qk), this.Jn(ck)) : this.tn()
+          "disabled" !== this.status ? (this.Zn(VV, kV), this.Jn(lV)) : this.tn()
         }
         Kn() {
           try {
             this.Xn()
-          } catch (kk) {
-            this.Se || (this.Se = !0, GJ.error("could not track full snapshot cost", kk))
+          } catch (VV) {
+            this.Se || (this.Se = !0, ly.error("could not track full snapshot cost", VV))
           }
         }
         Xn() {
-          var kk, mk;
-          const Gk = null === (kk = cJ()) || void 0 === kk || null === (mk = kk.getLastSnapshotCost) || void 0 === mk ? void 0 : mk.call(kk);
-          Gk && Gk !== this.Wn && (this.Wn = Gk, 500 > Gk.durationMs || GJ.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
-            durationMs: Math.round(Gk.durationMs),
-            stylesheetMs: Math.round(Gk.stylesheetMs),
-            nodeCount: Gk.nodeCount,
-            cssRuleCount: Gk.cssRuleCount,
-            nonDeferrableCssRuleCount: Gk.nonDeferrableCssRuleCount,
-            deferredStylesheetCount: Gk.deferredStylesheetCount
+          var VV, GV;
+          const FV = null === (VV = yy()) || void 0 === VV || null === (GV = VV.getLastSnapshotCost) || void 0 === GV ? void 0 : GV.call(VV);
+          FV && FV !== this.Wn && (this.Wn = FV, 500 > FV.durationMs || ly.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
+            durationMs: Math.round(FV.durationMs),
+            stylesheetMs: Math.round(FV.stylesheetMs),
+            nodeCount: FV.nodeCount,
+            cssRuleCount: FV.cssRuleCount,
+            nonDeferrableCssRuleCount: FV.nonDeferrableCssRuleCount,
+            deferredStylesheetCount: FV.deferredStylesheetCount
           }))
         }
-        Zn(kk, mk) {
-          2 !== kk.type ? 3 === kk.type && (nh(this.Te) || this.Te === mk || this.Re === mk || (this.Re = mk, GJ.info("incremental snapshot for a session with no full snapshot - requesting one", {
-            sessionId: mk
-          }), this.jt())) : this.Te = mk
+        Zn(VV, GV) {
+          2 !== VV.type ? 3 === VV.type && (Mi(this.Te) || this.Te === GV || this.Re === GV || (this.Re = GV, ly.info("incremental snapshot for a session with no full snapshot - requesting one", {
+            sessionId: GV
+          }), this.jt())) : this.Te = GV
         }
-        Yn(kk) {
-          kk.counted && kk.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), kk.counted = !1, this.Ae = this.Ae.filter((mk => mk !== kk))
+        Yn(VV) {
+          VV.counted && VV.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), VV.counted = !1, this.Ae = this.Ae.filter((GV => GV !== VV))
         }
-        ti(kk, mk, Gk) {
-          kk.processed || kk.generation !== this.Oe || (kk.processed = !0, this.Qn(kk.event, mk, Gk, kk.targetSessionId, kk.targetWindowId))
+        ti(VV, GV, FV) {
+          VV.processed || VV.generation !== this.Oe || (VV.processed = !0, this.Qn(VV.event, GV, FV, VV.targetSessionId, VV.targetWindowId))
         }
-        ei(kk) {
+        ei(VV) {
           try {
-            let mk, Gk = kk.event;
-            if (kk.compressionEnabled) try {
+            let GV, FV = VV.event;
+            if (VV.compressionEnabled) try {
               ({
-                event: Gk,
-                size: mk
-              } = oJ(kk.event))
-            } catch (kk) {
-              GJ.warn("could not process queued compression event - will use uncompressed event", kk)
+                event: FV,
+                size: GV
+              } = Ty(VV.event))
+            } catch (VV) {
+              ly.warn("could not process queued compression event - will use uncompressed event", VV)
             }
-            nh(mk) && (mk = vx(kk.event));
+            Mi(GV) && (GV = Cf(VV.event));
             try {
-              this.ti(kk, Gk, mk)
-            } catch (kk) {
-              GJ.warn("could not capture queued compression event", kk)
+              this.ti(VV, FV, GV)
+            } catch (VV) {
+              ly.warn("could not capture queued compression event", VV)
             }
           } finally {
-            this.Yn(kk)
+            this.Yn(VV)
           }
         }
         Xe() {
-          [...this.Ae].forEach((kk => {
+          [...this.Ae].forEach((VV => {
             try {
-              this.ei(kk)
-            } catch (kk) {
-              GJ.warn("could not drain queued compression event", kk)
+              this.ei(VV)
+            } catch (VV) {
+              ly.warn("could not drain queued compression event", VV)
             }
           }))
         }
-        ni(kk, mk, Gk, Qk) {
-          var hk = this;
-          const xk = {
-            event: kk,
-            compressionEnabled: mk,
-            targetSessionId: Gk,
-            targetWindowId: Qk,
+        ni(VV, GV, FV, kV) {
+          var iV = this;
+          const fV = {
+            event: VV,
+            compressionEnabled: GV,
+            targetSessionId: FV,
+            targetWindowId: kV,
             generation: this.Oe,
             processed: !1,
             counted: !0
           };
-          this.Ae.push(xk), this.$e += 1;
-          const Hk = (Jk = ck((function*() {
+          this.Ae.push(fV), this.$e += 1;
+          const KV = (yV = lV((function*() {
             try {
-              if (xk.processed) return;
-              let Gk, Qk;
+              if (fV.processed) return;
+              let FV, kV;
               try {
-                const hk = mk ? lJ(kk) ? yield function(kk) {
-                  return RJ.apply(this, arguments)
-                }(kk): oJ(kk): {
-                  event: kk,
-                  size: vx(kk)
+                const iV = GV ? Oy(VV) ? yield function(VV) {
+                  return cy.apply(this, arguments)
+                }(VV): Ty(VV): {
+                  event: VV,
+                  size: Cf(VV)
                 };
-                Gk = hk.event, Qk = hk.size
-              } catch (mk) {
-                GJ.warn("could not process queued compression event - will use uncompressed event", mk), Gk = kk, Qk = vx(kk)
+                FV = iV.event, kV = iV.size
+              } catch (GV) {
+                ly.warn("could not process queued compression event - will use uncompressed event", GV), FV = VV, kV = Cf(VV)
               }
-              hk.ti(xk, Gk, Qk)
+              iV.ti(fV, FV, kV)
             } finally {
-              hk.Yn(xk)
+              iV.Yn(fV)
             }
           })), function() {
-            return Jk.apply(this, arguments)
+            return yV.apply(this, arguments)
           });
-          var Jk;
-          this.jn = this.jn ? this.jn.catch((() => {})).then(Hk) : Hk()
+          var yV;
+          this.jn = this.jn ? this.jn.catch((() => {})).then(KV) : KV()
         }
-        onRRwebEmit(kk) {
-          var mk, Gk, Qk, hk, ck, xk, Hk, Jk, dk, Zk, jk, Mk;
+        onRRwebEmit(VV) {
+          var GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV, MV;
           if (!this._instance.sessionManager) return;
-          if (this.Cn(), !kk || !Mh(kk)) return;
-          if (4 === kk.type) {
-            const mk = this.mn(kk.data.href);
-            if (this.xn = mk, !mk) return;
-            kk.data.href = mk
+          if (this.Cn(), !VV || !Xi(VV)) return;
+          if (4 === VV.type) {
+            const GV = this.mn(VV.data.href);
+            if (this.xn = GV, !GV) return;
+            VV.data.href = GV
           } else this.Sn();
-          if (null === (mk = this.re) || void 0 === mk || mk.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((kk, mk) => this.$n(kk, mk))), this.Y.urlBlocked && (5 !== (Zk = kk).type || "recording paused" !== Zk.data.tag)) return;
-          2 === kk.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (jk = this.Bn) || void 0 === jk || jk.reset(), null === (Mk = this._instance.persistence) || void 0 === Mk || Mk.register_once({
-            $debug_first_full_snapshot_timestamp: kk.timestamp
+          if (null === (GV = this.re) || void 0 === GV || GV.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((VV, GV) => this.$n(VV, GV))), this.Y.urlBlocked && (5 !== (dV = VV).type || "recording paused" !== dV.data.tag)) return;
+          2 === VV.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (XV = this.Bn) || void 0 === XV || XV.reset(), null === (MV = this._instance.persistence) || void 0 === MV || MV.register_once({
+            $debug_first_full_snapshot_timestamp: VV.timestamp
           }, void 0));
-          const nk = 2 === kk.type && (null === (Gk = this.re) || void 0 === Gk ? void 0 : Gk.hasPendingTriggers(this.sessionId));
-          nk && this.ii();
-          const ek = this.Bn ? this.Bn.throttleMutations(kk) : kk;
-          if (!ek) return void(!0 === this.de && this.he++);
-          const Xk = function(kk) {
-              const mk = kk;
-              if (mk && Mh(mk) && 6 === mk.type && Mh(mk.data) && "rrweb/console@1" === mk.data.plugin) {
-                mk.data.payload.payload.length > 10 && (mk.data.payload.payload = mk.data.payload.payload.slice(0, 10), mk.data.payload.payload.push("...[truncated]"));
-                const Gk = [];
-                for (let kk = 0; mk.data.payload.payload.length > kk; kk++) Gk.push(mk.data.payload.payload[kk] && mk.data.payload.payload[kk].length > 2e3 ? mk.data.payload.payload[kk].slice(0, 2e3) + "...[truncated]" : mk.data.payload.payload[kk]);
-                return mk.data.payload.payload = Gk, kk
+          const LV = 2 === VV.type && (null === (FV = this.re) || void 0 === FV ? void 0 : FV.hasPendingTriggers(this.sessionId));
+          LV && this.ii();
+          const jV = this.Bn ? this.Bn.throttleMutations(VV) : VV;
+          if (!jV) return void(!0 === this.de && this.he++);
+          const RV = function(VV) {
+              const GV = VV;
+              if (GV && Xi(GV) && 6 === GV.type && Xi(GV.data) && "rrweb/console@1" === GV.data.plugin) {
+                GV.data.payload.payload.length > 10 && (GV.data.payload.payload = GV.data.payload.payload.slice(0, 10), GV.data.payload.payload.push("...[truncated]"));
+                const FV = [];
+                for (let VV = 0; GV.data.payload.payload.length > VV; VV++) FV.push(GV.data.payload.payload[VV] && GV.data.payload.payload[VV].length > 2e3 ? GV.data.payload.payload[VV].slice(0, 2e3) + "...[truncated]" : GV.data.payload.payload[VV]);
+                return GV.data.payload.payload = FV, VV
               }
-              return kk
-            }(ek),
-            Uk = function(kk) {
-              return iJ(kk) ? kk.data.payload : null
-            }(Xk),
-            gk = function(kk) {
-              return IJ(kk) ? kk.data.payload : null
-            }(Xk),
-            lk = function(kk) {
-              return LJ(kk) ? kk.data.payload : null
-            }(Xk);
-          Uk || gk ? (null == Uk ? void 0 : Uk.lastActivityTimestamp) && (Xk.timestamp = Uk.lastActivityTimestamp) : (null == lk ? void 0 : lk.sessionId) || this.ri(Xk);
-          const pk = null !== (Qk = null !== (hk = null !== (ck = null == Uk ? void 0 : Uk.currentSessionId) && void 0 !== ck ? ck : null == gk ? void 0 : gk.nextSessionId) && void 0 !== hk ? hk : null == lk ? void 0 : lk.sessionId) && void 0 !== Qk ? Qk : this.Xt,
-            qk = null !== (xk = null !== (Hk = null !== (Jk = null == Uk ? void 0 : Uk.currentWindowId) && void 0 !== Jk ? Jk : null == gk ? void 0 : gk.nextWindowId) && void 0 !== Hk ? Hk : null == lk ? void 0 : lk.windowId) && void 0 !== xk ? xk : this.je;
-          if (!0 === this.de && ! function(kk) {
-              return LJ(kk) || iJ(kk) || IJ(kk)
-            }(Xk)) return void(function(kk) {
-            return 2 === kk.type || 4 === kk.type || 3 === kk.type && 9 !== kk.data.source
-          }(Xk) && this.he++);
-          2 === Xk.type && (this.he = 0), lk && (Xk.timestamp = lk.lastActivityTimestamp + lk.threshold);
-          const Ck = this.ae;
-          this.ae = !0, nk ? this.kn(!0) : Ck || this.kn();
-          const Rk = null === (dk = this._instance.config.session_recording.compress_events) || void 0 === dk || dk;
-          if (5 === Xk.type && "$json_ld" === Xk.data.tag) {
-            let mk;
+              return VV
+            }(jV),
+            eV = function(VV) {
+              return By(VV) ? VV.data.payload : null
+            }(RV),
+            gV = function(VV) {
+              return my(VV) ? VV.data.payload : null
+            }(RV),
+            YV = function(VV) {
+              return ay(VV) ? VV.data.payload : null
+            }(RV);
+          eV || gV ? (null == eV ? void 0 : eV.lastActivityTimestamp) && (RV.timestamp = eV.lastActivityTimestamp) : (null == YV ? void 0 : YV.sessionId) || this.ri(RV);
+          const wV = null !== (kV = null !== (iV = null !== (lV = null == eV ? void 0 : eV.currentSessionId) && void 0 !== lV ? lV : null == gV ? void 0 : gV.nextSessionId) && void 0 !== iV ? iV : null == YV ? void 0 : YV.sessionId) && void 0 !== kV ? kV : this.Xt,
+            oV = null !== (fV = null !== (KV = null !== (yV = null == eV ? void 0 : eV.currentWindowId) && void 0 !== yV ? yV : null == gV ? void 0 : gV.nextWindowId) && void 0 !== KV ? KV : null == YV ? void 0 : YV.windowId) && void 0 !== fV ? fV : this.je;
+          if (!0 === this.de && ! function(VV) {
+              return ay(VV) || By(VV) || my(VV)
+            }(RV)) return void(function(VV) {
+            return 2 === VV.type || 4 === VV.type || 3 === VV.type && 9 !== VV.data.source
+          }(RV) && this.he++);
+          2 === RV.type && (this.he = 0), YV && (RV.timestamp = YV.lastActivityTimestamp + YV.threshold);
+          const OV = this.ae;
+          this.ae = !0, LV ? this.kn(!0) : OV || this.kn();
+          const tV = null === (IV = this._instance.config.session_recording.compress_events) || void 0 === IV || IV;
+          if (5 === RV.type && "$json_ld" === RV.data.tag) {
+            let GV;
             try {
-              mk = mh ? this.mn(mh.location.href) : void 0
-            } catch (kk) {}
-            Xk.data.href = mk
+              GV = Vi ? this.mn(Vi.location.href) : void 0
+            } catch (VV) {}
+            RV.data.href = GV
           }
-          if (this.$e > 0 || Rk && lJ(Xk)) return void this.ni(Xk, Rk, pk, qk);
+          if (this.$e > 0 || tV && Oy(RV)) return void this.ni(RV, tV, wV, oV);
           const {
-            event: Pk,
-            size: Lk
-          } = Rk ? oJ(Xk) : {
-            event: Xk,
-            size: vx(Xk)
+            event: qV,
+            size: AV
+          } = tV ? Ty(RV) : {
+            event: RV,
+            size: Cf(RV)
           };
-          this.Qn(Xk, Pk, Lk, pk, qk)
+          this.Qn(RV, qV, AV, wV, oV)
         }
         get status() {
           return this.re ? this.re.getStatus({
@@ -8377,19 +8375,19 @@ export const modules = {
             eventTriggerMatching: this.tt,
             linkedFlagMatching: this.et,
             remoteConfig: this.ne
-          }) : cx
+          }) : Kf
         }
-        log(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
-          var Gk;
-          null === (Gk = this._instance.sessionRecording) || void 0 === Gk || Gk.onRRwebEmit({
+        log(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
+          var FV;
+          null === (FV = this._instance.sessionRecording) || void 0 === FV || FV.onRRwebEmit({
             type: 6,
             data: {
               plugin: "rrweb/console@1",
               payload: {
-                level: mk,
+                level: GV,
                 trace: [],
-                payload: [JSON.stringify(kk)]
+                payload: [JSON.stringify(VV)]
               }
             },
             timestamp: Date.now()
@@ -8399,24 +8397,24 @@ export const modules = {
           this.et.linkedFlagSeen = !0, this.jt(), this.Rn(), this.qt("linked_flag_overridden")
         }
         overrideSampling() {
-          var kk;
-          null === (kk = this._instance.persistence) || void 0 === kk || kk.register({
+          var VV;
+          null === (VV = this._instance.persistence) || void 0 === VV || VV.register({
             $session_is_sampled: this.sessionId,
             $replay_sample_rate: null
           }), this.jt(), this.Rn(), this.qt("sampling_overridden")
         }
-        overrideTrigger(kk) {
-          this.$n(kk), this.Rn()
+        overrideTrigger(VV) {
+          this.$n(VV), this.Rn()
         }
         oi() {
           try {
-            var kk;
-            const mk = null == mh || null === (kk = mh.location) || void 0 === kk ? void 0 : kk.href;
-            if (!mk) return;
-            const Gk = this.mn(mk);
-            if (!Gk) return;
-            return new URL(Gk).hostname || void 0
-          } catch (kk) {
+            var VV;
+            const GV = null == Vi || null === (VV = Vi.location) || void 0 === VV ? void 0 : VV.href;
+            if (!GV) return;
+            const FV = this.mn(GV);
+            if (!FV) return;
+            return new URL(FV).hostname || void 0
+          } catch (VV) {
             return
           }
         }
@@ -8429,64 +8427,64 @@ export const modules = {
           }), 2e3))
         }
         ai() {
-          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((kk => 5 === (null == kk ? void 0 : kk.type) && !iJ(kk) && !IJ(kk)))
+          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((VV => 5 === (null == VV ? void 0 : VV.type) && !By(VV) && !my(VV)))
         }
         li() {
-          var kk, mk;
-          return null !== (kk = null === (mk = this.re) || void 0 === mk ? void 0 : mk.getPendingTriggerConditions(this.sessionId)) && void 0 !== kk ? kk : []
+          var VV, GV;
+          return null !== (VV = null === (GV = this.re) || void 0 === GV ? void 0 : GV.getPendingTriggerConditions(this.sessionId)) && void 0 !== VV ? VV : []
         }
-        ui(kk) {
-          if ("buffering" !== kk) return nh(this.ci) || this._instance.register_for_session({
-            [rc]: []
+        ui(VV) {
+          if ("buffering" !== VV) return Mi(this.ci) || this._instance.register_for_session({
+            [Ql]: []
           }), void(this.ci = void 0);
-          const mk = this.li();
-          if (0 === mk.length) return nh(this.ci) || this._instance.register_for_session({
-            [rc]: []
+          const GV = this.li();
+          if (0 === GV.length) return Mi(this.ci) || this._instance.register_for_session({
+            [Ql]: []
           }), void(this.ci = void 0);
-          const Gk = mk.join(", "),
-            Qk = `${this.sessionId}:${Gk}`;
-          Qk !== this.ci && (this.ci = Qk, this._instance.register_for_session({
-            [rc]: mk
-          }), GJ.info(`buffering: ${Gk}`))
+          const FV = GV.join(", "),
+            kV = `${this.sessionId}:${FV}`;
+          kV !== this.ci && (this.ci = kV, this._instance.register_for_session({
+            [Ql]: GV
+          }), ly.info(`buffering: ${FV}`))
         }
         di() {
-          var kk;
-          return "memory" !== this._instance.config.persistence && !0 !== (null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.hi) && eH.At()
+          var VV;
+          return "memory" !== this._instance.config.persistence && !0 !== (null === (VV = this._instance.persistence) || void 0 === VV ? void 0 : VV.hi) && gK.At()
         }
         fi() {
-          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, eH.$t(this.an, this.Rt))
+          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, gK.$t(this.an, this.Rt))
         }
         Ln() {
           if (this.Ee || !this.di()) return;
           this.Ee = !0;
-          const kk = eH.Dt(this.an);
-          eH.Pt(this.an), Mh(kk) && Zh(kk.data) && 0 !== kk.data.length && Zh(kk.sizes) && kk.sizes.length === kk.data.length && gh(kk.size) && kk.sessionId === this.Xt && kk.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = kk))
+          const VV = gK.Dt(this.an);
+          gK.Pt(this.an), Xi(VV) && Ii(VV.data) && 0 !== VV.data.length && Ii(VV.sizes) && VV.sizes.length === VV.data.length && ei(VV.size) && VV.sessionId === this.Xt && VV.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = VV))
         }
         Ye() {
-          let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          var mk;
+          let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          var GV;
           if (this.Nn(), this.ge) return this.Rt;
-          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (kk && this.fi(), this.Rt);
-          const Gk = this.Rt;
-          null === (mk = this.re) || void 0 === mk || mk.ensureSamplingDecision(this.sessionId);
-          const hk = this.Ge(),
-            ck = this.status;
-          if (this.ui(ck), "buffering" === ck || "paused" === ck || "disabled" === ck || hk) return !kk || "active" !== ck && "sampled" !== ck || this.fi(), this.Gn(), this.Rt;
-          if (this.Rt !== Gk) return this.Rt;
-          if (Gk.data.length > 0) {
-            var xk;
-            const kk = this.oi();
-            ux(Gk).forEach((mk => {
+          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (VV && this.fi(), this.Rt);
+          const FV = this.Rt;
+          null === (GV = this.re) || void 0 === GV || GV.ensureSamplingDecision(this.sessionId);
+          const iV = this.Ge(),
+            lV = this.status;
+          if (this.ui(lV), "buffering" === lV || "paused" === lV || "disabled" === lV || iV) return !VV || "active" !== lV && "sampled" !== lV || this.fi(), this.Gn(), this.Rt;
+          if (this.Rt !== FV) return this.Rt;
+          if (FV.data.length > 0) {
+            var fV;
+            const VV = this.oi();
+            Jf(FV).forEach((GV => {
               try {
-                var Gk;
-                null === (Gk = this.Be) || void 0 === Gk || Gk.trackSize(mk.sessionId, mk.size), this.mi(Qk(Qk(Qk(Qk({
-                  $snapshot_bytes: mk.size,
-                  $snapshot_data: mk.data,
-                  $session_id: mk.sessionId,
-                  $window_id: mk.windowId,
-                  $lib: XH.LIB_NAME,
-                  $lib_version: XH.LIB_VERSION,
-                  $snapshot_host: kk
+                var FV;
+                null === (FV = this.Be) || void 0 === FV || FV.trackSize(GV.sessionId, GV.size), this.mi(kV(kV(kV(kV({
+                  $snapshot_bytes: GV.size,
+                  $snapshot_data: GV.data,
+                  $session_id: GV.sessionId,
+                  $window_id: GV.windowId,
+                  $lib: YK.LIB_NAME,
+                  $lib_version: YK.LIB_VERSION,
+                  $snapshot_host: VV
                 }, this.fe > 0 ? {
                   $sdk_debug_replay_throttled_mutations_dropped: this.fe
                 } : {}), this.ve > 0 ? {
@@ -8496,27 +8494,27 @@ export const modules = {
                 } : {}), this.me > 0 ? {
                   $sdk_debug_replay_unstringifiable_events_dropped: this.me
                 } : {}))
-              } catch (kk) {
-                GJ.warn("could not capture snapshot chunk - skipping it", kk)
+              } catch (VV) {
+                ly.warn("could not capture snapshot chunk - skipping it", VV)
               }
-            })), nh(this.pi) || (eH.Pt(this.an), this.pi = void 0), null === (xk = this.re) || void 0 === xk || xk.onFlushComplete()
+            })), Mi(this.pi) || (gK.Pt(this.an), this.pi = void 0), null === (fV = this.re) || void 0 === fV || fV.onFlushComplete()
           }
           return this.tn()
         }
-        Jn(kk) {
-          var mk;
-          const Gk = 2 + ((null === (mk = this.Rt) || void 0 === mk ? void 0 : mk.data.length) || 0),
-            Qk = kk.$session_id,
-            hk = this.Rt.sessionId !== Qk;
-          if (hk || !0 !== this.de && !this.ge && this.Rt.size + kk.$snapshot_bytes + Gk > 943718.4) {
-            const mk = this.Xt;
-            if (this.Rt = this.Ye(), this.Xt !== mk) return;
-            hk && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = Qk, this.Rt.windowId = kk.$window_id
+        Jn(VV) {
+          var GV;
+          const FV = 2 + ((null === (GV = this.Rt) || void 0 === GV ? void 0 : GV.data.length) || 0),
+            kV = VV.$session_id,
+            iV = this.Rt.sessionId !== kV;
+          if (iV || !0 !== this.de && !this.ge && this.Rt.size + VV.$snapshot_bytes + FV > 943718.4) {
+            const GV = this.Xt;
+            if (this.Rt = this.Ye(), this.Xt !== GV) return;
+            iV && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = kV, this.Rt.windowId = VV.$window_id
           }
-          this.ge && (this.be || this.Rt.size + kk.$snapshot_bytes + Gk > 943718.4) ? this.be = !0 : (this.Rt.size += kk.$snapshot_bytes, this.Rt.data.push(kk.$snapshot_data), this.Rt.sizes.push(kk.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
+          this.ge && (this.be || this.Rt.size + VV.$snapshot_bytes + FV > 943718.4) ? this.be = !0 : (this.Rt.size += VV.$snapshot_bytes, this.Rt.data.push(VV.$snapshot_data), this.Rt.sizes.push(VV.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
         }
-        mi(kk) {
-          this._instance.capture("$snapshot", kk, {
+        mi(VV) {
+          this._instance.capture("$snapshot", VV, {
             _url: this._instance.requestRouter.endpointFor("api", this.oe),
             _noTruncate: !0,
             _batchKey: "recordings",
@@ -8524,18 +8522,18 @@ export const modules = {
           })
         }
         get Qe() {
-          var kk, mk;
-          const Gk = null === (kk = this.Rt) || void 0 === kk ? void 0 : kk.data[(null === (mk = this.Rt) || void 0 === mk ? void 0 : mk.data.length) - 1];
-          return Gk ? Gk.timestamp - this._sessionStartTimestamp : null
+          var VV, GV;
+          const FV = null === (VV = this.Rt) || void 0 === VV ? void 0 : VV.data[(null === (GV = this.Rt) || void 0 === GV ? void 0 : GV.data.length) - 1];
+          return FV ? FV.timestamp - this._sessionStartTimestamp : null
         }
         ii() {
           if (!this.Rt || 0 === this.Rt.data.length) return this.tn();
-          let kk = -1;
-          for (let mk = this.Rt.data.length - 1; mk >= 0; mk--)
-            if (4 === this.Rt.data[mk].type) {
-              kk = mk;
+          let VV = -1;
+          for (let GV = this.Rt.data.length - 1; GV >= 0; GV--)
+            if (4 === this.Rt.data[GV].type) {
+              VV = GV;
               break
-            } return 0 > kk ? this.tn() : (this.Rt.data = this.Rt.data.slice(kk), this.Rt.sizes = this.Rt.sizes.slice(kk), this.Rt.size = this.Rt.sizes.reduce(((kk, mk) => kk + mk), 0), this.Rt)
+            } return 0 > VV ? this.tn() : (this.Rt.data = this.Rt.data.slice(VV), this.Rt.sizes = this.Rt.sizes.slice(VV), this.Rt.size = this.Rt.sizes.reduce(((VV, GV) => VV + GV), 0), this.Rt)
         }
         tn() {
           return this.Rt = {
@@ -8546,21 +8544,21 @@ export const modules = {
             windowId: this.je
           }, this.Rt
         }
-        qt(kk, mk) {
+        qt(VV, GV) {
           this._instance.register_for_session({
-            [hx]: kk
-          }), GJ.info(kk.replace("_", " "), mk), "session_id_changed" !== kk && this.Vt("$recording_started", Qk({
-            reason: kk
-          }, mk))
+            [ff]: VV
+          }), ly.info(VV.replace("_", " "), GV), "session_id_changed" !== VV && this.Vt("$recording_started", kV({
+            reason: VV
+          }, GV))
         }
-        gi(kk) {
-          var mk;
-          return 3 === kk.type && -1 !== QJ.indexOf(null === (mk = kk.data) || void 0 === mk ? void 0 : mk.source)
+        gi(VV) {
+          var GV;
+          return 3 === VV.type && -1 !== fy.indexOf(null === (GV = VV.data) || void 0 === GV ? void 0 : GV.source)
         }
-        ri(kk) {
-          const mk = this.gi(kk);
-          mk || !0 === this.de || kk.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
-            eventTimestamp: kk.timestamp,
+        ri(VV) {
+          const GV = this.gi(VV);
+          GV || !0 === this.de || VV.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
+            eventTimestamp: VV.timestamp,
             lastActivityTimestamp: this.le,
             threshold: this.te,
             bufferLength: this.Rt.data.length,
@@ -8569,55 +8567,55 @@ export const modules = {
             windowId: this.je
           }), this.Ye());
           const {
-            windowId: Gk,
-            sessionId: Qk
-          } = this.Yt.checkAndGetSessionAndWindowId(!mk, kk.timestamp);
-          let hk = !1;
-          if (mk && (this.le = kk.timestamp, this.de)) {
-            const mk = "unknown" === this.de;
-            this.de = !1, mk || (this.Vt("sessionNoLongerIdle", {
+            windowId: FV,
+            sessionId: kV
+          } = this.Yt.checkAndGetSessionAndWindowId(!GV, VV.timestamp);
+          let iV = !1;
+          if (GV && (this.le = VV.timestamp, this.de)) {
+            const GV = "unknown" === this.de;
+            this.de = !1, GV || (this.Vt("sessionNoLongerIdle", {
               reason: "user activity",
-              type: kk.type
-            }), hk = !0)
+              type: VV.type
+            }), iV = !0)
           }
-          const ck = this.Xt !== Qk,
-            xk = this.je !== Gk;
-          if (this.je = Gk, this.Xt = Qk, ck || xk) {
-            const kk = ck && !1 !== this.de;
-            kk && (this.de = "unknown"), this.He(kk)
-          } else if (mk && this.Rn(), hk) {
-            var Hk;
-            const kk = ["sampled", "active"].includes(this.status) || (null === (Hk = this.re) || void 0 === Hk ? void 0 : Hk.hasPendingTriggers(this.sessionId));
-            this.he > 0 && kk && this.jt(), this.kn(), this.Mn()
+          const lV = this.Xt !== kV,
+            fV = this.je !== FV;
+          if (this.je = FV, this.Xt = kV, lV || fV) {
+            const VV = lV && !1 !== this.de;
+            VV && (this.de = "unknown"), this.He(VV)
+          } else if (GV && this.Rn(), iV) {
+            var KV;
+            const VV = ["sampled", "active"].includes(this.status) || (null === (KV = this.re) || void 0 === KV ? void 0 : KV.hasPendingTriggers(this.sessionId));
+            this.he > 0 && VV && this.jt(), this.kn(), this.Mn()
           }
         }
         ze() {
-          var kk;
-          null === (kk = this.re) || void 0 === kk || kk.clearConditionalRecordingPersistence()
+          var VV;
+          null === (VV = this.re) || void 0 === VV || VV.clearConditionalRecordingPersistence()
         }
         get sdkDebugProperties() {
-          var kk;
+          var VV;
           return {
             $recording_status: this.status,
             $sdk_debug_replay_flush_hold_reason: this.Hn,
             $sdk_debug_replay_internal_buffer_length: this.Rt.data.length,
             $sdk_debug_replay_internal_buffer_size: this.Rt.size,
             $sdk_debug_session_start: this._sessionStartTimestamp,
-            $sdk_debug_replay_flushed_size: null === (kk = this.Be) || void 0 === kk ? void 0 : kk.currentTrackedSize(this.sessionId),
+            $sdk_debug_replay_flushed_size: null === (VV = this.Be) || void 0 === VV ? void 0 : VV.currentTrackedSize(this.sessionId),
             $sdk_debug_replay_rrweb_error: this.ke,
-            [Gx]: this.yi,
-            [Qx]: this._e
+            [kf]: this.yi,
+            [lf]: this._e
           }
         }
         get yi() {
-          var kk, mk, Gk;
-          return !!this.se && (null === (kk = null === (mk = xJ()) || void 0 === mk || null === (Gk = mk.isRecording) || void 0 === Gk ? void 0 : Gk.call(mk)) || void 0 === kk || kk)
+          var VV, GV, FV;
+          return !!this.se && (null === (VV = null === (GV = Iy()) || void 0 === GV || null === (FV = GV.isRecording) || void 0 === FV ? void 0 : FV.call(GV)) || void 0 === VV || VV)
         }
         Dn() {
-          var kk;
+          var VV;
           if (this.se) return;
           this._e = !0;
-          const mk = {
+          const GV = {
               blockClass: "ph-no-capture",
               blockSelector: void 0,
               ignoreClass: "ph-ignore-input",
@@ -8639,136 +8637,136 @@ export const modules = {
               sampling: void 0,
               attributeFilter: void 0
             },
-            Gk = this._instance.config.session_recording;
-          for (const [Zk, jk] of Object.entries(Gk || {}))
-            if (Zk in mk)
-              if ("maskInputOptions" === Zk) mk.maskInputOptions = Qk({
+            FV = this._instance.config.session_recording;
+          for (const [dV, XV] of Object.entries(FV || {}))
+            if (dV in GV)
+              if ("maskInputOptions" === dV) GV.maskInputOptions = kV({
                 password: !0
-              }, jk);
-              else if ("sampling" === Zk) {
-            const kk = null != jk ? jk : {},
-              Gk = {};
-            nh(kk.mousemove) || (Gk.mousemove = kk.mousemove), nh(kk.mouseInteraction) || (Gk.mouseInteraction = kk.mouseInteraction), mk.sampling = Gk
-          } else mk[Zk] = jk;
-          var hk, ck, xk, Hk;
-          !0 === (null == Gk ? void 0 : Gk.captureJsonLd) && !0 !== mk.slimDOMOptions && "all" !== mk.slimDOMOptions && (mk.slimDOMOptions = Qk(Qk({}, mk.slimDOMOptions), {}, {
+              }, XV);
+              else if ("sampling" === dV) {
+            const VV = null != XV ? XV : {},
+              FV = {};
+            Mi(VV.mousemove) || (FV.mousemove = VV.mousemove), Mi(VV.mouseInteraction) || (FV.mouseInteraction = VV.mouseInteraction), GV.sampling = FV
+          } else GV[dV] = XV;
+          var iV, lV, fV, KV;
+          !0 === (null == FV ? void 0 : FV.captureJsonLd) && !0 !== GV.slimDOMOptions && "all" !== GV.slimDOMOptions && (GV.slimDOMOptions = kV(kV({}, GV.slimDOMOptions), {}, {
             script: !0
-          })), this.dn && this.dn.enabled && (mk.recordCanvas = !0, mk.sampling = Qk(Qk({}, mk.sampling), {}, {
+          })), this.dn && this.dn.enabled && (GV.recordCanvas = !0, GV.sampling = kV(kV({}, GV.sampling), {}, {
             canvas: this.dn.fps
-          }), mk.dataURLOptions = {
+          }), GV.dataURLOptions = {
             type: "image/webp",
             quality: this.dn.quality
-          }, mk.canvasResolutionScale = this.cn, mk.canvasMasking = {
+          }, GV.canvasResolutionScale = this.cn, GV.canvasMasking = {
             configured: () => {
-              var kk;
-              return jh(null === (kk = this._instance.config.session_recording) || void 0 === kk || null === (kk = kk.canvasCapture) || void 0 === kk ? void 0 : kk.maskRegionsFn)
+              var VV;
+              return di(null === (VV = this._instance.config.session_recording) || void 0 === VV || null === (VV = VV.canvasCapture) || void 0 === VV ? void 0 : VV.maskRegionsFn)
             },
-            regionsFn: kk => {
-              var mk;
-              const Gk = null === (mk = this._instance.config.session_recording) || void 0 === mk || null === (mk = mk.canvasCapture) || void 0 === mk ? void 0 : mk.maskRegionsFn;
-              if (jh(Gk)) try {
-                var Qk;
-                return null !== (Qk = Gk(kk)) && void 0 !== Qk ? Qk : null
-              } catch (kk) {
-                return this.Ie || (this.Ie = !0, GJ.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", kk)), null
+            regionsFn: VV => {
+              var GV;
+              const FV = null === (GV = this._instance.config.session_recording) || void 0 === GV || null === (GV = GV.canvasCapture) || void 0 === GV ? void 0 : GV.maskRegionsFn;
+              if (di(FV)) try {
+                var kV;
+                return null !== (kV = FV(VV)) && void 0 !== kV ? kV : null
+              } catch (VV) {
+                return this.Ie || (this.Ie = !0, ly.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", VV)), null
               }
             }
-          }), this.ln && (mk.maskAllInputs = null === (hk = this.ln.maskAllInputs) || void 0 === hk || hk, mk.maskTextSelector = null !== (ck = this.ln.maskTextSelector) && void 0 !== ck ? ck : void 0, mk.blockSelector = null !== (xk = this.ln.blockSelector) && void 0 !== xk ? xk : void 0, mk.maskAllElementAttributes = null !== (Hk = this.ln.maskAllElementAttributes) && void 0 !== Hk && Hk), mk.maskAllElementAttributes && mk.maskAttributeFn && (mk.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, GJ.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
-          const Jk = xJ();
-          if (!Jk) return void GJ.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
-          this.Bn = null !== (kk = this.Bn) && void 0 !== kk ? kk : new MH(Jk, {
+          }), this.ln && (GV.maskAllInputs = null === (iV = this.ln.maskAllInputs) || void 0 === iV || iV, GV.maskTextSelector = null !== (lV = this.ln.maskTextSelector) && void 0 !== lV ? lV : void 0, GV.blockSelector = null !== (fV = this.ln.blockSelector) && void 0 !== fV ? fV : void 0, GV.maskAllElementAttributes = null !== (KV = this.ln.maskAllElementAttributes) && void 0 !== KV && KV), GV.maskAllElementAttributes && GV.maskAttributeFn && (GV.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, ly.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
+          const yV = Iy();
+          if (!yV) return void ly.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
+          this.Bn = null !== (VV = this.Bn) && void 0 !== VV ? VV : new RK(yV, {
             refillRate: this._instance.config.session_recording.__mutationThrottlerRefillRate,
             bucketSize: this._instance.config.session_recording.__mutationThrottlerBucketSize,
-            onBlockedNode: (kk, mk) => {
-              const Gk = `Too many mutations on node '${kk}'. Rate limiting. This could be due to SVG animations or something similar`;
-              GJ.info(Gk, {
-                node: mk
-              }), this.log("[SessionRecording] " + Gk, "warn")
+            onBlockedNode: (VV, GV) => {
+              const FV = `Too many mutations on node '${VV}'. Rate limiting. This could be due to SVG animations or something similar`;
+              ly.info(FV, {
+                node: GV
+              }), this.log("[SessionRecording] " + FV, "warn")
             },
-            onDroppedAttributeMutations: kk => this.fe += kk,
+            onDroppedAttributeMutations: VV => this.fe += VV,
             bytesRefillRate: this._instance.config.session_recording.__mutationBytesRefillRate,
             bytesBucketSize: this._instance.config.session_recording.__mutationBytesBucketSize,
             resyncIntervalMs: this.In,
-            onDroppedOversizedMutation: kk => {
-              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += kk
+            onDroppedOversizedMutation: VV => {
+              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += VV
             },
             requestFullSnapshot: () => this.jt()
           });
-          const dk = this.vn();
-          if (this.se = Jk(Qk(Qk({
-              emit: kk => {
-                this.onRRwebEmit(kk)
+          const IV = this.vn();
+          if (this.se = yV(kV(kV({
+              emit: VV => {
+                this.onRRwebEmit(VV)
               },
-              plugins: dk,
-              errorHandler: (kk, mk) => "rrweb" === mk && (this.Me || (this.Me = !0, GJ.error("rrweb internal error - recording will continue but may be incomplete", kk)), !0)
-            }, mk), {}, {
+              plugins: IV,
+              errorHandler: (VV, GV) => "rrweb" === GV && (this.Me || (this.Me = !0, ly.error("rrweb internal error - recording will continue but may be incomplete", VV)), !0)
+            }, GV), {}, {
               recordAfter: "DOMContentLoaded"
-            })), !this.se) return this.ke = !0, void GJ.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
-          this.ke = !1, !0 === (null == Gk ? void 0 : Gk.captureJsonLd) && Qh && (null == mh ? void 0 : mh.MutationObserver) && !this._n && (this._n = function(kk, mk, Gk) {
-            const Qk = new WeakMap,
-              hk = Gk.getCaptureState || (() => !0);
-            let ck = vH;
-            const xk = function(kk, mk) {
-                const Gk = mk.attributeFilter;
-                return mk.maskAllElementAttributes || mk.maskAttributeFn || (null == Gk ? void 0 : Gk.length) && !Gk.includes("id") ? DH : Gk => {
-                  const Qk = kk.getElementById(Gk);
-                  return !!Qk && "SCRIPT" !== Qk.nodeName && (!mk.isRecordedElement || mk.isRecordedElement(Qk)) && !sH(Qk, mk.blockClass, mk.blockSelector)
+            })), !this.se) return this.ke = !0, void ly.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
+          this.ke = !1, !0 === (null == FV ? void 0 : FV.captureJsonLd) && Fi && (null == Vi ? void 0 : Vi.MutationObserver) && !this._n && (this._n = function(VV, GV, FV) {
+            const kV = new WeakMap,
+              iV = FV.getCaptureState || (() => !0);
+            let lV = CK;
+            const fV = function(VV, GV) {
+                const FV = GV.attributeFilter;
+                return GV.maskAllElementAttributes || GV.maskAttributeFn || (null == FV ? void 0 : FV.length) && !FV.includes("id") ? EK : FV => {
+                  const kV = VV.getElementById(FV);
+                  return !!kV && "SCRIPT" !== kV.nodeName && (!GV.isRecordedElement || GV.isRecordedElement(kV)) && !Fy(kV, GV.blockClass, GV.blockSelector)
                 }
-              }(kk, Gk),
-              Hk = mk => {
+              }(VV, FV),
+              KV = GV => {
                 try {
-                  const Hk = hk();
-                  if (!ck || !1 === Hk || !mk.isConnected || mk.ownerDocument !== kk || function(kk, mk) {
-                      return sH(kk, mk.blockClass, mk.blockSelector) || sH(kk, mk.maskTextClass, mk.maskTextSelector)
-                    }(mk, Gk)) return;
-                  const Jk = function(kk) {
-                    let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DH,
-                      Gk = arguments.length > 2 ? arguments[2] : void 0;
-                    if (!kk || kk.length > vH) return null;
+                  const KV = iV();
+                  if (!lV || !1 === KV || !GV.isConnected || GV.ownerDocument !== VV || function(VV, GV) {
+                      return Fy(VV, GV.blockClass, GV.blockSelector) || Fy(VV, GV.maskTextClass, GV.maskTextSelector)
+                    }(GV, FV)) return;
+                  const yV = function(VV) {
+                    let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EK,
+                      FV = arguments.length > 2 ? arguments[2] : void 0;
+                    if (!VV || VV.length > CK) return null;
                     try {
-                      const Qk = JSON.parse(kk),
-                        hk = {
-                          maskUrl: Gk,
+                      const kV = JSON.parse(VV),
+                        iV = {
+                          maskUrl: FV,
                           remainingNodes: 2048,
                           exceeded: !1
                         },
-                        ck = Zh(Qk) ? Qk.map((kk => FH(kk, mk, hk))) : FH(Qk, mk, hk);
-                      if (hk.exceeded || Xh(ck) || Zh(ck) && (!ck.length || ck.some(Xh))) return null;
-                      const xk = JSON.stringify(ck);
-                      return xk.length > 2e4 ? null : [ck, xk]
-                    } catch (kk) {
+                        lV = Ii(kV) ? kV.map((VV => QK(VV, GV, iV))) : QK(kV, GV, iV);
+                      if (iV.exceeded || ji(lV) || Ii(lV) && (!lV.length || lV.some(ji))) return null;
+                      const fV = JSON.stringify(lV);
+                      return fV.length > 2e4 ? null : [lV, fV]
+                    } catch (VV) {
                       return null
                     }
-                  }(mk.text, xk, Gk.maskUrl);
-                  if (!Jk) return void Qk.delete(mk);
-                  const [dk, Zk] = Jk;
-                  if (Xh(Hk)) return void Qk.set(mk, Zk);
-                  if (Qk.get(mk) !== Zk) {
-                    if (Zk.length > ck) return void(ck = 0);
-                    Gk.emit(dk) && (Qk.set(mk, Zk), ck -= Zk.length)
+                  }(GV.text, fV, FV.maskUrl);
+                  if (!yV) return void kV.delete(GV);
+                  const [IV, dV] = yV;
+                  if (ji(KV)) return void kV.set(GV, dV);
+                  if (kV.get(GV) !== dV) {
+                    if (dV.length > lV) return void(lV = 0);
+                    FV.emit(IV) && (kV.set(GV, dV), lV -= dV.length)
                   }
-                } catch (kk) {
+                } catch (VV) {
                   return
                 }
               };
             try {
-              const Gk = new mk((kk => {
+              const FV = new GV((VV => {
                 try {
-                  if (!ck || !1 === hk()) return;
-                  const mk = kk => {
-                    for (const mk of kJ(kk)) Hk(mk)
+                  if (!lV || !1 === iV()) return;
+                  const GV = VV => {
+                    for (const GV of ky(VV)) KV(GV)
                   };
-                  for (const Gk of kk)
-                    if ("childList" === Gk.type) fH(Gk.target) && Hk(Gk.target), Gk.addedNodes.forEach(mk);
-                    else if ("characterData" === Gk.type) {
-                    const kk = Gk.target.parentNode;
-                    kk && fH(kk) && Hk(kk)
-                  } else "attributes" === Gk.type && fH(Gk.target) && Hk(Gk.target)
-                } catch (kk) {
+                  for (const FV of VV)
+                    if ("childList" === FV.type) Vy(FV.target) && KV(FV.target), FV.addedNodes.forEach(GV);
+                    else if ("characterData" === FV.type) {
+                    const VV = FV.target.parentNode;
+                    VV && Vy(VV) && KV(VV)
+                  } else "attributes" === FV.type && Vy(FV.target) && KV(FV.target)
+                } catch (VV) {
                   return
                 }
               }));
-              return Gk.observe(kk, {
+              return FV.observe(VV, {
                 attributes: !0,
                 attributeFilter: ["type"],
                 characterData: !0,
@@ -8776,79 +8774,79 @@ export const modules = {
                 subtree: !0
               }), {
                 scan() {
-                  let mk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                  ck && !1 !== hk() && kJ(kk.documentElement).forEach((kk => {
-                    mk && Qk.delete(kk), Hk(kk)
+                  let GV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                  lV && !1 !== iV() && ky(VV.documentElement).forEach((VV => {
+                    GV && kV.delete(VV), KV(VV)
                   }))
                 },
-                stop: () => Gk.disconnect()
+                stop: () => FV.disconnect()
               }
-            } catch (kk) {
+            } catch (VV) {
               return {
                 scan() {},
                 stop() {}
               }
             }
-          }(Qh, mh.MutationObserver, {
-            maskUrl: kk => this.mn(kk),
-            attributeFilter: mk.attributeFilter,
-            blockClass: mk.blockClass,
-            blockSelector: mk.blockSelector,
-            isRecordedElement: kk => Jk.mirror.getId(kk) > 0,
-            maskAllElementAttributes: mk.maskAllElementAttributes,
-            maskAttributeFn: mk.maskAttributeFn,
-            maskTextClass: mk.maskTextClass,
-            maskTextSelector: mk.maskTextSelector,
+          }(Fi, Vi.MutationObserver, {
+            maskUrl: VV => this.mn(VV),
+            attributeFilter: GV.attributeFilter,
+            blockClass: GV.blockClass,
+            blockSelector: GV.blockSelector,
+            isRecordedElement: VV => yV.mirror.getId(VV) > 0,
+            maskAllElementAttributes: GV.maskAllElementAttributes,
+            maskAttributeFn: GV.maskAttributeFn,
+            maskTextClass: GV.maskTextClass,
+            maskTextSelector: GV.maskTextSelector,
             getCaptureState: () => {
-              var kk;
-              return !0 !== (null === (kk = this._instance.config.session_recording) || void 0 === kk ? void 0 : kk.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
+              var VV;
+              return !0 !== (null === (VV = this._instance.config.session_recording) || void 0 === VV ? void 0 : VV.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
             },
-            emit: kk => this.wn(kk)
-          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = lh(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
-            sessionRecordingOptions: mk,
-            activePlugins: dk.map((kk => null == kk ? void 0 : kk.name))
+            emit: VV => this.wn(VV)
+          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = gi(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
+            sessionRecordingOptions: GV,
+            activePlugins: IV.map((VV => null == VV ? void 0 : VV.name))
           }), this.Vt("$posthog_config", {
             config: this._instance.config
           })
         }
-        tryAddCustomEvent(kk, mk) {
-          return this.Vt(kk, mk)
+        tryAddCustomEvent(VV, GV) {
+          return this.Vt(VV, GV)
         }
       };
-      xh.__PosthogExtensions__ = xh.__PosthogExtensions__ || {}, xh.__PosthogExtensions__.rrwebPlugins = {
-        getRecordConsolePlugin: kk => ({
+      li.__PosthogExtensions__ = li.__PosthogExtensions__ || {}, li.__PosthogExtensions__.rrwebPlugins = {
+        getRecordConsolePlugin: VV => ({
           name: "rrweb/console@1",
-          observer: kh,
-          options: kk
+          observer: Qk,
+          options: VV
         }),
-        getRecordNetworkPlugin: kk => ({
+        getRecordNetworkPlugin: VV => ({
           name: "rrweb/network@1",
-          observer: Yc,
-          options: kk
+          observer: rl,
+          options: VV
         })
-      }, xh.__PosthogExtensions__.rrweb = {
-        record: YQ,
+      }, li.__PosthogExtensions__.rrweb = {
+        record: Ek,
         version: "v2",
-        wasMaxDepthReached: () => QG,
+        wasMaxDepthReached: () => GF,
         resetMaxDepthState() {
-          QG = !1, GG = !1
+          GF = !1, VF = !1
         },
-        getLastSnapshotCost: () => bk,
-        getMutationCost: () => Qk({}, Vk),
-        getDeferredStylesheetStats: () => Qk({}, zk),
-        getDiscardedDurationSamples: () => uk,
-        getObserverInitFailures: () => fG.size ? Array.from(fG) : void 0,
+        getLastSnapshotCost: () => ZV,
+        getMutationCost: () => kV({}, HV),
+        getDeferredStylesheetStats: () => kV({}, nV),
+        getDiscardedDurationSamples: () => mV,
+        getObserverInitFailures: () => NF.size ? Array.from(NF) : void 0,
         resetSnapshotCostState() {
-          Ek = 0, Yk = 0, Ok = 0, Sk = 0, uk = 0, Kk = {
+          JV = 0, EV = 0, uV = 0, BV = 0, mV = 0, rV = {
             durationMs: 0,
             stylesheetMs: 0,
             nodeCount: 0,
             cssRuleCount: 0,
             nonDeferrableCssRuleCount: 0,
             deferredStylesheetCount: 0
-          }, bk = null, tk = null, Bk = [], Nk = 0, Wk = 0, Vk = {
+          }, ZV = null, WV = null, vV = [], SV = 0, PV = 0, HV = {
             slowestBatchMs: 0
-          }, zk = {
+          }, nV = {
             deferredCount: 0,
             failedCount: 0,
             abandonedCount: 0,
@@ -8856,9 +8854,9 @@ export const modules = {
             slowestSliceMs: 0
           }
         }
-      }, xh.__PosthogExtensions__.initSessionRecording = (kk, mk) => new TJ(kk, mk)
+      }, li.__PosthogExtensions__.initSessionRecording = (VV, GV) => new Dy(VV, GV)
     }()
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

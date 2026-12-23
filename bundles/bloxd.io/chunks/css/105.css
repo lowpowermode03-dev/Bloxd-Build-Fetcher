@@ -1246,6 +1246,20 @@
   background-color: #e94646;
   color: #fff;
   font-size: 1rem;
+  overflow-wrap: anywhere;
+  padding: .4rem .5rem;
+  text-shadow: 0 0 0 #000
+}
+
+.CustomTexturePackContainer .CustomTexturePackWarnings {
+  background-color: #ffb914;
+  border-top: 1px solid rgba(0, 0, 0, .4);
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .5rem;
+  overflow-wrap: anywhere;
   padding: .4rem .5rem;
   text-shadow: 0 0 0 #000
 }

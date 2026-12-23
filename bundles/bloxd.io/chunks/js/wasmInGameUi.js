@@ -1,216 +1,216 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  7926: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => AI.g,
-      f: () => XI,
-      i: () => AI.k
+  8120: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV.l,
+      f: () => iV,
+      h: () => kV.q
     });
-    var AI = eI(7931);
-    const XI = [!1, !0].flatMap((II => ["terrain", "liquid", "model", "sky"].map((LI => ({
-      strict: II,
-      program: LI
+    var kV = FV(8124);
+    const iV = [!1, !0].flatMap((VV => ["terrain", "liquid", "model", "sky"].map((GV => ({
+      strict: VV,
+      program: GV
     })))))
   },
-  42117: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      evaluateInGameUi: () => XI
+  42145: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      evaluateInGameUi: () => iV
     });
-    const AI = [() => eI(42125)];
-    async function XI(II) {
-      for (const eI of AI) await II(), eI();
-      await II();
-      const LI = eI(42131).b;
-      return await II(), {
-        InGameUi: LI,
-        LobbyLeaderboard: eI(42704).d,
-        JoinWaitPrewarm: eI(42720).e
+    const kV = [() => FV(42147)];
+    async function iV(VV) {
+      for (const FV of kV) await VV(), FV();
+      await VV();
+      const GV = FV(42156).b;
+      return await VV(), {
+        InGameUi: GV,
+        LobbyLeaderboard: FV(42686).d,
+        JoinWaitPrewarm: FV(42699).e
       }
     }
   },
-  7931: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => SI,
-      f: () => KI,
-      g: () => AI,
-      h: () => cI,
-      i: () => yI,
-      k: () => XI,
-      l: () => aI,
-      m: () => GI,
-      p: () => uI,
-      r: () => TI
+  8124: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      h: () => fV,
+      l: () => kV,
+      o: () => RV,
+      p: () => XV,
+      q: () => iV,
+      t: () => lV,
+      u: () => IV,
+      v: () => dV,
+      y: () => MV
     });
-    const AI = 5;
+    const kV = 5;
 
-    function XI(II) {
-      return II === AI
+    function iV(VV) {
+      return VV === kV
     }
 
-    function aI(II) {
-      return [...II.features]
+    function lV(VV) {
+      return [...VV.features]
     }
-    const KI = 262144,
-      SI = 256,
-      fI = 256;
+    const fV = 262144,
+      KV = 256,
+      yV = 256;
 
-    function GI(II) {
-      if ("object" !== typeof II || null === II || Array.isArray(II)) return "The pack has no files.";
-      const LI = [];
-      for (const [eI, AI] of Object.entries(II)) {
-        if ("string" !== typeof AI) return `${eI} isn't text.`;
-        LI.push({
-          path: eI,
-          source: AI
+    function IV(VV) {
+      if ("object" !== typeof VV || null === VV || Array.isArray(VV)) return "The pack has no files.";
+      const GV = [];
+      for (const [FV, kV] of Object.entries(VV)) {
+        if ("string" !== typeof kV) return `${FV} isn't text.`;
+        GV.push({
+          path: FV,
+          source: kV
         })
       }
-      return LI.sort(((II, LI) => yI(II.path, LI.path))),
-        function(II) {
-          if (0 === II.length) return "The pack has no .wgsl files.";
-          if (II.length > SI) return `The pack has more than ${SI} .wgsl files.`;
-          const LI = new Set;
+      return GV.sort(((VV, GV) => XV(VV.path, GV.path))),
+        function(VV) {
+          if (0 === VV.length) return "The pack has no .wgsl files.";
+          if (VV.length > KV) return `The pack has more than ${KV} .wgsl files.`;
+          const GV = new Set;
           for (const {
-              path: eI
+              path: FV
             }
-            of II) {
-            const II = HI(eI);
-            if (null !== II) return II;
-            if (LI.has(eI)) return `The pack has two files at ${eI}.`;
-            LI.add(eI)
+            of VV) {
+            const VV = LV(FV);
+            if (null !== VV) return VV;
+            if (GV.has(FV)) return `The pack has two files at ${FV}.`;
+            GV.add(FV)
           }
-          return TI(II) > KI ? `The pack's .wgsl files are over ${KI/1024} KB in total.` : null
-        }(LI) ?? LI
+          return MV(VV) > fV ? `The pack's .wgsl files are over ${fV/1024} KB in total.` : null
+        }(GV) ?? GV
     }
 
-    function uI(II) {
-      const LI = {};
-      for (const eI of II) LI[eI.path] = eI.source;
-      return LI
+    function dV(VV) {
+      const GV = {};
+      for (const FV of VV) GV[FV.path] = FV.source;
+      return GV
     }
 
-    function yI(II, LI) {
-      return II < LI ? -1 : II > LI ? 1 : 0
+    function XV(VV, GV) {
+      return VV < GV ? -1 : VV > GV ? 1 : 0
     }
 
-    function TI(II) {
-      const LI = new TextEncoder;
-      let eI = 0;
+    function MV(VV) {
+      const GV = new TextEncoder;
+      let FV = 0;
       for (const {
-          source: AI
+          source: kV
         }
-        of II) eI += LI.encode(AI).byteLength;
-      return eI
+        of VV) FV += GV.encode(kV).byteLength;
+      return FV
     }
 
-    function HI(II) {
-      if (!II.toLowerCase().endsWith(".wgsl")) return `${II} isn't a .wgsl file.`;
-      if (II.length > fI) return `A file path is over ${fI} characters.`;
-      if (II.includes("\\") || /[\u0000-\u001f]/.test(II)) return `${II} isn't a valid file path.`;
-      return II.split("/").some((II => "" === II || "." === II || ".." === II)) ? `${II} isn't a valid file path.` : null
+    function LV(VV) {
+      if (!VV.toLowerCase().endsWith(".wgsl")) return `${VV} isn't a .wgsl file.`;
+      if (VV.length > yV) return `A file path is over ${yV} characters.`;
+      if (VV.includes("\\") || /[\u0000-\u001f]/.test(VV)) return `${VV} isn't a valid file path.`;
+      return VV.split("/").some((VV => "" === VV || "." === VV || ".." === VV)) ? `${VV} isn't a valid file path.` : null
     }
-    const vI = /^(.*)\[rot\[([1-4])$/;
+    const jV = /^(.*)\[rot\[([1-4])$/;
 
-    function cI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const AI = new Map;
-      LI.forEach(((II, LI) => {
+    function RV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const kV = new Map;
+      GV.forEach(((VV, GV) => {
         let {
-          numAnimStates: eI,
-          animStartIdx: XI
-        } = II;
-        for (let aI = 1; aI < eI; aI++) AI.set(XI + aI - 1, LI)
+          numAnimStates: FV,
+          animStartIdx: iV
+        } = VV;
+        for (let lV = 1; lV < FV; lV++) kV.set(iV + lV - 1, GV)
       }));
-      const XI = Object.entries(II),
-        aI = new Map;
-      for (const [cI, JI] of XI) {
-        const II = vI.exec(cI);
-        "1" === II?.[2] && aI.set(II[1], JI + 1)
+      const iV = Object.entries(VV),
+        lV = new Map;
+      for (const [RV, eV] of iV) {
+        const VV = jV.exec(RV);
+        "1" === VV?.[2] && lV.set(VV[1], eV + 1)
       }
-      const KI = II => {
-          const LI = vI.exec(II);
-          return LI && aI.has(LI[1]) ? {
-            root: LI[1],
-            rotation: Number(LI[2]) - 1
+      const fV = VV => {
+          const GV = jV.exec(VV);
+          return GV && lV.has(GV[1]) ? {
+            root: GV[1],
+            rotation: Number(GV[2]) - 1
           } : null
         },
-        SI = new Set(XI.map((II => {
-          let [LI] = II;
-          return KI(LI)?.root ?? LI
+        KV = new Set(iV.map((VV => {
+          let [GV] = VV;
+          return fV(GV)?.root ?? GV
         }))),
-        fI = (II, eI) => {
-          const AI = II.replace(/_?0$/, "");
-          return (LI[eI]?.numAnimStates ?? 0) > 1 && !SI.has(AI) ? AI : II
+        yV = (VV, FV) => {
+          const kV = VV.replace(/_?0$/, "");
+          return (GV[FV]?.numAnimStates ?? 0) > 1 && !KV.has(kV) ? kV : VV
         },
-        GI = new Map;
-      for (const [vI, cI] of XI) GI.set(cI, fI(KI(vI)?.root ?? vI, cI));
-      const uI = XI.reduce(((II, LI) => {
-          let [, eI] = LI;
-          return Math.max(II, eI + 1)
+        IV = new Map;
+      for (const [jV, RV] of iV) IV.set(RV, yV(fV(jV)?.root ?? jV, RV));
+      const dV = iV.reduce(((VV, GV) => {
+          let [, FV] = GV;
+          return Math.max(VV, FV + 1)
         }), 0),
-        yI = Array.from({
-          length: uI
-        }, ((II, LI) => ({
-          id: LI + 1,
+        XV = Array.from({
+          length: dV
+        }, ((VV, GV) => ({
+          id: GV + 1,
           rotation: 0
         }))),
-        TI = new Map,
-        HI = new Map;
-      for (const [vI, cI] of XI) {
-        const II = KI(vI),
-          LI = AI.get(cI);
-        if (void 0 !== LI) {
-          const eI = GI.get(LI);
-          HI.set(vI, {
-            name: vI,
-            texture: eI,
+        MV = new Map,
+        LV = new Map;
+      for (const [jV, RV] of iV) {
+        const VV = fV(jV),
+          GV = kV.get(RV);
+        if (void 0 !== GV) {
+          const FV = IV.get(GV);
+          LV.set(jV, {
+            name: jV,
+            texture: FV,
             kind: "frame"
-          }), II && !HI.has(II.root) && HI.set(II.root, {
-            name: II.root,
-            texture: eI,
+          }), VV && !LV.has(VV.root) && LV.set(VV.root, {
+            name: VV.root,
+            texture: FV,
             kind: "frame"
           });
           continue
         }
-        const eI = GI.get(cI),
-          XI = II?.root ?? vI;
-        if (eI !== XI && HI.set(XI, {
-            name: XI,
-            texture: eI,
+        const FV = IV.get(RV),
+          iV = VV?.root ?? jV;
+        if (FV !== iV && LV.set(iV, {
+            name: iV,
+            texture: FV,
             kind: "frame"
-          }), II) {
-          const LI = aI.get(II.root);
-          yI[cI] = {
-            id: LI,
-            rotation: II.rotation
-          }, TI.set(eI, LI), HI.set(vI, {
-            name: vI,
-            texture: eI,
+          }), VV) {
+          const GV = lV.get(VV.root);
+          XV[RV] = {
+            id: GV,
+            rotation: VV.rotation
+          }, MV.set(FV, GV), LV.set(jV, {
+            name: jV,
+            texture: FV,
             kind: "rotation"
           })
-        } else TI.set(eI, cI + 1)
+        } else MV.set(FV, RV + 1)
       }
-      for (const vI of TI.keys()) HI.delete(vI);
-      for (const [vI, cI] of eI) {
-        const II = TI.get(cI);
-        void 0 === II || TI.has(vI) || (TI.set(vI, II), HI.delete(vI))
+      for (const jV of MV.keys()) LV.delete(jV);
+      for (const [jV, RV] of FV) {
+        const VV = MV.get(RV);
+        void 0 === VV || MV.has(jV) || (MV.set(jV, VV), LV.delete(jV))
       }
       return {
-        named: [...TI].sort(((II, LI) => {
-          let [eI] = II, [AI] = LI;
-          return eI < AI ? -1 : eI > AI ? 1 : 0
-        })).map((II => {
-          let [LI, eI] = II;
+        named: [...MV].sort(((VV, GV) => {
+          let [FV] = VV, [kV] = GV;
+          return FV < kV ? -1 : FV > kV ? 1 : 0
+        })).map((VV => {
+          let [GV, FV] = VV;
           return {
-            name: LI,
-            id: eI
+            name: GV,
+            id: FV
           }
         })),
-        aliases: [...HI.values()],
-        layers: yI
+        aliases: [...LV.values()],
+        layers: XV
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,25 +1,25 @@
 export const id = 8;
 export const ids = [8];
 export const modules = {
-  7563: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => SI,
-      d: () => fI,
-      e: () => TI,
-      g: () => KI,
-      j: () => HI,
-      k: () => vI
+  7742: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      i: () => yV,
+      l: () => MV,
+      m: () => fV,
+      o: () => LV,
+      q: () => jV
     });
-    var AI = eI(1713),
-      XI = eI(7569);
-    const aI = "skyblock_hub";
+    var kV = FV(1837),
+      iV = FV(7746);
+    const lV = "skyblock_hub";
 
-    function KI() {
-      var II;
-      const LI = (0, AI.d)();
-      return LI.gameNameWithVariation !== aI || null === LI.websocketUrl ? null : `${LI.websocketUrl} ${null!==(II=LI.lobbyName)&&void 0!==II?II:""}`
+    function fV() {
+      var VV;
+      const GV = (0, kV.b)();
+      return GV.gameNameWithVariation !== lV || null === GV.websocketUrl ? null : `${GV.websocketUrl} ${null!==(VV=GV.lobbyName)&&void 0!==VV?VV:""}`
     }
-    const SI = new Map([
+    const KV = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      fI = "other",
-      GI = new Map;
-    let uI = null,
-      yI = new Map;
+      yV = "other",
+      IV = new Map;
+    let dV = null,
+      XV = new Map;
 
-    function TI() {
-      GI.clear(), uI = null
+    function MV() {
+      IV.clear(), dV = null
     }
 
-    function HI(II, LI, eI, AI) {
-      var aI, TI;
-      const HI = KI();
-      if (null === HI) return;
-      HI !== uI && (GI.clear(), uI = HI);
-      const vI = (0, XI.m)(II, {}),
-        cI = "string" === typeof vI.opts ? vI.opts : null,
-        JI = "string" === typeof vI.top ? vI.top : null,
-        BI = JSON.stringify(null !== (aI = vI.around) && void 0 !== aI ? aI : null),
-        hI = function(II) {
-          var LI;
-          const eI = null === (LI = (0, XI.m)(II, null)) || void 0 === LI ? void 0 : LI.leaderboard;
-          return "string" === typeof eI ? eI : ""
-        }(cI),
-        pI = null !== (TI = SI.get(hI)) && void 0 !== TI ? TI : fI;
-      let zI = yI.get(pI);
-      void 0 === zI && (zI = {
+    function LV(VV, GV, FV, kV) {
+      var lV, MV;
+      const LV = fV();
+      if (null === LV) return;
+      LV !== dV && (IV.clear(), dV = LV);
+      const jV = (0, iV.n)(VV, {}),
+        RV = "string" === typeof jV.opts ? jV.opts : null,
+        eV = "string" === typeof jV.top ? jV.top : null,
+        gV = JSON.stringify(null !== (lV = jV.around) && void 0 !== lV ? lV : null),
+        YV = function(VV) {
+          var GV;
+          const FV = null === (GV = (0, iV.n)(VV, null)) || void 0 === GV ? void 0 : GV.leaderboard;
+          return "string" === typeof FV ? FV : ""
+        }(RV),
+        wV = null !== (MV = KV.get(YV)) && void 0 !== MV ? MV : yV;
+      let oV = XV.get(wV);
+      void 0 === oV && (oV = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, yI.set(pI, zI)), zI.rasters++, zI.pixels += LI * eI, zI.ms += AI;
-      const dI = GI.get(hI);
-      void 0 === dI ? zI.first++ : dI.text === II ? zI.same++ : dI.top !== JI ? zI.top++ : dI.around !== BI ? zI.around++ : zI.opts++, GI.set(hI, {
-        text: II,
-        top: JI,
-        around: BI
+      }, XV.set(wV, oV)), oV.rasters++, oV.pixels += GV * FV, oV.ms += kV;
+      const OV = IV.get(YV);
+      void 0 === OV ? oV.first++ : OV.text === VV ? oV.same++ : OV.top !== eV ? oV.top++ : OV.around !== gV ? oV.around++ : oV.opts++, IV.set(YV, {
+        text: VV,
+        top: eV,
+        around: gV
       })
     }
 
-    function vI() {
-      const II = yI;
-      return yI = new Map, II
+    function jV() {
+      const VV = XV;
+      return XV = new Map, VV
     }
   },
-  7555: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      startBoardRasterDebug: () => cI
+  7738: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      startBoardRasterDebug: () => RV
     });
-    var AI = eI(7563);
-    const XI = 6e4,
-      aI = 5,
-      KI = [...AI.c.values(), AI.d];
-    var SI = eI(1615);
-    const fI = 1e3,
-      GI = [];
-    let uI = 0,
-      yI = 0,
-      TI = 0,
-      HI = 0,
-      vI = !1;
+    var kV = FV(7742);
+    const iV = 6e4,
+      lV = 5,
+      fV = [...kV.e.values(), kV.i];
+    var KV = FV(1754);
+    const yV = 1e3,
+      IV = [];
+    let dV = 0,
+      XV = 0,
+      MV = 0,
+      LV = 0,
+      jV = !1;
 
-    function cI() {
-      (0, SI.u)() && (0, SI.A)((() => {
-        BI(), hI()
-      })), HI = Date.now(), document.addEventListener("visibilitychange", (() => {
-        vI ||= document.hidden
-      })), setInterval(JI, fI)
+    function RV() {
+      (0, KV.s)() && (0, KV.y)((() => {
+        gV(), YV()
+      })), LV = Date.now(), document.addEventListener("visibilitychange", (() => {
+        jV ||= document.hidden
+      })), setInterval(eV, yV)
     }
 
-    function JI() {
-      const II = Date.now(),
-        LI = Math.max(0, II - HI);
-      HI = II;
-      const eI = vI || document.hidden;
-      if (vI = document.hidden, null === (0, AI.g)()) return BI(), void(0, AI.e)();
-      yI += LI, eI && (TI += LI), yI >= XI && BI()
+    function eV() {
+      const VV = Date.now(),
+        GV = Math.max(0, VV - LV);
+      LV = VV;
+      const FV = jV || document.hidden;
+      if (jV = document.hidden, null === (0, kV.m)()) return gV(), void(0, kV.l)();
+      XV += GV, FV && (MV += GV), XV >= iV && gV()
     }
 
-    function BI() {
-      const II = (0, AI.k)();
-      if (0 === II.size && (0 === yI || TI >= yI)) return yI = 0, void(TI = 0);
-      const LI = function(II) {
+    function gV() {
+      const VV = (0, kV.q)();
+      if (0 === VV.size && (0 === XV || MV >= XV)) return XV = 0, void(MV = 0);
+      const GV = function(VV) {
         let {
-          minute: LI,
-          hubMs: eI,
-          hiddenMs: AI,
-          counts: XI
-        } = II;
-        const aI = [`boards v1 min=${LI} hubS=${Math.round(eI/1e3)} hidS=${Math.round(AI/1e3)}`];
-        for (const SI of KI) {
-          const II = XI.get(SI);
-          if (void 0 === II || 0 === II.rasters) continue;
-          const LI = (II.pixels / 1e6).toFixed(1);
-          aI.push(`${SI}=${II.rasters}/${II.first}/${II.same}/${II.top}/${II.around}/${II.opts}/${LI}/${Math.round(II.ms)}`)
+          minute: GV,
+          hubMs: FV,
+          hiddenMs: kV,
+          counts: iV
+        } = VV;
+        const lV = [`boards v1 min=${GV} hubS=${Math.round(FV/1e3)} hidS=${Math.round(kV/1e3)}`];
+        for (const KV of fV) {
+          const VV = iV.get(KV);
+          if (void 0 === VV || 0 === VV.rasters) continue;
+          const GV = (VV.pixels / 1e6).toFixed(1);
+          lV.push(`${KV}=${VV.rasters}/${VV.first}/${VV.same}/${VV.top}/${VV.around}/${VV.opts}/${GV}/${Math.round(VV.ms)}`)
         }
-        return 1 === aI.length && aI.push("none"), aI.join(" ")
+        return 1 === lV.length && lV.push("none"), lV.join(" ")
       }({
-        minute: uI,
-        hubMs: yI,
-        hiddenMs: TI,
-        counts: II
+        minute: dV,
+        hubMs: XV,
+        hiddenMs: MV,
+        counts: VV
       });
-      uI++, yI = 0, TI = 0, (0, SI.u)() ? (GI.push(LI), GI.length >= aI && hI()) : (0, SI.l)("boards", LI)
+      dV++, XV = 0, MV = 0, (0, KV.s)() ? (IV.push(GV), IV.length >= lV && YV()) : (0, KV.l)("boards", GV)
     }
 
-    function hI() {
-      for (const II of GI.splice(0))(0, SI.l)("boards", II)
+    function YV() {
+      for (const VV of IV.splice(0))(0, KV.l)("boards", VV)
     }
   },
-  7569: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => cI,
-      f: () => vI,
-      i: () => TI,
-      m: () => uI,
-      o: () => yI
+  7746: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => RV,
+      g: () => jV,
+      j: () => MV,
+      n: () => dV,
+      p: () => XV
     });
-    var AI = eI(3831),
-      XI = eI(441);
-    const aI = 1024,
-      KI = 1536,
-      SI = 2 * AI.k + 1,
-      fI = new Intl.NumberFormat("en", {
+    var kV = FV(3972),
+      iV = FV(169);
+    const lV = 1024,
+      fV = 1536,
+      KV = 2 * kV.e + 1,
+      yV = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      GI = 1.5;
+      IV = 1.5;
 
-    function uI(II, LI, eI) {
-      if ("string" !== typeof II) return LI;
+    function dV(VV, GV, FV) {
+      if ("string" !== typeof VV) return GV;
       try {
-        const eI = JSON.parse(II);
-        return eI && "object" === typeof eI ? eI : LI
-      } catch (AI) {
-        return void 0 !== eI && console.error(`Couldn't parse ${eI}`, AI), LI
+        const FV = JSON.parse(VV);
+        return FV && "object" === typeof FV ? FV : GV
+      } catch (kV) {
+        return void 0 !== FV && console.error(`Couldn't parse ${FV}`, kV), GV
       }
     }
 
-    function yI(II) {
-      return uI(II, null, "a leaderboard's rows")
+    function XV(VV) {
+      return dV(VV, null, "a leaderboard's rows")
     }
 
-    function TI(II, LI) {
-      var eI, AI;
-      return null !== LI && void 0 !== LI ? LI : {
-        status: null !== (eI = II.status) && void 0 !== eI ? eI : "loading",
-        entries: null !== (AI = II.entries) && void 0 !== AI ? AI : []
+    function MV(VV, GV) {
+      var FV, kV;
+      return null !== GV && void 0 !== GV ? GV : {
+        status: null !== (FV = VV.status) && void 0 !== FV ? FV : "loading",
+        entries: null !== (kV = VV.entries) && void 0 !== kV ? kV : []
       }
     }
 
-    function HI(II, LI) {
-      return "number" === typeof II && Number.isFinite(II) && II > 0 ? II : LI
+    function LV(VV, GV) {
+      return "number" === typeof VV && Number.isFinite(VV) && VV > 0 ? VV : GV
     }
 
-    function vI(II, LI) {
-      const eI = HI(II.size, 1);
-      let AI = HI(II.width, HI(2.5 * eI, 2.5)),
-        XI = HI(II.height, HI(3.75 * eI, 3.75));
-      Number.isFinite(aI * XI / AI) && Number.isFinite(KI * AI / XI) || (AI = 2.5, XI = 3.75);
-      const SI = XI / AI,
-        fI = Math.max(1, Math.min(aI, LI / SI));
+    function jV(VV, GV) {
+      const FV = LV(VV.size, 1);
+      let kV = LV(VV.width, LV(2.5 * FV, 2.5)),
+        iV = LV(VV.height, LV(3.75 * FV, 3.75));
+      Number.isFinite(lV * iV / kV) && Number.isFinite(fV * kV / iV) || (kV = 2.5, iV = 3.75);
+      const KV = iV / kV,
+        yV = Math.max(1, Math.min(lV, GV / KV));
       return {
-        width: AI,
-        height: XI,
-        layoutWidth: Math.max(aI, KI / SI),
-        layoutHeight: Math.max(KI, aI * SI),
-        pixelWidth: Math.round(fI),
-        pixelHeight: Math.round(Math.max(1, Math.min(LI, fI * SI)))
+        width: kV,
+        height: iV,
+        layoutWidth: Math.max(lV, fV / KV),
+        layoutHeight: Math.max(fV, lV * KV),
+        pixelWidth: Math.round(yV),
+        pixelHeight: Math.round(Math.max(1, Math.min(GV, yV * KV)))
       }
     }
 
-    function cI(II, LI, eI, KI, uI, yI) {
-      II.setTransform(1, 0, 0, 1, 0, 0), II.fillStyle = XI.x.defaultNameTagBackground, II.fillRect(0, 0, LI, eI), II.scale(LI / KI.layoutWidth, eI / KI.layoutHeight), II.translate((KI.layoutWidth - aI) / 2, 0),
-        function(II, LI, eI, aI) {
-          var KI, uI, yI, TI;
+    function RV(VV, GV, FV, fV, dV, XV) {
+      VV.setTransform(1, 0, 0, 1, 0, 0), VV.fillStyle = iV.s.defaultNameTagBackground, VV.fillRect(0, 0, GV, FV), VV.scale(GV / fV.layoutWidth, FV / fV.layoutHeight), VV.translate((fV.layoutWidth - lV) / 2, 0),
+        function(VV, GV, FV, lV) {
+          var fV, dV, XV, MV;
           const {
-            top: HI,
-            around: vI,
-            showPlayerText: cI,
-            localPlayerDbId: hI
-          } = eI, {
-            whiteUiText: pI,
-            grayUiText: zI,
-            yellowUiText: dI
-          } = XI.x;
-          II.textBaseline = "middle";
-          const CI = function(LI, eI, AI, XI, aI, KI) {
-              let SI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              II.font = `bold ${XI}px 'Jetbrains Mono', monospace`, II.fillStyle = aI, II.textAlign = SI;
-              let fI = LI.replace(/[\r\n\t]/g, " ");
-              if (II.measureText(fI).width > KI) {
-                for (; fI.length > 0 && II.measureText(`${fI}\u2026`).width > KI;) fI = fI.slice(0, -1);
-                fI += "\u2026"
+            top: LV,
+            around: jV,
+            showPlayerText: RV,
+            localPlayerDbId: YV
+          } = FV, {
+            whiteUiText: wV,
+            grayUiText: oV,
+            yellowUiText: OV
+          } = iV.s;
+          VV.textBaseline = "middle";
+          const tV = function(GV, FV, kV, iV, lV, fV) {
+              let KV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              VV.font = `bold ${iV}px 'Jetbrains Mono', monospace`, VV.fillStyle = lV, VV.textAlign = KV;
+              let yV = GV.replace(/[\r\n\t]/g, " ");
+              if (VV.measureText(yV).width > fV) {
+                for (; yV.length > 0 && VV.measureText(`${yV}\u2026`).width > fV;) yV = yV.slice(0, -1);
+                yV += "\u2026"
               }
-              II.fillText(fI, eI, AI)
+              VV.fillText(yV, FV, kV)
             },
-            wI = LI => {
-              II.fillStyle = pI, II.globalAlpha = .15, II.fillRect(24, LI, 976, 2), II.globalAlpha = 1
+            qV = GV => {
+              VV.fillStyle = wV, VV.globalAlpha = .15, VV.fillRect(24, GV, 976, 2), VV.globalAlpha = 1
             },
-            mI = null === hI ? null : (0, XI.oc)(hI),
-            UI = II => null !== mI && II.playerHash === mI,
-            sI = JI(HI.entries, AI.n),
-            WI = "ready" === HI.status && sI.length > 0,
-            FI = null === vI ? [] : JI(vI.entries, SI),
-            lI = sI.some(UI),
-            nI = null === vI ? null : function(II) {
-              const LI = II;
-              if (!LI || !Number.isFinite(LI.rank) || !Number.isFinite(LI.tied) || !Number.isFinite(LI.total)) return null;
-              return LI
-            }(vI.standing),
-            DI = FI.find(UI),
-            OI = sI.find(UI),
-            MI = null === nI || void 0 === DI ? null : {
-              value: DI.value,
-              rank: nI.rank
+            AV = null === YV ? null : (0, iV.$b)(YV),
+            TV = VV => null !== AV && VV.playerHash === AV,
+            cV = eV(LV.entries, kV.g),
+            pV = "ready" === LV.status && cV.length > 0,
+            aV = null === jV ? [] : eV(jV.entries, KV),
+            BV = cV.some(TV),
+            mV = null === jV ? null : function(VV) {
+              const GV = VV;
+              if (!GV || !Number.isFinite(GV.rank) || !Number.isFinite(GV.tied) || !Number.isFinite(GV.total)) return null;
+              return GV
+            }(jV.standing),
+            DV = aV.find(TV),
+            CV = cV.find(TV),
+            UV = null === mV || void 0 === DV ? null : {
+              value: DV.value,
+              rank: mV.rank
             },
-            NI = BI(sI, void 0 === OI || OI.value === (null === MI || void 0 === MI ? void 0 : MI.value) ? MI : null),
-            ZI = BI(FI, MI),
-            jI = (II, LI) => {
-              const eI = II.findIndex(UI);
-              return eI >= 0 ? LI[eI] : null
+            JV = gV(cV, void 0 === CV || CV.value === (null === UV || void 0 === UV ? void 0 : UV.value) ? UV : null),
+            EV = gV(aV, UV),
+            uV = (VV, GV) => {
+              const FV = VV.findIndex(TV);
+              return FV >= 0 ? GV[FV] : null
             },
-            QI = null !== (KI = null !== (uI = null === nI || void 0 === nI ? void 0 : nI.rank) && void 0 !== uI ? uI : jI(FI, ZI)) && void 0 !== KI ? KI : jI(sI, NI);
-          II.font = "bold 34px 'Jetbrains Mono', monospace";
-          const iI = [...WI ? NI : [], ...lI ? [] : ZI],
-            VI = Math.min(280, Math.max(0, ...iI.map((LI => II.measureText(fI.format(LI)).width)))),
-            EI = VI <= 80,
-            xI = EI ? 80 : 32 + VI,
-            YI = EI ? 148 : xI + 28,
-            rI = 660 - YI;
-          CI(`TOP ${AI.n}  /  ALL TIME`, 24, 52, 28, zI, 976), CI(cI ? String(null !== (yI = LI.title) && void 0 !== yI ? yI : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, pI, 976), CI("RANK", 32, 174, 28, zI, YI - 40), CI("PLAYER", YI, 174, 28, zI, rI), CI(cI ? String(null !== (TI = LI.scoreLabel) && void 0 !== TI ? TI : "Score").slice(0, 24) : "Score", 992, 174, 28, zI, 304, "right"), wI(202);
-          const RI = (aI - 232) / (AI.n + GI + SI),
-            qI = 208 + AI.n * RI,
-            tI = qI + GI * RI,
-            gI = (LI, eI, AI, XI) => {
-              const aI = UI(LI);
-              II.fillStyle = aI ? dI : pI, II.globalAlpha = aI ? .15 : XI ? .035 : 0, II.fillRect(24, AI - RI / 2 + 1, 976, RI - 2), II.globalAlpha = 1;
-              const KI = aI ? dI : pI;
-              CI(fI.format(eI), xI, AI, 34, KI, EI ? 80 : VI, EI ? "center" : "right"), CI(cI ? String(LI.name).slice(0, 64) : "Player", YI, AI, 34, KI, rI);
-              const SI = fI.format(LI.value);
-              CI(II.measureText(SI).width > 304 ? LI.value.toExponential(6) : SI, 992, AI, 34, KI, 304, "right")
+            rV = null !== (fV = null !== (dV = null === mV || void 0 === mV ? void 0 : mV.rank) && void 0 !== dV ? dV : uV(aV, EV)) && void 0 !== fV ? fV : uV(cV, JV);
+          VV.font = "bold 34px 'Jetbrains Mono', monospace";
+          const ZV = [...pV ? JV : [], ...BV ? [] : EV],
+            WV = Math.min(280, Math.max(0, ...ZV.map((GV => VV.measureText(yV.format(GV)).width)))),
+            vV = WV <= 80,
+            SV = vV ? 80 : 32 + WV,
+            PV = vV ? 148 : SV + 28,
+            HV = 660 - PV;
+          tV(`TOP ${kV.g}  /  ALL TIME`, 24, 52, 28, oV, 976), tV(RV ? String(null !== (XV = GV.title) && void 0 !== XV ? XV : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wV, 976), tV("RANK", 32, 174, 28, oV, PV - 40), tV("PLAYER", PV, 174, 28, oV, HV), tV(RV ? String(null !== (MV = GV.scoreLabel) && void 0 !== MV ? MV : "Score").slice(0, 24) : "Score", 992, 174, 28, oV, 304, "right"), qV(202);
+          const nV = (lV - 232) / (kV.g + IV + KV),
+            xV = 208 + kV.g * nV,
+            sV = xV + IV * nV,
+            NV = (GV, FV, kV, iV) => {
+              const lV = TV(GV);
+              VV.fillStyle = lV ? OV : wV, VV.globalAlpha = lV ? .15 : iV ? .035 : 0, VV.fillRect(24, kV - nV / 2 + 1, 976, nV - 2), VV.globalAlpha = 1;
+              const fV = lV ? OV : wV;
+              tV(yV.format(FV), SV, kV, 34, fV, vV ? 80 : WV, vV ? "center" : "right"), tV(RV ? String(GV.name).slice(0, 64) : "Player", PV, kV, 34, fV, HV);
+              const KV = yV.format(GV.value);
+              tV(VV.measureText(KV).width > 304 ? GV.value.toExponential(6) : KV, 992, kV, 34, fV, 304, "right")
             };
-          if (WI)
-            for (const [AI, XI] of sI.entries()) gI(XI, NI[AI], 208 + (AI + .5) * RI, AI % 2 === 0);
+          if (pV)
+            for (const [kV, iV] of cV.entries()) NV(iV, JV[kV], 208 + (kV + .5) * nV, kV % 2 === 0);
           else {
-            const II = "error" === HI.status,
-              LI = II ? "Couldn't load leaderboard" : "ready" === HI.status ? "No scores yet" : "Loading leaderboard\u2026",
-              eI = II ? "Trying again shortly" : "ready" === HI.status ? "Be the first on the board!" : "Fetching the top players",
-              AI = (208 + qI) / 2;
-            CI(LI, 512, AI - 28, 40, II ? XI.x.redUiText : pI, 960, "center"), CI(eI, 512, AI + 27, 30, zI, 960, "center")
+            const VV = "error" === LV.status,
+              GV = VV ? "Couldn't load leaderboard" : "ready" === LV.status ? "No scores yet" : "Loading leaderboard\u2026",
+              FV = VV ? "Trying again shortly" : "ready" === LV.status ? "Be the first on the board!" : "Fetching the top players",
+              kV = (208 + xV) / 2;
+            tV(GV, 512, kV - 28, 40, VV ? iV.s.redUiText : wV, 960, "center"), tV(FV, 512, kV + 27, 30, oV, 960, "center")
           }
-          const PI = qI + GI * RI / 2;
-          if (null === QI) wI(PI);
+          const zV = xV + IV * nV / 2;
+          if (null === rV) qV(zV);
           else {
-            const LI = null === nI ? 0 : nI.tied - 1,
-              eI = `YOUR RANK #${fI.format(QI)}${null===nI?"":` of ${fI.format(nI.total)}`}`;
-            II.font = "bold 36px 'Jetbrains Mono', monospace";
-            const AI = Math.max(20, Math.min(36, Math.floor(34560 / II.measureText(eI).width)));
-            CI(eI, 512, PI - (LI > 0 ? 15 : 0), AI, dI, 960, "center"), LI > 0 && CI(`Tied with ${fI.format(LI)} other${1===LI?"":"s"}`, 512, PI + 24, 24, zI, 960, "center")
+            const GV = null === mV ? 0 : mV.tied - 1,
+              FV = `YOUR RANK #${yV.format(rV)}${null===mV?"":` of ${yV.format(mV.total)}`}`;
+            VV.font = "bold 36px 'Jetbrains Mono', monospace";
+            const kV = Math.max(20, Math.min(36, Math.floor(34560 / VV.measureText(FV).width)));
+            tV(FV, 512, zV - (GV > 0 ? 15 : 0), kV, OV, 960, "center"), GV > 0 && tV(`Tied with ${yV.format(GV)} other${1===GV?"":"s"}`, 512, zV + 24, 24, oV, 960, "center")
           }
-          if (null === vI) return;
-          const bI = tI + SI * RI / 2;
-          if (lI) CI(`You're in the top ${AI.n}!`, 512, bI, 40, dI, 960, "center");
-          else if (0 === FI.length) CI("You're not on this board yet", 512, bI, 34, zI, 960, "center");
+          if (null === jV) return;
+          const bV = sV + KV * nV / 2;
+          if (BV) tV(`You're in the top ${kV.g}!`, 512, bV, 40, OV, 960, "center");
+          else if (0 === aV.length) tV("You're not on this board yet", 512, bV, 34, oV, 960, "center");
           else
-            for (const [AI, XI] of FI.entries()) gI(XI, ZI[AI], tI + (AI + .5) * RI, AI % 2 === 0)
-        }(II, uI, yI, KI.layoutHeight)
+            for (const [kV, iV] of aV.entries()) NV(iV, EV[kV], sV + (kV + .5) * nV, kV % 2 === 0)
+        }(VV, dV, XV, fV.layoutHeight)
     }
 
-    function JI(II, LI) {
-      return Array.isArray(II) ? II.slice(0, LI).filter((II => II && Number.isFinite(II.rank) && Number.isFinite(II.value))) : []
+    function eV(VV, GV) {
+      return Array.isArray(VV) ? VV.slice(0, GV).filter((VV => VV && Number.isFinite(VV.rank) && Number.isFinite(VV.value))) : []
     }
 
-    function BI(II, LI) {
-      const eI = [];
-      let AI = !1;
-      return II.forEach(((XI, aI) => {
-        if (null !== LI && XI.value === LI.value) return void eI.push(LI.rank);
-        const KI = aI > 0 && XI.value === II[aI - 1].value;
-        KI || (AI = 0 === aI && 1 !== XI.rank), eI.push(KI && !AI ? eI[aI - 1] : XI.rank)
-      })), eI
+    function gV(VV, GV) {
+      const FV = [];
+      let kV = !1;
+      return VV.forEach(((iV, lV) => {
+        if (null !== GV && iV.value === GV.value) return void FV.push(GV.rank);
+        const fV = lV > 0 && iV.value === VV[lV - 1].value;
+        fV || (kV = 0 === lV && 1 !== iV.rank), FV.push(fV && !kV ? FV[lV - 1] : iV.rank)
+      })), FV
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

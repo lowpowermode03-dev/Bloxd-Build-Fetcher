@@ -1,394 +1,185 @@
 export const id = 212;
 export const ids = [212];
 export const modules = {
-  10495: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      BloxdDiscordActivitySdk: () => Pk
+  10505: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      e: () => KV
     });
-    var Qk = Gk(10498),
-      hk = Gk(436),
-      ck = Gk(745),
-      xk = Gk(2300),
-      Hk = Gk(1724),
-      Jk = Gk(19),
-      dk = Gk(1442),
-      Zk = Gk(131),
-      jk = Gk(1424),
-      Mk = Gk(1480),
-      nk = Gk(3087);
-    const ek = {
-        Minigames: "Playing",
-        Puzzle: "Solving",
-        Escape: "Escaping",
-        Parkour: "Parkouring",
-        "Cool Parkour": "Parkouring",
-        "Two Player Parkour": "Parkouring",
-        "Clutch Parkour": "Parkouring",
-        "Challenging Parkour": "Parkouring",
-        "Progressive Parkour": "Parkouring",
-        "Themed Parkour": "Parkouring",
-        Obby: "Parkouring",
-        Tower: "Climbing",
-        Roleplay: "Roleplaying",
-        Arena: "Battling",
-        Duels: "Duelling",
-        Shooting: "Shooting",
-        Survival: "Surviving",
-        Simulator: "Grinding",
-        Tycoon: "Building",
-        Clicker: "Clicking",
-        PvE: "Battling",
-        Building: "Building",
-        Horror: "Surviving",
-        "Lucky Block": "Battling",
-        Racing: "Racing",
-        Driving: "Driving",
-        "Cool Build": "Building",
-        Holiday: "Celebrating",
-        Adventure: "Adventuring",
-        Other: "Being mischievous"
-      },
-      Xk = {
-        goalRush: "Playing",
-        heroesvbrainrots: "Battling",
-        hideseek: "Playing",
-        bingo: "Playing"
-      };
-    async function Uk() {
-      const kk = (0, Hk.c)(),
-        {
-          verb: mk,
-          title: Gk
-        } = await async function(kk) {
-          var mk;
-          const Gk = "Playing";
-          if ((0, ck.F)(kk)) return {
-            verb: Gk,
-            title: "Bloxd"
-          };
-          const Qk = (0, Zk.q)(kk);
-          var hk;
-          if (null !== Qk) return {
-            verb: null !== (hk = Xk[kk]) && void 0 !== hk ? hk : ek[Qk.type],
-            title: await (0, jk.C)(Mk.b.ENGLISH, Qk.title)
-          };
-          const xk = await (0, nk.g)(kk);
-          return {
-            verb: null !== (mk = xk && ek[xk.gameCategory]) && void 0 !== mk ? mk : Gk,
-            title: (null === xk || void 0 === xk ? void 0 : xk.name) || "a Custom World"
-          }
-        }(kk.requestedGameNameWithVariation);
-      if ((0, Hk.i)(kk)) return {
-        primary: `${mk} in a Discord World`
-      };
-      const Qk = `${mk} in ${Gk}`;
-      return (0, ck.F)(kk.lobbyName) ? {
-        primary: Qk
-      } : {
-        primary: Qk,
-        secondary: `Lobby ${kk.lobbyName}`
-      }
+    var kV = FV(116);
+    const iV = "AW-16469618203",
+      lV = !(0, kV.isMobileApp)();
+
+    function fV() {
+      lV && window.gtag("config", iV)
     }
-    var gk = Gk(273);
-    class lk {
-      constructor(kk, mk, Gk) {
-        this.fetchCount = kk, this.subscribeToCount = mk, this.onChange = Gk, this.count = null
-      }
-      async start() {
-        this.subscribeToCount((kk => {
-          this.set(kk)
-        })).catch((kk => {
-          console.error("Failed to follow the Discord Activity's participants:", kk)
-        }));
-        try {
-          const kk = await this.fetchCount();
-          null === this.count && (this.count = kk)
-        } catch (kk) {
-          console.error("Failed to get the Discord Activity's participants:", kk)
-        }
-      }
-      getCount() {
-        return this.count
-      }
-      set(kk) {
-        kk !== this.count && (this.count = kk, this.onChange())
-      }
+
+    function KV() {
+      lV && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${iV}/ipUBCJKWoJUZEJvcqa09`
+      }) : console.error("window.gtag not defined"))
     }
-    var pk = Gk(2467);
-    class qk {
-      constructor(kk) {
-        this.discordSdk = kk
-      }
-      async getSkus() {
-        const {
-          skus: kk
-        } = await (0, pk.f)("getSkus", this.discordSdk.commands.getSkus()), mk = Mk.e.get().getCurrentLanguageCode();
-        return kk.map((kk => {
-          let {
-            id: Gk,
-            price: hk
-          } = kk;
-          return {
-            id: Gk,
-            displayPrice: Qk.i.formatPrice(hk, mk)
-          }
-        }))
-      }
-      async getEntitlements() {
-        return (await (0, pk.f)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
-      }
-      startPurchase(kk) {
-        return (0, pk.f)("startPurchase", this.discordSdk.commands.startPurchase({
-          sku_id: kk
-        }))
-      }
-      async onEntitlementCreated(kk) {
-        const mk = mk => {
-          let {
-            entitlement: Gk
-          } = mk;
-          kk(Gk)
-        };
-        return await (0, pk.f)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", mk)), () => {
-          (0, pk.f)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", mk)).catch((kk => {
-            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", kk)
-          }))
-        }
-      }
-    }
-    var Ck = function(kk) {
-        return kk.APPLICATION_COMMANDS = "applications.commands", kk.IDENTIFY = "identify", kk.GUILDS = "guilds", kk.READ_DM_CHANNELS = "dm_channels.read", kk.WRITE_ACTIVITIES = "rpc.activities.write", kk
-      }(Ck || {}),
-      Rk = function(kk) {
-        return kk[kk.PLAYING = 0] = "PLAYING", kk
-      }(Rk || {});
-    class Pk {
-      constructor(kk) {
-        this.discordSdk = kk, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new lk((async () => {
-          const {
-            participants: kk
-          } = await (0, pk.f)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
-          return kk.length
-        }), (kk => (0, pk.f)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (mk => {
-          let {
-            participants: Gk
-          } = mk;
-          kk(Gk.length)
-        })))), (() => {
-          null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
-        })), this.store = void 0, this.store = new qk(kk)
-      }
+  },
+  10501: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      BloxdFirebaseSdk: () => LV
+    });
+    var kV = FV(1227),
+      iV = FV(5778),
+      lV = FV(10505),
+      fV = FV(130),
+      KV = FV(116),
+      yV = FV(2366),
+      IV = FV(2877);
+    const dV = {
+      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+      authDomain: "bloxd-ee1aa.firebaseapp.com",
+      projectId: "bloxd-ee1aa",
+      storageBucket: "bloxd-ee1aa.appspot.com",
+      messagingSenderId: "758847442742",
+      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
+    };
+    var XV = FV(2461),
+      MV = FV(2394);
+    class LV {
+      constructor() {}
       static async setup() {
-        console.log("Setting up Discord SDK with client id", dk.b.discordClientID);
-        const kk = new Qk.d(dk.b.discordClientID, {
-          disableConsoleLogOverride: !0
-        });
-        let mk = !1;
-        setTimeout((() => {
-          mk || (console.warn("Discord SDK took too long to initialize"), (0, xk.reloadBloxd)())
-        }), 15e3), await kk.ready(), mk = !0;
-        const Gk = new Pk(kk);
-        return Gk.isMobilePlatform() ? (Gk.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          Gk.applyDiscordSafeAreaNotch()
-        }))) : await Gk.encourageHardwareAcceleration(), Gk
-      }
-      async encourageHardwareAcceleration() {
         try {
-          const {
-            enabled: kk
-          } = await (0, pk.f)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
-          kk || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (kk) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", kk)
+          return await LV.setupInternal()
+        } catch (VV) {
+          return console.error("Failed to setup Firebase SDK:", VV), null
         }
       }
-      async updateActivityDescription(kk) {
-        const mk = ++this.activityUpdateId,
-          {
-            primary: Gk,
-            secondary: Qk
-          } = "homePage" === kk ? {
-            primary: "Chilling in the Main Menu",
-            secondary: void 0
-          } : await Uk();
-        var hk, ck;
-        mk === this.activityUpdateId && (this.presence = {
-          details: Gk,
-          state: Qk,
-          partyCap: (hk = "homePage" === kk, ck = (0, Hk.i)((0, Hk.c)()), hk || ck ? gk.b : null)
-        }, await this.sendPresence())
-      }
-      async sendPresence() {
-        if (null === this.authenticatedAccessToken || null === this.presence) return;
-        const {
-          details: kk,
-          state: mk,
-          partyCap: Gk
-        } = this.presence, Qk = (hk = this.participants.getCount(), ck = Gk, null === hk || null === ck ? null : [Math.min(hk, ck), ck]);
-        var hk, ck;
-        await (0, pk.f)("setActivity", this.discordSdk.commands.setActivity({
-          activity: {
-            type: Rk.PLAYING,
-            details: kk,
-            state: mk,
-            assets: {
-              large_image: "icon",
-              large_text: kk
-            },
-            timestamps: {
-              start: this.startTime
-            },
-            party: null === Qk ? void 0 : {
-              size: Qk
+      static async setupInternal() {
+        const VV = await Promise.all([FV.e(338), FV.e(337)]).then((() => FV(43882))),
+          GV = await Promise.all([FV.e(338), FV.e(339)]).then((() => FV(43918))),
+          jV = await Promise.all([FV.e(338), FV.e(340)]).then((() => FV(43925))),
+          RV = VV.initializeApp({
+            ...dV,
+            measurementId: iV.bloxdGa4MeasurementId
+          });
+        (0, iV.setUpGtag)(), window.gtag("config", iV.bloxdGa4MeasurementId), (0, iV.markBloxdGa4Configured)(), (0, lV.d)();
+        const eV = GV.getAnalytics(RV),
+          gV = {
+            portal: fV.currentUrl.getSearchParam("portal") || "root",
+            loggedIn: !1
+          };
+        GV.setUserProperties(eV, gV);
+        const YV = jV.initializeAuth(RV, {
+          persistence: [jV.indexedDBLocalPersistence, jV.browserLocalPersistence, jV.browserSessionPersistence],
+          popupRedirectResolver: (0, KV.isMobileApp)() ? void 0 : jV.browserPopupRedirectResolver
+        });
+        jV.useDeviceLanguage(YV);
+        const wV = new jV.GoogleAuthProvider;
+        wV.setCustomParameters({
+          prompt: "select_account"
+        });
+        const oV = new jV.OAuthProvider(kV.i[kV.d.APPLE]),
+          OV = new jV.OAuthProvider(kV.i[kV.d.MICROSOFT]);
+        OV.setCustomParameters({
+          prompt: "select_account",
+          tenant: "consumers"
+        });
+        const tV = {
+          [kV.d.GOOGLE]: wV,
+          [kV.d.APPLE]: oV,
+          [kV.d.MICROSOFT]: OV
+        };
+        window.gtag("set", {
+          cookie_flags: "SameSite=None;Secure"
+        }), await new Promise((VV => {
+          const GV = jV.onIdTokenChanged(YV, (FV => {
+            GV(), VV()
+          }))
+        }));
+        const qV = async VV => {
+          const GV = YV.currentUser;
+          return null !== GV && (await GV.getIdTokenResult(!1)).signInProvider === kV.i[VV] ? GV : null
+        }, AV = async VV => {
+          var GV;
+          const FV = await qV(VV);
+          if (null === FV) return null;
+          const iV = FV.providerData.find((GV => GV.providerId === kV.i[VV]));
+          return null !== (GV = null === iV || void 0 === iV ? void 0 : iV.email) && void 0 !== GV ? GV : FV.email
+        };
+        class TV extends LV {
+          setUserProperties(VV) {
+            GV.setUserProperties(eV, VV)
+          }
+          onIdTokenChanged(VV) {
+            jV.onIdTokenChanged(YV, VV)
+          }
+          canSignIn() {
+            return !0
+          }
+          async signInWithPopup(VV) {
+            var GV;
+            const FV = await jV.signInWithPopup(YV, tV[VV]);
+            return null !== (GV = null === FV || void 0 === FV ? void 0 : FV.user) && void 0 !== GV ? GV : null
+          }
+          async getCurrentUser(VV) {
+            return await qV(VV)
+          }
+          async getCurrentUserEmail(VV) {
+            return await AV(VV)
+          }
+          async signOut(VV) {
+            null !== await this.getCurrentUser(VV) && await jV.signOut(YV)
+          }
+        }
+        async function cV(VV, GV) {
+          const FV = await yV.appBridge.request(`${VV}.${GV}`, {});
+          if (null === FV) return null;
+          const kV = "google" === VV ? jV.GoogleAuthProvider.credential(FV.idToken) : oV.credential({
+            idToken: FV.idToken
+          });
+          return (await jV.signInWithCredential(YV, kV)).user
+        }
+        class pV extends LV {
+          setUserProperties(VV) {
+            GV.setUserProperties(eV, VV)
+          }
+          onIdTokenChanged(VV) {
+            jV.onIdTokenChanged(YV, VV)
+          }
+          canSignIn(VV) {
+            return null !== (0, IV.c)(VV)
+          }
+          async signInWithPopup(VV) {
+            const GV = (0, IV.c)(VV);
+            if (null === GV) return console.warn(`The app can't sign in with ${VV}; check canSignIn first`), null;
+            try {
+              return await cV(GV, "signIn")
+            } catch (FV) {
+              if (FV instanceof MV.b && "timeout" === FV.code) return null;
+              throw (0, XV.reportClientError)("login_failed", FV, `app_${GV}`), FV
             }
           }
-        })).catch((mk => {
-          console.error(`Failed to update Discord activity rich presence with description="${kk}":`, mk)
-        }))
-      }
-      async invite(kk, mk) {
-        try {
-          return await (0, pk.f)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
-        } catch (Qk) {
-          console.log("Discord's invite dialog didn't open, so sharing a link instead:", Qk)
-        }
-        const {
-          success: Gk
-        } = await (0, pk.f)("shareLink", this.discordSdk.commands.shareLink({
-          message: mk,
-          custom_id: null !== kk && void 0 !== kk ? kk : void 0
-        }));
-        return Gk ? "share_link" : "share_link_closed"
-      }
-      getLaunchCustomId() {
-        return this.discordSdk.customId
-      }
-      getCurrentChannelType() {
-        const {
-          channelId: kk,
-          guildId: mk
-        } = this.getCurrentChannelAndGuild();
-        return null !== mk ? hk.d.GUILD : null !== kk ? hk.d.DM : null
-      }
-      getRequiredScopeForCurrentChannel() {
-        const kk = this.getCurrentChannelType(),
-          mk = [Ck.APPLICATION_COMMANDS, Ck.IDENTIFY, Ck.GUILDS, Ck.WRITE_ACTIVITIES];
-        switch (kk) {
-          case hk.d.DM:
-          case hk.d.GUILD:
-            return [...mk];
-          default:
-            throw new Error(`Unknown Discord channel type: ${kk}`)
-        }
-      }
-      getCurrentChannelAndGuild() {
-        const {
-          channelId: kk,
-          guildId: mk
-        } = this.discordSdk;
-        return {
-          channelId: null !== kk && void 0 !== kk ? kk : null,
-          guildId: null !== mk && void 0 !== mk ? mk : null
-        }
-      }
-      async askDiscordUserForAuthorization() {
-        const kk = this.getRequiredScopeForCurrentChannel(),
-          {
-            code: mk
-          } = await (0, pk.f)("authorize", this.discordSdk.commands.authorize({
-            client_id: dk.b.discordClientID,
-            response_type: "code",
-            state: "",
-            prompt: "none",
-            scope: kk
-          }));
-        return mk
-      }
-      getCachedAccessToken() {
-        return this.cachedAccessToken
-      }
-      setCachedAccessToken(kk) {
-        this.cachedAccessToken = kk
-      }
-      isAuthenticatedWith(kk) {
-        return this.authenticatedAccessToken === kk
-      }
-      registerGuild(kk, mk) {
-        this.guildNameCache[kk] = mk
-      }
-      async authenticate(kk) {
-        await (0, pk.f)("authenticate", this.discordSdk.commands.authenticate({
-          access_token: kk
-        }));
-        const mk = null === this.authenticatedAccessToken;
-        this.authenticatedAccessToken = kk, mk && this.participants.start().then((() => this.sendPresence()))
-      }
-      async getUserLocale() {
-        try {
-          const {
-            locale: kk
-          } = await (0, pk.f)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
-          return kk
-        } catch (kk) {
-          return console.error("Failed to get user locale from Discord:", kk), null
-        }
-      }
-      async getChannelName(kk) {
-        return (0, pk.f)("getChannel", this.discordSdk.commands.getChannel({
-          channel_id: kk
-        })).then((kk => kk.name)).catch((() => "Your Current Discord Chat"))
-      }
-      async getDiscordContextFromChannelId(kk) {
-        const mk = await this.getChannelName(kk);
-        return hk.f.from({
-          type: hk.d.DM,
-          channelId: kk,
-          channelName: mk
-        })
-      }
-      getDiscordContextFromGuildId(kk) {
-        const mk = this.guildNameCache[kk];
-        return (0, ck.F)(mk) ? null : hk.e.from({
-          type: hk.d.GUILD,
-          guildId: kk,
-          guildName: mk
-        })
-      }
-      async getCurrentDiscordContext() {
-        const {
-          channelId: kk,
-          guildId: mk
-        } = this.getCurrentChannelAndGuild();
-        return null !== mk ? this.getDiscordContextFromGuildId(mk) : null !== kk ? this.getDiscordContextFromChannelId(kk) : null
-      }
-      async openExternalLink(kk) {
-        await (0, pk.f)("openExternalLink", this.discordSdk.commands.openExternalLink({
-          url: kk
-        }))
-      }
-      exit(kk) {
-        console.log("Exiting Discord Activity:", kk), this.discordSdk.close(Qk.k.CLOSE_NORMAL, kk)
-      }
-      isMobilePlatform() {
-        return this.discordSdk.platform === Qk.h.MOBILE
-      }
-      applyDiscordSafeAreaNotch() {
-        const kk = getComputedStyle(document.documentElement),
-          mk = (mk, Gk) => {
-            const Qk = parseFloat(kk.getPropertyValue(`--discord-safe-area-inset-${mk}`));
-            return isNaN(Qk) || 0 === Gk ? 0 : Qk / Gk * 100
-          };
-        Jk.b.set({
-          notchSize: {
-            top: mk("top", window.innerHeight),
-            right: Math.max(mk("right", window.innerWidth), 7),
-            bottom: 0,
-            left: mk("left", window.innerWidth)
+          async getCurrentUser(VV) {
+            const GV = await qV(VV);
+            if (null !== GV) return GV;
+            const FV = (0, IV.c)(VV);
+            if (null === FV) return null;
+            try {
+              return await cV(FV, "getCurrentUser")
+            } catch (kV) {
+              return console.error(`Failed to get the current ${VV} user from the app:`, kV), null
+            }
           }
-        })
+          async getCurrentUserEmail(VV) {
+            return await AV(VV)
+          }
+          async signOut(VV) {
+            const GV = (0, IV.c)(VV);
+            null !== GV && yV.appBridge.request(`${GV}.signOut`, {}).catch((GV => {
+              console.error(`Failed to sign out of ${VV} in the app:`, GV)
+            })), null !== await qV(VV) && await jV.signOut(YV)
+          }
+        }
+        return (0, KV.isMobileApp)() ? (await yV.appBridge.ready, new pV) : new TV
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

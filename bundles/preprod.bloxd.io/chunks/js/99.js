@@ -1,11 +1,11 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  9889: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  9932: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => kV
     });
-    const Qk = {
+    const kV = {
       "AK-47": {
         gunType: "semi_automatic",
         scopeType: "none",
@@ -524,140 +524,142 @@ export const modules = {
         aimZoomFactor: 2.8
       }
     };
-    for (const hk of Object.values(Qk)) hk.msPerRound = 60 / hk.fireRate * 1e3, hk.msPerRoundTouchScreen = void 0 !== hk.fireRateWithHeldTouch ? 60 / hk.fireRateWithHeldTouch * 1e3 : hk.msPerRound, hk.cadenceMs ??= hk.msPerRound, hk.altYVelocityInaccuracy ??= hk.yVelocityInaccuracy, hk.altInaccuracyFromJump ??= hk.inaccuracyFromJump
+    for (const iV of Object.values(kV)) iV.msPerRound = 60 / iV.fireRate * 1e3, iV.msPerRoundTouchScreen = void 0 !== iV.fireRateWithHeldTouch ? 60 / iV.fireRateWithHeldTouch * 1e3 : iV.msPerRound, iV.cadenceMs ??= iV.msPerRound, iV.altYVelocityInaccuracy ??= iV.yVelocityInaccuracy, iV.altInaccuracyFromJump ??= iV.inaccuracyFromJump
   },
-  9752: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Ok,
-      f: () => Bk,
-      g: () => Wk
+  9791: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => rV,
+      i: () => PV,
+      m: () => nV,
+      n: () => xV
     });
-    var Qk = Gk(450),
-      hk = Gk(9799),
-      ck = Gk(9852),
-      xk = Gk(9761),
-      Hk = Gk(9784),
-      Jk = Gk(741),
-      dk = Gk(9889);
+    var kV = FV(169),
+      iV = FV(9845),
+      lV = FV(9874),
+      fV = FV(9799),
+      KV = FV(9916),
+      yV = FV(9826),
+      IV = FV(463),
+      dV = FV(9932);
 
-    function Zk(kk, mk) {
-      console.assert("meta|charging1" === mk.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|charging1");
-      const Gk = {
-        ...mk
+    function XV(VV, GV) {
+      console.assert("meta|charging1" === GV.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|charging1");
+      const FV = {
+        ...GV
       };
-      return delete Gk.rootMetaDesc, {
-        [kk]: {
-          ...mk,
-          textureInfo: mk.textureName
+      return delete FV.rootMetaDesc, {
+        [VV]: {
+          ...GV,
+          textureInfo: GV.textureName
         },
-        [`${kk}|meta|charging2`]: {
-          ...Gk,
-          textureInfo: `${mk.textureName}_charging_2`
+        [`${VV}|meta|charging2`]: {
+          ...FV,
+          textureInfo: `${GV.textureName}_charging_2`
         },
-        [`${kk}|meta|charging3`]: {
-          ...Gk,
-          textureInfo: `${mk.textureName}_charging_3`
+        [`${VV}|meta|charging3`]: {
+          ...FV,
+          textureInfo: `${GV.textureName}_charging_3`
         },
-        [`${kk}|meta|charging4`]: {
-          ...Gk,
-          textureInfo: `${mk.textureName}_charging_4`
+        [`${VV}|meta|charging4`]: {
+          ...FV,
+          textureInfo: `${GV.textureName}_charging_4`
         }
       }
     }
-    const jk = "midday",
-      Mk = ["midnight", "late_night", "sunrise", "early_day", jk, "late_day", "sunset", "early_night"].filter((kk => kk !== jk));
+    const MV = "midday",
+      LV = ["midnight", "late_night", "sunrise", "early_day", MV, "late_day", "sunset", "early_night"].filter((VV => VV !== MV));
 
-    function nk(kk, mk, Gk) {
-      const Qk = {
-        [kk]: {
-          ...Gk,
-          heldItemGlb: `${mk}_${jk}`,
-          textureInfo: `${mk}_${jk}`
+    function jV(VV, GV, FV) {
+      const kV = {
+        [VV]: {
+          ...FV,
+          heldItemGlb: `${GV}_${MV}`,
+          textureInfo: `${GV}_${MV}`
         }
       };
-      for (const hk of Mk) Qk[`${kk}|meta|${hk}`] = {
-        ...Gk,
-        heldItemGlb: `${mk}_${hk}`,
-        textureInfo: `${mk}_${hk}`
+      for (const iV of LV) kV[`${VV}|meta|${iV}`] = {
+        ...FV,
+        heldItemGlb: `${GV}_${iV}`,
+        textureInfo: `${GV}_${iV}`
       };
-      return Qk
+      return kV
     }
-    const ek = {
-      Sheep: Jk.j.Sheep,
+    const RV = {
+      Sheep: IV.n.Sheep,
       "Cave Golem": ["corrupted"],
       "Draugr Zombie": ["flower", "flower2", "mushroom", "vine", "vine2", "corrupted", "corrupted2"],
       "Draugr Huntress": ["chainmail"],
       "Frost Wraith": ["tattered", "frostKing", "accursed"]
     };
 
-    function Xk(kk, mk) {
-      var Gk;
-      const Qk = {
+    function eV(VV, GV) {
+      var FV;
+      const kV = {
         type: "Gun",
-        textureInfo: kk,
+        textureInfo: VV,
         weight: 1,
         stackable: !1,
         keepMetaInChest: !0,
-        ...mk,
-        ...dk.d[kk]
+        ...GV,
+        ...dV.d[VV]
       };
       return {
-        [kk]: Qk,
-        [`${kk}|RequiresAmmo`]: {
-          ...Qk,
-          displayName: kk,
-          heldItemGlb: null !== (Gk = Qk.heldItemGlb) && void 0 !== Gk ? Gk : kk
+        [VV]: kV,
+        [`${VV}|RequiresAmmo`]: {
+          ...kV,
+          displayName: VV,
+          heldItemGlb: null !== (FV = kV.heldItemGlb) && void 0 !== FV ? FV : VV
         }
       }
     }
-    var Uk = Gk(732),
-      gk = Gk(456);
-    const lk = ["", "|meta|charging2", "|meta|charging3", "|meta|charging4"];
+    var gV = FV(460),
+      YV = FV(176);
+    const wV = ["", "|meta|charging2", "|meta|charging3", "|meta|charging4"];
 
-    function pk(kk, mk) {
-      return "" === mk ? kk : `${kk} ${mk}`
+    function oV(VV, GV) {
+      return "" === GV ? VV : `${VV} ${GV}`
     }
 
-    function qk(kk, mk, Gk, hk) {
-      const ck = kk.replace((0, Qk.ed)(mk.material), (0, Qk.ed)(Gk));
-      if (mk.kind === hk || "" === mk.kind) return ck;
-      const xk = (0, Qk.ed)(mk.kind);
-      if (!ck.includes(xk)) throw new Error(`Cannot name assets for "${pk(Gk,hk)}": "${ck}" has no "${xk}" to replace`);
-      return ck.replace(xk, (0, Qk.ed)(hk))
+    function OV(VV, GV, FV, iV) {
+      const lV = VV.replace((0, kV.gd)(GV.material), (0, kV.gd)(FV));
+      if (GV.kind === iV || "" === GV.kind) return lV;
+      const fV = (0, kV.gd)(GV.kind);
+      if (!lV.includes(fV)) throw new Error(`Cannot name assets for "${oV(FV,iV)}": "${lV}" has no "${fV}" to replace`);
+      return lV.replace(fV, (0, kV.gd)(iV))
     }
-    const Ck = {
+    const tV = {
       name: "diamondVariants",
-      materials: gk.l,
-      kinds: gk.k.map((kk => kk.trimStart())),
-      inheritsFrom: kk => ({
+      materials: YV.l,
+      kinds: YV.k.map((VV => VV.trimStart())),
+      inheritsFrom: VV => ({
         material: "Diamond",
-        kind: kk
+        kind: VV
       }),
       hiddenKinds: ["Crossbow Charged"],
       creativeKinds: ["", "Fragment", "Pickaxe", "Axe", "Spade", "Hoe", "Sword", "Bow", "Crossbow", "Spear", "Dagger", "Club", "Mace", "Whip", "Boomerang", "Helmet", "Chestplate", "Gauntlets", "Leggings", "Boots"],
-      description: (kk, mk) => {
-        if ("Fragment" === mk) return {
-          translationKey: "Magmasteel" === kk ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
+      description: (VV, GV) => {
+        if ("Fragment" === GV) return {
+          translationKey: "Magmasteel" === VV ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
         }
       }
     };
 
-    function Rk(kk) {
+    function qV(VV) {
       return {
-        translationKey: `item:${(0,Qk.dd)(kk)}`
+        translationKey: `item:${(0,kV.cd)(VV)}`
       }
     }
-    const Pk = {
+    const AV = {
         name: "decorativeArmour",
-        materials: gk.d,
-        kinds: Uk.e,
-        inheritsFrom: kk => ({
+        materials: YV.f,
+        kinds: gV.e,
+        inheritsFrom: VV => ({
           material: "Diamond",
-          kind: kk
+          kind: VV
         }),
-        displayName: Rk
+        displayName: qV
       },
-      Lk = {
+      TV = {
         name: "keys",
         materials: ["Wooden", "Stone", "Iron", "Gold", "Diamond"],
         kinds: ["Key"],
@@ -667,40 +669,40 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         }),
-        displayName: Rk
+        displayName: qV
       },
-      ik = {
+      cV = {
         Staff: "Club",
         Shard: "Fragment"
       },
-      Ik = [Ck, Pk, {
+      pV = [tV, AV, {
         name: "elemental",
-        materials: gk.n,
-        kinds: ["Shard", "Sword", "Bow", "Crossbow", "Crossbow Charged", "Spear", "Dagger", "Club", "Mace", "Whip", "Staff", ...Uk.e],
-        inheritsFrom: kk => {
-          var mk;
+        materials: YV.n,
+        kinds: ["Shard", "Sword", "Bow", "Crossbow", "Crossbow Charged", "Spear", "Dagger", "Club", "Mace", "Whip", "Staff", ...gV.e],
+        inheritsFrom: VV => {
+          var GV;
           return {
             material: "Diamond",
-            kind: null !== (mk = ik[kk]) && void 0 !== mk ? mk : kk
+            kind: null !== (GV = cV[VV]) && void 0 !== GV ? GV : VV
           }
         },
         hiddenKinds: ["Crossbow Charged"],
-        displayName: Rk,
-        description: (kk, mk) => {
-          if ("Shard" === mk) return {
-            translationKey: "Sanguine" === kk || "Astral" === kk ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
+        displayName: qV,
+        description: (VV, GV) => {
+          if ("Shard" === GV) return {
+            translationKey: "Sanguine" === VV || "Astral" === VV ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
           }
         }
-      }, Lk];
-    var Tk = Gk(9897),
-      vk = Gk(9901),
-      Sk = Gk(9905);
-    const uk = {
+      }, TV];
+    var aV = FV(9939),
+      BV = FV(9946),
+      mV = FV(9958);
+    const DV = {
         comboWindowMs: 800,
         comboMultipliers: [.5, 2 / 3, 5 / 6, 1],
         backstabAngle: 2 * Math.PI / 3
       },
-      Dk = {
+      CV = {
         "Wood Pickaxe": {
           displayName: {
             translationKey: "item:woodPickaxe"
@@ -1223,7 +1225,7 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          pD: [15, 15, 15],
+          fC: [15, 15, 15],
           spotlightRange: 20,
           spotlightConeAngle: 60,
           firstPersonHeldRotationOffset: [-.34, -.014, .081],
@@ -1242,7 +1244,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !1,
           armourReduction: .07,
-          pD: [15, 14, 11],
+          fC: [15, 14, 11],
           spotlightRange: 12,
           spotlightConeAngle: 90
         },
@@ -2624,40 +2626,40 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ... function(kk, mk, Gk) {
-          console.assert(4 === Gk.length, "Must have 4 textures for bowl fill metadatas");
-          const Qk = {
-            ...mk
+        ... function(VV, GV, FV) {
+          console.assert(4 === FV.length, "Must have 4 textures for bowl fill metadatas");
+          const kV = {
+            ...GV
           };
-          delete Qk.rootMetaDesc, delete Qk.textureInfo, delete Qk.afterEatenItem;
-          const hk = `Partially Full ${kk}`,
-            ck = `Half Full ${kk}`,
-            xk = `Nearly Full ${kk}`,
-            Hk = kk;
+          delete kV.rootMetaDesc, delete kV.textureInfo, delete kV.afterEatenItem;
+          const iV = `Partially Full ${VV}`,
+            lV = `Half Full ${VV}`,
+            fV = `Nearly Full ${VV}`,
+            KV = VV;
           return {
-            [hk]: {
-              ...mk,
-              textureInfo: Gk[0],
+            [iV]: {
+              ...GV,
+              textureInfo: FV[0],
               afterEatenItem: "Bowl",
-              rootMetaDesc: `${hk}|meta|charging1`
+              rootMetaDesc: `${iV}|meta|charging1`
             },
-            [ck]: {
-              ...mk,
-              textureInfo: Gk[1],
-              afterEatenItem: hk,
-              rootMetaDesc: `${ck}|meta|charging1`
+            [lV]: {
+              ...GV,
+              textureInfo: FV[1],
+              afterEatenItem: iV,
+              rootMetaDesc: `${lV}|meta|charging1`
             },
-            [xk]: {
-              ...mk,
-              textureInfo: Gk[2],
-              afterEatenItem: ck,
-              rootMetaDesc: `${xk}|meta|charging1`
+            [fV]: {
+              ...GV,
+              textureInfo: FV[2],
+              afterEatenItem: lV,
+              rootMetaDesc: `${fV}|meta|charging1`
             },
-            [Hk]: {
-              ...mk,
-              textureInfo: Gk[3],
-              afterEatenItem: xk,
-              rootMetaDesc: `${Hk}|meta|charging1`
+            [KV]: {
+              ...GV,
+              textureInfo: FV[3],
+              afterEatenItem: fV,
+              rootMetaDesc: `${KV}|meta|charging1`
             }
           }
         }("Bowl of Cranberries", {
@@ -2712,7 +2714,7 @@ export const modules = {
           description: {
             translationKey: "item:glowingSoupDescription"
           },
-          pD: [4, 11, 11],
+          fC: [4, 11, 11],
           rootMetaDesc: "Glowing Soup|meta|charging1"
         },
         "Night Vision Soup": {
@@ -2787,7 +2789,7 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          pD: [12, 7, 2]
+          fC: [12, 7, 2]
         },
         Boat: {
           displayName: {
@@ -2944,20 +2946,20 @@ export const modules = {
           heldItemScale: 1,
           stackable: !1
         },
-        ...(0, Hk.E)((kk => `${kk} Kart`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}Kart`
+        ...(0, yV.L)((VV => `${VV} Kart`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}Kart`
           }),
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_kart`,
-          heldItemGlb: kk => `${kk} Kart Item`,
+          textureInfo: VV => `${(0,kV.gd)(VV)}_kart`,
+          heldItemGlb: VV => `${VV} Kart Item`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
           stackable: !1
         }),
-        ...(0, Hk.E)((kk => `INTERNAL_MESH_${kk} Kart`), {
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_kart`,
-          heldItemGlb: kk => `${kk} Kart`,
+        ...(0, yV.L)((VV => `INTERNAL_MESH_${VV} Kart`), {
+          textureInfo: VV => `${(0,kV.gd)(VV)}_kart`,
+          heldItemGlb: VV => `${VV} Kart`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -3384,7 +3386,7 @@ export const modules = {
           description: "Primary spread shot from Scatter in Heroes v Brainrots",
           secondaryDamage: 8
         },
-        ...Zk("Wood Bow", {
+        ...XV("Wood Bow", {
           displayName: {
             translationKey: "item:woodBow"
           },
@@ -3403,7 +3405,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Stone Bow", {
+        ...XV("Stone Bow", {
           displayName: {
             translationKey: "item:stoneBow"
           },
@@ -3422,7 +3424,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Iron Bow", {
+        ...XV("Iron Bow", {
           displayName: {
             translationKey: "item:ironBow"
           },
@@ -3441,7 +3443,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Gold Bow", {
+        ...XV("Gold Bow", {
           displayName: {
             translationKey: "item:goldBow"
           },
@@ -3460,7 +3462,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Diamond Bow", {
+        ...XV("Diamond Bow", {
           displayName: {
             translationKey: "item:diamondBow"
           },
@@ -3479,7 +3481,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Wood Crossbow", {
+        ...XV("Wood Crossbow", {
           displayName: {
             translationKey: "item:woodCrossbow"
           },
@@ -3497,7 +3499,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Stone Crossbow", {
+        ...XV("Stone Crossbow", {
           displayName: {
             translationKey: "item:stoneCrossbow"
           },
@@ -3515,7 +3517,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Iron Crossbow", {
+        ...XV("Iron Crossbow", {
           displayName: {
             translationKey: "item:ironCrossbow"
           },
@@ -3533,7 +3535,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Gold Crossbow", {
+        ...XV("Gold Crossbow", {
           displayName: {
             translationKey: "item:goldCrossbow"
           },
@@ -3551,7 +3553,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...Zk("Diamond Crossbow", {
+        ...XV("Diamond Crossbow", {
           displayName: {
             translationKey: "item:diamondCrossbow"
           },
@@ -3655,71 +3657,71 @@ export const modules = {
           stackable: !0,
           secondaryDamage: 1
         },
-        ... function(kk, mk) {
-          console.assert("meta|dir1" === mk.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|dir1");
-          const Gk = {
-            ...mk
+        ... function(VV, GV) {
+          console.assert("meta|dir1" === GV.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|dir1");
+          const FV = {
+            ...GV
           };
-          return delete Gk.rootMetaDesc, {
-            [kk]: {
-              ...mk,
-              heldItemGlb: kk,
-              textureInfo: mk.textureName
+          return delete FV.rootMetaDesc, {
+            [VV]: {
+              ...GV,
+              heldItemGlb: VV,
+              textureInfo: GV.textureName
             },
-            [`${kk}|meta|dir2`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_2`
+            [`${VV}|meta|dir2`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_2`
             },
-            [`${kk}|meta|dir3`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_3`
+            [`${VV}|meta|dir3`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_3`
             },
-            [`${kk}|meta|dir4`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_4`
+            [`${VV}|meta|dir4`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_4`
             },
-            [`${kk}|meta|dir5`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_5`
+            [`${VV}|meta|dir5`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_5`
             },
-            [`${kk}|meta|dir6`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_6`
+            [`${VV}|meta|dir6`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_6`
             },
-            [`${kk}|meta|dir7`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_7`
+            [`${VV}|meta|dir7`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_7`
             },
-            [`${kk}|meta|dir8`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_8`
+            [`${VV}|meta|dir8`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_8`
             },
-            [`${kk}|meta|dir9`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_9`
+            [`${VV}|meta|dir9`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_9`
             },
-            [`${kk}|meta|dir10`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_10`
+            [`${VV}|meta|dir10`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_10`
             },
-            [`${kk}|meta|dir11`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_11`
+            [`${VV}|meta|dir11`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_11`
             },
-            [`${kk}|meta|dir12`]: {
-              ...Gk,
-              displayName: kk,
-              textureInfo: `${mk.textureName}_dir_12`
+            [`${VV}|meta|dir12`]: {
+              ...FV,
+              displayName: VV,
+              textureInfo: `${GV.textureName}_dir_12`
             }
           }
         }("Compass", {
@@ -5952,61 +5954,61 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...Xk("AK-47", {
+        ...eV("AK-47", {
           heldItemScale: 2
         }),
-        ...Xk("M16", {
+        ...eV("M16", {
           heldItemScale: 2
         }),
-        ...Xk("MP40", {
+        ...eV("MP40", {
           heldItemScale: 2.5
         }),
-        ...Xk("TAR-21", {
+        ...eV("TAR-21", {
           heldItemScale: 2.5
         }),
-        ...Xk("M1911", {
+        ...eV("M1911", {
           heldItemScale: 2
         }),
-        ...Xk("One Shot Pistol", {
+        ...eV("One Shot Pistol", {
           heldItemScale: 2,
           heldItemGlb: "M1911",
           textureInfo: "M1911"
         }),
-        ...Xk("Double Barrel", {
+        ...eV("Double Barrel", {
           heldItemScale: 2.5,
           textureInfo: "Double-barreled"
         }),
-        ...Xk("AWP", {
+        ...eV("AWP", {
           heldItemScale: 3
         }),
-        ...Xk("Deagle", {
+        ...eV("Deagle", {
           heldItemScale: 2
         }),
-        ...Xk("Striker-12", {
+        ...eV("Striker-12", {
           heldItemScale: 2.5
         }),
-        ...Xk("VSR", {
+        ...eV("VSR", {
           heldItemScale: 2.5
         }),
-        ...Xk("DMR", {
+        ...eV("DMR", {
           heldItemScale: 2.5
         }),
-        ...Xk("Minigun", {
+        ...eV("Minigun", {
           heldItemScale: 3
         }),
-        ...Xk("FMR", {
+        ...eV("FMR", {
           heldItemScale: 2
         }),
-        ...Xk("SKAR", {
+        ...eV("SKAR", {
           heldItemScale: 2.5
         }),
-        ...Xk("Block-19", {
+        ...eV("Block-19", {
           heldItemScale: 2.5
         }),
-        ...Xk("Mini Izu", {
+        ...eV("Mini Izu", {
           heldItemScale: 2
         }),
-        ...Xk("GPMG", {
+        ...eV("GPMG", {
           heldItemScale: 2.8
         }),
         "Gold Coin": {
@@ -6129,12 +6131,12 @@ export const modules = {
           },
           bridgeLength: 16
         },
-        ...(0, Hk.E)((kk => `${kk} Balloon`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}Balloon`
+        ...(0, yV.L)((VV => `${VV} Balloon`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}Balloon`
           }),
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_balloon`,
-          heldItemGlb: kk => `${kk} Balloon Item`,
+          textureInfo: VV => `${(0,kV.gd)(VV)}_balloon`,
+          heldItemGlb: VV => `${VV} Balloon Item`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6143,19 +6145,19 @@ export const modules = {
             translationKey: "item:balloonDescription"
           }
         }),
-        ...(0, Hk.E)((kk => `INTERNAL_MESH_${kk} Balloon`), {
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_balloon`,
-          heldItemGlb: kk => `${kk} Balloon`,
+        ...(0, yV.L)((VV => `INTERNAL_MESH_${VV} Balloon`), {
+          textureInfo: VV => `${(0,kV.gd)(VV)}_balloon`,
+          heldItemGlb: VV => `${VV} Balloon`,
           type: "Item",
           weight: 1,
           heldItemScale: 4,
           stackable: !1
         }),
-        ...(0, Hk.E)((kk => `${kk} Popup Tower`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}PopupTower`
+        ...(0, yV.L)((VV => `${VV} Popup Tower`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}PopupTower`
           }),
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_popup_tower`,
+          textureInfo: VV => `${(0,kV.gd)(VV)}_popup_tower`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6164,11 +6166,11 @@ export const modules = {
             translationKey: "item:popupTowerDescription"
           }
         }),
-        ...(0, Hk.E)((kk => `${kk} Paintball Gun`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}PaintballGun`
+        ...(0, yV.L)((VV => `${VV} Paintball Gun`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}PaintballGun`
           }),
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_paintball_gun`,
+          textureInfo: VV => `${(0,kV.gd)(VV)}_paintball_gun`,
           type: "FullAuto",
           weight: 1,
           heldItemScale: .5,
@@ -6181,11 +6183,11 @@ export const modules = {
           holdAsAiming: !0,
           hideAimingUI: !0
         }),
-        ...(0, Hk.E)((kk => `${kk} Paintball`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}Paintball`
+        ...(0, yV.L)((VV => `${VV} Paintball`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}Paintball`
           }),
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_paintball`,
+          textureInfo: VV => `${(0,kV.gd)(VV)}_paintball`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6194,11 +6196,11 @@ export const modules = {
             translationKey: "item:paintballDescription"
           }
         }),
-        ...(0, Hk.E)((kk => `${kk} Heavy Paintball Gun`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}HeavyPaintballGun`
+        ...(0, yV.L)((VV => `${VV} Heavy Paintball Gun`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}HeavyPaintballGun`
           }),
-          textureInfo: kk => `${(0,Qk.ed)(kk)}_heavy_paintball_gun`,
+          textureInfo: VV => `${(0,kV.gd)(VV)}_heavy_paintball_gun`,
           type: "FullAuto",
           weight: 1,
           heldItemScale: 1,
@@ -6211,11 +6213,11 @@ export const modules = {
           holdAsAiming: !0,
           hideAimingUI: !0
         }),
-        ...(0, Hk.E)((kk => `${kk} Paintball Explosive Item`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}PaintballExplosive`
+        ...(0, yV.L)((VV => `${VV} Paintball Explosive Item`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}PaintballExplosive`
           }),
-          textureInfo: kk => `explosive_paint_${(0,Qk.ed)(kk)}`,
+          textureInfo: VV => `explosive_paint_${(0,kV.gd)(VV)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6224,11 +6226,11 @@ export const modules = {
             translationKey: "item:paintballExplosiveDescription"
           }
         }),
-        ...(0, Hk.E)((kk => `${kk} Sticky Paintball Explosive Item`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}StickyPaintballExplosive`
+        ...(0, yV.L)((VV => `${VV} Sticky Paintball Explosive Item`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}StickyPaintballExplosive`
           }),
-          textureInfo: kk => `explosive_paint_sticky_${(0,Qk.ed)(kk)}`,
+          textureInfo: VV => `explosive_paint_sticky_${(0,kV.gd)(VV)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6237,11 +6239,11 @@ export const modules = {
             translationKey: "item:stickyPaintballExplosiveDescription"
           }
         }),
-        ...(0, Hk.E)((kk => `${kk} Seeking Paintball Explosive Item`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}SeekingPaintballExplosive`
+        ...(0, yV.L)((VV => `${VV} Seeking Paintball Explosive Item`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}SeekingPaintballExplosive`
           }),
-          textureInfo: kk => `explosive_paint_seeking_${(0,Qk.ed)(kk)}`,
+          textureInfo: VV => `explosive_paint_seeking_${(0,kV.gd)(VV)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6250,11 +6252,11 @@ export const modules = {
             translationKey: "item:seekingPaintballExplosiveDescription"
           }
         }),
-        ...(0, Hk.E)((kk => `${kk} Quick Paintball Explosive Item`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}QuickPaintballExplosive`
+        ...(0, yV.L)((VV => `${VV} Quick Paintball Explosive Item`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}QuickPaintballExplosive`
           }),
-          textureInfo: kk => `explosive_paint_quick_${(0,Qk.ed)(kk)}`,
+          textureInfo: VV => `explosive_paint_quick_${(0,kV.gd)(VV)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6263,17 +6265,17 @@ export const modules = {
             translationKey: "item:quickPaintballExplosiveDescription"
           }
         }),
-        ... function(kk, mk) {
-          const Gk = {},
-            Qk = (0, Hk.E)(kk, mk);
-          for (const hk in Qk) Object.assign(Gk, Zk(hk, Qk[hk]));
-          return Gk
-        }((kk => `${kk} Paint Bow`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}PaintBow`
+        ... function(VV, GV) {
+          const FV = {},
+            kV = (0, yV.L)(VV, GV);
+          for (const iV in kV) Object.assign(FV, XV(iV, kV[iV]));
+          return FV
+        }((VV => `${VV} Paint Bow`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}PaintBow`
           }),
-          textureName: kk => `${(0,Qk.ed)(kk)}_paint_bow`,
-          rootMetaDesc: kk => `${kk} Paint Bow|meta|charging1`,
+          textureName: VV => `${(0,kV.gd)(VV)}_paint_bow`,
+          rootMetaDesc: VV => `${VV} Paint Bow|meta|charging1`,
           type: "Chargeable",
           weight: 1,
           heldItemScale: 1.25,
@@ -6286,22 +6288,22 @@ export const modules = {
           },
           minChargeStateToUse: 0
         }),
-        ...Object.fromEntries(Jk.k.map((kk => {
-          const mk = (0, Qk.dd)(kk),
-            Gk = (0, Qk.ed)(kk);
-          return [(0, Qk.Lb)(kk), {
+        ...Object.fromEntries(IV.p.map((VV => {
+          const GV = (0, kV.cd)(VV),
+            FV = (0, kV.gd)(VV);
+          return [(0, kV.Nb)(VV), {
             displayName: {
-              translationKey: `item:${mk}SpawnOrb`
+              translationKey: `item:${GV}SpawnOrb`
             },
             type: "Item",
-            textureInfo: `${Gk}_spawn_orb`,
+            textureInfo: `${FV}_spawn_orb`,
             weight: 1,
             heldItemScale: 1,
             stackable: !0,
             description: {
-              translationKey: `item:${mk}SpawnOrbDescription`,
+              translationKey: `item:${GV}SpawnOrbDescription`,
               params: {
-                mob: kk
+                mob: VV
               }
             }
           }]
@@ -6319,25 +6321,25 @@ export const modules = {
             translationKey: "item:mobCatcherDescription"
           }
         },
-        ...Object.fromEntries(Jk.i.flatMap((kk => {
-          const mk = (0, Qk.ed)(kk);
-          return Jk.j[kk].map((Gk => {
-            var hk;
-            const ck = "default" !== Gk && (null === (hk = ek[kk]) || void 0 === hk ? void 0 : hk.includes(Gk)),
-              xk = ck ? {
-                heldItemGlb: (0, Qk.tb)(kk, "default")
+        ...Object.fromEntries(IV.m.flatMap((VV => {
+          const GV = (0, kV.gd)(VV);
+          return IV.n[VV].map((FV => {
+            var iV;
+            const lV = "default" !== FV && (null === (iV = RV[VV]) || void 0 === iV ? void 0 : iV.includes(FV)),
+              fV = lV ? {
+                heldItemGlb: (0, kV.ub)(VV, "default")
               } : {};
-            return [(0, Qk.tb)(kk, Gk), {
+            return [(0, kV.ub)(VV, FV), {
               type: "Item",
-              textureInfo: `caught_${mk}_${ck?"default":Gk}`,
+              textureInfo: `caught_${GV}_${lV?"default":FV}`,
               weight: 1,
               heldItemScale: 1,
               stackable: !1,
-              ...xk
+              ...fV
             }]
           }))
         }))),
-        ...Zk("Timed Spike Bomb", {
+        ...XV("Timed Spike Bomb", {
           displayName: {
             translationKey: "item:timedSpikeBomb"
           },
@@ -6507,11 +6509,11 @@ export const modules = {
           },
           secondaryDamage: 15
         },
-        ...(0, Hk.E)((kk => `${kk} Firecracker`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}Firecracker`
+        ...(0, yV.L)((VV => `${VV} Firecracker`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}Firecracker`
           }),
-          textureInfo: kk => `firecracker_${(0,Qk.ed)(kk)}`,
+          textureInfo: VV => `firecracker_${(0,kV.gd)(VV)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6549,11 +6551,11 @@ export const modules = {
           },
           secondaryDamage: 15
         },
-        ...(0, Hk.E)((kk => `${kk} Firecracker Pebble`), {
-          displayName: kk => ({
-            translationKey: `item:${(0,Qk.dd)(kk)}FirecrackerPebble`
+        ...(0, yV.L)((VV => `${VV} Firecracker Pebble`), {
+          displayName: VV => ({
+            translationKey: `item:${(0,kV.cd)(VV)}FirecrackerPebble`
           }),
-          textureInfo: kk => `firecracker_pebble_${(0,Qk.ed)(kk)}`,
+          textureInfo: VV => `firecracker_pebble_${(0,kV.gd)(VV)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -8464,7 +8466,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: uk,
+          comboInfo: DV,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8486,7 +8488,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: uk,
+          comboInfo: DV,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8508,7 +8510,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: uk,
+          comboInfo: DV,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8530,7 +8532,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: uk,
+          comboInfo: DV,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8552,7 +8554,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: uk,
+          comboInfo: DV,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8574,7 +8576,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: uk,
+          comboInfo: DV,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -9319,7 +9321,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...nk("Wood Clock", "clock_wood", {
+        ...jV("Wood Clock", "clock_wood", {
           displayName: {
             translationKey: "item:woodClock"
           },
@@ -9331,7 +9333,7 @@ export const modules = {
             translationKey: "item:clockDescription"
           }
         }),
-        ...nk("Gold Clock", "clock_gold", {
+        ...jV("Gold Clock", "clock_gold", {
           displayName: {
             translationKey: "item:goldClock"
           },
@@ -9506,111 +9508,111 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          pD: [12, 7, 2]
+          fC: [12, 7, 2]
         }
       };
-    for (const Vk of Ik)
-      for (const kk of Vk.materials)
-        for (const mk of Vk.kinds) {
-          var ak, wk, Ek, Yk;
-          const Gk = null === (ak = Vk.inheritsFrom) || void 0 === ak ? void 0 : ak.call(Vk, mk),
-            hk = pk(kk, mk);
-          if (Dk[hk]) throw new Error(`Item family "${Vk.name}" would overwrite the existing item "${hk}"`);
-          const ck = {
-              displayName: null !== (wk = null === (Ek = Vk.displayName) || void 0 === Ek ? void 0 : Ek.call(Vk, hk)) && void 0 !== wk ? wk : hk
+    for (const sV of pV)
+      for (const VV of sV.materials)
+        for (const GV of sV.kinds) {
+          var UV, JV, EV, uV;
+          const FV = null === (UV = sV.inheritsFrom) || void 0 === UV ? void 0 : UV.call(sV, GV),
+            iV = oV(VV, GV);
+          if (CV[iV]) throw new Error(`Item family "${sV.name}" would overwrite the existing item "${iV}"`);
+          const lV = {
+              displayName: null !== (JV = null === (EV = sV.displayName) || void 0 === EV ? void 0 : EV.call(sV, iV)) && void 0 !== JV ? JV : iV
             },
-            xk = null === (Yk = Vk.description) || void 0 === Yk ? void 0 : Yk.call(Vk, kk, mk);
-          if (void 0 !== xk && (ck.description = xk), !Gk) {
-            if (!Vk.metadata) throw new Error(`Item family "${Vk.name}" declares neither inheritsFrom nor metadata`);
-            const kk = (0, Qk.ed)(hk);
-            Dk[hk] = {
-              ...Vk.metadata(mk),
-              ...ck,
-              textureInfo: kk,
-              heldItemGlb: kk
+            fV = null === (uV = sV.description) || void 0 === uV ? void 0 : uV.call(sV, VV, GV);
+          if (void 0 !== fV && (lV.description = fV), !FV) {
+            if (!sV.metadata) throw new Error(`Item family "${sV.name}" declares neither inheritsFrom nor metadata`);
+            const VV = (0, kV.gd)(iV);
+            CV[iV] = {
+              ...sV.metadata(GV),
+              ...lV,
+              textureInfo: VV,
+              heldItemGlb: VV
             };
             continue
           }
-          const Hk = pk(Gk.material, Gk.kind);
-          if (!Dk[Hk]) throw new Error(`Item family "${Vk.name}" inherits "${hk}" from "${Hk}", which is not registered`);
-          for (const Qk of lk) {
-            const xk = Dk[`${Hk}${Qk}`];
-            if (!xk) continue;
-            const Jk = qk(xk.textureInfo, Gk, kk, mk),
-              dk = {
-                ...xk,
-                ...ck,
-                textureInfo: Jk,
-                heldItemGlb: Jk
+          const KV = oV(FV.material, FV.kind);
+          if (!CV[KV]) throw new Error(`Item family "${sV.name}" inherits "${iV}" from "${KV}", which is not registered`);
+          for (const kV of wV) {
+            const fV = CV[`${KV}${kV}`];
+            if (!fV) continue;
+            const yV = OV(fV.textureInfo, FV, VV, GV),
+              IV = {
+                ...fV,
+                ...lV,
+                textureInfo: yV,
+                heldItemGlb: yV
               };
-            xk.rootMetaDesc && (dk.rootMetaDesc = xk.rootMetaDesc.replace(Hk, hk)), Dk[`${hk}${Qk}`] = dk
+            fV.rootMetaDesc && (IV.rootMetaDesc = fV.rootMetaDesc.replace(KV, iV)), CV[`${iV}${kV}`] = IV
           }
         }
-    Dk["Cracked Rubellite Pickaxe"] = {
-      ...Dk["Rubellite Pickaxe"],
+    CV["Cracked Rubellite Pickaxe"] = {
+      ...CV["Rubellite Pickaxe"],
       displayName: "Cracked Rubellite Pickaxe",
       description: "Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.",
       multiplier: 4.75,
       level: 3,
       damage: 24
     };
-    for (const [Vk, zk] of [
+    for (const [sV, NV] of [
         ["Goldheart Engine", "goldheartEngine"],
         ["Deepbite Drill Tip", "deepbiteDrillTip"],
         ["Empty Fuel Cell", "emptyFuelCell"],
         ["Blackfire Fuel Cell", "blackfireFuelCell"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: (0, Qk.ed)(Vk),
+      textureInfo: (0, kV.gd)(sV),
       weight: 1,
       heldItemScale: 1,
       stackable: !0
     };
-    for (const [Vk, zk] of [
+    for (const [sV, NV] of [
         ["Doom Rivet", "doomRivet"],
         ["Doom Crest", "doomCrest"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: (0, Qk.ed)(Vk),
+      textureInfo: (0, kV.gd)(sV),
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak] of [
+    for (const [sV, NV, zV] of [
         ["Raw Copper", "rawCopper", "raw_copper"],
         ["Copper Bar", "copperBar", "copper_bar"],
         ["Iron Grit", "ironGrit", "iron_grit"],
         ["Gold Grit", "goldGrit", "gold_grit"],
         ["Copper Grit", "copperGrit", "copper_grit"],
         ["Charcoal", "charcoal", "charcoal"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    Dk["Recall Beacon"] = {
+    CV["Recall Beacon"] = {
       displayName: {
         translationKey: "item:recallBeacon"
       },
@@ -9623,7 +9625,7 @@ export const modules = {
       heldItemScale: 1,
       stackable: !1,
       showInCreativeInven: !1
-    }, Dk["Iron Hammer"] = {
+    }, CV["Iron Hammer"] = {
       displayName: {
         translationKey: "item:ironHammer"
       },
@@ -9641,25 +9643,25 @@ export const modules = {
       level: 3,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak] of [
+    for (const [sV, NV, zV] of [
         ["Iron Plate", "ironPlate", "iron_plate"],
         ["Copper Wire", "copperWire", "copper_wire"],
         ["Motor", "motor", "motor"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak] of [
+    for (const [sV, NV, zV] of [
         ["Machine Parts", "machineParts", "machine_parts"],
         ["Relay Coil", "relayCoil", "relay_coil"],
         ["Deposit Seed (Copper)", "depositSeedCopper", "deposit_seed_copper"],
@@ -9668,21 +9670,21 @@ export const modules = {
         ["Deposit Seed (Coal)", "depositSeedCoal", "deposit_seed_coal"],
         ["Deposit Seed (Iron)", "depositSeedIron", "deposit_seed_iron"],
         ["Deposit Seed (Stone)", "depositSeedStone", "deposit_seed_stone"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak, yk] of [
+    for (const [sV, NV, zV, bV] of [
         ["Steel Bar", "steelBar", "steel_bar", !0],
         ["Gold Plate", "goldPlate", "gold_plate", !0],
         ["Logic Board", "logicBoard", "logic_board", !0],
@@ -9692,21 +9694,21 @@ export const modules = {
         ["Ore Lens", "oreLens", "ore_lens", !1],
         ["Homing Beacon", "homingBeacon", "homing_beacon", !1],
         ["Pull Charm", "pullCharm", "pull_charm", !1]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
-      stackable: yk,
+      stackable: bV,
       showInCreativeInven: !1
     };
-    Dk["Vein Breaker"] = {
+    CV["Vein Breaker"] = {
       displayName: {
         translationKey: "item:veinBreaker"
       },
@@ -9724,45 +9726,45 @@ export const modules = {
       level: 3,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak, yk] of [
+    for (const [sV, NV, zV, bV] of [
         ["Voltite Dust", "voltiteDust", "voltite_dust", !0],
         ["Voltite Cell", "voltiteCell", "voltite_cell", !0],
         ["Sky Pack", "skyPack", "sky_pack", !1],
         ["Dusk Moss", "duskMoss", "dusk_moss", !0]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
-      stackable: yk,
+      stackable: bV,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak] of [
+    for (const [sV, NV, zV] of [
         ["Star Alloy", "starAlloy", "star_alloy"],
         ["Moonstone Dust", "moonstoneDust", "moonstone_dust"],
         ["Comet Shard", "cometShard", "comet_shard"],
         ["Comet Core", "cometCore", "comet_core"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    Dk["Starbore Drill"] = {
+    CV["Starbore Drill"] = {
       displayName: {
         translationKey: "item:starboreDrill"
       },
@@ -9780,21 +9782,21 @@ export const modules = {
       level: 5,
       showInCreativeInven: !1
     };
-    for (const Vk of [2, 3, 4, 5, 6, 7, 8, 9, 10]) Dk[`Core Tier ${Vk}`] = {
+    for (const sV of [2, 3, 4, 5, 6, 7, 8, 9, 10]) CV[`Core Tier ${sV}`] = {
       displayName: {
-        translationKey: `item:coreTier${Vk}`
+        translationKey: `item:coreTier${sV}`
       },
       description: {
-        translationKey: `item:coreTier${Vk}Description`
+        translationKey: `item:coreTier${sV}Description`
       },
       type: "Item",
-      textureInfo: `core_tier_${Math.min(Vk,5)}`,
+      textureInfo: `core_tier_${Math.min(sV,5)}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    Dk["Arc Caster"] = {
+    CV["Arc Caster"] = {
       displayName: {
         translationKey: "item:arcCaster"
       },
@@ -9808,53 +9810,53 @@ export const modules = {
       stackable: !1,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk] of [
+    for (const [sV, NV] of [
         ["Helmet", .14],
         ["Chestplate", .25],
         ["Gauntlets", .12],
         ["Leggings", .2],
         ["Boots", .11]
-      ]) Dk[`Voltplate ${Vk}`] = {
+      ]) CV[`Voltplate ${sV}`] = {
       displayName: {
-        translationKey: `item:voltplate${Vk}`
+        translationKey: `item:voltplate${sV}`
       },
       description: {
-        translationKey: `item:voltplate${Vk}Description`
+        translationKey: `item:voltplate${sV}Description`
       },
       type: "Armour",
-      textureInfo: `voltplate_${Vk.toLowerCase()}`,
+      textureInfo: `voltplate_${sV.toLowerCase()}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: zk,
+      armourReduction: NV,
       showInCreativeInven: !1
     };
-    for (const Vk of vk.h)
-      for (const kk of vk.m) {
-        const mk = (0, vk.p)(Vk, kk);
-        Dk[mk] = {
+    for (const sV of BV.c)
+      for (const VV of BV.f) {
+        const GV = (0, BV.m)(sV, VV);
+        CV[GV] = {
           displayName: {
-            translationKey: `item:${(0,Qk.dd)(mk)}`
+            translationKey: `item:${(0,kV.cd)(GV)}`
           },
           description: {
-            translationKey: `item:sword${kk}Description`
+            translationKey: `item:sword${VV}Description`
           },
           type: "Item",
-          textureInfo: (0, Qk.ed)(mk),
+          textureInfo: (0, kV.gd)(GV),
           weight: 1,
           heldItemScale: 1,
           stackable: !0,
           showInCreativeInven: !1
         }
       }
-    Dk["Moonstone Sword"] = {
-      ...Dk["Diamond Sword"],
+    CV["Moonstone Sword"] = {
+      ...CV["Diamond Sword"],
       displayName: {
         translationKey: "item:moonstoneSword"
       },
       textureInfo: "moonstone_sword",
       showInCreativeInven: !1
-    }, Dk["Magmaward Fuel"] = {
+    }, CV["Magmaward Fuel"] = {
       displayName: {
         translationKey: "item:magmawardFuel"
       },
@@ -9868,7 +9870,7 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak] of [
+    for (const [sV, NV, zV] of [
         ["Raw Uranium", "rawUranium", "raw_uranium"],
         ["Uranium Grit", "uraniumGrit", "uranium_grit"],
         ["Uranium Pellet", "uraniumPellet", "uranium_pellet"],
@@ -9882,46 +9884,46 @@ export const modules = {
         ["Focus Lens", "focusLens", "focus_lens"],
         ["Nova Matter", "novaMatter", "nova_matter"],
         ["Deposit Seed (Uranium)", "depositSeedUranium", "deposit_seed_uranium"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak] of [
+    for (const [sV, NV, zV] of [
         ["Reactor Blueprint", "reactorBlueprint", "reactor_blueprint"],
         ["Wrench", "wrench", "wrench"],
         ["Advanced Coupler", "advancedCoupler", "advanced_coupler"],
         ["Nova Coupler", "novaCoupler", "nova_upgrade"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
       showInCreativeInven: !1
     };
-    for (const Vk of ["Arc Caster", "Power Coupler", "Advanced Coupler", "Nova Coupler"]) Dk[Vk].firstPersonHeldRotationOffset = Dk.Flashlight.firstPersonHeldRotationOffset, Dk[Vk].thirdPersonHeldRotationOffset = Dk.Flashlight.thirdPersonHeldRotationOffset;
-    for (const Vk of [11, 12, 13, 14, 15]) Dk[`Core Tier ${Vk}`] = {
+    for (const sV of ["Arc Caster", "Power Coupler", "Advanced Coupler", "Nova Coupler"]) CV[sV].firstPersonHeldRotationOffset = CV.Flashlight.firstPersonHeldRotationOffset, CV[sV].thirdPersonHeldRotationOffset = CV.Flashlight.thirdPersonHeldRotationOffset;
+    for (const sV of [11, 12, 13, 14, 15]) CV[`Core Tier ${sV}`] = {
       displayName: {
-        translationKey: `item:coreTier${Vk}`
+        translationKey: `item:coreTier${sV}`
       },
       description: {
-        translationKey: `item:coreTier${Vk}Description`
+        translationKey: `item:coreTier${sV}Description`
       },
       type: "Item",
       textureInfo: "core_tier_5",
@@ -9930,46 +9932,46 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk, Ak, yk] of [
+    for (const [sV, NV, zV, bV] of [
         ["Jet Chestplate", "jetChestplate", "jetpack", 0],
         ["Nova Jet Chestplate", "novaJetChestplate", "nova_jetpack", .27]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Armour",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: yk,
+      armourReduction: bV,
       showInCreativeInven: !1
     };
-    for (const [Vk, zk] of [
+    for (const [sV, NV] of [
         ["Helmet", .15],
         ["Chestplate", .27],
         ["Gauntlets", .13],
         ["Leggings", .21],
         ["Boots", .12]
-      ]) Dk[`Nova ${Vk}`] = {
+      ]) CV[`Nova ${sV}`] = {
       displayName: {
-        translationKey: `item:nova${Vk}`
+        translationKey: `item:nova${sV}`
       },
       description: {
-        translationKey: `item:nova${Vk}Description`
+        translationKey: `item:nova${sV}Description`
       },
       type: "Armour",
-      textureInfo: `nova_${Vk.toLowerCase()}`,
+      textureInfo: `nova_${sV.toLowerCase()}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: zk,
+      armourReduction: NV,
       showInCreativeInven: !1
     };
-    Dk["Nova Blade"] = {
+    CV["Nova Blade"] = {
       displayName: {
         translationKey: "item:novaBlade"
       },
@@ -9986,7 +9988,7 @@ export const modules = {
       multiplier: 2,
       level: 1,
       showInCreativeInven: !1
-    }, Dk["Mob Cage"] = {
+    }, CV["Mob Cage"] = {
       displayName: {
         translationKey: "item:mobCage"
       },
@@ -10000,9 +10002,9 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const Vk of ["Pig", "Cow", "Sheep", "Deer", "Stag"]) Dk[`Caged ${Vk}`] = {
+    for (const sV of ["Pig", "Cow", "Sheep", "Deer", "Stag"]) CV[`Caged ${sV}`] = {
       displayName: {
-        translationKey: `item:caged${Vk}`
+        translationKey: `item:caged${sV}`
       },
       description: {
         translationKey: "item:cagedMobDescription"
@@ -10014,7 +10016,7 @@ export const modules = {
       stackable: !1,
       showInCreativeInven: !1
     };
-    Dk["Nova Multitool"] = {
+    CV["Nova Multitool"] = {
       displayName: {
         translationKey: "item:novaMultitool"
       },
@@ -10031,7 +10033,7 @@ export const modules = {
       multiplier: 1,
       level: 5,
       showInCreativeInven: !1
-    }, Dk["Pocket Terminal"] = {
+    }, CV["Pocket Terminal"] = {
       displayName: {
         translationKey: "item:pocketTerminal"
       },
@@ -10047,24 +10049,24 @@ export const modules = {
       firstPersonHeldRotationOffset: [-.53, 1.67, .02],
       thirdPersonHeldRotationOffset: [-Math.PI / 2, 0, 0]
     };
-    for (const [Vk, zk, Ak, yk] of [
+    for (const [sV, NV, zV, bV] of [
         ["Comet Beacon", "cometBeacon", "comet_beacon", !0],
         ["Nova Wrench", "novaWrench", "nova_wrench", !1]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       description: {
-        translationKey: `item:${zk}Description`
+        translationKey: `item:${NV}Description`
       },
       type: "Item",
-      textureInfo: Ak,
+      textureInfo: zV,
       weight: 1,
       heldItemScale: 1,
-      stackable: yk,
+      stackable: bV,
       showInCreativeInven: !1
     };
-    Dk["River Water Bucket"] = {
+    CV["River Water Bucket"] = {
       displayName: {
         translationKey: "item:riverWaterBucket"
       },
@@ -10079,23 +10081,23 @@ export const modules = {
       heldItemScale: 1,
       stackable: !1
     };
-    for (const [Vk, zk] of Object.entries(function() {
-        const kk = {},
-          mk = (mk, Gk) => {
-            kk[mk] = {
+    for (const [sV, NV] of Object.entries(function() {
+        const VV = {},
+          GV = (GV, FV) => {
+            VV[GV] = {
               type: "Item",
               textureInfo: "off_roader",
-              heldItemGlb: Gk,
+              heldItemGlb: FV,
               weight: 1,
               heldItemScale: 1,
               stackable: !1
             }
           };
-        for (const Gk of Sk.e) mk((0, Sk.o)(Gk), (0, Sk.m)(Gk));
-        for (let Gk = 0; Gk < Sk.c; Gk++) mk((0, Sk.k)(Gk), (0, Sk.i)(Gk));
-        return kk
-      }())) Dk[Vk] = zk;
-    for (const [Vk, zk, Ak] of [
+        for (const FV of mV.h) GV((0, mV.t)(FV), (0, mV.s)(FV));
+        for (let FV = 0; FV < mV.d; FV++) GV((0, mV.p)(FV), (0, mV.l)(FV));
+        return VV
+      }())) CV[sV] = NV;
+    for (const [sV, NV, zV] of [
         ["City Mini", "cityMini", "city_mini"],
         ["Muscle Car", "muscleCar", "muscle_car"],
         ["Police Car", "policeCar", "police_car"],
@@ -10104,51 +10106,62 @@ export const modules = {
         ["Monster Truck", "monsterTruck", "monster_truck"],
         ["Amphibious Buggy", "amphibiousBuggy", "amphibious_buggy"],
         ["Motorcycle", "motorcycle", "motorcycle"]
-      ]) Dk[Vk] = {
+      ]) CV[sV] = {
       displayName: {
-        translationKey: `item:${zk}`
+        translationKey: `item:${NV}`
       },
       type: "Item",
-      textureInfo: Ak,
-      heldItemGlb: `${Vk} Item`,
+      textureInfo: zV,
+      heldItemGlb: `${sV} Item`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1
-    }, Dk[`INTERNAL_MESH_${Vk}`] = {
+    }, CV[`INTERNAL_MESH_${sV}`] = {
       type: "Item",
-      textureInfo: Ak,
-      heldItemGlb: Vk,
+      textureInfo: zV,
+      heldItemGlb: sV,
       weight: 1,
       heldItemScale: 1,
       stackable: !1
     };
-    const Ok = .0018;
-    let Kk = Object.values(xk.g).reduce(((kk, mk) => Math.max(kk, mk.id)), 0) + 1;
-    for (const Vk in Dk) Dk[Vk].id = Kk, Dk[Vk].name = Vk, Dk[Kk] = Dk[Vk], (0, hk.g)(Dk, Dk[Vk]), ++Kk;
-    const bk = {};
-    for (const Vk in Dk) {
-      var tk;
-      const kk = Dk[Vk];
-      bk[Vk] = null !== (tk = bk[kk.id]) && void 0 !== tk ? tk : new ck.g(kk)
-    }
-    const Bk = {},
-      Nk = [xk.g, bk].flatMap(Object.entries);
-    for (const [Vk, zk] of Nk) Bk[Vk] = zk, Bk[zk.id] = zk;
-    for (const Vk of Tk.c) {
-      const kk = Vk;
-      if (!Bk[kk]) throw new Error(`Missing "${kk}" item for vehicle type "${Vk}"`)
-    }
-    const Wk = {};
-    for (const Vk in Dk)
-      if ("rock" === Dk[Vk].harvests) {
-        const kk = Dk[Vk].level;
-        if (void 0 !== kk && "string" === typeof Vk)
-          for (let mk = 0; mk <= kk; mk++) {
-            const Gk = Wk[mk];
-            (void 0 === Gk || kk < Dk[Gk].level) && (Wk[mk] = Vk)
-          }
-      }
+    const rV = .0018,
+      ZV = {},
+      WV = {},
+      vV = {};
+    let SV = 0;
+    const PV = new KV.b([(0, KV.i)((() => (fV.g.finish(), SV = Object.values(fV.l).reduce(((VV, GV) => Math.max(VV, GV.id)), 0) + 1, Object.keys(CV))), (VV => {
+      const GV = CV[VV];
+      GV.id = SV, GV.name = VV, CV[SV] = GV, (0, iV.k)(CV, GV), ++SV
+    })), (0, KV.i)((() => Object.keys(CV)), (VV => {
+      var GV;
+      const FV = CV[VV];
+      ZV[VV] = null !== (GV = ZV[FV.id]) && void 0 !== GV ? GV : new lV.f(FV)
+    })), (0, KV.i)((() => Object.keys(fV.l)), (VV => {
+      WV[VV] = fV.l[VV]
+    })), (0, KV.i)((() => Object.keys(ZV)), (VV => {
+      WV[VV] = ZV[VV]
+    })), (0, KV.i)((() => aV.c), (VV => {
+      if (!WV[VV]) throw new Error(`Missing "${VV}" item for vehicle type "${VV}"`)
+    })), (0, KV.i)((() => Object.keys(CV)), (VV => {
+      const {
+        harvests: GV,
+        level: FV
+      } = CV[VV];
+      if ("rock" === GV && void 0 !== FV)
+        for (let kV = 0; kV <= FV; kV++) {
+          const GV = vV[kV];
+          (void 0 === GV || FV < CV[GV].level) && (vV[kV] = VV)
+        }
+    }))], (() => {
+      HV = ZV, nV = WV, xV = vV
+    }), "itemDefinitions");
+    let HV = (0, KV.e)(ZV, PV),
+      nV = (0, KV.e)(WV, PV),
+      xV = (0, KV.e)(vV, PV);
+    (0, KV.g)() ? (0, KV.c)(PV, {
+      after: fV.g
+    }) : PV.finish()
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,1166 +1,539 @@
-.StudioPage {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  margin: 0 auto;
-  max-width: 100rem;
-  padding-bottom: 4rem
+.BloxdForm .SectionTitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  padding-bottom: .5rem;
+  text-align: left
 }
 
-.StudioPage .StudioPageHeader {
+.BloxdForm .SectionBody {
+  --boxEdgeColour: #2e3a66;
   align-items: center;
+  border-width: 2px;
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: space-between
+  gap: .5rem;
+  padding: .5rem;
+  position: relative
 }
 
-.StudioPage .StudioPageHeader .StudioPageTitle {
-  font-size: 2rem;
-  margin: 0
+.BloxdForm .SectionBody.SectionBodyHasWarning {
+  --boxEdgeColour: #ffb914;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0
 }
 
-.StudioPageLoader {
-  display: flex;
-  justify-content: center;
-  padding: 4rem 0
-}
-
-.StudioPageMessage {
-  color: #d2d2d2;
-  font-size: max(1.2rem, 13px);
-  padding: 4rem 0;
-  text-align: center
-}
-
-.StudioPage.StudioMonetise {
-  max-width: 62rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding {
+.BloxdForm .SectionBody .SectionBodyOverlay {
+  align-items: center;
+  background-color: transparent;
+  bottom: 0;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  padding: 1.8rem 1.6rem 1.6rem;
+  gap: .5rem;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transition: background-color .2s;
+  z-index: 2
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
+  background-color: rgba(0, 0, 0, .75);
+  pointer-events: all
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
+  color: #ffb914;
+  font-size: 3rem
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError {
+  background-color: rgba(0, 0, 0, .75);
+  pointer-events: all
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError .svg-inline--fa {
+  color: #f39898;
+  font-size: 3rem
+}
+
+.BloxdForm .SectionBodyWarning {
+  background-color: #ffb914;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  color: #000;
+  font-size: 1rem;
+  padding: .5rem 0 .5rem .5rem;
+  text-shadow: none
+}
+
+.LabeledInput {
+  align-items: stretch;
+  display: flex;
+  min-height: 3rem;
+  transition: filter .2s
+}
+
+.LabeledInput.DisabledLabelInput {
+  filter: brightness(.6);
+  pointer-events: none
+}
+
+.LabeledInput.DisabledLabelInput .rc-checkbox-disabled {
+  filter: none
+}
+
+.LabeledInput .LabeledInputTooltip {
+  font-size: 1.2rem;
+  max-width: 25rem
+}
+
+.LabeledInput .Label {
+  align-items: center;
+  border-bottom-right-radius: 0;
+  border-right: none;
+  border-top-right-radius: 0;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .4rem;
+  justify-content: center;
+  padding: .2rem .5rem
+}
+
+.LabeledInput .Label.ClickableLabel {
+  cursor: pointer;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .LabeledInput .Label.ClickableLabel:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.LabeledInput .TextInput,
+.LabeledInput input[type=number] {
+  background-color: #2e3a66;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  font-size: 1.2rem;
+  padding: .5rem;
+  text-align: left
+}
+
+.LabeledInput input[type=number] {
+  width: 7rem
+}
+
+.LabeledInput .BloxdDropdownControl {
+  align-items: center;
+  background-color: #2e3a66;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  display: flex;
+  font-size: 1.2rem;
+  height: 100%;
+  padding: 0 2rem 0 .5rem;
+  text-align: left
+}
+
+.LabeledInput .Dropdown-option {
+  font-size: 1.2rem;
+  text-align: left
+}
+
+.LabeledInput .OtherInput {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem
+}
+
+.SwitchContainer {
+  align-items: center;
+  cursor: pointer;
+  display: inline-flex
+}
+
+.SwitchContainer.SwitchContainerDisabled {
+  cursor: default;
+  pointer-events: none
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup {
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow: hidden;
   position: relative
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding {
-    gap: .8rem;
-    padding: 1.4rem .8rem .8rem
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup {
+    box-sizing: border-box;
+    max-width: none;
+    width: calc(100vw - 2rem)
   }
 }
 
-.StudioMonetise .StudioMonetiseOnboarding:before {
-  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d);
-  content: "";
-  height: .35rem;
-  left: 0;
-  position: absolute;
-  right: 0;
-  top: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero {
-  align-items: center;
-  display: flex;
-  gap: .6rem;
-  justify-content: center
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon {
-  display: flex;
-  font-size: max(2.4rem, 24px)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon .svg-inline--fa path {
-  fill: url(#RainbowGradient)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroTitle {
-  font-size: max(2.6rem, 22px);
-  line-height: 1.15;
-  margin: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon,
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroTitle {
-    font-size: 22px
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks {
-  grid-gap: .8rem;
-  display: grid;
-  gap: .8rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk {
-  grid-gap: .3rem 1rem;
-  align-items: center;
-  display: grid;
-  gap: .3rem 1rem;
-  grid-template-areas: "icon title" "icon body";
-  grid-template-columns: auto 1fr;
-  padding: .9rem 1rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon {
-  align-items: center;
-  display: flex;
-  grid-area: icon;
-  height: max(3.2rem, 34px);
-  justify-content: center;
-  width: max(3.2rem, 34px)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon img {
-  height: 100%;
-  object-fit: contain;
-  width: 100%
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkTitle {
-  align-self: end;
-  font-size: max(1.3rem, 14px);
-  grid-area: title;
-  margin: 0;
-  min-width: 0;
-  overflow-wrap: break-word
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkBody {
-  align-self: start;
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  grid-area: body;
-  line-height: 1.35;
-  margin: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk {
-    gap: .3rem .7rem;
-    padding: .7rem
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon {
-    height: 30px;
-    width: 30px
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks {
-    grid-template-columns: 1fr
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby {
   display: flex;
   flex-direction: column;
-  gap: .6rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement {
-  grid-gap: .6rem 1rem;
-  align-items: center;
-  display: grid;
-  gap: .6rem 1rem;
-  grid-template-columns: auto 1fr auto;
-  padding: .7rem .9rem
+  max-width: 75vw;
+  min-height: 0;
+  width: 80rem
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement {
-    gap: .6rem .7rem;
-    grid-template-columns: auto 1fr;
-    padding: .7rem
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-    grid-column: 2
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementIcon {
-  align-items: center;
-  background-color: #5c1414;
-  color: #f39898;
-  display: flex;
-  font-size: max(1.25rem, 14px);
-  height: max(2.4rem, 26px);
-  justify-content: center;
-  width: max(2.4rem, 26px)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText {
-  min-width: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText .StudioMonetiseRequirementTitle {
-  font-size: max(1.2rem, 13px);
-  font-weight: 800
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText .StudioMonetiseRequirementHow {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  line-height: 1.35;
-  margin-top: .25rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-  font-size: max(1.1rem, 13px);
-  justify-self: start
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement.StudioMonetiseRequirementMet .StudioMonetiseRequirementIcon {
-  background-color: #0c532c;
-  color: #1dd06d
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseReaccept {
-  font-size: max(1.2rem, 14px);
-  margin: 0;
-  text-align: center
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  margin-top: .4rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAcceptError {
-  color: #f39898;
-  margin-top: .75rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-  font-size: max(1.5rem, 15px);
-  max-width: 100%
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-    font-size: 15px;
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby {
+    max-width: none;
     width: 100%
   }
 }
 
-.PromptGenericPopup.CreatorAgreementPopup {
-  display: flex;
-  flex-direction: column;
-  height: min(100vh - 5rem, 48rem);
-  height: min(100dvh - 5rem, 48rem);
-  width: min(40rem, 80vw)
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.CreateCustomLobbySuccess .CreateCustomLobbyBody {
+  overflow: hidden
 }
 
-.PromptGenericPopup.CreatorAgreementPopup>* {
-  flex-shrink: 0
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText {
-  background-color: #3c4b68;
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  font-size: max(1.15rem, 13px);
-  gap: 1.2rem;
-  margin-bottom: 1rem;
-  min-height: 0;
-  padding: 1.2rem 1.4rem;
-  text-align: left
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText h3 {
-  color: #fff;
-  font-size: max(1.35rem, 15px);
-  line-height: 1.25;
-  margin: 0 0 .4rem
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText.CreatorAgreementTextPending {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay {
   align-items: center;
-  color: #f6f6f6;
+  background-color: #1d2540;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  height: 100%;
   justify-content: center;
-  overflow-y: auto;
-  text-align: center
+  left: 0;
+  padding: 2rem 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 10
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p {
-  color: #f6f6f6;
-  line-height: 1.45;
-  margin: 0
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p+p {
-  margin-top: .6rem
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .PromptGenericPopupBodyPrimaryButton {
-  min-width: 12.5em
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementError {
-  color: #f39898;
-  margin-top: .75rem
-}
-
-.ScrollToEndText {
-  overflow-y: auto
-}
-
-.ScrollToEndText.ScrollToEndTextMoreBelow {
-  mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 3rem), transparent);
-  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 3rem), transparent)
-}
-
-.StudioMonetise .StudioMonetiseSectionTitle {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle {
   align-items: center;
+  animation-delay: .2s;
+  background-color: rgba(179, 130, 14, .2);
+  color: #ffb914;
   display: flex;
-  font-size: max(1.5rem, 16px);
-  gap: .5em;
-  margin: 0
+  font-size: 12rem;
+  height: 14rem;
+  justify-content: center;
+  position: relative;
+  text-align: left;
+  width: 14rem
 }
 
-.StudioMonetise .StudioMonetiseSectionTitle .svg-inline--fa {
-  color: #ffb914
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle .Confetti {
+  font-size: 6rem
 }
 
-.StudioMonetise .StudioMonetiseSection {
-  display: flex;
-  flex-direction: column;
-  gap: .8rem
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle .Confetti .ConfettiParticle {
+  animation-delay: .2s
 }
 
-.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro,
-.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionNone {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px)
-}
-
-.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro {
-  margin: 0
-}
-
-.StudioMonetise .StudioMonetiseDevNote {
-  color: #adadad
-}
-
-.StudioMonetise .StudioMonetiseNotice {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons {
   align-items: center;
-  color: #ffd572;
-  display: flex;
-  font-size: max(1.05rem, 12px);
-  gap: .6rem
-}
-
-.StudioMonetise .StudioMonetiseNotice.StudioMonetiseNoticeSuccess {
-  color: #1dd06d
-}
-
-.StudioPage.StudioMonetise .StudioMonetiseSection {
-  padding: 1.4rem
-}
-
-.StudioMonetiseLink {
-  color: #82b3f5;
-  position: relative
-}
-
-@media(pointer:coarse) {
-  .StudioMonetiseLink:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.StudioMonetiseLink:is(button) {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  color: #82b3f5;
-  cursor: pointer;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-.StudioMonetiseLink.StudioMonetiseArrowLink {
-  align-items: center;
-  align-self: flex-start;
-  display: inline-flex;
-  font-size: max(1.05rem, 12px);
-  gap: .4rem
-}
-
-.StudioMonetise .StudioMonetiseGames {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame {
-  align-items: center;
-  background-color: #3c4b68;
-  border: 1px solid #101010;
-  color: #fff;
+  animation-delay: .5s;
   display: flex;
   gap: 1rem;
-  justify-content: space-between;
-  padding: .9rem 1.1rem
+  justify-content: center
 }
 
-@media(hover:hover) {
-  .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame:hover {
-    background-color: #394980
-  }
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons .NewButton {
+  font-size: 3rem
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame.pad-focused {
-  background-color: #394980
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .PopupHeader {
+  margin-bottom: 1.5rem
 }
 
-@media(hover:none) {
-  .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame:active {
-    background-color: #394980
-  }
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody {
+  flex: 0 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-padding-block: 1.5rem 2rem;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameText {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody.CreateCustomLobbyBodyMoreAbove {
+  mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 100%, transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 100%, transparent)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody.CreateCustomLobbyBodyMoreBelow {
+  mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 2rem), transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 2rem), transparent)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody.CreateCustomLobbyBodyMoreAbove.CreateCustomLobbyBodyMoreBelow {
+  mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 calc(100% - 2rem), transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 calc(100% - 2rem), transparent)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody .CreateCustomLobbyFields {
+  align-items: stretch;
   display: flex;
   flex-direction: column;
-  gap: .3rem;
+  gap: 2rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .NameInput {
+  max-width: 100%
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .NameInput .TextInput {
   min-width: 0
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameTitle {
-  font-size: max(1.25rem, 14px);
-  font-weight: 800;
-  overflow-wrap: anywhere
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput {
+  width: 100%
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts {
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(1.05rem, 12px);
-  gap: .3rem .8rem
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
+  flex: 1 1 auto
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameRejected {
-  color: #f39898
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameInReview {
-  color: #ffd572
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame>.svg-inline--fa {
-  color: #82b3f5;
-  flex-shrink: 0
-}
-
-.StudioMonetise .StudioMonetiseNoGames {
-  align-items: center;
-  font-size: max(1.15rem, 13px);
-  text-align: center
-}
-
-.StudioMonetise .StudioMonetiseNoGames>.svg-inline--fa {
-  color: #ffb914;
-  font-size: max(2.4rem, 26px)
-}
-
-.StudioMonetise .StudioMonetiseNoGames p {
-  color: #d2d2d2;
-  margin: 0
-}
-
-.StudioMonetise .StudioMonetiseNoGames .StudioMonetiseNoGamesLink {
-  align-items: center;
-  display: inline-flex;
-  gap: .4rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow {
-  align-items: center;
-  display: flex;
-  gap: .5rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton {
-  color: #d2d2d2;
-  cursor: pointer;
-  display: flex;
-  font-size: max(1.4rem, 16px);
-  position: relative
-}
-
-@media(hover:hover) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:hover {
-    color: #fff
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton.pad-focused {
-  color: #fff
-}
-
-@media(hover:none) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:active {
-    color: #fff
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  justify-content: space-between
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .Label,
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
+  font-size: 2rem
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot {
-    align-items: stretch;
-    flex-direction: column
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .Label,
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
+    font-size: 1.6rem
   }
 }
 
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutLegend {
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(.95rem, 11px);
-  gap: .3rem 1rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutLegend .CreatorPayoutLegendItem {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyError {
   align-items: center;
-  display: inline-flex;
-  gap: .4rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw {
-  align-items: center;
+  background-color: rgba(208, 44, 44, .1);
+  color: #f39898;
   display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-  gap: .5rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawButton {
-  font-size: max(1.3rem, 14px);
-  white-space: nowrap
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawNote {
-  align-items: center;
-  color: #d2d2d2;
-  display: inline-flex;
-  font-size: max(1rem, 11px);
-  gap: .4rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw {
-    align-items: stretch
-  }
-
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawNote {
-    justify-content: center
-  }
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup {
-  display: flex;
-  flex-direction: column;
-  max-height: calc(100vh - 5rem);
-  max-height: calc(100dvh - 5rem)
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup>* {
-  flex-shrink: 0
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody {
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 1;
-  font-size: max(1.1rem, 13px);
-  gap: .7rem;
-  line-height: 1.4;
-  max-width: 34rem;
-  padding: 0 .4rem;
+  font-size: 1.25rem;
+  justify-content: center;
+  min-width: 0;
+  padding: 0 1rem;
   text-align: left
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody p {
-  margin: 0
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul li {
-  grid-gap: .6rem;
-  align-items: baseline;
-  display: grid;
-  gap: .6rem;
-  grid-template-columns: 1.6rem 1fr
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul li .svg-inline--fa {
-  color: #ffb914;
-  justify-self: center
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody .CreatorPayoutHelpYours {
-  font-weight: 800
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody .CreatorPayoutHelpSmall {
-  color: #d2d2d2;
-  font-size: max(.95rem, 11px)
-}
-
-.StudioMonetise .CreatorPayoutSales {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutSubTitle {
-  font-size: max(1.25rem, 14px);
-  margin: 0
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutSalesNone {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  margin: 0
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLines {
-  display: flex;
-  flex-direction: column;
-  gap: .4rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine {
-  grid-gap: .4rem 1rem;
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter {
   align-items: center;
-  display: grid;
-  gap: .4rem 1rem;
-  grid-template-columns: minmax(0, 1fr) auto;
-  padding: .6rem .9rem
+  border-top: 2px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-top: 1rem;
+  min-width: 0;
+  padding-top: 1rem;
+  text-align: left
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 40%)
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyAdvancedToggle .ClickableOtherInput {
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyAdvancedToggle .ClickableOtherInput:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
   }
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText {
-  display: flex;
-  flex-direction: column;
-  gap: .2rem;
-  min-width: 0
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyError {
+  flex-basis: 100%
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineTitle {
-  font-size: max(1.15rem, 13px);
-  font-weight: 800;
-  overflow-wrap: anywhere
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton {
+  align-items: center;
+  display: inline-flex;
+  height: 3rem;
+  justify-content: center
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
-  color: #d2d2d2;
-  display: flex;
-  font-size: max(.95rem, 11px);
-  gap: .35em;
-  min-width: 0
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineGame {
-  min-width: 0;
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton .ButtonBody {
   overflow: hidden;
+  padding: 0 1rem
+}
+
+.CustomLobbyDescription {
+  width: 100%
+}
+
+.CustomLobbyDescription .TextInput {
+  flex-grow: 1
+}
+
+.WorldGamemode .Dropdown-placeholder {
+  width: 12rem
+}
+
+.SchematicListTitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  padding-top: .5rem;
+  text-align: left;
+  width: 100%
+}
+
+.SchematicListContainer {
+  background-color: #2e3a66;
+  padding: .5rem;
+  width: 100%
+}
+
+.SchematicListContainer.SchematicListContainerDisabled {
+  filter: brightness(.6);
+  pointer-events: none
+}
+
+.PluginsGrid {
+  grid-gap: .5rem;
+  align-items: stretch;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(2, 1fr)
+}
+
+.PluginCard {
+  --boxBackground: rgba(46, 58, 102, .5);
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  gap: .75rem;
+  min-width: 0;
+  padding: .6rem .75rem;
+  transition: scale .15s, background-color .15s, border-color .15s
+}
+
+@media(hover:hover) {
+  .PluginCard:hover {
+    scale: 1.03
+  }
+}
+
+.PluginCard.pad-focused {
+  scale: 1.03
+}
+
+@media(hover:none) {
+  .PluginCard:active {
+    scale: 1.03
+  }
+}
+
+.PluginCard.PluginCardDisabledForm {
+  filter: brightness(.6);
+  pointer-events: none
+}
+
+.PluginCard .PluginCardIcon {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  height: 4rem;
+  justify-content: center;
+  width: 4rem
+}
+
+.PluginCard .PluginCardIcon img {
+  -ms-interpolation-mode: nearest-neighbor;
+  height: 100%;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  object-fit: contain;
+  width: 100%
+}
+
+.PluginCard .PluginCardBody {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0;
+  text-align: left
+}
+
+.PluginCard .PluginCardTitle {
+  color: #f6f6f6;
+  font-size: 1.2rem;
+  font-weight: 700;
+  overflow-x: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWhen {
+.PluginCard .PluginCardDescription {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  color: #d2d2d2;
+  display: -webkit-box;
+  font-size: .75rem;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+.PluginCard .PluginCardToggleLabel {
+  color: #d2d2d2;
   flex-shrink: 0;
-  white-space: nowrap
+  font-size: 1rem;
+  font-weight: 700
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineGame+.CreatorPayoutLineWhen:before {
-  content: "· "
+.PluginCard.PluginCardEnabled {
+  --boxBackground: rgba(255, 185, 20, .2);
+  --boxEdgeColour: #ffb914
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount {
-  align-items: center;
-  display: inline-flex;
-  flex-wrap: wrap;
-  font-size: max(1.1rem, 12px);
-  font-weight: 800;
-  gap: .15rem .35rem;
-  justify-content: flex-end
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineStruck {
-  color: #d2d2d2;
-  font-weight: 600;
-  -webkit-text-decoration-color: #f39898;
-  text-decoration-color: #f39898;
-  text-decoration-thickness: 2px
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineReason {
-  color: #ffd572;
-  flex-basis: 100%;
-  font-size: max(.9rem, 11px);
-  font-weight: 600;
-  text-align: right
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount.CreatorPayoutLineCountLost .CreatorPayoutLineReason {
-  color: #f39898
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutSalesFoot {
-  padding: .2rem .9rem 0
-}
-
-.CreatorPayoutSwatch {
-  border: 1px solid #101010;
-  display: inline-block;
-  flex-shrink: 0;
-  height: .8em;
-  width: .8em
-}
-
-.CreatorPayoutSwatch.CreatorPayoutSwatchRolledOver {
-  background-color: #3ecea3
-}
-
-.CreatorPayoutSwatch.CreatorPayoutSwatchGems {
-  background-color: #f38ab6
-}
-
-.CreatorPayoutSwatch.CreatorPayoutSwatchCores {
-  background-color: #af61dd
-}
-
-@keyframes CreatorPayoutTrackRun {
-  0% {
-    transform: translateX(-100%)
-  }
-}
-
-@keyframes CreatorPayoutTrackArrive {
-  0% {
-    opacity: 0;
-    transform: translateX(2rem)
-  }
-}
-
-@keyframes CreatorPayoutTrackLight {
-  0% {
-    opacity: 0
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack {
-  padding: 0 max(2.8rem, 28px) 0 max(1.6rem, 16px)
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRoad {
-  margin: calc(max(2.4rem, 24px) + max(6.4rem, 64px)/2) 0 max(3rem, 30px);
-  position: relative
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackGlow {
-  box-shadow: 0 0 1.4rem .2rem rgba(243, 138, 182, .35), 0 0 .5rem rgba(243, 138, 182, .5);
-  height: max(2rem, 20px);
-  left: 0;
-  position: absolute;
-  top: 0
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackGlow {
-    animation: CreatorPayoutTrackLight .5s ease-out 1.4s backwards
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackBar {
-  background-color: #303c53;
-  border: 1px solid #101010;
-  box-sizing: border-box;
-  height: max(2rem, 20px);
-  overflow: hidden;
-  position: relative
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner {
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 100%
-}
-
-@media(prefers-reduced-motion:no-preference) {
-
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill,
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner {
-    animation: CreatorPayoutTrackRun 1.3s cubic-bezier(.2, .7, .2, 1) .3s backwards
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill {
-  bottom: 0;
-  display: flex;
-  justify-content: flex-end
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span {
-  flex-shrink: 0;
-  min-width: 4px
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillRolledOver {
-  background-color: #3ecea3
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillGems {
-  background-color: #f38ab6
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillCores {
-  background-color: #af61dd
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner {
-  height: max(2rem, 20px);
-  pointer-events: none
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner .CreatorPayoutTrackTraveller {
-  align-items: center;
-  background-color: #394980;
-  border: 2px solid #ffb914;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-sizing: border-box;
-  color: #fff;
-  display: flex;
-  font-size: max(1.1rem, 11px);
-  height: max(2.2rem, 21px);
-  justify-content: center;
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translate(50%, -50%);
-  width: max(2.2rem, 21px)
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestones {
-  inset: 0;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  position: absolute
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestones {
-    animation: CreatorPayoutTrackArrive .5s ease-out backwards
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone {
-  height: max(2rem, 20px);
-  position: absolute;
-  top: 0;
-  width: 0
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_start {
-  left: 0
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd {
-  color: #d2d2d2;
-  font-size: max(1.2rem, 12px);
-  font-weight: 800;
-  left: 0;
-  position: absolute;
-  top: calc(max(2.4rem, 24px)*-1);
-  transform: translate(-50%, -50%);
-  white-space: nowrap
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd {
-    font-size: max(1.05rem, 11px)
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd:before {
-  aspect-ratio: 1;
-  background-image: radial-gradient(closest-side, var(--aura-colour), transparent);
-  content: "";
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: var(--aura-size, 0);
-  z-index: -1
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackMarker {
-  align-items: center;
-  background-color: #3c4b68;
-  border: 1px solid #101010;
-  box-sizing: border-box;
-  color: #d2d2d2;
-  display: flex;
-  font-size: max(1rem, 10px);
-  height: max(2.2rem, 21px);
-  justify-content: center;
-  left: 0;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: max(2.2rem, 21px)
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackGems {
-  align-items: center;
-  color: #d2d2d2;
-  display: inline-flex;
-  font-size: max(1rem, 11px);
-  font-weight: 800;
-  gap: .2rem;
-  left: 0;
-  position: absolute;
-  top: calc(max(2rem, 20px) + .4rem);
-  transform: translateX(-50%);
-  white-space: nowrap
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd {
-  --aura-size: max(5rem, 50px);
-  --aura-colour: rgba(255, 185, 20, .4);
-  color: #ffd572;
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd .svg-inline--fa,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd .svg-inline--fa path:only-of-type,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackMarker {
-  background-color: #ffb914;
-  color: #171d33
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackGems {
-  color: #ffd572
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next {
-  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.5%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
-  contain: layout
-}
-
-@keyframes spinningRays {
-  to {
-    rotate: 1turn
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-  aspect-ratio: 1;
-  background: var(--spinningRays) center/100% 100%;
-  left: 50%;
-  position: absolute;
-  top: calc(max(2.4rem, 24px)*-1);
-  translate: -50% -50%;
-  width: max(6.4rem, 64px)
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-    animation-duration: 40s;
-    animation-iteration-count: infinite;
-    animation-name: spinningRays;
-    animation-timing-function: linear
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-  pointer-events: none
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-  --aura-size: max(7rem, 70px);
-  --aura-colour: rgba(255, 206, 91, .6);
-  color: #fff;
-  font-size: max(1.6rem, 16px)
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-    font-size: max(1.3rem, 13px)
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd .svg-inline--fa,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd .svg-inline--fa path:only-of-type,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackGems {
-  color: #fff;
-  font-size: max(1.1rem, 12px)
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next[data-off-screen] .CreatorPayoutTrackRays,
-html[data-app-covered] .WholeAppWrapper .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-  animation-play-state: paused
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_far1 {
-  opacity: .45
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_far2 {
-  opacity: .2
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFade {
-  background-image: linear-gradient(90deg, transparent, #2e3a66 calc(100% - max(2.2rem, 21px)/2 - 2px));
-  height: calc(max(2.2rem, 21px) + 4px);
-  pointer-events: none;
-  position: absolute;
-  right: calc(max(2.2rem, 21px)*-1/2 - 2px);
-  top: calc((max(2rem, 20px) - max(2.2rem, 21px))/2 - 2px)
-}
-
-.StudioMonetise .StudioMonetiseReviewQueue .StudioMonetiseQueueGames {
-  display: flex;
-  flex-direction: column;
-  gap: 1.2rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseReviewQueue .StudioMonetiseQueueGames .StudioMonetiseQueueGame {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
+.PluginCard.PluginCardEnabled .PluginCardToggleLabel {
+  color: #ffb914
 }
 
 @keyframes rainbowShimmer {
@@ -1262,305 +635,121 @@ html[data-app-covered] .WholeAppWrapper .StudioMonetise .CreatorPayoutTrack .Cre
   }
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRows {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow {
-  container-type: inline-size;
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  padding: .8rem 1rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: .35rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge {
-  background-color: #394980;
-  color: #d2d2d2;
-  font-size: max(.95rem, 11px);
-  font-weight: 800;
-  padding: .15rem .6rem;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changePending,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
-  background-color: #4c3706;
-  color: #ffd572
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changeRejected,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
-  background-color: #5c1414;
-  color: #f39898
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon {
-  align-items: center;
-  background-color: #171d33;
-  display: flex;
-  flex-shrink: 0;
-  height: max(3.6rem, 40px);
-  image-rendering: pixelated;
-  justify-content: center;
-  width: max(3.6rem, 40px)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
-  height: 80%;
-  width: 80%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
-  object-fit: contain
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage {
-  transform: translateZ(0)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.svg-inline--fa {
-  color: #f6f6f6;
-  height: 55%;
-  width: 55%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem .8rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .NewButton,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .SecondaryButton {
-  font-size: max(1.05rem, 12px)
-}
-
-@media(pointer:coarse) {
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .NewButton,
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .SecondaryButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem 1rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText {
-  flex: 1 1 14rem;
-  min-width: 0
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowName {
-  font-size: max(1.25rem, 14px);
-  font-weight: 800;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowDescription {
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  color: #d2d2d2;
-  display: -webkit-box;
-  font-size: max(1.05rem, 12px);
-  margin-top: .2rem;
-  overflow-wrap: anywhere;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  white-space: normal
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowSku {
-  color: #adadad;
-  font-family: monospace;
-  font-size: max(1rem, 11px);
-  margin-top: .2rem;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowName {
-  overflow-wrap: anywhere;
-  white-space: normal
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowDescription {
-  -webkit-line-clamp: unset
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowSide {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem .8rem;
-  justify-content: flex-end;
-  margin-left: auto
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowCount {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner {
-  display: flex;
-  gap: .8rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner .SecondaryButton {
-  font-size: max(1.05rem, 12px)
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner .SecondaryButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@container (max-width: 480px) or (max-width: 46rem) {
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
-    display: grid;
-    grid-template: "icon text text" auto "side side owner" auto/auto minmax(0, 1fr) auto
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain>.CreatorProductIcon {
-    grid-area: icon
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowText {
-    grid-area: text
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowOwner {
-    align-self: center;
-    grid-area: owner
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowSide {
-    grid-area: side;
-    justify-content: flex-start;
-    margin-left: 0
-  }
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductPrice {
-  align-items: center;
-  display: inline-flex;
-  font-size: max(1.2rem, 13px);
-  font-weight: 800;
-  gap: .35rem;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRejection {
-  color: #f39898;
-  font-size: max(1.05rem, 12px)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev {
-  border-top: 1px solid hsla(0, 0%, 96%, .1);
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  padding-top: .6rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange {
-  grid-gap: .4rem .8rem;
-  align-items: center;
+.BloxdForm.GamemodeForm .SectionBody,
+.BloxdForm.MapTypeForm .SectionBody {
+  grid-gap: .5rem;
+  align-items: stretch;
   display: grid;
-  gap: .4rem .8rem;
-  grid-template-columns: max-content minmax(0, 1fr);
-  margin: 0
+  gap: .5rem;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr))
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon {
-  align-items: center;
-  background-color: #171d33;
-  display: flex;
-  flex-shrink: 0;
-  height: max(2.8rem, 32px);
-  image-rendering: pixelated;
-  justify-content: center;
-  width: max(2.8rem, 32px)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
-  height: 80%;
-  width: 80%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
-  object-fit: contain
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage {
-  transform: translateZ(0)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.svg-inline--fa {
-  color: #f6f6f6;
-  height: 55%;
-  width: 55%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange dt {
-  color: #ffd572;
-  font-size: max(1rem, 11px);
-  font-weight: 800;
-  text-transform: uppercase
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange dd {
-  font-size: max(1.05rem, 12px);
+.BloxdForm.GamemodeForm .SectionBody .MapType,
+.BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
+.BloxdForm.MapTypeForm .SectionBody .MapType,
+.BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
+  background: none;
+  border: 3px solid transparent;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
   margin: 0;
-  overflow-wrap: anywhere
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(1.05rem, 12px);
-  gap: .6rem .8rem
+.BloxdForm.GamemodeForm .SectionBody .MapType.Selected,
+.BloxdForm.GamemodeForm .SectionBody .WorldGamemode.Selected,
+.BloxdForm.MapTypeForm .SectionBody .MapType.Selected,
+.BloxdForm.MapTypeForm .SectionBody .WorldGamemode.Selected {
+  border-color: #ffb914
+}
+
+.BloxdForm.GamemodeForm .SectionBody .MapType.Off,
+.BloxdForm.GamemodeForm .SectionBody .WorldGamemode.Off,
+.BloxdForm.MapTypeForm .SectionBody .MapType.Off,
+.BloxdForm.MapTypeForm .SectionBody .WorldGamemode.Off {
+  background: none;
+  color: #adadad
+}
+
+.BloxdForm.GamemodeForm .SectionBody .MapType:disabled,
+.BloxdForm.GamemodeForm .SectionBody .WorldGamemode:disabled,
+.BloxdForm.MapTypeForm .SectionBody .MapType:disabled,
+.BloxdForm.MapTypeForm .SectionBody .WorldGamemode:disabled {
+  cursor: default
 }
 
 @media(pointer:coarse) {
 
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.GoldButton,
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.RedButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
+  .BloxdForm.GamemodeForm .SectionBody .MapType:before,
+  .BloxdForm.GamemodeForm .SectionBody .WorldGamemode:before,
+  .BloxdForm.MapTypeForm .SectionBody .MapType:before,
+  .BloxdForm.MapTypeForm .SectionBody .WorldGamemode:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.BloxdForm.GamemodeForm .SectionBody .MapType,
+.BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
+.BloxdForm.MapTypeForm .SectionBody .MapType,
+.BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
+  align-items: center;
+  background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), var(--background-image);
+  background-position: 50%;
+  background-size: cover;
+  border-radius: 0;
+  display: flex;
+  height: 3rem;
+  justify-content: center;
+  padding: 1rem;
+  position: relative;
+  transition: border-color .2s
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+
+  .BloxdForm.GamemodeForm .SectionBody .MapType,
+  .BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
+  .BloxdForm.MapTypeForm .SectionBody .MapType,
+  .BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
+    font-size: 1.25rem;
+    padding: .5rem
+  }
+}
+
+.BloxdForm.MapTypeForm .SectionBody {
+  grid-template-columns: repeat(auto-fill, minmax(14.4rem, 1fr))
+}
+
+.BloxdForm.GamemodeForm.BasicOptions .SectionBody,
+.BloxdForm.MapTypeForm.BasicOptions .SectionBody {
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  grid-template-columns: none
+}
+
+.BloxdForm.GamemodeForm.BasicOptions .SectionBody .WorldGamemode {
+  height: 6rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+
+  .BloxdForm.GamemodeForm .SectionBody,
+  .BloxdForm.MapTypeForm .SectionBody,
+  .BloxdForm.MapTypeForm.BasicOptions .SectionBody {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .BloxdForm.GamemodeForm.BasicOptions .SectionBody .WorldGamemode {
+    height: 3rem
   }
 }

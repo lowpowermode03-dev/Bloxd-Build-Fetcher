@@ -1,416 +1,884 @@
 export const id = 160;
-export const ids = [160, 163, 201];
+export const ids = [160, 165, 202];
 export const modules = {
-  7926: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => AI.g,
-      f: () => XI,
-      i: () => AI.k
+  8133: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      c: () => IV
     });
-    var AI = eI(7931);
-    const XI = [!1, !0].flatMap((II => ["terrain", "liquid", "model", "sky"].map((LI => ({
-      strict: II,
-      program: LI
-    })))))
+    var kV = FV(76),
+      iV = FV(1979),
+      lV = FV(1565),
+      fV = FV(116),
+      KV = FV(6088),
+      yV = FV(1444);
+
+    function IV() {
+      return !(0, fV.isMobile)()
+    }
+
+    function dV(VV) {
+      let {
+        disabled: GV,
+        openFolderPicker: FV,
+        onFiles: fV
+      } = VV;
+      const {
+        t: dV
+      } = (0, lV.D)(), XV = (0, kV.useRef)(null);
+      return (0, yV.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, yV.jsx)("input", {
+          ref: XV,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(VV) {
+            const GV = Array.from(VV.target.files);
+            VV.target.value = "", fV(GV)
+          }
+        }), IV() && (0, yV.jsx)(iV.d, {
+          disabled: GV,
+          onClick: FV,
+          children: dV("general:chooseFolder")
+        }), (0, yV.jsx)(iV.d, {
+          disabled: GV,
+          onClick: () => {
+            (0, KV.d)(XV.current)
+          },
+          children: dV("general:chooseZip")
+        })]
+      })
+    }
   },
-  43836: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => HI,
-      installListedShaderPack: () => TI
+  10360: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => KV,
+      f: () => yV
     });
-    var AI = eI(7750),
-      XI = eI(7931),
-      aI = eI(1451),
-      KI = eI(10102),
-      SI = eI(7926),
-      fI = eI(5704),
-      GI = eI(5715),
-      uI = eI(10144),
-      yI = eI(10136);
-    async function TI(II) {
-      const LI = await (0, KI.loadPageShaderPackCompiler)();
-      if (null === LI) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const eI = await HI(II, LI);
-      return "failed" === eI.kind ? eI : await (0, uI.saveShaderPack)(eI.stored, LI) ? ((0, fI.d)(), (0, GI.noteShaderPackPresetV2Changed)(), eI) : {
-        kind: "failed",
-        reason: "save"
+    var kV = FV(1897),
+      iV = FV(8115),
+      lV = FV(1444);
+    const fV = {
+      strict: "shaderPack:variantStrict",
+      nonStrict: "shaderPack:variantNonStrict",
+      terrain: "shaderPack:variantTerrain",
+      liquid: "shaderPack:variantLiquid",
+      model: "shaderPack:variantModel",
+      sky: "shaderPack:variantSky"
+    };
+
+    function KV(VV) {
+      let {
+        diagnostics: GV,
+        more: FV = 0,
+        t: kV
+      } = VV;
+      return (0, lV.jsxs)("ul", {
+        className: "ShaderPackDiagnostics",
+        children: [GV.map(((VV, GV) => {
+          const FV = (0, iV.d)(VV),
+            KV = function(VV, GV) {
+              const FV = (0, iV.c)(null !== VV && void 0 !== VV ? VV : []);
+              if (0 === FV.length) return null;
+              return FV.map((VV => VV.map((VV => GV(fV[VV]))).join(", "))).join("; ")
+            }(VV.variants, kV);
+          return (0, lV.jsxs)("li", {
+            children: [FV && (0, lV.jsx)("span", {
+              className: "ShaderPackDiagnosticLocation",
+              children: FV
+            }), VV.message, KV && (0, lV.jsx)("span", {
+              className: "ShaderPackDiagnosticVariants",
+              children: kV("shaderPack:onlyIn", {
+                variants: KV
+              })
+            })]
+          }, GV)
+        })), FV > 0 && (0, lV.jsx)("li", {
+          children: kV("shaderPack:moreErrors", {
+            count: String(FV)
+          })
+        })]
+      })
+    }
+
+    function yV(VV) {
+      let {
+        className: GV,
+        label: FV,
+        diagnostics: iV,
+        t: fV
+      } = VV;
+      return 0 === iV.length ? null : (0, lV.jsxs)(lV.Fragment, {
+        children: [(0, lV.jsxs)("div", {
+          className: GV,
+          children: [(0, lV.jsx)(kV.e, {
+            name: "triangle-exclamation"
+          }), " ", fV(FV)]
+        }), (0, lV.jsx)(KV, {
+          diagnostics: iV,
+          t: fV
+        })]
+      })
+    }
+  },
+  10369: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => RV,
+      e: () => eV
+    });
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(8070),
+      KV = FV(1988),
+      yV = FV(1897),
+      IV = FV(1565),
+      dV = FV(10372),
+      XV = FV(6159),
+      MV = FV(8115),
+      LV = FV(8133),
+      jV = FV(1444);
+
+    function RV(VV) {
+      let {
+        busy: GV,
+        disabled: FV,
+        onFiles: kV,
+        footer: iV
+      } = VV;
+      const {
+        t: dV
+      } = (0, IV.D)(), {
+        getRootProps: XV,
+        getInputProps: MV,
+        isDragActive: RV,
+        open: eV
+      } = (0, fV.c)({
+        onDrop: kV,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: FV
+      });
+      return (0, jV.jsxs)("div", {
+        ...XV({
+          className: lV()("ShaderPackDropZone", {
+            ActiveDrag: RV,
+            Disabled: FV
+          })
+        }),
+        children: [(0, jV.jsx)("input", {
+          ...MV({
+            webkitdirectory: "true"
+          })
+        }), (0, jV.jsxs)("div", {
+          className: "ShaderPackDropZoneBody",
+          children: [GV && (0, jV.jsx)(KV.c, {}), !GV && (0, jV.jsxs)(jV.Fragment, {
+            children: [(0, jV.jsx)("div", {
+              className: "ShaderPackDropZoneIcon",
+              children: (0, jV.jsx)(yV.e, {
+                name: "up-from-bracket"
+              })
+            }), (0, jV.jsx)("div", {
+              className: "ShaderPackDropZoneInstructions",
+              children: dV((0, LV.c)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, jV.jsx)(LV.b, {
+              disabled: FV,
+              openFolderPicker: eV,
+              onFiles: kV
+            })]
+          })]
+        }), iV && (0, jV.jsx)("div", {
+          className: "ShaderPackDropZoneFooter",
+          onDrop: VV => {
+            VV.preventDefault()
+          },
+          children: iV
+        })]
+      })
+    }
+
+    function eV(VV) {
+      const {
+        t: GV
+      } = (0, IV.D)(), [FV, iV] = (0, kV.useState)(!1), [lV, fV] = (0, kV.useState)(null), KV = (0, kV.useRef)(!1);
+      return {
+        loading: FV,
+        error: lV,
+        setError: fV,
+        onFiles: async function(FV) {
+          if (!KV.current) {
+            KV.current = !0, iV(!0), fV(null);
+            try {
+              await VV(await (0, dV.b)(FV))
+            } catch (kV) {
+              kV instanceof XV.b ? fV((0, MV.f)(GV, kV.translationKey, kV.params)) : (console.error("Failed to load the shader pack", kV), fV(GV("shaderPack:unexpectedError")))
+            } finally {
+              KV.current = !1, iV(!1)
+            }
+          }
+        }
       }
     }
-    async function HI(II, LI) {
-      const eI = await async function(II) {
-        let {
-          packId: LI,
-          sourceHash: eI
-        } = II;
-        try {
-          const II = await fetch(`${aI.clientSideServerUrls.s3Url}/${(0,AI.R)(LI,eI)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!II.ok) return console.error(`Failed to download shader pack ${LI} (${II.status})`), null;
-          const XI = await II.json();
-          return "object" !== typeof XI || null === XI ? (console.error(`Shader pack ${LI}'s source isn't an object`), null) : XI
-        } catch (XI) {
-          return console.error(`Failed to download shader pack ${LI}`, XI), null
-        }
-      }(II);
-      if (null === eI) return {
-        kind: "failed",
-        reason: "download"
-      };
+  },
+  8115: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      d: () => fV,
+      f: () => lV
+    });
+    var kV = FV(8120);
+    const iV = [VV => VV.strict ? "strict" : "nonStrict", VV => VV.program];
+
+    function lV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kV = {};
+      for (const iV in FV) kV[iV] = `\0${iV}\0`;
+      return VV(GV, kV).replace(/\0(\w+)\0/g, ((VV, GV) => FV[GV]))
+    }
+
+    function fV(VV) {
+      return null === VV.file ? null : VV.line > 0 ? `${VV.file}:${VV.line}` : VV.file
+    }
+
+    function KV(VV) {
+      const GV = new Map(VV.map((VV => [yV(VV).join("."), VV])));
+      if (0 === GV.size) return [];
+      const FV = dV([...GV.values()]);
+      return 0 === FV[0].length ? [] : FV
+    }
+
+    function yV(VV) {
+      return iV.map((GV => GV(VV)))
+    }
+    const IV = iV.map((VV => new Set(kV.f.map(VV)).size));
+
+    function dV(VV) {
+      const GV = iV.map((GV => new Set(VV.map(GV)))),
+        FV = GV.reduce(((VV, GV) => VV * GV.size), 1),
+        kV = GV.every(((VV, GV) => 1 === VV.size || VV.size === IV[GV]));
+      if (FV === VV.length && kV) return [iV.filter(((VV, FV) => 1 === GV[FV].size)).map((GV => GV(VV[0])))];
+      let lV = null;
+      for (let fV = 0; fV < iV.length; fV++) {
+        if (1 === GV[fV].size) continue;
+        const FV = XV(VV, iV[fV]).flatMap(dV);
+        (null === lV || FV.length < lV.length) && (lV = FV)
+      }
+      return lV
+    }
+
+    function XV(VV, GV) {
+      const FV = new Map;
+      for (const iV of VV) {
+        var kV;
+        const VV = GV(iV);
+        FV.set(VV, [...null !== (kV = FV.get(VV)) && void 0 !== kV ? kV : [], iV])
+      }
+      return [...FV.values()]
+    }
+  },
+  10423: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => MV
+    });
+    var kV = FV(76),
+      iV = FV(7961),
+      lV = FV(1565),
+      fV = FV(7957),
+      KV = FV(1444);
+    const yV = "\ue000",
+      IV = "\ue001",
+      dV = new RegExp(`([${yV}${IV}])`);
+
+    function XV(VV) {
+      let {
+        href: GV,
+        text: FV
+      } = VV;
+      return (0, KV.jsx)("a", {
+        className: "ShaderPackHelpLink",
+        href: GV,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        children: FV
+      })
+    }
+
+    function MV(VV) {
+      let {
+        className: GV
+      } = VV;
       const {
-        apiVersion: KI,
-        keepCircleShadows: fI
-      } = eI;
-      if (!(0, SI.i)(KI)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const GI = (0, XI.m)(eI.files);
-      if ("string" === typeof GI) return console.error(`A listed shader pack breaks the pack rules: ${GI}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const TI = await (0, yI.i)(LI, GI);
-      if (!1 === (null === TI || void 0 === TI ? void 0 : TI.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const HI = {
-        manifest: (0, AI.p)(II, {
-          apiVersion: KI,
-          keepCircleShadows: fI
-        }),
-        files: GI
-      };
-      return {
-        kind: "loaded",
-        stored: (0, uI.toStoredShaderPack)(HI, TI, {
-          packId: II.packId,
-          sourceHash: II.sourceHash
+        t: FV
+      } = (0, lV.D)(), MV = FV("shaderPackListing:bloxdhubHelp", {
+        site: yV,
+        docs: IV
+      }).split(dV);
+      return (0, KV.jsx)("p", {
+        className: GV,
+        children: MV.map(((VV, GV) => VV === yV ? (0, KV.jsx)(XV, {
+          href: iV.l,
+          text: iV.e
+        }, GV) : VV === IV ? (0, KV.jsx)(XV, {
+          href: fV.d,
+          text: FV("shaderPackListing:docsLinkText")
+        }, GV) : (0, KV.jsx)(kV.Fragment, {
+          children: VV
+        }, GV)))
+      })
+    }
+  },
+  10354: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      ShaderPackPublishForm: () => oV
+    });
+    var kV = FV(76),
+      iV = FV(7961),
+      lV = FV(770),
+      fV = FV(8124),
+      KV = FV(1897),
+      yV = FV(1979),
+      IV = FV(2351),
+      dV = FV(1472),
+      XV = FV(10360),
+      MV = FV(10369),
+      LV = FV(2019),
+      jV = FV(1565),
+      RV = FV(10375),
+      eV = FV(10405),
+      gV = FV(7957),
+      YV = FV(10423),
+      wV = FV(1444);
+
+    function oV(VV) {
+      var GV, FV, XV;
+      let {
+        existing: oV,
+        onPublished: tV
+      } = VV;
+      const {
+        t: qV
+      } = (0, jV.D)(), {
+        userContext: AV,
+        isUserContextUpdating: TV
+      } = (0, dV.e)(), [cV, pV] = (0, kV.useState)(null), [aV, BV] = (0, kV.useState)(0), [mV, DV] = (0, kV.useState)(null !== (GV = null === oV || void 0 === oV ? void 0 : oV.name) && void 0 !== GV ? GV : ""), CV = (0, kV.useRef)(mV), UV = (0, kV.useRef)(""), JV = VV => {
+        CV.current = VV, DV(VV)
+      }, [EV, uV] = (0, kV.useState)(null !== (FV = null === oV || void 0 === oV ? void 0 : oV.description) && void 0 !== FV ? FV : ""), rV = (0, kV.useRef)(EV), ZV = (0, kV.useRef)(""), WV = VV => {
+        rV.current = VV, uV(VV)
+      }, [vV, SV] = (0, kV.useState)(!1), {
+        loading: PV,
+        error: HV,
+        setError: nV,
+        onFiles: xV
+      } = (0, MV.e)((async VV => {
+        const GV = await (0, RV.loadPageShaderPackCompiler)();
+        if (!GV) return void nV(qV("shaderPack:compilerUnavailable"));
+        const FV = await (0, eV.h)(GV, VV.files);
+        if (pV({
+            pack: VV,
+            validation: FV,
+            sourceBytes: (0, fV.y)(VV.files)
+          }), !oV) {
+          var kV;
+          if ("" !== CV.current.trim() && CV.current !== UV.current || (UV.current = (0, iV.Y)(VV.manifest.name.trim(), iV.J), JV(UV.current)), "" === rV.current.trim() || rV.current === ZV.current) ZV.current = (0, iV.Y)((null !== (kV = VV.manifest.description) && void 0 !== kV ? kV : "").trim(), iV.y), WV(ZV.current);
+          BV((VV => VV + 1))
+        }
+      })), sV = !TV && !AV.isLoggedIn() && !lV.c.offlineMode, NV = mV.trim(), zV = NV.length < iV.K, bV = null !== cV && !1 !== (null === (XV = cV.validation) || void 0 === XV ? void 0 : XV.ok) && !PV && !zV && !sV && !TV;
+      return (0, wV.jsxs)("div", {
+        className: "ShaderPackPublishForm",
+        children: [(0, wV.jsx)("p", {
+          className: "ShaderPackPublishIntro",
+          children: oV ? qV("shaderPackListing:uploadIntro", {
+            minutes: String(iV.S / 6e4)
+          }) : qV("shaderPackListing:publishIntro")
+        }), (0, wV.jsx)(YV.d, {
+          className: "ShaderPackPublishIntro"
+        }), sV && (0, wV.jsx)("div", {
+          className: "ShaderPackPublishNote Warning",
+          children: qV("shaderPackListing:publishNeedsLogin")
+        }), (0, wV.jsx)(MV.b, {
+          busy: PV,
+          disabled: PV || vV,
+          onFiles: VV => {
+            pV(null), xV(VV)
+          }
+        }), cV && (0, wV.jsxs)("div", {
+          className: "ShaderPackPublishSummary",
+          children: [(0, wV.jsx)("div", {
+            className: "ShaderPackPublishPackName",
+            children: cV.pack.manifest.name
+          }), (0, wV.jsxs)("div", {
+            className: "ShaderPackPublishPackSize",
+            children: [qV("shaderPackListing:sizeValue", {
+              kilobytes: String((0, gV.I)(cV.sourceBytes))
+            }), " \xb7", " ", qV("shaderPackListing:filesValue", {
+              files: String(cV.pack.files.length)
+            })]
+          }), (0, wV.jsx)(OV, {
+            picked: cV
+          })]
+        }), !oV && (0, wV.jsxs)(wV.Fragment, {
+          children: [(0, wV.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, wV.jsx)("span", {
+              children: qV("general:name")
+            }), (0, wV.jsx)(IV.c, {
+              className: "ShaderPackPublishInput",
+              defaultValue: mV,
+              maxLength: iV.J,
+              onValueChange: JV
+            }, aV), cV && zV && (0, wV.jsx)("span", {
+              className: "ShaderPackPublishHint",
+              children: qV("shaderPackListing:nameTooShort", {
+                min: String(iV.K)
+              })
+            })]
+          }), (0, wV.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, wV.jsx)("span", {
+              children: qV("general:description")
+            }), (0, wV.jsx)(IV.c, {
+              className: "ShaderPackPublishInput ShaderPackPublishDescription",
+              defaultValue: EV,
+              maxLength: iV.y,
+              onValueChange: WV,
+              useTextarea: !0
+            }, aV)]
+          })]
+        }), HV && (0, wV.jsx)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: HV
+        }), (0, wV.jsxs)(yV.h, {
+          className: "ShaderPackPublishButton",
+          disabled: !bV,
+          loading: vV,
+          onClick: () => {
+            !async function() {
+              var VV;
+              if (!cV) return;
+              const {
+                name: GV,
+                description: FV
+              } = null !== oV && void 0 !== oV ? oV : {
+                name: NV,
+                description: EV.trim()
+              }, kV = {
+                packId: null !== (VV = null === oV || void 0 === oV ? void 0 : oV.packId) && void 0 !== VV ? VV : null,
+                name: GV,
+                description: FV,
+                apiVersion: cV.pack.manifest.apiVersion,
+                files: (0, fV.v)(cV.pack.files),
+                keepCircleShadows: !0 === cV.pack.manifest.keepCircleShadows
+              };
+              if ((new TextEncoder).encode(JSON.stringify(kV)).byteLength > 1024 * iV.V) nV(qV("shaderPackListing:publishTooBig", {
+                kilobytes: String(iV.V)
+              }));
+              else {
+                SV(!0), nV(null);
+                try {
+                  tV(await LV.e.publishShaderPack(AV, kV))
+                } catch (lV) {
+                  console.error("Failed to publish the shader pack", lV), nV((0, gV.t)(lV, qV, "shaderPackListing:publishFailed"))
+                } finally {
+                  SV(!1)
+                }
+              }
+            }()
+          },
+          children: [(0, wV.jsx)(KV.e, {
+            name: "upload"
+          }), " ", qV(oV ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+        })]
+      })
+    }
+
+    function OV(VV) {
+      var GV;
+      let {
+        picked: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, jV.D)(), {
+        validation: iV
+      } = FV;
+      if (null === iV) return (0, wV.jsx)("div", {
+        className: "ShaderPackPublishNote",
+        children: kV("shaderPackListing:publishUnchecked")
+      });
+      if (!iV.ok) {
+        const {
+          forWarnings: VV,
+          errors: GV,
+          warnings: FV
+        } = (0, eV.b)(iV);
+        return (0, wV.jsxs)(wV.Fragment, {
+          children: [(0, wV.jsxs)("div", {
+            className: "ShaderPackPublishNote Error",
+            children: [(0, wV.jsx)(KV.e, {
+              name: "triangle-exclamation"
+            }), " ", kV(VV ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
+          }), (0, wV.jsx)(XV.d, {
+            diagnostics: GV,
+            more: iV.moreErrors,
+            t: kV
+          }), (0, wV.jsx)(XV.f, {
+            className: "ShaderPackPublishNote Warning",
+            label: "shaderPack:notEveryBrowser",
+            diagnostics: FV,
+            t: kV
+          })]
         })
       }
+      return (0, wV.jsxs)(wV.Fragment, {
+        children: [(0, wV.jsxs)("div", {
+          className: "ShaderPackPublishNote Ready",
+          children: [(0, wV.jsx)(KV.e, {
+            name: "circle-check"
+          }), " ", kV("shaderPackListing:publishReady")]
+        }), (0, wV.jsx)(XV.f, {
+          className: "ShaderPackPublishNote Warning",
+          label: "shaderPack:offInStrict",
+          diagnostics: iV.offInStrict,
+          t: kV
+        }), (0, wV.jsx)(XV.f, {
+          className: "ShaderPackPublishNote Warning",
+          label: "shaderPack:notEveryBrowser",
+          diagnostics: null !== (GV = iV.warnings) && void 0 !== GV ? GV : [],
+          t: kV
+        })]
+      })
     }
   },
-  10120: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI,
-      shaderPackTextures: () => SI
+  8120: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV.l,
+      f: () => iV,
+      h: () => kV.q
     });
-    var AI = eI(7931);
-    let XI = null,
-      aI = null;
+    var kV = FV(8124);
+    const iV = [!1, !0].flatMap((VV => ["terrain", "liquid", "model", "sky"].map((GV => ({
+      strict: VV,
+      program: GV
+    })))))
+  },
+  10393: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV,
+      shaderPackTextures: () => KV
+    });
+    var kV = FV(8124);
+    let iV = null,
+      lV = null;
 
-    function KI() {
-      return aI ??= Promise.all([eI.e(100), eI.e(175)]).then((() => eI(43825))).then((II => {
+    function fV() {
+      return lV ??= Promise.all([FV.e(100), FV.e(176)]).then((() => FV(43867))).then((VV => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: LI,
-          textureNameToIndex: eI,
-          textureAnimationData: aI
-        } = II;
-        return XI ??= (0, AI.h)(eI, aI, LI), XI
-      })), aI
+          FORMER_BLOCK_IMAGE_NAMES: GV,
+          textureNameToIndex: FV,
+          textureAnimationData: lV
+        } = VV;
+        return iV ??= (0, kV.o)(FV, lV, GV), iV
+      })), lV
     }
 
-    function SI() {
-      if (null === XI) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return XI
+    function KV() {
+      if (null === iV) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return iV
     }
   },
-  10136: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => uI,
-      e: () => HI,
-      i: () => yI
+  10405: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      e: () => LV,
+      h: () => XV
     });
-    var AI = eI(5717),
-      XI = eI(10140),
-      aI = eI(10144),
-      KI = eI(10120),
-      SI = eI(769);
-    const fI = 100,
-      GI = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var kV = FV(5868),
+      iV = FV(10409),
+      lV = FV(10411),
+      fV = FV(10393),
+      KV = FV(817);
+    const yV = 100,
+      IV = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function uI(II) {
-      var LI;
-      const eI = null !== (LI = II.warnings) && void 0 !== LI ? LI : [],
-        AI = II.errors.length > 0 && 0 === II.moreErrors && II.errors.every((II => null !== II.file && GI.some((LI => II.message.includes(LI))) && eI.some((LI => LI.file === II.file && LI.line === II.line))));
-      return AI ? {
-        forWarnings: AI,
-        errors: eI,
+    function dV(VV) {
+      var GV;
+      const FV = null !== (GV = VV.warnings) && void 0 !== GV ? GV : [],
+        kV = VV.errors.length > 0 && 0 === VV.moreErrors && VV.errors.every((VV => null !== VV.file && IV.some((GV => VV.message.includes(GV))) && FV.some((GV => GV.file === VV.file && GV.line === VV.line))));
+      return kV ? {
+        forWarnings: kV,
+        errors: FV,
         warnings: []
       } : {
-        forWarnings: AI,
-        errors: II.errors,
-        warnings: eI
+        forWarnings: kV,
+        errors: VV.errors,
+        warnings: FV
       }
     }
 
-    function yI(II, LI, eI) {
-      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, SI.u)();
-      return TI(II, II.Bx(LI, (0, KI.shaderPackTextures)()), eI, AI)
+    function XV(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, KV.F)();
+      return MV(VV, VV.eW(GV, (0, fV.shaderPackTextures)()), FV, kV)
     }
-    async function TI(II, LI, eI, XI) {
-      if (LI.errors.length > 0) return vI(II, LI.errors, LI);
-      const aI = await
-      function(II) {
-        return (0, SI.b)(II, "validate the shader pack")
-      }(XI);
-      if (!aI) return null;
-      if (void 0 !== eI && (0, AI.z)(eI)) return vI(II, [], LI);
-      const KI = await async function(II) {
+    async function MV(VV, GV, FV, iV) {
+      if (GV.errors.length > 0) return jV(VV, GV.errors, GV);
+      const lV = await
+      function(VV) {
+        return (0, KV.b)(VV, "validate the shader pack")
+      }(iV);
+      if (!lV) return null;
+      if (void 0 !== FV && (0, kV.w)(FV)) return jV(VV, [], GV);
+      const fV = await async function(VV) {
         try {
-          return await II.requestDevice()
-        } catch (LI) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", LI), null
+          return await VV.requestDevice()
+        } catch (GV) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", GV), null
         }
-      }(aI);
-      if (!KI) return null;
-      let fI = !1;
-      KI.lost.then((() => {
-        fI = !0
+      }(lV);
+      if (!fV) return null;
+      let yV = !1;
+      fV.lost.then((() => {
+        yV = !0
       }));
       try {
-        const eI = await Promise.all(LI.validationModules.map((LI => async function(II, LI, eI) {
-          LI.pushErrorScope("validation");
-          const AI = LI.createShaderModule({
-              code: eI.code
+        const FV = await Promise.all(GV.validationModules.map((GV => async function(VV, GV, FV) {
+          GV.pushErrorScope("validation");
+          const kV = GV.createShaderModule({
+              code: FV.code
             }),
-            XI = LI.popErrorScope(),
+            iV = GV.popErrorScope(),
             {
-              messages: aI
-            } = await AI.getCompilationInfo(),
-            KI = aI.filter((II => "error" === II.type)).map((LI => II.mapValidationMessage(eI, LI))),
-            SI = await XI;
-          SI && 0 === KI.length && KI.push({
+              messages: lV
+            } = await kV.getCompilationInfo(),
+            fV = lV.filter((VV => "error" === VV.type)).map((GV => VV.mapValidationMessage(FV, GV))),
+            KV = await iV;
+          KV && 0 === fV.length && fV.push({
             file: null,
             line: 0,
-            message: SI.message,
-            variants: [eI.key]
+            message: KV.message,
+            variants: [FV.key]
           });
-          return KI
-        }(II, KI, LI))));
-        return fI ? null : vI(II, II.Cx(eI.flat()), LI)
-      } catch (GI) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", GI), null
+          return fV
+        }(VV, fV, GV))));
+        return yV ? null : jV(VV, VV.wW(FV.flat()), GV)
+      } catch (IV) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", IV), null
       } finally {
-        KI.destroy()
+        fV.destroy()
       }
     }
-    async function HI(II, LI) {
-      var eI, AI;
-      let fI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => LI.Bx((0, aI.storedShaderPackFiles)(II), (0, KI.shaderPackTextures)());
-      if (!(0, aI.shaderPackNeedsCheck)(II, LI) || (0, aI.isOtherApiVersion)(II) || null !== (eI = II.validation) && void 0 !== eI && eI.failedInGame) return II;
-      const GI = await TI(LI, fI(), (0, XI.shippedPresetOf)(II), (0, SI.u)());
-      if (!GI) return II;
-      const uI = !1 === (null === (AI = II.validation) || void 0 === AI ? void 0 : AI.ok) && !II.validation.fromRecheck,
-        yI = {
-          ...II,
-          validation: uI ? GI : {
-            ...GI,
+    async function LV(VV, GV) {
+      var FV, kV;
+      let yV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => GV.eW((0, lV.storedShaderPackFiles)(VV), (0, fV.shaderPackTextures)());
+      if (!(0, lV.shaderPackNeedsCheck)(VV, GV) || (0, lV.isOtherApiVersion)(VV) || null !== (FV = VV.validation) && void 0 !== FV && FV.failedInGame) return VV;
+      const IV = await MV(GV, yV(), (0, iV.shippedPresetOf)(VV), (0, KV.F)());
+      if (!IV) return VV;
+      const dV = !1 === (null === (kV = VV.validation) || void 0 === kV ? void 0 : kV.ok) && !VV.validation.fromRecheck,
+        XV = {
+          ...VV,
+          validation: dV ? IV : {
+            ...IV,
             fromRecheck: !0
           }
         };
-      return await (0, aI.replaceShaderPack)(II, yI, LI) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), yI
+      return await (0, lV.replaceShaderPack)(VV, XV, GV) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), XV
     }
 
-    function vI(II, LI, eI) {
+    function jV(VV, GV, FV) {
       return {
-        headerVersion: (0, aI.pageShaderPackValidationVersion)(II),
-        ok: 0 === LI.length,
-        errors: LI.slice(0, fI),
-        moreErrors: Math.max(0, LI.length - fI),
-        offInStrict: eI.offInStrict,
-        warnings: eI.warnings
+        headerVersion: (0, lV.pageShaderPackValidationVersion)(VV),
+        ok: 0 === GV.length,
+        errors: GV.slice(0, yV),
+        moreErrors: Math.max(0, GV.length - yV),
+        offInStrict: FV.offInStrict,
+        warnings: FV.warnings
       }
     }
   },
-  7931: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => SI,
-      f: () => KI,
-      g: () => AI,
-      h: () => cI,
-      i: () => yI,
-      k: () => XI,
-      l: () => aI,
-      m: () => GI,
-      p: () => uI,
-      r: () => TI
+  8124: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      h: () => fV,
+      l: () => kV,
+      o: () => RV,
+      p: () => XV,
+      q: () => iV,
+      t: () => lV,
+      u: () => IV,
+      v: () => dV,
+      y: () => MV
     });
-    const AI = 5;
+    const kV = 5;
 
-    function XI(II) {
-      return II === AI
+    function iV(VV) {
+      return VV === kV
     }
 
-    function aI(II) {
-      return [...II.features]
+    function lV(VV) {
+      return [...VV.features]
     }
-    const KI = 262144,
-      SI = 256,
-      fI = 256;
+    const fV = 262144,
+      KV = 256,
+      yV = 256;
 
-    function GI(II) {
-      if ("object" !== typeof II || null === II || Array.isArray(II)) return "The pack has no files.";
-      const LI = [];
-      for (const [eI, AI] of Object.entries(II)) {
-        if ("string" !== typeof AI) return `${eI} isn't text.`;
-        LI.push({
-          path: eI,
-          source: AI
+    function IV(VV) {
+      if ("object" !== typeof VV || null === VV || Array.isArray(VV)) return "The pack has no files.";
+      const GV = [];
+      for (const [FV, kV] of Object.entries(VV)) {
+        if ("string" !== typeof kV) return `${FV} isn't text.`;
+        GV.push({
+          path: FV,
+          source: kV
         })
       }
-      return LI.sort(((II, LI) => yI(II.path, LI.path))),
-        function(II) {
-          if (0 === II.length) return "The pack has no .wgsl files.";
-          if (II.length > SI) return `The pack has more than ${SI} .wgsl files.`;
-          const LI = new Set;
+      return GV.sort(((VV, GV) => XV(VV.path, GV.path))),
+        function(VV) {
+          if (0 === VV.length) return "The pack has no .wgsl files.";
+          if (VV.length > KV) return `The pack has more than ${KV} .wgsl files.`;
+          const GV = new Set;
           for (const {
-              path: eI
+              path: FV
             }
-            of II) {
-            const II = HI(eI);
-            if (null !== II) return II;
-            if (LI.has(eI)) return `The pack has two files at ${eI}.`;
-            LI.add(eI)
+            of VV) {
+            const VV = LV(FV);
+            if (null !== VV) return VV;
+            if (GV.has(FV)) return `The pack has two files at ${FV}.`;
+            GV.add(FV)
           }
-          return TI(II) > KI ? `The pack's .wgsl files are over ${KI/1024} KB in total.` : null
-        }(LI) ?? LI
+          return MV(VV) > fV ? `The pack's .wgsl files are over ${fV/1024} KB in total.` : null
+        }(GV) ?? GV
     }
 
-    function uI(II) {
-      const LI = {};
-      for (const eI of II) LI[eI.path] = eI.source;
-      return LI
+    function dV(VV) {
+      const GV = {};
+      for (const FV of VV) GV[FV.path] = FV.source;
+      return GV
     }
 
-    function yI(II, LI) {
-      return II < LI ? -1 : II > LI ? 1 : 0
+    function XV(VV, GV) {
+      return VV < GV ? -1 : VV > GV ? 1 : 0
     }
 
-    function TI(II) {
-      const LI = new TextEncoder;
-      let eI = 0;
+    function MV(VV) {
+      const GV = new TextEncoder;
+      let FV = 0;
       for (const {
-          source: AI
+          source: kV
         }
-        of II) eI += LI.encode(AI).byteLength;
-      return eI
+        of VV) FV += GV.encode(kV).byteLength;
+      return FV
     }
 
-    function HI(II) {
-      if (!II.toLowerCase().endsWith(".wgsl")) return `${II} isn't a .wgsl file.`;
-      if (II.length > fI) return `A file path is over ${fI} characters.`;
-      if (II.includes("\\") || /[\u0000-\u001f]/.test(II)) return `${II} isn't a valid file path.`;
-      return II.split("/").some((II => "" === II || "." === II || ".." === II)) ? `${II} isn't a valid file path.` : null
+    function LV(VV) {
+      if (!VV.toLowerCase().endsWith(".wgsl")) return `${VV} isn't a .wgsl file.`;
+      if (VV.length > yV) return `A file path is over ${yV} characters.`;
+      if (VV.includes("\\") || /[\u0000-\u001f]/.test(VV)) return `${VV} isn't a valid file path.`;
+      return VV.split("/").some((VV => "" === VV || "." === VV || ".." === VV)) ? `${VV} isn't a valid file path.` : null
     }
-    const vI = /^(.*)\[rot\[([1-4])$/;
+    const jV = /^(.*)\[rot\[([1-4])$/;
 
-    function cI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const AI = new Map;
-      LI.forEach(((II, LI) => {
+    function RV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const kV = new Map;
+      GV.forEach(((VV, GV) => {
         let {
-          numAnimStates: eI,
-          animStartIdx: XI
-        } = II;
-        for (let aI = 1; aI < eI; aI++) AI.set(XI + aI - 1, LI)
+          numAnimStates: FV,
+          animStartIdx: iV
+        } = VV;
+        for (let lV = 1; lV < FV; lV++) kV.set(iV + lV - 1, GV)
       }));
-      const XI = Object.entries(II),
-        aI = new Map;
-      for (const [cI, JI] of XI) {
-        const II = vI.exec(cI);
-        "1" === II?.[2] && aI.set(II[1], JI + 1)
+      const iV = Object.entries(VV),
+        lV = new Map;
+      for (const [RV, eV] of iV) {
+        const VV = jV.exec(RV);
+        "1" === VV?.[2] && lV.set(VV[1], eV + 1)
       }
-      const KI = II => {
-          const LI = vI.exec(II);
-          return LI && aI.has(LI[1]) ? {
-            root: LI[1],
-            rotation: Number(LI[2]) - 1
+      const fV = VV => {
+          const GV = jV.exec(VV);
+          return GV && lV.has(GV[1]) ? {
+            root: GV[1],
+            rotation: Number(GV[2]) - 1
           } : null
         },
-        SI = new Set(XI.map((II => {
-          let [LI] = II;
-          return KI(LI)?.root ?? LI
+        KV = new Set(iV.map((VV => {
+          let [GV] = VV;
+          return fV(GV)?.root ?? GV
         }))),
-        fI = (II, eI) => {
-          const AI = II.replace(/_?0$/, "");
-          return (LI[eI]?.numAnimStates ?? 0) > 1 && !SI.has(AI) ? AI : II
+        yV = (VV, FV) => {
+          const kV = VV.replace(/_?0$/, "");
+          return (GV[FV]?.numAnimStates ?? 0) > 1 && !KV.has(kV) ? kV : VV
         },
-        GI = new Map;
-      for (const [vI, cI] of XI) GI.set(cI, fI(KI(vI)?.root ?? vI, cI));
-      const uI = XI.reduce(((II, LI) => {
-          let [, eI] = LI;
-          return Math.max(II, eI + 1)
+        IV = new Map;
+      for (const [jV, RV] of iV) IV.set(RV, yV(fV(jV)?.root ?? jV, RV));
+      const dV = iV.reduce(((VV, GV) => {
+          let [, FV] = GV;
+          return Math.max(VV, FV + 1)
         }), 0),
-        yI = Array.from({
-          length: uI
-        }, ((II, LI) => ({
-          id: LI + 1,
+        XV = Array.from({
+          length: dV
+        }, ((VV, GV) => ({
+          id: GV + 1,
           rotation: 0
         }))),
-        TI = new Map,
-        HI = new Map;
-      for (const [vI, cI] of XI) {
-        const II = KI(vI),
-          LI = AI.get(cI);
-        if (void 0 !== LI) {
-          const eI = GI.get(LI);
-          HI.set(vI, {
-            name: vI,
-            texture: eI,
+        MV = new Map,
+        LV = new Map;
+      for (const [jV, RV] of iV) {
+        const VV = fV(jV),
+          GV = kV.get(RV);
+        if (void 0 !== GV) {
+          const FV = IV.get(GV);
+          LV.set(jV, {
+            name: jV,
+            texture: FV,
             kind: "frame"
-          }), II && !HI.has(II.root) && HI.set(II.root, {
-            name: II.root,
-            texture: eI,
+          }), VV && !LV.has(VV.root) && LV.set(VV.root, {
+            name: VV.root,
+            texture: FV,
             kind: "frame"
           });
           continue
         }
-        const eI = GI.get(cI),
-          XI = II?.root ?? vI;
-        if (eI !== XI && HI.set(XI, {
-            name: XI,
-            texture: eI,
+        const FV = IV.get(RV),
+          iV = VV?.root ?? jV;
+        if (FV !== iV && LV.set(iV, {
+            name: iV,
+            texture: FV,
             kind: "frame"
-          }), II) {
-          const LI = aI.get(II.root);
-          yI[cI] = {
-            id: LI,
-            rotation: II.rotation
-          }, TI.set(eI, LI), HI.set(vI, {
-            name: vI,
-            texture: eI,
+          }), VV) {
+          const GV = lV.get(VV.root);
+          XV[RV] = {
+            id: GV,
+            rotation: VV.rotation
+          }, MV.set(FV, GV), LV.set(jV, {
+            name: jV,
+            texture: FV,
             kind: "rotation"
           })
-        } else TI.set(eI, cI + 1)
+        } else MV.set(FV, RV + 1)
       }
-      for (const vI of TI.keys()) HI.delete(vI);
-      for (const [vI, cI] of eI) {
-        const II = TI.get(cI);
-        void 0 === II || TI.has(vI) || (TI.set(vI, II), HI.delete(vI))
+      for (const jV of MV.keys()) LV.delete(jV);
+      for (const [jV, RV] of FV) {
+        const VV = MV.get(RV);
+        void 0 === VV || MV.has(jV) || (MV.set(jV, VV), LV.delete(jV))
       }
       return {
-        named: [...TI].sort(((II, LI) => {
-          let [eI] = II, [AI] = LI;
-          return eI < AI ? -1 : eI > AI ? 1 : 0
-        })).map((II => {
-          let [LI, eI] = II;
+        named: [...MV].sort(((VV, GV) => {
+          let [FV] = VV, [kV] = GV;
+          return FV < kV ? -1 : FV > kV ? 1 : 0
+        })).map((VV => {
+          let [GV, FV] = VV;
           return {
-            name: LI,
-            id: eI
+            name: GV,
+            id: FV
           }
         })),
-        aliases: [...HI.values()],
-        layers: yI
+        aliases: [...LV.values()],
+        layers: XV
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

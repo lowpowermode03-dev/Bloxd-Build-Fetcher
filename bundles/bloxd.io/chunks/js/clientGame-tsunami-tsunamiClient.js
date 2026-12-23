@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  66163: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      default: () => SI
+  65959: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => KV
     });
-    var AI = eI(9698);
-    const XI = 1e3 / 3;
+    var kV = FV(9974);
+    const iV = 1e3 / 3;
 
-    function aI(II, LI, eI) {
-      if ("parenthetical-seconds" === LI) return ` (${II}s)`;
-      const AI = `${Math.floor(II/60)}:${(II%60).toString().padStart(2,"0")}`;
-      return eI ? `${eI}${AI}` : AI
+    function lV(VV, GV, FV) {
+      if ("parenthetical-seconds" === GV) return ` (${VV}s)`;
+      const kV = `${Math.floor(VV/60)}:${(VV%60).toString().padStart(2,"0")}`;
+      return FV ? `${FV}${kV}` : kV
     }
 
-    function KI(II, LI, eI, XI, aI) {
-      var KI;
-      const SI = {
-        ...XI.baseNametag
+    function fV(VV, GV, FV, iV, lV) {
+      var fV;
+      const KV = {
+        ...iV.baseNametag
       };
-      SI.content = [...null !== (KI = XI.baseNametag.content) && void 0 !== KI ? KI : [], {
+      KV.content = [...null !== (fV = iV.baseNametag.content) && void 0 !== fV ? fV : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,AI.e)(aI)}`
-      }], II.setOtherEntitySetting(LI, eI, "nameTagInfo", SI)
+        str: `: ${(0,kV.b)(lV)}`
+      }], VV.setOtherEntitySetting(GV, FV, "nameTagInfo", KV)
     }
-    const SI = function(II, LI, eI, AI) {
-      let SI, {
-        localPlayerId: fI
-      } = AI;
-      const GI = new Map,
-        uI = new Map;
-      let yI = 0,
-        TI = 0;
+    const KV = function(VV, GV, FV, kV) {
+      let KV, {
+        localPlayerId: yV
+      } = kV;
+      const IV = new Map,
+        dV = new Map;
+      let XV = 0,
+        MV = 0;
       return {
-        onCreate: II => {
-          SI = II
+        onCreate: VV => {
+          KV = VV
         },
-        gy: II => {
-          const LI = Date.now();
-          for (const [AI, XI] of GI) {
-            const II = Math.floor((LI - XI.startTime) / 1e3),
-              KI = Math.max(0, XI.remainingSeconds - II);
-            if (KI === XI.lastRenderedSecond) continue;
-            XI.lastRenderedSecond = KI;
-            const uI = {
-                str: aI(KI, XI.format, XI.prefix),
-                style: XI.style
+        PX: VV => {
+          const GV = Date.now();
+          for (const [kV, iV] of IV) {
+            const VV = Math.floor((GV - iV.startTime) / 1e3),
+              fV = Math.max(0, iV.remainingSeconds - VV);
+            if (fV === iV.lastRenderedSecond) continue;
+            iV.lastRenderedSecond = fV;
+            const dV = {
+                str: lV(fV, iV.format, iV.prefix),
+                style: iV.style
               },
-              yI = {
-                ...XI.baseNametag
+              XV = {
+                ...iV.baseNametag
               };
-            var eI;
-            if ("content" === XI.location) yI.content = [...null !== (eI = XI.baseNametag.content) && void 0 !== eI ? eI : [], uI];
-            else yI.subtitle = [uI];
-            SI.setOtherEntitySetting(fI, AI, "nameTagInfo", yI), KI <= 0 && GI.delete(AI)
+            var FV;
+            if ("content" === iV.location) XV.content = [...null !== (FV = iV.baseNametag.content) && void 0 !== FV ? FV : [], dV];
+            else XV.subtitle = [dV];
+            KV.setOtherEntitySetting(yV, kV, "nameTagInfo", XV), fV <= 0 && IV.delete(kV)
           }
-          if (uI.size > 0 && LI - yI >= XI) {
-            yI = LI, TI = (TI + 1) % 3;
-            let II = 0;
-            for (const [eI, AI] of uI) {
-              if (II++ % 3 !== TI) continue;
-              const XI = Math.floor((LI - AI.startTime) / 1e3);
-              if (XI === AI.lastRenderedSecond) continue;
-              AI.lastRenderedSecond = XI;
-              const aI = AI.accumulatedIncome + AI.incomePerSecond * BigInt(XI);
-              KI(SI, fI, eI, AI, aI)
+          if (dV.size > 0 && GV - XV >= iV) {
+            XV = GV, MV = (MV + 1) % 3;
+            let VV = 0;
+            for (const [FV, kV] of dV) {
+              if (VV++ % 3 !== MV) continue;
+              const iV = Math.floor((GV - kV.startTime) / 1e3);
+              if (iV === kV.lastRenderedSecond) continue;
+              kV.lastRenderedSecond = iV;
+              const lV = kV.accumulatedIncome + kV.incomePerSecond * BigInt(iV);
+              fV(KV, yV, FV, kV, lV)
             }
           }
         },
-        onReceivedMessageFromServer: (II, LI) => {
-          if ("startCountdown" === II) GI.set(LI.eId, {
-            baseNametag: LI.baseNametag,
-            remainingSeconds: LI.remainingSeconds,
+        onReceivedMessageFromServer: (VV, GV) => {
+          if ("startCountdown" === VV) IV.set(GV.eId, {
+            baseNametag: GV.baseNametag,
+            remainingSeconds: GV.remainingSeconds,
             startTime: Date.now(),
-            format: LI.format,
-            location: LI.location,
-            prefix: LI.prefix,
-            style: LI.style,
+            format: GV.format,
+            location: GV.location,
+            prefix: GV.prefix,
+            style: GV.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === II) GI.delete(LI.eId);
-          else if ("startIncomeTicking" === II) {
-            const II = {
-              baseNametag: LI.baseNametag,
-              accumulatedIncome: BigInt(LI.accumulatedIncome),
-              incomePerSecond: BigInt(LI.incomePerSecond),
+          else if ("stopCountdown" === VV) IV.delete(GV.eId);
+          else if ("startIncomeTicking" === VV) {
+            const VV = {
+              baseNametag: GV.baseNametag,
+              accumulatedIncome: BigInt(GV.accumulatedIncome),
+              incomePerSecond: BigInt(GV.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            uI.set(LI.eId, II), KI(SI, fI, LI.eId, II, II.accumulatedIncome)
-          } else "stopIncomeTicking" === II && uI.delete(LI.eId) && SI.setOtherEntitySetting(fI, LI.eId, "nameTagInfo", {
+            dV.set(GV.eId, VV), fV(KV, yV, GV.eId, VV, VV.accumulatedIncome)
+          } else "stopIncomeTicking" === VV && dV.delete(GV.eId) && KV.setOtherEntitySetting(yV, GV.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (II, LI, eI, AI, XI, aI) => {
-          if (aI && "Mesh" === SI.getEntityType(aI)) {
-            const LI = SI.getEntityName(aI);
-            "Upgrades" === LI ? SI.openShop(II, !1, "Upgrades") : "Items" === LI ? SI.openShop(II, !1, "Items") : "Prestige" === LI ? SI.openShop(II, !1, "Prestige") : "Collections" === LI ? SI.openShop(II, !1, "Collections") : "Base Skins" === LI ? SI.openShop(II, !1, "Base Skins") : "Gauntlet" === LI ? SI.openShop(II, !1, "Gauntlet") : "Diamond Shop" === LI && SI.openShop(II, !1, "Diamond Shop")
+        onPlayerAltAction: (VV, GV, FV, kV, iV, lV) => {
+          if (lV && "Mesh" === KV.getEntityType(lV)) {
+            const GV = KV.getEntityName(lV);
+            "Upgrades" === GV ? KV.openShop(VV, !1, "Upgrades") : "Items" === GV ? KV.openShop(VV, !1, "Items") : "Prestige" === GV ? KV.openShop(VV, !1, "Prestige") : "Collections" === GV ? KV.openShop(VV, !1, "Collections") : "Base Skins" === GV ? KV.openShop(VV, !1, "Base Skins") : "Gauntlet" === GV ? KV.openShop(VV, !1, "Gauntlet") : "Diamond Shop" === GV && KV.openShop(VV, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  9698: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => XI,
-      i: () => KI
+  9974: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV,
+      f: () => fV
     });
-    const AI = [{
+    const kV = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function XI(II) {
-      let LI, eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof II) {
-        if (!Number.isFinite(II)) return "0";
-        if (Math.abs(II) < 100) {
-          const LI = II < 0 ? "-" : "",
-            eI = Math.abs(II);
-          return eI >= 10 ? `${LI}${eI.toFixed(1).replace(/\.0$/,"")}` : `${LI}${eI.toFixed(2).replace(/\.?0+$/,"")}`
+    function iV(VV) {
+      let GV, FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof VV) {
+        if (!Number.isFinite(VV)) return "0";
+        if (Math.abs(VV) < 100) {
+          const GV = VV < 0 ? "-" : "",
+            FV = Math.abs(VV);
+          return FV >= 10 ? `${GV}${FV.toFixed(1).replace(/\.0$/,"")}` : `${GV}${FV.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        LI = BigInt(Math.floor(II))
-      } else LI = II;
-      const XI = LI < 0n ? -LI : LI,
-        aI = LI < 0n ? "-" : "",
-        KI = XI.toString();
-      if (KI.length <= eI) return `${aI}${KI}`;
-      const SI = 3 * Math.floor((KI.length - 1) / 3);
-      if (SI < 3) return `${aI}${KI}`;
-      if (SI > 3 * AI.length) {
-        const II = KI[0],
-          LI = KI.slice(1, 3).replace(/0+$/, "");
-        return `${aI}${LI?`${II}.${LI}`:II}e${KI.length-1}`
+        GV = BigInt(Math.floor(VV))
+      } else GV = VV;
+      const iV = GV < 0n ? -GV : GV,
+        lV = GV < 0n ? "-" : "",
+        fV = iV.toString();
+      if (fV.length <= FV) return `${lV}${fV}`;
+      const KV = 3 * Math.floor((fV.length - 1) / 3);
+      if (KV < 3) return `${lV}${fV}`;
+      if (KV > 3 * kV.length) {
+        const VV = fV[0],
+          GV = fV.slice(1, 3).replace(/0+$/, "");
+        return `${lV}${GV?`${VV}.${GV}`:VV}e${fV.length-1}`
       }
       const {
-        threshold: fI,
-        suffix: GI
-      } = AI[AI.length - SI / 3], uI = XI / fI, yI = Number(1000n * (XI % fI) / fI), TI = Number(uI) + yI / 1e3;
-      let HI;
-      return HI = TI >= 100 ? Math.floor(TI).toString() : TI >= 10 ? TI.toFixed(1).replace(/\.0$/, "") : TI.toFixed(2).replace(/\.?0+$/, ""), `${aI}${HI}${GI}`
+        threshold: yV,
+        suffix: IV
+      } = kV[kV.length - KV / 3], dV = iV / yV, XV = Number(1000n * (iV % yV) / yV), MV = Number(dV) + XV / 1e3;
+      let LV;
+      return LV = MV >= 100 ? Math.floor(MV).toString() : MV >= 10 ? MV.toFixed(1).replace(/\.0$/, "") : MV.toFixed(2).replace(/\.?0+$/, ""), `${lV}${LV}${IV}`
     }
-    const aI = AI.map((II => {
+    const lV = kV.map((VV => {
       let {
-        threshold: LI,
-        suffix: eI
-      } = II;
+        threshold: GV,
+        suffix: FV
+      } = VV;
       return {
-        threshold: Number(LI),
-        suffix: eI
+        threshold: Number(GV),
+        suffix: FV
       }
-    })).filter((II => {
+    })).filter((VV => {
       let {
-        threshold: LI
-      } = II;
-      return Number.isFinite(LI)
+        threshold: GV
+      } = VV;
+      return Number.isFinite(GV)
     }));
 
-    function KI(II) {
-      const LI = Math.abs(II),
-        eI = II < 0 ? "-" : "";
+    function fV(VV) {
+      const GV = Math.abs(VV),
+        FV = VV < 0 ? "-" : "";
       for (const {
-          threshold: AI,
-          suffix: XI
+          threshold: kV,
+          suffix: iV
         }
-        of aI)
-        if (LI >= AI) {
-          const II = LI / AI;
-          if (II >= 1e3) return `${eI}${LI.toExponential(2).replace("e+","e")}`;
-          let aI;
-          return aI = II >= 100 ? Math.floor(II).toString() : II >= 10 ? II.toFixed(1).replace(/\.0$/, "") : II.toFixed(2).replace(/\.?0+$/, ""), `${eI}${aI}${XI}`
-        } return `${eI}${LI}`
+        of lV)
+        if (GV >= kV) {
+          const VV = GV / kV;
+          if (VV >= 1e3) return `${FV}${GV.toExponential(2).replace("e+","e")}`;
+          let lV;
+          return lV = VV >= 100 ? Math.floor(VV).toString() : VV >= 10 ? VV.toFixed(1).replace(/\.0$/, "") : VV.toFixed(2).replace(/\.?0+$/, ""), `${FV}${lV}${iV}`
+        } return `${FV}${GV}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

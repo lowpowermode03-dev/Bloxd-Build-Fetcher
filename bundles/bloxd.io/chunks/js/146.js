@@ -1,1049 +1,1162 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  9829: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => BI
+  38867: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => MV,
+      f: () => jV
     });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(73),
-      KI = eI(2665),
-      SI = eI(733),
-      fI = eI(1957),
-      GI = eI(9772),
-      uI = eI(1438),
-      yI = eI(1736),
-      TI = eI(1921),
-      HI = eI(7784),
-      vI = eI(1853),
-      cI = eI(9835),
-      JI = eI(1336);
-    const BI = (0, aI.memo)((function(II) {
-      var LI;
-      let {
-        delegation: eI,
-        endsAt: AI,
-        compact: BI = !1
-      } = II;
-      const {
-        t: hI,
-        selectedLanguage: pI
-      } = (0, uI.C)(), [zI, dI] = (0, aI.useState)(!1), [CI, wI] = (0, aI.useState)(null), {
-        delegationId: mI,
-        game: UI,
-        membershipName: sI,
-        cores: WI,
-        lockedUntil: FI,
-        unlocked: lI
-      } = eI, nI = null !== (LI = null === UI || void 0 === UI ? void 0 : UI.name) && void 0 !== LI ? LI : hI("memberCores:unavailableGame"), DI = (0, KI.J)(WI), OI = lI || Date.now() >= FI, MI = II => hI("memberCores:lockedUntil", {
-        date: (0, cI.d)(pI.code, "memberCores:lockedUntil", II)
-      });
-      let NI = null;
-      null !== AI ? NI = hI("memberCores:endsOn", {
-        date: (0, cI.d)(pI.code, "memberCores:endsOn", AI)
-      }) : OI || (NI = MI(FI));
-      const ZI = async () => {
-        var II;
-        if (await async function(II, LI, eI) {
-            return !0 === await yI.NotificationProvider.showPromptPopup({
-              title: null === LI ? "memberCores:endTitle" : "memberCores:endTitleInGame",
-              subtitle: "memberCores:endSubtitle",
-              textOpts: {
-                title: {
-                  membership: II,
-                  game: LI
-                },
-                subtitle: {
-                  cores: eI
-                },
-                cancelText: {
-                  membership: II
-                }
-              },
-              confirmText: "memberCores:end",
-              confirmTooltip: "",
-              cancelText: "memberCores:keep",
-              cancelTooltip: "",
-              tone: "destructive",
-              unlockPointerKey: "memberCoreEnd"
-            }).getResult()
-          }(sI, null !== (II = null === UI || void 0 === UI ? void 0 : UI.name) && void 0 !== II ? II : null, DI)) {
-          dI(!0), wI(null);
-          try {
-            const II = await GI.e.end(mI);
-            "locked" === II.outcome && wI(MI(II.lockedUntil))
-          } catch (LI) {
-            console.error("MemberCores: ending a delegation failed:", LI), wI(hI("memberCores:endFailed"))
-          } finally {
-            dI(!1)
-          }
-        }
-      };
-      return (0, JI.jsxs)("div", {
-        className: XI()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: BI
-        }),
-        children: [!BI && null !== UI && (0, JI.jsx)(TI.LinkPreserveSearch, {
-          "aria-label": UI.name,
-          to: (0, fI.u)((0, SI.D)(UI.schematicId), null === UI.urlId ? null : {
-            urlId: UI.urlId,
-            name: UI.name
-          }),
-          children: (0, JI.jsx)("div", {
-            className: "MemberCoreDelegationImage",
-            children: (0, JI.jsx)(HI.d, {
-              game: UI
-            })
-          })
-        }), !BI && null === UI && (0, JI.jsx)("div", {
-          className: "MemberCoreDelegationImage"
-        }), (0, JI.jsxs)("div", {
-          className: "MemberCoreDelegationText",
-          children: [(0, JI.jsx)("div", {
-            className: "MemberCoreDelegationName",
-            children: sI
-          }), (0, JI.jsx)("div", {
-            className: "MemberCoreDelegationGameName",
-            children: nI
-          }), (0, JI.jsx)("div", {
-            className: "MemberCoreDelegationStatus",
-            children: null === NI ? DI : `${DI} \xb7 ${NI}`
-          }), null !== CI && (0, JI.jsx)("div", {
-            className: "MemberCoreDelegationError",
-            children: CI
-          })]
-        }), (0, JI.jsxs)("div", {
-          className: "MemberCoreDelegationActions",
-          children: [OI && (0, JI.jsx)(vI.N, {
-            className: "MemberCoreDelegationButton",
-            loading: zI,
-            padDestructive: !0,
-            onClick: () => {
-              ZI()
-            },
-            children: hI("memberCores:end")
-          }), !1]
-        })]
-      })
-    }))
-  },
-  9847: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => hI,
-      i: () => zI,
-      k: () => BI
-    });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(73),
-      KI = eI(2665),
-      SI = eI(4981),
-      fI = eI(9779),
-      GI = eI(1438),
-      uI = eI(4917),
-      yI = eI(4938),
-      TI = eI(4089),
-      HI = eI(5182),
-      vI = eI(1853),
-      cI = eI(5191),
-      JI = eI(1336);
+    var kV = FV(76),
+      iV = FV(1863),
+      lV = FV(1565),
+      fV = FV(1988),
+      KV = FV(6512),
+      yV = FV(8007),
+      IV = FV(1649),
+      dV = FV(1683),
+      XV = FV(1444);
 
-    function BI(II, LI) {
-      var eI, AI, XI;
-      let aI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return null === II ? null : null !== (eI = null !== (AI = null !== (XI = II.find((II => II.cores === LI))) && void 0 !== XI ? XI : (0, fI.o)(II, aI)) && void 0 !== AI ? AI : II.at(-1)) && void 0 !== eI ? eI : null
-    }
-
-    function hI(II) {
-      var LI;
+    function MV(VV) {
       let {
-        plans: eI,
-        loadingLevels: AI = KI.y,
-        actionLabel: XI,
-        busy: fI,
-        paymentPending: TI = !1,
-        notice: hI,
-        closed: zI = !1,
-        analyticsClick: dI,
-        quiet: CI = !1,
-        startOnCores: wI = 0,
-        Xv: mI,
-        onChoose: UI
-      } = II;
+        loading: GV,
+        schematics: FV,
+        onSchematicPicked: kV,
+        selectedSchematicIdList: iV = [],
+        disableAutoExport: yV
+      } = VV;
       const {
-        t: sI
-      } = (0, GI.C)(), WI = CI ? vI.f : vI.k, [FI, lI] = (0, aI.useState)(null), nI = void 0 === mI ? FI : mI.cores, DI = BI(eI, nI, wI), OI = null === DI ? "\u2026" : (0, SI.f)(sI, DI.pkg, "short"), MI = null !== (LI = null === eI || void 0 === eI ? void 0 : eI.map((II => ({
-        cores: II.cores,
-        pkg: II.pkg
-      })))) && void 0 !== LI ? LI : AI.map((II => ({
-        cores: II,
-        pkg: null
-      })));
-      return (0, JI.jsxs)(JI.Fragment, {
-        children: [(0, JI.jsx)("div", {
-          className: "MemberCorePlans",
-          children: MI.map((II => {
-            let {
-              cores: LI,
-              pkg: AI
-            } = II;
-            return (0, JI.jsx)(pI, {
-              cores: LI,
-              pkg: AI,
-              picked: !zI && LI === (null === DI || void 0 === DI ? void 0 : DI.cores),
-              off: zI,
-              disabled: null === eI || fI || TI || zI,
-              onPick: void 0 === mI ? lI : mI.set
-            }, LI)
-          }))
-        }), (0, JI.jsx)(WI, {
-          className: "MemberCoresButton MemberCorePlanAction",
-          disabled: null === DI || TI || zI,
-          loading: fI,
+        t: IV
+      } = (0, lV.D)();
+      return (0, XV.jsxs)("div", {
+        className: "SchematicList",
+        children: [GV && (0, XV.jsx)(fV.c, {}), !GV && 0 === FV.length && (0, XV.jsx)("div", {
+          className: "NoSchematicsText",
+          children: IV("worldBuilder:noSavedSchematic")
+        }), !GV && FV.map((VV => (0, XV.jsx)(KV.f, {
+          source: {
+            type: "schematic",
+            schematic: VV
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
           onClick: () => {
-            const II = DI;
-            lI(II.cores), UI(II)
+            kV(VV)
           },
-          analyticsClick: dI,
-          children: (0, JI.jsxs)("span", {
-            className: "MemberCorePlanActionLabel",
-            children: [(0, JI.jsx)("span", {
-              children: (0, JI.jsx)(cI.c, {
-                label: XI(OI),
-                price: null === DI ? OI : (0, uI.g)(DI.pkg)
+          isSelected: iV.includes(VV.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: VV.isAutoExported && yV,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, VV.schematicId)))]
+      })
+    }
+
+    function LV(VV) {
+      let {
+        ownedSchematics: GV,
+        currentWorldSchematicId: FV,
+        onClose: iV
+      } = VV;
+      const {
+        t: fV
+      } = (0, lV.D)(), [KV, LV] = (0, kV.useState)(null);
+      return (0, XV.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === KV && (0, XV.jsxs)(XV.Fragment, {
+          children: [(0, XV.jsx)(dV.d, {
+            role: "heading",
+            "aria-level": 1,
+            children: fV("worldBuilder:schematicList")
+          }), (0, XV.jsxs)("div", {
+            className: "SchematicPopupBody",
+            children: [(0, XV.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: fV("worldBuilder:clickSchematicForOptions")
+            }), (0, XV.jsx)(IV.e, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, XV.jsx)(MV, {
+                loading: !1,
+                schematics: GV,
+                onSchematicPicked: VV => {
+                  LV(VV)
+                },
+                disableAutoExport: !1
               })
-            }), (0, JI.jsx)("span", {
-              className: "MemberCorePlanRecurring",
-              children: sI("payments:recurring")
             })]
-          })
-        }), (0, JI.jsx)(yI.d, {
-          notice: hI,
-          className: "SmallTextBold MemberCorePlansNotice"
-        }), (null === hI || void 0 === hI ? void 0 : hI.offersRestore) && (0, JI.jsx)(HI.f, {})]
-      })
-    }
-    const pI = (0, aI.memo)((function(II) {
-      let {
-        cores: LI,
-        pkg: eI,
-        picked: AI,
-        off: aI,
-        disabled: fI,
-        onPick: yI
-      } = II;
-      const {
-        t: HI
-      } = (0, GI.C)(), vI = null === eI ? null : {
-        price: (0, uI.g)(eI),
-        label: (0, SI.f)(HI, eI, "short")
-      };
-      return (0, JI.jsxs)("button", {
-        type: "button",
-        className: XI()("MemberCorePlan", {
-          Selected: AI,
-          Off: aI
-        }),
-        "aria-pressed": AI,
-        "aria-label": null === vI ? (0, KI.J)(LI) : `${(0,KI.J)(LI)}, ${vI.label}`,
-        disabled: fI,
-        onClick: () => {
-          yI(LI)
-        },
-        children: [(0, JI.jsx)(TI.e, {
-          amount: LI,
-          className: "MemberCorePlanCount"
-        }), (0, JI.jsxs)("span", {
-          className: "MemberCorePlanPrice",
-          children: [null === vI && "\u2026", null !== vI && (0, JI.jsx)(cI.c, {
-            ...vI
           })]
-        })]
-      })
-    }));
-
-    function zI(II) {
-      let {
-        retry: LI
-      } = II;
-      return (0, JI.jsx)("section", {
-        className: "MemberCoresSection",
-        children: (0, JI.jsx)(yI.h, {
-          messageKey: "memberCores:plansLoadFailed",
-          retry: LI,
-          unwrapped: !0,
-          noticeClassName: "MemberCoresError",
-          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
-        })
-      })
-    }
-  },
-  9857: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => uI
-    });
-    var AI = eI(9779),
-      XI = eI(4728),
-      aI = eI(4802),
-      KI = eI(9792),
-      SI = eI(1438),
-      fI = eI(9847),
-      GI = eI(1336);
-
-    function uI(II) {
-      let {
-        upgrading: LI,
-        quiet: eI = !1,
-        Xv: uI,
-        startOnCores: yI = 0,
-        saysWhyClosed: TI = !0
-      } = II;
-      const {
-        t: HI
-      } = (0, SI.C)(), {
-        plans: vI,
-        loadFailed: cI,
-        retry: JI,
-        purchaseUnderWay: BI,
-        subscribeHeld: hI,
-        notice: pI,
-        changePlan: zI
-      } = (0, KI.e)(aI.e), dI = null === vI ? null : (0, AI.d)(vI, LI.levels), CI = LI.subscription.actions.planChangedToday;
-      return cI ? (0, GI.jsx)(fI.i, {
-        retry: JI
-      }) : 0 === (null === dI || void 0 === dI ? void 0 : dI.length) ? null : (0, GI.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [(0, GI.jsx)("h2", {
-          className: "MemberCoresSectionTitle",
-          children: HI("memberCores:biggerPlans")
-        }), (0, GI.jsx)("div", {
-          className: "MemberCoresNote",
-          children: HI("memberCores:upgradeStartsToday")
-        }), (0, GI.jsx)(fI.e, {
-          plans: dI,
-          loadingLevels: LI.levels,
-          quiet: eI,
-          Xv: uI,
-          startOnCores: !0 === (null === dI || void 0 === dI ? void 0 : dI.some((II => II.cores >= yI))) ? yI : 0,
-          actionLabel: II => HI("payments:upgrade", {
-            price: II
-          }),
-          busy: BI,
-          paymentPending: hI,
-          notice: null !== pI && void 0 !== pI ? pI : CI && TI ? {
-            kind: "info",
-            key: XI.i
-          } : null,
-          closed: CI,
-          analyticsClick: {
-            id: "store.buy",
-            value: "memberCores_upgrade"
+        }), null !== KV && (0, XV.jsx)(yV.h, {
+          schematic: KV,
+          inSourceWorld: KV.schematicId === FV,
+          onSchematicUpdate: VV => {
+            LV(VV)
           },
-          onChoose: II => {
-            zI(LI, II, "memberCores").then((II => {
-              "failed" === (null === II || void 0 === II ? void 0 : II.kind) && II.errorKey === XI.f && LI.reload()
-            }))
+          onClose: () => {
+            LV(null), iV()
           }
         })]
       })
     }
-  },
-  9840: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI
-    });
-    var AI = eI(1438),
-      XI = eI(4089),
-      aI = eI(1336);
 
-    function KI(II) {
+    function jV(VV) {
       let {
-        mine: LI,
-        amountClassName: eI
-      } = II;
-      const {
-        t: KI
-      } = (0, AI.C)();
-      return (0, aI.jsxs)(aI.Fragment, {
-        children: [(0, aI.jsx)(XI.e, {
-          amount: LI.freeCores,
-          className: eI
-        }), KI(1 === LI.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
-          owned: String(LI.ownedCores)
-        })]
+        ownedSchematics: GV,
+        currentWorldSchematicId: FV,
+        onClose: kV
+      } = VV;
+      iV.NotificationProvider.showCustomPopup({
+        body: VV => (0, XV.jsx)(LV, {
+          ownedSchematics: GV,
+          currentWorldSchematicId: FV,
+          onClose: VV
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: kV,
+        unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  9809: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => fI
+  7988: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => MV
     });
-    var AI = eI(1438),
-      XI = eI(5008),
-      aI = eI(1336);
-    const KI = {
-        keepsUntil: "memberCores:cancelKeepsUntil",
-        endsNow: "memberCores:cancelEndsNow"
-      },
-      SI = {
-        appStore: {
-          manage: "memberCores:changeOrCancelInStore"
-        },
-        googlePlay: {
-          renewingNote: "memberCores:newPlanAfterCancel"
-        }
-      };
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(1897),
+      fV = FV(1988),
+      KV = FV(5241),
+      yV = FV(862),
+      IV = FV(5179),
+      dV = FV(6555),
+      XV = FV(1444);
 
-    function fI(II) {
+    function MV(VV) {
       let {
-        management: LI,
-        backsMemberships: eI
-      } = II;
-      const {
-        t: fI
-      } = (0, AI.C)();
-      return (0, aI.jsx)(XI.h, {
-        management: LI,
-        name: fI("memberCores:planName"),
-        cancelSubtitleKeys: eI ? KI : void 0,
-        storePageKeys: SI
-      })
-    }
-  },
-  9835: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => XI
-    });
-    var AI = eI(1438);
-
-    function XI(II, LI, eI) {
-      return (0, AI.c)(II, LI, function(II) {
-        return 6e4 * Math.ceil(II / 6e4)
-      }(eI), {
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  7784: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => TI
-    });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(1771),
-      KI = eI(1864),
-      SI = eI(5083),
-      fI = eI(813),
-      GI = eI(5043),
-      uI = eI(6367),
-      yI = eI(1336);
-
-    function TI(II) {
-      let {
-        game: LI
-      } = II;
-      const eI = (0, fI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        AI = (0, GI.e)(LI, eI),
-        TI = (0, SI.c)(AI),
-        HI = void 0 !== TI.blurhash;
-      return (0, yI.jsxs)("div", {
+        game: GV
+      } = VV;
+      const FV = (0, yV.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kV = (0, IV.h)(GV, FV),
+        MV = (0, KV.g)(kV),
+        LV = void 0 !== MV.blurhash;
+      return (0, XV.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [TI.isLoading && !HI && (0, yI.jsx)(KI.e, {
+        children: [MV.isLoading && !LV && (0, XV.jsx)(fV.c, {
           loaderType: "Secondary"
-        }), !TI.failed && (null !== TI.src || HI) && (0, yI.jsx)("div", {
-          className: XI()("SchematicImage", uI.j, {
-            SchematicImageFadeIn: TI.fadeIn && !HI
+        }), !MV.failed && (null !== MV.src || LV) && (0, XV.jsx)("div", {
+          className: iV()("SchematicImage", dV.h, {
+            SchematicImageFadeIn: MV.fadeIn && !LV
           }),
-          style: (0, uI.h)(TI),
-          children: (0, yI.jsx)(uI.d, {
-            image: TI
+          style: (0, dV.g)(MV),
+          children: (0, XV.jsx)(dV.d, {
+            image: MV
           })
-        }), TI.failed && (0, yI.jsx)("div", {
+        }), MV.failed && (0, XV.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, yI.jsx)(aI.d, {
+          children: (0, XV.jsx)(lV.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  9815: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => JI
+  8111: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => eV
     });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(73),
-      KI = eI(2665),
-      SI = eI(733),
-      fI = eI(1957),
-      GI = eI(1887),
-      uI = eI(1438),
-      yI = eI(4089),
-      TI = eI(1921),
-      HI = eI(7784),
-      vI = eI(1336);
-    const cI = (0, aI.memo)((function(II) {
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(8070),
+      KV = FV(1988),
+      yV = FV(1565),
+      IV = FV(6152),
+      dV = FV(6328),
+      XV = FV(1897),
+      MV = FV(6159),
+      LV = FV(8115),
+      jV = FV(8133),
+      RV = FV(1444);
+
+    function eV(VV) {
       let {
-        entry: {
-          game: LI,
-          fewestCores: eI
-        },
-        lit: AI,
-        analyticsValue: aI,
-        onClick: cI
-      } = II;
+        folderName: GV,
+        onTexturePackUpdated: iV,
+        disabled: eV = !1,
+        maxFileSizeMb: gV,
+        packOwner: YV
+      } = VV;
       const {
-        t: JI
-      } = (0, uI.C)(), {
-        schematicId: BI,
-        name: hI
-      } = LI, pI = JI("memberCores:gameFrom", {
-        cores: (0, KI.J)(eI)
+        t: wV
+      } = (0, yV.D)(), [oV, OV] = (0, kV.useState)(!1), [tV, qV] = (0, kV.useState)(null), [AV, TV] = (0, kV.useState)([]), cV = (0, kV.useRef)(null);
+      async function pV(VV) {
+        OV(!0), TV([]), cV.current = null;
+        try {
+          const {
+            texturePackJson: GV,
+            warnings: kV
+          } = await (0, IV.l)(VV);
+          if ("customGame" === YV && (0, dV.l)(GV)) return void qV(wV(dV.c));
+          if (void 0 !== gV) {
+            const VV = JSON.stringify(GV).length / 1048576;
+            if (VV > gV) return void qV(wV("customTexturePack:packTooBig", {
+              size: VV.toFixed(1),
+              max: gV
+            }))
+          }
+          qV(null);
+          const lV = kV.map((VV => {
+            let {
+              translationKey: GV,
+              params: FV
+            } = VV;
+            return (0, LV.f)(wV, GV, FV)
+          }));
+          TV(lV), iV(GV), cV.current = GV,
+            function(VV, GV) {
+              const kV = VV.modelOverrides;
+              kV && FV.e(297).then((() => FV(39537))).then((FV => {
+                let {
+                  packDisplayName: iV,
+                  refusedPackModels: lV,
+                  packModelSummary: fV
+                } = FV;
+                const KV = iV(VV.metaData),
+                  yV = fV(KV, lV(KV, kV, !1));
+                yV && GV(yV)
+              })).catch((VV => {
+                console.error("Checking the texture pack's models failed:", VV)
+              }))
+            }(GV, (VV => {
+              cV.current === GV && TV([...lV, VV])
+            }))
+        } catch (GV) {
+          if (GV instanceof MV.b) {
+            const VV = "customTexturePack:invalidPack" !== GV.translationKey || (0, jV.c)() ? GV.translationKey : "customTexturePack:invalidPackZip";
+            qV((0, LV.f)(wV, VV, GV.params))
+          } else console.error("Couldn't read the texture pack", GV), qV(wV("customTexturePack:errorTitle"))
+        } finally {
+          OV(!1)
+        }
+      }
+      const {
+        getRootProps: aV,
+        getInputProps: BV,
+        isDragActive: mV,
+        open: DV
+      } = (0, fV.c)({
+        onDrop: pV,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: eV
       });
-      return (0, vI.jsx)("li", {
-        className: XI()("MemberCoresGameTile", {
-          MemberCoresGameTileLit: AI
-        }),
-        children: (0, vI.jsxs)(TI.LinkPreserveSearch, {
-          className: "MemberCoresGameTileLink",
-          to: (0, fI.u)((0, SI.D)(BI), LI),
-          showPress: !0,
-          title: hI,
-          ...(0, GI.getAnalyticsClickAttributes)({
-            id: "store.member_cores",
-            value: aI
+      return (0, RV.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, RV.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [wV("settingsMenu:customTextureWarning"), ".", (0, RV.jsx)("br", {}), wV("settingsMenu:viewDocumentation"), ":", " ", (0, RV.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
+          })]
+        }), tV && (0, RV.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [wV("general:error"), ": ", tV]
+        }), AV.length > 0 && (0, RV.jsxs)("div", {
+          className: "CustomTexturePackWarnings",
+          children: [(0, RV.jsx)("div", {
+            children: wV("customTexturePack:loadedWithSkips")
+          }), AV.map((VV => (0, RV.jsx)("div", {
+            children: VV
+          }, VV)))]
+        }), (0, RV.jsxs)("div", {
+          ...aV({
+            className: lV()("CustomTextureFolderUpload", {
+              ActiveDrag: mV,
+              Disabled: eV
+            })
           }),
-          onClick: cI,
-          children: [(0, vI.jsxs)("span", {
-            className: "MemberCoresGameTileImage",
-            children: [(0, vI.jsx)(HI.d, {
-              game: LI
-            }), (0, vI.jsx)("span", {
-              className: "MemberCoresGameTileCores",
-              "aria-hidden": !0,
-              children: (0, vI.jsx)(yI.e, {
-                amount: eI
+          children: [(0, RV.jsx)("input", {
+            ...BV({
+              webkitdirectory: "true"
+            })
+          }), oV && (0, RV.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, RV.jsx)(KV.c, {})
+          }), !oV && !mV && GV && (0, RV.jsxs)(RV.Fragment, {
+            children: [(0, RV.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, RV.jsx)(XV.e, {
+                name: "folder-image"
               })
+            }), (0, RV.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: GV
             })]
-          }), (0, vI.jsx)("span", {
-            className: "MemberCoresGameTileName",
-            children: hI
-          }), (0, vI.jsx)("span", {
-            className: "VisuallyHidden",
-            children: pI
+          }), !oV && (mV || !GV) && (0, RV.jsxs)(RV.Fragment, {
+            children: [(0, RV.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, RV.jsx)(XV.e, {
+                name: "up-from-bracket"
+              })
+            }), (0, RV.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: wV((0, jV.c)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !oV && (0, RV.jsx)(jV.b, {
+            disabled: eV,
+            openFolderPicker: DV,
+            onFiles: VV => {
+              pV(VV)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  8133: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      c: () => IV
+    });
+    var kV = FV(76),
+      iV = FV(1979),
+      lV = FV(1565),
+      fV = FV(116),
+      KV = FV(6088),
+      yV = FV(1444);
+
+    function IV() {
+      return !(0, fV.isMobile)()
+    }
+
+    function dV(VV) {
+      let {
+        disabled: GV,
+        openFolderPicker: FV,
+        onFiles: fV
+      } = VV;
+      const {
+        t: dV
+      } = (0, lV.D)(), XV = (0, kV.useRef)(null);
+      return (0, yV.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, yV.jsx)("input", {
+          ref: XV,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(VV) {
+            const GV = Array.from(VV.target.files);
+            VV.target.value = "", fV(GV)
+          }
+        }), IV() && (0, yV.jsx)(iV.d, {
+          disabled: GV,
+          onClick: FV,
+          children: dV("general:chooseFolder")
+        }), (0, yV.jsx)(iV.d, {
+          disabled: GV,
+          onClick: () => {
+            (0, KV.d)(XV.current)
+          },
+          children: dV("general:chooseZip")
+        })]
+      })
+    }
+  },
+  8107: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => RV,
+      d: () => eV
+    });
+    var kV = FV(6152),
+      iV = FV(3054),
+      lV = FV(76),
+      fV = FV(1414),
+      KV = FV.n(fV),
+      yV = FV(1649),
+      IV = FV(1988),
+      dV = FV(6143),
+      XV = FV(1863),
+      MV = FV(8111),
+      LV = FV(8140),
+      jV = FV(1444);
+
+    function RV() {
+      var VV;
+      const [, GV] = (0, lV.useReducer)((VV => VV + 1), 0);
+
+      function FV(VV) {
+        dV.e.setFromJson(VV, "player");
+        const FV = dV.e.saveTexturePack(),
+          kV = dV.e.toJson();
+        FV.then((VV => {
+          VV && (0, LV.d)(kV)
+        })), GV()
+      }
+      async function fV(VV) {
+        if (dV.e.getId() !== VV.metaData.id) {
+          if (dV.e.getId() === iV.r.CUSTOM && dV.e.getFromFolderName()) {
+            const VV = XV.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              tone: "destructive",
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await VV.getResult()) return
+          }
+          FV(VV)
+        }
+      }
+      const KV = kV.e,
+        yV = [KV, ...Object.values(iV.r).filter((VV => VV !== KV))];
+      return (0, jV.jsx)(jV.Fragment, {
+        children: (0, jV.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, jV.jsx)("div", {
+            className: "TexturePackList",
+            children: yV.map((VV => (0, jV.jsx)(eV, {
+              id: VV,
+              isSelected: VV === dV.e.getId(),
+              setSelected: fV
+            }, VV)))
+          }), dV.e.getId() === iV.r.CUSTOM && (0, jV.jsx)(MV.c, {
+            folderName: null !== (VV = dV.e.getFromFolderName()) && void 0 !== VV ? VV : null,
+            onTexturePackUpdated: function(VV) {
+              FV(VV)
+            },
+            packOwner: "player"
           })]
         })
       })
-    }));
+    }
 
-    function JI(II) {
+    function eV(VV) {
       let {
-        games: LI,
-        layout: eI,
-        joinable: AI,
-        analyticsValue: aI,
-        onClick: KI
-      } = II;
-      return (0, vI.jsx)("ul", {
-        className: XI()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === eI,
-          MemberCoresGameTilesFew: "card" === eI && LI.length <= 3
-        }),
-        children: LI.map((II => {
-          var LI;
-          return (0, vI.jsx)(cI, {
-            entry: II,
-            lit: null !== (LI = null === AI || void 0 === AI ? void 0 : AI(II)) && void 0 !== LI && LI,
-            analyticsValue: aI,
-            onClick: KI
-          }, II.game.schematicId)
+        id: GV,
+        isSelected: FV,
+        setSelected: fV,
+        disabled: dV = !1
+      } = VV;
+      const [XV, MV] = (0, lV.useState)(!0), [LV, RV] = (0, lV.useState)(""), [eV, gV] = (0, lV.useState)(""), [YV, wV] = (0, lV.useState)(""), oV = (0, lV.useRef)({});
+      return (0, lV.useEffect)((() => {
+        (0, kV.j)(GV).then((VV => {
+          var GV;
+          VV && (oV.current = VV, MV(!1), RV(oV.current.metaData.name), gV(oV.current.metaData.author), wV(null !== (GV = oV.current.metaData.previewImage) && void 0 !== GV ? GV : ""))
+        })).catch((VV => {
+          console.warn(`Failed to fetch texture pack ${GV}`, VV)
         }))
+      }), [GV]), (0, jV.jsxs)(yV.e, {
+        level: 3,
+        "data-pad-focusable": !0,
+        "aria-disabled": dV || void 0,
+        className: KV()("TexturePack", {
+          Selected: FV,
+          Custom: GV === iV.r.CUSTOM,
+          Disabled: dV
+        }),
+        onClick: () => {
+          XV || dV || fV(oV.current)
+        },
+        children: [(0, jV.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: YV ? `url(${YV})` : void 0
+          }
+        }), XV && (0, jV.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, jV.jsx)(IV.c, {})
+        }), !XV && LV && (0, jV.jsx)("div", {
+          className: "TexturePackName",
+          children: LV
+        }), !XV && eV && (0, jV.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: eV
+        })]
       })
     }
   },
-  9826: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => vI,
-      f: () => BI,
-      i: () => JI
+  8115: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      d: () => fV,
+      f: () => lV
     });
-    var AI = eI(73),
-      XI = eI(2665),
-      aI = eI(2629),
-      KI = eI(9772),
-      SI = eI(9779),
-      fI = eI(4638),
-      GI = eI(1905),
-      uI = eI(1374),
-      yI = eI(2660);
+    var kV = FV(8120);
+    const iV = [VV => VV.strict ? "strict" : "nonStrict", VV => VV.program];
 
-    function TI(II, LI) {
-      var eI;
-      const AI = null !== (eI = II.settledGames) && void 0 !== eI ? eI : null;
-      if (null === AI) return null;
-      if (!LI) return II.gamesOnly ??= {
-        games: AI,
-        plans: []
-      }, II.gamesOnly;
-      const XI = II.settledPlans;
-      return void 0 === XI ? null : (II.withPlans ??= {
-        games: AI,
-        plans: XI
-      }, II.withPlans)
-    }
-    const HI = new class {
-      constructor(II, LI) {
-        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = II, this.fetchPlans = LI, this.now = eI, this.current = null
-      }
-      peek(II) {
-        const LI = this.fresh();
-        return null === LI ? null : TI(LI, II)
-      }
-      async load(II) {
-        var LI;
-        const eI = null !== (LI = this.fresh()) && void 0 !== LI ? LI : this.start();
-        return II && (eI.plans ??= this.fetchPlans().then((II => (eI.settledPlans = II, II)))), await Promise.all([eI.games, II ? eI.plans : null]), TI(eI, II)
-      }
-      fresh() {
-        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
-      }
-      start() {
-        const II = {
-          staleAt: this.now() + yI.e,
-          games: this.fetchGames().then((LI => {
-            let {
-              games: eI
-            } = LI;
-            return II.settledGames = eI, eI
-          }), (LI => (console.error("MemberCores: loading the games to spend MemberCores in failed:", LI), II.settledGames = null, II.staleAt = this.now() + 6e4, null)))
-        };
-        return this.current = II, II
-      }
-    }((async () => await GI.b.makeSocialApiRequest("/social/membercore-games", await uI.userContextManager.getCurrentUserContext(), {}, {
-      retries: 1,
-      minTimeout: 3e3
-    })), (async () => (0, SI.f)(await (0, fI.k)(XI.Q))));
-
-    function vI() {
-      if (!(0, aI.memberCorePlansSold)()) return;
-      HI.load(!0);
-      const {
-        data: II,
-        failed: LI
-      } = KI.e.getState();
-      null !== II || LI || KI.e.refreshUnlessFetching()
+    function lV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kV = {};
+      for (const iV in FV) kV[iV] = `\0${iV}\0`;
+      return VV(GV, kV).replace(/\0(\w+)\0/g, ((VV, GV) => FV[GV]))
     }
 
-    function cI(II, LI) {
-      const [eI, XI] = (0, AI.useState)((() => II ? HI.peek(LI) : null));
-      return (0, AI.useEffect)((() => {
-        if (!II) return;
-        let eI = !1;
-        return HI.load(LI).then((II => {
-          eI || XI(II)
-        })), () => {
-          eI = !0
-        }
-      }), [II, LI]), II ? eI : null
+    function fV(VV) {
+      return null === VV.file ? null : VV.line > 0 ? `${VV.file}:${VV.line}` : VV.file
     }
 
-    function JI() {
-      let II = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const LI = (0, aI.useMemberCorePlansSold)(),
-        eI = cI(II && LI, !0);
-      return (0, AI.useMemo)((() => null === eI ? null : function(II, LI) {
-        const [eI] = LI;
-        return void 0 === eI ? null : {
-          games: II,
-          levels: LI.map((II => {
-            let {
-              cores: LI
-            } = II;
-            return LI
-          })),
-          smallestPlan: eI.pkg
-        }
-      }(eI.games, eI.plans)), [eI])
+    function KV(VV) {
+      const GV = new Map(VV.map((VV => [yV(VV).join("."), VV])));
+      if (0 === GV.size) return [];
+      const FV = dV([...GV.values()]);
+      return 0 === FV[0].length ? [] : FV
     }
 
-    function BI() {
-      var II, LI;
-      return null !== (II = null === (LI = cI(!0, !1)) || void 0 === LI ? void 0 : LI.games) && void 0 !== II ? II : null
+    function yV(VV) {
+      return iV.map((GV => GV(VV)))
+    }
+    const IV = iV.map((VV => new Set(kV.f.map(VV)).size));
+
+    function dV(VV) {
+      const GV = iV.map((GV => new Set(VV.map(GV)))),
+        FV = GV.reduce(((VV, GV) => VV * GV.size), 1),
+        kV = GV.every(((VV, GV) => 1 === VV.size || VV.size === IV[GV]));
+      if (FV === VV.length && kV) return [iV.filter(((VV, FV) => 1 === GV[FV].size)).map((GV => GV(VV[0])))];
+      let lV = null;
+      for (let fV = 0; fV < iV.length; fV++) {
+        if (1 === GV[fV].size) continue;
+        const FV = XV(VV, iV[fV]).flatMap(dV);
+        (null === lV || FV.length < lV.length) && (lV = FV)
+      }
+      return lV
+    }
+
+    function XV(VV, GV) {
+      const FV = new Map;
+      for (const iV of VV) {
+        var kV;
+        const VV = GV(iV);
+        FV.set(VV, [...null !== (kV = FV.get(VV)) && void 0 !== kV ? kV : [], iV])
+      }
+      return [...FV.values()]
     }
   },
-  9772: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => uI,
-      f: () => TI,
-      h: () => yI
+  54809: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      runClientGameMessage: () => ZV
     });
-    var AI = eI(73),
-      XI = eI(4563),
-      aI = eI(1905),
-      KI = eI(2102),
-      SI = eI(1367),
-      fI = eI(1374);
-    class GI extends XI.e {
-      constructor() {
-        super("MemberCore delegations", ((II, LI) => aI.b.makeSocialApiRequest("/social/membercores/mine", II, {}, {
-          retries: LI ? 0 : 1,
-          minTimeout: 3e3
-        })))
-      }
-      refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(KI.d, "memberships")
-      }
-      async end(II) {
-        const LI = {
-            delegationId: II
+    var kV = FV(3408),
+      iV = FV(167),
+      lV = FV(3447),
+      fV = FV(1837),
+      KV = FV(38867),
+      yV = FV(8070),
+      IV = FV(1414),
+      dV = FV.n(IV),
+      XV = FV(76),
+      MV = FV(1863),
+      LV = FV(1979),
+      jV = FV(169),
+      RV = FV(1565),
+      eV = FV(1897),
+      gV = FV(1649),
+      YV = FV(1683),
+      wV = FV(1444);
+
+    function oV(VV) {
+      let {
+        onFilePicked: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, RV.D)(), [kV, iV] = (0, XV.useState)(null), {
+        getRootProps: lV,
+        getInputProps: fV,
+        isDragActive: KV
+      } = (0, yV.c)({
+        onDrop: VV => {
+          VV.length > 0 && iV(VV[0])
+        },
+        useFsAccessApi: !1
+      }), IV = kV && kV.size > 1024 * jV.zc;
+      return (0, wV.jsxs)("div", {
+        className: "SchematicUploadContainer",
+        children: [(0, wV.jsxs)("div", {
+          ...lV({
+            className: dV()("SchematicUpload", {
+              ActiveDrag: KV
+            })
+          }),
+          children: [(0, wV.jsx)("input", {
+            ...fV({
+              accept: ".bloxdschem"
+            })
+          }), !KV && kV ? (0, wV.jsxs)(wV.Fragment, {
+            children: [(0, wV.jsx)("div", {
+              className: dV()("SchematicUploadIcon", "Active", {
+                TooBig: IV
+              }),
+              children: (0, wV.jsx)(eV.e, {
+                name: "file-lines"
+              })
+            }), (0, wV.jsx)("div", {
+              className: "SchematicUploadInstructions Active",
+              children: kV.name
+            })]
+          }) : (0, wV.jsxs)(wV.Fragment, {
+            children: [(0, wV.jsx)("div", {
+              className: "SchematicUploadIcon",
+              children: (0, wV.jsx)(eV.e, {
+                name: "up-from-bracket"
+              })
+            }), (0, wV.jsx)("div", {
+              className: "SchematicUploadInstructions",
+              children: FV("worldBuilder:dragAFileHere")
+            })]
+          })]
+        }), (0, wV.jsx)(LV.h, {
+          disabled: IV || !kV,
+          className: "SchematicUploadButton",
+          onClick: () => {
+            !IV && kV && GV(kV)
           },
-          eI = await this.send("/social/membercores/end", LI);
-        return "ended" === eI.outcome && this.refresh(), eI
-      }
-      async endLockNow(II) {
-        const LI = {
-          delegationId: II
-        };
-        await this.send("/social/membercores/end-lock-now", LI), this.refresh()
-      }
-      async send(II, LI) {
-        return await aI.b.makeSocialApiRequest(II, await fI.userContextManager.getCurrentUserContext(), LI, {
-          retries: 0,
-          minTimeout: 3e3
-        })
-      }
+          children: IV ? FV("worldBuilder:fileTooBig", {
+            maxSizeKb: jV.zc
+          }) : FV("worldBuilder:upload")
+        })]
+      })
     }
-    const uI = new GI;
 
-    function yI() {
+    function OV(VV) {
+      let {
+        ownedSchematics: GV,
+        onClose: FV,
+        onChosenPreset: kV,
+        onChosenFile: iV
+      } = VV;
       const {
-        userContext: II
-      } = (0, SI.d)();
-      (0, AI.useEffect)((() => uI.refetchWhileShown()), []);
-      const LI = (0, XI.i)(uI, !0);
-      return LI.accountId === II.whamm ? LI : {
-        ...LI,
-        data: null
-      }
-    }
-
-    function TI(II, LI) {
-      return null !== II && 0 === II.ownedCores && LI.loaded && null === LI.subscription
-    }
-  },
-  9779: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => fI,
-      d: () => GI,
-      f: () => KI,
-      h: () => uI,
-      l: () => SI,
-      o: () => aI
-    });
-    var AI = eI(2665),
-      XI = eI(9787);
-
-    function aI(II, LI) {
-      var eI;
-      return null !== (eI = II.find((II => II.cores >= LI))) && void 0 !== eI ? eI : null
-    }
-
-    function KI(II) {
-      return II.flatMap((II => {
-        const LI = (0, AI.M)(II.productId);
-        return null === LI ? (console.warn(`Billing: the MemberCores placement sells ${II.productId}, which is no MemberCore plan`), []) : [{
-          cores: LI,
-          pkg: II
-        }]
-      })).sort(((II, LI) => II.cores - LI.cores))
-    }
-    const SI = {
-      entitlementId: AI.F,
-      placementId: AI.Q
-    };
-
-    function fI(II) {
-      return II.flatMap((II => {
-        const LI = (0, AI.M)(II);
-        return null === LI ? (console.warn(`Billing: a MemberCore subscription can change to ${II}, which is no MemberCore plan`), []) : [LI]
-      }))
-    }
-
-    function GI(II, LI) {
-      return II.filter((II => LI.includes(II.cores)))
-    }
-
-    function uI(II, LI, eI) {
-      if (null === II) return new Map;
-      let AI = [];
-      return II.date.renews ? null !== LI && (AI = (0, XI.c)(eI, LI)) : AI = eI, new Map(AI.map((LI => {
-        let {
-          delegationId: eI
-        } = LI;
-        return [eI, II.date.at]
-      })))
-    }
-  },
-  9792: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => cI,
-      g: () => HI,
-      j: () => TI
-    });
-    var AI = eI(73),
-      XI = eI(2665),
-      aI = eI(4973),
-      KI = eI(2629),
-      SI = eI(9772),
-      fI = eI(9779),
-      GI = eI(5178);
-
-    function uI(II) {
-      return null !== II && II.info.store === (0, KI.getBillingStore)()
-    }
-
-    function yI(II) {
-      return (0, AI.useMemo)((() => null === II ? [] : (0, fI.c)(II)), [II])
-    }
-
-    function TI(II) {
-      let {
-        subscription: LI,
-        reload: eI
-      } = II;
-      const AI = yI(uI(LI) ? LI.actions.changeTo : null);
-      return KI.memberCoreUpgradesOffered && null !== LI && 0 !== AI.length ? {
-        subscription: LI,
-        levels: AI,
-        reload: eI
-      } : null
-    }
-
-    function HI(II) {
-      let {
-        subscription: LI
-      } = II;
-      const eI = uI(LI),
-        AI = yI(eI ? LI.actions.changeAtRenewalTo : null),
-        aI = eI ? LI.info.pendingProductId : null,
-        KI = null === aI ? null : (0, XI.M)(aI);
-      return null === LI || 0 === AI.length && null === KI ? null : {
-        subscription: LI,
-        levels: AI,
-        movingTo: KI
-      }
-    }
-    const vI = {
-      placementId: XI.Q,
-      plan: {
-        item: XI.Q
-      },
-      loadPreview: null
-    };
-
-    function cI(II) {
-      let {
-        inPopup: LI = !1
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const eI = (0, KI.useMemberCorePlansSold)(),
-        {
-          offer: uI,
-          purchaseUnderWay: yI,
-          notice: TI,
-          subscribeHeld: HI,
-          mountedRef: cI,
-          checkOut: JI,
-          retry: BI
-        } = (0, GI.k)(vI, II),
-        [hI, pI] = (0, AI.useState)(!1);
-      let zI = null;
-      return eI && "unavailable" !== (null === uI || void 0 === uI ? void 0 : uI.kind) ? "loaded" === (null === uI || void 0 === uI ? void 0 : uI.kind) && (zI = (0, fI.f)(uI.packages)) : zI = [], {
-        plans: zI,
-        loadFailed: eI && "loadFailed" === (null === uI || void 0 === uI ? void 0 : uI.kind),
-        retry: BI,
-        purchaseUnderWay: yI || hI,
-        subscribeHeld: HI,
-        notice: TI,
-        subscribePlan: async function(II, eI) {
-          if ((0, aI.c)() && !LI) {
-            pI(!0);
-            const LI = await (0, aI.g)((0, XI.J)(II.cores), II.pkg);
-            if (!cI.current) return null;
-            if (pI(!1), !LI) return null
-          }
-          const AI = await JI(II.pkg, eI);
-          return "completed" === (null === AI || void 0 === AI ? void 0 : AI.kind) && SI.e.refresh(), AI
-        },
-        changePlan: async function(II, LI, eI) {
-          const AI = await JI(LI.pkg, eI, II.subscription.key);
-          return "completed" === (null === AI || void 0 === AI ? void 0 : AI.kind) && (SI.e.refresh(), cI.current && II.reload()), AI
-        }
-      }
-    }
-  },
-  9801: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => BI,
-      g: () => hI
-    });
-    var AI = eI(73),
-      XI = eI(4654),
-      aI = eI(4648),
-      KI = eI(162),
-      SI = eI(1367),
-      fI = eI(2102),
-      GI = eI(2629),
-      uI = eI(4713),
-      yI = eI(5e3),
-      TI = eI(5003),
-      HI = eI(4987),
-      vI = eI(4638),
-      cI = eI(4640);
-
-    function JI(II, LI) {
-      let {
-        customerInfo: eI
-      } = II;
-      const AI = (0, KI.b)(eI.entitlements, LI);
-      if (void 0 !== AI) return Object.entries(eI.subscriptions).find((II => {
-        let [, LI] = II;
-        return LI.productId === AI.productId && LI.store === AI.store && !(0, XI.n)(LI.status)
-      }))
-    }
-
-    function BI(II) {
-      var LI;
-      return null !== (LI = II.pendingProductId) && void 0 !== LI ? LI : II.productId
-    }
-
-    function hI(II, LI) {
-      var eI;
-      const {
-        userContext: XI
-      } = (0, SI.d)(), hI = (0, GI.usePurchasesAllowed)(), pI = LI && hI, zI = null !== (eI = null === II || void 0 === II ? void 0 : II.placementId) && void 0 !== eI ? eI : null, dI = (0, AI.useRef)(II);
-      dI.current = II;
-      const [CI, wI] = (0, AI.useState)(null), [mI, UI] = (0, AI.useState)(!1), [sI, WI] = (0, AI.useState)(!1), [FI, lI] = (0, AI.useState)(null), [nI, DI] = (0, AI.useState)(0);
-      (0, AI.useEffect)((() => {
-        if (!pI) return;
-        let II = !1;
-        const LI = () => {
-          (async function(II) {
-            var LI, eI;
-            const [AI, XI] = await Promise.all([(0, cI.getBillingClient)().getSubscriptions(), null === II ? [] : (0, vI.k)(II.placementId)]), aI = void 0 === (null === II || void 0 === II ? void 0 : II.renewalPlacementIdOf) ? void 0 : JI(AI, II.entitlementId), KI = void 0 === aI ? null : null !== (LI = null === II || void 0 === II || null === (eI = II.renewalPlacementIdOf) || void 0 === eI ? void 0 : eI.call(II, BI(aI[1]))) && void 0 !== LI ? LI : null;
-            return [AI, null === KI ? XI : await (0, vI.k)(KI)]
-          })(dI.current).then((LI => {
-            let [eI, AI] = LI;
-            II || (wI({
-              for: XI,
-              answer: eI,
-              packages: AI
-            }), UI(!1))
-          }), (LI => {
-            console.error("Billing: loading the player's subscriptions failed:", LI), II || UI(!0)
-          }))
-        };
-        LI();
-        const eI = fI.d.addRefetchListener("billing", LI);
-        return () => {
-          II = !0, eI()
-        }
-      }), [pI, XI, zI, nI]);
-      const OI = pI && null !== II && null !== CI && CI.for === XI,
-        MI = OI ? function(II, LI, eI, AI) {
-          var XI, SI;
-          const fI = (0, HI.b)(II.customerInfo, LI, AI),
-            uI = null === fI ? void 0 : JI(II, LI);
-          if (null === fI || void 0 === uI) return null;
-          const [TI, vI] = uI, cI = (0, GI.getBillingStore)(), hI = (0, GI.getBillingSurface)(), pI = BI(vI), zI = vI.store === cI && null !== (XI = eI.find((II => II.productId === pI))) && void 0 !== XI ? XI : null;
-          return {
-            key: TI,
-            info: vI,
-            actions: (0, yI.i)(null !== (SI = (0, KI.b)(II.actions, TI)) && void 0 !== SI ? SI : aI.p, vI, hI),
-            date: fI,
-            pkg: zI,
-            storePage: (0, yI.f)(vI, hI)
-          }
-        }(CI.answer, II.entitlementId, CI.packages, Date.now()) : null;
-      const NI = pI && null !== II && mI;
-      return {
-        subscription: MI,
-        loaded: OI,
-        loading: pI && null !== II && !OI && !NI,
-        loadFailed: NI,
-        busy: sI,
-        errorKey: FI,
-        change: async function(II, LI) {
-          if (null === MI || sI || (0, TI.d)(XI)) return !1;
-          if (void 0 !== LI && !await LI()) return !1;
-          WI(!0), lI(null);
-          try {
-            const LI = await
-            function(II, LI) {
-              const eI = (0, cI.getBillingClient)();
-              switch (LI) {
-                case "cancel":
-                  return eI.cancelSubscription(II);
-                case "resume":
-                  return eI.resumeSubscription(II);
-                default:
-                  return eI.changeSubscriptionAtRenewal(II, LI.changeAtRenewalTo)
+        t: lV
+      } = (0, RV.D)();
+      return (0, wV.jsxs)(wV.Fragment, {
+        children: [(0, wV.jsx)(YV.d, {
+          role: "heading",
+          "aria-level": 1,
+          children: lV("worldBuilder:loadSchematic")
+        }), (0, wV.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: [(0, wV.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: lV("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, wV.jsx)(gV.e, {
+            level: 2,
+            className: "SchematicPopupSchematicListContainer",
+            children: (0, wV.jsx)(KV.d, {
+              schematics: GV,
+              onSchematicPicked: VV => {
+                kV(VV.schematicId), FV()
+              },
+              loading: !1,
+              disableAutoExport: !0
+            })
+          }), (0, wV.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: lV("worldBuilder:uploadNewSchematic")
+          }), (0, wV.jsx)(oV, {
+            onFilePicked: async VV => {
+              try {
+                await iV(VV)
+              } catch (GV) {
+                console.warn("Schematic upload failed", GV)
+              } finally {
+                FV()
               }
-            }(MI.key, II);
-            return wI((II => null === II ? null : {
-              ...II,
-              for: XI,
-              answer: LI
-            })), (0, uI.h)(), !1
-          } catch (eI) {
-            return (0, TI.i)(eI, lI), !0
-          } finally {
-            WI(!1)
-          }
-        },
-        openManagePage: async function() {
-          if (null !== MI && !sI && !(0, TI.d)(XI)) {
-            WI(!0), lI(null);
-            try {
-              await (0, TI.g)(MI.key)
-            } catch (II) {
-              (0, TI.i)(II, lI)
-            } finally {
-              WI(!1)
             }
+          })]
+        })]
+      })
+    }
+    var tV = FV(8007),
+      qV = FV(2351),
+      AV = FV(6816),
+      TV = FV(786);
+
+    function cV(VV) {
+      var GV;
+      let {
+        ownedSchematics: FV,
+        onClose: kV,
+        onChosenEdit: iV,
+        onChosenNew: lV,
+        onChosenDownload: fV
+      } = VV;
+      const {
+        t: yV
+      } = (0, RV.D)(), [IV, dV] = (0, XV.useState)("choose"), [MV, jV] = (0, XV.useState)(null), [eV, oV] = (0, XV.useState)(null);
+      return (0, wV.jsxs)(wV.Fragment, {
+        children: [(0, wV.jsx)(YV.d, {
+          role: "heading",
+          "aria-level": 1,
+          children: yV("worldBuilder:saveSchematic")
+        }), (0, wV.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: ["choose" === IV && (0, wV.jsxs)(wV.Fragment, {
+            children: [(0, wV.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: yV("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, wV.jsx)(gV.e, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, wV.jsx)(KV.d, {
+                schematics: FV,
+                onSchematicPicked: VV => {
+                  jV(VV.schematicId), oV("existing"), dV("save")
+                },
+                loading: !1,
+                disableAutoExport: !1
+              })
+            }), (0, wV.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: yV("general:otherOptions")
+            }), (0, wV.jsxs)("div", {
+              className: "OtherOptions",
+              children: [(0, wV.jsx)(LV.h, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  oV("new"), dV("save")
+                },
+                children: yV("worldBuilder:saveAsNewSchematic")
+              }), (0, wV.jsx)(LV.d, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  oV("file"), dV("save")
+                },
+                children: yV("worldBuilder:downloadSchematic")
+              })]
+            })]
+          }), "choose" !== IV && (0, wV.jsx)(pV, {
+            type: eV,
+            ownedSchematics: FV,
+            onSubmit: (VV, GV, FV) => {
+              "file" === eV ? fV(GV, VV) : "new" === eV ? lV(GV, FV, VV) : iV(MV, GV, FV, VV), kV()
+            },
+            onBack: () => {
+              dV("choose")
+            },
+            prepopName: "existing" === eV ? null === (GV = FV.find((VV => VV.schematicId === MV))) || void 0 === GV ? void 0 : GV.name : null
+          })]
+        })]
+      })
+    }
+
+    function pV(VV) {
+      let {
+        type: GV,
+        prepopName: FV,
+        ownedSchematics: kV,
+        onSubmit: iV,
+        onBack: lV
+      } = VV;
+      const {
+        t: fV
+      } = (0, RV.D)(), [KV, yV] = (0, XV.useState)(""), [IV, MV] = (0, XV.useState)(""), [jV, eV] = (0, XV.useState)(null), [gV, YV] = (0, XV.useState)(!0), oV = VV => {
+        var iV;
+        VV = null !== (iV = VV) && void 0 !== iV ? iV : KV;
+        const lV = (0, TV.nb)(VV, "new" === GV || "existing" === GV && VV !== FV);
+        return lV ? (eV(fV(lV.translationKey, lV.params)), !1) : "new" === GV && kV.find((GV => GV.name === VV)) ? (eV(fV("worldBuilder:schematicAlreadyExists")), !1) : (eV(null), !0)
+      };
+      return (0, wV.jsxs)("div", {
+        className: "SaveSchematicWindow",
+        children: [(0, wV.jsx)("h2", {
+          className: "SchematicPopupSubtitle",
+          children: fV("general:name")
+        }), (0, wV.jsx)(qV.c, {
+          className: dV()("SaveSchematicName", {
+            Error: jV
+          }),
+          forcedText: FV,
+          onValueChange: VV => {
+            yV(VV), oV(VV)
+          },
+          placeholderText: fV("worldBuilder:schematicNamePlaceholder"),
+          maxLength: TV.eb
+        }), (0, wV.jsx)("h2", {
+          className: dV()("SaveSchematicError", {
+            Hidden: !jV
+          }),
+          children: jV
+        }), (0, wV.jsx)("h2", {
+          className: dV()("SchematicPopupSubtitle", {
+            Hidden: "file" === GV
+          }),
+          children: fV("general:description")
+        }), (0, wV.jsx)(qV.c, {
+          className: dV()("SaveSchematicDescription", {
+            Hidden: "file" === GV
+          }),
+          onValueChange: MV,
+          placeholderText: fV("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: TV.db,
+          useTextarea: !0
+        }), (0, wV.jsxs)("div", {
+          className: dV()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === GV
+          }),
+          children: [(0, wV.jsx)(AV.e, {
+            checked: gV,
+            onChange: VV => {
+              YV(VV.target.checked)
+            },
+            disabled: !1,
+            className: "SaveSchematicCheckbox"
+          }), (0, wV.jsx)("h1", {
+            className: "SchematicPopupSubtitle",
+            children: fV("existing" === GV ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+          })]
+        }), "existing" === GV && (0, wV.jsx)("div", {
+          className: "SaveSchematicLobbyCodeWarning",
+          children: fV("worldBuilder:lobbyCodeWarning")
+        }), (0, wV.jsxs)("div", {
+          className: "SaveSchematicButtons",
+          children: [(0, wV.jsx)(LV.h, {
+            className: "SaveSchematicButton",
+            onClick: () => {
+              oV() && iV(gV, KV, IV)
+            },
+            children: fV("file" === GV ? "general:download" : "general:save")
+          }), (0, wV.jsx)(LV.N, {
+            className: "SaveSchematicButton",
+            onClick: lV,
+            children: fV("general:cancel")
+          })]
+        })]
+      })
+    }
+    var aV = FV(2019),
+      BV = FV(1623),
+      mV = FV(1475);
+    async function DV(VV) {
+      var GV;
+      let FV;
+      try {
+        const GV = await mV.userContextManager.getCurrentUserContext();
+        FV = await aV.e.makeSocialApiRequest("/social/get-custom-game-live-counts", GV, {
+          schematicId: VV
+        })
+      } catch (lV) {
+        return console.warn("Couldn't count a custom game's players before saving over it", lV), !0
+      }
+      if (!((null === (GV = FV) || void 0 === GV ? void 0 : GV.players) >= 1)) return !0;
+      const kV = function(VV) {
+          let {
+            lobbies: GV,
+            players: FV
+          } = VV;
+          return GV > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : FV > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(FV),
+        iV = (0, RV.p)(BV.f.get().getCurrentLanguageCode(), kV);
+      return !0 === await MV.NotificationProvider.showPromptPopup({
+        icon: "rocket-launch",
+        title: kV,
+        textOpts: {
+          title: {
+            lobbies: FV.lobbies.toLocaleString(iV),
+            players: FV.players.toLocaleString(iV)
           }
         },
-        reload: function() {
-          UI(!1), DI((II => II + 1))
-        }
+        confirmText: "general:save",
+        cancelText: "general:cancel",
+        tone: "destructive",
+        unlockPointerKey: "gameUpdatePrompt",
+        middleScreenPopupContainerClassName: "GameUpdatePrompt"
+      }).getResult()
+    }
+    var CV = FV(2645),
+      UV = FV(1572),
+      JV = FV(2423),
+      EV = FV(42489);
+    let uV = null;
+
+    function rV(VV) {
+      CV.gameBridge.send("sendChatMessage", {
+        Nd: `//export ${VV}`,
+        channelName: null
+      })
+    }
+
+    function ZV(VV, GV) {
+      if ("devDownloadJson" !== VV) ! function(VV, GV) {
+        const FV = UV.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, fV.b)().websocketUrl);
+        let yV = !1;
+        const IV = async (VV, GV) => {
+          if (yV) return;
+          yV = !0;
+          const {
+            gameNameWithVariation: kV,
+            lobbyName: iV
+          } = (0, fV.b)(), KV = {
+            gameNameWithVariation: kV,
+            lobbyName: iV
+          };
+          return await (0, mV.postJsonWithMetricsCookiesAndJsonResponse)(`${FV}/schematic/${VV}`, lV.n[VV].toBuffer({
+            ...KV,
+            ...GV
+          }), {
+            retries: 1
+          })
+        };
+        if ("Plugin|WorldBuilder|SaveSchematic" === VV) {
+          let VV = !1;
+          ! function(VV) {
+            let {
+              ownedSchematics: GV,
+              onChosenDownload: FV,
+              onChosenEdit: kV,
+              onChosenNew: iV,
+              onClose: lV
+            } = VV;
+            MV.NotificationProvider.showCustomPopup({
+              body: VV => (0, wV.jsx)(cV, {
+                ownedSchematics: GV,
+                onChosenDownload: FV,
+                onChosenEdit: kV,
+                onChosenNew: iV,
+                onClose: VV
+              }),
+              middleScreenPopupClassName: "SchematicPopup",
+              onClose: lV,
+              unlockPointerKey: "schematicSaverPopup"
+            })
+          }({
+            ownedSchematics: GV,
+            onChosenDownload: (VV, GV) => {
+              IV("download-schematic", {
+                name: VV,
+                includeLobbyCode: GV
+              }).then((GV => {
+                let {
+                  buffer: {
+                    data: FV
+                  }
+                } = GV;
+                const iV = kV.oX.from(FV);
+                (0, JV.downloadBlob)(new Blob([iV], {
+                  type: "application/octet-stream"
+                }), `${VV}.bloxdschem`)
+              }))
+            },
+            onClose: () => {
+              if (VV) return;
+              IV("cancel", {})
+            },
+            onChosenEdit: (GV, FV, kV, iV) => {
+              const lV = {
+                schematicId: GV,
+                name: FV,
+                description: kV,
+                includeLobbyCode: iV
+              };
+              VV = !0, DV(GV).then((VV => {
+                if (VV) IV("save-to-profile", lV);
+                else {
+                  IV("cancel", {})
+                }
+              }))
+            },
+            onChosenNew: (VV, GV, FV) => {
+              IV("save-to-profile", {
+                schematicId: null,
+                name: VV,
+                description: GV,
+                includeLobbyCode: FV
+              })
+            }
+          })
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === VV) ! function(VV) {
+          let {
+            ownedSchematics: GV,
+            onChosenFile: FV,
+            onChosenPreset: kV,
+            onClose: iV
+          } = VV;
+          MV.NotificationProvider.showCustomPopup({
+            body: VV => (0, wV.jsx)(OV, {
+              ownedSchematics: GV,
+              onChosenFile: FV,
+              onChosenPreset: kV,
+              onClose: VV
+            }),
+            middleScreenPopupClassName: "SchematicPopup",
+            onClose: iV,
+            unlockPointerKey: "schematicLoaderPopup"
+          })
+        }({
+          ownedSchematics: GV,
+          onChosenFile: async VV => {
+            const GV = kV.oX.from(await VV.arrayBuffer()),
+              {
+                gameNameWithVariation: iV,
+                lobbyName: KV
+              } = (0, fV.b)();
+            await (0, mV.postBinaryWithMetricsCookiesAndCustomResponse)(`${FV}/schematic/upload-schematic`, lV.n["upload-schematic"].toBuffer({
+              gameNameWithVariation: iV,
+              lobbyName: KV,
+              schematic: GV
+            }), {
+              retries: 1
+            }, mV.HttpPayloadType.json)
+          },
+          onChosenPreset: VV => {
+            IV("load-from-profile", {
+              schematicId: VV
+            })
+          },
+          onClose: () => {
+            IV("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ListSchematics" === VV)(0, KV.f)({
+          ownedSchematics: Array.isArray(GV) ? GV : GV.schematics,
+          currentWorldSchematicId: Array.isArray(GV) ? null : GV.currentWorldSchematicId,
+          onClose: () => {
+            IV("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ExportWorld" === VV) {
+          var dV;
+          const VV = null !== (dV = GV.schematic) && void 0 !== dV ? dV : GV;
+          (0, tV.j)({
+            schematic: VV,
+            inSourceWorld: VV.schematicId === GV.currentWorldSchematicId,
+            presetGameCategory: (0, EV.i)(),
+            onClose: () => {
+              IV("cancel", {})
+            }
+          })
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === VV) {
+          var XV;
+          if (!Array.isArray(GV) || "string" !== typeof GV[0] || "string" !== typeof GV[1]) return;
+          const [VV, FV] = GV;
+          if ((null === (XV = uV) || void 0 === XV ? void 0 : XV.token) === FV) return void(null !== uV.answer && rV(uV.answer));
+          const kV = {
+            token: FV,
+            answer: null
+          };
+          uV = kV, DV(VV).then((VV => {
+            kV.answer = `${VV?iV.n:iV.k}${FV}`, rV(kV.answer)
+          }))
+        } else console.error(`Unknown plugin message type ${VV}`)
+      }(VV, GV);
+      else {
+        const VV = JSON.stringify(GV.data, null, 2);
+        (0, JV.downloadBlob)(new Blob([VV], {
+          type: "application/json"
+        }), GV.filename)
       }
     }
   },
-  9787: (II, LI, eI) => {
-    function AI(II, LI) {
-      let eI = function(II) {
-        let LI = 0;
-        for (const {
-            cores: eI
-          }
-          of II) LI += eI;
-        return LI
-      }(II);
-      const AI = [],
-        XI = [...II].sort(((II, LI) => LI.startedAt - II.startedAt));
-      for (const aI of XI) {
-        if (eI <= LI) break;
-        AI.push(aI), eI -= aI.cores
-      }
-      return AI
+  8143: (VV, GV, FV) => {
+    function kV(VV, GV) {
+      return fV(VV, GV)
     }
-    eI.d(LI, {
-      c: () => AI
+
+    function iV(VV, GV) {
+      return fV(lV(VV), lV(GV))
+    }
+
+    function lV(VV) {
+      var GV, FV, kV, iV, lV;
+      return {
+        textureOverrides: null !== (GV = VV.textureOverrides) && void 0 !== GV ? GV : {},
+        modelOverrides: null !== (FV = VV.modelOverrides) && void 0 !== FV ? FV : {},
+        skyBoxes: null !== (kV = VV.skyBoxes) && void 0 !== kV ? kV : {},
+        customCss: null !== (iV = VV.customCss) && void 0 !== iV ? iV : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (lV = VV.animations) && void 0 !== lV ? lV : {}
+      }
+    }
+
+    function fV(VV, GV) {
+      if (VV === GV) return !0;
+      if ("object" !== typeof VV || "object" !== typeof GV || null === VV || null === GV || Array.isArray(VV) !== Array.isArray(GV)) return !1;
+      const FV = VV,
+        kV = GV,
+        iV = Object.keys(FV);
+      return iV.length === Object.keys(kV).length && iV.every((VV => Object.prototype.hasOwnProperty.call(kV, VV) && fV(FV[VV], kV[VV])))
+    }
+    FV.d(GV, {
+      b: () => iV,
+      c: () => kV
     })
+  },
+  8140: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      h: () => KV
+    });
+    var kV = FV(3054),
+      iV = FV(8143);
+    let lV = null;
+
+    function fV(VV) {
+      lV = {
+        pack: VV.metaData.id === kV.d ? null : VV
+      }
+    }
+
+    function KV(VV) {
+      return !(null === lV || !(0, iV.c)(lV.pack, VV)) && (lV = null, !0)
+    }
+  },
+  8082: (VV, GV, FV) => {
+    var kV = FV(8090);
+
+    function iV() {}
+
+    function lV() {}
+    lV.resetWarningCache = iV, VV.exports = function() {
+      function VV(VV, GV, FV, iV, lV, fV) {
+        if (fV !== kV) {
+          var KV = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw KV.name = "Invariant Violation", KV
+        }
+      }
+
+      function GV() {
+        return VV
+      }
+      VV.isRequired = VV;
+      var FV = {
+        array: VV,
+        bigint: VV,
+        bool: VV,
+        func: VV,
+        number: VV,
+        object: VV,
+        string: VV,
+        symbol: VV,
+        any: VV,
+        arrayOf: GV,
+        element: VV,
+        elementType: VV,
+        instanceOf: GV,
+        node: VV,
+        objectOf: GV,
+        oneOf: GV,
+        oneOfType: GV,
+        shape: GV,
+        exact: GV,
+        checkPropTypes: lV,
+        resetWarningCache: iV
+      };
+      return FV.PropTypes = FV, FV
+    }
+  },
+  8078: (VV, GV, FV) => {
+    VV.exports = FV(8082)()
+  },
+  8090: VV => {
+    VV.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,413 +1,413 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  65330: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/bloxd_wasm_recorder_bg.f71c9e67df650ede896b.wasm"
+  65223: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/bloxd_wasm_recorder_bg.1d3513dc636df154f60b.wasm"
   },
-  65327: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      BloxdRecorderWasmError: () => Ok,
-      RECORDER_MODULE_ID: () => Yk,
-      loadRecorderModule: () => tk,
-      markRecorderTrapped: () => Nk,
-      prefetchRecorderModule: () => Bk,
-      recorderMemoryBytes: () => Vk,
-      unloadRecorderModule: () => Wk
+  65221: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      BloxdRecorderWasmError: () => uV,
+      RECORDER_MODULE_ID: () => EV,
+      loadRecorderModule: () => WV,
+      markRecorderTrapped: () => SV,
+      prefetchRecorderModule: () => vV,
+      recorderMemoryBytes: () => HV,
+      unloadRecorderModule: () => PV
     });
-    var Qk = {};
-    Gk.r(Qk), Gk.d(Qk, {
-      Pmk: () => hk,
-      Dn: () => ak,
-      BG: () => ck,
-      default: () => Dk,
-      initSync: () => uk,
-      HQ: () => xk,
-      A_: () => Hk,
-      omk: () => Jk
+    var kV = {};
+    FV.r(kV), FV.d(kV, {
+      aGV: () => iV,
+      UL: () => CV,
+      BG: () => lV,
+      default: () => DV,
+      initSync: () => mV,
+      EG: () => fV,
+      w6: () => KV,
+      cGV: () => yV
     });
-    class hk {
+    class iV {
       __destroy_into_raw() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        const kk = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, nk.unregister(this), kk
+        this.__wbg_generation !== dV && MV("aGV");
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, LV.unregister(this), VV
       }
       free() {
-        if (this.__wbg_generation !== Zk) return void(this.__wbg_ptr = 0);
-        const kk = this.__destroy_into_raw();
-        Tk.Hacw(kk, 0)
+        if (this.__wbg_generation !== dV) return void(this.__wbg_ptr = 0);
+        const VV = this.__destroy_into_raw();
+        pV.bFVL(VV, 0)
       }
       busy() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return 0 !== Tk.udTG(this.__wbg_ptr)
+        this.__wbg_generation !== dV && MV("aGV");
+        return 0 !== pV.X6Lp(this.__wbg_ptr)
       }
-      command(kk, mk) {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return 0 !== Tk.gTcY(this.__wbg_ptr, kk, mk)
+      command(VV, GV) {
+        this.__wbg_generation !== dV && MV("aGV");
+        return 0 !== pV.KnFW(this.__wbg_ptr, VV, GV)
       }
-      Rmk(kk) {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.zx2P(this.__wbg_ptr, kk) >>> 0
+      pGV(VV) {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.X33V(this.__wbg_ptr, VV) >>> 0
       }
-      Cmk() {
-        this.__wbg_generation !== Zk && Mk("Pmk"), Tk.NaGJ(this.__wbg_ptr)
+      TGV() {
+        this.__wbg_generation !== dV && MV("aGV"), pV.svHr(this.__wbg_ptr)
       }
-      qmk() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.Vddi(this.__wbg_ptr) >>> 0
+      AGV() {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.FKC7(this.__wbg_ptr) >>> 0
       }
-      pmk() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.zdlr(this.__wbg_ptr)
+      qGV() {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.MxNq(this.__wbg_ptr)
       }
-      imk() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.Xg1b(this.__wbg_ptr) >>> 0
+      mGV() {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.sKxX(this.__wbg_ptr) >>> 0
       }
-      Imk() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.qPiy(this.__wbg_ptr) >>> 0
+      DGV() {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.wZX0(this.__wbg_ptr) >>> 0
       }
-      feed(kk) {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.YmKr(this.__wbg_ptr, kk) >>> 0
+      feed(VV) {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.nNzD(this.__wbg_ptr, VV) >>> 0
       }
       constructor() {
-        const kk = Tk.EZ2X();
-        return this.__wbg_ptr = kk, this.__wbg_generation = Zk, nk.register(this, this.__wbg_ptr, this), this
+        const VV = pV.VXiN();
+        return this.__wbg_ptr = VV, this.__wbg_generation = dV, LV.register(this, this.__wbg_ptr, this), this
       }
-      Lmk() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.KLV2(this.__wbg_ptr) >>> 0
+      BGV() {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.hGdw(this.__wbg_ptr) >>> 0
       }
-      pGk() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.vCMM(this.__wbg_ptr) >>> 0
+      wFV() {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.HjEO(this.__wbg_ptr) >>> 0
       }
-      lmk(kk, mk, Gk) {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return 0 !== Tk.cO8T(this.__wbg_ptr, kk, mk, Gk)
+      tGV(VV, GV, FV) {
+        this.__wbg_generation !== dV && MV("aGV");
+        return 0 !== pV.HdW6(this.__wbg_ptr, VV, GV, FV)
       }
-      stage(kk) {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.eV2E(this.__wbg_ptr, kk) >>> 0
+      stage(VV) {
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.UZwT(this.__wbg_ptr, VV) >>> 0
       }
       step() {
-        this.__wbg_generation !== Zk && Mk("Pmk");
-        return Tk.rdx0(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== dV && MV("aGV");
+        return pV.d5GT(this.__wbg_ptr) >>> 0
       }
     }
 
-    function ck(kk, mk) {
-      const Gk = function(kk, mk, Gk) {
-          if (void 0 === Gk) {
-            const Gk = Lk.encode(kk),
-              Qk = mk(Gk.length, 1) >>> 0;
-            return gk().subarray(Qk, Qk + Gk.length).set(Gk), vk = Gk.length, Qk
+    function lV(VV, GV) {
+      const FV = function(VV, GV, FV) {
+          if (void 0 === FV) {
+            const FV = AV.encode(VV),
+              kV = GV(FV.length, 1) >>> 0;
+            return gV().subarray(kV, kV + FV.length).set(FV), aV = FV.length, kV
           }
-          let Qk = kk.length,
-            hk = mk(Qk, 1) >>> 0;
-          const ck = gk();
-          let xk = 0;
-          for (; xk < Qk; xk++) {
-            const mk = kk.charCodeAt(xk);
-            if (mk > 127) break;
-            ck[hk + xk] = mk
+          let kV = VV.length,
+            iV = GV(kV, 1) >>> 0;
+          const lV = gV();
+          let fV = 0;
+          for (; fV < kV; fV++) {
+            const GV = VV.charCodeAt(fV);
+            if (GV > 127) break;
+            lV[iV + fV] = GV
           }
-          if (xk !== Qk) {
-            0 !== xk && (kk = kk.slice(xk)), hk = Gk(hk, Qk, Qk = xk + 3 * kk.length, 1) >>> 0;
-            const mk = gk().subarray(hk + xk, hk + Qk);
-            xk += Lk.encodeInto(kk, mk).written, hk = Gk(hk, Qk, xk, 1) >>> 0
+          if (fV !== kV) {
+            0 !== fV && (VV = VV.slice(fV)), iV = FV(iV, kV, kV = fV + 3 * VV.length, 1) >>> 0;
+            const GV = gV().subarray(iV + fV, iV + kV);
+            fV += AV.encodeInto(VV, GV).written, iV = FV(iV, kV, fV, 1) >>> 0
           }
-          return vk = xk, hk
-        }(kk, Tk.NfIa, Tk.ODlE),
-        Qk = vk,
-        hk = Tk.WygH(Gk, Qk, mk);
-      if (hk[1]) throw qk(hk[0])
+          return aV = fV, iV
+        }(VV, pV.wS6D, pV.aWH5),
+        kV = aV,
+        iV = pV.Wzkv(FV, kV, GV);
+      if (iV[1]) throw oV(iV[0])
     }
 
-    function xk() {
-      Tk.whZ3()
+    function fV() {
+      pV.AcOO()
     }
 
-    function Hk() {
-      return Tk.Kh7z() >>> 0
+    function KV() {
+      return pV.AFDE() >>> 0
     }
 
-    function Jk() {
-      return qk(Tk.cu3l())
+    function yV() {
+      return oV(pV.sTDF())
     }
 
-    function dk() {
+    function IV() {
       return {
         __proto__: null,
-        h5e2: {
+        ooY4: {
           __proto__: null,
-          nvCH: function(kk, mk) {
-            return ek(Error(Xk(kk, mk)))
+          ueSO: function(VV, GV) {
+            return jV(Error(RV(VV, GV)))
           },
-          owxr: function() {
-            return ek(Tk.memory)
+          KiDt: function() {
+            return jV(pV.memory)
           },
-          IHnT: function(kk, mk) {
-            throw new Error(Xk(kk, mk))
+          VS9x: function(VV, GV) {
+            throw new Error(RV(VV, GV))
           },
-          ASLH: function(kk, mk) {
-            console.error(Xk(kk, mk))
+          R5S3: function(VV, GV) {
+            console.error(RV(VV, GV))
           },
-          rYLO: function() {
+          mZMr: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (hk.prototype[Symbol.dispose] = hk.prototype.free);
-    let Zk = 0;
+    Symbol.dispose && (iV.prototype[Symbol.dispose] = iV.prototype.free);
+    let dV = 0;
 
-    function jk(kk) {
+    function XV(VV) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const mk = Zk;
-      return new FinalizationRegistry((Gk => {
-        mk === Zk && void 0 !== Tk && kk(Gk)
+      const GV = dV;
+      return new FinalizationRegistry((FV => {
+        GV === dV && void 0 !== pV && VV(FV)
       }))
     }
 
-    function Mk(kk) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${kk} was used after its instance was recycled (__wbg_reset)`)
+    function MV(VV) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${VV} was used after its instance was recycled (__wbg_reset)`)
     }
-    let nk = jk((kk => Tk.Hacw(kk, 1)));
+    let LV = XV((VV => pV.bFVL(VV, 1)));
 
-    function ek(kk) {
-      pk === lk.length && lk.push(lk.length + 1);
-      const mk = pk;
-      return pk = lk[mk], lk[mk] = kk, mk
+    function jV(VV) {
+      wV === YV.length && YV.push(YV.length + 1);
+      const GV = wV;
+      return wV = YV[GV], YV[GV] = VV, GV
     }
 
-    function Xk(kk, mk) {
-      return function(kk, mk) {
-        Pk += mk, Pk >= Rk && (Ck = new TextDecoder("utf-8", {
+    function RV(VV, GV) {
+      return function(VV, GV) {
+        qV += GV, qV >= tV && (OV = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Ck.decode(), Pk = mk);
-        return Ck.decode(gk().subarray(kk, kk + mk))
-      }(kk >>> 0, mk)
+        }), OV.decode(), qV = GV);
+        return OV.decode(gV().subarray(VV, VV + GV))
+      }(VV >>> 0, GV)
     }
-    let Uk = null;
+    let eV = null;
 
-    function gk() {
-      return null !== Uk && 0 !== Uk.byteLength || (Uk = new Uint8Array(Tk.memory.buffer)), Uk
+    function gV() {
+      return null !== eV && 0 !== eV.byteLength || (eV = new Uint8Array(pV.memory.buffer)), eV
     }
-    let lk = new Array(1024).fill(void 0);
-    lk.push(void 0, null, !0, !1);
-    let pk = lk.length;
+    let YV = new Array(1024).fill(void 0);
+    YV.push(void 0, null, !0, !1);
+    let wV = YV.length;
 
-    function qk(kk) {
-      const mk = function(kk) {
-        return lk[kk]
-      }(kk);
-      return function(kk) {
-        kk < 1028 || (lk[kk] = pk, pk = kk)
-      }(kk), mk
+    function oV(VV) {
+      const GV = function(VV) {
+        return YV[VV]
+      }(VV);
+      return function(VV) {
+        VV < 1028 || (YV[VV] = wV, wV = VV)
+      }(VV), GV
     }
-    let Ck = new TextDecoder("utf-8", {
+    let OV = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Ck.decode();
-    const Rk = 2146435072;
-    let Pk = 0;
-    const Lk = new TextEncoder;
-    "encodeInto" in Lk || (Lk.encodeInto = function(kk, mk) {
-      const Gk = Lk.encode(kk);
-      return mk.set(Gk), {
-        read: kk.length,
-        written: Gk.length
+    OV.decode();
+    const tV = 2146435072;
+    let qV = 0;
+    const AV = new TextEncoder;
+    "encodeInto" in AV || (AV.encodeInto = function(VV, GV) {
+      const FV = AV.encode(VV);
+      return GV.set(FV), {
+        read: VV.length,
+        written: FV.length
       }
     });
-    let ik, Ik, Tk, vk = 0;
+    let TV, cV, pV, aV = 0;
 
-    function Sk(kk, mk) {
-      return Ik = kk, Tk = kk.exports, ik = mk, Uk = null, Tk.Qihm(), Tk
+    function BV(VV, GV) {
+      return cV = VV, pV = VV.exports, TV = GV, eV = null, pV.DqMz(), pV
     }
 
-    function uk(kk) {
-      if (void 0 !== Tk) return Tk;
-      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
-        module: kk
-      } = kk) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const mk = dk();
-      kk instanceof WebAssembly.Module || (kk = new WebAssembly.Module(kk));
-      return Sk(new WebAssembly.Instance(kk, mk), kk)
+    function mV(VV) {
+      if (void 0 !== pV) return pV;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module: VV
+      } = VV) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const GV = IV();
+      VV instanceof WebAssembly.Module || (VV = new WebAssembly.Module(VV));
+      return BV(new WebAssembly.Instance(VV, GV), VV)
     }
-    async function Dk(kk) {
-      if (void 0 !== Tk) return Tk;
-      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
-        module_or_path: kk
-      } = kk) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const mk = dk();
-      ("string" === typeof kk || "function" === typeof Request && kk instanceof Request || "function" === typeof URL && kk instanceof URL) && (kk = fetch(kk));
+    async function DV(VV) {
+      if (void 0 !== pV) return pV;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module_or_path: VV
+      } = VV) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const GV = IV();
+      ("string" === typeof VV || "function" === typeof Request && VV instanceof Request || "function" === typeof URL && VV instanceof URL) && (VV = fetch(VV));
       const {
-        instance: Gk,
-        module: Qk
-      } = await async function(kk, mk) {
-        if ("function" === typeof Response && kk instanceof Response) {
-          if (!kk.ok) throw new Error(`failed to fetch Wasm: ${kk.status} ${kk.statusText} fetching '${kk.url}'`);
+        instance: FV,
+        module: kV
+      } = await async function(VV, GV) {
+        if ("function" === typeof Response && VV instanceof Response) {
+          if (!VV.ok) throw new Error(`failed to fetch Wasm: ${VV.status} ${VV.statusText} fetching '${VV.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(kk, mk)
-          } catch (Gk) {
-            if (! function(kk) {
-                switch (kk) {
+            return await WebAssembly.instantiateStreaming(VV, GV)
+          } catch (FV) {
+            if (! function(VV) {
+                switch (VV) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(kk.type) || "application/wasm" === kk.headers.get("Content-Type")) throw Gk;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Gk)
+              }(VV.type) || "application/wasm" === VV.headers.get("Content-Type")) throw FV;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", FV)
           }
-          const Qk = await kk.arrayBuffer();
-          return await WebAssembly.instantiate(Qk, mk)
+          const kV = await VV.arrayBuffer();
+          return await WebAssembly.instantiate(kV, GV)
         } {
-          const Gk = await WebAssembly.instantiate(kk, mk);
-          return Gk instanceof WebAssembly.Instance ? {
-            instance: Gk,
-            module: kk
-          } : Gk
+          const FV = await WebAssembly.instantiate(VV, GV);
+          return FV instanceof WebAssembly.Instance ? {
+            instance: FV,
+            module: VV
+          } : FV
         }
-      }(await kk, mk);
-      return Sk(Gk, Qk)
+      }(await VV, GV);
+      return BV(FV, kV)
     }
 
-    function ak() {
-      Tk = void 0, Ik = void 0, Uk = null, lk = new Array(1024).fill(void 0), lk.push(void 0, null, !0, !1), pk = lk.length, Zk++, nk = jk((kk => Tk.Hacw(kk, 1)))
+    function CV() {
+      pV = void 0, cV = void 0, eV = null, YV = new Array(1024).fill(void 0), YV.push(void 0, null, !0, !1), wV = YV.length, dV++, LV = XV((VV => pV.bFVL(VV, 1)))
     }
-    var wk = Gk(3363),
-      Ek = Gk(10358);
-    const Yk = 2;
-    class Ok extends Error {
+    var UV = FV(3376),
+      JV = FV(10381);
+    const EV = 2;
+    class uV extends Error {
       stage;
-      constructor(kk, mk) {
-        super((0, wk.C)(kk, mk), {
-          cause: mk
-        }), this.name = "BloxdRecorderWasmError", this.stage = kk
+      constructor(VV, GV) {
+        super((0, UV.F)(VV, GV), {
+          cause: GV
+        }), this.name = "BloxdRecorderWasmError", this.stage = VV
       }
     }
-    let Kk = null;
-    const bk = function(kk) {
-      let mk = null,
-        Gk = null,
-        Qk = null,
-        hk = null;
-      const ck = async () => {
-        let Gk = null;
+    let rV = null;
+    const ZV = function(VV) {
+      let GV = null,
+        FV = null,
+        kV = null,
+        iV = null;
+      const lV = async () => {
+        let FV = null;
         try {
-          return Gk = mk ??= (0, wk.E)(kk.url(), (0, Ek.c)(kk.name, "optional")), await Gk
-        } catch (Qk) {
-          throw mk === Gk && (mk = null), kk.error((0, wk.I)(Qk), Qk)
+          return FV = GV ??= (0, UV.I)(VV.url(), (0, JV.e)(VV.name, "optional")), await FV
+        } catch (kV) {
+          throw GV === FV && (GV = null), VV.error((0, UV.N)(kV), kV)
         }
       };
       return {
         load: () => {
-          if (hk) return Promise.reject(hk);
-          if (Gk) return Gk;
-          const mk = (async () => {
-            const mk = await ck();
+          if (iV) return Promise.reject(iV);
+          if (FV) return FV;
+          const GV = (async () => {
+            const GV = await lV();
             try {
-              await kk.init(mk)
-            } catch (Gk) {
-              throw kk.error("instantiate", Gk)
+              await VV.init(GV)
+            } catch (FV) {
+              throw VV.error("instantiate", FV)
             }
-            return kk.bindings
+            return VV.bindings
           })();
-          Gk = mk, Qk = mk;
-          const xk = () => {
-            Qk === mk && (Qk = null)
+          FV = GV, kV = GV;
+          const fV = () => {
+            kV === GV && (kV = null)
           };
-          return mk.then(xk, (() => {
-            xk(), Gk === mk && (Gk = null)
-          })), mk
+          return GV.then(fV, (() => {
+            fV(), FV === GV && (FV = null)
+          })), GV
         },
         prefetch: async () => {
-          hk || Gk || await ck()
+          iV || FV || await lV()
         },
-        markTrapped: mk => (hk ??= kk.error("call", mk), hk),
+        markTrapped: GV => (iV ??= VV.error("call", GV), iV),
         unload: () => {
-          hk || !kk.reset || Qk || (kk.reset(), Gk = null)
+          iV || !VV.reset || kV || (VV.reset(), FV = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new Gk.U(Gk(65330)),
-      init: async kk => {
-        await Dk({
-          module_or_path: kk
-        }), Kk = Jk()
+      url: () => new FV.U(FV(65223)),
+      init: async VV => {
+        await DV({
+          module_or_path: VV
+        }), rV = yV()
       },
-      bindings: Qk,
-      error: (kk, mk) => new Ok(kk, mk),
+      bindings: kV,
+      error: (VV, GV) => new uV(VV, GV),
       reset: () => {
-        ak(), Kk = null
+        CV(), rV = null
       }
     });
 
-    function tk() {
-      return bk.load()
+    function WV() {
+      return ZV.load()
     }
 
-    function Bk() {
-      return bk.prefetch()
+    function vV() {
+      return ZV.prefetch()
     }
 
-    function Nk(kk) {
-      return bk.markTrapped(kk)
+    function SV(VV) {
+      return ZV.markTrapped(VV)
     }
 
-    function Wk() {
-      bk.unload()
+    function PV() {
+      ZV.unload()
     }
 
-    function Vk() {
-      return Kk?.buffer.byteLength ?? 0
+    function HV() {
+      return rV?.buffer.byteLength ?? 0
     }
   },
-  10358: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  10381: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
     });
-    var Qk = Gk(3363);
-    const hk = {
-      bloxd_wasm: () => "1588cb9bbdee13f0053759b5a58740c0f1fa26c3a2dd67120be4d43ae1b5bbaf",
-      bloxd_wasm_client: () => "76e233cfbf52a556d608282fc9ff8a1d30d2cbcb09e6f2b0ce78f6d33806433b",
-      bloxd_wasm_workers: () => "acb2639dd31e8995720a2bdd32eef36e4e9961076f9378e998a8ff2ea6af3ddd",
-      bloxd_wasm_models: () => "765a12d1f152b7a90d24cbe5ff2fbb41cc99e52b981225f3486e07cd111ca950",
-      bloxd_wasm_webgpu: () => "87b175f232207d5be32030488dde2c6628903d144fdb599f8ef24db4c87267c3",
-      bloxd_wasm_webgl: () => "22913a9318f812e94a363042831d002136b634cc4d8bcf26b0db7047e1290c58",
-      bloxd_wasm_webgl1: () => "3a50a6d447ccace5c7159178f38c261aee252e6f13008c6700de2622a44947d7",
-      bloxd_wasm_replay: () => "f97cd3f32f2d450e49d6c5b2f9667582524c9288e189b5bb24dd404e6b20d517",
-      bloxd_wasm_recorder: () => "e85551c38d36dd885fc71dc82efcfc8501283652f763a4de1f61f61875385c06",
-      bloxd_wasm_anim: () => "769b662ea827ada901daa79597f57f7037362c3ad13b2378edc432042e28b692",
-      bloxd_wasm_textures: () => "bb7e919be9910aaa703af5eecd0c919a54eb1f94bf38e82f3fc3222b84713507",
-      bloxd_wasm_shader_pack: () => "678d91441cee240b68f01589804c9e0dcaaf9369253c7272497c27b03035a76b"
+    var kV = FV(3376);
+    const iV = {
+      bloxd_wasm: () => "faad68e291a93e90f5683bbe10c7297d0a6af583296540c0c555d41a6ad8562c",
+      bloxd_wasm_client: () => "a7f74cd7c62b500344627c644b4b3aa840848b3ceb1ed79c3981104712054204",
+      bloxd_wasm_workers: () => "63f4ab4e95ca4473984320215771d88803277dcd8b72f6b43734e7bec6b517c4",
+      bloxd_wasm_models: () => "6d517c05385089173f3e7e89cebc8c80a5ed990f832cb7d613285ad31ddf04af",
+      bloxd_wasm_webgpu: () => "dd86d9a58b52af6be52186168e5f8d84e4f5d4c9b30738c8cf405044252256aa",
+      bloxd_wasm_webgl: () => "8a4dbf4ae3ed201f118d3d9aa6f57159edc1265c798eb7a90547bfa45eb3786d",
+      bloxd_wasm_webgl1: () => "4ff53b493098b0de453f5212531ab3adf5de525d953e812ec89fa29d6edae1b8",
+      bloxd_wasm_replay: () => "cca838c5ce731a7a562d205a15913a80ccccd5ee122a7d83ba08cfe22477bd8d",
+      bloxd_wasm_recorder: () => "52710b253107c2e3c4152197e18a47747e303d22ec6b8bd73ea7c4867c925438",
+      bloxd_wasm_anim: () => "5e70632cea77dc935b1fdbd0a7bea2e9936a05eab563e85d2f758b02d02a00e8",
+      bloxd_wasm_textures: () => "dd42de4f978ebe1c59793a92bd314bd2d168de3b7693a43a0cf54a117ca8cc95",
+      bloxd_wasm_shader_pack: () => "e8024a29fc9fe6cdf07521d3714cd56f8787d87244a67aedcff14c0cfdfc9464"
     };
-    var ck = Gk(7574);
+    var lV = FV(7670);
 
-    function xk(kk, mk) {
-      const Gk = Object.prototype.hasOwnProperty.call(hk, kk) ? hk[kk]() : void 0;
-      if (void 0 !== Gk) return {
-        sha256: Gk,
+    function fV(VV, GV) {
+      const FV = Object.prototype.hasOwnProperty.call(iV, VV) ? iV[VV]() : void 0;
+      if (void 0 !== FV) return {
+        sha256: FV,
         onMismatch: () => {
-          (0, ck.p)(kk, mk)
+          (0, lV.k)(VV, GV)
         },
         onReloaded: () => {
-          (0, ck.p)(kk, "reload")
+          (0, lV.k)(VV, "reload")
         }
       };
-      throw new Qk.l(`${kk} has no release digest, so this build refuses it`)
+      throw new kV.j(`${VV} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

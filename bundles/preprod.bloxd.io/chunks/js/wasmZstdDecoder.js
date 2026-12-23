@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var kk = __webpack_require__.u,
-        mk = __webpack_require__.e,
-        Gk = {},
-        Qk = {};
-      __webpack_require__.u = function(mk) {
-        return kk(mk) + (Gk.hasOwnProperty(mk) ? "?" + Gk[mk] : "")
-      }, __webpack_require__.e = function(hk) {
-        return mk(hk).catch((function(mk) {
-          var ck = Qk.hasOwnProperty(hk) ? Qk[hk] : 4;
-          if (ck < 1) {
-            var xk = kk(hk);
-            if (mk.message = "Loading chunk " + hk + " failed after 4 retries.\n(" + xk + ")", mk.request = xk, Gk[hk] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Qk[hk]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === mk.code) {
-              var Hk = __webpack_require__.miniCssF(hk);
-              mk.message = mk.message.replace("Loading chunk", "Loading CSS chunk").replace(xk, Hk), mk.request = Hk, "function" === typeof reportError ? reportError(mk) : console.error(mk);
-              var Jk = [];
-              return __webpack_require__.f.j(hk, Jk), Promise.all(Jk)
+      var VV = __webpack_require__.u,
+        GV = __webpack_require__.e,
+        FV = {},
+        kV = {};
+      __webpack_require__.u = function(GV) {
+        return VV(GV) + (FV.hasOwnProperty(GV) ? "?" + FV[GV] : "")
+      }, __webpack_require__.e = function(iV) {
+        return GV(iV).catch((function(GV) {
+          var lV = kV.hasOwnProperty(iV) ? kV[iV] : 4;
+          if (lV < 1) {
+            var fV = VV(iV);
+            if (GV.message = "Loading chunk " + iV + " failed after 4 retries.\n(" + fV + ")", GV.request = fV, FV[iV] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete kV[iV]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === GV.code) {
+              var KV = __webpack_require__.miniCssF(iV);
+              GV.message = GV.message.replace("Loading chunk", "Loading CSS chunk").replace(fV, KV), GV.request = KV, "function" === typeof reportError ? reportError(GV) : console.error(GV);
+              var yV = [];
+              return __webpack_require__.f.j(iV, yV), Promise.all(yV)
             }
-            throw mk
+            throw GV
           }
-          return new Promise((function(kk) {
-            var mk = 4 - ck + 1;
+          return new Promise((function(VV) {
+            var GV = 4 - lV + 1;
             setTimeout((function() {
-              var mk = "cache-bust=" + Date.now();
-              Gk[hk] = mk, Qk[hk] = ck - 1, kk(__webpack_require__.e(hk))
-            }), function(kk) {
-              return 500 * Math.pow(2, kk)
-            }(mk))
+              var GV = "cache-bust=" + Date.now();
+              FV[iV] = GV, kV[iV] = lV - 1, VV(__webpack_require__.e(iV))
+            }), function(VV) {
+              return 500 * Math.pow(2, VV)
+            }(GV))
           }))
         }))
       }
     }
   })();
 
-  function kk(kk) {
-    return kk instanceof Error ? kk.message : String(kk)
+  function VV(VV) {
+    return VV instanceof Error ? VV.message : String(VV)
   }
-  const mk = ArrayBuffer,
-    Gk = Uint8Array,
-    Qk = Uint16Array,
-    hk = Int16Array,
-    ck = Int32Array,
-    xk = (kk, mk, Qk) => {
-      if (Gk.prototype.slice) return Gk.prototype.slice.call(kk, mk, Qk);
-      (null == mk || mk < 0) && (mk = 0), (null == Qk || Qk > kk.length) && (Qk = kk.length);
-      const hk = new Gk(Qk - mk);
-      return hk.set(kk.subarray(mk, Qk)), hk
+  const GV = ArrayBuffer,
+    FV = Uint8Array,
+    kV = Uint16Array,
+    iV = Int16Array,
+    lV = Int32Array,
+    fV = (VV, GV, kV) => {
+      if (FV.prototype.slice) return FV.prototype.slice.call(VV, GV, kV);
+      (null == GV || GV < 0) && (GV = 0), (null == kV || kV > VV.length) && (kV = VV.length);
+      const iV = new FV(kV - GV);
+      return iV.set(VV.subarray(GV, kV)), iV
     },
-    Hk = (kk, mk, Qk, hk) => {
-      if (Gk.prototype.fill) return Gk.prototype.fill.call(kk, mk, Qk, hk);
-      for ((null == Qk || Qk < 0) && (Qk = 0), (null == hk || hk > kk.length) && (hk = kk.length); Qk < hk; ++Qk) kk[Qk] = mk;
-      return kk
+    KV = (VV, GV, kV, iV) => {
+      if (FV.prototype.fill) return FV.prototype.fill.call(VV, GV, kV, iV);
+      for ((null == kV || kV < 0) && (kV = 0), (null == iV || iV > VV.length) && (iV = VV.length); kV < iV; ++kV) VV[kV] = GV;
+      return VV
     },
-    Jk = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    dk = (kk, mk, Gk) => {
-      const Qk = new Error(mk || Jk[kk]);
-      if (Qk.code = kk, Error.captureStackTrace && Error.captureStackTrace(Qk, dk), !Gk) throw Qk;
-      return Qk
+    yV = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    IV = (VV, GV, FV) => {
+      const kV = new Error(GV || yV[VV]);
+      if (kV.code = VV, Error.captureStackTrace && Error.captureStackTrace(kV, IV), !FV) throw kV;
+      return kV
     },
-    Zk = (kk, mk, Gk) => {
-      let Qk = 0,
-        hk = 0;
-      for (; Qk < Gk; ++Qk) hk |= kk[mk++] << (Qk << 3);
-      return hk
+    dV = (VV, GV, FV) => {
+      let kV = 0,
+        iV = 0;
+      for (; kV < FV; ++kV) iV |= VV[GV++] << (kV << 3);
+      return iV
     },
-    jk = (kk, mk) => {
-      const Qk = kk[0] | kk[1] << 8 | kk[2] << 16;
-      if (3126568 == Qk && 253 == kk[3]) {
-        const Qk = kk[4],
-          hk = Qk >> 5 & 1,
-          xk = Qk >> 2 & 1,
-          Hk = 3 & Qk,
-          Jk = Qk >> 6;
-        8 & Qk && dk(0);
-        let jk = 6 - hk;
-        const Mk = 3 == Hk ? 4 : Hk,
-          nk = Zk(kk, jk, Mk);
-        jk += Mk;
-        const ek = Jk ? 1 << Jk : hk,
-          Xk = Zk(kk, jk, ek) + (1 == Jk && 256);
-        let Uk = Xk;
-        if (!hk) {
-          const mk = 1 << 10 + (kk[5] >> 3);
-          Uk = mk + (mk >> 3) * (7 & kk[5])
+    XV = (VV, GV) => {
+      const kV = VV[0] | VV[1] << 8 | VV[2] << 16;
+      if (3126568 == kV && 253 == VV[3]) {
+        const kV = VV[4],
+          iV = kV >> 5 & 1,
+          fV = kV >> 2 & 1,
+          KV = 3 & kV,
+          yV = kV >> 6;
+        8 & kV && IV(0);
+        let XV = 6 - iV;
+        const MV = 3 == KV ? 4 : KV,
+          LV = dV(VV, XV, MV);
+        XV += MV;
+        const jV = yV ? 1 << yV : iV,
+          RV = dV(VV, XV, jV) + (1 == yV && 256);
+        let eV = RV;
+        if (!iV) {
+          const GV = 1 << 10 + (VV[5] >> 3);
+          eV = GV + (GV >> 3) * (7 & VV[5])
         }
-        Uk > 2145386496 && dk(1);
-        const gk = new Gk((1 == mk ? Xk || Uk : mk ? 0 : Uk) + 12);
-        return gk[0] = 1, gk[4] = 4, gk[8] = 8, {
-          b: jk + ek,
+        eV > 2145386496 && IV(1);
+        const gV = new FV((1 == GV ? RV || eV : GV ? 0 : eV) + 12);
+        return gV[0] = 1, gV[4] = 4, gV[8] = 8, {
+          b: XV + jV,
           y: 0,
           l: 0,
-          d: nk,
-          w: mk && 1 != mk ? mk : gk.subarray(12),
-          e: Uk,
-          o: new ck(gk.buffer, 0, 3),
-          u: Xk,
-          c: xk,
-          m: Math.min(131072, Uk)
+          d: LV,
+          w: GV && 1 != GV ? GV : gV.subarray(12),
+          e: eV,
+          o: new lV(gV.buffer, 0, 3),
+          u: RV,
+          c: fV,
+          m: Math.min(131072, eV)
         }
       }
-      if (25481893 == (Qk >> 4 | kk[3] << 20)) return 8 + (((hk = kk)[xk = 4] | hk[xk + 1] << 8 | hk[xk + 2] << 16 | hk[xk + 3] << 24) >>> 0);
-      var hk, xk;
-      dk(0)
+      if (25481893 == (kV >> 4 | VV[3] << 20)) return 8 + (((iV = VV)[fV = 4] | iV[fV + 1] << 8 | iV[fV + 2] << 16 | iV[fV + 3] << 24) >>> 0);
+      var iV, fV;
+      IV(0)
     },
-    Mk = kk => {
-      let mk = 0;
-      for (; 1 << mk <= kk; ++mk);
-      return mk - 1
+    MV = VV => {
+      let GV = 0;
+      for (; 1 << GV <= VV; ++GV);
+      return GV - 1
     },
-    nk = (kk, ck, xk) => {
-      let Hk = 4 + (ck << 3);
-      const Jk = 5 + (15 & kk[ck]);
-      Jk > xk && dk(3);
-      const Zk = 1 << Jk;
-      let jk = Zk,
-        nk = -1,
-        ek = -1,
-        Xk = -1,
-        Uk = Zk;
-      const gk = new mk(512 + (Zk << 2)),
-        lk = new hk(gk, 0, 256),
-        pk = new Qk(gk, 0, 256),
-        qk = new Qk(gk, 512, Zk),
-        Ck = 512 + (Zk << 1),
-        Rk = new Gk(gk, Ck, Zk),
-        Pk = new Gk(gk, Ck + Zk);
-      for (; nk < 255 && jk > 0;) {
-        const mk = Mk(jk + 1),
-          Gk = Hk >> 3,
-          Qk = (1 << mk + 1) - 1;
-        let hk = (kk[Gk] | kk[Gk + 1] << 8 | kk[Gk + 2] << 16) >> (7 & Hk) & Qk;
-        const ck = (1 << mk) - 1,
-          xk = Qk - jk - 1,
-          Jk = hk & ck;
-        if (Jk < xk ? (Hk += mk, hk = Jk) : (Hk += mk + 1, hk > ck && (hk -= xk)), lk[++nk] = --hk, -1 == hk ? (jk += hk, Rk[--Uk] = nk) : jk -= hk, !hk)
+    LV = (VV, lV, fV) => {
+      let KV = 4 + (lV << 3);
+      const yV = 5 + (15 & VV[lV]);
+      yV > fV && IV(3);
+      const dV = 1 << yV;
+      let XV = dV,
+        LV = -1,
+        jV = -1,
+        RV = -1,
+        eV = dV;
+      const gV = new GV(512 + (dV << 2)),
+        YV = new iV(gV, 0, 256),
+        wV = new kV(gV, 0, 256),
+        oV = new kV(gV, 512, dV),
+        OV = 512 + (dV << 1),
+        tV = new FV(gV, OV, dV),
+        qV = new FV(gV, OV + dV);
+      for (; LV < 255 && XV > 0;) {
+        const GV = MV(XV + 1),
+          FV = KV >> 3,
+          kV = (1 << GV + 1) - 1;
+        let iV = (VV[FV] | VV[FV + 1] << 8 | VV[FV + 2] << 16) >> (7 & KV) & kV;
+        const lV = (1 << GV) - 1,
+          fV = kV - XV - 1,
+          yV = iV & lV;
+        if (yV < fV ? (KV += GV, iV = yV) : (KV += GV + 1, iV > lV && (iV -= fV)), YV[++LV] = --iV, -1 == iV ? (XV += iV, tV[--eV] = LV) : XV -= iV, !iV)
           do {
-            const mk = Hk >> 3;
-            ek = (kk[mk] | kk[mk + 1] << 8) >> (7 & Hk) & 3, Hk += 2, nk += ek
-          } while (3 == ek)
-      }(nk > 255 || jk) && dk(0);
-      let Lk = 0;
-      const ik = (Zk >> 1) + (Zk >> 3) + 3,
-        Ik = Zk - 1;
-      for (let mk = 0; mk <= nk; ++mk) {
-        const kk = lk[mk];
-        if (kk < 1) pk[mk] = -kk;
+            const GV = KV >> 3;
+            jV = (VV[GV] | VV[GV + 1] << 8) >> (7 & KV) & 3, KV += 2, LV += jV
+          } while (3 == jV)
+      }(LV > 255 || XV) && IV(0);
+      let AV = 0;
+      const TV = (dV >> 1) + (dV >> 3) + 3,
+        cV = dV - 1;
+      for (let GV = 0; GV <= LV; ++GV) {
+        const VV = YV[GV];
+        if (VV < 1) wV[GV] = -VV;
         else
-          for (Xk = 0; Xk < kk; ++Xk) {
-            Rk[Lk] = mk;
+          for (RV = 0; RV < VV; ++RV) {
+            tV[AV] = GV;
             do {
-              Lk = Lk + ik & Ik
-            } while (Lk >= Uk)
+              AV = AV + TV & cV
+            } while (AV >= eV)
           }
       }
-      for (Lk && dk(0), Xk = 0; Xk < Zk; ++Xk) {
-        const kk = pk[Rk[Xk]]++,
-          mk = Pk[Xk] = Jk - Mk(kk);
-        qk[Xk] = (kk << mk) - Zk
+      for (AV && IV(0), RV = 0; RV < dV; ++RV) {
+        const VV = wV[tV[RV]]++,
+          GV = qV[RV] = yV - MV(VV);
+        oV[RV] = (VV << GV) - dV
       }
-      return [Hk + 7 >> 3, {
-        b: Jk,
-        s: Rk,
-        n: Pk,
-        t: qk
+      return [KV + 7 >> 3, {
+        b: yV,
+        s: tV,
+        n: qV,
+        t: oV
       }]
     },
-    ek = nk(new Gk([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Xk = nk(new Gk([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Uk = nk(new Gk([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    gk = (kk, mk) => {
-      const Gk = kk.length,
-        Qk = new ck(Gk);
-      for (let hk = 0; hk < Gk; ++hk) Qk[hk] = mk, mk += 1 << kk[hk];
-      return Qk
+    jV = LV(new FV([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    RV = LV(new FV([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    eV = LV(new FV([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    gV = (VV, GV) => {
+      const FV = VV.length,
+        kV = new lV(FV);
+      for (let iV = 0; iV < FV; ++iV) kV[iV] = GV, GV += 1 << VV[iV];
+      return kV
     },
-    lk = new Gk(new ck([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    pk = gk(lk, 0),
-    qk = new Gk(new ck([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Ck = gk(qk, 3),
-    Rk = (kk, mk, Gk) => {
-      const Qk = kk.length,
-        hk = mk.length,
-        ck = kk[Qk - 1],
-        xk = (1 << Gk.b) - 1,
-        Hk = -Gk.b;
-      ck || dk(0);
-      let Jk = 0,
-        Zk = Gk.b,
-        jk = (Qk << 3) - 8 + Mk(ck) - Zk,
-        nk = -1;
-      for (; jk > Hk && nk < hk;) {
-        const Qk = jk >> 3;
-        Jk = (Jk << Zk | (kk[Qk] | kk[Qk + 1] << 8 | kk[Qk + 2] << 16) >> (7 & jk)) & xk, mk[++nk] = Gk.s[Jk], jk -= Zk = Gk.n[Jk]
+    YV = new FV(new lV([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    wV = gV(YV, 0),
+    oV = new FV(new lV([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    OV = gV(oV, 3),
+    tV = (VV, GV, FV) => {
+      const kV = VV.length,
+        iV = GV.length,
+        lV = VV[kV - 1],
+        fV = (1 << FV.b) - 1,
+        KV = -FV.b;
+      lV || IV(0);
+      let yV = 0,
+        dV = FV.b,
+        XV = (kV << 3) - 8 + MV(lV) - dV,
+        LV = -1;
+      for (; XV > KV && LV < iV;) {
+        const kV = XV >> 3;
+        yV = (yV << dV | (VV[kV] | VV[kV + 1] << 8 | VV[kV + 2] << 16) >> (7 & XV)) & fV, GV[++LV] = FV.s[yV], XV -= dV = FV.n[yV]
       }
-      jk == Hk && nk + 1 == hk || dk(0)
+      XV == KV && LV + 1 == iV || IV(0)
     },
-    Pk = (kk, mk, Gk) => {
-      let Qk = 6;
-      const hk = mk.length + 3 >> 2,
-        ck = hk << 1,
-        xk = hk + ck;
-      Rk(kk.subarray(Qk, Qk += kk[0] | kk[1] << 8), mk.subarray(0, hk), Gk), Rk(kk.subarray(Qk, Qk += kk[2] | kk[3] << 8), mk.subarray(hk, ck), Gk), Rk(kk.subarray(Qk, Qk += kk[4] | kk[5] << 8), mk.subarray(ck, xk), Gk), Rk(kk.subarray(Qk), mk.subarray(xk), Gk)
+    qV = (VV, GV, FV) => {
+      let kV = 6;
+      const iV = GV.length + 3 >> 2,
+        lV = iV << 1,
+        fV = iV + lV;
+      tV(VV.subarray(kV, kV += VV[0] | VV[1] << 8), GV.subarray(0, iV), FV), tV(VV.subarray(kV, kV += VV[2] | VV[3] << 8), GV.subarray(iV, lV), FV), tV(VV.subarray(kV, kV += VV[4] | VV[5] << 8), GV.subarray(lV, fV), FV), tV(VV.subarray(kV), GV.subarray(fV), FV)
     },
-    Lk = (kk, mk, hk) => {
-      let ck = mk.b;
-      const Jk = kk[ck],
-        Zk = Jk >> 1 & 3;
-      mk.l = 1 & Jk;
-      const jk = Jk >> 3 | kk[ck + 1] << 5 | kk[ck + 2] << 13,
-        gk = (ck += 3) + jk;
-      if (1 == Zk) {
-        if (ck >= kk.length) return;
-        return mk.b = ck + 1, hk ? (Hk(hk, kk[ck], mk.y, mk.y += jk), hk) : Hk(new Gk(jk), kk[ck])
+    AV = (VV, GV, iV) => {
+      let lV = GV.b;
+      const yV = VV[lV],
+        dV = yV >> 1 & 3;
+      GV.l = 1 & yV;
+      const XV = yV >> 3 | VV[lV + 1] << 5 | VV[lV + 2] << 13,
+        gV = (lV += 3) + XV;
+      if (1 == dV) {
+        if (lV >= VV.length) return;
+        return GV.b = lV + 1, iV ? (KV(iV, VV[lV], GV.y, GV.y += XV), iV) : KV(new FV(XV), VV[lV])
       }
-      if (!(gk > kk.length)) {
-        if (0 == Zk) return mk.b = gk, hk ? (hk.set(kk.subarray(ck, gk), mk.y), mk.y += jk, hk) : xk(kk, ck, gk);
-        if (2 == Zk) {
-          const Jk = kk[ck],
-            Zk = 3 & Jk,
-            jk = Jk >> 2 & 3;
-          let Lk = Jk >> 4,
-            ik = 0,
-            Ik = 0;
-          Zk < 2 ? 1 & jk ? Lk |= kk[++ck] << 4 | (2 & jk && kk[++ck] << 12) : Lk = Jk >> 3 : (Ik = jk, jk < 2 ? (Lk |= (63 & kk[++ck]) << 4, ik = kk[ck] >> 6 | kk[++ck] << 2) : 2 == jk ? (Lk |= kk[++ck] << 4 | (3 & kk[++ck]) << 12, ik = kk[ck] >> 2 | kk[++ck] << 6) : (Lk |= kk[++ck] << 4 | (63 & kk[++ck]) << 12, ik = kk[ck] >> 6 | kk[++ck] << 2 | kk[++ck] << 10)), ++ck;
-          let Tk = hk ? hk.subarray(mk.y, mk.y + mk.m) : new Gk(mk.m),
-            vk = Tk.length - Lk;
-          if (vk < 0 && dk(0), 0 == Zk) Tk.set(kk.subarray(ck, ck += Lk), vk);
-          else if (1 == Zk) Hk(Tk, kk[ck++], vk);
+      if (!(gV > VV.length)) {
+        if (0 == dV) return GV.b = gV, iV ? (iV.set(VV.subarray(lV, gV), GV.y), GV.y += XV, iV) : fV(VV, lV, gV);
+        if (2 == dV) {
+          const yV = VV[lV],
+            dV = 3 & yV,
+            XV = yV >> 2 & 3;
+          let AV = yV >> 4,
+            TV = 0,
+            cV = 0;
+          dV < 2 ? 1 & XV ? AV |= VV[++lV] << 4 | (2 & XV && VV[++lV] << 12) : AV = yV >> 3 : (cV = XV, XV < 2 ? (AV |= (63 & VV[++lV]) << 4, TV = VV[lV] >> 6 | VV[++lV] << 2) : 2 == XV ? (AV |= VV[++lV] << 4 | (3 & VV[++lV]) << 12, TV = VV[lV] >> 2 | VV[++lV] << 6) : (AV |= VV[++lV] << 4 | (63 & VV[++lV]) << 12, TV = VV[lV] >> 6 | VV[++lV] << 2 | VV[++lV] << 10)), ++lV;
+          let pV = iV ? iV.subarray(GV.y, GV.y + GV.m) : new FV(GV.m),
+            aV = pV.length - AV;
+          if (aV < 0 && IV(0), 0 == dV) pV.set(VV.subarray(lV, lV += AV), aV);
+          else if (1 == dV) KV(pV, VV[lV++], aV);
           else {
-            let hk = mk.h;
-            if (2 == Zk) {
-              const xk = ((kk, mk) => {
-                let hk = 0,
-                  ck = -1;
-                const xk = new Gk(292),
-                  Jk = kk[mk],
-                  Zk = xk.subarray(0, 256),
-                  jk = xk.subarray(256, 268),
-                  ek = new Qk(xk.buffer, 268);
-                if (Jk < 128) {
-                  const [Gk, Qk] = nk(kk, mk + 1, 6), hk = Gk << 3, xk = kk[mk += Jk];
-                  xk || dk(0);
-                  let Hk = 0,
-                    jk = 0,
-                    ek = Qk.b,
-                    Xk = ek,
-                    Uk = (++mk << 3) - 8 + Mk(xk);
-                  for (; ck > 254 && dk(0), Uk -= ek, !(Uk < hk);) {
-                    let mk = Uk >> 3;
-                    if (Hk += (kk[mk] | kk[mk + 1] << 8) >> (7 & Uk) & (1 << ek) - 1, Zk[++ck] = Qk.s[Hk], Uk -= Xk, Uk < hk) break;
-                    mk = Uk >> 3, jk += (kk[mk] | kk[mk + 1] << 8) >> (7 & Uk) & (1 << Xk) - 1, Zk[++ck] = Qk.s[jk], ek = Qk.n[Hk], Hk = Qk.t[Hk], Xk = Qk.n[jk], jk = Qk.t[jk]
-                  }++ck > 255 && dk(0)
+            let iV = GV.h;
+            if (2 == dV) {
+              const fV = ((VV, GV) => {
+                let iV = 0,
+                  lV = -1;
+                const fV = new FV(292),
+                  yV = VV[GV],
+                  dV = fV.subarray(0, 256),
+                  XV = fV.subarray(256, 268),
+                  jV = new kV(fV.buffer, 268);
+                if (yV < 128) {
+                  const [FV, kV] = LV(VV, GV + 1, 6), iV = FV << 3, fV = VV[GV += yV];
+                  fV || IV(0);
+                  let KV = 0,
+                    XV = 0,
+                    jV = kV.b,
+                    RV = jV,
+                    eV = (++GV << 3) - 8 + MV(fV);
+                  for (; lV > 254 && IV(0), eV -= jV, !(eV < iV);) {
+                    let GV = eV >> 3;
+                    if (KV += (VV[GV] | VV[GV + 1] << 8) >> (7 & eV) & (1 << jV) - 1, dV[++lV] = kV.s[KV], eV -= RV, eV < iV) break;
+                    GV = eV >> 3, XV += (VV[GV] | VV[GV + 1] << 8) >> (7 & eV) & (1 << RV) - 1, dV[++lV] = kV.s[XV], jV = kV.n[KV], KV = kV.t[KV], RV = kV.n[XV], XV = kV.t[XV]
+                  }++lV > 255 && IV(0)
                 } else {
-                  for (ck = Jk - 127; hk < ck; hk += 2) {
-                    const Gk = kk[++mk];
-                    Zk[hk] = Gk >> 4, Zk[hk + 1] = 15 & Gk
-                  }++mk
+                  for (lV = yV - 127; iV < lV; iV += 2) {
+                    const FV = VV[++GV];
+                    dV[iV] = FV >> 4, dV[iV + 1] = 15 & FV
+                  }++GV
                 }
-                let Xk = 0;
-                for (hk = 0; hk < ck; ++hk) {
-                  const kk = Zk[hk];
-                  kk > 11 && dk(0), Xk += kk && 1 << kk - 1
+                let RV = 0;
+                for (iV = 0; iV < lV; ++iV) {
+                  const VV = dV[iV];
+                  VV > 11 && IV(0), RV += VV && 1 << VV - 1
                 }
-                const Uk = Mk(Xk) + 1,
-                  gk = 1 << Uk,
-                  lk = gk - Xk;
-                for (lk & lk - 1 && dk(0), Zk[ck++] = Mk(lk) + 1, hk = 0; hk < ck; ++hk) {
-                  const kk = Zk[hk];
-                  ++jk[Zk[hk] = kk && Uk + 1 - kk]
+                const eV = MV(RV) + 1,
+                  gV = 1 << eV,
+                  YV = gV - RV;
+                for (YV & YV - 1 && IV(0), dV[lV++] = MV(YV) + 1, iV = 0; iV < lV; ++iV) {
+                  const VV = dV[iV];
+                  ++XV[dV[iV] = VV && eV + 1 - VV]
                 }
-                const pk = new Gk(gk << 1),
-                  qk = pk.subarray(0, gk),
-                  Ck = pk.subarray(gk);
-                for (ek[Uk] = 0, hk = Uk; hk > 0; --hk) {
-                  const kk = ek[hk];
-                  Hk(Ck, hk, kk, ek[hk - 1] = kk + jk[hk] * (1 << Uk - hk))
+                const wV = new FV(gV << 1),
+                  oV = wV.subarray(0, gV),
+                  OV = wV.subarray(gV);
+                for (jV[eV] = 0, iV = eV; iV > 0; --iV) {
+                  const VV = jV[iV];
+                  KV(OV, iV, VV, jV[iV - 1] = VV + XV[iV] * (1 << eV - iV))
                 }
-                for (ek[0] != gk && dk(0), hk = 0; hk < ck; ++hk) {
-                  const kk = Zk[hk];
-                  if (kk) {
-                    const mk = ek[kk];
-                    Hk(qk, hk, mk, ek[kk] = mk + (1 << Uk - kk))
+                for (jV[0] != gV && IV(0), iV = 0; iV < lV; ++iV) {
+                  const VV = dV[iV];
+                  if (VV) {
+                    const GV = jV[VV];
+                    KV(oV, iV, GV, jV[VV] = GV + (1 << eV - VV))
                   }
                 }
-                return [mk, {
-                  n: Ck,
-                  b: Uk,
-                  s: qk
+                return [GV, {
+                  n: OV,
+                  b: eV,
+                  s: oV
                 }]
-              })(kk, ck);
-              ik += ck - (ck = xk[0]), mk.h = hk = xk[1]
-            } else hk || dk(0);
-            (Ik ? Pk : Rk)(kk.subarray(ck, ck += ik), Tk.subarray(vk), hk)
+              })(VV, lV);
+              TV += lV - (lV = fV[0]), GV.h = iV = fV[1]
+            } else iV || IV(0);
+            (cV ? qV : tV)(VV.subarray(lV, lV += TV), pV.subarray(aV), iV)
           }
-          let Sk = kk[ck++];
-          if (Sk) {
-            255 == Sk ? Sk = 32512 + (kk[ck++] | kk[ck++] << 8) : Sk > 127 && (Sk = Sk - 128 << 8 | kk[ck++]);
-            const Hk = kk[ck++];
-            3 & Hk && dk(0);
-            const Jk = [Xk, Uk, ek];
-            for (let hk = 2; hk > -1; --hk) {
-              const xk = Hk >> 2 + (hk << 1) & 3;
-              if (1 == xk) {
-                const mk = new Gk([0, 0, kk[ck++]]);
-                Jk[hk] = {
-                  s: mk.subarray(2, 3),
-                  n: mk.subarray(0, 1),
-                  t: new Qk(mk.buffer, 0, 1),
+          let BV = VV[lV++];
+          if (BV) {
+            255 == BV ? BV = 32512 + (VV[lV++] | VV[lV++] << 8) : BV > 127 && (BV = BV - 128 << 8 | VV[lV++]);
+            const KV = VV[lV++];
+            3 & KV && IV(0);
+            const yV = [RV, eV, jV];
+            for (let iV = 2; iV > -1; --iV) {
+              const fV = KV >> 2 + (iV << 1) & 3;
+              if (1 == fV) {
+                const GV = new FV([0, 0, VV[lV++]]);
+                yV[iV] = {
+                  s: GV.subarray(2, 3),
+                  n: GV.subarray(0, 1),
+                  t: new kV(GV.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == xk ? [ck, Jk[hk]] = nk(kk, ck, 9 - (1 & hk)) : 3 == xk && (mk.t || dk(0), Jk[hk] = mk.t[hk])
+              } else 2 == fV ? [lV, yV[iV]] = LV(VV, lV, 9 - (1 & iV)) : 3 == fV && (GV.t || IV(0), yV[iV] = GV.t[iV])
             }
-            const [Zk, jk, Rk] = mk.t = Jk, Pk = kk[gk - 1];
-            Pk || dk(0);
-            let Lk = (gk << 3) - 8 + Mk(Pk) - Rk.b,
-              ik = Lk >> 3,
-              Ik = 0,
-              uk = (kk[ik] | kk[ik + 1] << 8) >> (7 & Lk) & (1 << Rk.b) - 1;
-            ik = (Lk -= jk.b) >> 3;
-            let Dk = (kk[ik] | kk[ik + 1] << 8) >> (7 & Lk) & (1 << jk.b) - 1;
-            ik = (Lk -= Zk.b) >> 3;
-            let ak = (kk[ik] | kk[ik + 1] << 8) >> (7 & Lk) & (1 << Zk.b) - 1;
-            for (++Sk; --Sk;) {
-              const Gk = Rk.s[uk],
-                Qk = Rk.n[uk],
-                hk = Zk.s[ak],
-                ck = Zk.n[ak],
-                xk = jk.s[Dk],
-                Hk = jk.n[Dk];
-              ik = (Lk -= xk) >> 3;
-              const Jk = 1 << xk;
-              let Mk = Jk + ((kk[ik] | kk[ik + 1] << 8 | kk[ik + 2] << 16 | kk[ik + 3] << 24) >>> (7 & Lk) & Jk - 1);
-              ik = (Lk -= qk[hk]) >> 3;
-              let nk = Ck[hk] + ((kk[ik] | kk[ik + 1] << 8 | kk[ik + 2] << 16) >> (7 & Lk) & (1 << qk[hk]) - 1);
-              ik = (Lk -= lk[Gk]) >> 3;
-              const ek = pk[Gk] + ((kk[ik] | kk[ik + 1] << 8 | kk[ik + 2] << 16) >> (7 & Lk) & (1 << lk[Gk]) - 1);
-              if ((Lk < 0 || vk + ek > Tk.length || Ik + ek + nk > Tk.length) && dk(0), ik = (Lk -= Qk) >> 3, uk = Rk.t[uk] + ((kk[ik] | kk[ik + 1] << 8) >> (7 & Lk) & (1 << Qk) - 1), ik = (Lk -= ck) >> 3, ak = Zk.t[ak] + ((kk[ik] | kk[ik + 1] << 8) >> (7 & Lk) & (1 << ck) - 1), ik = (Lk -= Hk) >> 3, Dk = jk.t[Dk] + ((kk[ik] | kk[ik + 1] << 8) >> (7 & Lk) & (1 << Hk) - 1), Mk > 3) mk.o[2] = mk.o[1], mk.o[1] = mk.o[0], mk.o[0] = Mk -= 3;
+            const [dV, XV, tV] = GV.t = yV, qV = VV[gV - 1];
+            qV || IV(0);
+            let AV = (gV << 3) - 8 + MV(qV) - tV.b,
+              TV = AV >> 3,
+              cV = 0,
+              mV = (VV[TV] | VV[TV + 1] << 8) >> (7 & AV) & (1 << tV.b) - 1;
+            TV = (AV -= XV.b) >> 3;
+            let DV = (VV[TV] | VV[TV + 1] << 8) >> (7 & AV) & (1 << XV.b) - 1;
+            TV = (AV -= dV.b) >> 3;
+            let CV = (VV[TV] | VV[TV + 1] << 8) >> (7 & AV) & (1 << dV.b) - 1;
+            for (++BV; --BV;) {
+              const FV = tV.s[mV],
+                kV = tV.n[mV],
+                iV = dV.s[CV],
+                lV = dV.n[CV],
+                fV = XV.s[DV],
+                KV = XV.n[DV];
+              TV = (AV -= fV) >> 3;
+              const yV = 1 << fV;
+              let MV = yV + ((VV[TV] | VV[TV + 1] << 8 | VV[TV + 2] << 16 | VV[TV + 3] << 24) >>> (7 & AV) & yV - 1);
+              TV = (AV -= oV[iV]) >> 3;
+              let LV = OV[iV] + ((VV[TV] | VV[TV + 1] << 8 | VV[TV + 2] << 16) >> (7 & AV) & (1 << oV[iV]) - 1);
+              TV = (AV -= YV[FV]) >> 3;
+              const jV = wV[FV] + ((VV[TV] | VV[TV + 1] << 8 | VV[TV + 2] << 16) >> (7 & AV) & (1 << YV[FV]) - 1);
+              if ((AV < 0 || aV + jV > pV.length || cV + jV + LV > pV.length) && IV(0), TV = (AV -= kV) >> 3, mV = tV.t[mV] + ((VV[TV] | VV[TV + 1] << 8) >> (7 & AV) & (1 << kV) - 1), TV = (AV -= lV) >> 3, CV = dV.t[CV] + ((VV[TV] | VV[TV + 1] << 8) >> (7 & AV) & (1 << lV) - 1), TV = (AV -= KV) >> 3, DV = XV.t[DV] + ((VV[TV] | VV[TV + 1] << 8) >> (7 & AV) & (1 << KV) - 1), MV > 3) GV.o[2] = GV.o[1], GV.o[1] = GV.o[0], GV.o[0] = MV -= 3;
               else {
-                const kk = Mk - (0 != ek);
-                kk ? (Mk = 3 == kk ? mk.o[0] - 1 : mk.o[kk], kk > 1 && (mk.o[2] = mk.o[1]), mk.o[1] = mk.o[0], mk.o[0] = Mk) : Mk = mk.o[0]
+                const VV = MV - (0 != jV);
+                VV ? (MV = 3 == VV ? GV.o[0] - 1 : GV.o[VV], VV > 1 && (GV.o[2] = GV.o[1]), GV.o[1] = GV.o[0], GV.o[0] = MV) : MV = GV.o[0]
               }
-              for (let kk = 0; kk < ek; ++kk) Tk[Ik + kk] = Tk[vk + kk];
-              Ik += ek, vk += ek;
-              let Xk = Ik - Mk;
-              if (Xk < 0) {
-                let kk = -Xk;
-                const Gk = mk.e + Xk;
-                Gk < 0 && dk(4), kk > nk && (kk = nk);
-                for (let Qk = 0; Qk < kk; ++Qk) Tk[Ik + Qk] = mk.w[Gk + Qk];
-                Ik += kk, nk -= kk, Xk = 0
+              for (let VV = 0; VV < jV; ++VV) pV[cV + VV] = pV[aV + VV];
+              cV += jV, aV += jV;
+              let RV = cV - MV;
+              if (RV < 0) {
+                let VV = -RV;
+                const FV = GV.e + RV;
+                FV < 0 && IV(4), VV > LV && (VV = LV);
+                for (let kV = 0; kV < VV; ++kV) pV[cV + kV] = GV.w[FV + kV];
+                cV += VV, LV -= VV, RV = 0
               }
-              for (let kk = 0; kk < nk; ++kk) Tk[Ik + kk] = Tk[Xk + kk];
-              Ik += nk
+              for (let VV = 0; VV < LV; ++VV) pV[cV + VV] = pV[RV + VV];
+              cV += LV
             }
-            if (Ik != vk)
-              for (; vk < Tk.length;) Tk[Ik++] = Tk[vk++];
-            else Ik = Tk.length;
-            hk ? mk.y += Ik : Tk = xk(Tk, 0, Ik)
-          } else if (hk) {
-            if (mk.y += Lk, vk)
-              for (let kk = 0; kk < Lk; ++kk) Tk[kk] = Tk[vk + kk]
-          } else vk && (Tk = xk(Tk, vk));
-          return mk.b = gk, Tk
+            if (cV != aV)
+              for (; aV < pV.length;) pV[cV++] = pV[aV++];
+            else cV = pV.length;
+            iV ? GV.y += cV : pV = fV(pV, 0, cV)
+          } else if (iV) {
+            if (GV.y += AV, aV)
+              for (let VV = 0; VV < AV; ++VV) pV[VV] = pV[aV + VV]
+          } else aV && (pV = fV(pV, aV));
+          return GV.b = gV, pV
         }
-        dk(2)
+        IV(2)
       }
     };
-  class ik {
+  class TV {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(kk) {
-      this.size = kk
+    constructor(VV) {
+      this.size = VV
     }
-    push(kk) {
+    push(VV) {
       if (this.done) return;
-      if (this.parts.push(kk), this.held += kk.length, this.held < this.needed) return;
-      const mk = ((kk, mk) => {
-        if (1 == kk.length) return kk[0];
-        const Qk = new Gk(mk);
-        for (let Gk = 0, hk = 0; Gk < kk.length; ++Gk) {
-          const mk = kk[Gk];
-          Qk.set(mk, hk), hk += mk.length
+      if (this.parts.push(VV), this.held += VV.length, this.held < this.needed) return;
+      const GV = ((VV, GV) => {
+        if (1 == VV.length) return VV[0];
+        const kV = new FV(GV);
+        for (let FV = 0, iV = 0; FV < VV.length; ++FV) {
+          const GV = VV[FV];
+          kV.set(GV, iV), iV += GV.length
         }
-        return Qk
+        return kV
       })(this.parts, this.held);
-      let Qk = this.st;
-      if (!Qk) {
-        const kk = jk(mk, new Gk(0));
-        "number" != typeof kk && kk.u === this.size || dk(0, `not a zstd frame of ${this.size} bytes`), Qk = this.st = jk(mk, 1), Qk.e = 0, this.output = Qk.w
+      let kV = this.st;
+      if (!kV) {
+        const VV = XV(GV, new FV(0));
+        "number" != typeof VV && VV.u === this.size || IV(0, `not a zstd frame of ${this.size} bytes`), kV = this.st = XV(GV, 1), kV.e = 0, this.output = kV.w
       }
       for (;;) {
-        const kk = mk.length - Qk.b;
-        if (kk < 3) {
+        const VV = GV.length - kV.b;
+        if (VV < 3) {
           this.needed = 3;
           break
         }
-        const Gk = mk[Qk.b],
-          hk = Gk >> 1 & 3;
-        3 == hk && dk(2);
-        const ck = Gk >> 3 | mk[Qk.b + 1] << 5 | mk[Qk.b + 2] << 13;
-        ck > Qk.m && dk(0), 0 == hk && Qk.y + ck > Qk.u && dk(0);
-        const xk = 1 == hk ? 4 : 3 + ck;
-        if (kk < xk) {
-          this.needed = xk;
+        const FV = GV[kV.b],
+          iV = FV >> 1 & 3;
+        3 == iV && IV(2);
+        const lV = FV >> 3 | GV[kV.b + 1] << 5 | GV[kV.b + 2] << 13;
+        lV > kV.m && IV(0), 0 == iV && kV.y + lV > kV.u && IV(0);
+        const fV = 1 == iV ? 4 : 3 + lV;
+        if (VV < fV) {
+          this.needed = fV;
           break
         }
-        if (Lk(mk, Qk, Qk.w) || dk(5), Qk.e = Qk.y, (Qk.y > Qk.u || Qk.l && Qk.y != Qk.u) && dk(0), Qk.l) {
+        if (AV(GV, kV, kV.w) || IV(5), kV.e = kV.y, (kV.y > kV.u || kV.l && kV.y != kV.u) && IV(0), kV.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = Qk.y;
-      const hk = mk.subarray(Qk.b);
-      this.parts = hk.length ? [hk] : [], this.held = hk.length, Qk.b = 0
+      this.decoded = kV.y;
+      const iV = GV.subarray(kV.b);
+      this.parts = iV.length ? [iV] : [], this.held = iV.length, kV.b = 0
     }
   }
-  class Ik {
+  class cV {
     post;
     href = "";
-    Yj = null;
+    pX = null;
     given = 0;
     stopped = !1;
-    constructor(kk) {
-      this.post = kk
+    constructor(VV) {
+      this.post = VV
     }
-    take(mk) {
+    take(GV) {
       if (!this.stopped) try {
-        this.answer(mk)
-      } catch (Gk) {
-        this.stop(Gk instanceof RangeError ? `out of memory decoding ${this.href}: ${kk(Gk)}` : `${this.href} did not decode: ${kk(Gk)}`)
+        this.answer(GV)
+      } catch (FV) {
+        this.stop(FV instanceof RangeError ? `out of memory decoding ${this.href}: ${VV(FV)}` : `${this.href} did not decode: ${VV(FV)}`)
       }
     }
-    answer(kk) {
-      if (null === this.Yj) {
-        const [mk, Gk] = kk;
-        return this.href = mk, void(this.Yj = new ik(Gk))
+    answer(VV) {
+      if (null === this.pX) {
+        const [GV, FV] = VV;
+        return this.href = GV, void(this.pX = new TV(FV))
       }
-      if (null === kk) return void this.stop(`${this.href} ended before its module did`);
-      const mk = this.Yj;
-      mk.push(kk);
+      if (null === VV) return void this.stop(`${this.href} ended before its module did`);
+      const GV = this.pX;
+      GV.push(VV);
       const {
-        output: Gk,
-        decoded: Qk
-      } = mk;
-      if (null !== Gk && Qk > this.given) {
-        const kk = Gk.slice(this.given, Qk).buffer;
-        this.given = Qk, this.post(kk, [kk])
+        output: FV,
+        decoded: kV
+      } = GV;
+      if (null !== FV && kV > this.given) {
+        const VV = FV.slice(this.given, kV).buffer;
+        this.given = kV, this.post(VV, [VV])
       }
-      mk.done && this.stop(!0)
+      GV.done && this.stop(!0)
     }
-    stop(kk) {
-      this.stopped = !0, this.post(kk)
+    stop(VV) {
+      this.stopped = !0, this.post(VV)
     }
   }
-  const Tk = globalThis.WorkerGlobalScope;
-  if (void 0 !== Tk && globalThis instanceof Tk) {
-    const kk = globalThis,
-      mk = new Ik((function(mk) {
-        let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        kk.postMessage(mk, Gk)
+  const pV = globalThis.WorkerGlobalScope;
+  if (void 0 !== pV && globalThis instanceof pV) {
+    const VV = globalThis,
+      GV = new cV((function(GV) {
+        let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        VV.postMessage(GV, FV)
       }));
-    kk.addEventListener("message", (kk => {
+    VV.addEventListener("message", (VV => {
       let {
-        data: Gk
-      } = kk;
-      mk.take(Gk)
+        data: FV
+      } = VV;
+      GV.take(FV)
     }))
   }
 })();

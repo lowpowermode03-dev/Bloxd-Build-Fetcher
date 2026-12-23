@@ -1,743 +1,587 @@
 export const id = 224;
 export const ids = [224];
 export const modules = {
-  42380: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => JI,
-      h: () => hI,
-      k: () => HI,
-      n: () => zI,
-      o: () => TI,
-      r: () => pI,
-      v: () => BI
+  42367: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => eV,
+      f: () => YV,
+      i: () => LV,
+      m: () => oV,
+      o: () => MV,
+      q: () => wV,
+      t: () => gV
     });
-    var AI = eI(39175),
-      XI = eI(4155),
-      aI = eI(4162),
-      KI = eI(12583),
-      SI = eI(1840),
-      fI = eI(6488),
-      GI = eI(73),
-      uI = eI(97),
-      yI = eI(1336);
+    var kV = FV(39246),
+      iV = FV(4327),
+      lV = FV(4334),
+      fV = FV(12809),
+      KV = FV(1966),
+      yV = FV(6679),
+      IV = FV(76),
+      dV = FV(89),
+      XV = FV(1444);
 
-    function TI() {
-      var II;
-      return (0, SI.m)(XI.g, (0, XI.w)()), (0, yI.jsx)(yI.Fragment, {
-        children: null === (II = (0, XI.w)()) || void 0 === II ? void 0 : II.content
+    function MV() {
+      var VV;
+      return (0, KV.f)(iV.d, (0, iV.A)()), (0, XV.jsx)(XV.Fragment, {
+        children: null === (VV = (0, iV.A)()) || void 0 === VV ? void 0 : VV.content
       })
     }
 
-    function HI(II) {
-      var LI;
+    function LV(VV) {
+      var GV;
       let {
-        show: eI
-      } = II;
-      (0, SI.m)(XI.g, (0, XI.w)());
-      const fI = null === (LI = (0, XI.w)()) || void 0 === LI ? void 0 : LI.menu;
-      return (0, GI.useEffect)((() => {
-        var II;
-        eI || (null === fI || void 0 === fI || null === (II = fI.onClose) || void 0 === II || II.call(fI), (0, aI.p)())
-      }), [eI, fI]), (0, GI.useEffect)((() => eI ? (0, KI.f)(aI.v, aI.e) : void 0), [eI]), (0, yI.jsx)(AI.e, {
-        showing: eI,
+        show: FV
+      } = VV;
+      (0, KV.f)(iV.d, (0, iV.A)());
+      const yV = null === (GV = (0, iV.A)()) || void 0 === GV ? void 0 : GV.menu;
+      return (0, IV.useEffect)((() => {
+        var VV;
+        FV || (null === yV || void 0 === yV || null === (VV = yV.onClose) || void 0 === VV || VV.call(yV), (0, lV.p)())
+      }), [FV, yV]), (0, IV.useEffect)((() => FV ? (0, fV.h)(lV.w, lV.i) : void 0), [FV]), (0, XV.jsx)(kV.b, {
+        showing: FV,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fI || void 0 === fI ? void 0 : fI.content
+        children: null === yV || void 0 === yV ? void 0 : yV.content
       })
     }
-    const vI = new Map;
+    const jV = new Map;
 
-    function cI(II) {
-      let LI = vI.get(II);
-      return LI || (LI = new fI.b, vI.set(II, LI)), LI
+    function RV(VV) {
+      let GV = jV.get(VV);
+      return GV || (GV = new yV.b, jV.set(VV, GV)), GV
     }
 
-    function JI(II) {
+    function eV(VV) {
       let {
-        placement: LI = "bottom"
-      } = II;
-      const eI = (0, GI.useRef)(null);
-      return (0, GI.useLayoutEffect)((() => cI(LI).claim(eI.current)), [LI]), (0, yI.jsx)("div", {
-        ref: eI,
-        id: `clientGameHud-${LI}`,
+        placement: GV = "bottom"
+      } = VV;
+      const FV = (0, IV.useRef)(null);
+      return (0, IV.useLayoutEffect)((() => RV(GV).claim(FV.current)), [GV]), (0, XV.jsx)("div", {
+        ref: FV,
+        id: `clientGameHud-${GV}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function BI(II) {
-      return (0, fI.e)(cI(II))
+    function gV(VV) {
+      return (0, yV.f)(RV(VV))
     }
 
-    function hI(II) {
+    function YV(VV) {
       let {
-        children: LI,
-        placement: eI = "bottom"
-      } = II;
-      const AI = BI(eI);
-      return AI ? (0, uI.createPortal)(LI, AI) : null
+        children: GV,
+        placement: FV = "bottom"
+      } = VV;
+      const kV = gV(FV);
+      return kV ? (0, dV.createPortal)(GV, kV) : null
     }
-    const pI = new fI.b;
+    const wV = new yV.b;
 
-    function zI() {
-      const II = (0, fI.e)(pI);
-      return (0, yI.jsx)("div", {
+    function oV() {
+      const VV = (0, yV.f)(wV);
+      return (0, XV.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === II ? void 0 : {
-          "--top-hud-floor": `${II}px`
+        style: null === VV ? void 0 : {
+          "--top-hud-floor": `${VV}px`
         },
-        children: (0, yI.jsx)(JI, {
+        children: (0, XV.jsx)(eV, {
           placement: "topCentre"
         })
       })
     }
   },
-  39175: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => aI
+  39246: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV
     });
-    var AI = eI(6834),
-      XI = eI(6826);
+    var kV = FV(7025),
+      iV = FV(7008);
 
-    function aI(II) {
+    function lV(VV) {
       let {
-        children: LI,
-        showing: eI,
-        globallyUniqueKey: aI,
-        alwaysMountChildren: KI = !1,
-        doGameplayStartStopOnShow: SI = !0,
-        keepsMovement: fI = !1
-      } = II;
-      return (0, XI.d)(!0, eI, aI, fI), (0, AI.c)(SI, eI), eI || KI ? LI : null
+        children: GV,
+        showing: FV,
+        globallyUniqueKey: lV,
+        alwaysMountChildren: fV = !1,
+        doGameplayStartStopOnShow: KV = !0,
+        keepsMovement: yV = !1
+      } = VV;
+      return (0, iV.e)(!0, FV, lV, yV), (0, kV.d)(KV, FV), FV || fV ? GV : null
     }
   },
-  12858: (II, LI, eI) => {
-    eI.d(LI, {
-      B: () => UI,
-      C: () => JI,
-      G: () => lI,
-      I: () => vI,
-      b: () => CI,
-      c: () => dI,
-      d: () => HI,
-      f: () => pI,
-      g: () => zI,
-      i: () => uI,
-      j: () => fI,
-      n: () => GI,
-      r: () => yI,
-      s: () => TI,
-      u: () => cI,
-      y: () => wI,
-      z: () => mI
+  42374: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      f: () => iV,
+      j: () => lV
     });
-    var AI = eI(73),
-      XI = eI(4910),
-      aI = eI(4284),
-      KI = eI(29),
-      SI = eI(6466);
-    const fI = 8,
-      GI = "InGameHeaderContainer",
-      uI = "TopLeftStack",
-      yI = `.${GI}, .${uI}`,
-      TI = "TopRightElements",
-      HI = "--InGameHeaderRowsHeight";
+    var kV = FV(76);
 
-    function vI(II, LI, eI) {
-      const AI = new ResizeObserver((() => {
-        const AI = `${II.offsetHeight}px`;
-        LI.style.getPropertyValue(eI) !== AI && LI.style.setProperty(eI, AI)
-      }));
-      return AI.observe(II), () => {
-        AI.disconnect(), LI.style.removeProperty(eI)
-      }
-    }
-    const cI = "TopRightAlerts";
-
-    function JI(II) {
-      const [LI] = (0, XI.e)(), [eI, aI] = (0, AI.useState)(!1);
-      return (0, AI.useLayoutEffect)((() => {
-        if (!II) return;
-        const LI = document.querySelector(yI),
-          eI = document.querySelector(`.${TI}`),
-          AI = () => {
-            const AI = II.getBoundingClientRect(),
-              XI = LI ? LI.getBoundingClientRect().right : 0,
-              KI = eI ? eI.getBoundingClientRect().left : window.innerWidth,
-              SI = AI.left < XI + fI,
-              GI = AI.right > KI - fI;
-            aI(SI || GI)
-          };
-        AI();
-        const XI = new ResizeObserver(AI);
-        return XI.observe(II), LI && XI.observe(LI), eI && XI.observe(eI), () => {
-          XI.disconnect()
-        }
-      }), [II, LI]), eI
-    }
-    const BI = `.InGameUi .${GI}, .InGameUi .${uI}`,
-      hI = [BI, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      pI = `.InGameUi .${TI}`,
-      zI = `${pI} .${SI.d}`,
-      dI = "cornerPushed",
-      CI = 1e3;
-
-    function wI(II, LI, eI) {
-      for (const AI of eI) LI.includes(AI) || II.observe(AI);
-      for (const AI of LI) eI.includes(AI) || II.unobserve(AI);
-      return eI
+    function iV(VV) {
+      return KV(VV, yV)
     }
 
-    function mI(II, LI) {
-      return sI(II).some((II => WI(II, LI)))
+    function lV(VV) {
+      return KV(VV, IV)
     }
 
-    function UI(II, LI) {
-      return sI(II).some((II => {
-        var eI;
-        return II.getBoundingClientRect().bottom > LI.top && 0 !== (null === (eI = II.closest(`.${SI.j}-exit`)) || void 0 === eI ? void 0 : eI.getBoundingClientRect().height) && WI(II, LI)
-      }))
+    function fV(VV) {
+      return `${Math.floor(VV/60)}:${String(VV%60).padStart(2,"0")}`
     }
 
-    function sI(II) {
-      return Array.from(II.querySelectorAll(`:scope > .${SI.j} .NotificationToast`))
-    }
-
-    function WI(II, LI) {
-      const eI = II.getBoundingClientRect(),
-        AI = new DOMMatrixReadOnly(getComputedStyle(II).transform).m41;
-      return eI.width > 0 && LI.left < eI.right - AI + fI && LI.right > eI.left - AI - fI
-    }
-    const FI = {
-      top: null,
-      bottom: null,
-      belowToasts: null
-    };
-
-    function lI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : II,
-        eI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        XI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [SI, GI] = (0, AI.useState)(FI), uI = (0, AI.useRef)(null);
-      return (0, AI.useLayoutEffect)((() => {
-        if (!II) return;
-        const AI = new ResizeObserver((() => {
-          vI()
-        }));
-        AI.observe(II), LI && LI !== II && AI.observe(LI);
-        let SI = [],
-          yI = null;
-
-        function TI(II, LI, eI) {
-          GI((AI => AI.top === II && AI.bottom === LI && AI.belowToasts === eI ? AI : {
-            top: II,
-            bottom: LI,
-            belowToasts: eI
+    function KV(VV, GV) {
+      const [, FV] = (0, kV.useState)(null);
+      return (0, kV.useEffect)((() => {
+        if (0 === VV) return;
+        const kV = window.setInterval((() => {
+          const kV = GV(VV);
+          FV((GV => (null === GV || void 0 === GV ? void 0 : GV.endsAt) === VV && GV.value === kV ? GV : {
+            endsAt: VV,
+            value: kV
           }))
-        }
-
-        function HI(II) {
-          var eI, AI;
-          const XI = null !== (eI = null === LI || void 0 === LI || null === (AI = LI.offsetParent) || void 0 === AI ? void 0 : AI.getBoundingClientRect().top) && void 0 !== eI ? eI : 0;
-          return Math.ceil(II + fI / 2) - Math.round(XI)
-        }
-
-        function vI() {
-          var LI;
-          const aI = II.getBoundingClientRect(),
-            KI = Math.ceil(aI.bottom),
-            GI = function() {
-              var II, LI;
-              const eI = hI.map((II => document.querySelector(II))).filter((II => null !== II));
-              yI = XI ? document.querySelector(zI) : null;
-              const aI = null === (II = yI) || void 0 === II ? void 0 : II.closest(pI),
-                KI = null === (LI = yI) || void 0 === LI ? void 0 : LI.closest(`.${cI}`);
-              return SI = wI(AI, SI, yI && aI && KI ? [...eI, yI, aI, KI] : eI), eI
-            }(),
-            uI = function(II) {
-              if (!yI) return null;
-              const LI = yI.getBoundingClientRect();
-              return LI.height <= 0 ? null : mI(yI, II) ? HI(LI.bottom) : null
-            }(aI),
-            vI = GI.filter((II => {
-              const LI = II.getBoundingClientRect();
-              return LI.width > 0 && LI.height > 0 && aI.left < LI.right + fI && aI.right > LI.left - fI
-            }));
-          if (0 === vI.length && !eI) return void TI(null, KI, uI);
-          const JI = GI.find((II => II.matches(BI)));
-          TI(HI(Math.max(null !== (LI = null === JI || void 0 === JI ? void 0 : JI.getBoundingClientRect().bottom) && void 0 !== LI ? LI : 0, ...vI.map((II => II.getBoundingClientRect().bottom)))), KI, uI)
-        }
-        uI.current = vI;
-        const JI = setInterval(vI, CI);
-        vI(), window.addEventListener("resize", vI);
-        const dI = (0, KI.j)(aI.i, vI);
+        }), 250);
         return () => {
-          uI.current = null, AI.disconnect(), clearInterval(JI), window.removeEventListener("resize", vI), dI()
+          window.clearInterval(kV)
         }
-      }), [II, LI, eI, XI]), (0, AI.useLayoutEffect)((() => {
-        var II;
-        null === (II = uI.current) || void 0 === II || II.call(uI)
-      }), [SI.top, SI.belowToasts]), SI
+      }), [VV, GV]), GV(VV)
+    }
+
+    function yV(VV) {
+      return (VV - performance.now()) / 1e3
+    }
+
+    function IV(VV) {
+      return Math.max(0, Math.ceil(yV(VV)))
     }
   },
-  12583: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => aI,
-      f: () => XI
+  12809: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => lV,
+      h: () => iV
     });
-    let AI = null;
-    const XI = function(II) {
-        const LI = {
-          cycle: II,
+    let kV = null;
+    const iV = function(VV) {
+        const GV = {
+          cycle: VV,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return AI = LI, () => {
-          AI === LI && (AI = null)
+        return kV = GV, () => {
+          kV === GV && (kV = null)
         }
       },
-      aI = () => {
-        var II;
-        return null !== (II = AI) && void 0 !== II && II.canCycle() ? AI.cycle : null
+      lV = () => {
+        var VV;
+        return null !== (VV = kV) && void 0 !== VV && VV.canCycle() ? kV.cycle : null
       }
   },
-  65373: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => fI,
-      g: () => KI,
-      j: () => SI,
-      l: () => GI,
-      n: () => yI,
-      p: () => TI,
-      q: () => uI
+  65278: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV
     });
-    const AI = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      XI = [0, 1, 2, 0, 2, 3],
-      aI = [4, 5];
+    const kV = 1e3;
 
-    function KI(II, LI, eI, AI, XI) {
-      for (let KI = 0; KI < 6; KI++) aI.includes(KI) === XI && HI(II, LI, eI, AI, KI)
-    }
-
-    function SI(II, LI, eI, AI) {
-      for (let XI = 0; XI < 6; XI++) HI(II, LI, eI, AI, XI)
-    }
-
-    function fI(II, LI, eI, AI, XI) {
-      for (let aI = 0; aI < 3; aI++) {
-        const [KI, fI] = [(aI + 1) % 3, (aI + 2) % 3];
-        for (const GI of [-1, 1])
-          for (const uI of [-1, 1]) {
-            const yI = [eI[0], eI[1], eI[2]];
-            yI[KI] += GI * AI[KI] / 2, yI[fI] += uI * AI[fI] / 2;
-            const TI = [XI, XI, XI];
-            TI[aI] = AI[aI] + XI, SI(II, LI, yI, TI)
-          }
-      }
-    }
-
-    function GI(II, LI, eI, aI, KI) {
-      for (let SI = 0; SI < 6; SI++)
-        for (const fI of [0, 1]) {
-          const [GI, uI, yI] = [fI + 2, fI + 1, (fI + 3) % 4], TI = II.length / 3;
-          for (const [LI, XI] of [
-              [fI, uI],
-              [GI, uI],
-              [GI, yI],
-              [fI, yI]
-            ])
-            for (let fI = 0; fI < 3; fI++) {
-              const GI = AI[3 * (4 * SI + LI) + fI],
-                uI = AI[3 * (4 * SI + XI) + fI];
-              II.push((GI + (uI - GI) * KI) * aI / 2 + eI[fI])
-            }
-          for (const II of XI) LI.push(TI + II)
-        }
-    }
-
-    function uI(II, LI, eI) {
-      const AI = [LI[0] - II[0], LI[1] - II[1], LI[2] - II[2]],
-        XI = [(II[0] + LI[0]) / 2, (II[1] + LI[1]) / 2, (II[2] + LI[2]) / 2],
-        aI = [];
-      for (let KI = 0; KI < 3; KI++) {
-        const SI = (KI + 1) % 3,
-          fI = (KI + 2) % 3;
-        for (const GI of [II[SI], LI[SI]])
-          for (const uI of [II[fI], LI[fI]]) {
-            const II = [0, 0, 0],
-              LI = [eI, eI, eI];
-            II[KI] = XI[KI], LI[KI] = AI[KI] + eI, II[SI] = GI, II[fI] = uI, aI.push([II, LI])
-          }
-      }
-      return aI
-    }
-
-    function yI(II, LI, eI) {
-      const AI = LI[0][0],
-        XI = [],
-        aI = [];
-      for (const [KI, fI] of LI) SI(XI, aI, [KI[0] - AI[0], KI[1] - AI[1], KI[2] - AI[2]], fI);
-      return II.createGameMesh({
-        positions: XI,
-        indices: aI
-      }, eI, AI)
-    }
-
-    function TI(II, LI, eI, AI) {
-      const XI = [],
-        aI = [];
-      for (const [KI, fI, GI, uI, yI, TI] of LI) SI(XI, aI, [uI + .5, yI + .5, TI + .5], [KI, fI, GI]);
-      return II.createGameMesh({
-        positions: XI,
-        indices: aI
-      }, eI, AI)
-    }
-
-    function HI(II, LI, eI, aI, KI) {
-      let [SI, fI, GI] = eI, [uI, yI, TI] = aI;
-      const HI = II.length / 3;
-      for (let XI = 4 * KI; XI < 4 * KI + 4; XI++) II.push(AI[3 * XI] * uI / 2 + SI, AI[3 * XI + 1] * yI / 2 + fI, AI[3 * XI + 2] * TI / 2 + GI);
-      for (const AI of XI) LI.push(HI + AI)
+    function iV(VV, GV) {
+      const FV = performance.now() + VV;
+      return 0 !== GV && Math.abs(FV - GV) < kV ? GV : FV
     }
   },
-  65586: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => SI
+  65282: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
     });
-    var AI = eI(65578);
-    const XI = 5,
-      aI = [0, 0, 0],
-      KI = {
-        x: 0,
-        y: 0,
-        distSq: 0
-      };
+    var kV = FV(2696),
+      iV = FV(65271),
+      lV = FV(1444);
 
-    function SI(II, LI, eI, SI, fI, GI) {
-      let [uI, yI, TI] = SI;
-      const HI = (uI + .5 - eI[0]) ** 2 + (yI - eI[1]) ** 2 + (TI + .5 - eI[2]) ** 2;
-      let vI = null;
-      HI <= GI ** 2 && (aI[0] = uI + .5, aI[1] = yI + fI, aI[2] = TI + .5, vI = LI.projectWorldPosToViewport(aI));
-      const cI = null !== vI && vI.x > -XI && vI.x < 100 + XI && vI.y > -XI && vI.y < 100 + XI;
-      return (0, AI.d)(II, !cI), cI ? (KI.x = vI.x, KI.y = vI.y, KI.distSq = HI, KI) : null
+    function fV(VV) {
+      let {
+        status: GV,
+        cards: FV
+      } = VV;
+      const fV = (0, kV.i)("localPlayerAlive");
+      return (0, iV.o)() ? null : (0, lV.jsxs)(lV.Fragment, {
+        children: [GV, fV && FV]
+      })
     }
   },
-  65578: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => KI,
-      d: () => aI
+  65290: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => OV,
+      g: () => qV,
+      j: () => wV,
+      m: () => tV
     });
-    const AI = new WeakMap;
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(1897),
+      KV = FV(1649),
+      yV = FV(6669),
+      IV = FV(1463),
+      dV = FV(42374),
+      XV = FV(1186),
+      MV = FV(21),
+      LV = FV(1565),
+      jV = FV(27),
+      RV = FV(65299),
+      eV = FV(65309),
+      gV = FV(1444);
+    const YV = 10;
 
-    function XI(II) {
-      let LI = AI.get(II);
-      return LI || (LI = {
-        hidden: II.hidden,
-        x: NaN,
-        y: NaN
-      }, AI.set(II, LI)), LI
-    }
-
-    function aI(II, LI) {
-      const eI = XI(II);
-      eI.hidden !== LI && (eI.hidden = LI, II.hidden = LI)
-    }
-
-    function KI(II, LI, eI) {
-      const AI = XI(II);
-      AI.x === LI && AI.y === eI || (AI.x = LI, AI.y = eI, II.style.translate = `${LI}vw ${eI}vh`)
-    }
-  },
-  65570: (II, LI, eI) => {
-    eI.d(LI, {
-      C: () => TI,
-      E: () => cI,
-      H: () => BI,
-      J: () => XI,
-      b: () => uI,
-      f: () => fI,
-      h: () => pI,
-      i: () => GI,
-      j: () => SI,
-      l: () => KI,
-      m: () => aI,
-      q: () => HI,
-      t: () => CI,
-      u: () => wI,
-      v: () => dI,
-      y: () => zI
-    });
-    var AI = eI(9631);
-
-    function XI(II) {
-      return Math.floor(II).toLocaleString("en-US")
-    }
-    const aI = 2e3,
-      KI = .005,
-      SI = .001,
-      fI = 2,
-      GI = "Fluid Tank",
-      uI = "Coolant Mixer",
-      yI = 144;
-
-    function TI(II) {
-      const LI = II.split("|")[0];
-      return (0, AI.l)(LI) ? LI === AI.c ? "cryo" : "water" : null
-    }
-    const HI = [
-        [1, 0, 0],
-        [-1, 0, 0],
-        [0, 1, 0],
-        [0, -1, 0],
-        [0, 0, 1],
-        [0, 0, -1]
-      ],
-      vI = 63;
-
-    function cI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const eI = LI ? function(II, LI, eI) {
-        const AI = HI.findIndex((AI => {
-          let [XI, aI, KI] = AI;
-          return XI === II && aI === LI && KI === eI
-        }));
-        return AI < 0 ? 0 : 1 << AI
-      }(LI[0], LI[1], LI[2]) : 0;
-      return "maker" === II ? {
-        kind: II,
-        faces: eI
-      } : "user" === II ? {
-        kind: II,
-        faces: vI & ~eI
-      } : {
-        kind: II,
-        faces: vI
-      }
-    }
-
-    function JI(II) {
-      return "pipe" === II || "tank" === II || "maker" === II
-    }
-
-    function BI(II, LI, eI) {
-      return 0 !== (II.faces & 1 << eI) && 0 !== (LI.faces & 1 << (1 ^ eI)) && (JI(II.kind) || JI(LI.kind))
-    }
-    const hI = (II, LI, eI, AI) => ({
-        input: II,
-        inputAmount: AI,
-        output: LI,
-        outputAmount: eI
-      }),
-      pI = {
-        Condenser: {
-          kind: "Condenser",
-          opMs: 2e3,
-          inputSlot: null,
-          fuelSlot: null,
-          outputSlots: [],
-          recipes: [],
-          powerPerOp: 60,
-          fluidMade: 12,
-          couplable: !0,
-          couplerSlot: 0
+    function wV(VV) {
+      let {
+        waiting: GV,
+        waitingFor: FV,
+        startsAt: iV,
+        lead: lV,
+        children: fV
+      } = VV;
+      const [dV, LV] = (0, kV.useState)(null), [YV, wV] = (0, kV.useState)(null), {
+        isTouchScreen: OV
+      } = (0, MV.l)(["isTouchScreen"]), tV = (0, XV.g)(IV.v) && OV, {
+        top: qV,
+        belowToasts: AV
+      } = (0, yV.J)(dV, YV, !1, tV);
+      (0, RV.e)(tV ? null : dV, qV);
+      const TV = null === AV ? qV : Math.max(null !== qV && void 0 !== qV ? qV : 0, AV);
+      return (0, kV.useLayoutEffect)((() => {
+        jV.i.wX(eV.c)
+      }), [TV]), (0, gV.jsx)("div", {
+        ref: wV,
+        className: "LobbyStatusContainer",
+        style: null === TV ? void 0 : {
+          top: TV
         },
-        Centrifuge: {
-          kind: "Centrifuge",
-          opMs: 12e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [1, 2, 3],
-          recipes: [hI("Uranium Grit", "Uranium Pellet", 1, 12), hI("Spent Pellet", "Plutonium Pellet", 1, 4)],
-          powerPerOp: 600,
-          waterPerOp: 24
-        },
-        Synthesizer: {
-          kind: "Synthesizer",
-          opMs: 6e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [1, 2, 3],
-          recipes: [],
-          powerPerOp: 120,
-          waterPerOp: 12,
-          synth: !0
-        },
-        "Coolant Mixer": {
-          kind: "Coolant Mixer",
-          opMs: 12e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [],
-          recipes: [hI("Biomass", "", 0, 1)],
-          powerPerOp: 720,
-          waterPerOp: 144,
-          cryoMade: yI,
-          couplable: !0,
-          couplerSlot: 1
-        }
-      };
-
-    function zI(II, LI) {
-      return 1e3 * (null !== LI && void 0 !== LI ? LI : 0) / II.opMs
+        children: (0, gV.jsxs)("div", {
+          ref: LV,
+          className: "LobbyStatus",
+          children: [(0, gV.jsx)(oV, {
+            waiting: GV,
+            waitingFor: FV,
+            startsAt: iV,
+            lead: lV
+          }), void 0 !== fV && (0, gV.jsx)(KV.e, {
+            level: 3,
+            surface: "hud",
+            className: "LobbyStatusRow",
+            children: fV
+          })]
+        })
+      })
     }
 
-    function dI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const eI = zI(pI["Coolant Mixer"], yI) * LI;
-      return II <= 0 ? 0 : Math.ceil(II / eI - 1e-9)
-    }
-    const CI = "baf2Water",
-      wI = "baf2WaterRequest"
-  },
-  65616: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => UI,
-      f: () => zI,
-      i: () => pI
-    });
-    var AI = eI(9539),
-      XI = eI(9563),
-      aI = eI(9631),
-      KI = eI(65570),
-      SI = eI(9619);
-    const fI = (0, KI.E)("pipe"),
-      GI = (0, KI.E)("tank"),
-      uI = (0, KI.E)("port"),
-      yI = "Reactor Port";
-
-    function TI(II, LI, eI) {
-      const AI = new Set([aI.f, aI.c, yI, ...LI, ...eI, ...II ? [KI.i] : []]);
-      return {
-        makers: new Set(LI),
-        roots: AI
-      }
-    }
-    const HI = {
-        water: TI(!0, ["Condenser"], ["Centrifuge", "Synthesizer", KI.b]),
-        cryo: TI(!1, [KI.b], [])
-      },
-      vI = new Set([...HI.water.roots, ...HI.cryo.roots]),
-      cI = {
-        nx: [-1, 0, 0],
-        ny: [0, -1, 0],
-        nz: [0, 0, -1],
-        px: [1, 0, 0],
-        py: [0, 1, 0],
-        pz: [0, 0, 1]
-      },
-      JI = XI.e.map((II => cI[II])),
-      BI = JI.map((II => {
-        let [LI, eI, AI] = II;
-        return KI.q.findIndex((II => {
-          let [XI, aI, KI] = II;
-          return XI === LI && aI === eI && KI === AI
-        }))
-      }));
-
-    function hI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const eI = AI.j[II],
-        XI = null === eI || void 0 === eI ? void 0 : eI.meta.rootName,
-        TI = HI[LI];
-      if (!XI || !TI.roots.has(XI)) return null;
-      if ((0, aI.l)(XI)) return (0, KI.C)(eI.name) === LI ? fI : null;
-      if (XI === KI.i) return GI;
-      if (XI === yI) return eI.name.endsWith("|Water") ? uI : null;
-      const [vI, cI] = SI.c[(eI.meta.rot || 1) - 1];
-      return (0, KI.E)(TI.makers.has(XI) ? "maker" : "user", [-vI, 0, -cI])
-    }
-
-    function pI(II, LI, eI, XI) {
-      let aI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function oV(VV) {
+      let {
+        waiting: GV,
+        waitingFor: FV,
+        startsAt: kV,
+        lead: iV
+      } = VV;
       const {
-        makers: SI
-      } = HI[aI];
-      return JI.some(((GI, uI) => {
-        var yI, TI;
-        let [HI, vI, cI] = GI;
-        const JI = II(LI + HI, eI + vI, XI + cI),
-          pI = hI(JI, aI);
-        return null !== pI && SI.has(null !== (yI = null === (TI = AI.j[JI]) || void 0 === TI ? void 0 : TI.meta.rootName) && void 0 !== yI ? yI : "") && !(0, KI.H)(fI, pI, BI[uI])
+        t: fV
+      } = (0, LV.D)(), yV = (0, dV.j)(GV ? 0 : kV);
+      return (0, gV.jsxs)(KV.e, {
+        level: 3,
+        surface: "hud",
+        className: "LobbyCountdown",
+        children: [void 0 !== iV && (0, gV.jsx)("span", {
+          className: "LobbyCountdownLead",
+          children: iV
+        }), GV && (0, gV.jsx)("span", {
+          className: "LobbyCountdownLabel",
+          children: void 0 === FV ? fV("clientGameLobby:waiting") : fV(1 === FV ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: FV
+          })
+        }), !GV && (0, gV.jsxs)(gV.Fragment, {
+          children: [(0, gV.jsx)("span", {
+            className: "LobbyCountdownLabel",
+            children: fV("clientGameLobby:startingIn")
+          }), (0, gV.jsx)("span", {
+            className: lV()("LobbyCountdownTime", {
+              Soon: yV < YV
+            }),
+            children: (0, dV.d)(yV)
+          })]
+        })]
+      })
+    }
+
+    function OV(VV) {
+      let {
+        count: GV,
+        cap: FV,
+        mine: kV,
+        style: iV,
+        label: fV,
+        className: KV,
+        title: yV
+      } = VV;
+      const {
+        t: IV
+      } = (0, LV.D)();
+      return (0, gV.jsxs)("span", {
+        className: lV()("LobbyPad", KV, {
+          Mine: kV,
+          Full: GV >= FV
+        }),
+        style: iV,
+        title: yV,
+        children: [fV, (0, gV.jsx)("span", {
+          className: "LobbyPadCount",
+          children: IV("clientGameLobby:teamCount", {
+            count: GV,
+            cap: FV
+          })
+        })]
+      })
+    }
+
+    function tV(VV) {
+      let {
+        onPad: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, LV.D)(), {
+        isTouchScreen: kV
+      } = (0, MV.l)(["isTouchScreen"]);
+      return (0, gV.jsx)("span", {
+        className: "LobbyTeamHint",
+        children: FV(kV ? "clientGameLobby:teamHintTouch" : GV ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+      })
+    }
+
+    function qV(VV) {
+      let {
+        count: GV,
+        max: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, LV.D)();
+      return (0, gV.jsxs)("span", {
+        className: "LobbyPlayers",
+        children: [(0, gV.jsx)(fV.e, {
+          name: "user-group"
+        }), kV("clientGameLobby:players", {
+          count: GV,
+          max: FV
+        })]
+      })
+    }
+  },
+  65309: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => IV,
+      e: () => gV
+    });
+    var kV = FV(76),
+      iV = FV(4455),
+      lV = FV(2830),
+      fV = FV(6425),
+      KV = FV(1463),
+      yV = FV(27);
+    const IV = "lobbyStatusMoved",
+      dV = 4,
+      XV = 1e3,
+      MV = [".LobbyStatus"],
+      LV = [...MV, ".ChatIconWrapper", ".ChatInputWrapper"],
+      jV = [...LV, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      RV = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      eV = [...RV, ".HotBarContainer.Touch .TouchInventoryKey"];
+
+    function gV(VV, GV) {
+      const [FV, gV] = (0, kV.useState)(null);
+      return (0, kV.useLayoutEffect)((() => {
+        if (!VV) return;
+        const FV = () => {
+          const FV = VV.getBoundingClientRect(),
+            kV = VV => [...document.querySelectorAll(VV.join(","))].flatMap((VV => {
+              const GV = VV.getBoundingClientRect(),
+                kV = (GV.left + GV.right) / 2,
+                iV = (0, lV.e)(VV) && !VV.closest(".HudPreviewStage");
+              return GV.width > 0 && GV.height > 0 && kV > FV.left && kV < FV.right && iV ? [GV] : []
+            })),
+            iV = GV && matchMedia("(orientation: portrait)").matches,
+            fV = GV && ((0, KV.v)(window.innerWidth, window.innerHeight) || matchMedia(KV.e).matches);
+          let yV = iV ? LV : MV;
+          fV && (yV = jV);
+          let IV = 0;
+          for (const VV of kV(yV)) IV = Math.max(IV, VV.bottom);
+          let XV = iV && !fV ? window.innerHeight / 2 : window.innerHeight;
+          for (const VV of kV(fV ? RV : eV)) XV = Math.min(XV, VV.top);
+          const YV = {
+            top: IV + dV,
+            bottom: Math.max(IV + dV, XV - dV)
+          };
+          gV((VV => (null === VV || void 0 === VV ? void 0 : VV.top) === YV.top && VV.bottom === YV.bottom ? VV : YV))
+        };
+        let kV = 0;
+        const YV = () => {
+          cancelAnimationFrame(kV), kV = requestAnimationFrame(FV)
+        };
+        FV();
+        const wV = setInterval(FV, XV);
+        window.addEventListener("resize", YV);
+        const oV = [(0, yV.m)(iV.i, YV), (0, yV.m)(fV.c, YV), (0, yV.m)(IV, YV)];
+        return () => {
+          clearInterval(wV), cancelAnimationFrame(kV), window.removeEventListener("resize", YV);
+          for (const VV of oV) VV()
+        }
+      }), [VV, GV]), FV
+    }
+  },
+  65271: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => MV,
+      f: () => eV,
+      i: () => RV,
+      l: () => LV,
+      o: () => jV,
+      s: () => XV
+    });
+    var kV = FV(76),
+      iV = FV(1414),
+      lV = FV.n(iV),
+      fV = FV(2696),
+      KV = FV(4254),
+      yV = FV(1649),
+      IV = FV(1628),
+      dV = FV(1444);
+
+    function XV() {
+      const VV = (0, fV.i)("hiddenPlayerNames");
+      return (0, kV.useCallback)((GV => "" === GV ? "" : (0, IV.g)(GV, VV)), [VV])
+    }
+
+    function MV(VV) {
+      var GV;
+      let {
+        playerId: FV
+      } = VV;
+      const kV = null === (GV = (0, fV.i)("players").byId[FV]) || void 0 === GV ? void 0 : GV.cosmetics;
+      return (0, dV.jsx)(KV.d, {
+        cosmetics: null !== kV && void 0 !== kV ? kV : {}
+      })
+    }
+
+    function LV() {
+      return (0, fV.g)("players", (VV => VV.localId))
+    }
+
+    function jV() {
+      return (0, fV.g)("connectedGame", (VV => VV.replay))
+    }
+
+    function RV(VV) {
+      let {
+        icon: GV,
+        value: FV,
+        label: kV,
+        gold: iV = !1,
+        surface: fV
+      } = VV;
+      return (0, dV.jsxs)(yV.e, {
+        level: 2,
+        surface: fV,
+        className: "MatchStat",
+        children: [(0, dV.jsxs)("b", {
+          className: lV()("FullyFancyText", {
+            Gold: iV
+          }),
+          children: [GV, FV]
+        }), (0, dV.jsx)("span", {
+          className: "SmallTextBold",
+          children: kV
+        })]
+      })
+    }
+
+    function eV(VV) {
+      let {
+        children: GV
+      } = VV;
+      return (0, dV.jsx)("div", {
+        className: "MatchResultsTitle FullyFancyText",
+        children: GV
+      })
+    }
+  },
+  65304: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => KV
+    });
+    var kV = FV(76),
+      iV = FV(6669),
+      lV = FV(27),
+      fV = FV(2423);
+
+    function KV(VV, GV, FV, KV) {
+      const yV = (0, kV.useRef)(KV);
+      yV.current = KV, (0, kV.useLayoutEffect)((() => {
+        if (!VV) return;
+        const {
+          offsetVar: GV,
+          gapRem: kV,
+          find: KV,
+          watch: IV
+        } = FV, dV = VV => {
+          const FV = null === VV ? "" : `${VV}px`;
+          document.body.style.getPropertyValue(GV) !== FV && (document.body.style.setProperty(GV, FV), lV.i.wX(iV.d))
+        }, XV = new ResizeObserver((() => {
+          LV()
+        }));
+        XV.observe(VV);
+        let MV = [];
+        const LV = () => {
+          var GV;
+          (() => {
+            const VV = [iV.h, ...void 0 === IV ? [] : [IV]].map((VV => document.querySelector(VV))).filter((VV => null !== VV));
+            MV = (0, iV.A)(XV, MV, VV)
+          })();
+          const FV = VV.getBoundingClientRect(),
+            lV = KV(FV);
+          if (null === (GV = yV.current) || void 0 === GV || GV.call(yV, lV ? {
+              part: lV,
+              rect: FV
+            } : null), !lV) return void dV(null);
+          const LV = kV * (0, fV.getRemInPx)(),
+            jV = lV.getBoundingClientRect().top - parseFloat(getComputedStyle(lV).marginTop);
+          dV(Math.max(Math.ceil(LV), Math.ceil(FV.bottom + iV.n - jV)))
+        };
+        LV(), window.addEventListener("resize", LV);
+        const jV = setInterval(LV, iV.b);
+        return () => {
+          var VV;
+          clearInterval(jV), XV.disconnect(), window.removeEventListener("resize", LV), dV(null), null === (VV = yV.current) || void 0 === VV || VV.call(yV, null)
+        }
+      }), [VV, GV, FV])
+    }
+  },
+  65299: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(6669),
+      iV = FV(65304);
+    const lV = {
+      offsetVar: "--clientGameToastsOffset",
+      gapRem: .6,
+      find: VV => {
+        const GV = document.querySelector(kV.k);
+        return GV && (0, kV.B)(GV, VV) ? GV : null
+      },
+      watch: kV.k
+    };
+
+    function fV(VV, GV, FV) {
+      (0, iV.d)(VV, GV, lV, FV && (VV => {
+        FV(null !== VV && (0, kV.E)(VV.part, VV.rect))
       }))
-    }
-
-    function zI(II) {
-      const LI = AI.j[II];
-      return LI ? (0, KI.C)(LI.name) : null
-    }
-    let dI = null;
-
-    function CI(II) {
-      if (!dI) {
-        dI = new Map;
-        for (const II of ["water", "cryo"])
-          for (let LI = 0; LI < 64; LI++)
-            for (const eI of [!1, !0]) dI.set((0, aI.p)(II, LI, eI), {
-              HT: II,
-              mask: LI,
-              full: eI
-            })
-      }
-      return dI.get(II)
-    }
-    const wI = new Map(Array.from({
-      length: aI.h + 1
-    }, ((II, LI) => [(0, aI.s)(LI), LI])));
-
-    function mI(II, LI, eI, XI, aI, KI) {
-      return JI.some(((SI, fI) => {
-        var GI, uI, yI;
-        let [TI, HI, vI] = SI;
-        if (0 === (KI >> fI & 1)) return !1;
-        const cI = null !== (GI = null === (uI = AI.j[II(LI + TI, eI + HI, XI + vI)]) || void 0 === uI ? void 0 : uI.name) && void 0 !== GI ? GI : "",
-          JI = CI(cI);
-        return JI ? JI.HT === aI && JI.full : (null !== (yI = function(II) {
-          var LI;
-          return null !== (LI = wI.get(II)) && void 0 !== LI ? LI : null
-        }(cI)) && void 0 !== yI ? yI : 0) > 0
-      }))
-    }
-    class UI {
-      constructor() {
-        this.reshapeOffsets = JI
-      }
-      handles(II) {
-        return null !== zI(II)
-      }
-      affects(II) {
-        var LI, eI;
-        return vI.has(null !== (LI = null === (eI = AI.j[II]) || void 0 === eI ? void 0 : eI.meta.rootName) && void 0 !== LI ? LI : "")
-      }
-      placedBy(II) {
-        var LI;
-        return (null === (LI = AI.j[II]) || void 0 === LI ? void 0 : LI.meta.rootName) === aI.c ? aI.f : null
-      }
-      shape(II, LI, eI, XI, SI, GI) {
-        var uI, yI, TI;
-        const HI = null !== (uI = null === (yI = AI.j[SI]) || void 0 === yI ? void 0 : yI.name) && void 0 !== uI ? uI : "",
-          vI = GI || HI !== aI.f ? null !== (TI = (0, KI.C)(HI)) && void 0 !== TI ? TI : "water" : function(II, LI, eI, AI) {
-            return JI.some(((XI, aI) => {
-              let [SI, GI, uI] = XI;
-              const yI = hI(II(LI + SI, eI + GI, AI + uI), "cryo");
-              return null !== yI && "port" !== yI.kind && (0, KI.H)(fI, yI, BI[aI])
-            })) ? "cryo" : "water"
-          }(II, LI, eI, XI),
-          cI = function(II, LI, eI, AI) {
-            let XI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              aI = 0;
-            return JI.forEach(((SI, GI) => {
-              let [uI, yI, TI] = SI;
-              const HI = hI(II(LI + uI, eI + yI, AI + TI), XI);
-              HI && (0, KI.H)(fI, HI, BI[GI]) && (aI |= 1 << GI)
-            })), aI
-          }(II, LI, eI, XI, vI),
-          pI = GI ? function(II) {
-            var LI;
-            return !0 === (null === (LI = CI(II)) || void 0 === LI ? void 0 : LI.full)
-          }(HI) : mI(II, LI, eI, XI, vI, cI);
-        return (0, AI.k)((0, aI.p)(vI, cI, pI))
-      }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,167 +1,167 @@
 export const id = 55;
 export const ids = [55];
 export const modules = {
-  7571: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      startMemoryDebug: () => wI
+  7748: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      startMemoryDebug: () => qV
     });
-    var AI = eI(3261),
-      XI = eI(1615);
-    const aI = 6e4,
-      KI = 5,
-      SI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const fI = 900,
-      GI = 30;
-    const uI = 2e3,
-      yI = 20,
-      TI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class HI {
-      constructor(II) {
-        this.startMs = II, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var kV = FV(3374),
+      iV = FV(1754);
+    const lV = 6e4,
+      fV = 5,
+      KV = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const yV = 900,
+      IV = 30;
+    const dV = 2e3,
+      XV = 20,
+      MV = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class LV {
+      constructor(VV) {
+        this.startMs = VV, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(II) {
+      sample(VV) {
         this.samples++;
-        for (const eI of TI) {
-          const AI = vI(II[eI]);
-          var LI;
-          if (null !== AI) this.peak.set(eI, Math.max(null !== (LI = this.peak.get(eI)) && void 0 !== LI ? LI : AI, AI))
+        for (const FV of MV) {
+          const kV = jV(VV[FV]);
+          var GV;
+          if (null !== kV) this.peak.set(FV, Math.max(null !== (GV = this.peak.get(FV)) && void 0 !== GV ? GV : kV, kV))
         }
       }
-      inGame(II, LI) {
-        this.sample(LI), null === this.inGameMs && (this.inGameMs = II, this.inGameFootprintMiB = vI(LI.footprintMiB), this.inGameGpuMiB = vI(LI.gpuMiB))
+      inGame(VV, GV) {
+        this.sample(GV), null === this.inGameMs && (this.inGameMs = VV, this.inGameFootprintMiB = jV(GV.footprintMiB), this.inGameGpuMiB = jV(GV.gpuMiB))
       }
-      due(II) {
-        return null !== this.inGameMs ? II - this.inGameMs >= 6e4 ? "settled" : null : II - this.startMs >= 3e5 ? "unplayable" : null
+      due(VV) {
+        return null !== this.inGameMs ? VV - this.inGameMs >= 6e4 ? "settled" : null : VV - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(II, LI) {
-        const eI = [`join peak (${II}): joinS=${cI(LI-this.startMs)}`];
-        null !== this.inGameMs && eI.push(`inGameS=${cI(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && eI.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && eI.push(`inGameGpuMiB=${this.inGameGpuMiB}`), eI.push(`samples=${this.samples}`);
-        for (const AI of TI) {
-          const II = this.peak.get(AI);
-          void 0 !== II && eI.push(`${AI}=${II}`)
+      line(VV, GV) {
+        const FV = [`join peak (${VV}): joinS=${RV(GV-this.startMs)}`];
+        null !== this.inGameMs && FV.push(`inGameS=${RV(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && FV.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && FV.push(`inGameGpuMiB=${this.inGameGpuMiB}`), FV.push(`samples=${this.samples}`);
+        for (const kV of MV) {
+          const VV = this.peak.get(kV);
+          void 0 !== VV && FV.push(`${kV}=${VV}`)
         }
-        return eI.join(" ")
+        return FV.join(" ")
       }
     }
 
-    function vI(II) {
-      return "number" === typeof II && Number.isFinite(II) ? II : null
+    function jV(VV) {
+      return "number" === typeof VV && Number.isFinite(VV) ? VV : null
     }
 
-    function cI(II) {
-      return Math.round(II / 100) / 10
+    function RV(VV) {
+      return Math.round(VV / 100) / 10
     }
-    var JI = eI(26),
-      BI = eI(1182),
-      hI = eI(29);
-    const pI = [];
-    let zI = 0,
-      dI = null,
-      CI = 0;
+    var eV = FV(21),
+      gV = FV(1255),
+      YV = FV(27);
+    const wV = [];
+    let oV = 0,
+      OV = null,
+      tV = 0;
 
-    function wI() {
-      (0, XI.u)() && (0, XI.A)(sI), UI(), setInterval(UI, aI),
+    function qV() {
+      (0, iV.s)() && (0, iV.y)(cV), TV(), setInterval(TV, lV),
         function() {
-          let II = JI.e.get("gameState");
-          (0, JI.j)(II) && FI();
-          hI.i.subscribe("appManagerUpdated|gameState", (LI => {
-            const eI = function(II, LI, eI, AI) {
-              return AI.loading(LI) && !AI.loading(II) ? eI ? "restart" : "start" : eI ? AI.inGame(LI) ? "inGame" : AI.loading(LI) ? null : "end" : null
-            }(II, LI, null !== dI, WI);
-            if (II = LI, "restart" !== eI && "end" !== eI || lI("left"), "start" === eI || "restart" === eI) FI();
-            else if ("inGame" === eI) {
-              var AI;
-              null === (AI = dI) || void 0 === AI || AI.peak.inGame(performance.now(), mI().snapshot)
+          let VV = eV.e.get("gameState");
+          (0, eV.h)(VV) && aV();
+          YV.i.subscribe("appManagerUpdated|gameState", (GV => {
+            const FV = function(VV, GV, FV, kV) {
+              return kV.loading(GV) && !kV.loading(VV) ? FV ? "restart" : "start" : FV ? kV.inGame(GV) ? "inGame" : kV.loading(GV) ? null : "end" : null
+            }(VV, GV, null !== OV, pV);
+            if (VV = GV, "restart" !== FV && "end" !== FV || BV("left"), "start" === FV || "restart" === FV) aV();
+            else if ("inGame" === FV) {
+              var kV;
+              null === (kV = OV) || void 0 === kV || kV.peak.inGame(performance.now(), AV().snapshot)
             }
           }))
         }()
     }
 
-    function mI() {
-      var II;
+    function AV() {
+      var VV;
       const {
-        client: LI,
-        playedS: eI,
-        snapshot: XI
-      } = (0, BI.o)(), aI = null !== (II = XI.wasmMainMiB) && void 0 !== II ? II : function() {
+        client: GV,
+        playedS: FV,
+        snapshot: iV
+      } = (0, gV.w)(), lV = null !== (VV = iV.wasmMainMiB) && void 0 !== VV ? VV : function() {
         try {
-          return (0, BI.R)((0, AI.o)().buffer.byteLength)
+          return (0, gV.Z)((0, kV.v)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: LI,
-        playedS: eI,
+        client: GV,
+        playedS: FV,
         hidden: document.hidden,
         snapshot: {
-          ...XI,
-          wasmMainMiB: aI
+          ...iV,
+          wasmMainMiB: lV
         }
       }
     }
 
-    function UI() {
-      const II = mI(),
-        LI = function(II) {
+    function TV() {
+      const VV = AV(),
+        GV = function(VV) {
           let {
-            client: LI,
-            playedS: eI,
-            hidden: AI,
-            snapshot: XI
-          } = II;
-          const aI = [`client=${null!==LI&&void 0!==LI?LI:"none"}`];
-          null !== eI && aI.push(`playedS=${eI}`);
-          const KI = XI.pageAgeS;
-          "number" === typeof KI && aI.push(`pageAgeS=${KI}`), aI.push("hidden=" + (AI ? 1 : 0));
-          for (const GI of SI) {
-            const II = XI[GI];
-            "number" === typeof II && Number.isFinite(II) && aI.push(`${GI}=${II}`)
+            client: GV,
+            playedS: FV,
+            hidden: kV,
+            snapshot: iV
+          } = VV;
+          const lV = [`client=${null!==GV&&void 0!==GV?GV:"none"}`];
+          null !== FV && lV.push(`playedS=${FV}`);
+          const fV = iV.pageAgeS;
+          "number" === typeof fV && lV.push(`pageAgeS=${fV}`), lV.push("hidden=" + (kV ? 1 : 0));
+          for (const IV of KV) {
+            const VV = iV[IV];
+            "number" === typeof VV && Number.isFinite(VV) && lV.push(`${IV}=${VV}`)
           }
-          const fI = XI.recState;
-          return "string" === typeof fI && aI.push(`recState=${fI}`), aI.join(" ")
-        }(II);
-      if (!(0, XI.u)()) return void(0, XI.l)("memory", LI);
-      pI.push(LI);
-      const eI = zI < GI && function(II) {
+          const yV = iV.recState;
+          return "string" === typeof yV && lV.push(`recState=${yV}`), lV.join(" ")
+        }(VV);
+      if (!(0, iV.s)()) return void(0, iV.l)("memory", GV);
+      wV.push(GV);
+      const FV = oV < IV && function(VV) {
         let {
-          client: LI,
-          playedS: eI,
-          hidden: AI,
-          snapshot: XI
-        } = II;
-        return "home" === LI && !0 === XI.afterJoin && !AI && null !== eI && eI < fI
-      }(II);
-      eI && zI++, (eI || pI.length >= KI) && sI()
+          client: GV,
+          playedS: FV,
+          hidden: kV,
+          snapshot: iV
+        } = VV;
+        return "home" === GV && !0 === iV.afterJoin && !kV && null !== FV && FV < yV
+      }(VV);
+      FV && oV++, (FV || wV.length >= fV) && cV()
     }
 
-    function sI() {
-      for (const II of pI.splice(0))(0, XI.l)("memory", II)
+    function cV() {
+      for (const VV of wV.splice(0))(0, iV.l)("memory", VV)
     }
-    const WI = {
-      loading: JI.j,
-      inGame: II => "inGame" === II
+    const pV = {
+      loading: eV.h,
+      inGame: VV => "inGame" === VV
     };
 
-    function FI() {
-      if (CI >= yI) return;
-      const II = new HI(performance.now());
-      II.sample(mI().snapshot);
-      const LI = setInterval((() => {
-        II.sample(mI().snapshot);
-        const LI = II.due(performance.now());
-        null !== LI && lI(LI)
-      }), uI);
-      dI = {
-        peak: II,
-        timer: LI
+    function aV() {
+      if (tV >= XV) return;
+      const VV = new LV(performance.now());
+      VV.sample(AV().snapshot);
+      const GV = setInterval((() => {
+        VV.sample(AV().snapshot);
+        const GV = VV.due(performance.now());
+        null !== GV && BV(GV)
+      }), dV);
+      OV = {
+        peak: VV,
+        timer: GV
       }
     }
 
-    function lI(II) {
-      null !== dI && (clearInterval(dI.timer), CI++, (0, XI.l)("memory", dI.peak.line(II, performance.now())), dI = null)
+    function BV(VV) {
+      null !== OV && (clearInterval(OV.timer), tV++, (0, iV.l)("memory", OV.peak.line(VV, performance.now())), OV = null)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

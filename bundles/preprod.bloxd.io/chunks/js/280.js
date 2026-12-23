@@ -1,291 +1,291 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  38882: function(kk) {
-    var mk;
-    "undefined" !== typeof self && self, mk = function() {
-      return function(kk) {
-        var mk = {};
+  39009: function(VV) {
+    var GV;
+    "undefined" !== typeof self && self, GV = function() {
+      return function(VV) {
+        var GV = {};
 
-        function Gk(Qk) {
-          if (mk[Qk]) return mk[Qk].exports;
-          var hk = mk[Qk] = {
-            i: Qk,
+        function FV(kV) {
+          if (GV[kV]) return GV[kV].exports;
+          var iV = GV[kV] = {
+            i: kV,
             l: !1,
             exports: {}
           };
-          return kk[Qk].call(hk.exports, hk, hk.exports, Gk), hk.l = !0, hk.exports
+          return VV[kV].call(iV.exports, iV, iV.exports, FV), iV.l = !0, iV.exports
         }
-        return Gk.m = kk, Gk.c = mk, Gk.d = function(kk, mk, Qk) {
-          Gk.o(kk, mk) || Object.defineProperty(kk, mk, {
+        return FV.m = VV, FV.c = GV, FV.d = function(VV, GV, kV) {
+          FV.o(VV, GV) || Object.defineProperty(VV, GV, {
             configurable: !1,
             enumerable: !0,
-            get: Qk
+            get: kV
           })
-        }, Gk.n = function(kk) {
-          var mk = kk && kk.__esModule ? function() {
-            return kk.default
+        }, FV.n = function(VV) {
+          var GV = VV && VV.__esModule ? function() {
+            return VV.default
           } : function() {
-            return kk
+            return VV
           };
-          return Gk.d(mk, "a", mk), mk
-        }, Gk.o = function(kk, mk) {
-          return Object.prototype.hasOwnProperty.call(kk, mk)
-        }, Gk.p = "", Gk(Gk.s = 3)
-      }([function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+          return FV.d(GV, "a", GV), GV
+        }, FV.o = function(VV, GV) {
+          return Object.prototype.hasOwnProperty.call(VV, GV)
+        }, FV.p = "", FV(FV.s = 3)
+      }([function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = function() {
-          function kk(kk, mk) {
-            this.width = mk, this.height = kk.length / mk, this.data = kk
+        var kV = function() {
+          function VV(VV, GV) {
+            this.width = GV, this.height = VV.length / GV, this.data = VV
           }
-          return kk.createEmpty = function(mk, Gk) {
-            return new kk(new Uint8ClampedArray(mk * Gk), mk)
-          }, kk.prototype.get = function(kk, mk) {
-            return !(kk < 0 || kk >= this.width || mk < 0 || mk >= this.height) && !!this.data[mk * this.width + kk]
-          }, kk.prototype.set = function(kk, mk, Gk) {
-            this.data[mk * this.width + kk] = Gk ? 1 : 0
-          }, kk.prototype.setRegion = function(kk, mk, Gk, Qk, hk) {
-            for (var ck = mk; ck < mk + Qk; ck++)
-              for (var xk = kk; xk < kk + Gk; xk++) this.set(xk, ck, !!hk)
-          }, kk
+          return VV.createEmpty = function(GV, FV) {
+            return new VV(new Uint8ClampedArray(GV * FV), GV)
+          }, VV.prototype.get = function(VV, GV) {
+            return !(VV < 0 || VV >= this.width || GV < 0 || GV >= this.height) && !!this.data[GV * this.width + VV]
+          }, VV.prototype.set = function(VV, GV, FV) {
+            this.data[GV * this.width + VV] = FV ? 1 : 0
+          }, VV.prototype.setRegion = function(VV, GV, FV, kV, iV) {
+            for (var lV = GV; lV < GV + kV; lV++)
+              for (var fV = VV; fV < VV + FV; fV++) this.set(fV, lV, !!iV)
+          }, VV
         }();
-        mk.BitMatrix = Qk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        GV.BitMatrix = kV
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(2);
-        mk.addOrSubtractGF = function(kk, mk) {
-          return kk ^ mk
+        var kV = FV(2);
+        GV.addOrSubtractGF = function(VV, GV) {
+          return VV ^ GV
         };
-        var hk = function() {
-          function kk(kk, mk, Gk) {
-            this.primitive = kk, this.size = mk, this.generatorBase = Gk, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var hk = 1, ck = 0; ck < this.size; ck++) this.expTable[ck] = hk, (hk *= 2) >= this.size && (hk = (hk ^ this.primitive) & this.size - 1);
-            for (ck = 0; ck < this.size - 1; ck++) this.logTable[this.expTable[ck]] = ck;
-            this.zero = new Qk.default(this, Uint8ClampedArray.from([0])), this.one = new Qk.default(this, Uint8ClampedArray.from([1]))
+        var iV = function() {
+          function VV(VV, GV, FV) {
+            this.primitive = VV, this.size = GV, this.generatorBase = FV, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var iV = 1, lV = 0; lV < this.size; lV++) this.expTable[lV] = iV, (iV *= 2) >= this.size && (iV = (iV ^ this.primitive) & this.size - 1);
+            for (lV = 0; lV < this.size - 1; lV++) this.logTable[this.expTable[lV]] = lV;
+            this.zero = new kV.default(this, Uint8ClampedArray.from([0])), this.one = new kV.default(this, Uint8ClampedArray.from([1]))
           }
-          return kk.prototype.multiply = function(kk, mk) {
-            return 0 === kk || 0 === mk ? 0 : this.expTable[(this.logTable[kk] + this.logTable[mk]) % (this.size - 1)]
-          }, kk.prototype.inverse = function(kk) {
-            if (0 === kk) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[kk] - 1]
-          }, kk.prototype.buildMonomial = function(kk, mk) {
-            if (kk < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === mk) return this.zero;
-            var Gk = new Uint8ClampedArray(kk + 1);
-            return Gk[0] = mk, new Qk.default(this, Gk)
-          }, kk.prototype.log = function(kk) {
-            if (0 === kk) throw new Error("Can't take log(0)");
-            return this.logTable[kk]
-          }, kk.prototype.exp = function(kk) {
-            return this.expTable[kk]
-          }, kk
+          return VV.prototype.multiply = function(VV, GV) {
+            return 0 === VV || 0 === GV ? 0 : this.expTable[(this.logTable[VV] + this.logTable[GV]) % (this.size - 1)]
+          }, VV.prototype.inverse = function(VV) {
+            if (0 === VV) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[VV] - 1]
+          }, VV.prototype.buildMonomial = function(VV, GV) {
+            if (VV < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === GV) return this.zero;
+            var FV = new Uint8ClampedArray(VV + 1);
+            return FV[0] = GV, new kV.default(this, FV)
+          }, VV.prototype.log = function(VV) {
+            if (0 === VV) throw new Error("Can't take log(0)");
+            return this.logTable[VV]
+          }, VV.prototype.exp = function(VV) {
+            return this.expTable[VV]
+          }, VV
         }();
-        mk.default = hk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        GV.default = iV
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(1),
-          hk = function() {
-            function kk(kk, mk) {
-              if (0 === mk.length) throw new Error("No coefficients.");
-              this.field = kk;
-              var Gk = mk.length;
-              if (Gk > 1 && 0 === mk[0]) {
-                for (var Qk = 1; Qk < Gk && 0 === mk[Qk];) Qk++;
-                if (Qk === Gk) this.coefficients = kk.zero.coefficients;
+        var kV = FV(1),
+          iV = function() {
+            function VV(VV, GV) {
+              if (0 === GV.length) throw new Error("No coefficients.");
+              this.field = VV;
+              var FV = GV.length;
+              if (FV > 1 && 0 === GV[0]) {
+                for (var kV = 1; kV < FV && 0 === GV[kV];) kV++;
+                if (kV === FV) this.coefficients = VV.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(Gk - Qk);
-                  for (var hk = 0; hk < this.coefficients.length; hk++) this.coefficients[hk] = mk[Qk + hk]
+                  this.coefficients = new Uint8ClampedArray(FV - kV);
+                  for (var iV = 0; iV < this.coefficients.length; iV++) this.coefficients[iV] = GV[kV + iV]
                 }
-              } else this.coefficients = mk
+              } else this.coefficients = GV
             }
-            return kk.prototype.degree = function() {
+            return VV.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, kk.prototype.isZero = function() {
+            }, VV.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, kk.prototype.getCoefficient = function(kk) {
-              return this.coefficients[this.coefficients.length - 1 - kk]
-            }, kk.prototype.addOrSubtract = function(mk) {
-              var Gk;
-              if (this.isZero()) return mk;
-              if (mk.isZero()) return this;
-              var hk = this.coefficients,
-                ck = mk.coefficients;
-              hk.length > ck.length && (hk = (Gk = [ck, hk])[0], ck = Gk[1]);
-              for (var xk = new Uint8ClampedArray(ck.length), Hk = ck.length - hk.length, Jk = 0; Jk < Hk; Jk++) xk[Jk] = ck[Jk];
-              for (Jk = Hk; Jk < ck.length; Jk++) xk[Jk] = Qk.addOrSubtractGF(hk[Jk - Hk], ck[Jk]);
-              return new kk(this.field, xk)
-            }, kk.prototype.multiply = function(mk) {
-              if (0 === mk) return this.field.zero;
-              if (1 === mk) return this;
-              for (var Gk = this.coefficients.length, Qk = new Uint8ClampedArray(Gk), hk = 0; hk < Gk; hk++) Qk[hk] = this.field.multiply(this.coefficients[hk], mk);
-              return new kk(this.field, Qk)
-            }, kk.prototype.multiplyPoly = function(mk) {
-              if (this.isZero() || mk.isZero()) return this.field.zero;
-              for (var Gk = this.coefficients, hk = Gk.length, ck = mk.coefficients, xk = ck.length, Hk = new Uint8ClampedArray(hk + xk - 1), Jk = 0; Jk < hk; Jk++)
-                for (var dk = Gk[Jk], Zk = 0; Zk < xk; Zk++) Hk[Jk + Zk] = Qk.addOrSubtractGF(Hk[Jk + Zk], this.field.multiply(dk, ck[Zk]));
-              return new kk(this.field, Hk)
-            }, kk.prototype.multiplyByMonomial = function(mk, Gk) {
-              if (mk < 0) throw new Error("Invalid degree less than 0");
-              if (0 === Gk) return this.field.zero;
-              for (var Qk = this.coefficients.length, hk = new Uint8ClampedArray(Qk + mk), ck = 0; ck < Qk; ck++) hk[ck] = this.field.multiply(this.coefficients[ck], Gk);
-              return new kk(this.field, hk)
-            }, kk.prototype.evaluateAt = function(kk) {
-              var mk = 0;
-              if (0 === kk) return this.getCoefficient(0);
-              var Gk = this.coefficients.length;
-              if (1 === kk) return this.coefficients.forEach((function(kk) {
-                mk = Qk.addOrSubtractGF(mk, kk)
-              })), mk;
-              mk = this.coefficients[0];
-              for (var hk = 1; hk < Gk; hk++) mk = Qk.addOrSubtractGF(this.field.multiply(kk, mk), this.coefficients[hk]);
-              return mk
-            }, kk
+            }, VV.prototype.getCoefficient = function(VV) {
+              return this.coefficients[this.coefficients.length - 1 - VV]
+            }, VV.prototype.addOrSubtract = function(GV) {
+              var FV;
+              if (this.isZero()) return GV;
+              if (GV.isZero()) return this;
+              var iV = this.coefficients,
+                lV = GV.coefficients;
+              iV.length > lV.length && (iV = (FV = [lV, iV])[0], lV = FV[1]);
+              for (var fV = new Uint8ClampedArray(lV.length), KV = lV.length - iV.length, yV = 0; yV < KV; yV++) fV[yV] = lV[yV];
+              for (yV = KV; yV < lV.length; yV++) fV[yV] = kV.addOrSubtractGF(iV[yV - KV], lV[yV]);
+              return new VV(this.field, fV)
+            }, VV.prototype.multiply = function(GV) {
+              if (0 === GV) return this.field.zero;
+              if (1 === GV) return this;
+              for (var FV = this.coefficients.length, kV = new Uint8ClampedArray(FV), iV = 0; iV < FV; iV++) kV[iV] = this.field.multiply(this.coefficients[iV], GV);
+              return new VV(this.field, kV)
+            }, VV.prototype.multiplyPoly = function(GV) {
+              if (this.isZero() || GV.isZero()) return this.field.zero;
+              for (var FV = this.coefficients, iV = FV.length, lV = GV.coefficients, fV = lV.length, KV = new Uint8ClampedArray(iV + fV - 1), yV = 0; yV < iV; yV++)
+                for (var IV = FV[yV], dV = 0; dV < fV; dV++) KV[yV + dV] = kV.addOrSubtractGF(KV[yV + dV], this.field.multiply(IV, lV[dV]));
+              return new VV(this.field, KV)
+            }, VV.prototype.multiplyByMonomial = function(GV, FV) {
+              if (GV < 0) throw new Error("Invalid degree less than 0");
+              if (0 === FV) return this.field.zero;
+              for (var kV = this.coefficients.length, iV = new Uint8ClampedArray(kV + GV), lV = 0; lV < kV; lV++) iV[lV] = this.field.multiply(this.coefficients[lV], FV);
+              return new VV(this.field, iV)
+            }, VV.prototype.evaluateAt = function(VV) {
+              var GV = 0;
+              if (0 === VV) return this.getCoefficient(0);
+              var FV = this.coefficients.length;
+              if (1 === VV) return this.coefficients.forEach((function(VV) {
+                GV = kV.addOrSubtractGF(GV, VV)
+              })), GV;
+              GV = this.coefficients[0];
+              for (var iV = 1; iV < FV; iV++) GV = kV.addOrSubtractGF(this.field.multiply(VV, GV), this.coefficients[iV]);
+              return GV
+            }, VV
           }();
-        mk.default = hk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        GV.default = iV
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(4),
-          hk = Gk(5),
-          ck = Gk(11),
-          xk = Gk(12);
+        var kV = FV(4),
+          iV = FV(5),
+          lV = FV(11),
+          fV = FV(12);
 
-        function Hk(kk) {
-          var mk = xk.locate(kk);
-          if (!mk) return null;
-          for (var Gk = 0, Qk = mk; Gk < Qk.length; Gk++) {
-            var Hk = Qk[Gk],
-              Jk = ck.extract(kk, Hk),
-              dk = hk.decode(Jk.matrix);
-            if (dk) return {
-              binaryData: dk.bytes,
-              data: dk.text,
-              chunks: dk.chunks,
-              version: dk.version,
+        function KV(VV) {
+          var GV = fV.locate(VV);
+          if (!GV) return null;
+          for (var FV = 0, kV = GV; FV < kV.length; FV++) {
+            var KV = kV[FV],
+              yV = lV.extract(VV, KV),
+              IV = iV.decode(yV.matrix);
+            if (IV) return {
+              binaryData: IV.bytes,
+              data: IV.text,
+              chunks: IV.chunks,
+              version: IV.version,
               location: {
-                topRightCorner: Jk.mappingFunction(Hk.dimension, 0),
-                topLeftCorner: Jk.mappingFunction(0, 0),
-                bottomRightCorner: Jk.mappingFunction(Hk.dimension, Hk.dimension),
-                bottomLeftCorner: Jk.mappingFunction(0, Hk.dimension),
-                topRightFinderPattern: Hk.topRight,
-                topLeftFinderPattern: Hk.topLeft,
-                bottomLeftFinderPattern: Hk.bottomLeft,
-                bottomRightAlignmentPattern: Hk.alignmentPattern
+                topRightCorner: yV.mappingFunction(KV.dimension, 0),
+                topLeftCorner: yV.mappingFunction(0, 0),
+                bottomRightCorner: yV.mappingFunction(KV.dimension, KV.dimension),
+                bottomLeftCorner: yV.mappingFunction(0, KV.dimension),
+                topRightFinderPattern: KV.topRight,
+                topLeftFinderPattern: KV.topLeft,
+                bottomLeftFinderPattern: KV.bottomLeft,
+                bottomRightAlignmentPattern: KV.alignmentPattern
               }
             }
           }
           return null
         }
-        var Jk = {
+        var yV = {
           inversionAttempts: "attemptBoth"
         };
 
-        function dk(kk, mk, Gk, hk) {
-          void 0 === hk && (hk = {});
-          var ck = Jk;
-          Object.keys(ck || {}).forEach((function(kk) {
-            ck[kk] = hk[kk] || ck[kk]
+        function IV(VV, GV, FV, iV) {
+          void 0 === iV && (iV = {});
+          var lV = yV;
+          Object.keys(lV || {}).forEach((function(VV) {
+            lV[VV] = iV[VV] || lV[VV]
           }));
-          var xk = "attemptBoth" === ck.inversionAttempts || "invertFirst" === ck.inversionAttempts,
-            dk = "onlyInvert" === ck.inversionAttempts || "invertFirst" === ck.inversionAttempts,
-            Zk = Qk.binarize(kk, mk, Gk, xk),
-            jk = Zk.binarized,
-            Mk = Zk.inverted,
-            nk = Hk(dk ? Mk : jk);
-          return nk || "attemptBoth" !== ck.inversionAttempts && "invertFirst" !== ck.inversionAttempts || (nk = Hk(dk ? jk : Mk)), nk
+          var fV = "attemptBoth" === lV.inversionAttempts || "invertFirst" === lV.inversionAttempts,
+            IV = "onlyInvert" === lV.inversionAttempts || "invertFirst" === lV.inversionAttempts,
+            dV = kV.binarize(VV, GV, FV, fV),
+            XV = dV.binarized,
+            MV = dV.inverted,
+            LV = KV(IV ? MV : XV);
+          return LV || "attemptBoth" !== lV.inversionAttempts && "invertFirst" !== lV.inversionAttempts || (LV = KV(IV ? XV : MV)), LV
         }
-        dk.default = dk, mk.default = dk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        IV.default = IV, GV.default = IV
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(0);
+        var kV = FV(0);
 
-        function hk(kk, mk, Gk) {
-          return kk < mk ? mk : kk > Gk ? Gk : kk
+        function iV(VV, GV, FV) {
+          return VV < GV ? GV : VV > FV ? FV : VV
         }
-        var ck = function() {
-          function kk(kk, mk) {
-            this.width = kk, this.data = new Uint8ClampedArray(kk * mk)
+        var lV = function() {
+          function VV(VV, GV) {
+            this.width = VV, this.data = new Uint8ClampedArray(VV * GV)
           }
-          return kk.prototype.get = function(kk, mk) {
-            return this.data[mk * this.width + kk]
-          }, kk.prototype.set = function(kk, mk, Gk) {
-            this.data[mk * this.width + kk] = Gk
-          }, kk
+          return VV.prototype.get = function(VV, GV) {
+            return this.data[GV * this.width + VV]
+          }, VV.prototype.set = function(VV, GV, FV) {
+            this.data[GV * this.width + VV] = FV
+          }, VV
         }();
-        mk.binarize = function(kk, mk, Gk, xk) {
-          if (kk.length !== mk * Gk * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var Hk = new ck(mk, Gk), Jk = 0; Jk < mk; Jk++)
-            for (var dk = 0; dk < Gk; dk++) {
-              var Zk = kk[4 * (dk * mk + Jk) + 0],
-                jk = kk[4 * (dk * mk + Jk) + 1],
-                Mk = kk[4 * (dk * mk + Jk) + 2];
-              Hk.set(Jk, dk, .2126 * Zk + .7152 * jk + .0722 * Mk)
+        GV.binarize = function(VV, GV, FV, fV) {
+          if (VV.length !== GV * FV * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var KV = new lV(GV, FV), yV = 0; yV < GV; yV++)
+            for (var IV = 0; IV < FV; IV++) {
+              var dV = VV[4 * (IV * GV + yV) + 0],
+                XV = VV[4 * (IV * GV + yV) + 1],
+                MV = VV[4 * (IV * GV + yV) + 2];
+              KV.set(yV, IV, .2126 * dV + .7152 * XV + .0722 * MV)
             }
-          for (var nk = Math.ceil(mk / 8), ek = Math.ceil(Gk / 8), Xk = new ck(nk, ek), Uk = 0; Uk < ek; Uk++)
-            for (var gk = 0; gk < nk; gk++) {
-              var lk = 0,
-                pk = 1 / 0,
-                qk = 0;
-              for (dk = 0; dk < 8; dk++)
-                for (Jk = 0; Jk < 8; Jk++) {
-                  var Ck = Hk.get(8 * gk + Jk, 8 * Uk + dk);
-                  lk += Ck, pk = Math.min(pk, Ck), qk = Math.max(qk, Ck)
+          for (var LV = Math.ceil(GV / 8), jV = Math.ceil(FV / 8), RV = new lV(LV, jV), eV = 0; eV < jV; eV++)
+            for (var gV = 0; gV < LV; gV++) {
+              var YV = 0,
+                wV = 1 / 0,
+                oV = 0;
+              for (IV = 0; IV < 8; IV++)
+                for (yV = 0; yV < 8; yV++) {
+                  var OV = KV.get(8 * gV + yV, 8 * eV + IV);
+                  YV += OV, wV = Math.min(wV, OV), oV = Math.max(oV, OV)
                 }
-              var Rk = lk / Math.pow(8, 2);
-              if (qk - pk <= 24 && (Rk = pk / 2, Uk > 0 && gk > 0)) {
-                var Pk = (Xk.get(gk, Uk - 1) + 2 * Xk.get(gk - 1, Uk) + Xk.get(gk - 1, Uk - 1)) / 4;
-                pk < Pk && (Rk = Pk)
+              var tV = YV / Math.pow(8, 2);
+              if (oV - wV <= 24 && (tV = wV / 2, eV > 0 && gV > 0)) {
+                var qV = (RV.get(gV, eV - 1) + 2 * RV.get(gV - 1, eV) + RV.get(gV - 1, eV - 1)) / 4;
+                wV < qV && (tV = qV)
               }
-              Xk.set(gk, Uk, Rk)
+              RV.set(gV, eV, tV)
             }
-          var Lk = Qk.BitMatrix.createEmpty(mk, Gk),
-            ik = null;
-          for (xk && (ik = Qk.BitMatrix.createEmpty(mk, Gk)), Uk = 0; Uk < ek; Uk++)
-            for (gk = 0; gk < nk; gk++) {
-              for (var Ik = hk(gk, 2, nk - 3), Tk = hk(Uk, 2, ek - 3), vk = (lk = 0, -2); vk <= 2; vk++)
-                for (var Sk = -2; Sk <= 2; Sk++) lk += Xk.get(Ik + vk, Tk + Sk);
-              var uk = lk / 25;
-              for (vk = 0; vk < 8; vk++)
-                for (Sk = 0; Sk < 8; Sk++) {
-                  Jk = 8 * gk + vk, dk = 8 * Uk + Sk;
-                  var Dk = Hk.get(Jk, dk);
-                  Lk.set(Jk, dk, Dk <= uk), xk && ik.set(Jk, dk, !(Dk <= uk))
+          var AV = kV.BitMatrix.createEmpty(GV, FV),
+            TV = null;
+          for (fV && (TV = kV.BitMatrix.createEmpty(GV, FV)), eV = 0; eV < jV; eV++)
+            for (gV = 0; gV < LV; gV++) {
+              for (var cV = iV(gV, 2, LV - 3), pV = iV(eV, 2, jV - 3), aV = (YV = 0, -2); aV <= 2; aV++)
+                for (var BV = -2; BV <= 2; BV++) YV += RV.get(cV + aV, pV + BV);
+              var mV = YV / 25;
+              for (aV = 0; aV < 8; aV++)
+                for (BV = 0; BV < 8; BV++) {
+                  yV = 8 * gV + aV, IV = 8 * eV + BV;
+                  var DV = KV.get(yV, IV);
+                  AV.set(yV, IV, DV <= mV), fV && TV.set(yV, IV, !(DV <= mV))
                 }
             }
-          return xk ? {
-            binarized: Lk,
-            inverted: ik
+          return fV ? {
+            binarized: AV,
+            inverted: TV
           } : {
-            binarized: Lk
+            binarized: AV
           }
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(0),
-          hk = Gk(6),
-          ck = Gk(9),
-          xk = Gk(10);
+        var kV = FV(0),
+          iV = FV(6),
+          lV = FV(9),
+          fV = FV(10);
 
-        function Hk(kk, mk) {
-          for (var Gk = kk ^ mk, Qk = 0; Gk;) Qk++, Gk &= Gk - 1;
-          return Qk
+        function KV(VV, GV) {
+          for (var FV = VV ^ GV, kV = 0; FV;) kV++, FV &= FV - 1;
+          return kV
         }
 
-        function Jk(kk, mk) {
-          return mk << 1 | kk
+        function yV(VV, GV) {
+          return GV << 1 | VV
         }
-        var dk = [{
+        var IV = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          Zk = [function(kk) {
-            return (kk.y + kk.x) % 2 === 0
-          }, function(kk) {
-            return kk.y % 2 === 0
-          }, function(kk) {
-            return kk.x % 3 === 0
-          }, function(kk) {
-            return (kk.y + kk.x) % 3 === 0
-          }, function(kk) {
-            return (Math.floor(kk.y / 2) + Math.floor(kk.x / 3)) % 2 === 0
-          }, function(kk) {
-            return kk.x * kk.y % 2 + kk.x * kk.y % 3 === 0
-          }, function(kk) {
-            return (kk.y * kk.x % 2 + kk.y * kk.x % 3) % 2 === 0
-          }, function(kk) {
-            return ((kk.y + kk.x) % 2 + kk.y * kk.x % 3) % 2 === 0
+          dV = [function(VV) {
+            return (VV.y + VV.x) % 2 === 0
+          }, function(VV) {
+            return VV.y % 2 === 0
+          }, function(VV) {
+            return VV.x % 3 === 0
+          }, function(VV) {
+            return (VV.y + VV.x) % 3 === 0
+          }, function(VV) {
+            return (Math.floor(VV.y / 2) + Math.floor(VV.x / 3)) % 2 === 0
+          }, function(VV) {
+            return VV.x * VV.y % 2 + VV.x * VV.y % 3 === 0
+          }, function(VV) {
+            return (VV.y * VV.x % 2 + VV.y * VV.x % 3) % 2 === 0
+          }, function(VV) {
+            return ((VV.y + VV.x) % 2 + VV.y * VV.x % 3) % 2 === 0
           }];
 
-        function jk(kk, mk, Gk) {
-          for (var hk = Zk[Gk.dataMask], ck = kk.height, xk = function(kk) {
-              var mk = 17 + 4 * kk.versionNumber,
-                Gk = Qk.BitMatrix.createEmpty(mk, mk);
-              Gk.setRegion(0, 0, 9, 9, !0), Gk.setRegion(mk - 8, 0, 8, 9, !0), Gk.setRegion(0, mk - 8, 9, 8, !0);
-              for (var hk = 0, ck = kk.alignmentPatternCenters; hk < ck.length; hk++)
-                for (var xk = ck[hk], Hk = 0, Jk = kk.alignmentPatternCenters; Hk < Jk.length; Hk++) {
-                  var dk = Jk[Hk];
-                  6 === xk && 6 === dk || 6 === xk && dk === mk - 7 || xk === mk - 7 && 6 === dk || Gk.setRegion(xk - 2, dk - 2, 5, 5, !0)
+        function XV(VV, GV, FV) {
+          for (var iV = dV[FV.dataMask], lV = VV.height, fV = function(VV) {
+              var GV = 17 + 4 * VV.versionNumber,
+                FV = kV.BitMatrix.createEmpty(GV, GV);
+              FV.setRegion(0, 0, 9, 9, !0), FV.setRegion(GV - 8, 0, 8, 9, !0), FV.setRegion(0, GV - 8, 9, 8, !0);
+              for (var iV = 0, lV = VV.alignmentPatternCenters; iV < lV.length; iV++)
+                for (var fV = lV[iV], KV = 0, yV = VV.alignmentPatternCenters; KV < yV.length; KV++) {
+                  var IV = yV[KV];
+                  6 === fV && 6 === IV || 6 === fV && IV === GV - 7 || fV === GV - 7 && 6 === IV || FV.setRegion(fV - 2, IV - 2, 5, 5, !0)
                 }
-              return Gk.setRegion(6, 9, 1, mk - 17, !0), Gk.setRegion(9, 6, mk - 17, 1, !0), kk.versionNumber > 6 && (Gk.setRegion(mk - 11, 0, 3, 6, !0), Gk.setRegion(0, mk - 11, 6, 3, !0)), Gk
-            }(mk), Hk = [], dk = 0, jk = 0, Mk = !0, nk = ck - 1; nk > 0; nk -= 2) {
-            6 === nk && nk--;
-            for (var ek = 0; ek < ck; ek++)
-              for (var Xk = Mk ? ck - 1 - ek : ek, Uk = 0; Uk < 2; Uk++) {
-                var gk = nk - Uk;
-                if (!xk.get(gk, Xk)) {
-                  jk++;
-                  var lk = kk.get(gk, Xk);
-                  hk({
-                    y: Xk,
-                    x: gk
-                  }) && (lk = !lk), dk = Jk(lk, dk), 8 === jk && (Hk.push(dk), jk = 0, dk = 0)
+              return FV.setRegion(6, 9, 1, GV - 17, !0), FV.setRegion(9, 6, GV - 17, 1, !0), VV.versionNumber > 6 && (FV.setRegion(GV - 11, 0, 3, 6, !0), FV.setRegion(0, GV - 11, 6, 3, !0)), FV
+            }(GV), KV = [], IV = 0, XV = 0, MV = !0, LV = lV - 1; LV > 0; LV -= 2) {
+            6 === LV && LV--;
+            for (var jV = 0; jV < lV; jV++)
+              for (var RV = MV ? lV - 1 - jV : jV, eV = 0; eV < 2; eV++) {
+                var gV = LV - eV;
+                if (!fV.get(gV, RV)) {
+                  XV++;
+                  var YV = VV.get(gV, RV);
+                  iV({
+                    y: RV,
+                    x: gV
+                  }) && (YV = !YV), IV = yV(YV, IV), 8 === XV && (KV.push(IV), XV = 0, IV = 0)
                 }
               }
-            Mk = !Mk
+            MV = !MV
           }
-          return Hk
+          return KV
         }
 
-        function Mk(kk) {
-          var mk = function(kk) {
-            var mk = kk.height,
-              Gk = Math.floor((mk - 17) / 4);
-            if (Gk <= 6) return xk.VERSIONS[Gk - 1];
-            for (var Qk = 0, hk = 5; hk >= 0; hk--)
-              for (var ck = mk - 9; ck >= mk - 11; ck--) Qk = Jk(kk.get(ck, hk), Qk);
-            var dk = 0;
-            for (ck = 5; ck >= 0; ck--)
-              for (hk = mk - 9; hk >= mk - 11; hk--) dk = Jk(kk.get(ck, hk), dk);
-            for (var Zk, jk = 1 / 0, Mk = 0, nk = xk.VERSIONS; Mk < nk.length; Mk++) {
-              var ek = nk[Mk];
-              if (ek.infoBits === Qk || ek.infoBits === dk) return ek;
-              var Xk = Hk(Qk, ek.infoBits);
-              Xk < jk && (Zk = ek, jk = Xk), (Xk = Hk(dk, ek.infoBits)) < jk && (Zk = ek, jk = Xk)
+        function MV(VV) {
+          var GV = function(VV) {
+            var GV = VV.height,
+              FV = Math.floor((GV - 17) / 4);
+            if (FV <= 6) return fV.VERSIONS[FV - 1];
+            for (var kV = 0, iV = 5; iV >= 0; iV--)
+              for (var lV = GV - 9; lV >= GV - 11; lV--) kV = yV(VV.get(lV, iV), kV);
+            var IV = 0;
+            for (lV = 5; lV >= 0; lV--)
+              for (iV = GV - 9; iV >= GV - 11; iV--) IV = yV(VV.get(lV, iV), IV);
+            for (var dV, XV = 1 / 0, MV = 0, LV = fV.VERSIONS; MV < LV.length; MV++) {
+              var jV = LV[MV];
+              if (jV.infoBits === kV || jV.infoBits === IV) return jV;
+              var RV = KV(kV, jV.infoBits);
+              RV < XV && (dV = jV, XV = RV), (RV = KV(IV, jV.infoBits)) < XV && (dV = jV, XV = RV)
             }
-            return jk <= 3 ? Zk : void 0
-          }(kk);
-          if (!mk) return null;
-          var Gk = function(kk) {
-            for (var mk = 0, Gk = 0; Gk <= 8; Gk++) 6 !== Gk && (mk = Jk(kk.get(Gk, 8), mk));
-            for (var Qk = 7; Qk >= 0; Qk--) 6 !== Qk && (mk = Jk(kk.get(8, Qk), mk));
-            var hk = kk.height,
-              ck = 0;
-            for (Qk = hk - 1; Qk >= hk - 7; Qk--) ck = Jk(kk.get(8, Qk), ck);
-            for (Gk = hk - 8; Gk < hk; Gk++) ck = Jk(kk.get(Gk, 8), ck);
-            for (var xk = 1 / 0, Zk = null, jk = 0, Mk = dk; jk < Mk.length; jk++) {
-              var nk = Mk[jk],
-                ek = nk.bits,
-                Xk = nk.formatInfo;
-              if (ek === mk || ek === ck) return Xk;
-              var Uk = Hk(mk, ek);
-              Uk < xk && (Zk = Xk, xk = Uk), mk !== ck && (Uk = Hk(ck, ek)) < xk && (Zk = Xk, xk = Uk)
+            return XV <= 3 ? dV : void 0
+          }(VV);
+          if (!GV) return null;
+          var FV = function(VV) {
+            for (var GV = 0, FV = 0; FV <= 8; FV++) 6 !== FV && (GV = yV(VV.get(FV, 8), GV));
+            for (var kV = 7; kV >= 0; kV--) 6 !== kV && (GV = yV(VV.get(8, kV), GV));
+            var iV = VV.height,
+              lV = 0;
+            for (kV = iV - 1; kV >= iV - 7; kV--) lV = yV(VV.get(8, kV), lV);
+            for (FV = iV - 8; FV < iV; FV++) lV = yV(VV.get(FV, 8), lV);
+            for (var fV = 1 / 0, dV = null, XV = 0, MV = IV; XV < MV.length; XV++) {
+              var LV = MV[XV],
+                jV = LV.bits,
+                RV = LV.formatInfo;
+              if (jV === GV || jV === lV) return RV;
+              var eV = KV(GV, jV);
+              eV < fV && (dV = RV, fV = eV), GV !== lV && (eV = KV(lV, jV)) < fV && (dV = RV, fV = eV)
             }
-            return xk <= 3 ? Zk : null
-          }(kk);
-          if (!Gk) return null;
-          var Qk = function(kk, mk, Gk) {
-            var Qk = mk.errorCorrectionLevels[Gk],
-              hk = [],
-              ck = 0;
-            if (Qk.ecBlocks.forEach((function(kk) {
-                for (var mk = 0; mk < kk.numBlocks; mk++) hk.push({
-                  numDataCodewords: kk.dataCodewordsPerBlock,
+            return fV <= 3 ? dV : null
+          }(VV);
+          if (!FV) return null;
+          var kV = function(VV, GV, FV) {
+            var kV = GV.errorCorrectionLevels[FV],
+              iV = [],
+              lV = 0;
+            if (kV.ecBlocks.forEach((function(VV) {
+                for (var GV = 0; GV < VV.numBlocks; GV++) iV.push({
+                  numDataCodewords: VV.dataCodewordsPerBlock,
                   codewords: []
-                }), ck += kk.dataCodewordsPerBlock + Qk.ecCodewordsPerBlock
-              })), kk.length < ck) return null;
-            kk = kk.slice(0, ck);
-            for (var xk = Qk.ecBlocks[0].dataCodewordsPerBlock, Hk = 0; Hk < xk; Hk++)
-              for (var Jk = 0, dk = hk; Jk < dk.length; Jk++) dk[Jk].codewords.push(kk.shift());
-            if (Qk.ecBlocks.length > 1) {
-              var Zk = Qk.ecBlocks[0].numBlocks,
-                jk = Qk.ecBlocks[1].numBlocks;
-              for (Hk = 0; Hk < jk; Hk++) hk[Zk + Hk].codewords.push(kk.shift())
+                }), lV += VV.dataCodewordsPerBlock + kV.ecCodewordsPerBlock
+              })), VV.length < lV) return null;
+            VV = VV.slice(0, lV);
+            for (var fV = kV.ecBlocks[0].dataCodewordsPerBlock, KV = 0; KV < fV; KV++)
+              for (var yV = 0, IV = iV; yV < IV.length; yV++) IV[yV].codewords.push(VV.shift());
+            if (kV.ecBlocks.length > 1) {
+              var dV = kV.ecBlocks[0].numBlocks,
+                XV = kV.ecBlocks[1].numBlocks;
+              for (KV = 0; KV < XV; KV++) iV[dV + KV].codewords.push(VV.shift())
             }
-            for (; kk.length > 0;)
-              for (var Mk = 0, nk = hk; Mk < nk.length; Mk++) nk[Mk].codewords.push(kk.shift());
-            return hk
-          }(jk(kk, mk, Gk), mk, Gk.errorCorrectionLevel);
-          if (!Qk) return null;
-          for (var Zk = Qk.reduce((function(kk, mk) {
-              return kk + mk.numDataCodewords
-            }), 0), Mk = new Uint8ClampedArray(Zk), nk = 0, ek = 0, Xk = Qk; ek < Xk.length; ek++) {
-            var Uk = Xk[ek],
-              gk = ck.decode(Uk.codewords, Uk.codewords.length - Uk.numDataCodewords);
-            if (!gk) return null;
-            for (var lk = 0; lk < Uk.numDataCodewords; lk++) Mk[nk++] = gk[lk]
+            for (; VV.length > 0;)
+              for (var MV = 0, LV = iV; MV < LV.length; MV++) LV[MV].codewords.push(VV.shift());
+            return iV
+          }(XV(VV, GV, FV), GV, FV.errorCorrectionLevel);
+          if (!kV) return null;
+          for (var dV = kV.reduce((function(VV, GV) {
+              return VV + GV.numDataCodewords
+            }), 0), MV = new Uint8ClampedArray(dV), LV = 0, jV = 0, RV = kV; jV < RV.length; jV++) {
+            var eV = RV[jV],
+              gV = lV.decode(eV.codewords, eV.codewords.length - eV.numDataCodewords);
+            if (!gV) return null;
+            for (var YV = 0; YV < eV.numDataCodewords; YV++) MV[LV++] = gV[YV]
           }
           try {
-            return hk.decode(Mk, mk.versionNumber)
-          } catch (pk) {
+            return iV.decode(MV, GV.versionNumber)
+          } catch (wV) {
             return null
           }
         }
-        mk.decode = function(kk) {
-          if (null == kk) return null;
-          var mk = Mk(kk);
-          if (mk) return mk;
-          for (var Gk = 0; Gk < kk.width; Gk++)
-            for (var Qk = Gk + 1; Qk < kk.height; Qk++) kk.get(Gk, Qk) !== kk.get(Qk, Gk) && (kk.set(Gk, Qk, !kk.get(Gk, Qk)), kk.set(Qk, Gk, !kk.get(Qk, Gk)));
-          return Mk(kk)
+        GV.decode = function(VV) {
+          if (null == VV) return null;
+          var GV = MV(VV);
+          if (GV) return GV;
+          for (var FV = 0; FV < VV.width; FV++)
+            for (var kV = FV + 1; kV < VV.height; kV++) VV.get(FV, kV) !== VV.get(kV, FV) && (VV.set(FV, kV, !VV.get(FV, kV)), VV.set(kV, FV, !VV.get(kV, FV)));
+          return MV(VV)
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk, hk, ck = Gk(7),
-          xk = Gk(8);
+        var kV, iV, lV = FV(7),
+          fV = FV(8);
 
-        function Hk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [10, 12, 14][mk], ck = kk.readBits(hk); ck >= 3;) {
-            if ((dk = kk.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var xk = Math.floor(dk / 100),
-              Hk = Math.floor(dk / 10) % 10,
-              Jk = dk % 10;
-            Gk.push(48 + xk, 48 + Hk, 48 + Jk), Qk += xk.toString() + Hk.toString() + Jk.toString(), ck -= 3
+        function KV(VV, GV) {
+          for (var FV = [], kV = "", iV = [10, 12, 14][GV], lV = VV.readBits(iV); lV >= 3;) {
+            if ((IV = VV.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var fV = Math.floor(IV / 100),
+              KV = Math.floor(IV / 10) % 10,
+              yV = IV % 10;
+            FV.push(48 + fV, 48 + KV, 48 + yV), kV += fV.toString() + KV.toString() + yV.toString(), lV -= 3
           }
-          if (2 === ck) {
-            if ((dk = kk.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            xk = Math.floor(dk / 10), Hk = dk % 10, Gk.push(48 + xk, 48 + Hk), Qk += xk.toString() + Hk.toString()
-          } else if (1 === ck) {
-            var dk;
-            if ((dk = kk.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            Gk.push(48 + dk), Qk += dk.toString()
+          if (2 === lV) {
+            if ((IV = VV.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            fV = Math.floor(IV / 10), KV = IV % 10, FV.push(48 + fV, 48 + KV), kV += fV.toString() + KV.toString()
+          } else if (1 === lV) {
+            var IV;
+            if ((IV = VV.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            FV.push(48 + IV), kV += IV.toString()
           }
           return {
-            bytes: Gk,
-            text: Qk
+            bytes: FV,
+            text: kV
           }
-        }! function(kk) {
-          kk.Numeric = "numeric", kk.Alphanumeric = "alphanumeric", kk.Byte = "byte", kk.Kanji = "kanji", kk.ECI = "eci"
-        }(Qk = mk.Mode || (mk.Mode = {})),
-        function(kk) {
-          kk[kk.Terminator = 0] = "Terminator", kk[kk.Numeric = 1] = "Numeric", kk[kk.Alphanumeric = 2] = "Alphanumeric", kk[kk.Byte = 4] = "Byte", kk[kk.Kanji = 8] = "Kanji", kk[kk.ECI = 7] = "ECI"
-        }(hk || (hk = {}));
-        var Jk = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(VV) {
+          VV.Numeric = "numeric", VV.Alphanumeric = "alphanumeric", VV.Byte = "byte", VV.Kanji = "kanji", VV.ECI = "eci"
+        }(kV = GV.Mode || (GV.Mode = {})),
+        function(VV) {
+          VV[VV.Terminator = 0] = "Terminator", VV[VV.Numeric = 1] = "Numeric", VV[VV.Alphanumeric = 2] = "Alphanumeric", VV[VV.Byte = 4] = "Byte", VV[VV.Kanji = 8] = "Kanji", VV[VV.ECI = 7] = "ECI"
+        }(iV || (iV = {}));
+        var yV = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function dk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [9, 11, 13][mk], ck = kk.readBits(hk); ck >= 2;) {
-            var xk = kk.readBits(11),
-              Hk = Math.floor(xk / 45),
-              dk = xk % 45;
-            Gk.push(Jk[Hk].charCodeAt(0), Jk[dk].charCodeAt(0)), Qk += Jk[Hk] + Jk[dk], ck -= 2
+        function IV(VV, GV) {
+          for (var FV = [], kV = "", iV = [9, 11, 13][GV], lV = VV.readBits(iV); lV >= 2;) {
+            var fV = VV.readBits(11),
+              KV = Math.floor(fV / 45),
+              IV = fV % 45;
+            FV.push(yV[KV].charCodeAt(0), yV[IV].charCodeAt(0)), kV += yV[KV] + yV[IV], lV -= 2
           }
-          return 1 === ck && (Hk = kk.readBits(6), Gk.push(Jk[Hk].charCodeAt(0)), Qk += Jk[Hk]), {
-            bytes: Gk,
-            text: Qk
+          return 1 === lV && (KV = VV.readBits(6), FV.push(yV[KV].charCodeAt(0)), kV += yV[KV]), {
+            bytes: FV,
+            text: kV
           }
         }
 
-        function Zk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [8, 16, 16][mk], ck = kk.readBits(hk), xk = 0; xk < ck; xk++) {
-            var Hk = kk.readBits(8);
-            Gk.push(Hk)
+        function dV(VV, GV) {
+          for (var FV = [], kV = "", iV = [8, 16, 16][GV], lV = VV.readBits(iV), fV = 0; fV < lV; fV++) {
+            var KV = VV.readBits(8);
+            FV.push(KV)
           }
           try {
-            Qk += decodeURIComponent(Gk.map((function(kk) {
-              return "%" + ("0" + kk.toString(16)).substr(-2)
+            kV += decodeURIComponent(FV.map((function(VV) {
+              return "%" + ("0" + VV.toString(16)).substr(-2)
             })).join(""))
-          } catch (Jk) {}
+          } catch (yV) {}
           return {
-            bytes: Gk,
-            text: Qk
+            bytes: FV,
+            text: kV
           }
         }
 
-        function jk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [8, 10, 12][mk], ck = kk.readBits(hk), Hk = 0; Hk < ck; Hk++) {
-            var Jk = kk.readBits(13),
-              dk = Math.floor(Jk / 192) << 8 | Jk % 192;
-            dk += dk < 7936 ? 33088 : 49472, Gk.push(dk >> 8, 255 & dk), Qk += String.fromCharCode(xk.shiftJISTable[dk])
+        function XV(VV, GV) {
+          for (var FV = [], kV = "", iV = [8, 10, 12][GV], lV = VV.readBits(iV), KV = 0; KV < lV; KV++) {
+            var yV = VV.readBits(13),
+              IV = Math.floor(yV / 192) << 8 | yV % 192;
+            IV += IV < 7936 ? 33088 : 49472, FV.push(IV >> 8, 255 & IV), kV += String.fromCharCode(fV.shiftJISTable[IV])
           }
           return {
-            bytes: Gk,
-            text: Qk
+            bytes: FV,
+            text: kV
           }
         }
-        mk.decode = function(kk, mk) {
-          for (var Gk, xk, Jk, Mk, nk = new ck.BitStream(kk), ek = mk <= 9 ? 0 : mk <= 26 ? 1 : 2, Xk = {
+        GV.decode = function(VV, GV) {
+          for (var FV, fV, yV, MV, LV = new lV.BitStream(VV), jV = GV <= 9 ? 0 : GV <= 26 ? 1 : 2, RV = {
               text: "",
               bytes: [],
               chunks: [],
-              version: mk
-            }; nk.available() >= 4;) {
-            var Uk = nk.readBits(4);
-            if (Uk === hk.Terminator) return Xk;
-            if (Uk === hk.ECI) 0 === nk.readBits(1) ? Xk.chunks.push({
-              type: Qk.ECI,
-              assignmentNumber: nk.readBits(7)
-            }) : 0 === nk.readBits(1) ? Xk.chunks.push({
-              type: Qk.ECI,
-              assignmentNumber: nk.readBits(14)
-            }) : 0 === nk.readBits(1) ? Xk.chunks.push({
-              type: Qk.ECI,
-              assignmentNumber: nk.readBits(21)
-            }) : Xk.chunks.push({
-              type: Qk.ECI,
+              version: GV
+            }; LV.available() >= 4;) {
+            var eV = LV.readBits(4);
+            if (eV === iV.Terminator) return RV;
+            if (eV === iV.ECI) 0 === LV.readBits(1) ? RV.chunks.push({
+              type: kV.ECI,
+              assignmentNumber: LV.readBits(7)
+            }) : 0 === LV.readBits(1) ? RV.chunks.push({
+              type: kV.ECI,
+              assignmentNumber: LV.readBits(14)
+            }) : 0 === LV.readBits(1) ? RV.chunks.push({
+              type: kV.ECI,
+              assignmentNumber: LV.readBits(21)
+            }) : RV.chunks.push({
+              type: kV.ECI,
               assignmentNumber: -1
             });
-            else if (Uk === hk.Numeric) {
-              var gk = Hk(nk, ek);
-              Xk.text += gk.text, (Gk = Xk.bytes).push.apply(Gk, gk.bytes), Xk.chunks.push({
-                type: Qk.Numeric,
-                text: gk.text
+            else if (eV === iV.Numeric) {
+              var gV = KV(LV, jV);
+              RV.text += gV.text, (FV = RV.bytes).push.apply(FV, gV.bytes), RV.chunks.push({
+                type: kV.Numeric,
+                text: gV.text
               })
-            } else if (Uk === hk.Alphanumeric) {
-              var lk = dk(nk, ek);
-              Xk.text += lk.text, (xk = Xk.bytes).push.apply(xk, lk.bytes), Xk.chunks.push({
-                type: Qk.Alphanumeric,
-                text: lk.text
+            } else if (eV === iV.Alphanumeric) {
+              var YV = IV(LV, jV);
+              RV.text += YV.text, (fV = RV.bytes).push.apply(fV, YV.bytes), RV.chunks.push({
+                type: kV.Alphanumeric,
+                text: YV.text
               })
-            } else if (Uk === hk.Byte) {
-              var pk = Zk(nk, ek);
-              Xk.text += pk.text, (Jk = Xk.bytes).push.apply(Jk, pk.bytes), Xk.chunks.push({
-                type: Qk.Byte,
-                bytes: pk.bytes,
-                text: pk.text
+            } else if (eV === iV.Byte) {
+              var wV = dV(LV, jV);
+              RV.text += wV.text, (yV = RV.bytes).push.apply(yV, wV.bytes), RV.chunks.push({
+                type: kV.Byte,
+                bytes: wV.bytes,
+                text: wV.text
               })
-            } else if (Uk === hk.Kanji) {
-              var qk = jk(nk, ek);
-              Xk.text += qk.text, (Mk = Xk.bytes).push.apply(Mk, qk.bytes), Xk.chunks.push({
-                type: Qk.Kanji,
-                bytes: qk.bytes,
-                text: qk.text
+            } else if (eV === iV.Kanji) {
+              var oV = XV(LV, jV);
+              RV.text += oV.text, (MV = RV.bytes).push.apply(MV, oV.bytes), RV.chunks.push({
+                type: kV.Kanji,
+                bytes: oV.bytes,
+                text: oV.text
               })
             }
           }
-          if (0 === nk.available() || 0 === nk.readBits(nk.available())) return Xk
+          if (0 === LV.available() || 0 === LV.readBits(LV.available())) return RV
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = function() {
-          function kk(kk) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = kk
+        var kV = function() {
+          function VV(VV) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = VV
           }
-          return kk.prototype.readBits = function(kk) {
-            if (kk < 1 || kk > 32 || kk > this.available()) throw new Error("Cannot read " + kk.toString() + " bits");
-            var mk = 0;
+          return VV.prototype.readBits = function(VV) {
+            if (VV < 1 || VV > 32 || VV > this.available()) throw new Error("Cannot read " + VV.toString() + " bits");
+            var GV = 0;
             if (this.bitOffset > 0) {
-              var Gk = 8 - this.bitOffset,
-                Qk = kk < Gk ? kk : Gk,
-                hk = 255 >> 8 - Qk << (ck = Gk - Qk);
-              mk = (this.bytes[this.byteOffset] & hk) >> ck, kk -= Qk, this.bitOffset += Qk, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var FV = 8 - this.bitOffset,
+                kV = VV < FV ? VV : FV,
+                iV = 255 >> 8 - kV << (lV = FV - kV);
+              GV = (this.bytes[this.byteOffset] & iV) >> lV, VV -= kV, this.bitOffset += kV, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (kk > 0) {
-              for (; kk >= 8;) mk = mk << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, kk -= 8;
-              var ck;
-              if (kk > 0) hk = 255 >> (ck = 8 - kk) << ck, mk = mk << kk | (this.bytes[this.byteOffset] & hk) >> ck, this.bitOffset += kk
+            if (VV > 0) {
+              for (; VV >= 8;) GV = GV << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, VV -= 8;
+              var lV;
+              if (VV > 0) iV = 255 >> (lV = 8 - VV) << lV, GV = GV << VV | (this.bytes[this.byteOffset] & iV) >> lV, this.bitOffset += VV
             }
-            return mk
-          }, kk.prototype.available = function() {
+            return GV
+          }, VV.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, kk
+          }, VV
         }();
-        mk.BitStream = Qk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        GV.BitStream = kV
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
-        }), mk.shiftJISTable = {
+        }), GV.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(1),
-          hk = Gk(2);
-        mk.decode = function(kk, mk) {
-          var Gk = new Uint8ClampedArray(kk.length);
-          Gk.set(kk);
-          for (var ck = new Qk.default(285, 256, 0), xk = new hk.default(ck, Gk), Hk = new Uint8ClampedArray(mk), Jk = !1, dk = 0; dk < mk; dk++) {
-            var Zk = xk.evaluateAt(ck.exp(dk + ck.generatorBase));
-            Hk[Hk.length - 1 - dk] = Zk, 0 !== Zk && (Jk = !0)
+        var kV = FV(1),
+          iV = FV(2);
+        GV.decode = function(VV, GV) {
+          var FV = new Uint8ClampedArray(VV.length);
+          FV.set(VV);
+          for (var lV = new kV.default(285, 256, 0), fV = new iV.default(lV, FV), KV = new Uint8ClampedArray(GV), yV = !1, IV = 0; IV < GV; IV++) {
+            var dV = fV.evaluateAt(lV.exp(IV + lV.generatorBase));
+            KV[KV.length - 1 - IV] = dV, 0 !== dV && (yV = !0)
           }
-          if (!Jk) return Gk;
-          var jk = new hk.default(ck, Hk),
-            Mk = function(kk, mk, Gk, Qk) {
-              var hk;
-              mk.degree() < Gk.degree() && (mk = (hk = [Gk, mk])[0], Gk = hk[1]);
-              for (var ck = mk, xk = Gk, Hk = kk.zero, Jk = kk.one; xk.degree() >= Qk / 2;) {
-                var dk = ck,
-                  Zk = Hk;
-                if (Hk = Jk, (ck = xk).isZero()) return null;
-                xk = dk;
-                for (var jk = kk.zero, Mk = ck.getCoefficient(ck.degree()), nk = kk.inverse(Mk); xk.degree() >= ck.degree() && !xk.isZero();) {
-                  var ek = xk.degree() - ck.degree(),
-                    Xk = kk.multiply(xk.getCoefficient(xk.degree()), nk);
-                  jk = jk.addOrSubtract(kk.buildMonomial(ek, Xk)), xk = xk.addOrSubtract(ck.multiplyByMonomial(ek, Xk))
+          if (!yV) return FV;
+          var XV = new iV.default(lV, KV),
+            MV = function(VV, GV, FV, kV) {
+              var iV;
+              GV.degree() < FV.degree() && (GV = (iV = [FV, GV])[0], FV = iV[1]);
+              for (var lV = GV, fV = FV, KV = VV.zero, yV = VV.one; fV.degree() >= kV / 2;) {
+                var IV = lV,
+                  dV = KV;
+                if (KV = yV, (lV = fV).isZero()) return null;
+                fV = IV;
+                for (var XV = VV.zero, MV = lV.getCoefficient(lV.degree()), LV = VV.inverse(MV); fV.degree() >= lV.degree() && !fV.isZero();) {
+                  var jV = fV.degree() - lV.degree(),
+                    RV = VV.multiply(fV.getCoefficient(fV.degree()), LV);
+                  XV = XV.addOrSubtract(VV.buildMonomial(jV, RV)), fV = fV.addOrSubtract(lV.multiplyByMonomial(jV, RV))
                 }
-                if (Jk = jk.multiplyPoly(Hk).addOrSubtract(Zk), xk.degree() >= ck.degree()) return null
+                if (yV = XV.multiplyPoly(KV).addOrSubtract(dV), fV.degree() >= lV.degree()) return null
               }
-              var Uk = Jk.getCoefficient(0);
-              if (0 === Uk) return null;
-              var gk = kk.inverse(Uk);
-              return [Jk.multiply(gk), xk.multiply(gk)]
-            }(ck, ck.buildMonomial(mk, 1), jk, mk);
-          if (null === Mk) return null;
-          var nk = function(kk, mk) {
-            var Gk = mk.degree();
-            if (1 === Gk) return [mk.getCoefficient(1)];
-            for (var Qk = new Array(Gk), hk = 0, ck = 1; ck < kk.size && hk < Gk; ck++) 0 === mk.evaluateAt(ck) && (Qk[hk] = kk.inverse(ck), hk++);
-            return hk !== Gk ? null : Qk
-          }(ck, Mk[0]);
-          if (null == nk) return null;
-          for (var ek = function(kk, mk, Gk) {
-              for (var hk = Gk.length, ck = new Array(hk), xk = 0; xk < hk; xk++) {
-                for (var Hk = kk.inverse(Gk[xk]), Jk = 1, dk = 0; dk < hk; dk++) xk !== dk && (Jk = kk.multiply(Jk, Qk.addOrSubtractGF(1, kk.multiply(Gk[dk], Hk))));
-                ck[xk] = kk.multiply(mk.evaluateAt(Hk), kk.inverse(Jk)), 0 !== kk.generatorBase && (ck[xk] = kk.multiply(ck[xk], Hk))
+              var eV = yV.getCoefficient(0);
+              if (0 === eV) return null;
+              var gV = VV.inverse(eV);
+              return [yV.multiply(gV), fV.multiply(gV)]
+            }(lV, lV.buildMonomial(GV, 1), XV, GV);
+          if (null === MV) return null;
+          var LV = function(VV, GV) {
+            var FV = GV.degree();
+            if (1 === FV) return [GV.getCoefficient(1)];
+            for (var kV = new Array(FV), iV = 0, lV = 1; lV < VV.size && iV < FV; lV++) 0 === GV.evaluateAt(lV) && (kV[iV] = VV.inverse(lV), iV++);
+            return iV !== FV ? null : kV
+          }(lV, MV[0]);
+          if (null == LV) return null;
+          for (var jV = function(VV, GV, FV) {
+              for (var iV = FV.length, lV = new Array(iV), fV = 0; fV < iV; fV++) {
+                for (var KV = VV.inverse(FV[fV]), yV = 1, IV = 0; IV < iV; IV++) fV !== IV && (yV = VV.multiply(yV, kV.addOrSubtractGF(1, VV.multiply(FV[IV], KV))));
+                lV[fV] = VV.multiply(GV.evaluateAt(KV), VV.inverse(yV)), 0 !== VV.generatorBase && (lV[fV] = VV.multiply(lV[fV], KV))
               }
-              return ck
-            }(ck, Mk[1], nk), Xk = 0; Xk < nk.length; Xk++) {
-            var Uk = Gk.length - 1 - ck.log(nk[Xk]);
-            if (Uk < 0) return null;
-            Gk[Uk] = Qk.addOrSubtractGF(Gk[Uk], ek[Xk])
+              return lV
+            }(lV, MV[1], LV), RV = 0; RV < LV.length; RV++) {
+            var eV = FV.length - 1 - lV.log(LV[RV]);
+            if (eV < 0) return null;
+            FV[eV] = kV.addOrSubtractGF(FV[eV], jV[RV])
           }
-          return Gk
+          return FV
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
-        }), mk.VERSIONS = [{
+        }), GV.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = Gk(0);
+        var kV = FV(0);
 
-        function hk(kk, mk, Gk, Qk) {
-          var hk = kk.x - mk.x + Gk.x - Qk.x,
-            ck = kk.y - mk.y + Gk.y - Qk.y;
-          if (0 === hk && 0 === ck) return {
-            a11: mk.x - kk.x,
-            a12: mk.y - kk.y,
+        function iV(VV, GV, FV, kV) {
+          var iV = VV.x - GV.x + FV.x - kV.x,
+            lV = VV.y - GV.y + FV.y - kV.y;
+          if (0 === iV && 0 === lV) return {
+            a11: GV.x - VV.x,
+            a12: GV.y - VV.y,
             a13: 0,
-            a21: Gk.x - mk.x,
-            a22: Gk.y - mk.y,
+            a21: FV.x - GV.x,
+            a22: FV.y - GV.y,
             a23: 0,
-            a31: kk.x,
-            a32: kk.y,
+            a31: VV.x,
+            a32: VV.y,
             a33: 1
           };
-          var xk = mk.x - Gk.x,
-            Hk = Qk.x - Gk.x,
-            Jk = mk.y - Gk.y,
-            dk = Qk.y - Gk.y,
-            Zk = xk * dk - Hk * Jk,
-            jk = (hk * dk - Hk * ck) / Zk,
-            Mk = (xk * ck - hk * Jk) / Zk;
+          var fV = GV.x - FV.x,
+            KV = kV.x - FV.x,
+            yV = GV.y - FV.y,
+            IV = kV.y - FV.y,
+            dV = fV * IV - KV * yV,
+            XV = (iV * IV - KV * lV) / dV,
+            MV = (fV * lV - iV * yV) / dV;
           return {
-            a11: mk.x - kk.x + jk * mk.x,
-            a12: mk.y - kk.y + jk * mk.y,
-            a13: jk,
-            a21: Qk.x - kk.x + Mk * Qk.x,
-            a22: Qk.y - kk.y + Mk * Qk.y,
-            a23: Mk,
-            a31: kk.x,
-            a32: kk.y,
+            a11: GV.x - VV.x + XV * GV.x,
+            a12: GV.y - VV.y + XV * GV.y,
+            a13: XV,
+            a21: kV.x - VV.x + MV * kV.x,
+            a22: kV.y - VV.y + MV * kV.y,
+            a23: MV,
+            a31: VV.x,
+            a32: VV.y,
             a33: 1
           }
         }
-        mk.extract = function(kk, mk) {
-          for (var Gk, ck, xk = function(kk, mk, Gk, Qk) {
-              var ck = hk(kk, mk, Gk, Qk);
+        GV.extract = function(VV, GV) {
+          for (var FV, lV, fV = function(VV, GV, FV, kV) {
+              var lV = iV(VV, GV, FV, kV);
               return {
-                a11: ck.a22 * ck.a33 - ck.a23 * ck.a32,
-                a12: ck.a13 * ck.a32 - ck.a12 * ck.a33,
-                a13: ck.a12 * ck.a23 - ck.a13 * ck.a22,
-                a21: ck.a23 * ck.a31 - ck.a21 * ck.a33,
-                a22: ck.a11 * ck.a33 - ck.a13 * ck.a31,
-                a23: ck.a13 * ck.a21 - ck.a11 * ck.a23,
-                a31: ck.a21 * ck.a32 - ck.a22 * ck.a31,
-                a32: ck.a12 * ck.a31 - ck.a11 * ck.a32,
-                a33: ck.a11 * ck.a22 - ck.a12 * ck.a21
+                a11: lV.a22 * lV.a33 - lV.a23 * lV.a32,
+                a12: lV.a13 * lV.a32 - lV.a12 * lV.a33,
+                a13: lV.a12 * lV.a23 - lV.a13 * lV.a22,
+                a21: lV.a23 * lV.a31 - lV.a21 * lV.a33,
+                a22: lV.a11 * lV.a33 - lV.a13 * lV.a31,
+                a23: lV.a13 * lV.a21 - lV.a11 * lV.a23,
+                a31: lV.a21 * lV.a32 - lV.a22 * lV.a31,
+                a32: lV.a12 * lV.a31 - lV.a11 * lV.a32,
+                a33: lV.a11 * lV.a22 - lV.a12 * lV.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: mk.dimension - 3.5,
+              x: GV.dimension - 3.5,
               y: 3.5
             }, {
-              x: mk.dimension - 6.5,
-              y: mk.dimension - 6.5
+              x: GV.dimension - 6.5,
+              y: GV.dimension - 6.5
             }, {
               x: 3.5,
-              y: mk.dimension - 3.5
-            }), Hk = hk(mk.topLeft, mk.topRight, mk.alignmentPattern, mk.bottomLeft), Jk = (ck = xk, {
-              a11: (Gk = Hk).a11 * ck.a11 + Gk.a21 * ck.a12 + Gk.a31 * ck.a13,
-              a12: Gk.a12 * ck.a11 + Gk.a22 * ck.a12 + Gk.a32 * ck.a13,
-              a13: Gk.a13 * ck.a11 + Gk.a23 * ck.a12 + Gk.a33 * ck.a13,
-              a21: Gk.a11 * ck.a21 + Gk.a21 * ck.a22 + Gk.a31 * ck.a23,
-              a22: Gk.a12 * ck.a21 + Gk.a22 * ck.a22 + Gk.a32 * ck.a23,
-              a23: Gk.a13 * ck.a21 + Gk.a23 * ck.a22 + Gk.a33 * ck.a23,
-              a31: Gk.a11 * ck.a31 + Gk.a21 * ck.a32 + Gk.a31 * ck.a33,
-              a32: Gk.a12 * ck.a31 + Gk.a22 * ck.a32 + Gk.a32 * ck.a33,
-              a33: Gk.a13 * ck.a31 + Gk.a23 * ck.a32 + Gk.a33 * ck.a33
-            }), dk = Qk.BitMatrix.createEmpty(mk.dimension, mk.dimension), Zk = function(kk, mk) {
-              var Gk = Jk.a13 * kk + Jk.a23 * mk + Jk.a33;
+              y: GV.dimension - 3.5
+            }), KV = iV(GV.topLeft, GV.topRight, GV.alignmentPattern, GV.bottomLeft), yV = (lV = fV, {
+              a11: (FV = KV).a11 * lV.a11 + FV.a21 * lV.a12 + FV.a31 * lV.a13,
+              a12: FV.a12 * lV.a11 + FV.a22 * lV.a12 + FV.a32 * lV.a13,
+              a13: FV.a13 * lV.a11 + FV.a23 * lV.a12 + FV.a33 * lV.a13,
+              a21: FV.a11 * lV.a21 + FV.a21 * lV.a22 + FV.a31 * lV.a23,
+              a22: FV.a12 * lV.a21 + FV.a22 * lV.a22 + FV.a32 * lV.a23,
+              a23: FV.a13 * lV.a21 + FV.a23 * lV.a22 + FV.a33 * lV.a23,
+              a31: FV.a11 * lV.a31 + FV.a21 * lV.a32 + FV.a31 * lV.a33,
+              a32: FV.a12 * lV.a31 + FV.a22 * lV.a32 + FV.a32 * lV.a33,
+              a33: FV.a13 * lV.a31 + FV.a23 * lV.a32 + FV.a33 * lV.a33
+            }), IV = kV.BitMatrix.createEmpty(GV.dimension, GV.dimension), dV = function(VV, GV) {
+              var FV = yV.a13 * VV + yV.a23 * GV + yV.a33;
               return {
-                x: (Jk.a11 * kk + Jk.a21 * mk + Jk.a31) / Gk,
-                y: (Jk.a12 * kk + Jk.a22 * mk + Jk.a32) / Gk
+                x: (yV.a11 * VV + yV.a21 * GV + yV.a31) / FV,
+                y: (yV.a12 * VV + yV.a22 * GV + yV.a32) / FV
               }
-            }, jk = 0; jk < mk.dimension; jk++)
-            for (var Mk = 0; Mk < mk.dimension; Mk++) {
-              var nk = Zk(Mk + .5, jk + .5);
-              dk.set(Mk, jk, kk.get(Math.floor(nk.x), Math.floor(nk.y)))
+            }, XV = 0; XV < GV.dimension; XV++)
+            for (var MV = 0; MV < GV.dimension; MV++) {
+              var LV = dV(MV + .5, XV + .5);
+              IV.set(MV, XV, VV.get(Math.floor(LV.x), Math.floor(LV.y)))
             }
           return {
-            matrix: dk,
-            mappingFunction: Zk
+            matrix: IV,
+            mappingFunction: dV
           }
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(VV, GV, FV) {
+        Object.defineProperty(GV, "__esModule", {
           value: !0
         });
-        var Qk = function(kk, mk) {
-          return Math.sqrt(Math.pow(mk.x - kk.x, 2) + Math.pow(mk.y - kk.y, 2))
+        var kV = function(VV, GV) {
+          return Math.sqrt(Math.pow(GV.x - VV.x, 2) + Math.pow(GV.y - VV.y, 2))
         };
 
-        function hk(kk) {
-          return kk.reduce((function(kk, mk) {
-            return kk + mk
+        function iV(VV) {
+          return VV.reduce((function(VV, GV) {
+            return VV + GV
           }))
         }
 
-        function ck(kk, mk, Gk, hk) {
-          var ck, xk, Hk, Jk, dk = [{
-              x: Math.floor(kk.x),
-              y: Math.floor(kk.y)
+        function lV(VV, GV, FV, iV) {
+          var lV, fV, KV, yV, IV = [{
+              x: Math.floor(VV.x),
+              y: Math.floor(VV.y)
             }],
-            Zk = Math.abs(mk.y - kk.y) > Math.abs(mk.x - kk.x);
-          Zk ? (ck = Math.floor(kk.y), xk = Math.floor(kk.x), Hk = Math.floor(mk.y), Jk = Math.floor(mk.x)) : (ck = Math.floor(kk.x), xk = Math.floor(kk.y), Hk = Math.floor(mk.x), Jk = Math.floor(mk.y));
-          for (var jk = Math.abs(Hk - ck), Mk = Math.abs(Jk - xk), nk = Math.floor(-jk / 2), ek = ck < Hk ? 1 : -1, Xk = xk < Jk ? 1 : -1, Uk = !0, gk = ck, lk = xk; gk !== Hk + ek; gk += ek) {
-            var pk = Zk ? lk : gk,
-              qk = Zk ? gk : lk;
-            if (Gk.get(pk, qk) !== Uk && (Uk = !Uk, dk.push({
-                x: pk,
-                y: qk
-              }), dk.length === hk + 1)) break;
-            if ((nk += Mk) > 0) {
-              if (lk === Jk) break;
-              lk += Xk, nk -= jk
+            dV = Math.abs(GV.y - VV.y) > Math.abs(GV.x - VV.x);
+          dV ? (lV = Math.floor(VV.y), fV = Math.floor(VV.x), KV = Math.floor(GV.y), yV = Math.floor(GV.x)) : (lV = Math.floor(VV.x), fV = Math.floor(VV.y), KV = Math.floor(GV.x), yV = Math.floor(GV.y));
+          for (var XV = Math.abs(KV - lV), MV = Math.abs(yV - fV), LV = Math.floor(-XV / 2), jV = lV < KV ? 1 : -1, RV = fV < yV ? 1 : -1, eV = !0, gV = lV, YV = fV; gV !== KV + jV; gV += jV) {
+            var wV = dV ? YV : gV,
+              oV = dV ? gV : YV;
+            if (FV.get(wV, oV) !== eV && (eV = !eV, IV.push({
+                x: wV,
+                y: oV
+              }), IV.length === iV + 1)) break;
+            if ((LV += MV) > 0) {
+              if (YV === yV) break;
+              YV += RV, LV -= XV
             }
           }
-          for (var Ck = [], Rk = 0; Rk < hk; Rk++) dk[Rk] && dk[Rk + 1] ? Ck.push(Qk(dk[Rk], dk[Rk + 1])) : Ck.push(0);
-          return Ck
+          for (var OV = [], tV = 0; tV < iV; tV++) IV[tV] && IV[tV + 1] ? OV.push(kV(IV[tV], IV[tV + 1])) : OV.push(0);
+          return OV
         }
 
-        function xk(kk, mk, Gk, Qk) {
-          var hk, xk = mk.y - kk.y,
-            Hk = mk.x - kk.x,
-            Jk = ck(kk, mk, Gk, Math.ceil(Qk / 2)),
-            dk = ck(kk, {
-              x: kk.x - Hk,
-              y: kk.y - xk
-            }, Gk, Math.ceil(Qk / 2)),
-            Zk = Jk.shift() + dk.shift() - 1;
-          return (hk = dk.concat(Zk)).concat.apply(hk, Jk)
+        function fV(VV, GV, FV, kV) {
+          var iV, fV = GV.y - VV.y,
+            KV = GV.x - VV.x,
+            yV = lV(VV, GV, FV, Math.ceil(kV / 2)),
+            IV = lV(VV, {
+              x: VV.x - KV,
+              y: VV.y - fV
+            }, FV, Math.ceil(kV / 2)),
+            dV = yV.shift() + IV.shift() - 1;
+          return (iV = IV.concat(dV)).concat.apply(iV, yV)
         }
 
-        function Hk(kk, mk) {
-          var Gk = hk(kk) / hk(mk),
-            Qk = 0;
-          return mk.forEach((function(mk, hk) {
-            Qk += Math.pow(kk[hk] - mk * Gk, 2)
+        function KV(VV, GV) {
+          var FV = iV(VV) / iV(GV),
+            kV = 0;
+          return GV.forEach((function(GV, iV) {
+            kV += Math.pow(VV[iV] - GV * FV, 2)
           })), {
-            averageSize: Gk,
-            error: Qk
+            averageSize: FV,
+            error: kV
           }
         }
 
-        function Jk(kk, mk, Gk) {
+        function yV(VV, GV, FV) {
           try {
-            var Qk = xk(kk, {
+            var kV = fV(VV, {
                 x: -1,
-                y: kk.y
-              }, Gk, mk.length),
-              hk = xk(kk, {
-                x: kk.x,
+                y: VV.y
+              }, FV, GV.length),
+              iV = fV(VV, {
+                x: VV.x,
                 y: -1
-              }, Gk, mk.length),
-              ck = xk(kk, {
-                x: Math.max(0, kk.x - kk.y) - 1,
-                y: Math.max(0, kk.y - kk.x) - 1
-              }, Gk, mk.length),
-              Jk = xk(kk, {
-                x: Math.min(Gk.width, kk.x + kk.y) + 1,
-                y: Math.min(Gk.height, kk.y + kk.x) + 1
-              }, Gk, mk.length),
-              dk = Hk(Qk, mk),
-              Zk = Hk(hk, mk),
-              jk = Hk(ck, mk),
-              Mk = Hk(Jk, mk),
-              nk = Math.sqrt(dk.error * dk.error + Zk.error * Zk.error + jk.error * jk.error + Mk.error * Mk.error),
-              ek = (dk.averageSize + Zk.averageSize + jk.averageSize + Mk.averageSize) / 4;
-            return nk + (Math.pow(dk.averageSize - ek, 2) + Math.pow(Zk.averageSize - ek, 2) + Math.pow(jk.averageSize - ek, 2) + Math.pow(Mk.averageSize - ek, 2)) / ek
-          } catch (Xk) {
+              }, FV, GV.length),
+              lV = fV(VV, {
+                x: Math.max(0, VV.x - VV.y) - 1,
+                y: Math.max(0, VV.y - VV.x) - 1
+              }, FV, GV.length),
+              yV = fV(VV, {
+                x: Math.min(FV.width, VV.x + VV.y) + 1,
+                y: Math.min(FV.height, VV.y + VV.x) + 1
+              }, FV, GV.length),
+              IV = KV(kV, GV),
+              dV = KV(iV, GV),
+              XV = KV(lV, GV),
+              MV = KV(yV, GV),
+              LV = Math.sqrt(IV.error * IV.error + dV.error * dV.error + XV.error * XV.error + MV.error * MV.error),
+              jV = (IV.averageSize + dV.averageSize + XV.averageSize + MV.averageSize) / 4;
+            return LV + (Math.pow(IV.averageSize - jV, 2) + Math.pow(dV.averageSize - jV, 2) + Math.pow(XV.averageSize - jV, 2) + Math.pow(MV.averageSize - jV, 2)) / jV
+          } catch (RV) {
             return 1 / 0
           }
         }
 
-        function dk(kk, mk) {
-          for (var Gk = Math.round(mk.x); kk.get(Gk, Math.round(mk.y));) Gk--;
-          for (var Qk = Math.round(mk.x); kk.get(Qk, Math.round(mk.y));) Qk++;
-          for (var hk = (Gk + Qk) / 2, ck = Math.round(mk.y); kk.get(Math.round(hk), ck);) ck--;
-          for (var xk = Math.round(mk.y); kk.get(Math.round(hk), xk);) xk++;
+        function IV(VV, GV) {
+          for (var FV = Math.round(GV.x); VV.get(FV, Math.round(GV.y));) FV--;
+          for (var kV = Math.round(GV.x); VV.get(kV, Math.round(GV.y));) kV++;
+          for (var iV = (FV + kV) / 2, lV = Math.round(GV.y); VV.get(Math.round(iV), lV);) lV--;
+          for (var fV = Math.round(GV.y); VV.get(Math.round(iV), fV);) fV++;
           return {
-            x: hk,
-            y: (ck + xk) / 2
+            x: iV,
+            y: (lV + fV) / 2
           }
         }
 
-        function Zk(kk, mk, Gk, ck, Hk) {
-          var dk, Zk, jk;
+        function dV(VV, GV, FV, lV, KV) {
+          var IV, dV, XV;
           try {
-            dk = function(kk, mk, Gk, ck) {
-              var Hk = (hk(xk(kk, Gk, ck, 5)) / 7 + hk(xk(kk, mk, ck, 5)) / 7 + hk(xk(Gk, kk, ck, 5)) / 7 + hk(xk(mk, kk, ck, 5)) / 7) / 4;
-              if (Hk < 1) throw new Error("Invalid module size");
-              var Jk = Math.round(Qk(kk, mk) / Hk),
-                dk = Math.round(Qk(kk, Gk) / Hk),
-                Zk = Math.floor((Jk + dk) / 2) + 7;
-              switch (Zk % 4) {
+            IV = function(VV, GV, FV, lV) {
+              var KV = (iV(fV(VV, FV, lV, 5)) / 7 + iV(fV(VV, GV, lV, 5)) / 7 + iV(fV(FV, VV, lV, 5)) / 7 + iV(fV(GV, VV, lV, 5)) / 7) / 4;
+              if (KV < 1) throw new Error("Invalid module size");
+              var yV = Math.round(kV(VV, GV) / KV),
+                IV = Math.round(kV(VV, FV) / KV),
+                dV = Math.floor((yV + IV) / 2) + 7;
+              switch (dV % 4) {
                 case 0:
-                  Zk++;
+                  dV++;
                   break;
                 case 2:
-                  Zk--
+                  dV--
               }
               return {
-                dimension: Zk,
-                moduleSize: Hk
+                dimension: dV,
+                moduleSize: KV
               }
-            }(ck, Gk, Hk, kk), Zk = dk.dimension, jk = dk.moduleSize
-          } catch (lk) {
+            }(lV, FV, KV, VV), dV = IV.dimension, XV = IV.moduleSize
+          } catch (YV) {
             return null
           }
-          var Mk = Gk.x - ck.x + Hk.x,
-            nk = Gk.y - ck.y + Hk.y,
-            ek = (Qk(ck, Hk) + Qk(ck, Gk)) / 2 / jk,
-            Xk = 1 - 3 / ek,
-            Uk = {
-              x: ck.x + Xk * (Mk - ck.x),
-              y: ck.y + Xk * (nk - ck.y)
+          var MV = FV.x - lV.x + KV.x,
+            LV = FV.y - lV.y + KV.y,
+            jV = (kV(lV, KV) + kV(lV, FV)) / 2 / XV,
+            RV = 1 - 3 / jV,
+            eV = {
+              x: lV.x + RV * (MV - lV.x),
+              y: lV.y + RV * (LV - lV.y)
             },
-            gk = mk.map((function(mk) {
-              var Gk = (mk.top.startX + mk.top.endX + mk.bottom.startX + mk.bottom.endX) / 4,
-                ck = (mk.top.y + mk.bottom.y + 1) / 2;
-              if (kk.get(Math.floor(Gk), Math.floor(ck))) {
-                var xk = [mk.top.endX - mk.top.startX, mk.bottom.endX - mk.bottom.startX, mk.bottom.y - mk.top.y + 1];
-                return hk(xk), {
-                  x: Gk,
-                  y: ck,
-                  score: Jk({
-                    x: Math.floor(Gk),
-                    y: Math.floor(ck)
-                  }, [1, 1, 1], kk) + Qk({
-                    x: Gk,
-                    y: ck
-                  }, Uk)
+            gV = GV.map((function(GV) {
+              var FV = (GV.top.startX + GV.top.endX + GV.bottom.startX + GV.bottom.endX) / 4,
+                lV = (GV.top.y + GV.bottom.y + 1) / 2;
+              if (VV.get(Math.floor(FV), Math.floor(lV))) {
+                var fV = [GV.top.endX - GV.top.startX, GV.bottom.endX - GV.bottom.startX, GV.bottom.y - GV.top.y + 1];
+                return iV(fV), {
+                  x: FV,
+                  y: lV,
+                  score: yV({
+                    x: Math.floor(FV),
+                    y: Math.floor(lV)
+                  }, [1, 1, 1], VV) + kV({
+                    x: FV,
+                    y: lV
+                  }, eV)
                 }
               }
-            })).filter((function(kk) {
-              return !!kk
-            })).sort((function(kk, mk) {
-              return kk.score - mk.score
+            })).filter((function(VV) {
+              return !!VV
+            })).sort((function(VV, GV) {
+              return VV.score - GV.score
             }));
           return {
-            alignmentPattern: ek >= 15 && gk.length ? gk[0] : Uk,
-            dimension: Zk
+            alignmentPattern: jV >= 15 && gV.length ? gV[0] : eV,
+            dimension: dV
           }
         }
-        mk.locate = function(kk) {
-          for (var mk = [], Gk = [], ck = [], xk = [], Hk = function(Qk) {
-              for (var Hk = 0, Jk = !1, dk = [0, 0, 0, 0, 0], Zk = function(mk) {
-                  var ck = kk.get(mk, Qk);
-                  if (ck === Jk) Hk++;
+        GV.locate = function(VV) {
+          for (var GV = [], FV = [], lV = [], fV = [], KV = function(kV) {
+              for (var KV = 0, yV = !1, IV = [0, 0, 0, 0, 0], dV = function(GV) {
+                  var lV = VV.get(GV, kV);
+                  if (lV === yV) KV++;
                   else {
-                    dk = [dk[1], dk[2], dk[3], dk[4], Hk], Hk = 1, Jk = ck;
-                    var Zk = hk(dk) / 7,
-                      jk = Math.abs(dk[0] - Zk) < Zk && Math.abs(dk[1] - Zk) < Zk && Math.abs(dk[2] - 3 * Zk) < 3 * Zk && Math.abs(dk[3] - Zk) < Zk && Math.abs(dk[4] - Zk) < Zk && !ck,
-                      Mk = hk(dk.slice(-3)) / 3,
-                      nk = Math.abs(dk[2] - Mk) < Mk && Math.abs(dk[3] - Mk) < Mk && Math.abs(dk[4] - Mk) < Mk && ck;
-                    if (jk) {
-                      var ek = mk - dk[3] - dk[4],
-                        Xk = ek - dk[2],
-                        Uk = {
-                          startX: Xk,
-                          endX: ek,
-                          y: Qk
+                    IV = [IV[1], IV[2], IV[3], IV[4], KV], KV = 1, yV = lV;
+                    var dV = iV(IV) / 7,
+                      XV = Math.abs(IV[0] - dV) < dV && Math.abs(IV[1] - dV) < dV && Math.abs(IV[2] - 3 * dV) < 3 * dV && Math.abs(IV[3] - dV) < dV && Math.abs(IV[4] - dV) < dV && !lV,
+                      MV = iV(IV.slice(-3)) / 3,
+                      LV = Math.abs(IV[2] - MV) < MV && Math.abs(IV[3] - MV) < MV && Math.abs(IV[4] - MV) < MV && lV;
+                    if (XV) {
+                      var jV = GV - IV[3] - IV[4],
+                        RV = jV - IV[2],
+                        eV = {
+                          startX: RV,
+                          endX: jV,
+                          y: kV
                         };
-                      (gk = Gk.filter((function(kk) {
-                        return Xk >= kk.bottom.startX && Xk <= kk.bottom.endX || ek >= kk.bottom.startX && Xk <= kk.bottom.endX || Xk <= kk.bottom.startX && ek >= kk.bottom.endX && dk[2] / (kk.bottom.endX - kk.bottom.startX) < 1.5 && dk[2] / (kk.bottom.endX - kk.bottom.startX) > .5
-                      }))).length > 0 ? gk[0].bottom = Uk : Gk.push({
-                        top: Uk,
-                        bottom: Uk
+                      (gV = FV.filter((function(VV) {
+                        return RV >= VV.bottom.startX && RV <= VV.bottom.endX || jV >= VV.bottom.startX && RV <= VV.bottom.endX || RV <= VV.bottom.startX && jV >= VV.bottom.endX && IV[2] / (VV.bottom.endX - VV.bottom.startX) < 1.5 && IV[2] / (VV.bottom.endX - VV.bottom.startX) > .5
+                      }))).length > 0 ? gV[0].bottom = eV : FV.push({
+                        top: eV,
+                        bottom: eV
                       })
                     }
-                    if (nk) {
-                      var gk, lk = mk - dk[4],
-                        pk = lk - dk[3];
-                      Uk = {
-                        startX: pk,
-                        y: Qk,
-                        endX: lk
-                      }, (gk = xk.filter((function(kk) {
-                        return pk >= kk.bottom.startX && pk <= kk.bottom.endX || lk >= kk.bottom.startX && pk <= kk.bottom.endX || pk <= kk.bottom.startX && lk >= kk.bottom.endX && dk[2] / (kk.bottom.endX - kk.bottom.startX) < 1.5 && dk[2] / (kk.bottom.endX - kk.bottom.startX) > .5
-                      }))).length > 0 ? gk[0].bottom = Uk : xk.push({
-                        top: Uk,
-                        bottom: Uk
+                    if (LV) {
+                      var gV, YV = GV - IV[4],
+                        wV = YV - IV[3];
+                      eV = {
+                        startX: wV,
+                        y: kV,
+                        endX: YV
+                      }, (gV = fV.filter((function(VV) {
+                        return wV >= VV.bottom.startX && wV <= VV.bottom.endX || YV >= VV.bottom.startX && wV <= VV.bottom.endX || wV <= VV.bottom.startX && YV >= VV.bottom.endX && IV[2] / (VV.bottom.endX - VV.bottom.startX) < 1.5 && IV[2] / (VV.bottom.endX - VV.bottom.startX) > .5
+                      }))).length > 0 ? gV[0].bottom = eV : fV.push({
+                        top: eV,
+                        bottom: eV
                       })
                     }
                   }
-                }, jk = -1; jk <= kk.width; jk++) Zk(jk);
-              mk.push.apply(mk, Gk.filter((function(kk) {
-                return kk.bottom.y !== Qk && kk.bottom.y - kk.top.y >= 2
-              }))), Gk = Gk.filter((function(kk) {
-                return kk.bottom.y === Qk
-              })), ck.push.apply(ck, xk.filter((function(kk) {
-                return kk.bottom.y !== Qk
-              }))), xk = xk.filter((function(kk) {
-                return kk.bottom.y === Qk
+                }, XV = -1; XV <= VV.width; XV++) dV(XV);
+              GV.push.apply(GV, FV.filter((function(VV) {
+                return VV.bottom.y !== kV && VV.bottom.y - VV.top.y >= 2
+              }))), FV = FV.filter((function(VV) {
+                return VV.bottom.y === kV
+              })), lV.push.apply(lV, fV.filter((function(VV) {
+                return VV.bottom.y !== kV
+              }))), fV = fV.filter((function(VV) {
+                return VV.bottom.y === kV
               }))
-            }, jk = 0; jk <= kk.height; jk++) Hk(jk);
-          mk.push.apply(mk, Gk.filter((function(kk) {
-            return kk.bottom.y - kk.top.y >= 2
-          }))), ck.push.apply(ck, xk);
-          var Mk = mk.filter((function(kk) {
-            return kk.bottom.y - kk.top.y >= 2
-          })).map((function(mk) {
-            var Gk = (mk.top.startX + mk.top.endX + mk.bottom.startX + mk.bottom.endX) / 4,
-              Qk = (mk.top.y + mk.bottom.y + 1) / 2;
-            if (kk.get(Math.round(Gk), Math.round(Qk))) {
-              var ck = [mk.top.endX - mk.top.startX, mk.bottom.endX - mk.bottom.startX, mk.bottom.y - mk.top.y + 1],
-                xk = hk(ck) / ck.length;
+            }, XV = 0; XV <= VV.height; XV++) KV(XV);
+          GV.push.apply(GV, FV.filter((function(VV) {
+            return VV.bottom.y - VV.top.y >= 2
+          }))), lV.push.apply(lV, fV);
+          var MV = GV.filter((function(VV) {
+            return VV.bottom.y - VV.top.y >= 2
+          })).map((function(GV) {
+            var FV = (GV.top.startX + GV.top.endX + GV.bottom.startX + GV.bottom.endX) / 4,
+              kV = (GV.top.y + GV.bottom.y + 1) / 2;
+            if (VV.get(Math.round(FV), Math.round(kV))) {
+              var lV = [GV.top.endX - GV.top.startX, GV.bottom.endX - GV.bottom.startX, GV.bottom.y - GV.top.y + 1],
+                fV = iV(lV) / lV.length;
               return {
-                score: Jk({
-                  x: Math.round(Gk),
-                  y: Math.round(Qk)
-                }, [1, 1, 3, 1, 1], kk),
-                x: Gk,
-                y: Qk,
-                size: xk
+                score: yV({
+                  x: Math.round(FV),
+                  y: Math.round(kV)
+                }, [1, 1, 3, 1, 1], VV),
+                x: FV,
+                y: kV,
+                size: fV
               }
             }
-          })).filter((function(kk) {
-            return !!kk
-          })).sort((function(kk, mk) {
-            return kk.score - mk.score
-          })).map((function(kk, mk, Gk) {
-            if (mk > 4) return null;
-            var Qk = Gk.filter((function(kk, Gk) {
-              return mk !== Gk
-            })).map((function(mk) {
+          })).filter((function(VV) {
+            return !!VV
+          })).sort((function(VV, GV) {
+            return VV.score - GV.score
+          })).map((function(VV, GV, FV) {
+            if (GV > 4) return null;
+            var kV = FV.filter((function(VV, FV) {
+              return GV !== FV
+            })).map((function(GV) {
               return {
-                x: mk.x,
-                y: mk.y,
-                score: mk.score + Math.pow(mk.size - kk.size, 2) / kk.size,
-                size: mk.size
+                x: GV.x,
+                y: GV.y,
+                score: GV.score + Math.pow(GV.size - VV.size, 2) / VV.size,
+                size: GV.size
               }
-            })).sort((function(kk, mk) {
-              return kk.score - mk.score
+            })).sort((function(VV, GV) {
+              return VV.score - GV.score
             }));
-            if (Qk.length < 2) return null;
-            var hk = kk.score + Qk[0].score + Qk[1].score;
+            if (kV.length < 2) return null;
+            var iV = VV.score + kV[0].score + kV[1].score;
             return {
-              points: [kk].concat(Qk.slice(0, 2)),
-              score: hk
+              points: [VV].concat(kV.slice(0, 2)),
+              score: iV
             }
-          })).filter((function(kk) {
-            return !!kk
-          })).sort((function(kk, mk) {
-            return kk.score - mk.score
+          })).filter((function(VV) {
+            return !!VV
+          })).sort((function(VV, GV) {
+            return VV.score - GV.score
           }));
-          if (0 === Mk.length) return null;
-          var nk = function(kk, mk, Gk) {
-              var hk, ck, xk, Hk, Jk, dk, Zk, jk = Qk(kk, mk),
-                Mk = Qk(mk, Gk),
-                nk = Qk(kk, Gk);
-              return Mk >= jk && Mk >= nk ? (Jk = (hk = [mk, kk, Gk])[0], dk = hk[1], Zk = hk[2]) : nk >= Mk && nk >= jk ? (Jk = (ck = [kk, mk, Gk])[0], dk = ck[1], Zk = ck[2]) : (Jk = (xk = [kk, Gk, mk])[0], dk = xk[1], Zk = xk[2]), (Zk.x - dk.x) * (Jk.y - dk.y) - (Zk.y - dk.y) * (Jk.x - dk.x) < 0 && (Jk = (Hk = [Zk, Jk])[0], Zk = Hk[1]), {
-                bottomLeft: Jk,
-                topLeft: dk,
-                topRight: Zk
+          if (0 === MV.length) return null;
+          var LV = function(VV, GV, FV) {
+              var iV, lV, fV, KV, yV, IV, dV, XV = kV(VV, GV),
+                MV = kV(GV, FV),
+                LV = kV(VV, FV);
+              return MV >= XV && MV >= LV ? (yV = (iV = [GV, VV, FV])[0], IV = iV[1], dV = iV[2]) : LV >= MV && LV >= XV ? (yV = (lV = [VV, GV, FV])[0], IV = lV[1], dV = lV[2]) : (yV = (fV = [VV, FV, GV])[0], IV = fV[1], dV = fV[2]), (dV.x - IV.x) * (yV.y - IV.y) - (dV.y - IV.y) * (yV.x - IV.x) < 0 && (yV = (KV = [dV, yV])[0], dV = KV[1]), {
+                bottomLeft: yV,
+                topLeft: IV,
+                topRight: dV
               }
-            }(Mk[0].points[0], Mk[0].points[1], Mk[0].points[2]),
-            ek = nk.topRight,
-            Xk = nk.topLeft,
-            Uk = nk.bottomLeft,
-            gk = Zk(kk, ck, ek, Xk, Uk),
-            lk = [];
-          gk && lk.push({
+            }(MV[0].points[0], MV[0].points[1], MV[0].points[2]),
+            jV = LV.topRight,
+            RV = LV.topLeft,
+            eV = LV.bottomLeft,
+            gV = dV(VV, lV, jV, RV, eV),
+            YV = [];
+          gV && YV.push({
             alignmentPattern: {
-              x: gk.alignmentPattern.x,
-              y: gk.alignmentPattern.y
+              x: gV.alignmentPattern.x,
+              y: gV.alignmentPattern.y
             },
             bottomLeft: {
-              x: Uk.x,
-              y: Uk.y
+              x: eV.x,
+              y: eV.y
             },
-            dimension: gk.dimension,
+            dimension: gV.dimension,
             topLeft: {
-              x: Xk.x,
-              y: Xk.y
+              x: RV.x,
+              y: RV.y
             },
             topRight: {
-              x: ek.x,
-              y: ek.y
+              x: jV.x,
+              y: jV.y
             }
           });
-          var pk = dk(kk, ek),
-            qk = dk(kk, Xk),
-            Ck = dk(kk, Uk),
-            Rk = Zk(kk, ck, pk, qk, Ck);
-          return Rk && lk.push({
+          var wV = IV(VV, jV),
+            oV = IV(VV, RV),
+            OV = IV(VV, eV),
+            tV = dV(VV, lV, wV, oV, OV);
+          return tV && YV.push({
             alignmentPattern: {
-              x: Rk.alignmentPattern.x,
-              y: Rk.alignmentPattern.y
+              x: tV.alignmentPattern.x,
+              y: tV.alignmentPattern.y
             },
             bottomLeft: {
-              x: Ck.x,
-              y: Ck.y
+              x: OV.x,
+              y: OV.y
             },
             topLeft: {
-              x: qk.x,
-              y: qk.y
+              x: oV.x,
+              y: oV.y
             },
             topRight: {
-              x: pk.x,
-              y: pk.y
+              x: wV.x,
+              y: wV.y
             },
-            dimension: Rk.dimension
-          }), 0 === lk.length ? null : lk
+            dimension: tV.dimension
+          }), 0 === YV.length ? null : YV
         }
       }]).default
-    }, kk.exports = mk()
+    }, VV.exports = GV()
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

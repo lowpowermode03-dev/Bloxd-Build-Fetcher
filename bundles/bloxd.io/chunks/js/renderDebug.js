@@ -1,30 +1,30 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  7462: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => uI
+  7652: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => dV
     });
-    var AI = eI(26),
-      XI = eI(29),
-      aI = eI(1565),
-      KI = eI(1615);
-    const SI = 3e4,
-      fI = 1e3;
+    var kV = FV(21),
+      iV = FV(27),
+      lV = FV(1690),
+      fV = FV(1754);
+    const KV = 3e4,
+      yV = 1e3;
 
-    function GI() {
-      return "visible" === document.visibilityState && "inGame" === AI.e.get("gameState") && (0, aI.A)()
+    function IV() {
+      return "visible" === document.visibilityState && "inGame" === kV.e.get("gameState") && (0, lV.z)()
     }
 
-    function uI(II, LI) {
-      (0, KI.u)() || function(II, LI, eI) {
-        let AI = 0;
-        const XI = setInterval((() => {
-          LI() && (AI += fI, AI >= II && (clearInterval(XI), eI()))
-        }), fI)
-      }(SI, GI, (() => {
-        LI().then((() => {
-          II(`saved for the player after ${SI/1e3} s of play`), (0, KI.D)(), XI.i.zy("chat", {
+    function dV(VV, GV) {
+      (0, fV.s)() || function(VV, GV, FV) {
+        let kV = 0;
+        const iV = setInterval((() => {
+          GV() && (kV += yV, kV >= VV && (clearInterval(iV), FV()))
+        }), yV)
+      }(KV, IV, (() => {
+        GV().then((() => {
+          VV(`saved for the player after ${KV/1e3} s of play`), (0, fV.C)(), iV.i.wX("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,481 +36,481 @@ export const modules = {
       }))
     }
   },
-  7454: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      installRenderDebug: () => YL,
-      renderDebugPlayable: () => RL,
-      startRenderDebug: () => rL,
-      waitForDraw: () => qL
+  7644: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      installRenderDebug: () => PG,
+      renderDebugPlayable: () => nG,
+      startRenderDebug: () => HG,
+      waitForDraw: () => xG
     });
-    var AI = eI(2416),
-      XI = eI(7462),
-      aI = eI(1615);
-    const KI = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var kV = FV(2534),
+      iV = FV(7652),
+      lV = FV(1754);
+    const fV = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function SI(II) {
-      return 7 & II
+    function KV(VV) {
+      return 7 & VV
     }
 
-    function fI(II) {
-      return II >>> 11 & 1
+    function yV(VV) {
+      return VV >>> 11 & 1
     }
 
-    function GI(II) {
-      return [1 + (II >>> 18 & 63), 1 + (II >>> 24 & 63)]
+    function IV(VV) {
+      return [1 + (VV >>> 18 & 63), 1 + (VV >>> 24 & 63)]
     }
-    const uI = 9 / 16,
-      yI = 7 / 16,
-      TI = 9 / 16;
+    const dV = 9 / 16,
+      XV = 7 / 16,
+      MV = 9 / 16;
 
-    function HI(II, LI) {
-      const [eI, , AI] = II, XI = SI(AI), aI = function(II, LI, eI) {
-        return LI + (1 === (22 >>> II & 1) ? 4 - eI : eI) & 3
-      }(XI, fI(AI), LI), KI = XI >>> 1, [HI, vI] = GI(eI), cI = 1 === aI || 2 === aI ? HI : 0, JI = aI >= 2 ? vI : 0, BI = [63 & eI, eI >>> 6 & 63, eI >>> 12 & 63], hI = [...BI];
-      return hI[2 === KI ? 0 : 2] += cI, hI[1 === KI ? 0 : 1] += JI, hI[1] += function(II, LI, eI) {
-          if (II >>> 21 & 1) return 0;
-          const AI = LI >>> 1 !== 1;
-          return (AI ? eI >= 2 : 2 === LI) ? -(II >>> 12 & 15) / 16 : AI ? (II >>> 24 & 15) / 16 : 0
-        }(AI, XI, aI),
-        function(II, LI, eI, AI) {
-          if (0 === (II >>> 21 & 1)) return;
-          const XI = II >>> 25 & 15;
-          if (0 !== XI) {
-            const aI = 3 === (II >>> 22 & 3),
-              KI = aI ? (3 + 2 * (3 & XI)) / 16 : [0, 7 / 16, 9 / 16, 11 / 16][3 & XI],
-              SI = aI ? (5 + 2 * (XI >>> 2)) / 16 : [1, 9 / 16, 7 / 16, 5 / 16][XI >>> 2],
-              fI = (II >>> 22 & 1 ? LI >>> 1 === 2 : 1 === (II >>> 24 & 1)) ? 0 : 2;
-            AI[fI] = eI[fI] + (AI[fI] > eI[fI] ? SI : KI)
+    function LV(VV, GV) {
+      const [FV, , kV] = VV, iV = KV(kV), lV = function(VV, GV, FV) {
+        return GV + (1 === (22 >>> VV & 1) ? 4 - FV : FV) & 3
+      }(iV, yV(kV), GV), fV = iV >>> 1, [LV, jV] = IV(FV), RV = 1 === lV || 2 === lV ? LV : 0, eV = lV >= 2 ? jV : 0, gV = [63 & FV, FV >>> 6 & 63, FV >>> 12 & 63], YV = [...gV];
+      return YV[2 === fV ? 0 : 2] += RV, YV[1 === fV ? 0 : 1] += eV, YV[1] += function(VV, GV, FV) {
+          if (VV >>> 21 & 1) return 0;
+          const kV = GV >>> 1 !== 1;
+          return (kV ? FV >= 2 : 2 === GV) ? -(VV >>> 12 & 15) / 16 : kV ? (VV >>> 24 & 15) / 16 : 0
+        }(kV, iV, lV),
+        function(VV, GV, FV, kV) {
+          if (0 === (VV >>> 21 & 1)) return;
+          const iV = VV >>> 25 & 15;
+          if (0 !== iV) {
+            const lV = 3 === (VV >>> 22 & 3),
+              fV = lV ? (3 + 2 * (3 & iV)) / 16 : [0, 7 / 16, 9 / 16, 11 / 16][3 & iV],
+              KV = lV ? (5 + 2 * (iV >>> 2)) / 16 : [1, 9 / 16, 7 / 16, 5 / 16][iV >>> 2],
+              yV = (VV >>> 22 & 1 ? GV >>> 1 === 2 : 1 === (VV >>> 24 & 1)) ? 0 : 2;
+            kV[yV] = FV[yV] + (kV[yV] > FV[yV] ? KV : fV)
           }
-          if (II >>> 22 & 1) AI[LI >>> 1] += 0 === (1 & LI) ? uI : -uI;
-          else if (II >>> 23 & 1) {
-            const LI = II >>> 24 & 1 ? 2 : 0;
-            AI[LI] = eI[LI] + (AI[LI] > eI[LI] ? TI : yI)
+          if (VV >>> 22 & 1) kV[GV >>> 1] += 0 === (1 & GV) ? dV : -dV;
+          else if (VV >>> 23 & 1) {
+            const GV = VV >>> 24 & 1 ? 2 : 0;
+            kV[GV] = FV[GV] + (kV[GV] > FV[GV] ? MV : XV)
           }
-        }(AI, XI, BI, hI), hI
+        }(kV, iV, gV, YV), YV
     }
 
-    function vI(II) {
-      const LI = Math.max(...GI(II[0]));
-      return 1 === LI ? "1" : LI <= 4 ? "2-4" : LI <= 16 ? "5-16" : "17-64"
+    function jV(VV) {
+      const GV = Math.max(...IV(VV[0]));
+      return 1 === GV ? "1" : GV <= 4 ? "2-4" : GV <= 16 ? "5-16" : "17-64"
     }
-    const cI = 16;
+    const RV = 16;
 
-    function JI(II) {
-      let LI = 2166136261;
-      for (let eI = 0; eI < II.length; eI++) LI = Math.imul(LI ^ II[eI], 16777619);
-      return LI >>> 0
+    function eV(VV) {
+      let GV = 2166136261;
+      for (let FV = 0; FV < VV.length; FV++) GV = Math.imul(GV ^ VV[FV], 16777619);
+      return GV >>> 0
     }
 
-    function BI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const AI = Math.max(0, LI - eI),
-        XI = Math.min(II.length, LI + eI),
-        aI = [];
-      for (let KI = AI; KI < XI; KI++) {
-        const eI = II[KI].toString(16).padStart(2, "0");
-        aI.push(KI === LI ? `[${eI}]` : eI)
+    function gV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const kV = Math.max(0, GV - FV),
+        iV = Math.min(VV.length, GV + FV),
+        lV = [];
+      for (let fV = kV; fV < iV; fV++) {
+        const FV = VV[fV].toString(16).padStart(2, "0");
+        lV.push(fV === GV ? `[${FV}]` : FV)
       }
-      return aI.join(" ")
+      return lV.join(" ")
     }
-    var hI = eI(7465);
-    class pI {
-      constructor(II, LI) {
-        this.print = II, this.now = LI, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.my = [], this.dropped = 0
+    var YV = FV(7660);
+    class wV {
+      constructor(VV, GV) {
+        this.print = VV, this.now = GV, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.tX = [], this.dropped = 0
       }
-      line(II) {
-        const LI = this.now();
-        if (LI - this.second >= 1e3 && (this.second = LI, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(II);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${II} (the last line here: the rest go to bloxdDebug.save())` : II)
+      line(VV) {
+        const GV = this.now();
+        if (GV - this.second >= 1e3 && (this.second = GV, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(VV);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${VV} (the last line here: the rest go to bloxdDebug.save())` : VV)
       }
-      keep(II) {
-        this.sections++, this.store(II)
+      keep(VV) {
+        this.sections++, this.store(VV)
       }
-      store(II) {
-        this.my.push(`${new Date(Date.now()).toISOString()} ${II}`), this.my.length > 2e4 && (this.my.shift(), this.dropped++)
+      store(VV) {
+        this.tX.push(`${new Date(Date.now()).toISOString()} ${VV}`), this.tX.length > 2e4 && (this.tX.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.my].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.tX].join("\n")
       }
     }
-    let zI = null;
+    let oV = null;
 
-    function dI() {
-      if (null === zI) {
-        const II = new pI((II => {
-          (0, aI.l)("render", II)
+    function OV() {
+      if (null === oV) {
+        const VV = new wV((VV => {
+          (0, lV.l)("render", VV)
         }), (() => performance.now()));
-        (0, aI.j)("render", (() => II.dump())), zI = II
+        (0, lV.h)("render", (() => VV.dump())), oV = VV
       }
-      return zI
+      return oV
     }
 
-    function CI(II) {
-      dI().line(II)
+    function tV(VV) {
+      OV().line(VV)
     }
 
-    function wI(II) {
-      dI().keep(II)
+    function qV(VV) {
+      OV().keep(VV)
     }
 
-    function mI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return II.length <= LI ? II : `${II.slice(0,LI)}... (${II.length-LI} more characters)`
+    function AV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return VV.length <= GV ? VV : `${VV.slice(0,GV)}... (${VV.length-GV} more characters)`
     }
 
-    function UI(II, LI, eI, AI, XI, aI) {
-      const KI = hI.Q.pendingCheck;
-      if (null === KI) return;
-      const SI = "undefined" !== typeof WebGL2RenderingContext && II instanceof WebGL2RenderingContext,
-        fI = {
-          gl: II,
-          program: eI,
-          call: AI,
-          cT: XI,
-          instances: aI,
+    function TV(VV, GV, FV, kV, iV, lV) {
+      const fV = YV.K.pendingCheck;
+      if (null === fV) return;
+      const KV = "undefined" !== typeof WebGL2RenderingContext && VV instanceof WebGL2RenderingContext,
+        yV = {
+          gl: VV,
+          program: FV,
+          call: kV,
+          ranges: iV,
+          instances: lV,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (KI.draws.push(fI), SI) try {
-        const AI = function(II) {
-          const LI = [],
-            eI = new Map,
-            AI = Math.min(16, II.getParameter(hI.l.MAX_VERTEX_ATTRIBS));
-          for (let XI = 0; XI < AI; XI++) {
-            if (!II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const AI = II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              aI = II.getVertexAttribOffset(XI, hI.l.VERTEX_ATTRIB_ARRAY_POINTER),
-              KI = II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_STRIDE),
-              SI = II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_SIZE),
-              fI = II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_TYPE),
-              GI = "VERTEX_ATTRIB_ARRAY_INTEGER" in II && II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_INTEGER),
-              uI = "VERTEX_ATTRIB_ARRAY_DIVISOR" in II ? II.getVertexAttrib(XI, hI.l.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            eI.set(XI, {
-              buffer: AI,
-              offset: aI,
-              stride: KI
-            }), LI.push(`@${XI} buf#${(0,hI.S)(AI)} +${aI} stride ${KI} ${SI}x0x${fI.toString(16)}${GI?" int":""} div ${uI}`)
+      if (fV.draws.push(yV), KV) try {
+        const kV = function(VV) {
+          const GV = [],
+            FV = new Map,
+            kV = Math.min(16, VV.getParameter(YV.j.MAX_VERTEX_ATTRIBS));
+          for (let iV = 0; iV < kV; iV++) {
+            if (!VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const kV = VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              lV = VV.getVertexAttribOffset(iV, YV.j.VERTEX_ATTRIB_ARRAY_POINTER),
+              fV = VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_STRIDE),
+              KV = VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_SIZE),
+              yV = VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_TYPE),
+              IV = "VERTEX_ATTRIB_ARRAY_INTEGER" in VV && VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_INTEGER),
+              dV = "VERTEX_ATTRIB_ARRAY_DIVISOR" in VV ? VV.getVertexAttrib(iV, YV.j.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            FV.set(iV, {
+              buffer: kV,
+              offset: lV,
+              stride: fV
+            }), GV.push(`@${iV} buf#${(0,YV.N)(kV)} +${lV} stride ${fV} ${KV}x0x${yV.toString(16)}${IV?" int":""} div ${dV}`)
           }
           return {
-            lines: LI,
-            byLocation: eI
+            lines: GV,
+            byLocation: FV
           }
-        }(II);
-        if (fI.attributes = AI.lines, "inst" === eI.terrain) {
+        }(VV);
+        if (yV.attributes = kV.lines, "inst" === FV.terrain) {
           const {
-            group: XI,
-            chunk: SI
-          } = function(II, LI, eI) {
-            const AI = LI.get(hI.b),
-              XI = II.getVertexAttrib(hI.b, hI.l.CURRENT_VERTEX_ATTRIB),
-              aI = AI ? `+${AI.offset}` : XI ? Array.from(XI).slice(0, 3).join(",") : "?";
-            let KI = eI.groups.get(aI);
-            return void 0 === KI && (KI = eI.groups.size, eI.groups.set(aI, KI)), {
-              group: KI,
-              chunk: aI
+            group: iV,
+            chunk: KV
+          } = function(VV, GV, FV) {
+            const kV = GV.get(YV.d),
+              iV = VV.getVertexAttrib(YV.d, YV.j.CURRENT_VERTEX_ATTRIB),
+              lV = kV ? `+${kV.offset}` : iV ? Array.from(iV).slice(0, 3).join(",") : "?";
+            let fV = FV.groups.get(lV);
+            return void 0 === fV && (fV = FV.groups.size, FV.groups.set(lV, fV)), {
+              group: fV,
+              chunk: lV
             }
-          }(II, AI.byLocation, KI);
-          fI.group = XI, fI.chunk = SI;
-          for (const II of [hI.H, hI.p]) {
-            var GI;
-            const LI = null === (GI = AI.byLocation.get(II)) || void 0 === GI ? void 0 : GI.buffer;
-            LI && fI.pages.push({
+          }(VV, kV.byLocation, fV);
+          yV.group = iV, yV.chunk = KV;
+          for (const VV of [YV.D, YV.n]) {
+            var IV;
+            const GV = null === (IV = kV.byLocation.get(VV)) || void 0 === IV ? void 0 : IV.buffer;
+            GV && yV.pages.push({
               kind: "buf",
-              buffer: LI
+              buffer: GV
             })
-          }! function(II, LI, eI, AI, XI, aI, KI) {
-            const SI = AI.get(hI.H),
-              fI = KI.parts.get(aI);
-            if (void 0 === fI && KI.parts.size >= hI.r) return;
-            const GI = Math.min(XI, hI.C, hI.u - (null !== fI && void 0 !== fI ? fI : 0));
-            if (null === SI || void 0 === SI || !SI.buffer || GI <= 0) return;
-            const uI = sI(II, LI, eI);
-            if (!uI) return;
-            const yI = SI.stride || 12,
-              TI = DI(II, SI.buffer, SI.offset, (GI - 1) * yI + 12),
-              HI = new DataView(TI.buffer),
-              vI = function(II, LI) {
-                const eI = function(II) {
-                    const LI = NI.get(II);
-                    if (void 0 !== LI && (null === LI || II.isProgram(LI))) return LI;
-                    hI.Q.inProbe = !0;
-                    let eI = null;
+          }! function(VV, GV, FV, kV, iV, lV, fV) {
+            const KV = kV.get(YV.D),
+              yV = fV.parts.get(lV);
+            if (void 0 === yV && fV.parts.size >= YV.q) return;
+            const IV = Math.min(iV, YV.z, YV.t - (null !== yV && void 0 !== yV ? yV : 0));
+            if (null === KV || void 0 === KV || !KV.buffer || IV <= 0) return;
+            const dV = cV(VV, GV, FV);
+            if (!dV) return;
+            const XV = KV.stride || 12,
+              MV = DV(VV, KV.buffer, KV.offset, (IV - 1) * XV + 12),
+              LV = new DataView(MV.buffer),
+              jV = function(VV, GV) {
+                const FV = function(VV) {
+                    const GV = JV.get(VV);
+                    if (void 0 !== GV && (null === GV || VV.isProgram(GV))) return GV;
+                    YV.K.inProbe = !0;
+                    let FV = null;
                     try {
-                      eI = WI(II, OI, MI, "fed", "the record feed")
+                      FV = pV(VV, CV, UV, "fed", "the record feed")
                     } finally {
-                      hI.Q.inProbe = !1
+                      YV.K.inProbe = !1
                     }
-                    return NI.set(II, eI), eI
-                  }(II),
-                  AI = eI ? nI(II, eI, LI, (() => {
-                    II.drawArraysInstanced(hI.l.POINTS, 0, 1, LI)
+                    return JV.set(VV, FV), FV
+                  }(VV),
+                  kV = FV ? mV(VV, FV, GV, (() => {
+                    VV.drawArraysInstanced(YV.j.POINTS, 0, 1, GV)
                   }), "decode probe input (the record feed)") : null;
-                return AI ? new Uint32Array(AI.buffer) : null
-              }(II, GI);
-            vI || KI.fed.failed++;
-            const cI = nI(II, uI, 4 * GI, (() => {
-              II.drawArraysInstanced(hI.l.POINTS, 0, 4, GI)
+                return kV ? new Uint32Array(kV.buffer) : null
+              }(VV, IV);
+            jV || fV.fed.failed++;
+            const RV = mV(VV, dV, 4 * IV, (() => {
+              VV.drawArraysInstanced(YV.j.POINTS, 0, 4, IV)
             }));
-            if (!cI) return;
-            KI.parts.set(aI, (null !== fI && void 0 !== fI ? fI : 0) + GI);
-            for (let JI = 0; JI < GI; JI++) {
-              const II = JI * yI,
-                LI = [HI.getUint32(II, !0), HI.getUint32(II + 4, !0), HI.getUint32(II + 8, !0)],
-                eI = vI ? [vI[3 * JI], vI[3 * JI + 1], vI[3 * JI + 2]] : LI;
-              vI && (KI.fed.records++, eI.some(((II, eI) => II !== LI[eI])) && (KI.fed.differing++, KI.fed.first.length < 8 && KI.fed.first.push(`part ${aI} instance ${JI}: fed ${eI.map(VI).join(" ")} buffer ${LI.map(VI).join(" ")}`)));
-              for (let AI = 0; AI < 4; AI++) {
-                const II = 3 * (4 * JI + AI);
-                KI.vertices.push({
-                  record: eI,
-                  slot: AI,
-                  group: aI,
-                  gpu: [cI[II], cI[II + 1], cI[II + 2]]
+            if (!RV) return;
+            fV.parts.set(lV, (null !== yV && void 0 !== yV ? yV : 0) + IV);
+            for (let eV = 0; eV < IV; eV++) {
+              const VV = eV * XV,
+                GV = [LV.getUint32(VV, !0), LV.getUint32(VV + 4, !0), LV.getUint32(VV + 8, !0)],
+                FV = jV ? [jV[3 * eV], jV[3 * eV + 1], jV[3 * eV + 2]] : GV;
+              jV && (fV.fed.records++, FV.some(((VV, FV) => VV !== GV[FV])) && (fV.fed.differing++, fV.fed.first.length < 8 && fV.fed.first.push(`part ${lV} instance ${eV}: fed ${FV.map(WV).join(" ")} buffer ${GV.map(WV).join(" ")}`)));
+              for (let kV = 0; kV < 4; kV++) {
+                const VV = 3 * (4 * eV + kV);
+                fV.vertices.push({
+                  record: FV,
+                  slot: kV,
+                  group: lV,
+                  gpu: [RV[VV], RV[VV + 1], RV[VV + 2]]
                 })
               }
             }
-          }(II, LI, eI, AI.byLocation, aI, XI, KI)
+          }(VV, GV, FV, kV.byLocation, lV, iV, fV)
         } else {
-          const AI = ZI(II, LI, 16),
-            aI = ZI(II, LI, 8);
-          for (const II of [AI, aI]) II && fI.pages.push({
+          const kV = EV(VV, GV, 16),
+            lV = EV(VV, GV, 8);
+          for (const VV of [kV, lV]) VV && yV.pages.push({
             kind: "tex",
-            texture: II
+            texture: VV
           });
-          AI && function(II, LI, eI, AI, XI, aI) {
-            if (aI.parts.size >= hI.r) return;
-            const KI = sI(II, LI, eI);
-            if (!KI) return;
-            let SI = 6 * hI.u;
-            const fI = [];
-            for (const [HI, vI] of XI) {
-              const II = Math.min(vI, SI, Math.max(6, 6 * Math.floor(hI.u / XI.length)));
-              II > 0 && (fI.push([HI, II]), SI -= II)
+          kV && function(VV, GV, FV, kV, iV, lV) {
+            if (lV.parts.size >= YV.q) return;
+            const fV = cV(VV, GV, FV);
+            if (!fV) return;
+            let KV = 6 * YV.t;
+            const yV = [];
+            for (const [LV, jV] of iV) {
+              const VV = Math.min(jV, KV, Math.max(6, 6 * Math.floor(YV.t / iV.length)));
+              VV > 0 && (yV.push([LV, VV]), KV -= VV)
             }
-            const GI = fI.reduce(((II, LI) => {
-                let [, eI] = LI;
-                return II + eI
+            const IV = yV.reduce(((VV, GV) => {
+                let [, FV] = GV;
+                return VV + FV
               }), 0),
-              uI = nI(II, KI, GI, (() => {
-                for (const [LI, eI] of fI) II.drawArrays(hI.l.POINTS, LI, eI)
+              dV = mV(VV, fV, IV, (() => {
+                for (const [GV, FV] of yV) VV.drawArrays(YV.j.POINTS, GV, FV)
               }));
-            if (!uI) return;
-            let yI = 0;
-            for (const [HI, vI] of fI) {
-              const LI = Math.floor(HI / 6),
-                eI = Math.floor((HI + vI - 1) / 6) - LI + 1,
-                XI = jI(II, AI, hI.h, LI, eI);
-              for (let II = HI; II < HI + vI; II++, yI++) {
-                var TI;
-                const eI = 4 * (Math.floor(II / 6) - LI),
-                  AI = [XI[eI], XI[eI + 1], XI[eI + 2]];
-                aI.parts.set(XI[eI + 3], (null !== (TI = aI.parts.get(XI[eI + 3])) && void 0 !== TI ? TI : 0) + (II % 6 === 0 ? 1 : 0)), aI.vertices.push({
-                  record: AI,
-                  slot: hI.e[II % 6],
-                  group: XI[eI + 3],
-                  gpu: [uI[3 * yI], uI[3 * yI + 1], uI[3 * yI + 2]]
+            if (!dV) return;
+            let XV = 0;
+            for (const [LV, jV] of yV) {
+              const GV = Math.floor(LV / 6),
+                FV = Math.floor((LV + jV - 1) / 6) - GV + 1,
+                iV = uV(VV, kV, YV.i, GV, FV);
+              for (let VV = LV; VV < LV + jV; VV++, XV++) {
+                var MV;
+                const FV = 4 * (Math.floor(VV / 6) - GV),
+                  kV = [iV[FV], iV[FV + 1], iV[FV + 2]];
+                lV.parts.set(iV[FV + 3], (null !== (MV = lV.parts.get(iV[FV + 3])) && void 0 !== MV ? MV : 0) + (VV % 6 === 0 ? 1 : 0)), lV.vertices.push({
+                  record: kV,
+                  slot: YV.h[VV % 6],
+                  group: iV[FV + 3],
+                  gpu: [dV[3 * XV], dV[3 * XV + 1], dV[3 * XV + 2]]
                 })
               }
             }
-          }(II, LI, eI, AI, XI, KI)
+          }(VV, GV, FV, kV, iV, fV)
         }
-      } catch (uI) {
-        CI(`decode probe failed on program ${(0,hI._)(eI)}: ${String(uI)}`)
+      } catch (dV) {
+        tV(`decode probe failed on program ${(0,YV.W)(FV)}: ${String(dV)}`)
       }
     }
 
-    function sI(II, LI, eI) {
-      if (void 0 !== eI.probe) return eI.probe && FI(II, LI, eI.probe), eI.probe;
-      eI.probe = null, hI.Q.inProbe = !0;
+    function cV(VV, GV, FV) {
+      if (void 0 !== FV.probe) return FV.probe && aV(VV, GV, FV.probe), FV.probe;
+      FV.probe = null, YV.K.inProbe = !0;
       try {
-        eI.probe = function(II, LI) {
-          return WI(II, (0, hI.W)(LI.vertex), LI.fragment, hI.y, `program ${(0,hI._)(LI)}'s twin`)
-        }(II, eI)
+        FV.probe = function(VV, GV) {
+          return pV(VV, (0, YV.V)(GV.vertex), GV.fragment, YV.w, `program ${(0,YV.W)(GV)}'s twin`)
+        }(VV, FV)
       } finally {
-        hI.Q.inProbe = !1
+        YV.K.inProbe = !1
       }
-      return eI.probe && FI(II, LI, eI.probe), eI.probe
+      return FV.probe && aV(VV, GV, FV.probe), FV.probe
     }
 
-    function WI(II, LI, eI, AI, XI) {
-      const aI = [II.createShader(hI.l.VERTEX_SHADER), II.createShader(hI.l.FRAGMENT_SHADER)],
-        KI = II.createProgram();
-      if (!KI || !aI[0] || !aI[1]) return null;
-      II.shaderSource(aI[0], LI), II.shaderSource(aI[1], eI);
-      for (const fI of aI) II.compileShader(fI), II.attachShader(KI, fI);
-      II.transformFeedbackVaryings(KI, [AI], hI.l.INTERLEAVED_ATTRIBS), II.linkProgram(KI);
-      for (const fI of aI) II.deleteShader(fI);
-      var SI;
-      return II.getProgramParameter(KI, hI.l.LINK_STATUS) ? KI : (CI(`decode probe: ${XI} failed to link: ${mI(null!==(SI=II.getProgramInfoLog(KI))&&void 0!==SI?SI:"",300)}`), II.deleteProgram(KI), null)
+    function pV(VV, GV, FV, kV, iV) {
+      const lV = [VV.createShader(YV.j.VERTEX_SHADER), VV.createShader(YV.j.FRAGMENT_SHADER)],
+        fV = VV.createProgram();
+      if (!fV || !lV[0] || !lV[1]) return null;
+      VV.shaderSource(lV[0], GV), VV.shaderSource(lV[1], FV);
+      for (const yV of lV) VV.compileShader(yV), VV.attachShader(fV, yV);
+      VV.transformFeedbackVaryings(fV, [kV], YV.j.INTERLEAVED_ATTRIBS), VV.linkProgram(fV);
+      for (const yV of lV) VV.deleteShader(yV);
+      var KV;
+      return VV.getProgramParameter(fV, YV.j.LINK_STATUS) ? fV : (tV(`decode probe: ${iV} failed to link: ${AV(null!==(KV=VV.getProgramInfoLog(fV))&&void 0!==KV?KV:"",300)}`), VV.deleteProgram(fV), null)
     }
 
-    function FI(II, LI, eI) {
-      const AI = II.getProgramParameter(LI, hI.l.ACTIVE_UNIFORM_BLOCKS);
-      for (let SI = 0; SI < AI; SI++) {
-        const AI = II.getActiveUniformBlockName(LI, SI),
-          XI = null === AI ? hI.l.INVALID_INDEX : II.getUniformBlockIndex(eI, AI);
-        XI !== hI.l.INVALID_INDEX && II.uniformBlockBinding(eI, XI, II.getActiveUniformBlockParameter(LI, SI, hI.l.UNIFORM_BLOCK_BINDING))
+    function aV(VV, GV, FV) {
+      const kV = VV.getProgramParameter(GV, YV.j.ACTIVE_UNIFORM_BLOCKS);
+      for (let KV = 0; KV < kV; KV++) {
+        const kV = VV.getActiveUniformBlockName(GV, KV),
+          iV = null === kV ? YV.j.INVALID_INDEX : VV.getUniformBlockIndex(FV, kV);
+        iV !== YV.j.INVALID_INDEX && VV.uniformBlockBinding(FV, iV, VV.getActiveUniformBlockParameter(GV, KV, YV.j.UNIFORM_BLOCK_BINDING))
       }
-      const XI = II.getParameter(hI.l.CURRENT_PROGRAM);
-      II.useProgram(eI);
-      const aI = II.getProgramParameter(LI, hI.l.ACTIVE_UNIFORMS),
-        KI = II.getActiveUniforms(LI, [...Array(aI).keys()], hI.l.UNIFORM_BLOCK_INDEX);
-      for (let SI = 0; SI < aI; SI++) {
-        const AI = II.getActiveUniform(LI, SI);
-        if (!AI || -1 !== KI[SI]) continue;
-        const XI = AI.name.replace(/\[0\]$/, "");
-        for (let aI = 0; aI < AI.size; aI++) {
-          const KI = AI.size > 1 ? `${XI}[${aI}]` : AI.name,
-            SI = II.getUniformLocation(LI, KI),
-            fI = II.getUniformLocation(eI, KI);
-          SI && fI && lI(II, fI, AI.type, II.getUniform(LI, SI))
+      const iV = VV.getParameter(YV.j.CURRENT_PROGRAM);
+      VV.useProgram(FV);
+      const lV = VV.getProgramParameter(GV, YV.j.ACTIVE_UNIFORMS),
+        fV = VV.getActiveUniforms(GV, [...Array(lV).keys()], YV.j.UNIFORM_BLOCK_INDEX);
+      for (let KV = 0; KV < lV; KV++) {
+        const kV = VV.getActiveUniform(GV, KV);
+        if (!kV || -1 !== fV[KV]) continue;
+        const iV = kV.name.replace(/\[0\]$/, "");
+        for (let lV = 0; lV < kV.size; lV++) {
+          const fV = kV.size > 1 ? `${iV}[${lV}]` : kV.name,
+            KV = VV.getUniformLocation(GV, fV),
+            yV = VV.getUniformLocation(FV, fV);
+          KV && yV && BV(VV, yV, kV.type, VV.getUniform(GV, KV))
         }
       }
-      II.useProgram(XI)
+      VV.useProgram(iV)
     }
 
-    function lI(II, LI, eI, AI) {
-      const XI = ArrayBuffer.isView(AI) ? Array.from(AI) : [Number(AI)];
-      switch (eI) {
-        case hI.l.FLOAT:
-          return void II.uniform1f(LI, XI[0]);
-        case hI.l.FLOAT_VEC2:
-          return void II.uniform2fv(LI, XI);
-        case hI.l.FLOAT_VEC3:
-          return void II.uniform3fv(LI, XI);
-        case hI.l.FLOAT_VEC4:
-          return void II.uniform4fv(LI, XI);
-        case hI.l.FLOAT_MAT3:
-          return void II.uniformMatrix3fv(LI, !1, XI);
-        case hI.l.FLOAT_MAT4:
-          return void II.uniformMatrix4fv(LI, !1, XI);
-        case hI.l.UNSIGNED_INT:
-          return void II.uniform1ui(LI, XI[0]);
-        case hI.l.UNSIGNED_INT_VEC2:
-          return void II.uniform2uiv(LI, XI);
-        case hI.l.UNSIGNED_INT_VEC3:
-          return void II.uniform3uiv(LI, XI);
-        case hI.l.UNSIGNED_INT_VEC4:
-          return void II.uniform4uiv(LI, XI);
-        case hI.l.INT_VEC2:
-          return void II.uniform2iv(LI, XI);
-        case hI.l.INT_VEC3:
-          return void II.uniform3iv(LI, XI);
-        case hI.l.INT_VEC4:
-          return void II.uniform4iv(LI, XI);
+    function BV(VV, GV, FV, kV) {
+      const iV = ArrayBuffer.isView(kV) ? Array.from(kV) : [Number(kV)];
+      switch (FV) {
+        case YV.j.FLOAT:
+          return void VV.uniform1f(GV, iV[0]);
+        case YV.j.FLOAT_VEC2:
+          return void VV.uniform2fv(GV, iV);
+        case YV.j.FLOAT_VEC3:
+          return void VV.uniform3fv(GV, iV);
+        case YV.j.FLOAT_VEC4:
+          return void VV.uniform4fv(GV, iV);
+        case YV.j.FLOAT_MAT3:
+          return void VV.uniformMatrix3fv(GV, !1, iV);
+        case YV.j.FLOAT_MAT4:
+          return void VV.uniformMatrix4fv(GV, !1, iV);
+        case YV.j.UNSIGNED_INT:
+          return void VV.uniform1ui(GV, iV[0]);
+        case YV.j.UNSIGNED_INT_VEC2:
+          return void VV.uniform2uiv(GV, iV);
+        case YV.j.UNSIGNED_INT_VEC3:
+          return void VV.uniform3uiv(GV, iV);
+        case YV.j.UNSIGNED_INT_VEC4:
+          return void VV.uniform4uiv(GV, iV);
+        case YV.j.INT_VEC2:
+          return void VV.uniform2iv(GV, iV);
+        case YV.j.INT_VEC3:
+          return void VV.uniform3iv(GV, iV);
+        case YV.j.INT_VEC4:
+          return void VV.uniform4iv(GV, iV);
         default:
-          II.uniform1i(LI, XI[0])
+          VV.uniform1i(GV, iV[0])
       }
     }
 
-    function nI(II, LI, eI, AI) {
-      let XI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const aI = II.getParameter(hI.l.CURRENT_PROGRAM),
-        KI = II.getParameter(hI.l.TRANSFORM_FEEDBACK_BINDING),
-        SI = II.getParameter(hI.l.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        fI = II.getParameter(hI.l.COPY_READ_BUFFER_BINDING),
-        GI = II.isEnabled(hI.l.RASTERIZER_DISCARD),
-        uI = II.createTransformFeedback(),
-        yI = II.createBuffer();
-      hI.Q.inProbe = !0;
+    function mV(VV, GV, FV, kV) {
+      let iV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const lV = VV.getParameter(YV.j.CURRENT_PROGRAM),
+        fV = VV.getParameter(YV.j.TRANSFORM_FEEDBACK_BINDING),
+        KV = VV.getParameter(YV.j.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        yV = VV.getParameter(YV.j.COPY_READ_BUFFER_BINDING),
+        IV = VV.isEnabled(YV.j.RASTERIZER_DISCARD),
+        dV = VV.createTransformFeedback(),
+        XV = VV.createBuffer();
+      YV.K.inProbe = !0;
       try {
-        const aI = II.getError();
-        aI !== hI.l.NO_ERROR && CI(`GL error 0x${aI.toString(16)} pending before the decode probe (the renderer's)`), II.useProgram(LI), II.bindTransformFeedback(hI.l.TRANSFORM_FEEDBACK, uI), II.bindBuffer(hI.l.TRANSFORM_FEEDBACK_BUFFER, yI), II.bufferData(hI.l.TRANSFORM_FEEDBACK_BUFFER, 12 * eI, hI.l.STREAM_READ), II.bindBufferBase(hI.l.TRANSFORM_FEEDBACK_BUFFER, 0, yI), II.enable(hI.l.RASTERIZER_DISCARD), II.beginTransformFeedback(hI.l.POINTS), AI(), II.endTransformFeedback(), II.bindBufferBase(hI.l.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const KI = II.getError();
-        if (KI !== hI.l.NO_ERROR) return CI(`${XI}: GL error 0x${KI.toString(16)} on the feedback draw`), null;
-        const SI = new Float32Array(3 * eI);
-        return II.bindBuffer(hI.l.COPY_READ_BUFFER, yI), II.getBufferSubData(hI.l.COPY_READ_BUFFER, 0, SI), SI
+        const lV = VV.getError();
+        lV !== YV.j.NO_ERROR && tV(`GL error 0x${lV.toString(16)} pending before the decode probe (the renderer's)`), VV.useProgram(GV), VV.bindTransformFeedback(YV.j.TRANSFORM_FEEDBACK, dV), VV.bindBuffer(YV.j.TRANSFORM_FEEDBACK_BUFFER, XV), VV.bufferData(YV.j.TRANSFORM_FEEDBACK_BUFFER, 12 * FV, YV.j.STREAM_READ), VV.bindBufferBase(YV.j.TRANSFORM_FEEDBACK_BUFFER, 0, XV), VV.enable(YV.j.RASTERIZER_DISCARD), VV.beginTransformFeedback(YV.j.POINTS), kV(), VV.endTransformFeedback(), VV.bindBufferBase(YV.j.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const fV = VV.getError();
+        if (fV !== YV.j.NO_ERROR) return tV(`${iV}: GL error 0x${fV.toString(16)} on the feedback draw`), null;
+        const KV = new Float32Array(3 * FV);
+        return VV.bindBuffer(YV.j.COPY_READ_BUFFER, XV), VV.getBufferSubData(YV.j.COPY_READ_BUFFER, 0, KV), KV
       } finally {
-        GI || II.disable(hI.l.RASTERIZER_DISCARD), II.bindTransformFeedback(hI.l.TRANSFORM_FEEDBACK, KI), II.bindBuffer(hI.l.TRANSFORM_FEEDBACK_BUFFER, SI), II.bindBuffer(hI.l.COPY_READ_BUFFER, fI), II.deleteTransformFeedback(uI), II.deleteBuffer(yI), II.useProgram(aI), hI.Q.inProbe = !1
+        IV || VV.disable(YV.j.RASTERIZER_DISCARD), VV.bindTransformFeedback(YV.j.TRANSFORM_FEEDBACK, fV), VV.bindBuffer(YV.j.TRANSFORM_FEEDBACK_BUFFER, KV), VV.bindBuffer(YV.j.COPY_READ_BUFFER, yV), VV.deleteTransformFeedback(dV), VV.deleteBuffer(XV), VV.useProgram(lV), YV.K.inProbe = !1
       }
     }
 
-    function DI(II, LI, eI, AI) {
-      const XI = II.getParameter(hI.l.COPY_READ_BUFFER_BINDING),
-        aI = new Uint8Array(AI);
-      return II.bindBuffer(hI.l.COPY_READ_BUFFER, LI), II.getBufferSubData(hI.l.COPY_READ_BUFFER, eI, aI), II.bindBuffer(hI.l.COPY_READ_BUFFER, XI), aI
+    function DV(VV, GV, FV, kV) {
+      const iV = VV.getParameter(YV.j.COPY_READ_BUFFER_BINDING),
+        lV = new Uint8Array(kV);
+      return VV.bindBuffer(YV.j.COPY_READ_BUFFER, GV), VV.getBufferSubData(YV.j.COPY_READ_BUFFER, FV, lV), VV.bindBuffer(YV.j.COPY_READ_BUFFER, iV), lV
     }
-    const OI = `#version 300 es\nlayout(location = ${hI.H}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      MI = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      NI = new WeakMap;
+    const CV = `#version 300 es\nlayout(location = ${YV.D}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      UV = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      JV = new WeakMap;
 
-    function ZI(II, LI, eI) {
-      const AI = II.getProgramParameter(LI, hI.l.ACTIVE_UNIFORMS),
-        XI = II.getParameter(hI.l.ACTIVE_TEXTURE);
+    function EV(VV, GV, FV) {
+      const kV = VV.getProgramParameter(GV, YV.j.ACTIVE_UNIFORMS),
+        iV = VV.getParameter(YV.j.ACTIVE_TEXTURE);
       try {
-        for (let XI = 0; XI < AI; XI++) {
-          const AI = II.getActiveUniform(LI, XI);
-          if ((null === AI || void 0 === AI ? void 0 : AI.type) !== hI.l.UNSIGNED_INT_SAMPLER_2D) continue;
-          const aI = II.getUniformLocation(LI, AI.name),
-            KI = aI ? II.getUniform(LI, aI) : -1;
-          if (KI < 0) continue;
-          II.activeTexture(hI.l.TEXTURE0 + KI);
-          const SI = II.getParameter(hI.l.TEXTURE_BINDING_2D);
-          if (SI && hI.N.get(SI) === eI) return SI
+        for (let iV = 0; iV < kV; iV++) {
+          const kV = VV.getActiveUniform(GV, iV);
+          if ((null === kV || void 0 === kV ? void 0 : kV.type) !== YV.j.UNSIGNED_INT_SAMPLER_2D) continue;
+          const lV = VV.getUniformLocation(GV, kV.name),
+            fV = lV ? VV.getUniform(GV, lV) : -1;
+          if (fV < 0) continue;
+          VV.activeTexture(YV.j.TEXTURE0 + fV);
+          const KV = VV.getParameter(YV.j.TEXTURE_BINDING_2D);
+          if (KV && YV.I.get(KV) === FV) return KV
         }
         return null
       } finally {
-        II.activeTexture(XI)
+        VV.activeTexture(iV)
       }
     }
 
-    function jI(II, LI, eI, AI, XI) {
-      const aI = new Uint32Array(4 * XI),
-        KI = II.getParameter(hI.l.READ_FRAMEBUFFER_BINDING),
-        SI = II.createFramebuffer();
-      II.bindFramebuffer(hI.l.READ_FRAMEBUFFER, SI), II.framebufferTexture2D(hI.l.READ_FRAMEBUFFER, hI.l.COLOR_ATTACHMENT0, hI.l.TEXTURE_2D, LI, 0);
+    function uV(VV, GV, FV, kV, iV) {
+      const lV = new Uint32Array(4 * iV),
+        fV = VV.getParameter(YV.j.READ_FRAMEBUFFER_BINDING),
+        KV = VV.createFramebuffer();
+      VV.bindFramebuffer(YV.j.READ_FRAMEBUFFER, KV), VV.framebufferTexture2D(YV.j.READ_FRAMEBUFFER, YV.j.COLOR_ATTACHMENT0, YV.j.TEXTURE_2D, GV, 0);
       try {
-        let LI = 0;
-        for (; LI < XI;) {
-          const KI = AI + LI,
-            SI = KI % eI,
-            fI = Math.min(XI - LI, eI - SI);
-          II.readPixels(SI, Math.floor(KI / eI), fI, 1, hI.l.RGBA_INTEGER, hI.l.UNSIGNED_INT, aI.subarray(4 * LI, 4 * (LI + fI))), LI += fI
+        let GV = 0;
+        for (; GV < iV;) {
+          const fV = kV + GV,
+            KV = fV % FV,
+            yV = Math.min(iV - GV, FV - KV);
+          VV.readPixels(KV, Math.floor(fV / FV), yV, 1, YV.j.RGBA_INTEGER, YV.j.UNSIGNED_INT, lV.subarray(4 * GV, 4 * (GV + yV))), GV += yV
         }
       } finally {
-        II.bindFramebuffer(hI.l.READ_FRAMEBUFFER, KI), II.deleteFramebuffer(SI)
+        VV.bindFramebuffer(YV.j.READ_FRAMEBUFFER, fV), VV.deleteFramebuffer(KV)
       }
-      return aI
+      return lV
     }
 
-    function QI(II, LI, eI) {
-      let AI = 0,
-        XI = 0;
-      for (let fI = 0; fI < LI.bytes.length; fI += hI.o) {
-        AI++;
-        const II = Math.min(fI + hI.o, LI.bytes.length);
-        JI(LI.bytes.subarray(fI, II)) !== JI(eI.subarray(fI, II)) && XI++
+    function rV(VV, GV, FV) {
+      let kV = 0,
+        iV = 0;
+      for (let yV = 0; yV < GV.bytes.length; yV += YV.l) {
+        kV++;
+        const VV = Math.min(yV + YV.l, GV.bytes.length);
+        eV(GV.bytes.subarray(yV, VV)) !== eV(FV.subarray(yV, VV)) && iV++
       }
-      const aI = `${II} ${LI.bytes.length} B cpu ${JI(LI.bytes).toString(16)} gpu ${JI(eI).toString(16)}, ${XI}/${AI} blocks differ${LI.missed?`, ${LI.missed} GPU-side writes uncopied`:""}`;
-      if (0 === XI) return aI;
+      const lV = `${VV} ${GV.bytes.length} B cpu ${eV(GV.bytes).toString(16)} gpu ${eV(FV).toString(16)}, ${iV}/${kV} blocks differ${GV.missed?`, ${GV.missed} GPU-side writes uncopied`:""}`;
+      if (0 === iV) return lV;
       const {
-        count: KI,
-        offsets: SI
-      } = function(II, LI) {
-        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const AI = Math.min(II.length, LI.length);
-        let XI = Math.abs(II.length - LI.length);
-        const aI = [];
-        for (let KI = 0; KI < AI; KI++) II[KI] !== LI[KI] && (XI++, aI.length < eI && aI.push(KI));
+        count: fV,
+        offsets: KV
+      } = function(VV, GV) {
+        let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const kV = Math.min(VV.length, GV.length);
+        let iV = Math.abs(VV.length - GV.length);
+        const lV = [];
+        for (let fV = 0; fV < kV; fV++) VV[fV] !== GV[fV] && (iV++, lV.length < FV && lV.push(fV));
         return {
-          count: XI,
-          offsets: aI
+          count: iV,
+          offsets: lV
         }
-      }(LI.bytes, eI);
-      return wI([`${aI}: ${KI} bytes differ`, ...SI.map((II => `  +${II}: cpu ${BI(LI.bytes,II)} | gpu ${BI(eI,II)}`))].join("\n")), `${aI}: ${KI} bytes differ, first at ${SI.join(", ")} (context in the saved file)`
+      }(GV.bytes, FV);
+      return qV([`${lV}: ${fV} bytes differ`, ...KV.map((VV => `  +${VV}: cpu ${gV(GV.bytes,VV)} | gpu ${gV(FV,VV)}`))].join("\n")), `${lV}: ${fV} bytes differ, first at ${KV.join(", ")} (context in the saved file)`
     }
 
-    function iI(II) {
-      if (0 === II.vertices.length) return void CI(`decode probe (${II.reason}): no terrain draw probed (${II.draws.length} seen)`);
-      const LI = function(II) {
-          const LI = new Map;
-          for (const AI of II) {
-            const II = LI.get(AI.group);
-            II ? II.push(AI) : LI.set(AI.group, [AI])
+    function ZV(VV) {
+      if (0 === VV.vertices.length) return void tV(`decode probe (${VV.reason}): no terrain draw probed (${VV.draws.length} seen)`);
+      const GV = function(VV) {
+          const GV = new Map;
+          for (const kV of VV) {
+            const VV = GV.get(kV.group);
+            VV ? VV.push(kV) : GV.set(kV.group, [kV])
           }
-          const eI = {
-            vertices: II.length,
+          const FV = {
+            vertices: VV.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -518,67 +518,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [AI, XI] of LI) {
-            const II = new Map,
-              LI = XI.map((LI => {
-                const eI = HI(LI.record, LI.slot),
-                  AI = [LI.gpu[0] - eI[0], LI.gpu[1] - eI[1], LI.gpu[2] - eI[2]],
-                  XI = AI.map((II => Math.round(64 * II))).join(","),
-                  aI = II.get(XI);
-                return aI ? aI.count++ : II.set(XI, {
+          for (const [kV, iV] of GV) {
+            const VV = new Map,
+              GV = iV.map((GV => {
+                const FV = LV(GV.record, GV.slot),
+                  kV = [GV.gpu[0] - FV[0], GV.gpu[1] - FV[1], GV.gpu[2] - FV[2]],
+                  iV = kV.map((VV => Math.round(64 * VV))).join(","),
+                  lV = VV.get(iV);
+                return lV ? lV.count++ : VV.set(iV, {
                   count: 1,
-                  offset: AI
-                }), eI
+                  offset: kV
+                }), FV
               }));
-            let aI = [0, 0, 0],
-              KI = 0;
-            for (const eI of II.values()) eI.count > KI && (KI = eI.count, aI = eI.offset);
-            eI.translations.set(AI, aI), XI.forEach(((II, AI) => {
-              var XI;
-              const KI = [LI[AI][0] + aI[0], LI[AI][1] + aI[1], LI[AI][2] + aI[2]];
-              if (KI.every(((LI, eI) => {
-                  return AI = II.gpu[eI], XI = LI, Math.abs(AI - XI) <= Math.max(.001, 1e-6 * Math.abs(XI));
-                  var AI, XI
+            let lV = [0, 0, 0],
+              fV = 0;
+            for (const FV of VV.values()) FV.count > fV && (fV = FV.count, lV = FV.offset);
+            FV.translations.set(kV, lV), iV.forEach(((VV, kV) => {
+              var iV;
+              const fV = [GV[kV][0] + lV[0], GV[kV][1] + lV[1], GV[kV][2] + lV[2]];
+              if (fV.every(((GV, FV) => {
+                  return kV = VV.gpu[FV], iV = GV, Math.abs(kV - iV) <= Math.max(.001, 1e-6 * Math.abs(iV));
+                  var kV, iV
                 }))) return;
-              eI.mismatches++, eI.byDirection[SI(II.record[2])]++, eI.byDiagonal[fI(II.record[2])]++;
-              const GI = vI(II.record);
-              eI.byBand[GI] = (null !== (XI = eI.byBand[GI]) && void 0 !== XI ? XI : 0) + 1, eI.first.length < cI && eI.first.push({
-                ...II,
-                expected: KI
+              FV.mismatches++, FV.byDirection[KV(VV.record[2])]++, FV.byDiagonal[yV(VV.record[2])]++;
+              const IV = jV(VV.record);
+              FV.byBand[IV] = (null !== (iV = FV.byBand[IV]) && void 0 !== iV ? iV : 0) + 1, FV.first.length < RV && FV.first.push({
+                ...VV,
+                expected: fV
               })
             }))
           }
-          return eI
-        }(II.vertices),
-        eI = LI.byDirection.map(((II, LI) => II ? `${KI[LI]} ${II}` : "")).filter(Boolean).join(" "),
-        AI = Object.entries(LI.byBand).map((II => {
-          let [LI, eI] = II;
-          return `${LI}: ${eI}`
+          return FV
+        }(VV.vertices),
+        FV = GV.byDirection.map(((VV, GV) => VV ? `${fV[GV]} ${VV}` : "")).filter(Boolean).join(" "),
+        kV = Object.entries(GV.byBand).map((VV => {
+          let [GV, FV] = VV;
+          return `${GV}: ${FV}`
         })).join(" ");
-      if (CI(`decode probe (${II.reason}): ${LI.mismatches}/${LI.vertices} vertices differ from the CPU decode over ${II.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (LI.mismatches ? ` by direction [${eI}] diagonal [0: ${LI.byDiagonal[0]} 1: ${LI.byDiagonal[1]}] extent [${AI}]` : "")), II.fed.records > 0 || II.fed.failed > 0) {
-        CI(`decode probe input: ${II.fed.differing}/${II.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (II.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (II.fed.failed ? `; the feed failed on ${II.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const LI of II.fed.first) CI(`  ${LI}`)
+      if (tV(`decode probe (${VV.reason}): ${GV.mismatches}/${GV.vertices} vertices differ from the CPU decode over ${VV.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (GV.mismatches ? ` by direction [${FV}] diagonal [0: ${GV.byDiagonal[0]} 1: ${GV.byDiagonal[1]}] extent [${kV}]` : "")), VV.fed.records > 0 || VV.fed.failed > 0) {
+        tV(`decode probe input: ${VV.fed.differing}/${VV.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (VV.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (VV.fed.failed ? `; the feed failed on ${VV.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const GV of VV.fed.first) tV(`  ${GV}`)
       }
-      for (const XI of LI.first) {
-        const [II, LI, eI] = XI.record;
-        CI(`  mismatch part ${XI.group} r0 ${II.toString(16)} r1 ${LI.toString(16)} r2 ${eI.toString(16)} slot ${XI.slot} (${KI[SI(eI)]}): expected ${XI.expected.map(EI).join(",")} gpu ${XI.gpu.map(EI).join(",")}`)
+      for (const iV of GV.first) {
+        const [VV, GV, FV] = iV.record;
+        tV(`  mismatch part ${iV.group} r0 ${VV.toString(16)} r1 ${GV.toString(16)} r2 ${FV.toString(16)} slot ${iV.slot} (${fV[KV(FV)]}): expected ${iV.expected.map(vV).join(",")} gpu ${iV.gpu.map(vV).join(",")}`)
       }
-      wI(`decode probe translations: ${[...LI.translations].map((II=>{let[LI,eI]=II;return`${LI}: ${eI.map(EI).join(",")}`})).join("; ")}`)
+      qV(`decode probe translations: ${[...GV.translations].map((VV=>{let[GV,FV]=VV;return`${GV}: ${FV.map(vV).join(",")}`})).join("; ")}`)
     }
 
-    function VI(II) {
-      return II.toString(16)
+    function WV(VV) {
+      return VV.toString(16)
     }
 
-    function EI(II) {
-      return Number.isInteger(II) ? String(II) : II.toFixed(3)
+    function vV(VV) {
+      return Number.isInteger(VV) ? String(VV) : VV.toFixed(3)
     }
 
-    function xI(II) {
-      return null !== hI.Q.pendingCheck ? Promise.resolve() : new Promise((LI => {
-        let eI = !1;
-        const AI = {
-          reason: II,
+    function SV(VV) {
+      return null !== YV.K.pendingCheck ? Promise.resolve() : new Promise((GV => {
+        let FV = !1;
+        const kV = {
+          reason: VV,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -591,73 +591,73 @@ export const modules = {
             failed: 0
           }
         };
-        hI.Q.pendingCheck = AI;
-        const XI = () => {
-            hI.Q.pendingCheck = null;
+        YV.K.pendingCheck = kV;
+        const iV = () => {
+            YV.K.pendingCheck = null;
             try {
-              ! function(II) {
-                CI(`draw ranges (${II.reason}): ${II.terrainDraws} terrain draws in the frame, the first ${II.draws.length} here`);
-                for (const LI of II.draws) {
-                  const II = LI.cT.slice(0, 8).map((II => {
-                      let [LI, eI] = II;
-                      return `${LI}+${eI}`
+              ! function(VV) {
+                tV(`draw ranges (${VV.reason}): ${VV.terrainDraws} terrain draws in the frame, the first ${VV.draws.length} here`);
+                for (const GV of VV.draws) {
+                  const VV = GV.ranges.slice(0, 8).map((VV => {
+                      let [GV, FV] = VV;
+                      return `${GV}+${FV}`
                     })).join(" "),
-                    eI = LI.cT.length > 8 ? ` (+${LI.cT.length-8} ranges)` : "";
-                  CI(`  ${(0,hI._)(LI.program)} ${LI.program.terrain} ${LI.call} ${II}${eI} x${LI.instances}${LI.group>=0?` part ${LI.group} chunk ${LI.chunk}`:""} | ${LI.attributes.join(" | ")}`)
+                    FV = GV.ranges.length > 8 ? ` (+${GV.ranges.length-8} ranges)` : "";
+                  tV(`  ${(0,YV.W)(GV.program)} ${GV.program.terrain} ${GV.call} ${VV}${FV} x${GV.instances}${GV.group>=0?` part ${GV.group} chunk ${GV.chunk}`:""} | ${GV.attributes.join(" | ")}`)
                 }
-              }(AI), iI(AI);
-              AI.draws.some((II => "undefined" !== typeof WebGL2RenderingContext && II.gl instanceof WebGL2RenderingContext)) || 0 === AI.draws.length ? function(II) {
-                const LI = [],
-                  eI = new Map;
-                for (const AI of II)
-                  if ("undefined" !== typeof WebGL2RenderingContext && AI.gl instanceof WebGL2RenderingContext)
-                    for (const II of AI.pages) eI.set("buf" === II.kind ? II.buffer : II.texture, {
-                      page: II,
-                      gl: AI.gl
+              }(kV), ZV(kV);
+              kV.draws.some((VV => "undefined" !== typeof WebGL2RenderingContext && VV.gl instanceof WebGL2RenderingContext)) || 0 === kV.draws.length ? function(VV) {
+                const GV = [],
+                  FV = new Map;
+                for (const kV of VV)
+                  if ("undefined" !== typeof WebGL2RenderingContext && kV.gl instanceof WebGL2RenderingContext)
+                    for (const VV of kV.pages) FV.set("buf" === VV.kind ? VV.buffer : VV.texture, {
+                      page: VV,
+                      gl: kV.gl
                     });
-                for (const [AI, {
-                    page: XI,
-                    gl: aI
-                  }] of eI) {
-                  const II = hI.cb.get(AI);
-                  if (!II) {
-                    LI.push(`${XI.kind}#${(0,hI.S)(AI)}: no CPU copy (${hI.Q.uncopied} pages over the copy budget)`);
+                for (const [kV, {
+                    page: iV,
+                    gl: lV
+                  }] of FV) {
+                  const VV = YV.Z.get(kV);
+                  if (!VV) {
+                    GV.push(`${iV.kind}#${(0,YV.N)(kV)}: no CPU copy (${YV.K.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === XI.kind) {
-                    LI.push(QI(`buf#${II.id}`, II, DI(aI, XI.buffer, 0, II.bytes.length)));
+                  if ("buf" === iV.kind) {
+                    GV.push(rV(`buf#${VV.id}`, VV, DV(lV, iV.buffer, 0, VV.bytes.length)));
                     continue
                   }
-                  const eI = jI(aI, XI.texture, II.width, 0, II.width * II.height),
-                    KI = 16 === II.texelBytes ? new Uint8Array(eI.buffer) : new Uint8Array(new Uint16Array(eI).buffer);
-                  LI.push(QI(`tex#${II.id} (${16===II.texelBytes?"records":"light"})`, II, KI))
+                  const FV = uV(lV, iV.texture, VV.width, 0, VV.width * VV.height),
+                    fV = 16 === VV.texelBytes ? new Uint8Array(FV.buffer) : new Uint8Array(new Uint16Array(FV).buffer);
+                  GV.push(rV(`tex#${VV.id} (${16===VV.texelBytes?"records":"light"})`, VV, fV))
                 }
-                for (const AI of LI) CI(`page readback ${AI}`)
-              }(AI.draws) : CI("page readback: none on WebGL1 (no buffer readback)")
-            } catch (II) {
-              CI(`check failed: ${String(II)}`)
+                for (const kV of GV) tV(`page readback ${kV}`)
+              }(kV.draws) : tV("page readback: none on WebGL1 (no buffer readback)")
+            } catch (VV) {
+              tV(`check failed: ${String(VV)}`)
             }
-            LI()
+            GV()
           },
-          aI = () => {
-            if (AI.draws.length > 0 && !eI) return eI = !0, void setTimeout(XI, 0);
-            eI || requestAnimationFrame(aI)
+          lV = () => {
+            if (kV.draws.length > 0 && !FV) return FV = !0, void setTimeout(iV, 0);
+            FV || requestAnimationFrame(lV)
           };
-        requestAnimationFrame(aI), setTimeout((() => {
-          eI || (eI = !0, XI())
+        requestAnimationFrame(lV), setTimeout((() => {
+          FV || (FV = !0, iV())
         }), 5e3)
       }))
     }
-    var YI = eI(7472);
-    let rI = !1;
-    const RI = new WeakMap,
-      qI = new WeakMap,
-      tI = new WeakMap,
-      gI = {
+    var PV = FV(7668);
+    let HV = !1;
+    const nV = new WeakMap,
+      xV = new WeakMap,
+      sV = new WeakMap,
+      NV = {
         gl: 0,
         lost: 0
       };
-    let PI = {
+    let zV = {
         inst: {
           draws: 0,
           faces: 0
@@ -671,307 +671,307 @@ export const modules = {
           faces: 0
         }
       },
-      bI = {
+      bV = {
         buffer: 0,
         texture: 0
       },
-      kI = 0;
+      hV = 0;
 
-    function oI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (II instanceof ArrayBuffer) return new Uint8Array(II, LI, eI || void 0);
-      if (!ArrayBuffer.isView(II)) return null;
-      const AI = "BYTES_PER_ELEMENT" in II ? II.BYTES_PER_ELEMENT : 1,
-        XI = II.byteOffset + LI * AI,
-        aI = eI ? eI * AI : II.byteLength - LI * AI;
-      return new Uint8Array(II.buffer, XI, Math.max(0, aI))
+    function QV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (VV instanceof ArrayBuffer) return new Uint8Array(VV, GV, FV || void 0);
+      if (!ArrayBuffer.isView(VV)) return null;
+      const kV = "BYTES_PER_ELEMENT" in VV ? VV.BYTES_PER_ELEMENT : 1,
+        iV = VV.byteOffset + GV * kV,
+        lV = FV ? FV * kV : VV.byteLength - GV * kV;
+      return new Uint8Array(VV.buffer, iV, Math.max(0, lV))
     }
 
-    function IL(II, LI) {
-      const eI = function(II) {
-        switch (II) {
-          case hI.l.ARRAY_BUFFER:
-            return hI.l.ARRAY_BUFFER_BINDING;
-          case hI.l.ELEMENT_ARRAY_BUFFER:
-            return hI.l.ELEMENT_ARRAY_BUFFER_BINDING;
-          case hI.l.COPY_READ_BUFFER:
-            return hI.l.COPY_READ_BUFFER_BINDING;
-          case hI.l.COPY_WRITE_BUFFER:
-            return hI.l.COPY_WRITE_BUFFER_BINDING;
-          case hI.l.UNIFORM_BUFFER:
-            return hI.l.UNIFORM_BUFFER_BINDING;
-          case hI.l.PIXEL_UNPACK_BUFFER:
-            return hI.l.PIXEL_UNPACK_BUFFER_BINDING;
-          case hI.l.TRANSFORM_FEEDBACK_BUFFER:
-            return hI.l.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function VG(VV, GV) {
+      const FV = function(VV) {
+        switch (VV) {
+          case YV.j.ARRAY_BUFFER:
+            return YV.j.ARRAY_BUFFER_BINDING;
+          case YV.j.ELEMENT_ARRAY_BUFFER:
+            return YV.j.ELEMENT_ARRAY_BUFFER_BINDING;
+          case YV.j.COPY_READ_BUFFER:
+            return YV.j.COPY_READ_BUFFER_BINDING;
+          case YV.j.COPY_WRITE_BUFFER:
+            return YV.j.COPY_WRITE_BUFFER_BINDING;
+          case YV.j.UNIFORM_BUFFER:
+            return YV.j.UNIFORM_BUFFER_BINDING;
+          case YV.j.PIXEL_UNPACK_BUFFER:
+            return YV.j.PIXEL_UNPACK_BUFFER_BINDING;
+          case YV.j.TRANSFORM_FEEDBACK_BUFFER:
+            return YV.j.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(LI);
-      return eI ? II.getParameter(eI) : null
+      }(GV);
+      return FV ? VV.getParameter(FV) : null
     }
 
-    function LL(II) {
-      const LI = hI.cb.get(II);
-      LI && (hI.Q.shadowBytes -= LI.bytes.length, hI.cb.delete(II))
+    function GG(VV) {
+      const GV = YV.Z.get(VV);
+      GV && (YV.K.shadowBytes -= GV.bytes.length, YV.Z.delete(VV))
     }
 
-    function eL(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        XI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      LL(II), hI.Q.shadowBytes + LI > hI.L ? hI.Q.uncopied++ : (hI.Q.shadowBytes += LI, hI.cb.set(II, {
-        id: (0, hI.S)(II),
-        bytes: new Uint8Array(LI),
-        width: eI,
-        height: AI,
-        texelBytes: XI,
+    function FG(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        iV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      GG(VV), YV.K.shadowBytes + GV > YV.H ? YV.K.uncopied++ : (YV.K.shadowBytes += GV, YV.Z.set(VV, {
+        id: (0, YV.N)(VV),
+        bytes: new Uint8Array(GV),
+        width: FV,
+        height: kV,
+        texelBytes: iV,
         missed: 0
       }))
     }
 
-    function AL(II, LI) {
-      for (const eI of ["deleteBuffer", "deleteTexture"])(0, YI.p)(II, eI, (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        return eI[0] && LL(eI[0]), (0, YI.m)(II, this, eI)
+    function kG(VV, GV) {
+      for (const FV of ["deleteBuffer", "deleteTexture"])(0, PV.k)(VV, FV, (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        return FV[0] && GG(FV[0]), (0, PV.h)(VV, this, FV)
       }));
-      (0, YI.p)(II, "shaderSource", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        return eI[0] && "string" === typeof eI[1] && RI.set(eI[0], eI[1]), (0, YI.m)(II, this, eI)
-      })), (0, YI.p)(II, "attachShader", (II => function() {
-        for (var LI, eI = arguments.length, AI = new Array(eI), XI = 0; XI < eI; XI++) AI[XI] = arguments[XI];
-        const aI = AI[0],
-          KI = null !== (LI = qI.get(aI)) && void 0 !== LI ? LI : [];
-        return KI.push(AI[1]), qI.set(aI, KI), (0, YI.m)(II, this, AI)
-      })), (0, YI.p)(II, "linkProgram", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI);
-        return hI.Q.inProbe || function(II, LI) {
-          var eI, AI, XI;
-          "undefined" !== typeof HTMLCanvasElement && II.canvas instanceof HTMLCanvasElement && function(II) {
-            if (GL.has(II)) return;
-            GL.add(II);
-            for (const LI of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) II.addEventListener(LI, (II => {
-              gI.lost < YI.e && (gI.lost++, CI(`${LI}${"statusMessage"in II?`: ${String(II.statusMessage)}`:""}`))
+      (0, PV.k)(VV, "shaderSource", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        return FV[0] && "string" === typeof FV[1] && nV.set(FV[0], FV[1]), (0, PV.h)(VV, this, FV)
+      })), (0, PV.k)(VV, "attachShader", (VV => function() {
+        for (var GV, FV = arguments.length, kV = new Array(FV), iV = 0; iV < FV; iV++) kV[iV] = arguments[iV];
+        const lV = kV[0],
+          fV = null !== (GV = xV.get(lV)) && void 0 !== GV ? GV : [];
+        return fV.push(kV[1]), xV.set(lV, fV), (0, PV.h)(VV, this, kV)
+      })), (0, PV.k)(VV, "linkProgram", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV);
+        return YV.K.inProbe || function(VV, GV) {
+          var FV, kV, iV;
+          "undefined" !== typeof HTMLCanvasElement && VV.canvas instanceof HTMLCanvasElement && function(VV) {
+            if (IG.has(VV)) return;
+            IG.add(VV);
+            for (const GV of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) VV.addEventListener(GV, (VV => {
+              NV.lost < PV.c && (NV.lost++, tV(`${GV}${"statusMessage"in VV?`: ${String(VV.statusMessage)}`:""}`))
             }))
-          }(II.canvas);
-          hI.Q.context ??= II;
-          const aI = null !== (eI = qI.get(LI)) && void 0 !== eI ? eI : [];
-          let KI = "",
-            SI = "";
-          for (const uI of aI) {
-            var fI;
-            const II = null !== (fI = RI.get(uI)) && void 0 !== fI ? fI : "";
-            /\bgl_Position\b/.test(II) ? KI = II : SI = II
+          }(VV.canvas);
+          YV.K.context ??= VV;
+          const lV = null !== (FV = xV.get(GV)) && void 0 !== FV ? FV : [];
+          let fV = "",
+            KV = "";
+          for (const dV of lV) {
+            var yV;
+            const VV = null !== (yV = nV.get(dV)) && void 0 !== yV ? yV : "";
+            /\bgl_Position\b/.test(VV) ? fV = VV : KV = VV
           }
-          const GI = {
-            id: (0, hI.S)(LI),
-            name: null !== (AI = null === (XI = hI.G.exec(KI)) || void 0 === XI ? void 0 : XI[1]) && void 0 !== AI ? AI : null,
-            gl: II,
-            vertex: KI,
-            fragment: SI,
-            terrain: aL(KI),
+          const IV = {
+            id: (0, YV.N)(GV),
+            name: null !== (kV = null === (iV = YV.C.exec(fV)) || void 0 === iV ? void 0 : iV[1]) && void 0 !== kV ? kV : null,
+            gl: VV,
+            vertex: fV,
+            fragment: KV,
+            terrain: lG(fV),
             checked: !1,
             firstDraw: !1
           };
-          if (tI.set(LI, GI), hI.V.push([LI, GI]), null !== GI.terrain) {
-            const LI = aI.map((LI => {
-              var eI;
-              return null !== (eI = II.getShaderInfoLog(LI)) && void 0 !== eI ? eI : ""
-            })).filter((II => "" !== II.trim()));
-            LI.length > 0 && wI(`program ${(0,hI._)(GI)} (${GI.terrain}) shader logs:\n${mI(LI.join("\n"))}`)
+          if (sV.set(GV, IV), YV.R.push([GV, IV]), null !== IV.terrain) {
+            const GV = lV.map((GV => {
+              var FV;
+              return null !== (FV = VV.getShaderInfoLog(GV)) && void 0 !== FV ? FV : ""
+            })).filter((VV => "" !== VV.trim()));
+            GV.length > 0 && qV(`program ${(0,YV.W)(IV)} (${IV.terrain}) shader logs:\n${AV(GV.join("\n"))}`)
           }
-        }(this, eI[0]), XI
-      })), (0, YI.p)(II, "bufferData", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI);
-        if (!hI.Q.inProbe) {
-          const II = IL(this, eI[0]);
-          if (II) {
-            var aI, KI, SI;
-            const LI = "number" === typeof eI[1] ? null : oI(eI[1], null !== (aI = eI[3]) && void 0 !== aI ? aI : 0, null !== (KI = eI[4]) && void 0 !== KI ? KI : 0);
-            var fI;
-            if (eL(II, "number" === typeof eI[1] ? eI[1] : null !== (SI = null === LI || void 0 === LI ? void 0 : LI.length) && void 0 !== SI ? SI : 0), LI) null === (fI = hI.cb.get(II)) || void 0 === fI || fI.bytes.set(LI)
-          }
-        }
-        return XI
-      })), (0, YI.p)(II, "bufferSubData", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI);
-        if (!hI.Q.inProbe) {
-          var aI, KI;
-          const II = IL(this, eI[0]),
-            LI = II ? hI.cb.get(II) : void 0,
-            AI = oI(eI[2], null !== (aI = eI[3]) && void 0 !== aI ? aI : 0, null !== (KI = eI[4]) && void 0 !== KI ? KI : 0);
-          if (LI && AI) {
-            const II = eI[1];
-            LI.bytes.set(AI.subarray(0, Math.max(0, LI.bytes.length - II)), II), XL("buffer", LI, II, AI.length)
+        }(this, FV[0]), iV
+      })), (0, PV.k)(VV, "bufferData", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV);
+        if (!YV.K.inProbe) {
+          const VV = VG(this, FV[0]);
+          if (VV) {
+            var lV, fV, KV;
+            const GV = "number" === typeof FV[1] ? null : QV(FV[1], null !== (lV = FV[3]) && void 0 !== lV ? lV : 0, null !== (fV = FV[4]) && void 0 !== fV ? fV : 0);
+            var yV;
+            if (FG(VV, "number" === typeof FV[1] ? FV[1] : null !== (KV = null === GV || void 0 === GV ? void 0 : GV.length) && void 0 !== KV ? KV : 0), GV) null === (yV = YV.Z.get(VV)) || void 0 === yV || yV.bytes.set(GV)
           }
         }
-        return XI
-      })), LI && ((0, YI.p)(II, "copyBufferSubData", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI);
-        if (!hI.Q.inProbe) {
-          const [II, LI, AI, XI, aI] = eI, KI = IL(this, II), SI = IL(this, LI), fI = KI ? hI.cb.get(KI) : void 0, GI = SI ? hI.cb.get(SI) : void 0;
-          GI && (fI ? GI.bytes.set(fI.bytes.slice(AI, AI + aI), XI) : GI.missed++)
-        }
-        return XI
-      })), (0, YI.p)(II, "texStorage2D", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI),
-          [, , aI, KI, SI] = eI;
-        if (!hI.Q.inProbe && (aI === hI.l.RGBA32UI || aI === hI.l.RGBA16UI)) {
-          const II = this.getParameter(hI.l.TEXTURE_BINDING_2D),
-            LI = aI === hI.l.RGBA32UI ? 16 : 8;
-          II && (hI.N.set(II, LI), eL(II, KI * SI * LI, KI, SI, LI))
-        }
-        return XI
-      })), (0, YI.p)(II, "texSubImage2D", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI);
-        return !hI.Q.inProbe && eI.length >= 9 && eI[0] === hI.l.TEXTURE_2D && 0 === eI[1] && function(II, LI) {
-          var eI;
-          const AI = II.getParameter(hI.l.TEXTURE_BINDING_2D),
-            XI = AI ? hI.cb.get(AI) : void 0;
-          if (!XI) return;
-          const [, , aI, KI, SI, fI] = LI;
-          let GI = oI(LI[8], null !== (eI = LI[9]) && void 0 !== eI ? eI : 0);
-          if (null === GI && "number" === typeof LI[8]) {
-            const eI = IL(II, hI.l.PIXEL_UNPACK_BUFFER),
-              AI = eI ? hI.cb.get(eI) : void 0;
-            GI = AI ? AI.bytes.subarray(LI[8]) : null
+        return iV
+      })), (0, PV.k)(VV, "bufferSubData", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV);
+        if (!YV.K.inProbe) {
+          var lV, fV;
+          const VV = VG(this, FV[0]),
+            GV = VV ? YV.Z.get(VV) : void 0,
+            kV = QV(FV[2], null !== (lV = FV[3]) && void 0 !== lV ? lV : 0, null !== (fV = FV[4]) && void 0 !== fV ? fV : 0);
+          if (GV && kV) {
+            const VV = FV[1];
+            GV.bytes.set(kV.subarray(0, Math.max(0, GV.bytes.length - VV)), VV), iG("buffer", GV, VV, kV.length)
           }
-          if (null === GI) return void XI.missed++;
-          const uI = II.getParameter(hI.l.UNPACK_ROW_LENGTH) || SI,
-            yI = II.getParameter(hI.l.UNPACK_SKIP_ROWS),
-            TI = II.getParameter(hI.l.UNPACK_SKIP_PIXELS),
-            HI = XI.texelBytes;
-          for (let vI = 0; vI < fI; vI++) {
-            const II = ((yI + vI) * uI + TI) * HI,
-              LI = ((KI + vI) * XI.width + aI) * HI;
-            XI.bytes.set(GI.subarray(II, II + SI * HI), LI)
+        }
+        return iV
+      })), GV && ((0, PV.k)(VV, "copyBufferSubData", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV);
+        if (!YV.K.inProbe) {
+          const [VV, GV, kV, iV, lV] = FV, fV = VG(this, VV), KV = VG(this, GV), yV = fV ? YV.Z.get(fV) : void 0, IV = KV ? YV.Z.get(KV) : void 0;
+          IV && (yV ? IV.bytes.set(yV.bytes.slice(kV, kV + lV), iV) : IV.missed++)
+        }
+        return iV
+      })), (0, PV.k)(VV, "texStorage2D", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV),
+          [, , lV, fV, KV] = FV;
+        if (!YV.K.inProbe && (lV === YV.j.RGBA32UI || lV === YV.j.RGBA16UI)) {
+          const VV = this.getParameter(YV.j.TEXTURE_BINDING_2D),
+            GV = lV === YV.j.RGBA32UI ? 16 : 8;
+          VV && (YV.I.set(VV, GV), FG(VV, fV * KV * GV, fV, KV, GV))
+        }
+        return iV
+      })), (0, PV.k)(VV, "texSubImage2D", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV);
+        return !YV.K.inProbe && FV.length >= 9 && FV[0] === YV.j.TEXTURE_2D && 0 === FV[1] && function(VV, GV) {
+          var FV;
+          const kV = VV.getParameter(YV.j.TEXTURE_BINDING_2D),
+            iV = kV ? YV.Z.get(kV) : void 0;
+          if (!iV) return;
+          const [, , lV, fV, KV, yV] = GV;
+          let IV = QV(GV[8], null !== (FV = GV[9]) && void 0 !== FV ? FV : 0);
+          if (null === IV && "number" === typeof GV[8]) {
+            const FV = VG(VV, YV.j.PIXEL_UNPACK_BUFFER),
+              kV = FV ? YV.Z.get(FV) : void 0;
+            IV = kV ? kV.bytes.subarray(GV[8]) : null
           }
-          XL("texture", XI, (KI * XI.width + aI) * HI, SI * fI * HI)
-        }(this, eI), XI
-      })), (0, YI.p)(II, "copyTexSubImage2D", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = eI[0] === hI.l.TEXTURE_2D ? this.getParameter(hI.l.TEXTURE_BINDING_2D) : null,
-          aI = XI ? hI.cb.get(XI) : void 0;
-        return aI && aI.missed++, (0, YI.m)(II, this, eI)
+          if (null === IV) return void iV.missed++;
+          const dV = VV.getParameter(YV.j.UNPACK_ROW_LENGTH) || KV,
+            XV = VV.getParameter(YV.j.UNPACK_SKIP_ROWS),
+            MV = VV.getParameter(YV.j.UNPACK_SKIP_PIXELS),
+            LV = iV.texelBytes;
+          for (let jV = 0; jV < yV; jV++) {
+            const VV = ((XV + jV) * dV + MV) * LV,
+              GV = ((fV + jV) * iV.width + lV) * LV;
+            iV.bytes.set(IV.subarray(VV, VV + KV * LV), GV)
+          }
+          iG("texture", iV, (fV * iV.width + lV) * LV, KV * yV * LV)
+        }(this, FV), iV
+      })), (0, PV.k)(VV, "copyTexSubImage2D", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = FV[0] === YV.j.TEXTURE_2D ? this.getParameter(YV.j.TEXTURE_BINDING_2D) : null,
+          lV = iV ? YV.Z.get(iV) : void 0;
+        return lV && lV.missed++, (0, PV.h)(VV, this, FV)
       })));
-      for (const eI of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, YI.p)(II, eI, (II => function() {
-        for (var LI = arguments.length, AI = new Array(LI), XI = 0; XI < LI; XI++) AI[XI] = arguments[XI];
-        const aI = (0, YI.m)(II, this, AI);
-        return hI.Q.inProbe || SL(this, eI, AI), aI
+      for (const FV of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, PV.k)(VV, FV, (VV => function() {
+        for (var GV = arguments.length, kV = new Array(GV), iV = 0; iV < GV; iV++) kV[iV] = arguments[iV];
+        const lV = (0, PV.h)(VV, this, kV);
+        return YV.K.inProbe || KG(this, FV, kV), lV
       }));
-      (0, YI.p)(II, "getExtension", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        const XI = (0, YI.m)(II, this, eI);
-        return XI && "object" === typeof XI && function(II, LI, eI) {
-          const AI = {
+      (0, PV.k)(VV, "getExtension", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        const iV = (0, PV.h)(VV, this, FV);
+        return iV && "object" === typeof iV && function(VV, GV, FV) {
+          const kV = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(LI in AI) || eI.bloxdRenderDebug) return;
-          eI.bloxdRenderDebug = !0;
-          for (const XI of AI[LI]) {
-            const LI = eI[XI];
-            "function" === typeof LI && (eI[XI] = function() {
-              for (var AI = arguments.length, aI = new Array(AI), KI = 0; KI < AI; KI++) aI[KI] = arguments[KI];
-              const SI = (0, YI.m)(LI, eI, aI);
-              return hI.Q.inProbe || SL(II, XI, aI), SI
+          if (!(GV in kV) || FV.bloxdRenderDebug) return;
+          FV.bloxdRenderDebug = !0;
+          for (const iV of kV[GV]) {
+            const GV = FV[iV];
+            "function" === typeof GV && (FV[iV] = function() {
+              for (var kV = arguments.length, lV = new Array(kV), fV = 0; fV < kV; fV++) lV[fV] = arguments[fV];
+              const KV = (0, PV.h)(GV, FV, lV);
+              return YV.K.inProbe || KG(VV, iV, lV), KV
             })
           }
-        }(this, eI[0], XI), XI
+        }(this, FV[0], iV), iV
       }))
     }
 
-    function XL(II, LI, eI, AI) {
-      bI[II] += AI, kI < 32 && LI.bytes.length >= 1 << 20 && (kI++, wI(`upload ${II} #${LI.id} +${eI} ${AI} B`))
+    function iG(VV, GV, FV, kV) {
+      bV[VV] += kV, hV < 32 && GV.bytes.length >= 1 << 20 && (hV++, qV(`upload ${VV} #${GV.id} +${FV} ${kV} B`))
     }
 
-    function aL(II) {
-      if (!II.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(II) || /in uvec3 _p2vs_location0\b/.test(II) ? "inst" : "tex"
+    function lG(VV) {
+      if (!VV.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(VV) || /in uvec3 _p2vs_location0\b/.test(VV) ? "inst" : "tex"
     }
 
-    function KL(II, LI, eI) {
-      var AI;
-      if (eI.checked) return;
-      eI.checked = !0;
-      const XI = II.getProgramParameter(LI, hI.l.LINK_STATUS),
-        aI = (null !== (AI = II.getProgramInfoLog(LI)) && void 0 !== AI ? AI : "").trim();
-      var KI;
-      null === eI.terrain && XI || (CI(`program ${(0,hI._)(eI)} ${null!==(KI=eI.terrain)&&void 0!==KI?KI:"other"} link ${XI?"ok":"FAILED"}${aI?`: ${mI(aI,300)}`:""}`), aI && wI(`program ${(0,hI._)(eI)} link log:\n${mI(aI)}`))
+    function fG(VV, GV, FV) {
+      var kV;
+      if (FV.checked) return;
+      FV.checked = !0;
+      const iV = VV.getProgramParameter(GV, YV.j.LINK_STATUS),
+        lV = (null !== (kV = VV.getProgramInfoLog(GV)) && void 0 !== kV ? kV : "").trim();
+      var fV;
+      null === FV.terrain && iV || (tV(`program ${(0,YV.W)(FV)} ${null!==(fV=FV.terrain)&&void 0!==fV?fV:"other"} link ${iV?"ok":"FAILED"}${lV?`: ${AV(lV,300)}`:""}`), lV && qV(`program ${(0,YV.W)(FV)} link log:\n${AV(lV)}`))
     }
 
-    function SL(II, LI, eI) {
-      var AI;
-      const XI = II.getParameter(hI.l.CURRENT_PROGRAM),
-        aI = XI ? tI.get(XI) : void 0;
-      if (!XI || !aI) return;
-      const KI = null !== (AI = aI.terrain) && void 0 !== AI ? AI : "other",
+    function KG(VV, GV, FV) {
+      var kV;
+      const iV = VV.getParameter(YV.j.CURRENT_PROGRAM),
+        lV = iV ? sV.get(iV) : void 0;
+      if (!iV || !lV) return;
+      const fV = null !== (kV = lV.terrain) && void 0 !== kV ? kV : "other",
         {
-          cT: SI,
-          instances: fI
-        } = function(II, LI) {
-          switch (II) {
+          ranges: KV,
+          instances: yV
+        } = function(VV, GV) {
+          switch (VV) {
             case "drawArrays":
               return {
-                cT: [
-                  [LI[1], LI[2]]
+                ranges: [
+                  [GV[1], GV[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                cT: [
-                  [LI[1], LI[2]]
-                ], instances: LI[3]
+                ranges: [
+                  [GV[1], GV[2]]
+                ], instances: GV[3]
               };
             case "drawElements":
               return {
-                cT: [
-                  [0, LI[1]]
+                ranges: [
+                  [0, GV[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                cT: [
-                  [0, LI[1]]
-                ], instances: LI[4]
+                ranges: [
+                  [0, GV[1]]
+                ], instances: GV[4]
               };
             case "multiDrawArraysWEBGL": {
-              const II = LI[1],
-                eI = LI[3],
-                AI = LI[2],
-                XI = LI[4],
-                aI = [];
-              for (let KI = 0; KI < LI[5]; KI++) aI.push([II[AI + KI], eI[XI + KI]]);
+              const VV = GV[1],
+                FV = GV[3],
+                kV = GV[2],
+                iV = GV[4],
+                lV = [];
+              for (let fV = 0; fV < GV[5]; fV++) lV.push([VV[kV + fV], FV[iV + fV]]);
               return {
-                cT: aI,
+                ranges: lV,
                 instances: 1
               }
             }
             default:
               return {
-                cT: [], instances: 0
+                ranges: [], instances: 0
               }
           }
-        }(LI, eI),
-        GI = "inst" === aI.terrain ? fI : SI.reduce(((II, LI) => {
-          let [, eI] = LI;
-          return II + eI
+        }(GV, FV),
+        IV = "inst" === lV.terrain ? yV : KV.reduce(((VV, GV) => {
+          let [, FV] = GV;
+          return VV + FV
         }), 0) / 6;
-      if (PI[KI].draws++, PI[KI].faces += GI, null === aI.terrain) return;
-      if (hI.Q.context = II, !aI.firstDraw) {
-        aI.firstDraw = !0, KL(II, XI, aI), fL || (fL = !0, CI(function(II) {
-          var LI;
-          const eI = II.getParameter(hI.l.DEPTH_FUNC),
-            AI = {
+      if (zV[fV].draws++, zV[fV].faces += IV, null === lV.terrain) return;
+      if (YV.K.context = VV, !lV.firstDraw) {
+        lV.firstDraw = !0, fG(VV, iV, lV), yG || (yG = !0, tV(function(VV) {
+          var GV;
+          const FV = VV.getParameter(YV.j.DEPTH_FUNC),
+            kV = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -979,319 +979,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let XI = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in II && II.getParameter(hI.l.DRAW_FRAMEBUFFER_BINDING)) {
-            const LI = II;
-            XI = LI.getFramebufferAttachmentParameter(hI.l.DRAW_FRAMEBUFFER, hI.l.DEPTH_ATTACHMENT, hI.l.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(LI.getFramebufferAttachmentParameter(hI.l.DRAW_FRAMEBUFFER,hI.l.DEPTH_ATTACHMENT,hI.l.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(LI.getFramebufferAttachmentParameter(hI.l.DRAW_FRAMEBUFFER,hI.l.DEPTH_ATTACHMENT,hI.l.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let iV = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in VV && VV.getParameter(YV.j.DRAW_FRAMEBUFFER_BINDING)) {
+            const GV = VV;
+            iV = GV.getFramebufferAttachmentParameter(YV.j.DRAW_FRAMEBUFFER, YV.j.DEPTH_ATTACHMENT, YV.j.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(GV.getFramebufferAttachmentParameter(YV.j.DRAW_FRAMEBUFFER,YV.j.DEPTH_ATTACHMENT,YV.j.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(GV.getFramebufferAttachmentParameter(YV.j.DRAW_FRAMEBUFFER,YV.j.DEPTH_ATTACHMENT,YV.j.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const aI = II.getParameter(hI.l.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(LI=AI[eI])&&void 0!==LI?LI:`0x${eI.toString(16)}`} clear ${aI}${516===eI||518===eI?" (reverse-Z)":""}, samples ${String(II.getParameter(hI.l.SAMPLES))}, ${XI}`
-        }(II)));
-        const eI = II.getError();
-        eI !== hI.l.NO_ERROR && gI.gl < YI.e && (gI.gl++, CI(`GL error 0x${eI.toString(16)} after program ${(0,hI._)(aI)}'s first terrain draw (${LI})`))
+          const lV = VV.getParameter(YV.j.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(GV=kV[FV])&&void 0!==GV?GV:`0x${FV.toString(16)}`} clear ${lV}${516===FV||518===FV?" (reverse-Z)":""}, samples ${String(VV.getParameter(YV.j.SAMPLES))}, ${iV}`
+        }(VV)));
+        const FV = VV.getError();
+        FV !== YV.j.NO_ERROR && NV.gl < PV.c && (NV.gl++, tV(`GL error 0x${FV.toString(16)} after program ${(0,YV.W)(lV)}'s first terrain draw (${GV})`))
       }
-      const uI = hI.Q.pendingCheck;
-      null !== uI && (uI.terrainDraws++, uI.draws.length < YI.i && UI(II, XI, aI, LI, SI, fI))
+      const dV = YV.K.pendingCheck;
+      null !== dV && (dV.terrainDraws++, dV.draws.length < PV.g && TV(VV, iV, lV, GV, KV, yV))
     }
-    let fL = !1;
-    const GL = new WeakSet;
-    var uL = eI(6790),
-      yL = eI(7481);
-    const TL = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let HL = !1;
-    const vL = new WeakSet,
-      cL = new WeakMap,
-      JL = new WeakMap,
-      BL = {
+    let yG = !1;
+    const IG = new WeakSet;
+    var dG = FV(6982),
+      XG = FV(7674);
+    const MG = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let LG = !1;
+    const jG = new WeakSet,
+      RG = new WeakMap,
+      eG = new WeakMap,
+      gG = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let hL = 0,
-      pL = !1,
-      zL = null,
-      dL = {
+    let YG = 0,
+      wG = !1,
+      oG = null,
+      OG = {
         draws: 0,
         faces: 0
       };
 
-    function CL(II) {
-      const LI = globalThis[II];
-      return null === LI || void 0 === LI ? void 0 : LI.prototype
+    function tG(VV) {
+      const GV = globalThis[VV];
+      return null === GV || void 0 === GV ? void 0 : GV.prototype
     }
 
-    function wL(II) {
-      return II && "function" === typeof II[Symbol.iterator] ? [...II].sort().join(" ") : ""
+    function qG(VV) {
+      return VV && "function" === typeof VV[Symbol.iterator] ? [...VV].sort().join(" ") : ""
     }
 
-    function mL(II, LI) {
-      const eI = null !== II && void 0 !== II ? II : {},
-        AI = null !== LI && void 0 !== LI ? LI : Object.keys(Object.getPrototypeOf(eI)).concat(Object.keys(eI));
-      return [...new Set(AI)].filter((II => "number" === typeof eI[II])).map((II => `${II} ${String(eI[II])}`)).join(", ")
+    function AG(VV, GV) {
+      const FV = null !== VV && void 0 !== VV ? VV : {},
+        kV = null !== GV && void 0 !== GV ? GV : Object.keys(Object.getPrototypeOf(FV)).concat(Object.keys(FV));
+      return [...new Set(kV)].filter((VV => "number" === typeof FV[VV])).map((VV => `${VV} ${String(FV[VV])}`)).join(", ")
     }
 
-    function UL(II, LI) {
-      var eI;
-      const AI = null !== (eI = LI.vertex) && void 0 !== eI ? eI : {};
-      if (AI.module && vL.has(AI.module)) {
-        var XI;
-        const eI = String(null !== (XI = AI.entryPoint) && void 0 !== XI ? XI : "");
-        if (eI.startsWith("vs_packed") && cL.set(II, eI), !pL) {
-          var aI, KI, SI, fI, GI;
-          pL = !0;
-          const II = null !== (aI = LI.depthStencil) && void 0 !== aI ? aI : {},
-            AI = null !== (KI = LI.multisample) && void 0 !== KI ? KI : {},
-            XI = String(null !== (SI = II.depthCompare) && void 0 !== SI ? SI : "");
-          CI(`WebGPU terrain pipeline ${eI}: depth ${String(null!==(fI=II.format)&&void 0!==fI?fI:"none")} ${XI}${XI.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(GI=AI.count)&&void 0!==GI?GI:1)}`)
+    function TG(VV, GV) {
+      var FV;
+      const kV = null !== (FV = GV.vertex) && void 0 !== FV ? FV : {};
+      if (kV.module && jG.has(kV.module)) {
+        var iV;
+        const FV = String(null !== (iV = kV.entryPoint) && void 0 !== iV ? iV : "");
+        if (FV.startsWith("vs_packed") && RG.set(VV, FV), !wG) {
+          var lV, fV, KV, yV, IV;
+          wG = !0;
+          const VV = null !== (lV = GV.depthStencil) && void 0 !== lV ? lV : {},
+            kV = null !== (fV = GV.multisample) && void 0 !== fV ? fV : {},
+            iV = String(null !== (KV = VV.depthCompare) && void 0 !== KV ? KV : "");
+          tV(`WebGPU terrain pipeline ${FV}: depth ${String(null!==(yV=VV.format)&&void 0!==yV?yV:"none")} ${iV}${iV.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(IV=kV.count)&&void 0!==IV?IV:1)}`)
         }
       }
     }
 
-    function sL(II) {
-      (0, YI.p)(II, "setPipeline", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        return JL.set(this, eI[0]), (0, YI.m)(II, this, eI)
+    function cG(VV) {
+      (0, PV.k)(VV, "setPipeline", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        return eG.set(this, FV[0]), (0, PV.h)(VV, this, FV)
       }));
-      for (const LI of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, YI.p)(II, LI, (II => function() {
-        const eI = JL.get(this),
-          AI = eI ? cL.get(eI) : void 0;
-        for (var XI = arguments.length, aI = new Array(XI), KI = 0; KI < XI; KI++) aI[KI] = arguments[KI];
-        return void 0 !== AI && WL(LI, AI, aI), (0, YI.m)(II, this, aI)
+      for (const GV of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, PV.k)(VV, GV, (VV => function() {
+        const FV = eG.get(this),
+          kV = FV ? RG.get(FV) : void 0;
+        for (var iV = arguments.length, lV = new Array(iV), fV = 0; fV < iV; fV++) lV[fV] = arguments[fV];
+        return void 0 !== kV && pG(GV, kV, lV), (0, PV.h)(VV, this, lV)
       }))
     }
 
-    function WL(II, LI, eI) {
-      var AI;
-      (dL.draws++, "draw" === II || "drawIndexed" === II) && (dL.faces += eI[0] * (null !== (AI = eI[1]) && void 0 !== AI ? AI : 1) / 6);
-      if (null !== zL && zL.length < YI.i) {
-        const AI = ("draw" === II ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === II ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((LI, AI) => {
-          const XI = II.endsWith("Indirect") ? eI[1] : eI[AI];
-          return `${LI} ${String(null!==XI&&void 0!==XI?XI:"instances"===LI?1:0)}`
+    function pG(VV, GV, FV) {
+      var kV;
+      (OG.draws++, "draw" === VV || "drawIndexed" === VV) && (OG.faces += FV[0] * (null !== (kV = FV[1]) && void 0 !== kV ? kV : 1) / 6);
+      if (null !== oG && oG.length < PV.g) {
+        const kV = ("draw" === VV ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === VV ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((GV, kV) => {
+          const iV = VV.endsWith("Indirect") ? FV[1] : FV[kV];
+          return `${GV} ${String(null!==iV&&void 0!==iV?iV:"instances"===GV?1:0)}`
         }));
-        zL.push(`  ${LI} ${II} ${AI.join(" ")}`)
+        oG.push(`  ${GV} ${VV} ${kV.join(" ")}`)
       }
     }
 
-    function FL() {
-      if (HL || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      HL = !0, (0, YI.p)(CL("GPU"), "requestAdapter", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        return (0, YI.m)(II, this, eI).then((II => {
-          var LI;
-          II ? function(II) {
-            var LI;
-            const eI = null !== (LI = II.info) && void 0 !== LI ? LI : {};
-            CI(`WebGPU adapter ${["vendor","architecture","device","description"].map((II=>{var LI;return`${II} "${String(null!==(LI=eI[II])&&void 0!==LI?LI:"")}"`})).join(" ")}${II.isFallbackAdapter?" (fallback)":""}`), CI(`WebGPU adapter features ${wL(II.features)}`), CI(`WebGPU adapter limits ${mL(II.limits,TL)}`), wI(`WebGPU adapter all limits ${mL(II.limits,null)}`)
-          }(II) : CI(`WebGPU requestAdapter(${JSON.stringify(null!==(LI=eI[0])&&void 0!==LI?LI:{})}) gave none`);
-          return II
+    function aG() {
+      if (LG || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      LG = !0, (0, PV.k)(tG("GPU"), "requestAdapter", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        return (0, PV.h)(VV, this, FV).then((VV => {
+          var GV;
+          VV ? function(VV) {
+            var GV;
+            const FV = null !== (GV = VV.info) && void 0 !== GV ? GV : {};
+            tV(`WebGPU adapter ${["vendor","architecture","device","description"].map((VV=>{var GV;return`${VV} "${String(null!==(GV=FV[VV])&&void 0!==GV?GV:"")}"`})).join(" ")}${VV.isFallbackAdapter?" (fallback)":""}`), tV(`WebGPU adapter features ${qG(VV.features)}`), tV(`WebGPU adapter limits ${AG(VV.limits,MG)}`), qV(`WebGPU adapter all limits ${AG(VV.limits,null)}`)
+          }(VV) : tV(`WebGPU requestAdapter(${JSON.stringify(null!==(GV=FV[0])&&void 0!==GV?GV:{})}) gave none`);
+          return VV
         }))
-      })), (0, YI.p)(CL("GPUAdapter"), "requestDevice", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        return (0, YI.m)(II, this, eI).then((II => (function(II) {
-          CI(`WebGPU device features ${wL(II.features)}`), CI(`WebGPU device limits ${mL(II.limits,TL)}`), II.addEventListener("uncapturederror", (II => {
-            if (BL.uncaptured < YI.e) {
-              var LI, eI, AI;
-              BL.uncaptured++;
-              const XI = II.error;
-              CI(`WebGPU uncaptured ${null!==(LI=null===XI||void 0===XI||null===(eI=XI.constructor)||void 0===eI?void 0:eI.name)&&void 0!==LI?LI:"error"}: ${mI(String(null!==(AI=null===XI||void 0===XI?void 0:XI.message)&&void 0!==AI?AI:""),600)}`)
+      })), (0, PV.k)(tG("GPUAdapter"), "requestDevice", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        return (0, PV.h)(VV, this, FV).then((VV => (function(VV) {
+          tV(`WebGPU device features ${qG(VV.features)}`), tV(`WebGPU device limits ${AG(VV.limits,MG)}`), VV.addEventListener("uncapturederror", (VV => {
+            if (gG.uncaptured < PV.c) {
+              var GV, FV, kV;
+              gG.uncaptured++;
+              const iV = VV.error;
+              tV(`WebGPU uncaptured ${null!==(GV=null===iV||void 0===iV||null===(FV=iV.constructor)||void 0===FV?void 0:FV.name)&&void 0!==GV?GV:"error"}: ${AV(String(null!==(kV=null===iV||void 0===iV?void 0:iV.message)&&void 0!==kV?kV:""),600)}`)
             }
           }));
-          const LI = II.lost;
-          null === LI || void 0 === LI || LI.then((II => {
-            var LI;
-            CI(`WebGPU device lost (${String(II.reason)}): ${mI(String(null!==(LI=II.message)&&void 0!==LI?LI:""),600)}`)
+          const GV = VV.lost;
+          null === GV || void 0 === GV || GV.then((VV => {
+            var GV;
+            tV(`WebGPU device lost (${String(VV.reason)}): ${AV(String(null!==(GV=VV.message)&&void 0!==GV?GV:""),600)}`)
           }))
-        }(II), II)), (II => {
-          throw CI(`WebGPU requestDevice failed: ${String(II)}`), II
+        }(VV), VV)), (VV => {
+          throw tV(`WebGPU requestDevice failed: ${String(VV)}`), VV
         }))
       }));
-      const II = CL("GPUDevice");
-      (0, YI.p)(II, "createShaderModule", (II => function() {
-        for (var LI, eI, AI = arguments.length, XI = new Array(AI), aI = 0; aI < AI; aI++) XI[aI] = arguments[aI];
-        const KI = (0, YI.m)(II, this, XI);
-        return function(II, LI) {
-          const eI = LI.includes("decodeQuad");
-          eI && vL.add(II);
-          const AI = II.getCompilationInfo;
-          null === AI || void 0 === AI || AI.call(II).then((II => {
-            if (0 === II.messages.length && !eI) return;
-            const LI = {};
-            for (const eI of II.messages) {
-              var AI;
-              LI[String(eI.type)] = (null !== (AI = LI[String(eI.type)]) && void 0 !== AI ? AI : 0) + 1
+      const VV = tG("GPUDevice");
+      (0, PV.k)(VV, "createShaderModule", (VV => function() {
+        for (var GV, FV, kV = arguments.length, iV = new Array(kV), lV = 0; lV < kV; lV++) iV[lV] = arguments[lV];
+        const fV = (0, PV.h)(VV, this, iV);
+        return function(VV, GV) {
+          const FV = GV.includes("decodeQuad");
+          FV && jG.add(VV);
+          const kV = VV.getCompilationInfo;
+          null === kV || void 0 === kV || kV.call(VV).then((VV => {
+            if (0 === VV.messages.length && !FV) return;
+            const GV = {};
+            for (const FV of VV.messages) {
+              var kV;
+              GV[String(FV.type)] = (null !== (kV = GV[String(FV.type)]) && void 0 !== kV ? kV : 0) + 1
             }
-            const XI = II.messages.map((II => `${String(II.type)} ${String(II.lineNum)}:${String(II.linePos)} ${String(II.message)}`)).join("\n");
-            BL.compile < YI.e && (BL.compile++, CI(`WebGPU ${eI?"terrain ":""}shader module compiled: ${JSON.stringify(LI)}${XI?` first: ${mI(XI.split("\n")[0],300)}`:""}`)), XI && wI(`WebGPU shader module messages:\n${mI(XI)}`)
+            const iV = VV.messages.map((VV => `${String(VV.type)} ${String(VV.lineNum)}:${String(VV.linePos)} ${String(VV.message)}`)).join("\n");
+            gG.compile < PV.c && (gG.compile++, tV(`WebGPU ${FV?"terrain ":""}shader module compiled: ${JSON.stringify(GV)}${iV?` first: ${AV(iV.split("\n")[0],300)}`:""}`)), iV && qV(`WebGPU shader module messages:\n${AV(iV)}`)
           }))
-        }(KI, String(null !== (LI = (null !== (eI = XI[0]) && void 0 !== eI ? eI : {}).code) && void 0 !== LI ? LI : "")), KI
-      })), (0, YI.p)(II, "createRenderPipeline", (II => function() {
-        for (var LI, eI = arguments.length, AI = new Array(eI), XI = 0; XI < eI; XI++) AI[XI] = arguments[XI];
-        const aI = (0, YI.m)(II, this, AI);
-        return UL(aI, null !== (LI = AI[0]) && void 0 !== LI ? LI : {}), aI
-      })), (0, YI.p)(II, "createRenderPipelineAsync", (II => function() {
-        for (var LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
-        return (0, YI.m)(II, this, eI).then((II => {
-          var LI;
-          return UL(II, null !== (LI = eI[0]) && void 0 !== LI ? LI : {}), II
-        }), (II => {
-          var LI;
-          throw function(II, LI) {
-            var eI, AI, XI;
-            if (BL.rejected >= YI.e) return;
-            BL.rejected++;
+        }(fV, String(null !== (GV = (null !== (FV = iV[0]) && void 0 !== FV ? FV : {}).code) && void 0 !== GV ? GV : "")), fV
+      })), (0, PV.k)(VV, "createRenderPipeline", (VV => function() {
+        for (var GV, FV = arguments.length, kV = new Array(FV), iV = 0; iV < FV; iV++) kV[iV] = arguments[iV];
+        const lV = (0, PV.h)(VV, this, kV);
+        return TG(lV, null !== (GV = kV[0]) && void 0 !== GV ? GV : {}), lV
+      })), (0, PV.k)(VV, "createRenderPipelineAsync", (VV => function() {
+        for (var GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        return (0, PV.h)(VV, this, FV).then((VV => {
+          var GV;
+          return TG(VV, null !== (GV = FV[0]) && void 0 !== GV ? GV : {}), VV
+        }), (VV => {
+          var GV;
+          throw function(VV, GV) {
+            var FV, kV, iV;
+            if (gG.rejected >= PV.c) return;
+            gG.rejected++;
             const {
-              reason: aI,
-              message: KI
-            } = null !== LI && void 0 !== LI ? LI : {}, SI = String(null !== (eI = (null !== (AI = II.vertex) && void 0 !== AI ? AI : {}).entryPoint) && void 0 !== eI ? eI : "");
-            CI(`WebGPU pipeline "${String(null!==(XI=II.label)&&void 0!==XI?XI:"")}" ${SI} rejected (${String(null!==aI&&void 0!==aI?aI:"no reason")}): ${mI(String(null!==KI&&void 0!==KI?KI:LI),600)}`)
-          }(null !== (LI = eI[0]) && void 0 !== LI ? LI : {}, II), II
+              reason: lV,
+              message: fV
+            } = null !== GV && void 0 !== GV ? GV : {}, KV = String(null !== (FV = (null !== (kV = VV.vertex) && void 0 !== kV ? kV : {}).entryPoint) && void 0 !== FV ? FV : "");
+            tV(`WebGPU pipeline "${String(null!==(iV=VV.label)&&void 0!==iV?iV:"")}" ${KV} rejected (${String(null!==lV&&void 0!==lV?lV:"no reason")}): ${AV(String(null!==fV&&void 0!==fV?fV:GV),600)}`)
+          }(null !== (GV = FV[0]) && void 0 !== GV ? GV : {}, VV), VV
         }))
-      })), (0, YI.p)(CL("GPUCanvasContext"), "configure", (II => function() {
-        for (var LI, eI = arguments.length, AI = new Array(eI), XI = 0; XI < eI; XI++) AI[XI] = arguments[XI];
-        const aI = null !== (LI = AI[0]) && void 0 !== LI ? LI : {};
-        var KI, SI;
-        hL++ < 3 && CI(`WebGPU canvas ${String(aI.format)} ${String(null!==(KI=aI.colorSpace)&&void 0!==KI?KI:"srgb")} alpha ${String(null!==(SI=aI.alphaMode)&&void 0!==SI?SI:"opaque")}`);
-        return (0, YI.m)(II, this, AI)
-      })), sL(CL("GPURenderPassEncoder")), sL(CL("GPURenderBundleEncoder"))
+      })), (0, PV.k)(tG("GPUCanvasContext"), "configure", (VV => function() {
+        for (var GV, FV = arguments.length, kV = new Array(FV), iV = 0; iV < FV; iV++) kV[iV] = arguments[iV];
+        const lV = null !== (GV = kV[0]) && void 0 !== GV ? GV : {};
+        var fV, KV;
+        YG++ < 3 && tV(`WebGPU canvas ${String(lV.format)} ${String(null!==(fV=lV.colorSpace)&&void 0!==fV?fV:"srgb")} alpha ${String(null!==(KV=lV.alphaMode)&&void 0!==KV?KV:"opaque")}`);
+        return (0, PV.h)(VV, this, kV)
+      })), cG(tG("GPURenderPassEncoder")), cG(tG("GPURenderBundleEncoder"))
     }
-    const lL = 1e4,
-      nL = 6e4,
-      DL = 5e3,
-      OL = 3e3,
-      ML = 100;
-    let NL = null,
-      ZL = !1,
-      jL = {
-        ...uL.c
+    const BG = 1e4,
+      mG = 6e4,
+      DG = 5e3,
+      CG = 3e3,
+      UG = 100;
+    let JG = null,
+      EG = !1,
+      uG = {
+        ...dG.e
       },
-      QL = !1,
-      iL = null,
-      VL = 0,
-      EL = () => {};
-    const xL = new Promise((II => {
-      EL = II
+      rG = !1,
+      ZG = null,
+      WG = 0,
+      vG = () => {};
+    const SG = new Promise((VV => {
+      vG = VV
     }));
 
-    function YL() {
-      var II;
-      ZL || (ZL = !0, jL = Object.assign(window.bloxdRenderDebug ??= {
-        ...uL.c
+    function PG() {
+      var VV;
+      EG || (EG = !0, uG = Object.assign(window.bloxdRenderDebug ??= {
+        ...dG.e
       }, {
-        faceCull: "0" === (0, aI.o)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (II = (0, aI.o)("adrenoProbe")) && void 0 !== II ? II : ""
-      }), CI("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), rI || "undefined" === typeof window || (rI = !0, "undefined" !== typeof WebGL2RenderingContext && AL(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && AL(WebGLRenderingContext.prototype, !1)), FL(), (0, aI.e)("renderProbe", (() => {
-        PL("console")
-      })), tL(), setInterval(kL, DL))
+        faceCull: "0" === (0, lV.n)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (VV = (0, lV.n)("adrenoProbe")) && void 0 !== VV ? VV : ""
+      }), tV("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), HV || "undefined" === typeof window || (HV = !0, "undefined" !== typeof WebGL2RenderingContext && kG(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && kG(WebGLRenderingContext.prototype, !1)), aG(), (0, lV.b)("renderProbe", (() => {
+        zG("console")
+      })), sG(), setInterval(hG, DG))
     }
 
-    function rL(II) {
-      var LI, eI;
-      YL(), NL = null !== (LI = null === II || void 0 === II ? void 0 : II.backend) && void 0 !== LI ? LI : null;
-      const AI = `, renderer param ${null!==(eI=(0,aI.o)("renderer"))&&void 0!==eI?eI:"none"}, faceCull ${"0"===jL.faceCull?"off (whole parts)":"on"}, adrenoProbe ${jL.adrenoProbe||"none"}`;
-      CI(`${(0,yL.b)(II)}${null===II?"":AI}`)
+    function HG(VV) {
+      var GV, FV;
+      PG(), JG = null !== (GV = null === VV || void 0 === VV ? void 0 : VV.backend) && void 0 !== GV ? GV : null;
+      const kV = `, renderer param ${null!==(FV=(0,lV.n)("renderer"))&&void 0!==FV?FV:"none"}, faceCull ${"0"===uG.faceCull?"off (whole parts)":"on"}, adrenoProbe ${uG.adrenoProbe||"none"}`;
+      tV(`${(0,XG.d)(VV)}${null===VV?"":kV}`)
     }
 
-    function RL() {
-      const II = performance.now(),
-        LI = qL(xL, lL, nL).then((LI => PL(`${Math.round((performance.now()-II)/1e3)} s after playable${LI?"":", no terrain drawn yet"}`)));
-      (0, XI.c)(CI, (async () => {
-        await LI, await iL
+    function nG() {
+      const VV = performance.now(),
+        GV = xG(SG, BG, mG).then((GV => zG(`${Math.round((performance.now()-VV)/1e3)} s after playable${GV?"":", no terrain drawn yet"}`)));
+      (0, iV.e)(tV, (async () => {
+        await GV, await ZG
       }))
     }
-    async function qL(II, LI, eI) {
-      const XI = (0, AI.e)(eI).then((() => !1));
-      return await (0, AI.e)(LI), Promise.race([II.then((() => !0)), XI])
+    async function xG(VV, GV, FV) {
+      const iV = (0, kV.d)(FV).then((() => !1));
+      return await (0, kV.d)(GV), Promise.race([VV.then((() => !0)), iV])
     }
 
-    function tL() {
+    function sG() {
       requestAnimationFrame((() => {
-        VL++, tL()
+        WG++, sG()
       }))
     }
 
-    function gL() {
-      var II, LI, eI;
-      if (QL) return;
-      (QL = !0, CI(`renderer caps ${null!==(II=jL.caps)&&void 0!==II?II:"(not noted)"}; terrain fetch ${null!==(LI=jL.fetch)&&void 0!==LI?LI:"(not noted)"}`), jL.adrenoProbe) && CI(`adrenoProbe ${jL.adrenoProbe} asked; in force (storage fetch only): ${null!==(eI=jL.probe)&&void 0!==eI?eI:"(not noted)"}`);
-      const AI = hI.Q.context;
-      if (AI) {
-        for (const II of function(II) {
-            var LI;
-            const eI = [],
-              AI = II.getExtension("WEBGL_debug_renderer_info"),
-              XI = AI ? II.getParameter(AI.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              aI = AI ? II.getParameter(AI.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            eI.push(`GL ${String(II.getParameter(II.VERSION))} | ${String(II.getParameter(II.SHADING_LANGUAGE_VERSION))} | ${String(II.getParameter(II.VENDOR))} / ${String(II.getParameter(II.RENDERER))}`), eI.push(`GL unmasked ${XI} / ${aI}`);
-            const KI = [
-              ["MAX_TEXTURE_SIZE", II.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", II.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", II.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", II.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", II.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", II.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", II.MAX_RENDERBUFFER_SIZE]
+    function NG() {
+      var VV, GV, FV;
+      if (rG) return;
+      (rG = !0, tV(`renderer caps ${null!==(VV=uG.caps)&&void 0!==VV?VV:"(not noted)"}; terrain fetch ${null!==(GV=uG.fetch)&&void 0!==GV?GV:"(not noted)"}`), uG.adrenoProbe) && tV(`adrenoProbe ${uG.adrenoProbe} asked; in force (storage fetch only): ${null!==(FV=uG.probe)&&void 0!==FV?FV:"(not noted)"}`);
+      const kV = YV.K.context;
+      if (kV) {
+        for (const VV of function(VV) {
+            var GV;
+            const FV = [],
+              kV = VV.getExtension("WEBGL_debug_renderer_info"),
+              iV = kV ? VV.getParameter(kV.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              lV = kV ? VV.getParameter(kV.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            FV.push(`GL ${String(VV.getParameter(VV.VERSION))} | ${String(VV.getParameter(VV.SHADING_LANGUAGE_VERSION))} | ${String(VV.getParameter(VV.VENDOR))} / ${String(VV.getParameter(VV.RENDERER))}`), FV.push(`GL unmasked ${iV} / ${lV}`);
+            const fV = [
+              ["MAX_TEXTURE_SIZE", VV.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", VV.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", VV.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", VV.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", VV.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", VV.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", VV.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in II && KI.push(["MAX_UNIFORM_BLOCK_SIZE", II.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", II.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", II.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", II.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), eI.push(`GL limits ${KI.map((LI=>{let[eI,AI]=LI;return`${eI} ${String(II.getParameter(AI))}`})).join(", ")}`);
-            const SI = (LI, eI) => {
-              const AI = II.getShaderPrecisionFormat(LI, II.HIGH_FLOAT),
-                XI = II.getShaderPrecisionFormat(LI, II.HIGH_INT);
-              return `${eI} highp float ${AI?`${AI.rangeMin}/${AI.rangeMax}/${AI.precision}`:"?"} int ${XI?`${XI.rangeMin}/${XI.rangeMax}/${XI.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in VV && fV.push(["MAX_UNIFORM_BLOCK_SIZE", VV.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", VV.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", VV.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", VV.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), FV.push(`GL limits ${fV.map((GV=>{let[FV,kV]=GV;return`${FV} ${String(VV.getParameter(kV))}`})).join(", ")}`);
+            const KV = (GV, FV) => {
+              const kV = VV.getShaderPrecisionFormat(GV, VV.HIGH_FLOAT),
+                iV = VV.getShaderPrecisionFormat(GV, VV.HIGH_INT);
+              return `${FV} highp float ${kV?`${kV.rangeMin}/${kV.rangeMax}/${kV.precision}`:"?"} int ${iV?`${iV.rangeMin}/${iV.rangeMax}/${iV.precision}`:"?"}`
             };
-            eI.push(`GL precision ${SI(II.VERTEX_SHADER,"VS")}, ${SI(II.FRAGMENT_SHADER,"FS")}`);
-            const fI = II.getContextAttributes();
-            return eI.push(`GL context ${JSON.stringify(fI)} drawingBuffer ${II.drawingBufferWidth}x${II.drawingBufferHeight}${"drawingBufferFormat"in II?` format 0x${Number(II.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in II?` ${String(II.drawingBufferColorSpace)}`:""}`), eI.push(`GL extensions ${(null!==(LI=II.getSupportedExtensions())&&void 0!==LI?LI:[]).join(" ")}`), eI
-          }(AI)) CI(II);
+            FV.push(`GL precision ${KV(VV.VERTEX_SHADER,"VS")}, ${KV(VV.FRAGMENT_SHADER,"FS")}`);
+            const yV = VV.getContextAttributes();
+            return FV.push(`GL context ${JSON.stringify(yV)} drawingBuffer ${VV.drawingBufferWidth}x${VV.drawingBufferHeight}${"drawingBufferFormat"in VV?` format 0x${Number(VV.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in VV?` ${String(VV.drawingBufferColorSpace)}`:""}`), FV.push(`GL extensions ${(null!==(GV=VV.getSupportedExtensions())&&void 0!==GV?GV:[]).join(" ")}`), FV
+          }(kV)) tV(VV);
         ! function() {
-          if (!hI.Q.context) return;
-          let II = 0,
-            LI = 0;
-          for (const [eI, AI] of hI.V) !AI.gl.isContextLost() && AI.gl.isProgram(eI) && (LI++, KL(AI.gl, eI, AI), null !== AI.terrain && II++);
-          CI(`programs: ${LI} live of ${hI.V.length} linked, ${II} packed terrain; CPU page copies ${Math.round(hI.Q.shadowBytes/1048576)} MiB (${hI.Q.uncopied} over budget)`)
+          if (!YV.K.context) return;
+          let VV = 0,
+            GV = 0;
+          for (const [FV, kV] of YV.R) !kV.gl.isContextLost() && kV.gl.isProgram(FV) && (GV++, fG(kV.gl, FV, kV), null !== kV.terrain && VV++);
+          tV(`programs: ${GV} live of ${YV.R.length} linked, ${VV} packed terrain; CPU page copies ${Math.round(YV.K.shadowBytes/1048576)} MiB (${YV.K.uncopied} over budget)`)
         }()
       }
     }
 
-    function PL(II) {
-      return iL ??= async function(II) {
-        gL(), "webgpu" === NL ? (bL(), "1" === jL.slotCheck && CI("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), jL.slotCheck = "1", await
-          function(II) {
-            if (null !== zL) return Promise.resolve();
-            const LI = [];
-            return zL = LI, new Promise((eI => {
+    function zG(VV) {
+      return ZG ??= async function(VV) {
+        NG(), "webgpu" === JG ? (bG(), "1" === uG.slotCheck && tV("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), uG.slotCheck = "1", await
+          function(VV) {
+            if (null !== oG) return Promise.resolve();
+            const GV = [];
+            return oG = GV, new Promise((FV => {
               setTimeout((() => {
-                zL = null, CI(`WebGPU draw ranges (${II}): ${LI.length} terrain draws recorded in a second (first ${YI.i}; bundles replay without new ones)`);
-                for (const II of LI) CI(II);
-                eI()
+                oG = null, tV(`WebGPU draw ranges (${VV}): ${GV.length} terrain draws recorded in a second (first ${PV.g}; bundles replay without new ones)`);
+                for (const VV of GV) tV(VV);
+                FV()
               }), 1e3)
             }))
-          }(II), await async function() {
-            if (await (0, uL.h)(jL, "slotCheck", ["1"], OL, ML), "1" === jL.slotCheck) return void CI(`slot check: no answer in ${OL} ms (only the storage fetch has one; a later answer logs on its own)`);
-            bL()
-          }()) : await xI(II);
-        CI(`check (${II}) done: bloxdDebug.save() downloads it all`)
-      }(II).catch((LI => {
-        CI(`check (${II}) failed: ${String(LI)}`)
+          }(VV), await async function() {
+            if (await (0, dG.j)(uG, "slotCheck", ["1"], CG, UG), "1" === uG.slotCheck) return void tV(`slot check: no answer in ${CG} ms (only the storage fetch has one; a later answer logs on its own)`);
+            bG()
+          }()) : await SV(VV);
+        tV(`check (${VV}) done: bloxdDebug.save() downloads it all`)
+      }(VV).catch((GV => {
+        tV(`check (${VV}) failed: ${String(GV)}`)
       })).finally((() => {
-        iL = null
-      })), iL
+        ZG = null
+      })), ZG
     }
 
-    function bL() {
-      void 0 !== jL.slotCheck && "1" !== jL.slotCheck && (CI(jL.slotCheck), delete jL.slotCheck)
+    function bG() {
+      void 0 !== uG.slotCheck && "1" !== uG.slotCheck && (tV(uG.slotCheck), delete uG.slotCheck)
     }
 
-    function kL() {
-      const II = II => VL ? (II / VL).toFixed(1) : "0",
-        LI = function() {
-          const II = dL;
-          return dL = {
+    function hG() {
+      const VV = VV => WG ? (VV / WG).toFixed(1) : "0",
+        GV = function() {
+          const VV = OG;
+          return OG = {
             draws: 0,
             faces: 0
-          }, II
+          }, VV
         }(),
-        eI = function() {
-          const II = PI;
-          return PI = {
+        FV = function() {
+          const VV = zV;
+          return zV = {
             inst: {
               draws: 0,
               faces: 0
@@ -1304,44 +1304,44 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, II
+          }, VV
         }(),
-        AI = function() {
-          const II = bI;
-          return bI = {
+        kV = function() {
+          const VV = bV;
+          return bV = {
             buffer: 0,
             texture: 0
-          }, II
+          }, VV
         }();
-      bL(), ("webgpu" === NL ? LI.draws : eI.inst.draws + eI.tex.draws) > 0 && EL();
-      const XI = "webgpu" === NL ? [`terrain ${II(LI.draws)} draws ${II(LI.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((II => eI[II].draws > 0)).map((LI => `${LI} ${II(eI[LI].draws)} draws ${II(eI[LI].faces)} faces a frame`));
-      CI(`${VL} frames: ${XI.join(", ")||"no draws"}; uploaded ${Math.round(AI.buffer/1024)} KiB to buffers, ${Math.round(AI.texture/1024)} KiB to data textures`), VL = 0
+      bG(), ("webgpu" === JG ? GV.draws : FV.inst.draws + FV.tex.draws) > 0 && vG();
+      const iV = "webgpu" === JG ? [`terrain ${VV(GV.draws)} draws ${VV(GV.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((VV => FV[VV].draws > 0)).map((GV => `${GV} ${VV(FV[GV].draws)} draws ${VV(FV[GV].faces)} faces a frame`));
+      tV(`${WG} frames: ${iV.join(", ")||"no draws"}; uploaded ${Math.round(kV.buffer/1024)} KiB to buffers, ${Math.round(kV.texture/1024)} KiB to data textures`), WG = 0
     }
   },
-  7465: (II, LI, eI) => {
-    eI.d(LI, {
-      C: () => HI,
-      G: () => JI,
-      H: () => KI,
-      L: () => vI,
-      N: () => zI,
-      Q: () => dI,
-      S: () => mI,
-      V: () => hI,
-      W: () => aI,
-      _: () => BI,
-      b: () => fI,
-      cb: () => pI,
-      e: () => GI,
-      h: () => uI,
-      l: () => AI,
-      o: () => cI,
-      p: () => SI,
-      r: () => yI,
-      u: () => TI,
-      y: () => XI
+  7660: (VV, GV, FV) => {
+    FV.d(GV, {
+      C: () => eV,
+      D: () => fV,
+      H: () => jV,
+      I: () => oV,
+      K: () => OV,
+      N: () => AV,
+      R: () => YV,
+      V: () => lV,
+      W: () => gV,
+      Z: () => wV,
+      d: () => yV,
+      h: () => IV,
+      i: () => dV,
+      j: () => kV,
+      l: () => RV,
+      n: () => KV,
+      q: () => XV,
+      t: () => MV,
+      w: () => iV,
+      z: () => LV
     });
-    const AI = {
+    const kV = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -1421,82 +1421,82 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      XI = "_vs2fs_location0";
+      iV = "_vs2fs_location0";
 
-    function aI(II) {
-      return II.replace(`\nvec3 ${XI} = vec3(0);\n`, `\nout vec3 ${XI};\n`)
+    function lV(VV) {
+      return VV.replace(`\nvec3 ${iV} = vec3(0);\n`, `\nout vec3 ${iV};\n`)
     }
-    const KI = 0,
-      SI = 4,
-      fI = 6,
-      GI = [0, 1, 2, 0, 2, 3],
-      uI = 2048,
-      yI = 4,
-      TI = 256,
-      HI = 64,
-      vI = 268435456,
-      cI = 65536,
-      JI = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const fV = 0,
+      KV = 4,
+      yV = 6,
+      IV = [0, 1, 2, 0, 2, 3],
+      dV = 2048,
+      XV = 4,
+      MV = 256,
+      LV = 64,
+      jV = 268435456,
+      RV = 65536,
+      eV = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function BI(II) {
-      return null === II.name ? `#${II.id}` : `#${II.id} ${II.name}`
+    function gV(VV) {
+      return null === VV.name ? `#${VV.id}` : `#${VV.id} ${VV.name}`
     }
-    const hI = [],
-      pI = new WeakMap,
-      zI = new WeakMap,
-      dI = {
+    const YV = [],
+      wV = new WeakMap,
+      oV = new WeakMap,
+      OV = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let CI = 1;
-    const wI = new WeakMap;
+    let tV = 1;
+    const qV = new WeakMap;
 
-    function mI(II) {
-      if (null === II) return 0;
-      let LI = wI.get(II);
-      return void 0 === LI && (LI = CI++, wI.set(II, LI)), LI
+    function AV(VV) {
+      if (null === VV) return 0;
+      let GV = qV.get(VV);
+      return void 0 === GV && (GV = tV++, qV.set(VV, GV)), GV
     }
   },
-  7472: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => XI,
-      i: () => aI,
-      m: () => KI,
-      p: () => SI
+  7668: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => iV,
+      g: () => lV,
+      h: () => fV,
+      k: () => KV
     });
-    var AI = eI(7475);
-    const XI = 20,
-      aI = 24,
-      KI = Reflect.apply;
+    var kV = FV(7670);
+    const iV = 20,
+      lV = 24,
+      fV = Reflect.apply;
 
-    function SI(II, LI, eI) {
-      if (!II) return;
-      const XI = II[LI];
-      if ("function" === typeof XI) {
-        const aI = eI(XI);
-        II[LI] = aI, (0, AI.k)(aI, XI)
+    function KV(VV, GV, FV) {
+      if (!VV) return;
+      const iV = VV[GV];
+      if ("function" === typeof iV) {
+        const lV = FV(iV);
+        VV[GV] = lV, (0, kV.h)(lV, iV)
       }
     }
   },
-  7481: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => XI
+  7674: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV
     });
-    var AI = eI(5786);
+    var kV = FV(5926);
 
-    function XI(II) {
-      var LI;
-      let eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, AI.g)();
-      if (null === II) return "backend: none picked (no renderer build)";
-      const XI = II.adapter ? `${II.adapter.vendor}/${II.adapter.architecture}` : "none",
-        aI = null !== (LI = II.featureLevel) && void 0 !== LI ? LI : II.adapter ? "core" : "none",
-        KI = null === eI ? "" : `, android_compat_webgpu_v1 ${eI}`;
-      return `backend ${II.backend}: reason ${II.reason}, source ${II.source}, adapter ${XI}, featureLevel ${aI}${KI}`
+    function iV(VV) {
+      var GV;
+      let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, kV.e)();
+      if (null === VV) return "backend: none picked (no renderer build)";
+      const iV = VV.adapter ? `${VV.adapter.vendor}/${VV.adapter.architecture}` : "none",
+        lV = null !== (GV = VV.featureLevel) && void 0 !== GV ? GV : VV.adapter ? "core" : "none",
+        fV = null === FV ? "" : `, android_compat_webgpu_v1 ${FV}`;
+      return `backend ${VV.backend}: reason ${VV.reason}, source ${VV.source}, adapter ${iV}, featureLevel ${lV}${fV}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

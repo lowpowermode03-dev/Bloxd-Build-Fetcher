@@ -1,44 +1,44 @@
 export const id = 267;
 export const ids = [267, 268];
 export const modules = {
-  38823: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      logProfilePictureLayerFailure: () => aI
+  38905: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      logProfilePictureLayerFailure: () => lV
     });
-    var AI = eI(1584),
-      XI = eI(38831);
+    var kV = FV(1699),
+      iV = FV(38910);
 
-    function aI(II, LI, eI, aI) {
-      (0, AI.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function lV(VV, GV, FV, lV) {
+      (0, kV.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: II,
-        src: LI,
-        outcome: eI,
-        failures: String(aI),
-        ...(0, XI.deviceLogFields)()
+        layer: VV,
+        src: GV,
+        outcome: FV,
+        failures: String(lV),
+        ...(0, iV.deviceLogFields)()
       })
     }
   },
-  38831: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      deviceLogFields: () => KI
+  38910: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      deviceLogFields: () => fV
     });
-    var AI = eI(3054),
-      XI = eI(936);
+    var kV = FV(3143),
+      iV = FV(989);
 
-    function aI(II) {
-      return "number" === typeof II && Number.isFinite(II) && II > 0 ? String(II) : "unknown"
+    function lV(VV) {
+      return "number" === typeof VV && Number.isFinite(VV) && VV > 0 ? String(VV) : "unknown"
     }
 
-    function KI() {
-      var II;
+    function fV() {
+      var VV;
       return {
-        gpu: null !== (II = (0, XI.B)()) && void 0 !== II ? II : "unknown",
-        deviceMemory: aI((0, AI.p)()),
-        cores: aI(navigator.hardwareConcurrency)
+        gpu: null !== (VV = (0, iV.v)()) && void 0 !== VV ? VV : "unknown",
+        deviceMemory: lV((0, kV.n)()),
+        cores: lV(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

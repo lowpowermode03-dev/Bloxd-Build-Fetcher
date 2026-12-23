@@ -1,19 +1,19 @@
 export const id = 401;
 export const ids = [401];
 export const modules = {
-  66414: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      passPixelShaderWGSL: () => KI
+  66216: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      passPixelShader: () => fV
     });
-    var AI = eI(43307);
-    const XI = "passPixelShader",
-      aI = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    AI.c.ShadersStoreWGSL[XI] || (AI.c.ShadersStoreWGSL[XI] = aI);
-    const KI = {
-      name: XI,
-      shader: aI
+    var kV = FV(43342);
+    const iV = "passPixelShader",
+      lV = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
+    kV.c.ShadersStore[iV] || (kV.c.ShadersStore[iV] = lV);
+    const fV = {
+      name: iV,
+      shader: lV
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

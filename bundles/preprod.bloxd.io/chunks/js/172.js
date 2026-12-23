@@ -1,1035 +1,716 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  43895: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => gm
+  42215: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => yV,
+      h: () => RV,
+      l: () => dV,
+      m: () => KV,
+      q: () => XV,
+      t: () => jV,
+      x: () => fV,
+      z: () => LV
     });
-    Gk(7901), Gk(9701), Gk(9657);
-    var Qk = Gk(68),
-      hk = Gk(7888),
-      ck = Gk(1424),
-      xk = Gk(7810),
-      Hk = Gk(1807),
-      Jk = Gk(1922),
-      dk = Gk(1976),
-      Zk = Gk(1913),
-      jk = Gk(2005),
-      Mk = Gk(9685),
-      nk = Gk(9692),
-      ek = Gk(7884),
-      Xk = Gk(9720),
-      Uk = Gk(1500),
-      gk = Gk(1762),
-      lk = Gk(1355),
-      pk = Gk(932),
-      qk = Gk(1291),
-      Ck = Gk.n(qk),
-      Rk = Gk(9736),
-      Pk = Gk(5066),
-      Lk = Gk(2214),
-      ik = Gk(7187),
-      Ik = Gk(9947),
-      Tk = Gk(9732),
-      vk = Gk(1322);
-    const Sk = 40,
-      uk = (0, Qk.memo)((function(kk) {
-        let {
-          name: mk,
-          assets: Gk,
-          picked: Qk,
-          onPick: hk
-        } = kk;
-        const ck = (0, Rk.j)(mk) ? (0, Tk.k)(mk) : mk;
-        return (0, vk.jsx)("button", {
-          type: "button",
-          className: Ck()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: Qk
-          }),
-          title: ck,
-          "aria-label": ck,
-          "aria-pressed": Qk,
-          onClick: () => {
-            hk(mk)
-          },
-          children: (0, vk.jsx)(Ik.d, {
-            name: mk,
-            assets: Gk
-          })
-        })
-      }));
+    var kV = FV(2423);
+    let iV = !1;
+    const lV = [];
 
-    function Dk(kk) {
-      let {
-        names: mk,
-        assets: Gk,
-        picked: Qk,
-        onPick: hk
-      } = kk;
-      const ck = (0, ik.b)();
-      return (0, vk.jsx)("div", {
-        className: "CreatorProductIconGrid",
-        children: (ck ? mk : mk.slice(0, Sk)).map((kk => (0, vk.jsx)(uk, {
-          name: kk,
-          assets: Gk,
-          picked: kk === Qk,
-          onPick: hk
-        }, kk)))
-      })
-    }
-
-    function ak(kk) {
-      let {
-        picked: mk,
-        assets: Gk,
-        onPick: hk
-      } = kk;
-      const {
-        t: xk
-      } = (0, ck.F)(), [Hk, Jk] = (0, Qk.useState)((() => (0, Rk.j)(mk) ? "symbols" : "items")), [dk, Zk] = (0, Qk.useState)(""), jk = (0, Tk.m)(dk), Mk = "" !== jk, {
-        shown: nk,
-        total: ek
-      } = (0, Qk.useMemo)((() => (0, Tk.c)(Hk, jk)), [Hk, jk]), Xk = (0, Qk.useMemo)((() => [{
-        value: "items",
-        label: xk("creatorMonetise:iconKind_items")
-      }, {
-        value: "symbols",
-        label: xk("creatorMonetise:iconKind_symbols")
-      }]), [xk]);
-      return (0, vk.jsxs)("div", {
-        className: "CreatorProductIconPicker",
-        children: [(0, vk.jsx)(Lk.d, {
-          className: "CreatorProductIconSearch",
-          placeholderText: xk("creatorMonetise:iconSearch"),
-          ariaLabel: xk("creatorMonetise:iconSearch"),
-          onValueChange: Zk,
-          enterKeyHint: "search",
-          passEscape: !0
-        }), !Mk && (0, vk.jsx)(Pk.d, {
-          className: "CreatorProductIconKind",
-          options: Xk,
-          value: Hk,
-          onChange: Jk,
-          ariaLabel: xk("creatorMonetise:iconKindLabel")
-        }), 0 === ek && (0, vk.jsx)("div", {
-          className: "CreatorProductIconNote",
-          children: xk("creatorMonetise:iconNone")
-        }), (0, vk.jsx)(Dk, {
-          names: nk,
-          assets: Gk,
-          picked: mk,
-          onPick: hk
-        }, Mk ? `search:${jk}` : Hk), nk.length < ek && (0, vk.jsx)("div", {
-          className: "CreatorProductIconNote",
-          children: xk(Mk ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: nk.length,
-            total: ek.toLocaleString()
-          })
-        })]
-      })
-    }
-    var wk = Gk(9729),
-      Ek = Gk(7939),
-      Yk = Gk(771),
-      Ok = Gk(4156),
-      Kk = Gk(5436),
-      bk = Gk(5482);
-
-    function tk(kk) {
-      let {
-        code: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, ck.F)(), [hk, xk] = (0, bk.m)(), Jk = (0, Qk.useRef)(null), dk = Gk(hk ? "general:copied" : "general:copy");
-      return (0, vk.jsxs)("div", {
-        className: "CodeSnippet",
-        children: [(0, vk.jsx)("pre", {
-          ref: Jk,
-          className: "CodeSnippetText",
-          children: mk
-        }), (0, vk.jsx)("button", {
-          type: "button",
-          className: Ck()("CodeSnippetCopy", {
-            CodeSnippetCopied: hk
-          }),
-          title: dk,
-          "aria-label": dk,
-          onClick: () => {
-            (0, Kk.g)(mk).then(xk, (kk => {
-              console.error("Failed to copy a code snippet", kk), document.getSelection().selectAllChildren(Jk.current)
-            }))
-          },
-          children: (0, vk.jsx)(Hk.c, {
-            name: hk ? "check" : "file-clipboard"
-          })
-        })]
-      })
-    }
-    var Bk = Gk(9920);
-    const Nk = {
-      product: {
-        promptMethod: "api.promptProductPurchase",
-        callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
-        idParam: "productId"
-      },
-      membership: {
-        promptMethod: "api.promptMembershipPurchase",
-        callback: "onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {",
-        idParam: "membershipId"
+    function fV(VV) {
+      if (VV !== iV) {
+        iV = VV;
+        for (const VV of lV) VV()
       }
-    };
-
-    function Wk(kk, mk, Gk) {
-      const Qk = JSON.stringify(mk),
-        {
-          promptMethod: hk,
-          callback: ck,
-          idParam: xk
-        } = Nk[kk];
-      return [`// ${Gk.prompt}`, `// ${hk}(playerId, ${Qk})`, "", ck, `\tif (${xk} === ${Qk}) {`, `\t\t// ${Gk.grant}`, "\t}", "}"].join("\n")
     }
 
-    function Vk(kk) {
-      let {
-        kind: mk,
-        sku: Gk
-      } = kk;
-      const {
-        t: Qk
-      } = (0, ck.F)();
-      return (0, vk.jsxs)(vk.Fragment, {
-        children: [(0, vk.jsx)(tk, {
-          code: Wk(mk, Gk, {
-            prompt: Qk(`creatorMonetise:codePrompt_${mk}`),
-            grant: Qk(`creatorMonetise:codeGrant_${mk}`)
-          })
-        }), (0, vk.jsxs)("a", {
-          className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: Bk.h,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          onClick: kk => {
-            (0, Ok.f)(kk, `${Yk.e}${Bk.h}`)
-          },
-          children: [Qk("creatorMonetise:codeExample"), (0, vk.jsx)(Hk.c, {
-            name: "arrow-up-right-from-square"
-          })]
-        })]
-      })
-    }
-    var zk = Gk(9957),
-      Ak = Gk(9954);
-
-    function yk(kk) {
-      let {
-        kind: mk,
-        product: Gk,
-        statusAction: hk,
-        form: xk,
-        assets: Jk,
-        skuFollowsName: dk,
-        iconFollowsName: jk,
-        showCode: Mk,
-        problemOf: nk,
-        update: ek,
-        showProblem: Uk,
-        onSkuTyped: gk,
-        onPickIcon: lk
-      } = kk;
-      const {
-        t: pk
-      } = (0, ck.F)(), qk = (0, Qk.useRef)(null), Ck = null === Gk, Rk = "membership" === mk && null != (null === Gk || void 0 === Gk ? void 0 : Gk.live), Pk = nk("icon");
-      return (0, vk.jsxs)("div", {
-        className: "CreatorProductEditorForm",
-        children: [null !== Gk && (0, vk.jsx)(zk.k, {
-          product: Gk,
-          action: hk
-        }), (0, vk.jsxs)("div", {
-          className: "CreatorProductEditorTop",
-          "data-pad-initial-area": !0,
-          children: [(0, vk.jsxs)(Zk.ab, {
-            className: "CreatorProductEditorIcon",
-            ariaLabel: pk("creatorMonetise:iconChange"),
-            onClick: lk,
-            children: [(0, vk.jsx)(Ik.d, {
-              name: xk.icon,
-              assets: Jk
-            }), (0, vk.jsx)("span", {
-              className: "CreatorProductEditorIconLabel",
-              children: (0, vk.jsx)(Hk.c, {
-                name: "pen"
-              })
-            })]
-          }), (0, vk.jsx)(Ek.f, {
-            label: pk("creatorMonetise:nameLabel"),
-            problem: nk("name"),
-            children: (0, vk.jsx)(Lk.d, {
-              className: "CreatorProductEditorInput",
-              defaultValue: xk.name,
-              maxLength: Xk.p,
-              placeholderText: pk(`creatorMonetise:namePlaceholder_${mk}`),
-              onValueChange: kk => {
-                const Gk = jk ? {
-                  icon: (0, wk.r)(mk, kk)
-                } : {};
-                if (!dk) return void ek({
-                  name: kk,
-                  ...Gk
-                });
-                const Qk = (0, wk.t)(kk);
-                qk.current && (qk.current.value = Qk), ek({
-                  name: kk,
-                  ...Gk,
-                  sku: Qk
-                })
-              },
-              onBlur: () => {
-                Uk("name")
-              }
-            })
-          })]
-        }), null !== Pk && (0, vk.jsx)(Ek.f, {
-          problem: Pk
-        }), (0, vk.jsx)(Ek.f, {
-          label: pk(`creatorMonetise:descriptionLabel_${mk}`),
-          caption: xk.description.length >= .75 * Xk.f ? `${xk.description.length} / ${Xk.f}` : void 0,
-          problem: nk("description"),
-          children: (0, vk.jsx)(Lk.d, {
-            className: "CreatorProductEditorInput CreatorProductEditorDescription",
-            useTextarea: !0,
-            defaultValue: xk.description,
-            maxLength: Xk.f,
-            placeholderText: pk(`creatorMonetise:descriptionPlaceholder_${mk}`),
-            onValueChange: kk => {
-              ek({
-                description: kk
-              })
-            },
-            onBlur: () => {
-              Uk("description")
-            }
-          })
-        }), (0, vk.jsx)(Fk, {
-          kind: mk,
-          price: xk.price,
-          locked: Rk,
-          problem: nk("price"),
-          onChange: kk => {
-            ek({
-              price: kk
-            })
-          },
-          onBlur: () => {
-            Uk("price")
-          }
-        }), (0, vk.jsxs)(Ek.f, {
-          label: pk("creatorMonetise:skuLabel"),
-          caption: Ck ? pk("creatorMonetise:skuHint") : void 0,
-          problem: nk("sku"),
-          children: [Ck && (0, vk.jsx)(Lk.d, {
-            className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: qk,
-            defaultValue: xk.sku,
-            maxLength: Xk.v,
-            placeholderText: "membership" === mk ? "vip" : "speed_boost",
-            autoCapitalize: "none",
-            autoCorrect: "off",
-            onValueChange: kk => {
-              gk(), ek({
-                sku: kk
-              })
-            },
-            onBlur: () => {
-              Uk("sku")
-            }
-          }), !Ck && (0, vk.jsx)("div", {
-            className: "CreatorProductEditorSkuText",
-            children: xk.sku
-          })]
-        }), Mk && (0, vk.jsx)(Ek.f, {
-          label: pk("creatorMonetise:codeLabel"),
-          children: (0, vk.jsx)(Vk, {
-            kind: mk,
-            sku: xk.sku
-          })
-        })]
-      })
+    function KV(VV) {
+      lV.push(VV)
     }
 
-    function Fk(kk) {
-      let {
-        kind: mk,
-        price: Gk,
-        locked: Qk,
-        problem: hk,
-        onChange: xk,
-        onBlur: Hk
-      } = kk;
-      const {
-        t: Jk
-      } = (0, ck.F)();
-      return (0, vk.jsx)(Ek.f, {
-        label: Jk(`creatorMonetise:priceLabel_${mk}`),
-        caption: Jk(Qk ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${mk}`, wk.g),
-        problem: hk,
-        children: (0, vk.jsxs)("div", {
-          className: "CreatorProductEditorPrice",
-          children: [(0, vk.jsx)(Ak.b, {
-            kind: mk
-          }), Qk && (0, vk.jsx)("div", {
-            className: "CreatorProductEditorPriceLocked",
-            children: Gk
-          }), !Qk && (0, vk.jsx)(Lk.d, {
-            className: "CreatorProductEditorInput",
-            defaultValue: Gk,
-            inputMode: "numeric",
-            maxLength: Xk.t[mk].max.toLocaleString("en").length + 1,
-            ariaLabel: Jk(`creatorMonetise:priceLabel_${mk}`),
-            onValueChange: xk,
-            onBlur: Hk
-          })]
-        })
-      })
+    function yV() {
+      return iV
     }
-    var fk = Gk(9933),
-      rk = Gk(9913),
-      sk = Gk(9708);
+    const IV = new Set;
 
-    function km(kk) {
-      let {
-        kind: mk,
-        game: Gk,
-        product: hk,
-        assets: xk,
-        onSaved: Hk,
-        close: Jk
-      } = kk;
-      const {
-        t: dk
-      } = (0, ck.F)(), {
-        userContext: jk
-      } = (0, lk.b)(), Mk = null === hk, [nk, ek] = (0, Qk.useState)((() => null === hk ? (0, wk.x)(mk) : (0, wk.d)(hk))), [Xk, Uk] = (0, Qk.useState)(new Set), [qk, Ck] = (0, Qk.useState)(!1), [Rk, Pk] = (0, Qk.useState)(!1), [Lk, ik] = (0, Qk.useState)(!1), [Ik, Sk] = (0, Qk.useState)(!1), [uk, Dk] = (0, Qk.useState)(!1), [Ek, Yk] = (0, Qk.useState)(null);
-      (0, Qk.useEffect)((() => {
-        if (Mk) return (0, pk.h)((() => {
-          (0, Tk.g)()
-        }))
-      }), [Mk]);
-      const Ok = (0, wk.i)(mk, nk, Mk ? Gk.products : null),
-        Kk = Object.keys(Ok).length > 0,
-        bk = (0, wk.v)(hk, nk),
-        tk = kk => {
-          Yk(null), ek((mk => ({
-            ...mk,
-            ...kk
-          })))
-        },
-        Bk = kk => {
-          Hk(kk), Jk()
-        },
-        Nk = kk => {
-          Dk(!0), Yk(null), (0, sk.l)(jk, {
-            schematicId: Gk.schematicId,
-            sku: nk.sku,
-            kind: mk,
-            listing: kk,
-            ...null === hk ? {} : {
-              expectedVersion: hk.version
-            }
-          }).then((Gk => {
-            if ("saved" !== Gk.outcome) {
-              if ("conflict" === Gk.outcome && null !== Gk.product) {
-                if (Gk.product.kind === mk && (0, wk.w)(Gk.product, kk) && null === Gk.product.rejectionReason) return void Bk(Gk.product);
-                Hk(Gk.product)
-              }
-              Yk((0, wk.u)(Gk, Mk)), Dk(!1)
-            } else Bk(Gk.product)
-          })).catch((kk => {
-            console.error("Failed to save a creator product", kk), Yk({
-              field: null,
-              key: "creatorMonetise:saveFailed"
-            }), Dk(!1)
-          }))
-        },
-        Wk = null === hk ? null : hk.live,
-        Vk = null !== hk && null !== Wk && (null !== hk.draft || (0, rk.s)(hk)) && (0, vk.jsx)(Zk.ab, {
-          className: "CreatorProductEditorBackToLive",
-          disabled: uk,
-          onClick: () => {
-            Nk(Wk)
-          },
-          children: dk(null === hk.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
-        }),
-        zk = kk => {
-          Dk(!0), Yk(null), kk.then((kk => {
-            const {
-              product: mk,
-              problemKey: Gk
-            } = "deleted" in kk ? {
-              product: null,
-              problemKey: "creatorMonetise:saveConflict"
-            } : kk;
-            null !== Gk || null === mk ? (null !== mk && Hk(mk), Sk(!1), Yk({
-              field: null,
-              key: null !== Gk && void 0 !== Gk ? Gk : "creatorMonetise:saveFailed"
-            }), Dk(!1)) : Bk(mk)
-          }))
-        },
-        Ak = null !== Ek && null === Ek.field && (0, vk.jsx)("div", {
-          className: "CreatorProductEditorAnswer",
-          children: dk(Ek.key, wk.g)
-        }),
-        Fk = null !== hk && (0, vk.jsxs)(vk.Fragment, {
-          children: [Vk, (0, vk.jsx)(fk.b, {
-            product: hk,
-            disabled: uk,
-            asDeveloper: !1,
-            askStop: () => {
-              Yk(null), Sk(!0)
-            },
-            act: zk
-          })]
-        }),
-        km = `creatorMonetise:${Mk?"add":"edit"}Title_${mk}`;
-      return Ik && null !== hk ? (0, vk.jsx)(fk.e, {
-        product: hk,
-        saving: uk,
-        answer: Ak,
-        act: zk,
-        onKeep: () => {
-          Sk(!1)
-        }
-      }) : (0, vk.jsxs)(gk.i, {
-        close: Jk,
-        className: "CreatorProductEditor",
-        title: Rk ? "creatorMonetise:iconTitle" : km,
-        padStartsOn: "content",
-        confirm: Rk ? void 0 : {
-          text: "creatorMonetise:sendForReview",
-          disabled: bk || uk,
-          loading: uk,
-          onClick: () => {
-            Kk ? Uk(new Set(Object.keys(Ok))) : Nk((0, wk.l)(nk))
-          }
-        },
-        cancel: Rk ? {
-          text: "general:back",
-          onClick: () => {
-            Pk(!1)
-          }
-        } : {
-          text: "general:cancel",
-          onClick: Jk
-        },
-        footer: Ak,
-        children: [Rk && (0, vk.jsx)(ak, {
-          picked: nk.icon,
-          assets: xk,
-          onPick: kk => {
-            tk({
-              icon: kk
-            }), ik(!0), Pk(!1)
-          }
-        }), !Rk && (0, vk.jsx)(yk, {
-          kind: mk,
-          product: hk,
-          statusAction: Fk,
-          form: nk,
-          assets: xk,
-          skuFollowsName: Mk && !qk,
-          iconFollowsName: Mk && !Lk,
-          showCode: void 0 === Ok.sku,
-          problemOf: kk => {
-            if ((null === Ek || void 0 === Ek ? void 0 : Ek.field) === kk) return dk(Ek.key, wk.g);
-            const mk = Xk.has(kk) ? Ok[kk] : void 0;
-            return void 0 === mk ? null : dk(mk, wk.g)
-          },
-          update: tk,
-          showProblem: kk => {
-            Uk((mk => new Set([...mk, kk])))
-          },
-          onSkuTyped: () => {
-            Ck(!0)
-          },
-          onPickIcon: () => {
-            Pk(!0)
-          }
-        })]
-      })
-    }
-    var mm = Gk(9930);
-    const Gm = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
-
-    function Qm(kk) {
-      let {
-        rD: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, ck.F)();
-      return (0, vk.jsxs)(Uk.c, {
-        level: 2,
-        surface: "card",
-        className: "CreatorProductEmpty",
-        children: [(0, vk.jsx)("ol", {
-          className: "CreatorProductEmptySteps",
-          children: Gm.map(((kk, mk) => (0, vk.jsxs)("li", {
-            children: [(0, vk.jsx)("span", {
-              className: "CreatorProductEmptyStepNumber",
-              children: mk + 1
-            }), Gk(`creatorMonetise:${kk}`)]
-          }, kk)))
-        }), (0, vk.jsxs)(Zk.k, {
-          className: "CreatorProductEmptyAdd",
-          onClick: mk,
-          children: [(0, vk.jsx)(Hk.c, {
-            name: "plus"
-          }), Gk("creatorMonetise:add_product")]
-        })]
-      })
+    function dV() {
+      for (const VV of IV) VV()
     }
 
-    function hm(kk) {
-      var mk;
-      let {
-        kind: Gk,
-        game: hk,
-        countBySku: xk,
-        assets: Jk,
-        canEdit: dk,
-        isDeveloper: jk,
-        onProduct: Mk,
-        onDeleted: nk
-      } = kk;
-      const {
-        t: ek
-      } = (0, ck.F)(), [Uk, gk] = (0, Qk.useState)(void 0), lk = (0, Qk.useMemo)((() => (0, rk.D)(hk.products.filter((kk => kk.kind === Gk)))), [hk.products, Gk]), pk = lk.filter((kk => "approved" === kk.status || "pendingReview" === kk.status)).length >= Xk.h[Gk], qk = dk && "product" === Gk && 0 === lk.length, Ck = (0, Qk.useCallback)((kk => {
-        gk(kk)
-      }), []), Rk = (0, Qk.useCallback)((() => {
-        gk(null)
-      }), []), Pk = (0, Qk.useCallback)((() => {
-        gk(void 0)
-      }), []), Lk = void 0 === Uk || null === Uk ? null : null !== (mk = lk.find((kk => kk.sku === Uk))) && void 0 !== mk ? mk : null;
-      return (0, vk.jsxs)("section", {
-        className: "StudioMonetiseSection",
-        children: [(0, vk.jsxs)("div", {
-          className: "CreatorProductListHead",
-          children: [(0, vk.jsxs)("div", {
-            className: "CreatorProductListTitle",
-            children: [(0, vk.jsxs)("h2", {
-              className: "StudioMonetiseSectionTitle",
-              children: [(0, vk.jsx)(Ak.b, {
-                kind: Gk
-              }), ek(`creatorMonetise:${Gk}sTitle`)]
-            }), 0 === lk.length && (0, vk.jsx)("p", {
-              className: "StudioMonetiseSectionIntro",
-              children: ek(`creatorMonetise:${Gk}sBody`)
-            }), "membership" === Gk && dk && (0, vk.jsx)("p", {
-              className: "StudioMonetiseSectionIntro",
-              children: ek("creatorMonetise:membershipsBarSoon")
-            })]
-          }), dk && !qk && (0, vk.jsxs)(Zk.d, {
-            className: "CreatorProductListAdd",
-            disabled: pk,
-            onClick: Rk,
-            children: [(0, vk.jsx)(Hk.c, {
-              name: "plus"
-            }), ek(`creatorMonetise:add_${Gk}`)]
-          })]
-        }), dk && pk && (0, vk.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: ek(`creatorMonetise:full_${Gk}`, {
-            count: Xk.h[Gk]
-          })
-        }), 0 === lk.length && !dk && (0, vk.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: ek(`creatorMonetise:none_${Gk}`)
-        }), qk && (0, vk.jsx)(Qm, {
-          rD: Rk
-        }), lk.length > 0 && (0, vk.jsx)("ul", {
-          className: "CreatorProductRows",
-          children: lk.map((kk => {
-            var mk;
-            return (0, vk.jsx)(mm.b, {
-              product: kk,
-              count: null === xk ? null : null !== (mk = xk.get(kk.sku)) && void 0 !== mk ? mk : 0,
-              assets: Jk,
-              isDeveloper: jk,
-              onEdit: dk ? Ck : void 0,
-              onProduct: Mk,
-              onDeleted: nk
-            }, kk.sku)
-          }))
-        }), void 0 !== Uk && (null === Uk || null !== Lk) && (0, vk.jsx)(km, {
-          kind: Gk,
-          game: hk,
-          product: Lk,
-          assets: Jk,
-          onSaved: Mk,
-          close: Pk
-        })]
-      })
+    function XV(VV) {
+      return IV.add(VV), () => {
+        IV.delete(VV)
+      }
     }
-    var cm = Gk(439),
-      xm = Gk(4204),
-      Hm = Gk(9672);
-    const Jm = [{
-        id: "superGems",
-        icon: (0, vk.jsx)(xm.g, {}),
-        lead: !0
-      }, {
-        id: "members",
-        icon: (0, vk.jsx)(Hk.c, {
-          name: "user-group"
-        })
-      }, {
-        id: "coresDelegated",
-        icon: (0, vk.jsx)(xm.e, {})
-      }],
-      dm = [{
-        id: "total",
-        icon: (0, vk.jsx)(Hk.c, {
-          name: "coins"
-        }),
-        lead: !0
-      }, ...Hm.f];
+    let MV = null;
 
-    function Zm(kk) {
-      let {
-        label: mk,
-        icon: Gk,
-        value: Qk,
-        lead: hk
-      } = kk;
-      return (0, vk.jsxs)(Uk.c, {
-        level: 2,
-        surface: "card",
-        as: "li",
-        className: Ck()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: hk
-        }),
-        children: [(0, vk.jsxs)("span", {
-          className: "StudioMonetiseSalesStatLabel",
-          children: [Gk, mk]
-        }), (0, vk.jsx)("span", {
-          className: "StudioMonetiseSalesStatValue",
-          children: Qk
-        })]
-      })
+    function LV(VV) {
+      MV = VV
     }
 
-    function jm(kk) {
-      let {
-        state: mk,
-        hasApproved: Gk,
-        earnings: Qk
-      } = kk;
-      const {
-        t: hk
-      } = (0, ck.F)(), xk = "loaded" === mk.status && (mk.data.superGems > 0 || mk.data.bySku.length > 0);
-      return Gk || xk || "error" === mk.status ? (0, vk.jsxs)("section", {
-        className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, vk.jsxs)("h2", {
-          className: "StudioMonetiseSectionTitle",
-          children: [(0, vk.jsx)(Hk.c, {
-            name: "coins"
-          }), hk("creatorMonetise:salesTitle")]
-        }), (0, vk.jsx)("ul", {
-          className: "StudioMonetiseSalesStats",
-          children: Jm.map((kk => {
-            let {
-              id: Gk,
-              icon: Qk,
-              lead: ck
-            } = kk;
-            return (0, vk.jsx)(Zm, {
-              label: hk(`creatorMonetise:sales_${Gk}`),
-              icon: Qk,
-              value: "loaded" === mk.status ? mk.data[Gk].toLocaleString() : "\u2026",
-              lead: ck
-            }, Gk)
-          }))
-        }), "error" === mk.status && (0, vk.jsx)("p", {
-          className: "StudioMonetiseSalesNote",
-          children: hk("creatorMonetise:salesFailed")
-        }), null !== Qk && (0, vk.jsxs)(vk.Fragment, {
-          children: [(0, vk.jsx)("ul", {
-            className: "StudioMonetiseSalesStats",
-            children: dm.map((kk => {
-              let {
-                id: mk,
-                icon: Gk,
-                lead: ck
-              } = kk;
-              return (0, vk.jsx)(Zm, {
-                label: hk(`creatorMonetise:earningsPerPlayer_${mk}`),
-                icon: Gk,
-                value: (0, Hm.g)(Qk[mk]),
-                lead: ck
-              }, mk)
-            }))
-          }), (0, vk.jsx)("p", {
-            className: "StudioMonetiseSalesNote",
-            children: hk("creatorMonetise:earningsPerPlayerNote", {
-              days: cm.nb
-            })
-          })]
-        }), null === Qk && (0, vk.jsx)("p", {
-          className: "StudioMonetiseSalesNote",
-          children: hk("creatorMonetise:earningsPerPlayerNone", {
-            days: cm.nb
-          })
-        })]
-      }) : null
-    }
-    const Mm = [];
-
-    function nm(kk) {
-      let {
-        status: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, ck.F)(), [xk, Jk] = (0, Qk.useState)(!1), dk = (0, ek.o)(mk, !0).canAccept && hk.e, nk = (0, vk.jsxs)(vk.Fragment, {
-        children: [(0, vk.jsx)(Hk.c, {
-          name: ek.n.icon
-        }), Gk(ek.n.labelKey)]
-      });
-      return (0, vk.jsxs)("div", {
-        className: "StudioGameMonetiseEnable",
-        children: [(0, vk.jsx)("p", {
-          children: Gk(null !== mk.agreement ? "creatorMonetise:reacceptLine" : ek.n.lineKey)
-        }), dk && (0, vk.jsx)(Zk.k, {
-          onClick: () => {
-            Jk(!0)
-          },
-          children: nk
-        }), !dk && (0, vk.jsx)(Zk.k, {
-          to: jk.u.monetise,
-          children: nk
-        }), xk && (0, vk.jsx)(Mk.b, {
-          close: () => {
-            Jk(!1)
-          },
-          mode: {
-            kind: "accept"
-          }
-        })]
-      })
+    function jV() {
+      null !== MV ? MV() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function em(kk) {
-      let {
-        schematicId: mk,
-        gameName: Gk,
-        published: hk,
-        earnings: dk,
-        isOwner: Zk,
-        isDeveloper: jk
-      } = kk;
-      const {
-        t: Mk
-      } = (0, ck.F)(), {
-        state: nk,
-        onProduct: ek,
-        onDeleted: Xk
-      } = (0, sk.m)(mk), Uk = (0, sk.s)(mk), gk = (0, Qk.useMemo)((() => "loaded" === Uk.status ? new Map(Uk.data.bySku.map((kk => {
-        let {
-          sku: mk,
-          count: Gk
-        } = kk;
-        return [mk, Gk]
-      }))) : null), [Uk]), lk = (0, xk.e)(), pk = "loaded" === nk.status ? nk.data.products : Mm, qk = (0, Qk.useMemo)((() => ({
-        schematicId: mk,
-        name: Gk,
-        published: hk,
-        products: pk
-      })), [mk, Gk, hk, pk]);
-      if ("loading" === nk.status) return (0, vk.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, vk.jsx)(Jk.b, {})
-      });
-      if ("error" === nk.status) return (0, vk.jsx)("div", {
-        className: "StudioPageMessage",
-        children: Mk("creatorMonetise:productsFailed")
-      });
-      const Ck = pk.some((kk => "approved" === kk.status)),
-        Rk = jk && !Zk && pk.some((kk => (0, rk.p)(kk)));
-      return (0, vk.jsxs)(vk.Fragment, {
-        children: [Rk && (0, vk.jsx)("div", {
-          className: "StudioMonetiseDevNote SmallTextLight",
-          children: Mk("creatorMonetise:devOnly")
-        }), Ck && !hk && (0, vk.jsxs)("div", {
-          className: "StudioMonetiseNotice",
-          children: [(0, vk.jsx)(Hk.c, {
-            name: "lock"
-          }), Mk("creatorMonetise:gameUnpublished")]
-        }), (0, vk.jsx)(jm, {
-          state: Uk,
-          hasApproved: Ck,
-          earnings: dk
-        }), (0, vk.jsx)(hm, {
-          kind: "product",
-          game: qk,
-          countBySku: gk,
-          assets: lk,
-          canEdit: Zk,
-          isDeveloper: jk,
-          onProduct: ek,
-          onDeleted: Xk
-        }), (0, vk.jsx)(hm, {
-          kind: "membership",
-          game: qk,
-          countBySku: gk,
-          assets: lk,
-          canEdit: Zk,
-          isDeveloper: jk,
-          onProduct: ek,
-          onDeleted: Xk
-        }), jk && !Zk && (0, vk.jsx)(Xm, {
-          ownerDbId: nk.data.ownerDbId
-        })]
-      })
-    }
-
-    function Xm(kk) {
-      let {
-        ownerDbId: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, ck.F)();
-      return (0, vk.jsxs)(dk.LinkPreserveSearch, {
-        className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, Bk.c)(mk),
-        children: [Gk("creatorMonetise:creatorDashboard"), (0, vk.jsx)(Hk.c, {
-          name: "arrow-right"
-        })]
-      })
-    }
-
-    function Um(kk) {
-      let {
-        isDeveloper: mk,
-        ...Gk
-      } = kk;
-      const {
-        t: Qk
-      } = (0, ck.F)(), hk = (0, ek.r)(void 0, {
-        refresh: !0
-      });
-      if ("loading" === hk.kind) return (0, vk.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, vk.jsx)(Jk.b, {})
-      });
-      if ("error" === hk.kind) return (0, vk.jsx)("div", {
-        className: "StudioPageMessage",
-        children: Qk("creatorMonetise:failedToLoad")
-      });
-      const {
-        tab: xk
-      } = hk.status;
-      return (0, vk.jsxs)(vk.Fragment, {
-        children: ["monetiseManage" === xk && (0, vk.jsx)(em, {
-          ...Gk,
-          isOwner: !0,
-          isDeveloper: mk
-        }), "monetiseRevoked" === xk && (0, vk.jsx)(nk.c, {
-          status: hk.status
-        }), "monetiseOnboarding" === xk && (0, vk.jsx)(nm, {
-          status: hk.status
-        }), null === xk && (0, vk.jsx)("div", {
-          className: "StudioPageMessage",
-          children: Qk("creatorMonetise:notOpenYet")
-        })]
-      })
-    }
-
-    function gm(kk) {
-      let {
-        isOwner: mk,
-        isDeveloper: Gk,
-        ...Qk
-      } = kk;
-      return (0, vk.jsxs)("div", {
-        className: "StudioMonetise StudioGameMonetise",
-        children: [mk && (0, vk.jsx)(Um, {
-          ...Qk,
-          isDeveloper: Gk
-        }), !mk && (0, vk.jsx)(em, {
-          ...Qk,
-          isOwner: !1,
-          isDeveloper: Gk
-        })]
-      })
+    function RV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return iV || (0, kV.isTextEntry)(VV)
     }
   },
-  9672: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => jk,
-      f: () => Zk,
-      g: () => dk
+  12846: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      f: () => lV
     });
-    var Qk = Gk(9661),
-      hk = Gk(434),
-      ck = Gk(1424),
-      xk = Gk(4204),
-      Hk = Gk(1770),
-      Jk = Gk(1322);
+    var kV = FV(2626);
+    const iV = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      lV = VV => "string" === typeof VV.icon && "" !== VV.icon && "string" === typeof VV.keycode && iV.test(VV.keycode),
+      fV = VV => "Space" === VV ? "_" : kV.h[VV]
+  },
+  42131: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => lV,
+      h: () => fV,
+      i: () => KV
+    });
+    let kV = !1;
+    const iV = [];
 
-    function dk(kk) {
-      const mk = (0, Qk.b)(kk);
-      return 0 === mk ? (0, hk.x)(Math.round(kk)) : kk.toLocaleString(void 0, {
-        minimumFractionDigits: mk,
-        maximumFractionDigits: mk
-      })
+    function lV() {
+      return kV
     }
-    const Zk = [{
-      id: "superGems",
-      icon: (0, Jk.jsx)(xk.g, {})
-    }, {
-      id: "memberCores",
-      icon: (0, Jk.jsx)(xk.e, {})
-    }];
 
-    function jk(kk) {
-      let {
-        earnings: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, ck.F)();
-      return null === mk ? (0, Jk.jsx)("td", {
-        children: "-"
-      }) : (0, Jk.jsxs)("td", {
-        className: "StudioLeaderboardEarnings",
-        children: [(0, Jk.jsx)("div", {
-          className: "StudioLeaderboardEarningsTotal",
-          children: dk(mk.total)
-        }), (0, Jk.jsx)("div", {
-          className: "StudioLeaderboardEarningsParts",
-          children: Zk.map((kk => {
-            let {
-              id: Qk,
-              icon: hk
-            } = kk;
-            const ck = Gk(`creatorMonetise:earningsPerPlayer_${Qk}`),
-              xk = dk(mk[Qk]);
-            return (0, Jk.jsx)(Hk.h, {
-              tooltipInner: ck,
-              hoverOnly: !0,
-              children: (0, Jk.jsxs)("span", {
-                className: "StudioLeaderboardEarningsPart",
-                role: "img",
-                "aria-label": `${ck}: ${xk}`,
-                children: [hk, xk]
-              })
-            }, Qk)
-          }))
-        })]
-      })
+    function fV(VV) {
+      if (kV === VV) return !1;
+      kV = VV;
+      for (const GV of iV) GV();
+      return !0
+    }
+
+    function KV(VV) {
+      iV.push(VV)
+    }
+  },
+  42831: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
+    });
+    class kV {
+      constructor(VV) {
+        this.events = VV, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+      }
+      addSample(VV, GV) {
+        if (null === VV) return this.recent.length = 0, void this.endEpisode(GV);
+        if (this.sampleSum += VV, this.sampleCount++, this.recent.push(VV), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, VV), this.episode.sum += VV, this.episode.count++), this.recent.length < 5) return;
+        const FV = function(VV) {
+          let GV = 0;
+          for (const FV of VV) GV += FV;
+          return GV / VV.length
+        }(this.recent);
+        this.minWindowAvg = null === this.minWindowAvg ? FV : Math.min(this.minWindowAvg, FV), null === this.episode && FV < 20 ? (this.episode = {
+          startedAtMs: GV - 5e3,
+          minFps: Math.min(...this.recent),
+          sum: 5 * FV,
+          count: 5
+        }, this.events.onEpisodeStarted(FV)) : null !== this.episode && FV >= 25 && this.endEpisode(GV)
+      }
+      endEpisode(VV) {
+        if (null === this.episode) return;
+        const {
+          startedAtMs: GV,
+          minFps: FV,
+          sum: kV,
+          count: iV
+        } = this.episode;
+        this.episode = null, this.events.onEpisodeEnded({
+          startedAtMs: GV,
+          durationMs: VV - GV,
+          minFps: lV(FV),
+          avgFps: lV(kV / iV)
+        })
+      }
+      getTags() {
+        return null === this.minWindowAvg ? null : {
+          fps_min_bucket: iV(this.minWindowAvg),
+          fps_avg_bucket: iV(this.sampleSum / this.sampleCount)
+        }
+      }
+    }
+
+    function iV(VV) {
+      return VV < 15 ? "<15" : VV < 30 ? "15-30" : VV < 50 ? "30-50" : "50+"
+    }
+
+    function lV(VV) {
+      return Math.round(10 * VV) / 10
+    }
+  },
+  42793: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV
+    });
+    var kV = FV(1742);
+
+    function iV(VV) {
+      if ("error" === VV.type) {
+        const {
+          error: GV,
+          filename: FV
+        } = VV;
+        return GV instanceof Error && (FV.startsWith(window.location.origin) || FV.startsWith("wasm://"))
+      }
+      const GV = VV.reason;
+      if (GV instanceof Error) {
+        var FV;
+        const VV = `${GV.name}: ${GV.message}`;
+        return !(0, kV.k)(null !== (FV = GV.stack) && void 0 !== FV ? FV : "") && !(0, kV.e)(VV) && !(0, kV.g)(VV)
+      }
+      return "string" === typeof GV && !(0, kV.e)(GV)
+    }
+  },
+  42802: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => mV
+    });
+    var kV = FV(21),
+      iV = FV(2674),
+      lV = FV(42131),
+      fV = FV(27),
+      KV = FV(2208),
+      yV = FV(42809),
+      IV = FV(42215),
+      dV = FV(12846),
+      XV = FV(2325),
+      MV = FV(42226),
+      LV = FV(42815),
+      jV = FV(2619),
+      RV = FV(36),
+      eV = FV(42744),
+      gV = FV(9696),
+      YV = FV(5734),
+      wV = FV(60);
+    const oV = [...Object.values(wV.e).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      OV = {
+        forward: "forward",
+        backward: "backward",
+        left: "left",
+        right: "right",
+        jump: "jump",
+        sprint: "sprint",
+        crouch: "crouch",
+        "primary-fire": "primary",
+        "alt-fire": "secondary",
+        "mid-fire": "middle"
+      };
+    const tV = [
+      [1, "Mouse1"],
+      [4, "Mouse2"],
+      [2, "Mouse3"],
+      [8, "Mouse4"],
+      [16, "Mouse5"]
+    ];
+    class qV {
+      constructor(VV) {
+        this.source = VV, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(gV.b.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, VV.onBindingsChanged((() => {
+          this.keyTable = null
+        })), VV.onPlayStateChanged((() => {
+          this.playStateChanged()
+        }))
+      }
+      onKey(VV) {
+        return TV(this.keyListeners, VV)
+      }
+      onUnboundKey(VV) {
+        return this.onKey(((GV, FV, kV, iV, lV, fV) => {
+          FV && iV && !kV && VV(GV, fV)
+        }))
+      }
+      onActions(VV) {
+        return TV(this.actionsListeners, VV)
+      }
+      onPointerLock(VV) {
+        return TV(this.pointerLockListeners, VV)
+      }
+      getActionBits() {
+        return this.actionBits
+      }
+      isPointerLocked() {
+        return this.pointerLocked
+      }
+      isHeld() {
+        if (0 !== this.actionBits) return !0;
+        const VV = this.source.now();
+        for (const [GV, FV] of this.pointersDown) {
+          if (VV - FV < YV.g) return !0;
+          this.pointersDown.delete(GV)
+        }
+        return !1
+      }
+      listen(VV, GV) {
+        this.doc = GV, this.typingTarget = GV.activeElement, this.typing = this.source.isTyping(GV.activeElement), this.pointerLocked = null !== GV.pointerLockElement;
+        const FV = {
+          capture: !0,
+          passive: !0
+        };
+        VV.addEventListener("keydown", (VV => {
+          this.updateTyping(AV(VV)), VV.isComposing || this.typing || this.keyDown(VV.code, VV.altKey || VV.ctrlKey || VV.metaKey)
+        }), FV), VV.addEventListener("keyup", (VV => {
+          this.typing || ("MetaLeft" === VV.code || "MetaRight" === VV.code ? this.releaseAll() : this.keyUp((0, gV.d)(VV.code)))
+        }), FV);
+        const kV = VV => {
+          if ("pointerdown" === VV.type ? this.pointersDown.set(VV.pointerId, this.source.now()) : "pointerup" === VV.type && this.pointersDown.delete(VV.pointerId), "mouse" === VV.pointerType && VV.isTrusted) {
+            const GV = ("pointerdown" === VV.type || 0 !== this.gameButtons) && this.source.isOnGame(AV(VV));
+            this.setMouseButtons(VV.buttons, VV.altKey || VV.ctrlKey || VV.metaKey, GV)
+          }
+        };
+        VV.addEventListener("pointerdown", kV, FV), VV.addEventListener("pointermove", kV, FV), VV.addEventListener("pointerup", kV, FV), VV.addEventListener("pointercancel", (VV => {
+          this.pointersDown.delete(VV.pointerId)
+        }), FV), VV.addEventListener("focusin", (VV => {
+          this.updateTyping(AV(VV))
+        }), FV), VV.addEventListener("focusout", (VV => {
+          this.updateTyping(VV.relatedTarget)
+        }), FV), VV.addEventListener("blur", (GV => {
+          GV.target === VV && this.releaseAll()
+        }), FV), GV.addEventListener("visibilitychange", (() => {
+          GV.hidden && this.releaseAll()
+        })), GV.addEventListener("pointerlockchange", (() => {
+          const VV = null !== GV.pointerLockElement;
+          if (VV !== this.pointerLocked) {
+            this.pointerLocked = VV;
+            const GV = this.source.now();
+            for (const FV of this.pointerLockListeners) FV(VV, GV)
+          }
+        }))
+      }
+      keyDown(VV, GV) {
+        const FV = (0, gV.d)(VV);
+        if (0 === this.held[FV]) {
+          const VV = this.source.now();
+          this.press(FV, GV, VV) && this.updateActionBits(VV)
+        }
+      }
+      keyUp(VV) {
+        const GV = this.source.now();
+        this.release(VV, GV) && this.updateActionBits(GV)
+      }
+      setMouseButtons(VV, GV, FV) {
+        const kV = VV ^ this.mouseButtons;
+        if (0 === kV) return;
+        const iV = kV & VV;
+        this.gameButtons = this.gameButtons & ~iV & VV | (FV ? iV : 0), this.mouseButtons = VV, this.mouseShortcut = GV;
+        for (const [lV, fV] of tV) 0 !== (kV & lV) && (0 === (VV & lV) ? this.keyUp((0, gV.d)(fV)) : !this.typing && this.source.isInPlay() && this.keyDown(fV, GV))
+      }
+      reconcile() {
+        const VV = this.playStateChangedAtMs,
+          GV = this.typingTarget;
+        if (this.updateTyping(function(VV) {
+            return !1 === (null === VV || void 0 === VV ? void 0 : VV.isConnected)
+          }(GV) && null !== this.doc ? this.doc.activeElement : GV), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const FV = Math.max(VV, this.lastRecordMs);
+        for (let kV = 0; kV < this.held.length; kV++) {
+          const VV = this.held[kV] - 1;
+          VV >= 0 && 0 === (2 & VV) && (this.held[kV] = 1 + (8 | VV))
+        }
+        for (const [kV, iV] of tV) {
+          const VV = (0, gV.d)(iV);
+          0 !== (this.gameButtons & kV) && 0 === this.held[VV] && this.press(VV, this.mouseShortcut, FV)
+        }
+        this.updateActionBits(FV)
+      }
+      releaseAll() {
+        this.pointersDown.clear();
+        const VV = this.source.now();
+        let GV = !1;
+        for (let FV = 0; this.heldCount > 0 && FV < this.held.length; FV++) GV = this.release(FV, VV) || GV;
+        this.mouseButtons = 0, this.gameButtons = 0, GV && this.updateActionBits(VV)
+      }
+      press(VV, GV, FV) {
+        const kV = this.source.isInPlay(),
+          iV = kV ? this.getKeyTable() : null,
+          lV = null === iV || GV || 1 === iV.bound[VV],
+          fV = null !== iV && 0 !== iV.actionBits[VV];
+        return this.held[VV] = 1 + (lV ? 1 : 0) + (kV ? 2 : 0) + (fV ? 4 : 0), this.heldCount++, this.emit(VV, !0, lV, kV, fV, FV), fV
+      }
+      playStateChanged() {
+        null === this.playStateChangedAtMs && setTimeout((() => {
+          this.reconcile()
+        }), 0), this.playStateChangedAtMs = this.source.now()
+      }
+      release(VV, GV) {
+        const FV = this.held[VV];
+        return 0 !== FV && (this.held[VV] = 0, this.heldCount--, this.emit(VV, !1, 0 !== (FV - 1 & 1), 0 !== (FV - 1 & 2), 0 !== (FV - 1 & 4), GV), 0 !== (FV - 1 & 10))
+      }
+      updateActionBits(VV) {
+        let GV = 0;
+        if (this.heldCount > 0) {
+          const VV = this.getKeyTable().actionBits;
+          for (let FV = 0; FV < this.held.length; FV++) {
+            const kV = this.held[FV];
+            0 !== kV && 0 !== (kV - 1 & 10) && (GV |= VV[FV])
+          }
+        }
+        if (GV !== this.actionBits) {
+          this.actionBits = GV, this.lastRecordMs = Math.max(this.lastRecordMs, VV);
+          for (const FV of this.actionsListeners) FV(GV, VV)
+        }
+      }
+      getKeyTable() {
+        return this.keyTable ??= function(VV, GV) {
+          const FV = new Uint8Array(gV.b.length),
+            kV = new Uint16Array(gV.b.length);
+          FV[0] = 1;
+          for (const iV of oV) FV[(0, gV.d)(iV)] = 1;
+          for (const [iV, lV] of Object.entries(VV)) {
+            if (GV.has(iV)) continue;
+            const VV = OV[iV],
+              fV = void 0 === VV ? 0 : (0, gV.k)(VV);
+            for (const GV of lV) {
+              const VV = (0, gV.d)(GV);
+              FV[VV] = 1, 0 !== VV && (kV[VV] |= fV)
+            }
+          }
+          return {
+            bound: FV,
+            actionBits: kV
+          }
+        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
+      }
+      updateTyping(VV) {
+        this.typingTarget = VV, this.setTyping(this.source.isTyping(VV))
+      }
+      setTyping(VV) {
+        VV && !this.typing ? (this.typing = !0, this.releaseAll()) : !VV && this.typing && this.playStateChanged(), this.typing = VV
+      }
+      emit(VV, GV, FV, kV, iV, lV) {
+        const fV = gV.b[VV];
+        this.lastRecordMs = Math.max(this.lastRecordMs, lV);
+        for (const KV of this.keyListeners) KV(fV, GV, FV, kV, iV, lV)
+      }
+    }
+
+    function AV(VV) {
+      var GV;
+      return null !== (GV = VV.composedPath()[0]) && void 0 !== GV ? GV : VV.target
+    }
+
+    function TV(VV, GV) {
+      return VV.push(GV), () => {
+        const FV = VV.indexOf(GV); - 1 !== FV && VV.splice(FV, 1)
+      }
+    }
+    const cV = "replayInput",
+      pV = new Set([...jV.F, ...jV.k].filter((VV => "replayViewerOpen" !== VV && "toggleFreeCam" !== VV)));
+    let aV = null;
+
+    function BV() {
+      var VV;
+      return (null !== (VV = iV.b.get("customButtons")) && void 0 !== VV ? VV : []).filter(dV.f).map((VV => VV.keycode))
+    }
+
+    function mV() {
+      return null === aV && "0" !== String(RV.j.getItem(cV)) && (aV = new qV({
+        isInPlay: () => "inGame" === kV.e.get("gameState") && !(0, KV.n)() && !(0, lV.e)() && !(0, LV.d)(),
+        isTyping: IV.h,
+        getBindings: () => ({
+          ...jV.y,
+          customButtons: BV(),
+          pageKeys: (0, yV.g)()
+        }),
+        ignoredActions: pV,
+        onBindingsChanged: VV => {
+          fV.i.subscribe("customBindingsChanged", VV), iV.b.subscribe("customButtons", VV), iV.b.subscribeReset(VV), (0, yV.i)(VV)
+        },
+        onPlayStateChanged: VV => {
+          (0, IV.m)(VV), (0, lV.i)(VV), (0, KV.B)(VV), fV.i.subscribe("appManagerUpdated|gameState", VV)
+        },
+        isOnGame: VV => VV instanceof Element && (0, XV.p)(VV) && !(0, MV.j)(VV),
+        now: eV.e
+      }), aV.listen(window, document)), aV
+    }
+  },
+  42226: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV,
+      g: () => RV,
+      h: () => iV,
+      j: () => KV,
+      l: () => IV,
+      o: () => MV
+    });
+    var kV = FV(42234);
+    const iV = "data-camera-fade",
+      lV = "data-catches-game-presses",
+      fV = "data-camera-fade-layer";
+
+    function KV(VV) {
+      return VV instanceof Element && VV.hasAttribute(lV)
+    }
+    let yV = null;
+
+    function IV(VV) {
+      yV = VV
+    }
+
+    function dV() {
+      const VV = document.createElement("div"),
+        {
+          style: GV
+        } = VV;
+      return GV.position = "absolute", GV.left = "0", GV.right = "0", GV.pointerEvents = "none", VV
+    }
+
+    function XV(VV) {
+      const GV = dV();
+      return GV.style[VV] = "0", GV.style.height = 100 * kV.b + "%", GV.style.background = "#000000", GV.style.pointerEvents = "auto", MV(GV), GV
+    }
+
+    function MV(VV) {
+      VV.setAttribute(lV, "");
+      const GV = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      VV.addEventListener("mousedown", jV), VV.addEventListener("contextmenu", LV);
+      for (const FV of GV) VV.addEventListener(FV, LV);
+      return () => {
+        VV.removeAttribute(lV), VV.removeEventListener("mousedown", jV), VV.removeEventListener("contextmenu", LV);
+        for (const FV of GV) VV.removeEventListener(FV, LV)
+      }
+    }
+
+    function LV(VV) {
+      VV.preventDefault(), VV.stopPropagation()
+    }
+
+    function jV(VV) {
+      LV(VV);
+      const GV = document.activeElement;
+      GV instanceof HTMLElement && GV !== document.body && GV.blur()
+    }
+    class RV {
+      constructor(VV) {
+        this.getContainer = VV, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+      }
+      setFade(VV, GV) {
+        var FV;
+        if (!this.elements && GV <= 0) return;
+        const {
+          fade: kV
+        } = this.getElements(), iV = null !== (FV = yV) && void 0 !== FV ? FV : this.getContainer();
+        kV.parentElement !== iV && iV.appendChild(kV);
+        const lV = this.markHost(GV > 0 ? yV : null, GV >= 1);
+        (VV !== this.colour || GV !== this.alpha || lV) && (VV !== this.colour && (kV.style.background = VV), kV.style.opacity = String(GV), kV.style.display = GV > 0 ? "" : "none", this.fadeKeeperHosts(GV), this.colour = VV, this.alpha = GV)
+      }
+      fadeKeeperHosts(VV) {
+        var GV;
+        const FV = null === (GV = this.markedHost) || void 0 === GV ? void 0 : GV.parentElement;
+        if (FV)
+          for (const kV of FV.querySelectorAll("[data-camera-keeper-host]")) kV.style.setProperty("--camera-fade-alpha", String(VV))
+      }
+      setLetterbox(VV, GV) {
+        if (VV === this.letterbox) return;
+        if (!this.elements && !VV) return;
+        const {
+          top: FV,
+          bottom: kV
+        } = this.getElements();
+        this.letterbox = VV;
+        const iV = !GV || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        FV.style.transition = iV, kV.style.transition = iV, FV.style.transform = VV ? "translateY(0)" : "translateY(-100%)", kV.style.transform = VV ? "translateY(0)" : "translateY(100%)"
+      }
+      clear() {
+        const {
+          elements: VV
+        } = this;
+        VV && (this.markHost(null, !1), VV.fade.remove(), VV.top.remove(), VV.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+      }
+      markHost(VV, GV) {
+        var FV;
+        const kV = VV !== this.markedHost;
+        if (!kV && GV === this.markedCovered) return !1;
+        var lV, fV;
+        kV && (null === (lV = this.markedHost) || void 0 === lV || null === (fV = lV.parentElement) || void 0 === fV || fV.removeAttribute(iV));
+        return null === VV || void 0 === VV || null === (FV = VV.parentElement) || void 0 === FV || FV.setAttribute(iV, GV ? "covered" : ""), this.markedHost = VV, this.markedCovered = GV, kV
+      }
+      getElements() {
+        if (this.elements) return this.elements;
+        const VV = XV("top"),
+          GV = XV("bottom");
+        VV.style.transform = "translateY(-100%)", GV.style.transform = "translateY(100%)";
+        const FV = dV();
+        FV.style.top = "0", FV.style.bottom = "0", FV.style.display = "none", FV.setAttribute(fV, "");
+        const kV = this.getContainer();
+        return kV.appendChild(VV), kV.appendChild(GV), VV.getBoundingClientRect(), this.elements = {
+          fade: FV,
+          top: VV,
+          bottom: GV
+        }, this.elements
+      }
+    }
+  },
+  42234: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV,
+      d: () => iV
+    });
+    const kV = .12,
+      iV = 1 - 2 * kV
+  },
+  42809: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      g: () => KV,
+      i: () => yV
+    });
+    const kV = new Map,
+      iV = [];
+
+    function lV() {
+      for (const VV of iV) VV()
+    }
+
+    function fV(VV) {
+      var GV;
+      return kV.set(VV, (null !== (GV = kV.get(VV)) && void 0 !== GV ? GV : 0) + 1), lV(), () => {
+        const GV = kV.get(VV) - 1;
+        0 === GV ? kV.delete(VV) : kV.set(VV, GV), lV()
+      }
+    }
+
+    function KV() {
+      return [...kV.keys()]
+    }
+
+    function yV(VV) {
+      iV.push(VV)
+    }
+  },
+  42815: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => RV,
+      g: () => eV,
+      h: () => gV,
+      k: () => dV,
+      o: () => jV,
+      p: () => MV,
+      r: () => IV,
+      t: () => LV,
+      w: () => XV
+    });
+    var kV = FV(41457);
+    const iV = {
+      memoryBytes: () => 0,
+      busy: () => !1
+    };
+    let lV = null,
+      fV = null,
+      KV = null,
+      yV = iV;
+
+    function IV(VV) {
+      lV = VV
+    }
+
+    function dV() {
+      return lV
+    }
+
+    function XV(VV) {
+      fV = VV, yV = null === VV ? iV : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iV
+    }
+
+    function MV() {
+      return fV
+    }
+
+    function LV(VV) {
+      KV = VV
+    }
+
+    function jV() {
+      return KV
+    }
+
+    function RV() {
+      var VV, GV;
+      return !0 === (null === (VV = fV) || void 0 === VV || null === (GV = VV.currentViewer) || void 0 === GV ? void 0 : GV.inPlayback)
+    }
+
+    function eV(VV, GV, FV) {
+      let iV = "off";
+      return !0 === (null === VV || void 0 === VV ? void 0 : VV.recording) ? iV = "rec" : GV ? iV = "busy" : !0 === (null === VV || void 0 === VV ? void 0 : VV.clipping) && (iV = "clip"), "off" === iV && 0 === FV ? null : {
+        recState: iV,
+        recorderMiB: Math.round(FV / kV.c)
+      }
+    }
+
+    function gV() {
+      var VV, GV;
+      return eV(null !== (VV = null === (GV = fV) || void 0 === GV ? void 0 : GV.recorder.current) && void 0 !== VV ? VV : null, yV.busy(), yV.memoryBytes())
+    }
+  },
+  41457: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV,
+      c: () => iV,
+      d: () => lV
+    });
+    const kV = 1024,
+      iV = 1024 * kV;
+
+    function lV(VV) {
+      return (VV / iV).toFixed(1)
+    }
+  },
+  9686: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => kV,
+      g: () => lV,
+      i: () => iV,
+      k: () => fV,
+      m: () => yV,
+      q: () => KV
+    });
+    const kV = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      iV = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      lV = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      fV = 3;
+
+    function KV(VV) {
+      return void 0 === VV ? -1 : iV.indexOf(VV)
+    }
+
+    function yV(VV, GV) {
+      return KV(GV) > KV(VV) ? GV : VV
+    }
+  },
+  9696: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV,
+      d: () => lV,
+      h: () => KV,
+      k: () => IV
+    });
+    const kV = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((VV => `Key${VV}`)), ...Array.from({
+        length: 10
+      }, ((VV, GV) => `Digit${GV}`)), ...Array.from({
+        length: 12
+      }, ((VV, GV) => `F${GV+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+        length: 10
+      }, ((VV, GV) => `Numpad${GV}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      iV = new Map(kV.map(((VV, GV) => [VV, GV])));
+
+    function lV(VV) {
+      var GV;
+      return null !== (GV = iV.get(VV)) && void 0 !== GV ? GV : 0
+    }
+    const fV = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+
+    function KV(VV) {
+      return /^Key[A-Z]$/.test(VV) ? "letter" : /^(Digit|Numpad)\d$/.test(VV) ? "digit" : fV.has(VV) ? "symbol" : null
+    }
+    const yV = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+
+    function IV(VV) {
+      return 1 << yV.indexOf(VV)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

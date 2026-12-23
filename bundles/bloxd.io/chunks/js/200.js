@@ -1,927 +1,543 @@
 export const id = 200;
-export const ids = [200];
+export const ids = [200, 300];
 export const modules = {
-  44017: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => SI,
-      c: () => fI
+  41451: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      CAPPED_COUNTS_VISIT_CAP: () => lV,
+      reportCappedWasmFailure: () => yV,
+      reportUncappedWasmFailure: () => KV,
+      reportWasmCrash: () => iV,
+      reportWasmFailure: () => fV
     });
-    var AI = eI(41455),
-      XI = eI(44019),
-      aI = eI(5801),
-      KI = eI(3058);
+    var kV = FV(2461);
 
-    function SI() {
-      (0, KI.k)() && (0, AI.l)()
+    function iV(VV) {
+      (0, kV.reportClientError)("wasm_load", VV.message, VV.code)
     }
+    const lV = kV.MAX_ERRORS_PER_VISIT - 4;
 
-    function fI() {
-      (0, aI.i)() && (0, XI.h)()
-    }
-  },
-  44033: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => GI,
-      f: () => uI
-    });
-    var AI = eI(44036),
-      XI = eI(43999),
-      aI = eI(6699),
-      KI = eI(977),
-      SI = eI(41708),
-      fI = eI(44017);
-    async function GI(II, LI) {
-      return await Promise.all([(0, aI.i)(void 0, !0), (0, KI.i)()]), (0, fI.b)(), (0, fI.c)(), (0, AI.l)(II, XI.h, {
-        ...LI,
-        memoryMaximumBytes: (0, SI.q)()
+    function fV(VV, GV, FV, iV) {
+      (0, kV.reportClientError)(VV, GV, FV, !1, kV.MAX_ERRORS_PER_VISIT, {
+        context: iV
       })
     }
-    async function uI() {
-      return await (0, aI.i)(void 0, !0), (0, AI.s)((0, SI.q)())
+
+    function KV(VV, GV, FV, iV) {
+      (0, kV.reportClientError)(VV, GV, FV, !1, 1 / 0, {
+        context: iV
+      })
+    }
+
+    function yV(VV, GV, FV, iV) {
+      (0, kV.reportClientError)(VV, GV, FV, !1, lV, {
+        context: iV
+      })
     }
   },
-  44008: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/bloxd_wasm_models_bg.36951db0017d361d559a.wasm"
-  },
-  44005: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/bloxd_wasm_workers_bg.6aba240116b2e491598a.wasm"
-  },
-  44036: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => BI,
-      g: () => dI,
-      h: () => UI,
-      i: () => cI,
-      j: () => wI,
-      l: () => JI,
-      o: () => hI,
-      s: () => zI
+  41447: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      WasmTextureWorker: () => AV
     });
-    var AI = eI(3261),
-      XI = eI(3275),
-      aI = eI(41455),
-      KI = eI(10110),
-      SI = eI(7475),
-      fI = eI(44019);
-    let GI = null,
-      uI = !1;
-    const yI = new Map,
-      TI = new Map;
-    let HI = null;
+    var kV = FV(460),
+      iV = FV(6188),
+      lV = FV(41449),
+      fV = FV.n(lV);
 
-    function vI(II) {
-      const LI = LI => II.filter((II => yI.get(II)?.state === LI)).length,
-        eI = LI("compiled");
-      return eI > 0 && eI === II.length ? "compiled" : eI + LI("compiling") > 0 ? "compiling" : "none"
+    function KV() {
+      return fV()('(()=>{var VV={d:(GV,FV)=>{for(var kV in FV)VV.o(FV,kV)&&!VV.o(GV,kV)&&Object.defineProperty(GV,kV,{enumerable:!0,get:FV[kV]})},o:(VV,GV)=>Object.prototype.hasOwnProperty.call(VV,GV),r:VV=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(VV,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(VV,"__esModule",{value:!0})}},GV={};VV.r(GV),VV.d(GV,{UV:()=>FV,BG:()=>kV,default:()=>mV,initSync:()=>BV,EG:()=>iV});class FV{__destroy_into_raw(){const VV=this.__wbg_ptr;return this.__wbg_ptr=0,fV.unregister(this),VV}free(){const VV=this.__destroy_into_raw();cV.cP7R(VV,0)}fi(VV){const GV=function(VV,GV){const FV=GV(1*VV.length,1)>>>0;return jV().set(VV,FV/1),pV=VV.length,FV}(VV,cV.UB3s),FV=pV;return cV.meyI(this.__wbg_ptr,GV,FV)>>>0}ll(){const VV=cV.TvpR(this.__wbg_ptr);var GV=KV(VV[0],VV[1]).slice();return cV.SyiR(VV[0],4*VV[1],4),GV}If(){let VV,GV;try{const FV=cV.YQ0H(this.__wbg_ptr);return VV=FV[0],GV=FV[1],dV(FV[0],FV[1])}finally{cV.SyiR(VV,GV,1)}}xf(){return cV.UC9t(this.__wbg_ptr)>>>0}sy(){return cV.hria(this.__wbg_ptr)>>>0}td(){let VV,GV;try{const FV=cV.HxQZ(this.__wbg_ptr);return VV=FV[0],GV=FV[1],dV(FV[0],FV[1])}finally{cV.SyiR(VV,GV,1)}}md(){const VV=cV.jiKR(this.__wbg_ptr);var GV=KV(VV[0],VV[1]).slice();return cV.SyiR(VV[0],4*VV[1],4),GV}bX(){const VV=cV.OIyK(this.__wbg_ptr);var GV,FV,kV=(GV=VV[0],FV=VV[1],GV>>>=0,IV().subarray(GV/8,GV/8+FV)).slice();return cV.SyiR(VV[0],8*VV[1],8),kV}hX(){return cV.E3v8(this.__wbg_ptr)>>>0}FM(VV){const GV=cV.VOeX(this.__wbg_ptr,VV);if(GV[1])throw wV(GV[0])}kM(){cV.W2wh(this.__wbg_ptr)}lM(){cV.Xfth(this.__wbg_ptr)}GM(){const VV=cV.Rrou(this.__wbg_ptr);if(VV[1])throw wV(VV[0])}KM(){return cV.FAQn(this.__wbg_ptr)>>>0}iM(){const VV=cV.ULAK(this.__wbg_ptr);if(VV[1])throw wV(VV[0])}yM(VV,GV){const FV=cV.MUEK(this.__wbg_ptr,VV,GV);if(FV[1])throw wV(FV[0])}IM(VV){let GV,FV;try{const lV=cV.n9m2(this.__wbg_ptr,VV);var kV=lV[0],iV=lV[1];if(lV[3])throw kV=0,iV=0,wV(lV[2]);return GV=kV,FV=iV,dV(kV,iV)}finally{cV.SyiR(GV,FV,1)}}dM(VV){return cV.dARq(this.__wbg_ptr,VV)>>>0}XM(VV){return cV.pLhu(this.__wbg_ptr,VV)>>>0}QX(){const VV=cV.HNsD(this.__wbg_ptr);var GV=KV(VV[0],VV[1]).slice();return cV.SyiR(VV[0],4*VV[1],4),GV}MM(){return 0!==cV.MNxN(this.__wbg_ptr)}constructor(VV,GV,FV,kV,iV,lV){const KV=YV(VV,cV.UB3s,cV.wvln),yV=pV,dV=gV(GV,cV.UB3s),XV=pV,MV=function(VV,GV){const FV=GV(8*VV.length,8)>>>0;return IV().set(VV,FV/8),pV=VV.length,FV}(FV,cV.UB3s),LV=pV,jV=gV(kV,cV.UB3s),RV=pV,eV=gV(iV,cV.UB3s),oV=pV,OV=cV.BiVo(KV,yV,dV,XV,MV,LV,jV,RV,eV,oV,lV);if(OV[2])throw wV(OV[1]);return this.__wbg_ptr=OV[0],fV.register(this,this.__wbg_ptr,this),this}LM(){let VV,GV;try{const FV=cV.NIzd(this.__wbg_ptr);return VV=FV[0],GV=FV[1],dV(FV[0],FV[1])}finally{cV.SyiR(VV,GV,1)}}jM(VV,GV){const FV=YV(VV,cV.UB3s,cV.wvln),kV=pV,iV=gV(GV,cV.UB3s),lV=pV,fV=cV.JMIL(this.__wbg_ptr,FV,kV,iV,lV);if(fV[1])throw wV(fV[0])}RM(){return cV.v912(this.__wbg_ptr)>>>0}eM(){return cV.PHcI(this.__wbg_ptr)>>>0}fM(){return cV.OQA8(this.__wbg_ptr)>>>0}VM(){return cV.begS(this.__wbg_ptr)>>>0}warnings(){let VV,GV;try{const FV=cV.UjRt(this.__wbg_ptr);return VV=FV[0],GV=FV[1],dV(FV[0],FV[1])}finally{cV.SyiR(VV,GV,1)}}}function kV(VV,GV){const FV=YV(VV,cV.UB3s,cV.wvln),kV=pV,iV=cV.Fdm7(FV,kV,GV);if(iV[1])throw wV(iV[0])}function iV(){cV.Oftm()}function lV(){return{__proto__:null,GoIi:{__proto__:null,ibkx:function(VV,GV){return function(VV){eV===RV.length&&RV.push(RV.length+1);const GV=eV;return eV=RV[GV],RV[GV]=VV,GV}(Error(dV(VV,GV)))},cTMO:function(VV,GV){throw new Error(dV(VV,GV))},cClH:function(VV,GV){console.error(dV(VV,GV))}}}}Symbol.dispose&&(FV.prototype[Symbol.dispose]=FV.prototype.free);const fV="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((VV=>cV.cP7R(VV,1)));function KV(VV,GV){return VV>>>=0,MV().subarray(VV/4,VV/4+GV)}let yV=null;function IV(){return null!==yV&&0!==yV.byteLength||(yV=new Float64Array(cV.memory.buffer)),yV}function dV(VV,GV){return function(VV,GV){tV+=GV,tV>=OV&&(oV=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),oV.decode(),tV=GV);return oV.decode(jV().subarray(VV,VV+GV))}(VV>>>0,GV)}let XV=null;function MV(){return null!==XV&&0!==XV.byteLength||(XV=new Uint32Array(cV.memory.buffer)),XV}let LV=null;function jV(){return null!==LV&&0!==LV.byteLength||(LV=new Uint8Array(cV.memory.buffer)),LV}let RV=new Array(1024).fill(void 0);RV.push(void 0,null,!0,!1);let eV=RV.length;function gV(VV,GV){const FV=GV(4*VV.length,4)>>>0;return MV().set(VV,FV/4),pV=VV.length,FV}function YV(VV,GV,FV){if(void 0===FV){const FV=qV.encode(VV),kV=GV(FV.length,1)>>>0;return jV().subarray(kV,kV+FV.length).set(FV),pV=FV.length,kV}let kV=VV.length,iV=GV(kV,1)>>>0;const lV=jV();let fV=0;for(;fV<kV;fV++){const GV=VV.charCodeAt(fV);if(GV>127)break;lV[iV+fV]=GV}if(fV!==kV){0!==fV&&(VV=VV.slice(fV)),iV=FV(iV,kV,kV=fV+3*VV.length,1)>>>0;const GV=jV().subarray(iV+fV,iV+kV);fV+=qV.encodeInto(VV,GV).written,iV=FV(iV,kV,fV,1)>>>0}return pV=fV,iV}function wV(VV){const GV=function(VV){return RV[VV]}(VV);return function(VV){VV<1028||(RV[VV]=eV,eV=VV)}(VV),GV}let oV=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});oV.decode();const OV=2146435072;let tV=0;const qV=new TextEncoder;"encodeInto"in qV||(qV.encodeInto=function(VV,GV){const FV=qV.encode(VV);return GV.set(FV),{read:VV.length,written:FV.length}});let AV,TV,cV,pV=0;function aV(VV,GV){return TV=VV,cV=VV.exports,AV=GV,yV=null,XV=null,LV=null,cV.w3KM(),cV}function BV(VV){if(void 0!==cV)return cV;void 0!==VV&&(Object.getPrototypeOf(VV)===Object.prototype?({module:VV}=VV):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const GV=lV();VV instanceof WebAssembly.Module||(VV=new WebAssembly.Module(VV));return aV(new WebAssembly.Instance(VV,GV),VV)}async function mV(VV){if(void 0!==cV)return cV;void 0!==VV&&(Object.getPrototypeOf(VV)===Object.prototype?({module_or_path:VV}=VV):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const GV=lV();("string"===typeof VV||"function"===typeof Request&&VV instanceof Request||"function"===typeof URL&&VV instanceof URL)&&(VV=fetch(VV));const{instance:FV,module:kV}=await async function(VV,GV){if("function"===typeof Response&&VV instanceof Response){if(!VV.ok)throw new Error(`failed to fetch Wasm: ${VV.status} ${VV.statusText} fetching \'${VV.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(VV,GV)}catch(FV){if(!function(VV){switch(VV){case"basic":case"cors":case"default":return!0}return!1}(VV.type)||"application/wasm"===VV.headers.get("Content-Type"))throw FV;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",FV)}const kV=await VV.arrayBuffer();return await WebAssembly.instantiate(kV,GV)}{const FV=await WebAssembly.instantiate(VV,GV);return FV instanceof WebAssembly.Instance?{instance:FV,module:VV}:FV}}(await VV,GV);return aV(FV,kV)}let DV=null,CV=null;function UV(VV){if(null!==CV)throw CV;if(null===DV)try{const{memory:FV}=BV({module:VV});DV={wasm:GV,memory:FV}}catch(FV){throw CV=function(VV,GV){return new Error(`${VV}: ${GV instanceof Error?`${GV.name}: ${GV.message}`:String(GV)}`,{cause:GV})}("instantiate",FV),CV}return DV}function JV(VV){return VV instanceof Error?VV.message:String(VV)}const EV=0,uV=1,rV=2,ZV=3,WV=4;Error;function vV(VV){return`the texture module didn\'t load (${JV(VV)})`}function SV(VV){return""===VV?[]:VV.split("\\0")}const PV=self;let HV=null,nV=null,xV=EV,sV=0;function NV(VV){const GV=performance.now();var FV,kV;(VV!==xV||GV-sV>=1e3)&&(xV=VV,sV=GV,PV.postMessage({type:"progress",stage:VV,wasmBytes:null!==(FV=null===(kV=nV)||void 0===kV?void 0:kV.buffer.byteLength)&&void 0!==FV?FV:0}))}const{FileReaderSync:zV}=self;function bV(VV){return(new zV).readAsDataURL(new Blob([VV],{type:"image/png"}))}function hV(VV,GV){PV.postMessage({type:"sheet",sheet:VV,pixels:GV},[GV.buffer])}function QV(VV){let GV;NV(uV);try{GV=UV(VV.module)}catch(fV){return void PV.postMessage({type:"failed",reason:vV(fV),moduleLoad:!0})}nV=GV.memory,NV(rV);const{assets:FV,layerCap:kV,warnings:iV,generator:lV}=function(VV,GV,FV,kV,iV,lV,fV){var KV;const{wasm:yV,memory:IV}=VV,{strings:dV,blocks:XV,numbers:MV,index:LV,armour:jV}=GV,RV=new yV.UV(dV,XV,MV,LV,jV,FV),eV=kV.sources.map((VV=>(null===lV||void 0===lV||lV(rV),RV.fi(VV)))),gV=new Uint32Array(2*kV.sourceOfName.length);for(const[pV,aV]of kV.sourceOfName.entries())gV[2*pV]=pV,gV[2*pV+1]=eV[aV];RV.jM(kV.names,gV),null===lV||void 0===lV||lV(ZV),RV.yM(iV,null!==(KV=null===fV||void 0===fV?void 0:fV.layers)&&void 0!==KV?KV:0),null===lV||void 0===lV||lV(WV);const YV={};for(const[pV,aV]of SV(RV.LM()).entries())null===lV||void 0===lV||lV(WV),YV[aV]=RV.IM(pV);const wV={},oV=RV.ll(),OV=new Map;for(const[pV,aV]of SV(RV.If()).entries()){const VV=oV[pV];OV.has(VV)||(null===lV||void 0===lV||lV(WV),OV.set(VV,RV.IM(VV))),wV[aV]=OV.get(VV)}RV.kM();const tV=Array.from(RV.QX()),qV=[],AV=[],TV=(VV,GV)=>new Uint8ClampedArray(IV.buffer,VV,GV).slice();if(fV){for(let VV=0;VV<tV.length;VV++)null===lV||void 0===lV||lV(WV),RV.FM(VV),RV.GM(),qV.push(fV.dataUrl(new Uint8Array(IV.buffer,RV.fM(),RV.eM()))),fV.onSheet(VV,TV(RV.VM(),RV.RM()));RV.lM()}const cV=RV.KM();for(let pV=cV;pV<cV+RV.sy();pV++)null===lV||void 0===lV||lV(WV),qV.push(RV.IM(pV)),AV.push(TV(RV.XM(pV),RV.dM(pV)));return{assets:{rotatedBlockTextures:YV,animatedBlockTextures:wV,blockAtlasArr:qV,blockAtlasPixels:AV,armourAtlas:RV.IM(RV.xf()),imagesPerAtlas:tV,blockAtlasWidth:RV.hX()},layerCap:RV.MM()?iV:0,warnings:RV.warnings(),generator:RV}}(GV,VV.inputs,VV.isDefaultPack,{sources:VV.sources,names:VV.names,sourceOfName:VV.sourceOfName},VV.maxLayerWidth,NV,VV.sheetLayers>0?{layers:VV.sheetLayers,onSheet:hV,dataUrl:bV}:void 0);HV=lV,PV.postMessage({type:"required",assets:FV,layerCap:kV,warnings:iV},FV.blockAtlasPixels.map((VV=>VV.buffer)))}self.onmessageerror=()=>{PV.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=VV=>{let{data:GV}=VV;try{"required"===GV.type?QV(GV):function(){if(!HV)throw new Error("No required assets to follow");const{colours:VV,warnings:GV}=function(VV){return VV.iM(),{colours:{blocks:VV.td(),counts:VV.md(),values:VV.bX()},warnings:VV.warnings()}}(HV);PV.postMessage({type:"optional",...VV,warnings:GV},[VV.counts.buffer,VV.values.buffer])}()}catch(FV){const VV=JV(FV),GV=FV instanceof WebAssembly.RuntimeError?`wasm trapped (${VV})`:VV;PV.postMessage({type:"failed",reason:GV,stack:FV instanceof Error?FV.stack:void 0})}}})();', "Worker", void 0, FV.p + "generation.worker.13a6dd37.worker.js")
     }
+    var yV = FV(3376),
+      IV = FV(41465),
+      dV = FV(10381);
+    let XV = null;
 
-    function cI() {
-      return HI ?? vI([...yI.keys()])
+    function MV() {
+      return XV ??= (async () => (0, IV.e)((() => (0, yV.I)(new URL(new URL(new FV.U(FV(41471)).href, globalThis.location?.href).href), (0, dV.e)("bloxd_wasm_textures", "optional")))))().catch((VV => {
+        throw function(VV, GV) {
+          return new Error(`${VV}: ${GV instanceof Error?`${GV.name}: ${GV.message}`:String(GV)}`, {
+            cause: GV
+          })
+        }((0, yV.N)(VV), VV)
+      })), XV
     }
+    var LV = FV(3374),
+      jV = (FV(41451), FV(6262), FV(6255));
+    FV(2461), FV(41457), FV(41463);
+    FV(1021);
 
-    function JI(II, LI, eI) {
-      if (null === GI) GI = CI(II, LI, eI?.memoryMaximumBytes);
-      else if (function(II, LI, eI) {
-          LI !== II.build ? console.warn(`Bloxd wasm: ${LI.name} was asked for after ${II.build.name} started loading, which this thread keeps`) : eI.name !== II.workers.name && console.warn(`Bloxd wasm: ${eI.name} was asked for workers after ${II.workers.name}, which this thread keeps`)
-        }(GI, II, LI), GI.recycled && null !== GI.my.compiled) return GI = pI(GI.build, GI.workers, GI.my.compiled, eI?.memoryMaximumBytes ?? GI.memoryMaximumBytes), GI.loaded;
-      return eI?.reloadFailedDownload && !uI && (0, AI.M)() && (uI = !0, GI = CI(GI.build, GI.workers, GI.memoryMaximumBytes)), GI.loaded
+    function RV() {
+      return "undefined" === typeof WebAssembly
     }
+    var eV = FV(6276),
+      gV = FV(6270),
+      YV = FV(6238);
 
-    function BI() {
-      return null !== GI && !GI.recycled && null !== GI.my.compiled && "ready" === (0, AI.t)() && (0, AI.g)() === GI.build && "function" === typeof GI.build.bindings.dH
-    }
-
-    function hI() {
-      return !(null === GI || !BI()) && (GI.build.bindings.dH(), (0, AI.Q)(), TI.clear(), GI = {
-        ...GI,
-        loaded: (0, XI.e)((II => {
-          II(!1)
-        })),
-        recycled: !0
-      }, !0)
+    function wV(VV) {
+      return "" === VV ? [] : VV.split("\0")
     }
 
-    function pI(II, LI, eI, XI) {
-      const aI = (0, AI.x)((() => ((0, SI.s)(), TI.clear(), TI.set(II.name, {
-        path: "my",
-        ms: 0
-      }), TI.set(LI.name, {
-        path: "my",
-        ms: 0
-      }), Promise.resolve(eI))), II, XI);
-      return {
-        build: II,
-        workers: LI,
-        memoryMaximumBytes: XI,
-        loaded: aI,
-        my: {
-          compiled: eI
-        },
-        recycled: !1
-      }
+    function oV(VV) {
+      if ("" !== VV)
+        for (const GV of VV.split("\n")) console.error(GV)
     }
 
-    function zI(II) {
-      if (null === GI) return (0, XI.e)((II => {
-        II(!1)
-      }));
-      if (!GI.recycled && (0, AI.L)()) {
-        const {
-          build: LI,
-          workers: eI,
-          my: AI
-        } = GI, XI = II ?? GI.memoryMaximumBytes;
-        GI = null === AI.compiled ? CI(LI, eI, XI) : pI(LI, eI, AI.compiled, XI)
-      }
-      return GI.loaded
-    }
-
-    function dI(II, LI, eI) {
-      if (null !== GI) return (0, XI.d)([]);
-      const AI = II.filter((II => !yI.has(II.name))).map((II => {
-        const AI = new AbortController,
-          SI = () => {
-            uI.downloaded = !1, null !== GI && AI.abort()
-          },
-          uI = {
-            compiled: (0, aI.e)((() => (0, fI.d)(II, (0, KI.b)(II.name, "ahead"), {
-              priority: LI,
-              VL: AI.signal,
-              onProgress: eI,
-              onDownloaded: () => {
-                uI.downloaded = !0
-              },
-              onRefetch: SI,
-              retries: {
-                onRetry: SI
-              }
-            }))),
-            cancel: AI,
-            downloaded: !1,
-            state: "compiling"
-          };
-        return yI.set(II.name, uI), (0, XI.e)((LI => {
-          (0, XI.n)(uI.compiled, (() => {
-            uI.downloaded = !0, uI.state = "compiled", LI()
-          }), (eI => {
-            uI.state = "failed", AI.signal.aborted || console.warn(`Bloxd wasm: ${II.name}'s compile ahead of the load failed: the load compiles it afresh`, eI), LI()
-          }))
-        }))
-      }));
-      return (0, XI.d)(AI)
-    }
-
-    function CI(II, LI, eI) {
-      HI ??= vI(LI.name === II.name ? [II.name] : [II.name, LI.name]);
-      const aI = {
-          compiled: null
-        },
-        KI = (0, AI.x)((async () => {
-          (0, SI.s)(), TI.clear();
-          const eI = mI(II),
-            AI = LI.name === II.name ? eI : mI(LI);
-          for (const {
-              cancel: II
-            }
-            of yI.values()) II.abort();
-          yI.clear(), await (0, XI.d)([eI, AI]);
-          const KI = await eI,
-            fI = await AI;
-          return (0, SI.s)(), aI.compiled = {
-            module: KI,
-            workerModule: fI
-          }, aI.compiled
-        }), II, eI);
-      return {
-        build: II,
-        workers: LI,
-        memoryMaximumBytes: eI,
-        loaded: KI,
-        my: aI,
-        recycled: !1
-      }
-    }
-
-    function wI(II) {
-      return TI.get(II)
-    }
-
-    function mI(II) {
-      let LI = performance.now();
-      const eI = yI.get(II.name);
-      yI.delete(II.name);
-      const AI = !0 === eI?.downloaded ? eI : void 0;
-      return void 0 !== eI && void 0 === AI && eI.cancel.abort(), (0, XI.e)(((eI, KI) => {
-        const SI = (AI, XI) => {
-            TI.set(II.name, {
-              path: XI,
-              ms: performance.now() - LI
-            }), eI(AI)
-          },
-          fI = () => {
-            (0, XI.n)(sI(II, "load", {}, (() => {
-              (0, aI.j)() && (LI = performance.now())
-            })), (II => {
-              let {
-                module: LI,
-                path: eI
-              } = II;
-              SI(LI, eI)
-            }), KI)
-          };
-        void 0 === AI ? fI() : (0, XI.n)(AI.compiled, (II => {
-          SI(II, "ahead")
-        }), fI)
-      }))
-    }
-    async function UI(II, LI) {
-      const {
-        module: eI
-      } = await sI(II, "optional", {
-        retries: LI
-      });
-      return eI
-    }
-    async function sI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        AI = arguments.length > 3 ? arguments[3] : void 0;
-      const XI = () => (AI?.(), (0, fI.e)(II, (0, KI.b)(II.name, LI), eI));
-      return await ("optional" === LI ? (0, aI.h)(XI) : (0, aI.e)(XI))
-    }
-  },
-  43999: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => XI,
-      h: () => AI
-    });
-    const AI = {
-      name: "bloxd_wasm_workers",
-      url: function() {
-        return new eI.U(eI(44005))
-      }
-    };
-    const XI = {
-      name: "bloxd_wasm_models",
-      url: function() {
-        return new eI.U(eI(44008))
-      }
-    }
-  },
-  41455: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => fI,
-      h: () => GI,
-      j: () => uI,
-      l: () => aI
-    });
-    var AI = eI(3275);
-    let XI = null;
-
-    function aI() {
-      if (null === XI) {
-        const II = (0, AI.e)((II => {
-          II()
-        }));
-        XI = {
-          core: II,
-          optional: II
+    function OV(VV, GV) {
+      return async function(VV, GV) {
+        const FV = Object.keys(VV),
+          kV = [],
+          iV = new Map,
+          lV = new Uint32Array(FV.length);
+        for (const [fV, KV] of FV.entries()) {
+          const {
+            url: GV
+          } = VV[KV];
+          iV.has(GV) || (iV.set(GV, kV.length), kV.push(GV)), lV[fV] = iV.get(GV)
         }
-      }
-    }
-
-    function KI(II) {
-      return (0, AI.e)((LI => {
-        const eI = () => {
-          LI()
-        };
-        (0, AI.n)(II, eI, eI)
-      }))
-    }
-
-    function SI(II, LI) {
-      return (0, AI.e)(((eI, XI) => {
-        const aI = () => {
-          let II;
-          try {
-            II = LI()
-          } catch (aI) {
-            return void XI(aI)
-          }(0, AI.n)(II, eI, XI)
-        };
-        (0, AI.n)(II, aI, aI)
-      }))
-    }
-
-    function fI(II) {
-      if (null === XI) return II();
-      const LI = SI(XI.core, II);
-      return XI.core = KI(LI), LI
-    }
-
-    function GI(II) {
-      if (null === XI) return II();
-      const LI = XI.optional,
-        eI = SI((0, AI.e)((II => {
-          const eI = () => {
-              II()
-            },
-            aI = () => {
-              (0, AI.n)((0, AI.e)((II => {
-                const LI = () => {
-                  const eI = XI?.core;
-                  if (void 0 === eI) return void II();
-                  const aI = () => {
-                    XI?.core === eI ? II() : LI()
-                  };
-                  (0, AI.n)(eI, aI, aI)
-                };
-                LI()
-              })), eI, eI)
+        return {
+          sources: await GV(kV),
+          names: FV.join("\0"),
+          sourceOfName: lV
+        }
+      }(VV, (async VV => {
+        const FV = await async function(VV, GV) {
+          const FV = new AbortController,
+            kV = () => {
+              FV.abort()
             };
-          (0, AI.n)(LI, aI, aI)
-        })), II);
-      return XI.optional = KI(eI), eI
-    }
-
-    function uI() {
-      return null !== XI
-    }
-  },
-  10110: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => KI
-    });
-    var AI = eI(3263);
-    const XI = {
-      bloxd_wasm: () => "41ae748d997eb95d68b16644fe095d771e5af79406b90bcfbe0c7739217aadea",
-      bloxd_wasm_client: () => "4f05507a3163c9064c5390a99f1eed9c8e3ed6cad54e97c8366cbe58ef8eefc7",
-      bloxd_wasm_workers: () => "216cb6ea49d65edf1573b2acb70e83ac98f4893ec6d868f83766d49b97b514bc",
-      bloxd_wasm_models: () => "ce3f20827477061bd38e91919f31f69ddf5f63954c1bb5a71862be113d24ca48",
-      bloxd_wasm_webgpu: () => "215b9fce81f96f024a3e02e474d85a82191dc3d53b0a04c05587d30973d69c5e",
-      bloxd_wasm_webgl: () => "aa9b1155bcfef1821d46a4c5ed09c54531e8ce0f35fa697681ac06e0069e9498",
-      bloxd_wasm_webgl1: () => "1d97cb9a46c78d80f3988de9e33db874bbd2f7cd537f2b9410e45296355854e4",
-      bloxd_wasm_replay: () => "d5a85dd719e2785bcaba0f10922dd299af9daf6a6b09b2f1bb256d398ae4063b",
-      bloxd_wasm_recorder: () => "9d99761186d18cc043e759de6804b6dc855cb707add0965578ad185706893632",
-      bloxd_wasm_anim: () => "6f849d9c182c0faa0be396880417f5e7c4a2bfce458771d023d8e2f35abddcd6",
-      bloxd_wasm_textures: () => "b6a16d90710ed98f0b18fdc4649b0217140e4edf8c7ece8b5e55185a590f7024",
-      bloxd_wasm_shader_pack: () => "80947b7b0efa3c4d5c4968979c77c82288f6c3c1804f29e66d000b365e44bb13"
-    };
-    var aI = eI(7475);
-
-    function KI(II, LI) {
-      const eI = Object.prototype.hasOwnProperty.call(XI, II) ? XI[II]() : void 0;
-      if (void 0 !== eI) return {
-        sha256: eI,
-        onMismatch: () => {
-          (0, aI.o)(II, LI)
-        },
-        onReloaded: () => {
-          (0, aI.o)(II, "reload")
-        }
-      };
-      throw new AI.j(`${II} has no release digest, so this build refuses it`)
-    }
-  },
-  44028: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => uI,
-      d: () => yI,
-      f: () => GI,
-      g: () => fI
-    });
-    var AI = eI(3272),
-      XI = eI(3263),
-      aI = eI(44030);
-    const KI = new Map;
-    let SI = null;
-
-    function fI(II) {
-      const LI = II.url();
-      KI.set(LI.href, {
-        url: LI,
-        replace: !0 === KI.get(LI.href)?.replace
-      })
-    }
-
-    function GI(II) {
-      const LI = II.url();
-      (0, aI.h)(LI), KI.set(LI.href, {
-        url: LI,
-        replace: !0
-      })
-    }
-
-    function uI() {
-      let II = 0;
-      for (const {
-          url: LI,
-          replace: eI
-        }
-        of KI.values())(0, aI.f)(LI, eI) && II++;
-      return {
-        due: KI.size - II,
-        filledBefore: II
-      }
-    }
-
-    function yI() {
-      return SI ??= async function() {
-        const II = {
-          downloaded: 0,
-          failed: 0
-        };
-        for (const [eI, {
-            url: SI,
-            replace: fI
-          }] of [...KI])
-          if ((0, aI.f)(SI, fI)) KI.delete(eI);
-          else {
-            try {
-              await (0, XI.A)(SI, {
-                priority: "low",
-                cache: fI ? "reload" : "default",
-                keep: !1
-              })
-            } catch (LI) {
-              console.warn(`Bloxd wasm: ${eI} didn't download for the HTTP cache: its next load takes its copy again: ${(0,AI.h)(LI)}`), II.failed++;
-              continue
-            }
-            KI.delete(eI), (0, aI.l)(SI, fI), II.downloaded++
-          } return II
-      }().finally((() => {
-        SI = null
-      })), SI
-    }
-  },
-  44030: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => yI,
-      f: () => cI,
-      h: () => HI,
-      k: () => TI,
-      l: () => JI
-    });
-    const AI = "bloxd-wasmDownloaded",
-      XI = "bloxd-wasmFilled",
-      aI = 12;
-
-    function KI(II) {
-      return II.pathname.slice(II.pathname.lastIndexOf("/") + 1)
-    }
-
-    function SI(II) {
-      try {
-        if ("undefined" === typeof localStorage) return null;
-        const LI = JSON.parse(localStorage.getItem(II) ?? "[]");
-        return Array.isArray(LI) ? LI.filter((II => "string" === typeof II)) : []
-      } catch (LI) {
-        return console.warn(`Bloxd wasm: the record ${II} could not be read: taking it as empty`, LI), null
-      }
-    }
-
-    function fI(II, LI, eI) {
-      try {
-        localStorage.setItem(II, JSON.stringify(LI.slice(-aI)))
-      } catch (AI) {
-        console.warn(`Bloxd wasm: ${eI}`, AI)
-      }
-    }
-
-    function GI(II, LI) {
-      return II.filter((II => II !== LI))
-    }
-
-    function uI(II, LI, eI) {
-      const AI = SI(II);
-      null !== AI && fI(II, [...GI(AI, LI), LI], eI)
-    }
-
-    function yI(II) {
-      return function(II, LI) {
-        return SI(II)?.includes(KI(LI)) ?? !1
-      }(AI, II)
-    }
-
-    function TI(II) {
-      uI(AI, KI(II), `${KI(II)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
-    }
-
-    function HI(II) {
-      const LI = SI(AI),
-        eI = KI(II);
-      !0 === LI?.includes(eI) && fI(AI, GI(LI, eI), `${eI} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
-    }
-
-    function vI(II, LI) {
-      return LI ? `${KI(II)}#replace` : KI(II)
-    }
-
-    function cI(II, LI) {
-      return SI(XI)?.includes(vI(II, LI)) ?? !1
-    }
-
-    function JI(II, LI) {
-      uI(XI, vI(II, LI), `${KI(II)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), TI(II)
-    }
-  },
-  44019: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => jI,
-      d: () => EI,
-      g: () => QI,
-      h: () => MI
-    });
-    var AI = eI(3272),
-      XI = eI(3263),
-      aI = eI(3275),
-      KI = eI(44028),
-      SI = eI(44030),
-      fI = eI(7475);
-    const GI = Reflect.apply,
-      uI = "undefined" === typeof Worker ? void 0 : Worker,
-      yI = uI?.prototype.postMessage,
-      TI = uI?.prototype.terminate,
-      HI = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      vI = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      cI = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      JI = function() {
-        try {
-          return (0, fI.f)(uI, "Worker", !0) && (0, fI.f)(yI, "postMessage") && (0, fI.f)(TI, "terminate") && (0, fI.f)(cI, "buffer") && void 0 !== HI && void 0 !== vI
-        } catch {
-          return !1
-        }
-      }();
-    let BI = !1;
-
-    function hI() {
-      return JI && !BI
-    }
-    class pI {
-      worker = null;
-      failed = !1;
-      constructor() {
-        if (hI()) try {
-          this.worker = dI(), GI(HI, this.worker, ["error", () => {
-            this.failed = !0
-          }])
-        } catch {
-          this.stop()
-        }
-      }
-      take() {
-        const II = this.worker;
-        if (this.worker = null, null !== II && this.failed) throw GI(TI, II, []), new Error("it did not run");
-        return II
-      }
-      stop() {
-        const II = this.worker;
-        this.worker = null, null !== II && GI(TI, II, [])
-      }
-    }
-    class zI {
-      decoded;
-      worker;
-      reject;
-      constructor(II, LI, eI, KI, SI) {
-        try {
-          this.worker = SI?.take() ?? dI()
-        } catch (uI) {
-          throw BI = !0, new Error(`The zstd decoder's worker did not start: ${(0,AI.h)(uI)}`)
-        }
-        const fI = this.worker;
-        this.decoded = (0, aI.e)(((LI, aI) => {
-          this.reject = aI;
-          const SI = (II, LI) => {
-            GI(HI, fI, [II, LI])
-          };
-          SI("message", (II => {
-            KI();
-            try {
-              const aI = GI(vI, II, []);
-              if (!0 === aI) LI();
-              else {
-                if ("string" === typeof aI) throw aI.startsWith(AI.e) && (BI = !0), new Error(aI);
-                eI(aI, GI(XI.r, aI, []))
+          GV.addEventListener("abort", kV);
+          try {
+            const GV = await Promise.all(VV.map((async VV => {
+              try {
+                const GV = await fetch(VV, {
+                  signal: FV.signal
+                });
+                if (!GV.ok) throw new Error(`HTTP ${GV.status}`);
+                return [VV, await GV.blob()]
+              } catch (GV) {
+                throw FV.abort(), new eV.k(eV.g.Fetch, `fetching ${VV} failed: ${(0,gV.f)(GV)}`)
               }
-            } catch (uI) {
-              aI(uI)
+            })));
+            return new Map(GV)
+          } finally {
+            GV.removeEventListener("abort", kV)
+          }
+        }(VV.filter((VV => !VV.startsWith("data:"))), GV);
+        return Promise.all(VV.map((VV => {
+          var GV;
+          return (0, YV.e)(null !== (GV = FV.get(VV)) && void 0 !== GV ? GV : VV)
+        })))
+      }))
+    }
+
+    function tV(VV, GV) {
+      const FV = eV.k.from(VV, GV ? eV.g.Optional : eV.g.Error);
+      return FV.code !== eV.g.Fetch && FV.code !== eV.g.Error && (0, jV.f)(FV.message), FV
+    }
+
+    function qV(VV) {
+      return VV.message ? new Error(`the texture worker failed: ${VV.message}`) : new eV.k(eV.g.Load, "the texture worker failed to start")
+    }
+    class AV {
+      constructor(VV) {
+        this.worker = VV, this.failure = void 0, this.abandonStep = null, VV.addEventListener("error", (VV => {
+          VV.preventDefault(), this.failure ??= qV(VV)
+        }))
+      }
+      static async generateRequired(VV, GV, FV, lV) {
+        let fV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : eV.b,
+          yV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const IV = function() {
+          if (RV()) return "this browser has no WebAssembly";
+          const VV = (0, LV.s)();
+          return "compile" === VV || "instantiate" === VV ? `the core wasm didn't load here (${(0,LV.h)()})` : null
+        }();
+        if (null !== IV) throw tV(new eV.k(eV.g.Load, IV), !1);
+        let dV;
+        const XV = new AbortController;
+        try {
+          dV = new AV(function() {
+            try {
+              return new KV
+            } catch (VV) {
+              throw new eV.k(eV.g.Load, `the texture worker failed to start: ${(0,gV.f)(VV)}`)
             }
-          })), SI("error", (() => {
-            BI = !0, aI(new Error("The zstd decoder's worker did not run"))
-          })), SI("messageerror", (() => {
-            aI(new Error(`${II}'s decoder sent a piece that could not be read`))
-          }))
-        })), (0, XI.M)(this.decoded), GI(yI, fI, [
-          [II, LI]
-        ])
+          }());
+          const IV = MV().catch((VV => {
+              throw new eV.k(eV.g.Load, function(VV) {
+                return `the texture module didn't load (${(0,gV.f)(VV)})`
+              }(VV))
+            })),
+            LV = (async () => {
+              const lV = function(VV, GV, FV) {
+                const kV = [],
+                  iV = new Map,
+                  lV = VV => {
+                    let GV = iV.get(VV);
+                    return void 0 === GV && (GV = kV.length, kV.push(VV), iV.set(VV, GV)), GV
+                  },
+                  fV = [],
+                  KV = [],
+                  yV = new Map,
+                  IV = (VV, GV) => {
+                    const FV = "object" === typeof VV && null !== VV && "animTextures" in VV ? VV.animTextures : void 0;
+                    if (!Array.isArray(FV) || !FV.every((VV => "string" === typeof VV))) throw new Error(`Block ${GV} has textureInfo the encoding doesn't cover`);
+                    fV.push(FV.length, ...FV.map(lV))
+                  };
+                let dV = 0;
+                for (const LV in VV) {
+                  const GV = VV[LV];
+                  fV.push(lV(LV));
+                  const FV = (GV.transTex ? 1 : 0) | (GV.gM ? 2 : 0) | (GV.particlesIgnoreBlack ? 4 : 0),
+                    kV = "string" === typeof GV.itemTexture ? lV(GV.itemTexture) : 4294967295,
+                    iV = `${FV},${kV}`,
+                    XV = GV.textureInfo,
+                    MV = yV.get(XV);
+                  if ((null === MV || void 0 === MV ? void 0 : MV.fields) !== iV)
+                    if (yV.set(XV, {
+                        entry: dV++,
+                        fields: iV
+                      }), fV.push(1, FV, kV), "string" === typeof XV) fV.push(1, lV(XV));
+                    else if (Array.isArray(XV)) {
+                    fV.push(3, XV.length);
+                    for (const VV of XV) "string" === typeof VV ? fV.push(0, lV(VV)) : "number" === typeof VV ? (fV.push(2, KV.length), KV.push(VV)) : (fV.push(1), IV(VV, LV))
+                  } else XV ? (fV.push(2), IV(XV, LV)) : fV.push(0);
+                  else fV.push(0, MV.entry), dV++
+                }
+                const XV = [];
+                for (const LV in GV) XV.push(lV(LV), GV[LV]);
+                const MV = new Uint32Array(FV.map(lV));
+                return {
+                  strings: kV.join("\0"),
+                  blocks: new Uint32Array(fV),
+                  numbers: new Float64Array(KV),
+                  index: new Uint32Array(XV),
+                  armour: MV
+                }
+              }(VV, GV, kV.f.map(iV.d));
+              return {
+                inputs: lV,
+                sources: await OV(FV, XV.signal)
+              }
+            })(),
+            [jV, {
+              inputs: RV,
+              sources: YV
+            }] = await Promise.all([IV, LV]),
+            wV = [RV.blocks.buffer, RV.numbers.buffer, RV.index.buffer, RV.armour.buffer, YV.sourceOfName.buffer];
+          for (const VV of YV.sources) wV.push(VV.buffer);
+          const tV = [],
+            {
+              assets: qV,
+              layerCap: TV,
+              warnings: cV
+            } = await dV.request({
+              type: "required",
+              module: jV,
+              inputs: RV,
+              isDefaultPack: lV,
+              maxLayerWidth: fV,
+              sheetLayers: yV,
+              ...YV
+            }, wV, ((VV, GV) => {
+              tV[VV] = GV
+            }));
+          return yV > 0 && (qV.blockAtlasPixels = function(VV, GV) {
+            const FV = [];
+            for (let kV = 0; kV < GV; kV++) {
+              const iV = VV[kV];
+              if (void 0 === iV) throw new Error(`the texture worker's sheet ${kV} of ${GV} didn't arrive`);
+              FV.push(iV)
+            }
+            return FV
+          }(tV, qV.imagesPerAtlas.length)), oV(cV), {
+            assets: qV,
+            layerCap: TV,
+            worker: dV
+          }
+        } catch (YV) {
+          var jV;
+          throw XV.abort(), null === (jV = dV) || void 0 === jV || jV.terminate(), tV(YV, !1)
+        }
       }
-      push(II) {
-        GI(yI, this.worker, [II, [GI(cI, II, [])]])
-      }
-      end() {
-        GI(yI, this.worker, [null])
-      }
-      markWorkerFailed() {
-        BI = !0
-      }
-      fail(II) {
-        this.reject(II), this.terminate()
+      async generateOptional() {
+        let VV;
+        try {
+          VV = await this.request({
+            type: "optional"
+          }, [])
+        } catch (GV) {
+          throw tV(GV, !0)
+        } finally {
+          this.terminate()
+        }
+        return oV(VV.warnings),
+          function(VV) {
+            let {
+              blocks: GV,
+              counts: FV,
+              values: kV
+            } = VV;
+            const iV = {};
+            let lV = 0;
+            for (const [fV, KV] of wV(GV).entries()) {
+              const VV = [];
+              for (let GV = 0; GV < FV[fV]; GV++, lV += 3) VV.push([kV[lV], kV[lV + 1], kV[lV + 2]]);
+              iV[KV] = VV
+            }
+            return iV
+          }(VV)
       }
       terminate() {
-        GI(TI, this.worker, [])
+        var VV;
+        this.worker.terminate(), null === (VV = this.abandonStep) || void 0 === VV || VV.call(this)
       }
-    }
-
-    function dI() {
-      if (globalThis.Worker !== uI) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(eI.p + eI.u(93), eI.b), {
-        name: "wasmZstdDecoder",
-        type: "module"
-      })
-    }
-    const CI = Reflect.apply,
-      wI = ArrayBuffer,
-      mI = "undefined" === typeof Response ? void 0 : Response,
-      UI = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      sI = function() {
-        let II;
-        void 0 !== UI && new UI({
-          __proto__: null,
-          start(LI) {
-            const {
-              enqueue: eI,
-              close: AI,
-              error: XI
-            } = Object.getPrototypeOf(LI);
-            II = {
-              enqueue: eI,
-              close: AI,
-              error: XI
-            }
-          }
-        }, {
-          __proto__: null
-        });
-        return II
-      }(),
-      WI = function() {
-        try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== sI && (0, fI.f)(mI, "Response", !0) && (0, fI.f)(UI, "ReadableStream", !0) && (0, fI.f)(sI.enqueue, "enqueue") && (0, fI.f)(sI.close, "close") && (0, fI.f)(sI.error, "error") && (0, fI.f)(XI.P, "body") && (0, fI.f)(XI.E, "getReader") && (0, fI.f)(XI.O, "read")
-        } catch {
-          return !1
-        }
-      }();
-    async function FI(II, LI, eI, KI, SI, fI, GI) {
-      const uI = new wI(LI),
-        {
-          controller: yI,
-          compiled: TI
-        } = function(II) {
-          try {
-            let II;
-            const LI = new UI({
-                __proto__: null,
-                start(LI) {
-                  II = LI
-                }
-              }, {
-                __proto__: null
-              }),
-              eI = new mI(LI, {
-                __proto__: null,
-                headers: {
-                  __proto__: null,
-                  "Content-Type": "application/wasm"
-                }
-              });
-            return {
-              controller: II,
-              compiled: (0, XI.M)((0, XI.v)((0, XI.X)(eI)))
-            }
-          } catch (LI) {
-            throw new Error(`${II} could not be streamed into a compile: ${(0,AI.h)(LI)}`)
-          }
-        }(II),
-        {
-          enqueue: HI,
-          close: vI,
-          error: cI
-        } = sI,
-        JI = II => {
-          try {
-            CI(cI, yI, [II])
-          } catch {}
-        };
-      let BI = 0;
-      const hI = (eI, AI) => {
-        if (BI + AI > LI) throw new Error(`${II} decoded past its module's ${LI} bytes`);
-        CI(XI.S, new XI.n(uI), [new XI.n(eI), BI]);
-        try {
-          CI(HI, yI, [new XI.n(uI, BI, AI)])
-        } catch {}
-        BI += AI
-      };
-      let pI, dI;
-      try {
-        pI = new zI(II, LI, hI, KI, GI)
-      } catch (DI) {
-        throw JI(DI), DI
-      }
-      const WI = II => {
-        pI.fail(II), void 0 !== dI && lI(dI)
-      };
-      let FI = !1;
-      eI.addEventListener("abort", (() => {
-        FI && pI.markWorkerFailed(), WI(new Error(`${II} stalled`))
-      }), {
-        once: !0
-      }), (0, aI.n)(TI, (() => {}), WI);
-      try {
-        let fI;
-        try {
-          fI = await fetch(II, {
-            signal: eI
-          })
-        } catch (DI) {
-          throw new Error(`Fetching ${II} failed: ${(0,AI.h)(DI)}`)
-        }
-        const {
-          ok: GI,
-          status: uI,
-          body: yI
-        } = function(II, LI) {
-          try {
-            const {
-              ok: II,
-              status: eI
-            } = LI;
-            return {
-              ok: II,
-              status: eI,
-              body: CI(XI.P, LI, [])
-            }
-          } catch {
-            throw new Error(`${II} came in a response a page script made`)
-          }
-        }(II, fI);
-        if (!GI) throw new Error(`Fetching ${II} failed: HTTP ${uI}`);
-        KI();
-        const TI = CI(XI.E, yI, []);
-        dI = TI;
-        const HI = () => {
-          lI(TI)
-        };
-        for ((0, aI.n)(pI.decoded, HI, HI);;) {
-          let LI;
-          try {
-            LI = await CI(XI.O, TI, [])
-          } catch (DI) {
-            throw new Error(`Downloading ${II} failed: ${(0,AI.h)(DI)}`)
-          }
-          if (LI.done) break;
-          KI(), pI.push(LI.value)
-        }
-        if (FI = !0, pI.end(), await pI.decoded, SI(), BI !== LI) throw new Error(`${II} ended before its module did`)
-      } catch (DI) {
-        throw JI(DI), WI(DI), DI
-      }
-      pI.terminate();
-      try {
-        CI(vI, yI, [])
-      } catch {}
-      const nI = await TI;
-      return void 0 !== fI && await (0, XI.u)(II, new XI.n(uI), {
-        sha256: fI.sha256,
-        onMismatch: () => {}
-      }), nI
-    }
-
-    function lI(II) {
-      try {
-        (0, XI.M)(II.cancel())
-      } catch {}
-    }
-    const nI = ".zst.bin",
-      DI = 1e3;
-    let OI = !1;
-
-    function MI() {
-      OI = !0
-    }
-    let NI = null;
-
-    function ZI(II) {
-      return NI ??= function() {
-        const II = new Map,
-          LI = "bloxd_wasm_webgpu:6311978,bloxd_wasm_webgl:6835000,bloxd_wasm_webgl1:5510730,bloxd_wasm_workers:506922,bloxd_wasm_models:479877,bloxd_wasm_client:4032678";
-        for (const eI of LI?.split(",") ?? []) {
-          const [LI = "", AI] = eI.split(":"), XI = Number(AI);
-          Number.isInteger(XI) && XI > 0 && II.set(LI, XI)
-        }
-        return II
-      }(), NI.get(II)
-    }
-    async function jI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const fI = ZI(II.name);
-      if (void 0 === fI) return VI(await EI(II, LI, eI), "cold-wasm");
-      const GI = WI && !OI ? new pI : null;
-      let uI;
-      try {
-        if ((0, SI.e)(II.url()) && await async function(II) {
-            const LI = new AbortController;
-            let eI;
-            const AI = (0, aI.e)((II => {
-              eI = setTimeout((() => {
-                LI.abort(), II(null)
-              }), DI)
-            }));
-            try {
-              const eI = fetch(II.href, {
-                  cache: "only-if-cached",
-                  mode: "same-origin",
-                  signal: LI.signal
-                }),
-                KI = await (0, aI.l)([eI, AI]);
-              return !!KI?.ok && ((0, XI.M)(KI.body.cancel()), !0)
-            } catch {
-              return !1
-            } finally {
-              clearTimeout(eI)
-            }
-          }(II.url())) return GI?.stop(), await async function(II, LI, eI, XI) {
-          let aI = !1;
-          const SI = eI && {
-            sha256: eI.sha256,
-            onMismatch: () => {
-              aI = !0
-            }
+      request(VV, GV, FV) {
+        return new Promise(((kV, iV) => {
+          if (void 0 !== this.failure) return void iV(this.failure);
+          let lV = eV.n.None,
+            fV = 0,
+            KV = null;
+          const yV = () => {
+            var VV;
+            null === (VV = KV) || void 0 === VV || VV.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+          };
+          this.abandonStep = () => {
+            yV(), iV(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = GV => {
+            let {
+              data: IV
+            } = GV;
+            var dV;
+            if ("progress" === IV.type) return lV = IV.stage, fV = IV.wasmBytes, void(null === (dV = KV) || void 0 === dV || dV.restart(lV === eV.n.Generating ? eV.c : eV.f));
+            "sheet" === IV.type && FV ? FV(IV.sheet, IV.pixels) : (yV(), "failed" === IV.type ? iV(IV.moduleLoad ? new eV.k(eV.g.Load, IV.reason) : function(VV, GV) {
+              let {
+                reason: FV,
+                stack: kV
+              } = VV;
+              const iV = new Error(TV(FV, GV));
+              void 0 !== kV && (iV.stack = kV);
+              return iV
+            }(IV, fV)) : IV.type !== VV.type ? iV(new Error(`the texture worker answered ${IV.type} to ${VV.type}`)) : kV(IV))
+          }, this.worker.onerror = VV => {
+            yV(), iV(qV(VV))
+          }, this.worker.onmessageerror = () => {
+            yV(), iV(new Error("the texture worker's answer couldn't be read"))
           };
           try {
-            return VI(await EI(II, SI, {
-              ...XI,
-              reloadOnMismatch: !1
-            }), "warm")
-          } catch (fI) {
-            const SI = await xI(II, LI, eI, null);
-            if (null === SI) {
-              if (!aI) throw fI;
-              console.warn(`${(0,AI.h)(fI)}: downloading it again past the HTTP cache`);
-              const LI = await EI(II, eI, {
-                ...XI,
-                reload: !0
-              });
-              return eI?.onReloaded?.(), VI(LI, "warm-reloaded")
-            }
-            return console.warn(`${II.url().href} from the HTTP cache failed: ${(0,AI.h)(fI)}: loaded its copy instead`), (0, KI.f)(II), VI(SI, aI ? "warm-refused" : "warm-broken")
+            this.worker.postMessage(VV, GV), KV = (0, eV.o)((() => {
+              yV();
+              const GV = new eV.k("required" === VV.type ? `${eV.g.Stalled}${lV}` : eV.g.Optional, TV("the texture worker stopped responding", fV));
+              iV(GV)
+            }))
+          } catch (IV) {
+            yV(), iV(IV)
           }
-        }(II, fI, LI, eI);
-        uI = await xI(II, fI, LI, GI)
-      } finally {
-        GI?.stop()
+        }))
       }
-      return null !== uI ? ((0, KI.g)(II), VI(uI, "cold-worker")) : VI(await EI(II, LI, eI), "cold-wasm")
-    }
-    async function QI(II) {
-      const LI = II.url(),
-        eI = void 0 !== ZI(II.name);
-      eI && (0, SI.e)(LI) || await (0, XI.A)((eI ? iI(II) : null) ?? LI, {
-        priority: "low",
-        keep: !1
-      })
     }
 
-    function iI(II) {
-      return !OI && WI && hI() ? `${II.url().href}${nI}` : null
+    function TV(VV, GV) {
+      return GV > 0 ? `${VV}, its module's memory ${Math.round(GV/2**20)} MiB` : VV
     }
+  },
+  41457: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV,
+      c: () => iV,
+      d: () => lV
+    });
+    const kV = 1024,
+      iV = 1024 * kV;
 
-    function VI(II, LI) {
+    function lV(VV) {
+      return (VV / iV).toFixed(1)
+    }
+  },
+  41463: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      d: () => lV,
+      f: () => IV
+    });
+    var kV = FV(15);
+    const iV = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function lV(VV) {
+      if (VV instanceof WebAssembly.RuntimeError) return !0;
+      const GV = VV instanceof Error ? VV.stack : void 0;
+      return "string" === typeof GV && iV.test(GV)
+    }
+    const fV = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function KV(VV) {
+      var GV;
+      let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(VV instanceof Error) || !fV.test(VV.message)) return {};
+      if (!("detached" in FV)) return {
+        arrayBufferDetached: "absent"
+      };
       return {
-        __proto__: null,
-        module: II,
-        path: LI
+        arrayBufferDetached: (0, kV.eb)(null === (GV = (0, kV._)(FV, "detached")) || void 0 === GV ? void 0 : GV.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
+    }
+    const yV = 500;
+
+    function IV(VV) {
+      let GV = "[object Object]";
+      try {
+        GV = String(VV)
+      } catch {}
+      if ("[object Object]" !== GV) return GV;
+      try {
+        var FV, kV;
+        return null !== (FV = null === (kV = JSON.stringify(VV)) || void 0 === kV ? void 0 : kV.slice(0, yV)) && void 0 !== FV ? FV : GV
+      } catch {
+        return GV
+      }
+    }
+  },
+  41449: VV => {
+    VV.exports = function(VV, GV, FV, kV) {
+      var iV = self || window;
+      try {
+        try {
+          var lV;
+          try {
+            lV = new iV.Blob([VV])
+          } catch (IV) {
+            (lV = new(iV.BlobBuilder || iV.WebKitBlobBuilder || iV.MozBlobBuilder || iV.MSBlobBuilder)).append(VV), lV = lV.getBlob()
+          }
+          var fV = iV.URL || iV.webkitURL,
+            KV = fV.createObjectURL(lV),
+            yV = new iV[GV](KV, FV);
+          return fV.revokeObjectURL(KV), yV
+        } catch (IV) {
+          return new iV[GV]("data:application/javascript,".concat(encodeURIComponent(VV)), FV)
+        }
+      } catch (IV) {
+        if (!kV) throw Error("Inline worker is not supported");
+        return new iV[GV](kV, FV)
+      }
+    }
+  },
+  41471: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/bloxd_wasm_textures_bg.6913099c14bae9764a79.wasm"
+  },
+  41465: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => yV,
+      i: () => IV,
+      m: () => dV,
+      n: () => lV
+    });
+    var kV = FV(3382);
+    let iV = null;
+
+    function lV() {
+      if (null === iV) {
+        const VV = (0, kV.k)((VV => {
+          VV()
+        }));
+        iV = {
+          core: VV,
+          optional: VV
+        }
       }
     }
 
-    function EI(II, LI, eI) {
-      return void 0 === ZI(II.name) ? (0, XI.z)(II.url(), LI, eI) : (0, XI.z)(II.url(), LI, {
-        ...eI,
-        hideThen: !0,
-        onDownloaded: () => {
-          (0, SI.k)(II.url()), eI.onDownloaded?.()
-        }
-      })
+    function fV(VV) {
+      return (0, kV.k)((GV => {
+        const FV = () => {
+          GV()
+        };
+        (0, kV.x)(VV, FV, FV)
+      }))
     }
-    async function xI(II, LI, eI, aI) {
-      const KI = iI(II);
-      if (null === KI) return null;
-      try {
-        return await (0, XI.V)(KI, ((II, AI, XI) => FI(KI, LI, II, AI, XI, eI, aI)))
-      } catch (SI) {
-        return console.warn(`${(0,AI.h)(SI)}: loading ${II.url().href} instead`), null
-      }
+
+    function KV(VV, GV) {
+      return (0, kV.k)(((FV, iV) => {
+        const lV = () => {
+          let VV;
+          try {
+            VV = GV()
+          } catch (lV) {
+            return void iV(lV)
+          }(0, kV.x)(VV, FV, iV)
+        };
+        (0, kV.x)(VV, lV, lV)
+      }))
+    }
+
+    function yV(VV) {
+      if (null === iV) return VV();
+      const GV = KV(iV.core, VV);
+      return iV.core = fV(GV), GV
+    }
+
+    function IV(VV) {
+      if (null === iV) return VV();
+      const GV = iV.optional,
+        FV = KV((0, kV.k)((VV => {
+          const FV = () => {
+              VV()
+            },
+            lV = () => {
+              (0, kV.x)((0, kV.k)((VV => {
+                const GV = () => {
+                  const FV = iV?.core;
+                  if (void 0 === FV) return void VV();
+                  const lV = () => {
+                    iV?.core === FV ? VV() : GV()
+                  };
+                  (0, kV.x)(FV, lV, lV)
+                };
+                GV()
+              })), FV, FV)
+            };
+          (0, kV.x)(GV, lV, lV)
+        })), VV);
+      return iV.optional = fV(FV), FV
+    }
+
+    function dV() {
+      return null !== iV
+    }
+  },
+  10381: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
+    });
+    var kV = FV(3376);
+    const iV = {
+      bloxd_wasm: () => "faad68e291a93e90f5683bbe10c7297d0a6af583296540c0c555d41a6ad8562c",
+      bloxd_wasm_client: () => "a7f74cd7c62b500344627c644b4b3aa840848b3ceb1ed79c3981104712054204",
+      bloxd_wasm_workers: () => "63f4ab4e95ca4473984320215771d88803277dcd8b72f6b43734e7bec6b517c4",
+      bloxd_wasm_models: () => "6d517c05385089173f3e7e89cebc8c80a5ed990f832cb7d613285ad31ddf04af",
+      bloxd_wasm_webgpu: () => "dd86d9a58b52af6be52186168e5f8d84e4f5d4c9b30738c8cf405044252256aa",
+      bloxd_wasm_webgl: () => "8a4dbf4ae3ed201f118d3d9aa6f57159edc1265c798eb7a90547bfa45eb3786d",
+      bloxd_wasm_webgl1: () => "4ff53b493098b0de453f5212531ab3adf5de525d953e812ec89fa29d6edae1b8",
+      bloxd_wasm_replay: () => "cca838c5ce731a7a562d205a15913a80ccccd5ee122a7d83ba08cfe22477bd8d",
+      bloxd_wasm_recorder: () => "52710b253107c2e3c4152197e18a47747e303d22ec6b8bd73ea7c4867c925438",
+      bloxd_wasm_anim: () => "5e70632cea77dc935b1fdbd0a7bea2e9936a05eab563e85d2f758b02d02a00e8",
+      bloxd_wasm_textures: () => "dd42de4f978ebe1c59793a92bd314bd2d168de3b7693a43a0cf54a117ca8cc95",
+      bloxd_wasm_shader_pack: () => "e8024a29fc9fe6cdf07521d3714cd56f8787d87244a67aedcff14c0cfdfc9464"
+    };
+    var lV = FV(7670);
+
+    function fV(VV, GV) {
+      const FV = Object.prototype.hasOwnProperty.call(iV, VV) ? iV[VV]() : void 0;
+      if (void 0 !== FV) return {
+        sha256: FV,
+        onMismatch: () => {
+          (0, lV.k)(VV, GV)
+        },
+        onReloaded: () => {
+          (0, lV.k)(VV, "reload")
+        }
+      };
+      throw new kV.j(`${VV} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

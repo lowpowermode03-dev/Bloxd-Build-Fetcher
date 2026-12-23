@@ -1,11 +1,11 @@
 export const id = 117;
 export const ids = [117];
 export const modules = {
-  7643: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      default: () => AI
+  7818: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => kV
     });
-    const AI = String.raw`export interface GameApi {
+    const kV = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -141,10 +141,14 @@ setHealth(entityId: EntityId, newHealth: number | null, whoDidDamage?: LifeformI
 /**
  * Make it as if hittingEId hit hitEId
  *
+ * A player's hit on another player who is in the air from their own jump is a critical hit (1.25x damage), unless the
+ * attacker is in the air from theirs. If the attacker's \`fallingCritMultiplier\` client option is above 0, their hits while
+ * falling are critical hits too, on players and mobs. No other hit is.
+ *
  * @param hittingEId
  * @param hitEId
  * @param dirFacing
- * @param bodyPartHit The part hit: "Head" makes a player's hit a critical hit
+ * @param bodyPartHit The part hit
  * @param overrides
  * @returns whether the attack damaged the lifeform
  */
@@ -279,6 +283,7 @@ getClientOption<PassedOption extends ClientOption>(playerId: PlayerId, option: P
  * Will create a new category if it does not exist.
  * If the shop item already exists then it will be replaced.
  * If any per-player overrides exist under the same categoryKey and itemKey then they will be deleted.
+ * A world's shop can hold 1,000 items in 12 categories, with up to 300 items in each.
  *
  * @param categoryKey - The key of the category to create the item in
  * @param itemKey - The unique key for the item
@@ -315,6 +320,8 @@ configureShopCategory(categoryKey: ShopCategoryKey, config: ShopCategoryConfig):
  * Create a new shop item for a specific player.
  * Will create a new category if it does not exist.
  * Will replace any overrides this player already has for the same item.
+ * A player's shop can hold 1,000 items, with up to 300 items in each category. The items everyone has count too.
+ * Replacing an existing item is always allowed.
  *
  * @param playerId - The player to create the item for
  * @param categoryKey - The key of the category to create the item in
@@ -2209,7 +2216,7 @@ isUsingCustomGameTexturePack(playerId: PlayerId): boolean
  */
 promptProductPurchase(playerId: PlayerId, productId: string): string | null
 /**
- * Ask a player to join one of your game's memberships with their MemberCores. Bloxd shows them a popup with the membership's name, icon and price in MemberCores; nothing changes unless they press Join. Give members their perks in onPlayerMembershipChanged, which also fires for each membership a player already has when they join, and when one ends while they are in your game. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, joining is a test for players who can edit its code: it uses no MemberCores and ends the second time they leave, so they can check its perks come back when they rejoin. Throws "This is not available" until you can sell: see Monetise your game in the docs.
+ * Ask a player to join one of your game's memberships with their MemberCores. Bloxd shows them a popup with the membership's name, icon and price in MemberCores; nothing changes unless they press Join. A player who is a member already sees that they are instead, with no Join; closing it ends the prompt "declined". Give members their perks in onPlayerMembershipChanged, which also fires for each membership a player already has when they join, and when one ends while they are in your game. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, joining is a test for players who can edit its code: it uses no MemberCores and ends the second time they leave, so they can check its perks come back when they rejoin. Throws "This is not available" until you can sell: see Monetise your game in the docs.
  *
  * \`\`\`js
  * onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {
@@ -2223,7 +2230,7 @@ promptProductPurchase(playerId: PlayerId, productId: string): string | null
  *
  * @param playerId
  * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio: 1-32 of a-z, 0-9 and _, or it throws
- * @returns The prompt's id, or null if it couldn't open: there's no membership with that ID here (see api.getMembershipInfo), the player already has a prompt open, was prompted 10 times in the last minute or is a member already, the membership isn't on sale (you can still join it as a test in the world you export your game from), you haven't defined onPlayerMembershipChanged or prompted from your code's top level, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open; in your published game it tells only you, while you're in it
+ * @returns The prompt's id, or null if it couldn't open: there's no membership with that ID here (see api.getMembershipInfo), the player already has a prompt open or was prompted 10 times in the last minute, the membership isn't on sale (you can still join it as a test in the world you export your game from), you haven't defined onPlayerMembershipChanged or prompted from your code's top level, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open; in your published game it tells only you, while you're in it
  */
 promptMembershipPurchase(playerId: PlayerId, membershipId: string): string | null
 /**
@@ -4501,10 +4508,15 @@ export type ClientOptions = {
 		dialogue: Readonly<{ line: DialogueText; speakerName?: string | CustomTextStyling; voice?: SpeechVoice; animateIn?: boolean; }>
 		/** Allows player to select a channel that is passed as argument to onPlayerChat. See engineGameplayTypes.ts for expected format */
 		chatChannels: { channelName: string; elementContent: string | CustomTextStyling; elementBgColor: string; }[]
+		/** Turns on canFly and useCreativeInventory, whatever they are set to */
 		creative: boolean
-		/** while in creative */
+		/** Flight without the rest of creative mode, which gives it too */
+		canFly: boolean
+		/** The creative menu without the rest of creative mode, which gives it too */
+		useCreativeInventory: boolean
+		/** while flying (creative or canFly) */
 		flySpeedMultiplier: number
-		/** Ignored if creative is false */
+		/** Ignored unless creative or useCreativeInventory is true */
 		canPickBlocks: boolean
 		/** Position of the compass target. If string, will be parsed as a player id */
 		compassTarget: string | number | number[]
@@ -4578,6 +4590,8 @@ export type ClientOptions = {
 		horizontalKnockbackMultiplier: number
 		/** Mult for vertical knockback when dealing damage */
 		verticalKnockbackMultiplier: number
+		/** Damage multiplier for the player's melee hits while they are falling, shown as critical hits. 0 for none */
+		fallingCritMultiplier: number
 		/** Mult for the damage done by "stomping" on a lifeform, i.e.: falling on them wearing Spiked Boots. */
 		stompDamageMultiplier: number
 		/** Radius around the player that will be affected by the stomp damage. */
@@ -4681,4 +4695,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

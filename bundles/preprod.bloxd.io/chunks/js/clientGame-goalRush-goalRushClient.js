@@ -1,73 +1,73 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  65758: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => hk
+  65637: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => iV
     });
-    const Qk = .4,
-      hk = function(kk, mk, Gk, hk) {
-        let ck, {
-            localPlayerId: xk
-          } = hk,
-          Hk = !1,
-          Jk = null,
-          dk = null,
-          Zk = null,
-          jk = 1,
-          Mk = null,
-          nk = 0,
-          ek = 0;
+    const kV = .4,
+      iV = function(VV, GV, FV, iV) {
+        let lV, {
+            localPlayerId: fV
+          } = iV,
+          KV = !1,
+          yV = null,
+          IV = null,
+          dV = null,
+          XV = 1,
+          MV = null,
+          LV = 0,
+          jV = 0;
 
-        function Xk() {
-          if (Mk) {
-            const kk = Mk;
-            kk.fade(kk.getVolume(), 0, 500), setTimeout((() => {
-              kk.stop()
-            }), 500), Mk = null
+        function RV() {
+          if (MV) {
+            const VV = MV;
+            VV.fade(VV.getVolume(), 0, 500), setTimeout((() => {
+              VV.stop()
+            }), 500), MV = null
           }
-          ek = 0
+          jV = 0
         }
 
-        function Uk(kk) {
-          var mk;
-          if (!Jk || Hk || null === dk) return void(Mk && Xk());
-          const Gk = Date.now();
-          if (!Mk || Gk - nk > 54e3) {
-            if (Mk) {
-              const kk = Mk;
-              kk.fade(kk.getVolume(), 0, 2e3), setTimeout((() => {
-                kk.stop()
+        function eV(VV) {
+          var GV;
+          if (!yV || KV || null === IV) return void(MV && RV());
+          const FV = Date.now();
+          if (!MV || FV - LV > 54e3) {
+            if (MV) {
+              const VV = MV;
+              VV.fade(VV.getVolume(), 0, 2e3), setTimeout((() => {
+                VV.stop()
               }), 2e3)
             }
-            Mk = ck.playSound(xk, "crowdAmbience", Qk, 1), nk = Gk, ek = Qk
+            MV = lV.playSound(fV, "crowdAmbience", kV, 1), LV = FV, jV = kV
           }
-          const hk = function() {
-              if (null === dk || null === Zk || !Jk) return 0;
-              const kk = ck.getPositionView(Jk);
-              if (!kk) return 0;
-              const mk = Math.abs(kk[2] - dk),
-                Gk = Math.abs(kk[2] - Zk),
-                Qk = Math.min(mk, Gk);
-              return Math.max(0, 1 - Qk / jk)
+          const iV = function() {
+              if (null === IV || null === dV || !yV) return 0;
+              const VV = lV.getPositionView(yV);
+              if (!VV) return 0;
+              const GV = Math.abs(VV[2] - IV),
+                FV = Math.abs(VV[2] - dV),
+                kV = Math.min(GV, FV);
+              return Math.max(0, 1 - kV / XV)
             }(),
-            Uk = kk / 1e3;
-          ek += (Qk + .6 * hk - ek) * Math.min(1, 2 * Uk), null === (mk = Mk) || void 0 === mk || mk.setRelativeVolume(ek)
+            eV = VV / 1e3;
+          jV += (kV + .6 * iV - jV) * Math.min(1, 2 * eV), null === (GV = MV) || void 0 === GV || GV.setRelativeVolume(jV)
         }
         return {
-          onCreate: kk => {
-            ck = kk
+          onCreate: VV => {
+            lV = VV
           },
-          onReceivedMessageFromServer: (kk, mk) => {
-            var Gk;
-            "ballState" === kk ? (Jk = null !== (Gk = mk.eId) && void 0 !== Gk ? Gk : null, Jk || Xk()) : "frozen" === kk ? Hk = mk.frozen : "pitchInfo" === kk && (dk = mk.goalZRed, Zk = mk.goalZBlue, jk = Math.abs(Zk - dk) / 2)
+          onReceivedMessageFromServer: (VV, GV) => {
+            var FV;
+            "ballState" === VV ? (yV = null !== (FV = GV.eId) && void 0 !== FV ? FV : null, yV || RV()) : "frozen" === VV ? KV = GV.frozen : "pitchInfo" === VV && (IV = GV.goalZRed, dV = GV.goalZBlue, XV = Math.abs(dV - IV) / 2)
           },
-          kM: kk => {
-            Uk(kk)
+          PX: VV => {
+            eV(VV)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

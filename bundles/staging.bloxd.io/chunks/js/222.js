@@ -1,1349 +1,285 @@
 export const id = 222;
 export const ids = [222];
 export const modules = {
-  12680: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => BI,
-      f: () => cI,
-      g: () => JI,
-      h: () => vI,
-      l: () => HI,
-      m: () => TI
+  12210: (VV, GV) => {
+    var FV = "youtube",
+      kV = [61802],
+      iV = "f167",
+      lV = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
+    GV.d = {
+      prefix: "fab",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  41553: (VV, GV) => {
+    var FV = "anchor",
+      kV = [9875],
+      iV = "f13d",
+      lV = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.g = GV.e
+  },
+  10735: (VV, GV) => {
+    Object.defineProperty(GV, "__esModule", {
+      value: !0
     });
-    eI(73);
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(757),
-      KI = eI(3202),
-      SI = eI(1438),
-      fI = eI(4895),
-      GI = eI(12686),
-      uI = eI(1336);
-
-    function yI(II) {
-      return (0, GI.t)(II, aI.i, GI.g, GI.h, GI.k)
-    }
-
-    function TI(II) {
-      const LI = [];
-      for (let AI = 0; AI < aI.i; AI++) {
-        var eI;
-        LI.push(null !== (eI = II[AI]) && void 0 !== eI ? eI : null)
-      }
-      return LI
-    }
-
-    function HI(II) {
-      return II.findIndex((II => null !== II))
-    }
-
-    function vI(II) {
-      let {
-        closed: LI,
-        closedDrawing: eI,
-        closedHighlight: AI,
-        pad: aI = !1
-      } = II;
-      return XI()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
-        EmoteWheelOverlayPad: aI,
-        EmoteWheelOverlayClosed: LI,
-        EmoteWheelOverlayClosedDrawing: LI && eI,
-        EmoteWheelOverlayClosedHighlight: LI && AI
-      })
-    }
-
-    function cI(II) {
-      return II.flatMap((II => {
-        const LI = null !== II ? (0, fI.g)("emote", II) : null;
-        return null !== LI ? [LI] : []
-      }))
-    }
-
-    function JI(II, LI, eI) {
-      const AI = null !== LI ? II[LI] : null;
-      return null !== AI ? (0, KI.h)(AI).displayName : eI("emotes:pickEmote")
-    }
-
-    function BI(II) {
-      let {
-        slots: LI,
-        highlightedSlotIdx: eI,
-        centreLabel: AI,
-        onSelect: TI
-      } = II;
-      const {
-        t: HI
-      } = (0, SI.C)();
-      return (0, uI.jsxs)("div", {
-        className: "EmoteWheel",
-        style: {
-          width: 2 * GI.r + "rem",
-          height: 2 * GI.r + "rem"
-        },
-        children: [(0, uI.jsxs)("svg", {
-          className: "EmoteWheelSvg",
-          viewBox: `0 0 ${GI.m} ${GI.m}`,
-          children: [LI.map(((II, LI) => (0, uI.jsx)("path", {
-            d: yI(LI),
-            className: XI()("EmoteWheelWedge", {
-              EmoteWheelWedgeHighlighted: LI === eI,
-              EmoteWheelWedgeDisabled: null === II
-            }),
-            onClick: LI => {
-              LI.stopPropagation(), null !== II && (null === TI || void 0 === TI || TI(II))
-            },
-            "aria-label": null !== II ? (0, KI.h)(II).displayName : HI("emotes:emptySlot")
-          }, LI))), (0, uI.jsx)("circle", {
-            className: "EmoteWheelOuterRing",
-            cx: GI.g,
-            cy: GI.g,
-            r: GI.k
-          }), (0, uI.jsx)("circle", {
-            className: "EmoteWheelInnerRing",
-            cx: GI.g,
-            cy: GI.g,
-            r: GI.h
-          }), null !== eI && (0, uI.jsx)("path", {
-            className: "EmoteWheelWedgeOutline",
-            d: yI(eI)
-          })]
-        }), LI.map(((II, LI) => {
-          const AI = (0, GI.z)(LI, aI.i),
-            KI = GI.d * Math.cos(AI),
-            SI = GI.d * Math.sin(AI);
-          return (0, uI.jsx)("div", {
-            className: XI()("EmoteWheelSlotIcon", {
-              EmoteWheelSlotIconHighlighted: LI === eI,
-              EmoteWheelSlotIconDisabled: null === II
-            }),
-            style: {
-              left: `calc(50% + ${KI}rem)`,
-              top: `calc(50% + ${SI}rem)`,
-              backgroundImage: null !== II ? `url(${(0,fI.g)("emote",II)})` : void 0
-            },
-            "aria-hidden": !0
-          }, LI)
-        })), (0, uI.jsx)("div", {
-          className: "EmoteWheelHint SmallTextBold",
-          children: AI
-        })]
-      })
-    }
+    var FV = "bolt",
+      kV = [9889, "zap"],
+      iV = "f0e7",
+      lV = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    GV.definition = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.faBolt = GV.definition, GV.prefix = "fas", GV.iconName = FV, GV.width = 448, GV.height = 512, GV.ligatures = kV, GV.unicode = iV, GV.svgPathData = lV, GV.aliases = kV
   },
-  12677: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => lI,
-      g: () => sI,
-      j: () => WI
+  10825: (VV, GV) => {
+    var FV = "circle",
+      kV = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      iV = "f111",
+      lV = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    GV.b = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.c = GV.b
+  },
+  41556: (VV, GV) => {
+    var FV = "cloud",
+      kV = [9729],
+      iV = "f0c2",
+      lV = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.g = GV.c
+  },
+  41559: (VV, GV) => {
+    var FV = "club",
+      kV = [9827],
+      iV = "f327",
+      lV = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.c
+  },
+  41562: (VV, GV) => {
+    var FV = "diamond",
+      kV = [9830],
+      iV = "f219",
+      lV = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    GV.b = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.e = GV.b
+  },
+  11174: (VV, GV) => {
+    var FV = "flag",
+      kV = [127988, 61725],
+      iV = "f024",
+      lV = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  11293: (VV, GV) => {
+    var FV = "heart",
+      kV = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      iV = "f004",
+      lV = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.e = GV.d
+  },
+  41566: (VV, GV) => {
+    var FV = "hexagon",
+      kV = [11043],
+      iV = "f312",
+      lV = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.d = GV.c
+  },
+  11505: (VV, GV) => {
+    var FV = "moon",
+      kV = [127769, 9214],
+      iV = "f186",
+      lV = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.i = GV.e
+  },
+  11588: (VV, GV) => {
+    var FV = "person-military-pointing",
+      kV = [],
+      iV = "e54a",
+      lV = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.c
+  },
+  10590: (VV, GV) => {
+    Object.defineProperty(GV, "__esModule", {
+      value: !0
     });
-    var AI = eI(73),
-      XI = eI(6826),
-      aI = eI(1367),
-      KI = eI(1840),
-      SI = eI(29),
-      fI = eI(6265),
-      GI = eI(3202),
-      uI = eI(757),
-      yI = eI(2532),
-      TI = eI(2593),
-      HI = eI(1438),
-      vI = eI(26),
-      cI = eI(2089),
-      JI = eI(12680),
-      BI = eI(12694),
-      hI = eI(12686),
-      pI = eI(12698),
-      zI = eI(12577),
-      dI = eI(12700),
-      CI = eI(4473),
-      wI = eI(12709),
-      mI = (eI(12751), eI(1336));
-    let UI = null;
-
-    function sI() {
-      return null !== UI
-    }
-
-    function WI() {
-      return "pad" === UI
-    }
-
-    function FI() {
-      return "inGame" === vI.e.get("gameState") && !(0, cI.x)()
-    }
-    const lI = (0, AI.memo)((function() {
-      const {
-        t: II
-      } = (0, HI.C)(), {
-        userContext: LI
-      } = (0, aI.d)(), [eI, vI] = (0, AI.useState)(null), [WI, lI] = (0, AI.useState)(null), nI = (0, AI.useRef)(null), DI = (0, AI.useCallback)((II => {
-        nI.current = II, lI(II)
-      }), []), OI = (0, AI.useRef)(0), MI = (0, AI.useRef)(null), NI = (0, AI.useRef)({
-        x: 0,
-        y: 0
-      }), ZI = (0, AI.useRef)(null), [jI, QI] = (0, AI.useState)(0), iI = (0, AI.useMemo)((() => {
-        const II = (0, CI.u)(LI);
-        return (0, JI.m)(II)
-      }), [LI, jI, LI.getOwnedCosmeticPacks(), LI.dailyDrop]), {
-        keptInPlace: VI,
-        closedDrawing: EI,
-        closedHighlightSlotIdx: xI,
-        faceKey: YI,
-        noteOpen: rI,
-        noteClose: RI
-      } = (0, wI.g)(iI, sI);
-      (0, TI.c)("cosmeticsUpdated", (II => {
-        II.some((II => II.local && "emote" === II.rI)) && QI((II => II + 1))
-      }));
-      const qI = (0, AI.useRef)(!1),
-        tI = (0, AI.useCallback)((function(II) {
-          let LI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          "pad" === II && (0, pI.d)(), qI.current = LI, rI(II), NI.current = {
-            x: 0,
-            y: 0
-          }, DI(null), vI(II)
-        }), [DI, rI]),
-        gI = (0, AI.useCallback)((() => {
-          RI(), vI(null), DI(null), NI.current = {
-            x: 0,
-            y: 0
-          }
-        }), [DI, RI]),
-        PI = (0, AI.useCallback)((II => {
-          if (Date.now() < OI.current) return;
-          const LI = (0, GI.h)(II),
-            eI = !!LI.holdUntilMove,
-            AI = eI ? 600 : Math.ceil(1e3 * LI.animation.animation_length / GI.c) + 200;
-          OI.current = Date.now() + AI, MI.current = II, yI.gameBridge.send("playEmote", II), yI.gameBridge.send("applyTemporaryThirdPerson", eI ? {} : {
-            durationMs: AI
-          })
-        }), []);
-      (0, KI.i)("requestToggleEmoteWheel", (() => {
-        null === eI ? FI() && tI("click") : gI()
-      })), (0, KI.i)("requestEmoteWheelHoldOpen", (() => {
-        null === eI && FI() && tI((0, BI.c)() ? "hold" : "click")
-      })), (0, KI.i)("requestEmoteWheelPadOpen", (II => {
-        null !== eI || !FI() || (0, zI.b)() || (0, dI.r)() || tI("pad", II)
-      })), (0, KI.i)("requestEmoteRepeatLast", (() => {
-        if (null !== eI || !FI() || (0, zI.b)() || (0, dI.r)()) return;
-        const II = MI.current;
-        null !== II && iI.includes(II) ? PI(II) : tI("pad", !0)
-      }));
-      const bI = () => {
-        const II = nI.current,
-          LI = null !== II ? iI[II] : null;
-        null !== LI && "pad" === eI && Date.now() < OI.current || (gI(), null !== LI && PI(LI))
-      };
-      (0, KI.i)("emoteWheelPadAim", (II => {
-        if ("pad" !== eI) return;
-        const LI = (0, hI.E)(II, uI.i, nI.current);
-        DI(null !== LI && null !== iI[LI] ? LI : null)
-      })), (0, KI.i)("requestEmoteWheelPadCommit", (II => {
-        "pad" !== eI || II && qI.current || bI()
-      })), (0, KI.i)("appManagerUpdated|activeInputDevice", (II => {
-        null !== eI && "pad" === eI !== ("gamepad" === II) && gI()
-      })), (0, AI.useLayoutEffect)((() => (UI = eI, (0, fI.y)("emoteWheel", "pad" === eI), SI.i.zy(fI.r), () => {
-        UI = null, (0, fI.y)("emoteWheel", !1), SI.i.zy(fI.r)
-      })), [eI]), (0, KI.i)("requestEmoteWheelHoldRelease", (() => {
-        "hold" === eI && bI()
-      })), (0, KI.i)("requestEmoteWheelClose", (() => {
-        null !== eI && gI()
-      })), (0, KI.i)("appManagerUpdated|gameState", (II => {
-        "inGame" !== II && gI()
-      })), (0, KI.i)("appManagerUpdated|menuStack", (() => {
-        (0, cI.x)() && gI()
-      })), (0, KI.i)("pointerLockUpdate", (II => {
-        II || "hold" !== eI || gI()
-      })), (0, AI.useEffect)((() => {
-        if (null === eI) return;
-        const II = II => {
-          "Escape" === II.key && (II.stopImmediatePropagation(), II.preventDefault(), gI())
-        };
-        return document.addEventListener("keydown", II, !0), () => {
-          document.removeEventListener("keydown", II, !0)
-        }
-      }), [eI, gI]), (0, XI.d)(!0, "click" === eI, "EmoteWheelOverlay"), (0, AI.useEffect)((() => {
-        if ("hold" === eI) return yI.gameBridge.send("holdEmoteWheel", !0), () => {
-          yI.gameBridge.send("holdEmoteWheel", !1)
-        }
-      }), [eI]), (0, AI.useEffect)((() => {
-        if ("hold" !== eI) return;
-        const II = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
-          LI = hI.r * II,
-          AI = hI.n * II,
-          XI = II => {
-            let eI = NI.current.x + II.movementX,
-              XI = NI.current.y + II.movementY;
-            const aI = Math.hypot(eI, XI);
-            if (aI > LI) {
-              const II = LI / aI;
-              eI *= II, XI *= II
-            }
-            NI.current = {
-              x: eI,
-              y: XI
-            }, DI(function(II, LI, eI, AI) {
-              if (Math.hypot(II, LI) < eI) return null;
-              const XI = (0, hI.x)(II, LI, uI.i);
-              return null === AI[XI] ? null : XI
-            }(eI, XI, AI, iI))
-          };
-        return document.addEventListener("mousemove", XI), () => {
-          document.removeEventListener("mousemove", XI)
-        }
-      }), [eI, iI, DI]);
-      const kI = null === eI,
-        oI = !kI || VI;
-      if ((0, AI.useLayoutEffect)((() => {
-          var II;
-          null === (II = ZI.current) || void 0 === II || II.toggleAttribute("inert", kI)
-        }), [kI, oI]), !oI) return null;
-      const IL = kI ? xI : "hold" === eI || "pad" === eI ? WI : null,
-        LL = (0, JI.g)(iI, kI ? xI : WI, II);
-      return (0, mI.jsx)("div", {
-        ref: ZI,
-        className: (0, JI.h)({
-          closed: kI,
-          closedDrawing: EI,
-          closedHighlight: null !== xI,
-          pad: "pad" === eI
-        }),
-        "aria-hidden": !!kI || void 0,
-        onMouseDown: kI ? void 0 : II => {
-          II.target === II.currentTarget && gI()
-        },
-        children: (0, mI.jsx)(JI.d, {
-          slots: iI,
-          highlightedSlotIdx: IL,
-          centreLabel: LL,
-          onSelect: kI ? void 0 : II => {
-            gI(), PI(II)
-          }
-        }, YI)
-      })
-    }))
+    var FV = "plus",
+      kV = [10133, 61543, "add"],
+      iV = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    GV.definition = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, "2b", iV]
+    }, GV.faPlus = GV.definition, GV.prefix = "fas", GV.iconName = FV, GV.width = 448, GV.height = 512, GV.ligatures = kV, GV.unicode = "2b", GV.svgPathData = iV, GV.aliases = kV
   },
-  12625: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI,
-      g: () => aI
+  11773: (VV, GV) => {
+    var FV = "snowflake",
+      kV = [10052, 10054],
+      iV = "f2dc",
+      lV = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.e
+  },
+  41575: (VV, GV) => {
+    var FV = "spade",
+      kV = [9824],
+      iV = "f2f4",
+      lV = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    GV.b = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.b
+  },
+  11783: (VV, GV) => {
+    var FV = "sparkle",
+      kV = [],
+      iV = "e5d6",
+      lV = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.e = GV.d
+  },
+  41579: (VV, GV) => {
+    var FV = "square",
+      kV = [9632, 9723, 9724, 61590],
+      iV = "f0c8",
+      lV = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.i = GV.e
+  },
+  11797: (VV, GV) => {
+    var FV = "star",
+      kV = [11088, 61446],
+      iV = "f005",
+      lV = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.e = GV.d
+  },
+  41584: (VV, GV) => {
+    var FV = [9728],
+      kV = "f185",
+      iV = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    GV.c = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, FV, kV, iV]
+    }, GV.g = GV.c
+  },
+  41590: (VV, GV) => {
+    var FV = "triangle",
+      kV = [9650],
+      iV = "f2ec",
+      lV = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.i = GV.e
+  },
+  11903: (VV, GV) => {
+    var FV = "trophy",
+      kV = [127942],
+      iV = "f091",
+      lV = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  11929: (VV, GV) => {
+    var FV = "user",
+      kV = [128100, 62144, 62470, "user-alt", "user-large"],
+      iV = "f007",
+      lV = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  12049: (VV, GV) => {
+    Object.defineProperty(GV, "__esModule", {
+      value: !0
     });
-    var AI = eI(2510);
-    const XI = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      aI = II => "string" === typeof II.icon && "" !== II.icon && "string" === typeof II.keycode && XI.test(II.keycode),
-      KI = II => "Space" === II ? "_" : AI.l[II]
+    var FV = "wifi",
+      kV = ["wifi-3", "wifi-strong"],
+      iV = "f1eb",
+      lV = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
+    GV.definition = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.faWifi = GV.definition, GV.prefix = "fas", GV.iconName = FV, GV.width = 576, GV.height = 512, GV.ligatures = kV, GV.unicode = iV, GV.svgPathData = lV, GV.aliases = kV
   },
-  12694: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => XI
-    });
-    var AI = eI(26);
-
-    function XI() {
-      return !AI.e.get("isTouchScreen") && null !== document.pointerLockElement
-    }
+  12068: (VV, GV) => {
+    var FV = "wrench",
+      kV = [128295],
+      iV = "f0ad",
+      lV = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.f = GV.d
   },
-  12724: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => yI,
-      h: () => cI,
-      j: () => vI,
-      k: () => pI,
-      m: () => JI,
-      n: () => hI,
-      r: () => BI
-    });
-    var AI = eI(73),
-      XI = eI(4129),
-      aI = eI(29),
-      KI = eI(26),
-      SI = eI(12729),
-      fI = eI(12717),
-      GI = eI(915),
-      uI = eI(4850);
-    const yI = 2e3,
-      TI = 2,
-      HI = 8;
-
-    function vI(II, LI) {
-      let {
-        lowPriority: eI = !1
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const AI = II.map((II => {
-        const LI = new Image;
-        return eI && (LI.fetchPriority = "low"), LI.src = II, LI.decode().catch((() => {}))
-      }));
-      return new Promise((II => {
-        const eI = setTimeout((() => {
-          II("timed out")
-        }), LI);
-        Promise.all(AI).then((() => {
-          clearTimeout(eI), II("decoded")
-        }))
-      }))
-    }
-
-    function cI(II) {
-      let LI = 0,
-        eI = 0;
-      const AI = () => {
-        LI++, LI > TI ? II() : eI = requestAnimationFrame(AI)
-      };
-      return eI = requestAnimationFrame(AI), () => {
-        cancelAnimationFrame(eI)
-      }
-    }
-
-    function JI(II) {
-      let LI = () => {};
-      const eI = () => {
-        LI = (0, GI.f)((LI => {
-          LI.timeRemaining() < HI ? eI() : II()
-        }))
-      };
-      return eI(), () => {
-        LI()
-      }
-    }
-
-    function BI(II, LI) {
-      let eI = () => {},
-        AI = null;
-      const XI = () => {
-        eI = II((() => {
-          const II = (0, uI.f)();
-          null !== II ? (AI = II, LI(II)) : eI = (0, uI.t)(XI)
-        }))
-      };
-      return XI(), () => {
-        var II;
-        eI(), null === (II = AI) || void 0 === II || II()
-      }
-    }
-
-    function hI(II, LI) {
-      return BI((LI => function(II, LI) {
-        let eI, AI = !1,
-          XI = () => {};
-        const aI = () => {
-          if (AI) return;
-          const KI = II.pollMsUntilIdle();
-          KI > 0 ? eI = setTimeout(aI, KI) : XI = (0, GI.f)((eI => {
-            AI || (eI.timeRemaining() < HI || II.pollMsUntilIdle() > 0 ? aI() : LI())
-          }))
-        };
-        return aI(), () => {
-          AI = !0, clearTimeout(eI), XI()
-        }
-      }(II, LI)), LI)
-    }
-
-    function pI(II, LI) {
-      let {
-        drawsOnShow: eI = !1,
-        keepsWatching: GI = !1
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const uI = eI || GI,
-        yI = (0, XI.n)(),
-        [TI, HI] = (0, AI.useState)((() => yI.shown || !uI && KI.e.get("isAppSkipped"))),
-        [vI, JI] = (0, AI.useState)(!1);
-      return (0, AI.useEffect)((() => {
-        if (TI) return;
-        let eI, AI = !1,
-          XI = () => {},
-          vI = performance.now(),
-          BI = () => {},
-          pI = !uI,
-          zI = null,
-          dI = null,
-          CI = !1,
-          wI = null,
-          mI = () => {};
-        const UI = () => {
-            var II;
-            mI(), null === (II = wI) || void 0 === II || II.stop(), wI = null
-          },
-          sI = LI => {
-            AI || (AI = !0, UI(), HI(!0), (0, SI.A)(II, LI, performance.now() - vI))
-          },
-          WI = uI ? () => {} : yI.whenShown((() => {
-            sI("cut short as the in-game UI showed")
-          })),
-          FI = aI.i.subscribe("appManagerUpdated|isAppSkipped", (LI => {
-            if (LI && pI && GI && null !== dI) eI = dI, pI = !1, CI = !0, XI(), XI = () => {}, UI(), mI = () => {}, JI(!0), zI = eI, (0, SI.A)(II, "paused by a full-screen prompt", performance.now() - vI);
-            else if (LI && pI) sI("cut short by a full-screen prompt");
-            else if (!LI && null !== zI) {
-              const II = zI;
-              zI = null, II()
-            }
-            var eI
-          }));
-        return pI && KI.e.get("isAppSkipped") && sI("cut short by a full-screen prompt"), AI || LI({
-          over: () => AI,
-          paused: () => CI,
-          afterFrames: II => {
-            CI || (XI = cI((() => {
-              AI || CI || II()
-            })))
-          },
-          whenShown: II => {
-            const LI = () => {
-              AI || (pI = !0, CI ? (CI = !1, II(), JI(!1)) : (vI = performance.now(), II()))
-            };
-            GI && (dI = LI), BI = yI.whenShown((() => {
-              KI.e.get("isAppSkipped") ? zI = LI : LI()
-            }))
-          },
-          whenIdle: II => {
-            CI || (mI = hI(wI ??= (0, fI.c)(), (LI => {
-              AI || CI ? LI() : II(LI)
-            })))
-          },
-          after: (II, LI) => {
-            eI = setTimeout((() => {
-              AI || LI()
-            }), II)
-          },
-          finish: sI
-        }), () => {
-          AI = !0, clearTimeout(eI), XI(), UI(), WI(), BI(), aI.i.unsubscribe(FI)
-        }
-      }), []), !TI && !vI
-    }
-  },
-  12686: (II, LI, eI) => {
-    eI.d(LI, {
-      A: () => TI,
-      E: () => HI,
-      d: () => aI,
-      g: () => SI,
-      h: () => GI,
-      k: () => fI,
-      m: () => KI,
-      n: () => XI,
-      r: () => AI,
-      t: () => vI,
-      x: () => yI,
-      z: () => uI
-    });
-    const AI = 14,
-      XI = 6,
-      aI = (AI + XI) / 2,
-      KI = 200,
-      SI = KI / 2,
-      fI = KI / 2 - 1,
-      GI = XI / AI * (KI / 2),
-      uI = (II, LI) => -Math.PI / 2 + 2 * II * Math.PI / LI,
-      yI = (II, LI, eI) => {
-        const AI = 2 * Math.PI / eI;
-        return (Math.round((Math.atan2(LI, II) + Math.PI / 2) / AI) % eI + eI) % eI
-      },
-      TI = .5,
-      HI = (II, LI, eI) => Math.hypot(II.x, II.y) < TI ? eI : yI(II.x, II.y, LI),
-      vI = (II, LI, eI, AI, XI) => {
-        const aI = Math.PI / LI,
-          KI = uI(II, LI),
-          SI = KI - aI,
-          fI = KI + aI,
-          GI = (II, LI) => `${eI+II*Math.cos(LI)} ${eI+II*Math.sin(LI)}`;
-        return [`M ${GI(AI,SI)}`, `L ${GI(XI,SI)}`, `A ${XI} ${XI} 0 0 1 ${GI(XI,fI)}`, `L ${GI(AI,fI)}`, `A ${AI} ${AI} 0 0 0 ${GI(AI,SI)}`, "Z"].join(" ")
-      }
-  },
-  12709: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => yI,
-      f: () => HI,
-      g: () => vI
-    });
-    var AI = eI(73),
-      XI = eI(26),
-      aI = eI(12717),
-      KI = eI(12724),
-      SI = eI(4850),
-      fI = eI(12680),
-      GI = eI(12729),
-      uI = eI(1615);
-    const yI = 150,
-      TI = 1e3;
-
-    function HI() {
-      const II = (0, uI.o)("wheelClosedDraw");
-      return "zero" === II || "off" === II ? II : "nearZero"
-    }
-
-    function vI(II, LI) {
-      const [eI, uI] = (0, AI.useState)(!1), [vI, cI] = (0, AI.useState)(!1), [JI, BI] = (0, AI.useState)(null), [hI, pI] = (0, AI.useState)(0), zI = (0, AI.useRef)(null), dI = (0, AI.useRef)(II);
-      dI.current = II;
-      const CI = (0, AI.useRef)(LI);
-      CI.current = LI;
-      const wI = (0, AI.useRef)(!1),
-        mI = (0, AI.useCallback)((() => {
-          wI.current && (wI.current = !1, (0, GI.k)(dI.current))
-        }), []);
-      (0, AI.useEffect)((() => mI), [mI]);
-      const UI = (0, AI.useCallback)((II => {
-        const LI = zI.current;
-        wI.current = !0, (0, GI.q)(II, dI.current, null !== LI), null !== LI && (LI(), pI((II => II + 1))), uI(!0)
-      }), []);
-      return (0, AI.useEffect)((() => {
-        const II = HI();
-        if ("off" === II) return void(0, GI.g)();
-        const LI = "nearZero" === II,
-          eI = LI ? "closed draw" : "closed raster at opacity 0",
-          AI = (0, aI.c)(),
-          vI = performance.now();
-        let JI, hI = !1,
-          pI = () => {},
-          wI = () => {};
-        const mI = () => {
-            pI(), wI(), clearTimeout(JI)
-          },
-          UI = II => {
-            hI = !0, AI.stop(), (0, GI.n)(II, performance.now() - vI, LI ? .004 : 0)
-          },
-          sI = II => {
-            pI = (0, KI.n)(AI, (LI => {
-              if (CI.current() || XI.e.get("isAppSkipped")) return LI(), void(JI = setTimeout((() => {
-                sI(II)
-              }), TI));
-              II(LI)
-            }))
-          },
-          WI = () => {
-            sI((II => {
-              if ((0, SI.n)("emote wheel highlight")) return II(), void UI("its highlight drawn in the join's waits");
-              const AI = (0, fI.l)(dI.current);
-              if (AI < 0) return II(), void UI("with no emote to highlight");
-              const XI = () => {
-                zI.current = null, BI(null), cI(!1)
-              };
-              zI.current = () => {
-                mI(), XI(), WI()
-              }, cI(LI), BI(AI);
-              const aI = (0, SI.o)("emote wheel highlight");
-              wI = (0, KI.h)((() => {
-                JI = setTimeout((() => {
-                  XI(), (0, GI.p)(eI, dI.current), LI && aI(), II(), UI("with its highlight")
-                }), yI)
-              }))
-            }))
-          };
-        return sI((II => {
-          uI(!0), cI(LI);
-          const AI = (0, SI.o)("emote wheel closed");
-          wI = (0, KI.h)((() => {
-            cI(!1), (0, GI.p)(eI, dI.current), LI && AI(), II(), (0, SI.n)("emote wheel highlight") ? UI("its highlight drawn in the join's waits") : (0, KI.j)((0, fI.f)(dI.current), KI.e).then((() => {
-              hI || WI()
-            }))
-          }))
-        })), () => {
-          hI = !0, mI(), AI.stop(), zI.current = null
-        }
-      }), []), {
-        keptInPlace: eI,
-        closedDrawing: vI,
-        closedHighlightSlotIdx: JI,
-        faceKey: hI,
-        noteOpen: UI,
-        noteClose: mI
-      }
-    }
-  },
-  12768: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI
-    });
-    var AI = eI(73),
-      XI = eI(12656),
-      aI = eI(4126);
-
-    function KI() {
-      const II = (0, aI.j)("shopInfo"),
-        [, LI] = (0, AI.useState)((() => (0, XI.e)(II)));
-      return (0, aI.g)("shopInfo", (II => {
-        LI((0, XI.e)(II))
-      })), !(0, XI.e)(II)
-    }
-  },
-  12617: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => aI,
-      i: () => KI,
-      l: () => SI,
-      o: () => XI
-    });
-    var AI = eI(12625);
-    const XI = II => {
-        const LI = [];
-        II.holdingGun && LI.push({
-          kind: "reload"
-        }), II.touchscreenActionButton && LI.push({
-          kind: "touchButton",
-          label: II.touchscreenActionButton
-        });
-        for (const aI of null !== (eI = null === (XI = II.customButtons) || void 0 === XI ? void 0 : XI.filter(AI.g)) && void 0 !== eI ? eI : []) {
-          var eI, XI;
-          LI.push({
-            kind: "customButton",
-            id: aI.id,
-            icon: aI.icon,
-            description: aI.description
-          })
-        }
-        return LI
-      },
-      aI = II => II.length >= 2,
-      KI = II => "specialAction" !== II.kind,
-      SI = (II, LI) => {
-        if (null === II || null === LI) return II === LI;
-        if (II.kind !== LI.kind) return !1;
-        switch (II.kind) {
-          case "reload":
-            return !0;
-          case "specialAction":
-            return II.action === LI.action;
-          case "customButton":
-            return II.id === LI.id && II.icon === LI.icon;
-          case "touchButton":
-            return II.label === LI.label
-        }
-      }
-  },
-  12610: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => uI,
-      e: () => HI,
-      g: () => yI,
-      j: () => vI
-    });
-    var AI = eI(73),
-      XI = eI(29),
-      aI = eI(1840),
-      KI = eI(12617),
-      SI = eI(12633);
-    let fI = null;
-    const GI = () => fI,
-      uI = II => {
-        (0, KI.l)(fI, II) || (fI = II, XI.i.zy(SI.f, fI))
-      },
-      yI = () => {
-        const [II, LI] = (0, AI.useState)(GI);
-        return (0, aI.i)(SI.f, LI), II
-      };
-    let TI = !1;
-    const HI = II => {
-        II !== TI && (TI = II, XI.i.zy(SI.h, II))
-      },
-      vI = () => {
-        const [II, LI] = (0, AI.useState)(TI);
-        return (0, aI.i)(SI.h, LI), II
-      }
-  },
-  12633: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => aI,
-      f: () => AI,
-      h: () => XI,
-      j: () => SI,
-      l: () => fI,
-      p: () => GI,
-      r: () => KI
-    });
-    const AI = "controllerActionHintChanged",
-      XI = "controllerActionWheelHintChanged",
-      aI = "controllerOpenChat",
-      KI = "controllerSneakToggledChanged",
-      SI = "controllerAttackLatchedChanged",
-      fI = "controllerDropStackHoldChanged",
-      GI = "controllerPickBlockHintChanged"
-  },
-  12547: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => KI,
-      e: () => aI,
-      f: () => fI,
-      g: () => SI
-    });
-    var AI = eI(1840),
-      XI = eI(1794);
-    const aI = "controllerInventoryCursorChanged",
-      KI = {
-        showing: !1,
-        kind: null,
-        holding: !1,
-        slotHasItem: !1,
-        pressHints: null,
-        hasCategories: !1,
-        hasList: !1,
-        openButtonCloses: !1,
-        steppingSlots: !1,
-        quickMoveToHotbar: !1,
-        dropStackHold: null,
-        hotbarPicking: !1
-      },
-      SI = () => {
-        var II, LI;
-        return (0, AI.m)(aI, null !== (II = null === (LI = (0, XI.i)()) || void 0 === LI ? void 0 : LI.getInventoryCursorState()) && void 0 !== II ? II : KI)
-      },
-      fI = () => {
-        var II, LI;
-        return null !== (II = null === (LI = (0, XI.i)()) || void 0 === LI ? void 0 : LI.isPadSteppingSlots()) && void 0 !== II && II
-      }
-  },
-  12544: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => TI,
-      h: () => SI,
-      l: () => fI,
-      m: () => KI,
-      n: () => aI,
-      q: () => uI,
-      r: () => yI
-    });
-    let AI = null;
-    const XI = new Set,
-      aI = II => (AI = II, () => {
-        if (AI === II) {
-          AI = null;
-          for (const II of XI) II()
-        }
-      }),
-      KI = II => (XI.add(II), () => {
-        XI.delete(II)
-      }),
-      SI = () => AI,
-      fI = () => null !== AI;
-    let GI = null;
-    const uI = II => {
-        GI = II
-      },
-      yI = () => {
-        const II = GI;
-        return GI = null, II
-      },
-      TI = (II, LI) => {
-        var eI, AI;
-        return null !== (eI = null !== (AI = II.find((II => II.element === LI))) && void 0 !== AI ? AI : II.find((II => II.element.contains(LI)))) && void 0 !== eI ? eI : null
-      }
-  },
-  12554: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => aI,
-      e: () => KI
-    });
-    var AI = eI(73);
-    const XI = new WeakMap,
-      aI = II => {
-        var LI, eI;
-        return null !== (LI = null === (eI = XI.get(II)) || void 0 === eI ? void 0 : eI.current) && void 0 !== LI ? LI : null
-      },
-      KI = (II, LI) => {
-        const eI = (0, AI.useRef)(LI);
-        eI.current = LI;
-        const aI = (0, AI.useRef)(null);
-        (0, AI.useEffect)((() => {
-          const LI = II.current,
-            AI = aI.current;
-          LI !== AI && (AI && XI.get(AI) === eI && XI.delete(AI), aI.current = LI, LI && XI.set(LI, eI))
-        })), (0, AI.useEffect)((() => () => {
-          const II = aI.current;
-          II && XI.get(II) === eI && XI.delete(II), aI.current = null
-        }), [])
-      }
-  },
-  12757: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => KI,
-      f: () => fI,
-      h: () => SI
-    });
-    eI(29);
-    var AI = eI(2528),
-      XI = eI(1794),
-      aI = eI(1784);
-    const KI = II => {
-        var LI, eI;
-        return (0, aI.j)() && null !== (LI = null === (eI = (0, XI.i)()) || void 0 === eI ? void 0 : eI.getGlyphForNoaAction(II)) && void 0 !== LI ? LI : null
-      },
-      SI = "controllerGlyph:",
-      fI = II => II.startsWith(SI);
-    aI.c, AI.f, AI.d
-  },
-  12033: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => KI,
-      e: () => fI,
-      h: () => aI
-    });
-    const AI = (II, LI) => {
-        var eI, AI;
-        return null !== (eI = II && (null === (AI = Object.getOwnPropertyDescriptor(II, LI)) || void 0 === AI ? void 0 : AI.get)) && void 0 !== eI ? eI : null
-      },
-      XI = II => {
-        const LI = II.vendorName;
-        return "string" === typeof LI ? LI : void 0
-      },
-      aI = II => {
-        const LI = II;
-        return {
-          index: LI.index,
-          id: LI.id,
-          connected: LI.connected,
-          mapping: LI.mapping,
-          buttons: Array.from(LI.buttons, (II => ({
-            pressed: II.pressed,
-            value: II.value
-          }))),
-          axes: Array.from(LI.axes),
-          vendorName: XI(II)
-        }
-      },
-      KI = ((II, LI) => {
-        const eI = AI(II, "index"),
-          aI = AI(II, "id"),
-          KI = AI(II, "connected"),
-          SI = AI(II, "mapping"),
-          fI = AI(II, "buttons"),
-          GI = AI(II, "axes"),
-          uI = AI(LI, "pressed"),
-          yI = AI(LI, "value");
-        return eI && aI && KI && SI && fI && GI && uI && yI ? II => {
-          const LI = fI.call(II),
-            AI = GI.call(II),
-            TI = {
-              index: Number(eI.call(II)),
-              id: String(aI.call(II)),
-              connected: !0 === KI.call(II),
-              mapping: String(SI.call(II)),
-              buttons: [],
-              axes: [],
-              vendorName: XI(II)
-            };
-          for (let eI = 0; eI < LI.length; eI++) TI.buttons.push({
-            pressed: !0 === uI.call(LI[eI]),
-            value: Number(yI.call(LI[eI]))
-          });
-          for (let eI = 0; eI < AI.length; eI++) TI.axes.push(Number(AI[eI]));
-          return TI
-        } : null
-      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
-      SI = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
-      fI = () => SI ? SI.call(navigator) : []
-  },
-  12029: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => KI,
-      h: () => AI,
-      j: () => aI,
-      l: () => XI
-    });
-    const AI = {
-        min: .1,
-        max: .3
-      },
-      XI = 1e3,
-      aI = 100;
-    class KI {
-      constructor() {
-        this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
-      }
-      observe(II, LI) {
-        const eI = null === this.lastMs ? 0 : Math.min(Math.max(0, LI - this.lastMs), aI);
-        this.lastMs = LI;
-        const KI = Math.hypot(II.x, II.y);
-        if (KI >= AI.max) return this.anchor = null, void(this.returning = !0);
-        KI >= AI.min || (this.returning = !1);
-        const SI = this.anchor;
-        if (!SI || Math.hypot(II.x - SI.x, II.y - SI.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
-          x: II.x,
-          y: II.y
-        }, this.steadyMs = 0, void(this.anchorLearned = !1);
-        if (this.steadyMs += eI, this.steadyMs < XI) return;
-        const fI = Math.max(KI, Math.hypot(SI.x, SI.y));
-        fI < AI.min ? this.deadzone = 0 : this.returning && (this.deadzone = fI + .05, this.anchorLearned = !0)
-      }
-      getDeadzone() {
-        return this.deadzone
-      }
-      apply(II) {
-        return Math.hypot(II.x, II.y) < this.deadzone ? {
-          x: 0,
-          y: 0
-        } : II
-      }
-    }
-  },
-  12041: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => XI
-    });
-    const AI = II => ({
-        pressed: II,
-        value: II ? 1 : 0
-      }),
-      XI = II => {
-        const LI = LI => {
-            var eI;
-            return null !== (eI = II.buttons[LI]) && void 0 !== eI ? eI : AI(!1)
-          },
-          eI = LI => {
-            var eI;
-            return null !== (eI = II.axes[LI]) && void 0 !== eI ? eI : 0
-          },
-          XI = II.axes.length > 9,
-          aI = XI ? (II => {
-            const LI = 0 !== II;
-            return {
-              up: LI && (II >= -1 && II < -.7 || II >= .95 && II <= 1),
-              right: LI && II >= -.75 && II < -.1,
-              down: LI && II >= -.2 && II < .45,
-              left: LI && II >= .4 && II <= 1
-            }
-          })(eI(9)) : {
-            up: eI(5) < -.5,
-            down: eI(5) > .5,
-            left: eI(4) < -.5,
-            right: eI(4) > .5
-          };
-        return {
-          ...II,
-          mapping: "standard",
-          buttons: [LI(1), LI(2), LI(0), LI(3), LI(4), LI(5), LI(6), LI(7), LI(8), LI(9), LI(10), LI(11), AI(aI.up), AI(aI.down), AI(aI.left), AI(aI.right), LI(12)],
-          axes: [eI(0), eI(1), eI(2), eI(XI ? 5 : 3)]
-        }
-      }
-  },
-  12700: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => XI,
-      g: () => KI,
-      i: () => aI,
-      l: () => AI,
-      n: () => SI,
-      r: () => GI,
-      s: () => uI
-    });
-    const AI = "controllerActionWheelOpen",
-      XI = "controllerActionWheelAim",
-      aI = "controllerActionWheelCommit",
-      KI = "controllerActionWheelClose",
-      SI = "controllerActionWheelPick";
-    let fI = !1;
-    const GI = () => fI,
-      uI = II => {
-        fI = II
-      }
-  },
-  12698: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => aI,
-      d: () => XI
-    });
-    let AI = 0;
-    const XI = () => {
-        AI++
-      },
-      aI = () => AI
-  },
-  12577: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => fI,
-      c: () => XI,
-      g: () => KI,
-      h: () => aI,
-      j: () => AI,
-      m: () => GI
-    });
-    const AI = "controllerQuickChatWheelOpen",
-      XI = "controllerQuickChatWheelAim",
-      aI = "controllerQuickChatWheelCommit",
-      KI = "controllerQuickChatWheelClose";
-    let SI = !1;
-    const fI = () => SI,
-      GI = II => {
-        SI = II
-      }
-  },
-  12742: (II, LI, eI) => {
-    function AI(II, LI) {
-      return 0 === II.length ? 0 : II[Math.min(II.length - 1, Math.floor(LI * II.length))]
-    }
-
-    function XI(II) {
-      return II.toFixed(1)
-    }
-    eI.d(LI, {
-      b: () => XI,
-      d: () => AI
-    })
-  },
-  12729: (II, LI, eI) => {
-    eI.d(LI, {
-      A: () => vI,
-      D: () => lI,
-      E: () => HI,
-      c: () => JI,
-      e: () => cI,
-      g: () => zI,
-      k: () => NI,
-      n: () => BI,
-      p: () => DI,
-      q: () => MI,
-      t: () => mI,
-      u: () => hI,
-      w: () => pI
-    });
-    var AI = eI(29),
-      XI = eI(12736),
-      aI = eI(12742),
-      KI = eI(1615);
-    const SI = 40;
-    let fI = !1,
-      GI = null,
-      uI = null,
-      yI = 0;
-
-    function TI() {
-      let II = 0;
-      return LI => {
-        II >= SI || (II++, (0, KI.l)("frame", `${LI} at ${(0,aI.b)(performance.now())} ms${II===SI?" (last of these lines)":""}`))
-      }
-    }
-
-    function HI() {
-      if (yI = 0, fI) return;
-      fI = !0, document.hidden && (GI = performance.now()), document.addEventListener("visibilitychange", (() => {
-        document.hidden ? (GI = performance.now(), uI = null) : uI = performance.now()
-      }));
-      const II = TI();
-      AI.i.subscribe("cameraZoomSet", (LI => {
-        0 === yI && LI > 0 ? II(`zoom left first person (to ${LI.toFixed(1)})`) : yI > 0 && 0 === LI && II("zoom back to first person"), yI = LI
-      }));
-      const LI = TI(),
-        eI = {
-          requestEmoteWheelHoldOpen: "held key",
-          requestToggleEmoteWheel: "toggle",
-          requestEmoteWheelPadOpen: "pad",
-          requestEmoteRepeatLast: "pad tap, or the last emote"
-        };
-      for (const [XI, aI] of Object.entries(eI)) AI.i.subscribe(XI, (() => {
-        LI(`emote wheel asked for (${aI})`)
-      }))
-    }
-
-    function vI(II, LI, eI) {
-      (0, KI.q)("frame") && (0, KI.l)("frame", `${II} prewarm ${LI} after ${Math.round(eI)} ms, at ${(0,aI.b)(performance.now())} ms`)
-    }
-
-    function cI(II, LI) {
-      (0, KI.q)("frame") && (0, KI.l)("frame", `chat effect prewarm scope ${II}, worn in the room: [${LI.join(", ")}], at ${(0,aI.b)(performance.now())} ms`)
-    }
-
-    function JI(II, LI, eI) {
-      if ((0, KI.q)("frame")) {
-        const AI = "menu" === eI ? "for the menu's tiles" : "for a player present";
-        (0, KI.l)("frame", `chat effect prewarm drew ${II} ${AI} after ${Math.round(LI)} ms, at ${(0,aI.b)(performance.now())} ms`)
-      }
-    }
-
-    function BI(II, LI, eI) {
-      (0, KI.q)("frame") && (0, KI.l)("frame", `emote wheel drawn closed (opacity ${eI}) ${II} after ${Math.round(LI)} ms, at ${(0,aI.b)(performance.now())} ms`)
-    }
-
-    function hI(II, LI, eI) {
-      (0, KI.q)("frame") && (0, KI.l)("frame", `join wait prewarm ${II} ${LI} after ${Math.round(eI)} ms, at ${(0,aI.b)(performance.now())} ms`)
-    }
-
-    function pI(II) {
-      (0, KI.q)("frame") && (0, KI.l)("frame", `join wait prewarm off (${II}), at ${(0,aI.b)(performance.now())} ms`)
-    }
-
-    function zI() {
-      (0, KI.q)("frame") && (0, KI.l)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,aI.b)(performance.now())} ms`)
-    }
-    const dI = 1e3,
-      CI = 5e3,
-      wI = {
-        watching: !1,
-        longestMs: 0,
-        frames: 0
-      };
-
-    function mI(II) {
-      var LI;
-      wI.watching && (wI.frames++, wI.longestMs = Math.max(wI.longestMs, II), null !== (LI = WI) && void 0 !== LI && LI.tailOver && OI())
-    }
-    let UI = "unknown",
-      sI = null,
-      WI = null,
-      FI = 0;
-
-    function lI(II) {
-      UI = II
-    }
-
-    function nI(II) {
-      return II.join(",")
-    }
-
-    function DI(II, LI) {
-      sI = {
-        atMs: performance.now(),
-        by: II,
-        slots: nI(LI)
-      }
-    }
-
-    function OI() {
-      var II;
-      const LI = WI;
-      if (null === LI) return;
-      WI = null, null !== LI.timer && clearTimeout(LI.timer);
-      const {
-        longestMs: eI,
-        frames: AI
-      } = wI;
-      wI.watching = !1;
-      const XI = performance.now(),
-        fI = null !== (II = LI.closedMs) && void 0 !== II ? II : XI,
-        GI = `to ${Math.round(XI-fI)} ms after its close ${Math.round(fI-LI.openedMs)} ms in`,
-        uI = 0 === AI ? "no drawn frames counted" : `longest frame ${(0,aI.b)(eI)} ms of ${AI}`;
-      FI++, (0, KI.l)("frame", `${LI.text}; ${uI} ${GI}${FI===SI?" (last of these lines)":""}`)
-    }
-
-    function MI(II, LI, eI) {
-      if (null !== WI && null === WI.closedMs) return;
-      if (OI(), !(0, KI.q)("frame") || FI >= SI) return;
-      const AI = performance.now(),
-        fI = (0, XI.d)(),
-        yI = [`emote wheel opened (${II}) at ${(0,aI.b)(AI)} ms`];
-      null === sI ? yI.push("never drawn before", null === fI ? "no render loss" : "a render loss before") : yI.push(`last drawn ${Math.round(AI-sI.atMs)} ms before (${sI.by})`, sI.slots === nI(LI) ? "slots same" : "slots changed", null !== fI && fI >= sI.atMs ? "a render loss since" : "no render loss since"), yI.push(eI ? "face drawn afresh" : "face same", function(II) {
-        return null === GI ? "page not hidden since the frame topic started" : null === uI ? `page hidden ${Math.round(II-GI)} ms before, not shown since` : `page last hidden ${Math.round(II-GI)} ms before (for ${Math.round(uI-GI)} ms)`
-      }(AI), `backend ${UI}`), WI = {
-        openedMs: AI,
-        closedMs: null,
-        tailOver: !1,
-        text: yI.join(", "),
-        timer: null
-      }, wI.longestMs = 0, wI.frames = 0, wI.watching = !0
-    }
-
-    function NI(II) {
-      DI("open", II);
-      const LI = WI;
-      null !== LI && null === LI.closedMs && (LI.closedMs = performance.now(), LI.timer = setTimeout((() => {
-        LI.tailOver = !0, LI.timer = setTimeout(OI, CI)
-      }), dI))
-    }
-  },
-  12717: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => JI
-    });
-    var AI = eI(1565),
-      XI = eI(2299),
-      aI = eI(12033),
-      KI = eI(1796),
-      SI = eI(12029),
-      fI = eI(1808),
-      GI = eI(12041),
-      uI = eI(1200);
-    const yI = 2e3,
-      TI = 300,
-      HI = .25,
-      vI = ["keydown", "keyup", "pointerdown", "pointerup", "pointercancel", "touchstart", "wheel"],
-      cI = ["pointermove", "touchmove"];
-
-    function JI() {
-      let II = performance.now();
-      const LI = function(II) {
-          const LI = new Map,
-            eI = (eI, AI, XI) => {
-              var aI;
-              if ("standard" === eI.mapping) return eI.axes.slice(0, 4);
-              if (!(0, KI.b)(eI, II)) return [];
-              const fI = `${AI}:${eI.id}`,
-                GI = null !== (aI = LI.get(fI)) && void 0 !== aI ? aI : {
-                  sinceMs: [null, null, null, null],
-                  counts: [!1, !1, !1, !1]
-                };
-              return LI.set(fI, GI), eI.axes.slice(0, 4).map(((II, LI) => {
-                if (!GI.counts[LI]) {
-                  var eI;
-                  const AI = Math.abs(II) <= HI ? null !== (eI = GI.sinceMs[LI]) && void 0 !== eI ? eI : XI : null;
-                  GI.sinceMs[LI] = AI, GI.counts[LI] = null !== AI && XI - AI >= SI.l
-                }
-                return GI.counts[LI] ? II : 0
-              }))
-            };
-          return () => function(II) {
-            let LI = [];
-            try {
-              LI = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
-            } catch {
-              return !1
-            }
-            const eI = performance.now();
-            for (const [AI, XI] of Array.from(LI).entries()) {
-              if (!XI) continue;
-              const LI = (0, aI.h)(XI),
-                KI = (0, fI.c)(LI) ? (0, GI.d)(LI) : LI,
-                SI = II(KI, AI, eI);
-              if (KI.buttons.some((II => II.pressed)) || SI.some((II => Math.abs(II) > HI))) return !0
-            }
-            return !1
-          }(eI)
-        }((0, KI.f)()),
-        eI = new Set,
-        JI = new Set,
-        BI = LI => {
-          II = performance.now(), LI instanceof KeyboardEvent ? "keyup" === LI.type ? ("Meta" === LI.key && eI.clear(), eI.delete(LI.code)) : LI.metaKey || eI.add(LI.code) : "pointerdown" === LI.type ? JI.add(LI.pointerId) : "pointerup" !== LI.type && "pointercancel" !== LI.type || JI.delete(LI.pointerId)
-        },
-        hI = () => {
-          eI.clear(), JI.clear()
-        };
-      for (const AI of vI) window.addEventListener(AI, BI, {
-        capture: !0,
-        passive: !0
-      });
-      const pI = cI.map((II => (0, uI.e)(II, BI)));
-      return window.addEventListener("blur", hI), {
-        pollMsUntilIdle: () => {
-          const aI = performance.now();
-          return (eI.size > 0 || JI.size > 0 || "visible" !== document.visibilityState || (0, XI.i)(document.activeElement) || LI()) && (II = aI), Math.max(0, II + ((0, AI.j)() ? TI : yI) - aI)
-        },
-        stop: () => {
-          for (const II of vI) window.removeEventListener(II, BI, {
-            capture: !0
-          });
-          for (const II of pI) II();
-          window.removeEventListener("blur", hI)
-        }
-      }
-    }
-  },
-  12656: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => KI
-    });
-    var AI = eI(12660),
-      XI = eI(725),
-      aI = eI(813);
-
-    function KI(II) {
-      var LI, eI;
-      if ((0, XI.G)(II)) return !0;
-      const KI = null !== (LI = null === (eI = aI.siteUsedData[aI.siteUsed]) || void 0 === eI ? void 0 : eI.adConfig.showRewardedAds) && void 0 !== LI && LI;
-      for (const XI in II) {
-        const LI = II[XI];
-        if (null !== LI && void 0 !== LI && LI.items)
-          for (const II in LI.items)
-            if ((0, AI.j)(LI.items[II], KI)) return !1
-      }
-      return !0
-    }
-  },
-  12751: () => {}
+  12082: (VV, GV, FV) => {
+    var kV = FV(10735);
+    GV.e = {
+      prefix: kV.prefix,
+      iconName: kV.iconName,
+      icon: [kV.width, kV.height, kV.aliases, kV.unicode, kV.svgPathData]
+    }, GV.h = GV.e, kV.prefix, kV.iconName, kV.width, kV.height, kV.aliases, kV.unicode, kV.svgPathData, kV.aliases
+  }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

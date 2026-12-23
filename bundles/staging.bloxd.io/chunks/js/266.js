@@ -1,15 +1,33 @@
 export const id = 266;
 export const ids = [266];
 export const modules = {
-  38814: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      getLatestPublishedUpdateLog: () => SI,
-      updateLogsData: () => KI
+  38899: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      getLatestPublishedUpdateLog: () => KV,
+      updateLogsData: () => fV
     });
-    var AI = eI(207),
-      XI = eI(435);
-    const aI = "\xa0\xa0\xa0\xa0",
-      KI = [{
+    var kV = FV(545),
+      iV = FV(481);
+    const lV = "\xa0\xa0\xa0\xa0",
+      fV = [{
+        date: new Date("2026-12-23T14:00:00Z"),
+        title: "Featured Game: Killer Mystery \ud83d\udd0d",
+        description: "One of you is the killer. Can you work out who before it's too late?\n\n\ud83d\udd75\ufe0f Find the clues and catch the killer\n\ud83d\udd2a Or be the killer and don't get caught\n\u2b50 Now in Top Games on the home page",
+        image: "killer_mystery.jpg",
+        showIf: "customGamesAllowed",
+        onClickImage: {
+          type: "playGame",
+          game: "classic_playerSchematic|5o9zUlMHRTPjGY1IoRdPI"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play now",
+          action: {
+            type: "playGame",
+            game: "classic_playerSchematic|5o9zUlMHRTPjGY1IoRdPI"
+          }
+        }
+      }, {
         author: "Slushie",
         date: new Date("2026-12-16T15:45:00Z"),
         title: "SuperGem Gift Cards \ud83c\udf81",
@@ -76,14 +94,14 @@ export const modules = {
         image: "new_characters_december.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: XI.r.COSMETIC_SHOP
+          menu: iV.j.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: XI.r.COSMETIC_SHOP
+            menu: iV.j.COSMETIC_SHOP
           }
         }
       }, {
@@ -172,14 +190,14 @@ export const modules = {
         image: "CosmeticPacks.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: XI.r.COSMETIC_SHOP
+          menu: iV.j.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: XI.r.COSMETIC_SHOP
+            menu: iV.j.COSMETIC_SHOP
           }
         }
       }, {
@@ -246,7 +264,7 @@ export const modules = {
         }
       }, {
         author: "ellie",
-        date: AI.h,
+        date: kV.e,
         title: "Skyblock: Wild Infernos! \ud83d\udd25",
         description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
         image: "skyblock_wild_infernos.jpg",
@@ -327,7 +345,7 @@ export const modules = {
         }
       }, {
         author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: AI.d,
+        date: kV.b,
         title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
         description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
         image: "skyblock_cragrock_mines.jpg",
@@ -353,7 +371,7 @@ export const modules = {
           label: "Open Social",
           action: {
             type: "openMenu",
-            menu: XI.r.SOCIAL
+            menu: iV.j.SOCIAL
           }
         },
         showPopupOnLoad: !1
@@ -1021,7 +1039,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: XI.r.COSMETIC_SHOP
+            menu: iV.j.COSMETIC_SHOP
           }
         }
       }, {
@@ -1035,7 +1053,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: XI.r.COSMETIC_SHOP
+            menu: iV.j.COSMETIC_SHOP
           }
         }
       }, {
@@ -1111,7 +1129,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: XI.r.COSMETIC_SHOP
+            menu: iV.j.COSMETIC_SHOP
           }
         }
       }, {
@@ -1291,7 +1309,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: XI.r.COSMETIC_SHOP
+            menu: iV.j.COSMETIC_SHOP
           }
         }
       }, {
@@ -1583,7 +1601,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-28T14:00:00Z"),
         title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${aI}\u2022\tRANKS! What rank will you be?\n\t${aI}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${aI}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${aI}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${aI}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${lV}\u2022\tRANKS! What rank will you be?\n\t${lV}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${lV}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${lV}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${lV}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1611,7 +1629,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-22T14:00:00Z"),
         title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${aI}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${aI}\u2022\tPlay your placement games to get an MMR value!\n\t${aI}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        description: `Ranked PvP is here!\n\t${lV}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${lV}\u2022\tPlay your placement games to get an MMR value!\n\t${lV}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1707,7 +1725,7 @@ export const modules = {
       }, {
         date: new Date("2025-12-16T11:15:00Z"),
         title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${aI}\u2022\tYou can now migrate your island to any lobby you want!\n\t${aI}\u2022\tYou can also freely switch between your different islands at any time.\n\t${aI}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${aI}\u2022\tYou can now change what your portal looks like.\n\t${aI}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${lV}\u2022\tYou can now migrate your island to any lobby you want!\n\t${lV}\u2022\tYou can also freely switch between your different islands at any time.\n\t${lV}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${lV}\u2022\tYou can now change what your portal looks like.\n\t${lV}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
         image: "ob_portal_skins.jpg",
         author: ["Slushie", "jasninus"],
         callToAction: {
@@ -1939,7 +1957,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: XI.r.CUSTOMISATION
+            menu: iV.j.CUSTOMISATION
           }
         }
       }, {
@@ -1959,7 +1977,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: XI.r.CUSTOMISATION
+            menu: iV.j.CUSTOMISATION
           }
         }
       }, {
@@ -2933,13 +2951,13 @@ export const modules = {
         title: "Started Update Log"
       }];
 
-    function SI(II) {
-      const LI = Date.now();
-      let eI = null;
-      for (const AI of KI) AI.date.getTime() > LI || void 0 !== AI.showIf || II && !II(AI) || (!eI || AI.date.getTime() > eI.date.getTime()) && (eI = AI);
-      return eI
+    function KV(VV) {
+      const GV = Date.now();
+      let FV = null;
+      for (const kV of fV) kV.date.getTime() > GV || void 0 !== kV.showIf || VV && !VV(kV) || (!FV || kV.date.getTime() > FV.date.getTime()) && (FV = kV);
+      return FV
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,339 +1,343 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var II = __webpack_require__.u,
-        LI = __webpack_require__.e,
-        eI = {},
-        AI = {};
-      __webpack_require__.u = function(LI) {
-        return II(LI) + (eI.hasOwnProperty(LI) ? "?" + eI[LI] : "")
-      }, __webpack_require__.e = function(XI) {
-        return LI(XI).catch((function(LI) {
-          var aI = AI.hasOwnProperty(XI) ? AI[XI] : 4;
-          if (aI < 1) {
-            var KI = II(XI);
-            if (LI.message = "Loading chunk " + XI + " failed after 4 retries.\n(" + KI + ")", LI.request = KI, eI[XI] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete AI[XI]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === LI.code) {
-              var SI = __webpack_require__.miniCssF(XI);
-              LI.message = LI.message.replace("Loading chunk", "Loading CSS chunk").replace(KI, SI), LI.request = SI, "function" === typeof reportError ? reportError(LI) : console.error(LI);
-              var fI = [];
-              return __webpack_require__.f.j(XI, fI), Promise.all(fI)
+      var VV = __webpack_require__.u,
+        GV = __webpack_require__.e,
+        FV = {},
+        kV = {};
+      __webpack_require__.u = function(GV) {
+        return VV(GV) + (FV.hasOwnProperty(GV) ? "?" + FV[GV] : "")
+      }, __webpack_require__.e = function(iV) {
+        return GV(iV).catch((function(GV) {
+          var lV = kV.hasOwnProperty(iV) ? kV[iV] : 4;
+          if (lV < 1) {
+            var fV = VV(iV);
+            if (GV.message = "Loading chunk " + iV + " failed after 4 retries.\n(" + fV + ")", GV.request = fV, FV[iV] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete kV[iV]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === GV.code) {
+              var KV = __webpack_require__.miniCssF(iV);
+              GV.message = GV.message.replace("Loading chunk", "Loading CSS chunk").replace(fV, KV), GV.request = KV, "function" === typeof reportError ? reportError(GV) : console.error(GV);
+              var yV = [];
+              return __webpack_require__.f.j(iV, yV), Promise.all(yV)
             }
-            throw LI
+            throw GV
           }
-          return new Promise((function(II) {
-            var LI = 4 - aI + 1;
+          return new Promise((function(VV) {
+            var GV = 4 - lV + 1;
             setTimeout((function() {
-              var LI = "cache-bust=" + Date.now();
-              eI[XI] = LI, AI[XI] = aI - 1, II(__webpack_require__.e(XI))
-            }), function(II) {
-              return 500 * Math.pow(2, II)
-            }(LI))
+              var GV = "cache-bust=" + Date.now();
+              FV[iV] = GV, kV[iV] = lV - 1, VV(__webpack_require__.e(iV))
+            }), function(VV) {
+              return 500 * Math.pow(2, VV)
+            }(GV))
           }))
         }))
       }
     }
   })();
-  const II = Math.SQRT1_2,
-    LI = Math.SQRT1_2 / 2,
-    eI = Math.sqrt(3) / 2,
-    AI = 2 * II,
-    XI = 2 * LI + eI;
+  const VV = Math.SQRT1_2,
+    GV = Math.SQRT1_2 / 2,
+    FV = Math.sqrt(3) / 2,
+    kV = 2 * VV,
+    iV = 2 * GV + FV;
 
-  function aI(LI, eI) {
-    const AI = eI > 0 ? eI + 1 : 0,
-      aI = .6 * LI - eI / II;
-    return Math.max(0, Math.min(aI, (LI - 2 * AI) / XI))
+  function lV(GV, FV) {
+    const kV = FV > 0 ? FV + 1 : 0,
+      lV = .6 * GV - FV / VV;
+    return Math.max(0, Math.min(lV, (GV - 2 * kV) / iV))
   }
-  const KI = [15, 15, 15],
-    SI = {
+  const fV = [15, 15, 15],
+    KV = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function fI(II, LI, eI, KI) {
+  function yV(VV, GV, FV, fV) {
     const {
-      vertices: SI,
-      uvs: fI,
-      indices: GI,
-      shades: uI
-    } = II, TI = function(II, LI) {
-      const eI = aI(II, LI),
-        KI = AI * eI,
-        SI = XI * eI;
+      vertices: KV,
+      uvs: yV,
+      indices: IV,
+      shades: dV
+    } = VV, MV = function(VV, GV) {
+      const FV = lV(VV, GV),
+        fV = kV * FV,
+        KV = iV * FV;
       return {
-        left: (II - KI) / 2,
-        top: (II - SI) / 2,
-        width: KI,
-        height: SI
+        left: (VV - fV) / 2,
+        top: (VV - KV) / 2,
+        width: fV,
+        height: KV
       }
-    }(eI, KI), HI = new Float32Array(SI.length);
-    for (let AI = 0; AI < SI.length; AI += 3) HI[AI] = TI.left + SI[AI] * TI.width, HI[AI + 1] = TI.top + SI[AI + 1] * TI.height, HI[AI + 2] = SI[AI + 2];
-    const vI = new Float32Array(eI * eI).fill(-1 / 0),
-      cI = new Uint8ClampedArray(eI * eI * 4),
-      JI = 255 * II.alphaCutoff;
-    for (let AI = 0; AI < GI.length; AI += 3) {
-      const [II, XI, aI] = [GI[AI], GI[AI + 1], GI[AI + 2]], [KI, SI, yI] = [3 * II, 3 * XI, 3 * aI], [TI, BI, hI, pI, zI, dI] = [HI[KI], HI[KI + 1], HI[SI], HI[SI + 1], HI[yI], HI[yI + 1]], CI = (hI - TI) * (dI - BI) - (zI - TI) * (pI - BI);
-      if (Math.abs(CI) < 1e-9) continue;
-      const wI = uI[AI / 3],
-        [mI, UI, sI, WI, FI, lI] = [fI[2 * II], fI[2 * II + 1], fI[2 * XI], fI[2 * XI + 1], fI[2 * aI], fI[2 * aI + 1]],
-        nI = Math.max(0, Math.floor(Math.min(TI, hI, zI))),
-        DI = Math.min(eI - 1, Math.ceil(Math.max(TI, hI, zI))),
-        OI = Math.max(0, Math.floor(Math.min(BI, pI, dI))),
-        MI = Math.min(eI - 1, Math.ceil(Math.max(BI, pI, dI)));
-      for (let AI = OI; AI <= MI; AI++)
-        for (let II = nI; II <= DI; II++) {
-          const [XI, aI] = [II + .5, AI + .5], fI = ((XI - TI) * (dI - BI) - (zI - TI) * (aI - BI)) / CI, GI = ((hI - TI) * (aI - BI) - (XI - TI) * (pI - BI)) / CI, uI = 1 - fI - GI;
-          if (uI < 0 || fI < 0 || GI < 0) continue;
-          const nI = uI * HI[KI + 2] + fI * HI[SI + 2] + GI * HI[yI + 2],
-            DI = AI * eI + II;
-          if (nI <= vI[DI]) continue;
-          const OI = Math.max(0, Math.min(LI.width - 1, Math.floor((uI * mI + fI * sI + GI * FI) * LI.width))),
-            MI = 4 * (Math.max(0, Math.min(LI.height - 1, Math.floor((uI * UI + fI * WI + GI * lI) * LI.height))) * LI.width + OI);
-          LI.pixels[MI + 3] < JI || (vI[DI] = nI, cI[4 * DI] = LI.pixels[MI] * wI, cI[4 * DI + 1] = LI.pixels[MI + 1] * wI, cI[4 * DI + 2] = LI.pixels[MI + 2] * wI, cI[4 * DI + 3] = 255)
+    }(FV, fV), LV = new Float32Array(KV.length);
+    for (let kV = 0; kV < KV.length; kV += 3) LV[kV] = MV.left + KV[kV] * MV.width, LV[kV + 1] = MV.top + KV[kV + 1] * MV.height, LV[kV + 2] = KV[kV + 2];
+    const jV = new Float32Array(FV * FV).fill(-1 / 0),
+      RV = new Uint8ClampedArray(FV * FV * 4),
+      eV = 255 * VV.alphaCutoff;
+    for (let kV = 0; kV < IV.length; kV += 3) {
+      const [VV, iV, lV] = [IV[kV], IV[kV + 1], IV[kV + 2]], [fV, KV, XV] = [3 * VV, 3 * iV, 3 * lV], [MV, gV, YV, wV, oV, OV] = [LV[fV], LV[fV + 1], LV[KV], LV[KV + 1], LV[XV], LV[XV + 1]], tV = (YV - MV) * (OV - gV) - (oV - MV) * (wV - gV);
+      if (Math.abs(tV) < 1e-9) continue;
+      const qV = dV[kV / 3],
+        [AV, TV, cV, pV, aV, BV] = [yV[2 * VV], yV[2 * VV + 1], yV[2 * iV], yV[2 * iV + 1], yV[2 * lV], yV[2 * lV + 1]],
+        mV = Math.max(0, Math.floor(Math.min(MV, YV, oV))),
+        DV = Math.min(FV - 1, Math.ceil(Math.max(MV, YV, oV))),
+        CV = Math.max(0, Math.floor(Math.min(gV, wV, OV))),
+        UV = Math.min(FV - 1, Math.ceil(Math.max(gV, wV, OV)));
+      for (let kV = CV; kV <= UV; kV++)
+        for (let VV = mV; VV <= DV; VV++) {
+          const [iV, lV] = [VV + .5, kV + .5], yV = ((iV - MV) * (OV - gV) - (oV - MV) * (lV - gV)) / tV, IV = ((YV - MV) * (lV - gV) - (iV - MV) * (wV - gV)) / tV, dV = 1 - yV - IV;
+          if (dV < 0 || yV < 0 || IV < 0) continue;
+          const mV = dV * LV[fV + 2] + yV * LV[KV + 2] + IV * LV[XV + 2],
+            DV = kV * FV + VV;
+          if (mV <= jV[DV]) continue;
+          const CV = Math.max(0, Math.min(GV.width - 1, Math.floor((dV * AV + yV * cV + IV * aV) * GV.width))),
+            UV = 4 * (Math.max(0, Math.min(GV.height - 1, Math.floor((dV * TV + yV * pV + IV * BV) * GV.height))) * GV.width + CV);
+          GV.pixels[UV + 3] < eV || (jV[DV] = mV, RV[4 * DV] = GV.pixels[UV] * qV, RV[4 * DV + 1] = GV.pixels[UV + 1] * qV, RV[4 * DV + 2] = GV.pixels[UV + 2] * qV, RV[4 * DV + 3] = 255)
         }
     }
-    return yI(cI, eI, KI), cI
+    return XV(RV, FV, fV), RV
   }
-  let GI = NaN,
-    uI = new Int32Array(0);
+  let IV = NaN,
+    dV = new Int32Array(0);
 
-  function yI(II, LI, eI) {
-    let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LI => 0 !== II[4 * LI + 3];
-    const XI = new Uint8Array(LI * LI);
-    for (let KI = 0; KI < LI * LI; KI++) XI[KI] = AI(KI) ? 1 : 0;
-    const aI = (II, eI) => II >= 0 && eI >= 0 && II < LI && eI < LI && 0 === XI[eI * LI + II],
-      SI = new Float32Array(LI * LI).fill(1 / 0),
-      fI = function(II) {
-        if (II !== GI) {
-          const LI = Math.ceil(II + 1),
-            eI = [];
-          for (let AI = -LI; AI <= LI; AI++)
-            for (let XI = -LI; XI <= LI; XI++) {
-              const LI = XI * XI + AI * AI;
-              LI > 0 && LI < (II + 1) ** 2 && eI.push(XI, AI, LI)
+  function XV(VV, GV, FV) {
+    let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : GV => 0 !== VV[4 * GV + 3];
+    const iV = new Uint8Array(GV * GV);
+    for (let fV = 0; fV < GV * GV; fV++) iV[fV] = kV(fV) ? 1 : 0;
+    const lV = (VV, FV) => VV >= 0 && FV >= 0 && VV < GV && FV < GV && 0 === iV[FV * GV + VV],
+      KV = new Float32Array(GV * GV).fill(1 / 0),
+      yV = function(VV) {
+        if (VV !== IV) {
+          const GV = Math.ceil(VV + 1),
+            FV = [];
+          for (let kV = -GV; kV <= GV; kV++)
+            for (let iV = -GV; iV <= GV; iV++) {
+              const GV = iV * iV + kV * kV;
+              GV > 0 && GV < (VV + 1) ** 2 && FV.push(iV, kV, GV)
             }
-          GI = II, uI = Int32Array.from(eI)
+          IV = VV, dV = Int32Array.from(FV)
         }
-        return uI
-      }(eI);
-    for (let KI = 0; KI < LI; KI++)
-      for (let II = 0; II < LI; II++) {
-        if (1 === XI[KI * LI + II] && (aI(II - 1, KI) || aI(II + 1, KI) || aI(II, KI - 1) || aI(II, KI + 1)))
-          for (let eI = 0; eI < fI.length; eI += 3) {
-            const AI = II + fI[eI],
-              XI = KI + fI[eI + 1];
-            if (AI >= 0 && XI >= 0 && AI < LI && XI < LI) {
-              const II = XI * LI + AI;
-              SI[II] = Math.min(SI[II], fI[eI + 2])
+        return dV
+      }(FV);
+    for (let fV = 0; fV < GV; fV++)
+      for (let VV = 0; VV < GV; VV++) {
+        if (1 === iV[fV * GV + VV] && (lV(VV - 1, fV) || lV(VV + 1, fV) || lV(VV, fV - 1) || lV(VV, fV + 1)))
+          for (let FV = 0; FV < yV.length; FV += 3) {
+            const kV = VV + yV[FV],
+              iV = fV + yV[FV + 1];
+            if (kV >= 0 && iV >= 0 && kV < GV && iV < GV) {
+              const VV = iV * GV + kV;
+              KV[VV] = Math.min(KV[VV], yV[FV + 2])
             }
           }
       }
-    for (let GI = 0; GI < LI * LI; GI++) 1 !== XI[GI] && SI[GI] !== 1 / 0 && (II.set(KI, 4 * GI), II[4 * GI + 3] = Math.round(255 * Math.min(1, eI + 1 - Math.sqrt(SI[GI]))))
+    for (let IV = 0; IV < GV * GV; IV++) 1 !== iV[IV] && KV[IV] !== 1 / 0 && (VV.set(fV, 4 * IV), VV[4 * IV + 3] = Math.round(255 * Math.min(1, FV + 1 - Math.sqrt(KV[IV]))))
   }
-  const TI = {
+  const MV = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    HI = {
+    LV = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    vI = {
+    jV = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     },
-    cI = {
+    RV = {
       boxes: [
         [0, 0, 7 / 16, 1, 1, 9 / 16]
       ],
       cropFaces: !0,
       frameEdges: !0
     },
-    JI = 1 / 32;
-  const BI = 1e-6;
+    eV = 1 / 32;
+  const gV = 1e-6;
 
-  function hI(II, LI, eI, AI) {
+  function YV(VV, GV, FV, kV) {
     let {
-      origin: XI,
-      across: aI,
-      down: KI,
-      texture: SI,
-      rect: [fI, GI, uI, yI],
-      shade: TI
-    } = AI;
-    const HI = aI.x * KI.y - aI.y * KI.x;
-    if (Math.abs(HI) < 1e-9) return;
-    const vI = [XI.x, XI.x + aI.x, XI.x + KI.x, XI.x + aI.x + KI.x],
-      cI = [XI.y, XI.y + aI.y, XI.y + KI.y, XI.y + aI.y + KI.y],
-      JI = Math.max(0, Math.floor(Math.min(...vI))),
-      hI = Math.min(eI - 1, Math.ceil(Math.max(...vI))),
-      pI = Math.max(0, Math.floor(Math.min(...cI))),
-      zI = Math.min(eI - 1, Math.ceil(Math.max(...cI)));
-    for (let dI = pI; dI <= zI; dI++)
-      for (let AI = JI; AI <= hI; AI++) {
-        const vI = AI + .5 - XI.x,
-          cI = dI + .5 - XI.y,
-          JI = (vI * KI.y - cI * KI.x) / HI,
-          hI = (aI.x * cI - aI.y * vI) / HI;
-        if (JI < -BI || JI > 1 + BI || hI < -BI || hI > 1 + BI) continue;
-        const pI = dI * eI + AI;
-        LI[pI] = 1;
-        const zI = fI + Math.min(Math.max(JI, 0), 1) * (uI - fI),
-          CI = GI + Math.min(Math.max(hI, 0), 1) * (yI - GI),
-          wI = Math.min(SI.width - 1, Math.floor(zI * SI.width)),
-          mI = 4 * (Math.min(SI.height - 1, Math.floor(CI * SI.height)) * SI.width + wI),
-          UI = SI.pixels[mI + 3] / 255;
-        if (0 === UI) continue;
-        const sI = 4 * pI,
-          WI = II[sI + 3] / 255 * (1 - UI),
-          FI = UI + WI;
-        for (let LI = 0; LI < 3; LI++) II[sI + LI] = (SI.pixels[mI + LI] * TI * UI + II[sI + LI] * WI) / FI;
-        II[sI + 3] = 255 * FI
+      origin: iV,
+      across: lV,
+      down: fV,
+      texture: KV,
+      rect: [yV, IV, dV, XV],
+      shade: MV
+    } = kV;
+    const LV = lV.x * fV.y - lV.y * fV.x;
+    if (Math.abs(LV) < 1e-9) return;
+    const jV = [iV.x, iV.x + lV.x, iV.x + fV.x, iV.x + lV.x + fV.x],
+      RV = [iV.y, iV.y + lV.y, iV.y + fV.y, iV.y + lV.y + fV.y],
+      eV = Math.max(0, Math.floor(Math.min(...jV))),
+      YV = Math.min(FV - 1, Math.ceil(Math.max(...jV))),
+      wV = Math.max(0, Math.floor(Math.min(...RV))),
+      oV = Math.min(FV - 1, Math.ceil(Math.max(...RV)));
+    for (let OV = wV; OV <= oV; OV++)
+      for (let kV = eV; kV <= YV; kV++) {
+        const jV = kV + .5 - iV.x,
+          RV = OV + .5 - iV.y,
+          eV = (jV * fV.y - RV * fV.x) / LV,
+          YV = (lV.x * RV - lV.y * jV) / LV;
+        if (eV < -gV || eV > 1 + gV || YV < -gV || YV > 1 + gV) continue;
+        const wV = OV * FV + kV;
+        GV[wV] = 1;
+        const oV = yV + Math.min(Math.max(eV, 0), 1) * (dV - yV),
+          tV = IV + Math.min(Math.max(YV, 0), 1) * (XV - IV),
+          qV = Math.min(KV.width - 1, Math.floor(oV * KV.width)),
+          AV = 4 * (Math.min(KV.height - 1, Math.floor(tV * KV.height)) * KV.width + qV),
+          TV = KV.pixels[AV + 3] / 255;
+        if (0 === TV) continue;
+        const cV = 4 * wV,
+          pV = VV[cV + 3] / 255 * (1 - TV),
+          aV = TV + pV;
+        for (let GV = 0; GV < 3; GV++) VV[cV + GV] = (KV.pixels[AV + GV] * MV * TV + VV[cV + GV] * pV) / aV;
+        VV[cV + 3] = 255 * aV
       }
   }
 
-  function pI(II, LI, eI) {
-    const AI = II.get(LI);
-    if (void 0 === AI) throw new Error(`no ${eI} was sent for ${LI.slice(0,100)}`);
-    return AI
+  function wV(VV, GV, FV) {
+    const kV = VV.get(GV);
+    if (void 0 === kV) throw new Error(`no ${FV} was sent for ${GV.slice(0,100)}`);
+    return kV
   }
-  const zI = {
-      pixelsOf(II) {
-        const LI = new OffscreenCanvas(II.width, II.height),
-          eI = LI.getContext("2d");
-        if (!eI) throw new Error("no 2D context");
-        return eI.drawImage(II, 0, 0), II.close(), {
-          width: LI.width,
-          height: LI.height,
-          pixels: eI.getImageData(0, 0, LI.width, LI.height).data
+  const oV = {
+      pixelsOf(VV) {
+        const GV = new OffscreenCanvas(VV.width, VV.height),
+          FV = GV.getContext("2d", {
+            willReadFrequently: !0
+          });
+        if (!FV) throw new Error("no 2D context");
+        return FV.drawImage(VV, 0, 0), VV.close(), {
+          width: GV.width,
+          height: GV.height,
+          pixels: FV.getImageData(0, 0, GV.width, GV.height).data
         }
       },
-      async encode(II, LI) {
-        const eI = new OffscreenCanvas(LI, LI),
-          AI = eI.getContext("2d");
-        if (!AI) throw new Error("no 2D context");
-        AI.putImageData(new ImageData(II, LI, LI), 0, 0);
-        const XI = await eI.convertToBlob();
-        return new Promise(((II, LI) => {
-          const eI = new FileReader;
-          eI.onload = () => {
-            II(eI.result)
-          }, eI.onerror = () => {
-            var II;
-            LI(null !== (II = eI.error) && void 0 !== II ? II : new Error("the icon did not encode"))
-          }, eI.readAsDataURL(XI)
+      async encode(VV, GV) {
+        const FV = new OffscreenCanvas(GV, GV),
+          kV = FV.getContext("2d", {
+            willReadFrequently: !0
+          });
+        if (!kV) throw new Error("no 2D context");
+        kV.putImageData(new ImageData(VV, GV, GV), 0, 0);
+        const iV = await FV.convertToBlob();
+        return new Promise(((VV, GV) => {
+          const FV = new FileReader;
+          FV.onload = () => {
+            VV(FV.result)
+          }, FV.onerror = () => {
+            var VV;
+            GV(null !== (VV = FV.error) && void 0 !== VV ? VV : new Error("the icon did not encode"))
+          }, FV.readAsDataURL(iV)
         }))
       }
     },
-    dI = globalThis.WorkerGlobalScope;
-  void 0 !== dI && globalThis instanceof dI && function(AI, XI) {
-    const KI = new Map,
-      GI = new Map,
-      uI = (II, LI, eI) => {
+    OV = globalThis.WorkerGlobalScope;
+  void 0 !== OV && globalThis instanceof OV && function(kV, iV) {
+    const fV = new Map,
+      IV = new Map,
+      dV = (VV, GV, FV) => {
         (async () => {
           try {
-            AI.postMessage({
+            kV.postMessage({
               type: "drawn",
-              id: II,
-              url: await XI.encode(eI(), LI)
+              id: VV,
+              url: await iV.encode(FV(), GV)
             })
-          } catch (aI) {
-            AI.postMessage({
+          } catch (lV) {
+            kV.postMessage({
               type: "failed",
-              message: String(aI)
+              message: String(lV)
             })
           }
         })()
       };
-    AI.onmessage = AI => {
+    kV.onmessage = kV => {
       let {
-        data: BI
-      } = AI;
-      if ("texture" === BI.type) KI.set(BI.url, XI.pixelsOf(BI.bitmap));
-      else if ("model" === BI.type) GI.set(BI.name, {
-        geometry: BI.geometry,
-        texture: XI.pixelsOf(BI.bitmap)
+        data: gV
+      } = kV;
+      if ("texture" === gV.type) fV.set(gV.url, iV.pixelsOf(gV.bitmap));
+      else if ("model" === gV.type) IV.set(gV.name, {
+        geometry: gV.geometry,
+        texture: iV.pixelsOf(gV.bitmap)
       });
-      else if ("draw" === BI.type) {
+      else if ("draw" === gV.type) {
         const {
-          id: AI,
-          top: XI,
-          left: fI,
-          right: GI,
-          itemType: zI,
-          size: dI,
-          outlineWidth: CI
-        } = BI;
-        uI(AI, dI, (() => function(AI, XI, KI, fI) {
-          const GI = aI(KI, fI),
-            uI = GI * II,
-            TI = GI * LI,
-            HI = GI * eI,
-            vI = Math.max(...XI.boxes.map((II => II[4]))),
-            cI = KI / 2,
-            BI = TI + (KI - TI - TI - vI * HI) / 2,
-            pI = (II, LI, eI) => ({
-              x: cI + (II - eI) * uI,
-              y: BI - TI + (II + eI) * TI + (vI - LI) * HI
+          id: kV,
+          top: iV,
+          left: yV,
+          right: IV,
+          itemType: oV,
+          size: OV,
+          outlineWidth: tV
+        } = gV;
+        dV(kV, OV, (() => function(kV, iV, fV, yV) {
+          const IV = lV(fV, yV),
+            dV = IV * VV,
+            MV = IV * GV,
+            LV = IV * FV,
+            jV = Math.max(...iV.boxes.map((VV => VV[4]))),
+            RV = fV / 2,
+            gV = MV + (fV - MV - MV - jV * LV) / 2,
+            wV = (VV, GV, FV) => ({
+              x: RV + (VV - FV) * dV,
+              y: gV - MV + (VV + FV) * MV + (jV - GV) * LV
             }),
-            zI = (II, LI, eI, AI, aI, KI) => ({
-              origin: II,
+            oV = (VV, GV, FV, kV, lV, fV) => ({
+              origin: VV,
               across: {
-                x: LI.x - II.x,
-                y: LI.y - II.y
+                x: GV.x - VV.x,
+                y: GV.y - VV.y
               },
               down: {
-                x: eI.x - II.x,
-                y: eI.y - II.y
+                x: FV.x - VV.x,
+                y: FV.y - VV.y
               },
-              texture: AI,
-              rect: XI.cropFaces ? aI : [0, 0, 1, 1],
-              shade: KI
+              texture: kV,
+              rect: iV.cropFaces ? lV : [0, 0, 1, 1],
+              shade: fV
             }),
-            dI = new Uint8ClampedArray(KI * KI * 4),
-            CI = new Uint8Array(KI * KI),
-            wI = SI;
-          for (const [II, LI, eI, aI, SI, yI] of XI.boxes) {
-            const fI = zI(pI(aI, SI, yI), pI(aI, SI, eI), pI(aI, LI, yI), AI.right, XI.frameEdges ? [0, 1 - SI, JI, 1 - LI] : [1 - yI, 1 - SI, 1 - eI, 1 - LI], wI.right),
-              GI = zI(pI(II, SI, yI), pI(aI, SI, yI), pI(II, LI, yI), AI.left, [II, 1 - SI, aI, 1 - LI], wI.left),
-              uI = zI(pI(II, SI, eI), pI(aI, SI, eI), pI(II, SI, yI), AI.top, XI.frameEdges ? [II, .96875, aI, 1] : [II, eI, aI, yI], wI.top);
-            for (const II of [fI, GI, uI]) hI(dI, CI, KI, II)
+            OV = new Uint8ClampedArray(fV * fV * 4),
+            tV = new Uint8Array(fV * fV),
+            qV = KV;
+          for (const [VV, GV, FV, lV, KV, XV] of iV.boxes) {
+            const yV = oV(wV(lV, KV, XV), wV(lV, KV, FV), wV(lV, GV, XV), kV.right, iV.frameEdges ? [0, 1 - KV, eV, 1 - GV] : [1 - XV, 1 - KV, 1 - FV, 1 - GV], qV.right),
+              IV = oV(wV(VV, KV, XV), wV(lV, KV, XV), wV(VV, GV, XV), kV.left, [VV, 1 - KV, lV, 1 - GV], qV.left),
+              dV = oV(wV(VV, KV, FV), wV(lV, KV, FV), wV(VV, KV, XV), kV.top, iV.frameEdges ? [VV, .96875, lV, 1] : [VV, FV, lV, XV], qV.top);
+            for (const VV of [yV, IV, dV]) YV(OV, tV, fV, VV)
           }
-          return yI(dI, KI, fI, (II => 1 === CI[II])), dI
+          return XV(OV, fV, yV, (VV => 1 === tV[VV])), OV
         }({
-          top: pI(KI, XI, "texture"),
-          left: pI(KI, fI, "texture"),
-          right: pI(KI, GI, "texture")
-        }, function(II) {
-          return "SlabBlock" === II ? HI : "PaneBlock" === II ? cI : "StairsBlock" === II ? vI : TI
-        }(zI), dI, CI)))
+          top: wV(fV, iV, "texture"),
+          left: wV(fV, yV, "texture"),
+          right: wV(fV, IV, "texture")
+        }, function(VV) {
+          return "SlabBlock" === VV ? LV : "PaneBlock" === VV ? RV : "StairsBlock" === VV ? jV : MV
+        }(oV), OV, tV)))
       } else {
         const {
-          id: II,
-          name: LI,
-          size: eI,
-          outlineWidth: AI
-        } = BI;
-        uI(II, eI, (() => {
+          id: VV,
+          name: GV,
+          size: FV,
+          outlineWidth: kV
+        } = gV;
+        dV(VV, FV, (() => {
           const {
-            geometry: II,
-            texture: XI
-          } = pI(GI, LI, "model");
-          return fI(II, XI, eI, AI)
+            geometry: VV,
+            texture: iV
+          } = wV(IV, GV, "model");
+          return yV(VV, iV, FV, kV)
         }))
       }
-    }, AI.postMessage({
+    }, kV.postMessage({
       type: "started"
     })
-  }(globalThis, zI)
+  }(globalThis, oV)
 })();

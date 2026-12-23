@@ -1,842 +1,385 @@
 export const id = 316;
-export const ids = [315, 316];
+export const ids = [316];
 export const modules = {
-  44401: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => fI,
-      e: () => SI
+  41993: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => dV,
+      f: () => KV,
+      j: () => IV,
+      m: () => yV,
+      o: () => wV
     });
-    var AI = eI(4335),
-      XI = eI(1438),
-      aI = eI(41964),
-      KI = eI(1336);
-
-    function SI(II) {
-      return `AchievementDifficulty-${II}`
+    var kV = FV(479),
+      iV = FV(2435),
+      lV = FV(7867);
+    class fV {
+      constructor(VV, GV) {
+        this.width = VV, this.capacity = GV, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(VV * GV)
+      }
+      push(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const FV = this.data,
+          kV = this.next * this.width;
+        for (let iV = 0; iV < this.width; iV++) FV[kV + iV] = VV[GV + iV];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const FV = [],
+          kV = (this.next - this.size + this.capacity) % this.capacity;
+        for (let iV = 0; iV < this.size; iV++) {
+          const lV = (kV + iV) % this.capacity * this.width;
+          this.data[lV + VV] >= GV && FV.push(Array.from(this.data.subarray(lV, lV + this.width)))
+        }
+        return FV
+      }
+      lines() {
+        return this.rows().map((VV => VV.join(",")))
+      }
     }
+    const KV = 16,
+      yV = {
+        idle: 0,
+        tX: 1,
+        XGV: 2,
+        MGV: 3,
+        Kj: 4
+      },
+      IV = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
+      },
+      dV = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
+      },
+      XV = 12e3,
+      MV = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      LV = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      jV = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      RV = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      eV = ["nowMs", "change", "count"];
 
-    function fI(II) {
-      let {
-        difficulty: LI,
-        labelShown: eI = !0
-      } = II;
-      const {
-        t: fI
-      } = (0, XI.C)(), GI = AI.f.indexOf(LI) + 1;
-      return (0, KI.jsxs)("span", {
-        className: `AchievementDifficultyPips ${SI(LI)}`,
-        children: [(0, KI.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: AI.f.map(((II, LI) => (0, KI.jsx)("span", {
-            className: LI < GI ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, II)))
-        }), (0, KI.jsx)("span", {
-          className: eI ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, aI.l)(fI, LI)
-        })]
-      })
+    function gV(VV) {
+      return "js" === VV ? dV.jsClient : dV.wasmClient
     }
-  },
-  44387: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => SI
-    });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(1438),
-      KI = eI(1336);
-
-    function SI(II) {
-      let {
-        value: LI,
-        target: eI,
-        compact: AI = !1
-      } = II;
-      const {
-        t: SI,
-        selectedLanguage: fI
-      } = (0, aI.C)(), GI = SI("achievements:progress", {
-        value: LI.toLocaleString(fI.code),
-        target: eI.toLocaleString(fI.code)
-      });
-      return (0, KI.jsxs)("div", {
-        className: XI()("AchievementProgress", {
-          Compact: AI
-        }),
-        children: [(0, KI.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": eI,
-          "aria-valuenow": LI,
-          "aria-valuetext": GI,
-          children: (0, KI.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*LI/eI)}%`
+    class YV {
+      constructor() {
+        this.steps = new fV(KV, XV), this.events = new fV(LV.length, XV), this.frames = new fV(jV.length, XV), this.cameraSets = new fV(lV.t, 256), this.changes = new fV(eV.length, 256)
+      }
+    }
+    const wV = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(LV.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(VV, GV) {
+        this.startedClient = VV, this.startedAtMs = performance.now(), null !== this.rings ? this.change(gV(VV)) : GV && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(dV.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new YV, null !== this.startedClient && this.changeAt(this.startedAtMs, gV(this.startedClient), 1))
+      }
+      step(VV, GV) {
+        var FV;
+        VV[GV + 6] !== yV.Kj && (null === (FV = this.rings) || void 0 === FV || FV.steps.push(VV, GV))
+      }
+      cameraSet(VV, GV) {
+        var FV;
+        null === (FV = this.rings) || void 0 === FV || FV.cameraSets.push(VV, GV)
+      }
+      mouseMove(VV, GV) {
+        const FV = this.rings;
+        if (null === FV) return;
+        const kV = this.sample;
+        kV[0] = VV.timeStamp, kV[1] = performance.now(), kV[2] = VV.movementX, kV[3] = VV.movementY, kV[4] = GV ? 1 : 0, FV.events.push(kV)
+      }
+      frame(VV, GV, FV, kV) {
+        const iV = this.rings;
+        if (null === iV || kV === IV.none) return;
+        const lV = this.sample;
+        lV[0] = performance.now(), lV[1] = VV, lV[2] = GV, lV[3] = FV, lV[4] = kV, iV.frames.push(lV)
+      }
+      change(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), VV, GV)
+      }
+      changeAt(VV, GV, FV) {
+        const kV = this.rings;
+        if (null === kV) return;
+        const iV = this.sample;
+        iV[0] = VV, iV[1] = GV, iV[2] = FV, kV.changes.push(iV)
+      }
+      dumpText() {
+        var VV, GV;
+        const FV = this.rings;
+        return [`look records (${this.startedClient}): ${MV.join(",")}`, ...null !== (VV = null === FV || void 0 === FV ? void 0 : FV.steps.lines()) && void 0 !== VV ? VV : [], `mousemove events: ${LV.join(",")}`, ...null !== (GV = null === FV || void 0 === FV ? void 0 : FV.events.lines()) && void 0 !== GV ? GV : []].join("\n")
+      }
+      toJson(VV, GV) {
+        var FV;
+        const iV = VV - 6e4,
+          lV = this.rings,
+          fV = function(VV, GV) {
+            var FV;
+            let kV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const lV = null !== (FV = null === VV || void 0 === VV ? void 0 : VV.rows(kV, iV)) && void 0 !== FV ? FV : [];
+            return {
+              columns: GV,
+              fromMs: 0 === lV.length ? null : lV[0][kV],
+              rows: lV
             }
-          })
-        }), (0, KI.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: GI
-        })]
-      })
+          };
+        return {
+          version: kV.e,
+          client: null !== (FV = this.startedClient) && void 0 !== FV ? FV : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: VV,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          kj: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...GV,
+          outcomes: yV,
+          frameKinds: IV,
+          changes: dV,
+          lookSteps: fV(null === lV || void 0 === lV ? void 0 : lV.steps, MV),
+          mouseMoves: fV(null === lV || void 0 === lV ? void 0 : lV.events, LV, 1),
+          frames: fV(null === lV || void 0 === lV ? void 0 : lV.frames, jV),
+          cameraSets: fV(null === lV || void 0 === lV ? void 0 : lV.cameraSets, RV),
+          pageChanges: fV(null === lV || void 0 === lV ? void 0 : lV.changes, eV)
+        }
+      }
+      save(VV) {
+        const GV = JSON.stringify(this.toJson(performance.now(), VV));
+        (0, iV.c)(new Blob([GV], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      }
     }
   },
-  44429: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => GI
+  41987: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      LOOK_DEBUG_HEADER: () => XV,
+      endLookDebugTake: () => YV,
+      noteLookDroppedCopy: () => wV,
+      saveLookCapture: () => oV,
+      startLookDebug: () => gV
     });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(1438),
-      KI = eI(1771),
-      SI = eI(41964),
-      fI = eI(1336);
+    var kV = FV(7867),
+      iV = FV(1754),
+      lV = FV(2603);
+    const fV = new Map(Object.entries(kV.y).map((VV => {
+      let [GV, FV] = VV;
+      return [FV, GV]
+    })));
 
-    function GI(II) {
-      let {
-        rarity: LI,
-        className: eI
-      } = II;
-      const {
-        t: AI,
-        selectedLanguage: GI
-      } = (0, aI.C)();
-      return (0, fI.jsxs)("span", {
-        className: XI()("AchievementRarityLabel", `AchievementRarity-${LI.tier}`, eI),
-        children: [(0, fI.jsx)(KI.d, {
-          name: "gem"
-        }), (0, SI.t)(AI, GI.code, LI)]
-      })
+    function KV(VV) {
+      return (0, lV.A)(VV).toFixed(1)
     }
-  },
-  44418: (II, LI, eI) => {
-    eI.d(LI, {
-      C: () => vI,
-      D: () => uI,
-      c: () => HI,
-      d: () => yI,
-      f: () => JI,
-      j: () => SI,
-      n: () => TI,
-      r: () => BI,
-      u: () => hI,
-      x: () => cI,
-      y: () => GI
-    });
-    var AI = eI(4335),
-      XI = eI(44374),
-      aI = eI(44423);
 
-    function KI(II) {
-      var LI, eI;
-      const AI = II.filter((II => null !== II.unlockedAt)),
-        XI = null !== (LI = AI.at(-1)) && void 0 !== LI ? LI : II[0],
-        aI = null !== (eI = II.slice(null === XI.unlockedAt ? 0 : II.indexOf(XI) + 1).find((II => null === II.unlockedAt))) && void 0 !== eI ? eI : null,
-        KI = AI.filter((II => II.toClaim));
-      return {
-        key: II[0].key,
-        tiers: II,
-        face: XI,
-        next: aI,
-        toClaim: KI
+    function yV(VV, GV) {
+      return `camera set by ${fV.get(VV[GV+1])}: heading ${`${KV(VV[GV+2])} -> ${KV(VV[GV+4])}`} deg, pitch ${`${KV(VV[GV+3])} -> ${KV(VV[GV+5])}`} deg, at ${VV[GV].toFixed(1)} ms`
+    }
+    var IV = FV(41993),
+      dV = FV(1266);
+    const XV = 2;
+
+    function MV(VV) {
+      return Number.isFinite(VV) ? String(Math.round(10 * VV) / 10) : String(VV)
+    }
+
+    function LV(VV) {
+      return Number.isFinite(VV) ? VV.toFixed(1) : String(VV)
+    }
+    class jV {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.XGV = 0, this.pastLimit = 0, this.lockSkips = 0, this.Kj = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.XGV > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.XGV > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-
-    function SI(II) {
-      if (0 === II.toClaim.length) return null;
-      const LI = II.toClaim.filter((II => II.claimableHere)),
-        eI = LI.length > 0 ? LI : II.toClaim;
-      let AI = 0;
-      for (const XI of eI) AI += XI.xp;
-      return {
-        keys: LI.map((II => II.key)),
-        xp: AI,
-        rewards: (0, XI.k)(eI.map((II => II.reward))),
-        here: LI.length > 0
-      }
-    }
-
-    function fI(II) {
-      let LI = null;
-      for (const eI of II.toClaim) eI.claimableHere && (null === LI || eI.unlockedAt > LI) && (LI = eI.unlockedAt);
-      return LI
-    }
-
-    function GI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return yI((0, aI.m)(II, LI, eI).filter((II => !(0, AI.hb)(II.definition, eI))), (0, AI.$)(LI))
-    }
-
-    function uI(II, LI) {
-      return (0, AI.db)(II, LI).length > 0
-    }
-
-    function yI(II, LI) {
-      const eI = new Map(II.map((II => [II.id, II]))),
-        AI = new Map;
-      for (const aI of LI) {
-        const II = aI.ids.flatMap((II => {
-          var LI;
-          return null !== (LI = eI.get(II)) && void 0 !== LI ? LI : []
-        }));
-        for (const LI of aI.ids) AI.set(LI, II)
-      }
-      const XI = [];
-      for (const aI of II) {
-        const II = AI.get(aI.id);
-        II ? II[0] === aI && XI.push(KI(II)) : XI.push(KI([aI]))
-      }
-      return XI
-    }
-
-    function TI(II) {
-      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const eI = II.scopes.filter((II => II !== AI.eb)),
-        XI = II => {
-          if (II.scope === AI.eb) return eI.length;
-          const LI = eI.indexOf(II.scope);
-          return -1 === LI ? eI.length + 1 : LI
-        };
-      return II.shown.sets.filter((II => uI(II, LI))).sort(((II, LI) => XI(II) - XI(LI)))
-    }
-
-    function HI(II, LI) {
-      return II.tiers.some((II => II.key === LI))
-    }
-
-    function vI(II, LI) {
-      var eI;
-      return null !== (eI = II.tiers.find((II => II.key === LI))) && void 0 !== eI ? eI : II.face
-    }
-
-    function cI(II, LI) {
-      return II.tiers.filter((II => II !== LI))
-    }
-
-    function JI(II, LI) {
-      var eI;
-      return null !== (eI = II.find((II => HI(II, LI)))) && void 0 !== eI ? eI : null
-    }
-
-    function BI(II) {
-      var LI, eI;
-      let AI = null;
-      for (const KI of II) {
-        var XI;
-        const {
-          next: II
-        } = KI;
-        if (!II || !(0, aI.p)(II)) continue;
-        const LI = null === (XI = AI) || void 0 === XI ? void 0 : XI.next;
-        (!LI || (0, aI.f)(II, LI) < 0) && (AI = KI)
-      }
-      return null !== (LI = null === (eI = AI) || void 0 === eI ? void 0 : eI.key) && void 0 !== LI ? LI : null
-    }
-
-    function hI(II, LI) {
-      var eI, AI, XI, KI, SI;
-      let GI = null;
-      for (const aI of LI) {
-        const II = fI(aI);
-        null !== II && (null === GI || II > GI.at) && (GI = {
-          key: aI.key,
-          at: II
-        })
-      }
-      if (GI) return GI.key;
-      const uI = null === (eI = LI[0]) || void 0 === eI ? void 0 : eI.face.scope,
-        yI = void 0 !== uI && II.scopes.includes(uI) ? BI(LI) : null;
-      if (null !== yI) return yI;
-      const TI = null !== (AI = null !== (XI = null !== (KI = LI.find((II => {
-        let {
-          next: LI
-        } = II;
-        return null !== LI && (0, aI.p)(LI)
-      }))) && void 0 !== KI ? KI : LI.find((II => {
-        let {
-          next: LI
-        } = II;
-        return null !== LI && !LI.hidden
-      }))) && void 0 !== XI ? XI : LI.find((II => {
-        let {
-          next: LI
-        } = II;
-        return null !== LI
-      }))) && void 0 !== AI ? AI : LI[0];
-      return null !== (SI = null === TI || void 0 === TI ? void 0 : TI.key) && void 0 !== SI ? SI : null
-    }
-  },
-  44369: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => yI,
-      f: () => GI,
-      g: () => HI
-    });
-    var AI = eI(73),
-      XI = eI(44371);
-
-    function aI(II) {
-      let {
-        achRarities: LI
-      } = II;
-      return new Map(Object.entries(LI).map((II => {
-        let [LI, {
-          achPercent: eI,
-          achTier: AI
-        }] = II;
-        return [LI, {
-          percent: eI,
-          tier: AI
-        }]
-      })))
-    }
-    var KI = eI(1905),
-      SI = eI(1374),
-      fI = eI(26);
-
-    function GI() {
-      const [II, LI] = (0, AI.useState)((() => XI.achievementClientState.getSnapshot()));
-      return (0, AI.useEffect)((() => (LI(XI.achievementClientState.getSnapshot()), XI.achievementClientState.subscribe((() => {
-        LI(XI.achievementClientState.getSnapshot())
-      })))), []), II
-    }
-    const uI = new class {
-      constructor(II) {
-        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = II, this.now = LI, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(II) {
-        return this.listeners.add(II), () => {
-          this.listeners.delete(II)
-        }
-      }
-      load() {
-        const II = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && II - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = II, this.fetchRarities().then((II => {
-          this.mocked || this.set(aI(II))
-        }), (II => {
-          console.error("Failed to load achievement rarities", II)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(II) {
-        this.mocked = !0, this.set(aI(II))
-      }
-      set(II) {
-        this.rarities = II;
-        for (const LI of this.listeners) LI()
-      }
-    }((async () => KI.b.makeSocialApiRequest("/social/get-achievement-rarity", await SI.userContextManager.getCurrentUserContext())));
-
-    function yI() {
-      const [II, LI] = (0, AI.useState)((() => uI.get()));
-      return (0, AI.useEffect)((() => (uI.load(), LI(uI.get()), uI.subscribe((() => {
-        LI(uI.get())
-      })))), []), II
-    }
-    const TI = (0, AI.createContext)(null);
-
-    function HI() {
-      const II = (0, AI.useContext)(TI),
-        {
-          gameState: LI
-        } = (0, fI.n)(["gameState"]),
-        {
-          hasRecord: eI
-        } = GI();
-      return null !== II && void 0 !== II ? II : "inGame" === LI && eI
-    }
-  },
-  44410: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => yI,
-      e: () => cI,
-      h: () => zI,
-      l: () => hI,
-      m: () => BI,
-      n: () => JI,
-      r: () => dI
-    });
-    var AI = eI(73),
-      XI = eI(4335),
-      aI = eI(44418),
-      KI = eI(41964),
-      SI = eI(44423);
-    const fI = 6e4,
-      GI = 60 * fI,
-      uI = 24 * GI;
-
-    function yI(II, LI) {
-      const eI = II - LI;
-      return eI <= 0 ? null : eI >= uI ? {
-        unit: "days",
-        count: Math.floor(eI / uI)
-      } : eI >= GI ? {
-        unit: "hours",
-        count: Math.floor(eI / GI)
-      } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(eI / fI))
-      }
-    }
-
-    function TI(II) {
-      let {
-        retiresAt: LI
-      } = II;
-      return void 0 === LI ? null : Date.parse(LI)
-    }
-
-    function HI(II) {
-      return II.hidesCountdown ? null : TI(II)
-    }
-
-    function vI(II, LI) {
-      return (0, XI.hb)(II, LI) ? null : HI(II)
-    }
-
-    function cI(II, LI) {
-      let eI = null;
-      for (const AI of II.tiers) {
-        const II = null === AI.unlockedAt ? vI(AI.definition, LI) : null;
-        null !== II && (null === eI || II < eI) && (eI = II)
-      }
-      return eI
-    }
-
-    function JI(II) {
-      const LI = Object.values(II.achievements).map((II => {
-        var LI;
-        return null !== (LI = HI(II)) && void 0 !== LI ? LI : Number.NaN
-      }));
-      return LI.length > 0 && !Number.isNaN(LI[0]) && LI.every((II => II === LI[0])) ? LI[0] : null
-    }
-
-    function BI(II) {
-      if (void 0 === II.retiresAt) return null;
-      const LI = void 0 === II.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(II.addedAt);
-      return Math.max(LI, Date.parse(II.retiresAt) - uI)
-    }
-
-    function hI(II, LI, eI, AI) {
-      let {
-        definition: aI,
-        unlockedAt: SI
-      } = eI;
-      const fI = null === SI ? vI(aI, AI) : null,
-        GI = null === fI ? null : yI(fI, AI);
-      if (null !== GI) return (0, KI.o)(II, LI, GI);
-      if (!(0, XI.hb)(aI, AI)) return null;
-      const uI = BI(aI);
-      return null === uI ? II("achievements:limitedTime") : II("achievements:limitedTimeOn", {
-        date: (0, KI.e)(LI, uI)
-      })
-    }
-
-    function pI(II, LI, eI) {
-      const AI = Object.keys(LI.achievements).filter((II => (0, XI.hb)(LI.achievements[II], eI))).map((eI => (0, SI.j)(II, LI, eI))).filter((II => null !== II.unlockedAt)),
-        KI = Object.keys(LI.counters).map((II => ({
-          counter: II,
-          ids: (0, XI.R)(LI, II)
-        })));
-      return (0, aI.d)(AI, KI)
-    }
-
-    function zI(II, LI) {
-      const eI = [],
-        AI = [];
-      for (const XI of II.shown.sets) {
-        const KI = pI(II, XI, LI);
-        0 !== KI.length && ((0, aI.D)(XI, LI) ? eI.push(...KI) : AI.push({
-          set: XI,
-          badges: KI
-        }))
-      }
-      return eI.length > 0 ? [{
-        set: null,
-        badges: eI
-      }, ...AI] : AI
-    }
-
-    function dI(II) {
-      const [LI, eI] = (0, AI.useState)(Date.now);
-      let aI = Number.POSITIVE_INFINITY;
-      for (const AI of II)
-        for (const II of Object.values(AI.achievements)) {
-          const eI = (0, XI.hb)(II, LI) ? null : TI(II);
-          aI = Math.min(aI, null !== eI && void 0 !== eI ? eI : Number.POSITIVE_INFINITY)
-        }
-      return (0, AI.useEffect)((() => {
-        if (aI === Number.POSITIVE_INFINITY) return;
-        const II = setTimeout((() => {
-          eI(Date.now())
-        }), Math.min(fI, aI - LI));
-        return () => {
-          clearTimeout(II)
-        }
-      }), [LI, aI]), LI
-    }
-  },
-  44423: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => vI,
-      f: () => wI,
-      i: () => BI,
-      j: () => HI,
-      k: () => JI,
-      m: () => pI,
-      n: () => cI,
-      p: () => CI,
-      r: () => zI,
-      u: () => UI
-    });
-    var AI = eI(162),
-      XI = eI(4335),
-      aI = eI(4328),
-      KI = eI(41942),
-      SI = eI(44349),
-      fI = eI(41534),
-      GI = eI(4324);
-    const uI = new Map;
-
-    function yI(II) {
-      let LI = uI.get(II);
-      if (!LI) {
-        LI = new Map;
-        for (const eI of (0, XI.$)(II)) eI.ids.forEach(((II, AI) => {
-          LI.set(II, {
-            index: AI + 1,
-            count: eI.ids.length
-          })
-        }));
-        uI.set(II, LI)
-      }
-      return LI
-    }
-
-    function TI(II, LI) {
-      var eI;
-      const AI = null === (eI = LI.progress) || void 0 === eI ? void 0 : eI.counter;
-      return II.scope === XI.eb && void 0 !== AI && XI.C.includes(AI)
-    }
-
-    function HI(II, LI, eI) {
-      var SI, fI, GI, uI;
-      const HI = LI.achievements[eI],
-        vI = (0, aI.g)(LI.scope, eI),
-        cI = Object.hasOwn(II.unlocks, vI) ? II.unlocks[vI] : null,
-        JI = II.unclaimed.includes(vI),
-        BI = null !== (SI = null === (fI = HI.progress) || void 0 === fI ? void 0 : fI.target) && void 0 !== SI ? SI : 0,
-        hI = HI.progress && (0, aI.g)(LI.scope, HI.progress.counter),
-        pI = hI && Object.hasOwn(II.counters, hI) ? II.counters[hI] : 0,
-        zI = void 0 !== II.otherPlayer,
-        dI = !zI && null === cI && void 0 !== HI.progress && BI > 1;
-      return {
-        key: vI,
-        scope: LI.scope,
-        id: eI,
-        definition: HI,
-        difficulty: (0, XI.N)(HI),
-        xp: (0, XI.bb)(HI),
-        unlockedAt: cI,
-        undated: zI && null !== cI,
-        toClaim: JI,
-        claimableHere: JI && KI.d.isClaimableIn(vI, II.rewardScopes),
-        reward: KI.d.getReward(vI),
-        progress: dI ? {
-          value: Math.min(pI, BI),
-          target: BI
-        } : null,
-        tier: null !== (GI = yI(LI).get(eI)) && void 0 !== GI ? GI : null,
-        hidden: null === cI && !0 === HI.secret,
-        meta: TI(LI, HI),
-        progressLimit: (0, XI.T)(LI, HI),
-        companion: null === cI ? null : null !== (uI = (0, AI.b)(II.companions, vI)) && void 0 !== uI ? uI : null,
-        countsIn: (0, XI.K)(LI, eI),
-        countsInMaxPerMinute: (0, XI.W)(LI, HI)
-      }
-    }
-
-    function vI(II, LI, eI) {
-      var XI, aI;
-      const GI = (0, AI.h)();
-      for (const AI of LI.achUnlocked) GI[AI] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: eI,
-        shown: (0, SI.c)(KI.d, eI).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: GI,
-        claims: GI,
-        counters: (0, AI.h)(),
-        xp: null !== (XI = II.achXp) && void 0 !== XI ? XI : 0,
-        level: (0, fI.e)(null !== (aI = II.achXp) && void 0 !== aI ? aI : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: II.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, AI.h)(),
-        otherPlayer: {
-          secrets: LI.achSecrets
-        }
-      }
-    }
-
-    function cI(II, LI) {
-      var eI, XI, aI;
-      return null !== (eI = (0, AI.b)(null !== (XI = null === (aI = II.otherPlayer) || void 0 === aI ? void 0 : aI.secrets) && void 0 !== XI ? XI : {}, LI)) && void 0 !== eI ? eI : 0
-    }
-
-    function JI(II) {
-      const LI = new Map;
-      for (const {
-          definition: AI
-        }
-        of II) {
-        var eI;
-        if (AI.hint) LI.set(AI.hint, (null !== (eI = LI.get(AI.hint)) && void 0 !== eI ? eI : 0) + 1)
-      }
-      return [...LI]
-    }
-
-    function BI(II, LI) {
-      const eI = (0, aI.l)(LI),
-        AI = eI && II.shown.getAchievementSet(eI.scope);
-      return AI && Object.hasOwn(AI.achievements, eI.name) ? HI(II, AI, eI.name) : null
-    }
-
-    function hI(II, LI) {
-      return (0, GI.g)(LI) || Object.hasOwn(II.unlocks, LI)
-    }
-
-    function pI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(LI.achievements).map((eI => HI(II, LI, eI))).filter((LI => hI(II, LI.key) && (!(0, XI.hb)(LI.definition, eI) || null !== LI.unlockedAt)))
-    }
-
-    function zI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        AI = 0,
-        KI = 0,
-        SI = 0;
-      const fI = [];
-      for (const GI of (0, XI.db)(LI, eI)) {
-        const eI = (0, aI.g)(LI.scope, GI);
-        if (!hI(II, eI)) continue;
-        fI.push(GI);
-        const uI = (0, XI.bb)(LI.achievements[GI]);
-        SI += uI, Object.hasOwn(II.unlocks, eI) && (AI++, KI += Object.hasOwn(II.claims, eI) ? uI : 0)
-      }
-      return AI = Math.min(fI.length, AI + cI(II, LI.scope)), {
-        scope: LI.scope,
-        unlocked: AI,
-        total: fI.length,
-        toClaim: II.unclaimed.filter((II => {
-          const eI = (0, aI.l)(II);
-          return (null === eI || void 0 === eI ? void 0 : eI.scope) === LI.scope && fI.includes(eI.name)
-        })).length,
-        earnedXp: KI,
-        totalXp: SI,
-        fraction: 0 === fI.length ? 0 : AI / fI.length,
-        mastered: fI.length > 0 && AI === fI.length
-      }
-    }
-
-    function dI(II) {
-      return null === II.progress ? 0 : II.progress.value / II.progress.target
-    }
-
-    function CI(II) {
-      return null === II.unlockedAt && !II.hidden && !(0, XI.hb)(II.definition) && null !== II.progress && II.progress.value > 0
-    }
-
-    function wI(II, LI) {
-      return dI(LI) - dI(II) || II.xp - LI.xp
-    }
-    const mI = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
-
-    function UI(II) {
-      let LI = II,
-        eI = "";
-      for (const [AI, XI] of mI)
-        for (; LI >= AI;) eI += XI, LI -= AI;
-      return eI
-    }
-  },
-  41975: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      getPlayerAchievementsRequest: () => dI,
-      invalidatePlayerAchievements: () => cI,
-      prefetchPlayerAchievements: () => CI,
-      usePlayerAchievements: () => wI
-    });
-    var AI = eI(73),
-      XI = eI(2145),
-      aI = eI.n(XI),
-      KI = eI(707),
-      SI = eI(725),
-      fI = eI(2337),
-      GI = eI(1905),
-      uI = eI(2156),
-      yI = eI(2151),
-      TI = eI(1367);
-    const HI = new(aI())({
-        ttl: 6e4,
-        max: 100
-      }),
-      vI = new Set;
-
-    function cI() {
-      HI.clear();
-      for (const II of vI) II()
-    }
-
-    function JI(II) {
-      var LI, eI, AI;
-      return `${null!==(LI=II.playerUrlId)&&void 0!==LI?LI:""}|${null!==(eI=II.playerLowerCaseName)&&void 0!==eI?eI:""}|${null!==(AI=II.achScope)&&void 0!==AI?AI:""}|${!0===II.achAll}`
-    }
-    const BI = new Set([420, 435]),
-      hI = new WeakSet;
-    const pI = 1500;
-
-    function zI(II, LI) {
-      const eI = JI(LI),
-        AI = HI.get(eI);
-      if ((null === AI || void 0 === AI ? void 0 : AI.userContext) === II) return AI.response;
-      const XI = async function(II, LI) {
-        try {
-          return await II()
-        } catch (AI) {
-          var eI;
-          if (!(AI instanceof KI.d) || 429 !== AI.httpCode) throw AI;
-          if (await (0, SI.L)((0, uI.k)(Math.max(pI, null !== (eI = AI.retryAfterMs) && void 0 !== eI ? eI : 0))), !LI()) throw hI.add(AI), AI;
-          return II()
-        }
-      }((() => GI.b.makeSocialApiRequest("/social/get-player-achievements", II, LI)), (() => {
-        var II;
-        return (null === (II = HI.get(eI)) || void 0 === II ? void 0 : II.response) === XI
-      })).then((II => function(II) {
-        var LI, eI;
-        return null === II.achView ? II : {
-          ...II,
-          achReleasedScopes: null !== (LI = II.achReleasedScopes) && void 0 !== LI ? LI : [],
-          achOwnAll: null !== (eI = II.achOwnAll) && void 0 !== eI ? eI : null
-        }
-      }(II)));
-      return HI.set(eI, {
-        userContext: II,
-        response: XI
-      }), XI.catch((II => {
-        var LI;
-        ! function(II) {
-          II instanceof KI.d && BI.has(II.httpCode) || II instanceof Error && hI.has(II) || (0, fI.reportClientError)("uncaught", II, `achievements_${(0,yI.k)(II)}`)
-        }(II), (null === (LI = HI.get(eI)) || void 0 === LI ? void 0 : LI.response) === XI && HI.delete(eI)
-      })), XI
-    }
-
-    function dI(II) {
-      return II.urlId ? {
-        playerUrlId: II.urlId
-      } : {
-        playerLowerCaseName: II.name.toLowerCase()
-      }
-    }
-
-    function CI(II, LI) {
-      zI(II, dI(LI))
-    }
-
-    function wI(II) {
-      const {
-        userContext: LI,
-        isUserContextUpdating: eI
-      } = (0, TI.d)(), XI = null === II || void 0 === II ? void 0 : II.playerUrlId, aI = null === II || void 0 === II ? void 0 : II.playerLowerCaseName, KI = null === II || void 0 === II ? void 0 : II.achScope, SI = null === II || void 0 === II ? void 0 : II.achAll, fI = II && JI(II), [GI, uI] = (0, AI.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [yI, HI] = (0, AI.useState)(0);
-      return (0, AI.useEffect)((() => {
-        const II = () => {
-          HI((II => II + 1))
-        };
-        return vI.add(II), () => {
-          vI.delete(II)
-        }
-      }), []), (0, AI.useEffect)((() => {
-        if (null === fI || eI) return;
-        let II = !0;
-        return uI((II => II.key === fI && II.userContext === LI && "loaded" === II.state.status ? II : {
-          key: fI,
-          userContext: LI,
-          state: {
-            status: "loading"
+    class RV {
+      constructor() {
+        var VV = this;
+        this.topicOn = (0, iV.o)("look"), this.remote = (0, iV.s)(), this.tally = new jV, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(GV) {
+          let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (IV.o.step(GV, FV), !VV.topicOn) return;
+          const kV = GV[FV],
+            iV = GV[FV + 1],
+            lV = GV[FV + 2],
+            fV = GV[FV + 3],
+            KV = GV[FV + 4],
+            yV = GV[FV + 5],
+            dV = GV[FV + 6],
+            XV = GV[FV + 7],
+            jV = GV[FV + 8],
+            RV = GV[FV + 9],
+            eV = VV.tally;
+          switch (eV.frames++, eV.menuFrames += GV[FV + 10], eV.frozenFrames += GV[FV + 11], eV.locklessFrames += GV[FV + 12], eV.unpointedDrops += GV[FV + 13], eV.menuDrops += GV[FV + 14], eV.frozenDrops += GV[FV + 15], dV) {
+            case IV.m.idle:
+              return void eV.idle++;
+            case IV.m.Kj:
+              return void eV.Kj++;
+            case IV.m.MGV:
+              return eV.lockSkips++, void(0 === lV && 0 === fV || VV.outlier(`lock skip dropped raw (${MV(lV)}, ${MV(fV)}) at ${LV(kV)} ms`))
           }
-        })), zI(LI, {
-          playerUrlId: XI,
-          playerLowerCaseName: aI,
-          achScope: KI,
-          achAll: SI
-        }).then((eI => {
-          II && uI({
-            key: fI,
-            userContext: LI,
-            state: {
-              status: "loaded",
-              response: eI
-            }
-          })
-        })).catch((eI => {
-          console.error("Failed to load player achievements", eI), II && uI({
-            key: fI,
-            userContext: LI,
-            state: {
-              status: "failed"
-            }
-          })
-        })), () => {
-          II = !1
+          eV.looked++, Number.isFinite(iV) && (eV.dtMin = Math.min(eV.dtMin, iV), eV.dtMax = Math.max(eV.dtMax, iV), eV.dtSum += iV, iV > 0 && (eV.peakRate = Math.max(eV.peakRate, Math.hypot(KV, yV) / iV))), eV.raw[0] += lV, eV.raw[1] += fV, 0 === lV && 0 === fV || eV.rawFrames++, eV.turned[0] += KV, eV.turned[1] += yV;
+          const gV = Math.abs(lV) > RV || Math.abs(fV) > RV,
+            YV = `raw (${MV(lV)}, ${MV(fV)}) over ${LV(iV)} ms, limit ${MV(RV)}, filter v (${XV.toFixed(3)}, ${jV.toFixed(3)}) px/ms, at ${LV(kV)} ms`;
+          dV === IV.m.XGV ? (eV.XGV++, VV.outlier(`spike put right: ${YV} -> turned (${MV(KV)}, ${MV(yV)})`)) : gV ? (eV.pastLimit++, VV.outlier(`kept past limit: ${YV}`)) : iV > 50 && (eV.longFrames++, VV.remote || VV.outlier(`long frame: ${YV}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = VV => {
+          this.pointerType = VV.pointerType, this.pointerMoved = "pointermove" === VV.type
+        }, this.onMouseMove = VV => {
+          var GV;
+          const FV = null !== document.pointerLockElement;
+          if (IV.o.mouseMove(VV, FV), !this.topicOn) return;
+          const kV = this.tally,
+            {
+              movementX: iV,
+              movementY: lV
+            } = VV;
+          kV.events++, kV.pointers.set(this.pointerType, (null !== (GV = kV.pointers.get(this.pointerType)) && void 0 !== GV ? GV : 0) + 1);
+          const fV = Math.max(Math.abs(iV), Math.abs(lV));
+          kV.eventMax = Math.max(kV.eventMax, fV), fV > 0 && ("touch" !== this.pointerType || this.pointerMoved) && kV.pointerMoves++, fV >= 200 && (kV.bigEvents++, this.eventOutlier(`big mousemove (${iV}, ${lV}) at ${LV(VV.timeStamp)} ms, lock ${FV?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const VV = document.pointerLockElement;
+          VV ? IV.o.lockGained() : IV.o.change(IV.c.lockLost), this.topicOn && (0, iV.l)("look", `pointer lock ${VV?`gained (${VV.tagName.toLowerCase()})`:"lost"} at ${LV(performance.now())} ms`)
+        }, this.onLockError = () => {
+          IV.o.change(IV.c.lockError), this.topicOn && (0, iV.l)("look", `pointer lock request failed at ${LV(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          IV.o.change("hidden" === document.visibilityState ? IV.c.hidden : IV.c.visible), this.topicOn && (0, iV.l)("look", `page ${document.visibilityState} at ${LV(performance.now())} ms`)
+        }, this.onFocus = () => {
+          IV.o.change(IV.c.focus)
+        }, this.onBlur = () => {
+          IV.o.change(IV.c.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const VV = this.tally;
+          if (this.tally = new jV, !VV.moved()) return;
+          if (this.remote && !VV.hasEvent()) {
+            const GV = performance.now();
+            if (!VV.unlooked() || GV - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = GV
+          }
+          const GV = VV.looked > 0 ? VV.dtSum / VV.looked : NaN,
+            FV = [`${VV.frames} frames (${VV.looked} looked, ${VV.idle} idle${"wasm"===IV.o.client?`, ${VV.Kj} carried`:""})`, `dt avg ${LV(GV)} min ${LV(VV.dtMin)} max ${LV(VV.dtMax)}, ${VV.longFrames} long`, `${VV.events} mousemoves (max ${MV(VV.eventMax)} px, ${VV.bigEvents} big)`, `raw (${MV(VV.raw[0])}, ${MV(VV.raw[1])}) turned (${MV(VV.turned[0])}, ${MV(VV.turned[1])})`, `peak ${VV.peakRate.toFixed(2)} px/ms`, `put right ${VV.XGV}, past limit ${VV.pastLimit}, lock skips ${VV.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          VV.dropped > 0 && FV.push(`${VV.dropped} doubled spike copies dropped`), VV.cameraSets > 0 && FV.push(`${VV.cameraSets} camera sets`), VV.cameraSetsLost > 0 && FV.push(`${VV.cameraSetsLost} camera set records lost`), VV.lost > 0 && FV.push(`${VV.lost} records lost`), VV.suppressed > 0 && FV.push(`${VV.suppressed} outlier lines not shown`), (0, iV.l)("look", `1s: ${FV.join("; ")}`);
+          const kV = [];
+          VV.events > 0 && kV.push(`moves by pointer: ${Array.from(VV.pointers,(VV=>{let[GV,FV]=VV;return`${GV} ${FV}`})).join(", ")}`), "wasm" === IV.o.client && kV.push(`menu ${VV.menuFrames}, frozen ${VV.frozenFrames}, lockless ${VV.locklessFrames} frames`, `moves dropped: unpointed ${VV.unpointedDrops}, menu ${VV.menuDrops}, frozen ${VV.frozenDrops}`), kV.length > 0 && (!this.remote || VV.inputWorthLogging()) && (0, iV.l)("look", `1s input: ${kV.join("; ")}`)
         }
-      }), [fI, eI, LI, yI]), GI.key === fI ? GI.state : {
-        status: "loading"
+      }
+      start(VV, GV) {
+        if (IV.o.start(VV, null !== document.pointerLockElement), this.takes = GV, this.topicOn) {
+          const {
+            screen: GV
+          } = window;
+          (0, iV.l)("look", `start: ${VV} client, dpr ${window.devicePixelRatio}, screen ${GV.width}x${GV.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, (0, dV.e)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const VV of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(VV, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, iV.h)("look", (() => IV.o.dumpText()))
+        }
+      }
+      outlier(VV) {
+        const GV = this.tally;
+        GV.outliers >= 20 ? GV.suppressed++ : (GV.outliers++, (0, iV.l)("look", VV))
+      }
+      eventOutlier(VV) {
+        const GV = this.tally;
+        GV.eventLines >= 10 ? GV.suppressed++ : (GV.eventLines++, (0, iV.l)("look", VV))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const VV = this.takes.look();
+        if (VV.length >= XV) {
+          this.counted(IV.c.stepsLost, VV[0]), this.counted(IV.c.droppedCopies, VV[1]);
+          for (let GV = XV; GV + IV.f <= VV.length; GV += IV.f) this.record(VV, GV)
+        }
+        const GV = this.takes.cameraSets();
+        if (GV.length >= kV.s) {
+          this.counted(IV.c.cameraSetsLost, GV[0]);
+          for (let VV = kV.s; VV + kV.t <= GV.length; VV += kV.t) IV.o.cameraSet(GV, VV), this.topicOn && (this.tally.cameraSets++, this.outlier(yV(GV, VV)))
+        }
+      }
+      droppedCopy() {
+        this.counted(IV.c.droppedCopies, 1)
+      }
+      counted(VV, GV) {
+        if (0 === GV) return;
+        if (IV.o.change(VV, GV), !this.topicOn) return;
+        const FV = this.tally;
+        VV === IV.c.droppedCopies ? FV.dropped += GV : VV === IV.c.stepsLost ? FV.lost += GV : FV.cameraSetsLost += GV
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
       }
     }
-  },
-  42527: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => XI,
-      c: () => AI,
-      d: () => SI
-    });
-    const AI = "Plugin|Achievements",
-      XI = 8,
-      aI = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    let eV = null;
 
-    function KI(II) {
-      return "object" === typeof II && null !== II && !Array.isArray(II)
+    function gV(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return eV ??= new RV, eV.start(VV, GV), eV.record
     }
 
-    function SI(II) {
-      return KI(II) && aI.includes(II.achKind) ? II : (console.warn("Ignored a malformed achievements message"), null)
+    function YV() {
+      var VV;
+      null === (VV = eV) || void 0 === VV || VV.endTake()
     }
-  },
-  44396: () => {}
+
+    function wV() {
+      var VV;
+      null === (VV = eV) || void 0 === VV || VV.droppedCopy()
+    }
+    async function oV(VV) {
+      var GV;
+      null === (GV = eV) || void 0 === GV || GV.takeRecords();
+      const {
+        clientHintsRead: kV,
+        debugDeviceLines: iV
+      } = await FV.e(38).then((() => FV(10476)));
+      await kV, IV.o.save({
+        ...VV,
+        device: iV()
+      })
+    }
+  }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

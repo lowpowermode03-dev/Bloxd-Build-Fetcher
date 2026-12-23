@@ -1,587 +1,1465 @@
 export const id = 279;
-export const ids = [278, 279];
+export const ids = [277, 279];
 export const modules = {
-  39004: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Jk
+  42040: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      openTeamRace: () => qG,
+      showTeamRaceResult: () => AG
     });
-    var Qk = Gk(5436),
-      hk = Gk(1424),
-      ck = Gk(5482),
-      xk = Gk(1913),
-      Hk = Gk(1322);
+    FV(4759), FV(39460), FV(39469);
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(1565),
+      KV = FV(1863),
+      yV = FV(5167),
+      IV = FV(38965),
+      dV = FV(38945),
+      XV = FV(4634),
+      MV = FV(4170),
+      LV = FV(1897),
+      jV = FV(3249),
+      RV = FV(1979),
+      eV = FV(1472),
+      gV = (FV(5265), FV(2727)),
+      YV = FV(3993),
+      wV = FV(4955),
+      oV = FV(2991),
+      OV = FV(2099),
+      tV = FV(5690),
+      qV = FV(5029),
+      AV = FV(4260),
+      TV = FV(4052),
+      cV = FV(39434),
+      pV = FV(3258),
+      aV = FV(4703),
+      BV = FV(1990),
+      mV = FV(7184),
+      DV = FV(1444);
 
-    function Jk(kk) {
+    function CV(VV, GV) {
+      return VV(`teamRace:team_${GV}`)
+    }
+
+    function UV(VV) {
+      return `TeamRaceTeam-${VV}`
+    }
+
+    function JV(VV) {
       let {
-        text: mk,
-        shareLabel: Gk
-      } = kk;
+        team: GV
+      } = VV;
       const {
-        t: Jk
-      } = (0, hk.F)(), [dk, Zk] = (0, ck.m)(), jk = void 0 !== Gk && (0, ck.i)();
-      return (0, Hk.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, Hk.jsx)("div", {
-          className: "CopyTextRowText",
-          children: mk
-        }), (0, Hk.jsx)(xk.d, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            jk ? (0, ck.k)(mk, {
-              useShareSheet: !0,
-              onOutcome: kk => {
-                "copied" === kk && Zk()
-              }
-            }) : ((0, Qk.g)(mk).catch((kk => {
-              console.error("Failed to copy text:", kk)
-            })), Zk())
-          },
-          disabled: dk,
-          children: dk ? Jk("general:copied") : jk ? Gk : Jk("general:copy")
-        })]
+        t: FV
+      } = (0, fV.D)();
+      return (0, DV.jsxs)("span", {
+        className: iV()("TeamRaceTeamName", UV(GV)),
+        children: [(0, DV.jsx)(mV.e, {
+          team: GV
+        }), " ", CV(FV, GV)]
       })
     }
-  },
-  39359: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      DevPhoneTestOverlay: () => Uk
-    });
-    var Qk = Gk(68),
-      hk = Gk(38875),
-      ck = Gk(871),
-      xk = Gk(420),
-      Hk = Gk(39004),
-      Jk = Gk(6090),
-      dk = Gk(1542),
-      Zk = Gk(6121),
-      jk = Gk(6127),
-      Mk = Gk(1322);
-    const nk = "DevPhoneTest";
 
-    function ek() {
-      const [kk, mk] = (0, Qk.useState)((() => {
-        if ((0, jk.p)(window.location.hostname, (0, Zk.k)())) return window.location.href;
-        const kk = (0, Zk.q)();
-        return null !== kk ? (0, jk.w)(window.location.href, kk) : void 0
-      }));
-      return (0, Qk.useEffect)((() => {
-        if (void 0 !== kk) return;
-        let Gk = !0;
-        return async function() {
-          if ((0, ck.l)(xk.e.localDomain)) return xk.e.localDomain;
-          try {
-            const kk = await fetch(ck.e, {
-                cache: "no-store"
-              }),
-              {
-                addresses: mk
-              } = await kk.json();
-            return Array.isArray(mk) && "string" === typeof mk[0] ? mk[0] : null
-          } catch (kk) {
-            return console.warn("The dev server gave no LAN address for the phone link", kk), null
-          }
-        }().then((kk => {
-          Gk && mk((0, jk.t)(window.location.href, kk, (0, Zk.k)()))
-        })), () => {
-          Gk = !1
+    function EV(VV) {
+      const [GV, FV] = VV.teams, kV = GV.superGems + FV.superGems;
+      if (kV <= 0 || GV.superGems === FV.superGems) return [50, 50];
+      const iV = GV.superGems > FV.superGems,
+        [lV, fV] = iV ? [GV.superGems, FV.superGems] : [FV.superGems, GV.superGems],
+        KV = fV > 0 ? Math.min(Math.ceil(100 * lV / kV), 99) : 100;
+      return iV ? [KV, 100 - KV] : [100 - KV, KV]
+    }
+
+    function uV(VV) {
+      let {
+        race: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, fV.D)(), [kV, KV] = GV.teams, yV = EV(GV), IV = yV[0], [dV, XV] = (0, lV.useState)(50);
+      return (0, lV.useEffect)((() => {
+        const VV = requestAnimationFrame((() => {
+          XV(IV)
+        }));
+        return () => {
+          cancelAnimationFrame(VV)
         }
-      }), [kk]), kk
-    }
-
-    function Xk(kk) {
-      let {
-        text: mk
-      } = kk;
-      const {
-        data: Gk,
-        size: ck
-      } = (0, Qk.useMemo)((() => (0, hk.encode)(mk, {
-        ecc: "M",
-        border: 4
-      })), [mk]), xk = Gk.flatMap(((kk, mk) => kk.map(((kk, Gk) => kk ? `M${Gk} ${mk}h1v1h-1z` : "")))).join("");
-      return (0, Mk.jsxs)("svg", {
-        className: "DevPhoneTestQr",
-        viewBox: `0 0 ${ck} ${ck}`,
-        shapeRendering: "crispEdges",
-        role: "img",
-        "aria-label": mk,
-        children: [(0, Mk.jsx)("rect", {
-          width: ck,
-          height: ck,
-          fill: "white"
-        }), (0, Mk.jsx)("path", {
-          d: xk,
-          fill: "black"
+      }), [IV]), (0, DV.jsxs)("div", {
+        className: "TeamRaceVersus",
+        children: [(0, DV.jsx)("div", {
+          className: "TeamRaceVersusTeams",
+          children: GV.teams.map(((VV, kV) => {
+            let {
+              team: fV
+            } = VV;
+            return (0, DV.jsxs)(lV.Fragment, {
+              children: [1 === kV && (0, DV.jsx)("div", {
+                className: "TeamRaceVs",
+                children: FV("teamRace:vs")
+              }), (0, DV.jsxs)("div", {
+                className: iV()("TeamRaceCrest", UV(fV), {
+                  TeamRaceCrestOwn: fV === GV.own.team
+                }),
+                children: [(0, DV.jsx)("div", {
+                  className: "TeamRaceCrestEmblem",
+                  children: (0, DV.jsx)(mV.e, {
+                    team: fV,
+                    large: !0
+                  })
+                }), (0, DV.jsxs)("div", {
+                  className: "TeamRaceCrestText",
+                  children: [(0, DV.jsx)("span", {
+                    className: "TeamRaceTeamName",
+                    children: CV(FV, fV)
+                  }), (0, DV.jsx)("span", {
+                    className: "TeamRaceShare",
+                    children: FV("teamRace:share", {
+                      share: yV[kV]
+                    })
+                  })]
+                })]
+              })]
+            }, fV)
+          }))
+        }), (0, DV.jsxs)("div", {
+          className: iV()("TeamRaceTugBar", UV(KV.team)),
+          role: "img",
+          "aria-label": FV("teamRace:sharesA11y", {
+            first: CV(FV, kV.team),
+            firstShare: yV[0],
+            second: CV(FV, KV.team),
+            secondShare: yV[1]
+          }),
+          children: [(0, DV.jsx)("div", {
+            className: iV()("TeamRaceTugFill", UV(kV.team)),
+            style: {
+              transform: `scaleX(${dV/100})`
+            }
+          }), (0, DV.jsx)("div", {
+            className: "TeamRaceTugEdge",
+            style: {
+              transform: `translateX(${dV}%)`
+            }
+          })]
         })]
       })
     }
 
-    function Uk(kk) {
+    function rV(VV) {
       let {
-        onDismiss: mk
-      } = kk;
-      const Gk = ek(),
-        hk = (0, Qk.useRef)({
-          run: 0,
-          at: -1 / 0
+        race: GV
+      } = VV;
+      const {
+        t: FV,
+        selectedLanguage: kV
+      } = (0, fV.D)();
+      if (Date.now() >= GV.endsAtMs) {
+        const VV = (0, fV.i)(kV.code, "teamRace:raceOver", GV.fixAtMs, {
+          day: "numeric",
+          month: "short"
         });
-      (0, Jk.h)("skipped"), (0, Qk.useEffect)((() => ((0, dk.C)(nk, {
-        overridesPause: !0
-      }), () => {
-        (0, dk.y)(nk)
-      })), []);
-      return (0, Mk.jsxs)("div", {
-        className: "DevPhoneTestOverlay",
-        children: [(0, Mk.jsxs)("h1", {
-          className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, Mk.jsx)("span", {
-            onClick: () => {
-              const kk = performance.now();
-              hk.current = {
-                run: (0, jk.m)(hk.current.run, hk.current.at, kk),
-                at: kk
-              }, hk.current.run >= jk.e && ((0, Zk.c)(), mk())
+        return (0, DV.jsx)("span", {
+          className: "TeamRaceOver SmallTextBold",
+          children: FV("teamRace:raceOver", {
+            date: VV
+          })
+        })
+      }
+      return (0, DV.jsxs)("span", {
+        className: "TeamRaceClock",
+        children: [(0, DV.jsx)(LV.e, {
+          name: "hourglass"
+        }), (0, DV.jsx)(aV.e, {
+          toTime: GV.endsAtMs,
+          short: !0
+        })]
+      })
+    }
+    const ZV = "nova",
+      WV = "hands_0";
+
+    function vV(VV) {
+      var GV;
+      return null !== (GV = VV.hyperPack) && void 0 !== GV ? GV : null
+    }
+
+    function SV(VV, GV) {
+      return "gloves" === GV ? {
+        pack: vV(VV),
+        cut: !1
+      } : "boots" === GV && null !== VV.restPack ? {
+        pack: VV.restPack,
+        cut: !1
+      } : {
+        pack: VV.topPack,
+        cut: "boots" === GV
+      }
+    }
+
+    function PV(VV, GV) {
+      return null === SV(VV, GV).pack
+    }
+
+    function HV(VV, GV) {
+      var FV, kV;
+      if ("gloves" === GV) {
+        var iV, lV;
+        const GV = vV(VV);
+        return null !== (iV = null === GV ? null : null === (lV = (0, yV.k)(GV)) || void 0 === lV ? void 0 : lV.cosmetics) && void 0 !== iV ? iV : {
+          hands: WV
+        }
+      }
+      const {
+        pack: fV,
+        cut: KV
+      } = SV(VV, GV), IV = null !== (FV = null === fV ? null : null === (kV = (0, yV.k)(fV)) || void 0 === kV ? void 0 : kV.cosmetics) && void 0 !== FV ? FV : OV.b[ZV].cosmetics;
+      return KV ? {
+        shoes: IV.shoes
+      } : IV
+    }
+
+    function nV(VV) {
+      var GV;
+      let {
+        prizes: FV,
+        piece: kV,
+        className: lV,
+        onOpen: KV
+      } = VV;
+      const {
+        t: yV
+      } = (0, fV.D)(), {
+        pack: IV,
+        cut: dV
+      } = SV(FV, kV), XV = "gloves" === kV ? function(VV) {
+        var GV, FV;
+        const kV = vV(VV);
+        return null !== (GV = null !== (FV = null === kV ? null : (0, qV.d)(kV)) && void 0 !== FV ? FV : (0, qV.g)("hands", WV)) && void 0 !== GV ? GV : (0, pV.i)(ZV)
+      }(FV) : null !== (GV = null === IV ? null : (0, qV.d)(IV)) && void 0 !== GV ? GV : (0, pV.i)(ZV), MV = iV()("TeamRaceArt", lV, {
+        TeamRaceArtFeet: dV
+      }), jV = (0, DV.jsx)("img", {
+        src: XV,
+        alt: "",
+        draggable: !1
+      });
+      return void 0 === KV ? (0, DV.jsx)("div", {
+        className: MV,
+        children: jV
+      }) : (0, DV.jsxs)("button", {
+        type: "button",
+        className: iV()(MV, "TeamRaceArtButton"),
+        "aria-label": yV("teamRace:seePrize"),
+        onClick: KV,
+        children: [jV, (0, DV.jsx)(LV.e, {
+          className: "TeamRaceArtZoom",
+          name: "magnifying-glass-plus"
+        })]
+      })
+    }
+
+    function xV(VV, GV) {
+      const {
+        topPack: FV,
+        restPack: kV
+      } = VV, iV = vV(VV);
+      return (0, lV.useMemo)((() => ({
+        cosmetics: HV({
+          topPack: FV,
+          restPack: kV,
+          hyperPack: iV
+        }, GV),
+        emote: null
+      })), [FV, kV, iV, GV])
+    }
+
+    function sV(VV) {
+      let {
+        prizes: GV,
+        piece: FV,
+        name: kV
+      } = VV;
+      const iV = xV(GV, FV);
+      return (0, DV.jsx)("div", {
+        className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
+        role: "img",
+        "aria-label": kV,
+        children: (0, DV.jsx)(cV.b, {
+          outfit: iV,
+          fallback: (0, DV.jsx)(nV, {
+            prizes: GV,
+            piece: FV,
+            className: "TeamRaceHeroWornFallback"
+          })
+        })
+      })
+    }
+
+    function NV(VV, GV) {
+      return "gloves" === GV || "boots" === GV && (null !== VV.restPack || null === VV.topPack)
+    }
+
+    function zV(VV) {
+      let {
+        prizes: GV,
+        piece: FV,
+        reveal: kV = !1,
+        onOpen: KV,
+        name: yV = "",
+        children: IV
+      } = VV;
+      const {
+        t: dV
+      } = (0, fV.D)(), XV = (0, lV.useRef)(null);
+      return (0, BV.d)(XV), (0, DV.jsxs)("div", {
+        className: iV()("TeamRaceHero", {
+          TeamRaceHeroReveal: kV
+        }),
+        children: [(0, DV.jsx)("div", {
+          ref: XV,
+          className: "TeamRaceRays",
+          "aria-hidden": !0
+        }), kV && (0, DV.jsx)(bV, {}), kV && NV(GV, FV) ? (0, DV.jsx)(sV, {
+          prizes: GV,
+          piece: FV,
+          name: yV
+        }) : (0, DV.jsx)(nV, {
+          prizes: GV,
+          piece: FV,
+          className: "TeamRaceHeroArt",
+          onOpen: KV
+        }), PV(GV, FV) && (0, DV.jsx)("div", {
+          className: "TeamRaceArtComing SmallTextBold",
+          children: dV("teamRace:artComingSoon")
+        }), void 0 !== IV && (0, DV.jsx)("div", {
+          className: "TeamRaceHeroText",
+          children: IV
+        })]
+      })
+    }
+
+    function bV() {
+      return (0, DV.jsx)("div", {
+        className: "TeamRaceBurst",
+        "aria-hidden": !0,
+        children: Array.from({
+          length: 8
+        }, ((VV, GV) => (0, DV.jsx)("span", {
+          style: {
+            transform: `rotate(${45*GV}deg)`
+          }
+        }, GV)))
+      })
+    }
+
+    function hV(VV) {
+      let {
+        team: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, fV.D)();
+      return (0, DV.jsxs)("span", {
+        className: iV()("TeamRaceBadge", UV(GV)),
+        children: [(0, DV.jsx)(LV.e, {
+          name: "award"
+        }), FV("teamRace:profileBadge")]
+      })
+    }
+
+    function QV(VV, GV) {
+      return "rest" !== VV && (0, tV.m)(GV) ? "skin" : "boots"
+    }
+
+    function VG(VV, GV, FV) {
+      return "gloves" === FV ? function(VV, GV) {
+        return null === GV ? VV("teamRace:skinGloves") : (0, TV.d)(GV)
+      }(VV, vV(GV)) : "boots" === FV ? function(VV, GV) {
+        return null === GV ? VV("teamRace:skinBoots") : (0, TV.d)(GV)
+      }(VV, GV.restPack) : function(VV, GV) {
+        return null === GV ? VV("teamRace:fullSkin") : (0, TV.d)(GV)
+      }(VV, GV.topPack)
+    }
+    const GG = "\0";
+
+    function FG(VV) {
+      let {
+        labelKey: GV,
+        gems: FV,
+        options: kV
+      } = VV;
+      const {
+        t: iV
+      } = (0, fV.D)(), [lV, KV = ""] = iV(GV, {
+        ...kV,
+        gems: GG
+      }).split(GG).map((VV => VV.replace(/^ | $/g, "\xa0")));
+      return (0, DV.jsxs)(DV.Fragment, {
+        children: [lV, void 0 === FV ? (0, DV.jsx)(AV.l, {}) : (0, DV.jsx)(AV.j, {
+          amount: FV
+        }), KV]
+      })
+    }
+
+    function kG(VV, GV) {
+      return null !== GV && GV <= VV.topPlaces ? "top" : null !== GV && GV <= VV.prizePlaces ? "skin" : "rest"
+    }
+
+    function iG(VV) {
+      var GV, FV;
+      let {
+        race: kV,
+        team: iV,
+        openPrize: lV
+      } = VV;
+      const {
+        t: KV
+      } = (0, fV.D)(), yV = kV.prizes[iV], IV = CV(KV, iV), dV = null === kV.result && kV.own.team === iV && kV.own.superGems > 0 ? QV(kG(kV, kV.own.place), yV) : null, XV = (0, tV.m)(yV), MV = XV ? [{
+        piece: "skin",
+        title: KV("teamRace:topPlayers", {
+          places: kV.prizePlaces
+        })
+      }, {
+        piece: "boots",
+        title: KV("teamRace:everyoneElse", {
+          places: kV.prizePlaces
+        })
+      }] : [{
+        piece: "boots",
+        title: KV("teamRace:everyoneOnTeam", {
+          places: kV.prizePlaces
+        })
+      }];
+      return null !== (null !== (GV = kV.hyperBonus) && void 0 !== GV ? GV : null) && null !== (null !== (FV = yV.hyperPack) && void 0 !== FV ? FV : null) && MV.push({
+        piece: "gloves",
+        title: XV ? KV("teamRace:hyperRest") : KV("teamRace:hyperRestNoSkin", {
+          places: kV.prizePlaces
+        })
+      }), (0, DV.jsxs)("div", {
+        className: "TeamRacePrizeShow",
+        children: [(0, DV.jsx)(zV, {
+          prizes: yV,
+          piece: XV ? "skin" : "boots",
+          onOpen: () => {
+            lV(XV ? "skin" : "boots")
+          },
+          children: (0, DV.jsxs)("div", {
+            className: "TeamRaceHeroLabel SmallTextBold",
+            children: [(0, DV.jsx)(mV.e, {
+              team: iV
+            }), " ", KV("teamRace:ifTeamWins", {
+              team: IV
+            })]
+          })
+        }), (0, DV.jsx)("div", {
+          className: "TeamRaceTiers",
+          children: MV.map((VV => {
+            let {
+              piece: GV,
+              title: FV
+            } = VV;
+            return (0, DV.jsx)(lG, {
+              prizes: yV,
+              piece: GV,
+              title: FV,
+              own: dV === GV,
+              onOpen: lV
+            }, GV)
+          }))
+        })]
+      })
+    }
+
+    function lG(VV) {
+      let {
+        prizes: GV,
+        piece: FV,
+        title: kV,
+        own: lV = !1,
+        className: KV,
+        onOpen: yV
+      } = VV;
+      const {
+        t: IV
+      } = (0, fV.D)(), dV = VG(IV, GV, FV);
+      return (0, DV.jsxs)("button", {
+        type: "button",
+        className: iV()("TeamRaceTier", `TeamRaceTier-${FV}`, KV, {
+          TeamRaceTierOwn: lV
+        }),
+        "aria-label": `${kV}: ${dV}. ${IV("teamRace:seePrize")}`,
+        onClick: () => {
+          yV(FV)
+        },
+        children: [(0, DV.jsx)(nV, {
+          prizes: GV,
+          piece: FV
+        }), (0, DV.jsxs)("div", {
+          className: "TeamRaceTierText",
+          children: [(0, DV.jsx)("span", {
+            className: "TeamRaceTierRank SmallTextBold",
+            children: kV
+          }), (0, DV.jsx)("span", {
+            className: "TeamRaceTierPrize",
+            children: dV
+          })]
+        }), (0, DV.jsx)(LV.e, {
+          className: "TeamRaceTierZoom",
+          name: "magnifying-glass-plus"
+        }), lV && (0, DV.jsx)("span", {
+          className: "TeamRaceTierYou SmallTextBold",
+          children: IV("teamRace:you")
+        })]
+      })
+    }
+
+    function fG(VV) {
+      var GV;
+      let {
+        race: FV,
+        close: kV
+      } = VV;
+      (0, gV.usePurchasesAllowed)(), (0, wV.d)();
+      const iV = null !== (GV = FV.hyperBonus) && void 0 !== GV ? GV : null;
+      return null === iV || Date.now() >= FV.endsAtMs ? null : iV.subscribed ? (0, DV.jsx)("div", {
+        className: "TeamRaceHyperLine",
+        children: (0, DV.jsx)(FG, {
+          labelKey: "teamRace:hyperYours",
+          gems: iV.dailySuperGems
+        })
+      }) : (0, YV.j)() && (0, gV.subscriptionsSold)() ? (0, DV.jsx)(oV.c, {
+        className: "HyperRankOneOff TeamRaceHyperLine",
+        analyticsClick: {
+          id: "team_race.hyper_rank_subscribe"
+        },
+        onClick: () => {
+          kV(), (0, YV.t)(void 0, "teamRaceHyperRank")
+        },
+        children: (0, DV.jsx)(FG, {
+          labelKey: "teamRace:hyperAdds",
+          gems: iV.dailySuperGems
+        })
+      }) : null
+    }
+
+    function KG(VV) {
+      let {
+        prizes: GV,
+        openPrize: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, fV.D)();
+      return (0, DV.jsx)(lG, {
+        prizes: GV,
+        piece: "gloves",
+        title: kV("teamRace:hyperPiece"),
+        className: "TeamRaceHyperPiece",
+        onOpen: FV
+      })
+    }
+    var yG = FV(1988),
+      IG = FV(4969),
+      dG = FV(5086);
+
+    function XG(VV) {
+      let {
+        race: GV,
+        team: FV,
+        piece: kV,
+        back: lV
+      } = VV;
+      const {
+        t: KV
+      } = (0, fV.D)(), yV = GV.prizes[FV], IV = CV(KV, FV), dV = xV(yV, kV), XV = (0, tV.m)(yV), MV = kV === (XV ? "skin" : "boots");
+      return (0, DV.jsxs)("div", {
+        className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
+        children: [(0, DV.jsx)("div", {
+          className: "PremiumCurrencyPurchaseTitle SmallTextBold",
+          children: VG(KV, yV, kV)
+        }), (0, DV.jsxs)("div", {
+          className: "TeamRacePrizeDetailStage",
+          children: [(0, DV.jsx)(cV.b, {
+            outfit: dV
+          }), PV(yV, kV) && (0, DV.jsx)("div", {
+            className: "TeamRaceArtComing SmallTextBold",
+            children: KV("teamRace:artComingSoon")
+          })]
+        }), null === GV.result && (0, DV.jsxs)("div", {
+          className: "TeamRacePrizeDetailWho SmallTextBold",
+          children: ["boots" === kV && KV(XV ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
+            team: IV
+          }), "boots" === kV && (0, DV.jsx)("span", {
+            children: KV("teamRace:bootsLosingTop", {
+              team: IV,
+              places: GV.prizePlaces
+            })
+          }), "skin" === kV && KV("teamRace:skinGoesTo", {
+            team: IV,
+            places: GV.prizePlaces
+          }), "gloves" === kV && KV("teamRace:glovesGoTo", {
+            team: IV,
+            places: GV.prizePlaces
+          }), MV && (0, DV.jsxs)("span", {
+            className: iV()("TeamRacePrizeDetailBadge", UV(FV)),
+            children: [(0, DV.jsx)(LV.e, {
+              className: "TeamRacePrizeDetailBadgeIcon",
+              name: "award"
+            }), (0, DV.jsxs)("span", {
+              className: "TeamRacePrizeDetailBadgeText",
+              children: [(0, DV.jsx)("span", {
+                className: "TeamRacePrizeDetailBadgeName",
+                children: KV("teamRace:profileBadge")
+              }), KV("teamRace:badgeGoesTo", {
+                team: IV,
+                places: GV.topPlaces
+              })]
+            })]
+          })]
+        }), (0, DV.jsx)(RV.W, {
+          className: "TeamRaceAction",
+          onClick: lV,
+          children: KV("teamRace:back")
+        })]
+      })
+    }
+
+    function MG(VV, GV) {
+      const [FV, kV] = (0, lV.useState)(null);
+      return [null === FV ? null : (0, DV.jsx)(XG, {
+        race: VV,
+        team: FV.team,
+        piece: FV.piece,
+        back: () => {
+          kV(null)
+        }
+      }), function(VV) {
+        kV({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GV,
+          piece: VV
+        })
+      }]
+    }
+
+    function LG(VV) {
+      let {
+        race: GV
+      } = VV;
+      const {
+        t: FV
+      } = (0, fV.D)(), {
+        team: kV,
+        place: iV,
+        prizeCutoff: lV,
+        superGems: KV
+      } = GV.own, yV = CV(FV, kV);
+      if (null !== GV.result) return null;
+      if (KV > 0 && "rest" !== kG(GV, iV) || null === lV) return null;
+      const IV = Math.max(lV - KV + 1, 1);
+      return (0, DV.jsx)("span", {
+        className: "TeamRaceStanding",
+        children: (0, DV.jsx)(FG, {
+          labelKey: "teamRace:gemsToTopPlayers",
+          gems: IV,
+          options: {
+            team: yV,
+            places: GV.prizePlaces
+          }
+        })
+      })
+    }
+    const jG = -1,
+      RG = ["gold", "silver", "bronze"];
+
+    function eG(VV) {
+      let {
+        race: GV,
+        team: FV,
+        row: kV,
+        rowKey: lV,
+        open: KV,
+        toggle: yV,
+        openPrize: IV,
+        rowRef: dV
+      } = VV;
+      const {
+        t: XV
+      } = (0, fV.D)(), {
+        place: MV,
+        superGems: jV,
+        isOwn: RV,
+        player: eV
+      } = kV, gV = kG(GV, MV), YV = null !== MV && MV <= RG.length ? RG[MV - 1] : null, wV = null === GV.result, oV = GV.prizes[FV], OV = QV(gV, oV), tV = CV(XV, FV), qV = iV()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: RV,
+        SeasonGiftingOwnRow: null === eV
+      }), TV = (0, DV.jsxs)(DV.Fragment, {
+        children: [(0, DV.jsx)("span", {
+          className: iV()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== YV
+          }, null !== YV && `TeamRaceMedal-${YV}`),
+          children: null === MV ? "-" : MV.toLocaleString()
+        }), null === eV ? (0, DV.jsx)("span", {
+          className: "SeasonGiftingPlayer",
+          children: XV("teamRace:you")
+        }) : (0, DV.jsx)("div", {
+          className: "SeasonGiftingPlayer",
+          children: (0, DV.jsx)(IG.f, {
+            playerSocialPreview: {
+              ...eV,
+              location: {
+                status: "offline"
+              }
             },
-            children: "p"
-          }), "hone"]
-        }), null === Gk && (0, Mk.jsx)("p", {
-          className: "DevPhoneTestBody",
-          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== Gk && void 0 !== Gk && (0, Mk.jsxs)(Mk.Fragment, {
-          children: [(0, Mk.jsx)("p", {
-            className: "DevPhoneTestBody",
-            children: "Scan to open this page."
-          }), (0, Mk.jsx)(Xk, {
-            text: Gk
-          }), (0, Mk.jsx)(Hk.c, {
-            text: Gk,
-            shareLabel: "Send to phone"
+            showLocation: !1,
+            opensProfileCard: !wV
+          })
+        }), (0, DV.jsx)(AV.j, {
+          className: "SeasonGiftingRowGems SmallTextBold",
+          amount: jV
+        })]
+      });
+      return (0, DV.jsxs)("li", {
+        ref: dV,
+        className: iV()("TeamRaceRow", {
+          TeamRaceRowOpen: KV,
+          TeamRaceRowBadgePlace: "top" === gV,
+          TeamRaceRowLastBadgePlace: MV === GV.topPlaces
+        }),
+        children: [wV ? (0, DV.jsx)("button", {
+          type: "button",
+          className: iV()(qV, "TeamRaceRowButton"),
+          "aria-expanded": KV,
+          onClick: () => {
+            yV(lV)
+          },
+          children: TV
+        }) : (0, DV.jsx)("div", {
+          className: qV,
+          children: TV
+        }), wV && KV && (0, DV.jsxs)("div", {
+          className: "TeamRaceRowPrize",
+          children: [(0, DV.jsx)(nV, {
+            prizes: oV,
+            piece: OV,
+            onOpen: () => {
+              IV(OV, FV)
+            }
+          }), (0, DV.jsxs)("div", {
+            className: "TeamRaceRowPrizeText",
+            children: [(0, DV.jsx)("span", {
+              className: "TeamRaceRowPrizeName SmallTextBold",
+              children: VG(XV, oV, OV)
+            }), "top" === gV && (0, DV.jsxs)("span", {
+              className: "TeamRaceRowPrizeBadge SmallTextBold",
+              children: [(0, DV.jsx)(LV.e, {
+                name: "award"
+              }), " ", XV("teamRace:profileBadge")]
+            }), (0, DV.jsxs)("span", {
+              className: "TeamRaceRowPrizeWho",
+              children: ["rest" === gV && XV("teamRace:bootsGoTo", {
+                team: tV
+              }), "rest" !== gV && "skin" === OV && XV("teamRace:skinGoesTo", {
+                team: tV,
+                places: GV.prizePlaces
+              }), "rest" !== gV && "boots" === OV && XV("teamRace:bootsEitherWay", {
+                team: tV,
+                places: GV.prizePlaces
+              })]
+            }), "rest" !== gV && "skin" === OV && (0, DV.jsx)("span", {
+              className: "TeamRaceRowPrizeWho",
+              children: XV("teamRace:bootsInsteadIfLoses", {
+                team: tV,
+                places: GV.prizePlaces,
+                prize: VG(XV, oV, "boots")
+              })
+            }), "top" === gV && (0, DV.jsx)("span", {
+              className: "TeamRaceRowPrizeWho",
+              children: XV("teamRace:badgeEitherWay", {
+                team: tV,
+                places: GV.topPlaces
+              })
+            })]
+          })]
+        })]
+      })
+    }
+
+    function gG(VV) {
+      let {
+        race: GV,
+        teamState: FV,
+        share: kV,
+        lists: KV,
+        shown: yV,
+        openPrize: IV,
+        openKey: dV,
+        setOpenKey: XV,
+        scrollMemory: MV
+      } = VV;
+      const {
+        t: LV
+      } = (0, fV.D)(), {
+        team: jV,
+        top: RV
+      } = FV, eV = VV => {
+        XV(jV, dV === VV ? null : VV)
+      }, gV = "loaded" === KV, YV = gV && RV.some((VV => VV.isOwn)), wV = gV && GV.own.team === jV && !YV && GV.own.superGems > 0, oV = (0, lV.useRef)(null), OV = (0, lV.useRef)(null), tV = (0, lV.useRef)(!1);
+      return (0, lV.useEffect)((() => {
+        const VV = oV.current,
+          GV = OV.current;
+        if (tV.current || null === VV || 0 === VV.clientHeight) return;
+        const FV = MV[jV];
+        null !== FV ? (VV.scrollTop = FV, tV.current = !0) : null !== GV && (VV.scrollTop = GV.offsetTop - VV.offsetTop - VV.clientHeight / 2, tV.current = !0)
+      }), [YV, yV, gV, MV, jV]), (0, DV.jsxs)("section", {
+        className: iV()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", UV(jV)),
+        children: [(0, DV.jsxs)("h2", {
+          className: "SeasonGiftingCardTitle",
+          children: [(0, DV.jsx)(JV, {
+            team: jV
+          }), (0, DV.jsx)("span", {
+            className: "TeamRaceListShare",
+            children: LV("teamRace:share", {
+              share: kV
+            })
+          })]
+        }), !gV && (0, DV.jsx)("div", {
+          className: "SeasonGiftingStatus",
+          children: "error" === KV ? LV("teamRace:leaderboardError") : (0, DV.jsx)(yG.c, {})
+        }), gV && 0 === RV.length && !wV && (0, DV.jsx)("p", {
+          className: "SeasonGiftingLeaderboardEmpty",
+          children: LV("teamRace:noScoreYet")
+        }), gV && RV.length > 0 && (0, DV.jsx)("ol", {
+          ref: oV,
+          className: "SeasonGiftingRows",
+          onScroll: VV => {
+            MV[jV] = VV.currentTarget.scrollTop
+          },
+          children: RV.map((VV => (0, DV.jsx)(eG, {
+            race: GV,
+            team: jV,
+            row: {
+              place: VV.place,
+              superGems: VV.superGems,
+              isOwn: VV.isOwn,
+              player: VV.player
+            },
+            rowKey: VV.place,
+            open: dV === VV.place,
+            toggle: eV,
+            openPrize: IV,
+            rowRef: VV.isOwn ? OV : void 0
+          }, VV.place)))
+        }), wV && (0, DV.jsxs)("div", {
+          className: "TeamRaceOwnStanding",
+          children: [(0, DV.jsx)("ol", {
+            className: "SeasonGiftingRows TeamRaceOwnRows",
+            children: (0, DV.jsx)(eG, {
+              race: GV,
+              team: jV,
+              row: {
+                place: GV.own.place,
+                superGems: GV.own.superGems,
+                isOwn: !0,
+                player: null
+              },
+              rowKey: jG,
+              open: dV === jG,
+              toggle: eV,
+              openPrize: IV
+            })
+          }), (0, DV.jsx)(LG, {
+            race: GV
+          })]
+        })]
+      })
+    }
+
+    function YG(VV) {
+      let {
+        race: GV,
+        lists: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, fV.D)(), [KV, yV] = (0, lV.useState)(GV.own.team), [IV, dV] = MG(GV, GV.own.team), [XV, MV] = (0, lV.useState)({
+        sun: null,
+        moon: null
+      }), LV = (VV, GV) => {
+        MV((FV => ({
+          ...FV,
+          [VV]: GV
+        })))
+      }, jV = (0, lV.useRef)({
+        sun: null,
+        moon: null
+      }), RV = EV(GV);
+      return null !== IV ? IV : (0, DV.jsxs)("div", {
+        className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
+        children: [(0, DV.jsxs)("div", {
+          className: "TeamRaceHead",
+          children: [(0, DV.jsx)("div", {
+            className: "PremiumCurrencyPurchaseTitle SmallTextBold",
+            children: kV("teamRace:leaderboard")
+          }), null === GV.result && (0, DV.jsx)(rV, {
+            race: GV
+          })]
+        }), (0, DV.jsx)(dG.c, {
+          className: "TeamRaceTabs",
+          ariaLabel: kV("teamRace:teamTabs"),
+          value: KV,
+          onChange: yV,
+          options: GV.teams.map(((VV, GV) => {
+            let {
+              team: FV
+            } = VV;
+            return {
+              value: FV,
+              label: (0, DV.jsxs)(DV.Fragment, {
+                children: [(0, DV.jsx)(JV, {
+                  team: FV
+                }), " ", kV("teamRace:share", {
+                  share: RV[GV]
+                })]
+              })
+            }
+          }))
+        }), (0, DV.jsx)("div", {
+          className: "SeasonGifting TeamRaceLists",
+          children: GV.teams.map(((VV, kV) => (0, DV.jsx)("div", {
+            className: iV()("TeamRaceListSlot", {
+              TeamRaceListShown: VV.team === KV
+            }),
+            children: (0, DV.jsx)(gG, {
+              race: GV,
+              teamState: VV,
+              share: RV[kV],
+              lists: FV,
+              shown: VV.team === KV,
+              openPrize: dV,
+              openKey: XV[VV.team],
+              setOpenKey: LV,
+              scrollMemory: jV.current
+            })
+          }, VV.team)))
+        })]
+      })
+    }
+    var wG = FV(7193),
+      oG = FV(7195);
+
+    function OG(VV) {
+      (0, lV.useEffect)((() => {
+        VV && IV.soundManager.play("exp_levelup", .6)
+      }), [VV])
+    }
+
+    function tG(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      KV.NotificationProvider.showCustomPopup({
+        body: VV,
+        middleScreenPopupClassName: iV()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: GV
+        }),
+        unlockPointerKey: "teamRace"
+      })
+    }
+
+    function qG(VV, GV) {
+      null !== VV.result ? ((0, wG.c)("result", VV.raceId, GV), AG(VV, VV.result, !0)) : (0, wG.b)("intro", VV.raceId, GV) ? TG(VV) : ((0, wG.c)("intro", VV.raceId, GV), tG((GV => (0, DV.jsx)(pG, {
+        race: VV,
+        close: GV
+      }))))
+    }
+
+    function AG(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      tG((kV => (0, DV.jsx)(CG, {
+        race: VV,
+        result: GV,
+        close: kV,
+        sting: FV
+      })))
+    }
+
+    function TG(VV) {
+      tG((GV => (0, DV.jsx)(mG, {
+        opened: VV,
+        close: GV
+      })))
+    }
+
+    function cG(VV) {
+      let {
+        opened: GV
+      } = VV;
+      const FV = (0, oG.c)(!0, !0),
+        kV = "loaded" === FV.status && FV.race.raceId === GV.raceId;
+      return (0, DV.jsx)(YG, {
+        race: kV ? FV.race : GV,
+        lists: kV ? "loaded" : "loading" === FV.status ? "loading" : "error"
+      })
+    }
+
+    function pG(VV) {
+      let {
+        race: GV,
+        close: FV
+      } = VV;
+      const {
+        t: kV,
+        selectedLanguage: lV
+      } = (0, fV.D)(), KV = GV.own.team, yV = CV(kV, KV), [IV, dV] = MG(GV, KV);
+      if (OG(!0), null !== IV) return IV;
+      const XV = VV => (0, fV.i)(lV.code, "teamRace:dates", VV, {
+        day: "numeric",
+        month: "short"
+      });
+      return (0, DV.jsxs)("div", {
+        className: "PremiumCurrencyPurchase TeamRace",
+        children: [(0, DV.jsx)("div", {
+          className: "TeamRaceKicker SmallTextBold",
+          children: kV("teamRace:dates", {
+            from: XV(GV.startsAtMs),
+            to: XV(GV.endsAtMs)
+          })
+        }), (0, DV.jsxs)("div", {
+          className: iV()("TeamRaceReveal", UV(KV)),
+          children: [(0, DV.jsxs)("div", {
+            className: "TeamRaceRevealEmblem",
+            children: [(0, DV.jsx)(bV, {}), (0, DV.jsx)(mV.e, {
+              team: KV,
+              large: !0
+            })]
+          }), (0, DV.jsx)("div", {
+            className: "PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam",
+            children: kV("teamRace:yourTeam", {
+              team: yV
+            })
+          })]
+        }), (0, DV.jsx)(uV, {
+          race: GV
+        }), (0, DV.jsx)("div", {
+          className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
+          children: (0, DV.jsx)(FG, {
+            labelKey: "teamRace:mostWins"
+          })
+        }), (0, DV.jsx)("div", {
+          className: "TeamRaceLine",
+          children: kV("teamRace:howItScores", {
+            team: yV
+          })
+        }), (0, DV.jsx)(iG, {
+          race: GV,
+          team: KV,
+          openPrize: dV
+        }), (0, DV.jsx)(RV.h, {
+          className: "TeamRaceAction",
+          onClick: () => {
+            FV(), TG(GV)
+          },
+          children: kV("teamRace:letsGo")
+        })]
+      })
+    }
+
+    function aG(VV) {
+      let {
+        race: GV,
+        close: FV,
+        from: kV
+      } = VV;
+      const {
+        t: iV
+      } = (0, fV.D)();
+      return (0, DV.jsxs)(RV.W, {
+        className: "TeamRaceLeaderboardLink",
+        analyticsClick: {
+          id: "team_race.leaderboard",
+          value: kV
+        },
+        onClick: () => {
+          FV(),
+            function(VV) {
+              tG((() => (0, DV.jsx)(cG, {
+                opened: VV
+              })), !0)
+            }(GV)
+        },
+        children: [(0, DV.jsx)(LV.e, {
+          name: "ranking-star"
+        }), " ", iV("teamRace:leaderboard")]
+      })
+    }
+
+    function BG(VV) {
+      let {
+        race: GV,
+        close: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, fV.D)(), {
+        team: lV,
+        superGems: KV,
+        place: yV
+      } = GV.own, IV = CV(kV, lV);
+      return (0, DV.jsxs)("div", {
+        className: iV()("TeamRaceYou SmallTextBold", UV(lV)),
+        children: [(0, DV.jsxs)("span", {
+          className: "TeamRaceYouScore",
+          children: [(0, DV.jsx)(mV.e, {
+            team: lV
+          }), 0 === KV && kV("teamRace:yourTeam", {
+            team: IV
+          }), KV > 0 && (0, DV.jsxs)(DV.Fragment, {
+            children: [(0, DV.jsx)(FG, {
+              labelKey: "teamRace:yourScore",
+              gems: KV
+            }), null !== yV && (0, DV.jsx)("span", {
+              className: "TeamRacePlace",
+              children: kV("teamRace:placeOnTeam", {
+                place: yV.toLocaleString(),
+                team: IV
+              })
+            })]
+          })]
+        }), (0, DV.jsx)(aG, {
+          race: GV,
+          close: FV,
+          from: "panel"
+        }), (0, DV.jsx)(LG, {
+          race: GV
+        })]
+      })
+    }
+
+    function mG(VV) {
+      let {
+        opened: GV,
+        close: FV
+      } = VV;
+      const {
+        t: kV
+      } = (0, fV.D)(), iV = function(VV) {
+        const GV = (0, oG.c)(!0);
+        return "loaded" === GV.status && GV.race.raceId === VV.raceId ? GV.race : VV
+      }(GV), [lV, KV] = MG(iV, iV.own.team);
+      return null !== lV ? lV : (0, DV.jsxs)("div", {
+        className: "PremiumCurrencyPurchase TeamRace",
+        children: [(0, DV.jsxs)("div", {
+          className: "TeamRaceHead",
+          children: [(0, DV.jsx)("div", {
+            className: "PremiumCurrencyPurchaseTitle SmallTextBold",
+            children: kV("teamRace:title")
+          }), (0, DV.jsx)(rV, {
+            race: iV
+          })]
+        }), (0, DV.jsx)(uV, {
+          race: iV
+        }), (0, DV.jsx)("div", {
+          className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
+          children: (0, DV.jsx)(FG, {
+            labelKey: "teamRace:mostWins"
+          })
+        }), (0, DV.jsx)(BG, {
+          race: iV,
+          close: FV
+        }), (0, DV.jsx)(iG, {
+          race: iV,
+          team: iV.own.team,
+          openPrize: KV
+        }), Date.now() < iV.endsAtMs && (0, DV.jsx)(RV.h, {
+          className: "TeamRaceAction",
+          analyticsClick: {
+            id: "team_race.open_store"
+          },
+          onClick: () => {
+            FV(), (0, jV.p)({
+              mode: "self",
+              source: "teamRace"
+            })
+          },
+          children: kV("teamRace:openStore")
+        }), (0, DV.jsx)(fG, {
+          race: iV,
+          close: FV
+        })]
+      })
+    }
+
+    function DG(VV) {
+      let {
+        race: GV,
+        result: FV,
+        className: kV
+      } = VV;
+      const {
+        t: lV
+      } = (0, fV.D)(), {
+        team: KV,
+        superGems: yV,
+        place: IV
+      } = GV.own, dV = !(FV.winningTeam === KV ? "top" === FV.ownPrize || "skin" === FV.ownPrize : "rest" === FV.ownPrize) && null !== IV && IV <= GV.prizePlaces, XV = null !== IV && !dV;
+      return (0, DV.jsxs)("span", {
+        className: iV()("TeamRaceFinalScore", kV, UV(KV)),
+        children: [(0, DV.jsx)(FG, {
+          labelKey: "teamRace:yourScore",
+          gems: yV
+        }), XV && (0, DV.jsx)("span", {
+          className: "TeamRacePlace",
+          children: lV("teamRace:placeOnTeam", {
+            place: IV.toLocaleString(),
+            team: CV(lV, KV)
+          })
+        })]
+      })
+    }
+
+    function CG(VV) {
+      let {
+        race: GV,
+        result: FV,
+        close: kV,
+        sting: lV
+      } = VV;
+      const {
+        t: KV
+      } = (0, fV.D)(), {
+        winningTeam: IV,
+        ownPrize: jV,
+        restPrizeTo: gV
+      } = FV, {
+        team: YV,
+        superGems: wV
+      } = GV.own, oV = IV === YV, OV = GV.prizes[YV], tV = CV(KV, YV), qV = QV(null !== jV && void 0 !== jV ? jV : "skin", OV), AV = VG(KV, OV, qV), TV = null === jV ? null : "boots" === qV ? OV.restPack : OV.topPack, cV = oV && "rest" === jV && !0 === FV.ownHyperPiece, {
+        userContext: pV
+      } = (0, eV.e)(), [aV, BV] = MG(GV, YV);
+      return OG(lV && null !== jV), null !== aV ? aV : (0, DV.jsxs)("div", {
+        className: iV()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !oV
+        }),
+        children: [(0, DV.jsxs)("div", {
+          className: iV()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", UV(IV)),
+          children: [oV && (0, DV.jsxs)(DV.Fragment, {
+            children: [(0, DV.jsx)(LV.e, {
+              name: "trophy"
+            }), " ", KV("teamRace:won", {
+              team: tV
+            })]
+          }), !oV && (0, DV.jsxs)(DV.Fragment, {
+            children: [(0, DV.jsx)(mV.e, {
+              team: IV
+            }), " ", KV("teamRace:otherTeamWon", {
+              team: CV(KV, IV)
+            })]
+          })]
+        }), null !== jV && (0, DV.jsxs)(zV, {
+          prizes: OV,
+          piece: qV,
+          reveal: !0,
+          name: AV,
+          onOpen: () => {
+            BV(qV)
+          },
+          children: [(0, DV.jsx)("div", {
+            className: "TeamRaceHeroLabel SmallTextBold",
+            children: KV("teamRace:youGot")
+          }), (0, DV.jsx)("div", {
+            className: "TeamRaceHeroName",
+            children: AV
+          }), "top" === jV && (0, DV.jsx)(hV, {
+            team: YV
+          }), wV > 0 && (0, DV.jsx)(DG, {
+            className: "TeamRaceHeroScore",
+            race: GV,
+            result: FV
+          })]
+        }), cV && (0, DV.jsx)(KG, {
+          prizes: OV,
+          openPrize: BV
+        }), (0, DV.jsx)(uV, {
+          race: GV
+        }), oV && null === jV && (0, DV.jsx)("div", {
+          className: "TeamRaceLine",
+          children: KV("spentDuringRace" === gV ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: tV
+          })
+        }), !oV && (0, DV.jsx)("div", {
+          className: "TeamRaceLine",
+          children: KV("teamRace:lostThanks", {
+            team: tV
+          })
+        }), !oV && null === jV && wV > 0 && (0, DV.jsx)(DG, {
+          className: "TeamRaceLine",
+          race: GV,
+          result: FV
+        }), !oV && null === jV && (0, DV.jsx)("div", {
+          className: "TeamRaceLine TeamRaceMuted",
+          children: KV("teamRace:lostNoPrize")
+        }), !oV && FV.ownBadge && (0, DV.jsxs)("div", {
+          className: "TeamRaceLine TeamRaceLostBadge",
+          children: [(0, DV.jsx)(hV, {
+            team: YV
+          }), KV("teamRace:lostBadge", {
+            team: tV,
+            places: GV.topPlaces
+          })]
+        }), (0, DV.jsxs)("div", {
+          className: "TeamRaceActions",
+          children: [(0, DV.jsx)(aG, {
+            race: GV,
+            close: kV,
+            from: "result"
+          }), (0, DV.jsx)(RV.h, {
+            className: "TeamRaceAction",
+            analyticsClick: null !== TV ? {
+              id: "team_race.wear_it",
+              value: null !== jV && void 0 !== jV ? jV : void 0
+            } : void 0,
+            onClick: () => {
+              var VV;
+              (kV(), null !== TV) && (! function(VV, GV) {
+                for (const lV of GV) null !== lV && VV.addOwnedCosmeticPack(lV);
+                const FV = VV.getOwnedCosmeticPacks(),
+                  kV = Object.assign({}, ...GV.map((VV => {
+                    var GV, FV;
+                    return null !== (GV = null === VV ? null : null === (FV = (0, yV.k)(VV)) || void 0 === FV ? void 0 : FV.cosmetics) && void 0 !== GV ? GV : {}
+                  }))),
+                  iV = (0, XV.t)(VV, kV, FV);
+                iV.length > 0 && (0, dV.e)(VV, iV)
+              }(pV, [TV, cV && null !== (VV = OV.hyperPack) && void 0 !== VV ? VV : null]), (0, MV.d)("packGranted"))
+            },
+            children: KV(null !== TV ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  38875: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      encode: () => Ek
+  38965: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      soundManager: () => gV,
+      soundVolumes: () => RV
     });
-    var Qk = (kk => (kk[kk.Border = -1] = "Border", kk[kk.Data = 0] = "Data", kk[kk.Function = 1] = "Function", kk[kk.Position = 2] = "Position", kk[kk.Timing = 3] = "Timing", kk[kk.Alignment = 4] = "Alignment", kk))(Qk || {});
-    const hk = [1, 0],
-      ck = [2, 3],
-      xk = [3, 2],
-      Hk = {
-        L: [0, 1],
-        M: hk,
-        Q: ck,
-        H: xk
-      },
-      Jk = /^\d*$/,
-      dk = /^[A-Z0-9 $%*+./:-]*$/,
-      Zk = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      jk = 1,
-      Mk = 40,
-      nk = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      ek = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Xk {
-      constructor(kk, mk, Gk, Qk) {
-        if (this.version = kk, this.ecc = mk, kk < jk || kk > Mk) throw new RangeError("Version value out of range");
-        if (Qk < -1 || Qk > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * kk + 17;
-        const hk = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let xk = 0; xk < this.size; xk++) this.modules.push(hk.slice()), this.types.push(hk.map((() => 0)));
-        this.drawFunctionPatterns();
-        const ck = this.addEccAndInterleave(Gk);
-        if (this.drawCodewords(ck), -1 === Qk) {
-          let kk = 1e9;
-          for (let mk = 0; mk < 8; mk++) {
-            this.applyMask(mk), this.drawFormatBits(mk);
-            const Gk = this.getPenaltyScore();
-            Gk < kk && (Qk = mk, kk = Gk), this.applyMask(mk)
+    var kV = FV(13507),
+      iV = FV(7941),
+      lV = FV(13505),
+      fV = FV(38968),
+      KV = FV(39006),
+      yV = FV(27),
+      IV = FV(21),
+      dV = FV(38974),
+      XV = FV(38976),
+      MV = FV(38978),
+      LV = FV(38986),
+      jV = FV(39001);
+    const RV = {
+      gunHeadshot: .96,
+      bulletShellBounce: .18,
+      firstPersonReload: .24,
+      thirdPersonReload: .08,
+      gunShot: .4
+    };
+    class eV {
+      constructor(VV, GV) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new KV.e, this._volumeMultiplier.setMultiplierType("globalVolume", GV), this._howl = (0, fV.countDecodesAs)(new iV.Howl({
+          src: [...(0, kV.v)(VV).src],
+          pool: 15
+        }), "sound")
+      }
+      play() {
+        const VV = this._howl.play(lV.d);
+        (0, lV.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), VV);
+        const GV = {
+          stop: () => {
+            var FV;
+            return null === (FV = this.liveHowl()) || void 0 === FV || FV.stop(VV), GV
+          },
+          fade: (FV, kV, iV) => {
+            var lV;
+            return null === (lV = this.liveHowl()) || void 0 === lV || lV.fade(FV, kV, iV, VV), GV
+          },
+          rate: FV => {
+            var kV;
+            return null === (kV = this.liveHowl()) || void 0 === kV || kV.rate(FV, VV), GV
+          },
+          setRelativeVolume: FV => {
+            if (FV > 1) throw new Error("Volume should be <= 1");
+            const kV = IV.e.get("soundOnFromAd") ? FV : 0,
+              iV = this.liveHowl();
+            return iV && (0, lV.f)(iV, Math.min(1, kV * this._volumeMultiplier.getTotalMultipliedVal()), VV), GV
           }
-        }
-        this.mask = Qk, this.applyMask(Qk), this.drawFormatBits(Qk)
+        };
+        return GV
       }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(kk, mk) {
-        return kk >= 0 && kk < this.size && mk >= 0 && mk < this.size && this.modules[mk][kk]
+      liveHowl() {
+        return this._unloaded ? null : this._howl
       }
-      drawFunctionPatterns() {
-        for (let Gk = 0; Gk < this.size; Gk++) this.setFunctionModule(6, Gk, Gk % 2 === 0, Qk.Timing), this.setFunctionModule(Gk, 6, Gk % 2 === 0, Qk.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const kk = this.getAlignmentPatternPositions(),
-          mk = kk.length;
-        for (let Gk = 0; Gk < mk; Gk++)
-          for (let Qk = 0; Qk < mk; Qk++) 0 === Gk && 0 === Qk || 0 === Gk && Qk === mk - 1 || Gk === mk - 1 && 0 === Qk || this.drawAlignmentPattern(kk[Gk], kk[Qk]);
-        this.drawFormatBits(0), this.drawVersion()
+      loaded() {
+        return "loaded" === this._howl.state()
       }
-      drawFormatBits(kk) {
-        const mk = this.ecc[1] << 3 | kk;
-        let Gk = mk;
-        for (let hk = 0; hk < 10; hk++) Gk = Gk << 1 ^ 1335 * (Gk >>> 9);
-        const Qk = 21522 ^ (mk << 10 | Gk);
-        for (let hk = 0; hk <= 5; hk++) this.setFunctionModule(8, hk, gk(Qk, hk));
-        this.setFunctionModule(8, 7, gk(Qk, 6)), this.setFunctionModule(8, 8, gk(Qk, 7)), this.setFunctionModule(7, 8, gk(Qk, 8));
-        for (let hk = 9; hk < 15; hk++) this.setFunctionModule(14 - hk, 8, gk(Qk, hk));
-        for (let hk = 0; hk < 8; hk++) this.setFunctionModule(this.size - 1 - hk, 8, gk(Qk, hk));
-        for (let hk = 8; hk < 15; hk++) this.setFunctionModule(8, this.size - 15 + hk, gk(Qk, hk));
-        this.setFunctionModule(8, this.size - 8, !0)
+      unloadOnceIdle() {
+        (0, lV.g)(this._howl, (() => {
+          this._unloaded = !0
+        }))
       }
-      drawVersion() {
-        if (this.version < 7) return;
-        let kk = this.version;
-        for (let Gk = 0; Gk < 12; Gk++) kk = kk << 1 ^ 7973 * (kk >>> 11);
-        const mk = this.version << 12 | kk;
-        for (let Gk = 0; Gk < 18; Gk++) {
-          const kk = gk(mk, Gk),
-            Qk = this.size - 11 + Gk % 3,
-            hk = Math.floor(Gk / 3);
-          this.setFunctionModule(Qk, hk, kk), this.setFunctionModule(hk, Qk, kk)
-        }
+      setGlobalVolume(VV) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", VV), this._howl.volume(VV)
       }
-      drawFinderPattern(kk, mk) {
-        for (let Gk = -4; Gk <= 4; Gk++)
-          for (let hk = -4; hk <= 4; hk++) {
-            const ck = Math.max(Math.abs(hk), Math.abs(Gk)),
-              xk = kk + hk,
-              Hk = mk + Gk;
-            xk >= 0 && xk < this.size && Hk >= 0 && Hk < this.size && this.setFunctionModule(xk, Hk, 2 !== ck && 4 !== ck, Qk.Position)
-          }
+    }
+    const gV = new class {
+      constructor() {
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, yV.i.subscribe("appManagerUpdated|soundVolume", (VV => {
+          for (const GV of Object.values(this.stereoSounds)) GV.setGlobalVolume(VV)
+        }))
       }
-      drawAlignmentPattern(kk, mk) {
-        for (let Gk = -2; Gk <= 2; Gk++)
-          for (let hk = -2; hk <= 2; hk++) this.setFunctionModule(kk + hk, mk + Gk, 1 !== Math.max(Math.abs(hk), Math.abs(Gk)), Qk.Alignment)
+      play(VV, GV) {
+        const FV = this.loadSound(this.stereoSounds, VV).play();
+        return FV.setRelativeVolume(GV), FV
       }
-      setFunctionModule(kk, mk, Gk) {
-        let hk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Qk.Function;
-        this.modules[mk][kk] = Gk, this.types[mk][kk] = hk
+      preload(VV) {
+        const GV = (0, kV.n)(VV) ? [VV] : (0, kV.y)(VV);
+        if (0 === GV.length) throw new Error(`Invalid sound name ${VV} (no sound has it or starts with it)`);
+        for (const FV of GV) this.loadSound(this.stereoSounds, FV)
       }
-      addEccAndInterleave(kk) {
-        const mk = this.version,
-          Gk = this.ecc;
-        if (kk.length !== Dk(mk, Gk)) throw new RangeError("Invalid argument");
-        const Qk = ek[Gk[0]][mk],
-          hk = nk[Gk[0]][mk],
-          ck = Math.floor(uk(mk) / 8),
-          xk = Qk - ck % Qk,
-          Hk = Math.floor(ck / Qk),
-          Jk = [],
-          dk = function(kk) {
-            if (kk < 1 || kk > 255) throw new RangeError("Degree out of range");
-            const mk = [];
-            for (let Qk = 0; Qk < kk - 1; Qk++) mk.push(0);
-            mk.push(1);
-            let Gk = 1;
-            for (let Qk = 0; Qk < kk; Qk++) {
-              for (let kk = 0; kk < mk.length; kk++) mk[kk] = wk(mk[kk], Gk), kk + 1 < mk.length && (mk[kk] ^= mk[kk + 1]);
-              Gk = wk(Gk, 2)
+      preloadAtIdle(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MV.c;
+        const FV = VV.filter((VV => !this.idlePreloads.has(VV)));
+        for (const iV of FV) this.idlePreloads.add(iV);
+        const kV = this.idlePreloadGeneration;
+        (0, XV.b)(FV, {
+          ...GV,
+          uG: () => kV !== this.idlePreloadGeneration,
+          fetchFile: VV => {
+            this.idlePreloads.delete(VV);
+            try {
+              return this.preload(VV), Promise.resolve()
+            } catch (GV) {
+              return Promise.reject(GV)
             }
-            return mk
-          }(hk);
-        for (let jk = 0, Mk = 0; jk < Qk; jk++) {
-          const mk = kk.slice(Mk, Mk + Hk - hk + (jk < xk ? 0 : 1));
-          Mk += mk.length;
-          const Gk = ak(mk, dk);
-          jk < xk && mk.push(0), Jk.push(mk.concat(Gk))
-        }
-        const Zk = [];
-        for (let jk = 0; jk < Jk[0].length; jk++) Jk.forEach(((kk, mk) => {
-          (jk !== Hk - hk || mk >= xk) && Zk.push(kk[jk])
-        }));
-        return Zk
-      }
-      drawCodewords(kk) {
-        if (kk.length !== Math.floor(uk(this.version) / 8)) throw new RangeError("Invalid argument");
-        let mk = 0;
-        for (let Gk = this.size - 1; Gk >= 1; Gk -= 2) {
-          6 === Gk && (Gk = 5);
-          for (let Qk = 0; Qk < this.size; Qk++)
-            for (let hk = 0; hk < 2; hk++) {
-              const ck = Gk - hk,
-                xk = 0 === (Gk + 1 & 2) ? this.size - 1 - Qk : Qk;
-              !this.types[xk][ck] && mk < 8 * kk.length && (this.modules[xk][ck] = gk(kk[mk >>> 3], 7 - (7 & mk)), mk++)
-            }
-        }
-      }
-      applyMask(kk) {
-        if (kk < 0 || kk > 7) throw new RangeError("Mask value out of range");
-        for (let mk = 0; mk < this.size; mk++)
-          for (let Gk = 0; Gk < this.size; Gk++) {
-            let Qk;
-            switch (kk) {
-              case 0:
-                Qk = (Gk + mk) % 2 === 0;
-                break;
-              case 1:
-                Qk = mk % 2 === 0;
-                break;
-              case 2:
-                Qk = Gk % 3 === 0;
-                break;
-              case 3:
-                Qk = (Gk + mk) % 3 === 0;
-                break;
-              case 4:
-                Qk = (Math.floor(Gk / 3) + Math.floor(mk / 2)) % 2 === 0;
-                break;
-              case 5:
-                Qk = Gk * mk % 2 + Gk * mk % 3 === 0;
-                break;
-              case 6:
-                Qk = (Gk * mk % 2 + Gk * mk % 3) % 2 === 0;
-                break;
-              case 7:
-                Qk = ((Gk + mk) % 2 + Gk * mk % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[mk][Gk] && Qk && (this.modules[mk][Gk] = !this.modules[mk][Gk])
           }
+        })
       }
-      getPenaltyScore() {
-        let kk = 0;
-        for (let Qk = 0; Qk < this.size; Qk++) {
-          let mk = !1,
-            Gk = 0;
-          const hk = [0, 0, 0, 0, 0, 0, 0];
-          for (let ck = 0; ck < this.size; ck++) this.modules[Qk][ck] === mk ? (Gk++, 5 === Gk ? kk += 3 : Gk > 5 && kk++) : (this.finderPenaltyAddHistory(Gk, hk), mk || (kk += 40 * this.finderPenaltyCountPatterns(hk)), mk = this.modules[Qk][ck], Gk = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(mk, Gk, hk)
+      loadSound(VV, GV) {
+        const FV = VV[GV];
+        if (FV) return FV;
+        const iV = this.makeSound(VV, GV);
+        for (const fV of null !== (lV = (0, kV.r)(GV)) && void 0 !== lV ? lV : []) {
+          var lV;
+          VV[fV] || this.makeSound(VV, fV)
         }
-        for (let Qk = 0; Qk < this.size; Qk++) {
-          let mk = !1,
-            Gk = 0;
-          const hk = [0, 0, 0, 0, 0, 0, 0];
-          for (let ck = 0; ck < this.size; ck++) this.modules[ck][Qk] === mk ? (Gk++, 5 === Gk ? kk += 3 : Gk > 5 && kk++) : (this.finderPenaltyAddHistory(Gk, hk), mk || (kk += 40 * this.finderPenaltyCountPatterns(hk)), mk = this.modules[ck][Qk], Gk = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(mk, Gk, hk)
-        }
-        for (let Qk = 0; Qk < this.size - 1; Qk++)
-          for (let mk = 0; mk < this.size - 1; mk++) {
-            const Gk = this.modules[Qk][mk];
-            Gk === this.modules[Qk][mk + 1] && Gk === this.modules[Qk + 1][mk] && Gk === this.modules[Qk + 1][mk + 1] && (kk += 3)
-          }
-        let mk = 0;
-        for (const Qk of this.modules) mk = Qk.reduce(((kk, mk) => kk + (mk ? 1 : 0)), mk);
-        const Gk = this.size * this.size;
-        return kk += 10 * (Math.ceil(Math.abs(20 * mk - 10 * Gk) / Gk) - 1), kk
+        return iV
       }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const kk = Math.floor(this.version / 7) + 2,
-            mk = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * kk - 2)),
-            Gk = [6];
-          for (let Qk = this.size - 7; Gk.length < kk; Qk -= mk) Gk.splice(1, 0, Qk);
-          return Gk
-        }
+      makeSound(VV, GV) {
+        (0, LV.e)(GV);
+        const FV = new eV(GV, IV.e.get("soundVolume"));
+        return VV[GV] = FV, FV
       }
-      finderPenaltyCountPatterns(kk) {
-        const mk = kk[1],
-          Gk = mk > 0 && kk[2] === mk && kk[3] === 3 * mk && kk[4] === mk && kk[5] === mk;
-        return (Gk && kk[0] >= 4 * mk && kk[6] >= mk ? 1 : 0) + (Gk && kk[6] >= 4 * mk && kk[0] >= mk ? 1 : 0)
+      freeSoundsAfterGame() {
+        (0, jV.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
-      finderPenaltyTerminateAndCount(kk, mk, Gk) {
-        return kk && (this.finderPenaltyAddHistory(mk, Gk), mk = 0), mk += this.size, this.finderPenaltyAddHistory(mk, Gk), this.finderPenaltyCountPatterns(Gk)
+      freeSounds() {
+        for (const [VV, GV] of Object.entries(this.stereoSounds)) !dV.e.has((0, kV.j)(VV)) && GV.loaded() && (GV.unloadOnceIdle(), delete this.stereoSounds[VV])
       }
-      finderPenaltyAddHistory(kk, mk) {
-        0 === mk[0] && (kk += this.size), mk.pop(), mk.unshift(kk)
-      }
-    }
-
-    function Uk(kk, mk, Gk) {
-      if (mk < 0 || mk > 31 || kk >>> mk !== 0) throw new RangeError("Value out of range");
-      for (let Qk = mk - 1; Qk >= 0; Qk--) Gk.push(kk >>> Qk & 1)
-    }
-
-    function gk(kk, mk) {
-      return 0 !== (kk >>> mk & 1)
-    }
-    class lk {
-      constructor(kk, mk, Gk) {
-        if (this.mode = kk, this.numChars = mk, this.bitData = Gk, mk < 0) throw new RangeError("Invalid argument");
-        this.bitData = Gk.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const pk = [1, 10, 12, 14],
-      qk = [2, 9, 11, 13],
-      Ck = [4, 8, 16, 16];
-
-    function Rk(kk, mk) {
-      return kk[Math.floor((mk + 7) / 17) + 1]
-    }
-
-    function Pk(kk) {
-      const mk = [];
-      for (const Gk of kk) Uk(Gk, 8, mk);
-      return new lk(Ck, kk.length, mk)
-    }
-
-    function Lk(kk) {
-      if (!Ik(kk)) throw new RangeError("String contains non-numeric characters");
-      const mk = [];
-      for (let Gk = 0; Gk < kk.length;) {
-        const Qk = Math.min(kk.length - Gk, 3);
-        Uk(Number.parseInt(kk.substring(Gk, Gk + Qk), 10), 3 * Qk + 1, mk), Gk += Qk
-      }
-      return new lk(pk, kk.length, mk)
-    }
-
-    function ik(kk) {
-      if (!Tk(kk)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const mk = [];
-      let Gk;
-      for (Gk = 0; Gk + 2 <= kk.length; Gk += 2) {
-        let Qk = 45 * Zk.indexOf(kk.charAt(Gk));
-        Qk += Zk.indexOf(kk.charAt(Gk + 1)), Uk(Qk, 11, mk)
-      }
-      return Gk < kk.length && Uk(Zk.indexOf(kk.charAt(Gk)), 6, mk), new lk(qk, kk.length, mk)
-    }
-
-    function Ik(kk) {
-      return Jk.test(kk)
-    }
-
-    function Tk(kk) {
-      return dk.test(kk)
-    }
-
-    function vk(kk, mk) {
-      let Gk = 0;
-      for (const Qk of kk) {
-        const kk = Rk(Qk.mode, mk);
-        if (Qk.numChars >= 1 << kk) return Number.POSITIVE_INFINITY;
-        Gk += 4 + kk + Qk.bitData.length
-      }
-      return Gk
-    }
-
-    function Sk(kk) {
-      kk = encodeURI(kk);
-      const mk = [];
-      for (let Gk = 0; Gk < kk.length; Gk++) "%" !== kk.charAt(Gk) ? mk.push(kk.charCodeAt(Gk)) : (mk.push(Number.parseInt(kk.substring(Gk + 1, Gk + 3), 16)), Gk += 2);
-      return mk
-    }
-
-    function uk(kk) {
-      if (kk < jk || kk > Mk) throw new RangeError("Version number out of range");
-      let mk = (16 * kk + 128) * kk + 64;
-      if (kk >= 2) {
-        const Gk = Math.floor(kk / 7) + 2;
-        mk -= (25 * Gk - 10) * Gk - 55, kk >= 7 && (mk -= 36)
-      }
-      return mk
-    }
-
-    function Dk(kk, mk) {
-      return Math.floor(uk(kk) / 8) - nk[mk[0]][kk] * ek[mk[0]][kk]
-    }
-
-    function ak(kk, mk) {
-      const Gk = mk.map((kk => 0));
-      for (const Qk of kk) {
-        const kk = Qk ^ Gk.shift();
-        Gk.push(0), mk.forEach(((mk, Qk) => Gk[Qk] ^= wk(mk, kk)))
-      }
-      return Gk
-    }
-
-    function wk(kk, mk) {
-      if (kk >>> 8 !== 0 || mk >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Gk = 0;
-      for (let Qk = 7; Qk >= 0; Qk--) Gk = Gk << 1 ^ 285 * (Gk >>> 7), Gk ^= (mk >>> Qk & 1) * kk;
-      return Gk
-    }
-
-    function Ek(kk, mk) {
-      const {
-        ecc: Gk = "L",
-        boostEcc: Jk = !1,
-        minVersion: dk = 1,
-        maxVersion: Zk = 40,
-        maskPattern: nk = -1,
-        border: ek = 1
-      } = mk || {}, gk = "string" === typeof kk ? "" === (lk = kk) ? [] : Ik(lk) ? [Lk(lk)] : Tk(lk) ? [ik(lk)] : [Pk(Sk(lk))] : Array.isArray(kk) ? [Pk(kk)] : void 0;
-      var lk;
-      if (!gk) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof kk);
-      const pk = function(kk, mk) {
-          let Gk, Qk, Hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Jk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            dk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Zk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(jk <= Hk && Hk <= Jk && Jk <= Mk) || dk < -1 || dk > 7) throw new RangeError("Invalid value");
-          for (Gk = Hk;; Gk++) {
-            const hk = 8 * Dk(Gk, mk),
-              ck = vk(kk, Gk);
-            if (ck <= hk) {
-              Qk = ck;
-              break
-            }
-            if (Gk >= Jk) throw new RangeError("Data too long")
-          }
-          for (const jk of [hk, ck, xk]) Zk && Qk <= 8 * Dk(Gk, jk) && (mk = jk);
-          const nk = [];
-          for (const hk of kk) {
-            Uk(hk.mode[0], 4, nk), Uk(hk.numChars, Rk(hk.mode, Gk), nk);
-            for (const kk of hk.getData()) nk.push(kk)
-          }
-          const ek = 8 * Dk(Gk, mk);
-          Uk(0, Math.min(4, ek - nk.length), nk), Uk(0, (8 - nk.length % 8) % 8, nk);
-          for (let hk = 236; nk.length < ek; hk ^= 253) Uk(hk, 8, nk);
-          const gk = Array.from({
-            length: Math.ceil(nk.length / 8)
-          }, (() => 0));
-          return nk.forEach(((kk, mk) => gk[mk >>> 3] |= kk << 7 - (7 & mk))), new Xk(Gk, mk, gk, dk)
-        }(gk, Hk[Gk], dk, Zk, nk, Jk),
-        qk = function(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!mk) return kk;
-          const {
-            size: Gk
-          } = kk, hk = Gk + 2 * mk;
-          kk.size = hk, kk.data.forEach((kk => {
-            for (let Gk = 0; Gk < mk; Gk++) kk.unshift(!1), kk.push(!1)
-          }));
-          for (let Qk = 0; Qk < mk; Qk++) kk.data.unshift(Array.from({
-            length: hk
-          }, (kk => !1))), kk.data.push(Array.from({
-            length: hk
-          }, (kk => !1)));
-          const ck = Qk.Border;
-          kk.types.forEach((kk => {
-            for (let Gk = 0; Gk < mk; Gk++) kk.unshift(ck), kk.push(ck)
-          }));
-          for (let Qk = 0; Qk < mk; Qk++) kk.types.unshift(Array.from({
-            length: hk
-          }, (kk => ck))), kk.types.push(Array.from({
-            length: hk
-          }, (kk => ck)));
-          return kk
-        }({
-          version: pk.version,
-          maskPattern: pk.mask,
-          size: pk.size,
-          data: pk.modules,
-          types: pk.types
-        }, ek);
-      return mk?.invert && (qk.data = qk.data.map((kk => kk.map((kk => !kk))))), mk?.onEncoded?.(qk), qk
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

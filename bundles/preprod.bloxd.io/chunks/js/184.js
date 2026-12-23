@@ -1,684 +1,703 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  43899: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      FeedRowAchievements: () => Tk,
-      FriendsFeedList: () => Ek,
-      default: () => ak
+  10131: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => BV
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(450),
-      Hk = Gk(763),
-      Jk = Gk(4466),
-      dk = Gk(2010),
-      Zk = Gk(1424),
-      jk = Gk(5182),
-      Mk = Gk(1500),
-      nk = Gk(4191),
-      ek = Gk(2948),
-      Xk = Gk(1976),
-      Uk = Gk(1807),
-      gk = Gk(1347),
-      lk = Gk(10086),
-      pk = Gk(3087);
-    var qk = Gk(7550),
-      Ck = Gk(1322);
-    const Rk = 5,
-      Pk = 10,
-      Lk = (0, Jk.e)() ? () => Promise.all([Gk.e(314), Gk.e(313)]).then((() => Gk(55328))) : null;
+    var kV = FV(76),
+      iV = FV(2054),
+      lV = FV(797),
+      fV = FV(2645),
+      KV = FV(1422),
+      yV = FV(7623),
+      IV = FV(1565),
+      dV = FV(1897),
+      XV = FV(1988),
+      MV = FV(2043),
+      LV = FV(1979),
+      jV = FV(7053),
+      RV = FV(1472),
+      eV = FV(1414),
+      gV = FV.n(eV),
+      YV = FV(1664),
+      wV = FV(1649),
+      oV = FV(2941),
+      OV = FV(10137),
+      tV = FV(1444);
+    const qV = {
+        played: "friendsFeed:filterPlayed",
+        achievements: "friendsFeed:filterAchievements",
+        published: "friendsFeed:filterPublished",
+        streakMilestone: "friendsFeed:filterStreakMilestone",
+        streakLost: "friendsFeed:filterStreakLost"
+      },
+      AV = Object.keys(qV);
 
-    function ik(kk, mk) {
-      return "achievements" === kk.ffKind && mk ? kk.ffKeys.filter((kk => null !== mk.getFriendsFeedAchievementTitle(kk))) : []
-    }
-
-    function Ik(kk) {
+    function TV(VV) {
       let {
-        entry: mk,
-        achievements: Gk,
-        listed: Qk
-      } = kk;
-      const hk = Qk ? void 0 : ik(mk, Gk)[0],
-        ck = void 0 !== hk && !0 === (null === Gk || void 0 === Gk ? void 0 : Gk.hasFriendsFeedAchievementIcon(hk)) ? hk : void 0;
-      if (void 0 !== ck && Gk) return (0, Ck.jsx)("span", {
-        className: "PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowAchievement",
-        children: (0, Ck.jsx)(Gk.FriendsFeedAchievementIcon, {
-          achievementKey: ck
-        })
-      });
-      const xk = "played" === mk.ffKind && null !== mk.ffMinutes ? "stopwatch" : lk.g[mk.ffKind];
-      return (0, Ck.jsx)("span", {
-        className: `PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-${mk.ffKind}`,
-        children: (0, Ck.jsx)(Uk.c, {
-          name: xk
-        })
-      })
-    }
-
-    function Tk(kk) {
-      let {
-        entry: mk,
-        achievements: Gk,
-        beyondNamed: hk
-      } = kk;
+        hidden: GV,
+        setHidden: FV
+      } = VV;
       const {
-        t: ck
-      } = (0, Zk.F)(), [xk, Hk] = (0, Qk.useState)(!1), Jk = (0, Qk.useRef)(null), dk = ik(mk, Gk);
-      if ((0, Qk.useEffect)((() => {
-          var kk;
-          xk && (null === (kk = Jk.current) || void 0 === kk || kk.focus())
-        }), [xk]), "achievements" !== mk.ffKind || !Gk || 0 === dk.length) return null;
-      if (1 === dk.length) return (0, Ck.jsx)("div", {
-        className: "PlayerProfileFriendsFeedRowAchievementSingle",
-        children: Gk.getFriendsFeedAchievementDescription(dk[0])
-      });
-      const jk = hk ? dk.slice(1) : dk,
-        Mk = dk.length - jk.length,
-        nk = hk ? 1 / 0 : lk.d,
-        {
-          listed: ek,
-          more: Xk,
-          canOpen: gk
-        } = (0, lk.q)(jk, mk.ffCount - Mk, xk, nk);
-      return (0, Ck.jsxs)("ul", {
-        className: "PlayerProfileFriendsFeedRowAchievements",
-        children: [ek.map(((kk, mk) => {
-          const Qk = xk && mk === nk;
-          return (0, Ck.jsxs)("li", {
-            ref: Qk ? Jk : void 0,
-            tabIndex: Qk ? -1 : void 0,
-            className: "PlayerProfileFriendsFeedRowAchievementItem",
-            children: [Gk.hasFriendsFeedAchievementIcon(kk) ? (0, Ck.jsx)(Gk.FriendsFeedAchievementIcon, {
-              achievementKey: kk
-            }) : (0, Ck.jsx)("span", {
-              className: "PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-achievements",
-              children: (0, Ck.jsx)(Uk.c, {
-                name: lk.g.achievements
-              })
-            }), (0, Ck.jsxs)("span", {
-              className: "PlayerProfileFriendsFeedRowAchievementText",
-              children: [(0, Ck.jsx)("span", {
-                className: "PlayerProfileFriendsFeedRowAchievementTitle",
-                children: Gk.getFriendsFeedAchievementTitle(kk)
-              }), (0, Ck.jsx)("span", {
-                className: "PlayerProfileFriendsFeedRowAchievementDescription",
-                children: Gk.getFriendsFeedAchievementDescription(kk)
-              })]
-            })]
-          }, kk)
-        })), Xk > 0 && (0, Ck.jsx)("li", {
-          className: "PlayerProfileFriendsFeedRowAchievementMore",
-          children: gk ? (0, Ck.jsx)("button", {
-            type: "button",
-            className: "PlayerProfileFriendsFeedRowAchievementMoreButton",
-            onClick: () => {
-              Hk(!0)
-            },
-            children: ck("friendsFeed:andMore", {
-              count: Xk
-            })
-          }) : ck("friendsFeed:andMore", {
-            count: Xk
-          })
-        })]
-      })
-    }
-    const vk = (0, Qk.memo)((function(kk) {
-      let {
-        entry: mk,
-        player: Gk,
-        isYou: hk,
-        names: ck,
-        nowMs: Hk,
-        achievements: Jk,
-        expanded: dk
-      } = kk;
-      const {
-        t: jk,
-        selectedLanguage: Mk
-      } = (0, Zk.F)(), nk = ik(mk, Jk).length, ek = dk && nk >= 2, [Xk, Uk] = (0, Qk.useState)(!1), gk = !ek && nk >= 2, pk = (0, lk.n)(jk, mk, hk, ek ? function(kk) {
-        return {
-          ...kk,
-          achievementTitle: () => null
+        t: iV
+      } = (0, IV.D)(), [lV, fV] = (0, kV.useState)(!1), KV = (0, kV.useRef)(null), yV = (0, kV.useRef)(null), XV = (0, kV.useCallback)((() => {
+        fV(!1)
+      }), []);
+      (0, oV.e)(KV, XV), (0, YV.v)("popup", yV, XV, lV), (0, kV.useEffect)((() => {
+        if (!lV) return;
+        const VV = VV => {
+          "Escape" === VV.key && (VV.stopPropagation(), XV())
+        };
+        return window.addEventListener("keydown", VV, !0), () => {
+          window.removeEventListener("keydown", VV, !0)
         }
-      }(ck) : ck), qk = "homePage:profileTimeAgo", Rk = "streakMilestone" === mk.ffKind || "streakLost" === mk.ffKind ? null : jk(qk, {
-        time: (0, xk.V)((0, Zk.o)(Mk.code, qk), mk.ffAt, Hk)
-      });
-      return (0, Ck.jsxs)("li", {
-        className: "PlayerProfileFriendsFeedRow",
-        children: [(0, Ck.jsx)(Sk, {
-          player: Gk,
-          isYou: hk
-        }), (0, Ck.jsx)(Ik, {
-          entry: mk,
-          achievements: Jk,
-          listed: ek
-        }), (0, Ck.jsx)("span", {
-          className: "PlayerProfileFriendsFeedRowText",
-          children: (0, lk.A)(jk, pk).map(((kk, mk) => {
-            if ("ffText" in kk) return (0, Ck.jsx)("span", {
-              children: kk.ffText
-            }, mk);
-            if ("ffGame" in kk) return (0, Ck.jsx)(Dk, {
-              game: kk.ffGame
-            }, mk);
-            if ("more" === kk.ffSlot) {
-              const kk = jk("friendsFeed:achievementMore", {
-                count: pk.values.count
-              });
-              return gk ? (0, Ck.jsx)("button", {
-                type: "button",
-                className: "PlayerProfileFriendsFeedAchievementMore",
-                "aria-expanded": Xk,
-                onClick: () => {
-                  Uk((kk => !kk))
-                },
-                children: kk
-              }, mk) : (0, Ck.jsx)("span", {
-                children: kk
-              }, mk)
-            }
-            return "player" === kk.ffSlot ? (0, Ck.jsx)(uk, {
-              player: Gk,
-              isYou: hk
-            }, mk) : (0, Ck.jsx)(Dk, {
-              game: pk.game
-            }, mk)
-          }))
-        }), null !== Rk && (0, Ck.jsx)("span", {
-          className: "PlayerProfileFriendsFeedRowTime",
-          children: Rk
-        }), (dk || gk && Xk) && (0, Ck.jsx)(Tk, {
-          entry: mk,
-          achievements: Jk,
-          beyondNamed: !dk
+      }), [lV, XV]);
+      return (0, tV.jsxs)("div", {
+        ref: KV,
+        className: "FriendsFeedFilter",
+        onClick: VV => {
+          VV.target === VV.currentTarget && fV(!lV)
+        },
+        children: [(0, tV.jsxs)(LV.d, {
+          className: "FriendsFeedFilterButton",
+          ariaExpanded: lV,
+          onClick: () => {
+            fV(!lV)
+          },
+          children: [iV("friendsFeed:filter"), (0, tV.jsx)(dV.e, {
+            name: lV ? "caret-up" : "caret-down",
+            className: "FriendsFeedFilterCaret"
+          })]
+        }), lV && (0, tV.jsx)(wV.e, {
+          level: 3,
+          surface: "raised",
+          ref: yV,
+          className: "FriendsFeedFilterMenu",
+          children: AV.map((VV => (0, tV.jsxs)("label", {
+            className: "FriendsFeedFilterEntry",
+            "data-pad-focusable": !0,
+            children: [(0, tV.jsxs)("span", {
+              className: gV()("FriendsFeedFilterTick", !GV.has(VV) && "FriendsFeedFilterTickChecked"),
+              children: [(0, tV.jsx)("input", {
+                type: "checkbox",
+                checked: !GV.has(VV),
+                onChange: () => {
+                  (VV => {
+                    const kV = new Set(GV);
+                    kV.has(VV) ? kV.delete(VV) : kV.add(VV), FV(kV)
+                  })(VV)
+                }
+              }), (0, tV.jsx)(dV.e, {
+                name: "check",
+                className: "FriendsFeedFilterTickMark"
+              })]
+            }), (0, tV.jsx)("span", {
+              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${VV}`,
+              children: (0, tV.jsx)(dV.e, {
+                name: OV.f[VV]
+              })
+            }), (0, tV.jsx)("span", {
+              className: "FriendsFeedFilterName",
+              children: iV(qV[VV])
+            })]
+          }, VV)))
         })]
       })
-    }));
-
-    function Sk(kk) {
-      var mk;
-      let {
-        player: Gk,
-        isYou: Qk
-      } = kk;
-      const hk = (0, Ck.jsx)(nk.c, {
-        cosmetics: null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.ffCosmetics) && void 0 !== mk ? mk : {}
-      });
-      return Qk || !Gk ? (0, Ck.jsx)("span", {
-        className: "PlayerProfileFriendsFeedRowHead",
-        children: hk
-      }) : (0, Ck.jsx)(Xk.LinkPreserveSearch, {
-        className: "PlayerProfileFriendsFeedRowHead",
-        to: (0, Hk.d)({
-          urlId: Gk.ffUrlId,
-          name: Gk.ffName
-        }),
-        tabIndex: -1,
-        "aria-hidden": !0,
-        children: hk
-      })
     }
+    var cV = FV(10151);
+    const pV = new Set,
+      aV = (0, kV.lazy)((() => (0, cV.c)().then((VV => ({
+        default: VV.FriendsFeedList
+      })))));
 
-    function uk(kk) {
-      let {
-        player: mk,
-        isYou: Gk
-      } = kk;
+    function BV() {
       const {
-        t: Qk
-      } = (0, Zk.F)();
-      return Gk || !mk ? (0, Ck.jsx)("span", {
-        className: "PlayerProfileFriendsFeedName",
-        children: Gk ? Qk("friendsFeed:you") : "?"
-      }) : (0, Ck.jsx)(Xk.LinkPreserveSearch, {
-        className: "PlayerProfileFriendsFeedName PlayerProfileFriendsFeedLink",
-        to: (0, Hk.d)({
-          urlId: mk.ffUrlId,
-          name: mk.ffName
+        t: VV
+      } = (0, IV.D)(), GV = (0, MV.useNavigatePreserveSearch)(), FV = (0, iV.o)(), {
+        userContext: eV,
+        isUserContextUpdating: gV
+      } = (0, RV.e)(), {
+        feed: YV,
+        answer: wV,
+        refetch: oV
+      } = (0, cV.e)(eV, gV ? null : cV.d), [OV, qV] = (0, kV.useState)(pV);
+      (0, kV.useEffect)((() => {
+        fV.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), KV.f.close({
+          gameState: "landingPage"
+        })
+      }), [FV.key]);
+      const AV = (0, lV.h)({
+          name: eV.getPlayerName()
         }),
-        children: mk.ffName
-      })
-    }
-
-    function Dk(kk) {
-      let {
-        game: mk
-      } = kk;
-      return mk ? null === mk.path ? (0, Ck.jsx)("span", {
-        className: "PlayerProfileFriendsFeedGame",
-        children: mk.name
-      }) : (0, Ck.jsx)(Xk.LinkPreserveSearch, {
-        className: "PlayerProfileFriendsFeedGame PlayerProfileFriendsFeedLink",
-        to: mk.path,
-        children: mk.name
-      }) : null
-    }
-
-    function ak(kk) {
-      let {
-        feed: mk
-      } = kk;
-      return 0 === mk.entries.length ? null : (0, Ck.jsx)(wk, {
-        feed: mk
-      })
-    }
-
-    function wk(kk) {
-      let {
-        feed: mk
-      } = kk;
-      const {
-        t: Gk
-      } = (0, Zk.F)(), [hk, ck] = (0, Qk.useState)(Rk), xk = (0, Qk.useMemo)((() => (0, lk.x)(mk.entries)), [mk]), Hk = hk >= xk.length;
-      return (0, Ck.jsxs)("section", {
-        className: "PlayerProfileFriendsFeed",
-        children: [(0, Ck.jsx)("h2", {
-          className: "PlayerProfileSectionTitle SmallTextBold",
-          children: Gk(mk.isOwn ? "friendsFeed:title" : "friendsFeed:friendTitle")
-        }), (0, Ck.jsx)(Ek, {
-          feed: mk,
-          entries: xk.slice(0, mk.isOwn ? Rk : hk),
-          expanded: !1
-        }), xk.length > Rk && (mk.isOwn ? (0, Ck.jsx)(Xk.LinkPreserveSearch, {
-          className: "PlayerProfileFriendsFeedSeeAll",
-          to: qk.e,
-          children: Gk("friendsFeed:seeAll")
-        }) : (0, Ck.jsx)(ek.b, {
-          className: "PlayerProfileFriendsFeedMore",
-          onClick: () => {
-            ck((kk => Hk ? Rk : kk + Pk))
-          },
-          children: Gk(Hk ? "homePage:seeLess" : "homePage:seeMore")
-        }))]
-      })
-    }
-
-    function Ek(kk) {
-      let {
-        feed: mk,
-        entries: Gk,
-        expanded: hk
-      } = kk;
-      const {
-        t: xk,
-        selectedLanguage: Hk
-      } = (0, Zk.F)(), Jk = function() {
-        const [kk, mk] = (0, Qk.useState)(null);
-        return (0, Qk.useEffect)((() => {
-          let kk = !1;
-          return null === Lk || void 0 === Lk || Lk().then((Gk => {
-            kk || mk(Gk)
-          })).catch((kk => {
-            console.error("Failed to load achievement titles", kk)
-          })), () => {
-            kk = !0
-          }
-        }), []), kk
-      }(), nk = mk.fetchedAt, ek = (0, Qk.useMemo)((() => ({
-        bloxdGame: kk => function(kk, mk) {
-          const Gk = (0, pk.s)(mk),
-            Qk = (0, pk.c)(kk, Gk);
-          return null === Qk ? null : {
-            name: Qk,
-            path: "classic_worlds" === Gk ? null : (0, dk.w)(Gk)
-          }
-        }(xk, kk),
-        customGamePath: dk.i,
-        achievementTitle: kk => {
-          var mk;
-          return null !== (mk = null === Jk || void 0 === Jk ? void 0 : Jk.getFriendsFeedAchievementTitle(kk)) && void 0 !== mk ? mk : null
-        },
-        formatMinutes: jk.e
-      })), [Hk.code, Jk]), Xk = mk.viewerName.toLowerCase(), Uk = (0, lk.t)(Gk), qk = (0, Zk.o)(Hk.code, "friendsFeed:today"), Rk = (0, gk.t)();
-      return (0, Ck.jsx)(Mk.c, {
-        level: 2,
-        surface: "panel",
-        className: ck()("PlayerProfileFriendsFeedList", {
-          PlayerProfileFriendsFeedListPortrait: Rk
-        }),
-        children: Uk.map((kk => (0, Ck.jsxs)("div", {
-          className: "PlayerProfileFriendsFeedDay",
-          children: [(0, Ck.jsx)("div", {
-            className: "PlayerProfileFriendsFeedDayLabel SmallTextLight",
-            children: (0, lk.k)(xk, qk, kk.dayStart, nk)
-          }), (0, Ck.jsx)("ul", {
-            className: "PlayerProfileFriendsFeedRows",
-            children: kk.entries.map(((kk, Gk) => {
-              const Qk = mk.players[kk.ffPlayer];
-              return (0, Ck.jsx)(vk, {
-                entry: kk,
-                player: Qk,
-                isYou: (null === Qk || void 0 === Qk ? void 0 : Qk.ffName.toLowerCase()) === Xk,
-                names: ek,
-                nowMs: nk,
-                achievements: Jk,
-                expanded: hk
-              }, `${kk.ffKind}|${kk.ffPlayer}|${kk.ffAt}|${Gk}`)
-            }))
+        aV = () => {
+          const VV = (0, MV.getPreviousLocation)();
+          gV ? (0, MV.navigateToHomePage)() : null === VV || VV.startsWith("/play") ? GV(AV) : GV(-1)
+        };
+      (0, jV.e)(aV);
+      const BV = "answered" === wV && (null === YV || 0 === YV.entries.length);
+      return (0, kV.useEffect)((() => {
+        BV && GV(AV, {
+          replace: !0
+        })
+      }), [BV, GV, AV]), (0, tV.jsxs)("div", {
+        className: "FriendsFeedPage",
+        children: [(0, tV.jsx)("div", {
+          className: "FriendsFeedPageBackground",
+          children: (0, tV.jsx)("div", {
+            className: "FriendsFeedPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${yV})`
+            }
+          })
+        }), (0, tV.jsx)("div", {
+          className: "FriendsFeedPageHeader",
+          children: (0, tV.jsx)(LV.c, {
+            onClick: aV,
+            children: VV("general:back")
+          })
+        }), (0, tV.jsxs)("div", {
+          className: "FriendsFeedPageBody",
+          children: [(0, tV.jsxs)("div", {
+            className: "FriendsFeedPageTitleRow",
+            children: [(0, tV.jsx)("h1", {
+              className: "FriendsFeedPageTitle FullyFancyText",
+              children: VV("friendsFeed:title")
+            }), YV && YV.entries.length > 0 && (0, tV.jsx)(TV, {
+              hidden: OV,
+              setHidden: qV
+            })]
+          }), "failed" === wV && (0, tV.jsxs)("div", {
+            className: "FriendsFeedPageMessage",
+            children: [(0, tV.jsx)(dV.e, {
+              name: "face-dizzy"
+            }), (0, tV.jsx)("div", {
+              children: VV("friendsFeed:loadFailed")
+            }), (0, tV.jsx)(LV.d, {
+              onClick: () => {
+                oV()
+              },
+              children: VV("general:tryAgain")
+            })]
+          }), "waiting" === wV && (0, tV.jsx)("div", {
+            className: "FriendsFeedPageMessage",
+            children: (0, tV.jsx)(XV.c, {})
+          }), YV && YV.entries.length > 0 && (0, tV.jsx)(mV, {
+            feed: YV,
+            hiddenKinds: OV
           })]
-        }, kk.dayStart)))
+        })]
+      })
+    }
+
+    function mV(VV) {
+      let {
+        feed: GV,
+        hiddenKinds: FV
+      } = VV;
+      const {
+        t: iV
+      } = (0, IV.D)(), lV = (0, kV.useMemo)((() => (0, OV.u)(GV.entries)), [GV]), fV = (0, kV.useMemo)((() => lV.filter((VV => !FV.has(VV.ffKind)))), [lV, FV]);
+      return 0 === fV.length ? (0, tV.jsx)("div", {
+        className: "FriendsFeedPageFilteredEmpty",
+        children: iV("friendsFeed:filteredEmpty")
+      }) : (0, tV.jsx)(kV.Suspense, {
+        fallback: (0, tV.jsx)(XV.c, {}),
+        children: (0, tV.jsx)(aV, {
+          feed: GV,
+          entries: fV,
+          expanded: !0
+        })
       })
     }
   },
-  10086: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Mk,
-      d: () => xk,
-      g: () => ck,
-      k: () => qk,
-      n: () => Jk,
-      q: () => Hk,
-      t: () => pk,
-      x: () => lk
+  10137: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => fV,
+      f: () => lV,
+      j: () => oV,
+      n: () => yV,
+      p: () => KV,
+      r: () => wV,
+      u: () => YV,
+      y: () => MV
     });
-    var Qk = Gk(10092),
-      hk = Gk(450);
-    const ck = {
+    var kV = FV(10145),
+      iV = FV(169);
+    const lV = {
         published: "hammer",
         achievements: "trophy",
         played: "gamepad",
         streakMilestone: "fire",
         streakLost: "heart-crack"
       },
-      xk = 3;
+      fV = 3;
 
-    function Hk(kk, mk, Gk, Qk) {
-      const hk = Gk ? kk : kk.slice(0, Qk);
+    function KV(VV, GV, FV, kV) {
+      const iV = FV ? VV : VV.slice(0, kV);
       return {
-        listed: hk,
-        more: Math.max(0, mk - hk.length),
-        canOpen: hk.length < kk.length
+        listed: iV,
+        more: Math.max(0, GV - iV.length),
+        canOpen: iV.length < VV.length
       }
     }
 
-    function Jk(kk, mk, Gk, Qk) {
-      switch (mk.ffKind) {
+    function yV(VV, GV, FV, kV) {
+      switch (GV.ffKind) {
         case "published": {
-          const kk = Qk.customGamePath({
-            schematicId: mk.ffSchematicId,
-            urlId: mk.ffGameUrlId,
-            name: mk.ffGameName
+          const VV = kV.customGamePath({
+            schematicId: GV.ffSchematicId,
+            urlId: GV.ffGameUrlId,
+            name: GV.ffGameName
           });
           return {
             key: "friendsFeed:published",
             values: {},
             game: {
-              name: mk.ffGameName,
-              path: kk
+              name: GV.ffGameName,
+              path: VV
             }
           }
         }
         case "achievements": {
-          const kk = mk.ffKeys.map(Qk.achievementTitle).find((kk => null !== kk));
-          if (kk) {
-            const Gk = mk.ffCount - 1;
-            return Gk > 0 ? {
+          const VV = GV.ffKeys.map(kV.achievementTitle).find((VV => null !== VV));
+          if (VV) {
+            const FV = GV.ffCount - 1;
+            return FV > 0 ? {
               key: "friendsFeed:achievementAndMore",
               values: {
-                achievement: kk,
-                count: Gk
+                achievement: VV,
+                count: FV
               },
               game: null
             } : {
               key: "friendsFeed:achievement",
               values: {
-                achievement: kk
+                achievement: VV
               },
               game: null
             }
           }
-          return 1 === mk.ffCount ? {
+          return 1 === GV.ffCount ? {
             key: "friendsFeed:achievementsOne",
             values: {},
             game: null
           } : {
             key: "friendsFeed:achievementsMany",
             values: {
-              count: mk.ffCount
+              count: GV.ffCount
             },
             game: null
           }
         }
         case "played": {
-          var hk;
-          const Gk = function(kk) {
-            const mk = [];
-            for (const Gk of kk) {
-              const kk = null === Gk.game.path ? mk.find((kk => null === kk.game.path && kk.game.name === Gk.game.name)) : void 0;
-              kk ? kk.minutes = null === kk.minutes || null === Gk.minutes ? null : kk.minutes + Gk.minutes : mk.push({
-                ...Gk
+          var iV;
+          const FV = function(VV) {
+            const GV = [];
+            for (const FV of VV) {
+              const VV = null === FV.game.path ? GV.find((VV => null === VV.game.path && VV.game.name === FV.game.name)) : void 0;
+              VV ? VV.minutes = null === VV.minutes || null === FV.minutes ? null : VV.minutes + FV.minutes : GV.push({
+                ...FV
               })
             }
-            return mk.sort(((kk, mk) => {
-              var Gk, Qk;
-              return (null !== (Gk = mk.minutes) && void 0 !== Gk ? Gk : -1) - (null !== (Qk = kk.minutes) && void 0 !== Qk ? Qk : -1)
+            return GV.sort(((VV, GV) => {
+              var FV, kV;
+              return (null !== (FV = GV.minutes) && void 0 !== FV ? FV : -1) - (null !== (kV = VV.minutes) && void 0 !== kV ? kV : -1)
             }))
-          }((null !== (hk = mk.ffPlays) && void 0 !== hk ? hk : [mk]).map((mk => ({
-            game: dk(kk, mk, Qk),
-            minutes: mk.ffMinutes
+          }((null !== (iV = GV.ffPlays) && void 0 !== iV ? iV : [GV]).map((GV => ({
+            game: IV(VV, GV, kV),
+            minutes: GV.ffMinutes
           }))));
-          if (Gk.length >= 2) {
-            const kk = Gk.map((kk => {
+          if (FV.length >= 2) {
+            const VV = FV.map((VV => {
               let {
-                game: mk,
-                minutes: Gk
-              } = kk;
+                game: GV,
+                minutes: FV
+              } = VV;
               return {
-                game: mk,
-                time: null === Gk ? null : Qk.formatMinutes(Gk)
+                game: GV,
+                time: null === FV ? null : kV.formatMinutes(FV)
               }
             }));
             return {
               key: "friendsFeed:playedGames",
               values: {},
               game: null,
-              games: kk
+              games: VV
             }
           }
           const {
-            game: ck,
-            minutes: xk
-          } = Gk[0];
-          return null === xk ? {
+            game: lV,
+            minutes: fV
+          } = FV[0];
+          return null === fV ? {
             key: "friendsFeed:played",
             values: {},
-            game: ck
+            game: lV
           } : {
             key: "friendsFeed:playedFor",
             values: {
-              time: Qk.formatMinutes(xk)
+              time: kV.formatMinutes(fV)
             },
-            game: ck
+            game: lV
           }
         }
         case "streakMilestone":
           return {
             key: "friendsFeed:streakMilestone", values: {
-              count: mk.ffDays
+              count: GV.ffDays
             }, game: null
           };
         case "streakLost":
           return {
-            key: Gk ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: mk.ffDays
+            key: FV ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: GV.ffDays
             }, game: null
           }
       }
     }
 
-    function dk(kk, mk, Gk) {
-      const Qk = mk.ffPlayed;
-      var hk;
-      return "ffGame" in Qk ? null !== (hk = Gk.bloxdGame(Qk.ffGame)) && void 0 !== hk ? hk : {
-        name: kk("friendsFeed:aGame"),
+    function IV(VV, GV, FV) {
+      const kV = GV.ffPlayed;
+      var iV;
+      return "ffGame" in kV ? null !== (iV = FV.bloxdGame(kV.ffGame)) && void 0 !== iV ? iV : {
+        name: VV("friendsFeed:aGame"),
         path: null
-      } : null === Qk.ffGameName || null === Qk.ffSchematicId ? {
-        name: kk("friendsFeed:aWorld"),
+      } : null === kV.ffGameName || null === kV.ffSchematicId ? {
+        name: VV("friendsFeed:aWorld"),
         path: null
       } : {
-        name: Qk.ffGameName,
-        path: Gk.customGamePath({
-          schematicId: Qk.ffSchematicId,
-          urlId: Qk.ffGameUrlId,
-          name: Qk.ffGameName
+        name: kV.ffGameName,
+        path: FV.customGamePath({
+          schematicId: kV.ffSchematicId,
+          urlId: kV.ffGameUrlId,
+          name: kV.ffGameName
         })
       }
     }
-    const Zk = "\0";
+    const dV = "\0";
 
-    function jk(kk) {
-      return kk.split(Zk).map(((kk, mk) => mk % 2 === 1 ? {
-        ffSlotName: kk
+    function XV(VV) {
+      return VV.split(dV).map(((VV, GV) => GV % 2 === 1 ? {
+        ffSlotName: VV
       } : {
-        ffText: kk
+        ffText: VV
       }))
     }
 
-    function Mk(kk, mk) {
-      return jk(kk(mk.key, {
-        ...mk.values,
-        player: `${Zk}player${Zk}`,
-        game: `${Zk}game${Zk}`,
-        games: `${Zk}games${Zk}`,
-        more: `${Zk}more${Zk}`
-      })).flatMap((Gk => {
-        return "ffText" in Gk ? [Gk] : "games" === Gk.ffSlotName ? function(kk, mk) {
-          return mk.flatMap(((mk, Gk) => {
-            const Qk = 0 === Gk ? [] : [{
-              ffText: kk("friendsFeed:listSeparator")
+    function MV(VV, GV) {
+      return XV(VV(GV.key, {
+        ...GV.values,
+        player: `${dV}player${dV}`,
+        game: `${dV}game${dV}`,
+        games: `${dV}games${dV}`,
+        more: `${dV}more${dV}`
+      })).flatMap((FV => {
+        return "ffText" in FV ? [FV] : "games" === FV.ffSlotName ? function(VV, GV) {
+          return GV.flatMap(((GV, FV) => {
+            const kV = 0 === FV ? [] : [{
+              ffText: VV("friendsFeed:listSeparator")
             }];
-            if (null === mk.time) return [...Qk, {
-              ffGame: mk.game
+            if (null === GV.time) return [...kV, {
+              ffGame: GV.game
             }];
-            const hk = jk(kk("friendsFeed:gameFor", {
-              game: `${Zk}game${Zk}`,
-              time: mk.time
-            })).map((kk => "ffText" in kk ? kk : {
-              ffGame: mk.game
+            const iV = XV(VV("friendsFeed:gameFor", {
+              game: `${dV}game${dV}`,
+              time: GV.time
+            })).map((VV => "ffText" in VV ? VV : {
+              ffGame: GV.game
             }));
-            return [...Qk, ...hk]
+            return [...kV, ...iV]
           }))
-        }(kk, null !== (Qk = mk.games) && void 0 !== Qk ? Qk : []) : [{
-          ffSlot: Gk.ffSlotName
+        }(VV, null !== (kV = GV.games) && void 0 !== kV ? kV : []) : [{
+          ffSlot: FV.ffSlotName
         }];
-        var Qk
-      })).filter((kk => !("ffText" in kk) || "" !== kk.ffText))
+        var kV
+      })).filter((VV => !("ffText" in VV) || "" !== VV.ffText))
     }
 
-    function nk(kk) {
-      const mk = new Date(kk);
-      return mk.setHours(0, 0, 0, 0), mk.getTime()
+    function LV(VV) {
+      const GV = new Date(VV);
+      return GV.setHours(0, 0, 0, 0), GV.getTime()
     }
 
-    function ek(kk) {
-      const mk = kk.ffPlayed;
-      return "ffGame" in mk || null !== mk.ffSchematicId ? "ffGame" in mk ? `g${mk.ffGame}` : `c${mk.ffSchematicId}` : null
+    function jV(VV) {
+      const GV = VV.ffPlayed;
+      return "ffGame" in GV || null !== GV.ffSchematicId ? "ffGame" in GV ? `g${GV.ffGame}` : `c${GV.ffSchematicId}` : null
     }
 
-    function Xk(kk) {
-      switch (kk.ffKind) {
+    function RV(VV) {
+      switch (VV.ffKind) {
         case "played":
-          return `${kk.ffPlayer}|played|${nk(kk.ffAt)}`;
+          return `${VV.ffPlayer}|played|${LV(VV.ffAt)}`;
         case "achievements":
-          return `${kk.ffPlayer}|achievements|${nk(kk.ffAt)}`;
+          return `${VV.ffPlayer}|achievements|${LV(VV.ffAt)}`;
         default:
           return null
       }
     }
 
-    function Uk(kk, mk) {
-      var Gk, Qk;
-      return (null !== (Gk = mk.ffMinutes) && void 0 !== Gk ? Gk : -1) - (null !== (Qk = kk.ffMinutes) && void 0 !== Qk ? Qk : -1) || mk.ffAt - kk.ffAt
+    function eV(VV, GV) {
+      var FV, kV;
+      return (null !== (FV = GV.ffMinutes) && void 0 !== FV ? FV : -1) - (null !== (kV = VV.ffMinutes) && void 0 !== kV ? kV : -1) || GV.ffAt - VV.ffAt
     }
 
-    function gk(kk, mk) {
-      if ("played" === kk.ffKind && "played" === mk.ffKind) {
+    function gV(VV, GV) {
+      if ("played" === VV.ffKind && "played" === GV.ffKind) {
         const {
-          ffPlays: Gk,
-          ...Qk
-        } = kk, hk = function(kk, mk) {
-          const Gk = ek(mk),
-            Qk = null === Gk ? -1 : kk.findIndex((kk => ek(kk) === Gk));
-          if (-1 === Qk) return [...kk, mk];
-          const hk = kk[Qk],
-            ck = null === hk.ffMinutes || null === mk.ffMinutes ? null : hk.ffMinutes + mk.ffMinutes;
-          return kk.map(((kk, Gk) => Gk === Qk ? {
-            ...hk,
-            ffAt: Math.max(hk.ffAt, mk.ffAt),
-            ffMinutes: ck
-          } : kk))
-        }(null !== Gk && void 0 !== Gk ? Gk : [Qk], mk), ck = Math.max(kk.ffAt, mk.ffAt);
-        if (1 === hk.length) return {
-          ...hk[0],
-          ffAt: ck
+          ffPlays: FV,
+          ...kV
+        } = VV, iV = function(VV, GV) {
+          const FV = jV(GV),
+            kV = null === FV ? -1 : VV.findIndex((VV => jV(VV) === FV));
+          if (-1 === kV) return [...VV, GV];
+          const iV = VV[kV],
+            lV = null === iV.ffMinutes || null === GV.ffMinutes ? null : iV.ffMinutes + GV.ffMinutes;
+          return VV.map(((VV, FV) => FV === kV ? {
+            ...iV,
+            ffAt: Math.max(iV.ffAt, GV.ffAt),
+            ffMinutes: lV
+          } : VV))
+        }(null !== FV && void 0 !== FV ? FV : [kV], GV), lV = Math.max(VV.ffAt, GV.ffAt);
+        if (1 === iV.length) return {
+          ...iV[0],
+          ffAt: lV
         };
-        const xk = [...hk].sort(Uk);
+        const fV = [...iV].sort(eV);
         return {
-          ...xk[0],
-          ffAt: ck,
-          ffPlays: xk
+          ...fV[0],
+          ffAt: lV,
+          ffPlays: fV
         }
       }
-      if ("achievements" === kk.ffKind && "achievements" === mk.ffKind) {
-        const Gk = Array.from(new Set([...kk.ffKeys, ...mk.ffKeys])).slice(0, Qk.b);
+      if ("achievements" === VV.ffKind && "achievements" === GV.ffKind) {
+        const FV = Array.from(new Set([...VV.ffKeys, ...GV.ffKeys])).slice(0, kV.e);
         return {
-          ...kk,
-          ffAt: Math.max(kk.ffAt, mk.ffAt),
-          ffKeys: Gk,
-          ffCount: kk.ffCount + mk.ffCount
+          ...VV,
+          ffAt: Math.max(VV.ffAt, GV.ffAt),
+          ffKeys: FV,
+          ffCount: VV.ffCount + GV.ffCount
         }
       }
-      return kk
+      return VV
     }
 
-    function lk(kk) {
-      const mk = [],
-        Gk = new Map;
-      for (const Qk of function(kk) {
-          return kk.map((kk => {
-            if ("streakMilestone" !== kk.ffKind && "streakLost" !== kk.ffKind || kk.ffAt % hk.h !== hk.h - 1) return kk;
-            const mk = new Date(kk.ffAt),
-              Gk = new Date(mk.getUTCFullYear(), mk.getUTCMonth(), mk.getUTCDate(), 12).getTime();
+    function YV(VV) {
+      const GV = [],
+        FV = new Map;
+      for (const kV of function(VV) {
+          return VV.map((VV => {
+            if ("streakMilestone" !== VV.ffKind && "streakLost" !== VV.ffKind || VV.ffAt % iV.f !== iV.f - 1) return VV;
+            const GV = new Date(VV.ffAt),
+              FV = new Date(GV.getUTCFullYear(), GV.getUTCMonth(), GV.getUTCDate(), 12).getTime();
             return {
-              ...kk,
-              ffAt: Math.min(kk.ffAt, Gk)
+              ...VV,
+              ffAt: Math.min(VV.ffAt, FV)
             }
-          })).sort(((kk, mk) => mk.ffAt - kk.ffAt))
-        }(kk)) {
-        const kk = Xk(Qk),
-          hk = null === kk ? void 0 : Gk.get(kk);
-        void 0 === hk ? (null !== kk && Gk.set(kk, mk.length), mk.push(Qk)) : mk[hk] = gk(mk[hk], Qk)
+          })).sort(((VV, GV) => GV.ffAt - VV.ffAt))
+        }(VV)) {
+        const VV = RV(kV),
+          iV = null === VV ? void 0 : FV.get(VV);
+        void 0 === iV ? (null !== VV && FV.set(VV, GV.length), GV.push(kV)) : GV[iV] = gV(GV[iV], kV)
       }
-      return mk
+      return GV
     }
 
-    function pk(kk) {
-      const mk = [];
-      for (const Gk of kk) {
-        const kk = nk(Gk.ffAt),
-          Qk = mk[mk.length - 1];
-        (null === Qk || void 0 === Qk ? void 0 : Qk.dayStart) === kk ? Qk.entries.push(Gk) : mk.push({
-          dayStart: kk,
-          entries: [Gk]
+    function wV(VV) {
+      const GV = [];
+      for (const FV of VV) {
+        const VV = LV(FV.ffAt),
+          kV = GV[GV.length - 1];
+        (null === kV || void 0 === kV ? void 0 : kV.dayStart) === VV ? kV.entries.push(FV) : GV.push({
+          dayStart: VV,
+          entries: [FV]
         })
       }
-      return mk
+      return GV
     }
 
-    function qk(kk, mk, Gk, Qk) {
-      const hk = nk(Qk);
-      if (Gk >= hk) return kk("friendsFeed:today");
-      const ck = new Date(hk);
-      return ck.setDate(ck.getDate() - 1), Gk >= ck.getTime() ? kk("friendsFeed:yesterday") : new Date(Gk).toLocaleDateString(mk, {
+    function oV(VV, GV, FV, kV) {
+      const iV = LV(kV);
+      if (FV >= iV) return VV("friendsFeed:today");
+      const lV = new Date(iV);
+      return lV.setDate(lV.getDate() - 1), FV >= lV.getTime() ? VV("friendsFeed:yesterday") : new Date(FV).toLocaleDateString(GV, {
         weekday: "short",
         month: "short",
         day: "numeric"
       })
     }
+  },
+  10151: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      d: () => KV,
+      e: () => IV
+    });
+    var kV = FV(76),
+      iV = FV(2019),
+      lV = FV(10158);
+
+    function fV() {
+      return FV.e(185).then((() => FV(43859)))
+    }
+    const KV = "own";
+
+    function yV(VV, GV, FV) {
+      return iV.e.setFriendsFeedPrivacy(VV, GV, FV)
+    }
+
+    function IV(VV, GV) {
+      var FV;
+      const [IV, dV] = (0, kV.useState)(null), [XV, MV] = (0, kV.useState)(null), LV = (0, kV.useRef)({
+        userContext: VV,
+        target: GV
+      });
+      LV.current = {
+        userContext: VV,
+        target: GV
+      };
+      const jV = (0, kV.useRef)(0),
+        RV = (0, kV.useCallback)(((VV, GV) => {
+          const FV = () => LV.current.userContext === VV && LV.current.target === GV;
+          if (!FV()) return Promise.resolve(!1);
+          const kV = ++jV.current;
+          return MV(null), iV.e.getFriendsFeed(VV, GV === KV ? null : GV).then((iV => {
+            if (kV !== jV.current || !FV()) return !1;
+            const lV = null === iV.ffEntries ? null : {
+              entries: iV.ffEntries,
+              players: iV.ffPlayers,
+              isOwn: GV === KV,
+              viewerName: VV.getPlayerName(),
+              fetchedAt: Date.now()
+            };
+            return dV({
+              userContext: VV,
+              target: GV,
+              feed: lV,
+              privacy: iV.ffPrivacy
+            }), MV(null), !0
+          }), (iV => (console.error("Failed to get the friends feed", iV), kV === jV.current && FV() && MV({
+            userContext: VV,
+            target: GV
+          }), !1)))
+        }), []),
+        eV = (0, kV.useCallback)((() => {
+          jV.current++
+        }), []),
+        gV = (0, kV.useCallback)((() => null === GV ? Promise.resolve(!1) : RV(VV, GV)), [VV, GV, RV]),
+        {
+          picks: YV,
+          setPick: wV
+        } = (0, lV.c)(VV, GV, yV, gV, "Failed to set friends feed privacy");
+      (0, kV.useEffect)((() => {
+        if (null !== GV) return fV(), RV(VV, GV), eV
+      }), [VV, GV, RV, eV]);
+      const oV = (null === IV || void 0 === IV ? void 0 : IV.target) === GV && IV.userContext === VV ? IV : null,
+        OV = (0, kV.useMemo)((() => null !== oV && void 0 !== oV && oV.privacy ? {
+          ...oV.privacy,
+          ...YV
+        } : null), [oV, YV]);
+      let tV = "waiting";
+      return oV ? tV = "answered" : (null === XV || void 0 === XV ? void 0 : XV.target) === GV && XV.userContext === VV && (tV = "failed"), {
+        feed: null !== (FV = null === oV || void 0 === oV ? void 0 : oV.feed) && void 0 !== FV ? FV : null,
+        privacy: OV,
+        answer: tV,
+        setPrivacy: wV,
+        refetch: gV
+      }
+    }
+  },
+  10158: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV
+    });
+    var kV = FV(76),
+      iV = FV(1863);
+
+    function lV(VV, GV, FV) {
+      const kV = {
+        ...VV
+      };
+      return kV[GV] = FV, kV
+    }
+
+    function fV(VV, GV, FV, fV, KV) {
+      const [yV, IV] = (0, kV.useState)(null), [dV, XV] = (0, kV.useState)(GV);
+      dV !== GV && (XV(GV), IV(null));
+      const MV = (0, kV.useRef)({}),
+        LV = (0, kV.useRef)(0),
+        jV = (0, kV.useRef)(null),
+        RV = (0, kV.useRef)({}),
+        eV = (0, kV.useRef)(!0);
+      (0, kV.useEffect)((() => (eV.current = !0, () => {
+        eV.current = !1
+      })), []);
+      const gV = (0, kV.useCallback)(((VV, GV, FV) => {
+          IV((kV => {
+            const iV = (null === kV || void 0 === kV ? void 0 : kV.userContext) === VV ? kV.bySection : {};
+            return {
+              userContext: VV,
+              bySection: lV(iV, GV, FV)
+            }
+          }))
+        }), []),
+        YV = (0, kV.useCallback)(((GV, kV) => {
+          var yV;
+          const IV = ++LV.current;
+          MV.current[GV] = IV, gV(VV, GV, kV);
+          const dV = () => MV.current[GV] === IV;
+          RV.current[GV] = (null !== (yV = RV.current[GV]) && void 0 !== yV ? yV : Promise.resolve()).then((() => FV(VV, GV, kV))).then((() => {
+            var FV;
+            const iV = (null === (FV = jV.current) || void 0 === FV ? void 0 : FV.userContext) === VV ? jV.current.bySection : {};
+            jV.current = {
+              userContext: VV,
+              bySection: lV(iV, GV, kV)
+            }, dV() && fV(GV)
+          }), (FV => {
+            if (console.error(KV, GV, FV), dV()) {
+              if (eV.current) {
+                gV(VV, GV, (() => {
+                  var FV;
+                  return (null === (FV = jV.current) || void 0 === FV ? void 0 : FV.userContext) === VV ? jV.current.bySection[GV] : void 0
+                })());
+                const kV = null === FV || void 0 === FV ? void 0 : FV.errorMessageForUser;
+                iV.NotificationProvider.showAlertPopup({
+                  title: null !== kV && void 0 !== kV ? kV : "general:error",
+                  confirmText: "general:ok"
+                })
+              }
+              fV(GV).then((FV => {
+                FV && eV.current && dV() && gV(VV, GV, void 0)
+              }))
+            }
+          }))
+        }), [VV, FV, fV, KV, gV]);
+      return {
+        picks: (0, kV.useMemo)((() => {
+          const GV = {},
+            FV = (null === yV || void 0 === yV ? void 0 : yV.userContext) === VV ? yV.bySection : {};
+          for (const VV of Object.keys(FV)) {
+            const kV = FV[VV];
+            void 0 !== kV && (GV[VV] = kV)
+          }
+          return GV
+        }), [yV, VV]),
+        setPick: YV
+      }
+    }
+  },
+  10145: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV,
+      i: () => iV,
+      m: () => lV
+    });
+    const kV = 50,
+      iV = ["gameAndTime", "gameOnly", "hidden"],
+      lV = ["shown", "hidden"]
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

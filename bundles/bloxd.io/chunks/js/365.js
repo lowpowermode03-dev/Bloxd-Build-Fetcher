@@ -1,46 +1,41 @@
 export const id = 365;
 export const ids = [365];
 export const modules = {
-  55046: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      handleLobbyPromoMessage: () => uI
+  54802: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      openSeasonPassRewardsCreditedPopup: () => fV
     });
-    var AI = eI(1698),
-      XI = eI(42521),
-      aI = eI(2532),
-      KI = eI(1665);
-    const SI = 6e5;
+    var kV = FV(1863),
+      iV = FV(1870),
+      lV = FV(1444);
 
-    function fI(II) {
-      null !== (0, XI.o)(II) && (0, KI.u)(AI.G, {
-        maxAgeMs: SI
-      }).catch((() => null)).then((II => {
-        null !== II && aI.gameBridge.send("setLobbyPromoShown", II)
-      }))
-    }
-    let GI = !1;
-
-    function uI(II, LI) {
-      II === XI.g ? fI(LI) : II === XI.j ? function(II) {
-        const LI = (0, XI.o)(II);
-        null !== LI && (GI = !0, eI.e(262).then((() => eI(66189))).then((II => {
-          let {
-            openLobbyPromoPopup: eI
-          } = II;
-          eI(LI.pack)
-        })).catch((II => {
-          console.error("Lobby promo popup failed to load", II)
-        })))
-      }(LI) : II === XI.c && GI && eI.e(262).then((() => eI(66189))).then((II => {
-        let {
-          closeLobbyPromoPopup: LI
-        } = II;
-        LI()
-      })).catch((II => {
-        console.error("Lobby promo popup failed to load", II)
-      }))
+    function fV(VV) {
+      kV.NotificationProvider.showCustomPopup({
+        body: GV => (0, lV.jsx)(iV.k, {
+          className: "SeasonPassRewardsCreditedPopup",
+          title: "seasonPass:rewardsCreditedTitle",
+          subtitle: "seasonPass:rewardsCreditedText",
+          confirm: {
+            text: "general:ok",
+            onClick: GV
+          },
+          children: (0, lV.jsx)("ul", {
+            className: "SeasonPassRewardsCreditedList",
+            children: VV.map((VV => {
+              let {
+                name: GV,
+                amount: FV
+              } = VV;
+              return (0, lV.jsx)("li", {
+                children: `+${FV.toLocaleString()} ${GV}`
+              }, GV)
+            }))
+          })
+        }),
+        unlockPointerKey: "seasonPassRewardsCredited"
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

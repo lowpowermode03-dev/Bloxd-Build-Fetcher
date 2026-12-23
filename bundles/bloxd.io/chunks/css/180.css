@@ -1,99 +1,515 @@
-@keyframes rainbowShimmer {
-  0% {
-    transform: translateX(0)
-  }
+.PlayerProfile .PlayerProfileContent {
+  align-items: center;
+  display: flex;
+  gap: 2rem;
+  justify-content: center
+}
 
-  to {
-    transform: translateX(88.88889%)
+.PlayerProfile .PlayerProfileLeft {
+  align-items: center;
+  display: flex;
+  flex-direction: column
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileName {
+  font-size: 2rem;
+  text-align: center;
+  word-break: break-word
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
+  align-items: center;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 2rem;
+  gap: .4em;
+  justify-content: center;
+  max-width: 100%;
+  padding: .1em .3em;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
-@keyframes rainbowShimmerPosition {
-  to {
-    background-position: -200% 0
+.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName .PlayerProfileOwnNamePen {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: .55em
+}
+
+@media(hover:hover) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover {
+    background-color: rgba(57, 73, 128, .4)
+  }
+
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover .PlayerProfileOwnNamePen {
+    color: #ffb914
   }
 }
 
-@keyframes fadeIn {
-  0% {
-    opacity: 0
+.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused {
+  background-color: rgba(57, 73, 128, .4)
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused .PlayerProfileOwnNamePen {
+  color: #ffb914
+}
+
+@media(hover:none) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active {
+    background-color: rgba(57, 73, 128, .4)
   }
 
-  to {
-    opacity: 1
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active .PlayerProfileOwnNamePen {
+    color: #ffb914
   }
 }
 
-@keyframes fadeInScaleUp {
-  0% {
-    opacity: 0;
-    transform: scale(.6)
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
 
-  50% {
-    opacity: 1;
-    transform: scale(1.1)
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor {
+  align-items: stretch;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  max-width: 44rem;
+  min-width: min(100%, 20rem);
+  width: 100%
+}
 
-  to {
-    opacity: 1;
-    transform: scale(1)
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterAccNameInputRow {
+  display: flex;
+  flex: 1000 1 18rem;
+  min-width: 0
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper input {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseRandomNameButton {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 2rem;
+  justify-content: center
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
+  background-color: #394980;
+  box-sizing: border-box;
+  flex-grow: 1;
+  font-size: 2rem;
+  min-width: 0;
+  padding: .5rem
+}
+
+@media(orientation:portrait)and (max-width:450px) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
+    font-size: 1.5rem
   }
 }
 
-@keyframes fadeInScaleUpNoOversize {
-  0% {
-    opacity: 0;
-    transform: scale(.8)
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName.NoInput {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .15);
+  display: flex;
+  justify-content: center
+}
 
-  to {
-    opacity: 1;
-    transform: scale(1)
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName::placeholder {
+  color: #d2d2d2;
+  opacity: 1
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
+  align-items: center;
+  display: flex;
+  flex: 1 0 10rem;
+  font-size: 1.5rem;
+  justify-content: center
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .ChooseAccNameError {
+  color: #f39898;
+  font-size: 1rem;
+  padding: .5rem;
+  text-shadow: 1px 1px 3px #000
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper {
+  gap: .5rem
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterAccNameInputRow {
+  flex-basis: auto
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
+  font-size: 1.5rem;
+  width: calc(14.5em + 1.4rem)
+}
+
+@media(pointer:coarse) {
+
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton,
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseRandomNameButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
-@keyframes shake {
-  0% {
-    rotate: 3deg
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
+  flex-basis: auto
+}
 
-  5% {
-    rotate: -2deg
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .ChooseAccNameError {
+  contain: inline-size;
+  text-align: center
+}
 
-  10% {
-    rotate: 2deg
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
+  align-self: center
+}
 
-  15% {
-    rotate: -3deg
-  }
-
-  20% {
-    rotate: 0deg
+@media(pointer:coarse) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
-@keyframes loadingShimmer {
-  0% {
-    transform: translateX(-66.6666666667%)
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
+  aspect-ratio: 2/3;
+  flex-grow: 1;
+  font-size: 3rem;
+  height: 35rem;
+  overflow: hidden;
+  position: relative
+}
 
-  to {
-    transform: none
+@media(orientation:portrait)and (max-width:600px) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
+    height: 31.5rem
   }
 }
 
-@keyframes topRightStackIn {
-  0% {
-    opacity: 0;
-    transform: translateX(1.5rem)
-  }
+.PlayerProfile .PlayerProfileLeft .PlayerProfileModel:empty {
+  display: none
+}
 
-  to {
-    opacity: 1;
-    transform: translateX(0)
+.PlayerProfile .PlayerProfileLeft .PlayerProfileModel .CharCustomisationPreview {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
+  align-items: center;
+  display: flex;
+  font-size: 1.25rem;
+  gap: .5rem;
+  justify-content: center;
+  margin-top: .75rem
+}
+
+@media(pointer:coarse) {
+  .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerProfile .PlayerProfileRight {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-width: 0
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat {
+  align-items: center;
+  display: flex;
+  gap: .75rem;
+  padding: .75rem 1rem;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--indigo {
+  --boxBackground: #463bd9
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--teal {
+  --boxBackground: #0ec28c
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--pink {
+  --boxBackground: #c26e92
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--orange {
+  --boxBackground: #cc7522
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatIcon {
+  color: #ffb914;
+  flex-shrink: 0;
+  font-size: 1.25rem
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText .PlayerProfileStatLabel {
+  font-size: .8rem;
+  opacity: .8
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText .PlayerProfileStatValue {
+  font-size: 1.1rem;
+  font-weight: 700;
+  word-break: break-word
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileSectionTitle {
+  font-size: 1.25rem;
+  margin: 0
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileGames {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileGames .PlayerProfileNoGames {
+  opacity: .7
+}
+
+.PlayerProfile .PlayerProfileRight .PlayerProfileGames .PlayerProfileGamesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  max-height: 20rem;
+  overflow-y: auto
+}
+
+.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileContentTopAligned {
+  align-items: flex-start
+}
+
+.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft:has(.PlayerProfileNameEditor) {
+  flex-shrink: 0;
+  max-width: max(60%, 23.5rem)
+}
+
+.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
+  overflow: visible
+}
+
+.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide .CharCustomisationPreview {
+  clip-path: inset(0 0 0 2rem);
+  height: auto;
+  inset: 0 -2rem;
+  position: absolute;
+  width: auto
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileContent {
+  flex-direction: column
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft {
+  max-width: 100%
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
+  aspect-ratio: 1.2;
+  max-width: 100%
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileRight {
+  align-self: stretch;
+  max-width: 100%
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileRight .PlayerProfileGames .PlayerProfileGamesGrid {
+  max-height: -moz-fit-content;
+  max-height: fit-content
+}
+
+.PlayerProfileLogin.PlayerProfileLoginProminent {
+  --boxEdgeColour: #ffb914;
+  --boxRimColour: #ffb914;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 50rem;
+  padding: 1rem 1.25rem 1.25rem;
+  width: 100%
+}
+
+.PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginHeadline {
+  align-items: center;
+  display: flex;
+  font-size: 1.5rem;
+  font-weight: 800;
+  gap: .6rem
+}
+
+.PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginHeadline .PlayerProfileLoginHeadlineIcon {
+  color: #ffd572;
+  flex-shrink: 0
+}
+
+.PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginBody {
+  color: #d2d2d2;
+  font-size: 1rem
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 50rem;
+  width: 100%
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow {
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  gap: .85rem;
+  max-width: 50rem;
+  min-height: 3.9rem;
+  padding: 0 .85rem;
+  text-align: left;
+  width: 100%
+}
+
+@media(hover:hover) {
+  .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:hover {
+    --boxBackground: #394980
+  }
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow.pad-focused {
+  --boxBackground: #394980
+}
+
+@media(hover:none) {
+  .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:active {
+    --boxBackground: #394980
+  }
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowIcon {
+  align-items: center;
+  color: #ffb914;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  height: 2.5rem;
+  justify-content: center;
+  width: 2.5rem
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowText {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: .7rem 0
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowText .PlayerProfileLoginRowSubtitle {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowArrow {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  transition: transform .15s
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow[aria-expanded=true] .PlayerProfileLoginRowArrow {
+  transform: rotate(180deg)
+}
+
+.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginOptions {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: 0 .25rem
+}
+
+.PlayerProfileLogin .PlayerProfileLoginSignOut {
+  align-items: center;
+  align-self: center;
+  display: flex;
+  font-size: 1.1rem;
+  gap: .5rem;
+  justify-content: center
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileLogin .PlayerProfileLoginSignOut {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
@@ -529,76 +945,1487 @@
   width: 4rem
 }
 
-.tooltip-container.TutorialStep {
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileSocialLinksList {
+  grid-template-columns: 1fr
+}
+
+.PlayerProfileSocialLinks {
   display: flex;
   flex-direction: column;
-  font-size: 1rem;
+  gap: .75rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLinksList {
+  grid-gap: .6rem;
+  display: grid;
   gap: .6rem;
-  max-width: 18rem;
-  padding: .6rem .75rem
+  grid-template-columns: repeat(auto-fill, minmax(max(min(100%, 18rem), (100% - .6rem)/2), 1fr));
+  max-width: 50rem
 }
 
-.tooltip-container.TutorialStep .TutorialStepText {
-  text-align: center
+.PlayerProfileSocialLinks .PlayerProfileSocialLink {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .85rem;
+  min-height: 3.9rem;
+  padding: 0 .85rem;
+  position: relative;
+  text-align: left;
+  transition: --boxOffset .1s, translate .1s var(--boxLiftEase, ease), background-color .2s
 }
 
-.tooltip-container.TutorialStep .TutorialStepText .TutorialStepList {
-  margin: .4rem 0;
-  padding-left: 1.4rem;
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkMain {
+  align-items: center;
+  color: inherit;
+  display: flex;
+  flex: 1 1;
+  gap: .85rem;
+  min-width: 0;
+  padding: .7rem 0;
+  text-decoration: none
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  height: 2.5rem;
+  justify-content: center;
+  overflow: hidden;
+  width: 2.5rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon svg:not(.YoutubeIcon) {
+  height: 100%;
+  width: 100%
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon.PlayerProfileSocialLinkIconYoutube {
+  min-width: 2.5rem;
+  overflow: visible;
+  width: auto
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-width: 0
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText .PlayerProfileSocialLinkName {
+  font-weight: 800;
+  word-break: break-word
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText .PlayerProfileSocialLinkCount {
+  font-size: .85rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkArrow {
+  flex-shrink: 0;
+  font-size: .9rem;
+  opacity: .7
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton {
+  --boxBackground: rgba(0, 0, 0, .2);
+  align-items: center;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font-size: .95rem;
+  height: 2rem;
+  justify-content: center;
+  padding: 0;
+  transition: background-color .2s;
+  width: 2rem
+}
+
+@media(hover:hover) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton:hover {
+    --boxBackground: rgba(57, 73, 128, .6)
+  }
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton.pad-focused {
+  --boxBackground: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton:active {
+    --boxBackground: rgba(57, 73, 128, .6)
+  }
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked {
+  cursor: pointer;
+  opacity: .85
+}
+
+@media(hover:hover) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:hover {
+    opacity: 1
+  }
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked.pad-focused {
+  opacity: 1
+}
+
+@media(hover:none) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:active {
+    opacity: 1
+  }
+}
+
+.PlayerProfilePlayGraph {
+  --boxBackground: rgba(23, 29, 51, .92);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+  padding: .75rem 1rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphHeader {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphTitle {
+  font-size: 1.25rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphStreak {
+  font-size: 1rem;
+  white-space: nowrap
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphStreakActions {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphControls {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  margin-left: auto
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphHidden {
+  color: #adadad;
+  font-size: .8rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphWeeks {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  gap: 0 3px;
+  height: calc(5.9rem + 21px);
+  justify-content: flex-end;
+  overflow: hidden
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphWeek {
+  display: flex;
+  flex-direction: column;
+  gap: 3px
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphMonth {
+  color: #adadad;
+  font-size: .7rem;
+  height: 1rem;
+  line-height: 1rem;
+  white-space: nowrap;
+  width: .7rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphWeek:nth-child(-n+2) .PlayerProfilePlayGraphMonth {
+  display: flex;
+  justify-content: flex-end
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay {
+  background-color: #3c4b68;
+  height: .7rem;
+  width: .7rem
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphPlayed {
+  background-color: #1dd06d
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphOutside {
+  visibility: hidden
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphSaved {
+  box-shadow: inset 0 0 0 2px #ffb914
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphFrozen {
+  background-color: #3fd2f2
+}
+
+.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphShown {
+  outline: 1px solid #fff
+}
+
+.PlayerProfileTags {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.PlayerProfileTags .PlayerProfileTagsTitle {
+  font-size: 1.25rem
+}
+
+.PlayerProfileTags .PlayerProfileTagsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem
+}
+
+.PlayerProfileTags .PlayerProfileTag {
+  border: 1px solid #101010
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileTags .PlayerProfileTag {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerProfileTags .PlayerProfileTag {
+  --tag-colour: #82b3f5;
+  --tag-border: rgba(88, 153, 241, .6);
+  --tag-tint: rgba(41, 115, 214, .22)
+}
+
+.PlayerProfileTags .PlayerProfileTag.PlayerProfileTagEpic {
+  --tag-colour: #cd9cea;
+  --tag-border: rgba(165, 77, 217, .7);
+  --tag-tint: rgba(109, 40, 149, .4)
+}
+
+.PlayerProfileTags .PlayerProfileTag.PlayerProfileTagLegendary {
+  --tag-colour: #ffce5b;
+  --tag-border: rgba(255, 185, 20, .6);
+  --tag-tint: rgba(179, 130, 14, .3)
+}
+
+.PlayerProfileTags .PlayerProfileTag {
+  background: linear-gradient(180deg, var(--tag-tint), rgba(57, 73, 128, .4) 80%);
+  border-color: var(--tag-border);
+  color: var(--tag-colour);
+  cursor: pointer;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: inherit;
+  line-height: 1.2;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: .35rem .7rem;
   text-align: left
 }
 
-.tooltip-container.TutorialStep .TutorialStepText p {
-  margin: 0 0 .4rem
+@media(hover:hover) {
+  .PlayerProfileTags .PlayerProfileTag:hover {
+    border-color: var(--tag-colour)
+  }
 }
 
-.tooltip-container.TutorialStep .TutorialStepText p:last-child {
-  margin-bottom: 0
+.PlayerProfileTags .PlayerProfileTag.pad-focused {
+  border-color: var(--tag-colour)
 }
 
-.tooltip-container.TutorialStep .TutorialStepButtons {
+@media(hover:none) {
+  .PlayerProfileTags .PlayerProfileTag:active {
+    border-color: var(--tag-colour)
+  }
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail {
+  --tag-colour: #82b3f5;
+  --tag-border: rgba(88, 153, 241, .6);
+  --tag-tint: rgba(41, 115, 214, .22)
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail.PlayerProfileTagEpic {
+  --tag-colour: #cd9cea;
+  --tag-border: rgba(165, 77, 217, .7);
+  --tag-tint: rgba(109, 40, 149, .4)
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail.PlayerProfileTagLegendary {
+  --tag-colour: #ffce5b;
+  --tag-border: rgba(255, 185, 20, .6);
+  --tag-tint: rgba(179, 130, 14, .3)
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail {
+  text-wrap: balance;
+  align-items: center;
   display: flex;
-  gap: .5rem;
-  justify-content: center
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .4rem;
+  max-width: 22rem;
+  padding: 2.4rem 1rem .75rem;
+  text-align: center
 }
 
-.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton {
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailRarity {
+  font-size: .8rem
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailName {
+  color: var(--tag-colour);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailDescription {
+  color: #fff
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailHolder {
+  color: var(--tag-colour);
+  font-weight: 700
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailHolders {
+  color: #d2d2d2;
   font-size: .9rem
 }
 
-.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
-  padding: .35rem .8rem
+.ProfileMatchList {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 50rem
 }
 
-.TutorialCentreBackdrop,
-.TutorialSpotlightBackdrop {
-  background-color: rgba(23, 29, 51, .6);
-  position: fixed;
-  z-index: 3999
+.ProfileMatchList .ProfileMatchListTitle {
+  font-size: 1.25rem
 }
 
-.TutorialCentreBackdrop {
+.ProfileMatchList .ProfileMatchListSeeMore {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #82b3f5;
+  cursor: pointer;
+  font: inherit;
+  font-size: .95rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .ProfileMatchList .ProfileMatchListSeeMore {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .ProfileMatchList .ProfileMatchListSeeMore:hover {
+    text-decoration: underline
+  }
+}
+
+.ProfileMatchList .ProfileMatchListSeeMore.pad-focused {
+  text-decoration: underline
+}
+
+@media(hover:none) {
+  .ProfileMatchList .ProfileMatchListSeeMore:active {
+    text-decoration: underline
+  }
+}
+
+.ProfileMatchList .ProfileMatchListSeeMore:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.MatchHistoryNote {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem
+}
+
+.MatchHistoryRows {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+.MatchHistoryRow {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.MatchHistoryRow .PostMatchTag {
+  background-color: #d2d2d2;
+  color: #171d33;
+  flex-shrink: 0;
+  font-size: .9rem;
+  font-weight: 900;
+  padding: .05em .4em;
+  text-shadow: none
+}
+
+.MatchHistoryRow .PostMatchTag.Tag-mvp {
+  background-color: #ffb914
+}
+
+.MatchHistoryRow .PostMatchTag.Tag-you {
+  background-color: #394980;
+  color: #fff
+}
+
+.MatchHistoryRow .PostMatchTag.Tag-left {
+  background-color: #394980;
+  color: #d2d2d2
+}
+
+.MatchHistoryRow {
+  --resultColour: #adadad;
+  align-items: center;
+  background-color: rgba(57, 73, 128, .4);
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  gap: .9rem;
+  min-height: 3.9rem;
+  padding: .5rem .9rem .5rem 1.15rem;
+  position: relative;
+  text-align: left;
+  width: 100%
+}
+
+.MatchHistoryRow:before {
+  background-color: var(--resultColour);
+  content: "";
+  inset: 0 auto 0 0;
+  position: absolute;
+  width: .3rem
+}
+
+.MatchHistoryRow.Result-win {
+  --resultColour: #5899f1
+}
+
+.MatchHistoryRow.Result-loss {
+  --resultColour: #ee6f6f
+}
+
+.MatchHistoryRow.Result-draw {
+  --resultColour: #d2d2d2
+}
+
+@media(hover:hover) {
+  .MatchHistoryRow:hover {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.MatchHistoryRow.pad-focused {
+  background-color: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .MatchHistoryRow:active {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.MatchHistoryRow:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.MatchHistoryRow.Placeholder {
+  background-color: rgba(23, 29, 51, .3);
+  cursor: default
+}
+
+.MatchHistoryRow.Placeholder:before {
+  content: none
+}
+
+.MatchHistoryRow .MatchHistoryRowMain {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.MatchHistoryRow .MatchHistoryRowTop {
   align-items: center;
   display: flex;
-  inset: 0;
-  justify-content: center
+  flex-wrap: wrap;
+  gap: .3rem .5rem
 }
 
-.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep {
+.MatchHistoryRow .MatchHistoryRowResult {
+  color: var(--resultColour);
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: .04em;
+  text-transform: uppercase
+}
+
+.MatchHistoryRow .MatchHistoryRowPlace {
+  font-weight: 900;
+  white-space: nowrap
+}
+
+.MatchHistoryRow .MatchHistoryRowTeam {
+  background-color: var(--teamColour);
+  border: 1px solid #101010;
+  flex-shrink: 0;
+  height: .85rem;
+  width: .85rem
+}
+
+.MatchHistoryRow .PostMatchTag {
+  font-size: .8rem
+}
+
+.MatchHistoryRow .MatchHistoryRowPotg {
+  align-items: center;
+  background-color: rgba(255, 185, 20, .15);
+  border: 1px solid rgba(255, 185, 20, .6);
+  color: #ffce5b;
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: .8rem;
+  font-weight: 900;
+  gap: .3em;
+  padding: .05em .45em
+}
+
+.MatchHistoryRow .MatchHistoryRowSaved {
+  color: #ffce5b;
+  display: inline-flex;
+  font-size: .9rem
+}
+
+.MatchHistoryRow .MatchHistoryRowInfo {
+  color: #d2d2d2;
+  font-size: .85rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchHistoryRow .MatchHistoryRowKd {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  min-width: 4.2rem
+}
+
+.MatchHistoryRow .MatchHistoryRowKd .MatchHistoryRowKdValue {
+  font-size: 1.35rem;
+  font-weight: 900;
+  white-space: nowrap
+}
+
+.MatchHistoryRow .MatchHistoryRowKd .MatchHistoryRowKdRatio {
+  color: #d2d2d2;
+  font-size: .75rem;
+  white-space: nowrap
+}
+
+.MatchHistoryRow .MatchHistoryRowStats {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: .15rem;
+  min-width: 7.5rem
+}
+
+.MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStat {
+  align-items: center;
+  display: flex;
+  gap: .35rem;
+  white-space: nowrap
+}
+
+.MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStat .MatchHistoryRowStatIcon {
+  color: #d2d2d2;
+  width: 1em
+}
+
+.MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStat .MatchHistoryRowStatValue {
+  font-weight: 900;
+  min-width: 1.2em
+}
+
+.MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStat .MatchHistoryRowStatName,
+.MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStat .MatchHistoryRowStatShortName {
+  color: #d2d2d2;
+  font-size: .75rem
+}
+
+.MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStat .MatchHistoryRowStatShortName {
+  display: none
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MatchHistoryRow {
+    gap: .6rem;
+    padding-right: .6rem
+  }
+
+  .MatchHistoryRow .MatchHistoryRowStats {
+    min-width: 0
+  }
+
+  .MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStatName {
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px
+  }
+
+  .MatchHistoryRow .MatchHistoryRowStats .MatchHistoryRowStatShortName {
+    display: inline
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.MatchHistoryPopup {
   box-sizing: border-box;
-  font-size: 1.3rem;
-  gap: 1rem;
-  max-height: 90vh;
+  height: min(46rem, 92vh);
+  height: min(46rem, 92dvh);
   max-width: none;
-  overflow-y: auto;
-  padding: 1.25rem 1.5rem;
-  width: min(32rem, 90vw)
+  text-align: left;
+  width: min(64rem, 96vw)
 }
 
-.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton {
+.MatchHistoryOverlay {
+  color: #fff;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  font-size: 1rem;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  white-space: normal
+}
+
+.MatchHistoryOverlay .MatchHistoryOverlayList[hidden] {
+  display: none
+}
+
+.MatchHistoryOverlay .MatchHistoryOverlayList,
+.MatchListPaged {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.MatchListPaged .MatchHistoryShowMore {
+  align-self: center
+}
+
+.MatchReportScreen .PostMatchScoreboard {
+  grid-gap: .75rem 1rem;
+  align-items: start;
+  display: grid;
+  gap: .75rem 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.MatchReportScreen .PostMatchScoreboard.SingleTable {
+  grid-template-columns: minmax(0, 1fr)
+}
+
+.MatchReportScreen .PostMatchTable {
+  background-color: rgba(40, 51, 90, .85);
+  border-collapse: collapse;
+  border-top: .4rem solid var(--teamColour, #394980);
+  font-size: 1.3rem;
+  width: 100%
+}
+
+.MatchReportScreen .PostMatchTable td,
+.MatchReportScreen .PostMatchTable th {
+  padding: .3em .7em;
+  text-align: center;
+  white-space: nowrap
+}
+
+.MatchReportScreen .PostMatchTable td {
+  font-weight: 900
+}
+
+.MatchReportScreen .PostMatchTable th {
+  background-color: rgba(57, 73, 128, .4);
+  color: #d2d2d2;
+  font-size: 1.05rem
+}
+
+.MatchReportScreen .PostMatchTable .PostMatchTableName {
+  text-align: left;
+  width: 100%
+}
+
+.MatchReportScreen .PostMatchTable .PostMatchTableTeam {
+  align-items: center;
+  color: var(--teamColour, #fff);
+  display: inline-flex;
+  font-size: 1.3rem;
+  gap: .4em
+}
+
+.MatchReportScreen .PostMatchTable.Won .PostMatchTableTeam svg {
+  color: #ffb914
+}
+
+.MatchReportScreen .PostMatchTable tbody tr:nth-of-type(2n) {
+  background-color: rgba(57, 73, 128, .4)
+}
+
+.MatchReportScreen .PostMatchTable tbody tr.IsLocal {
+  background-color: rgba(255, 185, 20, .15);
+  color: #ffce5b
+}
+
+.MatchReportScreen .PostMatchTable tbody tr.Left {
+  color: #adadad
+}
+
+.MatchReportScreen .PostMatchTable .PostMatchTablePlayer {
+  align-items: center;
+  display: flex;
+  font-weight: 600;
+  gap: .5rem;
+  min-width: 100%;
+  width: 0
+}
+
+.MatchReportScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTableAvatar {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  height: 1.5em;
+  isolation: isolate;
+  overflow: hidden;
+  padding-bottom: .34em;
+  width: 1.5em
+}
+
+.MatchReportScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTablePlace {
+  color: #d2d2d2;
+  min-width: 1.5em
+}
+
+.MatchReportScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTablePlayerName {
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.MatchReportScreen .PostMatchStatLabel {
+  align-items: center;
+  display: inline-flex;
+  flex-direction: column;
+  gap: .15rem
+}
+
+.MatchReportScreen .PostMatchStatLabel .PostMatchStatIcon {
+  color: #fff;
+  font-size: 1.5em
+}
+
+.MatchReportScreen .PostMatchItemIcon {
+  display: inline-block;
+  height: 1.4em;
+  position: relative;
+  width: 1.4em
+}
+
+.MatchReportScreen .PostMatchAdvanced {
+  max-width: 100%;
+  overflow-x: auto
+}
+
+.MatchReportScreen .PostMatchAdvanced.MoreRight {
+  mask-image: linear-gradient(90deg, transparent 0, #000 0, #000 calc(100% - 4rem), transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 0, #000 calc(100% - 4rem), transparent)
+}
+
+.MatchReportScreen .PostMatchAdvancedTable {
+  background-color: rgba(40, 51, 90, .85);
+  border-collapse: collapse;
+  font-size: 1.25rem
+}
+
+.MatchReportScreen .PostMatchAdvancedTable td,
+.MatchReportScreen .PostMatchAdvancedTable th {
+  padding: .3em .6em;
+  text-align: center;
+  white-space: nowrap
+}
+
+.MatchReportScreen .PostMatchAdvancedTable td {
+  font-weight: 900
+}
+
+.MatchReportScreen .PostMatchAdvancedTable td.IsLocal {
+  background-color: rgba(255, 185, 20, .15);
+  color: #ffce5b
+}
+
+.MatchReportScreen .PostMatchAdvancedTable td.Left {
+  color: #adadad
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedCorner,
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
+  background-color: rgba(40, 51, 90, .85);
+  left: 0;
+  position: sticky;
+  z-index: 1
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
+  color: #d2d2d2;
+  font-weight: 600;
+  text-align: left
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedStat .PostMatchStatLabel {
+  flex-direction: row;
+  gap: .5em
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedStat .PostMatchStatLabel .PostMatchStatIcon {
+  font-size: 1.1em
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer {
+  border-bottom: .3rem solid var(--teamColour, #394980);
+  color: #d2d2d2;
+  font-size: 1rem;
+  max-width: 7rem;
+  vertical-align: bottom
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer.IsLocal {
+  color: #ffce5b
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer.Left {
+  color: #adadad
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedAvatar {
+  box-sizing: content-box;
+  display: block;
+  font-size: 1.6rem;
+  height: 1.5em;
+  isolation: isolate;
+  margin: 0 auto .2rem;
+  overflow: hidden;
+  padding-bottom: .34em;
+  width: 1.5em
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedName {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSection th {
+  background-color: rgba(57, 73, 128, .4);
+  padding: 0;
+  text-align: left
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle {
+  align-items: center;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 1.15rem;
+  gap: .5em;
+  left: 0;
+  padding: .4em .6em;
+  position: sticky;
+  text-transform: uppercase
+}
+
+@media(pointer:coarse) {
+  .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron {
+  transition: transform .15s
+}
+
+.MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron.Folded {
+  transform: rotate(-90deg)
+}
+
+.MatchReportScreen .PostMatchTag {
+  background-color: #d2d2d2;
+  color: #171d33;
+  flex-shrink: 0;
+  font-size: .9rem;
+  font-weight: 900;
+  padding: .05em .4em;
+  text-shadow: none
+}
+
+.MatchReportScreen .PostMatchTag.Tag-mvp {
+  background-color: #ffb914
+}
+
+.MatchReportScreen .PostMatchTag.Tag-you {
+  background-color: #394980;
+  color: #fff
+}
+
+.MatchReportScreen .PostMatchTag.Tag-left {
+  background-color: #394980;
+  color: #d2d2d2
+}
+
+.MatchReportScreen {
+  display: flex;
+  flex-direction: column;
+  gap: .9rem
+}
+
+@media(max-width:480px) {
+
+  .MatchReportScreen .PostMatchAdvancedTable td,
+  .MatchReportScreen .PostMatchAdvancedTable th {
+    padding-inline: .35em
+  }
+
+  .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
+    max-width: 7.5rem;
+    min-width: 5.5rem;
+    white-space: normal
+  }
+
+  .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer {
+    max-width: 5.5rem
+  }
+}
+
+.MatchReportScreen .MatchReportCentred {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  justify-content: center;
+  min-height: 12rem
+}
+
+.MatchReportScreen .MatchReportHeader {
+  --resultColour: #ffb914;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.5rem;
+  padding-right: 2.5rem
+}
+
+.MatchReportScreen .MatchReportHeader.Result-defeat {
+  --resultColour: #ee6f6f
+}
+
+.MatchReportScreen .MatchReportHeader.Result-draw,
+.MatchReportScreen .MatchReportHeader.Result-over {
+  --resultColour: #d2d2d2
+}
+
+.MatchReportScreen .MatchReportHeader.Result-coop {
+  --resultColour: #fff
+}
+
+.MatchReportScreen .MatchReportTitle {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.MatchReportScreen .MatchReportTitle .MatchReportResult {
+  color: var(--resultColour);
+  font-size: 3rem;
+  letter-spacing: .06em;
+  line-height: 1;
+  text-transform: uppercase
+}
+
+.MatchReportScreen .MatchReportTitle .MatchReportInfo {
+  color: #d2d2d2;
+  font-size: 1rem
+}
+
+.MatchReportScreen .MatchReportTitle .MatchReportPotg {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1rem;
+  gap: .35rem
+}
+
+.MatchReportScreen .MatchReportTitle .MatchReportPotg .MatchReportPotgIcon {
+  color: #ffce5b
+}
+
+.MatchReportScreen .MatchReportTitle .MatchReportPotg .MatchReportPotgName {
+  color: #fff;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchReportScreen .MatchReportActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-left: auto
+}
+
+.MatchReportScreen .MatchReportActions .MatchReportAction {
+  font-size: 1.15rem
+}
+
+@media(pointer:coarse) {
+  .MatchReportScreen .MatchReportActions .MatchReportAction {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.MatchReportScreen .MatchReportActions .MatchReportAction .ButtonBody {
+  padding: .4rem 1rem
+}
+
+.MatchReportScreen .MatchReportActions .MatchReportAction.Expired {
+  filter: grayscale(1);
+  opacity: .55
+}
+
+.MatchReportScreen .MatchReportExpiredNote {
+  color: #d2d2d2;
+  flex: 0 0 100%;
+  text-align: right
+}
+
+.MatchReportScreen .PostMatchBody {
+  min-width: 0
+}
+
+.MatchReportScreen .PostMatchAdvancedTable,
+.MatchReportScreen .PostMatchTable {
   font-size: 1.1rem
 }
 
-.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
-  padding: .5rem 1.2rem
+@media(orientation:portrait)and (max-width:600px) {
+  .MatchReportScreen .MatchReportHeader {
+    padding-right: 0
+  }
+
+  .MatchReportScreen .MatchReportTitle {
+    padding-right: 2.5rem
+  }
+
+  .MatchReportScreen .MatchReportActions {
+    margin-left: 0
+  }
+
+  .MatchReportScreen .MatchReportExpiredNote {
+    text-align: left
+  }
+
+  .MatchReportScreen .MatchReportTitle .MatchReportResult {
+    font-size: 2.4rem
+  }
+
+  .MatchReportScreen .PostMatchScoreboard {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .MatchReportScreen .PostMatchTable th:not(.PostMatchTableName) {
+    white-space: normal
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MatchReportScreen .MatchReportTitle .MatchReportResult {
+    font-size: 2.4rem
+  }
+
+  .MatchReportScreen .PostMatchScoreboard {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .MatchReportScreen .PostMatchAdvancedTable,
+  .MatchReportScreen .PostMatchTable {
+    font-size: 1.3rem
+  }
+}
+
+.SavedMatchRow {
+  align-items: stretch;
+  display: flex;
+  gap: .4rem
+}
+
+.SavedMatchRow .MatchHistoryRow {
+  flex: 1 1;
+  min-width: 0
+}
+
+.SavedMatchRow .SavedMatchRowPlay {
+  color: #ffce5b;
+  font-size: 1.1rem
+}
+
+.SavedMatchRow .SavedMatchRowRemove {
+  flex: none
+}
+
+@media(pointer:coarse) {
+  .SavedMatchRow .SavedMatchRowRemove {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PotgTerm {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #ffce5b;
+  cursor: help;
+  font: inherit;
+  font-weight: 900;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+  text-shadow: inherit;
+  text-transform: inherit;
+  text-underline-offset: .2em
+}
+
+@media(pointer:coarse) {
+  .PotgTerm:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.PotgTerm:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.PlayerProfilePrivacyRow {
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  gap: .85rem;
+  max-width: 50rem;
+  min-height: 3.9rem;
+  padding: 0 .85rem;
+  text-align: left;
+  width: 100%
+}
+
+@media(hover:hover) {
+  .PlayerProfilePrivacyRow:hover {
+    --boxBackground: #394980
+  }
+}
+
+.PlayerProfilePrivacyRow.pad-focused {
+  --boxBackground: #394980
+}
+
+@media(hover:none) {
+  .PlayerProfilePrivacyRow:active {
+    --boxBackground: #394980
+  }
+}
+
+.PlayerProfilePrivacyRow:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowIcon {
+  align-items: center;
+  color: #ffb914;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  height: 2.5rem;
+  justify-content: center;
+  width: 2.5rem
+}
+
+.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowText {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: .7rem 0
+}
+
+.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowText .PlayerProfilePrivacyRowSubtitle {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowArrow {
+  color: #d2d2d2;
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  max-width: min(90vw, 40rem)
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .PromptGenericPopup.PlayerProfilePrivacyPopup {
+    max-width: min(90vw, 52rem)
+  }
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: .5rem
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacyHeading {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  padding-top: 1rem;
+  text-align: start
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacyHeading .PlayerProfilePrivacyHeadingSubtitle {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySectionLabel {
+  font-size: 1.25rem;
+  text-align: start
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySectionNote {
+  color: #d2d2d2;
+  font-size: .85rem;
+  margin-top: -.3rem;
+  text-align: start
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection .SegmentedToggle {
+  display: grid;
+  font-size: 1.25rem;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  min-width: 0
+}
+
+.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection .SegmentedToggle .SegmentedToggleOption {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding-inline: .4em
+}
+
+@media(max-width:480px) {
+  .PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection.PlayerProfilePrivacySectionLongOptions .SegmentedToggle .SegmentedToggleOption {
+    font-size: 1rem;
+    min-height: 2.35rem;
+    padding-inline: .2em
+  }
 }

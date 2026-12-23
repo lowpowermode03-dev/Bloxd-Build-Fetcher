@@ -1,155 +1,155 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  7534: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      startMenuDebug: () => uI
+  7716: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      startMenuDebug: () => dV
     });
-    var AI = eI(29),
-      XI = eI(2532),
-      aI = eI(1615),
-      KI = eI(1326),
-      SI = eI(1315),
-      fI = eI(7537);
+    var kV = FV(27),
+      iV = FV(2645),
+      lV = FV(1754),
+      fV = FV(1428),
+      KV = FV(1422),
+      yV = FV(7724);
 
-    function GI(II, LI) {
+    function IV(VV, GV) {
       try {
-        return II()
+        return VV()
       } catch {
-        return LI
+        return GV
       }
     }
 
-    function uI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const LI = II.document,
-        eI = (0, fI.d)({
-          log: II => {
-            (0, aI.l)("menu", II)
+    function dV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const GV = VV.document,
+        FV = (0, yV.c)({
+          log: VV => {
+            (0, lV.l)("menu", VV)
           },
-          now: () => II.performance.now(),
+          now: () => VV.performance.now(),
           page: () => ({
-            locked: null !== LI.pointerLockElement,
-            hidden: "hidden" === LI.visibilityState,
-            focused: LI.hasFocus()
+            locked: null !== GV.pointerLockElement,
+            hidden: "hidden" === GV.visibilityState,
+            focused: GV.hasFocus()
           }),
-          chestOpen: () => GI((() => null !== XI.gameBridge.latest("inventory").chest), !1),
-          alive: () => GI((() => XI.gameBridge.latest("localPlayerAlive")), !0),
-          everythingMenu: () => (0, fI.f)(SI.h.stack()),
-          inGameMenu: () => (0, KI.t)(SI.h.stack()),
-          defer: II => {
-            queueMicrotask(II)
+          chestOpen: () => IV((() => null !== iV.gameBridge.latest("inventory").chest), !1),
+          alive: () => IV((() => iV.gameBridge.latest("localPlayerAlive")), !0),
+          everythingMenu: () => (0, yV.d)(KV.f.stack()),
+          inGameMenu: () => (0, fV.x)(KV.f.stack()),
+          defer: VV => {
+            queueMicrotask(VV)
           }
         });
-      return II.addEventListener("keydown", (II => {
-        const LI = II.repeat ? null : (0, fI.g)(II);
-        null !== LI && eI.signal(LI)
+      return VV.addEventListener("keydown", (VV => {
+        const GV = VV.repeat ? null : (0, yV.h)(VV);
+        null !== GV && FV.signal(GV)
       }), {
         capture: !0,
         passive: !0
-      }), II.addEventListener("pointerdown", (() => {
-        eI.signal(null === LI.pointerLockElement ? "click" : "playClick")
+      }), VV.addEventListener("pointerdown", (() => {
+        FV.signal(null === GV.pointerLockElement ? "click" : "playClick")
       }), {
         capture: !0,
         passive: !0
-      }), II.addEventListener("blur", (() => {
-        eI.signal("blur")
-      })), LI.addEventListener("pointerlockchange", (() => {
-        null === LI.pointerLockElement && eI.signal("lockLost")
-      })), LI.addEventListener("fullscreenchange", (() => {
-        null === LI.fullscreenElement && eI.signal("fullscreenExit")
-      })), LI.addEventListener("visibilitychange", (() => {
-        "hidden" === LI.visibilityState && eI.signal("hidden")
-      })), AI.i.subscribe("appManagerUpdated|menuStack", (II => {
-        eI.everythingMenuChanged((0, fI.f)(II)), eI.inGameMenuChanged((0, KI.t)(II))
-      })), XI.gameBridge.subscribe("chestToggled", (II => {
-        eI.chestToggled(II)
-      })), XI.gameBridge.subscribe("localPlayerAliveSet", (II => {
-        II || eI.signal("death")
-      })), eI
+      }), VV.addEventListener("blur", (() => {
+        FV.signal("blur")
+      })), GV.addEventListener("pointerlockchange", (() => {
+        null === GV.pointerLockElement && FV.signal("lockLost")
+      })), GV.addEventListener("fullscreenchange", (() => {
+        null === GV.fullscreenElement && FV.signal("fullscreenExit")
+      })), GV.addEventListener("visibilitychange", (() => {
+        "hidden" === GV.visibilityState && FV.signal("hidden")
+      })), kV.i.subscribe("appManagerUpdated|menuStack", (VV => {
+        FV.everythingMenuChanged((0, yV.d)(VV)), FV.inGameMenuChanged((0, fV.x)(VV))
+      })), iV.gameBridge.subscribe("chestToggled", (VV => {
+        FV.chestToggled(VV)
+      })), iV.gameBridge.subscribe("localPlayerAliveSet", (VV => {
+        VV || FV.signal("death")
+      })), FV
     }
   },
-  7537: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => TI,
-      f: () => GI,
-      g: () => HI
+  7724: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => MV,
+      d: () => IV,
+      h: () => LV
     });
-    var AI = eI(2299),
-      XI = eI(1326);
-    const aI = 300,
-      KI = 2e3,
-      SI = 500,
-      fI = 40;
+    var kV = FV(2429),
+      iV = FV(1428);
+    const lV = 300,
+      fV = 2e3,
+      KV = 500,
+      yV = 40;
 
-    function GI(II) {
-      const LI = II.findLast((II => "dialog" !== II.kind));
-      return void 0 === LI ? null : (0, XI.r)(LI)
+    function IV(VV) {
+      const GV = VV.findLast((VV => "dialog" !== VV.kind));
+      return void 0 === GV ? null : (0, iV.t)(GV)
     }
 
-    function uI(II) {
-      const LI = (null !== II && void 0 !== II ? II : "").trim().replace(/[\s=,:]+/g, ".").slice(0, fI);
-      return "" === LI ? "-" : LI
+    function dV(VV) {
+      const GV = (null !== VV && void 0 !== VV ? VV : "").trim().replace(/[\s=,:]+/g, ".").slice(0, yV);
+      return "" === GV ? "-" : GV
     }
 
-    function yI(II) {
-      return II ? "1" : "0"
+    function XV(VV) {
+      return VV ? "1" : "0"
     }
 
-    function TI(II) {
-      const LI = new Map;
-      let eI = 0,
-        AI = II.everythingMenu(),
-        XI = II.inGameMenu(),
-        fI = "inventory" === XI && II.chestOpen(),
-        GI = null,
-        TI = !1;
-      const HI = AI => {
-        II.defer((() => {
-          (LI => {
-            if (!TI) {
-              if (eI === aI) return TI = !0, void II.log(`menu line cap reached: ${aI} lines logged this page load`);
-              eI++, II.log(LI)
+    function MV(VV) {
+      const GV = new Map;
+      let FV = 0,
+        kV = VV.everythingMenu(),
+        iV = VV.inGameMenu(),
+        yV = "inventory" === iV && VV.chestOpen(),
+        IV = null,
+        MV = !1;
+      const LV = kV => {
+        VV.defer((() => {
+          (GV => {
+            if (!MV) {
+              if (FV === lV) return MV = !0, void VV.log(`menu line cap reached: ${lV} lines logged this page load`);
+              FV++, VV.log(GV)
             }
-          })(`${AI} ${function(II,LI){const eI=[...II].filter((II=>{let[,eI]=II;return LI-eI<=KI})).sort(((II,LI)=>LI[1]-II[1])).map((II=>{let[eI,AI]=II;return`
+          })(`${kV} ${function(VV,GV){const FV=[...VV].filter((VV=>{let[,FV]=VV;return GV-FV<=fV})).sort(((VV,GV)=>GV[1]-VV[1])).map((VV=>{let[FV,kV]=VV;return`
             $ {
-              eI
+              FV
             }: $ {
-              Math.max(0, Math.round(LI - AI))
+              Math.max(0, Math.round(GV - kV))
             }
-            `}));return eI.length>0?`
+            `}));return FV.length>0?`
             recent = $ {
-              eI.join(",")
+              FV.join(",")
             }
-            `:"via=programmatic"}(LI,II.now())} ${(()=>{const LI=II.page();return`locked=${yI(LI.locked)} hidden=${yI(LI.hidden)} focus=${yI(LI.focused)}`})()}`)
+            `:"via=programmatic"}(GV,VV.now())} ${(()=>{const GV=VV.page();return`locked=${XV(GV.locked)} hidden=${XV(GV.hidden)} focus=${XV(GV.focused)}`})()}`)
         }))
       };
       return {
-        signal: eI => {
-          LI.set(eI, II.now())
+        signal: FV => {
+          GV.set(FV, VV.now())
         },
-        everythingMenuChanged: II => {
-          const LI = AI;
-          AI = II, null === LI && null !== II ? HI(`menu open name=${uI(II)}`) : null !== LI && null === II && HI(`menu close name=${uI(LI)}`)
+        everythingMenuChanged: VV => {
+          const GV = kV;
+          kV = VV, null === GV && null !== VV ? LV(`menu open name=${dV(VV)}`) : null !== GV && null === VV && LV(`menu close name=${dV(GV)}`)
         },
-        inGameMenuChanged: LI => {
-          const eI = XI;
-          if (XI = LI, "inventory" === LI) return void(fI = II.chestOpen() || null !== GI && II.now() - GI <= SI);
-          const AI = "inventory" === eI && (fI || II.chestOpen());
-          fI = !1, AI && HI(`chest close to=${uI(LI)} menu=${uI(II.everythingMenu())} alive=${yI(II.alive())}`)
+        inGameMenuChanged: GV => {
+          const FV = iV;
+          if (iV = GV, "inventory" === GV) return void(yV = VV.chestOpen() || null !== IV && VV.now() - IV <= KV);
+          const kV = "inventory" === FV && (yV || VV.chestOpen());
+          yV = !1, kV && LV(`chest close to=${dV(GV)} menu=${dV(VV.everythingMenu())} alive=${XV(VV.alive())}`)
         },
-        chestToggled: eI => {
-          if (!eI) return void LI.set("serverClose", II.now());
-          GI = II.now();
-          HI(`chest open again=${yI("inventory"===XI)}`)
+        chestToggled: FV => {
+          if (!FV) return void GV.set("serverClose", VV.now());
+          IV = VV.now();
+          LV(`chest open again=${XV("inventory"===iV)}`)
         }
       }
     }
 
-    function HI(II) {
-      return "Escape" === II.key ? "escape" : (0, AI.i)(II.target) ? null : "Tab" === II.key ? "tab" : "key"
+    function LV(VV) {
+      return "Escape" === VV.key ? "escape" : (0, kV.e)(VV.target) ? null : "Tab" === VV.key ? "tab" : "key"
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

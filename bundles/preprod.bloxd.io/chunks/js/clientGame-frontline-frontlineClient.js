@@ -1,335 +1,166 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  42350: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Uk,
-      g: () => lk,
-      i: () => nk,
-      j: () => qk,
-      l: () => Mk,
-      o: () => pk,
-      q: () => gk
+  42367: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => eV,
+      f: () => YV,
+      i: () => LV,
+      m: () => oV,
+      o: () => MV,
+      q: () => wV,
+      t: () => gV
     });
-    var Qk = Gk(39111),
-      hk = Gk(4287),
-      ck = Gk(4290),
-      xk = Gk(12767),
-      Hk = Gk(1905),
-      Jk = Gk(6615),
-      dk = Gk(68),
-      Zk = Gk(87),
-      jk = Gk(1322);
+    var kV = FV(39246),
+      iV = FV(4327),
+      lV = FV(4334),
+      fV = FV(12809),
+      KV = FV(1966),
+      yV = FV(6679),
+      IV = FV(76),
+      dV = FV(89),
+      XV = FV(1444);
 
-    function Mk() {
-      var kk;
-      return (0, Hk.k)(hk.f, (0, hk.D)()), (0, jk.jsx)(jk.Fragment, {
-        children: null === (kk = (0, hk.D)()) || void 0 === kk ? void 0 : kk.content
+    function MV() {
+      var VV;
+      return (0, KV.f)(iV.d, (0, iV.A)()), (0, XV.jsx)(XV.Fragment, {
+        children: null === (VV = (0, iV.A)()) || void 0 === VV ? void 0 : VV.content
       })
     }
 
-    function nk(kk) {
-      var mk;
+    function LV(VV) {
+      var GV;
       let {
-        show: Gk
-      } = kk;
-      (0, Hk.k)(hk.f, (0, hk.D)());
-      const Jk = null === (mk = (0, hk.D)()) || void 0 === mk ? void 0 : mk.menu;
-      return (0, dk.useEffect)((() => {
-        var kk;
-        Gk || (null === Jk || void 0 === Jk || null === (kk = Jk.onClose) || void 0 === kk || kk.call(Jk), (0, ck.p)())
-      }), [Gk, Jk]), (0, dk.useEffect)((() => Gk ? (0, xk.g)(ck.y, ck.e) : void 0), [Gk]), (0, jk.jsx)(Qk.d, {
-        showing: Gk,
+        show: FV
+      } = VV;
+      (0, KV.f)(iV.d, (0, iV.A)());
+      const yV = null === (GV = (0, iV.A)()) || void 0 === GV ? void 0 : GV.menu;
+      return (0, IV.useEffect)((() => {
+        var VV;
+        FV || (null === yV || void 0 === yV || null === (VV = yV.onClose) || void 0 === VV || VV.call(yV), (0, lV.p)())
+      }), [FV, yV]), (0, IV.useEffect)((() => FV ? (0, fV.h)(lV.w, lV.i) : void 0), [FV]), (0, XV.jsx)(kV.b, {
+        showing: FV,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Jk || void 0 === Jk ? void 0 : Jk.content
+        children: null === yV || void 0 === yV ? void 0 : yV.content
       })
     }
-    const ek = new Map;
+    const jV = new Map;
 
-    function Xk(kk) {
-      let mk = ek.get(kk);
-      return mk || (mk = new Jk.e, ek.set(kk, mk)), mk
+    function RV(VV) {
+      let GV = jV.get(VV);
+      return GV || (GV = new yV.b, jV.set(VV, GV)), GV
     }
 
-    function Uk(kk) {
+    function eV(VV) {
       let {
-        placement: mk = "bottom"
-      } = kk;
-      const Gk = (0, dk.useRef)(null);
-      return (0, dk.useLayoutEffect)((() => Xk(mk).claim(Gk.current)), [mk]), (0, jk.jsx)("div", {
-        ref: Gk,
-        id: `clientGameHud-${mk}`,
+        placement: GV = "bottom"
+      } = VV;
+      const FV = (0, IV.useRef)(null);
+      return (0, IV.useLayoutEffect)((() => RV(GV).claim(FV.current)), [GV]), (0, XV.jsx)("div", {
+        ref: FV,
+        id: `clientGameHud-${GV}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function gk(kk) {
-      return (0, Jk.i)(Xk(kk))
+    function gV(VV) {
+      return (0, yV.f)(RV(VV))
     }
 
-    function lk(kk) {
+    function YV(VV) {
       let {
-        children: mk,
-        placement: Gk = "bottom"
-      } = kk;
-      const Qk = gk(Gk);
-      return Qk ? (0, Zk.createPortal)(mk, Qk) : null
+        children: GV,
+        placement: FV = "bottom"
+      } = VV;
+      const kV = gV(FV);
+      return kV ? (0, dV.createPortal)(GV, kV) : null
     }
-    const pk = new Jk.e;
+    const wV = new yV.b;
 
-    function qk() {
-      const kk = (0, Jk.i)(pk);
-      return (0, jk.jsx)("div", {
+    function oV() {
+      const VV = (0, yV.f)(wV);
+      return (0, XV.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === kk ? void 0 : {
-          "--top-hud-floor": `${kk}px`
+        style: null === VV ? void 0 : {
+          "--top-hud-floor": `${VV}px`
         },
-        children: (0, jk.jsx)(Uk, {
+        children: (0, XV.jsx)(eV, {
           placement: "topCentre"
         })
       })
     }
   },
-  39111: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck
+  39246: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV
     });
-    var Qk = Gk(6957),
-      hk = Gk(6946);
+    var kV = FV(7025),
+      iV = FV(7008);
 
-    function ck(kk) {
+    function lV(VV) {
       let {
-        children: mk,
-        showing: Gk,
-        globallyUniqueKey: ck,
-        alwaysMountChildren: xk = !1,
-        doGameplayStartStopOnShow: Hk = !0,
-        keepsMovement: Jk = !1
-      } = kk;
-      return (0, hk.e)(!0, Gk, ck, Jk), (0, Qk.b)(Hk, Gk), Gk || xk ? mk : null
+        children: GV,
+        showing: FV,
+        globallyUniqueKey: lV,
+        alwaysMountChildren: fV = !1,
+        doGameplayStartStopOnShow: KV = !0,
+        keepsMovement: yV = !1
+      } = VV;
+      return (0, iV.e)(!0, FV, lV, yV), (0, kV.d)(KV, FV), FV || fV ? GV : null
     }
   },
-  13034: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Mk,
-      C: () => Xk,
-      E: () => Pk,
-      I: () => Lk,
-      K: () => ik,
-      N: () => Uk,
-      O: () => Sk,
-      S: () => ek,
-      e: () => Rk,
-      f: () => Ck,
-      j: () => nk,
-      l: () => pk,
-      o: () => qk,
-      s: () => Zk,
-      t: () => Jk,
-      v: () => dk,
-      y: () => jk
+  42374: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      f: () => iV,
+      j: () => lV
     });
-    var Qk = Gk(68),
-      hk = Gk(5009),
-      ck = Gk(4408),
-      xk = Gk(27),
-      Hk = Gk(6603);
-    const Jk = 8,
-      dk = "InGameHeaderContainer",
-      Zk = "TopLeftStack",
-      jk = `.${dk}, .${Zk}`,
-      Mk = "TopRightElements",
-      nk = "--InGameHeaderRowsHeight";
+    var kV = FV(76);
 
-    function ek(kk, mk, Gk) {
-      const Qk = new ResizeObserver((() => {
-        const Qk = `${kk.offsetHeight}px`;
-        mk.style.getPropertyValue(Gk) !== Qk && mk.style.setProperty(Gk, Qk)
-      }));
-      return Qk.observe(kk), () => {
-        Qk.disconnect(), mk.style.removeProperty(Gk)
-      }
-    }
-    const Xk = "TopRightAlerts";
-
-    function Uk(kk) {
-      const [mk] = (0, hk.d)(), [Gk, ck] = (0, Qk.useState)(!1);
-      return (0, Qk.useLayoutEffect)((() => {
-        if (!kk) return;
-        const mk = document.querySelector(jk),
-          Gk = document.querySelector(`.${Mk}`),
-          Qk = () => {
-            const Qk = kk.getBoundingClientRect(),
-              hk = mk ? mk.getBoundingClientRect().right : 0,
-              xk = Gk ? Gk.getBoundingClientRect().left : window.innerWidth,
-              Hk = Qk.left < hk + Jk,
-              dk = Qk.right > xk - Jk;
-            ck(Hk || dk)
-          };
-        Qk();
-        const hk = new ResizeObserver(Qk);
-        return hk.observe(kk), mk && hk.observe(mk), Gk && hk.observe(Gk), () => {
-          hk.disconnect()
-        }
-      }), [kk, mk]), Gk
-    }
-    const gk = `.InGameUi .${dk}, .InGameUi .${Zk}`,
-      lk = [gk, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      pk = `.InGameUi .${Mk}`,
-      qk = `${pk} .${Hk.b}`,
-      Ck = "cornerPushed",
-      Rk = 1e3;
-
-    function Pk(kk, mk, Gk) {
-      for (const Qk of Gk) mk.includes(Qk) || kk.observe(Qk);
-      for (const Qk of mk) Gk.includes(Qk) || kk.unobserve(Qk);
-      return Gk
+    function iV(VV) {
+      return KV(VV, yV)
     }
 
-    function Lk(kk, mk) {
-      return Ik(kk).some((kk => Tk(kk, mk)))
+    function lV(VV) {
+      return KV(VV, IV)
     }
 
-    function ik(kk, mk) {
-      return Ik(kk).some((kk => {
-        var Gk;
-        return kk.getBoundingClientRect().bottom > mk.top && 0 !== (null === (Gk = kk.closest(`.${Hk.i}-exit`)) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect().height) && Tk(kk, mk)
-      }))
+    function fV(VV) {
+      return `${Math.floor(VV/60)}:${String(VV%60).padStart(2,"0")}`
     }
 
-    function Ik(kk) {
-      return Array.from(kk.querySelectorAll(`:scope > .${Hk.i} .NotificationToast`))
-    }
-
-    function Tk(kk, mk) {
-      const Gk = kk.getBoundingClientRect(),
-        Qk = new DOMMatrixReadOnly(getComputedStyle(kk).transform).m41;
-      return Gk.width > 0 && mk.left < Gk.right - Qk + Jk && mk.right > Gk.left - Qk - Jk
-    }
-    const vk = {
-      top: null,
-      bottom: null,
-      belowToasts: null
-    };
-
-    function Sk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk,
-        Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        hk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Hk, dk] = (0, Qk.useState)(vk), Zk = (0, Qk.useRef)(null);
-      return (0, Qk.useLayoutEffect)((() => {
-        if (!kk) return;
-        const Qk = new ResizeObserver((() => {
-          ek()
-        }));
-        Qk.observe(kk), mk && mk !== kk && Qk.observe(mk);
-        let Hk = [],
-          jk = null;
-
-        function Mk(kk, mk, Gk) {
-          dk((Qk => Qk.top === kk && Qk.bottom === mk && Qk.belowToasts === Gk ? Qk : {
-            top: kk,
-            bottom: mk,
-            belowToasts: Gk
-          }))
-        }
-
-        function nk(kk) {
-          var Gk, Qk;
-          const hk = null !== (Gk = null === mk || void 0 === mk || null === (Qk = mk.offsetParent) || void 0 === Qk ? void 0 : Qk.getBoundingClientRect().top) && void 0 !== Gk ? Gk : 0;
-          return Math.ceil(kk + Jk / 2) - Math.round(hk)
-        }
-
-        function ek() {
-          var mk;
-          const ck = kk.getBoundingClientRect(),
-            xk = Math.ceil(ck.bottom),
-            dk = function() {
-              var kk, mk;
-              const Gk = lk.map((kk => document.querySelector(kk))).filter((kk => null !== kk));
-              jk = hk ? document.querySelector(qk) : null;
-              const ck = null === (kk = jk) || void 0 === kk ? void 0 : kk.closest(pk),
-                xk = null === (mk = jk) || void 0 === mk ? void 0 : mk.closest(`.${Xk}`);
-              return Hk = Pk(Qk, Hk, jk && ck && xk ? [...Gk, jk, ck, xk] : Gk), Gk
-            }(),
-            Zk = function(kk) {
-              if (!jk) return null;
-              const mk = jk.getBoundingClientRect();
-              return mk.height <= 0 ? null : Lk(jk, kk) ? nk(mk.bottom) : null
-            }(ck),
-            ek = dk.filter((kk => {
-              const mk = kk.getBoundingClientRect();
-              return mk.width > 0 && mk.height > 0 && ck.left < mk.right + Jk && ck.right > mk.left - Jk
-            }));
-          if (0 === ek.length && !Gk) return void Mk(null, xk, Zk);
-          const Uk = dk.find((kk => kk.matches(gk)));
-          Mk(nk(Math.max(null !== (mk = null === Uk || void 0 === Uk ? void 0 : Uk.getBoundingClientRect().bottom) && void 0 !== mk ? mk : 0, ...ek.map((kk => kk.getBoundingClientRect().bottom)))), xk, Zk)
-        }
-        Zk.current = ek;
-        const Uk = setInterval(ek, Rk);
-        ek(), window.addEventListener("resize", ek);
-        const Ck = (0, xk.n)(ck.d, ek);
-        return () => {
-          Zk.current = null, Qk.disconnect(), clearInterval(Uk), window.removeEventListener("resize", ek), Ck()
-        }
-      }), [kk, mk, Gk, hk]), (0, Qk.useLayoutEffect)((() => {
-        var kk;
-        null === (kk = Zk.current) || void 0 === kk || kk.call(Zk)
-      }), [Hk.top, Hk.belowToasts]), Hk
-    }
-  },
-  42359: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      d: () => hk,
-      g: () => ck
-    });
-    var Qk = Gk(68);
-
-    function hk(kk) {
-      return Hk(kk, Jk)
-    }
-
-    function ck(kk) {
-      return Hk(kk, dk)
-    }
-
-    function xk(kk) {
-      return `${Math.floor(kk/60)}:${String(kk%60).padStart(2,"0")}`
-    }
-
-    function Hk(kk, mk) {
-      const [, Gk] = (0, Qk.useState)(null);
-      return (0, Qk.useEffect)((() => {
-        if (0 === kk) return;
-        const Qk = window.setInterval((() => {
-          const Qk = mk(kk);
-          Gk((mk => (null === mk || void 0 === mk ? void 0 : mk.endsAt) === kk && mk.value === Qk ? mk : {
-            endsAt: kk,
-            value: Qk
+    function KV(VV, GV) {
+      const [, FV] = (0, kV.useState)(null);
+      return (0, kV.useEffect)((() => {
+        if (0 === VV) return;
+        const kV = window.setInterval((() => {
+          const kV = GV(VV);
+          FV((GV => (null === GV || void 0 === GV ? void 0 : GV.endsAt) === VV && GV.value === kV ? GV : {
+            endsAt: VV,
+            value: kV
           }))
         }), 250);
         return () => {
-          window.clearInterval(Qk)
+          window.clearInterval(kV)
         }
-      }), [kk, mk]), mk(kk)
+      }), [VV, GV]), GV(VV)
     }
 
-    function Jk(kk) {
-      return (kk - performance.now()) / 1e3
+    function yV(VV) {
+      return (VV - performance.now()) / 1e3
     }
 
-    function dk(kk) {
-      return Math.max(0, Math.ceil(Jk(kk)))
+    function IV(VV) {
+      return Math.max(0, Math.ceil(yV(VV)))
     }
   },
-  42393: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk
+  42394: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV
     });
-    const Qk = [{
+    const kV = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -346,152 +177,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function hk(kk, mk, Gk) {
-      const hk = Math.abs(kk - mk),
-        ck = Date.now() - Gk;
-      for (const xk of Qk)
-        if (kk < xk.maxDist) return hk >= xk.hardUpdateDist || ck > xk.timeBetweenSoftChecks && hk >= xk.softUpdateDist;
+    function iV(VV, GV, FV) {
+      const iV = Math.abs(VV - GV),
+        lV = Date.now() - FV;
+      for (const fV of kV)
+        if (VV < fV.maxDist) return iV >= fV.hardUpdateDist || lV > fV.timeBetweenSoftChecks && iV >= fV.softUpdateDist;
       return !1
     }
   },
-  12767: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      g: () => hk
+  12809: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => lV,
+      h: () => iV
     });
-    let Qk = null;
-    const hk = function(kk) {
-        const mk = {
-          cycle: kk,
+    let kV = null;
+    const iV = function(VV) {
+        const GV = {
+          cycle: VV,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Qk = mk, () => {
-          Qk === mk && (Qk = null)
+        return kV = GV, () => {
+          kV === GV && (kV = null)
         }
       },
-      ck = () => {
-        var kk;
-        return null !== (kk = Qk) && void 0 !== kk && kk.canCycle() ? Qk.cycle : null
+      lV = () => {
+        var VV;
+        return null !== (VV = kV) && void 0 !== VV && VV.canCycle() ? kV.cycle : null
       }
   },
-  65756: (kk, mk, Gk) => {
-    function Qk(kk, mk, Gk) {
-      var Qk;
+  65628: (VV, GV, FV) => {
+    function kV(VV, GV, FV) {
+      var kV;
       const {
-        width: hk,
-        height: ck
-      } = Gk, xk = null !== (Qk = kk.text) && void 0 !== Qk ? Qk : kk, Hk = (xk.x / 100 - .5) * hk, Jk = (xk.y / 100 - .5) * ck, dk = hk / 2 - mk.x;
-      if (null !== kk.text && Math.abs(Hk) <= dk && Jk >= mk.top - ck / 2 && Jk <= ck / 2 - mk.bottom) return {
-        x: xk.x,
-        y: xk.y
+        width: iV,
+        height: lV
+      } = FV, fV = null !== (kV = VV.text) && void 0 !== kV ? kV : VV, KV = (fV.x / 100 - .5) * iV, yV = (fV.y / 100 - .5) * lV, IV = iV / 2 - GV.x;
+      if (null !== VV.text && Math.abs(KV) <= IV && yV >= GV.top - lV / 2 && yV <= lV / 2 - GV.bottom) return {
+        x: fV.x,
+        y: fV.y
       };
-      const Zk = Math.min(0 === Hk ? 1 / 0 : dk / Math.abs(Hk), Jk > 0 ? (ck / 2 - mk.bottom) / Jk : Jk < 0 ? (mk.top - ck / 2) / Jk : 1 / 0);
-      return !Number.isFinite(Zk) || Zk < 0 ? {
+      const dV = Math.min(0 === KV ? 1 / 0 : IV / Math.abs(KV), yV > 0 ? (lV / 2 - GV.bottom) / yV : yV < 0 ? (GV.top - lV / 2) / yV : 1 / 0);
+      return !Number.isFinite(dV) || dV < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + Hk * Zk / hk * 100,
-        y: 50 + Jk * Zk / ck * 100
+        x: 50 + KV * dV / iV * 100,
+        y: 50 + yV * dV / lV * 100
       }
     }
-    Gk.d(mk, {
-      e: () => Qk
+    FV.d(GV, {
+      c: () => kV
     })
   },
-  65416: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
+  65278: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV
     });
-    const Qk = 1e3;
+    const kV = 1e3;
 
-    function hk(kk, mk) {
-      const Gk = performance.now() + kk;
-      return 0 !== mk && Math.abs(Gk - mk) < Qk ? mk : Gk
+    function iV(VV, GV) {
+      const FV = performance.now() + VV;
+      return 0 !== GV && Math.abs(FV - GV) < kV ? GV : FV
     }
   },
-  65754: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Jk
+  65625: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => yV
     });
-    var Qk = Gk(42393),
-      hk = Gk(1424),
-      ck = Gk(1480),
-      xk = Gk(65519),
-      Hk = Gk(65756);
-    class Jk {
-      constructor(kk, mk) {
-        var Gk;
-        this.classes = kk, this.distanceKey = mk, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var kV = FV(42394),
+      iV = FV(1565),
+      lV = FV(1623),
+      fV = FV(65374),
+      KV = FV(65628);
+    class yV {
+      constructor(VV, GV) {
+        var FV;
+        this.classes = VV, this.distanceKey = GV, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.Xe = !1, this.Aq = () => {
+        }, this.render = null, this.jj = !1, this.vY = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.Aq), null === (Gk = window.visualViewport) || void 0 === Gk || Gk.addEventListener("resize", this.Aq)
+        }, window.addEventListener("resize", this.vY), null === (FV = window.visualViewport) || void 0 === FV || FV.addEventListener("resize", this.vY)
       }
-      bindMarker(kk) {
-        const mk = this.refs.get(kk);
-        if (mk) return mk;
-        const Gk = mk => {
-          var Qk;
-          null === (Qk = this.markers.get(kk)) || void 0 === Qk || Qk.stopObserving(), this.markers.delete(kk), mk && !this.Xe ? (this.markers.set(kk, this.mount(mk)), this.refs.set(kk, Gk)) : this.refs.delete(kk)
+      bindMarker(VV) {
+        const GV = this.refs.get(VV);
+        if (GV) return GV;
+        const FV = GV => {
+          var kV;
+          null === (kV = this.markers.get(VV)) || void 0 === kV || kV.stopObserving(), this.markers.delete(VV), GV && !this.jj ? (this.markers.set(VV, this.mount(GV)), this.refs.set(VV, FV)) : this.refs.delete(VV)
         };
-        return this.refs.set(kk, Gk), Gk
+        return this.refs.set(VV, FV), FV
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(kk) {
-        this.render = kk
+      setRender(VV) {
+        this.render = VV
       }
-      update(kk, mk, Gk, Qk, hk) {
-        const ck = this.markers.get(kk);
-        ck && (ck.target ??= [0, 0, 0], ck.target[0] = mk, ck.target[1] = Gk, ck.target[2] = Qk, this.place(ck), this.LQ(ck, hk && Math.hypot(mk - hk[0], Gk - hk[1], Qk - hk[2])))
+      update(VV, GV, FV, kV, iV) {
+        const lV = this.markers.get(VV);
+        lV && (lV.target ??= [0, 0, 0], lV.target[0] = GV, lV.target[1] = FV, lV.target[2] = kV, this.place(lV), this.Gf(lV, iV && Math.hypot(GV - iV[0], FV - iV[1], kV - iV[2])))
       }
-      toggleClass(kk, mk, Gk) {
-        var Qk;
-        null === (Qk = this.markers.get(kk)) || void 0 === Qk || Qk.root.classList.toggle(mk, Gk)
+      toggleClass(VV, GV, FV) {
+        var kV;
+        null === (kV = this.markers.get(VV)) || void 0 === kV || kV.root.classList.toggle(GV, FV)
       }
       dispose() {
-        var kk;
-        this.Xe = !0, window.removeEventListener("resize", this.Aq), null === (kk = window.visualViewport) || void 0 === kk || kk.removeEventListener("resize", this.Aq);
-        for (const mk of this.markers.values()) mk.stopObserving();
+        var VV;
+        this.jj = !0, window.removeEventListener("resize", this.vY), null === (VV = window.visualViewport) || void 0 === VV || VV.removeEventListener("resize", this.vY);
+        for (const GV of this.markers.values()) GV.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(kk) {
+      place(VV) {
         const {
-          render: mk,
-          viewport: Gk
+          render: GV,
+          viewport: FV
         } = this;
-        if (!mk || !kk.target) return;
-        const Qk = (50 - mk.screenBandPct.y) / 100 * Gk.height,
-          hk = {
-            x: kk.halfSize.width + 8,
-            top: kk.halfSize.height + 8,
-            bottom: kk.halfSize.height + kk.labelsBelow + Qk
+        if (!GV || !VV.target) return;
+        const kV = (50 - GV.screenBandPct.y) / 100 * FV.height,
+          iV = {
+            x: VV.halfSize.width + 8,
+            top: VV.halfSize.height + 8,
+            bottom: VV.halfSize.height + VV.labelsBelow + kV
           },
-          ck = mk.projectWorldPosToViewport(kk.target),
-          Jk = null !== ck && void 0 !== ck ? ck : mk.projectWorldPosToScreenPos(kk.target),
-          dk = (0, Hk.e)({
-            x: Jk.x,
-            y: Jk.y,
-            text: ck
-          }, hk, Gk);
-        (0, xk.d)(kk.root, Math.round(100 * dk.x) / 100, Math.round(100 * dk.y) / 100)
+          lV = GV.projectWorldPosToViewport(VV.target),
+          yV = null !== lV && void 0 !== lV ? lV : GV.projectWorldPosToScreenPos(VV.target),
+          IV = (0, KV.c)({
+            x: yV.x,
+            y: yV.y,
+            text: lV
+          }, iV, FV);
+        (0, fV.e)(VV.root, Math.round(100 * IV.x) / 100, Math.round(100 * IV.y) / 100)
       }
-      LQ(kk, mk) {
-        if (null === mk) return void(null !== kk.metres && (kk.metres = null, kk.distance.textContent = ""));
-        const Gk = Date.now();
-        (null === kk.metres || (0, Qk.c)(mk, kk.metres, kk.metresShownAt)) && (kk.metres = Math.round(mk), kk.metresShownAt = Gk, kk.distance.textContent = (0, hk.y)(ck.e.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(kk.metres)
+      Gf(VV, GV) {
+        if (null === GV) return void(null !== VV.metres && (VV.metres = null, VV.distance.textContent = ""));
+        const FV = Date.now();
+        (null === VV.metres || (0, kV.d)(GV, VV.metres, VV.metresShownAt)) && (VV.metres = Math.round(GV), VV.metresShownAt = FV, VV.distance.textContent = (0, iV.A)(lV.f.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(VV.metres)
         }))
       }
-      mount(kk) {
-        const mk = {
-            root: kk,
-            distance: kk.querySelector(`.${this.classes.distance}`),
+      mount(VV) {
+        const GV = {
+            root: VV,
+            distance: VV.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -502,36 +333,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          Gk = kk.querySelector(`.${this.classes.labels}`),
-          Qk = new ResizeObserver((() => {
-            mk.halfSize = {
-              width: Math.max(kk.offsetWidth, Gk.offsetWidth) / 2,
-              height: kk.offsetHeight / 2
-            }, mk.labelsBelow = Gk.offsetTop + Gk.offsetHeight - kk.offsetHeight, this.place(mk)
+          FV = VV.querySelector(`.${this.classes.labels}`),
+          kV = new ResizeObserver((() => {
+            GV.halfSize = {
+              width: Math.max(VV.offsetWidth, FV.offsetWidth) / 2,
+              height: VV.offsetHeight / 2
+            }, GV.labelsBelow = FV.offsetTop + FV.offsetHeight - VV.offsetHeight, this.place(GV)
           }));
-        return Qk.observe(kk, {
+        return kV.observe(VV, {
           box: "border-box"
-        }), Qk.observe(Gk, {
+        }), kV.observe(FV, {
           box: "border-box"
-        }), mk.stopObserving = () => {
-          Qk.disconnect()
-        }, mk
+        }), GV.stopObserving = () => {
+          kV.disconnect()
+        }, GV
       }
     }
   },
-  65740: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Zm
+  65606: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      default: () => IG
     });
-    const Qk = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var hk = Gk(68),
-      ck = Gk(4287),
-      xk = Gk(65743),
-      Hk = Gk(9752),
-      Jk = Gk(42366),
-      dk = Gk(2300),
-      Zk = Gk(27);
-    const jk = {
+    const kV = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var iV = FV(76),
+      lV = FV(4327),
+      fV = FV(65613),
+      KV = FV(9791),
+      yV = FV(42376),
+      IV = FV(2423),
+      dV = FV(27);
+    const XV = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -557,187 +388,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const Mk = 32;
+    const MV = 32;
 
-    function nk(kk, mk, Gk, Qk) {
+    function LV(VV, GV, FV, kV) {
       return {
         tag: "line",
         attrs: {
-          x1: kk,
-          y1: mk,
-          x2: Gk,
-          y2: Qk,
+          x1: VV,
+          y1: GV,
+          x2: FV,
+          y2: kV,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function ek(kk) {
+    function jV(VV) {
       return {
         tag: "circle",
         attrs: {
-          cx: Mk,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Mk,
-          r: kk,
+          cx: MV,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MV,
+          r: VV,
           class: "Fill"
         }
       }
     }
 
-    function Xk(kk, mk) {
+    function RV(VV, GV) {
       return {
         tag: "path",
         attrs: {
-          d: kk,
-          "stroke-width": mk
+          d: VV,
+          "stroke-width": GV
         }
       }
     }
 
-    function Uk(kk, mk, Gk) {
+    function eV(VV, GV, FV) {
       return {
         tag: "circle",
         attrs: {
-          cx: Mk,
-          cy: Mk,
-          r: kk,
-          "stroke-width": mk,
-          class: Gk
+          cx: MV,
+          cy: MV,
+          r: VV,
+          "stroke-width": GV,
+          class: FV
         }
       }
     }
 
-    function gk(kk, mk, Gk) {
+    function gV(VV, GV, FV) {
       return {
         tag: "text",
         attrs: {
-          x: kk,
-          y: mk,
+          x: VV,
+          y: GV,
           class: "Fill Label"
         },
-        text: Gk
+        text: FV
       }
     }
-    const lk = {
-      pistol: kk => [nk(Mk, Mk - kk - 5, Mk, Mk - kk), nk(Mk - kk - 5, Mk, Mk - kk, Mk), nk(Mk + kk, Mk, Mk + kk + 5, Mk), ek(1.4)],
-      rifle: kk => [nk(Mk, Mk - kk - 8, Mk, Mk - kk), nk(Mk, Mk + kk, Mk, Mk + kk + 8), nk(Mk - kk - 8, Mk, Mk - kk, Mk), nk(Mk + kk, Mk, Mk + kk + 8, Mk), ek(1)],
-      smg: kk => {
-        const mk = Math.PI / 2,
-          Gk = [];
-        for (let xk = 0; xk < 4; xk++) Gk.push((hk = xk * mk + .35, ck = (xk + 1) * mk - .35, Xk(`M${Mk+(Qk=6+kk)*Math.cos(hk)} ${Mk+Qk*Math.sin(hk)} A${Qk} ${Qk} 0 0 1 ${Mk+Qk*Math.cos(ck)} ${Mk+Qk*Math.sin(ck)}`, 2)));
-        var Qk, hk, ck;
-        return [...Gk, ek(1.4)]
+    const YV = {
+      pistol: VV => [LV(MV, MV - VV - 5, MV, MV - VV), LV(MV - VV - 5, MV, MV - VV, MV), LV(MV + VV, MV, MV + VV + 5, MV), jV(1.4)],
+      rifle: VV => [LV(MV, MV - VV - 8, MV, MV - VV), LV(MV, MV + VV, MV, MV + VV + 8), LV(MV - VV - 8, MV, MV - VV, MV), LV(MV + VV, MV, MV + VV + 8, MV), jV(1)],
+      smg: VV => {
+        const GV = Math.PI / 2,
+          FV = [];
+        for (let fV = 0; fV < 4; fV++) FV.push((iV = fV * GV + .35, lV = (fV + 1) * GV - .35, RV(`M${MV+(kV=6+VV)*Math.cos(iV)} ${MV+kV*Math.sin(iV)} A${kV} ${kV} 0 0 1 ${MV+kV*Math.cos(lV)} ${MV+kV*Math.sin(lV)}`, 2)));
+        var kV, iV, lV;
+        return [...FV, jV(1.4)]
       },
-      shotgun: kk => [Uk(kk, 3, "Ring Outline"), Uk(kk, 1.5, "Ring")],
-      marksman: kk => [Xk(`M${26-kk/2} ${39+kk/2} L32 33 L${38+kk/2} ${39+kk/2}`, 2), nk(14 - kk, Mk, 24 - kk, Mk, 1.5), nk(40 + kk, Mk, 50 + kk, Mk, 1.5), nk(14 - kk, 30, 14 - kk, 34, 1.5), nk(50 + kk, 30, 50 + kk, 34, 1.5)],
-      machineGun: kk => {
-        const mk = 10 + kk,
-          Gk = [];
-        for (const [Qk, hk] of [
+      shotgun: VV => [eV(VV, 3, "Ring Outline"), eV(VV, 1.5, "Ring")],
+      marksman: VV => [RV(`M${26-VV/2} ${39+VV/2} L32 33 L${38+VV/2} ${39+VV/2}`, 2), LV(14 - VV, MV, 24 - VV, MV, 1.5), LV(40 + VV, MV, 50 + VV, MV, 1.5), LV(14 - VV, 30, 14 - VV, 34, 1.5), LV(50 + VV, 30, 50 + VV, 34, 1.5)],
+      machineGun: VV => {
+        const GV = 10 + VV,
+          FV = [];
+        for (const [kV, iV] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) Gk.push(Xk(`M${Mk+Qk*mk} ${Mk+hk*(mk-5)} L${Mk+Qk*mk} ${Mk+hk*mk} L${Mk+Qk*(mk-5)} ${Mk+hk*mk}`, 2));
-        return [...Gk, nk(Mk, 28, Mk, 36, 1.5), nk(28, Mk, 36, Mk, 1.5)]
+          ]) FV.push(RV(`M${MV+kV*GV} ${MV+iV*(GV-5)} L${MV+kV*GV} ${MV+iV*GV} L${MV+kV*(GV-5)} ${MV+iV*GV}`, 2));
+        return [...FV, LV(MV, 28, MV, 36, 1.5), LV(28, MV, 36, MV, 1.5)]
       },
-      launcher: () => [nk(14, 30, 50, 30, 1.5), nk(Mk, 24, Mk, 52, 1.5), nk(28, 38, 36, 38, 1.5), nk(29, 44, 35, 44, 1.5), nk(30, 50, 34, 50, 1.5), gk(38, 40, "100"), gk(37, 46, "200"), ek(1.4, 30)],
-      melee: () => [Xk("M32 26 L38 32 L32 38 L26 32 Z", 1.5), ek(1.2)],
-      throwable: () => [ek(1.6)]
+      launcher: () => [LV(14, 30, 50, 30, 1.5), LV(MV, 24, MV, 52, 1.5), LV(28, 38, 36, 38, 1.5), LV(29, 44, 35, 44, 1.5), LV(30, 50, 34, 50, 1.5), gV(38, 40, "100"), gV(37, 46, "200"), jV(1.4, 30)],
+      melee: () => [RV("M32 26 L38 32 L32 38 L26 32 Z", 1.5), jV(1.2)],
+      throwable: () => [jV(1.6)]
     };
 
-    function pk(kk) {
+    function wV(VV) {
       let {
-        tag: mk,
-        attrs: Gk,
-        text: Qk
-      } = kk, hk = `<${mk}`;
-      for (const [ck, xk] of Object.entries(Gk)) hk += ` ${ck}="${xk}"`;
-      return void 0 === Qk ? `${hk}/>` : `${hk}>${Qk}</${mk}>`
+        tag: GV,
+        attrs: FV,
+        text: kV
+      } = VV, iV = `<${GV}`;
+      for (const [lV, fV] of Object.entries(FV)) iV += ` ${lV}="${fV}"`;
+      return void 0 === kV ? `${iV}/>` : `${iV}>${kV}</${GV}>`
     }
-    class qk {
-      constructor(kk, mk) {
-        this.api = kk, this.localPlayerId = mk, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = kk => {
-          this.element = kk, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, kk && !this.enabled && (kk.style.display = "none")
+    class oV {
+      constructor(VV, GV) {
+        this.api = VV, this.localPlayerId = GV, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = VV => {
+          this.element = VV, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, VV && !this.enabled && (VV.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, dk.getRemInPx)()))
-        }, this.tokens = [Zk.l.subscribe("aimingOverlay", (kk => {
-          this.sniperOverlay = "sniper" === kk
-        })), Zk.l.subscribe("mouseState", (kk => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, IV.getRemInPx)()))
+        }, this.tokens = [dV.i.subscribe("aimingOverlay", (VV => {
+          this.sniperOverlay = "sniper" === VV
+        })), dV.i.subscribe("mouseState", (VV => {
           let {
-            isDown: mk
-          } = kk;
-          this.mouseDown = mk
+            isDown: GV
+          } = VV;
+          this.mouseDown = GV
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      pT(kk) {
-        kk !== this.enabled && (this.enabled = kk, this.drawnVisible = null, kk || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      Um(VV) {
+        VV !== this.enabled && (this.enabled = VV, this.drawnVisible = null, VV || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(kk, mk) {
-        var Gk, Qk;
+      frame(VV, GV) {
+        var FV, kV;
         if (!this.enabled) return;
         const {
-          api: hk
-        } = this, ck = hk.isAlive(this.localPlayerId) && null !== (Gk = null === (Qk = hk.zK(this.localPlayerId)) || void 0 === Qk ? void 0 : Qk.name) && void 0 !== Gk ? Gk : null, xk = (Hk = ck) && jk[Hk] || null;
-        var Hk;
-        if (this.setOwnsCrosshair(null !== xk), !this.element) return;
-        const Jk = hk.getHeldGunInaccuracy(),
-          dk = null !== Jk,
-          Zk = null !== xk && !this.sniperOverlay && hk.isCrosshairShown();
-        if (Zk !== this.drawnVisible && (this.drawnVisible = Zk, this.element.style.display = Zk ? "block" : "none"), !Zk) return;
-        const Mk = dk ? function(kk) {
-            return "launcher" === kk || "melee" === kk || "throwable" === kk ? "none" : "shotgun" === kk ? "cone" : "offset"
-          }(xk) : "none",
-          nk = null !== Jk && void 0 !== Jk ? Jk : 0;
-        "cone" === Mk ? this.drawCone(xk, this.coneRadiusVh(nk, mk) * this.gapPerVh, kk) : (this.coneDrawn = !1, this.draw(xk, "none" === Mk ? 2 : this.offsetGap(nk)));
-        const ek = !dk && this.mouseDown;
-        ek !== this.drawnPressed && (this.drawnPressed = ek, this.element.classList.toggle("Pressed", ek))
+          api: iV
+        } = this, lV = iV.isAlive(this.localPlayerId) && null !== (FV = null === (kV = iV.uE(this.localPlayerId)) || void 0 === kV ? void 0 : kV.name) && void 0 !== FV ? FV : null, fV = (KV = lV) && XV[KV] || null;
+        var KV;
+        if (this.setOwnsCrosshair(null !== fV), !this.element) return;
+        const yV = iV.getHeldGunInaccuracy(),
+          IV = null !== yV,
+          dV = null !== fV && !this.sniperOverlay && iV.isCrosshairShown();
+        if (dV !== this.drawnVisible && (this.drawnVisible = dV, this.element.style.display = dV ? "block" : "none"), !dV) return;
+        const MV = IV ? function(VV) {
+            return "launcher" === VV || "melee" === VV || "throwable" === VV ? "none" : "shotgun" === VV ? "cone" : "offset"
+          }(fV) : "none",
+          LV = null !== yV && void 0 !== yV ? yV : 0;
+        "cone" === MV ? this.drawCone(fV, this.coneRadiusVh(LV, GV) * this.gapPerVh, VV) : (this.coneDrawn = !1, this.draw(fV, "none" === MV ? 2 : this.offsetGap(LV)));
+        const jV = !IV && this.mouseDown;
+        jV !== this.drawnPressed && (this.drawnPressed = jV, this.element.classList.toggle("Pressed", jV))
       }
       dispose() {
-        for (const kk of this.tokens) Zk.l.unsubscribe(kk);
+        for (const VV of this.tokens) dV.i.unsubscribe(VV);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(kk, mk) {
-        var Gk, Qk;
-        kk !== this.drawnFamily ? (this.drawnFamily = kk, this.drawnGap = mk, this.element.innerHTML = function(kk, mk) {
-          return `<svg viewBox="0 0 64 64">${lk[kk](mk).map(pk).join("")}</svg>`
-        }(kk, mk), this.shapes = Array.from(null !== (Gk = null === (Qk = this.element.firstElementChild) || void 0 === Qk ? void 0 : Qk.children) && void 0 !== Gk ? Gk : [])) : mk !== this.drawnGap && (this.drawnGap = mk, function(kk, mk, Gk) {
-          const Qk = lk[mk](Gk);
-          for (let hk = 0; hk < Qk.length; hk++)
-            for (const [mk, Gk] of Object.entries(Qk[hk].attrs)) {
-              const Qk = String(Gk);
-              kk[hk].getAttribute(mk) !== Qk && kk[hk].setAttribute(mk, Qk)
+      draw(VV, GV) {
+        var FV, kV;
+        VV !== this.drawnFamily ? (this.drawnFamily = VV, this.drawnGap = GV, this.element.innerHTML = function(VV, GV) {
+          return `<svg viewBox="0 0 64 64">${YV[VV](GV).map(wV).join("")}</svg>`
+        }(VV, GV), this.shapes = Array.from(null !== (FV = null === (kV = this.element.firstElementChild) || void 0 === kV ? void 0 : kV.children) && void 0 !== FV ? FV : [])) : GV !== this.drawnGap && (this.drawnGap = GV, function(VV, GV, FV) {
+          const kV = YV[GV](FV);
+          for (let iV = 0; iV < kV.length; iV++)
+            for (const [GV, FV] of Object.entries(kV[iV].attrs)) {
+              const kV = String(FV);
+              VV[iV].getAttribute(GV) !== kV && VV[iV].setAttribute(GV, kV)
             }
-        }(this.shapes, kk, mk))
+        }(this.shapes, VV, GV))
       }
-      drawCone(kk, mk, Gk) {
-        kk === this.drawnFamily && this.coneDrawn ? this.shownRadius += (mk - this.shownRadius) * (1 - Math.exp(-Gk / 80)) : this.shownRadius = mk, this.coneDrawn = !0, this.draw(kk, Math.round(4 * this.shownRadius) / 4)
+      drawCone(VV, GV, FV) {
+        VV === this.drawnFamily && this.coneDrawn ? this.shownRadius += (GV - this.shownRadius) * (1 - Math.exp(-FV / 80)) : this.shownRadius = GV, this.coneDrawn = !0, this.draw(VV, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(kk, mk) {
-        if (!(mk > 0)) return 1;
-        const Gk = kk * Hk.c / 2;
-        return Math.max(50 * Math.tan(Gk) / mk, 1)
+      coneRadiusVh(VV, GV) {
+        if (!(GV > 0)) return 1;
+        const FV = VV * KV.e / 2;
+        return Math.max(50 * Math.tan(FV) / GV, 1)
       }
-      offsetGap(kk) {
-        const mk = 2 + ((0, Jk.f)(kk) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * mk) / 2)
+      offsetGap(VV) {
+        const GV = 2 + ((0, yV.f)(VV) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * GV) / 2)
       }
-      setOwnsCrosshair(kk) {
-        kk !== this.ownsCrosshair && (this.ownsCrosshair = kk, document.body.classList.toggle("FrontlineCustomCrosshair", kk))
+      setOwnsCrosshair(VV) {
+        VV !== this.ownsCrosshair && (this.ownsCrosshair = VV, document.body.classList.toggle("FrontlineCustomCrosshair", VV))
       }
     }
-    var Ck = Gk(1291),
-      Rk = Gk.n(Ck),
-      Pk = Gk(42350),
-      Lk = Gk(13034),
-      ik = Gk(1424),
-      Ik = Gk(1905),
-      Tk = Gk(42359),
-      vk = Gk(65752),
-      Sk = Gk(65416);
-    const uk = "frontlineHudChanged",
-      Dk = "frontlineScoreboardChanged";
-    class ak {
+    var OV = FV(1414),
+      tV = FV.n(OV),
+      qV = FV(42367),
+      AV = FV(6669),
+      TV = FV(1565),
+      cV = FV(1966),
+      pV = FV(42374),
+      aV = FV(65618),
+      BV = FV(65278);
+    const mV = "frontlineHudChanged",
+      DV = "frontlineScoreboardChanged";
+    class CV {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -750,85 +581,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      fj(kk) {
-        this.wire = kk, Zk.l.Ij(uk, kk, !0)
+      WX(VV) {
+        this.wire = VV, dV.i.wX(mV, VV, !0)
       }
-      receiveScoreboard(kk) {
-        const mk = "scoreboard" === kk[0] ? (0, Sk.d)(kk[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(VV) {
+        const GV = "scoreboard" === VV[0] ? (0, BV.e)(VV[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: kk,
-          endsAt: mk
-        }, Zk.l.Ij(Dk, this.scoreboard, !0)
+          wire: VV,
+          endsAt: GV
+        }, dV.i.wX(DV, this.scoreboard, !0)
       }
     }
-    var wk = Gk(1322);
-    const Ek = {
+    var UV = FV(1444);
+    const JV = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function Yk(kk) {
+    function EV(VV) {
       let {
-        className: mk,
-        point: Gk
-      } = kk;
-      const [Qk, hk, ck, xk, Hk, Jk] = Gk;
-      return (0, wk.jsxs)("div", {
-        className: Rk()(mk, `Owner-${hk||"None"}`, `Leader-${xk||"None"}`, {
-          Contested: Hk,
-          Here: Jk
+        className: GV,
+        point: FV
+      } = VV;
+      const [kV, iV, lV, fV, KV, yV] = FV;
+      return (0, UV.jsxs)("div", {
+        className: tV()(GV, `Owner-${iV||"None"}`, `Leader-${fV||"None"}`, {
+          Contested: KV,
+          Here: yV
         }),
-        children: [(0, wk.jsx)("span", {
+        children: [(0, UV.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: Qk
-        }), (0, wk.jsx)("i", {
+          children: kV
+        }), (0, UV.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${ck}%`
+            width: `${lV}%`
           }
         })]
       })
     }
-    const Ok = (0, hk.memo)((function(kk) {
+    const uV = (0, iV.memo)((function(VV) {
         let {
-          points: mk,
-          markers: Gk
-        } = kk;
+          points: GV,
+          markers: FV
+        } = VV;
         const {
-          t: Qk
-        } = (0, ik.F)();
-        return mk ? (0, wk.jsx)("div", {
+          t: kV
+        } = (0, TV.D)();
+        return GV ? (0, UV.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: mk.map((kk => {
-            const [mk, , , , , , , hk] = kk;
-            return (0, wk.jsxs)("div", {
-              ref: Gk.points.bindMarker(mk),
+          children: GV.map((VV => {
+            const [GV, , , , , , , iV] = VV;
+            return (0, UV.jsxs)("div", {
+              ref: FV.points.bindMarker(GV),
               className: "FrontlinePointMarker",
-              children: [(0, wk.jsx)(Yk, {
+              children: [(0, UV.jsx)(EV, {
                 className: "FrontlinePointMarkerTile",
-                point: kk
-              }), (0, wk.jsxs)("div", {
+                point: VV
+              }), (0, UV.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [hk && (0, wk.jsx)("span", {
-                  className: Rk()("FrontlinePointMarkerHomeTurf", `Team-${hk}`),
-                  children: Qk("frontlineHud:homeTurf", {
-                    team: Qk(Ek[hk])
+                children: [iV && (0, UV.jsx)("span", {
+                  className: tV()("FrontlinePointMarkerHomeTurf", `Team-${iV}`),
+                  children: kV("frontlineHud:homeTurf", {
+                    team: kV(JV[iV])
                   })
-                }), (0, wk.jsx)("span", {
+                }), (0, UV.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, mk)
+            }, GV)
           }))
         }) : null
       })),
-      Kk = {
+      rV = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      bk = {
+      ZV = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -836,252 +667,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function tk(kk) {
+    function WV(VV) {
       let {
-        hud: mk,
-        crosshair: Gk,
-        damage: Qk,
-        markers: hk
-      } = kk;
-      const ck = (0, Ik.k)(uk, mk.getWire()),
-        xk = (0, Ik.k)(Dk, mk.getScoreboard());
-      return (0, wk.jsxs)(wk.Fragment, {
-        children: [(0, wk.jsx)(vk.e, {
-          controller: Qk
-        }), (0, wk.jsx)(Ok, {
-          points: "scoreboard" === xk.wire[0] ? xk.wire[6] : null,
-          markers: hk
-        }), (0, wk.jsx)(Nk, {
-          view: xk
-        }), (0, wk.jsx)("div", {
+        hud: GV,
+        crosshair: FV,
+        damage: kV,
+        markers: iV
+      } = VV;
+      const lV = (0, cV.f)(mV, GV.getWire()),
+        fV = (0, cV.f)(DV, GV.getScoreboard());
+      return (0, UV.jsxs)(UV.Fragment, {
+        children: [(0, UV.jsx)(aV.c, {
+          controller: kV
+        }), (0, UV.jsx)(uV, {
+          points: "scoreboard" === fV.wire[0] ? fV.wire[6] : null,
+          markers: iV
+        }), (0, UV.jsx)(SV, {
+          view: fV
+        }), (0, UV.jsx)("div", {
           className: "FrontlineReticle",
-          ref: Gk.bindElement
-        }), (0, wk.jsx)(Pk.g, {
-          children: (0, wk.jsx)(Bk, {
-            wire: ck
+          ref: FV.bindElement
+        }), (0, UV.jsx)(qV.f, {
+          children: (0, UV.jsx)(vV, {
+            wire: lV
           })
         })]
       })
     }
-    const Bk = (0, hk.memo)((function(kk) {
+    const vV = (0, iV.memo)((function(VV) {
         let {
-          wire: mk
-        } = kk;
+          wire: GV
+        } = VV;
         const {
-          t: Gk
-        } = (0, ik.F)();
-        if ("capture" === mk[0]) {
-          const [, kk, Qk, hk, ck, xk, Hk] = mk, Jk = Math.round(hk / 100 * 24);
-          return (0, wk.jsxs)("div", {
-            className: Rk()("FrontlinePlate", `Status-${Qk}`, `Leader-${ck||"None"}`),
-            children: [(0, wk.jsx)(Ak, {}), (0, wk.jsxs)("div", {
+          t: FV
+        } = (0, TV.D)();
+        if ("capture" === GV[0]) {
+          const [, VV, kV, iV, lV, fV, KV] = GV, yV = Math.round(iV / 100 * 24);
+          return (0, UV.jsxs)("div", {
+            className: tV()("FrontlinePlate", `Status-${kV}`, `Leader-${lV||"None"}`),
+            children: [(0, UV.jsx)(xV, {}), (0, UV.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, wk.jsx)("span", {
+              children: [(0, UV.jsx)("span", {
                 className: "FrontlineObjective",
-                children: kk
-              }), (0, wk.jsxs)("div", {
+                children: VV
+              }), (0, UV.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, wk.jsx)("div", {
+                children: [(0, UV.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: Gk("frontlineHud:objective", {
-                    point: kk,
-                    friendly: xk,
-                    enemy: Hk
+                  children: FV("frontlineHud:objective", {
+                    point: VV,
+                    friendly: fV,
+                    enemy: KV
                   })
-                }), (0, wk.jsx)("div", {
+                }), (0, UV.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: Gk(Kk[Qk])
+                  children: FV(rV[kV])
                 })]
-              }), (0, wk.jsxs)("span", {
+              }), (0, UV.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(hk).padStart(3, "0"), (0, wk.jsx)("small", {
+                children: [String(iV).padStart(3, "0"), (0, UV.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, wk.jsx)(Vk, {
+            }), (0, UV.jsx)(HV, {
               segments: 24,
-              lit: Jk
+              lit: yV
             })]
           })
         }
-        if ("alert" === mk[0]) {
-          const [, kk, Qk, hk] = mk;
-          return (0, wk.jsxs)("div", {
-            className: Rk()("FrontlinePlate", "FrontlineAlert", `Tone-${hk}`),
-            children: [(0, wk.jsx)(Ak, {}), (0, wk.jsx)("div", {
+        if ("alert" === GV[0]) {
+          const [, VV, kV, iV] = GV;
+          return (0, UV.jsxs)("div", {
+            className: tV()("FrontlinePlate", "FrontlineAlert", `Tone-${iV}`),
+            children: [(0, UV.jsx)(xV, {}), (0, UV.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: Gk(bk[kk])
-            }), (0, wk.jsx)("div", {
+              children: FV(ZV[VV])
+            }), (0, UV.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: Qk
+              children: kV
             })]
           })
         }
         return null
       })),
-      Nk = (0, hk.memo)((function(kk) {
+      SV = (0, iV.memo)((function(VV) {
         let {
-          view: mk
-        } = kk;
+          view: GV
+        } = VV;
         const {
-          t: Gk
-        } = (0, ik.F)(), Qk = (0, hk.useRef)(null), ck = function(kk, mk) {
-          const [Gk, Qk] = (0, hk.useState)(!1);
-          return (0, hk.useLayoutEffect)((() => {
-            const mk = kk.current;
-            if (!mk) return;
-            const Gk = document.querySelector(Lk.y),
-              hk = document.querySelector(`.${Lk.A}`),
-              ck = () => {
-                var kk;
-                const ck = mk.querySelector(".FrontlineTeamTrack"),
-                  xk = (0, dk.getRemInPx)(),
-                  Hk = mk.getBoundingClientRect().width - 2 * (null !== (kk = null === ck || void 0 === ck ? void 0 : ck.getBoundingClientRect().width) && void 0 !== kk ? kk : 0),
-                  Jk = window.innerWidth / 2,
-                  Zk = Gk ? Gk.getBoundingClientRect().right : 0,
-                  jk = hk ? hk.getBoundingClientRect().left : window.innerWidth,
-                  Mk = Math.min(Jk - Zk, jk - Jk) - Lk.t - Hk / 2,
-                  nk = Mk < 6 * xk,
-                  ek = nk ? (window.innerWidth - Hk) / 2 - Lk.t : Mk;
-                mk.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(ek,14*xk)))}px`), Qk(nk)
+          t: FV
+        } = (0, TV.D)(), kV = (0, iV.useRef)(null), lV = function(VV, GV) {
+          const [FV, kV] = (0, iV.useState)(!1);
+          return (0, iV.useLayoutEffect)((() => {
+            const GV = VV.current;
+            if (!GV) return;
+            const FV = document.querySelector(AV.s),
+              iV = document.querySelector(`.${AV.w}`),
+              lV = () => {
+                var VV;
+                const lV = GV.querySelector(".FrontlineTeamTrack"),
+                  fV = (0, IV.getRemInPx)(),
+                  KV = GV.getBoundingClientRect().width - 2 * (null !== (VV = null === lV || void 0 === lV ? void 0 : lV.getBoundingClientRect().width) && void 0 !== VV ? VV : 0),
+                  yV = window.innerWidth / 2,
+                  dV = FV ? FV.getBoundingClientRect().right : 0,
+                  XV = iV ? iV.getBoundingClientRect().left : window.innerWidth,
+                  MV = Math.min(yV - dV, XV - yV) - AV.n - KV / 2,
+                  LV = MV < 6 * fV,
+                  jV = LV ? (window.innerWidth - KV) / 2 - AV.n : MV;
+                GV.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(jV,14*fV)))}px`), kV(LV)
               };
-            ck();
-            const xk = new ResizeObserver(ck);
-            for (const kk of [mk, Gk, hk]) kk && xk.observe(kk);
-            return window.addEventListener("resize", ck), () => {
-              xk.disconnect(), window.removeEventListener("resize", ck)
+            lV();
+            const fV = new ResizeObserver(lV);
+            for (const VV of [GV, FV, iV]) VV && fV.observe(VV);
+            return window.addEventListener("resize", lV), () => {
+              fV.disconnect(), window.removeEventListener("resize", lV)
             }
-          }), [kk, mk]), Gk
-        }(Qk, "scoreboard" === mk.wire[0]);
-        if ("scoreboard" !== mk.wire[0]) return null;
-        const [, xk, Hk, Jk, Zk, , jk] = mk.wire, Mk = "Red" === xk ? "Blue" : "Red";
-        return (0, wk.jsxs)("div", {
-          className: Rk()("FrontlineScoreboardContainer", {
-            Below: ck
+          }), [VV, GV]), FV
+        }(kV, "scoreboard" === GV.wire[0]);
+        if ("scoreboard" !== GV.wire[0]) return null;
+        const [, fV, KV, yV, dV, , XV] = GV.wire, MV = "Red" === fV ? "Blue" : "Red";
+        return (0, UV.jsxs)("div", {
+          className: tV()("FrontlineScoreboardContainer", {
+            Below: lV
           }),
-          children: [(0, wk.jsxs)("div", {
-            ref: Qk,
+          children: [(0, UV.jsxs)("div", {
+            ref: kV,
             className: "FrontlineScoreboard",
-            children: [(0, wk.jsx)(Ak, {}), (0, wk.jsx)(Wk, {
-              team: xk,
-              tickets: Hk,
-              goal: Zk,
+            children: [(0, UV.jsx)(xV, {}), (0, UV.jsx)(PV, {
+              team: fV,
+              tickets: KV,
+              goal: dV,
               side: "Friendly"
-            }), (0, wk.jsx)("div", {
+            }), (0, UV.jsx)("div", {
               className: "FrontlinePoints",
-              children: jk.map((kk => (0, wk.jsx)(Yk, {
+              children: XV.map((VV => (0, UV.jsx)(EV, {
                 className: "FrontlinePoint",
-                point: kk
-              }, kk[0])))
-            }), (0, wk.jsx)(Wk, {
-              team: Mk,
-              tickets: Jk,
-              goal: Zk,
+                point: VV
+              }, VV[0])))
+            }), (0, UV.jsx)(PV, {
+              team: MV,
+              tickets: yV,
+              goal: dV,
               side: "Enemy"
             })]
-          }), (0, wk.jsxs)("div", {
+          }), (0, UV.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, wk.jsx)(zk, {
-              endsAt: mk.endsAt
-            }), (0, wk.jsx)("div", {
+            children: [(0, UV.jsx)(nV, {
+              endsAt: GV.endsAt
+            }), (0, UV.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: Gk("frontlineHud:ticketGoal", {
-                goal: Zk
+              children: FV("frontlineHud:ticketGoal", {
+                goal: dV
               })
             })]
           })]
         })
       }));
 
-    function Wk(kk) {
+    function PV(VV) {
       let {
-        team: mk,
-        tickets: Gk,
-        goal: Qk,
-        side: hk
-      } = kk;
+        team: GV,
+        tickets: FV,
+        goal: kV,
+        side: iV
+      } = VV;
       const {
-        t: ck
-      } = (0, ik.F)(), xk = String(Gk).padStart(3, "0"), Hk = xk.search(/[1-9]/), Jk = -1 === Hk ? xk : xk.slice(0, Hk), dk = Math.min(20, Math.floor(Gk / Qk * 20));
-      return (0, wk.jsxs)("div", {
-        className: Rk()("FrontlineTeamScore", hk, `Team-${mk}`),
-        children: [(0, wk.jsxs)("div", {
+        t: lV
+      } = (0, TV.D)(), fV = String(FV).padStart(3, "0"), KV = fV.search(/[1-9]/), yV = -1 === KV ? fV : fV.slice(0, KV), IV = Math.min(20, Math.floor(FV / kV * 20));
+      return (0, UV.jsxs)("div", {
+        className: tV()("FrontlineTeamScore", iV, `Team-${GV}`),
+        children: [(0, UV.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, wk.jsx)("span", {
+          children: [(0, UV.jsx)("span", {
             className: "Lead",
-            children: Jk
-          }), -1 !== Hk && xk.slice(Hk)]
-        }), (0, wk.jsxs)("div", {
+            children: yV
+          }), -1 !== KV && fV.slice(KV)]
+        }), (0, UV.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, wk.jsx)("div", {
+          children: [(0, UV.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: ck(Ek[mk])
-          }), (0, wk.jsx)(Vk, {
+            children: lV(JV[GV])
+          }), (0, UV.jsx)(HV, {
             segments: 20,
-            lit: dk
+            lit: IV
           })]
         })]
       })
     }
 
-    function Vk(kk) {
+    function HV(VV) {
       let {
-        segments: mk,
-        lit: Gk
-      } = kk;
-      return (0, wk.jsx)("div", {
+        segments: GV,
+        lit: FV
+      } = VV;
+      return (0, UV.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: mk
-        }, ((kk, mk) => (0, wk.jsx)("i", {
-          className: Rk()({
-            Lit: mk < Gk
+          length: GV
+        }, ((VV, GV) => (0, UV.jsx)("i", {
+          className: tV()({
+            Lit: GV < FV
           })
-        }, mk)))
+        }, GV)))
       })
     }
 
-    function zk(kk) {
+    function nV(VV) {
       let {
-        endsAt: mk
-      } = kk;
-      const Gk = (0, Tk.g)(mk);
-      return (0, wk.jsx)("div", {
-        className: Rk()("FrontlineClock", {
-          Urgent: Gk <= 60
+        endsAt: GV
+      } = VV;
+      const FV = (0, pV.j)(GV);
+      return (0, UV.jsx)("div", {
+        className: tV()("FrontlineClock", {
+          Urgent: FV <= 60
         }),
-        children: (0, Tk.c)(Gk)
+        children: (0, pV.d)(FV)
       })
     }
 
-    function Ak() {
-      return (0, wk.jsxs)(wk.Fragment, {
-        children: [(0, wk.jsx)("i", {
+    function xV() {
+      return (0, UV.jsxs)(UV.Fragment, {
+        children: [(0, UV.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, wk.jsx)("i", {
+        }), (0, UV.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var yk = Gk(65754);
-    class Fk {
-      constructor(kk) {
-        this.hud = kk, this.points = new yk.d({
+    var sV = FV(65625);
+    class NV {
+      constructor(VV) {
+        this.hud = VV, this.points = new sV.b({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(kk, mk) {
-        this.points.setRender(kk);
-        const Gk = this.hud.getScoreboard().wire;
-        if ("scoreboard" === Gk[0] && this.points.hasMarkers())
-          for (const [Qk, , , , , , hk] of Gk[6]) hk && this.points.update(Qk, hk[0], hk[1] + 2.5, hk[2], mk)
+      frame(VV, GV) {
+        this.points.setRender(VV);
+        const FV = this.hud.getScoreboard().wire;
+        if ("scoreboard" === FV[0] && this.points.hasMarkers())
+          for (const [kV, , , , , , iV] of FV[6]) iV && this.points.update(kV, iV[0], iV[1] + 2.5, iV[2], GV)
       }
     }
-    var fk = Gk(9513),
-      rk = Gk(4529);
-    const sk = "frontlineRoundEndChanged";
-    class km {
+    var zV = FV(9567),
+      bV = FV(4589);
+    const hV = "frontlineRoundEndChanged";
+    class QV {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -1092,360 +923,360 @@ export const modules = {
       getView() {
         return this.view
       }
-      fj(kk) {
-        const mk = "roundEnd" === kk[0] ? performance.now() + kk[5] : 0;
+      WX(VV) {
+        const GV = "roundEnd" === VV[0] ? performance.now() + VV[5] : 0;
         this.view = {
-          wire: kk,
+          wire: VV,
           key: this.view.key + 1,
-          endsAt: mk
-        }, Zk.l.Ij(sk, this.view, !0)
+          endsAt: GV
+        }, dV.i.wX(hV, this.view, !0)
       }
     }
-    var mm = Gk(3973);
-    const Gm = (0, hk.lazy)((() => (0, rk.b)(Promise.all([Gk.e(321), Gk.e(290)]).then((() => Gk(68007))), (kk => kk.FrontlineMvpLineup)))),
-      Qm = [4800, 4e3, 3200],
-      hm = [1, 0, 2],
-      cm = {
+    var VG = FV(4037);
+    const GG = (0, iV.lazy)((() => (0, bV.c)(Promise.all([FV.e(320), FV.e(289)]).then((() => FV(67917))), (VV => VV.FrontlineMvpLineup)))),
+      FG = [4800, 4e3, 3200],
+      kG = [1, 0, 2],
+      iG = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      xm = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      lG = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function Hm(kk) {
+    function fG(VV) {
       let {
-        controller: mk
-      } = kk;
-      const Gk = (0, Ik.k)(sk, mk.getView()),
-        Qk = (0, Tk.d)(Gk.endsAt);
-      return "roundEnd" !== Gk.wire[0] || 1e3 * Qk < -2e3 ? null : (0, wk.jsx)(Jm, {
-        wire: Gk.wire,
-        secondsLeft: Math.max(0, Math.ceil(Qk))
-      }, Gk.key)
+        controller: GV
+      } = VV;
+      const FV = (0, cV.f)(hV, GV.getView()),
+        kV = (0, pV.f)(FV.endsAt);
+      return "roundEnd" !== FV.wire[0] || 1e3 * kV < -2e3 ? null : (0, UV.jsx)(KG, {
+        wire: FV.wire,
+        secondsLeft: Math.max(0, Math.ceil(kV))
+      }, FV.key)
     }
-    const Jm = (0, hk.memo)((function(kk) {
+    const KG = (0, iV.memo)((function(VV) {
       let {
-        wire: mk,
-        secondsLeft: Gk
-      } = kk;
+        wire: GV,
+        secondsLeft: FV
+      } = VV;
       const {
-        t: ck
-      } = (0, ik.F)();
-      (0, hk.useEffect)((() => (0, mm.g)()), []);
-      const [, xk, Hk, Jk, dk, , Zk, jk] = mk, Mk = (0, hk.useMemo)((() => hm.filter((kk => kk < jk.length))), [jk]), nk = (0, hk.useMemo)((() => Mk.map((kk => {
-        const [, , , , , mk, Gk] = jk[kk];
+        t: lV
+      } = (0, TV.D)();
+      (0, iV.useEffect)((() => (0, VG.d)()), []);
+      const [, fV, KV, yV, IV, , dV, XV] = GV, MV = (0, iV.useMemo)((() => kG.filter((VV => VV < XV.length))), [XV]), LV = (0, iV.useMemo)((() => MV.map((VV => {
+        const [, , , , , GV, FV] = XV[VV];
         return {
-          cosmetics: Qk.map(((kk, Gk) => [kk, mk[Gk]])),
-          size: 0 === kk ? 1.15 : .85,
+          cosmetics: kV.map(((VV, FV) => [VV, GV[FV]])),
+          size: 0 === VV ? 1.15 : .85,
           heldGun: {
-            name: Gk,
-            aimed: 0 === kk
+            name: FV,
+            aimed: 0 === VV
           },
-          showAfterMs: Qm[kk]
+          showAfterMs: FG[VV]
         }
-      }))), [jk, Mk]);
-      return (0, wk.jsxs)("div", {
-        className: Rk()("FrontlineRoundEnd", `Result-${xk}`),
+      }))), [XV, MV]);
+      return (0, UV.jsxs)("div", {
+        className: tV()("FrontlineRoundEnd", `Result-${fV}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, wk.jsx)("div", {
+        children: [(0, UV.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, wk.jsxs)("div", {
+        }), (0, UV.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, wk.jsxs)("div", {
+          children: [(0, UV.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, wk.jsx)("i", {
+            children: [(0, UV.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, wk.jsx)("i", {
+            }), (0, UV.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (ek = ck(cm[xk]), /\p{Script=Arabic}/u.test(ek) ? [ek] : (0, fk.c)(ek)).map(((kk, mk) => (0, wk.jsx)("span", {
+            }), (jV = lV(iG[fV]), /\p{Script=Arabic}/u.test(jV) ? [jV] : (0, zV.d)(jV)).map(((VV, GV) => (0, UV.jsx)("span", {
               style: {
-                "--letter": mk
+                "--letter": GV
               },
-              children: kk
-            }, mk)))]
-          }), (0, wk.jsxs)("div", {
+              children: VV
+            }, GV)))]
+          }), (0, UV.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [Hk && "victory" === xk && (0, wk.jsx)("span", {
+            children: [KV && "victory" === fV && (0, UV.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: ck("frontlineRoundEnd:comeback")
-            }), (0, wk.jsxs)("span", {
+              children: lV("frontlineRoundEnd:comeback")
+            }), (0, UV.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, wk.jsx)("b", {
+              children: [(0, UV.jsx)("b", {
                 className: "Friendly",
-                children: Jk
-              }), " \u2013 ", (0, wk.jsx)("b", {
+                children: yV
+              }), " \u2013 ", (0, UV.jsx)("b", {
                 className: "Enemy",
-                children: dk
+                children: IV
               })]
             })]
           })]
-        }), Mk.length > 0 && (0, wk.jsxs)("div", {
+        }), MV.length > 0 && (0, UV.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": Mk.length
+            "--columns": MV.length
           },
-          children: [(0, wk.jsx)(hk.Suspense, {
+          children: [(0, UV.jsx)(iV.Suspense, {
             fallback: null,
-            children: (0, wk.jsx)(Gm, {
+            children: (0, UV.jsx)(GG, {
               className: "FrontlineRoundEndLineup",
-              players: nk
+              players: LV
             })
-          }), Mk.map((kk => (0, wk.jsx)(dm, {
-            mvp: jk[kk],
-            place: kk
-          }, kk)))]
-        }), (0, wk.jsx)("div", {
+          }), MV.map((VV => (0, UV.jsx)(yG, {
+            mvp: XV[VV],
+            place: VV
+          }, VV)))]
+        }), (0, UV.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: ck("frontlineRoundEnd:nextFront", {
-            map: Zk,
-            seconds: String(Gk)
+          children: lV("frontlineRoundEnd:nextFront", {
+            map: dV,
+            seconds: String(FV)
           })
         })]
       });
-      var ek
+      var jV
     }));
 
-    function dm(kk) {
+    function yG(VV) {
       let {
-        mvp: mk,
-        place: Gk
-      } = kk;
+        mvp: GV,
+        place: FV
+      } = VV;
       const {
-        t: Qk
-      } = (0, ik.F)(), [hk, ck, xk, Hk, Jk] = mk, [dk, Zk] = Qk(function(kk, mk) {
-        return 1 === mk && "damage" !== kk ? `frontlineRoundEnd:${kk}One` : `frontlineRoundEnd:${kk}`
-      }(xk, Hk), {
+        t: kV
+      } = (0, TV.D)(), [iV, lV, fV, KV, yV] = GV, [IV, dV] = kV(function(VV, GV) {
+        return 1 === GV && "damage" !== VV ? `frontlineRoundEnd:${VV}One` : `frontlineRoundEnd:${VV}`
+      }(fV, KV), {
         name: "\0",
-        count: Hk.toLocaleString()
+        count: KV.toLocaleString()
       }).split("\0");
-      return (0, wk.jsxs)("div", {
-        className: Rk()("FrontlineMvpCard", `Place-${Gk+1}`, `Team-${ck}`),
+      return (0, UV.jsxs)("div", {
+        className: tV()("FrontlineMvpCard", `Place-${FV+1}`, `Team-${lV}`),
         style: {
-          "--revealMs": `${Qm[Gk]}ms`
+          "--revealMs": `${FG[FV]}ms`
         },
-        children: [(0, wk.jsx)("i", {
+        children: [(0, UV.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, wk.jsx)("i", {
+        }), (0, UV.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, wk.jsx)("div", {
+        }), (0, UV.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: Qk(xm[Gk])
-        }), (0, wk.jsxs)("div", {
+          children: kV(lG[FV])
+        }), (0, UV.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [dk, (0, wk.jsx)("span", {
+          children: [IV, (0, UV.jsx)("span", {
             className: "FrontlineMvpName",
-            children: hk
-          }), Zk]
-        }), (0, wk.jsx)("div", {
+            children: iV
+          }), dV]
+        }), (0, UV.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: Jk
+          children: yV
         })]
       })
     }
-    const Zm = function(kk, mk, Gk, Qk) {
+    const IG = function(VV, GV, FV, kV) {
       let {
-        localPlayerId: Hk
-      } = Qk;
-      const Jk = new ak,
-        dk = new km;
-      let Zk = null,
-        jk = null,
-        Mk = null,
-        nk = null,
-        ek = null,
-        Xk = [!1, !1];
-      const Uk = () => {
-        var kk, mk;
-        const [Gk, Qk] = Xk;
-        null === (kk = jk) || void 0 === kk || kk.pT(!Gk), null === (mk = Mk) || void 0 === mk || mk.pT(!Qk)
+        localPlayerId: KV
+      } = kV;
+      const yV = new CV,
+        IV = new QV;
+      let dV = null,
+        XV = null,
+        MV = null,
+        LV = null,
+        jV = null,
+        RV = [!1, !1];
+      const eV = () => {
+        var VV, GV;
+        const [FV, kV] = RV;
+        null === (VV = XV) || void 0 === VV || VV.Um(!FV), null === (GV = MV) || void 0 === GV || GV.Um(!kV)
       };
       return {
-        onCreate: kk => {
-          Zk = kk, jk = new qk(kk, Hk), Mk = new xk.d(kk, Hk), nk = new Fk(Jk), Uk(), ek = (0, ck.S)((0, hk.createElement)(hk.Fragment, null, (0, hk.createElement)(tk, {
-            hud: Jk,
-            crosshair: jk,
-            damage: Mk,
-            markers: nk
-          }), (0, hk.createElement)(Hm, {
-            controller: dk
+        onCreate: VV => {
+          dV = VV, XV = new oV(VV, KV), MV = new fV.b(VV, KV), LV = new NV(yV), eV(), jV = (0, lV.Q)((0, iV.createElement)(iV.Fragment, null, (0, iV.createElement)(WV, {
+            hud: yV,
+            crosshair: XV,
+            damage: MV,
+            markers: LV
+          }), (0, iV.createElement)(fG, {
+            controller: IV
           })))
         },
         onClose: () => {
-          var kk, mk, Gk, Qk;
-          null === (kk = ek) || void 0 === kk || kk(), null === (mk = jk) || void 0 === mk || mk.dispose(), jk = null, null === (Gk = Mk) || void 0 === Gk || Gk.dispose(), Mk = null, null === (Qk = nk) || void 0 === Qk || Qk.points.dispose(), nk = null, Zk = null
+          var VV, GV, FV, kV;
+          null === (VV = jV) || void 0 === VV || VV(), null === (GV = XV) || void 0 === GV || GV.dispose(), XV = null, null === (FV = MV) || void 0 === FV || FV.dispose(), MV = null, null === (kV = LV) || void 0 === kV || kV.points.dispose(), LV = null, dV = null
         },
-        onAfterRender: (kk, mk) => {
-          var Gk, Qk, hk, ck, xk;
-          null === (Gk = jk) || void 0 === Gk || Gk.frame(kk, mk.tanHalfFovY), null === (Qk = Mk) || void 0 === Qk || Qk.frame(mk.cameraHeading), null === (hk = nk) || void 0 === hk || hk.frame(mk, null !== (ck = null === (xk = Zk) || void 0 === xk ? void 0 : xk.getPositionView(Hk)) && void 0 !== ck ? ck : null)
+        onAfterRender: (VV, GV) => {
+          var FV, kV, iV, lV, fV;
+          null === (FV = XV) || void 0 === FV || FV.frame(VV, GV.tanHalfFovY), null === (kV = MV) || void 0 === kV || kV.frame(GV.cameraHeading), null === (iV = LV) || void 0 === iV || iV.frame(GV, null !== (lV = null === (fV = dV) || void 0 === fV ? void 0 : fV.getPositionView(KV)) && void 0 !== lV ? lV : null)
         },
-        onReceivedMessageFromServer: (kk, mk) => {
-          "frontlineHud" === kk ? Jk.fj(mk) : "frontlineScoreboard" === kk ? Jk.receiveScoreboard(mk) : "frontlineRoundEnd" === kk ? dk.fj(mk) : "frontlinePrefs" === kk && (Xk = mk, Uk())
+        onReceivedMessageFromServer: (VV, GV) => {
+          "frontlineHud" === VV ? yV.WX(GV) : "frontlineScoreboard" === VV ? yV.receiveScoreboard(GV) : "frontlineRoundEnd" === VV ? IV.WX(GV) : "frontlinePrefs" === VV && (RV = GV, eV())
         }
       }
     }
   },
-  65752: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck
+  65618: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => lV
     });
-    var Qk = Gk(68),
-      hk = Gk(1322);
-    const ck = (0, Qk.memo)((function(kk) {
+    var kV = FV(76),
+      iV = FV(1444);
+    const lV = (0, kV.memo)((function(VV) {
       let {
-        controller: mk
-      } = kk;
-      return (0, hk.jsxs)("div", {
+        controller: GV
+      } = VV;
+      return (0, iV.jsxs)("div", {
         className: "DamageFeedback",
-        ref: mk.bindElement,
-        children: [(0, hk.jsx)("div", {
+        ref: GV.bindElement,
+        children: [(0, iV.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, hk.jsx)("div", {
+          children: (0, iV.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, hk.jsx)("div", {
+        }), (0, iV.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  65743: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => dk
+  65613: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => IV
     });
-    var Qk = Gk(4260),
-      hk = Gk(27);
-    const ck = "DamageFeedbackArcsShown",
-      xk = "DamageFeedbackLowShown",
-      Hk = .45,
-      Jk = .2;
-    class dk {
-      constructor(kk, mk) {
+    var kV = FV(4309),
+      iV = FV(27);
+    const lV = "DamageFeedbackArcsShown",
+      fV = "DamageFeedbackLowShown",
+      KV = .45,
+      yV = .2;
+    class IV {
+      constructor(VV, GV) {
         let {
-          arcs: Gk = !0,
-          edgeGlow: Qk = !0,
-          lowHealthShade: ck = !0,
-          enabled: xk = !0
+          arcs: FV = !0,
+          edgeGlow: kV = !0,
+          lowHealthShade: lV = !0,
+          enabled: fV = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = kk, this.localPlayerId = mk, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = VV, this.localPlayerId = GV, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.YQ = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = kk => {
-          var mk, Gk;
-          this.clearHits(), this.root = kk, this.lowLayer = null !== (mk = null === kk || void 0 === kk ? void 0 : kk.querySelector(".DamageFeedbackLow")) && void 0 !== mk ? mk : null, this.arcLayer = null !== (Gk = null === kk || void 0 === kk ? void 0 : kk.querySelector(".DamageFeedbackArcs")) && void 0 !== Gk ? Gk : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.ak = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = VV => {
+          var GV, FV;
+          this.clearHits(), this.root = VV, this.lowLayer = null !== (GV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".DamageFeedbackLow")) && void 0 !== GV ? GV : null, this.arcLayer = null !== (FV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".DamageFeedbackArcs")) && void 0 !== FV ? FV : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: Gk,
-          edgeGlow: Qk,
-          lowHealthShade: ck
-        }, this.enabled = xk, this.token = hk.l.subscribe("damagedByOtherPlayer", (kk => {
+          arcs: FV,
+          edgeGlow: kV,
+          lowHealthShade: lV
+        }, this.enabled = fV, this.token = iV.i.subscribe("damagedByOtherPlayer", (VV => {
           let {
-            direction: mk,
-            wQ: Gk
-          } = kk;
-          this.onHurt(mk, Gk)
+            direction: GV,
+            ck: FV
+          } = VV;
+          this.onHurt(GV, FV)
         })), this.syncHealth(), this.showBodyClasses()
       }
-      pT(kk) {
-        kk !== this.enabled && (this.enabled = kk, this.showBodyClasses(), kk || this.clearHits(), this.showRoot())
+      Um(VV) {
+        VV !== this.enabled && (this.enabled = VV, this.showBodyClasses(), VV || this.clearHits(), this.showRoot())
       }
-      frame(kk) {
-        this.syncHealth(), this.cameraHeading = kk;
-        for (const mk of this.arcs) this.drawArcAngle(mk)
+      frame(VV) {
+        this.syncHealth(), this.cameraHeading = VV;
+        for (const GV of this.arcs) this.drawArcAngle(GV)
       }
       dispose() {
-        hk.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(ck, xk)
+        iV.i.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(lV, fV)
       }
       showBodyClasses() {
-        document.body.classList.toggle(ck, this.enabled && this.parts.arcs), document.body.classList.toggle(xk, this.enabled && this.parts.lowHealthShade)
+        document.body.classList.toggle(lV, this.enabled && this.parts.arcs), document.body.classList.toggle(fV, this.enabled && this.parts.lowHealthShade)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        var kk;
-        const mk = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          Gk = null !== (kk = null === mk || void 0 === mk ? void 0 : mk.watchingId) && void 0 !== kk ? kk : null;
-        Gk !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+        var VV;
+        const GV = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          FV = null !== (VV = null === GV || void 0 === GV ? void 0 : GV.watchingId) && void 0 !== VV ? VV : null;
+        FV !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.clearHits()), this.readWatching = Gk);
-        const hk = (0, Qk.d)(mk, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          ck = (0, Qk.d)(mk, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          xk = (0, Qk.d)(mk, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(hk, this.readHealth) && Object.is(ck, this.readShield) && Object.is(xk, this.readMaxHealth)) return;
-        if (this.readHealth = hk, this.readShield = ck, this.readMaxHealth = xk, null === hk || void 0 === hk || !xk) return this.lastHealthPool = null, this.maxHealth = null, this.YQ = 1, this.dead = !1, void this.drawLow();
-        const Hk = hk + (null !== ck && void 0 !== ck ? ck : 0);
-        if (null !== this.lastHealthPool && Hk < this.lastHealthPool) {
-          const kk = performance.now(),
-            mk = (this.lastHealthPool - Hk) / xk;
-          this.lastDrop = kk - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + mk,
+        }, this.clearHits()), this.readWatching = FV);
+        const iV = (0, kV.e)(GV, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          lV = (0, kV.e)(GV, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          fV = (0, kV.e)(GV, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(iV, this.readHealth) && Object.is(lV, this.readShield) && Object.is(fV, this.readMaxHealth)) return;
+        if (this.readHealth = iV, this.readShield = lV, this.readMaxHealth = fV, null === iV || void 0 === iV || !fV) return this.lastHealthPool = null, this.maxHealth = null, this.ak = 1, this.dead = !1, void this.drawLow();
+        const KV = iV + (null !== lV && void 0 !== lV ? lV : 0);
+        if (null !== this.lastHealthPool && KV < this.lastHealthPool) {
+          const VV = performance.now(),
+            GV = (this.lastHealthPool - KV) / fV;
+          this.lastDrop = VV - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + GV,
             at: this.lastDrop.at
           } : {
-            frac: mk,
-            at: kk
+            frac: GV,
+            at: VV
           }
         }
-        this.dead = hk <= 0, this.dead && this.clearHits(), this.lastHealthPool = Hk, this.maxHealth = xk, this.YQ = hk > 0 ? hk / xk : 1, this.drawLow()
+        this.dead = iV <= 0, this.dead && this.clearHits(), this.lastHealthPool = KV, this.maxHealth = fV, this.ak = iV > 0 ? iV / fV : 1, this.drawLow()
       }
-      onHurt(kk, mk) {
+      onHurt(VV, GV) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const Gk = Math.min(1, this.takeDamageFrac(mk) / .3);
-        null !== kk && this.parts.arcs && this.showArc(kk, Gk), this.parts.edgeGlow && this.flashEdge(null === kk ? null : kk - this.cameraHeading, .4 + .6 * Gk)
+        const FV = Math.min(1, this.takeDamageFrac(GV) / .3);
+        null !== VV && this.parts.arcs && this.showArc(VV, FV), this.parts.edgeGlow && this.flashEdge(null === VV ? null : VV - this.cameraHeading, .4 + .6 * FV)
       }
-      takeDamageFrac(kk) {
-        if (void 0 !== kk && this.maxHealth) return kk / this.maxHealth;
+      takeDamageFrac(VV) {
+        if (void 0 !== VV && this.maxHealth) return VV / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: mk
+          frac: GV
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, mk
+        }, GV
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const kk = jk((Hk - this.YQ) / .25),
-          mk = jk((Jk - this.YQ) / .15000000000000002),
-          Gk = this.YQ < Hk;
-        this.lowLayer.classList.toggle("Active", Gk), this.lowLayer.classList.toggle("Critical", this.YQ < Jk), this.lowLayer.style.opacity = String(Gk ? .55 + .3 * kk + .15 * mk : 0)
+        const VV = XV((KV - this.ak) / .25),
+          GV = XV((yV - this.ak) / .15000000000000002),
+          FV = this.ak < KV;
+        this.lowLayer.classList.toggle("Active", FV), this.lowLayer.classList.toggle("Critical", this.ak < yV), this.lowLayer.style.opacity = String(FV ? .55 + .3 * VV + .15 * GV : 0)
       }
-      showArc(kk, mk) {
-        var Gk, Qk;
+      showArc(VV, GV) {
+        var FV, kV;
         if (!this.arcLayer) return;
-        let hk = this.arcs.find((mk => Zk(mk.direction, kk) < .6));
-        if (!hk) {
-          const mk = document.createElement("div");
-          mk.className = "DamageFeedbackArc", mk.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(mk), hk = {
-            element: mk,
-            direction: kk,
+        let iV = this.arcs.find((GV => dV(GV.direction, VV) < .6));
+        if (!iV) {
+          const GV = document.createElement("div");
+          GV.className = "DamageFeedbackArc", GV.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(GV), iV = {
+            element: GV,
+            direction: VV,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(hk)
+          }, this.arcs.push(iV)
         }
-        hk.direction = kk, this.drawArcAngle(hk);
-        const ck = hk.fade ? Number(getComputedStyle(hk.element).opacity) : 0;
-        null === (Gk = hk.fade) || void 0 === Gk || Gk.cancel(), null === (Qk = hk.pop) || void 0 === Qk || Qk.cancel(), hk.element.style.opacity = "1";
-        const xk = hk.element.animate([{
-          opacity: ck
+        iV.direction = VV, this.drawArcAngle(iV);
+        const lV = iV.fade ? Number(getComputedStyle(iV.element).opacity) : 0;
+        null === (FV = iV.fade) || void 0 === FV || FV.cancel(), null === (kV = iV.pop) || void 0 === kV || kV.cancel(), iV.element.style.opacity = "1";
+        const fV = iV.element.animate([{
+          opacity: lV
         }, {
           opacity: 1
         }], 144);
-        hk.fade = xk, hk.pop = hk.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * mk
+        iV.fade = fV, iV.pop = iV.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * GV
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const Hk = hk;
-        xk.onfinish = () => {
-          if (Hk.fade !== xk) return;
-          const kk = Hk.element.animate([{
+        const KV = iV;
+        fV.onfinish = () => {
+          if (KV.fade !== fV) return;
+          const VV = KV.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1455,168 +1286,168 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          kk.startTime = xk.startTime, Hk.fade = kk, kk.onfinish = () => {
-            Hk.fade === kk && (Hk.element.remove(), Mk(this.arcs, Hk))
+          VV.startTime = fV.startTime, KV.fade = VV, VV.onfinish = () => {
+            KV.fade === VV && (KV.element.remove(), MV(this.arcs, KV))
           }
         }
       }
-      drawArcAngle(kk) {
-        const mk = kk.direction - this.cameraHeading;
-        (null === kk.drawnAngle || Math.abs(mk - kk.drawnAngle) > .005) && (kk.drawnAngle = mk, kk.element.style.rotate = `${mk}rad`)
+      drawArcAngle(VV) {
+        const GV = VV.direction - this.cameraHeading;
+        (null === VV.drawnAngle || Math.abs(GV - VV.drawnAngle) > .005) && (VV.drawnAngle = GV, VV.element.style.rotate = `${GV}rad`)
       }
-      flashEdge(kk, mk) {
-        var Gk, Qk, hk;
+      flashEdge(VV, GV) {
+        var FV, kV, iV;
         if (!this.root) return;
-        let ck = this.flashes.find((mk => null === mk.angle || null === kk ? mk.angle === kk : Zk(mk.angle, kk) < .5));
-        if (!ck) {
-          const mk = document.createElement("div");
-          mk.className = "DamageFeedbackFlash";
-          const Gk = mk.appendChild(document.createElement("div"));
-          Gk.className = "DamageFeedbackFlashGlow", this.root.insertBefore(mk, this.arcLayer), ck = {
-            element: mk,
-            glow: Gk,
-            angle: kk,
+        let lV = this.flashes.find((GV => null === GV.angle || null === VV ? GV.angle === VV : dV(GV.angle, VV) < .5));
+        if (!lV) {
+          const GV = document.createElement("div");
+          GV.className = "DamageFeedbackFlash";
+          const FV = GV.appendChild(document.createElement("div"));
+          FV.className = "DamageFeedbackFlashGlow", this.root.insertBefore(GV, this.arcLayer), lV = {
+            element: GV,
+            glow: FV,
+            angle: VV,
             level: 0,
             animation: null
-          }, this.flashes.push(ck)
+          }, this.flashes.push(lV)
         }
-        const xk = null === (Gk = ck.animation) || void 0 === Gk || null === (Qk = Gk.effect) || void 0 === Qk ? void 0 : Qk.getComputedTiming().progress,
-          Hk = null === xk || void 0 === xk ? 0 : ck.level * (1 - xk);
-        ck.level = Math.min(1, Math.max(mk, Hk + .6 * mk)), ck.angle = kk;
+        const fV = null === (FV = lV.animation) || void 0 === FV || null === (kV = FV.effect) || void 0 === kV ? void 0 : kV.getComputedTiming().progress,
+          KV = null === fV || void 0 === fV ? 0 : lV.level * (1 - fV);
+        lV.level = Math.min(1, Math.max(GV, KV + .6 * GV)), lV.angle = VV;
         const {
-          x: Jk,
-          y: dk,
-          rx: jk,
-          ry: nk
-        } = function(kk, mk) {
-          const Gk = window.innerWidth,
-            Qk = window.innerHeight;
-          if (null === kk) return {
-            x: Gk / 2,
-            y: Qk / 2,
+          x: yV,
+          y: IV,
+          rx: XV,
+          ry: LV
+        } = function(VV, GV) {
+          const FV = window.innerWidth,
+            kV = window.innerHeight;
+          if (null === VV) return {
+            x: FV / 2,
+            y: kV / 2,
             rx: 0,
             ry: 0
           };
-          const hk = Math.sin(kk),
-            ck = -Math.cos(kk),
-            xk = Gk / 2 / Math.max(1e-6, Math.abs(hk)),
-            Hk = Qk / 2 / Math.max(1e-6, Math.abs(ck)),
-            Jk = Math.min(xk, Hk),
-            dk = Math.round(Gk / 2 + hk * Jk),
-            Zk = Math.round(Qk / 2 + ck * Jk),
-            jk = Qk / 100 * (.85 + .25 * mk),
-            Mk = xk <= Hk,
-            nk = Math.round((Mk ? 30 : 74) * jk),
-            ek = Math.round((Mk ? 58 : 26) * jk);
+          const iV = Math.sin(VV),
+            lV = -Math.cos(VV),
+            fV = FV / 2 / Math.max(1e-6, Math.abs(iV)),
+            KV = kV / 2 / Math.max(1e-6, Math.abs(lV)),
+            yV = Math.min(fV, KV),
+            IV = Math.round(FV / 2 + iV * yV),
+            dV = Math.round(kV / 2 + lV * yV),
+            XV = kV / 100 * (.85 + .25 * GV),
+            MV = fV <= KV,
+            LV = Math.round((MV ? 30 : 74) * XV),
+            jV = Math.round((MV ? 58 : 26) * XV);
           return {
-            x: dk,
-            y: Zk,
-            rx: nk,
-            ry: ek
+            x: IV,
+            y: dV,
+            rx: LV,
+            ry: jV
           }
-        }(kk, ck.level), {
-          style: ek
-        } = ck.glow;
-        ck.glow.classList.toggle("Everywhere", null === kk), ek.setProperty("--glowX", `${Jk}px`), ek.setProperty("--glowY", `${dk}px`), ek.setProperty("--glowRx", `${jk}px`), ek.setProperty("--glowRy", `${nk}px`), ck.element.style.transformOrigin = `${Jk}px ${dk}px`, null === (hk = ck.animation) || void 0 === hk || hk.cancel();
-        const Xk = ck.element.animate([{
+        }(VV, lV.level), {
+          style: jV
+        } = lV.glow;
+        lV.glow.classList.toggle("Everywhere", null === VV), jV.setProperty("--glowX", `${yV}px`), jV.setProperty("--glowY", `${IV}px`), jV.setProperty("--glowRx", `${XV}px`), jV.setProperty("--glowRy", `${LV}px`), lV.element.style.transformOrigin = `${yV}px ${IV}px`, null === (iV = lV.animation) || void 0 === iV || iV.cancel();
+        const RV = lV.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: ck.level,
+          opacity: lV.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * ck.level,
+          opacity: .8 * lV.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * ck.level
+          duration: 520 + 180 * lV.level
         });
-        ck.animation = Xk;
-        const Uk = ck;
-        Xk.onfinish = () => {
-          Uk.animation === Xk && (Uk.element.remove(), Mk(this.flashes, Uk))
+        lV.animation = RV;
+        const eV = lV;
+        RV.onfinish = () => {
+          eV.animation === RV && (eV.element.remove(), MV(this.flashes, eV))
         }
       }
       clearHits() {
-        for (const Qk of this.arcs) {
-          var kk, mk;
-          null === (kk = Qk.fade) || void 0 === kk || kk.cancel(), Qk.fade = null, null === (mk = Qk.pop) || void 0 === mk || mk.cancel(), Qk.element.remove()
+        for (const kV of this.arcs) {
+          var VV, GV;
+          null === (VV = kV.fade) || void 0 === VV || VV.cancel(), kV.fade = null, null === (GV = kV.pop) || void 0 === GV || GV.cancel(), kV.element.remove()
         }
         this.arcs.length = 0;
-        for (const Qk of this.flashes) {
-          var Gk;
-          null === (Gk = Qk.animation) || void 0 === Gk || Gk.cancel(), Qk.element.remove()
+        for (const kV of this.flashes) {
+          var FV;
+          null === (FV = kV.animation) || void 0 === FV || FV.cancel(), kV.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function Zk(kk, mk) {
-      return Math.abs(Math.atan2(Math.sin(kk - mk), Math.cos(kk - mk)))
+    function dV(VV, GV) {
+      return Math.abs(Math.atan2(Math.sin(VV - GV), Math.cos(VV - GV)))
     }
 
-    function jk(kk) {
-      return Math.max(0, Math.min(1, kk))
+    function XV(VV) {
+      return Math.max(0, Math.min(1, VV))
     }
 
-    function Mk(kk, mk) {
-      const Gk = kk.indexOf(mk); - 1 !== Gk && kk.splice(Gk, 1)
+    function MV(VV, GV) {
+      const FV = VV.indexOf(GV); - 1 !== FV && VV.splice(FV, 1)
     }
   },
-  9513: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk
+  9567: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV
     });
-    const Qk = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const kV = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function hk(kk) {
-      return null === Qk ? Array.from(kk) : Array.from(Qk.segment(kk), (kk => {
+    function iV(VV) {
+      return null === kV ? Array.from(VV) : Array.from(kV.segment(VV), (VV => {
         let {
-          segment: mk
-        } = kk;
-        return mk
+          segment: GV
+        } = VV;
+        return GV
       }))
     }
   },
-  65519: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      g: () => ck
+  65374: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV,
+      f: () => lV
     });
-    const Qk = new WeakMap;
+    const kV = new WeakMap;
 
-    function hk(kk) {
-      let mk = Qk.get(kk);
-      return mk || (mk = {
-        hidden: kk.hidden,
+    function iV(VV) {
+      let GV = kV.get(VV);
+      return GV || (GV = {
+        hidden: VV.hidden,
         x: NaN,
         y: NaN
-      }, Qk.set(kk, mk)), mk
+      }, kV.set(VV, GV)), GV
     }
 
-    function ck(kk, mk) {
-      const Gk = hk(kk);
-      Gk.hidden !== mk && (Gk.hidden = mk, kk.hidden = mk)
+    function lV(VV, GV) {
+      const FV = iV(VV);
+      FV.hidden !== GV && (FV.hidden = GV, VV.hidden = GV)
     }
 
-    function xk(kk, mk, Gk) {
-      const Qk = hk(kk);
-      Qk.x === mk && Qk.y === Gk || (Qk.x = mk, Qk.y = Gk, kk.style.translate = `${mk}vw ${Gk}vh`)
+    function fV(VV, GV, FV) {
+      const kV = iV(VV);
+      kV.x === GV && kV.y === FV || (kV.x = GV, kV.y = FV, VV.style.translate = `${GV}vw ${FV}vh`)
     }
   },
-  9903: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Qk
+  9951: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => kV
     });
-    const Qk = {
+    const kV = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1778,4 +1609,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

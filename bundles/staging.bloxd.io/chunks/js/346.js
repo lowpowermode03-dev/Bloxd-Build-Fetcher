@@ -1,220 +1,279 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  44111: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI
+  44293: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => MV,
+      g: () => yV,
+      h: () => dV
     });
-    var AI = eI(1800),
-      XI = eI(844);
-
-    function aI() {
-      return Date.now() - performance.now()
-    }
-    class KI {
+    var kV = FV(2653),
+      iV = FV(1692),
+      lV = FV(43966),
+      fV = FV(43970),
+      KV = FV(43980);
+    const yV = new class {
       constructor() {
-        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = aI(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, XI.g)(), this.webView = "undefined" !== typeof navigator && (0, AI.j)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = II => {
-          for (const LI of II) this.viewChanges.push([LI.time, LI.isIntersecting]);
-          this.viewChanges.length > 8 && this.viewChanges.splice(0, this.viewChanges.length - 8)
-        }, this.onHeartbeat = () => {
-          const II = performance.now();
-          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, II - this.lastTimerMs), this.lastTimerMs = II
-        }, this.onBlur = () => {
-          this.focused = !1, this.blurred = !0
-        }, this.onFocus = () => {
-          this.focused = !0
-        }, this.onLifecycle = () => {
-          this.resumed = !0
+        this.members = new Map
+      }
+      apply(VV) {
+        const GV = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const kV of VV.tV) {
+          let VV = this.members.get(kV.qV);
+          if (VV || (VV = {
+              name: null,
+              settings: {}
+            }, this.members.set(kV.qV, VV), GV.added.push(kV.qV)), null !== kV.AV && (VV.name = kV.AV), null !== kV.TV || kV.cV.length > 0) {
+            const FV = null === kV.TV ? {} : JSON.parse(kV.TV);
+            Object.assign(VV.settings, FV);
+            for (const GV of kV.cV) delete VV.settings[GV], FV[GV] = void 0;
+            GV.settingChanges.push({
+              playerId: kV.qV,
+              settings: FV
+            })
+          }
         }
-      }
-      watch() {
-        if (!this.watching && (this.watching = !0, this.focused = document.hasFocus(), window.addEventListener("blur", this.onBlur), window.addEventListener("focus", this.onFocus), document.addEventListener("freeze", this.onLifecycle), document.addEventListener("resume", this.onLifecycle), "undefined" !== typeof IntersectionObserver)) {
-          const II = document.createElement("div");
-          II.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", II.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(II), this.viewSentinel = II, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(II)
+        for (const kV of VV.pV) {
+          const VV = this.members.get(kV);
+          var FV;
+          if (VV) this.members.delete(kV), GV.removed.push({
+            playerId: kV,
+            name: null !== (FV = VV.name) && void 0 !== FV ? FV : void 0
+          })
         }
+        return GV
       }
-      animationFrame() {
-        this.rafs++
+      has(VV) {
+        return this.members.has(VV)
       }
-      paced() {
-        (0 === this.held || this.heldAtRaf < this.rafs - 1) && (this.heldRunStartMs = 1 === this.rafs ? this.startMs : performance.now()), this.held++, this.heldAtRaf = this.rafs
+      ids() {
+        return [...this.members.keys()]
       }
-      words(II, LI) {
-        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          AI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const XI = II ? this.rafs - 1 : this.rafs;
-        return function(II) {
-          let LI = 0 === II.rafs ? "raf:none" : "raf:some";
-          return LI += II.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", II.held > 0 && (LI += " pace:held"), II.heldRunMs > 1e4 && (LI += " pace:stalled"), II.blurred && (LI += " blur"), II.resumed && (LI += " resumed"), II.embedded && (LI += " embedded"), II.offscreen && (LI += " offscreen"), II.clockGainMs > 2e3 && (LI += " clockjump"), II.webView && (LI += " wv"), II.linkRead && (LI += " links:read"), II.joinEarly && (LI += " join:early"), LI
-        }({
-          clockGainMs: aI() - this.startClockOffsetMs,
-          rafs: XI,
-          longestTimerGapMs: this.seenTimers(LI).longestGapMs,
-          held: this.held,
-          heldRunMs: this.held > 0 && this.heldAtRaf === XI ? performance.now() - this.heldRunStartMs : 0,
-          blurred: this.blurred,
-          resumed: this.resumed,
-          embedded: this.embedded,
-          offscreen: this.offscreenIn(LI),
-          webView: this.webView,
-          linkRead: eI >= this.startMs && eI <= LI,
-          joinEarly: AI
+      getName(VV) {
+        var GV, FV;
+        return null !== (GV = null === (FV = this.members.get(VV)) || void 0 === FV ? void 0 : FV.name) && void 0 !== GV ? GV : void 0
+      }
+      getSettings(VV) {
+        var GV;
+        return null === (GV = this.members.get(VV)) || void 0 === GV ? void 0 : GV.settings
+      }
+      getSetting(VV, GV) {
+        var FV;
+        return null === (FV = this.members.get(VV)) || void 0 === FV ? void 0 : FV.settings[GV]
+      }
+      clear() {
+        this.members.clear()
+      }
+    };
+    let IV = {};
+
+    function dV(VV) {
+      return IV[VV]
+    }
+    const XV = new iV.b;
+
+    function MV(VV) {
+      return XV.add(VV)
+    }
+
+    function LV(VV) {
+      XV.callEach(VV, "a roster listener")
+    }(0, KV.o)(lV.T, (VV => {
+      const GV = (0, fV.h)(lV.T, VV);
+      if (void 0 === GV) return;
+      const FV = GV.tV.some((VV => {
+          let {
+            qV: GV,
+            AV: FV
+          } = VV;
+          return null !== FV && yV.has(GV) && yV.getName(GV) !== FV
+        })),
+        {
+          added: iV,
+          removed: KV,
+          settingChanges: IV
+        } = yV.apply(GV),
+        dV = new Set;
+      for (const kV of IV)
+        for (const VV in kV.settings) dV.add(VV);
+      const XV = FV || iV.length > 0 || KV.length > 0;
+      (XV || dV.has("hideNameSeed")) && function() {
+        const VV = new Map;
+        for (const GV of yV.ids()) {
+          const FV = yV.getName(GV),
+            kV = yV.getSetting(GV, "hideNameSeed");
+          void 0 !== FV && void 0 !== kV && null !== kV && VV.set(FV, kV)
+        }
+        kV.b.replaceAll(VV)
+      }(), LV({
+        kind: "roster",
+        members: XV,
+        settings: dV
+      })
+    })), (0, KV.o)(lV.L, (VV => {
+      const GV = (0, fV.h)(lV.L, VV);
+      if (void 0 !== GV) {
+        for (const {
+            yi: VV,
+            Ii: FV,
+            di: kV
+          }
+          of GV) IV[VV] = {
+          ...IV[VV],
+          [FV]: kV
+        };
+        LV({
+          kind: "cosmetics",
+          updates: GV
         })
       }
-      seenTimers(II) {
-        return {
-          timers: this.timers,
-          longestGapMs: Math.max(this.longestTimerGapMs, II - this.lastTimerMs)
-        }
-      }
-      seen(II) {
-        return {
-          spanMs: Math.max(II - this.startMs, 0),
-          rafs: this.rafs,
-          ...this.seenTimers(II)
-        }
-      }
-      restart(II) {
-        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = II, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = II, this.startClockOffsetMs = aI(), this.blurred = !this.focused, this.resumed = !1
-      }
-      pause() {
-        null !== this.heartbeat && (clearInterval(this.heartbeat), this.heartbeat = null)
-      }
-      stop() {
-        var II, LI;
-        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (II = this.viewObserver) || void 0 === II || II.disconnect(), this.viewObserver = null, null === (LI = this.viewSentinel) || void 0 === LI || LI.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
-      }
-      offscreenIn(II) {
-        let LI = !0;
-        for (const [eI, AI] of this.viewChanges)
-          if (eI <= this.startMs + 1e3) LI = AI;
-          else if (eI <= II - 1e3 && !AI) return !0;
-        return !LI
-      }
-    }
+    })), (0, KV.i)((() => {
+      yV.clear(), IV = {}, kV.b.clear(), LV({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, KV.l)((() => {
+      yV.clear(), LV({
+        kind: "reset",
+        resume: !0
+      })
+    }))
   },
-  44134: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => XI,
-      g: () => aI
+  55260: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      packetTapSource: () => MV
     });
-    let AI = Number.NEGATIVE_INFINITY;
+    var kV = FV(2674),
+      iV = FV(43945),
+      lV = FV(7847),
+      fV = FV(44293),
+      KV = FV(41823),
+      yV = FV(21),
+      IV = (FV(1837), FV(42346), FV(7861));
 
-    function XI() {
-      AI = performance.now()
-    }
-
-    function aI(II, LI) {
-      return LI - AI <= II
-    }
-  },
-  44105: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => AI
-    });
-    const AI = {
-      stop: () => AI,
-      fade: () => AI,
-      rate: () => AI,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => AI,
-      setPannerAttr: () => AI,
-      setPosition: () => AI,
-      setMuffle: () => AI
-    }
-  },
-  44142: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => uI,
-      h: () => GI,
-      j: () => fI
-    });
-    var AI = eI(7679),
-      XI = eI(4100),
-      aI = eI(7548);
-    let KI = !1,
-      SI = !1;
-
-    function fI(II) {
-      KI = !0;
-      try {
-        II()
-      } finally {
-        KI = !1
+    function dV(VV) {
+      const GV = VV.host(),
+        FV = [],
+        kV = [NaN, NaN, NaN];
+      let lV = Number.MAX_SAFE_INTEGER,
+        fV = !1;
+      if (null !== GV && void 0 !== GV && GV.isCoreRunning)
+        if (GV.api.readPosition(GV.api.localId, kV)) {
+          fV = GV.chunks.isLoaded(kV[0], kV[1], kV[2]);
+          const VV = GV.api.apiView;
+          lV = Math.max(Math.abs(iV.w.localVel(VV, 0, 0)), Math.abs(iV.w.localVel(VV, 0, 1)), Math.abs(iV.w.localVel(VV, 0, 2))), fV || FV.push("the player's chunk isn't stored")
+        } else FV.push("the local player hasn't spawned");
+      else FV.push("no game session");
+      const KV = VV.header();
+      let dV = !0;
+      if (VV.rendererBound()) {
+        var XV, MV;
+        const VV = null !== (XV = null === KV || void 0 === KV ? void 0 : KV.firstView) && void 0 !== XV ? XV : IV.nb.NotYet,
+          GV = null !== (MV = null === KV || void 0 === KV ? void 0 : KV.renderPending) && void 0 !== MV ? MV : 0;
+        VV === IV.nb.NotYet && (dV = !1, FV.push("the first view hasn't drawn")), 0 !== GV && (dV = !1, FV.push(`${GV} renderer jobs pending`))
+      }
+      const LV = fV ? 0 : 1;
+      return {
+        gameState: yV.e.get("gameState"),
+        playerChunkReady: fV,
+        pendingChunks: LV,
+        pendingByQueue: {
+          playerChunk: LV
+        },
+        sceneReady: dV,
+        notReady: FV,
+        playerPosition: kV,
+        playerSpeed: lV
       }
     }
+    const XV = [
+      [0, 0, 0],
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 1, 0],
+      [0, -1, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
 
-    function GI(II, LI) {
-      if (KI) return !1;
-      switch (II) {
-        case AI.S.MouseDown:
-        case AI.S.MouseUp:
-        case AI.S.TouchStart:
-        case AI.S.TouchEnd:
-        case AI.S.TouchCancel:
-        case AI.S.TouchButton:
-          return !0;
-        case AI.S.KeyDown:
-        case AI.S.KeyUp:
-          return 0 === (LI & XI.f.Repeat) && !(0, aI.i)(document.activeElement);
-        default:
-          return !1
+    function MV(VV) {
+      const GV = () => {
+          const VV = (0, KV.g)();
+          return null !== VV && void 0 !== VV && VV.isCoreRunning ? VV : null
+        },
+        FV = [0, 0, 0];
+      return {
+        loadState: () => {
+          const FV = dV({
+              host: KV.g,
+              ...VV
+            }),
+            kV = GV(),
+            [lV, fV, yV] = FV.playerPosition;
+          let IV = 0;
+          if (kV && Number.isFinite(lV) && Number.isFinite(fV) && Number.isFinite(yV))
+            for (const [VV, GV, KV] of XV) kV.chunks.isLoaded(lV + VV * iV.J, fV + GV * iV.J, yV + KV * iV.J) || IV++;
+          else IV = 1;
+          return {
+            ...FV,
+            pendingChunks: IV,
+            pendingByQueue: {
+              ...FV.pendingByQueue,
+              toRequest: IV,
+              pending: 0
+            }
+          }
+        },
+        ticksRun: () => {
+          var GV, FV;
+          return null !== (GV = null === (FV = VV.header()) || void 0 === FV ? void 0 : FV.tickIndex) && void 0 !== GV ? GV : null
+        },
+        pose: () => {
+          const VV = GV();
+          if (null === VV || void 0 === VV || !VV.api.readPosition(VV.api.localId, FV)) return null;
+          const kV = VV.api.apiView;
+          return {
+            p: [FV[0], FV[1], FV[2]],
+            h: iV.w.heading(kV, 0),
+            pi: iV.w.pitch(kV, 0)
+          }
+        },
+        eye: () => {
+          const VV = GV();
+          if (!VV) return null;
+          const FV = VV.api.apiView;
+          return [iV.w.YGV(FV, 0, 0), iV.w.YGV(FV, 0, 1), iV.w.YGV(FV, 0, 2)]
+        },
+        look: VV => {
+          const FV = GV();
+          return !!FV && (FV.clientApi.turnCamera([VV[0], VV[1], VV[2]], 0), !0)
+        },
+        move: VV => {
+          var FV;
+          const kV = GV();
+          return null !== (FV = null === kV || void 0 === kV ? void 0 : kV.padMove(VV.x, VV.y, VV.speed, VV.headingOffset, VV.padBits, 0)) && void 0 !== FV && FV
+        },
+        blockAt: (VV, FV, kV) => {
+          const iV = GV();
+          return iV ? iV.chunks.Af(VV, FV, kV) : null
+        },
+        roomPlayers: () => fV.g.ids().length,
+        otherPlayerNames: () => {
+          var VV;
+          const FV = null === (VV = GV()) || void 0 === VV ? void 0 : VV.api.localId;
+          return fV.g.ids().filter((VV => +VV !== FV)).map((VV => fV.g.getName(VV))).filter((VV => !!VV))
+        },
+        clientOption: VV => kV.b.values[VV],
+        onTicks: VV => (0, lV.u)((GV => {
+          GV > 0 && VV()
+        }))
       }
-    }
-
-    function uI(II) {
-      SI || (SI = !0, queueMicrotask((() => {
-        SI = !1, II()
-      })))
-    }
-  },
-  44256: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => AI
-    });
-    const AI = 2e3
-  },
-  44260: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => KI,
-      d: () => aI,
-      h: () => XI
-    });
-    let AI = null;
-
-    function XI(II) {
-      AI = II
-    }
-
-    function aI(II) {
-      AI === II && (AI = null)
-    }
-
-    function KI() {
-      var II;
-      null === (II = AI) || void 0 === II || II()
-    }
-  },
-  44115: (II, LI, eI) => {
-    function AI(II, LI) {
-      if (!Object.prototype.hasOwnProperty.call(II, LI)) throw new TypeError("attempted to use private field on non-instance");
-      return II
-    }
-    eI.d(LI, {
-      e: () => AI
-    })
-  },
-  44121: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => XI
-    });
-    var AI = 0;
-
-    function XI(II) {
-      return "__private_" + AI++ + "_" + II
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

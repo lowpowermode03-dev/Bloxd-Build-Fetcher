@@ -1,2344 +1,2350 @@
 export const id = 5;
 export const ids = [5];
 export const modules = {
-  45180: (II, LI, eI) => {
-    II.exports = eI.p + "static/media/bloxd_wasm_webgl_bg.8cf5c30dcec8ae9083db.wasm"
+  45234: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/bloxd_wasm_webgl_bg.9150ae52a5eff2cba73f.wasm"
   },
-  45175: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      bloxdWasmWebgl: () => PL
+  45225: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      bloxdWasmWebgl: () => zG
     });
-    var AI = {};
-    eI.r(AI), eI.d(AI, {
-      OH: () => XI,
-      iR: () => aI,
-      Renderer: () => KI,
-      dH: () => gL,
-      ve: () => SI,
-      default: () => tL,
-      fY: () => fI,
-      qII: () => GI,
-      initSync: () => qL,
-      we: () => uI,
-      JR: () => yI,
-      tII: () => TI,
-      Ip: () => HI,
-      fR: () => vI,
-      wT: () => cI,
-      mT: () => JI,
-      UT: () => BI,
-      sT: () => hI,
-      WT: () => pI,
-      FT: () => zI,
-      lT: () => dI,
-      rR: () => CI,
-      tH: () => wI,
-      nT: () => mI,
-      gR: () => UI,
-      bR: () => sI,
-      gII: () => WI,
-      kR: () => FI,
-      oR: () => lI,
-      Aq: () => nI,
-      mq: () => DI,
-      Zq: () => OI,
-      vY: () => MI,
-      Yq: () => NI,
-      bq: () => ZI,
-      oq: () => jI,
-      rY: () => QI,
-      DT: () => iI,
-      OT: () => VI,
-      RP: () => EI
+    var kV = {};
+    FV.r(kV), FV.d(kV, {
+      xL: () => iV,
+      nH: () => lV,
+      Renderer: () => fV,
+      UL: () => NG,
+      BG: () => KV,
+      default: () => sG,
+      UW: () => yV,
+      iGV: () => IV,
+      initSync: () => xG,
+      EG: () => dV,
+      DH: () => XV,
+      lGV: () => MV,
+      ZY: () => LV,
+      jH: () => jV,
+      aM: () => RV,
+      mM: () => eV,
+      EM: () => gV,
+      uM: () => YV,
+      rM: () => wV,
+      WM: () => oV,
+      vM: () => OV,
+      fn: () => tV,
+      fj: () => qV,
+      nM: () => AV,
+      Rx: () => TV,
+      Cx: () => cV,
+      fGV: () => pV,
+      vx: () => aV,
+      Nx: () => BV,
+      lN: () => mV,
+      fN: () => DV,
+      yN: () => CV,
+      Qv: () => UV,
+      pN: () => JV,
+      mN: () => EV,
+      JN: () => uV,
+      lH: () => rV,
+      xM: () => ZV,
+      sM: () => WV,
+      zN: () => vV
     });
-    class XI {
+    class iV {
       __destroy_into_raw() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, bI.unregister(this), II
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, bV.unregister(this), VV
       }
       free() {
-        if (this.__wbg_generation !== tI) return void(this.__wbg_ptr = 0);
-        const II = this.__destroy_into_raw();
-        YL.Tt0W(II, 0)
+        if (this.__wbg_generation !== sV) return void(this.__wbg_ptr = 0);
+        const VV = this.__destroy_into_raw();
+        PG.exdZ(VV, 0)
       }
-      static EY() {
-        return YL.wODa() >>> 0
+      static iH() {
+        return PG.ZKnE() >>> 0
       }
-      Lk() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.hV3W(this.__wbg_ptr)
+      Cz() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.nCnM(this.__wbg_ptr)
       }
-      Xk() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.eXE7(this.__wbg_ptr) >>> 0
+      FQ() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.DDlx(this.__wbg_ptr) >>> 0
       }
-      Gk(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.Bbd4(this.__wbg_ptr, II, LI, eI) >>> 0
+      JQ(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.qpBH(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      Nk(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.APOQ(this.__wbg_ptr, II, LI, eI) >>> 0
+      Y1(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.QXBC(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      Zk() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.sl4F(this.__wbg_ptr) >>> 0
+      E1() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.gmUr(this.__wbg_ptr) >>> 0
       }
-      Qk(II, LI, eI, AI, XI, aI, KI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.PeJf(this.__wbg_ptr, II, LI, eI, AI, XI, aI, KI)
+      R7(VV, GV, FV, kV, iV, lV, fV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.iPUZ(this.__wbg_ptr, VV, GV, FV, kV, iV, lV, fV)
       }
-      Vk(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.die7(this.__wbg_ptr, II, LI, eI) >>> 0
+      N7(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Y1Iv(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      Yk() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.eyLD(this.__wbg_ptr) >>> 0
+      I5() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.ozmp(this.__wbg_ptr) >>> 0
       }
-      Rk() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.ZJR6(this.__wbg_ptr) >>> 0
-      }
-      W8() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.rENe(this.__wbg_ptr) >>> 0
-      }
-      craft(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.mAwB(this.__wbg_ptr, II, LI, eI) >>> 0
-      }
-      I5(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.rHR9(this.__wbg_ptr, II, LI, eI) >>> 0
+      Y5() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Q3QM(this.__wbg_ptr) >>> 0
       }
       B5() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.d03h(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.kxcy(this.__wbg_ptr) >>> 0
       }
-      Y5(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.gwHX(this.__wbg_ptr, II) >>> 0
+      craft(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Ju1k(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      o5(II, LI, eI, AI, XI, aI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.HukZ(this.__wbg_ptr, II, LI, eI, AI, XI, aI) >>> 0
-      }
-      G9() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.XQ02(this.__wbg_ptr) >>> 0
+      H0(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Jpsn(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
       J9() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.kEE8(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.i81N(this.__wbg_ptr) >>> 0
       }
-      i9(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.zMLr(this.__wbg_ptr, II) >>> 0
+      F_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.OBzn(this.__wbg_ptr, VV) >>> 0
       }
-      I6(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.Qnrx(this.__wbg_ptr, II) >>> 0
+      k_(VV, GV, FV, kV, iV, lV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.LB6C(this.__wbg_ptr, VV, GV, FV, kV, iV, lV) >>> 0
       }
-      H6(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.sHon(this.__wbg_ptr, II) >>> 0
+      i_() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.jMJM(this.__wbg_ptr) >>> 0
       }
-      w6(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.wVoU(this.__wbg_ptr, II) >>> 0
+      f_() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.zJrB(this.__wbg_ptr) >>> 0
       }
-      H0(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.Sw4c(this.__wbg_ptr, II) >>> 0
+      y_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.uKxG(this.__wbg_ptr, VV) >>> 0
       }
-      f4() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = YL.wUmT(this.__wbg_ptr);
-        var LI = SL(II[0], II[1]).slice();
-        return YL.ysSm(II[0], 4 * II[1], 4), LI
+      L_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.lzsr(this.__wbg_ptr, VV) >>> 0
       }
-      frame(II, LI, eI, AI, XI, aI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.q3FA(this.__wbg_ptr, II, LI, eI, AI, XI, aI) >>> 0
+      j_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.bTFp(this.__wbg_ptr, VV) >>> 0
       }
-      O4(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return 0 !== YL.riuM(this.__wbg_ptr, II)
+      R_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.S7XW(this.__wbg_ptr, VV) >>> 0
       }
-      RH() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.EXPG(this.__wbg_ptr) >>> 0
+      e_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.MNQU(this.__wbg_ptr, VV) >>> 0
       }
-      q4(II, LI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.PTiU(this.__wbg_ptr, II, LI) >>> 0
+      q_() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.dD3v(this.__wbg_ptr);
+        var GV = KG(VV[0], VV[1]).slice();
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
       }
-      o4(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.HHFW(this.__wbg_ptr, II) >>> 0
+      frame(VV, GV, FV, kV, iV, lV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.HTNJ(this.__wbg_ptr, VV, GV, FV, kV, iV, lV) >>> 0
       }
-      Z2() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.jrL1(this.__wbg_ptr) >>> 0
+      B_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return 0 !== PG.EnO0(this.__wbg_ptr, VV)
       }
-      N7() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.hdeE(this.__wbg_ptr) >>> 0
+      ij() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.NSqp(this.__wbg_ptr) >>> 0
       }
-      lH() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.KlGj(this.__wbg_ptr) >>> 0
+      m_(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.CflV(this.__wbg_ptr, VV, GV) >>> 0
       }
-      R7(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.RqUn(this.__wbg_ptr, II, LI, eI, AI, XI) >>> 0
+      U_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.kNFr(this.__wbg_ptr, VV) >>> 0
       }
-      K3(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.D7FQ(this.__wbg_ptr, II, LI, eI) >>> 0
+      J_() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.AS4X(this.__wbg_ptr) >>> 0
       }
-      J3(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.C4Al(this.__wbg_ptr, II, LI, eI, AI) >>> 0
+      E_() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.AidZ(this.__wbg_ptr) >>> 0
       }
-      Y1(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.dBnP(this.__wbg_ptr, II, LI, eI) >>> 0
+      vL() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.VKzk(this.__wbg_ptr) >>> 0
       }
-      L_(II, LI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.KGXQ(this.__wbg_ptr, II, LI) >>> 0
+      r_(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.DJa5(this.__wbg_ptr, VV, GV, FV, kV, iV) >>> 0
       }
-      e_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.uXUq(this.__wbg_ptr, II) >>> 0
+      v_(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.wclY(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      dD() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.PVrp(this.__wbg_ptr) >>> 0
+      S_(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.v8yb(this.__wbg_ptr, VV, GV, FV, kV) >>> 0
       }
-      S_() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.Faac(this.__wbg_ptr) >>> 0
+      P_(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.KQMq(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      jH() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.KOdB(this.__wbg_ptr) >>> 0
+      n_(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Eiwd(this.__wbg_ptr, VV, GV) >>> 0
       }
-      f_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.m4Fs(this.__wbg_ptr, II) >>> 0
+      x_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.z0Wb(this.__wbg_ptr, VV) >>> 0
       }
-      y_() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.DOus(this.__wbg_ptr) >>> 0
+      zC() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Vp4l(this.__wbg_ptr) >>> 0
       }
-      T_() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.kqZr(this.__wbg_ptr) >>> 0
+      N_() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.eebM(this.__wbg_ptr) >>> 0
       }
-      constructor(II, LI) {
-        const eI = YL.ORGm(II, LI);
-        return this.__wbg_ptr = eI, this.__wbg_generation = tI, bI.register(this, this.__wbg_ptr, this), this
+      bL() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.jQiV(this.__wbg_ptr) >>> 0
       }
-      J_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.UegL(this.__wbg_ptr, II) >>> 0
+      b_(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.jWUX(this.__wbg_ptr, VV) >>> 0
       }
-      av() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.p77T(this.__wbg_ptr) >>> 0
-      }
-      B_(II, LI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.nNKt(this.__wbg_ptr, II, LI) >>> 0
-      }
-      p_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.sLyF(this.__wbg_ptr, II) >>> 0
-      }
-      m_(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.Ottx(this.__wbg_ptr, II, LI, eI, AI) >>> 0
-      }
-      h_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.l9OW(this.__wbg_ptr, II) >>> 0
-      }
-      U_() {
-        this.__wbg_generation !== tI && PI("OH"), YL.liJr(this.__wbg_ptr)
-      }
-      F_() {
-        this.__wbg_generation !== tI && PI("OH"), YL.eYlX(this.__wbg_ptr)
-      }
-      ZH(II, LI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.juqJ(this.__wbg_ptr, II, LI) >>> 0
-      }
-      l_(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.eViL(this.__wbg_ptr, II)
-      }
-      n_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.WxxR(this.__wbg_ptr, II)
-      }
-      M_() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.Xzlp(this.__wbg_ptr) >>> 0
-      }
-      xH() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.bjXT(this.__wbg_ptr) >>> 0
+      h_() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.xuoR(this.__wbg_ptr) >>> 0
       }
       Q_() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.su5p(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.Ci7v(this.__wbg_ptr) >>> 0
       }
-      K8(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.KTp2(this.__wbg_ptr, II) >>> 0
+      constructor(VV, GV) {
+        const FV = PG.qMmR(VV, GV);
+        return this.__wbg_ptr = FV, this.__wbg_generation = sV, bV.register(this, this.__wbg_ptr, this), this
       }
-      i_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.atMh(this.__wbg_ptr, II) >>> 0
+      K8(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.aLaf(this.__wbg_ptr, VV) >>> 0
       }
-      E_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.tU2n(this.__wbg_ptr, II) >>> 0
+      ej() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.HA4L(this.__wbg_ptr) >>> 0
       }
-      x_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.qzGI(this.__wbg_ptr, II) >>> 0
+      W8(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.uJpx(this.__wbg_ptr, VV, GV) >>> 0
       }
-      salvage(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.PQFd(this.__wbg_ptr, II, LI, eI) >>> 0
+      J3(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.dU71(this.__wbg_ptr, VV) >>> 0
       }
-      Y_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.v3qG(this.__wbg_ptr, II) >>> 0
+      K4(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.JSda(this.__wbg_ptr, VV, GV, FV, kV) >>> 0
       }
-      r_() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.BV9Z(this.__wbg_ptr) >>> 0
+      K3(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.mMv0(this.__wbg_ptr, VV) >>> 0
       }
-      R_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.uh4m(this.__wbg_ptr, II) >>> 0
+      o4() {
+        this.__wbg_generation !== sV && zV("xL"), PG.fgbz(this.__wbg_ptr)
       }
-      VH(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.p4Gv(this.__wbg_ptr, II)
+      O4() {
+        this.__wbg_generation !== sV && zV("xL"), PG.F9N4(this.__wbg_ptr)
       }
-      q_(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.NbRd(this.__wbg_ptr, II)
+      zL(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.hCZJ(this.__wbg_ptr, VV, GV) >>> 0
       }
-      P_(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return 0 !== YL.miMU(this.__wbg_ptr, IL(II))
+      W4(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.y1vp(this.__wbg_ptr, VV)
       }
-      k_(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.QJHX(this.__wbg_ptr, II, LI, eI, AI) >>> 0
+      Z2(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.MPGh(this.__wbg_ptr, VV)
       }
-      TY(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        const AI = NL(II, YL.cyXA, YL.d8kg),
-          XI = rL,
-          aI = nL(LI, YL.cyXA),
-          KI = rL,
-          SI = OL(eI, YL.cyXA),
-          fI = rL;
-        return 0 !== YL.ueAW(this.__wbg_ptr, AI, XI, aI, KI, SI, fI)
+      I6() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.F3VR(this.__wbg_ptr) >>> 0
       }
-      o_(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.XlSF(this.__wbg_ptr, II)
+      Gj() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.lPiJ(this.__wbg_ptr) >>> 0
       }
-      LII(II, LI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return 0 !== YL.jR8Y(this.__wbg_ptr, II, LI)
+      H6() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.E7Xg(this.__wbg_ptr) >>> 0
       }
-      eII(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.OFuD(this.__wbg_ptr, II) >>> 0
+      o5(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.vP1j(this.__wbg_ptr, VV) >>> 0
       }
-      QH(II, LI) {
-        this.__wbg_generation !== tI && PI("OH"), YL.rZrd(this.__wbg_ptr, II, LI)
+      VVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.IWCR(this.__wbg_ptr, VV) >>> 0
       }
-      W4(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.uNCg(this.__wbg_ptr, IL(II))
+      GVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.ktkk(this.__wbg_ptr, VV) >>> 0
       }
-      AII(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.Jfbf(this.__wbg_ptr, II)
+      FVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.RnyM(this.__wbg_ptr, VV) >>> 0
       }
-      XII(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.CaRq(this.__wbg_ptr, II, LI, eI) >>> 0
+      salvage(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.rTgW(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      aII(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.eimq(this.__wbg_ptr, II) >>> 0
+      kVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.gg2C(this.__wbg_ptr, VV) >>> 0
       }
-      KII(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.Ifx8(this.__wbg_ptr, II)
+      iVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.zfAn(this.__wbg_ptr) >>> 0
       }
-      VY(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.KRWA(this.__wbg_ptr, II)
+      lVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.N1xp(this.__wbg_ptr, VV) >>> 0
       }
-      SII(II) {
-        this.__wbg_generation !== tI && PI("OH"), LL(II, KI), II.__wbg_generation !== tI && PI("Renderer");
-        var LI = II.__destroy_into_raw();
-        YL.lyKW(this.__wbg_ptr, LI)
+      Vj(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.xuZN(this.__wbg_ptr, VV)
       }
-      GII(II, LI, eI, AI, XI, aI) {
-        this.__wbg_generation !== tI && PI("OH");
-        var KI = WL(II) ? 0 : lL(II, YL.cyXA),
-          SI = rL;
-        const fI = DL(LI, YL.cyXA),
-          GI = rL,
-          uI = ML(eI, YL.cyXA),
-          yI = rL,
-          TI = nL(AI, YL.cyXA),
-          HI = rL;
-        return 0 !== YL.Vmvi(this.__wbg_ptr, KI, SI, fI, GI, uI, yI, TI, HI, XI, aI)
+      fVV(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.rTAv(this.__wbg_ptr, VV)
       }
-      cD(II, LI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return 0 !== YL.afKZ(this.__wbg_ptr, II, LI)
+      KVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return 0 !== PG.lu5m(this.__wbg_ptr, VG(VV))
       }
-      uII(II) {
-        this.__wbg_generation !== tI && PI("OH"), YL.oEHd(this.__wbg_ptr, !WL(II), WL(II) ? 0 : II)
+      yVV(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.UFvv(this.__wbg_ptr, VV, GV, FV, kV) >>> 0
       }
-      yII(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("OH");
-        var aI = WL(XI) ? 0 : DL(XI, YL.cyXA),
-          KI = rL;
-        YL.llug(this.__wbg_ptr, II, LI, eI, AI, aI, KI)
+      zW(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        const kV = JG(VV, PG.NZrm, PG.QPCV),
+          iV = HG,
+          lV = mG(GV, PG.NZrm),
+          fV = HG,
+          KV = CG(FV, PG.NZrm),
+          yV = HG;
+        return 0 !== PG.WbOg(this.__wbg_ptr, kV, iV, lV, fV, KV, yV)
       }
-      TII(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("OH");
-        const XI = ML(II, YL.cyXA),
-          aI = rL,
-          KI = nL(LI, YL.cyXA),
-          SI = rL,
-          fI = ML(eI, YL.cyXA),
-          GI = rL;
-        return 0 !== YL.ln0u(this.__wbg_ptr, XI, aI, KI, SI, fI, GI, WL(AI) ? 0 : IL(AI))
+      IVV(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.bIvd(this.__wbg_ptr, VV)
       }
-      HII(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        const LI = NL(II, YL.cyXA, YL.d8kg),
-          eI = rL;
-        return 0 !== YL.vn96(this.__wbg_ptr, LI, eI)
+      dVV(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return 0 !== PG.Uix6(this.__wbg_ptr, VV, GV)
       }
-      vII() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = YL.ddEc(this.__wbg_ptr);
-        return II === Number.MAX_SAFE_INTEGER ? void 0 : II
+      XVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.xbY2(this.__wbg_ptr, VV) >>> 0
       }
-      cII(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.PITr(this.__wbg_ptr, II) >>> 0
+      hL(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.zojR(this.__wbg_ptr, VV, GV)
       }
-      bY() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.IJ0y(this.__wbg_ptr) >>> 0
+      p_(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.aNxB(this.__wbg_ptr, VG(VV))
       }
-      JII() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = YL.lIps(this.__wbg_ptr);
-        var LI = SL(II[0], II[1]).slice();
-        return YL.ysSm(II[0], 4 * II[1], 4), LI
+      MVV(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.AoaR(this.__wbg_ptr, VV)
       }
-      BII() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = YL.jsR1(this.__wbg_ptr);
-        return 16777215 === II ? void 0 : 0 !== II
+      jVV(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.HGsd(this.__wbg_ptr, VV, GV, FV) >>> 0
       }
-      iH(II) {
-        this.__wbg_generation !== tI && PI("OH");
-        const LI = YL.oori(this.__wbg_ptr, II);
-        var eI = XL(LI[0], LI[1]).slice();
-        return YL.ysSm(LI[0], 8 * LI[1], 8), eI
+      RVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.jASn(this.__wbg_ptr, VV) >>> 0
       }
-      hII() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = YL.hBlj(this.__wbg_ptr);
-        var LI = KL(II[0], II[1]);
-        return YL.ysSm(II[0], 4 * II[1], 4), LI
+      eVV(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.NMTI(this.__wbg_ptr, VV)
       }
-      pII(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.wlAg(this.__wbg_ptr, II, LI, eI, AI, XI) >>> 0
+      qP(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.xhL3(this.__wbg_ptr, VV)
       }
-      zII() {
-        this.__wbg_generation !== tI && PI("OH");
-        const II = YL.V8GG(this.__wbg_ptr);
-        var LI = KL(II[0], II[1]);
-        return YL.ysSm(II[0], 4 * II[1], 4), LI
+      gVV(VV) {
+        this.__wbg_generation !== sV && zV("xL"), GG(VV, fV), VV.__wbg_generation !== sV && zV("Renderer");
+        var GV = VV.__destroy_into_raw();
+        PG.GOnD(this.__wbg_ptr, GV)
       }
-      K4(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("OH");
-        const AI = nL(II, YL.cyXA),
-          XI = rL;
-        YL.viKu(this.__wbg_ptr, AI, XI, LI, WL(eI) ? 16777215 : eI ? 1 : 0)
+      oVV(VV, GV, FV, kV, iV, lV) {
+        this.__wbg_generation !== sV && zV("xL");
+        var fV = pG(VV) ? 0 : BG(VV, PG.NZrm),
+          KV = HG;
+        const yV = DG(GV, PG.NZrm),
+          IV = HG,
+          dV = UG(FV, PG.NZrm),
+          XV = HG,
+          MV = mG(kV, PG.NZrm),
+          LV = HG;
+        return 0 !== PG.Vjj6(this.__wbg_ptr, fV, KV, yV, IV, dV, XV, MV, LV, iV, lV)
       }
-      dII() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.NpEx(this.__wbg_ptr) >>> 0
+      ZC(VV, GV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return 0 !== PG.qdXs(this.__wbg_ptr, VV, GV)
       }
-      CII() {
-        this.__wbg_generation !== tI && PI("OH");
-        return YL.tRsT(this.__wbg_ptr) >>> 0
+      OVV(VV) {
+        this.__wbg_generation !== sV && zV("xL"), PG.vyj9(this.__wbg_ptr, !pG(VV), pG(VV) ? 0 : VV)
+      }
+      tVV(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("xL");
+        var lV = pG(iV) ? 0 : DG(iV, PG.NZrm),
+          fV = HG;
+        PG.t439(this.__wbg_ptr, VV, GV, FV, kV, lV, fV)
+      }
+      qVV(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("xL");
+        const iV = UG(VV, PG.NZrm),
+          lV = HG,
+          fV = mG(GV, PG.NZrm),
+          KV = HG,
+          yV = UG(FV, PG.NZrm),
+          IV = HG;
+        return 0 !== PG.LcOA(this.__wbg_ptr, iV, lV, fV, KV, yV, IV, pG(kV) ? 0 : VG(kV))
+      }
+      AVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        const GV = JG(VV, PG.NZrm, PG.QPCV),
+          FV = HG;
+        return 0 !== PG.MYZI(this.__wbg_ptr, GV, FV)
+      }
+      TVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.MVwO(this.__wbg_ptr);
+        return VV === Number.MAX_SAFE_INTEGER ? void 0 : VV
+      }
+      cVV(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.MAme(this.__wbg_ptr, VV) >>> 0
+      }
+      IH() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.xnrf(this.__wbg_ptr) >>> 0
+      }
+      pVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.X1WX(this.__wbg_ptr);
+        var GV = KG(VV[0], VV[1]).slice();
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
+      }
+      aVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.hMAd(this.__wbg_ptr);
+        return 16777215 === VV ? void 0 : 0 !== VV
+      }
+      QL(VV) {
+        this.__wbg_generation !== sV && zV("xL");
+        const GV = PG.E1YW(this.__wbg_ptr, VV);
+        var FV = iG(GV[0], GV[1]).slice();
+        return PG.gC55(GV[0], 8 * GV[1], 8), FV
+      }
+      BVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.vNZH(this.__wbg_ptr);
+        var GV = fG(VV[0], VV[1]);
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
+      }
+      mVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.I8xh(this.__wbg_ptr);
+        var GV = fG(VV[0], VV[1]);
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
+      }
+      DVV(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.F9jK(this.__wbg_ptr, VV, GV, FV, kV, iV) >>> 0
+      }
+      CVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        const VV = PG.oTG3(this.__wbg_ptr);
+        var GV = fG(VV[0], VV[1]);
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
+      }
+      Y_(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("xL");
+        const kV = mG(VV, PG.NZrm),
+          iV = HG;
+        PG.NfiR(this.__wbg_ptr, kV, iV, GV, pG(FV) ? 16777215 : FV ? 1 : 0)
+      }
+      UVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.iFsr(this.__wbg_ptr) >>> 0
+      }
+      JVV() {
+        this.__wbg_generation !== sV && zV("xL");
+        return PG.gD7u(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (XI.prototype[Symbol.dispose] = XI.prototype.free);
-    class aI {
+    Symbol.dispose && (iV.prototype[Symbol.dispose] = iV.prototype.free);
+    class lV {
       __destroy_into_raw() {
-        this.__wbg_generation !== tI && PI("iR");
-        const II = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, kI.unregister(this), II
+        this.__wbg_generation !== sV && zV("nH");
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, hV.unregister(this), VV
       }
       free() {
-        if (this.__wbg_generation !== tI) return void(this.__wbg_ptr = 0);
-        const II = this.__destroy_into_raw();
-        YL.JDWC(II, 0)
+        if (this.__wbg_generation !== sV) return void(this.__wbg_ptr = 0);
+        const VV = this.__destroy_into_raw();
+        PG.mQ47(VV, 0)
       }
-      attach(II) {
-        this.__wbg_generation !== tI && PI("iR"), LL(II, XI), II.__wbg_generation !== tI && PI("OH");
-        return 0 !== YL.geNf(this.__wbg_ptr, II.__wbg_ptr)
+      attach(VV) {
+        this.__wbg_generation !== sV && zV("nH"), GG(VV, iV), VV.__wbg_generation !== sV && zV("xL");
+        return 0 !== PG.sISf(this.__wbg_ptr, VV.__wbg_ptr)
       }
       attached() {
-        this.__wbg_generation !== tI && PI("iR");
-        return 0 !== YL.tLnR(this.__wbg_ptr)
+        this.__wbg_generation !== sV && zV("nH");
+        return 0 !== PG.VTm2(this.__wbg_ptr)
       }
-      close(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        const LI = YL.U7Qx(this.__wbg_ptr, II);
-        var eI = fL(LI[0], LI[1]).slice();
-        return YL.ysSm(LI[0], 1 * LI[1], 1), eI
+      close(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const GV = PG.C0BR(this.__wbg_ptr, VV);
+        var FV = yG(GV[0], GV[1]).slice();
+        return PG.gC55(GV[0], 1 * GV[1], 1), FV
       }
-      wII() {
-        this.__wbg_generation !== tI && PI("iR");
-        return YL.MC9N(this.__wbg_ptr)
+      EVV() {
+        this.__wbg_generation !== sV && zV("nH");
+        return PG.iJux(this.__wbg_ptr)
       }
       detach() {
-        this.__wbg_generation !== tI && PI("iR"), YL.Rbhc(this.__wbg_ptr)
+        this.__wbg_generation !== sV && zV("nH"), PG.RwYh(this.__wbg_ptr)
       }
-      mII(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        return YL.WhlR(this.__wbg_ptr, II)
+      uVV(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        return PG.YaZk(this.__wbg_ptr, VV)
       }
-      UII() {
-        this.__wbg_generation !== tI && PI("iR");
-        return YL.aOyl(this.__wbg_ptr) >>> 0
+      rVV() {
+        this.__wbg_generation !== sV && zV("nH");
+        return PG.RH3c(this.__wbg_ptr) >>> 0
       }
-      sII() {
-        this.__wbg_generation !== tI && PI("iR");
-        return YL.olw3(this.__wbg_ptr) >>> 0
+      ZVV() {
+        this.__wbg_generation !== sV && zV("nH");
+        return PG.YMk7(this.__wbg_ptr) >>> 0
       }
-      frame(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        return YL.WvPy(this.__wbg_ptr, II) >>> 0
+      frame(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        return PG.cX5t(this.__wbg_ptr, VV) >>> 0
       }
-      FII(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const XI = DL(AI, YL.cyXA),
-          aI = rL;
-        return YL.cs6l(this.__wbg_ptr, II, LI, eI, XI, aI)
+      vVV(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const iV = DG(kV, PG.NZrm),
+          lV = HG;
+        return PG.ZlP8(this.__wbg_ptr, VV, GV, FV, iV, lV)
       }
-      lII() {
-        this.__wbg_generation !== tI && PI("iR");
-        return 0 !== YL.H6ZE(this.__wbg_ptr)
+      SVV() {
+        this.__wbg_generation !== sV && zV("nH");
+        return 0 !== PG.JYBU(this.__wbg_ptr)
       }
-      nII(II, LI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const eI = DL(LI, YL.cyXA),
-          AI = rL;
-        YL.pNSr(this.__wbg_ptr, II, eI, AI)
+      PVV(VV, GV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const FV = DG(GV, PG.NZrm),
+          kV = HG;
+        PG.KdRB(this.__wbg_ptr, VV, FV, kV)
       }
       constructor() {
-        const II = YL.oziw();
-        return this.__wbg_ptr = II, this.__wbg_generation = tI, kI.register(this, this.__wbg_ptr, this), this
+        const VV = PG.r40g();
+        return this.__wbg_ptr = VV, this.__wbg_generation = sV, hV.register(this, this.__wbg_ptr, this), this
       }
-      open(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("iR");
-        return 0 !== YL.gGlC(this.__wbg_ptr, II, LI, eI, AI)
+      open(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("nH");
+        return 0 !== PG.uh9d(this.__wbg_ptr, VV, GV, FV, kV)
       }
-      orbit(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        const LI = YL.nUSo(this.__wbg_ptr, II);
-        var eI = XL(LI[0], LI[1]).slice();
-        return YL.ysSm(LI[0], 8 * LI[1], 8), eI
+      orbit(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const GV = PG.RufB(this.__wbg_ptr, VV);
+        var FV = iG(GV[0], GV[1]).slice();
+        return PG.gC55(GV[0], 8 * GV[1], 8), FV
       }
-      WII() {
-        this.__wbg_generation !== tI && PI("iR");
-        const II = YL.P4x7(this.__wbg_ptr);
-        var LI = SL(II[0], II[1]).slice();
-        return YL.ysSm(II[0], 4 * II[1], 4), LI
+      WVV() {
+        this.__wbg_generation !== sV && zV("nH");
+        const VV = PG.xql7(this.__wbg_ptr);
+        var GV = KG(VV[0], VV[1]).slice();
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
       }
-      replay(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        return YL.qvVJ(this.__wbg_ptr, II) >>> 0
+      replay(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        return PG.Do6f(this.__wbg_ptr, VV) >>> 0
       }
-      resize(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("iR"), YL.YWqd(this.__wbg_ptr, II, LI, eI)
+      resize(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("nH"), PG.iPmp(this.__wbg_ptr, VV, GV, FV)
       }
-      DII(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        const LI = DL(II, YL.cyXA),
-          eI = rL;
-        return 0 !== YL.j7nP(this.__wbg_ptr, LI, eI)
+      HVV(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const GV = DG(VV, PG.NZrm),
+          FV = HG;
+        return 0 !== PG.Hvvb(this.__wbg_ptr, GV, FV)
       }
-      OII(II, LI, eI, AI, XI, aI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const KI = OL(eI, YL.cyXA),
-          SI = rL,
-          fI = NL(AI, YL.cyXA, YL.d8kg),
-          GI = rL,
-          uI = NL(XI, YL.cyXA, YL.d8kg),
-          yI = rL,
-          TI = OL(aI, YL.cyXA),
-          HI = rL;
-        YL.Rd85(this.__wbg_ptr, II, LI, KI, SI, fI, GI, uI, yI, TI, HI)
+      nVV(VV, GV, FV, kV, iV, lV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const fV = CG(FV, PG.NZrm),
+          KV = HG,
+          yV = JG(kV, PG.NZrm, PG.QPCV),
+          IV = HG,
+          dV = JG(iV, PG.NZrm, PG.QPCV),
+          XV = HG,
+          MV = CG(lV, PG.NZrm),
+          LV = HG;
+        PG.hXQJ(this.__wbg_ptr, VV, GV, fV, KV, yV, IV, dV, XV, MV, LV)
       }
-      NII(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const aI = NL(LI, YL.cyXA, YL.d8kg),
-          KI = rL;
-        return YL.yN0g(this.__wbg_ptr, II, aI, KI, eI, AI, XI) >>> 0
+      sVV(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const lV = JG(GV, PG.NZrm, PG.QPCV),
+          fV = HG;
+        return PG.frQd(this.__wbg_ptr, VV, lV, fV, FV, kV, iV) >>> 0
       }
-      ZII(II) {
-        this.__wbg_generation !== tI && PI("iR"), YL.khp4(this.__wbg_ptr, II)
+      NVV(VV) {
+        this.__wbg_generation !== sV && zV("nH"), PG.xeQW(this.__wbg_ptr, VV)
       }
-      jII(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const aI = NL(eI, YL.cyXA, YL.d8kg),
-          KI = rL;
-        return YL.Bz71(this.__wbg_ptr, II, LI, aI, KI, AI, XI) >>> 0
+      zVV(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const lV = JG(FV, PG.NZrm, PG.QPCV),
+          fV = HG;
+        return PG.icfX(this.__wbg_ptr, VV, GV, lV, fV, kV, iV) >>> 0
       }
-      QII(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const XI = NL(LI, YL.cyXA, YL.d8kg),
-          aI = rL,
-          KI = NL(eI, YL.cyXA, YL.d8kg),
-          SI = rL,
-          fI = NL(AI, YL.cyXA, YL.d8kg),
-          GI = rL;
-        YL.YEXQ(this.__wbg_ptr, II, XI, aI, KI, SI, fI, GI)
+      bVV(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const iV = JG(GV, PG.NZrm, PG.QPCV),
+          lV = HG,
+          fV = JG(FV, PG.NZrm, PG.QPCV),
+          KV = HG,
+          yV = JG(kV, PG.NZrm, PG.QPCV),
+          IV = HG;
+        PG.zHfB(this.__wbg_ptr, VV, iV, lV, fV, KV, yV, IV)
       }
-      iII(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("iR"), YL.M0TV(this.__wbg_ptr, II, LI, eI, AI)
+      hVV(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("nH"), PG.fQjQ(this.__wbg_ptr, VV, GV, FV, kV)
       }
-      EII(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const aI = NL(eI, YL.cyXA, YL.d8kg),
-          KI = rL,
-          SI = NL(AI, YL.cyXA, YL.d8kg),
-          fI = rL;
-        return YL.pnHm(this.__wbg_ptr, II, LI, aI, KI, SI, fI, XI) >>> 0
+      QVV(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const lV = JG(FV, PG.NZrm, PG.QPCV),
+          fV = HG,
+          KV = JG(kV, PG.NZrm, PG.QPCV),
+          yV = HG;
+        return PG.Bbl7(this.__wbg_ptr, VV, GV, lV, fV, KV, yV, iV) >>> 0
       }
-      MII(II, LI, eI, AI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const XI = NL(LI, YL.cyXA, YL.d8kg),
-          aI = rL,
-          KI = nL(eI, YL.cyXA),
-          SI = rL;
-        return YL.XWi7(this.__wbg_ptr, II, XI, aI, KI, SI, AI) >>> 0
+      xVV(VV, GV, FV, kV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const iV = JG(GV, PG.NZrm, PG.QPCV),
+          lV = HG,
+          fV = mG(FV, PG.NZrm),
+          KV = HG;
+        return PG.Lunh(this.__wbg_ptr, VV, iV, lV, fV, KV, kV) >>> 0
       }
-      SII(II) {
-        this.__wbg_generation !== tI && PI("iR"), LL(II, KI), II.__wbg_generation !== tI && PI("Renderer");
-        var LI = II.__destroy_into_raw();
-        return 0 !== YL.skfu(this.__wbg_ptr, LI)
+      gVV(VV) {
+        this.__wbg_generation !== sV && zV("nH"), GG(VV, fV), VV.__wbg_generation !== sV && zV("Renderer");
+        var GV = VV.__destroy_into_raw();
+        return 0 !== PG.R1mo(this.__wbg_ptr, GV)
       }
-      xII(II, LI, eI) {
-        this.__wbg_generation !== tI && PI("iR");
-        const AI = OL(eI, YL.cyXA),
-          XI = rL;
-        YL.CSCM(this.__wbg_ptr, II, LI, AI, XI)
+      VGV(VV, GV, FV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const kV = CG(FV, PG.NZrm),
+          iV = HG;
+        PG.cTWh(this.__wbg_ptr, VV, GV, kV, iV)
       }
-      GII(II, LI, eI, AI, XI) {
-        this.__wbg_generation !== tI && PI("iR");
-        var aI = WL(II) ? 0 : lL(II, YL.cyXA),
-          KI = rL;
-        const SI = DL(LI, YL.cyXA),
-          fI = rL,
-          GI = ML(eI, YL.cyXA),
-          uI = rL,
-          yI = nL(AI, YL.cyXA),
-          TI = rL;
-        return 0 !== YL.Zoi0(this.__wbg_ptr, aI, KI, SI, fI, GI, uI, yI, TI, XI)
+      oVV(VV, GV, FV, kV, iV) {
+        this.__wbg_generation !== sV && zV("nH");
+        var lV = pG(VV) ? 0 : BG(VV, PG.NZrm),
+          fV = HG;
+        const KV = DG(GV, PG.NZrm),
+          yV = HG,
+          IV = UG(FV, PG.NZrm),
+          dV = HG,
+          XV = mG(kV, PG.NZrm),
+          MV = HG;
+        return 0 !== PG.vSvc(this.__wbg_ptr, lV, fV, KV, yV, IV, dV, XV, MV, iV)
       }
-      cD(II, LI) {
-        this.__wbg_generation !== tI && PI("iR");
-        return 0 !== YL.jjKD(this.__wbg_ptr, II, LI)
+      ZC(VV, GV) {
+        this.__wbg_generation !== sV && zV("nH");
+        return 0 !== PG.pC9V(this.__wbg_ptr, VV, GV)
       }
-      YII() {
-        this.__wbg_generation !== tI && PI("iR");
-        const II = YL.nswg(this.__wbg_ptr);
-        var LI = SL(II[0], II[1]).slice();
-        return YL.ysSm(II[0], 4 * II[1], 4), LI
+      GGV() {
+        this.__wbg_generation !== sV && zV("nH");
+        const VV = PG.asy1(this.__wbg_ptr);
+        var GV = KG(VV[0], VV[1]).slice();
+        return PG.gC55(VV[0], 4 * VV[1], 4), GV
       }
-      rII(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        const LI = YL.K2YV(this.__wbg_ptr, II);
-        var eI = fL(LI[0], LI[1]).slice();
-        return YL.ysSm(LI[0], 1 * LI[1], 1), eI
+      FGV(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const GV = PG.MlEE(this.__wbg_ptr, VV);
+        var FV = yG(GV[0], GV[1]).slice();
+        return PG.gC55(GV[0], 1 * GV[1], 1), FV
       }
-      RII(II) {
-        this.__wbg_generation !== tI && PI("iR");
-        const LI = YL.Gf8T(this.__wbg_ptr, II);
-        var eI = SL(LI[0], LI[1]).slice();
-        return YL.ysSm(LI[0], 4 * LI[1], 4), eI
+      kGV(VV) {
+        this.__wbg_generation !== sV && zV("nH");
+        const GV = PG.oa3N(this.__wbg_ptr, VV);
+        var FV = KG(GV[0], GV[1]).slice();
+        return PG.gC55(GV[0], 4 * GV[1], 4), FV
       }
-      turn(II, LI) {
-        this.__wbg_generation !== tI && PI("iR"), YL.Cbnl(this.__wbg_ptr, II, LI)
+      turn(VV, GV) {
+        this.__wbg_generation !== sV && zV("nH"), PG.SFv9(this.__wbg_ptr, VV, GV)
       }
     }
-    Symbol.dispose && (aI.prototype[Symbol.dispose] = aI.prototype.free);
-    class KI {
-      static __wrap(II) {
-        const LI = Object.create(KI.prototype);
-        return LI.__wbg_ptr = II, LI.__wbg_generation = tI, oI.register(LI, LI.__wbg_ptr, LI), LI
+    Symbol.dispose && (lV.prototype[Symbol.dispose] = lV.prototype.free);
+    class fV {
+      static __wrap(VV) {
+        const GV = Object.create(fV.prototype);
+        return GV.__wbg_ptr = VV, GV.__wbg_generation = sV, QV.register(GV, GV.__wbg_ptr, GV), GV
       }
       __destroy_into_raw() {
-        this.__wbg_generation !== tI && PI("Renderer");
-        const II = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, oI.unregister(this), II
+        this.__wbg_generation !== sV && zV("Renderer");
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, QV.unregister(this), VV
       }
       free() {
-        if (this.__wbg_generation !== tI) return void(this.__wbg_ptr = 0);
-        const II = this.__destroy_into_raw();
-        YL.cufG(II, 0)
+        if (this.__wbg_generation !== sV) return void(this.__wbg_ptr = 0);
+        const VV = this.__destroy_into_raw();
+        PG.gCaN(VV, 0)
       }
     }
 
-    function SI(II, LI) {
-      const eI = NL(II, YL.cyXA, YL.d8kg),
-        AI = rL,
-        XI = YL.ZZ3F(eI, AI, LI);
-      if (XI[1]) throw ZL(XI[0])
+    function KV(VV, GV) {
+      const FV = JG(VV, PG.NZrm, PG.QPCV),
+        kV = HG,
+        iV = PG.L0j6(FV, kV, GV);
+      if (iV[1]) throw EG(iV[0])
     }
 
-    function fI() {
-      return 0 !== YL.yATR()
+    function yV() {
+      return 0 !== PG.qPLa()
     }
 
-    function GI(II) {
-      return 0 !== YL.hiDs(II)
+    function IV(VV) {
+      return 0 !== PG.GKQn(VV)
     }
 
-    function uI() {
-      YL.jrXy()
+    function dV() {
+      PG.KaN9()
     }
 
-    function yI(II) {
-      return YL.rWge(II)
+    function XV(VV) {
+      return PG.EpF7(VV)
     }
 
-    function TI(II, LI) {
-      const eI = NL(LI, YL.cyXA, YL.d8kg),
-        AI = rL,
-        XI = YL.UhlS(II, eI, AI);
-      if (XI[2]) throw ZL(XI[1]);
-      return XI[0]
+    function MV(VV, GV) {
+      const FV = JG(GV, PG.NZrm, PG.QPCV),
+        kV = HG,
+        iV = PG.BFsA(VV, FV, kV);
+      if (iV[2]) throw EG(iV[1]);
+      return iV[0]
     }
 
-    function HI() {
-      const II = YL.MPUn();
-      var LI = SL(II[0], II[1]).slice();
-      return YL.ysSm(II[0], 4 * II[1], 4), LI
+    function LV() {
+      const VV = PG.fMq9();
+      var GV = KG(VV[0], VV[1]).slice();
+      return PG.gC55(VV[0], 4 * VV[1], 4), GV
     }
 
-    function vI() {
-      return YL.wyxn()
+    function jV() {
+      return PG.MwAi()
     }
 
-    function cI() {
-      return YL.yPxw() >>> 0
+    function RV() {
+      return PG.aQEu() >>> 0
     }
 
-    function JI(II) {
-      return 0 !== YL.sMeD(II)
+    function eV(VV) {
+      return 0 !== PG.GjQu(VV)
     }
 
-    function BI(II) {
-      return 0 !== YL.ittv(II)
+    function gV(VV) {
+      return 0 !== PG.LeVp(VV)
     }
 
-    function hI(II) {
-      YL.JSoB(II)
+    function YV(VV) {
+      PG.GU1G(VV)
     }
 
-    function pI() {
-      return YL.LVx1() >>> 0
+    function wV() {
+      return PG.kRVV() >>> 0
     }
 
-    function zI() {
-      return YL.pHMZ() >>> 0
+    function oV() {
+      return PG.QQWb() >>> 0
     }
 
-    function dI() {
-      return 0 !== YL.byN9()
+    function OV() {
+      return 0 !== PG.OT0K()
     }
 
-    function CI(II) {
-      YL.ne6Y(WL(II) ? 0 : IL(II))
+    function tV(VV) {
+      PG.usZ4(pG(VV) ? 0 : VG(VV))
     }
 
-    function wI(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI, yI, TI, HI, vI, cI, JI, BI, hI, pI) {
-      return ZL(YL.p8K7(IL(II), LI, IL(eI), AI, XI, aI, KI, WL(SI) ? 16777215 : SI ? 1 : 0, fI, WL(GI) ? Number.MAX_SAFE_INTEGER : GI >>> 0, uI, yI, WL(TI) ? Number.MAX_SAFE_INTEGER : TI >>> 0, WL(HI) ? Number.MAX_SAFE_INTEGER : HI >>> 0, WL(vI) ? 16777215 : vI ? 1 : 0, WL(cI) ? 16777215 : cI ? 1 : 0, WL(JI) ? 16777215 : JI ? 1 : 0, WL(BI) ? 16777215 : BI ? 1 : 0, WL(hI) ? 16777215 : hI ? 1 : 0, WL(pI) ? 16777215 : pI ? 1 : 0))
+    function qV(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV, MV, LV, jV, RV, eV, gV, YV, wV) {
+      return EG(PG.qE0S(VG(VV), GV, VG(FV), kV, iV, lV, fV, pG(KV) ? 16777215 : KV ? 1 : 0, yV, pG(IV) ? Number.MAX_SAFE_INTEGER : IV >>> 0, dV, XV, pG(MV) ? Number.MAX_SAFE_INTEGER : MV >>> 0, pG(LV) ? Number.MAX_SAFE_INTEGER : LV >>> 0, pG(jV) ? 16777215 : jV ? 1 : 0, pG(RV) ? 16777215 : RV ? 1 : 0, pG(eV) ? 16777215 : eV ? 1 : 0, pG(gV) ? 16777215 : gV ? 1 : 0, pG(YV) ? 16777215 : YV ? 1 : 0, pG(wV) ? 16777215 : wV ? 1 : 0))
     }
 
-    function mI() {
-      return YL.tVJ0() >>> 0
+    function AV() {
+      return PG.jqYd() >>> 0
     }
 
-    function UI(II, LI) {
-      YL.HJKQ(II, IL(LI))
+    function TV(VV, GV) {
+      PG.QZWM(VV, VG(GV))
     }
 
-    function sI(II, LI) {
-      YL.MvCg(II, IL(LI))
+    function cV(VV, GV) {
+      PG.mKbF(VV, VG(GV))
     }
 
-    function WI(II, LI, eI, AI) {
-      YL.t9U3(II, LI, eI, IL(AI))
+    function pV(VV, GV, FV, kV) {
+      PG.rR0s(VV, GV, FV, VG(kV))
     }
 
-    function FI(II, LI) {
-      YL.YR8X(II, IL(LI))
+    function aV(VV, GV) {
+      PG.pdov(VV, VG(GV))
     }
 
-    function lI(II) {
-      YL.XVbQ(II)
+    function BV(VV) {
+      PG.tfV6(VV)
     }
 
-    function nI(II) {
-      YL.VVMP(II)
+    function mV(VV) {
+      PG.cpTe(VV)
     }
 
-    function DI(II) {
-      const LI = DL(II, YL.cyXA),
-        eI = rL;
-      return 0 !== YL.h0NI(LI, eI)
+    function DV(VV) {
+      const GV = DG(VV, PG.NZrm),
+        FV = HG;
+      return 0 !== PG.oGNe(GV, FV)
     }
 
-    function OI(II) {
-      YL.F1nJ(II)
+    function CV(VV) {
+      PG.EXAX(VV)
     }
 
-    function MI(II) {
-      var LI = WL(II) ? 0 : DL(II, YL.cyXA),
-        eI = rL;
-      const AI = YL.ekSh(LI, eI);
-      let XI;
-      return 0 !== AI[0] && (XI = KL(AI[0], AI[1]), YL.ysSm(AI[0], 4 * AI[1], 4)), XI
+    function UV(VV) {
+      var GV = pG(VV) ? 0 : DG(VV, PG.NZrm),
+        FV = HG;
+      const kV = PG.Tneo(GV, FV);
+      let iV;
+      return 0 !== kV[0] && (iV = fG(kV[0], kV[1]), PG.gC55(kV[0], 4 * kV[1], 4)), iV
     }
 
-    function NI(II) {
-      YL.OBRj(II)
+    function JV(VV) {
+      PG.nDAd(VV)
     }
 
-    function ZI() {
-      const II = YL.wJCZ();
-      let LI;
-      return 0 !== II[0] && (LI = JL(II[0], II[1]), YL.ysSm(II[0], 1 * II[1], 1)), LI
+    function EV() {
+      const VV = PG.lD7x();
+      let GV;
+      return 0 !== VV[0] && (GV = eG(VV[0], VV[1]), PG.gC55(VV[0], 1 * VV[1], 1)), GV
     }
 
-    function jI() {
-      const II = YL.e5c0();
-      let LI;
-      return 0 !== II[0] && (LI = JL(II[0], II[1]), YL.ysSm(II[0], 1 * II[1], 1)), LI
+    function uV() {
+      const VV = PG.v9s3();
+      let GV;
+      return 0 !== VV[0] && (GV = eG(VV[0], VV[1]), PG.gC55(VV[0], 1 * VV[1], 1)), GV
     }
 
-    function QI(II, LI) {
-      const eI = YL.kLo2(II, LI);
-      let AI;
-      return 0 !== eI[0] && (AI = JL(eI[0], eI[1]), YL.ysSm(eI[0], 1 * eI[1], 1)), AI
+    function rV(VV, GV) {
+      const FV = PG.td0V(VV, GV);
+      let kV;
+      return 0 !== FV[0] && (kV = eG(FV[0], FV[1]), PG.gC55(FV[0], 1 * FV[1], 1)), kV
     }
 
-    function iI() {
-      let II, LI;
+    function ZV() {
+      let VV, GV;
       try {
-        const eI = YL.LJmQ();
-        return II = eI[0], LI = eI[1], JL(eI[0], eI[1])
+        const FV = PG.LS0w();
+        return VV = FV[0], GV = FV[1], eG(FV[0], FV[1])
       } finally {
-        YL.ysSm(II, LI, 1)
+        PG.gC55(VV, GV, 1)
       }
     }
 
-    function VI(II) {
-      YL.FqF0(IL(II))
+    function WV(VV) {
+      PG.prk8(VG(VV))
     }
 
-    function EI() {
-      return 0 !== YL.ldql()
+    function vV() {
+      return 0 !== PG.kZIx()
     }
 
-    function xI(II) {
-      const LI = {
+    function SV(VV) {
+      const GV = {
         __proto__: null,
-        LVWh: function(II, LI) {
-          return IL(Error(JL(II, LI)))
+        wJJT: function(VV, GV) {
+          return VG(Error(eG(VV, GV)))
         },
-        oQbm: function(II) {
-          const LI = wL(II),
-            eI = "boolean" === typeof LI ? LI : void 0;
-          return WL(eI) ? 16777215 : eI ? 1 : 0
+        IhdW: function(VV) {
+          const GV = qG(VV),
+            FV = "boolean" === typeof GV ? GV : void 0;
+          return pG(FV) ? 16777215 : FV ? 1 : 0
         },
-        HOg1: function(II, LI) {
-          const eI = NL(AL(wL(LI)), YL.cyXA, YL.d8kg),
-            AI = rL;
-          uL().setInt32(II + 4, AI, !0), uL().setInt32(II + 0, eI, !0)
+        HN7o: function(VV, GV) {
+          const FV = JG(kG(qG(GV)), PG.NZrm, PG.QPCV),
+            kV = HG;
+          dG().setInt32(VV + 4, kV, !0), dG().setInt32(VV + 0, FV, !0)
         },
-        DA4W: function(II) {
-          return "function" === typeof wL(II)
+        vkxn: function(VV) {
+          return "function" === typeof qG(VV)
         },
-        W85l: function(II) {
-          const LI = wL(II);
-          return "object" === typeof LI && null !== LI
+        LZUZ: function(VV) {
+          const GV = qG(VV);
+          return "object" === typeof GV && null !== GV
         },
-        mDui: function(II) {
-          return void 0 === wL(II)
+        e43W: function(VV) {
+          return void 0 === qG(VV)
         },
-        TrHi: function(II, LI) {
-          const eI = wL(LI),
-            AI = "number" === typeof eI ? eI : void 0;
-          uL().setFloat64(II + 8, WL(AI) ? 0 : AI, !0), uL().setInt32(II + 0, !WL(AI), !0)
+        l59f: function(VV, GV) {
+          const FV = qG(GV),
+            kV = "number" === typeof FV ? FV : void 0;
+          dG().setFloat64(VV + 8, pG(kV) ? 0 : kV, !0), dG().setInt32(VV + 0, !pG(kV), !0)
         },
-        KdeA: function(II) {
-          throw ZL(II)
+        k8si: function(VV) {
+          throw EG(VV)
         },
-        VURL: function(II, LI) {
-          const eI = wL(LI),
-            AI = "string" === typeof eI ? eI : void 0;
-          var XI = WL(AI) ? 0 : NL(AI, YL.cyXA, YL.d8kg),
-            aI = rL;
-          uL().setInt32(II + 4, aI, !0), uL().setInt32(II + 0, XI, !0)
+        VPpJ: function(VV, GV) {
+          const FV = qG(GV),
+            kV = "string" === typeof FV ? FV : void 0;
+          var iV = pG(kV) ? 0 : JG(kV, PG.NZrm, PG.QPCV),
+            lV = HG;
+          dG().setInt32(VV + 4, lV, !0), dG().setInt32(VV + 0, iV, !0)
         },
-        Vzqg: function(II, LI) {
-          throw new Error(JL(II, LI))
+        t63W: function(VV, GV) {
+          throw new Error(eG(VV, GV))
         },
-        tACN: function(II) {
-          wL(II)._wbg_cb_unref()
+        RwMP: function(VV) {
+          qG(VV)._wbg_cb_unref()
         },
-        gscn: function(II, LI) {
-          wL(II).activeTexture(LI >>> 0)
+        uczR: function(VV, GV) {
+          qG(VV).activeTexture(GV >>> 0)
         },
-        FK5q: function(II, LI) {
-          wL(II).activeTexture(LI >>> 0)
+        m1PQ: function(VV, GV) {
+          qG(VV).activeTexture(GV >>> 0)
         },
-        gYVm: function() {
-          return mL((function(II, LI, eI, AI) {
-            wL(II).addEventListener(JL(LI, eI), wL(AI))
+        prFe: function() {
+          return AG((function(VV, GV, FV, kV) {
+            qG(VV).addEventListener(eG(GV, FV), qG(kV))
           }), arguments)
         },
-        LtX4: function(II, LI, eI) {
-          wL(II).attachShader(wL(LI), wL(eI))
+        OMUD: function(VV, GV, FV) {
+          qG(VV).attachShader(qG(GV), qG(FV))
         },
-        qoga: function(II, LI, eI) {
-          wL(II).attachShader(wL(LI), wL(eI))
+        fVR4: function(VV, GV, FV) {
+          qG(VV).attachShader(qG(GV), qG(FV))
         },
-        jcD0: function(II, LI, eI) {
-          wL(II).beginQuery(LI >>> 0, wL(eI))
+        Djq5: function(VV, GV, FV) {
+          qG(VV).beginQuery(GV >>> 0, qG(FV))
         },
-        MLRT: function(II, LI) {
-          wL(II).beginTransformFeedback(LI >>> 0)
+        VFG2: function(VV, GV) {
+          qG(VV).beginTransformFeedback(GV >>> 0)
         },
-        vS5Z: function(II, LI, eI, AI) {
-          wL(II).bindBufferBase(LI >>> 0, eI >>> 0, wL(AI))
+        OhBU: function(VV, GV, FV, kV) {
+          qG(VV).bindBufferBase(GV >>> 0, FV >>> 0, qG(kV))
         },
-        vdVd: function(II, LI, eI, AI, XI, aI) {
-          wL(II).bindBufferRange(LI >>> 0, eI >>> 0, wL(AI), XI, aI)
+        S0Bn: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).bindBufferRange(GV >>> 0, FV >>> 0, qG(kV), iV, lV)
         },
-        rDWE: function(II, LI, eI) {
-          wL(II).bindBuffer(LI >>> 0, wL(eI))
+        qfev: function(VV, GV, FV) {
+          qG(VV).bindBuffer(GV >>> 0, qG(FV))
         },
-        SyKD: function(II, LI, eI) {
-          wL(II).bindBuffer(LI >>> 0, wL(eI))
+        bR5p: function(VV, GV, FV) {
+          qG(VV).bindBuffer(GV >>> 0, qG(FV))
         },
-        QDQW: function(II, LI, eI) {
-          wL(II).bindFramebuffer(LI >>> 0, wL(eI))
+        wNct: function(VV, GV, FV) {
+          qG(VV).bindFramebuffer(GV >>> 0, qG(FV))
         },
-        H79s: function(II, LI, eI) {
-          wL(II).bindFramebuffer(LI >>> 0, wL(eI))
+        tSMa: function(VV, GV, FV) {
+          qG(VV).bindFramebuffer(GV >>> 0, qG(FV))
         },
-        k5yb: function(II, LI, eI) {
-          wL(II).bindRenderbuffer(LI >>> 0, wL(eI))
+        fghp: function(VV, GV, FV) {
+          qG(VV).bindRenderbuffer(GV >>> 0, qG(FV))
         },
-        U2sP: function(II, LI, eI) {
-          wL(II).bindRenderbuffer(LI >>> 0, wL(eI))
+        eNcY: function(VV, GV, FV) {
+          qG(VV).bindRenderbuffer(GV >>> 0, qG(FV))
         },
-        Z0ri: function(II, LI, eI) {
-          wL(II).bindSampler(LI >>> 0, wL(eI))
+        pjmj: function(VV, GV, FV) {
+          qG(VV).bindSampler(GV >>> 0, qG(FV))
         },
-        GwA1: function(II, LI, eI) {
-          wL(II).bindTexture(LI >>> 0, wL(eI))
+        flen: function(VV, GV, FV) {
+          qG(VV).bindTexture(GV >>> 0, qG(FV))
         },
-        lwqg: function(II, LI, eI) {
-          wL(II).bindTexture(LI >>> 0, wL(eI))
+        BQkD: function(VV, GV, FV) {
+          qG(VV).bindTexture(GV >>> 0, qG(FV))
         },
-        E9Be: function(II, LI, eI) {
-          wL(II).bindTransformFeedback(LI >>> 0, wL(eI))
+        mZYK: function(VV, GV, FV) {
+          qG(VV).bindTransformFeedback(GV >>> 0, qG(FV))
         },
-        vCGB: function(II, LI) {
-          wL(II).bindVertexArrayOES(wL(LI))
+        ATpW: function(VV, GV) {
+          qG(VV).bindVertexArrayOES(qG(GV))
         },
-        qC6E: function(II, LI) {
-          wL(II).bindVertexArray(wL(LI))
+        TMvO: function(VV, GV) {
+          qG(VV).bindVertexArray(qG(GV))
         },
-        Hi6j: function(II, LI, eI) {
-          wL(II).blendEquationSeparate(LI >>> 0, eI >>> 0)
+        jEPT: function(VV, GV, FV) {
+          qG(VV).blendEquationSeparate(GV >>> 0, FV >>> 0)
         },
-        asfj: function(II, LI, eI) {
-          wL(II).blendEquationSeparate(LI >>> 0, eI >>> 0)
+        O4j4: function(VV, GV, FV) {
+          qG(VV).blendEquationSeparate(GV >>> 0, FV >>> 0)
         },
-        KdNZ: function(II, LI, eI, AI, XI) {
-          wL(II).blendFuncSeparate(LI >>> 0, eI >>> 0, AI >>> 0, XI >>> 0)
+        dK7Q: function(VV, GV, FV, kV, iV) {
+          qG(VV).blendFuncSeparate(GV >>> 0, FV >>> 0, kV >>> 0, iV >>> 0)
         },
-        Qe7U: function(II, LI, eI, AI, XI) {
-          wL(II).blendFuncSeparate(LI >>> 0, eI >>> 0, AI >>> 0, XI >>> 0)
+        FY24: function(VV, GV, FV, kV, iV) {
+          qG(VV).blendFuncSeparate(GV >>> 0, FV >>> 0, kV >>> 0, iV >>> 0)
         },
-        a874: function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI) {
-          wL(II).blitFramebuffer(LI, eI, AI, XI, aI, KI, SI, fI, GI >>> 0, uI >>> 0)
+        SW5m: function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV) {
+          qG(VV).blitFramebuffer(GV, FV, kV, iV, lV, fV, KV, yV, IV >>> 0, dV >>> 0)
         },
-        r8rc: function(II, LI, eI, AI) {
-          wL(II).bufferData(LI >>> 0, eI, AI >>> 0)
+        qJ1w: function(VV, GV, FV, kV) {
+          qG(VV).bufferData(GV >>> 0, FV, kV >>> 0)
         },
-        wjYG: function(II, LI, eI, AI) {
-          wL(II).bufferData(LI >>> 0, eI, AI >>> 0)
+        yZNC: function(VV, GV, FV, kV) {
+          qG(VV).bufferData(GV >>> 0, FV, kV >>> 0)
         },
-        aO2A: function(II, LI, eI, AI, XI) {
-          wL(II).bufferSubData(LI >>> 0, eI, fL(AI, XI))
+        Y5bu: function(VV, GV, FV, kV, iV) {
+          qG(VV).bufferSubData(GV >>> 0, FV, yG(kV, iV))
         },
-        ruA9: function() {
-          return mL((function(II, LI, eI, AI, XI, aI) {
-            return IL(wL(II).call(wL(LI), wL(eI), wL(AI), wL(XI), wL(aI)))
+        a1oT: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV) {
+            return VG(qG(VV).call(qG(GV), qG(FV), qG(kV), qG(iV), qG(lV)))
           }), arguments)
         },
-        hChu: function() {
-          return mL((function(II, LI, eI) {
-            return IL(wL(II).call(wL(LI), wL(eI)))
+        brTQ: function() {
+          return AG((function(VV, GV, FV) {
+            return VG(qG(VV).call(qG(GV), qG(FV)))
           }), arguments)
         },
-        rBBL: function(II) {
-          wL(II).call()
+        enUE: function(VV) {
+          qG(VV).call()
         },
-        wW2o: function() {
-          return mL((function(II, LI) {
-            return IL(wL(II).call(wL(LI)))
+        OmhD: function() {
+          return AG((function(VV, GV) {
+            return VG(qG(VV).call(qG(GV)))
           }), arguments)
         },
-        Pg2K: function(II, LI, eI, AI, XI) {
-          wL(II).clearColor(LI, eI, AI, XI)
+        TRUG: function(VV, GV, FV, kV, iV) {
+          qG(VV).clearColor(GV, FV, kV, iV)
         },
-        aCnB: function(II, LI, eI, AI, XI) {
-          wL(II).clearColor(LI, eI, AI, XI)
+        bxFu: function(VV, GV, FV, kV, iV) {
+          qG(VV).clearColor(GV, FV, kV, iV)
         },
-        QQp2: function(II, LI) {
-          wL(II).clearDepth(LI)
+        QETQ: function(VV, GV) {
+          qG(VV).clearDepth(GV)
         },
-        Yvez: function(II, LI) {
-          wL(II).clearDepth(LI)
+        ohUT: function(VV, GV) {
+          qG(VV).clearDepth(GV)
         },
-        hHA6: function(II, LI, eI, AI, XI) {
-          wL(II).clearRect(LI, eI, AI, XI)
+        qlHc: function(VV, GV, FV, kV, iV) {
+          qG(VV).clearRect(GV, FV, kV, iV)
         },
-        AUU7: function(II, LI) {
-          wL(II).clear(LI >>> 0)
+        khFR: function(VV, GV) {
+          qG(VV).clear(GV >>> 0)
         },
-        iXZM: function(II, LI) {
-          wL(II).clear(LI >>> 0)
+        Og2u: function(VV, GV) {
+          qG(VV).clear(GV >>> 0)
         },
-        VmTp: function(II) {
-          wL(II).close()
+        PAGN: function(VV) {
+          qG(VV).close()
         },
-        OeJq: function(II, LI, eI, AI, XI) {
-          wL(II).colorMask(0 !== LI, 0 !== eI, 0 !== AI, 0 !== XI)
+        CLWX: function(VV, GV, FV, kV, iV) {
+          qG(VV).colorMask(0 !== GV, 0 !== FV, 0 !== kV, 0 !== iV)
         },
-        STPf: function(II, LI, eI, AI, XI) {
-          wL(II).colorMask(0 !== LI, 0 !== eI, 0 !== AI, 0 !== XI)
+        pHSk: function(VV, GV, FV, kV, iV) {
+          qG(VV).colorMask(0 !== GV, 0 !== FV, 0 !== kV, 0 !== iV)
         },
-        cO0G: function(II, LI) {
-          wL(II).compileShader(wL(LI))
+        O9hj: function(VV, GV) {
+          qG(VV).compileShader(qG(GV))
         },
-        IjnY: function(II, LI) {
-          wL(II).compileShader(wL(LI))
+        rwZl: function(VV, GV) {
+          qG(VV).compileShader(qG(GV))
         },
-        uaDh: function(II, LI, eI, AI, XI, aI) {
-          wL(II).copyBufferSubData(LI >>> 0, eI >>> 0, AI, XI, aI)
+        WlOv: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).copyBufferSubData(GV >>> 0, FV >>> 0, kV, iV, lV)
         },
-        s0Tv: function(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-          wL(II).copyTexSubImage2D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI)
+        UdhQ: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
+          qG(VV).copyTexSubImage2D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV)
         },
-        CkFB: function(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-          wL(II).copyTexSubImage2D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI)
+        e5sa: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
+          qG(VV).copyTexSubImage2D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV)
         },
-        Mkm2: function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-          wL(II).copyTexSubImage3D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI, GI)
+        EvAn: function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+          qG(VV).copyTexSubImage3D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV, IV)
         },
-        LCUD: function(II) {
-          const LI = wL(II).createBuffer();
-          return WL(LI) ? 0 : IL(LI)
+        nmQJ: function(VV) {
+          const GV = qG(VV).createBuffer();
+          return pG(GV) ? 0 : VG(GV)
         },
-        SWtj: function(II) {
-          const LI = wL(II).createBuffer();
-          return WL(LI) ? 0 : IL(LI)
+        MTRF: function(VV) {
+          const GV = qG(VV).createBuffer();
+          return pG(GV) ? 0 : VG(GV)
         },
-        GY09: function() {
-          return mL((function(II, LI, eI) {
-            return IL(wL(II).createElement(JL(LI, eI)))
+        sMe1: function() {
+          return AG((function(VV, GV, FV) {
+            return VG(qG(VV).createElement(eG(GV, FV)))
           }), arguments)
         },
-        RbHi: function(II) {
-          const LI = wL(II).createFramebuffer();
-          return WL(LI) ? 0 : IL(LI)
+        mP2j: function(VV) {
+          const GV = qG(VV).createFramebuffer();
+          return pG(GV) ? 0 : VG(GV)
         },
-        cjQK: function(II) {
-          const LI = wL(II).createFramebuffer();
-          return WL(LI) ? 0 : IL(LI)
+        Da4z: function(VV) {
+          const GV = qG(VV).createFramebuffer();
+          return pG(GV) ? 0 : VG(GV)
         },
-        H5YE: function(II) {
-          const LI = wL(II).createProgram();
-          return WL(LI) ? 0 : IL(LI)
+        GZL0: function(VV) {
+          const GV = qG(VV).createProgram();
+          return pG(GV) ? 0 : VG(GV)
         },
-        kcwI: function(II) {
-          const LI = wL(II).createProgram();
-          return WL(LI) ? 0 : IL(LI)
+        quw2: function(VV) {
+          const GV = qG(VV).createProgram();
+          return pG(GV) ? 0 : VG(GV)
         },
-        S9dl: function(II) {
-          const LI = wL(II).createQuery();
-          return WL(LI) ? 0 : IL(LI)
+        t0vX: function(VV) {
+          const GV = qG(VV).createQuery();
+          return pG(GV) ? 0 : VG(GV)
         },
-        omZc: function(II) {
-          const LI = wL(II).createRenderbuffer();
-          return WL(LI) ? 0 : IL(LI)
+        NTCK: function(VV) {
+          const GV = qG(VV).createRenderbuffer();
+          return pG(GV) ? 0 : VG(GV)
         },
-        freY: function(II) {
-          const LI = wL(II).createRenderbuffer();
-          return WL(LI) ? 0 : IL(LI)
+        cWVQ: function(VV) {
+          const GV = qG(VV).createRenderbuffer();
+          return pG(GV) ? 0 : VG(GV)
         },
-        yZOw: function(II) {
-          const LI = wL(II).createSampler();
-          return WL(LI) ? 0 : IL(LI)
+        eeaB: function(VV) {
+          const GV = qG(VV).createSampler();
+          return pG(GV) ? 0 : VG(GV)
         },
-        MGV1: function(II, LI) {
-          const eI = wL(II).createShader(LI >>> 0);
-          return WL(eI) ? 0 : IL(eI)
+        PVQX: function(VV, GV) {
+          const FV = qG(VV).createShader(GV >>> 0);
+          return pG(FV) ? 0 : VG(FV)
         },
-        u8B2: function(II, LI) {
-          const eI = wL(II).createShader(LI >>> 0);
-          return WL(eI) ? 0 : IL(eI)
+        nVmz: function(VV, GV) {
+          const FV = qG(VV).createShader(GV >>> 0);
+          return pG(FV) ? 0 : VG(FV)
         },
-        WjEH: function(II) {
-          const LI = wL(II).createTexture();
-          return WL(LI) ? 0 : IL(LI)
+        ZJyV: function(VV) {
+          const GV = qG(VV).createTexture();
+          return pG(GV) ? 0 : VG(GV)
         },
-        AMwk: function(II) {
-          const LI = wL(II).createTexture();
-          return WL(LI) ? 0 : IL(LI)
+        BiDs: function(VV) {
+          const GV = qG(VV).createTexture();
+          return pG(GV) ? 0 : VG(GV)
         },
-        ubdF: function(II) {
-          const LI = wL(II).createTransformFeedback();
-          return WL(LI) ? 0 : IL(LI)
+        wDre: function(VV) {
+          const GV = qG(VV).createTransformFeedback();
+          return pG(GV) ? 0 : VG(GV)
         },
-        a4HC: function(II) {
-          const LI = wL(II).createVertexArrayOES();
-          return WL(LI) ? 0 : IL(LI)
+        vcDT: function(VV) {
+          const GV = qG(VV).createVertexArrayOES();
+          return pG(GV) ? 0 : VG(GV)
         },
-        NEpt: function(II) {
-          const LI = wL(II).createVertexArray();
-          return WL(LI) ? 0 : IL(LI)
+        dPV8: function(VV) {
+          const GV = qG(VV).createVertexArray();
+          return pG(GV) ? 0 : VG(GV)
         },
-        aeQP: function(II, LI) {
-          wL(II).cullFace(LI >>> 0)
+        MvK1: function(VV, GV) {
+          qG(VV).cullFace(GV >>> 0)
         },
-        Fiti: function(II, LI) {
-          wL(II).cullFace(LI >>> 0)
+        x8du: function(VV, GV) {
+          qG(VV).cullFace(GV >>> 0)
         },
-        tZ8S: function(II, LI) {
-          wL(II).deleteBuffer(wL(LI))
+        o7ZJ: function(VV, GV) {
+          qG(VV).deleteBuffer(qG(GV))
         },
-        Bxz1: function(II, LI) {
-          wL(II).deleteBuffer(wL(LI))
+        XdPu: function(VV, GV) {
+          qG(VV).deleteBuffer(qG(GV))
         },
-        Uuez: function(II, LI) {
-          wL(II).deleteFramebuffer(wL(LI))
+        eRVo: function(VV, GV) {
+          qG(VV).deleteFramebuffer(qG(GV))
         },
-        BxUc: function(II, LI) {
-          wL(II).deleteFramebuffer(wL(LI))
+        PPvg: function(VV, GV) {
+          qG(VV).deleteFramebuffer(qG(GV))
         },
-        YstV: function(II, LI) {
-          wL(II).deleteProgram(wL(LI))
+        Zzdv: function(VV, GV) {
+          qG(VV).deleteProgram(qG(GV))
         },
-        ZN2i: function(II, LI) {
-          wL(II).deleteProgram(wL(LI))
+        umgl: function(VV, GV) {
+          qG(VV).deleteProgram(qG(GV))
         },
-        DAKb: function(II, LI) {
-          wL(II).deleteQuery(wL(LI))
+        ABAz: function(VV, GV) {
+          qG(VV).deleteQuery(qG(GV))
         },
-        YvWa: function(II, LI) {
-          wL(II).deleteRenderbuffer(wL(LI))
+        U97W: function(VV, GV) {
+          qG(VV).deleteRenderbuffer(qG(GV))
         },
-        olKD: function(II, LI) {
-          wL(II).deleteRenderbuffer(wL(LI))
+        WIqG: function(VV, GV) {
+          qG(VV).deleteRenderbuffer(qG(GV))
         },
-        oaKT: function(II, LI) {
-          wL(II).deleteSampler(wL(LI))
+        pFJs: function(VV, GV) {
+          qG(VV).deleteSampler(qG(GV))
         },
-        bzZ6: function(II, LI) {
-          wL(II).deleteShader(wL(LI))
+        uOEF: function(VV, GV) {
+          qG(VV).deleteShader(qG(GV))
         },
-        mZqD: function(II, LI) {
-          wL(II).deleteShader(wL(LI))
+        UNUg: function(VV, GV) {
+          qG(VV).deleteShader(qG(GV))
         },
-        lHVY: function(II, LI) {
-          wL(II).deleteSync(wL(LI))
+        heou: function(VV, GV) {
+          qG(VV).deleteSync(qG(GV))
         },
-        rBJ9: function(II, LI) {
-          wL(II).deleteTexture(wL(LI))
+        ee6u: function(VV, GV) {
+          qG(VV).deleteTexture(qG(GV))
         },
-        Igig: function(II, LI) {
-          wL(II).deleteTexture(wL(LI))
+        Golf: function(VV, GV) {
+          qG(VV).deleteTexture(qG(GV))
         },
-        A4c0: function(II, LI) {
-          wL(II).deleteTransformFeedback(wL(LI))
+        qVKS: function(VV, GV) {
+          qG(VV).deleteTransformFeedback(qG(GV))
         },
-        RdlG: function(II, LI) {
-          wL(II).deleteVertexArrayOES(wL(LI))
+        c81o: function(VV, GV) {
+          qG(VV).deleteVertexArrayOES(qG(GV))
         },
-        RsqZ: function(II, LI) {
-          wL(II).deleteVertexArray(wL(LI))
+        ywuO: function(VV, GV) {
+          qG(VV).deleteVertexArray(qG(GV))
         },
-        ItW6: function(II, LI) {
-          wL(II).depthFunc(LI >>> 0)
+        AhtO: function(VV, GV) {
+          qG(VV).depthFunc(GV >>> 0)
         },
-        Eu4j: function(II, LI) {
-          wL(II).depthFunc(LI >>> 0)
+        zZ9X: function(VV, GV) {
+          qG(VV).depthFunc(GV >>> 0)
         },
-        mkif: function(II, LI) {
-          wL(II).depthMask(0 !== LI)
+        WkSk: function(VV, GV) {
+          qG(VV).depthMask(0 !== GV)
         },
-        G6W4: function(II, LI) {
-          wL(II).depthMask(0 !== LI)
+        bPh2: function(VV, GV) {
+          qG(VV).depthMask(0 !== GV)
         },
-        oS6x: function(II, LI, eI) {
-          wL(II).depthRange(LI, eI)
+        kLSK: function(VV, GV, FV) {
+          qG(VV).depthRange(GV, FV)
         },
-        cakH: function(II, LI, eI) {
-          wL(II).depthRange(LI, eI)
+        SH9x: function(VV, GV, FV) {
+          qG(VV).depthRange(GV, FV)
         },
-        sC7V: function(II, LI, eI) {
-          wL(II).detachShader(wL(LI), wL(eI))
+        mw9t: function(VV, GV, FV) {
+          qG(VV).detachShader(qG(GV), qG(FV))
         },
-        ANgQ: function(II, LI, eI) {
-          wL(II).detachShader(wL(LI), wL(eI))
+        wecm: function(VV, GV, FV) {
+          qG(VV).detachShader(qG(GV), qG(FV))
         },
-        Vuze: function(II, LI) {
-          wL(II).disable(LI >>> 0)
+        sDIA: function(VV, GV) {
+          qG(VV).disable(GV >>> 0)
         },
-        nQhD: function(II, LI) {
-          wL(II).disable(LI >>> 0)
+        RUrH: function(VV, GV) {
+          qG(VV).disable(GV >>> 0)
         },
-        WXgo: function(II) {
-          const LI = wL(II).document;
-          return WL(LI) ? 0 : IL(LI)
+        dbCJ: function(VV) {
+          const GV = qG(VV).document;
+          return pG(GV) ? 0 : VG(GV)
         },
-        BotO: function(II, LI, eI, AI, XI) {
-          wL(II).drawArraysInstancedANGLE(LI >>> 0, eI, AI, XI)
+        i9Y8: function(VV, GV, FV, kV, iV) {
+          qG(VV).drawArraysInstancedANGLE(GV >>> 0, FV, kV, iV)
         },
-        L5fC: function(II, LI, eI, AI, XI) {
-          wL(II).drawArraysInstanced(LI >>> 0, eI, AI, XI)
+        nmUm: function(VV, GV, FV, kV, iV) {
+          qG(VV).drawArraysInstanced(GV >>> 0, FV, kV, iV)
         },
-        WSel: function(II, LI, eI, AI) {
-          wL(II).drawArrays(LI >>> 0, eI, AI)
+        CU48: function(VV, GV, FV, kV) {
+          qG(VV).drawArrays(GV >>> 0, FV, kV)
         },
-        MKoZ: function(II, LI, eI, AI) {
-          wL(II).drawArrays(LI >>> 0, eI, AI)
+        I0N8: function(VV, GV, FV, kV) {
+          qG(VV).drawArrays(GV >>> 0, FV, kV)
         },
-        KydG: function(II, LI, eI, AI, XI, aI) {
-          wL(II).drawElementsInstancedANGLE(LI >>> 0, eI, AI >>> 0, XI, aI)
+        Jj9l: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).drawElementsInstancedANGLE(GV >>> 0, FV, kV >>> 0, iV, lV)
         },
-        DC5W: function(II, LI, eI, AI, XI, aI) {
-          wL(II).drawElementsInstanced(LI >>> 0, eI, AI >>> 0, XI, aI)
+        ftuC: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).drawElementsInstanced(GV >>> 0, FV, kV >>> 0, iV, lV)
         },
-        kQZs: function(II, LI, eI, AI, XI) {
-          wL(II).drawElements(LI >>> 0, eI, AI >>> 0, XI)
+        f24b: function(VV, GV, FV, kV, iV) {
+          qG(VV).drawElements(GV >>> 0, FV, kV >>> 0, iV)
         },
-        cwPh: function(II, LI, eI, AI, XI) {
-          wL(II).drawElements(LI >>> 0, eI, AI >>> 0, XI)
+        Y3xy: function(VV, GV, FV, kV, iV) {
+          qG(VV).drawElements(GV >>> 0, FV, kV >>> 0, iV)
         },
-        C1SR: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-            wL(II).drawImage(wL(LI), eI, AI, XI, aI, KI, SI, fI, GI)
+        fdlj: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+            qG(VV).drawImage(qG(GV), FV, kV, iV, lV, fV, KV, yV, IV)
           }), arguments)
         },
-        f6JY: function(II) {
-          return wL(II).drawingBufferHeight
+        Uygq: function(VV) {
+          return qG(VV).drawingBufferHeight
         },
-        UrLm: function(II) {
-          return wL(II).drawingBufferWidth
+        Rat4: function(VV) {
+          return qG(VV).drawingBufferWidth
         },
-        wdiN: function(II, LI) {
-          wL(II).enableVertexAttribArray(LI >>> 0)
+        NgSN: function(VV, GV) {
+          qG(VV).enableVertexAttribArray(GV >>> 0)
         },
-        IUEG: function(II, LI) {
-          wL(II).enableVertexAttribArray(LI >>> 0)
+        jdPz: function(VV, GV) {
+          qG(VV).enableVertexAttribArray(GV >>> 0)
         },
-        sEl7: function(II, LI) {
-          wL(II).enable(LI >>> 0)
+        IQQo: function(VV, GV) {
+          qG(VV).enable(GV >>> 0)
         },
-        nusi: function(II, LI) {
-          wL(II).enable(LI >>> 0)
+        hdOO: function(VV, GV) {
+          qG(VV).enable(GV >>> 0)
         },
-        mGL4: function(II, LI) {
-          wL(II).endQuery(LI >>> 0)
+        hI6l: function(VV, GV) {
+          qG(VV).endQuery(GV >>> 0)
         },
-        uijd: function(II) {
-          wL(II).endTransformFeedback()
+        V1ZL: function(VV) {
+          qG(VV).endTransformFeedback()
         },
-        wcVl: function(II) {
-          console.error(wL(II))
+        zFg5: function(VV) {
+          console.error(qG(VV))
         },
-        SkN0: function(II, LI) {
-          console.error(JL(II, LI))
+        sVjC: function(VV, GV) {
+          console.error(eG(VV, GV))
         },
-        Puo5: function(II, LI, eI) {
-          const AI = wL(II).fenceSync(LI >>> 0, eI >>> 0);
-          return WL(AI) ? 0 : IL(AI)
+        CuF4: function(VV, GV, FV) {
+          const kV = qG(VV).fenceSync(GV >>> 0, FV >>> 0);
+          return pG(kV) ? 0 : VG(kV)
         },
-        cLMN: function(II) {
-          wL(II).flush()
+        Rdo8: function(VV) {
+          qG(VV).flush()
         },
-        HgbO: function(II) {
-          wL(II).flush()
+        aKMJ: function(VV) {
+          qG(VV).flush()
         },
-        f488: function(II, LI, eI, AI, XI) {
-          wL(II).framebufferRenderbuffer(LI >>> 0, eI >>> 0, AI >>> 0, wL(XI))
+        qcpT: function(VV, GV, FV, kV, iV) {
+          qG(VV).framebufferRenderbuffer(GV >>> 0, FV >>> 0, kV >>> 0, qG(iV))
         },
-        UxW0: function(II, LI, eI, AI, XI) {
-          wL(II).framebufferRenderbuffer(LI >>> 0, eI >>> 0, AI >>> 0, wL(XI))
+        o03V: function(VV, GV, FV, kV, iV) {
+          qG(VV).framebufferRenderbuffer(GV >>> 0, FV >>> 0, kV >>> 0, qG(iV))
         },
-        tTau: function(II, LI, eI, AI, XI, aI) {
-          wL(II).framebufferTexture2D(LI >>> 0, eI >>> 0, AI >>> 0, wL(XI), aI)
+        sJWO: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).framebufferTexture2D(GV >>> 0, FV >>> 0, kV >>> 0, qG(iV), lV)
         },
-        XBZY: function(II, LI, eI, AI, XI, aI) {
-          wL(II).framebufferTexture2D(LI >>> 0, eI >>> 0, AI >>> 0, wL(XI), aI)
+        P5Ws: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).framebufferTexture2D(GV >>> 0, FV >>> 0, kV >>> 0, qG(iV), lV)
         },
-        TOP0: function(II, LI, eI, AI, XI, aI) {
-          wL(II).framebufferTextureLayer(LI >>> 0, eI >>> 0, wL(AI), XI, aI)
+        tngz: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).framebufferTextureLayer(GV >>> 0, FV >>> 0, qG(kV), iV, lV)
         },
-        fNgk: function(II, LI) {
-          wL(II).frontFace(LI >>> 0)
+        wHxe: function(VV, GV) {
+          qG(VV).frontFace(GV >>> 0)
         },
-        F0cn: function(II, LI) {
-          wL(II).frontFace(LI >>> 0)
+        dCBv: function(VV, GV) {
+          qG(VV).frontFace(GV >>> 0)
         },
-        ArWP: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-            return wL(II).gameCall(LI >>> 0, eI, AI, XI, aI, KI, SI, fI, GI)
+        GmwJ: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+            return qG(VV).gameCall(GV >>> 0, FV, kV, iV, lV, fV, KV, yV, IV)
           }), arguments)
         },
-        TePD: function(II, LI) {
-          wL(II).generateMipmap(LI >>> 0)
+        EqPp: function(VV, GV) {
+          qG(VV).generateMipmap(GV >>> 0)
         },
-        QNIk: function(II, LI) {
-          wL(II).generateMipmap(LI >>> 0)
+        HdhV: function(VV, GV) {
+          qG(VV).generateMipmap(GV >>> 0)
         },
-        iRCR: function() {
-          return mL((function(II, LI, eI, AI) {
-            return IL(wL(II).getActiveUniformBlockParameter(wL(LI), eI >>> 0, AI >>> 0))
+        zbxY: function() {
+          return AG((function(VV, GV, FV, kV) {
+            return VG(qG(VV).getActiveUniformBlockParameter(qG(GV), FV >>> 0, kV >>> 0))
           }), arguments)
         },
-        kyag: function(II, LI, eI, AI) {
-          wL(II).getBufferSubData(LI >>> 0, eI, wL(AI))
+        H0kR: function(VV, GV, FV, kV) {
+          qG(VV).getBufferSubData(GV >>> 0, FV, qG(kV))
         },
-        xz6k: function() {
-          return mL((function(II, LI, eI, AI) {
-            const XI = wL(II).getContext(JL(LI, eI), wL(AI));
-            return WL(XI) ? 0 : IL(XI)
+        M9Vj: function() {
+          return AG((function(VV, GV, FV, kV) {
+            const iV = qG(VV).getContext(eG(GV, FV), qG(kV));
+            return pG(iV) ? 0 : VG(iV)
           }), arguments)
         },
-        FJDT: function() {
-          return mL((function(II, LI, eI, AI) {
-            const XI = wL(II).getContext(JL(LI, eI), wL(AI));
-            return WL(XI) ? 0 : IL(XI)
+        qOn5: function() {
+          return AG((function(VV, GV, FV, kV) {
+            const iV = qG(VV).getContext(eG(GV, FV), qG(kV));
+            return pG(iV) ? 0 : VG(iV)
           }), arguments)
         },
-        qPNN: function() {
-          return mL((function(II, LI, eI) {
-            const AI = wL(II).getContext(JL(LI, eI));
-            return WL(AI) ? 0 : IL(AI)
+        f9Sw: function() {
+          return AG((function(VV, GV, FV) {
+            const kV = qG(VV).getContext(eG(GV, FV));
+            return pG(kV) ? 0 : VG(kV)
           }), arguments)
         },
-        tzpI: function(II) {
-          return wL(II).getError()
+        ANrS: function(VV) {
+          return qG(VV).getError()
         },
-        bPPF: function(II) {
-          return wL(II).getError()
+        bzI0: function(VV) {
+          return qG(VV).getError()
         },
-        kjPh: function() {
-          return mL((function(II, LI, eI) {
-            const AI = wL(II).getExtension(JL(LI, eI));
-            return WL(AI) ? 0 : IL(AI)
+        cBif: function() {
+          return AG((function(VV, GV, FV) {
+            const kV = qG(VV).getExtension(eG(GV, FV));
+            return pG(kV) ? 0 : VG(kV)
           }), arguments)
         },
-        VNnL: function() {
-          return mL((function(II, LI, eI, AI) {
-            const XI = wL(LI).getItem(JL(eI, AI));
-            var aI = WL(XI) ? 0 : NL(XI, YL.cyXA, YL.d8kg),
-              KI = rL;
-            uL().setInt32(II + 4, KI, !0), uL().setInt32(II + 0, aI, !0)
+        AEo7: function() {
+          return AG((function(VV, GV, FV, kV) {
+            const iV = qG(GV).getItem(eG(FV, kV));
+            var lV = pG(iV) ? 0 : JG(iV, PG.NZrm, PG.QPCV),
+              fV = HG;
+            dG().setInt32(VV + 4, fV, !0), dG().setInt32(VV + 0, lV, !0)
           }), arguments)
         },
-        NJa6: function() {
-          return mL((function(II, LI) {
-            return IL(wL(II).getParameter(LI >>> 0))
+        eks8: function() {
+          return AG((function(VV, GV) {
+            return VG(qG(VV).getParameter(GV >>> 0))
           }), arguments)
         },
-        TkpQ: function() {
-          return mL((function(II, LI) {
-            return IL(wL(II).getParameter(LI >>> 0))
+        c1fe: function() {
+          return AG((function(VV, GV) {
+            return VG(qG(VV).getParameter(GV >>> 0))
           }), arguments)
         },
-        bp8k: function(II, LI, eI) {
-          const AI = wL(LI).getProgramInfoLog(wL(eI));
-          var XI = WL(AI) ? 0 : NL(AI, YL.cyXA, YL.d8kg),
-            aI = rL;
-          uL().setInt32(II + 4, aI, !0), uL().setInt32(II + 0, XI, !0)
+        SVSV: function(VV, GV, FV) {
+          const kV = qG(GV).getProgramInfoLog(qG(FV));
+          var iV = pG(kV) ? 0 : JG(kV, PG.NZrm, PG.QPCV),
+            lV = HG;
+          dG().setInt32(VV + 4, lV, !0), dG().setInt32(VV + 0, iV, !0)
         },
-        pYTJ: function(II, LI, eI) {
-          const AI = wL(LI).getProgramInfoLog(wL(eI));
-          var XI = WL(AI) ? 0 : NL(AI, YL.cyXA, YL.d8kg),
-            aI = rL;
-          uL().setInt32(II + 4, aI, !0), uL().setInt32(II + 0, XI, !0)
+        mqAj: function(VV, GV, FV) {
+          const kV = qG(GV).getProgramInfoLog(qG(FV));
+          var iV = pG(kV) ? 0 : JG(kV, PG.NZrm, PG.QPCV),
+            lV = HG;
+          dG().setInt32(VV + 4, lV, !0), dG().setInt32(VV + 0, iV, !0)
         },
-        HTuo: function(II, LI, eI) {
-          return IL(wL(II).getProgramParameter(wL(LI), eI >>> 0))
+        eDWc: function(VV, GV, FV) {
+          return VG(qG(VV).getProgramParameter(qG(GV), FV >>> 0))
         },
-        OAWy: function(II, LI, eI) {
-          return IL(wL(II).getProgramParameter(wL(LI), eI >>> 0))
+        kcaU: function(VV, GV, FV) {
+          return VG(qG(VV).getProgramParameter(qG(GV), FV >>> 0))
         },
-        syxp: function() {
-          return mL((function(II, LI, eI, AI) {
-            const XI = NL(wL(LI).getPropertyValue(JL(eI, AI)), YL.cyXA, YL.d8kg),
-              aI = rL;
-            uL().setInt32(II + 4, aI, !0), uL().setInt32(II + 0, XI, !0)
+        hOtR: function() {
+          return AG((function(VV, GV, FV, kV) {
+            const iV = JG(qG(GV).getPropertyValue(eG(FV, kV)), PG.NZrm, PG.QPCV),
+              lV = HG;
+            dG().setInt32(VV + 4, lV, !0), dG().setInt32(VV + 0, iV, !0)
           }), arguments)
         },
-        YHAR: function(II, LI, eI) {
-          return IL(wL(II).getQueryParameter(wL(LI), eI >>> 0))
+        OgIb: function(VV, GV, FV) {
+          return VG(qG(VV).getQueryParameter(qG(GV), FV >>> 0))
         },
-        AMLt: function(II, LI, eI) {
-          const AI = wL(LI).getShaderInfoLog(wL(eI));
-          var XI = WL(AI) ? 0 : NL(AI, YL.cyXA, YL.d8kg),
-            aI = rL;
-          uL().setInt32(II + 4, aI, !0), uL().setInt32(II + 0, XI, !0)
+        Wxxt: function(VV, GV, FV) {
+          const kV = qG(GV).getShaderInfoLog(qG(FV));
+          var iV = pG(kV) ? 0 : JG(kV, PG.NZrm, PG.QPCV),
+            lV = HG;
+          dG().setInt32(VV + 4, lV, !0), dG().setInt32(VV + 0, iV, !0)
         },
-        qHw8: function(II, LI, eI) {
-          const AI = wL(LI).getShaderInfoLog(wL(eI));
-          var XI = WL(AI) ? 0 : NL(AI, YL.cyXA, YL.d8kg),
-            aI = rL;
-          uL().setInt32(II + 4, aI, !0), uL().setInt32(II + 0, XI, !0)
+        sVlO: function(VV, GV, FV) {
+          const kV = qG(GV).getShaderInfoLog(qG(FV));
+          var iV = pG(kV) ? 0 : JG(kV, PG.NZrm, PG.QPCV),
+            lV = HG;
+          dG().setInt32(VV + 4, lV, !0), dG().setInt32(VV + 0, iV, !0)
         },
-        Za3I: function(II, LI, eI) {
-          return IL(wL(II).getShaderParameter(wL(LI), eI >>> 0))
+        RaJi: function(VV, GV, FV) {
+          return VG(qG(VV).getShaderParameter(qG(GV), FV >>> 0))
         },
-        mC4u: function(II, LI, eI) {
-          return IL(wL(II).getShaderParameter(wL(LI), eI >>> 0))
+        K1Gk: function(VV, GV, FV) {
+          return VG(qG(VV).getShaderParameter(qG(GV), FV >>> 0))
         },
-        CatK: function(II) {
-          const LI = wL(II).getSupportedExtensions();
-          return WL(LI) ? 0 : IL(LI)
+        qz14: function(VV) {
+          const GV = qG(VV).getSupportedExtensions();
+          return pG(GV) ? 0 : VG(GV)
         },
-        ZDFL: function(II, LI, eI) {
-          return IL(wL(II).getSyncParameter(wL(LI), eI >>> 0))
+        Prv9: function(VV, GV, FV) {
+          return VG(qG(VV).getSyncParameter(qG(GV), FV >>> 0))
         },
-        FwKm: function(II, LI, eI, AI) {
-          return wL(II).getUniformBlockIndex(wL(LI), JL(eI, AI))
+        xLzb: function(VV, GV, FV, kV) {
+          return qG(VV).getUniformBlockIndex(qG(GV), eG(FV, kV))
         },
-        wbyD: function(II, LI, eI, AI) {
-          const XI = wL(II).getUniformLocation(wL(LI), JL(eI, AI));
-          return WL(XI) ? 0 : IL(XI)
+        Xubf: function(VV, GV, FV, kV) {
+          const iV = qG(VV).getUniformLocation(qG(GV), eG(FV, kV));
+          return pG(iV) ? 0 : VG(iV)
         },
-        oIkF: function(II, LI, eI, AI) {
-          const XI = wL(II).getUniformLocation(wL(LI), JL(eI, AI));
-          return WL(XI) ? 0 : IL(XI)
+        m29I: function(VV, GV, FV, kV) {
+          const iV = qG(VV).getUniformLocation(qG(GV), eG(FV, kV));
+          return pG(iV) ? 0 : VG(iV)
         },
-        CLL0: function() {
-          return mL((function(II, LI) {
-            return IL(Reflect.get(wL(II), wL(LI)))
+        qLf2: function() {
+          return AG((function(VV, GV) {
+            return VG(Reflect.get(qG(VV), qG(GV)))
           }), arguments)
         },
-        NEwC: function(II, LI) {
-          return IL(wL(II)[LI >>> 0])
+        qPLJ: function(VV, GV) {
+          return VG(qG(VV)[GV >>> 0])
         },
-        rqdL: function(II, LI, eI, AI) {
-          const XI = wL(LI).get(JL(eI, AI));
-          var aI = WL(XI) ? 0 : NL(XI, YL.cyXA, YL.d8kg),
-            KI = rL;
-          uL().setInt32(II + 4, KI, !0), uL().setInt32(II + 0, aI, !0)
+        Bi3M: function(VV, GV, FV, kV) {
+          const iV = qG(GV).get(eG(FV, kV));
+          var lV = pG(iV) ? 0 : JG(iV, PG.NZrm, PG.QPCV),
+            fV = HG;
+          dG().setInt32(VV + 4, fV, !0), dG().setInt32(VV + 0, lV, !0)
         },
-        VdMJ: function(II, LI) {
-          return IL(wL(II)[LI >>> 0])
+        q9Dy: function(VV, GV) {
+          return VG(qG(VV)[GV >>> 0])
         },
-        XYKj: function() {
-          return mL((function(II, LI) {
-            return Reflect.has(wL(II), wL(LI))
+        yJhx: function() {
+          return AG((function(VV, GV) {
+            return Reflect.has(qG(VV), qG(GV))
           }), arguments)
         },
-        f64I: function(II) {
-          return wL(II).height
+        aQ9I: function(VV) {
+          return qG(VV).height
         },
-        gfWc: function(II) {
-          return wL(II).height
+        yerA: function(VV) {
+          return qG(VV).height
         },
-        JSzD: function(II) {
-          return wL(II).height
+        CvUY: function(VV) {
+          return qG(VV).height
         },
-        bm8b: function(II) {
-          console.info(wL(II))
+        f7fv: function(VV) {
+          console.info(qG(VV))
         },
-        En61: function(II) {
-          let LI;
+        EKZU: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof CanvasRenderingContext2D
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof CanvasRenderingContext2D
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        MAex: function(II) {
-          let LI;
+        aBM6: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof Error
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof Error
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        uDat: function(II) {
-          let LI;
+        I4rK: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof HTMLCanvasElement
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof HTMLCanvasElement
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        bqgZ: function(II) {
-          let LI;
+        mYT8: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof ImageBitmap
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof ImageBitmap
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        rjtN: function(II) {
-          let LI;
+        udeI: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof OffscreenCanvas
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof OffscreenCanvas
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        ZAiA: function(II) {
-          let LI;
+        QVxp: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof Performance
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof Performance
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        yCB3: function(II) {
-          let LI;
+        EknS: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof WebGL2RenderingContext
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof WebGL2RenderingContext
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        Eczx: function(II) {
-          let LI;
+        XHb5: function(VV) {
+          let GV;
           try {
-            LI = wL(II) instanceof Window
-          } catch (eI) {
-            LI = !1
+            GV = qG(VV) instanceof Window
+          } catch (FV) {
+            GV = !1
           }
-          return LI
+          return GV
         },
-        qcRb: function() {
-          return mL((function(II, LI, eI) {
-            wL(II).invalidateFramebuffer(LI >>> 0, wL(eI))
+        QGd8: function() {
+          return AG((function(VV, GV, FV) {
+            qG(VV).invalidateFramebuffer(GV >>> 0, qG(FV))
           }), arguments)
         },
-        kSTQ: function(II) {
-          return Array.isArray(wL(II))
+        L60P: function(VV) {
+          return Array.isArray(qG(VV))
         },
-        YCBY: function(II) {
-          return wL(II).isContextLost()
+        vndP: function(VV) {
+          return qG(VV).isContextLost()
         },
-        V3ox: function(II) {
-          return wL(II).length
+        oG57: function(VV) {
+          return qG(VV).length
         },
-        the8: function(II) {
-          return wL(II).length
+        Vwla: function(VV) {
+          return qG(VV).length
         },
-        q5Zf: function(II, LI) {
-          wL(II).linkProgram(wL(LI))
+        c1rw: function(VV, GV) {
+          qG(VV).linkProgram(qG(GV))
         },
-        HRAz: function(II, LI) {
-          wL(II).linkProgram(wL(LI))
+        oU8l: function(VV, GV) {
+          qG(VV).linkProgram(qG(GV))
         },
-        KDeG: function() {
-          return mL((function(II) {
-            const LI = wL(II).localStorage;
-            return WL(LI) ? 0 : IL(LI)
+        ndhr: function() {
+          return AG((function(VV) {
+            const GV = qG(VV).localStorage;
+            return pG(GV) ? 0 : VG(GV)
           }), arguments)
         },
-        H3Yj: function(II) {
-          return IL(wL(II).location)
+        tRyd: function(VV) {
+          return VG(qG(VV).location)
         },
-        sPn3: function(II) {
-          wL(II).loseContext()
+        nh22: function(VV) {
+          qG(VV).loseContext()
         },
-        Ajqg: function(II) {
-          return IL(wL(II).message)
+        jSB1: function(VV) {
+          return VG(qG(VV).message)
         },
-        ggZw: function(II, LI, eI, AI, XI, aI, KI, SI, fI) {
-          wL(II).multiDrawArraysWEBGL(LI >>> 0, aL(eI, AI), XI >>> 0, aL(aI, KI), SI >>> 0, fI)
+        bXn4: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
+          qG(VV).multiDrawArraysWEBGL(GV >>> 0, lG(FV, kV), iV >>> 0, lG(lV, fV), KV >>> 0, yV)
         },
-        aQP8: function(II) {
-          return IL(wL(II).name)
+        gGrB: function(VV) {
+          return VG(qG(VV).name)
         },
-        SGl5: function(II, LI) {
-          return IL(new Error(JL(II, LI)))
+        QeWY: function(VV, GV) {
+          return VG(new Error(eG(VV, GV)))
         },
-        H6jb: function() {
-          return IL(new Object)
+        eeqn: function() {
+          return VG(new Object)
         },
-        BlCw: function() {
-          return mL((function(II, LI) {
-            return IL(new OffscreenCanvas(II >>> 0, LI >>> 0))
+        W1Ar: function() {
+          return AG((function(VV, GV) {
+            return VG(new OffscreenCanvas(VV >>> 0, GV >>> 0))
           }), arguments)
         },
-        hZEi: function() {
-          return IL(new Array)
+        rjHN: function() {
+          return VG(new Array)
         },
-        rlt8: function(II, LI) {
-          return IL(new Uint8Array(fL(II, LI)))
+        wPyb: function(VV, GV) {
+          return VG(new Uint8Array(yG(VV, GV)))
         },
-        PrIb: function(II, LI) {
+        fXtC: function(VV, GV) {
           try {
-            var eI = {
-              a: II,
-              b: LI
+            var FV = {
+              a: VV,
+              b: GV
             };
-            const AI = new Promise(((II, LI) => {
-              const AI = eI.a;
-              eI.a = 0;
+            const kV = new Promise(((VV, GV) => {
+              const kV = FV.a;
+              FV.a = 0;
               try {
-                return function(II, LI, eI, AI) {
-                  YL.p9bs(II, LI, IL(eI), IL(AI))
-                }(AI, eI.b, II, LI)
+                return function(VV, GV, FV, kV) {
+                  PG.w3HT(VV, GV, VG(FV), VG(kV))
+                }(kV, FV.b, VV, GV)
               } finally {
-                eI.a = AI
+                FV.a = kV
               }
             }));
-            return IL(AI)
+            return VG(kV)
           } finally {
-            eI.a = 0
+            FV.a = 0
           }
         },
-        vKVQ: function() {
-          return mL((function(II, LI) {
-            return IL(new URLSearchParams(JL(II, LI)))
+        BqSU: function() {
+          return AG((function(VV, GV) {
+            return VG(new URLSearchParams(eG(VV, GV)))
           }), arguments)
         },
-        eLUn: function() {
+        VLTn: function() {
           return performance.now()
         },
-        C5Fa: function(II) {
-          return Performance.prototype.now.call(wL(II))
+        Dey0: function(VV) {
+          return Performance.prototype.now.call(qG(VV))
         },
-        su7T: function() {
+        jOaV: function() {
           return Date.now()
         },
-        bHKc: function() {
+        CLxC: function() {
           return Date.now()
         },
-        SNKJ: function(II, LI, eI) {
-          wL(II).pixelStorei(LI >>> 0, eI)
+        CE1v: function(VV, GV, FV) {
+          qG(VV).pixelStorei(GV >>> 0, FV)
         },
-        D6bc: function(II, LI, eI) {
-          wL(II).pixelStorei(LI >>> 0, eI)
+        pn7h: function(VV, GV, FV) {
+          qG(VV).pixelStorei(GV >>> 0, FV)
         },
-        syoq: function(II, LI, eI) {
-          wL(II).polygonOffset(LI, eI)
+        NOfZ: function(VV, GV, FV) {
+          qG(VV).polygonOffset(GV, FV)
         },
-        opfc: function(II, LI, eI) {
-          wL(II).polygonOffset(LI, eI)
+        T9rm: function(VV, GV, FV) {
+          qG(VV).polygonOffset(GV, FV)
         },
-        v13K: function(II) {
-          wL(II).preventDefault()
+        e0eS: function(VV) {
+          qG(VV).preventDefault()
         },
-        u2SG: function(II, LI, eI, AI) {
-          return wL(II).probe(LI >>> 0, eI >>> 0, AI >>> 0)
+        BlpQ: function(VV, GV, FV, kV) {
+          return qG(VV).probe(GV >>> 0, FV >>> 0, kV >>> 0)
         },
-        izyI: function(II, LI, eI) {
-          Uint8Array.prototype.set.call(fL(II, LI), wL(eI))
+        cBQe: function(VV, GV, FV) {
+          Uint8Array.prototype.set.call(yG(VV, GV), qG(FV))
         },
-        yJUM: function(II, LI) {
-          return wL(II).push(wL(LI))
+        u1Mj: function(VV, GV) {
+          return qG(VV).push(qG(GV))
         },
-        Gs06: function(II) {
-          return IL(wL(II).queueMicrotask)
+        Z2U4: function(VV) {
+          return VG(qG(VV).queueMicrotask)
         },
-        wbyh: function(II) {
-          queueMicrotask(wL(II))
+        OQ3y: function(VV) {
+          queueMicrotask(qG(VV))
         },
-        QrqZ: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI) {
-            wL(II).readPixels(LI, eI, AI, XI, aI >>> 0, KI >>> 0, wL(SI))
+        itLt: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV) {
+            qG(VV).readPixels(GV, FV, kV, iV, lV >>> 0, fV >>> 0, qG(KV))
           }), arguments)
         },
-        SGry: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI) {
-            wL(II).readPixels(LI, eI, AI, XI, aI >>> 0, KI >>> 0, wL(SI))
+        ufqL: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV) {
+            qG(VV).readPixels(GV, FV, kV, iV, lV >>> 0, fV >>> 0, qG(KV))
           }), arguments)
         },
-        WIq4: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI) {
-            wL(II).readPixels(LI, eI, AI, XI, aI >>> 0, KI >>> 0, SI)
+        yjb4: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV) {
+            qG(VV).readPixels(GV, FV, kV, iV, lV >>> 0, fV >>> 0, KV)
           }), arguments)
         },
-        SZKG: function() {
-          return mL((function(II, LI, eI, AI) {
-            wL(II).removeEventListener(JL(LI, eI), wL(AI))
+        VEip: function() {
+          return AG((function(VV, GV, FV, kV) {
+            qG(VV).removeEventListener(eG(GV, FV), qG(kV))
           }), arguments)
         },
-        GfTZ: function(II, LI, eI, AI, XI, aI) {
-          wL(II).renderbufferStorageMultisample(LI >>> 0, eI, AI >>> 0, XI, aI)
+        U7xu: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).renderbufferStorageMultisample(GV >>> 0, FV, kV >>> 0, iV, lV)
         },
-        xuHx: function(II, LI, eI, AI, XI) {
-          wL(II).renderbufferStorage(LI >>> 0, eI >>> 0, AI, XI)
+        cTjf: function(VV, GV, FV, kV, iV) {
+          qG(VV).renderbufferStorage(GV >>> 0, FV >>> 0, kV, iV)
         },
-        gNEq: function(II, LI, eI, AI, XI) {
-          wL(II).renderbufferStorage(LI >>> 0, eI >>> 0, AI, XI)
+        osks: function(VV, GV, FV, kV, iV) {
+          qG(VV).renderbufferStorage(GV >>> 0, FV >>> 0, kV, iV)
         },
-        pSkt: function(II) {
-          return IL(KI.__wrap(II))
+        kXKI: function(VV) {
+          return VG(fV.__wrap(VV))
         },
-        C2f2: function(II) {
-          return IL(Promise.resolve(wL(II)))
+        XJuT: function(VV) {
+          return VG(Promise.resolve(qG(VV)))
         },
-        wTPx: function(II) {
-          wL(II).restoreContext()
+        Gnot: function(VV) {
+          qG(VV).restoreContext()
         },
-        Ep2q: function(II, LI, eI, AI) {
-          wL(II).samplerParameterf(wL(LI), eI >>> 0, AI)
+        WiDO: function(VV, GV, FV, kV) {
+          qG(VV).samplerParameterf(qG(GV), FV >>> 0, kV)
         },
-        nHLb: function(II, LI, eI, AI) {
-          wL(II).samplerParameteri(wL(LI), eI >>> 0, AI)
+        dp9j: function(VV, GV, FV, kV) {
+          qG(VV).samplerParameteri(qG(GV), FV >>> 0, kV)
         },
-        gCAv: function() {
-          return mL((function(II, LI) {
-            const eI = NL(wL(LI).search, YL.cyXA, YL.d8kg),
-              AI = rL;
-            uL().setInt32(II + 4, AI, !0), uL().setInt32(II + 0, eI, !0)
+        lsAN: function() {
+          return AG((function(VV, GV) {
+            const FV = JG(qG(GV).search, PG.NZrm, PG.QPCV),
+              kV = HG;
+            dG().setInt32(VV + 4, kV, !0), dG().setInt32(VV + 0, FV, !0)
           }), arguments)
         },
-        AAHj: function() {
-          return mL((function(II, LI, eI) {
-            return wL(II).setTimeout(wL(LI), eI)
+        aeHm: function() {
+          return AG((function(VV, GV, FV) {
+            return qG(VV).setTimeout(qG(GV), FV)
           }), arguments)
         },
-        QROL: function() {
-          return mL((function(II, LI, eI) {
-            return Reflect.set(wL(II), wL(LI), wL(eI))
+        va4k: function() {
+          return AG((function(VV, GV, FV) {
+            return Reflect.set(qG(VV), qG(GV), qG(FV))
           }), arguments)
         },
-        KOMX: function(II, LI) {
-          wL(II).alpha = 0 !== LI
+        JVoo: function(VV, GV) {
+          qG(VV).alpha = 0 !== GV
         },
-        ad5u: function(II, LI) {
-          wL(II).antialias = 0 !== LI
+        Pyd0: function(VV, GV) {
+          qG(VV).antialias = 0 !== GV
         },
-        ZToj: function(II, LI) {
-          wL(II).depth = 0 !== LI
+        CDXC: function(VV, GV) {
+          qG(VV).depth = 0 !== GV
         },
-        myDI: function(II, LI) {
-          wL(II).height = LI >>> 0
+        LJlc: function(VV, GV) {
+          qG(VV).height = GV >>> 0
         },
-        OW7M: function(II, LI) {
-          wL(II).height = LI >>> 0
+        WAQn: function(VV, GV) {
+          qG(VV).height = GV >>> 0
         },
-        Ozmv: function(II, LI) {
-          wL(II).powerPreference = qI[LI]
+        jwaD: function(VV, GV) {
+          qG(VV).powerPreference = xV[GV]
         },
-        QD4m: function(II, LI) {
-          wL(II).premultipliedAlpha = 0 !== LI
+        e3Vg: function(VV, GV) {
+          qG(VV).premultipliedAlpha = 0 !== GV
         },
-        Eb64: function(II, LI) {
-          wL(II).preserveDrawingBuffer = 0 !== LI
+        jYjZ: function(VV, GV) {
+          qG(VV).preserveDrawingBuffer = 0 !== GV
         },
-        gYGC: function(II, LI) {
-          wL(II).stencil = 0 !== LI
+        RlYd: function(VV, GV) {
+          qG(VV).stencil = 0 !== GV
         },
-        DdQY: function(II, LI) {
-          wL(II).width = LI >>> 0
+        XSgO: function(VV, GV) {
+          qG(VV).width = GV >>> 0
         },
-        M0zl: function(II, LI) {
-          wL(II).width = LI >>> 0
+        qH95: function(VV, GV) {
+          qG(VV).width = GV >>> 0
         },
-        yMEu: function(II, LI, eI, AI) {
-          wL(II).shaderSource(wL(LI), JL(eI, AI))
+        ih3U: function(VV, GV, FV, kV) {
+          qG(VV).shaderSource(qG(GV), eG(FV, kV))
         },
-        oY4M: function(II, LI, eI, AI) {
-          wL(II).shaderSource(wL(LI), JL(eI, AI))
+        DPTi: function(VV, GV, FV, kV) {
+          qG(VV).shaderSource(qG(GV), eG(FV, kV))
         },
-        d1tO: function() {
-          const II = "undefined" === typeof global ? null : global;
-          return WL(II) ? 0 : IL(II)
+        gcBJ: function() {
+          const VV = "undefined" === typeof global ? null : global;
+          return pG(VV) ? 0 : VG(VV)
         },
-        vbxF: function() {
-          const II = "undefined" === typeof globalThis ? null : globalThis;
-          return WL(II) ? 0 : IL(II)
+        k940: function() {
+          const VV = "undefined" === typeof globalThis ? null : globalThis;
+          return pG(VV) ? 0 : VG(VV)
         },
-        xv8u: function() {
-          const II = "undefined" === typeof self ? null : self;
-          return WL(II) ? 0 : IL(II)
+        WkSC: function() {
+          const VV = "undefined" === typeof self ? null : self;
+          return pG(VV) ? 0 : VG(VV)
         },
-        tIzg: function() {
-          const II = "undefined" === typeof window ? null : window;
-          return WL(II) ? 0 : IL(II)
+        QGav: function() {
+          const VV = "undefined" === typeof window ? null : window;
+          return pG(VV) ? 0 : VG(VV)
         },
-        jw7h: function(II) {
-          return IL(wL(II).style)
+        I7TD: function(VV) {
+          return VG(qG(VV).style)
         },
-        Xb12: function(II, LI, eI) {
-          return IL(wL(II).subarray(LI >>> 0, eI >>> 0))
+        DdTK: function(VV, GV, FV) {
+          return VG(qG(VV).subarray(GV >>> 0, FV >>> 0))
         },
-        bX63: function(II, LI, eI, AI) {
-          wL(II).texParameterf(LI >>> 0, eI >>> 0, AI)
+        EQdW: function(VV, GV, FV, kV) {
+          qG(VV).texParameterf(GV >>> 0, FV >>> 0, kV)
         },
-        Ts75: function(II, LI, eI, AI) {
-          wL(II).texParameterf(LI >>> 0, eI >>> 0, AI)
+        MALX: function(VV, GV, FV, kV) {
+          qG(VV).texParameterf(GV >>> 0, FV >>> 0, kV)
         },
-        iab5: function(II, LI, eI, AI) {
-          wL(II).texParameteri(LI >>> 0, eI >>> 0, AI)
+        yvXN: function(VV, GV, FV, kV) {
+          qG(VV).texParameteri(GV >>> 0, FV >>> 0, kV)
         },
-        Lyca: function(II, LI, eI, AI) {
-          wL(II).texParameteri(LI >>> 0, eI >>> 0, AI)
+        oUBf: function(VV, GV, FV, kV) {
+          qG(VV).texParameteri(GV >>> 0, FV >>> 0, kV)
         },
-        C2Jh: function(II, LI, eI, AI, XI, aI) {
-          wL(II).texStorage2D(LI >>> 0, eI, AI >>> 0, XI, aI)
+        vuuu: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).texStorage2D(GV >>> 0, FV, kV >>> 0, iV, lV)
         },
-        JLMp: function(II, LI, eI, AI, XI, aI, KI) {
-          wL(II).texStorage3D(LI >>> 0, eI, AI >>> 0, XI, aI, KI)
+        E3OD: function(VV, GV, FV, kV, iV, lV, fV) {
+          qG(VV).texStorage3D(GV >>> 0, FV, kV >>> 0, iV, lV, fV)
         },
-        TYF6: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-            wL(II).texSubImage2D(LI >>> 0, eI, AI, XI, aI, KI, SI >>> 0, fI >>> 0, wL(GI))
+        HQZM: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+            qG(VV).texSubImage2D(GV >>> 0, FV, kV, iV, lV, fV, KV >>> 0, yV >>> 0, qG(IV))
           }), arguments)
         },
-        sM5e: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-            wL(II).texSubImage2D(LI >>> 0, eI, AI, XI, aI, KI, SI >>> 0, fI >>> 0, wL(GI))
+        zEBS: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+            qG(VV).texSubImage2D(GV >>> 0, FV, kV, iV, lV, fV, KV >>> 0, yV >>> 0, qG(IV))
           }), arguments)
         },
-        Acce: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-            wL(II).texSubImage2D(LI >>> 0, eI, AI, XI, aI, KI, SI >>> 0, fI >>> 0, wL(GI))
+        Z7kO: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+            qG(VV).texSubImage2D(GV >>> 0, FV, kV, iV, lV, fV, KV >>> 0, yV >>> 0, qG(IV))
           }), arguments)
         },
-        ABoE: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI) {
-            wL(II).texSubImage2D(LI >>> 0, eI, AI, XI, aI, KI, SI >>> 0, fI >>> 0, wL(GI))
+        sRzX: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV) {
+            qG(VV).texSubImage2D(GV >>> 0, FV, kV, iV, lV, fV, KV >>> 0, yV >>> 0, qG(IV))
           }), arguments)
         },
-        E4JH: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI, yI) {
-            wL(II).texSubImage3D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI, GI >>> 0, uI >>> 0, wL(yI))
+        KXYI: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV) {
+            qG(VV).texSubImage3D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV, IV >>> 0, dV >>> 0, qG(XV))
           }), arguments)
         },
-        TTnR: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI, yI) {
-            wL(II).texSubImage3D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI, GI >>> 0, uI >>> 0, wL(yI))
+        S1bB: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV) {
+            qG(VV).texSubImage3D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV, IV >>> 0, dV >>> 0, qG(XV))
           }), arguments)
         },
-        HTBM: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI, yI) {
-            wL(II).texSubImage3D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI, GI >>> 0, uI >>> 0, wL(yI))
+        qtrf: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV) {
+            qG(VV).texSubImage3D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV, IV >>> 0, dV >>> 0, qG(XV))
           }), arguments)
         },
-        NatN: function() {
-          return mL((function(II, LI, eI, AI, XI, aI, KI, SI, fI, GI, uI, yI) {
-            wL(II).texSubImage3D(LI >>> 0, eI, AI, XI, aI, KI, SI, fI, GI >>> 0, uI >>> 0, wL(yI))
+        AFTV: function() {
+          return AG((function(VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV) {
+            qG(VV).texSubImage3D(GV >>> 0, FV, kV, iV, lV, fV, KV, yV, IV >>> 0, dV >>> 0, qG(XV))
           }), arguments)
         },
-        IaRG: function(II, LI) {
-          return IL(wL(II).then(wL(LI)))
+        k3h3: function(VV, GV) {
+          return VG(qG(VV).then(qG(GV)))
         },
-        nkMM: function(II, LI, eI, AI) {
-          wL(II).transformFeedbackVaryings(wL(LI), wL(eI), AI >>> 0)
+        OErG: function(VV, GV, FV, kV) {
+          qG(VV).transformFeedbackVaryings(qG(GV), qG(FV), kV >>> 0)
         },
-        RQHl: function(II, LI, eI) {
-          wL(II).uniform1f(wL(LI), eI)
+        sZhp: function(VV, GV, FV) {
+          qG(VV).uniform1f(qG(GV), FV)
         },
-        Lsvq: function(II, LI, eI) {
-          wL(II).uniform1f(wL(LI), eI)
+        yph2: function(VV, GV, FV) {
+          qG(VV).uniform1f(qG(GV), FV)
         },
-        RFXz: function(II, LI, eI) {
-          wL(II).uniform1i(wL(LI), eI)
+        f23g: function(VV, GV, FV) {
+          qG(VV).uniform1i(qG(GV), FV)
         },
-        Wvu1: function(II, LI, eI) {
-          wL(II).uniform1i(wL(LI), eI)
+        HiGl: function(VV, GV, FV) {
+          qG(VV).uniform1i(qG(GV), FV)
         },
-        MrSG: function(II, LI, eI) {
-          wL(II).uniform1ui(wL(LI), eI >>> 0)
+        ialr: function(VV, GV, FV) {
+          qG(VV).uniform1ui(qG(GV), FV >>> 0)
         },
-        DDyX: function(II, LI, eI, AI) {
-          wL(II).uniform2f(wL(LI), eI, AI)
+        vMTx: function(VV, GV, FV, kV) {
+          qG(VV).uniform2f(qG(GV), FV, kV)
         },
-        XPol: function(II, LI, eI, AI) {
-          wL(II).uniform2f(wL(LI), eI, AI)
+        FR1g: function(VV, GV, FV, kV) {
+          qG(VV).uniform2f(qG(GV), FV, kV)
         },
-        SCb6: function(II, LI, eI, AI) {
-          wL(II).uniformBlockBinding(wL(LI), eI >>> 0, AI >>> 0)
+        JNO0: function(VV, GV, FV, kV) {
+          qG(VV).uniformBlockBinding(qG(GV), FV >>> 0, kV >>> 0)
         },
-        sLgs: function(II, LI) {
-          wL(II).useProgram(wL(LI))
+        XfFf: function(VV, GV) {
+          qG(VV).useProgram(qG(GV))
         },
-        yTZZ: function(II, LI) {
-          wL(II).useProgram(wL(LI))
+        W75u: function(VV, GV) {
+          qG(VV).useProgram(qG(GV))
         },
-        Dxoe: function(II, LI, eI, AI, XI, aI) {
-          wL(II).vertexAttrib4f(LI >>> 0, eI, AI, XI, aI)
+        iG9V: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).vertexAttrib4f(GV >>> 0, FV, kV, iV, lV)
         },
-        YoMl: function(II, LI, eI, AI, XI, aI) {
-          wL(II).vertexAttrib4f(LI >>> 0, eI, AI, XI, aI)
+        fYnU: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).vertexAttrib4f(GV >>> 0, FV, kV, iV, lV)
         },
-        IfEw: function(II, LI, eI) {
-          wL(II).vertexAttribDivisorANGLE(LI >>> 0, eI >>> 0)
+        LkUe: function(VV, GV, FV) {
+          qG(VV).vertexAttribDivisorANGLE(GV >>> 0, FV >>> 0)
         },
-        CNpi: function(II, LI, eI) {
-          wL(II).vertexAttribDivisor(LI >>> 0, eI >>> 0)
+        nD0v: function(VV, GV, FV) {
+          qG(VV).vertexAttribDivisor(GV >>> 0, FV >>> 0)
         },
-        RiJT: function(II, LI, eI, AI, XI, aI) {
-          wL(II).vertexAttribI4i(LI >>> 0, eI, AI, XI, aI)
+        CtNx: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).vertexAttribI4i(GV >>> 0, FV, kV, iV, lV)
         },
-        jDIJ: function(II, LI, eI, AI, XI, aI) {
-          wL(II).vertexAttribI4ui(LI >>> 0, eI >>> 0, AI >>> 0, XI >>> 0, aI >>> 0)
+        mV9b: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).vertexAttribI4ui(GV >>> 0, FV >>> 0, kV >>> 0, iV >>> 0, lV >>> 0)
         },
-        sM5x: function(II, LI, eI, AI, XI, aI) {
-          wL(II).vertexAttribIPointer(LI >>> 0, eI, AI >>> 0, XI, aI)
+        qc1K: function(VV, GV, FV, kV, iV, lV) {
+          qG(VV).vertexAttribIPointer(GV >>> 0, FV, kV >>> 0, iV, lV)
         },
-        CGy4: function(II, LI, eI, AI, XI, aI, KI) {
-          wL(II).vertexAttribPointer(LI >>> 0, eI, AI >>> 0, 0 !== XI, aI, KI)
+        e1Ub: function(VV, GV, FV, kV, iV, lV, fV) {
+          qG(VV).vertexAttribPointer(GV >>> 0, FV, kV >>> 0, 0 !== iV, lV, fV)
         },
-        MW6n: function(II, LI, eI, AI, XI, aI, KI) {
-          wL(II).vertexAttribPointer(LI >>> 0, eI, AI >>> 0, 0 !== XI, aI, KI)
+        n1GQ: function(VV, GV, FV, kV, iV, lV, fV) {
+          qG(VV).vertexAttribPointer(GV >>> 0, FV, kV >>> 0, 0 !== iV, lV, fV)
         },
-        CIKA: function(II, LI, eI, AI, XI) {
-          wL(II).viewport(LI, eI, AI, XI)
+        VFLN: function(VV, GV, FV, kV, iV) {
+          qG(VV).viewport(GV, FV, kV, iV)
         },
-        JiQT: function(II, LI, eI, AI, XI) {
-          wL(II).viewport(LI, eI, AI, XI)
+        FBLy: function(VV, GV, FV, kV, iV) {
+          qG(VV).viewport(GV, FV, kV, iV)
         },
-        IXMJ: function(II, LI) {
-          console.warn(JL(II, LI))
+        tvbK: function(VV, GV) {
+          console.warn(eG(VV, GV))
         },
-        Bx0N: function(II) {
-          return wL(II).width
+        wELd: function(VV) {
+          return qG(VV).width
         },
-        GxCB: function(II) {
-          return wL(II).width
+        ZhFi: function(VV) {
+          return qG(VV).width
         },
-        tP4h: function(II) {
-          return wL(II).width
+        BsAd: function(VV) {
+          return qG(VV).width
         },
-        Sgzk: function(II, LI) {
-          return IL(FL(II, LI, RI))
+        e828: function(VV, GV) {
+          return VG(aG(VV, GV, nV))
         },
-        GGZc: function(II, LI) {
-          return IL(FL(II, LI, rI))
+        Hezw: function(VV, GV) {
+          return VG(aG(VV, GV, HV))
         },
-        lpDH: function(II, LI) {
-          return IL(FL(II, LI, YI))
+        SYjG: function(VV, GV) {
+          return VG(aG(VV, GV, PV))
         },
-        GqSl: function(II) {
-          return IL(II)
+        Dk8g: function(VV) {
+          return VG(VV)
         },
-        PBJj: function(II, LI) {
-          var eI, AI;
-          return IL((eI = II, AI = LI, eI >>>= 0, (null !== yL && 0 !== yL.byteLength || (yL = new Float32Array(YL.memory.buffer)), yL).subarray(eI / 4, eI / 4 + AI)))
+        Sp97: function(VV, GV) {
+          var FV, kV;
+          return VG((FV = VV, kV = GV, FV >>>= 0, (null !== XG && 0 !== XG.byteLength || (XG = new Float32Array(PG.memory.buffer)), XG).subarray(FV / 4, FV / 4 + kV)))
         },
-        Lmor: function(II, LI) {
-          var eI, AI;
-          return IL((eI = II, AI = LI, eI >>>= 0, (null !== vL && 0 !== vL.byteLength || (vL = new Int16Array(YL.memory.buffer)), vL).subarray(eI / 2, eI / 2 + AI)))
+        axT7: function(VV, GV) {
+          var FV, kV;
+          return VG((FV = VV, kV = GV, FV >>>= 0, (null !== jG && 0 !== jG.byteLength || (jG = new Int16Array(PG.memory.buffer)), jG).subarray(FV / 2, FV / 2 + kV)))
         },
-        FaJl: function(II, LI) {
-          return IL(aL(II, LI))
+        cbGo: function(VV, GV) {
+          return VG(lG(VV, GV))
         },
-        mz0J: function(II, LI) {
-          var eI, AI;
-          return IL((eI = II, AI = LI, eI >>>= 0, hL().subarray(eI / 2, eI / 2 + AI)))
+        IkrT: function(VV, GV) {
+          var FV, kV;
+          return VG((FV = VV, kV = GV, FV >>>= 0, YG().subarray(FV / 2, FV / 2 + kV)))
         },
-        bc6M: function(II, LI) {
-          return IL(SL(II, LI))
+        WYCr: function(VV, GV) {
+          return VG(KG(VV, GV))
         },
-        PZwH: function(II, LI) {
-          return IL(fL(II, LI))
+        y24a: function(VV, GV) {
+          return VG(yG(VV, GV))
         },
-        yhok: function(II, LI) {
-          return IL(JL(II, LI))
+        BlAe: function(VV, GV) {
+          return VG(eG(VV, GV))
         },
-        ZKxe: function(II) {
-          return IL(wL(II))
+        pPLq: function(VV) {
+          return VG(qG(VV))
         },
-        GbSu: function(II) {
-          ZL(II)
+        SluO: function(VV) {
+          EG(VV)
         },
-        GEds: II || new WebAssembly.Memory({
+        qthG: VV || new WebAssembly.Memory({
           initial: 128,
           maximum: 14648
         })
       };
       return {
         __proto__: null,
-        UabY: LI
+        eMv2: GV
       }
     }
 
-    function YI(II, LI) {
-      YL.IWpI(II, LI)
+    function PV(VV, GV) {
+      PG.rnsd(VV, GV)
     }
 
-    function rI(II, LI, eI) {
-      YL.p2FG(II, LI, IL(eI))
+    function HV(VV, GV, FV) {
+      PG.zy5L(VV, GV, VG(FV))
     }
 
-    function RI(II, LI, eI) {
-      const AI = YL.Kf3u(II, LI, IL(eI));
-      if (AI[1]) throw ZL(AI[0])
+    function nV(VV, GV, FV) {
+      const kV = PG.iAWK(VV, GV, VG(FV));
+      if (kV[1]) throw EG(kV[0])
     }
-    Symbol.dispose && (KI.prototype[Symbol.dispose] = KI.prototype.free);
-    const qI = ["default", "low-power", "high-performance"];
-    let tI = 0;
+    Symbol.dispose && (fV.prototype[Symbol.dispose] = fV.prototype.free);
+    const xV = ["default", "low-power", "high-performance"];
+    let sV = 0;
 
-    function gI(II) {
+    function NV(VV) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const LI = tI;
-      return new FinalizationRegistry((eI => {
-        LI === tI && void 0 !== YL && II(eI)
+      const GV = sV;
+      return new FinalizationRegistry((FV => {
+        GV === sV && void 0 !== PG && VV(FV)
       }))
     }
 
-    function PI(II) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_webgl's ${II} was used after its instance was recycled (__wbg_reset)`)
+    function zV(VV) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_webgl's ${VV} was used after its instance was recycled (__wbg_reset)`)
     }
-    let bI = gI((II => YL.Tt0W(II, 1))),
-      kI = gI((II => YL.JDWC(II, 1))),
-      oI = gI((II => YL.cufG(II, 1)));
+    let bV = NV((VV => PG.exdZ(VV, 1))),
+      hV = NV((VV => PG.mQ47(VV, 1))),
+      QV = NV((VV => PG.gCaN(VV, 1)));
 
-    function IL(II) {
-      sL === UL.length && UL.push(UL.length + 1);
-      const LI = sL;
-      return sL = UL[LI], UL[LI] = II, LI
+    function VG(VV) {
+      cG === TG.length && TG.push(TG.length + 1);
+      const GV = cG;
+      return cG = TG[GV], TG[GV] = VV, GV
     }
 
-    function LL(II, LI) {
-      if (!(II instanceof LI)) throw new Error(`expected instance of ${LI.name}`)
+    function GG(VV, GV) {
+      if (!(VV instanceof GV)) throw new Error(`expected instance of ${GV.name}`)
     }
-    let eL = gI((II => YL.U0A8(II.a, II.b)));
+    let FG = NV((VV => PG.Lrgu(VV.a, VV.b)));
 
-    function AL(II) {
-      const LI = typeof II;
-      if ("number" == LI || "boolean" == LI || null == II) return `${II}`;
-      if ("string" == LI) return `"${II}"`;
-      if ("symbol" == LI) {
-        const LI = II.description;
-        return null == LI ? "Symbol" : `Symbol(${LI})`
+    function kG(VV) {
+      const GV = typeof VV;
+      if ("number" == GV || "boolean" == GV || null == VV) return `${VV}`;
+      if ("string" == GV) return `"${VV}"`;
+      if ("symbol" == GV) {
+        const GV = VV.description;
+        return null == GV ? "Symbol" : `Symbol(${GV})`
       }
-      if ("function" == LI) {
-        const LI = II.name;
-        return "string" == typeof LI && LI.length > 0 ? `Function(${LI})` : "Function"
+      if ("function" == GV) {
+        const GV = VV.name;
+        return "string" == typeof GV && GV.length > 0 ? `Function(${GV})` : "Function"
       }
-      if (Array.isArray(II)) {
-        const LI = II.length;
-        let eI = "[";
-        LI > 0 && (eI += AL(II[0]));
-        for (let AI = 1; AI < LI; AI++) eI += ", " + AL(II[AI]);
-        return eI += "]", eI
+      if (Array.isArray(VV)) {
+        const GV = VV.length;
+        let FV = "[";
+        GV > 0 && (FV += kG(VV[0]));
+        for (let kV = 1; kV < GV; kV++) FV += ", " + kG(VV[kV]);
+        return FV += "]", FV
       }
-      const eI = /\[object ([^\]]+)\]/.exec(toString.call(II));
-      let AI;
-      if (!(eI && eI.length > 1)) return toString.call(II);
-      if (AI = eI[1], "Object" == AI) try {
-        return "Object(" + JSON.stringify(II) + ")"
-      } catch (XI) {
+      const FV = /\[object ([^\]]+)\]/.exec(toString.call(VV));
+      let kV;
+      if (!(FV && FV.length > 1)) return toString.call(VV);
+      if (kV = FV[1], "Object" == kV) try {
+        return "Object(" + JSON.stringify(VV) + ")"
+      } catch (iV) {
         return "Object"
       }
-      return II instanceof Error ? `${II.name}: ${II.message}\n${II.stack}` : AI
+      return VV instanceof Error ? `${VV.name}: ${VV.message}\n${VV.stack}` : kV
     }
 
-    function XL(II, LI) {
-      return II >>>= 0, HL().subarray(II / 8, II / 8 + LI)
+    function iG(VV, GV) {
+      return VV >>>= 0, LG().subarray(VV / 8, VV / 8 + GV)
     }
 
-    function aL(II, LI) {
-      return II >>>= 0,
+    function lG(VV, GV) {
+      return VV >>>= 0,
         function() {
-          null !== cL && 0 !== cL.byteLength || (cL = new Int32Array(YL.memory.buffer));
-          return cL
-        }().subarray(II / 4, II / 4 + LI)
+          null !== RG && 0 !== RG.byteLength || (RG = new Int32Array(PG.memory.buffer));
+          return RG
+        }().subarray(VV / 4, VV / 4 + GV)
     }
 
-    function KL(II, LI) {
-      II >>>= 0;
-      const eI = uL(),
-        AI = [];
-      for (let XI = II; XI < II + 4 * LI; XI += 4) AI.push(ZL(eI.getUint32(XI, !0)));
-      return AI
+    function fG(VV, GV) {
+      VV >>>= 0;
+      const FV = dG(),
+        kV = [];
+      for (let iV = VV; iV < VV + 4 * GV; iV += 4) kV.push(EG(FV.getUint32(iV, !0)));
+      return kV
     }
 
-    function SL(II, LI) {
-      return II >>>= 0, zL().subarray(II / 4, II / 4 + LI)
+    function KG(VV, GV) {
+      return VV >>>= 0, oG().subarray(VV / 4, VV / 4 + GV)
     }
 
-    function fL(II, LI) {
-      return II >>>= 0, CL().subarray(II / 1, II / 1 + LI)
+    function yG(VV, GV) {
+      return VV >>>= 0, tG().subarray(VV / 1, VV / 1 + GV)
     }
-    let GL = null;
+    let IG = null;
 
-    function uL() {
-      return null !== GL && GL.buffer === YL.memory.buffer || (GL = new DataView(YL.memory.buffer)), GL
+    function dG() {
+      return null !== IG && IG.buffer === PG.memory.buffer || (IG = new DataView(PG.memory.buffer)), IG
     }
-    let yL = null;
-    let TL = null;
+    let XG = null;
+    let MG = null;
 
-    function HL() {
-      return null !== TL && 0 !== TL.byteLength || (TL = new Float64Array(YL.memory.buffer)), TL
+    function LG() {
+      return null !== MG && 0 !== MG.byteLength || (MG = new Float64Array(PG.memory.buffer)), MG
     }
-    let vL = null;
-    let cL = null;
+    let jG = null;
+    let RG = null;
 
-    function JL(II, LI) {
-      return function(II, LI) {
-        iL += LI, iL >= QL && (jL = new TextDecoder("utf-8", {
+    function eG(VV, GV) {
+      return function(VV, GV) {
+        ZG += GV, ZG >= rG && (uG = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), jL.decode(), iL = LI);
-        return jL.decode(CL().subarray(II, II + LI))
-      }(II >>> 0, LI)
+        }), uG.decode(), ZG = GV);
+        return uG.decode(tG().subarray(VV, VV + GV))
+      }(VV >>> 0, GV)
     }
-    let BL = null;
+    let gG = null;
 
-    function hL() {
-      return null !== BL && 0 !== BL.byteLength || (BL = new Uint16Array(YL.memory.buffer)), BL
+    function YG() {
+      return null !== gG && 0 !== gG.byteLength || (gG = new Uint16Array(PG.memory.buffer)), gG
     }
-    let pL = null;
+    let wG = null;
 
-    function zL() {
-      return null !== pL && 0 !== pL.byteLength || (pL = new Uint32Array(YL.memory.buffer)), pL
+    function oG() {
+      return null !== wG && 0 !== wG.byteLength || (wG = new Uint32Array(PG.memory.buffer)), wG
     }
-    let dL = null;
+    let OG = null;
 
-    function CL() {
-      return null !== dL && 0 !== dL.byteLength || (dL = new Uint8Array(YL.memory.buffer)), dL
-    }
-
-    function wL(II) {
-      return UL[II]
+    function tG() {
+      return null !== OG && 0 !== OG.byteLength || (OG = new Uint8Array(PG.memory.buffer)), OG
     }
 
-    function mL(II, LI) {
+    function qG(VV) {
+      return TG[VV]
+    }
+
+    function AG(VV, GV) {
       try {
-        return II.apply(this, LI)
-      } catch (eI) {
-        YL.TiYJ(IL(eI))
+        return VV.apply(this, GV)
+      } catch (FV) {
+        PG.NFWb(VG(FV))
       }
     }
-    let UL = new Array(1024).fill(void 0);
-    UL.push(void 0, null, !0, !1);
-    let sL = UL.length;
+    let TG = new Array(1024).fill(void 0);
+    TG.push(void 0, null, !0, !1);
+    let cG = TG.length;
 
-    function WL(II) {
-      return void 0 === II || null === II
+    function pG(VV) {
+      return void 0 === VV || null === VV
     }
 
-    function FL(II, LI, eI) {
-      const AI = {
-          a: II,
-          b: LI,
+    function aG(VV, GV, FV) {
+      const kV = {
+          a: VV,
+          b: GV,
           cnt: 1
         },
-        XI = tI,
-        aI = function() {
-          if (XI !== tI) return;
-          AI.cnt++;
-          const II = AI.a;
-          AI.a = 0;
+        iV = sV,
+        lV = function() {
+          if (iV !== sV) return;
+          kV.cnt++;
+          const VV = kV.a;
+          kV.a = 0;
           try {
-            for (var LI = arguments.length, KI = new Array(LI), SI = 0; SI < LI; SI++) KI[SI] = arguments[SI];
-            return eI(II, AI.b, ...KI)
+            for (var GV = arguments.length, fV = new Array(GV), KV = 0; KV < GV; KV++) fV[KV] = arguments[KV];
+            return FV(VV, kV.b, ...fV)
           } finally {
-            AI.a = II, aI._wbg_cb_unref()
+            kV.a = VV, lV._wbg_cb_unref()
           }
         };
-      return aI._wbg_cb_unref = () => {
-        XI === tI && 0 === --AI.cnt && (YL.U0A8(AI.a, AI.b), AI.a = 0, eL.unregister(AI))
-      }, eL.register(aI, AI, AI), aI
+      return lV._wbg_cb_unref = () => {
+        iV === sV && 0 === --kV.cnt && (PG.Lrgu(kV.a, kV.b), kV.a = 0, FG.unregister(kV))
+      }, FG.register(lV, kV, kV), lV
     }
 
-    function lL(II, LI) {
-      const eI = LI(2 * II.length, 2) >>> 0;
-      return hL().set(II, eI / 2), rL = II.length, eI
+    function BG(VV, GV) {
+      const FV = GV(2 * VV.length, 2) >>> 0;
+      return YG().set(VV, FV / 2), HG = VV.length, FV
     }
 
-    function nL(II, LI) {
-      const eI = LI(4 * II.length, 4) >>> 0;
-      return zL().set(II, eI / 4), rL = II.length, eI
+    function mG(VV, GV) {
+      const FV = GV(4 * VV.length, 4) >>> 0;
+      return oG().set(VV, FV / 4), HG = VV.length, FV
     }
 
-    function DL(II, LI) {
-      const eI = LI(1 * II.length, 1) >>> 0;
-      return CL().set(II, eI / 1), rL = II.length, eI
+    function DG(VV, GV) {
+      const FV = GV(1 * VV.length, 1) >>> 0;
+      return tG().set(VV, FV / 1), HG = VV.length, FV
     }
 
-    function OL(II, LI) {
-      const eI = LI(8 * II.length, 8) >>> 0;
-      return HL().set(II, eI / 8), rL = II.length, eI
+    function CG(VV, GV) {
+      const FV = GV(8 * VV.length, 8) >>> 0;
+      return LG().set(VV, FV / 8), HG = VV.length, FV
     }
 
-    function ML(II, LI) {
-      const eI = LI(4 * II.length, 4) >>> 0,
-        AI = uL();
-      for (let XI = 0; XI < II.length; XI++) AI.setUint32(eI + 4 * XI, IL(II[XI]), !0);
-      return rL = II.length, eI
+    function UG(VV, GV) {
+      const FV = GV(4 * VV.length, 4) >>> 0,
+        kV = dG();
+      for (let iV = 0; iV < VV.length; iV++) kV.setUint32(FV + 4 * iV, VG(VV[iV]), !0);
+      return HG = VV.length, FV
     }
 
-    function NL(II, LI, eI) {
-      if (void 0 === eI) {
-        const eI = VL.encode(II),
-          AI = LI(eI.length, 1) >>> 0;
-        return CL().subarray(AI, AI + eI.length).set(eI), rL = eI.length, AI
+    function JG(VV, GV, FV) {
+      if (void 0 === FV) {
+        const FV = WG.encode(VV),
+          kV = GV(FV.length, 1) >>> 0;
+        return tG().subarray(kV, kV + FV.length).set(FV), HG = FV.length, kV
       }
-      let AI = II.length,
-        XI = LI(AI, 1) >>> 0;
-      const aI = CL();
-      let KI = 0;
-      for (; KI < AI; KI++) {
-        const LI = II.charCodeAt(KI);
-        if (LI > 127) break;
-        aI[XI + KI] = LI
+      let kV = VV.length,
+        iV = GV(kV, 1) >>> 0;
+      const lV = tG();
+      let fV = 0;
+      for (; fV < kV; fV++) {
+        const GV = VV.charCodeAt(fV);
+        if (GV > 127) break;
+        lV[iV + fV] = GV
       }
-      if (KI !== AI) {
-        0 !== KI && (II = II.slice(KI)), XI = eI(XI, AI, AI = KI + 3 * II.length, 1) >>> 0;
-        const LI = CL().subarray(XI + KI, XI + AI);
-        KI += VL.encodeInto(II, LI).written, XI = eI(XI, AI, KI, 1) >>> 0
+      if (fV !== kV) {
+        0 !== fV && (VV = VV.slice(fV)), iV = FV(iV, kV, kV = fV + 3 * VV.length, 1) >>> 0;
+        const GV = tG().subarray(iV + fV, iV + kV);
+        fV += WG.encodeInto(VV, GV).written, iV = FV(iV, kV, fV, 1) >>> 0
       }
-      return rL = KI, XI
+      return HG = fV, iV
     }
 
-    function ZL(II) {
-      const LI = wL(II);
-      return function(II) {
-        II < 1028 || (UL[II] = sL, sL = II)
-      }(II), LI
+    function EG(VV) {
+      const GV = qG(VV);
+      return function(VV) {
+        VV < 1028 || (TG[VV] = cG, cG = VV)
+      }(VV), GV
     }
-    let jL = new TextDecoder("utf-8", {
+    let uG = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    jL.decode();
-    const QL = 2146435072;
-    let iL = 0;
-    const VL = new TextEncoder;
-    "encodeInto" in VL || (VL.encodeInto = function(II, LI) {
-      const eI = VL.encode(II);
-      return LI.set(eI), {
-        read: II.length,
-        written: eI.length
+    uG.decode();
+    const rG = 2146435072;
+    let ZG = 0;
+    const WG = new TextEncoder;
+    "encodeInto" in WG || (WG.encodeInto = function(VV, GV) {
+      const FV = WG.encode(VV);
+      return GV.set(FV), {
+        read: VV.length,
+        written: FV.length
       }
     });
-    let EL, xL, YL, rL = 0;
+    let vG, SG, PG, HG = 0;
 
-    function RL(II, LI) {
-      return xL = II, YL = II.exports, EL = LI, GL = null, yL = null, TL = null, vL = null, cL = null, BL = null, pL = null, dL = null, YL.ENZC(), YL
+    function nG(VV, GV) {
+      return SG = VV, PG = VV.exports, vG = GV, IG = null, XG = null, MG = null, jG = null, RG = null, gG = null, wG = null, OG = null, PG.b3of(), PG
     }
 
-    function qL(II, LI) {
-      if (void 0 !== YL) return YL;
-      void 0 !== II && (Object.getPrototypeOf(II) === Object.prototype ? ({
-        module: II,
-        memory: LI
-      } = II) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const eI = xI(LI);
-      II instanceof WebAssembly.Module || (II = new WebAssembly.Module(II));
-      return RL(new WebAssembly.Instance(II, eI), II)
+    function xG(VV, GV) {
+      if (void 0 !== PG) return PG;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module: VV,
+        memory: GV
+      } = VV) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const FV = SV(GV);
+      VV instanceof WebAssembly.Module || (VV = new WebAssembly.Module(VV));
+      return nG(new WebAssembly.Instance(VV, FV), VV)
     }
-    async function tL(II, LI) {
-      if (void 0 !== YL) return YL;
-      void 0 !== II && (Object.getPrototypeOf(II) === Object.prototype ? ({
-        module_or_path: II,
-        memory: LI
-      } = II) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const eI = xI(LI);
-      ("string" === typeof II || "function" === typeof Request && II instanceof Request || "function" === typeof URL && II instanceof URL) && (II = fetch(II));
+    async function sG(VV, GV) {
+      if (void 0 !== PG) return PG;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module_or_path: VV,
+        memory: GV
+      } = VV) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const FV = SV(GV);
+      ("string" === typeof VV || "function" === typeof Request && VV instanceof Request || "function" === typeof URL && VV instanceof URL) && (VV = fetch(VV));
       const {
-        instance: AI,
-        module: XI
-      } = await async function(II, LI) {
-        if ("function" === typeof Response && II instanceof Response) {
-          if (!II.ok) throw new Error(`failed to fetch Wasm: ${II.status} ${II.statusText} fetching '${II.url}'`);
+        instance: kV,
+        module: iV
+      } = await async function(VV, GV) {
+        if ("function" === typeof Response && VV instanceof Response) {
+          if (!VV.ok) throw new Error(`failed to fetch Wasm: ${VV.status} ${VV.statusText} fetching '${VV.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(II, LI)
-          } catch (eI) {
-            if (! function(II) {
-                switch (II) {
+            return await WebAssembly.instantiateStreaming(VV, GV)
+          } catch (FV) {
+            if (! function(VV) {
+                switch (VV) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(II.type) || "application/wasm" === II.headers.get("Content-Type")) throw eI;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", eI)
+              }(VV.type) || "application/wasm" === VV.headers.get("Content-Type")) throw FV;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", FV)
           }
-          const AI = await II.arrayBuffer();
-          return await WebAssembly.instantiate(AI, LI)
+          const kV = await VV.arrayBuffer();
+          return await WebAssembly.instantiate(kV, GV)
         } {
-          const eI = await WebAssembly.instantiate(II, LI);
-          return eI instanceof WebAssembly.Instance ? {
-            instance: eI,
-            module: II
-          } : eI
+          const FV = await WebAssembly.instantiate(VV, GV);
+          return FV instanceof WebAssembly.Instance ? {
+            instance: FV,
+            module: VV
+          } : FV
         }
-      }(await II, eI);
-      return RL(AI, XI)
+      }(await VV, FV);
+      return nG(kV, iV)
     }
 
-    function gL() {
-      YL = void 0, xL = void 0, GL = null, yL = null, TL = null, vL = null, cL = null, BL = null, pL = null, dL = null, UL = new Array(1024).fill(void 0), UL.push(void 0, null, !0, !1), sL = UL.length, tI++, bI = gI((II => YL.Tt0W(II, 1))), kI = gI((II => YL.JDWC(II, 1))), oI = gI((II => YL.cufG(II, 1))), eL = gI((II => YL.U0A8(II.a, II.b)))
+    function NG() {
+      PG = void 0, SG = void 0, IG = null, XG = null, MG = null, jG = null, RG = null, gG = null, wG = null, OG = null, TG = new Array(1024).fill(void 0), TG.push(void 0, null, !0, !1), cG = TG.length, sV++, bV = NV((VV => PG.exdZ(VV, 1))), hV = NV((VV => PG.mQ47(VV, 1))), QV = NV((VV => PG.gCaN(VV, 1))), FG = NV((VV => PG.Lrgu(VV.a, VV.b)))
     }
-    const PL = {
+    const zG = {
       name: "bloxd_wasm_webgl",
-      url: () => new eI.U(eI(45180)),
-      init: tL,
-      bindings: AI
+      url: () => new FV.U(FV(45234)),
+      init: sG,
+      bindings: kV
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,25 +1,25 @@
 export const id = 110;
-export const ids = [110, 293, 309];
+export const ids = [110, 292, 308];
 export const modules = {
-  7651: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Hk,
-      e: () => Jk,
-      g: () => Mk,
-      i: () => xk,
-      k: () => nk,
-      n: () => ek
+  7742: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      i: () => yV,
+      l: () => MV,
+      m: () => fV,
+      o: () => LV,
+      q: () => jV
     });
-    var Qk = Gk(1724),
-      hk = Gk(7656);
-    const ck = "skyblock_hub";
+    var kV = FV(1837),
+      iV = FV(7746);
+    const lV = "skyblock_hub";
 
-    function xk() {
-      var kk;
-      const mk = (0, Qk.c)();
-      return mk.gameNameWithVariation !== ck || null === mk.websocketUrl ? null : `${mk.websocketUrl} ${null!==(kk=mk.lobbyName)&&void 0!==kk?kk:""}`
+    function fV() {
+      var VV;
+      const GV = (0, kV.b)();
+      return GV.gameNameWithVariation !== lV || null === GV.websocketUrl ? null : `${GV.websocketUrl} ${null!==(VV=GV.lobbyName)&&void 0!==VV?VV:""}`
     }
-    const Hk = new Map([
+    const KV = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Jk = "other",
-      dk = new Map;
-    let Zk = null,
-      jk = new Map;
+      yV = "other",
+      IV = new Map;
+    let dV = null,
+      XV = new Map;
 
-    function Mk() {
-      dk.clear(), Zk = null
+    function MV() {
+      IV.clear(), dV = null
     }
 
-    function nk(kk, mk, Gk, Qk) {
-      var ck, Mk;
-      const nk = xk();
-      if (null === nk) return;
-      nk !== Zk && (dk.clear(), Zk = nk);
-      const ek = (0, hk.i)(kk, {}),
-        Xk = "string" === typeof ek.opts ? ek.opts : null,
-        Uk = "string" === typeof ek.top ? ek.top : null,
-        gk = JSON.stringify(null !== (ck = ek.around) && void 0 !== ck ? ck : null),
-        lk = function(kk) {
-          var mk;
-          const Gk = null === (mk = (0, hk.i)(kk, null)) || void 0 === mk ? void 0 : mk.leaderboard;
-          return "string" === typeof Gk ? Gk : ""
-        }(Xk),
-        pk = null !== (Mk = Hk.get(lk)) && void 0 !== Mk ? Mk : Jk;
-      let qk = jk.get(pk);
-      void 0 === qk && (qk = {
+    function LV(VV, GV, FV, kV) {
+      var lV, MV;
+      const LV = fV();
+      if (null === LV) return;
+      LV !== dV && (IV.clear(), dV = LV);
+      const jV = (0, iV.n)(VV, {}),
+        RV = "string" === typeof jV.opts ? jV.opts : null,
+        eV = "string" === typeof jV.top ? jV.top : null,
+        gV = JSON.stringify(null !== (lV = jV.around) && void 0 !== lV ? lV : null),
+        YV = function(VV) {
+          var GV;
+          const FV = null === (GV = (0, iV.n)(VV, null)) || void 0 === GV ? void 0 : GV.leaderboard;
+          return "string" === typeof FV ? FV : ""
+        }(RV),
+        wV = null !== (MV = KV.get(YV)) && void 0 !== MV ? MV : yV;
+      let oV = XV.get(wV);
+      void 0 === oV && (oV = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,283 +61,283 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, jk.set(pk, qk)), qk.rasters++, qk.pixels += mk * Gk, qk.ms += Qk;
-      const Ck = dk.get(lk);
-      void 0 === Ck ? qk.first++ : Ck.text === kk ? qk.same++ : Ck.top !== Uk ? qk.top++ : Ck.around !== gk ? qk.around++ : qk.opts++, dk.set(lk, {
-        text: kk,
-        top: Uk,
-        around: gk
+      }, XV.set(wV, oV)), oV.rasters++, oV.pixels += GV * FV, oV.ms += kV;
+      const OV = IV.get(YV);
+      void 0 === OV ? oV.first++ : OV.text === VV ? oV.same++ : OV.top !== eV ? oV.top++ : OV.around !== gV ? oV.around++ : oV.opts++, IV.set(YV, {
+        text: VV,
+        top: eV,
+        around: gV
       })
     }
 
-    function ek() {
-      const kk = jk;
-      return jk = new Map, kk
+    function jV() {
+      const VV = XV;
+      return XV = new Map, VV
     }
   },
-  41619: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk,
-      e: () => xk
+  41633: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      g: () => fV
     });
-    var Qk = Gk(6294);
-    let hk = null,
-      ck = null;
+    var kV = FV(6319);
+    let iV = null,
+      lV = null;
 
-    function xk() {
-      return ck ??= Gk.e(304).then((() => Gk(41435))).then((kk => {
+    function fV() {
+      return lV ??= FV.e(303).then((() => FV(41476))).then((VV => {
         let {
-          ITEM_SPRITES: mk,
-          ITEM_SPRITES_WITHOUT_FILE: Gk,
-          ITEM_FILES_WITHOUT_SPRITE: ck
-        } = kk;
-        hk = function(kk, mk, Gk) {
-          const hk = new Set,
-            ck = (0, Qk.A)(mk);
-          let xk = 0;
-          for (const [Qk, Hk] of kk.entries()) Qk === ck[xk] ? xk++ : hk.add(Hk);
-          if ("" !== Gk)
-            for (const Hk of Gk.split(Qk.u)) hk.add(Hk);
-          return hk
-        }(mk.split(Qk.u), Gk, ck)
-      }), (kk => {
-        throw ck = null, kk
-      })), ck
+          ITEM_SPRITES: GV,
+          ITEM_SPRITES_WITHOUT_FILE: FV,
+          ITEM_FILES_WITHOUT_SPRITE: lV
+        } = VV;
+        iV = function(VV, GV, FV) {
+          const iV = new Set,
+            lV = (0, kV.B)(GV);
+          let fV = 0;
+          for (const [kV, KV] of VV.entries()) kV === lV[fV] ? fV++ : iV.add(KV);
+          if ("" !== FV)
+            for (const KV of FV.split(kV.w)) iV.add(KV);
+          return iV
+        }(GV.split(kV.w), FV, lV)
+      }), (VV => {
+        throw lV = null, VV
+      })), lV
     }
 
-    function Hk(kk) {
-      var mk, Gk;
-      return null !== (mk = null === (Gk = hk) || void 0 === Gk ? void 0 : Gk.has(kk)) && void 0 !== mk && mk
+    function KV(VV) {
+      var GV, FV;
+      return null !== (GV = null === (FV = iV) || void 0 === FV ? void 0 : FV.has(VV)) && void 0 !== GV && GV
     }
   },
-  7656: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Xk,
-      e: () => ek,
-      h: () => Mk,
-      i: () => Zk,
-      k: () => jk
+  7746: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => RV,
+      g: () => jV,
+      j: () => MV,
+      n: () => dV,
+      p: () => XV
     });
-    var Qk = Gk(3922),
-      hk = Gk(450);
-    const ck = 1024,
-      xk = 1536,
-      Hk = 2 * Qk.k + 1,
-      Jk = new Intl.NumberFormat("en", {
+    var kV = FV(3972),
+      iV = FV(169);
+    const lV = 1024,
+      fV = 1536,
+      KV = 2 * kV.e + 1,
+      yV = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      dk = 1.5;
+      IV = 1.5;
 
-    function Zk(kk, mk, Gk) {
-      if ("string" !== typeof kk) return mk;
+    function dV(VV, GV, FV) {
+      if ("string" !== typeof VV) return GV;
       try {
-        const Gk = JSON.parse(kk);
-        return Gk && "object" === typeof Gk ? Gk : mk
-      } catch (Qk) {
-        return void 0 !== Gk && console.error(`Couldn't parse ${Gk}`, Qk), mk
+        const FV = JSON.parse(VV);
+        return FV && "object" === typeof FV ? FV : GV
+      } catch (kV) {
+        return void 0 !== FV && console.error(`Couldn't parse ${FV}`, kV), GV
       }
     }
 
-    function jk(kk) {
-      return Zk(kk, null, "a leaderboard's rows")
+    function XV(VV) {
+      return dV(VV, null, "a leaderboard's rows")
     }
 
-    function Mk(kk, mk) {
-      var Gk, Qk;
-      return null !== mk && void 0 !== mk ? mk : {
-        status: null !== (Gk = kk.status) && void 0 !== Gk ? Gk : "loading",
-        entries: null !== (Qk = kk.entries) && void 0 !== Qk ? Qk : []
+    function MV(VV, GV) {
+      var FV, kV;
+      return null !== GV && void 0 !== GV ? GV : {
+        status: null !== (FV = VV.status) && void 0 !== FV ? FV : "loading",
+        entries: null !== (kV = VV.entries) && void 0 !== kV ? kV : []
       }
     }
 
-    function nk(kk, mk) {
-      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? kk : mk
+    function LV(VV, GV) {
+      return "number" === typeof VV && Number.isFinite(VV) && VV > 0 ? VV : GV
     }
 
-    function ek(kk, mk) {
-      const Gk = nk(kk.size, 1);
-      let Qk = nk(kk.width, nk(2.5 * Gk, 2.5)),
-        hk = nk(kk.height, nk(3.75 * Gk, 3.75));
-      Number.isFinite(ck * hk / Qk) && Number.isFinite(xk * Qk / hk) || (Qk = 2.5, hk = 3.75);
-      const Hk = hk / Qk,
-        Jk = Math.max(1, Math.min(ck, mk / Hk));
+    function jV(VV, GV) {
+      const FV = LV(VV.size, 1);
+      let kV = LV(VV.width, LV(2.5 * FV, 2.5)),
+        iV = LV(VV.height, LV(3.75 * FV, 3.75));
+      Number.isFinite(lV * iV / kV) && Number.isFinite(fV * kV / iV) || (kV = 2.5, iV = 3.75);
+      const KV = iV / kV,
+        yV = Math.max(1, Math.min(lV, GV / KV));
       return {
-        width: Qk,
-        height: hk,
-        layoutWidth: Math.max(ck, xk / Hk),
-        layoutHeight: Math.max(xk, ck * Hk),
-        pixelWidth: Math.round(Jk),
-        pixelHeight: Math.round(Math.max(1, Math.min(mk, Jk * Hk)))
+        width: kV,
+        height: iV,
+        layoutWidth: Math.max(lV, fV / KV),
+        layoutHeight: Math.max(fV, lV * KV),
+        pixelWidth: Math.round(yV),
+        pixelHeight: Math.round(Math.max(1, Math.min(GV, yV * KV)))
       }
     }
 
-    function Xk(kk, mk, Gk, xk, Zk, jk) {
-      kk.setTransform(1, 0, 0, 1, 0, 0), kk.fillStyle = hk.t.defaultNameTagBackground, kk.fillRect(0, 0, mk, Gk), kk.scale(mk / xk.layoutWidth, Gk / xk.layoutHeight), kk.translate((xk.layoutWidth - ck) / 2, 0),
-        function(kk, mk, Gk, ck) {
-          var xk, Zk, jk, Mk;
+    function RV(VV, GV, FV, fV, dV, XV) {
+      VV.setTransform(1, 0, 0, 1, 0, 0), VV.fillStyle = iV.s.defaultNameTagBackground, VV.fillRect(0, 0, GV, FV), VV.scale(GV / fV.layoutWidth, FV / fV.layoutHeight), VV.translate((fV.layoutWidth - lV) / 2, 0),
+        function(VV, GV, FV, lV) {
+          var fV, dV, XV, MV;
           const {
-            top: nk,
-            around: ek,
-            showPlayerText: Xk,
-            localPlayerDbId: lk
-          } = Gk, {
-            whiteUiText: pk,
-            grayUiText: qk,
-            yellowUiText: Ck
-          } = hk.t;
-          kk.textBaseline = "middle";
-          const Rk = function(mk, Gk, Qk, hk, ck, xk) {
-              let Hk = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              kk.font = `bold ${hk}px 'Jetbrains Mono', monospace`, kk.fillStyle = ck, kk.textAlign = Hk;
-              let Jk = mk.replace(/[\r\n\t]/g, " ");
-              if (kk.measureText(Jk).width > xk) {
-                for (; Jk.length > 0 && kk.measureText(`${Jk}\u2026`).width > xk;) Jk = Jk.slice(0, -1);
-                Jk += "\u2026"
+            top: LV,
+            around: jV,
+            showPlayerText: RV,
+            localPlayerDbId: YV
+          } = FV, {
+            whiteUiText: wV,
+            grayUiText: oV,
+            yellowUiText: OV
+          } = iV.s;
+          VV.textBaseline = "middle";
+          const tV = function(GV, FV, kV, iV, lV, fV) {
+              let KV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              VV.font = `bold ${iV}px 'Jetbrains Mono', monospace`, VV.fillStyle = lV, VV.textAlign = KV;
+              let yV = GV.replace(/[\r\n\t]/g, " ");
+              if (VV.measureText(yV).width > fV) {
+                for (; yV.length > 0 && VV.measureText(`${yV}\u2026`).width > fV;) yV = yV.slice(0, -1);
+                yV += "\u2026"
               }
-              kk.fillText(Jk, Gk, Qk)
+              VV.fillText(yV, FV, kV)
             },
-            Pk = mk => {
-              kk.fillStyle = pk, kk.globalAlpha = .15, kk.fillRect(24, mk, 976, 2), kk.globalAlpha = 1
+            qV = GV => {
+              VV.fillStyle = wV, VV.globalAlpha = .15, VV.fillRect(24, GV, 976, 2), VV.globalAlpha = 1
             },
-            Lk = null === lk ? null : (0, hk.ac)(lk),
-            ik = kk => null !== Lk && kk.playerHash === Lk,
-            Ik = Uk(nk.entries, Qk.l),
-            Tk = "ready" === nk.status && Ik.length > 0,
-            vk = null === ek ? [] : Uk(ek.entries, Hk),
-            Sk = Ik.some(ik),
-            uk = null === ek ? null : function(kk) {
-              const mk = kk;
-              if (!mk || !Number.isFinite(mk.rank) || !Number.isFinite(mk.tied) || !Number.isFinite(mk.total)) return null;
-              return mk
-            }(ek.standing),
-            Dk = vk.find(ik),
-            ak = Ik.find(ik),
-            wk = null === uk || void 0 === Dk ? null : {
-              value: Dk.value,
-              rank: uk.rank
+            AV = null === YV ? null : (0, iV.$b)(YV),
+            TV = VV => null !== AV && VV.playerHash === AV,
+            cV = eV(LV.entries, kV.g),
+            pV = "ready" === LV.status && cV.length > 0,
+            aV = null === jV ? [] : eV(jV.entries, KV),
+            BV = cV.some(TV),
+            mV = null === jV ? null : function(VV) {
+              const GV = VV;
+              if (!GV || !Number.isFinite(GV.rank) || !Number.isFinite(GV.tied) || !Number.isFinite(GV.total)) return null;
+              return GV
+            }(jV.standing),
+            DV = aV.find(TV),
+            CV = cV.find(TV),
+            UV = null === mV || void 0 === DV ? null : {
+              value: DV.value,
+              rank: mV.rank
             },
-            Ek = gk(Ik, void 0 === ak || ak.value === (null === wk || void 0 === wk ? void 0 : wk.value) ? wk : null),
-            Yk = gk(vk, wk),
-            Ok = (kk, mk) => {
-              const Gk = kk.findIndex(ik);
-              return Gk >= 0 ? mk[Gk] : null
+            JV = gV(cV, void 0 === CV || CV.value === (null === UV || void 0 === UV ? void 0 : UV.value) ? UV : null),
+            EV = gV(aV, UV),
+            uV = (VV, GV) => {
+              const FV = VV.findIndex(TV);
+              return FV >= 0 ? GV[FV] : null
             },
-            Kk = null !== (xk = null !== (Zk = null === uk || void 0 === uk ? void 0 : uk.rank) && void 0 !== Zk ? Zk : Ok(vk, Yk)) && void 0 !== xk ? xk : Ok(Ik, Ek);
-          kk.font = "bold 34px 'Jetbrains Mono', monospace";
-          const bk = [...Tk ? Ek : [], ...Sk ? [] : Yk],
-            tk = Math.min(280, Math.max(0, ...bk.map((mk => kk.measureText(Jk.format(mk)).width)))),
-            Bk = tk <= 80,
-            Nk = Bk ? 80 : 32 + tk,
-            Wk = Bk ? 148 : Nk + 28,
-            Vk = 660 - Wk;
-          Rk(`TOP ${Qk.l}  /  ALL TIME`, 24, 52, 28, qk, 976), Rk(Xk ? String(null !== (jk = mk.title) && void 0 !== jk ? jk : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, pk, 976), Rk("RANK", 32, 174, 28, qk, Wk - 40), Rk("PLAYER", Wk, 174, 28, qk, Vk), Rk(Xk ? String(null !== (Mk = mk.scoreLabel) && void 0 !== Mk ? Mk : "Score").slice(0, 24) : "Score", 992, 174, 28, qk, 304, "right"), Pk(202);
-          const zk = (ck - 232) / (Qk.l + dk + Hk),
-            Ak = 208 + Qk.l * zk,
-            yk = Ak + dk * zk,
-            Fk = (mk, Gk, Qk, hk) => {
-              const ck = ik(mk);
-              kk.fillStyle = ck ? Ck : pk, kk.globalAlpha = ck ? .15 : hk ? .035 : 0, kk.fillRect(24, Qk - zk / 2 + 1, 976, zk - 2), kk.globalAlpha = 1;
-              const xk = ck ? Ck : pk;
-              Rk(Jk.format(Gk), Nk, Qk, 34, xk, Bk ? 80 : tk, Bk ? "center" : "right"), Rk(Xk ? String(mk.name).slice(0, 64) : "Player", Wk, Qk, 34, xk, Vk);
-              const Hk = Jk.format(mk.value);
-              Rk(kk.measureText(Hk).width > 304 ? mk.value.toExponential(6) : Hk, 992, Qk, 34, xk, 304, "right")
+            rV = null !== (fV = null !== (dV = null === mV || void 0 === mV ? void 0 : mV.rank) && void 0 !== dV ? dV : uV(aV, EV)) && void 0 !== fV ? fV : uV(cV, JV);
+          VV.font = "bold 34px 'Jetbrains Mono', monospace";
+          const ZV = [...pV ? JV : [], ...BV ? [] : EV],
+            WV = Math.min(280, Math.max(0, ...ZV.map((GV => VV.measureText(yV.format(GV)).width)))),
+            vV = WV <= 80,
+            SV = vV ? 80 : 32 + WV,
+            PV = vV ? 148 : SV + 28,
+            HV = 660 - PV;
+          tV(`TOP ${kV.g}  /  ALL TIME`, 24, 52, 28, oV, 976), tV(RV ? String(null !== (XV = GV.title) && void 0 !== XV ? XV : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wV, 976), tV("RANK", 32, 174, 28, oV, PV - 40), tV("PLAYER", PV, 174, 28, oV, HV), tV(RV ? String(null !== (MV = GV.scoreLabel) && void 0 !== MV ? MV : "Score").slice(0, 24) : "Score", 992, 174, 28, oV, 304, "right"), qV(202);
+          const nV = (lV - 232) / (kV.g + IV + KV),
+            xV = 208 + kV.g * nV,
+            sV = xV + IV * nV,
+            NV = (GV, FV, kV, iV) => {
+              const lV = TV(GV);
+              VV.fillStyle = lV ? OV : wV, VV.globalAlpha = lV ? .15 : iV ? .035 : 0, VV.fillRect(24, kV - nV / 2 + 1, 976, nV - 2), VV.globalAlpha = 1;
+              const fV = lV ? OV : wV;
+              tV(yV.format(FV), SV, kV, 34, fV, vV ? 80 : WV, vV ? "center" : "right"), tV(RV ? String(GV.name).slice(0, 64) : "Player", PV, kV, 34, fV, HV);
+              const KV = yV.format(GV.value);
+              tV(VV.measureText(KV).width > 304 ? GV.value.toExponential(6) : KV, 992, kV, 34, fV, 304, "right")
             };
-          if (Tk)
-            for (const [Qk, hk] of Ik.entries()) Fk(hk, Ek[Qk], 208 + (Qk + .5) * zk, Qk % 2 === 0);
+          if (pV)
+            for (const [kV, iV] of cV.entries()) NV(iV, JV[kV], 208 + (kV + .5) * nV, kV % 2 === 0);
           else {
-            const kk = "error" === nk.status,
-              mk = kk ? "Couldn't load leaderboard" : "ready" === nk.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Gk = kk ? "Trying again shortly" : "ready" === nk.status ? "Be the first on the board!" : "Fetching the top players",
-              Qk = (208 + Ak) / 2;
-            Rk(mk, 512, Qk - 28, 40, kk ? hk.t.redUiText : pk, 960, "center"), Rk(Gk, 512, Qk + 27, 30, qk, 960, "center")
+            const VV = "error" === LV.status,
+              GV = VV ? "Couldn't load leaderboard" : "ready" === LV.status ? "No scores yet" : "Loading leaderboard\u2026",
+              FV = VV ? "Trying again shortly" : "ready" === LV.status ? "Be the first on the board!" : "Fetching the top players",
+              kV = (208 + xV) / 2;
+            tV(GV, 512, kV - 28, 40, VV ? iV.s.redUiText : wV, 960, "center"), tV(FV, 512, kV + 27, 30, oV, 960, "center")
           }
-          const fk = Ak + dk * zk / 2;
-          if (null === Kk) Pk(fk);
+          const zV = xV + IV * nV / 2;
+          if (null === rV) qV(zV);
           else {
-            const mk = null === uk ? 0 : uk.tied - 1,
-              Gk = `YOUR RANK #${Jk.format(Kk)}${null===uk?"":` of ${Jk.format(uk.total)}`}`;
-            kk.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Qk = Math.max(20, Math.min(36, Math.floor(34560 / kk.measureText(Gk).width)));
-            Rk(Gk, 512, fk - (mk > 0 ? 15 : 0), Qk, Ck, 960, "center"), mk > 0 && Rk(`Tied with ${Jk.format(mk)} other${1===mk?"":"s"}`, 512, fk + 24, 24, qk, 960, "center")
+            const GV = null === mV ? 0 : mV.tied - 1,
+              FV = `YOUR RANK #${yV.format(rV)}${null===mV?"":` of ${yV.format(mV.total)}`}`;
+            VV.font = "bold 36px 'Jetbrains Mono', monospace";
+            const kV = Math.max(20, Math.min(36, Math.floor(34560 / VV.measureText(FV).width)));
+            tV(FV, 512, zV - (GV > 0 ? 15 : 0), kV, OV, 960, "center"), GV > 0 && tV(`Tied with ${yV.format(GV)} other${1===GV?"":"s"}`, 512, zV + 24, 24, oV, 960, "center")
           }
-          if (null === ek) return;
-          const rk = yk + Hk * zk / 2;
-          if (Sk) Rk(`You're in the top ${Qk.l}!`, 512, rk, 40, Ck, 960, "center");
-          else if (0 === vk.length) Rk("You're not on this board yet", 512, rk, 34, qk, 960, "center");
+          if (null === jV) return;
+          const bV = sV + KV * nV / 2;
+          if (BV) tV(`You're in the top ${kV.g}!`, 512, bV, 40, OV, 960, "center");
+          else if (0 === aV.length) tV("You're not on this board yet", 512, bV, 34, oV, 960, "center");
           else
-            for (const [Qk, hk] of vk.entries()) Fk(hk, Yk[Qk], yk + (Qk + .5) * zk, Qk % 2 === 0)
-        }(kk, Zk, jk, xk.layoutHeight)
+            for (const [kV, iV] of aV.entries()) NV(iV, EV[kV], sV + (kV + .5) * nV, kV % 2 === 0)
+        }(VV, dV, XV, fV.layoutHeight)
     }
 
-    function Uk(kk, mk) {
-      return Array.isArray(kk) ? kk.slice(0, mk).filter((kk => kk && Number.isFinite(kk.rank) && Number.isFinite(kk.value))) : []
+    function eV(VV, GV) {
+      return Array.isArray(VV) ? VV.slice(0, GV).filter((VV => VV && Number.isFinite(VV.rank) && Number.isFinite(VV.value))) : []
     }
 
-    function gk(kk, mk) {
-      const Gk = [];
-      let Qk = !1;
-      return kk.forEach(((hk, ck) => {
-        if (null !== mk && hk.value === mk.value) return void Gk.push(mk.rank);
-        const xk = ck > 0 && hk.value === kk[ck - 1].value;
-        xk || (Qk = 0 === ck && 1 !== hk.rank), Gk.push(xk && !Qk ? Gk[ck - 1] : hk.rank)
-      })), Gk
+    function gV(VV, GV) {
+      const FV = [];
+      let kV = !1;
+      return VV.forEach(((iV, lV) => {
+        if (null !== GV && iV.value === GV.value) return void FV.push(GV.rank);
+        const fV = lV > 0 && iV.value === VV[lV - 1].value;
+        fV || (kV = 0 === lV && 1 !== iV.rank), FV.push(fV && !kV ? FV[lV - 1] : iV.rank)
+      })), FV
     }
   },
-  41515: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Rk,
-      f: () => Tk,
-      i: () => vk,
-      l: () => Sk
+  41548: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => tV,
+      h: () => pV,
+      l: () => aV,
+      p: () => BV
     });
-    var Qk = Gk(41517),
-      hk = Gk(10744),
-      ck = Gk(10837),
-      xk = Gk(41519),
-      Hk = Gk(41525),
-      Jk = Gk(41534),
-      dk = Gk(11161),
-      Zk = Gk(11304),
-      jk = Gk(41543),
-      Mk = Gk(11535),
-      nk = Gk(10584),
-      ek = Gk(11770),
-      Xk = Gk(41546),
-      Uk = Gk(41554),
-      gk = Gk(11791),
-      lk = Gk(41557),
-      pk = Gk(41566),
-      qk = Gk(450);
-    const Ck = {
-        redTeam: ck.i,
-        blueTeam: Uk.f,
-        greenTeam: pk.c,
-        yellowTeam: gk.i,
-        cyanTeam: Jk.d,
-        whiteTeam: nk.faPlus,
-        pinkTeam: Zk.f,
-        grayTeam: jk.f,
-        blackTeam: Xk.e,
-        orangeTeam: lk.e,
-        lilacTeam: xk.i,
-        purpleTeam: Mk.e,
-        magentaTeam: Hk.g,
-        brownTeam: Qk.f,
-        limeTeam: hk.faBolt,
-        lightGrayTeam: dk.i,
-        lightBlueTeam: ek.h
+    var kV = FV(41553),
+      iV = FV(10735),
+      lV = FV(10825),
+      fV = FV(41556),
+      KV = FV(41559),
+      yV = FV(41562),
+      IV = FV(11174),
+      dV = FV(11293),
+      XV = FV(41566),
+      MV = FV(11505),
+      LV = FV(10590),
+      jV = FV(11773),
+      RV = FV(41575),
+      eV = FV(41579),
+      gV = FV(11797),
+      YV = FV(41584),
+      wV = FV(41590),
+      oV = FV(169);
+    const OV = {
+        redTeam: lV.c,
+        blueTeam: eV.i,
+        greenTeam: wV.i,
+        yellowTeam: gV.e,
+        cyanTeam: yV.e,
+        whiteTeam: LV.faPlus,
+        pinkTeam: dV.e,
+        grayTeam: XV.d,
+        blackTeam: RV.f,
+        orangeTeam: YV.g,
+        lilacTeam: fV.g,
+        purpleTeam: MV.i,
+        magentaTeam: KV.f,
+        brownTeam: kV.g,
+        limeTeam: iV.faBolt,
+        lightGrayTeam: IV.f,
+        lightBlueTeam: jV.f
       },
-      Rk = Object.fromEntries(Object.values(Ck).map((kk => [Pk(kk), kk])));
+      tV = Object.fromEntries(Object.values(OV).map((VV => [qV(VV), VV])));
 
-    function Pk(kk) {
-      return `team-${kk.iconName}`
+    function qV(VV) {
+      return `team-${VV.iconName}`
     }
-    const Lk = new Map;
-    for (const [uk, Dk] of Object.entries(Ck)) {
-      const kk = Pk(Dk),
-        mk = qk.t[uk];
-      mk && Lk.set(mk.toLowerCase(), {
-        icon: kk,
+    const AV = new Map;
+    for (const [mV, DV] of Object.entries(OV)) {
+      const VV = qV(DV),
+        GV = oV.s[mV];
+      GV && AV.set(GV.toLowerCase(), {
+        icon: VV,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -347,482 +347,485 @@ export const modules = {
         visible: !0
       })
     }
-    let ik = !1;
-    const Ik = new Set;
+    let TV = !1;
+    const cV = new Set;
 
-    function Tk(kk) {
-      if (kk !== ik) {
-        ik = kk;
-        for (const kk of Ik) kk()
+    function pV(VV) {
+      if (VV !== TV) {
+        TV = VV;
+        for (const VV of cV) VV()
       }
     }
 
-    function vk(kk) {
-      var mk;
-      return "string" === typeof kk && ik && null !== (mk = Lk.get(kk.toLowerCase())) && void 0 !== mk ? mk : null
+    function aV(VV) {
+      var GV;
+      return "string" === typeof VV && TV && null !== (GV = AV.get(VV.toLowerCase())) && void 0 !== GV ? GV : null
     }
 
-    function Sk(kk) {
-      return Ik.add(kk), () => {
-        Ik.delete(kk)
+    function BV(VV) {
+      return cV.add(VV), () => {
+        cV.delete(VV)
       }
     }
   },
-  41507: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      f: () => dk,
-      i: () => Mk,
-      l: () => jk,
-      m: () => nk
+  41538: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      f: () => IV,
+      i: () => MV,
+      l: () => XV,
+      o: () => LV
     });
-    var Qk = Gk(11888),
-      hk = Gk(9740),
-      ck = Gk(41512),
-      xk = Gk(1821);
+    var kV = FV(11903),
+      iV = FV(9778),
+      lV = FV(41541),
+      fV = FV(1907);
 
-    function Hk(kk) {
-      const [mk, Gk, , , Qk] = kk.icon;
+    function KV(VV) {
+      const [GV, FV, , , kV] = VV.icon;
       return {
-        width: mk,
-        height: Gk,
-        path: "string" === typeof Qk ? Qk : Qk.join(" ")
+        width: GV,
+        height: FV,
+        path: "string" === typeof kV ? kV : kV.join(" ")
       }
     }
-    const Jk = new Map([
-      ["trophy", Hk(Qk.f)]
+    const yV = new Map([
+      ["trophy", KV(kV.f)]
     ]);
 
-    function dk(kk) {
-      var mk;
-      return null !== (mk = Jk.get(kk)) && void 0 !== mk ? mk : null
+    function IV(VV) {
+      var GV;
+      return null !== (GV = yV.get(VV)) && void 0 !== GV ? GV : null
     }
-    const Zk = new Set(hk.d.filter((kk => kk !== ck.d)));
+    const dV = new Set(iV.b.filter((VV => VV !== lV.c)));
 
-    function jk(kk, mk) {
-      return Zk.has(kk) && !mk(kk)
-    }
-
-    function Mk() {
-      return void 0 !== (0, xk.f)("brands") && void 0 !== (0, xk.f)("solid")
+    function XV(VV, GV) {
+      return dV.has(VV) && !GV(VV)
     }
 
-    function nk(kk) {
-      const mk = (0, xk.c)(kk, (0, xk.h)(kk));
-      return mk ? Hk(mk) : null
-    }
-  },
-  41587: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      e: () => Jk,
-      i: () => Hk,
-      l: () => dk
-    });
-    var Qk = Gk(2586);
-    let hk = null,
-      ck = 0;
-    const xk = new Set;
-
-    function Hk() {
-      return hk
+    function MV() {
+      return void 0 !== (0, fV.j)("brands") && void 0 !== (0, fV.j)("solid")
     }
 
-    function Jk() {
-      return ck
-    }
-
-    function dk(kk) {
-      hk = kk, ck++, (0, Qk.b)();
-      for (const mk of xk) mk()
-    }
-
-    function Zk(kk) {
-      xk.add(kk)
+    function LV(VV) {
+      const GV = (0, fV.h)(VV, (0, fV.k)(VV));
+      return GV ? KV(GV) : null
     }
   },
-  41616: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      g: () => Hk
+  41607: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => dV,
+      f: () => yV,
+      g: () => KV,
+      j: () => IV
     });
-    var Qk = Gk(41619);
-    let hk = null,
-      ck = null;
+    var kV = FV(2657);
+    let iV = null,
+      lV = 0;
+    const fV = new Set;
 
-    function xk() {
-      return hk ??= Gk.e(85).then((() => Gk(44575))).catch((kk => {
-        throw hk = null, kk
-      })), hk
+    function KV() {
+      return iV
     }
 
-    function Hk() {
-      return ck ??= Promise.all([xk(), (0, Qk.e)()]).then((kk => {
-        let [mk] = kk;
-        return mk
-      }), (kk => {
-        throw ck = null, kk
-      })), ck
+    function yV() {
+      return lV
+    }
+
+    function IV(VV) {
+      iV = VV, lV++, (0, kV.c)();
+      for (const GV of fV) GV()
+    }
+
+    function dV(VV) {
+      fV.add(VV)
     }
   },
-  41578: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Gm,
-      h: () => Jm,
-      i: () => fk,
-      l: () => sk,
-      m: () => km,
-      p: () => mm,
-      r: () => jm,
-      v: () => rk,
-      x: () => yk
+  41630: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV,
+      f: () => KV
     });
-    var Qk = Gk(7827),
-      hk = Gk(9745),
-      ck = Gk(39146),
-      xk = Gk(6291),
-      Hk = Gk(6284),
-      Jk = Gk(1821),
-      dk = Gk(41499),
-      Zk = Gk(110),
-      jk = Gk(1486),
-      Mk = Gk(41515),
-      nk = Gk(41587),
-      ek = Gk(450),
-      Xk = Gk(41596);
-    const Uk = "Jetbrains Mono",
-      gk = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      lk = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var kV = FV(41633);
+    let iV = null,
+      lV = null;
 
-    function pk(kk) {
-      return kk.split(",").map((kk => {
-        const [mk, Gk = mk] = kk.slice(2).split("-");
-        return [parseInt(mk, 16), parseInt(Gk, 16)]
+    function fV() {
+      return iV ??= FV.e(85).then((() => FV(44587))).catch((VV => {
+        throw iV = null, VV
+      })), iV
+    }
+
+    function KV() {
+      return lV ??= Promise.all([fV(), (0, kV.g)()]).then((VV => {
+        let [GV] = VV;
+        return GV
+      }), (VV => {
+        throw lV = null, VV
+      })), lV
+    }
+  },
+  41602: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => GG,
+      f: () => yG,
+      h: () => zV,
+      i: () => hV,
+      j: () => iG,
+      m: () => QV,
+      n: () => VG,
+      q: () => XG,
+      r: () => bV,
+      u: () => sV
+    });
+    var kV = FV(7916),
+      iV = FV(9784),
+      lV = FV(39271),
+      fV = FV(6317),
+      KV = FV(6310),
+      yV = FV(1907),
+      IV = FV(41535),
+      dV = FV(116),
+      XV = FV(1628),
+      MV = FV(41548),
+      LV = FV(41607),
+      jV = FV(169),
+      RV = FV(41610);
+    const eV = "Jetbrains Mono",
+      gV = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      YV = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+
+    function wV(VV) {
+      return VV.split(",").map((VV => {
+        const [GV, FV = GV] = VV.slice(2).split("-");
+        return [parseInt(GV, 16), parseInt(FV, 16)]
       }))
     }
-    const qk = {
-        latin: pk(gk),
-        rest: pk(lk)
+    const oV = {
+        latin: wV(gV),
+        rest: wV(YV)
       },
-      Ck = new RegExp(`[${qk.rest.map((kk=>{let[mk,Gk]=kk;return`\\u{${mk.toString(16)}}-\\u{${Gk.toString(16)}}`})).join("")}]`, "u");
+      OV = new RegExp(`[${oV.rest.map((VV=>{let[GV,FV]=VV;return`\\u{${GV.toString(16)}}-\\u{${FV.toString(16)}}`})).join("")}]`, "u");
 
-    function Rk(kk) {
-      return mk => {
-        console.warn(`[bloxd-wasm-client] the text font's ${kk} file did not load`, mk)
+    function tV(VV) {
+      return GV => {
+        console.warn(`[bloxd-wasm-client] the text font's ${VV} file did not load`, GV)
       }
     }
-    const Pk = ["latin", "rest"];
-    const Lk = new Set,
-      ik = new Set;
-    let Ik = !1;
-    var Tk = Gk(41616),
-      vk = Gk(12177),
-      Sk = Gk(11613),
-      uk = Gk(11776),
-      Dk = Gk(11905),
-      ak = Gk(12023),
-      wk = Gk(12041),
-      Ek = Gk(12055),
-      Yk = Gk(41507);
-    const Ok = {
-        youtube: vk.f,
-        "person-military-pointing": Sk.d,
-        sparkle: uk.f,
-        user: Dk.g,
-        wifi: ak.faWifi,
-        wrench: wk.e,
-        zap: Ek.f,
-        ...Mk.b
+    const qV = ["latin", "rest"];
+    const AV = new Set,
+      TV = new Set;
+    let cV = !1;
+    var pV = FV(41630),
+      aV = FV(12210),
+      BV = FV(11588),
+      mV = FV(11783),
+      DV = FV(11929),
+      CV = FV(12049),
+      UV = FV(12068),
+      JV = FV(12082),
+      EV = FV(41538);
+    const uV = {
+        youtube: aV.f,
+        "person-military-pointing": BV.f,
+        sparkle: mV.e,
+        user: DV.f,
+        wifi: CV.faWifi,
+        wrench: UV.f,
+        zap: JV.h,
+        ...MV.e
       },
-      Kk = new Map(Object.entries(Ok).map((kk => {
-        let [mk, Gk] = kk;
-        return [mk, (0, Yk.e)(Gk)]
+      rV = new Map(Object.entries(uV).map((VV => {
+        let [GV, FV] = VV;
+        return [GV, (0, EV.c)(FV)]
       })));
-    let bk = !1;
-    const tk = new Set;
-    const Bk = 397,
-      Nk = 1,
-      Wk = {
-        translate: kk => [kk],
-        keyBindingText: kk => kk,
+    let ZV = !1;
+    const WV = new Set;
+    const vV = 397,
+      SV = 1,
+      PV = {
+        translate: VV => [VV],
+        keyBindingText: VV => VV,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let Vk = null,
-      zk = 0,
-      Ak = "none";
+    let HV = null,
+      nV = 0,
+      xV = "none";
 
-    function yk() {
-      return zk
+    function sV() {
+      return nV
     }
-    const Fk = new Set;
+    const NV = new Set;
 
-    function fk(kk) {
-      return Fk.add(kk), () => {
-        Fk.delete(kk)
+    function zV(VV) {
+      return NV.add(VV), () => {
+        NV.delete(VV)
       }
     }
 
-    function rk() {
-      zk++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (Lk.clear(), ik.clear(), Ik = !1, Ak = "all") : "none" === Ak && (Ak = "notBoards");
-      for (const kk of Fk) kk()
-    }(0, Mk.l)((() => {
-      rk(!1)
-    })), (0, Jk.o)((() => {
+    function bV() {
+      nV++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (AV.clear(), TV.clear(), cV = !1, xV = "all") : "none" === xV && (xV = "notBoards");
+      for (const VV of NV) VV()
+    }(0, MV.p)((() => {
+      bV(!1)
+    })), (0, yV.r)((() => {
       (function() {
-        const kk = bk;
-        return bk = !1, kk
-      })() && rk(!1)
+        const VV = ZV;
+        return ZV = !1, VV
+      })() && bV(!1)
     }));
-    const sk = new class {
-      constructor(kk) {
-        this.loaded = kk, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const hV = new class {
+      constructor(VV) {
+        this.loaded = VV, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(Uk, `url(${(0,Xk.i)()}) format("woff2")`, {
-            unicodeRange: gk
-          }).load().then((kk => {
-            document.fonts.add(kk), this.land("latin")
-          }), Rk("Latin"));
-          const kk = new FontFace(Uk, `url(${(0,Xk.m)()}) format("woff2")`, {
-            unicodeRange: lk,
+          this.latin = new FontFace(eV, `url(${(0,RV.h)()}) format("woff2")`, {
+            unicodeRange: gV
+          }).load().then((VV => {
+            document.fonts.add(VV), this.land("latin")
+          }), tV("Latin"));
+          const VV = new FontFace(eV, `url(${(0,RV.j)()}) format("woff2")`, {
+            unicodeRange: YV,
             display: "swap"
           });
-          document.fonts.add(kk), kk.loaded.then((() => {
+          document.fonts.add(VV), VV.loaded.then((() => {
             this.land("rest")
-          }), Rk("rest")), this.rest = kk, this.restWanted && kk.load()
+          }), tV("rest")), this.rest = VV, this.restWanted && VV.load()
         }
         return this.latin
       }
-      land(kk) {
-        this.landed.add(kk), this.loaded(kk)
+      land(VV) {
+        this.landed.add(VV), this.loaded(VV)
       }
-      drawsWithout(kk, mk) {
-        return !this.landed.has(kk) && ("latin" === kk || Ck.test(mk) || mk.includes("\\u"))
+      drawsWithout(VV, GV) {
+        return !this.landed.has(VV) && ("latin" === VV || OV.test(GV) || GV.includes("\\u"))
       }
       loadRest() {
-        var kk;
-        this.restWanted || (this.restWanted = !0, null === (kk = this.rest) || void 0 === kk || kk.load())
+        var VV;
+        this.restWanted || (this.restWanted = !0, null === (VV = this.rest) || void 0 === VV || VV.load())
       }
-      async untilLoadedFor(kk) {
-        await this.load(), this.loadFor(kk), await document.fonts.load(`16px '${Uk}'`, kk).catch((mk => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", kk, mk)
+      async untilLoadedFor(VV) {
+        await this.load(), this.loadFor(VV), await document.fonts.load(`16px '${eV}'`, VV).catch((GV => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", VV, GV)
         }))
       }
-      loadFor(kk) {
-        !this.restWanted && Ck.test(kk) && this.loadRest()
+      loadFor(VV) {
+        !this.restWanted && OV.test(VV) && this.loadRest()
       }
-    }((kk => {
-      rk(function(kk) {
-        return Lk.has(kk)
-      }(kk))
+    }((VV => {
+      bV(function(VV) {
+        return AV.has(VV)
+      }(VV))
     }));
 
-    function km(kk) {
-      Object.assign(Wk, kk), Wk.loadsFontRest && sk.loadRest(), rk(!1)
+    function QV(VV) {
+      Object.assign(PV, VV), PV.loadsFontRest && hV.loadRest(), bV(!1)
     }
 
-    function mm(kk) {
-      if (kk === Vk) return;
-      const mk = Vk;
-      Vk = kk,
-        function(kk) {
-          if (Ik) return !0;
-          const mk = kk.flatMap((kk => null === kk ? [] : [(0, ek.ac)(kk)]));
-          for (const Gk of ik)
-            for (const kk of mk)
-              if (Gk.includes(kk)) return !0;
+    function VG(VV) {
+      if (VV === HV) return;
+      const GV = HV;
+      HV = VV,
+        function(VV) {
+          if (cV) return !0;
+          const GV = VV.flatMap((VV => null === VV ? [] : [(0, jV.$b)(VV)]));
+          for (const FV of TV)
+            for (const VV of GV)
+              if (FV.includes(VV)) return !0;
           return !1
-        }([mk, kk]) && rk()
+        }([GV, VV]) && bV()
     }
 
-    function Gm(kk) {
-      if ("none" === Ak || null === kk) return;
-      kk(Bk, "all" === Ak ? 0 : Nk, new Uint8Array(0)) && (Ak = "none")
+    function GG(VV) {
+      if ("none" === xV || null === VV) return;
+      VV(vV, "all" === xV ? 0 : SV, new Uint8Array(0)) && (xV = "none")
     }
-    const Qm = new Map,
-      hm = new Map;
+    const FG = new Map,
+      kG = new Map;
 
-    function cm(kk, mk, Gk) {
-      var Qk;
-      const hk = Gk ? `${kk}#${Gk.join(",")}` : kk,
-        ck = Qm.get(hk);
-      if (ck) return ck.image;
-      const xk = {
-        image: null !== (Qk = hm.get(hk)) && void 0 !== Qk ? Qk : null
+    function iG() {
+      kG.clear();
+      for (const [VV, {
+          image: GV
+        }] of FG) null !== GV && kG.set(VV, GV);
+      FG.clear(), bV(!1)
+    }
+
+    function lG(VV, GV, FV) {
+      var kV;
+      const iV = FV ? `${VV}#${FV.join(",")}` : VV,
+        lV = FG.get(iV);
+      if (lV) return lV.image;
+      const fV = {
+        image: null !== (kV = kG.get(iV)) && void 0 !== kV ? kV : null
       };
-      return Qm.set(hk, xk), mk().then((async kk => {
-        if (null === kk) return null;
-        const mk = new Image;
-        mk.crossOrigin = "anonymous", mk.src = kk, await mk.decode();
-        const Qk = await createImageBitmap(mk);
-        if (!Gk) return Qk;
+      return FG.set(iV, fV), GV().then((async VV => {
+        if (null === VV) return null;
+        const GV = new Image;
+        GV.crossOrigin = "anonymous", GV.src = VV, await GV.decode();
+        const kV = await createImageBitmap(GV);
+        if (!FV) return kV;
         try {
-          return function(kk, mk) {
-            let [Gk, Qk, hk] = mk;
-            const ck = (0, dk.i)(kk.width, kk.height),
+          return function(VV, GV) {
+            let [FV, kV, iV] = GV;
+            const lV = (0, IV.d)(VV.width, VV.height),
               {
-                canvas: xk
-              } = ck;
-            return ck.drawImage(kk, 0, 0), ck.globalCompositeOperation = "multiply", ck.fillStyle = `rgb(${Gk}, ${Qk}, ${hk})`, ck.fillRect(0, 0, xk.width, xk.height), ck.globalCompositeOperation = "destination-in", ck.drawImage(kk, 0, 0), xk
-          }(Qk, Gk)
+                canvas: fV
+              } = lV;
+            return lV.drawImage(VV, 0, 0), lV.globalCompositeOperation = "multiply", lV.fillStyle = `rgb(${FV}, ${kV}, ${iV})`, lV.fillRect(0, 0, fV.width, fV.height), lV.globalCompositeOperation = "destination-in", lV.drawImage(VV, 0, 0), fV
+          }(kV, FV)
         } finally {
-          Qk.close()
+          kV.close()
         }
-      })).then((kk => {
-        Qm.get(hk) === xk && hm.delete(hk), kk !== xk.image && (xk.image = kk, rk(!1))
-      }), (mk => {
-        console.warn(`[bloxd-wasm-client] text icon ${kk} did not load`, mk), Qm.get(hk) === xk && (Qm.delete(hk), hm.delete(hk), null !== xk.image && rk(!1))
-      })), xk.image
-    }(0, nk.b)((() => {
-      hm.clear();
-      for (const [kk, {
-          image: mk
-        }] of Qm) null !== mk && hm.set(kk, mk);
-      Qm.clear(), rk(!1)
-    }));
-    const xm = new Set(Qk.d),
-      Hm = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+      })).then((VV => {
+        FG.get(iV) === fV && kG.delete(iV), VV !== fV.image && (fV.image = VV, bV(!1))
+      }), (GV => {
+        console.warn(`[bloxd-wasm-client] text icon ${VV} did not load`, GV), FG.get(iV) === fV && (FG.delete(iV), kG.delete(iV), null !== fV.image && bV(!1))
+      })), fV.image
+    }(0, LV.d)(iG);
+    const fG = new Set(kV.e),
+      KG = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function Jm() {
-      (0, Tk.g)().catch((() => {}))
+    function yG() {
+      (0, pV.f)().catch((() => {}))
     }
 
-    function dm(kk) {
-      return xm.has(kk) ? cm(`icon:${kk}`, (async () => {
-        var mk, Gk;
-        return null !== (mk = null === (Gk = (0, nk.i)()) || void 0 === Gk ? void 0 : Gk.textureUrl(kk)) && void 0 !== mk ? mk : (await (0, Tk.e)()).ingameIconUrl(kk)
+    function IG(VV) {
+      return fG.has(VV) ? lG(`icon:${VV}`, (async () => {
+        var GV, FV;
+        return null !== (GV = null === (FV = (0, LV.g)()) || void 0 === FV ? void 0 : FV.textureUrl(VV)) && void 0 !== GV ? GV : (await (0, pV.e)()).ingameIconUrl(VV)
       })) : null
     }
-    let Zm = "unasked";
-    const jm = {
+    let dG = "unasked";
+    const XG = {
       get canSeeRealPlayerNames() {
-        return Zk.featureFlags.canSeeRealPlayerNames
+        return dV.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Zk.featureFlags.canSeePlayerWrittenText
+        return dV.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return Vk
+        return HV
       },
-      shownPlayerName: kk => (0, jk.f)(kk, Wk.hiddenNames),
-      translate: (kk, mk) => {
-        const Gk = "object" === typeof mk && null !== mk ? mk : void 0;
-        return Wk.translate(kk, (0, jk.g)(Gk, Wk.hiddenNames))
+      shownPlayerName: VV => (0, XV.g)(VV, PV.hiddenNames),
+      translate: (VV, GV) => {
+        const FV = "object" === typeof GV && null !== GV ? GV : void 0;
+        return PV.translate(VV, (0, XV.h)(FV, PV.hiddenNames))
       },
-      keyBindingText: kk => Wk.keyBindingText(kk),
-      socialBadge: kk => Wk.socialBadge(kk, Wk.hiddenNames),
-      iconImage: function(kk) {
-        if (xm.has(kk)) return dm(kk);
-        if ("unasked" === Zm && (Zm = "loading", (0, Hk.h)().then((() => {
-            Zm = "in", rk(!1)
-          }), (kk => {
-            Zm = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", kk)
-          }))), "in" !== Zm) return null;
-        const mk = (0, xk.e)(kk),
-          Gk = void 0 === mk ? void 0 : (0, ck.itemTypeNameOf)(mk);
-        if ("Gun" === Gk) return null;
-        const Qk = (0, Hk.e)(kk),
-          Jk = void 0 !== Gk && Hm.has(Gk);
-        if (Jk && void 0 === Qk) return null;
-        const dk = void 0 !== mk && "GrayscaleArmour" === (0, ck.itemTypeOf)(mk) || Object.hasOwn(hk.b, kk),
-          Zk = null !== Qk && void 0 !== Qk ? Qk : kk;
-        return cm(Jk ? `block:${Zk}` : `item:${Zk}`, (async () => {
-          var kk, mk;
-          const Gk = (0, nk.i)(),
-            Qk = await (0, Tk.g)();
-          return null !== (kk = null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.textureUrl(Zk)) && void 0 !== mk ? mk : Qk.itemSpriteUrl(Zk)) && void 0 !== kk ? kk : Jk ? null : Qk.notFoundUrl()
-        }), dk ? (0, hk.f)(kk) : void 0)
+      keyBindingText: VV => PV.keyBindingText(VV),
+      socialBadge: VV => PV.socialBadge(VV, PV.hiddenNames),
+      iconImage: function(VV) {
+        if (fG.has(VV)) return IG(VV);
+        if ("unasked" === dG && (dG = "loading", (0, KV.f)().then((() => {
+            dG = "in", bV(!1)
+          }), (VV => {
+            dG = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", VV)
+          }))), "in" !== dG) return null;
+        const GV = (0, fV.b)(VV),
+          FV = void 0 === GV ? void 0 : (0, lV.itemTypeNameOf)(GV);
+        if ("Gun" === FV) return null;
+        const kV = (0, KV.c)(VV),
+          yV = void 0 !== FV && KG.has(FV);
+        if (yV && void 0 === kV) return null;
+        const IV = void 0 !== GV && "GrayscaleArmour" === (0, lV.itemTypeOf)(GV) || Object.hasOwn(iV.b, VV),
+          dV = null !== kV && void 0 !== kV ? kV : VV;
+        return lG(yV ? `block:${dV}` : `item:${dV}`, (async () => {
+          var VV, GV;
+          const FV = (0, LV.g)(),
+            kV = await (0, pV.f)();
+          return null !== (VV = null !== (GV = null === FV || void 0 === FV ? void 0 : FV.textureUrl(dV)) && void 0 !== GV ? GV : kV.itemSpriteUrl(dV)) && void 0 !== VV ? VV : yV ? null : kV.notFoundUrl()
+        }), IV ? (0, iV.d)(VV) : void 0)
       },
-      effectImage: dm,
-      rankIcon: function(kk) {
-        const mk = Kk.get(kk);
-        if (mk) return mk;
-        const Gk = (0, Yk.m)(kk);
-        return Gk ? (Kk.set(kk, Gk), Gk) : ((0, Yk.i)() ? tk.has(kk) || (tk.add(kk), console.warn(`[bloxd-wasm-client] unknown rank icon "${kk}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : bk = !0, null)
+      effectImage: IG,
+      rankIcon: function(VV) {
+        const GV = rV.get(VV);
+        if (GV) return GV;
+        const FV = (0, EV.o)(VV);
+        return FV ? (rV.set(VV, FV), FV) : ((0, EV.i)() ? WV.has(VV) || (WV.add(VV), console.warn(`[bloxd-wasm-client] unknown rank icon "${VV}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : ZV = !0, null)
       },
-      isItemName: kk => void 0 !== (0, xk.e)(kk),
-      glyphsShown: kk => {
-        sk.loadFor(kk)
+      isItemName: VV => void 0 !== (0, fV.b)(VV),
+      glyphsShown: VV => {
+        hV.loadFor(VV)
       },
-      boardDrawn: (kk, mk) => {
-        ! function(kk, mk, Gk) {
-          for (const Qk of Pk) Gk.drawsWithout(Qk, kk) && Lk.add(Qk);
-          !mk || Ik || ik.has(kk) || (ik.add(kk), ik.size > 64 && (ik.clear(), Ik = !0))
-        }(kk, mk, sk)
+      boardDrawn: (VV, GV) => {
+        ! function(VV, GV, FV) {
+          for (const kV of qV) FV.drawsWithout(kV, VV) && AV.add(kV);
+          !GV || cV || TV.has(VV) || (TV.add(VV), TV.size > 64 && (TV.clear(), cV = !0))
+        }(VV, GV, hV)
       }
     }
   },
-  41596: (kk, mk, Gk) => {
-    function Qk() {
-      return Gk(41605)
+  41610: (VV, GV, FV) => {
+    function kV() {
+      return FV(41617)
     }
 
-    function hk() {
-      return Gk(41611)
+    function iV() {
+      return FV(41624)
     }
 
-    function ck(kk) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(kk)
+    function lV(VV) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(VV)
     }
-    Gk.d(mk, {
-      e: () => ck,
-      i: () => Qk,
-      m: () => hk
+    FV.d(GV, {
+      d: () => lV,
+      h: () => kV,
+      j: () => iV
     })
   },
-  41488: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk
+  41527: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => kV
     });
-    const Qk = {
+    const kV = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  41495: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Bm,
-      d: () => Sm,
-      h: () => am
+  41531: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => WG,
+      f: () => aG,
+      i: () => DG
     });
-    var Qk = Gk(41571),
-      hk = Gk(7651),
-      ck = Gk(1612),
-      xk = Gk(41499);
-    const Hk = 32;
+    var kV = FV(41595),
+      iV = FV(7742),
+      lV = FV(1754),
+      fV = FV(41535);
+    const KV = 32;
 
-    function Jk(kk) {
-      return Array.from(kk).length
+    function yV(VV) {
+      return Array.from(VV).length
     }
 
-    function dk(kk) {
-      const mk = [""];
-      let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Qk = "";
-      const hk = () => {
-        mk.push(""), Gk = 0, Qk = ""
+    function IV(VV) {
+      const GV = [""];
+      let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        kV = "";
+      const iV = () => {
+        GV.push(""), FV = 0, kV = ""
       };
-      for (const ck of kk.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(ck)) hk();
-        else if (/^\s+$/.test(ck)) Qk += ck;
-      else if (ck.length > 0) {
-        const kk = Array.from(ck);
-        Gk > 0 && Gk + Qk.length + kk.length > Hk && hk(), mk[mk.length - 1] += Qk, Gk += Qk.length, Qk = "";
-        for (const Qk of kk) Gk >= Hk && hk(), mk[mk.length - 1] += Qk, Gk++
+      for (const lV of VV.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(lV)) iV();
+        else if (/^\s+$/.test(lV)) kV += lV;
+      else if (lV.length > 0) {
+        const VV = Array.from(lV);
+        FV > 0 && FV + kV.length + VV.length > KV && iV(), GV[GV.length - 1] += kV, FV += kV.length, kV = "";
+        for (const kV of VV) FV >= KV && iV(), GV[GV.length - 1] += kV, FV++
       }
-      return mk[mk.length - 1] += Qk, mk
+      return GV[GV.length - 1] += kV, GV
     }
-    var Zk = Gk(722),
-      jk = Gk(439),
-      Mk = Gk(2800),
-      nk = Gk(2795),
-      ek = Gk(41507);
-    const Xk = {
+    var dV = FV(448),
+      XV = FV(481),
+      MV = FV(2852),
+      LV = FV(2849),
+      jV = FV(41538);
+    const RV = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -831,271 +834,271 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      Uk = 41;
+      eV = 41;
 
-    function gk(kk) {
-      return (0, Mk.n)(kk.size, kk.face)
+    function gV(VV) {
+      return (0, MV.p)(VV.size, VV.face)
     }
 
-    function lk(kk) {
-      return "object" === typeof kk && null !== kk
+    function YV(VV) {
+      return "object" === typeof VV && null !== VV
     }
 
-    function pk(kk, mk) {
-      const Gk = "number" === typeof kk ? kk : "string" === typeof kk ? Number(kk.replace("px", "")) : NaN;
-      return Number.isFinite(Gk) && Gk > 0 ? Gk : mk
+    function wV(VV, GV) {
+      const FV = "number" === typeof VV ? VV : "string" === typeof VV ? Number(VV.replace("px", "")) : NaN;
+      return Number.isFinite(FV) && FV > 0 ? FV : GV
     }
 
-    function qk(kk) {
-      return lk(kk) ? kk : void 0
+    function oV(VV) {
+      return YV(VV) ? VV : void 0
     }
 
-    function Ck(kk) {
-      const mk = "number" === typeof kk ? Zk.u[kk] : kk;
-      return "string" === typeof mk && Object.hasOwn(Zk.l, mk) ? Zk.l[mk] : void 0
+    function OV(VV) {
+      const GV = "number" === typeof VV ? dV.F[VV] : VV;
+      return "string" === typeof GV && Object.hasOwn(dV.o, GV) ? dV.o[GV] : void 0
     }
 
-    function Rk(kk, mk) {
-      return "string" === typeof kk ? kk : lk(kk) ? "string" === typeof kk.translationKey ? mk.translate(kk.translationKey, kk.params).map((kk => "string" === typeof kk ? kk : kk.icon)).join("") : "string" === typeof kk.entityName ? mk.shownPlayerName(kk.entityName) : "" : void 0 === kk || null === kk ? "" : String(kk)
+    function tV(VV, GV) {
+      return "string" === typeof VV ? VV : YV(VV) ? "string" === typeof VV.translationKey ? GV.translate(VV.translationKey, VV.params).map((VV => "string" === typeof VV ? VV : VV.icon)).join("") : "string" === typeof VV.entityName ? GV.shownPlayerName(VV.entityName) : "" : void 0 === VV || null === VV ? "" : String(VV)
     }
 
-    function Pk(kk, mk, Gk, Qk) {
-      if (!Array.isArray(kk)) return [];
-      const hk = [];
-      for (const Zk of kk) {
-        var ck, xk, Hk, Jk, dk;
-        if (lk(Zk) && "chatTag" in Zk) {
-          hk.push({
+    function qV(VV, GV, FV, kV) {
+      if (!Array.isArray(VV)) return [];
+      const iV = [];
+      for (const dV of VV) {
+        var lV, fV, KV, yV, IV;
+        if (YV(dV) && "chatTag" in dV) {
+          iV.push({
             kind: "rank",
-            rank: Zk
+            rank: dV
           });
           continue
         }
-        if (lk(Zk) && "icon" in Zk && !("mainRGB" in Zk)) {
-          const kk = qk(Zk.style);
-          hk.push({
+        if (YV(dV) && "icon" in dV && !("mainRGB" in dV)) {
+          const VV = oV(dV.style);
+          iV.push({
             kind: "icon",
-            icon: String(Zk.icon),
-            size: pk(null === kk || void 0 === kk ? void 0 : kk.fontSize, Xk.DEFAULT_FONT_SIZE),
-            colour: (0, jk.tc)(kk),
-            opacity: (0, Mk.h)(null === kk || void 0 === kk ? void 0 : kk.opacity)
+            icon: String(dV.icon),
+            size: wV(null === VV || void 0 === VV ? void 0 : VV.fontSize, RV.DEFAULT_FONT_SIZE),
+            colour: (0, XV.Oc)(VV),
+            opacity: (0, MV.i)(null === VV || void 0 === VV ? void 0 : VV.opacity)
           });
           continue
         }
-        if (lk(Zk) && (0, jk.Qb)(Zk)) {
-          const kk = Zk;
-          hk.push({
+        if (YV(dV) && (0, XV.ac)(dV)) {
+          const VV = dV;
+          iV.push({
             kind: "bar",
-            bar: kk,
-            ...(0, Mk.x)(kk, mk)
+            bar: VV,
+            ...(0, MV.w)(VV, GV)
           });
           continue
         }
-        let kk, nk;
-        lk(Zk) && (0, jk.Ob)(Zk) ? (kk = Gk.keyBindingText(String(Zk.action)), nk = qk(Zk.style)) : lk(Zk) && "str" in Zk ? (kk = Zk.str, nk = qk(Zk.style)) : (kk = Zk, nk = lk(Zk) && "entityName" in Zk ? {
-          color: (0, jk.tc)(qk(Zk.style))
+        let VV, LV;
+        YV(dV) && (0, XV.Zb)(dV) ? (VV = FV.keyBindingText(String(dV.action)), LV = oV(dV.style)) : YV(dV) && "str" in dV ? (VV = dV.str, LV = oV(dV.style)) : (VV = dV, LV = YV(dV) && "entityName" in dV ? {
+          color: (0, XV.Oc)(oV(dV.style))
         } : void 0);
-        const ek = pk(null === (ck = nk) || void 0 === ck ? void 0 : ck.fontSize, mk),
-          Uk = null !== (xk = (0, jk.tc)(nk)) && void 0 !== xk ? xk : Qk,
-          gk = {
-            fontWeight: null === (Hk = nk) || void 0 === Hk ? void 0 : Hk.fontWeight,
-            fontStyle: null === (Jk = nk) || void 0 === Jk ? void 0 : Jk.fontStyle
+        const jV = wV(null === (lV = LV) || void 0 === lV ? void 0 : lV.fontSize, GV),
+          eV = null !== (fV = (0, XV.Oc)(LV)) && void 0 !== fV ? fV : kV,
+          gV = {
+            fontWeight: null === (KV = LV) || void 0 === KV ? void 0 : KV.fontWeight,
+            fontStyle: null === (yV = LV) || void 0 === yV ? void 0 : yV.fontStyle
           },
-          Ck = (0, Mk.h)(null === (dk = nk) || void 0 === dk ? void 0 : dk.opacity);
-        if (lk(kk) && "string" === typeof kk.translationKey) {
-          const mk = Gk.translate(kk.translationKey, kk.params);
-          if (mk.some((kk => "string" !== typeof kk))) {
-            for (const kk of mk) hk.push("string" === typeof kk ? {
+          OV = (0, MV.i)(null === (IV = LV) || void 0 === IV ? void 0 : IV.opacity);
+        if (YV(VV) && "string" === typeof VV.translationKey) {
+          const GV = FV.translate(VV.translationKey, VV.params);
+          if (GV.some((VV => "string" !== typeof VV))) {
+            for (const VV of GV) iV.push("string" === typeof VV ? {
               kind: "text",
-              text: kk,
-              size: ek,
-              colour: Uk,
-              face: gk,
-              opacity: Ck
+              text: VV,
+              size: jV,
+              colour: eV,
+              face: gV,
+              opacity: OV
             } : {
               kind: "icon",
-              icon: kk.icon,
-              size: ek,
-              opacity: Ck
+              icon: VV.icon,
+              size: jV,
+              opacity: OV
             });
             continue
           }
         }
-        hk.push({
+        iV.push({
           kind: "text",
-          text: Rk(kk, Gk),
-          size: ek,
-          colour: Uk,
-          face: gk,
-          opacity: Ck
+          text: tV(VV, FV),
+          size: jV,
+          colour: eV,
+          face: gV,
+          opacity: OV
         })
       }
-      return hk
+      return iV
     }
 
-    function Lk(kk) {
-      return void 0 !== kk && "rank" !== kk.kind
+    function AV(VV) {
+      return void 0 !== VV && "rank" !== VV.kind
     }
 
-    function ik(kk, mk) {
-      const Gk = Lk(kk),
-        Qk = Lk(mk);
-      return void 0 === kk && !Qk || !Gk && void 0 === mk ? 0 : Gk !== Qk ? .5 * Xk.HORIZONTAL_PADDING : 0
+    function TV(VV, GV) {
+      const FV = AV(VV),
+        kV = AV(GV);
+      return void 0 === VV && !kV || !FV && void 0 === GV ? 0 : FV !== kV ? .5 * RV.HORIZONTAL_PADDING : 0
     }
 
-    function Ik(kk) {
-      return "bar" === kk.kind ? kk.height : "rank" === kk.kind ? Xk.DEFAULT_FONT_SIZE : kk.size
+    function cV(VV) {
+      return "bar" === VV.kind ? VV.height : "rank" === VV.kind ? RV.DEFAULT_FONT_SIZE : VV.size
     }
 
-    function Tk(kk, mk, Gk) {
-      return "icon" === kk.kind ? kk.size : "bar" === kk.kind ? kk.width : "rank" === kk.kind ? kk.rank.icon === Zk.n ? nk.e + Xk.HORIZONTAL_PADDING : function(kk, mk) {
-        const Gk = mk.rankIcon(kk.rank.icon);
-        return Gk ? Uk * (Gk.width / Gk.height) : Uk
-      }(kk, Gk) + Xk.HORIZONTAL_PADDING : (Gk.glyphsShown(kk.text), mk.font = gk(kk), mk.measureText(kk.text).width)
+    function pV(VV, GV, FV) {
+      return "icon" === VV.kind ? VV.size : "bar" === VV.kind ? VV.width : "rank" === VV.kind ? VV.rank.icon === dV.p ? LV.b + RV.HORIZONTAL_PADDING : function(VV, GV) {
+        const FV = GV.rankIcon(VV.rank.icon);
+        return FV ? eV * (FV.width / FV.height) : eV
+      }(VV, FV) + RV.HORIZONTAL_PADDING : (FV.glyphsShown(VV.text), GV.font = gV(VV), GV.measureText(VV.text).width)
     }
 
-    function vk(kk, mk, Gk) {
-      if (0 === kk.length) return {
+    function aV(VV, GV, FV) {
+      if (0 === VV.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let Qk = 0;
-      for (const xk of kk) Qk = Math.max(Qk, Ik(xk));
-      const hk = [];
-      let ck = ik(void 0, kk[0]);
-      for (let xk = 0; xk < kk.length; xk++) {
-        const Qk = ck;
-        ck += Tk(kk[xk], mk, Gk), ck += ik(kk[xk], kk[xk + 1]), hk.push({
-          x: Qk,
-          width: ck - Qk
+      let kV = 0;
+      for (const fV of VV) kV = Math.max(kV, cV(fV));
+      const iV = [];
+      let lV = TV(void 0, VV[0]);
+      for (let fV = 0; fV < VV.length; fV++) {
+        const kV = lV;
+        lV += pV(VV[fV], GV, FV), lV += TV(VV[fV], VV[fV + 1]), iV.push({
+          x: kV,
+          width: lV - kV
         })
       }
       return {
-        width: ck,
-        height: Qk + Xk.VERTICAL_PADDING,
-        sizes: hk
+        width: lV,
+        height: kV + RV.VERTICAL_PADDING,
+        sizes: iV
       }
     }
 
-    function Sk(kk, mk, Gk, Qk, hk, ck, xk) {
-      mk += ik(void 0, kk[0]);
-      for (let Hk = 0; Hk < kk.length; Hk++) {
-        const Jk = uk(kk[Hk], mk, Gk, Qk, hk, ck, xk);
-        mk += 0 === Jk ? 0 : Jk + ik(kk[Hk], kk[Hk + 1])
+    function BV(VV, GV, FV, kV, iV, lV, fV) {
+      GV += TV(void 0, VV[0]);
+      for (let KV = 0; KV < VV.length; KV++) {
+        const yV = mV(VV[KV], GV, FV, kV, iV, lV, fV);
+        GV += 0 === yV ? 0 : yV + TV(VV[KV], VV[KV + 1])
       }
     }
 
-    function uk(kk, mk, Gk, Qk, hk, ck, xk, Hk) {
-      var Jk;
-      if ("icon" === kk.kind) {
-        var dk;
-        const Qk = Gk + Xk.VERTICAL_PADDING / 2,
-          Hk = null !== (dk = kk.opacity) && void 0 !== dk ? dk : 1,
-          Jk = (0, ek.f)(kk.icon);
-        var jk;
-        if (Jk) return ak(Jk, mk, Qk, kk.size, null !== (jk = kk.colour) && void 0 !== jk ? jk : "white", Hk, hk), kk.size;
-        if ((0, ek.l)(kk.icon, ck.isItemName)) {
-          const Gk = ck.rankIcon(kk.icon);
-          var lk;
-          if (Gk) ak(Gk, mk, Qk, kk.size, null !== (lk = kk.colour) && void 0 !== lk ? lk : "white", Hk, hk);
-          return kk.size
+    function mV(VV, GV, FV, kV, iV, lV, fV, KV) {
+      var yV;
+      if ("icon" === VV.kind) {
+        var IV;
+        const kV = FV + RV.VERTICAL_PADDING / 2,
+          KV = null !== (IV = VV.opacity) && void 0 !== IV ? IV : 1,
+          yV = (0, jV.f)(VV.icon);
+        var XV;
+        if (yV) return CV(yV, GV, kV, VV.size, null !== (XV = VV.colour) && void 0 !== XV ? XV : "white", KV, iV), VV.size;
+        if ((0, jV.l)(VV.icon, lV.isItemName)) {
+          const FV = lV.rankIcon(VV.icon);
+          var YV;
+          if (FV) CV(FV, GV, kV, VV.size, null !== (YV = VV.colour) && void 0 !== YV ? YV : "white", KV, iV);
+          return VV.size
         }
-        const Zk = ck.iconImage(kk.icon);
-        return Zk && xk.push({
-          image: Zk,
-          x: mk,
-          y: Qk,
-          size: kk.size,
-          opacity: Hk
-        }), kk.size
+        const dV = lV.iconImage(VV.icon);
+        return dV && fV.push({
+          image: dV,
+          x: GV,
+          y: kV,
+          size: VV.size,
+          opacity: KV
+        }), VV.size
       }
-      if ("bar" === kk.kind) return (0, Mk.r)(hk, kk.bar, {
-        x: mk,
-        y: Gk + (Qk - kk.height) / 2,
-        width: kk.width,
-        height: kk.height
-      }), kk.width;
-      if ("rank" === kk.kind) {
-        const xk = null !== Hk && void 0 !== Hk ? Hk : Tk(kk, hk, ck);
-        return function(kk, mk, Gk, Qk, hk, ck, xk) {
-          var Hk, Jk;
+      if ("bar" === VV.kind) return (0, MV.s)(iV, VV.bar, {
+        x: GV,
+        y: FV + (kV - VV.height) / 2,
+        width: VV.width,
+        height: VV.height
+      }), VV.width;
+      if ("rank" === VV.kind) {
+        const fV = null !== KV && void 0 !== KV ? KV : pV(VV, iV, lV);
+        return function(VV, GV, FV, kV, iV, lV, fV) {
+          var KV, yV;
           const {
-            rank: dk
-          } = kk;
-          if (dk.icon === Zk.n) return void(0, nk.i)(ck, mk, Gk, Qk, hk, ((kk, mk, Gk, Qk, hk, xk) => {
-            wk(ck, kk, mk, Gk, Qk, hk, xk)
+            rank: IV
+          } = VV;
+          if (IV.icon === dV.p) return void(0, LV.f)(lV, GV, FV, kV, iV, ((VV, GV, FV, kV, iV, fV) => {
+            UV(lV, VV, GV, FV, kV, iV, fV)
           }));
-          ck.fillStyle = dk.mainRGB, ck.fillRect(mk, Gk, Qk, hk);
-          const jk = xk.rankIcon(dk.icon);
-          if (!jk) return;
-          const Mk = Uk / jk.height,
-            ek = mk + (Qk - jk.width * Mk) / 2,
-            Xk = Gk + (hk - Uk) / 2;
-          wk(ck, new Path2D(jk.path), ek, Xk, Mk, (null === (Hk = dk.nameTag) || void 0 === Hk ? void 0 : Hk.iconRGB) || "white", (null === (Jk = dk.nameTag) || void 0 === Jk ? void 0 : Jk.iconShadowRGB) || "black")
-        }(kk, mk, Gk, xk, Qk, hk, ck), xk
+          lV.fillStyle = IV.mainRGB, lV.fillRect(GV, FV, kV, iV);
+          const XV = fV.rankIcon(IV.icon);
+          if (!XV) return;
+          const MV = eV / XV.height,
+            jV = GV + (kV - XV.width * MV) / 2,
+            RV = FV + (iV - eV) / 2;
+          UV(lV, new Path2D(XV.path), jV, RV, MV, (null === (KV = IV.nameTag) || void 0 === KV ? void 0 : KV.iconRGB) || "white", (null === (yV = IV.nameTag) || void 0 === yV ? void 0 : yV.iconShadowRGB) || "black")
+        }(VV, GV, FV, fV, kV, iV, lV), fV
       }
-      if (0 === kk.text.length) return 0;
-      const pk = gk(kk);
-      hk.font = pk;
-      const qk = null !== Hk && void 0 !== Hk ? Hk : hk.measureText(kk.text).width;
-      return (0, Mk.B)(hk, null !== (Jk = kk.opacity) && void 0 !== Jk ? Jk : 1, (() => {
-        var ck;
-        ! function(kk, mk, Gk, Qk, hk, ck) {
-          const xk = Xk.TEXT_SHADOW_WIDTH;
-          ck.font = Qk, ck.fillStyle = "black";
-          for (const Hk of [-1, 1])
-            for (const Qk of [-1, 1]) ck.fillText(kk, mk + xk * Hk, Gk + xk * Qk);
-          ck.fillStyle = hk, ck.fillText(kk, mk, Gk)
-        }(kk.text, mk, Gk + Qk - Xk.VERTICAL_PADDING + 5, pk, null !== (ck = kk.colour) && void 0 !== ck ? ck : "white", hk)
-      })), qk
+      if (0 === VV.text.length) return 0;
+      const wV = gV(VV);
+      iV.font = wV;
+      const oV = null !== KV && void 0 !== KV ? KV : iV.measureText(VV.text).width;
+      return (0, MV.A)(iV, null !== (yV = VV.opacity) && void 0 !== yV ? yV : 1, (() => {
+        var lV;
+        ! function(VV, GV, FV, kV, iV, lV) {
+          const fV = RV.TEXT_SHADOW_WIDTH;
+          lV.font = kV, lV.fillStyle = "black";
+          for (const KV of [-1, 1])
+            for (const kV of [-1, 1]) lV.fillText(VV, GV + fV * KV, FV + fV * kV);
+          lV.fillStyle = iV, lV.fillText(VV, GV, FV)
+        }(VV.text, GV, FV + kV - RV.VERTICAL_PADDING + 5, wV, null !== (lV = VV.colour) && void 0 !== lV ? lV : "white", iV)
+      })), oV
     }
 
-    function Dk(kk, mk) {
+    function DV(VV, GV) {
       for (const {
-          image: Gk,
-          x: Qk,
-          y: hk,
-          size: ck,
-          opacity: xk
+          image: FV,
+          x: kV,
+          y: iV,
+          size: lV,
+          opacity: fV
         }
-        of kk) mk.imageSmoothingEnabled = !1, (0, Mk.B)(mk, xk, (() => {
-        mk.drawImage(Gk, Qk, hk, ck, ck)
+        of VV) GV.imageSmoothingEnabled = !1, (0, MV.A)(GV, fV, (() => {
+        GV.drawImage(FV, kV, iV, lV, lV)
       }))
     }
 
-    function ak(kk, mk, Gk, Qk, hk, ck, xk) {
-      const Hk = Qk / Math.max(kk.width, kk.height);
-      (0, Mk.B)(xk, ck, (() => {
-        wk(xk, new Path2D(kk.path), mk + (Qk - kk.width * Hk) / 2, Gk + (Qk - kk.height * Hk) / 2, Hk, hk, "black")
+    function CV(VV, GV, FV, kV, iV, lV, fV) {
+      const KV = kV / Math.max(VV.width, VV.height);
+      (0, MV.A)(fV, lV, (() => {
+        UV(fV, new Path2D(VV.path), GV + (kV - VV.width * KV) / 2, FV + (kV - VV.height * KV) / 2, KV, iV, "black")
       }))
     }
 
-    function wk(kk, mk, Gk, Qk, hk, ck, xk) {
-      const Hk = Xk.TEXT_SHADOW_WIDTH;
-      for (const Jk of [-1, 1])
-        for (const ck of [-1, 1]) Ek(kk, mk, Gk + Hk * Jk, Qk + Hk * ck, hk, xk);
-      Ek(kk, mk, Gk, Qk, hk, ck)
+    function UV(VV, GV, FV, kV, iV, lV, fV) {
+      const KV = RV.TEXT_SHADOW_WIDTH;
+      for (const yV of [-1, 1])
+        for (const lV of [-1, 1]) JV(VV, GV, FV + KV * yV, kV + KV * lV, iV, fV);
+      JV(VV, GV, FV, kV, iV, lV)
     }
 
-    function Ek(kk, mk, Gk, Qk, hk, ck) {
-      kk.save(), kk.translate(Gk, Qk), kk.scale(hk, hk), kk.fillStyle = ck, kk.fill(mk), kk.restore()
+    function JV(VV, GV, FV, kV, iV, lV) {
+      VV.save(), VV.translate(FV, kV), VV.scale(iV, iV), VV.fillStyle = lV, VV.fill(GV), VV.restore()
     }
 
-    function Yk(kk, mk, Gk) {
-      const Qk = "object" === typeof kk && null !== kk ? kk : {},
-        hk = function(kk, mk, Gk) {
-          if (!Array.isArray(kk) || 0 === kk.length) return [];
-          const Qk = [{
+    function EV(VV, GV, FV) {
+      const kV = "object" === typeof VV && null !== VV ? VV : {},
+        iV = function(VV, GV, FV) {
+          if (!Array.isArray(VV) || 0 === VV.length) return [];
+          const kV = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const ck of Pk(kk, Xk.DEFAULT_FONT_SIZE, Gk)) {
-            if ("text" !== ck.kind) {
-              Qk[Qk.length - 1].items.push({
-                content: ck,
+          for (const lV of qV(VV, RV.DEFAULT_FONT_SIZE, FV)) {
+            if ("text" !== lV.kind) {
+              kV[kV.length - 1].items.push({
+                content: lV,
                 chars: 1,
                 size: {
                   x: 0,
@@ -1104,20 +1107,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === ck.text.length) continue;
-            const kk = Qk[Qk.length - 1].items.reduce(((kk, mk) => kk + ("text" === mk.content.kind ? Jk(mk.content.text) : mk.chars)), 0);
-            dk(ck.text, kk).forEach(((kk, mk) => {
-              mk > 0 && Qk.push({
+            if (0 === lV.text.length) continue;
+            const VV = kV[kV.length - 1].items.reduce(((VV, GV) => VV + ("text" === GV.content.kind ? yV(GV.content.text) : GV.chars)), 0);
+            IV(lV.text, VV).forEach(((VV, GV) => {
+              GV > 0 && kV.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), kk.length > 0 && Qk[Qk.length - 1].items.push({
+              }), VV.length > 0 && kV[kV.length - 1].items.push({
                 content: {
-                  ...ck,
-                  text: kk
+                  ...lV,
+                  text: VV
                 },
-                chars: kk.length,
+                chars: VV.length,
                 size: {
                   x: 0,
                   width: 0
@@ -1125,62 +1128,62 @@ export const modules = {
               })
             }))
           }
-          let hk = Xk.VERTICAL_PADDING / 2;
-          for (const ck of Qk) {
-            if (0 === ck.items.length) continue;
+          let iV = RV.VERTICAL_PADDING / 2;
+          for (const lV of kV) {
+            if (0 === lV.items.length) continue;
             const {
-              width: kk,
-              height: Qk,
-              sizes: xk
-            } = vk(ck.items.map((kk => kk.content)), mk, Gk);
-            ck.items.forEach(((kk, mk) => {
-              kk.size = xk[mk]
-            })), ck.width = kk, ck.height = Qk, ck.y = hk, hk += Qk + Xk.LINE_SPACING
+              width: VV,
+              height: kV,
+              sizes: fV
+            } = aV(lV.items.map((VV => VV.content)), GV, FV);
+            lV.items.forEach(((VV, GV) => {
+              VV.size = fV[GV]
+            })), lV.width = VV, lV.height = kV, lV.y = iV, iV += kV + RV.LINE_SPACING
           }
-          return Qk
-        }(Qk.content, mk, Gk);
-      let ck = 0,
-        xk = Xk.VERTICAL_PADDING,
-        Hk = 0;
-      for (const Jk of hk) {
-        ck = Math.max(ck, Jk.width + 2 * Xk.HORIZONTAL_PADDING), xk += Jk.height + Xk.LINE_SPACING;
-        for (const kk of Jk.items) Hk += kk.chars
+          return kV
+        }(kV.content, GV, FV);
+      let lV = 0,
+        fV = RV.VERTICAL_PADDING,
+        KV = 0;
+      for (const yV of iV) {
+        lV = Math.max(lV, yV.width + 2 * RV.HORIZONTAL_PADDING), fV += yV.height + RV.LINE_SPACING;
+        for (const VV of yV.items) KV += VV.chars
       }
-      const Zk = "string" === typeof Qk.backgroundColor ? Qk.backgroundColor : "#22283b";
+      const dV = "string" === typeof kV.backgroundColor ? kV.backgroundColor : "#22283b";
       return {
-        width: ck,
-        height: xk,
-        chars: Hk,
-        draw: (kk, mk) => {
-          const Qk = [];
-          if (kk.fillStyle = Zk, kk.fillRect(0, 0, ck, xk), null === mk)
-            for (const ck of hk) ck.items.length > 0 && Sk(ck.items.map((kk => kk.content)), 0, ck.y, ck.height, kk, Gk, Qk);
+        width: lV,
+        height: fV,
+        chars: KV,
+        draw: (VV, GV) => {
+          const kV = [];
+          if (VV.fillStyle = dV, VV.fillRect(0, 0, lV, fV), null === GV)
+            for (const lV of iV) lV.items.length > 0 && BV(lV.items.map((VV => VV.content)), 0, lV.y, lV.height, VV, FV, kV);
           else {
-            let ck = 0;
-            for (const xk of hk)
-              for (const hk of xk.items) {
-                if (ck >= mk) break;
-                uk("text" === hk.content.kind ? {
-                  ...hk.content,
-                  text: hk.content.text.substring(0, mk - ck)
-                } : hk.content, hk.size.x, xk.y, xk.height, kk, Gk, Qk, hk.size.width), ck += hk.chars
+            let lV = 0;
+            for (const fV of iV)
+              for (const iV of fV.items) {
+                if (lV >= GV) break;
+                mV("text" === iV.content.kind ? {
+                  ...iV.content,
+                  text: iV.content.text.substring(0, GV - lV)
+                } : iV.content, iV.size.x, fV.y, fV.height, VV, FV, kV, iV.size.width), lV += iV.chars
               }
           }
-          Dk(Qk, kk)
+          DV(kV, VV)
         }
       }
     }
-    var Ok = Gk(7827),
-      Kk = Gk(1494),
-      bk = Gk(2802);
-    const tk = "#22283b",
-      Bk = "#1a1e2d",
-      Nk = 10,
-      Wk = 3,
-      Vk = 3;
-    var zk = Gk(2645),
-      Ak = Gk(41515);
-    const yk = [{
+    var uV = FV(7916),
+      rV = FV(1634),
+      ZV = FV(2857);
+    const WV = "#22283b",
+      vV = "#1a1e2d",
+      SV = 10,
+      PV = 3,
+      HV = 3;
+    var nV = FV(2703),
+      xV = FV(41548);
+    const sV = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -1190,202 +1193,202 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      Fk = 64,
-      fk = 69;
+      NV = 64,
+      zV = 69;
 
-    function rk(kk) {
-      return "object" !== typeof kk || null === kk || Array.isArray(kk) ? void 0 : kk
+    function bV(VV) {
+      return "object" !== typeof VV || null === VV || Array.isArray(VV) ? void 0 : VV
     }
-    const sk = new Set(Ok.d);
+    const hV = new Set(uV.e);
 
-    function km(kk, mk) {
-      return "string" === typeof kk ? pk(kk, mk) : mk
-    }
-
-    function mm(kk) {
-      return km(kk.width, Wk)
+    function QV(VV, GV) {
+      return "string" === typeof VV ? wV(VV, GV) : GV
     }
 
-    function Gm(kk, mk) {
-      var Gk;
-      const Qk = null !== (Gk = kk.applyTo) && void 0 !== Gk ? Gk : "both";
-      return "both" === Qk || Qk === mk
+    function VG(VV) {
+      return QV(VV.width, PV)
     }
 
-    function Qm(kk) {
-      const mk = mm(kk);
-      return "glow" === kk.style ? mk * Vk : Math.ceil(mk / 2) + 1
+    function GG(VV, GV) {
+      var FV;
+      const kV = null !== (FV = VV.applyTo) && void 0 !== FV ? FV : "both";
+      return "both" === kV || kV === GV
     }
 
-    function hm(kk, mk, Gk) {
-      var Qk, hk;
-      const ck = null !== (Qk = rk(kk.info)) && void 0 !== Qk ? Qk : {},
-        xk = "string" === typeof kk.name ? kk.name : "",
-        Hk = ck.subtitle;
-      if (Array.isArray(ck.content) && 0 === ck.content.length && !(Array.isArray(Hk) && Hk.length > 0)) return null;
-      const Jk = "number" === typeof kk.hideNameSeed ? kk.hideNameSeed : null,
-        dk = "" === xk || !0 === kk.mesh ? xk : (0, Kk.c)(xk, !Gk.canSeeRealPlayerNames, Jk);
-      if (!dk && !ck.content) return null;
-      const jk = "string" === typeof kk.colour ? kk.colour : "default",
-        nk = Object.hasOwn(Zk.s, jk) ? Zk.s[jk] : void 0,
-        ek = ck.content ? Pk(ck.content, Xk.DEFAULT_FONT_SIZE, Gk, nk) : [{
+    function FG(VV) {
+      const GV = VG(VV);
+      return "glow" === VV.style ? GV * HV : Math.ceil(GV / 2) + 1
+    }
+
+    function kG(VV, GV, FV) {
+      var kV, iV;
+      const lV = null !== (kV = bV(VV.info)) && void 0 !== kV ? kV : {},
+        fV = "string" === typeof VV.name ? VV.name : "",
+        KV = lV.subtitle;
+      if (Array.isArray(lV.content) && 0 === lV.content.length && !(Array.isArray(KV) && KV.length > 0)) return null;
+      const yV = "number" === typeof VV.hideNameSeed ? VV.hideNameSeed : null,
+        IV = "" === fV || !0 === VV.mesh ? fV : (0, rV.d)(fV, !FV.canSeeRealPlayerNames, yV);
+      if (!IV && !lV.content) return null;
+      const XV = "string" === typeof VV.colour ? VV.colour : "default",
+        LV = Object.hasOwn(dV.B, XV) ? dV.B[XV] : void 0,
+        jV = lV.content ? qV(lV.content, RV.DEFAULT_FONT_SIZE, FV, LV) : [{
           kind: "text",
-          text: dk,
-          size: Xk.DEFAULT_FONT_SIZE,
-          colour: nk
+          text: IV,
+          size: RV.DEFAULT_FONT_SIZE,
+          colour: LV
         }],
-        Uk = [],
-        gk = "boolean" === typeof kk.player ? kk.player : Array.isArray(kk.ranks),
-        lk = gk ? (0, Ak.i)(ck.backgroundColor) : null;
-      lk && Uk.push({
+        eV = [],
+        gV = "boolean" === typeof VV.player ? VV.player : Array.isArray(VV.ranks),
+        YV = gV ? (0, xV.l)(lV.backgroundColor) : null;
+      YV && eV.push({
         kind: "rank",
-        rank: lk
+        rank: YV
       });
-      for (const Zk of Array.isArray(kk.ranks) ? kk.ranks : []) {
-        const kk = Ck(Zk);
-        null !== kk && void 0 !== kk && kk.nameTag && kk.visible && Uk.push({
+      for (const dV of Array.isArray(VV.ranks) ? VV.ranks : []) {
+        const VV = OV(dV);
+        null !== VV && void 0 !== VV && VV.nameTag && VV.visible && eV.push({
           kind: "rank",
-          rank: kk
+          rank: VV
         })
       }
-      Uk.push(...ek);
-      const pk = gk && "" !== xk ? Gk.socialBadge(xk) : null;
-      null !== pk && Uk.push({
+      eV.push(...jV);
+      const wV = gV && "" !== fV ? FV.socialBadge(fV) : null;
+      null !== wV && eV.push({
         kind: "rank",
-        rank: zk.d[pk]
-      }), "number" === typeof kk.Jj && Uk.push({
+        rank: nV.i[wV]
+      }), "number" === typeof VV.By && eV.push({
         kind: "text",
-        text: ` ${kk.Jj}m`,
-        size: Xk.DEFAULT_FONT_SIZE,
+        text: ` ${VV.By}m`,
+        size: RV.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const qk = Hk ? Pk(Hk, Xk.DEFAULT_SUBTITLE_FONT_SIZE, Gk) : null,
-        Rk = rk(ck.healthbar),
-        Lk = rk(ck.border),
-        ik = Array.isArray(kk.effects) ? kk.effects.filter((kk => "string" === typeof kk && sk.has(kk))) : [],
-        Ik = "number" === typeof kk.health ? Math.max(0, Math.min(1, kk.health)) : null,
-        Tk = vk(Uk, mk, Gk),
-        uk = vk(null !== qk && void 0 !== qk ? qk : [], mk, Gk),
-        ak = {
-          width: Xk.EFFECT_ICON_SIZE * ik.length,
-          height: ik.length > 0 ? Xk.EFFECT_ICON_SIZE : 0
+      const oV = KV ? qV(KV, RV.DEFAULT_SUBTITLE_FONT_SIZE, FV) : null,
+        tV = bV(lV.healthbar),
+        AV = bV(lV.border),
+        TV = Array.isArray(VV.effects) ? VV.effects.filter((VV => "string" === typeof VV && hV.has(VV))) : [],
+        cV = "number" === typeof VV.health ? Math.max(0, Math.min(1, VV.health)) : null,
+        pV = aV(eV, GV, FV),
+        mV = aV(null !== oV && void 0 !== oV ? oV : [], GV, FV),
+        CV = {
+          width: RV.EFFECT_ICON_SIZE * TV.length,
+          height: TV.length > 0 ? RV.EFFECT_ICON_SIZE : 0
         },
-        wk = Lk && Gm(Lk, "nametag") ? Qm(Lk) : 0,
-        Ek = km(null === Rk || void 0 === Rk ? void 0 : Rk.height, Nk),
-        Yk = Lk && Gm(Lk, "healthbar") ? Qm(Lk) : 0,
-        Ok = "never" === (null !== (hk = null === Rk || void 0 === Rk ? void 0 : Rk.display) && void 0 !== hk ? hk : "onDamage") ? 0 : Ek + Yk,
-        Wk = Math.max(ak.height, wk),
-        hm = Math.max(Xk.VERTICAL_PADDING, Ok, wk);
-      let cm = Math.max(Tk.width, uk.width, ak.width);
-      if (Lk) {
-        const kk = Qm(Lk) + Xk.HORIZONTAL_PADDING / 2;
-        cm = Math.max(cm, Math.max(Tk.width, uk.width) + Xk.HORIZONTAL_PADDING + 2 * kk)
+        UV = AV && GG(AV, "nametag") ? FG(AV) : 0,
+        JV = QV(null === tV || void 0 === tV ? void 0 : tV.height, SV),
+        EV = AV && GG(AV, "healthbar") ? FG(AV) : 0,
+        uV = "never" === (null !== (iV = null === tV || void 0 === tV ? void 0 : tV.display) && void 0 !== iV ? iV : "onDamage") ? 0 : JV + EV,
+        PV = Math.max(CV.height, UV),
+        kG = Math.max(RV.VERTICAL_PADDING, uV, UV);
+      let iG = Math.max(pV.width, mV.width, CV.width);
+      if (AV) {
+        const VV = FG(AV) + RV.HORIZONTAL_PADDING / 2;
+        iG = Math.max(iG, Math.max(pV.width, mV.width) + RV.HORIZONTAL_PADDING + 2 * VV)
       }
-      const xm = Tk.height + uk.height + Wk + hm,
-        Hm = Tk.width + Xk.HORIZONTAL_PADDING,
-        Jm = uk.width + Xk.HORIZONTAL_PADDING,
-        dm = Math.max(Hm, Jm),
-        Zm = (cm - dm) / 2,
-        jm = Math.max(ak.height, wk);
+      const lG = pV.height + mV.height + PV + kG,
+        fG = pV.width + RV.HORIZONTAL_PADDING,
+        KG = mV.width + RV.HORIZONTAL_PADDING,
+        yG = Math.max(fG, KG),
+        IG = (iG - yG) / 2,
+        dG = Math.max(CV.height, UV);
       return {
-        width: cm,
-        height: xm,
-        draw: kk => {
-          const mk = [],
-            Qk = {
-              x: Zm,
-              y: jm,
-              width: dm,
-              height: Tk.height
+        width: iG,
+        height: lG,
+        draw: VV => {
+          const GV = [],
+            kV = {
+              x: IG,
+              y: dG,
+              width: yG,
+              height: pV.height
             };
-          if ((0, Mk.t)(kk, ck.backgroundColor, Qk, tk), Sk(Uk, (cm - Hm) / 2 + Xk.HORIZONTAL_PADDING / 2, jm, Tk.height, kk, Gk, mk), qk) {
-            const Qk = jm + Tk.height,
-              hk = {
-                x: Zm,
-                y: Qk,
-                width: dm,
-                height: uk.height
+          if ((0, MV.t)(VV, lV.backgroundColor, kV, WV), BV(eV, (iG - fG) / 2 + RV.HORIZONTAL_PADDING / 2, dG, pV.height, VV, FV, GV), oV) {
+            const kV = dG + pV.height,
+              iV = {
+                x: IG,
+                y: kV,
+                width: yG,
+                height: mV.height
               };
-            (0, Mk.t)(kk, ck.subtitleBackgroundColor, hk, Bk), Sk(qk, (cm - Jm) / 2 + Xk.HORIZONTAL_PADDING / 2, Qk, uk.height, kk, Gk, mk)
+            (0, MV.t)(VV, lV.subtitleBackgroundColor, iV, vV), BV(oV, (iG - KG) / 2 + RV.HORIZONTAL_PADDING / 2, kV, mV.height, VV, FV, GV)
           }
-          let hk = null;
-          if (null !== Ik) {
-            const mk = xm - Ek - Yk;
-            null !== Rk && void 0 !== Rk && Rk.backgroundColour && (kk.fillStyle = Rk.backgroundColour, kk.fillRect(Zm, mk, dm, Ek)), kk.fillStyle = function(kk, mk) {
-              const Gk = null === kk || void 0 === kk ? void 0 : kk.foregroundColour;
-              if ("string" === typeof Gk) return Gk;
-              const Qk = [...Array.isArray(Gk) && Gk.length > 0 ? Gk : yk].sort(((kk, mk) => kk.healthFraction - mk.healthFraction)),
-                hk = Qk.find((kk => mk <= kk.healthFraction));
-              return (null !== hk && void 0 !== hk ? hk : Qk[Qk.length - 1]).colour
-            }(Rk, Ik), kk.fillRect(Zm, mk, Math.round(dm * Ik), Ek), hk = {
-              x: Zm,
-              y: mk,
-              width: dm,
-              height: Ek
+          let iV = null;
+          if (null !== cV) {
+            const GV = lG - JV - EV;
+            null !== tV && void 0 !== tV && tV.backgroundColour && (VV.fillStyle = tV.backgroundColour, VV.fillRect(IG, GV, yG, JV)), VV.fillStyle = function(VV, GV) {
+              const FV = null === VV || void 0 === VV ? void 0 : VV.foregroundColour;
+              if ("string" === typeof FV) return FV;
+              const kV = [...Array.isArray(FV) && FV.length > 0 ? FV : sV].sort(((VV, GV) => VV.healthFraction - GV.healthFraction)),
+                iV = kV.find((VV => GV <= VV.healthFraction));
+              return (null !== iV && void 0 !== iV ? iV : kV[kV.length - 1]).colour
+            }(tV, cV), VV.fillRect(IG, GV, Math.round(yG * cV), JV), iV = {
+              x: IG,
+              y: GV,
+              width: yG,
+              height: JV
             }
           }
-          if (Lk) {
-            const mk = [];
-            Gm(Lk, "nametag") && mk.push({
-              x: Zm,
-              y: jm,
-              width: dm,
-              height: Tk.height + (qk ? uk.height : 0)
-            }), hk && Gm(Lk, "healthbar") && mk.push(hk), mk.length > 0 && function(kk, mk, Gk) {
-              const Qk = mm(mk),
-                hk = Qk / 2,
-                ck = kk => kk.width > 0 && kk.height > 0,
-                xk = Gk.map((kk => ({
-                  x: kk.x + hk,
-                  y: kk.y + hk,
-                  width: kk.width - Qk,
-                  height: kk.height - Qk
-                }))).filter(ck);
-              if (0 === xk.length) return;
-              const Hk = mk => {
-                const Gk = mk.filter(ck);
-                if (0 !== Gk.length) {
-                  kk.beginPath();
-                  for (const mk of Gk) kk.rect(mk.x, mk.y, mk.width, mk.height);
-                  kk.stroke()
+          if (AV) {
+            const GV = [];
+            GG(AV, "nametag") && GV.push({
+              x: IG,
+              y: dG,
+              width: yG,
+              height: pV.height + (oV ? mV.height : 0)
+            }), iV && GG(AV, "healthbar") && GV.push(iV), GV.length > 0 && function(VV, GV, FV) {
+              const kV = VG(GV),
+                iV = kV / 2,
+                lV = VV => VV.width > 0 && VV.height > 0,
+                fV = FV.map((VV => ({
+                  x: VV.x + iV,
+                  y: VV.y + iV,
+                  width: VV.width - kV,
+                  height: VV.height - kV
+                }))).filter(lV);
+              if (0 === fV.length) return;
+              const KV = GV => {
+                const FV = GV.filter(lV);
+                if (0 !== FV.length) {
+                  VV.beginPath();
+                  for (const GV of FV) VV.rect(GV.x, GV.y, GV.width, GV.height);
+                  VV.stroke()
                 }
               };
-              if (kk.save(), (0, Mk.z)(kk, "strokeStyle", (0, Mk.j)(kk, mk.colour, (0, Mk.d)(xk), "black"), "black"), kk.lineWidth = Qk, kk.lineJoin = "round", "glow" === mk.style) {
-                var Jk;
-                (0, Mk.z)(kk, "shadowColor", null !== (Jk = (0, bk.f)(mk.colour)) && void 0 !== Jk ? Jk : "black", "black"), kk.shadowBlur = Qk * Vk, Hk(xk), Hk(xk)
-              } else if ("double" === mk.style) {
-                Hk(xk);
-                const kk = Qk + 2;
-                Hk(xk.map((mk => ({
-                  x: mk.x + kk,
-                  y: mk.y + kk,
-                  width: mk.width - 2 * kk,
-                  height: mk.height - 2 * kk
+              if (VV.save(), (0, MV.z)(VV, "strokeStyle", (0, MV.l)(VV, GV.colour, (0, MV.h)(fV), "black"), "black"), VV.lineWidth = kV, VV.lineJoin = "round", "glow" === GV.style) {
+                var yV;
+                (0, MV.z)(VV, "shadowColor", null !== (yV = (0, ZV.c)(GV.colour)) && void 0 !== yV ? yV : "black", "black"), VV.shadowBlur = kV * HV, KV(fV), KV(fV)
+              } else if ("double" === GV.style) {
+                KV(fV);
+                const VV = kV + 2;
+                KV(fV.map((GV => ({
+                  x: GV.x + VV,
+                  y: GV.y + VV,
+                  width: GV.width - 2 * VV,
+                  height: GV.height - 2 * VV
                 }))))
-              } else Hk(xk);
-              kk.restore()
-            }(kk, Lk, mk)
+              } else KV(fV);
+              VV.restore()
+            }(VV, AV, GV)
           }
-          Dk(mk, kk);
-          for (let ck = 0; ck < ik.length; ck++) {
-            const mk = Gk.effectImage(ik[ck]);
-            mk && (kk.imageSmoothingEnabled = !1, kk.drawImage(mk, 5 + fk * ck, 5, Fk, Fk))
+          DV(GV, VV);
+          for (let lV = 0; lV < TV.length; lV++) {
+            const GV = FV.effectImage(TV[lV]);
+            GV && (VV.imageSmoothingEnabled = !1, VV.drawImage(GV, 5 + zV * lV, 5, NV, NV))
           }
         }
       }
     }
-    var cm = Gk(434);
+    var iG = FV(786);
 
-    function xm(kk) {
-      const mk = /(\d*\.?\d+)px/.exec(kk);
-      return mk ? Number(mk[1]) : null
+    function lG(VV) {
+      const GV = /(\d*\.?\d+)px/.exec(VV);
+      return GV ? Number(GV[1]) : null
     }
 
-    function Hm(kk) {
-      return kk.split(/[\s,]+/).pop()
+    function fG(VV) {
+      return VV.split(/[\s,]+/).pop()
     }
-    let Jm = !1;
-    const dm = {
+    let KG = !1;
+    const yG = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -1396,366 +1399,366 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(kk, mk, Qk, hk, ck, xk) {
-          if (ck <= 0 || xk <= 0 || this.fontSize <= 0) return {
+        drawText: function(VV, GV, kV, iV, lV, fV) {
+          if (lV <= 0 || fV <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: Hk,
-            fontVariant: Jk,
-            fontWeight: dk,
-            fontSize: Zk,
-            font: jk
-          } = this, Mk = [Hk, Jk, dk, `${Zk}px`, jk].filter(Boolean).join(" "), nk = [
-            [dk, `${Zk}px`, Hm(jk)].filter(Boolean).join(" "), `${Zk}px sans-serif`
-          ], ek = kk.font, Xk = function(kk, mk, Gk) {
-            for (const Qk of mk) {
-              kk.font = Qk;
-              const mk = xm(kk.font),
-                hk = Hm(Qk);
-              if (null !== mk && Math.abs(mk - Gk) <= .5 && kk.font.toLowerCase().includes(hk.toLowerCase())) return Qk
+            fontStyle: KV,
+            fontVariant: yV,
+            fontWeight: IV,
+            fontSize: dV,
+            font: XV
+          } = this, MV = [KV, yV, IV, `${dV}px`, XV].filter(Boolean).join(" "), LV = [
+            [IV, `${dV}px`, fG(XV)].filter(Boolean).join(" "), `${dV}px sans-serif`
+          ], jV = VV.font, RV = function(VV, GV, FV) {
+            for (const kV of GV) {
+              VV.font = kV;
+              const GV = lG(VV.font),
+                iV = fG(kV);
+              if (null !== GV && Math.abs(GV - FV) <= .5 && VV.font.toLowerCase().includes(iV.toLowerCase())) return kV
             }
             return null
-          }(kk, [Mk, ...nk], Zk);
-          Xk !== Mk && function(kk, mk, Qk) {
-            Jm || (Jm = !0, Promise.resolve().then((() => Gk(1561))).then((Gk => {
+          }(VV, [MV, ...LV], dV);
+          RV !== MV && function(VV, GV, kV) {
+            KG || (KG = !0, Promise.resolve().then((() => FV(1699))).then((FV => {
               let {
-                nC: hk
-              } = Gk;
-              hk(new Error("A canvas didn't take canvasTxt's font"), {
-                font: kk,
-                Sj: mk,
-                drawnWith: null !== Qk && void 0 !== Qk ? Qk : "the kept font, scaled"
+                Mw: iV
+              } = FV;
+              iV(new Error("A canvas didn't take canvasTxt's font"), {
+                font: VV,
+                tX: GV,
+                drawnWith: null !== kV && void 0 !== kV ? kV : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(Mk, ek, Xk);
-          const Uk = xm(kk.font);
-          if (null === Xk && null !== Uk && Uk > 0) {
-            const Gk = Zk / Uk;
-            kk.save();
+          }(MV, jV, RV);
+          const eV = lG(VV.font);
+          if (null === RV && null !== eV && eV > 0) {
+            const FV = dV / eV;
+            VV.save();
             try {
-              return kk.scale(Gk, Gk), {
-                height: this.drawLines(kk, mk, Qk / Gk, hk / Gk, ck / Gk, xk / Gk, Uk).height * Gk
+              return VV.scale(FV, FV), {
+                height: this.drawLines(VV, GV, kV / FV, iV / FV, lV / FV, fV / FV, eV).height * FV
               }
             } finally {
-              kk.restore()
+              VV.restore()
             }
           }
-          return this.drawLines(kk, mk, Qk, hk, ck, xk, Zk)
+          return this.drawLines(VV, GV, kV, iV, lV, fV, dV)
         },
-        drawLines: function(kk, mk, Gk, Qk, hk, ck, xk) {
-          const Hk = Gk + hk,
-            Jk = Qk + ck;
-          let dk, Zk = Qk + ck / 2 + xk / 2;
-          "right" === this.align ? (dk = Hk, kk.textAlign = "right") : "left" === this.align ? (dk = Gk, kk.textAlign = "left") : (dk = Gk + hk / 2, kk.textAlign = "center");
-          for (const lk of mk) {
-            kk.measureText(lk).width >= hk && (mk = mk.replace(lk, ""))
+        drawLines: function(VV, GV, FV, kV, iV, lV, fV) {
+          const KV = FV + iV,
+            yV = kV + lV;
+          let IV, dV = kV + lV / 2 + fV / 2;
+          "right" === this.align ? (IV = KV, VV.textAlign = "right") : "left" === this.align ? (IV = FV, VV.textAlign = "left") : (IV = FV + iV / 2, VV.textAlign = "center");
+          for (const YV of GV) {
+            VV.measureText(YV).width >= iV && (GV = GV.replace(YV, ""))
           }
-          mk = (0, cm.y)(mk);
-          const jk = [],
-            Mk = mk.split("\n"),
-            nk = this.justify ? kk.measureText("\u200a").width : 0;
-          Mk.forEach((mk => {
-            let Gk = kk.measureText(mk).width;
-            if (Gk <= hk) jk.push(mk);
+          GV = (0, iG.M)(GV);
+          const XV = [],
+            MV = GV.split("\n"),
+            LV = this.justify ? VV.measureText("\u200a").width : 0;
+          MV.forEach((GV => {
+            let FV = VV.measureText(GV).width;
+            if (FV <= iV) XV.push(GV);
             else {
-              let Qk = mk;
-              const ck = hk;
-              let xk, Hk, Jk;
-              for (Gk = kk.measureText(Qk).width; Gk > ck;) {
-                for (xk = 0, Hk = 0, Jk = ""; Hk < ck;) xk++, Jk = Qk.substr(0, xk), Hk = kk.measureText(Jk).width;
-                xk--, Jk = Jk.substr(0, xk);
-                const mk = xk;
-                if (" " !== Qk.substr(xk, 1)) {
+              let kV = GV;
+              const lV = iV;
+              let fV, KV, yV;
+              for (FV = VV.measureText(kV).width; FV > lV;) {
+                for (fV = 0, KV = 0, yV = ""; KV < lV;) fV++, yV = kV.substr(0, fV), KV = VV.measureText(yV).width;
+                fV--, yV = yV.substr(0, fV);
+                const GV = fV;
+                if (" " !== kV.substr(fV, 1)) {
                   for (;
-                    " " !== Qk.substr(xk, 1) && 0 !== xk;) xk--;
-                  0 === xk && (xk = mk), Jk = Qk.substr(0, xk)
+                    " " !== kV.substr(fV, 1) && 0 !== fV;) fV--;
+                  0 === fV && (fV = GV), yV = kV.substr(0, fV)
                 }
-                Jk = this.justify ? this.justifyLine(kk, Jk, nk, "\u200a", hk) : Jk, Qk = Qk.substr(xk), Gk = kk.measureText(Qk).width, jk.push(Jk)
+                yV = this.justify ? this.justifyLine(VV, yV, LV, "\u200a", iV) : yV, kV = kV.substr(fV), FV = VV.measureText(kV).width, XV.push(yV)
               }
-              Gk > 0 && jk.push(Qk)
+              FV > 0 && XV.push(kV)
             }
           }));
-          const ek = this.lineHeight ? this.lineHeight : this.getTextHeight(kk, mk),
-            Xk = ek * (jk.length - 1),
-            Uk = Xk / 2;
-          let gk = Qk;
-          "top" === this.vAlign ? Zk = Qk + xk : "bottom" === this.vAlign ? (Zk = Jk - Xk, gk = Jk) : (gk = Qk + ck / 2, Zk -= Uk), jk.forEach((mk => {
-            mk = mk.trim(), kk.fillText(mk, dk, Zk), Zk += ek
-          })), this.debug && (kk.lineWidth = 3, kk.strokeStyle = "#00909e", kk.strokeRect(Gk, Qk, hk, ck), kk.lineWidth = 2, kk.strokeStyle = "#f6d743", kk.beginPath(), kk.moveTo(dk, Qk), kk.lineTo(dk, Jk), kk.stroke(), kk.strokeStyle = "#ff6363", kk.beginPath(), kk.moveTo(Gk, gk), kk.lineTo(Hk, gk), kk.stroke());
+          const jV = this.lineHeight ? this.lineHeight : this.getTextHeight(VV, GV),
+            RV = jV * (XV.length - 1),
+            eV = RV / 2;
+          let gV = kV;
+          "top" === this.vAlign ? dV = kV + fV : "bottom" === this.vAlign ? (dV = yV - RV, gV = yV) : (gV = kV + lV / 2, dV -= eV), XV.forEach((GV => {
+            GV = GV.trim(), VV.fillText(GV, IV, dV), dV += jV
+          })), this.debug && (VV.lineWidth = 3, VV.strokeStyle = "#00909e", VV.strokeRect(FV, kV, iV, lV), VV.lineWidth = 2, VV.strokeStyle = "#f6d743", VV.beginPath(), VV.moveTo(IV, kV), VV.lineTo(IV, yV), VV.stroke(), VV.strokeStyle = "#ff6363", VV.beginPath(), VV.moveTo(FV, gV), VV.lineTo(KV, gV), VV.stroke());
           return {
-            height: Xk + ek
+            height: RV + jV
           }
         },
-        getTextHeight: function(kk, mk) {
-          const Gk = kk.textBaseline;
-          kk.textBaseline = "bottom";
+        getTextHeight: function(VV, GV) {
+          const FV = VV.textBaseline;
+          VV.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: Qk
-          } = kk.measureText(mk);
-          return kk.textBaseline = Gk, Qk
+            actualBoundingBoxAscent: kV
+          } = VV.measureText(GV);
+          return VV.textBaseline = FV, kV
         },
-        justifyLine: function(kk, mk, Gk, Qk, hk) {
-          const ck = mk.trim(),
-            xk = kk.measureText(ck).width,
-            Hk = ck.split(/\s+/).length - 1,
-            Jk = Math.floor((hk - xk) / Gk);
-          if (Hk <= 0 || Jk <= 0) return ck;
-          const dk = Math.floor(Jk / Hk);
-          let Zk = Jk - Hk * dk,
-            jk = [];
-          for (let Mk = 0; Mk < dk; Mk++) jk.push(Qk);
-          jk = jk.join("");
-          return ck.replace(/\s+/g, (kk => {
-            const mk = Zk > 0 ? jk + Qk : jk;
-            return Zk--, kk + mk
+        justifyLine: function(VV, GV, FV, kV, iV) {
+          const lV = GV.trim(),
+            fV = VV.measureText(lV).width,
+            KV = lV.split(/\s+/).length - 1,
+            yV = Math.floor((iV - fV) / FV);
+          if (KV <= 0 || yV <= 0) return lV;
+          const IV = Math.floor(yV / KV);
+          let dV = yV - KV * IV,
+            XV = [];
+          for (let MV = 0; MV < IV; MV++) XV.push(kV);
+          XV = XV.join("");
+          return lV.replace(/\s+/g, (VV => {
+            const GV = dV > 0 ? XV + kV : XV;
+            return dV--, VV + GV
           }))
         }
       },
-      Zm = 256,
-      jm = 1024,
-      Mm = {
+      IG = 256,
+      dG = 1024,
+      XG = {
         width: 1,
         height: 7 / 8
       };
-    var nm = Gk(7656);
-    const em = {
+    var MG = FV(7746);
+    const LG = {
       leaderboard: ""
     };
-    var Xm = Gk(41578),
-      Um = Gk(41488);
-    const gm = 2048,
-      lm = 256,
-      pm = 10,
-      qm = 4,
-      Cm = 65536,
-      om = new TextDecoder;
-    let Rm = Xm.r,
-      Pm = -1;
-    const Lm = new Map,
-      im = new Map;
-    let Im = 0;
-    const Tm = new TextEncoder;
+    var jG = FV(41602),
+      RG = FV(41527);
+    const eG = 2048,
+      gG = 256,
+      YG = 10,
+      wG = 4,
+      oG = 65536,
+      OG = new TextDecoder;
+    let tG = jG.q,
+      qG = -1;
+    const AG = new Map,
+      TG = new Map;
+    let cG = 0;
+    const pG = new TextEncoder;
 
-    function Sm(kk, mk) {
-      const Gk = Tm.encode(JSON.stringify(mk)),
-        Qk = new Uint8Array(Gk.length + 1);
-      return Qk[0] = kk, Qk.set(Gk, 1), Qk
+    function aG(VV, GV) {
+      const FV = pG.encode(JSON.stringify(GV)),
+        kV = new Uint8Array(FV.length + 1);
+      return kV[0] = VV, kV.set(FV, 1), kV
     }
-    const um = {
+    const BG = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        Jj: null,
+        By: null,
         hideNameSeed: null
       },
-      Dm = [Sm(Um.e.Nametag, um), Sm(Um.e.Nametag, {
-        ...um,
+      mG = [aG(RG.c.Nametag, BG), aG(RG.c.Nametag, {
+        ...BG,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), Sm(Um.e.MultilineText, {
+      }), aG(RG.c.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...Qk.c.map(((kk, mk) => Sm(Um.e.Board, {
+      }), ...kV.e.map(((VV, GV) => aG(RG.c.Board, {
         shared: {
           text: "Ag",
-          textSize: mk
+          textSize: GV
         },
         w: 0,
         h: 0
       })))];
 
-    function am(kk) {
-      Xm.l.load().then((() => {
-        if (kk()) return;
-        const mk = "undefined" === typeof document ? (0, xk.i)(1, 1, {
+    function DG(VV) {
+      jG.i.load().then((() => {
+        if (VV()) return;
+        const GV = "undefined" === typeof document ? (0, fV.d)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var Gk;
-        mk && (Gk = mk.canvas, Dm.map((kk => Bm(kk, Gk))))
+        var FV;
+        GV && (FV = GV.canvas, mG.map((VV => WG(VV, FV))))
       }))
     }
-    let wm = Xm.x;
+    let CG = jG.u;
 
-    function Em() {
-      Lm.clear(), im.clear()
+    function UG() {
+      AG.clear(), TG.clear()
     }
 
-    function Ym(kk, mk) {
-      const Gk = kk.get(mk);
-      return void 0 !== Gk && (kk.delete(mk), kk.set(mk, Gk)), Gk
+    function JG(VV, GV) {
+      const FV = VV.get(GV);
+      return void 0 !== FV && (VV.delete(GV), VV.set(GV, FV)), FV
     }
 
-    function Om(kk, mk, Gk) {
-      kk.set(mk, Gk), kk.size > lm && kk.delete(kk.keys().next().value)
+    function EG(VV, GV, FV) {
+      VV.set(GV, FV), VV.size > gG && VV.delete(VV.keys().next().value)
     }
 
-    function Km(kk, mk, Gk) {
-      if (kk === Um.e.Nametag) {
-        let kk = Ym(Lm, mk);
-        return void 0 === kk && (kk = hm(JSON.parse(mk), Gk, Rm), Om(Lm, mk, kk)), kk
+    function uG(VV, GV, FV) {
+      if (VV === RG.c.Nametag) {
+        let VV = JG(AG, GV);
+        return void 0 === VV && (VV = kG(JSON.parse(GV), FV, tG), EG(AG, GV, VV)), VV
       }
-      if (kk === Um.e.MultilineText) {
-        var hk;
-        const kk = JSON.parse(mk),
-          Qk = JSON.stringify(null !== (hk = kk.box) && void 0 !== hk ? hk : null),
-          ck = "number" === typeof kk.shown ? kk.shown : null;
-        let xk = Ym(im, Qk);
-        void 0 === xk && (xk = Yk(kk.box, Gk, Rm), Om(im, Qk, xk));
-        const Hk = null === ck ? null : Math.min(Math.max(0, Math.floor(ck)), xk.chars),
-          Jk = xk;
+      if (VV === RG.c.MultilineText) {
+        var iV;
+        const VV = JSON.parse(GV),
+          kV = JSON.stringify(null !== (iV = VV.box) && void 0 !== iV ? iV : null),
+          lV = "number" === typeof VV.shown ? VV.shown : null;
+        let fV = JG(TG, kV);
+        void 0 === fV && (fV = EV(VV.box, FV, tG), EG(TG, kV, fV));
+        const KV = null === lV ? null : Math.min(Math.max(0, Math.floor(lV)), fV.chars),
+          yV = fV;
         return {
-          width: Jk.width,
-          height: Jk.height,
-          draw: kk => {
-            Jk.draw(kk, Hk)
+          width: yV.width,
+          height: yV.height,
+          draw: VV => {
+            yV.draw(VV, KV)
           }
         }
       }
-      if (kk === Um.e.Board) return function(kk, mk) {
-        var Gk;
-        if (!mk.canSeePlayerWrittenText) return null;
+      if (VV === RG.c.Board) return function(VV, GV) {
+        var FV;
+        if (!GV.canSeePlayerWrittenText) return null;
         const {
-          shared: hk,
-          w: ck = 0,
-          h: xk = 0
-        } = kk, Hk = !ck;
-        let Jk;
-        if (Hk) {
-          var dk, Zk;
-          Jk = null !== (dk = null === hk || void 0 === hk || null === (Zk = hk.text) || void 0 === Zk ? void 0 : Zk.toString()) && void 0 !== dk ? dk : ""
+          shared: iV,
+          w: lV = 0,
+          h: fV = 0
+        } = VV, KV = !lV;
+        let yV;
+        if (KV) {
+          var IV, dV;
+          yV = null !== (IV = null === iV || void 0 === iV || null === (dV = iV.text) || void 0 === dV ? void 0 : dV.toString()) && void 0 !== IV ? IV : ""
         } else {
-          if ("string" !== typeof(null === hk || void 0 === hk ? void 0 : hk.text)) return null;
-          Jk = hk.text
+          if ("string" !== typeof(null === iV || void 0 === iV ? void 0 : iV.text)) return null;
+          yV = iV.text
         }
-        if ("" === Jk.trim()) return null;
-        const jk = null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.textSize) && void 0 !== Gk ? Gk : 0,
-          Mk = Qk.c[jk].ingameFontSize;
-        let nk = Mm,
-          ek = Zm;
-        Hk || (Jk = (0, Qk.n)(Jk, jk, ck, xk), nk = (0, Qk.y)(ck, xk), ek = Math.min(Zm, jm / Math.max(nk.width, nk.height)));
-        const Xk = Math.round(ek * nk.width),
-          Uk = Math.round(ek * nk.height),
-          gk = ek / Zm;
+        if ("" === yV.trim()) return null;
+        const XV = null !== (FV = null === iV || void 0 === iV ? void 0 : iV.textSize) && void 0 !== FV ? FV : 0,
+          MV = kV.e[XV].ingameFontSize;
+        let LV = XG,
+          jV = IG;
+        KV || (yV = (0, kV.r)(yV, XV, lV, fV), LV = (0, kV.w)(lV, fV), jV = Math.min(IG, dG / Math.max(LV.width, LV.height)));
+        const RV = Math.round(jV * LV.width),
+          eV = Math.round(jV * LV.height),
+          gV = jV / IG;
         return {
-          width: Xk,
-          height: Uk,
-          draw: kk => {
-            dm.fontSize = Mk * gk, dm.fontWeight = "bold", dm.font = "'Jetbrains Mono', monospace", dm.drawText(kk, Jk, 0, (-10 - 7 * jk) * gk, Xk, Uk)
+          width: RV,
+          height: eV,
+          draw: VV => {
+            yG.fontSize = MV * gV, yG.fontWeight = "bold", yG.font = "'Jetbrains Mono', monospace", yG.drawText(VV, yV, 0, (-10 - 7 * XV) * gV, RV, eV)
           }
         }
-      }(JSON.parse(mk), Rm);
-      if (kk === Um.e.Leaderboard) return function(kk, mk, Gk) {
-        var Qk;
-        const hk = (0, nm.i)(kk.opts, em),
-          ck = (0, nm.e)(hk, Gk),
-          xk = {
-            top: (0, nm.h)(hk, (0, nm.k)(kk.top)),
-            around: null !== (Qk = kk.around) && void 0 !== Qk ? Qk : null,
-            showPlayerText: mk.canSeePlayerWrittenText,
-            localPlayerDbId: mk.localPlayerDbId
+      }(JSON.parse(GV), tG);
+      if (VV === RG.c.Leaderboard) return function(VV, GV, FV) {
+        var kV;
+        const iV = (0, MG.n)(VV.opts, LG),
+          lV = (0, MG.g)(iV, FV),
+          fV = {
+            top: (0, MG.j)(iV, (0, MG.p)(VV.top)),
+            around: null !== (kV = VV.around) && void 0 !== kV ? kV : null,
+            showPlayerText: GV.canSeePlayerWrittenText,
+            localPlayerDbId: GV.localPlayerDbId
           };
         return {
-          width: ck.pixelWidth,
-          height: ck.pixelHeight,
-          draw: kk => {
+          width: lV.pixelWidth,
+          height: lV.pixelHeight,
+          draw: VV => {
             const {
-              a: mk,
-              d: Gk
-            } = kk.getTransform();
-            (0, nm.c)(kk, Math.round(ck.pixelWidth * mk), Math.round(ck.pixelHeight * Gk), ck, hk, xk)
+              a: GV,
+              d: FV
+            } = VV.getTransform();
+            (0, MG.d)(VV, Math.round(lV.pixelWidth * GV), Math.round(lV.pixelHeight * FV), lV, iV, fV)
           }
         }
-      }(JSON.parse(mk), Rm, gm);
-      throw new Error(`unknown text plane kind ${kk}`)
+      }(JSON.parse(GV), tG, eG);
+      throw new Error(`unknown text plane kind ${VV}`)
     }
 
-    function bm(kk, mk) {
-      Im < pm && (Im++, console.warn(`[bloxd-wasm-client] ${kk}`, mk))
+    function rG(VV, GV) {
+      cG < YG && (cG++, console.warn(`[bloxd-wasm-client] ${VV}`, GV))
     }
-    const tm = 2 ** Math.floor(Math.log2(gm));
+    const ZG = 2 ** Math.floor(Math.log2(eG));
 
-    function Bm(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Qk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function WG(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        kV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (kk.length < 2) return [0, 0];
-        const Jk = (0, xk.e)(mk);
-        if (!Jk) return [0, 0];
-        const dk = wm();
-        dk !== Pm && (Pm = dk, Em());
-        const [Zk] = kk, jk = om.decode(kk.subarray(1));
-        Zk !== Um.e.Board && Zk !== Um.e.Leaderboard || (Rm.boardDrawn(jk, Zk === Um.e.Leaderboard), Rm.canSeePlayerWrittenText && Rm.glyphsShown(jk));
-        const Mk = Zk === Um.e.Leaderboard && (0, ck.u)("boards") ? performance.now() : null;
-        let nk;
-        Jk.save();
+        if (VV.length < 2) return [0, 0];
+        const yV = (0, fV.b)(GV);
+        if (!yV) return [0, 0];
+        const IV = CG();
+        IV !== qG && (qG = IV, UG());
+        const [dV] = VV, XV = OG.decode(VV.subarray(1));
+        dV !== RG.c.Board && dV !== RG.c.Leaderboard || (tG.boardDrawn(XV, dV === RG.c.Leaderboard), tG.canSeePlayerWrittenText && tG.glyphsShown(XV));
+        const MV = dV === RG.c.Leaderboard && (0, lV.o)("boards") ? performance.now() : null;
+        let LV;
+        yV.save();
         try {
-          nk = Km(Zk, jk, Jk)
+          LV = uG(dV, XV, yV)
         } finally {
-          Jk.restore()
+          yV.restore()
         }
-        if (null === nk || !(nk.width > 0 && nk.height > 0)) return [0, 0];
-        const ek = Math.min(1, gm / nk.width, gm / nk.height),
-          Xk = kk => Qk ? function(kk) {
-            const mk = 2 ** Math.ceil(Math.log2(kk));
-            return Math.min(tm, mk - kk > kk - mk / 2 ? mk / 2 : mk)
-          }(kk) : Math.min(gm, Math.ceil(kk * ek)),
-          [Uk, gk] = [Xk(nk.width), Xk(nk.height)];
-        ! function(kk, mk, Gk, Qk, hk) {
-          const ck = Math.max(kk.width, Gk),
-            xk = Math.max(kk.height, Qk),
-            Hk = hk || ck * xk > Math.max(qm * Gk * Qk, Cm),
-            [Jk, dk] = Hk ? [Gk, Qk] : [ck, xk];
-          Jk === kk.width && dk === kk.height ? mk.clearRect(0, 0, Jk, dk) : (kk.width = Jk, kk.height = dk)
-        }(mk, Jk, Uk, gk, Gk), Jk.save();
+        if (null === LV || !(LV.width > 0 && LV.height > 0)) return [0, 0];
+        const jV = Math.min(1, eG / LV.width, eG / LV.height),
+          RV = VV => kV ? function(VV) {
+            const GV = 2 ** Math.ceil(Math.log2(VV));
+            return Math.min(ZG, GV - VV > VV - GV / 2 ? GV / 2 : GV)
+          }(VV) : Math.min(eG, Math.ceil(VV * jV)),
+          [eV, gV] = [RV(LV.width), RV(LV.height)];
+        ! function(VV, GV, FV, kV, iV) {
+          const lV = Math.max(VV.width, FV),
+            fV = Math.max(VV.height, kV),
+            KV = iV || lV * fV > Math.max(wG * FV * kV, oG),
+            [yV, IV] = KV ? [FV, kV] : [lV, fV];
+          yV === VV.width && IV === VV.height ? GV.clearRect(0, 0, yV, IV) : (VV.width = yV, VV.height = IV)
+        }(GV, yV, eV, gV, FV), yV.save();
         try {
-          const [kk, mk] = Qk ? [Uk / nk.width, gk / nk.height] : [ek, ek];
-          1 === kk && 1 === mk || Jk.scale(kk, mk), nk.draw(Jk)
+          const [VV, GV] = kV ? [eV / LV.width, gV / LV.height] : [jV, jV];
+          1 === VV && 1 === GV || yV.scale(VV, GV), LV.draw(yV)
         } finally {
-          Jk.restore()
+          yV.restore()
         }
-        if (null !== Mk) try {
-          (0, hk.k)(jk, Uk, gk, performance.now() - Mk)
-        } catch (Hk) {
-          bm("could not count a leaderboard raster", Hk)
+        if (null !== MV) try {
+          (0, iV.o)(XV, eV, gV, performance.now() - MV)
+        } catch (KV) {
+          rG("could not count a leaderboard raster", KV)
         }
-        return [Uk, gk]
-      } catch (Hk) {
-        bm("could not raster a text plane", Hk);
+        return [eV, gV]
+      } catch (KV) {
+        rG("could not raster a text plane", KV);
         try {
-          mk.width = 1
+          GV.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  9745: (kk, mk, Gk) => {
-    function Qk(kk) {
-      let mk = ck[kk];
-      const Gk = kk.split(" ");
-      if (Gk.splice(Gk.length - 2, 2), Gk.length > 0) {
-        const kk = Gk.join(" "),
-          Qk = hk[kk];
-        Qk && (mk = Qk)
+  9784: (VV, GV, FV) => {
+    function kV(VV) {
+      let GV = lV[VV];
+      const FV = VV.split(" ");
+      if (FV.splice(FV.length - 2, 2), FV.length > 0) {
+        const VV = FV.join(" "),
+          kV = iV[VV];
+        kV && (GV = kV)
       }
-      return mk
+      return GV
     }
-    Gk.d(mk, {
-      b: () => ck,
-      f: () => Qk
+    FV.d(GV, {
+      b: () => lV,
+      d: () => kV
     });
-    const hk = {
+    const iV = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1773,7 +1776,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      ck = {
+      lV = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1781,25 +1784,25 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41571: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => jk,
-      D: () => pk,
-      H: () => gk,
-      L: () => lk,
-      P: () => Ck,
-      c: () => hk,
-      g: () => ek,
-      h: () => xk,
-      i: () => Xk,
-      l: () => qk,
-      n: () => Mk,
-      q: () => Rk,
-      u: () => ck,
-      y: () => Zk
+  41595: (VV, GV, FV) => {
+    FV.d(GV, {
+      A: () => XV,
+      E: () => wV,
+      G: () => gV,
+      K: () => YV,
+      O: () => OV,
+      e: () => iV,
+      f: () => jV,
+      i: () => fV,
+      m: () => RV,
+      p: () => oV,
+      r: () => MV,
+      t: () => tV,
+      v: () => lV,
+      w: () => dV
     });
-    var Qk = Gk(2542);
-    const hk = [{
+    var kV = FV(2603);
+    const iV = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1816,78 +1819,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function ck(kk) {
-      return (0, Qk.o)(kk.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function lV(VV) {
+      return (0, kV.p)(VV.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function xk(kk, mk) {
+    function fV(VV, GV) {
       const {
-        numLines: Gk,
-        charsPerLine: Qk
-      } = hk[mk];
-      return Pk(kk, Gk, Qk, !1)
+        numLines: FV,
+        charsPerLine: kV
+      } = iV[GV];
+      return qV(VV, FV, kV, !1)
     }
-    const Hk = 7 / 8,
-      Jk = .25,
-      dk = 8;
+    const KV = 7 / 8,
+      yV = .25,
+      IV = 8;
 
-    function Zk(kk, mk) {
+    function dV(VV, GV) {
       return {
-        width: Math.min(kk, dk) - 2 * Jk,
-        height: Math.min(mk, dk) - 2 * Jk
+        width: Math.min(VV, IV) - 2 * yV,
+        height: Math.min(GV, IV) - 2 * yV
       }
     }
 
-    function jk(kk, mk, Gk) {
-      const Qk = Zk(kk, mk),
+    function XV(VV, GV, FV) {
+      const kV = dV(VV, GV),
         {
-          numLines: ck,
-          charsPerLine: xk
-        } = hk[Gk];
+          numLines: lV,
+          charsPerLine: fV
+        } = iV[FV];
       return {
-        numLines: Math.max(1, Math.floor(ck / Hk * Qk.height)),
-        charsPerLine: Math.max(1, Math.floor(xk * Qk.width))
+        numLines: Math.max(1, Math.floor(lV / KV * kV.height)),
+        charsPerLine: Math.max(1, Math.floor(fV * kV.width))
       }
     }
 
-    function Mk(kk, mk, Gk, Qk) {
+    function MV(VV, GV, FV, kV) {
       const {
-        numLines: hk,
-        charsPerLine: ck
-      } = jk(Gk, Qk, mk);
-      return Pk(kk, hk, ck, !1)
+        numLines: iV,
+        charsPerLine: lV
+      } = XV(FV, kV, GV);
+      return qV(VV, iV, lV, !1)
     }
-    const nk = Math.max(...hk.map(((kk, mk) => {
+    const LV = Math.max(...iV.map(((VV, GV) => {
         const {
-          numLines: Gk,
-          charsPerLine: Qk
-        } = jk(dk, dk, mk);
-        return Gk * (3 * Qk + 1)
+          numLines: FV,
+          charsPerLine: kV
+        } = XV(IV, IV, GV);
+        return FV * (3 * kV + 1)
       }))),
-      ek = (Math.max(17e3, nk + 1e3), 32e3);
+      jV = (Math.max(17e3, LV + 1e3), 32e3);
 
-    function Xk(kk) {
-      return kk.slice(0, ek)
+    function RV(VV) {
+      return VV.slice(0, jV)
     }
-    const Uk = 512e3,
-      gk = 64,
-      lk = Uk;
+    const eV = 512e3,
+      gV = 64,
+      YV = eV;
 
-    function pk(kk) {
-      const mk = Math.max(0, lk - kk);
-      return Math.min(Uk, mk)
+    function wV(VV) {
+      const GV = Math.max(0, YV - VV);
+      return Math.min(eV, GV)
     }
 
-    function qk(kk, mk) {
-      return kk.slice(0, pk(mk))
+    function oV(VV, GV) {
+      return VV.slice(0, wV(GV))
     }
-    const Ck = {
+    const OV = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      jj: {
+      Hf: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1899,65 +1902,65 @@ export const modules = {
       }
     };
 
-    function Rk(kk, mk) {
+    function tV(VV, GV) {
       const {
-        numLines: Gk,
-        charsPerLine: Qk
-      } = Ck[mk];
-      return Pk(kk, Gk, Qk, !1)
+        numLines: FV,
+        charsPerLine: kV
+      } = OV[GV];
+      return qV(VV, FV, kV, !1)
     }
 
-    function Pk(kk, mk, Gk, Qk, hk) {
-      (hk || Qk) && (kk = kk.slice(0, null !== hk && void 0 !== hk ? hk : mk * Gk));
-      const ck = kk.split("\n");
-      if (ck.length > mk && ck.splice(mk, ck.length - mk), !Qk)
-        for (let xk = 0; xk < ck.length; xk++) {
-          const kk = ck[xk];
-          kk.length > Gk && (ck[xk] = kk.substring(0, Gk), ck.length < mk && ck.splice(xk + 1, 0, kk.substring(Gk)))
+    function qV(VV, GV, FV, kV, iV) {
+      (iV || kV) && (VV = VV.slice(0, null !== iV && void 0 !== iV ? iV : GV * FV));
+      const lV = VV.split("\n");
+      if (lV.length > GV && lV.splice(GV, lV.length - GV), !kV)
+        for (let fV = 0; fV < lV.length; fV++) {
+          const VV = lV[fV];
+          VV.length > FV && (lV[fV] = VV.substring(0, FV), lV.length < GV && lV.splice(fV + 1, 0, VV.substring(FV)))
         }
-      return ck.join("\n")
+      return lV.join("\n")
     }
   },
-  41512: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      d: () => Xk,
-      f: () => ek,
-      g: () => jk
+  41541: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV,
+      c: () => RV,
+      e: () => jV,
+      h: () => XV
     });
-    var Qk = Gk(39283);
-    const hk = !1,
-      ck = 12e3,
-      xk = 101,
-      Hk = Qk.b,
-      Jk = (() => {
-        const kk = (ck / 1e3) ** (1 / (xk - 2)),
-          mk = 1e3 / Hk,
-          Gk = [0, 0];
-        for (let Qk = 2; Qk <= xk; Qk++) Gk.push(Gk[Qk - 1] + Math.round(mk * kk ** (Qk - 2)) * Hk);
-        return Gk
+    var kV = FV(39427);
+    const iV = !1,
+      lV = 12e3,
+      fV = 101,
+      KV = kV.d,
+      yV = (() => {
+        const VV = (lV / 1e3) ** (1 / (fV - 2)),
+          GV = 1e3 / KV,
+          FV = [0, 0];
+        for (let kV = 2; kV <= fV; kV++) FV.push(FV[kV - 1] + Math.round(GV * VV ** (kV - 2)) * KV);
+        return FV
       })();
 
-    function dk(kk) {
-      return kk < xk ? Jk[kk + 1] - Jk[kk] : ck
+    function IV(VV) {
+      return VV < fV ? yV[VV + 1] - yV[VV] : lV
     }
 
-    function Zk(kk) {
-      return kk <= xk ? Jk[Math.max(kk, 1)] : Jk[xk] + (kk - xk) * ck
+    function dV(VV) {
+      return VV <= fV ? yV[Math.max(VV, 1)] : yV[fV] + (VV - fV) * lV
     }
 
-    function jk(kk) {
-      let mk;
-      if (kk >= Jk[xk]) mk = xk + Math.floor((kk - Jk[xk]) / ck);
+    function XV(VV) {
+      let GV;
+      if (VV >= yV[fV]) GV = fV + Math.floor((VV - yV[fV]) / lV);
       else
-        for (mk = 1; Jk[mk + 1] <= kk;) mk++;
+        for (GV = 1; yV[GV + 1] <= VV;) GV++;
       return {
-        level: mk,
-        xpIntoLevel: kk - Zk(mk),
-        xpForNextLevel: dk(mk)
+        level: GV,
+        xpIntoLevel: VV - dV(GV),
+        xpForNextLevel: IV(GV)
       }
     }
-    const Mk = [
+    const MV = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -1967,7 +1970,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      nk = {
+      LV = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -1978,43 +1981,43 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function ek(kk) {
-      return nk[function(kk) {
-        var mk;
-        return (null !== (mk = Mk.findLast((mk => {
-          let [, Gk] = mk;
-          return kk >= Gk
-        }))) && void 0 !== mk ? mk : Mk[0])[0]
-      }(kk)]
+    function jV(VV) {
+      return LV[function(VV) {
+        var GV;
+        return (null !== (GV = MV.findLast((GV => {
+          let [, FV] = GV;
+          return VV >= FV
+        }))) && void 0 !== GV ? GV : MV[0])[0]
+      }(VV)]
     }
-    const Xk = "trophy"
+    const RV = "trophy"
   },
-  9740: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk,
-      e: () => hk
+  9778: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV,
+      f: () => iV
     });
-    const Qk = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      hk = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const kV = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      iV = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   },
-  39283: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Qk
+  39427: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => kV
     });
-    const Qk = 10
+    const kV = 10
   },
-  7827: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  7916: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
     });
-    const Qk = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const kV = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  41605: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  41617: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  41611: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  41624: (VV, GV, FV) => {
+    VV.exports = FV.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

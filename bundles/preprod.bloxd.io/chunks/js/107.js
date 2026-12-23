@@ -1,17 +1,17 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  13056: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Zk,
-      f: () => dk,
-      j: () => ek,
-      l: () => jk
+  13087: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => dV,
+      g: () => IV,
+      j: () => jV,
+      l: () => XV
     });
-    var Qk = Gk(6873),
-      hk = Gk(13012),
-      ck = Gk(4408);
-    const xk = [{
+    var kV = FV(6933),
+      iV = FV(13043),
+      lV = FV(4455);
+    const fV = [{
         id: "shop",
         key: ".TouchInventoryKey.ShopKey",
         x: "--touch-shop-onscreen-x",
@@ -24,1142 +24,1142 @@ export const modules = {
         y: "--touch-bag-onscreen-y",
         on: null
       }],
-      Hk = ".HotBarContainer.Touch .TouchInventoryKeys";
+      KV = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function Jk(kk) {
-      return xk.find((mk => kk.matches(mk.key)))
+    function yV(VV) {
+      return fV.find((GV => VV.matches(GV.key)))
     }
 
-    function dk(kk) {
-      var mk, Gk;
-      return null !== (mk = null === (Gk = Jk(kk)) || void 0 === Gk ? void 0 : Gk.id) && void 0 !== mk ? mk : null
+    function IV(VV) {
+      var GV, FV;
+      return null !== (GV = null === (FV = yV(VV)) || void 0 === FV ? void 0 : FV.id) && void 0 !== GV ? GV : null
     }
 
-    function Zk(kk) {
-      const mk = kk.getBoundingClientRect(),
-        Gk = function(kk) {
-          var mk;
-          const Gk = Jk(kk),
-            Qk = null === (mk = kk.parentElement) || void 0 === mk ? void 0 : mk.style;
-          return Gk && Qk ? {
-            x: parseFloat(Qk.getPropertyValue(Gk.x)) || 0,
-            y: parseFloat(Qk.getPropertyValue(Gk.y)) || 0
+    function dV(VV) {
+      const GV = VV.getBoundingClientRect(),
+        FV = function(VV) {
+          var GV;
+          const FV = yV(VV),
+            kV = null === (GV = VV.parentElement) || void 0 === GV ? void 0 : GV.style;
+          return FV && kV ? {
+            x: parseFloat(kV.getPropertyValue(FV.x)) || 0,
+            y: parseFloat(kV.getPropertyValue(FV.y)) || 0
           } : {
             x: 0,
             y: 0
           }
-        }(kk);
+        }(VV);
       return {
-        left: mk.left - Gk.x,
-        top: mk.top - Gk.y,
-        right: mk.right - Gk.x,
-        bottom: mk.bottom - Gk.y,
-        width: mk.width,
-        height: mk.height,
-        move: Gk
+        left: GV.left - FV.x,
+        top: GV.top - FV.y,
+        right: GV.right - FV.x,
+        bottom: GV.bottom - FV.y,
+        width: GV.width,
+        height: GV.height,
+        move: FV
       }
     }
 
-    function jk(kk, mk) {
-      return kk.classList.contains((0, ck.x)(mk))
+    function XV(VV, GV) {
+      return VV.classList.contains((0, lV.L)(GV))
     }
 
-    function Mk(kk, mk) {
-      return ["hotbar", "inventory", mk].some((mk => kk.classList.contains((0, ck.x)(mk)) || "" !== kk.style.getPropertyValue((0, ck.B)(mk))))
+    function MV(VV, GV) {
+      return ["hotbar", "inventory", GV].some((GV => VV.classList.contains((0, lV.L)(GV)) || "" !== VV.style.getPropertyValue((0, lV.O)(GV))))
     }
 
-    function nk(kk) {
-      return Math.abs(kk) < 1 ? 0 : Math.round(kk)
+    function LV(VV) {
+      return Math.abs(VV) < 1 ? 0 : Math.round(VV)
     }
 
-    function ek(kk) {
-      var mk, Gk;
-      let ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(kk) {
-        var mk;
-        const Gk = kk.defaultView;
-        if (!Gk || !kk.body) return null;
-        let Qk = Xk.get(kk);
-        null !== (mk = Qk) && void 0 !== mk && mk.isConnected || (Qk = kk.createElement("div"), Qk.setAttribute("aria-hidden", "true"), Qk.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", kk.body.appendChild(Qk), Xk.set(kk, Qk));
-        const hk = Qk.getBoundingClientRect();
-        if (hk.width <= 0 || hk.height <= 0) return null;
+    function jV(VV) {
+      var GV, FV;
+      let lV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(VV) {
+        var GV;
+        const FV = VV.defaultView;
+        if (!FV || !VV.body) return null;
+        let kV = RV.get(VV);
+        null !== (GV = kV) && void 0 !== GV && GV.isConnected || (kV = VV.createElement("div"), kV.setAttribute("aria-hidden", "true"), kV.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", VV.body.appendChild(kV), RV.set(VV, kV));
+        const iV = kV.getBoundingClientRect();
+        if (iV.width <= 0 || iV.height <= 0) return null;
         return {
-          top: hk.top,
-          right: Gk.innerWidth - hk.right,
-          bottom: Gk.innerHeight - hk.bottom,
-          left: hk.left
+          top: iV.top,
+          right: FV.innerWidth - iV.right,
+          bottom: FV.innerHeight - iV.bottom,
+          left: iV.left
         }
-      }(kk);
-      const Jk = kk.querySelector(Hk),
-        dk = kk.defaultView;
-      if (!Jk || !dk || null === ck || Jk.classList.contains("InventoryOpen") || Jk.closest(".TouchInventoryOpen") || Jk.querySelector("[data-pressing]")) return;
-      const ek = Qk.e.heldHudSize(),
-        Uk = (0, hk.H)(null !== (mk = null === ek || void 0 === ek ? void 0 : ek.width) && void 0 !== mk ? mk : dk.innerWidth, null !== (Gk = null === ek || void 0 === ek ? void 0 : ek.height) && void 0 !== Gk ? Gk : dk.innerHeight, ck),
-        gk = xk.map((mk => {
-          var Gk;
-          const Qk = Jk.querySelector(mk.key),
-            hk = Qk ? Zk(Qk) : null;
+      }(VV);
+      const yV = VV.querySelector(KV),
+        IV = VV.defaultView;
+      if (!yV || !IV || null === lV || yV.classList.contains("InventoryOpen") || yV.closest(".TouchInventoryOpen") || yV.querySelector("[data-pressing]")) return;
+      const jV = kV.b.heldHudSize(),
+        eV = (0, iV.J)(null !== (GV = null === jV || void 0 === jV ? void 0 : jV.width) && void 0 !== GV ? GV : IV.innerWidth, null !== (FV = null === jV || void 0 === jV ? void 0 : jV.height) && void 0 !== FV ? FV : IV.innerHeight, lV),
+        gV = fV.map((GV => {
+          var FV;
+          const kV = yV.querySelector(GV.key),
+            iV = kV ? dV(kV) : null;
           return {
-            vars: mk,
-            was: null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.move) && void 0 !== Gk ? Gk : {
+            vars: GV,
+            was: null !== (FV = null === iV || void 0 === iV ? void 0 : iV.move) && void 0 !== FV ? FV : {
               x: 0,
               y: 0
             },
-            box: hk && hk.width > 0 && hk.height > 0 ? hk : null,
-            placed: Mk(kk.documentElement, mk.id),
-            ownMove: jk(kk.documentElement, mk.id)
+            box: iV && iV.width > 0 && iV.height > 0 ? iV : null,
+            placed: MV(VV.documentElement, GV.id),
+            ownMove: XV(VV.documentElement, GV.id)
           }
         })),
-        [lk, pk] = gk,
-        qk = lk.box && pk.box && !lk.ownMove && !pk.ownMove && (lk.placed || pk.placed) && lk.box.left < pk.box.right && pk.box.left < lk.box.right ? (0, hk.N)([lk.box, pk.box]) : null;
+        [YV, wV] = gV,
+        oV = YV.box && wV.box && !YV.ownMove && !wV.ownMove && (YV.placed || wV.placed) && YV.box.left < wV.box.right && wV.box.left < YV.box.right ? (0, iV.N)([YV.box, wV.box]) : null;
       for (const {
-          vars: Qk,
-          was: xk,
-          box: Hk,
-          placed: Zk
+          vars: kV,
+          was: fV,
+          box: KV,
+          placed: dV
         }
-        of gk) {
-        let kk = {
+        of gV) {
+        let VV = {
           x: 0,
           y: 0
         };
-        if (Zk && !Hk) continue;
-        const mk = null !== qk && void 0 !== qk ? qk : Zk ? Hk : null;
-        if (mk) {
-          const Gk = (0, hk.L)(mk, Uk);
-          kk = {
-            x: nk(Gk.x),
-            y: nk(Gk.y)
+        if (dV && !KV) continue;
+        const GV = null !== oV && void 0 !== oV ? oV : dV ? KV : null;
+        if (GV) {
+          const FV = (0, iV.L)(GV, eV);
+          VV = {
+            x: LV(FV.x),
+            y: LV(FV.y)
           }
         }
-        kk.x === xk.x && kk.y === xk.y || (0 === kk.x && 0 === kk.y ? (Jk.style.removeProperty(Qk.x), Jk.style.removeProperty(Qk.y), Qk.on && Jk.style.removeProperty(Qk.on)) : (Jk.style.setProperty(Qk.x, `${kk.x}px`), Jk.style.setProperty(Qk.y, `${kk.y}px`), Qk.on && Jk.style.setProperty(Qk.on, "1")))
+        VV.x === fV.x && VV.y === fV.y || (0 === VV.x && 0 === VV.y ? (yV.style.removeProperty(kV.x), yV.style.removeProperty(kV.y), kV.on && yV.style.removeProperty(kV.on)) : (yV.style.setProperty(kV.x, `${VV.x}px`), yV.style.setProperty(kV.y, `${VV.y}px`), kV.on && yV.style.setProperty(kV.on, "1")))
       }
     }
-    const Xk = new WeakMap
+    const RV = new WeakMap
   },
-  13044: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => nk,
-      B: () => dk,
-      F: () => ek,
-      I: () => Pk,
-      J: () => Lk,
-      M: () => Zk,
-      b: () => hk,
-      f: () => ck,
-      h: () => Uk,
-      i: () => Hk,
-      l: () => xk,
-      p: () => qk,
-      q: () => jk,
-      r: () => Rk,
-      v: () => Jk,
-      y: () => pk,
-      z: () => Xk
+  13071: (VV, GV, FV) => {
+    FV.d(GV, {
+      D: () => IV,
+      G: () => jV,
+      H: () => qV,
+      I: () => AV,
+      L: () => dV,
+      b: () => iV,
+      d: () => lV,
+      f: () => eV,
+      h: () => KV,
+      l: () => fV,
+      n: () => oV,
+      p: () => XV,
+      q: () => tV,
+      t: () => yV,
+      u: () => wV,
+      v: () => RV,
+      z: () => LV
     });
-    var Qk = Gk(13048);
-    const hk = 6,
-      ck = 4,
-      xk = ["HudMove-inventory", "HudLocked-inventory"],
-      Hk = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
+    var kV = FV(13078);
+    const iV = 6,
+      lV = 4,
+      fV = ["HudMove-inventory", "HudLocked-inventory"],
+      KV = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
 
-    function Jk(kk) {
-      return kk.contains("TouchHotbar") && !kk.contains("TouchHotbarKeysAbove") && !xk.some((mk => kk.contains(mk)))
+    function yV(VV) {
+      return VV.contains("TouchHotbar") && !VV.contains("TouchHotbarKeysAbove") && !fV.some((GV => VV.contains(GV)))
     }
 
-    function dk(kk) {
+    function IV(VV) {
       let {
-        left: mk,
-        right: Gk,
-        height: Qk,
-        rowTop: xk,
-        besideBottom: Hk,
-        obstacles: Jk
-      } = kk;
-      const dk = Jk.filter((kk => kk.left < Gk + hk && kk.right > mk - hk));
-      let Zk = Hk;
-      for (let hk = 0; hk <= dk.length; hk++) {
-        const kk = dk.filter((kk => kk.top < Zk + ck && kk.bottom > Zk - Qk - ck));
-        if (0 === kk.length) break;
-        Zk = Math.min(...kk.map((kk => kk.top))) - ck
+        left: GV,
+        right: FV,
+        height: kV,
+        rowTop: fV,
+        besideBottom: KV,
+        obstacles: yV
+      } = VV;
+      const IV = yV.filter((VV => VV.left < FV + iV && VV.right > GV - iV));
+      let dV = KV;
+      for (let iV = 0; iV <= IV.length; iV++) {
+        const VV = IV.filter((VV => VV.top < dV + lV && VV.bottom > dV - kV - lV));
+        if (0 === VV.length) break;
+        dV = Math.min(...VV.map((VV => VV.top))) - lV
       }
-      return Zk === Hk ? null : Math.ceil(xk - Zk)
+      return dV === KV ? null : Math.ceil(fV - dV)
     }
 
-    function Zk(kk) {
+    function dV(VV) {
       let {
-        start: mk,
-        end: Gk,
-        width: Qk,
-        zoneRight: ck
-      } = kk;
-      const xk = Math.max(0, Math.floor(Gk - mk - Qk));
-      return null === ck ? 0 : Math.min(xk, Math.max(0, Math.ceil(ck + hk - mk)))
+        start: GV,
+        end: FV,
+        width: kV,
+        zoneRight: lV
+      } = VV;
+      const fV = Math.max(0, Math.floor(FV - GV - kV));
+      return null === lV ? 0 : Math.min(fV, Math.max(0, Math.ceil(lV + iV - GV)))
     }
 
-    function jk(kk) {
-      var mk;
-      const Gk = kk.querySelector(".JoystickZone"),
-        Qk = null === Gk || void 0 === Gk ? void 0 : Gk.getBoundingClientRect();
-      if (!Gk || !Qk || 0 === Qk.width) return null;
-      const hk = null === (mk = Gk.parentElement) || void 0 === mk ? void 0 : mk.getBoundingClientRect();
-      return hk && hk.width > 0 ? Math.min(Qk.right, hk.left + hk.width * Mk) : Qk.right
+    function XV(VV) {
+      var GV;
+      const FV = VV.querySelector(".JoystickZone"),
+        kV = null === FV || void 0 === FV ? void 0 : FV.getBoundingClientRect();
+      if (!FV || !kV || 0 === kV.width) return null;
+      const iV = null === (GV = FV.parentElement) || void 0 === GV ? void 0 : GV.getBoundingClientRect();
+      return iV && iV.width > 0 ? Math.min(kV.right, iV.left + iV.width * MV) : kV.right
     }
-    const Mk = .35;
+    const MV = .35;
 
-    function nk(kk) {
-      return Array.from(kk.children).filter((kk => !kk.classList.contains("HotBarRow")))
+    function LV(VV) {
+      return Array.from(VV.children).filter((VV => !VV.classList.contains("HotBarRow")))
     }
 
-    function ek(kk, mk, Gk, Qk) {
-      let hk = kk;
-      for (let ck = 0; ck < mk.length; ck++) {
-        const kk = Gk(hk),
-          ck = mk.filter((mk => mk.left < kk.right && mk.right > kk.left && mk.top < kk.bottom && mk.bottom > kk.top));
-        if (0 === ck.length) break;
-        hk = Qk(Math.min(...ck.map((kk => kk.top))))
+    function jV(VV, GV, FV, kV) {
+      let iV = VV;
+      for (let lV = 0; lV < GV.length; lV++) {
+        const VV = FV(iV),
+          lV = GV.filter((GV => GV.left < VV.right && GV.right > VV.left && GV.top < VV.bottom && GV.bottom > VV.top));
+        if (0 === lV.length) break;
+        iV = kV(Math.min(...lV.map((VV => VV.top))))
       }
-      return hk
+      return iV
     }
 
-    function Xk(kk) {
-      return function(kk) {
-        const mk = [],
-          Gk = (kk, Qk) => {
-            const hk = kk.getBoundingClientRect();
-            if (hk.width > 0 && hk.height > 0) mk.push(kk);
-            else if (Qk < 2)
-              for (const mk of Array.from(kk.children)) Gk(mk, Qk + 1)
+    function RV(VV) {
+      return function(VV) {
+        const GV = [],
+          FV = (VV, kV) => {
+            const iV = VV.getBoundingClientRect();
+            if (iV.width > 0 && iV.height > 0) GV.push(VV);
+            else if (kV < 2)
+              for (const GV of Array.from(VV.children)) FV(GV, kV + 1)
           };
-        for (const Qk of kk) Gk(Qk, 0);
-        return mk
-      }(nk(kk).flatMap((kk => kk.classList.contains("AuraBarWrapper") ? [] : kk.classList.contains("BottomScreenStatBarList") ? Array.from(kk.children) : [kk]))).filter((kk => !kk.matches(Uk)))
+        for (const kV of VV) FV(kV, 0);
+        return GV
+      }(LV(VV).flatMap((VV => VV.classList.contains("AuraBarWrapper") ? [] : VV.classList.contains("BottomScreenStatBarList") ? Array.from(VV.children) : [VV]))).filter((VV => !VV.matches(eV)))
     }
-    const Uk = "[data-over-keys]",
-      gk = 8;
+    const eV = "[data-over-keys]",
+      gV = 8;
 
-    function lk(kk, mk, Gk) {
-      const Qk = (kk.top + kk.bottom) / 2;
-      let hk = kk.bottom;
-      for (let xk = 0; xk <= mk.length; xk++) {
-        const Gk = hk - (kk.bottom - kk.top),
-          ck = mk.filter((mk => mk.left < kk.right && mk.right > kk.left && mk.top < hk + gk && mk.bottom > Gk));
-        if (0 === ck.length) break;
-        const xk = ck.reduce(((kk, mk) => mk.top < kk.top ? mk : kk));
-        if (xk.top < Qk && xk.bottom < kk.bottom) return 0;
-        hk = xk.top - gk
+    function YV(VV, GV, FV) {
+      const kV = (VV.top + VV.bottom) / 2;
+      let iV = VV.bottom;
+      for (let fV = 0; fV <= GV.length; fV++) {
+        const FV = iV - (VV.bottom - VV.top),
+          lV = GV.filter((GV => GV.left < VV.right && GV.right > VV.left && GV.top < iV + gV && GV.bottom > FV));
+        if (0 === lV.length) break;
+        const fV = lV.reduce(((VV, GV) => GV.top < VV.top ? GV : VV));
+        if (fV.top < kV && fV.bottom < VV.bottom) return 0;
+        iV = fV.top - gV
       }
-      const ck = Math.ceil(kk.bottom - hk);
-      return kk.top - ck < Gk ? 0 : ck
+      const lV = Math.ceil(VV.bottom - iV);
+      return VV.top - lV < FV ? 0 : lV
     }
 
-    function pk(kk) {
-      const mk = kk.querySelector(".BottomMiddleElements"),
-        Gk = mk ? Array.from(mk.querySelectorAll(Uk)) : [];
-      if (0 === Gk.length || kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const hk = Array.from(kk.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(Qk.g).filter((kk => null !== kk));
-      for (const Qk of Gk) {
-        const kk = Qk.getBoundingClientRect(),
-          mk = parseFloat(Qk.style.getPropertyValue("--over-keys-lift")) || 0,
-          Gk = kk.width > 0 ? lk({
-            left: kk.left,
-            top: kk.top + mk,
-            right: kk.right,
-            bottom: kk.bottom + mk
-          }, hk, 0) : 0;
-        Gk !== mk && (0 === Gk ? Qk.style.removeProperty("--over-keys-lift") : Qk.style.setProperty("--over-keys-lift", `${Gk}px`))
+    function wV(VV) {
+      const GV = VV.querySelector(".BottomMiddleElements"),
+        FV = GV ? Array.from(GV.querySelectorAll(eV)) : [];
+      if (0 === FV.length || VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const iV = Array.from(VV.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(kV.f).filter((VV => null !== VV));
+      for (const kV of FV) {
+        const VV = kV.getBoundingClientRect(),
+          GV = parseFloat(kV.style.getPropertyValue("--over-keys-lift")) || 0,
+          FV = VV.width > 0 ? YV({
+            left: VV.left,
+            top: VV.top + GV,
+            right: VV.right,
+            bottom: VV.bottom + GV
+          }, iV, 0) : 0;
+        FV !== GV && (0 === FV ? kV.style.removeProperty("--over-keys-lift") : kV.style.setProperty("--over-keys-lift", `${FV}px`))
       }
     }
 
-    function qk(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = kk.querySelector(":scope > .AuraBarWrapper")) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect();
-      return (Qk && Qk.height > 0 ? Qk.top : mk) - ck
+    function oV(VV, GV) {
+      var FV;
+      const kV = null === (FV = VV.querySelector(":scope > .AuraBarWrapper")) || void 0 === FV ? void 0 : FV.getBoundingClientRect();
+      return (kV && kV.height > 0 ? kV.top : GV) - lV
     }
-    const Ck = ".BottomScreenMessage, [data-passing-over-row]";
+    const OV = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function Rk(kk, mk, Gk, Qk, hk) {
-      const ck = kk => kk.map((kk => kk.getBoundingClientRect())),
-        xk = dk({
-          ...Gk,
-          obstacles: ck(Gk.obstacles.filter((kk => !kk.matches(Ck))))
+    function tV(VV, GV, FV, kV, iV) {
+      const lV = VV => VV.map((VV => VV.getBoundingClientRect())),
+        fV = IV({
+          ...FV,
+          obstacles: lV(FV.obstacles.filter((VV => !VV.matches(OV))))
         }),
-        Hk = mk.ownerDocument.defaultView,
-        Jk = `${null===Hk||void 0===Hk?void 0:Hk.innerWidth}x${null===Hk||void 0===Hk?void 0:Hk.innerHeight}:${Qk}:${Math.round(Gk.rowTop)}`,
-        Zk = kk.get(mk),
-        jk = (null === Zk || void 0 === Zk ? void 0 : Zk.at) === Jk ? (Mk = Zk.rise, nk = xk, null === Mk ? nk : null === nk ? Mk : Math.max(Mk, nk)) : xk;
-      var Mk, nk;
-      const ek = dk({
-        ...Gk,
-        besideBottom: null === jk ? Gk.besideBottom : Gk.rowTop - jk,
-        obstacles: ck(Gk.obstacles)
+        KV = GV.ownerDocument.defaultView,
+        yV = `${null===KV||void 0===KV?void 0:KV.innerWidth}x${null===KV||void 0===KV?void 0:KV.innerHeight}:${kV}:${Math.round(FV.rowTop)}`,
+        dV = VV.get(GV),
+        XV = (null === dV || void 0 === dV ? void 0 : dV.at) === yV ? (MV = dV.rise, LV = fV, null === MV ? LV : null === LV ? MV : Math.max(MV, LV)) : fV;
+      var MV, LV;
+      const jV = IV({
+        ...FV,
+        besideBottom: null === XV ? FV.besideBottom : FV.rowTop - XV,
+        obstacles: lV(FV.obstacles)
       });
-      return hk && kk.set(mk, {
-        at: Jk,
-        rise: jk
-      }), null !== ek && void 0 !== ek ? ek : jk
+      return iV && VV.set(GV, {
+        at: yV,
+        rise: XV
+      }), null !== jV && void 0 !== jV ? jV : XV
     }
 
-    function Pk(kk, mk, Gk, Qk) {
-      var hk;
-      return (null === mk || void 0 === mk ? void 0 : mk.shift) !== Gk.shift && kk.style.setProperty(Qk.shift, `${Gk.shift}px`), (null === mk || void 0 === mk ? void 0 : mk.rise) !== Gk.rise && Lk(kk, Qk.riseClass, Qk.rise, Gk.rise), (null !== (hk = null === mk || void 0 === mk ? void 0 : mk.shift) && void 0 !== hk ? hk : 0) !== Gk.shift
+    function qV(VV, GV, FV, kV) {
+      var iV;
+      return (null === GV || void 0 === GV ? void 0 : GV.shift) !== FV.shift && VV.style.setProperty(kV.shift, `${FV.shift}px`), (null === GV || void 0 === GV ? void 0 : GV.rise) !== FV.rise && AV(VV, kV.riseClass, kV.rise, FV.rise), (null !== (iV = null === GV || void 0 === GV ? void 0 : GV.shift) && void 0 !== iV ? iV : 0) !== FV.shift
     }
 
-    function Lk(kk, mk, Gk, Qk) {
-      kk.classList.toggle(mk, null !== Qk), null === Qk ? kk.style.removeProperty(Gk) : kk.style.setProperty(Gk, `${Qk}px`)
+    function AV(VV, GV, FV, kV) {
+      VV.classList.toggle(GV, null !== kV), null === kV ? VV.style.removeProperty(FV) : VV.style.setProperty(FV, `${kV}px`)
     }
   },
-  13041: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => jk
+  13062: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => XV
     });
-    var Qk = Gk(13044),
-      hk = Gk(4408),
-      ck = Gk(1347),
-      xk = Gk(13056);
-    const Hk = new WeakMap,
-      Jk = new WeakMap,
-      dk = new WeakMap,
-      Zk = 1.9;
+    var kV = FV(13071),
+      iV = FV(4455),
+      lV = FV(1463),
+      fV = FV(13087);
+    const KV = new WeakMap,
+      yV = new WeakMap,
+      IV = new WeakMap,
+      dV = 1.9;
 
-    function jk(kk) {
-      Mk(kk) && Mk(kk)
+    function XV(VV) {
+      MV(VV) && MV(VV)
     }
 
-    function Mk(kk) {
-      var mk, Gk, jk;
-      const Mk = kk.documentElement,
-        nk = Mk.classList;
-      if (!nk.contains("TouchHotbar") || !nk.contains("TouchHotbarKeysAbove") || Qk.l.some((kk => nk.contains(kk))) || !1 !== (null === (mk = kk.defaultView) || void 0 === mk || null === (Gk = mk.matchMedia) || void 0 === Gk ? void 0 : Gk.call(mk, ck.f).matches)) return !1;
-      const ek = kk.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        Xk = null === ek || void 0 === ek ? void 0 : ek.closest(".BottomMiddleElements"),
-        Uk = null === ek || void 0 === ek ? void 0 : ek.parentElement,
-        gk = null === Uk || void 0 === Uk ? void 0 : Uk.querySelector(".HotBarGameItemsContainer");
-      if (!ek || !Xk || !Uk || !gk || Xk.classList.contains("TouchInventoryOpen") || ek.querySelector("[data-pressing]")) return !1;
-      const lk = function(kk, mk) {
-          const Gk = kk.getBoundingClientRect();
-          if (0 === Gk.width) return null;
-          const Qk = [Gk, ...Array.from(kk.children).filter((kk => {
-            const Gk = (0, xk.f)(kk);
-            return null !== Gk && !(0, xk.l)(mk, Gk)
-          })).map((kk => (0, xk.c)(kk))).filter((kk => kk.width > 0))];
+    function MV(VV) {
+      var GV, FV, XV;
+      const MV = VV.documentElement,
+        LV = MV.classList;
+      if (!LV.contains("TouchHotbar") || !LV.contains("TouchHotbarKeysAbove") || kV.l.some((VV => LV.contains(VV))) || !1 !== (null === (GV = VV.defaultView) || void 0 === GV || null === (FV = GV.matchMedia) || void 0 === FV ? void 0 : FV.call(GV, lV.g).matches)) return !1;
+      const jV = VV.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        RV = null === jV || void 0 === jV ? void 0 : jV.closest(".BottomMiddleElements"),
+        eV = null === jV || void 0 === jV ? void 0 : jV.parentElement,
+        gV = null === eV || void 0 === eV ? void 0 : eV.querySelector(".HotBarGameItemsContainer");
+      if (!jV || !RV || !eV || !gV || RV.classList.contains("TouchInventoryOpen") || jV.querySelector("[data-pressing]")) return !1;
+      const YV = function(VV, GV) {
+          const FV = VV.getBoundingClientRect();
+          if (0 === FV.width) return null;
+          const kV = [FV, ...Array.from(VV.children).filter((VV => {
+            const FV = (0, fV.g)(VV);
+            return null !== FV && !(0, fV.l)(GV, FV)
+          })).map((VV => (0, fV.c)(VV))).filter((VV => VV.width > 0))];
           return {
-            left: Math.min(...Qk.map((kk => kk.left))),
-            top: Math.min(...Qk.map((kk => kk.top))),
-            right: Math.max(...Qk.map((kk => kk.right))),
-            bottom: Math.max(...Qk.map((kk => kk.bottom)))
+            left: Math.min(...kV.map((VV => VV.left))),
+            top: Math.min(...kV.map((VV => VV.top))),
+            right: Math.max(...kV.map((VV => VV.right))),
+            bottom: Math.max(...kV.map((VV => VV.bottom)))
           }
-        }(ek, Mk),
-        pk = Jk.get(Xk),
-        qk = {
+        }(jV, MV),
+        wV = yV.get(RV),
+        oV = {
           shift: 0,
           rise: null
         };
-      let Ck = 0;
-      if (lk) {
-        var Rk;
-        const mk = gk.getBoundingClientRect(),
-          Gk = lk.right - lk.left,
-          ck = lk.bottom - lk.top;
-        qk.shift = (0, Qk.M)({
-          start: mk.left,
-          end: mk.right,
-          width: Gk,
-          zoneRight: (0, Qk.q)(kk)
+      let OV = 0;
+      if (YV) {
+        var tV;
+        const GV = gV.getBoundingClientRect(),
+          FV = YV.right - YV.left,
+          lV = YV.bottom - YV.top;
+        oV.shift = (0, kV.L)({
+          start: GV.left,
+          end: GV.right,
+          width: FV,
+          zoneRight: (0, kV.p)(VV)
         });
-        const Jk = Uk.getBoundingClientRect().top,
-          dk = (0, Qk.p)(Xk, Jk),
-          jk = (0, Qk.z)(Xk).filter((kk => !kk.classList.contains("BottomScreenMessage"))),
-          nk = mk.left + qk.shift;
-        if (qk.rise = (0, Qk.r)(Hk, Xk, {
-            left: nk,
-            right: nk + Gk,
-            height: ck,
-            rowTop: Jk,
-            besideBottom: dk,
-            obstacles: jk
-          }, `${Math.round(mk.left)}+${qk.shift}:${Math.round(Gk)}x${Math.round(ck)}`, (null !== (Rk = null === pk || void 0 === pk ? void 0 : pk.shift) && void 0 !== Rk ? Rk : 0) === qk.shift), (0, xk.l)(Mk, "shop") || (0, xk.l)(Mk, "bag")) {
-          const mk = Zk * (0, hk.I)(kk),
-            Gk = null !== qk.rise ? Jk - qk.rise : Jk - Qk.f - (ek.classList.contains("NoAuraBar") ? 0 : mk);
-          Ck = Math.round(Jk - Qk.f - mk - Gk)
+        const yV = eV.getBoundingClientRect().top,
+          IV = (0, kV.n)(RV, yV),
+          XV = (0, kV.v)(RV).filter((VV => !VV.classList.contains("BottomScreenMessage"))),
+          LV = GV.left + oV.shift;
+        if (oV.rise = (0, kV.q)(KV, RV, {
+            left: LV,
+            right: LV + FV,
+            height: lV,
+            rowTop: yV,
+            besideBottom: IV,
+            obstacles: XV
+          }, `${Math.round(GV.left)}+${oV.shift}:${Math.round(FV)}x${Math.round(lV)}`, (null !== (tV = null === wV || void 0 === wV ? void 0 : wV.shift) && void 0 !== tV ? tV : 0) === oV.shift), (0, fV.l)(MV, "shop") || (0, fV.l)(MV, "bag")) {
+          const GV = dV * (0, iV.R)(VV),
+            FV = null !== oV.rise ? yV - oV.rise : yV - kV.d - (jV.classList.contains("NoAuraBar") ? 0 : GV);
+          OV = Math.round(yV - kV.d - GV - FV)
         }
       }
-      return Jk.set(Xk, qk), (null !== (jk = dk.get(Xk)) && void 0 !== jk ? jk : 0) !== Ck && (0 === Ck ? Xk.style.removeProperty("--touch-keys-above-moved-drop") : Xk.style.setProperty("--touch-keys-above-moved-drop", `${Ck}px`), dk.set(Xk, Ck)), (0, Qk.I)(Xk, pk, qk, {
+      return yV.set(RV, oV), (null !== (XV = IV.get(RV)) && void 0 !== XV ? XV : 0) !== OV && (0 === OV ? RV.style.removeProperty("--touch-keys-above-moved-drop") : RV.style.setProperty("--touch-keys-above-moved-drop", `${OV}px`), IV.set(RV, OV)), (0, kV.H)(RV, wV, oV, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  13060: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Rk
+  13092: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => tV
     });
-    var Qk = Gk(13012),
-      hk = Gk(13048),
-      ck = Gk(1347),
-      xk = Gk(13044),
-      Hk = Gk(13056);
-    const Jk = 6;
-    var dk = Gk(13041);
-    const Zk = 8,
-      jk = 10,
-      Mk = 6.5;
+    var kV = FV(13043),
+      iV = FV(13078),
+      lV = FV(1463),
+      fV = FV(13071),
+      KV = FV(13087);
+    const yV = 6;
+    var IV = FV(13062);
+    const dV = 8,
+      XV = 10,
+      MV = 6.5;
 
-    function nk(kk) {
-      var mk, Gk, Qk, ck;
-      const Hk = kk.querySelector(".BottomMiddleElements"),
-        Jk = null === Hk || void 0 === Hk || null === (mk = Hk.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === mk ? void 0 : mk.getBoundingClientRect();
-      if (!Hk || !Jk || 0 === Jk.width || Hk.classList.contains("TouchInventoryOpen")) return;
-      const dk = null === (Gk = Hk.querySelector(":scope > .AuraBarWrapper")) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect(),
-        nk = parseFloat(null !== (Qk = null === (ck = kk.defaultView) || void 0 === ck ? void 0 : ck.getComputedStyle(kk.documentElement).fontSize) && void 0 !== Qk ? Qk : "") || 16,
-        ek = [...(0, xk.z)(Hk), ...Array.from(Hk.querySelectorAll(xk.h)), ...Array.from(Hk.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((kk => kk.classList.contains("TouchInventoryKey") ? (0, hk.g)(kk) : kk.getBoundingClientRect())).filter((kk => null !== kk && kk.right > kk.left && kk.bottom > kk.top)),
-        Xk = dk && dk.height > 0 ? null : function(kk) {
+    function LV(VV) {
+      var GV, FV, kV, lV;
+      const KV = VV.querySelector(".BottomMiddleElements"),
+        yV = null === KV || void 0 === KV || null === (GV = KV.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === GV ? void 0 : GV.getBoundingClientRect();
+      if (!KV || !yV || 0 === yV.width || KV.classList.contains("TouchInventoryOpen")) return;
+      const IV = null === (FV = KV.querySelector(":scope > .AuraBarWrapper")) || void 0 === FV ? void 0 : FV.getBoundingClientRect(),
+        LV = parseFloat(null !== (kV = null === (lV = VV.defaultView) || void 0 === lV ? void 0 : lV.getComputedStyle(VV.documentElement).fontSize) && void 0 !== kV ? kV : "") || 16,
+        jV = [...(0, fV.v)(KV), ...Array.from(KV.querySelectorAll(fV.f)), ...Array.from(KV.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((VV => VV.classList.contains("TouchInventoryKey") ? (0, iV.f)(VV) : VV.getBoundingClientRect())).filter((VV => null !== VV && VV.right > VV.left && VV.bottom > VV.top)),
+        RV = IV && IV.height > 0 ? null : function(VV) {
           let {
-            slotsLeft: mk,
-            slotsRight: Gk,
-            slotsTop: Qk,
-            reach: hk,
-            minRoom: ck,
-            boxes: xk
-          } = kk, Hk = Gk + Zk;
-          for (const dk of xk) dk.left < Gk && dk.right > mk && dk.top < Qk && dk.bottom > Qk - hk && (Hk = Math.min(Hk, dk.left));
-          const Jk = Math.floor(Hk - Zk - mk);
-          return Jk >= ck ? Jk : null
+            slotsLeft: GV,
+            slotsRight: FV,
+            slotsTop: kV,
+            reach: iV,
+            minRoom: lV,
+            boxes: fV
+          } = VV, KV = FV + dV;
+          for (const IV of fV) IV.left < FV && IV.right > GV && IV.top < kV && IV.bottom > kV - iV && (KV = Math.min(KV, IV.left));
+          const yV = Math.floor(KV - dV - GV);
+          return yV >= lV ? yV : null
         }({
-          slotsLeft: Jk.left,
-          slotsRight: Jk.right,
-          slotsTop: Jk.top,
-          reach: Mk * nk,
-          minRoom: jk * nk,
-          boxes: ek
+          slotsLeft: yV.left,
+          slotsRight: yV.right,
+          slotsTop: yV.top,
+          reach: MV * LV,
+          minRoom: XV * LV,
+          boxes: jV
         }),
-        Uk = null === Xk ? "" : `${Xk}px`;
-      Hk.style.getPropertyValue("--selected-name-room") !== Uk && (0, xk.J)(Hk, "NameOverSlots", "--selected-name-room", Xk)
+        eV = null === RV ? "" : `${RV}px`;
+      KV.style.getPropertyValue("--selected-name-room") !== eV && (0, fV.I)(KV, "NameOverSlots", "--selected-name-room", RV)
     }
-    var ek = Gk(13062);
+    var jV = FV(13094);
 
-    function Xk(kk) {
-      var mk, Gk, Qk, hk;
-      let ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mk => (0, xk.B)({
-        ...kk,
-        ...mk
+    function RV(VV) {
+      var GV, FV, kV, iV;
+      let lV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GV => (0, fV.D)({
+        ...VV,
+        ...GV
       });
-      if (kk.shopMoved) return {
+      if (VV.shopMoved) return {
         overSlots: !0,
-        shift: (0, xk.M)({
-          start: kk.slotsLeft,
-          end: kk.slotsRight,
-          width: kk.width,
-          zoneRight: kk.zoneRight
+        shift: (0, fV.L)({
+          start: VV.slotsLeft,
+          end: VV.slotsRight,
+          width: VV.width,
+          zoneRight: VV.zoneRight
         }),
         rise: null
       };
-      const Hk = null !== (mk = kk.endLift) && void 0 !== mk ? mk : 0,
-        Jk = Math.min(null !== (Gk = kk.roomWidth) && void 0 !== Gk ? Gk : kk.width, kk.width),
-        dk = Math.min(null !== (Qk = kk.roomHeight) && void 0 !== Qk ? Qk : kk.height, kk.height),
-        Zk = Hk > 0 || Jk !== kk.width || dk !== kk.height,
-        jk = {
-          left: kk.endRight - Jk,
-          right: kk.endRight,
-          height: dk,
-          besideBottom: kk.endBottom,
-          judge: Zk
+      const KV = null !== (GV = VV.endLift) && void 0 !== GV ? GV : 0,
+        yV = Math.min(null !== (FV = VV.roomWidth) && void 0 !== FV ? FV : VV.width, VV.width),
+        IV = Math.min(null !== (kV = VV.roomHeight) && void 0 !== kV ? kV : VV.height, VV.height),
+        dV = KV > 0 || yV !== VV.width || IV !== VV.height,
+        XV = {
+          left: VV.endRight - yV,
+          right: VV.endRight,
+          height: IV,
+          besideBottom: VV.endBottom,
+          judge: dV
         },
-        Mk = function(kk, mk, Gk, Qk) {
-          const hk = xk.b;
-          return lk(kk, mk, Gk, Qk, kk.touchKeys, hk, (kk => ({
-            left: mk.left - hk,
-            top: kk - mk.height - hk,
-            right: mk.right + hk,
-            bottom: kk + hk
+        MV = function(VV, GV, FV, kV) {
+          const iV = fV.b;
+          return YV(VV, GV, FV, kV, VV.touchKeys, iV, (VV => ({
+            left: GV.left - iV,
+            top: VV - GV.height - iV,
+            right: GV.right + iV,
+            bottom: VV + iV
           })))
-        }(kk, jk, ck(jk), ck);
-      if (!Zk) return {
+        }(VV, XV, lV(XV), lV);
+      if (!dV) return {
         overSlots: !1,
         shift: 0,
-        rise: Uk(kk, gk(kk, jk, Mk, ck))
+        rise: eV(VV, gV(VV, XV, MV, lV))
       };
-      const nk = kk.endBottom - Hk,
-        ek = null === Mk ? nk : Math.min(nk, kk.rowTop - Mk),
-        Xk = {
-          left: kk.endRight - kk.width,
-          right: kk.endRight,
-          height: kk.height,
-          besideBottom: ek
+      const LV = VV.endBottom - KV,
+        jV = null === MV ? LV : Math.min(LV, VV.rowTop - MV),
+        RV = {
+          left: VV.endRight - VV.width,
+          right: VV.endRight,
+          height: VV.height,
+          besideBottom: jV
         },
-        pk = ek === nk ? ck(Xk) : null !== (hk = ck(Xk)) && void 0 !== hk ? hk : Math.ceil(kk.rowTop - ek);
+        wV = jV === LV ? lV(RV) : null !== (iV = lV(RV)) && void 0 !== iV ? iV : Math.ceil(VV.rowTop - jV);
       return {
         overSlots: !1,
         shift: 0,
-        rise: Uk(kk, gk(kk, Xk, pk, ck))
+        rise: eV(VV, gV(VV, RV, wV, lV))
       }
     }
 
-    function Uk(kk, mk) {
-      return null === mk ? null : Math.min(mk, Math.max(0, Math.floor(kk.rowTop - kk.height)))
+    function eV(VV, GV) {
+      return null === GV ? null : Math.min(GV, Math.max(0, Math.floor(VV.rowTop - VV.height)))
     }
 
-    function gk(kk, mk, Gk, Qk) {
-      var hk;
-      const ck = mk.right - Math.max(kk.width, pk);
-      return lk(kk, mk, Gk, Qk, null !== (hk = kk.keyFaces) && void 0 !== hk ? hk : [], xk.f, (Gk => ({
-        left: ck,
-        top: Gk - Math.max(kk.height, pk),
-        right: mk.right,
-        bottom: Gk
+    function gV(VV, GV, FV, kV) {
+      var iV;
+      const lV = GV.right - Math.max(VV.width, wV);
+      return YV(VV, GV, FV, kV, null !== (iV = VV.keyFaces) && void 0 !== iV ? iV : [], fV.d, (FV => ({
+        left: lV,
+        top: FV - Math.max(VV.height, wV),
+        right: GV.right,
+        bottom: FV
       })))
     }
 
-    function lk(kk, mk, Gk, Qk, hk, ck, Hk) {
-      return (0, xk.F)(Gk, hk, (Gk => Hk(null === Gk ? mk.besideBottom : kk.rowTop - Gk)), (Gk => {
-        var hk;
-        const xk = Gk - ck;
-        return null !== (hk = Qk({
-          ...mk,
-          besideBottom: xk,
+    function YV(VV, GV, FV, kV, iV, lV, KV) {
+      return (0, fV.G)(FV, iV, (FV => KV(null === FV ? GV.besideBottom : VV.rowTop - FV)), (FV => {
+        var iV;
+        const fV = FV - lV;
+        return null !== (iV = kV({
+          ...GV,
+          besideBottom: fV,
           judge: !0
-        })) && void 0 !== hk ? hk : Math.ceil(kk.rowTop - xk)
+        })) && void 0 !== iV ? iV : Math.ceil(VV.rowTop - fV)
       }))
     }
-    const pk = 36,
-      qk = new WeakMap,
-      Ck = new WeakMap;
+    const wV = 36,
+      oV = new WeakMap,
+      OV = new WeakMap;
 
-    function Rk(kk) {
+    function tV(VV) {
       let {
-        inGame: mk = !0
+        inGame: GV = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      Pk(kk) && Pk(kk), (0, dk.b)(kk), (0, ek.n)(kk), mk && (0, Hk.j)(kk), (0, xk.y)(kk), nk(kk)
+      qV(VV) && qV(VV), (0, IV.c)(VV), (0, jV.j)(VV), GV && (0, KV.j)(VV), (0, fV.u)(VV), LV(VV)
     }
 
-    function Pk(kk) {
-      var mk, Gk;
-      const hk = kk.documentElement.classList,
-        dk = (0, Hk.l)(kk.documentElement, "shop"),
-        Zk = kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        jk = null === Zk || void 0 === Zk ? void 0 : Zk.parentElement,
-        Mk = null === Zk || void 0 === Zk ? void 0 : Zk.closest(".BottomMiddleElements"),
-        nk = null === Mk || void 0 === Mk ? void 0 : Mk.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!Zk || !jk || !Mk || !nk || Mk.classList.contains("TouchInventoryOpen")) return !1;
-      const ek = qk.get(Mk);
-      if (function(kk, mk) {
-          var Gk;
-          return !(!kk.contains("TouchHotbar") || !kk.contains("TouchHotbarBagOnly")) && (xk.l.some((mk => kk.contains(mk))) || kk.contains("HudMove-shop") && !0 === (null === mk || void 0 === mk || null === (Gk = mk.matchMedia) || void 0 === Gk ? void 0 : Gk.call(mk, ck.f).matches))
-        }(hk, kk.defaultView)) return Lk(Mk, ek, {
+    function qV(VV) {
+      var GV, FV;
+      const iV = VV.documentElement.classList,
+        IV = (0, KV.l)(VV.documentElement, "shop"),
+        dV = VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        XV = null === dV || void 0 === dV ? void 0 : dV.parentElement,
+        MV = null === dV || void 0 === dV ? void 0 : dV.closest(".BottomMiddleElements"),
+        LV = null === MV || void 0 === MV ? void 0 : MV.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!dV || !XV || !MV || !LV || MV.classList.contains("TouchInventoryOpen")) return !1;
+      const jV = oV.get(MV);
+      if (function(VV, GV) {
+          var FV;
+          return !(!VV.contains("TouchHotbar") || !VV.contains("TouchHotbarBagOnly")) && (fV.l.some((GV => VV.contains(GV))) || VV.contains("HudMove-shop") && !0 === (null === GV || void 0 === GV || null === (FV = GV.matchMedia) || void 0 === FV ? void 0 : FV.call(GV, lV.g).matches))
+        }(iV, VV.defaultView)) return AV(MV, jV, {
         shift: 0,
         rise: null,
         overSlots: !1
       });
-      if (!(0, xk.v)(hk) || dk && (null === (mk = kk.defaultView) || void 0 === mk || null === (Gk = mk.matchMedia) || void 0 === Gk || !Gk.call(mk, ck.b).matches)) return !1;
-      const Uk = Zk.getBoundingClientRect(),
-        gk = function(kk) {
-          const mk = kk.querySelector(".BagKey"),
-            Gk = mk.offsetHeight;
-          if (0 === Gk) return null;
-          const Qk = kk.getBoundingClientRect(),
-            hk = Math.max(0, mk.getBoundingClientRect().height - Gk);
+      if (!(0, fV.t)(iV) || IV && (null === (GV = VV.defaultView) || void 0 === GV || null === (FV = GV.matchMedia) || void 0 === FV || !FV.call(GV, lV.e).matches)) return !1;
+      const eV = dV.getBoundingClientRect(),
+        gV = function(VV) {
+          const GV = VV.querySelector(".BagKey"),
+            FV = GV.offsetHeight;
+          if (0 === FV) return null;
+          const kV = VV.getBoundingClientRect(),
+            iV = Math.max(0, GV.getBoundingClientRect().height - FV);
           return {
-            right: Qk.right,
-            bottom: Qk.bottom - Gk - Jk,
-            lift: hk
+            right: kV.right,
+            bottom: kV.bottom - FV - yV,
+            lift: iV
           }
-        }(jk);
-      if (0 === Uk.width || null === gk) return !1;
-      const lk = nk.getBoundingClientRect(),
-        pk = jk.getBoundingClientRect().top,
-        Rk = (0, xk.z)(Mk),
-        Pk = Xk({
-          slotsLeft: lk.left,
-          slotsRight: lk.right,
-          width: Uk.width,
-          height: Uk.height,
-          roomWidth: Zk.offsetWidth || Uk.width,
-          roomHeight: Zk.offsetHeight || Uk.height,
-          zoneRight: (0, xk.q)(kk),
-          rowTop: pk,
+        }(XV);
+      if (0 === eV.width || null === gV) return !1;
+      const YV = LV.getBoundingClientRect(),
+        wV = XV.getBoundingClientRect().top,
+        tV = (0, fV.v)(MV),
+        qV = RV({
+          slotsLeft: YV.left,
+          slotsRight: YV.right,
+          width: eV.width,
+          height: eV.height,
+          roomWidth: dV.offsetWidth || eV.width,
+          roomHeight: dV.offsetHeight || eV.height,
+          zoneRight: (0, fV.p)(VV),
+          rowTop: wV,
           obstacles: [],
-          endRight: gk.right,
-          endBottom: gk.bottom,
-          endLift: gk.lift,
-          touchKeys: (0, Qk.v)(kk.querySelectorAll(Ik)),
-          keyFaces: ik(kk),
-          shopMoved: dk
-        }, (kk => {
-          var mk, Gk;
-          return (0, xk.r)(Ck, Mk, {
-            ...kk,
-            rowTop: pk,
-            obstacles: Rk
-          }, `end ${Math.round(gk.bottom-kk.besideBottom)}:${Math.round(kk.right-kk.left)}x${Math.round(kk.height)}`, !(null !== (mk = kk.judge) && void 0 !== mk && mk) && !(null !== (Gk = null === ek || void 0 === ek ? void 0 : ek.overSlots) && void 0 !== Gk && Gk))
+          endRight: gV.right,
+          endBottom: gV.bottom,
+          endLift: gV.lift,
+          touchKeys: (0, kV.u)(VV.querySelectorAll(cV)),
+          keyFaces: TV(VV),
+          shopMoved: IV
+        }, (VV => {
+          var GV, FV;
+          return (0, fV.q)(OV, MV, {
+            ...VV,
+            rowTop: wV,
+            obstacles: tV
+          }, `end ${Math.round(gV.bottom-VV.besideBottom)}:${Math.round(VV.right-VV.left)}x${Math.round(VV.height)}`, !(null !== (GV = VV.judge) && void 0 !== GV && GV) && !(null !== (FV = null === jV || void 0 === jV ? void 0 : jV.overSlots) && void 0 !== FV && FV))
         }));
-      return Lk(Mk, ek, Pk)
+      return AV(MV, jV, qV)
     }
 
-    function Lk(kk, mk, Gk) {
-      var Qk;
-      qk.set(kk, Gk), (null === mk || void 0 === mk ? void 0 : mk.overSlots) !== Gk.overSlots && kk.classList.toggle("ShopOverSlots", Gk.overSlots);
-      return (0, xk.I)(kk, mk, Gk, {
+    function AV(VV, GV, FV) {
+      var kV;
+      oV.set(VV, FV), (null === GV || void 0 === GV ? void 0 : GV.overSlots) !== FV.overSlots && VV.classList.toggle("ShopOverSlots", FV.overSlots);
+      return (0, fV.H)(VV, GV, FV, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (Qk = null === mk || void 0 === mk ? void 0 : mk.overSlots) && void 0 !== Qk && Qk) !== Gk.overSlots
+      }) || (null !== (kV = null === GV || void 0 === GV ? void 0 : GV.overSlots) && void 0 !== kV && kV) !== FV.overSlots
     }
 
-    function ik(kk) {
-      return Array.from(kk.querySelectorAll(Ik)).flatMap((kk => {
-        const mk = kk.firstElementChild ? (0, hk.e)(kk) : null;
-        return mk && mk.right > mk.left && mk.bottom > mk.top ? [mk] : []
+    function TV(VV) {
+      return Array.from(VV.querySelectorAll(cV)).flatMap((VV => {
+        const GV = VV.firstElementChild ? (0, iV.c)(VV) : null;
+        return GV && GV.right > GV.left && GV.bottom > GV.top ? [GV] : []
       }))
     }
-    const Ik = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
+    const cV = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
   },
-  13062: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => lk,
-      f: () => pk,
-      j: () => Xk,
-      k: () => Uk,
-      n: () => Ck,
-      q: () => qk
+  13094: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => YV,
+      f: () => wV,
+      h: () => RV,
+      i: () => eV,
+      j: () => OV,
+      n: () => oV
     });
-    var Qk = Gk(13012),
-      hk = Gk(13044),
-      ck = Gk(13056),
-      xk = Gk(1347),
-      Hk = Gk(6853),
-      Jk = Gk(7614);
-    const dk = 36;
+    var kV = FV(13043),
+      iV = FV(13071),
+      lV = FV(13087),
+      fV = FV(1463),
+      KV = FV(6912),
+      yV = FV(7711);
+    const IV = 36;
 
-    function Zk(kk) {
+    function dV(VV) {
       return {
-        box: kk,
-        gap: Jk.c.minGap
+        box: VV,
+        gap: yV.e.minGap
       }
     }
-    const jk = new WeakMap,
-      Mk = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const XV = new WeakMap,
+      MV = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function nk(kk, mk) {
-      var Gk;
-      const Qk = `${mk.x},${mk.y}`;
-      if ((null !== (Gk = jk.get(kk)) && void 0 !== Gk ? Gk : "0,0") !== Qk) {
-        jk.set(kk, Qk);
-        for (const [Gk, hk] of [
-            [Mk[0], 0 === mk.x ? "" : `${mk.x}px`],
-            [Mk[1], 0 === mk.y ? "" : `${mk.y}px`],
-            [Mk[2], "0,0" === Qk ? "" : "1"]
-          ]) "" === hk ? kk.style.removeProperty(Gk) : kk.style.setProperty(Gk, hk)
+    function LV(VV, GV) {
+      var FV;
+      const kV = `${GV.x},${GV.y}`;
+      if ((null !== (FV = XV.get(VV)) && void 0 !== FV ? FV : "0,0") !== kV) {
+        XV.set(VV, kV);
+        for (const [FV, iV] of [
+            [MV[0], 0 === GV.x ? "" : `${GV.x}px`],
+            [MV[1], 0 === GV.y ? "" : `${GV.y}px`],
+            [MV[2], "0,0" === kV ? "" : "1"]
+          ]) "" === iV ? VV.style.removeProperty(FV) : VV.style.setProperty(FV, iV)
       }
     }
-    const ek = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
-      Xk = ".LeftCentre",
-      Uk = `${Xk} .CustomIcon`,
-      gk = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
-      lk = ".InGameHeaderAndChat",
-      pk = `${lk} > .Chat`;
+    const jV = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
+      RV = ".LeftCentre",
+      eV = `${RV} .CustomIcon`,
+      gV = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
+      YV = ".InGameHeaderAndChat",
+      wV = `${YV} > .Chat`;
 
-    function qk(kk) {
+    function oV(VV) {
       const {
-        classList: mk,
-        style: Gk
-      } = kk, Qk = mk.contains("Resting") || mk.contains("AutorunHome");
-      return [mk.contains("Resting"), Qk, Gk.display, Gk.width, Qk ? Gk.transform : "" !== Gk.transform].join("|")
+        classList: GV,
+        style: FV
+      } = VV, kV = GV.contains("Resting") || GV.contains("AutorunHome");
+      return [GV.contains("Resting"), kV, FV.display, FV.width, kV ? FV.transform : "" !== FV.transform].join("|")
     }
 
-    function Ck(kk) {
-      var mk;
-      const Gk = kk.documentElement.classList,
-        Jk = kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        jk = null === Jk || void 0 === Jk ? void 0 : Jk.closest(".BottomMiddleElements"),
-        Mk = null !== jk && void 0 !== jk ? jk : kk.querySelector(".BottomMiddleElements"),
-        Xk = kk.defaultView,
-        lk = (0, ck.l)(kk.documentElement, "shop"),
-        pk = (0, hk.v)(Gk) && !lk;
-      if (!Jk || !jk || !Xk || !Gk.contains("TouchHotbar") || lk || !pk && (!Gk.contains("TouchHotbarKeysAbove") || !0 !== (null === (mk = Xk.matchMedia) || void 0 === mk ? void 0 : mk.call(Xk, xk.f).matches)) || "hidden" === getComputedStyle(Jk).visibility) return void(Mk && nk(Mk, {
+    function OV(VV) {
+      var GV;
+      const FV = VV.documentElement.classList,
+        yV = VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        XV = null === yV || void 0 === yV ? void 0 : yV.closest(".BottomMiddleElements"),
+        MV = null !== XV && void 0 !== XV ? XV : VV.querySelector(".BottomMiddleElements"),
+        RV = VV.defaultView,
+        YV = (0, lV.l)(VV.documentElement, "shop"),
+        wV = (0, iV.t)(FV) && !YV;
+      if (!yV || !XV || !RV || !FV.contains("TouchHotbar") || YV || !wV && (!FV.contains("TouchHotbarKeysAbove") || !0 !== (null === (GV = RV.matchMedia) || void 0 === GV ? void 0 : GV.call(RV, fV.g).matches)) || "hidden" === getComputedStyle(yV).visibility) return void(MV && LV(MV, {
         x: 0,
         y: 0
       }));
-      if (Jk.closest(".InventoryOpen") || kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const qk = function(kk, mk) {
-        const Gk = kk.querySelector(".JoystickZone .Joystick"),
-          hk = null === Gk || void 0 === Gk ? void 0 : Gk.closest(".JoystickZone");
-        if (!Gk || !hk) return null;
-        const ck = Gk.classList.contains("Resting"),
-          xk = ck && kk.documentElement.classList.contains(Hk.b),
-          Jk = function(kk) {
+      if (yV.closest(".InventoryOpen") || VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const oV = function(VV, GV) {
+        const FV = VV.querySelector(".JoystickZone .Joystick"),
+          iV = null === FV || void 0 === FV ? void 0 : FV.closest(".JoystickZone");
+        if (!FV || !iV) return null;
+        const lV = FV.classList.contains("Resting"),
+          fV = lV && VV.documentElement.classList.contains(KV.c),
+          yV = function(VV) {
             let {
-              resting: mk,
-              shown: Gk,
-              placed: Qk
-            } = kk;
-            return mk ? Gk ? "drawn" : "none" : Gk ? Qk ? "hold" : "drawn" : "placeholder"
+              resting: GV,
+              shown: FV,
+              placed: kV
+            } = VV;
+            return GV ? FV ? "drawn" : "none" : FV ? kV ? "hold" : "drawn" : "placeholder"
           }({
-            resting: ck || Gk.classList.contains("AutorunHome"),
-            shown: !xk && "none" !== mk.getComputedStyle(Gk).display,
-            placed: "" !== Gk.style.transform
+            resting: lV || FV.classList.contains("AutorunHome"),
+            shown: !fV && "none" !== GV.getComputedStyle(FV).display,
+            placed: "" !== FV.style.transform
           });
-        if ("hold" === Jk || "none" === Jk) return "hold" === Jk ? "hold" : null;
-        const dk = hk.getBoundingClientRect();
-        if (0 === dk.width || 0 === dk.height) return null;
-        const Zk = "drawn" === Jk && (ck || Gk.classList.contains("AutorunHome")) ? function(kk, mk) {
-          const Gk = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(kk.style.transform),
-            Qk = parseFloat(kk.style.width);
-          if (!Gk || !(Qk > 0)) return null;
-          const hk = mk.left + Number(Gk[1]),
-            ck = mk.top + Number(Gk[2]);
+        if ("hold" === yV || "none" === yV) return "hold" === yV ? "hold" : null;
+        const IV = iV.getBoundingClientRect();
+        if (0 === IV.width || 0 === IV.height) return null;
+        const dV = "drawn" === yV && (lV || FV.classList.contains("AutorunHome")) ? function(VV, GV) {
+          const FV = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(VV.style.transform),
+            kV = parseFloat(VV.style.width);
+          if (!FV || !(kV > 0)) return null;
+          const iV = GV.left + Number(FV[1]),
+            lV = GV.top + Number(FV[2]);
           return {
-            left: hk,
-            top: ck,
-            right: hk + Qk,
-            bottom: ck + Qk
+            left: iV,
+            top: lV,
+            right: iV + kV,
+            bottom: lV + kV
           }
-        }(Gk, dk) : null;
-        if (Zk) return Zk;
-        if ("drawn" === Jk) {
-          var jk;
-          const kk = (null !== (jk = Gk.querySelector(".JoystickBase")) && void 0 !== jk ? jk : Gk).getBoundingClientRect();
-          return kk.width > 0 ? (0, Qk.h)(kk) : null
+        }(FV, IV) : null;
+        if (dV) return dV;
+        if ("drawn" === yV) {
+          var XV;
+          const VV = (null !== (XV = FV.querySelector(".JoystickBase")) && void 0 !== XV ? XV : FV).getBoundingClientRect();
+          return VV.width > 0 ? (0, kV.d)(VV) : null
         }
-        const Mk = parseFloat(Gk.style.width);
-        if (!(Mk > 0)) return null;
-        const nk = dk.left + .15 * mk.innerWidth,
-          ek = dk.top + .5 * mk.innerHeight;
+        const MV = parseFloat(FV.style.width);
+        if (!(MV > 0)) return null;
+        const LV = IV.left + .15 * GV.innerWidth,
+          jV = IV.top + .5 * GV.innerHeight;
         return {
-          left: nk,
-          top: ek,
-          right: nk + Mk,
-          bottom: ek + Mk
+          left: LV,
+          top: jV,
+          right: LV + MV,
+          bottom: jV + MV
         }
-      }(kk, Xk);
-      if ("hold" === qk) return;
-      nk(jk, {
+      }(VV, RV);
+      if ("hold" === oV) return;
+      LV(XV, {
         x: 0,
         y: 0
       });
-      const Ck = (0, ck.c)(Jk);
-      if (0 === Ck.width) return;
-      const Rk = {
-          left: Math.min(Ck.left, Ck.right - dk),
-          top: Math.min(Ck.top, Ck.bottom - dk),
-          right: Ck.right,
-          bottom: Ck.bottom
+      const OV = (0, lV.c)(yV);
+      if (0 === OV.width) return;
+      const tV = {
+          left: Math.min(OV.left, OV.right - IV),
+          top: Math.min(OV.top, OV.bottom - IV),
+          right: OV.right,
+          bottom: OV.bottom
         },
-        Pk = kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        Lk = Pk && "hidden" !== getComputedStyle(Pk).visibility ? (0, ck.c)(Pk) : null,
-        ik = Lk && Lk.width > 0 && Lk.height > 0 ? [{
-          left: Lk.left,
-          top: Math.min(Lk.top, Lk.bottom - dk),
-          right: Math.max(Lk.right, Lk.left + dk),
-          bottom: Lk.bottom
+        qV = VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        AV = qV && "hidden" !== getComputedStyle(qV).visibility ? (0, lV.c)(qV) : null,
+        TV = AV && AV.width > 0 && AV.height > 0 ? [{
+          left: AV.left,
+          top: Math.min(AV.top, AV.bottom - IV),
+          right: Math.max(AV.right, AV.left + IV),
+          bottom: AV.bottom
         }] : [],
-        Ik = pk ? (0, hk.z)(jk) : [],
-        Tk = (0, Qk.v)([...kk.querySelectorAll(ek), ...Ik]),
-        vk = {
+        cV = wV ? (0, iV.v)(XV) : [],
+        pV = (0, kV.u)([...VV.querySelectorAll(jV), ...cV]),
+        aV = {
           left: 0,
           top: 0,
-          right: Xk.innerWidth,
-          bottom: Xk.innerHeight
+          right: RV.innerWidth,
+          bottom: RV.innerHeight
         };
-      if (pk) return void nk(jk, function(kk, mk, Gk, ck) {
-        if (!mk || !(0, Qk.n)(kk, (0, Qk.y)(mk, hk.b), 0)) return {
+      if (wV) return void LV(XV, function(VV, GV, FV, lV) {
+        if (!GV || !(0, kV.j)(VV, (0, kV.B)(GV, iV.b), 0)) return {
           x: 0,
           y: 0
         };
-        const xk = (0, hk.F)(Math.floor(mk.top - hk.b - kk.bottom), ck, (mk => ({
-          left: kk.left,
-          top: kk.top + mk,
-          right: kk.right,
-          bottom: kk.bottom + mk
-        })), (mk => Math.floor(mk - hk.b - kk.bottom)));
-        return kk.top + xk >= Gk.top ? {
+        const fV = (0, iV.G)(Math.floor(GV.top - iV.b - VV.bottom), lV, (GV => ({
+          left: VV.left,
+          top: VV.top + GV,
+          right: VV.right,
+          bottom: VV.bottom + GV
+        })), (GV => Math.floor(GV - iV.b - VV.bottom)));
+        return VV.top + fV >= FV.top ? {
           x: 0,
-          y: xk
+          y: fV
         } : {
           x: 0,
           y: 0
         }
-      }(Rk, qk, vk, ik.concat(Tk)));
-      var Sk;
-      nk(jk, function(kk, mk, Gk, hk, ck) {
-        var xk, Hk, Jk;
-        const dk = mk.map((kk => {
+      }(tV, oV, aV, TV.concat(pV)));
+      var BV;
+      LV(XV, function(VV, GV, FV, iV, lV) {
+        var fV, KV, yV;
+        const IV = GV.map((VV => {
             let {
-              box: mk,
-              gap: Gk
-            } = kk;
-            return (0, Qk.y)(mk, Gk)
+              box: GV,
+              gap: FV
+            } = VV;
+            return (0, kV.B)(GV, FV)
           })),
-          Zk = mk => ({
-            left: kk.left + mk.x,
-            top: kk.top + mk.y,
-            right: kk.right + mk.x,
-            bottom: kk.bottom + mk.y
+          dV = GV => ({
+            left: VV.left + GV.x,
+            top: VV.top + GV.y,
+            right: VV.right + GV.x,
+            bottom: VV.bottom + GV.y
           }),
-          jk = (kk, mk) => !kk.some((kk => (0, Qk.n)(Zk(mk), kk, 0)));
-        if (jk(dk, {
+          XV = (VV, GV) => !VV.some((VV => (0, kV.j)(dV(GV), VV, 0)));
+        if (XV(IV, {
             x: 0,
             y: 0
           })) return {
           x: 0,
           y: 0
         };
-        const Mk = dk.flatMap((mk => [{
+        const MV = IV.flatMap((GV => [{
             x: 0,
-            y: mk.top - kk.bottom
+            y: GV.top - VV.bottom
           }, {
             x: 0,
-            y: mk.bottom - kk.top
+            y: GV.bottom - VV.top
           }, {
-            x: mk.left - kk.right,
+            x: GV.left - VV.right,
             y: 0
           }, {
-            x: mk.right - kk.left,
+            x: GV.right - VV.left,
             y: 0
-          }])).sort(((kk, mk) => Math.abs(kk.x) + Math.abs(kk.y) - (Math.abs(mk.x) + Math.abs(mk.y)))),
-          nk = kk => {
-            const mk = Zk(kk);
-            return mk.left >= Gk.left && mk.top >= Gk.top && mk.right <= Gk.right && mk.bottom <= Gk.bottom
+          }])).sort(((VV, GV) => Math.abs(VV.x) + Math.abs(VV.y) - (Math.abs(GV.x) + Math.abs(GV.y)))),
+          LV = VV => {
+            const GV = dV(VV);
+            return GV.left >= FV.left && GV.top >= FV.top && GV.right <= FV.right && GV.bottom <= FV.bottom
           },
-          ek = null !== (xk = null !== (Hk = null !== (Jk = Mk.find((kk => jk(dk, kk) && nk(kk) && jk(hk, kk) && jk(ck, kk)))) && void 0 !== Jk ? Jk : Mk.find((kk => jk(dk, kk) && nk(kk) && jk(hk, kk)))) && void 0 !== Hk ? Hk : Mk.find(nk)) && void 0 !== xk ? xk : Mk[0];
+          jV = null !== (fV = null !== (KV = null !== (yV = MV.find((VV => XV(IV, VV) && LV(VV) && XV(iV, VV) && XV(lV, VV)))) && void 0 !== yV ? yV : MV.find((VV => XV(IV, VV) && LV(VV) && XV(iV, VV)))) && void 0 !== KV ? KV : MV.find(LV)) && void 0 !== fV ? fV : MV[0];
         return {
-          x: Math.round(ek.x),
-          y: Math.round(ek.y)
+          x: Math.round(jV.x),
+          y: Math.round(jV.y)
         }
-      }(Rk, (qk ? [(Sk = qk, {
-        box: Sk,
-        gap: hk.b
-      })] : []).concat((0, Qk.v)(kk.querySelectorAll(Uk)).map(Zk)), vk, ik, Tk.concat((0, Qk.v)(kk.querySelectorAll(gk)))))
+      }(tV, (oV ? [(BV = oV, {
+        box: BV,
+        gap: iV.b
+      })] : []).concat((0, kV.u)(VV.querySelectorAll(eV)).map(dV)), aV, TV, pV.concat((0, kV.u)(VV.querySelectorAll(gV)))))
     }
   },
-  13068: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Zk,
-      h: () => jk
+  13100: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => dV,
+      f: () => XV
     });
-    var Qk = Gk(68),
-      hk = Gk(6873),
-      ck = Gk(1111),
-      xk = Gk(1347),
-      Hk = Gk(1905),
-      Jk = Gk(4408);
+    var kV = FV(76),
+      iV = FV(6933),
+      lV = FV(1186),
+      fV = FV(1463),
+      KV = FV(1966),
+      yV = FV(4455);
 
-    function dk(kk, mk) {
-      return parseFloat(getComputedStyle(kk.documentElement).getPropertyValue(mk))
+    function IV(VV, GV) {
+      return parseFloat(getComputedStyle(VV.documentElement).getPropertyValue(GV))
     }
 
-    function Zk(kk) {
-      var mk, Gk;
-      if (dk(kk, "--touch-hotbar-ends-spare") >= 0) return "ends";
-      const Qk = kk.defaultView;
-      return (!0 === (null === Qk || void 0 === Qk || null === (mk = Qk.matchMedia) || void 0 === mk ? void 0 : mk.call(Qk, xk.b).matches) || !0 === (null === Qk || void 0 === Qk || null === (Gk = Qk.matchMedia) || void 0 === Gk ? void 0 : Gk.call(Qk, xk.f).matches)) && !kk.documentElement.classList.contains(Jk.i) && dk(kk, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
+    function dV(VV) {
+      var GV, FV;
+      if (IV(VV, "--touch-hotbar-ends-spare") >= 0) return "ends";
+      const kV = VV.defaultView;
+      return (!0 === (null === kV || void 0 === kV || null === (GV = kV.matchMedia) || void 0 === GV ? void 0 : GV.call(kV, fV.e).matches) || !0 === (null === kV || void 0 === kV || null === (FV = kV.matchMedia) || void 0 === FV ? void 0 : FV.call(kV, fV.g).matches)) && !VV.documentElement.classList.contains(yV.m) && IV(VV, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
     }
 
-    function jk() {
-      const kk = (0, ck.i)(((kk, mk) => `${kk}:${(0,xk.g)(kk,mk)?"portrait":"landscape"}`)),
-        [mk, Gk] = (0, Qk.useState)((() => Zk(document)));
-      return (0, Qk.useLayoutEffect)((() => {
-        hk.e.heldHudSize() || Gk(Zk(document))
-      }), [kk]), (0, Hk.h)(Jk.d, (() => {
-        Gk(Zk(document))
-      })), mk
+    function XV() {
+      const VV = (0, lV.g)(((VV, GV) => `${VV}:${(0,fV.j)(VV,GV)?"portrait":"landscape"}`)),
+        [GV, FV] = (0, kV.useState)((() => dV(document)));
+      return (0, kV.useLayoutEffect)((() => {
+        iV.b.heldHudSize() || FV(dV(document))
+      }), [VV]), (0, KV.d)(yV.i, (() => {
+        FV(dV(document))
+      })), GV
     }
   },
-  13048: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Mk,
-      g: () => jk,
-      i: () => Xk
+  13078: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => MV,
+      f: () => XV,
+      j: () => RV
     });
-    var Qk = Gk(68),
-      hk = Gk(27),
-      ck = Gk(13012),
-      xk = Gk(4408),
-      Hk = Gk(13030),
-      Jk = Gk(13021),
-      dk = Gk(6400);
+    var kV = FV(76),
+      iV = FV(27),
+      lV = FV(13043),
+      fV = FV(4455),
+      KV = FV(13056),
+      yV = FV(13052),
+      IV = FV(6425);
 
-    function Zk(kk) {
-      const mk = kk.getBoundingClientRect();
-      return mk.width > 0 && mk.height > 0 ? (0, ck.h)(mk) : null
+    function dV(VV) {
+      const GV = VV.getBoundingClientRect();
+      return GV.width > 0 && GV.height > 0 ? (0, lV.d)(GV) : null
     }
 
-    function jk(kk) {
-      if (kk.classList.contains("TouchInventoryKey") && kk.classList.contains("Hidden")) return null;
-      const mk = kk.ownerDocument.documentElement.classList,
-        Gk = kk.classList.contains("ShopKey") ? "HudHide-shop" : kk.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== Gk && (mk.contains(Gk) || mk.contains("HudHide-inventory")) ? null : Zk(kk)
+    function XV(VV) {
+      if (VV.classList.contains("TouchInventoryKey") && VV.classList.contains("Hidden")) return null;
+      const GV = VV.ownerDocument.documentElement.classList,
+        FV = VV.classList.contains("ShopKey") ? "HudHide-shop" : VV.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== FV && (GV.contains(FV) || GV.contains("HudHide-inventory")) ? null : dV(VV)
     }
 
-    function Mk(kk) {
-      const mk = Zk(kk),
-        Gk = kk.firstElementChild;
-      if (null === mk) return null;
+    function MV(VV) {
+      const GV = dV(VV),
+        FV = VV.firstElementChild;
+      if (null === GV) return null;
       const {
-        x: Qk,
-        y: hk
-      } = (0, ck.c)(mk), xk = Gk.offsetWidth / 2, Hk = Gk.offsetHeight / 2;
+        x: kV,
+        y: iV
+      } = (0, lV.b)(GV), fV = FV.offsetWidth / 2, KV = FV.offsetHeight / 2;
       return {
-        left: Qk - xk,
-        top: hk - Hk,
-        right: Qk + xk,
-        bottom: hk + Hk
+        left: kV - fV,
+        top: iV - KV,
+        right: kV + fV,
+        bottom: iV + KV
       }
     }
-    const nk = `.TouchInventoryKey, .TouchSprintKey, ${xk.b}`;
+    const LV = `.TouchInventoryKey, .TouchSprintKey, ${fV.e}`;
 
-    function ek(kk, mk) {
-      const Gk = mk.map((mk => {
-        const Gk = kk.ownerDocument.createElement("div");
-        return Gk.className = `TouchSlotProbe TouchSlot${mk}`, {
-          slot: mk,
-          probe: Gk
+    function jV(VV, GV) {
+      const FV = GV.map((GV => {
+        const FV = VV.ownerDocument.createElement("div");
+        return FV.className = `TouchSlotProbe TouchSlot${GV}`, {
+          slot: GV,
+          probe: FV
         }
       }));
-      kk.append(...Gk.map((kk => {
+      VV.append(...FV.map((VV => {
         let {
-          probe: mk
-        } = kk;
-        return mk
+          probe: GV
+        } = VV;
+        return GV
       })));
       try {
-        const Qk = Gk.map((kk => {
+        const kV = FV.map((VV => {
           let {
-            slot: mk,
-            probe: Gk
-          } = kk;
+            slot: GV,
+            probe: FV
+          } = VV;
           return {
-            slot: mk,
-            face: Zk(Gk)
+            slot: GV,
+            face: dV(FV)
           }
         }));
-        if (Qk.every((kk => {
+        if (kV.every((VV => {
             let {
-              face: mk
-            } = kk;
-            return null === mk
+              face: GV
+            } = VV;
+            return null === GV
           }))) return null;
-        const hk = [...kk.querySelectorAll(":scope > .TouchKeyHit")].filter((kk => kk.classList.contains("BoostKey") || !mk.some((mk => kk.classList.contains(`TouchSlot${mk}`))))).map(Mk),
-          xk = [...kk.ownerDocument.querySelectorAll(nk)].map(jk);
-        return function(kk, mk) {
-          const Gk = [...mk],
-            Qk = [],
-            hk = [];
+        const iV = [...VV.querySelectorAll(":scope > .TouchKeyHit")].filter((VV => VV.classList.contains("BoostKey") || !GV.some((GV => VV.classList.contains(`TouchSlot${GV}`))))).map(MV),
+          fV = [...VV.ownerDocument.querySelectorAll(LV)].map(XV);
+        return function(VV, GV) {
+          const FV = [...GV],
+            kV = [],
+            iV = [];
           for (const {
-              face: Hk,
-              slot: dk
+              face: KV,
+              slot: IV
             }
-            of kk) null !== Hk && (Gk.some((kk => (0, ck.n)(Hk, kk, Jk.d))) ? hk.push(dk) : (Qk.push(dk), Gk.push(Hk)));
-          const xk = [...Qk, ...hk];
-          return kk.map((kk => {
+            of VV) null !== KV && (FV.some((VV => (0, lV.j)(KV, VV, yV.c))) ? iV.push(IV) : (kV.push(IV), FV.push(KV)));
+          const fV = [...kV, ...iV];
+          return VV.map((VV => {
             let {
-              slot: mk,
-              face: Gk
-            } = kk;
-            return null === Gk ? mk : xk.shift()
+              slot: GV,
+              face: FV
+            } = VV;
+            return null === FV ? GV : fV.shift()
           }))
-        }(Qk, [...hk, ...xk].filter((kk => null !== kk)))
+        }(kV, [...iV, ...fV].filter((VV => null !== VV)))
       } finally {
         for (const {
-            probe: kk
+            probe: VV
           }
-          of Gk) kk.remove()
+          of FV) VV.remove()
       }
     }
 
-    function Xk(kk, mk) {
-      const [Gk, ck] = (0, Qk.useState)((() => (0, Hk.m)(kk)));
-      return (0, Qk.useLayoutEffect)((() => {
-        var Gk;
-        const Qk = mk.current;
-        if (!Qk) return;
-        const Jk = (0, Hk.m)(kk),
-          Zk = () => {
-            const kk = ek(Qk, Jk);
-            ck((mk => {
-              const Gk = null !== kk && void 0 !== kk ? kk : mk.length === Jk.length ? mk : Jk;
-              return Gk.join() === mk.join() ? mk : Gk
+    function RV(VV, GV) {
+      const [FV, lV] = (0, kV.useState)((() => (0, KV.q)(VV)));
+      return (0, kV.useLayoutEffect)((() => {
+        var FV;
+        const kV = GV.current;
+        if (!kV) return;
+        const yV = (0, KV.q)(VV),
+          dV = () => {
+            const VV = jV(kV, yV);
+            lV((GV => {
+              const FV = null !== VV && void 0 !== VV ? VV : GV.length === yV.length ? GV : yV;
+              return FV.join() === GV.join() ? GV : FV
             }))
           };
-        Zk(), window.addEventListener("resize", Zk);
-        const jk = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Zk);
-        null === jk || void 0 === jk || jk.observe(null !== (Gk = Qk.closest(".BottomRightElements")) && void 0 !== Gk ? Gk : Qk);
-        const Mk = [(0, hk.n)(xk.d, Zk), (0, hk.n)(dk.e, Zk), (0, hk.n)(xk.n, Zk)];
+        dV(), window.addEventListener("resize", dV);
+        const XV = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(dV);
+        null === XV || void 0 === XV || XV.observe(null !== (FV = kV.closest(".BottomRightElements")) && void 0 !== FV ? FV : kV);
+        const MV = [(0, iV.m)(fV.i, dV), (0, iV.m)(IV.c, dV), (0, iV.m)(fV.w, dV)];
         return () => {
-          window.removeEventListener("resize", Zk), null === jk || void 0 === jk || jk.disconnect();
-          for (const kk of Mk) kk()
+          window.removeEventListener("resize", dV), null === XV || void 0 === XV || XV.disconnect();
+          for (const VV of MV) VV()
         }
-      }), [kk, mk]), Gk.length === (0, Hk.m)(kk).length ? Gk : (0, Hk.m)(kk)
+      }), [VV, GV]), FV.length === (0, KV.q)(VV).length ? FV : (0, KV.q)(VV)
     }
   },
-  13012: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Zk,
-      D: () => ek,
-      H: () => jk,
-      L: () => Uk,
-      N: () => ck,
-      c: () => hk,
-      g: () => dk,
-      h: () => Qk,
-      l: () => gk,
-      n: () => Xk,
-      r: () => Mk,
-      s: () => xk,
-      v: () => Jk,
-      w: () => nk,
-      y: () => Hk
+  13043: (VV, GV, FV) => {
+    FV.d(GV, {
+      B: () => KV,
+      C: () => dV,
+      G: () => jV,
+      J: () => XV,
+      L: () => eV,
+      N: () => lV,
+      b: () => iV,
+      c: () => IV,
+      d: () => kV,
+      f: () => gV,
+      j: () => RV,
+      n: () => MV,
+      q: () => fV,
+      u: () => yV,
+      y: () => LV
     });
-    const Qk = kk => ({
-      left: kk.left,
-      top: kk.top,
-      right: kk.right,
-      bottom: kk.bottom
+    const kV = VV => ({
+      left: VV.left,
+      top: VV.top,
+      right: VV.right,
+      bottom: VV.bottom
     });
 
-    function hk(kk) {
+    function iV(VV) {
       return {
-        x: (kk.left + kk.right) / 2,
-        y: (kk.top + kk.bottom) / 2
+        x: (VV.left + VV.right) / 2,
+        y: (VV.top + VV.bottom) / 2
       }
     }
 
-    function ck(kk) {
-      return 0 === kk.length ? null : kk.reduce(((kk, mk) => ({
-        left: Math.min(kk.left, mk.left),
-        top: Math.min(kk.top, mk.top),
-        right: Math.max(kk.right, mk.right),
-        bottom: Math.max(kk.bottom, mk.bottom)
+    function lV(VV) {
+      return 0 === VV.length ? null : VV.reduce(((VV, GV) => ({
+        left: Math.min(VV.left, GV.left),
+        top: Math.min(VV.top, GV.top),
+        right: Math.max(VV.right, GV.right),
+        bottom: Math.max(VV.bottom, GV.bottom)
       })))
     }
 
-    function xk(kk, mk) {
-      const Gk = Math.max(0, (mk - (kk.right - kk.left)) / 2),
-        Qk = Math.max(0, (mk - (kk.bottom - kk.top)) / 2);
+    function fV(VV, GV) {
+      const FV = Math.max(0, (GV - (VV.right - VV.left)) / 2),
+        kV = Math.max(0, (GV - (VV.bottom - VV.top)) / 2);
       return {
-        left: kk.left - Gk,
-        top: kk.top - Qk,
-        right: kk.right + Gk,
-        bottom: kk.bottom + Qk
+        left: VV.left - FV,
+        top: VV.top - kV,
+        right: VV.right + FV,
+        bottom: VV.bottom + kV
       }
     }
 
-    function Hk(kk, mk) {
+    function KV(VV, GV) {
       return {
-        left: kk.left - mk,
-        top: kk.top - mk,
-        right: kk.right + mk,
-        bottom: kk.bottom + mk
+        left: VV.left - GV,
+        top: VV.top - GV,
+        right: VV.right + GV,
+        bottom: VV.bottom + GV
       }
     }
 
-    function Jk(kk) {
-      return Array.from(kk).flatMap((kk => {
-        const mk = kk.getBoundingClientRect();
-        return mk.width > 0 && mk.height > 0 ? [Qk(mk)] : []
+    function yV(VV) {
+      return Array.from(VV).flatMap((VV => {
+        const GV = VV.getBoundingClientRect();
+        return GV.width > 0 && GV.height > 0 ? [kV(GV)] : []
       }))
     }
 
-    function dk(kk, mk) {
-      return mk.x >= kk.left && mk.x <= kk.right && mk.y >= kk.top && mk.y <= kk.bottom
+    function IV(VV, GV) {
+      return GV.x >= VV.left && GV.x <= VV.right && GV.y >= VV.top && GV.y <= VV.bottom
     }
 
-    function Zk(kk, mk, Gk) {
-      let Qk = null,
-        ck = 1 / 0;
+    function dV(VV, GV, FV) {
+      let kV = null,
+        lV = 1 / 0;
       for (const {
-          id: hk,
-          box: xk
+          id: iV,
+          box: fV
         }
-        of mk) {
-        const mk = (xk.right - xk.left) * (xk.bottom - xk.top);
-        dk(xk, kk) && mk < ck && (ck = mk, Qk = hk)
+        of GV) {
+        const GV = (fV.right - fV.left) * (fV.bottom - fV.top);
+        IV(fV, VV) && GV < lV && (lV = GV, kV = iV)
       }
-      if (null !== Qk) return Qk;
-      let Hk = 1 / 0;
+      if (null !== kV) return kV;
+      let KV = 1 / 0;
       for (const {
-          id: Jk,
-          box: Zk
+          id: yV,
+          box: dV
         }
-        of mk) {
-        if (!dk(xk(Zk, Gk), kk)) continue;
-        const mk = hk(Zk),
-          ck = Math.hypot(kk.x - mk.x, kk.y - mk.y);
-        ck < Hk && (Hk = ck, Qk = Jk)
+        of GV) {
+        if (!IV(fV(dV, FV), VV)) continue;
+        const GV = iV(dV),
+          lV = Math.hypot(VV.x - GV.x, VV.y - GV.y);
+        lV < KV && (KV = lV, kV = yV)
       }
-      return Qk
+      return kV
     }
 
-    function jk(kk, mk, Gk) {
+    function XV(VV, GV, FV) {
       return {
-        left: Gk.left,
-        top: Gk.top,
-        right: kk - Gk.right,
-        bottom: mk - Gk.bottom
+        left: FV.left,
+        top: FV.top,
+        right: VV - FV.right,
+        bottom: GV - FV.bottom
       }
     }
 
-    function Mk(kk, mk, Gk, Qk) {
-      const hk = (kk, mk, Gk) => Math.max(Math.min(mk, 0), Math.min(Math.max(Gk, 0), kk));
+    function MV(VV, GV, FV, kV) {
+      const iV = (VV, GV, FV) => Math.max(Math.min(GV, 0), Math.min(Math.max(FV, 0), VV));
       return {
-        x: hk(mk, Qk.left - kk.left, Qk.right - kk.right),
-        y: hk(Gk, Qk.top - kk.top, Qk.bottom - kk.bottom)
+        x: iV(GV, kV.left - VV.left, kV.right - VV.right),
+        y: iV(FV, kV.top - VV.top, kV.bottom - VV.bottom)
       }
     }
 
-    function nk(kk, mk, Gk, Qk, hk) {
-      const ck = kk.dx * Qk + mk,
-        xk = kk.dy * hk + Gk,
-        Hk = kk => Math.max(-1, Math.min(1, kk));
+    function LV(VV, GV, FV, kV, iV) {
+      const lV = VV.dx * kV + GV,
+        fV = VV.dy * iV + FV,
+        KV = VV => Math.max(-1, Math.min(1, VV));
       return {
-        dx: Hk(ck / Qk),
-        dy: Hk(xk / hk)
+        dx: KV(lV / kV),
+        dy: KV(fV / iV)
       }
     }
 
-    function ek(kk, mk, Gk, Qk) {
-      return mk <= 0 || Gk <= 0 ? 1 : Math.max(.05, Math.min(1, kk / mk, Qk / Gk))
+    function jV(VV, GV, FV, kV) {
+      return GV <= 0 || FV <= 0 ? 1 : Math.max(.05, Math.min(1, VV / GV, kV / FV))
     }
 
-    function Xk(kk, mk, Gk) {
-      return Math.min(kk.right, mk.right) - Math.max(kk.left, mk.left) > Gk && Math.min(kk.bottom, mk.bottom) - Math.max(kk.top, mk.top) > Gk
+    function RV(VV, GV, FV) {
+      return Math.min(VV.right, GV.right) - Math.max(VV.left, GV.left) > FV && Math.min(VV.bottom, GV.bottom) - Math.max(VV.top, GV.top) > FV
     }
 
-    function Uk(kk, mk) {
-      const Gk = (kk, mk, Gk, Qk) => mk - kk > Qk - Gk ? Gk - kk > mk - Qk ? Qk - mk : Gk - kk : kk < Gk ? Gk - kk : mk > Qk ? Qk - mk : 0;
+    function eV(VV, GV) {
+      const FV = (VV, GV, FV, kV) => GV - VV > kV - FV ? FV - VV > GV - kV ? kV - GV : FV - VV : VV < FV ? FV - VV : GV > kV ? kV - GV : 0;
       return {
-        x: Gk(kk.left, kk.right, mk.left, mk.right),
-        y: Gk(kk.top, kk.bottom, mk.top, mk.bottom)
+        x: FV(VV.left, VV.right, GV.left, GV.right),
+        y: FV(VV.top, VV.bottom, GV.top, GV.bottom)
       }
     }
 
-    function gk(kk, mk, Gk) {
-      return Xk(kk, {
+    function gV(VV, GV, FV) {
+      return RV(VV, {
         left: 0,
         top: 0,
-        right: mk,
-        bottom: Gk
+        right: GV,
+        bottom: FV
       }, 0)
     }
   },
-  13010: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Tk,
-      D: () => nk,
-      F: () => gk,
-      I: () => Uk,
-      L: () => Xk,
-      d: () => jk,
-      h: () => Ik,
-      k: () => ik,
-      n: () => Mk,
-      p: () => lk,
-      s: () => ek,
-      v: () => Lk,
-      x: () => vk
+  13040: (VV, GV, FV) => {
+    FV.d(GV, {
+      C: () => gV,
+      G: () => eV,
+      K: () => RV,
+      e: () => XV,
+      f: () => cV,
+      h: () => TV,
+      l: () => MV,
+      m: () => YV,
+      p: () => jV,
+      s: () => AV,
+      u: () => aV,
+      v: () => pV,
+      z: () => LV
     });
-    var Qk = Gk(13012),
-      hk = Gk(4322);
-    const ck = {
+    var kV = FV(13043),
+      iV = FV(4365);
+    const lV = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1173,111 +1173,111 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(hk.F.map((kk => [kk, "menu"])))
+        ...Object.fromEntries(iV.B.map((VV => [VV, "menu"])))
       },
-      xk = {
-        ...ck,
-        ...Object.fromEntries(hk.W.map((kk => [kk, "menuRow"])))
+      fV = {
+        ...lV,
+        ...Object.fromEntries(iV.R.map((VV => [VV, "menuRow"])))
       },
-      Hk = ["menuRow", "menuChat", "social"],
-      Jk = hk.A.filter((kk => !Hk.includes(kk))),
-      dk = Jk.filter((kk => !(0, hk.Q)(kk, !0) && "chat" !== kk && "quickChat" !== kk)).flatMap((kk => "menu" === kk ? ["menuRow", ...hk.W] : [kk])),
-      Zk = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Gk = mk ? xk : ck;
-        return (mk ? dk : Jk).filter((mk => Gk[mk] === kk))
+      KV = ["menuRow", "menuChat", "social"],
+      yV = iV.x.filter((VV => !KV.includes(VV))),
+      IV = yV.filter((VV => !(0, iV.M)(VV, !0) && "chat" !== VV && "quickChat" !== VV)).flatMap((VV => "menu" === VV ? ["menuRow", ...iV.R] : [VV])),
+      dV = function(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const FV = GV ? fV : lV;
+        return (GV ? IV : yV).filter((GV => FV[GV] === VV))
       },
-      jk = new Set(Zk("cluster")),
-      Mk = new Set(Zk("inventory")),
-      nk = kk => "inventory" === kk || Mk.has(kk),
-      ek = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Gk = (mk ? xk : ck)[kk];
-        return void 0 === Gk ? [] : [Gk, ...ek(Gk, mk)]
+      XV = new Set(dV("cluster")),
+      MV = new Set(dV("inventory")),
+      LV = VV => "inventory" === VV || MV.has(VV),
+      jV = function(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const FV = (GV ? fV : lV)[VV];
+        return void 0 === FV ? [] : [FV, ...jV(FV, GV)]
       },
-      Xk = function(kk) {
-        return [kk, ...ek(kk, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
+      RV = function(VV) {
+        return [VV, ...jV(VV, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
       },
-      Uk = (kk, mk, Gk) => "bag" === kk && mk ? Gk("inventory") ? ["inventory"] : Gk("shop") ? [kk, "shop"] : [kk] : [kk],
-      gk = (kk, mk, Gk, hk) => {
-        const ck = kk => {
-          const ck = mk[kk],
+      eV = (VV, GV, FV) => "bag" === VV && GV ? FV("inventory") ? ["inventory"] : FV("shop") ? [VV, "shop"] : [VV] : [VV],
+      gV = (VV, GV, FV, iV) => {
+        const lV = VV => {
+          const lV = GV[VV],
             {
-              x: xk,
-              y: Hk
-            } = ck && hk(kk) ? (0, Qk.L)(ck, Gk) : {
+              x: fV,
+              y: KV
+            } = lV && iV(VV) ? (0, kV.L)(lV, FV) : {
               x: 0,
               y: 0
             };
-          return ck && {
-            left: ck.left + xk,
-            top: ck.top + Hk,
-            right: ck.right + xk,
-            bottom: ck.bottom + Hk
+          return lV && {
+            left: lV.left + fV,
+            top: lV.top + KV,
+            right: lV.right + fV,
+            bottom: lV.bottom + KV
           }
         };
-        return kk.flatMap((kk => {
-          const xk = mk[kk];
-          if ("inventory" !== kk || !xk || xk.right - xk.left <= Gk.right - Gk.left && xk.bottom - xk.top <= Gk.bottom - Gk.top) return [kk];
-          const [Hk, Jk] = [ck("shop"), ck("bag")];
-          return Hk && Jk && !(0, Qk.n)(Hk, Jk, 0) ? ["shop", "bag"].filter(hk) : [kk]
+        return VV.flatMap((VV => {
+          const fV = GV[VV];
+          if ("inventory" !== VV || !fV || fV.right - fV.left <= FV.right - FV.left && fV.bottom - fV.top <= FV.bottom - FV.top) return [VV];
+          const [KV, yV] = [lV("shop"), lV("bag")];
+          return KV && yV && !(0, kV.j)(KV, yV, 0) ? ["shop", "bag"].filter(iV) : [VV]
         }))
       },
-      lk = new Map([
-        ["cluster", jk],
-        ["inventory", Mk]
+      YV = new Map([
+        ["cluster", XV],
+        ["inventory", MV]
       ]),
-      pk = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      wV = function(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         return {
-          id: kk,
-          label: `hudLayout:${kk}`,
-          ...hk.z[kk],
-          parent: (mk ? xk : ck)[kk]
+          id: VV,
+          label: `hudLayout:${VV}`,
+          ...iV.v[VV],
+          parent: (GV ? fV : lV)[VV]
         }
       },
-      qk = ["cluster"],
-      Ck = kk => {
-        const mk = kk ? xk : ck,
-          Gk = mk => [mk, ...Zk(mk, kk).flatMap(Gk)],
-          Qk = [...qk, ...(kk ? dk : Jk).filter((kk => !qk.includes(kk) && !mk[kk]))];
-        return Qk.flatMap(Gk).map((mk => pk(mk, kk)))
+      oV = ["cluster"],
+      OV = VV => {
+        const GV = VV ? fV : lV,
+          FV = GV => [GV, ...dV(GV, VV).flatMap(FV)],
+          kV = [...oV, ...(VV ? IV : yV).filter((VV => !oV.includes(VV) && !GV[VV]))];
+        return kV.flatMap(FV).map((GV => wV(GV, VV)))
       },
-      Rk = Ck(!1),
-      Pk = Ck(!0),
-      Lk = kk => kk ? Pk : Rk,
-      ik = Object.fromEntries(hk.A.map((kk => [kk, pk(kk)]))),
-      Ik = "data-hud-el";
+      tV = OV(!1),
+      qV = OV(!0),
+      AV = VV => VV ? qV : tV,
+      TV = Object.fromEntries(iV.x.map((VV => [VV, wV(VV)]))),
+      cV = "data-hud-el";
 
-    function Tk(kk, mk, Gk, Qk) {
-      const hk = Gk(function(kk, mk) {
-          return "attack" !== kk || mk ? ik[kk].label : "hudLayout:attackContext"
-        }(kk, mk)),
-        ck = Qk[kk];
-      return ck ? Gk("hudLayout:slotWithKey", {
-        slot: hk,
-        key: ck
-      }) : hk
+    function pV(VV, GV, FV, kV) {
+      const iV = FV(function(VV, GV) {
+          return "attack" !== VV || GV ? TV[VV].label : "hudLayout:attackContext"
+        }(VV, GV)),
+        lV = kV[VV];
+      return lV ? FV("hudLayout:slotWithKey", {
+        slot: iV,
+        key: lV
+      }) : iV
     }
 
-    function vk(kk, mk, Gk, Qk) {
-      return kk.map((kk => Tk(kk, mk, Gk, Qk))).join(", ")
+    function aV(VV, GV, FV, kV) {
+      return VV.map((VV => pV(VV, GV, FV, kV))).join(", ")
     }
   },
-  13030: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      i: () => hk,
-      l: () => Qk,
-      m: () => ck,
-      q: () => jk,
-      r: () => Jk,
-      t: () => Zk,
-      u: () => dk,
-      w: () => Hk
+  13056: (VV, GV, FV) => {
+    FV.d(GV, {
+      C: () => KV,
+      e: () => fV,
+      i: () => iV,
+      m: () => kV,
+      q: () => lV,
+      r: () => XV,
+      t: () => yV,
+      x: () => dV,
+      z: () => IV
     });
-    const Qk = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      hk = {
+    const kV = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      iV = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1289,10 +1289,10 @@ export const modules = {
         D: "drop"
       };
 
-    function ck(kk) {
-      return kk ? ["X"] : ["P", "X"]
+    function lV(VV) {
+      return VV ? ["X"] : ["P", "X"]
     }
-    const xk = Object.freeze({
+    const fV = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
@@ -1301,199 +1301,199 @@ export const modules = {
       items: null
     });
 
-    function Hk(kk) {
-      const mk = kk.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!mk) return xk;
-      const Gk = {},
-        hk = {};
-      for (const xk of Qk) {
-        const kk = mk.querySelector(`.TouchSlot${xk} > .TouchKey`);
-        if (kk) {
-          var ck, Hk;
-          Gk[xk] = kk.cloneNode(!0);
-          const mk = (null !== (ck = null === (Hk = kk.querySelector(".TouchKeyLabel")) || void 0 === Hk ? void 0 : Hk.textContent) && void 0 !== ck ? ck : "").split(/\s+/).filter((kk => !/[\d\xd7]/.test(kk))).join(" ");
-          mk && (hk[xk] = mk)
+    function KV(VV) {
+      const GV = VV.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!GV) return fV;
+      const FV = {},
+        iV = {};
+      for (const fV of kV) {
+        const VV = GV.querySelector(`.TouchSlot${fV} > .TouchKey`);
+        if (VV) {
+          var lV, KV;
+          FV[fV] = VV.cloneNode(!0);
+          const GV = (null !== (lV = null === (KV = VV.querySelector(".TouchKeyLabel")) || void 0 === KV ? void 0 : KV.textContent) && void 0 !== lV ? lV : "").split(/\s+/).filter((VV => !/[\d\xd7]/.test(VV))).join(" ");
+          GV && (iV[fV] = GV)
         }
       }
-      const Jk = mk => {
-          const Gk = kk.querySelector(`.InGameUi ${mk}`);
-          return null !== Gk && !Gk.classList.contains("Hidden")
+      const yV = GV => {
+          const FV = VV.querySelector(`.InGameUi ${GV}`);
+          return null !== FV && !FV.classList.contains("Hidden")
         },
-        dk = [...kk.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((kk => kk.cloneNode(!0)));
+        IV = [...VV.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((VV => VV.cloneNode(!0)));
       return {
-        faces: Object.keys(Gk).length > 0 ? Gk : null,
-        names: hk,
-        shop: Jk(".TouchInventoryKey.ShopKey"),
-        bag: Jk(".TouchInventoryKey.BagKey"),
-        sprint: Jk(".TouchSprintHit"),
-        items: dk.length > 0 ? dk : null
+        faces: Object.keys(FV).length > 0 ? FV : null,
+        names: iV,
+        shop: yV(".TouchInventoryKey.ShopKey"),
+        bag: yV(".TouchInventoryKey.BagKey"),
+        sprint: yV(".TouchSprintHit"),
+        items: IV.length > 0 ? IV : null
       }
     }
 
-    function Jk(kk, mk) {
+    function yV(VV, GV) {
       const {
-        faces: Gk
-      } = kk;
-      return null === Gk || Qk.some((kk => hk[kk] === mk && void 0 !== Gk[kk]))
+        faces: FV
+      } = VV;
+      return null === FV || kV.some((VV => iV[VV] === GV && void 0 !== FV[VV]))
     }
 
-    function dk(kk, mk) {
-      const Gk = {};
-      for (const Qk of [...ck(mk), "G"]) {
-        const mk = kk.names[Qk];
-        mk && (Gk[hk[Qk]] = mk)
+    function IV(VV, GV) {
+      const FV = {};
+      for (const kV of [...lV(GV), "G"]) {
+        const GV = VV.names[kV];
+        GV && (FV[iV[kV]] = GV)
       }
-      return Gk
+      return FV
     }
 
-    function Zk(kk, mk) {
+    function dV(VV, GV) {
       const {
-        faces: Gk
-      } = kk;
-      if (null === Gk) return [];
-      const Qk = new Set(Object.keys(Gk).map((kk => hk[kk])));
-      return ck(mk).filter((kk => !Qk.has(hk[kk])))
+        faces: FV
+      } = VV;
+      if (null === FV) return [];
+      const kV = new Set(Object.keys(FV).map((VV => iV[VV])));
+      return lV(GV).filter((VV => !kV.has(iV[VV])))
     }
 
-    function jk(kk, mk) {
-      kk.replaceChildren(...[...mk.childNodes].map((kk => kk.cloneNode(!0))))
+    function XV(VV, GV) {
+      VV.replaceChildren(...[...GV.childNodes].map((VV => VV.cloneNode(!0))))
     }
   },
-  13021: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Hk,
-      f: () => Zk
+  13052: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      d: () => dV
     });
-    var Qk = Gk(13012),
-      hk = Gk(13010),
-      ck = Gk(4322),
-      xk = Gk(4400);
-    const Hk = 2,
-      Jk = new Set(["effects"]),
-      dk = (kk, mk, Gk, Qk) => {
-        const Hk = (0, hk.s)(mk, Qk).includes(kk) ? kk : (0, hk.s)(kk, Qk).includes(mk) ? mk : null;
-        if (null === Hk || "joystick" === Hk || "chat" === Hk) return !1;
-        const Jk = Hk === kk ? mk : kk;
-        if ((0, ck.U)(Hk)) return (0, xk.w)(Jk, Gk.hudElements[Jk], Qk);
-        if ("hotbar" !== Hk || !(0, hk.D)(Jk)) return !0;
-        if ((0, ck.M)(Gk.hudElements[Jk]) || (0, ck.M)(Gk.hudElements.inventory)) return !1;
-        return !(Gk.hudLocked.includes(Jk) || Gk.hudLocked.includes("inventory")) || (0, ck.K)(Gk.hudElements.hotbar)
+    var kV = FV(13043),
+      iV = FV(13040),
+      lV = FV(4365),
+      fV = FV(4448);
+    const KV = 2,
+      yV = new Set(["effects"]),
+      IV = (VV, GV, FV, kV) => {
+        const KV = (0, iV.p)(GV, kV).includes(VV) ? VV : (0, iV.p)(VV, kV).includes(GV) ? GV : null;
+        if (null === KV || "joystick" === KV || "chat" === KV) return !1;
+        const yV = KV === VV ? GV : VV;
+        if ((0, lV.N)(KV)) return (0, fV.t)(yV, FV.hudElements[yV], kV);
+        if ("hotbar" !== KV || !(0, iV.z)(yV)) return !0;
+        if ((0, lV.I)(FV.hudElements[yV]) || (0, lV.I)(FV.hudElements.inventory)) return !1;
+        return !(FV.hudLocked.includes(yV) || FV.hudLocked.includes("inventory")) || (0, lV.H)(FV.hudElements.hotbar)
       };
 
-    function Zk(kk, mk, Gk) {
-      let xk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Zk = kk => (0, hk.L)(kk, xk).some((kk => (0, ck.v)(Gk.hudElements, kk)));
-      if (Zk(kk) || Jk.has(kk)) return [];
-      const jk = kk => {
-          var mk, Qk;
-          return "shop" === kk && 1 !== (null !== (mk = null === (Qk = Gk.hudElements.bag) || void 0 === Qk ? void 0 : Qk[2]) && void 0 !== mk ? mk : 1) || (0, hk.L)(kk, xk).some((kk => void 0 !== Gk.hudElements[kk]))
+    function dV(VV, GV, FV) {
+      let fV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const dV = VV => (0, iV.K)(VV, fV).some((VV => (0, lV.r)(FV.hudElements, VV)));
+      if (dV(VV) || yV.has(VV)) return [];
+      const XV = VV => {
+          var GV, kV;
+          return "shop" === VV && 1 !== (null !== (GV = null === (kV = FV.hudElements.bag) || void 0 === kV ? void 0 : kV[2]) && void 0 !== GV ? GV : 1) || (0, iV.K)(VV, fV).some((VV => void 0 !== FV.hudElements[VV]))
         },
-        Mk = hk.p.get(kk),
-        nk = mk.filter((mk => {
+        MV = iV.m.get(VV),
+        LV = GV.filter((GV => {
           let {
-            id: Gk
-          } = mk;
-          return Mk ? Mk.has(Gk) && !Zk(Gk) : Gk === kk
+            id: FV
+          } = GV;
+          return MV ? MV.has(FV) && !dV(FV) : FV === VV
         })),
-        ek = new Set;
-      for (const hk of mk) hk.id === kk || null !== Mk && void 0 !== Mk && Mk.has(hk.id) || ek.has(hk.id) || Zk(hk.id) || Jk.has(hk.id) || nk.some((kk => {
+        jV = new Set;
+      for (const iV of GV) iV.id === VV || null !== MV && void 0 !== MV && MV.has(iV.id) || jV.has(iV.id) || dV(iV.id) || yV.has(iV.id) || LV.some((VV => {
         let {
-          id: mk,
-          box: ck
-        } = kk;
-        return !dk(mk, hk.id, Gk, xk) && (jk(mk) || jk(hk.id)) && (0, Qk.n)(ck, hk.box, Hk)
-      })) && ek.add(hk.id);
-      return [...ek]
+          id: GV,
+          box: lV
+        } = VV;
+        return !IV(GV, iV.id, FV, fV) && (XV(GV) || XV(iV.id)) && (0, kV.j)(lV, iV.box, KV)
+      })) && jV.add(iV.id);
+      return [...jV]
     }
   },
-  10438: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      d: () => jk
+  10465: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => lV,
+      e: () => XV
     });
-    var Qk = Gk(68);
-    const hk = "data-tab-swipe-ignore",
-      ck = {
-        [hk]: ""
+    var kV = FV(76);
+    const iV = "data-tab-swipe-ignore",
+      lV = {
+        [iV]: ""
       },
-      xk = 60,
-      Hk = 2.5,
-      Jk = 700,
-      dk = 24,
-      Zk = `input, textarea, select, [contenteditable], [${hk}]`;
+      fV = 60,
+      KV = 2.5,
+      yV = 700,
+      IV = 24,
+      dV = `input, textarea, select, [contenteditable], [${iV}]`;
 
-    function jk(kk, mk, Gk) {
-      const hk = (0, Qk.useRef)(Gk);
-      hk.current = Gk, (0, Qk.useEffect)((() => {
-        const Gk = kk.current;
-        if (!mk || null === Gk) return;
-        let Qk = null;
-        const ck = kk => {
-            Qk = null;
-            const mk = kk.touches[0];
-            1 !== kk.touches.length || !(kk.target instanceof Element) || mk.clientX < dk || mk.clientX > window.innerWidth - dk || null !== kk.target.closest(Zk) || (Qk = {
-              x: mk.clientX,
-              y: mk.clientY,
-              time: kk.timeStamp,
-              target: kk.target
+    function XV(VV, GV, FV) {
+      const iV = (0, kV.useRef)(FV);
+      iV.current = FV, (0, kV.useEffect)((() => {
+        const FV = VV.current;
+        if (!GV || null === FV) return;
+        let kV = null;
+        const lV = VV => {
+            kV = null;
+            const GV = VV.touches[0];
+            1 !== VV.touches.length || !(VV.target instanceof Element) || GV.clientX < IV || GV.clientX > window.innerWidth - IV || null !== VV.target.closest(dV) || (kV = {
+              x: GV.clientX,
+              y: GV.clientY,
+              time: VV.timeStamp,
+              target: VV.target
             })
           },
-          jk = kk => {
-            const mk = Qk;
-            if (Qk = null, null === mk || kk.touches.length > 0 || kk.timeStamp - mk.time > Jk) return;
-            const ck = kk.changedTouches[0],
-              dk = ck.clientX - mk.x,
-              Zk = ck.clientY - mk.y;
-            Math.abs(dk) >= xk && Math.abs(dk) >= Hk * Math.abs(Zk) && ! function(kk, mk) {
-              for (let Gk = kk; null !== Gk && Gk !== mk; Gk = Gk.parentElement)
-                if (Gk.scrollWidth > Gk.clientWidth + 1) {
-                  const kk = getComputedStyle(Gk).overflowX;
-                  if ("auto" === kk || "scroll" === kk) return !0
+          XV = VV => {
+            const GV = kV;
+            if (kV = null, null === GV || VV.touches.length > 0 || VV.timeStamp - GV.time > yV) return;
+            const lV = VV.changedTouches[0],
+              IV = lV.clientX - GV.x,
+              dV = lV.clientY - GV.y;
+            Math.abs(IV) >= fV && Math.abs(IV) >= KV * Math.abs(dV) && ! function(VV, GV) {
+              for (let FV = VV; null !== FV && FV !== GV; FV = FV.parentElement)
+                if (FV.scrollWidth > FV.clientWidth + 1) {
+                  const VV = getComputedStyle(FV).overflowX;
+                  if ("auto" === VV || "scroll" === VV) return !0
                 } return !1
-            }(mk.target, Gk) && hk.current(dk < 0 ? 1 : -1)
+            }(GV.target, FV) && iV.current(IV < 0 ? 1 : -1)
           },
-          Mk = () => {
-            Qk = null
+          MV = () => {
+            kV = null
           };
-        return Gk.addEventListener("touchstart", ck, {
+        return FV.addEventListener("touchstart", lV, {
           passive: !0
-        }), Gk.addEventListener("touchend", jk, {
+        }), FV.addEventListener("touchend", XV, {
           passive: !0
-        }), Gk.addEventListener("touchcancel", Mk, {
+        }), FV.addEventListener("touchcancel", MV, {
           passive: !0
         }), () => {
-          Gk.removeEventListener("touchstart", ck), Gk.removeEventListener("touchend", jk), Gk.removeEventListener("touchcancel", Mk)
+          FV.removeEventListener("touchstart", lV), FV.removeEventListener("touchend", XV), FV.removeEventListener("touchcancel", MV)
         }
-      }), [kk, mk])
+      }), [VV, GV])
     }
   },
-  12724: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => Qk
+  12771: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => iV,
+      e: () => kV
     });
-    const Qk = "controllerOpenKeyboard",
-      hk = "controllerKeyboardVisible"
+    const kV = "controllerOpenKeyboard",
+      iV = "controllerKeyboardVisible"
   },
-  12848: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => gk,
-      g: () => Ck,
-      j: () => qk,
-      l: () => pk,
-      n: () => Rk,
-      p: () => Pk
+  12890: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => gV,
+      f: () => OV,
+      j: () => oV,
+      l: () => wV,
+      o: () => tV,
+      r: () => qV
     });
-    var Qk = Gk(450),
-      hk = Gk(68),
-      ck = Gk(1905),
-      xk = Gk(1424),
-      Hk = Gk(27),
-      Jk = Gk(39),
-      dk = Gk(12844);
-    const Zk = "quickChatPhrases",
-      jk = "quickChatCustomPhrasesChanged",
-      Mk = {
+    var kV = FV(169),
+      iV = FV(76),
+      lV = FV(1966),
+      fV = FV(1565),
+      KV = FV(27),
+      yV = FV(36),
+      IV = FV(12884);
+    const dV = "quickChatPhrases",
+      XV = "quickChatCustomPhrasesChanged",
+      MV = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1503,128 +1503,128 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      nk = kk => {
-        if ("string" !== typeof kk) return null;
-        const mk = kk.trim().slice(0, Qk.Bc).trim();
-        return "" === mk || mk.startsWith("/") ? null : mk
+      LV = VV => {
+        if ("string" !== typeof VV) return null;
+        const GV = VV.trim().slice(0, kV.yc).trim();
+        return "" === GV || GV.startsWith("/") ? null : GV
       },
-      ek = kk => {
-        const mk = {};
-        if (!Array.isArray(kk)) return mk;
-        for (const Gk of kk) {
-          if (!Array.isArray(Gk)) continue;
-          const kk = dk.f.find((kk => Mk[kk] === Gk[0])),
-            Qk = nk(Gk[1]);
-          void 0 !== kk && null !== Qk && (mk[kk] = Qk)
+      jV = VV => {
+        const GV = {};
+        if (!Array.isArray(VV)) return GV;
+        for (const FV of VV) {
+          if (!Array.isArray(FV)) continue;
+          const VV = IV.f.find((VV => MV[VV] === FV[0])),
+            kV = LV(FV[1]);
+          void 0 !== VV && null !== kV && (GV[VV] = kV)
         }
-        return mk
+        return GV
       };
-    let Xk = ek(Jk.j.getItem(Zk));
-    const Uk = () => {
-      Xk = ek(Jk.j.getItem(Zk))
+    let RV = jV(yV.j.getItem(dV));
+    const eV = () => {
+      RV = jV(yV.j.getItem(dV))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (kk => {
-      kk.key !== Jk.j.userKeyToStorageKey(Zk) && null !== kk.key || (Uk(), Hk.l.Ij(jk, Xk))
+    "undefined" !== typeof window && window.addEventListener("storage", (VV => {
+      VV.key !== yV.j.userKeyToStorageKey(dV) && null !== VV.key || (eV(), KV.i.wX(XV, RV))
     }));
-    const gk = () => Xk,
-      lk = kk => {
-        Xk = kk;
-        const mk = (kk => dk.f.flatMap((mk => {
-          const Gk = kk[mk];
-          return void 0 === Gk ? [] : [
-            [Mk[mk], Gk]
+    const gV = () => RV,
+      YV = VV => {
+        RV = VV;
+        const GV = (VV => IV.f.flatMap((GV => {
+          const FV = VV[GV];
+          return void 0 === FV ? [] : [
+            [MV[GV], FV]
           ]
-        })))(kk);
-        0 === mk.length ? Jk.j.removeItem(Zk) : Jk.j.setItem(Zk, mk), Hk.l.Ij(jk, kk)
+        })))(VV);
+        0 === GV.length ? yV.j.removeItem(dV) : yV.j.setItem(dV, GV), KV.i.wX(XV, VV)
       },
-      pk = (kk, mk, Gk) => {
-        const Qk = nk(mk),
-          hk = {
-            ...Xk
+      wV = (VV, GV, FV) => {
+        const kV = LV(GV),
+          iV = {
+            ...RV
           };
-        null === Qk || Qk === Gk ? delete hk[kk] : hk[kk] = Qk, hk[kk] !== Xk[kk] && lk(hk)
+        null === kV || kV === FV ? delete iV[VV] : iV[VV] = kV, iV[VV] !== RV[VV] && YV(iV)
       },
-      qk = kk => {
-        if (void 0 !== Xk[kk]) {
-          const mk = {
-            ...Xk
+      oV = VV => {
+        if (void 0 !== RV[VV]) {
+          const GV = {
+            ...RV
           };
-          delete mk[kk], lk(mk)
+          delete GV[VV], YV(GV)
         }
       },
-      Ck = () => {
-        Object.keys(Xk).length > 0 && lk({})
+      OV = () => {
+        Object.keys(RV).length > 0 && YV({})
       },
-      Rk = () => (0, ck.k)(jk, Xk),
-      Pk = () => {
+      tV = () => (0, lV.f)(XV, RV),
+      qV = () => {
         const {
-          t: kk
-        } = (0, xk.F)(), mk = Rk();
-        return (0, hk.useMemo)((() => dk.f.map((Gk => {
-          var Qk;
-          return null !== (Qk = mk[Gk]) && void 0 !== Qk ? Qk : kk(Gk)
-        }))), [kk, mk])
+          t: VV
+        } = (0, fV.D)(), GV = tV();
+        return (0, iV.useMemo)((() => IV.f.map((FV => {
+          var kV;
+          return null !== (kV = GV[FV]) && void 0 !== kV ? kV : VV(FV)
+        }))), [VV, GV])
       }
   },
-  12844: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      f: () => Qk,
-      i: () => hk
+  12884: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => lV,
+      f: () => kV,
+      j: () => iV
     });
-    const Qk = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const hk = new class {
+    const kV = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const iV = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(kk) {
-          return !(kk - this.lastSendMs < 2e3) && (this.lastSendMs = kk, !0)
+        claim(VV) {
+          return !(VV - this.lastSendMs < 2e3) && (this.lastSendMs = VV, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      ck = (kk, mk, Gk) => {
-        if (!kk.startsWith("/")) return [];
-        const Qk = [];
-        for (let hk = mk.length - 1; hk >= 0 && Qk.length < Gk; hk--) {
-          const Gk = mk[hk].trim();
-          Gk.startsWith(kk) && Gk !== kk && !Qk.includes(Gk) && Qk.push(Gk)
+      lV = (VV, GV, FV) => {
+        if (!VV.startsWith("/")) return [];
+        const kV = [];
+        for (let iV = GV.length - 1; iV >= 0 && kV.length < FV; iV--) {
+          const FV = GV[iV].trim();
+          FV.startsWith(VV) && FV !== VV && !kV.includes(FV) && kV.push(FV)
         }
-        return Qk
+        return kV
       }
   },
-  12959: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk
+  12985: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => yV
     });
-    var Qk = Gk(19),
-      hk = Gk(2997),
-      ck = Gk(1757),
-      xk = Gk(1830),
-      Hk = Gk(6642);
-    const Jk = async () => {
-      if ((0, xk.j)()) {
-        if (!0 !== await ck.NotificationProvider.showPromptPopup({
+    var kV = FV(21),
+      iV = FV(3032),
+      lV = FV(1863),
+      fV = FV(1909),
+      KV = FV(6696);
+    const yV = async () => {
+      if ((0, fV.k)()) {
+        if (!0 !== await lV.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== Qk.b.get("gameState")) return
+          }).getResult() || "inGame" !== kV.e.get("gameState")) return
       }
-      const kk = await (0, Hk.c)();
-      "stay" !== kk && "inGame" === Qk.b.get("gameState") && ("save" === kk && (0, Hk.h)(), (0, hk.d)())
+      const VV = await (0, KV.d)();
+      "stay" !== VV && "inGame" === kV.e.get("gameState") && ("save" === VV && (0, KV.j)(), (0, iV.d)())
     }
   },
-  12999: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk,
-      d: () => Jk
+  13027: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => KV,
+      d: () => yV
     });
-    var Qk = Gk(19),
-      hk = Gk(1724),
-      ck = Gk(110);
-    const xk = {
+    var kV = FV(21),
+      iV = FV(1837),
+      lV = FV(116);
+    const fV = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1672,73 +1672,73 @@ export const modules = {
       }
     };
 
-    function Hk() {
-      return (0, ck.isMobile)() && "function" === typeof navigator.vibrate
+    function KV() {
+      return (0, lV.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Jk = new class {
-      constructor(kk) {
-        this.deps = kk, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const yV = new class {
+      constructor(VV) {
+        this.deps = VV, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(kk, mk) {
-        var Gk;
+      play(VV, GV) {
+        var FV;
         if (!this.deps.enabled()) return;
-        const Qk = xk[kk],
-          hk = null !== mk && void 0 !== mk ? mk : Qk.pattern;
-        if (null === hk) return void console.warn("No vibration pattern for", kk);
-        const ck = this.deps.now();
-        ck - this.lastAnyAt < 40 && Qk.priority < this.playingPriority || ck - (null !== (Gk = this.lastAt.get(kk)) && void 0 !== Gk ? Gk : -1 / 0) < Qk.minGapMs || ck < this.playingUntil && Qk.priority < this.playingPriority || (this.lastAt.set(kk, ck), this.lastAnyAt = ck, this.playingUntil = ck + hk.reduce(((kk, mk) => kk + mk), 0), this.playingPriority = Qk.priority, this.deps.vibrate(hk))
+        const kV = fV[VV],
+          iV = null !== GV && void 0 !== GV ? GV : kV.pattern;
+        if (null === iV) return void console.warn("No vibration pattern for", VV);
+        const lV = this.deps.now();
+        lV - this.lastAnyAt < 40 && kV.priority < this.playingPriority || lV - (null !== (FV = this.lastAt.get(VV)) && void 0 !== FV ? FV : -1 / 0) < kV.minGapMs || lV < this.playingUntil && kV.priority < this.playingPriority || (this.lastAt.set(VV, lV), this.lastAnyAt = lV, this.playingUntil = lV + iV.reduce(((VV, GV) => VV + GV), 0), this.playingPriority = kV.priority, this.deps.vibrate(iV))
       }
     }({
-      vibrate: kk => {
-        navigator.vibrate([...kk])
+      vibrate: VV => {
+        navigator.vibrate([...VV])
       },
       now: () => performance.now(),
-      enabled: () => Hk() && Qk.b.get("isTouchScreen") && Qk.b.get("clientEscMenuOptions").vibration && !(0, hk.g)()
+      enabled: () => KV() && kV.e.get("isTouchScreen") && kV.e.get("clientEscMenuOptions").vibration && !(0, iV.d)()
     })
   },
-  12919: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      g: () => hk
+  12947: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV,
+      e: () => iV
     });
-    let Qk = null;
+    let kV = null;
 
-    function hk() {
-      Qk = performance.now()
+    function iV() {
+      kV = performance.now()
     }
 
-    function ck() {
-      return Qk
+    function lV() {
+      return kV
     }
   },
-  12995: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => xk,
-      k: () => Hk,
-      m: () => Jk
+  13022: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV,
+      g: () => fV,
+      j: () => KV,
+      n: () => yV
     });
-    var Qk = Gk(27);
-    const hk = "touchSprintChanged";
-    let ck = !0;
+    var kV = FV(27);
+    const iV = "touchSprintChanged";
+    let lV = !0;
 
-    function xk() {
-      return ck
+    function fV() {
+      return lV
     }
 
-    function Hk(kk) {
-      kk !== ck && (ck = kk, Qk.l.Ij(hk, kk))
+    function KV(VV) {
+      VV !== lV && (lV = VV, kV.i.wX(iV, VV))
     }
 
-    function Jk(kk, mk) {
-      return null !== kk && null !== mk && kk > mk
+    function yV(VV, GV) {
+      return null !== VV && null !== GV && VV > GV
     }
   },
-  7614: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk
+  7711: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
     });
-    const Qk = {
+    const kV = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -1746,37 +1746,37 @@ export const modules = {
       reachPx: 360
     }
   },
-  12840: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return !kk.hidden && (mk || !kk.isRewardedAd)
+  12876: (VV, GV, FV) => {
+    function kV(VV, GV) {
+      return !VV.hidden && (GV || !VV.isRewardedAd)
     }
 
-    function hk(kk) {
-      return "object" === typeof kk ? kk.option : kk
+    function iV(VV) {
+      return "object" === typeof VV ? VV.option : VV
     }
 
-    function ck(kk, mk) {
-      var Gk;
-      if ("dropdown" === (null === (Gk = kk.userInput) || void 0 === Gk ? void 0 : Gk.type) && "object" === typeof kk.userInput.dropdownOptions[0]) {
-        for (const Gk of kk.userInput.dropdownOptions)
-          if (hk(Gk) === mk) return "object" === typeof Gk ? Gk.cost : kk.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", kk, "input:", mk)
+    function lV(VV, GV) {
+      var FV;
+      if ("dropdown" === (null === (FV = VV.userInput) || void 0 === FV ? void 0 : FV.type) && "object" === typeof VV.userInput.dropdownOptions[0]) {
+        for (const FV of VV.userInput.dropdownOptions)
+          if (iV(FV) === GV) return "object" === typeof FV ? FV.cost : VV.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", VV, "input:", GV)
       }
-      return kk.cost
+      return VV.cost
     }
 
-    function xk(kk, mk, Gk) {
-      var Qk;
-      const hk = null !== (Qk = Gk.excludedPlayers) && void 0 !== Qk ? Qk : [mk];
-      return kk.filter((kk => !hk.includes(kk)))
+    function fV(VV, GV, FV) {
+      var kV;
+      const iV = null !== (kV = FV.excludedPlayers) && void 0 !== kV ? kV : [GV];
+      return VV.filter((VV => !iV.includes(VV)))
     }
-    Gk.d(mk, {
-      d: () => ck,
-      e: () => hk,
-      f: () => xk,
-      i: () => Qk
+    FV.d(GV, {
+      e: () => lV,
+      i: () => iV,
+      j: () => fV,
+      n: () => kV
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

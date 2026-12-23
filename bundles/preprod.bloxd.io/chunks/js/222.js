@@ -1,1349 +1,285 @@
 export const id = 222;
 export const ids = [222];
 export const modules = {
-  12859: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => gk,
-      f: () => Xk,
-      i: () => Uk,
-      l: () => ek,
-      m: () => nk,
-      p: () => Mk
+  12210: (VV, GV) => {
+    var FV = "youtube",
+      kV = [61802],
+      iV = "f167",
+      lV = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
+    GV.d = {
+      prefix: "fab",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  41553: (VV, GV) => {
+    var FV = "anchor",
+      kV = [9875],
+      iV = "f13d",
+      lV = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.g = GV.e
+  },
+  10735: (VV, GV) => {
+    Object.defineProperty(GV, "__esModule", {
+      value: !0
     });
-    Gk(68);
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(767),
-      xk = Gk(3307),
-      Hk = Gk(1424),
-      Jk = Gk(4999),
-      dk = Gk(12867),
-      Zk = Gk(1322);
-
-    function jk(kk) {
-      return (0, dk.t)(kk, ck.l, dk.f, dk.h, dk.l)
-    }
-
-    function Mk(kk) {
-      const mk = [];
-      for (let Qk = 0; Qk < ck.l; Qk++) {
-        var Gk;
-        mk.push(null !== (Gk = kk[Qk]) && void 0 !== Gk ? Gk : null)
-      }
-      return mk
-    }
-
-    function nk(kk) {
-      return kk.findIndex((kk => null !== kk))
-    }
-
-    function ek(kk) {
-      let {
-        closed: mk,
-        closedDrawing: Gk,
-        closedHighlight: Qk,
-        pad: ck = !1
-      } = kk;
-      return hk()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
-        EmoteWheelOverlayPad: ck,
-        EmoteWheelOverlayClosed: mk,
-        EmoteWheelOverlayClosedDrawing: mk && Gk,
-        EmoteWheelOverlayClosedHighlight: mk && Qk
-      })
-    }
-
-    function Xk(kk) {
-      return kk.flatMap((kk => {
-        const mk = null !== kk ? (0, Jk.d)("emote", kk) : null;
-        return null !== mk ? [mk] : []
-      }))
-    }
-
-    function Uk(kk, mk, Gk) {
-      const Qk = null !== mk ? kk[mk] : null;
-      return null !== Qk ? (0, xk.j)(Qk).displayName : Gk("emotes:pickEmote")
-    }
-
-    function gk(kk) {
-      let {
-        slots: mk,
-        highlightedSlotIdx: Gk,
-        centreLabel: Qk,
-        onSelect: Mk
-      } = kk;
-      const {
-        t: nk
-      } = (0, Hk.F)();
-      return (0, Zk.jsxs)("div", {
-        className: "EmoteWheel",
-        style: {
-          width: 2 * dk.s + "rem",
-          height: 2 * dk.s + "rem"
-        },
-        children: [(0, Zk.jsxs)("svg", {
-          className: "EmoteWheelSvg",
-          viewBox: `0 0 ${dk.p} ${dk.p}`,
-          children: [mk.map(((kk, mk) => (0, Zk.jsx)("path", {
-            d: jk(mk),
-            className: hk()("EmoteWheelWedge", {
-              EmoteWheelWedgeHighlighted: mk === Gk,
-              EmoteWheelWedgeDisabled: null === kk
-            }),
-            onClick: mk => {
-              mk.stopPropagation(), null !== kk && (null === Mk || void 0 === Mk || Mk(kk))
-            },
-            "aria-label": null !== kk ? (0, xk.j)(kk).displayName : nk("emotes:emptySlot")
-          }, mk))), (0, Zk.jsx)("circle", {
-            className: "EmoteWheelOuterRing",
-            cx: dk.f,
-            cy: dk.f,
-            r: dk.l
-          }), (0, Zk.jsx)("circle", {
-            className: "EmoteWheelInnerRing",
-            cx: dk.f,
-            cy: dk.f,
-            r: dk.h
-          }), null !== Gk && (0, Zk.jsx)("path", {
-            className: "EmoteWheelWedgeOutline",
-            d: jk(Gk)
-          })]
-        }), mk.map(((kk, mk) => {
-          const Qk = (0, dk.z)(mk, ck.l),
-            xk = dk.c * Math.cos(Qk),
-            Hk = dk.c * Math.sin(Qk);
-          return (0, Zk.jsx)("div", {
-            className: hk()("EmoteWheelSlotIcon", {
-              EmoteWheelSlotIconHighlighted: mk === Gk,
-              EmoteWheelSlotIconDisabled: null === kk
-            }),
-            style: {
-              left: `calc(50% + ${xk}rem)`,
-              top: `calc(50% + ${Hk}rem)`,
-              backgroundImage: null !== kk ? `url(${(0,Jk.d)("emote",kk)})` : void 0
-            },
-            "aria-hidden": !0
-          }, mk)
-        })), (0, Zk.jsx)("div", {
-          className: "EmoteWheelHint SmallTextBold",
-          children: Qk
-        })]
-      })
-    }
+    var FV = "bolt",
+      kV = [9889, "zap"],
+      iV = "f0e7",
+      lV = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    GV.definition = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.faBolt = GV.definition, GV.prefix = "fas", GV.iconName = FV, GV.width = 448, GV.height = 512, GV.ligatures = kV, GV.unicode = iV, GV.svgPathData = lV, GV.aliases = kV
   },
-  12857: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Sk,
-      f: () => Ik,
-      h: () => Tk
+  10825: (VV, GV) => {
+    var FV = "circle",
+      kV = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      iV = "f111",
+      lV = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    GV.b = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.c = GV.b
+  },
+  41556: (VV, GV) => {
+    var FV = "cloud",
+      kV = [9729],
+      iV = "f0c2",
+      lV = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.g = GV.c
+  },
+  41559: (VV, GV) => {
+    var FV = "club",
+      kV = [9827],
+      iV = "f327",
+      lV = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.c
+  },
+  41562: (VV, GV) => {
+    var FV = "diamond",
+      kV = [9830],
+      iV = "f219",
+      lV = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    GV.b = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.e = GV.b
+  },
+  11174: (VV, GV) => {
+    var FV = "flag",
+      kV = [127988, 61725],
+      iV = "f024",
+      lV = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  11293: (VV, GV) => {
+    var FV = "heart",
+      kV = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      iV = "f004",
+      lV = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.e = GV.d
+  },
+  41566: (VV, GV) => {
+    var FV = "hexagon",
+      kV = [11043],
+      iV = "f312",
+      lV = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.d = GV.c
+  },
+  11505: (VV, GV) => {
+    var FV = "moon",
+      kV = [127769, 9214],
+      iV = "f186",
+      lV = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.i = GV.e
+  },
+  11588: (VV, GV) => {
+    var FV = "person-military-pointing",
+      kV = [],
+      iV = "e54a",
+      lV = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
+    GV.c = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.c
+  },
+  10590: (VV, GV) => {
+    Object.defineProperty(GV, "__esModule", {
+      value: !0
     });
-    var Qk = Gk(68),
-      hk = Gk(6946),
-      ck = Gk(1355),
-      xk = Gk(1905),
-      Hk = Gk(27),
-      Jk = Gk(6413),
-      dk = Gk(3307),
-      Zk = Gk(767),
-      jk = Gk(2579),
-      Mk = Gk(2629),
-      nk = Gk(1424),
-      ek = Gk(19),
-      Xk = Gk(2113),
-      Uk = Gk(12859),
-      gk = Gk(12876),
-      lk = Gk(12867),
-      pk = Gk(12880),
-      qk = Gk(12764),
-      Ck = Gk(12884),
-      Rk = Gk(4576),
-      Pk = Gk(12893),
-      Lk = (Gk(12928), Gk(1322));
-    let ik = null;
-
-    function Ik() {
-      return null !== ik
-    }
-
-    function Tk() {
-      return "pad" === ik
-    }
-
-    function vk() {
-      return "inGame" === ek.b.get("gameState") && !(0, Xk.p)()
-    }
-    const Sk = (0, Qk.memo)((function() {
-      const {
-        t: kk
-      } = (0, nk.F)(), {
-        userContext: mk
-      } = (0, ck.b)(), [Gk, ek] = (0, Qk.useState)(null), [Tk, Sk] = (0, Qk.useState)(null), uk = (0, Qk.useRef)(null), Dk = (0, Qk.useCallback)((kk => {
-        uk.current = kk, Sk(kk)
-      }), []), ak = (0, Qk.useRef)(0), wk = (0, Qk.useRef)(null), Ek = (0, Qk.useRef)({
-        x: 0,
-        y: 0
-      }), Yk = (0, Qk.useRef)(null), [Ok, Kk] = (0, Qk.useState)(0), bk = (0, Qk.useMemo)((() => {
-        const kk = (0, Rk.x)(mk);
-        return (0, Uk.p)(kk)
-      }), [mk, Ok, mk.getOwnedCosmeticPacks(), mk.dailyDrop]), {
-        keptInPlace: tk,
-        closedDrawing: Bk,
-        closedHighlightSlotIdx: Nk,
-        faceKey: Wk,
-        noteOpen: Vk,
-        noteClose: zk
-      } = (0, Pk.f)(bk, Ik);
-      (0, Mk.e)("cosmeticsUpdated", (kk => {
-        kk.some((kk => kk.local && "emote" === kk.Vk)) && Kk((kk => kk + 1))
-      }));
-      const Ak = (0, Qk.useRef)(!1),
-        yk = (0, Qk.useCallback)((function(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          "pad" === kk && (0, pk.g)(), Ak.current = mk, Vk(kk), Ek.current = {
-            x: 0,
-            y: 0
-          }, Dk(null), ek(kk)
-        }), [Dk, Vk]),
-        Fk = (0, Qk.useCallback)((() => {
-          zk(), ek(null), Dk(null), Ek.current = {
-            x: 0,
-            y: 0
-          }
-        }), [Dk, zk]),
-        fk = (0, Qk.useCallback)((kk => {
-          if (Date.now() < ak.current) return;
-          const mk = (0, dk.j)(kk),
-            Gk = !!mk.holdUntilMove,
-            Qk = Gk ? 600 : Math.ceil(1e3 * mk.animation.animation_length / dk.c) + 200;
-          ak.current = Date.now() + Qk, wk.current = kk, jk.gameBridge.send("playEmote", kk), jk.gameBridge.send("applyTemporaryThirdPerson", Gk ? {} : {
-            durationMs: Qk
-          })
-        }), []);
-      (0, xk.h)("requestToggleEmoteWheel", (() => {
-        null === Gk ? vk() && yk("click") : Fk()
-      })), (0, xk.h)("requestEmoteWheelHoldOpen", (() => {
-        null === Gk && vk() && yk((0, gk.d)() ? "hold" : "click")
-      })), (0, xk.h)("requestEmoteWheelPadOpen", (kk => {
-        null !== Gk || !vk() || (0, qk.e)() || (0, Ck.q)() || yk("pad", kk)
-      })), (0, xk.h)("requestEmoteRepeatLast", (() => {
-        if (null !== Gk || !vk() || (0, qk.e)() || (0, Ck.q)()) return;
-        const kk = wk.current;
-        null !== kk && bk.includes(kk) ? fk(kk) : yk("pad", !0)
-      }));
-      const rk = () => {
-        const kk = uk.current,
-          mk = null !== kk ? bk[kk] : null;
-        null !== mk && "pad" === Gk && Date.now() < ak.current || (Fk(), null !== mk && fk(mk))
-      };
-      (0, xk.h)("emoteWheelPadAim", (kk => {
-        if ("pad" !== Gk) return;
-        const mk = (0, lk.C)(kk, Zk.l, uk.current);
-        Dk(null !== mk && null !== bk[mk] ? mk : null)
-      })), (0, xk.h)("requestEmoteWheelPadCommit", (kk => {
-        "pad" !== Gk || kk && Ak.current || rk()
-      })), (0, xk.h)("appManagerUpdated|activeInputDevice", (kk => {
-        null !== Gk && "pad" === Gk !== ("gamepad" === kk) && Fk()
-      })), (0, Qk.useLayoutEffect)((() => (ik = Gk, (0, Jk.v)("emoteWheel", "pad" === Gk), Hk.l.Ij(Jk.n), () => {
-        ik = null, (0, Jk.v)("emoteWheel", !1), Hk.l.Ij(Jk.n)
-      })), [Gk]), (0, xk.h)("requestEmoteWheelHoldRelease", (() => {
-        "hold" === Gk && rk()
-      })), (0, xk.h)("requestEmoteWheelClose", (() => {
-        null !== Gk && Fk()
-      })), (0, xk.h)("appManagerUpdated|gameState", (kk => {
-        "inGame" !== kk && Fk()
-      })), (0, xk.h)("appManagerUpdated|menuStack", (() => {
-        (0, Xk.p)() && Fk()
-      })), (0, xk.h)("pointerLockUpdate", (kk => {
-        kk || "hold" !== Gk || Fk()
-      })), (0, Qk.useEffect)((() => {
-        if (null === Gk) return;
-        const kk = kk => {
-          "Escape" === kk.key && (kk.stopImmediatePropagation(), kk.preventDefault(), Fk())
-        };
-        return document.addEventListener("keydown", kk, !0), () => {
-          document.removeEventListener("keydown", kk, !0)
-        }
-      }), [Gk, Fk]), (0, hk.e)(!0, "click" === Gk, "EmoteWheelOverlay"), (0, Qk.useEffect)((() => {
-        if ("hold" === Gk) return jk.gameBridge.send("holdEmoteWheel", !0), () => {
-          jk.gameBridge.send("holdEmoteWheel", !1)
-        }
-      }), [Gk]), (0, Qk.useEffect)((() => {
-        if ("hold" !== Gk) return;
-        const kk = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
-          mk = lk.s * kk,
-          Qk = lk.q * kk,
-          hk = kk => {
-            let Gk = Ek.current.x + kk.movementX,
-              hk = Ek.current.y + kk.movementY;
-            const ck = Math.hypot(Gk, hk);
-            if (ck > mk) {
-              const kk = mk / ck;
-              Gk *= kk, hk *= kk
-            }
-            Ek.current = {
-              x: Gk,
-              y: hk
-            }, Dk(function(kk, mk, Gk, Qk) {
-              if (Math.hypot(kk, mk) < Gk) return null;
-              const hk = (0, lk.v)(kk, mk, Zk.l);
-              return null === Qk[hk] ? null : hk
-            }(Gk, hk, Qk, bk))
-          };
-        return document.addEventListener("mousemove", hk), () => {
-          document.removeEventListener("mousemove", hk)
-        }
-      }), [Gk, bk, Dk]);
-      const sk = null === Gk,
-        km = !sk || tk;
-      if ((0, Qk.useLayoutEffect)((() => {
-          var kk;
-          null === (kk = Yk.current) || void 0 === kk || kk.toggleAttribute("inert", sk)
-        }), [sk, km]), !km) return null;
-      const mm = sk ? Nk : "hold" === Gk || "pad" === Gk ? Tk : null,
-        Gm = (0, Uk.i)(bk, sk ? Nk : Tk, kk);
-      return (0, Lk.jsx)("div", {
-        ref: Yk,
-        className: (0, Uk.l)({
-          closed: sk,
-          closedDrawing: Bk,
-          closedHighlight: null !== Nk,
-          pad: "pad" === Gk
-        }),
-        "aria-hidden": !!sk || void 0,
-        onMouseDown: sk ? void 0 : kk => {
-          kk.target === kk.currentTarget && Fk()
-        },
-        children: (0, Lk.jsx)(Uk.b, {
-          slots: bk,
-          highlightedSlotIdx: mm,
-          centreLabel: Gm,
-          onSelect: sk ? void 0 : kk => {
-            Fk(), fk(kk)
-          }
-        }, Wk)
-      })
-    }))
+    var FV = "plus",
+      kV = [10133, 61543, "add"],
+      iV = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    GV.definition = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, "2b", iV]
+    }, GV.faPlus = GV.definition, GV.prefix = "fas", GV.iconName = FV, GV.width = 448, GV.height = 512, GV.ligatures = kV, GV.unicode = "2b", GV.svgPathData = iV, GV.aliases = kV
   },
-  12807: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => ck
+  11773: (VV, GV) => {
+    var FV = "snowflake",
+      kV = [10052, 10054],
+      iV = "f2dc",
+      lV = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.e
+  },
+  41575: (VV, GV) => {
+    var FV = "spade",
+      kV = [9824],
+      iV = "f2f4",
+      lV = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    GV.b = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.b
+  },
+  11783: (VV, GV) => {
+    var FV = "sparkle",
+      kV = [],
+      iV = "e5d6",
+      lV = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.e = GV.d
+  },
+  41579: (VV, GV) => {
+    var FV = "square",
+      kV = [9632, 9723, 9724, 61590],
+      iV = "f0c8",
+      lV = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.i = GV.e
+  },
+  11797: (VV, GV) => {
+    var FV = "star",
+      kV = [11088, 61446],
+      iV = "f005",
+      lV = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.e = GV.d
+  },
+  41584: (VV, GV) => {
+    var FV = [9728],
+      kV = "f185",
+      iV = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    GV.c = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, FV, kV, iV]
+    }, GV.g = GV.c
+  },
+  41590: (VV, GV) => {
+    var FV = "triangle",
+      kV = [9650],
+      iV = "f2ec",
+      lV = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    GV.e = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.i = GV.e
+  },
+  11903: (VV, GV) => {
+    var FV = "trophy",
+      kV = [127942],
+      iV = "f091",
+      lV = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [512, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  11929: (VV, GV) => {
+    var FV = "user",
+      kV = [128100, 62144, 62470, "user-alt", "user-large"],
+      iV = "f007",
+      lV = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [448, 512, kV, iV, lV]
+    }, GV.f = GV.d
+  },
+  12049: (VV, GV) => {
+    Object.defineProperty(GV, "__esModule", {
+      value: !0
     });
-    var Qk = Gk(2563);
-    const hk = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      ck = kk => "string" === typeof kk.icon && "" !== kk.icon && "string" === typeof kk.keycode && hk.test(kk.keycode),
-      xk = kk => "Space" === kk ? "_" : Qk.i[kk]
+    var FV = "wifi",
+      kV = ["wifi-3", "wifi-strong"],
+      iV = "f1eb",
+      lV = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
+    GV.definition = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.faWifi = GV.definition, GV.prefix = "fas", GV.iconName = FV, GV.width = 576, GV.height = 512, GV.ligatures = kV, GV.unicode = iV, GV.svgPathData = lV, GV.aliases = kV
   },
-  12876: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
-    });
-    var Qk = Gk(19);
-
-    function hk() {
-      return !Qk.b.get("isTouchScreen") && null !== document.pointerLockElement
-    }
+  12068: (VV, GV) => {
+    var FV = "wrench",
+      kV = [128295],
+      iV = "f0ad",
+      lV = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
+    GV.d = {
+      prefix: "fas",
+      iconName: FV,
+      icon: [576, 512, kV, iV, lV]
+    }, GV.f = GV.d
   },
-  12902: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => jk,
-      e: () => Xk,
-      f: () => ek,
-      i: () => pk,
-      k: () => Uk,
-      n: () => lk,
-      p: () => gk
-    });
-    var Qk = Gk(68),
-      hk = Gk(4252),
-      ck = Gk(27),
-      xk = Gk(19),
-      Hk = Gk(12910),
-      Jk = Gk(12899),
-      dk = Gk(932),
-      Zk = Gk(4965);
-    const jk = 2e3,
-      Mk = 2,
-      nk = 8;
-
-    function ek(kk, mk) {
-      let {
-        lowPriority: Gk = !1
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Qk = kk.map((kk => {
-        const mk = new Image;
-        return Gk && (mk.fetchPriority = "low"), mk.src = kk, mk.decode().catch((() => {}))
-      }));
-      return new Promise((kk => {
-        const Gk = setTimeout((() => {
-          kk("timed out")
-        }), mk);
-        Promise.all(Qk).then((() => {
-          clearTimeout(Gk), kk("decoded")
-        }))
-      }))
-    }
-
-    function Xk(kk) {
-      let mk = 0,
-        Gk = 0;
-      const Qk = () => {
-        mk++, mk > Mk ? kk() : Gk = requestAnimationFrame(Qk)
-      };
-      return Gk = requestAnimationFrame(Qk), () => {
-        cancelAnimationFrame(Gk)
-      }
-    }
-
-    function Uk(kk) {
-      let mk = () => {};
-      const Gk = () => {
-        mk = (0, dk.h)((mk => {
-          mk.timeRemaining() < nk ? Gk() : kk()
-        }))
-      };
-      return Gk(), () => {
-        mk()
-      }
-    }
-
-    function gk(kk, mk) {
-      let Gk = () => {},
-        Qk = null;
-      const hk = () => {
-        Gk = kk((() => {
-          const kk = (0, Zk.f)();
-          null !== kk ? (Qk = kk, mk(kk)) : Gk = (0, Zk.r)(hk)
-        }))
-      };
-      return hk(), () => {
-        var kk;
-        Gk(), null === (kk = Qk) || void 0 === kk || kk()
-      }
-    }
-
-    function lk(kk, mk) {
-      return gk((mk => function(kk, mk) {
-        let Gk, Qk = !1,
-          hk = () => {};
-        const ck = () => {
-          if (Qk) return;
-          const xk = kk.pollMsUntilIdle();
-          xk > 0 ? Gk = setTimeout(ck, xk) : hk = (0, dk.h)((Gk => {
-            Qk || (Gk.timeRemaining() < nk || kk.pollMsUntilIdle() > 0 ? ck() : mk())
-          }))
-        };
-        return ck(), () => {
-          Qk = !0, clearTimeout(Gk), hk()
-        }
-      }(kk, mk)), mk)
-    }
-
-    function pk(kk, mk) {
-      let {
-        drawsOnShow: Gk = !1,
-        keepsWatching: dk = !1
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Zk = Gk || dk,
-        jk = (0, hk.j)(),
-        [Mk, nk] = (0, Qk.useState)((() => jk.shown || !Zk && xk.b.get("isAppSkipped"))),
-        [ek, Uk] = (0, Qk.useState)(!1);
-      return (0, Qk.useEffect)((() => {
-        if (Mk) return;
-        let Gk, Qk = !1,
-          hk = () => {},
-          ek = performance.now(),
-          gk = () => {},
-          pk = !Zk,
-          qk = null,
-          Ck = null,
-          Rk = !1,
-          Pk = null,
-          Lk = () => {};
-        const ik = () => {
-            var kk;
-            Lk(), null === (kk = Pk) || void 0 === kk || kk.stop(), Pk = null
-          },
-          Ik = mk => {
-            Qk || (Qk = !0, ik(), nk(!0), (0, Hk.I)(kk, mk, performance.now() - ek))
-          },
-          Tk = Zk ? () => {} : jk.whenShown((() => {
-            Ik("cut short as the in-game UI showed")
-          })),
-          vk = ck.l.subscribe("appManagerUpdated|isAppSkipped", (mk => {
-            if (mk && pk && dk && null !== Ck) Gk = Ck, pk = !1, Rk = !0, hk(), hk = () => {}, ik(), Lk = () => {}, Uk(!0), qk = Gk, (0, Hk.I)(kk, "paused by a full-screen prompt", performance.now() - ek);
-            else if (mk && pk) Ik("cut short by a full-screen prompt");
-            else if (!mk && null !== qk) {
-              const kk = qk;
-              qk = null, kk()
-            }
-            var Gk
-          }));
-        return pk && xk.b.get("isAppSkipped") && Ik("cut short by a full-screen prompt"), Qk || mk({
-          over: () => Qk,
-          paused: () => Rk,
-          afterFrames: kk => {
-            Rk || (hk = Xk((() => {
-              Qk || Rk || kk()
-            })))
-          },
-          whenShown: kk => {
-            const mk = () => {
-              Qk || (pk = !0, Rk ? (Rk = !1, kk(), Uk(!1)) : (ek = performance.now(), kk()))
-            };
-            dk && (Ck = mk), gk = jk.whenShown((() => {
-              xk.b.get("isAppSkipped") ? qk = mk : mk()
-            }))
-          },
-          whenIdle: kk => {
-            Rk || (Lk = lk(Pk ??= (0, Jk.e)(), (mk => {
-              Qk || Rk ? mk() : kk(mk)
-            })))
-          },
-          after: (kk, mk) => {
-            Gk = setTimeout((() => {
-              Qk || mk()
-            }), kk)
-          },
-          finish: Ik
-        }), () => {
-          Qk = !0, clearTimeout(Gk), hk(), ik(), Tk(), gk(), ck.l.unsubscribe(vk)
-        }
-      }), []), !Mk && !ek
-    }
-  },
-  12867: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Mk,
-      C: () => nk,
-      c: () => ck,
-      f: () => Hk,
-      h: () => dk,
-      l: () => Jk,
-      p: () => xk,
-      q: () => hk,
-      s: () => Qk,
-      t: () => ek,
-      v: () => jk,
-      z: () => Zk
-    });
-    const Qk = 14,
-      hk = 6,
-      ck = (Qk + hk) / 2,
-      xk = 200,
-      Hk = xk / 2,
-      Jk = xk / 2 - 1,
-      dk = hk / Qk * (xk / 2),
-      Zk = (kk, mk) => -Math.PI / 2 + 2 * kk * Math.PI / mk,
-      jk = (kk, mk, Gk) => {
-        const Qk = 2 * Math.PI / Gk;
-        return (Math.round((Math.atan2(mk, kk) + Math.PI / 2) / Qk) % Gk + Gk) % Gk
-      },
-      Mk = .5,
-      nk = (kk, mk, Gk) => Math.hypot(kk.x, kk.y) < Mk ? Gk : jk(kk.x, kk.y, mk),
-      ek = (kk, mk, Gk, Qk, hk) => {
-        const ck = Math.PI / mk,
-          xk = Zk(kk, mk),
-          Hk = xk - ck,
-          Jk = xk + ck,
-          dk = (kk, mk) => `${Gk+kk*Math.cos(mk)} ${Gk+kk*Math.sin(mk)}`;
-        return [`M ${dk(Qk,Hk)}`, `L ${dk(hk,Hk)}`, `A ${hk} ${hk} 0 0 1 ${dk(hk,Jk)}`, `L ${dk(Qk,Jk)}`, `A ${Qk} ${Qk} 0 0 0 ${dk(Qk,Hk)}`, "Z"].join(" ")
-      }
-  },
-  12893: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      e: () => nk,
-      f: () => ek
-    });
-    var Qk = Gk(68),
-      hk = Gk(19),
-      ck = Gk(12899),
-      xk = Gk(12902),
-      Hk = Gk(4965),
-      Jk = Gk(12859),
-      dk = Gk(12910),
-      Zk = Gk(1612);
-    const jk = 150,
-      Mk = 1e3;
-
-    function nk() {
-      const kk = (0, Zk.q)("wheelClosedDraw");
-      return "zero" === kk || "off" === kk ? kk : "nearZero"
-    }
-
-    function ek(kk, mk) {
-      const [Gk, Zk] = (0, Qk.useState)(!1), [ek, Xk] = (0, Qk.useState)(!1), [Uk, gk] = (0, Qk.useState)(null), [lk, pk] = (0, Qk.useState)(0), qk = (0, Qk.useRef)(null), Ck = (0, Qk.useRef)(kk);
-      Ck.current = kk;
-      const Rk = (0, Qk.useRef)(mk);
-      Rk.current = mk;
-      const Pk = (0, Qk.useRef)(!1),
-        Lk = (0, Qk.useCallback)((() => {
-          Pk.current && (Pk.current = !1, (0, dk.l)(Ck.current))
-        }), []);
-      (0, Qk.useEffect)((() => Lk), [Lk]);
-      const ik = (0, Qk.useCallback)((kk => {
-        const mk = qk.current;
-        Pk.current = !0, (0, dk.v)(kk, Ck.current, null !== mk), null !== mk && (mk(), pk((kk => kk + 1))), Zk(!0)
-      }), []);
-      return (0, Qk.useEffect)((() => {
-        const kk = nk();
-        if ("off" === kk) return void(0, dk.h)();
-        const mk = "nearZero" === kk,
-          Gk = mk ? "closed draw" : "closed raster at opacity 0",
-          Qk = (0, ck.e)(),
-          ek = performance.now();
-        let Uk, lk = !1,
-          pk = () => {},
-          Pk = () => {};
-        const Lk = () => {
-            pk(), Pk(), clearTimeout(Uk)
-          },
-          ik = kk => {
-            lk = !0, Qk.stop(), (0, dk.o)(kk, performance.now() - ek, mk ? .004 : 0)
-          },
-          Ik = kk => {
-            pk = (0, xk.n)(Qk, (mk => {
-              if (Rk.current() || hk.b.get("isAppSkipped")) return mk(), void(Uk = setTimeout((() => {
-                Ik(kk)
-              }), Mk));
-              kk(mk)
-            }))
-          },
-          Tk = () => {
-            Ik((kk => {
-              if ((0, Hk.l)("emote wheel highlight")) return kk(), void ik("its highlight drawn in the join's waits");
-              const Qk = (0, Jk.m)(Ck.current);
-              if (Qk < 0) return kk(), void ik("with no emote to highlight");
-              const hk = () => {
-                qk.current = null, gk(null), Xk(!1)
-              };
-              qk.current = () => {
-                Lk(), hk(), Tk()
-              }, Xk(mk), gk(Qk);
-              const ck = (0, Hk.n)("emote wheel highlight");
-              Pk = (0, xk.e)((() => {
-                Uk = setTimeout((() => {
-                  hk(), (0, dk.r)(Gk, Ck.current), mk && ck(), kk(), ik("with its highlight")
-                }), jk)
-              }))
-            }))
-          };
-        return Ik((kk => {
-          Zk(!0), Xk(mk);
-          const Qk = (0, Hk.n)("emote wheel closed");
-          Pk = (0, xk.e)((() => {
-            Xk(!1), (0, dk.r)(Gk, Ck.current), mk && Qk(), kk(), (0, Hk.l)("emote wheel highlight") ? ik("its highlight drawn in the join's waits") : (0, xk.f)((0, Jk.f)(Ck.current), xk.d).then((() => {
-              lk || Tk()
-            }))
-          }))
-        })), () => {
-          lk = !0, Lk(), Qk.stop(), qk.current = null
-        }
-      }), []), {
-        keptInPlace: Gk,
-        closedDrawing: ek,
-        closedHighlightSlotIdx: Uk,
-        faceKey: lk,
-        noteOpen: ik,
-        noteClose: Lk
-      }
-    }
-  },
-  12952: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk
-    });
-    var Qk = Gk(68),
-      hk = Gk(12837),
-      ck = Gk(4249);
-
-    function xk() {
-      const kk = (0, ck.n)("shopInfo"),
-        [, mk] = (0, Qk.useState)((() => (0, hk.b)(kk)));
-      return (0, ck.k)("shopInfo", (kk => {
-        mk((0, hk.b)(kk))
-      })), !(0, hk.b)(kk)
-    }
-  },
-  12805: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => ck,
-      d: () => xk,
-      h: () => Hk,
-      i: () => hk
-    });
-    var Qk = Gk(12807);
-    const hk = kk => {
-        const mk = [];
-        kk.holdingGun && mk.push({
-          kind: "reload"
-        }), kk.touchscreenActionButton && mk.push({
-          kind: "touchButton",
-          label: kk.touchscreenActionButton
-        });
-        for (const ck of null !== (Gk = null === (hk = kk.customButtons) || void 0 === hk ? void 0 : hk.filter(Qk.h)) && void 0 !== Gk ? Gk : []) {
-          var Gk, hk;
-          mk.push({
-            kind: "customButton",
-            id: ck.id,
-            icon: ck.icon,
-            description: ck.description
-          })
-        }
-        return mk
-      },
-      ck = kk => kk.length >= 2,
-      xk = kk => "specialAction" !== kk.kind,
-      Hk = (kk, mk) => {
-        if (null === kk || null === mk) return kk === mk;
-        if (kk.kind !== mk.kind) return !1;
-        switch (kk.kind) {
-          case "reload":
-            return !0;
-          case "specialAction":
-            return kk.action === mk.action;
-          case "customButton":
-            return kk.id === mk.id && kk.icon === mk.icon;
-          case "touchButton":
-            return kk.label === mk.label
-        }
-      }
-  },
-  12798: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Zk,
-      f: () => nk,
-      g: () => jk,
-      i: () => ek
-    });
-    var Qk = Gk(68),
-      hk = Gk(27),
-      ck = Gk(1905),
-      xk = Gk(12805),
-      Hk = Gk(12812);
-    let Jk = null;
-    const dk = () => Jk,
-      Zk = kk => {
-        (0, xk.h)(Jk, kk) || (Jk = kk, hk.l.Ij(Hk.g, Jk))
-      },
-      jk = () => {
-        const [kk, mk] = (0, Qk.useState)(dk);
-        return (0, ck.h)(Hk.g, mk), kk
-      };
-    let Mk = !1;
-    const nk = kk => {
-        kk !== Mk && (Mk = kk, hk.l.Ij(Hk.i, kk))
-      },
-      ek = () => {
-        const [kk, mk] = (0, Qk.useState)(Mk);
-        return (0, ck.h)(Hk.i, mk), kk
-      }
-  },
-  12812: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      g: () => Qk,
-      i: () => hk,
-      j: () => Hk,
-      k: () => Jk,
-      n: () => dk,
-      q: () => xk
-    });
-    const Qk = "controllerActionHintChanged",
-      hk = "controllerActionWheelHintChanged",
-      ck = "controllerOpenChat",
-      xk = "controllerSneakToggledChanged",
-      Hk = "controllerAttackLatchedChanged",
-      Jk = "controllerDropStackHoldChanged",
-      dk = "controllerPickBlockHintChanged"
-  },
-  12747: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      g: () => ck,
-      k: () => Jk,
-      n: () => Hk
-    });
-    var Qk = Gk(1905),
-      hk = Gk(1849);
-    const ck = "controllerInventoryCursorChanged",
-      xk = {
-        showing: !1,
-        kind: null,
-        holding: !1,
-        slotHasItem: !1,
-        pressHints: null,
-        hasCategories: !1,
-        hasList: !1,
-        openButtonCloses: !1,
-        steppingSlots: !1,
-        quickMoveToHotbar: !1,
-        dropStackHold: null,
-        hotbarPicking: !1
-      },
-      Hk = () => {
-        var kk, mk;
-        return (0, Qk.k)(ck, null !== (kk = null === (mk = (0, hk.f)()) || void 0 === mk ? void 0 : mk.getInventoryCursorState()) && void 0 !== kk ? kk : xk)
-      },
-      Jk = () => {
-        var kk, mk;
-        return null !== (kk = null === (mk = (0, hk.f)()) || void 0 === mk ? void 0 : mk.isPadSteppingSlots()) && void 0 !== kk && kk
-      }
-  },
-  12740: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk,
-      g: () => Hk,
-      k: () => Jk,
-      m: () => xk,
-      p: () => ck,
-      r: () => Zk,
-      t: () => jk
-    });
-    let Qk = null;
-    const hk = new Set,
-      ck = kk => (Qk = kk, () => {
-        if (Qk === kk) {
-          Qk = null;
-          for (const kk of hk) kk()
-        }
-      }),
-      xk = kk => (hk.add(kk), () => {
-        hk.delete(kk)
-      }),
-      Hk = () => Qk,
-      Jk = () => null !== Qk;
-    let dk = null;
-    const Zk = kk => {
-        dk = kk
-      },
-      jk = () => {
-        const kk = dk;
-        return dk = null, kk
-      },
-      Mk = (kk, mk) => {
-        var Gk, Qk;
-        return null !== (Gk = null !== (Qk = kk.find((kk => kk.element === mk))) && void 0 !== Qk ? Qk : kk.find((kk => kk.element.contains(mk)))) && void 0 !== Gk ? Gk : null
-      }
-  },
-  12749: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck,
-      f: () => xk
-    });
-    var Qk = Gk(68);
-    const hk = new WeakMap,
-      ck = kk => {
-        var mk, Gk;
-        return null !== (mk = null === (Gk = hk.get(kk)) || void 0 === Gk ? void 0 : Gk.current) && void 0 !== mk ? mk : null
-      },
-      xk = (kk, mk) => {
-        const Gk = (0, Qk.useRef)(mk);
-        Gk.current = mk;
-        const ck = (0, Qk.useRef)(null);
-        (0, Qk.useEffect)((() => {
-          const mk = kk.current,
-            Qk = ck.current;
-          mk !== Qk && (Qk && hk.get(Qk) === Gk && hk.delete(Qk), ck.current = mk, mk && hk.set(mk, Gk))
-        })), (0, Qk.useEffect)((() => () => {
-          const kk = ck.current;
-          kk && hk.get(kk) === Gk && hk.delete(kk), ck.current = null
-        }), [])
-      }
-  },
-  12936: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => Jk,
-      k: () => Hk
-    });
-    Gk(27);
-    var Qk = Gk(2573),
-      hk = Gk(1849),
-      ck = Gk(1830);
-    const xk = kk => {
-        var mk, Gk;
-        return (0, ck.j)() && null !== (mk = null === (Gk = (0, hk.f)()) || void 0 === Gk ? void 0 : Gk.getGlyphForNoaAction(kk)) && void 0 !== mk ? mk : null
-      },
-      Hk = "controllerGlyph:",
-      Jk = kk => kk.startsWith(Hk);
-    ck.b, Qk.i, Qk.e
-  },
-  12206: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      d: () => Jk,
-      e: () => ck
-    });
-    const Qk = (kk, mk) => {
-        var Gk, Qk;
-        return null !== (Gk = kk && (null === (Qk = Object.getOwnPropertyDescriptor(kk, mk)) || void 0 === Qk ? void 0 : Qk.get)) && void 0 !== Gk ? Gk : null
-      },
-      hk = kk => {
-        const mk = kk.vendorName;
-        return "string" === typeof mk ? mk : void 0
-      },
-      ck = kk => {
-        const mk = kk;
-        return {
-          index: mk.index,
-          id: mk.id,
-          connected: mk.connected,
-          mapping: mk.mapping,
-          buttons: Array.from(mk.buttons, (kk => ({
-            pressed: kk.pressed,
-            value: kk.value
-          }))),
-          axes: Array.from(mk.axes),
-          vendorName: hk(kk)
-        }
-      },
-      xk = ((kk, mk) => {
-        const Gk = Qk(kk, "index"),
-          ck = Qk(kk, "id"),
-          xk = Qk(kk, "connected"),
-          Hk = Qk(kk, "mapping"),
-          Jk = Qk(kk, "buttons"),
-          dk = Qk(kk, "axes"),
-          Zk = Qk(mk, "pressed"),
-          jk = Qk(mk, "value");
-        return Gk && ck && xk && Hk && Jk && dk && Zk && jk ? kk => {
-          const mk = Jk.call(kk),
-            Qk = dk.call(kk),
-            Mk = {
-              index: Number(Gk.call(kk)),
-              id: String(ck.call(kk)),
-              connected: !0 === xk.call(kk),
-              mapping: String(Hk.call(kk)),
-              buttons: [],
-              axes: [],
-              vendorName: hk(kk)
-            };
-          for (let Gk = 0; Gk < mk.length; Gk++) Mk.buttons.push({
-            pressed: !0 === Zk.call(mk[Gk]),
-            value: Number(jk.call(mk[Gk]))
-          });
-          for (let Gk = 0; Gk < Qk.length; Gk++) Mk.axes.push(Number(Qk[Gk]));
-          return Mk
-        } : null
-      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
-      Hk = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
-      Jk = () => Hk ? Hk.call(navigator) : []
-  },
-  12203: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      e: () => Qk,
-      h: () => ck,
-      j: () => hk
-    });
-    const Qk = {
-        min: .1,
-        max: .3
-      },
-      hk = 1e3,
-      ck = 100;
-    class xk {
-      constructor() {
-        this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
-      }
-      observe(kk, mk) {
-        const Gk = null === this.lastMs ? 0 : Math.min(Math.max(0, mk - this.lastMs), ck);
-        this.lastMs = mk;
-        const xk = Math.hypot(kk.x, kk.y);
-        if (xk >= Qk.max) return this.anchor = null, void(this.returning = !0);
-        xk >= Qk.min || (this.returning = !1);
-        const Hk = this.anchor;
-        if (!Hk || Math.hypot(kk.x - Hk.x, kk.y - Hk.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
-          x: kk.x,
-          y: kk.y
-        }, this.steadyMs = 0, void(this.anchorLearned = !1);
-        if (this.steadyMs += Gk, this.steadyMs < hk) return;
-        const Jk = Math.max(xk, Math.hypot(Hk.x, Hk.y));
-        Jk < Qk.min ? this.deadzone = 0 : this.returning && (this.deadzone = Jk + .05, this.anchorLearned = !0)
-      }
-      getDeadzone() {
-        return this.deadzone
-      }
-      apply(kk) {
-        return Math.hypot(kk.x, kk.y) < this.deadzone ? {
-          x: 0,
-          y: 0
-        } : kk
-      }
-    }
-  },
-  12208: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
-    });
-    const Qk = kk => ({
-        pressed: kk,
-        value: kk ? 1 : 0
-      }),
-      hk = kk => {
-        const mk = mk => {
-            var Gk;
-            return null !== (Gk = kk.buttons[mk]) && void 0 !== Gk ? Gk : Qk(!1)
-          },
-          Gk = mk => {
-            var Gk;
-            return null !== (Gk = kk.axes[mk]) && void 0 !== Gk ? Gk : 0
-          },
-          hk = kk.axes.length > 9,
-          ck = hk ? (kk => {
-            const mk = 0 !== kk;
-            return {
-              up: mk && (kk >= -1 && kk < -.7 || kk >= .95 && kk <= 1),
-              right: mk && kk >= -.75 && kk < -.1,
-              down: mk && kk >= -.2 && kk < .45,
-              left: mk && kk >= .4 && kk <= 1
-            }
-          })(Gk(9)) : {
-            up: Gk(5) < -.5,
-            down: Gk(5) > .5,
-            left: Gk(4) < -.5,
-            right: Gk(4) > .5
-          };
-        return {
-          ...kk,
-          mapping: "standard",
-          buttons: [mk(1), mk(2), mk(0), mk(3), mk(4), mk(5), mk(6), mk(7), mk(8), mk(9), mk(10), mk(11), Qk(ck.up), Qk(ck.down), Qk(ck.left), Qk(ck.right), mk(12)],
-          axes: [Gk(0), Gk(1), Gk(2), Gk(hk ? 5 : 3)]
-        }
-      }
-  },
-  12884: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => xk,
-      k: () => ck,
-      n: () => Qk,
-      p: () => Hk,
-      q: () => dk,
-      u: () => Zk
-    });
-    const Qk = "controllerActionWheelOpen",
-      hk = "controllerActionWheelAim",
-      ck = "controllerActionWheelCommit",
-      xk = "controllerActionWheelClose",
-      Hk = "controllerActionWheelPick";
-    let Jk = !1;
-    const dk = () => Jk,
-      Zk = kk => {
-        Jk = kk
-      }
-  },
-  12880: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck,
-      g: () => hk
-    });
-    let Qk = 0;
-    const hk = () => {
-        Qk++
-      },
-      ck = () => Qk
-  },
-  12764: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      h: () => hk,
-      i: () => xk,
-      m: () => ck,
-      n: () => Qk,
-      r: () => dk
-    });
-    const Qk = "controllerQuickChatWheelOpen",
-      hk = "controllerQuickChatWheelAim",
-      ck = "controllerQuickChatWheelCommit",
-      xk = "controllerQuickChatWheelClose";
-    let Hk = !1;
-    const Jk = () => Hk,
-      dk = kk => {
-        Hk = kk
-      }
-  },
-  12923: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return 0 === kk.length ? 0 : kk[Math.min(kk.length - 1, Math.floor(mk * kk.length))]
-    }
-
-    function hk(kk) {
-      return kk.toFixed(1)
-    }
-    Gk.d(mk, {
-      c: () => hk,
-      d: () => Qk
-    })
-  },
-  12910: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => lk,
-      F: () => pk,
-      I: () => ek,
-      M: () => Sk,
-      O: () => nk,
-      b: () => Uk,
-      d: () => Xk,
-      h: () => qk,
-      l: () => Ek,
-      o: () => gk,
-      r: () => Dk,
-      v: () => wk,
-      y: () => Lk
-    });
-    var Qk = Gk(27),
-      hk = Gk(12919),
-      ck = Gk(12923),
-      xk = Gk(1612);
-    const Hk = 40;
-    let Jk = !1,
-      dk = null,
-      Zk = null,
-      jk = 0;
-
-    function Mk() {
-      let kk = 0;
-      return mk => {
-        kk >= Hk || (kk++, (0, xk.m)("frame", `${mk} at ${(0,ck.c)(performance.now())} ms${kk===Hk?" (last of these lines)":""}`))
-      }
-    }
-
-    function nk() {
-      if (jk = 0, Jk) return;
-      Jk = !0, document.hidden && (dk = performance.now()), document.addEventListener("visibilitychange", (() => {
-        document.hidden ? (dk = performance.now(), Zk = null) : Zk = performance.now()
-      }));
-      const kk = Mk();
-      Qk.l.subscribe("cameraZoomSet", (mk => {
-        0 === jk && mk > 0 ? kk(`zoom left first person (to ${mk.toFixed(1)})`) : jk > 0 && 0 === mk && kk("zoom back to first person"), jk = mk
-      }));
-      const mk = Mk(),
-        Gk = {
-          requestEmoteWheelHoldOpen: "held key",
-          requestToggleEmoteWheel: "toggle",
-          requestEmoteWheelPadOpen: "pad",
-          requestEmoteRepeatLast: "pad tap, or the last emote"
-        };
-      for (const [hk, ck] of Object.entries(Gk)) Qk.l.subscribe(hk, (() => {
-        mk(`emote wheel asked for (${ck})`)
-      }))
-    }
-
-    function ek(kk, mk, Gk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `${kk} prewarm ${mk} after ${Math.round(Gk)} ms, at ${(0,ck.c)(performance.now())} ms`)
-    }
-
-    function Xk(kk, mk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `chat effect prewarm scope ${kk}, worn in the room: [${mk.join(", ")}], at ${(0,ck.c)(performance.now())} ms`)
-    }
-
-    function Uk(kk, mk, Gk) {
-      if ((0, xk.u)("frame")) {
-        const Qk = "menu" === Gk ? "for the menu's tiles" : "for a player present";
-        (0, xk.m)("frame", `chat effect prewarm drew ${kk} ${Qk} after ${Math.round(mk)} ms, at ${(0,ck.c)(performance.now())} ms`)
-      }
-    }
-
-    function gk(kk, mk, Gk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `emote wheel drawn closed (opacity ${Gk}) ${kk} after ${Math.round(mk)} ms, at ${(0,ck.c)(performance.now())} ms`)
-    }
-
-    function lk(kk, mk, Gk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `join wait prewarm ${kk} ${mk} after ${Math.round(Gk)} ms, at ${(0,ck.c)(performance.now())} ms`)
-    }
-
-    function pk(kk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `join wait prewarm off (${kk}), at ${(0,ck.c)(performance.now())} ms`)
-    }
-
-    function qk() {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,ck.c)(performance.now())} ms`)
-    }
-    const Ck = 1e3,
-      Rk = 5e3,
-      Pk = {
-        watching: !1,
-        longestMs: 0,
-        frames: 0
-      };
-
-    function Lk(kk) {
-      var mk;
-      Pk.watching && (Pk.frames++, Pk.longestMs = Math.max(Pk.longestMs, kk), null !== (mk = Tk) && void 0 !== mk && mk.tailOver && ak())
-    }
-    let ik = "unknown",
-      Ik = null,
-      Tk = null,
-      vk = 0;
-
-    function Sk(kk) {
-      ik = kk
-    }
-
-    function uk(kk) {
-      return kk.join(",")
-    }
-
-    function Dk(kk, mk) {
-      Ik = {
-        atMs: performance.now(),
-        by: kk,
-        slots: uk(mk)
-      }
-    }
-
-    function ak() {
-      var kk;
-      const mk = Tk;
-      if (null === mk) return;
-      Tk = null, null !== mk.timer && clearTimeout(mk.timer);
-      const {
-        longestMs: Gk,
-        frames: Qk
-      } = Pk;
-      Pk.watching = !1;
-      const hk = performance.now(),
-        Jk = null !== (kk = mk.closedMs) && void 0 !== kk ? kk : hk,
-        dk = `to ${Math.round(hk-Jk)} ms after its close ${Math.round(Jk-mk.openedMs)} ms in`,
-        Zk = 0 === Qk ? "no drawn frames counted" : `longest frame ${(0,ck.c)(Gk)} ms of ${Qk}`;
-      vk++, (0, xk.m)("frame", `${mk.text}; ${Zk} ${dk}${vk===Hk?" (last of these lines)":""}`)
-    }
-
-    function wk(kk, mk, Gk) {
-      if (null !== Tk && null === Tk.closedMs) return;
-      if (ak(), !(0, xk.u)("frame") || vk >= Hk) return;
-      const Qk = performance.now(),
-        Jk = (0, hk.c)(),
-        jk = [`emote wheel opened (${kk}) at ${(0,ck.c)(Qk)} ms`];
-      null === Ik ? jk.push("never drawn before", null === Jk ? "no render loss" : "a render loss before") : jk.push(`last drawn ${Math.round(Qk-Ik.atMs)} ms before (${Ik.by})`, Ik.slots === uk(mk) ? "slots same" : "slots changed", null !== Jk && Jk >= Ik.atMs ? "a render loss since" : "no render loss since"), jk.push(Gk ? "face drawn afresh" : "face same", function(kk) {
-        return null === dk ? "page not hidden since the frame topic started" : null === Zk ? `page hidden ${Math.round(kk-dk)} ms before, not shown since` : `page last hidden ${Math.round(kk-dk)} ms before (for ${Math.round(Zk-dk)} ms)`
-      }(Qk), `backend ${ik}`), Tk = {
-        openedMs: Qk,
-        closedMs: null,
-        tailOver: !1,
-        text: jk.join(", "),
-        timer: null
-      }, Pk.longestMs = 0, Pk.frames = 0, Pk.watching = !0
-    }
-
-    function Ek(kk) {
-      Dk("open", kk);
-      const mk = Tk;
-      null !== mk && null === mk.closedMs && (mk.closedMs = performance.now(), mk.timer = setTimeout((() => {
-        mk.tailOver = !0, mk.timer = setTimeout(ak, Rk)
-      }), Ck))
-    }
-  },
-  12899: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Uk
-    });
-    var Qk = Gk(1542),
-      hk = Gk(2308),
-      ck = Gk(12206),
-      xk = Gk(1852),
-      Hk = Gk(12203),
-      Jk = Gk(1865),
-      dk = Gk(12208),
-      Zk = Gk(1181);
-    const jk = 2e3,
-      Mk = 300,
-      nk = .25,
-      ek = ["keydown", "keyup", "pointerdown", "pointerup", "pointercancel", "touchstart", "wheel"],
-      Xk = ["pointermove", "touchmove"];
-
-    function Uk() {
-      let kk = performance.now();
-      const mk = function(kk) {
-          const mk = new Map,
-            Gk = (Gk, Qk, hk) => {
-              var ck;
-              if ("standard" === Gk.mapping) return Gk.axes.slice(0, 4);
-              if (!(0, xk.c)(Gk, kk)) return [];
-              const Jk = `${Qk}:${Gk.id}`,
-                dk = null !== (ck = mk.get(Jk)) && void 0 !== ck ? ck : {
-                  sinceMs: [null, null, null, null],
-                  counts: [!1, !1, !1, !1]
-                };
-              return mk.set(Jk, dk), Gk.axes.slice(0, 4).map(((kk, mk) => {
-                if (!dk.counts[mk]) {
-                  var Gk;
-                  const Qk = Math.abs(kk) <= nk ? null !== (Gk = dk.sinceMs[mk]) && void 0 !== Gk ? Gk : hk : null;
-                  dk.sinceMs[mk] = Qk, dk.counts[mk] = null !== Qk && hk - Qk >= Hk.j
-                }
-                return dk.counts[mk] ? kk : 0
-              }))
-            };
-          return () => function(kk) {
-            let mk = [];
-            try {
-              mk = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
-            } catch {
-              return !1
-            }
-            const Gk = performance.now();
-            for (const [Qk, hk] of Array.from(mk).entries()) {
-              if (!hk) continue;
-              const mk = (0, ck.e)(hk),
-                xk = (0, Jk.g)(mk) ? (0, dk.b)(mk) : mk,
-                Hk = kk(xk, Qk, Gk);
-              if (xk.buttons.some((kk => kk.pressed)) || Hk.some((kk => Math.abs(kk) > nk))) return !0
-            }
-            return !1
-          }(Gk)
-        }((0, xk.d)()),
-        Gk = new Set,
-        Uk = new Set,
-        gk = mk => {
-          kk = performance.now(), mk instanceof KeyboardEvent ? "keyup" === mk.type ? ("Meta" === mk.key && Gk.clear(), Gk.delete(mk.code)) : mk.metaKey || Gk.add(mk.code) : "pointerdown" === mk.type ? Uk.add(mk.pointerId) : "pointerup" !== mk.type && "pointercancel" !== mk.type || Uk.delete(mk.pointerId)
-        },
-        lk = () => {
-          Gk.clear(), Uk.clear()
-        };
-      for (const Qk of ek) window.addEventListener(Qk, gk, {
-        capture: !0,
-        passive: !0
-      });
-      const pk = Xk.map((kk => (0, Zk.d)(kk, gk)));
-      return window.addEventListener("blur", lk), {
-        pollMsUntilIdle: () => {
-          const ck = performance.now();
-          return (Gk.size > 0 || Uk.size > 0 || "visible" !== document.visibilityState || (0, hk.f)(document.activeElement) || mk()) && (kk = ck), Math.max(0, kk + ((0, Qk.p)() ? Mk : jk) - ck)
-        },
-        stop: () => {
-          for (const kk of ek) window.removeEventListener(kk, gk, {
-            capture: !0
-          });
-          for (const kk of pk) kk();
-          window.removeEventListener("blur", lk)
-        }
-      }
-    }
-  },
-  12837: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk
-    });
-    var Qk = Gk(12840),
-      hk = Gk(745),
-      ck = Gk(822);
-
-    function xk(kk) {
-      var mk, Gk;
-      if ((0, hk.F)(kk)) return !0;
-      const xk = null !== (mk = null === (Gk = ck.siteUsedData[ck.siteUsed]) || void 0 === Gk ? void 0 : Gk.adConfig.showRewardedAds) && void 0 !== mk && mk;
-      for (const hk in kk) {
-        const mk = kk[hk];
-        if (null !== mk && void 0 !== mk && mk.items)
-          for (const kk in mk.items)
-            if ((0, Qk.i)(mk.items[kk], xk)) return !1
-      }
-      return !0
-    }
-  },
-  12928: () => {}
+  12082: (VV, GV, FV) => {
+    var kV = FV(10735);
+    GV.e = {
+      prefix: kV.prefix,
+      iconName: kV.iconName,
+      icon: [kV.width, kV.height, kV.aliases, kV.unicode, kV.svgPathData]
+    }, GV.h = GV.e, kV.prefix, kV.iconName, kV.width, kV.height, kV.aliases, kV.unicode, kV.svgPathData, kV.aliases
+  }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

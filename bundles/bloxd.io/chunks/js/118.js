@@ -1,252 +1,252 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  7719: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => JI,
-      d: () => BI
+  7918: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => eV,
+      e: () => gV
     });
-    var AI = eI(1309),
-      XI = eI.n(AI),
-      aI = eI(73),
-      KI = eI(1438),
-      SI = eI(7723),
-      fI = eI(2492),
-      GI = eI(4126),
-      uI = eI(7726),
-      yI = eI(1336);
-    const TI = new WeakMap;
-    let HI = 0;
+    var kV = FV(1414),
+      iV = FV.n(kV),
+      lV = FV(76),
+      fV = FV(1565),
+      KV = FV(7922),
+      yV = FV(2605),
+      IV = FV(4304),
+      dV = FV(7931),
+      XV = FV(1444);
+    const MV = new WeakMap;
+    let LV = 0;
 
-    function vI(II) {
-      let LI = TI.get(II);
-      return void 0 === LI && (LI = HI++, TI.set(II, LI)), LI
+    function jV(VV) {
+      let GV = MV.get(VV);
+      return void 0 === GV && (GV = LV++, MV.set(VV, GV)), GV
     }
 
-    function cI(II) {
+    function RV(VV) {
       let {
-        piece: LI
-      } = II;
-      return "space" === LI.kind ? (0, yI.jsx)(yI.Fragment, {
-        children: LI.text
-      }) : (0, yI.jsx)("span", {
+        piece: GV
+      } = VV;
+      return "space" === GV.kind ? (0, XV.jsx)(XV.Fragment, {
+        children: GV.text
+      }) : (0, XV.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${LI.delayMs}ms`
+          "--word-delay": `${GV.delayMs}ms`
         },
-        children: (0, yI.jsx)(SI.d, {
-          text: "icon" === LI.kind ? `[[${LI.icon}]]` : LI.text
+        children: (0, XV.jsx)(KV.c, {
+          text: "icon" === GV.kind ? `[[${GV.icon}]]` : GV.text
         })
       })
     }
 
-    function JI(II) {
+    function eV(VV) {
       let {
-        display: LI
-      } = II;
+        display: GV
+      } = VV;
       const {
-        selectedLanguage: eI
-      } = (0, KI.C)(), AI = (0, aI.useMemo)((() => (0, uI.b)((0, uI.e)(LI).plan.pieces)), [LI, eI.code]);
-      return (0, yI.jsxs)("div", {
-        className: XI()("Dialogue", {
-          DialogueAnimateIn: !1 !== LI.animateIn
+        selectedLanguage: FV
+      } = (0, fV.D)(), kV = (0, lV.useMemo)((() => (0, dV.d)((0, dV.e)(GV).plan.pieces)), [GV, FV.code]);
+      return (0, XV.jsxs)("div", {
+        className: iV()("Dialogue", {
+          DialogueAnimateIn: !1 !== GV.animateIn
         }),
-        children: [LI.speakerName && (0, yI.jsx)(fI.b, {
-          text: LI.speakerName,
+        children: [GV.speakerName && (0, XV.jsx)(yV.c, {
+          text: GV.speakerName,
           className: "DialogueSpeaker"
-        }), (0, yI.jsx)("p", {
+        }), (0, XV.jsx)("p", {
           className: "DialogueLine",
-          children: AI.map(((II, LI) => 1 === II.length && "space" === II[0].kind ? II[0].text : (0, yI.jsx)("span", {
+          children: kV.map(((VV, GV) => 1 === VV.length && "space" === VV[0].kind ? VV[0].text : (0, XV.jsx)("span", {
             className: "DialogueGlue",
-            children: II.map(((II, LI) => (0, yI.jsx)(cI, {
-              piece: II
-            }, LI)))
-          }, LI)))
+            children: VV.map(((VV, GV) => (0, XV.jsx)(RV, {
+              piece: VV
+            }, GV)))
+          }, GV)))
         })]
       })
     }
-    const BI = (0, aI.memo)((function() {
-      const II = (0, GI.j)("dialogue");
-      return (0, yI.jsx)("div", {
+    const gV = (0, lV.memo)((function() {
+      const VV = (0, IV.l)("dialogue");
+      return (0, XV.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: II && (0, yI.jsx)(JI, {
-          display: II
-        }, vI(II))
+        children: VV && (0, XV.jsx)(eV, {
+          display: VV
+        }, jV(VV))
       })
     }))
   },
-  7723: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => SI
+  7922: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV
     });
-    var AI = eI(73),
-      XI = eI(435),
-      aI = eI(2706),
-      KI = eI(1336);
+    var kV = FV(76),
+      iV = FV(481),
+      lV = FV(2812),
+      fV = FV(1444);
 
-    function SI(II) {
+    function KV(VV) {
       let {
-        text: LI
-      } = II;
-      const eI = [];
-      let SI = "";
-      return (0, XI.Oc)(LI).forEach(((II, LI) => {
-        if ("string" === typeof II || !(0, aI.e)(II.icon)) return void(SI += "string" === typeof II ? II : II.icon);
-        const XI = Math.max(0, SI.trimEnd().search(/\S{1,12}$/));
-        eI.push((0, KI.jsxs)(AI.Fragment, {
-          children: [SI.slice(0, XI), (0, KI.jsxs)("span", {
+        text: GV
+      } = VV;
+      const FV = [];
+      let KV = "";
+      return (0, iV.Vc)(GV).forEach(((VV, GV) => {
+        if ("string" === typeof VV || !(0, lV.f)(VV.icon)) return void(KV += "string" === typeof VV ? VV : VV.icon);
+        const iV = Math.max(0, KV.trimEnd().search(/\S{1,12}$/));
+        FV.push((0, fV.jsxs)(kV.Fragment, {
+          children: [KV.slice(0, iV), (0, fV.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [SI.slice(XI), (0, KI.jsx)("span", {
+            children: [KV.slice(iV), (0, fV.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": II.icon,
-              children: (0, KI.jsx)(aI.b, {
-                itemName: II.icon,
+              "aria-label": VV.icon,
+              children: (0, fV.jsx)(lV.e, {
+                itemName: VV.icon,
                 amount: 0
               })
             })]
           })]
-        }, LI)), SI = ""
-      })), eI.push(SI), (0, KI.jsx)(KI.Fragment, {
-        children: eI
+        }, GV)), KV = ""
+      })), FV.push(KV), (0, fV.jsx)(fV.Fragment, {
+        children: FV
       })
     }
   },
-  7649: (II, LI, eI) => {
-    eI.d(LI, {
-      e: () => hI,
-      b: () => BI
+  7827: (VV, GV, FV) => {
+    FV.d(GV, {
+      h: () => YV,
+      d: () => gV
     });
-    var AI = eI(73),
-      XI = eI(1840),
-      aI = eI(2492),
-      KI = eI(7651),
-      SI = eI(1336);
-    const fI = (0, AI.memo)((function(II) {
+    var kV = FV(76),
+      iV = FV(1966),
+      lV = FV(2605),
+      fV = FV(7832),
+      KV = FV(1444);
+    const yV = (0, kV.memo)((function(VV) {
       let {
-        initialParameters: LI
-      } = II;
-      const eI = (0, AI.useRef)(null),
-        XI = (0, AI.useRef)(null),
-        fI = (0, AI.useRef)(0),
-        GI = (0, AI.useRef)(null),
-        uI = LI.description,
-        yI = LI.EX,
+        initialParameters: GV
+      } = VV;
+      const FV = (0, kV.useRef)(null),
+        iV = (0, kV.useRef)(null),
+        yV = (0, kV.useRef)(0),
+        IV = (0, kV.useRef)(null),
+        dV = GV.description,
+        XV = GV.Fl,
         {
-          scale: TI,
-          rotation: HI
-        } = null !== LI && void 0 !== LI ? LI : {},
-        vI = (0, KI.d)();
-      return (0, AI.useEffect)((() => {
-        const II = vI.onFrame((() => {
-          const II = vI.getState();
-          if (!II.isActive || !eI.current || !XI.current) return;
-          const LI = II.state;
-          if (eI.current.value = LI.progress, LI.clickCount > fI.current) {
-            fI.current = LI.clickCount;
-            const II = XI.current;
-            II.classList.add("pulse"), GI.current = setTimeout((() => {
-              II.classList.remove("pulse")
+          scale: MV,
+          rotation: LV
+        } = null !== GV && void 0 !== GV ? GV : {},
+        jV = (0, fV.g)();
+      return (0, kV.useEffect)((() => {
+        const VV = jV.onFrame((() => {
+          const VV = jV.getState();
+          if (!VV.isActive || !FV.current || !iV.current) return;
+          const GV = VV.state;
+          if (FV.current.value = GV.progress, GV.clickCount > yV.current) {
+            yV.current = GV.clickCount;
+            const VV = iV.current;
+            VV.classList.add("pulse"), IV.current = setTimeout((() => {
+              VV.classList.remove("pulse")
             }), 100)
           }
         }));
         return () => {
-          clearTimeout(GI.current), II()
+          clearTimeout(IV.current), VV()
         }
-      }), [vI]), (0, SI.jsx)(SI.Fragment, {
-        children: (0, SI.jsxs)("div", {
+      }), [jV]), (0, KV.jsx)(KV.Fragment, {
+        children: (0, KV.jsxs)("div", {
           className: "QTEProgressBarWrapper",
           style: {
-            ...null !== TI && {
-              "--scale": TI
+            ...null !== MV && {
+              "--scale": MV
             },
-            ...null !== HI && {
-              "--rotation": `${HI}deg`
+            ...null !== LV && {
+              "--rotation": `${LV}deg`
             }
           },
-          children: [(0, SI.jsx)("progress", {
+          children: [(0, KV.jsx)("progress", {
             id: "catch",
             max: 100,
             className: "QTEProgressBar",
-            ref: eI
-          }), (0, SI.jsx)("span", {
+            ref: FV
+          }), (0, KV.jsx)("span", {
             className: "QTEProgressBarInteractionIndicator",
-            ref: XI,
-            children: (0, SI.jsx)(aI.b, {
+            ref: iV,
+            children: (0, KV.jsx)(lV.c, {
               text: [{
-                icon: yI
+                icon: XV
               }]
             })
-          }), (0, SI.jsx)("div", {
+          }), (0, KV.jsx)("div", {
             className: "QTEProgressBarDescription",
-            children: (0, SI.jsx)(aI.b, {
-              text: uI
+            children: (0, KV.jsx)(lV.c, {
+              text: dV
             })
           })]
         })
       })
     }));
-    var GI = eI(1309),
-      uI = eI.n(GI);
-    const yI = 2 * Math.PI * 90,
-      TI = (0, AI.memo)((function(II) {
+    var IV = FV(1414),
+      dV = FV.n(IV);
+    const XV = 2 * Math.PI * 90,
+      MV = (0, kV.memo)((function(VV) {
         let {
-          initialParameters: LI
-        } = II;
-        const eI = (0, AI.useRef)(null),
-          XI = (0, AI.useRef)(null),
-          fI = (0, AI.useRef)(null),
-          GI = LI.label,
-          TI = LI.icon,
-          HI = LI.rX,
+          initialParameters: GV
+        } = VV;
+        const FV = (0, kV.useRef)(null),
+          iV = (0, kV.useRef)(null),
+          yV = (0, kV.useRef)(null),
+          IV = GV.label,
+          MV = GV.icon,
+          LV = GV.fl,
           {
-            scale: vI,
-            rotation: cI,
-            RX: JI
-          } = null !== LI && void 0 !== LI ? LI : {},
-          BI = (0, KI.d)();
-        return (0, AI.useEffect)((() => {
-          const II = BI.onFrame((() => {
-            var II, LI;
-            const AI = BI.getState();
-            if (!AI.isActive || !XI.current) return;
-            const aI = AI.state,
-              KI = null !== (II = aI.timeRemaining) && void 0 !== II ? II : 0,
-              SI = null !== (LI = aI.YX) && void 0 !== LI ? LI : 1,
-              GI = yI * (1 - KI / SI);
-            XI.current.style.strokeDashoffset = `${GI}`, eI.current && (eI.current.style.opacity = KI > 0 ? "1" : "0"), fI.current && HI && (fI.current.textContent = `${(KI/1e3).toFixed(1)}s`)
+            scale: jV,
+            rotation: RV,
+            Kl: eV
+          } = null !== GV && void 0 !== GV ? GV : {},
+          gV = (0, fV.g)();
+        return (0, kV.useEffect)((() => {
+          const VV = gV.onFrame((() => {
+            var VV, GV;
+            const kV = gV.getState();
+            if (!kV.isActive || !iV.current) return;
+            const lV = kV.state,
+              fV = null !== (VV = lV.timeRemaining) && void 0 !== VV ? VV : 0,
+              KV = null !== (GV = lV.il) && void 0 !== GV ? GV : 1,
+              IV = XV * (1 - fV / KV);
+            iV.current.style.strokeDashoffset = `${IV}`, FV.current && (FV.current.style.opacity = fV > 0 ? "1" : "0"), yV.current && LV && (yV.current.textContent = `${(fV/1e3).toFixed(1)}s`)
           }));
           return () => {
-            II()
+            VV()
           }
-        }), [BI, HI]), (0, SI.jsxs)("div", {
+        }), [gV, LV]), (0, KV.jsxs)("div", {
           className: "QTETimedClick",
-          ref: eI,
+          ref: FV,
           style: {
-            ...null !== vI && {
-              "--scale": vI
+            ...null !== jV && {
+              "--scale": jV
             },
-            ...null !== cI && {
-              "--rotation": `${cI}deg`
+            ...null !== RV && {
+              "--rotation": `${RV}deg`
             }
           },
-          children: [(0, SI.jsxs)("div", {
+          children: [(0, KV.jsxs)("div", {
             className: "QTETimedClickCircleContainer",
-            children: [(0, SI.jsxs)("svg", {
+            children: [(0, KV.jsxs)("svg", {
               className: "QTETimedClickCircularProgress",
               viewBox: "0 0 200 200",
-              children: [(0, SI.jsx)("circle", {
+              children: [(0, KV.jsx)("circle", {
                 className: "QTETimedClickProgressTrack",
                 cx: "100",
                 cy: "100",
                 r: 90,
                 fill: "none",
                 strokeWidth: "12"
-              }), (0, SI.jsx)("circle", {
+              }), (0, KV.jsx)("circle", {
                 className: "QTETimedClickProgressArc",
                 cx: "100",
                 cy: "100",
@@ -254,80 +254,80 @@ export const modules = {
                 fill: "none",
                 strokeWidth: "12",
                 strokeLinecap: "square",
-                strokeDasharray: yI,
-                ref: XI
+                strokeDasharray: XV,
+                ref: iV
               })]
-            }), (0, SI.jsx)("div", {
+            }), (0, KV.jsx)("div", {
               className: "QTETimedClickCenterContent",
-              children: (0, SI.jsx)(aI.b, {
+              children: (0, KV.jsx)(lV.c, {
                 text: [{
-                  icon: TI
+                  icon: MV
                 }],
-                className: uI()("QTETimedClickInnerText", {
-                  QTETimedClickBreathe: JI
+                className: dV()("QTETimedClickInnerText", {
+                  QTETimedClickBreathe: eV
                 })
               })
             })]
-          }), (0, SI.jsxs)("div", {
+          }), (0, KV.jsxs)("div", {
             className: "QTETimedClickRightTextContainer",
-            children: [(0, SI.jsx)(aI.b, {
-              text: GI,
+            children: [(0, KV.jsx)(lV.c, {
+              text: IV,
               className: "QTETimedClickLabelText"
-            }), HI && (0, SI.jsx)("span", {
+            }), LV && (0, KV.jsx)("span", {
               className: "QTETimedClickTimeText",
-              ref: fI
+              ref: yV
             })]
           })]
         })
       })),
-      HI = (0, AI.memo)((function(II) {
+      LV = (0, kV.memo)((function(VV) {
         let {
-          initialParameters: LI
-        } = II;
-        const eI = (0, AI.useRef)(null),
-          XI = (0, AI.useRef)(null),
-          fI = (0, AI.useRef)(null),
-          GI = (0, AI.useRef)(!1),
-          uI = LI.description,
-          yI = null === LI || void 0 === LI ? void 0 : LI.icon,
-          TI = (0, KI.d)();
-        return (0, AI.useEffect)((() => {
-          const II = TI.onFrame((() => {
-            const II = TI.getState();
-            if (!II.isActive) return;
-            const LI = II.state;
-            if (eI.current) {
-              const II = 100 * (LI.catchZonePosition - LI.tX / 2);
-              eI.current.style.left = `${II}%`, eI.current.style.width = 100 * LI.tX + "%", LI.isCatching !== GI.current && (GI.current = LI.isCatching, LI.isCatching ? eI.current.classList.add("catching") : eI.current.classList.remove("catching"))
+          initialParameters: GV
+        } = VV;
+        const FV = (0, kV.useRef)(null),
+          iV = (0, kV.useRef)(null),
+          yV = (0, kV.useRef)(null),
+          IV = (0, kV.useRef)(!1),
+          dV = GV.description,
+          XV = null === GV || void 0 === GV ? void 0 : GV.icon,
+          MV = (0, fV.g)();
+        return (0, kV.useEffect)((() => {
+          const VV = MV.onFrame((() => {
+            const VV = MV.getState();
+            if (!VV.isActive) return;
+            const GV = VV.state;
+            if (FV.current) {
+              const VV = 100 * (GV.catchZonePosition - GV.Il / 2);
+              FV.current.style.left = `${VV}%`, FV.current.style.width = 100 * GV.Il + "%", GV.isCatching !== IV.current && (IV.current = GV.isCatching, GV.isCatching ? FV.current.classList.add("catching") : FV.current.classList.remove("catching"))
             }
-            XI.current && (XI.current.style.left = 100 * LI.moverPosition + "%"), fI.current && (fI.current.value = LI.progress)
+            iV.current && (iV.current.style.left = 100 * GV.moverPosition + "%"), yV.current && (yV.current.value = GV.progress)
           }));
           return () => {
-            II()
+            VV()
           }
-        }), [TI]), (0, SI.jsxs)("div", {
+        }), [MV]), (0, KV.jsxs)("div", {
           className: "QTEGravityBar",
-          children: [(0, SI.jsx)("div", {
+          children: [(0, KV.jsx)("div", {
             className: "QTEGravityBarDescription",
-            children: (0, SI.jsx)(aI.b, {
-              text: uI
+            children: (0, KV.jsx)(lV.c, {
+              text: dV
             })
-          }), (0, SI.jsx)("progress", {
+          }), (0, KV.jsx)("progress", {
             max: 100,
             className: "QTEGravityBarProgress",
-            ref: fI
-          }), (0, SI.jsxs)("div", {
+            ref: yV
+          }), (0, KV.jsxs)("div", {
             className: "QTEGravityBarTrack",
-            children: [(0, SI.jsx)("div", {
+            children: [(0, KV.jsx)("div", {
               className: "QTEGravityBarCatchZone",
-              ref: eI
-            }), (0, SI.jsx)("div", {
+              ref: FV
+            }), (0, KV.jsx)("div", {
               className: "QTEGravityBarMover",
-              ref: XI,
-              children: (0, SI.jsx)("span", {
-                children: yI && (0, SI.jsx)(aI.b, {
+              ref: iV,
+              children: (0, KV.jsx)("span", {
+                children: XV && (0, KV.jsx)(lV.c, {
                   text: [{
-                    icon: yI,
+                    icon: XV,
                     style: {
                       fontSize: "4rem"
                     }
@@ -338,463 +338,463 @@ export const modules = {
           })]
         })
       }));
-    var vI = eI(725);
-    const cI = (0, AI.memo)((function(II) {
+    var jV = FV(472);
+    const RV = (0, kV.memo)((function(VV) {
         let {
-          initialParameters: LI
-        } = II;
-        const eI = (0, AI.useRef)(null),
-          XI = LI.label,
-          fI = LI.La,
+          initialParameters: GV
+        } = VV;
+        const FV = (0, kV.useRef)(null),
+          iV = GV.label,
+          yV = GV.el,
           {
-            icon: GI,
-            scale: uI,
-            rotation: yI
-          } = null !== LI && void 0 !== LI ? LI : {},
-          TI = 100 * (.5 - fI / 2),
-          HI = 100 * fI,
-          cI = (0, KI.d)();
-        return (0, AI.useEffect)((() => {
-          const II = cI.onFrame((() => {
-            const II = cI.getState();
-            if (!II.isActive || !eI.current) return;
-            const LI = II.state;
-            eI.current.style.left = 100 * LI.markerPosition + "%"
+            icon: IV,
+            scale: dV,
+            rotation: XV
+          } = null !== GV && void 0 !== GV ? GV : {},
+          MV = 100 * (.5 - yV / 2),
+          LV = 100 * yV,
+          RV = (0, fV.g)();
+        return (0, kV.useEffect)((() => {
+          const VV = RV.onFrame((() => {
+            const VV = RV.getState();
+            if (!VV.isActive || !FV.current) return;
+            const GV = VV.state;
+            FV.current.style.left = 100 * GV.markerPosition + "%"
           }));
           return () => {
-            II()
+            VV()
           }
-        }), [cI]), (0, SI.jsxs)("div", {
+        }), [RV]), (0, KV.jsxs)("div", {
           className: "QTEPrecisionBarWrapper",
           style: {
-            ...!(0, vI.G)(uI) && {
-              "--scale": uI
+            ...!(0, jV.E)(dV) && {
+              "--scale": dV
             },
-            ...!(0, vI.G)(yI) && {
-              "--rotation": `${yI}deg`
+            ...!(0, jV.E)(XV) && {
+              "--rotation": `${XV}deg`
             }
           },
-          children: [GI && (0, SI.jsx)(aI.b, {
+          children: [IV && (0, KV.jsx)(lV.c, {
             text: [{
-              icon: GI
+              icon: IV
             }],
             className: "QTEPrecisionBarIcon"
-          }), (0, SI.jsxs)("div", {
+          }), (0, KV.jsxs)("div", {
             className: "QTEPrecisionBarTrack",
-            children: [(0, SI.jsx)("div", {
+            children: [(0, KV.jsx)("div", {
               className: "QTEPrecisionBarSuccessZone",
               style: {
-                left: `${TI}%`,
-                width: `${HI}%`
+                left: `${MV}%`,
+                width: `${LV}%`
               }
-            }), (0, SI.jsx)("div", {
+            }), (0, KV.jsx)("div", {
               className: "QTEPrecisionBarMarker",
-              ref: eI
+              ref: FV
             })]
-          }), (0, SI.jsx)("div", {
+          }), (0, KV.jsx)("div", {
             className: "QTEPrecisionBarLabel",
-            children: (0, SI.jsx)(aI.b, {
-              text: XI
+            children: (0, KV.jsx)(lV.c, {
+              text: iV
             })
           })]
         })
       })),
-      JI = (0, AI.memo)((function(II) {
+      eV = (0, kV.memo)((function(VV) {
         let {
-          initialParameters: LI
-        } = II;
-        const eI = (0, AI.useRef)(null),
-          [XI, fI] = (0, AI.useState)((() => new Array(LI.Aa).fill("pending"))),
-          [GI, uI] = (0, AI.useState)((() => {
-            const II = LI.Ka;
-            return (0, vI.G)(II) || II <= 0 ? [] : new Array(II).fill("pending")
+          initialParameters: GV
+        } = VV;
+        const FV = (0, kV.useRef)(null),
+          [iV, yV] = (0, kV.useState)((() => new Array(GV.Yl).fill("pending"))),
+          [IV, dV] = (0, kV.useState)((() => {
+            const VV = GV.Ol;
+            return (0, jV.E)(VV) || VV <= 0 ? [] : new Array(VV).fill("pending")
           })),
-          yI = LI.label,
+          XV = GV.label,
           {
-            icon: TI
-          } = LI,
-          HI = (0, AI.useRef)(0),
-          cI = (0, AI.useRef)(0),
-          JI = (0, AI.useRef)([]),
-          BI = (0, KI.d)();
-        return (0, AI.useEffect)((() => {
-          const II = BI.onFrame((() => {
-            const II = BI.getState();
-            if (!II.isActive || !eI.current) return;
-            const LI = II.state,
-              AI = 30 + 60 * LI.outerCircleProgress;
-            if (eI.current.setAttribute("r", String(AI)), !0 === LI.lastClickResult && LI.successes > HI.current) {
-              eI.current.classList.remove("QTERhythmClickOuterCircle--miss"), eI.current.classList.add("QTERhythmClickOuterCircle--hit");
-              const II = setTimeout((() => {
-                var II;
-                null === (II = eI.current) || void 0 === II || II.classList.remove("QTERhythmClickOuterCircle--hit")
+            icon: MV
+          } = GV,
+          LV = (0, kV.useRef)(0),
+          RV = (0, kV.useRef)(0),
+          eV = (0, kV.useRef)([]),
+          gV = (0, fV.g)();
+        return (0, kV.useEffect)((() => {
+          const VV = gV.onFrame((() => {
+            const VV = gV.getState();
+            if (!VV.isActive || !FV.current) return;
+            const GV = VV.state,
+              kV = 30 + 60 * GV.outerCircleProgress;
+            if (FV.current.setAttribute("r", String(kV)), !0 === GV.lastClickResult && GV.successes > LV.current) {
+              FV.current.classList.remove("QTERhythmClickOuterCircle--miss"), FV.current.classList.add("QTERhythmClickOuterCircle--hit");
+              const VV = setTimeout((() => {
+                var VV;
+                null === (VV = FV.current) || void 0 === VV || VV.classList.remove("QTERhythmClickOuterCircle--hit")
               }), 200);
-              JI.current.push(II)
-            } else if (!1 === LI.lastClickResult && LI.misses > cI.current) {
-              eI.current.classList.remove("QTERhythmClickOuterCircle--hit"), eI.current.classList.add("QTERhythmClickOuterCircle--miss");
-              const II = setTimeout((() => {
-                var II;
-                null === (II = eI.current) || void 0 === II || II.classList.remove("QTERhythmClickOuterCircle--miss")
+              eV.current.push(VV)
+            } else if (!1 === GV.lastClickResult && GV.misses > RV.current) {
+              FV.current.classList.remove("QTERhythmClickOuterCircle--hit"), FV.current.classList.add("QTERhythmClickOuterCircle--miss");
+              const VV = setTimeout((() => {
+                var VV;
+                null === (VV = FV.current) || void 0 === VV || VV.classList.remove("QTERhythmClickOuterCircle--miss")
               }), 200);
-              JI.current.push(II)
+              eV.current.push(VV)
             }
-            LI.successes === HI.current && LI.misses === cI.current || (HI.current = LI.successes, cI.current = LI.misses, fI((II => {
-              const eI = [...II];
-              for (let AI = 0; AI < LI.Aa; AI++) eI[AI] = AI < LI.successes ? "success" : "pending";
-              return eI
-            })), uI((II => {
-              if (0 === II.length) return II;
-              const eI = [...II];
-              for (let AI = 0; AI < eI.length; AI++) eI[AI] = AI < LI.misses ? "miss" : "pending";
-              return eI
+            GV.successes === LV.current && GV.misses === RV.current || (LV.current = GV.successes, RV.current = GV.misses, yV((VV => {
+              const FV = [...VV];
+              for (let kV = 0; kV < GV.Yl; kV++) FV[kV] = kV < GV.successes ? "success" : "pending";
+              return FV
+            })), dV((VV => {
+              if (0 === VV.length) return VV;
+              const FV = [...VV];
+              for (let kV = 0; kV < FV.length; kV++) FV[kV] = kV < GV.misses ? "miss" : "pending";
+              return FV
             })))
           }));
           return () => {
-            II();
-            for (const II of JI.current) clearTimeout(II);
-            JI.current = []
+            VV();
+            for (const VV of eV.current) clearTimeout(VV);
+            eV.current = []
           }
-        }), [BI]), (0, SI.jsxs)("div", {
+        }), [gV]), (0, KV.jsxs)("div", {
           className: "QTERhythmClickWrapper",
-          children: [(0, SI.jsx)("div", {
+          children: [(0, KV.jsx)("div", {
             className: "QTERhythmClickProgress",
-            children: XI.map(((II, LI) => (0, SI.jsx)("div", {
-              className: "QTERhythmClickDot" + ("success" === II ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-            }, LI)))
-          }), (0, SI.jsxs)("div", {
+            children: iV.map(((VV, GV) => (0, KV.jsx)("div", {
+              className: "QTERhythmClickDot" + ("success" === VV ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+            }, GV)))
+          }), (0, KV.jsxs)("div", {
             className: "QTERhythmClickCircleContainer",
-            children: [(0, SI.jsxs)("svg", {
+            children: [(0, KV.jsxs)("svg", {
               className: "QTERhythmClickSvg",
               viewBox: "0 0 200 200",
-              children: [(0, SI.jsx)("circle", {
+              children: [(0, KV.jsx)("circle", {
                 className: "QTERhythmClickInnerCircle",
                 cx: "100",
                 cy: "100",
                 r: 30
-              }), (0, SI.jsx)("circle", {
+              }), (0, KV.jsx)("circle", {
                 className: "QTERhythmClickOuterCircle",
                 cx: "100",
                 cy: "100",
                 r: 90,
-                ref: eI
+                ref: FV
               })]
-            }), TI && (0, SI.jsx)("div", {
+            }), MV && (0, KV.jsx)("div", {
               className: "QTERhythmClickCenterContent",
-              children: (0, SI.jsx)(aI.b, {
+              children: (0, KV.jsx)(lV.c, {
                 text: [{
-                  icon: TI
+                  icon: MV
                 }],
                 className: "QTERhythmClickIcon"
               })
             })]
-          }), GI.length > 0 && (0, SI.jsx)("div", {
+          }), IV.length > 0 && (0, KV.jsx)("div", {
             className: "QTERhythmClickProgress",
-            children: GI.map(((II, LI) => (0, SI.jsx)("div", {
-              className: "QTERhythmClickDot" + ("miss" === II ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-            }, LI)))
-          }), (0, SI.jsx)("div", {
+            children: IV.map(((VV, GV) => (0, KV.jsx)("div", {
+              className: "QTERhythmClickDot" + ("miss" === VV ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+            }, GV)))
+          }), (0, KV.jsx)("div", {
             className: "QTERhythmClickLabel",
-            children: (0, SI.jsx)(aI.b, {
-              text: yI
+            children: (0, KV.jsx)(lV.c, {
+              text: XV
             })
           })]
         })
       }));
 
-    function BI(II) {
+    function gV(VV) {
       let {
-        qte: LI
-      } = II;
-      switch (LI.type) {
+        qte: GV
+      } = VV;
+      switch (GV.type) {
         case "progressBar":
-          return (0, SI.jsx)(fI, {
-            initialParameters: LI.parameters
+          return (0, KV.jsx)(yV, {
+            initialParameters: GV.parameters
           });
         case "timedClick":
-          return (0, SI.jsx)(TI, {
-            initialParameters: LI.parameters
+          return (0, KV.jsx)(MV, {
+            initialParameters: GV.parameters
           });
         case "gravityBar":
-          return (0, SI.jsx)(HI, {
-            initialParameters: LI.parameters
+          return (0, KV.jsx)(LV, {
+            initialParameters: GV.parameters
           });
         case "precisionBar":
-          return (0, SI.jsx)(cI, {
-            initialParameters: LI.parameters
+          return (0, KV.jsx)(RV, {
+            initialParameters: GV.parameters
           });
         case "rhythmClick":
-          return (0, SI.jsx)(JI, {
-            initialParameters: LI.parameters
+          return (0, KV.jsx)(eV, {
+            initialParameters: GV.parameters
           });
         default:
           return console.warn("Unknown QTE type"), null
       }
     }
-    const hI = (0, AI.memo)((function() {
-      const [II, LI] = (0, AI.useState)({
+    const YV = (0, kV.memo)((function() {
+      const [VV, GV] = (0, kV.useState)({
         type: null,
         parameters: null,
         state: null,
         isActive: !1
       });
-      return (0, XI.i)("qteStateUpdated", (II => {
-        LI(II)
-      })), II.isActive && II.type ? (0, SI.jsx)("div", {
+      return (0, iV.d)("qteStateUpdated", (VV => {
+        GV(VV)
+      })), VV.isActive && VV.type ? (0, KV.jsx)("div", {
         className: "QTE",
         "data-camera-keeper": "",
-        children: (0, SI.jsx)(BI, {
-          qte: II
+        children: (0, KV.jsx)(gV, {
+          qte: VV
         })
       }) : null
     }))
   },
-  7651: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => SI,
-      d: () => fI
+  7832: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      g: () => yV
     });
-    var AI = eI(73),
-      XI = eI(1576),
-      aI = eI(7660);
-    const KI = {
-        getState: () => aI.b.getCurrentState(),
-        onFrame: XI.Y
+    var kV = FV(76),
+      iV = FV(1695),
+      lV = FV(7840);
+    const fV = {
+        getState: () => lV.c.getCurrentState(),
+        onFrame: iV.ab
       },
-      SI = (0, AI.createContext)(KI);
+      KV = (0, kV.createContext)(fV);
 
-    function fI() {
-      return (0, AI.useContext)(SI)
+    function yV() {
+      return (0, kV.useContext)(KV)
     }
   },
-  7726: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => MI,
-      e: () => OI
+  7931: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => UV,
+      e: () => CV
     });
-    var AI = eI(7730),
-      XI = eI(435);
-    const aI = 120,
-      KI = 260,
-      SI = 1.15,
-      fI = 1.2,
-      GI = 2,
-      uI = 1.08,
-      yI = .8,
-      TI = .95,
-      HI = 8,
-      vI = "[\"')\\]\u300d\u300f\uff09]*",
-      cI = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${vI}$`),
-      JI = new RegExp(`[?\uff1f]${vI}$`),
-      BI = new RegExp(`[!\uff01]${vI}$`),
-      hI = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      pI = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      zI = new RegExp(`[${pI}]`),
-      dI = new RegExp(`[${pI}]|[^${pI}]+`, "g"),
-      CI = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var kV = FV(7934),
+      iV = FV(481);
+    const lV = 120,
+      fV = 260,
+      KV = 1.15,
+      yV = 1.2,
+      IV = 2,
+      dV = 1.08,
+      XV = .8,
+      MV = .95,
+      LV = 8,
+      jV = "[\"')\\]\u300d\u300f\uff09]*",
+      RV = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${jV}$`),
+      eV = new RegExp(`[?\uff1f]${jV}$`),
+      gV = new RegExp(`[!\uff01]${jV}$`),
+      YV = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      wV = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      oV = new RegExp(`[${wV}]`),
+      OV = new RegExp(`[${wV}]|[^${wV}]+`, "g"),
+      tV = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function wI(II) {
-      let LI = 2166136261;
-      for (let eI = 0; eI < II.length; eI++) LI ^= II.charCodeAt(eI), LI = Math.imul(LI, 16777619);
-      return (LI >>> 0) / 4294967295 * 2 - 1
+    function qV(VV) {
+      let GV = 2166136261;
+      for (let FV = 0; FV < VV.length; FV++) GV ^= VV.charCodeAt(FV), GV = Math.imul(GV, 16777619);
+      return (GV >>> 0) / 4294967295 * 2 - 1
     }
 
-    function mI(II) {
-      var LI;
-      if (zI.test(II)) return 1;
-      const eI = II.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        AI = eI.replace(/[^0-9]/g, "");
-      if (AI.length > 0 && !/\p{L}/u.test(eI)) return Math.min(AI.length, 4);
-      const XI = null !== (LI = eI.match(CI)) && void 0 !== LI ? LI : [];
-      if (0 === XI.length) {
-        var aI, KI;
-        const II = null !== (aI = null === (KI = eI.match(/\p{L}/gu)) || void 0 === KI ? void 0 : KI.length) && void 0 !== aI ? aI : 0;
-        return 0 === II ? 0 : Math.min(Math.max(1, Math.round(II / 2.5)), HI)
+    function AV(VV) {
+      var GV;
+      if (oV.test(VV)) return 1;
+      const FV = VV.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        kV = FV.replace(/[^0-9]/g, "");
+      if (kV.length > 0 && !/\p{L}/u.test(FV)) return Math.min(kV.length, 4);
+      const iV = null !== (GV = FV.match(tV)) && void 0 !== GV ? GV : [];
+      if (0 === iV.length) {
+        var lV, fV;
+        const VV = null !== (lV = null === (fV = FV.match(/\p{L}/gu)) || void 0 === fV ? void 0 : fV.length) && void 0 !== lV ? lV : 0;
+        return 0 === VV ? 0 : Math.min(Math.max(1, Math.round(VV / 2.5)), LV)
       }
-      const SI = eI.replace(/[^\p{L}]/gu, ""),
-        fI = XI.length > 1 && "e" === XI.at(-1) && SI.endsWith("e") && !SI.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(II.replace(/[^\p{L}]/gu, ""));
-      return Math.min(XI.length - (fI ? 1 : 0), HI)
+      const KV = FV.replace(/[^\p{L}]/gu, ""),
+        yV = iV.length > 1 && "e" === iV.at(-1) && KV.endsWith("e") && !KV.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(VV.replace(/[^\p{L}]/gu, ""));
+      return Math.min(iV.length - (yV ? 1 : 0), LV)
     }
 
-    function UI(II) {
-      return II.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function TV(VV) {
+      return VV.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function sI(II) {
-      const LI = II.replace(/[^\p{L}]/gu, "");
-      return LI.length >= 2 && LI === LI.toUpperCase() && LI !== LI.toLowerCase()
+    function cV(VV) {
+      const GV = VV.replace(/[^\p{L}]/gu, "");
+      return GV.length >= 2 && GV === GV.toUpperCase() && GV !== GV.toLowerCase()
     }
 
-    function WI(II, LI) {
-      var eI;
-      const HI = LI && (0, AI.n)(LI),
-        vI = null !== (eI = null === HI || void 0 === HI ? void 0 : HI.syllableMs) && void 0 !== eI ? eI : AI.d,
-        pI = function(II) {
-          const LI = [];
-          for (const AI of (0, XI.Oc)(II))
-            if ("string" === typeof AI)
-              for (const II of AI.split(/(\s+)/)) {
-                if ("" === II) continue;
-                if (/^\s+$/.test(II)) {
-                  LI.push({
+    function pV(VV, GV) {
+      var FV;
+      const LV = GV && (0, kV.g)(GV),
+        jV = null !== (FV = null === LV || void 0 === LV ? void 0 : LV.syllableMs) && void 0 !== FV ? FV : kV.c,
+        wV = function(VV) {
+          const GV = [];
+          for (const kV of (0, iV.Vc)(VV))
+            if ("string" === typeof kV)
+              for (const VV of kV.split(/(\s+)/)) {
+                if ("" === VV) continue;
+                if (/^\s+$/.test(VV)) {
+                  GV.push({
                     kind: "space",
-                    text: II
+                    text: VV
                   });
                   continue
                 }
-                if (!zI.test(II)) {
-                  LI.push({
+                if (!oV.test(VV)) {
+                  GV.push({
                     kind: "word",
-                    text: II,
+                    text: VV,
                     delayMs: 0
                   });
                   continue
                 }
-                let AI = !0;
-                for (const XI of null !== (eI = II.match(dI)) && void 0 !== eI ? eI : []) {
-                  var eI;
-                  const II = LI.at(-1);
-                  AI || "word" !== (null === II || void 0 === II ? void 0 : II.kind) || zI.test(XI) || /[\p{L}\p{N}]/u.test(XI) ? (AI || LI.push({
+                let kV = !0;
+                for (const iV of null !== (FV = VV.match(OV)) && void 0 !== FV ? FV : []) {
+                  var FV;
+                  const VV = GV.at(-1);
+                  kV || "word" !== (null === VV || void 0 === VV ? void 0 : VV.kind) || oV.test(iV) || /[\p{L}\p{N}]/u.test(iV) ? (kV || GV.push({
                     kind: "space",
                     text: "\u200b"
-                  }), LI.push({
+                  }), GV.push({
                     kind: "word",
-                    text: XI,
+                    text: iV,
                     delayMs: 0
-                  }), AI = !1) : II.text += XI
+                  }), kV = !1) : VV.text += iV
                 }
-              } else LI.push({
+              } else GV.push({
                 kind: "icon",
-                text: AI.icon,
+                text: kV.icon,
                 delayMs: 0
               });
-          return LI
-        }(II),
-        CI = [];
-      let WI = [];
-      for (const AI of pI) "space" !== AI.kind && (WI.push(AI), cI.test(AI.text) && (CI.push(WI), WI = []));
-      CI.push(WI);
-      const FI = [];
-      let lI = 0;
-      for (const AI of CI) {
-        var nI, DI;
-        const II = null !== (nI = null === (DI = AI.at(-1)) || void 0 === DI ? void 0 : DI.text) && void 0 !== nI ? nI : "",
-          LI = JI.test(II),
-          eI = BI.test(II),
-          XI = AI.map((II => "word" === II.kind ? mI(II.text) : 1)),
-          pI = XI.findLastIndex((II => II > 0));
-        for (const [JI, BI] of AI.entries()) {
-          const II = "word" === BI.kind,
-            AI = XI[JI];
-          BI.delayMs = lI;
-          for (let XI = 0; HI && XI < AI; XI++) {
+          return GV
+        }(VV),
+        tV = [];
+      let pV = [];
+      for (const kV of wV) "space" !== kV.kind && (pV.push(kV), RV.test(kV.text) && (tV.push(pV), pV = []));
+      tV.push(pV);
+      const aV = [];
+      let BV = 0;
+      for (const kV of tV) {
+        var mV, DV;
+        const VV = null !== (mV = null === (DV = kV.at(-1)) || void 0 === DV ? void 0 : DV.text) && void 0 !== mV ? mV : "",
+          GV = eV.test(VV),
+          FV = gV.test(VV),
+          iV = kV.map((VV => "word" === VV.kind ? AV(VV.text) : 1)),
+          wV = iV.findLastIndex((VV => VV > 0));
+        for (const [eV, gV] of kV.entries()) {
+          const VV = "word" === gV.kind,
+            kV = iV[eV];
+          gV.delayMs = BV;
+          for (let iV = 0; LV && iV < kV; iV++) {
             const {
-              intonation: aI
-            } = HI;
-            let KI = pI > 0 ? -aI.declineSemitones * (JI / pI) : 0;
-            KI += wI(`${UI(BI.text)}|${XI}`) * aI.variationSemitones;
-            const cI = Math.min(1, aI.variationSemitones);
-            let hI = HI.glideSemitones,
-              zI = 1;
-            eI && (KI += aI.exclaimLiftSemitones, zI *= SI), LI && JI === pI && (KI += aI.questionRiseSemitones * (AI > 1 ? .5 + .5 * XI / (AI - 1) : 1), XI === AI - 1 && (hI = Math.abs(hI) + aI.questionRiseSemitones / 2)), II && sI(BI.text) && (KI += GI * cI, zI *= fI), AI > 1 && 0 === XI && (KI += yI * cI, zI *= uI), FI.push({
-              atMs: lI + XI * vI,
-              semitones: KI,
-              glideSemitones: hI,
-              durationMs: XI < AI - 1 ? Math.min(HI.durationMs, vI * TI) : HI.durationMs,
-              level: zI
+              intonation: lV
+            } = LV;
+            let fV = wV > 0 ? -lV.declineSemitones * (eV / wV) : 0;
+            fV += qV(`${TV(gV.text)}|${iV}`) * lV.variationSemitones;
+            const RV = Math.min(1, lV.variationSemitones);
+            let YV = LV.glideSemitones,
+              oV = 1;
+            FV && (fV += lV.exclaimLiftSemitones, oV *= KV), GV && eV === wV && (fV += lV.questionRiseSemitones * (kV > 1 ? .5 + .5 * iV / (kV - 1) : 1), iV === kV - 1 && (YV = Math.abs(YV) + lV.questionRiseSemitones / 2)), VV && cV(gV.text) && (fV += IV * RV, oV *= yV), kV > 1 && 0 === iV && (fV += XV * RV, oV *= dV), aV.push({
+              atMs: BV + iV * jV,
+              semitones: fV,
+              glideSemitones: YV,
+              durationMs: iV < kV - 1 ? Math.min(LV.durationMs, jV * MV) : LV.durationMs,
+              level: oV
             })
           }
-          lI += AI * vI + (cI.test(BI.text) ? KI : hI.test(BI.text) ? aI : 0)
+          BV += kV * jV + (RV.test(gV.text) ? fV : YV.test(gV.text) ? lV : 0)
         }
       }
       return {
-        pieces: pI.map((II => "space" === II.kind ? II : "icon" === II.kind ? {
+        pieces: wV.map((VV => "space" === VV.kind ? VV : "icon" === VV.kind ? {
           kind: "icon",
-          icon: II.text,
-          delayMs: II.delayMs
+          icon: VV.text,
+          delayMs: VV.delayMs
         } : {
           kind: "word",
-          text: II.text,
-          delayMs: II.delayMs
+          text: VV.text,
+          delayMs: VV.delayMs
         })),
-        blips: FI
+        blips: aV
       }
     }
-    var FI = eI(1438),
-      lI = eI(1493),
-      nI = eI(2538);
+    var aV = FV(1565),
+      BV = FV(1623),
+      mV = FV(2653);
 
-    function DI(II) {
-      if ("string" === typeof II) return II;
-      const LI = lI.i.get().getCurrentLanguageCode();
-      return (0, FI.u)(LI, II.translationKey, (0, FI.s)(II.params, nI.c.shown))
+    function DV(VV) {
+      if ("string" === typeof VV) return VV;
+      const GV = BV.f.get().getCurrentLanguageCode();
+      return (0, aV.w)(GV, VV.translationKey, (0, aV.s)(VV.params, mV.b.shown))
     }
 
-    function OI(II) {
-      const LI = void 0 === II.voice ? null : (0, AI.o)(II.voice),
-        eI = LI && (0, AI.n)(LI);
+    function CV(VV) {
+      const GV = void 0 === VV.voice ? null : (0, kV.i)(VV.voice),
+        FV = GV && (0, kV.g)(GV);
       return {
-        plan: WI(DI(II.line), eI),
-        synth: eI
+        plan: pV(DV(VV.line), FV),
+        synth: FV
       }
     }
 
-    function MI(II) {
-      const LI = [];
-      let eI = [];
-      for (const [XI, aI] of II.entries()) {
-        var AI;
-        "space" === aI.kind && (" " !== aI.text || "icon" !== (null === (AI = II[XI + 1]) || void 0 === AI ? void 0 : AI.kind)) ? (eI.length > 0 && LI.push(eI), LI.push([aI]), eI = []) : eI.push(aI)
+    function UV(VV) {
+      const GV = [];
+      let FV = [];
+      for (const [iV, lV] of VV.entries()) {
+        var kV;
+        "space" === lV.kind && (" " !== lV.text || "icon" !== (null === (kV = VV[iV + 1]) || void 0 === kV ? void 0 : kV.kind)) ? (FV.length > 0 && GV.push(FV), GV.push([lV]), FV = []) : FV.push(lV)
       }
-      return eI.length > 0 && LI.push(eI), LI
+      return FV.length > 0 && GV.push(FV), GV
     }
   },
-  7660: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => zI,
-      d: () => BI
+  7840: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => oV,
+      d: () => gV
     });
-    var AI = eI(1691),
-      XI = eI(29);
-    var aI = eI(441);
-    var KI = eI(725);
-    var SI = eI(4100),
-      fI = eI(7662),
-      GI = eI(7681),
-      uI = eI(7548);
-    class yI {
-      constructor(II, LI, eI, AI, XI, aI) {
-        this.id = II, this.type = LI, this.parameters = eI, this.tearDownNotification = AI, this.onDonePromise = XI, this.resolveRequest = aI
+    var kV = FV(1821),
+      iV = FV(27);
+    var lV = FV(169);
+    var fV = FV(472);
+    var KV = FV(4268),
+      yV = FV(7847),
+      IV = FV(7876),
+      dV = FV(7735);
+    class XV {
+      constructor(VV, GV, FV, kV, iV, lV) {
+        this.id = VV, this.type = GV, this.parameters = FV, this.tearDownNotification = kV, this.onDonePromise = iV, this.resolveRequest = lV
       }
     }
-    const TI = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class HI {
-      constructor(II, LI, eI, AI, XI, aI) {
-        this.id = II, this.type = LI, this.parameters = eI, this.resolveRequest = AI, this.onDonePromise = XI, this.tearDownNotification = aI, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const KI = BI[LI];
-        if (!KI) throw console.error(`No QTE implementation registered for type: ${LI}`), new Error(`No QTE implementation registered for type: ${LI}`);
-        this.implementation = new KI(eI, (II => {
-          this.isCompleted = !0, this.resolveRequest(II)
+    const MV = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class LV {
+      constructor(VV, GV, FV, kV, iV, lV) {
+        this.id = VV, this.type = GV, this.parameters = FV, this.resolveRequest = kV, this.onDonePromise = iV, this.tearDownNotification = lV, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const fV = gV[GV];
+        if (!fV) throw console.error(`No QTE implementation registered for type: ${GV}`), new Error(`No QTE implementation registered for type: ${GV}`);
+        this.implementation = new fV(FV, (VV => {
+          this.isCompleted = !0, this.resolveRequest(VV)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = XI.i.subscribe("QTEMouseState", (II => {
+        this.mouseSub = iV.i.subscribe("QTEMouseState", (VV => {
           let {
-            isDown: LI
-          } = II;
-          this.isCompleted || this.implementation.handleMouseInput(LI)
-        })), this.stopInputActions = (0, GI.i)((II => {
-          this.isCompleted || !TI.has(II.action) && !(0, GI.h)(II) || this.implementation.handleMouseInput(II.down)
-        })), this.tickSub = XI.i.subscribe("noaTick", (II => {
+            isDown: GV
+          } = VV;
+          this.isCompleted || this.implementation.handleMouseInput(GV)
+        })), this.stopInputActions = (0, IV.h)((VV => {
+          this.isCompleted || !MV.has(VV.action) && !(0, IV.f)(VV) || this.implementation.handleMouseInput(VV.down)
+        })), this.tickSub = iV.i.subscribe("noaTick", (VV => {
           if (this.isCompleted) return;
-          const LI = II / 1e3;
-          this.implementation.handleTick(LI)
-        })), this.stopShellTicks = (0, fI.B)((() => {
-          this.isCompleted || this.implementation.handleTick(SI.t / 1e3)
+          const GV = VV / 1e3;
+          this.implementation.handleTick(GV)
+        })), this.stopShellTicks = (0, yV.t)((() => {
+          this.isCompleted || this.implementation.handleTick(KV.q / 1e3)
         }))
       }
       cleanup() {
-        var II, LI;
-        this.mouseSub && (XI.i.unsubscribe(this.mouseSub), this.mouseSub = null), null === (II = this.stopInputActions) || void 0 === II || II.call(this), this.stopInputActions = null, null === (LI = this.stopShellTicks) || void 0 === LI || LI.call(this), this.stopShellTicks = null, this.tickSub && (XI.i.unsubscribe(this.tickSub), this.tickSub = null)
+        var VV, GV;
+        this.mouseSub && (iV.i.unsubscribe(this.mouseSub), this.mouseSub = null), null === (VV = this.stopInputActions) || void 0 === VV || VV.call(this), this.stopInputActions = null, null === (GV = this.stopShellTicks) || void 0 === GV || GV.call(this), this.stopShellTicks = null, this.tickSub && (iV.i.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -806,28 +806,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const vI = new AI.b,
-      cI = new Map;
-    let JI = null;
-    const BI = {
+    const jV = new kV.b,
+      RV = new Map;
+    let eV = null;
+    const gV = {
       progressBar: class {
-        constructor(II, LI, eI) {
-          var AI, XI, aI, KI;
-          this.resolveRequest = LI, this.tearDownNotification = eI, this.progress = 0, this.QX = void 0, this.iX = void 0, this.VX = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const SI = II;
-          this.QX = null !== (AI = SI.QX) && void 0 !== AI ? AI : .075, this.iX = null !== (XI = SI.iX) && void 0 !== XI ? XI : 1, this.progress = null !== (aI = SI.jX) && void 0 !== aI ? aI : 30, this.VX = null !== (KI = SI.VX) && void 0 !== KI && KI, this.parameters = SI
+        constructor(VV, GV, FV) {
+          var kV, iV, lV, fV;
+          this.resolveRequest = GV, this.tearDownNotification = FV, this.progress = 0, this.Qi = void 0, this.Vl = void 0, this.Gl = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const KV = VV;
+          this.Qi = null !== (kV = KV.Qi) && void 0 !== kV ? kV : .075, this.Vl = null !== (iV = KV.Vl) && void 0 !== iV ? iV : 1, this.progress = null !== (lV = KV.bi) && void 0 !== lV ? lV : 30, this.Gl = null !== (fV = KV.Gl) && void 0 !== fV && fV, this.parameters = KV
         }
-        handleMouseInput(II) {
-          II && !this.isCompleted && (this.clickCount++, this.progress += this.iX, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(VV) {
+          VV && !this.isCompleted && (this.clickCount++, this.progress += this.Vl, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.QX, this.VX && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.Qi, this.Gl && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(VV) {
+          this.isCompleted = !0, this.resolveRequest(VV)
         }
         getState() {
           return {
@@ -845,30 +845,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(II, LI, eI) {
-          var AI;
-          this.resolveRequest = LI, this.tearDownNotification = eI, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = II, this.timeWindowMs = null !== (AI = this.parameters.YX) && void 0 !== AI ? AI : 3e3, this.startTime = Date.now()
+        constructor(VV, GV, FV) {
+          var kV;
+          this.resolveRequest = GV, this.tearDownNotification = FV, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = VV, this.timeWindowMs = null !== (kV = this.parameters.il) && void 0 !== kV ? kV : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(II) {
-          if (!II || this.isCompleted) return;
+        handleMouseInput(VV) {
+          if (!VV || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(VV) {
+          this.isCompleted = !0, this.resolveRequest(VV)
         }
         getState() {
-          const II = Date.now() - this.startTime,
-            LI = Math.max(0, this.timeWindowMs - II);
+          const VV = Date.now() - this.startTime,
+            GV = Math.max(0, this.timeWindowMs - VV);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: LI,
-              YX: this.timeWindowMs
+              timeRemaining: GV,
+              il: this.timeWindowMs
             },
             isActive: !0
           }
@@ -878,49 +878,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(II, LI, eI) {
-          var AI;
-          this.resolveRequest = LI, this.tearDownNotification = eI, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const XI = II;
+        constructor(VV, GV, FV) {
+          var kV;
+          this.resolveRequest = GV, this.tearDownNotification = FV, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const iV = VV;
           this.parameters = {
-            ...XI,
-            tX: aI.d.clamp(XI.tX, .05, 1)
-          }, this.progress = null !== (AI = XI.jX) && void 0 !== AI ? AI : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...iV,
+            Il: lV.b.clamp(iV.Il, .05, 1)
+          }, this.progress = null !== (kV = iV.bi) && void 0 !== kV ? kV : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(II) {
-          this.isMouseDown = II
+        handleMouseInput(VV) {
+          this.isMouseDown = VV
         }
-        handleTick(II) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(II))
+        handleTick(VV) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(VV))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const II = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += II * this.parameters.gX * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const VV = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += VV * this.parameters.dl * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const II = aI.d.clamp(1 - .7 * this.parameters.PX, 0, 1.4);
-          return Math.floor(60 * II + 40 * Math.random())
+          const VV = lV.b.clamp(1 - .7 * this.parameters.Xl, 0, 1.4);
+          return Math.floor(60 * VV + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.bX : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = aI.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const II = this.parameters.tX / 2,
-            LI = II,
-            eI = 1 - II;
-          this.catchZonePosition <= LI ? (this.catchZonePosition = LI, this.catchZoneVelocity = 0) : this.catchZonePosition >= eI && (this.catchZonePosition = eI, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Ml : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = lV.b.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const VV = this.parameters.Il / 2,
+            GV = VV,
+            FV = 1 - VV;
+          this.catchZonePosition <= GV ? (this.catchZonePosition = GV, this.catchZoneVelocity = 0) : this.catchZonePosition >= FV && (this.catchZonePosition = FV, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const II = this.parameters.tX / 2;
-          return this.moverPosition >= this.catchZonePosition - II && this.moverPosition <= this.catchZonePosition + II
+          const VV = this.parameters.Il / 2;
+          return this.moverPosition >= this.catchZonePosition - VV && this.moverPosition <= this.catchZonePosition + VV
         }
-        updateProgress(II) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.kX * II : this.progress -= this.parameters.oX * II, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.VX && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(VV) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.Ll * VV : this.progress -= this.parameters.jl * VV, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Gl && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(VV) {
+          this.isCompleted = !0, this.resolveRequest(VV)
         }
         getState() {
           return {
@@ -928,7 +928,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              tX: this.parameters.tX,
+              Il: this.parameters.Il,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -941,38 +941,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(II, LI, eI) {
-          var AI, XI, KI, SI, fI;
-          this.resolveRequest = LI, this.tearDownNotification = eI, this.startTime = void 0, this.speed = void 0, this.La = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const GI = II;
+        constructor(VV, GV, FV) {
+          var kV, iV, fV, KV, yV;
+          this.resolveRequest = GV, this.tearDownNotification = FV, this.startTime = void 0, this.speed = void 0, this.el = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const IV = VV;
           this.parameters = {
-            ...GI,
-            speed: null !== (AI = GI.speed) && void 0 !== AI ? AI : .5,
-            La: aI.d.clamp(GI.La, .05, 1),
-            label: null !== (XI = GI.label) && void 0 !== XI ? XI : [{
+            ...IV,
+            speed: null !== (kV = IV.speed) && void 0 !== kV ? kV : .5,
+            el: lV.b.clamp(IV.el, .05, 1),
+            label: null !== (iV = IV.label) && void 0 !== iV ? iV : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (KI = GI.icon) && void 0 !== KI ? KI : null,
-            scale: null !== (SI = GI.scale) && void 0 !== SI ? SI : 1,
-            rotation: null !== (fI = GI.rotation) && void 0 !== fI ? fI : 0
-          }, this.speed = this.parameters.speed, this.La = this.parameters.La, this.startTime = Date.now()
+            icon: null !== (fV = IV.icon) && void 0 !== fV ? fV : null,
+            scale: null !== (KV = IV.scale) && void 0 !== KV ? KV : 1,
+            rotation: null !== (yV = IV.rotation) && void 0 !== yV ? yV : 0
+          }, this.speed = this.parameters.speed, this.el = this.parameters.el, this.startTime = Date.now()
         }
-        handleMouseInput(II) {
-          if (II) {
+        handleMouseInput(VV) {
+          if (VV) {
             this.updateMarkerPosition();
-            const II = Math.abs(this.markerPosition - .5) <= this.La / 2;
-            this.complete(II)
+            const VV = Math.abs(this.markerPosition - .5) <= this.el / 2;
+            this.complete(VV)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const II = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = II <= .5 ? 2 * II : 2 - 2 * II
+          const VV = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = VV <= .5 ? 2 * VV : 2 - 2 * VV
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(VV) {
+          this.isCompleted = !0, this.resolveRequest(VV)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -989,29 +989,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(II, LI, eI) {
-          this.resolveRequest = LI, this.tearDownNotification = eI, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = II, this.shrinkStartTime = Date.now()
+        constructor(VV, GV, FV) {
+          this.resolveRequest = GV, this.tearDownNotification = FV, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = VV, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(II) {
-          if (!II || this.isCompleted) return;
-          const LI = this.getOuterCircleProgress();
-          if (LI <= this.parameters.aa && LI >= -this.parameters.aa) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Aa) return void this.complete(!0)
+        handleMouseInput(VV) {
+          if (!VV || this.isCompleted) return;
+          const GV = this.getOuterCircleProgress();
+          if (GV <= this.parameters.ol && GV >= -this.parameters.ol) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Yl) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, KI.G)(this.parameters.Ka) && this.misses > this.parameters.Ka ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, fV.E)(this.parameters.Ol) && this.misses > this.parameters.Ol ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.aa && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.ol && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Xa
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.wl
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(VV) {
+          this.isCompleted = !0, this.resolveRequest(VV)
         }
         getState() {
           return {
@@ -1020,7 +1020,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              Aa: this.parameters.Aa,
+              Yl: this.parameters.Yl,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -1033,61 +1033,61 @@ export const modules = {
       }
     };
 
-    function hI() {
-      (0, uI.j)(SI.x.Qte, JI ? SI.x.Qte : 0), JI ? XI.i.zy("qteStateUpdated", JI.getState()) : XI.i.zy("qteStateUpdated", {
+    function YV() {
+      (0, dV.l)(KV.w.Qte, eV ? KV.w.Qte : 0), eV ? iV.i.wX("qteStateUpdated", eV.getState()) : iV.i.wX("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class pI {
-      constructor(II, LI) {
-        this.resultPromise = II, this.tearDownQTE = LI
+    class wV {
+      constructor(VV, GV) {
+        this.resultPromise = VV, this.tearDownQTE = GV
       }
-      static create(II, LI, eI) {
-        const AI = Promise.race([II, LI]);
-        return new pI(AI, eI)
+      static create(VV, GV, FV) {
+        const kV = Promise.race([VV, GV]);
+        return new wV(kV, FV)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class zI {
-      static queueQTE(II, LI, eI) {
-        let AI, XI;
-        const aI = new Promise((II => {
-            AI = II
+    class oV {
+      static queueQTE(VV, GV, FV) {
+        let kV, iV;
+        const lV = new Promise((VV => {
+            kV = VV
           })),
-          KI = new Promise((II => {
-            XI = () => {
-              II("qteTornDown")
+          fV = new Promise((VV => {
+            iV = () => {
+              VV("qteTornDown")
             }
           })),
-          SI = Promise.race([aI, KI]).then((() => {})),
-          fI = new yI(II, LI, eI, XI, SI, AI);
-        return cI.set(II, fI), vI.enqueue(fI), JI || this.processNextQTE(), pI.create(aI, KI, XI)
+          KV = Promise.race([lV, fV]).then((() => {})),
+          yV = new XV(VV, GV, FV, iV, KV, kV);
+        return RV.set(VV, yV), jV.enqueue(yV), eV || this.processNextQTE(), wV.create(lV, fV, iV)
       }
       static async processNextQTE() {
-        if (JI || vI.isEmpty()) return void(vI.isEmpty() && JI && (JI = null, hI()));
-        const II = await vI.dequeue();
-        if (!cI.has(II.id)) return void await this.processNextQTE();
-        cI.delete(II.id);
-        const LI = new HI(II.id, II.type, II.parameters, II.resolveRequest, II.onDonePromise, II.tearDownNotification);
-        JI = LI, hI();
+        if (eV || jV.isEmpty()) return void(jV.isEmpty() && eV && (eV = null, YV()));
+        const VV = await jV.dequeue();
+        if (!RV.has(VV.id)) return void await this.processNextQTE();
+        RV.delete(VV.id);
+        const GV = new LV(VV.id, VV.type, VV.parameters, VV.resolveRequest, VV.onDonePromise, VV.tearDownNotification);
+        eV = GV, YV();
         try {
-          await LI.waitUntilDone()
-        } catch (eI) {
-          console.error("Error while waiting for QTE to resolve:", eI.stack)
+          await GV.waitUntilDone()
+        } catch (FV) {
+          console.error("Error while waiting for QTE to resolve:", FV.stack)
         }
-        JI === LI && (JI.cleanup(), JI = null, hI()), await this.processNextQTE()
+        eV === GV && (eV.cleanup(), eV = null, YV()), await this.processNextQTE()
       }
-      static cancelQTE(II) {
-        if (JI && JI.id === II) return JI.tearDown(), JI = null, hI(), void this.processNextQTE();
-        const LI = cI.get(II);
-        LI && (cI.delete(II), LI.tearDownNotification())
+      static cancelQTE(VV) {
+        if (eV && eV.id === VV) return eV.tearDown(), eV = null, YV(), void this.processNextQTE();
+        const GV = RV.get(VV);
+        GV && (RV.delete(VV), GV.tearDownNotification())
       }
       static getCurrentState() {
-        return JI ? JI.getState() : {
+        return eV ? eV.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -1095,23 +1095,23 @@ export const modules = {
         }
       }
       static reset() {
-        JI && (JI.tearDown(), JI = null), cI.forEach(((II, LI) => {
-          this.cancelQTE(LI)
-        })), vI.emptyQueue(), cI.clear(), hI()
+        eV && (eV.tearDown(), eV = null), RV.forEach(((VV, GV) => {
+          this.cancelQTE(GV)
+        })), jV.emptyQueue(), RV.clear(), YV()
       }
     }
   },
-  7730: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => XI,
-      h: () => AI,
-      j: () => aI,
-      n: () => fI,
-      o: () => KI
+  7934: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => iV,
+      d: () => kV,
+      e: () => lV,
+      g: () => yV,
+      i: () => fV
     });
-    const AI = ["sine", "triangle", "square", "sawtooth"],
-      XI = 55,
-      aI = {
+    const kV = ["sine", "triangle", "square", "sawtooth"],
+      iV = 55,
+      lV = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1250,39 +1250,39 @@ export const modules = {
         }
       };
 
-    function KI(II) {
-      return "string" !== typeof II ? II : Object.hasOwn(aI, II) ? aI[II] : null
+    function fV(VV) {
+      return "string" !== typeof VV ? VV : Object.hasOwn(lV, VV) ? lV[VV] : null
     }
 
-    function SI(II, LI, eI) {
-      return Math.min(eI, Math.max(LI, II))
+    function KV(VV, GV, FV) {
+      return Math.min(FV, Math.max(GV, VV))
     }
 
-    function fI(II) {
-      const LI = SI(II.durationMs, 10, 500),
-        eI = SI(II.attackMs, 0, LI),
+    function yV(VV) {
+      const GV = KV(VV.durationMs, 10, 500),
+        FV = KV(VV.attackMs, 0, GV),
         {
-          intonation: XI
-        } = II;
+          intonation: iV
+        } = VV;
       return {
-        waveform: AI.includes(II.waveform) ? II.waveform : "sine",
-        pitchHz: SI(II.pitchHz, 20, 4e3),
-        glideSemitones: SI(II.glideSemitones, -24, 24),
-        durationMs: LI,
-        attackMs: eI,
-        releaseMs: SI(II.releaseMs, 0, LI - eI),
-        lowpassHz: null === II.lowpassHz ? null : SI(II.lowpassHz, 20, 2e4),
-        volume: SI(II.volume, 0, 2),
+        waveform: kV.includes(VV.waveform) ? VV.waveform : "sine",
+        pitchHz: KV(VV.pitchHz, 20, 4e3),
+        glideSemitones: KV(VV.glideSemitones, -24, 24),
+        durationMs: GV,
+        attackMs: FV,
+        releaseMs: KV(VV.releaseMs, 0, GV - FV),
+        lowpassHz: null === VV.lowpassHz ? null : KV(VV.lowpassHz, 20, 2e4),
+        volume: KV(VV.volume, 0, 2),
         intonation: {
-          variationSemitones: SI(XI.variationSemitones, 0, 6),
-          declineSemitones: SI(XI.declineSemitones, 0, 12),
-          questionRiseSemitones: SI(XI.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: SI(XI.exclaimLiftSemitones, 0, 12)
+          variationSemitones: KV(iV.variationSemitones, 0, 6),
+          declineSemitones: KV(iV.declineSemitones, 0, 12),
+          questionRiseSemitones: KV(iV.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: KV(iV.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: SI(II.syllableMs, 25, 200)
+        syllableMs: KV(VV.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

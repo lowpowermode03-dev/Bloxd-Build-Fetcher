@@ -1,31 +1,31 @@
 export const id = 81;
 export const ids = [81];
 export const modules = {
-  44004: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => hk,
-      h: () => Zk
+  43974: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      i: () => dV
     });
-    const Qk = new TextDecoder;
+    const kV = new TextDecoder;
 
-    function hk(kk) {
-      const mk = new ck(kk),
-        Gk = mk.value();
-      if (mk.at !== kk.length) throw new Error(`msgpack: ${kk.length-mk.at} bytes after the value`);
-      return Gk
+    function iV(VV) {
+      const GV = new lV(VV),
+        FV = GV.value();
+      if (GV.at !== VV.length) throw new Error(`msgpack: ${VV.length-GV.at} bytes after the value`);
+      return FV
     }
-    class ck {
-      constructor(kk) {
-        this.bytes = kk, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(kk.buffer, kk.byteOffset, kk.byteLength)
+    class lV {
+      constructor(VV) {
+        this.bytes = VV, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(VV.buffer, VV.byteOffset, VV.byteLength)
       }
       value() {
-        const kk = this.u8();
-        if (kk <= 127) return kk;
-        if (kk >= 224) return kk - 256;
-        if (kk >= 128 && kk <= 143) return this.map(15 & kk);
-        if (kk >= 144 && kk <= 159) return this.array(15 & kk);
-        if (kk >= 160 && kk <= 191) return this.str(31 & kk);
-        switch (kk) {
+        const VV = this.u8();
+        if (VV <= 127) return VV;
+        if (VV >= 224) return VV - 256;
+        if (VV >= 128 && VV <= 143) return this.map(15 & VV);
+        if (VV >= 144 && VV <= 159) return this.array(15 & VV);
+        if (VV >= 160 && VV <= 191) return this.str(31 & VV);
+        switch (VV) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${kk.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${VV.toString(16)} at ${this.at-1}`)
         }
       }
-      take(kk) {
-        const mk = this.at;
-        if (mk + kk > this.bytes.length) throw new Error(`msgpack: ${kk} bytes past the end at ${mk}`);
-        return this.at = mk + kk, mk
+      take(VV) {
+        const GV = this.at;
+        if (GV + VV > this.bytes.length) throw new Error(`msgpack: ${VV} bytes past the end at ${GV}`);
+        return this.at = GV + VV, GV
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(kk) {
-        const mk = this.take(8);
-        return kk ? this.view.getBigInt64(mk, !1) : this.view.getBigUint64(mk, !1)
+      int64(VV) {
+        const GV = this.take(8);
+        return VV ? this.view.getBigInt64(GV, !1) : this.view.getBigUint64(GV, !1)
       }
-      str(kk) {
-        const mk = this.take(kk),
-          Gk = this.bytes;
-        if (kk < 16) {
-          let hk = "";
-          for (let ck = mk; ck < mk + kk; ck++) {
-            const xk = Gk[ck];
-            if (xk >= 128) return Qk.decode(Gk.subarray(mk, mk + kk));
-            hk += String.fromCharCode(xk)
+      str(VV) {
+        const GV = this.take(VV),
+          FV = this.bytes;
+        if (VV < 16) {
+          let iV = "";
+          for (let lV = GV; lV < GV + VV; lV++) {
+            const fV = FV[lV];
+            if (fV >= 128) return kV.decode(FV.subarray(GV, GV + VV));
+            iV += String.fromCharCode(fV)
           }
-          return hk
+          return iV
         }
-        return Qk.decode(Gk.subarray(mk, mk + kk))
+        return kV.decode(FV.subarray(GV, GV + VV))
       }
-      bin(kk) {
-        const mk = this.take(kk);
-        return this.bytes.subarray(mk, mk + kk)
+      bin(VV) {
+        const GV = this.take(VV);
+        return this.bytes.subarray(GV, GV + VV)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(kk) {
+      array(VV) {
         this.enter();
-        const mk = [];
-        for (let Gk = 0; Gk < kk; Gk++) mk.push(this.value());
-        return this.depth--, mk
+        const GV = [];
+        for (let FV = 0; FV < VV; FV++) GV.push(this.value());
+        return this.depth--, GV
       }
-      map(kk) {
+      map(VV) {
         this.enter();
-        const mk = {};
-        for (let Gk = 0; Gk < kk; Gk++) {
-          const kk = this.value(),
-            Gk = this.value();
-          mk["__proto__" === kk ? "__proto_" : String(kk)] = Gk
+        const GV = {};
+        for (let FV = 0; FV < VV; FV++) {
+          const VV = this.value(),
+            FV = this.value();
+          GV["__proto__" === VV ? "__proto_" : String(VV)] = FV
         }
-        return this.depth--, mk
+        return this.depth--, GV
       }
-      ext(kk) {
-        const mk = this.view.getInt8(this.take(1)),
-          Gk = this.take(kk);
-        if (0 !== mk) {
-          if (-1 === mk) {
-            if (1 === kk) return new Date(NaN);
-            if (4 === kk) return new Date(1e3 * this.view.getUint32(Gk, !1));
-            if (8 === kk) {
-              const kk = this.view.getUint32(Gk, !1),
-                mk = kk >>> 2,
-                Qk = 4294967296 * (3 & kk) + this.view.getUint32(Gk + 4, !1);
-              return new Date(1e3 * Qk + mk / 1e6)
+      ext(VV) {
+        const GV = this.view.getInt8(this.take(1)),
+          FV = this.take(VV);
+        if (0 !== GV) {
+          if (-1 === GV) {
+            if (1 === VV) return new Date(NaN);
+            if (4 === VV) return new Date(1e3 * this.view.getUint32(FV, !1));
+            if (8 === VV) {
+              const VV = this.view.getUint32(FV, !1),
+                GV = VV >>> 2,
+                kV = 4294967296 * (3 & VV) + this.view.getUint32(FV + 4, !1);
+              return new Date(1e3 * kV + GV / 1e6)
             }
-            if (12 === kk) {
-              const kk = this.view.getUint32(Gk, !1),
-                mk = 4294967296 * this.view.getInt32(Gk + 4, !1) + this.view.getUint32(Gk + 8, !1);
-              return new Date(1e3 * mk + kk / 1e6)
+            if (12 === VV) {
+              const VV = this.view.getUint32(FV, !1),
+                GV = 4294967296 * this.view.getInt32(FV + 4, !1) + this.view.getUint32(FV + 8, !1);
+              return new Date(1e3 * GV + VV / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${mk} of ${kk} bytes`)
+          throw new Error(`msgpack: ext type ${GV} of ${VV} bytes`)
         }
       }
     }
-    const xk = new TextEncoder,
-      Hk = -(2n ** 63n),
-      Jk = 2n ** 63n - 1n,
-      dk = 2n ** 64n - 1n;
+    const fV = new TextEncoder,
+      KV = -(2n ** 63n),
+      yV = 2n ** 63n - 1n,
+      IV = 2n ** 64n - 1n;
 
-    function Zk(kk) {
-      const mk = new jk;
-      return mk.value(kk, 0), mk.bytes()
+    function dV(VV) {
+      const GV = new XV;
+      return GV.value(VV, 0), GV.bytes()
     }
-    class jk {
+    class XV {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(kk, mk) {
-        if (mk > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof kk) {
+      value(VV, GV) {
+        if (GV > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof VV) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(kk ? 195 : 194);
+            return void this.u8(VV ? 195 : 194);
           case "number":
-            return void this.number(kk);
+            return void this.number(VV);
           case "bigint":
-            return void this.bigint(kk);
+            return void this.bigint(VV);
           case "string":
-            return void this.string(kk);
+            return void this.string(VV);
           case "object":
-            if (null === kk) this.u8(192);
-            else if (kk instanceof Uint8Array) this.head(kk.length, 196, -1, 197, 198), this.room(kk.length), this.buf.set(kk, this.at), this.at += kk.length;
-            else if (Array.isArray(kk)) {
-              this.head(kk.length, 220, 144, 220, 221);
-              for (const Gk of kk) this.value(Gk, mk + 1)
+            if (null === VV) this.u8(192);
+            else if (VV instanceof Uint8Array) this.head(VV.length, 196, -1, 197, 198), this.room(VV.length), this.buf.set(VV, this.at), this.at += VV.length;
+            else if (Array.isArray(VV)) {
+              this.head(VV.length, 220, 144, 220, 221);
+              for (const FV of VV) this.value(FV, GV + 1)
             } else {
-              var Gk, Qk;
-              if (Object.getPrototypeOf(kk) !== Object.prototype && null !== Object.getPrototypeOf(kk)) throw new Error(`msgpack: can't encode a ${null!==(Gk=null===(Qk=kk.constructor)||void 0===Qk?void 0:Qk.name)&&void 0!==Gk?Gk:"object"}`);
+              var FV, kV;
+              if (Object.getPrototypeOf(VV) !== Object.prototype && null !== Object.getPrototypeOf(VV)) throw new Error(`msgpack: can't encode a ${null!==(FV=null===(kV=VV.constructor)||void 0===kV?void 0:kV.name)&&void 0!==FV?FV:"object"}`);
               {
-                const Gk = Object.keys(kk);
-                this.head(Gk.length, 222, 128, 222, 223);
-                for (const Qk of Gk) this.string(Qk), this.value(kk[Qk], mk + 1)
+                const FV = Object.keys(VV);
+                this.head(FV.length, 222, 128, 222, 223);
+                for (const kV of FV) this.string(kV), this.value(VV[kV], GV + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof kk)
+            throw new Error("msgpack: can't encode a " + typeof VV)
         }
       }
-      number(kk) {
-        Number.isInteger(kk) && kk >= -2147483648 && kk <= 4294967295 ? kk >= 0 ? kk < 128 ? this.u8(kk) : kk < 256 ? (this.u8(204), this.u8(kk)) : kk < 65536 ? (this.u8(205), this.u16(kk)) : (this.u8(206), this.u32(kk)) : kk >= -32 ? this.u8(kk + 256) : kk >= -128 ? (this.u8(208), this.u8(kk + 256)) : kk >= -32768 ? (this.u8(209), this.u16(kk + 65536)) : (this.u8(210), this.u32(kk >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, kk, !1), this.at += 8)
+      number(VV) {
+        Number.isInteger(VV) && VV >= -2147483648 && VV <= 4294967295 ? VV >= 0 ? VV < 128 ? this.u8(VV) : VV < 256 ? (this.u8(204), this.u8(VV)) : VV < 65536 ? (this.u8(205), this.u16(VV)) : (this.u8(206), this.u32(VV)) : VV >= -32 ? this.u8(VV + 256) : VV >= -128 ? (this.u8(208), this.u8(VV + 256)) : VV >= -32768 ? (this.u8(209), this.u16(VV + 65536)) : (this.u8(210), this.u32(VV >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, VV, !1), this.at += 8)
       }
-      bigint(kk) {
-        const mk = kk >= Hk && kk <= Jk;
-        if (!mk && (kk < 0n || kk > dk)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(mk ? 211 : 207), this.room(8), mk ? this.view.setBigInt64(this.at, kk, !1) : this.view.setBigUint64(this.at, kk, !1), this.at += 8
+      bigint(VV) {
+        const GV = VV >= KV && VV <= yV;
+        if (!GV && (VV < 0n || VV > IV)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(GV ? 211 : 207), this.room(8), GV ? this.view.setBigInt64(this.at, VV, !1) : this.view.setBigUint64(this.at, VV, !1), this.at += 8
       }
-      string(kk) {
-        const mk = xk.encode(kk);
-        this.head(mk.length, 217, 160, 218, 219), this.room(mk.length), this.buf.set(mk, this.at), this.at += mk.length
+      string(VV) {
+        const GV = fV.encode(VV);
+        this.head(GV.length, 217, 160, 218, 219), this.room(GV.length), this.buf.set(GV, this.at), this.at += GV.length
       }
-      head(kk, mk, Gk, Qk, hk) {
-        Gk >= 0 && kk < (160 === Gk ? 32 : 16) ? this.u8(Gk | kk) : mk !== Qk && kk < 256 ? (this.u8(mk), this.u8(kk)) : kk < 65536 ? (this.u8(Qk), this.u16(kk)) : (this.u8(hk), this.u32(kk))
+      head(VV, GV, FV, kV, iV) {
+        FV >= 0 && VV < (160 === FV ? 32 : 16) ? this.u8(FV | VV) : GV !== kV && VV < 256 ? (this.u8(GV), this.u8(VV)) : VV < 65536 ? (this.u8(kV), this.u16(VV)) : (this.u8(iV), this.u32(VV))
       }
-      room(kk) {
-        if (this.at + kk <= this.buf.length) return;
-        let mk = 2 * this.buf.length;
-        for (; mk < this.at + kk;) mk *= 2;
-        const Gk = new Uint8Array(mk);
-        Gk.set(this.buf.subarray(0, this.at)), this.buf = Gk, this.view = new DataView(Gk.buffer)
+      room(VV) {
+        if (this.at + VV <= this.buf.length) return;
+        let GV = 2 * this.buf.length;
+        for (; GV < this.at + VV;) GV *= 2;
+        const FV = new Uint8Array(GV);
+        FV.set(this.buf.subarray(0, this.at)), this.buf = FV, this.view = new DataView(FV.buffer)
       }
-      u8(kk) {
-        this.room(1), this.buf[this.at++] = kk
+      u8(VV) {
+        this.room(1), this.buf[this.at++] = VV
       }
-      u16(kk) {
-        this.room(2), this.view.setUint16(this.at, kk, !1), this.at += 2
+      u16(VV) {
+        this.room(2), this.view.setUint16(this.at, VV, !1), this.at += 2
       }
-      u32(kk) {
-        this.room(4), this.view.setUint32(this.at, kk, !1), this.at += 4
+      u32(VV) {
+        this.room(4), this.view.setUint32(this.at, VV, !1), this.at += 4
       }
     }
   },
-  55334: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      joinRoom: () => jk,
-      leaveHeldSeat: () => gk,
-      resumeRoom: () => nk
+  55206: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      joinRoom: () => XV,
+      leaveHeldSeat: () => gV,
+      resumeRoom: () => LV
     });
-    var Qk = Gk(730),
-      hk = Gk(1450),
-      ck = Gk(9605),
-      xk = Gk(44004),
-      Hk = Gk(7786),
-      Jk = Gk(41796),
-      dk = Gk(44178);
-    const Zk = Uint8Array.of(13, ...(0, xk.h)(Qk.c));
-    async function jk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var kV = FV(453),
+      iV = FV(1591),
+      lV = FV(9662),
+      fV = FV(43974),
+      KV = FV(7861),
+      yV = FV(41835),
+      IV = FV(44160);
+    const dV = Uint8Array.of(13, ...(0, fV.i)(kV.h));
+    async function XV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await Mk(kk, mk, Gk)
-      } catch (hk) {
-        var Qk;
-        const ck = await (null === (Qk = mk.optionsAfterRefusal) || void 0 === Qk ? void 0 : Qk.call(mk, hk));
-        if (!ck) throw hk;
-        return Mk(kk, {
-          ...mk,
-          joinOptions: ck
+        return await MV(VV, GV, FV)
+      } catch (iV) {
+        var kV;
+        const lV = await (null === (kV = GV.optionsAfterRefusal) || void 0 === kV ? void 0 : kV.call(GV, iV));
+        if (!lV) throw iV;
+        return MV(VV, {
+          ...GV,
+          joinOptions: lV
         }, {
-          ...Gk,
+          ...FV,
           early: void 0
         })
       }
     }
-    async function Mk(kk, mk, Gk) {
-      var Qk, ck;
+    async function MV(VV, GV, FV) {
+      var kV, lV;
       const {
-        signal: xk
-      } = Gk, Hk = () => (0, dk.j)(mk.endpoint, mk.roomName, mk.joinOptions, Gk), {
-        early: Jk
-      } = Gk, Zk = Jk ? null !== (Qk = await Jk.take(xk)) && void 0 !== Qk ? Qk : await Jk.reserveInstead(Hk, xk) : await Hk();
-      return (0, hk.y)(xk), null === (ck = kk.seatTaken) || void 0 === ck || ck.call(kk, Zk), Uk(kk, mk.endpoint, Zk, Gk, !1)
+        signal: fV
+      } = FV, KV = () => (0, IV.e)(GV.endpoint, GV.roomName, GV.joinOptions, FV), {
+        early: yV
+      } = FV, dV = yV ? null !== (kV = await yV.take(fV)) && void 0 !== kV ? kV : await yV.reserveInstead(KV, fV) : await KV();
+      return (0, iV.t)(fV), null === (lV = VV.seatTaken) || void 0 === lV || lV.call(VV, dV), eV(VV, GV.endpoint, dV, FV, !1)
     }
-    async function nk(kk, mk, Gk, Qk) {
-      let ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const xk = await (0, dk.f)(mk, Gk, Qk, ck);
-      return (0, hk.y)(ck.signal), Uk(kk, mk, xk, ck, !0)
-    }
-
-    function ek(kk, mk, Gk) {
-      const Qk = (0, dk.l)(kk, mk);
-      return Gk.createSocket ? Gk.createSocket(Qk) : new WebSocket(Qk)
+    async function LV(VV, GV, FV, kV) {
+      let lV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const fV = await (0, IV.d)(GV, FV, kV, lV);
+      return (0, iV.t)(lV.signal), eV(VV, GV, fV, lV, !0)
     }
 
-    function Xk(kk, mk, Gk) {
-      var Qk;
-      let hk = !1;
-      return (null !== (Qk = kk.setTimer) && void 0 !== Qk ? Qk : (kk, mk) => {
-        setTimeout(kk, mk)
+    function jV(VV, GV, FV) {
+      const kV = (0, IV.h)(VV, GV);
+      return FV.createSocket ? FV.createSocket(kV) : new WebSocket(kV)
+    }
+
+    function RV(VV, GV, FV) {
+      var kV;
+      let iV = !1;
+      return (null !== (kV = VV.setTimer) && void 0 !== kV ? kV : (VV, GV) => {
+        setTimeout(VV, GV)
       })((() => {
-        hk || mk()
-      }), Gk), () => {
-        hk = !0
+        iV || GV()
+      }), FV), () => {
+        iV = !0
       }
     }
-    async function Uk(kk, mk, Gk, Qk, xk) {
+    async function eV(VV, GV, FV, kV, fV) {
       const {
-        signal: dk
-      } = Qk, jk = ek(mk, Gk, Qk);
-      let Mk = !1,
-        nk = null,
-        Uk = null;
-      const gk = [];
-      let lk = !1,
-        pk = !1;
-      const qk = kk => {
-        var mk;
-        pk = !0, null === (mk = Uk) || void 0 === mk || mk.reject(new Jk.b("the room socket closed before the resume", "closed", kk.code))
+        signal: IV
+      } = kV, XV = jV(GV, FV, kV);
+      let MV = !1,
+        LV = null,
+        eV = null;
+      const gV = [];
+      let YV = !1,
+        wV = !1;
+      const oV = VV => {
+        var GV;
+        wV = !0, null === (GV = eV) || void 0 === GV || GV.reject(new yV.c("the room socket closed before the resume", "closed", VV.code))
       };
-      xk && jk.addEventListener("close", qk);
-      const Ck = (kk, mk) => {
-          var Gk;
-          if (kk === (xk ? Hk.X.Resumed : Hk.X.Activated)) lk = !0, null === (Gk = Uk) || void 0 === Gk || Gk.resolve();
-          else if (!xk || kk !== Hk.X.ResumeRefused && kk !== Hk.X.Activated)
-            if (kk === Hk.X.Error) {
-              var Qk;
-              null === (Qk = Uk) || void 0 === Qk || Qk.reject(new Jk.b(`the room refused the join (code ${mk})`, "roomError", mk))
+      fV && XV.addEventListener("close", oV);
+      const OV = (VV, GV) => {
+          var FV;
+          if (VV === (fV ? KV.P.Resumed : KV.P.Activated)) YV = !0, null === (FV = eV) || void 0 === FV || FV.resolve();
+          else if (!fV || VV !== KV.P.ResumeRefused && VV !== KV.P.Activated)
+            if (VV === KV.P.Error) {
+              var kV;
+              null === (kV = eV) || void 0 === kV || kV.reject(new yV.c(`the room refused the join (code ${GV})`, "roomError", GV))
             } else {
-              var hk;
-              null === (hk = Uk) || void 0 === hk || hk.reject(new Jk.b("the room socket closed before the join", "closed", mk, null, Mk))
+              var iV;
+              null === (iV = eV) || void 0 === iV || iV.reject(new yV.c("the room socket closed before the join", "closed", GV, null, MV))
             }
           else {
-            var ck;
-            null === (ck = Uk) || void 0 === ck || ck.reject(new Jk.j("the core refused the resume: it held no game"))
+            var lV;
+            null === (lV = eV) || void 0 === lV || lV.reject(new yV.n("the core refused the resume: it held no game"))
           }
         },
-        Rk = kk.onConnection(((kk, mk, Gk) => {
-          null === nk ? gk.push([kk, mk, Gk]) : kk === nk && Ck(mk, Gk)
+        tV = VV.onConnection(((VV, GV, FV) => {
+          null === LV ? gV.push([VV, GV, FV]) : VV === LV && OV(GV, FV)
         })),
-        Pk = kk.attachSocket(jk);
-      if (null === Pk) throw Rk(), new Jk.b("the core could not take the room socket", "attach");
-      var Lk;
-      (nk = Pk, xk) && (null === (Lk = Qk.onAttached) || void 0 === Lk || Lk.call(Qk));
-      const ik = xk ? null : new ck.d((() => {
-        var mk, Gk;
-        null === (mk = kk.flushNet) || void 0 === mk || mk.call(kk), null === (Gk = Uk) || void 0 === Gk || Gk.reject(new ck.e(Mk ? "socket" : "socket_unopened"))
+        qV = VV.attachSocket(XV);
+      if (null === qV) throw tV(), new yV.c("the core could not take the room socket", "attach");
+      var AV;
+      (LV = qV, fV) && (null === (AV = kV.onAttached) || void 0 === AV || AV.call(kV));
+      const TV = fV ? null : new lV.b((() => {
+        var GV, FV;
+        null === (GV = VV.flushNet) || void 0 === GV || GV.call(VV), null === (FV = eV) || void 0 === FV || FV.reject(new lV.f(MV ? "socket" : "socket_unopened"))
       }));
-      jk.addEventListener("open", (() => {
-        Mk = !0, null === ik || void 0 === ik || ik.socketOpened()
+      XV.addEventListener("open", (() => {
+        MV = !0, null === TV || void 0 === TV || TV.socketOpened()
       }), {
         once: !0
       });
-      let Ik = !1;
-      const Tk = () => {
-        if (Ik) return;
-        if (Ik = !0, Rk(), xk && (jk.removeEventListener("close", qk), !lk && !(null !== dk && void 0 !== dk && dk.aborted && (0, hk.i)(dk) instanceof Jk.l))) return void(pk || kk.closeSocket(Pk));
-        lk && kk.leaveRoom(Pk) || kk.sendRaw(Pk, Jk.f) ? Xk(Qk, (() => {
-          kk.closeSocket(Pk)
-        }), Jk.d) : kk.closeSocket(Pk)
+      let cV = !1;
+      const pV = () => {
+        if (cV) return;
+        if (cV = !0, tV(), fV && (XV.removeEventListener("close", oV), !YV && !(null !== IV && void 0 !== IV && IV.aborted && (0, iV.g)(IV) instanceof yV.o))) return void(wV || VV.closeSocket(qV));
+        YV && VV.leaveRoom(qV) || VV.sendRaw(qV, yV.i) ? RV(kV, (() => {
+          VV.closeSocket(qV)
+        }), yV.d) : VV.closeSocket(qV)
       };
       try {
-        await new Promise(((mk, Gk) => {
-          const Qk = () => {
-            var mk;
-            xk && (null === (mk = kk.flushNet) || void 0 === mk || mk.call(kk));
-            Gk((0, hk.i)(dk))
+        await new Promise(((GV, FV) => {
+          const kV = () => {
+            var GV;
+            fV && (null === (GV = VV.flushNet) || void 0 === GV || GV.call(VV));
+            FV((0, iV.g)(IV))
           };
-          null === dk || void 0 === dk || dk.addEventListener("abort", Qk, {
+          null === IV || void 0 === IV || IV.addEventListener("abort", kV, {
             once: !0
-          }), Uk = {
+          }), eV = {
             resolve: () => {
-              null === dk || void 0 === dk || dk.removeEventListener("abort", Qk), mk()
+              null === IV || void 0 === IV || IV.removeEventListener("abort", kV), GV()
             },
-            reject: kk => {
-              null === dk || void 0 === dk || dk.removeEventListener("abort", Qk), Gk(kk)
+            reject: VV => {
+              null === IV || void 0 === IV || IV.removeEventListener("abort", kV), FV(VV)
             }
           };
-          for (const [kk, hk, ck] of gk.splice(0)) kk === nk && Ck(hk, ck)
-        })), null === ik || void 0 === ik || ik.answered()
-      } catch (vk) {
-        throw Tk(), vk
+          for (const [VV, iV, lV] of gV.splice(0)) VV === LV && OV(iV, lV)
+        })), null === TV || void 0 === TV || TV.answered()
+      } catch (aV) {
+        throw pV(), aV
       } finally {
-        null === ik || void 0 === ik || ik.stop()
+        null === TV || void 0 === TV || TV.stop()
       }
-      xk && jk.removeEventListener("close", qk);
+      fV && XV.removeEventListener("close", oV);
       return {
-        conn: Pk,
-        seat: Gk,
-        leave: Tk,
+        conn: qV,
+        seat: FV,
+        leave: pV,
         detach: () => {
-          Ik = !0, Rk()
+          cV = !0, tV()
         },
-        endJoinAd: () => !Ik && kk.sendRaw(Pk, Zk)
+        endJoinAd: () => !cV && VV.sendRaw(qV, dV)
       }
     }
-    async function gk(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function gV(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const hk = ek(kk, await (0, dk.f)(kk, mk, Gk, Qk), Qk);
-        hk.binaryType = "arraybuffer", await new Promise((kk => {
-          const mk = Xk(Qk, (() => {
-            hk.close(), kk()
-          }), Jk.d);
-          hk.addEventListener("open", (() => {
-            hk.send(Jk.f)
-          })), hk.addEventListener("close", (() => {
-            mk(), kk()
+        const iV = jV(VV, await (0, IV.d)(VV, GV, FV, kV), kV);
+        iV.binaryType = "arraybuffer", await new Promise((VV => {
+          const GV = RV(kV, (() => {
+            iV.close(), VV()
+          }), yV.d);
+          iV.addEventListener("open", (() => {
+            iV.send(yV.i)
+          })), iV.addEventListener("close", (() => {
+            GV(), VV()
           }))
         }))
-      } catch (hk) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", hk)
+      } catch (iV) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", iV)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,99 +1,99 @@
 export const id = 112;
 export const ids = [112];
 export const modules = {
-  7592: II => {
-    function LI(II) {
-      return II instanceof Map ? II.clear = II.delete = II.set = function() {
+  7767: VV => {
+    function GV(VV) {
+      return VV instanceof Map ? VV.clear = VV.delete = VV.set = function() {
         throw new Error("map is read-only")
-      } : II instanceof Set && (II.add = II.clear = II.delete = function() {
+      } : VV instanceof Set && (VV.add = VV.clear = VV.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(II), Object.getOwnPropertyNames(II).forEach((eI => {
-        const AI = II[eI],
-          XI = typeof AI;
-        "object" !== XI && "function" !== XI || Object.isFrozen(AI) || LI(AI)
-      })), II
+      }), Object.freeze(VV), Object.getOwnPropertyNames(VV).forEach((FV => {
+        const kV = VV[FV],
+          iV = typeof kV;
+        "object" !== iV && "function" !== iV || Object.isFrozen(kV) || GV(kV)
+      })), VV
     }
-    class eI {
-      constructor(II) {
-        void 0 === II.data && (II.data = {}), this.data = II.data, this.isMatchIgnored = !1
+    class FV {
+      constructor(VV) {
+        void 0 === VV.data && (VV.data = {}), this.data = VV.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function AI(II) {
-      return II.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function kV(VV) {
+      return VV.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function XI(II) {
-      const LI = Object.create(null);
-      for (const aI in II) LI[aI] = II[aI];
-      for (var eI = arguments.length, AI = new Array(eI > 1 ? eI - 1 : 0), XI = 1; XI < eI; XI++) AI[XI - 1] = arguments[XI];
-      return AI.forEach((function(II) {
-        for (const eI in II) LI[eI] = II[eI]
-      })), LI
+    function iV(VV) {
+      const GV = Object.create(null);
+      for (const lV in VV) GV[lV] = VV[lV];
+      for (var FV = arguments.length, kV = new Array(FV > 1 ? FV - 1 : 0), iV = 1; iV < FV; iV++) kV[iV - 1] = arguments[iV];
+      return kV.forEach((function(VV) {
+        for (const FV in VV) GV[FV] = VV[FV]
+      })), GV
     }
-    const aI = II => !!II.scope;
-    class KI {
-      constructor(II, LI) {
-        this.buffer = "", this.classPrefix = LI.classPrefix, II.walk(this)
+    const lV = VV => !!VV.scope;
+    class fV {
+      constructor(VV, GV) {
+        this.buffer = "", this.classPrefix = GV.classPrefix, VV.walk(this)
       }
-      addText(II) {
-        this.buffer += AI(II)
+      addText(VV) {
+        this.buffer += kV(VV)
       }
-      openNode(II) {
-        if (!aI(II)) return;
-        const LI = ((II, LI) => {
+      openNode(VV) {
+        if (!lV(VV)) return;
+        const GV = ((VV, GV) => {
           let {
-            prefix: eI
-          } = LI;
-          if (II.startsWith("language:")) return II.replace("language:", "language-");
-          if (II.includes(".")) {
-            const LI = II.split(".");
-            return [`${eI}${LI.shift()}`, ...LI.map(((II, LI) => `${II}${"_".repeat(LI+1)}`))].join(" ")
+            prefix: FV
+          } = GV;
+          if (VV.startsWith("language:")) return VV.replace("language:", "language-");
+          if (VV.includes(".")) {
+            const GV = VV.split(".");
+            return [`${FV}${GV.shift()}`, ...GV.map(((VV, GV) => `${VV}${"_".repeat(GV+1)}`))].join(" ")
           }
-          return `${eI}${II}`
-        })(II.scope, {
+          return `${FV}${VV}`
+        })(VV.scope, {
           prefix: this.classPrefix
         });
-        this.span(LI)
+        this.span(GV)
       }
-      closeNode(II) {
-        aI(II) && (this.buffer += "</span>")
+      closeNode(VV) {
+        lV(VV) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(II) {
-        this.buffer += `<span class="${II}">`
+      span(VV) {
+        this.buffer += `<span class="${VV}">`
       }
     }
-    const SI = function() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const LI = {
+    const KV = function() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const GV = {
         children: []
       };
-      return Object.assign(LI, II), LI
+      return Object.assign(GV, VV), GV
     };
-    class fI {
+    class yV {
       constructor() {
-        this.fC = SI(), this.stack = [this.fC]
+        this.LO = KV(), this.stack = [this.LO]
       }
       get top() {
         return this.stack[this.stack.length - 1]
       }
       get root() {
-        return this.fC
+        return this.LO
       }
-      add(II) {
-        this.top.children.push(II)
+      add(VV) {
+        this.top.children.push(VV)
       }
-      openNode(II) {
-        const LI = SI({
-          scope: II
+      openNode(VV) {
+        const GV = KV({
+          scope: VV
         });
-        this.add(LI), this.stack.push(LI)
+        this.add(GV), this.stack.push(GV)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -102,391 +102,391 @@ export const modules = {
         for (; this.closeNode(););
       }
       toJSON() {
-        return JSON.stringify(this.fC, null, 4)
+        return JSON.stringify(this.LO, null, 4)
       }
-      walk(II) {
-        return this.constructor._walk(II, this.fC)
+      walk(VV) {
+        return this.constructor._walk(VV, this.LO)
       }
-      static _walk(II, LI) {
-        return "string" === typeof LI ? II.addText(LI) : LI.children && (II.openNode(LI), LI.children.forEach((LI => this._walk(II, LI))), II.closeNode(LI)), II
+      static _walk(VV, GV) {
+        return "string" === typeof GV ? VV.addText(GV) : GV.children && (VV.openNode(GV), GV.children.forEach((GV => this._walk(VV, GV))), VV.closeNode(GV)), VV
       }
-      static _collapse(II) {
-        "string" !== typeof II && II.children && (II.children.every((II => "string" === typeof II)) ? II.children = [II.children.join("")] : II.children.forEach((II => {
-          fI._collapse(II)
+      static _collapse(VV) {
+        "string" !== typeof VV && VV.children && (VV.children.every((VV => "string" === typeof VV)) ? VV.children = [VV.children.join("")] : VV.children.forEach((VV => {
+          yV._collapse(VV)
         })))
       }
     }
-    class GI extends fI {
-      constructor(II) {
-        super(), this.options = II
+    class IV extends yV {
+      constructor(VV) {
+        super(), this.options = VV
       }
-      addText(II) {
-        "" !== II && this.add(II)
+      addText(VV) {
+        "" !== VV && this.add(VV)
       }
-      startScope(II) {
-        this.openNode(II)
+      startScope(VV) {
+        this.openNode(VV)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(II, LI) {
-        const eI = II.root;
-        LI && (eI.scope = `language:${LI}`), this.add(eI)
+      __addSublanguage(VV, GV) {
+        const FV = VV.root;
+        GV && (FV.scope = `language:${GV}`), this.add(FV)
       }
       toHTML() {
-        return new KI(this, this.options).value()
+        return new fV(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function uI(II) {
-      return II ? "string" === typeof II ? II : II.source : null
+    function dV(VV) {
+      return VV ? "string" === typeof VV ? VV : VV.source : null
     }
 
-    function yI(II) {
-      return vI("(?=", II, ")")
+    function XV(VV) {
+      return jV("(?=", VV, ")")
     }
 
-    function TI(II) {
-      return vI("(?:", II, ")*")
+    function MV(VV) {
+      return jV("(?:", VV, ")*")
     }
 
-    function HI(II) {
-      return vI("(?:", II, ")?")
+    function LV(VV) {
+      return jV("(?:", VV, ")?")
     }
 
-    function vI() {
-      for (var II = arguments.length, LI = new Array(II), eI = 0; eI < II; eI++) LI[eI] = arguments[eI];
-      return LI.map((II => uI(II))).join("")
+    function jV() {
+      for (var VV = arguments.length, GV = new Array(VV), FV = 0; FV < VV; FV++) GV[FV] = arguments[FV];
+      return GV.map((VV => dV(VV))).join("")
     }
 
-    function cI() {
-      for (var II = arguments.length, LI = new Array(II), eI = 0; eI < II; eI++) LI[eI] = arguments[eI];
-      const AI = function(II) {
-        const LI = II[II.length - 1];
-        return "object" === typeof LI && LI.constructor === Object ? (II.splice(II.length - 1, 1), LI) : {}
-      }(LI);
-      return "(" + (AI.capture ? "" : "?:") + LI.map((II => uI(II))).join("|") + ")"
+    function RV() {
+      for (var VV = arguments.length, GV = new Array(VV), FV = 0; FV < VV; FV++) GV[FV] = arguments[FV];
+      const kV = function(VV) {
+        const GV = VV[VV.length - 1];
+        return "object" === typeof GV && GV.constructor === Object ? (VV.splice(VV.length - 1, 1), GV) : {}
+      }(GV);
+      return "(" + (kV.capture ? "" : "?:") + GV.map((VV => dV(VV))).join("|") + ")"
     }
 
-    function JI(II) {
-      return new RegExp(II.toString() + "|").exec("").length - 1
+    function eV(VV) {
+      return new RegExp(VV.toString() + "|").exec("").length - 1
     }
-    const BI = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const gV = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function hI(II, LI) {
+    function YV(VV, GV) {
       let {
-        joinWith: eI
-      } = LI, AI = 0;
-      return II.map((II => {
-        AI += 1;
-        const LI = AI;
-        let eI = uI(II),
-          XI = "";
-        for (; eI.length > 0;) {
-          const II = BI.exec(eI);
-          if (!II) {
-            XI += eI;
+        joinWith: FV
+      } = GV, kV = 0;
+      return VV.map((VV => {
+        kV += 1;
+        const GV = kV;
+        let FV = dV(VV),
+          iV = "";
+        for (; FV.length > 0;) {
+          const VV = gV.exec(FV);
+          if (!VV) {
+            iV += FV;
             break
           }
-          XI += eI.substring(0, II.index), eI = eI.substring(II.index + II[0].length), "\\" === II[0][0] && II[1] ? XI += "\\" + String(Number(II[1]) + LI) : (XI += II[0], "(" === II[0] && AI++)
+          iV += FV.substring(0, VV.index), FV = FV.substring(VV.index + VV[0].length), "\\" === VV[0][0] && VV[1] ? iV += "\\" + String(Number(VV[1]) + GV) : (iV += VV[0], "(" === VV[0] && kV++)
         }
-        return XI
-      })).map((II => `(${II})`)).join(eI)
+        return iV
+      })).map((VV => `(${VV})`)).join(FV)
     }
-    const pI = "[a-zA-Z]\\w*",
-      zI = "[a-zA-Z_]\\w*",
-      dI = "\\b\\d+(\\.\\d+)?",
-      CI = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      wI = "\\b(0b[01]+)",
-      mI = {
-        iy: "\\\\[\\s\\S]",
+    const wV = "[a-zA-Z]\\w*",
+      oV = "[a-zA-Z_]\\w*",
+      OV = "\\b\\d+(\\.\\d+)?",
+      tV = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      qV = "\\b(0b[01]+)",
+      AV = {
+        EX: "\\\\[\\s\\S]",
         relevance: 0
       },
-      UI = {
+      TV = {
         scope: "string",
-        iy: "'",
+        EX: "'",
         end: "'",
         illegal: "\\n",
-        contains: [mI]
+        contains: [AV]
       },
-      sI = {
+      cV = {
         scope: "string",
-        iy: '"',
+        EX: '"',
         end: '"',
         illegal: "\\n",
-        contains: [mI]
+        contains: [AV]
       },
-      WI = function(II, LI) {
-        const eI = XI({
+      pV = function(VV, GV) {
+        const FV = iV({
           scope: "comment",
-          iy: II,
-          end: LI,
+          EX: VV,
+          end: GV,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        eI.contains.push({
+        FV.contains.push({
           scope: "doctag",
-          iy: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          EX: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const AI = cI("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return eI.contains.push({
-          iy: vI(/[ ]+/, "(", AI, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), eI
+        const kV = RV("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return FV.contains.push({
+          EX: jV(/[ ]+/, "(", kV, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), FV
       },
-      FI = WI("//", "$"),
-      lI = WI("/\\*", "\\*/"),
-      nI = WI("#", "$"),
-      DI = {
+      aV = pV("//", "$"),
+      BV = pV("/\\*", "\\*/"),
+      mV = pV("#", "$"),
+      DV = {
         scope: "number",
-        iy: dI,
+        EX: OV,
         relevance: 0
       },
-      OI = {
+      CV = {
         scope: "number",
-        iy: CI,
+        EX: tV,
         relevance: 0
       },
-      MI = {
+      UV = {
         scope: "number",
-        iy: wI,
+        EX: qV,
         relevance: 0
       },
-      NI = {
+      JV = {
         scope: "regexp",
-        iy: /\/(?=[^/\n]*\/)/,
+        EX: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [mI, {
-          iy: /\[/,
+        contains: [AV, {
+          EX: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [mI]
+          contains: [AV]
         }]
       },
-      ZI = {
+      EV = {
         scope: "title",
-        iy: pI,
+        EX: wV,
         relevance: 0
       },
-      jI = {
+      uV = {
         scope: "title",
-        iy: zI,
+        EX: oV,
         relevance: 0
       },
-      QI = {
-        iy: "\\.\\s*" + zI,
+      rV = {
+        EX: "\\.\\s*" + oV,
         relevance: 0
       };
-    var iI = Object.freeze({
+    var ZV = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: UI,
-      BACKSLASH_ESCAPE: mI,
-      BINARY_NUMBER_MODE: MI,
-      BINARY_NUMBER_RE: wI,
-      COMMENT: WI,
-      C_BLOCK_COMMENT_MODE: lI,
-      C_LINE_COMMENT_MODE: FI,
-      C_NUMBER_MODE: OI,
-      C_NUMBER_RE: CI,
-      END_SAME_AS_BEGIN: function(II) {
-        return Object.assign(II, {
-          "on:begin": (II, LI) => {
-            LI.data._beginMatch = II[1]
+      APOS_STRING_MODE: TV,
+      BACKSLASH_ESCAPE: AV,
+      BINARY_NUMBER_MODE: UV,
+      BINARY_NUMBER_RE: qV,
+      COMMENT: pV,
+      C_BLOCK_COMMENT_MODE: BV,
+      C_LINE_COMMENT_MODE: aV,
+      C_NUMBER_MODE: CV,
+      C_NUMBER_RE: tV,
+      END_SAME_AS_BEGIN: function(VV) {
+        return Object.assign(VV, {
+          "on:begin": (VV, GV) => {
+            GV.data._beginMatch = VV[1]
           },
-          "on:end": (II, LI) => {
-            LI.data._beginMatch !== II[1] && LI.ignoreMatch()
+          "on:end": (VV, GV) => {
+            GV.data._beginMatch !== VV[1] && GV.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: nI,
-      IDENT_RE: pI,
+      HASH_COMMENT_MODE: mV,
+      IDENT_RE: wV,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: QI,
-      NUMBER_MODE: DI,
-      NUMBER_RE: dI,
+      METHOD_GUARD: rV,
+      NUMBER_MODE: DV,
+      NUMBER_RE: OV,
       PHRASAL_WORDS_MODE: {
-        iy: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        EX: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: sI,
-      REGEXP_MODE: NI,
+      QUOTE_STRING_MODE: cV,
+      REGEXP_MODE: JV,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const LI = /^#![ ]*\//;
-        return II.binary && (II.iy = vI(LI, /.*\b/, II.binary, /\b.*/)), XI({
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const GV = /^#![ ]*\//;
+        return VV.binary && (VV.EX = jV(GV, /.*\b/, VV.binary, /\b.*/)), iV({
           scope: "meta",
-          iy: LI,
+          EX: GV,
           end: /$/,
           relevance: 0,
-          "on:begin": (II, LI) => {
-            0 !== II.index && LI.ignoreMatch()
+          "on:begin": (VV, GV) => {
+            0 !== VV.index && GV.ignoreMatch()
           }
-        }, II)
+        }, VV)
       },
-      TITLE_MODE: ZI,
-      UNDERSCORE_IDENT_RE: zI,
-      UNDERSCORE_TITLE_MODE: jI
+      TITLE_MODE: EV,
+      UNDERSCORE_IDENT_RE: oV,
+      UNDERSCORE_TITLE_MODE: uV
     });
 
-    function VI(II, LI) {
-      "." === II.input[II.index - 1] && LI.ignoreMatch()
+    function WV(VV, GV) {
+      "." === VV.input[VV.index - 1] && GV.ignoreMatch()
     }
 
-    function EI(II, LI) {
-      void 0 !== II.className && (II.scope = II.className, delete II.className)
+    function vV(VV, GV) {
+      void 0 !== VV.className && (VV.scope = VV.className, delete VV.className)
     }
 
-    function xI(II, LI) {
-      LI && II.beginKeywords && (II.iy = "\\b(" + II.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", II.__beforeBegin = VI, II.keywords = II.keywords || II.beginKeywords, delete II.beginKeywords, void 0 === II.relevance && (II.relevance = 0))
+    function SV(VV, GV) {
+      GV && VV.beginKeywords && (VV.EX = "\\b(" + VV.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", VV.__beforeBegin = WV, VV.keywords = VV.keywords || VV.beginKeywords, delete VV.beginKeywords, void 0 === VV.relevance && (VV.relevance = 0))
     }
 
-    function YI(II, LI) {
-      Array.isArray(II.illegal) && (II.illegal = cI(...II.illegal))
+    function PV(VV, GV) {
+      Array.isArray(VV.illegal) && (VV.illegal = RV(...VV.illegal))
     }
 
-    function rI(II, LI) {
-      if (II.match) {
-        if (II.iy || II.end) throw new Error("begin & end are not supported with match");
-        II.iy = II.match, delete II.match
+    function HV(VV, GV) {
+      if (VV.match) {
+        if (VV.EX || VV.end) throw new Error("begin & end are not supported with match");
+        VV.EX = VV.match, delete VV.match
       }
     }
 
-    function RI(II, LI) {
-      void 0 === II.relevance && (II.relevance = 1)
+    function nV(VV, GV) {
+      void 0 === VV.relevance && (VV.relevance = 1)
     }
-    const qI = (II, LI) => {
-        if (!II.beforeMatch) return;
-        if (II.starts) throw new Error("beforeMatch cannot be used with starts");
-        const eI = Object.assign({}, II);
-        Object.keys(II).forEach((LI => {
-          delete II[LI]
-        })), II.keywords = eI.keywords, II.iy = vI(eI.beforeMatch, yI(eI.iy)), II.starts = {
+    const xV = (VV, GV) => {
+        if (!VV.beforeMatch) return;
+        if (VV.starts) throw new Error("beforeMatch cannot be used with starts");
+        const FV = Object.assign({}, VV);
+        Object.keys(VV).forEach((GV => {
+          delete VV[GV]
+        })), VV.keywords = FV.keywords, VV.EX = jV(FV.beforeMatch, XV(FV.EX)), VV.starts = {
           relevance: 0,
-          contains: [Object.assign(eI, {
+          contains: [Object.assign(FV, {
             endsParent: !0
           })]
-        }, II.relevance = 0, delete eI.beforeMatch
+        }, VV.relevance = 0, delete FV.beforeMatch
       },
-      tI = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      sV = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function gI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const AI = Object.create(null);
-      return "string" === typeof II ? XI(eI, II.split(" ")) : Array.isArray(II) ? XI(eI, II) : Object.keys(II).forEach((function(eI) {
-        Object.assign(AI, gI(II[eI], LI, eI))
-      })), AI;
+    function NV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const kV = Object.create(null);
+      return "string" === typeof VV ? iV(FV, VV.split(" ")) : Array.isArray(VV) ? iV(FV, VV) : Object.keys(VV).forEach((function(FV) {
+        Object.assign(kV, NV(VV[FV], GV, FV))
+      })), kV;
 
-      function XI(II, eI) {
-        LI && (eI = eI.map((II => II.toLowerCase()))), eI.forEach((function(LI) {
-          const eI = LI.split("|");
-          AI[eI[0]] = [II, PI(eI[0], eI[1])]
+      function iV(VV, FV) {
+        GV && (FV = FV.map((VV => VV.toLowerCase()))), FV.forEach((function(GV) {
+          const FV = GV.split("|");
+          kV[FV[0]] = [VV, zV(FV[0], FV[1])]
         }))
       }
     }
 
-    function PI(II, LI) {
-      return LI ? Number(LI) : function(II) {
-        return tI.includes(II.toLowerCase())
-      }(II) ? 0 : 1
+    function zV(VV, GV) {
+      return GV ? Number(GV) : function(VV) {
+        return sV.includes(VV.toLowerCase())
+      }(VV) ? 0 : 1
     }
-    const bI = {},
-      kI = II => {
-        console.error(II)
+    const bV = {},
+      hV = VV => {
+        console.error(VV)
       },
-      oI = function(II) {
-        for (var LI = arguments.length, eI = new Array(LI > 1 ? LI - 1 : 0), AI = 1; AI < LI; AI++) eI[AI - 1] = arguments[AI];
-        console.log(`WARN: ${II}`, ...eI)
+      QV = function(VV) {
+        for (var GV = arguments.length, FV = new Array(GV > 1 ? GV - 1 : 0), kV = 1; kV < GV; kV++) FV[kV - 1] = arguments[kV];
+        console.log(`WARN: ${VV}`, ...FV)
       },
-      IL = (II, LI) => {
-        bI[`${II}/${LI}`] || (console.log(`Deprecated as of ${II}. ${LI}`), bI[`${II}/${LI}`] = !0)
+      VG = (VV, GV) => {
+        bV[`${VV}/${GV}`] || (console.log(`Deprecated as of ${VV}. ${GV}`), bV[`${VV}/${GV}`] = !0)
       },
-      LL = new Error;
+      GG = new Error;
 
-    function eL(II, LI, eI) {
+    function FG(VV, GV, FV) {
       let {
-        key: AI
-      } = eI, XI = 0;
-      const aI = II[AI],
-        KI = {},
-        SI = {};
-      for (let fI = 1; fI <= LI.length; fI++) SI[fI + XI] = aI[fI], KI[fI + XI] = !0, XI += JI(LI[fI - 1]);
-      II[AI] = SI, II[AI]._emit = KI, II[AI]._multi = !0
+        key: kV
+      } = FV, iV = 0;
+      const lV = VV[kV],
+        fV = {},
+        KV = {};
+      for (let yV = 1; yV <= GV.length; yV++) KV[yV + iV] = lV[yV], fV[yV + iV] = !0, iV += eV(GV[yV - 1]);
+      VV[kV] = KV, VV[kV]._emit = fV, VV[kV]._multi = !0
     }
 
-    function AL(II) {
-      ! function(II) {
-        II.scope && "object" === typeof II.scope && null !== II.scope && (II.beginScope = II.scope, delete II.scope)
-      }(II), "string" === typeof II.beginScope && (II.beginScope = {
-          _wrap: II.beginScope
-        }), "string" === typeof II.endScope && (II.endScope = {
-          _wrap: II.endScope
+    function kG(VV) {
+      ! function(VV) {
+        VV.scope && "object" === typeof VV.scope && null !== VV.scope && (VV.beginScope = VV.scope, delete VV.scope)
+      }(VV), "string" === typeof VV.beginScope && (VV.beginScope = {
+          _wrap: VV.beginScope
+        }), "string" === typeof VV.endScope && (VV.endScope = {
+          _wrap: VV.endScope
         }),
-        function(II) {
-          if (Array.isArray(II.iy)) {
-            if (II.skip || II.excludeBegin || II.returnBegin) throw kI("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), LL;
-            if ("object" !== typeof II.beginScope || null === II.beginScope) throw kI("beginScope must be object"), LL;
-            eL(II, II.iy, {
+        function(VV) {
+          if (Array.isArray(VV.EX)) {
+            if (VV.skip || VV.excludeBegin || VV.returnBegin) throw hV("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), GG;
+            if ("object" !== typeof VV.beginScope || null === VV.beginScope) throw hV("beginScope must be object"), GG;
+            FG(VV, VV.EX, {
               key: "beginScope"
-            }), II.iy = hI(II.iy, {
+            }), VV.EX = YV(VV.EX, {
               joinWith: ""
             })
           }
-        }(II),
-        function(II) {
-          if (Array.isArray(II.end)) {
-            if (II.skip || II.excludeEnd || II.returnEnd) throw kI("skip, excludeEnd, returnEnd not compatible with endScope: {}"), LL;
-            if ("object" !== typeof II.endScope || null === II.endScope) throw kI("endScope must be object"), LL;
-            eL(II, II.end, {
+        }(VV),
+        function(VV) {
+          if (Array.isArray(VV.end)) {
+            if (VV.skip || VV.excludeEnd || VV.returnEnd) throw hV("skip, excludeEnd, returnEnd not compatible with endScope: {}"), GG;
+            if ("object" !== typeof VV.endScope || null === VV.endScope) throw hV("endScope must be object"), GG;
+            FG(VV, VV.end, {
               key: "endScope"
-            }), II.end = hI(II.end, {
+            }), VV.end = YV(VV.end, {
               joinWith: ""
             })
           }
-        }(II)
+        }(VV)
     }
 
-    function XL(II) {
-      function LI(LI, eI) {
-        return new RegExp(uI(LI), "m" + (II.case_insensitive ? "i" : "") + (II.unicodeRegex ? "u" : "") + (eI ? "g" : ""))
+    function iG(VV) {
+      function GV(GV, FV) {
+        return new RegExp(dV(GV), "m" + (VV.case_insensitive ? "i" : "") + (VV.unicodeRegex ? "u" : "") + (FV ? "g" : ""))
       }
-      class eI {
+      class FV {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(II, LI) {
-          LI.position = this.position++, this.matchIndexes[this.matchAt] = LI, this.regexes.push([LI, II]), this.matchAt += JI(II) + 1
+        addRule(VV, GV) {
+          GV.position = this.position++, this.matchIndexes[this.matchAt] = GV, this.regexes.push([GV, VV]), this.matchAt += eV(VV) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const II = this.regexes.map((II => II[1]));
-          this.matcherRe = LI(hI(II, {
+          const VV = this.regexes.map((VV => VV[1]));
+          this.matcherRe = GV(YV(VV, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(II) {
+        exec(VV) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const LI = this.matcherRe.exec(II);
-          if (!LI) return null;
-          const eI = LI.findIndex(((II, LI) => LI > 0 && void 0 !== II)),
-            AI = this.matchIndexes[eI];
-          return LI.splice(0, eI), Object.assign(LI, AI)
+          const GV = this.matcherRe.exec(VV);
+          if (!GV) return null;
+          const FV = GV.findIndex(((VV, GV) => GV > 0 && void 0 !== VV)),
+            kV = this.matchIndexes[FV];
+          return GV.splice(0, FV), Object.assign(GV, kV)
         }
       }
-      class AI {
+      class kV {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(II) {
-          if (this.multiRegexes[II]) return this.multiRegexes[II];
-          const LI = new eI;
-          return this.rules.slice(II).forEach((II => {
-            let [eI, AI] = II;
-            return LI.addRule(eI, AI)
-          })), LI.compile(), this.multiRegexes[II] = LI, LI
+        getMatcher(VV) {
+          if (this.multiRegexes[VV]) return this.multiRegexes[VV];
+          const GV = new FV;
+          return this.rules.slice(VV).forEach((VV => {
+            let [FV, kV] = VV;
+            return GV.addRule(FV, kV)
+          })), GV.compile(), this.multiRegexes[VV] = GV, GV
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -494,81 +494,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(II, LI) {
-          this.rules.push([II, LI]), "iy" === LI.type && this.count++
+        addRule(VV, GV) {
+          this.rules.push([VV, GV]), "EX" === GV.type && this.count++
         }
-        exec(II) {
-          const LI = this.getMatcher(this.regexIndex);
-          LI.lastIndex = this.lastIndex;
-          let eI = LI.exec(II);
+        exec(VV) {
+          const GV = this.getMatcher(this.regexIndex);
+          GV.lastIndex = this.lastIndex;
+          let FV = GV.exec(VV);
           if (this.resumingScanAtSamePosition())
-            if (eI && eI.index === this.lastIndex);
+            if (FV && FV.index === this.lastIndex);
             else {
-              const LI = this.getMatcher(0);
-              LI.lastIndex = this.lastIndex + 1, eI = LI.exec(II)
-            } return eI && (this.regexIndex += eI.position + 1, this.regexIndex === this.count && this.considerAll()), eI
+              const GV = this.getMatcher(0);
+              GV.lastIndex = this.lastIndex + 1, FV = GV.exec(VV)
+            } return FV && (this.regexIndex += FV.position + 1, this.regexIndex === this.count && this.considerAll()), FV
         }
       }
-      if (II.compilerExtensions || (II.compilerExtensions = []), II.contains && II.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return II.classNameAliases = XI(II.classNameAliases || {}),
-        function eI(aI, KI) {
-          const SI = aI;
-          if (aI.isCompiled) return SI;
-          [EI, rI, AL, qI].forEach((II => II(aI, KI))), II.compilerExtensions.forEach((II => II(aI, KI))), aI.__beforeBegin = null, [xI, YI, RI].forEach((II => II(aI, KI))), aI.isCompiled = !0;
-          let fI = null;
-          return "object" === typeof aI.keywords && aI.keywords.$pattern && (aI.keywords = Object.assign({}, aI.keywords), fI = aI.keywords.$pattern, delete aI.keywords.$pattern), fI = fI || /\w+/, aI.keywords && (aI.keywords = gI(aI.keywords, II.case_insensitive)), SI.keywordPatternRe = LI(fI, !0), KI && (aI.iy || (aI.iy = /\B|\b/), SI.beginRe = LI(SI.iy), aI.end || aI.endsWithParent || (aI.end = /\B|\b/), aI.end && (SI.endRe = LI(SI.end)), SI.terminatorEnd = uI(SI.end) || "", aI.endsWithParent && KI.terminatorEnd && (SI.terminatorEnd += (aI.end ? "|" : "") + KI.terminatorEnd)), aI.illegal && (SI.illegalRe = LI(aI.illegal)), aI.contains || (aI.contains = []), aI.contains = [].concat(...aI.contains.map((function(II) {
-            return function(II) {
-              II.variants && !II.cachedVariants && (II.cachedVariants = II.variants.map((function(LI) {
-                return XI(II, {
+      if (VV.compilerExtensions || (VV.compilerExtensions = []), VV.contains && VV.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return VV.classNameAliases = iV(VV.classNameAliases || {}),
+        function FV(lV, fV) {
+          const KV = lV;
+          if (lV.isCompiled) return KV;
+          [vV, HV, kG, xV].forEach((VV => VV(lV, fV))), VV.compilerExtensions.forEach((VV => VV(lV, fV))), lV.__beforeBegin = null, [SV, PV, nV].forEach((VV => VV(lV, fV))), lV.isCompiled = !0;
+          let yV = null;
+          return "object" === typeof lV.keywords && lV.keywords.$pattern && (lV.keywords = Object.assign({}, lV.keywords), yV = lV.keywords.$pattern, delete lV.keywords.$pattern), yV = yV || /\w+/, lV.keywords && (lV.keywords = NV(lV.keywords, VV.case_insensitive)), KV.keywordPatternRe = GV(yV, !0), fV && (lV.EX || (lV.EX = /\B|\b/), KV.beginRe = GV(KV.EX), lV.end || lV.endsWithParent || (lV.end = /\B|\b/), lV.end && (KV.endRe = GV(KV.end)), KV.terminatorEnd = dV(KV.end) || "", lV.endsWithParent && fV.terminatorEnd && (KV.terminatorEnd += (lV.end ? "|" : "") + fV.terminatorEnd)), lV.illegal && (KV.illegalRe = GV(lV.illegal)), lV.contains || (lV.contains = []), lV.contains = [].concat(...lV.contains.map((function(VV) {
+            return function(VV) {
+              VV.variants && !VV.cachedVariants && (VV.cachedVariants = VV.variants.map((function(GV) {
+                return iV(VV, {
                   variants: null
-                }, LI)
+                }, GV)
               })));
-              if (II.cachedVariants) return II.cachedVariants;
-              if (aL(II)) return XI(II, {
-                starts: II.starts ? XI(II.starts) : null
+              if (VV.cachedVariants) return VV.cachedVariants;
+              if (lG(VV)) return iV(VV, {
+                starts: VV.starts ? iV(VV.starts) : null
               });
-              if (Object.isFrozen(II)) return XI(II);
-              return II
-            }("self" === II ? aI : II)
-          }))), aI.contains.forEach((function(II) {
-            eI(II, SI)
-          })), aI.starts && eI(aI.starts, KI), SI.matcher = function(II) {
-            const LI = new AI;
-            return II.contains.forEach((II => LI.addRule(II.iy, {
-              rule: II,
-              type: "iy"
-            }))), II.terminatorEnd && LI.addRule(II.terminatorEnd, {
+              if (Object.isFrozen(VV)) return iV(VV);
+              return VV
+            }("self" === VV ? lV : VV)
+          }))), lV.contains.forEach((function(VV) {
+            FV(VV, KV)
+          })), lV.starts && FV(lV.starts, fV), KV.matcher = function(VV) {
+            const GV = new kV;
+            return VV.contains.forEach((VV => GV.addRule(VV.EX, {
+              rule: VV,
+              type: "EX"
+            }))), VV.terminatorEnd && GV.addRule(VV.terminatorEnd, {
               type: "end"
-            }), II.illegal && LI.addRule(II.illegal, {
+            }), VV.illegal && GV.addRule(VV.illegal, {
               type: "illegal"
-            }), LI
-          }(SI), SI
-        }(II)
+            }), GV
+          }(KV), KV
+        }(VV)
     }
 
-    function aL(II) {
-      return !!II && (II.endsWithParent || aL(II.starts))
+    function lG(VV) {
+      return !!VV && (VV.endsWithParent || lG(VV.starts))
     }
-    class KL extends Error {
-      constructor(II, LI) {
-        super(II), this.name = "HTMLInjectionError", this.html = LI
+    class fG extends Error {
+      constructor(VV, GV) {
+        super(VV), this.name = "HTMLInjectionError", this.html = GV
       }
     }
-    const SL = AI,
-      fL = XI,
-      GL = Symbol("nomatch"),
-      uL = function(II) {
-        const AI = Object.create(null),
-          XI = Object.create(null),
-          aI = [];
-        let KI = !0;
-        const SI = "Could not find the language '{}', did you forget to load/include a language module?",
-          fI = {
+    const KG = kV,
+      yG = iV,
+      IG = Symbol("nomatch"),
+      dG = function(VV) {
+        const kV = Object.create(null),
+          iV = Object.create(null),
+          lV = [];
+        let fV = !0;
+        const KV = "Could not find the language '{}', did you forget to load/include a language module?",
+          yV = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let uI = {
+        let dV = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -576,575 +576,575 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: GI
+          __emitter: IV
         };
 
-        function JI(II) {
-          return uI.noHighlightRe.test(II)
+        function eV(VV) {
+          return dV.noHighlightRe.test(VV)
         }
 
-        function BI(II, LI, eI) {
-          let AI = "",
-            XI = "";
-          "object" === typeof LI ? (AI = II, eI = LI.ignoreIllegals, XI = LI.language) : (IL("10.7.0", "highlight(lang, code, ...args) has been deprecated."), IL("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), XI = II, AI = LI), void 0 === eI && (eI = !0);
-          const aI = {
-            code: AI,
-            language: XI
+        function gV(VV, GV, FV) {
+          let kV = "",
+            iV = "";
+          "object" === typeof GV ? (kV = VV, FV = GV.ignoreIllegals, iV = GV.language) : (VG("10.7.0", "highlight(lang, code, ...args) has been deprecated."), VG("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), iV = VV, kV = GV), void 0 === FV && (FV = !0);
+          const lV = {
+            code: kV,
+            language: iV
           };
-          sI("before:highlight", aI);
-          const KI = aI.result ? aI.result : hI(aI.language, aI.code, eI);
-          return KI.code = aI.code, sI("after:highlight", KI), KI
+          cV("before:highlight", lV);
+          const fV = lV.result ? lV.result : YV(lV.language, lV.code, FV);
+          return fV.code = lV.code, cV("after:highlight", fV), fV
         }
 
-        function hI(II, LI, XI, aI) {
-          const fI = Object.create(null);
+        function YV(VV, GV, iV, lV) {
+          const yV = Object.create(null);
 
-          function GI() {
-            if (!sI.keywords) return void FI.addText(lI);
-            let II = 0;
-            sI.keywordPatternRe.lastIndex = 0;
-            let LI = sI.keywordPatternRe.exec(lI),
-              eI = "";
-            for (; LI;) {
-              eI += lI.substring(II, LI.index);
-              const XI = CI.case_insensitive ? LI[0].toLowerCase() : LI[0],
-                aI = (AI = XI, sI.keywords[AI]);
-              if (aI) {
-                const [II, AI] = aI;
-                if (FI.addText(eI), eI = "", fI[XI] = (fI[XI] || 0) + 1, fI[XI] <= 7 && (nI += AI), II.startsWith("_")) eI += LI[0];
+          function IV() {
+            if (!cV.keywords) return void aV.addText(BV);
+            let VV = 0;
+            cV.keywordPatternRe.lastIndex = 0;
+            let GV = cV.keywordPatternRe.exec(BV),
+              FV = "";
+            for (; GV;) {
+              FV += BV.substring(VV, GV.index);
+              const iV = tV.case_insensitive ? GV[0].toLowerCase() : GV[0],
+                lV = (kV = iV, cV.keywords[kV]);
+              if (lV) {
+                const [VV, kV] = lV;
+                if (aV.addText(FV), FV = "", yV[iV] = (yV[iV] || 0) + 1, yV[iV] <= 7 && (mV += kV), VV.startsWith("_")) FV += GV[0];
                 else {
-                  const eI = CI.classNameAliases[II] || II;
-                  TI(LI[0], eI)
+                  const FV = tV.classNameAliases[VV] || VV;
+                  MV(GV[0], FV)
                 }
-              } else eI += LI[0];
-              II = sI.keywordPatternRe.lastIndex, LI = sI.keywordPatternRe.exec(lI)
+              } else FV += GV[0];
+              VV = cV.keywordPatternRe.lastIndex, GV = cV.keywordPatternRe.exec(BV)
             }
-            var AI;
-            eI += lI.substring(II), FI.addText(eI)
+            var kV;
+            FV += BV.substring(VV), aV.addText(FV)
           }
 
-          function yI() {
-            null != sI.subLanguage ? function() {
-              if ("" === lI) return;
-              let II = null;
-              if ("string" === typeof sI.subLanguage) {
-                if (!AI[sI.subLanguage]) return void FI.addText(lI);
-                II = hI(sI.subLanguage, lI, !0, WI[sI.subLanguage]), WI[sI.subLanguage] = II._top
-              } else II = pI(lI, sI.subLanguage.length ? sI.subLanguage : null);
-              sI.relevance > 0 && (nI += II.relevance), FI.__addSublanguage(II._emitter, II.language)
-            }() : GI(), lI = ""
+          function XV() {
+            null != cV.subLanguage ? function() {
+              if ("" === BV) return;
+              let VV = null;
+              if ("string" === typeof cV.subLanguage) {
+                if (!kV[cV.subLanguage]) return void aV.addText(BV);
+                VV = YV(cV.subLanguage, BV, !0, pV[cV.subLanguage]), pV[cV.subLanguage] = VV._top
+              } else VV = wV(BV, cV.subLanguage.length ? cV.subLanguage : null);
+              cV.relevance > 0 && (mV += VV.relevance), aV.__addSublanguage(VV._emitter, VV.language)
+            }() : IV(), BV = ""
           }
 
-          function TI(II, LI) {
-            "" !== II && (FI.startScope(LI), FI.addText(II), FI.endScope())
+          function MV(VV, GV) {
+            "" !== VV && (aV.startScope(GV), aV.addText(VV), aV.endScope())
           }
 
-          function HI(II, LI) {
-            let eI = 1;
-            const AI = LI.length - 1;
-            for (; eI <= AI;) {
-              if (!II._emit[eI]) {
-                eI++;
+          function LV(VV, GV) {
+            let FV = 1;
+            const kV = GV.length - 1;
+            for (; FV <= kV;) {
+              if (!VV._emit[FV]) {
+                FV++;
                 continue
               }
-              const AI = CI.classNameAliases[II[eI]] || II[eI],
-                XI = LI[eI];
-              AI ? TI(XI, AI) : (lI = XI, GI(), lI = ""), eI++
+              const kV = tV.classNameAliases[VV[FV]] || VV[FV],
+                iV = GV[FV];
+              kV ? MV(iV, kV) : (BV = iV, IV(), BV = ""), FV++
             }
           }
 
-          function vI(II, LI) {
-            return II.scope && "string" === typeof II.scope && FI.openNode(CI.classNameAliases[II.scope] || II.scope), II.beginScope && (II.beginScope._wrap ? (TI(lI, CI.classNameAliases[II.beginScope._wrap] || II.beginScope._wrap), lI = "") : II.beginScope._multi && (HI(II.beginScope, LI), lI = "")), sI = Object.create(II, {
+          function jV(VV, GV) {
+            return VV.scope && "string" === typeof VV.scope && aV.openNode(tV.classNameAliases[VV.scope] || VV.scope), VV.beginScope && (VV.beginScope._wrap ? (MV(BV, tV.classNameAliases[VV.beginScope._wrap] || VV.beginScope._wrap), BV = "") : VV.beginScope._multi && (LV(VV.beginScope, GV), BV = "")), cV = Object.create(VV, {
               parent: {
-                value: sI
+                value: cV
               }
-            }), sI
+            }), cV
           }
 
-          function cI(II, LI, AI) {
-            let XI = function(II, LI) {
-              const eI = II && II.exec(LI);
-              return eI && 0 === eI.index
-            }(II.endRe, AI);
-            if (XI) {
-              if (II["on:end"]) {
-                const AI = new eI(II);
-                II["on:end"](LI, AI), AI.isMatchIgnored && (XI = !1)
+          function RV(VV, GV, kV) {
+            let iV = function(VV, GV) {
+              const FV = VV && VV.exec(GV);
+              return FV && 0 === FV.index
+            }(VV.endRe, kV);
+            if (iV) {
+              if (VV["on:end"]) {
+                const kV = new FV(VV);
+                VV["on:end"](GV, kV), kV.isMatchIgnored && (iV = !1)
               }
-              if (XI) {
-                for (; II.endsParent && II.parent;) II = II.parent;
-                return II
+              if (iV) {
+                for (; VV.endsParent && VV.parent;) VV = VV.parent;
+                return VV
               }
             }
-            if (II.endsWithParent) return cI(II.parent, LI, AI)
+            if (VV.endsWithParent) return RV(VV.parent, GV, kV)
           }
 
-          function JI(II) {
-            return 0 === sI.matcher.regexIndex ? (lI += II[0], 1) : (MI = !0, 0)
+          function eV(VV) {
+            return 0 === cV.matcher.regexIndex ? (BV += VV[0], 1) : (UV = !0, 0)
           }
 
-          function BI(II) {
-            const eI = II[0],
-              AI = LI.substring(II.index),
-              XI = cI(sI, II, AI);
-            if (!XI) return GL;
-            const aI = sI;
-            sI.endScope && sI.endScope._wrap ? (yI(), TI(eI, sI.endScope._wrap)) : sI.endScope && sI.endScope._multi ? (yI(), HI(sI.endScope, II)) : aI.skip ? lI += eI : (aI.returnEnd || aI.excludeEnd || (lI += eI), yI(), aI.excludeEnd && (lI = eI));
+          function gV(VV) {
+            const FV = VV[0],
+              kV = GV.substring(VV.index),
+              iV = RV(cV, VV, kV);
+            if (!iV) return IG;
+            const lV = cV;
+            cV.endScope && cV.endScope._wrap ? (XV(), MV(FV, cV.endScope._wrap)) : cV.endScope && cV.endScope._multi ? (XV(), LV(cV.endScope, VV)) : lV.skip ? BV += FV : (lV.returnEnd || lV.excludeEnd || (BV += FV), XV(), lV.excludeEnd && (BV = FV));
             do {
-              sI.scope && FI.closeNode(), sI.skip || sI.subLanguage || (nI += sI.relevance), sI = sI.parent
-            } while (sI !== XI.parent);
-            return XI.starts && vI(XI.starts, II), aI.returnEnd ? 0 : eI.length
+              cV.scope && aV.closeNode(), cV.skip || cV.subLanguage || (mV += cV.relevance), cV = cV.parent
+            } while (cV !== iV.parent);
+            return iV.starts && jV(iV.starts, VV), lV.returnEnd ? 0 : FV.length
           }
-          let zI = {};
+          let oV = {};
 
-          function dI(AI, aI) {
-            const SI = aI && aI[0];
-            if (lI += AI, null == SI) return yI(), 0;
-            if ("iy" === zI.type && "end" === aI.type && zI.index === aI.index && "" === SI) {
-              if (lI += LI.slice(aI.index, aI.index + 1), !KI) {
-                const LI = new Error(`0 width match regex (${II})`);
-                throw LI.languageName = II, LI.badRule = zI.rule, LI
+          function OV(kV, lV) {
+            const KV = lV && lV[0];
+            if (BV += kV, null == KV) return XV(), 0;
+            if ("EX" === oV.type && "end" === lV.type && oV.index === lV.index && "" === KV) {
+              if (BV += GV.slice(lV.index, lV.index + 1), !fV) {
+                const GV = new Error(`0 width match regex (${VV})`);
+                throw GV.languageName = VV, GV.badRule = oV.rule, GV
               }
               return 1
             }
-            if (zI = aI, "iy" === aI.type) return function(II) {
-              const LI = II[0],
-                AI = II.rule,
-                XI = new eI(AI),
-                aI = [AI.__beforeBegin, AI["on:begin"]];
-              for (const eI of aI)
-                if (eI && (eI(II, XI), XI.isMatchIgnored)) return JI(LI);
-              return AI.skip ? lI += LI : (AI.excludeBegin && (lI += LI), yI(), AI.returnBegin || AI.excludeBegin || (lI = LI)), vI(AI, II), AI.returnBegin ? 0 : LI.length
-            }(aI);
-            if ("illegal" === aI.type && !XI) {
-              const II = new Error('Illegal lexeme "' + SI + '" for mode "' + (sI.scope || "<unnamed>") + '"');
-              throw II.mode = sI, II
+            if (oV = lV, "EX" === lV.type) return function(VV) {
+              const GV = VV[0],
+                kV = VV.rule,
+                iV = new FV(kV),
+                lV = [kV.__beforeBegin, kV["on:begin"]];
+              for (const FV of lV)
+                if (FV && (FV(VV, iV), iV.isMatchIgnored)) return eV(GV);
+              return kV.skip ? BV += GV : (kV.excludeBegin && (BV += GV), XV(), kV.returnBegin || kV.excludeBegin || (BV = GV)), jV(kV, VV), kV.returnBegin ? 0 : GV.length
+            }(lV);
+            if ("illegal" === lV.type && !iV) {
+              const VV = new Error('Illegal lexeme "' + KV + '" for mode "' + (cV.scope || "<unnamed>") + '"');
+              throw VV.mode = cV, VV
             }
-            if ("end" === aI.type) {
-              const II = BI(aI);
-              if (II !== GL) return II
+            if ("end" === lV.type) {
+              const VV = gV(lV);
+              if (VV !== IG) return VV
             }
-            if ("illegal" === aI.type && "" === SI) return lI += "\n", 1;
-            if (OI > 1e5 && OI > 3 * aI.index) {
+            if ("illegal" === lV.type && "" === KV) return BV += "\n", 1;
+            if (CV > 1e5 && CV > 3 * lV.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return lI += SI, SI.length
+            return BV += KV, KV.length
           }
-          const CI = wI(II);
-          if (!CI) throw kI(SI.replace("{}", II)), new Error('Unknown language: "' + II + '"');
-          const mI = XL(CI);
-          let UI = "",
-            sI = aI || mI;
-          const WI = {},
-            FI = new uI.__emitter(uI);
+          const tV = qV(VV);
+          if (!tV) throw hV(KV.replace("{}", VV)), new Error('Unknown language: "' + VV + '"');
+          const AV = iG(tV);
+          let TV = "",
+            cV = lV || AV;
+          const pV = {},
+            aV = new dV.__emitter(dV);
           ! function() {
-            const II = [];
-            for (let LI = sI; LI !== CI; LI = LI.parent) LI.scope && II.unshift(LI.scope);
-            II.forEach((II => FI.openNode(II)))
+            const VV = [];
+            for (let GV = cV; GV !== tV; GV = GV.parent) GV.scope && VV.unshift(GV.scope);
+            VV.forEach((VV => aV.openNode(VV)))
           }();
-          let lI = "",
-            nI = 0,
-            DI = 0,
-            OI = 0,
-            MI = !1;
+          let BV = "",
+            mV = 0,
+            DV = 0,
+            CV = 0,
+            UV = !1;
           try {
-            if (CI.__emitTokens) CI.__emitTokens(LI, FI);
+            if (tV.__emitTokens) tV.__emitTokens(GV, aV);
             else {
-              for (sI.matcher.considerAll();;) {
-                OI++, MI ? MI = !1 : sI.matcher.considerAll(), sI.matcher.lastIndex = DI;
-                const II = sI.matcher.exec(LI);
-                if (!II) break;
-                const eI = dI(LI.substring(DI, II.index), II);
-                DI = II.index + eI
+              for (cV.matcher.considerAll();;) {
+                CV++, UV ? UV = !1 : cV.matcher.considerAll(), cV.matcher.lastIndex = DV;
+                const VV = cV.matcher.exec(GV);
+                if (!VV) break;
+                const FV = OV(GV.substring(DV, VV.index), VV);
+                DV = VV.index + FV
               }
-              dI(LI.substring(DI))
+              OV(GV.substring(DV))
             }
-            return FI.finalize(), UI = FI.toHTML(), {
-              language: II,
-              value: UI,
-              relevance: nI,
+            return aV.finalize(), TV = aV.toHTML(), {
+              language: VV,
+              value: TV,
+              relevance: mV,
               illegal: !1,
-              _emitter: FI,
-              _top: sI
+              _emitter: aV,
+              _top: cV
             }
-          } catch (NI) {
-            if (NI.message && NI.message.includes("Illegal")) return {
-              language: II,
-              value: SL(LI),
+          } catch (JV) {
+            if (JV.message && JV.message.includes("Illegal")) return {
+              language: VV,
+              value: KG(GV),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: NI.message,
-                index: DI,
-                context: LI.slice(DI - 100, DI + 100),
-                mode: NI.mode,
-                resultSoFar: UI
+                message: JV.message,
+                index: DV,
+                context: GV.slice(DV - 100, DV + 100),
+                mode: JV.mode,
+                resultSoFar: TV
               },
-              _emitter: FI
+              _emitter: aV
             };
-            if (KI) return {
-              language: II,
-              value: SL(LI),
+            if (fV) return {
+              language: VV,
+              value: KG(GV),
               illegal: !1,
               relevance: 0,
-              errorRaised: NI,
-              _emitter: FI,
-              _top: sI
+              errorRaised: JV,
+              _emitter: aV,
+              _top: cV
             };
-            throw NI
+            throw JV
           }
         }
 
-        function pI(II, LI) {
-          LI = LI || uI.languages || Object.keys(AI);
-          const eI = function(II) {
-              const LI = {
-                value: SL(II),
+        function wV(VV, GV) {
+          GV = GV || dV.languages || Object.keys(kV);
+          const FV = function(VV) {
+              const GV = {
+                value: KG(VV),
                 illegal: !1,
                 relevance: 0,
-                _top: fI,
-                _emitter: new uI.__emitter(uI)
+                _top: yV,
+                _emitter: new dV.__emitter(dV)
               };
-              return LI._emitter.addText(II), LI
-            }(II),
-            XI = LI.filter(wI).filter(UI).map((LI => hI(LI, II, !1)));
-          XI.unshift(eI);
-          const aI = XI.sort(((II, LI) => {
-              if (II.relevance !== LI.relevance) return LI.relevance - II.relevance;
-              if (II.language && LI.language) {
-                if (wI(II.language).supersetOf === LI.language) return 1;
-                if (wI(LI.language).supersetOf === II.language) return -1
+              return GV._emitter.addText(VV), GV
+            }(VV),
+            iV = GV.filter(qV).filter(TV).map((GV => YV(GV, VV, !1)));
+          iV.unshift(FV);
+          const lV = iV.sort(((VV, GV) => {
+              if (VV.relevance !== GV.relevance) return GV.relevance - VV.relevance;
+              if (VV.language && GV.language) {
+                if (qV(VV.language).supersetOf === GV.language) return 1;
+                if (qV(GV.language).supersetOf === VV.language) return -1
               }
               return 0
             })),
-            [KI, SI] = aI,
-            GI = KI;
-          return GI.secondBest = SI, GI
+            [fV, KV] = lV,
+            IV = fV;
+          return IV.secondBest = KV, IV
         }
 
-        function zI(II) {
-          let LI = null;
-          const eI = function(II) {
-            let LI = II.className + " ";
-            LI += II.parentNode ? II.parentNode.className : "";
-            const eI = uI.languageDetectRe.exec(LI);
-            if (eI) {
-              const LI = wI(eI[1]);
-              return LI || (oI(SI.replace("{}", eI[1])), oI("Falling back to no-highlight mode for this block.", II)), LI ? eI[1] : "no-highlight"
+        function oV(VV) {
+          let GV = null;
+          const FV = function(VV) {
+            let GV = VV.className + " ";
+            GV += VV.parentNode ? VV.parentNode.className : "";
+            const FV = dV.languageDetectRe.exec(GV);
+            if (FV) {
+              const GV = qV(FV[1]);
+              return GV || (QV(KV.replace("{}", FV[1])), QV("Falling back to no-highlight mode for this block.", VV)), GV ? FV[1] : "no-highlight"
             }
-            return LI.split(/\s+/).find((II => JI(II) || wI(II)))
-          }(II);
-          if (JI(eI)) return;
-          if (sI("before:highlightElement", {
-              el: II,
-              language: eI
-            }), II.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", II);
-          if (II.children.length > 0 && (uI.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(II)), uI.throwUnescapedHTML)) {
-            throw new KL("One of your code blocks includes unescaped HTML.", II.innerHTML)
+            return GV.split(/\s+/).find((VV => eV(VV) || qV(VV)))
+          }(VV);
+          if (eV(FV)) return;
+          if (cV("before:highlightElement", {
+              el: VV,
+              language: FV
+            }), VV.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", VV);
+          if (VV.children.length > 0 && (dV.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(VV)), dV.throwUnescapedHTML)) {
+            throw new fG("One of your code blocks includes unescaped HTML.", VV.innerHTML)
           }
-          LI = II;
-          const AI = LI.textContent,
-            aI = eI ? BI(AI, {
-              language: eI,
+          GV = VV;
+          const kV = GV.textContent,
+            lV = FV ? gV(kV, {
+              language: FV,
               ignoreIllegals: !0
-            }) : pI(AI);
-          II.innerHTML = aI.value, II.dataset.highlighted = "yes",
-            function(II, LI, eI) {
-              const AI = LI && XI[LI] || eI;
-              II.classList.add("hljs"), II.classList.add(`language-${AI}`)
-            }(II, eI, aI.language), II.result = {
-              language: aI.language,
-              re: aI.relevance,
-              relevance: aI.relevance
-            }, aI.secondBest && (II.secondBest = {
-              language: aI.secondBest.language,
-              relevance: aI.secondBest.relevance
-            }), sI("after:highlightElement", {
-              el: II,
-              result: aI,
-              text: AI
+            }) : wV(kV);
+          VV.innerHTML = lV.value, VV.dataset.highlighted = "yes",
+            function(VV, GV, FV) {
+              const kV = GV && iV[GV] || FV;
+              VV.classList.add("hljs"), VV.classList.add(`language-${kV}`)
+            }(VV, FV, lV.language), VV.result = {
+              language: lV.language,
+              re: lV.relevance,
+              relevance: lV.relevance
+            }, lV.secondBest && (VV.secondBest = {
+              language: lV.secondBest.language,
+              relevance: lV.secondBest.relevance
+            }), cV("after:highlightElement", {
+              el: VV,
+              result: lV,
+              text: kV
             })
         }
-        let dI = !1;
+        let OV = !1;
 
-        function CI() {
-          if ("loading" === document.readyState) return dI || window.addEventListener("DOMContentLoaded", (function() {
-            CI()
-          }), !1), void(dI = !0);
-          document.querySelectorAll(uI.cssSelector).forEach(zI)
+        function tV() {
+          if ("loading" === document.readyState) return OV || window.addEventListener("DOMContentLoaded", (function() {
+            tV()
+          }), !1), void(OV = !0);
+          document.querySelectorAll(dV.cssSelector).forEach(oV)
         }
 
-        function wI(II) {
-          return II = (II || "").toLowerCase(), AI[II] || AI[XI[II]]
+        function qV(VV) {
+          return VV = (VV || "").toLowerCase(), kV[VV] || kV[iV[VV]]
         }
 
-        function mI(II, LI) {
+        function AV(VV, GV) {
           let {
-            languageName: eI
-          } = LI;
-          "string" === typeof II && (II = [II]), II.forEach((II => {
-            XI[II.toLowerCase()] = eI
+            languageName: FV
+          } = GV;
+          "string" === typeof VV && (VV = [VV]), VV.forEach((VV => {
+            iV[VV.toLowerCase()] = FV
           }))
         }
 
-        function UI(II) {
-          const LI = wI(II);
-          return LI && !LI.disableAutodetect
+        function TV(VV) {
+          const GV = qV(VV);
+          return GV && !GV.disableAutodetect
         }
 
-        function sI(II, LI) {
-          const eI = II;
-          aI.forEach((function(II) {
-            II[eI] && II[eI](LI)
+        function cV(VV, GV) {
+          const FV = VV;
+          lV.forEach((function(VV) {
+            VV[FV] && VV[FV](GV)
           }))
         }
-        Object.assign(II, {
-          highlight: BI,
-          highlightAuto: pI,
-          highlightAll: CI,
-          highlightElement: zI,
-          highlightBlock: function(II) {
-            return IL("10.7.0", "highlightBlock will be removed entirely in v12.0"), IL("10.7.0", "Please use highlightElement now."), zI(II)
+        Object.assign(VV, {
+          highlight: gV,
+          highlightAuto: wV,
+          highlightAll: tV,
+          highlightElement: oV,
+          highlightBlock: function(VV) {
+            return VG("10.7.0", "highlightBlock will be removed entirely in v12.0"), VG("10.7.0", "Please use highlightElement now."), oV(VV)
           },
-          configure: function(II) {
-            uI = fL(uI, II)
+          configure: function(VV) {
+            dV = yG(dV, VV)
           },
           initHighlighting: () => {
-            CI(), IL("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            tV(), VG("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            CI(), IL("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            tV(), VG("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(LI, eI) {
-            let XI = null;
+          registerLanguage: function(GV, FV) {
+            let iV = null;
             try {
-              XI = eI(II)
-            } catch (aI) {
-              if (kI("Language definition for '{}' could not be registered.".replace("{}", LI)), !KI) throw aI;
-              kI(aI), XI = fI
+              iV = FV(VV)
+            } catch (lV) {
+              if (hV("Language definition for '{}' could not be registered.".replace("{}", GV)), !fV) throw lV;
+              hV(lV), iV = yV
             }
-            XI.name || (XI.name = LI), AI[LI] = XI, XI.rawDefinition = eI.bind(null, II), XI.aliases && mI(XI.aliases, {
-              languageName: LI
+            iV.name || (iV.name = GV), kV[GV] = iV, iV.rawDefinition = FV.bind(null, VV), iV.aliases && AV(iV.aliases, {
+              languageName: GV
             })
           },
-          unregisterLanguage: function(II) {
-            delete AI[II];
-            for (const LI of Object.keys(XI)) XI[LI] === II && delete XI[LI]
+          unregisterLanguage: function(VV) {
+            delete kV[VV];
+            for (const GV of Object.keys(iV)) iV[GV] === VV && delete iV[GV]
           },
           listLanguages: function() {
-            return Object.keys(AI)
+            return Object.keys(kV)
           },
-          getLanguage: wI,
-          registerAliases: mI,
-          autoDetection: UI,
-          inherit: fL,
-          addPlugin: function(II) {
-            ! function(II) {
-              II["before:highlightBlock"] && !II["before:highlightElement"] && (II["before:highlightElement"] = LI => {
-                II["before:highlightBlock"](Object.assign({
-                  block: LI.el
-                }, LI))
-              }), II["after:highlightBlock"] && !II["after:highlightElement"] && (II["after:highlightElement"] = LI => {
-                II["after:highlightBlock"](Object.assign({
-                  block: LI.el
-                }, LI))
+          getLanguage: qV,
+          registerAliases: AV,
+          autoDetection: TV,
+          inherit: yG,
+          addPlugin: function(VV) {
+            ! function(VV) {
+              VV["before:highlightBlock"] && !VV["before:highlightElement"] && (VV["before:highlightElement"] = GV => {
+                VV["before:highlightBlock"](Object.assign({
+                  block: GV.el
+                }, GV))
+              }), VV["after:highlightBlock"] && !VV["after:highlightElement"] && (VV["after:highlightElement"] = GV => {
+                VV["after:highlightBlock"](Object.assign({
+                  block: GV.el
+                }, GV))
               })
-            }(II), aI.push(II)
+            }(VV), lV.push(VV)
           },
-          removePlugin: function(II) {
-            const LI = aI.indexOf(II); - 1 !== LI && aI.splice(LI, 1)
+          removePlugin: function(VV) {
+            const GV = lV.indexOf(VV); - 1 !== GV && lV.splice(GV, 1)
           }
-        }), II.debugMode = function() {
-          KI = !1
-        }, II.safeMode = function() {
-          KI = !0
-        }, II.versionString = "11.11.1", II.regex = {
-          concat: vI,
-          lookahead: yI,
-          either: cI,
-          optional: HI,
-          anyNumberOfTimes: TI
+        }), VV.debugMode = function() {
+          fV = !1
+        }, VV.safeMode = function() {
+          fV = !0
+        }, VV.versionString = "11.11.1", VV.regex = {
+          concat: jV,
+          lookahead: XV,
+          either: RV,
+          optional: LV,
+          anyNumberOfTimes: MV
         };
-        for (const eI in iI) "object" === typeof iI[eI] && LI(iI[eI]);
-        return Object.assign(II, iI), II
+        for (const FV in ZV) "object" === typeof ZV[FV] && GV(ZV[FV]);
+        return Object.assign(VV, ZV), VV
       },
-      yL = uL({});
-    yL.newInstance = () => uL({}), II.exports = yL, yL.HighlightJS = yL, yL.default = yL
+      XG = dG({});
+    XG.newInstance = () => dG({}), VV.exports = XG, XG.HighlightJS = XG, XG.default = XG
   },
-  7589: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => AI
+  7763: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => kV
     });
-    const AI = eI(7592)
+    const kV = FV(7767)
   },
-  7596: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => yI
+  7769: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => XV
     });
-    const AI = "[A-Za-z$_][0-9A-Za-z$_]*",
-      XI = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      aI = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      KI = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      SI = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      fI = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      GI = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      uI = [].concat(fI, KI, SI);
+    const kV = "[A-Za-z$_][0-9A-Za-z$_]*",
+      iV = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      lV = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      fV = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      KV = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      yV = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      IV = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      dV = [].concat(yV, fV, KV);
 
-    function yI(II) {
-      const LI = II.regex,
-        eI = AI,
-        yI = "<>",
-        TI = "</>",
-        HI = {
-          iy: /<[A-Za-z0-9\\._:-]+/,
+    function XV(VV) {
+      const GV = VV.regex,
+        FV = kV,
+        XV = "<>",
+        MV = "</>",
+        LV = {
+          EX: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (II, LI) => {
-            const eI = II[0].length + II.index,
-              AI = II.input[eI];
-            if ("<" === AI || "," === AI) return void LI.ignoreMatch();
-            let XI;
-            ">" === AI && (((II, LI) => {
+          isTrulyOpeningTag: (VV, GV) => {
+            const FV = VV[0].length + VV.index,
+              kV = VV.input[FV];
+            if ("<" === kV || "," === kV) return void GV.ignoreMatch();
+            let iV;
+            ">" === kV && (((VV, GV) => {
               let {
-                after: eI
-              } = LI;
-              const AI = "</" + II[0].slice(1);
-              return -1 !== II.input.indexOf(AI, eI)
-            })(II, {
-              after: eI
-            }) || LI.ignoreMatch());
-            const aI = II.input.substring(eI);
-            ((XI = aI.match(/^\s*=/)) || (XI = aI.match(/^\s+extends\s+/)) && 0 === XI.index) && LI.ignoreMatch()
+                after: FV
+              } = GV;
+              const kV = "</" + VV[0].slice(1);
+              return -1 !== VV.input.indexOf(kV, FV)
+            })(VV, {
+              after: FV
+            }) || GV.ignoreMatch());
+            const lV = VV.input.substring(FV);
+            ((iV = lV.match(/^\s*=/)) || (iV = lV.match(/^\s+extends\s+/)) && 0 === iV.index) && GV.ignoreMatch()
           }
         },
-        vI = {
-          $pattern: AI,
-          keyword: XI,
-          literal: aI,
-          built_in: uI,
-          "variable.language": GI
+        jV = {
+          $pattern: kV,
+          keyword: iV,
+          literal: lV,
+          built_in: dV,
+          "variable.language": IV
         },
-        cI = "[0-9](_?[0-9])*",
-        JI = `\\.(${cI})`,
-        BI = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        hI = {
+        RV = "[0-9](_?[0-9])*",
+        eV = `\\.(${RV})`,
+        gV = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        YV = {
           className: "number",
           variants: [{
-            iy: `(\\b(${BI})((${JI})|\\.)?|(${JI}))[eE][+-]?(${cI})\\b`
+            EX: `(\\b(${gV})((${eV})|\\.)?|(${eV}))[eE][+-]?(${RV})\\b`
           }, {
-            iy: `\\b(${BI})\\b((${JI})\\b|\\.)?|(${JI})\\b`
+            EX: `\\b(${gV})\\b((${eV})\\b|\\.)?|(${eV})\\b`
           }, {
-            iy: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            EX: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            iy: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            EX: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            iy: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            EX: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            iy: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            EX: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            iy: "\\b0[0-7]+n?\\b"
+            EX: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        pI = {
+        wV = {
           className: "subst",
-          iy: "\\$\\{",
+          EX: "\\$\\{",
           end: "\\}",
-          keywords: vI,
+          keywords: jV,
           contains: []
         },
-        zI = {
-          iy: ".?html`",
+        oV = {
+          EX: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [II.BACKSLASH_ESCAPE, pI],
+            contains: [VV.BACKSLASH_ESCAPE, wV],
             subLanguage: "xml"
           }
         },
-        dI = {
-          iy: ".?css`",
+        OV = {
+          EX: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [II.BACKSLASH_ESCAPE, pI],
+            contains: [VV.BACKSLASH_ESCAPE, wV],
             subLanguage: "css"
           }
         },
-        CI = {
-          iy: ".?gql`",
+        tV = {
+          EX: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [II.BACKSLASH_ESCAPE, pI],
+            contains: [VV.BACKSLASH_ESCAPE, wV],
             subLanguage: "graphql"
           }
         },
-        wI = {
+        qV = {
           className: "string",
-          iy: "`",
+          EX: "`",
           end: "`",
-          contains: [II.BACKSLASH_ESCAPE, pI]
+          contains: [VV.BACKSLASH_ESCAPE, wV]
         },
-        mI = {
+        AV = {
           className: "comment",
-          variants: [II.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [VV.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              iy: "(?=@[A-Za-z]+)",
+              EX: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                iy: "@[A-Za-z]+"
+                EX: "@[A-Za-z]+"
               }, {
                 className: "type",
-                iy: "\\{",
+                EX: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                iy: eI + "(?=\\s*(-)|$)",
+                EX: FV + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                iy: /(?=[^\n])\s/,
+                EX: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), II.C_BLOCK_COMMENT_MODE, II.C_LINE_COMMENT_MODE]
+          }), VV.C_BLOCK_COMMENT_MODE, VV.C_LINE_COMMENT_MODE]
         },
-        UI = [II.APOS_STRING_MODE, II.QUOTE_STRING_MODE, zI, dI, CI, wI, {
+        TV = [VV.APOS_STRING_MODE, VV.QUOTE_STRING_MODE, oV, OV, tV, qV, {
           match: /\$\d+/
-        }, hI];
-      pI.contains = UI.concat({
-        iy: /\{/,
+        }, YV];
+      wV.contains = TV.concat({
+        EX: /\{/,
         end: /\}/,
-        keywords: vI,
-        contains: ["self"].concat(UI)
+        keywords: jV,
+        contains: ["self"].concat(TV)
       });
-      const sI = [].concat(mI, pI.contains),
-        WI = sI.concat([{
-          iy: /(\s*)\(/,
+      const cV = [].concat(AV, wV.contains),
+        pV = cV.concat([{
+          EX: /(\s*)\(/,
           end: /\)/,
-          keywords: vI,
-          contains: ["self"].concat(sI)
+          keywords: jV,
+          contains: ["self"].concat(cV)
         }]),
-        FI = {
+        aV = {
           className: "params",
-          iy: /(\s*)\(/,
+          EX: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: vI,
-          contains: WI
+          keywords: jV,
+          contains: pV
         },
-        lI = {
+        BV = {
           variants: [{
-            match: [/class/, /\s+/, eI, /\s+/, /extends/, /\s+/, LI.concat(eI, "(", LI.concat(/\./, eI), ")*")],
+            match: [/class/, /\s+/, FV, /\s+/, /extends/, /\s+/, GV.concat(FV, "(", GV.concat(/\./, FV), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1152,24 +1152,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, eI],
+            match: [/class/, /\s+/, FV],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        nI = {
+        mV = {
           relevance: 0,
-          match: LI.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: GV.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...KI, ...SI]
+            _: [...fV, ...KV]
           }
         },
-        DI = {
+        DV = {
           variants: [{
-            match: [/function/, /\s+/, eI, /(?=\s*\()/]
+            match: [/function/, /\s+/, FV, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1178,53 +1178,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [FI],
+          contains: [aV],
           illegal: /%/
         };
-      const OI = {
-        match: LI.concat(/\b/, (MI = [...fI, "super", "import"].map((II => `${II}\\s*\\(`)), LI.concat("(?!", MI.join("|"), ")")), eI, LI.lookahead(/\s*\(/)),
+      const CV = {
+        match: GV.concat(/\b/, (UV = [...yV, "super", "import"].map((VV => `${VV}\\s*\\(`)), GV.concat("(?!", UV.join("|"), ")")), FV, GV.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var MI;
-      const NI = {
-          iy: LI.concat(/\./, LI.lookahead(LI.concat(eI, /(?![0-9A-Za-z$_(])/))),
-          end: eI,
+      var UV;
+      const JV = {
+          EX: GV.concat(/\./, GV.lookahead(GV.concat(FV, /(?![0-9A-Za-z$_(])/))),
+          end: FV,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        ZI = {
-          match: [/get|set/, /\s+/, eI, /(?=\()/],
+        EV = {
+          match: [/get|set/, /\s+/, FV, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            iy: /\(\)/
-          }, FI]
+            EX: /\(\)/
+          }, aV]
         },
-        jI = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + II.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        QI = {
-          match: [/const|var|let/, /\s+/, eI, /\s*/, /=\s*/, /(async\s*)?/, LI.lookahead(jI)],
+        uV = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + VV.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        rV = {
+          match: [/const|var|let/, /\s+/, FV, /\s*/, /=\s*/, /(async\s*)?/, GV.lookahead(uV)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [FI]
+          contains: [aV]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: vI,
+        keywords: jV,
         exports: {
-          PARAMS_CONTAINS: WI,
-          CLASS_REFERENCE: nI
+          PARAMS_CONTAINS: pV,
+          CLASS_REFERENCE: mV
         },
         illegal: /#(?![$_A-z])/,
-        contains: [II.SHEBANG({
+        contains: [VV.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1232,265 +1232,265 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          iy: /^\s*['"]use (strict|asm)['"]/
-        }, II.APOS_STRING_MODE, II.QUOTE_STRING_MODE, zI, dI, CI, wI, mI, {
+          EX: /^\s*['"]use (strict|asm)['"]/
+        }, VV.APOS_STRING_MODE, VV.QUOTE_STRING_MODE, oV, OV, tV, qV, AV, {
           match: /\$\d+/
-        }, hI, nI, {
+        }, YV, mV, {
           scope: "attr",
-          match: eI + LI.lookahead(":"),
+          match: FV + GV.lookahead(":"),
           relevance: 0
-        }, QI, {
-          iy: "(" + II.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, rV, {
+          EX: "(" + VV.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [mI, II.REGEXP_MODE, {
+          contains: [AV, VV.REGEXP_MODE, {
             className: "function",
-            iy: jI,
+            EX: uV,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                iy: II.UNDERSCORE_IDENT_RE,
+                EX: VV.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                iy: /\(\s*\)/,
+                EX: /\(\s*\)/,
                 skip: !0
               }, {
-                iy: /(\s*)\(/,
+                EX: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: vI,
-                contains: WI
+                keywords: jV,
+                contains: pV
               }]
             }]
           }, {
-            iy: /,/,
+            EX: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              iy: yI,
-              end: TI
+              EX: XV,
+              end: MV
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              iy: HI.iy,
-              "on:begin": HI.isTrulyOpeningTag,
-              end: HI.end
+              EX: LV.EX,
+              "on:begin": LV.isTrulyOpeningTag,
+              end: LV.end
             }],
             subLanguage: "xml",
             contains: [{
-              iy: HI.iy,
-              end: HI.end,
+              EX: LV.EX,
+              end: LV.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, DI, {
+        }, DV, {
           beginKeywords: "while if switch catch for"
         }, {
-          iy: "\\b(?!function)" + II.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          EX: "\\b(?!function)" + VV.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [FI, II.inherit(II.TITLE_MODE, {
-            iy: eI,
+          contains: [aV, VV.inherit(VV.TITLE_MODE, {
+            EX: FV,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, NI, {
-          match: "\\$" + eI,
+        }, JV, {
+          match: "\\$" + FV,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [FI]
-        }, OI, {
+          contains: [aV]
+        }, CV, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, lI, ZI, {
+        }, BV, EV, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  7601: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => TI
+  7775: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => MV
     });
-    const AI = "[A-Za-z$_][0-9A-Za-z$_]*",
-      XI = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      aI = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      KI = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      SI = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      fI = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      GI = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      uI = [].concat(fI, KI, SI);
+    const kV = "[A-Za-z$_][0-9A-Za-z$_]*",
+      iV = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      lV = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      fV = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      KV = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      yV = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      IV = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      dV = [].concat(yV, fV, KV);
 
-    function yI(II) {
-      const LI = II.regex,
-        eI = AI,
-        yI = "<>",
-        TI = "</>",
-        HI = {
-          iy: /<[A-Za-z0-9\\._:-]+/,
+    function XV(VV) {
+      const GV = VV.regex,
+        FV = kV,
+        XV = "<>",
+        MV = "</>",
+        LV = {
+          EX: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (II, LI) => {
-            const eI = II[0].length + II.index,
-              AI = II.input[eI];
-            if ("<" === AI || "," === AI) return void LI.ignoreMatch();
-            let XI;
-            ">" === AI && (((II, LI) => {
+          isTrulyOpeningTag: (VV, GV) => {
+            const FV = VV[0].length + VV.index,
+              kV = VV.input[FV];
+            if ("<" === kV || "," === kV) return void GV.ignoreMatch();
+            let iV;
+            ">" === kV && (((VV, GV) => {
               let {
-                after: eI
-              } = LI;
-              const AI = "</" + II[0].slice(1);
-              return -1 !== II.input.indexOf(AI, eI)
-            })(II, {
-              after: eI
-            }) || LI.ignoreMatch());
-            const aI = II.input.substring(eI);
-            ((XI = aI.match(/^\s*=/)) || (XI = aI.match(/^\s+extends\s+/)) && 0 === XI.index) && LI.ignoreMatch()
+                after: FV
+              } = GV;
+              const kV = "</" + VV[0].slice(1);
+              return -1 !== VV.input.indexOf(kV, FV)
+            })(VV, {
+              after: FV
+            }) || GV.ignoreMatch());
+            const lV = VV.input.substring(FV);
+            ((iV = lV.match(/^\s*=/)) || (iV = lV.match(/^\s+extends\s+/)) && 0 === iV.index) && GV.ignoreMatch()
           }
         },
-        vI = {
-          $pattern: AI,
-          keyword: XI,
-          literal: aI,
-          built_in: uI,
-          "variable.language": GI
+        jV = {
+          $pattern: kV,
+          keyword: iV,
+          literal: lV,
+          built_in: dV,
+          "variable.language": IV
         },
-        cI = "[0-9](_?[0-9])*",
-        JI = `\\.(${cI})`,
-        BI = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        hI = {
+        RV = "[0-9](_?[0-9])*",
+        eV = `\\.(${RV})`,
+        gV = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        YV = {
           className: "number",
           variants: [{
-            iy: `(\\b(${BI})((${JI})|\\.)?|(${JI}))[eE][+-]?(${cI})\\b`
+            EX: `(\\b(${gV})((${eV})|\\.)?|(${eV}))[eE][+-]?(${RV})\\b`
           }, {
-            iy: `\\b(${BI})\\b((${JI})\\b|\\.)?|(${JI})\\b`
+            EX: `\\b(${gV})\\b((${eV})\\b|\\.)?|(${eV})\\b`
           }, {
-            iy: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            EX: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            iy: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            EX: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            iy: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            EX: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            iy: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            EX: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            iy: "\\b0[0-7]+n?\\b"
+            EX: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        pI = {
+        wV = {
           className: "subst",
-          iy: "\\$\\{",
+          EX: "\\$\\{",
           end: "\\}",
-          keywords: vI,
+          keywords: jV,
           contains: []
         },
-        zI = {
-          iy: ".?html`",
+        oV = {
+          EX: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [II.BACKSLASH_ESCAPE, pI],
+            contains: [VV.BACKSLASH_ESCAPE, wV],
             subLanguage: "xml"
           }
         },
-        dI = {
-          iy: ".?css`",
+        OV = {
+          EX: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [II.BACKSLASH_ESCAPE, pI],
+            contains: [VV.BACKSLASH_ESCAPE, wV],
             subLanguage: "css"
           }
         },
-        CI = {
-          iy: ".?gql`",
+        tV = {
+          EX: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [II.BACKSLASH_ESCAPE, pI],
+            contains: [VV.BACKSLASH_ESCAPE, wV],
             subLanguage: "graphql"
           }
         },
-        wI = {
+        qV = {
           className: "string",
-          iy: "`",
+          EX: "`",
           end: "`",
-          contains: [II.BACKSLASH_ESCAPE, pI]
+          contains: [VV.BACKSLASH_ESCAPE, wV]
         },
-        mI = {
+        AV = {
           className: "comment",
-          variants: [II.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [VV.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              iy: "(?=@[A-Za-z]+)",
+              EX: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                iy: "@[A-Za-z]+"
+                EX: "@[A-Za-z]+"
               }, {
                 className: "type",
-                iy: "\\{",
+                EX: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                iy: eI + "(?=\\s*(-)|$)",
+                EX: FV + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                iy: /(?=[^\n])\s/,
+                EX: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), II.C_BLOCK_COMMENT_MODE, II.C_LINE_COMMENT_MODE]
+          }), VV.C_BLOCK_COMMENT_MODE, VV.C_LINE_COMMENT_MODE]
         },
-        UI = [II.APOS_STRING_MODE, II.QUOTE_STRING_MODE, zI, dI, CI, wI, {
+        TV = [VV.APOS_STRING_MODE, VV.QUOTE_STRING_MODE, oV, OV, tV, qV, {
           match: /\$\d+/
-        }, hI];
-      pI.contains = UI.concat({
-        iy: /\{/,
+        }, YV];
+      wV.contains = TV.concat({
+        EX: /\{/,
         end: /\}/,
-        keywords: vI,
-        contains: ["self"].concat(UI)
+        keywords: jV,
+        contains: ["self"].concat(TV)
       });
-      const sI = [].concat(mI, pI.contains),
-        WI = sI.concat([{
-          iy: /(\s*)\(/,
+      const cV = [].concat(AV, wV.contains),
+        pV = cV.concat([{
+          EX: /(\s*)\(/,
           end: /\)/,
-          keywords: vI,
-          contains: ["self"].concat(sI)
+          keywords: jV,
+          contains: ["self"].concat(cV)
         }]),
-        FI = {
+        aV = {
           className: "params",
-          iy: /(\s*)\(/,
+          EX: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: vI,
-          contains: WI
+          keywords: jV,
+          contains: pV
         },
-        lI = {
+        BV = {
           variants: [{
-            match: [/class/, /\s+/, eI, /\s+/, /extends/, /\s+/, LI.concat(eI, "(", LI.concat(/\./, eI), ")*")],
+            match: [/class/, /\s+/, FV, /\s+/, /extends/, /\s+/, GV.concat(FV, "(", GV.concat(/\./, FV), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1498,24 +1498,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, eI],
+            match: [/class/, /\s+/, FV],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        nI = {
+        mV = {
           relevance: 0,
-          match: LI.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: GV.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...KI, ...SI]
+            _: [...fV, ...KV]
           }
         },
-        DI = {
+        DV = {
           variants: [{
-            match: [/function/, /\s+/, eI, /(?=\s*\()/]
+            match: [/function/, /\s+/, FV, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1524,53 +1524,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [FI],
+          contains: [aV],
           illegal: /%/
         };
-      const OI = {
-        match: LI.concat(/\b/, (MI = [...fI, "super", "import"].map((II => `${II}\\s*\\(`)), LI.concat("(?!", MI.join("|"), ")")), eI, LI.lookahead(/\s*\(/)),
+      const CV = {
+        match: GV.concat(/\b/, (UV = [...yV, "super", "import"].map((VV => `${VV}\\s*\\(`)), GV.concat("(?!", UV.join("|"), ")")), FV, GV.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var MI;
-      const NI = {
-          iy: LI.concat(/\./, LI.lookahead(LI.concat(eI, /(?![0-9A-Za-z$_(])/))),
-          end: eI,
+      var UV;
+      const JV = {
+          EX: GV.concat(/\./, GV.lookahead(GV.concat(FV, /(?![0-9A-Za-z$_(])/))),
+          end: FV,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        ZI = {
-          match: [/get|set/, /\s+/, eI, /(?=\()/],
+        EV = {
+          match: [/get|set/, /\s+/, FV, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            iy: /\(\)/
-          }, FI]
+            EX: /\(\)/
+          }, aV]
         },
-        jI = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + II.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        QI = {
-          match: [/const|var|let/, /\s+/, eI, /\s*/, /=\s*/, /(async\s*)?/, LI.lookahead(jI)],
+        uV = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + VV.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        rV = {
+          match: [/const|var|let/, /\s+/, FV, /\s*/, /=\s*/, /(async\s*)?/, GV.lookahead(uV)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [FI]
+          contains: [aV]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: vI,
+        keywords: jV,
         exports: {
-          PARAMS_CONTAINS: WI,
-          CLASS_REFERENCE: nI
+          PARAMS_CONTAINS: pV,
+          CLASS_REFERENCE: mV
         },
         illegal: /#(?![$_A-z])/,
-        contains: [II.SHEBANG({
+        contains: [VV.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1578,151 +1578,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          iy: /^\s*['"]use (strict|asm)['"]/
-        }, II.APOS_STRING_MODE, II.QUOTE_STRING_MODE, zI, dI, CI, wI, mI, {
+          EX: /^\s*['"]use (strict|asm)['"]/
+        }, VV.APOS_STRING_MODE, VV.QUOTE_STRING_MODE, oV, OV, tV, qV, AV, {
           match: /\$\d+/
-        }, hI, nI, {
+        }, YV, mV, {
           scope: "attr",
-          match: eI + LI.lookahead(":"),
+          match: FV + GV.lookahead(":"),
           relevance: 0
-        }, QI, {
-          iy: "(" + II.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, rV, {
+          EX: "(" + VV.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [mI, II.REGEXP_MODE, {
+          contains: [AV, VV.REGEXP_MODE, {
             className: "function",
-            iy: jI,
+            EX: uV,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                iy: II.UNDERSCORE_IDENT_RE,
+                EX: VV.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                iy: /\(\s*\)/,
+                EX: /\(\s*\)/,
                 skip: !0
               }, {
-                iy: /(\s*)\(/,
+                EX: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: vI,
-                contains: WI
+                keywords: jV,
+                contains: pV
               }]
             }]
           }, {
-            iy: /,/,
+            EX: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              iy: yI,
-              end: TI
+              EX: XV,
+              end: MV
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              iy: HI.iy,
-              "on:begin": HI.isTrulyOpeningTag,
-              end: HI.end
+              EX: LV.EX,
+              "on:begin": LV.isTrulyOpeningTag,
+              end: LV.end
             }],
             subLanguage: "xml",
             contains: [{
-              iy: HI.iy,
-              end: HI.end,
+              EX: LV.EX,
+              end: LV.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, DI, {
+        }, DV, {
           beginKeywords: "while if switch catch for"
         }, {
-          iy: "\\b(?!function)" + II.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          EX: "\\b(?!function)" + VV.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [FI, II.inherit(II.TITLE_MODE, {
-            iy: eI,
+          contains: [aV, VV.inherit(VV.TITLE_MODE, {
+            EX: FV,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, NI, {
-          match: "\\$" + eI,
+        }, JV, {
+          match: "\\$" + FV,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [FI]
-        }, OI, {
+          contains: [aV]
+        }, CV, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, lI, ZI, {
+        }, BV, EV, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function TI(II) {
-      const LI = II.regex,
-        eI = yI(II),
-        KI = AI,
-        SI = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        fI = {
-          iy: [/namespace/, /\s+/, II.IDENT_RE],
+    function MV(VV) {
+      const GV = VV.regex,
+        FV = XV(VV),
+        fV = kV,
+        KV = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        yV = {
+          EX: [/namespace/, /\s+/, VV.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        TI = {
+        MV = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: SI
+            built_in: KV
           },
-          contains: [eI.exports.CLASS_REFERENCE]
+          contains: [FV.exports.CLASS_REFERENCE]
         },
-        HI = {
-          $pattern: AI,
-          keyword: XI.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: aI,
-          built_in: uI.concat(SI),
-          "variable.language": GI
+        LV = {
+          $pattern: kV,
+          keyword: iV.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: lV,
+          built_in: dV.concat(KV),
+          "variable.language": IV
         },
-        vI = {
+        jV = {
           className: "meta",
-          iy: "@" + KI
+          EX: "@" + fV
         },
-        cI = (II, LI, eI) => {
-          const AI = II.contains.findIndex((II => II.label === LI));
-          if (-1 === AI) throw new Error("can not find mode to replace");
-          II.contains.splice(AI, 1, eI)
+        RV = (VV, GV, FV) => {
+          const kV = VV.contains.findIndex((VV => VV.label === GV));
+          if (-1 === kV) throw new Error("can not find mode to replace");
+          VV.contains.splice(kV, 1, FV)
         };
-      Object.assign(eI.keywords, HI), eI.exports.PARAMS_CONTAINS.push(vI);
-      const JI = eI.contains.find((II => "attr" === II.scope)),
-        BI = Object.assign({}, JI, {
-          match: LI.concat(KI, LI.lookahead(/\s*\?:/))
+      Object.assign(FV.keywords, LV), FV.exports.PARAMS_CONTAINS.push(jV);
+      const eV = FV.contains.find((VV => "attr" === VV.scope)),
+        gV = Object.assign({}, eV, {
+          match: GV.concat(fV, GV.lookahead(/\s*\?:/))
         });
-      eI.exports.PARAMS_CONTAINS.push([eI.exports.CLASS_REFERENCE, JI, BI]), eI.contains = eI.contains.concat([vI, fI, TI, BI]), cI(eI, "shebang", II.SHEBANG()), cI(eI, "use_strict", {
+      FV.exports.PARAMS_CONTAINS.push([FV.exports.CLASS_REFERENCE, eV, gV]), FV.contains = FV.contains.concat([jV, yV, MV, gV]), RV(FV, "shebang", VV.SHEBANG()), RV(FV, "use_strict", {
         className: "meta",
         relevance: 10,
-        iy: /^\s*['"]use strict['"]/
+        EX: /^\s*['"]use strict['"]/
       });
-      return eI.contains.find((II => "func.def" === II.label)).relevance = 0, Object.assign(eI, {
+      return FV.contains.find((VV => "func.def" === VV.label)).relevance = 0, Object.assign(FV, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), eI
+      }), FV
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

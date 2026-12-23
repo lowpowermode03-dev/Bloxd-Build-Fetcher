@@ -1,91 +1,68 @@
 export const id = 192;
-export const ids = [191, 192, 707];
+export const ids = [192];
 export const modules = {
-  10273: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
+  10300: (VV, GV, FV) => {
+    FV.d(GV, {
+      WorldCodeAiChatGptNotice: () => LV,
+      WorldCodeAiDeepSeekNotice: () => MV,
+      WorldCodeAiMistralNotice: () => XV,
+      c: () => fV,
+      f: () => dV,
+      g: () => IV,
+      i: () => yV,
+      k: () => KV
     });
-    var Qk = Gk(1322);
+    var kV = FV(1565),
+      iV = FV(10303),
+      lV = FV(1444);
+    const fV = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      KV = "https://openai.com/policies/terms-of-use/",
+      yV = "https://openai.com/policies/privacy-policy/",
+      IV = "https://openai.com/enterprise-privacy/",
+      dV = "https://legal.mistral.ai/terms/privacy-policy";
 
-    function hk(kk) {
-      let {
-        href: mk,
-        children: Gk
-      } = kk;
-      return (0, Qk.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: mk,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [Gk, " ", (0, Qk.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
-    }
-  },
-  10268: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      WorldCodeAiChatGptNotice: () => nk,
-      WorldCodeAiDeepSeekNotice: () => Mk,
-      WorldCodeAiMistralNotice: () => jk,
-      d: () => xk,
-      e: () => Zk,
-      i: () => dk,
-      m: () => Jk,
-      p: () => Hk
-    });
-    var Qk = Gk(1424),
-      hk = Gk(10273),
-      ck = Gk(1322);
-    const xk = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      Hk = "https://openai.com/policies/terms-of-use/",
-      Jk = "https://openai.com/policies/privacy-policy/",
-      dk = "https://openai.com/enterprise-privacy/",
-      Zk = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function jk() {
+    function XV() {
       const {
-        t: kk
-      } = (0, Qk.F)();
-      return (0, ck.jsxs)(ck.Fragment, {
-        children: [kk("aiHelperSafetyCheck:notice"), " ", (0, ck.jsx)(hk.d, {
-          href: dk,
-          children: kk("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, ck.jsx)(hk.d, {
-          href: Zk,
-          children: kk("aiHelperSafetyCheck:privacyPolicy")
+        t: VV
+      } = (0, kV.D)();
+      return (0, lV.jsxs)(lV.Fragment, {
+        children: [VV("aiHelperSafetyCheck:notice"), " ", (0, lV.jsx)(iV.c, {
+          href: IV,
+          children: VV("aiHelperSafetyCheck:openAiPrivacy")
+        }), " ", (0, lV.jsx)(iV.c, {
+          href: dV,
+          children: VV("aiHelperSafetyCheck:privacyPolicy")
         })]
       })
     }
 
-    function Mk() {
+    function MV() {
       const {
-        t: kk
-      } = (0, Qk.F)();
-      return (0, ck.jsxs)(ck.Fragment, {
-        children: [kk("superBotXd:deepSeekNotice"), " ", (0, ck.jsx)(hk.d, {
-          href: xk,
-          children: kk("superBotXd:deepSeekPrivacyPolicy")
+        t: VV
+      } = (0, kV.D)();
+      return (0, lV.jsxs)(lV.Fragment, {
+        children: [VV("superBotXd:deepSeekNotice"), " ", (0, lV.jsx)(iV.c, {
+          href: fV,
+          children: VV("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function nk() {
+    function LV() {
       const {
-        t: kk
-      } = (0, Qk.F)();
-      return (0, ck.jsxs)(ck.Fragment, {
-        children: [kk("aiHelperChatGpt:notice"), " ", (0, ck.jsx)(hk.d, {
-          href: Hk,
-          children: kk("aiHelperChatGpt:terms")
-        }), " ", (0, ck.jsx)(hk.d, {
-          href: Jk,
-          children: kk("aiHelperChatGpt:privacyPolicy")
+        t: VV
+      } = (0, kV.D)();
+      return (0, lV.jsxs)(lV.Fragment, {
+        children: [VV("aiHelperChatGpt:notice"), " ", (0, lV.jsx)(iV.c, {
+          href: KV,
+          children: VV("aiHelperChatGpt:terms")
+        }), " ", (0, lV.jsx)(iV.c, {
+          href: yV,
+          children: VV("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

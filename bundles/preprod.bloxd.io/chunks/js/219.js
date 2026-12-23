@@ -1,84 +1,55 @@
 export const id = 219;
 export const ids = [219];
 export const modules = {
-  10548: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      AditudeSdkAdaptor: () => xk
+  10553: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      AdsenseForGamesSdkAdaptor: () => lV
     });
-    var Qk = Gk(1715),
-      hk = Gk(1403);
-    const ck = {
-      video: "pb-slot-interstitial-video",
-      rewarded: "pb-slot-rewarded-video"
-    };
-    class xk extends Qk.d {
+    var kV = FV(1835),
+      iV = FV(1526);
+    class lV extends kV.c {
       constructor() {
-        super(), this.name = "aditude"
+        super(), this.name = "adsense"
       }
       static async setup() {
-        return window.tude = window.tude || {
-          cmd: []
-        }, await (0, hk.d)("https://edge.aditude.io/site/bloxd-Jf9xJheMSn/bloxd-longform/bloxd.io/prod/load.js"), new xk
-      }
-      playVideoAd(kk, mk) {
-        this.playVideoOrRewarded("video", kk, kk)
-      }
-      playRewarded(kk, mk) {
-        this.playVideoOrRewarded("rewarded", kk, mk)
-      }
-      renderBanner(kk) {
-        const mk = this.getBaseDivId(kk.adId, kk.width, kk.height);
-        window.tude.cmd.push((function() {
-          window.tude.refreshAdsViaDivMappings([{
-            divId: kk.divId,
-            baseDivId: mk
-          }])
-        }))
-      }
-      getBaseDivId(kk, mk, Gk) {
-        return `pb-slot-bloxdio-${mk}-${Gk}${kk>1?`-${kk}`:""}`
-      }
-      playVideoOrRewarded(kk, mk, Gk) {
-        var Qk;
-        let hk = !1;
-        const xk = () => {
-            document.getElementById("GenericVideoWrapper").style.display = "none", hk = !0
-          },
-          Hk = (kk, mk) => {
-            console.error(`AD: Error while playing Aditude video ad: ${kk}:`, mk), xk(), Gk()
-          };
-        if (console.log(`AD: Requesting Aditude ${kk} ad`), void 0 === (null === (Qk = window.tude) || void 0 === Qk ? void 0 : Qk.requestInstreamPlayer)) return console.log(`AD: Aditude ad lib not loaded, no ${kk} ad playing`), void Hk("Aditude ad lib not loaded", null);
-        document.getElementById("GenericVideoWrapper").style.display = "flex", document.getElementById("GenericVideoInner").classList.add("AditudeVideo"), window.tude.cmd.push((function() {
-          console.log("AD: Inside Aditude window.tude.cmd.push");
-          try {
-            window.tude.requestInstreamPlayer({
-              code: ck[kk],
-              divId: "GenericVideoInner",
-              mode: "adOnly"
-            }).then((Gk => {
-              console.log("AD: Inside Aditude window.tude.requestInstreamPlayer.then"), Gk.on("playerClose", ((Gk, Qk) => {
-                console.log("AD: Inside Aditude player.on playerClose"), console.log(`AD: Successfully finished Aditude ${kk} ad`), xk(), mk()
-              })).on("adPrefetchError", ((kk, mk) => {
-                console.log("AD: Inside Aditude player.on adPrefetchError"), Hk("Prefetch error", mk)
-              })).on("adError", ((kk, mk) => {
-                console.log("AD: Inside Aditude player.on adError"), Hk("Generic error", mk)
-              }));
-              const Qk = kk => {
-                setTimeout((() => {
-                  hk || Gk.setVideoVolume(.5)
-                }), kk)
-              };
-              Qk(500), Qk(1e3), Qk(1500), Qk(2e3)
-            })).catch((kk => {
-              Hk("Error occurred while requesting instream player", kk)
-            }))
-          } catch (Gk) {
-            Hk("Failed to request instream player", Gk)
+        return window.adsbygoogle = window.adsbygoogle || [], window.adBreak = window.adConfig = function(VV) {
+          window.adsbygoogle.push(VV)
+        }, window.adConfig({
+          preloadAdBreaks: "on",
+          sound: "on",
+          onReady: () => {
+            console.log("adsense for games ready")
           }
-        }))
+        }), await (0, iV.e)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
+          "data-ad-client": "ca-pub-5991928098122027",
+          "data-ad-frequency-hint": "120s",
+          type: "text/javascript"
+        }), console.log("Loaded adsense for games"), new lV
+      }
+      playVideoAd(VV, GV) {
+        console.log("playPreroll requested");
+        let FV = !1;
+        const kV = setTimeout((() => {
+          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), FV = !0, VV()
+        }), 3e3);
+        window.adBreak({
+          type: "video_start" === GV ? "start" : "next",
+          name: GV,
+          beforeAd: () => {
+            console.log("beforeAd called"), clearTimeout(kV), window.adStartSoPause(null, {
+              preventMovement: !0
+            })
+          },
+          afterAd: () => {
+            console.log("afterAd called"), window.adCompleteSoResume()
+          },
+          adBreakDone: GV => {
+            console.log("adBreakDone called", GV), clearTimeout(kV), FV || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), VV())
+          }
+        })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

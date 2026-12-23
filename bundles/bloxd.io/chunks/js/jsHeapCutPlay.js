@@ -1,232 +1,232 @@
 export const id = 52;
-export const ids = [52, 348];
+export const ids = [52, 347];
 export const modules = {
-  44324: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => cI,
-      defaultPackChunkKib: () => dI,
-      sendJsHeapCutReport: () => CI,
-      startJsHeapCutReport: () => pI
+  44351: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => RV,
+      defaultPackChunkKib: () => OV,
+      sendJsHeapCutReport: () => tV,
+      startJsHeapCutReport: () => wV
     });
-    var AI = eI(894),
-      XI = eI(1893),
-      aI = eI(1897),
-      KI = eI(1895),
-      SI = eI(1636),
-      fI = eI(1713),
-      GI = eI(2958),
-      uI = eI(5806),
-      yI = eI(29),
-      TI = eI(41442),
-      HI = eI(44231),
-      vI = eI(44315);
-    const cI = 9e4;
-    let JI, BI = !1;
-    const hI = new Map;
+    var kV = FV(940),
+      iV = FV(2005),
+      lV = FV(2013),
+      fV = FV(2008),
+      KV = FV(1771),
+      yV = FV(1837),
+      IV = FV(3036),
+      dV = FV(5951),
+      XV = FV(27),
+      MV = FV(41457),
+      LV = FV(44257),
+      jV = FV(44347);
+    const RV = 9e4;
+    let eV, gV = !1;
+    const YV = new Map;
 
-    function pI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      BI || (BI = !0, (0, uI.g)() && ((0, SI.b)("resource", (II => {
-        zI(II.name, II.decodedBodySize)
-      })), yI.i.subscribe("gameJoined", (() => {
-        clearTimeout(JI)
-      })), yI.i.subscribe("gamePlayable", (() => {
-        clearTimeout(JI), JI = setTimeout(CI, cI)
-      })), null !== II && (JI = setTimeout(CI, Math.max(0, cI - (performance.now() - II))))))
+    function wV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      gV || (gV = !0, (0, dV.m)() && ((0, KV.d)("resource", (VV => {
+        oV(VV.name, VV.decodedBodySize)
+      })), XV.i.subscribe("gameJoined", (() => {
+        clearTimeout(eV)
+      })), XV.i.subscribe("gamePlayable", (() => {
+        clearTimeout(eV), eV = setTimeout(tV, RV)
+      })), null !== VV && (eV = setTimeout(tV, Math.max(0, RV - (performance.now() - VV))))))
     }
 
-    function zI(II, LI) {
-      const eI = II.split("?")[0];
-      var AI;
-      eI.endsWith(".js") && void 0 !== LI && Number.isFinite(LI) && hI.set(eI, Math.max(null !== (AI = hI.get(eI)) && void 0 !== AI ? AI : 0, LI))
+    function oV(VV, GV) {
+      const FV = VV.split("?")[0];
+      var kV;
+      FV.endsWith(".js") && void 0 !== GV && Number.isFinite(GV) && YV.set(FV, Math.max(null !== (kV = YV.get(FV)) && void 0 !== kV ? kV : 0, GV))
     }
 
-    function dI() {
-      var II;
-      if (null === (0, GI.n)()) return 0;
-      for (const AI of performance.getEntriesByType("resource")) zI(AI.name, AI.decodedBodySize);
-      const LI = (null !== (II = (0, GI.c)()) && void 0 !== II ? II : []).filter((II => II.endsWith(".js")));
-      let eI = 0;
-      for (const [AI, XI] of hI) {
-        (LI.length > 0 ? LI.some((II => AI.endsWith(II))) : AI.includes("defaultTexturePack")) && (eI += XI)
+    function OV() {
+      var VV;
+      if (null === (0, IV.m)()) return 0;
+      for (const kV of performance.getEntriesByType("resource")) oV(kV.name, kV.decodedBodySize);
+      const GV = (null !== (VV = (0, IV.b)()) && void 0 !== VV ? VV : []).filter((VV => VV.endsWith(".js")));
+      let FV = 0;
+      for (const [kV, iV] of YV) {
+        (GV.length > 0 ? GV.some((VV => kV.endsWith(VV))) : kV.includes("defaultTexturePack")) && (FV += iV)
       }
-      return 0 === eI ? null : Math.round(eI / 1024)
+      return 0 === FV ? null : Math.round(FV / 1024)
     }
 
-    function CI() {
-      const II = (0, HI.e)();
-      if (null === II || null === (0, fI.d)().websocketUrl) return;
-      const LI = (0, XI.c)(),
-        eI = (II, eI) => {
-          (0, aI.reportClientAnalyticsEvent)({
+    function tV() {
+      const VV = (0, LV.h)();
+      if (null === VV || null === (0, yV.b)().websocketUrl) return;
+      const GV = (0, iV.e)(),
+        FV = (VV, FV) => {
+          (0, lV.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: II,
-            durationMs: (0, KI.c)(eI, AI.hb),
-            ...LI
+            milestone: VV,
+            durationMs: (0, fV.e)(FV, kV.fb),
+            ...GV
           })
         },
-        SI = dI();
-      null !== SI && eI("default_pack_chunk_kib", SI), eI("icon_pack_kib", (0, vI.iconPackKib)()), eI("footprint_estimate_mib", Math.round(II / TI.g))
+        KV = OV();
+      null !== KV && FV("default_pack_chunk_kib", KV), FV("icon_pack_kib", (0, jV.iconPackKib)()), FV("footprint_estimate_mib", Math.round(VV / MV.c))
     }
   },
-  39122: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => SI,
-      e: () => aI,
-      g: () => KI
+  39184: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => KV,
+      e: () => lV,
+      f: () => fV
     });
-    var AI = eI(38975);
-    let XI = null;
+    var kV = FV(39046);
+    let iV = null;
 
-    function aI(II) {
-      XI = null === II ? null : {
-        ...II
+    function lV(VV) {
+      iV = null === VV ? null : {
+        ...VV
       }
     }
 
-    function KI(II) {
-      return null === XI ? II : {
-        horizontal: Math.min(II.horizontal, XI.horizontal),
-        vertical: Math.min(II.vertical, XI.vertical)
+    function fV(VV) {
+      return null === iV ? VV : {
+        horizontal: Math.min(VV.horizontal, iV.horizontal),
+        vertical: Math.min(VV.vertical, iV.vertical)
       }
     }
 
-    function SI(II) {
-      const [LI, eI] = (0, AI.b)(II);
-      return null === XI ? [LI, eI] : [Math.max(II[0], Math.min(LI, XI.horizontal)), Math.max(II[1], Math.min(eI, XI.vertical))]
+    function KV(VV) {
+      const [GV, FV] = (0, kV.c)(VV);
+      return null === iV ? [GV, FV] : [Math.max(VV[0], Math.min(GV, iV.horizontal)), Math.max(VV[1], Math.min(FV, iV.vertical))]
     }
   },
-  41442: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => AI,
-      g: () => XI,
-      i: () => aI
+  41457: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV,
+      c: () => iV,
+      d: () => lV
     });
-    const AI = 1024,
-      XI = 1024 * AI;
+    const kV = 1024,
+      iV = 1024 * kV;
 
-    function aI(II) {
-      return (II / XI).toFixed(1)
+    function lV(VV) {
+      return (VV / iV).toFixed(1)
     }
   },
-  44127: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => TI,
-      d: () => SI,
-      h: () => uI,
-      j: () => KI,
-      n: () => fI,
-      q: () => yI
+  44163: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => MV,
+      e: () => KV,
+      i: () => dV,
+      j: () => fV,
+      m: () => yV,
+      o: () => XV
     });
-    var AI = eI(5763);
-    let XI = null,
-      aI = null;
+    var kV = FV(5913);
+    let iV = null,
+      lV = null;
 
-    function KI(II, LI) {
-      return XI = II, aI = null, fI(LI), () => {
-        XI === II && (XI = null, aI = null)
+    function fV(VV, GV) {
+      return iV = VV, lV = null, yV(GV), () => {
+        iV === VV && (iV = null, lV = null)
       }
     }
 
-    function SI() {
-      return null === aI ? null : {
-        ...aI
+    function KV() {
+      return null === lV ? null : {
+        ...lV
       }
     }
 
-    function fI(II) {
-      var LI;
-      null !== (LI = XI) && void 0 !== LI && LI(II) && (aI = {
-        ...II
+    function yV(VV) {
+      var GV;
+      null !== (GV = iV) && void 0 !== GV && GV(VV) && (lV = {
+        ...VV
       })
     }
-    const GI = 1;
+    const IV = 1;
 
-    function uI() {
-      return function(II, LI) {
-        return null === II ? LI : null === LI ? II : Math.min(II, LI)
-      }("undefined" === typeof location ? null : function(II) {
-        const LI = new URLSearchParams(II).get("renderDistanceMax");
-        if (null === LI || !/^\d{1,2}$/.test(LI)) return null;
-        const eI = Number(LI);
-        return eI >= 1 && eI <= 64 ? eI : null
-      }(location.search), (0, AI.m)() ? GI : null)
+    function dV() {
+      return function(VV, GV) {
+        return null === VV ? GV : null === GV ? VV : Math.min(VV, GV)
+      }("undefined" === typeof location ? null : function(VV) {
+        const GV = new URLSearchParams(VV).get("renderDistanceMax");
+        if (null === GV || !/^\d{1,2}$/.test(GV)) return null;
+        const FV = Number(GV);
+        return FV >= 1 && FV <= 64 ? FV : null
+      }(location.search), (0, kV.l)() ? IV : null)
     }
 
-    function yI(II, LI) {
-      return null === LI ? II : {
-        horizontal: Math.min(II.horizontal, LI),
-        vertical: II.vertical
+    function XV(VV, GV) {
+      return null === GV ? VV : {
+        horizontal: Math.min(VV.horizontal, GV),
+        vertical: VV.vertical
       }
     }
 
-    function TI(II, LI) {
-      return null === LI ? II : yI(null !== II && void 0 !== II ? II : {
+    function MV(VV, GV) {
+      return null === GV ? VV : XV(null !== VV && void 0 !== VV ? VV : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, LI)
+      }, GV)
     }
   },
-  41863: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => SI,
-      c: () => aI,
-      g: () => KI
+  41875: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => KV,
+      g: () => lV,
+      k: () => fV
     });
-    var AI = eI(41442);
-    const XI = {
+    var kV = FV(41457);
+    const iV = {
       horizontal: 2,
       vertical: 2
     };
 
-    function aI(II) {
-      return II()
+    function lV(VV) {
+      return VV()
     }
 
-    function KI(II, LI) {
-      return null === LI ? II : {
-        horizontal: Math.min(II.horizontal, LI.horizontal),
-        vertical: Math.min(II.vertical, LI.vertical)
+    function fV(VV, GV) {
+      return null === GV ? VV : {
+        horizontal: Math.min(VV.horizontal, GV.horizontal),
+        vertical: Math.min(VV.vertical, GV.vertical)
       }
     }
-    class SI {
-      constructor(II, LI, eI, AI) {
-        let aI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = II, this.signals = LI, this.clock = eI, this.onCeiling = AI, this.log = aI, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = II => this.pacing() || this.held ? new Promise(((LI, eI) => {
+    class KV {
+      constructor(VV, GV, FV, kV) {
+        let lV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = VV, this.signals = GV, this.clock = FV, this.onCeiling = kV, this.log = lV, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = VV => this.pacing() || this.held ? new Promise(((GV, FV) => {
           this.queue.push((() => {
-            let AI;
+            let kV;
             try {
-              AI = II()
-            } catch (XI) {
-              AI = Promise.reject(XI)
+              kV = VV()
+            } catch (iV) {
+              kV = Promise.reject(iV)
             }
-            return AI.then(LI, eI)
+            return kV.then(GV, FV)
           })), this.pump()
-        })) : II(), this.ceiling = II ? {
-          ...XI
+        })) : VV(), this.ceiling = VV ? {
+          ...iV
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const II = this.reachableTarget();
-        this.setCeiling(null !== II && fI(XI, II) ? null : {
-          ...XI
+        const VV = this.reachableTarget();
+        this.setCeiling(null !== VV && yV(iV, VV) ? null : {
+          ...iV
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (II ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (VV ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(II) {
+      setTarget(VV) {
         this.target = {
-          ...II
+          ...VV
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: II
+          generation: VV
         } = this;
-        return LI => II !== this.generation ? new Promise((() => {})) : this.pace(LI)
+        return GV => VV !== this.generation ? new Promise((() => {})) : this.pace(GV)
       }
       check() {
         if (null === this.joinedAt) return;
-        const II = this.clock.now(),
-          LI = II - this.joinedAt,
-          eI = LI >= 36e4,
-          AI = eI ? !this.gcHigh() : this.calm();
-        LI >= 3e4 && this.signals.markBaseline(), II - this.lastLogAt >= 3e4 && (this.lastLogAt = II, this.logState(LI)), !this.loadsReleased && LI >= 18e4 && AI && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(LI/1e3)} s after the join`), this.drainBacklog());
+        const VV = this.clock.now(),
+          GV = VV - this.joinedAt,
+          FV = GV >= 36e4,
+          kV = FV ? !this.gcHigh() : this.calm();
+        GV >= 3e4 && this.signals.markBaseline(), VV - this.lastLogAt >= 3e4 && (this.lastLogAt = VV, this.logState(GV)), !this.loadsReleased && GV >= 18e4 && kV && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(GV/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: XI
-        } = this, aI = this.reachableTarget(), KI = this.signals.sheds() > this.shedsAtJoin;
-        if (KI && null !== XI && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(LI/1e3)} s after the join`)), null !== XI && null !== aI && !KI && AI && LI >= 9e4 && II - this.lastStepAt >= 3e4) {
-          var SI;
-          const AI = function(II, LI) {
-            return II.horizontal < LI.horizontal ? {
-              horizontal: II.horizontal + 1,
-              vertical: II.vertical
-            } : II.vertical < LI.vertical ? {
-              horizontal: II.horizontal,
-              vertical: II.vertical + 1
+          ceiling: iV
+        } = this, lV = this.reachableTarget(), fV = this.signals.sheds() > this.shedsAtJoin;
+        if (fV && null !== iV && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(GV/1e3)} s after the join`)), null !== iV && null !== lV && !fV && kV && GV >= 9e4 && VV - this.lastStepAt >= 3e4) {
+          var KV;
+          const kV = function(VV, GV) {
+            return VV.horizontal < GV.horizontal ? {
+              horizontal: VV.horizontal + 1,
+              vertical: VV.vertical
+            } : VV.vertical < GV.vertical ? {
+              horizontal: VV.horizontal,
+              vertical: VV.vertical + 1
             } : null
-          }(XI, aI);
-          null === AI ? (this.lastStepAt = II, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(LI/1e3)} s after the join`)) : (eI || (null !== (SI = this.signals.headroomBytes()) && void 0 !== SI ? SI : 1) > 0) && (this.lastStepAt = II, this.rings++, this.setCeiling(fI(AI, aI) ? null : AI), this.log(`ring ${this.rings} up: render distance [${AI.horizontal}, ${AI.vertical}] of [${aI.horizontal}, ${aI.vertical}], ${Math.round(LI/1e3)} s after the join${eI?" (backstop)":""}`))
+          }(iV, lV);
+          null === kV ? (this.lastStepAt = VV, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(GV/1e3)} s after the join`)) : (FV || (null !== (KV = this.signals.headroomBytes()) && void 0 !== KV ? KV : 1) > 0) && (this.lastStepAt = VV, this.rings++, this.setCeiling(yV(kV, lV) ? null : kV), this.log(`ring ${this.rings} up: render distance [${kV.horizontal}, ${kV.vertical}] of [${lV.horizontal}, ${lV.vertical}], ${Math.round(GV/1e3)} s after the join${FV?" (backstop)":""}`))
         }
-        var GI;
-        if (this.loadsReleased && (null === this.ceiling || KI)) return this.log(`done ${Math.round(LI/1e3)} s after the join: rings ${this.rings}`), null === (GI = this.stopCheck) || void 0 === GI || GI.call(this), void(this.stopCheck = null);
+        var IV;
+        if (this.loadsReleased && (null === this.ceiling || fV)) return this.log(`done ${Math.round(GV/1e3)} s after the join: rings ${this.rings}`), null === (IV = this.stopCheck) || void 0 === IV || IV.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var II;
-        null === (II = this.stopCheck) || void 0 === II || II.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var VV;
+        null === (VV = this.stopCheck) || void 0 === VV || VV.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(II) {
-        const LI = this.signals.gc(),
-          eI = this.signals.headroomBytes(),
-          XI = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(II/1e3)} s: rings ${this.rings}, ceiling ${XI}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===LI?"-":LI.full30s}${!0===(null===LI||void 0===LI?void 0:LI.high)?" high":""}, headroom ` + (null === eI ? "-" : `${Math.round(eI/AI.g)} MiB`))
+      logState(VV) {
+        const GV = this.signals.gc(),
+          FV = this.signals.headroomBytes(),
+          iV = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(VV/1e3)} s: rings ${this.rings}, ceiling ${iV}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===GV?"-":GV.full30s}${!0===(null===GV||void 0===GV?void 0:GV.high)?" high":""}, headroom ` + (null === FV ? "-" : `${Math.round(FV/kV.c)} MiB`))
       }
       snapshot() {
-        var II, LI;
+        var VV, GV;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (II = null === (LI = this.ceiling) || void 0 === LI ? void 0 : LI.horizontal) && void 0 !== II ? II : -1,
+          rampCeiling: null !== (VV = null === (GV = this.ceiling) || void 0 === GV ? void 0 : GV.horizontal) && void 0 !== VV ? VV : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const II = this.signals.gc();
-        return null === II || II.full30s <= 1 && !II.high
+        const VV = this.signals.gc();
+        return null === VV || VV.full30s <= 1 && !VV.high
       }
       gcHigh() {
-        var II;
-        return !0 === (null === (II = this.signals.gc()) || void 0 === II ? void 0 : II.high)
+        var VV;
+        return !0 === (null === (VV = this.signals.gc()) || void 0 === VV ? void 0 : VV.high)
       }
-      setCeiling(II) {
-        this.ceiling = II, this.onCeiling(null === II ? null : {
-          ...II
+      setCeiling(VV) {
+        this.ceiling = VV, this.onCeiling(null === VV ? null : {
+          ...VV
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var II, LI, eI;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (II = this.stopCheck) || void 0 === II || II.call(this), this.stopCheck = null, null !== this.ceiling && (LI = this.ceiling, eI = XI, LI.horizontal === eI.horizontal && LI.vertical === eI.vertical) || this.setCeiling({
-          ...XI
+        var VV, GV, FV;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (VV = this.stopCheck) || void 0 === VV || VV.call(this), this.stopCheck = null, null !== this.ceiling && (GV = this.ceiling, FV = iV, GV.horizontal === FV.horizontal && GV.vertical === FV.vertical) || this.setCeiling({
+          ...iV
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const II = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!II || 0 === this.running);) {
+        const VV = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!VV || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const II = this.clock.now();
-            if (this.pressureSince ??= II, II - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const VV = this.clock.now();
+            if (this.pressureSince ??= VV, VV - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const II = this.queue.shift();
-          if (void 0 === II) return;
-          this.start(II)
+          const VV = this.queue.shift();
+          if (void 0 === VV) return;
+          this.start(VV)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var II;
-        null === (II = this.stopPump) || void 0 === II || II.call(this), this.stopPump = null
+        var VV;
+        null === (VV = this.stopPump) || void 0 === VV || VV.call(this), this.stopPump = null
       }
-      start(II) {
+      start(VV) {
         this.running++;
         const {
-          generation: LI
+          generation: GV
         } = this;
-        let eI = !1,
-          AI = null;
-        const XI = () => {
-          var II;
-          eI || (eI = !0, null === (II = AI) || void 0 === II || II(), LI === this.generation && (this.running--, this.pump()))
+        let FV = !1,
+          kV = null;
+        const iV = () => {
+          var VV;
+          FV || (FV = !0, null === (VV = kV) || void 0 === VV || VV(), GV === this.generation && (this.running--, this.pump()))
         };
-        AI = this.clock.after(1e4, XI), II().finally(XI)
+        kV = this.clock.after(1e4, iV), VV().finally(iV)
       }
     }
 
-    function fI(II, LI) {
-      return LI.horizontal <= II.horizontal && LI.vertical <= II.vertical
+    function yV(VV, GV) {
+      return GV.horizontal <= VV.horizontal && GV.vertical <= VV.vertical
     }
   },
-  44231: (II, LI, eI) => {
-    eI.d(LI, {
-      c: () => vI,
-      e: () => TI,
-      h: () => yI,
-      i: () => HI
+  44257: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => jV,
+      h: () => MV,
+      l: () => XV,
+      p: () => LV
     });
-    var AI = eI(5855),
-      XI = eI(39122),
-      aI = eI(5834),
-      KI = eI(44127),
-      SI = eI(41863);
-    let fI = null,
-      GI = null,
-      uI = null;
+    var kV = FV(6001),
+      iV = FV(39184),
+      lV = FV(5978),
+      fV = FV(44163),
+      KV = FV(41875);
+    let yV = null,
+      IV = null,
+      dV = null;
 
-    function yI(II) {
-      fI = II, GI = null
+    function XV(VV) {
+      yV = VV, IV = null
     }
 
-    function TI() {
-      var II, LI;
-      return null !== (II = null === (LI = fI) || void 0 === LI ? void 0 : LI.footprint()) && void 0 !== II ? II : null
+    function MV() {
+      var VV, GV;
+      return null !== (VV = null === (GV = yV) || void 0 === GV ? void 0 : GV.footprint()) && void 0 !== VV ? VV : null
     }
 
-    function HI() {
-      var II;
-      fI = null, GI = null, null === (II = uI) || void 0 === II || II.sessionStopped()
+    function LV() {
+      var VV;
+      yV = null, IV = null, null === (VV = dV) || void 0 === VV || VV.sessionStopped()
     }
 
-    function vI() {
-      return uI ??= new SI.b((0, aI.m)(), {
+    function jV() {
+      return dV ??= new KV.c((0, lV.k)(), {
         gc: () => {
-          const II = (0, AI.e)();
-          return null === II ? null : {
-            full30s: II.fullGcs30s(),
-            high: null !== II.highEpisode()
+          const VV = (0, kV.c)();
+          return null === VV ? null : {
+            full30s: VV.fullGcs30s(),
+            high: null !== VV.highEpisode()
           }
         },
         resetBaseline: () => {
-          GI = null
+          IV = null
         },
         markBaseline: () => {
-          GI ??= TI()
+          IV ??= MV()
         },
         headroomBytes: () => {
-          const II = TI();
-          return null === II || null === GI ? null : GI + (0, aI.l)() - II
+          const VV = MV();
+          return null === VV || null === IV ? null : IV + (0, lV.j)() - VV
         },
         sheds: () => {
-          var II, LI;
-          return null !== (II = null === (LI = fI) || void 0 === LI ? void 0 : LI.sheds()) && void 0 !== II ? II : 0
+          var VV, GV;
+          return null !== (VV = null === (GV = yV) || void 0 === GV ? void 0 : GV.sheds()) && void 0 !== VV ? VV : 0
         },
-        reachable: XI.g
+        reachable: iV.f
       }, {
         now: () => performance.now(),
-        after: (II, LI) => {
-          const eI = setTimeout(LI, II);
+        after: (VV, GV) => {
+          const FV = setTimeout(GV, VV);
           return () => {
-            clearTimeout(eI)
+            clearTimeout(FV)
           }
         }
       }, (() => {
-        const II = (0, KI.d)();
-        null !== II && (0, KI.n)(II)
-      }), (II => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${II}`)
-      })), uI
+        const VV = (0, fV.e)();
+        null !== VV && (0, fV.m)(VV)
+      }), (VV => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${VV}`)
+      })), dV
     }
   },
-  44315: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      iconPackKib: () => TI,
-      loadIconPack: () => fI,
-      packedBlockTexture: () => uI,
-      packedItemSprite: () => yI
+  44347: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      iconPackKib: () => MV,
+      loadIconPack: () => yV,
+      packedBlockTexture: () => dV,
+      packedItemSprite: () => XV
     });
-    let AI = null,
-      XI = null,
-      aI = null;
-    const KI = new Map,
-      SI = new Set;
+    let kV = null,
+      iV = null,
+      lV = null;
+    const fV = new Map,
+      KV = new Set;
 
-    function fI() {
-      const II = "static/media/iconpack.9b4697e6c1340f86.bin";
-      return aI ??= (async () => {
-        const LI = await fetch(`${eI.p}${II}`, {
+    function yV() {
+      const VV = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return lV ??= (async () => {
+        const GV = await fetch(`${FV.p}${VV}`, {
           priority: "low"
         });
-        if (!LI.ok) throw new Error(`HTTP ${LI.status}`);
-        const aI = await LI.blob(),
-          KI = new DataView(await aI.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          SI = JSON.parse(await aI.slice(4, 4 + KI).text());
-        let fI = 4 + KI;
-        const GI = II => {
-            const LI = new Map;
-            for (const [eI, AI] of II) LI.set(eI, {
-              start: fI,
-              end: fI + AI
-            }), fI += AI;
-            return LI
+        if (!GV.ok) throw new Error(`HTTP ${GV.status}`);
+        const lV = await GV.blob(),
+          fV = new DataView(await lV.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          KV = JSON.parse(await lV.slice(4, 4 + fV).text());
+        let yV = 4 + fV;
+        const IV = VV => {
+            const GV = new Map;
+            for (const [FV, kV] of VV) GV.set(FV, {
+              start: yV,
+              end: yV + kV
+            }), yV += kV;
+            return GV
           },
-          uI = GI(SI.blocks),
-          yI = GI(SI.items);
-        if (fI !== aI.size) throw new Error(`its header lists ${fI} bytes of its ${aI.size}`);
-        return AI = aI, XI = {
-          blocks: uI,
-          items: yI
+          dV = IV(KV.blocks),
+          XV = IV(KV.items);
+        if (yV !== lV.size) throw new Error(`its header lists ${yV} bytes of its ${lV.size}`);
+        return kV = lV, iV = {
+          blocks: dV,
+          items: XV
         }, !0
-      })().catch((II => (aI = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", II), !1))), aI
+      })().catch((VV => (lV = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", VV), !1))), lV
     }
 
-    function GI(II, LI, eI) {
-      if (null === eI) return null;
-      const aI = `${II}/${LI}`;
-      if (null === AI || null === XI) return SI.add(aI), eI;
-      const fI = KI.get(aI);
-      if (void 0 !== fI) return fI;
-      const GI = XI[II].get(LI);
-      if (void 0 === GI || SI.has(aI)) return eI;
-      const uI = URL.createObjectURL(AI.slice(GI.start, GI.end, "image/png"));
-      return KI.set(aI, uI), uI
+    function IV(VV, GV, FV) {
+      if (null === FV) return null;
+      const lV = `${VV}/${GV}`;
+      if (null === kV || null === iV) return KV.add(lV), FV;
+      const yV = fV.get(lV);
+      if (void 0 !== yV) return yV;
+      const IV = iV[VV].get(GV);
+      if (void 0 === IV || KV.has(lV)) return FV;
+      const dV = URL.createObjectURL(kV.slice(IV.start, IV.end, "image/png"));
+      return fV.set(lV, dV), dV
     }
 
-    function uI(II, LI) {
-      return GI("blocks", II, LI)
+    function dV(VV, GV) {
+      return IV("blocks", VV, GV)
     }
 
-    function yI(II, LI) {
-      return GI("items", II, LI)
+    function XV(VV, GV) {
+      return IV("items", VV, GV)
     }
 
-    function TI() {
-      return null === AI ? 0 : Math.round(AI.size / 1024)
+    function MV() {
+      return null === kV ? 0 : Math.round(kV.size / 1024)
     }
   },
-  38975: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => XI
+  39046: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => iV
     });
-    var AI = eI(896);
+    var kV = FV(948);
 
-    function XI(II) {
-      return [Math.max(AI.i.maxChunkHorizAddDistance, II[0]), Math.max(AI.i.maxChunkVertAddDistance, II[1])]
+    function iV(VV) {
+      return [Math.max(kV.h.maxChunkHorizAddDistance, VV[0]), Math.max(kV.h.maxChunkVertAddDistance, VV[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

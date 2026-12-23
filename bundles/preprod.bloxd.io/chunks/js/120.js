@@ -1,67 +1,67 @@
 export const id = 120;
 export const ids = [120];
 export const modules = {
-  7791: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      $: () => nk,
-      C: () => Dk,
-      Cb: () => rk,
-      E: () => Gm,
-      Fb: () => yk,
-      G: () => uk,
-      I: () => Sk,
-      Ib: () => Nk,
-      L: () => xk,
-      Mb: () => zk,
-      N: () => Hk,
-      P: () => Qk,
-      Pb: () => Wk,
-      Qb: () => Rk,
-      R: () => ck,
-      Sb: () => Pk,
-      T: () => Tk,
-      Vb: () => Yk,
-      X: () => xm,
-      Y: () => Mk,
-      Yb: () => Ek,
-      Zb: () => Vk,
-      _b: () => sk,
-      ab: () => jk,
-      ac: () => Ak,
-      bc: () => Fk,
-      cb: () => Zk,
-      e: () => pk,
-      eb: () => Jk,
-      f: () => lk,
-      fb: () => vk,
-      fc: () => fk,
-      h: () => gk,
-      hb: () => dk,
-      hc: () => ak,
-      jc: () => wk,
-      l: () => Xk,
-      lb: () => Ck,
-      m: () => Uk,
-      mc: () => mm,
-      nb: () => qk,
-      nc: () => hk,
-      ob: () => Ok,
-      p: () => ik,
-      qb: () => bk,
-      rc: () => cm,
-      s: () => Lk,
-      ub: () => tk,
-      v: () => hm,
-      w: () => Ik,
-      wb: () => Kk,
-      x: () => Qm,
-      y: () => ek,
-      yb: () => Bk,
-      zb: () => km
+  7867: (VV, GV, FV) => {
+    FV.d(GV, {
+      $b: () => HV,
+      B: () => jV,
+      Bb: () => QV,
+      E: () => DV,
+      Eb: () => bV,
+      F: () => GG,
+      Fb: () => sV,
+      Gb: () => SV,
+      I: () => mV,
+      Jb: () => nV,
+      K: () => BV,
+      L: () => fV,
+      Nb: () => PV,
+      O: () => KV,
+      Q: () => kV,
+      Qb: () => tV,
+      S: () => lV,
+      T: () => pV,
+      Tb: () => qV,
+      W: () => lG,
+      Xb: () => EV,
+      Y: () => MV,
+      Z: () => LV,
+      Zb: () => JV,
+      ab: () => XV,
+      ac: () => hV,
+      bb: () => dV,
+      cb: () => yV,
+      dc: () => xV,
+      e: () => wV,
+      f: () => YV,
+      gb: () => aV,
+      hc: () => NV,
+      ib: () => IV,
+      j: () => gV,
+      jb: () => OV,
+      k: () => RV,
+      lb: () => oV,
+      lc: () => zV,
+      o: () => eV,
+      ob: () => uV,
+      oc: () => CV,
+      pc: () => UV,
+      rb: () => ZV,
+      s: () => TV,
+      sb: () => WV,
+      t: () => AV,
+      tc: () => VG,
+      ub: () => rV,
+      vc: () => iV,
+      w: () => kG,
+      y: () => cV,
+      yb: () => vV,
+      z: () => FG,
+      zc: () => iG
     });
-    const Qk = 38,
-      hk = 33.333333333333336,
-      ck = {
+    const kV = 38,
+      iV = 33.333333333333336,
+      lV = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -101,44 +101,47 @@ export const modules = {
         RenderDrawUs: 36,
         RenderEmitUs: 37
       },
-      xk = {
+      fV = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      Hk = {
+      KV = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Jk = {
+      yV = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      dk = {
+      IV = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      Zk = {
+      dV = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
         MeshLanded: 8,
         PlayerChunk: 16,
         WorldgenQueued: 128,
-        WorldgenGenerated: 256
+        WorldgenGenerated: 256,
+        PlaceWaitOut: 512,
+        PlacedLateNear: 1024,
+        PlacedLateFar: 2048
       },
-      jk = {
+      XV = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      Mk = 18,
-      nk = {
+      MV = 18,
+      LV = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -158,12 +161,12 @@ export const modules = {
         WorldgenKept: 16,
         WorldgenReplaced: 17
       },
-      ek = {
+      jV = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      Xk = {
+      RV = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -174,17 +177,17 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      Uk = {
+      eV = {
         Low: 0,
         Default: 1,
         High: 2
       },
-      gk = 16,
-      lk = 262144,
-      pk = 524288,
-      qk = 8,
-      Ck = 1,
-      Rk = {
+      gV = 16,
+      YV = 262144,
+      wV = 524288,
+      oV = 8,
+      OV = 1,
+      tV = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -195,22 +198,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      Pk = {
+      qV = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      Lk = 6,
-      ik = 1,
-      Ik = {
+      AV = 6,
+      TV = 1,
+      cV = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      Tk = {
+      pV = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -238,12 +241,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      vk = {
+      aV = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      Sk = {
+      BV = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -297,7 +300,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      uk = {
+      mV = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -307,10 +310,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      Dk = 4,
-      ak = 4,
-      wk = 65535,
-      Ek = {
+      DV = 4,
+      CV = 4,
+      UV = 65535,
+      JV = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -323,7 +326,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Yk = {
+      EV = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -331,12 +334,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      Ok = 88,
-      Kk = 0,
-      bk = 24,
-      tk = 48,
-      Bk = 80,
-      Nk = {
+      uV = 88,
+      rV = 0,
+      ZV = 24,
+      WV = 48,
+      vV = 80,
+      SV = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -347,18 +350,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Wk = {
+      PV = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Vk = {
+      HV = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      zk = {
+      nV = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -376,34 +379,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Ak = {
+      xV = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      yk = 65535,
-      Fk = {
+      sV = 65535,
+      NV = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      fk = {
+      zV = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      rk = 2,
-      sk = {
+      bV = 2,
+      hV = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      km = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      mm = {
+      QV = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      VG = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -417,7 +420,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Gm = {
+      GG = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -444,7 +447,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Qm = {
+      FG = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -602,8 +605,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      hm = 8,
-      cm = {
+      kG = 8,
+      iG = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -629,8 +632,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      xm = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      lG = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,374 +1,416 @@
 export const id = 162;
-export const ids = [162, 163, 201];
+export const ids = [162, 165, 202];
 export const modules = {
-  7926: (II, LI, eI) => {
-    eI.d(LI, {
-      b: () => AI.g,
-      f: () => XI,
-      i: () => AI.k
+  8120: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => kV.l,
+      f: () => iV,
+      h: () => kV.q
     });
-    var AI = eI(7931);
-    const XI = [!1, !0].flatMap((II => ["terrain", "liquid", "model", "sky"].map((LI => ({
-      strict: II,
-      program: LI
+    var kV = FV(8124);
+    const iV = [!1, !0].flatMap((VV => ["terrain", "liquid", "model", "sky"].map((GV => ({
+      strict: VV,
+      program: GV
     })))))
   },
-  42080: (II, LI, eI) => {
-    eI.r(LI), eI.d(LI, {
-      ShaderPackPage: () => HI,
-      harnessShaderPackMode: () => BI,
-      setHarnessUrlShaderPack: () => JI,
-      shaderPackPage: () => cI
+  43874: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => LV,
+      installListedShaderPack: () => MV
     });
-    var AI = eI(121),
-      XI = (eI(5700), eI(5717)),
-      aI = eI(5704),
-      KI = (eI(7926), eI(5691)),
-      SI = eI(1059),
-      fI = eI(10150),
-      GI = eI(5681),
-      uI = eI(5715);
-    eI(10120);
-    const yI = {
-        status: "active",
-        pack: {
-          name: "Low Preset",
-          builtIn: "low",
-          preset: "low",
-          fromTestArm: !0
-        }
-      },
-      TI = {
-        status: "none"
+    var kV = FV(7961),
+      iV = FV(8124),
+      lV = FV(1572),
+      fV = FV(10375),
+      KV = FV(8120),
+      yV = FV(5846),
+      IV = FV(5860),
+      dV = FV(10411),
+      XV = FV(10405);
+    async function MV(VV) {
+      const GV = await (0, fV.loadPageShaderPackCompiler)();
+      if (null === GV) return {
+        kind: "failed",
+        reason: "compiler"
       };
-    class HI {
-      constructor() {
-        this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null, this.taken = !1
-      }
-      preload() {
-        if (null === this.stored) {
-          if ((0, KI.i)(AI.featureFlags.settings.canUseShaderPacks) && !(0, uI.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), vI().then((II => {
-            II && (0, SI.h)(null)
-          })), this.stored;
-          this.prefetchHint() && !(0, SI.e)() && this.compiler().catch((() => {})), this.stored = this.readStored()
-        }
-        return this.stored
-      }
-      prefetchHint() {
-        return (0, KI.g)(AI.featureFlags.settings.canUseShaderPacks)
-      }
-      async loadActive() {
-        const II = await this.load();
-        return "active" !== II.status ? null : void 0 === II.pack.builtIn ? II.pack : null
-      }
-      async loadActivePreset() {
-        const II = await this.load();
-        return "active" === II.status ? II.pack : null
-      }
-      loadAhead() {
-        return this.loadOnce()
-      }
-      load() {
-        return !this.taken && (0, aI.b)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((II => "active" === II.status && (0, GI.shaderPackPresetTestDroppedHere)(II.pack) ? TI : II))
-      }
-      hasNone() {
-        var II;
-        return "none" === (null === (II = this.resolved) || void 0 === II ? void 0 : II.status)
-      }
-      presetLabel(II) {
-        var LI, eI;
-        return II && "active" === (null === (LI = this.resolved) || void 0 === LI ? void 0 : LI.status) ? null !== (eI = this.resolved.pack.preset) && void 0 !== eI ? eI : "custom" : "none"
-      }
-      block(II) {
-        this.resolved = {
-          status: "blocked",
-          messageKey: II,
-          variants: null
-        }, this.pagePack = Promise.resolve(this.resolved)
-      }
-      loadOnce() {
-        if (null === this.pagePack) {
-          const II = this.read().catch((II => (console.error("Failed to load the shader pack", II), TI))).then((LI => (this.pagePack === II && (this.resolved = LI), LI)));
-          this.pagePack = II
-        }
-        return this.pagePack
-      }
-      compiler() {
-        return this.compiling ??= Promise.all([eI.e(104), eI.e(197), eI.e(198), eI.e(205)]).then((() => eI(54610))).then((II => (II.prefetchCompiler(), II))), this.compiling
-      }
-      async readStored() {
-        const II = await vI();
-        if (!II) return II;
-        const LI = null !== (0, XI.q)(II);
-        void 0 === II.preset || LI || eI.e(337).then((() => eI(43830))).catch((() => {}));
-        return (LI ? eI.e(206).then((() => eI(10144))).then((II => {
-          let {
-            reconcileStoredShaderPackHint: LI
-          } = II;
-          return () => LI(null)
-        })) : this.compiler().then((II => II.reconcileHint))).then((async II => (await this.pagePack, II()))).catch((II => {
-          console.error("Failed to correct the shader pack hint", II)
-        })), II
-      }
-      async read() {
-        const II = await this.preload();
-        if (!II) return (0, uI.shaderPackPresetV2LowHere)() ? yI : null !== null ? null : TI;
-        const LI = (0, XI.q)(II);
-        if (null === LI) return (await this.compiler()).compilePagePack(II);
-        if (!await (0, XI.r)(II)) return TI;
-        const {
-          name: eI
-        } = II.manifest;
-        return {
-          status: "active",
-          pack: {
-            name: eI,
-            builtIn: LI,
-            ...II.preset && {
-              preset: II.preset,
-              presetCopy: II
-            }
-          }
-        }
+      const FV = await LV(VV, GV);
+      return "failed" === FV.kind ? FV : await (0, dV.saveShaderPack)(FV.stored, GV) ? ((0, yV.f)(), (0, IV.noteShaderPackPresetV2Changed)(), FV) : {
+        kind: "failed",
+        reason: "save"
       }
     }
-    async function vI() {
-      if (!(0, KI.k)(AI.featureFlags.settings.canUseShaderPacks)) return null;
-      try {
-        const II = await (0, fI.g)(!0);
-        return II || (0, SI.h)("none"), await (0, uI.startShaderPackPresetV2)(II), II
-      } catch (II) {
-        return console.error("Failed to read the stored shader pack", II), (0, SI.h)(null), null
-      }
-    }
-    const cI = new HI;
-
-    function JI(II, LI) {}
-
-    function BI() {
-      return null
-    }
-  },
-  10150: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => XI,
-      g: () => aI
-    });
-    var AI = eI(42);
-    const XI = "shaderPack";
-    async function aI() {
-      var II;
-      let LI = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (II = await AI.d.getItem(XI, LI)) && void 0 !== II ? II : null
-    }
-  },
-  10120: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => KI,
-      shaderPackTextures: () => SI
-    });
-    var AI = eI(7931);
-    let XI = null,
-      aI = null;
-
-    function KI() {
-      return aI ??= Promise.all([eI.e(100), eI.e(175)]).then((() => eI(43825))).then((II => {
+    async function LV(VV, GV) {
+      const FV = await async function(VV) {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: LI,
-          textureNameToIndex: eI,
-          textureAnimationData: aI
-        } = II;
-        return XI ??= (0, AI.h)(eI, aI, LI), XI
-      })), aI
-    }
-
-    function SI() {
-      if (null === XI) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return XI
-    }
-  },
-  7931: (II, LI, eI) => {
-    eI.d(LI, {
-      d: () => SI,
-      f: () => KI,
-      g: () => AI,
-      h: () => cI,
-      i: () => yI,
-      k: () => XI,
-      l: () => aI,
-      m: () => GI,
-      p: () => uI,
-      r: () => TI
-    });
-    const AI = 5;
-
-    function XI(II) {
-      return II === AI
-    }
-
-    function aI(II) {
-      return [...II.features]
-    }
-    const KI = 262144,
-      SI = 256,
-      fI = 256;
-
-    function GI(II) {
-      if ("object" !== typeof II || null === II || Array.isArray(II)) return "The pack has no files.";
-      const LI = [];
-      for (const [eI, AI] of Object.entries(II)) {
-        if ("string" !== typeof AI) return `${eI} isn't text.`;
-        LI.push({
-          path: eI,
-          source: AI
+          packId: GV,
+          sourceHash: FV
+        } = VV;
+        try {
+          const VV = await fetch(`${lV.clientSideServerUrls.s3Url}/${(0,kV.U)(GV,FV)}`, {
+            headers: {
+              Accept: "application/json"
+            }
+          });
+          if (!VV.ok) return console.error(`Failed to download shader pack ${GV} (${VV.status})`), null;
+          const iV = await VV.json();
+          return "object" !== typeof iV || null === iV ? (console.error(`Shader pack ${GV}'s source isn't an object`), null) : iV
+        } catch (iV) {
+          return console.error(`Failed to download shader pack ${GV}`, iV), null
+        }
+      }(VV);
+      if (null === FV) return {
+        kind: "failed",
+        reason: "download"
+      };
+      const {
+        apiVersion: fV,
+        keepCircleShadows: yV
+      } = FV;
+      if (!(0, KV.h)(fV)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const IV = (0, iV.u)(FV.files);
+      if ("string" === typeof IV) return console.error(`A listed shader pack breaks the pack rules: ${IV}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const MV = await (0, XV.h)(GV, IV);
+      if (!1 === (null === MV || void 0 === MV ? void 0 : MV.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const LV = {
+        manifest: (0, kV.r)(VV, {
+          apiVersion: fV,
+          keepCircleShadows: yV
+        }),
+        files: IV
+      };
+      return {
+        kind: "loaded",
+        stored: (0, dV.toStoredShaderPack)(LV, MV, {
+          packId: VV.packId,
+          sourceHash: VV.sourceHash
         })
       }
-      return LI.sort(((II, LI) => yI(II.path, LI.path))),
-        function(II) {
-          if (0 === II.length) return "The pack has no .wgsl files.";
-          if (II.length > SI) return `The pack has more than ${SI} .wgsl files.`;
-          const LI = new Set;
-          for (const {
-              path: eI
-            }
-            of II) {
-            const II = HI(eI);
-            if (null !== II) return II;
-            if (LI.has(eI)) return `The pack has two files at ${eI}.`;
-            LI.add(eI)
-          }
-          return TI(II) > KI ? `The pack's .wgsl files are over ${KI/1024} KB in total.` : null
-        }(LI) ?? LI
     }
+  },
+  10393: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV,
+      shaderPackTextures: () => KV
+    });
+    var kV = FV(8124);
+    let iV = null,
+      lV = null;
 
-    function uI(II) {
-      const LI = {};
-      for (const eI of II) LI[eI.path] = eI.source;
-      return LI
-    }
-
-    function yI(II, LI) {
-      return II < LI ? -1 : II > LI ? 1 : 0
-    }
-
-    function TI(II) {
-      const LI = new TextEncoder;
-      let eI = 0;
-      for (const {
-          source: AI
-        }
-        of II) eI += LI.encode(AI).byteLength;
-      return eI
-    }
-
-    function HI(II) {
-      if (!II.toLowerCase().endsWith(".wgsl")) return `${II} isn't a .wgsl file.`;
-      if (II.length > fI) return `A file path is over ${fI} characters.`;
-      if (II.includes("\\") || /[\u0000-\u001f]/.test(II)) return `${II} isn't a valid file path.`;
-      return II.split("/").some((II => "" === II || "." === II || ".." === II)) ? `${II} isn't a valid file path.` : null
-    }
-    const vI = /^(.*)\[rot\[([1-4])$/;
-
-    function cI(II, LI) {
-      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const AI = new Map;
-      LI.forEach(((II, LI) => {
+    function fV() {
+      return lV ??= Promise.all([FV.e(100), FV.e(176)]).then((() => FV(43867))).then((VV => {
         let {
-          numAnimStates: eI,
-          animStartIdx: XI
-        } = II;
-        for (let aI = 1; aI < eI; aI++) AI.set(XI + aI - 1, LI)
-      }));
-      const XI = Object.entries(II),
-        aI = new Map;
-      for (const [cI, JI] of XI) {
-        const II = vI.exec(cI);
-        "1" === II?.[2] && aI.set(II[1], JI + 1)
+          FORMER_BLOCK_IMAGE_NAMES: GV,
+          textureNameToIndex: FV,
+          textureAnimationData: lV
+        } = VV;
+        return iV ??= (0, kV.o)(FV, lV, GV), iV
+      })), lV
+    }
+
+    function KV() {
+      if (null === iV) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return iV
+    }
+  },
+  10405: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => dV,
+      e: () => LV,
+      h: () => XV
+    });
+    var kV = FV(5868),
+      iV = FV(10409),
+      lV = FV(10411),
+      fV = FV(10393),
+      KV = FV(817);
+    const yV = 100,
+      IV = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+
+    function dV(VV) {
+      var GV;
+      const FV = null !== (GV = VV.warnings) && void 0 !== GV ? GV : [],
+        kV = VV.errors.length > 0 && 0 === VV.moreErrors && VV.errors.every((VV => null !== VV.file && IV.some((GV => VV.message.includes(GV))) && FV.some((GV => GV.file === VV.file && GV.line === VV.line))));
+      return kV ? {
+        forWarnings: kV,
+        errors: FV,
+        warnings: []
+      } : {
+        forWarnings: kV,
+        errors: VV.errors,
+        warnings: FV
       }
-      const KI = II => {
-          const LI = vI.exec(II);
-          return LI && aI.has(LI[1]) ? {
-            root: LI[1],
-            rotation: Number(LI[2]) - 1
+    }
+
+    function XV(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, KV.F)();
+      return MV(VV, VV.eW(GV, (0, fV.shaderPackTextures)()), FV, kV)
+    }
+    async function MV(VV, GV, FV, iV) {
+      if (GV.errors.length > 0) return jV(VV, GV.errors, GV);
+      const lV = await
+      function(VV) {
+        return (0, KV.b)(VV, "validate the shader pack")
+      }(iV);
+      if (!lV) return null;
+      if (void 0 !== FV && (0, kV.w)(FV)) return jV(VV, [], GV);
+      const fV = await async function(VV) {
+        try {
+          return await VV.requestDevice()
+        } catch (GV) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", GV), null
+        }
+      }(lV);
+      if (!fV) return null;
+      let yV = !1;
+      fV.lost.then((() => {
+        yV = !0
+      }));
+      try {
+        const FV = await Promise.all(GV.validationModules.map((GV => async function(VV, GV, FV) {
+          GV.pushErrorScope("validation");
+          const kV = GV.createShaderModule({
+              code: FV.code
+            }),
+            iV = GV.popErrorScope(),
+            {
+              messages: lV
+            } = await kV.getCompilationInfo(),
+            fV = lV.filter((VV => "error" === VV.type)).map((GV => VV.mapValidationMessage(FV, GV))),
+            KV = await iV;
+          KV && 0 === fV.length && fV.push({
+            file: null,
+            line: 0,
+            message: KV.message,
+            variants: [FV.key]
+          });
+          return fV
+        }(VV, fV, GV))));
+        return yV ? null : jV(VV, VV.wW(FV.flat()), GV)
+      } catch (IV) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", IV), null
+      } finally {
+        fV.destroy()
+      }
+    }
+    async function LV(VV, GV) {
+      var FV, kV;
+      let yV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => GV.eW((0, lV.storedShaderPackFiles)(VV), (0, fV.shaderPackTextures)());
+      if (!(0, lV.shaderPackNeedsCheck)(VV, GV) || (0, lV.isOtherApiVersion)(VV) || null !== (FV = VV.validation) && void 0 !== FV && FV.failedInGame) return VV;
+      const IV = await MV(GV, yV(), (0, iV.shippedPresetOf)(VV), (0, KV.F)());
+      if (!IV) return VV;
+      const dV = !1 === (null === (kV = VV.validation) || void 0 === kV ? void 0 : kV.ok) && !VV.validation.fromRecheck,
+        XV = {
+          ...VV,
+          validation: dV ? IV : {
+            ...IV,
+            fromRecheck: !0
+          }
+        };
+      return await (0, lV.replaceShaderPack)(VV, XV, GV) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), XV
+    }
+
+    function jV(VV, GV, FV) {
+      return {
+        headerVersion: (0, lV.pageShaderPackValidationVersion)(VV),
+        ok: 0 === GV.length,
+        errors: GV.slice(0, yV),
+        moreErrors: Math.max(0, GV.length - yV),
+        offInStrict: FV.offInStrict,
+        warnings: FV.warnings
+      }
+    }
+  },
+  8124: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      h: () => fV,
+      l: () => kV,
+      o: () => RV,
+      p: () => XV,
+      q: () => iV,
+      t: () => lV,
+      u: () => IV,
+      v: () => dV,
+      y: () => MV
+    });
+    const kV = 5;
+
+    function iV(VV) {
+      return VV === kV
+    }
+
+    function lV(VV) {
+      return [...VV.features]
+    }
+    const fV = 262144,
+      KV = 256,
+      yV = 256;
+
+    function IV(VV) {
+      if ("object" !== typeof VV || null === VV || Array.isArray(VV)) return "The pack has no files.";
+      const GV = [];
+      for (const [FV, kV] of Object.entries(VV)) {
+        if ("string" !== typeof kV) return `${FV} isn't text.`;
+        GV.push({
+          path: FV,
+          source: kV
+        })
+      }
+      return GV.sort(((VV, GV) => XV(VV.path, GV.path))),
+        function(VV) {
+          if (0 === VV.length) return "The pack has no .wgsl files.";
+          if (VV.length > KV) return `The pack has more than ${KV} .wgsl files.`;
+          const GV = new Set;
+          for (const {
+              path: FV
+            }
+            of VV) {
+            const VV = LV(FV);
+            if (null !== VV) return VV;
+            if (GV.has(FV)) return `The pack has two files at ${FV}.`;
+            GV.add(FV)
+          }
+          return MV(VV) > fV ? `The pack's .wgsl files are over ${fV/1024} KB in total.` : null
+        }(GV) ?? GV
+    }
+
+    function dV(VV) {
+      const GV = {};
+      for (const FV of VV) GV[FV.path] = FV.source;
+      return GV
+    }
+
+    function XV(VV, GV) {
+      return VV < GV ? -1 : VV > GV ? 1 : 0
+    }
+
+    function MV(VV) {
+      const GV = new TextEncoder;
+      let FV = 0;
+      for (const {
+          source: kV
+        }
+        of VV) FV += GV.encode(kV).byteLength;
+      return FV
+    }
+
+    function LV(VV) {
+      if (!VV.toLowerCase().endsWith(".wgsl")) return `${VV} isn't a .wgsl file.`;
+      if (VV.length > yV) return `A file path is over ${yV} characters.`;
+      if (VV.includes("\\") || /[\u0000-\u001f]/.test(VV)) return `${VV} isn't a valid file path.`;
+      return VV.split("/").some((VV => "" === VV || "." === VV || ".." === VV)) ? `${VV} isn't a valid file path.` : null
+    }
+    const jV = /^(.*)\[rot\[([1-4])$/;
+
+    function RV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const kV = new Map;
+      GV.forEach(((VV, GV) => {
+        let {
+          numAnimStates: FV,
+          animStartIdx: iV
+        } = VV;
+        for (let lV = 1; lV < FV; lV++) kV.set(iV + lV - 1, GV)
+      }));
+      const iV = Object.entries(VV),
+        lV = new Map;
+      for (const [RV, eV] of iV) {
+        const VV = jV.exec(RV);
+        "1" === VV?.[2] && lV.set(VV[1], eV + 1)
+      }
+      const fV = VV => {
+          const GV = jV.exec(VV);
+          return GV && lV.has(GV[1]) ? {
+            root: GV[1],
+            rotation: Number(GV[2]) - 1
           } : null
         },
-        SI = new Set(XI.map((II => {
-          let [LI] = II;
-          return KI(LI)?.root ?? LI
+        KV = new Set(iV.map((VV => {
+          let [GV] = VV;
+          return fV(GV)?.root ?? GV
         }))),
-        fI = (II, eI) => {
-          const AI = II.replace(/_?0$/, "");
-          return (LI[eI]?.numAnimStates ?? 0) > 1 && !SI.has(AI) ? AI : II
+        yV = (VV, FV) => {
+          const kV = VV.replace(/_?0$/, "");
+          return (GV[FV]?.numAnimStates ?? 0) > 1 && !KV.has(kV) ? kV : VV
         },
-        GI = new Map;
-      for (const [vI, cI] of XI) GI.set(cI, fI(KI(vI)?.root ?? vI, cI));
-      const uI = XI.reduce(((II, LI) => {
-          let [, eI] = LI;
-          return Math.max(II, eI + 1)
+        IV = new Map;
+      for (const [jV, RV] of iV) IV.set(RV, yV(fV(jV)?.root ?? jV, RV));
+      const dV = iV.reduce(((VV, GV) => {
+          let [, FV] = GV;
+          return Math.max(VV, FV + 1)
         }), 0),
-        yI = Array.from({
-          length: uI
-        }, ((II, LI) => ({
-          id: LI + 1,
+        XV = Array.from({
+          length: dV
+        }, ((VV, GV) => ({
+          id: GV + 1,
           rotation: 0
         }))),
-        TI = new Map,
-        HI = new Map;
-      for (const [vI, cI] of XI) {
-        const II = KI(vI),
-          LI = AI.get(cI);
-        if (void 0 !== LI) {
-          const eI = GI.get(LI);
-          HI.set(vI, {
-            name: vI,
-            texture: eI,
+        MV = new Map,
+        LV = new Map;
+      for (const [jV, RV] of iV) {
+        const VV = fV(jV),
+          GV = kV.get(RV);
+        if (void 0 !== GV) {
+          const FV = IV.get(GV);
+          LV.set(jV, {
+            name: jV,
+            texture: FV,
             kind: "frame"
-          }), II && !HI.has(II.root) && HI.set(II.root, {
-            name: II.root,
-            texture: eI,
+          }), VV && !LV.has(VV.root) && LV.set(VV.root, {
+            name: VV.root,
+            texture: FV,
             kind: "frame"
           });
           continue
         }
-        const eI = GI.get(cI),
-          XI = II?.root ?? vI;
-        if (eI !== XI && HI.set(XI, {
-            name: XI,
-            texture: eI,
+        const FV = IV.get(RV),
+          iV = VV?.root ?? jV;
+        if (FV !== iV && LV.set(iV, {
+            name: iV,
+            texture: FV,
             kind: "frame"
-          }), II) {
-          const LI = aI.get(II.root);
-          yI[cI] = {
-            id: LI,
-            rotation: II.rotation
-          }, TI.set(eI, LI), HI.set(vI, {
-            name: vI,
-            texture: eI,
+          }), VV) {
+          const GV = lV.get(VV.root);
+          XV[RV] = {
+            id: GV,
+            rotation: VV.rotation
+          }, MV.set(FV, GV), LV.set(jV, {
+            name: jV,
+            texture: FV,
             kind: "rotation"
           })
-        } else TI.set(eI, cI + 1)
+        } else MV.set(FV, RV + 1)
       }
-      for (const vI of TI.keys()) HI.delete(vI);
-      for (const [vI, cI] of eI) {
-        const II = TI.get(cI);
-        void 0 === II || TI.has(vI) || (TI.set(vI, II), HI.delete(vI))
+      for (const jV of MV.keys()) LV.delete(jV);
+      for (const [jV, RV] of FV) {
+        const VV = MV.get(RV);
+        void 0 === VV || MV.has(jV) || (MV.set(jV, VV), LV.delete(jV))
       }
       return {
-        named: [...TI].sort(((II, LI) => {
-          let [eI] = II, [AI] = LI;
-          return eI < AI ? -1 : eI > AI ? 1 : 0
-        })).map((II => {
-          let [LI, eI] = II;
+        named: [...MV].sort(((VV, GV) => {
+          let [FV] = VV, [kV] = GV;
+          return FV < kV ? -1 : FV > kV ? 1 : 0
+        })).map((VV => {
+          let [GV, FV] = VV;
           return {
-            name: LI,
-            id: eI
+            name: GV,
+            id: FV
           }
         })),
-        aliases: [...HI.values()],
-        layers: yI
+        aliases: [...LV.values()],
+        layers: XV
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,86 +1,86 @@
 export const id = 89;
 export const ids = [88, 89];
 export const modules = {
-  44035: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Qk,
-      c: () => hk
+  44008: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => kV,
+      h: () => iV
     });
-    const Qk = "The world isn't loaded, so no blocks can be seen.",
-      hk = "The world isn't loaded, so nothing in it can be seen."
+    const kV = "The world isn't loaded, so no blocks can be seen.",
+      iV = "The world isn't loaded, so nothing in it can be seen."
   },
-  42713: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => jk,
-      g: () => xk,
-      h: () => Mk,
-      l: () => Zk,
-      m: () => dk,
-      p: () => Jk
+  42684: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => XV,
+      c: () => fV,
+      e: () => MV,
+      i: () => dV,
+      l: () => IV,
+      m: () => yV
     });
-    var Qk = Gk(68),
-      hk = Gk(932);
-    const ck = {
-      frame: kk => {
-        const mk = requestAnimationFrame((() => {
-          kk()
+    var kV = FV(76),
+      iV = FV(971);
+    const lV = {
+      frame: VV => {
+        const GV = requestAnimationFrame((() => {
+          VV()
         }));
         return () => {
-          cancelAnimationFrame(mk)
+          cancelAnimationFrame(GV)
         }
       },
-      afterFrame: kk => {
-        const mk = setTimeout(kk, 0);
+      afterFrame: VV => {
+        const GV = setTimeout(VV, 0);
         return () => {
-          clearTimeout(mk)
+          clearTimeout(GV)
         }
       },
       hidden: () => "hidden" === document.visibilityState
     };
-    class xk {
+    class fV {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : hk.h,
-          mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ck,
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.idle = kk, this.page = mk, this.onHiddenMount = Gk, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1, this.allMounted = [], this.finishing = !1
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : iV.d,
+          GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lV,
+          FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.idle = VV, this.page = GV, this.onHiddenMount = FV, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1, this.allMounted = [], this.finishing = !1
       }
-      request(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.shown ? (kk(), () => {}) : (mk ? this.waiting.unshift(kk) : this.waiting.push(kk), this.schedule(), () => {
-          const mk = this.waiting.indexOf(kk);
-          mk >= 0 && (this.waiting.splice(mk, 1), this.settle())
+      request(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.shown ? (VV(), () => {}) : (GV ? this.waiting.unshift(VV) : this.waiting.push(VV), this.schedule(), () => {
+          const GV = this.waiting.indexOf(VV);
+          GV >= 0 && (this.waiting.splice(GV, 1), this.settle())
         })
       }
       show() {
         this.shown = !0, this.allMounted.length = 0, this.mountWhile((() => !0))
       }
-      finish(kk) {
+      finish(VV) {
         this.finishing = !0, this.allMounted.length = 0;
-        const mk = () => {
-          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? kk() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(mk))
+        const GV = () => {
+          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? VV() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(GV))
         };
-        this.shown || 0 === this.waiting.length || this.page.hidden() ? mk() : this.page.afterFrame(mk)
+        this.shown || 0 === this.waiting.length || this.page.hidden() ? GV() : this.page.afterFrame(GV)
       }
-      whenAllMounted(kk) {
-        return this.shown || this.finishing ? () => {} : 0 === this.waiting.length ? (kk(), () => {}) : (this.allMounted.push(kk), () => {
-          const mk = this.allMounted.indexOf(kk);
-          mk >= 0 && this.allMounted.splice(mk, 1)
+      whenAllMounted(VV) {
+        return this.shown || this.finishing ? () => {} : 0 === this.waiting.length ? (VV(), () => {}) : (this.allMounted.push(VV), () => {
+          const GV = this.allMounted.indexOf(VV);
+          GV >= 0 && this.allMounted.splice(GV, 1)
         })
       }
       hurry() {
         1 !== this.starvedFramesToMount && (this.starvedFramesToMount = 1, this.schedule())
       }
       mountForTask() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
-        const mk = performance.now();
-        for (; this.waiting.length > 0 && kk() && (this.mountNext(), !(performance.now() - mk >= 30)););
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
+        const GV = performance.now();
+        for (; this.waiting.length > 0 && VV() && (this.mountNext(), !(performance.now() - GV >= 30)););
       }
-      mountWhile(kk) {
-        for (; this.waiting.length > 0 && kk();) this.mountNext()
+      mountWhile(VV) {
+        for (; this.waiting.length > 0 && VV();) this.mountNext()
       }
       schedule() {
-        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((kk => {
-          this.cancelIdle = null, this.mountForTask((() => kk.timeRemaining() >= 8)), this.schedule()
+        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((VV => {
+          this.cancelIdle = null, this.mountForTask((() => VV.timeRemaining() >= 8)), this.schedule()
         })), this.cancelFrame ??= this.page.frame((() => {
           this.cancelFrame = null, this.starvedFrames++, this.starvedFrames >= this.starvedFramesToMount && (this.cancelAfterFrame ??= this.page.afterFrame((() => {
             this.cancelAfterFrame = null, this.mountForTask(), this.schedule()
@@ -89,131 +89,131 @@ export const modules = {
       }
       mountNext() {
         this.starvedFrames = 0;
-        const kk = this.waiting.shift(),
-          mk = !this.shown,
-          Gk = performance.now();
+        const VV = this.waiting.shift(),
+          GV = !this.shown,
+          FV = performance.now();
         try {
-          kk()
+          VV()
         } finally {
-          mk && this.onHiddenMount(performance.now() - Gk), this.settle()
+          GV && this.onHiddenMount(performance.now() - FV), this.settle()
         }
       }
       settle() {
         if (0 === this.waiting.length) {
           this.stop();
-          for (const kk of this.allMounted.splice(0)) kk()
+          for (const VV of this.allMounted.splice(0)) VV()
         }
       }
       stop() {
-        var kk, mk, Gk;
-        null === (kk = this.cancelIdle) || void 0 === kk || kk.call(this), this.cancelIdle = null, null === (mk = this.cancelFrame) || void 0 === mk || mk.call(this), this.cancelFrame = null, null === (Gk = this.cancelAfterFrame) || void 0 === Gk || Gk.call(this), this.cancelAfterFrame = null
+        var VV, GV, FV;
+        null === (VV = this.cancelIdle) || void 0 === VV || VV.call(this), this.cancelIdle = null, null === (GV = this.cancelFrame) || void 0 === GV || GV.call(this), this.cancelFrame = null, null === (FV = this.cancelAfterFrame) || void 0 === FV || FV.call(this), this.cancelAfterFrame = null
       }
     }
-    let Hk = null;
+    let KV = null;
 
-    function Jk(kk) {
-      return Hk = kk, () => {
-        Hk === kk && (Hk = null)
+    function yV(VV) {
+      return KV = VV, () => {
+        KV === VV && (KV = null)
       }
     }
 
-    function dk() {
-      var kk;
-      null === (kk = Hk) || void 0 === kk || kk.hurry()
+    function IV() {
+      var VV;
+      null === (VV = KV) || void 0 === VV || VV.hurry()
     }
 
-    function Zk(kk) {
-      null !== Hk ? Hk.finish(kk) : kk()
+    function dV(VV) {
+      null !== KV ? KV.finish(VV) : VV()
     }
-    const jk = (0, Qk.createContext)(null);
+    const XV = (0, kV.createContext)(null);
 
-    function Mk(kk) {
+    function MV(VV) {
       let {
-        children: mk,
-        first: Gk = !1
-      } = kk;
-      const hk = (0, Qk.useContext)(jk),
-        [ck, xk] = (0, Qk.useState)(null === hk);
-      return (0, Qk.useEffect)((() => {
-        if (!ck && null !== hk) return hk.request((() => {
-          xk(!0)
-        }), Gk)
-      }), [Gk, ck, hk]), ck ? (0, Qk.createElement)(Qk.Fragment, null, mk) : null
+        children: GV,
+        first: FV = !1
+      } = VV;
+      const iV = (0, kV.useContext)(XV),
+        [lV, fV] = (0, kV.useState)(null === iV);
+      return (0, kV.useEffect)((() => {
+        if (!lV && null !== iV) return iV.request((() => {
+          fV(!0)
+        }), FV)
+      }), [FV, lV, iV]), lV ? (0, kV.createElement)(kV.Fragment, null, GV) : null
     }
   },
-  39012: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => jk,
-      f: () => Mk,
-      g: () => Zk,
-      i: () => ek
+  39146: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => XV,
+      e: () => MV,
+      f: () => dV,
+      h: () => jV
     });
-    var Qk = Gk(68),
-      hk = Gk(5656),
-      ck = Gk(19),
-      xk = Gk(2579),
-      Hk = Gk(1707),
-      Jk = Gk(1754),
-      dk = Gk(1905);
+    var kV = FV(76),
+      iV = FV(5661),
+      lV = FV(21),
+      fV = FV(2645),
+      KV = FV(1832),
+      yV = FV(1858),
+      IV = FV(1966);
 
-    function Zk() {
-      const [kk, mk] = (0, Qk.useState)(Hk.E);
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          mk((0, Hk.E)())
+    function dV() {
+      const [VV, GV] = (0, kV.useState)(KV.C);
+      return (0, kV.useEffect)((() => {
+        const VV = () => {
+          GV((0, KV.C)())
         };
-        return kk(), (0, Jk.i)(kk)
-      }), []), kk
+        return VV(), (0, yV.e)(VV)
+      }), []), VV
     }
 
-    function jk() {
-      return null === (0, Hk.E)() && ck.b.get("clientEscMenuOptions").showChat
+    function XV() {
+      return null === (0, KV.C)() && lV.e.get("clientEscMenuOptions").showChat
     }
 
-    function Mk() {
-      return (0, ck.o)(["clientEscMenuOptions"]), Zk(), jk()
+    function MV() {
+      return (0, lV.l)(["clientEscMenuOptions"]), dV(), XV()
     }
 
-    function nk(kk) {
-      xk.gameBridge.send("setServerCookie", {
-        key: hk.c,
-        value: String(kk)
+    function LV(VV) {
+      fV.gameBridge.send("setServerCookie", {
+        key: iV.d,
+        value: String(VV)
       })
     }
 
-    function ek() {
-      const kk = !Mk();
-      (0, Qk.useEffect)((() => {
-        nk(kk)
-      }), [kk]), (0, dk.h)("gameConnectionResumed", (() => {
-        nk(kk)
+    function jV() {
+      const VV = !MV();
+      (0, kV.useEffect)((() => {
+        LV(VV)
+      }), [VV]), (0, IV.d)("gameConnectionResumed", (() => {
+        LV(VV)
       }))
     }
   },
-  7564: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Zk
+  7652: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => dV
     });
-    var Qk = Gk(19),
-      hk = Gk(27),
-      ck = Gk(1542),
-      xk = Gk(1612);
-    const Hk = 3e4,
-      Jk = 1e3;
+    var kV = FV(21),
+      iV = FV(27),
+      lV = FV(1690),
+      fV = FV(1754);
+    const KV = 3e4,
+      yV = 1e3;
 
-    function dk() {
-      return "visible" === document.visibilityState && "inGame" === Qk.b.get("gameState") && (0, ck.F)()
+    function IV() {
+      return "visible" === document.visibilityState && "inGame" === kV.e.get("gameState") && (0, lV.z)()
     }
 
-    function Zk(kk, mk) {
-      (0, xk.v)() || function(kk, mk, Gk) {
-        let Qk = 0;
-        const hk = setInterval((() => {
-          mk() && (Qk += Jk, Qk >= kk && (clearInterval(hk), Gk()))
-        }), Jk)
-      }(Hk, dk, (() => {
-        mk().then((() => {
-          kk(`saved for the player after ${Hk/1e3} s of play`), (0, xk.K)(), hk.l.Ij("chat", {
+    function dV(VV, GV) {
+      (0, fV.s)() || function(VV, GV, FV) {
+        let kV = 0;
+        const iV = setInterval((() => {
+          GV() && (kV += yV, kV >= VV && (clearInterval(iV), FV()))
+        }), yV)
+      }(KV, IV, (() => {
+        GV().then((() => {
+          VV(`saved for the player after ${KV/1e3} s of play`), (0, fV.C)(), iV.i.wX("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -225,89 +225,89 @@ export const modules = {
       }))
     }
   },
-  12923: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return 0 === kk.length ? 0 : kk[Math.min(kk.length - 1, Math.floor(mk * kk.length))]
+  12951: (VV, GV, FV) => {
+    function kV(VV, GV) {
+      return 0 === VV.length ? 0 : VV[Math.min(VV.length - 1, Math.floor(GV * VV.length))]
     }
 
-    function hk(kk) {
-      return kk.toFixed(1)
+    function iV(VV) {
+      return VV.toFixed(1)
     }
-    Gk.d(mk, {
-      c: () => hk,
-      d: () => Qk
+    FV.d(GV, {
+      b: () => iV,
+      d: () => kV
     })
   },
-  38971: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  39098: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
     });
-    const Qk = new Set(["chunkBorders"])
+    const kV = new Set(["chunkBorders"])
   },
-  42455: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      d: () => Qk
+  42451: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      g: () => kV
     });
-    const Qk = 3,
-      hk = {
+    const kV = 3,
+      iV = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  39223: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      d: () => dk
+  39353: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV,
+      c: () => IV
     });
-    var Qk = Gk(2024),
-      hk = Gk(4504);
+    var kV = FV(2099),
+      iV = FV(4554);
 
-    function ck(kk) {
-      var mk;
+    function lV(VV) {
+      var GV;
       return {
-        ...hk.e.store,
-        yaw: hk.e.store.yaw + (null !== (mk = Qk.c[kk].previewYaw) && void 0 !== mk ? mk : 0)
+        ...iV.e.store,
+        yaw: iV.e.store.yaw + (null !== (GV = kV.b[VV].previewYaw) && void 0 !== GV ? GV : 0)
       }
     }
 
-    function xk(kk, mk) {
-      kk instanceof Promise ? kk.then(mk).catch((kk => {
-        console.error("Couldn't open the preview", kk)
-      })) : mk(kk)
+    function fV(VV, GV) {
+      VV instanceof Promise ? VV.then(GV).catch((VV => {
+        console.error("Couldn't open the preview", VV)
+      })) : GV(VV)
     }
-    class Hk {
-      constructor(kk) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, xk(kk, (kk => {
-          this.closed ? kk.close() : (this.opened = kk, null !== this.size && kk.resize(this.size.width, this.size.height), null !== this.view && kk.show(this.view))
+    class KV {
+      constructor(VV) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, fV(VV, (VV => {
+          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(this.size.width, this.size.height), null !== this.view && VV.show(this.view))
         }))
       }
-      show(kk) {
-        var mk;
-        this.view = kk, null === (mk = this.opened) || void 0 === mk || mk.show(kk)
+      show(VV) {
+        var GV;
+        this.view = VV, null === (GV = this.opened) || void 0 === GV || GV.show(VV)
       }
-      resize(kk, mk) {
-        var Gk;
+      resize(VV, GV) {
+        var FV;
         this.size = {
-          width: kk,
-          height: mk
-        }, null === (Gk = this.opened) || void 0 === Gk || Gk.resize(kk, mk)
+          width: VV,
+          height: GV
+        }, null === (FV = this.opened) || void 0 === FV || FV.resize(VV, GV)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var VV;
+        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
       }
     }
-    class Jk {
-      constructor(kk) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(kk).then((kk => kk.ready)), xk(kk, (kk => {
-          if (this.closed) kk.close();
+    class yV {
+      constructor(VV) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(VV).then((VV => VV.ready)), fV(VV, (VV => {
+          if (this.closed) VV.close();
           else {
-            this.opened = kk, null !== this.size && kk.resize(...this.size);
-            for (const [mk, Gk] of this.cosmetics) kk.setCosmetic(mk, Gk);
-            null !== this.armour && kk.setArmour(this.armour), this.still && kk.setStill(!0), this.sceneShown && kk.showScene(!0), this.parked && kk.setParked(!0)
+            this.opened = VV, null !== this.size && VV.resize(...this.size);
+            for (const [GV, FV] of this.cosmetics) VV.setCosmetic(GV, FV);
+            null !== this.armour && VV.setArmour(this.armour), this.still && VV.setStill(!0), this.sceneShown && VV.showScene(!0), this.parked && VV.setParked(!0)
           }
         }))
       }
@@ -315,85 +315,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var kk, mk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk ? void 0 : mk.isReady()) && void 0 !== kk && kk
+        var VV, GV;
+        return null !== (VV = null === (GV = this.opened) || void 0 === GV ? void 0 : GV.isReady()) && void 0 !== VV && VV
       }
-      setCosmetic(kk, mk) {
-        var Gk;
-        this.cosmetics.set(kk, mk), null === (Gk = this.opened) || void 0 === Gk || Gk.setCosmetic(kk, mk)
+      setCosmetic(VV, GV) {
+        var FV;
+        this.cosmetics.set(VV, GV), null === (FV = this.opened) || void 0 === FV || FV.setCosmetic(VV, GV)
       }
-      setNametag(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setNametag(kk)
+      setNametag(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.setNametag(VV)
       }
-      playEmote(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.playEmote(kk)
+      playEmote(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.playEmote(VV)
       }
-      setArmour(kk) {
-        var mk;
-        this.armour = kk, null === (mk = this.opened) || void 0 === mk || mk.setArmour(kk)
+      setArmour(VV) {
+        var GV;
+        this.armour = VV, null === (GV = this.opened) || void 0 === GV || GV.setArmour(VV)
       }
-      showScene(kk) {
-        var mk;
-        this.sceneShown = kk, null === (mk = this.opened) || void 0 === mk || mk.showScene(kk)
+      showScene(VV) {
+        var GV;
+        this.sceneShown = VV, null === (GV = this.opened) || void 0 === GV || GV.showScene(VV)
       }
-      setParked(kk) {
-        var mk;
-        this.parked = kk, null === (mk = this.opened) || void 0 === mk || mk.setParked(kk)
+      setParked(VV) {
+        var GV;
+        this.parked = VV, null === (GV = this.opened) || void 0 === GV || GV.setParked(VV)
       }
-      setStill(kk) {
-        var mk;
-        this.still = kk, null === (mk = this.opened) || void 0 === mk || mk.setStill(kk)
+      setStill(VV) {
+        var GV;
+        this.still = VV, null === (GV = this.opened) || void 0 === GV || GV.setStill(VV)
       }
-      setOrbit(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setOrbit(kk)
+      setOrbit(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.setOrbit(VV)
       }
       resetCamera() {
-        var kk;
-        null === (kk = this.opened) || void 0 === kk || kk.resetCamera()
+        var VV;
+        null === (VV = this.opened) || void 0 === VV || VV.resetCamera()
       }
-      setZoom(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setZoom(kk)
+      setZoom(VV) {
+        var GV;
+        null === (GV = this.opened) || void 0 === GV || GV.setZoom(VV)
       }
-      async untilDrawn(kk) {
-        var mk;
-        await this.ready, await (null === (mk = this.opened) || void 0 === mk ? void 0 : mk.untilDrawn(kk))
+      async untilDrawn(VV) {
+        var GV;
+        await this.ready, await (null === (GV = this.opened) || void 0 === GV ? void 0 : GV.untilDrawn(VV))
       }
       async untilShown() {
-        var kk, mk;
-        await this.ready, await (null === (kk = this.opened) || void 0 === kk || null === (mk = kk.untilShown) || void 0 === mk ? void 0 : mk.call(kk))
+        var VV, GV;
+        await this.ready, await (null === (VV = this.opened) || void 0 === VV || null === (GV = VV.untilShown) || void 0 === GV ? void 0 : GV.call(VV))
       }
       drawWaitState() {
-        var kk, mk, Gk;
+        var VV, GV, FV;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (kk = null === (mk = (Gk = this.opened).drawWaitState) || void 0 === mk ? void 0 : mk.call(Gk)) && void 0 !== kk ? kk : {}
+        } : null !== (VV = null === (GV = (FV = this.opened).drawWaitState) || void 0 === GV ? void 0 : GV.call(FV)) && void 0 !== VV ? VV : {}
       }
       cantDraw() {
-        var kk, mk, Gk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk || null === (Gk = mk.cantDraw) || void 0 === Gk ? void 0 : Gk.call(mk)) && void 0 !== kk && kk
+        var VV, GV, FV;
+        return null !== (VV = null === (GV = this.opened) || void 0 === GV || null === (FV = GV.cantDraw) || void 0 === FV ? void 0 : FV.call(GV)) && void 0 !== VV && VV
       }
       resize() {
-        for (var kk, mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-        this.size = Gk, null === (kk = this.opened) || void 0 === kk || kk.resize(...Gk)
+        for (var VV, GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
+        this.size = FV, null === (VV = this.opened) || void 0 === VV || VV.resize(...FV)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var VV;
+        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
       }
     }
-    const dk = new class {
+    const IV = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(kk) {
-        this.host = kk
+      setHost(VV) {
+        this.host = VV
       }
-      setDefaultHost(kk) {
-        this.makeDefault = kk
+      setDefaultHost(VV) {
+        this.makeDefault = VV
       }
       hostNow() {
         return this.current()
@@ -405,662 +405,662 @@ export const modules = {
         }
         return this.host
       }
-      openMob(kk) {
-        return new Hk(this.current().openMob(kk))
+      openMob(VV) {
+        return new KV(this.current().openMob(VV))
       }
-      openPet(kk) {
-        return new Hk(this.current().openPet(kk))
+      openPet(VV) {
+        return new KV(this.current().openPet(VV))
       }
-      openMobLineup(kk) {
-        return new Hk(this.current().openMobLineup(kk))
+      openMobLineup(VV) {
+        return new KV(this.current().openMobLineup(VV))
       }
       client() {
         return this.current().client
       }
-      openCharacter(kk, mk) {
-        return new Jk(this.current().openCharacter(kk, mk))
+      openCharacter(VV, GV) {
+        return new yV(this.current().openCharacter(VV, GV))
       }
     }
   },
-  44116: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      reportLowDroppedToClassic: () => nk,
-      reportShaderPackCouldntRun: () => jk,
-      reportShaderPackFailedInGame: () => Mk,
-      reportShaderPackSession: () => ek
+  44111: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      reportLowDroppedToClassic: () => LV,
+      reportShaderPackCouldntRun: () => XV,
+      reportShaderPackFailedInGame: () => MV,
+      reportShaderPackSession: () => jV
     });
-    var Qk = Gk(730),
-      hk = Gk(902),
-      ck = Gk(1946),
-      xk = Gk(2349),
-      Hk = Gk(1958),
-      Jk = Gk(42077),
-      dk = Gk(1164),
-      Zk = Gk(42072);
+    var kV = FV(453),
+      iV = FV(940),
+      lV = FV(2008),
+      fV = FV(2461),
+      KV = FV(2019),
+      yV = FV(42107),
+      IV = FV(1257),
+      dV = FV(42096);
 
-    function jk(kk) {
-      (0, xk.reportClientError)("matchmake_failed", kk, Qk.i[Qk.i.SHADER_PACK])
+    function XV(VV) {
+      (0, fV.reportClientError)("matchmake_failed", VV, kV.o[kV.o.SHADER_PACK])
     }
 
-    function Mk() {
-      jk("shaderPack:failedToCompile"), Zk.shaderPackPage.loadActivePreset().then((async kk => {
-        if (null !== kk && void 0 !== kk && kk.presetCopy) {
+    function MV() {
+      XV("shaderPack:failedToCompile"), dV.shaderPackPage.loadActivePreset().then((async VV => {
+        if (null !== VV && void 0 !== VV && VV.presetCopy) {
           const {
-            turnOffFailedPreset: mk
-          } = await Gk.e(197).then((() => Gk(10381)));
-          await mk(kk.presetCopy)
-        } else if (null !== kk && void 0 !== kk && kk.fromTestArm) {
+            turnOffFailedPreset: GV
+          } = await FV.e(198).then((() => FV(10409)));
+          await GV(VV.presetCopy)
+        } else if (null !== VV && void 0 !== VV && VV.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: kk
-          } = await Promise.resolve().then((() => Gk(5869)));
-          kk()
+            noteShaderPackPresetV2LowFailed: VV
+          } = await Promise.resolve().then((() => FV(5860)));
+          VV()
         }
-      })).catch((kk => {
-        console.error("Failed to turn off the shader pack preset", kk)
+      })).catch((VV => {
+        console.error("Failed to turn off the shader pack preset", VV)
       }))
     }
 
-    function nk() {
-      jk("shaderPack:lowDroppedToClassic"), Zk.shaderPackPage.loadActivePreset().then((async kk => {
-        if (null !== kk && void 0 !== kk && kk.presetCopy) {
+    function LV() {
+      XV("shaderPack:lowDroppedToClassic"), dV.shaderPackPage.loadActivePreset().then((async VV => {
+        if (null !== VV && void 0 !== VV && VV.presetCopy) {
           const {
-            turnOffFailedPreset: mk
-          } = await Gk.e(197).then((() => Gk(10381)));
-          await mk(kk.presetCopy)
-        } else if (null !== kk && void 0 !== kk && kk.fromTestArm) {
+            turnOffFailedPreset: GV
+          } = await FV.e(198).then((() => FV(10409)));
+          await GV(VV.presetCopy)
+        } else if (null !== VV && void 0 !== VV && VV.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: kk
-          } = await Promise.resolve().then((() => Gk(5869)));
-          kk()
+            noteShaderPackPresetV2LowDroppedOnGl: VV
+          } = await Promise.resolve().then((() => FV(5860)));
+          VV()
         }
-      })).catch((kk => {
-        console.error("Failed to turn off the Low WebGL2 dropped", kk)
+      })).catch((VV => {
+        console.error("Failed to turn off the Low WebGL2 dropped", VV)
       }))
     }
-    async function ek(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = await Zk.shaderPackPage.preload()) || void 0 === Gk ? void 0 : Gk.listing,
-        xk = (0, Jk.d)();
-      Qk && null !== xk && await Hk.b.reportShaderPackSession(kk, {
-        packId: Qk.packId,
-        sourceHash: Qk.sourceHash,
-        game: (0, ck.e)(mk, hk.D, "other"),
-        playSessionId: xk,
-        visitSessionId: (0, dk.getVisitSessionId)()
+    async function jV(VV, GV) {
+      var FV;
+      const kV = null === (FV = await dV.shaderPackPage.preload()) || void 0 === FV ? void 0 : FV.listing,
+        fV = (0, yV.b)();
+      kV && null !== fV && await KV.e.reportShaderPackSession(VV, {
+        packId: kV.packId,
+        sourceHash: kV.sourceHash,
+        game: (0, lV.g)(GV, iV.H, "other"),
+        playSessionId: fV,
+        visitSessionId: (0, IV.getVisitSessionId)()
       })
     }
   },
-  42122: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => ck
+  42162: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV,
+      f: () => lV
     });
-    let Qk = [];
+    let kV = [];
 
-    function hk(kk) {
-      Qk.push(kk)
+    function iV(VV) {
+      kV.push(VV)
     }
 
-    function ck() {
-      for (let mk = 0; mk < Qk.length; mk++) try {
-        Qk[mk]()
-      } catch (kk) {
-        console.error("Error in a game reset callback:", kk)
+    function lV() {
+      for (let GV = 0; GV < kV.length; GV++) try {
+        kV[GV]()
+      } catch (VV) {
+        console.error("Error in a game reset callback:", VV)
       }
-      Qk = []
+      kV = []
     }
   },
-  13145: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk,
-      f: () => xk,
-      h: () => Hk,
-      j: () => ck
+  13163: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => yV,
+      h: () => fV,
+      l: () => KV,
+      n: () => lV
     });
-    let Qk = Promise.resolve(),
-      hk = !1;
+    let kV = Promise.resolve(),
+      iV = !1;
 
-    function ck(kk) {
-      Qk = kk, hk = !1;
-      const mk = () => {
-        Qk === kk && (hk = !1)
+    function lV(VV) {
+      kV = VV, iV = !1;
+      const GV = () => {
+        kV === VV && (iV = !1)
       };
-      kk.then(mk, mk)
+      VV.then(GV, GV)
     }
 
-    function xk() {
-      return Qk
+    function fV() {
+      return kV
     }
 
-    function Hk() {
-      hk = !0
+    function KV() {
+      iV = !0
     }
 
-    function Jk() {
-      return hk
+    function yV() {
+      return iV
     }
   },
-  42091: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      h: () => xk,
-      k: () => Jk,
-      n: () => dk
+  42121: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => KV,
+      h: () => fV,
+      l: () => yV,
+      o: () => IV
     });
-    let Qk = 0;
-    const hk = new Set;
+    let kV = 0;
+    const iV = new Set;
 
-    function ck() {
-      for (const kk of [...hk]) kk()
+    function lV() {
+      for (const VV of [...iV]) VV()
     }
 
-    function xk(kk) {
-      let mk = !0;
-      Qk++, 1 === Qk && ck();
-      const Gk = () => {
-        mk && (mk = !1, null === kk || void 0 === kk || kk.removeEventListener("abort", Gk), Qk--, 0 === Qk && ck())
+    function fV(VV) {
+      let GV = !0;
+      kV++, 1 === kV && lV();
+      const FV = () => {
+        GV && (GV = !1, null === VV || void 0 === VV || VV.removeEventListener("abort", FV), kV--, 0 === kV && lV())
       };
-      return null !== kk && void 0 !== kk && kk.aborted ? Gk() : null === kk || void 0 === kk || kk.addEventListener("abort", Gk, {
+      return null !== VV && void 0 !== VV && VV.aborted ? FV() : null === VV || void 0 === VV || VV.addEventListener("abort", FV, {
         once: !0
-      }), Gk
+      }), FV
     }
 
-    function Hk(kk, mk) {
-      const Gk = xk(mk);
-      return kk.then(Gk, Gk), kk
+    function KV(VV, GV) {
+      const FV = fV(GV);
+      return VV.then(FV, FV), VV
     }
 
-    function Jk() {
-      return Qk > 0
+    function yV() {
+      return kV > 0
     }
 
-    function dk(kk) {
-      return hk.add(kk), () => {
-        hk.delete(kk)
+    function IV(VV) {
+      return iV.add(VV), () => {
+        iV.delete(VV)
       }
     }
   },
-  42086: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      h: () => xk,
-      i: () => Jk
+  42116: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      h: () => fV,
+      i: () => yV
     });
-    var Qk = Gk(42091);
-    let hk = 0;
-    const ck = new Set;
+    var kV = FV(42121);
+    let iV = 0;
+    const lV = new Set;
 
-    function xk(kk) {
-      hk++;
-      const mk = (0, Qk.h)(),
-        Gk = () => {
-          if (mk(), hk--, 0 === hk)
-            for (const kk of [...ck]) kk()
+    function fV(VV) {
+      iV++;
+      const GV = (0, kV.h)(),
+        FV = () => {
+          if (GV(), iV--, 0 === iV)
+            for (const VV of [...lV]) VV()
         };
-      return kk.then(Gk, Gk), kk
+      return VV.then(FV, FV), VV
     }
 
-    function Hk() {
-      return hk > 0
+    function KV() {
+      return iV > 0
     }
 
-    function Jk(kk) {
-      return new Promise((mk => {
-        let Gk = !1;
-        const Qk = () => {
-            Gk || (Gk = !0, clearTimeout(xk), ck.delete(Qk), setTimeout(mk, 0))
+    function yV(VV) {
+      return new Promise((GV => {
+        let FV = !1;
+        const kV = () => {
+            FV || (FV = !0, clearTimeout(fV), lV.delete(kV), setTimeout(GV, 0))
           },
-          xk = setTimeout(Qk, kk);
-        0 !== hk ? ck.add(Qk) : Qk()
+          fV = setTimeout(kV, VV);
+        0 !== iV ? lV.add(kV) : kV()
       }))
     }
   },
-  42070: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk,
-      e: () => ck
+  42091: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      d: () => lV
     });
-    const Qk = 2;
+    const kV = 2;
 
-    function hk(kk) {
-      var mk;
-      return !0 !== (null === kk || void 0 === kk ? void 0 : kk.saveData) && !/2g$/.test(null !== (mk = null === kk || void 0 === kk ? void 0 : kk.effectiveType) && void 0 !== mk ? mk : "")
+    function iV(VV) {
+      var GV;
+      return !0 !== (null === VV || void 0 === VV ? void 0 : VV.saveData) && !/2g$/.test(null !== (GV = null === VV || void 0 === VV ? void 0 : VV.effectiveType) && void 0 !== GV ? GV : "")
     }
 
-    function ck() {
-      return hk(navigator.connection)
+    function lV() {
+      return iV(navigator.connection)
     }
 
-    function xk(kk) {
-      return function(kk, mk, Gk) {
-        return void 0 !== kk && hk(kk) && "cellular" !== kk.type && (Gk || void 0 !== mk && mk > 0 && mk <= Qk)
-      }(navigator.connection, navigator.hardwareConcurrency, kk)
+    function fV(VV) {
+      return function(VV, GV, FV) {
+        return void 0 !== VV && iV(VV) && "cellular" !== VV.type && (FV || void 0 !== GV && GV > 0 && GV <= kV)
+      }(navigator.connection, navigator.hardwareConcurrency, VV)
     }
   },
-  10528: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      f: () => hk
+  10541: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => lV,
+      g: () => iV
     });
-    let Qk = null;
+    let kV = null;
 
-    function hk(kk) {
-      Qk = kk
+    function iV(VV) {
+      kV = VV
     }
 
-    function ck(kk) {
-      return null !== Qk && Qk(kk)
+    function lV(VV) {
+      return null !== kV && kV(VV)
     }
   },
-  44124: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk,
-      f: () => Zk
+  44118: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => MV,
+      d: () => dV
     });
-    var Qk = Gk(906),
-      hk = Gk(2449),
-      ck = Gk(1450),
-      xk = Gk(13099);
-    const Hk = [250, 500, 1e3, 2e3, 1250],
-      Jk = 406;
+    var kV = FV(948),
+      iV = FV(2534),
+      lV = FV(1591),
+      fV = FV(13126);
+    const KV = [250, 500, 1e3, 2e3, 1250],
+      yV = 406;
 
-    function dk(kk) {
-      if ("object" !== typeof kk || null === kk) return !1;
+    function IV(VV) {
+      if ("object" !== typeof VV || null === VV) return !1;
       const {
-        code: mk,
-        message: Gk
-      } = kk, hk = Qk.c.duplicateLobbyNameError;
-      return (mk === hk.code || mk === Jk) && (Gk === hk.text || Gk === hk.text + Qk.m)
+        code: GV,
+        message: FV
+      } = VV, iV = kV.e.duplicateLobbyNameError;
+      return (GV === iV.code || GV === yV) && (FV === iV.text || FV === iV.text + kV.m)
     }
-    async function Zk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hk.e;
-      for (let hk = 0;; hk++) {
-        let xk;
-        (0, ck.y)(mk);
+    async function dV(VV, GV) {
+      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : iV.d;
+      for (let iV = 0;; iV++) {
+        let fV;
+        (0, lV.t)(GV);
         try {
-          return await kk()
-        } catch (Qk) {
-          if (xk = Hk[hk], void 0 === xk || !dk(Qk)) throw Qk
+          return await VV()
+        } catch (kV) {
+          if (fV = KV[iV], void 0 === fV || !IV(kV)) throw kV
         }
-        await Gk(xk, mk)
+        await FV(fV, GV)
       }
     }
-    const jk = new Set([Qk.c.duplicateLobbyNameError.code, Qk.c.lobbyCantBeCreated.code, Qk.c.roomDisposedEarlyError.code, Qk.c.roomDisposedLateError.code, Qk.c.serverRoomLimitReached.code]);
+    const XV = new Set([kV.e.duplicateLobbyNameError.code, kV.e.lobbyCantBeCreated.code, kV.e.roomDisposedEarlyError.code, kV.e.roomDisposedLateError.code, kV.e.serverRoomLimitReached.code]);
 
-    function Mk(kk) {
-      if (dk(kk)) return !0;
-      const mk = (0, xk.h)(kk);
-      return "number" === typeof mk && jk.has(mk)
+    function MV(VV) {
+      if (IV(VV)) return !0;
+      const GV = (0, fV.i)(VV);
+      return "number" === typeof GV && XV.has(GV)
     }
   },
-  44186: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  44171: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV
     });
-    var Qk = Gk(948),
-      hk = Gk(110);
-    const ck = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
+    var kV = FV(989),
+      iV = FV(116);
+    const lV = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
 
-    function xk() {
-      return "undefined" !== typeof window && (kk = (0, hk.isMobile)(), mk = (0, Qk.c)(), kk && null !== mk && ck.has(mk));
-      var kk, mk
+    function fV() {
+      return "undefined" !== typeof window && (VV = (0, iV.isMobile)(), GV = (0, kV.e)(), VV && null !== GV && lV.has(GV));
+      var VV, GV
     }
   },
-  13090: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => dk,
-      f: () => Jk
+  13123: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => IV,
+      h: () => yV
     });
-    var Qk = Gk(450);
+    var kV = FV(169);
 
-    function hk(kk) {
-      if (!kk.startsWith("{")) return kk;
-      let mk;
+    function iV(VV) {
+      if (!VV.startsWith("{")) return VV;
+      let GV;
       try {
-        mk = JSON.parse(kk)
+        GV = JSON.parse(VV)
       } catch {
-        return kk
+        return VV
       }
-      return function(kk) {
-        if (null === (0, Qk.hd)(kk)) return !1;
+      return function(VV) {
+        if (null === (0, kV.id)(VV)) return !1;
         const {
-          params: mk
-        } = kk;
-        return void 0 === mk || "object" === typeof mk && null !== mk && Object.values(mk).every((kk => "string" === typeof kk))
-      }(mk) ? mk : kk
+          params: GV
+        } = VV;
+        return void 0 === GV || "object" === typeof GV && null !== GV && Object.values(GV).every((VV => "string" === typeof VV))
+      }(GV) ? GV : VV
     }
-    var ck = Gk(1424),
-      xk = Gk(1480);
+    var lV = FV(1565),
+      fV = FV(1623);
 
-    function Hk(kk) {
-      return (0, ck.y)(xk.e.get().getCurrentLanguageCode(), kk.translationKey, kk.params)
-    }
-
-    function Jk(kk) {
-      const mk = hk(kk);
-      return "string" === typeof mk ? mk : Hk(mk)
+    function KV(VV) {
+      return (0, lV.A)(fV.f.get().getCurrentLanguageCode(), VV.translationKey, VV.params)
     }
 
-    function dk(kk) {
-      const mk = hk(kk);
-      return "string" === typeof mk ? mk : Hk({
+    function yV(VV) {
+      const GV = iV(VV);
+      return "string" === typeof GV ? GV : KV(GV)
+    }
+
+    function IV(VV) {
+      const GV = iV(VV);
+      return "string" === typeof GV ? GV : KV({
         translationKey: "moderation:kicked",
         params: {
-          reason: Hk(mk)
+          reason: KV(GV)
         }
       })
     }
   },
-  42074: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Tk,
-      f: () => vk
+  42102: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => pV,
+      g: () => aV
     });
-    var Qk = Gk(757),
-      hk = Gk(151),
-      ck = Gk(1001),
-      xk = Gk(5656),
-      Hk = Gk(749),
-      Jk = Gk(3889),
-      dk = Gk(450),
-      Zk = Gk(760),
-      jk = Gk(2418),
-      Mk = Gk(1567),
-      nk = Gk(6937),
-      ek = Gk(110),
-      Xk = Gk(822),
-      Uk = Gk(2300),
-      gk = Gk(780),
-      lk = Gk(42077),
-      pk = Gk(39),
-      qk = Gk(1164),
-      Ck = Gk(2127),
-      Rk = Gk(1006),
-      Pk = Gk(41680),
-      Lk = Gk(1724),
-      ik = Gk(39012),
-      Ik = Gk(2184);
+    var kV = FV(167),
+      iV = FV(162),
+      lV = FV(1044),
+      fV = FV(5661),
+      KV = FV(479),
+      yV = FV(3952),
+      IV = FV(169),
+      dV = FV(491),
+      XV = FV(2517),
+      MV = FV(1708),
+      LV = FV(7001),
+      jV = FV(116),
+      RV = FV(862),
+      eV = FV(2423),
+      gV = FV(813),
+      YV = FV(42107),
+      wV = FV(36),
+      oV = FV(1257),
+      OV = FV(2228),
+      tV = FV(1052),
+      qV = FV(41710),
+      AV = FV(1837),
+      TV = FV(39146),
+      cV = FV(2298);
 
-    function Tk() {
-      var kk, mk;
-      return [...null !== (kk = navigator.languages) && void 0 !== kk ? kk : [null !== (mk = navigator.language) && void 0 !== mk ? mk : "none"], "En-Gb"]
+    function pV() {
+      var VV, GV;
+      return [...null !== (VV = navigator.languages) && void 0 !== VV ? VV : [null !== (GV = navigator.language) && void 0 !== GV ? GV : "none"], "en-Gb"]
     }
 
-    function vk(kk, mk, Gk, vk, Sk) {
-      const uk = (0, Qk.j)(mk) ? (0, Qk.t)(mk) : null,
-        Dk = kk.isLoggedIn() && void 0 !== (0, hk.e)(ck.l, Xk.siteUsed) ? (0, Rk.i)() : null,
+    function aV(VV, GV, FV, aV, BV) {
+      const mV = (0, kV.j)(GV) ? (0, kV.v)(GV) : null,
+        DV = VV.isLoggedIn() && void 0 !== (0, iV.d)(lV.m, RV.siteUsed) ? (0, tV.f)() : null,
         {
-          review: ak
-        } = (0, Lk.c)(),
-        wk = {
-          cookies: (0, Uk.getAllCookiesForGameNameWithVariation)(mk),
-          isMobile: (0, ek.isMobile)(),
-          isUsingCustomGameTexturePack: null !== uk && Sk(uk),
+          review: CV
+        } = (0, AV.b)(),
+        UV = {
+          cookies: (0, eV.getAllCookiesForGameNameWithVariation)(GV),
+          isMobile: (0, jV.isMobile)(),
+          isUsingCustomGameTexturePack: null !== mV && BV(mV),
           generalCookies: {
-            joinDiscord: !!pk.j.getItem("DiscordPressed"),
-            newGo: nk.d,
-            ...(0, Ck.h)(kk.getMetricsCookies()),
-            trafficCode: vk,
-            compliance: ek.compliance,
-            [xk.c]: String(!(0, ik.e)())
+            joinDiscord: !!wV.j.getItem("DiscordPressed"),
+            newGo: LV.c,
+            ...(0, OV.f)(VV.getMetricsCookies()),
+            trafficCode: aV,
+            compliance: jV.compliance,
+            [fV.d]: String(!(0, TV.d)())
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, ek.getBrowserName)(),
-            version: (0, ek.getBrowserVersion)(),
+            name: (0, jV.getBrowserName)(),
+            version: (0, jV.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, ek.getPlatformType)(),
-            deviceType: (0, gk.b)()
+            platformType: (0, jV.getPlatformType)(),
+            deviceType: (0, gV.b)()
           },
-          isLoggedIn: kk.isLoggedIn(),
-          lobbyName: Gk,
-          languages: Tk(),
-          version: Hk.c,
-          siteUsed: Xk.siteUsed,
-          subsiteUsed: Xk.subsiteUsed,
-          playSessionId: (0, lk.k)(mk),
-          visitSessionId: (0, qk.getVisitSessionId)(),
-          clientReason: jk.p.reason,
-          budgetBasis: (0, Pk.h)(),
-          utcOffsetMinutes: (0, Jk.g)(),
-          inputClass: (0, Ik.d)(),
-          ...null !== Mk.p && {
-            diagClaim: Mk.p.claimId
+          isLoggedIn: VV.isLoggedIn(),
+          lobbyName: FV,
+          languages: pV(),
+          version: KV.e,
+          siteUsed: RV.siteUsed,
+          subsiteUsed: RV.subsiteUsed,
+          playSessionId: (0, YV.f)(GV),
+          visitSessionId: (0, oV.getVisitSessionId)(),
+          clientReason: XV.p.reason,
+          budgetBasis: (0, qV.h)(),
+          utcOffsetMinutes: (0, yV.g)(),
+          inputClass: (0, cV.e)(),
+          ...null !== MV.r && {
+            diagClaim: MV.r.claimId
           },
-          ...null !== Dk && {
-            webGpuLoss: Dk
+          ...null !== DV && {
+            webGpuLoss: DV
           },
-          ...null !== ak && {
-            review: ak
+          ...null !== CV && {
+            review: CV
           }
         };
-      return null !== uk && (0, dk.rc)(uk) ? (wk.lobbyName = (0, Qk.i)(uk, (0, Qk.r)(mk), Gk), {
-        roomName: `classic_${Zk.f}`,
-        joinOptions: wk
+      return null !== mV && (0, IV.mc)(mV) ? (UV.lobbyName = (0, kV.g)(mV, (0, kV.r)(GV), FV), {
+        roomName: `classic_${dV.f}`,
+        joinOptions: UV
       }) : {
-        roomName: mk,
-        joinOptions: wk
+        roomName: GV,
+        joinOptions: UV
       }
     }
   },
-  12919: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      g: () => hk
+  12947: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => lV,
+      e: () => iV
     });
-    let Qk = null;
+    let kV = null;
 
-    function hk() {
-      Qk = performance.now()
+    function iV() {
+      kV = performance.now()
     }
 
-    function ck() {
-      return Qk
+    function lV() {
+      return kV
     }
   },
-  39048: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk,
-      d: () => ck,
-      h: () => xk
+  39184: (VV, GV, FV) => {
+    FV.d(GV, {
+      b: () => KV,
+      e: () => lV,
+      f: () => fV
     });
-    var Qk = Gk(38911);
-    let hk = null;
+    var kV = FV(39046);
+    let iV = null;
 
-    function ck(kk) {
-      hk = null === kk ? null : {
-        ...kk
+    function lV(VV) {
+      iV = null === VV ? null : {
+        ...VV
       }
     }
 
-    function xk(kk) {
-      return null === hk ? kk : {
-        horizontal: Math.min(kk.horizontal, hk.horizontal),
-        vertical: Math.min(kk.vertical, hk.vertical)
+    function fV(VV) {
+      return null === iV ? VV : {
+        horizontal: Math.min(VV.horizontal, iV.horizontal),
+        vertical: Math.min(VV.vertical, iV.vertical)
       }
     }
 
-    function Hk(kk) {
-      const [mk, Gk] = (0, Qk.d)(kk);
-      return null === hk ? [mk, Gk] : [Math.max(kk[0], Math.min(mk, hk.horizontal)), Math.max(kk[1], Math.min(Gk, hk.vertical))]
+    function KV(VV) {
+      const [GV, FV] = (0, kV.c)(VV);
+      return null === iV ? [GV, FV] : [Math.max(VV[0], Math.min(GV, iV.horizontal)), Math.max(VV[1], Math.min(FV, iV.vertical))]
     }
   },
-  7773: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      B: () => Tk,
-      F: () => vk,
-      I: () => lk,
-      L: () => xk,
-      O: () => Hk,
-      Q: () => ik,
-      d: () => Lk,
-      e: () => qk,
-      f: () => uk,
-      j: () => Sk,
-      n: () => gk,
-      r: () => Rk,
-      s: () => pk,
-      u: () => Ck,
-      x: () => Ik
+  7847: (VV, GV, FV) => {
+    FV.d(GV, {
+      A: () => fV,
+      B: () => KV,
+      F: () => TV,
+      c: () => AV,
+      g: () => oV,
+      j: () => mV,
+      l: () => BV,
+      n: () => gV,
+      p: () => tV,
+      r: () => wV,
+      s: () => OV,
+      t: () => cV,
+      u: () => pV,
+      w: () => aV,
+      z: () => YV
     });
-    var Qk = Gk(7777);
-    const hk = {
+    var kV = FV(7854);
+    const iV = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let ck = hk;
+    let lV = iV;
 
-    function xk(kk) {
-      ck = null !== kk && void 0 !== kk ? kk : hk
+    function fV(VV) {
+      lV = null !== VV && void 0 !== VV ? VV : iV
     }
 
-    function Hk() {
-      return ck
+    function KV() {
+      return lV
     }
-    const Jk = new Set,
-      dk = new Set;
-    let Zk = -1;
-    const jk = new Set,
-      Mk = new Set;
-    let nk = 0,
-      ek = 0;
-    const Xk = new Set,
-      Uk = new Set;
+    const yV = new Set,
+      IV = new Set;
+    let dV = -1;
+    const XV = new Set,
+      MV = new Set;
+    let LV = 0,
+      jV = 0;
+    const RV = new Set,
+      eV = new Set;
 
-    function gk(kk) {
-      return Jk.add(kk), () => {
-        Jk.delete(kk)
+    function gV(VV) {
+      return yV.add(VV), () => {
+        yV.delete(VV)
       }
     }
 
-    function lk(kk, mk) {
-      for (const Qk of Jk) try {
-        Qk(kk)
-      } catch (Gk) {
-        mk(Gk)
+    function YV(VV, GV) {
+      for (const kV of yV) try {
+        kV(VV)
+      } catch (FV) {
+        GV(FV)
       }
     }
 
-    function pk(kk) {
-      return dk.add(kk), () => {
-        dk.delete(kk)
+    function wV(VV) {
+      return IV.add(VV), () => {
+        IV.delete(VV)
       }
     }
 
-    function qk(kk, mk) {
-      const Gk = Zk < 0 ? 0 : kk - Zk;
-      Zk = kk;
-      for (const hk of dk) try {
-        hk(Gk)
-      } catch (Qk) {
-        mk(Qk)
+    function oV(VV, GV) {
+      const FV = dV < 0 ? 0 : VV - dV;
+      dV = VV;
+      for (const iV of IV) try {
+        iV(FV)
+      } catch (kV) {
+        GV(kV)
       }
     }
 
-    function Ck(kk) {
-      return jk.add(kk), () => {
-        jk.delete(kk)
+    function OV(VV) {
+      return XV.add(VV), () => {
+        XV.delete(VV)
       }
     }
 
-    function Rk(kk) {
-      return Mk.add(kk), () => {
-        Mk.delete(kk)
+    function tV(VV) {
+      return MV.add(VV), () => {
+        MV.delete(VV)
       }
     }
-    let Pk = 0;
+    let qV = 0;
 
-    function Lk(kk) {
-      Pk += kk
+    function AV(VV) {
+      qV += VV
     }
 
-    function ik() {
-      const kk = Pk;
-      return Pk = 0, kk
+    function TV() {
+      const VV = qV;
+      return qV = 0, VV
     }
 
-    function Ik(kk) {
-      return Xk.add(kk), () => {
-        Xk.delete(kk)
-      }
-    }
-
-    function Tk(kk) {
-      return Uk.add(kk), () => {
-        Uk.delete(kk)
+    function cV(VV) {
+      return RV.add(VV), () => {
+        RV.delete(VV)
       }
     }
 
-    function vk() {
-      nk = 0, ek = 0, Zk = -1
+    function pV(VV) {
+      return eV.add(VV), () => {
+        eV.delete(VV)
+      }
     }
 
-    function Sk(kk, mk) {
-      if ("paced" === kk) return ek += mk, null;
-      if ("drawn" !== kk && "skipped" !== kk) return null;
-      const Gk = mk + ek;
-      return ek = 0, Gk
+    function aV() {
+      LV = 0, jV = 0, dV = -1
     }
 
-    function uk(kk, mk, Gk, hk) {
-      const ck = (0, Qk.k)(mk),
-        xk = kk > 0 ? performance.now() : 0;
-      for (let Qk = 0; Qk < kk; Qk++)
-        for (const kk of Xk) try {
-          kk()
-        } catch (Hk) {
-          hk(Hk)
+    function BV(VV, GV) {
+      if ("paced" === VV) return jV += GV, null;
+      if ("drawn" !== VV && "skipped" !== VV) return null;
+      const FV = GV + jV;
+      return jV = 0, FV
+    }
+
+    function mV(VV, GV, FV, iV) {
+      const lV = (0, kV.j)(GV),
+        fV = VV > 0 ? performance.now() : 0;
+      for (let kV = 0; kV < VV; kV++)
+        for (const VV of RV) try {
+          VV()
+        } catch (KV) {
+          iV(KV)
         }
-      if (kk > 0 && Lk(performance.now() - xk), null !== Gk) {
-        for (const kk of jk) try {
-          kk(Gk)
-        } catch (Hk) {
-          hk(Hk)
+      if (VV > 0 && AV(performance.now() - fV), null !== FV) {
+        for (const VV of XV) try {
+          VV(FV)
+        } catch (KV) {
+          iV(KV)
         }
-        nk += Gk
+        LV += FV
       }
-      if ("drawn" === mk) {
-        const kk = nk;
-        nk = 0;
-        for (const mk of Mk) try {
-          mk(kk)
-        } catch (Hk) {
-          hk(Hk)
+      if ("drawn" === GV) {
+        const VV = LV;
+        LV = 0;
+        for (const GV of MV) try {
+          GV(VV)
+        } catch (KV) {
+          iV(KV)
         }
       }
-      for (const Qk of Uk) try {
-        Qk(kk, ck)
-      } catch (Hk) {
-        hk(Hk)
+      for (const kV of eV) try {
+        kV(VV, lV)
+      } catch (KV) {
+        iV(KV)
       }
     }
   },
-  44031: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk
+  44004: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => yV
     });
-    var Qk = Gk(44035),
-      hk = Gk(42455);
+    var kV = FV(44008),
+      iV = FV(42451);
 
-    function ck(kk) {
+    function lV(VV) {
       return {
-        current: () => kk,
+        current: () => VV,
         watch: () => () => {}
       }
     }
 
-    function xk() {}
-    const Hk = Object.freeze([0, 0, 0]),
-      Jk = {
+    function fV() {}
+    const KV = Object.freeze([0, 0, 0]),
+      yV = {
         states: {
-          health: ck({
+          health: lV({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: ck({
+          inventory: lV({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -1068,59 +1068,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: ck({
+          hotbar: lV({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: ck({
+          stationItems: lV({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: ck({}),
-          creativeVisibility: ck({
+          itemInfo: lV({}),
+          creativeVisibility: lV({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: ck(null),
-          heldItemAim: ck({
+          aura: lV(null),
+          heldItemAim: lV({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: ck(!1),
-          gliderBoostFuel: ck(0),
-          flight: ck({
+          crouching: lV(!1),
+          gliderBoostFuel: lV(0),
+          flight: lV({
             canFly: !1,
             flying: !1
           }),
-          crafting: ck({
+          crafting: lV({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: ck({
+          players: lV({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: ck({}),
-          fullInventory: ck(!1),
-          crosshairTarget: ck({
+          lobbyLeaderboardRows: lV({}),
+          fullInventory: lV(!1),
+          crosshairTarget: lV({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: ck(!0),
-          freeCamera: ck({
+          localPlayerAlive: lV(!0),
+          freeCamera: lV({
             allowed: !1,
             movesFly: !1
           }),
-          replay: ck(null),
-          replayEdits: ck(null),
-          replayRecorder: ck(hk.c),
-          replayVideoExporting: ck(!1)
+          replay: lV(null),
+          replayEdits: lV(null),
+          replayRecorder: lV(iV.e),
+          replayVideoExporting: lV(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -1185,92 +1185,92 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: xk,
+          selectHotbarSlot: fV,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: xk,
-          setInventoryOpen: xk,
-          changeIronChestPasskey: xk,
-          dragReplayCamera: xk,
-          applyTemporaryThirdPerson: xk,
-          holdEmoteWheel: xk,
-          recordFlyingMiddleText: xk,
-          focusCrafting: xk,
+          closeChest: fV,
+          setInventoryOpen: fV,
+          changeIronChestPasskey: fV,
+          dragReplayCamera: fV,
+          applyTemporaryThirdPerson: fV,
+          holdEmoteWheel: fV,
+          recordFlyingMiddleText: fV,
+          focusCrafting: fV,
           craftRecipe: () => ({
-            UH: 0,
-            AJ: null,
+            sd: 0,
+            Df: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: xk,
-          setShopOpen: xk,
-          buyShopItem: xk,
-          saveBedwarsQuickBuy: xk,
-          setLobbyPromoShown: xk,
-          lobbyManage: xk,
+          enchantItem: fV,
+          setShopOpen: fV,
+          buyShopItem: fV,
+          saveBedwarsQuickBuy: fV,
+          setLobbyPromoShown: fV,
+          lobbyManage: fV,
           sendChatMessage: () => !1,
-          ignorePlayer: xk,
-          reportPlayer: xk,
-          reportWorldCodeChat: xk,
-          requestDiscordReportKey: xk,
-          reportLobbyOrGame: xk,
-          playEmote: xk,
-          updateMyCosmetic: xk,
-          writeOnBoard: xk,
-          writeBook: xk,
-          writeNameTag: xk,
-          setCustomLobbyBlock: xk,
-          openIronChest: xk,
-          sendCodeCollab: xk,
-          clickCodeBlock: xk,
-          bindCustomButtonKeys: xk,
-          pressCustomButton: xk,
-          moveReplayFreecam: xk,
-          holdReplayFreecamVertical: xk,
-          respawn: xk,
-          wakeUp: xk,
-          requestLeaderboard: xk,
-          completeTask: xk,
-          setServerCookie: xk,
-          achievementRequest: xk,
-          answerUiRequest: xk,
-          chooseRewardedAd: xk,
-          answerCreatorPurchase: xk,
-          setCameraZoom: xk,
-          setFreeCameraMovesFly: xk,
-          setBlockHighlight: xk,
-          setCrosshairInteractPrompt: xk,
-          setLookSensitivity: xk,
-          replayAction: xk,
-          setReplayPlaying: xk,
-          seekReplay: xk,
-          setReplayCameraMode: xk,
-          syncReplayCameraMode: xk,
-          setReplayCameraKeyframe: xk,
-          moveReplayCameraKeyframe: xk,
-          deleteReplayCameraKeyframes: xk,
-          setReplayPlaybackMark: xk,
-          playReplayFromStart: xk,
+          ignorePlayer: fV,
+          reportPlayer: fV,
+          reportWorldCodeChat: fV,
+          requestDiscordReportKey: fV,
+          reportLobbyOrGame: fV,
+          playEmote: fV,
+          updateMyCosmetic: fV,
+          writeOnBoard: fV,
+          writeBook: fV,
+          writeNameTag: fV,
+          setCustomLobbyBlock: fV,
+          openIronChest: fV,
+          sendCodeCollab: fV,
+          clickCodeBlock: fV,
+          bindCustomButtonKeys: fV,
+          pressCustomButton: fV,
+          moveReplayFreecam: fV,
+          holdReplayFreecamVertical: fV,
+          respawn: fV,
+          wakeUp: fV,
+          requestLeaderboard: fV,
+          completeTask: fV,
+          setServerCookie: fV,
+          achievementRequest: fV,
+          answerUiRequest: fV,
+          chooseRewardedAd: fV,
+          answerCreatorPurchase: fV,
+          setCameraZoom: fV,
+          setFreeCameraMovesFly: fV,
+          setBlockHighlight: fV,
+          setCrosshairInteractPrompt: fV,
+          setLookSensitivity: fV,
+          replayAction: fV,
+          setReplayPlaying: fV,
+          seekReplay: fV,
+          setReplayCameraMode: fV,
+          syncReplayCameraMode: fV,
+          setReplayCameraKeyframe: fV,
+          moveReplayCameraKeyframe: fV,
+          deleteReplayCameraKeyframes: fV,
+          setReplayPlaybackMark: fV,
+          playReplayFromStart: fV,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: xk,
-          exportReplayVideo: xk,
-          toggleRecording: xk,
-          saveClip: xk,
-          setRecorderPrefs: xk,
-          setReplayViewerOpen: xk
+          holdReplayForShaderPackFailure: fV,
+          exportReplayVideo: fV,
+          toggleRecording: fV,
+          saveClip: fV,
+          setRecorderPrefs: fV,
+          setReplayViewerOpen: fV
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => Qk.b,
-          worldCodeAiGameState: () => Qk.c
+          worldCodeAiChunk: () => kV.d,
+          worldCodeAiGameState: () => kV.h
         },
         lookups: {
-          localPos: () => Hk,
+          localPos: () => KV,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -1288,38 +1288,38 @@ export const modules = {
         }
       }
   },
-  42479: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      f: () => ck
+  42481: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV,
+      i: () => lV
     });
-    var Qk = Gk(41639);
-    let hk = null;
+    var kV = FV(41665);
+    let iV = null;
 
-    function ck(kk) {
-      hk = kk
+    function lV(VV) {
+      iV = VV
     }
 
-    function xk() {
-      const kk = hk;
-      if (void 0 === (null === kk || void 0 === kk ? void 0 : kk.iN)) return null;
-      if ((0, Qk.j)(kk)) return !1;
+    function fV() {
+      const VV = iV;
+      if (void 0 === (null === VV || void 0 === VV ? void 0 : VV.UW)) return null;
+      if ((0, kV.j)(VV)) return !1;
       try {
-        return kk.iN()
-      } catch (mk) {
-        return (0, Qk.k)(kk, mk), !1
+        return VV.UW()
+      } catch (GV) {
+        return (0, kV.m)(VV, GV), !1
       }
     }
   },
-  7801: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      f: () => ck,
-      h: () => xk,
-      i: () => Qk,
-      m: () => Hk
+  7885: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      i: () => lV,
+      l: () => fV,
+      n: () => kV,
+      p: () => KV
     });
-    const Qk = {
+    const kV = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -1517,8 +1517,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      hk = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenSettingsPage", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      ck = {
+      iV = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenSettingsPage", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      lV = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -1582,7 +1582,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      xk = {
+      fV = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -1590,72 +1590,72 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      Hk = [16]
+      KV = [16]
   },
-  44048: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk,
-      f: () => ck,
-      j: () => hk
+  44019: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => fV,
+      e: () => lV,
+      h: () => iV
     });
-    let Qk = null;
+    let kV = null;
 
-    function hk(kk) {
-      Qk = kk
+    function iV(VV) {
+      kV = VV
     }
 
-    function ck(kk) {
-      Qk === kk && (Qk = null)
+    function lV(VV) {
+      kV === VV && (kV = null)
     }
 
-    function xk() {
-      var kk;
-      null === (kk = Qk) || void 0 === kk || kk()
+    function fV() {
+      var VV;
+      null === (VV = kV) || void 0 === VV || VV()
     }
   },
-  43876: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk
+  43838: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => fV
     });
-    var Qk = Gk(4210),
-      hk = Gk(4216);
+    var kV = FV(4268),
+      iV = FV(4277);
 
-    function ck() {
+    function lV() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function xk() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ck;
-      (0, hk.l)(Qk.j.PointerLock, Qk.m.Releasing, 0, 0, 0), kk()
+    function fV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : lV;
+      (0, iV.w)(kV.f.PointerLock, kV.i.Releasing, 0, 0, 0), VV()
     }
   },
-  42333: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => nk,
-      h: () => Mk,
-      i: () => Xk,
-      m: () => qk,
-      q: () => jk
+  42346: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => LV,
+      h: () => MV,
+      i: () => RV,
+      m: () => oV,
+      p: () => XV
     });
-    var Qk = Gk(19),
-      hk = Gk(4210),
-      ck = Gk(4216),
-      xk = Gk(4225),
-      Hk = Gk(4408),
-      Jk = Gk(27);
-    let dk = !1;
-    const Zk = [0, 0];
+    var kV = FV(21),
+      iV = FV(4268),
+      lV = FV(4277),
+      fV = FV(4286),
+      KV = FV(4455),
+      yV = FV(27);
+    let IV = !1;
+    const dV = [0, 0];
 
-    function jk(kk, mk) {
-      if (dk = 0 !== kk || 0 !== mk, (0, xk.d)() && dk) return !1;
-      const Gk = (0, ck.l)(hk.j.Joystick, 0, kk, mk, 0);
-      return Gk && (Zk[0] = kk, Zk[1] = mk), Gk
+    function XV(VV, GV) {
+      if (IV = 0 !== VV || 0 !== GV, (0, fV.b)() && IV) return !1;
+      const FV = (0, lV.w)(iV.f.Joystick, 0, VV, GV, 0);
+      return FV && (dV[0] = VV, dV[1] = GV), FV
     }
 
-    function Mk() {
-      return dk
+    function MV() {
+      return IV
     }
-    const nk = {
+    const LV = {
       Action1: 1,
       Action2: 2,
       Action3: 3,
@@ -1665,693 +1665,693 @@ export const modules = {
       Boost: 7
     };
 
-    function ek(kk) {
-      return kk.classList.contains("TouchKeyHit") && Uk() ? null : kk.firstElementChild
+    function jV(VV) {
+      return VV.classList.contains("TouchKeyHit") && eV() ? null : VV.firstElementChild
     }
 
-    function Xk(kk) {
-      return kk.classList.contains("TouchKeyHit") && !kk.classList.contains("CanvasZone") ? {
-        whole: !Uk(),
+    function RV(VV) {
+      return VV.classList.contains("TouchKeyHit") && !VV.classList.contains("CanvasZone") ? {
+        whole: !eV(),
         keyBox: null
       } : {
         whole: !1,
-        keyBox: gk(ek(kk))
+        keyBox: gV(jV(VV))
       }
     }
 
-    function Uk() {
-      return document.documentElement.classList.contains(Hk.j)
+    function eV() {
+      return document.documentElement.classList.contains(KV.q)
     }
 
-    function gk(kk) {
-      return !(kk instanceof HTMLElement) || kk.offsetWidth <= 0 || kk.offsetHeight <= 0 ? null : {
-        width: kk.offsetWidth,
-        height: kk.offsetHeight
+    function gV(VV) {
+      return !(VV instanceof HTMLElement) || VV.offsetWidth <= 0 || VV.offsetHeight <= 0 ? null : {
+        width: VV.offsetWidth,
+        height: VV.offsetHeight
       }
     }
 
-    function lk(kk, mk) {
-      const Gk = kk => Math.min(65535, Math.round(4 * kk));
-      return (Gk(kk) | Gk(mk) << 16) >>> 0
+    function YV(VV, GV) {
+      const FV = VV => Math.min(65535, Math.round(4 * VV));
+      return (FV(VV) | FV(GV) << 16) >>> 0
     }
 
-    function pk(kk) {
+    function wV(VV) {
       return {
-        x: kk.left + kk.width / 2,
-        y: kk.top + kk.height / 2,
-        radius: Math.min(kk.width, kk.height) / 2
+        x: VV.left + VV.width / 2,
+        y: VV.top + VV.height / 2,
+        radius: Math.min(VV.width, VV.height) / 2
       }
     }
-    const qk = new class {
-      constructor(kk) {
-        this.write = kk, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
+    const oV = new class {
+      constructor(VV) {
+        this.write = VV, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
       }
-      set(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        mk ? this.elements.set(kk, {
-          element: mk,
-          hidden: Gk
-        }) : this.elements.delete(kk), this.measureOne(kk)
+      set(VV, GV) {
+        let FV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        GV ? this.elements.set(VV, {
+          element: GV,
+          hidden: FV
+        }) : this.elements.delete(VV), this.measureOne(VV)
       }
       measure() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           left: this.canvasLeft,
           top: this.canvasTop
         };
-        this.canvasLeft = kk.left, this.canvasTop = kk.top;
-        for (const mk of this.elements.keys()) this.measureOne(mk)
+        this.canvasLeft = VV.left, this.canvasTop = VV.top;
+        for (const GV of this.elements.keys()) this.measureOne(GV)
       }
-      hitZone(kk, mk) {
-        let Gk = null,
-          Qk = 1;
-        for (const hk of this.elements.keys()) {
-          const ck = this.shown(hk);
-          if (!ck) continue;
+      hitZone(VV, GV) {
+        let FV = null,
+          kV = 1;
+        for (const iV of this.elements.keys()) {
+          const lV = this.shown(iV);
+          if (!lV) continue;
           const {
-            rect: xk,
-            element: Hk
-          } = ck, Jk = pk(xk), dk = Math.max(0, xk.width / 2 - Jk.radius), Zk = Math.max(0, xk.height / 2 - Jk.radius), jk = Math.max(0, Math.abs(kk - Jk.x) - dk), Mk = Math.max(0, Math.abs(mk - Jk.y) - Zk), nk = Hk.firstElementChild;
-          let Xk = Math.hypot(jk, Mk) / Jk.radius;
-          const Uk = gk(ek(Hk));
-          Uk && (Xk = Math.min(Xk, Math.max(2 * Math.abs(kk - Jk.x) / Uk.width, 2 * Math.abs(mk - Jk.y) / Uk.height))), Xk < Qk && (Gk = {
-            code: hk,
-            element: Hk,
-            key: nk,
-            ...Jk
-          }, Qk = Xk)
+            rect: fV,
+            element: KV
+          } = lV, yV = wV(fV), IV = Math.max(0, fV.width / 2 - yV.radius), dV = Math.max(0, fV.height / 2 - yV.radius), XV = Math.max(0, Math.abs(VV - yV.x) - IV), MV = Math.max(0, Math.abs(GV - yV.y) - dV), LV = KV.firstElementChild;
+          let RV = Math.hypot(XV, MV) / yV.radius;
+          const eV = gV(jV(KV));
+          eV && (RV = Math.min(RV, Math.max(2 * Math.abs(VV - yV.x) / eV.width, 2 * Math.abs(GV - yV.y) / eV.height))), RV < kV && (FV = {
+            code: iV,
+            element: KV,
+            key: LV,
+            ...yV
+          }, kV = RV)
         }
-        return Gk
+        return FV
       }
-      measureOne(kk) {
-        const mk = this.shown(kk);
-        if (!mk) return void this.write(hk.j.TouchZone, kk, 0, 0, 0);
+      measureOne(VV) {
+        const GV = this.shown(VV);
+        if (!GV) return void this.write(iV.f.TouchZone, VV, 0, 0, 0);
         const {
-          rect: Gk,
-          element: Qk
-        } = mk, ck = pk(Gk);
-        this.write(hk.j.TouchZone, kk, ck.x - this.canvasLeft, ck.y - this.canvasTop, lk(Gk.width, Gk.height));
-        const xk = gk(ek(Qk));
-        this.write(hk.j.TouchZone, 256 | kk, 0, 0, xk ? lk(xk.width, xk.height) : 0)
+          rect: FV,
+          element: kV
+        } = GV, lV = wV(FV);
+        this.write(iV.f.TouchZone, VV, lV.x - this.canvasLeft, lV.y - this.canvasTop, YV(FV.width, FV.height));
+        const fV = gV(jV(kV));
+        this.write(iV.f.TouchZone, 256 | VV, 0, 0, fV ? YV(fV.width, fV.height) : 0)
       }
-      shown(kk) {
-        const mk = this.elements.get(kk),
-          Gk = Qk.b.get("worldPanelHud");
-        if (!mk || mk.hidden || "none" === Gk) return null;
-        const hk = mk.element.getBoundingClientRect();
-        return hk.width <= 0 || hk.height <= 0 ? null : {
-          rect: hk,
-          element: mk.element
+      shown(VV) {
+        const GV = this.elements.get(VV),
+          FV = kV.e.get("worldPanelHud");
+        if (!GV || GV.hidden || "none" === FV) return null;
+        const iV = GV.element.getBoundingClientRect();
+        return iV.width <= 0 || iV.height <= 0 ? null : {
+          rect: iV,
+          element: GV.element
         }
       }
-    }(ck.l);
-    (0, Jk.n)(Hk.d, (() => {
-      qk.measure()
+    }(lV.w);
+    (0, yV.m)(KV.i, (() => {
+      oV.measure()
     }))
   },
-  7637: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk,
-      f: () => xk,
-      j: () => dk
+  7735: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => KV,
+      i: () => fV,
+      l: () => IV
     });
-    var Qk = Gk(4210),
-      hk = Gk(4216);
-    const ck = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var kV = FV(4268),
+      iV = FV(4277);
+    const lV = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function xk(kk) {
-      return kk instanceof HTMLElement && (!!(kk.isContentEditable || kk instanceof HTMLTextAreaElement || kk instanceof HTMLSelectElement) || kk instanceof HTMLInputElement && !ck.has(kk.type))
+    function fV(VV) {
+      return VV instanceof HTMLElement && (!!(VV.isContentEditable || VV instanceof HTMLTextAreaElement || VV instanceof HTMLSelectElement) || VV instanceof HTMLInputElement && !lV.has(VV.type))
     }
 
-    function Hk(kk) {
-      let mk = null;
-      const Gk = Gk => {
-          const hk = xk(Gk);
-          hk !== mk && (mk = hk, kk(Qk.j.UiCapture, Qk.z.Keyboard, 0, 0, hk ? Qk.z.Keyboard : 0))
+    function KV(VV) {
+      let GV = null;
+      const FV = FV => {
+          const iV = fV(FV);
+          iV !== GV && (GV = iV, VV(kV.f.UiCapture, kV.w.Keyboard, 0, 0, iV ? kV.w.Keyboard : 0))
         },
-        hk = kk => {
-          Gk(kk.target)
+        iV = VV => {
+          FV(VV.target)
         },
-        ck = kk => {
-          Gk(kk.relatedTarget)
+        lV = VV => {
+          FV(VV.relatedTarget)
         },
-        Hk = () => {
-          Gk(document.activeElement)
+        KV = () => {
+          FV(document.activeElement)
         },
-        Jk = {
+        yV = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", hk, Jk), document.addEventListener("focusout", ck, Jk), document.addEventListener("keydown", Hk, Jk), Gk(document.activeElement), () => {
-        document.removeEventListener("focusin", hk, Jk), document.removeEventListener("focusout", ck, Jk), document.removeEventListener("keydown", Hk, Jk)
+      return document.addEventListener("focusin", iV, yV), document.addEventListener("focusout", lV, yV), document.addEventListener("keydown", KV, yV), FV(document.activeElement), () => {
+        document.removeEventListener("focusin", iV, yV), document.removeEventListener("focusout", lV, yV), document.removeEventListener("keydown", KV, yV)
       }
     }
-    const Jk = new Map;
+    const yV = new Map;
 
-    function dk(kk, mk) {
-      var Gk;
-      let Qk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      Jk.set(Qk, (null !== (Gk = Jk.get(Qk)) && void 0 !== Gk ? Gk : 0) & ~kk | mk & kk);
-      let ck = 0;
-      for (const hk of Jk.values()) ck |= hk;
-      return (0, hk.n)(kk, ck & kk)
+    function IV(VV, GV) {
+      var FV;
+      let kV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      yV.set(kV, (null !== (FV = yV.get(kV)) && void 0 !== FV ? FV : 0) & ~VV | GV & VV);
+      let lV = 0;
+      for (const iV of yV.values()) lV |= iV;
+      return (0, iV.B)(VV, lV & VV)
     }
   },
-  44128: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => gk,
-      e: () => lk
+  44127: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => gV,
+      h: () => YV
     });
-    var Qk = Gk(44132),
-      hk = Gk(2266),
-      ck = Gk(906),
-      xk = Gk(2231),
-      Hk = Gk(2412),
-      Jk = Gk(1439),
-      dk = Gk(822),
-      Zk = Gk(1362);
-    async function jk(kk, mk) {
+    var kV = FV(44129),
+      iV = FV(2394),
+      lV = FV(948),
+      fV = FV(2366),
+      KV = FV(2512),
+      yV = FV(1572),
+      IV = FV(862),
+      dV = FV(1475);
+    async function XV(VV, GV) {
       const {
-        "3PSIDMCPP": Gk
-      } = await (0, Zk.postJsonWithMetricsCookiesAndJsonResponse)(`${Jk.clientSideServerUrls.indexUrl}/index/app-attestation`, mk, {
+        "3PSIDMCPP": FV
+      } = await (0, dV.postJsonWithMetricsCookiesAndJsonResponse)(`${yV.clientSideServerUrls.indexUrl}/index/app-attestation`, GV, {
         retries: 0
-      }, kk.getMetricsCookies());
-      kk.setAppAttestedAuthJwt(Gk)
+      }, VV.getMetricsCookies());
+      VV.setAppAttestedAuthJwt(FV)
     }
-    async function Mk(kk) {
-      if ("mobileAndroid" === dk.siteUsed && await async function(kk) {
+    async function MV(VV) {
+      if ("mobileAndroid" === IV.siteUsed && await async function(VV) {
           try {
-            return await jk(kk, {
-              trafficCode: await kk.getTrafficCode()
+            return await XV(VV, {
+              trafficCode: await VV.getTrafficCode()
             }), !0
-          } catch (mk) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", mk), !1
+          } catch (GV) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", GV), !1
           }
-        }(kk)) return !0;
+        }(VV)) return !0;
       try {
         const {
-          token: mk
-        } = await (0, Hk.b)();
-        return await jk(kk, {
-          appCheckToken: mk
+          token: GV
+        } = await (0, KV.b)();
+        return await XV(VV, {
+          appCheckToken: GV
         }), !0
-      } catch (mk) {
-        return mk instanceof hk.b && "failed" === mk.code ? (console.warn("The app couldn't get an App Check token:", mk), kk.markAppAttestationTried()) : console.error("Failed to attest the app:", mk), !1
+      } catch (GV) {
+        return GV instanceof iV.b && "failed" === GV.code ? (console.warn("The app couldn't get an App Check token:", GV), VV.markAppAttestationTried()) : console.error("Failed to attest the app:", GV), !1
       }
     }
-    async function nk(kk, mk) {
-      return function(kk) {
-        return "object" === typeof kk && null !== kk && kk.code === ck.c.VpnIp.code
-      }(mk) && function(kk) {
-        return xk.appBridge.supports("appCheck") && kk.isLoggedIn() && !kk.hasTriedAppAttestation()
-      }(kk) && await Mk(kk)
+    async function LV(VV, GV) {
+      return function(VV) {
+        return "object" === typeof VV && null !== VV && VV.code === lV.e.VpnIp.code
+      }(GV) && function(VV) {
+        return fV.appBridge.supports("appCheck") && VV.isLoggedIn() && !VV.hasTriedAppAttestation()
+      }(VV) && await MV(VV)
     }
-    var ek = Gk(42074),
-      Xk = Gk(41623),
-      Uk = Gk(41796);
-    const gk = Qk.e.timeForPlayerToConnect - 1e4;
-    async function lk(kk, mk, Gk, Qk) {
-      let hk;
+    var jV = FV(42102),
+      RV = FV(41639),
+      eV = FV(41835);
+    const gV = kV.e.timeForPlayerToConnect - 1e4;
+    async function YV(VV, GV, FV, kV) {
+      let iV;
       try {
-        hk = await kk.getTrafficCode()
-      } catch (Zk) {
-        throw console.error("[bloxd-wasm-client] could not get a traffic code", Zk), new Uk.n(Zk)
+        iV = await VV.getTrafficCode()
+      } catch (dV) {
+        throw console.error("[bloxd-wasm-client] could not get a traffic code", dV), new eV.t(dV)
       }
       const {
-        gameNameWithVariation: ck,
-        lobbyName: xk
-      } = mk, Hk = () => {
-        const mk = (0, ek.f)(kk, ck, xk, hk, (kk => {
-          var mk;
-          return null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.isUsingCustomGameTexturePack(kk)) && void 0 !== mk && mk
+        gameNameWithVariation: lV,
+        lobbyName: fV
+      } = GV, KV = () => {
+        const GV = (0, jV.g)(VV, lV, fV, iV, (VV => {
+          var GV;
+          return null !== (GV = null === FV || void 0 === FV ? void 0 : FV.isUsingCustomGameTexturePack(VV)) && void 0 !== GV && GV
         }));
-        mk.joinOptions.wasmClient = !0;
-        const Hk = (0, Xk.G)();
-        return null !== Hk && (mk.joinOptions.renderBackend = Hk), mk.joinOptions.joinAdHold = Qk, mk
+        GV.joinOptions.wasmClient = !0;
+        const KV = (0, RV.O)();
+        return null !== KV && (GV.joinOptions.renderBackend = KV), GV.joinOptions.joinAdHold = kV, GV
       }, {
-        roomName: Jk,
-        joinOptions: dk
-      } = Hk();
+        roomName: yV,
+        joinOptions: IV
+      } = KV();
       return {
-        endpoint: mk.endpoint,
-        roomName: Jk,
-        joinOptions: dk,
+        endpoint: GV.endpoint,
+        roomName: yV,
+        joinOptions: IV,
         session: {
-          gameNameWithVariation: ck,
-          lobbyName: xk,
-          playerDbId: kk.whamm
+          gameNameWithVariation: lV,
+          lobbyName: fV,
+          playerDbId: VV.whamm
         },
-        optionsAfterRefusal: async mk => await nk(kk, mk) ? Hk().joinOptions : null
+        optionsAfterRefusal: async GV => await LV(VV, GV) ? KV().joinOptions : null
       }
     }
   },
-  44286: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ek,
-      f: () => Mk,
-      j: () => jk,
-      n: () => nk
+  44257: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => jV,
+      h: () => MV,
+      l: () => XV,
+      p: () => LV
     });
-    var Qk = Gk(6016),
-      hk = Gk(39048),
-      ck = Gk(5994),
-      xk = Gk(44183),
-      Hk = Gk(41842);
-    let Jk = null,
-      dk = null,
-      Zk = null;
+    var kV = FV(6001),
+      iV = FV(39184),
+      lV = FV(5978),
+      fV = FV(44163),
+      KV = FV(41875);
+    let yV = null,
+      IV = null,
+      dV = null;
 
-    function jk(kk) {
-      Jk = kk, dk = null
+    function XV(VV) {
+      yV = VV, IV = null
     }
 
-    function Mk() {
-      var kk, mk;
-      return null !== (kk = null === (mk = Jk) || void 0 === mk ? void 0 : mk.footprint()) && void 0 !== kk ? kk : null
+    function MV() {
+      var VV, GV;
+      return null !== (VV = null === (GV = yV) || void 0 === GV ? void 0 : GV.footprint()) && void 0 !== VV ? VV : null
     }
 
-    function nk() {
-      var kk;
-      Jk = null, dk = null, null === (kk = Zk) || void 0 === kk || kk.sessionStopped()
+    function LV() {
+      var VV;
+      yV = null, IV = null, null === (VV = dV) || void 0 === VV || VV.sessionStopped()
     }
 
-    function ek() {
-      return Zk ??= new Hk.e((0, ck.k)(), {
+    function jV() {
+      return dV ??= new KV.c((0, lV.k)(), {
         gc: () => {
-          const kk = (0, Qk.b)();
-          return null === kk ? null : {
-            full30s: kk.fullGcs30s(),
-            high: null !== kk.highEpisode()
+          const VV = (0, kV.c)();
+          return null === VV ? null : {
+            full30s: VV.fullGcs30s(),
+            high: null !== VV.highEpisode()
           }
         },
         resetBaseline: () => {
-          dk = null
+          IV = null
         },
         markBaseline: () => {
-          dk ??= Mk()
+          IV ??= MV()
         },
         headroomBytes: () => {
-          const kk = Mk();
-          return null === kk || null === dk ? null : dk + (0, ck.i)() - kk
+          const VV = MV();
+          return null === VV || null === IV ? null : IV + (0, lV.j)() - VV
         },
         sheds: () => {
-          var kk, mk;
-          return null !== (kk = null === (mk = Jk) || void 0 === mk ? void 0 : mk.sheds()) && void 0 !== kk ? kk : 0
+          var VV, GV;
+          return null !== (VV = null === (GV = yV) || void 0 === GV ? void 0 : GV.sheds()) && void 0 !== VV ? VV : 0
         },
-        reachable: hk.h
+        reachable: iV.f
       }, {
         now: () => performance.now(),
-        after: (kk, mk) => {
-          const Gk = setTimeout(mk, kk);
+        after: (VV, GV) => {
+          const FV = setTimeout(GV, VV);
           return () => {
-            clearTimeout(Gk)
+            clearTimeout(FV)
           }
         }
       }, (() => {
-        const kk = (0, xk.f)();
-        null !== kk && (0, xk.o)(kk)
-      }), (kk => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${kk}`)
-      })), Zk
+        const VV = (0, fV.e)();
+        null !== VV && (0, fV.m)(VV)
+      }), (VV => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${VV}`)
+      })), dV
     }
   },
-  8079: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return xk(kk, mk)
+  8143: (VV, GV, FV) => {
+    function kV(VV, GV) {
+      return fV(VV, GV)
     }
 
-    function hk(kk, mk) {
-      return xk(ck(kk), ck(mk))
+    function iV(VV, GV) {
+      return fV(lV(VV), lV(GV))
     }
 
-    function ck(kk) {
-      var mk, Gk, Qk, hk, ck;
+    function lV(VV) {
+      var GV, FV, kV, iV, lV;
       return {
-        textureOverrides: null !== (mk = kk.textureOverrides) && void 0 !== mk ? mk : {},
-        modelOverrides: null !== (Gk = kk.modelOverrides) && void 0 !== Gk ? Gk : {},
-        skyBoxes: null !== (Qk = kk.skyBoxes) && void 0 !== Qk ? Qk : {},
-        customCss: null !== (hk = kk.customCss) && void 0 !== hk ? hk : {
+        textureOverrides: null !== (GV = VV.textureOverrides) && void 0 !== GV ? GV : {},
+        modelOverrides: null !== (FV = VV.modelOverrides) && void 0 !== FV ? FV : {},
+        skyBoxes: null !== (kV = VV.skyBoxes) && void 0 !== kV ? kV : {},
+        customCss: null !== (iV = VV.customCss) && void 0 !== iV ? iV : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (ck = kk.animations) && void 0 !== ck ? ck : {}
+        animations: null !== (lV = VV.animations) && void 0 !== lV ? lV : {}
       }
     }
 
-    function xk(kk, mk) {
-      if (kk === mk) return !0;
-      if ("object" !== typeof kk || "object" !== typeof mk || null === kk || null === mk || Array.isArray(kk) !== Array.isArray(mk)) return !1;
-      const Gk = kk,
-        Qk = mk,
-        hk = Object.keys(Gk);
-      return hk.length === Object.keys(Qk).length && hk.every((kk => Object.prototype.hasOwnProperty.call(Qk, kk) && xk(Gk[kk], Qk[kk])))
+    function fV(VV, GV) {
+      if (VV === GV) return !0;
+      if ("object" !== typeof VV || "object" !== typeof GV || null === VV || null === GV || Array.isArray(VV) !== Array.isArray(GV)) return !1;
+      const FV = VV,
+        kV = GV,
+        iV = Object.keys(FV);
+      return iV.length === Object.keys(kV).length && iV.every((VV => Object.prototype.hasOwnProperty.call(kV, VV) && fV(FV[VV], kV[VV])))
     }
-    Gk.d(mk, {
-      e: () => hk,
-      f: () => Qk
+    FV.d(GV, {
+      b: () => iV,
+      c: () => kV
     })
   },
-  44178: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Rk,
-      f: () => qk,
-      j: () => Xk,
-      l: () => ek
+  44160: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => tV,
+      d: () => oV,
+      e: () => RV,
+      h: () => jV
     });
-    var Qk = Gk(2449),
-      hk = Gk(1450),
-      ck = Gk(44124),
-      xk = Gk(9605),
-      Hk = Gk(41806),
-      Jk = Gk(41796);
-    const dk = {
+    var kV = FV(2534),
+      iV = FV(1591),
+      lV = FV(44118),
+      fV = FV(9662),
+      KV = FV(41840),
+      yV = FV(41835);
+    const IV = {
         "X-Requested-With": "XMLHtttpRequest"
       },
-      Zk = 3,
-      jk = [500, 1500];
+      dV = 3,
+      XV = [500, 1500];
 
-    function Mk(kk) {
-      const mk = new URL(kk);
+    function MV(VV) {
+      const GV = new URL(VV);
       return {
-        secure: "https:" === mk.protocol || "wss:" === mk.protocol,
-        host: mk.host,
-        pathname: mk.pathname.replace(/\/+$/, ""),
-        search: mk.searchParams.toString()
+        secure: "https:" === GV.protocol || "wss:" === GV.protocol,
+        host: GV.host,
+        pathname: GV.pathname.replace(/\/+$/, ""),
+        search: GV.searchParams.toString()
       }
     }
 
-    function nk(kk, mk, Gk) {
+    function LV(VV, GV, FV) {
       const {
-        secure: Qk,
-        host: hk,
-        pathname: ck,
-        search: xk
-      } = Mk(kk);
-      return `${Qk?"https":"http"}://${hk}${ck}/matchmake/${mk}/${encodeURIComponent(Gk)}${xk?`?${xk}`:""}`
+        secure: kV,
+        host: iV,
+        pathname: lV,
+        search: fV
+      } = MV(VV);
+      return `${kV?"https":"http"}://${iV}${lV}/matchmake/${GV}/${encodeURIComponent(FV)}${fV?`?${fV}`:""}`
     }
 
-    function ek(kk, mk) {
-      var Gk;
-      const Qk = null !== (Gk = mk.protocol) && void 0 !== Gk ? Gk : "ws";
-      if ("ws" !== Qk) throw new Error(`seat reservation asks for the ${Qk} transport`);
+    function jV(VV, GV) {
+      var FV;
+      const kV = null !== (FV = GV.protocol) && void 0 !== FV ? FV : "ws";
+      if ("ws" !== kV) throw new Error(`seat reservation asks for the ${kV} transport`);
       const {
-        secure: hk,
-        host: ck,
-        pathname: xk,
-        search: Hk
-      } = Mk(kk), Jk = new URLSearchParams(Hk);
-      Jk.append("sessionId", mk.sessionId), mk.reconnectionToken && Jk.append("reconnectionToken", mk.reconnectionToken);
-      return `${hk?"wss":"ws"}://${mk.room.publicAddress||`${ck}${xk}`}/${mk.room.processId}/${mk.room.roomId}?${Jk.toString()}`
+        secure: iV,
+        host: lV,
+        pathname: fV,
+        search: KV
+      } = MV(VV), yV = new URLSearchParams(KV);
+      yV.append("sessionId", GV.sessionId), GV.reconnectionToken && yV.append("reconnectionToken", GV.reconnectionToken);
+      return `${iV?"wss":"ws"}://${GV.room.publicAddress||`${lV}${fV}`}/${GV.room.processId}/${GV.room.roomId}?${yV.toString()}`
     }
-    async function Xk(kk, mk, Gk) {
-      var Hk;
-      let dk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Mk = null !== (Hk = dk.sleep) && void 0 !== Hk ? Hk : Qk.e,
-        ek = new hk.e(dk.signal),
-        Xk = new xk.d((() => {
-          (0, hk.n)(ek.controller, new xk.e("seat"))
+    async function RV(VV, GV, FV) {
+      var KV;
+      let IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const MV = null !== (KV = IV.sleep) && void 0 !== KV ? KV : kV.d,
+        jV = new iV.c(IV.signal),
+        RV = new fV.b((() => {
+          (0, iV.l)(jV.controller, new fV.f("seat"))
         })),
         {
-          signal: pk
-        } = ek;
+          signal: wV
+        } = jV;
       try {
-        const Qk = await (0, ck.f)((() => async function(kk, mk, Gk, Qk) {
-          var ck;
+        const kV = await (0, lV.d)((() => async function(VV, GV, FV, kV) {
+          var lV;
           const {
-            signal: xk,
-            sleep: Hk
-          } = Qk, dk = nk(kk, "joinOrCreate", mk), Mk = JSON.stringify(Gk);
-          let ek = null;
-          for (let nk = 0; nk < Zk; nk++) {
-            var Xk;
-            if (nk > 0) await Hk(null !== (Xk = jk[nk - 1]) && void 0 !== Xk ? Xk : 1500, xk);
-            let kk;
-            (0, hk.y)(xk);
+            signal: fV,
+            sleep: KV
+          } = kV, IV = LV(VV, "joinOrCreate", GV), MV = JSON.stringify(FV);
+          let jV = null;
+          for (let LV = 0; LV < dV; LV++) {
+            var RV;
+            if (LV > 0) await KV(null !== (RV = XV[LV - 1]) && void 0 !== RV ? RV : 1500, fV);
+            let VV;
+            (0, iV.t)(fV);
             try {
-              kk = await gk(dk, Mk, Qk)
-            } catch (pk) {
-              (0, hk.y)(xk), ek = Uk(pk);
+              VV = await gV(IV, MV, kV)
+            } catch (wV) {
+              (0, iV.t)(fV), jV = eV(wV);
               continue
             }
             const {
-              response: mk,
-              answer: Gk,
-              refusal: ck,
-              lost: Zk
-            } = kk;
-            if (null === Zk) {
-              if (null !== ck) throw lk(ck, Gk);
-              if (mk.ok && null !== Gk && Pk(Gk)) return Gk;
-              ek = new Jk.m(`seat request answered HTTP ${mk.status}${null===Gk?" without JSON":" without a seat"}`, !1, void 0, mk.status)
-            } else ek = Uk(Zk.error)
+              response: GV,
+              answer: FV,
+              refusal: lV,
+              lost: dV
+            } = VV;
+            if (null === dV) {
+              if (null !== lV) throw YV(lV, FV);
+              if (GV.ok && null !== FV && qV(FV)) return FV;
+              jV = new yV.p(`seat request answered HTTP ${GV.status}${null===FV?" without JSON":" without a seat"}`, !1, void 0, GV.status)
+            } else jV = eV(dV.error)
           }
-          throw null !== (ck = ek) && void 0 !== ck ? ck : new Jk.m("seat request made no attempt", !1)
-        }(kk, mk, Gk, {
-          ...dk,
-          signal: pk,
-          sleep: Mk
-        })), pk, Mk);
-        return Xk.answered(), Qk
+          throw null !== (lV = jV) && void 0 !== lV ? lV : new yV.p("seat request made no attempt", !1)
+        }(VV, GV, FV, {
+          ...IV,
+          signal: wV,
+          sleep: MV
+        })), wV, MV);
+        return RV.answered(), kV
       } finally {
-        Xk.stop(), ek.unfollow()
+        RV.stop(), jV.unfollow()
       }
     }
 
-    function Uk(kk) {
-      return new Jk.m(kk instanceof Error ? kk.message : String(kk), !0, kk)
+    function eV(VV) {
+      return new yV.p(VV instanceof Error ? VV.message : String(VV), !0, VV)
     }
-    async function gk(kk, mk, Gk) {
-      var Qk;
+    async function gV(VV, GV, FV) {
+      var kV;
       const {
-        signal: ck
-      } = Gk, xk = null !== (Qk = Gk.fetch) && void 0 !== Qk ? Qk : fetch, Hk = await xk(kk, {
+        signal: lV
+      } = FV, fV = null !== (kV = FV.fetch) && void 0 !== kV ? kV : fetch, KV = await fV(VV, {
         method: "POST",
         headers: {
-          ...dk,
+          ...IV,
           Accept: "application/json",
           "Content-Type": "application/json"
         },
-        body: mk,
+        body: GV,
         credentials: "include",
-        signal: ck
+        signal: lV
       }), {
-        answer: Jk,
-        lost: Zk
-      } = await async function(kk) {
+        answer: yV,
+        lost: dV
+      } = await async function(VV) {
         try {
-          const mk = await kk.json();
+          const GV = await VV.json();
           return {
-            answer: "object" === typeof mk && null !== mk ? mk : null,
+            answer: "object" === typeof GV && null !== GV ? GV : null,
             lost: null
           }
-        } catch (mk) {
+        } catch (GV) {
           return {
             answer: null,
-            lost: mk instanceof SyntaxError ? null : {
-              error: mk
+            lost: GV instanceof SyntaxError ? null : {
+              error: GV
             }
           }
         }
-      }(Hk), jk = null !== Jk && "string" === typeof Jk.error ? Jk.error : null;
-      var Mk;
-      null !== jk && (null === (Mk = Gk.onRefusal) || void 0 === Mk || Mk.call(Gk));
-      return (0, hk.y)(ck), {
-        response: Hk,
-        answer: Jk,
-        refusal: jk,
-        lost: Zk
+      }(KV), XV = null !== yV && "string" === typeof yV.error ? yV.error : null;
+      var MV;
+      null !== XV && (null === (MV = FV.onRefusal) || void 0 === MV || MV.call(FV));
+      return (0, iV.t)(lV), {
+        response: KV,
+        answer: yV,
+        refusal: XV,
+        lost: dV
       }
     }
 
-    function lk(kk, mk) {
-      return new Jk.h(kk, "number" === typeof(null === mk || void 0 === mk ? void 0 : mk.code) ? mk.code : 0, (0, Hk.n)(kk).text)
+    function YV(VV, GV) {
+      return new yV.k(VV, "number" === typeof(null === GV || void 0 === GV ? void 0 : GV.code) ? GV.code : 0, (0, KV.i)(VV).text)
     }
-    class pk extends Error {
-      constructor(kk, mk) {
-        super(kk), this.code = mk, this.name = "SeatHttpError"
+    class wV extends Error {
+      constructor(VV, GV) {
+        super(VV), this.code = GV, this.name = "SeatHttpError"
       }
     }
-    async function qk(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function oV(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        response: hk,
-        answer: ck,
-        refusal: xk,
-        lost: Hk
-      } = await gk(nk(kk, "reconnect", mk), JSON.stringify({
-        reconnectionToken: Gk
-      }), Qk);
-      if (null !== Hk) throw Hk.error;
-      if (!hk.ok) {
-        const kk = null !== ck && "number" === typeof ck.code && 0 !== ck.code ? ck.code : hk.status;
-        throw new pk(`the seat's reconnect was refused: ${null!==xk&&void 0!==xk?xk:`HTTP ${hk.status}`}`, kk)
+        response: iV,
+        answer: lV,
+        refusal: fV,
+        lost: KV
+      } = await gV(LV(VV, "reconnect", GV), JSON.stringify({
+        reconnectionToken: FV
+      }), kV);
+      if (null !== KV) throw KV.error;
+      if (!iV.ok) {
+        const VV = null !== lV && "number" === typeof lV.code && 0 !== lV.code ? lV.code : iV.status;
+        throw new wV(`the seat's reconnect was refused: ${null!==fV&&void 0!==fV?fV:`HTTP ${iV.status}`}`, VV)
       }
-      if (null !== xk) throw lk(xk, ck);
-      if (null === ck || !Pk(ck)) throw new Error("the seat's reconnect answered " + (null === ck ? "without JSON" : "without a seat"));
+      if (null !== fV) throw YV(fV, lV);
+      if (null === lV || !qV(lV)) throw new Error("the seat's reconnect answered " + (null === lV ? "without JSON" : "without a seat"));
       return {
-        ...ck,
-        reconnectionToken: Gk
+        ...lV,
+        reconnectionToken: FV
       }
     }
-    const Ck = 10;
+    const OV = 10;
 
-    function Rk(kk) {
-      if (kk.byteLength < 2 || kk[0] !== Ck) return null;
-      const mk = 2 + kk[1];
-      return mk > kk.byteLength ? null : (new TextDecoder).decode(kk.subarray(2, mk))
+    function tV(VV) {
+      if (VV.byteLength < 2 || VV[0] !== OV) return null;
+      const GV = 2 + VV[1];
+      return GV > VV.byteLength ? null : (new TextDecoder).decode(VV.subarray(2, GV))
     }
 
-    function Pk(kk) {
-      const mk = kk.room;
-      return "string" === typeof kk.sessionId && "object" === typeof mk && null !== mk && "string" === typeof mk.roomId && "string" === typeof mk.processId && "string" === typeof mk.name
+    function qV(VV) {
+      const GV = VV.room;
+      return "string" === typeof VV.sessionId && "object" === typeof GV && null !== GV && "string" === typeof GV.roomId && "string" === typeof GV.processId && "string" === typeof GV.name
     }
   },
-  8072: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => Hk
+  8140: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => fV,
+      h: () => KV
     });
-    var Qk = Gk(3021),
-      hk = Gk(8079);
-    let ck = null;
+    var kV = FV(3054),
+      iV = FV(8143);
+    let lV = null;
 
-    function xk(kk) {
-      ck = {
-        pack: kk.metaData.id === Qk.c ? null : kk
+    function fV(VV) {
+      lV = {
+        pack: VV.metaData.id === kV.d ? null : VV
       }
     }
 
-    function Hk(kk) {
-      return !(null === ck || !(0, hk.f)(ck.pack, kk)) && (ck = null, !0)
+    function KV(VV) {
+      return !(null === lV || !(0, iV.c)(lV.pack, VV)) && (lV = null, !0)
     }
   },
-  41488: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk
+  41527: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => kV
     });
-    const Qk = {
+    const kV = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  44292: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => hk,
-      g: () => Qk
+  44273: (VV, GV, FV) => {
+    FV.d(GV, {
+      d: () => iV,
+      f: () => kV
     });
-    const Qk = "bloxd-wasm-joined",
-      hk = "bloxd-wasm-first-view"
+    const kV = "bloxd-wasm-joined",
+      iV = "bloxd-wasm-first-view"
   },
-  44103: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      followPageUiPack: () => wX,
-      loadGameAheadOfCode: () => Hn,
-      packForGame: () => aX,
-      playWasmGame: () => yX,
-      prefetchWasmPreviews: () => fM,
-      setGamePackConfirm: () => oe,
-      startWasmPlay: () => bX,
-      startWasmPreviews: () => FM
+  44096: (VV, GV, FV) => {
+    FV.r(GV), FV.d(GV, {
+      followPageUiPack: () => DR,
+      loadGameAheadOfCode: () => lL,
+      packForGame: () => mR,
+      playWasmGame: () => nR,
+      prefetchWasmPreviews: () => NM,
+      setGamePackConfirm: () => gj,
+      startWasmPlay: () => uR,
+      startWasmPreviews: () => sM
     });
-    var Qk = Gk(906),
-      hk = Gk(1473),
-      ck = Gk(730),
-      xk = Gk(44107),
-      Hk = Gk(2579),
-      Jk = Gk(27),
-      dk = Gk(6920),
-      Zk = Gk(7299),
-      jk = Gk(1707),
-      Mk = Gk(2272),
-      nk = Gk(1724),
-      ek = Gk(10204),
-      Xk = Gk(1553),
-      Uk = Gk(13145),
-      gk = Gk(902),
-      lk = Gk(1561),
-      pk = Gk(6810),
-      qk = Gk(2439),
-      Ck = Gk(5820);
-    let Rk = null,
-      Pk = null,
-      Lk = null,
-      ik = !1,
-      Ik = "previews",
-      Tk = null,
-      vk = !1,
-      Sk = 0,
-      uk = null,
-      Dk = 0;
+    var kV = FV(948),
+      iV = FV(1614),
+      lV = FV(453),
+      fV = FV(44102),
+      KV = FV(2645),
+      yV = FV(27),
+      IV = FV(6991),
+      dV = FV(7348),
+      XV = FV(1832),
+      MV = FV(2399),
+      LV = FV(1837),
+      jV = FV(10234),
+      RV = FV(1695),
+      eV = FV(13163),
+      gV = FV(940),
+      YV = FV(1699),
+      wV = FV(6862),
+      oV = FV(2526),
+      OV = FV(5792);
+    let tV = null,
+      qV = null,
+      AV = null,
+      TV = !1,
+      cV = "previews",
+      pV = null,
+      aV = !1,
+      BV = 0,
+      mV = null,
+      DV = 0;
 
-    function ak(kk) {
-      Ik = kk
+    function CV(VV) {
+      cV = VV
     }
 
-    function wk(kk) {
-      var mk;
-      const Gk = kk instanceof Error ? kk.name : null;
-      return null !== (mk = gk.i.find((kk => kk === Gk))) && void 0 !== mk ? mk : "other"
+    function UV(VV) {
+      var GV;
+      const FV = VV instanceof Error ? VV.name : null;
+      return null !== (GV = gV.f.find((VV => VV === FV))) && void 0 !== GV ? GV : "other"
     }
 
-    function Ek() {
-      Rk ??= performance.now()
+    function JV() {
+      tV ??= performance.now()
     }
 
-    function Yk() {
-      Ok(null === Tk || "ok" === Tk ? "stopped" : Tk)
+    function EV() {
+      uV(null === pV || "ok" === pV ? "stopped" : pV)
     }
 
-    function Ok(kk) {
-      var mk;
-      const Gk = uk;
-      if (null === Gk) return;
-      uk = null;
-      const Qk = performance.now();
-      (0, lk.logClientMeasurement)("wasm_core_reboot", {
-        loadMs: Math.round(Math.max(0, (null !== (mk = Pk) && void 0 !== mk ? mk : Gk) - Gk)),
-        bootMs: Math.round(Qk - Gk),
-        recycles: Sk
+    function uV(VV) {
+      var GV;
+      const FV = mV;
+      if (null === FV) return;
+      mV = null;
+      const kV = performance.now();
+      (0, YV.logClientMeasurement)("wasm_core_reboot", {
+        loadMs: Math.round(Math.max(0, (null !== (GV = qV) && void 0 !== GV ? GV : FV) - FV)),
+        bootMs: Math.round(kV - FV),
+        recycles: BV
       }, {
-        outcome: kk,
-        deviceMemory: (0, pk.k)()
+        outcome: VV,
+        deviceMemory: (0, wV.l)()
       })
     }
 
-    function Kk(kk) {
-      Pk ??= performance.now(), Tk = kk, Dk > 0 && bk()
+    function rV(VV) {
+      qV ??= performance.now(), pV = VV, DV > 0 && ZV()
     }
 
-    function bk() {
-      null !== Pk && null !== Tk && (0, Xk.O)("wasm_loaded", Pk, `${Tk}:${(0,pk.k)()}`)
+    function ZV() {
+      null !== qV && null !== pV && (0, RV.X)("wasm_loaded", qV, `${pV}:${(0,wV.l)()}`)
     }
-    const tk = {
+    const WV = {
       ready: () => {
-        qk.e.markAdmissionAwaited()
+        oV.c.markAdmissionAwaited()
       },
       adEnded: () => {
-        qk.e.markJoinAdEnded()
+        oV.c.markJoinAdEnded()
       },
       admitted: () => {
-        qk.e.markAdmitted()
+        oV.c.markAdmitted()
       }
     };
-    var Bk = Gk(44116),
-      Nk = Gk(439),
-      Wk = Gk(822),
-      Vk = Gk(39);
-    var zk = Gk(42077),
-      Ak = Gk(1958),
-      yk = Gk(44124),
-      Fk = Gk(13099),
-      fk = Gk(9605),
-      rk = Gk(42860),
-      sk = Gk(2600),
-      km = Gk(7773),
-      mm = Gk(41787),
-      Gm = Gk(44031),
-      Qm = Gk(43975);
-    const hm = {
+    var vV = FV(44111),
+      SV = FV(481),
+      PV = FV(862),
+      HV = FV(36);
+    var nV = FV(42107),
+      xV = FV(2019),
+      sV = FV(44118),
+      NV = FV(13126),
+      zV = FV(9662),
+      bV = FV(42815),
+      hV = FV(2674),
+      QV = FV(7847),
+      VG = FV(41823),
+      GG = FV(44004),
+      FG = FV(43954);
+    const kG = {
       states: {
         health: !0,
         aura: !0,
@@ -2480,177 +2480,177 @@ export const modules = {
       }
     };
 
-    function cm(kk) {
-      const mk = {
-        ...Gm.b[kk]
+    function iG(VV) {
+      const GV = {
+        ...GG.c[VV]
       };
-      for (const Gk of Object.keys(hm[kk])) delete mk[Gk];
-      return mk
+      for (const FV of Object.keys(kG[VV])) delete GV[FV];
+      return GV
     }
 
-    function xm() {
-      var kk, mk;
-      return null === (kk = null === (mk = (0, mm.i)()) || void 0 === mk ? void 0 : mk.localPlayerAlive()) || void 0 === kk || kk
+    function lG() {
+      var VV, GV;
+      return null === (VV = null === (GV = (0, VG.g)()) || void 0 === GV ? void 0 : GV.localPlayerAlive()) || void 0 === VV || VV
     }
 
-    function Hm() {
-      var kk, mk;
-      return null !== (kk = null === (mk = (0, mm.i)()) || void 0 === mk ? void 0 : mk.localDeaths()) && void 0 !== kk ? kk : null
+    function fG() {
+      var VV, GV;
+      return null !== (VV = null === (GV = (0, VG.g)()) || void 0 === GV ? void 0 : GV.localDeaths()) && void 0 !== VV ? VV : null
     }
-    const Jm = {
-        current: xm,
-        watch: kk => {
-          let mk = xm(),
-            Gk = Hm();
-          return (0, km.x)((() => {
-            const Qk = xm(),
-              hk = Hm(),
-              ck = null !== hk && null !== Gk && hk !== Gk;
-            Gk = hk, ck ? (mk || kk(!0), kk(!1), Qk && kk(!0), mk = Qk) : Qk !== mk && (mk = Qk, kk(Qk))
+    const KG = {
+        current: lG,
+        watch: VV => {
+          let GV = lG(),
+            FV = fG();
+          return (0, QV.t)((() => {
+            const kV = lG(),
+              iV = fG(),
+              lV = null !== iV && null !== FV && iV !== FV;
+            FV = iV, lV ? (GV || VV(!0), VV(!1), kV && VV(!0), GV = kV) : kV !== GV && (GV = kV, VV(kV))
           }))
         }
       },
-      dm = {
+      yG = {
         states: {
-          ...cm("states"),
-          localPlayerAlive: Jm
+          ...iG("states"),
+          localPlayerAlive: KG
         },
         events: {
-          ...cm("events"),
+          ...iG("events"),
           localPlayerAliveSet: {
-            watch: Jm.watch
+            watch: KG.watch
           }
         },
         commands: {
-          ...cm("commands"),
+          ...iG("commands"),
           respawn: () => {
-            var kk;
-            null === (kk = (0, mm.i)()) || void 0 === kk || kk.respawn()
+            var VV;
+            null === (VV = (0, VG.g)()) || void 0 === VV || VV.respawn()
           },
-          playEmote: kk => {
-            var mk;
-            null === (mk = (0, mm.i)()) || void 0 === mk || mk.send(Qm.b.PlayEmote, (0, Qm.C)({
-              ij: kk
+          playEmote: VV => {
+            var GV;
+            null === (GV = (0, VG.g)()) || void 0 === GV || GV.send(FG.e.PlayEmote, (0, FG.L)({
+              Qd: VV
             }))
           },
-          applyTemporaryThirdPerson: kk => {
-            var mk;
+          applyTemporaryThirdPerson: VV => {
+            var GV;
             let {
-              durationMs: Gk
-            } = kk;
-            null === (mk = (0, mm.i)()) || void 0 === mk || mk.thirdPersonFor(Gk)
+              durationMs: FV
+            } = VV;
+            null === (GV = (0, VG.g)()) || void 0 === GV || GV.thirdPersonFor(FV)
           },
-          bindCustomButtonKeys: kk => {
-            var mk;
-            null === (mk = (0, mm.i)()) || void 0 === mk || mk.bindCustomButtonKeys(kk)
+          bindCustomButtonKeys: VV => {
+            var GV;
+            null === (GV = (0, VG.g)()) || void 0 === GV || GV.bindCustomButtonKeys(VV)
           },
-          pressCustomButton: kk => {
+          pressCustomButton: VV => {
             let {
-              id: mk,
-              down: Gk
-            } = kk;
-            const Qk = (0, mm.i)();
-            !0 === (null === Qk || void 0 === Qk ? void 0 : Qk.pressCustomButton(mk, Gk)) && Gk && Qk.predictSpectatorSwitch(mk, sk.c.get("_spectatorSwitch"))
+              id: GV,
+              down: FV
+            } = VV;
+            const kV = (0, VG.g)();
+            !0 === (null === kV || void 0 === kV ? void 0 : kV.pressCustomButton(GV, FV)) && FV && kV.predictSpectatorSwitch(GV, hV.b.get("_spectatorSwitch"))
           },
           setLookSensitivity: () => {},
-          wakeUp: kk => {
-            const mk = (0, Qm.O)({
-                nJ: kk
+          wakeUp: VV => {
+            const GV = (0, FG.V)({
+                Mf: VV
               }),
-              Gk = () => {
-                const kk = (0, mm.i)();
-                return !(null !== kk && void 0 !== kk && kk.isSessionLive) || kk.send(Qm.b.StopSleeping, mk)
+              FV = () => {
+                const VV = (0, VG.g)();
+                return !(null !== VV && void 0 !== VV && VV.isSessionLive) || VV.send(FG.e.StopSleeping, GV)
               };
-            if (!Gk()) {
-              const kk = (0, km.x)((() => {
-                Gk() && kk()
+            if (!FV()) {
+              const VV = (0, QV.t)((() => {
+                FV() && VV()
               }))
             }
           },
-          setCameraZoom: kk => {
-            var mk;
-            null === (mk = (0, mm.i)()) || void 0 === mk || mk.setCameraZoom(kk)
+          setCameraZoom: VV => {
+            var GV;
+            null === (GV = (0, VG.g)()) || void 0 === GV || GV.setCameraZoom(VV)
           }
         },
-        queries: cm("queries"),
+        queries: iG("queries"),
         lookups: {
-          ...cm("lookups"),
+          ...iG("lookups"),
           cameraZoom: () => {
-            var kk, mk;
-            return null !== (kk = null === (mk = (0, mm.i)()) || void 0 === mk ? void 0 : mk.cameraZoom()) && void 0 !== kk ? kk : 0
+            var VV, GV;
+            return null !== (VV = null === (GV = (0, VG.g)()) || void 0 === GV ? void 0 : GV.cameraZoom()) && void 0 !== VV ? VV : 0
           }
         }
       };
-    var Zm = Gk(41806),
-      jm = Gk(7234),
-      Mm = Gk(41796),
-      nm = Gk(41802),
-      em = Gk(44128),
-      Xm = Gk(1484),
-      Um = Gk(119),
-      gm = Gk(6937),
-      lm = Gk(3391),
-      pm = Gk(1393);
-    const qm = {
-      Ex: () => (0, Xm.i)(),
-      inbuiltOverwritten: () => gm.f,
-      reflectApplyHit: () => pm.b,
-      definerHit: () => Um.currentUrl.c,
-      emitReplaced: () => (0, Jk.c)(),
-      confirmMesh: () => (0, lm.d)(),
-      confirmMeshHitStack: () => (0, lm.e)()
+    var IG = FV(41840),
+      dG = FV(7290),
+      XG = FV(41835),
+      MG = FV(41838),
+      LG = FV(44127),
+      jG = FV(1625),
+      RG = FV(130),
+      eG = FV(7001),
+      gG = FV(3399),
+      YG = FV(1512);
+    const wG = {
+      ZK: () => (0, jG.f)(),
+      inbuiltOverwritten: () => eG.d,
+      reflectApplyHit: () => YG.b,
+      definerHit: () => RG.currentUrl.c,
+      emitReplaced: () => (0, yV.d)(),
+      confirmMesh: () => (0, gG.d)(),
+      confirmMeshHitStack: () => (0, gG.f)()
     };
-    var Cm = Gk(41811),
-      om = Gk(44141);
-    var Rm = Gk(19),
-      Pm = Gk(2581),
-      Lm = Gk(2560),
-      im = Gk(2638),
-      Im = Gk(1424),
-      Tm = Gk(1480),
-      Sm = Gk(41596);
+    var oG = FV(41844),
+      OG = FV(44131);
+    var tG = FV(21),
+      qG = FV(2653),
+      AG = FV(2619),
+      TG = FV(2698),
+      cG = FV(1565),
+      pG = FV(1623),
+      aG = FV(41610);
 
-    function um() {
-      return Tm.e.get().getCurrentLanguageCode()
+    function BG() {
+      return pG.f.get().getCurrentLanguageCode()
     }
 
-    function Dm(kk) {
-      const mk = () => {
-        kk({
-          translate: (kk, mk) => (0, Im.u)(um(), kk, mk),
-          keyBindingText: kk => {
-            const mk = (0, Lm.t)(kk, Rm.b.get("isTouchScreen"));
-            return null !== mk ? (0, Im.y)(um(), mk.translationKey, mk.params) : (0, Lm.o)((0, Lm.s)(kk))
+    function mG(VV) {
+      const GV = () => {
+        VV({
+          translate: (VV, GV) => (0, cG.z)(BG(), VV, GV),
+          keyBindingText: VV => {
+            const GV = (0, AG.s)(VV, tG.e.get("isTouchScreen"));
+            return null !== GV ? (0, cG.A)(BG(), GV.translationKey, GV.params) : (0, AG.n)((0, AG.p)(VV))
           },
-          socialBadge: im.f,
-          hiddenNames: Pm.d.shown,
-          loadsFontRest: (0, Sm.e)(um())
+          socialBadge: TG.h,
+          hiddenNames: qG.b.shown,
+          loadsFontRest: (0, aG.d)(BG())
         })
       };
-      let Gk = !1;
-      const Qk = () => {
-        const kk = um();
-        (0, Im.m)(kk).then((() => {
-          Gk || kk !== um() || mk()
+      let FV = !1;
+      const kV = () => {
+        const VV = BG();
+        (0, cG.n)(VV).then((() => {
+          FV || VV !== BG() || GV()
         }))
       };
-      let hk = (0, im.i)();
-      mk(), Qk();
-      const ck = [(0, Tm.f)((() => {
-        mk(), Qk()
-      })), (0, Jk.n)("customBindingsChanged", mk), (0, Jk.n)("appManagerUpdated|isTouchScreen", mk), (0, im.b)((() => {
-        const kk = (0, im.i)();
-        kk !== hk && (hk = kk, mk())
-      })), Pm.d.subscribe(mk)];
+      let iV = (0, TG.k)();
+      GV(), kV();
+      const lV = [(0, pG.g)((() => {
+        GV(), kV()
+      })), (0, yV.m)("customBindingsChanged", GV), (0, yV.m)("appManagerUpdated|isTouchScreen", GV), (0, TG.b)((() => {
+        const VV = (0, TG.k)();
+        VV !== iV && (iV = VV, GV())
+      })), qG.b.subscribe(GV)];
       return () => {
-        Gk = !0;
-        for (const kk of ck) kk()
+        FV = !0;
+        for (const VV of lV) VV()
       }
     }
-    var am = Gk(1432),
-      wm = Gk(43876),
-      Em = Gk(41876);
-    const Ym = {
+    var DG = FV(1570),
+      CG = FV(43838),
+      UG = FV(41904);
+    const JG = {
       general: {
         ok: "OK",
         tryAgain: "Try Again",
@@ -2677,397 +2677,400 @@ export const modules = {
         graphicsLostStillHelp: "Still blocked. Press your browser\u2019s reload button, or restart your browser.",
         stillBlockedHelpApp: "Still blocked. Close the app fully, then open it again."
       },
-      wasmScreens: am.wasmScreens
+      wasmScreens: DG.wasmScreens
     };
-    let Om = null;
+    let EG = null;
 
-    function Km(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      return null === Om ? function(kk) {
-        var mk, Gk;
-        let Qk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const [hk, ck] = kk.split(":"), xk = null !== (mk = null === (Gk = Ym[hk]) || void 0 === Gk ? void 0 : Gk[ck]) && void 0 !== mk ? mk : kk;
-        return xk.replace(/\{\{(\w+)\}\}/g, ((kk, mk) => {
-          var Gk;
-          return null !== (Gk = Qk[mk]) && void 0 !== Gk ? Gk : kk
+    function uG(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      return null === EG ? function(VV) {
+        var GV, FV;
+        let kV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const [iV, lV] = VV.split(":"), fV = null !== (GV = null === (FV = JG[iV]) || void 0 === FV ? void 0 : FV[lV]) && void 0 !== GV ? GV : VV;
+        return fV.replace(/\{\{(\w+)\}\}/g, ((VV, GV) => {
+          var FV;
+          return null !== (FV = kV[GV]) && void 0 !== FV ? FV : VV
         }))
-      }(kk, mk) : Om(kk, mk)
+      }(VV, GV) : EG(VV, GV)
     }
 
-    function bm(kk, mk) {
-      (0, wm.e)();
-      const Gk = document.createElement("div");
-      Gk.setAttribute("role", "alertdialog"), Gk.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);font:16px sans-serif;color:#fff";
-      const Qk = document.createElement("div");
-      Qk.style.cssText = "max-width:28rem;padding:1.5rem;background:#1c2333;text-align:center";
-      const hk = document.createElement("h2");
-      hk.textContent = Km(kk.title);
-      const ck = document.createElement("p");
-      if (ck.textContent = Km(kk.help, kk.helpValues), ck.style.whiteSpace = "pre-line", Qk.append(hk, ck), kk.discordLink) {
-        const kk = document.createElement("a");
-        kk.href = Em.c, kk.target = "_blank", kk.rel = "noreferrer", kk.style.color = "#8ab4ff", kk.textContent = Km("wasmScreens:reportOnDiscord"), Qk.append(kk)
+    function rG(VV, GV) {
+      (0, CG.e)();
+      const FV = document.createElement("div");
+      FV.setAttribute("role", "alertdialog"), FV.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);font:16px sans-serif;color:#fff";
+      const kV = document.createElement("div");
+      kV.style.cssText = "max-width:28rem;padding:1.5rem;background:#1c2333;text-align:center";
+      const iV = document.createElement("h2");
+      iV.textContent = uG(VV.title);
+      const lV = document.createElement("p");
+      if (lV.textContent = uG(VV.help, VV.helpValues), lV.style.whiteSpace = "pre-line", kV.append(iV, lV), VV.discordLink) {
+        const VV = document.createElement("a");
+        VV.href = UG.b, VV.target = "_blank", VV.rel = "noreferrer", VV.style.color = "#8ab4ff", VV.textContent = uG("wasmScreens:reportOnDiscord"), kV.append(VV)
       }
-      const xk = document.createElement("div");
-      return xk.style.cssText = "display:flex;gap:1rem;justify-content:center;margin-top:1.5rem", Qk.append(xk), Gk.append(Qk), document.body.append(Gk), new Promise((Qk => {
-        const hk = kk => {
-            null === mk || void 0 === mk || mk.removeEventListener("abort", ck), Gk.remove(), Qk(kk)
+      const fV = document.createElement("div");
+      return fV.style.cssText = "display:flex;gap:1rem;justify-content:center;margin-top:1.5rem", kV.append(fV), FV.append(kV), document.body.append(FV), new Promise((kV => {
+        const iV = VV => {
+            null === GV || void 0 === GV || GV.removeEventListener("abort", lV), FV.remove(), kV(VV)
           },
-          ck = () => {
-            hk(!1)
+          lV = () => {
+            iV(!1)
           };
-        null === mk || void 0 === mk || mk.addEventListener("abort", ck, {
+        null === GV || void 0 === GV || GV.addEventListener("abort", lV, {
           once: !0
         });
-        const Hk = (kk, mk) => {
-          const Gk = document.createElement("button");
-          Gk.textContent = Km(kk), Gk.style.cssText = "padding:0.5rem 1.25rem;font:inherit", Gk.addEventListener("click", (() => {
-            hk(mk)
-          })), xk.append(Gk)
+        const KV = (VV, GV) => {
+          const FV = document.createElement("button");
+          FV.textContent = uG(VV), FV.style.cssText = "padding:0.5rem 1.25rem;font:inherit", FV.addEventListener("click", (() => {
+            iV(GV)
+          })), fV.append(FV)
         };
-        null !== kk.cancel && Hk(kk.cancel, !1), Hk(kk.confirm, !0)
+        null !== VV.cancel && KV(VV.cancel, !1), KV(VV.confirm, !0)
       }))
     }
-    var tm = Gk(13090),
-      Bm = Gk(749),
-      Nm = Gk(757),
-      Wm = Gk(2609),
-      Vm = Gk(3358),
-      zm = Gk(44099),
-      Am = Gk(3363);
-    const ym = ["none", "idle", "now"];
+    var ZG = FV(13123),
+      WG = FV(479),
+      vG = FV(167),
+      SG = FV(2678),
+      PG = FV(3374),
+      HG = FV(44090),
+      nG = FV(3376);
+    const xG = ["none", "idle", "now"];
 
-    function Fm() {
-      const kk = () => (0, Vm.u)();
+    function sG() {
+      const VV = () => (0, PG.D)();
       return {
-        memoryBytes: () => (0, Vm.o)().buffer.byteLength,
-        reserveUpFront: mk => kk().EM(mk),
-        reserveAhead: mk => kk().wM(mk),
-        setCeiling: mk => {
-          kk().YM(mk)
+        memoryBytes: () => (0, PG.v)().buffer.byteLength,
+        reserveUpFront: GV => VV().EM(GV),
+        reserveAhead: GV => VV().mM(GV),
+        setCeiling: GV => {
+          VV().uM(GV)
         },
-        lowWater: () => ym[kk().aM()] ?? "none",
-        stats: () => function(kk) {
-          const mk = new Uint32Array((0, Vm.o)().buffer, kk, 17),
-            Gk = kk => mk[kk] ?? 0,
-            Qk = kk => ({
-              upFront: Gk(kk),
-              ahead: Gk(kk + 1),
-              onDemandInFrame: Gk(kk + 2),
-              onDemand: Gk(kk + 3)
+        lowWater: () => xG[VV().aM()] ?? "none",
+        stats: () => function(VV) {
+          const GV = new Uint32Array((0, PG.v)().buffer, VV, 17),
+            FV = VV => GV[VV] ?? 0,
+            kV = VV => ({
+              upFront: FV(VV),
+              ahead: FV(VV + 1),
+              onDemandInFrame: FV(VV + 2),
+              onDemand: FV(VV + 3)
             });
           return {
-            memoryBytes: Gk(0),
-            initialBytes: Gk(1),
-            liveBytes: Gk(2),
-            peakLiveBytes: Gk(3),
-            headroomBytes: Gk(4),
-            unusedBytes: Gk(5),
-            ceilingBytes: Gk(6),
-            reservesRefused: Gk(7),
-            grows: Qk(8),
-            grownBytes: Qk(12),
-            allocationsRefused: Gk(16)
+            memoryBytes: FV(0),
+            initialBytes: FV(1),
+            liveBytes: FV(2),
+            peakLiveBytes: FV(3),
+            headroomBytes: FV(4),
+            unusedBytes: FV(5),
+            ceilingBytes: FV(6),
+            reservesRefused: FV(7),
+            grows: kV(8),
+            grownBytes: kV(12),
+            allocationsRefused: FV(16)
           }
-        }(kk().bM()),
-        takeBallast: () => kk().tM(),
-        takePressure: () => kk().NM()
+        }(VV().rM()),
+        takeBallast: () => VV().WM(),
+        takePressure: () => VV().vM()
       }
     }
-    var fm = Gk(7574),
-      rm = Gk(6052);
-    var sm = Gk(44061),
-      kG = Gk(1567),
-      mG = Gk(2418),
-      GG = Gk(1569),
-      QG = Gk(5836),
-      hG = Gk(42122),
-      cG = Gk(42086),
-      xG = Gk(42091),
-      HG = Gk(808);
-    var JG = Gk(6284);
-    let dG = null;
-    var ZG = Gk(1439),
-      jG = Gk(1450),
-      MG = Gk(2449),
-      nG = Gk(6816),
-      eG = Gk(6903),
-      XG = Gk(6435),
-      UG = Gk(63),
-      gG = Gk(994),
-      lG = Gk(2423),
-      pG = Gk(990),
-      qG = Gk(12919),
-      CG = Gk(980),
-      oG = Gk(44150),
-      RG = Gk(7777),
-      PG = Gk(42479),
-      LG = Gk(6835),
-      iG = Gk(5934);
-    const IG = "webGpuHiddenKillRetry",
-      TG = 144e5;
-    var vG = Gk(44153);
+    var NG = FV(7670),
+      zG = FV(6047);
+    var bG = FV(44042),
+      hG = FV(1708),
+      QG = FV(2517),
+      VF = FV(1717),
+      GF = FV(5816),
+      FF = FV(42162),
+      kF = FV(42116),
+      iF = FV(42121),
+      lF = FV(838);
+    var fF = FV(6310);
+    let KF = null;
+    var yF = FV(1572),
+      IF = FV(1591),
+      dF = FV(2534),
+      XF = FV(6876),
+      MF = FV(6973),
+      LF = FV(6462),
+      jF = FV(69),
+      RF = FV(1042),
+      eF = FV(2520),
+      gF = FV(1035),
+      YF = FV(12947),
+      wF = FV(1021),
+      oF = FV(44135),
+      OF = FV(7854),
+      tF = FV(42481),
+      qF = FV(6889),
+      AF = FV(5921);
+    const TF = "webGpuHiddenKillRetry",
+      cF = 144e5;
+    var pF = FV(44138);
 
-    function SG(kk) {
+    function aF(VV) {
       let {
-        surface: mk,
-        backend: Gk
-      } = kk;
-      const Qk = (hk = mk.width, ck = mk.height, Math.max(0, hk) * Math.max(0, ck) * 8);
-      var hk, ck;
-      if ("webgl" !== Gk && "webgl1" !== Gk) return Qk;
+        surface: GV,
+        backend: FV
+      } = VV;
+      const kV = (iV = GV.width, lV = GV.height, Math.max(0, iV) * Math.max(0, lV) * 8);
+      var iV, lV;
+      if ("webgl" !== FV && "webgl1" !== FV) return kV;
       try {
-        var xk;
-        const kk = mk,
-          Qk = "webgl" === Gk ? kk.getContext("webgl2") : kk.getContext("webgl");
-        null === Qk || void 0 === Qk || null === (xk = Qk.getExtension("WEBGL_lose_context")) || void 0 === xk || xk.loseContext()
+        var fV;
+        const VV = GV,
+          kV = "webgl" === FV ? VV.getContext("webgl2") : VV.getContext("webgl");
+        null === kV || void 0 === kV || null === (fV = kV.getExtension("WEBGL_lose_context")) || void 0 === fV || fV.loseContext()
       } catch {}
-      return Qk
+      return kV
     }
-    var uG = Gk(6843);
+    var BF = FV(6902);
 
-    function DG(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => document.createElement("canvas");
+    function mF(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => document.createElement("canvas");
       try {
-        var Gk;
-        const Qk = mk(),
-          hk = kk ? Qk.getContext("webgl") : Qk.getContext("webgl2");
-        return null !== hk && (null === (Gk = hk.getExtension("WEBGL_lose_context")) || void 0 === Gk || Gk.loseContext(), !0)
+        var FV;
+        const kV = GV(),
+          iV = VV ? kV.getContext("webgl") : kV.getContext("webgl2");
+        return null !== iV && (null === (FV = iV.getExtension("WEBGL_lose_context")) || void 0 === FV || FV.loseContext(), !0)
       } catch {
         return !1
       }
     }
-    var aG = Gk(44088),
-      wG = Gk(42070);
-    const EG = (YG = function(kk) {
-      const mk = new URLSearchParams(kk).get("wasmFill");
-      return "any" === mk || "cores" === mk ? mk : null
-    }("undefined" === typeof window ? "" : window.location.search), OG = HG.d.wasm_fill_any_cores_v1, null !== YG ? "any" === YG : "any_cores" === OG);
-    var YG, OG;
-    const KG = "[bloxd-wasm-client]",
-      bG = [6e4, 12e4];
-    let tG, BG = null;
+    var DF = FV(44073),
+      CF = FV(42091);
+    const UF = (JF = function(VV) {
+      const GV = new URLSearchParams(VV).get("wasmFill");
+      return "any" === GV || "cores" === GV ? GV : null
+    }("undefined" === typeof window ? "" : window.location.search), EF = lF.e.wasm_fill_any_cores_v1, null !== JF ? "any" === JF : "any_cores" === EF);
+    var JF, EF;
+    const uF = "[bloxd-wasm-client]",
+      rF = [6e4, 12e4];
+    let ZF, WF = null;
 
-    function NG(kk, mk) {
-      clearTimeout(tG), BG = kk;
-      const Gk = (kk, Qk, hk) => {
-        tG = setTimeout((() => {
+    function vF(VV, GV) {
+      clearTimeout(ZF), WF = VV;
+      const FV = (VV, kV, iV) => {
+        ZF = setTimeout((() => {
           const {
-            due: hk,
-            filledBefore: ck
-          } = (0, aG.b)(), xk = function(kk, mk, Gk) {
-            if (!(0, wG.b)(EG)) return "gate";
-            const Qk = kk.joined();
-            return null === Qk ? "no-game" : Qk !== BG ? "other-game" : kk.halted() ? "halted" : mk > 0 ? null : Gk > 0 ? "filled-before" : "none-listed"
-          }(mk, hk, ck);
-          if ((0, lk.logClientMeasurement)("wasm_cache_fill", {
-              due: hk,
-              filledBefore: ck,
-              atS: Qk / 1e3
+            due: iV,
+            filledBefore: lV
+          } = (0, DF.e)(), fV = function(VV, GV, FV) {
+            if (!(0, CF.c)(UF)) return "gate";
+            const kV = VV.joined();
+            return null === kV ? "no-game" : kV !== WF ? "other-game" : VV.halted() ? "halted" : GV > 0 ? null : FV > 0 ? "filled-before" : "none-listed"
+          }(GV, iV, lV);
+          if ((0, YV.logClientMeasurement)("wasm_cache_fill", {
+              due: iV,
+              filledBefore: lV,
+              atS: kV / 1e3
             }, {
-              result: null !== xk && void 0 !== xk ? xk : "filling"
-            }), null === xk) {
-            console.info(`${KG} wasm cache fill: downloading ${hk} module(s) for the HTTP cache, ${Qk/1e3} s after playable`);
-            const kk = performance.now();
-            return void(0, aG.e)().then((mk => {
+              result: null !== fV && void 0 !== fV ? fV : "filling"
+            }), null === fV) {
+            console.info(`${uF} wasm cache fill: downloading ${iV} module(s) for the HTTP cache, ${kV/1e3} s after playable`);
+            const VV = performance.now();
+            return void(0, DF.g)().then((GV => {
               let {
-                downloaded: Gk,
-                failed: Qk
-              } = mk;
-              const hk = (0, aG.b)().due,
-                ck = Math.round(performance.now() - kk),
-                xk = Qk > 0 ? "failed" : hk > 0 ? "left" : "filled";
-              (0, lk.logClientMeasurement)("wasm_cache_fill_done", {
-                downloaded: Gk,
-                failed: Qk,
-                left: hk,
-                ms: ck
+                downloaded: FV,
+                failed: kV
+              } = GV;
+              const iV = (0, DF.e)().due,
+                lV = Math.round(performance.now() - VV),
+                fV = kV > 0 ? "failed" : iV > 0 ? "left" : "filled";
+              (0, YV.logClientMeasurement)("wasm_cache_fill_done", {
+                downloaded: FV,
+                failed: kV,
+                left: iV,
+                ms: lV
               }, {
-                result: xk
-              }), console.info(`${KG} wasm cache fill ${xk}: ${Gk} downloaded, ${Qk} failed, ${hk} still due, ${ck} ms`)
+                result: fV
+              }), console.info(`${uF} wasm cache fill ${fV}: ${FV} downloaded, ${kV} failed, ${iV} still due, ${lV} ms`)
             }))
           }
-          const Hk = "gate" === xk ? void 0 : bG[kk + 1],
-            Jk = `${KG} wasm cache fill skipped: ${xk}, ${Qk/1e3} s after playable, ${`${hk} module(s) due, ${ck} filled before`}${void 0===Hk?"":"; checking again later"}`;
-          "none-listed" === xk || "filled-before" === xk ? console.info(Jk) : "gate" !== xk && console.warn(Jk), void 0 !== Hk && Gk(kk + 1, Hk, Hk - Qk)
-        }), hk)
+          const KV = "gate" === fV ? void 0 : rF[VV + 1],
+            yV = `${uF} wasm cache fill skipped: ${fV}, ${kV/1e3} s after playable, ${`${iV} module(s) due, ${lV} filled before`}${void 0===KV?"":"; checking again later"}`;
+          "none-listed" === fV || "filled-before" === fV ? console.info(yV) : "gate" !== fV && console.warn(yV), void 0 !== KV && FV(VV + 1, KV, KV - kV)
+        }), iV)
       };
-      Gk(0, bG[0], bG[0])
+      FV(0, rF[0], rF[0])
     }
-    var WG = Gk(41721),
-      VG = Gk(1104);
-    const zG = {
+    var SF = FV(41760),
+      PF = FV(1173);
+    const HF = {
       wasmNetReady: null,
       wasmSessionReady: null,
       serverSilenceExcused: null
     };
-    var AG = Gk(44155);
-    class yG {
-      constructor(kk, mk, Gk) {
-        this.showView = kk, this.holdForAd = mk, this.render = Gk
+    var nF = FV(44142);
+    class xF {
+      constructor(VV, GV, FV) {
+        this.showView = VV, this.holdForAd = GV, this.render = FV
       }
       pointerUnlockRequestsChanged() {
-        (0, oG.C)()
+        (0, oF.O)()
+      }
+      untilPointerLockSettled() {
+        return (0, oF.bb)()
       }
       pointerLockDebugEntries() {
         return [{
           label: "Locked to the canvas",
-          value: String((0, oG.q)())
+          value: String((0, oF.C)())
         }]
       }
-      setGameViewShown(kk) {
-        this.showView(kk)
+      setGameViewShown(VV) {
+        this.showView(VV)
       }
-      setGameView(kk) {
-        (0, AG.i)(kk)
+      setGameView(VV) {
+        (0, nF.j)(VV)
       }
-      videoAdHold(kk, mk) {
-        this.holdForAd(kk, mk)
+      videoAdHold(VV, GV) {
+        this.holdForAd(VV, GV)
       }
       gameRender() {
         return this.render()
       }
     }
-    class FG {
-      leave(kk) {
-        ! function(kk) {
-          if (null !== (0, nk.c)().websocketUrl) try {
-            (0, km.O)().leaveGame(kk)
+    class sF {
+      leave(VV) {
+        ! function(VV) {
+          if (null !== (0, LV.b)().websocketUrl) try {
+            (0, QV.B)().leaveGame(VV)
           } finally {
-            (0, nk.q)({
+            (0, LV.o)({
               websocketUrl: null
             })
           }
-        }(kk)
+        }(VV)
       }
       isReplay() {
         return !1
       }
     }
-    class fG {
-      constructor(kk) {
-        this.workMs = kk
+    class NF {
+      constructor(VV) {
+        this.workMs = VV
       }
-      watchFrameStarts(kk) {
-        return (0, km.s)(kk)
+      watchFrameStarts(VV) {
+        return (0, QV.r)(VV)
       }
-      watchFrames(kk) {
-        return (0, km.r)(kk)
+      watchFrames(VV) {
+        return (0, QV.p)(VV)
       }
-      watchTicks(kk) {
-        return (0, km.x)(kk)
+      watchTicks(VV) {
+        return (0, QV.t)(VV)
       }
       frameWorkMs() {
         return this.workMs()
       }
     }
-    var rG = Gk(41889),
-      sG = Gk(1731),
-      kQ = Gk(44162);
+    var zF = FV(41919),
+      bF = FV(1841),
+      hF = FV(44144);
 
-    function mQ(kk) {
-      return kk >= 0 ? Math.min(1, kk) : 0
+    function QF(VV) {
+      return VV >= 0 ? Math.min(1, VV) : 0
     }
 
-    function GQ(kk, mk) {
+    function Vk(VV, GV) {
       const {
-        fade: Gk
-      } = kk;
-      return null === Gk || mk - Gk.at >= Gk.ms ? kk.volume : Gk.from + (kk.volume - Gk.from) * Math.max(0, (mk - Gk.at) / Gk.ms)
+        fade: FV
+      } = VV;
+      return null === FV || GV - FV.at >= FV.ms ? VV.volume : FV.from + (VV.volume - FV.from) * Math.max(0, (GV - FV.at) / FV.ms)
     }
 
-    function QQ(kk) {
-      const mk = Object.entries(kk),
-        Gk = new Uint32Array(mk.length);
-      let Qk = 0;
-      for (const [xk, [, Hk]] of mk.entries()) Gk[xk] = Hk.length, Qk += Hk.length;
-      const hk = new Float64Array(3 * Qk);
-      let ck = 0;
-      for (const [, xk] of mk)
-        for (const kk of xk) hk.set(kk, ck), ck += 3;
+    function Gk(VV) {
+      const GV = Object.entries(VV),
+        FV = new Uint32Array(GV.length);
+      let kV = 0;
+      for (const [fV, [, KV]] of GV.entries()) FV[fV] = KV.length, kV += KV.length;
+      const iV = new Float64Array(3 * kV);
+      let lV = 0;
+      for (const [, fV] of GV)
+        for (const VV of fV) iV.set(VV, lV), lV += 3;
       return {
-        blocks: mk.map((kk => {
-          let [mk] = kk;
-          return mk
+        blocks: GV.map((VV => {
+          let [GV] = VV;
+          return GV
         })).join("\0"),
-        counts: Gk,
-        values: hk
+        counts: FV,
+        values: iV
       }
     }
-    class hQ {
-      constructor(kk, mk) {
-        this.core = kk, this.warn = mk, this.latest = 0
+    class Fk {
+      constructor(VV, GV) {
+        this.core = VV, this.warn = GV, this.latest = 0
       }
       async feed() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cQ;
-        const mk = ++this.latest;
-        let Gk;
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kk;
+        const GV = ++this.latest;
+        let FV;
         try {
-          Gk = await kk()
-        } catch (Qk) {
-          return void(this.core.isStopped || mk !== this.latest || this.warn("the block colours didn't load, so block particles draw grey", Qk))
+          FV = await VV()
+        } catch (kV) {
+          return void(this.core.isStopped || GV !== this.latest || this.warn("the block colours didn't load, so block particles draw grey", kV))
         }
-        mk === this.latest && (this.core.setBlockColours(Gk) || this.core.isStopped || this.warn("the core refused the block colours: block particles draw grey"))
+        GV === this.latest && (this.core.setBlockColours(FV) || this.core.isStopped || this.warn("the core refused the block colours: block particles draw grey"))
       }
     }
-    async function cQ() {
-      return QQ((await Gk.e(9).then((() => Gk(39389)))).averageColors)
+    async function kk() {
+      return Gk((await FV.e(9).then((() => FV(39539)))).averageColors)
     }
-    var xQ = Gk(7786),
-      HQ = Gk(7791),
-      JQ = Gk(41746),
-      dQ = Gk(6245),
-      ZQ = Gk(41883),
-      jQ = Gk(41705),
-      MQ = Gk(741),
-      nQ = Gk(9897),
-      eQ = Gk(732),
-      XQ = Gk(450),
-      UQ = Gk(41639);
-    const gQ = [3e4, 12e4, 3e5];
-    class lQ extends Error {}
-    const pQ = {
-      mobTypes: MQ.i,
-      vehicleTypes: nQ.c,
-      mobAiStates: MQ.h,
-      playerPoses: eQ.h
+    var ik = FV(7861),
+      lk = FV(7867),
+      fk = FV(41782),
+      Kk = FV(6270),
+      yk = FV(41913),
+      Ik = FV(41735),
+      dk = FV(463),
+      Xk = FV(9939),
+      Mk = FV(460),
+      Lk = FV(169),
+      jk = FV(41665);
+    const Rk = [3e4, 12e4, 3e5];
+    class ek extends Error {}
+    const gk = {
+      mobTypes: dk.m,
+      vehicleTypes: Xk.c,
+      mobAiStates: dk.i,
+      playerPoses: Mk.l
     };
-    var qQ = Gk(41625),
-      CQ = Gk(41648),
-      oQ = Gk(41670);
+    var Yk = FV(41648),
+      wk = FV(41669),
+      Ok = FV(41694);
 
-    function RQ(kk) {
-      return String(Math.max(0, Math.round(kk)))
+    function tk(VV) {
+      return String(Math.max(0, Math.round(VV)))
     }
-    var PQ = Gk(41740),
-      LQ = Gk(44169),
-      iQ = Gk(1199),
-      IQ = Gk(10528),
-      TQ = Gk(44174),
-      vQ = Gk(44176),
-      SQ = Gk(3415),
-      uQ = Gk(1542);
-    const DQ = "Reconnecting";
-    class aQ {
-      constructor(kk) {
-        this.hooks = kk, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+    var qk = FV(41773),
+      Ak = FV(44150),
+      Tk = FV(1311),
+      ck = FV(10541),
+      pk = FV(44152),
+      ak = FV(44155),
+      Bk = FV(3428),
+      mk = FV(1690);
+    const Dk = "Reconnecting";
+    class Ck {
+      constructor(VV) {
+        this.hooks = VV, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
           "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = kk => {
-          kk.persisted || this.leave()
-        }, this.controller = new SQ.g((mk => kk.reconnect(mk)), {
-          isSessionLive: () => !this.ended && kk.isLive(),
-          onPhaseChanged: kk => {
-            this.onPhaseChanged(kk)
+        }, this.onPageHide = VV => {
+          VV.persisted || this.leave()
+        }, this.controller = new Bk.f((GV => VV.reconnect(GV)), {
+          isSessionLive: () => !this.ended && VV.isLive(),
+          onPhaseChanged: VV => {
+            this.onPhaseChanged(VV)
           },
-          onReconnected: mk => {
-            kk.onReconnected(mk)
+          onReconnected: GV => {
+            VV.onReconnected(GV)
           },
-          onGaveUp: mk => {
-            !this.ended && kk.isLive() && kk.onGaveUp(this.sessionBased, mk)
+          onGaveUp: GV => {
+            !this.ended && VV.isLive() && VV.onGaveUp(this.sessionBased, GV)
           }
         })
       }
-      onInitialInfo(kk, mk) {
-        this.graceMs = kk, this.sessionBased = mk
+      onInitialInfo(VV, GV) {
+        this.graceMs = VV, this.sessionBased = GV
       }
       canHoldSeat() {
         return this.graceMs > 0 && !this.ended
@@ -3075,8 +3078,8 @@ export const modules = {
       isResuming() {
         return "connected" !== this.controller.phase
       }
-      onConnectionLost(kk) {
-        this.ended || this.controller.onConnectionLost(kk, this.graceMs)
+      onConnectionLost(VV) {
+        this.ended || this.controller.onConnectionLost(VV, this.graceMs)
       }
       onResuming() {
         this.ended || this.controller.onResuming()
@@ -3085,50 +3088,50 @@ export const modules = {
         this.controller.stop()
       }
       leave() {
-        const kk = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          mk = this.controller.heldToken;
-        this.end(), kk && "" !== mk && this.hooks.releaseSeat(mk)
+        const VV = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          GV = this.controller.heldToken;
+        this.end(), VV && "" !== GV && this.hooks.releaseSeat(GV)
       }
       end() {
         this.ended = !0, this.controller.stop()
       }
-      onPhaseChanged(kk) {
-        const mk = (0, SQ.G)(kk);
-        mk !== this.stopped && (this.stopped = mk, this.hooks.freeze(mk));
-        const Gk = "frozen" === kk || "resuming" === kk && this.frozen;
-        Gk && !this.frozen ? (0, uQ.C)(DQ, {
+      onPhaseChanged(VV) {
+        const GV = (0, Bk.E)(VV);
+        GV !== this.stopped && (this.stopped = GV, this.hooks.freeze(GV));
+        const FV = "frozen" === VV || "resuming" === VV && this.frozen;
+        FV && !this.frozen ? (0, mk.w)(Dk, {
           overridesPause: !0
-        }) : !Gk && this.frozen && (0, uQ.y)(DQ), this.frozen = Gk, this.setListening("connected" !== kk), Jk.l.Ij(SQ.B, Gk ? "frozen" : kk)
+        }) : !FV && this.frozen && (0, mk.u)(Dk), this.frozen = FV, this.setListening("connected" !== VV), yV.i.wX(Bk.x, FV ? "frozen" : VV)
       }
-      setListening(kk) {
-        kk !== this.listening && (this.listening = kk, kk ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      setListening(VV) {
+        VV !== this.listening && (this.listening = VV, VV ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
-    var wQ = Gk(7637),
-      EQ = Gk(4210);
-    const YQ = EQ.z.KeysDisabled | EQ.z.LookFrozen | EQ.z.ClicksSuppressed,
-      OQ = SQ.j;
-    var KQ = (0, vQ.e)("resumingConn");
-    class bQ {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.shell = kk, this.now = mk, this.session = void 0, this.attempt = null, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, Object.defineProperty(this, KQ, {
+    var Uk = FV(7735),
+      Jk = FV(4268);
+    const Ek = Jk.w.KeysDisabled | Jk.w.LookFrozen | Jk.w.ClicksSuppressed,
+      uk = Bk.h;
+    var rk = (0, ak.e)("resumingConn");
+    class Zk {
+      constructor(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.shell = VV, this.now = GV, this.session = void 0, this.attempt = null, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, Object.defineProperty(this, rk, {
           writable: !0,
           value: 0
-        }), this.drops = 0, this.session = new aQ({
-          reconnect: kk => this.reconnect(kk),
-          isLive: () => kk.isLive(),
-          onReconnected: mk => {
-            this.landed = mk, kk.onReconnected(mk), this.landIfResumed()
+        }), this.drops = 0, this.session = new Ck({
+          reconnect: VV => this.reconnect(VV),
+          isLive: () => VV.isLive(),
+          onReconnected: GV => {
+            this.landed = GV, VV.onReconnected(GV), this.landIfResumed()
           },
-          onGaveUp: (mk, Gk) => {
-            this.abortAttempt(), kk.onGaveUp(mk, Gk)
+          onGaveUp: (GV, FV) => {
+            this.abortAttempt(), VV.onGaveUp(GV, FV)
           },
-          freeze: mk => {
-            kk.pE(mk), (0, wQ.j)(YQ, mk ? YQ : 0, "reconnectFreeze")
+          freeze: GV => {
+            VV.KU(GV), (0, Uk.l)(Ek, GV ? Ek : 0, "reconnectFreeze")
           },
-          releaseSeat: kk => {
-            this.releaseSeat(kk)
+          releaseSeat: VV => {
+            this.releaseSeat(VV)
           }
         })
       }
@@ -3136,93 +3139,93 @@ export const modules = {
         return this.session.isResuming()
       }
       get resumingConn() {
-        return (0, TQ.d)(this, KQ)[KQ]
+        return (0, pk.e)(this, rk)[rk]
       }
       canHoldSeat() {
         return this.session.canHoldSeat()
       }
-      onInitialInfo(kk) {
+      onInitialInfo(VV) {
         let {
-          conn: mk,
-          graceMs: Gk,
-          sessionBased: Qk,
-          replayOffer: hk
-        } = kk;
-        this.session.onInitialInfo(Gk, Qk), this.isResuming() && (this.initialInfoConn = mk, this.initialInfoOffer = hk, this.landIfResumed())
+          conn: GV,
+          graceMs: FV,
+          sessionBased: kV,
+          replayOffer: iV
+        } = VV;
+        this.session.onInitialInfo(FV, kV), this.isResuming() && (this.initialInfoConn = GV, this.initialInfoOffer = iV, this.landIfResumed())
       }
-      onResumeComplete(kk) {
-        0 !== kk && (kk === (0, TQ.d)(this, KQ)[KQ] ? ((0, TQ.d)(this, KQ)[KQ] = 0, this.session.onResumed()) : this.isResuming() && (this.completedEarlyConn = kk))
+      onResumeComplete(VV) {
+        0 !== VV && (VV === (0, pk.e)(this, rk)[rk] ? ((0, pk.e)(this, rk)[rk] = 0, this.session.onResumed()) : this.isResuming() && (this.completedEarlyConn = VV))
       }
-      onDropped(kk) {
-        this.drops++, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, (0, TQ.d)(this, KQ)[KQ] = 0, this.session.onConnectionLost(kk)
+      onDropped(VV) {
+        this.drops++, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, (0, pk.e)(this, rk)[rk] = 0, this.session.onConnectionLost(VV)
       }
       leave() {
         this.session.leave(), this.dispose()
       }
       dispose() {
-        this.abortAttempt(), this.landed = null, this.completedEarlyConn = 0, (0, TQ.d)(this, KQ)[KQ] = 0, this.session.end()
+        this.abortAttempt(), this.landed = null, this.completedEarlyConn = 0, (0, pk.e)(this, rk)[rk] = 0, this.session.end()
       }
-      reconnect(kk) {
-        const mk = this.attempt;
-        if (null !== mk && this.awaitingJoinRoom(mk)) return mk.result;
+      reconnect(VV) {
+        const GV = this.attempt;
+        if (null !== GV && this.awaitingJoinRoom(GV)) return GV.result;
         this.abortAttempt();
-        const Gk = new AbortController,
-          Qk = this.drops,
-          hk = {
+        const FV = new AbortController,
+          kV = this.drops,
+          iV = {
             attachedAt: null
           },
-          ck = this.shell.reconnect(kk, Gk.signal, (() => {
-            hk.attachedAt = this.now()
-          })).then((kk => {
-            if (this.clearAttempt(xk), this.drops !== Qk) throw new Error("the resumed room dropped before its attempt settled");
-            return kk
-          }), (kk => {
-            throw this.clearAttempt(xk), kk
+          lV = this.shell.reconnect(VV, FV.signal, (() => {
+            iV.attachedAt = this.now()
+          })).then((VV => {
+            if (this.clearAttempt(fV), this.drops !== kV) throw new Error("the resumed room dropped before its attempt settled");
+            return VV
+          }), (VV => {
+            throw this.clearAttempt(fV), VV
           })),
-          xk = {
-            abort: Gk,
-            socket: hk,
-            result: ck
+          fV = {
+            abort: FV,
+            socket: iV,
+            result: lV
           };
-        return this.attempt = xk, ck
+        return this.attempt = fV, lV
       }
-      clearAttempt(kk) {
-        this.attempt === kk && (this.attempt = null)
+      clearAttempt(VV) {
+        this.attempt === VV && (this.attempt = null)
       }
       abortAttempt() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new DOMException("the reconnect attempt was given up", "AbortError");
-        const mk = this.attempt;
-        this.attempt = null, null === mk || void 0 === mk || mk.abort.abort(kk)
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new DOMException("the reconnect attempt was given up", "AbortError");
+        const GV = this.attempt;
+        this.attempt = null, null === GV || void 0 === GV || GV.abort.abort(VV)
       }
-      awaitingJoinRoom(kk) {
-        const mk = kk.socket.attachedAt;
-        return null !== mk && this.now() - mk < OQ
+      awaitingJoinRoom(VV) {
+        const GV = VV.socket.attachedAt;
+        return null !== GV && this.now() - GV < uk
       }
-      releaseSeat(kk) {
-        const mk = this.attempt,
-          Gk = null !== mk && this.awaitingJoinRoom(mk);
-        this.abortAttempt(new Mm.l), Gk || this.shell.releaseSeat(kk)
+      releaseSeat(VV) {
+        const GV = this.attempt,
+          FV = null !== GV && this.awaitingJoinRoom(GV);
+        this.abortAttempt(new XG.o), FV || this.shell.releaseSeat(VV)
       }
       landIfResumed() {
-        const kk = this.landed;
-        if (null !== kk && kk.conn === this.initialInfoConn) {
-          const mk = this.initialInfoOffer && this.completedEarlyConn !== kk.conn;
-          if (this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, this.abortAttempt(), !mk) return void this.session.onResumed();
-          (0, TQ.d)(this, KQ)[KQ] = kk.conn, this.session.onResuming()
+        const VV = this.landed;
+        if (null !== VV && VV.conn === this.initialInfoConn) {
+          const GV = this.initialInfoOffer && this.completedEarlyConn !== VV.conn;
+          if (this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, this.abortAttempt(), !GV) return void this.session.onResumed();
+          (0, pk.e)(this, rk)[rk] = VV.conn, this.session.onResuming()
         }
       }
     }
-    class tQ {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = kk, this.now = mk, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var kk;
-          const mk = this.now(),
-            Gk = mk - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = mk;
-          const Qk = "visible" === document.visibilityState;
-          !Qk || Gk && this.wasVisible || (this.resumedAt = mk), this.wasVisible = Qk, Qk && null !== (kk = zG.serverSilenceExcused) && void 0 !== kk && kk.call(zG) ? this.lastHeardAt = mk : Qk && mk - this.lastHeardAt > 12e3 && mk - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = mk(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    class Wk {
+      constructor(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = VV, this.now = GV, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var VV;
+          const GV = this.now(),
+            FV = GV - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = GV;
+          const kV = "visible" === document.visibilityState;
+          !kV || FV && this.wasVisible || (this.resumedAt = GV), this.wasVisible = kV, kV && null !== (VV = HF.serverSilenceExcused) && void 0 !== VV && VV.call(HF) ? this.lastHeardAt = GV : kV && GV - this.lastHeardAt > 12e3 && GV - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = GV(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
       }
       heard() {
         this.lastHeardAt = this.now()
@@ -3231,179 +3234,180 @@ export const modules = {
         clearInterval(this.interval), document.removeEventListener("visibilitychange", this.check), window.removeEventListener("online", this.check)
       }
     }
-    var BQ = Gk(44178);
-    var NQ = Gk(41686),
-      WQ = Gk(41680),
-      VQ = Gk(3021),
-      zQ = Gk(2542),
-      AQ = Gk(6660),
-      yQ = Gk(41708),
-      FQ = Gk(8072);
+    var vk = FV(44160);
+    var Sk = FV(41714),
+      Pk = FV(41710),
+      Hk = FV(3054),
+      nk = FV(2603),
+      xk = FV(6708),
+      sk = FV(41744),
+      Nk = FV(8140);
 
-    function fQ(kk) {
+    function zk(VV) {
       let {
-        pack: mk,
-        gameSource: Gk
-      } = kk;
-      if (null !== Gk && "" !== Gk) return `game:${Gk}`;
-      if (null === mk) return "default";
+        pack: GV,
+        gameSource: FV
+      } = VV;
+      if (null !== FV && "" !== FV) return `game:${FV}`;
+      if (null === GV) return "default";
       const {
-        id: Qk,
-        version: hk
-      } = mk.metaData;
-      if (Qk !== VQ.o.CUSTOM) return `${Qk}@${hk}`;
-      const ck = [];
-      for (const xk of [mk.textureOverrides, mk.modelOverrides, mk.animations])
-        for (const [kk, mk] of Object.entries(null !== xk && void 0 !== xk ? xk : {})) ck.push(`${kk}:${mk.length}`);
-      return `${Qk}:${(0,zQ.o)(ck.join())}`
+        id: kV,
+        version: iV
+      } = GV.metaData;
+      if (kV !== Hk.r.CUSTOM) return `${kV}@${iV}`;
+      const lV = [];
+      for (const fV of [GV.textureOverrides, GV.modelOverrides, GV.animations])
+        for (const [VV, GV] of Object.entries(null !== fV && void 0 !== fV ? fV : {})) lV.push(`${VV}:${GV.length}`);
+      return `${kV}:${(0,nk.p)(lV.join())}`
     }
-    var rQ = Gk(6887),
-      sQ = Gk(6264),
-      kh = Gk(44183),
-      mh = Gk(1155),
-      Gh = Gk(6267),
-      Qh = Gk(110),
-      hh = Gk(6016),
-      ch = Gk(5954),
-      xh = Gk(6003),
-      Hh = Gk(5975),
-      Jh = Gk(42072),
-      dh = Gk(6928),
-      Zh = Gk(44186);
-    const jh = Object.values(xQ.t).reduce(((kk, mk) => kk | mk), 0);
+    var bk = FV(6966),
+      hk = FV(6291),
+      Qk = FV(44163),
+      Vi = FV(1255),
+      Gi = FV(6293),
+      Fi = FV(116),
+      ki = FV(6001),
+      ii = FV(5941),
+      li = FV(5986),
+      fi = FV(5954),
+      Ki = FV(42096),
+      yi = FV(6994),
+      Ii = FV(44171);
+    const di = Object.values(ik.p).reduce(((VV, GV) => VV | GV), 0);
 
-    function Mh(kk) {
+    function Xi(VV) {
       let {
-        flagOn: mk,
-        forced: Gk,
-        gpuOff: Qk,
-        mobile: hk,
-        preset: ck,
-        debug: xk = !1,
-        tier: Hk = null,
-        armB: Jk = !1
-      } = kk;
-      if (!(null !== Gk && void 0 !== Gk ? Gk : mk && !Qk)) return 0;
-      let dk;
-      if (null === Hk) {
-        if (dk = function(kk, mk) {
-            return kk || "low" === mk ? xQ.w.Low : "high" === mk || "ultra" === mk ? xQ.w.High : xQ.w.Default
-          }(hk, ck), dk === xQ.w.Low && !xk) return 0
-      } else dk = nh[Hk];
-      const Zk = (xk ? xQ.h : 0) | (Jk ? xQ.d : 0);
-      return (jh | dk << xQ.k | Zk) >>> 0
+        flagOn: GV,
+        forced: FV,
+        gpuOff: kV,
+        mobile: iV,
+        preset: lV,
+        debug: fV = !1,
+        tier: KV = null,
+        armB: yV = !1
+      } = VV;
+      if (!(null !== FV && void 0 !== FV ? FV : GV && !kV)) return 0;
+      let IV;
+      if (null === KV) {
+        if (IV = function(VV, GV) {
+            return VV || "low" === GV ? ik.t.Low : "high" === GV || "ultra" === GV ? ik.t.High : ik.t.Default
+          }(iV, lV), IV === ik.t.Low && !fV) return 0
+      } else IV = Mi[KV];
+      const dV = (fV ? ik.d : 0) | (yV ? ik.b : 0);
+      return (di | IV << ik.h | dV) >>> 0
     }
-    const nh = {
-      low: xQ.w.Low,
-      default: xQ.w.Default,
-      high: xQ.w.High
+    const Mi = {
+      low: ik.t.Low,
+      default: ik.t.Default,
+      high: ik.t.High
     };
-    var eh = Gk(39048),
-      Xh = Gk(6674),
-      Uh = Gk(41775),
-      gh = Gk(41773),
-      lh = Gk(41778);
-    const ph = HQ.cb.ChunkRequested | HQ.cb.ChunkStored | HQ.cb.MeshLanded | HQ.cb.PlayerChunk | HQ.cb.WorldgenQueued | HQ.cb.WorldgenGenerated;
-    var qh = Gk(6425),
-      Ch = Gk(42713),
-      oh = Gk(4216),
-      Rh = Gk(2113),
-      Ph = Gk(2202),
-      Lh = Gk(1858),
-      ih = Gk(5436),
-      Ih = Gk(780),
-      Th = Gk(862);
-    const vh = 5,
-      Sh = 1e4,
-      uh = 150,
-      Dh = uh + 10;
-    let ah, wh = [],
-      Eh = 0,
-      Yh = !1;
+    var Li = FV(39184),
+      ji = FV(6714),
+      Ri = FV(41817),
+      ei = FV(41811),
+      gi = FV(41821);
+    const Yi = lk.bb.ChunkRequested | lk.bb.ChunkStored | lk.bb.MeshLanded | lk.bb.PlayerChunk | lk.bb.WorldgenQueued | lk.bb.WorldgenGenerated | lk.bb.PlaceWaitOut | lk.bb.PlacedLateNear | lk.bb.PlacedLateFar;
+    var wi = FV(6450),
+      oi = FV(42684),
+      Oi = FV(4277),
+      ti = FV(2208),
+      qi = FV(2325),
+      Ai = FV(1930),
+      Ti = FV(5448),
+      ci = FV(813),
+      ai = FV(897);
+    const Bi = 5,
+      mi = 1e4,
+      Di = 150,
+      Ci = Di + 10;
+    let Ui, Ji = [],
+      Ei = 0,
+      ui = !1;
 
-    function Oh(kk, mk) {
-      Yh || (Yh = !0, document.addEventListener("pointerlockchange", (() => {
-        Eh++
+    function ri(VV, GV) {
+      ui || (ui = !0, document.addEventListener("pointerlockchange", (() => {
+        Ei++
       })));
-      const Gk = Eh,
-        Qk = performance.now();
-      clearTimeout(ah), ah = setTimeout((() => {
-        const hk = performance.now();
-        hk - Qk > 2 * uh || !kk() || ! function(kk) {
-          return "visible" === document.visibilityState && !document.hasFocus() && Boolean(document.pointerLockElement) && Eh === kk && !(0, Mk.i)()
-        }(Gk) || (wh = wh.filter((kk => hk - kk < Sh)), wh.length >= vh || (wh.push(hk), window.focus(), mk()))
-      }), uh)
+      const FV = Ei,
+        kV = performance.now();
+      clearTimeout(Ui), Ui = setTimeout((() => {
+        const iV = performance.now();
+        iV - kV > 2 * Di || !VV() || ! function(VV) {
+          return "visible" === document.visibilityState && !document.hasFocus() && Boolean(document.pointerLockElement) && Ei === VV && !(0, MV.e)()
+        }(FV) || (Ji = Ji.filter((VV => iV - VV < mi)), Ji.length >= Bi || (Ji.push(iV), window.focus(), GV()))
+      }), Di)
     }
-    var Kh = Gk(2308);
+    var Zi = FV(2429);
 
-    function bh(kk) {
-      const mk = kk instanceof Element && kk !== document.body && kk !== document.documentElement && !(0, Ph.k)(kk) && !kk.closest("#root");
+    function Wi(VV) {
+      const GV = VV instanceof Element && VV !== document.body && VV !== document.documentElement && !(0, qi.p)(VV) && !VV.closest("#root");
       return {
-        editable: (0, Kh.f)(kk),
-        outsideView: mk
+        editable: (0, Zi.e)(VV),
+        outsideView: GV
       }
     }
-    var th = Gk(1181),
-      Bh = Gk(4225),
-      Nh = Gk(7801),
-      Wh = Gk(6431);
-    const Vh = ["button:not(:disabled)", "a[href]", "input:not(:disabled)", "select:not(:disabled)", "textarea:not(:disabled)", "label", "summary", "[contenteditable='']", "[contenteditable='true']", ...["button", "link", "checkbox", "radio", "switch", "tab", "menuitem", "option", "slider"].map((kk => `[role='${kk}']:not([aria-disabled='true'])`))].join(", ");
-    class zh {
-      constructor(kk) {
-        this.ask = kk, this.askTimer = void 0, this.askFrame = 0, this.onPointer = kk => {
-          (0, oG.p)() && "mouse" === kk.pointerType && ("pointercancel" === kk.type ? this.end(!1) : "pointerup" !== kk.type && 0 !== kk.buttons || this.end(!0))
-        }
+    var vi = FV(1266),
+      Si = FV(6064);
+
+    function Pi(VV) {
+      return VV instanceof HTMLIFrameElement && null !== VV.closest(`[${Si.d}]`)
+    }
+    var Hi = FV(4286),
+      ni = FV(7885),
+      xi = FV(6453);
+    const si = ["button:not(:disabled)", "a[href]", "input:not(:disabled)", "select:not(:disabled)", "textarea:not(:disabled)", "label", "summary", "[contenteditable='']", "[contenteditable='true']", ...["button", "link", "checkbox", "radio", "switch", "tab", "menuitem", "option", "slider"].map((VV => `[role='${VV}']:not([aria-disabled='true'])`))].join(", ");
+    class Ni {
+      constructor(VV) {
+        this.releaseAsk = void 0, this.onPointer = VV => {
+          (0, oF.B)() && "mouse" === VV.pointerType && ("pointercancel" === VV.type ? this.end(!1) : "pointerup" !== VV.type && 0 !== VV.buttons || this.end(!0))
+        }, this.releaseAsk = new xi.b(VV)
       }
-      press(kk) {
+      press(VV) {
         this.end(!1);
-        const mk = function(kk) {
-          return kk instanceof Element && (null !== kk.closest(Vh) || "pointer" === getComputedStyle(kk).cursor)
-        }(kk);
-        return mk && (0, oG.O)(!0), mk
+        const GV = function(VV) {
+          return VV instanceof Element && (null !== VV.closest(si) || "pointer" === getComputedStyle(VV).cursor)
+        }(VV);
+        return GV && (0, oF.X)(!0), GV
       }
-      end(kk) {
-        clearTimeout(this.askTimer), cancelAnimationFrame(this.askFrame), this.askFrame = 0, (0, oG.p)() && ((0, oG.O)(!1), kk && ((0, Wh.f)() ? this.askTimer = setTimeout(this.ask, 0) : this.askFrame = requestAnimationFrame((() => {
-          this.askFrame = requestAnimationFrame((() => {
-            this.askFrame = 0, this.ask()
-          }))
-        }))))
+      end(VV) {
+        this.releaseAsk.cancel(), (0, oF.B)() && ((0, oF.X)(!1), VV && this.releaseAsk.start())
       }
     }
-    var Ah = Gk(1612),
-      yh = Gk(44192),
-      Fh = Gk(7166);
-    const fh = 1e3 / 72;
-    class rh {
+    var zi = FV(1754),
+      bi = FV(44175),
+      Qi = FV(7213);
+    const Vl = 1e3 / 72;
+    class Gl {
       constructor() {
         this.lastMs = null, this.playMs = 0, this.sinceEnteredMs = 0, this.started = !1, this.windowMs = 0, this.intervals = [], this.late = 0, this.undrawn = 0, this.hitches = 0, this.badInRow = 0, this.fell = null
       }
       get fallenBack() {
         return this.fell
       }
-      frame(kk, mk, Gk) {
+      frame(VV, GV, FV) {
         if (null !== this.fell) return null;
-        if (!Gk) return this.leftPlay(), null;
-        const Qk = this.lastMs;
-        if (this.lastMs = kk, null === Qk) return null;
-        const hk = kk - Qk;
-        if (!(hk > 0) || hk > 5e3) return this.leftPlay(), this.lastMs = kk, null;
-        this.started = !0, this.playMs += hk, this.sinceEnteredMs += hk, this.windowMs += hk, this.intervals.push(hk);
-        const ck = hk > Fh.b,
-          xk = "drawn" !== mk;
-        return this.late += ck ? 1 : 0, this.undrawn += xk ? 1 : 0, this.hitches += ck || xk ? 1 : 0, this.windowMs < 1e4 ? null : this.judge()
+        if (!FV) return this.leftPlay(), null;
+        const kV = this.lastMs;
+        if (this.lastMs = VV, null === kV) return null;
+        const iV = VV - kV;
+        if (!(iV > 0) || iV > 5e3) return this.leftPlay(), this.lastMs = VV, null;
+        this.started = !0, this.playMs += iV, this.sinceEnteredMs += iV, this.windowMs += iV, this.intervals.push(iV);
+        const lV = iV > Qi.c,
+          fV = "drawn" !== GV;
+        return this.late += lV ? 1 : 0, this.undrawn += fV ? 1 : 0, this.hitches += lV || fV ? 1 : 0, this.windowMs < 1e4 ? null : this.judge()
       }
       judge() {
-        const kk = this.intervals.length,
-          mk = sh(this.intervals),
-          Gk = this.late / kk,
-          Qk = this.undrawn / kk,
-          hk = mk <= 20 && this.hitches / kk >= .2,
-          ck = this.sinceEnteredMs - this.windowMs >= 6e4;
-        return this.newWindow(), ck ? (this.badInRow = hk ? this.badInRow + 1 : 0, this.badInRow < 3 ? null : (this.fell = {
+        const VV = this.intervals.length,
+          GV = Fl(this.intervals),
+          FV = this.late / VV,
+          kV = this.undrawn / VV,
+          iV = GV <= 20 && this.hitches / VV >= .2,
+          lV = this.sinceEnteredMs - this.windowMs >= 6e4;
+        return this.newWindow(), lV ? (this.badInRow = iV ? this.badInRow + 1 : 0, this.badInRow < 3 ? null : (this.fell = {
           playMs: this.playMs,
-          medianMs: mk,
-          lateShare: Gk,
-          undrawnShare: Qk
+          medianMs: GV,
+          lateShare: FV,
+          undrawnShare: kV
         }, this.fell)) : null
       }
       newWindow() {
@@ -3414,102 +3418,102 @@ export const modules = {
       }
     }
 
-    function sh(kk) {
-      var mk;
-      const Gk = [...kk].sort(((kk, mk) => kk - mk));
-      return null !== (mk = Gk[Gk.length >> 1]) && void 0 !== mk ? mk : Number.NaN
+    function Fl(VV) {
+      var GV;
+      const FV = [...VV].sort(((VV, GV) => VV - GV));
+      return null !== (GV = FV[FV.length >> 1]) && void 0 !== GV ? GV : Number.NaN
     }
-    const kc = 1e3,
-      mc = {
+    const kl = 1e3,
+      il = {
         look: 1 / 0,
         press: 1 / 0
       };
-    let Gc = null,
-      Qc = !1;
+    let ll = null,
+      fl = !1;
 
-    function hc(kk, mk) {
-      if (!Qc) return;
-      null !== Gc && Gc[mk ? "lookStamps" : "pressStamps"]++;
-      const Gk = mk ? "look" : "press";
-      kk < mc[Gk] && (mc[Gk] = kk)
+    function Kl(VV, GV) {
+      if (!fl) return;
+      null !== ll && ll[GV ? "lookStamps" : "pressStamps"]++;
+      const FV = GV ? "look" : "press";
+      VV < il[FV] && (il[FV] = VV)
     }
 
-    function cc(kk, mk, Gk, Qk) {
-      if ("mid_frames" !== mk) return kk;
+    function yl(VV, GV, FV, kV) {
+      if ("mid_frames" !== GV) return VV;
       const {
-        parts: hk,
-        overridden: ck
-      } = (0, Hh.n)();
-      if (!hk.has("transfer")) return console.info(`[mid frames] parts ${[...hk].join(",")||"none"}: no transfer`), kk;
-      ck && console.info(`[mid frames] parts ${[...hk].join(",")}`);
-      const xk = Gk ? Qk ? function() {
-        var kk;
+        parts: iV,
+        overridden: lV
+      } = (0, fi.o)();
+      if (!iV.has("transfer")) return console.info(`[mid frames] parts ${[...iV].join(",")||"none"}: no transfer`), VV;
+      lV && console.info(`[mid frames] parts ${[...iV].join(",")}`);
+      const fV = FV ? kV ? function() {
+        var VV;
         if ("undefined" === typeof OffscreenCanvas || !("transferControlToOffscreen" in HTMLCanvasElement.prototype)) return !1;
-        const mk = new OffscreenCanvas(1, 1).getContext("webgl2");
-        return null === mk || void 0 === mk || null === (kk = mk.getExtension("WEBGL_lose_context")) || void 0 === kk || kk.loseContext(), null !== mk
+        const GV = new OffscreenCanvas(1, 1).getContext("webgl2");
+        return null === GV || void 0 === GV || null === (VV = GV.getExtension("WEBGL_lose_context")) || void 0 === VV || VV.loseContext(), null !== GV
       }() ? null : "OffscreenCanvas has no WebGL2 here" : "the page's renderer is open already" : "the renderer isn't WebGL2";
-      return null !== xk ? (console.info(`[mid frames] none this session: ${xk}`), kk) : kk.transferControlToOffscreen()
+      return null !== fV ? (console.info(`[mid frames] none this session: ${fV}`), VV) : VV.transferControlToOffscreen()
     }
-    class xc {
+    class Il {
       constructor() {
         this.element = null
       }
-      set(kk) {
-        if (kk === (null !== this.element)) return;
-        var mk;
-        if (!kk) return null === (mk = this.element) || void 0 === mk || mk.remove(), void(this.element = null);
-        const Gk = document.createElement("div");
-        Gk.style.cssText = "position:fixed;left:0;bottom:0;width:1px;height:1px;background:rgba(0,0,0,.01);pointer-events:none;z-index:1", document.body.append(Gk), Gk.animate([{
+      set(VV) {
+        if (VV === (null !== this.element)) return;
+        var GV;
+        if (!VV) return null === (GV = this.element) || void 0 === GV || GV.remove(), void(this.element = null);
+        const FV = document.createElement("div");
+        FV.style.cssText = "position:fixed;left:0;bottom:0;width:1px;height:1px;background:rgba(0,0,0,.01);pointer-events:none;z-index:1", document.body.append(FV), FV.animate([{
           transform: "translateX(0)"
         }, {
           transform: "translateX(1px)"
         }], {
           duration: 1e3,
           iterations: 1 / 0
-        }), this.element = Gk
+        }), this.element = FV
       }
     }
-    class Hc {
+    class dl {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        this.samples = kk, this.sumMs = 0, this.count = 0
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this.samples = VV, this.sumMs = 0, this.count = 0
       }
-      add(kk) {
-        this.sumMs += kk, this.count++, null !== this.samples && this.samples.length < 5e3 && this.samples.push(Math.round(10 * kk) / 10)
+      add(VV) {
+        this.sumMs += VV, this.count++, null !== this.samples && this.samples.length < 5e3 && this.samples.push(Math.round(10 * VV) / 10)
       }
       meanMs() {
         return 0 === this.count ? 0 : Math.round(this.sumMs / this.count * 10) / 10
       }
     }
-    class Jc {
-      constructor(kk, mk, Gk) {
-        var Qk, hk;
-        this.arm = kk, this.offscreen = mk, this.host = Gk, this.intervals = [], this.lastRafMs = null, this.midCostMs = 0, this.timer = null, this.hold = new xc, this.since = void 0, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagSamples = (0, Ah.u)("midframes") ? {
+    class Xl {
+      constructor(VV, GV, FV) {
+        var kV, iV;
+        this.arm = VV, this.offscreen = GV, this.host = FV, this.intervals = [], this.lastRafMs = null, this.midCostMs = 0, this.timer = null, this.hold = new Il, this.since = void 0, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagSamples = (0, zi.o)("midframes") ? {
           raf: [],
           mid: []
-        } : null, this.lagRaf = new Hc(null === (Qk = this.lagSamples) || void 0 === Qk ? void 0 : Qk.raf), this.lagMid = new Hc(null === (hk = this.lagSamples) || void 0 === hk ? void 0 : hk.mid), this.parts = void 0, this.partsOverridden = void 0, this.fallBackWatch = new rh, this.drewMid = !1;
+        } : null, this.lagRaf = new dl(null === (kV = this.lagSamples) || void 0 === kV ? void 0 : kV.raf), this.lagMid = new dl(null === (iV = this.lagSamples) || void 0 === iV ? void 0 : iV.mid), this.parts = void 0, this.partsOverridden = void 0, this.fallBackWatch = new Gl, this.drewMid = !1;
         const {
-          parts: ck,
-          overridden: xk
-        } = (0, Hh.n)();
-        this.parts = ck, this.partsOverridden = xk, this.since = performance.now(), Qc = !0, mc.look = 1 / 0, mc.press = 1 / 0, null !== this.lagSamples && (Gc = {
+          parts: lV,
+          overridden: fV
+        } = (0, fi.o)();
+        this.parts = lV, this.partsOverridden = fV, this.since = performance.now(), fl = !0, il.look = 1 / 0, il.press = 1 / 0, null !== this.lagSamples && (ll = {
           raf: 0,
           armed: 0,
           mid: 0,
           midPaced: 0,
           lookStamps: 0,
           pressStamps: 0
-        }, function(kk, mk, Gk, Qk) {
+        }, function(VV, GV, FV, kV) {
           window.__bloxdMidFrameLag = () => ({
-            arm: kk,
-            offscreen: mk,
-            raf: dc(Gk.raf),
-            mid: dc(Gk.mid),
+            arm: VV,
+            offscreen: GV,
+            raf: Ml(FV.raf),
+            mid: Ml(FV.mid),
             counts: {
-              ...Qk
+              ...kV
             }
           })
-        }(this.arm, this.offscreen, this.lagSamples, Gc))
+        }(this.arm, this.offscreen, this.lagSamples, ll))
       }
       get fellBack() {
         return null !== this.fallBackWatch.fallenBack
@@ -3526,153 +3530,153 @@ export const modules = {
       get drawsMids() {
         return "mid_frames" === this.arm && this.offscreen && this.parts.has("timer") && !this.fellBack
       }
-      holds(kk, mk) {
-        return (this.partsOverridden ? "mid_frames" === this.arm && !this.fellBack : this.drawsMids) && this.parts.has("hold") && kk && !(0, yh.d)(kc, mk)
+      holds(VV, GV) {
+        return (this.partsOverridden ? "mid_frames" === this.arm && !this.fellBack : this.drawsMids) && this.parts.has("hold") && VV && !(0, bi.i)(kl, GV)
       }
-      animationFrame(kk) {
-        null !== this.timer && (this.clearTimer(), this.skip("late")), null !== this.lastRafMs && (this.intervals.push(kk - this.lastRafMs), this.intervals.length > 15 && this.intervals.shift()), this.lastRafMs = kk
+      animationFrame(VV) {
+        null !== this.timer && (this.clearTimer(), this.skip("late")), null !== this.lastRafMs && (this.intervals.push(VV - this.lastRafMs), this.intervals.length > 15 && this.intervals.shift()), this.lastRafMs = VV
       }
-      afterAnimationFrame(kk, mk, Gk) {
-        const Qk = performance.now();
-        "drawn" === mk && (this.rafDrawn++, this.count("raf"), this.drew(this.lagRaf, Qk, !0));
-        const hk = this.host.inGame(),
-          ck = this.fallBackWatch.frame(kk, mk, hk && !document.hidden);
-        if (null !== ck && this.fallBack(ck), this.hold.set(this.holds(hk, Qk)), Qk - this.since >= 6e4 && this.Ej(Qk), !this.drawsMids) return;
-        const xk = this.intervalMs(),
-          Hk = this.skipWhy(hk, xk, mk, Qk - Gk, Qk);
-        null === Hk ? (this.count("armed"), this.timer = setTimeout((() => {
+      afterAnimationFrame(VV, GV, FV) {
+        const kV = performance.now();
+        "drawn" === GV && (this.rafDrawn++, this.count("raf"), this.drew(this.lagRaf, kV, !0));
+        const iV = this.host.inGame(),
+          lV = this.fallBackWatch.frame(VV, GV, iV && !document.hidden);
+        if (null !== lV && this.fallBack(lV), this.hold.set(this.holds(iV, kV)), kV - this.since >= 6e4 && this.report(kV), !this.drawsMids) return;
+        const fV = this.intervalMs(),
+          KV = this.skipWhy(iV, fV, GV, kV - FV, kV);
+        null === KV ? (this.count("armed"), this.timer = setTimeout((() => {
           this.timer = null, this.runMid()
-        }), Math.max(0, kk + xk / 2 - Qk))) : this.skip(Hk)
+        }), Math.max(0, VV + fV / 2 - kV))) : this.skip(KV)
       }
-      fallBack(kk) {
+      fallBack(VV) {
         this.clearTimer(),
-          function(kk, mk, Gk) {
-            (0, lk.logClientMeasurement)("mid_frames_fallback", {
-              play_s: Math.round(kk.playMs / 1e3),
-              median_ms: Math.round(10 * kk.medianMs) / 10,
-              late_pct: Math.round(100 * kk.lateShare),
-              undrawn_pct: Math.round(100 * kk.undrawnShare)
+          function(VV, GV, FV) {
+            (0, YV.logClientMeasurement)("mid_frames_fallback", {
+              play_s: Math.round(VV.playMs / 1e3),
+              median_ms: Math.round(10 * VV.medianMs) / 10,
+              late_pct: Math.round(100 * VV.lateShare),
+              undrawn_pct: Math.round(100 * VV.undrawnShare)
             }, {
-              ...Gk,
-              drew: mk ? "yes" : "no"
-            }), (0, Xk.z)({
-              value: mk ? "midfb_drew" : "midfb_shadow",
-              playMs: kk.playMs
+              ...FV,
+              drew: GV ? "yes" : "no"
+            }), (0, RV.L)({
+              value: GV ? "midfb_drew" : "midfb_shadow",
+              playMs: VV.playMs
             })
-          }(kk, this.drewMid, this.tags)
+          }(VV, this.drewMid, this.tags)
       }
       stop() {
-        this.clearTimer(), this.hold.set(!1), Qc = !1, this.Ej(performance.now())
+        this.clearTimer(), this.hold.set(!1), fl = !1, this.report(performance.now())
       }
-      skipWhy(kk, mk, Gk, Qk, hk) {
-        return kk ? document.hidden ? "hidden" : (0, yh.d)(kc, hk) ? "projected" : mk >= fh && mk <= 20 ? "paced" === Gk ? "gpu_paced" : Math.max(Qk, this.midCostMs) > mk / 2 ? (this.midCostMs = 0, "frame_cost") : null : "raf_rate" : "not_in_game"
+      skipWhy(VV, GV, FV, kV, iV) {
+        return VV ? document.hidden ? "hidden" : (0, bi.i)(kl, iV) ? "projected" : GV >= Vl && GV <= 20 ? "paced" === FV ? "gpu_paced" : Math.max(kV, this.midCostMs) > GV / 2 ? (this.midCostMs = 0, "frame_cost") : null : "raf_rate" : "not_in_game"
       }
       runMid() {
         if (document.hidden) return void this.skip("hidden");
-        if ((0, yh.d)(kc, performance.now())) return void this.skip("projected");
+        if ((0, bi.i)(kl, performance.now())) return void this.skip("projected");
         if (!this.parts.has("draw")) return void this.skip("refused");
-        const kk = performance.now(),
-          mk = this.host.runMid(kk);
-        switch (this.midCostMs = performance.now() - kk, mk) {
-          case xQ.bc.Drawn:
+        const VV = performance.now(),
+          GV = this.host.runMid(VV);
+        switch (this.midCostMs = performance.now() - VV, GV) {
+          case ik.$b.Drawn:
             this.midDrawn++, this.drewMid = !0, this.count("mid"), this.drew(this.lagMid, performance.now(), !1);
             break;
-          case xQ.bc.Paced:
+          case ik.$b.Paced:
             this.midPaced++, this.count("midPaced");
             break;
-          case xQ.bc.NotDrawn:
+          case ik.$b.NotDrawn:
             this.skip("not_drawn");
             break;
-          case xQ.bc.Refused:
-            this.skip("refused"), this.countRefusal(kk)
+          case ik.$b.Refused:
+            this.skip("refused"), this.countRefusal(VV)
         }
       }
       intervalMs() {
-        return sh(this.intervals)
+        return Fl(this.intervals)
       }
-      skip(kk) {
-        var mk;
-        this.skips.set(kk, (null !== (mk = this.skips.get(kk)) && void 0 !== mk ? mk : 0) + 1), null !== this.lagSamples && this.count(`skip_${kk}`)
+      skip(VV) {
+        var GV;
+        this.skips.set(VV, (null !== (GV = this.skips.get(VV)) && void 0 !== GV ? GV : 0) + 1), null !== this.lagSamples && this.count(`skip_${VV}`)
       }
-      countRefusal(kk) {
+      countRefusal(VV) {
         if (null === this.lagSamples || void 0 === this.host.midRefusal || !this.parts.has("reasons")) return;
-        const mk = this.host.midRefusal(kk);
-        0 === mk && this.count("refused_unexplained");
-        for (let Gk = 0; Gk < 32; Gk++) mk & 1 << Gk && this.count(`refused_bit_${Gk}`)
+        const GV = this.host.midRefusal(VV);
+        0 === GV && this.count("refused_unexplained");
+        for (let FV = 0; FV < 32; FV++) GV & 1 << FV && this.count(`refused_bit_${FV}`)
       }
-      count(kk) {
-        var mk;
-        null !== this.lagSamples && null !== Gc && (Gc[kk] = (null !== (mk = Gc[kk]) && void 0 !== mk ? mk : 0) + 1)
+      count(VV) {
+        var GV;
+        null !== this.lagSamples && null !== ll && (ll[VV] = (null !== (GV = ll[VV]) && void 0 !== GV ? GV : 0) + 1)
       }
-      drew(kk, mk, Gk) {
-        const Qk = Gk ? Math.min(mc.look, mc.press) : mc.look;
-        Qk !== 1 / 0 && kk.add(mk - Qk), mc.look = 1 / 0, Gk && (mc.press = 1 / 0)
+      drew(VV, GV, FV) {
+        const kV = FV ? Math.min(il.look, il.press) : il.look;
+        kV !== 1 / 0 && VV.add(GV - kV), il.look = 1 / 0, FV && (il.press = 1 / 0)
       }
-      Ej(kk) {
-        var mk, Gk;
-        const Qk = (kk - this.since) / 1e3;
-        if (0 === this.rafDrawn || Qk <= 0) return void(this.since = kk);
-        const hk = this.intervalMs(),
-          ck = {
-            seconds: Math.round(Qk),
-            drawn_per_s: Math.round((this.rafDrawn + this.midDrawn) / Qk * 10) / 10,
+      report(VV) {
+        var GV, FV;
+        const kV = (VV - this.since) / 1e3;
+        if (0 === this.rafDrawn || kV <= 0) return void(this.since = VV);
+        const iV = this.intervalMs(),
+          lV = {
+            seconds: Math.round(kV),
+            drawn_per_s: Math.round((this.rafDrawn + this.midDrawn) / kV * 10) / 10,
             raf_drawn: this.rafDrawn,
             mid_drawn: this.midDrawn,
             mid_paced: this.midPaced,
-            raf_ms: Number.isFinite(hk) ? Math.round(10 * hk) / 10 : 0,
+            raf_ms: Number.isFinite(iV) ? Math.round(10 * iV) / 10 : 0,
             input_to_draw_raf_ms: this.lagRaf.meanMs(),
             input_to_draw_raf_n: this.lagRaf.count,
             input_to_draw_mid_ms: this.lagMid.meanMs(),
             input_to_draw_mid_n: this.lagMid.count,
             fell_back: this.fellBack ? 1 : 0
           };
-        for (const [xk, Hk] of this.skips) ck[`skip_${xk}`] = Hk;
-        (0, lk.logClientMeasurement)("mid_frames", ck, this.tags), this.since = kk, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagRaf = new Hc(null === (mk = this.lagSamples) || void 0 === mk ? void 0 : mk.raf), this.lagMid = new Hc(null === (Gk = this.lagSamples) || void 0 === Gk ? void 0 : Gk.mid)
+        for (const [fV, KV] of this.skips) lV[`skip_${fV}`] = KV;
+        (0, YV.logClientMeasurement)("mid_frames", lV, this.tags), this.since = VV, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagRaf = new dl(null === (GV = this.lagSamples) || void 0 === GV ? void 0 : GV.raf), this.lagMid = new dl(null === (FV = this.lagSamples) || void 0 === FV ? void 0 : FV.mid)
       }
     }
 
-    function dc(kk) {
-      const mk = [...kk].sort(((kk, mk) => kk - mk)),
-        Gk = kk => {
-          var Gk;
-          return 0 === mk.length ? null : null !== (Gk = mk[Math.min(mk.length - 1, Math.ceil(kk * mk.length) - 1)]) && void 0 !== Gk ? Gk : null
+    function Ml(VV) {
+      const GV = [...VV].sort(((VV, GV) => VV - GV)),
+        FV = VV => {
+          var FV;
+          return 0 === GV.length ? null : null !== (FV = GV[Math.min(GV.length - 1, Math.ceil(VV * GV.length) - 1)]) && void 0 !== FV ? FV : null
         };
       return {
-        n: mk.length,
-        p50: Gk(.5),
-        p90: Gk(.9),
-        p99: Gk(.99)
+        n: GV.length,
+        p50: FV(.5),
+        p90: FV(.9),
+        p99: FV(.99)
       }
     }
-    const Zc = new Set([xQ.Mb.KeyDown, xQ.Mb.MouseMove, xQ.Mb.MouseDown, xQ.Mb.Wheel, xQ.Mb.TouchStart, xQ.Mb.TouchMove]);
+    const Ll = new Set([ik.Kb.KeyDown, ik.Kb.MouseMove, ik.Kb.MouseDown, ik.Kb.Wheel, ik.Kb.TouchStart, ik.Kb.TouchMove]);
 
-    function jc(kk) {
-      return (kk.shiftKey ? xQ.cc.Shift : 0) | (kk.ctrlKey ? xQ.cc.Ctrl : 0) | (kk.altKey ? xQ.cc.Alt : 0) | (kk.metaKey ? xQ.cc.Meta : 0) | ("repeat" in kk && kk.repeat ? xQ.cc.Repeat : 0) | (kk.isTrusted ? 0 : xQ.cc.Untrusted | function(kk) {
+    function jl(VV) {
+      return (VV.shiftKey ? ik.bc.Shift : 0) | (VV.ctrlKey ? ik.bc.Ctrl : 0) | (VV.altKey ? ik.bc.Alt : 0) | (VV.metaKey ? ik.bc.Meta : 0) | ("repeat" in VV && VV.repeat ? ik.bc.Repeat : 0) | (VV.isTrusted ? 0 : ik.bc.Untrusted | function(VV) {
         try {
           const {
-            editable: mk,
-            outsideView: Gk
-          } = bh(kk.target);
-          return (mk ? xQ.cc.UntrustedEditable : 0) | (Gk ? xQ.cc.UntrustedOutsideView : 0)
+            editable: GV,
+            outsideView: FV
+          } = Wi(VV.target);
+          return (GV ? ik.bc.UntrustedEditable : 0) | (FV ? ik.bc.UntrustedOutsideView : 0)
         } catch {
           return 0
         }
-      }(kk))
+      }(VV))
     }
 
-    function Mc(kk) {
-      return "touchOnly" !== (0, Ih.b)() && "function" === typeof kk.requestPointerLock && !(0, Lh.f)(navigator.userAgent)
+    function Rl(VV) {
+      return "touchOnly" !== (0, ci.b)() && "function" === typeof VV.requestPointerLock && !(0, Ai.h)(navigator.userAgent)
     }
 
-    function nc(kk) {
-      return 0 === kk.button ? kk.altKey ? Nh.i["Alt+Left Click"] : Nh.i.Mouse1 : 1 === kk.button ? Nh.i.Mouse2 : Nh.i.Mouse3
+    function el(VV) {
+      return 0 === VV.button ? VV.altKey ? ni.n["Alt+Left Click"] : ni.n.Mouse1 : 1 === VV.button ? ni.n.Mouse2 : ni.n.Mouse3
     }
 
-    function ec(kk) {
-      return 1 === kk ? 4 : 2 === kk ? 2 : 1 << kk
+    function gl(VV) {
+      return 1 === VV ? 4 : 2 === VV ? 2 : 1 << VV
     }
-    const Xc = new Set(["AltLeft", "AltRight", "ArrowUp", "ArrowDown"]),
-      Uc = new Map([
+    const Yl = new Set(["AltLeft", "AltRight", "ArrowUp", "ArrowDown"]),
+      wl = new Map([
         ["AltLeft", "altKey"],
         ["AltRight", "altKey"],
         ["ControlLeft", "ctrlKey"],
@@ -3682,684 +3686,850 @@ export const modules = {
         ["MetaLeft", "metaKey"],
         ["MetaRight", "metaKey"]
       ]),
-      gc = 32768,
-      lc = 1,
-      pc = 10;
+      ol = 32768,
+      Ol = 1,
+      tl = 10;
 
-    function qc(kk) {
-      return Math.min(Math.max(Math.round(kk), 0), 65535)
+    function ql(VV) {
+      return Math.min(Math.max(Math.round(VV), 0), 65535)
     }
 
-    function Cc(kk, mk, Gk) {
-      const Qk = [],
-        hk = (kk, mk, Gk, hk) => {
-          const ck = kk => {
-            (0, Ph.m)(kk) || Gk(kk)
+    function Al(VV, GV, FV) {
+      const kV = function() {
+          const VV = new AbortController,
+            GV = {
+              capture: !0,
+              passive: !0,
+              signal: VV.signal
+            };
+          let FV = !1,
+            kV = -1 / 0,
+            iV = !1,
+            lV = !0;
+          document.addEventListener("pointerover", (VV => {
+            "touch" !== VV.pointerType && (FV = Pi(VV.target), lV ||= FV)
+          }), GV);
+          const fV = VV => {
+            kV = performance.now(), iV = VV.type.startsWith("touch") || "touch" === VV.pointerType
           };
-          kk.addEventListener(mk, ck, hk), Qk.push((() => {
-            kk.removeEventListener(mk, ck, hk)
+          for (const KV of Si.b) window.addEventListener(KV, fV, GV);
+          return document.addEventListener("visibilitychange", (() => {
+            lV ||= document.hidden
+          }), GV), window.addEventListener("blur", (() => {
+            const VV = navigator.userActivation,
+              GV = (null === VV || void 0 === VV ? void 0 : VV.isActive) && performance.now() - kV > Si.e;
+            lV = FV || iV || GV
+          }), {
+            passive: !0,
+            signal: VV.signal
+          }), {
+            tookItself: () => !lV && document.hasFocus() && Pi(document.activeElement),
+            stop: () => {
+              VV.abort(), lV = !0
+            }
+          }
+        }(),
+        iV = [kV.stop],
+        lV = (VV, GV, FV, kV) => {
+          const lV = VV => {
+            (0, qi.w)(VV) || FV(VV)
+          };
+          VV.addEventListener(GV, lV, kV), iV.push((() => {
+            VV.removeEventListener(GV, lV, kV)
           }))
         },
-        ck = (kk, mk) => {
-          Qk.push((0, th.d)(kk, (kk => {
-            (0, Ph.m)(kk) || mk(kk)
+        fV = (VV, GV) => {
+          iV.push((0, vi.e)(VV, (VV => {
+            (0, qi.w)(VV) || GV(VV)
           })))
         },
-        xk = {
+        KV = {
           capture: !0,
           passive: !0
         },
-        Hk = (kk, Gk, Qk, hk, ck) => (!(0, Bh.d)() || !Zc.has(kk)) && (mk(kk, Gk, Qk, hk, ck), !0),
-        Jk = () => document.pointerLockElement === kk,
-        dk = (0, Th.f)(),
-        Zk = kk => {
-          kk.ctrlKey && Gk.ctrlCombosAreGames() && !(0, wQ.f)(kk.target) && !(0, ih.f)(kk) && kk.preventDefault()
+        yV = (VV, FV, kV, iV, lV) => (!(0, Hi.b)() || !Ll.has(VV)) && (GV(VV, FV, kV, iV, lV), !0),
+        IV = () => document.pointerLockElement === VV,
+        dV = (0, ai.g)(),
+        XV = VV => {
+          VV.ctrlKey && FV.ctrlCombosAreGames() && !(0, Uk.i)(VV.target) && !(0, Ti.e)(VV) && VV.preventDefault()
         },
-        jk = (kk, Qk, hk) => {
-          Gk.inspect(kk, Qk, !1), mk(xQ.Mb.KeyUp, Qk, 0, 0, (0, oh.g)(hk, kk.timeStamp)), Gk.keyReleased(Qk)
+        MV = (VV, kV, iV) => {
+          FV.inspect(VV, kV, !1), GV(ik.Kb.KeyUp, kV, 0, 0, (0, Oi.r)(iV, VV.timeStamp)), FV.keyReleased(kV)
         },
-        Mk = new Map,
-        nk = (kk, mk, Gk) => kk[Gk] || ("AltRight" === mk || "ControlLeft" === mk) && kk.getModifierState("AltGraph"),
-        ek = new Map,
-        Xk = () => {
-          Mk.clear(), ek.clear()
+        LV = new Map,
+        jV = (VV, GV, FV) => VV[FV] || ("AltRight" === GV || "ControlLeft" === GV) && VV.getModifierState("AltGraph"),
+        RV = new Map,
+        eV = () => {
+          LV.clear(), RV.clear()
         },
-        Uk = kk => {
-          if (kk.isTrusted && document.hasFocus())
-            for (const [mk, Gk] of ek) ek.delete(mk), nk(kk, mk, Gk) || (Mk.delete(mk), jk(kk, Nh.i[mk], jc(kk)))
+        gV = VV => {
+          if (VV.isTrusted && document.hasFocus())
+            for (const [GV, FV] of RV) RV.delete(GV), jV(VV, GV, FV) || (LV.delete(GV), MV(VV, ni.n[GV], jl(VV)))
         };
-      kk.tabIndex = -1;
-      let gk = 0,
-        lk = 0;
-      const pk = () => {
-          const mk = kk.getBoundingClientRect();
-          gk = mk.left, lk = mk.top
+      VV.tabIndex = -1;
+      let YV = 0,
+        wV = 0;
+      const oV = () => {
+          const GV = VV.getBoundingClientRect();
+          YV = GV.left, wV = GV.top
         },
-        qk = !Gk.canLock(),
-        Ck = qk && (0, Lh.f)(navigator.userAgent);
-      let Rk = "mouse";
-      const Pk = () => !Jk() && ("mouse" === Rk || !Gk.touchUiShown()),
-        Lk = (kk, mk, Gk) => {
-          const Qk = (qc(kk.clientX - gk) | qc(kk.clientY - lk) << 16) >>> 0;
-          Hk(xQ.Mb.MouseMove, xQ.ec.Point, mk, Gk, Qk)
+        OV = !FV.canLock(),
+        tV = OV && (0, Ai.h)(navigator.userAgent);
+      let qV = "mouse";
+      const AV = () => !IV() && ("mouse" === qV || !FV.touchUiShown()),
+        TV = (VV, GV, FV) => {
+          const kV = (ql(VV.clientX - YV) | ql(VV.clientY - wV) << 16) >>> 0;
+          yV(ik.Kb.MouseMove, ik.ec.Point, GV, FV, kV)
         },
-        ik = () => {
-          Gk.viewShown() && (0, oG.W)()
+        cV = () => {
+          FV.viewShown() && (0, oF.hb)()
         };
-      let Ik = !1,
-        Tk = 0;
-      const vk = () => {
-        Ik && (Ik = !1, Gk.viewShown() && (0, oG.V)())
+      let pV = !1,
+        aV = 0;
+      const BV = () => {
+        pV && (pV = !1, FV.viewShown() && (0, oF.fb)())
       };
-      Qk.push((() => {
-        clearTimeout(Tk)
-      })), hk(window, "keydown", (kk => {
-        "Escape" === kk.key ? (0, oG.G)(!0) : kk.repeat || (0, wQ.f)(kk.target) || (Ik = !0, clearTimeout(Tk), Tk = window.setTimeout(vk, 0))
-      }), xk), hk(window, "keydown", (kk => {
-        vk(), Zk(kk), Uk(kk);
-        const mk = Nh.i[kk.code];
-        if ("number" !== typeof mk || !Gk.viewShown()) return;
-        const Qk = (0, wQ.f)(kk.target);
-        Qk || !Gk.prevents(mk) && !Xc.has(kk.code) || kk.preventDefault(), kk.repeat || Gk.inspect(kk, mk, !0), Hk(xQ.Mb.KeyDown, mk, 0, 0, (0, oh.g)(jc(kk), kk.timeStamp)) && Mk.set(kk.code, mk), Qk || Gk.keyPressed(mk)
+      iV.push((() => {
+        clearTimeout(aV)
+      })), lV(window, "keydown", (VV => {
+        "Escape" === VV.key ? (0, oF.n)() : VV.repeat || (0, Uk.i)(VV.target) || (pV = !0, clearTimeout(aV), aV = window.setTimeout(BV, 0))
+      }), KV), lV(window, "keydown", (VV => {
+        BV(), XV(VV), gV(VV);
+        const GV = ni.n[VV.code];
+        if ("number" !== typeof GV || !FV.viewShown()) return;
+        const kV = (0, Uk.i)(VV.target);
+        kV || !FV.prevents(GV) && !Yl.has(VV.code) || VV.preventDefault(), VV.repeat || FV.inspect(VV, GV, !0), yV(ik.Kb.KeyDown, GV, 0, 0, (0, Oi.r)(jl(VV), VV.timeStamp)) && LV.set(VV.code, GV), kV || FV.keyPressed(GV)
       }), {
         capture: !1,
         passive: !1
-      }), hk(window, "keyup", (kk => {
-        "Escape" === kk.key && (0, oG.G)(!1), Zk(kk), Mk.delete(kk.code), ek.delete(kk.code), Uk(kk);
-        const mk = Nh.i[kk.code];
-        "number" === typeof mk && jk(kk, mk, jc(kk))
+      }), lV(window, "keyup", (VV => {
+        "Escape" === VV.key && (0, oF.r)(), XV(VV), LV.delete(VV.code), RV.delete(VV.code), gV(VV);
+        const GV = ni.n[VV.code];
+        "number" === typeof GV && MV(VV, GV, jl(VV))
       }), {
         capture: !0,
         passive: !1
-      }), hk(document, "fullscreenchange", (() => {
-        document.fullscreenElement || (0, oG.m)()
+      }), lV(document, "fullscreenchange", (VV => {
+        document.fullscreenElement && (0, oF.C)() && !IV() && OG(VV), (0, oF.w)()
       }), {
         passive: !0
       });
-      const Sk = kk => {
-        "mouse" === Rk && Pk() ? Lk(kk, kk.movementX, kk.movementY) : Jk() ? (hc(kk.timeStamp, !0), Hk(xQ.Mb.MouseMove, xQ.ec.Stamped, kk.movementX, kk.movementY, (0, oh.g)(0, kk.timeStamp))) : Hk(xQ.Mb.MouseMove, 0, kk.movementX, kk.movementY, 0)
+      const mV = VV => {
+        "mouse" === qV && AV() ? TV(VV, VV.movementX, VV.movementY) : IV() ? (Kl(VV.timeStamp, !0), yV(ik.Kb.MouseMove, ik.ec.Stamped, VV.movementX, VV.movementY, (0, Oi.r)(0, VV.timeStamp))) : yV(ik.Kb.MouseMove, 0, VV.movementX, VV.movementY, 0)
       };
-      let uk, Dk = !1,
-        ak = null,
-        wk = 0,
-        Ek = null;
-      const Yk = kk => {
-          const mk = Ek;
-          return !Dk || !kk.isTrusted || (null === mk || void 0 === mk ? void 0 : mk.type) !== kk.type || ("mousemove" !== kk.type && mk.button !== kk.button || (Ek = null, !1))
+      let DV, CV = !1,
+        UV = null,
+        JV = 0,
+        EV = null;
+      const uV = VV => {
+          const GV = EV;
+          return !CV || !VV.isTrusted || (null === GV || void 0 === GV ? void 0 : GV.type) !== VV.type || ("mousemove" !== VV.type && GV.button !== VV.button || (EV = null, !1))
         },
-        Ok = kk => {
-          const mk = uk;
-          return uk = kk.buttons, mk
+        rV = VV => {
+          const GV = DV;
+          return DV = VV.buttons, GV
         },
-        Kk = (kk, mk) => {
-          Ek = {
-            type: kk,
-            button: mk.button
+        ZV = (VV, GV) => {
+          EV = {
+            type: VV,
+            button: GV.button
           }
         },
-        bk = kk => Dk && kk.isTrusted && "mouse" === kk.pointerType;
-      ck("mousemove", (kk => {
-        if (!Yk(kk)) return;
-        Sk(kk);
-        const mk = ak;
-        ak = null, null !== mk && kk.isTrusted && (mk.plain && mk.x === kk.movementX && mk.y === kk.movementY ? mk.locked && Jk() && (0 !== kk.movementX || 0 !== kk.movementY) && ++wk >= pc && (Dk = !0) : wk = 0)
+        WV = VV => CV && VV.isTrusted && "mouse" === VV.pointerType;
+      fV("mousemove", (VV => {
+        if (!uV(VV)) return;
+        mV(VV);
+        const GV = UV;
+        UV = null, null !== GV && VV.isTrusted && (GV.plain && GV.x === VV.movementX && GV.y === VV.movementY ? GV.locked && IV() && (0 !== VV.movementX || 0 !== VV.movementY) && ++JV >= tl && (CV = !0) : JV = 0)
       }));
-      let tk = 0,
-        Bk = 0;
-      const Nk = [];
-      let Wk = 0,
-        Vk = !1;
-      const zk = (kk, Qk) => {
-          var hk;
-          const ck = Qk <= 2 ? null !== (hk = Nk[Qk]) && void 0 !== hk ? hk : nc(kk) : void 0;
-          void 0 !== ck && Gk.inspect(kk, ck, !1), mk(xQ.Mb.MouseUp, Qk, kk.clientX, kk.clientY, (0, oh.g)(jc(kk), kk.timeStamp)), void 0 !== ck && Gk.keyReleased(ck)
+      let vV = 0,
+        SV = 0;
+      const PV = [];
+      let HV = 0,
+        nV = !1;
+      const xV = (VV, kV) => {
+          var iV;
+          const lV = kV <= 2 ? null !== (iV = PV[kV]) && void 0 !== iV ? iV : el(VV) : void 0;
+          void 0 !== lV && FV.inspect(VV, lV, !1), GV(ik.Kb.MouseUp, kV, VV.clientX, VV.clientY, (0, Oi.r)(jl(VV), VV.timeStamp)), void 0 !== lV && FV.keyReleased(lV)
         },
-        Ak = (kk, mk, Gk) => {
-          const Qk = kk.isTrusted && "number" === typeof kk.buttons;
-          if (Gk && (Wk = Qk && 0 !== (kk.buttons & ec(mk)) ? Wk | 1 << mk : Wk & ~(1 << mk)), !Qk) return; - 1 === mk && 0 !== kk.buttons && (Vk = !0);
-          const hk = (Bk | tk) & Wk;
-          if (0 !== hk && (-1 !== mk || Vk))
-            for (let ck = 0; hk >> ck !== 0; ck++) {
-              const Gk = 1 << ck;
-              ck !== mk && 0 !== (hk & Gk) && 0 === (kk.buttons & ec(ck)) && (Wk &= ~Gk, tk &= ~Gk, 0 !== (Bk & Gk) && (Bk &= ~Gk, zk(kk, ck)))
+        sV = (VV, GV, FV) => {
+          const kV = VV.isTrusted && "number" === typeof VV.buttons;
+          if (FV && (HV = kV && 0 !== (VV.buttons & gl(GV)) ? HV | 1 << GV : HV & ~(1 << GV)), !kV) return; - 1 === GV && 0 !== VV.buttons && (nV = !0);
+          const iV = (SV | vV) & HV;
+          if (0 !== iV && (-1 !== GV || nV))
+            for (let lV = 0; iV >> lV !== 0; lV++) {
+              const FV = 1 << lV;
+              lV !== GV && 0 !== (iV & FV) && 0 === (VV.buttons & gl(lV)) && (HV &= ~FV, vV &= ~FV, 0 !== (SV & FV) && (SV &= ~FV, xV(VV, lV)))
             }
         };
-      let yk = !1,
-        Fk = !1;
-      const fk = kk => {
-          if ((0, Bh.d)()) return;
-          Uk(kk), Ak(kk, kk.button, !0);
-          const Qk = 1 << kk.button;
-          if (!Jk() && (0, oG.T)() && (0, oG.g)() && (Fk = !0, !yk)) return void(tk |= Qk);
-          tk &= ~Qk;
-          const hk = kk.button <= 2 ? nc(kk) : void 0;
-          void 0 !== hk && (Nk[kk.button] = hk, Gk.inspect(kk, hk, !0)), Pk() && Lk(kk, 0, 0), mk(xQ.Mb.MouseDown, kk.button, kk.clientX, kk.clientY, (0, oh.g)(jc(kk), kk.timeStamp)), Bk |= Qk, void 0 !== hk && Gk.keyPressed(hk)
+      let NV = !1,
+        zV = !1;
+      const bV = VV => {
+          if ((0, Hi.b)()) return;
+          gV(VV), sV(VV, VV.button, !0);
+          const kV = 1 << VV.button;
+          if (!IV() && (0, oF.ab)() && (0, oF.e)() && (zV = !0, !NV)) return void(vV |= kV);
+          vV &= ~kV;
+          const iV = VV.button <= 2 ? el(VV) : void 0;
+          void 0 !== iV && (PV[VV.button] = iV, FV.inspect(VV, iV, !0)), AV() && TV(VV, 0, 0), GV(ik.Kb.MouseDown, VV.button, VV.clientX, VV.clientY, (0, Oi.r)(jl(VV), VV.timeStamp)), SV |= kV, void 0 !== iV && FV.keyPressed(iV)
         },
-        rk = kk => {
-          Uk(kk), Ak(kk, kk.button, !1);
-          const mk = 1 << kk.button,
-            Gk = 0 !== (tk & ~Bk & mk);
-          tk &= ~mk, Bk &= ~mk, Gk || zk(kk, kk.button)
+        hV = VV => {
+          gV(VV), sV(VV, VV.button, !1);
+          const GV = 1 << VV.button,
+            FV = 0 !== (vV & ~SV & GV);
+          vV &= ~GV, SV &= ~GV, FV || xV(VV, VV.button)
         };
-      hk(kk, "mousedown", (kk => {
-        Yk(kk) && fk(kk)
-      }), xk), hk(window, "mouseup", (kk => {
-        Yk(kk) && rk(kk)
-      }), xk), hk(kk, "contextmenu", (kk => {
-        kk.preventDefault()
+      lV(VV, "mousedown", (VV => {
+        uV(VV) && bV(VV)
+      }), KV), lV(window, "mouseup", (VV => {
+        uV(VV) && hV(VV)
+      }), KV), lV(VV, "contextmenu", (VV => {
+        VV.preventDefault()
       }), {
         passive: !1
       });
-      const sk = kk => {
-        (Jk() || (0, oG.o)() && (0, uQ.F)()) && (kk.ctrlKey || dk && !document.fullscreenElement) && kk.preventDefault()
+      const QV = VV => {
+        (IV() || (0, oF.A)() && (0, mk.z)()) && (VV.ctrlKey || dV && !document.fullscreenElement) && VV.preventDefault()
       };
-      hk(kk, "wheel", (kk => {
-        sk(kk), Uk(kk), Ak(kk, -1, !1), Hk(xQ.Mb.Wheel, kk.deltaMode, kk.deltaX, kk.deltaY, 0)
+      lV(VV, "wheel", (VV => {
+        QV(VV), gV(VV), sV(VV, -1, !1), yV(ik.Kb.Wheel, VV.deltaMode, VV.deltaX, VV.deltaY, 0)
       }), {
         capture: !0,
         passive: !1
       });
-      const km = {
+      const VG = {
           capture: !0,
           passive: !1
         },
-        mm = kk => {
-          kk ? window.addEventListener("wheel", sk, km) : window.removeEventListener("wheel", sk, km)
+        GG = VV => {
+          VV ? window.addEventListener("wheel", QV, VG) : window.removeEventListener("wheel", QV, VG)
         };
-      mm((0, oG.o)()), Qk.push((0, oG.u)(mm)), Qk.push((() => {
-        mm(!1)
+      GG((0, oF.A)()), iV.push((0, oF.H)(GG)), iV.push((() => {
+        GG(!1)
       }));
-      const Gm = new Map,
-        Qm = new Set,
-        hm = kk => {
-          const mk = "stylus" === kk.touchType;
-          for (const Gk of Gm.values())
-            if (!Gk.touched && (mk || Math.abs(kk.clientX - Gk.x) <= lc && Math.abs(kk.clientY - Gk.y) <= lc)) return Gk.touched = !0, !0;
+      const FG = new Map,
+        kG = new Set,
+        iG = VV => {
+          const GV = "stylus" === VV.touchType;
+          for (const FV of FG.values())
+            if (!FV.touched && (GV || Math.abs(VV.clientX - FV.x) <= Ol && Math.abs(VV.clientY - FV.y) <= Ol)) return FV.touched = !0, !0;
           return !1
         },
-        cm = kk => 32767 & kk,
-        xm = new Set,
-        Hm = kk => Gk => {
-          hc(Gk.timeStamp, kk === xQ.Mb.TouchMove);
-          const Qk = (0, oh.g)(jc(Gk), Gk.timeStamp);
-          kk !== xQ.Mb.TouchStart && kk !== xQ.Mb.TouchMove || ((kk, Gk) => {
-            const Qk = kk.touches;
-            if (Qk)
-              for (const hk of xm) {
-                let kk = !1;
-                for (let mk = 0; mk < Qk.length && !kk; mk++) kk = cm(Qk[mk].identifier) === hk;
-                kk || (xm.delete(hk), mk(xQ.Mb.TouchCancel, hk, 0, 0, Gk))
+        lG = VV => 32767 & VV,
+        fG = new Set,
+        KG = VV => FV => {
+          Kl(FV.timeStamp, VV === ik.Kb.TouchMove);
+          const kV = (0, Oi.r)(jl(FV), FV.timeStamp);
+          VV !== ik.Kb.TouchStart && VV !== ik.Kb.TouchMove || ((VV, FV) => {
+            const kV = VV.touches;
+            if (kV)
+              for (const iV of fG) {
+                let VV = !1;
+                for (let GV = 0; GV < kV.length && !VV; GV++) VV = lG(kV[GV].identifier) === iV;
+                VV || (fG.delete(iV), GV(ik.Kb.TouchCancel, iV, 0, 0, FV))
               }
-          })(Gk, Qk);
-          const hk = Gk.changedTouches;
-          for (let mk = 0; mk < hk.length; mk++) {
-            const Gk = hk[mk];
-            if (kk === xQ.Mb.TouchStart && hm(Gk) && Qm.add(Gk.identifier), Qm.has(Gk.identifier)) {
-              kk !== xQ.Mb.TouchEnd && kk !== xQ.Mb.TouchCancel || Qm.delete(Gk.identifier);
+          })(FV, kV);
+          const iV = FV.changedTouches;
+          for (let GV = 0; GV < iV.length; GV++) {
+            const FV = iV[GV];
+            if (VV === ik.Kb.TouchStart && iG(FV) && kG.add(FV.identifier), kG.has(FV.identifier)) {
+              VV !== ik.Kb.TouchEnd && VV !== ik.Kb.TouchCancel || kG.delete(FV.identifier);
               continue
             }
-            const ck = cm(Gk.identifier),
-              xk = Hk(kk, ck, Gk.clientX - gk, Gk.clientY - lk, Qk);
-            kk === xQ.Mb.TouchStart ? xk && xm.add(ck) : kk !== xQ.Mb.TouchMove && xm.delete(ck)
+            const lV = lG(FV.identifier),
+              fV = yV(VV, lV, FV.clientX - YV, FV.clientY - wV, kV);
+            VV === ik.Kb.TouchStart ? fV && fG.add(lV) : VV !== ik.Kb.TouchMove && fG.delete(lV)
           }
         },
-        Jm = Hm(xQ.Mb.TouchStart);
-      hk(kk, "touchstart", (kk => {
-        kk.preventDefault(), (0, Bh.d)() || (Gk.touchStarting(), Jm(kk))
+        yG = KG(ik.Kb.TouchStart);
+      lV(VV, "touchstart", (VV => {
+        VV.preventDefault(), (0, Hi.b)() || (FV.touchStarting(), yG(VV))
       }), {
         passive: !1
-      }), hk(kk, "touchmove", Hm(xQ.Mb.TouchMove), xk), hk(kk, "touchend", Hm(xQ.Mb.TouchEnd), xk), hk(kk, "touchcancel", Hm(xQ.Mb.TouchCancel), xk);
-      const dm = kk => gc | 32767 & kk,
-        Zm = (kk, mk) => {
-          Hk(kk, dm(mk.pointerId), mk.clientX - gk, mk.clientY - lk, (0, oh.g)(jc(mk), mk.timeStamp))
+      }), lV(VV, "touchmove", KG(ik.Kb.TouchMove), KV), lV(VV, "touchend", KG(ik.Kb.TouchEnd), KV), lV(VV, "touchcancel", KG(ik.Kb.TouchCancel), KV);
+      const IG = VV => ol | 32767 & VV,
+        dG = (VV, GV) => {
+          yV(VV, IG(GV.pointerId), GV.clientX - YV, GV.clientY - wV, (0, Oi.r)(jl(GV), GV.timeStamp))
         },
-        jm = new zh(ik);
-      hk(window, "pointerdown", (mk => {
-        mk.isTrusted && (Ek = null), Rk = mk.pointerType, "mouse" === mk.pointerType && (Ok(mk), mk.target === kk ? jm.end(!1) : jm.press(mk.target) || ik())
-      }), xk), Qk.push((() => {
-        jm.end(!1)
-      })), hk(kk, "pointerdown", (kk => {
-        "pen" === kk.pointerType && 0 === kk.button && (0, oG.o)() && (0, uQ.F)() ? (kk.preventDefault(), (0, Bh.d)() || (Gm.set(kk.pointerId, {
-          x: kk.clientX,
-          y: kk.clientY,
+        XG = new Ni(cV);
+      lV(window, "pointerdown", (GV => {
+        GV.isTrusted && (EV = null), qV = GV.pointerType, "mouse" === GV.pointerType && (rV(GV), GV.target === VV ? XG.end(!1) : XG.press(GV.target) || cV())
+      }), KV), iV.push((() => {
+        XG.end(!1)
+      })), lV(VV, "pointerdown", (VV => {
+        "pen" === VV.pointerType && 0 === VV.button && (0, oF.A)() && (0, mk.z)() ? (VV.preventDefault(), (0, Hi.b)() || (FG.set(VV.pointerId, {
+          x: VV.clientX,
+          y: VV.clientY,
           touched: !1
-        }), Gk.touchStarting(), Zm(xQ.Mb.TouchStart, kk))) : bk(kk) && (Kk("mousedown", kk), fk(kk))
+        }), FV.touchStarting(), dG(ik.Kb.TouchStart, VV))) : WV(VV) && (ZV("mousedown", VV), bV(VV))
       }), {
         passive: !1
-      }), ck("pointermove", (mk => {
-        if (mk.isTrusted && (Ek = null), jm.onPointer(mk), Rk = (kk => Ck && "touch" === kk.pointerType && 0 === kk.buttons)(mk) ? "mouse" : mk.pointerType, Gm.has(mk.pointerId) && Zm(xQ.Mb.TouchMove, mk), "mouse" !== Rk && Pk() && Lk(mk, 0, 0), "mouse" !== mk.pointerType) return;
-        const Gk = Ok(mk);
-        if (mk.button >= 0 && void 0 !== Gk && Gk !== mk.buttons) {
-          if (!bk(mk)) return;
-          0 === (mk.buttons & ec(mk.button)) ? (Kk("mouseup", mk), rk(mk)) : mk.target === kk && (Kk("mousedown", mk), fk(mk))
-        } else(kk => {
-          kk.isTrusted && (Dk ? (Kk("mousemove", kk), Sk(kk)) : qk || (ak = {
-            x: kk.movementX,
-            y: kk.movementY,
-            locked: Jk(),
-            plain: -1 === kk.button
+      }), fV("pointermove", (GV => {
+        if (GV.isTrusted && (EV = null), XG.onPointer(GV), qV = (VV => tV && "touch" === VV.pointerType && 0 === VV.buttons)(GV) ? "mouse" : GV.pointerType, FG.has(GV.pointerId) && dG(ik.Kb.TouchMove, GV), "mouse" !== qV && AV() && TV(GV, 0, 0), "mouse" !== GV.pointerType) return;
+        const FV = rV(GV);
+        if (GV.button >= 0 && void 0 !== FV && FV !== GV.buttons) {
+          if (!WV(GV)) return;
+          0 === (GV.buttons & gl(GV.button)) ? (ZV("mouseup", GV), hV(GV)) : GV.target === VV && (ZV("mousedown", GV), bV(GV))
+        } else(VV => {
+          VV.isTrusted && (CV ? (ZV("mousemove", VV), mV(VV)) : OV || (UV = {
+            x: VV.movementX,
+            y: VV.movementY,
+            locked: IV(),
+            plain: -1 === VV.button
           }))
-        })(mk)
-      })), hk(window, "pointerup", (kk => {
-        kk.isTrusted && (Ek = null), jm.onPointer(kk), "mouse" === kk.pointerType && Ok(kk), Gm.delete(kk.pointerId) ? Zm(xQ.Mb.TouchEnd, kk) : bk(kk) && (Kk("mouseup", kk), rk(kk))
-      }), xk), hk(window, "pointercancel", (kk => {
-        jm.onPointer(kk), Gm.delete(kk.pointerId) && Zm(xQ.Mb.TouchCancel, kk)
-      }), xk);
-      let Mm = 0,
-        nm = !1;
-      const em = () => {
-          Mm = 0, nm && Gk.coverHeld() || (pk(), Gk.resized())
+        })(GV)
+      })), lV(window, "pointerup", (VV => {
+        VV.isTrusted && (EV = null), XG.onPointer(VV), "mouse" === VV.pointerType && rV(VV), FG.delete(VV.pointerId) ? dG(ik.Kb.TouchEnd, VV) : WV(VV) && (ZV("mouseup", VV), hV(VV))
+      }), KV), lV(window, "pointercancel", (VV => {
+        XG.onPointer(VV), FG.delete(VV.pointerId) && dG(ik.Kb.TouchCancel, VV)
+      }), KV);
+      let MG = 0,
+        LG = !1;
+      const jG = () => {
+          MG = 0, LG && FV.coverHeld() || (oV(), FV.resized())
         },
-        Xm = () => {
-          if (nm && Gk.coverHeld()) return;
-          const kk = Gk.sizeCanvas();
-          null !== kk && (nm = !0, mk(xQ.Mb.Resize, 0, kk.cssWidth, kk.cssHeight, (0, oh.d)(kk.renderScale))), pk(), Gk.resized(), 0 === Mm && (Mm = requestAnimationFrame(em))
+        RG = () => {
+          if (LG && FV.coverHeld()) return;
+          const VV = FV.sizeCanvas();
+          null !== VV && (LG = !0, GV(ik.Kb.Resize, 0, VV.cssWidth, VV.cssHeight, (0, Oi.m)(VV.renderScale))), oV(), FV.resized(), 0 === MG && (MG = requestAnimationFrame(jG))
         };
-      hk(window, "resize", Xm, xk), Qk.push(Gk.watchRenderScale(Xm)), Qk.push((() => {
-        cancelAnimationFrame(Mm)
-      })), hk(window, "focus", (kk => {
-        kk.isTrusted && (mk(xQ.Mb.Focus, 0, 0, 0, 0), Gk.viewShown() && (0, oG.W)())
+      lV(window, "resize", RG, KV), iV.push(FV.watchRenderScale(RG)), iV.push((() => {
+        cancelAnimationFrame(MG)
+      })), lV(window, "focus", (VV => {
+        VV.isTrusted && (GV(ik.Kb.Focus, 0, 0, 0, 0), FV.viewShown() && (0, oF.hb)())
       }), {
         passive: !0
       });
-      const Um = () => {
-          (0, oG.G)(!1), jm.end(!1), tk = 0
+      const eG = () => {
+          (0, oF.v)(), XG.end(!1), vV = 0
         },
-        gm = () => {
-          xm.clear(), Gm.clear(), Qm.clear()
+        gG = () => {
+          fG.clear(), FG.clear(), kG.clear()
         };
-      let lm = 0,
-        pm = 0;
-      hk(window, "blur", (Qk => {
-        Um(), (0, oG.j)();
-        for (const kk of Mk.keys()) {
-          const mk = Uc.get(kk);
-          void 0 !== mk && ek.set(kk, mk)
+      let YG = 0,
+        wG = 0;
+      lV(window, "blur", (kV => {
+        eG(), (0, oF.j)();
+        for (const VV of LV.keys()) {
+          const GV = wl.get(VV);
+          void 0 !== GV && RV.set(VV, GV)
         }
-        Qk.isTrusted && ((kk => {
-          for (const [Gk, Qk] of Gm) mk(xQ.Mb.TouchCancel, dm(Gk), Qk.x, Qk.y, (0, oh.g)(0, kk));
-          Gm.clear()
-        })(Qk.timeStamp), mk(xQ.Mb.Blur, xQ.G.KeepTouches, 0, 0, 0)), dk && Qk.isTrusted && (Oh((() => (0, uQ.F)() && Gk.viewShown()), (() => {
-          kk.focus({
+        kV.isTrusted && ((VV => {
+          for (const [FV, kV] of FG) GV(ik.Kb.TouchCancel, IG(FV), kV.x, kV.y, (0, Oi.r)(0, VV));
+          FG.clear()
+        })(kV.timeStamp), GV(ik.Kb.Blur, ik.G.KeepTouches, 0, 0, 0)), dV && kV.isTrusted && (ri((() => (0, mk.z)() && FV.viewShown()), (() => {
+          VV.focus({
             preventScroll: !0
           })
-        })), clearTimeout(pm), pm = window.setTimeout((() => {
+        })), clearTimeout(wG), wG = window.setTimeout((() => {
           if (!document.hasFocus()) {
-            for (const kk of Mk.values()) jk(Qk, kk, 0);
-            Xk()
+            for (const VV of LV.values()) MV(kV, VV, 0);
+            eV()
           }
-        }), Dh)), clearTimeout(lm), lm = window.setTimeout((() => {
-          document.activeElement instanceof HTMLIFrameElement && (0, uQ.F)() && Gk.viewShown() && kk.focus({
+        }), Ci)), clearTimeout(YG), YG = window.setTimeout((() => {
+          document.activeElement instanceof HTMLIFrameElement && (0, mk.z)() && FV.viewShown() && VV.focus({
             preventScroll: !0
           })
         }), 0)
       }), {
         passive: !0
-      }), Qk.push((() => {
-        clearTimeout(lm), clearTimeout(pm), clearTimeout(ah)
-      })), dk && hk(window, "mousedown", (mk => {
-        mk.isTrusted && !document.hasFocus() && (0, uQ.F)() && Gk.viewShown() && (window.focus(), kk.focus({
+      }), iV.push((0, mk.k)((() => {
+        kV.tookItself() && (0, mk.z)() && FV.viewShown() && VV.focus({
+          preventScroll: !0
+        })
+      }))), iV.push((() => {
+        clearTimeout(YG), clearTimeout(wG), clearTimeout(Ui)
+      })), dV && lV(window, "mousedown", (GV => {
+        GV.isTrusted && !document.hasFocus() && (0, mk.z)() && FV.viewShown() && (window.focus(), VV.focus({
           preventScroll: !0
         }))
-      }), xk), hk(document, "visibilitychange", (() => {
-        document.hidden ? (mk(xQ.Mb.Blur, 0, 0, 0, 0), gm()) : document.hasFocus() && mk(xQ.Mb.Focus, 0, 0, 0, 0)
+      }), KV), lV(document, "visibilitychange", (() => {
+        document.hidden ? (GV(ik.Kb.Blur, 0, 0, 0, 0), gG()) : document.hasFocus() && GV(ik.Kb.Focus, 0, 0, 0, 0)
       }), {
         passive: !0
-      }), Qk.push((0, Bh.k)((() => {
-        Um(), mk(xQ.Mb.Blur, xQ.G.Release, 0, 0, 0), Gk.keysReleased(), Xk(), Bk = 0, gm(), mk(xQ.Mb.Joystick, 0, 0, 0, 0), document.hasFocus() && mk(xQ.Mb.Focus, 0, 0, 0, 0)
+      }), iV.push((0, Hi.i)((() => {
+        eG(), GV(ik.Kb.Blur, ik.G.Release, 0, 0, 0), FV.keysReleased(), eV(), SV = 0, gG(), GV(ik.Kb.Joystick, 0, 0, 0, 0), document.hasFocus() && GV(ik.Kb.Focus, 0, 0, 0, 0)
       })));
-      const qm = () => qk && !(0, oG.o)() ? xQ.Ec.Lockless : xQ.Ec.Released,
-        Cm = kk => {
-          Jk() && (yk = !1, Fk = !1), mk(xQ.Mb.PointerLock, Jk() ? xQ.Ec.Locked : qm(), 0, 0, 0), (0, oG.S)(Jk(), null === kk || void 0 === kk ? void 0 : kk.timeStamp)
+      const oG = () => OV && !(0, oF.A)() ? ik.yc.Lockless : ik.yc.Released,
+        OG = VV => {
+          IV() && (NV = !1, zV = !1), GV(ik.Kb.PointerLock, IV() ? ik.yc.Locked : oG(), 0, 0, 0), (0, oF._)(IV(), null === VV || void 0 === VV ? void 0 : VV.timeStamp)
         };
-      return hk(document, "pointerlockchange", Cm, {
+      return lV(document, "pointerlockchange", OG, {
         passive: !0
-      }), hk(document, "pointerlockerror", (() => {
-        yk ||= Fk, Fk = !1, (0, oG.s)()
+      }), lV(document, "pointerlockerror", (() => {
+        NV ||= zV, zV = !1, (0, oF.G)()
       }), {
         passive: !0
-      }), qk && Qk.push((0, oG.u)((() => {
-        mk(xQ.Mb.PointerLock, qm(), 0, 0, 0)
-      }))), Xm(), mk(document.hasFocus() ? xQ.Mb.Focus : xQ.Mb.Blur, 0, 0, 0, 0), Cm(), () => {
-        for (const kk of Qk.splice(0)) kk()
+      }), OV && iV.push((0, oF.H)((() => {
+        GV(ik.Kb.PointerLock, oG(), 0, 0, 0)
+      }))), RG(), GV(document.hasFocus() ? ik.Kb.Focus : ik.Kb.Blur, 0, 0, 0, 0), OG(), () => {
+        for (const VV of iV.splice(0)) VV()
       }
     }
-    var oc = Gk(6094),
-      Rc = Gk(6873),
-      Pc = Gk(39030),
-      Lc = Gk(60);
-    const ic = new Map(Nh.d.map(((kk, mk) => [kk, mk]))),
-      Ic = ["jump", "primary-fire", "alt-fire"],
-      Tc = ["primary-fire", "alt-fire"];
+    var Tl = FV(6099),
+      cl = FV(6933),
+      pl = FV(39167),
+      al = FV(60);
+    const Bl = new Map(ni.e.map(((VV, GV) => [VV, GV]))),
+      ml = ["jump", "primary-fire", "alt-fire"],
+      Dl = ["primary-fire", "alt-fire"];
 
-    function vc(kk) {
-      return `${Lc.d}${kk}`
+    function Cl(VV) {
+      return `${al.c}${VV}`
     }
-    const Sc = ["forward", "backward", "left", "right", "sprint", "jump"];
+    const Ul = ["forward", "backward", "left", "right", "sprint", "jump"];
 
-    function uc(kk) {
-      const mk = [];
-      for (const Gk of kk) {
-        const kk = "string" === typeof Gk ? Nh.i[Gk] : void 0;
-        "number" === typeof kk && mk.push(kk)
+    function Jl(VV) {
+      const GV = [];
+      for (const FV of VV) {
+        const VV = "string" === typeof FV ? ni.n[FV] : void 0;
+        "number" === typeof VV && GV.push(VV)
       }
-      return mk
+      return GV
     }
-    class Dc {
+    class El {
       constructor() {
         this.keys = new Map, this.preventKeys = new Set, this.movementKeys = new Set, this.checkedDown = new Set, this.checkedUp = new Set;
-        for (const [kk, mk] of Object.entries(Nh.f)) this.keys.set(kk, mk);
+        for (const [VV, GV] of Object.entries(ni.i)) this.keys.set(VV, GV);
         this.updateKeySets()
       }
-      prevents(kk) {
-        return this.preventKeys.has(kk)
+      prevents(VV) {
+        return this.preventKeys.has(VV)
       }
-      moves(kk) {
-        return this.movementKeys.has(kk)
+      moves(VV) {
+        return this.movementKeys.has(VV)
       }
-      checks(kk, mk) {
-        return (mk ? this.checkedDown : this.checkedUp).has(kk)
+      checks(VV, GV) {
+        return (GV ? this.checkedDown : this.checkedUp).has(VV)
       }
-      sync(kk, mk) {
-        for (const [Gk, Qk] of this.keys) {
-          const hk = kk(vc(Gk)),
-            ck = Array.isArray(hk) ? uc(hk) : Nh.f[Gk];
-          (ck.length !== Qk.length || ck.some(((kk, mk) => kk !== Qk[mk]))) && this.bind(Gk, ck, mk)
+      sync(VV, GV) {
+        for (const [FV, kV] of this.keys) {
+          const iV = VV(Cl(FV)),
+            lV = Array.isArray(iV) ? Jl(iV) : ni.i[FV];
+          (lV.length !== kV.length || lV.some(((VV, GV) => VV !== kV[GV]))) && this.bind(FV, lV, GV)
         }
       }
-      bind(kk, mk, Gk) {
-        const Qk = ic.get(kk);
-        if (void 0 !== Qk) {
-          Gk(xQ.Mb.Binding, 0, 0, 0, Qk | xQ.F.Clear << 8);
-          for (const ck of [...mk, ...null !== (hk = Nh.h[kk]) && void 0 !== hk ? hk : []]) {
-            var hk;
-            Gk(xQ.Mb.Binding, ck, 0, 0, Qk | xQ.F.Add << 8)
+      bind(VV, GV, FV) {
+        const kV = Bl.get(VV);
+        if (void 0 !== kV) {
+          FV(ik.Kb.Binding, 0, 0, 0, kV | ik.E.Clear << 8);
+          for (const lV of [...GV, ...null !== (iV = ni.l[VV]) && void 0 !== iV ? iV : []]) {
+            var iV;
+            FV(ik.Kb.Binding, lV, 0, 0, kV | ik.E.Add << 8)
           }
-          this.keys.set(kk, mk), this.updateKeySets()
+          this.keys.set(VV, GV), this.updateKeySets()
         }
       }
       updateKeySets() {
         this.preventKeys.clear();
-        for (const Qk of Nh.m)
-          for (const mk of null !== (kk = this.keys.get(Nh.d[Qk])) && void 0 !== kk ? kk : []) {
-            var kk;
-            this.preventKeys.add(mk)
+        for (const kV of ni.p)
+          for (const GV of null !== (VV = this.keys.get(ni.e[kV])) && void 0 !== VV ? VV : []) {
+            var VV;
+            this.preventKeys.add(GV)
           }
         this.movementKeys.clear();
-        for (const Qk of Sc)
-          for (const kk of null !== (mk = this.keys.get(Qk)) && void 0 !== mk ? mk : []) {
-            var mk;
-            this.movementKeys.add(kk)
+        for (const kV of Ul)
+          for (const VV of null !== (GV = this.keys.get(kV)) && void 0 !== GV ? GV : []) {
+            var GV;
+            this.movementKeys.add(VV)
           }
-        for (const [Qk, hk] of [
-            [this.checkedDown, Ic],
-            [this.checkedUp, Tc]
+        for (const [kV, iV] of [
+            [this.checkedDown, ml],
+            [this.checkedUp, Dl]
           ]) {
-          Qk.clear();
-          for (const kk of hk)
-            for (const mk of null !== (Gk = this.keys.get(kk)) && void 0 !== Gk ? Gk : []) {
-              var Gk;
-              Qk.add(mk)
+          kV.clear();
+          for (const VV of iV)
+            for (const GV of null !== (FV = this.keys.get(VV)) && void 0 !== FV ? FV : []) {
+              var FV;
+              kV.add(GV)
             }
         }
       }
     }
-    var ac = Gk(7799),
-      wc = Gk(42333);
-    const Ec = "[bloxd-wasm-client]";
-    let Yc = null;
+    var ul = FV(7876),
+      rl = FV(42346);
+    const Zl = "[bloxd-wasm-client]";
+    let Wl = null;
 
-    function Oc(kk, mk) {
-      Yc && mk.writePendingInput() && Yc.push(function(kk, mk) {
-        let Gk = "";
-        for (const Qk of mk) Gk += Qk.toString(16).padStart(2, "0");
-        return Gk ? `${kk} ${Gk}` : String(kk)
-      }(kk, mk.rings.input.written()))
+    function vl(VV, GV) {
+      Wl && GV.writePendingInput() && Wl.push(function(VV, GV) {
+        let FV = "";
+        for (const kV of GV) FV += kV.toString(16).padStart(2, "0");
+        return FV ? `${VV} ${FV}` : String(VV)
+      }(VV, GV.rings.input.written()))
     }
-    const Kc = [];
+    const Sl = [];
 
-    function bc(kk, mk, Gk, Qk) {
-      kk === xQ.ob.InputAction && Qk === xQ.Gb && Kc.push(mk.getUint32(Gk, !0))
+    function Pl(VV, GV, FV, kV) {
+      VV === ik.kb.InputAction && kV === ik.Gb && Sl.push(GV.getUint32(FV, !0))
     }
-    var tc = Gk(44199),
-      Bc = Gk(41703);
-    const Nc = 6e4,
-      Wc = 3e5;
-    var Vc = Gk(6574);
-    var zc = Gk(41820),
-      Ac = Gk(44207),
-      yc = Gk(8);
+    var Hl = FV(44181),
+      nl = FV(41732);
+    const xl = 6e4,
+      sl = 3e5;
+    var Nl = FV(6632);
+    var zl = FV(41852),
+      bl = FV(44188),
+      hl = FV(15);
 
-    function Fc(kk, mk) {
-      const Gk = yc.yb.encode(mk);
-      ! function(kk, mk) {
-        let Gk = mk >= 0 ? 2 * mk : 2 * -mk - 1;
-        for (; Gk >= 128;) kk.push(Gk % 128 | 128), Gk = Math.floor(Gk / 128);
-        kk.push(Gk)
-      }(kk, Gk.length);
-      for (const Qk of Gk) kk.push(Qk)
+    function Ql(VV, GV) {
+      const FV = hl.vb.encode(GV);
+      ! function(VV, GV) {
+        let FV = GV >= 0 ? 2 * GV : 2 * -GV - 1;
+        for (; FV >= 128;) VV.push(FV % 128 | 128), FV = Math.floor(FV / 128);
+        VV.push(FV)
+      }(VV, FV.length);
+      for (const kV of FV) VV.push(kV)
     }
-    let fc, rc, sc;
+    let Vf, Gf, Ff;
     (() => {
-      const kk = [0, "B", "e", "length", 1, "b", "resolv", "then", "postCo", "okies", void 0, 241, 250, 4, 1023, 2, 32, 65536, 138, 10, 55296, 56320, "a", 6, 12, 63, 128, 147, 21, 99, "d", 192, 127, "Invalid byte index", 255, 224, 31, "Invalid continuation byte", 240, "c", 15, 7, 18, !1, 5, 3, 109, null, 13, 157, 162, 154, 187, 60, "=", !0, "Block ", "image "];
+      const VV = [0, "A", "e", "length", 1, 2, 3, 138, 48, "resolv", "then", void 0, "postCo", "okies", "a", 6, null, 5, 152, 4, 237, "c", "d", "b", 163, 176, "../red", "acted.", "js", 8, 16, "NW_5KU", 512, 256, 102, "012345", 81, 108, 15, 249, 216, 129, 1023, 22, 63, 128, 12, 172, 255, 32, 24, 7, 18, 10, 19, 64, 118, 157, 65535, 44, 33554432, 67108864, 97, 232];
 
-      function mk() {}
-      const Qk = (kk[0], yc[kk[1]])("aGFyZHdhcmVDb25jdXJyZW5jeQ=" + kk[54]),
-        hk = (kk[0], yc[kk[1]])("QkFCWUxPTg=="),
-        ck = (kk[0], yc[kk[1]])("QW5kZXNpdGU="),
-        xk = (kk[0], yc[kk[1]])("U21vb3RoIEdyYW5pdGU="),
-        Hk = (kk[0], yc[kk[1]])("RGlvcml0ZQ=="),
-        Jk = async (Qk, hk, ck, xk) => {
+      function GV() {}
+      const kV = (VV[0], hl[VV[1]])("aGFyZHdhcmVDb25jdXJyZW5jeQ=="),
+        iV = (VV[0], hl[VV[1]])("QkFCWUxPTg=="),
+        lV = (VV[0], hl[VV[1]])("QW5kZXNpdGU="),
+        fV = (VV[0], hl[VV[1]])("U21vb3RoIEdyYW5pdGU="),
+        KV = (VV[0], hl[VV[1]])("RGlvcml0ZQ=="),
+        yV = async (kV, iV, lV, fV) => {
           const [{
-            clientSideServerUrls: Hk
+            clientSideServerUrls: KV
           }, {
-            HttpPayloadType: Jk,
-            ["postJsonWithMetricsCookiesAndCustomRespons" + kk[2]]: dk
-          }] = await Promise.all([Promise[kk[6] + kk[2]]()[kk[7]](((...Qk) => (Qk[kk[3]] = kk[0], "xDYoYD" in mk && function(...mk) {
-            Zk(mk[kk[3]] = kk[0], mk[kk[5]] = function(mk) {
-              var Gk, Qk, hk, ck, xk, Hk, Jk = kk[0];
-              for (Zk(Gk = {}, Qk = kk[0], hk = kk[0], ck = kk[0], xk = mk.length), Hk = kk[0]; Hk < xk; Hk++) {
-                var dk;
-                for (Zk(Gk = {}, Qk = kk[0], hk = kk[4]), dk = Hk + kk[4]; dk < xk; dk++) mk[Hk].x !== mk[dk].x || mk[Hk].y !== mk[dk].y ? (Gk[ck = mk[Hk].y === mk[dk].y ? Number.MAX_SAFE_INTEGER : (mk[Hk].x - mk[dk].x) / (mk[Hk].y - mk[dk].y)] || (Gk[ck] = kk[0]), Zk(Gk[ck]++, Qk = Math.max(Qk, Gk[ck]))) : hk++;
-                Zk(Qk += hk, Jk = Math.max(Jk, Qk))
+            HttpPayloadType: yV,
+            ["postJsonWithMetricsCookiesAndCustomRespons" + VV[2]]: IV
+          }] = await Promise.all([Promise[VV[9] + VV[2]]()[VV[10]](((...kV) => (kV[VV[3]] = VV[0], "qpyzCD" in GV && function(...GV) {
+            GV[VV[3]] = VV[0];
+            const FV = require("big-integer");
+            dV(GV[-VV[8]] = class {
+              static randomPrime(...GV) {
+                GV[VV[3]] = VV[4];
+                const kV = FV.one.shiftLeft(GV[VV[0]] - VV[4]),
+                  iV = FV.one.shiftLeft(GV[VV[0]]).prev();
+                for (;;) {
+                  let GV = FV.randBetween(kV, iV);
+                  if (GV.isProbablePrime(VV[33])) return GV
+                }
               }
-              return Jk
-            }, console.log(mk[kk[5]]))
-          }(), Gk(1439)))), Promise[kk[6] + kk[2]]()[kk[7]]((() => Gk(1362)))]), jk = Hk.getHttpUrlFromWebSocketUrl(Qk.endpoint), Mk = Qk[kk[8] + kk[9]] === kk[47] ? kk[10] : await Qk[kk[8] + kk[9]]();
-          await dk("" + jk + hk, ck, {
-            retries: xk
-          }, Jk.blob, Mk)
+              static generate(...GV) {
+                GV[VV[3]] = VV[4];
+                const kV = FV(65537);
+                let iV, lV;
+                GV[VV[4]] = VV[11];
+                do {
+                  dV(iV = this.randomPrime(GV[VV[0]] / VV[5]), lV = this.randomPrime(GV[VV[0]] / VV[5]), GV[VV[4]] = FV.lcm(iV.prev(), lV.prev()))
+                } while (FV.gcd(kV, GV[VV[4]]).notEquals(VV[4]) || iV.minus(lV).abs().shiftRight(GV[VV[0]] / VV[5] - 100).isZero());
+                return {
+                  e: kV,
+                  n: iV.multiply(lV),
+                  d: kV.modInv(GV[VV[4]])
+                }
+              }
+              static encrypt(...GV) {
+                return GV[VV[3]] = VV[6], FV(GV[VV[0]]).modPow(GV[VV[5]], GV[VV[4]])
+              }
+              static decrypt(...GV) {
+                return GV[VV[3]] = VV[6], FV(GV[VV[0]]).modPow(GV[VV[4]], GV[VV[5]])
+              }
+              static encode(...GV) {
+                GV[VV[3]] = VV[4];
+                const kV = GV[VV[0]].split("").map((VV => VV.charCodeAt())).join("");
+                return FV(kV)
+              }
+              static decode(...GV) {
+                GV[VV[3]] = VV[4];
+                const FV = GV[VV[0]].toString();
+                GV[VV[7]] = "";
+                for (let kV = VV[0]; kV < FV.length; kV += VV[5]) {
+                  let iV = Number(FV.substr(kV, VV[5]));
+                  iV <= 30 ? (GV[VV[7]] += String.fromCharCode(Number(FV.substr(kV, VV[6]))), kV++) : GV[VV[7]] += String.fromCharCode(iV)
+                }
+                return GV[VV[7]]
+              }
+            }, module.exports = GV[-VV[8]])
+          }(), FV(1572)))), Promise[VV[9] + VV[2]]()[VV[10]]((() => FV(1475)))]), XV = KV.getHttpUrlFromWebSocketUrl(kV.endpoint), MV = kV[VV[12] + VV[13]] === VV[16] ? VV[11] : await kV[VV[12] + VV[13]]();
+          await IV("" + XV + iV, lV, {
+            retries: fV
+          }, yV.blob, MV)
         };
-      fc = async (Gk, Qk) => {
-        "QvUHnG" in mk && function() {
-          ! function(...mk) {
-            function Gk(...mk) {
-              for (Zk(mk[kk[3]] = kk[4], mk[kk[4]] = [], mk[-kk[11]] = kk[0], mk[-kk[12]] = mk[kk[0]].length, mk[kk[13]] = kk[10], mk[kk[2]] = kk[10]); mk[-kk[11]] < mk[-kk[12]];) Zk(mk[kk[13]] = mk[kk[0]].charCodeAt(mk[-kk[11]]++), mk[kk[13]] >= kk[20] && mk[kk[13]] <= 56319 && mk[-kk[11]] < mk[-kk[12]] ? (mk[kk[2]] = mk[kk[0]].charCodeAt(mk[-kk[11]]++), (64512 & mk[kk[2]]) == kk[21] ? mk[kk[4]].push(((mk[kk[13]] & kk[14]) << kk[19]) + (mk[kk[2]] & kk[14]) + kk[17]) : (mk[kk[4]].push(mk[kk[13]]), mk[-kk[11]]--)) : mk[kk[4]].push(mk[kk[13]]));
-              return mk[kk[4]]
-            }
-
-            function Qk(...Gk) {
-              for (Zk(Gk[kk[3]] = kk[4], Gk[kk[4]] = Gk[kk[0]].length, Gk[kk[15]] = -kk[4], Gk[-kk[16]] = kk[10], Gk[kk[13]] = ""); ++Gk[kk[15]] < Gk[kk[4]];) Gk[-kk[16]] = Gk[kk[0]][Gk[kk[15]]], Gk[-kk[16]] > 65535 && Zk(Gk[-kk[16]] -= kk[17], Gk[kk[13]] += mk[kk[18]](Gk[-kk[16]] >>> kk[19] & kk[14] | kk[20]), Gk[-kk[16]] = kk[21] | Gk[-kk[16]] & kk[14]), Gk[kk[13]] += mk[kk[18]](Gk[-kk[16]]);
-              return Gk[kk[13]]
-            }
-
-            function hk(...mk) {
-              if (mk[kk[3]] = kk[4], mk[kk[0]] >= kk[20] && mk[kk[0]] <= 57343) throw Error("Lone surrogate U+" + mk[kk[0]].toString(16).toUpperCase() + " is not a scalar value")
-            }
-
-            function ck(...Gk) {
-              return Gk[kk[3]] = kk[15], mk[kk[18]](Gk[kk[0]] >> Gk[kk[4]] & kk[25] | kk[26])
-            }
-
-            function xk(...Gk) {
-              return Gk[kk[3]] = kk[4], (4294967168 & Gk[kk[0]]) == kk[0] ? mk[kk[18]](Gk[kk[0]]) : (Gk[kk[22]] = "", (4294965248 & Gk[kk[0]]) == kk[0] ? Gk[kk[22]] = mk[kk[18]](Gk[kk[0]] >> kk[23] & kk[36] | kk[31]) : (4294901760 & Gk[kk[0]]) == kk[0] ? Zk(hk(Gk[kk[0]]), Gk[kk[22]] = mk[kk[18]](Gk[kk[0]] >> kk[24] & kk[40] | kk[35]), Gk[kk[22]] += ck(Gk[kk[0]], kk[23])) : (4292870144 & Gk[kk[0]]) == kk[0] && Zk(Gk[kk[22]] = mk[kk[18]](Gk[kk[0]] >> kk[42] & kk[41] | kk[38]), Gk[kk[22]] += ck(Gk[kk[0]], kk[24]), Gk[kk[22]] += ck(Gk[kk[0]], kk[23])), Gk[kk[22]] += mk[kk[18]](Gk[kk[0]] & kk[25] | kk[26]), Gk[kk[22]])
-            }
-
-            function Hk(...mk) {
-              for (Zk(mk[kk[3]] = kk[4], mk[kk[27]] = Gk(mk[kk[0]]), mk[kk[29]] = mk[kk[27]].length, mk[kk[28]] = -kk[4], mk[kk[30]] = kk[10], mk[kk[2]] = ""); ++mk[kk[28]] < mk[kk[29]];) Zk(mk[kk[30]] = mk[kk[27]][mk[kk[28]]], mk[kk[2]] += xk(mk[kk[30]]));
-              return mk[kk[2]]
-            }
-
-            function Jk() {
-              var Gk;
-              if (mk[kk[15]] >= mk[kk[32]]) throw Error(kk[33]);
-              if (Zk(Gk = mk[kk[30]][mk[kk[15]]] & kk[34], mk[kk[15]]++), (Gk & kk[31]) == kk[26]) return Gk & kk[25];
-              throw Error(kk[37])
-            }
-
-            function dk(...Gk) {
-              if (Zk(Gk[kk[3]] = kk[0], Gk[kk[22]] = kk[10], Gk[kk[4]] = kk[10], Gk[kk[39]] = kk[10], Gk[kk[30]] = kk[10], Gk[kk[13]] = kk[10]), mk[kk[15]] > mk[kk[32]]) throw Error(kk[33]);
-              if (mk[kk[15]] == mk[kk[32]]) return kk[43];
-              if (Zk(Gk[kk[22]] = mk[kk[30]][mk[kk[15]]] & kk[34], mk[kk[15]]++), (Gk[kk[22]] & kk[26]) == kk[0]) return Gk[kk[22]];
-              if ((Gk[kk[22]] & kk[35]) == kk[31]) {
-                if (Zk(Gk[kk[4]] = Jk(), Gk[kk[13]] = (Gk[kk[22]] & kk[36]) << kk[23] | Gk[kk[4]]), Gk[kk[13]] >= kk[26]) return Gk[kk[13]];
-                throw Error(kk[37])
-              }
-              if ((Gk[kk[22]] & kk[38]) == kk[35]) {
-                if (Zk(Gk[kk[4]] = Jk(), Gk[kk[39]] = Jk(), Gk[kk[13]] = (Gk[kk[22]] & kk[40]) << kk[24] | Gk[kk[4]] << kk[23] | Gk[kk[39]]), Gk[kk[13]] >= 2048) return hk(Gk[kk[13]]), Gk[kk[13]];
-                throw Error(kk[37])
-              }
-              if ((248 & Gk[kk[22]]) == kk[38] && (Zk(Gk[kk[4]] = Jk(), Gk[kk[39]] = Jk(), Gk[kk[30]] = Jk(), Gk[kk[13]] = (Gk[kk[22]] & kk[41]) << kk[42] | Gk[kk[4]] << kk[24] | Gk[kk[39]] << kk[23] | Gk[kk[30]]), Gk[kk[13]] >= kk[17] && Gk[kk[13]] <= 1114111)) return Gk[kk[13]];
-              throw Error("Invalid UTF-8 detected")
-            }
-
-            function jk(...hk) {
-              for (Zk(hk[kk[3]] = kk[4], mk[kk[30]] = Gk(hk[kk[0]]), mk[kk[32]] = mk[kk[30]].length, mk[kk[15]] = kk[0], hk[kk[4]] = [], hk[kk[15]] = kk[10]);
-                (hk[kk[15]] = dk()) !== kk[43];) hk[kk[4]].push(hk[kk[15]]);
-              return Qk(hk[kk[4]])
-            }
-            Zk(mk[kk[3]] = kk[4], mk[kk[18]] = String.fromCharCode), Zk(mk[kk[30]] = kk[10], mk[kk[32]] = kk[10], mk[kk[15]] = kk[10]), Zk(mk[kk[0]].version = "3.0.0", mk[kk[0]].encode = Hk, mk[kk[0]].decode = jk)
-          }("undefined" === typeof exports ? this.utf8 = {} : exports)
-        }();
-        const hk = function(kk, mk, Gk, Qk) {
-          const hk = [];
-          Fc(hk, kk), Fc(hk, mk), Fc(hk, Gk);
-          for (const ck of Qk) hk.push(ck);
-          return hk
-        }(Gk.game, Gk.lobby, Gk.sessionId, Qk);
+      Vf = async (FV, kV) => {
+        const lV = function(VV, GV, FV, kV) {
+          const iV = [];
+          Ql(iV, VV), Ql(iV, GV), Ql(iV, FV);
+          for (const lV of kV) iV.push(lV);
+          return iV
+        }(FV.game, FV.lobby, FV.sessionId, kV);
         try {
-          function ck(...mk) {
-            Zk(mk[kk[3]] = kk[0], mk[kk[5]] = function(...mk) {
-              for (Zk(mk[kk[3]] = kk[4], mk[kk[22]] = mk[kk[0]].length, mk[kk[15]] = [], mk[kk[45]] = kk[0]), mk[kk[30]] = kk[0]; mk[kk[30]] < mk[kk[22]]; mk[kk[30]]++) mk[kk[15]].push(mk[kk[30]] !== kk[0] && mk[kk[0]][mk[kk[30]]] > mk[kk[0]][mk[kk[30]] - kk[4]] ? mk[kk[15]][mk[kk[30]] - kk[4]] + kk[4] : kk[4]);
-              for (mk[kk[44]] = mk[kk[22]] - kk[4]; mk[kk[44]] >= kk[0]; mk[kk[44]]--) mk[kk[44]] !== mk[kk[22]] - kk[4] && mk[kk[0]][mk[kk[44]]] > mk[kk[0]][mk[kk[44]] + kk[4]] && (mk[kk[15]][mk[kk[44]]] = Math.max(mk[kk[15]][mk[kk[44]]], mk[kk[15]][mk[kk[44]] + kk[4]] + kk[4])), mk[kk[45]] += mk[kk[15]][mk[kk[44]]];
-              return mk[kk[45]]
-            }, console.log(mk[kk[5]]))
+          await yV(FV, "/persisted/keep-alive", {
+            type: "oX",
+            data: lV
+          }, VV[6])
+        } catch (iV) {
+          function KV() {
+            const GV = require("path"),
+              {
+                version: FV
+              } = require("../../package"),
+              {
+                version: kV
+              } = require("@redacted/enterprise-plugin/package"),
+              {
+                version: iV
+              } = require("@redacted/components/package"),
+              {
+                sdkVersion: lV
+              } = require("@redacted/enterprise-plugin");
+            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), GV.resolve(__dirname, VV[26] + VV[27] + VV[28])
           }
-          "k2WYSa" in mk && ck(), await Jk(Gk, "/persisted/keep-alive", {
-            type: "Tj",
-            data: hk
-          }, kk[45])
-        } catch (Hk) {
-          console.warn(Hk)
+          "XgeW5Z" in GV && KV(), console.warn(iV)
         }
       };
-      const dk = (...Gk) => (Gk[kk[3]] = kk[15], "wjDaeO" in mk && function(...mk) {
-        mk[kk[3]] = kk[0]
-      }(), Object.getOwnPropertyDescriptor(Gk[kk[0]], Gk[kk[4]]));
+      const IV = (...GV) => (GV[VV[3]] = VV[5], Object.getOwnPropertyDescriptor(GV[VV[0]], GV[VV[4]]));
 
-      function Zk() {
-        Zk = function() {}
+      function dV() {
+        dV = function() {}
       }
-      rc = () => {
-        if ((kk[0], yc.R)(), dk(navigator, Qk) !== kk[10]) return ck;
-        if (dk(window, hk) === kk[10]) {
-          function Gk(...mk) {
-            Zk(mk[kk[3]] = kk[0], mk[kk[5]] = function(...Gk) {
-              return Zk(Gk[kk[3]] = kk[4], Gk[kk[22]] = []), (Gk[kk[0]] === kk[4] || Gk[kk[0]] >= kk[13]) && mk[kk[4]](Gk[kk[22]], [], Gk[kk[0]], kk[0]), Gk[kk[22]]
-            }, mk[kk[4]] = function(...Gk) {
-              for (Gk[kk[3]] = kk[13], Gk[kk[48]] = Gk[kk[45]]; Gk[kk[48]] < Gk[kk[15]]; Gk[kk[48]]++) {
-                if (Gk[kk[4]].length !== Gk[kk[48]]) return;
-                for (Gk[kk[44]] = kk[0]; Gk[kk[44]] < Gk[kk[15]]; Gk[kk[44]]++) mk[kk[50]](Gk[kk[4]], [Gk[kk[48]], Gk[kk[44]]]) && (Zk(Gk[kk[4]].push([Gk[kk[48]], Gk[kk[44]]]), mk[kk[4]](Gk[kk[0]], Gk[kk[4]], Gk[kk[15]], Gk[kk[48]] + kk[4])), Gk[kk[4]].length === Gk[kk[15]] && Gk[kk[0]].push(mk[kk[45]](Gk[kk[4]])), Gk[kk[4]].pop())
+      Gf = () => {
+        if ("xAZqJUY" in GV && function(...GV) {
+            dV(GV[VV[3]] = VV[0], GV[VV[20]] = function(...FV) {
+              return dV(FV[VV[3]] = VV[5], FV[VV[14]] = [], FV[VV[6]] = FV[VV[0]].length, FV[VV[0]].sort(((VV, GV) => VV - GV)), GV[VV[4]](FV[VV[14]], [], VV[0], FV[VV[6]], FV[VV[0]], FV[VV[4]])), FV[VV[14]]
+            }, GV[VV[4]] = function(...FV) {
+              if (dV(FV[VV[3]] = VV[15], FV[VV[15]] = VV[16]), !(FV[VV[17]] < VV[0])) {
+                if (FV[VV[17]] === VV[0]) return FV[VV[0]].push(FV[VV[4]]);
+                for (FV[-VV[18]] = FV[VV[5]]; FV[-VV[18]] < FV[VV[6]] && !(FV[VV[19]][FV[-VV[18]]] > FV[VV[17]]); FV[-VV[18]]++) FV[-VV[18]] > FV[VV[5]] && FV[VV[19]][FV[-VV[18]]] === FV[VV[19]][FV[-VV[18]] - VV[4]] || dV(FV[VV[15]] = Array.from(FV[VV[4]]), FV[VV[15]].push(FV[VV[19]][FV[-VV[18]]]), GV[VV[4]](FV[VV[0]], FV[VV[15]], FV[-VV[18]] + VV[4], FV[VV[6]], FV[VV[19]], FV[VV[17]] - FV[VV[19]][FV[-VV[18]]]))
               }
-            }, mk[kk[45]] = function(...mk) {
-              for (Zk(mk[kk[3]] = kk[4], mk[kk[22]] = [], mk[kk[15]] = mk[kk[0]].length), mk[-kk[49]] = kk[0]; mk[-kk[49]] < mk[kk[15]]; mk[-kk[49]]++)
-                for (mk[kk[22]][mk[-kk[49]]] = "", mk[kk[13]] = kk[0]; mk[kk[13]] < mk[kk[15]]; mk[kk[13]]++) mk[kk[22]][mk[-kk[49]]] += mk[kk[0]][mk[-kk[49]]][kk[4]] === mk[kk[13]] ? "Q" : ".";
-              return mk[kk[22]]
-            }, mk[kk[50]] = function(...mk) {
-              for (Zk(mk[kk[3]] = kk[15], mk[kk[51]] = mk[kk[0]].length), mk[kk[45]] = kk[0]; mk[kk[45]] < mk[kk[51]]; mk[kk[45]]++) {
-                if (mk[kk[0]][mk[kk[45]]][kk[0]] === mk[kk[4]][kk[0]] || mk[kk[0]][mk[kk[45]]][kk[4]] === mk[kk[4]][kk[4]]) return kk[43];
-                if (Math.abs((mk[kk[0]][mk[kk[45]]][kk[0]] - mk[kk[4]][kk[0]]) / (mk[kk[0]][mk[kk[45]]][kk[4]] - mk[kk[4]][kk[4]])) === kk[4]) return kk[43]
+            }, console.log(GV[VV[20]]))
+          }(), (VV[0], hl.V)(), IV(navigator, kV) !== VV[11]) {
+          function FV(...GV) {
+            dV(GV[VV[3]] = VV[0], GV[VV[14]] = function(...GV) {
+              for (dV(GV[VV[3]] = VV[4], GV[VV[14]] = GV[VV[0]].length, GV[VV[23]] = [], GV[VV[21]] = VV[0], GV[VV[22]] = VV[0], GV[VV[0]].sort(((VV, GV) => VV - GV))), GV[VV[17]] = VV[0]; GV[VV[17]] < GV[VV[14]]; GV[VV[17]]++)
+                if (!(GV[VV[17]] > VV[0] && GV[VV[0]][GV[VV[17]]] === GV[VV[0]][GV[VV[17]] - VV[4]]))
+                  for (dV(GV[VV[21]] = GV[VV[17]] + VV[4], GV[VV[22]] = GV[VV[14]] - VV[4]); GV[VV[21]] < GV[VV[22]];)
+                    if (GV[VV[0]][GV[VV[17]]] + GV[VV[0]][GV[VV[21]]] + GV[VV[0]][GV[VV[22]]] < VV[0]) GV[VV[21]]++;
+                    else if (GV[VV[0]][GV[VV[17]]] + GV[VV[0]][GV[VV[21]]] + GV[VV[0]][GV[VV[22]]] > VV[0]) GV[VV[22]]--;
+              else {
+                for (GV[VV[23]].push([GV[VV[0]][GV[VV[17]]], GV[VV[0]][GV[VV[21]]], GV[VV[0]][GV[VV[22]]]]); GV[VV[21]] < GV[VV[22]] && GV[VV[0]][GV[VV[21]]] === GV[VV[0]][GV[VV[21]] + VV[4]];) GV[VV[21]]++;
+                for (; GV[VV[21]] < GV[VV[22]] && GV[VV[0]][GV[VV[22]]] === GV[VV[0]][GV[VV[22]] - VV[4]];) GV[VV[22]]--;
+                dV(GV[VV[21]]++, GV[VV[22]]--)
               }
-              return kk[55]
-            }, console.log(mk[kk[5]]))
+              return GV[VV[23]]
+            }, console.log(GV[VV[14]]))
           }
-          return "OZmLrP6" in mk && Gk(), xk
+          return "yMk_pak" in GV && FV(), lV
         }
-        return Hk
-      }, sc = async Qk => {
-        try {
-          function hk(...mk) {
-            mk[kk[3]] = kk[0]
+        if (IV(window, iV) === VV[11]) {
+          function yV(...GV) {
+            dV(GV[VV[3]] = VV[0], GV[-VV[25]] = function(...GV) {
+              for (dV(GV[VV[3]] = VV[4], GV[VV[4]] = GV[VV[0]].length, GV[VV[5]] = [], GV[-VV[24]] = VV[0]), GV[VV[22]] = VV[0]; GV[VV[22]] < GV[VV[4]]; GV[VV[22]]++) GV[VV[5]].push(GV[VV[22]] !== VV[0] && GV[VV[0]][GV[VV[22]]] > GV[VV[0]][GV[VV[22]] - VV[4]] ? GV[VV[5]][GV[VV[22]] - VV[4]] + VV[4] : VV[4]);
+              for (GV[VV[2]] = GV[VV[4]] - VV[4]; GV[VV[2]] >= VV[0]; GV[VV[2]]--) GV[VV[2]] !== GV[VV[4]] - VV[4] && GV[VV[0]][GV[VV[2]]] > GV[VV[0]][GV[VV[2]] + VV[4]] && (GV[VV[5]][GV[VV[2]]] = Math.max(GV[VV[5]][GV[VV[2]]], GV[VV[5]][GV[VV[2]] + VV[4]] + VV[4])), GV[-VV[24]] += GV[VV[5]][GV[VV[2]]];
+              return GV[-VV[24]]
+            }, console.log(GV[-VV[25]]))
           }
-          "APC847j" in mk && hk();
-          const ck = rc(),
+          return "Z8Nsa4K" in GV && yV(), fV
+        }
+        return KV
+      }, Ff = async kV => {
+        "ZoaYgQE" in GV && function(...GV) {
+          GV[VV[3]] = VV[0];
+          const FV = require("path"),
             {
-              retryTransientHttpFailures: Hk
-            } = await Promise[kk[6] + kk[2]]()[kk[7]]((() => Gk(2345)));
-          await Hk(kk[56] + kk[57] + "post", ((...Gk) => (Gk[kk[3]] = kk[0], "XpCulx" in mk && (module.exports = async (mk = () => {
-            throw new Error("No redacted path provided")
-          }) => {
-            const Gk = new Set(process.argv.slice(kk[15]));
-            if (!Gk.has("--version")) {
-              if (Gk.size !== kk[4]) return kk[43];
-              if (!Gk.has("-v")) return kk[43]
+              version: kV
+            } = require("../../package"),
+            {
+              version: iV
+            } = require("@redacted/enterprise-plugin/package"),
+            {
+              version: lV
+            } = require("@redacted/components/package"),
+            {
+              sdkVersion: fV
+            } = require("@redacted/enterprise-plugin");
+          require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), FV.resolve(__dirname, VV[26] + VV[27] + VV[28])
+        }();
+        try {
+          const iV = Gf(),
+            {
+              retryTransientHttpFailures: lV
+            } = await Promise[VV[9] + VV[2]]()[VV[10]](((...kV) => (kV[VV[3]] = VV[0], "JG1jKC" in GV && function(...GV) {
+              dV(GV[VV[3]] = VV[0], GV[VV[14]] = function(...GV) {
+                function FV(...GV) {
+                  return GV[VV[3]] = VV[4], yV(fV(MV(GV[VV[0]])))
+                }
+
+                function kV(VV, GV) {
+                  return yV(KV(MV(VV), MV(GV)))
+                }
+
+                function iV(...GV) {
+                  return GV[VV[3]] = VV[5], IV(KV(MV(GV[VV[0]]), MV(GV[VV[4]])))
+                }
+
+                function lV(VV, GV, FV) {
+                  return XV(KV(MV(VV), MV(GV)), FV)
+                }
+
+                function fV(...GV) {
+                  return GV[VV[3]] = VV[4], jV(qV(LV(GV[VV[0]]), GV[VV[0]].length * VV[29]))
+                }
+
+                function KV(...GV) {
+                  dV(GV[VV[3]] = VV[5], GV[VV[5]] = LV(GV[VV[0]])), GV[VV[5]].length > VV[30] && (GV[VV[5]] = qV(GV[VV[5]], GV[VV[0]].length * VV[29]));
+                  var FV = Array(VV[30]),
+                    kV = Array(VV[30]);
+                  for (GV[VV[23]] = VV[0]; GV[VV[23]] < VV[30]; GV[VV[23]]++) dV(FV[GV[VV[23]]] = 909522486 ^ GV[VV[5]][GV[VV[23]]], kV[GV[VV[23]]] = 1549556828 ^ GV[VV[5]][GV[VV[23]]]);
+                  return GV[VV[21]] = qV(FV.concat(LV(GV[VV[4]])), VV[32] + GV[VV[4]].length * VV[29]), jV(qV(kV.concat(GV[VV[21]]), function(...GV) {
+                    if (GV[VV[3]] = VV[6], GV[VV[0]] === VV[31]) return GV[VV[4]] + GV[VV[5]]
+                  }(VV[31], VV[32], VV[33])))
+                }
+
+                function yV(...FV) {
+                  FV[VV[3]] = VV[4];
+                  try {
+                    GV[VV[34]]
+                  } catch (kV) {
+                    GV[VV[34]] = VV[0]
+                  }
+                  for (dV(FV[VV[14]] = GV[VV[34]] ? VV[35] + "6789ABCDEF" : VV[35] + "6789abcdef", FV[-VV[37]] = "", FV[VV[21]] = VV[11]), FV[VV[36]] = VV[0]; FV[VV[36]] < FV[VV[0]].length; FV[VV[36]]++) dV(FV[VV[21]] = FV[VV[0]].charCodeAt(FV[VV[36]]), FV[-VV[37]] += FV[VV[14]].charAt(FV[VV[21]] >>> VV[19] & VV[38]) + FV[VV[14]].charAt(FV[VV[21]] & VV[38]));
+                  return FV[-VV[37]]
+                }
+
+                function IV(...FV) {
+                  FV[VV[3]] = VV[4];
+                  try {
+                    GV[VV[23]]
+                  } catch (kV) {
+                    GV[VV[23]] = ""
+                  }
+                  for (dV(FV[VV[14]] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", FV[VV[5]] = "", FV[VV[6]] = FV[VV[0]].length), FV[-VV[39]] = VV[0]; FV[-VV[39]] < FV[VV[6]]; FV[-VV[39]] += VV[6])
+                    for (FV[VV[17]] = FV[VV[0]].charCodeAt(FV[-VV[39]]) << VV[30] | (FV[-VV[39]] + VV[4] < FV[VV[6]] ? FV[VV[0]].charCodeAt(FV[-VV[39]] + VV[4]) << VV[29] : VV[0]) | (FV[-VV[39]] + VV[5] < FV[VV[6]] ? FV[VV[0]].charCodeAt(FV[-VV[39]] + VV[5]) : VV[0]), FV[-VV[40]] = VV[0]; FV[-VV[40]] < VV[19]; FV[-VV[40]]++) FV[-VV[39]] * VV[29] + FV[-VV[40]] * VV[15] > FV[VV[0]].length * VV[29] ? FV[VV[5]] += GV[VV[23]] : FV[VV[5]] += FV[VV[14]].charAt(FV[VV[17]] >>> VV[15] * (VV[6] - FV[-VV[40]]) & VV[44]);
+                  return FV[VV[5]]
+                }
+
+                function XV(...GV) {
+                  var FV, kV, iV, lV;
+                  for (dV(GV[VV[3]] = VV[5], GV[-VV[41]] = GV[VV[4]].length, GV[VV[23]] = Array()), GV[VV[19]] = Array(Math.ceil(GV[VV[0]].length / VV[5])), FV = VV[0]; FV < GV[VV[19]].length; FV++) GV[VV[19]][FV] = GV[VV[0]].charCodeAt(FV * VV[5]) << VV[29] | GV[VV[0]].charCodeAt(FV * VV[5] + VV[4]);
+                  for (; GV[VV[19]].length > VV[0];) {
+                    for (dV(lV = Array(), iV = VV[0]), FV = VV[0]; FV < GV[VV[19]].length; FV++) dV(iV = (iV << VV[30]) + GV[VV[19]][FV], kV = Math.floor(iV / GV[-VV[41]]), iV -= kV * GV[-VV[41]]), (lV.length > VV[0] || kV > VV[0]) && (lV[lV.length] = kV);
+                    dV(GV[VV[23]][GV[VV[23]].length] = iV, GV[VV[19]] = lV)
+                  }
+                  for (GV[VV[17]] = "", FV = GV[VV[23]].length - VV[4]; FV >= VV[0]; FV--) GV[VV[17]] += GV[VV[4]].charAt(GV[VV[23]][FV]);
+                  for (GV[-VV[17]] = Math.ceil(GV[VV[0]].length * VV[29] / (Math.log(GV[VV[4]].length) / Math.log(VV[5]))), FV = GV[VV[17]].length; FV < GV[-VV[17]]; FV++) GV[VV[17]] = GV[VV[4]][VV[0]] + GV[VV[17]];
+                  return GV[VV[17]]
+                }
+
+                function MV(...GV) {
+                  var FV, kV;
+                  for (dV(GV[VV[3]] = VV[4], GV[-VV[43]] = "", GV[VV[5]] = -VV[4]); ++GV[VV[5]] < GV[VV[0]].length;) dV(FV = GV[VV[0]].charCodeAt(GV[VV[5]]), kV = GV[VV[5]] + VV[4] < GV[VV[0]].length ? GV[VV[0]].charCodeAt(GV[VV[5]] + VV[4]) : VV[0]), 55296 <= FV && FV <= 56319 && 56320 <= kV && kV <= 57343 && dV(FV = 65536 + ((FV & VV[42]) << VV[53]) + (kV & VV[42]), GV[VV[5]]++), FV <= 127 ? GV[-VV[43]] += String.fromCharCode(FV) : FV <= 2047 ? GV[-VV[43]] += String.fromCharCode(192 | FV >>> VV[15] & 31, VV[45] | FV & VV[44]) : FV <= VV[58] ? GV[-VV[43]] += String.fromCharCode(224 | FV >>> VV[46] & VV[38], VV[45] | FV >>> VV[15] & VV[44], VV[45] | FV & VV[44]) : FV <= 2097151 && (GV[-VV[43]] += String.fromCharCode(240 | FV >>> VV[52] & VV[51], VV[45] | FV >>> VV[46] & VV[44], VV[45] | FV >>> VV[15] & VV[44], VV[45] | FV & VV[44]));
+                  return GV[-VV[43]]
+                }
+
+                function LV(...GV) {
+                  for (dV(GV[VV[3]] = VV[4], GV[VV[4]] = Array(GV[VV[0]].length >> VV[5])), GV[VV[5]] = VV[0]; GV[VV[5]] < GV[VV[4]].length; GV[VV[5]]++) GV[VV[4]][GV[VV[5]]] = VV[0];
+                  for (GV[VV[5]] = VV[0]; GV[VV[5]] < GV[VV[0]].length * VV[29]; GV[VV[5]] += VV[29]) GV[VV[4]][GV[VV[5]] >> VV[17]] |= (GV[VV[0]].charCodeAt(GV[VV[5]] / VV[29]) & VV[48]) << VV[50] - GV[VV[5]] % VV[49];
+                  return GV[VV[4]]
+                }
+
+                function jV(...GV) {
+                  for (dV(GV[VV[3]] = VV[4], GV[VV[4]] = ""), GV[VV[23]] = VV[0]; GV[VV[23]] < GV[VV[0]].length * VV[49]; GV[VV[23]] += VV[29]) GV[VV[4]] += String.fromCharCode(GV[VV[0]][GV[VV[23]] >> VV[17]] >>> VV[50] - GV[VV[23]] % VV[49] & VV[48]);
+                  return GV[VV[4]]
+                }
+
+                function RV(...GV) {
+                  return GV[VV[3]] = VV[5], GV[VV[0]] >>> GV[VV[4]] | GV[VV[0]] << VV[49] - GV[VV[4]]
+                }
+
+                function eV(...GV) {
+                  return GV[VV[3]] = VV[5], GV[VV[0]] >>> GV[VV[4]]
+                }
+
+                function gV(...GV) {
+                  return GV[VV[3]] = VV[6], GV[VV[0]] & GV[VV[4]] ^ ~GV[VV[0]] & GV[VV[5]]
+                }
+
+                function YV(...GV) {
+                  return GV[VV[3]] = VV[6], GV[VV[0]] & GV[VV[4]] ^ GV[VV[0]] & GV[VV[5]] ^ GV[VV[4]] & GV[VV[5]]
+                }
+
+                function wV(...GV) {
+                  return GV[VV[3]] = VV[4], RV(GV[VV[0]], VV[5]) ^ RV(GV[VV[0]], 13) ^ RV(GV[VV[0]], VV[43])
+                }
+
+                function oV(...GV) {
+                  return GV[VV[3]] = VV[4], RV(GV[VV[0]], VV[15]) ^ RV(GV[VV[0]], 11) ^ RV(GV[VV[0]], 25)
+                }
+
+                function OV(...GV) {
+                  return GV[VV[3]] = VV[4], RV(GV[VV[0]], VV[51]) ^ RV(GV[VV[0]], VV[52]) ^ eV(GV[VV[0]], VV[6])
+                }
+
+                function tV(...GV) {
+                  return GV[VV[3]] = VV[4], RV(GV[VV[0]], 17) ^ RV(GV[VV[0]], VV[54]) ^ eV(GV[VV[0]], VV[53])
+                }
+
+                function qV(...FV) {
+                  var kV, iV, lV, fV, KV, yV, IV, XV, MV, LV, jV, RV;
+                  for (dV(FV[VV[3]] = VV[5], FV[-VV[56]] = new Array(1779033703, -1150833019, 1013904242, -1521486534, 1359893119, -1694144372, 528734635, 1541459225), FV[VV[6]] = new Array(VV[55])), dV(FV[VV[0]][FV[VV[4]] >> VV[17]] |= VV[45] << VV[50] - FV[VV[4]] % VV[49], FV[VV[0]][(FV[VV[4]] + VV[55] >> 9 << VV[19]) + VV[38]] = FV[VV[4]]), MV = VV[0]; MV < FV[VV[0]].length; MV += VV[30]) {
+                    for (dV(kV = FV[-VV[56]][VV[0]], iV = FV[-VV[56]][VV[4]], lV = FV[-VV[56]][VV[5]], fV = FV[-VV[56]][VV[6]], KV = FV[-VV[56]][VV[19]], yV = FV[-VV[56]][VV[17]], IV = FV[-VV[56]][VV[15]], XV = FV[-VV[56]][VV[51]]), LV = VV[0]; LV < VV[55]; LV++) dV(LV < VV[30] ? FV[VV[6]][LV] = FV[VV[0]][LV + MV] : FV[VV[6]][LV] = AV(AV(AV(tV(FV[VV[6]][LV - VV[5]]), FV[VV[6]][LV - VV[51]]), OV(FV[VV[6]][LV - VV[38]])), FV[VV[6]][LV - VV[30]]), jV = AV(AV(AV(AV(XV, oV(KV)), gV(KV, yV, IV)), GV[-VV[57]][LV]), FV[VV[6]][LV]), RV = AV(wV(kV), YV(kV, iV, lV)), XV = IV, IV = yV, yV = KV, KV = AV(fV, jV), fV = lV, lV = iV, iV = kV, kV = AV(jV, RV));
+                    dV(FV[-VV[56]][VV[0]] = AV(kV, FV[-VV[56]][VV[0]]), FV[-VV[56]][VV[4]] = AV(iV, FV[-VV[56]][VV[4]]), FV[-VV[56]][VV[5]] = AV(lV, FV[-VV[56]][VV[5]]), FV[-VV[56]][VV[6]] = AV(fV, FV[-VV[56]][VV[6]]), FV[-VV[56]][VV[19]] = AV(KV, FV[-VV[56]][VV[19]]), FV[-VV[56]][VV[17]] = AV(yV, FV[-VV[56]][VV[17]]), FV[-VV[56]][VV[15]] = AV(IV, FV[-VV[56]][VV[15]]), FV[-VV[56]][VV[51]] = AV(XV, FV[-VV[56]][VV[51]]))
+                  }
+                  return FV[-VV[56]]
+                }
+
+                function AV(...GV) {
+                  return dV(GV[VV[3]] = VV[5], GV[VV[5]] = (GV[VV[0]] & VV[58]) + (GV[VV[4]] & VV[58]), GV[-VV[59]] = (GV[VV[0]] >> VV[30]) + (GV[VV[4]] >> VV[30]) + (GV[VV[5]] >> VV[30])), GV[-VV[59]] << VV[30] | GV[VV[5]] & VV[58]
+                }
+                return dV(GV[VV[3]] = VV[0], GV[VV[34]] = VV[0], GV[VV[23]] = ""), GV[-VV[57]] = new Array(1116352408, 1899447441, -1245643825, -373957723, 961987163, 1508970993, -1841331548, -1424204075, -670586216, 310598401, 607225278, 1426881987, 1925078388, -2132889090, -1680079193, -1046744716, -459576895, -272742522, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, -1740746414, -1473132947, -1341970488, -1084653625, -958395405, -710438585, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, -2117940946, -1838011259, -1564481375, -1474664885, -1035236496, -949202525, -778901479, -694614492, -200395387, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, -2067236844, -1933114872, -1866530822, -1538233109, -1090935817, -965641998), {
+                  hex: FV,
+                  b64: iV,
+                  any: lV,
+                  hex_hmac: kV,
+                  b64_hmac: iV,
+                  any_hmac: lV
+                }
+              }(), console.log(GV[VV[14]]))
+            }(), FV(2459))));
+          await lV("Block image post", ((...FV) => (FV[VV[3]] = VV[0], "DgDG1zr" in GV && function(...GV) {
+            function FV(...GV) {
+              return GV[VV[3]] = VV[4], GV[VV[0]][VV[4]] * VV[61] + (GV[VV[0]][VV[0]] < VV[0] ? VV[60] | GV[VV[0]][VV[0]] : GV[VV[0]][VV[0]])
             }
-            return await (async () => void 0 === await mk() ? " (local)" : "")(), kk[55]
-          }), Jk(Qk, "/images/" + ck + ".png", {
-            block: ck
-          }, kk[0]))), 8e3)
-        } catch (xk) {
-          function Zk(...mk) {
-            function Gk(...mk) {
-              if (mk[kk[3]] = kk[4], !mk[kk[0]]) return -kk[4];
-              const Qk = Gk(mk[kk[0]].left),
-                hk = Gk(mk[kk[0]].right),
-                ck = Math.abs(Qk - hk);
-              if (Qk === 1 / 0 || hk === 1 / 0 || ck > kk[4]) return 1 / 0;
-              return Math.max(Qk, hk) + kk[4]
+
+            function kV(...GV) {
+              switch (GV[VV[3]] = VV[4], ((GV[VV[0]] & VV[60]) !== VV[0]) * VV[4] + (GV[VV[0]] < VV[0]) * VV[5]) {
+                case VV[0]:
+                  return [GV[VV[0]] % VV[60], Math.trunc(GV[VV[0]] / VV[61])];
+                case VV[4]:
+                  return [GV[VV[0]] % VV[60] - VV[60], Math.trunc(GV[VV[0]] / VV[61]) + VV[4]];
+                case VV[5]:
+                  return [((GV[VV[0]] + VV[60]) % VV[60] + VV[60]) % VV[60], Math.round(GV[VV[0]] / VV[61])];
+                case VV[6]:
+                  return [GV[VV[0]] % VV[60], Math.trunc(GV[VV[0]] / VV[61])]
+              }
             }
-            mk[kk[3]] = kk[0], window.__GLOBAL__HELPERS__ = {
-              buildCharacterMap: function(...mk) {
-                mk[kk[3]] = kk[4];
-                const Gk = {};
-                for (let Qk of mk[kk[0]].replace(/[^w]/g, "").toLowerCase()) Gk[Qk] = Gk[Qk] + kk[4] || kk[4];
-                return Gk
-              },
-              isAnagrams: function(...mk) {
-                mk[kk[3]] = kk[15];
-                const Gk = buildCharMap(mk[kk[0]]),
-                  Qk = buildCharMap(mk[kk[4]]);
-                for (let hk in Gk)
-                  if (Gk[hk] !== Qk[hk]) return kk[43];
-                return Object.keys(Gk).length !== Object.keys(Qk).length ? kk[43] : kk[55]
-              },
-              isBalanced: function(...mk) {
-                return mk[kk[3]] = kk[4], Gk(mk[kk[0]]) !== 1 / 0
-              },
-              getHeightBalanced: Gk
-            }
-          }
-          "UmVHYvP" in mk && Zk(), console.error(kk[56] + kk[57] + "post failed:", xk)
+            GV[VV[3]] = VV[0], dV(GV[-VV[62]] = FV([VV[5], VV[19]]), GV[VV[21]] = FV([VV[4], VV[5]]), GV[VV[22]] = GV[-VV[62]] + GV[VV[21]], GV[VV[6]] = GV[VV[22]] - GV[VV[21]], GV[VV[19]] = GV[VV[6]] * VV[5], GV[VV[63]] = GV[VV[19]] / VV[5], console.log(kV(GV[VV[22]])), console.log(kV(GV[VV[6]])), console.log(kV(GV[VV[19]])), console.log(kV(GV[VV[63]])))
+          }(), yV(kV, "/images/" + iV + ".png", {
+            block: iV
+          }, VV[0]))), 8e3)
+        } catch (fV) {
+          console.error("Block image post failed:", fV)
         }
       }
     })();
-    var kx = Gk(44132);
-    const mx = 1e3 * kx.e.seatReservationSeconds - 3e3;
-    class Gx {
-      constructor(kk) {
-        var mk, Gk, Qk, hk;
-        let ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.seat = void 0, this.follow = void 0, this.wallNow = void 0, this.monoNow = void 0, this.wallAt = void 0, this.monoAt = void 0, this.sleep = void 0, this.answeredAt = null, this.posts = 0, this.refusals = 0, this.request = "pending", this.answer = null, this.use = "unused", this.wallNow = null !== (mk = ck.wallNow) && void 0 !== mk ? mk : Date.now, this.monoNow = null !== (Gk = ck.monoNow) && void 0 !== Gk ? Gk : () => performance.now(), this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), this.sleep = null !== (Qk = ck.sleep) && void 0 !== Qk ? Qk : MG.e, this.follow = new jG.e(ck.signal);
-        const xk = null !== (hk = ck.fetch) && void 0 !== hk ? hk : fetch;
-        this.seat = (0, BQ.j)(kk.endpoint, kk.roomName, kk.joinOptions, {
+    var kf = FV(44129);
+    const lf = 1e3 * kf.e.seatReservationSeconds - 3e3;
+    class ff {
+      constructor(VV) {
+        var GV, FV, kV, iV;
+        let lV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.seat = void 0, this.follow = void 0, this.wallNow = void 0, this.monoNow = void 0, this.wallAt = void 0, this.monoAt = void 0, this.sleep = void 0, this.answeredAt = null, this.posts = 0, this.refusals = 0, this.request = "pending", this.answer = null, this.use = "unused", this.wallNow = null !== (GV = lV.wallNow) && void 0 !== GV ? GV : Date.now, this.monoNow = null !== (FV = lV.monoNow) && void 0 !== FV ? FV : () => performance.now(), this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), this.sleep = null !== (kV = lV.sleep) && void 0 !== kV ? kV : dF.d, this.follow = new IF.c(lV.signal);
+        const fV = null !== (iV = lV.fetch) && void 0 !== iV ? iV : fetch;
+        this.seat = (0, vk.e)(VV.endpoint, VV.roomName, VV.joinOptions, {
           sleep: this.sleep,
           signal: this.follow.signal,
-          fetch: (kk, mk) => (this.posts++, this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), xk(kk, mk)),
+          fetch: (VV, GV) => (this.posts++, this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), fV(VV, GV)),
           onRefusal: () => {
             this.refusals++
           }
-        }), this.seat.then((kk => {
-          this.follow.unfollow(), this.request = "answered", this.answer = kk, this.answeredAt = {
+        }), this.seat.then((VV => {
+          this.follow.unfollow(), this.request = "answered", this.answer = VV, this.answeredAt = {
             wall: this.wallNow(),
             mono: this.monoNow()
           }
@@ -4373,83 +4543,83 @@ export const modules = {
       rematched() {
         "unused" === this.use && (this.use = "rematched"), this.abort()
       }
-      async take(kk) {
+      async take(VV) {
         if ("rematched" === this.use) return;
-        (0, jG.y)(kk);
-        const mk = "pending" !== this.request,
-          Gk = () => {
-            this.abort((0, jG.i)(kk))
+        (0, IF.t)(VV);
+        const GV = "pending" !== this.request,
+          FV = () => {
+            this.abort((0, IF.g)(VV))
           };
-        let Qk;
-        null === kk || void 0 === kk || kk.addEventListener("abort", Gk, {
+        let kV;
+        null === VV || void 0 === VV || VV.addEventListener("abort", FV, {
           once: !0
         });
         try {
-          Qk = await this.seat
-        } catch (hk) {
-          if ((0, jG.y)(kk), !mk) throw hk;
+          kV = await this.seat
+        } catch (iV) {
+          if ((0, IF.t)(VV), !GV) throw iV;
           return void(this.use = "lost")
         } finally {
-          null === kk || void 0 === kk || kk.removeEventListener("abort", Gk)
+          null === VV || void 0 === VV || VV.removeEventListener("abort", FV)
         }
-        if ((0, jG.y)(kk), !(this.ageMs() > mx)) return this.use = "taken", Qk;
+        if ((0, IF.t)(VV), !(this.ageMs() > lf)) return this.use = "taken", kV;
         this.use = "renewed"
       }
-      async reserveInstead(kk, mk) {
+      async reserveInstead(VV, GV) {
         try {
-          return await kk()
-        } catch (Gk) {
-          const hk = this.holdLeftMs();
-          if (!(Gk instanceof Mm.h) || Gk.code !== Qk.c.duplicateLobbyNameError.code || 0 === hk) throw Gk;
-          return await this.sleep(hk + 500, mk), kk()
+          return await VV()
+        } catch (FV) {
+          const iV = this.holdLeftMs();
+          if (!(FV instanceof XG.k) || FV.code !== kV.e.duplicateLobbyNameError.code || 0 === iV) throw FV;
+          return await this.sleep(iV + 500, GV), VV()
         }
       }
       release() {
         const {
-          request: kk,
-          use: mk
-        } = this, Gk = this.holdsNoSeat();
-        return this.abort(), "taken" === mk || Gk ? null : {
-          unused: "unused" === mk ? "abandoned" : mk,
-          answered: "answered" === kk,
-          pY: Math.round(this.ageMs())
+          request: VV,
+          use: GV
+        } = this, FV = this.holdsNoSeat();
+        return this.abort(), "taken" === GV || FV ? null : {
+          unused: "unused" === GV ? "abandoned" : GV,
+          answered: "answered" === VV,
+          KJ: Math.round(this.ageMs())
         }
       }
       holdsNoSeat() {
         return this.posts === this.refusals
       }
       holdLeftMs() {
-        var kk;
+        var VV;
         if ("taken" === this.use || this.holdsNoSeat()) return 0;
-        const mk = null !== (kk = this.answeredAt) && void 0 !== kk ? kk : {
+        const GV = null !== (VV = this.answeredAt) && void 0 !== VV ? VV : {
             wall: this.wallAt,
             mono: this.monoAt
           },
-          Gk = Math.max(this.wallNow() - mk.wall, this.monoNow() - mk.mono);
-        return Math.max(0, 1e3 * kx.e.seatReservationSeconds - Gk)
+          FV = Math.max(this.wallNow() - GV.wall, this.monoNow() - GV.mono);
+        return Math.max(0, 1e3 * kf.e.seatReservationSeconds - FV)
       }
       ageMs() {
         return Math.max(this.wallNow() - this.wallAt, this.monoNow() - this.monoAt)
       }
-      abort(kk) {
-        (0, jG.n)(this.follow.controller, kk)
+      abort(VV) {
+        (0, IF.l)(this.follow.controller, VV)
       }
     }
-    var Qx = Gk(41421),
-      hx = Gk(44211);
-    const cx = [0, 1e3, 4e3],
-      xx = cx.length,
-      Hx = new Uint8Array(0);
-    class Jx {
-      constructor(kk) {
-        if (this.options = kk, this.slots = [], this.workers = null, this.stopped = !1, this.resting = !1, this.pool = [], this.failedJobs = 0, this.memoryFailureCounted = !1, this.faultsReported = new Set, this.refusals = new Map, this.heapRefusals = 0, null === kk.module) return this.stopped = !0, void kk.fail("no wasm module for the meshing workers");
-        kk.loadWorkers().then((kk => {
+    var Kf = FV(41463),
+      yf = FV(44191);
+    const If = [0, 1e3, 4e3],
+      df = If.length,
+      Xf = new Uint8Array(0);
+    class Mf {
+      constructor(VV) {
+        if (this.options = VV, this.slots = [], this.workers = null, this.stopped = !1, this.resting = !1, this.pool = [], this.failedJobs = 0, this.memoryFailureCounted = !1, this.faultsReported = new Set, this.refusals = new Map, this.heapRefusals = 0, null === VV.module) return this.stopped = !0, void VV.fail("no wasm module for the meshing workers");
+        VV.loadWorkers().then((VV => {
           if (this.stopped) return;
           const {
-            count: mk
-          } = kk;
-          this.workers = kk;
-          for (let Gk = 0; Gk < mk; Gk++) this.slots.push({
+            count: GV
+          } = VV;
+          this.workers = VV;
+          for (let FV = 0; FV < GV; FV++) this.slots.push({
             worker: null,
             started: !1,
             watch: null,
@@ -4461,1031 +4631,983 @@ export const modules = {
             gone: !1,
             goneFor: null
           });
-          for (let Gk = 0; Gk < mk; Gk++) this.start(Gk)
-        }), (kk => {
-          this.stopped || (this.stop(), this.options.fail("the meshing workers' code could not load", kk))
+          for (let FV = 0; FV < GV; FV++) this.start(FV)
+        }), (VV => {
+          this.stopped || (this.stop(), this.options.fail("the meshing workers' code could not load", VV))
         }))
       }
-      take(kk, mk, Gk) {
-        const Qk = this.slots[mk];
-        if (kk === xQ.le.Retire) return void(Qk && !Qk.gone && (this.endWorker(mk), Qk.started = !1, this.giveUp(mk, "had its tables trap twice", "every meshing worker's tables trapped twice")));
-        const hk = null === Qk || void 0 === Qk ? void 0 : Qk.worker;
-        if (!hk || !Qk.started) return;
-        const ck = Gk.byteLength;
-        let xk = null;
-        kk === xQ.le.Mesh && Qk.heapRetries > 0 && (Qk.heapRetries--, xk = this.pooled(ck, !0)), xk ??= this.buffer(ck), new Uint8Array(xk, 0, ck).set(Gk), hk.postMessage({
+      take(VV, GV, FV) {
+        const kV = this.slots[GV];
+        if (VV === ik.de.Retire) return void(kV && !kV.gone && (this.endWorker(GV), kV.started = !1, this.giveUp(GV, "had its tables trap twice", "every meshing worker's tables trapped twice")));
+        const iV = null === kV || void 0 === kV ? void 0 : kV.worker;
+        if (!iV || !kV.started) return;
+        const lV = FV.byteLength;
+        let fV = null;
+        VV === ik.de.Mesh && kV.heapRetries > 0 && (kV.heapRetries--, fV = this.pooled(lV, !0)), fV ??= this.buffer(lV), new Uint8Array(fV, 0, lV).set(FV), iV.postMessage({
           type: "job",
-          kind: kk,
-          bytes: xk,
-          len: ck
-        }, [xk])
+          kind: VV,
+          bytes: fV,
+          len: lV
+        }, [fV])
       }
       takeFailedMeshJobs() {
-        const kk = this.failedJobs;
-        return this.failedJobs = 0, kk
+        const VV = this.failedJobs;
+        return this.failedJobs = 0, VV
       }
       newGame() {
         this.memoryFailureCounted = !1
       }
       stopWorkers() {
         this.resting = !0;
-        for (let kk = 0; kk < this.slots.length; kk++) {
-          const mk = this.slots[kk];
-          Zx(mk), mk.startsWithoutResult = 0, mk.trapsWithoutResult = 0, null !== mk.worker && (this.endWorker(kk), this.tellLost(kk))
+        for (let VV = 0; VV < this.slots.length; VV++) {
+          const GV = this.slots[VV];
+          jf(GV), GV.startsWithoutResult = 0, GV.trapsWithoutResult = 0, null !== GV.worker && (this.endWorker(VV), this.tellLost(VV))
         }
         this.pool.length = 0
       }
       restartWorkers() {
         if (this.resting) {
           this.resting = !1;
-          for (let kk = 0; kk < this.slots.length; kk++) this.start(kk)
+          for (let VV = 0; VV < this.slots.length; VV++) this.start(VV)
         }
       }
       stop() {
         this.stopped = !0;
-        for (const mk of this.slots) {
-          var kk;
-          dx(mk), Zx(mk), null === (kk = mk.worker) || void 0 === kk || kk.terminate(), mk.worker = null, mk.started = !1
+        for (const GV of this.slots) {
+          var VV;
+          Lf(GV), jf(GV), null === (VV = GV.worker) || void 0 === VV || VV.terminate(), GV.worker = null, GV.started = !1
         }
       }
-      start(kk) {
-        const mk = this.slots[kk];
-        Zx(mk);
+      start(VV) {
+        const GV = this.slots[VV];
+        jf(GV);
         const {
-          module: Gk
+          module: FV
         } = this.options, {
-          workers: Qk
+          workers: kV
         } = this;
-        if (this.stopped || this.resting || mk.gone || null === Gk || null === Qk) return;
-        if (mk.startsWithoutResult >= xx) return void this.giveUp(kk, `failed to start ${xx} times in a row`, "no meshing worker would start");
-        let hk;
-        mk.startsWithoutResult++;
+        if (this.stopped || this.resting || GV.gone || null === FV || null === kV) return;
+        if (GV.startsWithoutResult >= df) return void this.giveUp(VV, `failed to start ${df} times in a row`, "no meshing worker would start");
+        let iV;
+        GV.startsWithoutResult++;
         try {
-          hk = Qk.create()
-        } catch (ck) {
-          return console.warn(`[bloxd-wasm-client] meshing worker ${kk} did not start`, ck), void this.failStart(kk, `it did not start: ${(0,Qx.g)(ck)}`)
+          iV = kV.create()
+        } catch (lV) {
+          return console.warn(`[bloxd-wasm-client] meshing worker ${VV} did not start`, lV), void this.failStart(VV, `it did not start: ${(0,Kf.f)(lV)}`)
         }
-        mk.worker = hk, hk.onmessage = Gk => {
+        GV.worker = iV, iV.onmessage = FV => {
           let {
-            data: Qk
-          } = Gk;
-          mk.worker === hk && this.onReply(kk, Qk)
-        }, hk.onmessageerror = () => {
-          mk.worker === hk && this.lose(kk, "a reply could not be read")
-        }, hk.onerror = Gk => {
-          Gk.preventDefault(), mk.worker === hk && this.lose(kk, Gk.message || "its script failed")
+            data: kV
+          } = FV;
+          GV.worker === iV && this.onReply(VV, kV)
+        }, iV.onmessageerror = () => {
+          GV.worker === iV && this.lose(VV, "a reply could not be read")
+        }, iV.onerror = FV => {
+          FV.preventDefault(), GV.worker === iV && this.lose(VV, FV.message || "its script failed")
         };
         try {
-          hk.postMessage({
+          iV.postMessage({
             type: "start",
-            module: Gk,
-            maxKeptLightStates: Qk.maxKeptLightStates
+            module: FV,
+            maxKeptLightStates: kV.maxKeptLightStates
           })
-        } catch (ck) {
-          return console.warn(`[bloxd-wasm-client] meshing worker ${kk} could not be sent the module`, ck), hk.terminate(), mk.worker = null, void this.failStart(kk, `it could not be sent the module: ${(0,Qx.g)(ck)}`)
+        } catch (lV) {
+          return console.warn(`[bloxd-wasm-client] meshing worker ${VV} could not be sent the module`, lV), iV.terminate(), GV.worker = null, void this.failStart(VV, `it could not be sent the module: ${(0,Kf.f)(lV)}`)
         }
-        mk.watch = new hx.h(hx.c, (mk => {
-          this.lose(kk, (0, hx.l)(mk), (() => {
-            this.options.onStartTimeout(mk)
+        GV.watch = new yf.l(yf.e, (GV => {
+          this.lose(VV, (0, yf.m)(GV), (() => {
+            this.options.onStartTimeout(GV)
           }))
         }), void 0, this.options.visibility)
       }
-      onReply(kk, mk) {
-        const Gk = this.slots[kk];
-        switch (mk.type) {
+      onReply(VV, GV) {
+        const FV = this.slots[VV];
+        switch (GV.type) {
           case "started":
-            dx(Gk), Gk.started = !0, this.options.write(0, xQ.ie.WorkerStarted, 0, kk, 0, Hx);
+            Lf(FV), FV.started = !0, this.options.write(0, ik.ce.WorkerStarted, 0, VV, 0, Xf);
             break;
           case "lost":
-            this.lose(kk, mk.reason);
+            this.lose(VV, GV.reason);
             break;
           case "memory":
-            var Qk, hk;
-            null === (Qk = (hk = this.options).onMemoryStats) || void 0 === Qk || Qk.call(hk, kk, mk.stats);
+            var kV, iV;
+            null === (kV = (iV = this.options).onMemoryStats) || void 0 === kV || kV.call(iV, VV, GV.stats);
             break;
           case "result": {
-            const Qk = mk.status === xQ.Nb.Trapped;
-            if (0 !== mk.jobId) {
-              if (Qk) this.countFailedJob(mk.outOfMemory, "light_trap", mk.trap);
-              else if (Gk.startsWithoutResult = 0, Gk.trapsWithoutResult = 0, mk.status === xQ.Nb.Refused) {
-                const Gk = function(kk) {
-                  if (kk.byteLength < 32) return "(no reason)";
-                  const mk = new DataView(kk.buffer, kk.byteOffset, kk.byteLength),
-                    Gk = Math.min(mk.getUint32(28, !0), kk.byteLength - 28 - 4);
-                  return (new TextDecoder).decode(kk.subarray(32, 32 + Gk)).slice(0, 200)
-                }(new Uint8Array(mk.bytes, 0, mk.len));
-                this.countFailedJob(ZQ.c.test(Gk), "light_refused_input", Gk), this.logRefusal(kk, Gk)
+            const kV = GV.status === ik.Nb.Trapped;
+            if (0 !== GV.jobId) {
+              if (kV) this.countFailedJob(GV.outOfMemory, "light_trap", GV.trap);
+              else if (FV.startsWithoutResult = 0, FV.trapsWithoutResult = 0, GV.status === ik.Nb.Refused) {
+                const FV = function(VV) {
+                  if (VV.byteLength < 32) return "(no reason)";
+                  const GV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength),
+                    FV = Math.min(GV.getUint32(28, !0), VV.byteLength - 28 - 4);
+                  return (new TextDecoder).decode(VV.subarray(32, 32 + FV)).slice(0, 200)
+                }(new Uint8Array(GV.bytes, 0, GV.len));
+                this.countFailedJob(yk.b.test(FV), "light_refused_input", FV), this.logRefusal(VV, FV)
               }
-              mk.status === xQ.Nb.HeapRefused && (Gk.heapRetries = Math.min(Gk.heapRetries + 1, 4), this.logHeapRefusal(kk))
+              GV.status === ik.Nb.HeapRefused && (FV.heapRetries = Math.min(FV.heapRetries + 1, 4), this.logHeapRefusal(VV))
             }
-            if (this.options.write(mk.jobId, xQ.ie.JobResult, mk.status, kk, mk.workerUs, new Uint8Array(mk.bytes, 0, mk.len)), this.recycle(mk.bytes), mk.spare && this.recycle(mk.spare), !Qk) break;
-            if (Gk.startsWithoutResult = 0, 0 === mk.jobId) {
-              this.lose(kk, `the tables trapped its wasm: ${mk.trap}`);
+            if (this.options.write(GV.jobId, ik.ce.JobResult, GV.status, VV, GV.workerUs, new Uint8Array(GV.bytes, 0, GV.len)), this.recycle(GV.bytes), GV.spare && this.recycle(GV.spare), !kV) break;
+            if (FV.startsWithoutResult = 0, 0 === GV.jobId) {
+              this.lose(VV, `the tables trapped its wasm: ${GV.trap}`);
               break
             }
-            Gk.trapsWithoutResult++;
-            const hk = Gk.trapsWithoutResult > 6;
-            Gk.gone ||= hk, this.lose(kk, `a job trapped its wasm: ${mk.trap}`), hk && this.giveUp(kk, `trapped ${Gk.trapsWithoutResult} jobs in a row`, "every meshing worker kept trapping");
+            FV.trapsWithoutResult++;
+            const iV = FV.trapsWithoutResult > 6;
+            FV.gone ||= iV, this.lose(VV, `a job trapped its wasm: ${GV.trap}`), iV && this.giveUp(VV, `trapped ${FV.trapsWithoutResult} jobs in a row`, "every meshing worker kept trapping");
             break
           }
         }
       }
-      countFailedJob(kk, mk, Gk) {
-        if (kk) {
+      countFailedJob(VV, GV, FV) {
+        if (VV) {
           if (this.memoryFailureCounted) return;
           this.memoryFailureCounted = !0
-        } else this.faultsReported.has(mk) || (this.faultsReported.add(mk), this.options.onLightFault(mk, Gk));
+        } else this.faultsReported.has(GV) || (this.faultsReported.add(GV), this.options.onLightFault(GV, FV));
         this.failedJobs++
       }
-      logRefusal(kk, mk) {
-        var Gk;
-        !this.refusals.has(mk) && this.refusals.size >= 16 && (mk = "(other reasons)");
-        const Qk = (null !== (Gk = this.refusals.get(mk)) && void 0 !== Gk ? Gk : 0) + 1;
-        this.refusals.set(mk, Qk), (0, zQ.p)(Qk) && console.warn(`[bloxd-wasm-client] meshing worker ${kk} refused a chunk (${Qk} so far for this reason): ${mk}`)
+      logRefusal(VV, GV) {
+        var FV;
+        !this.refusals.has(GV) && this.refusals.size >= 16 && (GV = "(other reasons)");
+        const kV = (null !== (FV = this.refusals.get(GV)) && void 0 !== FV ? FV : 0) + 1;
+        this.refusals.set(GV, kV), (0, nk.t)(kV) && console.warn(`[bloxd-wasm-client] meshing worker ${VV} refused a chunk (${kV} so far for this reason): ${GV}`)
       }
-      logHeapRefusal(kk) {
-        this.heapRefusals++, (0, zQ.p)(this.heapRefusals) && console.warn(`[bloxd-wasm-client] meshing worker ${kk} was refused memory for a chunk's mesh (${this.heapRefusals} so far)`)
+      logHeapRefusal(VV) {
+        this.heapRefusals++, (0, nk.t)(this.heapRefusals) && console.warn(`[bloxd-wasm-client] meshing worker ${VV} was refused memory for a chunk's mesh (${this.heapRefusals} so far)`)
       }
-      giveUp(kk, mk, Gk) {
-        const Qk = this.slots[kk];
-        if (Zx(Qk), Qk.gone = !0, Qk.goneFor = {
-            why: mk,
-            failure: Gk
-          }, console.warn(`[bloxd-wasm-client] meshing worker ${kk} ${mk}: giving up on it`), this.slots.every((kk => kk.gone))) {
+      giveUp(VV, GV, FV) {
+        const kV = this.slots[VV];
+        if (jf(kV), kV.gone = !0, kV.goneFor = {
+            why: GV,
+            failure: FV
+          }, console.warn(`[bloxd-wasm-client] meshing worker ${VV} ${GV}: giving up on it`), this.slots.every((VV => VV.gone))) {
           this.stop();
-          const kk = new Set(this.slots.map((kk => {
-              var mk;
-              return null === (mk = kk.goneFor) || void 0 === mk ? void 0 : mk.failure
+          const VV = new Set(this.slots.map((VV => {
+              var GV;
+              return null === (GV = VV.goneFor) || void 0 === GV ? void 0 : GV.failure
             }))),
-            mk = this.slots.map(((kk, mk) => {
-              var Gk, Qk;
-              return `worker ${mk} ${null!==(Gk=null===(Qk=kk.goneFor)||void 0===Qk?void 0:Qk.why)&&void 0!==Gk?Gk:"went"}`
+            GV = this.slots.map(((VV, GV) => {
+              var FV, kV;
+              return `worker ${GV} ${null!==(FV=null===(kV=VV.goneFor)||void 0===kV?void 0:kV.why)&&void 0!==FV?FV:"went"}`
             })),
-            hk = 1 === kk.size ? Gk : `no meshing worker is left (${mk.join(", ")})`;
-          this.options.fail(null === Qk.lastLoss ? hk : `${hk} (last loss: ${Qk.lastLoss})`)
+            iV = 1 === VV.size ? FV : `no meshing worker is left (${GV.join(", ")})`;
+          this.options.fail(null === kV.lastLoss ? iV : `${iV} (last loss: ${kV.lastLoss})`)
         }
       }
-      lose(kk, mk, Gk) {
-        console.warn(`[bloxd-wasm-client] meshing worker ${kk} was lost: ${mk}`), this.endWorker(kk), this.slots[kk].lastLoss = mk, this.stopped || (Gk ? Gk() : this.options.onWorkerLost(mk), this.tellLost(kk), this.restart(kk))
+      lose(VV, GV, FV) {
+        console.warn(`[bloxd-wasm-client] meshing worker ${VV} was lost: ${GV}`), this.endWorker(VV), this.slots[VV].lastLoss = GV, this.stopped || (FV ? FV() : this.options.onWorkerLost(GV), this.tellLost(VV), this.restart(VV))
       }
-      failStart(kk, mk) {
-        this.slots[kk].lastLoss = mk, this.options.onWorkerLost(mk), this.restart(kk)
+      failStart(VV, GV) {
+        this.slots[VV].lastLoss = GV, this.options.onWorkerLost(GV), this.restart(VV)
       }
-      restart(kk) {
-        const mk = this.slots[kk],
-          Gk = mk.startsWithoutResult,
-          Qk = Gk < cx.length ? cx[Gk] : 0;
-        0 !== Qk ? mk.restartTimer = setTimeout((() => {
-          mk.restartTimer = null, this.start(kk)
-        }), Qk) : this.start(kk)
+      restart(VV) {
+        const GV = this.slots[VV],
+          FV = GV.startsWithoutResult,
+          kV = FV < If.length ? If[FV] : 0;
+        0 !== kV ? GV.restartTimer = setTimeout((() => {
+          GV.restartTimer = null, this.start(VV)
+        }), kV) : this.start(VV)
       }
-      endWorker(kk) {
-        var mk, Gk, Qk;
-        const hk = this.slots[kk];
-        dx(hk), null === (mk = hk.worker) || void 0 === mk || mk.terminate(), hk.worker = null, hk.heapRetries = 0, null === (Gk = (Qk = this.options).onMemoryGone) || void 0 === Gk || Gk.call(Qk, kk)
+      endWorker(VV) {
+        var GV, FV, kV;
+        const iV = this.slots[VV];
+        Lf(iV), null === (GV = iV.worker) || void 0 === GV || GV.terminate(), iV.worker = null, iV.heapRetries = 0, null === (FV = (kV = this.options).onMemoryGone) || void 0 === FV || FV.call(kV, VV)
       }
-      tellLost(kk) {
-        const mk = this.slots[kk];
-        mk.started && (mk.started = !1, this.options.write(0, xQ.ie.WorkerLost, 0, kk, 0, Hx))
+      tellLost(VV) {
+        const GV = this.slots[VV];
+        GV.started && (GV.started = !1, this.options.write(0, ik.ce.WorkerLost, 0, VV, 0, Xf))
       }
-      buffer(kk) {
-        var mk;
-        return null !== (mk = this.pooled(kk)) && void 0 !== mk ? mk : new ArrayBuffer(Math.max(16384, kk))
+      buffer(VV) {
+        var GV;
+        return null !== (GV = this.pooled(VV)) && void 0 !== GV ? GV : new ArrayBuffer(Math.max(16384, VV))
       }
-      pooled(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Gk = -1;
-        for (let hk = 0; hk < this.pool.length; hk++) {
-          const Qk = this.pool[hk].byteLength;
-          Qk >= kk && (Gk < 0 || (mk ? Qk > this.pool[Gk].byteLength : Qk < this.pool[Gk].byteLength)) && (Gk = hk)
+      pooled(VV) {
+        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          FV = -1;
+        for (let iV = 0; iV < this.pool.length; iV++) {
+          const kV = this.pool[iV].byteLength;
+          kV >= VV && (FV < 0 || (GV ? kV > this.pool[FV].byteLength : kV < this.pool[FV].byteLength)) && (FV = iV)
         }
-        if (Gk < 0) return null;
-        const Qk = this.pool[Gk];
-        return this.pool[Gk] = this.pool[this.pool.length - 1], this.pool.pop(), Qk
+        if (FV < 0) return null;
+        const kV = this.pool[FV];
+        return this.pool[FV] = this.pool[this.pool.length - 1], this.pool.pop(), kV
       }
-      recycle(kk) {
-        this.pool.length < 4 * this.slots.length && kk.byteLength > 0 && kk.byteLength <= 1048576 && this.pool.push(kk)
+      recycle(VV) {
+        this.pool.length < 4 * this.slots.length && VV.byteLength > 0 && VV.byteLength <= 1048576 && this.pool.push(VV)
       }
     }
 
-    function dx(kk) {
-      var mk;
-      null === (mk = kk.watch) || void 0 === mk || mk.cancel(), kk.watch = null
+    function Lf(VV) {
+      var GV;
+      null === (GV = VV.watch) || void 0 === GV || GV.cancel(), VV.watch = null
     }
 
-    function Zx(kk) {
-      null !== kk.restartTimer && (clearTimeout(kk.restartTimer), kk.restartTimer = null)
+    function jf(VV) {
+      null !== VV.restartTimer && (clearTimeout(VV.restartTimer), VV.restartTimer = null)
     }
-    var jx = Gk(41696),
-      Mx = Gk(41712),
-      nx = Gk(44214),
-      ex = Gk(44218),
-      Xx = (Gk(41752), Gk(41450)),
-      Ux = Gk(44224),
-      gx = Gk(41863);
+    var Rf = FV(41724),
+      ef = FV(41753),
+      gf = FV(44193),
+      Yf = FV(44195),
+      wf = (FV(41788), FV(41492)),
+      of = FV(44198),
+      Of = FV(41894);
 
-    function lx(kk) {
-      const mk = new Uint8Array(kk.length >> 2);
-      for (let Gk = 0; Gk < mk.length; Gk++) mk[Gk] = kk[4 * Gk + 3];
-      return mk
+    function tf(VV) {
+      const GV = new Uint8Array(VV.length >> 2);
+      for (let FV = 0; FV < GV.length; FV++) GV[FV] = VV[4 * FV + 3];
+      return GV
     }
-    async function px(kk) {
-      const mk = await (0, Ux.k)(kk);
+    async function qf(VV) {
+      const GV = await (0, of.l)(VV);
       try {
         const {
-          width: kk,
-          height: Gk,
-          pixels: Qk
-        } = (0, gx.p)(mk);
+          width: VV,
+          height: FV,
+          pixels: kV
+        } = (0, Of.r)(GV);
         return {
-          width: kk,
-          height: Gk,
-          alpha: lx(Qk)
+          width: VV,
+          height: FV,
+          alpha: tf(kV)
         }
       } finally {
-        mk.close()
+        GV.close()
       }
     }
-    class qx {
-      constructor(kk, mk, Gk) {
-        let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : px;
-        this.session = kk, this.sources = mk, this.warn = Gk, this.load = Qk, this.nextPoll = 0, this.Xe = !1, this.warned = new Set
+    class Af {
+      constructor(VV, GV, FV) {
+        let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : qf;
+        this.session = VV, this.sources = GV, this.warn = FV, this.load = kV, this.nextPoll = 0, this.jj = !1, this.warned = new Set
       }
-      drain(kk) {
-        if (kk < this.nextPoll) return;
-        this.nextPoll = kk + 250;
-        const mk = this.session.sunShadowWantedTextures();
-        if (mk)
-          for (let Gk = 0; Gk + 1 < mk.length; Gk += 2) this.hand(mk[Gk], mk[Gk + 1]);
-        for (const Gk of this.session.takeSunShadowWarnings()) this.warn(Gk)
+      drain(VV) {
+        if (VV < this.nextPoll) return;
+        this.nextPoll = VV + 250;
+        const GV = this.session.sunShadowWantedTextures();
+        if (GV)
+          for (let FV = 0; FV + 1 < GV.length; FV += 2) this.hand(GV[FV], GV[FV + 1]);
+        for (const FV of this.session.takeSunShadowWarnings()) this.warn(FV)
       }
       dispose() {
-        this.Xe = !0
+        this.jj = !0
       }
-      async hand(kk, mk) {
-        var Gk, Qk, hk, ck, xk;
-        let Hk, Jk = null;
+      async hand(VV, GV) {
+        var FV, kV, iV, lV, fV;
+        let KV, yV = null;
         try {
-          if (Jk = await this.sources.blockImageUrl(kk), null === Jk) throw new Error(`block image ${kk} has no URL`);
-          Hk = await this.load(Jk)
-        } catch (Zk) {
-          var dk;
-          const mk = null !== (dk = Jk) && void 0 !== dk ? dk : `block image ${kk}`;
-          this.warned.has(mk) || (this.warned.add(mk), this.warn(`sun shadow plane texture ${mk} didn't load: its blocks cast no shadow`, Zk))
+          if (yV = await this.sources.blockImageUrl(VV), null === yV) throw new Error(`block image ${VV} has no URL`);
+          KV = await this.load(yV)
+        } catch (dV) {
+          var IV;
+          const GV = null !== (IV = yV) && void 0 !== IV ? IV : `block image ${VV}`;
+          this.warned.has(GV) || (this.warned.add(GV), this.warn(`sun shadow plane texture ${GV} didn't load: its blocks cast no shadow`, dV))
         }
-        this.Xe || this.session.setSunShadowTexture(kk, mk, null !== (Gk = null === (Qk = Hk) || void 0 === Qk ? void 0 : Qk.width) && void 0 !== Gk ? Gk : 0, null !== (hk = null === (ck = Hk) || void 0 === ck ? void 0 : ck.height) && void 0 !== hk ? hk : 0, null === (xk = Hk) || void 0 === xk ? void 0 : xk.alpha)
+        this.jj || this.session.setSunShadowTexture(VV, GV, null !== (FV = null === (kV = KV) || void 0 === kV ? void 0 : kV.width) && void 0 !== FV ? FV : 0, null !== (iV = null === (lV = KV) || void 0 === lV ? void 0 : lV.height) && void 0 !== iV ? iV : 0, null === (fV = KV) || void 0 === fV ? void 0 : fV.alpha)
       }
     }
-    var Cx = Gk(41587),
-      ox = Gk(41834),
-      Rx = Gk(44269),
-      Px = Gk(44278),
-      Lx = Gk(41851),
-      ix = Gk(41842),
-      Ix = Gk(44286),
-      Tx = Gk(41855),
-      vx = Gk(39223),
-      Sx = Gk(38971),
-      ux = Gk(2316);
-    const Dx = 33177600,
-      ax = 3e4;
-    let wx = !1;
+    var Tf = FV(41607),
+      pf = FV(41872),
+      af = FV(44239),
+      Bf = FV(44247),
+      mf = FV(41879),
+      Df = FV(41875),
+      Cf = FV(44257),
+      Uf = FV(41887),
+      Jf = FV(39353),
+      Ef = FV(39098),
+      uf = FV(2435);
+    const rf = 33177600,
+      Zf = 3e4;
+    let Wf = !1;
 
-    function Ex(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function vf(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: hk = 1,
-        type: ck = "image/png",
-        quality: xk
-      } = Qk;
-      return kk.Aj() ? wx ? Promise.reject(new Error("A screenshot is already being taken")) : (wx = !0, new Promise(((Qk, Hk) => {
-        let Jk, dk = 2,
-          Zk = null;
-        const jk = () => {
-          var mk;
-          wx = !1, null === (mk = Zk) || void 0 === mk || mk(), clearTimeout(Jk);
+        scale: iV = 1,
+        type: lV = "image/png",
+        quality: fV
+      } = kV;
+      return VV.drawing() ? Wf ? Promise.reject(new Error("A screenshot is already being taken")) : (Wf = !0, new Promise(((kV, KV) => {
+        let yV, IV = 2,
+          dV = null;
+        const XV = () => {
+          var GV;
+          Wf = !1, null === (GV = dV) || void 0 === GV || GV(), clearTimeout(yV);
           try {
-            kk.restoreSize()
-          } catch (Gk) {
-            console.error("A screenshot couldn't size the canvas back", Gk)
+            VV.restoreSize()
+          } catch (FV) {
+            console.error("A screenshot couldn't size the canvas back", FV)
           }
         };
-        Jk = setTimeout((() => {
-          jk(), Hk(new Error("No frame was drawn to capture"))
-        }), ax);
+        yV = setTimeout((() => {
+          XV(), KV(new Error("No frame was drawn to capture"))
+        }), Zf);
         try {
-          const Qk = function(kk, mk, Gk) {
-            const Qk = Math.max(1, kk),
-              hk = Math.max(1, mk),
-              ck = Math.min(1, Gk / Math.max(Qk, hk), Math.sqrt(Dx / (Qk * hk)));
+          const kV = function(VV, GV, FV) {
+            const kV = Math.max(1, VV),
+              iV = Math.max(1, GV),
+              lV = Math.min(1, FV / Math.max(kV, iV), Math.sqrt(rf / (kV * iV)));
             return {
-              width: Math.max(1, Math.floor(Qk * ck)),
-              height: Math.max(1, Math.floor(hk * ck))
+              width: Math.max(1, Math.floor(kV * lV)),
+              height: Math.max(1, Math.floor(iV * lV))
             }
-          }(mk, Gk, kk.maxTextureSize);
-          kk.resize(Qk.width, Qk.height, hk * Qk.width / Math.max(1, mk))
-        } catch (Mk) {
-          return jk(), void Hk(Mk)
+          }(GV, FV, VV.maxTextureSize);
+          VV.resize(kV.width, kV.height, iV * kV.width / Math.max(1, GV))
+        } catch (MV) {
+          return XV(), void KV(MV)
         }
-        Zk = kk.onFrameDrawn((() => {
-          if (dk--, dk > 0) return;
+        dV = VV.onFrameDrawn((() => {
+          if (IV--, IV > 0) return;
           const {
-            canvas: mk
-          } = kk, Gk = {
-            width: mk.width,
-            height: mk.height
+            canvas: GV
+          } = VV, FV = {
+            width: GV.width,
+            height: GV.height
           };
           try {
-            "toBlob" in mk ? mk.toBlob((kk => {
-              kk ? Qk({
-                blob: kk,
-                ...Gk
-              }) : Hk(new Error("The canvas gave no image"))
-            }), ck, xk) : mk.convertToBlob({
-              type: ck,
-              quality: xk
-            }).then((kk => {
-              Qk({
-                blob: kk,
-                ...Gk
+            "toBlob" in GV ? GV.toBlob((VV => {
+              VV ? kV({
+                blob: VV,
+                ...FV
+              }) : KV(new Error("The canvas gave no image"))
+            }), lV, fV) : GV.convertToBlob({
+              type: lV,
+              quality: fV
+            }).then((VV => {
+              kV({
+                blob: VV,
+                ...FV
               })
-            }), Hk)
-          } catch (Mk) {
-            Hk(Mk)
+            }), KV)
+          } catch (MV) {
+            KV(MV)
           } finally {
-            jk()
+            XV()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
-    const Yx = 8192,
-      Ox = new Set;
-    const Kx = new Set([...Sx.d, "sceneDownload"]);
+    const Sf = 8192,
+      Pf = new Set;
+    const Hf = new Set([...Ef.e, "sceneDownload"]);
 
-    function bx(kk) {
+    function nf(VV) {
       return {
-        tools: Kx,
-        async downloadScene(mk, Gk) {
+        tools: Hf,
+        async downloadScene(GV, FV) {
           let {
-            width: Qk,
-            height: hk,
-            colouring: ck
-          } = Gk;
-          "screenshot" === mk && null === ck ? await async function(kk, mk, Gk) {
+            width: kV,
+            height: iV,
+            colouring: lV
+          } = FV;
+          "screenshot" === GV && null === lV ? await async function(VV, GV, FV) {
             try {
-              const Qk = await Ex(kk, mk, Gk);
-              (0, ux.c)(Qk.blob, `bloxd-screenshot-${Qk.width}x${Qk.height}-${Date.now()}.png`)
-            } catch (Qk) {
-              console.error("Error taking screenshot:", Qk)
+              const kV = await vf(VV, GV, FV);
+              (0, uf.c)(kV.blob, `bloxd-screenshot-${kV.width}x${kV.height}-${Date.now()}.png`)
+            } catch (kV) {
+              console.error("Error taking screenshot:", kV)
             }
-          }(kk, Qk, hk): console.warn("The Rust client's developer tools take uncoloured screenshots only")
+          }(VV, kV, iV): console.warn("The Rust client's developer tools take uncoloured screenshots only")
         },
         setAmbientLightIntensity: () => (console.warn("The Rust client's renderer has no ambient light setting"), Promise.resolve()),
-        capturePhoto: (mk, Gk, Qk) => Ex(kk, mk, Gk, Qk),
-        snapshotNextFrame: () => function(kk) {
-          return kk.Aj() ? new Promise(((mk, Gk) => {
-            let Qk;
-            const hk = kk.onFrameDrawn((() => {
-              hk(), clearTimeout(Qk), createImageBitmap(kk.canvas).then(mk, Gk)
+        capturePhoto: (GV, FV, kV) => vf(VV, GV, FV, kV),
+        snapshotNextFrame: () => function(VV) {
+          return VV.drawing() ? new Promise(((GV, FV) => {
+            let kV;
+            const iV = VV.onFrameDrawn((() => {
+              iV(), clearTimeout(kV), createImageBitmap(VV.canvas).then(GV, FV)
             }));
-            Qk = setTimeout((() => {
-              hk(), Gk(new Error("No frame was drawn to take"))
-            }), ax)
+            kV = setTimeout((() => {
+              iV(), FV(new Error("No frame was drawn to take"))
+            }), Zf)
           })) : Promise.reject(new Error("No game is drawing"))
-        }(kk)
+        }(VV)
       }
     }
-    var tx = Gk(41623),
-      Bx = Gk(44096);
-    const Nx = [1e3, 4e3],
-      Wx = [2e3, 4e3, 8e3, 15e3, 3e4, 3e4, 3e4, 3e4];
-    async function Vx(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wx,
-        Gk = 0,
-        Qk = !1,
-        hk = null,
-        ck = () => {};
-      const xk = () => {
-        const mk = new AbortController;
-        hk = mk, kk.showScreen(mk.signal).then((kk => {
-          mk.signal.aborted || (hk === mk && (hk = null), Qk ||= !kk, ck())
+    var xf = FV(41639),
+      sf = FV(44086);
+    const Nf = [1e3, 4e3],
+      zf = [2e3, 4e3, 8e3, 15e3, 3e4, 3e4, 3e4, 3e4];
+    async function bf(VV) {
+      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zf,
+        FV = 0,
+        kV = !1,
+        iV = null,
+        lV = () => {};
+      const fV = () => {
+        const GV = new AbortController;
+        iV = GV, VV.showScreen(GV.signal).then((VV => {
+          GV.signal.aborted || (iV === GV && (iV = null), kV ||= !VV, lV())
         }))
       };
-      let Hk = 0;
+      let KV = 0;
       try {
-        for (; Hk < mk.length;) {
-          null === hk && xk();
-          const Jk = new AbortController;
-          if (ck = () => {
-              Jk.abort()
-            }, await kk.sleep(mk[Hk], Jk.signal), Qk) return {
+        for (; KV < GV.length;) {
+          null === iV && fV();
+          const yV = new AbortController;
+          if (lV = () => {
+              yV.abort()
+            }, await VV.sleep(GV[KV], yV.signal), kV) return {
             picked: null,
-            tries: Gk,
+            tries: FV,
             gaveUp: !1
           };
-          Jk.signal.aborted || Hk++, Gk++;
-          const dk = await kk.repick();
-          if (Qk) return {
+          yV.signal.aborted || KV++, FV++;
+          const IV = await VV.repick();
+          if (kV) return {
             picked: null,
-            tries: Gk,
+            tries: FV,
             gaveUp: !1
           };
-          if (null !== dk) return {
-            picked: dk,
-            tries: Gk,
+          if (null !== IV) return {
+            picked: IV,
+            tries: FV,
             gaveUp: !1
           }
         }
         return {
           picked: null,
-          tries: Gk,
+          tries: FV,
           gaveUp: !0
         }
       } finally {
         (() => {
-          var kk;
-          null === (kk = hk) || void 0 === kk || kk.abort(), hk = null
+          var VV;
+          null === (VV = iV) || void 0 === VV || VV.abort(), iV = null
         })()
       }
     }
-    var zx = Gk(44289);
-    const Ax = new Uint8Array(0);
-    let yx = null;
+    var hf = FV(44264);
+    const Qf = new Uint8Array(0);
+    let VK = null;
 
-    function Fx(kk) {
+    function GK(VV) {
       return {
-        aux: xQ.wc.AdStart | (kk ? xQ.wc.PreventMovement : 0),
-        payload: Ax
+        aux: ik.mc.AdStart | (VV ? ik.mc.PreventMovement : 0),
+        payload: Qf
       }
     }
-    var fx = Gk(44292),
-      rx = Gk(6029),
-      sx = Gk(960),
-      kH = Gk(6019);
-    class mH {
-      constructor(kk) {
-        this.intervalMs = void 0, this.dueMs = -1 / 0, this.lastSeenMs = -1 / 0, this.intervalMs = 1e3 / kk
+    var FK = FV(44273),
+      kK = FV(6031),
+      iK = FV(1e3),
+      lK = FV(6004);
+    class fK {
+      constructor(VV) {
+        this.intervalMs = void 0, this.dueMs = -1 / 0, this.lastSeenMs = -1 / 0, this.intervalMs = 1e3 / VV
       }
-      skips(kk, mk) {
-        const Gk = kk - this.lastSeenMs;
-        if (this.lastSeenMs = kk, !mk) return this.dueMs = -1 / 0, !1;
-        const Qk = Gk > 0 && Gk <= 50 ? Gk / 2 : 0;
-        return kk < this.dueMs - Qk || (this.dueMs = kk - this.dueMs > this.intervalMs ? kk + this.intervalMs : this.dueMs + this.intervalMs, !1)
+      skips(VV, GV) {
+        const FV = VV - this.lastSeenMs;
+        if (this.lastSeenMs = VV, !GV) return this.dueMs = -1 / 0, !1;
+        const kV = FV > 0 && FV <= 50 ? FV / 2 : 0;
+        return VV < this.dueMs - kV || (this.dueMs = VV - this.dueMs > this.intervalMs ? VV + this.intervalMs : this.dueMs + this.intervalMs, !1)
       }
     }
-    const GH = "__bloxdSceneCapture";
-    var QH = Gk(44231),
-      hH = Gk(5861),
-      cH = Gk(5878),
-      xH = Gk(41672),
-      HH = Gk(5823);
-    const JH = new Set(["no_webgpu_api", "no_adapter", "compatibility_held", "software_adapter", "adapter_error", "start_no_adapter"]),
-      dH = new Set(["not_requested", "off_after_loss", "gpu_class_webgl", "gpu_wasm_arm", "win_old_chromium"]);
-    var ZH = Gk(44298);
-    class jH {
-      constructor(kk) {
-        var mk, Gk;
-        this.host = kk, this.requested = null, this.landed = null, this.confirm = null, this.channel = void 0, this.oneShotStored = !0, this.startRead = void 0, this.landRequest = () => {}, this.landing = new Promise((kk => {
-          this.landRequest = kk
-        })), this.follow = kk => {
-          let mk = kk;
+    const KK = "__bloxdSceneCapture";
+    var yK = FV(44201),
+      IK = FV(5841),
+      dK = FV(5868),
+      XK = FV(41702),
+      MK = FV(5795);
+    const LK = new Set(["no_webgpu_api", "no_adapter", "compatibility_held", "software_adapter", "adapter_error", "start_no_adapter"]),
+      jK = new Set(["not_requested", "off_after_loss", "gpu_class_webgl", "gpu_wasm_arm", "win_old_chromium"]);
+    var RK = FV(44282);
+    class eK {
+      constructor(VV) {
+        var GV, FV;
+        this.host = VV, this.requested = null, this.landed = null, this.confirm = null, this.channel = void 0, this.oneShotStored = !0, this.startRead = void 0, this.landRequest = () => {}, this.landing = new Promise((VV => {
+          this.landRequest = VV
+        })), this.follow = VV => {
+          let GV = VV;
           return Promise.race([this.startRead, this.landing]).then((async () => {
-            const kk = null === this.requested && null !== mk;
-            var Gk;
-            kk && (null === (Gk = mk) || void 0 === Gk || Gk(null));
-            const Qk = await this.landing;
-            var hk;
-            null === Qk && kk || (null === (hk = mk) || void 0 === hk || hk(Qk))
+            const VV = null === this.requested && null !== GV;
+            var FV;
+            VV && (null === (FV = GV) || void 0 === FV || FV(null));
+            const kV = await this.landing;
+            var iV;
+            null === kV && VV || (null === (iV = GV) || void 0 === iV || iV(kV))
           })), () => {
-            mk = null
+            GV = null
           }
-        }, this.startRead = (Gk = kk.store, Gk.keys().then((kk => ({
-          own: kk.includes(sQ.e),
-          oneShot: kk.includes(sQ.g)
+        }, this.startRead = (FV = VV.store, FV.keys().then((VV => ({
+          own: VV.includes(hk.e),
+          oneShot: VV.includes(hk.f)
         })), (() => ({
           own: !0,
           oneShot: !0
-        })))).then((kk => {
+        })))).then((VV => {
           let {
-            own: mk,
-            oneShot: Gk
-          } = kk;
-          this.oneShotStored = Gk, (mk || Gk) && this.request()
-        })), this.channel = (null !== (mk = kk.openChannel) && void 0 !== mk ? mk : sQ.t)(), null !== this.channel && (this.channel.onmessage = () => {
+            own: GV,
+            oneShot: FV
+          } = VV;
+          this.oneShotStored = FV, (GV || FV) && this.request()
+        })), this.channel = (null !== (GV = VV.openChannel) && void 0 !== GV ? GV : hk.w)(), null !== this.channel && (this.channel.onmessage = () => {
           this.request()
         })
       }
       request() {
-        var kk;
+        var VV;
         if (null !== this.requested) return this.requested;
-        null === (kk = this.channel) || void 0 === kk || kk.close(), this.channel = null;
-        const mk = this.oneShotStored;
-        return this.requested = function(kk, mk, Gk) {
-          return new Promise((mk => {
-            mk(kk())
-          })).catch((kk => (null !== mk && (0, sQ.q)(mk), Gk(kk), null)))
-        }((() => this.host.load(mk).then((kk => (kk.setGamePackConfirm(this.confirm), this.landed = kk, kk)))), mk ? this.host.store : null, this.host.Ej), this.landRequest(this.requested), this.requested
+        null === (VV = this.channel) || void 0 === VV || VV.close(), this.channel = null;
+        const GV = this.oneShotStored;
+        return this.requested = function(VV, GV, FV) {
+          return new Promise((GV => {
+            GV(VV())
+          })).catch((VV => (null !== GV && (0, hk.q)(GV), FV(VV), null)))
+        }((() => this.host.load(GV).then((VV => (VV.setGamePackConfirm(this.confirm), this.landed = VV, VV)))), GV ? this.host.store : null, this.host.report), this.landRequest(this.requested), this.requested
       }
       loaded() {
         return this.landed
       }
       forJoin() {
         return null !== this.requested ? this.requested : Promise.race([this.startRead, this.landing]).then((() => {
-          var kk;
-          return null !== (kk = this.requested) && void 0 !== kk ? kk : null
+          var VV;
+          return null !== (VV = this.requested) && void 0 !== VV ? VV : null
         }))
       }
-      setGamePackConfirm(kk) {
-        var mk;
-        this.confirm = kk, null === (mk = this.landed) || void 0 === mk || mk.setGamePackConfirm(kk)
+      setGamePackConfirm(VV) {
+        var GV;
+        this.confirm = VV, null === (GV = this.landed) || void 0 === GV || GV.setGamePackConfirm(VV)
       }
     }
-    var MH = Gk(41488),
-      nH = Gk(41694),
-      eH = Gk(1034),
-      XH = Gk(5980),
-      UH = Gk(41412);
-    const gH = 6e4;
-    let lH = !1,
-      pH = null,
-      qH = null,
-      CH = {};
-
-    function oH(kk) {
-      lH ? null === kk && null !== qH && (CH = RH(qH), qH = null) : pH = kk
-    }
-
-    function RH(kk) {
-      const mk = kk.peakBytes();
-      return {
-        ...null !== mk && {
-          footprintPeakMiB: Number((0, UH.h)(mk))
-        },
-        footprintBudgetMiB: kk.snapshot().footprintBudgetMiB
-      }
-    }
-
-    function PH(kk, mk, Gk) {
-      const {
-        stats: Qk
-      } = kk;
-      return {
-        slot: kk.slot,
-        workers: mk,
-        live: kk.live ? 1 : 0,
-        launches: kk.launches,
-        builds: kk.builds,
-        buildMs: Math.round(kk.buildMs),
-        wasmMemoriesBefore: kk.wasmMemoriesBefore,
-        memoryMiB: Number((0, UH.h)(Qk.memoryBytes)),
-        initialMiB: Number((0, UH.h)(Qk.initialBytes)),
-        upFrontMiB: Number((0, UH.h)(Qk.grownBytes.upFront)),
-        onDemandGrows: Qk.grows.onDemand + Qk.grows.onDemandInFrame,
-        onDemandMiB: Number((0, UH.h)(Qk.grownBytes.onDemand + Qk.grownBytes.onDemandInFrame)),
-        reservesRefused: Qk.reservesRefused,
-        allocationsRefused: Qk.allocationsRefused,
-        ...Gk
-      }
-    }
-
-    function LH(kk) {
-      const mk = (0, XH.b)();
-      if (lH || null === mk) return;
-      lH = !0, qH = pH, pH = null;
-      const Gk = kk();
-      setTimeout((() => {
-        const Qk = null !== qH ? RH(qH) : CH;
-        qH = null;
-        const hk = null !== Gk && void 0 !== Gk ? Gk : kk();
-        if (null === hk) return;
-        const ck = function(kk) {
-          var mk, Gk, Qk, hk;
-          const ck = (0, eH.h)(kk);
-          if (null !== ck) return String(parseInt(ck, 10));
-          const xk = Math.max(parseInt(null !== (mk = null === (Gk = /\bVersion\/(\d+)/.exec(kk)) || void 0 === Gk ? void 0 : Gk[1]) && void 0 !== mk ? mk : "0", 10), parseInt(null !== (Qk = null === (hk = /\bOS (\d+)_/.exec(kk)) || void 0 === hk ? void 0 : hk[1]) && void 0 !== Qk ? Qk : "0", 10));
-          return xk > 0 ? String(xk) : "unknown"
-        }(navigator.userAgent);
-        for (const kk of hk.memoryReport()) {
-          const Gk = PH(kk, hk.size, Qk);
-          console.info(`[bloxd-wasm-client] model worker memory (${mk}) ${JSON.stringify(Gk)}`), (0, lk.logClientMeasurement)("model_worker_memory", Gk, {
-            client: "wasm",
-            arm: mk,
-            iosVersion: ck
-          })
-        }
-      }), gH)
-    }
-    var iH = Gk(6915),
-      IH = Gk(41966),
-      TH = Gk(7564),
-      vH = Gk(12923);
-    const SH = {
+    var gK = FV(41527),
+      YK = FV(41716),
+      wK = FV(6986),
+      oK = FV(41987),
+      OK = FV(7652),
+      tK = FV(12951);
+    const qK = {
       Empty: "all air",
       OldGeneration: "an older store's mesh",
       Waiting: "a newer mesh waiting",
       KeptLast: "its last job failed"
     };
 
-    function uH(kk) {
-      return Math.round(kk / 100) / 10
+    function AK(VV) {
+      return Math.round(VV / 100) / 10
     }
 
-    function DH(kk) {
-      return kk === HQ.Sb.Waiting ? 3e4 : 5e3
+    function TK(VV) {
+      return VV === lk.Tb.Waiting ? 3e4 : 5e3
     }
-    class aH {
-      constructor(kk, mk) {
-        this.line = kk, this.maxLines = mk, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
+    class cK {
+      constructor(VV, GV) {
+        this.line = VV, this.maxLines = GV, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
       }
       recordsLost() {
         this.lost = !0
       }
-      staleLine(kk) {
-        this.lines < this.maxLines && (this.lines++, this.line(kk))
+      staleLine(VV) {
+        this.lines < this.maxLines && (this.lines++, this.line(VV))
       }
-      jobSent(kk, mk, Gk) {
-        if (this.lastJobs.delete(kk), this.lastJobs.set(kk, {
-            jobId: mk,
-            sentAt: Gk,
+      jobSent(VV, GV, FV) {
+        if (this.lastJobs.delete(VV), this.lastJobs.set(VV, {
+            jobId: GV,
+            sentAt: FV,
             receivedAt: 0,
             endedAt: 0,
             end: null
           }), this.lastJobs.size > 4096)
-          for (const Qk of this.lastJobs.keys())
-            if (!this.staleChunks.has(Qk)) {
-              this.lastJobs.delete(Qk);
+          for (const kV of this.lastJobs.keys())
+            if (!this.staleChunks.has(kV)) {
+              this.lastJobs.delete(kV);
               break
             }
       }
-      emptied(kk, mk) {
-        const Gk = this.staleChunks.get(kk);
-        void 0 !== Gk && (Gk.emptiedAt = mk)
+      emptied(VV, GV) {
+        const FV = this.staleChunks.get(VV);
+        void 0 !== FV && (FV.emptiedAt = GV)
       }
-      jobBack(kk, mk, Gk) {
-        const Qk = this.lastJobs.get(kk);
-        (null === Qk || void 0 === Qk ? void 0 : Qk.jobId) === mk && (Qk.receivedAt = Gk)
+      jobBack(VV, GV, FV) {
+        const kV = this.lastJobs.get(VV);
+        (null === kV || void 0 === kV ? void 0 : kV.jobId) === GV && (kV.receivedAt = FV)
       }
-      jobEnded(kk, mk, Gk, Qk) {
-        const hk = this.lastJobs.get(kk);
-        (null === hk || void 0 === hk ? void 0 : hk.jobId) === mk && (hk.end = Gk, hk.endedAt = Qk)
+      jobEnded(VV, GV, FV, kV) {
+        const iV = this.lastJobs.get(VV);
+        (null === iV || void 0 === iV ? void 0 : iV.jobId) === GV && (iV.end = FV, iV.endedAt = kV)
       }
-      stale(kk, mk, Gk, Qk, hk) {
+      stale(VV, GV, FV, kV, iV) {
         this.staleSeen++;
-        const ck = this.staleChunks.get(kk);
-        if (void 0 !== ck && ck.version === mk) return ck.shown = Gk, ck.flags = Qk, ck.audit = this.audits, void(ck.leftAt = 0);
-        void 0 === ck && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(kk, {
-          version: mk,
-          shown: Gk,
-          flags: Qk,
-          since: hk,
+        const lV = this.staleChunks.get(VV);
+        if (void 0 !== lV && lV.version === GV) return lV.shown = FV, lV.flags = kV, lV.audit = this.audits, void(lV.leftAt = 0);
+        void 0 === lV && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(VV, {
+          version: GV,
+          shown: FV,
+          flags: kV,
+          since: iV,
           audit: this.audits,
           reported: !1,
           leftAt: 0,
           emptiedAt: 0
         })
       }
-      audited(kk, mk, Gk, Qk) {
+      audited(VV, GV, FV, kV) {
         this.lastAudit = {
-          checked: kk,
-          stale: mk,
-          due: Gk
+          checked: VV,
+          stale: GV,
+          due: FV
         }, this.lastLeftOut = this.leftOut, this.leftOut = 0;
-        const hk = this.staleSeen === mk && !this.lost;
+        const iV = this.staleSeen === GV && !this.lost;
         this.staleSeen = 0, this.lost = !1;
-        let ck = 0;
-        for (const [xk, Hk] of this.staleChunks) Hk.audit === this.audits ? Hk.reported || Qk - Hk.since < DH(Hk.flags) || ck >= 5 || (ck++, Hk.reported = !0, this.staleLine(this.foundLine(xk, Hk, Qk))) : hk && this.left(xk, Hk, Qk);
+        let lV = 0;
+        for (const [fV, KV] of this.staleChunks) KV.audit === this.audits ? KV.reported || kV - KV.since < TK(KV.flags) || lV >= 5 || (lV++, KV.reported = !0, this.staleLine(this.foundLine(fV, KV, kV))) : iV && this.left(fV, KV, kV);
         this.audits++
       }
-      left(kk, mk, Gk) {
-        if (!mk.reported) return void this.staleChunks.delete(kk);
-        const Qk = this.lastJobs.get(kk);
-        return "shown" === (null === Qk || void 0 === Qk ? void 0 : Qk.end) && Qk.endedAt >= mk.since ? (this.staleChunks.delete(kk), void this.staleLine(`stale mesh (${kk}) fixed after ${uH(Gk-mk.since)} s: job ${Qk.jobId} shown`)) : mk.emptiedAt > 0 ? (this.staleChunks.delete(kk), void this.staleLine(`stale mesh (${kk}) fixed after ${uH(Gk-mk.since)} s: its old mesh went (all air)`)) : (0 === mk.leftAt && (mk.leftAt = Gk), void(Gk - mk.leftAt >= 1e4 && (this.staleChunks.delete(kk), this.staleLine(`stale mesh (${kk}) no longer audited for ${uH(Gk-mk.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${uH(Gk-mk.since)} s ago`))))
+      left(VV, GV, FV) {
+        if (!GV.reported) return void this.staleChunks.delete(VV);
+        const kV = this.lastJobs.get(VV);
+        return "shown" === (null === kV || void 0 === kV ? void 0 : kV.end) && kV.endedAt >= GV.since ? (this.staleChunks.delete(VV), void this.staleLine(`stale mesh (${VV}) fixed after ${AK(FV-GV.since)} s: job ${kV.jobId} shown`)) : GV.emptiedAt > 0 ? (this.staleChunks.delete(VV), void this.staleLine(`stale mesh (${VV}) fixed after ${AK(FV-GV.since)} s: its old mesh went (all air)`)) : (0 === GV.leftAt && (GV.leftAt = FV), void(FV - GV.leftAt >= 1e4 && (this.staleChunks.delete(VV), this.staleLine(`stale mesh (${VV}) no longer audited for ${AK(FV-GV.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${AK(FV-GV.since)} s ago`))))
       }
       makeRoom() {
-        let kk = null,
-          mk = 1 / 0;
-        for (const [Gk, Qk] of this.staleChunks) {
-          if (Qk.audit === this.audits) continue;
-          const hk = Qk.audit + (Qk.reported ? 30 : 0);
-          hk < mk && (kk = Gk, mk = hk)
+        let VV = null,
+          GV = 1 / 0;
+        for (const [FV, kV] of this.staleChunks) {
+          if (kV.audit === this.audits) continue;
+          const iV = kV.audit + (kV.reported ? 30 : 0);
+          iV < GV && (VV = FV, GV = iV)
         }
-        return null !== kk && (this.staleChunks.delete(kk), !0)
+        return null !== VV && (this.staleChunks.delete(VV), !0)
       }
       anyStale() {
         return null !== this.lastAudit && this.lastAudit.stale > 0
       }
-      summary(kk) {
-        const mk = this.lastAudit;
-        if (null === mk) return "";
-        let Gk = 0;
-        for (const hk of this.staleChunks.values()) !hk.reported && kk - hk.since >= DH(hk.flags) && Gk++;
-        const Qk = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
-        return ` | audit: ${mk.stale} stale, ${mk.due} due of ${mk.checked} chunks${Gk>0?`, ${Gk} stale unlisted`:""}${Qk}`
+      summary(VV) {
+        const GV = this.lastAudit;
+        if (null === GV) return "";
+        let FV = 0;
+        for (const iV of this.staleChunks.values()) !iV.reported && VV - iV.since >= TK(iV.flags) && FV++;
+        const kV = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
+        return ` | audit: ${GV.stale} stale, ${GV.due} due of ${GV.checked} chunks${FV>0?`, ${FV} stale unlisted`:""}${kV}`
       }
-      foundLine(kk, mk, Gk) {
-        const Qk = Object.keys(SH).filter((kk => 0 !== (mk.flags & HQ.Sb[kk]))).map((kk => `, ${SH[kk]}`)),
-          hk = mk.shown < 0 ? "no mesh on screen" : `mesh on screen v${mk.shown}`,
-          ck = this.lastJobs.get(kk),
-          xk = kk => `${uH(Gk-kk)} s ago`,
-          Hk = void 0 === ck ? "no job seen" : `last job ${ck.jobId} sent ${xk(ck.sentAt)}` + (ck.receivedAt > 0 ? `, back ${xk(ck.receivedAt)}` : ", not back") + (null !== ck.end ? `, ${ck.end} ${xk(ck.endedAt)}` : "");
-        return `stale mesh (${kk}) for ${uH(Gk-mk.since)} s: voxels v${mk.version}, ${hk}${Qk.join("")} | ${Hk}`
+      foundLine(VV, GV, FV) {
+        const kV = Object.keys(qK).filter((VV => 0 !== (GV.flags & lk.Tb[VV]))).map((VV => `, ${qK[VV]}`)),
+          iV = GV.shown < 0 ? "no mesh on screen" : `mesh on screen v${GV.shown}`,
+          lV = this.lastJobs.get(VV),
+          fV = VV => `${AK(FV-VV)} s ago`,
+          KV = void 0 === lV ? "no job seen" : `last job ${lV.jobId} sent ${fV(lV.sentAt)}` + (lV.receivedAt > 0 ? `, back ${fV(lV.receivedAt)}` : ", not back") + (null !== lV.end ? `, ${lV.end} ${fV(lV.endedAt)}` : "");
+        return `stale mesh (${VV}) for ${AK(FV-GV.since)} s: voxels v${GV.version}, ${iV}${kV.join("")} | ${KV}`
       }
     }
-    const wH = 20,
-      EH = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
-    let YH = 0;
+    const pK = 20,
+      aK = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
+    let BK = 0;
 
-    function OH(kk) {
-      return [...kk].sort(((kk, mk) => kk - mk))
+    function mK(VV) {
+      return [...VV].sort(((VV, GV) => VV - GV))
     }
-    const KH = [];
-    class bH {
+    const DK = [];
+    class CK {
       constructor() {
-        this.remote = (0, Ah.v)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new aH((kk => {
-          this.line(kk)
+        this.remote = (0, zi.s)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new cK((VV => {
+          this.line(VV)
         }), this.remote ? 120 : Number.POSITIVE_INFINITY), this.pending = new Map, this.jobs = new Map, this.edits = [], this.nextEdit = 0, this.reported = 0, this.windowStart = performance.now(), this.frames = 0, this.lastFrameAt = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
-      edit(kk, mk) {
-        var Gk;
-        const Qk = null !== (Gk = this.pending.get(kk)) && void 0 !== Gk ? Gk : [];
-        Qk.push({
-          editAt: mk,
+      edit(VV, GV) {
+        var FV;
+        const kV = null !== (FV = this.pending.get(VV)) && void 0 !== FV ? FV : [];
+        kV.push({
+          editAt: GV,
           meshJobId: 0
-        }), this.pending.set(kk, Qk)
+        }), this.pending.set(VV, kV)
       }
-      frame(kk) {
-        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, kk - this.lastFrameAt)), this.lastFrameAt = kk, this.frames++, kk - this.windowStart >= this.summaryMs && this.summarise(kk)
+      frame(VV) {
+        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, VV - this.lastFrameAt)), this.lastFrameAt = VV, this.frames++, VV - this.windowStart >= this.summaryMs && this.summarise(VV)
       }
-      sent(kk, mk, Gk, Qk, hk, ck, xk) {
-        this.jobs.set(mk, {
-          key: kk,
-          sentAt: xk,
+      sent(VV, GV, FV, kV, iV, lV, fV) {
+        this.jobs.set(GV, {
+          key: VV,
+          sentAt: fV,
           receivedAt: 0,
-          ahead: Gk,
-          inFlight: Qk,
-          capacity: hk,
+          ahead: FV,
+          inFlight: kV,
+          capacity: iV,
           jobMs: 0
-        }), this.staleMeshes.jobSent(kk, mk, xk), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, Gk), this.maxCapacity = Math.max(this.maxCapacity, hk);
-        for (const Jk of null !== (Hk = this.pending.get(kk)) && void 0 !== Hk ? Hk : []) {
-          var Hk;
-          ck.includes(Jk.meshJobId) || (Jk.meshJobId = mk)
+        }), this.staleMeshes.jobSent(VV, GV, fV), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, FV), this.maxCapacity = Math.max(this.maxCapacity, iV);
+        for (const yV of null !== (KV = this.pending.get(VV)) && void 0 !== KV ? KV : []) {
+          var KV;
+          lV.includes(yV.meshJobId) || (yV.meshJobId = GV)
         }
       }
-      received(kk, mk, Gk) {
-        const Qk = this.jobs.get(kk);
-        void 0 !== Qk && (this.roundTrips.push(Gk - Qk.sentAt), Qk.receivedAt = Gk, Qk.jobMs = mk, this.staleMeshes.jobBack(Qk.key, kk, Gk))
+      received(VV, GV, FV) {
+        const kV = this.jobs.get(VV);
+        void 0 !== kV && (this.roundTrips.push(FV - kV.sentAt), kV.receivedAt = FV, kV.jobMs = GV, this.staleMeshes.jobBack(kV.key, VV, FV))
       }
-      failed(kk, mk) {
-        const Gk = this.jobs.get(kk);
-        void 0 !== Gk && this.staleMeshes.jobEnded(Gk.key, kk, "failed", mk), this.jobs.delete(kk)
+      failed(VV, GV) {
+        const FV = this.jobs.get(VV);
+        void 0 !== FV && this.staleMeshes.jobEnded(FV.key, VV, "failed", GV), this.jobs.delete(VV)
       }
-      reassign(kk, mk, Gk, Qk) {
-        this.staleMeshes.jobEnded(kk, mk, "replaced", Qk), this.jobs.delete(mk);
-        for (const ck of null !== (hk = this.pending.get(kk)) && void 0 !== hk ? hk : []) {
-          var hk;
-          ck.meshJobId === mk && (ck.meshJobId = Gk)
+      reassign(VV, GV, FV, kV) {
+        this.staleMeshes.jobEnded(VV, GV, "replaced", kV), this.jobs.delete(GV);
+        for (const lV of null !== (iV = this.pending.get(VV)) && void 0 !== iV ? iV : []) {
+          var iV;
+          lV.meshJobId === GV && (lV.meshJobId = FV)
         }
       }
-      applied(kk, mk, Gk) {
-        this.staleMeshes.jobEnded(kk, mk, "shown", Gk);
-        const Qk = this.jobs.get(mk);
-        this.jobs.delete(mk), void 0 !== Qk && this.show(kk, Qk, Gk, (kk => kk.meshJobId === mk))
+      applied(VV, GV, FV) {
+        this.staleMeshes.jobEnded(VV, GV, "shown", FV);
+        const kV = this.jobs.get(GV);
+        this.jobs.delete(GV), void 0 !== kV && this.show(VV, kV, FV, (VV => VV.meshJobId === GV))
       }
-      emptied(kk, mk, Gk) {
-        if (this.staleMeshes.emptied(kk, Gk), !mk) return;
-        const Qk = {
-          key: kk,
-          sentAt: Gk,
-          receivedAt: Gk,
+      emptied(VV, GV, FV) {
+        if (this.staleMeshes.emptied(VV, FV), !GV) return;
+        const kV = {
+          key: VV,
+          sentAt: FV,
+          receivedAt: FV,
           ahead: 0,
           inFlight: 0,
           capacity: 0,
           jobMs: 0
         };
-        this.show(kk, Qk, Gk, (() => !0))
+        this.show(VV, kV, FV, (() => !0))
       }
-      stale(kk, mk, Gk, Qk, hk) {
-        this.staleMeshes.stale(kk, mk, Gk, Qk, hk)
+      stale(VV, GV, FV, kV, iV) {
+        this.staleMeshes.stale(VV, GV, FV, kV, iV)
       }
-      audited(kk, mk, Gk, Qk) {
-        this.staleMeshes.audited(kk, mk, Gk, Qk)
+      audited(VV, GV, FV, kV) {
+        this.staleMeshes.audited(VV, GV, FV, kV)
       }
-      recordsLost(kk) {
-        this.staleMeshes.recordsLost(), this.line(`${kk} core records lost to a full log`)
+      recordsLost(VV) {
+        this.staleMeshes.recordsLost(), this.line(`${VV} core records lost to a full log`)
       }
-      line(kk) {
+      line(VV) {
         if (this.remote) {
-          if (200 === YH && (YH++, (0, Ah.m)("remesh", "line cap (200) reached: no more remesh lines this page")), YH > 200) return;
-          YH++
-        }(0, Ah.m)("remesh", kk)
+          if (200 === BK && (BK++, (0, zi.l)("remesh", "line cap (200) reached: no more remesh lines this page")), BK > 200) return;
+          BK++
+        }(0, zi.l)("remesh", VV)
       }
-      show(kk, mk, Gk, Qk) {
-        const hk = this.pending.get(kk);
-        if (!hk) return;
-        const ck = hk.filter((hk => !Qk(hk) || (this.record(kk, hk.editAt, mk, Gk), !1)));
-        ck.length > 0 ? this.pending.set(kk, ck) : this.pending.delete(kk)
+      show(VV, GV, FV, kV) {
+        const iV = this.pending.get(VV);
+        if (!iV) return;
+        const lV = iV.filter((iV => !kV(iV) || (this.record(VV, iV.editAt, GV, FV), !1)));
+        lV.length > 0 ? this.pending.set(VV, lV) : this.pending.delete(VV)
       }
-      Ej(kk) {
-        this.reported += kk, this === tH && this.reported >= wH && null !== BH && (BH(), BH = null)
+      report(VV) {
+        this.reported += VV, this === UK && this.reported >= pK && null !== JK && (JK(), JK = null)
       }
-      record(kk, mk, Gk, Qk) {
-        const hk = {
-          totalMs: Qk - mk,
-          slotMs: Gk.sentAt - mk,
-          workerMs: Gk.receivedAt - Gk.sentAt,
-          applyMs: Qk - Gk.receivedAt,
-          ahead: Gk.ahead,
-          inFlight: Gk.inFlight,
-          capacity: Gk.capacity,
-          jobMs: Gk.jobMs
+      record(VV, GV, FV, kV) {
+        const iV = {
+          totalMs: kV - GV,
+          slotMs: FV.sentAt - GV,
+          workerMs: FV.receivedAt - FV.sentAt,
+          applyMs: kV - FV.receivedAt,
+          ahead: FV.ahead,
+          inFlight: FV.inFlight,
+          capacity: FV.capacity,
+          jobMs: FV.jobMs
         };
-        if (this.edits[this.nextEdit] = hk, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(hk.totalMs), this.Ej(1), hk.totalMs < this.outlierMs || ++this.outliers > 5) return;
-        const ck = kk => Math.round(kk);
-        this.line(`slow edit (${kk}) shown in ${ck(hk.totalMs)} ms: slot ${ck(hk.slotMs)}, worker ${ck(hk.workerMs)} (${hk.ahead} ahead, ${hk.inFlight}/${hk.capacity} in flight; job ${ck(hk.jobMs)}), apply ${ck(hk.applyMs)}`)
+        if (this.edits[this.nextEdit] = iV, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(iV.totalMs), this.report(1), iV.totalMs < this.outlierMs || ++this.outliers > 5) return;
+        const lV = VV => Math.round(VV);
+        this.line(`slow edit (${VV}) shown in ${lV(iV.totalMs)} ms: slot ${lV(iV.slotMs)}, worker ${lV(iV.workerMs)} (${iV.ahead} ahead, ${iV.inFlight}/${iV.capacity} in flight; job ${lV(iV.jobMs)}), apply ${lV(iV.applyMs)}`)
       }
-      summarise(kk) {
-        const mk = (kk - this.windowStart) / 1e3;
-        for (const [Gk, Qk] of this.pending) {
-          const mk = Qk.filter((mk => kk - mk.editAt <= 1e4));
-          this.gaveUp += Qk.length - mk.length, this.Ej(Qk.length - mk.length), mk.length > 0 ? this.pending.set(Gk, mk) : this.pending.delete(Gk)
+      summarise(VV) {
+        const GV = (VV - this.windowStart) / 1e3;
+        for (const [FV, kV] of this.pending) {
+          const GV = kV.filter((GV => VV - GV.editAt <= 1e4));
+          this.gaveUp += kV.length - GV.length, this.report(kV.length - GV.length), GV.length > 0 ? this.pending.set(FV, GV) : this.pending.delete(FV)
         }
-        for (const [Gk, Qk] of this.jobs) kk - Qk.sentAt > (Qk.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(Gk);
+        for (const [FV, kV] of this.jobs) VV - kV.sentAt > (kV.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(FV);
         if (this.jobsSent > 0 || this.roundTrips.length > 0 || this.windowEdits.length > 0 || this.gaveUp > 0 || this.staleMeshes.anyStale()) {
-          const Gk = OH(this.roundTrips),
-            Qk = OH(this.windowEdits),
-            hk = Math.max(0, this.outliers - 5);
-          this.line(`${Math.round(this.frames/mk)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,vH.d)(Gk,.5))} max ${Math.round((0,vH.d)(Gk,1))} ms | ${Qk.length} edits shown, p50 ${Math.round((0,vH.d)(Qk,.5))} max ${Math.round((0,vH.d)(Qk,1))} ms${hk>0?`, ${hk} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(kk)}`)
+          const FV = mK(this.roundTrips),
+            kV = mK(this.windowEdits),
+            iV = Math.max(0, this.outliers - 5);
+          this.line(`${Math.round(this.frames/GV)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,tK.d)(FV,.5))} max ${Math.round((0,tK.d)(FV,1))} ms | ${kV.length} edits shown, p50 ${Math.round((0,tK.d)(kV,.5))} max ${Math.round((0,tK.d)(kV,1))} ms${iV>0?`, ${iV} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(VV)}`)
         }
-        this.windowStart = kk, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
+        this.windowStart = VV, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
       stats() {
-        const kk = EH.map((kk => {
-          const mk = OH(this.edits.map((mk => mk[kk])));
-          return `${kk}: p50 ${Math.round((0,vH.d)(mk,.5))} p90 ${Math.round((0,vH.d)(mk,.9))} max ${Math.round((0,vH.d)(mk,1))}`
+        const VV = aK.map((VV => {
+          const GV = mK(this.edits.map((GV => GV[VV])));
+          return `${VV}: p50 ${Math.round((0,tK.d)(GV,.5))} p90 ${Math.round((0,tK.d)(GV,.9))} max ${Math.round((0,tK.d)(GV,1))}`
         }));
-        return [`${this.edits.length} edits`, ...kk].join("\n")
+        return [`${this.edits.length} edits`, ...VV].join("\n")
       }
       dump() {
-        const kk = this.edits.map((kk => EH.map((mk => Math.round(10 * kk[mk]) / 10)).join(",")));
-        return [this.stats(), EH.join(","), ...kk].join("\n")
+        const VV = this.edits.map((VV => aK.map((GV => Math.round(10 * VV[GV]) / 10)).join(",")));
+        return [this.stats(), aK.join(","), ...VV].join("\n")
       }
     }
-    let tH = null,
-      BH = null,
-      NH = !1;
+    let UK = null,
+      JK = null,
+      EK = !1;
 
-    function WH() {
-      return new Promise((kk => {
-        null !== tH && tH.reported >= wH ? kk() : BH = kk
+    function uK() {
+      return new Promise((VV => {
+        null !== UK && UK.reported >= pK ? VV() : JK = VV
       }))
     }
-    const VH = HQ.nb + 1,
-      zH = 4096 * VH;
-    class AH {
-      constructor(kk, mk) {
-        this.log = kk, this.take = mk, this.held = [], this.unshown = new Map, this.latest = new Map
+    const rK = lk.lb + 1,
+      ZK = 4096 * rK;
+    class WK {
+      constructor(VV, GV) {
+        this.log = VV, this.take = GV, this.held = [], this.unshown = new Map, this.latest = new Map
       }
-      afterFrame(kk, mk) {
-        const Gk = this.take();
-        for (let hk = HQ.lb; hk + HQ.nb <= Gk.length; hk += HQ.nb) this.hold(Gk, hk, kk);
-        if (Gk.length >= HQ.lb && Gk[0] > 0) {
-          const mk = new Array(HQ.nb).fill(0);
-          mk[0] = -1, mk[4] = Gk[0], this.hold(mk, 0, kk)
+      afterFrame(VV, GV) {
+        const FV = this.take();
+        for (let iV = lk.jb; iV + lk.lb <= FV.length; iV += lk.lb) this.hold(FV, iV, VV);
+        if (FV.length >= lk.jb && FV[0] > 0) {
+          const GV = new Array(lk.lb).fill(0);
+          GV[0] = -1, GV[4] = FV[0], this.hold(GV, 0, VV)
         }
-        const Qk = this.held;
-        if (mk || !(Qk.length < zH)) {
-          for (let mk = 0; mk < Qk.length; mk += VH) this.feed(mk, kk);
-          Qk.length = 0, mk && this.log.frame(kk)
+        const kV = this.held;
+        if (GV || !(kV.length < ZK)) {
+          for (let GV = 0; GV < kV.length; GV += rK) this.feed(GV, VV);
+          kV.length = 0, GV && this.log.frame(VV)
         }
       }
-      hold(kk, mk, Gk) {
-        for (let Qk = mk; Qk < mk + HQ.nb; Qk++) this.held.push(kk[Qk]);
-        this.held.push(Gk)
+      hold(VV, GV, FV) {
+        for (let kV = GV; kV < GV + lk.lb; kV++) this.held.push(VV[kV]);
+        this.held.push(FV)
       }
-      feed(kk, mk) {
-        var Gk;
-        const Qk = this.held,
-          hk = (ck = Qk[kk + 1], xk = Qk[kk + 2], Hk = Qk[kk + 3], `${ck},${xk},${Hk}`);
-        var ck, xk, Hk;
-        const Jk = Qk[kk + 4],
-          dk = Qk[kk + HQ.nb],
-          [Zk, jk, Mk] = [Qk[kk + 5], Qk[kk + 5 + 1], Qk[kk + 5 + 2]];
-        switch (Qk[kk]) {
-          case HQ.Qb.Edit:
-            this.log.edit(hk, dk);
+      feed(VV, GV) {
+        var FV;
+        const kV = this.held,
+          iV = (lV = kV[VV + 1], fV = kV[VV + 2], KV = kV[VV + 3], `${lV},${fV},${KV}`);
+        var lV, fV, KV;
+        const yV = kV[VV + 4],
+          IV = kV[VV + lk.lb],
+          [dV, XV, MV] = [kV[VV + 5], kV[VV + 5 + 1], kV[VV + 5 + 2]];
+        switch (kV[VV]) {
+          case lk.Qb.Edit:
+            this.log.edit(iV, IV);
             break;
-          case HQ.Qb.Sent:
-            this.latest.set(hk, Jk), this.log.sent(hk, Jk, Zk, jk, Mk, null !== (Gk = this.unshown.get(hk)) && void 0 !== Gk ? Gk : KH, dk);
+          case lk.Qb.Sent:
+            this.latest.set(iV, yV), this.log.sent(iV, yV, dV, XV, MV, null !== (FV = this.unshown.get(iV)) && void 0 !== FV ? FV : DK, IV);
             break;
-          case HQ.Qb.Done: {
-            this.log.received(Jk, Zk / 1e3, dk);
-            const kk = this.unshown.get(hk);
-            void 0 === kk ? this.unshown.set(hk, [Jk]) : kk.push(Jk);
+          case lk.Qb.Done: {
+            this.log.received(yV, dV / 1e3, IV);
+            const VV = this.unshown.get(iV);
+            void 0 === VV ? this.unshown.set(iV, [yV]) : VV.push(yV);
             break
           }
-          case HQ.Qb.Failed: {
-            const kk = this.latest.get(hk);
-            void 0 !== kk && kk !== Jk ? this.log.reassign(hk, Jk, kk, dk) : this.log.failed(Jk, dk), this.ended(hk, Jk);
+          case lk.Qb.Failed: {
+            const VV = this.latest.get(iV);
+            void 0 !== VV && VV !== yV ? this.log.reassign(iV, yV, VV, IV) : this.log.failed(yV, IV), this.ended(iV, yV);
             break
           }
-          case HQ.Qb.Shown:
-            this.log.applied(hk, Jk, mk), this.ended(hk, Jk);
+          case lk.Qb.Shown:
+            this.log.applied(iV, yV, GV), this.ended(iV, yV);
             break;
-          case HQ.Qb.Replaced:
-            this.log.reassign(hk, Jk, Zk, dk), this.ended(hk, Jk);
+          case lk.Qb.Replaced:
+            this.log.reassign(iV, yV, dV, IV), this.ended(iV, yV);
             break;
-          case HQ.Qb.Emptied: {
-            const kk = 1 === Zk;
-            this.log.emptied(hk, kk, mk);
+          case lk.Qb.Emptied: {
+            const VV = 1 === dV;
+            this.log.emptied(iV, VV, GV);
             break
           }
           case -1:
-            this.log.recordsLost(Jk);
+            this.log.recordsLost(yV);
             break;
-          case HQ.Qb.Stale:
-            this.log.stale(hk, Zk, jk, Mk, dk);
+          case lk.Qb.Stale:
+            this.log.stale(iV, dV, XV, MV, IV);
             break;
-          case HQ.Qb.Audit:
-            this.log.audited(Zk, jk, Mk, dk);
+          case lk.Qb.Audit:
+            this.log.audited(dV, XV, MV, IV);
             break;
           default:
-            console.warn(`[debug:remesh] unknown core record kind ${Qk[kk]}`)
+            console.warn(`[debug:remesh] unknown core record kind ${kV[VV]}`)
         }
       }
-      ended(kk, mk) {
-        this.latest.get(kk) === mk && this.latest.delete(kk);
-        const Gk = this.unshown.get(kk);
-        if (void 0 === Gk) return;
-        const Qk = Gk.indexOf(mk);
-        Qk >= 0 && Gk.splice(Qk, 1), 0 === Gk.length && this.unshown.delete(kk)
+      ended(VV, GV) {
+        this.latest.get(VV) === GV && this.latest.delete(VV);
+        const FV = this.unshown.get(VV);
+        if (void 0 === FV) return;
+        const kV = FV.indexOf(GV);
+        kV >= 0 && FV.splice(kV, 1), 0 === FV.length && this.unshown.delete(VV)
       }
     }
-    let yH = null;
+    let vK = null;
 
-    function FH(kk) {
-      yH = new AH(function() {
-        const kk = new bH;
-        return tH = kk, (0, Ah.v)() || ((0, Ah.j)("remesh", (() => kk.dump())), (0, Ah.e)("remeshStats", (() => {
-          console.log(kk.stats())
-        })), NH || (NH = !0, (0, TH.c)((mk => {
-          kk.line(mk)
-        }), WH))), kk
-      }(), kk)
+    function SK(VV) {
+      vK = new WK(function() {
+        const VV = new CK;
+        return UK = VV, (0, zi.s)() || ((0, zi.h)("remesh", (() => VV.dump())), (0, zi.b)("remeshStats", (() => {
+          console.log(VV.stats())
+        })), EK || (EK = !0, (0, OK.e)((GV => {
+          VV.line(GV)
+        }), uK))), VV
+      }(), VV)
     }
-    var fH = Gk(6243);
-    const rH = new Set(["bingo", "buildAFactory2", "classic", "greenville", "testGym"]),
-      sH = new Set(["creativeFlat", "skyGrid"]);
-    var kJ = Gk(5909);
-    const mJ = "its script failed",
-      GJ = "the block and item tables did not load",
-      QJ = new Uint8Array(0);
-    class hJ {
-      constructor(kk) {
-        this.options = kk, this.worker = null, this.watch = null, this.createWorker = null, this.loading = !1, this.wanted = !1, this.held = [], this.startsWithoutResult = 0, this.generated = !1, this.coreWaits = !1, this.lastLoss = "", this.seed = null, this.gone = !1, this.pool = [], null !== kk.module ? kk.write(0, xQ.ie.WorldgenStarted, 0, 0, QJ) : this.giveUp()
+    var PK = FV(5897);
+    class HK {
+      constructor(VV, GV) {
+        this.takeRows = VV, this.askedAtMs = GV, this.asks = 0
       }
-      take(kk, mk) {
-        if (!(this.gone || null === this.worker && null === this.held))
-          if (kk === xQ.le.WorldgenSeed) {
-            const kk = 0 === mk.byteLength ? null : this.options.decodeSettings(mk);
-            null === kk ? this.release() : function(kk, mk) {
-              if ((null === kk || void 0 === kk ? void 0 : kk.byteLength) !== mk.byteLength) return !1;
-              for (let Gk = 0; Gk < kk.byteLength; Gk++)
-                if (kk[Gk] !== mk[Gk]) return !1;
+      frame(VV) {
+        if (VV - this.askedAtMs < 1e3) return !1;
+        this.askedAtMs = VV, this.asks++;
+        const GV = nK(this.takeRows);
+        return GV.length > 0 && (0, RV.V)({
+          rows: GV,
+          atView: !1
+        }), GV.length > 0 || 15 === this.asks
+      }
+    }
+
+    function nK(VV) {
+      return VV().map((VV => {
+        const [GV, FV] = VV.split(" ");
+        return {
+          value: "held_n" === GV || "held_none" === GV ? `${GV}:${(0,PK.n)()}` : GV,
+          amount: Number(FV)
+        }
+      }))
+    }
+    var xK = FV(6262);
+    const sK = new Set(["bingo", "buildAFactory2", "classic", "greenville", "testGym"]),
+      NK = new Set(["creativeFlat", "skyGrid"]);
+    var zK = FV(5900);
+    const bK = "its script failed",
+      hK = "the block and item tables did not load",
+      QK = new Uint8Array(0);
+    class Vy {
+      constructor(VV) {
+        this.options = VV, this.worker = null, this.watch = null, this.createWorker = null, this.loading = !1, this.wanted = !1, this.held = [], this.startsWithoutResult = 0, this.generated = !1, this.coreWaits = !1, this.lastLoss = "", this.seed = null, this.gone = !1, this.pool = [], null === VV.module || VV.traps.count > 3 ? this.giveUp() : VV.write(0, ik.ce.WorldgenStarted, 0, 0, QK)
+      }
+      take(VV, GV) {
+        if (!this.gone && !this.coreWaits)
+          if (VV === ik.de.WorldgenSeed) {
+            const VV = 0 === GV.byteLength ? null : this.options.decodeSettings(GV);
+            null === VV ? this.release() : function(VV, GV) {
+              if ((null === VV || void 0 === VV ? void 0 : VV.byteLength) !== GV.byteLength) return !1;
+              for (let FV = 0; FV < VV.byteLength; FV++)
+                if (VV[FV] !== GV[FV]) return !1;
               return !0
-            }(this.seed, mk) || (this.seed = mk.slice(), this.startsWithoutResult = null === this.worker ? 0 : 1), this.dropHeld(), this.post({
+            }(this.seed, GV) || (this.seed = GV.slice(), this.startsWithoutResult = null === this.worker ? 0 : 1), this.dropHeld(), this.post({
               type: "seed",
-              settings: kk
-            }, []), null !== kk ? this.want() : this.loading || this.options.onMapWithoutWorldgen()
-          } else if (kk === xQ.le.Generate) {
-          var Gk;
-          const kk = new DataView(mk.buffer, mk.byteOffset, xQ.ee),
-            Qk = null !== (Gk = this.pool.pop()) && void 0 !== Gk ? Gk : new ArrayBuffer(8192);
+              settings: VV
+            }, []), null !== VV ? this.want() : this.loading || this.options.onMapWithoutWorldgen()
+          } else if (VV === ik.de.Generate) {
+          var FV;
+          const VV = new DataView(GV.buffer, GV.byteOffset, ik.Yd),
+            kV = null !== (FV = this.pool.pop()) && void 0 !== FV ? FV : new ArrayBuffer(8192);
           this.post({
             type: "generate",
-            ticket: kk.getUint32(0, !0),
-            x: kk.getInt32(4, !0),
-            y: kk.getInt32(8, !0),
-            z: kk.getInt32(12, !0),
-            bytes: Qk
-          }, [Qk])
+            ticket: VV.getUint32(0, !0),
+            x: VV.getInt32(4, !0),
+            y: VV.getInt32(8, !0),
+            z: VV.getInt32(12, !0),
+            bytes: kV
+          }, [kV])
         }
       }
       prestart() {
         this.gone || this.want()
       }
       stopWorker() {
-        this.gone || (this.release(), this.generated = !1, this.dropHeld(), this.pool.length = 0, this.coreWaits && (this.coreWaits = !1, this.options.write(0, xQ.ie.WorldgenStarted, 0, 0, QJ)))
+        this.gone || (this.release(), this.generated = !1, this.dropHeld(), this.pool.length = 0, this.coreWaits && (this.coreWaits = !1, this.options.write(0, ik.ce.WorldgenStarted, 0, 0, QK)))
       }
       stop() {
-        var kk;
-        this.gone = !0, this.dropHeld(), this.endWatch(), null === (kk = this.worker) || void 0 === kk || kk.terminate(), this.worker = null
+        var VV;
+        this.gone = !0, this.dropHeld(), this.endWatch(), null === (VV = this.worker) || void 0 === VV || VV.terminate(), this.worker = null
       }
-      post(kk, mk) {
-        var Gk;
+      post(VV, GV) {
+        var FV;
         null !== this.held ? this.held.push({
-          message: kk,
-          transfer: mk
-        }) : null === (Gk = this.worker) || void 0 === Gk || Gk.postMessage(kk, mk)
+          message: VV,
+          transfer: GV
+        }) : null === (FV = this.worker) || void 0 === FV || FV.postMessage(VV, GV)
       }
       want() {
         this.wanted = !0, null === this.worker && (null === this.createWorker ? this.load() : this.start())
@@ -5494,281 +5616,291 @@ export const modules = {
         this.wanted = !1, null !== this.worker && (this.endWorker(), this.startsWithoutResult = 0, this.held ??= [])
       }
       endWorker() {
-        var kk, mk, Gk;
-        this.endWatch(), null === (kk = this.worker) || void 0 === kk || kk.terminate(), this.worker = null, null === (mk = (Gk = this.options).onMemoryGone) || void 0 === mk || mk.call(Gk)
+        var VV, GV, FV;
+        this.endWatch(), null === (VV = this.worker) || void 0 === VV || VV.terminate(), this.worker = null, null === (GV = (FV = this.options).onMemoryGone) || void 0 === GV || GV.call(FV)
       }
       load() {
-        this.loading || (this.loading = !0, this.options.loadWorker().then((kk => {
-          this.createWorker = kk, this.wanted && this.start()
-        }), (kk => {
-          this.gone || (this.giveUp(), this.options.onLoadFailed(kk))
+        this.loading || (this.loading = !0, this.options.loadWorker().then((VV => {
+          this.createWorker = VV, this.wanted && this.start()
+        }), (VV => {
+          this.gone || (this.giveUp(), this.options.onLoadFailed(VV))
         })))
       }
       start() {
         const {
-          module: kk
-        } = this.options, mk = this.createWorker;
-        if (this.gone || null === kk || null === mk) return;
+          module: VV
+        } = this.options, GV = this.createWorker;
+        if (this.gone || null === VV || null === GV) return;
         if (this.startsWithoutResult >= 3) return this.giveUp(), void this.options.onGaveUp(this.lastLoss);
-        let Gk;
+        let FV;
         this.startsWithoutResult++;
         try {
-          Gk = mk()
-        } catch (hk) {
-          return console.warn("[bloxd-wasm-client] the world-gen worker did not start", hk), this.lastLoss = `it did not start (${String(hk)})`, void this.start()
+          FV = GV()
+        } catch (iV) {
+          return console.warn("[bloxd-wasm-client] the world-gen worker did not start", iV), this.lastLoss = `it did not start (${String(iV)})`, void this.start()
         }
-        this.worker = Gk, Gk.onmessage = kk => {
+        this.worker = FV, FV.onmessage = VV => {
           let {
-            data: mk
-          } = kk;
-          this.worker === Gk && this.onReply(Gk, mk)
-        }, Gk.onerror = kk => {
-          kk.preventDefault(), this.worker === Gk && this.lose(kk.message || mJ)
+            data: GV
+          } = VV;
+          this.worker === FV && this.onReply(FV, GV)
+        }, FV.onerror = VV => {
+          VV.preventDefault(), this.worker === FV && this.lose(VV.message || bK)
         };
         try {
-          Gk.postMessage({
+          FV.postMessage({
             type: "start",
-            module: kk,
-            Nj: Qk.f.Nj
+            module: VV,
+            UX: kV.h.UX
           })
-        } catch (hk) {
-          return console.warn("[bloxd-wasm-client] the world-gen worker could not be sent the module", hk), this.lastLoss = `it could not be sent the module (${String(hk)})`, Gk.terminate(), this.worker = null, void this.start()
+        } catch (iV) {
+          return console.warn("[bloxd-wasm-client] the world-gen worker could not be sent the module", iV), this.lastLoss = `it could not be sent the module (${String(iV)})`, FV.terminate(), this.worker = null, void this.start()
         }
-        this.watch = new hx.h(hx.g, (kk => {
-          this.lose((0, hx.l)(kk), (() => {
-            this.options.onStartTimeout(kk)
+        this.watch = new yf.l(yf.i, (VV => {
+          this.lose((0, yf.m)(VV), (() => {
+            this.options.onStartTimeout(VV)
           }))
         }), void 0, this.options.visibility)
       }
-      onReply(kk, mk) {
-        switch (mk.type) {
+      onReply(VV, GV) {
+        switch (GV.type) {
           case "started": {
             this.endWatch();
-            const mk = this.held;
-            if (null === mk) {
-              this.coreWaits = !1, this.options.write(0, xQ.ie.WorldgenStarted, 0, 0, QJ);
+            const GV = this.held;
+            if (null === GV) {
+              this.coreWaits = !1, this.options.write(0, ik.ce.WorldgenStarted, 0, 0, QK);
               break
             }
             this.held = null;
             for (const {
-                message: Gk,
-                transfer: Qk
+                message: FV,
+                transfer: kV
               }
-              of mk) kk.postMessage(Gk, Qk);
+              of GV) VV.postMessage(FV, kV);
             break
           }
           case "lost":
-            this.lose(mk.reason);
+            GV.trap ? this.trapped(GV.trap) : this.lose(GV.reason);
             break;
           case "memory":
-            var Gk, Qk;
-            null === (Gk = (Qk = this.options).onMemoryStats) || void 0 === Gk || Gk.call(Qk, mk.stats);
+            var FV, kV;
+            null === (FV = (kV = this.options).onMemoryStats) || void 0 === FV || FV.call(kV, GV.stats);
             break;
           case "result":
-            this.generated = !0, mk.status !== xQ.Nb.Trapped && (this.startsWithoutResult = 0), this.options.write(mk.ticket, xQ.ie.WorldgenResult, mk.status, mk.workerUs, new Uint8Array(mk.bytes, 0, mk.len)), this.recycle(mk.bytes), mk.spare && this.recycle(mk.spare)
+            if (this.generated = !0, GV.status === ik.Nb.Trapped) {
+              this.recycle(GV.bytes), this.trapped(GV.trap);
+              break
+            }
+            this.startsWithoutResult = 0, this.options.write(GV.ticket, ik.ce.WorldgenResult, GV.status, GV.workerUs, new Uint8Array(GV.bytes, 0, GV.len)), this.recycle(GV.bytes), GV.spare && this.recycle(GV.spare)
         }
       }
-      lose(kk, mk) {
-        console.warn(`[bloxd-wasm-client] the world-gen worker was lost: ${kk}`), this.lastLoss = kk, this.endWorker(), this.gone || (mk ? mk() : this.options.onWorkerLost(kk, this.generated), this.dropHeld(), this.held = null, this.options.write(0, xQ.ie.WorldgenLost, xQ.me.Lost, 0, QJ), this.coreWaits = !0, this.start())
+      trapped(VV) {
+        const GV = ++this.options.traps.count;
+        this.startsWithoutResult = 0, GV <= 3 ? this.lose("its wasm instance trapped", (() => {
+          this.options.onWorkerTrapped(VV, GV, !0)
+        })) : (console.warn(`[bloxd-wasm-client] the world-gen worker trapped ${GV} times: chunks come whole`), this.endWorker(), this.giveUp(), this.options.onWorkerTrapped(VV, GV, !1))
+      }
+      lose(VV, GV) {
+        console.warn(`[bloxd-wasm-client] the world-gen worker was lost: ${VV}`), this.lastLoss = VV, this.endWorker(), this.gone || (GV ? GV() : this.options.onWorkerLost(VV, this.generated), this.dropHeld(), this.held = null, this.coreWaits = !0, this.options.write(0, ik.ce.WorldgenLost, ik.he.Lost, 0, QK), this.start())
       }
       giveUp() {
-        this.gone = !0, this.dropHeld(), this.options.write(0, xQ.ie.WorldgenLost, xQ.me.Gone, 0, QJ)
+        this.gone = !0, this.dropHeld(), this.options.write(0, ik.ce.WorldgenLost, ik.he.Gone, 0, QK)
       }
       endWatch() {
-        var kk;
-        null === (kk = this.watch) || void 0 === kk || kk.cancel(), this.watch = null
+        var VV;
+        null === (VV = this.watch) || void 0 === VV || VV.cancel(), this.watch = null
       }
       dropHeld() {
         if (null !== this.held) {
           for (const {
-              message: kk
+              message: VV
             }
-            of this.held) "generate" === kk.type && this.recycle(kk.bytes);
+            of this.held) "generate" === VV.type && this.recycle(VV.bytes);
           this.held.length = 0
         }
       }
-      recycle(kk) {
-        this.pool.length < 16 && kk.byteLength > 0 && kk.byteLength <= 16384 && this.pool.push(kk)
+      recycle(VV) {
+        this.pool.length < 16 && VV.byteLength > 0 && VV.byteLength <= 16384 && this.pool.push(VV)
       }
     }
 
-    function cJ(kk) {
-      return "string" !== typeof kk || 2 !== kk.length && ":" !== kk[2] ? null : kk[0] + kk[1]
+    function Gy(VV) {
+      return "string" !== typeof VV || 2 !== VV.length && ":" !== VV[2] ? null : VV[0] + VV[1]
     }
-    const xJ = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
+    const Fy = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
 
-    function HJ(kk) {
-      if (function(kk) {
-          for (let mk = 0; mk < xJ.length; mk++)
-            if (kk === xJ[mk]) return !0;
+    function ky(VV) {
+      if (function(VV) {
+          for (let GV = 0; GV < Fy.length; GV++)
+            if (VV === Fy[GV]) return !0;
           return !1
-        }(kk)) return !1;
-      const mk = cJ(kk);
-      return "op" === mk || "ep" === mk || "wi" === mk || "pp" === mk || "fp:call" === kk || "fp:t" === kk
+        }(VV)) return !1;
+      const GV = Gy(VV);
+      return "op" === GV || "ep" === GV || "wi" === GV || "pp" === GV || "fp:call" === VV || "fp:t" === VV
     }
 
-    function JJ(kk) {
-      if ("string" !== typeof kk) return !1;
-      return "o" === kk[0] && "p" === kk[1] && (2 === kk.length || ":" === kk[2]) || "fp:call" === kk || "2" === kk || "t" === kk || "a" === kk
+    function iy(VV) {
+      if ("string" !== typeof VV) return !1;
+      return "o" === VV[0] && "p" === VV[1] && (2 === VV.length || ":" === VV[2]) || "fp:call" === VV || "2" === VV || "t" === VV || "a" === VV
     }
 
-    function dJ(kk) {
-      let mk = kk.length - 1;
-      for (let Gk = 0; Gk < 2; Gk++) {
-        const Gk = mk;
-        for (; mk >= 0 && kk[mk] >= "0" && kk[mk] <= "9";) mk--;
-        if (mk < 0 || mk === Gk || ":" !== kk[mk]) return -1;
-        mk--
+    function ly(VV) {
+      let GV = VV.length - 1;
+      for (let FV = 0; FV < 2; FV++) {
+        const FV = GV;
+        for (; GV >= 0 && VV[GV] >= "0" && VV[GV] <= "9";) GV--;
+        if (GV < 0 || GV === FV || ":" !== VV[GV]) return -1;
+        GV--
       }
-      return mk + 1
+      return GV + 1
     }
 
-    function ZJ(kk) {
-      return "unknown" === kk || dJ(kk) >= 0
+    function fy(VV) {
+      return "unknown" === VV || ly(VV) >= 0
     }
 
-    function jJ(kk, mk) {
-      return kk[mk] >= "\ud800" && kk[mk] <= "\udbff" && mk + 1 < kk.length && kk[mk + 1] >= "\udc00" && kk[mk + 1] <= "\udfff" ? 2 : 1
+    function Ky(VV, GV) {
+      return VV[GV] >= "\ud800" && VV[GV] <= "\udbff" && GV + 1 < VV.length && VV[GV + 1] >= "\udc00" && VV[GV + 1] <= "\udfff" ? 2 : 1
     }
 
-    function MJ(kk, mk, Gk) {
-      return 2 === Gk ? 4 : kk[mk] <= "\x7f" ? 1 : kk[mk] <= "\u07ff" ? 2 : 3
+    function yy(VV, GV, FV) {
+      return 2 === FV ? 4 : VV[GV] <= "\x7f" ? 1 : VV[GV] <= "\u07ff" ? 2 : 3
     }
 
-    function nJ(kk, mk, Gk) {
-      let Qk = 0;
-      for (; Qk < mk;) {
-        const mk = jJ(kk, Qk),
-          hk = MJ(kk, Qk, mk);
-        if (hk > Gk) break;
-        Gk -= hk, Qk += mk
+    function Iy(VV, GV, FV) {
+      let kV = 0;
+      for (; kV < GV;) {
+        const GV = Ky(VV, kV),
+          iV = yy(VV, kV, GV);
+        if (iV > FV) break;
+        FV -= iV, kV += GV
       }
-      return Qk
+      return kV
     }
 
-    function eJ(kk, mk) {
-      let Gk = mk + 8;
-      if (mk < kk.length && "-" === kk[mk]) Gk = mk + 1;
+    function dy(VV, GV) {
+      let FV = GV + 8;
+      if (GV < VV.length && "-" === VV[GV]) FV = GV + 1;
       else
-        for (let Qk = mk; Qk < Gk; Qk++)
-          if (Qk >= kk.length || !(kk[Qk] >= "0" && kk[Qk] <= "9" || kk[Qk] >= "a" && kk[Qk] <= "f")) return -1;
-      return Gk < kk.length && " " === kk[Gk] ? Gk + 1 : -1
+        for (let kV = GV; kV < FV; kV++)
+          if (kV >= VV.length || !(VV[kV] >= "0" && VV[kV] <= "9" || VV[kV] >= "a" && VV[kV] <= "f")) return -1;
+      return FV < VV.length && " " === VV[FV] ? FV + 1 : -1
     }
 
-    function XJ(kk, mk) {
-      const Gk = eJ(kk, mk),
-        Qk = Gk < 0 ? -1 : eJ(kk, Gk);
-      return Qk < 0 ? null : {
-        script: Gk,
-        where: Qk
+    function Xy(VV, GV) {
+      const FV = dy(VV, GV),
+        kV = FV < 0 ? -1 : dy(VV, FV);
+      return kV < 0 ? null : {
+        script: FV,
+        where: kV
       }
     }
 
-    function UJ(kk) {
-      let mk = "so:";
-      const Gk = nJ(kk, kk.length, 62 - mk.length);
-      for (let Qk = 0; Qk < Gk; Qk++) mk += kk[Qk];
-      return mk
+    function My(VV) {
+      let GV = "so:";
+      const FV = Iy(VV, VV.length, 62 - GV.length);
+      for (let kV = 0; kV < FV; kV++) GV += VV[kV];
+      return GV
     }
-    const gJ = "BABYLON ",
-      lJ = "DECODE ",
-      pJ = "BABYLON@ ",
-      qJ = "BABYLON~ ",
-      CJ = "BABYLON~@ ",
-      oJ = "BABYLON+ ";
-    const RJ = ["1", "2+", "10+", "100+", "1000+"];
+    const Ly = "BABYLON ",
+      jy = "DECODE ",
+      Ry = "BABYLON@ ",
+      ey = "BABYLON~ ",
+      gy = "BABYLON~@ ",
+      Yy = "BABYLON+ ";
+    const wy = ["1", "2+", "10+", "100+", "1000+"];
 
-    function PJ(kk, mk) {
-      return UJ(oJ + kk + " " + function(kk) {
-        return RJ[kk >= 1e3 ? 4 : kk >= 100 ? 3 : kk >= 10 ? 2 : kk >= 2 ? 1 : 0]
-      }(mk))
+    function oy(VV, GV) {
+      return My(Yy + VV + " " + function(VV) {
+        return wy[VV >= 1e3 ? 4 : VV >= 100 ? 3 : VV >= 10 ? 2 : VV >= 2 ? 1 : 0]
+      }(GV))
     }
-    var LJ = Gk(54),
-      iJ = Gk(3389),
-      IJ = Gk(44048),
-      TJ = Gk(44306),
-      vJ = Gk(41770);
+    var Oy = FV(55),
+      ty = FV(3390),
+      qy = FV(44019),
+      Ay = FV(44286),
+      Ty = FV(41802);
 
-    function SJ(kk, mk) {
-      for (let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; Gk + mk.length <= kk.length; Gk++) {
-        let Qk = 0;
-        for (; Qk < mk.length && kk[Gk + Qk] === mk[Qk];) Qk++;
-        if (Qk === mk.length) return Gk
+    function cy(VV, GV) {
+      for (let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; FV + GV.length <= VV.length; FV++) {
+        let kV = 0;
+        for (; kV < GV.length && VV[FV + kV] === GV[kV];) kV++;
+        if (kV === GV.length) return FV
       }
       return -1
     }
-    const uJ = ["chrome-extension", "extension"],
-      DJ = ["http", "https", "ws", "wss", "ftp"],
-      aJ = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
-      wJ = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
+    const py = ["chrome-extension", "extension"],
+      ay = ["http", "https", "ws", "wss", "ftp"],
+      By = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
+      my = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
 
-    function EJ(kk) {
-      const mk = SJ("ABCDEFGHIJKLMNOPQRSTUVWXYZ", kk);
-      return -1 === mk ? kk : "abcdefghijklmnopqrstuvwxyz" [mk]
+    function Dy(VV) {
+      const GV = cy("ABCDEFGHIJKLMNOPQRSTUVWXYZ", VV);
+      return -1 === GV ? VV : "abcdefghijklmnopqrstuvwxyz" [GV]
     }
 
-    function YJ(kk, mk, Gk, Qk) {
-      for (let hk = 0; hk < Qk.length; hk++)
-        if (Gk - mk === Qk[hk].length && SJ(kk, Qk[hk], mk) === mk) return !0;
+    function Cy(VV, GV, FV, kV) {
+      for (let iV = 0; iV < kV.length; iV++)
+        if (FV - GV === kV[iV].length && cy(VV, kV[iV], GV) === GV) return !0;
       return !1
     }
 
-    function OJ(kk, mk) {
-      const Gk = SJ(kk, "://");
-      if (-1 === Gk) return kk;
-      let Qk = "";
-      for (let Jk = 0; Jk < Gk; Jk++) Qk += EJ(kk[Jk]);
-      const hk = Qk + "://";
-      let ck = "";
-      for (let Jk = Gk + 3; Jk < kk.length && (":" !== kk[Jk] || "[" === ck[0]); Jk++) ck += EJ(kk[Jk]);
-      if ("" === ck) return hk;
-      if (function(kk, mk) {
-          for (let Gk = SJ(kk, mk); - 1 !== Gk; Gk = SJ(kk, mk, Gk + 1))
-            for (let Qk = Gk + mk.length; Qk < kk.length; Qk++) {
-              const mk = kk[Qk];
-              if ("@" === mk) return !0;
-              if ("/" === mk || "\n" === mk || " " === mk || "?" === mk || "#" === mk) break
+    function Uy(VV, GV) {
+      const FV = cy(VV, "://");
+      if (-1 === FV) return VV;
+      let kV = "";
+      for (let yV = 0; yV < FV; yV++) kV += Dy(VV[yV]);
+      const iV = kV + "://";
+      let lV = "";
+      for (let yV = FV + 3; yV < VV.length && (":" !== VV[yV] || "[" === lV[0]); yV++) lV += Dy(VV[yV]);
+      if ("" === lV) return iV;
+      if (function(VV, GV) {
+          for (let FV = cy(VV, GV); - 1 !== FV; FV = cy(VV, GV, FV + 1))
+            for (let kV = FV + GV.length; kV < VV.length; kV++) {
+              const GV = VV[kV];
+              if ("@" === GV) return !0;
+              if ("/" === GV || "\n" === GV || " " === GV || "?" === GV || "#" === GV) break
             }
           return !1
-        }(mk, kk)) return hk + "-";
-      const xk = YJ(Qk, 0, Qk.length, DJ);
-      if (xk && "[" === ck[0]) return hk + "ip";
-      for (let Jk = 0; Jk < ck.length; Jk++)
-        if (!((Hk = ck[Jk]) >= "a" && Hk <= "z" || Hk >= "0" && Hk <= "9" || "." === Hk || "-" === Hk || "_" === Hk)) return hk + "-";
-      var Hk;
-      return YJ(Qk, 0, Qk.length, uJ) ? hk + ck : hk + (xk ? function(kk) {
-        let mk = kk.length;
-        mk > 0 && "." === kk[mk - 1] && mk--;
-        let Gk = 0,
-          Qk = -1,
-          hk = -1;
-        for (let Hk = 0; Hk < mk; Hk++) "." === kk[Hk] && (hk = Qk, Qk = Gk, Gk = Hk + 1);
-        let ck = Gk < mk;
-        for (let Hk = Gk; Hk < mk; Hk++) ck = ck && kk[Hk] >= "0" && kk[Hk] <= "9";
-        if (ck || mk - Gk > 2 && "0" === kk[Gk] && "x" === kk[Gk + 1]) return "ip";
-        if (-1 === Qk || YJ(kk, Gk, mk, aJ)) return "local";
-        let xk = "";
-        for (let Hk = mk - Gk === 2 && YJ(kk, Qk, Gk - 1, wJ) && -1 !== hk ? hk : Qk; Hk < mk; Hk++) xk += kk[Hk];
-        return xk
-      }(ck) : "-")
+        }(GV, VV)) return iV + "-";
+      const fV = Cy(kV, 0, kV.length, ay);
+      if (fV && "[" === lV[0]) return iV + "ip";
+      for (let yV = 0; yV < lV.length; yV++)
+        if (!((KV = lV[yV]) >= "a" && KV <= "z" || KV >= "0" && KV <= "9" || "." === KV || "-" === KV || "_" === KV)) return iV + "-";
+      var KV;
+      return Cy(kV, 0, kV.length, py) ? iV + lV : iV + (fV ? function(VV) {
+        let GV = VV.length;
+        GV > 0 && "." === VV[GV - 1] && GV--;
+        let FV = 0,
+          kV = -1,
+          iV = -1;
+        for (let KV = 0; KV < GV; KV++) "." === VV[KV] && (iV = kV, kV = FV, FV = KV + 1);
+        let lV = FV < GV;
+        for (let KV = FV; KV < GV; KV++) lV = lV && VV[KV] >= "0" && VV[KV] <= "9";
+        if (lV || GV - FV > 2 && "0" === VV[FV] && "x" === VV[FV + 1]) return "ip";
+        if (-1 === kV || Cy(VV, FV, GV, By)) return "local";
+        let fV = "";
+        for (let KV = GV - FV === 2 && Cy(VV, kV, FV - 1, my) && -1 !== iV ? iV : kV; KV < GV; KV++) fV += VV[KV];
+        return fV
+      }(lV) : "-")
     }
-    const KJ = /[(@\s]([^\s(@]+)$/,
-      bJ = /:\d/;
+    const Jy = /[(@\s]([^\s(@]+)$/,
+      Ey = /:\d/;
 
-    function tJ(kk) {
-      return "(" === kk || ")" === kk || "@" === kk || "," === kk || " " === kk || "\t" === kk
+    function uy(VV) {
+      return "(" === VV || ")" === VV || "@" === VV || "," === VV || " " === VV || "\t" === VV
     }
 
-    function BJ(kk, mk) {
-      let Gk = mk;
-      for (; Gk > 0 && !tJ(kk[Gk - 1]);) Gk--;
-      let Qk = mk;
-      for (; Qk < kk.length && !tJ(kk[Qk]);) Qk++;
-      let hk = "";
-      for (let ck = Gk; ck < Qk; ck++) hk += kk[ck];
-      return hk
+    function ry(VV, GV) {
+      let FV = GV;
+      for (; FV > 0 && !uy(VV[FV - 1]);) FV--;
+      let kV = GV;
+      for (; kV < VV.length && !uy(VV[kV]);) kV++;
+      let iV = "";
+      for (let lV = FV; lV < kV; lV++) iV += VV[lV];
+      return iV
     }
-    const NJ = [{
+    const Zy = [{
         origin: "chrome-extension://dhdgffkkebhmkfjojejmpbldmpobfkfo",
         tag: "TM"
       }, {
@@ -5778,257 +5910,257 @@ export const modules = {
         origin: "chrome-extension://gcalenpjmijncebpfijmoaglllgpjagf",
         tag: "TM-Beta"
       }],
-      WJ = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
-      VJ = ".user.js";
-    const zJ = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
+      Wy = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
+      vy = ".user.js";
+    const Sy = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
 
-    function AJ(kk, mk) {
-      let Gk = "";
-      for (let Qk = mk.index + mk[0].length; Qk < kk.length; Qk++) Gk += kk[Qk];
-      return Gk
+    function Py(VV, GV) {
+      let FV = "";
+      for (let kV = GV.index + GV[0].length; kV < VV.length; kV++) FV += VV[kV];
+      return FV
     }
 
-    function yJ(kk, mk) {
-      return 0 === SJ(mk[0], LJ.c) ? function(kk, mk) {
-        if (function(kk, mk) {
-            const Gk = "blob:",
-              Qk = mk.index - 5;
-            let hk = 0;
-            for (; Qk >= 0 && hk < 5 && kk[Qk + hk] === Gk[hk];) hk++;
-            return 5 === hk
-          }(kk, mk)) return "blob:" + LJ.c;
-        const Gk = (0, yc.q)(yc.eb, zJ, [AJ(kk, mk)]);
-        return LJ.c + (null === Gk ? "" : Gk[1])
-      }(kk, mk) : OJ(mk[0], kk)
+    function Hy(VV, GV) {
+      return 0 === cy(GV[0], Oy.e) ? function(VV, GV) {
+        if (function(VV, GV) {
+            const FV = "blob:",
+              kV = GV.index - 5;
+            let iV = 0;
+            for (; kV >= 0 && iV < 5 && VV[kV + iV] === FV[iV];) iV++;
+            return 5 === iV
+          }(VV, GV)) return "blob:" + Oy.e;
+        const FV = (0, hl.s)(hl.fb, Sy, [Py(VV, GV)]);
+        return Oy.e + (null === FV ? "" : FV[1])
+      }(VV, GV) : Uy(GV[0], VV)
     }
 
-    function FJ(kk, mk) {
-      let Gk = 0;
-      for (; Gk < NJ.length && NJ[Gk].origin !== mk[0];) Gk++;
-      if (Gk === NJ.length) return yJ(kk, mk);
-      const Qk = (0, yc.q)(yc.eb, WJ, [AJ(kk, mk)]),
-        hk = null === Qk ? "" : function(kk) {
-          let mk = kk.length,
-            Gk = 0;
-          for (; Gk < 8 && mk > 8 && kk[mk - 8 + Gk] === VJ[Gk];) Gk++;
-          8 === Gk && (mk -= 8);
-          let Qk = "",
-            hk = !1;
-          for (let ck = 0; ck < mk; ck++) {
-            let mk = kk[ck];
-            "+" === mk ? mk = " " : "%" === mk && (mk = "2" === kk[ck + 1] && "0" === kk[ck + 2] ? " " : "_", ck += 2), -1 !== SJ("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-", mk) ? (Qk += mk, hk = !1) : hk || (Qk += "_", hk = !0)
+    function ny(VV, GV) {
+      let FV = 0;
+      for (; FV < Zy.length && Zy[FV].origin !== GV[0];) FV++;
+      if (FV === Zy.length) return Hy(VV, GV);
+      const kV = (0, hl.s)(hl.fb, Wy, [Py(VV, GV)]),
+        iV = null === kV ? "" : function(VV) {
+          let GV = VV.length,
+            FV = 0;
+          for (; FV < 8 && GV > 8 && VV[GV - 8 + FV] === vy[FV];) FV++;
+          8 === FV && (GV -= 8);
+          let kV = "",
+            iV = !1;
+          for (let lV = 0; lV < GV; lV++) {
+            let GV = VV[lV];
+            "+" === GV ? GV = " " : "%" === GV && (GV = "2" === VV[lV + 1] && "0" === VV[lV + 2] ? " " : "_", lV += 2), -1 !== cy("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-", GV) ? (kV += GV, iV = !1) : iV || (kV += "_", iV = !0)
           }
-          return Qk
-        }(Qk[1]);
-      return "" === hk ? mk[0] : NJ[Gk].tag + " " + hk
+          return kV
+        }(kV[1]);
+      return "" === iV ? GV[0] : Zy[FV].tag + " " + iV
     }
 
-    function fJ(kk, mk, Gk) {
-      const Qk = (0, LJ.f)(kk);
-      let hk = 0;
-      for (; hk < Gk && -1 === SJ(Qk, mk[hk]);) hk++;
-      return ck = rJ(Qk, hk < Gk ? mk[hk] : null), UJ(lJ + ck);
-      var ck
+    function xy(VV, GV, FV) {
+      const kV = (0, Oy.f)(VV);
+      let iV = 0;
+      for (; iV < FV && -1 === cy(kV, GV[iV]);) iV++;
+      return lV = sy(kV, iV < FV ? GV[iV] : null), My(jy + lV);
+      var lV
     }
 
-    function rJ(kk, mk) {
-      var Gk;
-      const Qk = /[^\n]+/g,
-        hk = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
-        ck = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
-      let xk = null,
-        Hk = null,
-        Jk = (0, yc.q)(yc.eb, Qk, [kk]);
-      for (; null !== Jk;) {
-        const Gk = (0, yc.q)(yc.eb, hk, [Jk[0]]),
-          dk = null === mk ? -1 : SJ(Jk[0], mk);
-        if (-1 !== dk) {
-          if (null !== Gk) return FJ(Jk[0], Gk);
-          const kk = BJ(Jk[0], dk),
-            mk = (0, yc.q)(yc.eb, KJ, [Jk[0]]),
-            Qk = null !== (0, yc.q)(yc.eb, bJ, [kk]) ? kk : null === mk ? null : mk[1],
-            hk = null === Qk ? null : (0, yc.q)(yc.eb, ck, [Qk]);
-          if (null !== hk && "" !== hk[1]) return hk[1]
+    function sy(VV, GV) {
+      var FV;
+      const kV = /[^\n]+/g,
+        iV = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
+        lV = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
+      let fV = null,
+        KV = null,
+        yV = (0, hl.s)(hl.fb, kV, [VV]);
+      for (; null !== yV;) {
+        const FV = (0, hl.s)(hl.fb, iV, [yV[0]]),
+          IV = null === GV ? -1 : cy(yV[0], GV);
+        if (-1 !== IV) {
+          if (null !== FV) return ny(yV[0], FV);
+          const VV = ry(yV[0], IV),
+            GV = (0, hl.s)(hl.fb, Jy, [yV[0]]),
+            kV = null !== (0, hl.s)(hl.fb, Ey, [VV]) ? VV : null === GV ? null : GV[1],
+            iV = null === kV ? null : (0, hl.s)(hl.fb, lV, [kV]);
+          if (null !== iV && "" !== iV[1]) return iV[1]
         }
-        null !== Gk && (null === xk ? xk = Gk[0] : null === Hk && Gk[0] !== xk && (Hk = yJ(Jk[0], Gk))), Jk = (0, yc.q)(yc.eb, Qk, [kk])
+        null !== FV && (null === fV ? fV = FV[0] : null === KV && FV[0] !== fV && (KV = Hy(yV[0], FV))), yV = (0, hl.s)(hl.fb, kV, [VV])
       }
-      return null !== (Gk = Hk) && void 0 !== Gk ? Gk : null === xk ? "none" : "own"
+      return null !== (FV = KV) && void 0 !== FV ? FV : null === fV ? "none" : "own"
     }
-    const sJ = /:(\d+):(\d+)\)?$/;
+    const Ny = /:(\d+):(\d+)\)?$/;
 
-    function kd(kk, mk) {
-      const Gk = (0, yc.q)(yc.eb, sJ, [mk]);
-      return null === Gk ? kk : kk + ":" + Gk[1] + ":" + Gk[2]
+    function zy(VV, GV) {
+      const FV = (0, hl.s)(hl.fb, Ny, [GV]);
+      return null === FV ? VV : VV + ":" + FV[1] + ":" + FV[2]
     }
 
-    function md(kk) {
-      const mk = /[^\n]+/g,
-        Gk = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
-      let Qk = null,
-        hk = "",
-        ck = !1,
-        xk = (0, yc.q)(yc.eb, mk, [kk]);
-      for (; null !== xk;) {
-        const Hk = (0, yc.q)(yc.eb, Gk, [xk[0]]),
-          Jk = null === Hk ? (0, yc.q)(yc.eb, KJ, [xk[0]]) : null,
-          dk = null !== Jk && null !== (0, yc.q)(yc.eb, bJ, [Jk[1]]) && 0 !== SJ(Jk[1], "wasm:") ? Jk[1] : null;
-        if (null === Qk) null !== Hk ? (Qk = Hk[2], hk = Hk[4]) : null !== dk && (Qk = "");
-        else if (null !== Hk) {
-          if (ck = !0, "" !== Hk[1]) return {
+    function by(VV) {
+      const GV = /[^\n]+/g,
+        FV = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
+      let kV = null,
+        iV = "",
+        lV = !1,
+        fV = (0, hl.s)(hl.fb, GV, [VV]);
+      for (; null !== fV;) {
+        const KV = (0, hl.s)(hl.fb, FV, [fV[0]]),
+          yV = null === KV ? (0, hl.s)(hl.fb, Jy, [fV[0]]) : null,
+          IV = null !== yV && null !== (0, hl.s)(hl.fb, Ey, [yV[1]]) && 0 !== cy(yV[1], "wasm:") ? yV[1] : null;
+        if (null === kV) null !== KV ? (kV = KV[2], iV = KV[4]) : null !== IV && (kV = "");
+        else if (null !== KV) {
+          if (lV = !0, "" !== KV[1]) return {
             reader: "inline",
-            frame: kd("blob", xk[0])
+            frame: zy("blob", fV[0])
           };
-          if (Hk[2] !== Qk) {
-            const kk = "moz-extension" === Hk[3] || "safari-web-extension" === Hk[3];
-            let mk = "";
-            for (let Gk = 0; Gk < Hk[5].length && Gk < 20; Gk++) mk += Hk[5][Gk];
+          if (KV[2] !== kV) {
+            const VV = "moz-extension" === KV[3] || "safari-web-extension" === KV[3];
+            let GV = "";
+            for (let FV = 0; FV < KV[5].length && FV < 20; FV++) GV += KV[5][FV];
             return {
-              reader: kk ? Hk[3] : Hk[2],
-              frame: kd("" === mk ? "-" : mk, xk[0])
+              reader: VV ? KV[3] : KV[2],
+              frame: zy("" === GV ? "-" : GV, fV[0])
             }
           }
-          if (Hk[4] !== hk) return {
+          if (KV[4] !== iV) return {
             reader: "inline",
-            frame: kd("inline", xk[0])
+            frame: zy("inline", fV[0])
           }
-        } else if (null !== dk) {
-          const kk = -1 !== SJ(xk[0], "userscript") || -1 !== SJ(xk[0], ".user.js");
+        } else if (null !== IV) {
+          const VV = -1 !== cy(fV[0], "userscript") || -1 !== cy(fV[0], ".user.js");
           return {
-            reader: kk ? "userscript" : "inline",
-            frame: kd(kk ? "userscript" : "eval", xk[0])
+            reader: VV ? "userscript" : "inline",
+            frame: zy(VV ? "userscript" : "eval", fV[0])
           }
         }
-        xk = (0, yc.q)(yc.eb, mk, [kk])
+        fV = (0, hl.s)(hl.fb, GV, [VV])
       }
-      const Hk = ck ? "own" : "unknown";
+      const KV = lV ? "own" : "unknown";
       return {
-        reader: Hk,
-        frame: Hk
+        reader: KV,
+        frame: KV
       }
     }
 
-    function Gd(kk) {
-      return mk = OJ(md(kk).reader, kk), UJ(gJ + mk);
-      var mk
+    function hy(VV) {
+      return GV = Uy(by(VV).reader, VV), My(Ly + GV);
+      var GV
     }
 
-    function Qd(kk, mk) {
-      return Gk = Jd(mk), Qk = md(kk).frame, UJ(pJ + Gk + " " + Qk);
-      var Gk, Qk
+    function Qy(VV, GV) {
+      return FV = iI(GV), kV = by(VV).frame, My(Ry + FV + " " + kV);
+      var FV, kV
     }
-    const hd = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
+    const VI = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
 
-    function cd(kk) {
-      let mk = "",
-        Gk = 0,
-        Qk = 0;
-      for (let hk = 0; hk <= kk.length; hk++)
-        if (hk === kk.length || "\n" === kk[hk]) {
-          let ck = "";
-          for (let mk = Qk; mk < hk; mk++) ck += kk[mk];
-          if (1 === Gk && null !== (0, yc.q)(yc.eb, hd, [ck])) {
-            Qk = hk + 1;
+    function GI(VV) {
+      let GV = "",
+        FV = 0,
+        kV = 0;
+      for (let iV = 0; iV <= VV.length; iV++)
+        if (iV === VV.length || "\n" === VV[iV]) {
+          let lV = "";
+          for (let GV = kV; GV < iV; GV++) lV += VV[GV];
+          if (1 === FV && null !== (0, hl.s)(hl.fb, VI, [lV])) {
+            kV = iV + 1;
             continue
           }
-          1 === Gk ? Gk = 2 : 0 === Gk && -1 !== SJ(ck, "://") && (Gk = 1), mk += ck + "\n", Qk = hk + 1
-        } return mk
+          1 === FV ? FV = 2 : 0 === FV && -1 !== cy(lV, "://") && (FV = 1), GV += lV + "\n", kV = iV + 1
+        } return GV
     }
 
-    function xd(kk) {
-      const mk = cd(kk);
-      return Gk = OJ(md(mk).reader, mk), UJ(qJ + Gk);
-      var Gk
+    function FI(VV) {
+      const GV = GI(VV);
+      return FV = Uy(by(GV).reader, GV), My(ey + FV);
+      var FV
     }
 
-    function Hd(kk, mk) {
-      return Gk = Jd(mk), Qk = md(cd(kk)).frame, UJ(CJ + Gk + " " + Qk);
-      var Gk, Qk
+    function kI(VV, GV) {
+      return FV = iI(GV), kV = by(GI(VV)).frame, My(gy + FV + " " + kV);
+      var FV, kV
     }
 
-    function Jd(kk) {
-      if ("string" !== typeof kk || 0 === kk.length) return "-";
-      let mk = 2166136261;
-      const Gk = kk.length < 4096 ? kk.length : 4096;
-      for (let hk = 0; hk <= Gk; hk++) mk ^= hk === Gk ? kk.length : (0, yc.q)(yc.rb, kk, [hk]), mk = mk + (mk << 1) + (mk << 4) + (mk << 7) + (mk << 8) + (mk << 24) >>> 0;
-      let Qk = "";
-      for (let hk = 28; hk >= 0; hk -= 4) Qk += "0123456789abcdef" [mk >>> hk & 15];
-      return Qk
+    function iI(VV) {
+      if ("string" !== typeof VV || 0 === VV.length) return "-";
+      let GV = 2166136261;
+      const FV = VV.length < 4096 ? VV.length : 4096;
+      for (let iV = 0; iV <= FV; iV++) GV ^= iV === FV ? VV.length : (0, hl.s)(hl.qb, VV, [iV]), GV = GV + (GV << 1) + (GV << 4) + (GV << 7) + (GV << 8) + (GV << 24) >>> 0;
+      let kV = "";
+      for (let iV = 28; iV >= 0; iV -= 4) kV += "0123456789abcdef" [GV >>> iV & 15];
+      return kV
     }
-    const dd = (kk, mk) => kk.includes(mk),
-      Zd = kk => {
+    const lI = (VV, GV) => VV.includes(GV),
+      fI = VV => {
         try {
-          return kk()
+          return VV()
         } catch {
           return !1
         }
       },
-      jd = -1,
-      Md = kk => {
+      KI = -1,
+      yI = VV => {
         try {
-          return kk()
+          return VV()
         } catch {
-          return jd
+          return KI
         }
       };
 
-    function nd(kk, mk) {
+    function II(VV, GV) {
       return {
-        probe: (Gk, Qk, hk) => {
+        probe: (FV, kV, iV) => {
           try {
-            return ((Gk, Qk, hk) => {
-              switch (Gk) {
-                case xQ.Gc.StackCheck:
-                  return mk.stackCheck() ? 1 : 0;
-                case xQ.Gc.ConfirmMesh:
-                  return mk.confirmMesh();
-                case xQ.Gc.IndexPassReplaced:
-                  return mk.indexPassReplaced() ? 1 : 0;
-                case xQ.Gc.ProductSubChanged:
-                  return mk.productSubChanged() ? 1 : 0;
-                case xQ.Gc.RenderStatus:
-                  return mk.CH();
-                case xQ.Gc.Held:
-                  return mk.held();
-                case xQ.Gc.PlayerKilledSubs:
-                  return mk.playerKilledSubs();
-                case xQ.ub: {
-                  const Gk = mk.getComplete();
-                  return null === Gk ? 0 : (0, yc.q)(yc.J, yc.yb, [Gk, new yc.b((0, yc.P)(kk()), Qk, hk)]).written
+            return ((FV, kV, iV) => {
+              switch (FV) {
+                case ik.zc.StackCheck:
+                  return GV.stackCheck() ? 1 : 0;
+                case ik.zc.ConfirmMesh:
+                  return GV.confirmMesh();
+                case ik.zc.IndexPassReplaced:
+                  return GV.indexPassReplaced() ? 1 : 0;
+                case ik.zc.ProductSubChanged:
+                  return GV.productSubChanged() ? 1 : 0;
+                case ik.zc.RenderStatus:
+                  return GV.Ky();
+                case ik.zc.Held:
+                  return GV.held();
+                case ik.zc.PlayerKilledSubs:
+                  return GV.playerKilledSubs();
+                case ik.ub: {
+                  const FV = GV.getComplete();
+                  return null === FV ? 0 : (0, hl.s)(hl.G, hl.vb, [FV, new hl.e((0, hl.S)(VV()), kV, iV)]).written
                 }
                 default:
                   return 0
               }
-            })(Gk, Qk, hk)
+            })(FV, kV, iV)
           } catch {
-            return xQ.Bc
+            return ik.uc
           }
         }
       }
     }
-    class ed {
-      constructor(kk) {
-        this.write = kk, this.flagsWritten = 0, this.written = (0, yc.x)(null)
+    class dI {
+      constructor(VV) {
+        this.write = VV, this.flagsWritten = 0, this.written = (0, hl.x)(null)
       }
-      kM(kk) {
+      PX(VV) {
         let {
-          flags: mk,
-          values: Gk
-        } = kk;
-        for (let Qk = 0; Qk < Gk.length; Qk++) this.value(Gk[Qk][0], Gk[Qk][1]);
-        this.setFlags(mk | xQ.q.Ready)
+          flags: GV,
+          values: FV
+        } = VV;
+        for (let kV = 0; kV < FV.length; kV++) this.value(FV[kV][0], FV[kV][1]);
+        this.setFlags(GV | ik.m.Ready)
       }
-      value(kk, mk) {
-        this.written[kk] !== mk && this.write(kk, mk, 0) && (this.written[kk] = mk)
+      value(VV, GV) {
+        this.written[VV] !== GV && this.write(VV, GV, 0) && (this.written[VV] = GV)
       }
-      setFlags(kk) {
-        const mk = kk & ~this.flagsWritten;
-        0 !== mk && this.write(xQ.x.Flags, mk, mk) && (this.flagsWritten |= mk)
+      setFlags(VV) {
+        const GV = VV & ~this.flagsWritten;
+        0 !== GV && this.write(ik.x.Flags, GV, GV) && (this.flagsWritten |= GV)
       }
       originStackHit() {
-        return this.write(xQ.x.Flags, xQ.q.OriginStackHit, xQ.q.OriginStackHit)
+        return this.write(ik.x.Flags, ik.m.OriginStackHit, ik.m.OriginStackHit)
       }
     }
-    const Xd = {
+    const XI = {
         InputListeners: 0,
         InputWriter: 1,
         CoreFrame: 2,
@@ -6040,918 +6172,833 @@ export const modules = {
         PerformanceNow: 8,
         DateNow: 9
       },
-      Ud = 1e3;
-    let gd;
-    const ld = ["length", 0, 2, 1, "b", 3, 66, void 0, "c", !1, 77, !0, "a", null, "B", "c3RhY2", "cw==", 1e5, 12, 212, 63, "string", 33554432, 67108864, "d", 79, 5, "f", 148, 49, "7", 180, "stack", "name", 4, 192, 60, "s=", 193, 20, 130, "x", 202, 69, 111, 215, 203, "Q", ".", 118, 115, "q", "=", ";", 139, 158, 247, 231, 8, 16, "vocGY9", 512, 256, "012345", 134, 15, 154, 6, 100, 1023, 128, 255, 24, 51, 32, 7, 18, 10, 19, 64, 149, 65535, 123, "h", "w", 108, 218, 161, "functi", "on", 213, "protot", "ype", "decode", 102, "I=", "eTR5bm", "o", "t", "r", "M", "Vd", "s", "chEven", "dispat", "now", "confir", "mMesh", "produc", "player", "Killed", "number", "toString", "get", "v", "ub", "j", "None", 11, 13, "En", "tOverw", "ritten", "plete", "p"];
+      MI = 1e3;
+    let LI;
+    const jI = ["length", 0, "b", "a", 1, 2, void 0, 5, !1, 6, !0, null, 10, 3, "A", "c3RhY2", "cw==", 33554432, 67108864, 80, "e", "f", 198, 1e5, 7, 4, 225, "3", 60, "s=", "=", ";", "string", "stack", "name", 256, 65537, 100, 30, 240, 213, 154, 192, "d", "h", 125, 13, 130, 176, "c", 8, 224, 20, 121, 242, 133, 153, 116, 114, 97, "x", "v", "g", 12, 90, 29, 32, 96, "functi", "on", "s", "N", 51, "_", "protot", "ype", "decode", "I=", "p", "eTR5bm", "r", "t", "Q", "Nd", "m", "chEven", "dispat", "now", "confir", "mMesh", "produc", "player", "Killed", "number", 65535, "toString", "get", "q", "tb", "i", "k", "None", 78, 14, 11, "En", "tOverw", "ritten", "plete"];
 
-    function pd() {}
+    function RI() {}
 
-    function qd() {
-      qd = function() {}
+    function eI() {
+      eI = function() {}
     }
-    gd = function(kk) {
-      let mk = arguments[ld[0]] > ld[3] && arguments[ld[3]] !== ld[7] ? arguments[ld[3]] : () => ld[13],
-        Gk = arguments[ld[0]] > ld[2] && arguments[ld[2]] !== ld[7] ? arguments[ld[2]] : ld[13],
-        Qk = arguments[ld[0]] > ld[5] && arguments[ld[5]] !== ld[7] ? arguments[ld[5]] : "";
-      const hk = window,
-        ck = (ld[1], yc[ld[14]])("RXJyb3" + ld[95]),
-        xk = (ld[1], yc[ld[14]])(ld[15] + ld[37]),
-        Hk = yc[ld[98]],
-        dk = (ld[1], yc[ld[14]])(ld[15] + "tUcmFjZUxpbWl0"),
-        Zk = (ld[1], yc[ld[14]])("bmF0aXZl"),
-        jk = [(ld[1], yc[ld[14]])("bWFpbi5qcw=="), (ld[1], yc[ld[14]])("aW5kZXguanM="), (ld[1], yc[ld[14]])("dXNlcnNjcmlwdA=="), (ld[1], yc[ld[14]])("Y29udGVudC5q" + ld[16]), (ld[1], yc[ld[14]])("b3B0aW9ucy5q" + ld[16]), (ld[1], yc[ld[14]])("cG9wdXAuanM="), (ld[1], yc[ld[14]])("LnVzZXIuanM="), (ld[1], yc[ld[14]])("Y2hyb21lLWV4dGVuc2lvbg==")],
-        Mk = function(kk) {
-          let mk = arguments[ld[0]] > ld[3] && arguments[ld[3]] !== ld[7] ? arguments[ld[3]] : ld[9];
-          const Gk = hk[ck],
-            Qk = Gk;
+    LI = function(VV) {
+      let GV = arguments[jI[0]] > jI[4] && arguments[jI[4]] !== jI[6] ? arguments[jI[4]] : (...VV) => (VV[jI[0]] = jI[1], "YPZdir" in RI && function() {
+          var VV;
+
+          function GV() {}
+          eI(VV = function(VV, FV) {
+            var kV, iV, lV, fV, KV, yV = jI[1];
+            for (eI(kV = jI[1], iV = new GV(jI[1]), lV = iV, fV = VV, KV = FV); fV !== jI[11] || KV !== jI[11];) eI(kV = (fV ? fV.val : jI[1]) + (KV ? KV.val : jI[1]) + yV, yV = Math.floor(kV / jI[12]), lV.next = new GV(kV % jI[12]), lV = lV.next, fV = fV ? fV.next : jI[11], KV = KV ? KV.next : jI[11]);
+            return yV && (lV.next = new GV(yV)), iV.next
+          }, console.log(VV))
+        }(), jI[11]),
+        FV = arguments[jI[0]] > jI[5] && arguments[jI[5]] !== jI[6] ? arguments[jI[5]] : jI[11],
+        kV = arguments[jI[0]] > jI[13] && arguments[jI[13]] !== jI[6] ? arguments[jI[13]] : "";
+      const iV = window,
+        lV = (jI[1], hl[jI[14]])("RXJyb3" + jI[77]),
+        fV = (jI[1], hl[jI[14]])(jI[15] + jI[29]),
+        KV = hl[jI[61]],
+        IV = (jI[1], hl[jI[14]])(jI[15] + "tUcmFjZUxpbWl0"),
+        dV = (jI[1], hl[jI[14]])("bmF0aXZl"),
+        XV = [(jI[1], hl[jI[14]])("bWFpbi5qcw=="), (jI[1], hl[jI[14]])("aW5kZXguanM="), (jI[1], hl[jI[14]])("dXNlcnNjcmlwdA=="), (jI[1], hl[jI[14]])("Y29udGVudC5q" + jI[16]), (jI[1], hl[jI[14]])("b3B0aW9ucy5q" + jI[16]), (jI[1], hl[jI[14]])("cG9wdXAuanM="), (jI[1], hl[jI[14]])("LnVzZXIuanM="), (jI[1], hl[jI[14]])("Y2hyb21lLWV4dGVuc2lvbg==")],
+        MV = function(VV) {
+          let GV = arguments[jI[0]] > jI[4] && arguments[jI[4]] !== jI[6] ? arguments[jI[4]] : jI[8];
+          const FV = iV[lV],
+            kV = FV;
           try {
-            Qk[dk] < ld[17] && (Qk[dk] = ld[17])
-          } catch {
-            function Xk(...kk) {
-              qd(kk[ld[0]] = ld[1], kk[ld[18]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", kk[ld[3]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)?", kk[-ld[19]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d(-199)]-163))]+ae(b(146))](0)==b(167)?d(-130):-d(-144)", kk[ld[18]].match(kk[ld[3]] + kk[-ld[19]]))
-            }
-            return "thU9PO" + ld[30] in pd && Xk(), ld[13]
-          }
-          const Jk = !mk && (ld[1], yc.U)(Gk);
-          let Zk, Mk = "string" === typeof(nk = (new Gk)[xk]) ? nk : `${nk}`;
-          var nk;
-          if (!Jk) {
-            const Uk = {},
-              gk = Qk[Hk];
-            if (typeof gk === ld[88] + ld[89]) {
-              function lk(...kk) {
-                kk[ld[0]] = ld[1]
-              }
-              "J5OBvzL" in pd && lk(), (ld[1], yc[ld[51]])(gk, Gk, [Uk])
-            }
-            Zk = Uk[xk]
-          }
-          if (mk && (Mk = (ld[1], LJ[ld[27]])(Mk), typeof Zk === ld[21])) {
-            function pk(...kk) {
-              function mk(...kk) {
-                return kk[ld[0]] = ld[3], kk[ld[1]][ld[3]] * ld[23] + (kk[ld[1]][ld[1]] < ld[1] ? ld[22] | kk[ld[1]][ld[1]] : kk[ld[1]][ld[1]])
+            function RV(...VV) {
+              function GV(...VV) {
+                return VV[jI[0]] = jI[4], VV[jI[1]][jI[4]] * jI[18] + (VV[jI[1]][jI[1]] < jI[1] ? jI[17] | VV[jI[1]][jI[1]] : VV[jI[1]][jI[1]])
               }
 
-              function Gk(...kk) {
-                switch (kk[ld[0]] = ld[3], ((kk[ld[1]] & ld[22]) !== ld[1]) * ld[3] + (kk[ld[1]] < ld[1]) * ld[2]) {
-                  case ld[1]:
-                    return [kk[ld[1]] % ld[22], Math.trunc(kk[ld[1]] / ld[23])];
-                  case ld[3]:
-                    return [kk[ld[1]] % ld[22] - ld[22], Math.trunc(kk[ld[1]] / ld[23]) + ld[3]];
-                  case ld[2]:
-                    return [((kk[ld[1]] + ld[22]) % ld[22] + ld[22]) % ld[22], Math.round(kk[ld[1]] / ld[23])];
-                  case ld[5]:
-                    return [kk[ld[1]] % ld[22], Math.trunc(kk[ld[1]] / ld[23])]
+              function FV(...VV) {
+                switch (VV[jI[0]] = jI[4], ((VV[jI[1]] & jI[17]) !== jI[1]) * jI[4] + (VV[jI[1]] < jI[1]) * jI[5]) {
+                  case jI[1]:
+                    return [VV[jI[1]] % jI[17], Math.trunc(VV[jI[1]] / jI[18])];
+                  case jI[4]:
+                    return [VV[jI[1]] % jI[17] - jI[17], Math.trunc(VV[jI[1]] / jI[18]) + jI[4]];
+                  case jI[5]:
+                    return [((VV[jI[1]] + jI[17]) % jI[17] + jI[17]) % jI[17], Math.round(VV[jI[1]] / jI[18])];
+                  case jI[13]:
+                    return [VV[jI[1]] % jI[17], Math.trunc(VV[jI[1]] / jI[18])]
                 }
               }
-              kk[ld[0]] = ld[1], qd(kk[ld[12]] = mk([ld[2], ld[34]]), kk[ld[4]] = mk([ld[3], ld[2]]), kk[ld[2]] = kk[ld[12]] + kk[ld[4]], kk[ld[24]] = kk[ld[2]] - kk[ld[4]], kk[ld[25]] = kk[ld[24]] * ld[2], kk[ld[26]] = kk[ld[25]] / ld[2], console.log(Gk(kk[ld[2]])), console.log(Gk(kk[ld[24]])), console.log(Gk(kk[ld[25]])), console.log(Gk(kk[ld[26]])))
+              VV[jI[0]] = jI[1], eI(VV[jI[19]] = GV([jI[5], jI[25]]), VV[jI[2]] = GV([jI[4], jI[5]]), VV[jI[5]] = VV[jI[19]] + VV[jI[2]], VV[jI[13]] = VV[jI[5]] - VV[jI[2]], VV[jI[20]] = VV[jI[13]] * jI[5], VV[jI[21]] = VV[jI[20]] / jI[5], console.log(FV(VV[jI[5]])), console.log(FV(VV[jI[13]])), console.log(FV(VV[jI[20]])), console.log(FV(VV[jI[21]])))
             }
-            "EUKhXxT" in pd && pk(), Zk = (ld[1], LJ[ld[27]])(Zk)
-          }
-          const ek = kk ? jk[ld[0]] : jk[ld[0]] - ld[3];
-          for (let qk = ld[1]; qk < ek; qk++) {
-            function Ck(...kk) {
-              qd(kk[ld[0]] = ld[1], kk[ld[12]] = function(...kk) {
-                for (qd(kk[ld[0]] = ld[3], kk[ld[3]] = kk[ld[1]].length, kk[ld[4]] = [], kk[ld[5]] = ld[1], kk[-ld[29]] = ld[1], kk[ld[1]].sort(((kk, mk) => kk - mk))), kk[-ld[28]] = ld[1]; kk[-ld[28]] < kk[ld[3]]; kk[-ld[28]]++)
-                  if (!(kk[-ld[28]] > ld[1] && kk[ld[1]][kk[-ld[28]]] === kk[ld[1]][kk[-ld[28]] - ld[3]]))
-                    for (qd(kk[ld[5]] = kk[-ld[28]] + ld[3], kk[-ld[29]] = kk[ld[3]] - ld[3]); kk[ld[5]] < kk[-ld[29]];)
-                      if (kk[ld[1]][kk[-ld[28]]] + kk[ld[1]][kk[ld[5]]] + kk[ld[1]][kk[-ld[29]]] < ld[1]) kk[ld[5]]++;
-                      else if (kk[ld[1]][kk[-ld[28]]] + kk[ld[1]][kk[ld[5]]] + kk[ld[1]][kk[-ld[29]]] > ld[1]) kk[-ld[29]]--;
-                else {
-                  for (kk[ld[4]].push([kk[ld[1]][kk[-ld[28]]], kk[ld[1]][kk[ld[5]]], kk[ld[1]][kk[-ld[29]]]]); kk[ld[5]] < kk[-ld[29]] && kk[ld[1]][kk[ld[5]]] === kk[ld[1]][kk[ld[5]] + ld[3]];) kk[ld[5]]++;
-                  for (; kk[ld[5]] < kk[-ld[29]] && kk[ld[1]][kk[-ld[29]]] === kk[ld[1]][kk[-ld[29]] - ld[3]];) kk[-ld[29]]--;
-                  qd(kk[ld[5]]++, kk[-ld[29]]--)
-                }
-                return kk[ld[4]]
-              }, console.log(kk[ld[12]]))
-            }
-            if ("ZFoaUv" + ld[84] in pd && Ck(), dd(Mk, jk[qk])) {
-              function Rk() {
-                var kk;
-                qd(kk = function(mk, Gk, Qk, hk, ck, xk, Hk) {
-                  var Jk = ld[9];
-                  return xk >= Qk.length ? ld[11] : Hk["" + hk + ck + xk] !== ld[7] ? Hk["" + hk + ck + xk] : (Qk[xk] === mk[hk] && Qk[xk] === Gk[ck] ? Jk = kk(mk, Gk, Qk, hk + ld[3], ck, xk + ld[3], Hk) || kk(mk, Gk, Qk, hk, ck + ld[3], xk + ld[3], Hk) : Qk[xk] === mk[hk] ? Jk = kk(mk, Gk, Qk, hk + ld[3], ck, xk + ld[3], Hk) : Qk[xk] === Gk[ck] && (Jk = kk(mk, Gk, Qk, hk, ck + ld[3], xk + ld[3], Hk)), Hk["" + hk + ck + xk] = Jk, Jk)
-                }, console.log((function(mk, Gk, Qk) {
-                  return Qk.length !== mk.length + Gk.length ? ld[9] : kk(mk, Gk, Qk, ld[1], ld[1], ld[1], {})
-                })))
-              }
-              return "rHis3L" in pd && Rk(), {
-                [ld[32]]: Mk,
-                [ld[33]]: jk[qk]
-              }
-            }
-            if (typeof Zk === ld[21] && dd(Zk, jk[qk])) {
-              function Pk(...kk) {
-                kk[ld[0]] = ld[1];
-                const mk = require("big-integer");
-                qd(kk[ld[12]] = class {
-                  static randomPrime(...kk) {
-                    kk[ld[0]] = ld[3];
-                    const Gk = mk.one.shiftLeft(kk[ld[1]] - ld[3]),
-                      Qk = mk.one.shiftLeft(kk[ld[1]]).prev();
-                    for (; ld[11];) {
-                      let kk = mk.randBetween(Gk, Qk);
-                      if (kk.isProbablePrime(ld[62])) return kk
+            if ("VG_c8eV" in RI && RV(), kV[IV] < jI[23]) {
+              function eV(...VV) {
+                VV[jI[0]] = jI[1];
+                const GV = require("big-integer");
+                eI(VV[jI[22]] = class {
+                  static randomPrime(...VV) {
+                    VV[jI[0]] = jI[4];
+                    const FV = GV.one.shiftLeft(VV[jI[1]] - jI[4]),
+                      kV = GV.one.shiftLeft(VV[jI[1]]).prev();
+                    for (; jI[10];) {
+                      let VV = GV.randBetween(FV, kV);
+                      if (VV.isProbablePrime(jI[35])) return VV
                     }
                   }
-                  static generate(...kk) {
-                    kk[ld[0]] = ld[3];
-                    const Gk = mk(65537);
-                    let Qk, hk;
-                    kk[ld[31]] = ld[7];
+                  static generate(...VV) {
+                    VV[jI[0]] = jI[4];
+                    const FV = GV(jI[36]);
+                    let kV, iV;
+                    VV[jI[3]] = jI[6];
                     do {
-                      qd(Qk = this.randomPrime(kk[ld[1]] / ld[2]), hk = this.randomPrime(kk[ld[1]] / ld[2]), kk[ld[31]] = mk.lcm(Qk.prev(), hk.prev()))
-                    } while (mk.gcd(Gk, kk[ld[31]]).notEquals(ld[3]) || Qk.minus(hk).abs().shiftRight(kk[ld[1]] / ld[2] - ld[68]).isZero());
+                      eI(kV = this.randomPrime(VV[jI[1]] / jI[5]), iV = this.randomPrime(VV[jI[1]] / jI[5]), VV[jI[3]] = GV.lcm(kV.prev(), iV.prev()))
+                    } while (GV.gcd(FV, VV[jI[3]]).notEquals(jI[4]) || kV.minus(iV).abs().shiftRight(VV[jI[1]] / jI[5] - jI[37]).isZero());
                     return {
-                      e: Gk,
-                      n: Qk.multiply(hk),
-                      d: Gk.modInv(kk[ld[31]])
+                      e: FV,
+                      n: kV.multiply(iV),
+                      d: FV.modInv(VV[jI[3]])
                     }
                   }
-                  static encrypt(...kk) {
-                    return kk[ld[0]] = ld[5], mk(kk[ld[1]]).modPow(kk[ld[2]], kk[ld[3]])
+                  static encrypt(...VV) {
+                    return VV[jI[0]] = jI[13], GV(VV[jI[1]]).modPow(VV[jI[5]], VV[jI[4]])
                   }
-                  static decrypt(...kk) {
-                    return kk[ld[0]] = ld[5], mk(kk[ld[1]]).modPow(kk[ld[3]], kk[ld[2]])
+                  static decrypt(...VV) {
+                    return VV[jI[0]] = jI[13], GV(VV[jI[1]]).modPow(VV[jI[4]], VV[jI[5]])
                   }
-                  static encode(...kk) {
-                    kk[ld[0]] = ld[3];
-                    const Gk = kk[ld[1]].split("").map((kk => kk.charCodeAt())).join("");
-                    return mk(Gk)
+                  static encode(...VV) {
+                    VV[jI[0]] = jI[4];
+                    const FV = VV[jI[1]].split("").map((VV => VV.charCodeAt())).join("");
+                    return GV(FV)
                   }
-                  static decode(...kk) {
-                    kk[ld[0]] = ld[3];
-                    const mk = kk[ld[1]].toString();
-                    kk[ld[12]] = "";
-                    for (let Gk = ld[1]; Gk < mk.length; Gk += ld[2]) {
-                      let Qk = Number(mk.substr(Gk, ld[2]));
-                      Qk <= 30 ? (kk[ld[12]] += String.fromCharCode(Number(mk.substr(Gk, ld[5]))), Gk++) : kk[ld[12]] += String.fromCharCode(Qk)
+                  static decode(...VV) {
+                    VV[jI[0]] = jI[4];
+                    const GV = VV[jI[1]].toString();
+                    VV[jI[4]] = "";
+                    for (let FV = jI[1]; FV < GV.length; FV += jI[5]) {
+                      let kV = Number(GV.substr(FV, jI[5]));
+                      kV <= jI[38] ? (VV[jI[4]] += String.fromCharCode(Number(GV.substr(FV, jI[13]))), FV++) : VV[jI[4]] += String.fromCharCode(kV)
                     }
-                    return kk[ld[12]]
+                    return VV[jI[4]]
                   }
-                }, module.exports = kk[ld[12]])
+                }, module.exports = VV[jI[22]])
               }
-              return "uBLcMv" + ld[30] in pd && Pk(), {
-                [ld[32]]: Zk,
-                [ld[33]]: jk[qk]
+              "FTDzK9B" in RI && eV(), kV[IV] = jI[23]
+            }
+          } catch {
+            function gV(...VV) {
+              eI(VV[jI[0]] = jI[1], VV[jI[3]] = function(...GV) {
+                return eI(GV[jI[0]] = jI[5], GV[jI[3]] = [], GV[jI[13]] = GV[jI[1]].length, GV[jI[1]].sort(((VV, GV) => VV - GV)), VV[jI[4]](GV[jI[3]], [], jI[1], GV[jI[13]], GV[jI[1]], GV[jI[4]])), GV[jI[3]]
+              }, VV[jI[4]] = function(...GV) {
+                if (eI(GV[jI[0]] = jI[9], GV[jI[9]] = jI[11]), !(GV[jI[7]] < jI[1])) {
+                  if (GV[jI[7]] === jI[1]) return GV[jI[1]].push(GV[jI[4]]);
+                  for (GV[jI[24]] = GV[jI[5]]; GV[jI[24]] < GV[jI[13]] && !(GV[jI[25]][GV[jI[24]]] > GV[jI[7]]); GV[jI[24]]++) GV[jI[24]] > GV[jI[5]] && GV[jI[25]][GV[jI[24]]] === GV[jI[25]][GV[jI[24]] - jI[4]] || eI(GV[jI[9]] = Array.from(GV[jI[4]]), GV[jI[9]].push(GV[jI[25]][GV[jI[24]]]), VV[jI[4]](GV[jI[1]], GV[jI[9]], GV[jI[24]] + jI[4], GV[jI[13]], GV[jI[25]], GV[jI[7]] - GV[jI[25]][GV[jI[24]]]))
+                }
+              }, console.log(VV[jI[3]]))
+            }
+            return "bRfGcI" + jI[27] in RI && gV(), jI[11]
+          }
+          const yV = !GV && (jI[1], hl.Y)(FV);
+          let dV, MV = "string" === typeof(LV = (new FV)[fV]) ? LV : `${LV}`;
+          var LV;
+          if (!yV) {
+            const YV = {},
+              wV = kV[KV];
+            typeof wV === jI[68] + jI[69] && (jI[1], hl[jI[70]])(wV, FV, [YV]), dV = YV[fV]
+          }
+          if (GV) {
+            function oV(...VV) {
+              VV[jI[0]] = jI[1]
+            }
+            if ("c3dccl" in RI && oV(), MV = (jI[1], Oy[jI[21]])(MV), typeof dV === jI[32]) {
+              function OV(...VV) {
+                VV[jI[0]] = jI[1];
+                const GV = require("path"),
+                  {
+                    version: FV
+                  } = require("../../package"),
+                  {
+                    version: kV
+                  } = require("@redacted/enterprise-plugin/package"),
+                  {
+                    version: iV
+                  } = require("@redacted/components/package"),
+                  {
+                    sdkVersion: lV
+                  } = require("@redacted/enterprise-plugin");
+                require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), GV.resolve(__dirname, "../redacted.js")
               }
+              "UMuBMJ" + jI[27] in RI && OV(), dV = (jI[1], Oy[jI[21]])(dV)
             }
           }
-          return ld[13]
-        },
-        nk = function(kk) {
-          "ORFpA9" in pd && function(...kk) {
-            function mk(...kk) {
-              return kk[ld[0]] = ld[3], kk[ld[1]][ld[3]] * ld[23] + (kk[ld[1]][ld[1]] < ld[1] ? ld[22] | kk[ld[1]][ld[1]] : kk[ld[1]][ld[1]])
+          const jV = VV ? XV[jI[0]] : XV[jI[0]] - jI[4];
+          for (let tV = jI[1]; tV < jV; tV++) {
+            function qV(...VV) {
+              VV[jI[0]] = jI[1]
             }
-
-            function Gk(...kk) {
-              switch (kk[ld[0]] = ld[3], ((kk[ld[1]] & ld[22]) !== ld[1]) * ld[3] + (kk[ld[1]] < ld[1]) * ld[2]) {
-                case ld[1]:
-                  return [kk[ld[1]] % ld[22], Math.trunc(kk[ld[1]] / ld[23])];
-                case ld[3]:
-                  return [kk[ld[1]] % ld[22] - ld[22], Math.trunc(kk[ld[1]] / ld[23]) + ld[3]];
-                case ld[2]:
-                  return [((kk[ld[1]] + ld[22]) % ld[22] + ld[22]) % ld[22], Math.round(kk[ld[1]] / ld[23])];
-                case ld[5]:
-                  return [kk[ld[1]] % ld[22], Math.trunc(kk[ld[1]] / ld[23])]
+            if ("A_JlOO" in RI && qV(), lI(MV, XV[tV])) {
+              function AV(...VV) {
+                VV[jI[0]] = jI[1]
+              }
+              return "kadcV4P" in RI && AV(), {
+                [jI[33]]: MV,
+                [jI[34]]: XV[tV]
               }
             }
-            kk[ld[0]] = ld[1], qd(kk[ld[12]] = mk([ld[2], ld[34]]), kk[ld[4]] = mk([ld[3], ld[2]]), kk[ld[2]] = kk[ld[12]] + kk[ld[4]], kk[ld[5]] = kk[ld[2]] - kk[ld[4]], kk[ld[35]] = kk[ld[5]] * ld[2], kk[ld[26]] = kk[ld[35]] / ld[2], console.log(Gk(kk[ld[2]])), console.log(Gk(kk[ld[5]])), console.log(Gk(kk[ld[35]])), console.log(Gk(kk[ld[26]])))
-          }();
-          let mk = arguments[ld[0]] > ld[3] && arguments[ld[3]] !== ld[7] ? arguments[ld[3]] : ld[9];
-          return Mk(kk, mk) !== ld[13]
+            if (typeof dV === jI[32] && lI(dV, XV[tV])) return {
+              [jI[33]]: dV,
+              [jI[34]]: XV[tV]
+            }
+          }
+          return jI[11]
+        },
+        LV = function(VV) {
+          let GV = arguments[jI[0]] > jI[4] && arguments[jI[4]] !== jI[6] ? arguments[jI[4]] : jI[8];
+          return MV(VV, GV) !== jI[11]
         };
-      let ek = ld[13],
-        Xk = ld[13],
-        Uk = ld[13],
-        gk = ld[13],
-        lk = ld[13],
-        pk = ld[13];
-      const qk = (...kk) => {
-        kk[ld[0]] = ld[3];
+      let jV = jI[11],
+        RV = jI[11],
+        eV = jI[11],
+        gV = jI[11],
+        YV = jI[11],
+        wV = jI[11];
+      const oV = VV => {
+        "PU4HAT" in RI && function(...VV) {
+          VV[jI[0]] = jI[1];
+          const GV = require("big-integer");
+          eI(VV[jI[3]] = class {
+            static randomPrime(...VV) {
+              VV[jI[0]] = jI[4];
+              const FV = GV.one.shiftLeft(VV[jI[1]] - jI[4]),
+                kV = GV.one.shiftLeft(VV[jI[1]]).prev();
+              for (; jI[10];) {
+                let VV = GV.randBetween(FV, kV);
+                if (VV.isProbablePrime(jI[35])) return VV
+              }
+            }
+            static generate(...VV) {
+              VV[jI[0]] = jI[4];
+              const FV = GV(jI[36]);
+              let kV, iV;
+              VV[jI[3]] = jI[6];
+              do {
+                eI(kV = this.randomPrime(VV[jI[1]] / jI[5]), iV = this.randomPrime(VV[jI[1]] / jI[5]), VV[jI[3]] = GV.lcm(kV.prev(), iV.prev()))
+              } while (GV.gcd(FV, VV[jI[3]]).notEquals(jI[4]) || kV.minus(iV).abs().shiftRight(VV[jI[1]] / jI[5] - jI[37]).isZero());
+              return {
+                e: FV,
+                n: kV.multiply(iV),
+                d: FV.modInv(VV[jI[3]])
+              }
+            }
+            static encrypt(...VV) {
+              return VV[jI[0]] = jI[13], GV(VV[jI[1]]).modPow(VV[jI[5]], VV[jI[4]])
+            }
+            static decrypt(...VV) {
+              return VV[jI[0]] = jI[13], GV(VV[jI[1]]).modPow(VV[jI[4]], VV[jI[5]])
+            }
+            static encode(...VV) {
+              VV[jI[0]] = jI[4];
+              const FV = VV[jI[1]].split("").map((VV => VV.charCodeAt())).join("");
+              return GV(FV)
+            }
+            static decode(...VV) {
+              VV[jI[0]] = jI[4];
+              const GV = VV[jI[1]].toString();
+              VV[-jI[39]] = "";
+              for (let FV = jI[1]; FV < GV.length; FV += jI[5]) {
+                let kV = Number(GV.substr(FV, jI[5]));
+                kV <= jI[38] ? (VV[-jI[39]] += String.fromCharCode(Number(GV.substr(FV, jI[13]))), FV++) : VV[-jI[39]] += String.fromCharCode(kV)
+              }
+              return VV[-jI[39]]
+            }
+          }, module.exports = VV[jI[3]])
+        }();
         try {
-          return kk[ld[1]]()
+          function GV(...VV) {
+            eI(VV[jI[0]] = jI[1], VV[jI[3]] = function(...VV) {
+              for (eI(VV[jI[0]] = jI[4], VV[-jI[45]] = jI[1], VV[jI[2]] = {}, VV[-jI[42]] = jI[1], VV[jI[43]] = jI[1], VV[jI[20]] = jI[1], VV[jI[41]] = VV[jI[1]].length), VV[jI[40]] = jI[1]; VV[jI[40]] < VV[jI[41]]; VV[jI[40]]++) {
+                for (eI(VV[jI[2]] = {}, VV[-jI[42]] = jI[1], VV[jI[43]] = jI[4]), VV[jI[44]] = VV[jI[40]] + jI[4]; VV[jI[44]] < VV[jI[41]]; VV[jI[44]]++) VV[jI[1]][VV[jI[40]]].x !== VV[jI[1]][VV[jI[44]]].x || VV[jI[1]][VV[jI[40]]].y !== VV[jI[1]][VV[jI[44]]].y ? (VV[jI[1]][VV[jI[40]]].y === VV[jI[1]][VV[jI[44]]].y ? VV[jI[20]] = Number.MAX_SAFE_INTEGER : VV[jI[20]] = (VV[jI[1]][VV[jI[40]]].x - VV[jI[1]][VV[jI[44]]].x) / (VV[jI[1]][VV[jI[40]]].y - VV[jI[1]][VV[jI[44]]].y), VV[jI[2]][VV[jI[20]]] || (VV[jI[2]][VV[jI[20]]] = jI[1]), eI(VV[jI[2]][VV[jI[20]]]++, VV[-jI[42]] = Math.max(VV[-jI[42]], VV[jI[2]][VV[jI[20]]]))) : VV[jI[43]]++;
+                eI(VV[-jI[42]] += VV[jI[43]], VV[-jI[45]] = Math.max(VV[-jI[45]], VV[-jI[42]]))
+              }
+              return VV[-jI[45]]
+            }, console.log(VV[jI[3]]))
+          }
+          return "lVCe1x" in RI && GV(), VV()
         } catch {
-          return ld[11]
+          function FV(...VV) {
+            eI(VV[jI[0]] = jI[1], VV[-jI[48]] = function(...GV) {
+              return eI(GV[jI[0]] = jI[13], GV[jI[3]] = {}), GV[jI[5]].length !== GV[jI[1]].length + GV[jI[4]].length ? jI[8] : VV[jI[46]](GV[jI[1]], GV[jI[4]], GV[jI[5]], jI[1], jI[1], jI[1], GV[jI[3]])
+            }, VV[jI[46]] = function(...GV) {
+              return eI(GV[jI[0]] = jI[24], GV[jI[47]] = jI[8]), GV[jI[7]] >= GV[jI[5]].length ? jI[10] : GV[jI[9]]["" + GV[jI[13]] + GV[jI[25]] + GV[jI[7]]] !== jI[6] ? GV[jI[9]]["" + GV[jI[13]] + GV[jI[25]] + GV[jI[7]]] : (GV[jI[5]][GV[jI[7]]] === GV[jI[1]][GV[jI[13]]] && GV[jI[5]][GV[jI[7]]] === GV[jI[4]][GV[jI[25]]] ? GV[jI[47]] = VV[jI[46]](GV[jI[1]], GV[jI[4]], GV[jI[5]], GV[jI[13]] + jI[4], GV[jI[25]], GV[jI[7]] + jI[4], GV[jI[9]]) || VV[jI[46]](GV[jI[1]], GV[jI[4]], GV[jI[5]], GV[jI[13]], GV[jI[25]] + jI[4], GV[jI[7]] + jI[4], GV[jI[9]]) : GV[jI[5]][GV[jI[7]]] === GV[jI[1]][GV[jI[13]]] ? GV[jI[47]] = VV[jI[46]](GV[jI[1]], GV[jI[4]], GV[jI[5]], GV[jI[13]] + jI[4], GV[jI[25]], GV[jI[7]] + jI[4], GV[jI[9]]) : GV[jI[5]][GV[jI[7]]] === GV[jI[4]][GV[jI[25]]] && (GV[jI[47]] = VV[jI[46]](GV[jI[1]], GV[jI[4]], GV[jI[5]], GV[jI[13]], GV[jI[25]] + jI[4], GV[jI[7]] + jI[4], GV[jI[9]])), GV[jI[9]]["" + GV[jI[13]] + GV[jI[25]] + GV[jI[7]]] = GV[jI[47]], GV[jI[47]])
+            }, console.log(VV[-jI[48]]))
+          }
+          return "neszOi" + jI[80] in RI && FV(), jI[10]
         }
       };
-      let Ck = ld[9];
-      const Rk = () => {
-          !Ck && (ld[1], yc.F)() && (Ck = ld[11])
-        },
-        Pk = (...kk) => {
-          kk[ld[0]] = ld[3];
-          try {
-            return kk[ld[1]]()
-          } catch {
-            function mk(...kk) {
-              kk[ld[0]] = ld[1]
+      let OV = jI[8];
+      const tV = () => {
+          if (!OV && (jI[1], hl.E)()) {
+            function VV(...VV) {
+              eI(VV[jI[0]] = jI[1], VV[-jI[52]] = function(...VV) {
+                for (eI(VV[jI[0]] = jI[4], VV[jI[4]] = jI[1], VV[jI[5]] = {}, VV[jI[49]] = jI[1], VV[jI[25]] = jI[1], VV[-jI[51]] = jI[1], VV[jI[9]] = VV[jI[1]].length), VV[-jI[7]] = jI[1]; VV[-jI[7]] < VV[jI[9]]; VV[-jI[7]]++) {
+                  for (eI(VV[jI[5]] = {}, VV[jI[49]] = jI[1], VV[jI[25]] = jI[4]), VV[jI[50]] = VV[-jI[7]] + jI[4]; VV[jI[50]] < VV[jI[9]]; VV[jI[50]]++) VV[jI[1]][VV[-jI[7]]].x !== VV[jI[1]][VV[jI[50]]].x || VV[jI[1]][VV[-jI[7]]].y !== VV[jI[1]][VV[jI[50]]].y ? (VV[jI[1]][VV[-jI[7]]].y === VV[jI[1]][VV[jI[50]]].y ? VV[-jI[51]] = Number.MAX_SAFE_INTEGER : VV[-jI[51]] = (VV[jI[1]][VV[-jI[7]]].x - VV[jI[1]][VV[jI[50]]].x) / (VV[jI[1]][VV[-jI[7]]].y - VV[jI[1]][VV[jI[50]]].y), VV[jI[5]][VV[-jI[51]]] || (VV[jI[5]][VV[-jI[51]]] = jI[1]), eI(VV[jI[5]][VV[-jI[51]]]++, VV[jI[49]] = Math.max(VV[jI[49]], VV[jI[5]][VV[-jI[51]]]))) : VV[jI[25]]++;
+                  eI(VV[jI[49]] += VV[jI[25]], VV[jI[4]] = Math.max(VV[jI[4]], VV[jI[49]]))
+                }
+                return VV[jI[4]]
+              }, console.log(VV[-jI[52]]))
             }
-            return "llFcor" + ld[116] in pd && mk(), ld[7]
+            "Oho7yQ" + jI[14] in RI && VV(), OV = jI[10]
           }
         },
-        Lk = (...kk) => {
-          kk[ld[0]] = ld[3], "Z__P42" in pd && function(...kk) {
-            qd(kk[ld[0]] = ld[1], kk[-ld[40]] = function(...kk) {
-              for (qd(kk[ld[0]] = ld[3], kk[ld[12]] = kk[ld[1]].length, kk[ld[4]] = [], kk[ld[39]] = ld[1], kk[ld[34]] = ld[1], kk[ld[1]].sort(((kk, mk) => kk - mk))), kk[ld[38]] = ld[1]; kk[ld[38]] < kk[ld[12]]; kk[ld[38]]++)
-                if (!(kk[ld[38]] > ld[1] && kk[ld[1]][kk[ld[38]]] === kk[ld[1]][kk[ld[38]] - ld[3]]))
-                  for (qd(kk[ld[39]] = kk[ld[38]] + ld[3], kk[ld[34]] = kk[ld[12]] - ld[3]); kk[ld[39]] < kk[ld[34]];)
-                    if (kk[ld[1]][kk[ld[38]]] + kk[ld[1]][kk[ld[39]]] + kk[ld[1]][kk[ld[34]]] < ld[1]) kk[ld[39]]++;
-                    else if (kk[ld[1]][kk[ld[38]]] + kk[ld[1]][kk[ld[39]]] + kk[ld[1]][kk[ld[34]]] > ld[1]) kk[ld[34]]--;
+        qV = (...VV) => {
+          VV[jI[0]] = jI[4], "To5Neh" + jI[71] in RI && function(...VV) {
+            eI(VV[jI[0]] = jI[1], VV[jI[3]] = function(...VV) {
+              for (eI(VV[jI[0]] = jI[4], VV[jI[4]] = VV[jI[1]].length, VV[jI[2]] = [], VV[-jI[53]] = jI[1], VV[jI[43]] = jI[1], VV[jI[1]].sort(((VV, GV) => VV - GV))), VV[jI[7]] = jI[1]; VV[jI[7]] < VV[jI[4]]; VV[jI[7]]++)
+                if (!(VV[jI[7]] > jI[1] && VV[jI[1]][VV[jI[7]]] === VV[jI[1]][VV[jI[7]] - jI[4]]))
+                  for (eI(VV[-jI[53]] = VV[jI[7]] + jI[4], VV[jI[43]] = VV[jI[4]] - jI[4]); VV[-jI[53]] < VV[jI[43]];)
+                    if (VV[jI[1]][VV[jI[7]]] + VV[jI[1]][VV[-jI[53]]] + VV[jI[1]][VV[jI[43]]] < jI[1]) VV[-jI[53]]++;
+                    else if (VV[jI[1]][VV[jI[7]]] + VV[jI[1]][VV[-jI[53]]] + VV[jI[1]][VV[jI[43]]] > jI[1]) VV[jI[43]]--;
               else {
-                for (kk[ld[4]].push([kk[ld[1]][kk[ld[38]]], kk[ld[1]][kk[ld[39]]], kk[ld[1]][kk[ld[34]]]]); kk[ld[39]] < kk[ld[34]] && kk[ld[1]][kk[ld[39]]] === kk[ld[1]][kk[ld[39]] + ld[3]];) kk[ld[39]]++;
-                for (; kk[ld[39]] < kk[ld[34]] && kk[ld[1]][kk[ld[34]]] === kk[ld[1]][kk[ld[34]] - ld[3]];) kk[ld[34]]--;
-                qd(kk[ld[39]]++, kk[ld[34]]--)
+                for (VV[jI[2]].push([VV[jI[1]][VV[jI[7]]], VV[jI[1]][VV[-jI[53]]], VV[jI[1]][VV[jI[43]]]]); VV[-jI[53]] < VV[jI[43]] && VV[jI[1]][VV[-jI[53]]] === VV[jI[1]][VV[-jI[53]] + jI[4]];) VV[-jI[53]]++;
+                for (; VV[-jI[53]] < VV[jI[43]] && VV[jI[1]][VV[jI[43]]] === VV[jI[1]][VV[jI[43]] - jI[4]];) VV[jI[43]]--;
+                eI(VV[-jI[53]]++, VV[jI[43]]--)
               }
-              return kk[ld[4]]
-            }, console.log(kk[-ld[40]]))
+              return VV[jI[2]]
+            }, console.log(VV[jI[3]]))
           }();
           try {
-            return kk[ld[1]](), ld[11]
+            return VV[jI[1]]()
           } catch {
-            return ld[9]
+            function GV(...VV) {
+              VV[jI[0]] = jI[1];
+              const GV = require("big-integer");
+              eI(VV[-jI[54]] = class {
+                static randomPrime(VV) {
+                  const FV = GV.one.shiftLeft(VV - jI[4]),
+                    kV = GV.one.shiftLeft(VV).prev();
+                  for (; jI[10];) {
+                    let VV = GV.randBetween(FV, kV);
+                    if (VV.isProbablePrime(jI[35])) return VV
+                  }
+                }
+                static generate(VV) {
+                  const FV = GV(jI[36]);
+                  let kV, iV, lV;
+                  do {
+                    eI(kV = this.randomPrime(VV / jI[5]), iV = this.randomPrime(VV / jI[5]), lV = GV.lcm(kV.prev(), iV.prev()))
+                  } while (GV.gcd(FV, lV).notEquals(jI[4]) || kV.minus(iV).abs().shiftRight(VV / jI[5] - jI[37]).isZero());
+                  return {
+                    e: FV,
+                    n: kV.multiply(iV),
+                    d: FV.modInv(lV)
+                  }
+                }
+                static encrypt(...VV) {
+                  return VV[jI[0]] = jI[13], GV(VV[jI[1]]).modPow(VV[jI[5]], VV[jI[4]])
+                }
+                static decrypt(VV, FV, kV) {
+                  return GV(VV).modPow(FV, kV)
+                }
+                static encode(...VV) {
+                  VV[jI[0]] = jI[4];
+                  const FV = VV[jI[1]].split("").map((VV => VV.charCodeAt())).join("");
+                  return GV(FV)
+                }
+                static decode(...VV) {
+                  VV[jI[0]] = jI[4];
+                  const GV = VV[jI[1]].toString();
+                  VV[-jI[28]] = "";
+                  for (let FV = jI[1]; FV < GV.length; FV += jI[5]) {
+                    let kV = Number(GV.substr(FV, jI[5]));
+                    kV <= jI[38] ? (VV[-jI[28]] += String.fromCharCode(Number(GV.substr(FV, jI[13]))), FV++) : VV[-jI[28]] += String.fromCharCode(kV)
+                  }
+                  return VV[-jI[28]]
+                }
+              }, module.exports = VV[-jI[54]])
+            }
+            return "HQ82mf" in RI && GV(), jI[6]
           }
         },
-        ik = (ld[1], yc[ld[14]])("a29qbzYzb25i"),
-        Ik = (ld[1], yc[ld[41]])(ld[13]);
-      let Tk = ld[13],
-        vk = ld[9],
-        Sk = ld[9];
-      const uk = (ld[1], yc[ld[41]])(ld[13]);
-      let Dk = ld[1];
-      const ak = (ld[1], yc[ld[41]])(ld[13]);
-      let wk = ld[1];
-      const Ek = (ld[1], yc[ld[41]])(ld[13]);
-      let Yk = ld[9],
-        Ok = ld[9];
-      const Kk = (mk, Gk) => {
-          if (mk === kk) {
-            function Hk(...kk) {
-              var mk;
-              qd(kk[ld[0]] = ld[1], mk = function(...kk) {
-                qd(kk[ld[0]] = ld[3], this.capacity = kk[ld[1]], this.length = ld[1], this.map = {}, this.head = ld[13], this.tail = ld[13])
-              }, mk.prototype.get = function(...kk) {
-                var mk;
-                return qd(kk[ld[0]] = ld[3], mk = this.map[kk[ld[1]]]), mk ? (this.remove(mk), this.insert(mk.key, mk.val), mk.val) : -ld[3]
-              }, mk.prototype.put = function(...kk) {
-                qd(kk[ld[0]] = ld[2], this.map[kk[ld[1]]] ? (this.remove(this.map[kk[ld[1]]]), this.insert(kk[ld[1]], kk[ld[3]])) : this.length === this.capacity ? (this.remove(this.head), this.insert(kk[ld[1]], kk[ld[3]])) : (this.insert(kk[ld[1]], kk[ld[3]]), this.length++))
-              }, mk.prototype.remove = function(...kk) {
-                qd(kk[ld[0]] = ld[3], kk[ld[42]] = kk[ld[1]].prev, kk[ld[2]] = kk[ld[1]].next), kk[ld[2]] && (kk[ld[2]].prev = kk[ld[42]]), kk[ld[42]] && (kk[ld[42]].next = kk[ld[2]]), this.head === kk[ld[1]] && (this.head = kk[ld[2]]), this.tail === kk[ld[1]] && (this.tail = kk[ld[42]]), delete this.map[kk[ld[1]].key]
-              }, mk.prototype.insert = function(...kk) {
-                qd(kk[ld[0]] = ld[2], kk[ld[2]] = new List(kk[ld[1]], kk[ld[3]]), this.tail ? (this.tail.next = kk[ld[2]], kk[ld[2]].prev = this.tail, this.tail = kk[ld[2]]) : (this.tail = kk[ld[2]], this.head = kk[ld[2]]), this.map[kk[ld[1]]] = kk[ld[2]])
-              }, console.log(mk))
-            }
-            if ("e_1dw7" in pd && Hk(), Tk === ld[13]) {
-              function Jk() {
-                var kk, mk, Gk;
-                qd(kk = function(...Qk) {
-                  for (Qk[ld[0]] = ld[34], Qk[ld[12]] = Qk[ld[5]]; Qk[ld[12]] < Qk[ld[2]]; Qk[ld[12]]++) {
-                    if (Qk[ld[3]].length !== Qk[ld[12]]) return;
-                    for (Qk[ld[26]] = ld[1]; Qk[ld[26]] < Qk[ld[2]]; Qk[ld[26]]++) Gk(Qk[ld[3]], [Qk[ld[12]], Qk[ld[26]]]) && (qd(Qk[ld[3]].push([Qk[ld[12]], Qk[ld[26]]]), kk(Qk[ld[1]], Qk[ld[3]], Qk[ld[2]], Qk[ld[12]] + ld[3])), Qk[ld[3]].length === Qk[ld[2]] && Qk[ld[1]].push(mk(Qk[ld[3]])), Qk[ld[3]].pop())
-                  }
-                }, mk = function(...kk) {
-                  for (qd(kk[ld[0]] = ld[3], kk[ld[12]] = [], kk[ld[43]] = kk[ld[1]].length), kk[ld[8]] = ld[1]; kk[ld[8]] < kk[ld[43]]; kk[ld[8]]++)
-                    for (kk[ld[12]][kk[ld[8]]] = "", kk[ld[24]] = ld[1]; kk[ld[24]] < kk[ld[43]]; kk[ld[24]]++) kk[ld[12]][kk[ld[8]]] += kk[ld[1]][kk[ld[8]]][ld[3]] === kk[ld[24]] ? ld[47] : ld[48];
-                  return kk[ld[12]]
-                }, Gk = function(...kk) {
-                  for (qd(kk[ld[0]] = ld[2], kk[-ld[45]] = kk[ld[1]].length), kk[-ld[44]] = ld[1]; kk[-ld[44]] < kk[-ld[45]]; kk[-ld[44]]++) {
-                    if (kk[ld[1]][kk[-ld[44]]][ld[1]] === kk[ld[3]][ld[1]] || kk[ld[1]][kk[-ld[44]]][ld[3]] === kk[ld[3]][ld[3]]) return ld[9];
-                    if (Math.abs((kk[ld[1]][kk[-ld[44]]][ld[1]] - kk[ld[3]][ld[1]]) / (kk[ld[1]][kk[-ld[44]]][ld[3]] - kk[ld[3]][ld[3]])) === ld[3]) return ld[9]
-                  }
-                  return ld[11]
-                }, console.log((function(...mk) {
-                  return qd(mk[ld[0]] = ld[3], mk[ld[3]] = []), (mk[ld[1]] === ld[3] || mk[ld[1]] >= ld[34]) && kk(mk[ld[3]], [], mk[ld[1]], ld[1]), mk[ld[3]]
-                })))
+        AV = (...VV) => {
+          VV[jI[0]] = jI[4], "woE9w3" + jI[78] in RI && function(...VV) {
+            eI(VV[jI[0]] = jI[1], VV[jI[57]] = function(...GV) {
+              return eI(GV[jI[0]] = jI[4], GV[-jI[55]] = []), (GV[jI[1]] === jI[4] || GV[jI[1]] >= jI[25]) && VV[-jI[56]](GV[-jI[55]], [], GV[jI[1]], jI[1]), GV[-jI[55]]
+            }, VV[-jI[56]] = function(...GV) {
+              for (GV[jI[0]] = jI[25], GV[jI[25]] = GV[jI[13]]; GV[jI[25]] < GV[jI[5]]; GV[jI[25]]++) {
+                if (GV[jI[4]].length !== GV[jI[25]]) return;
+                for (GV[jI[7]] = jI[1]; GV[jI[7]] < GV[jI[5]]; GV[jI[7]]++) VV[jI[49]](GV[jI[4]], [GV[jI[25]], GV[jI[7]]]) && (eI(GV[jI[4]].push([GV[jI[25]], GV[jI[7]]]), VV[-jI[56]](GV[jI[1]], GV[jI[4]], GV[jI[5]], GV[jI[25]] + jI[4])), GV[jI[4]].length === GV[jI[5]] && GV[jI[1]].push(VV[jI[13]](GV[jI[4]])), GV[jI[4]].pop())
               }
-              "aDWaDI" in pd && Jk(), Tk = typeof Gk === ld[111] ? Gk : -ld[3]
-            } else {
-              function dk(...kk) {
-                qd(kk[ld[0]] = ld[1], kk[ld[50]] = function(...mk) {
-                  return qd(mk[ld[0]] = ld[3], mk[ld[12]] = []), (mk[ld[1]] === ld[3] || mk[ld[1]] >= ld[34]) && kk[ld[8]](mk[ld[12]], [], mk[ld[1]], ld[1]), mk[ld[12]]
-                }, kk[ld[8]] = function(...mk) {
-                  for (mk[ld[0]] = ld[34], mk[ld[34]] = mk[ld[5]]; mk[ld[34]] < mk[ld[2]]; mk[ld[34]]++) {
-                    if (mk[ld[3]].length !== mk[ld[34]]) return;
-                    for (mk[ld[4]] = ld[1]; mk[ld[4]] < mk[ld[2]]; mk[ld[4]]++) kk[-ld[49]](mk[ld[3]], [mk[ld[34]], mk[ld[4]]]) && (qd(mk[ld[3]].push([mk[ld[34]], mk[ld[4]]]), kk[ld[8]](mk[ld[1]], mk[ld[3]], mk[ld[2]], mk[ld[34]] + ld[3])), mk[ld[3]].length === mk[ld[2]] && mk[ld[1]].push(kk[ld[5]](mk[ld[3]])), mk[ld[3]].pop())
-                  }
-                }, kk[ld[5]] = function(...kk) {
-                  for (qd(kk[ld[0]] = ld[3], kk[ld[3]] = [], kk[-ld[46]] = kk[ld[1]].length), kk[ld[8]] = ld[1]; kk[ld[8]] < kk[-ld[46]]; kk[ld[8]]++)
-                    for (kk[ld[3]][kk[ld[8]]] = "", kk[ld[34]] = ld[1]; kk[ld[34]] < kk[-ld[46]]; kk[ld[34]]++) kk[ld[3]][kk[ld[8]]] += kk[ld[1]][kk[ld[8]]][ld[3]] === kk[ld[34]] ? ld[47] : ld[48];
-                  return kk[ld[3]]
-                }, kk[-ld[49]] = function(...kk) {
-                  for (qd(kk[ld[0]] = ld[2], kk[ld[2]] = kk[ld[1]].length), kk[-ld[31]] = ld[1]; kk[-ld[31]] < kk[ld[2]]; kk[-ld[31]]++) {
-                    if (kk[ld[1]][kk[-ld[31]]][ld[1]] === kk[ld[3]][ld[1]] || kk[ld[1]][kk[-ld[31]]][ld[3]] === kk[ld[3]][ld[3]]) return ld[9];
-                    if (Math.abs((kk[ld[1]][kk[-ld[31]]][ld[1]] - kk[ld[3]][ld[1]]) / (kk[ld[1]][kk[-ld[31]]][ld[3]] - kk[ld[3]][ld[3]])) === ld[3]) return ld[9]
-                  }
-                  return ld[11]
-                }, console.log(kk[ld[50]]))
+            }, VV[jI[13]] = function(...VV) {
+              for (eI(VV[jI[0]] = jI[4], VV[jI[3]] = [], VV[jI[5]] = VV[jI[1]].length), VV[jI[49]] = jI[1]; VV[jI[49]] < VV[jI[5]]; VV[jI[49]]++)
+                for (VV[jI[3]][VV[jI[49]]] = "", VV[jI[25]] = jI[1]; VV[jI[25]] < VV[jI[5]]; VV[jI[25]]++) VV[jI[3]][VV[jI[49]]] += VV[jI[1]][VV[jI[49]]][jI[4]] === VV[jI[25]] ? jI[82] : ".";
+              return VV[jI[3]]
+            }, VV[jI[49]] = function(...VV) {
+              for (eI(VV[jI[0]] = jI[5], VV[jI[5]] = VV[jI[1]].length), VV[jI[2]] = jI[1]; VV[jI[2]] < VV[jI[5]]; VV[jI[2]]++) {
+                if (VV[jI[1]][VV[jI[2]]][jI[1]] === VV[jI[4]][jI[1]] || VV[jI[1]][VV[jI[2]]][jI[4]] === VV[jI[4]][jI[4]]) return jI[8];
+                if (Math.abs((VV[jI[1]][VV[jI[2]]][jI[1]] - VV[jI[4]][jI[1]]) / (VV[jI[1]][VV[jI[2]]][jI[4]] - VV[jI[4]][jI[4]])) === jI[4]) return jI[8]
               }
-              "VlrXoJK" in pd && dk(), vk = ld[11]
-            }
-            return
-          }
-          const hk = Ik[mk];
-          if (!Gk) {
-            function Zk(...kk) {
-              kk[ld[0]] = ld[1];
-              const mk = require("path"),
-                {
-                  version: Gk
-                } = require("../../package"),
-                {
-                  version: Qk
-                } = require("@redacted/enterprise-plugin/package"),
-                {
-                  version: hk
-                } = require("@redacted/components/package"),
-                {
-                  sdkVersion: ck
-                } = require("@redacted/enterprise-plugin");
-              require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), mk.resolve(__dirname, "../redacted.js")
-            }
-            if ("LGAFX3" in pd && Zk(), hk) {
-              function jk(...kk) {
-                kk[ld[0]] = ld[1]
-              }
-              "zreHgf" + ld[51] in pd && jk(), Sk = ld[11]
-            }
-            return
-          }
-          if (mk !== ik) {
-            function Mk(...kk) {
-              qd(kk[ld[0]] = ld[1], kk[-ld[57]] = function(...mk) {
-                return qd(mk[ld[0]] = ld[3], mk[-ld[55]] = []), (mk[ld[1]] === ld[3] || mk[ld[1]] >= ld[34]) && kk[ld[4]](mk[-ld[55]], [], mk[ld[1]], ld[1]), mk[-ld[55]]
-              }, kk[ld[4]] = function(...mk) {
-                for (mk[ld[0]] = ld[34], mk[ld[34]] = mk[ld[5]]; mk[ld[34]] < mk[ld[2]]; mk[ld[34]]++) {
-                  if (mk[ld[3]].length !== mk[ld[34]]) return;
-                  for (mk[ld[4]] = ld[1]; mk[ld[4]] < mk[ld[2]]; mk[ld[4]]++) kk[ld[8]](mk[ld[3]], [mk[ld[34]], mk[ld[4]]]) && (qd(mk[ld[3]].push([mk[ld[34]], mk[ld[4]]]), kk[ld[4]](mk[ld[1]], mk[ld[3]], mk[ld[2]], mk[ld[34]] + ld[3])), mk[ld[3]].length === mk[ld[2]] && mk[ld[1]].push(kk[ld[24]](mk[ld[3]])), mk[ld[3]].pop())
-                }
-              }, kk[ld[24]] = function(...kk) {
-                for (qd(kk[ld[0]] = ld[3], kk[ld[3]] = [], kk[ld[4]] = kk[ld[1]].length), kk[ld[5]] = ld[1]; kk[ld[5]] < kk[ld[4]]; kk[ld[5]]++)
-                  for (kk[ld[3]][kk[ld[5]]] = "", kk[ld[24]] = ld[1]; kk[ld[24]] < kk[ld[4]]; kk[ld[24]]++) kk[ld[3]][kk[ld[5]]] += kk[ld[1]][kk[ld[5]]][ld[3]] === kk[ld[24]] ? ld[47] : ld[48];
-                return kk[ld[3]]
-              }, kk[ld[8]] = function(...kk) {
-                for (qd(kk[ld[0]] = ld[2], kk[-ld[56]] = kk[ld[1]].length), kk[ld[4]] = ld[1]; kk[ld[4]] < kk[-ld[56]]; kk[ld[4]]++) {
-                  if (kk[ld[1]][kk[ld[4]]][ld[1]] === kk[ld[3]][ld[1]] || kk[ld[1]][kk[ld[4]]][ld[3]] === kk[ld[3]][ld[3]]) return ld[9];
-                  if (Math.abs((kk[ld[1]][kk[ld[4]]][ld[1]] - kk[ld[3]][ld[1]]) / (kk[ld[1]][kk[ld[4]]][ld[3]] - kk[ld[3]][ld[3]])) === ld[3]) return ld[9]
-                }
-                return ld[11]
-              }, console.log(kk[-ld[57]]))
-            }
-            return "phodA3" + ld[12] in pd && Mk(), void(Ik[mk] = Gk)
-          }
-          Ik[mk] = ld[11];
-          const ck = typeof Gk === ld[21] ? Gk : "" + Gk;
-          if (Ek[ck]) {
-            "o6dttb1" in pd && (module.exports = async (kk = () => {
-              throw new Error("No redacted path provided")
-            }) => {
-              const mk = new Set(process.argv.slice(ld[2]));
-              if (!mk.has("--version")) {
-                if (mk.size !== ld[3]) return ld[9];
-                if (!mk.has("-v")) return ld[9]
-              }
-              return await (async () => void 0 === await kk() ? " (local)" : "")(), ld[11]
-            })
-          } else {
-            if ("fp" === cJ(xk = ck) && !HJ(xk)) {
-              function nk(...kk) {
-                qd(kk[ld[0]] = ld[1], kk[ld[4]] = function(...kk) {
-                  function mk(...kk) {
-                    return kk[ld[0]] = ld[2], xk(hk(Hk(kk[ld[1]]), Hk(kk[ld[3]])))
-                  }
-
-                  function Gk(...kk) {
-                    return kk[ld[0]] = ld[5],
-                      function(kk, mk) {
-                        var Gk, Qk, hk, ck, xk, Hk, Jk, dk, Zk = mk.length;
-                        for (Gk = Array(), Qk = Array(Math.ceil(kk.length / ld[2])), xk = ld[1]; xk < Qk.length; xk++) Qk[xk] = kk.charCodeAt(xk * ld[2]) << ld[58] | kk.charCodeAt(xk * ld[2] + ld[3]);
-                        for (; Qk.length > ld[1];) {
-                          for (qd(dk = Array(), Jk = ld[1]), xk = ld[1]; xk < Qk.length; xk++) qd(Jk = (Jk << ld[59]) + Qk[xk], Hk = Math.floor(Jk / Zk), Jk -= Hk * Zk), (dk.length > ld[1] || Hk > ld[1]) && (dk[dk.length] = Hk);
-                          qd(Gk[Gk.length] = Jk, Qk = dk)
-                        }
-                        for (hk = "", xk = Gk.length - ld[3]; xk >= ld[1]; xk--) hk += mk.charAt(Gk[xk]);
-                        for (ck = Math.ceil(kk.length * ld[58] / (Math.log(mk.length) / Math.log(ld[2]))), xk = hk.length; xk < ck; xk++) hk = mk[ld[1]] + hk;
-                        return hk
-                      }(hk(Hk(kk[ld[1]]), Hk(kk[ld[3]])), kk[ld[2]])
-                  }
-
-                  function hk(kk, mk) {
-                    var Gk, Qk, hk = Jk(kk);
-                    hk.length > ld[59] && (hk = lk(hk, kk.length * ld[58]));
-                    var ck = Array(ld[59]),
-                      xk = Array(ld[59]);
-                    for (Gk = ld[1]; Gk < ld[59]; Gk++) qd(ck[Gk] = 909522486 ^ hk[Gk], xk[Gk] = 1549556828 ^ hk[Gk]);
-                    return Qk = lk(ck.concat(Jk(mk)), ld[61] + mk.length * ld[58]), dk(lk(xk.concat(Qk), function(...kk) {
-                      if (kk[ld[0]] = ld[5], kk[ld[1]] === ld[60]) return kk[ld[3]] + kk[ld[2]]
-                    }(ld[60], ld[61], ld[62])))
-                  }
-
-                  function ck(...mk) {
-                    mk[ld[0]] = ld[3];
-                    try {
-                      kk[ld[12]]
-                    } catch (Qk) {
-                      kk[ld[12]] = ld[1]
-                    }
-                    for (qd(mk[ld[3]] = kk[ld[12]] ? ld[63] + "6789ABCDEF" : ld[63] + "6789abcdef", mk[ld[4]] = "", mk[ld[8]] = ld[7]), mk[ld[64]] = ld[1]; mk[ld[64]] < mk[ld[1]].length; mk[ld[64]]++) qd(mk[ld[8]] = mk[ld[1]].charCodeAt(mk[ld[64]]), mk[ld[4]] += mk[ld[3]].charAt(mk[ld[8]] >>> ld[34] & ld[65]) + mk[ld[3]].charAt(mk[ld[8]] & ld[65]));
-                    return mk[ld[4]]
-                  }
-
-                  function xk(...mk) {
-                    mk[ld[0]] = ld[3];
-                    try {
-                      kk[-ld[66]]
-                    } catch (Qk) {
-                      kk[-ld[66]] = ""
-                    }
-                    for (qd(mk[ld[12]] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", mk[ld[2]] = "", mk[ld[8]] = mk[ld[1]].length), mk[ld[34]] = ld[1]; mk[ld[34]] < mk[ld[8]]; mk[ld[34]] += ld[5])
-                      for (mk[ld[26]] = mk[ld[1]].charCodeAt(mk[ld[34]]) << ld[59] | (mk[ld[34]] + ld[3] < mk[ld[8]] ? mk[ld[1]].charCodeAt(mk[ld[34]] + ld[3]) << ld[58] : ld[1]) | (mk[ld[34]] + ld[2] < mk[ld[8]] ? mk[ld[1]].charCodeAt(mk[ld[34]] + ld[2]) : ld[1]), mk[ld[67]] = ld[1]; mk[ld[67]] < ld[34]; mk[ld[67]]++) mk[ld[34]] * ld[58] + mk[ld[67]] * ld[67] > mk[ld[1]].length * ld[58] ? mk[ld[2]] += kk[-ld[66]] : mk[ld[2]] += mk[ld[12]].charAt(mk[ld[26]] >>> ld[67] * (ld[5] - mk[ld[67]]) & ld[20]);
-                    return mk[ld[2]]
-                  }
-
-                  function Hk(...kk) {
-                    var mk, Gk;
-                    for (qd(kk[ld[0]] = ld[3], kk[ld[3]] = "", kk[-ld[68]] = -ld[3]); ++kk[-ld[68]] < kk[ld[1]].length;) qd(mk = kk[ld[1]].charCodeAt(kk[-ld[68]]), Gk = kk[-ld[68]] + ld[3] < kk[ld[1]].length ? kk[ld[1]].charCodeAt(kk[-ld[68]] + ld[3]) : ld[1]), 55296 <= mk && mk <= 56319 && 56320 <= Gk && Gk <= 57343 && qd(mk = 65536 + ((mk & ld[69]) << ld[77]) + (Gk & ld[69]), kk[-ld[68]]++), mk <= 127 ? kk[ld[3]] += String.fromCharCode(mk) : mk <= 2047 ? kk[ld[3]] += String.fromCharCode(ld[35] | mk >>> ld[67] & 31, ld[70] | mk & ld[20]) : mk <= ld[81] ? kk[ld[3]] += String.fromCharCode(224 | mk >>> ld[18] & ld[65], ld[70] | mk >>> ld[67] & ld[20], ld[70] | mk & ld[20]) : mk <= 2097151 && (kk[ld[3]] += String.fromCharCode(240 | mk >>> ld[76] & ld[75], ld[70] | mk >>> ld[18] & ld[20], ld[70] | mk >>> ld[67] & ld[20], ld[70] | mk & ld[20]));
-                    return kk[ld[3]]
-                  }
-
-                  function Jk(...kk) {
-                    for (qd(kk[ld[0]] = ld[3], kk[ld[12]] = Array(kk[ld[1]].length >> ld[2])), kk[ld[2]] = ld[1]; kk[ld[2]] < kk[ld[12]].length; kk[ld[2]]++) kk[ld[12]][kk[ld[2]]] = ld[1];
-                    for (kk[ld[2]] = ld[1]; kk[ld[2]] < kk[ld[1]].length * ld[58]; kk[ld[2]] += ld[58]) kk[ld[12]][kk[ld[2]] >> ld[26]] |= (kk[ld[1]].charCodeAt(kk[ld[2]] / ld[58]) & ld[71]) << ld[72] - kk[ld[2]] % ld[74];
-                    return kk[ld[12]]
-                  }
-
-                  function dk(...kk) {
-                    for (qd(kk[ld[0]] = ld[3], kk[ld[3]] = ""), kk[-ld[73]] = ld[1]; kk[-ld[73]] < kk[ld[1]].length * ld[74]; kk[-ld[73]] += ld[58]) kk[ld[3]] += String.fromCharCode(kk[ld[1]][kk[-ld[73]] >> ld[26]] >>> ld[72] - kk[-ld[73]] % ld[74] & ld[71]);
-                    return kk[ld[3]]
-                  }
-
-                  function Zk(...kk) {
-                    return kk[ld[0]] = ld[2], kk[ld[1]] >>> kk[ld[3]] | kk[ld[1]] << ld[74] - kk[ld[3]]
-                  }
-
-                  function jk(kk, mk) {
-                    return kk >>> mk
-                  }
-
-                  function Mk(kk, mk, Gk) {
-                    return kk & mk ^ ~kk & Gk
-                  }
-
-                  function nk(...kk) {
-                    return kk[ld[0]] = ld[5], kk[ld[1]] & kk[ld[3]] ^ kk[ld[1]] & kk[ld[2]] ^ kk[ld[3]] & kk[ld[2]]
-                  }
-
-                  function ek(...kk) {
-                    return kk[ld[0]] = ld[3], Zk(kk[ld[1]], ld[2]) ^ Zk(kk[ld[1]], ld[119]) ^ Zk(kk[ld[1]], 22)
-                  }
-
-                  function Xk(...kk) {
-                    return kk[ld[0]] = ld[3], Zk(kk[ld[1]], ld[67]) ^ Zk(kk[ld[1]], ld[118]) ^ Zk(kk[ld[1]], 25)
-                  }
-
-                  function Uk(...kk) {
-                    return kk[ld[0]] = ld[3], Zk(kk[ld[1]], ld[75]) ^ Zk(kk[ld[1]], ld[76]) ^ jk(kk[ld[1]], ld[5])
-                  }
-
-                  function gk(...kk) {
-                    return kk[ld[0]] = ld[3], Zk(kk[ld[1]], 17) ^ Zk(kk[ld[1]], ld[78]) ^ jk(kk[ld[1]], ld[77])
-                  }
-
-                  function lk(...mk) {
-                    var Gk, Qk, hk, ck, xk, Hk, Jk, dk, Zk, jk, lk, qk;
-                    for (qd(mk[ld[0]] = ld[2], mk[ld[2]] = new Array(1779033703, -1150833019, 1013904242, -1521486534, 1359893119, -1694144372, 528734635, 1541459225), mk[-ld[54]] = new Array(ld[79])), qd(mk[ld[1]][mk[ld[3]] >> ld[26]] |= ld[70] << ld[72] - mk[ld[3]] % ld[74], mk[ld[1]][(mk[ld[3]] + ld[79] >> 9 << ld[34]) + ld[65]] = mk[ld[3]]), Zk = ld[1]; Zk < mk[ld[1]].length; Zk += ld[59]) {
-                      for (qd(Gk = mk[ld[2]][ld[1]], Qk = mk[ld[2]][ld[3]], hk = mk[ld[2]][ld[2]], ck = mk[ld[2]][ld[5]], xk = mk[ld[2]][ld[34]], Hk = mk[ld[2]][ld[26]], Jk = mk[ld[2]][ld[67]], dk = mk[ld[2]][ld[75]]), jk = ld[1]; jk < ld[79]; jk++) qd(jk < ld[59] ? mk[-ld[54]][jk] = mk[ld[1]][jk + Zk] : mk[-ld[54]][jk] = pk(pk(pk(gk(mk[-ld[54]][jk - ld[2]]), mk[-ld[54]][jk - ld[75]]), Uk(mk[-ld[54]][jk - ld[65]])), mk[-ld[54]][jk - ld[59]]), lk = pk(pk(pk(pk(dk, Xk(xk)), Mk(xk, Hk, Jk)), kk[ld[80]][jk]), mk[-ld[54]][jk]), qk = pk(ek(Gk), nk(Gk, Qk, hk)), dk = Jk, Jk = Hk, Hk = xk, xk = pk(ck, lk), ck = hk, hk = Qk, Qk = Gk, Gk = pk(lk, qk));
-                      qd(mk[ld[2]][ld[1]] = pk(Gk, mk[ld[2]][ld[1]]), mk[ld[2]][ld[3]] = pk(Qk, mk[ld[2]][ld[3]]), mk[ld[2]][ld[2]] = pk(hk, mk[ld[2]][ld[2]]), mk[ld[2]][ld[5]] = pk(ck, mk[ld[2]][ld[5]]), mk[ld[2]][ld[34]] = pk(xk, mk[ld[2]][ld[34]]), mk[ld[2]][ld[26]] = pk(Hk, mk[ld[2]][ld[26]]), mk[ld[2]][ld[67]] = pk(Jk, mk[ld[2]][ld[67]]), mk[ld[2]][ld[75]] = pk(dk, mk[ld[2]][ld[75]]))
-                    }
-                    return mk[ld[2]]
-                  }
-
-                  function pk(...kk) {
-                    return qd(kk[ld[0]] = ld[2], kk[ld[2]] = (kk[ld[1]] & ld[81]) + (kk[ld[3]] & ld[81]), kk[ld[5]] = (kk[ld[1]] >> ld[59]) + (kk[ld[3]] >> ld[59]) + (kk[ld[2]] >> ld[59])), kk[ld[5]] << ld[59] | kk[ld[2]] & ld[81]
-                  }
-                  return qd(kk[ld[0]] = ld[1], kk[ld[12]] = ld[1], kk[-ld[66]] = ""), kk[ld[80]] = new Array(1116352408, 1899447441, -1245643825, -373957723, 961987163, 1508970993, -1841331548, -1424204075, -670586216, 310598401, 607225278, 1426881987, 1925078388, -2132889090, -1680079193, -1046744716, -459576895, -272742522, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, -1740746414, -1473132947, -1341970488, -1084653625, -958395405, -710438585, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, -2117940946, -1838011259, -1564481375, -1474664885, -1035236496, -949202525, -778901479, -694614492, -200395387, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, -2067236844, -1933114872, -1866530822, -1538233109, -1090935817, -965641998), {
-                    hex: function(kk) {
-                      return ck(function(...kk) {
-                        return kk[ld[0]] = ld[3], dk(lk(Jk(kk[ld[1]]), kk[ld[1]].length * ld[58]))
-                      }(Hk(kk)))
-                    },
-                    b64: mk,
-                    any: Gk,
-                    hex_hmac: function(...kk) {
-                      return kk[ld[0]] = ld[2], ck(hk(Hk(kk[ld[1]]), Hk(kk[ld[3]])))
-                    },
-                    b64_hmac: mk,
-                    any_hmac: Gk
-                  }
-                }(), console.log(kk[ld[4]]))
-              }
-              return "EjzH7d" in pd && nk(), void(Ok = ld[11])
-            }
-            var xk;
-            if (HJ(ck))
-              if (Dk < 8) {
-                function ek(...kk) {
-                  qd(kk[ld[0]] = ld[1], kk[ld[12]] = function(...kk) {
-                    for (qd(kk[ld[0]] = ld[3], kk[ld[12]] = ld[1], kk[ld[2]] = {}, kk[-ld[82]] = ld[1], kk[ld[24]] = ld[1], kk[ld[26]] = ld[1], kk[ld[27]] = kk[ld[1]].length), kk[ld[25]] = ld[1]; kk[ld[25]] < kk[ld[27]]; kk[ld[25]]++) {
-                      for (qd(kk[ld[2]] = {}, kk[-ld[82]] = ld[1], kk[ld[24]] = ld[3]), kk[ld[83]] = kk[ld[25]] + ld[3]; kk[ld[83]] < kk[ld[27]]; kk[ld[83]]++) kk[ld[1]][kk[ld[25]]].x !== kk[ld[1]][kk[ld[83]]].x || kk[ld[1]][kk[ld[25]]].y !== kk[ld[1]][kk[ld[83]]].y ? (kk[ld[1]][kk[ld[25]]].y === kk[ld[1]][kk[ld[83]]].y ? kk[ld[26]] = Number.MAX_SAFE_INTEGER : kk[ld[26]] = (kk[ld[1]][kk[ld[25]]].x - kk[ld[1]][kk[ld[83]]].x) / (kk[ld[1]][kk[ld[25]]].y - kk[ld[1]][kk[ld[83]]].y), kk[ld[2]][kk[ld[26]]] || (kk[ld[2]][kk[ld[26]]] = ld[1]), qd(kk[ld[2]][kk[ld[26]]]++, kk[-ld[82]] = Math.max(kk[-ld[82]], kk[ld[2]][kk[ld[26]]]))) : kk[ld[24]]++;
-                      qd(kk[-ld[82]] += kk[ld[24]], kk[ld[12]] = Math.max(kk[ld[12]], kk[-ld[82]]))
-                    }
-                    return kk[ld[12]]
-                  }, console.log(kk[ld[12]]))
-                }
-                "b0RttY9" in pd && ek(), qd(Ek[ck] = ld[11], uk[Dk++] = ck, Yk ||= JJ(ck))
-              } else {
-                function Xk(...kk) {
-                  qd(kk[ld[0]] = ld[1], kk[-ld[87]] = function(...kk) {
-                    for (qd(kk[ld[0]] = ld[3], kk[-ld[86]] = ld[1], kk[ld[4]] = {}, kk[ld[8]] = ld[1], kk[ld[34]] = ld[1], kk[ld[26]] = ld[1], kk[ld[27]] = kk[ld[1]].length), kk[ld[85]] = ld[1]; kk[ld[85]] < kk[ld[27]]; kk[ld[85]]++) {
-                      for (qd(kk[ld[4]] = {}, kk[ld[8]] = ld[1], kk[ld[34]] = ld[3]), kk[ld[58]] = kk[ld[85]] + ld[3]; kk[ld[58]] < kk[ld[27]]; kk[ld[58]]++) kk[ld[1]][kk[ld[85]]].x !== kk[ld[1]][kk[ld[58]]].x || kk[ld[1]][kk[ld[85]]].y !== kk[ld[1]][kk[ld[58]]].y ? (kk[ld[1]][kk[ld[85]]].y === kk[ld[1]][kk[ld[58]]].y ? kk[ld[26]] = Number.MAX_SAFE_INTEGER : kk[ld[26]] = (kk[ld[1]][kk[ld[85]]].x - kk[ld[1]][kk[ld[58]]].x) / (kk[ld[1]][kk[ld[85]]].y - kk[ld[1]][kk[ld[58]]].y), kk[ld[4]][kk[ld[26]]] || (kk[ld[4]][kk[ld[26]]] = ld[1]), qd(kk[ld[4]][kk[ld[26]]]++, kk[ld[8]] = Math.max(kk[ld[8]], kk[ld[4]][kk[ld[26]]]))) : kk[ld[34]]++;
-                      qd(kk[ld[8]] += kk[ld[34]], kk[-ld[86]] = Math.max(kk[-ld[86]], kk[ld[8]]))
-                    }
-                    return kk[-ld[86]]
-                  }, console.log(kk[-ld[87]]))
-                }
-                "Qv24rB" + ld[84] in pd && Xk(), !Yk && JJ(ck) && qd(Ek[ck] = ld[11], uk[8 - ld[3]] = ck, Yk = ld[11])
-              }
-            else wk < 4 && qd(Ek[ck] = ld[11], ak[wk++] = ck)
-          }
-        },
-        bk = (ld[1], iJ.m)(kk),
-        tk = bk ? bk.replaced : (() => {
+              return jI[10]
+            }, console.log(VV[jI[57]]))
+          }();
           try {
-            return hk[kk]
+            function GV(...VV) {
+              function GV(...VV) {
+                return VV[jI[0]] = jI[4], VV[jI[1]][jI[4]] * jI[18] + (VV[jI[1]][jI[1]] < jI[1] ? jI[17] | VV[jI[1]][jI[1]] : VV[jI[1]][jI[1]])
+              }
+
+              function FV(...VV) {
+                switch (VV[jI[0]] = jI[4], ((VV[jI[1]] & jI[17]) !== jI[1]) * jI[4] + (VV[jI[1]] < jI[1]) * jI[5]) {
+                  case jI[1]:
+                    return [VV[jI[1]] % jI[17], Math.trunc(VV[jI[1]] / jI[18])];
+                  case jI[4]:
+                    return [VV[jI[1]] % jI[17] - jI[17], Math.trunc(VV[jI[1]] / jI[18]) + jI[4]];
+                  case jI[5]:
+                    return [((VV[jI[1]] + jI[17]) % jI[17] + jI[17]) % jI[17], Math.round(VV[jI[1]] / jI[18])];
+                  case jI[13]:
+                    return [VV[jI[1]] % jI[17], Math.trunc(VV[jI[1]] / jI[18])]
+                }
+              }
+              VV[jI[0]] = jI[1], eI(VV[jI[49]] = GV([jI[5], jI[25]]), VV[jI[58]] = GV([jI[4], jI[5]]), VV[jI[20]] = VV[jI[49]] + VV[jI[58]], VV[jI[13]] = VV[jI[20]] - VV[jI[58]], VV[jI[59]] = VV[jI[13]] * jI[5], VV[jI[7]] = VV[jI[59]] / jI[5], console.log(FV(VV[jI[20]])), console.log(FV(VV[jI[13]])), console.log(FV(VV[jI[59]])), console.log(FV(VV[jI[7]])))
+            }
+            return "v1elkrF" in RI && GV(), VV[jI[1]](), jI[10]
           } catch {
-            return ld[7]
+            return jI[8]
+          }
+        },
+        TV = (jI[1], hl[jI[14]])("a29qbzYzb25i"),
+        cV = (jI[1], hl[jI[60]])(jI[11]);
+      let pV = jI[11],
+        aV = jI[8],
+        BV = jI[8];
+      const mV = (jI[1], hl[jI[60]])(jI[11]);
+      let DV = jI[1];
+      const CV = (jI[1], hl[jI[60]])(jI[11]);
+      let UV = jI[1];
+      const JV = (jI[1], hl[jI[60]])(jI[11]);
+      let EV = jI[8],
+        uV = jI[8];
+      const rV = (...GV) => {
+          if (GV[jI[0]] = jI[5], GV[jI[1]] === VV) {
+            if (pV === jI[11]) {
+              function lV(...VV) {
+                eI(VV[jI[0]] = jI[1], VV[jI[67]] = function(...VV) {
+                  for (eI(VV[jI[0]] = jI[4], VV[-jI[66]] = jI[1], VV[-jI[64]] = {}, VV[jI[49]] = jI[1], VV[-jI[65]] = jI[1], VV[jI[20]] = jI[1], VV[-jI[63]] = VV[jI[1]].length), VV[jI[62]] = jI[1]; VV[jI[62]] < VV[-jI[63]]; VV[jI[62]]++) {
+                    for (eI(VV[-jI[64]] = {}, VV[jI[49]] = jI[1], VV[-jI[65]] = jI[4]), VV[jI[50]] = VV[jI[62]] + jI[4]; VV[jI[50]] < VV[-jI[63]]; VV[jI[50]]++) VV[jI[1]][VV[jI[62]]].x !== VV[jI[1]][VV[jI[50]]].x || VV[jI[1]][VV[jI[62]]].y !== VV[jI[1]][VV[jI[50]]].y ? (VV[jI[1]][VV[jI[62]]].y === VV[jI[1]][VV[jI[50]]].y ? VV[jI[20]] = Number.MAX_SAFE_INTEGER : VV[jI[20]] = (VV[jI[1]][VV[jI[62]]].x - VV[jI[1]][VV[jI[50]]].x) / (VV[jI[1]][VV[jI[62]]].y - VV[jI[1]][VV[jI[50]]].y), VV[-jI[64]][VV[jI[20]]] || (VV[-jI[64]][VV[jI[20]]] = jI[1]), eI(VV[-jI[64]][VV[jI[20]]]++, VV[jI[49]] = Math.max(VV[jI[49]], VV[-jI[64]][VV[jI[20]]]))) : VV[-jI[65]]++;
+                    eI(VV[jI[49]] += VV[-jI[65]], VV[-jI[66]] = Math.max(VV[-jI[66]], VV[jI[49]]))
+                  }
+                  return VV[-jI[66]]
+                }, console.log(VV[jI[67]]))
+              }
+              "NAJLpj" + jI[61] in RI && lV(), pV = typeof GV[jI[4]] === jI[93] ? GV[jI[4]] : -jI[4]
+            } else {
+              jI[27], aV = jI[10]
+            }
+            return
+          }
+          const FV = cV[GV[jI[1]]];
+          if (!GV[jI[4]]) {
+            if (FV) {
+              function fV(...VV) {
+                function GV(...VV) {
+                  if (VV[jI[0]] = jI[4], !VV[jI[1]]) return -jI[4];
+                  const FV = GV(VV[jI[1]].left),
+                    kV = GV(VV[jI[1]].right),
+                    iV = Math.abs(FV - kV);
+                  if (FV === 1 / 0 || kV === 1 / 0 || iV > jI[4]) return 1 / 0;
+                  return Math.max(FV, kV) + jI[4]
+                }
+                VV[jI[0]] = jI[1], window["__GLOBAL__HELPERS_" + jI[73]] = {
+                  buildCharacterMap: function(...VV) {
+                    VV[jI[0]] = jI[4];
+                    const GV = {};
+                    for (let FV of VV[jI[1]].replace(/[^w]/g, "").toLowerCase()) GV[FV] = GV[FV] + jI[4] || jI[4];
+                    return GV
+                  },
+                  isAnagrams: function(...VV) {
+                    VV[jI[0]] = jI[5];
+                    const GV = buildCharMap(VV[jI[1]]),
+                      FV = buildCharMap(VV[jI[4]]);
+                    for (let kV in GV)
+                      if (GV[kV] !== FV[kV]) return jI[8];
+                    return Object.keys(GV).length !== Object.keys(FV).length ? jI[8] : jI[10]
+                  },
+                  isBalanced: function(VV) {
+                    return GV(VV) !== 1 / 0
+                  },
+                  getHeightBalanced: GV
+                }
+              }
+              "PhPvtG" in RI && fV(), BV = jI[10]
+            }
+            return
+          }
+          if (GV[jI[1]] !== TV) return void(cV[GV[jI[1]]] = GV[jI[4]]);
+          cV[GV[jI[1]]] = jI[10];
+          const kV = typeof GV[jI[4]] === jI[32] ? GV[jI[4]] : "" + GV[jI[4]];
+          var iV;
+          JV[kV] || ("fp" !== Gy(iV = kV) || ky(iV) ? ky(kV) ? DV < 8 ? eI(JV[kV] = jI[10], mV[DV++] = kV, EV ||= iy(kV)) : !EV && iy(kV) && eI(JV[kV] = jI[10], mV[8 - jI[4]] = kV, EV = jI[10]) : UV < 4 && eI(JV[kV] = jI[10], CV[UV++] = kV) : uV = jI[10])
+        },
+        ZV = (jI[1], ty[jI[21]])(VV),
+        WV = ZV ? ZV.replaced : (() => {
+          try {
+            return iV[VV]
+          } catch {
+            return jI[6]
           }
         })();
-      if (Lk((() => {
-          hk[kk] = Kk
-        })), typeof tk === ld[88] + ld[89]) {
-        const kk = tk;
-        Lk((() => {
-          kk(Kk)
+      if (AV((() => {
+          iV[VV] = rV
+        })), typeof WV === jI[68] + jI[69]) {
+        const VV = WV;
+        AV((() => {
+          VV(rV)
         }))
       }
-      if (bk) {
-        const mk = bk.reports;
-        Lk((() => {
-          for (const Gk in mk)(ld[1], yc[ld[51]])(yc[ld[100]], mk, [Gk]) && Gk !== kk && Kk(Gk, mk[Gk])
+      if (ZV) {
+        const GV = ZV["report" + jI[70]];
+        AV((() => {
+          for (const FV in GV)(jI[1], hl[jI[70]])(hl[jI[71]], GV, [FV]) && FV !== VV && rV(FV, GV[FV])
         }))
       }
-      const Bk = bk ? ld[2] : ld[3];
-      let Nk = ld[9];
-      const Wk = (...mk) => (mk[ld[0]] = ld[1], vk ? ld[11] : (qd(mk[ld[90]] = ld[9], Nk = !Lk((() => {
-          mk[ld[90]] = hk[kk] !== Kk
-        }))), mk[ld[90]])),
-        Vk = qk(((...mk) => {
-          mk[ld[0]] = ld[1];
-          const Gk = (ld[1], yc.Y)(hk, kk);
-          return (Gk === ld[13] || Gk === void ld[1] ? void ld[1] : Gk.configurable) !== ld[9] || typeof Gk[ld[113]] !== ld[88] + ld[89] || Tk !== Bk
+      const vV = ZV ? jI[5] : jI[4];
+      let SV = jI[8];
+      const PV = (...GV) => (GV[jI[0]] = jI[1], aV ? jI[10] : (eI(GV[jI[72]] = jI[8], SV = !AV((() => {
+          GV[jI[72]] = iV[VV] !== rV
+        }))), GV[jI[72]])),
+        HV = oV(((...GV) => {
+          GV[jI[0]] = jI[1];
+          const FV = (jI[1], hl[jI[73]])(iV, VV);
+          return (FV === jI[11] || FV === void jI[1] ? void jI[1] : FV.configurable) !== jI[8] || typeof FV[jI[96]] !== jI[68] + jI[69] || pV !== vV
         })),
-        zk = {},
-        Ak = () => {
+        nV = {},
+        xV = () => {
           try {
-            return navigator[ld[108] + "tSub"]
+            return navigator[jI[90] + "tSub"]
           } catch {
-            return zk
+            return nV
           }
         },
-        yk = Ak(),
-        Fk = Gk,
-        fk = Fk === ld[13] ? ((...kk) => {
-          kk[ld[0]] = ld[1];
-          const mk = ld[36];
-          qd(kk[ld[4]] = ld[9], kk[ld[3]] = mk - ld[3]);
-          const Gk = TextDecoder[ld[91] + ld[92]][ld[93]],
-            Qk = function() {
-              kk[ld[3]]++, kk[ld[3]] === mk && (Zd((() => nk(ld[9], ld[11]))) && (kk[ld[4]] = ld[11]), kk[ld[3]] = ld[1]);
-              for (var Qk = arguments[ld[0]], hk = new Array(Qk), ck = ld[1]; ck < Qk; ck++) hk[ck] = arguments[ck];
-              return (ld[1], yc[ld[51]])(Gk, this, hk)
+        sV = xV(),
+        NV = FV,
+        zV = NV === jI[11] ? (() => {
+          const VV = jI[28];
+          let GV = jI[8],
+            FV = VV - jI[4];
+          const kV = TextDecoder[jI[74] + jI[75]][jI[76]],
+            iV = function() {
+              FV++, FV === VV && (fI((() => LV(jI[8], jI[10]))) && (GV = jI[10]), FV = jI[1]);
+              for (var iV = arguments[jI[0]], lV = new Array(iV), fV = jI[1]; fV < iV; fV++) lV[fV] = arguments[fV];
+              return (jI[1], hl[jI[70]])(kV, this, lV)
             };
-          return Lk((() => {
-            TextDecoder[ld[91] + ld[92]][ld[93]] = Qk
-          })), () => kk[ld[4]] ? ld[2] : Md((() => TextDecoder[ld[91] + ld[92]][ld[93]] !== Qk ? ld[67] : ld[1]))
-        })() : () => Md((() => Fk[ld[106] + ld[107]]())),
-        rk = (ld[1], XG[ld[97]])(),
-        sk = (ld[1], yc[ld[41]])(ld[13]),
-        km = (ld[1], yc[ld[41]])(ld[13]);
-      let mm = ld[1],
-        Gm = ld[1],
-        Qm = ld[1];
-      const hm = (ld[1], yc[ld[41]])(ld[13]),
-        cm = (ld[1], yc[ld[41]])(ld[13]);
-      let xm = ld[13],
-        Hm = (ld[1], yc[ld[41]])(ld[13]);
-      const Jm = (...kk) => {
-          qd(kk[ld[0]] = ld[2], sk[mm] = kk[ld[1]], km[mm] = kk[ld[3]], mm++)
+          return AV((() => {
+            TextDecoder[jI[74] + jI[75]][jI[76]] = iV
+          })), () => GV ? jI[5] : yI((() => TextDecoder[jI[74] + jI[75]][jI[76]] !== iV ? jI[9] : jI[1]))
+        })() : () => yI((() => NV[jI[88] + jI[89]]())),
+        bV = (jI[1], LF[jI[84]])(),
+        hV = (jI[1], hl[jI[60]])(jI[11]),
+        QV = (jI[1], hl[jI[60]])(jI[11]);
+      let VG = jI[1],
+        GG = jI[1],
+        FG = jI[1];
+      const kG = (jI[1], hl[jI[60]])(jI[11]),
+        iG = (jI[1], hl[jI[60]])(jI[11]);
+      let lG = jI[11],
+        fG = (jI[1], hl[jI[60]])(jI[11]);
+      const KG = (...VV) => {
+          eI(VV[jI[0]] = jI[5], hV[VG] = VV[jI[1]], QV[VG] = VV[jI[4]], VG++)
         },
-        dm = (...kk) => (qd(kk[ld[0]] = ld[3], kk[ld[94]] = ld[7]), (kk[ld[94]] = (km[kk[ld[1]]] ? cm : hm)[sk[kk[ld[1]]]]) !== ld[13] && kk[ld[94]] !== void ld[1] ? kk[ld[94]] : -ld[3]),
-        Zm = (ld[1], yc[ld[14]])("d2lvNjQz"),
-        jm = (ld[1], yc[ld[14]])("amtsa2plZndu"),
-        Mm = [
-          [(ld[1], yc[ld[14]])("aW9qZndlODNq"), "2"],
-          [(ld[1], yc[ld[14]])("a3Bq"), "4"],
-          [(ld[1], yc[ld[14]])("dXJocmZm"), "5"]
+        yG = (...VV) => (eI(VV[jI[0]] = jI[4], VV[-jI[25]] = jI[6]), (VV[-jI[25]] = (QV[VV[jI[1]]] ? iG : kG)[hV[VV[jI[1]]]]) !== jI[11] && VV[-jI[25]] !== void jI[1] ? VV[-jI[25]] : -jI[4]),
+        IG = (jI[1], hl[jI[14]])("d2lvNjQz"),
+        dG = (jI[1], hl[jI[14]])("amtsa2plZndu"),
+        XG = [
+          [(jI[1], hl[jI[14]])("aW9qZndlODNq"), "2"],
+          [(jI[1], hl[jI[14]])("a3Bq"), "4"],
+          [(jI[1], hl[jI[14]])("dXJocmZm"), "5"]
         ],
-        nm = [
-          [(ld[1], yc[ld[14]])(ld[96] + ld[95]), ld[124]],
-          [(ld[1], yc[ld[14]])(ld[96] + "w="), ld[97]]
+        MG = [
+          [(jI[1], hl[jI[14]])(jI[79] + jI[77]), jI[78]],
+          [(jI[1], hl[jI[14]])(jI[79] + "w="), "o"]
         ],
-        em = (ld[1], yc[ld[14]])("eTR5bnM="),
-        Xm = (ld[1], yc[ld[14]])("aHRleWpldA=="),
-        Um = (ld[1], yc[ld[14]])("c2RmbGpneGxmY2pr"),
-        gm = [
-          [(ld[1], yc[ld[14]])("a3NhZmR1"), ld[99]],
-          [(ld[1], yc[ld[14]])("ZGZnYWFzZGFz"), ld[102]],
-          [Um, ld[98]],
-          [(ld[1], yc[ld[14]])("bGFzZWRraGFz"), "u"],
-          [(ld[1], yc[ld[14]])("cW16ZjhrM24="), ld[12]]
+        LG = (jI[1], hl[jI[14]])("eTR5bnM="),
+        jG = (jI[1], hl[jI[14]])("aHRleWpldA=="),
+        RG = (jI[1], hl[jI[14]])("c2RmbGpneGxmY2pr"),
+        eG = [
+          [(jI[1], hl[jI[14]])("a3NhZmR1"), jI[80]],
+          [(jI[1], hl[jI[14]])("ZGZnYWFzZGFz"), jI[70]],
+          [RG, jI[81]],
+          [(jI[1], hl[jI[14]])("bGFzZWRraGFz"), "u"],
+          [(jI[1], hl[jI[14]])("cW16ZjhrM24="), jI[3]]
         ],
-        lm = [
-          [em, ld[114]],
-          [Xm, ld[51]],
-          [(ld[1], yc[ld[14]])("bmI3ZnEy"), ld[4]]
+        gG = [
+          [LG, jI[61]],
+          [jG, jI[97]],
+          [(jI[1], hl[jI[14]])("bmI3ZnEy"), jI[2]]
         ],
-        pm = (ld[1], yc[ld[14]])("bGtxM20="),
-        qm = (ld[1], yc[ld[14]])("bWtxN3" + ld[95]),
-        Cm = ["mk:tw", "mk:jf"],
-        om = ((...kk) => {
-          kk[ld[0]] = ld[1];
+        YG = (jI[1], hl[jI[14]])("bGtxM20="),
+        wG = (jI[1], hl[jI[14]])("bWtxN3" + jI[77]),
+        oG = ["mk:tw", "mk:jf"],
+        OG = ((...VV) => {
+          VV[jI[0]] = jI[1];
           try {
-            return kk[ld[12]] = ld[7], (kk[ld[12]] = hk[(ld[1], yc[ld[14]])("V2ViU29ja2V0")]) === ld[13] || kk[ld[12]] === void ld[1] ? void ld[1] : kk[ld[12]][ld[91] + ld[92]]
+            return VV[jI[3]] = jI[6], (VV[jI[3]] = iV[(jI[1], hl[jI[14]])("V2ViU29ja2V0")]) === jI[11] || VV[jI[3]] === void jI[1] ? void jI[1] : VV[jI[3]][jI[74] + jI[75]]
           } catch {
-            return ld[7]
+            return jI[6]
           }
         })(),
-        Rm = ["send", "close", "addEventListener", "removeEventListener", ld[104] + ld[103] + ld[98]],
-        Pm = ["onmessage", "onopen", "onclose", "onerro" + ld[99]];
-      let Lm = ld[9];
-      const im = (...kk) => {
-          kk[ld[0]] = ld[1];
-          const Gk = mk();
-          Gk === ld[13] || Lm || (Lm = qk((() => {
-            if (om !== ld[7] && (ld[1], yc._)(Gk) !== om) return ld[11];
-            for (let kk = ld[1]; kk < Rm[ld[0]]; kk++)
-              if ((ld[1], yc[ld[51]])(yc[ld[100]], Gk, [Rm[kk]])) return ld[11];
-            for (let kk = ld[1]; kk < Pm[ld[0]]; kk++)
-              if (Gk[Pm[kk]] !== ld[13] && Gk[Pm[kk]] !== ld[7]) return ld[11];
-            return ld[9]
+        tG = ["send", "close", "addEventListener", "removeEventListener", jI[86] + jI[85] + jI[81]],
+        qG = ["onmessage", "onopen", "onclos" + jI[20], "onerro" + jI[80]];
+      let AG = jI[8];
+      const TG = (...VV) => {
+          VV[jI[0]] = jI[1];
+          const FV = GV();
+          FV === jI[11] || AG || (AG = oV((() => {
+            if (OG !== jI[6] && (jI[1], hl.ab)(FV) !== OG) return jI[10];
+            for (let VV = jI[1]; VV < tG[jI[0]]; VV++)
+              if ((jI[1], hl[jI[70]])(hl[jI[71]], FV, [tG[VV]])) return jI[10];
+            for (let VV = jI[1]; VV < qG[jI[0]]; VV++)
+              if (FV[qG[VV]] !== jI[11] && FV[qG[VV]] !== jI[6]) return jI[10];
+            return jI[8]
           })))
         },
-        Im = (ld[1], yc[ld[14]])("RXZlbnQ=");
-      let Tm = xQ[ld[101]][ld[117]],
-        Sm = ld[1];
-      const um = () => Sm++ === ld[26] ? (Sm = ld[1], nk(ld[9]) ? xQ[ld[51]].CheckFuncHit : ld[1]) : ld[1],
-        Dm = (ld[1], yc[ld[41]])(ld[13]),
-        am = Qk[ld[0]];
-      for (let Jk = ld[1]; Jk < am; Jk++) {
-        const kk = (ld[1], yc[ld[51]])(yc.rb, Qk, [Jk]);
-        Dm[Jk] = kk >= 99 && kk <= 122 ? kk : ld[1]
+        cG = (jI[1], hl[jI[14]])("RXZlbnQ=");
+      let pG = ik[jI[83]][jI[101]],
+        aG = jI[1];
+      const BG = () => aG++ === jI[7] ? (aG = jI[1], LV(jI[8]) ? ik[jI[84]].CheckFuncHit : jI[1]) : jI[1],
+        mG = (jI[1], hl[jI[60]])(jI[11]),
+        DG = kV[jI[0]];
+      for (let yV = jI[1]; yV < DG; yV++) {
+        const VV = (jI[1], hl[jI[70]])(hl.qb, kV, [yV]);
+        mG[yV] = VV >= 99 && VV <= 122 ? VV : jI[1]
       }
-      const wm = (...kk) => {
-          return kk[ld[0]] = ld[2], typeof kk[ld[1]] === ld[88] + ld[89] && (ld[1], yc[ld[51]])(yc.eb, kk[ld[3]], [(mk = kk[ld[1]], (0, yc.q)(yc.K, mk, []))]) !== ld[13];
-          var mk
+      const CG = (...VV) => {
+          return VV[jI[0]] = jI[5], typeof VV[jI[1]] === jI[68] + jI[69] && (jI[1], hl[jI[70]])(hl.fb, VV[jI[4]], [(GV = VV[jI[1]], (0, hl.s)(hl.J, GV, []))]) !== jI[11];
+          var GV
         },
-        Em = new RegExp("^function dispatchEvent\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
-        Ym = new RegExp("^function now\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
-        Om = [
-          [Xd["Dispat" + ld[103] + ld[98]], () => !wm(EventTarget[ld[91] + ld[92]][ld[104] + ld[103] + ld[98]], Em)],
-          [Xd.PerformanceNow, () => !wm(performance[ld[105]], Ym)],
-          [Xd["DateNo" + ld[84]], () => !wm(Date[ld[105]], Ym)]
+        UG = new RegExp("^function dispatchEvent\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
+        JG = new RegExp("^function now\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
+        EG = [
+          [XI["Dispat" + jI[85] + jI[81]], () => !CG(EventTarget[jI[74] + jI[75]][jI[86] + jI[85] + jI[81]], UG)],
+          [XI.PerformanceNow, () => !CG(performance[jI[87]], JG)],
+          [XI.DateNow, () => !CG(Date[jI[87]], JG)]
         ],
-        Km = (ld[1], yc[ld[41]])(ld[13]);
-      let bm = ld[1];
-      const tm = (ld[1], yc[ld[41]])(ld[13]),
-        Bm = {
-          stackCheck: () => {
-            let kk = ld[13];
-            const mk = Zd((() => (kk = Mk(ld[11]), kk !== ld[13])));
-            var Gk, Qk;
-            return kk !== ld[13] && ek === ld[13] && (Gk = kk[ld[32]], Qk = kk[ld[33]], ek = UJ(rJ(Gk, Qk))), mk
+        uG = (jI[1], hl[jI[60]])(jI[11]);
+      let rG = jI[1];
+      const ZG = (jI[1], hl[jI[60]])(jI[11]),
+        WG = {
+          stackCheck: (...VV) => {
+            eI(VV[jI[0]] = jI[1], VV[jI[20]] = jI[11]);
+            const GV = fI((() => (VV[jI[20]] = MV(jI[10]), VV[jI[20]] !== jI[11])));
+            var FV, kV;
+            return VV[jI[20]] !== jI[11] && jV === jI[11] && (FV = VV[jI[20]][jI[33]], kV = VV[jI[20]][jI[34]], jV = My(sy(FV, kV))), GV
           },
-          [ld[106] + ld[107]]: (...kk) => {
-            kk[ld[0]] = ld[1];
-            const mk = fk();
-            if (mk === ld[2]) return ld[2];
-            if (Ik[Zm]) return ld[5];
-            const Gk = Md((() => hk[jm] ? ld[34] : ld[1]));
-            return Gk !== ld[1] ? Gk === ld[34] ? ld[34] : ld[1] : mk === jd ? ld[1] : mk === ld[67] ? ld[67] : (Rk(), Qk = Function[ld[91] + ld[92]], ck = ld[112], xk = (...kk) => (kk[ld[0]] = ld[3], kk[ld[1]].writable !== ld[11]), Zd((() => {
-              const kk = Object.getOwnPropertyDescriptor(Qk, ck);
-              return void 0 !== kk && xk(kk)
-            })) ? ld[75] : ld[1]);
-            var Qk, ck, xk
+          [jI[88] + jI[89]]: (...VV) => {
+            VV[jI[0]] = jI[1];
+            const GV = zV();
+            if (GV === jI[5]) return jI[5];
+            if (cV[IG]) return jI[13];
+            const FV = yI((() => iV[dG] ? jI[25] : jI[1]));
+            return FV !== jI[1] ? FV === jI[25] ? jI[25] : jI[1] : GV === KI ? jI[1] : GV === jI[9] ? jI[9] : (tV(), kV = Function[jI[74] + jI[75]], lV = jI[95], fV = (...VV) => (VV[jI[0]] = jI[4], VV[jI[1]].writable !== jI[10]), fI((() => {
+              const VV = Object.getOwnPropertyDescriptor(kV, lV);
+              return void 0 !== VV && fV(VV)
+            })) ? jI[24] : jI[1]);
+            var kV, lV, fV
           },
-          indexPassReplaced: Wk,
-          [ld[108] + "tSubChanged"]: (...kk) => {
-            if (kk[ld[0]] = ld[1], yk === zk || Nk) return ld[9];
-            const mk = Ak();
-            return mk !== zk && mk !== yk
+          indexPassReplaced: PV,
+          [jI[90] + "tSubChanged"]: (...VV) => {
+            if (VV[jI[0]] = jI[1], sV === nV || SV) return jI[8];
+            const GV = xV();
+            return GV !== nV && GV !== sV
           },
-          held: (...kk) => {
-            qd(kk[ld[0]] = ld[1], kk[ld[12]] = am);
-            for (let mk = ld[1]; mk < Om[ld[0]] + bm; mk++) {
-              const Gk = mk < Om[ld[0]] ? Om[mk] : Km[mk - Om[ld[0]]];
-              Gk[ld[1]] < kk[ld[12]] && qk(Gk[ld[3]]) && (kk[ld[12]] = Gk[ld[1]])
+          held: () => {
+            let VV = DG;
+            for (let GV = jI[1]; GV < EG[jI[0]] + rG; GV++) {
+              const FV = GV < EG[jI[0]] ? EG[GV] : uG[GV - EG[jI[0]]];
+              FV[jI[1]] < VV && oV(FV[jI[4]]) && (VV = FV[jI[1]])
             }
-            return kk[ld[12]] < am ? Dm[kk[ld[12]]] : ld[1]
+            return VV < DG ? mG[VV] : jI[1]
           },
-          CH: () => rk ? XG[ld[41]] : ld[58],
-          [ld[109] + ld[110] + "Subs"]: (...kk) => {
-            kk[ld[0]] = ld[1];
-            const mk = Jk.l.jU[ld[109] + ld[110]];
-            return typeof mk === ld[111] && mk > ld[1] ? mk > ld[81] ? ld[81] : mk : ld[1]
+          Ky: () => bV ? LF[jI[61]] : jI[50],
+          [jI[91] + jI[92] + "Subs"]: (...VV) => {
+            VV[jI[0]] = jI[1];
+            const GV = yV[jI[99]].fR[jI[91] + jI[92]];
+            return typeof GV === jI[93] && GV > jI[1] ? GV > jI[94] ? jI[94] : GV : jI[1]
           },
-          ["getCom" + ld[123]]: () => {
-            var kk;
-            mm = ld[1];
-            for (let Gk = ld[1]; Gk < Dk; Gk++) Jm(uk[Gk], ld[11]);
-            for (let Gk = ld[1]; Gk < Mm[ld[0]]; Gk++) Ik[Mm[Gk][ld[1]]] && Jm(Mm[Gk][ld[3]], ld[11]);
-            const mk = Md((() => dd(atob[ld[112]](), Zk) ? ld[1] : ld[3]));
-            mk === ld[3] && Jm("g", ld[11]), Rk();
-            const Qk = mk === jd ? jd : Md(((...kk) => {
-              kk[ld[0]] = ld[1];
-              const mk = Object.getOwnPropertyDescriptor(window, "atob");
-              return mk === ld[7] ? jd : mk[ld[113]] !== ld[7] ? ld[3] : ld[1]
+          ["getCom" + jI[108]]: (...VV) => {
+            eI(VV[jI[0]] = jI[1], VV[jI[3]] = jI[6], VG = jI[1]);
+            for (let FV = jI[1]; FV < DV; FV++) KG(mV[FV], jI[10]);
+            for (let FV = jI[1]; FV < XG[jI[0]]; FV++) cV[XG[FV][jI[1]]] && KG(XG[FV][jI[4]], jI[10]);
+            const GV = yI((() => lI(atob[jI[95]](), dV) ? jI[1] : jI[4]));
+            GV === jI[4] && KG(jI[62], jI[10]), tV();
+            const kV = GV === KI ? KI : yI(((...VV) => {
+              VV[jI[0]] = jI[1];
+              const GV = Object.getOwnPropertyDescriptor(window, "atob");
+              return GV === jI[6] ? KI : GV[jI[96]] !== jI[6] ? jI[4] : jI[1]
             }));
-            Qk === ld[3] && Jm(ld[27], ld[11]);
-            const hk = Qk === jd;
-            for (let Gk = ld[1]; Gk < nm[ld[0]] && !hk; Gk++) Ik[nm[Gk][ld[1]]] && Jm(nm[Gk][ld[3]], ld[11]);
-            const ck = mm > Dk;
-            let xk = ld[13];
-            Dk === ld[1] && (wk > ld[1] ? xk = ak[ld[1]] : Ok ? xk = "fp" : ck || (xk = Ik[em] ? ld[114] : Ik[Xm] ? ld[51] : ld[13]));
-            for (let Gk = ld[1]; Gk < gm[ld[0]] && !hk; Gk++) Ik[gm[Gk][ld[1]]] && Jm(gm[Gk][ld[3]], ld[11]);
-            const Hk = mm,
-              Jk = (ld[1], vJ[ld[8]])(),
-              dk = Jk !== ld[13] && (ld[1], fm.i)(Jk);
-            dk && !hk && Jm(Jk, ld[9]), Vk && Jm("ix", ld[9]), Sk && Jm("il", ld[9]);
-            for (let Gk = ld[1]; Gk < wk; Gk++) Jm(ak[Gk], ld[11]);
-            for (let Gk = ld[1]; Gk < lm[ld[0]]; Gk++) Ik[lm[Gk][ld[1]]] && Jm(lm[Gk][ld[3]], ld[11]);
-            Ik[pm] && Jm("mk:lk", ld[11]);
-            const Mk = ((...kk) => {
-              kk[ld[0]] = ld[3];
-              for (let mk = ld[1]; mk < Cm[ld[0]]; mk++)
-                if (kk[ld[1]] === Cm[mk]) return Cm[mk];
-              return ld[13]
-            })(Ik[qm]);
-            if (Mk !== ld[13] && Jm(Mk, ld[11]), Gk !== ld[13] && Pk(Gk.emitReplaced) === ld[11] && Jm("mk:em", ld[11]), Lm && Jm("3s", ld[9]), yc.gb && Jm("3b", ld[9]), Rk(), Ck && Jm("3d", ld[9]), hk && Jm("3g", ld[9]), Jk === ld[13] || dk || Jm(Jk, ld[9]), ek !== ld[13] && Jm(ek, ld[9]), pk === ld[13] && Gk !== ld[13]) {
-              const kk = Pk(Gk[ld[106] + "mMeshHitStack"]);
-              typeof kk === ld[21] && (pk = fJ(kk, jk, jk[ld[0]] - ld[3]))
+            kV === jI[4] && KG(jI[21], jI[10]);
+            const iV = kV === KI;
+            for (let FV = jI[1]; FV < MG[jI[0]] && !iV; FV++) cV[MG[FV][jI[1]]] && KG(MG[FV][jI[4]], jI[10]);
+            const lV = VG > DV;
+            VV[-jI[56]] = jI[11], DV === jI[1] && (UV > jI[1] ? VV[-jI[56]] = CV[jI[1]] : uV ? VV[-jI[56]] = "fp" : lV || (VV[-jI[56]] = cV[LG] ? jI[61] : cV[jG] ? jI[97] : jI[11]));
+            for (let FV = jI[1]; FV < eG[jI[0]] && !iV; FV++) cV[eG[FV][jI[1]]] && KG(eG[FV][jI[4]], jI[10]);
+            const fV = VG,
+              KV = (jI[1], Ty[jI[49]])(),
+              yV = KV !== jI[11] && (jI[1], NG[jI[62]])(KV);
+            yV && !iV && KG(KV, jI[8]), HV && KG("ix", jI[8]), BV && KG("il", jI[8]);
+            for (let FV = jI[1]; FV < UV; FV++) KG(CV[FV], jI[10]);
+            for (let FV = jI[1]; FV < gG[jI[0]]; FV++) cV[gG[FV][jI[1]]] && KG(gG[FV][jI[4]], jI[10]);
+            cV[YG] && KG("mk:lk", jI[10]);
+            const IV = ((...VV) => {
+              VV[jI[0]] = jI[4];
+              for (let GV = jI[1]; GV < oG[jI[0]]; GV++)
+                if (VV[jI[1]] === oG[GV]) return oG[GV];
+              return jI[11]
+            })(cV[wG]);
+            if (IV !== jI[11] && KG(IV, jI[10]), FV !== jI[11] && qV(FV.emitReplaced) === jI[10] && KG("mk:em", jI[10]), AG && KG("3s", jI[8]), hl.hb && KG("3b", jI[8]), tV(), OV && KG("3d", jI[8]), iV && KG("3g", jI[8]), KV === jI[11] || yV || KG(KV, jI[8]), jV !== jI[11] && KG(jV, jI[8]), wV === jI[11] && FV !== jI[11]) {
+              const VV = qV(FV[jI[88] + "mMeshHitStac" + jI[100]]);
+              typeof VV === jI[32] && (wV = xy(VV, XV, XV[jI[0]] - jI[4]))
             }
-            pk !== ld[13] && Jm(pk, ld[9]), Xk === ld[13] && XG[ld[83]] !== ld[13] && qd(Xk = Gd(XG[ld[83]]), Uk = Qd(XG[ld[83]], Pk((() => XG[ld[24]] === ld[13] ? ld[13] : (ld[1], yc[ld[115]])(XG[ld[24]]))))), Xk !== ld[13] && Jm(Xk, ld[9]), Uk !== ld[13] && Jm(Uk, ld[9]), gk === ld[13] && typeof XG[ld[98]] === ld[21] && qd(gk = xd(XG[ld[98]]), lk = Hd(XG[ld[98]], Pk((() => XG[ld[99]] === ld[13] ? ld[13] : (ld[1], yc[ld[115]])(XG[ld[99]]))))), gk !== ld[13] && Jm(gk, ld[9]), lk !== ld[13] && Jm(lk, ld[9]);
-            const nk = function(kk, mk) {
-              if (null === kk) return null;
-              let Gk = "";
-              for (let Qk = SJ(kk, "://") + 3; Qk < kk.length && "/" !== kk[Qk]; Qk++) Gk += kk[Qk];
-              return PJ(Gk, mk)
-            }(XG[ld[116]], XG.n);
-            if (nk !== ld[13] && Jm(nk, ld[9]), mm === ld[1]) return ld[13];
-            if (xk === ld[13] && km[ld[1]] && !JJ(sk[ld[1]]))
-              for (let Gk = ld[3]; Gk < Hk; Gk++)
-                if (km[Gk] && JJ(sk[Gk])) {
-                  const kk = sk[Gk];
-                  for (let mk = Gk; mk > ld[1]; mk--) qd(sk[mk] = sk[mk - ld[3]], km[mk] = km[mk - ld[3]]);
-                  qd(sk[ld[1]] = kk, km[ld[1]] = ld[11]);
+            wV !== jI[11] && KG(wV, jI[8]), RV === jI[11] && LF[jI[44]] !== jI[11] && eI(RV = hy(LF[jI[44]]), eV = Qy(LF[jI[44]], qV((() => LF[jI[20]] === jI[11] ? jI[11] : (jI[1], hl[jI[98]])(LF[jI[20]]))))), RV !== jI[11] && KG(RV, jI[8]), eV !== jI[11] && KG(eV, jI[8]), gV === jI[11] && typeof LF[jI[70]] === jI[32] && eI(gV = FI(LF[jI[70]]), YV = kI(LF[jI[70]], qV((() => LF[jI[78]] === jI[11] ? jI[11] : (jI[1], hl[jI[98]])(LF[jI[78]]))))), gV !== jI[11] && KG(gV, jI[8]), YV !== jI[11] && KG(YV, jI[8]);
+            const MV = function(VV, GV) {
+              if (null === VV) return null;
+              let FV = "";
+              for (let kV = cy(VV, "://") + 3; kV < VV.length && "/" !== VV[kV]; kV++) FV += VV[kV];
+              return oy(FV, GV)
+            }(LF[jI[99]], LF[jI[100]]);
+            if (MV !== jI[11] && KG(MV, jI[8]), VG === jI[1]) return jI[11];
+            if (VV[-jI[56]] === jI[11] && QV[jI[1]] && !iy(hV[jI[1]]))
+              for (let FV = jI[4]; FV < fV; FV++)
+                if (QV[FV] && iy(hV[FV])) {
+                  const VV = hV[FV];
+                  for (let GV = FV; GV > jI[1]; GV--) eI(hV[GV] = hV[GV - jI[4]], QV[GV] = QV[GV - jI[4]]);
+                  eI(hV[jI[1]] = VV, QV[jI[1]] = jI[10]);
                   break
-                } let qk = ld[1],
-              Lk = xk === ld[13] ? ld[1] : Hk;
-            if (Lk > ld[1] && Jk !== ld[13] && dk && !hk) {
-              for (let kk = Lk; kk > ld[1]; kk--) qd(sk[kk] = sk[kk - ld[3]], km[kk] = km[kk - ld[3]]);
-              qd(sk[ld[1]] = Jk, km[ld[1]] = ld[9], qk = ld[3], Lk++)
+                } if (eI(VV[-jI[41]] = jI[1], VV[jI[13]] = VV[-jI[56]] === jI[11] ? jI[1] : fV), VV[jI[13]] > jI[1] && KV !== jI[11] && yV && !iV) {
+              for (let GV = VV[jI[13]]; GV > jI[1]; GV--) eI(hV[GV] = hV[GV - jI[4]], QV[GV] = QV[GV - jI[4]]);
+              eI(hV[jI[1]] = KV, QV[jI[1]] = jI[8], VV[-jI[41]] = jI[4], VV[jI[13]]++)
             }
-            let ik = ld[1];
-            if (Gm++ % ld[2] === ld[3])
-              for (let Gk = ld[3]; Gk < mm; Gk++) dm(Gk) < dm(ik) && (ik = Gk);
-            const Tk = sk[ik];
-            (km[ik] ? cm : hm)[Tk] = Qm++;
-            const vk = ik >= qk && ik < Lk;
-            if (!km[ik] || Tk === xk || ik === ld[1] && !vk) return Tk === ld[98] ? function(kk) {
-              let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
-              if ("string" !== typeof kk) return "t";
-              const Gk = XJ(kk, 0);
-              if (null === Gk || kk.length - Gk.where > 200) return "t";
-              let Qk = "";
-              for (let dk = Gk.where; dk < kk.length; dk++) Qk += kk[dk];
-              if (!ZJ(Qk)) return "t";
-              let hk = 2;
-              for (let dk = 0; dk < kk.length;) {
-                const mk = jJ(kk, dk);
-                hk += MJ(kk, dk, mk), dk += mk
+            if (VV[jI[25]] = jI[1], GG++ % jI[5] === jI[4])
+              for (let FV = jI[4]; FV < VG; FV++) yG(FV) < yG(VV[jI[25]]) && (VV[jI[25]] = FV);
+            const LV = hV[VV[jI[25]]];
+            (QV[VV[jI[25]]] ? iG : kG)[LV] = FG++;
+            const oV = VV[jI[25]] >= VV[-jI[41]] && VV[jI[25]] < VV[jI[13]];
+            if (!QV[VV[jI[25]]] || LV === VV[-jI[56]] || VV[jI[25]] === jI[1] && !oV) return LV === jI[81] ? function(VV) {
+              let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
+              if ("string" !== typeof VV) return "t";
+              const FV = Xy(VV, 0);
+              if (null === FV || VV.length - FV.where > 200) return "t";
+              let kV = "";
+              for (let IV = FV.where; IV < VV.length; IV++) kV += VV[IV];
+              if (!fy(kV)) return "t";
+              let iV = 2;
+              for (let IV = 0; IV < VV.length;) {
+                const GV = Ky(VV, IV);
+                iV += yy(VV, IV, GV), IV += GV
               }
-              if (hk <= mk) return `t ${kk}`;
-              const ck = dJ(kk),
-                xk = mk - 2 - (kk.length - ck);
-              if (xk < Gk.where) return "t";
-              const Hk = nJ(kk, ck, xk);
-              let Jk = "t ";
-              for (let dk = 0; dk < Hk; dk++) Jk += kk[dk];
-              for (let dk = ck; dk < kk.length; dk++) Jk += kk[dk];
-              return Jk
-            }(Ik[Um], 62) : Tk;
-            const Ek = (kk = xk) !== ld[13] && kk !== void ld[1] ? kk : sk[ld[1]];
-            return Ek !== xm && qd(xm = Ek, Hm = (ld[1], yc[ld[41]])(ld[13])), Hm[Tk] ??= (Yk = Tk, `~${function(kk){return kk.length<2?kk:":"===kk[1]?kk[0]:kk[0]+kk[1]}(Ek)}~${Yk}`);
-            var Yk
+              if (iV <= GV) return `t ${VV}`;
+              const lV = ly(VV),
+                fV = GV - 2 - (VV.length - lV);
+              if (fV < FV.where) return "t";
+              const KV = Iy(VV, lV, fV);
+              let yV = "t ";
+              for (let IV = 0; IV < KV; IV++) yV += VV[IV];
+              for (let IV = lV; IV < VV.length; IV++) yV += VV[IV];
+              return yV
+            }(cV[RG], 62) : LV;
+            const AV = (VV[jI[3]] = VV[-jI[56]]) !== jI[11] && VV[jI[3]] !== void jI[1] ? VV[jI[3]] : hV[jI[1]];
+            return AV !== lG && eI(lG = AV, fG = (jI[1], hl[jI[60]])(jI[11])), fG[LV] ??= (TV = LV, `~${function(VV){return VV.length<2?VV:":"===VV[1]?VV[0]:VV[0]+VV[1]}(AV)}~${TV}`);
+            var TV
           }
         };
-      let Nm = xQ[ld[101]][ld[117]];
-      const Wm = () => Tm !== xQ[ld[101]][ld[117]] ? Tm : Nm;
-      let Vm = ld[1],
-        zm = ld[2],
-        Am = ld[1],
-        ym = ld[1];
+      let vG = ik[jI[83]][jI[101]];
+      const SG = () => pG !== ik[jI[83]][jI[101]] ? pG : vG;
+      let PG = jI[1],
+        HG = jI[5],
+        nG = jI[1],
+        xG = jI[1];
       return {
-        checks: Bm,
-        checkEvent: (...kk) => {
-          kk[ld[0]] = ld[3];
+        checks: WG,
+        checkEvent: (...VV) => {
+          VV[jI[0]] = jI[4];
           try {
-            const mk = hk[Im];
-            if (typeof mk === ld[88] + ld[89] && !(kk[ld[1]] instanceof mk) && !(ld[1], yc.O)(kk[ld[1]])) return Tm = xQ[ld[101]].NotEvent, ld[1];
-            if (kk[ld[1]].isTrusted === ld[9]) return ld[1];
-            let Gk = ld[1];
-            for (const Qk in kk[ld[1]]) Gk++;
-            return Gk < ld[77] ? (Tm = xQ[ld[101]]["FewPropertie" + ld[102]], ld[1]) : um()
+            const GV = iV[cG];
+            if (typeof GV === jI[68] + jI[69] && !(VV[jI[1]] instanceof GV) && !(jI[1], hl[jI[82]])(VV[jI[1]])) return pG = ik[jI[83]].NotEvent, jI[1];
+            if (VV[jI[1]].isTrusted === jI[8]) return jI[1];
+            let FV = jI[1];
+            for (const kV in VV[jI[1]]) FV++;
+            return FV < jI[12] ? (pG = ik[jI[83]]["FewPropertie" + jI[70]], jI[1]) : BG()
           } catch {}
-          return ld[1]
+          return jI[1]
         },
         checkPadCall: () => {
           try {
-            return um()
+            return BG()
           } catch {
-            return ld[1]
+            return jI[1]
           }
         },
-        usedProp: Wm,
-        watchHeld: (...kk) => {
-          qd(kk[ld[0]] = ld[2], kk[ld[2]] = ld[7]);
-          const mk = Lk((() => {
-              kk[ld[2]] = kk[ld[3]]()
+        usedProp: SG,
+        watchHeld: (...VV) => {
+          eI(VV[jI[0]] = jI[5], VV[jI[5]] = jI[6]);
+          const GV = AV((() => {
+              VV[jI[5]] = VV[jI[4]]()
             })),
-            Gk = kk[ld[1]] in tm ? tm[kk[ld[1]]] : tm[kk[ld[1]]] = bm++;
-          Km[Gk] = [kk[ld[1]], () => !mk || kk[ld[3]]() !== kk[ld[2]]]
+            FV = VV[jI[1]] in ZG ? ZG[VV[jI[1]]] : ZG[VV[jI[1]]] = rG++;
+          uG[FV] = [VV[jI[1]], () => !GV || VV[jI[4]]() !== VV[jI[5]]]
         },
-        kM: (...kk) => {
-          kk[ld[0]] = ld[1];
-          const mk = Wk();
-          return (kk => {
-            let mk = ld[7],
-              Qk = ld[7];
-            if (Gk !== ld[13]) {
-              const kk = Pk(Gk.Ex),
-                hk = "v3" === kk ? ld[5] : "v5" === kk ? ld[26] : "v6" === kk ? ld[67] : ld[2];
-              hk !== ld[2] && (zm = hk);
-              const ck = Pk(Gk["inbuil" + ld[121] + ld[122]]);
-              typeof ck === ld[111] && ck >= ld[1] && ck <= ld[118] && (ck | ld[1]) === ck && (Am = ck), qd(mk = Pk(Gk.reflectApplyHit), Qk = Pk(Gk.definerHit))
+        PX: (...VV) => {
+          VV[jI[0]] = jI[1];
+          const GV = PV();
+          return ((...VV) => {
+            if (eI(VV[jI[0]] = jI[4], VV[-jI[102]] = jI[6], VV[jI[103]] = jI[6]), FV !== jI[11]) {
+              const GV = qV(FV.ZK),
+                kV = "v3" === GV ? jI[13] : "v5" === GV ? jI[7] : "v6" === GV ? jI[9] : jI[5];
+              kV !== jI[5] && (HG = kV);
+              const iV = qV(FV["inbuil" + jI[106] + jI[107]]);
+              typeof iV === jI[93] && iV >= jI[1] && iV <= jI[104] && (iV | jI[1]) === iV && (nG = iV), eI(VV[-jI[102]] = qV(FV.reflectApplyHit), VV[jI[103]] = qV(FV.definerHit))
             }
-            const hk = kk ? ld[65] : "11" === Qk ? ld[118] : "13" === Qk ? ld[119] : mk !== ld[7] && mk !== ld[13] ? ld[2] : "10" === Qk ? ld[77] : "12" === Qk ? ld[18] : ld[1];
-            hk !== ld[1] && (ym = hk)
-          })(mk), Vm++ % 10 === ld[1] && (im(), Zd((() => !dd(hk[ck][ld[112]][ld[112]](), Zk))) && (Nm = Nm === xQ[ld[101]][ld[120]] ? xQ[ld[101]][ld[120]] : xQ[ld[101]].Fr), Zd((() => !dd(hk[ck][ld[112]](), Zk))) && (Nm = xQ[ld[101]][ld[120]])), {
-            flags: mk ? xQ[ld[51]].Butto : ld[1],
+            const GV = VV[jI[1]] ? 15 : "11" === VV[jI[103]] ? jI[104] : "13" === VV[jI[103]] ? jI[46] : VV[-jI[102]] !== jI[6] && VV[-jI[102]] !== jI[11] ? jI[5] : "10" === VV[jI[103]] ? jI[12] : "12" === VV[jI[103]] ? jI[63] : jI[1];
+            GV !== jI[1] && (xG = GV)
+          })(GV), PG++ % 10 === jI[1] && (TG(), fI((() => !lI(iV[lV][jI[95]][jI[95]](), dV))) && (vG = vG === ik[jI[83]][jI[105]] ? ik[jI[83]][jI[105]] : ik[jI[83]].Fr), fI((() => !lI(iV[lV][jI[95]](), dV))) && (vG = ik[jI[83]][jI[105]])), {
+            flags: GV ? ik[jI[84]].Butto : jI[1],
             values: [
-              [xQ[ld[41]].PhysicsVersion, zm],
-              [xQ[ld[41]]["Inbuil" + ld[121] + ld[122]], Am],
-              [xQ[ld[41]]["AltCom" + ld[123]], ym],
-              [xQ[ld[41]]["ProbeUsedPro" + ld[124]], Wm()]
+              [ik[jI[60]].PhysicsVersion, HG],
+              [ik[jI[60]]["Inbuil" + jI[106] + jI[107]], nG],
+              [ik[jI[60]]["AltCom" + jI[108]], xG],
+              [ik[jI[60]]["ProbeUsedPro" + jI[78]], SG()]
             ]
           }
         }
       }
     };
-    const Cd = "[bloxd-wasm-client]";
-    (0, sG.p)(tx.G);
-    const od = "bloxdWasmDownloadFailed",
-      Rd = qQ.e,
-      Pd = "boot",
-      Ld = "playSources",
-      Id = "wasmBuild",
-      Td = "bloxd-wasm-playable-legacy",
-      vd = 1048576,
-      Sd = 8 * vd,
-      ud = 1006,
-      Dd = 1e3,
-      wd = "You lost connection to the server.",
-      Ed = "general:lostConnection",
-      Yd = 1048576,
-      Od = 5e3,
-      Kd = 100,
-      bd = [2e3, 1e4, 3e4],
-      td = 3e4,
-      Bd = 1500;
-    let Nd = null,
-      Wd = null,
-      Vd = !1,
-      zd = !1,
-      Ad = !1,
-      yd = null,
-      Fd = null,
-      fd = null,
-      rd = null,
-      sd = null,
-      kZ = null,
-      mZ = null;
-    const GZ = new class {
-      constructor(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now();
-        this.master = kk, this.soundOn = mk, this.now = Gk, this.player = null, this.local = [], this.stopped = !1
+    const gI = "[bloxd-wasm-client]";
+    (0, bF.t)(xf.O);
+    const YI = "bloxdWasmDownloadFailed",
+      wI = Yk.c,
+      oI = "boot",
+      OI = "playSources",
+      tI = "wasmBuild",
+      qI = "bloxd-wasm-playable-legacy",
+      AI = 1048576,
+      TI = 8 * AI,
+      cI = 1006,
+      pI = 1e3,
+      aI = "You lost connection to the server.",
+      BI = "general:lostConnection",
+      mI = 1048576,
+      DI = 5e3,
+      CI = 100,
+      UI = [2e3, 1e4, 3e4],
+      JI = 3e4,
+      EI = 1500;
+    let uI = null,
+      rI = null,
+      ZI = !1,
+      WI = !1,
+      vI = !1,
+      SI = null,
+      PI = null,
+      HI = null,
+      nI = null,
+      xI = null,
+      sI = null,
+      NI = null;
+    const zI = new class {
+      constructor(VV, GV) {
+        let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now();
+        this.master = VV, this.soundOn = GV, this.now = FV, this.player = null, this.local = [], this.stopped = !1
       }
       get loaded() {
         return null !== this.player
@@ -6959,413 +7006,415 @@ export const modules = {
       get queued() {
         return this.local.length
       }
-      preload(kk) {
-        var mk;
-        this.stopped || (null === (mk = this.player) || void 0 === mk || mk.preload(kk))
+      preload(VV) {
+        var GV;
+        this.stopped || (null === (GV = this.player) || void 0 === GV || GV.preload(VV))
       }
       endSession() {
-        var kk, mk;
-        null === (kk = this.player) || void 0 === kk || kk.liftMuffle(), null === (mk = this.player) || void 0 === mk || mk.cancelPreload(), this.freeSounds()
+        var VV, GV;
+        null === (VV = this.player) || void 0 === VV || VV.liftMuffle(), null === (GV = this.player) || void 0 === GV || GV.cancelPreload(), this.freeSounds()
       }
       freeSounds() {
-        var kk;
-        null === (kk = this.player) || void 0 === kk || kk.freeSoundsAfterGame()
+        var VV;
+        null === (VV = this.player) || void 0 === VV || VV.freeSoundsAfterGame()
       }
-      load(kk) {
+      load(VV) {
         if (null !== this.player || this.stopped) return;
-        this.player = kk, kk.setMaster(this.master, this.soundOn);
-        const mk = this.now(),
-          Gk = this.local;
+        this.player = VV, VV.setMaster(this.master, this.soundOn);
+        const GV = this.now(),
+          FV = this.local;
         this.local = [];
-        for (const hk of Gk)
-          if (!(hk.stopped || !hk.loop && mk - hk.at >= 300)) try {
-            this.start(hk, kk, mk)
-          } catch (Qk) {
-            console.error("[bloxd-wasm-client] a queued sound wouldn't start", Qk)
+        for (const iV of FV)
+          if (!(iV.stopped || !iV.loop && GV - iV.at >= 300)) try {
+            this.start(iV, VV, GV)
+          } catch (kV) {
+            console.error("[bloxd-wasm-client] a queued sound wouldn't start", kV)
           }
       }
-      start(kk, mk, Gk) {
+      start(VV, GV, FV) {
         const {
-          name: Qk,
-          pos: hk,
-          ear: ck,
-          maxHearDist: xk,
-          refDistance: Hk,
-          loop: Jk,
-          fade: dk
-        } = kk, Zk = mk.playGame(Qk, GQ(kk, Gk), hk, ck, xk, Hk, Jk);
-        if (kk.sound = Zk, 1 !== kk.rate && Zk.rate(kk.rate), null !== kk.panner && Zk.setPannerAttr(kk.panner), null !== kk.moved && Zk.setPosition(kk.moved), null !== kk.muffle && Zk.setMuffle(kk.muffle), null !== dk && Gk - dk.at < dk.ms) {
-          const mk = mQ(this.master);
-          mk > 0 ? Zk.fade(0, kk.volume * mk, dk.at + dk.ms - Gk) : Zk.setRelativeVolume(kk.volume)
+          name: kV,
+          pos: iV,
+          ear: lV,
+          maxHearDist: fV,
+          refDistance: KV,
+          loop: yV,
+          fade: IV
+        } = VV, dV = GV.playGame(kV, Vk(VV, FV), iV, lV, fV, KV, yV);
+        if (VV.sound = dV, 1 !== VV.rate && dV.rate(VV.rate), null !== VV.panner && dV.setPannerAttr(VV.panner), null !== VV.moved && dV.setPosition(VV.moved), null !== VV.muffle && dV.setMuffle(VV.muffle), null !== IV && FV - IV.at < IV.ms) {
+          const GV = QF(this.master);
+          GV > 0 ? dV.fade(0, VV.volume * GV, IV.at + IV.ms - FV) : dV.setRelativeVolume(VV.volume)
         }
       }
-      onAudioEvent(kk, mk, Gk, Qk) {
-        var hk, ck;
-        return null === (hk = null === (ck = this.player) || void 0 === ck ? void 0 : ck.onAudioEvent(kk, mk, Gk, Qk)) || void 0 === hk || hk
+      onAudioEvent(VV, GV, FV, kV) {
+        var iV, lV;
+        return null === (iV = null === (lV = this.player) || void 0 === lV ? void 0 : lV.onAudioEvent(VV, GV, FV, kV)) || void 0 === iV || iV
       }
-      applyListener(kk) {
-        var mk;
-        null === (mk = this.player) || void 0 === mk || mk.applyListener(kk)
+      applyListener(VV) {
+        var GV;
+        null === (GV = this.player) || void 0 === GV || GV.applyListener(VV)
       }
-      playGame(kk, mk, Gk, Qk, hk, ck, xk) {
-        if (this.stopped) return kQ.b;
-        if (this.player) return this.player.playGame(kk, mk, Gk, Qk, hk, ck, xk);
-        const Hk = this.now();
-        this.local = this.local.filter((kk => !kk.stopped && (kk.loop || Hk - kk.at < 300)));
-        const Jk = {
-          name: kk,
-          volume: mQ(mk),
+      playGame(VV, GV, FV, kV, iV, lV, fV) {
+        if (this.stopped) return hF.b;
+        if (this.player) return this.player.playGame(VV, GV, FV, kV, iV, lV, fV);
+        const KV = this.now();
+        this.local = this.local.filter((VV => !VV.stopped && (VV.loop || KV - VV.at < 300)));
+        const yV = {
+          name: VV,
+          volume: QF(GV),
           fade: null,
-          pos: Gk && [Gk[0], Gk[1], Gk[2]],
-          ear: Qk && [Qk[0], Qk[1], Qk[2]],
-          maxHearDist: hk,
-          refDistance: ck,
-          loop: xk,
+          pos: FV && [FV[0], FV[1], FV[2]],
+          ear: kV && [kV[0], kV[1], kV[2]],
+          maxHearDist: iV,
+          refDistance: lV,
+          loop: fV,
           rate: 1,
           panner: null,
           moved: null,
           muffle: null,
-          at: Hk,
+          at: KV,
           stopped: !1,
           sound: null
         };
-        this.local.push(Jk);
-        const dk = {
+        this.local.push(yV);
+        const IV = {
           stop: () => {
-            var kk;
-            return Jk.stopped = !0, null === (kk = Jk.sound) || void 0 === kk || kk.stop(), dk
+            var VV;
+            return yV.stopped = !0, null === (VV = yV.sound) || void 0 === VV || VV.stop(), IV
           },
-          fade: (kk, mk, Gk) => {
-            if (Jk.sound) return Jk.sound.fade(kk, mk, Gk), dk;
-            const Qk = mQ(this.master),
-              hk = mQ(Qk > 0 ? mk / Qk : mk > 0 ? Jk.volume : 0),
-              ck = this.now(),
-              xk = GQ(Jk, ck);
-            return Jk.volume = hk, Jk.fade = Gk > 0 && xk !== hk ? {
-              from: xk,
-              at: ck,
-              ms: Gk
-            } : null, dk
+          fade: (VV, GV, FV) => {
+            if (yV.sound) return yV.sound.fade(VV, GV, FV), IV;
+            const kV = QF(this.master),
+              iV = QF(kV > 0 ? GV / kV : GV > 0 ? yV.volume : 0),
+              lV = this.now(),
+              fV = Vk(yV, lV);
+            return yV.volume = iV, yV.fade = FV > 0 && fV !== iV ? {
+              from: fV,
+              at: lV,
+              ms: FV
+            } : null, IV
           },
-          rate: kk => (Jk.sound ? Jk.sound.rate(kk) : Jk.rate = kk, dk),
-          getVolume: () => Jk.sound ? Jk.sound.getVolume() : Jk.volume * mQ(this.master),
-          getRelativeVolume: () => Jk.sound ? Jk.sound.getRelativeVolume() : Jk.volume,
-          setRelativeVolume: kk => (Jk.sound ? Jk.sound.setRelativeVolume(kk) : (Jk.volume = mQ(kk), Jk.fade = null), dk),
-          setPannerAttr: kk => (Jk.sound ? Jk.sound.setPannerAttr(kk) : Jk.panner = {
-            ...kk
-          }, dk),
-          setPosition: kk => (Jk.sound ? Jk.sound.setPosition(kk) : Jk.moved = [kk[0], kk[1], kk[2]], dk),
-          setMuffle: kk => (Jk.sound ? Jk.sound.setMuffle(kk) : Jk.muffle = kk, dk)
+          rate: VV => (yV.sound ? yV.sound.rate(VV) : yV.rate = VV, IV),
+          getVolume: () => yV.sound ? yV.sound.getVolume() : yV.volume * QF(this.master),
+          getRelativeVolume: () => yV.sound ? yV.sound.getRelativeVolume() : yV.volume,
+          setRelativeVolume: VV => (yV.sound ? yV.sound.setRelativeVolume(VV) : (yV.volume = QF(VV), yV.fade = null), IV),
+          setPannerAttr: VV => (yV.sound ? yV.sound.setPannerAttr(VV) : yV.panner = {
+            ...VV
+          }, IV),
+          setPosition: VV => (yV.sound ? yV.sound.setPosition(VV) : yV.moved = [VV[0], VV[1], VV[2]], IV),
+          setMuffle: VV => (yV.sound ? yV.sound.setMuffle(VV) : yV.muffle = VV, IV)
         };
-        return dk
+        return IV
       }
-      setMaster(kk, mk) {
-        var Gk;
-        this.master = kk, this.soundOn = mk, null === (Gk = this.player) || void 0 === Gk || Gk.setMaster(kk, mk)
+      setMaster(VV, GV) {
+        var FV;
+        this.master = VV, this.soundOn = GV, null === (FV = this.player) || void 0 === FV || FV.setMaster(VV, GV)
       }
       stop() {
-        var kk;
-        this.stopped = !0, null === (kk = this.player) || void 0 === kk || kk.stopAll();
-        for (const mk of this.local) mk.stopped = !0;
+        var VV;
+        this.stopped = !0, null === (VV = this.player) || void 0 === VV || VV.stopAll();
+        for (const GV of this.local) GV.stopped = !0;
         this.local = []
       }
       resume() {
         this.stopped = !1
       }
-    }((0, UG.b)(), !0);
-    let QZ = {
+    }((0, jF.e)(), !0);
+    let bI = {
         wasm: "unknown",
-        client: String(Bm.c)
+        client: String(WG.e)
       },
-      hZ = null,
-      cZ = !1,
-      xZ = () => {};
+      hI = null,
+      QI = !1,
+      Vd = () => {};
 
-    function HZ() {
-      return new Promise((kk => {
-        xZ = mk => {
-          cZ = !0, kk(mk)
+    function Gd() {
+      return new Promise((VV => {
+        Vd = GV => {
+          QI = !0, VV(GV)
         }
       }))
     }
-    let JZ = HZ(),
-      dZ = () => {};
-    const ZZ = new Promise((kk => {
-      dZ = kk
+    let Fd = Gd(),
+      kd = () => {};
+    const ld = new Promise((VV => {
+      kd = VV
     }));
-    let jZ, MZ = null,
-      nZ = null,
-      eZ = null,
-      XZ = null;
-    const UZ = function(kk) {
+    let fd, Kd = null,
+      yd = null,
+      Id = null,
+      dd = null;
+    const Xd = function(VV) {
       let {
-        load: mk,
-        coreReady: Gk,
-        prestartWorldgen: Qk,
-        markLoaded: hk
-      } = kk;
-      const ck = new Set,
-        xk = function(kk, Gk) {
-          let Qk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-          return mk(kk).then((() => {
-            Qk() && hk({
+        load: GV,
+        coreReady: FV,
+        prestartWorldgen: kV,
+        markLoaded: iV
+      } = VV;
+      const lV = new Set,
+        fV = function(VV, FV) {
+          let kV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+          return GV(VV).then((() => {
+            kV() && iV({
               atMs: performance.now(),
-              by: Gk
+              by: FV
             })
           }))
         };
       return {
-        ahead: (kk, mk) => {
-          const hk = xk(kk, "ahead", mk);
-          ck.add(hk), hk.catch((() => {})).finally((() => {
-            ck.delete(hk)
-          })), Gk().then((Gk => {
-            null !== Gk && mk() && Qk(kk)
+        ahead: (VV, GV) => {
+          const iV = fV(VV, "ahead", GV);
+          lV.add(iV), iV.catch((() => {})).finally((() => {
+            lV.delete(iV)
+          })), FV().then((FV => {
+            null !== FV && GV() && kV(VV)
           }))
         },
-        forJoin: kk => {
-          const mk = xk(kk, "join");
-          return 0 === ck.size ? mk : mk.catch((() => xk(kk, "join")))
+        forJoin: VV => {
+          const GV = fV(VV, "join");
+          return 0 === lV.size ? GV : GV.catch((() => fV(VV, "join")))
         }
       }
     }({
-      load: kk => (0, mm.m)(GZ, kk),
-      coreReady: () => JZ,
-      prestartWorldgen: gZ,
-      markLoaded: Xk.p
+      load: VV => (0, VG.q)(zI, VV),
+      coreReady: () => Fd,
+      prestartWorldgen: Md,
+      markLoaded: RV.w
     });
 
-    function gZ(kk) {
-      var mk;
-      (function(kk) {
-        const mk = (0, XQ.Cb)(kk);
-        return "greenville" === mk ? !(0, XQ.wb)(kk) : "classic" !== mk ? rH.has(mk) : !(0, Nm.j)(kk) && !sH.has((0, XQ.wb)(kk))
-      })(kk) && (null === (mk = eZ) || void 0 === mk || mk.prestart())
+    function Md(VV) {
+      var GV;
+      (function(VV) {
+        const GV = (0, Lk.Ab)(VV);
+        return "greenville" === GV ? !(0, Lk.vb)(VV) : "classic" !== GV ? sK.has(GV) : !(0, vG.j)(VV) && !NK.has((0, Lk.vb)(VV))
+      })(VV) && (null === (GV = Id) || void 0 === GV || GV.prestart())
     }
-    let lZ = null,
-      pZ = null,
-      qZ = null,
-      CZ = null,
-      oZ = null,
-      RZ = null,
-      PZ = null,
-      LZ = null,
-      iZ = null,
-      IZ = null,
-      TZ = null,
-      vZ = null,
-      SZ = null,
-      uZ = null,
-      DZ = null,
-      aZ = !1,
-      wZ = null,
-      EZ = null;
-    async function YZ() {
-      const kk = EZ;
-      if (null !== kk) try {
-        var mk, Gk;
-        await kk.ensure(null !== (mk = null === (Gk = wZ) || void 0 === Gk ? void 0 : Gk.joinedGlLook()) && void 0 !== mk ? mk : "classic")
-      } catch (Qk) {
-        throw new mm.e(Qk)
+    let Ld = null,
+      jd = null,
+      Rd = null,
+      ed = null,
+      gd = null,
+      Yd = null,
+      wd = null,
+      od = null,
+      Od = null,
+      td = null,
+      qd = null,
+      Ad = null,
+      Td = null,
+      cd = null,
+      pd = null,
+      Bd = !1,
+      md = null,
+      Dd = null;
+    async function Cd() {
+      const VV = Dd;
+      if (null !== VV) try {
+        var GV, FV;
+        await VV.ensure(null !== (GV = null === (FV = md) || void 0 === FV ? void 0 : FV.joinedGlLook()) && void 0 !== GV ? GV : "classic")
+      } catch (kV) {
+        throw new VG.d(kV)
       }
     }
-    const OZ = new Set,
-      KZ = new Set;
+    const Ud = new Set,
+      Jd = new Set;
 
-    function bZ(kk) {
-      if (!OZ.has(kk)) {
-        OZ.add(kk);
-        for (const Gk of KZ) try {
-          Gk(kk)
-        } catch (mk) {
-          console.error(`${Cd} a startup listener threw`, mk)
+    function Ed(VV) {
+      if (!Ud.has(VV)) {
+        Ud.add(VV);
+        for (const FV of Jd) try {
+          FV(VV)
+        } catch (GV) {
+          console.error(`${gI} a startup listener threw`, GV)
         }
       }
     }
 
-    function tZ(kk) {
-      aZ = !0, kk.isStopped || bZ("texturesIn")
+    function ud(VV) {
+      Bd = !0, VV.isStopped || Ed("texturesIn")
     }
-    let BZ = 1,
-      NZ = -1 / 0;
-    const WZ = 1 << 25;
-    let VZ = -1 / 0,
-      zZ = -1 / 0,
-      AZ = -1 / 0,
-      yZ = -1 / 0,
-      FZ = null,
-      fZ = !1,
-      rZ = null,
-      sZ = !1,
-      kj = !1,
-      mj = 0,
-      Gj = 0,
-      Qj = null,
-      hj = !1;
-    const cj = {
+    let rd = 1,
+      Zd = -1 / 0;
+    const Wd = 1 << 25;
+    let vd = -1 / 0,
+      Sd = -1 / 0,
+      Pd = -1 / 0,
+      Hd = -1 / 0,
+      nd = null,
+      xd = !1,
+      sd = null,
+      Nd = !1,
+      zd = !1,
+      bd = 0,
+      hd = 0,
+      Qd = null,
+      VX = !1;
+    const GX = {
       dropped: -1 / 0,
       pause: -1 / 0,
       backlog: -1 / 0
     };
-    let xj = 0,
-      Hj = 0,
-      Jj = null,
-      dj = null,
-      Zj = null,
-      jj = null;
-    const Mj = new WeakMap;
-    let nj = null,
-      ej = null,
-      Xj = !1,
-      Uj = null,
-      gj = null,
-      lj = null,
-      pj = null,
-      qj = null,
-      Cj = null,
-      oj = 0;
-    const Rj = new Set;
-    let Pj = 0,
-      Lj = 0,
-      ij = 0,
-      Ij = null,
-      Tj = null,
-      vj = null,
-      Sj = null,
-      uj = -1 / 0,
-      Dj = -1 / 0,
-      aj = null;
-    const wj = new Set;
-    let Ej = !1,
-      Yj = null;
-    const Oj = new Map,
-      Kj = new Set;
-    let bj = !1,
-      tj = null;
-    const Bj = {
+    let FX = 0,
+      kX = 0,
+      iX = null,
+      lX = null,
+      fX = null,
+      KX = null;
+    const yX = new WeakMap;
+    let IX = null,
+      dX = null,
+      XX = !1,
+      MX = null,
+      LX = null,
+      jX = null,
+      RX = () => {},
+      eX = null,
+      gX = null,
+      YX = null,
+      wX = 0;
+    const oX = new Set;
+    let OX = 0,
+      tX = 0,
+      qX = 0,
+      AX = null,
+      TX = null,
+      cX = null,
+      pX = null,
+      aX = -1 / 0,
+      BX = -1 / 0,
+      mX = null;
+    const DX = new Set;
+    let CX = !1,
+      UX = null;
+    const JX = new Map,
+      EX = new Set;
+    let uX = !1,
+      rX = null;
+    const ZX = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
-    let Nj = null,
-      Wj = null,
-      Vj = !1,
-      zj = kk => (kk[0] !== MH.e.Board && kk[0] !== MH.e.Leaderboard || (Vj = !0), [0, 0]),
-      Aj = () => {},
-      yj = () => {},
-      Fj = null,
-      fj = null;
-    const rj = new class {
-      constructor(kk) {
-        this.reached = kk, this.next = 1
+    let WX = null,
+      vX = null,
+      SX = !1,
+      PX = VV => (VV[0] !== gK.c.Board && VV[0] !== gK.c.Leaderboard || (SX = !0), [0, 0]),
+      HX = () => {},
+      nX = () => {},
+      xX = null,
+      sX = null;
+    const NX = new class {
+      constructor(VV) {
+        this.reached = VV, this.next = 1
       }
-      observe(kk) {
-        if (!(kk < this.next)) {
-          for (; this.next <= kk;) this.next *= 2;
-          this.reached(kk)
+      observe(VV) {
+        if (!(VV < this.next)) {
+          for (; this.next <= VV;) this.next *= 2;
+          this.reached(VV)
         }
       }
-    }((kk => {
-      console.warn(`${Cd} chunk cancels from the server this session: ${kk}`)
+    }((VV => {
+      console.warn(`${gI} chunk cancels from the server this session: ${VV}`)
     }));
-    let sj = 1,
-      kM = null,
-      mM = null,
+    let zX = 1,
+      bX = null,
+      hX = null,
+      QX = null,
+      VM = null,
       GM = null,
-      QM = null,
-      hM = null,
-      cM = null,
-      xM = null,
-      HM = null,
-      JM = null,
-      dM = !1,
-      ZM = !1,
-      jM = 0;
-    const MM = new class {
+      FM = null,
+      kM = null,
+      iM = null,
+      lM = null,
+      fM = !1,
+      KM = !1,
+      yM = 0;
+    const IM = new class {
       constructor() {
         this.join = null, this.marked = 0
       }
-      take(kk, mk) {
+      take(VV, GV) {
         let {
-          activated: Gk,
-          joining: Qk,
-          joined: hk
-        } = mk;
-        if (null !== Gk && Gk !== this.join && (this.join = Gk, this.marked = 0), null === this.join || (null === Qk ? !hk : Qk !== this.join)) return 0;
-        const ck = kk & ph & ~this.marked;
-        return this.marked |= ck, ck
+          activated: FV,
+          joining: kV,
+          joined: iV
+        } = GV;
+        if (null !== FV && FV !== this.join && (this.join = FV, this.marked = 0), null === this.join || (null === kV ? !iV : kV !== this.join)) return 0;
+        const lV = VV & Yi & ~this.marked;
+        return this.marked |= lV, lV
       }
     };
-    let nM = null,
-      eM = !1,
-      XM = null,
-      UM = null;
-    const gM = new gh.c(new LQ.d),
-      lM = new lh.c(new LQ.d, {
-        request: kk => requestAnimationFrame(kk),
-        cancel: kk => {
-          cancelAnimationFrame(kk)
+    let dM = null,
+      XM = !1,
+      MM = null,
+      LM = null,
+      jM = null;
+    const RM = new ei.b(new Ak.e),
+      eM = new gi.b(new Ak.e, {
+        request: VV => requestAnimationFrame(VV),
+        cancel: VV => {
+          cancelAnimationFrame(VV)
         }
       }, (() => {
-        qM && (document.removeEventListener("visibilitychange", Ae), window.removeEventListener("pagehide", ye))
+        YM && (document.removeEventListener("visibilitychange", Sj), window.removeEventListener("pagehide", Pj))
       }));
-    let pM = !1,
-      qM = !1,
-      CM = "",
+    let gM = !1,
+      YM = !1,
+      wM = "",
       oM = null;
-    const RM = new class {
-      constructor(kk) {
-        this.game = null, this.firstSeen = void 0, this.firstSeen = !kk
+    const OM = new class {
+      constructor(VV) {
+        this.game = null, this.firstSeen = void 0, this.firstSeen = !VV
       }
       get watching() {
         return null !== this.game
       }
-      joined(kk) {
-        this.firstSeen ? kk !== this.game && (this.game = null) : null !== kk && (this.firstSeen = !0, this.game = kk)
+      joined(VV) {
+        this.firstSeen ? VV !== this.game && (this.game = null) : null !== VV && (this.firstSeen = !0, this.game = VV)
       }
-      frame(kk, mk) {
-        const Gk = this.game;
-        return null === Gk ? null : kk === Gk ? (this.game = null, null) : function(kk) {
-          const mk = HQ.ab.PlayerBound | HQ.cb.PlayerChunk;
-          return (kk & mk) === mk
-        }(mk) ? (this.game = null, Gk) : null
+      frame(VV, GV) {
+        const FV = this.game;
+        return null === FV ? null : VV === FV ? (this.game = null, null) : function(VV) {
+          const GV = lk.ab.PlayerBound | lk.bb.PlayerChunk;
+          return (VV & GV) === GV
+        }(GV) ? (this.game = null, FV) : null
       }
-    }(qh.i);
-    let PM = null,
-      LM = !1,
-      iM = !1;
-    const IM = new class {
-        constructor(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VG.l;
-          this.Ij = kk, this.hidden = mk, this.countdown = null, this.stuckJoins = 0, this.cM = null, this.restoringShown = !1, this.published = null
+    }(wi.g);
+    let tM = null,
+      qM = !1,
+      AM = !1;
+    const TM = new class {
+        constructor(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PF.j;
+          this.wX = VV, this.hidden = GV, this.countdown = null, this.stuckJoins = 0, this.NX = null, this.restoringShown = !1, this.published = null
         }
-        join(kk) {
-          this.end(), this.countdown = new VG.e(15e3, (() => {
+        join(VV) {
+          this.end(), this.countdown = new PF.c(15e3, (() => {
             this.countdown = null, this.stuckJoins++, this.show(this.stuckJoins > 2 ? "reload" : "retry")
-          }), (() => this.hidden() || !kk()))
+          }), (() => this.hidden() || !VV()))
         }
         shown() {
           this.stuckJoins = 0, this.end()
         }
         end() {
-          var kk;
-          null === (kk = this.countdown) || void 0 === kk || kk.stop(), this.countdown = null, this.show(null)
+          var VV;
+          null === (VV = this.countdown) || void 0 === VV || VV.stop(), this.countdown = null, this.show(null)
         }
-        restoring(kk) {
-          this.restoringShown = kk, this.show(this.cM)
+        restoring(VV) {
+          this.restoringShown = VV, this.show(this.NX)
         }
-        show(kk) {
-          this.cM = kk;
-          const mk = this.restoringShown ? null : kk;
-          mk !== this.published && (this.published = mk, this.Ij(mk))
+        show(VV) {
+          this.NX = VV;
+          const GV = this.restoringShown ? null : VV;
+          GV !== this.published && (this.published = GV, this.wX(GV))
         }
-      }((kk => {
-        Jk.l.Ij(Xk.d, kk)
+      }((VV => {
+        yV.i.wX(RV.f, VV)
       })),
-      TM = new class {
-        constructor(kk) {
-          this.Ij = kk, this.lossPending = !1, this.undrawnSinceMs = null, this.lastFrameMs = 0, this.shown = !1, this.held = !1, this.watched = new WeakSet
+      cM = new class {
+        constructor(VV) {
+          this.wX = VV, this.lossPending = !1, this.undrawnSinceMs = null, this.lastFrameMs = 0, this.shown = !1, this.held = !1, this.watched = new WeakSet
         }
         isShown() {
           return this.shown
@@ -7373,98 +7422,98 @@ export const modules = {
         deviceLost() {
           this.lossPending = !0
         }
-        watch(kk, mk) {
-          this.watched.has(kk) || (this.watched.add(kk), kk.addEventListener("webglcontextlost", (() => {
-            mk() && this.deviceLost()
-          })), kk.addEventListener("webglcontextrestored", (() => {
-            mk() && (this.lossPending = !1)
+        watch(VV, GV) {
+          this.watched.has(VV) || (this.watched.add(VV), VV.addEventListener("webglcontextlost", (() => {
+            GV() && this.deviceLost()
+          })), VV.addEventListener("webglcontextrestored", (() => {
+            GV() && (this.lossPending = !1)
           })))
         }
-        frame(kk, mk, Gk) {
-          (0, RG.e)(kk) && (this.lossPending = !1);
-          const Qk = Gk - this.lastFrameMs;
-          this.lastFrameMs = Gk, this.lossPending && mk && (0, RG.k)(kk) ? (null === this.undrawnSinceMs || Qk > 1e3) && (this.undrawnSinceMs = Gk) : this.undrawnSinceMs = null, this.show(this.held || null !== this.undrawnSinceMs && Gk - this.undrawnSinceMs >= 2e3)
+        frame(VV, GV, FV) {
+          (0, OF.c)(VV) && (this.lossPending = !1);
+          const kV = FV - this.lastFrameMs;
+          this.lastFrameMs = FV, this.lossPending && GV && (0, OF.j)(VV) ? (null === this.undrawnSinceMs || kV > 1e3) && (this.undrawnSinceMs = FV) : this.undrawnSinceMs = null, this.show(this.held || null !== this.undrawnSinceMs && FV - this.undrawnSinceMs >= 2e3)
         }
-        hold(kk) {
-          this.held = kk, this.show(kk || this.shown)
+        hold(VV) {
+          this.held = VV, this.show(VV || this.shown)
         }
         stop() {
           this.held = !1, this.lossPending = !1, this.undrawnSinceMs = null, this.show(!1)
         }
-        show(kk) {
-          kk !== this.shown && (this.shown = kk, this.Ij(kk))
+        show(VV) {
+          VV !== this.shown && (this.shown = VV, this.wX(VV))
         }
-      }((kk => {
-        Jk.l.Ij(Xk.m, kk), IM.restoring(kk)
+      }((VV => {
+        yV.i.wX(RV.o, VV), TM.restoring(VV)
       })),
-      vM = new class {
-        constructor(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-          this.Ej = kk, this.now = mk, this.lostAtMs = null, this.asked = !1, this.lastRestore = null, this.watched = new WeakSet
+      pM = new class {
+        constructor(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
+          this.report = VV, this.now = GV, this.lostAtMs = null, this.asked = !1, this.lastRestore = null, this.watched = new WeakSet
         }
-        watch(kk, mk) {
-          this.watched.has(kk) || (this.watched.add(kk), kk.addEventListener("webglcontextlost", (() => {
-            mk() && this.contextLost()
-          })), kk.addEventListener("webglcontextrestored", (() => {
-            mk() ? this.contextRestored() : (this.take(), this.lastRestore = null)
+        watch(VV, GV) {
+          this.watched.has(VV) || (this.watched.add(VV), VV.addEventListener("webglcontextlost", (() => {
+            GV() && this.contextLost()
+          })), VV.addEventListener("webglcontextrestored", (() => {
+            GV() ? this.contextRestored() : (this.take(), this.lastRestore = null)
           })))
         }
-        frame(kk, mk) {
-          (0, RG.k)(kk) && mk && null !== this.lostAtMs && this.now() - this.lostAtMs >= 1e3 && (this.asked = !0)
+        frame(VV, GV) {
+          (0, OF.j)(VV) && GV && null !== this.lostAtMs && this.now() - this.lostAtMs >= 1e3 && (this.asked = !0)
         }
         contextLost() {
           null === this.lostAtMs && (this.lostAtMs = this.now(), this.asked = !1)
         }
-        unheldRestore(kk) {
-          const mk = this.lastRestore;
-          return null !== mk && kk - mk.atMs < 3e4 ? mk : null
+        unheldRestore(VV) {
+          const GV = this.lastRestore;
+          return null !== GV && VV - GV.atMs < 3e4 ? GV : null
         }
         contextRestored() {
-          const kk = this.take();
-          if (null === kk) this.lastRestore = null;
+          const VV = this.take();
+          if (null === VV) this.lastRestore = null;
           else {
-            var mk, Gk;
-            const Qk = this.unheldRestore(kk.lostAtMs);
+            var GV, FV;
+            const kV = this.unheldRestore(VV.lostAtMs);
             this.lastRestore = {
               atMs: this.now(),
-              firstLostAtMs: null !== (mk = null === Qk || void 0 === Qk ? void 0 : Qk.firstLostAtMs) && void 0 !== mk ? mk : kk.lostAtMs,
-              asked: null !== (Gk = null === Qk || void 0 === Qk ? void 0 : Qk.asked) && void 0 !== Gk && Gk || kk.asked
+              firstLostAtMs: null !== (GV = null === kV || void 0 === kV ? void 0 : kV.firstLostAtMs) && void 0 !== GV ? GV : VV.lostAtMs,
+              asked: null !== (FV = null === kV || void 0 === kV ? void 0 : kV.asked) && void 0 !== FV && FV || VV.asked
             };
-            const hk = kk.asked ? "restore_context" : "natural";
-            this.Ej(`webgl_restored_${hk}_${kk.delay}`, `WebGL2 context restored (${hk}, wasm${(0,iG.g)()})`)
+            const iV = VV.asked ? "restore_context" : "natural";
+            this.report(`webgl_restored_${iV}_${VV.delay}`, `WebGL2 context restored (${iV}, wasm${(0,AF.j)()})`)
           }
         }
         gaveUp() {
-          const kk = this.take();
-          if (null !== kk) {
-            var mk;
-            const Gk = this.unheldRestore(kk.lostAtMs),
-              Qk = null === Gk ? kk.delay : (0, LG.l)(this.now() - Gk.firstLostAtMs),
-              hk = kk.asked || null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.asked) && void 0 !== mk && mk ? "restore_tried" : "restore_untried";
-            this.Ej(`webgl_rejoin_${hk}_${Qk}`, `WebGL2 context not restored: rejoining (wasm${(0,iG.g)()})`)
+          const VV = this.take();
+          if (null !== VV) {
+            var GV;
+            const FV = this.unheldRestore(VV.lostAtMs),
+              kV = null === FV ? VV.delay : (0, qF.l)(this.now() - FV.firstLostAtMs),
+              iV = VV.asked || null !== (GV = null === FV || void 0 === FV ? void 0 : FV.asked) && void 0 !== GV && GV ? "restore_tried" : "restore_untried";
+            this.report(`webgl_rejoin_${iV}_${kV}`, `WebGL2 context not restored: rejoining (wasm${(0,AF.j)()})`)
           }
           this.lastRestore = null
         }
         take() {
-          const kk = this.lostAtMs;
-          return null === kk ? null : (this.lostAtMs = null, {
-            lostAtMs: kk,
-            delay: (0, LG.l)(this.now() - kk),
+          const VV = this.lostAtMs;
+          return null === VV ? null : (this.lostAtMs = null, {
+            lostAtMs: VV,
+            delay: (0, qF.l)(this.now() - VV),
             asked: this.asked
           })
         }
-      }(yQ.reportRenderRecovery),
-      SM = new class {
-        constructor(kk) {
-          var mk, Gk, Qk, hk;
-          this.deps = kk, this.firstLostAtMs = null, this.lastLostAtMs = 0, this.heldReload = null, this.generation = 0, this.watched = new WeakSet, this.pageHideWatched = !1, this.storage = void 0, this.now = void 0, this.wallNow = void 0, this.setTimer = void 0, this.storage = null !== (mk = kk.storage) && void 0 !== mk ? mk : Vk.l, this.now = null !== (Gk = kk.now) && void 0 !== Gk ? Gk : performance.now.bind(performance), this.wallNow = null !== (Qk = kk.wallNow) && void 0 !== Qk ? Qk : Date.now, this.setTimer = null !== (hk = kk.setTimer) && void 0 !== hk ? hk : (kk, mk) => {
-            setTimeout(kk, mk)
+      }(sk.reportRenderRecovery),
+      aM = new class {
+        constructor(VV) {
+          var GV, FV, kV, iV;
+          this.deps = VV, this.firstLostAtMs = null, this.lastLostAtMs = 0, this.heldReload = null, this.generation = 0, this.watched = new WeakSet, this.pageHideWatched = !1, this.storage = void 0, this.now = void 0, this.wallNow = void 0, this.setTimer = void 0, this.storage = null !== (GV = VV.storage) && void 0 !== GV ? GV : HV.m, this.now = null !== (FV = VV.now) && void 0 !== FV ? FV : performance.now.bind(performance), this.wallNow = null !== (kV = VV.wallNow) && void 0 !== kV ? kV : Date.now, this.setTimer = null !== (iV = VV.setTimer) && void 0 !== iV ? iV : (VV, GV) => {
+            setTimeout(VV, GV)
           }
         }
-        watch(kk, mk) {
-          this.watched.has(kk) || (this.watched.add(kk), kk.addEventListener("webglcontextlost", (() => {
-            mk() && this.lost()
-          })), kk.addEventListener("webglcontextrestored", (() => {
+        watch(VV, GV) {
+          this.watched.has(VV) || (this.watched.add(VV), VV.addEventListener("webglcontextlost", (() => {
+            GV() && this.lost()
+          })), VV.addEventListener("webglcontextrestored", (() => {
             this.restored()
           })), this.pageHideWatched || (this.pageHideWatched = !0, window.addEventListener("pagehide", (() => {
             this.pageHide()
@@ -7473,33 +7522,33 @@ export const modules = {
           }))))
         }
         lost() {
-          const kk = this.now();
-          null === this.firstLostAtMs && (this.firstLostAtMs = kk, this.writeMarker({
+          const VV = this.now();
+          null === this.firstLostAtMs && (this.firstLostAtMs = VV, this.writeMarker({
             lostAt: this.wallNow()
-          })), this.lastLostAtMs = kk, null === this.heldReload && this.generation++
+          })), this.lastLostAtMs = VV, null === this.heldReload && this.generation++
         }
         restored() {
           if (null === this.firstLostAtMs || null !== this.heldReload) return;
-          const kk = this.now(),
-            mk = ++this.generation;
+          const VV = this.now(),
+            GV = ++this.generation;
           this.setTimer((() => {
-            mk === this.generation && this.end("restored", kk)
+            GV === this.generation && this.end("restored", VV)
           }), 3e4)
         }
-        reload(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        reload(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
           if (null !== this.heldReload) return;
-          if (null === this.firstLostAtMs && (mk ? this.lastLostAtMs = this.now() : this.lost()), this.deps.probe()) return this.end("cleared_reload"), void kk();
-          this.heldReload = kk, this.deps.hold(!0);
-          const Gk = ++this.generation,
-            Qk = () => this.lastLostAtMs + pG.d + 5e3,
-            hk = () => {
-              this.setTimer(ck, Math.max(0, Math.min(5e3, Qk() - this.now())))
+          if (null === this.firstLostAtMs && (GV ? this.lastLostAtMs = this.now() : this.lost()), this.deps.probe()) return this.end("cleared_reload"), void VV();
+          this.heldReload = VV, this.deps.hold(!0);
+          const FV = ++this.generation,
+            kV = () => this.lastLostAtMs + gF.e + 5e3,
+            iV = () => {
+              this.setTimer(lV, Math.max(0, Math.min(5e3, kV() - this.now())))
             },
-            ck = () => {
-              Gk === this.generation && (this.deps.probe() ? this.release("cleared_reload", kk) : this.now() >= Qk() ? this.release("gave_up", kk) : hk())
+            lV = () => {
+              FV === this.generation && (this.deps.probe() ? this.release("cleared_reload", VV) : this.now() >= kV() ? this.release("gave_up", VV) : iV())
             };
-          hk()
+          iV()
         }
         releaseNow() {
           null !== this.heldReload && this.release("gave_up", this.heldReload)
@@ -7508,3002 +7557,3017 @@ export const modules = {
           null !== this.firstLostAtMs && this.clear()
         }
         pageHide() {
-          let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           if (null === this.firstLostAtMs) return;
-          const mk = (0, uG.g)(this.storage);
-          null !== mk && this.writeMarker(kk ? {
-            lostAt: mk.lostAt
+          const GV = (0, BF.f)(this.storage);
+          null !== GV && this.writeMarker(VV ? {
+            lostAt: GV.lostAt
           } : {
-            ...mk,
+            ...GV,
             leftAt: this.wallNow()
           })
         }
-        release(kk, mk) {
-          this.end(kk), mk()
+        release(VV, GV) {
+          this.end(VV), GV()
         }
-        end(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.now();
-          const Gk = this.firstLostAtMs;
-          if (this.clear(), null !== Gk) {
+        end(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.now();
+          const FV = this.firstLostAtMs;
+          if (this.clear(), null !== FV) {
             const {
-              code: Qk,
-              message: hk
-            } = (0, uG.m)(kk, mk - Gk);
-            this.deps.Ej(Qk, hk)
+              code: kV,
+              message: iV
+            } = (0, BF.h)(VV, GV - FV);
+            this.deps.report(kV, iV)
           }
         }
         clear() {
-          this.firstLostAtMs = null, this.generation++, null !== this.heldReload && (this.heldReload = null, this.deps.hold(!1)), this.storage.removeItem(uG.e)
+          this.firstLostAtMs = null, this.generation++, null !== this.heldReload && (this.heldReload = null, this.deps.hold(!1)), this.storage.removeItem(BF.d)
         }
-        writeMarker(kk) {
-          this.storage.setItem(uG.e, kk)
+        writeMarker(VV) {
+          this.storage.setItem(BF.d, VV)
         }
       }({
-        Ej: yQ.reportRenderRecovery,
-        probe: () => DG("rust_webgl1" === (0, tx.G)()),
-        hold: kk => {
-          TM.hold(kk)
+        report: sk.reportRenderRecovery,
+        probe: () => mF("rust_webgl1" === (0, xf.O)()),
+        hold: VV => {
+          cM.hold(VV)
         }
       });
-    let uM = !1,
-      DM = !0,
-      aM = null,
-      wM = null,
-      EM = 0,
-      YM = !1,
-      OM = !1,
-      KM = null,
-      bM = null,
-      tM = null,
-      BM = !1,
-      NM = null,
-      WM = 0;
+    let BM = !1,
+      mM = !0,
+      DM = null,
+      CM = null,
+      UM = 0,
+      JM = !1,
+      EM = !1,
+      uM = null,
+      rM = null,
+      ZM = null,
+      WM = !1,
+      vM = null,
+      SM = 0;
 
-    function VM() {
-      if (null === kM) return null;
+    function PM() {
+      if (null === bX) return null;
       const {
-        canvas: kk,
-        element: mk,
-        backend: Gk
-      } = kM, Qk = {
-        canvas: mk,
-        renderer: rG.e[Gk]
+        canvas: VV,
+        element: GV,
+        backend: FV
+      } = bX, kV = {
+        canvas: GV,
+        renderer: zF.b[FV]
       };
-      return kk === mk ? Qk : {
-        ...Qk,
-        contextEvents: kk,
+      return VV === GV ? kV : {
+        ...kV,
+        contextEvents: VV,
         noVideo: "the game canvas was transferred to an OffscreenCanvas (iOS mid frames)",
-        backing: kk
+        backing: VV
       }
     }
 
-    function zM() {
-      return fd ??= Promise.all([Gk.e(221), Gk.e(104), Gk.e(119), Gk.e(303), Gk.e(288), Gk.e(203), Gk.e(286), Gk.e(110), Gk.e(285), Gk.e(58), Gk.e(200), Gk.e(345), Gk.e(306), Gk.e(83)]).then((() => Gk(54546))).then((kk => (Fd = kk, Object.assign(globalThis, {
-        bloxdPreviewPage: kk.pagePreviews()
-      }), kk)), (kk => {
-        throw fd = null, kk
-      })), fd
+    function HM() {
+      return HI ??= Promise.all([FV.e(222), FV.e(104), FV.e(119), FV.e(302), FV.e(287), FV.e(204), FV.e(286), FV.e(110), FV.e(285), FV.e(58), FV.e(201), FV.e(344), FV.e(305), FV.e(83)]).then((() => FV(54412))).then((VV => (PI = VV, Object.assign(globalThis, {
+        bloxdPreviewPage: VV.pagePreviews()
+      }), VV)), (VV => {
+        throw HI = null, VV
+      })), HI
     }
 
-    function AM() {
-      return yd ??= Gk.e(81).then((() => Gk(55334))).catch((kk => {
-        throw yd = null, new mm.e(kk)
-      })), yd
+    function nM() {
+      return SI ??= FV.e(81).then((() => FV(55206))).catch((VV => {
+        throw SI = null, new VG.d(VV)
+      })), SI
     }
-    class yM {
+    class xM {
       constructor() {
         this.client = "wasm", this.host = null
       }
-      open(kk) {
-        return null !== this.host ? kk(this.host) : zM().then((mk => (this.host ??= new mk.WasmPreviewHost(mk.pagePreviews()), kk(this.host))))
+      open(VV) {
+        return null !== this.host ? VV(this.host) : HM().then((GV => (this.host ??= new GV.WasmPreviewHost(GV.pagePreviews()), VV(this.host))))
       }
-      openMob(kk) {
-        return this.open((mk => mk.openMob(kk)))
+      openMob(VV) {
+        return this.open((GV => GV.openMob(VV)))
       }
-      openPet(kk) {
-        return this.open((mk => mk.openPet(kk)))
+      openPet(VV) {
+        return this.open((GV => GV.openPet(VV)))
       }
-      openMobLineup(kk) {
-        return this.open((mk => mk.openMobLineup(kk)))
+      openMobLineup(VV) {
+        return this.open((GV => GV.openMobLineup(VV)))
       }
-      openCharacter(kk, mk) {
-        return this.open((Gk => Gk.openCharacter(kk, mk)))
+      openCharacter(VV, GV) {
+        return this.open((FV => FV.openCharacter(VV, GV)))
       }
     }
 
-    function FM() {
-      Ad || (Ad = !0, vx.d.setHost(new yM), (0, sQ.o)(), Rx.f.setFollower(Xe), Object.assign(globalThis, {
-        bloxdPreviews: vx.d
+    function sM() {
+      vI || (vI = !0, Jf.c.setHost(new xM), (0, hk.m)(), af.g.setFollower(dj), Object.assign(globalThis, {
+        bloxdPreviews: Jf.c
       }))
     }
 
-    function fM() {
-      zM().then((kk => {
-        kk.pagePreviews().prefetch()
+    function NM() {
+      HM().then((VV => {
+        VV.pagePreviews().prefetch()
       }), (() => {}))
     }
 
-    function rM() {
-      let kk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      if (zd) return;
-      zd = !0, uM = "play" === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "shell"), DM = !uM, console.info(`${Cd} starting`), uM && !(0, iQ.f)(window.location.pathname) || Ve(), Vd || (Vd = !0, (0, Xk.gb)(new yG(In, En, VM)), (0, nk.p)(new FG), (0, Xk.eb)(new fG((() => performance.now() - NZ))), (0, Xk.W)()), uM && Jk.l.subscribe("appManagerUpdated|gameState", Ln), FM(), (0, yQ.setCrashScreen)(jX), (0, Mx.m)(), (0, XG.o)();
-      let mk = null;
+    function zM() {
+      let VV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      if (WI) return;
+      WI = !0, BM = "play" === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "shell"), mM = !BM, console.info(`${gI} starting`), BM && !(0, Tk.f)(window.location.pathname) || Wj(), ZI || (ZI = !0, (0, RV.rb)(new xF(tL, mL, PM)), (0, LV.n)(new sF), (0, RV.ob)(new NF((() => performance.now() - Zd))), (0, RV.ib)()), BM && yV.i.subscribe("appManagerUpdated|gameState", OL), sM(), (0, sk.setCrashScreen)(fR), (0, ef.k)(), (0, LF.m)();
+      let GV = null;
       try {
-        mk = gd("461r1c0r6xv", (() => {
-          var kk, mk;
-          return null !== (kk = null === (mk = MZ) || void 0 === mk ? void 0 : mk.ws) && void 0 !== kk ? kk : null
-        }), kk, "shiwgmtqye")
-      } catch (Qk) {
-        console.error(`${Cd} probes`, Qk)
+        GV = LI("jdcm236mhc9", (() => {
+          var VV, GV;
+          return null !== (VV = null === (GV = Kd) || void 0 === GV ? void 0 : GV.ws) && void 0 !== VV ? VV : null
+        }), VV, "ezdiutrhpl")
+      } catch (kV) {
+        console.error(`${gI} probes`, kV)
       }
-      const Gk = function() {
-        const kk = (0, Vc.k)(),
-          mk = (0, Vc.g)();
-        let Gk = !1;
-        return Qk => {
-          kk && !Gk && (Gk = !0, (0, yQ.reportStaleBuildReload)(kk, mk, Qk))
+      const FV = function() {
+        const VV = (0, Nl.k)(),
+          GV = (0, Nl.i)();
+        let FV = !1;
+        return kV => {
+          VV && !FV && (FV = !0, (0, sk.reportStaleBuildReload)(VV, GV, kV))
         }
       }();
-      ge(), uM || function() {
-        const kk = function(kk) {
-          var mk;
-          const Gk = new URLSearchParams(kk),
-            Qk = Gk.get("game");
-          return Qk ? {
-            game: Qk,
-            lobby: null !== (mk = Gk.get("lobby")) && void 0 !== mk ? mk : null
+      Mj(), BM || function() {
+        const VV = function(VV) {
+          var GV;
+          const FV = new URLSearchParams(VV),
+            kV = FV.get("game");
+          return kV ? {
+            game: kV,
+            lobby: null !== (GV = FV.get("lobby")) && void 0 !== GV ? GV : null
           } : null
         }(window.location.search);
-        if (kk) return (0, Nm.j)(kk.game) && ge().request(), void Gn(kk.game, kk.lobby);
-        const mk = new URLSearchParams(window.location.search).get("ws");
-        if (!mk) return;
-        JZ.then((kk => {
-          kk && async function(kk, mk) {
+        if (VV) return (0, vG.j)(VV.game) && Mj().request(), void VL(VV.game, VV.lobby);
+        const GV = new URLSearchParams(window.location.search).get("ws");
+        if (!GV) return;
+        Fd.then((VV => {
+          VV && async function(VV, GV) {
             try {
-              await (0, mm.j)(kk), Uj = tn(new WebSocket(mk)), null !== Uj && Px.c.setGame(null), kn()
-            } catch (Qk) {
-              console.error(`${Cd} ?ws=${mk} did not attach`, Qk)
+              await (0, VG.i)(VV), MX = EL(new WebSocket(GV)), null !== MX && Bf.b.setGame(null), hM()
+            } catch (kV) {
+              console.error(`${gI} ?ws=${GV} did not attach`, kV)
             }
-          }(kk, mk)
+          }(VV, GV)
         }))
-      }(), KM = mk, sM(mk, Gk)
+      }(), uM = GV, bM(GV, FV)
     }
 
-    function sM(kk, mk) {
-      (async function(kk) {
-        var mk, Qk, hk, ck, xk, Hk;
-        WM > 0 && (Sk = WM, uk = performance.now(), Pk = null, Lk = null, Ik = "previews", Tk = null, vk = !1, (0, yQ.setCrashCoreRecycles)(WM));
-        if ("undefined" === typeof WebAssembly) return Qe("noWebAssembly", "unsupported", "This browser has no WebAssembly"), null;
-        const dk = (0, tx._)();
-        let Zk = await (0, tx.S)();
-        if (ce(Zk) && (0, GG.c)(xe, Date.now(), GG.b)) {
-          const kk = He(Zk, dk),
-            mk = await async function(kk) {
+    function bM(VV, GV) {
+      (async function(VV) {
+        var GV, kV, iV, lV, fV, KV;
+        SM > 0 && (BV = SM, mV = performance.now(), qV = null, AV = null, cV = "previews", pV = null, aV = !1, (0, sk.setCrashCoreRecycles)(SM));
+        if ("undefined" === typeof WebAssembly) return hL("noWebAssembly", "unsupported", "This browser has no WebAssembly"), null;
+        const IV = (0, xf.db)();
+        let dV = await (0, xf._)();
+        if (Vj(dV) && (0, VF.c)(Gj, Date.now(), VF.b)) {
+          const VV = Fj(dV, IV),
+            GV = await async function(VV) {
               let {
-                decline: mk,
-                detail: Gk,
-                details: Qk
-              } = kk;
-              console.warn(`${Cd} ${Gk}: waiting for a WebGL context`);
-              const hk = performance.now(),
-                ck = await Vx({
-                  sleep: (kk, mk) => (0, MG.e)(kk, mk).catch((() => {})),
+                decline: GV,
+                detail: FV,
+                details: kV
+              } = VV;
+              console.warn(`${gI} ${FV}: waiting for a WebGL context`);
+              const iV = performance.now(),
+                lV = await bf({
+                  sleep: (VV, GV) => (0, dF.d)(VV, GV).catch((() => {})),
                   repick: async () => {
-                    const kk = await (0, tx.bb)();
-                    return ce(kk) ? null : {
-                      Ue: kk
+                    const VV = await (0, xf.gb)();
+                    return Vj(VV) ? null : {
+                      Rj: VV
                     }
                   },
-                  showScreen: kk => {
-                    const Gk = (0, Em.i)("blockedAfterLoss" === mk ? "graphicsLost" : "noContext");
-                    return bm({
-                      ...Gk,
-                      cancel: uM ? Gk.cancel : null
-                    }, kk)
+                  showScreen: VV => {
+                    const FV = (0, UG.g)("blockedAfterLoss" === GV ? "graphicsLost" : "noContext");
+                    return rG({
+                      ...FV,
+                      cancel: BM ? FV.cancel : null
+                    }, VV)
                   }
                 }),
-                xk = String(Math.round(performance.now() - hk));
-              if (null === ck.picked) {
-                const kk = ck.gaveUp ? "waited" : "left";
-                return (0, yQ.reportLoadRecovery)({
+                fV = String(Math.round(performance.now() - iV));
+              if (null === lV.picked) {
+                const VV = lV.gaveUp ? "waited" : "left";
+                return (0, sk.reportLoadRecovery)({
                   step: "noContext",
                   outcome: "gaveUp",
-                  tries: ck.tries,
-                  detail: `${Gk}; ${kk}`,
+                  tries: lV.tries,
+                  detail: `${FV}; ${VV}`,
                   details: {
-                    ...Qk,
-                    waitedMs: xk
+                    ...kV,
+                    waitedMs: fV
                   }
-                }), ck.gaveUp ? {
+                }), lV.gaveUp ? {
                   gaveUp: !0
-                } : ((0, om.e)("/"), null)
+                } : ((0, OG.i)("/"), null)
               }
               const {
-                Ue: Hk
-              } = ck.picked;
-              if (!(0, qQ.I)(Hk)) {
-                var Jk;
-                const kk = null !== (Jk = null === Hk || void 0 === Hk ? void 0 : Hk.backend) && void 0 !== Jk ? Jk : "none";
-                (0, yQ.reportLoadRecovery)({
+                Rj: KV
+              } = lV.picked;
+              if (!(0, Yk.A)(KV)) {
+                var yV;
+                const VV = null !== (yV = null === KV || void 0 === KV ? void 0 : KV.backend) && void 0 !== yV ? yV : "none";
+                (0, sk.reportLoadRecovery)({
                   step: "noContext",
                   outcome: "recovered",
-                  tries: ck.tries,
-                  detail: Gk,
+                  tries: lV.tries,
+                  detail: FV,
                   details: {
-                    ...Qk,
-                    backend: kk,
-                    waitedMs: xk
+                    ...kV,
+                    backend: VV,
+                    waitedMs: fV
                   }
-                }), null !== Hk && (0, tx.X)(Hk.backend)
+                }), null !== KV && (0, xf.bb)(KV.backend)
               }
-              return ck.picked
-            }(kk);
-          if (null === mk) return null;
-          if ("gaveUp" in mk) return (0, yQ.setCrashBackend)("unsupported"), Qe("browser", kk.decline, kk.detail, {
-            ...kk.details,
+              return lV.picked
+            }(VV);
+          if (null === GV) return null;
+          if ("gaveUp" in GV) return (0, sk.setCrashBackend)("unsupported"), hL("browser", VV.decline, VV.detail, {
+            ...VV.details,
             afterWait: "true"
           }), null;
-          Zk = mk.Ue
+          dV = GV.Rj
         }
-        const jk = await async function(kk, mk) {
-          const Gk = (0, qQ.I)(kk) ? He(kk, mk) : null;
-          if (null === Gk || void 0 === Gk || !Gk.retries) return kk;
-          console.warn(`${Cd} ${Gk.detail}: picking again in ${he} ms`), await new Promise((kk => {
-            setTimeout(kk, he)
+        const XV = await async function(VV, GV) {
+          const FV = (0, Yk.A)(VV) ? Fj(VV, GV) : null;
+          if (null === FV || void 0 === FV || !FV.retries) return VV;
+          console.warn(`${gI} ${FV.detail}: picking again in ${QL} ms`), await new Promise((VV => {
+            setTimeout(VV, QL)
           }));
-          const Qk = await (0, tx.bb)();
-          if (!(0, qQ.I)(Qk)) {
-            var hk;
-            (0, yQ.reportNoBackendRetry)("reprobed", Gk.decline, Gk.detail, {
-              ...Gk.details,
-              backend: null !== (hk = null === Qk || void 0 === Qk ? void 0 : Qk.backend) && void 0 !== hk ? hk : "none"
-            }), null !== Qk && (0, tx.X)(Qk.backend)
+          const kV = await (0, xf.gb)();
+          if (!(0, Yk.A)(kV)) {
+            var iV;
+            (0, sk.reportNoBackendRetry)("reprobed", FV.decline, FV.detail, {
+              ...FV.details,
+              backend: null !== (iV = null === kV || void 0 === kV ? void 0 : kV.backend) && void 0 !== iV ? iV : "none"
+            }), null !== kV && (0, xf.bb)(kV.backend)
           }
-          return Qk
-        }(Zk, dk);
-        if ((0, yQ.setCrashBackend)((0, qQ.I)(jk) ? "unsupported" : null !== (mk = null === jk || void 0 === jk ? void 0 : jk.backend) && void 0 !== mk ? mk : "none"), (0, qQ.I)(jk)) return function(kk) {
+          return kV
+        }(dV, IV);
+        if ((0, sk.setCrashBackend)((0, Yk.A)(XV) ? "unsupported" : null !== (GV = null === XV || void 0 === XV ? void 0 : XV.backend) && void 0 !== GV ? GV : "none"), (0, Yk.A)(XV)) return function(VV) {
           let {
-            decline: mk,
-            detail: Gk,
-            details: Qk,
-            retries: hk
-          } = kk;
-          if (hk && (0, mG.k)()) return (0, yQ.reportNoBackendRetry)("reload", mk, Gk, Qk), void Ze(`${Gk}, again after ${he} ms`);
-          Qe("browser", mk, Gk, hk ? {
-            ...Qk,
-            afterReload: String(mG.v)
-          } : Qk)
-        }(He(jk, dk)), null;
-        if ((0, Ah.u)("render")) try {
+            decline: GV,
+            detail: FV,
+            details: kV,
+            retries: iV
+          } = VV;
+          if (iV && (0, QG.m)()) return (0, sk.reportNoBackendRetry)("reload", GV, FV, kV), void lj(`${FV}, again after ${QL} ms`);
+          hL("browser", GV, FV, iV ? {
+            ...kV,
+            afterReload: String(QG.u)
+          } : kV)
+        }(Fj(XV, IV)), null;
+        if ((0, zi.o)("render")) try {
           const {
-            startRenderDebug: kk
-          } = await Promise.all([Gk.e(104), Gk.e(65)]).then((() => Gk(7562)));
-          kk(jk)
-        } catch (Bm) {
-          console.warn("The render debug topic didn't load", Bm)
+            startRenderDebug: VV
+          } = await Promise.all([FV.e(104), FV.e(65)]).then((() => FV(7644)));
+          VV(XV)
+        } catch (WG) {
+          console.warn("The render debug topic didn't load", WG)
         }
-        if ((0, Ah.u)("renderlite")) try {
+        if ((0, zi.o)("renderlite")) try {
           const {
-            startRenderLite: kk
-          } = await Promise.all([Gk.e(343), Gk.e(66)]).then((() => Gk(55346)));
-          QM = kk(jk)
-        } catch (Bm) {
-          console.warn("The renderlite debug topic didn't load", Bm)
+            startRenderLite: VV
+          } = await Promise.all([FV.e(342), FV.e(66)]).then((() => FV(55214)));
+          VM = VV(XV)
+        } catch (WG) {
+          console.warn("The renderlite debug topic didn't load", WG)
         }
-        if ((0, Ah.u)("stall")) try {
+        if ((0, zi.o)("stall")) try {
           const {
-            startStallDebug: kk
-          } = await Gk.e(75).then((() => Gk(55353)));
-          hM = kk()
-        } catch (Bm) {
-          console.warn("The stall debug topic didn't load", Bm)
+            startStallDebug: VV
+          } = await FV.e(75).then((() => FV(55229)));
+          GM = VV()
+        } catch (WG) {
+          console.warn("The stall debug topic didn't load", WG)
         }
-        if ((0, Ah.u)("spawn")) try {
+        if ((0, zi.o)("spawn")) try {
           const {
-            SpawnDebug: kk
-          } = await Gk.e(74).then((() => Gk(55357)));
-          cM = new kk({
-            position: kk => {
-              const mk = (0, mm.i)();
-              return !(null === mk || void 0 === mk || !mk.isCoreRunning) && mk.api.readPosition(mk.api.localId, kk)
+            SpawnDebug: VV
+          } = await FV.e(74).then((() => FV(55238)));
+          FM = new VV({
+            position: VV => {
+              const GV = (0, VG.g)();
+              return !(null === GV || void 0 === GV || !GV.isCoreRunning) && GV.api.readPosition(GV.api.localId, VV)
             },
-            chunkLoaded: (kk, mk, Gk) => {
-              var Qk, hk;
-              return null !== (Qk = null === (hk = (0, mm.i)()) || void 0 === hk ? void 0 : hk.chunks.isLoaded(kk, mk, Gk)) && void 0 !== Qk && Qk
+            chunkLoaded: (VV, GV, FV) => {
+              var kV, iV;
+              return null !== (kV = null === (iV = (0, VG.g)()) || void 0 === iV ? void 0 : iV.chunks.isLoaded(VV, GV, FV)) && void 0 !== kV && kV
             }
           })
-        } catch (Bm) {
-          console.warn("The spawn debug topic didn't load", Bm)
+        } catch (WG) {
+          console.warn("The spawn debug topic didn't load", WG)
         }
-        if ((0, Ah.u)("playercount")) try {
+        if ((0, zi.o)("playercount")) try {
           const {
-            startPlayerCountDebug: kk
-          } = await Promise.all([Gk.e(344), Gk.e(64)]).then((() => Gk(55363)));
-          kk()
-        } catch (Bm) {
-          console.warn("The playercount debug topic didn't load", Bm)
+            startPlayerCountDebug: VV
+          } = await Promise.all([FV.e(343), FV.e(64)]).then((() => FV(55246)));
+          VV()
+        } catch (WG) {
+          console.warn("The playercount debug topic didn't load", WG)
         }
-        if ((0, Ah.u)("renderprobe")) try {
+        if ((0, zi.o)("renderprobe")) try {
           const {
-            startRenderProbe: kk
-          } = await Gk.e(67).then((() => Gk(55370)));
-          kk(jk)
-        } catch (Bm) {
-          console.warn("The renderprobe debug topic didn't load", Bm)
+            startRenderProbe: VV
+          } = await FV.e(67).then((() => FV(55253)));
+          VV(XV)
+        } catch (WG) {
+          console.warn("The renderprobe debug topic didn't load", WG)
         }
-        if ("webgl" === (null === jk || void 0 === jk ? void 0 : jk.backend) && uM && "address" !== mG.p.reason) {
-          const kk = (0, Bc.d)(jk);
-          null !== kk && (0, QG.f)(kk)
+        if ("webgl" === (null === XV || void 0 === XV ? void 0 : XV.backend) && BM && "address" !== QG.p.reason) {
+          const VV = (0, nl.c)(XV);
+          null !== VV && (0, GF.i)(VV)
         }
-        const Mk = null !== (Qk = null === jk || void 0 === jk ? void 0 : jk.backend) && void 0 !== Qk ? Qk : null;
-        Bj.adapter = null !== (hk = null === jk || void 0 === jk ? void 0 : jk.adapter) && void 0 !== hk ? hk : null, Bj.boundAtMs = null, FZ = null, Bj.indirectHangs = null, Bj.restoresSkipped = null;
-        const nk = !(0, qQ.ac)();
-        Nj = kk => {
-          Te(kk, xQ.pd.WEBGPU, vG.c.losses, xQ.pd.LOST, nk, Mk)
-        }, null === jk || (0, qQ.X)(jk.reason) || console.info(`${Cd} drawing with ${jk.backend}: ${jk.reason}`);
-        const ek = (0, tx.F)();
-        ak("previews"), dZ(!0), (0, mm.s)((kk => {
+        const MV = null !== (kV = null === XV || void 0 === XV ? void 0 : XV.backend) && void 0 !== kV ? kV : null;
+        ZX.adapter = null !== (iV = null === XV || void 0 === XV ? void 0 : XV.adapter) && void 0 !== iV ? iV : null, ZX.boundAtMs = null, nd = null, ZX.indirectHangs = null, ZX.restoresSkipped = null;
+        const LV = !(0, Yk.Fb)();
+        WX = VV => {
+          qj(VV, ik.id.WEBGPU, pF.c.losses, ik.id.LOST, LV, MV)
+        }, null === XV || (0, Yk.N)(XV.reason) || console.info(`${gI} drawing with ${XV.backend}: ${XV.reason}`);
+        const jV = (0, xf.L)();
+        CV("previews"), kd(!0), (0, VG.y)((VV => {
           try {
-            null !== Mk && (Fj = kk.startSkyFeed, ne(), function(kk) {
-              var mk, Gk;
-              zj = kk.rasterText, lj = kk.setTextLocalPlayer, kk.setTextLocalPlayer(null !== (mk = null === (Gk = gj) || void 0 === Gk ? void 0 : Gk.info.playerDbId) && void 0 !== mk ? mk : null), Aj = kk.drainTextRerasters, yj = kk.loadTextIcons, kk.warmText((() => dM)), kk.textChanged(Vj), dM && setTimeout(yj, 0)
-            }(kk), fj = kk.startShellAnalytics, Re())
+            null !== MV && (xX = VV.startSkyFeed, yj(), function(VV) {
+              var GV, FV;
+              PX = VV.rasterText, jX = VV.setTextLocalPlayer, RX = VV.reloadTextImages, VV.setTextLocalPlayer(null !== (GV = null === (FV = LX) || void 0 === FV ? void 0 : FV.info.playerDbId) && void 0 !== GV ? GV : null), HX = VV.drainTextRerasters, nX = VV.loadTextIcons, VV.warmText((() => fM)), VV.textChanged(SX), fM && setTimeout(nX, 0)
+            }(VV), sX = VV.startShellAnalytics, Yj())
           } finally {
-            OM || (xM = kk.followMenuPrefs({
-              setSoundPrefs: On,
-              setEnvPrefs: Kn,
-              setUiPrefs: Yn,
-              setLookPrefs: bn
-            }), HM = kk.watchTouchWalkKeys(mm.i))
+            EM || (kM = VV.followMenuPrefs({
+              setSoundPrefs: CL,
+              setEnvPrefs: UL,
+              setUiPrefs: DL,
+              setLookPrefs: JL
+            }), iM = VV.watchTouchWalkKeys(VG.g))
           }
-        })), (0, mm.k)(GZ).catch((kk => {
-          console.warn(`${Cd} the game code did not load: a join asks again`, kk)
+        })), (0, VG.m)(zI).catch((VV => {
+          console.warn(`${gI} the game code did not load: a join asks again`, VV)
         }));
-        const Uk = (0, tx.n)(jk);
-        Uk.catch((() => {}));
-        const gk = "webgl" === Mk ? (0, xH.h)() : null;
-        null !== gk && (0, xH.d)(gk).catch((kk => {
-          console.warn(`${Cd} WebGL2's ${gk} look did not download: a join asks again`, kk)
+        const eV = (0, xf.s)(XV);
+        eV.catch((() => {}));
+        const gV = "webgl" === MV ? (0, XK.j)() : null;
+        null !== gV && (0, XK.d)(gV).catch((VV => {
+          console.warn(`${gI} WebGL2's ${gV} look did not download: a join asks again`, VV)
         }));
-        let lk, pk;
-        const qk = (0, Hh.c)();
-        "loading" === (0, Vm.t)() && (Ek(), ak("load"));
+        let YV, wV;
+        const oV = (0, fi.e)();
+        "loading" === (0, PG.B)() && (JV(), CV("load"));
         try {
-          const kk = null === Mk ? null : await (await zM()).pagePreviews().beginSession();
-          lk = function(kk) {
-              const mk = null !== kk && void 0 !== kk ? kk : document.createElement("canvas");
-              mk.id = "wasm-game-canvas", (0, sx.o)();
-              const Gk = (0, AG.g)(),
-                Qk = (0, AG.h)(Gk);
-              mk.style.cssText = "position:absolute;top:0;left:0;display:block;touch-action:none;outline:none;background:#000", (0, rx.e)(mk, Qk), (0, AG.e)(mk, Gk), mk.width = Qk.bufferWidth, mk.height = Qk.bufferHeight;
-              const hk = document.createElement("div");
-              return hk.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden", hk.append(mk), Tn(hk, DM), aM = hk, document.body.append(hk), mk
-            }(kk), pk = cc(lk, qk, "webgl" === Mk, null === kk && null === (0, tx.L)()), wM = {
-              surface: pk,
-              backend: Mk
-            }, vM.watch(pk, cX), SM.watch(pk, cX),
-            function(kk) {
-              if (UX.has(kk)) return;
-              UX.add(kk), kk.addEventListener("webglcontextlost", (() => {
-                var mk;
-                if (!XX(kk)) return;
-                const Gk = null !== jj && kX(),
-                  Qk = null === (mk = window.bloxdRenderDebug) || void 0 === mk ? void 0 : mk.vaos;
+          const VV = null === MV ? null : await (await HM()).pagePreviews().beginSession();
+          YV = function(VV) {
+              const GV = null !== VV && void 0 !== VV ? VV : document.createElement("canvas");
+              GV.id = "wasm-game-canvas", (0, iK.r)();
+              const FV = (0, nF.f)(),
+                kV = (0, nF.g)(FV);
+              GV.style.cssText = "position:absolute;top:0;left:0;display:block;touch-action:none;outline:none;background:#000", (0, kK.g)(GV, kV), (0, nF.b)(GV, FV), GV.width = kV.bufferWidth, GV.height = kV.bufferHeight;
+              const iV = document.createElement("div");
+              return iV.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden", iV.append(GV), qL(iV, mM), DM = iV, document.body.append(iV), GV
+            }(VV), wV = yl(YV, oV, "webgl" === MV, null === VV && null === (0, xf.R)()), CM = {
+              surface: wV,
+              backend: MV
+            }, pM.watch(wV, VR), aM.watch(wV, VR),
+            function(VV) {
+              if (MR.has(VV)) return;
+              MR.add(VV), VV.addEventListener("webglcontextlost", (() => {
+                var GV;
+                if (!dR(VV)) return;
+                const FV = null !== KX && Nj(),
+                  kV = null === (GV = window.bloxdRenderDebug) || void 0 === GV ? void 0 : GV.vaos;
                 setTimeout((() => {
-                  var kk, mk, hk, ck, xk;
-                  null === (kk = QM) || void 0 === kk || kk.glContextLost(Gk, Qk, null !== (mk = null !== (hk = !1 === (null === (ck = rd) || void 0 === ck ? void 0 : ck.isStopped) ? rd.addDistanceInUse() : null) && void 0 !== hk ? hk : null === (xk = eX()) || void 0 === xk ? void 0 : xk.horizontal) && void 0 !== mk ? mk : null)
+                  var VV, GV, iV, lV, fV;
+                  null === (VV = VM) || void 0 === VV || VV.glContextLost(FV, kV, null !== (GV = null !== (iV = !1 === (null === (lV = nI) || void 0 === lV ? void 0 : lV.isStopped) ? nI.addDistanceInUse() : null) && void 0 !== iV ? iV : null === (fV = IR()) || void 0 === fV ? void 0 : fV.horizontal) && void 0 !== GV ? GV : null)
                 }), 0)
               }))
-            }(pk);
-          const mk = pk;
-          TM.watch(pk, (() => XX(mk)))
-        } catch (Nm) {
-          return Kk("fetch"), await uX({
-            site: Id,
-            error: Nm
+            }(wV), wV.addEventListener("webglcontextrestored", XR);
+          const GV = wV;
+          cM.watch(wV, (() => dR(GV)))
+        } catch (vG) {
+          return rV("fetch"), await aR({
+            site: tI,
+            error: vG
           }, (() => {
-            (0, yQ.showUnsupported)((0, Em.o)("fetch"), fH.i.fetch, `the previews did not load: ${String(Nm)}`)
+            (0, sk.showUnsupported)((0, UG.o)("fetch"), xK.g.fetch, `the previews did not load: ${String(vG)}`)
           })), null
         }
-        let Ck;
-        Ek(), ak("loading" === (0, Vm.t)() ? "load" : "build");
+        let OV;
+        JV(), CV("loading" === (0, PG.B)() ? "load" : "build");
         try {
-          Ck = await Uk
-        } catch (Nm) {
-          return Kk("fetch"), await uX({
-            site: Id,
-            error: Nm
+          OV = await eV
+        } catch (vG) {
+          return rV("fetch"), await aR({
+            site: tI,
+            error: vG
           }, (() => {
-            (0, yQ.showUnsupported)((0, Em.o)("fetch"), fH.i.fetch, `the ${null!==Mk&&void 0!==Mk?Mk:"client"} build did not load: ${String(Nm)}`)
+            (0, sk.showUnsupported)((0, UG.o)("fetch"), xK.g.fetch, `the ${null!==MV&&void 0!==MV?MV:"client"} build did not load: ${String(vG)}`)
           })), null
         }
-        const Rk = (0, tx.h)(),
-          ik = !Rk && !0 !== Vk.l.getItem(od),
-          Dk = !Rk && "loading" === (0, Vm.t)();
-        ak("load"), await (0, Bx.d)(Ck, {
-          reloadFailedDownload: ik
-        }), Dk && !(0, Vm.M)() && await (0, Bx.d)(Ck, {
-          reloadFailedDownload: ik
+        const tV = (0, xf.n)(),
+          TV = !tV && !0 !== HV.m.getItem(YI),
+          DV = !tV && "loading" === (0, PG.B)();
+        CV("load"), await (0, sf.b)(OV, {
+          reloadFailedDownload: TV
+        }), DV && !(0, PG.Q)() && await (0, sf.b)(OV, {
+          reloadFailedDownload: TV
         });
-        let Yk = !1,
-          Ok = !1;
-        const bk = (0, Vm.n)();
-        if (!(0, Vm.M)() && ("compile" === bk || "instantiate" === bk) && (0, Vm.G)()) {
-          const kk = (0, Vm.e)();
-          console.warn(`${Cd} the wasm client did not ${bk} here (${kk}): loading it again`);
-          const mk = await async function(kk) {
-            let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nx,
-              Gk = !1,
-              Qk = 0;
-            for (const hk of mk) {
-              if (!kk.retryable()) break;
-              if (kk.outOfMemory() && (Gk = !0, "spent" === kk.stepDownMemory())) return {
+        let EV = !1,
+          uV = !1;
+        const ZV = (0, PG.s)();
+        if (!(0, PG.Q)() && ("compile" === ZV || "instantiate" === ZV) && (0, PG.M)()) {
+          const VV = (0, PG.h)();
+          console.warn(`${gI} the wasm client did not ${ZV} here (${VV}): loading it again`);
+          const GV = await async function(VV) {
+            let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nf,
+              FV = !1,
+              kV = 0;
+            for (const iV of GV) {
+              if (!VV.retryable()) break;
+              if (VV.outOfMemory() && (FV = !0, "spent" === VV.stepDownMemory())) return {
                 recovered: !1,
-                tries: Qk,
-                outOfMemory: Gk,
+                tries: kV,
+                outOfMemory: FV,
                 spent: !0
               };
-              if (await kk.sleep(hk), Qk++, await kk.retry()) return {
+              if (await VV.sleep(iV), kV++, await VV.retry()) return {
                 recovered: !0,
-                tries: Qk,
-                outOfMemory: Gk,
+                tries: kV,
+                outOfMemory: FV,
                 spent: !1
               }
             }
-            return Gk ||= kk.outOfMemory(), {
+            return FV ||= VV.outOfMemory(), {
               recovered: !1,
-              tries: Qk,
-              outOfMemory: Gk,
+              tries: kV,
+              outOfMemory: FV,
               spent: !1
             }
           }({
-            sleep: kk => (0, MG.e)(kk),
-            outOfMemory: () => (0, dQ.e)((0, Vm.k)()),
-            retryable: Vm.G,
-            stepDownMemory: () => "instantiate" !== (0, Vm.n)() || !je() || (0, WQ.s)() ? "none" : "halve" === (0, WQ.o)() ? "halved" : "spent",
-            retry: Bx.f
+            sleep: VV => (0, dF.d)(VV),
+            outOfMemory: () => (0, Kk.b)((0, PG.o)()),
+            retryable: PG.M,
+            stepDownMemory: () => "instantiate" !== (0, PG.s)() || !fj() || (0, Pk.q)() ? "none" : "halve" === (0, Pk.m)() ? "halved" : "spent",
+            retry: sf.d
           });
-          Yk = mk.outOfMemory, Ok = mk.spent;
+          EV = GV.outOfMemory, uV = GV.spent;
           const {
-            tries: Gk,
-            recovered: Qk
-          } = mk, hk = Qk ? kk : (0, Vm.e)();
-          (0, yQ.reportLoadRecovery)({
+            tries: FV,
+            recovered: kV
+          } = GV, iV = kV ? VV : (0, PG.h)();
+          (0, sk.reportLoadRecovery)({
             step: "load",
-            stage: bk,
-            oom: Yk,
-            outcome: Qk ? "recovered" : "gaveUp",
-            tries: Gk,
-            detail: hk
+            stage: ZV,
+            oom: EV,
+            outcome: kV ? "recovered" : "gaveUp",
+            tries: FV,
+            detail: iV
           })
         }
-        Pk ??= performance.now();
-        const tk = QZ;
-        if (!(0, Vm.M)()) {
-          (0, Vm.I)() && "compile" !== bk && "instantiate" !== bk && Vk.l.setItem(od, !0);
-          const kk = (0, Vm.n)();
-          if (Kk("instantiate" === kk || null === kk ? `instantiate_${wk((0,Vm.k)())}` : kk), "call" === kk) ZX({
-            site: PQ.x,
-            error: (0, Vm.k)(),
+        qV ??= performance.now();
+        const WV = bI;
+        if (!(0, PG.Q)()) {
+          (0, PG.P)() && "compile" !== ZV && "instantiate" !== ZV && HV.m.setItem(YI, !0);
+          const VV = (0, PG.s)();
+          if (rV("instantiate" === VV || null === VV ? `instantiate_${UV((0,PG.o)())}` : VV), "call" === VV) lR({
+            site: qk.z,
+            error: (0, PG.o)(),
             header: null
-          }, tk);
+          }, WV);
           else {
-            const mk = null !== kk && void 0 !== kk ? kk : "instantiate",
-              Gk = () => {
-                (0, yQ.showUnsupported)((0, Em.o)(mk), fH.i[mk], (0, Vm.e)())
+            const GV = null !== VV && void 0 !== VV ? VV : "instantiate",
+              FV = () => {
+                (0, sk.showUnsupported)((0, UG.o)(GV), xK.g[GV], (0, PG.h)())
               },
-              Qk = "compile" === bk || "instantiate" === bk ? bk : kk;
-            if ("compile" === Qk || "instantiate" === Qk) {
-              const kk = Yk || (0, dQ.e)((0, Vm.k)());
-              if (uM && (kk && je() ? !Ok && "spent" !== (0, WQ.o)(Date.now(), !0) : (0, mG.k)())) {
-                const mk = (0, Vm.e)();
-                return (0, yQ.reportLoadReload)((0, Em.o)(Qk), fH.i[Qk], mk), Ze(`the wasm client ${kk?"ran out of memory to":"did not"} ${Qk} here (${mk})`), null
-              }(0, yQ.showUnsupported)(kk ? "memory" : (0, Em.o)(Qk), fH.i[Qk], (0, Vm.e)())
-            } else if ("fetch" === mk) {
-              const kk = [Ck.url().href, sm.g.url().href];
-              await uX({
-                site: Id,
-                error: (0, Vm.e)(),
-                urls: kk
+              kV = "compile" === ZV || "instantiate" === ZV ? ZV : VV;
+            if ("compile" === kV || "instantiate" === kV) {
+              const VV = EV || (0, Kk.b)((0, PG.o)());
+              if (BM && (VV && fj() ? !uV && "spent" !== (0, Pk.m)(Date.now(), !0) : (0, QG.m)())) {
+                const GV = (0, PG.h)();
+                return (0, sk.reportLoadReload)((0, UG.o)(kV), xK.g[kV], GV), lj(`the wasm client ${VV?"ran out of memory to":"did not"} ${kV} here (${GV})`), null
+              }(0, sk.showUnsupported)(VV ? "memory" : (0, UG.o)(kV), xK.g[kV], (0, PG.h)())
+            } else if ("fetch" === GV) {
+              const VV = [OV.url().href, bG.f.url().href];
+              await aR({
+                site: tI,
+                error: (0, PG.h)(),
+                urls: VV
               }, (() => {
-                Gk()
+                FV()
               }))
-            } else Gk()
+            } else FV()
           }
           return null
         }
-        0 === WM && (0, Am.N)(Ck.url()) && (0, yQ.reportUnstreamedCoreLoad)();
-        const Bk = (0, Vm.u)();
-        let Wk, zk = tk;
-        ak("core");
+        0 === SM && (0, nG.R)(OV.url()) && (0, sk.reportUnstreamedCoreLoad)();
+        const vV = (0, PG.D)();
+        let PV, nV = WV;
+        CV("core");
         try {
-          zk = {
-            ...tk,
-            wasm: Bk.VM()
+          nV = {
+            ...WV,
+            wasm: vV.xM()
           };
           const {
-            yn: kk
-          } = Ck.bindings, mk = kk.eW();
-          if (mk !== xQ.Q) return Kk("core_other"), ZX({
-            site: PQ.c,
-            error: `core ABI ${mk}, page ABI ${xQ.Q}`,
+            xL: VV
+          } = OV.bindings, GV = VV.iH();
+          if (GV !== ik.M) return rV("core_other"), lR({
+            site: qk.b,
+            error: `core ABI ${GV}, page ABI ${ik.M}`,
             header: null
-          }, zk), null;
-          const [Gk, Qk] = (0, xQ.Je)();
-          Wk = new kk(Gk, Qk), bM = Wk
-        } catch (Nm) {
-          return Kk(`core_${wk(Nm)}`), ZX({
-            site: PQ.c,
-            error: Nm,
+          }, nV), null;
+          const [FV, kV] = (0, ik.Fe)();
+          PV = new VV(FV, kV), rM = PV
+        } catch (vG) {
+          return rV(`core_${UV(vG)}`), lR({
+            site: qk.b,
+            error: vG,
             header: null
-          }, zk), null
+          }, nV), null
         }
-        Kk("ok"), QZ = zk, hZ = Ck.bindings;
-        const Ak = new PQ.h(Wk, Vm.o, {
-          onCrash: kk => {
-            var mk;
-            null === (mk = QM) || void 0 === mk || mk.crashed(kk),
-              function(kk, mk, Gk, Qk) {
-                if ("webgpu" !== mk || (0, tx.d)()) return !1;
-                const hk = function(kk) {
-                  if (kk.site === PQ.e && (0, qQ.N)(kk.error)) return "frames_refused";
-                  return kk.site === Rd && (0, qQ.O)(kk.error) ? "start_failed" : null
-                }(kk);
-                if (null === hk) return !1;
-                if (null !== (0, qQ.Ub)(hk, Qk, (0, oQ.c)(kk.error))) return (0, yQ.countRenderLost)(hk, kk.error, Bj), !1;
-                return pG.M.reloaded(null, !1), (0, yQ.reportRenderReload)("webgpu", "start_failed" === hk ? 0 : 1, Gk, {
-                  cause: hk,
-                  error: kk.error,
-                  context: Bj,
-                  session: gX(null),
-                  hiddenRestores: vG.c.restored
-                }), ue(), !0
-              }(kk, Mk, zk, nk) || ZX(kk, zk)
+        rV("ok"), bI = nV, hI = OV.bindings;
+        const xV = new qk.g(PV, PG.v, {
+          onCrash: VV => {
+            var GV;
+            null === (GV = VM) || void 0 === GV || GV.crashed(VV),
+              function(VV, GV, FV, kV) {
+                if ("webgpu" !== GV || (0, xf.g)()) return !1;
+                const iV = function(VV) {
+                  if (VV.site === qk.e && (0, Yk.E)(VV.error)) return "frames_refused";
+                  return VV.site === wI && (0, Yk.I)(VV.error) ? "start_failed" : null
+                }(VV);
+                if (null === iV) return !1;
+                if (null !== (0, Yk.zb)(iV, kV, (0, Ok.c)(VV.error))) return (0, sk.countRenderLost)(iV, VV.error, ZX), !1;
+                return gF.K.reloaded(null, !1), (0, sk.reportRenderReload)("webgpu", "start_failed" === iV ? 0 : 1, FV, {
+                  cause: iV,
+                  error: VV.error,
+                  context: ZX,
+                  session: LR(null),
+                  hiddenRestores: pF.c.restored
+                }), cj(), !0
+              }(VV, MV, nV, LV) || lR(VV, nV)
           },
-          onNetEvent: Ie,
-          onReconnectGrace: ke,
-          onJoinPreloadEnded: sn,
-          onCoreErrors: (kk, mk) => {
-            var Gk, Qk;
-            let hk, ck, xk = 0;
-            if (void 0 !== kk.find((kk => {
+          onNetEvent: tj,
+          onReconnectGrace: NL,
+          onJoinPreloadEnded: sL,
+          onCoreErrors: (VV, GV) => {
+            var FV, kV;
+            let iV, lV, fV = 0;
+            if (void 0 !== VV.find((VV => {
                 let {
-                  code: mk
-                } = kk;
-                return mk === xQ.ab.RenderDeviceLost
-              })) && ((0, tx.A)(), (0, qG.g)(), (0, rm.l)((0, pG.n)((0, gG.i)())), TM.deviceLost(), "webgpu" === Mk)) {
-              const kk = (0, oQ.e)(Wj);
-              ck = function(kk) {
+                  code: GV
+                } = VV;
+                return GV === ik.W.RenderDeviceLost
+              })) && ((0, xf.H)(), (0, YF.e)(), (0, zG.j)((0, gF.o)((0, RF.i)())), cM.deviceLost(), "webgpu" === MV)) {
+              const VV = (0, Ok.f)(vX);
+              lV = function(VV) {
                 const {
-                  lost: mk,
-                  nowMs: Gk,
-                  drewAtMs: Qk,
-                  visibilityChangedAtMs: hk,
-                  hidden: ck,
-                  animationFrameAtMs: xk
-                } = kk;
-                let Hk;
-                return Hk = ck ? "hidden" : null === Qk ? "none" : null !== hk && hk > Qk ? "shown" : RQ(Gk - Qk), {
-                  lossCause: void 0 === mk ? "none" : (0, LG.r)(!1, mk.message, "destroyed" === mk.reason),
-                  lossStall: Hk,
-                  lossRaf: null === xk ? "none" : RQ(Gk - xk)
+                  lost: GV,
+                  nowMs: FV,
+                  drewAtMs: kV,
+                  visibilityChangedAtMs: iV,
+                  hidden: lV,
+                  animationFrameAtMs: fV
+                } = VV;
+                let KV;
+                return KV = lV ? "hidden" : null === kV ? "none" : null !== iV && iV > kV ? "shown" : tk(FV - kV), {
+                  lossCause: void 0 === GV ? "none" : (0, qF.n)(!1, GV.message, "destroyed" === GV.reason),
+                  lossStall: KV,
+                  lossRaf: null === fV ? "none" : tk(FV - fV)
                 }
               }({
-                lost: kk,
+                lost: VV,
                 nowMs: performance.now(),
-                drewAtMs: FZ,
-                visibilityChangedAtMs: (0, gG.f)(),
+                drewAtMs: nd,
+                visibilityChangedAtMs: (0, RF.e)(),
                 hidden: document.hidden,
-                animationFrameAtMs: Number.isFinite(yZ) ? yZ : null
-              }), pG.M.lost(), xk = vG.c.lost(hZ, null === kk || void 0 === kk ? void 0 : kk.message) ? vG.c.restored : 0, hk = xk > 0 ? `hiddenRestore${xk}` : void 0
+                animationFrameAtMs: Number.isFinite(Hd) ? Hd : null
+              }), gF.K.lost(), fV = pF.c.lost(hI, null === VV || void 0 === VV ? void 0 : VV.message) ? pF.c.restored : 0, iV = fV > 0 ? `hiddenRestore${fV}` : void 0
             }
-            null === (Gk = QM) || void 0 === Gk || Gk.coreErrors(kk);
-            const Hk = () => {
-              (0, yQ.reportCoreErrors)(kk, mk, zk, ((kk, mk) => {
-                var Gk, Qk, hk;
-                return kk === xQ.ab.EnvUnknownSky ? (0, yQ.unknownSkyWords)(sk.c.get("skyBox")) : kk === xQ.ab.RenderDeviceLost ? (0, yQ.deviceLossWords)(mk, Bj.boundAtMs, performance.now(), xk, (0, rm.j)()) : (0, WG.D)(null === (Gk = Wj) || void 0 === Gk ? void 0 : Gk.UW(kk, mk), null !== (Qk = null === (hk = wZ) || void 0 === hk ? void 0 : hk.implInJoinedGame()) && void 0 !== Qk ? Qk : null)
-              }), hk, ck)
+            null === (FV = VM) || void 0 === FV || FV.coreErrors(VV);
+            const KV = () => {
+              (0, sk.reportCoreErrors)(VV, GV, nV, ((VV, GV) => {
+                var FV, kV, iV;
+                return VV === ik.W.EnvUnknownSky ? (0, sk.unknownSkyWords)(hV.b.get("skyBox")) : VV === ik.W.RenderDeviceLost ? (0, sk.deviceLossWords)(GV, ZX.boundAtMs, performance.now(), fV, (0, zG.i)()) : (0, SF.K)(null === (FV = vX) || void 0 === FV ? void 0 : FV.lH(VV, GV), null !== (kV = null === (iV = md) || void 0 === iV ? void 0 : iV.implInJoinedGame()) && void 0 !== kV ? kV : null)
+              }), iV, lV)
             };
-            kk.some((kk => {
+            VV.some((VV => {
               let {
-                code: mk
-              } = kk;
-              return mk === xQ.ab.EnvUnknownSky
-            })) ? queueMicrotask(Hk) : Hk(), null === (Qk = wZ) || void 0 === Qk || Qk.coreErrors(kk)
+                code: GV
+              } = VV;
+              return GV === ik.W.EnvUnknownSky
+            })) ? queueMicrotask(KV) : KV(), null === (kV = md) || void 0 === kV || kV.coreErrors(VV)
           },
-          onRenderReload: (kk, mk, Gk) => {
-            Te(Ak, kk, mk, Gk, nk, Mk)
+          onRenderReload: (VV, GV, FV) => {
+            qj(xV, VV, GV, FV, LV, MV)
           },
-          onEnvEvent: kk => {
-            var mk;
-            kk.kind === xQ.ob.SkyImages ? null === (mk = vZ) || void 0 === mk || mk.onEvent(kk.payload) : kk.kind === xQ.ob.EnvLighting && (SZ = 1 === kk.payload[0])
+          onEnvEvent: VV => {
+            var GV;
+            VV.kind === ik.kb.SkyImages ? null === (GV = Ad) || void 0 === GV || GV.onEvent(VV.payload) : VV.kind === ik.kb.EnvLighting && (Td = 1 === VV.payload[0])
           },
-          onImages: kk => {
-            var mk;
-            null === (mk = uZ) || void 0 === mk || mk.onEvent(kk)
+          onImages: VV => {
+            var GV;
+            null === (GV = cd) || void 0 === GV || GV.onEvent(VV)
           },
-          onModelRequest: kk => {
-            var mk;
-            null === (mk = iZ) || void 0 === mk || mk.request(kk)
+          onModelRequest: VV => {
+            var GV;
+            null === (GV = Od) || void 0 === GV || GV.request(VV)
           },
-          onModelTaken: (kk, mk) => {
-            var Gk;
-            null === (Gk = iZ) || void 0 === Gk || Gk.taken(kk, mk)
+          onModelTaken: (VV, GV) => {
+            var FV;
+            null === (FV = Od) || void 0 === FV || FV.taken(VV, GV)
           },
           onTerrainTexturesWanted: () => {
             queueMicrotask((() => {
-              ! function(kk, mk) {
-                const Gk = mZ;
-                if (null === Gk || kk.isStopped) return;
-                Gk.restore((kk => {
-                  (0, yQ.reportTerrainTextureFailure)(kk, mk)
-                })).then((mk => {
-                  !1 !== mk || kk.isStopped ? !0 === mk && console.info(`${Cd} terrain textures handed over again after the renderer lost them`) : console.warn(`${Cd} the terrain textures couldn't be handed over again: the terrain draws blank`)
+              ! function(VV, GV) {
+                const FV = NI;
+                if (null === FV || VV.isStopped) return;
+                FV.restore((VV => {
+                  (0, sk.reportTerrainTextureFailure)(VV, GV)
+                })).then((GV => {
+                  !1 !== GV || VV.isStopped ? !0 === GV && console.info(`${gI} terrain textures handed over again after the renderer lost them`) : console.warn(`${gI} the terrain textures couldn't be handed over again: the terrain draws blank`)
                 }))
-              }(Ak, zk)
+              }(xV, nV)
             }))
           },
-          onKeepAlive: kk => {
-            const mk = null === jj ? void 0 : Mj.get(jj);
-            void 0 !== mk && fc(mk, kk)
+          onKeepAlive: VV => {
+            const GV = null === KX ? void 0 : yX.get(KX);
+            void 0 !== GV && Vf(GV, VV)
           },
           onSends: () => {
-            ! function(kk) {
-              const mk = performance.now();
-              if (kk.forEachNetOut(QX), se(kk), (0, PQ.O)(kk, {
-                  worldgen: eZ,
-                  mesh: lZ
-                }), null !== mM) try {
-                mM.sendsWent(kk, mk, performance.now())
-              } catch (Nm) {
-                ie(Nm)
+            ! function(VV) {
+              const GV = performance.now();
+              if (VV.forEachNetOut(hj), sj(VV), (0, qk.N)(VV, {
+                  worldgen: Id,
+                  mesh: Ld
+                }), null !== hX) try {
+                hX.sendsWent(VV, GV, performance.now())
+              } catch (vG) {
+                Oj(vG)
               }
-            }(Ak)
+            }(xV)
           }
-        }, "webgpu" === Mk);
-        if (rd = Ak, null === (ck = zG.wasmNetReady) || void 0 === ck || ck.call(zG, (() => Ak.isStopped ? 0 : Ak.netKeptFrames)), null !== kk) {
-          Ak.setAntiCheatProbes(nd(Vm.o, kk.checks)), kk.watchHeld(Xd.CoreFrame, (() => Ak.frame)), kk.watchHeld(Xd.GlueFrame, (() => Wk.frame));
-          const mk = function(kk, mk) {
-            const Gk = new ed(mk);
-            let Qk = !1;
-            Gk.kM(kk.kM());
-            const hk = (0, yc.kb)((() => {
-              Gk.kM(kk.kM())
-            }), Ud);
-            let ck = 6 * (0, yc.ab)() | 0;
-            const xk = () => {
-              ++ck < 6 || (ck = 0, kk.checks.stackCheck() && (Qk = !0))
+        }, "webgpu" === MV);
+        if (nI = xV, null === (lV = HF.wasmNetReady) || void 0 === lV || lV.call(HF, (() => xV.isStopped ? 0 : xV.netKeptFrames)), null !== VV) {
+          xV.setAntiCheatProbes(II(PG.v, VV.checks)), VV.watchHeld(XI.CoreFrame, (() => xV.frame)), VV.watchHeld(XI.GlueFrame, (() => PV.frame));
+          const GV = function(VV, GV) {
+            const FV = new dI(GV);
+            let kV = !1;
+            FV.PX(VV.PX());
+            const iV = (0, hl.jb)((() => {
+              FV.PX(VV.PX())
+            }), MI);
+            let lV = 6 * (0, hl.cb)() | 0;
+            const fV = () => {
+              ++lV < 6 || (lV = 0, VV.checks.stackCheck() && (kV = !0))
             };
-            (0, TJ.h)(xk);
-            const Hk = () => {
-              const mk = kk.checkPadCall();
-              0 !== mk && Gk.setFlags(mk)
+            (0, Ay.k)(fV);
+            const KV = () => {
+              const GV = VV.checkPadCall();
+              0 !== GV && FV.setFlags(GV)
             };
-            return (0, IJ.j)(Hk), {
-              onSend: xk,
+            return (0, qy.h)(KV), {
+              onSend: fV,
               beforeFrame: () => {
-                Qk && Gk.originStackHit() && (Qk = !1)
+                kV && FV.originStackHit() && (kV = !1)
               },
-              onEvent: mk => {
-                const Qk = kk.checkEvent(mk);
-                Gk.value(xQ.x.ProbeUsedProp, kk.usedProp()), 0 !== Qk && Gk.setFlags(Qk)
+              onEvent: GV => {
+                const kV = VV.checkEvent(GV);
+                FV.value(ik.x.ProbeUsedProp, VV.usedProp()), 0 !== kV && FV.setFlags(kV)
               },
               stop: () => {
-                (0, yc.ob)(hk), (0, TJ.e)(xk), (0, IJ.f)(Hk)
+                (0, hl.mb)(iV), (0, Ay.h)(fV), (0, qy.e)(KV)
               }
             }
-          }(kk, ((kk, mk, Gk) => {
-            let Qk = !1;
-            return RX(Ak, (() => {
-              Qk = Ak.rings.input.writeRecord(xQ.Mb.AntiCheat, kk, mk, Gk, 0)
-            })), Qk
+          }(VV, ((VV, GV, FV) => {
+            let kV = !1;
+            return wR(xV, (() => {
+              kV = xV.rings.input.writeRecord(ik.Kb.AntiCheat, VV, GV, FV, 0)
+            })), kV
           }));
-          Ak.isStopped ? mk.stop() : PZ = mk
+          xV.isStopped ? GV.stop() : wd = GV
         }
-        Nd = (kk, mk, Gk) => Ak.rings.cmd.writeCmd(kk, mk, Gk), Wd = kk => Ak.rings.cmd.growForCmd(kk), hj = !1, ne(), (0, mm.t)(Ak, {
-          core: Wk,
-          memory: Vm.o,
-          staleOr: (kk, mk, Gk, Qk) => uX({
-            site: kk,
-            error: mk
-          }, Gk, Qk),
-          reportReplayFault: (kk, mk) => {
-            (0, yQ.reportReplayFault)(kk, mk, QZ)
+        uI = (VV, GV, FV) => xV.rings.cmd.writeCmd(VV, GV, FV), rI = VV => xV.rings.cmd.growForCmd(VV), VX = !1, yj(), (0, VG.z)(xV, {
+          core: PV,
+          memory: PG.v,
+          staleOr: (VV, GV, FV, kV) => aR({
+            site: VV,
+            error: GV
+          }, FV, kV),
+          reportReplayFault: (VV, GV) => {
+            (0, sk.reportReplayFault)(VV, GV, bI)
           },
-          reportCameraFault: kk => {
-            (0, yQ.reportCameraDirectorFault)(kk, QZ)
+          reportCameraFault: VV => {
+            (0, sk.reportCameraDirectorFault)(VV, bI)
           },
-          audio: GZ,
-          options: sk.c,
-          onNetEvent: Ie,
-          sessionInfo: kk => {
-            var mk;
-            return (null === (mk = gj) || void 0 === mk ? void 0 : mk.conn) === kk ? gj.info : null
+          audio: zI,
+          options: hV.b,
+          onNetEvent: tj,
+          sessionInfo: VV => {
+            var GV;
+            return (null === (GV = LX) || void 0 === GV ? void 0 : GV.conn) === VV ? LX.info : null
           },
-          onEventOverflow: Rn,
-          replayShaderPack: kk => {
-            var mk;
-            null === (mk = wZ) || void 0 === mk || mk.replay(kk)
+          onEventOverflow: wL,
+          replayShaderPack: VV => {
+            var GV;
+            null === (GV = md) || void 0 === GV || GV.replay(VV)
           },
-          hasPackModel: kk => {
-            var mk, Gk;
-            return null !== (null !== (mk = null === (Gk = ee()) || void 0 === Gk ? void 0 : Gk.modelUrl(kk)) && void 0 !== mk ? mk : null)
+          hasPackModel: VV => {
+            var GV, FV;
+            return null !== (null !== (GV = null === (FV = Ij()) || void 0 === FV ? void 0 : FV.modelUrl(VV)) && void 0 !== GV ? GV : null)
           },
           connectionSuspended: () => {
-            var kk, mk;
-            return null !== (kk = null === (mk = qj) || void 0 === mk ? void 0 : mk.resume.isResuming()) && void 0 !== kk && kk
+            var VV, GV;
+            return null !== (VV = null === (GV = gX) || void 0 === GV ? void 0 : GV.resume.isResuming()) && void 0 !== VV && VV
           },
-          beforeWrite: () => (!sZ && Ak.rings.net.cursor > 0 && we(Ak, !1, "all"), !Ak.isStopped),
-          beforeOp: () => (!sZ && Ak.netWrittenSinceFrame > 0 && we(Ak, !1, "budget"), !Ak.isStopped)
-        }), (0, km.L)({
+          beforeWrite: () => (!Nd && xV.rings.net.cursor > 0 && Bj(xV, !1, "all"), !xV.isStopped),
+          beforeOp: () => (!Nd && xV.netWrittenSinceFrame > 0 && Bj(xV, !1, "budget"), !xV.isStopped)
+        }), (0, QV.A)({
           lockPointer: () => {
-            if (!Mc(lk)) return !1;
+            if (!Rl(YV)) return !1;
             try {
-              Promise.resolve(lk.requestPointerLock()).catch((() => {}))
+              Promise.resolve(YV.requestPointerLock()).catch((() => {}))
             } catch {
               return !1
             }
             return !0
           },
           unlockPointer: () => {
-            (0, wm.e)()
+            (0, CG.e)()
           },
           leaveGame: () => {
-            Cn()
+            YL()
           },
-          canvas: () => lk
-        }), LZ = (0, km.x)((() => {
-          var kk;
-          const mk = (0, mm.i)();
-          null === (kk = (0, mm.p)()) || void 0 === kk || kk.followCursorAim(!0 === (null === mk || void 0 === mk ? void 0 : mk.isSessionLive) ? mk : null)
-        })), Jj && Ak.setUiPrefs(Jj);
-        dj && Ak.setEnvPrefs(dj);
-        Zj && Ak.setLookPrefs(Zj);
-        const yk = yx ? Fx(yx.preventMovement) : null;
-        yk && wn(yk);
-        const Fk = (0, WQ.k)(),
-          fk = (0, WQ.d)(Ak, Fk);
-        oZ = Fk.basis, (0, eh.d)((0, kh.e)(null === fk ? null : (0, NQ.r)(fk), (0, kh.i)())), CZ = fk;
-        const rk = Fm();
-        let Gm = 1 / 0,
-          Qm = !0,
-          hm = Fk.shedFootprintBytes;
-        const cm = new jx.c(rk, (() => Wk.ge()), (kk => {
-          Ak.crash(PQ.o, kk)
+          canvas: () => YV
+        }), od = (0, QV.t)((() => {
+          var VV;
+          const GV = (0, VG.g)();
+          null === (VV = (0, VG.u)()) || void 0 === VV || VV.followCursorAim(!0 === (null === GV || void 0 === GV ? void 0 : GV.isSessionLive) ? GV : null)
+        })), iX && xV.setUiPrefs(iX);
+        lX && xV.setEnvPrefs(lX);
+        fX && xV.setLookPrefs(fX);
+        const sV = VK ? GK(VK.preventMovement) : null;
+        sV && BL(sV);
+        const NV = (0, Pk.k)(),
+          zV = (0, Pk.d)(xV, NV);
+        gd = NV.basis, (0, Li.e)((0, Qk.d)(null === zV ? null : (0, Sk.n)(zV), (0, Qk.i)())), ed = zV;
+        const bV = sG();
+        let GG = 1 / 0,
+          FG = !0,
+          kG = NV.shedFootprintBytes;
+        const iG = new Rf.e(bV, (() => PV.ej()), (VV => {
+          xV.crash(qk.q, VV)
         }));
-        pZ = cm, qZ = cm, (0, Gh.k)(qX), null !== fk && cm.setCeiling(Math.min((0, jx.m)(fk), Gm, (0, WQ.l)()));
-        if (Qm) {
-          cm.setShed((kk => {
-            const mk = Ak.shedMemory("joinReserve" !== kk && "gcPressure" !== kk);
-            return null !== mk && (null === CZ || mk < CZ) && (CZ = mk, (0, eh.d)((0, kh.e)((0, NQ.r)(mk), (0, kh.i)()))), mk
-          }), ((kk, mk, Gk) => {
-            1 === mk ? (0, yQ.reportMemoryShed)(kk, Gk, QZ) : console.warn(`${Cd} wasm memory: shed again (${kk}): shed ${mk}`, Gk.wasmMemoryShed)
-          }), (() => Ak.addDistanceInUse())), cm.setShedUntilBallast();
-          const kk = (0, qQ.rb)(Bk),
-            mk = new nH.d(hm, {
-              storedChunks: () => Wk.iW(),
+        jd = iG, Rd = iG, (0, Gi.n)(eR), null !== zV && iG.setCeiling(Math.min((0, Rf.l)(zV), GG, (0, Pk.l)()));
+        if (FG) {
+          iG.setShed((VV => {
+            const GV = xV.shedMemory("joinReserve" !== VV && "gcPressure" !== VV);
+            return null !== GV && (null === ed || GV < ed) && (ed = GV, (0, Li.e)((0, Qk.d)((0, Sk.n)(GV), (0, Qk.i)()))), GV
+          }), ((VV, GV, FV) => {
+            1 === GV ? (0, sk.reportMemoryShed)(VV, FV, bI) : console.warn(`${gI} wasm memory: shed again (${VV}): shed ${GV}`, FV.wasmMemoryShed)
+          }), (() => xV.addDistanceInUse())), iG.setShedUntilBallast();
+          const VV = (0, Yk.hb)(vV),
+            GV = new YK.e(kG, {
+              storedChunks: () => PV.IH(),
               gpuBytes: () => {
-                var mk;
-                return null !== (mk = null === kk || void 0 === kk ? void 0 : kk.DW()) && void 0 !== mk ? mk : 0
+                var GV;
+                return null !== (GV = null === VV || void 0 === VV ? void 0 : VV.jH()) && void 0 !== GV ? GV : 0
               },
-              jsHeapBytes: nH.j,
-              jsHeapFloorBytes: (0, nH.h)((0, ch.e)())
+              jsHeapBytes: YK.m,
+              jsHeapFloorBytes: (0, YK.k)((0, ii.c)())
             });
-          cm.setFootprint(mk), oH(mk), (0, Ix.j)({
+          iG.setFootprint(GV), (0, Cf.l)({
             footprint: () => {
-              var kk, Gk;
-              return null !== (kk = null === (Gk = mk.last()) || void 0 === Gk ? void 0 : Gk.totalBytes) && void 0 !== kk ? kk : null
+              var VV, FV;
+              return null !== (VV = null === (FV = GV.last()) || void 0 === FV ? void 0 : FV.totalBytes) && void 0 !== VV ? VV : null
             },
-            sheds: () => cm.shedCount
-          }), (0, xh.h)("wasm", cm, JX)
+            sheds: () => iG.shedCount
+          }), (0, li.j)("wasm", iG, kR)
         }
-        window.addEventListener("pagehide", oX), document.addEventListener("visibilitychange", be), window.addEventListener("pagehide", te), window.addEventListener("pagehide", De), window.addEventListener("pagehide", ae), !1;
-        const [xm, Hm] = (0, rQ.e)(), Jm = (0, Ix.c)();
-        JM = (0, kh.m)((kk => {
-          const mk = (0, kh.p)(kk, (0, kh.i)());
-          Jm.setTarget(mk);
-          const Gk = (0, ix.i)(mk, Jm.distanceCeiling());
-          return Ak.setChunkAddDistance(Gk.horizontal, Gk.vertical)
+        window.addEventListener("pagehide", YR), document.addEventListener("visibilitychange", Jj), window.addEventListener("pagehide", Ej), window.addEventListener("pagehide", pj), window.addEventListener("pagehide", aj), !1;
+        const [lG, fG] = (0, bk.d)(), KG = (0, Cf.d)();
+        lM = (0, Qk.j)((VV => {
+          const GV = (0, Qk.o)(VV, (0, Qk.i)());
+          KG.setTarget(GV);
+          const FV = (0, Df.k)(GV, KG.distanceCeiling());
+          return xV.setChunkAddDistance(FV.horizontal, FV.vertical)
         }), {
-          horizontal: xm,
-          vertical: Hm
-        }), Ak.setAmbientOcclusion(!0 !== Vk.j.getItem("disableAmbientOcclusion")), Ak.setPoseLod(!0 !== Vk.j.getItem(Nk.ab)), Ak.setReleaseHiddenDayNight(function(kk, mk, Gk) {
-          return null !== Gk && void 0 !== Gk ? Gk : "ios" === kk || "rust_webgl1" === mk
-        }((0, Qh.pageOperatingSystem)(), (0, tx.G)(), (0, kJ.d)())), Ak.setDebugLog(xQ.cb.Look, !0), Ak.setDebugLog(xQ.cb.CameraSet, !0), (0, IH.startLookDebug)("wasm", {
-          look: () => Ak.takeDebugLog(xQ.cb.Look),
-          cameraSets: () => Ak.takeDebugLog(xQ.cb.CameraSet)
-        }), (0, Ah.u)("remesh") && (Ak.setDebugLog(xQ.cb.Remesh, !0), FH((() => Ak.takeDebugLog(xQ.cb.Remesh))));
-        const dm = function(kk, mk, Gk, Qk) {
-          const hk = new Dc,
-            ck = kk => Vk.j.getItem(kk);
-          hk.sync(ck, mk), (0, oG.X)();
-          const xk = (0, Jk.n)("customBindingsChanged", (() => {
-            hk.sync(ck, mk)
+          horizontal: lG,
+          vertical: fG
+        }), xV.setAmbientOcclusion(!0 !== HV.j.getItem("disableAmbientOcclusion")), xV.setPoseLod(!0 !== HV.j.getItem(SV.$)), xV.setReleaseHiddenDayNight(function(VV, GV, FV) {
+          return null !== FV && void 0 !== FV ? FV : "ios" === VV || "rust_webgl1" === GV
+        }((0, Fi.pageOperatingSystem)(), (0, xf.O)(), (0, zK.g)())), xV.setDebugLog(ik.$.Look, !0), xV.setDebugLog(ik.$.CameraSet, !0), (0, oK.startLookDebug)("wasm", {
+          look: () => xV.takeDebugLog(ik.$.Look),
+          cameraSets: () => xV.takeDebugLog(ik.$.CameraSet)
+        }), (0, zi.o)("remesh") && (xV.setDebugLog(ik.$.Remesh, !0), SK((() => xV.takeDebugLog(ik.$.Remesh))));
+        const yG = function(VV, GV, FV, kV) {
+          const iV = new El,
+            lV = VV => HV.j.getItem(VV);
+          iV.sync(lV, GV), (0, oF.lb)();
+          const fV = (0, yV.m)("customBindingsChanged", (() => {
+            iV.sync(lV, GV)
           }));
-          (0, oh.e)(mk);
-          const Hk = new Set,
-            dk = (0, km.x)((() => {
-              var kk;
-              Hk.size > 0 && (0, Rh.m)() && !0 === (null === (kk = (0, mm.i)()) || void 0 === kk ? void 0 : kk.localPlayerAlive()) && Jk.l.Ij("usedKeyboard")
+          (0, Oi.q)(GV);
+          const KV = new Set,
+            IV = (0, QV.t)((() => {
+              var VV;
+              KV.size > 0 && (0, ti.k)() && !0 === (null === (VV = (0, VG.g)()) || void 0 === VV ? void 0 : VV.localPlayerAlive()) && yV.i.wX("usedKeyboard")
             })),
-            Zk = Rc.e.heldSizer((() => (0, AG.j)(kk))),
-            jk = Cc(kk, mk, {
-              prevents: kk => hk.prevents(kk) && !(0, Rh.E)(),
-              keyPressed: kk => {
-                hk.moves(kk) && (Hk.add(kk), (0, Rh.m)() ? Jk.l.Ij("usedKeyboard") : qh.i && (0, Rm.h)(Rm.b.get("gameState")) && !(0, Rh.s)() && Jk.l.Ij(Xk.P))
+            dV = cl.b.heldSizer((() => (0, nF.m)(VV))),
+            XV = Al(VV, GV, {
+              prevents: VV => iV.prevents(VV) && !(0, ti.F)(),
+              keyPressed: VV => {
+                iV.moves(VV) && (KV.add(VV), (0, ti.k)() ? yV.i.wX("usedKeyboard") : wi.g && (0, tG.h)(tG.e.get("gameState")) && !(0, ti.p)() && yV.i.wX(RV.$))
               },
-              keyReleased: kk => {
-                Hk.delete(kk)
+              keyReleased: VV => {
+                KV.delete(VV)
               },
               keysReleased: () => {
-                Hk.clear()
+                KV.clear()
               },
               resized: () => {
-                wc.m.measure(kk.getBoundingClientRect()), (0, Pc.q)()
+                rl.m.measure(VV.getBoundingClientRect()), (0, pl.q)()
               },
-              sizeCanvas: Zk,
-              watchRenderScale: mk => {
-                const Gk = (0, AG.n)(kk, mk),
-                  Qk = Rc.e.onRelease(mk),
-                  hk = oc.c.onRelease(mk);
+              sizeCanvas: dV,
+              watchRenderScale: GV => {
+                const FV = (0, nF.o)(VV, GV),
+                  kV = cl.b.onRelease(GV),
+                  iV = Tl.e.onRelease(GV);
                 return () => {
-                  Gk(), Qk(), hk()
+                  FV(), kV(), iV()
                 }
               },
-              coverHeld: () => oc.c.isHeld(),
+              coverHeld: () => Tl.e.isHeld(),
               touchStarting: () => {
-                wc.m.measure(kk.getBoundingClientRect())
+                rl.m.measure(VV.getBoundingClientRect())
               },
-              viewShown: Gk,
-              touchUiShown: () => Rm.b.get("isTouchScreen"),
-              ctrlCombosAreGames: Rh.m,
-              inspect: (kk, mk, Gk) => {
-                hk.checks(mk, Gk) && Qk(kk)
+              viewShown: FV,
+              touchUiShown: () => tG.e.get("isTouchScreen"),
+              ctrlCombosAreGames: ti.k,
+              inspect: (VV, GV, FV) => {
+                iV.checks(GV, FV) && kV(VV)
               },
-              canLock: () => Mc(kk)
+              canLock: () => Rl(VV)
             }),
-            Mk = (0, wQ.b)(mk);
+            MV = (0, Uk.e)(GV);
           return () => {
-            xk(), dk(), (0, oh.e)(null), Mk(), jk()
+            fV(), IV(), (0, Oi.q)(null), MV(), XV()
           }
-        }(lk, ((kk, mk, Gk, Qk, hk) => {
-          RX(Ak, (() => {
-            Ak.rings.input.writeRecord(kk, mk, Gk, Qk, hk)
-          })), !kj && (0, tc.g)(kk, hk) && (0, tc.c)((() => {
-            rd !== Ak || OM || Ak.isStopped || !mX() || we(Ak, !1, "budget", !1)
+        }(YV, ((VV, GV, FV, kV, iV) => {
+          wR(xV, (() => {
+            xV.rings.input.writeRecord(VV, GV, FV, kV, iV)
+          })), !zd && (0, Hl.d)(VV, iV) && (0, Hl.b)((() => {
+            nI !== xV || EM || xV.isStopped || !zj() || Bj(xV, !1, "budget", !1)
           }))
-        }), (() => DM), (kk => {
-          var mk;
-          null === (mk = PZ) || void 0 === mk || mk.onEvent(kk)
+        }), (() => mM), (VV => {
+          var GV;
+          null === (GV = wd) || void 0 === GV || GV.onEvent(VV)
         }));
-        if (Ak.isStopped) return dm(), null;
-        nZ = dm;
-        const Zm = () => !Ak.isStopped && !YM;
-        if (Ak.isStopped) return null;
-        tM = (0, Vm.S)((() => {
-          "call" === (0, Vm.n)() && Ak.crash(PQ.x, (0, Vm.k)())
+        if (xV.isStopped) return yG(), null;
+        yd = yG;
+        const IG = () => !xV.isStopped && !JM;
+        if (xV.isStopped) return null;
+        ZM = (0, PG.T)((() => {
+          "call" === (0, PG.s)() && xV.crash(qk.z, (0, PG.o)())
         }));
-        const jm = (0, PQ.S)(Ak.rings.worker, (() => {
-          we(Ak, !1, document.hidden ? "all" : "budget")
+        const dG = (0, qk.P)(xV.rings.worker, (() => {
+          Bj(xV, !1, document.hidden ? "all" : "budget")
         }));
-        eZ = function(kk, mk, Gk) {
-          return PX().then((kk => {
+        Id = function(VV, GV, FV) {
+          return oR().then((VV => {
             let {
-              prefetchWorldgenWorker: mk
-            } = kk;
-            mk()
-          }), (() => {})), new hJ({
-            module: (0, Vm.p)(),
-            decodeSettings: kk => {
-              const mk = (0, mm.p)();
-              if (null === mk) throw new Error("no game code to decode the world-gen seed with");
-              return mk.decodeMapSettings(kk)
+              prefetchWorldgenWorker: GV
+            } = VV;
+            GV()
+          }), (() => {})), new Vy({
+            module: (0, PG.x)(),
+            decodeSettings: VV => {
+              const GV = (0, VG.u)();
+              if (null === GV) throw new Error("no game code to decode the world-gen seed with");
+              return GV.decodeMapSettings(VV)
             },
-            loadWorker: LX,
+            loadWorker: OR,
             onMapWithoutWorldgen: () => {
-              iX((kk => {
+              tR((VV => {
                 let {
-                  stopWorldgenWorkerPrefetch: mk
-                } = kk;
-                mk()
+                  stopWorldgenWorkerPrefetch: GV
+                } = VV;
+                GV()
               }))
             },
-            onLoadFailed: kk => {
-              (0, yQ.reportWorldgenLoadFailure)(kk, QZ)
+            onLoadFailed: VV => {
+              (0, sk.reportWorldgenLoadFailure)(VV, bI)
             },
-            onWorkerLost: (kk, mk) => {
-              !async function(kk, mk, Gk) {
-                const Qk = kk === mJ || kk.startsWith(GJ);
-                if (!Qk || mk) return void Gk.Ej(Qk);
-                const hk = () => {
-                  Gk.Ej(!0)
+            onWorkerLost: (VV, GV) => {
+              !async function(VV, GV, FV) {
+                const kV = VV === bK || VV.startsWith(hK);
+                if (!kV || GV) return void FV.report(kV);
+                const iV = () => {
+                  FV.report(!0)
                 };
-                let ck;
+                let lV;
                 try {
-                  ck = await Gk.scriptUrl()
+                  lV = await FV.scriptUrl()
                 } catch {
-                  return void hk()
+                  return void iV()
                 }
-                await Gk.staleOr({
-                  site: PQ.H,
-                  error: new Error(`a world-gen worker's load failed (${kk}): ${ck}`),
-                  urls: [ck]
-                }, hk)
-              }(kk, mk, {
+                await FV.staleOr({
+                  site: qk.G,
+                  error: new Error(`a world-gen worker's load failed (${VV}): ${lV}`),
+                  urls: [lV]
+                }, iV)
+              }(VV, GV, {
                 scriptUrl: async () => {
                   const {
-                    worldgenWorkerScriptUrl: kk
-                  } = await PX();
-                  return kk()
+                    worldgenWorkerScriptUrl: VV
+                  } = await oR();
+                  return VV()
                 },
-                staleOr: (kk, mk) => uX(kk, mk, {
-                  stillWanted: Gk
+                staleOr: (VV, GV) => aR(VV, GV, {
+                  stillWanted: FV
                 }),
-                Ej: mk => {
-                  (0, yQ.reportWorldgenWorkerLost)(kk, mk, QZ, {
-                    build: (0, Vc.g)(),
-                    ageMs: (0, mh.C)()
+                report: GV => {
+                  (0, sk.reportWorldgenWorkerLost)(VV, GV, bI, {
+                    build: (0, Nl.i)(),
+                    ageMs: (0, Vi.E)()
                   })
                 }
               })
             },
-            onStartTimeout: kk => {
-              (0, yQ.reportWorkerStartTimeout)(PQ.H, kk, QZ)
+            traps: AR,
+            onWorkerTrapped: (VV, GV, FV) => {
+              (0, sk.reportWorldgenWorkerTrapped)(VV, GV, FV, bI)
             },
-            onGaveUp: kk => {
-              (0, yQ.reportWorldgenGaveUp)(kk, QZ)
+            onStartTimeout: VV => {
+              (0, sk.reportWorkerStartTimeout)(qk.G, VV, bI)
             },
-            onMemoryStats: kk => {
-              var mk;
-              null === (mk = pZ) || void 0 === mk || mk.noteWorldgen(kk)
+            onGaveUp: VV => {
+              (0, sk.reportWorldgenGaveUp)(VV, bI)
+            },
+            onMemoryStats: VV => {
+              var GV;
+              null === (GV = jd) || void 0 === GV || GV.noteWorldgen(VV)
             },
             onMemoryGone: () => {
-              var kk;
-              null === (kk = pZ) || void 0 === kk || kk.worldgenGone()
+              var VV;
+              null === (VV = jd) || void 0 === VV || VV.worldgenGone()
             },
-            write: (Gk, Qk, hk, ck, xk) => {
-              RX(kk, (() => {
-                kk.rings.worker.writeWorkerRecord(Gk, Qk, hk, 0, ck, xk) || kk.crash(PQ.H, `a world-gen record of kind ${Qk} did not fit the worker-in ring`)
-              })), mk()
+            write: (FV, kV, iV, lV, fV) => {
+              wR(VV, (() => {
+                VV.rings.worker.writeWorkerRecord(FV, kV, iV, 0, lV, fV) || VV.crash(qk.G, `a world-gen record of kind ${kV} did not fit the worker-in ring`)
+              })), GV()
             }
           })
-        }(Ak, jm, Zm), lZ = function(kk, mk) {
-          return new Jx({
-            module: (0, Vm.p)(),
+        }(xV, dG, IG), Ld = function(VV, GV) {
+          return new Mf({
+            module: (0, PG.x)(),
             loadWorkers: async () => {
               const [{
-                createMeshWorker: kk
-              }, mk] = await Promise.all([Gk.e(57).then((() => Gk(55406))), Promise.resolve().then((() => Gk(110))).then((kk => {
+                createMeshWorker: VV
+              }, GV] = await Promise.all([FV.e(57).then((() => FV(55287))), Promise.resolve().then((() => FV(116))).then((VV => {
                 let {
-                  isMobile: mk
-                } = kk;
-                return mk()
+                  isMobile: GV
+                } = VV;
+                return GV()
               }), (() => !1))]);
               return {
-                create: kk,
-                count: (0, eG.d)(mk),
-                maxKeptLightStates: mk || (0, nG.k)() ? 1 : void 0
+                create: VV,
+                count: (0, MF.e)(GV),
+                maxKeptLightStates: GV || (0, XF.k)() ? 1 : void 0
               }
             },
-            write: (Gk, Qk, hk, ck, xk, Hk) => {
-              (0, Pc.m)(), RX(kk, (() => {
-                kk.rings.worker.writeWorkerRecord(Gk, Qk, hk, ck, xk, Hk) || kk.crash(PQ.s, `a meshing record of kind ${Qk} did not fit the worker-in ring`)
-              })), mk()
+            write: (FV, kV, iV, lV, fV, KV) => {
+              (0, pl.p)(), wR(VV, (() => {
+                VV.rings.worker.writeWorkerRecord(FV, kV, iV, lV, fV, KV) || VV.crash(qk.r, `a meshing record of kind ${kV} did not fit the worker-in ring`)
+              })), GV()
             },
-            onWorkerLost: kk => {
-              (0, yQ.reportWorkerLost)(PQ.s, kk, QZ)
+            onWorkerLost: VV => {
+              (0, sk.reportWorkerLost)(qk.r, VV, bI)
             },
-            onLightFault: (kk, mk) => {
-              (0, yQ.reportLightFault)(kk, mk, QZ)
+            onLightFault: (VV, GV) => {
+              (0, sk.reportLightFault)(VV, GV, bI)
             },
-            onStartTimeout: kk => {
-              (0, yQ.reportWorkerStartTimeout)(PQ.s, kk, QZ)
+            onStartTimeout: VV => {
+              (0, sk.reportWorkerStartTimeout)(qk.r, VV, bI)
             },
-            onMemoryStats: (kk, mk) => {
-              var Gk;
-              null === (Gk = pZ) || void 0 === Gk || Gk.noteMeshWorker(kk, mk)
+            onMemoryStats: (VV, GV) => {
+              var FV;
+              null === (FV = jd) || void 0 === FV || FV.noteMeshWorker(VV, GV)
             },
-            onMemoryGone: kk => {
-              var mk;
-              null === (mk = pZ) || void 0 === mk || mk.meshWorkerGone(kk)
+            onMemoryGone: VV => {
+              var GV;
+              null === (GV = jd) || void 0 === GV || GV.meshWorkerGone(VV)
             },
-            fail: (mk, Gk) => {
-              const Qk = () => {
-                kk.crash(PQ.s, void 0 === Gk ? mk : new Error(mk, {
-                  cause: Gk
+            fail: (GV, FV) => {
+              const kV = () => {
+                VV.crash(qk.r, void 0 === FV ? GV : new Error(GV, {
+                  cause: FV
                 }))
               };
-              void 0 !== Gk ? uX({
-                site: PQ.s,
-                error: Gk
-              }, Qk) : Qk()
+              void 0 !== FV ? aR({
+                site: qk.r,
+                error: FV
+              }, kV) : kV()
             }
           })
-        }(Ak, jm), Ln();
-        const Mm = (0, Lx.s)(ZG.clientSideServerUrls.staticUrl, {
-            onTableFailed: kk => {
-              uX({
-                site: yQ.MODEL_FEED_SITE,
-                error: kk
+        }(xV, dG), OL();
+        const XG = (0, mf.n)(yF.clientSideServerUrls.staticUrl, {
+            onTableFailed: VV => {
+              aR({
+                site: sk.MODEL_FEED_SITE,
+                error: VV
               }, (() => {}), {
-                stillWanted: Zm
+                stillWanted: IG
               })
             },
-            packUrl: kk => {
-              var mk, Gk;
-              return null !== (mk = null === (Gk = ee()) || void 0 === Gk ? void 0 : Gk.modelUrl(kk)) && void 0 !== mk ? mk : null
+            packUrl: VV => {
+              var GV, FV;
+              return null !== (GV = null === (FV = Ij()) || void 0 === FV ? void 0 : FV.modelUrl(VV)) && void 0 !== GV ? GV : null
             }
           }),
-          nm = function(kk, mk, Gk) {
-            const Qk = Gk => {
-              var Qk, hk;
-              return null !== (Qk = null === (hk = mk()) || void 0 === hk ? void 0 : hk.drawnUrl(Gk)) && void 0 !== Qk ? Qk : kk.url(Gk)
+          MG = function(VV, GV, FV) {
+            const kV = FV => {
+              var kV, iV;
+              return null !== (kV = null === (iV = GV()) || void 0 === iV ? void 0 : iV.drawnUrl(FV)) && void 0 !== kV ? kV : VV.url(FV)
             };
-            return (0, Rx.l)((0, nx.i)(Qk), Gk)
-          }(Mm, (() => iZ), ee),
-          em = Jm.sessionPace(),
-          Xm = new nx.c(nm, (kk => {
-            console.warn(`${Cd} image ${kk.key.kind}:${kk.key.index}:${kk.key.word} failed`, kk.error)
+            return (0, af.i)((0, gf.n)(kV), FV)
+          }(XG, (() => Od), Ij),
+          LG = KG.sessionPace(),
+          jG = new gf.g(MG, (VV => {
+            console.warn(`${gI} image ${VV.key.kind}:${VV.key.index}:${VV.key.word} failed`, VV.error)
           }), {
-            pace: em
+            pace: LG
           });
-        uZ = Xm, DZ = new qx(Ak, nm, ((kk, mk) => {
-          void 0 === mk ? console.warn(`${Cd} ${kk}`) : Ue(kk, mk)
+        cd = jG, pd = new Af(xV, MG, ((VV, GV) => {
+          void 0 === GV ? console.warn(`${gI} ${VV}`) : Xj(VV, GV)
         }));
-        const Um = new ox.g(Mm, function(kk, mk) {
-          let Qk = !1,
-            hk = null,
-            ck = null;
-          const xk = {
-              onUnavailable: (Gk, Qk) => {
-                ck ??= uX({
-                  site: yQ.MODEL_POOL_SITE,
-                  error: Gk,
-                  urls: Qk
+        const RG = new pf.h(XG, function(VV, GV) {
+          let kV = !1,
+            iV = null,
+            lV = null;
+          const fV = {
+              onUnavailable: (FV, kV) => {
+                lV ??= aR({
+                  site: sk.MODEL_POOL_SITE,
+                  error: FV,
+                  urls: kV
                 }, (() => {
-                  (0, yQ.reportModelPoolFailure)(Gk, kk)
+                  (0, sk.reportModelPoolFailure)(FV, VV)
                 }), {
-                  stillWanted: mk
+                  stillWanted: GV
                 })
               },
-              onWorkerLost: mk => {
-                (0, yQ.reportWorkerLost)(yQ.MODEL_POOL_SITE, mk, kk)
+              onWorkerLost: GV => {
+                (0, sk.reportWorkerLost)(sk.MODEL_POOL_SITE, GV, VV)
               },
-              onModuleRetry: (mk, Gk) => {
-                (0, yQ.reportModelsModuleRetry)(mk, Gk, kk)
+              onModuleRetry: (GV, FV) => {
+                (0, sk.reportModelsModuleRetry)(GV, FV, VV)
               }
             },
-            Hk = Gk.e(59).then((() => Gk(55411))).then((kk => {
+            KV = FV.e(59).then((() => FV(55290))).then((VV => {
               let {
-                pageModelPool: mk
-              } = kk;
-              if (Qk) return null;
-              const Gk = mk(xk);
-              return hk = Gk.unlisten, IZ = Gk.pool, Ln(), Gk.pool
-            }), (kk => (Qk || xk.onUnavailable(kk, void 0), null)));
-          return TZ = () => {
-            var kk;
-            Qk = !0, null === (kk = hk) || void 0 === kk || kk(), IZ = null
-          }, (kk, mk) => Hk.then((Gk => {
-            var Qk;
-            return null !== (Qk = null === Gk || void 0 === Gk ? void 0 : Gk.build(kk, mk)) && void 0 !== Qk ? Qk : (0, Tx.r)(kk, "the model workers did not load")
-          })).then((kk => null !== ck && (0, Tx.h)(kk) ? ck.then((() => kk)) : kk))
-        }(zk, Zm), (kk => {
-          kk.startup ? (xX(), uX({
-            site: yQ.MODEL_FEED_SITE,
-            error: kk.error,
-            urls: "" === kk.url ? void 0 : [kk.url]
+                pageModelPool: GV
+              } = VV;
+              if (kV) return null;
+              const FV = GV(fV);
+              return iV = FV.unlisten, td = FV.pool, OL(), FV.pool
+            }), (VV => (kV || fV.onUnavailable(VV, void 0), null)));
+          return qd = () => {
+            var VV;
+            kV = !0, null === (VV = iV) || void 0 === VV || VV(), td = null
+          }, (VV, GV) => KV.then((FV => {
+            var kV;
+            return null !== (kV = null === FV || void 0 === FV ? void 0 : FV.build(VV, GV)) && void 0 !== kV ? kV : (0, Uf.o)(VV, "the model workers did not load")
+          })).then((VV => null !== lV && (0, Uf.i)(VV) ? lV.then((() => VV)) : VV))
+        }(nV, IG), (VV => {
+          VV.startup ? (GR(), aR({
+            site: sk.MODEL_FEED_SITE,
+            error: VV.error,
+            urls: "" === VV.url ? void 0 : [VV.url]
           }, (() => {
-            (0, yQ.reportModelFailure)(kk, zk)
-          }))) : (0, yQ.reportModelFailure)(kk, zk)
+            (0, sk.reportModelFailure)(VV, nV)
+          }))) : (0, sk.reportModelFailure)(VV, nV)
         }), {
-          pace: em,
-          onWritten: (kk, mk) => {
-            Xm.glbWritten(kk, mk)
+          pace: LG,
+          onWritten: (VV, GV) => {
+            jG.glbWritten(VV, GV)
           },
-          onTaken: (kk, mk) => {
-            Xm.glbTaken(kk, mk)
+          onTaken: (VV, GV) => {
+            jG.glbTaken(VV, GV)
           },
-          onPackFileFailed: (kk, mk) => {
-            console.warn(`${Cd} the texture pack's model file ${kk} failed: the shipped one loads`, mk)
+          onPackFileFailed: (VV, GV) => {
+            console.warn(`${gI} the texture pack's model file ${VV} failed: the shipped one loads`, GV)
           }
         });
-        iZ = Um;
-        const gm = new gx.h(Ak);
-        mZ = gm, gm.swap((kk => {
-          const mk = () => {
-            (0, yQ.reportTerrainTextureFailure)(kk, zk)
+        Od = RG;
+        const eG = new Of.c(xV);
+        NI = eG, eG.swap((VV => {
+          const GV = () => {
+            (0, sk.reportTerrainTextureFailure)(VV, nV)
           };
-          if (dM) return void mk();
-          const Gk = () => !dM,
-            Qk = null === kk.url ? void 0 : [kk.url];
-          uX({
-            site: PQ.G,
-            error: kk.error,
-            urls: Qk
-          }, mk, {
-            stillWanted: Gk
+          if (fM) return void GV();
+          const FV = () => !fM,
+            kV = null === VV.url ? void 0 : [VV.url];
+          aR({
+            site: qk.D,
+            error: VV.error,
+            urls: kV
+          }, GV, {
+            stillWanted: FV
           })
-        })).then((kk => {
-          null !== kk && (kk || Ak.isStopped || console.warn(`${Cd} the core refused the terrain textures: terrain draws untextured`), tZ(Ak))
+        })).then((VV => {
+          null !== VV && (VV || xV.isStopped || console.warn(`${gI} the core refused the terrain textures: terrain draws untextured`), ud(xV))
         }));
-        const lm = new hQ(Ak, ((kk, mk) => {
-          console.warn(`${Cd} ${kk}`, ...void 0 === mk ? [] : [mk])
+        const gG = new Fk(xV, ((VV, GV) => {
+          console.warn(`${gI} ${VV}`, ...void 0 === GV ? [] : [GV])
         }));
-        lm.feed(), null !== Mk && function(kk, mk, Qk, hk, ck, xk) {
-          let Hk = null,
-            dk = null,
-            Zk = !1;
-          const jk = {
+        gG.feed(), null !== MV && function(VV, GV, kV, iV, lV, fV) {
+          let KV = null,
+            IV = null,
+            dV = !1;
+          const XV = {
             textures: null,
             stop: () => {
-              var kk, mk;
-              Zk = !0, null === (kk = dk) || void 0 === kk || kk(), null === (mk = Hk) || void 0 === mk || mk(), Px.c.setSettled(null), null !== hZ && mn.clear(hZ)
+              var VV, GV;
+              dV = !0, null === (VV = IV) || void 0 === VV || VV(), null === (GV = KV) || void 0 === GV || GV(), Bf.b.setSettled(null), null !== hI && QM.clear(hI)
             }
           };
-          kZ = jk, dk = ge().follow((dk => {
-            null !== dk && Promise.all([Gk.e(297), Gk.e(62)]).then((() => Gk(55378))).then((Gk => {
+          sI = XV, IV = Mj().follow((IV => {
+            null !== IV && Promise.all([FV.e(296), FV.e(62)]).then((() => FV(55264))).then((FV => {
               let {
-                PackTextures: Mk
-              } = Gk;
-              if (Zk || kk.isStopped) return;
-              const nk = new Mk({
-                feed: dk,
-                terrain: mk,
-                backend: Qk,
-                stopped: () => kk.isStopped,
+                PackTextures: MV
+              } = FV;
+              if (dV || VV.isStopped) return;
+              const LV = new MV({
+                feed: IV,
+                terrain: GV,
+                backend: kV,
+                stopped: () => VV.isStopped,
                 landed: () => {
-                  tZ(kk)
+                  ud(VV)
                 },
                 packSwapped: () => {
-                  (0, Rx.h)(hk), xk.feed((() => async function(kk) {
-                    const mk = null === kk ? null : await kk.averageColours;
-                    return null === mk ? cQ() : QQ(mk)
-                  }(nk.assets))), (0, Cx.l)(nk.files()), ck.refresh().then((kk => {
-                    null !== kk && console.info(`${Cd} texture pack models: ${kk.resent} of ${kk.delivered} files written again, ${kk.refetched} refetched`)
+                  (0, af.h)(iV), fV.feed((() => async function(VV) {
+                    const GV = null === VV ? null : await VV.averageColours;
+                    return null === GV ? kk() : Gk(GV)
+                  }(LV.assets))), (0, Tf.j)(LV.files()), lV.refresh().then((VV => {
+                    null !== VV && console.info(`${gI} texture pack models: ${VV.resent} of ${VV.delivered} files written again, ${VV.refetched} refetched`)
                   }))
                 },
-                settled: (kk, mk, Gk) => {
-                  var Qk;
-                  (Px.c.setSettled({
-                    state: kk,
-                    files: mk
-                  }), function(kk, mk, Gk) {
-                    const Qk = null === kk.gameSource && (0, FQ.h)(kk.pack);
-                    if (null === mk) return;
-                    const hk = (0, AQ.l)(mk.error),
-                      ck = Qk ? "settings" : mk.source;
-                    Jk.l.Ij(AQ.e, {
-                      failure: hk,
-                      source: ck,
-                      pack: fQ(kk)
-                    }), (0, yQ.reportTexturePackKeptOut)(ck, hk, mk.error, Gk)
-                  }(kk, Gk, QZ), null === Gk) && function(kk) {
-                    const mk = hZ;
-                    null !== mk && mn.apply(mk, kk).then((mk => {
-                      mk && kk && console.info(`${Cd} the texture pack's animations are in (${Object.keys(kk).length} files)`)
+                settled: (VV, GV, FV) => {
+                  var kV;
+                  (Bf.b.setSettled({
+                    state: VV,
+                    files: GV
+                  }), function(VV, GV, FV) {
+                    const kV = null === VV.gameSource && (0, Nk.h)(VV.pack);
+                    if (null === GV) return;
+                    const iV = (0, xk.j)(GV.error),
+                      lV = kV ? "settings" : GV.source;
+                    yV.i.wX(xk.d, {
+                      failure: iV,
+                      source: lV,
+                      pack: zk(VV)
+                    }), (0, sk.reportTexturePackKeptOut)(lV, iV, GV.error, FV)
+                  }(VV, FV, bI), null === FV) && function(VV) {
+                    const GV = hI;
+                    null !== GV && QM.apply(GV, VV).then((GV => {
+                      GV && VV && console.info(`${gI} the texture pack's animations are in (${Object.keys(VV).length} files)`)
                     }))
-                  }(null === (Qk = kk.pack) || void 0 === Qk ? void 0 : Qk.animations)
+                  }(null === (kV = VV.pack) || void 0 === kV ? void 0 : kV.animations)
                 },
                 settling: () => {
-                  Px.c.setSettled(null)
+                  Bf.b.setSettled(null)
                 },
-                warn: Ue,
-                maxTextureSize: () => Promise.resolve((0, qQ.hc)(document.createElement("canvas")))
+                warn: Xj,
+                maxTextureSize: () => Promise.resolve((0, Yk.Qb)(document.createElement("canvas")))
               });
-              jk.textures = nk, Hk = nk.start()
-            }), (kk => {
-              console.warn(`${Cd} the texture pack's terrain didn't load: the built atlas stays`, kk)
+              XV.textures = LV, KV = LV.start()
+            }), (VV => {
+              console.warn(`${gI} the texture pack's terrain didn't load: the built atlas stays`, VV)
             }))
           }))
-        }(Ak, gm, Mk, Xm, Um, lm);
-        const pm = () => {
-            Ak.setTextureLayers("")
+        }(xV, eG, MV, jG, RG, gG);
+        const YG = () => {
+            xV.setTextureLayers("")
           },
-          qm = kk => {
-            (dG ??= Gk.e(76).then((() => Gk(55420))).then((kk => {
+          wG = VV => {
+            (KF ??= FV.e(76).then((() => FV(55298))).then((VV => {
               let {
-                TEXTURE_NAMES: mk
-              } = kk;
-              return mk
-            }), (kk => {
-              throw dG = null, kk
-            })), dG).then((kk => {
-              Ak.setTextureLayers(kk) || Ak.isStopped || (console.warn(`${Cd} the core refused the texture names: textured Boxes draw textureNotFound`), pm())
-            }), (mk => {
-              if (Ak.isStopped) return;
-              const [Gk, ...Qk] = kk;
-              void 0 === Gk ? uX({
-                site: yQ.TEXTURE_NAMES_SITE,
-                error: mk
+                TEXTURE_NAMES: GV
+              } = VV;
+              return GV
+            }), (VV => {
+              throw KF = null, VV
+            })), KF).then((VV => {
+              xV.setTextureLayers(VV) || xV.isStopped || (console.warn(`${gI} the core refused the texture names: textured Boxes draw textureNotFound`), YG())
+            }), (GV => {
+              if (xV.isStopped) return;
+              const [FV, ...kV] = VV;
+              void 0 === FV ? aR({
+                site: sk.TEXTURE_NAMES_SITE,
+                error: GV
               }, (() => {
-                console.warn(`${Cd} the texture names didn't load, so textured Boxes draw textureNotFound`, mk), pm()
+                console.warn(`${gI} the texture names didn't load, so textured Boxes draw textureNotFound`, GV), YG()
               }), {
-                stillWanted: Zm
+                stillWanted: IG
               }) : setTimeout((() => {
-                qm(Qk)
-              }), Gk)
+                wG(kV)
+              }), FV)
             }))
           };
-        if (qm(bd), null !== Mk && !await async function(kk, mk, Gk, Qk, hk, ck) {
-            var xk;
-            const Hk = (0, qQ.rb)(Gk);
-            if (null === Hk) return kk.crash(Rd, new Error(`this ${Qk} build has no openRenderer`)), !1;
-            let Jk;
-            Wj = Hk, (0, PG.f)(Hk);
+        if (wG(UI), null !== MV && !await async function(VV, GV, FV, kV, iV, lV) {
+            var fV;
+            const KV = (0, Yk.hb)(FV);
+            if (null === KV) return VV.crash(wI, new Error(`this ${kV} build has no openRenderer`)), !1;
+            let yV;
+            vX = KV, (0, tF.i)(KV);
             try {
-              var dk, Zk, jk, Mk;
-              const xk = null !== (dk = null === (Zk = Fd) || void 0 === Zk ? void 0 : Zk.pagePreviews()) && void 0 !== dk ? dk : null,
-                nk = null !== (jk = null === (Mk = Fd) || void 0 === Mk ? void 0 : Mk.previewModule(Gk)) && void 0 !== jk ? jk : null;
-              if (null === xk || null === nk) {
-                null === xk || void 0 === xk || xk.endSession(!1), Jk = (0, AG.g)().sampleCount, await (0, qQ.n)(mk, Hk, ck, Me, Jk, await hk), lG.d.noteOpened();
-                const kk = (0, qQ.E)(Gk);
-                null === kk && console.warn(`${Cd} this ${Qk} build has no image registry: sky and model images won't show`), (0, Ux.i)(kk)
+              var IV, dV, XV, MV;
+              const fV = null !== (IV = null === (dV = PI) || void 0 === dV ? void 0 : dV.pagePreviews()) && void 0 !== IV ? IV : null,
+                LV = null !== (XV = null === (MV = PI) || void 0 === MV ? void 0 : MV.previewModule(FV)) && void 0 !== XV ? XV : null;
+              if (null === fV || null === LV) {
+                null === fV || void 0 === fV || fV.endSession(!1), yV = (0, nF.f)().sampleCount, await (0, Yk.f)(GV, KV, lV, Kj, yV, await iV), eF.b.noteOpened();
+                const VV = (0, Yk.x)(FV);
+                null === VV && console.warn(`${gI} this ${kV} build has no image registry: sky and model images won't show`), (0, of.h)(VV)
               } else {
-                (0, tx.d)() && await (0, om.h)();
-                const Gk = (0, tx.K)();
-                if (null !== Gk) {
-                  const mk = (0, oQ.g)(Hk),
-                    Qk = `${Gk.why}${void 0===mk?"":` (${mk.message})`}`;
-                  return kk.crash(yQ.RENDER_RELOAD_SITE, Gk.webgpu ? new Error(Qk) : new yQ.GraphicsLostError(Qk)), !1
+                (0, xf.g)() && await (0, OG.m)();
+                const FV = (0, xf.P)();
+                if (null !== FV) {
+                  const GV = (0, Ok.k)(KV),
+                    kV = `${FV.why}${void 0===GV?"":` (${GV.message})`}`;
+                  return VV.crash(sk.RENDER_RELOAD_SITE, FV.webgpu ? new Error(kV) : new sk.GraphicsLostError(kV)), !1
                 }
-                Jk = await xk.bindSession(nk, mk, (async kk => (0, qQ.S)(Hk, Rd, ck, kk, Me, await hk)))
+                yV = await fV.bindSession(LV, GV, (async VV => (0, Yk.K)(KV, wI, lV, VV, Kj, await iV)))
               }
-            } catch (Nm) {
-              return function(kk) {
-                if (!uM || !(0, CQ.h)(kk) || (0, tx.d)()) return !1;
-                if (!(0, mG.k)()) return mG.t && (kk.message += Je), !1;
-                return (0, mG.z)(), (0, yQ.reportGlOpenReload)(kk.message), de(), Ze(`the renderer couldn't open (${kk.message})`), !0
-              }(Nm) || kk.crash(Rd, Nm), !1
-            }(function(kk, mk) {
-              const Gk = kk,
+            } catch (vG) {
+              return function(VV) {
+                if (!BM || !(0, wk.l)(VV) || (0, xf.g)()) return !1;
+                if (!(0, QG.m)()) return QG.s && (VV.message += kj), !1;
+                return (0, QG.y)(), (0, sk.reportGlOpenReload)(VV.message), ij(), lj(`the renderer couldn't open (${VV.message})`), !0
+              }(vG) || VV.crash(wI, vG), !1
+            }(function(VV, GV) {
+              const FV = VV,
                 {
-                  requestCapture: Qk,
-                  takeCapture: hk
-                } = Gk;
-              if ("function" !== typeof Qk || "function" !== typeof hk) return;
-              const ck = {
+                  requestCapture: kV,
+                  takeCapture: iV
+                } = FV;
+              if ("function" !== typeof kV || "function" !== typeof iV) return;
+              const lV = {
                 request() {
-                  Qk.call(Gk, mk)
+                  kV.call(FV, GV)
                 },
                 take() {
-                  var kk;
-                  return null !== (kk = hk.call(Gk)) && void 0 !== kk ? kk : null
+                  var VV;
+                  return null !== (VV = iV.call(FV)) && void 0 !== VV ? VV : null
                 }
               };
-              window[GH] = ck
-            })(mk, Jk), sj = Jk, bj = !0;
-            const nk = performance.now();
-            return Bj.boundAtMs = null !== (xk = (0, tx.L)()) && void 0 !== xk ? xk : nk, FZ = nk, Bj.indirectHangs = (0, tx.C)(), Bj.restoresSkipped = (0, tx.O)(), console.info(`${Cd} ${Qk} renderer bound at ${Math.round(nk)} ms`), !kk.isStopped
-          }(Ak, Wk, Bk, Mk, ek, pk)) return null;
-        EZ = "webgl" === Mk ? (0, xH.e)(Bk) : null;
-        const Pm = EZ;
-        null !== Pm && (0, HH.n)((() => Pm.bq()));
-        null !== EZ && null !== gk && EZ.ensure(gk).catch((kk => {
-          console.warn(`${Cd} WebGL2's ${gk} look did not load: a join asks again`, kk)
+              window[KK] = lV
+            })(GV, yV), zX = yV, uX = !0;
+            const LV = performance.now();
+            return ZX.boundAtMs = null !== (fV = (0, xf.R)()) && void 0 !== fV ? fV : LV, nd = LV, ZX.indirectHangs = (0, xf.I)(), ZX.restoresSkipped = (0, xf.W)(), console.info(`${gI} ${kV} renderer bound at ${Math.round(LV)} ms`), !VV.isStopped
+          }(xV, PV, vV, MV, jV, wV)) return null;
+        Dd = "webgl" === MV ? (0, XK.g)(vV) : null;
+        const qG = Dd;
+        null !== qG && (0, MK.m)((() => qG.ZY()));
+        null !== Dd && null !== gV && Dd.ensure(gV).catch((VV => {
+          console.warn(`${gI} WebGL2's ${gV} look did not load: a join asks again`, VV)
         }));
-        null !== Mk && null !== qk && (GM = new Jc(qk, pk !== lk, {
-          runMid: kk => OM || kj ? xQ.bc.Refused : Ak.renderMid(kk),
-          midRefusal: kk => OM || kj ? WZ : Ak.midRefusal(kk),
-          inGame: () => DM && kX() && Le()
+        null !== MV && null !== oV && (QX = new Xl(oV, wV !== YV, {
+          runMid: VV => EM || zd ? ik.$b.Refused : xV.renderMid(VV),
+          midRefusal: VV => EM || zd ? Wd : xV.midRefusal(VV),
+          inGame: () => mM && Nj() && oj()
         }));
-        if (null !== Mk) {
-          var Lm, im, Im;
-          (0, fm.t)(Mk);
-          const kk = function(kk, mk, Gk) {
+        if (null !== MV) {
+          var AG, TG, cG;
+          (0, NG.m)(MV);
+          const VV = function(VV, GV, FV) {
             return {
-              canvas: mk,
-              maxTextureSize: Yx,
-              Aj: Gk,
-              resize: (kk, mk, Gk) => {
-                (0, oh.l)(xQ.Mb.Resize, 0, kk / Gk, mk / Gk, (0, oh.d)(Gk))
+              canvas: GV,
+              maxTextureSize: Sf,
+              drawing: FV,
+              resize: (VV, GV, FV) => {
+                (0, Oi.w)(ik.Kb.Resize, 0, VV / FV, GV / FV, (0, Oi.m)(FV))
               },
               restoreSize: () => {
-                const mk = (0, AG.j)(kk);
-                null !== mk && (0, oh.l)(xQ.Mb.Resize, 0, mk.cssWidth, mk.cssHeight, (0, oh.d)(mk.renderScale))
+                const GV = (0, nF.m)(VV);
+                null !== GV && (0, Oi.w)(ik.Kb.Resize, 0, GV.cssWidth, GV.cssHeight, (0, Oi.m)(GV.renderScale))
               },
-              onFrameDrawn: kk => (Ox.add(kk), () => {
-                Ox.delete(kk)
+              onFrameDrawn: VV => (Pf.add(VV), () => {
+                Pf.delete(VV)
               })
             }
-          }(lk, pk, (() => !Ak.isStopped && kX()));
-          tj = kk, Gk.e(281).then((() => Gk(38964))).then((mk => {
+          }(YV, wV, (() => !xV.isStopped && Nj()));
+          rX = VV, FV.e(281).then((() => FV(39091))).then((GV => {
             let {
-              devTools: Gk
-            } = mk;
-            Ak.isStopped || Gk.setHost(bx(kk))
-          }), (kk => {
-            console.warn(`${Cd} the developer tools didn't load: no captures this session`, kk)
+              devTools: FV
+            } = GV;
+            xV.isStopped || FV.setHost(nf(VV))
+          }), (VV => {
+            console.warn(`${gI} the developer tools didn't load: no captures this session`, VV)
           }));
-          const mk = "webgpu" === Mk && null !== (Lm = null === jk || void 0 === jk || null === (im = jk.adapter) || void 0 === im ? void 0 : im.vendor) && void 0 !== Lm ? Lm : null;
-          kM = {
-            backend: Mk,
-            canvas: pk,
-            element: lk,
-            fallbackReason: null !== (Im = null === jk || void 0 === jk ? void 0 : jk.reason) && void 0 !== Im ? Im : null,
-            adapterVendor: mk
-          }, Re();
+          const GV = "webgpu" === MV && null !== (AG = null === XV || void 0 === XV || null === (TG = XV.adapter) || void 0 === TG ? void 0 : TG.vendor) && void 0 !== AG ? AG : null;
+          bX = {
+            backend: MV,
+            canvas: wV,
+            element: YV,
+            fallbackReason: null !== (cG = null === XV || void 0 === XV ? void 0 : XV.reason) && void 0 !== cG ? cG : null,
+            adapterVendor: GV
+          }, Yj();
           try {
-            (0, Pc.C)(Mk, pk, mk)
-          } catch (Nm) {
-            (0, Pc.F)(), console.error(`${Cd} the quality steps didn't start`, Nm)
+            (0, pl.B)(MV, wV, GV)
+          } catch (vG) {
+            (0, pl.D)(), console.error(`${gI} the quality steps didn't start`, vG)
           }
         }
         const {
-          storagePullBreaks: Tm,
-          splitPassBreaks: Sm
-        } = await ek;
-        Sm && console.warn(`${Cd} split_pass_breaks on: Windows Adreno 7xx (N-103) or ?sceneDepth=off`);
-        const um = function(kk, mk, Gk) {
-          var Qk;
-          const hk = null !== (Qk = null === kk || void 0 === kk ? void 0 : kk.reason) && void 0 !== Qk ? Qk : "none";
-          return JH.has(hk) ? {
-            messageKey: mk ? "shaderPack:failedWebGpuDisabledUntilRestart" : "shaderPack:failedNoWebGpu",
+          storagePullBreaks: pG,
+          splitPassBreaks: aG
+        } = await jV;
+        aG && console.warn(`${gI} split_pass_breaks on: Windows Adreno 7xx (N-103) or ?sceneDepth=off`);
+        const BG = function(VV, GV, FV) {
+          var kV;
+          const iV = null !== (kV = null === VV || void 0 === VV ? void 0 : VV.reason) && void 0 !== kV ? kV : "none";
+          return LK.has(iV) ? {
+            messageKey: GV ? "shaderPack:failedWebGpuDisabledUntilRestart" : "shaderPack:failedNoWebGpu",
             noAdapter: !0
-          } : "not_requested" === hk && "override" === (null === kk || void 0 === kk ? void 0 : kk.source) ? {
+          } : "not_requested" === iV && "override" === (null === VV || void 0 === VV ? void 0 : VV.source) ? {
             messageKey: "shaderPack:failedRendererOverride",
             noAdapter: !1
           } : {
-            messageKey: dH.has(hk) && !Gk ? "shaderPack:failedWebGpuOff" : "shaderPack:failedNoWebGpu",
+            messageKey: jK.has(iV) && !FV ? "shaderPack:failedWebGpuOff" : "shaderPack:failedNoWebGpu",
             noAdapter: !1
           }
-        }(jk, (0, pG.m)(), (0, CG.b)());
-        if ((0, Ah.u)("webgpuloss")) {
-          var Dm, am;
-          const kk = {
-            backend: Mk,
-            reason: null !== (Dm = null === jk || void 0 === jk ? void 0 : jk.reason) && void 0 !== Dm ? Dm : null,
-            source: null !== (am = null === jk || void 0 === jk ? void 0 : jk.source) && void 0 !== am ? am : null,
-            storagePullBreaks: Tm,
-            noWebGpu: um.messageKey
+        }(XV, (0, gF.l)(), (0, wF.e)());
+        if ((0, zi.o)("webgpuloss")) {
+          var mG, DG;
+          const VV = {
+            backend: MV,
+            reason: null !== (mG = null === XV || void 0 === XV ? void 0 : XV.reason) && void 0 !== mG ? mG : null,
+            source: null !== (DG = null === XV || void 0 === XV ? void 0 : XV.source) && void 0 !== DG ? DG : null,
+            storagePullBreaks: pG,
+            noWebGpu: BG.messageKey
           };
-          (0, iH.e)((mk => {
-            mk.noteWasmPick(kk)
+          (0, wK.c)((GV => {
+            GV.noteWasmPick(VV)
           }))
         }
-        const Ym = "webgpu" === Mk || "webgl" === Mk && (cH.e || (0, hH.s)());
-        if (wZ = (0, Cm.c)(Ym ? Ak : null, Ym && null !== (xk = null === (Hk = Fd) || void 0 === Hk ? void 0 : Hk.pagePreviews().un) && void 0 !== xk ? xk : null, um, Ue, jk, Ym ? EZ : null), OM) return null;
-        if (cm.reserveAtJoin((0, jx.j)(null !== fk && void 0 !== fk ? fk : NQ.j)), Ak.isStopped) return null;
-        const Om = function() {
-            const kk = (0, kH.g)();
-            return null === kk ? null : new mH(kk)
+        const JG = "webgpu" === MV || "webgl" === MV && (dK.h || (0, IK.q)());
+        if (md = (0, oG.h)(JG ? xV : null, JG && null !== (fV = null === (KV = PI) || void 0 === KV ? void 0 : KV.pagePreviews().DL) && void 0 !== fV ? fV : null, BG, Xj, XV, JG ? Dd : null), EM) return null;
+        if (iG.reserveAtJoin((0, Rf.j)(null !== zV && void 0 !== zV ? zV : Sk.g)), xV.isStopped) return null;
+        const EG = function() {
+            const VV = (0, lK.h)();
+            return null === VV ? null : new fK(VV)
           }(),
-          Km = kk => {
-            var mk, Gk;
-            if (rd === Ak) {
-              if (AZ = zZ, zZ = performance.now(), fZ = !1, null !== Om && void 0 !== Om && Om.skips(kk, Le())) return mj++, void requestAnimationFrame(Km);
-              if (null === (mk = GM) || void 0 === mk || mk.animationFrame(kk), null !== mM) try {
-                mM.animationFrame(kk)
-              } catch (Nm) {
-                ie(Nm)
+          uG = VV => {
+            var GV, FV;
+            if (nI === xV) {
+              if (Pd = Sd, Sd = performance.now(), xd = !1, null !== EG && void 0 !== EG && EG.skips(VV, oj())) return bd++, void requestAnimationFrame(uG);
+              if (null === (GV = QX) || void 0 === GV || GV.animationFrame(VV), null !== hX) try {
+                hX.animationFrame(VV)
+              } catch (vG) {
+                Oj(vG)
               }
-              if (function(kk, mk) {
-                  return mk && !OM && !kj && mX() && kX() && kk.framePaces(performance.now())
-                }(Ak, DM)) {
-                var Qk;
-                if (mj++, gM.animationFrame(zZ, "paced", DM), Ak.writePendingInput(), (0, km.e)(kk, Ee), Pe(!1, kk), null !== mM) try {
-                  mM.framePaced()
-                } catch (Nm) {
-                  ie(Nm)
+              if (function(VV, GV) {
+                  return GV && !EM && !zd && zj() && Nj() && VV.framePaces(performance.now())
+                }(xV, mM)) {
+                var kV;
+                if (bd++, RM.animationFrame(Sd, "paced", mM), xV.writePendingInput(), (0, QV.g)(VV, mj), wj(!1, VV), null !== hX) try {
+                  hX.framePaced()
+                } catch (vG) {
+                  Oj(vG)
                 }
-                return null === (Qk = GM) || void 0 === Qk || Qk.afterAnimationFrame(kk, "paced", zZ), void requestAnimationFrame(Km)
+                return null === (kV = QX) || void 0 === kV || kV.afterAnimationFrame(VV, "paced", Sd), void requestAnimationFrame(uG)
               }
-              we(Ak, DM, "budget", !0, "animationFrame") && (gM.animationFrame(zZ, Ak.lastFrameKind, DM), (0, RG.k)(Ak.lastFrameKind) && kX() && (0, km.e)(kk, Ee), Pe(DM && LM, kk), TM.frame(Ak.lastFrameKind, DM && kX(), kk), vM.frame(Ak.lastFrameKind, DM && kX()), (0, RG.e)(Ak.lastFrameKind) && pG.M.drew(), nX(Ak), cm.afterFrame(), null === (Gk = GM) || void 0 === Gk || Gk.afterAnimationFrame(kk, Ak.lastFrameKind, zZ), requestAnimationFrame(Km))
+              Bj(xV, mM, "budget", !0, "animationFrame") && (RM.animationFrame(Sd, xV.lastFrameKind, mM), (0, OF.j)(xV.lastFrameKind) && Nj() && (0, QV.g)(VV, mj), wj(mM && qM, VV), cM.frame(xV.lastFrameKind, mM && Nj(), VV), pM.frame(xV.lastFrameKind, mM && Nj()), (0, OF.c)(xV.lastFrameKind) && gF.K.drew(), yR(xV), iG.afterFrame(), null === (FV = QX) || void 0 === FV || FV.afterAnimationFrame(VV, xV.lastFrameKind, Sd), requestAnimationFrame(uG))
             }
           },
-          tm = () => {
-            requestAnimationFrame(Km), Ak.warmBeforeJoin((0, zc.e)(null), PQ.n.Home)
+          ZG = () => {
+            requestAnimationFrame(uG), xV.warmBeforeJoin((0, zl.c)(null), qk.o.Home)
           };
-        ! function(kk, mk) {
-          return function(kk, mk, Gk) {
-            return "after_answer" === Gk && kk && "webgpu" !== mk
-          }(kk, mk, HG.d.wasm_boot_after_matchmake_v1)
-        }(uM, Mk) ? tm(): (0, cG.i)(Bd).then((() => {
-          OM || Ak.isStopped || tm()
+        ! function(VV, GV) {
+          return function(VV, GV, FV) {
+            return "after_answer" === FV && VV && "webgpu" !== GV
+          }(VV, GV, lF.e.wasm_boot_after_matchmake_v1)
+        }(BM, MV) ? ZG(): (0, kF.i)(EI).then((() => {
+          EM || xV.isStopped || ZG()
         }));
-        0 === WM && function(kk) {
-          if (kk.has("inputLog") && (0, ac.h)((kk => {
+        0 === SM && function(VV) {
+          if (VV.has("inputLog") && (0, ul.h)((VV => {
               let {
-                action: mk,
-                down: Gk,
-                press: Qk
-              } = kk;
-              console.info(`${Ec} input ${mk} ${Gk?"down":"up"} press ${Qk} at ${performance.now().toFixed(1)}`)
-            })), kk.has("inputDump")) {
-            const kk = [];
-            Yc = kk, Object.assign(window, {
-              bloxdInputDump: () => kk.join("\n")
+                action: GV,
+                down: FV,
+                press: kV
+              } = VV;
+              console.info(`${Zl} input ${GV} ${FV?"down":"up"} press ${kV} at ${performance.now().toFixed(1)}`)
+            })), VV.has("inputDump")) {
+            const VV = [];
+            Wl = VV, Object.assign(window, {
+              bloxdInputDump: () => VV.join("\n")
             })
           }
         }(new URLSearchParams(window.location.search));
-        return RZ = function(kk) {
-          let mk = null;
-          const Gk = () => {
-              null !== mk && (clearInterval(mk), mk = null)
+        return Yd = function(VV) {
+          let GV = null;
+          const FV = () => {
+              null !== GV && (clearInterval(GV), GV = null)
             },
-            Qk = () => {
-              document.hidden ? mk ??= setInterval((() => {
-                vX(kk) || Gk()
-              }), Kd) : Gk()
+            kV = () => {
+              document.hidden ? GV ??= setInterval((() => {
+                cR(VV) || FV()
+              }), CI) : FV()
             };
-          return document.addEventListener("visibilitychange", Qk), Qk(), () => {
-            Gk(), document.removeEventListener("visibilitychange", Qk)
+          return document.addEventListener("visibilitychange", kV), kV(), () => {
+            FV(), document.removeEventListener("visibilitychange", kV)
           }
-        }(Ak), Ak
-      })(kk).then((kk => {
-        var Gk;
-        (mk(QZ), dZ(null !== kk), null !== kk ? (Lk = performance.now(), Ok("ok"), lM.reach("core_ready", performance.now())) : (Yk(), lM.done()), xZ(kk), null === kk) ? null === (Gk = Fd) || void 0 === Gk || Gk.pagePreviews().endSession(null === (0, Vm.n)()): bZ("booted")
-      }), (kk => {
-        mk(QZ), dZ(!1), Yk(), lM.done(), xZ(null), ZX({
-          site: Pd,
-          error: kk,
+        }(xV), xV
+      })(VV).then((VV => {
+        var FV;
+        (GV(bI), kd(null !== VV), null !== VV ? (AV = performance.now(), uV("ok"), eM.reach("core_ready", performance.now())) : (EV(), eM.done()), Vd(VV), null === VV) ? null === (FV = PI) || void 0 === FV || FV.pagePreviews().endSession(null === (0, PG.s)()): Ed("booted")
+      }), (VV => {
+        GV(bI), kd(!1), EV(), eM.done(), Vd(null), lR({
+          site: oI,
+          error: VV,
           header: null
-        }, QZ)
+        }, bI)
       }))
     }
 
-    function kn() {
-      const kk = hZ;
-      null !== kk && zM().then((mk => {
+    function hM() {
+      const VV = hI;
+      null !== VV && HM().then((GV => {
         let {
-          pageBuiltInAnimationPack: Gk
-        } = mk;
-        Gk().provide(kk)
-      }), (kk => {
-        console.warn(`${Cd} the built-in animation pack's chunk did not load: lifeforms stay in their rest pose`, kk)
+          pageBuiltInAnimationPack: FV
+        } = GV;
+        FV().provide(VV)
+      }), (VV => {
+        console.warn(`${gI} the built-in animation pack's chunk did not load: lifeforms stay in their rest pose`, VV)
       }))
     }
-    const mn = new class {
-      constructor(kk) {
-        this.deps = kk, this.latest = 0, this.held = null
+    const QM = new class {
+      constructor(VV) {
+        this.deps = VV, this.latest = 0, this.held = null
       }
       forgetInstance() {
         this.latest++, this.held = null
       }
-      apply(kk, mk) {
-        return this.load(kk, mk, 0)
+      apply(VV, GV) {
+        return this.load(VV, GV, 0)
       }
-      async load(kk, mk, Gk) {
-        var Qk;
-        const hk = ++this.latest,
-          ck = this.deps.compiler;
-        if (void 0 === mk || null === mk || "object" !== typeof mk || 0 === Object.keys(mk).length || null === ck) return this.drop(kk), !1;
-        if ((null === (Qk = this.held) || void 0 === Qk ? void 0 : Qk.module) === kk && (0, XQ.Xc)(this.held.files, mk)) return !1;
+      async load(VV, GV, FV) {
+        var kV;
+        const iV = ++this.latest,
+          lV = this.deps.compiler;
+        if (void 0 === GV || null === GV || "object" !== typeof GV || 0 === Object.keys(GV).length || null === lV) return this.drop(VV), !1;
+        if ((null === (kV = this.held) || void 0 === kV ? void 0 : kV.module) === VV && (0, Lk.Rc)(this.held.files, GV)) return !1;
         try {
-          const [Gk, Qk] = await Promise.all([ck(), this.deps.builtIns()]);
-          if (hk !== this.latest) return !1;
-          const xk = await Gk(mk, pQ, {
-            builtIns: Qk
+          const [FV, kV] = await Promise.all([lV(), this.deps.builtIns()]);
+          if (iV !== this.latest) return !1;
+          const fV = await FV(GV, gk, {
+            builtIns: kV
           });
-          if (hk !== this.latest) return !1;
-          const Hk = this.call(kk, xk);
-          if (void 0 === Hk) throw new lQ("the compiled animations didn't read against the built-in pack");
+          if (iV !== this.latest) return !1;
+          const KV = this.call(VV, fV);
+          if (void 0 === KV) throw new ek("the compiled animations didn't read against the built-in pack");
           return this.held = {
-              module: kk,
-              files: mk
+              module: VV,
+              files: GV
             },
-            function(kk) {
-              for (let mk = 0; mk + 2 < kk.length; mk += 3) {
-                ("error" === kk[mk] ? console.error : console.warn)(`Animation for the texture pack: ${kk[mk+1]}: ${kk[mk+2]}`)
+            function(VV) {
+              for (let GV = 0; GV + 2 < VV.length; GV += 3) {
+                ("error" === VV[GV] ? console.error : console.warn)(`Animation for the texture pack: ${VV[GV+1]}: ${VV[GV+2]}`)
               }
-            }(Hk), !0
-        } catch (Hk) {
-          var xk;
-          if (hk !== this.latest) return !1;
-          this.drop(kk), 0 === Gk && this.deps.warn("the texture pack's animations didn't load: lifeforms play the built-in ones", Hk);
-          const Qk = (null !== (xk = this.deps.retryAfterMs) && void 0 !== xk ? xk : gQ)[Gk];
-          return void 0 === Qk || Hk instanceof lQ || (0, UQ.j)(kk) || setTimeout((() => {
-            hk === this.latest && this.load(kk, mk, Gk + 1)
-          }), Qk), !1
+            }(KV), !0
+        } catch (KV) {
+          var fV;
+          if (iV !== this.latest) return !1;
+          this.drop(VV), 0 === FV && this.deps.warn("the texture pack's animations didn't load: lifeforms play the built-in ones", KV);
+          const kV = (null !== (fV = this.deps.retryAfterMs) && void 0 !== fV ? fV : Rk)[FV];
+          return void 0 === kV || KV instanceof ek || (0, jk.j)(VV) || setTimeout((() => {
+            iV === this.latest && this.load(VV, GV, FV + 1)
+          }), kV), !1
         }
       }
-      call(kk, mk) {
+      call(VV, GV) {
         try {
-          return kk.fN(mk)
-        } catch (Gk) {
-          throw (0, UQ.k)(kk, Gk), Gk
+          return VV.Qv(GV)
+        } catch (FV) {
+          throw (0, jk.m)(VV, FV), FV
         }
       }
-      clear(kk) {
-        this.latest++, this.drop(kk)
+      clear(VV) {
+        this.latest++, this.drop(VV)
       }
-      drop(kk) {
-        const mk = this.held;
-        if (this.held = null, (null === mk || void 0 === mk ? void 0 : mk.module) === kk && !(0, UQ.j)(kk)) try {
-          this.call(kk, null)
+      drop(VV) {
+        const GV = this.held;
+        if (this.held = null, (null === GV || void 0 === GV ? void 0 : GV.module) === VV && !(0, jk.j)(VV)) try {
+          this.call(VV, null)
         } catch {}
       }
     }({
-      compiler: jQ.b,
+      compiler: Ik.c,
       builtIns: async () => {
         const {
-          pageBuiltInAnimationPack: kk
-        } = await zM();
-        return kk().whenSet()
+          pageBuiltInAnimationPack: VV
+        } = await HM();
+        return VV().whenSet()
       },
-      warn: Ue
+      warn: Xj
     });
-    async function Gn(kk, mk) {
-      let Qk = !1;
-      await Qn({
+    async function VL(VV, GV) {
+      let kV = !1;
+      await GL({
         matchmake: async () => {
           const {
-            guestJoinTarget: hk,
-            guestJoinWithPack: ck
-          } = await Gk.e(156).then((() => Gk(55342)));
-          return Qk ? hk(kk, mk, pe()) : (Qk = !0, ck(kk, mk, (mk => qe(kk, mk)), pe))
+            guestJoinTarget: iV,
+            guestJoinWithPack: lV
+          } = await FV.e(158).then((() => FV(55208)));
+          return kV ? iV(VV, GV, jj()) : (kV = !0, lV(VV, GV, (GV => Rj(VV, GV)), jj))
         },
-        onFailure: kk => {
-          (0, yQ.showJoinFailure)(kk, QZ)
+        onFailure: VV => {
+          (0, sk.showJoinFailure)(VV, bI)
         },
-        rejoin: vn,
-        invalidateTrafficCode: Sn
+        rejoin: AL,
+        invalidateTrafficCode: TL
       })
     }
-    async function Qn(kk) {
-      var mk;
+    async function GL(VV) {
+      var GV;
       let {
-        matchmake: Gk,
-        onFailure: hk,
-        rejoin: ck,
-        invalidateTrafficCode: xk,
-        pageReady: Hk,
-        signal: Jk
-      } = kk;
-      const dk = () => !0 === (null === Jk || void 0 === Jk ? void 0 : Jk.aborted);
-      let Zk;
-      null === (mk = NM) || void 0 === mk || mk.cancel();
-      const jk = Px.c.rejoinHold();
-      ej = null, Ve(), (0, hh.c)();
-      const Mk = (0, mh.db)("wasm", pX);
-      let nk = !1,
-        ek = performance.now();
+        matchmake: FV,
+        onFailure: iV,
+        rejoin: lV,
+        invalidateTrafficCode: fV,
+        pageReady: KV,
+        signal: yV
+      } = VV;
+      const IV = () => !0 === (null === yV || void 0 === yV ? void 0 : yV.aborted);
+      let dV;
+      null === (GV = vM) || void 0 === GV || GV.cancel();
+      const XV = Bf.b.rejoinHold();
+      dX = null, Wj(), (0, ki.g)();
+      const MV = (0, Vi.fb)("wasm", RR);
+      let LV = !1,
+        jV = performance.now();
       try {
-        if (!await ZZ) return {
+        if (!await ld) return {
           kind: "stopped"
         };
-        if (dk()) return {
-          kind: "Nm"
+        if (IV()) return {
+          kind: "uG"
         };
-        AM().catch((() => {}));
-        let kk = await Gk();
-        var Uk, gk;
-        if (ek = performance.now(), !dk()) lX(null !== (Uk = null === (gk = kk.target.session) || void 0 === gk ? void 0 : gk.gameNameWithVariation) && void 0 !== Uk ? Uk : null);
-        const mk = () => performance.now() - kk.matchedAt <= kk.freshMs,
-          Qk = xn(kk.target).catch((() => {}));
-        if (mk() && !dk() && (Zk = new Gx(kk.target, {
-            signal: Jk
-          })), dk()) {
-          if (BM) return {
-            kind: "Nm"
+        nM().catch((() => {}));
+        let VV = await FV();
+        var eV, gV;
+        if (jV = performance.now(), !IV()) jR(null !== (eV = null === (gV = VV.target.session) || void 0 === gV ? void 0 : gV.gameNameWithVariation) && void 0 !== eV ? eV : null);
+        const GV = () => performance.now() - VV.matchedAt <= VV.freshMs,
+          kV = iL(VV.target).catch((() => {}));
+        if (GV() && !IV() && (dV = new ff(VV.target, {
+            signal: yV
+          })), IV()) {
+          if (WM) return {
+            kind: "uG"
           }
-        } else dX();
-        const hk = performance.now();
-        let xk = () => {};
-        dk() || (xk = function(kk, mk) {
-          bk(), kk || vk || null !== Tk && "ok" !== Tk || (vk = !0, (0, Xk.O)("wasm_boot_wait", performance.now(), `${Ik}:${mk()}:${(0,pk.k)()}`)), Dk++;
-          let Gk = !1;
+        } else iR();
+        const iV = performance.now();
+        let fV = () => {};
+        IV() || (fV = function(VV, GV) {
+          ZV(), VV || aV || null !== pV && "ok" !== pV || (aV = !0, (0, RV.X)("wasm_boot_wait", performance.now(), `${cV}:${GV()}:${(0,wV.l)()}`)), DV++;
+          let FV = !1;
           return () => {
-            Gk || (Gk = !0, Dk--)
+            FV || (FV = !0, DV--)
           }
-        }(cZ, zm.m), null === Jk || void 0 === Jk || Jk.addEventListener("abort", xk, {
+        }(QI, HG.k), null === yV || void 0 === yV || yV.addEventListener("abort", fV, {
           once: !0
         }));
-        const jk = await JZ;
-        if (xk(), null === Jk || void 0 === Jk || Jk.removeEventListener("abort", xk), null === jk) return {
+        const XV = await Fd;
+        if (fV(), null === yV || void 0 === yV || yV.removeEventListener("abort", fV), null === XV) return {
           kind: "stopped"
         };
-        var lk;
-        if (function(kk) {
-            var mk, Gk;
-            if (qk.e.markGameEngineConstructed(), ik) return;
-            ik = !0;
-            const Qk = Math.max(kk, null !== (mk = Rk) && void 0 !== mk ? mk : kk);
-            (0, Ck.f)("ready", Math.max(0, (null !== (Gk = Pk) && void 0 !== Gk ? Gk : Qk) - Qk) / 1e3)
-          }(hk), dk() || (null !== Pk && null !== Lk ? (0, Xk.O)("wasm_core_ready", Lk) : console.warn("[bloxd-wasm-client] a join found the core before boot marked its steps"), kk.target.session && gZ(kk.target.session.gameNameWithVariation)), await Qk, !mk() && !dk()) null === (lk = Zk) || void 0 === lk || lk.rematched(), kk = await Gk(), ek = performance.now();
-        if (dk()) return {
-          kind: "Nm"
+        var YV;
+        if (function(VV) {
+            var GV, FV;
+            if (oV.c.markGameEngineConstructed(), TV) return;
+            TV = !0;
+            const kV = Math.max(VV, null !== (GV = tV) && void 0 !== GV ? GV : VV);
+            (0, OV.g)("ready", Math.max(0, (null !== (FV = qV) && void 0 !== FV ? FV : kV) - kV) / 1e3)
+          }(iV), IV() || (null !== qV && null !== AV ? (0, RV.X)("wasm_core_ready", AV) : console.warn("[bloxd-wasm-client] a join found the core before boot marked its steps"), VV.target.session && Md(VV.target.session.gameNameWithVariation)), await kV, !GV() && !IV()) null === (YV = dV) || void 0 === YV || YV.rematched(), VV = await FV(), jV = performance.now();
+        if (IV()) return {
+          kind: "uG"
         };
-        const Mk = await async function(kk) {
-          var mk, Gk, Qk;
+        const MV = await async function(VV) {
+          var GV, FV, kV;
           let {
-            signal: hk,
-            rejoin: ck = null,
-            early: xk,
-            pageReady: Hk
+            signal: iV,
+            rejoin: lV = null,
+            early: fV,
+            pageReady: KV
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null !== hk && void 0 !== hk && hk.aborted) throw new DOMException("the join was left", "AbortError");
-          const Jk = (dk = Tj, Zk = performance.now(), null !== dk && Zk - dk < Nc);
-          var dk, Zk;
-          Tj = null;
-          const jk = new AbortController,
-            Mk = null !== (mk = null === (Gk = kk.session) || void 0 === Gk ? void 0 : Gk.gameNameWithVariation) && void 0 !== mk ? mk : null;
-          lX(Mk), Zn({
-            controller: jk,
-            game: Mk
-          }), vj = null, null === (Qk = aj) || void 0 === Qk || Qk.abort(), aj = null, Ej = !1, Yj = null, Oj.clear();
-          const nk = () => {
-            (0, jG.n)(jk, (0, jG.i)(hk))
+          if (null !== iV && void 0 !== iV && iV.aborted) throw new DOMException("the join was left", "AbortError");
+          const yV = (IV = TX, dV = performance.now(), null !== IV && dV - IV < xl);
+          var IV, dV;
+          TX = null;
+          const XV = new AbortController,
+            MV = null !== (GV = null === (FV = VV.session) || void 0 === FV ? void 0 : FV.gameNameWithVariation) && void 0 !== GV ? GV : null;
+          jR(MV), yL({
+            controller: XV,
+            game: MV
+          }), cX = null, null === (kV = mX) || void 0 === kV || kV.abort(), mX = null, CX = !1, UX = null, JX.clear();
+          const LV = () => {
+            (0, IF.l)(XV, (0, IF.g)(iV))
           };
-          null === hk || void 0 === hk || hk.addEventListener("abort", nk, {
+          null === iV || void 0 === iV || iV.addEventListener("abort", LV, {
             once: !0
-          }), dX();
+          }), iR();
           try {
-            var ek, Uk, gk, lk, pk, qk, Ck, Rk, Pk;
-            const mk = await JZ;
-            if (null === mk || mk.isStopped || OM) throw new Error("no core is running to join a game with");
-            const Gk = (0, zc.e)(null !== (ek = null === (Uk = kk.session) || void 0 === Uk ? void 0 : Uk.gameNameWithVariation) && void 0 !== ek ? ek : null);
-            let Qk = hn(null !== (gk = null === xk || void 0 === xk ? void 0 : xk.answered()) && void 0 !== gk ? gk : null);
-            if (mk.warmBeforeJoin(Gk, PQ.n.Play, Qk), kk.session && null !== wZ) {
-              const mk = await Jn(wZ.join(kk.session.gameNameWithVariation), jk.signal);
-              if ((0, Ah.u)("webgpuloss")) {
-                const Gk = kk.session.gameNameWithVariation,
-                  Qk = wZ.couldntRunInJoinedGame();
-                (0, iH.e)((kk => kk.noteWasmJoin(Gk, mk, Qk)))
+            var jV, eV, gV, YV, wV, oV, OV, tV, qV;
+            const GV = await Fd;
+            if (null === GV || GV.isStopped || EM) throw new Error("no core is running to join a game with");
+            const FV = (0, zl.c)(null !== (jV = null === (eV = VV.session) || void 0 === eV ? void 0 : eV.gameNameWithVariation) && void 0 !== jV ? jV : null);
+            let kV = FL(null !== (gV = null === fV || void 0 === fV ? void 0 : fV.answered()) && void 0 !== gV ? gV : null);
+            if (GV.warmBeforeJoin(FV, qk.o.Play, kV), VV.session && null !== md) {
+              const GV = await fL(md.join(VV.session.gameNameWithVariation), XV.signal);
+              if ((0, zi.o)("webgpuloss")) {
+                const FV = VV.session.gameNameWithVariation,
+                  kV = md.couldntRunInJoinedGame();
+                (0, wK.c)((VV => VV.noteWasmJoin(FV, GV, kV)))
               }
-              if (null !== mk) throw new Cm.b(mk)
-            } else null !== wZ && await Jn(wZ.joinWithoutGame(), jk.signal);
-            mk.setAmbient((ik = Jh.shaderPackPage.presetLabel(!0 === (null === (lk = wZ) || void 0 === lk ? void 0 : lk.runsInJoinedGame())), Mh({
-              flagOn: (0, dh.g)(),
-              forced: (0, dh.h)(),
-              gpuOff: (0, Zh.c)(),
-              mobile: "undefined" !== typeof window && (0, Qh.isMobile)(),
-              preset: ik,
-              debug: (0, dh.d)(),
-              tier: (0, dh.i)(),
-              armB: (0, dh.b)()
+              if (null !== GV) throw new oG.d(GV)
+            } else null !== md && await fL(md.joinWithoutGame(), XV.signal);
+            GV.setAmbient((TV = Ki.shaderPackPage.presetLabel(!0 === (null === (YV = md) || void 0 === YV ? void 0 : YV.runsInJoinedGame())), Xi({
+              flagOn: (0, yi.f)(),
+              forced: (0, yi.h)(),
+              gpuOff: (0, Ii.d)(),
+              mobile: "undefined" !== typeof window && (0, Fi.isMobile)(),
+              preset: TV,
+              debug: (0, yi.d)(),
+              tier: (0, yi.l)(),
+              armB: (0, yi.c)()
             })));
             const [, , , {
-              joinRoom: hk
-            }] = await Jn((0, xG.e)(Promise.all([(0, mm.j)(mk), xn(kk), null === Hk || void 0 === Hk ? void 0 : Hk(), AM(), YZ()]), jk.signal), jk.signal), dk = kk.session, Zk = dk ? {
-              ...an,
-              attachSocket: mk => {
-                const Gk = tn(mk, kk.endpoint);
-                var Qk;
-                null !== Gk && (gj = {
-                  conn: Gk,
-                  info: dk
-                }, null === (Qk = lj) || void 0 === Qk || Qk(dk.playerDbId));
-                return Gk
+              joinRoom: iV
+            }] = await fL((0, iF.d)(Promise.all([(0, VG.i)(GV), iL(VV), null === KV || void 0 === KV ? void 0 : KV(), nM(), Cd()]), XV.signal), XV.signal), IV = VV.session, dV = IV ? {
+              ...aL,
+              attachSocket: GV => {
+                const FV = EL(GV, VV.endpoint);
+                var kV;
+                null !== FV && (LX = {
+                  conn: FV,
+                  info: IV
+                }, null === (kV = jX) || void 0 === kV || kV(IV.playerDbId));
+                return FV
               }
-            } : an, Mk = (0, xG.h)(jk.signal), nk = {
-              ...Zk,
-              attachSocket: kk => (Mk(), Zk.attachSocket(kk)),
-              seatTaken: kk => {
-                const hk = hn(kk);
-                nj === jk && hk !== Qk && (Qk = hk, mk.warmBeforeJoin(Gk, PQ.n.Play, hk))
+            } : aL, MV = (0, iF.h)(XV.signal), LV = {
+              ...dV,
+              attachSocket: VV => (MV(), dV.attachSocket(VV)),
+              seatTaken: VV => {
+                const iV = FL(VV);
+                IX === XV && iV !== kV && (kV = iV, GV.warmBeforeJoin(FV, qk.o.Play, iV))
               }
-            }, Lk = await hk(nk, kk, {
-              signal: jk.signal,
-              early: xk
-            }).finally(Mk).catch((kk => {
-              throw function(kk) {
-                if (!(kk instanceof Mm.b)) return kk;
-                if ("roomError" === kk.stage && null !== Yj) return cn(new Mm.b(kk.message, kk.stage, kk.code, Yj), kk);
-                const mk = "closed" === kk.stage && null !== Sj ? Oj.get(Sj.conn) : void 0;
-                return void 0 === mk ? kk : cn(new Mm.b(kk.message, kk.stage, mk.code, null, kk.socketOpened), kk)
-              }(kk)
+            }, AV = await iV(LV, VV, {
+              signal: XV.signal,
+              early: fV
+            }).finally(MV).catch((VV => {
+              throw function(VV) {
+                if (!(VV instanceof XG.c)) return VV;
+                if ("roomError" === VV.stage && null !== UX) return kL(new XG.c(VV.message, VV.stage, VV.code, UX), VV);
+                const GV = "closed" === VV.stage && null !== pX ? JX.get(pX.conn) : void 0;
+                return void 0 === GV ? VV : kL(new XG.c(VV.message, VV.stage, GV.code, null, VV.socketOpened), VV)
+              }(VV)
             }));
-            if (nj !== jk) throw Lk.leave(), new DOMException("the join was left", "AbortError");
-            gn(Lk), (0, Ix.c)().join(), null === (pk = lZ) || void 0 === pk || pk.newGame();
-            const Ik = function(kk, mk) {
-              var Gk, Qk;
+            if (IX !== XV) throw AV.leave(), new DOMException("the join was left", "AbortError");
+            RL(AV), (0, Cf.d)().join(), null === (wV = Ld) || void 0 === wV || wV.newGame();
+            const cV = function(VV, GV) {
+              var FV, kV;
               const {
-                session: hk
-              } = kk, ck = void 0 === hk ? kk.joinOptions.lobbyName : hk.lobbyName;
+                session: iV
+              } = VV, lV = void 0 === iV ? VV.joinOptions.lobbyName : iV.lobbyName;
               return {
-                endpoint: kk.endpoint,
-                game: null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.gameNameWithVariation) && void 0 !== Gk ? Gk : kk.roomName,
-                lobby: String(null !== ck && void 0 !== ck ? ck : null),
-                sessionId: mk,
-                postCookies: null !== (Qk = kk.postCookies) && void 0 !== Qk ? Qk : null
+                endpoint: VV.endpoint,
+                game: null !== (FV = null === iV || void 0 === iV ? void 0 : iV.gameNameWithVariation) && void 0 !== FV ? FV : VV.roomName,
+                lobby: String(null !== lV && void 0 !== lV ? lV : null),
+                sessionId: GV,
+                postCookies: null !== (kV = VV.postCookies) && void 0 !== kV ? kV : null
               }
-            }(kk, Lk.seat.sessionId);
-            Mj.set(Lk, Ik), sc(Ik);
-            const Tk = performance.now(),
-              vk = {
-                conn: Lk.conn,
-                rejoin: ck,
-                game: null !== (qk = null === (Ck = kk.session) || void 0 === Ck ? void 0 : Ck.gameNameWithVariation) && void 0 !== qk ? qk : "",
-                joinedAt: Tk,
-                rejoinedAt: Jk ? Tk : null,
+            }(VV, AV.seat.sessionId);
+            yX.set(AV, cV), Ff(cV);
+            const pV = performance.now(),
+              aV = {
+                conn: AV.conn,
+                rejoin: lV,
+                game: null !== (oV = null === (OV = VV.session) || void 0 === OV ? void 0 : OV.gameNameWithVariation) && void 0 !== oV ? oV : "",
+                joinedAt: pV,
+                rejoinedAt: yV ? pV : null,
                 overflow: null
               };
-            pj = vk,
-              function(kk, mk) {
-                Fn();
-                const Gk = {
-                  endpoint: mk,
-                  roomId: kk.seat.room.roomId,
+            eX = aV,
+              function(VV, GV) {
+                HL();
+                const FV = {
+                  endpoint: GV,
+                  roomId: VV.seat.room.roomId,
                   heldConn: 0,
                   dropCode: 0,
                   pendingHold: null,
-                  resume: new bQ({
-                    reconnect: (kk, mk, Qk) => async function(kk, mk, Gk, Qk) {
+                  resume: new Zk({
+                    reconnect: (VV, GV, kV) => async function(VV, GV, FV, kV) {
                       const {
-                        roomId: hk,
-                        roomToken: ck
-                      } = rn(kk, mk), xk = rd;
-                      if (null === xk || xk.isStopped || OM) throw new Error("no core is running to resume the game on");
+                        roomId: iV,
+                        roomToken: lV
+                      } = xL(VV, GV), fV = nI;
+                      if (null === fV || fV.isStopped || EM) throw new Error("no core is running to resume the game on");
                       const {
-                        resumeRoom: Hk
-                      } = await Jn(AM(), Gk), Jk = {
-                        ...an,
-                        attachSocket: mk => qj !== kk || 0 === kk.heldConn ? (mk.close(), null) : tn(mk, kk.endpoint, !0)
+                        resumeRoom: KV
+                      } = await fL(nM(), FV), yV = {
+                        ...aL,
+                        attachSocket: GV => gX !== VV || 0 === VV.heldConn ? (GV.close(), null) : EL(GV, VV.endpoint, !0)
                       };
-                      return Hk(Jk, kk.endpoint, hk, ck, {
-                        signal: Gk,
-                        onAttached: Qk
+                      return KV(yV, VV.endpoint, iV, lV, {
+                        signal: FV,
+                        onAttached: kV
                       })
-                    }(Gk, kk, mk, Qk),
-                    releaseSeat: kk => {
-                      !async function(kk, mk) {
+                    }(FV, VV, GV, kV),
+                    releaseSeat: VV => {
+                      !async function(VV, GV) {
                         const {
-                          roomId: Gk,
-                          roomToken: Qk
-                        } = rn(kk, mk);
+                          roomId: FV,
+                          roomToken: kV
+                        } = xL(VV, GV);
                         try {
                           const {
-                            leaveHeldSeat: mk
-                          } = await AM();
-                          await mk(kk.endpoint, Gk, Qk)
-                        } catch (hk) {
-                          console.warn(`${Cd} the held seat of a game left while it reconnected couldn't be released`, hk)
+                            leaveHeldSeat: GV
+                          } = await nM();
+                          await GV(VV.endpoint, FV, kV)
+                        } catch (iV) {
+                          console.warn(`${gI} the held seat of a game left while it reconnected couldn't be released`, iV)
                         }
-                      }(Gk, kk)
+                      }(FV, VV)
                     },
-                    isLive: () => qj === Gk && null !== pj && !OM,
-                    pE: kk => {
-                      Ij = kk, yn()
+                    isLive: () => gX === FV && null !== eX && !EM,
+                    KU: VV => {
+                      AX = VV, PL()
                     },
-                    onReconnected: kk => {
-                      ! function(kk) {
-                        const mk = jj;
-                        if (null !== mk && mk !== kk) {
-                          const Gk = Mj.get(mk);
-                          void 0 !== Gk && Mj.set(kk, Gk), oM === mk && (oM = kk),
-                            function(kk, mk) {
-                              BG === kk && (BG = mk)
-                            }(mk, kk), mk.detach()
+                    onReconnected: VV => {
+                      ! function(VV) {
+                        const GV = KX;
+                        if (null !== GV && GV !== VV) {
+                          const FV = yX.get(GV);
+                          void 0 !== FV && yX.set(VV, FV), oM === GV && (oM = VV),
+                            function(VV, GV) {
+                              WF === VV && (WF = GV)
+                            }(GV, VV), GV.detach()
                         }
-                        gn(kk)
-                      }(kk)
+                        RL(VV)
+                      }(VV)
                     },
-                    onGaveUp: (kk, mk) => {
-                      ! function(kk, mk, Gk) {
-                        var Qk, hk;
-                        console.warn(`${Cd} gave up reconnecting (${Gk.reason}, ${Gk.attempts} attempts)`, Gk.lastError), (0, yQ.reportReconnectGaveUp)(Gk, QZ);
-                        const ck = null !== (Qk = null === (hk = pj) || void 0 === hk ? void 0 : hk.rejoin) && void 0 !== Qk ? Qk : null;
-                        fn(kk, "gaveUp"), qn();
-                        const xk = {
-                          code: kk.dropCode,
+                    onGaveUp: (VV, GV) => {
+                      ! function(VV, GV, FV) {
+                        var kV, iV;
+                        console.warn(`${gI} gave up reconnecting (${FV.reason}, ${FV.attempts} attempts)`, FV.lastError), (0, sk.reportReconnectGaveUp)(FV, bI);
+                        const lV = null !== (kV = null === (iV = eX) || void 0 === iV ? void 0 : iV.rejoin) && void 0 !== kV ? kV : null;
+                        nL(VV, "gaveUp"), gL();
+                        const fV = {
+                          code: VV.dropCode,
                           name: null,
-                          reason: wd,
-                          canReconnect: !mk,
+                          reason: aI,
+                          canReconnect: !GV,
                           automaticallyReconnect: !1,
                           requiresRefresh: !1
                         };
-                        Dn(xk, mk ? null : ck, !1, {
-                          reasonKey: Ed,
-                          canPlayAgain: mk
+                        pL(fV, GV ? null : lV, !1, {
+                          reasonKey: BI,
+                          canPlayAgain: GV
                         })
-                      }(Gk, kk, mk)
+                      }(FV, VV, GV)
                     }
                   })
                 };
-                qj = Gk, null !== Cj && Cj.conn === kk.conn && Gk.resume.onInitialInfo(Cj)
-              }(Lk, kk.endpoint), performance.mark(fx.g), null === (Rk = hM) || void 0 === Rk || Rk.joined(), null === (Pk = cM) || void 0 === Pk || Pk.joined(), (0, Xk.O)("wasm_joined", Tk), lM.reach("joined", Tk), mk.warmBeforeJoin(new Uint32Array, PQ.n.Joined), setTimeout((() => {
-                jj === Lk && (0, Xk.q)()
-              }), 0), kn(), console.info(`${Cd} joined ${kk.roomName} as ${Lk.seat.sessionId} at ${Math.round(performance.now())} ms`);
-            const Sk = vj;
-            vj = null, null !== Sk && Pn(vk, Sk.mask, Sk.frames);
-            const uk = Oj.get(Lk.conn);
-            return Oj.clear(), void 0 !== uk && (gn(null), un(Lk.conn, uk.code, uk.reason)), Lk
+                gX = FV, null !== YX && YX.conn === VV.conn && FV.resume.onInitialInfo(YX)
+              }(AV, VV.endpoint), performance.mark(FK.f), null === (tV = GM) || void 0 === tV || tV.joined(), null === (qV = FM) || void 0 === qV || qV.joined(), (0, RV.X)("wasm_joined", pV), eM.reach("joined", pV), GV.warmBeforeJoin(new Uint32Array, qk.o.Joined), setTimeout((() => {
+                KX === AV && (0, RV.x)()
+              }), 0), hM(), console.info(`${gI} joined ${VV.roomName} as ${AV.seat.sessionId} at ${Math.round(performance.now())} ms`);
+            const BV = cX;
+            cX = null, null !== BV && oL(aV, BV.mask, BV.frames);
+            const mV = JX.get(AV.conn);
+            return JX.clear(), void 0 !== mV && (RL(null), cL(AV.conn, mV.code, mV.reason)), AV
           } finally {
-            var Lk;
-            null === hk || void 0 === hk || hk.removeEventListener("abort", nk), nj === jk && Un(jj, null), (null === (Lk = Sj) || void 0 === Lk ? void 0 : Lk.join) === jk && (Sj = null)
+            var AV;
+            null === iV || void 0 === iV || iV.removeEventListener("abort", LV), IX === XV && jL(KX, null), (null === (AV = pX) || void 0 === AV ? void 0 : AV.join) === XV && (pX = null)
           }
-          var ik
-        }(kk.target, {
-          signal: Jk,
-          rejoin: ck(kk.target),
-          early: Zk,
-          pageReady: Hk
+          var TV
+        }(VV.target, {
+          signal: yV,
+          rejoin: lV(VV.target),
+          early: dV,
+          pageReady: KV
         });
-        return nk = !0, {
+        return LV = !0, {
           kind: "joined",
-          game: Mk
+          game: MV
         }
-      } catch (uk) {
-        if (uk instanceof DOMException && "AbortError" === uk.name || dk()) return {
-          kind: "Nm"
+      } catch (mV) {
+        if (mV instanceof DOMException && "AbortError" === mV.name || IV()) return {
+          kind: "uG"
         };
-        if (OM) return {
+        if (EM) return {
           kind: "stopped"
         };
-        if (Ej && (Ej = !1, await xk().catch((kk => {
-            console.warn(`${Cd} the cached traffic code could not be dropped`, kk)
-          }))), !BM && null === await JZ) return {
+        if (CX && (CX = !1, await fV().catch((VV => {
+            console.warn(`${gI} the cached traffic code could not be dropped`, VV)
+          }))), !WM && null === await Fd) return {
           kind: "stopped"
         };
-        if (uk instanceof Cm.b) return hk(uk, performance.now() - ek), {
+        if (mV instanceof oG.d) return iV(mV, performance.now() - jV), {
           kind: "failed",
-          error: uk,
+          error: mV,
           reloading: !1
         };
-        const kk = uk instanceof Mm.b && uk.code === Qk.c.outdatedVersion.code,
-          mk = () => null === jj,
-          Gk = await uX({
-            site: yQ.JOIN_SITE,
-            error: uk,
-            outdated: kk
+        const VV = mV instanceof XG.c && mV.code === kV.e.outdatedVersion.code,
+          GV = () => null === KX,
+          FV = await aR({
+            site: sk.JOIN_SITE,
+            error: mV,
+            outdated: VV
           }, (() => {
-            hk(uk, performance.now() - ek)
+            iV(mV, performance.now() - jV)
           }), {
-            stillWanted: mk
+            stillWanted: GV
           });
         return {
           kind: "failed",
-          error: uk,
-          reloading: Gk
+          error: mV,
+          reloading: FV
         }
       } finally {
-        var Sk;
-        nk || Mk.end(), Px.c.releaseHold(jk);
-        const kk = null === (Sk = Zk) || void 0 === Sk ? void 0 : Sk.release();
-        kk && (0, yQ.reportUnusedSeat)(kk, QZ)
+        var BV;
+        LV || MV.end(), Bf.b.releaseHold(XV);
+        const VV = null === (BV = dV) || void 0 === BV ? void 0 : BV.release();
+        VV && (0, sk.reportUnusedSeat)(VV, bI)
       }
     }
 
-    function hn(kk) {
-      return kk ? function(kk, mk) {
-        const Gk = kk.room.metadata;
-        if ("object" !== typeof Gk || null === Gk || !("lightingOverride" in Gk)) return;
-        const Qk = Gk.lightingOverride;
-        return "boolean" === typeof Qk ? Qk : null === Qk ? mk : void 0
-      }(kk, Rm.b.get("clientEscMenuOptions").enableLighting) : void 0
+    function FL(VV) {
+      return VV ? function(VV, GV) {
+        const FV = VV.room.metadata;
+        if ("object" !== typeof FV || null === FV || !("lightingOverride" in FV)) return;
+        const kV = FV.lightingOverride;
+        return "boolean" === typeof kV ? kV : null === kV ? GV : void 0
+      }(VV, tG.e.get("clientEscMenuOptions").enableLighting) : void 0
     }
 
-    function cn(kk, mk) {
-      return kk.stack = mk.stack, kk
+    function kL(VV, GV) {
+      return VV.stack = GV.stack, VV
     }
 
-    function xn(kk) {
-      return kk.session ? UZ.forJoin(kk.session.gameNameWithVariation) : Promise.resolve()
+    function iL(VV) {
+      return VV.session ? Xd.forJoin(VV.session.gameNameWithVariation) : Promise.resolve()
     }
 
-    function Hn(kk, mk) {
-      UZ.ahead(kk, mk)
+    function lL(VV, GV) {
+      Xd.ahead(VV, GV)
     }
 
-    function Jn(kk, mk) {
-      return (0, jG.y)(mk), new Promise(((Gk, Qk) => {
-        const hk = () => {
-          Qk((0, jG.i)(mk))
+    function fL(VV, GV) {
+      return (0, IF.t)(GV), new Promise(((FV, kV) => {
+        const iV = () => {
+          kV((0, IF.g)(GV))
         };
-        mk.addEventListener("abort", hk, {
+        GV.addEventListener("abort", iV, {
           once: !0
-        }), kk.then((kk => {
-          mk.removeEventListener("abort", hk), Gk(kk)
-        }), (kk => {
-          mk.removeEventListener("abort", hk), Qk(kk)
+        }), VV.then((VV => {
+          GV.removeEventListener("abort", iV), FV(VV)
+        }), (VV => {
+          GV.removeEventListener("abort", iV), kV(VV)
         }))
       }))
     }
 
-    function dn() {
-      Zn(null, arguments.length > 0 && void 0 !== arguments[0] && arguments[0])
+    function KL() {
+      yL(null, arguments.length > 0 && void 0 !== arguments[0] && arguments[0])
     }
 
-    function Zn(kk) {
-      var mk, Gk, Qk;
-      let hk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      var ck;
-      (null !== jj && Xn(), Ke(null === kk ? "left" : "replaced"), null === kk && lM.done(), null === (mk = cM) || void 0 === mk || mk.left(), function() {
-        const kk = qj;
-        null !== kk && fn(kk, "left")
-      }(), null === MZ || MZ.left) || (MZ.left = !0, null === (ck = (0, mm.i)()) || void 0 === ck || ck.socketLeft(), (0, nk.q)({
+    function yL(VV) {
+      var GV, FV, kV;
+      let iV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      var lV;
+      (null !== KX && LL(), Uj(null === VV ? "left" : "replaced"), null === VV && eM.done(), null === (GV = FM) || void 0 === GV || GV.left(), function() {
+        const VV = gX;
+        null !== VV && nL(VV, "left")
+      }(), null === Kd || Kd.left) || (Kd.left = !0, null === (lV = (0, VG.g)()) || void 0 === lV || lV.socketLeft(), (0, LV.o)({
         websocketUrl: null
       }));
-      nj && (0, jG.n)(nj, new DOMException("the join was left", "AbortError")), qn(null !== kk), null === (Gk = wZ) || void 0 === Gk || Gk.leave();
-      const xk = jj;
-      null !== kk && Px.c.setGame(kk.game), Un(null, null !== (Qk = null === kk || void 0 === kk ? void 0 : kk.controller) && void 0 !== Qk ? Qk : null), (0, Ix.c)().leave(hk), null === xk || void 0 === xk || xk.leave(), null === kk && (nn = !0, en()), pn(0), (0, hG.h)()
+      IX && (0, IF.l)(IX, new DOMException("the join was left", "AbortError")), gL(null !== VV), null === (FV = md) || void 0 === FV || FV.leave();
+      const fV = KX;
+      null !== VV && Bf.b.setGame(VV.game), jL(null, null !== (kV = null === VV || void 0 === VV ? void 0 : VV.controller) && void 0 !== kV ? kV : null), (0, Cf.d)().leave(iV), null === fV || void 0 === fV || fV.leave(), null === VV && (XL = !0, ML()), eL(0), (0, FF.f)()
     }
 
-    function jn() {
-      return null !== rd && 0 !== (rd.headerWord(HQ.R.LoadSteps) & HQ.ab.PlayerBound) && mX() && !TM.isShown()
+    function IL() {
+      return null !== nI && 0 !== (nI.headerWord(lk.S.LoadSteps) & lk.ab.PlayerBound) && zj() && !cM.isShown()
     }
 
-    function Mn() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      const mk = performance.now();
-      return (0, SQ.n)(kk, mk - uj, mk - Dj)
+    function dL() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      const GV = performance.now();
+      return (0, Bk.l)(VV, GV - aX, GV - BX)
     }
-    let nn = !1;
+    let XL = !1;
 
-    function en() {
-      const kk = rd;
-      !nn || kj || DM || (nn = !1, OM || null === kk || kk.isStopped || kk.releaseLeftGame())
+    function ML() {
+      const VV = nI;
+      !XL || zd || mM || (XL = !1, EM || null === VV || VV.isStopped || VV.releaseLeftGame())
     }
 
-    function Xn() {
-      if (null !== mM) try {
-        mM.joinedGameChanging()
-      } catch (kk) {
-        ie(kk)
+    function LL() {
+      if (null !== hX) try {
+        hX.joinedGameChanging()
+      } catch (VV) {
+        Oj(VV)
       }
     }
 
-    function Un(kk, mk) {
-      null !== mk && mk !== nj && (iM = document.hidden), null === kk ? IM.end() : null === jj && IM.join(jn), kk !== jj && Xn(), jj = kk, nj = mk, RM.joined(kk), null === jj && null === nj || (nn = !1), null === jj && null === nj && Px.c.setGame(void 0)
+    function jL(VV, GV) {
+      null !== GV && GV !== IX && (AM = document.hidden), null === VV ? TM.end() : null === KX && TM.join(IL), VV !== KX && LL(), KX = VV, IX = GV, OM.joined(VV), null === KX && null === IX || (XL = !1), null === KX && null === IX && Bf.b.setGame(void 0)
     }
 
-    function gn(kk) {
-      Un(kk, nj)
+    function RL(VV) {
+      jL(VV, IX)
     }
 
-    function pn(kk) {
-      const mk = rd;
-      return null !== Nd && !OM && null !== mk && !mk.isStopped && (!!Nd(Mm.e, 0, (0, Mm.p)(kk)) && (hj = !0, 0 === kk || kj || we(mk, !1, "all"), !0))
+    function eL(VV) {
+      const GV = nI;
+      return null !== uI && !EM && null !== GV && !GV.isStopped && (!!uI(XG.f, 0, (0, XG.v)(VV)) && (VX = !0, 0 === VV || zd || Bj(GV, !1, "all"), !0))
     }
 
-    function qn() {
-      var kk, mk;
-      arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (0, mh.i)();
-      const Gk = null !== (kk = null === (mk = pj) || void 0 === mk ? void 0 : mk.overflow) && void 0 !== kk ? kk : null;
-      pj = null, null !== Gk && (0, yQ.reportEventOverflow)(Gk, QZ)
+    function gL() {
+      var VV, GV;
+      arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (0, Vi.h)();
+      const FV = null !== (VV = null === (GV = eX) || void 0 === GV ? void 0 : GV.overflow) && void 0 !== VV ? VV : null;
+      eX = null, null !== FV && (0, sk.reportEventOverflow)(FV, bI)
     }
 
-    function Cn() {
-      null !== jj || null !== nj ? dn(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) : Bn()
+    function YL() {
+      null !== KX || null !== IX ? KL(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) : uL()
     }
 
-    function Rn(kk, mk) {
-      console.warn(`${Cd} the event buffer refused records in ${mk} frames (categories ${kk})`), OM || (null !== pj ? Pn(pj, kk, mk) : null !== nj && function(kk, mk, Gk) {
-        var Qk;
-        const hk = function(kk, mk) {
-          return null === kk ? "drop" : kk.activated ? "keep" : 0 !== (mk & HQ.G.NetSession) ? "fail" : "drop"
-        }((null === (Qk = Sj) || void 0 === Qk ? void 0 : Qk.join) === kk ? Sj : null, mk);
-        "keep" === hk ? vj = {
-          mask: mk,
-          frames: Gk
-        } : "fail" === hk && (0, jG.n)(kk, new Error("the join's net session was lost to an event overflow"))
-      }(nj, kk, mk))
+    function wL(VV, GV) {
+      console.warn(`${gI} the event buffer refused records in ${GV} frames (categories ${VV})`), EM || (null !== eX ? oL(eX, VV, GV) : null !== IX && function(VV, GV, FV) {
+        var kV;
+        const iV = function(VV, GV) {
+          return null === VV ? "drop" : VV.activated ? "keep" : 0 !== (GV & lk.I.NetSession) ? "fail" : "drop"
+        }((null === (kV = pX) || void 0 === kV ? void 0 : kV.join) === VV ? pX : null, GV);
+        "keep" === iV ? cX = {
+          mask: GV,
+          frames: FV
+        } : "fail" === iV && (0, IF.l)(VV, new Error("the join's net session was lost to an event overflow"))
+      }(IX, VV, GV))
     }
 
-    function Pn(kk, mk, Gk) {
-      const Qk = kk.overflow ??= {
+    function oL(VV, GV, FV) {
+      const kV = VV.overflow ??= {
         frames: 0,
         acks: 0,
         mask: 0,
         outcome: null
       };
-      Qk.frames += Gk, Qk.acks++, Qk.mask |= mk;
-      const hk = function(kk, mk, Gk) {
-        if (0 === (kk & HQ.G.NetSession)) return "none";
-        const Qk = null !== mk.rejoinedAt && Gk - mk.rejoinedAt < Wc;
-        return null === mk.rejoin || Qk ? "fail" : "rejoin"
-      }(mk, kk, performance.now());
-      "none" !== hk && queueMicrotask((() => {
-        if (pj !== kk) return;
-        const mk = "rejoin" === hk && Mn();
-        Qk.outcome = mk ? "rejoined" : "failed", Dn(function(kk, mk) {
+      kV.frames += FV, kV.acks++, kV.mask |= GV;
+      const iV = function(VV, GV, FV) {
+        if (0 === (VV & lk.I.NetSession)) return "none";
+        const kV = null !== GV.rejoinedAt && FV - GV.rejoinedAt < sl;
+        return null === GV.rejoin || kV ? "fail" : "rejoin"
+      }(GV, VV, performance.now());
+      "none" !== iV && queueMicrotask((() => {
+        if (eX !== VV) return;
+        const GV = "rejoin" === iV && dL();
+        kV.outcome = GV ? "rejoined" : "failed", pL(function(VV, GV) {
           return {
             code: 0,
             name: "eventOverflow",
             reason: "Your game fell behind the server.",
-            canReconnect: kk,
-            automaticallyReconnect: mk,
+            canReconnect: VV,
+            automaticallyReconnect: GV,
             requiresRefresh: !1
           }
-        }(null !== kk.rejoin, mk), kk.rejoin, mk), dn(), mk && (Tj = performance.now())
+        }(null !== VV.rejoin, GV), VV.rejoin, GV), KL(), GV && (TX = performance.now())
       }))
     }
 
-    function Ln() {
-      uM && function(kk, mk) {
+    function OL() {
+      BM && function(VV, GV) {
         let {
-          mesh: Gk,
-          worldgen: Qk,
-          modelPool: hk
-        } = kk;
-        "landingPage" === mk ? (null === Gk || void 0 === Gk || Gk.stopWorkers(), null === Qk || void 0 === Qk || Qk.stopWorker(), null === hk || void 0 === hk || hk.stopWorkers()) : ((0, Rm.h)(mk) || "inGame" === mk) && (null === Gk || void 0 === Gk || Gk.restartWorkers(), null === hk || void 0 === hk || hk.startWorkers())
+          mesh: FV,
+          worldgen: kV,
+          modelPool: iV
+        } = VV;
+        "landingPage" === GV ? (null === FV || void 0 === FV || FV.stopWorkers(), null === kV || void 0 === kV || kV.stopWorker(), null === iV || void 0 === iV || iV.stopWorkers()) : ((0, tG.h)(GV) || "inGame" === GV) && (null === FV || void 0 === FV || FV.restartWorkers(), null === iV || void 0 === iV || iV.startWorkers())
       }({
-        mesh: lZ,
-        worldgen: eZ,
-        modelPool: IZ
-      }, Rm.b.get("gameState"))
+        mesh: Ld,
+        worldgen: Id,
+        modelPool: td
+      }, tG.e.get("gameState"))
     }
 
-    function In(kk) {
-      DM = kk, aM && Tn(aM, kk), en()
+    function tL(VV) {
+      mM = VV, DM && qL(DM, VV), ML()
     }
 
-    function Tn(kk, mk) {
-      kk.style.visibility = mk ? "visible" : "hidden"
+    function qL(VV, GV) {
+      VV.style.visibility = GV ? "visible" : "hidden"
     }
 
-    function vn(kk) {
-      var mk;
-      const Gk = kk.roomName,
-        Qk = null !== (mk = kk.joinOptions.lobbyName) && void 0 !== mk ? mk : null;
+    function AL(VV) {
+      var GV;
+      const FV = VV.roomName,
+        kV = null !== (GV = VV.joinOptions.lobbyName) && void 0 !== GV ? GV : null;
       return () => {
-        Gn(Gk, Qk)
+        VL(FV, kV)
       }
     }
 
-    function Sn() {
-      return Gk.e(156).then((() => Gk(55342))).then((kk => {
+    function TL() {
+      return FV.e(158).then((() => FV(55208))).then((VV => {
         let {
-          invalidateGuestTrafficCode: mk
-        } = kk;
-        return mk()
-      })).catch((kk => {
-        console.warn(`${Cd} the cached traffic code could not be dropped`, kk)
+          invalidateGuestTrafficCode: GV
+        } = VV;
+        return GV()
+      })).catch((VV => {
+        console.warn(`${gI} the cached traffic code could not be dropped`, VV)
       }))
     }
 
-    function un(kk, mk, Gk) {
-      var hk, ck, xk;
-      let Hk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (OM) return;
-      if ((null === (hk = pj) || void 0 === hk ? void 0 : hk.conn) !== kk) return void(null !== nj && Oj.set(kk, {
-        code: mk,
-        reason: Gk
+    function cL(VV, GV, FV) {
+      var iV, lV, fV;
+      let KV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (EM) return;
+      if ((null === (iV = eX) || void 0 === iV ? void 0 : iV.conn) !== VV) return void(null !== IX && JX.set(VV, {
+        code: GV,
+        reason: FV
       }));
-      Ke("lost");
-      const Jk = (null === (ck = oM) || void 0 === ck ? void 0 : ck.conn) !== kk,
+      Uj("lost");
+      const yV = (null === (lV = oM) || void 0 === lV ? void 0 : lV.conn) !== VV,
         {
-          rejoin: dk,
-          game: Zk,
-          joinedAt: jk
-        } = pj;
-      qn(), Fn();
-      const Mk = (0, Zm.h)(mk, (0, Ac.g)(kk));
-      if (console.info(`${Cd} the game's connection closed with code ${mk} (${null!==(xk=Mk.name)&&void 0!==xk?xk:"unrecognised"})`), mk === Qk.c.gameOrPluginKick.code || Hk || (0, yQ.reportDisconnect)(Mk, QZ, {
-          closeReason: Gk,
-          sinceJoinedMs: performance.now() - jk,
-          game: Zk
-        }), Mk.requiresRefresh) {
-        const kk = "outdatedVersion" === Mk.name,
-          Gk = new Error(`the game's connection closed with code ${mk}`),
-          Qk = () => null === pj && null === nj;
-        return void uX({
-          site: yQ.JOIN_SITE,
-          error: Gk,
-          outdated: kk
+          rejoin: IV,
+          game: dV,
+          joinedAt: XV
+        } = eX;
+      gL(), HL();
+      const MV = (0, IG.f)(GV, (0, bl.d)(VV));
+      if (console.info(`${gI} the game's connection closed with code ${GV} (${null!==(fV=MV.name)&&void 0!==fV?fV:"unrecognised"})`), GV === kV.e.gameOrPluginKick.code || KV || (0, sk.reportDisconnect)(MV, bI, {
+          closeReason: FV,
+          sinceJoinedMs: performance.now() - XV,
+          game: dV
+        }), MV.requiresRefresh) {
+        const VV = "outdatedVersion" === MV.name,
+          FV = new Error(`the game's connection closed with code ${GV}`),
+          kV = () => null === eX && null === IX;
+        return void aR({
+          site: sk.JOIN_SITE,
+          error: FV,
+          outdated: VV
         }, (() => {
-          Qk() && Dn(Mk, null, !1)
+          kV() && pL(MV, null, !1)
         }), {
-          stillWanted: Qk
+          stillWanted: kV
         })
       }
-      const nk = Mk.canReconnect ? dk : null,
-        ek = null !== nk && (Mk.automaticallyReconnect || Jk && iM && "inactivity" === Mk.name) && Mn(mk);
-      Dn(Mk, nk, ek)
+      const LV = MV.canReconnect ? IV : null,
+        jV = null !== LV && (MV.automaticallyReconnect || yV && AM && "inactivity" === MV.name) && dL(GV);
+      pL(MV, LV, jV)
     }
 
-    function Dn(kk, mk, Gk) {
-      var hk;
-      let ck = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+    function pL(VV, GV, FV) {
+      var iV;
+      let lV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
         reasonKey: null,
         canPlayAgain: !1
       };
-      if (YM) return;
-      Px.c.unwantedLeave(Gk && null !== mk && 0 === wj.size), null === (hk = aj) || void 0 === hk || hk.abort();
-      const xk = new AbortController;
-      aj = xk;
-      const Hk = null === mk ? null : () => {
-        xk.signal.aborted || (xk.abort(), mk())
+      if (JM) return;
+      Bf.b.unwantedLeave(FV && null !== GV && 0 === DX.size), null === (iV = mX) || void 0 === iV || iV.abort();
+      const fV = new AbortController;
+      mX = fV;
+      const KV = null === GV ? null : () => {
+        fV.signal.aborted || (fV.abort(), GV())
       };
-      if (Gk && null !== Hk) {
-        const mk = kk.code === Qk.c.roomOutOfMemory.code;
-        uj = performance.now(), mk && (Dj = uj);
-        const Gk = new VG.e(SQ.d, (() => {
-          uj = performance.now(), mk && (Dj = uj), Hk()
+      if (FV && null !== KV) {
+        const GV = VV.code === kV.e.roomOutOfMemory.code;
+        aX = performance.now(), GV && (BX = aX);
+        const FV = new PF.c(Bk.d, (() => {
+          aX = performance.now(), GV && (BX = aX), KV()
         }));
-        xk.signal.addEventListener("abort", (() => {
-          Gk.stop()
+        fV.signal.addEventListener("abort", (() => {
+          FV.stop()
         }))
       }
-      const Jk = {
-        code: kk.code,
-        name: kk.name,
-        reason: kk.reason,
-        reasonKey: ck.reasonKey,
-        reconnect: Hk,
-        reconnecting: Gk,
-        requiresRefresh: kk.requiresRefresh,
-        canPlayAgain: ck.canPlayAgain
+      const yV = {
+        code: VV.code,
+        name: VV.name,
+        reason: VV.reason,
+        reasonKey: lV.reasonKey,
+        reconnect: KV,
+        reconnecting: FV,
+        requiresRefresh: VV.requiresRefresh,
+        canPlayAgain: lV.canPlayAgain
       };
-      if (wj.size > 0)
-        for (const Qk of [...wj]) try {
-          Qk(Jk)
-        } catch (dk) {
-          console.error(`${Cd} an unwanted-leave listener threw`, dk)
-        } else bm((0, Em.g)(kk, null !== Hk, Gk), xk.signal).then((mk => {
-          mk && (null !== Hk ? Hk() : kk.requiresRefresh && (0, om.f)())
+      if (DX.size > 0)
+        for (const kV of [...DX]) try {
+          kV(yV)
+        } catch (IV) {
+          console.error(`${gI} an unwanted-leave listener threw`, IV)
+        } else rG((0, UG.e)(VV, null !== KV, FV), fV.signal).then((GV => {
+          GV && (null !== KV ? KV() : VV.requiresRefresh && (0, OG.l)())
         }))
     }
-    const an = {
-      attachSocket: kk => tn(kk),
-      onConnection: kk => (Kj.add(kk), () => {
-        Kj.delete(kk)
+    const aL = {
+      attachSocket: VV => EL(VV),
+      onConnection: VV => (EX.add(VV), () => {
+        EX.delete(VV)
       }),
-      sendRaw: (kk, mk) => {
-        const Gk = MZ;
-        return null !== Gk && Gk.conn === kk && hX(Gk, mk)
+      sendRaw: (VV, GV) => {
+        const FV = Kd;
+        return null !== FV && FV.conn === VV && Qj(FV, GV)
       },
-      leaveRoom: pn,
-      closeSocket: kk => {
-        var mk;
-        (null === (mk = MZ) || void 0 === mk ? void 0 : mk.conn) === kk && Bn()
+      leaveRoom: eL,
+      closeSocket: VV => {
+        var GV;
+        (null === (GV = Kd) || void 0 === GV ? void 0 : GV.conn) === VV && uL()
       },
-      flushNet: Nn
+      flushNet: rL
     };
 
-    function wn(kk) {
-      var mk;
+    function BL(VV) {
+      var GV;
       let {
-        aux: Gk,
-        payload: Qk
-      } = kk;
-      null === (mk = rd) || void 0 === mk || mk.queueOptions(Gk, Qk)
+        aux: FV,
+        payload: kV
+      } = VV;
+      null === (GV = nI) || void 0 === GV || GV.queueOptions(FV, kV)
     }
 
-    function En(kk, mk) {
-      wn(function(kk, mk) {
-        return yx = kk ? {
-          preventMovement: mk
-        } : null, kk ? Fx(mk) : {
-          aux: xQ.wc.AdEnd,
-          payload: Ax
+    function mL(VV, GV) {
+      BL(function(VV, GV) {
+        return VK = VV ? {
+          preventMovement: GV
+        } : null, VV ? GK(GV) : {
+          aux: ik.mc.AdEnd,
+          payload: Qf
         }
-      }(kk, mk))
+      }(VV, GV))
     }
 
-    function Yn(kk) {
-      var mk;
-      Jj = kk, null === (mk = rd) || void 0 === mk || mk.setUiPrefs(kk)
+    function DL(VV) {
+      var GV;
+      iX = VV, null === (GV = nI) || void 0 === GV || GV.setUiPrefs(VV)
     }
 
-    function On(kk, mk) {
-      GZ.setMaster(kk, mk)
+    function CL(VV, GV) {
+      zI.setMaster(VV, GV)
     }
 
-    function Kn(kk) {
-      var mk;
-      dj = kk, null === (mk = rd) || void 0 === mk || mk.setEnvPrefs(kk)
+    function UL(VV) {
+      var GV;
+      lX = VV, null === (GV = nI) || void 0 === GV || GV.setEnvPrefs(VV)
     }
 
-    function bn(kk) {
-      var mk;
-      Zj = kk, null === (mk = rd) || void 0 === mk || mk.setLookPrefs(kk)
+    function JL(VV) {
+      var GV;
+      fX = VV, null === (GV = nI) || void 0 === GV || GV.setLookPrefs(VV)
     }
 
-    function tn(kk) {
-      var mk;
-      let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new URL(kk.url).origin,
-        Qk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      if (kk.readyState === WebSocket.CLOSING || kk.readyState === WebSocket.CLOSED) return console.warn(`${Cd} a closing or closed socket can't be attached`), null;
-      const hk = rd;
-      if (!hk || hk.isStopped) return console.warn(`${Cd} no core is running to attach a socket to`), kk.close(), null;
-      if (null === (0, mm.i)()) return console.warn(`${Cd} the game has not started to attach a socket to`), kk.close(), null;
-      if (BZ > xQ.P) return console.warn(`${Cd} this core has attached all the sockets it can; reload to play on`), kk.close(), null;
-      if (hj && !kj && (we(hk, !1, "all"), hk.isStopped || OM)) return kk.close(), null;
-      Bn();
-      const ck = BZ++;
-      if (!Ge(hk, "open", ck, Qk ? xQ.uc.Resume : 0)) return kk.close(), null;
-      Qk || sk.c.reset(), Sj = null === nj ? null : {
-        join: nj,
-        conn: ck,
+    function EL(VV) {
+      var GV;
+      let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new URL(VV.url).origin,
+        kV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      if (VV.readyState === WebSocket.CLOSING || VV.readyState === WebSocket.CLOSED) return console.warn(`${gI} a closing or closed socket can't be attached`), null;
+      const iV = nI;
+      if (!iV || iV.isStopped) return console.warn(`${gI} no core is running to attach a socket to`), VV.close(), null;
+      if (null === (0, VG.g)()) return console.warn(`${gI} the game has not started to attach a socket to`), VV.close(), null;
+      if (rd > ik.K) return console.warn(`${gI} this core has attached all the sockets it can; reload to play on`), VV.close(), null;
+      if (VX && !zd && (Bj(iV, !1, "all"), iV.isStopped || EM)) return VV.close(), null;
+      uL();
+      const lV = rd++;
+      if (!bL(iV, "open", lV, kV ? ik.kc.Resume : 0)) return VV.close(), null;
+      kV || hV.b.reset(), pX = null === IX ? null : {
+        join: IX,
+        conn: lV,
         activated: !1
-      }, kk.binaryType = "arraybuffer";
-      const xk = new tQ((() => {
-          ! function(kk, mk) {
-            if (MZ !== mk || kk.isStopped || null === zn(mk, ud)) return;
-            mk.detach(), MZ = null, Vn(kk, mk, ud, "", !0), mk.ws.close()
-          }(hk, Hk)
+      }, VV.binaryType = "arraybuffer";
+      const fV = new Wk((() => {
+          ! function(VV, GV) {
+            if (Kd !== GV || VV.isStopped || null === vL(GV, cI)) return;
+            GV.detach(), Kd = null, WL(VV, GV, cI, "", !0), GV.ws.close()
+          }(iV, KV)
         })),
-        Hk = {
-          ws: kk,
-          conn: ck,
+        KV = {
+          ws: VV,
+          conn: lV,
           pending: [],
           pendingBytes: 0,
           left: !1,
-          resume: Qk,
+          resume: kV,
           token: null,
           detach: () => {
-            xk.dispose(), kk.removeEventListener("message", Jk), kk.removeEventListener("open", dk), kk.removeEventListener("close", Zk)
+            fV.dispose(), VV.removeEventListener("message", yV), VV.removeEventListener("open", IV), VV.removeEventListener("close", dV)
           }
         },
-        Jk = kk => {
-          if (kk.data instanceof ArrayBuffer) {
-            var mk;
-            const Gk = new Uint8Array(kk.data);
-            xk.heard(), Hk.token = null !== (mk = (0, BQ.b)(Gk)) && void 0 !== mk ? mk : Hk.token,
-              function(kk, mk, Gk) {
-                RX(kk, (() => {
-                  kk.rings.net.writeFrame(mk, Gk) || kk.crash(PQ.t, `a socket frame of ${Gk.byteLength} bytes did not fit the net-in ring`)
+        yV = VV => {
+          if (VV.data instanceof ArrayBuffer) {
+            var GV;
+            const FV = new Uint8Array(VV.data);
+            fV.heard(), KV.token = null !== (GV = (0, vk.c)(FV)) && void 0 !== GV ? GV : KV.token,
+              function(VV, GV, FV) {
+                wR(VV, (() => {
+                  VV.rings.net.writeFrame(GV, FV) || VV.crash(qk.v, `a socket frame of ${FV.byteLength} bytes did not fit the net-in ring`)
                 }));
-                const Qk = kk.rings.net.cursor >= Sd;
-                !TX() && (Qk || kk.netWrittenSinceFrame >= vd) && we(kk, !1, document.hidden ? "all" : "budget", !0, "socket");
-                SX(kk)
-              }(hk, ck, Gk)
+                const kV = VV.rings.net.cursor >= TI;
+                !TR() && (kV || VV.netWrittenSinceFrame >= AI) && Bj(VV, !1, document.hidden ? "all" : "budget", !0, "socket");
+                pR(VV)
+              }(iV, lV, FV)
           }
         },
-        dk = () => {
-          Qk || (0, Xk.O)("wasm_socket_open", performance.now());
-          for (const mk of Hk.pending.splice(0)) kk.send(mk);
-          Hk.pendingBytes = 0
+        IV = () => {
+          kV || (0, RV.X)("wasm_socket_open", performance.now());
+          for (const GV of KV.pending.splice(0)) VV.send(GV);
+          KV.pendingBytes = 0
         },
-        Zk = kk => {
-          if (MZ === Hk && hk.rings.net.cursor > 0 && we(hk, !1, "all"), MZ === Hk) {
-            if (Hk.detach(), MZ = null, Vn(hk, Hk, kk.code, kk.reason) || Wn(hk, Hk)) return;
-            Ge(hk, "close", ck), An(ck, Hk.left), un(ck, kk.code, kk.reason)
+        dV = VV => {
+          if (Kd === KV && iV.rings.net.cursor > 0 && Bj(iV, !1, "all"), Kd === KV) {
+            if (KV.detach(), Kd = null, WL(iV, KV, VV.code, VV.reason) || ZL(iV, KV)) return;
+            bL(iV, "close", lV), SL(lV, KV.left), cL(lV, VV.code, VV.reason)
           }
         };
-      return kk.addEventListener("message", Jk), kk.addEventListener("open", dk), kk.addEventListener("close", Zk), MZ = Hk, null === (mk = (0, mm.i)()) || void 0 === mk || mk.socketAttached(ck), (0, nk.q)({
-        websocketUrl: Gk
-      }), ck
+      return VV.addEventListener("message", yV), VV.addEventListener("open", IV), VV.addEventListener("close", dV), Kd = KV, null === (GV = (0, VG.g)()) || void 0 === GV || GV.socketAttached(lV), (0, LV.o)({
+        websocketUrl: FV
+      }), lV
     }
 
-    function Bn() {
-      const kk = MZ;
-      if (!kk) return;
-      const mk = rd,
-        Gk = kk.resume;
-      Gk && (Nn(), MZ !== kk) || (MZ = null, kk.detach(), kk.ws.close(), null !== mk && (Wn(mk, kk) || Gk && Vn(mk, kk, Dd)) || (null !== mk && Ge(mk, "close", kk.conn), An(kk.conn, kk.left)))
+    function uL() {
+      const VV = Kd;
+      if (!VV) return;
+      const GV = nI,
+        FV = VV.resume;
+      FV && (rL(), Kd !== VV) || (Kd = null, VV.detach(), VV.ws.close(), null !== GV && (ZL(GV, VV) || FV && WL(GV, VV, pI)) || (null !== GV && bL(GV, "close", VV.conn), SL(VV.conn, VV.left)))
     }
 
-    function Nn() {
-      const kk = rd;
-      null !== kk && !kk.isStopped && !OM && !kj && kk.rings.net.cursor > 0 && we(kk, !1, "all")
+    function rL() {
+      const VV = nI;
+      null !== VV && !VV.isStopped && !EM && !zd && VV.rings.net.cursor > 0 && Bj(VV, !1, "all")
     }
 
-    function Wn(kk, mk) {
-      var Gk;
-      if (!mk.resume) return !1;
-      const Qk = qj;
-      return null !== Qk && null !== mk.token && "" !== mk.token && (Qk.pendingHold = {
-        conn: mk.conn,
-        token: `${Qk.roomId}:${mk.token}`
-      }), Ge(kk, "close", mk.conn), null === (Gk = (0, mm.i)()) || void 0 === Gk || Gk.socketDetached(mk.conn), !0
+    function ZL(VV, GV) {
+      var FV;
+      if (!GV.resume) return !1;
+      const kV = gX;
+      return null !== kV && null !== GV.token && "" !== GV.token && (kV.pendingHold = {
+        conn: GV.conn,
+        token: `${kV.roomId}:${GV.token}`
+      }), bL(VV, "close", GV.conn), null === (FV = (0, VG.g)()) || void 0 === FV || FV.socketDetached(GV.conn), !0
     }
 
-    function Vn(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "",
-        hk = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      const ck = zn(mk, Gk);
-      if (null === ck) return !1;
+    function WL(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "",
+        iV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      const lV = vL(GV, FV);
+      if (null === lV) return !1;
       const {
-        held: xk,
-        token: Hk,
-        game: Jk,
-        joinedAt: dk
-      } = ck;
-      if (!Ge(kk, "close", mk.conn, xQ.T.Held)) return !0;
-      console.warn(`${Cd} the game's connection ${hk?"went silent":`dropped with code ${Gk}`}, holding it`);
-      const Zk = {
-        closeReason: Qk,
-        sinceJoinedMs: performance.now() - dk,
-        game: Jk
+        held: fV,
+        token: KV,
+        game: yV,
+        joinedAt: IV
+      } = lV;
+      if (!bL(VV, "close", GV.conn, ik.O.Held)) return !0;
+      console.warn(`${gI} the game's connection ${iV?"went silent":`dropped with code ${FV}`}, holding it`);
+      const dV = {
+        closeReason: kV,
+        sinceJoinedMs: performance.now() - IV,
+        game: yV
       };
-      return (0, yQ.reportDisconnect)((0, Zm.h)(Gk), QZ, Zk, hk ? "silent" : void 0), xk.heldConn = mk.conn, xk.dropCode = Gk, xk.pendingHold = {
-        conn: mk.conn,
-        token: `${xk.roomId}:${Hk}`
-      }, kj || we(kk, !1, "all"), !0
+      return (0, sk.reportDisconnect)((0, IG.f)(FV), bI, dV, iV ? "silent" : void 0), fV.heldConn = GV.conn, fV.dropCode = FV, fV.pendingHold = {
+        conn: GV.conn,
+        token: `${fV.roomId}:${KV}`
+      }, zd || Bj(VV, !1, "all"), !0
     }
 
-    function zn(kk, mk) {
-      const Gk = qj,
-        hk = pj,
-        ck = kk.token;
-      return null === Gk || null === hk || OM || kk.left || hk.conn !== kk.conn || null === ck || "" === ck ? null : (0, Qk.i)(mk) && Gk.resume.canHoldSeat() ? {
-        held: Gk,
-        token: ck,
-        game: hk.game,
-        joinedAt: hk.joinedAt
+    function vL(VV, GV) {
+      const FV = gX,
+        iV = eX,
+        lV = VV.token;
+      return null === FV || null === iV || EM || VV.left || iV.conn !== VV.conn || null === lV || "" === lV ? null : (0, kV.i)(GV) && FV.resume.canHoldSeat() ? {
+        held: FV,
+        token: lV,
+        game: iV.game,
+        joinedAt: iV.joinedAt
       } : null
     }
 
-    function An(kk, mk) {
-      var Gk;
-      null === (Gk = (0, mm.i)()) || void 0 === Gk || Gk.closeGame(kk), (0, zx.d)().close(kk), mk || (0, nk.q)({
+    function SL(VV, GV) {
+      var FV;
+      null === (FV = (0, VG.g)()) || void 0 === FV || FV.closeGame(VV), (0, hf.c)().close(VV), GV || (0, LV.o)({
         websocketUrl: null
       })
     }
 
-    function yn() {
-      const kk = Ij;
-      if (null === kk) return;
-      const mk = (0, mm.i)();
-      OM || null === mk || mk.pE(kk) ? Ij = null : performance.now() - cj.pause >= Od && (cj.pause = performance.now(), console.warn(`${Cd} the cmd ring had no room for SetPaused(${kk}): written before the next frame`))
+    function PL() {
+      const VV = AX;
+      if (null === VV) return;
+      const GV = (0, VG.g)();
+      EM || null === GV || GV.KU(VV) ? AX = null : performance.now() - GX.pause >= DI && (GX.pause = performance.now(), console.warn(`${gI} the cmd ring had no room for SetPaused(${VV}): written before the next frame`))
     }
 
-    function Fn() {
-      const kk = qj;
-      qj = null, null === kk || void 0 === kk || kk.resume.dispose()
+    function HL() {
+      const VV = gX;
+      gX = null, null === VV || void 0 === VV || VV.resume.dispose()
     }
 
-    function fn(kk, mk) {
-      var Gk, Qk;
+    function nL(VV, GV) {
+      var FV, kV;
       const {
-        heldConn: hk
-      } = kk, ck = kk.resume.resumingConn;
-      kk.heldConn = 0, kk.pendingHold = null, qj === kk && (qj = null), "left" === mk ? kk.resume.leave() : kk.resume.dispose(), 0 === ij || (null === (Gk = MZ) || void 0 === Gk ? void 0 : Gk.conn) !== ij || "left" === mk && (null === (Qk = jj) || void 0 === Qk ? void 0 : Qk.conn) === ij || me(ij), "gaveUp" === mk && 0 !== ck && me(ck), 0 !== hk && "refused" !== mk && (console.info(`${Cd} the game held through its drop ${"left"===mk?"was left":"is given up"}`), null === rd || rd.isStopped || Ge(rd, "close", hk), An(hk, !1))
+        heldConn: iV
+      } = VV, lV = VV.resume.resumingConn;
+      VV.heldConn = 0, VV.pendingHold = null, gX === VV && (gX = null), "left" === GV ? VV.resume.leave() : VV.resume.dispose(), 0 === qX || (null === (FV = Kd) || void 0 === FV ? void 0 : FV.conn) !== qX || "left" === GV && (null === (kV = KX) || void 0 === kV ? void 0 : kV.conn) === qX || zL(qX), "gaveUp" === GV && 0 !== lV && zL(lV), 0 !== iV && "refused" !== GV && (console.info(`${gI} the game held through its drop ${"left"===GV?"was left":"is given up"}`), null === nI || nI.isStopped || bL(nI, "close", iV), SL(iV, !1))
     }
 
-    function rn(kk, mk) {
-      const Gk = mk.indexOf(":");
+    function xL(VV, GV) {
+      const FV = GV.indexOf(":");
       return {
-        roomId: Gk < 0 ? kk.roomId : mk.slice(0, Gk),
-        roomToken: mk.slice(Gk + 1)
+        roomId: FV < 0 ? VV.roomId : GV.slice(0, FV),
+        roomToken: GV.slice(FV + 1)
       }
     }
 
-    function sn(kk) {
-      (0, lk.logClientMeasurement)("join_preload", kk, {
+    function sL(VV) {
+      (0, YV.logClientMeasurement)("join_preload", VV, {
         client: "wasm"
       })
     }
 
-    function ke(kk) {
-      var mk;
-      Cj = kk;
-      const Gk = kk.replayOffer && Lj !== kk.conn;
-      Pj = Gk ? kk.conn : 0, oj = Gk || Rj.has(kk.conn) ? 0 : kk.conn, tk.admitted(), kk.conn === ij && (ij = 0);
-      const Qk = qj;
-      null !== Qk && (null === (mk = pj) || void 0 === mk ? void 0 : mk.conn) === kk.conn && Qk.resume.onInitialInfo(kk)
+    function NL(VV) {
+      var GV;
+      YX = VV;
+      const FV = VV.replayOffer && tX !== VV.conn;
+      OX = FV ? VV.conn : 0, wX = FV || oX.has(VV.conn) ? 0 : VV.conn, WV.admitted(), VV.conn === qX && (qX = 0);
+      const kV = gX;
+      null !== kV && (null === (GV = eX) || void 0 === GV ? void 0 : GV.conn) === VV.conn && kV.resume.onInitialInfo(VV)
     }
 
-    function me(kk) {
-      var mk;
-      const Gk = MZ;
-      (null === Gk || void 0 === Gk ? void 0 : Gk.conn) === kk && (Gk.left = !0, null === (mk = (0, mm.i)()) || void 0 === mk || mk.socketLeft(), (0, nk.q)({
+    function zL(VV) {
+      var GV;
+      const FV = Kd;
+      (null === FV || void 0 === FV ? void 0 : FV.conn) === VV && (FV.left = !0, null === (GV = (0, VG.g)()) || void 0 === GV || GV.socketLeft(), (0, LV.o)({
         websocketUrl: null
-      }), pn(kk) ? setTimeout((() => {
-        MZ === Gk && Bn()
-      }), Mm.d) : Bn())
+      }), eL(VV) ? setTimeout((() => {
+        Kd === FV && uL()
+      }), XG.d) : uL())
     }
 
-    function Ge(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        hk = !1;
-      return RX(kk, (() => {
+    function bL(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        iV = !1;
+      return wR(VV, (() => {
         const {
-          net: ck
-        } = kk.rings;
-        hk = "open" === mk ? ck.writeOpen(Gk, Qk) : ck.writeClose(Gk, Qk), hk || kk.crash(PQ.t, `a socket ${mk} did not fit the net-in ring`)
-      })), hk
+          net: lV
+        } = VV.rings;
+        iV = "open" === GV ? lV.writeOpen(FV, kV) : lV.writeClose(FV, kV), iV || VV.crash(qk.v, `a socket ${GV} did not fit the net-in ring`)
+      })), iV
     }
 
-    function Qe(kk, mk, Gk) {
-      let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const hk = "noContext" === mk ? "noContext" : "blockedAfterLoss" === mk ? "graphicsLost" : kk;
-      (0, yQ.showUnsupported)(hk, "unsupported", Gk, {
-        ...Qk,
-        decline: mk
+    function hL(VV, GV, FV) {
+      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const iV = "noContext" === GV ? "noContext" : "blockedAfterLoss" === GV ? "graphicsLost" : VV;
+      (0, sk.showUnsupported)(iV, "unsupported", FV, {
+        ...kV,
+        decline: GV
       })
     }
-    const he = 1500;
+    const QL = 1500;
 
-    function ce(kk) {
-      return (0, qQ.I)(kk) && (0, qQ.L)(kk)
+    function Vj(VV) {
+      return (0, Yk.A)(VV) && (0, Yk.D)(VV)
     }
-    const xe = "wasmNoContextWaited";
+    const Gj = "wasmNoContextWaited";
 
-    function He(kk, mk) {
-      const Gk = (0, qQ.L)(kk),
-        Qk = Gk ? (0, qQ.dc)() : "",
-        hk = mk || (0, qQ.Qb)(Qk) ? "blockedAfterLoss" : Gk ? "noContext" : "unsupported",
-        ck = `No WebGPU or WebGL2, and WebGL1 lacks ${kk.missing.join(", ")}`;
+    function Fj(VV, GV) {
+      const FV = (0, Yk.D)(VV),
+        kV = FV ? (0, Yk.Mb)() : "",
+        iV = GV || (0, Yk.vb)(kV) ? "blockedAfterLoss" : FV ? "noContext" : "unsupported",
+        lV = `No WebGPU or WebGL2, and WebGL1 lacks ${VV.missing.join(", ")}`;
       return {
-        decline: hk,
-        detail: "" === Qk ? ck : `${ck}; ${Qk}`,
+        decline: iV,
+        detail: "" === kV ? lV : `${lV}; ${kV}`,
         details: {
-          missing: kk.missing.join(",")
+          missing: VV.missing.join(",")
         },
-        retries: "unsupported" !== hk && uM
+        retries: "unsupported" !== iV && BM
       }
     }
-    const Je = "; again after a reload";
+    const kj = "; again after a reload";
 
-    function de() {
+    function ij() {
       try {
-        xX()
-      } catch (kk) {
-        console.warn(`${Cd} stopping before the reload threw`, kk)
+        GR()
+      } catch (VV) {
+        console.warn(`${gI} stopping before the reload threw`, VV)
       }
     }
 
-    function Ze(kk) {
-      console.warn(`${Cd} ${kk}: reloading once more onto the wasm client`), (0, tx.u)(), (0, yQ.flushCrashReports)(om.c).then(om.f, om.f)
+    function lj(VV) {
+      console.warn(`${gI} ${VV}: reloading once more onto the wasm client`), (0, xf.z)(), (0, sk.flushCrashReports)(OG.e).then(OG.l, OG.l)
     }
 
-    function je() {
-      return uM && "address" !== mG.p.reason
+    function fj() {
+      return BM && "address" !== QG.p.reason
     }
 
-    function Me(kk, mk, Gk, Qk) {
-      return zj(kk, mk, Gk, Qk)
+    function Kj(VV, GV, FV, kV) {
+      return PX(VV, GV, FV, kV)
     }
 
-    function ne() {
-      null === Fj || null === rd || rd.isStopped || OM || null !== vZ || null === Nd || (vZ = Fj(Nd, Ue, ge().follow))
+    function yj() {
+      null === xX || null === nI || nI.isStopped || EM || null !== Ad || null === uI || (Ad = xX(uI, Xj, Mj().follow))
     }
 
-    function ee() {
-      var kk, mk, Gk;
-      return null !== (kk = null === (mk = kZ) || void 0 === mk || null === (Gk = mk.textures) || void 0 === Gk ? void 0 : Gk.files()) && void 0 !== kk ? kk : null
+    function Ij() {
+      var VV, GV, FV;
+      return null !== (VV = null === (GV = sI) || void 0 === GV || null === (FV = GV.textures) || void 0 === FV ? void 0 : FV.files()) && void 0 !== VV ? VV : null
     }
 
-    function Xe(kk) {
-      ge().follow((mk => {
-        null !== mk && Promise.all([Promise.all([Gk.e(297), Gk.e(62)]).then((() => Gk(55391))), (0, tx.S)()]).then((kk => {
+    function dj(VV) {
+      Mj().follow((GV => {
+        null !== GV && Promise.all([Promise.all([FV.e(296), FV.e(62)]).then((() => FV(55276))), (0, xf._)()]).then((VV => {
           let [{
-            followPagePackFiles: Gk
-          }, Qk] = kk;
-          const hk = null === Qk || (0, qQ.I)(Qk) ? "webgl" : Qk.backend;
-          Gk(mk, Rx.f, hk, (kk => {
-            Rx.f.setPageFiles(kk)
-          }), Ue)
-        }), (mk => {
-          console.warn(`${Cd} the texture pack's files didn't load: the previews draw the shipped ones until the next opens`, mk), kk()
+            followPagePackFiles: FV
+          }, kV] = VV;
+          const iV = null === kV || (0, Yk.A)(kV) ? "webgl" : kV.backend;
+          FV(GV, af.g, iV, (VV => {
+            af.g.setPageFiles(VV)
+          }), Xj)
+        }), (GV => {
+          console.warn(`${gI} the texture pack's files didn't load: the previews draw the shipped ones until the next opens`, GV), VV()
         }))
       }))
     }
 
-    function Ue(kk, mk) {
-      console.warn(`${Cd} ${kk}`, mk)
+    function Xj(VV, GV) {
+      console.warn(`${gI} ${VV}`, GV)
     }
 
-    function ge() {
-      return sd ??= new jH({
-        load: kk => Promise.all([Gk.e(297), Gk.e(77)]).then((() => Gk(55396))).then((mk => {
+    function Mj() {
+      return xI ??= new eK({
+        load: VV => Promise.all([FV.e(296), FV.e(77)]).then((() => FV(55278))).then((GV => {
           let {
-            startPageTexturePackFeed: Gk
-          } = mk;
-          return Gk(Ue, kk)
+            startPageTexturePackFeed: FV
+          } = GV;
+          return FV(Xj, VV)
         })),
-        store: Vk.f,
-        Ej: kk => {
-          JZ.then((() => {
-            (0, yQ.reportTexturePackFeedLoadFailure)(kk, QZ)
+        store: HV.g,
+        report: VV => {
+          Fd.then((() => {
+            (0, sk.reportTexturePackFeedLoadFailure)(VV, bI)
           }))
         }
-      }), sd
+      }), xI
     }
-    const le = kk => ge().follow(kk);
+    const Lj = VV => Mj().follow(VV);
 
-    function pe() {
-      return ge().loaded()
+    function jj() {
+      return Mj().loaded()
     }
-    const qe = function(kk, mk, Gk) {
-        let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now(),
-          hk = 0;
-        return async function(ck, xk) {
-          let Hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-          const Jk = ++hk,
-            dk = Qk() + mk,
-            Zk = await
-          function(kk, mk) {
-            let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-            return new Promise((Qk => {
-              const hk = setTimeout((() => {
-                Qk(null), kk.then((kk => {
-                  null !== kk && (kk.joinedWithout(), Gk(kk))
+    const Rj = function(VV, GV, FV) {
+        let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now(),
+          iV = 0;
+        return async function(lV, fV) {
+          let KV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+          const yV = ++iV,
+            IV = kV() + GV,
+            dV = await
+          function(VV, GV) {
+            let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+            return new Promise((kV => {
+              const iV = setTimeout((() => {
+                kV(null), VV.then((VV => {
+                  null !== VV && (VV.joinedWithout(), FV(VV))
                 }))
-              }), mk);
-              kk.then((kk => {
-                clearTimeout(hk), Qk(kk)
+              }), GV);
+              VV.then((VV => {
+                clearTimeout(iV), kV(VV)
               }))
             }))
-          }(kk(ck), mk, (kk => {
-            Jk === hk && Hk() && xk(kk, Qk() + mk).catch((kk => {
-              Gk("the texture pack step after the join failed", kk)
+          }(VV(lV), GV, (VV => {
+            yV === iV && KV() && fV(VV, kV() + GV).catch((VV => {
+              FV("the texture pack step after the join failed", VV)
             }))
           }));
-          return null === Zk ? null : xk(Zk, dk)
+          return null === dV ? null : fV(dV, IV)
         }
-      }((kk => (0, Nm.j)(kk) ? ge().request() : ge().forJoin()), ZH.b, Ue),
-      Ce = function(kk, mk) {
-        let Gk = !1;
+      }((VV => (0, vG.j)(VV) ? Mj().request() : Mj().forJoin()), RK.b, Xj),
+      ej = function(VV, GV) {
+        let FV = !1;
         return {
-          setGamePackConfirm: kk => {
-            Gk = null !== kk, mk(kk)
+          setGamePackConfirm: VV => {
+            FV = null !== VV, GV(VV)
           },
-          packStep: (mk, Qk, hk) => kk(mk, Qk, (() => Gk && hk()))
+          packStep: (GV, kV, iV) => VV(GV, kV, (() => FV && iV()))
         }
-      }(qe, (kk => {
-        ge().setGamePackConfirm(kk)
+      }(Rj, (VV => {
+        Mj().setGamePackConfirm(VV)
       }));
 
-    function oe(kk) {
-      Ce.setGamePackConfirm(kk)
+    function gj(VV) {
+      ej.setGamePackConfirm(VV)
     }
 
-    function Re() {
-      if (OM || null !== mM || null === fj || null === kM) return;
+    function Yj() {
+      if (EM || null !== hX || null === sX || null === bX) return;
       const {
-        backend: kk,
-        canvas: mk,
-        fallbackReason: Gk,
-        adapterVendor: Qk
-      } = kM, hk = fj;
-      fj = null;
+        backend: VV,
+        canvas: GV,
+        fallbackReason: FV,
+        adapterVendor: kV
+      } = bX, iV = sX;
+      sX = null;
       try {
-        mM = hk({
-          backend: kk,
-          canvas: mk,
-          fallbackReason: Gk,
-          adapterVendor: Qk,
-          joinedGame: () => OM ? null : jj,
-          canSend: () => !OM && null !== jj && jj.conn === oj,
-          inGame: Le,
+        hX = iV({
+          backend: VV,
+          canvas: GV,
+          fallbackReason: FV,
+          adapterVendor: kV,
+          joinedGame: () => EM ? null : KX,
+          canSend: () => !EM && null !== KX && KX.conn === wX,
+          inGame: oj,
           shaderPackReach: () => {
-            var kk, mk;
-            return null !== (kk = null === (mk = wZ) || void 0 === mk ? void 0 : mk.reachInJoinedGame()) && void 0 !== kk ? kk : null
+            var VV, GV;
+            return null !== (VV = null === (GV = md) || void 0 === GV ? void 0 : GV.reachInJoinedGame()) && void 0 !== VV ? VV : null
           },
           shaderPackImpl: () => {
-            var kk, mk;
-            return null !== (kk = null === (mk = wZ) || void 0 === mk ? void 0 : mk.implInJoinedGame()) && void 0 !== kk ? kk : null
+            var VV, GV;
+            return null !== (VV = null === (GV = md) || void 0 === GV ? void 0 : GV.implInJoinedGame()) && void 0 !== VV ? VV : null
           },
           shaderPackSpotFrames: () => {
-            var kk, mk;
-            return null !== (kk = null === (mk = rd) || void 0 === mk ? void 0 : mk.shaderPackSpotFrames()) && void 0 !== kk ? kk : null
+            var VV, GV;
+            return null !== (VV = null === (GV = nI) || void 0 === GV ? void 0 : GV.shaderPackSpotFrames()) && void 0 !== VV ? VV : null
           },
-          wW: () => SZ,
-          msaa: () => sj > 1,
-          writeCmd: (kk, mk, Gk) => null !== Nd && Nd(kk, mk, Gk),
-          sendWrittenCmds: De,
+          pH: () => Td,
+          msaa: () => zX > 1,
+          writeCmd: (VV, GV, FV) => null !== uI && uI(VV, GV, FV),
+          sendWrittenCmds: pj,
           takeFailedMeshJobs: () => {
-            var kk, mk;
-            return null !== (kk = null === (mk = lZ) || void 0 === mk ? void 0 : mk.takeFailedMeshJobs()) && void 0 !== kk ? kk : 0
+            var VV, GV;
+            return null !== (VV = null === (GV = Ld) || void 0 === GV ? void 0 : GV.takeFailedMeshJobs()) && void 0 !== VV ? VV : 0
           },
-          readLoadCounts: kk => {
-            var mk, Gk;
-            return null !== (mk = null === (Gk = rd) || void 0 === Gk ? void 0 : Gk.readLoadCounts(kk)) && void 0 !== mk && mk
+          readLoadCounts: VV => {
+            var GV, FV;
+            return null !== (GV = null === (FV = nI) || void 0 === FV ? void 0 : FV.readLoadCounts(VV)) && void 0 !== GV && GV
           },
-          readWorldgenCounts: kk => {
-            var mk, Gk;
-            return null !== (mk = null === (Gk = rd) || void 0 === Gk ? void 0 : Gk.readWorldgenCounts(kk)) && void 0 !== mk && mk
+          readWorldgenCounts: VV => {
+            var GV, FV;
+            return null !== (GV = null === (FV = nI) || void 0 === FV ? void 0 : FV.readWorldgenCounts(VV)) && void 0 !== GV && GV
           },
-          mainStalled: (kk, mk, Gk, Qk) => {
-            (0, yQ.reportMainStall)(kk, mk, Gk, Qk, QZ)
+          mainStalled: (VV, GV, FV, kV) => {
+            (0, sk.reportMainStall)(VV, GV, FV, kV, bI)
           },
-          zW: kk => {
-            var mk, Gk, Qk;
-            return null !== (mk = null === (Gk = Wj) || void 0 === Gk || null === (Qk = Gk.zW) || void 0 === Qk ? void 0 : Qk.call(Gk, kk)) && void 0 !== mk ? mk : -1
+          DH: VV => {
+            var GV, FV, kV;
+            return null !== (GV = null === (FV = vX) || void 0 === FV || null === (kV = FV.DH) || void 0 === kV ? void 0 : kV.call(FV, VV)) && void 0 !== GV ? GV : -1
           }
         })
-      } catch (ck) {
-        console.error(`${Cd} the frame telemetry didn't start`, ck)
+      } catch (lV) {
+        console.error(`${gI} the frame telemetry didn't start`, lV)
       }
     }
 
-    function Pe(kk, mk) {
+    function wj(VV, GV) {
       try {
-        var Gk, Qk, hk;
-        const ck = bj && null !== (Gk = null === (Qk = rd) || void 0 === Qk || null === (hk = Qk.lastHeader) || void 0 === hk ? void 0 : hk.renderPending) && void 0 !== Gk ? Gk : 0;
-        (0, Pc.k)(mk, kk, Le() && !(null !== yx), ck)
-      } catch (ck) {
-        (0, Pc.F)(), console.error(`${Cd} the quality steps stopped`, ck)
+        var FV, kV, iV;
+        const lV = uX && null !== (FV = null === (kV = nI) || void 0 === kV || null === (iV = kV.lastHeader) || void 0 === iV ? void 0 : iV.renderPending) && void 0 !== FV ? FV : 0;
+        VV && uX && null !== nI && (0, pl.j)() && (0, pl.n)(nI.headerWord(lk.S.GpuTimed), nI.headerWord(lk.S.GpuFrameUs)), (0, pl.k)(GV, VV, oj() && !(null !== VK), lV)
+      } catch (lV) {
+        (0, pl.D)(), console.error(`${gI} the quality steps stopped`, lV)
       }
     }
 
-    function Le() {
-      return null !== jj && oM === jj && !OM
+    function oj() {
+      return null !== KX && oM === KX && !EM
     }
 
-    function ie(kk) {
-      const mk = mM;
-      mM = null;
+    function Oj(VV) {
+      const GV = hX;
+      hX = null;
       try {
-        null === mk || void 0 === mk || mk.stop()
+        null === GV || void 0 === GV || GV.stop()
       } catch {}
-      console.error(`${Cd} the frame telemetry threw: it stops`, kk)
+      console.error(`${gI} the frame telemetry threw: it stops`, VV)
     }
 
-    function Ie(kk) {
-      var mk, Gk, Qk, hk;
-      if ((0, zx.d)().fire(kk), "message" === kk.type) {
-        if (Gj++, kk.ej === xQ.cd.ERROR && null !== nj) {
-          var ck;
+    function tj(VV) {
+      var GV, FV, kV, iV;
+      if ((0, hf.c)().fire(VV), "message" === VV.type) {
+        if (hd++, VV.Nd === ik.Uc.ERROR && null !== IX) {
+          var lV;
           const {
-            text: mk,
-            dropsCache: Gk
-          } = (0, Zm.n)((new TextDecoder).decode(kk.payload));
-          Ej ||= Gk, (null === (ck = Sj) || void 0 === ck ? void 0 : ck.conn) === kk.conn && (Yj = mk)
-        } else if (kk.ej === HQ.rc.ResumeComplete) {
-          var xk;
-          Lj = kk.conn, kk.conn === Pj && (Pj = 0, oj = Rj.has(kk.conn) ? 0 : kk.conn), null === (xk = qj) || void 0 === xk || xk.resume.onResumeComplete(kk.conn)
+            text: GV,
+            dropsCache: FV
+          } = (0, IG.i)((new TextDecoder).decode(VV.payload));
+          CX ||= FV, (null === (lV = pX) || void 0 === lV ? void 0 : lV.conn) === VV.conn && (UX = GV)
+        } else if (VV.Nd === lk.zc.ResumeComplete) {
+          var fV;
+          tX = VV.conn, VV.conn === OX && (OX = 0, wX = oX.has(VV.conn) ? 0 : VV.conn), null === (fV = gX) || void 0 === fV || fV.resume.onResumeComplete(VV.conn)
         }
         return
       }
-      kk.phase === xQ.X.Left ? Qj = kk.conn : kk.phase === xQ.X.Activated && (null === (mk = Sj) || void 0 === mk ? void 0 : mk.conn) === kk.conn ? Sj.activated = !0 : kk.phase === xQ.X.Resumed ? function(kk) {
-        var mk, Gk;
-        ij = kk;
-        const Qk = qj;
-        if (null === Qk || 0 === Qk.heldConn || (null === (mk = MZ) || void 0 === mk ? void 0 : mk.conn) !== kk || !MZ.resume || null === pj) return;
-        console.info(`${Cd} the game resumed on conn ${kk}, waiting for its InitialInfo`);
-        const hk = Qk.heldConn;
-        Qk.heldConn = 0, MZ.resume = !1, pj.conn = kk, (null === (Gk = gj) || void 0 === Gk ? void 0 : Gk.conn) === hk && (gj = {
-          conn: kk,
-          info: gj.info
-        }), sk.c.apply({
+      VV.phase === ik.P.Left ? Qd = VV.conn : VV.phase === ik.P.Activated && (null === (GV = pX) || void 0 === GV ? void 0 : GV.conn) === VV.conn ? pX.activated = !0 : VV.phase === ik.P.Resumed ? function(VV) {
+        var GV, FV;
+        qX = VV;
+        const kV = gX;
+        if (null === kV || 0 === kV.heldConn || (null === (GV = Kd) || void 0 === GV ? void 0 : GV.conn) !== VV || !Kd.resume || null === eX) return;
+        console.info(`${gI} the game resumed on conn ${VV}, waiting for its InitialInfo`);
+        const iV = kV.heldConn;
+        kV.heldConn = 0, Kd.resume = !1, eX.conn = VV, (null === (FV = LX) || void 0 === FV ? void 0 : FV.conn) === iV && (LX = {
+          conn: VV,
+          info: LX.info
+        }), hV.b.apply({
           shopInfo: null,
-          _shopVersion: Wm.e
+          _shopVersion: SG.d
         })
-      }(kk.conn) : kk.phase === xQ.X.Held ? function(kk) {
-        var mk;
-        const Gk = qj,
-          Qk = null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.pendingHold) && void 0 !== mk ? mk : null;
-        if (null !== Gk && null !== Qk && Qk.conn === kk) return Gk.pendingHold = null, Gk.heldConn = kk, ij = 0, console.warn(`${Cd} the core holds the game, reconnecting`), void Gk.resume.onDropped(Qk.token);
-        if (kk === ij) {
-          ij = 0;
-          const mk = rd;
-          null === mk || mk.isStopped || (console.info(`${Cd} the core held again a resumed game the shell ended before its InitialInfo: closing it again`), Ge(mk, "close", kk))
+      }(VV.conn) : VV.phase === ik.P.Held ? function(VV) {
+        var GV;
+        const FV = gX,
+          kV = null !== (GV = null === FV || void 0 === FV ? void 0 : FV.pendingHold) && void 0 !== GV ? GV : null;
+        if (null !== FV && null !== kV && kV.conn === VV) return FV.pendingHold = null, FV.heldConn = VV, qX = 0, console.warn(`${gI} the core holds the game, reconnecting`), void FV.resume.onDropped(kV.token);
+        if (VV === qX) {
+          qX = 0;
+          const GV = nI;
+          null === GV || GV.isStopped || (console.info(`${gI} the core held again a resumed game the shell ended before its InitialInfo: closing it again`), bL(GV, "close", VV))
         }
-      }(kk.conn) : kk.phase === xQ.X.Closed && (null === (Gk = qj) || void 0 === Gk || null === (Qk = Gk.pendingHold) || void 0 === Qk ? void 0 : Qk.conn) === kk.conn && (qj.heldConn === kk.conn ? function(kk) {
-        const mk = kk.heldConn,
-          Gk = kk.dropCode;
-        fn(kk, "refused"), console.info(`${Cd} the core didn't hold the game through its drop: it hadn't started`), queueMicrotask((() => {
-          An(mk, !1), un(mk, Gk, "", !0)
+      }(VV.conn) : VV.phase === ik.P.Closed && (null === (FV = gX) || void 0 === FV || null === (kV = FV.pendingHold) || void 0 === kV ? void 0 : kV.conn) === VV.conn && (gX.heldConn === VV.conn ? function(VV) {
+        const GV = VV.heldConn,
+          FV = VV.dropCode;
+        nL(VV, "refused"), console.info(`${gI} the core didn't hold the game through its drop: it hadn't started`), queueMicrotask((() => {
+          SL(GV, !1), cL(GV, FV, "", !0)
         }))
-      }(qj) : qj.pendingHold = null), kk.phase !== xQ.X.Held && kk.phase !== xQ.X.Left && kk.phase !== xQ.X.Closed || (Rj.add(kk.conn), kk.conn === oj && (oj = 0));
-      const Hk = Object.keys(xQ.X).find((mk => xQ.X[mk] === kk.phase)),
-        Jk = 0 === kk.code ? "" : ` (code ${kk.code})`;
-      console.info(`${Cd} conn ${kk.conn}: ${null!==Hk&&void 0!==Hk?Hk:kk.phase}${Jk}, ${Gj} raw messages so far`), (null === (hk = jj) || void 0 === hk ? void 0 : hk.conn) !== kk.conn || kk.phase !== xQ.X.Left && kk.phase !== xQ.X.Closed || gn(null), Uj !== kk.conn || kk.phase !== xQ.X.Left && kk.phase !== xQ.X.Closed || (Uj = null, null === jj && null === nj && Px.c.setGame(void 0));
-      for (const Zk of [...Kj]) try {
-        Zk(kk.conn, kk.phase, kk.code)
-      } catch (dk) {
-        (0, JQ.o)(dk, `${Cd} a connection listener threw`)
+      }(gX) : gX.pendingHold = null), VV.phase !== ik.P.Held && VV.phase !== ik.P.Left && VV.phase !== ik.P.Closed || (oX.add(VV.conn), VV.conn === wX && (wX = 0));
+      const KV = Object.keys(ik.P).find((GV => ik.P[GV] === VV.phase)),
+        yV = 0 === VV.code ? "" : ` (code ${VV.code})`;
+      console.info(`${gI} conn ${VV.conn}: ${null!==KV&&void 0!==KV?KV:VV.phase}${yV}, ${hd} raw messages so far`), (null === (iV = KX) || void 0 === iV ? void 0 : iV.conn) !== VV.conn || VV.phase !== ik.P.Left && VV.phase !== ik.P.Closed || RL(null), MX !== VV.conn || VV.phase !== ik.P.Left && VV.phase !== ik.P.Closed || (MX = null, null === KX && null === IX && Bf.b.setGame(void 0));
+      for (const dV of [...EX]) try {
+        dV(VV.conn, VV.phase, VV.code)
+      } catch (IV) {
+        (0, fk.p)(IV, `${gI} a connection listener threw`)
       }
     }
 
-    function Te(kk, mk, Gk, Qk, hk, ck) {
-      var xk;
-      if ((0, tx.d)()) return;
-      const Hk = mk === xQ.pd.WEBGPU,
-        Jk = Qk === xQ.pd.PIPELINE_FAILED ? "pipeline_failed" : "lost",
-        dk = Qk === xQ.pd.RESTORE_LOST,
-        Zk = (0, oQ.g)(Wj),
-        jk = Hk && "lost" === Jk && function(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, pG.n)((0, gG.i)()),
-            Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-          return !("hidden" !== mk || void 0 === kk || !(0, LG.v)(kk)) && (0, GG.c)(IG, Gk, TG)
-        }(null === Zk || void 0 === Zk ? void 0 : Zk.message),
-        nk = Hk && (0, pG.r)(Bj.adapter, Gk, "lost" === Jk, dk && !jk);
-      null === (xk = QM) || void 0 === xk || xk.reload(Hk, Gk, Jk, null === Zk || void 0 === Zk ? void 0 : Zk.message);
-      const ek = Hk && !jk ? (0, qQ.Ub)(Jk, hk, Zk) : null;
-      if (null !== ek) {
-        (0, yQ.countRenderLost)(Jk, Zk, Bj);
-        const mk = void 0 === Zk ? "" : ` (${Zk.message})`;
-        return void kk.crash(yQ.RENDER_RELOAD_SITE, new Error(`${(0,yQ.renderReloadMessage)("webgpu",Jk,Gk)} and ${ek}${mk}`))
+    function qj(VV, GV, FV, kV, iV, lV) {
+      var fV;
+      if ((0, xf.g)()) return;
+      const KV = GV === ik.id.WEBGPU,
+        yV = kV === ik.id.PIPELINE_FAILED ? "pipeline_failed" : "lost",
+        IV = kV === ik.id.RESTORE_LOST,
+        dV = (0, Ok.k)(vX),
+        XV = KV && "lost" === yV && function(VV) {
+          let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, gF.o)((0, RF.i)()),
+            FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+          return !("hidden" !== GV || void 0 === VV || !(0, qF.r)(VV)) && (0, VF.c)(TF, FV, cF)
+        }(null === dV || void 0 === dV ? void 0 : dV.message),
+        LV = KV && (0, gF.s)(ZX.adapter, FV, "lost" === yV, IV && !XV);
+      null === (fV = VM) || void 0 === fV || fV.reload(KV, FV, yV, null === dV || void 0 === dV ? void 0 : dV.message);
+      const jV = KV && !XV ? (0, Yk.zb)(yV, iV, dV) : null;
+      if (null !== jV) {
+        (0, sk.countRenderLost)(yV, dV, ZX);
+        const GV = void 0 === dV ? "" : ` (${dV.message})`;
+        return void VV.crash(sk.RENDER_RELOAD_SITE, new Error(`${(0,sk.renderReloadMessage)("webgpu",yV,FV)} and ${jV}${GV}`))
       }
-      const Xk = Hk ? "webgpu" : "webgl1" === ck ? "webgl1" : "webgl";
-      if ("lost" === Jk && (0, tx.A)(), !Hk) {
-        if (vM.gaveUp(), !(0, mG.k)()) {
-          (0, yQ.countRenderLost)(Jk, Zk, Bj);
-          const mk = void 0 === Zk ? "" : ` (${Zk.message})`;
-          return void kk.crash(yQ.RENDER_RELOAD_SITE, new yQ.GraphicsLostError(`${(0,yQ.renderReloadMessage)(Xk,Jk,Gk)} and ${mG.f}${mk}`))
+      const RV = KV ? "webgpu" : "webgl1" === lV ? "webgl1" : "webgl";
+      if ("lost" === yV && (0, xf.H)(), !KV) {
+        if (pM.gaveUp(), !(0, QG.m)()) {
+          (0, sk.countRenderLost)(yV, dV, ZX);
+          const GV = void 0 === dV ? "" : ` (${dV.message})`;
+          return void VV.crash(sk.RENDER_RELOAD_SITE, new sk.GraphicsLostError(`${(0,sk.renderReloadMessage)(RV,yV,FV)} and ${QG.f}${GV}`))
         }
-        console.warn(`${Cd} the GL render device's recovery gave up: the tab reloads once more onto the wasm client`)
-      }(0, yQ.reportRenderReload)(Xk, Gk, QZ, {
+        console.warn(`${gI} the GL render device's recovery gave up: the tab reloads once more onto the wasm client`)
+      }(0, sk.reportRenderReload)(RV, FV, bI, {
         from: "game",
-        cause: Jk,
-        restoreLost: dk,
-        adapterRemembered: nk,
-        error: Zk,
-        context: Bj,
-        session: gX(kk.sunShadowsHeld()),
-        hiddenRestores: vG.c.restored,
-        hiddenKillRetry: jk,
-        hiddenRestoreFallback: Qk === xQ.pd.LOST ? vG.c.fallback : null
-      }), (0, tx.u)();
-      const Uk = (0, Mk.i)();
-      let gk = !1;
-      const lk = () => {
-        gk || (gk = !0, Hk && "lost" !== Jk ? ue() : SM.reload(ue, Hk))
+        cause: yV,
+        restoreLost: IV,
+        adapterRemembered: LV,
+        error: dV,
+        context: ZX,
+        session: LR(VV.sunShadowsHeld()),
+        hiddenRestores: pF.c.restored,
+        hiddenKillRetry: XV,
+        hiddenRestoreFallback: kV === ik.id.LOST ? pF.c.fallback : null
+      }), (0, xf.z)();
+      const eV = (0, MV.e)();
+      let gV = !1;
+      const YV = () => {
+        gV || (gV = !0, KV && "lost" !== yV ? cj() : aM.reload(cj, KV))
       };
-      let pk = null;
-      const qk = (0, Mk.v)((() => {
-        null !== pk && clearTimeout(pk), Uk ? setTimeout(lk, Se) : lk()
+      let wV = null;
+      const oV = (0, MV.t)((() => {
+        null !== wV && clearTimeout(wV), eV ? setTimeout(YV, Tj) : YV()
       }));
-      !gk && Uk && (pk = setTimeout((() => {
-        qk(), lk()
-      }), ve))
+      !gV && eV && (wV = setTimeout((() => {
+        oV(), YV()
+      }), Aj))
     }
-    const ve = 9e4,
-      Se = 1e3;
+    const Aj = 9e4,
+      Tj = 1e3;
 
-    function ue() {
-      (0, tx.u)(), SM.forget(), null === jj && null === nj || (0, Xh.g)(), queueMicrotask((() => {
-        de(), (0, yQ.flushCrashReports)(om.c).then(om.f, om.f)
+    function cj() {
+      (0, xf.z)(), aM.forget(), null === KX && null === IX || (0, ji.f)(), queueMicrotask((() => {
+        ij(), (0, sk.flushCrashReports)(OG.e).then(OG.l, OG.l)
       }))
     }
 
-    function De() {
-      const kk = rd;
-      null === kk || kk.isStopped || null === MZ || kj || !kk.hasPendingCommands() || we(kk, !1, "budget")
+    function pj() {
+      const VV = nI;
+      null === VV || VV.isStopped || null === Kd || zd || !VV.hasPendingCommands() || Bj(VV, !1, "budget")
     }
 
-    function ae(kk) {
-      var mk;
-      const Gk = jj;
-      kk.persisted || null === Gk || (null === (mk = MZ) || void 0 === mk ? void 0 : mk.conn) !== Gk.conn || MZ.left || Gk.leave()
+    function aj(VV) {
+      var GV;
+      const FV = KX;
+      VV.persisted || null === FV || (null === (GV = Kd) || void 0 === GV ? void 0 : GV.conn) !== FV.conn || Kd.left || FV.leave()
     }
 
-    function we(kk, mk, Qk) {
-      let hk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-        ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "other";
-      const xk = kj;
-      kj = !0;
+    function Bj(VV, GV, kV) {
+      let iV = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+        lV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "other";
+      const fV = zd;
+      zd = !0;
       try {
-        const Hk = kk.rings.net.cursor >= Sd;
-        Hk && "all" !== Qk && !document.hidden && MX("backlog", `a shown tab's net-in is ${kk.rings.net.cursor} bytes behind: one frame reads it all`);
-        return function(kk, mk, Qk, hk, ck, xk) {
-          var Hk, Jk, dk, Zk, jk;
-          if (OM) return !1;
-          const Mk = "animationFrame" === ck && !xk,
-            nk = performance.now();
-          if (RX(kk, Ye), OM || kk.isStopped) return !1;
-          GX() && bZ("modelsIn");
-          yn(), NZ = performance.now();
-          const ek = NZ;
-          Qj = null, hj = !1, (0, km.Q)(), null === (Hk = PZ) || void 0 === Hk || Hk.beforeFrame(), Oc(NZ, kk), (0, km.I)(NZ, Oe), sZ = !0;
-          const Uk = mk && mX();
-          var lk;
-          null !== hZ && null !== vG.c.beforeFrame(hZ, NZ, "game", Uk) && (null === (lk = Nj) || void 0 === lk || lk(kk));
-          let pk;
-          const qk = yZ;
-          yZ = Mk ? AZ : zZ;
+        const KV = VV.rings.net.cursor >= TI;
+        KV && "all" !== kV && !document.hidden && KR("backlog", `a shown tab's net-in is ${VV.rings.net.cursor} bytes behind: one frame reads it all`);
+        return function(VV, GV, kV, iV, lV, fV) {
+          var KV, yV, IV, dV, XV;
+          if (EM) return !1;
+          const MV = "animationFrame" === lV && !fV,
+            LV = performance.now();
+          if (wR(VV, Dj), EM || VV.isStopped) return !1;
+          bj() && Ed("modelsIn");
+          PL(), Zd = performance.now();
+          const jV = Zd;
+          Qd = null, VX = !1, (0, QV.F)(), null === (KV = wd) || void 0 === KV || KV.beforeFrame(), vl(Zd, VV), (0, QV.z)(Zd, Cj), Nd = !0;
+          const eV = GV && zj();
+          var YV;
+          null !== hI && null !== pF.c.beforeFrame(hI, Zd, "game", eV) && (null === (YV = WX) || void 0 === YV || YV(VV));
+          let wV;
+          const oV = Hd;
+          Hd = MV ? Pd : Sd;
           try {
-            pk = kk.frame(NZ, Uk, Qk)
+            wV = VV.frame(Zd, eV, kV)
           } finally {
-            sZ = !1, yZ = qk
+            Nd = !1, Hd = oV
           }
-          if (!pk) return !1;
-          const Ck = kk.lastFrameKind;
-          null === (Jk = QM) || void 0 === Jk || Jk.frame(kk, Ck, {
-            enteredMs: nk,
-            coreStartMs: ek,
-            caller: ck,
-            netAll: Qk,
-            nested: xk,
-            skippedAnimationFrames: mj
-          }), xk || (mj = 0);
-          rj.observe(null !== (dk = null === (Zk = kk.lastHeader) || void 0 === Zk ? void 0 : Zk.chunksCancelled) && void 0 !== dk ? dk : 0);
-          const Rk = (0, RG.e)(Ck);
-          (function(kk) {
-            null !== yH && yH.afterFrame(performance.now(), kk)
-          })(Rk), null === (jk = hM) || void 0 === jk || jk.frame(kk, NZ), mk && (LM = Rk);
-          Rk && ((0, rm.c)(), (0, gG.c)(NZ), FZ = NZ, gM.frame(NZ), IM.end());
-          if (null !== mM) try {
-            mM.frameRan(kk, NZ, performance.now(), Ck)
-          } catch (Lk) {
-            ie(Lk)
+          if (!wV) return !1;
+          const OV = VV.lastFrameKind;
+          null === (yV = VM) || void 0 === yV || yV.frame(VV, OV, {
+            enteredMs: LV,
+            coreStartMs: jV,
+            caller: lV,
+            netAll: kV,
+            nested: fV,
+            skippedAnimationFrames: bd
+          }), fV || (bd = 0);
+          NX.observe(null !== (IV = null === (dV = VV.lastHeader) || void 0 === dV ? void 0 : dV.chunksCancelled) && void 0 !== IV ? IV : 0);
+          const tV = (0, OF.c)(OV);
+          (function(VV) {
+            null !== vK && vK.afterFrame(performance.now(), VV)
+          })(tV), null === (XV = GM) || void 0 === XV || XV.frame(VV, Zd), GV && (qM = tV);
+          tV && ((0, zG.b)(), (0, RF.b)(Zd), nd = Zd, RM.frame(Zd), TM.end());
+          !fV && (0, pl.j)() && (0, pl.o)(performance.now() - jV, MV);
+          if (null !== hX) try {
+            hX.frameRan(VV, Zd, performance.now(), OV)
+          } catch (AV) {
+            Oj(AV)
           }
-          "drawn" === Ck && kX() && function() {
-            for (const kk of [...Ox]) kk()
+          "drawn" === OV && Nj() && function() {
+            for (const VV of [...Pf]) VV()
           }();
-          kk.forEachNetOut(QX);
-          const Pk = MZ;
-          null !== Qj && (null === Pk || void 0 === Pk ? void 0 : Pk.conn) === Qj && hX(Pk, Mm.f);
-          se(kk), RM.watching && function(kk) {
-            const mk = RM.frame(oM, kk.headerWord(HQ.R.LoadSteps));
-            if (null === mk) return;
+          VV.forEachNetOut(hj);
+          const qV = Kd;
+          null !== Qd && (null === qV || void 0 === qV ? void 0 : qV.conn) === Qd && Qj(qV, XG.i);
+          sj(VV), OM.watching && function(VV) {
+            const GV = OM.frame(oM, VV.headerWord(lk.S.LoadSteps));
+            if (null === GV) return;
             setTimeout((() => {
-              jj === mk && oM !== mk && (0, Xk.v)()
+              KX === GV && oM !== GV && (0, RV.E)()
             }), 0)
-          }(kk);
-          (function(kk) {
-            const mk = 0 !== (kk.headerWord(HQ.R.LoadSteps) & HQ.ab.JoinPreload);
-            mk !== Xj && (Xj = mk, (0, yQ.setCrashAdPreload)(mk), (0, mh.V)())
-          })(kk), mk && (! function(kk) {
-            var mk, Qk, hk, ck, xk;
-            if (null === jj || !mX()) return;
-            const Hk = kk.headerWord(HQ.R.LoadSteps);
-            null === UM || oM === jj && !UM.frame(NZ, 0 !== (Hk & HQ.cb.TerrainDrawn)) || (UM = null);
-            if (0 === (Hk & HQ.ab.PlayerBound)) return;
-            const Jk = kk.lastHeader,
-              dk = !bj || 0 === (null === Jk || void 0 === Jk ? void 0 : Jk.renderPending);
-            !ZM && dk && (ZM = !0, performance.mark(Td));
-            if (oM === jj) return;
-            const Zk = null !== (mk = null === Jk || void 0 === Jk ? void 0 : Jk.firstView) && void 0 !== mk ? mk : xQ.rb.NotYet;
-            if (bj && Zk === xQ.rb.NotYet) return void(0, Ch.m)();
-            if (dM && (!0 !== (null === (Qk = (0, mm.i)()) || void 0 === Qk ? void 0 : Qk.isSessionLive) || !dk)) return;
-            var jk;
-            oM = jj, IM.shown(), (0, Ix.c)().view(), bj && null !== pj && (0, zc.h)(pj.game, null !== (jk = kk.firstViewTerrainCodes()) && void 0 !== jk ? jk : []);
-            const Mk = jj;
+          }(VV);
+          (function(VV) {
+            const GV = 0 !== (VV.headerWord(lk.S.LoadSteps) & lk.ab.JoinPreload);
+            GV !== XX && (XX = GV, (0, sk.setCrashAdPreload)(GV), (0, Vi.X)())
+          })(VV), GV && (! function(VV) {
+            var GV, kV, iV, lV, fV;
+            if (null === KX || !zj()) return;
+            const KV = VV.headerWord(lk.S.LoadSteps);
+            null === LM || oM === KX && !LM.frame(Zd, 0 !== (KV & lk.bb.TerrainDrawn)) || (LM = null);
+            null === jM || oM === KX && !jM.frame(Zd) || (jM = null);
+            if (0 === (KV & lk.ab.PlayerBound)) return;
+            const yV = VV.lastHeader,
+              IV = !uX || 0 === (null === yV || void 0 === yV ? void 0 : yV.renderPending);
+            !KM && IV && (KM = !0, performance.mark(qI));
+            if (oM === KX) return;
+            const dV = null !== (GV = null === yV || void 0 === yV ? void 0 : yV.firstView) && void 0 !== GV ? GV : ik.nb.NotYet;
+            if (uX && dV === ik.nb.NotYet) return void(0, oi.l)();
+            if (fM && (!0 !== (null === (kV = (0, VG.g)()) || void 0 === kV ? void 0 : kV.isSessionLive) || !IV)) return;
+            var XV;
+            oM = KX, TM.shown(), (0, Cf.d)().view(), uX && null !== eX && (0, zl.e)(eX.game, null !== (XV = VV.firstViewTerrainCodes()) && void 0 !== XV ? XV : []);
+            const MV = KX;
             if (setTimeout((() => {
-                if (jj === Mk) {
-                  const kk = performance.now();
-                  (0, Ch.l)((() => {
-                    jj === Mk && (0, Xk.t)(kk)
+                if (KX === MV) {
+                  const VV = performance.now();
+                  (0, oi.i)((() => {
+                    KX === MV && (0, RV.B)(VV)
                   }))
                 }
-              }), 0), null === (hk = wZ) || void 0 === hk || hk.playable(), function() {
-                clearTimeout(jZ), jZ = setTimeout((() => {
-                  Le() && iX((kk => {
+              }), 0), null === (iV = md) || void 0 === iV || iV.playable(), function() {
+                clearTimeout(fd), fd = setTimeout((() => {
+                  oj() && tR((VV => {
                     let {
-                      prefetchWorldgenWorker: mk
-                    } = kk;
-                    mk()
+                      prefetchWorldgenWorker: GV
+                    } = VV;
+                    GV()
                   }))
-                }), td)
-              }(), NG(Mk, IX), dM) return;
-            dM = !0, lM.done(), gM.shown(), performance.mark(fx.e), null === (ck = hM) || void 0 === ck || ck.view(), LH((() => IZ)), (0, Ah.u)("render") && Promise.all([Gk.e(104), Gk.e(65)]).then((() => Gk(7562))).then((kk => {
+                }), JI)
+              }(), vF(MV, qR), fM) return;
+            fM = !0, eM.done(), RM.shown(), performance.mark(FK.d), null === (lV = GM) || void 0 === lV || lV.view(), (0, zi.o)("render") && Promise.all([FV.e(104), FV.e(65)]).then((() => FV(7644))).then((VV => {
               let {
-                renderDebugPlayable: mk
-              } = kk;
-              mk()
-            }), (kk => {
-              console.warn("The render debug topic didn't load", kk)
+                renderDebugPlayable: GV
+              } = VV;
+              GV()
+            }), (VV => {
+              console.warn("The render debug topic didn't load", VV)
             }));
-            const nk = Math.round(performance.now()),
-              ek = kk.readViewQueuedPrograms();
-            null !== ek && (0, Xk.O)("wasm_view_links", nk, (0, gk.Sb)(ek));
-            const Uk = null === XM || null === nM ? 0 : Math.max(0, nM - XM),
-              lk = null === XM ? null : Math.max(0, nk - XM),
-              pk = bj ? kk.readFirstViewWait(Uk, null !== lk && void 0 !== lk ? lk : 0) : null;
-            null !== pk && (0, Xk.K)(pk);
-            let qk = null;
-            if (bj && Zk !== xQ.rb.Drawn) {
-              const mk = Zk === xQ.rb.HeldBackstop ? "held_draws" : "long",
+            const LV = Math.round(performance.now()),
+              jV = VV.readViewQueuedPrograms();
+            null !== jV && (0, RV.X)("wasm_view_links", LV, (0, gV.hc)(jV));
+            const eV = null === MM || null === dM ? 0 : Math.max(0, dM - MM),
+              YV = null === MM ? null : Math.max(0, LV - MM),
+              wV = uX ? VV.readFirstViewWait(eV, null !== YV && void 0 !== YV ? YV : 0) : null;
+            null !== wV && (0, RV.W)(wV);
+            let oV = null;
+            if (uX && dV !== ik.nb.Drawn) {
+              const GV = dV === ik.nb.HeldBackstop ? "held_draws" : "long",
                 {
-                  cause: Gk
-                } = Fe(kk);
-              if (console.warn(`${Cd} playable at ${nk} ms on the first view's ${mk} backstop, ${Gk}: it wasn't drawn whole in time`), qk = {
-                  backstop: mk,
-                  cause: Gk
-                }, (0, Xk.O)("wasm_view_backstop", nk, `${mk}:${Gk}`), "long" === mk) {
-                var Ck, Rk;
-                const mk = null !== (Ck = null === (Rk = pj) || void 0 === Rk ? void 0 : Rk.game) && void 0 !== Ck ? Ck : "";
-                UM = new Uh.d((() => {
+                  cause: FV
+                } = Hj(VV);
+              if (console.warn(`${gI} playable at ${LV} ms on the first view's ${GV} backstop, ${FV}: it wasn't drawn whole in time`), oV = {
+                  backstop: GV,
+                  cause: FV
+                }, (0, RV.X)("wasm_view_backstop", LV, `${GV}:${FV}`), "held_draws" === GV && (jM = function(VV, GV) {
+                  const FV = nK(VV);
+                  return (0, RV.V)({
+                    rows: FV,
+                    atView: !0
+                  }), 1 === FV.length && FV[0].value.startsWith("held_n:") ? new HK(VV, GV) : null
+                }((() => VV.takeHeldRows()), LV)), "long" === GV) {
+                var OV, tV;
+                const GV = null !== (OV = null === (tV = eX) || void 0 === tV ? void 0 : tV.game) && void 0 !== OV ? OV : "";
+                LM = new Ri.e((() => {
                   const {
-                    cause: Gk,
-                    census: Qk
-                  } = Fe(kk);
-                  (0, yQ.reportFirstViewNoTerrain)(mk, Gk, Qk, QZ), (0, kG.v)("noTerrain")
+                    cause: FV,
+                    census: kV
+                  } = Hj(VV);
+                  (0, sk.reportFirstViewNoTerrain)(GV, FV, kV, bI), (0, hG.y)("noTerrain")
                 }))
               }
-            } else console.info(`${Cd} playable at ${nk} ms${bj?"":" (no renderer)"}`);
-            null === (xk = QM) || void 0 === xk || xk.playable({
-              at: nk,
-              sinceBoundMs: lk,
-              rendererBound: bj,
-              shownBy: qk
-            }), setTimeout(yj, 0), (0, JG.h)().catch((kk => {
-              console.error(`${Cd} item sprites didn't load, so item particles show the missing texture`, kk)
-            })), ex.c.warm()
-          }(kk), Rk && null !== jj && 0 !== (kk.headerWord(HQ.R.LoadSteps) & HQ.cb.MeshLanded) && (PM = jj), (0, Xx.n)(null !== jj && PM === jj && oM !== jj), (0, Xx.q)(null !== jj), (0, Xx.t)(null !== jj && oM === jj));
-          (0, PQ.O)(kk, {
-            worldgen: eZ,
-            mesh: lZ
+            } else console.info(`${gI} playable at ${LV} ms${uX?"":" (no renderer)"}`);
+            null === (fV = VM) || void 0 === fV || fV.playable({
+              at: LV,
+              sinceBoundMs: YV,
+              rendererBound: uX,
+              shownBy: oV
+            }), setTimeout(nX, 0), (0, fF.f)().catch((VV => {
+              console.error(`${gI} item sprites didn't load, so item particles show the missing texture`, VV)
+            })), Yf.b.warm()
+          }(VV), tV && null !== KX && 0 !== (VV.headerWord(lk.S.LoadSteps) & lk.bb.MeshLanded) && (tM = KX), (0, wf.l)(null !== KX && tM === KX && oM !== KX), (0, wf.p)(null !== KX), (0, wf.s)(null !== KX && oM === KX));
+          (0, qk.N)(VV, {
+            worldgen: Id,
+            mesh: Ld
           }),
-          function(kk) {
-            kk.forEachEvent(bc);
-            for (const mk of Kc) try {
-              (0, ac.d)(mk)
-            } catch (Lk) {
-              if ((0, JQ.h)(Lk)) {
-                kk.crashOn(PQ.j, Lk);
+          function(VV) {
+            VV.forEachEvent(Pl);
+            for (const GV of Sl) try {
+              (0, ul.c)(GV)
+            } catch (AV) {
+              if ((0, fk.i)(AV)) {
+                VV.crashOn(qk.k, AV);
                 break
               }
-              console.error(`${Ec} an input action listener threw`, Lk)
+              console.error(`${Zl} an input action listener threw`, AV)
             }
-            Kc.length = 0
-          }(kk), hk && (0, oG.d)();
-          return !kk.isStopped
-        }(kk, mk, "all" === Qk || Hk, hk, ck, xk)
+            Sl.length = 0
+          }(VV), iV && (0, oF.d)();
+          return !VV.isStopped
+        }(VV, GV, "all" === kV || KV, iV, lV, fV)
       } finally {
-        kj = xk, xk || (VZ = performance.now(), en())
+        zd = fV, fV || (vd = performance.now(), ML())
       }
     }
 
-    function Ee(kk) {
-      console.error(`${Cd} a frame-start listener threw`, kk)
+    function mj(VV) {
+      console.error(`${gI} a frame-start listener threw`, VV)
     }
 
-    function Ye() {
-      var kk, mk, Gk, Qk;
-      null === (kk = iZ) || void 0 === kk || kk.drain(Nd, Wd), null === (mk = uZ) || void 0 === mk || mk.drain(Nd), null === (Gk = DZ) || void 0 === Gk || Gk.drain(performance.now()), Aj(Nd), null === (Qk = vZ) || void 0 === Qk || Qk.drain()
+    function Dj() {
+      var VV, GV, FV, kV;
+      null === (VV = Od) || void 0 === VV || VV.drain(uI, rI), null === (GV = cd) || void 0 === GV || GV.drain(uI), null === (FV = pd) || void 0 === FV || FV.drain(performance.now()), HX(uI), null === (kV = Ad) || void 0 === kV || kV.drain()
     }
 
-    function Oe(kk) {
-      console.error(`${Cd} a before-frame listener threw`, kk)
+    function Cj(VV) {
+      console.error(`${gI} a before-frame listener threw`, VV)
     }
 
-    function Ke(kk) {
-      var mk, Gk;
-      const Qk = rd;
-      if (null === Qk) return;
-      if (Ne()) return void gM.shown();
-      const hk = gM.end(kk, performance.now());
-      if (null === hk) return;
+    function Uj(VV) {
+      var GV, FV;
+      const kV = nI;
+      if (null === kV) return;
+      if (rj()) return void RM.shown();
+      const iV = RM.end(VV, performance.now());
+      if (null === iV) return;
       const {
-        cause: ck,
-        census: xk,
-        loadSteps: Hk
-      } = Fe(Qk), Jk = {
-        cause: ck,
-        bound: 0 !== (Hk & HQ.ab.PlayerBound),
-        preload: 0 !== (Hk & HQ.ab.JoinPreload),
-        startupLoaded: mX(),
-        renderPending: null !== (mk = null === (Gk = Qk.lastHeader) || void 0 === Gk ? void 0 : Gk.renderPending) && void 0 !== mk ? mk : 0,
-        wait: Qk.readFirstViewWait(0, 0),
-        canvasEmpty: null !== kM && (0, gh.f)(kM.element, kM.canvas)
+        cause: lV,
+        census: fV,
+        loadSteps: KV
+      } = Hj(kV), yV = {
+        cause: lV,
+        bound: 0 !== (KV & lk.ab.PlayerBound),
+        preload: 0 !== (KV & lk.ab.JoinPreload),
+        startupLoaded: zj(),
+        renderPending: null !== (GV = null === (FV = kV.lastHeader) || void 0 === FV ? void 0 : FV.renderPending) && void 0 !== GV ? GV : 0,
+        wait: kV.readFirstViewWait(0, 0),
+        canvasEmpty: null !== bX && (0, ei.d)(bX.element, bX.canvas)
       };
-      Jk.bound && null === Jk.wait && console.warn(`${Cd} the first view's wait couldn't be read as the load ended: its report says lacked none`), (0, yQ.reportFirstViewUnshown)(CM, hk, Jk, xk, QZ), "hidden" !== kk && "pagehide" !== kk || (0, yQ.flushCrashReports)(om.c)
+      yV.bound && null === yV.wait && console.warn(`${gI} the first view's wait couldn't be read as the load ended: its report says lacked none`), (0, sk.reportFirstViewUnshown)(wM, iV, yV, fV, bI), "hidden" !== VV && "pagehide" !== VV || (0, sk.flushCrashReports)(OG.e)
     }
 
-    function be() {
-      document.hidden ? (iM = !0, Ke(Be())) : gM.pageShown(performance.now())
+    function Jj() {
+      document.hidden ? (AM = !0, Uj(uj())) : RM.pageShown(performance.now())
     }
 
-    function te() {
-      Ke(document.hidden ? Be() : "pagehide")
+    function Ej() {
+      Uj(document.hidden ? uj() : "pagehide")
     }
 
-    function Be() {
-      return (0, IQ.e)(performance.now()) ? "ad" : "hidden"
+    function uj() {
+      return (0, ck.c)(performance.now()) ? "ad" : "hidden"
     }
 
-    function Ne() {
-      var kk;
-      return !0 === (null === (kk = rd) || void 0 === kk ? void 0 : kk.isStopped) || OM || (0, tx.d)()
+    function rj() {
+      var VV;
+      return !0 === (null === (VV = nI) || void 0 === VV ? void 0 : VV.isStopped) || EM || (0, xf.g)()
     }
 
-    function We() {
-      var kk, mk, Gk;
-      return null !== (kk = null !== (mk = null === (Gk = pj) || void 0 === Gk ? void 0 : Gk.game) && void 0 !== mk ? mk : ej) && void 0 !== kk ? kk : ""
+    function Zj() {
+      var VV, GV, FV;
+      return null !== (VV = null !== (GV = null === (FV = eX) || void 0 === FV ? void 0 : FV.game) && void 0 !== GV ? GV : dX) && void 0 !== VV ? VV : ""
     }
 
-    function Ve() {
-      pM || (pM = !0, lM.start(performance.now(), document.hidden, cZ && null !== rd ? "core_ready" : "boot") && (qM = !0, document.addEventListener("visibilitychange", Ae), window.addEventListener("pagehide", ye), uM && (Jk.l.subscribe("leftPlayPage", (() => {
-        ze("left")
-      })), Jk.l.subscribe("joinFailed", (() => {
-        lM.done()
-      }))), (0, yQ.warmCrashCounts)()))
+    function Wj() {
+      gM || (gM = !0, eM.start(performance.now(), document.hidden, QI && null !== nI ? "core_ready" : "boot") && (YM = !0, document.addEventListener("visibilitychange", Sj), window.addEventListener("pagehide", Pj), BM && (yV.i.subscribe("leftPlayPage", (() => {
+        vj("left")
+      })), yV.i.subscribe("joinFailed", (() => {
+        eM.done()
+      }))), (0, sk.warmCrashCounts)()))
     }
 
-    function ze(kk) {
-      var mk, Gk;
-      if (Ne() || "left" !== kk && uM && !(0, iQ.f)(window.location.pathname)) return void lM.done();
-      const Qk = performance.now(),
-        hk = lM.end(kk, Qk);
-      if (null === hk) return;
-      const ck = null !== (mk = null === (Gk = (0, Mk.e)()) || void 0 === Gk ? void 0 : Gk.endedAt) && void 0 !== mk ? mk : null,
-        xk = (0, Mk.i)() ? "showing" : null !== ck && ck >= Qk - hk.waitedMs ? "shown" : "none";
-      (0, yQ.reportBootUnshown)(We(), hk, {
-        matchmaking: (0, cG.e)(),
-        pack: (0, Uk.b)(),
-        videoAd: xk
-      }, QZ), "hidden" !== kk && "pagehide" !== kk || (0, yQ.flushCrashReports)(om.c)
+    function vj(VV) {
+      var GV, FV;
+      if (rj() || "left" !== VV && BM && !(0, Tk.f)(window.location.pathname)) return void eM.done();
+      const kV = performance.now(),
+        iV = eM.end(VV, kV);
+      if (null === iV) return;
+      const lV = null !== (GV = null === (FV = (0, MV.d)()) || void 0 === FV ? void 0 : FV.endedAt) && void 0 !== GV ? GV : null,
+        fV = (0, MV.e)() ? "showing" : null !== lV && lV >= kV - iV.waitedMs ? "shown" : "none";
+      (0, sk.reportBootUnshown)(Zj(), iV, {
+        matchmaking: (0, kF.e)(),
+        pack: (0, eV.d)(),
+        videoAd: fV
+      }, bI), "hidden" !== VV && "pagehide" !== VV || (0, sk.flushCrashReports)(OG.e)
     }
 
-    function Ae() {
-      document.hidden ? ze("hidden") : lM.pageShown(performance.now())
+    function Sj() {
+      document.hidden ? vj("hidden") : eM.pageShown(performance.now())
     }
 
-    function ye() {
-      ze(document.hidden ? "hidden" : "pagehide")
+    function Pj() {
+      vj(document.hidden ? "hidden" : "pagehide")
     }
 
-    function Fe(kk) {
-      const mk = (0, mm.i)(),
-        Gk = (0, mm.p)(),
-        Qk = null === mk || null === Gk ? null : Gk.readDrawCensus(mk.api),
-        hk = kk.headerWord(HQ.R.LoadSteps);
+    function Hj(VV) {
+      const GV = (0, VG.g)(),
+        FV = (0, VG.u)(),
+        kV = null === GV || null === FV ? null : FV.readDrawCensus(GV.api),
+        iV = VV.headerWord(lk.S.LoadSteps);
       return {
-        cause: (0, Uh.m)(hk, Qk),
-        census: Qk,
-        loadSteps: hk
+        cause: (0, Ri.l)(iV, kV),
+        census: kV,
+        loadSteps: iV
       }
     }
-    const fe = {
+    const nj = {
+      PlaceWaitOut: "wasm_place_wait_out",
+      PlacedLateNear: "wasm_placed_late_near",
+      PlacedLateFar: "wasm_placed_late_far",
       WorldgenQueued: "wasm_worldgen_queued",
       WorldgenGenerated: "wasm_worldgen_generated",
       ChunkRequested: "wasm_chunk_requested",
@@ -10513,140 +10577,140 @@ export const modules = {
       TerrainDrawn: "wasm_terrain_drawn"
     };
 
-    function re(kk) {
-      return Object.entries(fe).filter((mk => {
-        let [Gk] = mk;
-        return 0 !== (kk & HQ.cb[Gk])
-      })).map((kk => {
-        let [, mk] = kk;
-        return mk
+    function xj(VV) {
+      return Object.entries(nj).filter((GV => {
+        let [FV] = GV;
+        return 0 !== (VV & lk.bb[FV])
+      })).map((VV => {
+        let [, GV] = VV;
+        return GV
       }))
     }
 
-    function se(kk) {
-      var mk;
-      if (dM) return void
-      function(kk) {
-        var mk;
-        const Gk = !0 === (null === (mk = Sj) || void 0 === mk ? void 0 : mk.activated) ? Sj.join : null,
-          Qk = MM.take(kk.headerWord(HQ.R.LoadSteps), {
-            activated: Gk,
-            joining: nj,
-            joined: null !== jj
+    function sj(VV) {
+      var GV;
+      if (fM) return void
+      function(VV) {
+        var GV;
+        const FV = !0 === (null === (GV = pX) || void 0 === GV ? void 0 : GV.activated) ? pX.join : null,
+          kV = IM.take(VV.headerWord(lk.S.LoadSteps), {
+            activated: FV,
+            joining: IX,
+            joined: null !== KX
           });
-        if (0 === Qk) return;
-        const hk = performance.now();
-        for (const ck of re(Qk))(0, Xk.y)(ck, hk)
-      }(kk);
-      if (null === nM && mX() && (nM = performance.now()), null === jj || 0 === (kk.headerWord(HQ.R.LoadSteps) & HQ.ab.PlayerBound) ? XM = null : XM ??= performance.now(), null === nj && null === jj) return;
-      null === nM || eM || (eM = !0, (0, Xk.O)("wasm_startup_loaded", nM));
-      let Gk = 0;
-      null !== jj ? Gk = -1 : !0 === (null === (mk = Sj) || void 0 === mk ? void 0 : mk.activated) && (Gk = ~HQ.cb.TerrainDrawn);
-      const Qk = kk.headerWord(HQ.R.LoadSteps) & Gk & ~jM;
-      if (0 === Qk) return;
-      jM |= Qk;
-      const hk = performance.now();
-      0 !== (Qk & HQ.cb.PlayerChunk) && (lM.done(), gM.playerChunk(hk, document.hidden), CM = We(), (0, yQ.warmCrashCounts)());
-      for (const ck of re(Qk))(0, Xk.O)(ck, hk)
+        if (0 === kV) return;
+        const iV = performance.now();
+        for (const lV of xj(kV))(0, RV.H)(lV, iV)
+      }(VV);
+      if (null === dM && zj() && (dM = performance.now()), null === KX || 0 === (VV.headerWord(lk.S.LoadSteps) & lk.ab.PlayerBound) ? MM = null : MM ??= performance.now(), null === IX && null === KX) return;
+      null === dM || XM || (XM = !0, (0, RV.X)("wasm_startup_loaded", dM));
+      let FV = 0;
+      null !== KX ? FV = -1 : !0 === (null === (GV = pX) || void 0 === GV ? void 0 : GV.activated) && (FV = ~lk.bb.TerrainDrawn);
+      const kV = VV.headerWord(lk.S.LoadSteps) & FV & ~yM;
+      if (0 === kV) return;
+      yM |= kV;
+      const iV = performance.now();
+      0 !== (kV & lk.bb.PlayerChunk) && (eM.done(), RM.playerChunk(iV, document.hidden), wM = Zj(), (0, sk.warmCrashCounts)());
+      for (const lV of xj(kV))(0, RV.X)(lV, iV)
     }
 
-    function kX() {
-      return bj && mX()
+    function Nj() {
+      return uX && zj()
     }
 
-    function mX() {
-      return aZ && GX()
+    function zj() {
+      return Bd && bj()
     }
 
-    function GX() {
-      return null === iZ || iZ.startupDone
+    function bj() {
+      return null === Od || Od.startupDone
     }
 
-    function QX(kk, mk) {
-      const Gk = MZ;
-      (null === Gk || void 0 === Gk ? void 0 : Gk.conn) === kk ? hX(Gk, mk) : Hj++
+    function hj(VV, GV) {
+      const FV = Kd;
+      (null === FV || void 0 === FV ? void 0 : FV.conn) === VV ? Qj(FV, GV) : kX++
     }
 
-    function hX(kk, mk) {
+    function Qj(VV, GV) {
       const {
-        ws: Gk
-      } = kk;
-      return Gk.readyState === WebSocket.OPEN ? (Gk.send(mk), !0) : Gk.readyState === WebSocket.CONNECTING && kk.pendingBytes + mk.byteLength <= Yd ? (kk.pending.push(mk.slice()), kk.pendingBytes += mk.byteLength, !0) : (Hj++, !1)
+        ws: FV
+      } = VV;
+      return FV.readyState === WebSocket.OPEN ? (FV.send(GV), !0) : FV.readyState === WebSocket.CONNECTING && VV.pendingBytes + GV.byteLength <= mI ? (VV.pending.push(GV.slice()), VV.pendingBytes += GV.byteLength, !0) : (kX++, !1)
     }
 
-    function cX() {
-      return null !== jj && kX()
+    function VR() {
+      return null !== KX && Nj()
     }
 
-    function xX() {
-      var kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk, dk, Zk, jk, Mk, nk, ek, Xk, Uk, gk, lk;
-      OM = !0, TM.stop(), IM.end(), (0, IH.endLookDebugTake)(), yH = null, Fn(), (0, km.O)().unlockPointer(), (0, km.L)(null), null === (kk = LZ) || void 0 === kk || kk(), LZ = null, null === (mk = (0, mm.p)()) || void 0 === mk || mk.followCursorAim(null), (0, oG.D)(), (0, mm.g)(), GZ.stop(), null === (Gk = xM) || void 0 === Gk || Gk(), xM = null, null === (Qk = HM) || void 0 === Qk || Qk(), HM = null, null === (hk = JM) || void 0 === hk || hk(), JM = null, (0, Ix.n)(), oH(null), null === (ck = mM) || void 0 === ck || ck.stop(), mM = null, null === (xk = GM) || void 0 === xk || xk.stop(), GM = null, (0, oh.e)(null), null === (Hk = nZ) || void 0 === Hk || Hk(), nZ = null, null === (Jk = eZ) || void 0 === Jk || Jk.stop(), eZ = null, null === (dk = lZ) || void 0 === dk || dk.stop(), lZ = null, null !== (Zk = kZ) && void 0 !== Zk && null !== (jk = Zk.textures) && void 0 !== jk && jk.assets && (0, Cx.l)(null), null === (Mk = kZ) || void 0 === Mk || Mk.stop(), kZ = null, mZ = null;
-      const pk = pZ;
-      pZ = null, pk && (pk.stop(), CX(pk)), null === (nk = uZ) || void 0 === nk || nk.dispose(), uZ = null, null === (ek = DZ) || void 0 === ek || ek.dispose(), DZ = null, iZ = null, null === (Xk = TZ) || void 0 === Xk || Xk(), TZ = null, null === (Uk = RZ) || void 0 === Uk || Uk(), RZ = null, null !== rZ && (clearTimeout(rZ), rZ = null), null === (gk = PZ) || void 0 === gk || gk.stop(), PZ = null, dn(), Px.c.release(), Bn();
-      const qk = vZ;
-      vZ = null;
+    function GR() {
+      var VV, GV, FV, kV, iV, lV, fV, KV, yV, IV, dV, XV, MV, LV, jV, RV, eV, gV, YV;
+      EM = !0, cM.stop(), TM.end(), (0, oK.endLookDebugTake)(), vK = null, HL(), (0, QV.B)().unlockPointer(), (0, QV.A)(null), null === (VV = od) || void 0 === VV || VV(), od = null, null === (GV = (0, VG.u)()) || void 0 === GV || GV.followCursorAim(null), (0, oF.R)(), (0, VG.f)(), zI.stop(), null === (FV = kM) || void 0 === FV || FV(), kM = null, null === (kV = iM) || void 0 === kV || kV(), iM = null, null === (iV = lM) || void 0 === iV || iV(), lM = null, (0, Cf.p)(), null === (lV = hX) || void 0 === lV || lV.stop(), hX = null, null === (fV = QX) || void 0 === fV || fV.stop(), QX = null, (0, Oi.q)(null), null === (KV = yd) || void 0 === KV || KV(), yd = null, null === (yV = Id) || void 0 === yV || yV.stop(), Id = null, null === (IV = Ld) || void 0 === IV || IV.stop(), Ld = null, null !== (dV = sI) && void 0 !== dV && null !== (XV = dV.textures) && void 0 !== XV && XV.assets && (0, Tf.j)(null), null === (MV = sI) || void 0 === MV || MV.stop(), sI = null, NI = null;
+      const wV = jd;
+      jd = null, wV && (wV.stop(), gR(wV)), null === (LV = cd) || void 0 === LV || LV.dispose(), cd = null, null === (jV = pd) || void 0 === jV || jV.dispose(), pd = null, Od = null, null === (RV = qd) || void 0 === RV || RV(), qd = null, null === (eV = Yd) || void 0 === eV || eV(), Yd = null, null !== sd && (clearTimeout(sd), sd = null), null === (gV = wd) || void 0 === gV || gV.stop(), wd = null, KL(), Bf.b.release(), uL();
+      const oV = Ad;
+      Ad = null;
       try {
-        null === qk || void 0 === qk || qk.dispose()
-      } catch (Ck) {
-        console.warn(`${Cd} the sky's images didn't release`, Ck)
-      }(0, Ux.i)(null), null === (lk = Fd) || void 0 === lk || lk.pagePreviews().endSession(null === (0, Vm.n)())
+        null === oV || void 0 === oV || oV.dispose()
+      } catch (OV) {
+        console.warn(`${gI} the sky's images didn't release`, OV)
+      }(0, of.h)(null), null === (YV = PI) || void 0 === YV || YV.pagePreviews().endSession(null === (0, PG.s)())
     }
 
-    function HX(kk) {
-      if (!(0, dk.h)() || null !== NM) return;
-      let mk = null,
-        Gk = null,
-        Qk = !1,
-        hk = !1;
-      const ck = {
+    function FR(VV) {
+      if (!(0, IV.f)() || null !== vM) return;
+      let GV = null,
+        FV = null,
+        kV = !1,
+        iV = !1;
+      const lV = {
         cancel: () => {
-          var kk;
-          Qk = !0, hk || (0, Ix.c)().releaseHeld(), null !== mk && (clearTimeout(mk), mk = null), null === (kk = Gk) || void 0 === kk || kk(), Gk = null, NM === ck && (NM = null)
+          var VV;
+          kV = !0, iV || (0, Cf.d)().releaseHeld(), null !== GV && (clearTimeout(GV), GV = null), null === (VV = FV) || void 0 === VV || VV(), FV = null, vM === lV && (vM = null)
         }
       };
-      NM = ck;
-      let xk = performance.now();
-      const Hk = () => {
-          mk = setTimeout(Jk, 500)
+      vM = lV;
+      let fV = performance.now();
+      const KV = () => {
+          GV = setTimeout(yV, 500)
         },
-        Jk = () => {
-          var Jk, Zk;
-          if (mk = null, Qk) return;
-          const jk = (Mk = function(kk) {
-            var mk, Gk;
-            const Qk = rd;
+        yV = () => {
+          var yV, dV;
+          if (GV = null, kV) return;
+          const XV = (MV = function(VV) {
+            var GV, FV;
+            const kV = nI;
             return {
-              on: (0, dk.h)(),
-              playPage: uM,
-              sessionLive: cZ && null !== Qk && !Qk.isStopped && !OM && !BM,
-              inGame: null !== jj || null !== nj || null !== Sj,
-              replay: kk,
-              leaveShown: null !== aj || null !== qj,
-              socketOpen: null !== MZ && !MZ.left,
-              leaveUnwalked: hj || kj || sZ,
-              previewsOpen: null !== Fd && !Fd.pagePreviews().canDropInstance(),
-              previewsStopped: null !== (mk = null === (Gk = Fd) || void 0 === Gk ? void 0 : Gk.pagePreviews().isStopped) && void 0 !== mk && mk,
-              loaderCan: (0, zm.d)()
+              on: (0, IV.f)(),
+              playPage: BM,
+              sessionLive: QI && null !== kV && !kV.isStopped && !EM && !WM,
+              inGame: null !== KX || null !== IX || null !== pX,
+              replay: VV,
+              leaveShown: null !== mX || null !== gX,
+              socketOpen: null !== Kd && !Kd.left,
+              leaveUnwalked: VX || zd || Nd,
+              previewsOpen: null !== PI && !PI.pagePreviews().canDropInstance(),
+              previewsStopped: null !== (GV = null === (FV = PI) || void 0 === FV ? void 0 : FV.pagePreviews().isStopped) && void 0 !== GV && GV,
+              loaderCan: (0, HG.e)()
             }
-          }(kk())).on ? Mk.playPage ? Mk.sessionLive ? Mk.inGame ? {
+          }(VV())).on ? MV.playPage ? MV.sessionLive ? MV.inGame ? {
             reason: "inGame",
             wait: "never"
-          } : Mk.replay ? {
+          } : MV.replay ? {
             reason: "replay",
             wait: "never"
-          } : Mk.leaveShown ? {
+          } : MV.leaveShown ? {
             reason: "leaveShown",
             wait: "never"
-          } : Mk.loaderCan ? Mk.previewsStopped ? {
+          } : MV.loaderCan ? MV.previewsStopped ? {
             reason: "previewsStopped",
             wait: "never"
-          } : Mk.socketOpen ? {
+          } : MV.socketOpen ? {
             reason: "socketOpen",
             wait: "poll"
-          } : Mk.leaveUnwalked ? {
+          } : MV.leaveUnwalked ? {
             reason: "leaveUnwalked",
             wait: "poll"
-          } : Mk.previewsOpen ? {
+          } : MV.previewsOpen ? {
             reason: "previewsOpen",
             wait: "previews"
           } : null : {
@@ -10662,609 +10726,616 @@ export const modules = {
             reason: "off",
             wait: "never"
           };
-          var Mk;
-          if (null === jk) return hk = !0, ck.cancel(), void
+          var MV;
+          if (null === XV) return iV = !0, lV.cancel(), void
           function() {
-            var kk, mk, Gk, Qk, hk, ck, xk, Hk;
-            const Jk = rd;
-            if (null === Jk) return;
-            const dk = performance.now();
-            let Zk = null;
+            var VV, GV, FV, kV, iV, lV, fV, KV;
+            const yV = nI;
+            if (null === yV) return;
+            const IV = performance.now();
+            let dV = null;
             try {
-              Zk = (0, Vm.o)()
+              dV = (0, PG.v)()
             } catch {
-              Zk = null
+              dV = null
             }
-            const jk = null === Zk ? 0 : Zk.buffer.byteLength / 1048576;
-            Jk.retire(), xX(), null === (kk = tM) || void 0 === kk || kk(), tM = null;
-            const Mk = null === (mk = null === (Gk = Fd) || void 0 === Gk ? void 0 : Gk.pagePreviews().dropInstance()) || void 0 === mk || mk;
-            null === (Qk = bM) || void 0 === Qk || null === (hk = Qk.__destroy_into_raw) || void 0 === hk || hk.call(Qk), bM = null, rd = null, hZ = null, Nd = null, Wd = null, bj = !1, Wj = null, (0, PG.f)(null), tj = null, kM = null, wZ = null, aZ = !1, mn.forgetInstance(), null === (ck = Fd) || void 0 === ck || ck.pageBuiltInAnimationPack().forgetInstance(), null === (xk = zG.wasmNetReady) || void 0 === xk || xk.call(zG, (() => 0)), delete window[GH], qZ = null;
-            const nk = wM;
-            if (wM = null, EM = null === nk ? 0 : SG(nk), null === (Hk = aM) || void 0 === Hk || Hk.remove(), aM = null, !Mk) return void Ze("the previews kept the page's renderer as the core recycled");
+            const XV = null === dV ? 0 : dV.buffer.byteLength / 1048576;
+            yV.retire(), GR(), null === (VV = ZM) || void 0 === VV || VV(), ZM = null;
+            const MV = null === (GV = null === (FV = PI) || void 0 === FV ? void 0 : FV.pagePreviews().dropInstance()) || void 0 === GV || GV;
+            null === (kV = rM) || void 0 === kV || null === (iV = kV.__destroy_into_raw) || void 0 === iV || iV.call(kV), rM = null, nI = null, hI = null, uI = null, rI = null, uX = !1, vX = null, (0, tF.i)(null), rX = null, bX = null, md = null, Bd = !1, QM.forgetInstance(), null === (lV = PI) || void 0 === lV || lV.pageBuiltInAnimationPack().forgetInstance(), null === (fV = HF.wasmNetReady) || void 0 === fV || fV.call(HF, (() => 0)), delete window[KK], Rd = null;
+            const LV = CM;
+            if (CM = null, UM = null === LV ? 0 : aF(LV), null === (KV = DM) || void 0 === KV || KV.remove(), DM = null, !MV) return void lj("the previews kept the page's renderer as the core recycled");
             try {
-              var ek;
-              null === (ek = Zk) || void 0 === ek || ek.grow(0)
-            } catch (Xk) {
-              console.warn(`${Cd} the old core's memory would not detach its views`, Xk)
+              var jV;
+              null === (jV = dV) || void 0 === jV || jV.grow(0)
+            } catch (RV) {
+              console.warn(`${gI} the old core's memory would not detach its views`, RV)
             }
-            if ((0, HH.l)(), !(0, zm.s)()) return void Ze("the loader kept the core's instance as it recycled");
-            Zk = null, cZ = !1, JZ = HZ(), OM = !1, BM = !0, WM++, GZ.resume(), (0, tx.b)(), globalThis.__bloxdCoreRecycles = WM, console.info(`${Cd} core recycled: ${jk.toFixed(1)} MiB wasm memory dropped in ${Math.round(performance.now()-dk)} ms`)
+            if ((0, MK.i)(), !(0, HG.q)()) return void lj("the loader kept the core's instance as it recycled");
+            dV = null, QI = !1, Fd = Gd(), EM = !1, WM = !0, SM++, zI.resume(), (0, xf.d)(), globalThis.__bloxdCoreRecycles = SM, console.info(`${gI} core recycled: ${XV.toFixed(1)} MiB wasm memory dropped in ${Math.round(performance.now()-IV)} ms`)
           }();
-          const nk = null !== (Jk = null === (Zk = Fd) || void 0 === Zk ? void 0 : Zk.pagePreviews()) && void 0 !== Jk ? Jk : null;
-          if ("previews" !== jk.wait || null === nk) return "poll" !== jk.wait || performance.now() - xk >= 15e3 ? (ck.cancel(), void console.info(`${Cd} core kept: ${jk.reason}`)) : void Hk();
-          Gk = nk.onIdle((() => {
-            Gk = null, Qk || (xk = performance.now(), Hk())
+          const LV = null !== (yV = null === (dV = PI) || void 0 === dV ? void 0 : dV.pagePreviews()) && void 0 !== yV ? yV : null;
+          if ("previews" !== XV.wait || null === LV) return "poll" !== XV.wait || performance.now() - fV >= 15e3 ? (lV.cancel(), void console.info(`${gI} core kept: ${XV.reason}`)) : void KV();
+          FV = LV.onIdle((() => {
+            FV = null, kV || (fV = performance.now(), KV())
           }))
         };
-      (0, dk.e)().then((kk => {
-        if (!Qk) {
-          if (null !== kk) return ck.cancel(), void console.info(`${Cd} core kept: ${kk}`);
-          xk = performance.now(), Hk()
+      (0, IV.d)().then((VV => {
+        if (!kV) {
+          if (null !== VV) return lV.cancel(), void console.info(`${gI} core kept: ${VV}`);
+          fV = performance.now(), KV()
         }
       }))
     }
 
-    function JX() {
-      GZ.freeSounds()
+    function kR() {
+      zI.freeSounds()
     }
 
-    function dX() {
-      var kk;
-      if (null === (kk = NM) || void 0 === kk || kk.cancel(), !BM) return;
-      BM = !1;
-      const mk = performance.now();
-      sM(KM, (() => {})), JZ.then((kk => {
-        console.info(`${Cd} core rebooted after recycle ${WM}: ${null===kk?"failed":"running"} in ${Math.round(performance.now()-mk)} ms`)
+    function iR() {
+      var VV;
+      if (null === (VV = vM) || void 0 === VV || VV.cancel(), !WM) return;
+      WM = !1;
+      const GV = performance.now();
+      bM(uM, (() => {})), Fd.then((VV => {
+        console.info(`${gI} core rebooted after recycle ${SM}: ${null===VV?"failed":"running"} in ${Math.round(performance.now()-GV)} ms`)
       }))
     }
 
-    function ZX(kk, mk) {
-      var Gk, Qk;
-      const hk = null !== (Gk = null === (Qk = pZ) || void 0 === Qk ? void 0 : Qk.details()) && void 0 !== Gk ? Gk : {},
-        ck = kk.site === Rd || kk.site === Pd || kk.site === yQ.RENDER_RELOAD_SITE || kk.site === Ld ? kk.error instanceof WebAssembly.RuntimeError || kk.error instanceof UQ.d : !(0, qQ.N)(kk.error) && (0, PQ.L)(kk);
-      ck && kk.error instanceof Error && (0, Vm.O)(kk.error);
-      const xk = ck || kk.site === PQ.x ? (0, yQ.readTrap)(kk.error) : null,
-        Hk = null !== xk && (0, ZQ.d)(xk.kind, xk.refusedBytes) ? xk.refusedBytes : 0,
-        Jk = (0, WQ.l)(),
-        dk = null === qZ ? (0, jx.p)(function() {
+    function lR(VV, GV) {
+      var FV, kV;
+      const iV = null !== (FV = null === (kV = jd) || void 0 === kV ? void 0 : kV.details()) && void 0 !== FV ? FV : {},
+        lV = VV.site === wI || VV.site === oI || VV.site === sk.RENDER_RELOAD_SITE || VV.site === OI ? VV.error instanceof WebAssembly.RuntimeError || VV.error instanceof jk.e : !(0, Yk.E)(VV.error) && (0, qk.J)(VV);
+      lV && VV.error instanceof Error && (0, PG.R)(VV.error);
+      const fV = lV || VV.site === qk.z ? (0, sk.readTrap)(VV.error) : null,
+        KV = null !== fV && (0, yk.f)(fV.kind, fV.refusedBytes) ? fV.refusedBytes : 0,
+        yV = (0, Pk.l)(),
+        IV = null === Rd ? (0, Rf.p)(function() {
           try {
-            return (0, Vm.o)().buffer.byteLength
+            return (0, PG.v)().buffer.byteLength
           } catch {
             return 0
           }
-        }(), Hk, Jk) : qZ.ceilingMayRefuse(Hk, Jk),
-        Zk = Hk > 0 && !dk && je() && !(0, tx.d)() ? (0, WQ.o)() : void 0;
-      var jk;
-      if (xX(), (0, tx.d)()) return SM.releaseNow(), console.warn(`${Cd} the session stopped at ${kk.site} as the page reloads`, kk.error), void((0, qQ.N)(kk.error) || (null === (jk = kk.header) || void 0 === jk ? void 0 : jk.lastError) === xQ.ab.CoreBusy || (0, yQ.reportStoppedCore)(kk, mk, xk, {
-        memoryDetails: hk,
-        memoryStep: Zk
+        }(), KV, yV) : Rd.ceilingMayRefuse(KV, yV),
+        dV = KV > 0 && !IV && fj() && !(0, xf.g)() ? (0, Pk.m)() : void 0;
+      var XV;
+      if (GR(), (0, xf.g)()) return aM.releaseNow(), console.warn(`${gI} the session stopped at ${VV.site} as the page reloads`, VV.error), void((0, Yk.E)(VV.error) || (null === (XV = VV.header) || void 0 === XV ? void 0 : XV.lastError) === ik.W.CoreBusy || (0, sk.reportStoppedCore)(VV, GV, fV, {
+        memoryDetails: iV,
+        memoryStep: dV
       }));
-      (0, yQ.showCrash)(kk, mk, xk, {
-        memoryDetails: hk,
-        memoryStep: Zk
+      (0, sk.showCrash)(VV, GV, fV, {
+        memoryDetails: iV,
+        memoryStep: dV
       })
     }
 
-    function jX(kk) {
-      var mk, Gk;
+    function fR(VV) {
+      var GV, FV;
       let {
-        text: Qk,
-        reload: hk,
-        stillBlocked: ck
-      } = kk;
-      if (YM) return;
-      YM = !0, lM.done(), (0, mh.gb)(), null === (mk = aj) || void 0 === mk || mk.abort(), aj = null, Px.c.release();
-      const xk = uM ? null !== (Gk = Qk.cancel) && void 0 !== Gk ? Gk : "general:back" : null;
-      !async function(kk, mk, Gk) {
-        let Qk = kk;
-        for (; await bm(Qk) && mk;) {
-          if (null === Gk || DG(!1) || DG(!0)) return void(0, om.f)();
-          Qk = Gk
+        text: kV,
+        reload: iV,
+        stillBlocked: lV
+      } = VV;
+      if (JM) return;
+      JM = !0, eM.done(), (0, Vi.gb)(), null === (GV = mX) || void 0 === GV || GV.abort(), mX = null, Bf.b.release();
+      const fV = BM ? null !== (FV = kV.cancel) && void 0 !== FV ? FV : "general:back" : null;
+      !async function(VV, GV, FV) {
+        let kV = VV;
+        for (; await rG(kV) && GV;) {
+          if (null === FV || mF(!1) || mF(!0)) return void(0, OG.l)();
+          kV = FV
         }
-        uM && (0, om.e)("/")
+        BM && (0, OG.i)("/")
       }({
-        ...Qk,
-        cancel: xk
-      }, hk, null === ck ? null : {
-        ...ck,
-        cancel: xk
+        ...kV,
+        cancel: fV
+      }, iV, null === lV ? null : {
+        ...lV,
+        cancel: fV
       })
     }
 
-    function MX(kk, mk) {
-      const Gk = performance.now();
-      return !(Gk - cj[kk] < Od) && (cj[kk] = Gk, console.warn(`${Cd} ${mk}`), !0)
+    function KR(VV, GV) {
+      const FV = performance.now();
+      return !(FV - GX[VV] < DI) && (GX[VV] = FV, console.warn(`${gI} ${GV}`), !0)
     }
 
-    function nX(kk) {
+    function yR(VV) {
       const {
-        input: mk,
-        net: Gk,
-        worker: Qk
-      } = kk.rings, hk = kk.optionsDropped, ck = mk.dropped + hk + Gk.dropped + Qk.dropped + Hj;
-      ck !== xj && MX("dropped", `${ck} records dropped so far (input ${mk.dropped}, options ${hk}, net ${Gk.dropped}, worker ${Qk.dropped}, net-out ${Hj})`) && (xj = ck)
+        input: GV,
+        net: FV,
+        worker: kV
+      } = VV.rings, iV = VV.optionsDropped, lV = GV.dropped + iV + FV.dropped + kV.dropped + kX;
+      lV !== FX && KR("dropped", `${lV} records dropped so far (input ${GV.dropped}, options ${iV}, net ${FV.dropped}, worker ${kV.dropped}, net-out ${kX})`) && (FX = lV)
     }
 
-    function eX() {
-      var kk, mk;
-      const Gk = (0, kh.f)();
-      if (null === Gk) return null;
-      const Qk = (0, ix.i)((0, eh.h)(Gk), (0, Ix.c)().distanceCeiling());
+    function IR() {
+      var VV, GV;
+      const FV = (0, Qk.e)();
+      if (null === FV) return null;
+      const kV = (0, Df.k)((0, Li.f)(FV), (0, Cf.d)().distanceCeiling());
       return {
-        ...Qk,
-        horizontal: Math.min(Qk.horizontal, null !== (kk = null === (mk = pZ) || void 0 === mk ? void 0 : mk.shedDistanceInUse()) && void 0 !== kk ? kk : 1 / 0)
+        ...kV,
+        horizontal: Math.min(kV.horizontal, null !== (VV = null === (GV = jd) || void 0 === GV ? void 0 : GV.shedDistanceInUse()) && void 0 !== VV ? VV : 1 / 0)
       }
     }
 
-    function XX(kk) {
-      var mk;
-      return (null === (mk = wM) || void 0 === mk ? void 0 : mk.surface) === kk
+    function dR(VV) {
+      var GV;
+      return (null === (GV = CM) || void 0 === GV ? void 0 : GV.surface) === VV
     }
-    const UX = new WeakSet;
 
-    function gX(kk) {
-      var mk, Gk;
+    function XR() {
+      (0, AF.l)() && RX()
+    }
+    const MR = new WeakSet;
+
+    function LR(VV) {
+      var GV, FV;
       return {
-        samples: bj ? sj : null,
-        sunShadows: kk,
-        renderDistance: null !== (mk = null === (Gk = eX()) || void 0 === Gk ? void 0 : Gk.horizontal) && void 0 !== mk ? mk : null
+        samples: uX ? zX : null,
+        sunShadows: VV,
+        renderDistance: null !== (GV = null === (FV = IR()) || void 0 === FV ? void 0 : FV.horizontal) && void 0 !== GV ? GV : null
       }
     }
 
-    function lX(kk) {
-      ej = kk, (0, mh.V)()
+    function jR(VV) {
+      dX = VV, (0, Vi.X)()
     }
 
-    function pX() {
-      var kk, mk, Gk;
-      const Qk = eX();
+    function RR() {
+      var VV, GV, FV;
+      const kV = IR();
       return {
-        ...null === (kk = pZ) || void 0 === kk ? void 0 : kk.pageKillSnapshot(),
-        renderDistance: null !== (mk = null === Qk || void 0 === Qk ? void 0 : Qk.horizontal) && void 0 !== mk ? mk : null,
-        renderDistanceVertical: null !== (Gk = null === Qk || void 0 === Qk ? void 0 : Qk.vertical) && void 0 !== Gk ? Gk : null,
-        chunkCap: CZ,
-        budgetBasis: oZ,
-        renderBackend: (0, tx.G)(),
-        adPreload: Xj,
-        ...(0, Ix.c)().snapshot(),
-        ...WM > 0 && {
-          coreRecycles: WM
+        ...null === (VV = jd) || void 0 === VV ? void 0 : VV.pageKillSnapshot(),
+        renderDistance: null !== (GV = null === kV || void 0 === kV ? void 0 : kV.horizontal) && void 0 !== GV ? GV : null,
+        renderDistanceVertical: null !== (FV = null === kV || void 0 === kV ? void 0 : kV.vertical) && void 0 !== FV ? FV : null,
+        chunkCap: ed,
+        budgetBasis: gd,
+        renderBackend: (0, xf.O)(),
+        adPreload: XX,
+        ...(0, Cf.d)().snapshot(),
+        ...SM > 0 && {
+          coreRecycles: SM
         },
-        ...(0, rk.f)(),
-        ...(0, QH.g)(),
-        ...(0, Gh.d)(ej)
+        ...(0, bV.h)(),
+        ...(0, yK.d)(),
+        ...(0, Gi.e)(dX)
       }
     }
 
-    function qX() {
-      var kk, mk, Gk, Qk;
-      if (null === pZ) return BM ? function() {
-        const kk = new nH.d(null, {
+    function eR() {
+      var VV, GV, FV, kV;
+      if (null === jd) return WM ? function() {
+        const VV = new YK.e(null, {
             storedChunks: () => 0,
-            gpuBytes: () => EM,
-            jsHeapBytes: nH.j,
-            jsHeapFloorBytes: (0, nH.h)((0, ch.e)())
+            gpuBytes: () => UM,
+            jsHeapBytes: YK.m,
+            jsHeapFloorBytes: (0, YK.k)((0, ii.c)())
           }),
-          mk = (0, Vm.M)() ? (0, Vm.o)().buffer.byteLength : 0;
-        return kk.read(mk), {
-          wasmMainMiB: Math.round(mk / 1048576 * 10) / 10,
+          GV = (0, PG.Q)() ? (0, PG.v)().buffer.byteLength : 0;
+        return VV.read(GV), {
+          wasmMainMiB: Math.round(GV / 1048576 * 10) / 10,
           wasmWorkersMiB: 0,
-          coreRecycles: WM,
-          ...kk.snapshot(),
-          renderBackend: (0, tx.G)(),
+          coreRecycles: SM,
+          ...VV.snapshot(),
+          renderBackend: (0, xf.O)(),
           dpr: window.devicePixelRatio
         }
       }() : {};
-      const hk = null !== (kk = null === (mk = kM) || void 0 === mk ? void 0 : mk.canvas) && void 0 !== kk ? kk : null;
+      const iV = null !== (VV = null === (GV = bX) || void 0 === GV ? void 0 : GV.canvas) && void 0 !== VV ? VV : null;
       return {
-        ...pZ.pageKillSnapshot(),
-        renderBackend: (0, tx.G)(),
-        canvasW: null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.width) && void 0 !== Gk ? Gk : null,
-        canvasH: null !== (Qk = null === hk || void 0 === hk ? void 0 : hk.height) && void 0 !== Qk ? Qk : null,
-        canvasMP: null === hk ? null : Math.round(hk.width * hk.height / 1e5) / 10,
+        ...jd.pageKillSnapshot(),
+        renderBackend: (0, xf.O)(),
+        canvasW: null !== (FV = null === iV || void 0 === iV ? void 0 : iV.width) && void 0 !== FV ? FV : null,
+        canvasH: null !== (kV = null === iV || void 0 === iV ? void 0 : iV.height) && void 0 !== kV ? kV : null,
+        canvasMP: null === iV ? null : Math.round(iV.width * iV.height / 1e5) / 10,
         dpr: window.devicePixelRatio,
-        msaa: null === hk ? null : sj,
-        ...WM > 0 && {
-          coreRecycles: WM
+        msaa: null === iV ? null : zX,
+        ...SM > 0 && {
+          coreRecycles: SM
         }
       }
     }
 
-    function CX(kk) {
-      var mk;
-      console.info(`${Cd} wasm memory at the session's end`, kk.details());
+    function gR(VV) {
+      var GV;
+      console.info(`${gI} wasm memory at the session's end`, VV.details());
       const {
-        wasmMainMiB: Gk,
-        wasmWorkersMiB: Qk,
-        peakStoredChunks: hk
-      } = kk.pageKillSnapshot(), ck = navigator.deviceMemory;
-      (0, lk.logClientMeasurement)("wasm_memory_end", {
-        wasmMainMiB: Gk,
-        wasmWorkersMiB: Qk,
-        peakStoredChunks: hk
+        wasmMainMiB: FV,
+        wasmWorkersMiB: kV,
+        peakStoredChunks: iV
+      } = VV.pageKillSnapshot(), lV = navigator.deviceMemory;
+      (0, YV.logClientMeasurement)("wasm_memory_end", {
+        wasmMainMiB: FV,
+        wasmWorkersMiB: kV,
+        peakStoredChunks: iV
       }, {
         client: "wasm",
-        renderBackend: null !== (mk = (0, tx.G)()) && void 0 !== mk ? mk : "none",
-        os: (0, Qh.getOperatingSystem)(),
-        deviceMemory: String(null !== ck && void 0 !== ck ? ck : "unreported")
+        renderBackend: null !== (GV = (0, xf.O)()) && void 0 !== GV ? GV : "none",
+        os: (0, Fi.getOperatingSystem)(),
+        deviceMemory: String(null !== lV && void 0 !== lV ? lV : "unreported")
       })
     }
 
-    function oX() {
-      null !== pZ && (pZ.refreshStats(), CX(pZ))
+    function YR() {
+      null !== jd && (jd.refreshStats(), gR(jd))
     }
 
-    function RX(kk, mk) {
-      if (!kk.isStopped) try {
-        mk()
-      } catch (Gk) {
-        kk.crash(PQ.A, Gk)
+    function wR(VV, GV) {
+      if (!VV.isStopped) try {
+        GV()
+      } catch (FV) {
+        VV.crash(qk.A, FV)
       }
     }
 
-    function PX() {
-      return XZ ??= Gk.e(97).then((() => Gk(55400))).catch((kk => {
-        throw XZ = null, kk
-      })), XZ
+    function oR() {
+      return dd ??= FV.e(97).then((() => FV(55282))).catch((VV => {
+        throw dd = null, VV
+      })), dd
     }
-    async function LX() {
+    async function OR() {
       const {
-        createWorldgenWorker: kk,
-        worldgenWorkerReady: mk
-      } = await PX();
-      return await mk(), kk
+        createWorldgenWorker: VV,
+        worldgenWorkerReady: GV
+      } = await oR();
+      return await GV(), VV
     }
 
-    function iX(kk) {
-      var mk;
-      null === (mk = XZ) || void 0 === mk || mk.then(kk, (() => {}))
+    function tR(VV) {
+      var GV;
+      null === (GV = dd) || void 0 === GV || GV.then(VV, (() => {}))
     }
-    const IX = {
-      joined: () => jj,
-      halted: () => OM
-    };
+    const qR = {
+        joined: () => KX,
+        halted: () => EM
+      },
+      AR = {
+        count: 0
+      };
 
-    function TX() {
-      return performance.now() - Math.max(VZ, zZ) >= Kd
-    }
-
-    function vX(kk) {
-      const mk = document.hidden || fZ ? "all" : "budget";
-      fZ = !0;
-      const Gk = we(kk, !1, mk, !0, "starved");
-      var Qk;
-      Gk && (nX(kk), null === (Qk = pZ) || void 0 === Qk || Qk.afterFrame());
-      return Gk
+    function TR() {
+      return performance.now() - Math.max(vd, Sd) >= CI
     }
 
-    function SX(kk) {
-      kk.isStopped || 0 === kk.rings.net.cursor || TX() && !vX(kk) || kk.rings.net.cursor > 0 && performance.now() - zZ >= Kd / 2 && function(kk) {
-        rZ ??= setTimeout((() => {
-          rZ = null, SX(kk)
-        }), Kd)
-      }(kk)
+    function cR(VV) {
+      const GV = document.hidden || xd ? "all" : "budget";
+      xd = !0;
+      const FV = Bj(VV, !1, GV, !0, "starved");
+      var kV;
+      FV && (yR(VV), null === (kV = jd) || void 0 === kV || kV.afterFrame());
+      return FV
     }
 
-    function uX(kk, mk) {
-      return async function(kk, mk, Gk) {
+    function pR(VV) {
+      VV.isStopped || 0 === VV.rings.net.cursor || TR() && !cR(VV) || VV.rings.net.cursor > 0 && performance.now() - Sd >= CI / 2 && function(VV) {
+        sd ??= setTimeout((() => {
+          sd = null, pR(VV)
+        }), CI)
+      }(VV)
+    }
+
+    function aR(VV, GV) {
+      return async function(VV, GV, FV) {
         let {
-          stop: Qk,
-          stillWanted: hk,
-          beforeReload: ck
-        } = Gk;
-        const xk = await (0, Vc.j)(kk, {
-          stillWanted: hk,
+          stop: kV,
+          stillWanted: iV,
+          beforeReload: lV
+        } = FV;
+        const fV = await (0, Nl.j)(VV, {
+          stillWanted: iV,
           beforeReload: async () => {
-            Qk(), await Promise.all([(0, yQ.flushCrashReports)(om.c), null === ck || void 0 === ck ? void 0 : ck()])
+            kV(), await Promise.all([(0, sk.flushCrashReports)(OG.e), null === lV || void 0 === lV ? void 0 : lV()])
           },
-          reload: om.f
+          reload: OG.l
         });
-        return xk || mk(), xk
-      }(kk, mk, {
+        return fV || GV(), fV
+      }(VV, GV, {
         ...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        stop: xX
+        stop: GR
       })
     }
-    let DX = !1;
+    let BR = !1;
 
-    function aX() {
-      return DX = !0, async function(kk, mk, Qk) {
+    function mR() {
+      return BR = !0, async function(VV, GV, kV) {
         const {
-          gamePackSource: hk
-        } = await Gk.e(157).then((() => Gk(44377)));
-        await Ce.packStep(kk, ((Gk, ck) => Gk.packForGame(kk, hk(mk), ck, Qk)), Qk)
+          gamePackSource: iV
+        } = await FV.e(159).then((() => FV(44358)));
+        await ej.packStep(VV, ((FV, lV) => FV.packForGame(VV, iV(GV), lV, kV)), kV)
       }(...arguments)
     }
 
-    function wX(kk) {
-      ! function(kk, mk) {
-        kk((kk => {
-          null === kk || void 0 === kk || kk.subscribe((kk => {
+    function DR(VV) {
+      ! function(VV, GV) {
+        VV((VV => {
+          null === VV || void 0 === VV || VV.subscribe((VV => {
             let {
-              pack: Gk,
-              gameSource: Qk
-            } = kk;
-            mk(null === Qk || null === Gk ? null : {
-              pack: Gk,
-              source: "" === Qk ? null : Qk
+              pack: FV,
+              gameSource: kV
+            } = VV;
+            GV(null === kV || null === FV ? null : {
+              pack: FV,
+              source: "" === kV ? null : kV
             })
           }))
         }))
-      }(le, kk)
+      }(Lj, VV)
     }
-    let EX = !1,
-      YX = null,
-      OX = !1,
-      KX = !1;
+    let CR = !1,
+      UR = null,
+      JR = !1,
+      ER = !1;
 
-    function bX() {
-      var kk;
-      EX || (EX = !0, Om = (kk, mk) => (0, Im.y)(Tm.e.get().getCurrentLanguageCode(), kk, mk), rM("play", qm), (0, nk.p)(new kU), Hk.gameBridge.attach(dm), zX().catch((() => {})), (0, mm.s)((kk => {
-        Dm(kk.setTextHost)
-      })), kk = NX, wj.add(kk), function(kk) {
-        for (const mk of OZ) kk(mk);
-        KZ.add(kk)
-      }((kk => {
-        BX(tX[kk])
+    function uR() {
+      var VV;
+      CR || (CR = !0, EG = (VV, GV) => (0, cG.A)(pG.f.get().getCurrentLanguageCode(), VV, GV), zM("play", wG), (0, LV.n)(new bR), KV.gameBridge.attach(yG), PR().catch((() => {})), (0, VG.y)((VV => {
+        mG(VV.setTextHost)
+      })), VV = WR, DX.add(VV), function(VV) {
+        for (const GV of Ud) VV(GV);
+        Jd.add(VV)
+      }((VV => {
+        ZR(rR[VV])
       })))
     }
-    const tX = {
-      booted: ck.i.INITIALISE_NOA,
-      texturesIn: ck.i.REGISTRATION,
-      modelsIn: ck.i.SETUP_LIFEFORMS
+    const rR = {
+      booted: lV.o.INITIALISE_NOA,
+      texturesIn: lV.o.REGISTRATION,
+      modelsIn: lV.o.SETUP_LIFEFORMS
     };
 
-    function BX(kk) {
-      Jk.l.Ij("matchmakeAndPlayStepCompleted", {
-        step: kk,
+    function ZR(VV) {
+      yV.i.wX("matchmakeAndPlayStepCompleted", {
+        step: VV,
         totalSubSteps: 1
       })
     }
 
-    function NX(kk) {
-      if (!OX) return;
+    function WR(VV) {
+      if (!JR) return;
       const {
-        gameNameWithVariation: mk,
-        lobbyName: Gk
-      } = (0, nk.c)();
-      if (kk.code === Qk.c.serverUpdating.code && !(0, nk.l)()) return (new kU).leaveLive(), void VX(mk, Gk);
-      Ak.b.leftGame(mk, kk.code), Jk.l.Ij("unwantedLeftGame", {
-        reason: WX(kk),
-        requiresRefresh: kk.requiresRefresh,
-        canReconnect: null !== kk.reconnect,
-        automaticallyReconnect: kk.reconnecting,
-        canPlayAgain: kk.canPlayAgain,
-        gameNameWithVariation: mk,
-        lobbyName: Gk,
-        leaveCode: kk.code
-      }), (new kU).leaveLive()
+        gameNameWithVariation: GV,
+        lobbyName: FV
+      } = (0, LV.b)();
+      if (VV.code === kV.e.serverUpdating.code && !(0, LV.h)()) return (new bR).leaveLive(), void SR(GV, FV);
+      xV.e.leftGame(GV, VV.code), yV.i.wX("unwantedLeftGame", {
+        reason: vR(VV),
+        requiresRefresh: VV.requiresRefresh,
+        canReconnect: null !== VV.reconnect,
+        automaticallyReconnect: VV.reconnecting,
+        canPlayAgain: VV.canPlayAgain,
+        gameNameWithVariation: GV,
+        lobbyName: FV,
+        leaveCode: VV.code
+      }), (new bR).leaveLive()
     }
 
-    function WX(kk) {
-      return null !== kk.reasonKey ? {
-        translationKey: kk.reasonKey
-      } : "gameOrPluginKick" === kk.name ? (0, tm.e)(kk.reason) : `You have disconnected from the server.\n${kk.reason}`
+    function vR(VV) {
+      return null !== VV.reasonKey ? {
+        translationKey: VV.reasonKey
+      } : "gameOrPluginKick" === VV.name ? (0, ZG.d)(VV.reason) : `You have disconnected from the server.\n${VV.reason}`
     }
 
-    function VX(kk, mk) {
-      var Qk;
-      Qk = (0, Zk.u)(kk, mk), Promise.resolve().then((() => Gk(1976))).then((kk => {
+    function SR(VV, GV) {
+      var kV;
+      kV = (0, dV.y)(VV, GV), Promise.resolve().then((() => FV(2043))).then((VV => {
         let {
-          navigatePreserveSearch: mk
-        } = kk;
-        mk(Qk)
-      })).catch((kk => {
-        console.warn("[bloxd-wasm-client] the page's router didn't navigate: loading the page instead", kk), (0, om.e)(Qk)
+          navigatePreserveSearch: GV
+        } = VV;
+        GV(kV)
+      })).catch((VV => {
+        console.warn("[bloxd-wasm-client] the page's router didn't navigate: loading the page instead", VV), (0, OG.i)(kV)
       }))
     }
 
-    function zX() {
-      return YX ??= Promise.all([Gk.e(100), Gk.e(102), Gk.e(101), Gk.e(103), Gk.e(99), Gk.e(119), Gk.e(343), Gk.e(344), Gk.e(109), Gk.e(331), Gk.e(311), Gk.e(302), Gk.e(121), Gk.e(63)]).then((() => Gk(44313))).then((kk => {
+    function PR() {
+      return UR ??= Promise.all([FV.e(100), FV.e(102), FV.e(101), FV.e(103), FV.e(99), FV.e(119), FV.e(342), FV.e(343), FV.e(109), FV.e(330), FV.e(310), FV.e(301), FV.e(121), FV.e(63)]).then((() => FV(44289))).then((VV => {
         try {
-          kk.attachPlayGameSources()
-        } catch (mk) {
-          throw console.error("[bloxd-wasm-client] the play sources did not attach", mk),
-            function(kk) {
-              JZ.then((mk => {
-                null === mk || mk.isStopped || OM ? console.warn(`${Cd} the play sources threw as they attached, after the client stopped`, kk) : ZX({
-                  site: Ld,
-                  error: kk,
+          VV.attachPlayGameSources()
+        } catch (GV) {
+          throw console.error("[bloxd-wasm-client] the play sources did not attach", GV),
+            function(VV) {
+              Fd.then((GV => {
+                null === GV || GV.isStopped || EM ? console.warn(`${gI} the play sources threw as they attached, after the client stopped`, VV) : lR({
+                  site: OI,
+                  error: VV,
                   header: null
-                }, QZ)
+                }, bI)
               }))
-            }(mk), mk
+            }(GV), GV
         }
-      }), (kk => {
-        throw YX = null, new mm.e(kk)
-      })), YX
+      }), (VV => {
+        throw UR = null, new VG.d(VV)
+      })), UR
     }
 
-    function AX() {
-      const kk = (0, jm.d)().catch((kk => {
-        throw new mm.e(kk)
+    function HR() {
+      const VV = (0, dG.d)().catch((VV => {
+        throw new VG.d(VV)
       }));
-      return Promise.all([zX(), kk]).then((() => {}))
+      return Promise.all([PR(), VV]).then((() => {}))
     }
-    async function yX(kk, mk) {
-      bX(), DX = !0, OX = !0;
-      let Gk = {
-          place: kk.place,
-          matchedAt: kk.matchedAt
+    async function nR(VV, GV) {
+      uR(), BR = !0, JR = !0;
+      let FV = {
+          place: VV.place,
+          matchedAt: VV.matchedAt
         },
-        xk = kk.place.gameNameWithVariation;
-      const Hk = (0, Mk.i)();
-      let Jk = null;
-      const dk = await Qn({
+        fV = VV.place.gameNameWithVariation;
+      const KV = (0, MV.e)();
+      let yV = null;
+      const IV = await GL({
         matchmake: async () => {
-          let mk = Gk;
-          if (Gk = null, null === mk) {
-            const Gk = await kk.rematch();
-            if (Gk.isError()) throw Jk = Gk.asError().forward(), new Error(Gk.asError().message);
-            mk = {
-              place: Gk.getValue(),
+          let GV = FV;
+          if (FV = null, null === GV) {
+            const FV = await VV.rematch();
+            if (FV.isError()) throw yV = FV.asError().forward(), new Error(FV.asError().message);
+            GV = {
+              place: FV.getValue(),
               matchedAt: performance.now()
             }
           }
-          xk = mk.place.gameNameWithVariation, await (0, Uk.f)();
+          fV = GV.place.gameNameWithVariation, await (0, eV.h)();
           return {
-            target: await (0, em.e)(kk.userContext, mk.place, pe(), Hk),
-            matchedAt: mk.matchedAt,
-            freshMs: em.b
+            target: await (0, LG.h)(VV.userContext, GV.place, jj(), KV),
+            matchedAt: GV.matchedAt,
+            freshMs: LG.d
           }
         },
-        pageReady: AX,
-        onFailure: (kk, mk) => {
-          null === Jk && function(kk, mk) {
-            lM.done(), (0, yQ.reportPageJoinFailure)(kk, QZ, mk)
-          }(kk, {
-            sinceJoinStartMs: mk,
-            game: xk
+        pageReady: HR,
+        onFailure: (VV, GV) => {
+          null === yV && function(VV, GV) {
+            eM.done(), (0, sk.reportPageJoinFailure)(VV, bI, GV)
+          }(VV, {
+            sinceJoinStartMs: GV,
+            game: fV
           })
         },
         rejoin: () => () => {},
-        invalidateTrafficCode: () => kk.userContext.invalidateTrafficCode(),
-        signal: mk
+        invalidateTrafficCode: () => VV.userContext.invalidateTrafficCode(),
+        signal: GV
       });
-      switch (dk.kind) {
+      switch (IV.kind) {
         case "joined":
-          if (Hk) {
+          if (KV) {
             setTimeout((() => {
-              tk.ready()
+              WV.ready()
             }), 0);
             const {
-              game: kk
-            } = dk;
-            (0, Mk.v)((() => {
-              kk.endJoinAd() && ((0, Xk.w)(), tk.adEnded())
+              game: VV
+            } = IV;
+            (0, MV.t)((() => {
+              VV.endJoinAd() && ((0, RV.F)(), WV.adEnded())
             }))
           }
-          return KX || (KX = !0, Vk.j.setItem(Nk.fc, Vk.j.getItem(Nk.fc) + 1), (0, Wk.is99NightsCrazyGamesBundle)() && Vk.j.setItem(Nk.dc, Vk.j.getItem(Nk.dc) + 1)), OX ? (BX(ck.i.CONNECT_TO_GAME_SERVER), BX(ck.i.SHADER_PACK), function() {
-            var kk, mk;
-            return null !== (kk = null === (mk = wZ) || void 0 === mk ? void 0 : mk.runsInJoinedGame()) && void 0 !== kk && kk
-          }() && (0, Bk.reportShaderPackSession)(kk.userContext, xk).catch((kk => {
-            console.error("Failed to report the shader pack session", kk)
+          return ER || (ER = !0, HV.j.setItem(SV.nc, HV.j.getItem(SV.nc) + 1), (0, PV.is99NightsCrazyGamesBundle)() && HV.j.setItem(SV.lc, HV.j.getItem(SV.lc) + 1)), JR ? (ZR(lV.o.CONNECT_TO_GAME_SERVER), ZR(lV.o.SHADER_PACK), function() {
+            var VV, GV;
+            return null !== (VV = null === (GV = md) || void 0 === GV ? void 0 : GV.runsInJoinedGame()) && void 0 !== VV && VV
+          }() && (0, vV.reportShaderPackSession)(VV.userContext, fV).catch((VV => {
+            console.error("Failed to report the shader pack session", VV)
           })), function() {
-            const kk = function() {
-              var kk, mk;
-              return null !== (kk = null === (mk = wZ) || void 0 === mk ? void 0 : mk.couldntRunInJoinedGame()) && void 0 !== kk ? kk : null
+            const VV = function() {
+              var VV, GV;
+              return null !== (VV = null === (GV = md) || void 0 === GV ? void 0 : GV.couldntRunInJoinedGame()) && void 0 !== VV ? VV : null
             }();
-            null !== kk && (0, Bk.reportShaderPackCouldntRun)(kk)
-          }(), hk.d.value(void 0)) : sX("The server ended the game as it joined");
+            null !== VV && (0, vV.reportShaderPackCouldntRun)(VV)
+          }(), iV.c.value(void 0)) : zR("The server ended the game as it joined");
         case "failed":
-          if (!dk.reloading) {
-            if (null !== Jk) return Jk;
-            if ((dk.error instanceof Mm.h || dk.error instanceof Mm.b) && dk.error.code === Qk.c.serverUpdating.code) {
-              if (mk.aborted) return sX("Left the game while it loaded");
+          if (!IV.reloading) {
+            if (null !== yV) return yV;
+            if ((IV.error instanceof XG.k || IV.error instanceof XG.c) && IV.error.code === kV.e.serverUpdating.code) {
+              if (GV.aborted) return zR("Left the game while it loaded");
               const {
-                gameNameWithVariation: kk,
-                lobbyName: Gk
-              } = (0, nk.c)();
-              return VX(kk, Gk), sX("The server is updating")
+                gameNameWithVariation: VV,
+                lobbyName: FV
+              } = (0, LV.b)();
+              return SR(VV, FV), zR("The server is updating")
             }
-            return dk.error instanceof Cm.b ? hk.d.errorWithCode(dk.error.messageKey, ck.i.SHADER_PACK, {
+            return IV.error instanceof oG.d ? iV.c.errorWithCode(IV.error.messageKey, lV.o.SHADER_PACK, {
               severity: "medium"
-            }) : hk.d.errorWithCode(function(kk) {
-              if (kk instanceof Mm.n || kk instanceof fk.e) return kk.message;
-              if (FX(kk)) return (0, Zm.k)(kk.code, kk.serverText);
-              return Zm.e
-            }(dk.error), ck.i.CONNECT_TO_GAME_SERVER, {
-              error: fX(dk.error) ? dk.error : void 0,
-              severity: rX(dk.error),
-              gameServerUnreachable: (0, nm.d)(dk.error),
-              joinFailure: (0, nm.h)(dk.error),
-              rematch: (0, yk.d)(dk.error),
-              gameRefused: (0, Fk.b)(dk.error)
+            }) : iV.c.errorWithCode(function(VV) {
+              if (VV instanceof XG.t || VV instanceof zV.f) return VV.message;
+              if (xR(VV)) return (0, IG.g)(VV.code, VV.serverText);
+              return IG.b
+            }(IV.error), lV.o.CONNECT_TO_GAME_SERVER, {
+              error: sR(IV.error) ? IV.error : void 0,
+              severity: NR(IV.error),
+              gameServerUnreachable: (0, MG.d)(IV.error),
+              joinFailure: (0, MG.i)(IV.error),
+              rematch: (0, sV.b)(IV.error),
+              gameRefused: (0, NV.b)(IV.error)
             })
           }
-          return sX("Reloading into the new build");
+          return zR("Reloading into the new build");
         case "stopped":
-          return sX("The game client stopped, and shows why");
-        case "Nm":
-          return sX("Left the game while it loaded")
+          return zR("The game client stopped, and shows why");
+        case "uG":
+          return zR("Left the game while it loaded")
       }
     }
 
-    function FX(kk) {
-      return kk instanceof Mm.h || kk instanceof Mm.b && "attach" !== kk.stage
+    function xR(VV) {
+      return VV instanceof XG.k || VV instanceof XG.c && "attach" !== VV.stage
     }
 
-    function fX(kk) {
-      return !(kk instanceof Mm.n) && !FX(kk) && void 0 === (0, nm.d)(kk)
+    function sR(VV) {
+      return !(VV instanceof XG.t) && !xR(VV) && void 0 === (0, MG.d)(VV)
     }
 
-    function rX(kk) {
-      return FX(kk) ? kk instanceof Mm.b && (0, Zm.h)(kk.code).requiresRefresh ? "medium" : "low" : fX(kk) || kk instanceof Mm.n ? "medium" : "low"
+    function NR(VV) {
+      return xR(VV) ? VV instanceof XG.c && (0, IG.f)(VV.code).requiresRefresh ? "medium" : "low" : sR(VV) || VV instanceof XG.t ? "medium" : "low"
     }
 
-    function sX(kk) {
-      return hk.d.errorWithCode(kk, ck.i.CONNECT_TO_GAME_SERVER, {
+    function zR(VV) {
+      return iV.c.errorWithCode(VV, lV.o.CONNECT_TO_GAME_SERVER, {
         severity: "low",
-        Nm: !0
+        uG: !0
       })
     }
-    class kU {
-      leave(kk) {
-        if ((0, rk.b)()) {
-          var mk, Gk;
-          if ((0, xk.b)()) return;
-          (0, ek.b)(!0 === (null === (mk = (0, rk.k)()) || void 0 === mk || null === (Gk = mk.currentViewer) || void 0 === Gk ? void 0 : Gk.unsavedChanges), kk)
+    class bR {
+      leave(VV) {
+        if ((0, bV.d)()) {
+          var GV, FV;
+          if ((0, fV.e)()) return;
+          (0, jV.b)(!0 === (null === (GV = (0, bV.p)()) || void 0 === GV || null === (FV = GV.currentViewer) || void 0 === FV ? void 0 : FV.unsavedChanges), VV)
         } else this.leaveLive()
       }
       leaveLive() {
-        var kk;
-        DX && (null === (kk = pe()) || void 0 === kk || kk.endGamePack());
-        if (!OX) return;
-        OX = !1, (0, zk.h)();
+        var VV;
+        BR && (null === (VV = jj()) || void 0 === VV || VV.endGamePack());
+        if (!JR) return;
+        JR = !1, (0, nV.c)();
         try {
-          var mk;
-          null === (mk = (0, mm.p)()) || void 0 === mk || mk.clearWasmCameraScreen()
-        } catch (Qk) {
-          console.error("[bloxd-wasm-client] the camera screen didn't clear", Qk)
+          var GV;
+          null === (GV = (0, VG.u)()) || void 0 === GV || GV.clearWasmCameraScreen()
+        } catch (kV) {
+          console.error("[bloxd-wasm-client] the camera screen didn't clear", kV)
         }
         const {
-          gameNameWithVariation: Gk
-        } = (0, nk.c)();
+          gameNameWithVariation: FV
+        } = (0, LV.b)();
         try {
-          Cn((0, dk.h)())
+          YL((0, IV.f)())
         } finally {
-          (0, nk.q)({
+          (0, LV.o)({
             websocketUrl: null
-          }), Jk.l.Ij("leaveGame", {
-            gameNameWithVariation: Gk
-          }), (0, jk.ab)(), HX(rk.b)
+          }), yV.i.wX("leaveGame", {
+            gameNameWithVariation: FV
+          }), (0, XV.cb)(), FR(bV.d)
         }
       }
       isReplay() {
-        return (0, rk.b)()
+        return (0, bV.d)()
       }
     }
   },
-  44211: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      g: () => Qk,
-      h: () => Hk,
-      l: () => xk
+  44191: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => iV,
+      i: () => kV,
+      l: () => KV,
+      m: () => fV
     });
-    const Qk = 12e4,
-      hk = 3e4,
-      ck = {
+    const kV = 12e4,
+      iV = 3e4,
+      lV = {
         hidden: () => "undefined" !== typeof document && document.hidden,
-        listen: kk => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", kk), () => {
-          document.removeEventListener("visibilitychange", kk)
+        listen: VV => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", VV), () => {
+          document.removeEventListener("visibilitychange", VV)
         })
       };
 
-    function xk(kk) {
-      return `it sent no start within ${Math.round(kk)} ms`
+    function fV(VV) {
+      return `it sent no start within ${Math.round(VV)} ms`
     }
-    class Hk {
-      constructor(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ck;
-        this.timeoutMs = kk, this.onTimeout = mk, this.now = Gk, this.visibility = Qk, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = Qk.listen((() => {
+    class KV {
+      constructor(VV, GV) {
+        let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lV;
+        this.timeoutMs = VV, this.onTimeout = GV, this.now = FV, this.visibility = kV, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = kV.listen((() => {
           this.onVisibility()
-        })), Qk.hidden() || this.next()
+        })), kV.hidden() || this.next()
       }
       cancel() {
         this.pause(), this.unlisten()
@@ -11273,47 +11344,47 @@ export const modules = {
         this.visibility.hidden() ? (this.counted += this.credit(), this.pause()) : null === this.timer && this.next()
       }
       credit() {
-        const kk = this.step;
-        return null === kk ? 0 : Math.min(this.now() - kk.at, kk.ms)
+        const VV = this.step;
+        return null === VV ? 0 : Math.min(this.now() - VV.at, VV.ms)
       }
       pause() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null), this.step = null
       }
       next() {
-        const kk = this.timeoutMs - this.counted;
-        if (kk <= 0) return void this.arm(1e3, (() => {
+        const VV = this.timeoutMs - this.counted;
+        if (VV <= 0) return void this.arm(1e3, (() => {
           this.cancel(), this.onTimeout(this.counted)
         }));
-        const mk = Math.min(kk, 5e3);
+        const GV = Math.min(VV, 5e3);
         this.step = {
           at: this.now(),
-          ms: mk
-        }, this.arm(mk, (() => {
+          ms: GV
+        }, this.arm(GV, (() => {
           this.counted += this.credit(), this.step = null, this.next()
         }))
       }
-      arm(kk, mk) {
+      arm(VV, GV) {
         this.timer = setTimeout((() => {
-          this.timer = null, mk()
-        }), kk)
+          this.timer = null, GV()
+        }), VV)
       }
     }
   },
-  38911: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
+  39046: (VV, GV, FV) => {
+    FV.d(GV, {
+      c: () => iV
     });
-    var Qk = Gk(906);
+    var kV = FV(948);
 
-    function hk(kk) {
-      return [Math.max(Qk.f.maxChunkHorizAddDistance, kk[0]), Math.max(Qk.f.maxChunkVertAddDistance, kk[1])]
+    function iV(VV) {
+      return [Math.max(kV.h.maxChunkHorizAddDistance, VV[0]), Math.max(kV.h.maxChunkVertAddDistance, VV[1])]
     }
   },
-  44132: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk
+  44129: (VV, GV, FV) => {
+    FV.d(GV, {
+      e: () => kV
     });
-    const Qk = {
+    const kV = {
       roomsPerServerMax: 30,
       timeForPlayerToConnect: 3e4,
       seatReservationSeconds: 15,
@@ -11339,4 +11410,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const VV in modules) Object.freeze(modules[VV]);
