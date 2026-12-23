@@ -60,6 +60,21 @@ async function fetchText(url, maxBytes, timeout = 15000) {
 
 async function discord(env, title, lines, color = 3447003) {
   if (!env.DISCORD_BUNDLE_WEBHOOK) return false;
+  const policies = await read(env.STATE, "enterprise:v1:policies", { minimumSeverity: "low", quietHours: { enabled: false }, criticalDuringMaintenance: true });
+  const maintenance = await read(env.STATE, "enterprise:v1:maintenance", { enabled: false });
+  const severityRank = { low: 1, medium: 2, high: 3, critical: 4 };
+  const severity = color === 15158332 ? "critical" : color === 16744192 ? "high" : color === 5763719 ? "low" : "medium";
+  if ((severityRank[severity] || 1) < (severityRank[policies.minimumSeverity] || 1)) return false;
+  const nowMs = Date.now();
+  const inMaintenance = maintenance.enabled && Date.parse(maintenance.startAt) <= nowMs && Date.parse(maintenance.endAt) > nowMs;
+  if (inMaintenance && !(severity === "critical" && policies.criticalDuringMaintenance !== false)) return false;
+  const quiet = policies.quietHours || {};
+  if (quiet.enabled && severity !== "critical") {
+    const hm = new Date().toISOString().slice(11, 16);
+    const start = quiet.start || "22:00", end = quiet.end || "07:00";
+    const isQuiet = start <= end ? hm >= start && hm < end : hm >= start || hm < end;
+    if (isQuiet) return false;
+  }
   const res = await fetch(env.DISCORD_BUNDLE_WEBHOOK, {
     method: "POST", headers: { "content-type": "application/json" },
     body: JSON.stringify({ username: "Bloxd Build Fetcher", embeds: [{ title, description: lines.join("\n").slice(0, 3800), color, timestamp: now() }], allowed_mentions: { parse: ["everyone"] } })
@@ -195,6 +210,19 @@ async function scan(env, trigger = "scheduled") {
       state.lastDiscordError = String(e.message || e).slice(0, 300);
     }
   }
+  const retention = await read(env.STATE, "enterprise:v1:retention", { eventDays: 90, archiveDays: 180 });
+  const eventCutoff = Date.now() - Math.max(7, Math.min(365, Number(retention.eventDays) || 90)) * 86400000;
+  const archiveCutoff = Date.now() - Math.max(7, Math.min(730, Number(retention.archiveDays) || 180)) * 86400000;
+  const activeArchiveKeys = new Set(Object.values(state.assets || {}).map(x => x.archiveKey).filter(Boolean));
+  const retainedEvents = [];
+  for (const event of (state.events || [])) {
+    const at = Date.parse(event.at || "");
+    if (Number.isFinite(at) && at < archiveCutoff) {
+      for (const key of [event.archiveKey, event.previousArchiveKey]) if (key && !activeArchiveKeys.has(key)) await env.STATE.delete(key);
+    }
+    if (!Number.isFinite(at) || at >= eventCutoff) retainedEvents.push(event);
+  }
+  state.events = retainedEvents.slice(0, 5000);
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
   // Normal scans are silent; only a changed problem signature or recovery is announced.
   return { checked: results, processed: batch.length, changes: changed.length, queueDepth: q.length, state };
