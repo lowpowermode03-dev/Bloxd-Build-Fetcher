@@ -39,6 +39,7 @@ jobs:
         run: |
           node --check src/index.js
           node --check src/advanced-monitor.js
+          node --check src/enterprise.js
           for file in $(find site/js -type f -name "*.js" -print); do
             node --input-type=module --check < "$file"
           done
@@ -56,8 +57,10 @@ jobs:
           if "<style>" in html or "<script>" in html:
               raise SystemExit("Inline CSS/JS is not allowed in the Observatory shell")
           PY
-      - name: Run monitor tests
-        run: python -m unittest discover -s tests -v
+      - name: Run monitor and enterprise tests
+        run: |
+          node --test tests/enterprise.test.js
+          python -m unittest discover -s tests -v
       - name: Fetch, compare and archive current builds
         run: |
           set -euo pipefail
