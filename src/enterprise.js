@@ -33,7 +33,9 @@ const clean = (v, max = 500) => String(v ?? "").replace(/[\u0000-\u001f\u007f]/g
 const uid = () => crypto.randomUUID();
 async function audit(env, actor, action, target, details = {}) {
   const key = PREFIX + "audit";
-  const rows = await read(env.STATE, key, []);
+  const retention = await read(env.STATE, PREFIX + "retention", { auditDays: 365 });
+  const cutoff = Date.now() - Math.max(7, Math.min(730, Number(retention.auditDays) || 365)) * 86400000;
+  const rows = (await read(env.STATE, key, [])).filter(x => Date.parse(x.at) >= cutoff);
   const previousHash = rows.length ? rows[rows.length - 1].hash : "GENESIS";
   const entry = {
     id: uid(), at: new Date().toISOString(), actor: actor.id,
@@ -68,16 +70,15 @@ async function body(request) {
   try { return await request.json(); } catch { return null; }
 }
 function validRole(role) { return Object.hasOwn(ROLE_LEVEL, role); }
-function auditVerify(rows) {
+async function auditVerify(rows) {
   let previous = rows.length ? rows[0].previousHash : "GENESIS";
   let valid = true;
   for (const row of rows) {
     const { hash, ...payload } = row;
-    if (row.previousHash !== previous) valid = false;
+    if (row.previousHash !== previous || await digest(row.previousHash + JSON.stringify(payload)) !== hash) valid = false;
     previous = hash;
-    // The chain is checked against each stored predecessor; hashes are tamper-evident, not immutable storage.
   }
-  return { valid, entries: rows.length, head: previous };
+  return { valid, entries: rows.length, head: previous, model: "hash-chained KV audit trail; not immutable against account administrators" };
 }
 async function stateSnapshot(env) {
   return read(env.STATE, "fetcher:v1:state", { environments: {}, assets: {}, totals: {}, events: [] });
@@ -262,7 +263,7 @@ export async function handleEnterprise(request, env) {
   if (path === "/audit" && method === "GET") {
     const denied = requireRole("admin"); if (denied) return denied;
     const rows = await read(env.STATE, PREFIX + "audit", []);
-    return json({ verification: auditVerify(rows), entries: rows.slice(-500).reverse() }, 200, requestId);
+    return json({ verification: await auditVerify(rows), entries: rows.slice(-500).reverse() }, 200, requestId);
   }
 
   if (path === "/access-keys" && method === "GET") {
