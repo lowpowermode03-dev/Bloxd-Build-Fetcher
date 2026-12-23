@@ -87,7 +87,7 @@ export async function handleEnterprise(request, env) {
   const url = new URL(request.url);
   if (!url.pathname.startsWith("/api/enterprise/")) return null;
   const requestId = request.headers.get("x-request-id") || uid();
-  if (request.method === "OPTIONS") return json({}, 204, requestId);
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { "access-control-allow-origin": "*", "access-control-allow-methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS", "access-control-allow-headers": "authorization, content-type, x-request-id", "access-control-max-age": "86400" } });
   const actor = await authenticate(request, env);
   if (!actor) return json({ error: "Authentication required", requestId }, 401, requestId);
   if (!await limited(env, actor)) return json({ error: "Rate limit exceeded", requestId }, 429, requestId);
