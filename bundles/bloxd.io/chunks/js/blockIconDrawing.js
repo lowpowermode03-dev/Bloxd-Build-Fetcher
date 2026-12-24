@@ -1,653 +1,338 @@
 export const id = 1;
 export const ids = [1];
 export const modules = {
-  44467: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      drawBlockIcon: () => OV,
-      drawBlockIconUrl: () => tV,
-      getDrawnBlockIcon: () => oV,
-      resetBlockIconDrawingForTests: () => gV
+  44436: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      drawBlockIcon: () => ti,
+      drawBlockIconUrl: () => Ti,
+      getDrawnBlockIcon: () => Oi,
+      resetBlockIconDrawingForTests: () => Yi
     });
-    var kV = FV(44476);
-    const iV = {
+    var ei = Ui(44438);
+    const Ri = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      lV = {
+      Wi = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      fV = {
+      mi = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       },
-      KV = {
+      li = {
         boxes: [
           [0, 0, 7 / 16, 1, 1, 9 / 16]
         ],
         cropFaces: !0,
         frameEdges: !0
       },
-      yV = 1 / 32;
-    const IV = 1e-6;
+      Gi = 1 / 32;
+    const Ii = 1e-6;
 
-    function dV(VV, GV, FV, kV) {
+    function vi(ii, ui, Ui, ei) {
       let {
-        origin: iV,
-        across: lV,
-        down: fV,
-        texture: KV,
-        rect: [yV, dV, XV, MV],
-        shade: LV
-      } = kV;
-      const jV = lV.x * fV.y - lV.y * fV.x;
-      if (Math.abs(jV) < 1e-9) return;
-      const RV = [iV.x, iV.x + lV.x, iV.x + fV.x, iV.x + lV.x + fV.x],
-        eV = [iV.y, iV.y + lV.y, iV.y + fV.y, iV.y + lV.y + fV.y],
-        gV = Math.max(0, Math.floor(Math.min(...RV))),
-        YV = Math.min(FV - 1, Math.ceil(Math.max(...RV))),
-        wV = Math.max(0, Math.floor(Math.min(...eV))),
-        oV = Math.min(FV - 1, Math.ceil(Math.max(...eV)));
-      for (let OV = wV; OV <= oV; OV++)
-        for (let kV = gV; kV <= YV; kV++) {
-          const RV = kV + .5 - iV.x,
-            eV = OV + .5 - iV.y,
-            gV = (RV * fV.y - eV * fV.x) / jV,
-            YV = (lV.x * eV - lV.y * RV) / jV;
-          if (gV < -IV || gV > 1 + IV || YV < -IV || YV > 1 + IV) continue;
-          const wV = OV * FV + kV;
-          GV[wV] = 1;
-          const oV = yV + Math.min(Math.max(gV, 0), 1) * (XV - yV),
-            tV = dV + Math.min(Math.max(YV, 0), 1) * (MV - dV),
-            qV = Math.min(KV.width - 1, Math.floor(oV * KV.width)),
-            AV = 4 * (Math.min(KV.height - 1, Math.floor(tV * KV.height)) * KV.width + qV),
-            TV = KV.pixels[AV + 3] / 255;
-          if (0 === TV) continue;
-          const cV = 4 * wV,
-            pV = VV[cV + 3] / 255 * (1 - TV),
-            aV = TV + pV;
-          for (let GV = 0; GV < 3; GV++) VV[cV + GV] = (KV.pixels[AV + GV] * LV * TV + VV[cV + GV] * pV) / aV;
-          VV[cV + 3] = 255 * aV
+        origin: Ri,
+        across: Wi,
+        down: mi,
+        texture: li,
+        rect: [Gi, vi, Si, Pi],
+        shade: Di
+      } = ei;
+      const Zi = Wi.x * mi.y - Wi.y * mi.x;
+      if (Math.abs(Zi) < 1e-9) return;
+      const Xi = [Ri.x, Ri.x + Wi.x, Ri.x + mi.x, Ri.x + Wi.x + mi.x],
+        Qi = [Ri.y, Ri.y + Wi.y, Ri.y + mi.y, Ri.y + Wi.y + mi.y],
+        zi = Math.max(0, Math.floor(Math.min(...Xi))),
+        Yi = Math.min(Ui - 1, Math.ceil(Math.max(...Xi))),
+        di = Math.max(0, Math.floor(Math.min(...Qi))),
+        si = Math.min(Ui - 1, Math.ceil(Math.max(...Qi)));
+      for (let Oi = di; Oi <= si; Oi++)
+        for (let ei = zi; ei <= Yi; ei++) {
+          const Xi = ei + .5 - Ri.x,
+            Qi = Oi + .5 - Ri.y,
+            zi = (Xi * mi.y - Qi * mi.x) / Zi,
+            Yi = (Wi.x * Qi - Wi.y * Xi) / Zi;
+          if (zi < -Ii || zi > 1 + Ii || Yi < -Ii || Yi > 1 + Ii) continue;
+          const di = Oi * Ui + ei;
+          ui[di] = 1;
+          const si = Gi + Math.min(Math.max(zi, 0), 1) * (Si - Gi),
+            ti = vi + Math.min(Math.max(Yi, 0), 1) * (Pi - vi),
+            Ti = Math.min(li.width - 1, Math.floor(si * li.width)),
+            qi = 4 * (Math.min(li.height - 1, Math.floor(ti * li.height)) * li.width + Ti),
+            gi = li.pixels[qi + 3] / 255;
+          if (0 === gi) continue;
+          const ri = 4 * di,
+            ki = ii[ri + 3] / 255 * (1 - gi),
+            ji = gi + ki;
+          for (let ui = 0; ui < 3; ui++) ii[ri + ui] = (li.pixels[qi + ui] * Di * gi + ii[ri + ui] * ki) / ji;
+          ii[ri + 3] = 255 * ji
         }
     }
-    var XV = FV(44312),
-      MV = FV(44317);
-    const LV = new Map,
-      jV = new Map,
-      RV = new Map,
-      eV = new Map;
+    var Si = Ui(44195),
+      Pi = Ui(44188),
+      Di = Ui(44204);
+    const Zi = new Map,
+      Xi = new Map,
+      Qi = new Map,
+      zi = new Map;
 
-    function gV() {
-      LV.clear(), jV.clear(), RV.clear(), eV.clear()
+    function Yi() {
+      Zi.clear(), Xi.clear(), Qi.clear(), zi.clear()
     }
 
-    function YV(VV, GV, FV) {
-      return `${GV}|${FV}|${VV}`
+    function di(ii, ui, Ui) {
+      return `${ui}|${Ui}|${ii}`
     }
 
-    function wV(VV, GV, FV) {
-      let kV = VV.get(GV);
-      return void 0 === kV && (kV = FV().catch((FV => {
-        throw VV.delete(GV), FV
-      })), VV.set(GV, kV)), kV
+    function si(ii, ui, Ui) {
+      let ei = ii.get(ui);
+      return void 0 === ei && (ei = Ui().catch((Ui => {
+        throw ii.delete(ui), Ui
+      })), ii.set(ui, ei)), ei
     }
 
-    function oV(VV, GV) {
-      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return jV.get(YV(VV, GV, FV))
+    function Oi(ii, ui) {
+      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Xi.get(di(ii, ui, Ui))
     }
 
-    function OV(VV, GV, FV, kV) {
-      const iV = YV(VV, GV, FV);
-      return wV(LV, iV, (async () => {
-        const lV = await qV(kV(VV), GV, FV);
-        return jV.set(iV, lV), lV
+    function ti(ii, ui, Ui, ei) {
+      const Ri = di(ii, ui, Ui);
+      return si(Zi, Ri, (async () => {
+        const Wi = await qi(ei(ii), ui, Ui);
+        return Xi.set(Ri, Wi), Wi
       }))
     }
 
-    function tV(VV, GV, FV, kV) {
-      return wV(RV, YV(VV, GV, FV), (async () => {
-        const iV = kV(VV),
-          lV = await (0, XV.b)(iV, GV, FV);
-        if (null !== lV) return lV;
-        const fV = await qV(iV, GV, FV);
-        return (0, MV.r)("encodeMs", (() => fV.toDataURL()))
+    function Ti(ii, ui, Ui, ei) {
+      return si(Qi, di(ii, ui, Ui), (async () => {
+        const Ri = ei(ii),
+          Wi = await (0, Pi.d)(Ri, ui, Ui);
+        if (null !== Wi) return Wi;
+        const mi = await qi(Ri, ui, Ui);
+        return (0, Di.s)("encodeMs", (() => mi.toDataURL()))
       }))
     }
-    async function qV(VV, GV, FV) {
+    async function qi(ii, ui, Ui) {
       let {
-        top: IV,
-        left: XV,
-        right: LV,
-        itemType: jV
-      } = VV;
-      const [RV, eV, gV] = await Promise.all([AV(IV), AV(XV), AV(LV)]);
-      return (0, MV.m)(!1), (0, MV.r)("rasterMs", (() => {
-        const VV = function(VV, GV, FV, iV) {
-            const lV = (0, kV.k)(FV, iV),
-              fV = lV * kV.c.across,
-              KV = lV * kV.c.down,
-              IV = lV * kV.c.up,
-              XV = Math.max(...GV.boxes.map((VV => VV[4]))),
-              MV = FV / 2,
-              LV = KV + (FV - KV - KV - XV * IV) / 2,
-              jV = (VV, GV, FV) => ({
-                x: MV + (VV - FV) * fV,
-                y: LV - KV + (VV + FV) * KV + (XV - GV) * IV
+        top: Ii,
+        left: Si,
+        right: Pi,
+        itemType: Zi
+      } = ii;
+      const [Xi, Qi, zi] = await Promise.all([gi(Ii), gi(Si), gi(Pi)]);
+      return (0, Di.o)(!1), (0, Di.s)("rasterMs", (() => {
+        const ii = function(ii, ui, Ui, Ri) {
+            const Wi = (0, ei.j)(Ui, Ri),
+              mi = Wi * ei.c.across,
+              li = Wi * ei.c.down,
+              Ii = Wi * ei.c.up,
+              Si = Math.max(...ui.boxes.map((ii => ii[4]))),
+              Pi = Ui / 2,
+              Di = li + (Ui - li - li - Si * Ii) / 2,
+              Zi = (ii, ui, Ui) => ({
+                x: Pi + (ii - Ui) * mi,
+                y: Di - li + (ii + Ui) * li + (Si - ui) * Ii
               }),
-              RV = (VV, FV, kV, iV, lV, fV) => ({
-                origin: VV,
+              Xi = (ii, Ui, ei, Ri, Wi, mi) => ({
+                origin: ii,
                 across: {
-                  x: FV.x - VV.x,
-                  y: FV.y - VV.y
+                  x: Ui.x - ii.x,
+                  y: Ui.y - ii.y
                 },
                 down: {
-                  x: kV.x - VV.x,
-                  y: kV.y - VV.y
+                  x: ei.x - ii.x,
+                  y: ei.y - ii.y
                 },
-                texture: iV,
-                rect: GV.cropFaces ? lV : [0, 0, 1, 1],
-                shade: fV
+                texture: Ri,
+                rect: ui.cropFaces ? Wi : [0, 0, 1, 1],
+                shade: mi
               }),
-              eV = new Uint8ClampedArray(FV * FV * 4),
-              gV = new Uint8Array(FV * FV),
-              YV = kV.g;
-            for (const [kV, wV, oV, OV, tV, qV] of GV.boxes) {
-              const iV = RV(jV(OV, tV, qV), jV(OV, tV, oV), jV(OV, wV, qV), VV.right, GV.frameEdges ? [0, 1 - tV, yV, 1 - wV] : [1 - qV, 1 - tV, 1 - oV, 1 - wV], YV.right),
-                lV = RV(jV(kV, tV, qV), jV(OV, tV, qV), jV(kV, wV, qV), VV.left, [kV, 1 - tV, OV, 1 - wV], YV.left),
-                fV = RV(jV(kV, tV, oV), jV(OV, tV, oV), jV(kV, tV, qV), VV.top, GV.frameEdges ? [kV, 1 - yV, OV, 1] : [kV, oV, OV, qV], YV.top);
-              for (const VV of [iV, lV, fV]) dV(eV, gV, FV, VV)
+              Qi = new Uint8ClampedArray(Ui * Ui * 4),
+              zi = new Uint8Array(Ui * Ui),
+              Yi = ei.f;
+            for (const [ei, di, si, Oi, ti, Ti] of ui.boxes) {
+              const Ri = Xi(Zi(Oi, ti, Ti), Zi(Oi, ti, si), Zi(Oi, di, Ti), ii.right, ui.frameEdges ? [0, 1 - ti, Gi, 1 - di] : [1 - Ti, 1 - ti, 1 - si, 1 - di], Yi.right),
+                Wi = Xi(Zi(ei, ti, Ti), Zi(Oi, ti, Ti), Zi(ei, di, Ti), ii.left, [ei, 1 - ti, Oi, 1 - di], Yi.left),
+                mi = Xi(Zi(ei, ti, si), Zi(Oi, ti, si), Zi(ei, ti, Ti), ii.top, ui.frameEdges ? [ei, 1 - Gi, Oi, 1] : [ei, si, Oi, Ti], Yi.top);
+              for (const ii of [Ri, Wi, mi]) vi(Qi, zi, Ui, ii)
             }
-            return (0, kV.o)(eV, FV, iV, (VV => 1 === gV[VV])), eV
+            return (0, ei.m)(Qi, Ui, Ri, (ii => 1 === zi[ii])), Qi
           }({
-            top: RV,
-            left: eV,
-            right: gV
-          }, function(VV) {
-            return "SlabBlock" === VV ? lV : "PaneBlock" === VV ? KV : "StairsBlock" === VV ? fV : iV
-          }(jV), GV, FV),
-          IV = document.createElement("canvas");
-        IV.width = GV, IV.height = GV;
-        const XV = IV.getContext("2d", {
+            top: Xi,
+            left: Qi,
+            right: zi
+          }, function(ii) {
+            return "SlabBlock" === ii ? Wi : "PaneBlock" === ii ? li : "StairsBlock" === ii ? mi : Ri
+          }(Zi), ui, Ui),
+          Ii = document.createElement("canvas");
+        Ii.width = ui, Ii.height = ui;
+        const Si = Ii.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!XV) throw new Error("Failed to get 2D context");
-        return XV.putImageData(new ImageData(VV, GV, GV), 0, 0), IV
+        if (!Si) throw new Error("Failed to get 2D context");
+        return Si.putImageData(new ImageData(ii, ui, ui), 0, 0), Ii
       }))
     }
 
-    function AV(VV) {
-      return wV(eV, VV, (async () => {
-        const GV = await (0, XV.g)(VV);
-        return (0, MV.r)("textureMs", (() => {
-          const VV = document.createElement("canvas");
-          VV.width = GV.width, VV.height = GV.height;
-          const FV = VV.getContext("2d", {
-            willReadFrequently: !0
-          });
-          if (!FV) throw new Error("Failed to get 2D context");
-          return FV.drawImage(GV, 0, 0), {
-            width: GV.width,
-            height: GV.height,
-            pixels: FV.getImageData(0, 0, GV.width, GV.height).data
-          }
-        }))
-      }))
-    }
-  },
-  44317: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => jV,
-      g: () => LV,
-      h: () => dV,
-      l: () => XV,
-      m: () => yV,
-      n: () => IV,
-      r: () => KV
-    });
-    var kV = FV(1754),
-      iV = FV(27);
-    const lV = {
-      pageDraws: 0,
-      modelPageDraws: 0,
-      textureMs: 0,
-      rasterMs: 0,
-      encodeMs: 0,
-      modelMs: 0,
-      maxMs: 0,
-      workerDraws: 0,
-      workerAskedMs: -1,
-      workerStartedMs: -1
-    };
-
-    function fV() {
-      return (0, kV.o)("frame")
-    }
-
-    function KV(VV, GV) {
-      if (!fV()) return GV();
-      const FV = performance.now();
-      try {
-        return GV()
-      } finally {
-        const GV = performance.now() - FV;
-        lV[VV] += GV, lV.maxMs = Math.max(lV.maxMs, GV)
-      }
-    }
-
-    function yV(VV) {
-      fV() && (VV ? lV.modelPageDraws++ : lV.pageDraws++)
-    }
-
-    function IV() {
-      fV() && lV.workerDraws++
-    }
-
-    function dV() {
-      fV() && lV.workerAskedMs < 0 && (lV.workerAskedMs = performance.now())
-    }
-
-    function XV() {
-      fV() && lV.workerStartedMs < 0 && (lV.workerStartedMs = performance.now())
-    }
-    let MV = null;
-
-    function LV() {
-      return MV
-    }
-
-    function jV() {
-      return {
-        ...lV
-      }
-    }
-    iV.i.subscribe("gameJoined", (() => {
-      fV() && (lV.maxMs = 0, MV = {
-        atJoin: jV(),
-        joinedMs: performance.now()
-      })
-    }))
-  },
-  44312: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => aV,
-      c: () => BV,
-      e: () => tV,
-      g: () => oV,
-      i: () => qV
-    });
-    var kV = FV(838),
-      iV = FV(116);
-    const lV = new(FV(41513).d)(new URL(FV.p + FV.u(2), FV.b), {
-      name: "blockIconWorker",
-      type: "module"
-    });
-    var fV = FV(1173),
-      KV = FV(3040),
-      yV = FV(44317);
-    const IV = 1e4,
-      dV = 3e4;
-    let XV = null,
-      MV = null,
-      LV = null,
-      jV = !1,
-      RV = 0;
-    const eV = new Map;
-    let gV = null;
-    const YV = new Map,
-      wV = new Map;
-
-    function oV(VV) {
-      const GV = new Promise(((GV, FV) => {
-        const kV = new Image;
-        kV.crossOrigin = "anonymous", kV.fetchPriority = "high", kV.onload = () => {
-          GV(kV)
-        }, kV.onerror = () => {
-          FV(new Error(`A block icon's texture did not load: ${VV.slice(0,100)}`))
-        }, kV.src = VV
-      }));
-      return (0, KV.g)(GV)
-    }
-
-    function OV(VV) {
-      var GV, FV;
-      jV || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${VV}`), jV = !0, null === (GV = XV) || void 0 === GV || GV.terminate(), XV = null, MV = null, YV.clear(), wV.clear();
-      for (const kV of eV.values()) kV(null);
-      eV.clear(), null === (FV = gV) || void 0 === FV || FV()
-    }
-
-    function tV() {
-      return null !== MV
-    }
-
-    function qV() {
-      return (0, yV.h)(), LV ??= async function() {
-        if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === kV.e.ios_icon_worker_v1 && (0, iV.isWebKit)()) return;
+    function gi(ii) {
+      return si(zi, (0, Si.e)(ii), (async () => {
+        if ("string" === typeof ii) return ri(ii);
+        const {
+          sheetUrl: ui,
+          top: Ui,
+          size: ei,
+          fileUrl: Ri
+        } = ii;
         try {
-          XV = await async function() {
-            return await lV.ready(), lV.start()
-          }()
-        } catch (KV) {
-          return void OV(`did not start (${String(KV)})`)
+          return ki(await (0, Pi.p)(ui), Ui, ei, ei)
+        } catch {
+          return ri(Ri)
         }
-        let VV = () => {};
-        const GV = new Promise((GV => {
-          VV = GV
-        }));
-        XV.onmessage = GV => {
-          let {
-            data: FV
-          } = GV;
-          if ("started" === FV.type) MV = XV, (0, yV.l)(), VV();
-          else if ("failed" === FV.type) OV(`failed a draw (${FV.message})`);
-          else {
-            var kV;
-            const VV = eV.get(FV.id);
-            VV && ((0, yV.n)(), VV(FV.url), eV.delete(FV.id)), null === (kV = gV) || void 0 === kV || kV()
-          }
-        }, XV.onerror = GV => {
-          GV.preventDefault(), OV(`stopped (${GV.message||"its script did not load or run"})`), VV()
-        };
-        const FV = `did not start in ${dV/1e3} s`;
-        await (0, fV.l)(GV, dV, FV).catch((() => {
-          OV(FV)
-        }))
-      }(), LV
-    }
-
-    function AV() {
-      if (null !== gV || 0 === eV.size) return;
-      const VV = new Promise((VV => {
-          gV = VV
-        })),
-        GV = `did not answer in ${IV/1e3} s`;
-      (0, fV.l)(VV, IV, GV).then((() => {
-        gV = null, AV()
-      }), (() => {
-        gV = null, OV(GV)
       }))
     }
-
-    function TV(VV, GV) {
-      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      VV.postMessage(GV, FV)
+    async function ri(ii) {
+      const ui = await (0, Pi.m)(ii);
+      return ki(ui, 0, ui.width, ui.height)
     }
 
-    function cV(VV, GV, FV, kV) {
-      let iV = GV.get(FV);
-      return void 0 === iV && (iV = kV().then((async GV => {
-        let {
-          image: FV,
-          request: kV
-        } = GV;
-        try {
-          const GV = await createImageBitmap(FV);
-          TV(VV, kV(GV), [GV])
-        } catch (iV) {
-          OV(`could not take an image (${String(iV)})`)
+    function ki(ii, ui, Ui, ei) {
+      return (0, Di.s)("textureMs", (() => {
+        const Ri = document.createElement("canvas");
+        Ri.width = Ui, Ri.height = ei;
+        const Wi = Ri.getContext("2d", {
+          willReadFrequently: !0
+        });
+        if (!Wi) throw new Error("Failed to get 2D context");
+        return Wi.drawImage(ii, 0, ui, Ui, ei, 0, 0, Ui, ei), {
+          width: Ui,
+          height: ei,
+          pixels: Wi.getImageData(0, 0, Ui, ei).data
         }
-      })), iV.catch((() => {
-        GV.get(FV) === iV && GV.delete(FV)
-      })), GV.set(FV, iV)), iV
-    }
-    async function pV(VV, GV) {
-      qV();
-      const FV = MV;
-      if (null === FV) return null;
-      if (await VV(FV), MV !== FV) return null;
-      const kV = ++RV;
-      return new Promise((VV => {
-        eV.set(kV, VV), TV(FV, GV(kV)), AV()
       }))
-    }
-
-    function aV(VV, GV, FV) {
-      return pV((GV => Promise.all([VV.top, VV.left, VV.right].map((VV => function(VV, GV) {
-        return cV(VV, YV, GV, (async () => ({
-          image: await oV(GV),
-          request: VV => ({
-            type: "texture",
-            url: GV,
-            bitmap: VV
-          })
-        })))
-      }(GV, VV))))), (kV => ({
-        type: "draw",
-        id: kV,
-        ...VV,
-        size: GV,
-        outlineWidth: FV
-      })))
-    }
-
-    function BV(VV, GV, FV, kV) {
-      return pV((FV => function(VV, GV, FV) {
-        return cV(VV, wV, GV, (async () => {
-          const {
-            texture: VV,
-            ...kV
-          } = await FV();
-          return {
-            image: await oV(VV),
-            request: VV => ({
-              type: "model",
-              name: GV,
-              bitmap: VV,
-              geometry: kV
-            })
-          }
-        }))
-      }(FV, VV, GV)), (GV => ({
-        type: "drawModel",
-        id: GV,
-        name: VV,
-        size: FV,
-        outlineWidth: kV
-      })))
     }
   },
-  44476: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => kV,
-      g: () => yV,
-      k: () => fV,
-      o: () => MV,
-      r: () => IV
+  44438: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => ei,
+      f: () => Gi,
+      j: () => mi,
+      m: () => Pi,
+      n: () => Ii
     });
-    const kV = {
+    const ei = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      iV = .6,
-      lV = {
-        width: 2 * kV.across,
-        height: 2 * kV.down + kV.up
+      Ri = .6,
+      Wi = {
+        width: 2 * ei.across,
+        height: 2 * ei.down + ei.up
       };
 
-    function fV(VV, GV) {
-      const FV = GV > 0 ? GV + 1 : 0,
-        fV = VV * iV - GV / kV.across;
-      return Math.max(0, Math.min(fV, (VV - 2 * FV) / lV.height))
+    function mi(ii, ui) {
+      const Ui = ui > 0 ? ui + 1 : 0,
+        mi = ii * Ri - ui / ei.across;
+      return Math.max(0, Math.min(mi, (ii - 2 * Ui) / Wi.height))
     }
-    const KV = [15, 15, 15],
-      yV = {
+    const li = [15, 15, 15],
+      Gi = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function IV(VV, GV, FV, kV) {
+    function Ii(ii, ui, Ui, ei) {
       const {
-        vertices: iV,
-        uvs: KV,
-        indices: yV,
-        shades: IV
-      } = VV, dV = function(VV, GV) {
-        const FV = fV(VV, GV),
-          kV = lV.width * FV,
-          iV = lV.height * FV;
+        vertices: Ri,
+        uvs: li,
+        indices: Gi,
+        shades: Ii
+      } = ii, vi = function(ii, ui) {
+        const Ui = mi(ii, ui),
+          ei = Wi.width * Ui,
+          Ri = Wi.height * Ui;
         return {
-          left: (VV - kV) / 2,
-          top: (VV - iV) / 2,
-          width: kV,
-          height: iV
+          left: (ii - ei) / 2,
+          top: (ii - Ri) / 2,
+          width: ei,
+          height: Ri
         }
-      }(FV, kV), XV = new Float32Array(iV.length);
-      for (let lV = 0; lV < iV.length; lV += 3) XV[lV] = dV.left + iV[lV] * dV.width, XV[lV + 1] = dV.top + iV[lV + 1] * dV.height, XV[lV + 2] = iV[lV + 2];
-      const LV = new Float32Array(FV * FV).fill(-1 / 0),
-        jV = new Uint8ClampedArray(FV * FV * 4),
-        RV = 255 * VV.alphaCutoff;
-      for (let lV = 0; lV < yV.length; lV += 3) {
-        const [VV, kV, iV] = [yV[lV], yV[lV + 1], yV[lV + 2]], [fV, dV, MV] = [3 * VV, 3 * kV, 3 * iV], [eV, gV, YV, wV, oV, OV] = [XV[fV], XV[fV + 1], XV[dV], XV[dV + 1], XV[MV], XV[MV + 1]], tV = (YV - eV) * (OV - gV) - (oV - eV) * (wV - gV);
-        if (Math.abs(tV) < 1e-9) continue;
-        const qV = IV[lV / 3],
-          [AV, TV, cV, pV, aV, BV] = [KV[2 * VV], KV[2 * VV + 1], KV[2 * kV], KV[2 * kV + 1], KV[2 * iV], KV[2 * iV + 1]],
-          mV = Math.max(0, Math.floor(Math.min(eV, YV, oV))),
-          DV = Math.min(FV - 1, Math.ceil(Math.max(eV, YV, oV))),
-          CV = Math.max(0, Math.floor(Math.min(gV, wV, OV))),
-          UV = Math.min(FV - 1, Math.ceil(Math.max(gV, wV, OV)));
-        for (let lV = CV; lV <= UV; lV++)
-          for (let VV = mV; VV <= DV; VV++) {
-            const [kV, iV] = [VV + .5, lV + .5], KV = ((kV - eV) * (OV - gV) - (oV - eV) * (iV - gV)) / tV, yV = ((YV - eV) * (iV - gV) - (kV - eV) * (wV - gV)) / tV, IV = 1 - KV - yV;
-            if (IV < 0 || KV < 0 || yV < 0) continue;
-            const mV = IV * XV[fV + 2] + KV * XV[dV + 2] + yV * XV[MV + 2],
-              DV = lV * FV + VV;
-            if (mV <= LV[DV]) continue;
-            const CV = Math.max(0, Math.min(GV.width - 1, Math.floor((IV * AV + KV * cV + yV * aV) * GV.width))),
-              UV = 4 * (Math.max(0, Math.min(GV.height - 1, Math.floor((IV * TV + KV * pV + yV * BV) * GV.height))) * GV.width + CV);
-            GV.pixels[UV + 3] < RV || (LV[DV] = mV, jV[4 * DV] = GV.pixels[UV] * qV, jV[4 * DV + 1] = GV.pixels[UV + 1] * qV, jV[4 * DV + 2] = GV.pixels[UV + 2] * qV, jV[4 * DV + 3] = 255)
+      }(Ui, ei), Si = new Float32Array(Ri.length);
+      for (let Wi = 0; Wi < Ri.length; Wi += 3) Si[Wi] = vi.left + Ri[Wi] * vi.width, Si[Wi + 1] = vi.top + Ri[Wi + 1] * vi.height, Si[Wi + 2] = Ri[Wi + 2];
+      const Di = new Float32Array(Ui * Ui).fill(-1 / 0),
+        Zi = new Uint8ClampedArray(Ui * Ui * 4),
+        Xi = 255 * ii.alphaCutoff;
+      for (let Wi = 0; Wi < Gi.length; Wi += 3) {
+        const [ii, ei, Ri] = [Gi[Wi], Gi[Wi + 1], Gi[Wi + 2]], [mi, vi, Pi] = [3 * ii, 3 * ei, 3 * Ri], [Qi, zi, Yi, di, si, Oi] = [Si[mi], Si[mi + 1], Si[vi], Si[vi + 1], Si[Pi], Si[Pi + 1]], ti = (Yi - Qi) * (Oi - zi) - (si - Qi) * (di - zi);
+        if (Math.abs(ti) < 1e-9) continue;
+        const Ti = Ii[Wi / 3],
+          [qi, gi, ri, ki, ji, ni] = [li[2 * ii], li[2 * ii + 1], li[2 * ei], li[2 * ei + 1], li[2 * Ri], li[2 * Ri + 1]],
+          Vi = Math.max(0, Math.floor(Math.min(Qi, Yi, si))),
+          Hi = Math.min(Ui - 1, Math.ceil(Math.max(Qi, Yi, si))),
+          Ei = Math.max(0, Math.floor(Math.min(zi, di, Oi))),
+          fi = Math.min(Ui - 1, Math.ceil(Math.max(zi, di, Oi)));
+        for (let Wi = Ei; Wi <= fi; Wi++)
+          for (let ii = Vi; ii <= Hi; ii++) {
+            const [ei, Ri] = [ii + .5, Wi + .5], li = ((ei - Qi) * (Oi - zi) - (si - Qi) * (Ri - zi)) / ti, Gi = ((Yi - Qi) * (Ri - zi) - (ei - Qi) * (di - zi)) / ti, Ii = 1 - li - Gi;
+            if (Ii < 0 || li < 0 || Gi < 0) continue;
+            const Vi = Ii * Si[mi + 2] + li * Si[vi + 2] + Gi * Si[Pi + 2],
+              Hi = Wi * Ui + ii;
+            if (Vi <= Di[Hi]) continue;
+            const Ei = Math.max(0, Math.min(ui.width - 1, Math.floor((Ii * qi + li * ri + Gi * ji) * ui.width))),
+              fi = 4 * (Math.max(0, Math.min(ui.height - 1, Math.floor((Ii * gi + li * ki + Gi * ni) * ui.height))) * ui.width + Ei);
+            ui.pixels[fi + 3] < Xi || (Di[Hi] = Vi, Zi[4 * Hi] = ui.pixels[fi] * Ti, Zi[4 * Hi + 1] = ui.pixels[fi + 1] * Ti, Zi[4 * Hi + 2] = ui.pixels[fi + 2] * Ti, Zi[4 * Hi + 3] = 255)
           }
       }
-      return MV(jV, FV, kV), jV
+      return Pi(Zi, Ui, ei), Zi
     }
-    let dV = NaN,
-      XV = new Int32Array(0);
+    let vi = NaN,
+      Si = new Int32Array(0);
 
-    function MV(VV, GV, FV) {
-      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : GV => 0 !== VV[4 * GV + 3];
-      const iV = new Uint8Array(GV * GV);
-      for (let KV = 0; KV < GV * GV; KV++) iV[KV] = kV(KV) ? 1 : 0;
-      const lV = (VV, FV) => VV >= 0 && FV >= 0 && VV < GV && FV < GV && 0 === iV[FV * GV + VV],
-        fV = new Float32Array(GV * GV).fill(1 / 0),
-        yV = function(VV) {
-          if (VV !== dV) {
-            const GV = Math.ceil(VV + 1),
-              FV = [];
-            for (let kV = -GV; kV <= GV; kV++)
-              for (let iV = -GV; iV <= GV; iV++) {
-                const GV = iV * iV + kV * kV;
-                GV > 0 && GV < (VV + 1) ** 2 && FV.push(iV, kV, GV)
+    function Pi(ii, ui, Ui) {
+      let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ui => 0 !== ii[4 * ui + 3];
+      const Ri = new Uint8Array(ui * ui);
+      for (let li = 0; li < ui * ui; li++) Ri[li] = ei(li) ? 1 : 0;
+      const Wi = (ii, Ui) => ii >= 0 && Ui >= 0 && ii < ui && Ui < ui && 0 === Ri[Ui * ui + ii],
+        mi = new Float32Array(ui * ui).fill(1 / 0),
+        Gi = function(ii) {
+          if (ii !== vi) {
+            const ui = Math.ceil(ii + 1),
+              Ui = [];
+            for (let ei = -ui; ei <= ui; ei++)
+              for (let Ri = -ui; Ri <= ui; Ri++) {
+                const ui = Ri * Ri + ei * ei;
+                ui > 0 && ui < (ii + 1) ** 2 && Ui.push(Ri, ei, ui)
               }
-            dV = VV, XV = Int32Array.from(FV)
+            vi = ii, Si = Int32Array.from(Ui)
           }
-          return XV
-        }(FV);
-      for (let KV = 0; KV < GV; KV++)
-        for (let VV = 0; VV < GV; VV++) {
-          if (1 === iV[KV * GV + VV] && (lV(VV - 1, KV) || lV(VV + 1, KV) || lV(VV, KV - 1) || lV(VV, KV + 1)))
-            for (let FV = 0; FV < yV.length; FV += 3) {
-              const kV = VV + yV[FV],
-                iV = KV + yV[FV + 1];
-              if (kV >= 0 && iV >= 0 && kV < GV && iV < GV) {
-                const VV = iV * GV + kV;
-                fV[VV] = Math.min(fV[VV], yV[FV + 2])
+          return Si
+        }(Ui);
+      for (let li = 0; li < ui; li++)
+        for (let ii = 0; ii < ui; ii++) {
+          if (1 === Ri[li * ui + ii] && (Wi(ii - 1, li) || Wi(ii + 1, li) || Wi(ii, li - 1) || Wi(ii, li + 1)))
+            for (let Ui = 0; Ui < Gi.length; Ui += 3) {
+              const ei = ii + Gi[Ui],
+                Ri = li + Gi[Ui + 1];
+              if (ei >= 0 && Ri >= 0 && ei < ui && Ri < ui) {
+                const ii = Ri * ui + ei;
+                mi[ii] = Math.min(mi[ii], Gi[Ui + 2])
               }
             }
         }
-      for (let IV = 0; IV < GV * GV; IV++) 1 !== iV[IV] && fV[IV] !== 1 / 0 && (VV.set(KV, 4 * IV), VV[4 * IV + 3] = Math.round(255 * Math.min(1, FV + 1 - Math.sqrt(fV[IV]))))
-    }
-  },
-  41513: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => iV
-    });
-    const kV = {
-      wait: function(VV) {
-        return new Promise((GV => {
-          setTimeout(GV, VV)
-        }))
-      },
-      stallMs: 2e4
-    };
-    class iV {
-      constructor(VV) {
-        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kV;
-        this.url = VV, this.options = GV, this.timing = FV, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = VV
-      }
-      ready() {
-        if (null === this.fetched) {
-          const VV = new AbortController;
-          this.fetchAbort = VV, this.fetched = this.fetchWithRetries(VV.signal).then((GV => (this.fetchAbort === VV && (this.fetchAbort = null), GV)))
-        }
-        return this.fetched
-      }
-      cancel() {
-        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
-      }
-      forgetFailedFetch() {
-        this.fetched = null
-      }
-      get href() {
-        return this.url.href
-      }
-      start() {
-        return new Worker(this.scriptUrl, this.options)
-      }
-      async fetchWithRetries(VV) {
-        for (let GV = 0;; GV++) {
-          const FV = new URL(this.url);
-          if (GV > 0 && FV.searchParams.set("cache-bust", `${Date.now()}-${GV}`), await this.fetchWhole(FV, VV)) return this.scriptUrl = FV, !0;
-          if (GV >= 3 || VV.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** GV), VV.aborted) return !1
-        }
-      }
-      async fetchWhole(VV, GV) {
-        const FV = new AbortController;
-        let kV;
-        const iV = () => {
-            clearTimeout(kV), kV = setTimeout((() => {
-              FV.abort()
-            }), this.timing.stallMs)
-          },
-          lV = () => {
-            FV.abort()
-          };
-        GV.addEventListener("abort", lV, {
-          once: !0
-        }), iV();
-        try {
-          var fV;
-          const GV = await fetch(VV, {
-            signal: FV.signal
-          });
-          if (!GV.ok) return !1;
-          const kV = null === (fV = GV.body) || void 0 === fV ? void 0 : fV.getReader();
-          if (!kV) return !1;
-          for (;;) {
-            const {
-              done: VV
-            } = await kV.read();
-            if (VV) return !0;
-            iV()
-          }
-        } catch {
-          return !1
-        } finally {
-          clearTimeout(kV), GV.removeEventListener("abort", lV)
-        }
-      }
+      for (let Ii = 0; Ii < ui * ui; Ii++) 1 !== Ri[Ii] && mi[Ii] !== 1 / 0 && (ii.set(li, 4 * Ii), ii[4 * Ii + 3] = Math.round(255 * Math.min(1, Ui + 1 - Math.sqrt(mi[Ii]))))
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

@@ -1,56 +1,56 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  10476: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      clientHintsRead: () => XV,
-      debugDeviceLines: () => LV
+  10739: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      clientHintsRead: () => Si,
+      debugDeviceLines: () => Di
     });
-    var kV = FV(2517),
-      iV = FV(116),
-      lV = FV(862),
-      fV = FV(829),
-      KV = FV(10484),
-      yV = FV(1098),
-      IV = FV(10489);
-    let dV = "pending";
-    const XV = (0, KV.e)().then((VV => {
-      dV = VV
+    var ei = Ui(2456),
+      Ri = Ui(121),
+      Wi = Ui(829),
+      mi = Ui(806),
+      li = Ui(10748),
+      Gi = Ui(1070),
+      Ii = Ui(10753);
+    let vi = "pending";
+    const Si = (0, li.b)().then((ii => {
+      vi = ii
     }));
 
-    function MV() {
-      const VV = (0, fV.B)(),
-        GV = null !== VV && void 0 !== VV ? VV : (0, fV.q)(),
-        FV = (0, fV.m)();
-      return [GV ? `webgl ${GV.vendor} / ${GV.renderer} (${VV?"the renderer's context":"a probe"})` : "webgl ?", FV ? `webgpu adapter ${FV.vendor||"?"}/${FV.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function Pi() {
+      const ii = (0, mi.t)(),
+        ui = null !== ii && void 0 !== ii ? ii : (0, mi.k)(),
+        Ui = (0, mi.j)();
+      return [ui ? `webgl ${ui.vendor} / ${ui.renderer} (${ii?"the renderer's context":"a probe"})` : "webgl ?", Ui ? `webgpu adapter ${Ui.vendor||"?"}/${Ui.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function LV() {
-      var VV, GV, FV, fV, KV, XV;
-      const LV = (0, iV.getUserAgentDetails)(),
-        jV = (0, iV.getOperatingSystem)(),
-        RV = (0, IV.e)({
-          os: jV,
+    function Di() {
+      var ii, ui, Ui, mi, li, Si;
+      const Di = (0, Ri.getUserAgentDetails)(),
+        Zi = (0, Ri.getOperatingSystem)(),
+        Xi = (0, Ii.k)({
+          os: Zi,
           userAgent: navigator.userAgent,
-          agent: LV,
-          appIosVersion: yV.k,
-          hintsPlatformVersion: "string" === typeof dV ? void 0 : dV.platformVersion
+          agent: Di,
+          appIosVersion: Gi.p,
+          hintsPlatformVersion: "string" === typeof vi ? void 0 : vi.platformVersion
         }),
-        eV = (0, kV.q)(navigator.platform, navigator.maxTouchPoints, lV.siteUsed, (0, iV.getWebGpuSupported)());
-      return [`os ${jV} ${RV}; user agent's ${null!==(VV=LV.os.name)&&void 0!==VV?VV:"?"} ${null!==(GV=LV.os.version)&&void 0!==GV?GV:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,iV.getPlatformType)()}`, `browser ${null!==(FV=LV.browser.name)&&void 0!==FV?FV:"?"} ${null!==(fV=LV.browser.version)&&void 0!==fV?fV:"?"}, engine ${null!==(KV=LV.engine.name)&&void 0!==KV?KV:"?"} ${null!==(XV=LV.engine.version)&&void 0!==XV?XV:"?"}`, `client hints ${"string"===typeof dV?dV:(0,IV.c)(dV)}`, `gpu ${MV()}`, `client ${kV.p.client} (${kV.p.reason})`, `surface site ${lV.siteUsed}, subsite ${lV.subsiteUsed}${lV.isIframed?", iframed":""}, device surface ${null!==eV&&void 0!==eV?eV:"none"}`]
+        Qi = (0, ei.s)(navigator.platform, navigator.maxTouchPoints, Wi.siteUsed, (0, Ri.getWebGpuSupported)());
+      return [`os ${Zi} ${Xi}; user agent's ${null!==(ii=Di.os.name)&&void 0!==ii?ii:"?"} ${null!==(ui=Di.os.version)&&void 0!==ui?ui:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,Ri.getPlatformType)()}`, `browser ${null!==(Ui=Di.browser.name)&&void 0!==Ui?Ui:"?"} ${null!==(mi=Di.browser.version)&&void 0!==mi?mi:"?"}, engine ${null!==(li=Di.engine.name)&&void 0!==li?li:"?"} ${null!==(Si=Di.engine.version)&&void 0!==Si?Si:"?"}`, `client hints ${"string"===typeof vi?vi:(0,Ii.g)(vi)}`, `gpu ${Pi()}`, `client ${ei.r.client} (${ei.r.reason})`, `surface site ${Wi.siteUsed}, subsite ${Wi.subsiteUsed}${Wi.isIframed?", iframed":""}, device surface ${null!==Qi&&void 0!==Qi?Qi:"none"}`]
     }
   },
-  10489: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => dV,
-      c: () => XV,
-      e: () => KV,
-      i: () => fV,
-      l: () => yV
+  10753: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => vi,
+      g: () => Si,
+      k: () => li,
+      l: () => mi,
+      n: () => Gi
     });
-    var kV = FV(1087);
-    const iV = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      lV = {
+    var ei = Ui(1058);
+    const Ri = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      Wi = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -59,115 +59,115 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function fV(VV) {
-      if ("ios" === VV.os) return function(VV) {
-        if (null !== VV.appIosVersion) return {
-          version: VV.appIosVersion,
+    function mi(ii) {
+      if ("ios" === ii.os) return function(ii) {
+        if (null !== ii.appIosVersion) return {
+          version: ii.appIosVersion,
           source: "ios_app"
         };
-        const GV = (0, kV.i)(VV.userAgent);
-        if (null !== GV) return {
-          version: GV,
+        const ui = (0, ei.c)(ii.userAgent);
+        if (null !== ui) return {
+          version: ui,
           source: "in_app_browser"
         };
         const {
-          browser: FV,
-          os: iV
-        } = VV.agent;
-        if ("Safari" === FV.name && FV.version) return {
-          version: FV.version,
+          browser: Ui,
+          os: Ri
+        } = ii.agent;
+        if ("Safari" === Ui.name && Ui.version) return {
+          version: Ui.version,
           source: "safari"
         };
-        const lV = iV.version;
-        if ("iOS" !== iV.name || !lV) return {
+        const Wi = Ri.version;
+        if ("iOS" !== Ri.name || !Wi) return {
           source: "none",
           why: "a desktop user agent"
         };
-        const [fV, KV = 0] = lV.split(".").map(Number);
-        return fV < 18 || 18 === fV && KV < 6 ? {
-          version: lV,
+        const [mi, li = 0] = Wi.split(".").map(Number);
+        return mi < 18 || 18 === mi && li < 6 ? {
+          version: Wi,
           source: "user_agent"
         } : {
           source: "none",
-          why: `the user agent says ${lV}, frozen from iOS 26`
+          why: `the user agent says ${Wi}, frozen from iOS 26`
         }
-      }(VV);
-      const GV = VV.hintsPlatformVersion;
-      if (GV) return {
-        version: GV,
+      }(ii);
+      const ui = ii.hintsPlatformVersion;
+      if (ui) return {
+        version: ui,
         source: "client_hints"
       };
-      const FV = VV.agent.os.version;
-      return FV ? {
-        version: FV,
-        source: iV.has(FV) ? "frozen_user_agent" : "user_agent"
+      const Ui = ii.agent.os.version;
+      return Ui ? {
+        version: Ui,
+        source: Ri.has(Ui) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function KV(VV) {
-      const GV = fV(VV);
-      if ("none" === GV.source) return GV.why ? `? (${GV.why})` : "?";
-      const FV = "client_hints" === GV.source && "windows" === VV.os ? `${yV(GV.version)}, ` : "";
-      return `${GV.version} (${FV}${lV[GV.source]})`
+    function li(ii) {
+      const ui = mi(ii);
+      if ("none" === ui.source) return ui.why ? `? (${ui.why})` : "?";
+      const Ui = "client_hints" === ui.source && "windows" === ii.os ? `${Gi(ui.version)}, ` : "";
+      return `${ui.version} (${Ui}${Wi[ui.source]})`
     }
 
-    function yV(VV) {
-      const GV = parseInt(VV, 10);
-      return GV >= 13 ? "Windows 11" : GV >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function Gi(ii) {
+      const ui = parseInt(ii, 10);
+      return ui >= 13 ? "Windows 11" : ui >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function IV(VV) {
-      var GV;
-      return (null !== (GV = VV.fullVersionList) && void 0 !== GV ? GV : []).filter((VV => {
+    function Ii(ii) {
+      var ui;
+      return (null !== (ui = ii.fullVersionList) && void 0 !== ui ? ui : []).filter((ii => {
         let {
-          brand: GV
-        } = VV;
-        return !/not.a.brand/i.test(GV)
+          brand: ui
+        } = ii;
+        return !/not.a.brand/i.test(ui)
       }))
     }
 
-    function dV(VV) {
-      var GV;
-      const FV = IV(VV),
-        kV = null !== (GV = FV.find((VV => {
+    function vi(ii) {
+      var ui;
+      const Ui = Ii(ii),
+        ei = null !== (ui = Ui.find((ii => {
           let {
-            brand: GV
-          } = VV;
-          return "Chromium" !== GV
-        }))) && void 0 !== GV ? GV : FV[0];
-      return null !== kV && void 0 !== kV ? kV : null
+            brand: ui
+          } = ii;
+          return "Chromium" !== ui
+        }))) && void 0 !== ui ? ui : Ui[0];
+      return null !== ei && void 0 !== ei ? ei : null
     }
 
-    function XV(VV) {
-      const GV = IV(VV).map((VV => {
+    function Si(ii) {
+      const ui = Ii(ii).map((ii => {
         let {
-          brand: GV,
-          version: FV
-        } = VV;
-        return `${GV} ${FV}`
+          brand: ui,
+          version: Ui
+        } = ii;
+        return `${ui} ${Ui}`
       }));
-      return `${VV.platform} ${VV.platformVersion||"?"}, ${GV.join(", ")||"?"}, ${VV.architecture||"?"} ${VV.bitness||"?"}-bit, model ${VV.model||"?"}, mobile ${VV.mobile}`
+      return `${ii.platform} ${ii.platformVersion||"?"}, ${ui.join(", ")||"?"}, ${ii.architecture||"?"} ${ii.bitness||"?"}-bit, model ${ii.model||"?"}, mobile ${ii.mobile}`
     }
   },
-  10484: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => iV
+  10748: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ri
     });
-    let kV = null;
+    let ei = null;
 
-    function iV() {
-      return kV ??= (async () => {
+    function Ri() {
+      return ei ??= (async () => {
         try {
-          const VV = navigator.userAgentData;
-          return void 0 === VV ? "none (the browser has none)" : await VV.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (VV) {
-          return `failed (${String(VV)})`
+          const ii = navigator.userAgentData;
+          return void 0 === ii ? "none (the browser has none)" : await ii.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (ii) {
+          return `failed (${String(ii)})`
         }
-      })(), kV
+      })(), ei
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

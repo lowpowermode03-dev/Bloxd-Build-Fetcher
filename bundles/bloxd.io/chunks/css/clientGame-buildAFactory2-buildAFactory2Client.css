@@ -6873,7 +6873,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .ClientGameInventoryButtons .GoldButton.Baf2QuestsButton {
   box-sizing: border-box;
-  flex: 0 1 var(--baf2-backpack-width, 29rem);
+  flex: 0 1 calc(var(--baf2-backpack-width, 29rem) - var(--inven-line-inset, 0px));
   font-size: 1.25rem
 }
 
@@ -6913,9 +6913,23 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .EntireInventoryWrapper:has(.Baf2QuestsButton) {
+  --baf2-tracker-room: calc(min(21rem, 34vw) + 1rem + 8px);
+  --inven-right-share: 1;
   align-items: safe center;
   padding-left: calc(var(--notchLeft) + .5rem);
-  padding-right: calc(var(--hud-safe-right, var(--notchRight)) + min(21rem, 34vw) + 1rem + 8px)
+  padding-right: calc(var(--hud-safe-right, var(--notchRight)) + var(--baf2-tracker-room))
+}
+
+@media(orientation:landscape)and (min-height:500.02px) {
+  html.TouchHotbar .EntireInventoryWrapper:has(.Baf2QuestsButton) {
+    --inven-yielding-room: calc(var(--hud-safe-right, var(--notchRight)) - var(--notchRight) + var(--baf2-tracker-room))
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) {
+    --inven-yielding-room: calc(var(--hud-safe-right, var(--notchRight)) - var(--notchRight) + var(--baf2-tracker-room))
+  }
 }
 
 @media(orientation:landscape)and (max-height:500px) {
@@ -6962,7 +6976,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   @supports(height:1dvh) {
     html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.InvenBody>.InvenBodyRight {
       --inven-landscape-room: calc(100dvh - var(--notchTop) - max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + 0.5rem) - 0px);
-      --inven-item-dim: clamp(1.5rem, min((var(--inven-landscape-room) - 10rem - 0.6rem)/6, (var(--inven-landscape-room) - 4.5rem - 0.6rem)/7, var(--inven-slot-width-cap, 4.4rem)) - 0.4rem, 4rem)
+      --inven-item-dim: clamp(1.5rem, min(max((var(--inven-landscape-room) - 10rem - 0.6rem)/6, var(--inven-least-height-slot, 0px)), (var(--inven-landscape-room) - 4.5rem - 0.6rem)/7, var(--inven-slot-width-cap, 4.4rem)) - 0.4rem, 4rem)
     }
   }
 
@@ -6973,7 +6987,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 @media(max-height:420px), (max-width:650px) {
   .EntireInventoryWrapper:has(.Baf2QuestsButton) {
-    padding-right: calc(var(--hud-safe-right, var(--notchRight)) + min(200px, 36vw) + 16px)
+    --baf2-tracker-room: calc(min(200px, 36vw) + 16px)
   }
 
   .ClientGameInventoryButtons .GoldButton.Baf2TutorialButton {

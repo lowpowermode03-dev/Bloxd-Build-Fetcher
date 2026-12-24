@@ -1,209 +1,72 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  44549: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      AchievementsMenuBody: () => cV,
-      AchievementsTabLabel: () => oV,
-      AchievementsTabShown: () => AV,
-      default: () => tV
+  44327: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      iconPackKib: () => Pi,
+      loadIconPack: () => Gi,
+      packedBlockTexture: () => vi,
+      packedItemSprite: () => Si
     });
-    FV(41924);
-    var kV = FV(76),
-      iV = FV(481),
-      lV = FV(1422),
-      fV = FV(1565),
-      KV = FV(1996),
-      yV = FV(44411),
-      IV = FV(44403),
-      dV = FV(44526),
-      XV = FV(44531),
-      MV = FV(44489),
-      LV = FV(44537),
-      jV = FV(44506),
-      RV = FV(41979),
-      eV = FV(44556),
-      gV = FV(39062),
-      YV = FV(1444);
-    const wV = 9;
+    let ei = null,
+      Ri = null,
+      Wi = null;
+    const mi = new Map,
+      li = new Set;
 
-    function oV(VV) {
-      var GV, FV;
-      let {
-        nameClassName: kV,
-        short: iV = !1
-      } = VV;
-      const {
-        t: lV,
-        selectedLanguage: KV
-      } = (0, fV.D)(), {
-        claimable: yV
-      } = (0, IV.d)(), dV = (0, IV.e)(), XV = (0, RV.usePlayerAchievements)(dV ? null : jV.f), MV = (0, jV.i)("loaded" === XV.status ? XV.response : null, null), LV = dV ? yV.length : null !== (GV = null === (FV = MV.snapshot) || void 0 === FV ? void 0 : FV.claimable.length) && void 0 !== GV ? GV : 0, eV = KV.code;
-      return (0, YV.jsxs)(YV.Fragment, {
-        children: [(0, YV.jsx)("span", {
-          className: kV,
-          children: (0, YV.jsx)("span", {
-            children: lV(iV ? "achievements:tabShort" : "achievements:tab")
-          })
-        }), LV > 0 && (0, YV.jsx)("span", {
-          className: "AchievementsTabCount",
-          role: "img",
-          "aria-label": lV("achievements:toClaim", {
-            count: LV.toLocaleString(eV)
-          }),
-          children: LV > wV ? `${wV.toLocaleString(eV)}+` : LV.toLocaleString(eV)
-        })]
-      })
-    }
-    const OV = {
-      claim: async VV => {
-        if (!yV.achievementClientState.claim(VV)) throw new Error("The claim request wasn't sent");
-        (0, RV.invalidatePlayerAchievements)()
-      },
-      claimAll: async () => {
-        if (!yV.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, RV.invalidatePlayerAchievements)()
-      }
-    };
-
-    function tV() {
-      const VV = (0, IV.d)(),
-        GV = !0 === VV.hidden;
-      (0, kV.useEffect)((() => {
-        GV && lV.f.openPage(iV.j.SETTINGS)
-      }), [GV]);
-      const FV = (0, IV.e)(),
-        fV = (0, LV.h)(),
-        [yV] = (0, kV.useState)(eV.f);
-      (0, kV.useEffect)((() => {
-        (0, KV.reportAnalyticsClick)({
-          id: "achievements.open_menu"
-        }), (0, eV.c)()
-      }), []);
-      const dV = (0, RV.usePlayerAchievements)(FV ? null : jV.f),
-        XV = (0, jV.i)("loaded" === dV.status ? dV.response : null, jV.b);
-      return FV || null !== XV.snapshot ? (0, YV.jsx)(cV, {
-        snapshot: FV ? VV : XV.snapshot,
-        canChange: FV,
-        saveShowcase: FV ? TV : XV.saveShowcase,
-        claims: FV ? OV : XV.claims,
-        friends: fV,
-        openOnKey: yV
-      }) : (0, YV.jsx)(qV, {
-        failed: "loading" !== dV.status
-      })
+    function Gi() {
+      const ii = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return Wi ??= (async () => {
+        const ui = await fetch(`${Ui.p}${ii}`, {
+          priority: "low"
+        });
+        if (!ui.ok) throw new Error(`HTTP ${ui.status}`);
+        const Wi = await ui.blob(),
+          mi = new DataView(await Wi.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          li = JSON.parse(await Wi.slice(4, 4 + mi).text());
+        let Gi = 4 + mi;
+        const Ii = ii => {
+            const ui = new Map;
+            for (const [Ui, ei] of ii) ui.set(Ui, {
+              start: Gi,
+              end: Gi + ei
+            }), Gi += ei;
+            return ui
+          },
+          vi = Ii(li.blocks),
+          Si = Ii(li.items);
+        if (Gi !== Wi.size) throw new Error(`its header lists ${Gi} bytes of its ${Wi.size}`);
+        return ei = Wi, Ri = {
+          blocks: vi,
+          items: Si
+        }, !0
+      })().catch((ii => (Wi = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ii), !1))), Wi
     }
 
-    function qV(VV) {
-      let {
-        failed: GV
-      } = VV;
-      const {
-        t: FV
-      } = (0, fV.D)();
-      return (0, YV.jsx)(gV.c, {
-        className: "AchievementsMenu",
-        children: (0, YV.jsx)("div", {
-          className: "AchievementsMenuInner",
-          children: (0, YV.jsx)("div", {
-            className: "AchievementsMenuHeader",
-            children: GV && (0, YV.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: FV("achievements:loadFailed")
-            })
-          })
-        })
-      })
+    function Ii(ii, ui, Ui) {
+      if (null === Ui) return null;
+      const Wi = `${ii}/${ui}`;
+      if (null === ei || null === Ri) return li.add(Wi), Ui;
+      const Gi = mi.get(Wi);
+      if (void 0 !== Gi) return Gi;
+      const Ii = Ri[ii].get(ui);
+      if (void 0 === Ii || li.has(Wi)) return Ui;
+      const vi = URL.createObjectURL(ei.slice(Ii.start, Ii.end, "image/png"));
+      return mi.set(Wi, vi), vi
     }
 
-    function AV(VV) {
-      let {
-        children: GV
-      } = VV;
-      const {
-        hidden: FV
-      } = (0, IV.d)();
-      return !0 === FV ? null : (0, YV.jsx)(YV.Fragment, {
-        children: GV
-      })
-    }
-    async function TV(VV) {
-      if (!yV.achievementClientState.setShowcase(VV)) throw new Error("The showcase request wasn't sent")
+    function vi(ii, ui) {
+      return Ii("blocks", ii, ui)
     }
 
-    function cV(VV) {
-      let {
-        snapshot: GV,
-        canChange: FV,
-        saveShowcase: kV = (FV ? TV : null),
-        claims: iV = (FV ? OV : null),
-        friends: lV,
-        openOnKey: KV = null,
-        tabsInMenuBar: yV = !0
-      } = VV;
-      const {
-        t: LV
-      } = (0, fV.D)(), jV = {
-        claims: iV,
-        saveShowcase: kV,
-        rarities: (0, IV.c)(),
-        friends: lV
-      };
-      return (0, YV.jsx)(gV.c, {
-        className: "AchievementsMenu",
-        children: (0, YV.jsxs)("div", {
-          className: "AchievementsMenuInner",
-          children: [(0, YV.jsxs)("div", {
-            className: "AchievementsMenuHeader",
-            children: [(0, YV.jsx)(MV.d, {
-              level: GV.level,
-              wide: !0
-            }), iV && (0, YV.jsx)(XV.b, {
-              snapshot: GV,
-              claims: iV,
-              className: "AchievementsMenuClaimAll",
-              failedClassName: "AchievementsMenuNotice"
-            }), !GV.hasRecord && (0, YV.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: LV("achievements:noRecordYet")
-            }), !FV && 0 === GV.claimable.length && GV.unclaimed.length > 0 && (0, YV.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: LV("achievements:readOnly")
-            })]
-          }), (0, YV.jsx)(dV.b, {
-            snapshot: GV,
-            context: jV,
-            openOnKey: KV,
-            tabsInMenuBar: yV
-          })]
-        })
-      })
-    }
-  },
-  44556: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => KV,
-      f: () => fV,
-      g: () => lV
-    });
-    const kV = 5e3;
-    let iV = null;
-
-    function lV(VV) {
-      iV = {
-        key: VV,
-        atMs: performance.now()
-      }
+    function Si(ii, ui) {
+      return Ii("items", ii, ui)
     }
 
-    function fV() {
-      return iV && performance.now() - iV.atMs < kV ? iV.key : null
-    }
-
-    function KV() {
-      iV = null
+    function Pi() {
+      return null === ei ? 0 : Math.round(ei.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

@@ -1,175 +1,141 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  67926: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      MobPreview: () => XV
+  42167: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Wi
     });
-    var kV = FV(76),
-      iV = FV(1414),
-      lV = FV.n(iV),
-      fV = FV(42065),
-      KV = FV(39350),
-      yV = FV(42049),
-      IV = FV(1444);
+    var ei = Ui(80),
+      Ri = Ui(6035);
 
-    function dV(VV) {
-      return KV.f.openMob(VV)
-    }
-    const XV = (0, kV.memo)((function(VV) {
-      let {
-        mobType: GV,
-        variation: FV = null,
-        animation: iV = yV.g,
-        className: KV
-      } = VV;
-      const XV = (0, kV.useRef)(null),
-        MV = (0, kV.useMemo)((() => ({
-          mobType: GV,
-          variation: FV,
-          animation: iV
-        })), [GV, FV, iV]);
-      return (0, fV.e)(XV, dV, MV), (0, IV.jsx)("div", {
-        className: lV()("MobPreview", KV),
-        ref: XV
-      })
-    }))
-  },
-  42065: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => lV
-    });
-    var kV = FV(76),
-      iV = FV(5753);
-
-    function lV(VV, GV, FV) {
-      const lV = (0, kV.useRef)(null),
+    function Wi(ii, ui, Ui) {
+      const Wi = (0, ei.useRef)(null),
         {
-          width: fV,
-          height: KV
-        } = (0, iV.d)(VV);
-      (0, kV.useEffect)((() => {
-        const FV = GV(VV.current);
-        return lV.current = FV, () => {
-          FV.close(), lV.current = null
+          width: mi,
+          height: li
+        } = (0, Ri.b)(ii);
+      (0, ei.useEffect)((() => {
+        const Ui = ui(ii.current);
+        return Wi.current = Ui, () => {
+          Ui.close(), Wi.current = null
         }
-      }), [VV, GV]), (0, kV.useEffect)((() => {
-        fV <= 0 || KV <= 0 || lV.current.resize(fV, KV)
-      }), [fV, KV]), (0, kV.useEffect)((() => {
-        lV.current.show(FV)
-      }), [FV])
+      }), [ii, ui]), (0, ei.useEffect)((() => {
+        mi <= 0 || li <= 0 || Wi.current.resize(mi, li)
+      }), [mi, li]), (0, ei.useEffect)((() => {
+        Wi.current.show(Ui)
+      }), [Ui])
     }
   },
-  42049: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => MV,
-      f: () => XV,
-      g: () => yV
+  42145: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Pi,
+      f: () => Si,
+      j: () => Gi
     });
-    var kV = FV(42060),
-      iV = FV(42055);
+    var ei = Ui(42159),
+      Ri = Ui(42154);
 
-    function lV(VV, GV) {
-      let [FV, kV, iV] = VV;
-      return [0, .5, 1].map((VV => ({
-        timeFraction: VV,
+    function Wi(ii, ui) {
+      let [Ui, ei, Ri] = ii;
+      return [0, .5, 1].map((ii => ({
+        timeFraction: ii,
         rotation: {
-          xV: "catmull-rom-spline",
-          point: [FV, kV, iV + (.5 === VV ? GV : 0)]
+          Fe: "catmull-rom-spline",
+          point: [Ui, ei, Ri + (.5 === ii ? ui : 0)]
         }
       })))
     }
 
-    function fV(VV, GV, FV) {
+    function mi(ii, ui, Ui) {
       return {
-        vV: 3200,
+        Ne: 3200,
         loop: !0,
-        PV: {
+        Ke: {
           Root: {
-            timeline: [0, .5, 1].map((VV => ({
-              timeFraction: VV,
+            timeline: [0, .5, 1].map((ii => ({
+              timeFraction: ii,
               position: {
-                xV: "catmull-rom-spline",
-                point: [0, .5 === VV ? .18 : 0, 0]
+                Fe: "catmull-rom-spline",
+                point: [0, .5 === ii ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((VV => ({
-              timeFraction: VV,
+            timeline: [0, .25, .75, 1].map((ii => ({
+              timeFraction: ii,
               rotation: {
-                xV: "catmull-rom-spline",
-                point: [0, .25 === VV ? .12 : .75 === VV ? -.12 : 0, 0]
+                Fe: "catmull-rom-spline",
+                point: [0, .25 === ii ? .12 : .75 === ii ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: lV(VV, FV)
+            timeline: Wi(ii, Ui)
           },
           ArmRightMesh: {
-            timeline: lV(GV, -FV)
+            timeline: Wi(ui, -Ui)
           }
         }
       }
     }
-    const KV = fV([0, 0, 0], [0, 0, 0], .07),
-      yV = (0, iV.d)((0, kV.e)(KV), "mobIdle"),
-      IV = fV([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      dV = fV([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      XV = (0, iV.d)((0, kV.e)(IV), "gunReady"),
-      MV = (0, iV.d)((0, kV.e)(dV), "gunAimed")
+    const li = mi([0, 0, 0], [0, 0, 0], .07),
+      Gi = (0, Ri.d)((0, ei.d)(li), "mobIdle"),
+      Ii = mi([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      vi = mi([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Si = (0, Ri.d)((0, ei.d)(Ii), "gunReady"),
+      Pi = (0, Ri.d)((0, ei.d)(vi), "gunAimed")
   },
-  39353: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => lV,
-      c: () => IV
+  39391: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Wi,
+      e: () => Ii
     });
-    var kV = FV(2099),
-      iV = FV(4554);
+    var ei = Ui(2067),
+      Ri = Ui(4785);
 
-    function lV(VV) {
-      var GV;
+    function Wi(ii) {
+      var ui;
       return {
-        ...iV.e.store,
-        yaw: iV.e.store.yaw + (null !== (GV = kV.b[VV].previewYaw) && void 0 !== GV ? GV : 0)
+        ...Ri.e.store,
+        yaw: Ri.e.store.yaw + (null !== (ui = ei.b[ii].previewYaw) && void 0 !== ui ? ui : 0)
       }
     }
 
-    function fV(VV, GV) {
-      VV instanceof Promise ? VV.then(GV).catch((VV => {
-        console.error("Couldn't open the preview", VV)
-      })) : GV(VV)
+    function mi(ii, ui) {
+      ii instanceof Promise ? ii.then(ui).catch((ii => {
+        console.error("Couldn't open the preview", ii)
+      })) : ui(ii)
     }
-    class KV {
-      constructor(VV) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, fV(VV, (VV => {
-          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(this.size.width, this.size.height), null !== this.view && VV.show(this.view))
+    class li {
+      constructor(ii) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, mi(ii, (ii => {
+          this.closed ? ii.close() : (this.opened = ii, null !== this.size && ii.resize(this.size.width, this.size.height), null !== this.view && ii.show(this.view))
         }))
       }
-      show(VV) {
-        var GV;
-        this.view = VV, null === (GV = this.opened) || void 0 === GV || GV.show(VV)
+      show(ii) {
+        var ui;
+        this.view = ii, null === (ui = this.opened) || void 0 === ui || ui.show(ii)
       }
-      resize(VV, GV) {
-        var FV;
+      resize(ii, ui) {
+        var Ui;
         this.size = {
-          width: VV,
-          height: GV
-        }, null === (FV = this.opened) || void 0 === FV || FV.resize(VV, GV)
+          width: ii,
+          height: ui
+        }, null === (Ui = this.opened) || void 0 === Ui || Ui.resize(ii, ui)
       }
       close() {
-        var VV;
-        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
+        var ii;
+        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
       }
     }
-    class yV {
-      constructor(VV) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(VV).then((VV => VV.ready)), fV(VV, (VV => {
-          if (this.closed) VV.close();
+    class Gi {
+      constructor(ii) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ii).then((ii => ii.ready)), mi(ii, (ii => {
+          if (this.closed) ii.close();
           else {
-            this.opened = VV, null !== this.size && VV.resize(...this.size);
-            for (const [GV, FV] of this.cosmetics) VV.setCosmetic(GV, FV);
-            null !== this.armour && VV.setArmour(this.armour), this.still && VV.setStill(!0), this.sceneShown && VV.showScene(!0), this.parked && VV.setParked(!0)
+            this.opened = ii, null !== this.size && ii.resize(...this.size);
+            for (const [ui, Ui] of this.cosmetics) ii.setCosmetic(ui, Ui);
+            null !== this.armour && ii.setArmour(this.armour), this.still && ii.setStill(!0), this.sceneShown && ii.showScene(!0), this.parked && ii.setParked(!0)
           }
         }))
       }
@@ -177,85 +143,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var VV, GV;
-        return null !== (VV = null === (GV = this.opened) || void 0 === GV ? void 0 : GV.isReady()) && void 0 !== VV && VV
+        var ii, ui;
+        return null !== (ii = null === (ui = this.opened) || void 0 === ui ? void 0 : ui.isReady()) && void 0 !== ii && ii
       }
-      setCosmetic(VV, GV) {
-        var FV;
-        this.cosmetics.set(VV, GV), null === (FV = this.opened) || void 0 === FV || FV.setCosmetic(VV, GV)
+      setCosmetic(ii, ui) {
+        var Ui;
+        this.cosmetics.set(ii, ui), null === (Ui = this.opened) || void 0 === Ui || Ui.setCosmetic(ii, ui)
       }
-      setNametag(VV) {
-        var GV;
-        null === (GV = this.opened) || void 0 === GV || GV.setNametag(VV)
+      setNametag(ii) {
+        var ui;
+        null === (ui = this.opened) || void 0 === ui || ui.setNametag(ii)
       }
-      playEmote(VV) {
-        var GV;
-        null === (GV = this.opened) || void 0 === GV || GV.playEmote(VV)
+      playEmote(ii) {
+        var ui;
+        null === (ui = this.opened) || void 0 === ui || ui.playEmote(ii)
       }
-      setArmour(VV) {
-        var GV;
-        this.armour = VV, null === (GV = this.opened) || void 0 === GV || GV.setArmour(VV)
+      setArmour(ii) {
+        var ui;
+        this.armour = ii, null === (ui = this.opened) || void 0 === ui || ui.setArmour(ii)
       }
-      showScene(VV) {
-        var GV;
-        this.sceneShown = VV, null === (GV = this.opened) || void 0 === GV || GV.showScene(VV)
+      showScene(ii) {
+        var ui;
+        this.sceneShown = ii, null === (ui = this.opened) || void 0 === ui || ui.showScene(ii)
       }
-      setParked(VV) {
-        var GV;
-        this.parked = VV, null === (GV = this.opened) || void 0 === GV || GV.setParked(VV)
+      setParked(ii) {
+        var ui;
+        this.parked = ii, null === (ui = this.opened) || void 0 === ui || ui.setParked(ii)
       }
-      setStill(VV) {
-        var GV;
-        this.still = VV, null === (GV = this.opened) || void 0 === GV || GV.setStill(VV)
+      setStill(ii) {
+        var ui;
+        this.still = ii, null === (ui = this.opened) || void 0 === ui || ui.setStill(ii)
       }
-      setOrbit(VV) {
-        var GV;
-        null === (GV = this.opened) || void 0 === GV || GV.setOrbit(VV)
+      setOrbit(ii) {
+        var ui;
+        null === (ui = this.opened) || void 0 === ui || ui.setOrbit(ii)
       }
       resetCamera() {
-        var VV;
-        null === (VV = this.opened) || void 0 === VV || VV.resetCamera()
+        var ii;
+        null === (ii = this.opened) || void 0 === ii || ii.resetCamera()
       }
-      setZoom(VV) {
-        var GV;
-        null === (GV = this.opened) || void 0 === GV || GV.setZoom(VV)
+      setZoom(ii) {
+        var ui;
+        null === (ui = this.opened) || void 0 === ui || ui.setZoom(ii)
       }
-      async untilDrawn(VV) {
-        var GV;
-        await this.ready, await (null === (GV = this.opened) || void 0 === GV ? void 0 : GV.untilDrawn(VV))
+      async untilDrawn(ii) {
+        var ui;
+        await this.ready, await (null === (ui = this.opened) || void 0 === ui ? void 0 : ui.untilDrawn(ii))
       }
       async untilShown() {
-        var VV, GV;
-        await this.ready, await (null === (VV = this.opened) || void 0 === VV || null === (GV = VV.untilShown) || void 0 === GV ? void 0 : GV.call(VV))
+        var ii, ui;
+        await this.ready, await (null === (ii = this.opened) || void 0 === ii || null === (ui = ii.untilShown) || void 0 === ui ? void 0 : ui.call(ii))
       }
       drawWaitState() {
-        var VV, GV, FV;
+        var ii, ui, Ui;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (VV = null === (GV = (FV = this.opened).drawWaitState) || void 0 === GV ? void 0 : GV.call(FV)) && void 0 !== VV ? VV : {}
+        } : null !== (ii = null === (ui = (Ui = this.opened).drawWaitState) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : {}
       }
       cantDraw() {
-        var VV, GV, FV;
-        return null !== (VV = null === (GV = this.opened) || void 0 === GV || null === (FV = GV.cantDraw) || void 0 === FV ? void 0 : FV.call(GV)) && void 0 !== VV && VV
+        var ii, ui, Ui;
+        return null !== (ii = null === (ui = this.opened) || void 0 === ui || null === (Ui = ui.cantDraw) || void 0 === Ui ? void 0 : Ui.call(ui)) && void 0 !== ii && ii
       }
       resize() {
-        for (var VV, GV = arguments.length, FV = new Array(GV), kV = 0; kV < GV; kV++) FV[kV] = arguments[kV];
-        this.size = FV, null === (VV = this.opened) || void 0 === VV || VV.resize(...FV)
+        for (var ii, ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
+        this.size = Ui, null === (ii = this.opened) || void 0 === ii || ii.resize(...Ui)
       }
       close() {
-        var VV;
-        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
+        var ii;
+        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
       }
     }
-    const IV = new class {
+    const Ii = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(VV) {
-        this.host = VV
+      setHost(ii) {
+        this.host = ii
       }
-      setDefaultHost(VV) {
-        this.makeDefault = VV
+      setDefaultHost(ii) {
+        this.makeDefault = ii
       }
       hostNow() {
         return this.current()
@@ -267,60 +233,117 @@ export const modules = {
         }
         return this.host
       }
-      openMob(VV) {
-        return new KV(this.current().openMob(VV))
+      openMob(ii) {
+        return new li(this.current().openMob(ii))
       }
-      openPet(VV) {
-        return new KV(this.current().openPet(VV))
+      openPet(ii) {
+        return new li(this.current().openPet(ii))
       }
-      openMobLineup(VV) {
-        return new KV(this.current().openMobLineup(VV))
+      openMobLineup(ii) {
+        return new li(this.current().openMobLineup(ii))
       }
       client() {
         return this.current().client
       }
-      openCharacter(VV, GV) {
-        return new yV(this.current().openCharacter(VV, GV))
+      openCharacter(ii, ui) {
+        return new Gi(this.current().openCharacter(ii, ui))
       }
     }
   },
-  39350: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => kV.b,
-      e: () => lV,
-      f: () => kV.c
+  39387: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => ei.c,
+      e: () => Wi,
+      i: () => ei.e
     });
-    var kV = FV(39353);
-    class iV {
+    var ei = Ui(39391);
+    class Ri {
       constructor() {
         this.client = "wasm"
       }
-      open(VV) {
-        return FV.e(229).then((() => FV(13140))).then((VV => VV.loadWasmPreviews())).then((() => {
-          const GV = kV.c.hostNow();
-          if (GV === this) throw new Error("the wasm client's previews set no host");
-          return VV(GV)
+      open(ii) {
+        return Ui.e(231).then((() => Ui(13439))).then((ii => ii.loadWasmPreviews())).then((() => {
+          const ui = ei.e.hostNow();
+          if (ui === this) throw new Error("the wasm client's previews set no host");
+          return ii(ui)
         }))
       }
-      openMob(VV) {
-        return this.open((GV => GV.openMob(VV)))
+      openMob(ii) {
+        return this.open((ui => ui.openMob(ii)))
       }
-      openPet(VV) {
-        return this.open((GV => GV.openPet(VV)))
+      openPet(ii) {
+        return this.open((ui => ui.openPet(ii)))
       }
-      openMobLineup(VV) {
-        return this.open((GV => GV.openMobLineup(VV)))
+      openMobLineup(ii) {
+        return this.open((ui => ui.openMobLineup(ii)))
       }
-      openCharacter(VV, GV) {
-        return this.open((FV => FV.openCharacter(VV, GV)))
+      openCharacter(ii, ui) {
+        return this.open((Ui => Ui.openCharacter(ii, ui)))
       }
     }
 
-    function lV(VV) {
-      return kV.c.openMobLineup(VV)
+    function Wi(ii) {
+      return ei.e.openMobLineup(ii)
     }
-    kV.c.setDefaultHost((() => new iV))
+    ei.e.setDefaultHost((() => new Ri))
+  },
+  68060: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      FrontlineMvpLineup: () => vi
+    });
+    var ei = Ui(80),
+      Ri = Ui(1320),
+      Wi = Ui.n(Ri),
+      mi = Ui(39387),
+      li = Ui(42145),
+      Gi = Ui(42167),
+      Ii = Ui(1366);
+    const vi = (0, ei.memo)((function(ii) {
+      let {
+        players: ui,
+        className: Ui
+      } = ii;
+      const Ri = (0, ei.useRef)(null),
+        vi = (0, ei.useMemo)((() => ui.map((ii => {
+          let {
+            cosmetics: ui,
+            size: Ui,
+            heldGun: ei
+          } = ii;
+          return {
+            cosmetics: ui,
+            size: Ui,
+            lH: ei.name,
+            animation: ei.aimed ? li.b : li.f
+          }
+        }))), [ui]),
+        Si = function(ii) {
+          const [ui, Ui] = (0, ei.useState)([]);
+          return (0, ei.useEffect)((() => {
+            Ui(ii.map((() => !1)));
+            const ui = ii.map(((ii, ui) => {
+              let {
+                showAfterMs: ei
+              } = ii;
+              return window.setTimeout((() => {
+                Ui((ii => ii.map(((ii, Ui) => ii || Ui === ui))))
+              }), ei)
+            }));
+            return () => {
+              for (const ii of ui) window.clearTimeout(ii)
+            }
+          }), [ii]), ui
+        }(ui),
+        Pi = (0, ei.useMemo)((() => ({
+          figures: vi,
+          shown: Si
+        })), [vi, Si]);
+      return (0, Gi.d)(Ri, mi.e, Pi), (0, Ii.jsx)("div", {
+        className: Wi()("MobPreview", Ui),
+        ref: Ri
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

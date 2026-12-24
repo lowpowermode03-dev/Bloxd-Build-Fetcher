@@ -1,2463 +1,810 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  10047: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => KV,
-      d: () => yV
+  42352: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Qi,
+      g: () => Yi,
+      i: () => Di,
+      l: () => si,
+      p: () => Pi,
+      t: () => di,
+      w: () => zi
     });
-    var kV = FV(5029),
-      iV = FV(4052),
-      lV = FV(5232),
-      fV = FV(1444);
+    var ei = Ui(39285),
+      Ri = Ui(4573),
+      Wi = Ui(4575),
+      mi = Ui(13175),
+      li = Ui(1928),
+      Gi = Ui(6951),
+      Ii = Ui(80),
+      vi = Ui(96),
+      Si = Ui(1366);
 
-    function KV(VV) {
-      let {
-        item: GV
-      } = VV;
-      if ("giftVoucher" === GV.kind) {
-        const VV = (0, kV.d)(GV.pack);
-        return null === VV ? null : (0, fV.jsx)("img", {
-          className: "MetaInventoryItemArtPicture",
-          src: VV,
-          alt: "",
-          draggable: !1
-        })
-      }
-      const FV = function(VV) {
-        switch (VV.kind) {
-          case "xpBoost":
-            return {
-              kind: "xpBoost", multiplier: VV.multiplier
-            };
-          case "gameGold":
-            return {
-              kind: "gameCurrency", currency: VV.currency, amount: VV.amount
-            };
-          default:
-            return null
-        }
-      }(GV);
-      return null === FV ? null : (0, fV.jsx)(lV.e, {
-        reward: FV
+    function Pi() {
+      var ii;
+      return (0, li.i)(Ri.e, (0, Ri.u)()), (0, Si.jsx)(Si.Fragment, {
+        children: null === (ii = (0, Ri.u)()) || void 0 === ii ? void 0 : ii.content
       })
     }
 
-    function yV(VV, GV) {
-      switch (VV.kind) {
-        case "giftVoucher":
-          return {
-            title: (0, iV.d)(VV.pack), detail: GV("metaInventory:voucherDetail")
-          };
-        case "xpBoost":
-          return {
-            title: GV("metaInventory:xpBoostTitle", {
-              multiplier: VV.multiplier
-            }), detail: GV("metaInventory:xpBoostDetail", {
-              minutes: VV.minutes
-            })
-          };
-        case "gameGold":
-          return {
-            title: GV(`metaInventory:goldTitle_${VV.currency}`, {
-              amount: VV.amount
-            }), detail: GV(`metaInventory:goldArrives_${VV.currency}`)
-          }
-      }
+    function Di(ii) {
+      var ui;
+      let {
+        show: Ui
+      } = ii;
+      (0, li.i)(Ri.e, (0, Ri.u)());
+      const Gi = null === (ui = (0, Ri.u)()) || void 0 === ui ? void 0 : ui.menu;
+      return (0, Ii.useEffect)((() => {
+        var ii;
+        Ui || (null === Gi || void 0 === Gi || null === (ii = Gi.onClose) || void 0 === ii || ii.call(Gi), (0, Wi.p)())
+      }), [Ui, Gi]), (0, Ii.useEffect)((() => Ui ? (0, mi.g)(Wi.v, Wi.e) : void 0), [Ui]), (0, Si.jsx)(ei.d, {
+        showing: Ui,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === Gi || void 0 === Gi ? void 0 : Gi.content
+      })
     }
-  },
-  10054: (VV, GV, FV) => {
-    function kV(VV) {
-      switch (VV.kind) {
-        case "giftVoucher":
-          return `voucher:${VV.pack}`;
-        case "xpBoost":
-          return `boost:${VV.multiplier}:${VV.minutes}`;
-        case "gameGold":
-          return `gold:${VV.currency}:${VV.amount}`
-      }
+    const Zi = new Map;
+
+    function Xi(ii) {
+      let ui = Zi.get(ii);
+      return ui || (ui = new Gi.c, Zi.set(ii, ui)), ui
     }
 
-    function iV(VV) {
-      const GV = new Map;
-      for (const iV of VV) {
-        var FV;
-        const VV = kV(iV);
-        GV.set(VV, [...null !== (FV = GV.get(VV)) && void 0 !== FV ? FV : [], iV])
-      }
-      return [...GV.entries()].map((VV => {
-        let [GV, FV] = VV;
-        return {
-          key: GV,
-          items: [...FV].sort(((VV, GV) => {
-            var FV, kV;
-            return (null !== (FV = VV.expiresAt) && void 0 !== FV ? FV : 1 / 0) - (null !== (kV = GV.expiresAt) && void 0 !== kV ? kV : 1 / 0) || VV.createdAt - GV.createdAt
-          }))
+    function Qi(ii) {
+      let {
+        placement: ui = "bottom"
+      } = ii;
+      const Ui = (0, Ii.useRef)(null);
+      return (0, Ii.useLayoutEffect)((() => Xi(ui).claim(Ui.current)), [ui]), (0, Si.jsx)("div", {
+        ref: Ui,
+        id: `clientGameHud-${ui}`,
+        style: {
+          display: "contents"
         }
-      }))
+      })
     }
-    FV.d(GV, {
-      d: () => iV
+
+    function zi(ii) {
+      return (0, Gi.g)(Xi(ii))
+    }
+
+    function Yi(ii) {
+      let {
+        children: ui,
+        placement: Ui = "bottom"
+      } = ii;
+      const ei = zi(Ui);
+      return ei ? (0, vi.createPortal)(ui, ei) : null
+    }
+    const di = new Gi.c;
+
+    function si() {
+      const ii = (0, Gi.g)(di);
+      return (0, Si.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === ii ? void 0 : {
+          "--top-hud-floor": `${ii}px`
+        },
+        children: (0, Si.jsx)(Qi, {
+          placement: "topCentre"
+        })
+      })
+    }
+  },
+  39285: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Wi
+    });
+    var ei = Ui(7296),
+      Ri = Ui(7288);
+
+    function Wi(ii) {
+      let {
+        children: ui,
+        showing: Ui,
+        globallyUniqueKey: Wi,
+        alwaysMountChildren: mi = !1,
+        doGameplayStartStopOnShow: li = !0,
+        keepsMovement: Gi = !1
+      } = ii;
+      return (0, Ri.b)(!0, Ui, Wi, Gi), (0, ei.e)(li, Ui), Ui || mi ? ui : null
+    }
+  },
+  13175: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Wi,
+      g: () => Ri
+    });
+    let ei = null;
+    const Ri = function(ii) {
+        const ui = {
+          cycle: ii,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return ei = ui, () => {
+          ei === ui && (ei = null)
+        }
+      },
+      Wi = () => {
+        var ii;
+        return null !== (ii = ei) && void 0 !== ii && ii.canCycle() ? ei.cycle : null
+      }
+  },
+  65762: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => mi
+    });
+    var ei = Ui(65766),
+      Ri = Ui(1366);
+    const Wi = 1.5;
+
+    function mi(ii) {
+      let {
+        zoom: ui,
+        zoomInLabel: Ui,
+        zoomOutLabel: mi
+      } = ii;
+      return (0, Ri.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, Ri.jsx)("button", {
+          type: "button",
+          "aria-label": Ui,
+          disabled: ui.view.zoom >= ei.b,
+          onClick: () => {
+            ui.zoomBy(Wi)
+          },
+          children: "+"
+        }), (0, Ri.jsx)("button", {
+          type: "button",
+          "aria-label": mi,
+          disabled: ui.view.zoom <= 1,
+          onClick: () => {
+            ui.zoomBy(1 / Wi)
+          },
+          children: "\u2212"
+        })]
+      })
+    }
+  },
+  65732: (ii, ui, Ui) => {
+    function ei(ii, ui, Ui) {
+      var ei;
+      const {
+        width: Ri,
+        height: Wi
+      } = Ui, mi = null !== (ei = ii.text) && void 0 !== ei ? ei : ii, li = (mi.x / 100 - .5) * Ri, Gi = (mi.y / 100 - .5) * Wi, Ii = Ri / 2 - ui.x;
+      if (null !== ii.text && Math.abs(li) <= Ii && Gi >= ui.top - Wi / 2 && Gi <= Wi / 2 - ui.bottom) return {
+        x: mi.x,
+        y: mi.y
+      };
+      const vi = Math.min(0 === li ? 1 / 0 : Ii / Math.abs(li), Gi > 0 ? (Wi / 2 - ui.bottom) / Gi : Gi < 0 ? (ui.top - Wi / 2) / Gi : 1 / 0);
+      return !Number.isFinite(vi) || vi < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + li * vi / Ri * 100,
+        y: 50 + Gi * vi / Wi * 100
+      }
+    }
+    Ui.d(ui, {
+      c: () => ei
     })
   },
-  38935: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => LV
+  65766: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ri,
+      e: () => ei,
+      f: () => Gi,
+      i: () => vi,
+      m: () => Pi,
+      q: () => Si
     });
-    var kV = FV(76),
-      iV = FV(1634),
-      lV = FV(1565),
-      fV = FV(116),
-      KV = FV(38937),
-      yV = FV(1472),
-      IV = FV(1979),
-      dV = FV(2351),
-      XV = FV(1897),
-      MV = FV(1444);
+    const ei = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      Ri = 12,
+      Wi = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      mi = .45;
 
-    function LV(VV) {
-      var GV;
-      let {
-        onRenamed: FV,
-        passEscape: LV = !1,
-        autoFocus: jV = !1
-      } = VV;
-      const {
-        t: RV
-      } = (0, lV.D)(), {
-        userContext: eV
-      } = (0, yV.e)(), [gV, YV] = (0, kV.useState)(null !== (GV = eV.getPlayerName()) && void 0 !== GV ? GV : ""), [wV, oV] = (0, kV.useState)(null), [OV, tV] = (0, kV.useState)(!1), qV = (0, kV.useRef)(null), AV = (0, kV.useRef)(FV);
-      AV.current = FV;
-      const TV = (0, kV.useRef)(!0);
+    function li(ii, ui, Ui) {
+      return Math.min(Ui, Math.max(ui, ii))
+    }
 
-      function cV(VV) {
-        VV !== gV && ((0, iV.s)(VV) ? (VV = (0, iV.u)(VV), oV(RV("homePage:nameCharacters"))) : oV(null), qV.current && (qV.current.value = VV), YV(VV))
+    function Gi(ii, ui, Ui) {
+      const ei = Math.min(1, Ui * ui / ii),
+        Ri = Math.min(1, ii / (Ui * ui));
+      return {
+        x0: (1 - ei) / 2,
+        y0: (1 - Ri) / 2,
+        x1: (1 + ei) / 2,
+        y1: (1 + Ri) / 2
       }
-      return (0, kV.useEffect)((() => (TV.current = !0, () => {
-        TV.current = !1
-      })), []), (0, kV.useEffect)((() => {
-        var VV;
-        YV(null !== (VV = eV.getPlayerName()) && void 0 !== VV ? VV : "")
-      }), [eV]), (0, kV.useEffect)((() => {
-        const VV = qV.current;
-        jV && VV && (VV.focus(), VV.setSelectionRange(VV.value.length, VV.value.length))
-      }), []), (0, MV.jsxs)(MV.Fragment, {
-        children: [(0, MV.jsxs)("div", {
-          className: "EnterAccNameDivWrapper",
-          "data-pad-initial-area": !0,
-          children: [(0, MV.jsxs)("div", {
-            className: "EnterAccNameInputRow",
-            children: [fV.featureFlags.canChangeName && (0, MV.jsx)(dV.c, {
-              className: "EnterName",
-              placeholderText: RV("homePage:enterName"),
-              maxLength: iV.k,
-              defaultValue: gV,
-              onValueChange: VV => {
-                cV(VV)
-              },
-              forcedText: OV || !fV.featureFlags.canChangeName ? gV : null,
-              blurOnEnter: !0,
-              passEscape: LV,
-              domRef: qV
-            }), (0, MV.jsx)(IV.d, {
-              className: "ChooseRandomNameButton",
-              onClick: () => {
-                cV((0, iV.g)())
-              },
-              children: (0, MV.jsx)(XV.e, {
-                name: "dice",
-                className: "ChooseRandomNameIcon"
-              })
-            }), !fV.featureFlags.canChangeName && (0, MV.jsx)("div", {
-              className: "EnterName NoInput",
-              children: (0, iV.d)(gV, !fV.featureFlags.canSeeRealPlayerNames)
-            })]
-          }), (0, MV.jsx)(IV.d, {
-            className: "ChooseNameButton",
-            disabled: OV || gV === eV.getPlayerName(),
-            onClick: () => {
-              gV.length < iV.o ? oV(RV("homePage:changeNameMinLengthError", {
-                length: iV.o
-              })) : gV.length > iV.k ? oV(RV("homePage:changeNameMaxLengthError", {
-                length: iV.k
-              })) : (tV(!0), oV(null), (0, KV.g)(eV, gV).then((VV => {
-                var GV;
-                "changed" === VV.outcome && (null === (GV = AV.current) || void 0 === GV || GV.call(AV, VV.name));
-                TV.current && (tV(!1), "taken" === VV.outcome ? oV(RV("homePage:nameTaken")) : "refused" === VV.outcome ? oV(VV.message) : "failed" === VV.outcome && oV(RV((0, KV.e)(VV.failure))))
-              })))
-            },
-            children: RV("general:choose")
-          })]
-        }), wV && (0, MV.jsx)("div", {
-          className: "ChooseAccNameError",
-          children: wV
-        })]
+    }
+
+    function Ii(ii, ui, Ui, ei) {
+      const Ri = ui * (ei - Ui);
+      if (Ri <= 1) return .5 - ui * (Ui + ei) / 2;
+      const Wi = mi * Math.min(1, Ri - 1);
+      return li(ii, 1 - ui * ei - Wi, Wi - ui * Ui)
+    }
+
+    function vi(ii, ui) {
+      const Ui = li(ii.zoom, 1, Ri);
+      return {
+        zoom: Ui,
+        x: Ii(ii.x, Ui, ui.x0, ui.x1),
+        y: Ii(ii.y, Ui, ui.y0, ui.y1)
+      }
+    }
+
+    function Si(ii, ui, Ui, ei) {
+      let mi = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Wi;
+      const Gi = li(ii.zoom * ui, 1, Ri),
+        Ii = Gi / ii.zoom;
+      return vi({
+        zoom: Gi,
+        x: Ui - (Ui - ii.x) * Ii,
+        y: ei - (ei - ii.y) * Ii
+      }, mi)
+    }
+
+    function Pi(ii, ui, Ui) {
+      let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Wi;
+      return vi({
+        zoom: ii.zoom,
+        x: ii.x + ui,
+        y: ii.y + Ui
+      }, ei)
+    }
+  },
+  65777: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => mi
+    });
+    var ei = Ui(80),
+      Ri = Ui(65781),
+      Wi = Ui(1366);
+
+    function mi(ii) {
+      let {
+        icon: ui
+      } = ii;
+      const Ui = (0, ei.useCallback)((ii => {
+        null === ii || void 0 === ii || ii.replaceChildren((0, Ri.b)(ui))
+      }), [ui]);
+      return (0, Wi.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: Ui
       })
     }
   },
-  38948: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => XV,
-      d: () => dV
+  65781: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ti,
+      c: () => ti
     });
-    var kV = FV(1565),
-      iV = FV(116),
-      lV = FV(7270),
-      fV = FV(1472),
-      KV = FV(1979),
-      yV = FV(1897),
-      IV = FV(1444);
+    const ei = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      Ri = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      Wi = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var mi = Ui(65790);
+    const li = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var Gi = Ui(65793);
+    var Ii = Ui(65693);
+    var vi = Ui(65797);
+    const Si = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    Ui(80);
+    const Pi = Ui.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const Di = Ui.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      Zi = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var Xi = Ui(22961),
+      Qi = Ui(25031),
+      zi = Ui(27509),
+      Yi = Ui(29199),
+      di = Ui(30830);
+    const si = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: Xi,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: Qi,
+      cow: li,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: Ui(30851),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: ei,
+      fishing_1: ei,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: Ri,
+      guardian_iron: Wi,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: zi,
+      mines: Yi,
+      mining_1: Yi,
+      npc: mi,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: li,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: Ri,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: Wi,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: Gi,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: Ii,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: vi,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: Pi,
+      quest_talk: Di,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: Zi,
+      watermelon: di
+    };
 
-    function dV(VV) {
-      return iV.featureFlags.useLogin && (null !== VV.loggedInInfo || VV.isLoggedIn())
+    function Oi(ii, ui) {
+      const Ui = document.createElement("img");
+      return Ui.className = ui, Ui.src = ii, Ui.alt = "", Ui.draggable = !1, Ui
     }
 
-    function XV(VV) {
-      let {
-        className: GV
-      } = VV;
-      const {
-        t: FV
-      } = (0, kV.D)(), {
-        userContext: iV
-      } = (0, fV.e)();
-      return dV(iV) ? (0, IV.jsxs)(KV.N, {
-        onClick: () => {
-          (0, lV.i)(iV.whamm)
-        },
-        analyticsClick: {
-          id: "auth.sign_out",
-          value: iV.type
-        },
-        className: GV,
-        children: [(0, IV.jsx)(yV.e, {
-          name: "right-from-bracket"
-        }), FV("auth:signOut")]
-      }) : null
+    function ti(ii) {
+      return Object.hasOwn(si, ii) || ii.startsWith("npc_")
+    }
+
+    function Ti(ii) {
+      var ui;
+      const Ui = null !== (ui = si[ii]) && void 0 !== ui ? ui : ii.startsWith("npc_") ? mi : Zi;
+      if ("portal" !== ii) return Oi(Ui, "SkyblockMapIcon");
+      const ei = document.createElement("span");
+      ei.className = "SkyblockMapIcon Portal";
+      const Ri = document.createElement("span");
+      return Ri.className = "SkyblockMapIconTint", Ri.style.maskImage = Ri.style.webkitMaskImage = `url("${Si}")`, ei.append(Oi(Ui, "SkyblockMapIconLayer"), Ri, Oi(Si, "SkyblockMapIconLayer SkyblockMapIconShade")), ei
     }
   },
-  38926: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      default: () => dF
+  65813: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Wi
     });
-    var kV = FV(76),
-      iV = FV(2054),
-      lV = FV(797),
-      fV = FV(2168),
-      KV = FV(4603),
-      yV = FV(4541),
-      IV = FV(1463),
-      dV = FV(2159),
-      XV = FV(4618),
-      MV = FV(10038),
-      LV = FV(1472),
-      jV = FV(2605),
-      RV = FV(786),
-      eV = FV(1988),
-      gV = FV(4544),
-      YV = FV(4987),
-      wV = FV(7615),
-      oV = FV(4056),
-      OV = FV(1414),
-      tV = FV.n(OV),
-      qV = FV(1565),
-      AV = FV(1897),
-      TV = FV(1979),
-      cV = FV(1444);
+    var ei = Ui(6028),
+      Ri = Ui(1470);
 
-    function pV(VV) {
-      let {
-        status: GV,
-        shownName: FV,
-        onRetry: kV
-      } = VV;
+    function Wi(ii, ui, Ui) {
       const {
-        t: iV
-      } = (0, qV.D)();
-      return (0, cV.jsxs)("div", {
-        className: "PlayerProfileCentredMessage PlayerProfileError",
-        children: [(0, cV.jsx)(AV.e, {
-          name: "face-dizzy"
-        }), (0, cV.jsx)("div", {
-          className: "PlayerProfileErrorText",
-          children: "notFound" === GV ? iV("socialBar:playerNotFound", {
-            playerName: FV
-          }) : iV("playerProfile:loadFailed")
-        }), "failed" === GV && (0, cV.jsx)(TV.d, {
-          onClick: kV,
-          children: iV("general:tryAgain")
-        })]
+        t: Wi
+      } = (0, Ri.H)();
+      (0, ei.e)(15e3, Ui);
+      const mi = Math.ceil((ui - Date.now()) / 6e4);
+      return mi <= 0 ? Wi(ii.rotatesSoon) : mi < 60 ? Wi(ii.rotatesMinutes, {
+        minutes: String(mi)
+      }) : Wi(ii.rotatesHours, {
+        hours: String(Math.floor(mi / 60)),
+        minutes: String(mi % 60)
       })
     }
-    var aV = FV(10242),
-      BV = FV(7036),
-      mV = FV(2019),
-      DV = FV(10158);
+  },
+  65752: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ri
+    });
+    var ei = Ui(13801);
 
-    function CV(VV, GV, FV) {
-      return mV.e.setProfileVisibility(VV, GV, FV)
+    function Ri(ii, ui) {
+      ii.playSound(ui, (0, ei.d)("rpgHandleSmallLeather"), 1, 1), ii.playSound(ui, "chestOpen", .6, 1)
     }
-    var UV = FV(10151),
-      JV = FV(2694),
-      EV = FV(6613),
-      uV = FV(116),
-      rV = FV(7053),
-      ZV = FV(38935);
+  },
+  65769: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => li
+    });
+    var ei = Ui(80),
+      Ri = Ui(65766);
+    const Wi = 4,
+      mi = .0015;
 
-    function WV(VV) {
-      let {
-        player: GV,
-        isEditing: FV,
-        onEdit: kV,
-        onClose: iV,
-        onRenamed: lV
-      } = VV;
-      const {
-        t: fV
-      } = (0, qV.D)();
-      if (FV) return (0, cV.jsxs)("div", {
-        className: "PlayerProfileNameEditor",
-        children: [(0, cV.jsx)(ZV.d, {
-          onRenamed: lV,
-          passEscape: !0,
-          autoFocus: !0
-        }), (0, cV.jsx)(TV.W, {
-          className: "PlayerProfileNameEditorCancel",
-          onClick: iV,
-          children: fV("general:cancel")
-        })]
-      });
-      const KV = (0, cV.jsx)(jV.c, {
-        text: (0, RV.r)(GV.ranks, GV.name, GV.nameColour)
-      });
-      return kV ? (0, cV.jsxs)("button", {
-        type: "button",
-        className: "PlayerProfileName PlayerProfileOwnName FullyFancyText",
-        title: fV("playerProfile:changeName"),
-        onClick: kV,
-        children: [KV, (0, cV.jsx)(AV.e, {
-          name: "pen",
-          className: "PlayerProfileOwnNamePen"
-        })]
-      }) : (0, cV.jsx)("div", {
-        className: "PlayerProfileName FullyFancyText",
-        children: KV
-      })
-    }
-    var vV = FV(1422),
-      SV = FV(4170),
-      PV = FV(38945),
-      HV = FV(2235);
-
-    function nV(VV) {
-      let {
-        previewRef: GV,
-        onClosed: FV
-      } = VV;
-      const {
-        t: iV
-      } = (0, qV.D)(), {
-        userContext: lV
-      } = (0, LV.e)(), fV = (0, vV.h)(), KV = (0, kV.useRef)(null);
-      return (0, kV.useEffect)((() => {
-        var VV;
-        const kV = KV.current;
-        !fV && kV && (KV.current = null, null !== (VV = GV.current) && void 0 !== VV && VV.isReady() && GV.current.setAllCosmetics(lV.getPlayerCosmetics()), kV.whenSaved().then((VV => {
-          "saved" === VV ? FV() : "failed" === VV && HV.i.showMessage({
-            translationKey: "homePage:saveOutfitFailed"
-          })
-        })))
-      }), [fV]), (0, cV.jsxs)(TV.d, {
-        className: "PlayerProfileCustomise",
-        onClick: () => {
-          KV.current = (0, PV.i)(), (0, SV.d)("profile")
-        },
-        children: [(0, cV.jsx)(AV.e, {
-          name: "shirt"
-        }), iV("general:customize")]
-      })
-    }
-    var xV = FV(2866),
-      sV = FV(2984),
-      NV = FV(38948),
-      zV = FV(1649);
-
-    function bV(VV) {
-      let {
-        mode: GV
-      } = VV;
-      const {
-        t: FV
-      } = (0, qV.D)(), [iV, lV] = (0, kV.useState)(!1);
-      return "prominent" === GV ? (0, cV.jsxs)(zV.e, {
-        level: 3,
-        size: "medium",
-        surface: "panel",
-        className: "PlayerProfileLogin PlayerProfileLoginProminent",
-        children: [(0, cV.jsxs)("div", {
-          className: "PlayerProfileLoginHeadline",
-          children: [(0, cV.jsx)(AV.e, {
-            name: "triangle-exclamation",
-            className: "PlayerProfileLoginHeadlineIcon"
-          }), FV("socialBar:logInToSaveProgress")]
-        }), (0, cV.jsx)("div", {
-          className: "PlayerProfileLoginBody SmallTextLight",
-          children: FV("savePrompt:popupBodyNoMinutes")
-        }), (0, cV.jsx)(sV.e, {
-          showProgressUpdateMessage: !0
-        }), (0, cV.jsx)(NV.b, {
-          className: "PlayerProfileLoginSignOut"
-        })]
-      }) : (0, cV.jsxs)("div", {
-        className: "PlayerProfileLogin PlayerProfileLoginQuiet",
-        children: [(0, cV.jsxs)(zV.e, {
-          as: "button",
-          level: 3,
-          surface: "control",
-          type: "button",
-          className: "PlayerProfileLoginRow",
-          "aria-expanded": iV,
-          onClick: () => {
-            lV(!iV)
+    function li(ii, ui, Ui, li) {
+      const [Gi, Ii] = (0, ei.useState)(Ri.e);
+      (0, ei.useEffect)((() => {
+        Ii(Ri.e)
+      }), [Ui]), (0, ei.useEffect)((() => {
+        const Ui = ii.current;
+        if (!ui || !Ui) return;
+        const ei = () => (0, Ri.f)(Ui.clientWidth, Ui.clientHeight, li),
+          Gi = ii => {
+            const ui = Ui.getBoundingClientRect();
+            return {
+              x: (ii.clientX - ui.left) / ui.width,
+              y: (ii.clientY - ui.top) / ui.height
+            }
           },
-          children: [(0, cV.jsx)("span", {
-            className: "PlayerProfileLoginRowIcon",
-            children: (0, cV.jsx)(AV.e, {
-              name: "user"
-            })
-          }), (0, cV.jsxs)("span", {
-            className: "PlayerProfileLoginRowText",
-            children: [(0, cV.jsx)("span", {
-              className: "PlayerProfileLoginRowTitle SmallTextBold",
-              children: FV("homePage:account")
-            }), (0, cV.jsx)("span", {
-              className: "PlayerProfileLoginRowSubtitle SmallTextLight",
-              children: FV("quietSignOutOnly" === GV ? "auth:signOut" : uV.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
-            })]
-          }), (0, cV.jsx)(AV.e, {
-            name: "angle-down",
-            className: "PlayerProfileLoginRowArrow"
-          })]
-        }), iV && (0, cV.jsxs)("div", {
-          className: "PlayerProfileLoginOptions",
-          children: ["quietSignOutOnly" !== GV && (0, cV.jsx)(sV.e, {
-            showProgressUpdateMessage: !0
-          }), (0, cV.jsx)(NV.b, {
-            className: "PlayerProfileLoginSignOut"
-          })]
-        })]
-      })
-    }
-    var hV = FV(448),
-      QV = FV(169);
-    const VG = (0, FV(4503).d)() ? {
-      Loader: (0, kV.lazy)((() => Promise.all([FV.e(313), FV.e(307), FV.e(311), FV.e(315), FV.e(348), FV.e(209)]).then((() => FV(44485))))),
-      prefetch: (VV, GV) => {
-        FV.e(314).then((() => FV(41979))).then((FV => {
-          FV.prefetchPlayerAchievements(VV, GV)
-        })).catch((VV => {
-          console.warn("Failed to prefetch a profile's achievements", VV)
-        }))
-      }
-    } : null;
-    var GG = FV(6950);
-    FV(10029);
-    var FG = FV(2043),
-      kG = FV(6681),
-      iG = FV(10047),
-      lG = FV(10054),
-      fG = FV(7628),
-      KG = FV(5385);
-    const yG = 6;
-
-    function IG() {
-      const {
-        t: VV
-      } = (0, qV.D)(), {
-        userContext: GV
-      } = (0, LV.e)(), FV = (0, KG.E)(GV);
-      if (null === FV || 0 === FV.items.length) return null;
-      const kV = (0, lG.d)(FV.items),
-        iV = function(VV) {
-          return VV.items.filter((VV => VV.isNew)).length
-        }(FV) > 0;
-      return (0, cV.jsxs)("section", {
-        className: "MetaInventoryProfileRow",
-        children: [(0, cV.jsxs)("h2", {
-          className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, cV.jsx)(kG.c, {}), VV("metaInventory:title")]
-        }), (0, cV.jsxs)(FG.LinkPreserveSearch, {
-          className: "MetaInventoryProfileRowLink",
-          to: fG.c,
-          "data-meta-inventory-row": !0,
-          showPress: !0,
-          children: [(0, cV.jsx)("span", {
-            className: "MetaInventoryProfileRowItems",
-            children: kV.slice(0, yG).map((VV => (0, cV.jsxs)("span", {
-              className: "MetaInventoryItemArt",
-              children: [(0, cV.jsx)(iG.c, {
-                item: VV.items[0]
-              }), VV.items.length > 1 && (0, cV.jsxs)("span", {
-                className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", VV.items.length]
-              })]
-            }, VV.key)))
-          }), (0, cV.jsxs)("span", {
-            className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [iV && (0, cV.jsx)("span", {
-              className: "MetaInventoryProfileRowNew",
-              children: VV("metaInventory:new")
-            }), VV("metaInventory:seeAll"), (0, cV.jsx)(AV.e, {
-              name: "arrow-right"
-            })]
-          })]
-        })]
-      })
-    }
-
-    function dG(VV) {
-      let {
-        icon: GV,
-        label: FV,
-        value: kV,
-        tone: iV
-      } = VV;
-      return (0, cV.jsxs)(zV.e, {
-        level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${iV}`,
-        children: [(0, cV.jsx)(AV.e, {
-          name: GV,
-          className: "PlayerProfileStatIcon"
-        }), (0, cV.jsxs)("div", {
-          className: "PlayerProfileStatText",
-          children: [(0, cV.jsx)("div", {
-            className: "PlayerProfileStatLabel SmallTextLight",
-            children: FV
-          }), (0, cV.jsx)("div", {
-            className: "PlayerProfileStatValue",
-            children: kV
-          })]
-        })]
-      })
-    }
-    var XG = FV(5171);
-
-    function MG(VV) {
-      var GV;
-      let {
-        profile: FV
-      } = VV;
-      const {
-        t: kV,
-        selectedLanguage: iV
-      } = (0, qV.D)();
-      let lV = kV("homePage:profileUnknown");
-      if (FV.lastOnline) {
-        const VV = (0, qV.p)(iV.code, "homePage:profileTimeAgo");
-        lV = kV("homePage:profileTimeAgo", {
-          time: (0, QV.R)(VV, FV.lastOnline, Date.now())
-        })
-      }
-      let fV = kV("homePage:profileUnknown");
-      FV.accountCreatedAt && (fV = new Date(FV.accountCreatedAt).toLocaleDateString(void 0, {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      }));
-      const KV = null !== (GV = FV.matchesPlayed) && void 0 !== GV ? GV : 0;
-      return (0, cV.jsxs)("div", {
-        className: "PlayerProfileStats",
-        children: [!0 !== FV.timePlayedHidden && (0, cV.jsx)(dG, {
-          tone: "indigo",
-          icon: "hourglass",
-          label: kV("homePage:profileTimePlayed"),
-          value: (0, XG.c)(FV.totalPlayMinutes)
-        }), (0, cV.jsx)(dG, {
-          tone: "teal",
-          icon: "wifi",
-          label: kV("homePage:profileLastOnline"),
-          value: lV
-        }), (0, cV.jsx)(dG, {
-          tone: "pink",
-          icon: "calendar",
-          label: kV("homePage:profileJoined"),
-          value: fV
-        }), KV > 0 && (0, cV.jsx)(dG, {
-          tone: "orange",
-          icon: "swords",
-          label: kV("homePage:profileMatchesPlayed"),
-          value: KV.toLocaleString()
-        })]
-      })
-    }
-    var LG = FV(6512);
-
-    function jG(VV) {
-      let {
-        releasedGames: GV
-      } = VV;
-      const {
-        t: FV
-      } = (0, qV.D)();
-      return (0, cV.jsxs)("div", {
-        className: "PlayerProfileGames",
-        children: [(0, cV.jsx)("div", {
-          className: "PlayerProfileSectionTitle SmallTextBold",
-          children: FV("homePage:profileReleasedGames")
-        }), 0 === GV.length && (0, cV.jsx)("div", {
-          className: "PlayerProfileNoGames",
-          children: FV("homePage:profileNoReleasedGames")
-        }), GV.length > 0 && (0, cV.jsx)("div", {
-          className: "PlayerProfileGamesGrid",
-          children: GV.map((VV => (0, cV.jsx)(LG.f, {
-            source: {
-              type: "preview",
-              preview: VV
-            },
-            gameWidth: "100%",
-            useLongRatio: !0,
-            hideFavourites: !0,
-            entrySource: "other"
-          }, VV.schematicId)))
-        })]
-      })
-    }
-    var RG = FV(38950),
-      eG = FV(6959);
-    var gG = FV(5288),
-      YG = FV(1878),
-      wG = FV(7045),
-      oG = FV(7047);
-
-    function OG(VV, GV, FV) {
-      const kV = [];
-      for (let iV = FV - (0, eG.t)(FV); iV + eG.e > GV; iV -= eG.e) {
-        const lV = [];
-        for (let kV = iV; kV < iV + eG.e; kV++) lV.push(kV < GV || kV > FV ? null : {
-          day: kV,
-          played: VV.has(kV)
-        });
-        kV.push({
-          start: iV,
-          days: lV
-        })
-      }
-      return kV
-    }
-    const tG = {
-      anyone: "homePage:profileVisibilityAnyone",
-      friends: "homePage:profileVisibilityFriends",
-      self: "homePage:profileVisibilitySelf"
-    };
-
-    function qG(VV) {
-      return VV instanceof HTMLElement && void 0 !== VV.dataset.day ? {
-        element: VV,
-        day: Number(VV.dataset.day)
-      } : null
-    }
-    const AG = (0, kV.memo)((function(VV) {
-        var GV, FV, iV, lV;
-        let {
-          playDays: fV,
-          hidden: KV,
-          extraPlayedDay: yV,
-          visibility: IV,
-          onVisibilityChange: dV,
-          userContext: XV,
-          ownStreak: MV,
-          streakSaveWaitMs: LV,
-          lastInGameDays: jV,
-          onStreakSaved: RV
-        } = VV;
-        const {
-          t: eV,
-          selectedLanguage: gV
-        } = (0, qV.D)(), [YV, wV] = (0, kV.useState)("last12Months"), [oV, OV] = (0, kV.useState)(null), [AV, TV] = (0, kV.useState)(null), {
-          played: pV,
-          lastDay: aV
-        } = (0, kV.useMemo)((() => {
-          const VV = new Set((0, eG.s)(fV));
-          return null !== yV && VV.add(yV), {
-            played: VV,
-            lastDay: Math.max((0, eG.o)(), ...VV)
-          }
-        }), [fV, yV]), mV = (0, kV.useMemo)((() => new Set(null === MV || void 0 === MV ? void 0 : MV.savedPlayDays)), [null === MV || void 0 === MV ? void 0 : MV.savedPlayDays]), DV = (0, kV.useMemo)((() => new Set(null === MV || void 0 === MV ? void 0 : MV.frozenPlayDays)), [null === MV || void 0 === MV ? void 0 : MV.frozenPlayDays]), CV = null !== (GV = null === MV || void 0 === MV ? void 0 : MV.streakSavePrice) && void 0 !== GV ? GV : null, UV = null !== (FV = null === MV || void 0 === MV ? void 0 : MV.streakFreezePrice) && void 0 !== FV ? FV : null, JV = null !== CV, EV = (0, kV.useMemo)((() => {
-          if (!JV) return null;
-          const VV = function(VV, GV) {
-            let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let kV = GV - 1; kV >= GV - FV; kV--)
-              if (!VV.has(kV)) return VV.has(kV - 1) ? kV : null;
-            return null
-          }(new Set((0, eG.s)(fV)), aV);
-          return null !== VV && null !== jV && VV >= jV.first && VV <= jV.last ? null : VV
-        }), [JV, fV, aV, jV]), uV = null !== EV || null !== UV, [rV, ZV] = (0, kV.useState)(0), WV = (0, kV.useMemo)((() => {
-          var VV;
-          const GV = null === jV ? null : null !== (VV = jV.endedAt) && void 0 !== VV ? VV : Date.now(),
-            FV = Math.max(Date.now() + LV, null === GV ? 0 : GV + 3e5);
-          return FV > Date.now() ? FV : null
-        }), [LV, jV, fV, rV]);
-        (0, kV.useEffect)((() => {
-          if (null === WV || !uV) return;
-          const VV = setTimeout((() => {
-            RV().finally((() => {
-              ZV((VV => VV + 1))
-            }))
-          }), WV - Date.now());
-          return () => {
-            clearTimeout(VV)
-          }
-        }), [WV, uV, RV]);
-        const vV = (0, kV.useCallback)(((VV, GV) => {
-            TV(null === VV ? null : {
-              refusal: VV,
-              day: GV
-            })
-          }), []),
-          [SV, PV] = (0, kV.useState)(null),
-          HV = null === AV || null === EV || AV.day !== EV && "dayChanged" !== AV.refusal || "inGame" === AV.refusal && null === WV ? null : AV.refusal,
-          nV = (0, eG.u)(aV),
-          {
-            weeks: xV,
-            daysPlayed: sV,
-            streak: NV
-          } = (0, kV.useMemo)((() => {
-            const {
-              first: VV,
-              last: GV
-            } = (0, eG.k)(YV, aV);
-            let FV = 0;
-            for (const kV of pV) kV >= VV && kV <= GV && !DV.has(kV) && FV++;
-            return {
-              weeks: OG(pV, VV, GV),
-              daysPlayed: FV,
-              streak: (0, eG.j)(pV, aV)
-            }
-          }), [pV, aV, YV, DV]),
-          bV = (0, kV.useMemo)((() => {
-            const VV = [{
-              value: "last12Months",
-              label: eV("homePage:profileDaysPlayedLast12Months")
-            }];
-            for (let GV = nV; GV >= eG.g; GV--) VV.push({
-              value: String(GV),
-              label: String(GV)
-            });
-            return VV
-          }), [nV, eV]),
-          hV = (0, kV.useMemo)((() => new Intl.DateTimeFormat(gV.code, {
-            month: "short",
-            timeZone: "UTC"
-          })), [gV.code]),
-          VG = (0, kV.useMemo)((() => eG.y.map((VV => ({
-            value: VV,
-            label: eV(tG[VV])
-          })))), [eV]),
-          GG = (0, kV.useCallback)((VV => {
-            if ("mouse" !== VV.pointerType) return;
-            const GV = qG(VV.target),
-              FV = VV.target === VV.currentTarget || VV.target instanceof HTMLElement && VV.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === GV && FV || OV(GV)
-          }), []),
-          FG = (0, kV.useCallback)((VV => {
-            "mouse" === VV.pointerType && OV(null)
-          }), []),
-          kG = (0, kV.useCallback)((VV => {
-            OV(qG(VV.target))
-          }), []),
-          iG = (0, kV.useCallback)((() => {
-            OV(null)
-          }), []);
-        return (0, cV.jsxs)(zV.e, {
-          level: 3,
-          className: "PlayerProfilePlayGraph",
-          children: [KV && (0, cV.jsxs)(cV.Fragment, {
-            children: [(0, cV.jsx)("div", {
-              className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: eV("homePage:profileDaysPlayed")
-            }), (0, cV.jsx)("div", {
-              className: "PlayerProfilePlayGraphHidden",
-              children: eV("homePage:profileDaysPlayedHidden")
-            })]
-          }), !KV && (0, cV.jsxs)(cV.Fragment, {
-            children: [(0, cV.jsxs)("div", {
-              className: "PlayerProfilePlayGraphHeader",
-              children: [(0, cV.jsx)("div", {
-                className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === sV ? eV("homePage:profileDaysPlayedCountOne") : eV("homePage:profileDaysPlayedCount", {
-                  count: sV.toLocaleString(gV.code)
-                })
-              }), NV > 0 && (0, cV.jsx)("div", {
-                className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: eV("homePage:profileDaysPlayedStreak", {
-                  count: NV.toLocaleString(gV.code)
-                })
-              }), (null !== CV || null !== UV) && (0, cV.jsxs)("div", {
-                className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== EV && null !== CV && (0, cV.jsx)(oG.d, {
-                  day: EV,
-                  today: aV,
-                  played: pV,
-                  price: CV,
-                  disabled: null !== WV,
-                  userContext: XV,
-                  onSaved: RV,
-                  onError: vV
-                }), null !== UV && (0, cV.jsx)(BV.b, {
-                  held: null !== (iV = null === MV || void 0 === MV ? void 0 : MV.streakFreezes) && void 0 !== iV ? iV : 0,
-                  price: UV,
-                  disabled: null !== WV,
-                  userContext: XV,
-                  onBought: RV,
-                  onError: PV
-                })]
-              }), (0, cV.jsxs)("div", {
-                className: "PlayerProfilePlayGraphControls",
-                children: [(0, cV.jsx)(gG.b, {
-                  options: bV,
-                  value: null !== (lV = bV.find((VV => VV.value === String(YV)))) && void 0 !== lV ? lV : bV[0],
-                  onChange: VV => {
-                    OV(null), wV("last12Months" === VV.value ? "last12Months" : Number(VV.value))
-                  },
-                  compact: !0,
-                  keyboard: !0
-                }), null !== IV && (0, cV.jsx)(gG.b, {
-                  options: VG,
-                  value: IV,
-                  label: eV("homePage:profileVisibility"),
-                  onChange: VV => {
-                    VV.value !== IV && dV(VV.value)
-                  },
-                  compact: !0,
-                  keyboard: !0
-                })]
-              })]
-            }), (0, cV.jsx)("div", {
-              className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: GG,
-              onPointerLeave: FG,
-              onClick: kG,
-              children: xV.map((VV => {
-                let {
-                  start: GV,
-                  days: FV
-                } = VV;
-                const kV = function(VV) {
-                  for (const GV of VV)
-                    if (null !== GV && 1 === new Date(GV.day * QV.f).getUTCDate()) return GV.day;
-                  return null
-                }(FV);
-                return (0, cV.jsxs)("div", {
-                  className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, cV.jsx)("div", {
-                    className: "PlayerProfilePlayGraphMonth",
-                    children: null === kV ? null : hV.format(kV * QV.f)
-                  }), FV.map(((VV, GV) => (0, cV.jsx)("div", {
-                    className: tV()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === VV || void 0 === VV ? void 0 : VV.played,
-                      PlayerProfilePlayGraphSaved: null !== VV && mV.has(VV.day),
-                      PlayerProfilePlayGraphFrozen: null !== VV && DV.has(VV.day),
-                      PlayerProfilePlayGraphOutside: null === VV,
-                      PlayerProfilePlayGraphShown: null !== VV && VV.day === (null === oV || void 0 === oV ? void 0 : oV.day)
-                    }),
-                    "data-day": null === VV ? void 0 : VV.day
-                  }, GV)))]
-                }, GV)
-              }))
-            }), null !== oV && (0, cV.jsx)(YG.j, {
-              reference: oV.element,
-              placement: "top",
-              className: "",
-              onPressOutside: iG,
-              children: DV.has(oV.day) ? eV("streakSave:frozenDay", {
-                day: (0, wG.b)(gV.code, oV.day)
-              }) : mV.has(oV.day) ? eV("streakSave:savedDay", {
-                day: (0, wG.b)(gV.code, oV.day)
-              }) : (0, wG.b)(gV.code, oV.day)
-            }), null !== HV && (0, cV.jsx)(oG.f, {
-              refusal: HV
-            }), null === HV && null !== SV && (0, cV.jsx)(oG.f, {
-              refusal: SV
-            }), null === HV && null === SV && uV && null !== WV && (0, cV.jsx)(oG.h, {})]
-          })]
-        })
-      })),
-      TG = {
-        teamRaceChampion: {
-          nameKey: "homePage:profileTagTeamRaceChampion",
-          descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
-          grantedBy: "event",
-          rarity: "legendary",
-          maxHolders: 10
-        },
-        teamRaceTop10: {
-          nameKey: "homePage:profileTagTeamRaceTop10",
-          descriptionKey: "homePage:profileTagTeamRaceTop10Description",
-          grantedBy: "event",
-          rarity: "epic",
-          maxHolders: 10
-        },
-        topGifter: {
-          nameKey: "homePage:profileTagTopGifter",
-          descriptionKey: "homePage:profileTagTopGifterDescription",
-          grantedBy: "event",
-          rarity: "legendary",
-          maxHolders: 10
-        },
-        featuredCreator: {
-          nameKey: "homePage:profileTagFeaturedCreator",
-          descriptionKey: "homePage:profileTagFeaturedCreatorDescription",
-          grantedBy: "staff",
-          rarity: "rare"
-        },
-        valuableBugReport: {
-          nameKey: "homePage:profileTagValuableBugReport",
-          descriptionKey: "homePage:profileTagValuableBugReportDescription",
-          grantedBy: "staff",
-          rarity: "epic",
-          onePerAccount: !0
-        }
-      },
-      cG = (Object.keys(TG), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
-
-    function pG(VV) {
-      if ("string" !== typeof VV) return null;
-      const GV = VV.indexOf(":"),
-        FV = VV.slice(0, GV),
-        kV = VV.slice(GV + 1);
-      return GV <= 0 || ! function(VV) {
-        return "string" === typeof VV && Object.prototype.hasOwnProperty.call(TG, VV)
-      }(FV) || ! function(VV) {
-        return "string" === typeof VV && cG.test(VV)
-      }(kV) ? null : {
-        family: FV,
-        month: kV
-      }
-    }
-
-    function aG(VV) {
-      return null !== pG(VV)
-    }
-
-    function BG(VV) {
-      return TG[pG(VV).family]
-    }
-
-    function mG(VV) {
-      const [GV, FV] = VV.split("-").map(Number);
-      return Date.UTC(GV, FV - 1, 1)
-    }
-    var DG = FV(1863),
-      CG = FV(5020);
-    const UG = {
-      rare: "PlayerProfileTagRare",
-      epic: "PlayerProfileTagEpic",
-      legendary: "PlayerProfileTagLegendary"
-    };
-
-    function JG() {
-      const {
-        t: VV,
-        selectedLanguage: GV
-      } = (0, qV.D)(), FV = (0, kV.useMemo)((() => new Intl.DateTimeFormat(GV.code, {
-        month: "short",
-        year: "numeric",
-        timeZone: "UTC"
-      })), [GV.code]);
-      return GV => {
-        const {
-          month: kV
-        } = pG(GV);
-        return VV(BG(GV).nameKey, {
-          month: FV.format(mG(kV))
-        })
-      }
-    }
-
-    function EG(VV) {
-      var GV;
-      let {
-        profileTags: FV
-      } = VV;
-      const {
-        t: kV
-      } = (0, qV.D)(), iV = JG(), lV = null !== (GV = null === FV || void 0 === FV ? void 0 : FV.tags.filter(aG)) && void 0 !== GV ? GV : [];
-      return FV && 0 !== lV.length ? (0, cV.jsxs)("div", {
-        className: "PlayerProfileTags",
-        children: [(0, cV.jsx)("div", {
-          className: "PlayerProfileTagsTitle SmallTextBold",
-          children: kV("homePage:profileTagsTitle")
-        }), (0, cV.jsx)("div", {
-          className: "PlayerProfileTagsList",
-          children: lV.map((VV => {
-            const GV = iV(VV);
-            return (0, cV.jsx)("button", {
-              type: "button",
-              className: tV()("PlayerProfileTag", UG[BG(VV).rarity]),
-              onClick: () => {
-                var GV;
-                DG.NotificationProvider.showCustomPopup({
-                  body: (0, cV.jsx)(rG, {
-                    tag: VV,
-                    holders: FV.holders[VV],
-                    detail: null === (GV = FV.details) || void 0 === GV ? void 0 : GV[VV]
-                  }),
-                  middleScreenPopupClassName: "PlayerProfileTagPopup"
-                })
-              },
-              children: GV
-            }, VV)
-          }))
-        })]
-      }) : null
-    }
-    const uG = {
-      sun: {
-        team: "homePage:profileTagDetailTeamSun",
-        won: "homePage:profileTagDetailTeamSunWon",
-        lost: "homePage:profileTagDetailTeamSunLost"
-      },
-      moon: {
-        team: "homePage:profileTagDetailTeamMoon",
-        won: "homePage:profileTagDetailTeamMoonWon",
-        lost: "homePage:profileTagDetailTeamMoonLost"
-      }
-    };
-
-    function rG(VV) {
-      let {
-        tag: GV,
-        holders: FV,
-        detail: kV
-      } = VV;
-      const {
-        t: iV
-      } = (0, qV.D)(), lV = JG(), {
-        rarity: fV,
-        descriptionKey: KV
-      } = BG(GV), yV = function(VV) {
-        const {
-          t: GV
-        } = (0, qV.D)();
-        if (!VV) return null;
-        const FV = [];
-        void 0 !== VV.place && FV.push(GV("homePage:profileTagDetailPlace", {
-          place: VV.place
-        }));
-        const kV = void 0 !== VV.team ? uG[VV.team] : void 0;
-        return kV && (FV.push(GV(kV.team)), void 0 !== VV.teamWon && FV.push(GV(VV.teamWon ? kV.won : kV.lost))), FV.length > 0 ? FV.join(" \xb7 ") : null
-      }(kV);
-      let IV = null;
-      return 1 === FV ? IV = iV("homePage:profileTagOnlyHolder") : void 0 !== FV && (IV = iV("homePage:profileTagHolders", {
-        count: FV
-      })), (0, cV.jsxs)("div", {
-        className: tV()("PlayerProfileTagDetail", UG[fV]),
-        children: [(0, cV.jsx)(CG.c, {
-          tier: fV,
-          className: "PlayerProfileTagDetailRarity"
-        }), (0, cV.jsx)("div", {
-          className: "PlayerProfileTagDetailName",
-          children: lV(GV)
-        }), (0, cV.jsx)("div", {
-          className: "PlayerProfileTagDetailDescription",
-          children: iV(KV)
-        }), null !== yV && (0, cV.jsx)("div", {
-          className: "PlayerProfileTagDetailHolder",
-          children: yV
-        }), null !== IV && (0, cV.jsx)("div", {
-          className: "PlayerProfileTagDetailHolders",
-          children: IV
-        })]
-      })
-    }
-    var ZG = FV(10169),
-      WG = FV(10254);
-
-    function vG(VV) {
-      let {
-        name: GV,
-        isOwnProfile: FV,
-        source: kV,
-        goTo: iV,
-        openFullList: lV,
-        openOverlay: fV = ZG.h
-      } = VV;
-      const {
-        t: KV
-      } = (0, qV.D)();
-      return (0, cV.jsx)(WG.d, {
-        className: "PlayerProfileMatchHistory",
-        title: KV("matchHistory:title"),
-        texts: (0, ZG.d)(KV, GV, FV),
-        source: kV,
-        onOpen: VV => {
-          fV({
-            name: GV,
-            isOwnProfile: FV,
-            source: kV,
-            start: {
-              kind: "match",
-              entry: VV
-            },
-            goTo: iV
-          })
-        },
-        onSeeMore: lV,
-        seeMoreAnalytics: {
-          id: "profile.match_history_see_more"
-        }
-      })
-    }
-    var SG = FV(7641),
-      PG = FV(10278),
-      HG = FV(10290),
-      nG = FV(10237),
-      xG = FV(10145);
-    const sG = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
-      NG = eG.y;
-    var zG = FV(6679),
-      bG = FV(5086),
-      hG = FV(1683);
-    const QG = {
-        playDays: "homePage:profileDaysPlayed",
-        timePlayed: "homePage:profileTimePlayed",
-        matchesPlayed: "homePage:profileMatchesPlayed",
-        matchHistory: "playerProfile:privacyMatchHistory"
-      },
-      VF = {
-        matchHistory: "playerProfile:privacyMatchHistoryNote"
-      },
-      GF = {
-        gameAndTime: "friendsFeed:playsGameAndTime",
-        gameOnly: "friendsFeed:playsGameOnly",
-        hidden: "friendsFeed:hidden"
-      },
-      FF = {
-        shown: "friendsFeed:shown",
-        hidden: "friendsFeed:hidden"
-      };
-
-    function kF(VV) {
-      let {
-        labelKey: GV,
-        noteKey: FV,
-        values: kV,
-        valueLabelKeys: iV,
-        value: lV,
-        onChange: fV,
-        className: KV
-      } = VV;
-      const {
-        t: yV
-      } = (0, qV.D)();
-      return (0, cV.jsxs)("div", {
-        className: void 0 === KV ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${KV}`,
-        children: [(0, cV.jsx)("div", {
-          className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-          children: yV(GV)
-        }), void 0 !== FV && (0, cV.jsx)("div", {
-          className: "PlayerProfilePrivacySectionNote SmallTextLight",
-          children: yV(FV)
-        }), (0, cV.jsx)(bG.c, {
-          options: kV.map((VV => ({
-            value: VV,
-            label: yV(iV[VV])
-          }))),
-          value: lV,
-          onChange: fV,
-          ariaLabel: yV(GV)
-        })]
-      })
-    }
-
-    function iF(VV) {
-      let {
-        privacy: GV,
-        setPrivacy: FV
-      } = VV;
-      const {
-        t: kV
-      } = (0, qV.D)();
-      return (0, cV.jsxs)(cV.Fragment, {
-        children: [(0, cV.jsxs)("div", {
-          className: "PlayerProfilePrivacyHeading",
-          children: [(0, cV.jsx)("div", {
-            className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-            children: kV("friendsFeed:privacyTitle")
-          }), (0, cV.jsx)("div", {
-            className: "PlayerProfilePrivacyHeadingSubtitle SmallTextLight",
-            children: kV("friendsFeed:privacySubtitle")
-          })]
-        }), (0, cV.jsx)(kF, {
-          labelKey: "friendsFeed:privacyPlays",
-          className: "PlayerProfilePrivacySectionLongOptions",
-          values: xG.i,
-          valueLabelKeys: GF,
-          value: GV.ffPlays,
-          onChange: VV => {
-            FV("ffPlays", VV)
-          }
-        }), (0, cV.jsx)(kF, {
-          labelKey: "friendsFeed:privacyStreaks",
-          values: xG.m,
-          valueLabelKeys: FF,
-          value: GV.ffStreaks,
-          onChange: VV => {
-            FV("ffStreaks", VV)
-          }
-        })]
-      })
-    }
-
-    function lF(VV) {
-      var GV;
-      let {
-        privacy: FV,
-        setVisibility: kV,
-        setFeedPrivacy: iV
-      } = VV;
-      const {
-        t: lV
-      } = (0, qV.D)(), fV = (0, zG.f)(FV), KV = null === fV || void 0 === fV ? void 0 : fV.profile, yV = null !== (GV = null === fV || void 0 === fV ? void 0 : fV.feed) && void 0 !== GV ? GV : null;
-      return (0, cV.jsxs)("div", {
-        className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, cV.jsx)(hG.d, {
-          children: lV("homePage:profilePrivacy")
-        }), (0, cV.jsxs)("div", {
-          className: "PlayerProfilePrivacySections",
-          children: [sG.map((VV => {
-            var GV;
-            return (0, cV.jsx)(kF, {
-              labelKey: QG[VV],
-              noteKey: VF[VV],
-              values: NG,
-              valueLabelKeys: tG,
-              value: null !== (GV = null === KV || void 0 === KV ? void 0 : KV[VV]) && void 0 !== GV ? GV : null,
-              onChange: GV => {
-                kV(VV, GV)
+          vi = new Map;
+        let Si = {
+            x: 0,
+            y: 0
+          },
+          Pi = !1,
+          Di = 0;
+        const Zi = ii => {
+            ii.preventDefault();
+            const ui = ii.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * ii.deltaY : ii.deltaY,
+              Ui = Gi(ii);
+            Ii((ii => (0, Ri.q)(ii, Math.exp(-ui * mi), Ui.x, Ui.y, ei())))
+          },
+          Xi = ii => {
+            "mouse" === ii.pointerType && 0 !== ii.button || (vi.set(ii.pointerId, Gi(ii)), 1 === vi.size && (Si = {
+              x: ii.clientX,
+              y: ii.clientY
+            }, Pi = !1), Di = 0)
+          },
+          Qi = ii => {
+            const ui = vi.get(ii.pointerId);
+            if (!ui) return;
+            const mi = Gi(ii);
+            if (vi.set(ii.pointerId, mi), 2 === vi.size) {
+              const [ii, ui] = [...vi.values()], Ui = Math.hypot(ii.x - ui.x, ii.y - ui.y);
+              if (Di > 0) {
+                const Wi = Ui / Di;
+                Ii((Ui => (0, Ri.q)(Ui, Wi, (ii.x + ui.x) / 2, (ii.y + ui.y) / 2, ei())))
               }
-            }, VV)
-          })), yV && (0, cV.jsx)(iF, {
-            privacy: yV,
-            setPrivacy: iV
-          })]
-        })]
-      })
-    }
-
-    function fF(VV) {
-      let {
-        privacy: GV,
-        setVisibility: FV,
-        feedPrivacy: iV,
-        setFeedPrivacy: lV
-      } = VV;
-      const {
-        t: fV
-      } = (0, qV.D)(), KV = (0, kV.useMemo)((() => new zG.b), []);
-      (0, kV.useEffect)((() => {
-        KV.set({
-          profile: GV,
-          feed: iV
-        })
-      }), [KV, GV, iV]);
-      const yV = (0, kV.useRef)(FV);
-      yV.current = FV;
-      const IV = (0, kV.useRef)(lV);
-      IV.current = lV;
-      const dV = (0, kV.useRef)(null);
-      return (0, kV.useEffect)((() => () => {
-        var VV;
-        null === (VV = dV.current) || void 0 === VV || VV.tearDownNotification()
-      }), []), (0, cV.jsxs)(zV.e, {
-        as: "button",
-        level: 3,
-        surface: "control",
-        type: "button",
-        className: "PlayerProfilePrivacyRow",
-        onClick: () => {
-          var VV;
-          null === (VV = dV.current) || void 0 === VV || VV.tearDownNotification(), dV.current = DG.NotificationProvider.showCustomPopup({
-            body: (0, cV.jsx)(lF, {
-              privacy: KV,
-              setVisibility: (VV, GV) => {
-                yV.current(VV, GV)
-              },
-              setFeedPrivacy: (VV, GV) => {
-                IV.current(VV, GV)
-              }
-            })
-          })
-        },
-        children: [(0, cV.jsx)("span", {
-          className: "PlayerProfilePrivacyRowIcon",
-          children: (0, cV.jsx)(AV.e, {
-            name: "lock"
-          })
-        }), (0, cV.jsxs)("span", {
-          className: "PlayerProfilePrivacyRowText",
-          children: [(0, cV.jsx)("span", {
-            className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: fV("homePage:profilePrivacy")
-          }), (0, cV.jsx)("span", {
-            className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: fV("homePage:profilePrivacyRowSubtitle")
-          })]
-        }), (0, cV.jsx)(AV.e, {
-          name: "caret-right",
-          className: "PlayerProfilePrivacyRowArrow"
-        })]
-      })
-    }
-    const KF = (0, kV.lazy)(UV.c);
-
-    function yF(VV) {
-      var GV, FV;
-      let {
-        profile: iV,
-        isOwnProfile: lV,
-        userContext: fV,
-        loginMode: KV,
-        ownPrivacy: {
-          privacy: yV,
-          setVisibility: IV
-        },
-        friendsFeed: dV,
-        ownAchievementsPlayer: XV,
-        refetchProfile: MV,
-        matchHistorySource: LV
-      } = VV;
-      const jV = (0, FG.useNavigatePreserveSearch)(),
-        RV = (0, kV.useCallback)((VV => {
-          IV("playDays", VV)
-        }), [IV]);
-      if (!iV) return (0, cV.jsx)("div", {
-        className: "PlayerProfileRight",
-        children: (0, cV.jsx)("div", {
-          className: "PlayerProfileCentredMessage",
-          children: (0, cV.jsx)(eV.c, {})
-        })
-      });
-      const gV = lV && fV.playerHasRank("youtuber"),
-        YV = null === VG || void 0 === VG ? void 0 : VG.Loader,
-        wV = (0, nG.Q)(iV),
-        oV = (0, SG.m)({
-          urlId: iV.urlId,
-          name: iV.player.name
-        });
-      return (0, cV.jsxs)("div", {
-        className: "PlayerProfileRight",
-        children: ["prominent" === KV && (0, cV.jsx)(bV, {
-          mode: "prominent"
-        }), (0, cV.jsx)(MG, {
-          profile: iV
-        }), (0, cV.jsx)(EG, {
-          profileTags: iV.profileTags
-        }), lV && (0, cV.jsx)(IG, {}), void 0 !== iV.playDays && (0, cV.jsx)(AG, {
-          playDays: iV.playDays,
-          hidden: !0 === iV.playDaysHidden,
-          extraPlayedDay: lV && void 0 !== iV.playDaysVisibility ? (0, GG.i)(iV.player.name) : null,
-          visibility: null !== (GV = null === yV || void 0 === yV ? void 0 : yV.playDays) && void 0 !== GV ? GV : null,
-          onVisibilityChange: RV,
-          userContext: fV,
-          ownStreak: lV ? iV : null,
-          streakSaveWaitMs: lV && null !== (FV = iV.streakSaveWaitMs) && void 0 !== FV ? FV : 0,
-          lastInGameDays: lV ? (0, GG.e)(iV.player.name) : null,
-          onStreakSaved: MV
-        }, iV.player.name), null !== LV && (0, cV.jsx)(vG, {
-          name: iV.player.name,
-          isOwnProfile: lV,
-          source: LV,
-          goTo: jV,
-          openFullList: () => {
-            const VV = (0, SG.d)({
-              urlId: iV.urlId,
-              name: iV.player.name
-            });
-            null === VV ? (0, ZG.h)({
-              name: iV.player.name,
-              isOwnProfile: lV,
-              source: LV,
-              start: {
-                kind: "list"
-              },
-              goTo: jV
-            }) : jV(VV)
-          }
-        }, `matchHistory:${iV.player.name}`), null !== wV && (0, cV.jsx)(HG.d, {
-          clips: wV,
-          saver: lV ? PG.d : null,
-          goTo: jV,
-          openFullList: null === oV ? null : () => {
-            jV(oV)
-          }
-        }, `savedMatches:${iV.player.name}`), YV && (0, cV.jsx)(kV.Suspense, {
-          fallback: null,
-          children: (0, cV.jsx)(YV, {
-            player: lV ? XV : iV.player,
-            isOwnProfile: lV
-          })
-        }), (iV.socialLinks.length > 0 || gV) && (0, cV.jsx)(RG.d, {
-          socialLinks: iV.socialLinks,
-          editable: gV,
-          userContext: fV,
-          onLinksUpdated: MV
-        }), (0, cV.jsx)(jG, {
-          releasedGames: iV.releasedGames
-        }), dV.feed && (0, cV.jsx)(kV.Suspense, {
-          fallback: null,
-          children: (0, cV.jsx)(KF, {
-            feed: dV.feed
-          })
-        }), ("quiet" === KV || "quietSignOutOnly" === KV) && (0, cV.jsx)(bV, {
-          mode: KV
-        }), lV && void 0 !== iV.privacy && null !== yV && (0, cV.jsx)(fF, {
-          privacy: yV,
-          setVisibility: IV,
-          feedPrivacy: dV.privacy,
-          setFeedPrivacy: dV.setPrivacy
-        })]
-      })
-    }
-    var IF = FV(89);
-
-    function dF() {
-      var VV, GV, FV, OV;
-      const qV = (0, IV.y)(),
-        {
-          playerName: AV,
-          playerUrlName: TV
-        } = (0, iV.r)(),
-        mV = (0, iV.o)(),
-        ZV = (0, lV.f)(mV.pathname),
-        vV = ZV && ("urlId" in ZV ? `urlId:${ZV.urlId}` : `name:${ZV.lowerCaseName}`),
-        SV = (0, kV.useRef)(vV);
-      SV.current = vV;
-      const {
-        userContext: PV,
-        isUserContextUpdating: HV
-      } = (0, LV.e)(), sV = (0, kV.useRef)(null), NV = (0, kV.useRef)(null), zV = (0, kV.useRef)(null), bV = (0, kV.useRef)(!1), GG = (0, kV.useRef)(null), [kG, iG] = (0, kV.useState)((() => {
-        const VV = ZV && YV.e.peek(PV, ZV);
-        return VV ? {
-          status: "loaded",
-          profile: VV,
-          playerKey: vV
-        } : {
-          status: "loading"
-        }
-      })), [lG, fG] = (0, kV.useState)(0);
-      (0, kV.useEffect)(gV.e, []), (0, MV.d)();
-      const [KG] = (0, kV.useState)(wV.m), {
-        isOwnPath: yG,
-        ownNamePlayer: IG,
-        ownAchievementsPlayer: dG
-      } = function(VV, GV, FV) {
-        var iV;
-        const lV = GV.getPlayerName(),
-          fV = !FV && null !== VV && "lowerCaseName" in VV && "" !== lV && VV.lowerCaseName === lV.toLowerCase(),
-          KV = (0, kV.useMemo)((() => ({
-            name: lV
-          })), [lV]);
-        (0, kV.useEffect)((() => {
-          fV && (null === VG || void 0 === VG || VG.prefetch(GV, KV))
-        }), [fV, GV]);
-        const yV = null !== (iV = GV.getPlayerCosmetics().nameColour) && void 0 !== iV ? iV : hV.e,
-          IV = (0, kV.useMemo)((() => {
-            const VV = GV.getPlayerRanks();
-            return {
-              name: lV,
-              ranks: VV,
-              nameColour: (0, QV.Xb)(VV, yV)
-            }
-          }), [GV, lV, yV]);
-        return {
-          isOwnPath: fV,
-          ownNamePlayer: IV,
-          ownAchievementsPlayer: KV
-        }
-      }(ZV, PV, HV);
-      (0, kV.useEffect)((() => {
-        var VV, GV;
-        if (HV) return;
-        if (!ZV) return void iG({
-          status: "notFound",
-          playerKey: vV
-        });
-        const FV = "urlId" in ZV && (null === (VV = NV.current) || void 0 === VV ? void 0 : VV.urlId) === ZV.urlId && zV.current === PV;
-        if (FV && bV.current) return;
-        const kV = FV ? null : YV.e.peek(PV, ZV);
-        let iV = !1;
-        const lV = VV => "loaded" === VV.status && (VV.playerKey === vV || "urlId" in ZV && VV.profile.urlId === ZV.urlId);
-        kV ? (zV.current = PV, bV.current = !1, iG({
-          status: "loaded",
-          profile: kV,
-          playerKey: vV
-        }), YV.e.invalidate(ZV)) : iG((VV => lV(VV) ? VV : {
-          status: "loading"
-        }));
-        return (null !== (GV = (0, yV.k)(PV, ZV)) && void 0 !== GV ? GV : (0, KV.d)(PV, ZV)).then((VV => {
-          iV || ("loaded" === VV.status && (zV.current = PV, bV.current = !0), iG((GV => "failed" === VV.status && lV(GV) ? GV : {
-            ...VV,
-            playerKey: vV
-          })))
-        })), () => {
-          iV = !0
-        }
-      }), [HV, vV, PV, lG]);
-      const XG = "loading" === kG.status || kG.playerKey === vV || "loaded" === kG.status && !!ZV && "urlId" in ZV && kG.profile.urlId === ZV.urlId ? kG : {
-          status: "loading"
-        },
-        MG = "loaded" === XG.status ? XG.profile : null,
-        LG = "loading" === XG.status ? null : (0, KV.c)(XG),
-        jG = null !== MG && void 0 !== MG && MG.urlId ? (0, lV.h)({
-          urlId: MG.urlId,
-          name: MG.player.name
-        }) : null;
-      (0, dV.h)(jG);
-      const RG = null !== MG && void 0 !== MG && MG.player.cosmetics.profileEffect ? oV.g[MG.player.cosmetics.profileEffect] : void 0,
-        eG = null !== MG && !HV && PV.getPlayerName().toLowerCase() === MG.player.name.toLowerCase(),
-        gG = (0, JV.e)(null === MG || void 0 === MG ? void 0 : MG.player.name),
-        YG = eG || yG;
-      NV.current = MG;
-      const wG = (0, kV.useCallback)((() => {
-          if (!ZV) return Promise.resolve(!1);
-          YV.e.invalidate(ZV);
-          const VV = YV.e.get(PV, ZV).then((GV => {
-            const FV = GG.current;
-            return FV && FV !== VV ? FV : SV.current === vV && (bV.current = !0, iG({
-              status: "loaded",
-              profile: GV,
-              playerKey: vV
-            }), !0)
-          })).catch((GV => {
-            console.error("Failed to refresh user profile", GV);
-            const FV = GG.current;
-            return !(!FV || FV === VV) && FV
+              return Di = Ui, void(Pi = !0)
+            }!Pi && Math.hypot(ii.clientX - Si.x, ii.clientY - Si.y) < Wi || (Pi || (Pi = !0, Ui.setPointerCapture(ii.pointerId)), Ii((ii => (0, Ri.m)(ii, mi.x - ui.x, mi.y - ui.y, ei()))))
+          },
+          zi = ii => {
+            vi.delete(ii.pointerId), Di = 0
+          },
+          Yi = ii => {
+            Pi && (ii.stopPropagation(), ii.preventDefault(), Pi = !1)
+          },
+          di = new ResizeObserver((() => {
+            Ii((ii => (0, Ri.i)(ii, ei())))
           }));
-          return GG.current = VV, VV
-        }), [vV, PV]),
-        oG = (0, kV.useMemo)((() => function(VV) {
-          return null !== VV && void 0 !== VV && VV.privacy ? VV.privacy : void 0 === (null === VV || void 0 === VV ? void 0 : VV.playDaysVisibility) ? null : {
-            playDays: VV.playDaysVisibility
-          }
-        }(MG)), [MG]),
-        OG = (0, UV.e)(PV, YG ? UV.d : gG && null !== (VV = null === MG || void 0 === MG ? void 0 : MG.urlId) && void 0 !== VV ? VV : null),
-        tG = OG.refetch,
-        qG = (0, kV.useCallback)((VV => ("playDays" !== VV && "timePlayed" !== VV || tG(), wG())), [wG, tG]),
-        AG = function(VV, GV, FV, iV) {
-          const {
-            picks: lV,
-            setPick: fV
-          } = (0, DV.c)(VV, GV, CV, iV, "Failed to set profile visibility");
-          return {
-            privacy: (0, kV.useMemo)((() => null === FV ? null : {
-              ...FV,
-              ...lV
-            }), [FV, lV]),
-            setVisibility: fV
-          }
-        }(PV, null !== (GV = null === MG || void 0 === MG ? void 0 : MG.player.name) && void 0 !== GV ? GV : null, oG, qG),
-        TG = function(VV) {
-          const {
-            userContext: GV,
-            isUserContextUpdating: FV
-          } = (0, LV.e)(), kV = (0, xV.i)({
-            enabled: VV && !FV
-          });
-          return VV && null !== kV ? GV.isLoggedIn() ? kV.length > 0 ? "quiet" : uV.featureFlags.useLogin ? "quietSignOutOnly" : null : kV.length > 0 ? "prominent" : null : null
-        }(YG),
-        {
-          isEditingName: cG,
-          startEditingName: pG,
-          stopEditingName: aG,
-          onOwnNameChanged: BG
-        } = function(VV, GV, FV, iV) {
-          const fV = (0, FG.useNavigatePreserveSearch)(),
-            [KV, yV] = (0, kV.useState)(!1),
-            IV = (0, kV.useRef)(null);
-          return (0, kV.useEffect)((() => {
-            yV(!1)
-          }), [VV]), {
-            isEditingName: KV,
-            startEditingName: (0, kV.useCallback)((VV => {
-              IV.current = VV, yV(!0)
-            }), []),
-            stopEditingName: (0, kV.useCallback)((() => {
-              yV(!1)
-            }), []),
-            onOwnNameChanged: (0, kV.useCallback)((VV => {
-              var kV;
-              const KV = IV.current;
-              IV.current = null;
-              const dV = null !== KV && (null === (kV = GV.current) || void 0 === kV ? void 0 : kV.player.name) === KV.player.name && GV.current.urlId === KV.urlId;
-              (0, IF.unstable_batchedUpdates)((() => {
-                yV(!1), dV && KV.urlId && FV((GV => "loaded" !== GV.status || GV.profile.urlId !== KV.urlId ? GV : {
-                  ...GV,
-                  profile: {
-                    ...GV.profile,
-                    player: {
-                      ...GV.profile.player,
-                      name: VV
-                    }
-                  }
-                }))
-              })), dV && (KV.urlId ? iV() : fV((0, lV.h)({
-                name: VV
-              }), {
-                replace: !0
-              }))
-            }), [iV, GV, FV])
-          }
-        }(vV, NV, iG, wG);
-      ! function(VV, GV, FV, iV, fV) {
-        const KV = (0, FG.useNavigatePreserveSearch)(),
-          yV = (0, kV.useRef)(null);
-        (0, kV.useEffect)((() => {
-          if (fV || !VV) return;
-          if (GV) return void(yV.current = {
-            playerKey: FV,
-            userContext: iV
-          });
-          const kV = yV.current;
-          if (yV.current = null, (null === kV || void 0 === kV ? void 0 : kV.playerKey) !== FV || kV.userContext === iV) return;
-          const IV = iV.getPlayerName();
-          IV ? KV((0, lV.h)({
-            name: IV
-          }), {
-            replace: !0
-          }) : (0, FG.navigateToHomePage)()
-        }), [fV, VV, GV, FV, iV])
-      }(MG, eG, vV, PV, HV), (0, rV.e)((() => {
-        cG ? aG() : (0, wV.k)()
-      }));
-      const mG = (0, kV.useRef)(!1);
-      (0, kV.useEffect)((() => {
-        mG.current = (0, XV.i)(mV.state) || mG.current && (0, dV.e)(mV.state)
-      }), [mV.key]);
-      const DG = !(0, dV.b)(jG, mV.pathname);
-      (0, kV.useEffect)((() => {
-        mG.current && MG && eG && DG && (mG.current = !1, pG(MG))
-      }), [MG, eG, DG, vV, pG]), (0, BV.f)(eG ? MG : null, PV, wG);
-      const CG = (0, aV.n)().version;
-      (0, kV.useEffect)((() => {
-        CG > 0 && eG && wG()
-      }), [CG]);
-      const UG = "loading" === XG.status && yG,
-        JG = PV.getPlayerCosmetics(),
-        EG = (0, kV.useRef)(null);
-      EG.current = UG ? JG : null;
-      const uG = MG ? MG.player.cosmetics : JG,
-        rG = function(VV, GV, FV, iV) {
-          const lV = (0, kV.useCallback)((() => {
-            var VV, kV, lV;
-            const fV = null !== (VV = null === (kV = GV.current) || void 0 === kV ? void 0 : kV.player.cosmetics) && void 0 !== VV ? VV : null === iV || void 0 === iV ? void 0 : iV.current;
-            return !(!fV || null === (lV = FV.current) || void 0 === lV || !lV.isReady()) && (FV.current.setAllCosmetics(fV), !0)
-          }), [GV, FV, iV]);
-          return (0, kV.useEffect)((() => {
-            if (!VV) return;
-            let GV, FV = !1;
-            const kV = () => {
-              FV || lV() || (GV = setTimeout(kV, 100))
-            };
-            return kV(), () => {
-              FV = !0, clearTimeout(GV)
-            }
-          }), [VV, lV]), lV
-        }(MG, NV, sV, EG),
-        ZG = (0, kV.useMemo)((() => ZV && !HV ? (0, PG.b)(PV, ZV, eG) : null), [vV, PV, HV, eG]);
-      return (0, cV.jsxs)("div", {
-        className: tV()("PlayerProfile", {
-          PlayerProfilePortrait: qV,
-          PlayerProfileContinued: KG
-        }),
-        children: [LG && (0, cV.jsx)(fV.e, {
-          meta: LG
-        }), (0, cV.jsx)(wV.e, {
-          effect: RG && (0, cV.jsx)(RG, {}),
-          children: MG && !HV && !eG && uV.featureFlags.useSocialFeatures && (0, cV.jsx)("div", {
-            className: "PlayerProfileExclusionActions",
-            children: (0, cV.jsx)(EV.b, {
-              playerName: MG.player.name,
-              className: "SmallTextLight"
-            })
-          })
-        }), "loading" === XG.status && !UG && (0, cV.jsx)("div", {
-          className: "PlayerProfileCentredMessage",
-          children: (0, cV.jsx)(eV.c, {})
-        }), ("notFound" === XG.status || "failed" === XG.status) && (0, cV.jsx)(pV, {
-          status: XG.status,
-          shownName: null !== TV && void 0 !== TV ? TV : AV,
-          onRetry: () => {
-            fG((VV => VV + 1))
-          }
-        }), (MG || UG) && (0, cV.jsxs)("div", {
-          className: tV()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== VG
-          }),
-          children: [(0, cV.jsxs)("div", {
-            className: "PlayerProfileLeft",
-            children: [(eG || !MG) && (0, cV.jsx)(WV, {
-              player: null !== (FV = null === MG || void 0 === MG ? void 0 : MG.player) && void 0 !== FV ? FV : IG,
-              isEditing: null !== MG && cG,
-              onEdit: MG ? () => {
-                pG(MG)
-              } : void 0,
-              onClose: aG,
-              onRenamed: BG
-            }), MG && !eG && (0, cV.jsx)("div", {
-              className: "PlayerProfileName FullyFancyText",
-              children: (0, cV.jsx)(jV.c, {
-                text: (0, RV.r)(MG.player.ranks, MG.player.name, MG.player.nameColour),
-                friendBadgeFor: gG ? MG.player.name : void 0
-              })
-            }), (0, cV.jsx)("div", {
-              className: tV()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (OV = uG.back) && void 0 !== OV ? OV : "back_none")
-              }),
-              children: (0, cV.jsx)(gV.b, {
-                ref: sV,
-                loadingOutfit: uG,
-                onReady: () => {
-                  rG()
-                }
-              })
-            }), eG && (0, cV.jsx)(nV, {
-              previewRef: sV,
-              onClosed: () => {
-                wG()
-              }
-            })]
-          }), (0, cV.jsx)(yF, {
-            profile: MG,
-            isOwnProfile: eG,
-            userContext: PV,
-            loginMode: TG,
-            ownPrivacy: AG,
-            friendsFeed: OG,
-            ownAchievementsPlayer: dG,
-            refetchProfile: wG,
-            matchHistorySource: ZG
-          })]
-        })]
-      })
-    }
-  },
-  10290: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => LV,
-      g: () => RV,
-      h: () => jV
-    });
-    FV(10176);
-    var kV = FV(76),
-      iV = FV(10263),
-      lV = FV(1565),
-      fV = FV(1863),
-      KV = FV(1996),
-      yV = FV(1979),
-      IV = FV(1897),
-      dV = FV(10242),
-      XV = FV(10237),
-      MV = FV(1444);
-
-    function LV(VV) {
-      let {
-        clips: GV,
-        saver: FV,
-        goTo: fV,
-        openFullList: yV
-      } = VV;
-      const {
-        t: IV
-      } = (0, lV.D)(), [dV, XV] = (0, kV.useState)(!1), LV = jV(GV);
-      if (0 === LV.length) return null;
-      const eV = LV.length > iV.g && !dV;
-      return (0, MV.jsxs)("div", {
-        className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, MV.jsx)("div", {
-          className: "ProfileMatchListTitle SmallTextBold",
-          children: IV("matchHistory:savedMatches")
-        }), (0, MV.jsx)(RV, {
-          clips: eV ? LV.slice(0, iV.g) : LV,
-          saver: FV,
-          goTo: fV
-        }), eV && (0, MV.jsx)("button", {
-          type: "button",
-          className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: () => {
-            null === yV ? XV(!0) : yV()
-          },
-          ...(0, KV.getAnalyticsClickAttributes)({
-            id: "profile.saved_matches_see_more"
-          }),
-          children: IV("matchHistory:seeMore")
-        })]
-      })
-    }
-
-    function jV(VV) {
-      const {
-        removed: GV
-      } = (0, dV.n)();
-      return VV.filter((VV => !GV.has(VV.key)))
-    }
-
-    function RV(VV) {
-      let {
-        clips: GV,
-        saver: FV,
-        goTo: iV
-      } = VV;
-      const {
-        t: LV,
-        selectedLanguage: jV
-      } = (0, lV.D)(), [RV, eV] = (0, kV.useState)(new Set), [gV] = (0, kV.useState)(Date.now), YV = (0, lV.p)(jV.code, "homePage:profileTimeAgo");
-      return (0, MV.jsx)("div", {
-        className: "MatchHistoryRows",
-        children: GV.map((VV => {
-          const GV = (0, XV.y)(VV.game);
-          return (0, MV.jsxs)("div", {
-            className: "SavedMatchRow",
-            children: [(0, MV.jsxs)("button", {
-              type: "button",
-              className: "MatchHistoryRow Result-none",
-              onClick: () => {
-                iV((0, XV.F)(VV.key, VV.game))
-              },
-              ...(0, KV.getAnalyticsClickAttributes)({
-                id: "profile.watch_saved_match",
-                value: VV.game
-              }),
-              children: [(0, MV.jsx)(IV.e, {
-                name: "play",
-                className: "SavedMatchRowPlay"
-              }), (0, MV.jsxs)("span", {
-                className: "MatchHistoryRowMain",
-                children: [(0, MV.jsx)("span", {
-                  className: "MatchHistoryRowTop",
-                  children: null === GV ? VV.game : LV(GV)
-                }), (0, MV.jsx)("span", {
-                  className: "MatchHistoryRowInfo SmallTextLight",
-                  children: LV("homePage:profileTimeAgo", {
-                    time: (0, XV.G)(YV, VV.at, gV)
-                  })
-                })]
-              }), (0, MV.jsx)("span", {
-                className: "VisuallyHidden",
-                children: LV("matchHistory:watch")
-              })]
-            }), null !== FV && (0, MV.jsx)(yV.N, {
-              className: "SavedMatchRowRemove",
-              ariaLabel: LV("matchHistory:removeSaved"),
-              title: LV("matchHistory:removeSaved"),
-              padDestructive: !0,
-              loading: RV.has(VV.clipId),
-              onClick: () => {
-                !async function(VV, GV) {
-                  const {
-                    clipId: FV
-                  } = GV;
-                  if (!0 !== await fV.NotificationProvider.showPromptPopup({
-                      title: "matchHistory:removeSavedConfirm",
-                      confirmText: "matchHistory:removeSaved",
-                      cancelText: "general:cancel",
-                      tone: "destructive"
-                    }).getResult()) return;
-                  eV((VV => new Set([...VV, FV])));
-                  const kV = await VV.remove(FV);
-                  eV((VV => {
-                    const GV = new Set(VV);
-                    return GV.delete(FV), GV
-                  })), kV ? (0, dV.g)(GV.key) : fV.NotificationProvider.showAlertPopup({
-                    title: "matchHistory:removeSavedFailed",
-                    confirmText: "general:ok"
-                  })
-                }(FV, VV)
-              },
-              analyticsClick: {
-                id: "profile.remove_saved_match",
-                value: VV.game
-              },
-              children: (0, MV.jsx)(IV.e, {
-                name: "trash-can"
-              })
-            })]
-          }, VV.clipId)
-        }))
-      })
-    }
-  },
-  38950: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => gV
-    });
-    var kV = FV(1414),
-      iV = FV.n(kV),
-      lV = FV(7134),
-      fV = FV(1565),
-      KV = FV(1897),
-      yV = FV(1979),
-      IV = FV(2019),
-      dV = FV(1863),
-      XV = FV(4480),
-      MV = FV(1649),
-      LV = FV(1444);
-    const jV = {
-      youtube: {
-        icon: "youtube",
-        color: "#FF0033",
-        name: "YouTube"
-      },
-      tiktok: {
-        icon: "tiktok",
-        color: "#0F0F0F",
-        name: "TikTok"
-      },
-      instagram: {
-        icon: "instagram",
-        color: "#E1306C",
-        name: "Instagram"
-      },
-      twitter: {
-        icon: "x-twitter",
-        color: "#0F0F0F",
-        name: "X"
-      },
-      twitch: {
-        icon: "twitch",
-        color: "#9146FF",
-        name: "Twitch"
-      }
-    };
-
-    function RV(VV) {
-      let {
-        platform: GV
-      } = VV;
-      const FV = "youtube" === GV;
-      return (0, LV.jsxs)("span", {
-        className: iV()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: FV
-        }),
-        children: [FV && (0, LV.jsx)(XV.c, {
-          variant: "white"
-        }), !FV && (0, LV.jsx)(KV.e, {
-          name: jV[GV].icon,
-          kit: "brands"
-        })]
-      })
-    }
-
-    function eV(VV) {
-      let {
-        platform: GV,
-        link: FV,
-        editable: kV,
-        userContext: iV,
-        onLinksUpdated: XV
-      } = VV;
-      const {
-        t: eV
-      } = (0, fV.D)(), gV = jV[GV];
-      if (!FV && !kV) return null;
-
-      function YV() {
-        var VV;
-        if (!iV || !XV) return;
-        dV.NotificationProvider.showInputPopup({
-          title: "homePage:profileSocialLinkEditTitle",
-          textOpts: {
-            title: {
-              platform: gV.name
-            }
-          },
-          prefixText: lV.n[GV],
-          placeholderText: "playBloxd",
-          initialValue: null !== (VV = null === FV || void 0 === FV ? void 0 : FV.handle) && void 0 !== VV ? VV : "",
-          maxLength: 30,
-          submitText: "general:save",
-          secondaryButtonText: FV ? "general:remove" : void 0
-        }).getResult().then((async VV => {
-          if ("notificationTornDown" !== VV && null !== VV) try {
-            "submit" === VV.type ? await IV.e.setSocialLink(iV, GV, VV.value) : await IV.e.clearSocialLink(iV, GV), XV()
-          } catch (FV) {
-            console.error("Failed to update social link", FV), dV.NotificationProvider.showAlertPopup({
-              title: FV.errorMessageForUser,
-              confirmText: "general:ok"
-            })
-          }
-        }))
-      }
-      if (FV) {
-        const VV = `@${FV.handle}`;
-        return (0, LV.jsxs)(MV.e, {
-          as: "a",
-          level: 3,
-          interactive: !0,
-          className: "PlayerProfileSocialLink",
-          style: {
-            "--boxBackground": gV.color
-          },
-          href: FV.profileUrl,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: [(0, LV.jsxs)("div", {
-            className: "PlayerProfileSocialLinkMain",
-            children: [(0, LV.jsx)(RV, {
-              platform: GV
-            }), (0, LV.jsx)("span", {
-              className: "PlayerProfileSocialLinkText",
-              children: (0, LV.jsx)("span", {
-                className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: VV
-              })
-            })]
-          }), kV && (0, LV.jsx)(MV.e, {
-            as: "button",
-            level: 3,
-            type: "button",
-            className: "PlayerProfileSocialLinkEditButton",
-            ...(0, yV.ib)({
-              stopPropagation: !0
-            }),
-            onClick: VV => {
-              VV.stopPropagation(), VV.preventDefault(), YV()
-            },
-            children: (0, LV.jsx)(KV.e, {
-              name: "pen-to-square"
-            })
-          }), !kV && (0, LV.jsx)("span", {
-            className: "PlayerProfileSocialLinkArrow",
-            children: (0, LV.jsx)(KV.e, {
-              name: "arrow-up-right-from-square"
-            })
-          })]
-        })
-      }
-      return (0, LV.jsxs)(MV.e, {
-        as: "button",
-        level: 3,
-        interactive: !0,
-        type: "button",
-        className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
-        style: {
-          "--boxBackground": gV.color
-        },
-        ...(0, yV.ib)(),
-        onClick: () => {
-          YV()
-        },
-        children: [(0, LV.jsx)(RV, {
-          platform: GV
-        }), (0, LV.jsxs)("span", {
-          className: "PlayerProfileSocialLinkText",
-          children: [(0, LV.jsx)("span", {
-            className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: gV.name
-          }), (0, LV.jsx)("span", {
-            className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: eV("homePage:profileSocialLinkAdd")
-          })]
-        }), (0, LV.jsx)(MV.e, {
-          as: "span",
-          level: 3,
-          className: "PlayerProfileSocialLinkEditButton",
-          children: (0, LV.jsx)(KV.e, {
-            name: "pen-to-square"
-          })
-        })]
-      })
-    }
-
-    function gV(VV) {
-      let {
-        socialLinks: GV,
-        editable: FV = !1,
-        userContext: kV,
-        onLinksUpdated: iV
-      } = VV;
-      if (!FV && 0 === GV.length) return null;
-      const fV = new Map(GV.map((VV => [VV.platform, VV]))),
-        KV = FV ? lV.l : GV.map((VV => VV.platform));
-      return (0, LV.jsx)("div", {
-        className: "PlayerProfileSocialLinks",
-        children: (0, LV.jsx)("div", {
-          className: "PlayerProfileSocialLinksList",
-          children: KV.map((VV => (0, LV.jsx)(eV, {
-            platform: VV,
-            link: fV.get(VV),
-            editable: FV,
-            userContext: kV,
-            onLinksUpdated: iV
-          }, VV)))
-        })
-      })
-    }
-  },
-  10151: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => fV,
-      d: () => KV,
-      e: () => IV
-    });
-    var kV = FV(76),
-      iV = FV(2019),
-      lV = FV(10158);
-
-    function fV() {
-      return FV.e(185).then((() => FV(43859)))
-    }
-    const KV = "own";
-
-    function yV(VV, GV, FV) {
-      return iV.e.setFriendsFeedPrivacy(VV, GV, FV)
-    }
-
-    function IV(VV, GV) {
-      var FV;
-      const [IV, dV] = (0, kV.useState)(null), [XV, MV] = (0, kV.useState)(null), LV = (0, kV.useRef)({
-        userContext: VV,
-        target: GV
-      });
-      LV.current = {
-        userContext: VV,
-        target: GV
-      };
-      const jV = (0, kV.useRef)(0),
-        RV = (0, kV.useCallback)(((VV, GV) => {
-          const FV = () => LV.current.userContext === VV && LV.current.target === GV;
-          if (!FV()) return Promise.resolve(!1);
-          const kV = ++jV.current;
-          return MV(null), iV.e.getFriendsFeed(VV, GV === KV ? null : GV).then((iV => {
-            if (kV !== jV.current || !FV()) return !1;
-            const lV = null === iV.ffEntries ? null : {
-              entries: iV.ffEntries,
-              players: iV.ffPlayers,
-              isOwn: GV === KV,
-              viewerName: VV.getPlayerName(),
-              fetchedAt: Date.now()
-            };
-            return dV({
-              userContext: VV,
-              target: GV,
-              feed: lV,
-              privacy: iV.ffPrivacy
-            }), MV(null), !0
-          }), (iV => (console.error("Failed to get the friends feed", iV), kV === jV.current && FV() && MV({
-            userContext: VV,
-            target: GV
-          }), !1)))
-        }), []),
-        eV = (0, kV.useCallback)((() => {
-          jV.current++
-        }), []),
-        gV = (0, kV.useCallback)((() => null === GV ? Promise.resolve(!1) : RV(VV, GV)), [VV, GV, RV]),
-        {
-          picks: YV,
-          setPick: wV
-        } = (0, lV.c)(VV, GV, yV, gV, "Failed to set friends feed privacy");
-      (0, kV.useEffect)((() => {
-        if (null !== GV) return fV(), RV(VV, GV), eV
-      }), [VV, GV, RV, eV]);
-      const oV = (null === IV || void 0 === IV ? void 0 : IV.target) === GV && IV.userContext === VV ? IV : null,
-        OV = (0, kV.useMemo)((() => null !== oV && void 0 !== oV && oV.privacy ? {
-          ...oV.privacy,
-          ...YV
-        } : null), [oV, YV]);
-      let tV = "waiting";
-      return oV ? tV = "answered" : (null === XV || void 0 === XV ? void 0 : XV.target) === GV && XV.userContext === VV && (tV = "failed"), {
-        feed: null !== (FV = null === oV || void 0 === oV ? void 0 : oV.feed) && void 0 !== FV ? FV : null,
-        privacy: OV,
-        answer: tV,
-        setPrivacy: wV,
-        refetch: gV
-      }
-    }
-  },
-  10158: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => fV
-    });
-    var kV = FV(76),
-      iV = FV(1863);
-
-    function lV(VV, GV, FV) {
-      const kV = {
-        ...VV
-      };
-      return kV[GV] = FV, kV
-    }
-
-    function fV(VV, GV, FV, fV, KV) {
-      const [yV, IV] = (0, kV.useState)(null), [dV, XV] = (0, kV.useState)(GV);
-      dV !== GV && (XV(GV), IV(null));
-      const MV = (0, kV.useRef)({}),
-        LV = (0, kV.useRef)(0),
-        jV = (0, kV.useRef)(null),
-        RV = (0, kV.useRef)({}),
-        eV = (0, kV.useRef)(!0);
-      (0, kV.useEffect)((() => (eV.current = !0, () => {
-        eV.current = !1
-      })), []);
-      const gV = (0, kV.useCallback)(((VV, GV, FV) => {
-          IV((kV => {
-            const iV = (null === kV || void 0 === kV ? void 0 : kV.userContext) === VV ? kV.bySection : {};
-            return {
-              userContext: VV,
-              bySection: lV(iV, GV, FV)
-            }
-          }))
-        }), []),
-        YV = (0, kV.useCallback)(((GV, kV) => {
-          var yV;
-          const IV = ++LV.current;
-          MV.current[GV] = IV, gV(VV, GV, kV);
-          const dV = () => MV.current[GV] === IV;
-          RV.current[GV] = (null !== (yV = RV.current[GV]) && void 0 !== yV ? yV : Promise.resolve()).then((() => FV(VV, GV, kV))).then((() => {
-            var FV;
-            const iV = (null === (FV = jV.current) || void 0 === FV ? void 0 : FV.userContext) === VV ? jV.current.bySection : {};
-            jV.current = {
-              userContext: VV,
-              bySection: lV(iV, GV, kV)
-            }, dV() && fV(GV)
-          }), (FV => {
-            if (console.error(KV, GV, FV), dV()) {
-              if (eV.current) {
-                gV(VV, GV, (() => {
-                  var FV;
-                  return (null === (FV = jV.current) || void 0 === FV ? void 0 : FV.userContext) === VV ? jV.current.bySection[GV] : void 0
-                })());
-                const kV = null === FV || void 0 === FV ? void 0 : FV.errorMessageForUser;
-                iV.NotificationProvider.showAlertPopup({
-                  title: null !== kV && void 0 !== kV ? kV : "general:error",
-                  confirmText: "general:ok"
-                })
-              }
-              fV(GV).then((FV => {
-                FV && eV.current && dV() && gV(VV, GV, void 0)
-              }))
-            }
-          }))
-        }), [VV, FV, fV, KV, gV]);
+        return di.observe(Ui), Ui.addEventListener("wheel", Zi, {
+          passive: !1
+        }), Ui.addEventListener("pointerdown", Xi), Ui.addEventListener("pointermove", Qi), Ui.addEventListener("pointerup", zi), Ui.addEventListener("pointercancel", zi), Ui.addEventListener("click", Yi, !0), () => {
+          di.disconnect(), Ui.removeEventListener("wheel", Zi), Ui.removeEventListener("pointerdown", Xi), Ui.removeEventListener("pointermove", Qi), Ui.removeEventListener("pointerup", zi), Ui.removeEventListener("pointercancel", zi), Ui.removeEventListener("click", Yi, !0)
+        }
+      }), [ii, ui, Ui, li]);
       return {
-        picks: (0, kV.useMemo)((() => {
-          const GV = {},
-            FV = (null === yV || void 0 === yV ? void 0 : yV.userContext) === VV ? yV.bySection : {};
-          for (const VV of Object.keys(FV)) {
-            const kV = FV[VV];
-            void 0 !== kV && (GV[VV] = kV)
-          }
-          return GV
-        }), [yV, VV]),
-        setPick: YV
-      }
-    }
-  },
-  10038: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => KV
-    });
-    var kV = FV(76),
-      iV = FV(2054),
-      lV = FV(2645),
-      fV = FV(1422);
-
-    function KV() {
-      const VV = (0, iV.o)();
-      (0, kV.useEffect)((() => {
-        lV.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), fV.f.close({
-          gameState: "landingPage"
-        })
-      }), [VV.key])
-    }
-  },
-  38945: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => KV,
-      i: () => fV
-    });
-    var kV = FV(2645),
-      iV = FV(2019);
-    const lV = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
-      }
-      save(VV, GV) {
-        VV !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = VV;
-        for (const [kV, iV] of GV) this.pending.set(kV, iV);
-        if (null !== this.timer) return;
-        const FV = this.lastSentAt + 1100 - Date.now();
-        FV <= 0 ? this.send(VV) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), FV), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(VV) {
-        const GV = Array.from(this.pending, (VV => {
-          let [GV, FV] = VV;
-          return {
-            Ii: GV,
-            di: FV
-          }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now();
-        const FV = ++this.sends;
-        for (const {
-            Ii: iV
-          }
-          of GV) this.latestSend.set(iV, FV);
-        const kV = VV => {
-            for (const {
-                Ii: kV
-              }
-              of GV) this.latestSend.get(kV) === FV && (VV ? this.unsaved.delete(kV) : this.unsaved.set(kV, FV))
-          },
-          lV = this.heldWaiters;
-        this.heldWaiters = [];
-        const fV = iV.e.updateCosmetics(VV, GV).then((() => (kV(!0), !0)), (VV => (console.error("Failed to update cosmetics", VV), kV(!1), !1))),
-          KV = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([KV, fV]).then((VV => {
-          let [GV, FV] = VV;
-          return this.sendsInFlight--, GV && FV
-        })), this.inFlight.then((VV => {
-          for (const GV of lV) GV(VV)
-        }))
-      }
-      get sendCount() {
-        return this.sends
-      }
-      failedSince(VV) {
-        return [...this.unsaved.values()].some((GV => GV > VV))
-      }
-      whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((VV => {
-          this.heldWaiters.push(VV)
-        }))
-      }
-    };
-
-    function fV() {
-      const VV = lV.sendCount;
-      return {
-        whenSaved: async () => {
-          const GV = await lV.whenSaved();
-          return lV.failedSince(VV) ? "failed" : GV ? "saved" : "unsaved"
+        view: Gi,
+        zoomBy: ui => {
+          const Ui = ii.current;
+          Ui && Ii((ii => (0, Ri.q)(ii, ui, .5, .5, (0, Ri.f)(Ui.clientWidth, Ui.clientHeight, li))))
         }
       }
     }
-
-    function KV(VV, GV) {
-      for (const [FV, kV] of GV) VV.setPlayerCosmetics(FV, kV);
-      if (null === kV.gameBridge.latest("connectedGame").websocketUrl) lV.save(VV, GV);
-      else
-        for (const [FV, iV] of GV) kV.gameBridge.send("updateMyCosmetic", {
-          Ii: FV,
-          di: iV
-        })
-    }
   },
-  38937: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => YV,
-      e: () => IV,
-      g: () => RV,
-      j: () => jV
+  10232: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ri,
+      e: () => mi
     });
-    var kV = FV(453),
-      iV = FV(1634),
-      lV = FV(1572),
-      fV = FV(1475),
-      KV = FV(2421);
-    const yV = {
-      offline: "homePage:onboardingNameNoAccount",
-      outdated: "general:updatedReloading",
-      busy: "homePage:changeNameTooFast",
-      server: "homePage:changeNameFailed"
-    };
+    const ei = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
 
-    function IV(VV) {
-      return yV[VV]
-    }
-
-    function dV(VV) {
-      return (0, KV.e)(VV) ? "outdated" : VV instanceof kV.e ? 429 === VV.httpCode ? "busy" : "server" : "offline"
-    }
-
-    function XV(VV, GV, FV) {
-      return (0, fV.postJsonWithMetricsCookiesAndJsonResponse)(`${lV.clientSideServerUrls.indexUrl}${GV}`, FV, {
-        retries: 3
-      }, VV.getMetricsCookies()).catch((VV => (console.error("Bad response from the server when trying to change name:", GV, VV), {
-        outcome: "failed",
-        failure: dV(VV)
-      })))
-    }
-
-    function MV(VV) {
-      return "outcome" in VV && "failed" === VV.outcome
-    }
-
-    function LV(VV) {
-      return console.error("Error when trying to get with new name from DB", VV), {
-        outcome: "refused",
-        message: VV
+    function Ri(ii) {
+      let ui, Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ii) {
+        if (!Number.isFinite(ii)) return "0";
+        if (Math.abs(ii) < 100) {
+          const ui = ii < 0 ? "-" : "",
+            Ui = Math.abs(ii);
+          return Ui >= 10 ? `${ui}${Ui.toFixed(1).replace(/\.0$/,"")}` : `${ui}${Ui.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        ui = BigInt(Math.floor(ii))
+      } else ui = ii;
+      const Ri = ui < 0n ? -ui : ui,
+        Wi = ui < 0n ? "-" : "",
+        mi = Ri.toString();
+      if (mi.length <= Ui) return `${Wi}${mi}`;
+      const li = 3 * Math.floor((mi.length - 1) / 3);
+      if (li < 3) return `${Wi}${mi}`;
+      if (li > 3 * ei.length) {
+        const ii = mi[0],
+          ui = mi.slice(1, 3).replace(/0+$/, "");
+        return `${Wi}${ui?`${ii}.${ui}`:ii}e${mi.length-1}`
       }
+      const {
+        threshold: Gi,
+        suffix: Ii
+      } = ei[ei.length - li / 3], vi = Ri / Gi, Si = Number(1000n * (Ri % Gi) / Gi), Pi = Number(vi) + Si / 1e3;
+      let Di;
+      return Di = Pi >= 100 ? Math.floor(Pi).toString() : Pi >= 10 ? Pi.toFixed(1).replace(/\.0$/, "") : Pi.toFixed(2).replace(/\.?0+$/, ""), `${Wi}${Di}${Ii}`
     }
-    async function jV(VV) {
-      const GV = await XV(VV, "/index/name/random", {});
-      return MV(GV) ? GV : "err" in GV ? LV(GV.err) : (VV.setPlayerName(GV.name), {
-        outcome: "changed",
-        name: GV.name
-      })
-    }
-    async function RV(VV, GV) {
-      const FV = await XV(VV, "/index/name/update", {
-        name: GV
-      });
-      return MV(FV) ? FV : "err" in FV ? LV(FV.err) : FV.nameExists ? {
-        outcome: "taken"
-      } : (VV.setPlayerName(GV), {
-        outcome: "changed",
-        name: GV
-      })
-    }
-
-    function eV(VV, GV) {
-      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const kV = 1 === GV ? 1 : 10 ** (GV - 1),
-        lV = String(kV + Math.floor(FV() * (10 ** GV - kV)));
-      return `${VV.slice(0,iV.k-GV)}${lV}`
-    }
-    const gV = [1, 2, 3, 4];
-    async function YV(VV, GV) {
-      const FV = await RV(VV, GV);
-      if ("taken" !== FV.outcome) return FV;
-      for (const kV of gV) {
-        const FV = eV(GV, kV),
-          iV = await RV(VV, FV);
-        if ("taken" !== iV.outcome) return iV
-      }
+    const Wi = ei.map((ii => {
+      let {
+        threshold: ui,
+        suffix: Ui
+      } = ii;
       return {
-        outcome: "taken"
+        threshold: Number(ui),
+        suffix: Ui
       }
+    })).filter((ii => {
+      let {
+        threshold: ui
+      } = ii;
+      return Number.isFinite(ui)
+    }));
+
+    function mi(ii) {
+      const ui = Math.abs(ii),
+        Ui = ii < 0 ? "-" : "";
+      for (const {
+          threshold: ei,
+          suffix: Ri
+        }
+        of Wi)
+        if (ui >= ei) {
+          const ii = ui / ei;
+          if (ii >= 1e3) return `${Ui}${ui.toExponential(2).replace("e+","e")}`;
+          let Wi;
+          return Wi = ii >= 100 ? Math.floor(ii).toString() : ii >= 10 ? ii.toFixed(1).replace(/\.0$/, "") : ii.toFixed(2).replace(/\.?0+$/, ""), `${Ui}${Wi}${Ri}`
+        } return `${Ui}${ui}`
     }
   },
-  10145: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => kV,
-      i: () => iV,
-      m: () => lV
-    });
-    const kV = 50,
-      iV = ["gameAndTime", "gameOnly", "hidden"],
-      lV = ["shown", "hidden"]
+  22961: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
   },
-  10029: () => {}
+  25031: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  },
+  27509: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  },
+  29199: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  30830: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  30851: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  65790: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  65793: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  65693: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  65797: ii => {
+    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
+  }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

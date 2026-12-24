@@ -1,40 +1,40 @@
 export const id = 252;
 export const ids = [252];
 export const modules = {
-  13285: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      pageBody: () => kV
+  13577: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      pageBody: () => ei
     });
-    const kV = {
-      whatIs: ["Don't get infected... or do. Bloxd Infection is a humans vs zombies game where the virus spreads fast and anyone could end up against you. As a human you're racing through obstacles to escape. As a zombie you're part of the horde trying to stop them getting away."],
-      howToPlay: ["Everyone starts out human. After 15 seconds, 3 players turn into the first zombies. Humans follow the arrows and get through the obstacles before the zombies catch up. If a zombie takes you down, that's it, you're infected and on the zombie team now.", "Humans earn points by taking down zombies and shooting the diamonds hidden around the map. Spend those points to unlock the next section and buy guns at gun stations. Be the very last human alive and you'll get a Minigun. Zombies just need to hunt down every human before they escape."],
-      features: ["Up to 18 Players per Match", "Play as Humans or Zombies", "9 Human Kits, Including Veteran, Medic, Scout and Bombardier", "5 Zombie Kits, Including Sprinter, Tank, Puker and Bomber", "Unlock New Sections and Buy Guns with Points", "6 Maps: Hospital, Bunker, Subway, Airport, Farm and Mall", "Awards for First Kill, Final Kill and Last Human Alive"],
-      tips: ["Stick together as humans. Zombies find it much harder to pick you off", "Shoot the diamonds for extra points. They'll come back after a while", "Grab a gun at a gun station as soon as you can afford one", "The Medic kit lets you heal yourself and your teammates", "Playing zombie? Try the Sprinter to catch humans fast", "Last human alive? Make that Minigun count"],
-      similarGames: ["murderMystery", "containmentBreach", "shooting", "hideseek"],
+    const ei = {
+      whatIs: ["Capture the points, hold the line, win the fight. Bloxd Frontline is a 12v12 FPS where Red and Blue go head to head in fast domination rounds. It's free to play online and there's nothing to install. Gear up at the Armorer, pick one of 17 kits, jump in a vehicle and push the line with your team. You can hop in on your own, but it's better with a full squad."],
+      howToPlay: ["You'll join Red or Blue and spawn at your base. Head to the Armorer to choose a kit, then get out there and capture the lettered points on the map. Every point you hold earns your team tickets. First team to 100 tickets takes the round. There's a timer as well, so don't let up. If you go down, you're back in the fight after 5 seconds.", "Kills, captures and wins all earn gold. You can spend it on a mystery kit draw, or at the Quartermaster next to your Armorer for Frag Grenades, healing potions and buffs that last the whole round. Vehicles spawn at each base and around the map. They're great for pushing forward fast, but enemy guns and explosives can wreck them. Your base has a shield over it that pushes enemies out, so there's always somewhere safe to regroup."],
+      features: ["Domination Rounds: Capture Points and Race to 100 Tickets", "17 Unique Kits, Including Combat Medic, Ninja, Juggernaut, Wrecker and Marksman", "Vehicles to Drive into Battle", "Quartermaster Buffs: Fleet Footed, Rapid Deploy, Fast Hands and Sure Grip", "Shielded Team Bases and Auto-Balanced Teams", "Ranks from Bronze to Moonstone, Plus Tracked Stats", "Party Up and Play with a Full Squad"],
+      tips: ["Capture points together and hold them so your tickets keep climbing", "Try a few kits at the Armorer until you find one that fits how you play", "Play Combat Medic to keep your team in the fight", "Buy buffs early. They stop selling in the last minute of a round", "Captures trigger Rally windows that cut your team's respawn time", "Use the Ninja's smoke grenades to cover a push onto a point", "Grab a vehicle when you need to reach a point on the other side of the map"],
+      similarGames: ["shooting", "pirates", "bedwars", "skywars"],
       faq: [{
-        question: "What is Bloxd Infection?",
-        answer: "A humans vs zombies mode for up to 18 players. Humans try to escape through maps full of obstacles, and zombies try to infect everyone before they do."
+        question: "What is Bloxd Frontline?",
+        answer: "A 12v12 team shooter on Bloxd.io. You capture points, pick kits and drive vehicles to win domination rounds."
       }, {
-        question: "How does the infection spread in Bloxd Infection?",
-        answer: "Humans follow the arrows and get past the obstacles while zombies chase them. Anyone a zombie takes down becomes a zombie too."
+        question: "How does a team win in Bloxd Frontline?",
+        answer: "By holding points to earn tickets. The first team to reach 100 tickets wins the round."
       }, {
-        question: "How do humans win?",
-        answer: "Get through all the obstacles and escape before you're infected."
+        question: "What do kits do in Bloxd Frontline?",
+        answer: "They decide your weapons and abilities. Combat Medic brings strong healing, the Ninja has smoke grenades and the Juggernaut carries a belt-fed GPMG."
       }, {
-        question: "How do zombies win?",
-        answer: "By infecting every human before they escape."
+        question: "How do I unlock new kits?",
+        answer: "Spend gold on a mystery kit draw. Draw one you already own and you'll get gems instead, which you can use to buy a specific locked kit."
       }, {
-        question: "How are points earned?",
-        answer: "Humans get 100 points for taking down a zombie and 25 for an assist, plus extra for shooting diamonds."
+        question: "Does Bloxd Frontline have vehicles?",
+        answer: "Yep. They spawn at each base and around the map. Guns and explosives can destroy them, so drive carefully."
       }, {
-        question: "What kits are in Bloxd Infection?",
-        answer: "Humans can pick kits like Veteran, who starts with an AK-47, or Scout, who has a sniper rifle. On the zombie side there's Puker, who can puke acid, and Tank, who has more health. Win awards to earn gold for the kit shop."
+        question: "How is Frontline different from Cube Warfare?",
+        answer: "Frontline is 12v12 objective play with points, kits and vehicles. Cube Warfare is quicker Free-For-All, Team Deathmatch and Gun Game fights where killstreaks matter most."
       }, {
-        question: "What's the player limit in Infection?",
-        answer: "18 players per match."
+        question: "Can I squad up with friends in Bloxd Frontline?",
+        answer: "Yes. Party up with your friends and you'll play together as a squad."
       }]
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

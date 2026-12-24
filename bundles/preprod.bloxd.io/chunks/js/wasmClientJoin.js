@@ -1,31 +1,31 @@
-export const id = 81;
-export const ids = [81];
+export const id = 82;
+export const ids = [82];
 export const modules = {
-  43974: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => iV,
-      i: () => dV
+  43952: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Ri,
+      d: () => vi
     });
-    const kV = new TextDecoder;
+    const ei = new TextDecoder;
 
-    function iV(VV) {
-      const GV = new lV(VV),
-        FV = GV.value();
-      if (GV.at !== VV.length) throw new Error(`msgpack: ${VV.length-GV.at} bytes after the value`);
-      return FV
+    function Ri(ii) {
+      const ui = new Wi(ii),
+        Ui = ui.value();
+      if (ui.at !== ii.length) throw new Error(`msgpack: ${ii.length-ui.at} bytes after the value`);
+      return Ui
     }
-    class lV {
-      constructor(VV) {
-        this.bytes = VV, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(VV.buffer, VV.byteOffset, VV.byteLength)
+    class Wi {
+      constructor(ii) {
+        this.bytes = ii, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ii.buffer, ii.byteOffset, ii.byteLength)
       }
       value() {
-        const VV = this.u8();
-        if (VV <= 127) return VV;
-        if (VV >= 224) return VV - 256;
-        if (VV >= 128 && VV <= 143) return this.map(15 & VV);
-        if (VV >= 144 && VV <= 159) return this.array(15 & VV);
-        if (VV >= 160 && VV <= 191) return this.str(31 & VV);
-        switch (VV) {
+        const ii = this.u8();
+        if (ii <= 127) return ii;
+        if (ii >= 224) return ii - 256;
+        if (ii >= 128 && ii <= 143) return this.map(15 & ii);
+        if (ii >= 144 && ii <= 159) return this.array(15 & ii);
+        if (ii >= 160 && ii <= 191) return this.str(31 & ii);
+        switch (ii) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${VV.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ii.toString(16)} at ${this.at-1}`)
         }
       }
-      take(VV) {
-        const GV = this.at;
-        if (GV + VV > this.bytes.length) throw new Error(`msgpack: ${VV} bytes past the end at ${GV}`);
-        return this.at = GV + VV, GV
+      take(ii) {
+        const ui = this.at;
+        if (ui + ii > this.bytes.length) throw new Error(`msgpack: ${ii} bytes past the end at ${ui}`);
+        return this.at = ui + ii, ui
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(VV) {
-        const GV = this.take(8);
-        return VV ? this.view.getBigInt64(GV, !1) : this.view.getBigUint64(GV, !1)
+      int64(ii) {
+        const ui = this.take(8);
+        return ii ? this.view.getBigInt64(ui, !1) : this.view.getBigUint64(ui, !1)
       }
-      str(VV) {
-        const GV = this.take(VV),
-          FV = this.bytes;
-        if (VV < 16) {
-          let iV = "";
-          for (let lV = GV; lV < GV + VV; lV++) {
-            const fV = FV[lV];
-            if (fV >= 128) return kV.decode(FV.subarray(GV, GV + VV));
-            iV += String.fromCharCode(fV)
+      str(ii) {
+        const ui = this.take(ii),
+          Ui = this.bytes;
+        if (ii < 16) {
+          let Ri = "";
+          for (let Wi = ui; Wi < ui + ii; Wi++) {
+            const mi = Ui[Wi];
+            if (mi >= 128) return ei.decode(Ui.subarray(ui, ui + ii));
+            Ri += String.fromCharCode(mi)
           }
-          return iV
+          return Ri
         }
-        return kV.decode(FV.subarray(GV, GV + VV))
+        return ei.decode(Ui.subarray(ui, ui + ii))
       }
-      bin(VV) {
-        const GV = this.take(VV);
-        return this.bytes.subarray(GV, GV + VV)
+      bin(ii) {
+        const ui = this.take(ii);
+        return this.bytes.subarray(ui, ui + ii)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(VV) {
+      array(ii) {
         this.enter();
-        const GV = [];
-        for (let FV = 0; FV < VV; FV++) GV.push(this.value());
-        return this.depth--, GV
+        const ui = [];
+        for (let Ui = 0; Ui < ii; Ui++) ui.push(this.value());
+        return this.depth--, ui
       }
-      map(VV) {
+      map(ii) {
         this.enter();
-        const GV = {};
-        for (let FV = 0; FV < VV; FV++) {
-          const VV = this.value(),
-            FV = this.value();
-          GV["__proto__" === VV ? "__proto_" : String(VV)] = FV
+        const ui = {};
+        for (let Ui = 0; Ui < ii; Ui++) {
+          const ii = this.value(),
+            Ui = this.value();
+          ui["__proto__" === ii ? "__proto_" : String(ii)] = Ui
         }
-        return this.depth--, GV
+        return this.depth--, ui
       }
-      ext(VV) {
-        const GV = this.view.getInt8(this.take(1)),
-          FV = this.take(VV);
-        if (0 !== GV) {
-          if (-1 === GV) {
-            if (1 === VV) return new Date(NaN);
-            if (4 === VV) return new Date(1e3 * this.view.getUint32(FV, !1));
-            if (8 === VV) {
-              const VV = this.view.getUint32(FV, !1),
-                GV = VV >>> 2,
-                kV = 4294967296 * (3 & VV) + this.view.getUint32(FV + 4, !1);
-              return new Date(1e3 * kV + GV / 1e6)
+      ext(ii) {
+        const ui = this.view.getInt8(this.take(1)),
+          Ui = this.take(ii);
+        if (0 !== ui) {
+          if (-1 === ui) {
+            if (1 === ii) return new Date(NaN);
+            if (4 === ii) return new Date(1e3 * this.view.getUint32(Ui, !1));
+            if (8 === ii) {
+              const ii = this.view.getUint32(Ui, !1),
+                ui = ii >>> 2,
+                ei = 4294967296 * (3 & ii) + this.view.getUint32(Ui + 4, !1);
+              return new Date(1e3 * ei + ui / 1e6)
             }
-            if (12 === VV) {
-              const VV = this.view.getUint32(FV, !1),
-                GV = 4294967296 * this.view.getInt32(FV + 4, !1) + this.view.getUint32(FV + 8, !1);
-              return new Date(1e3 * GV + VV / 1e6)
+            if (12 === ii) {
+              const ii = this.view.getUint32(Ui, !1),
+                ui = 4294967296 * this.view.getInt32(Ui + 4, !1) + this.view.getUint32(Ui + 8, !1);
+              return new Date(1e3 * ui + ii / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${GV} of ${VV} bytes`)
+          throw new Error(`msgpack: ext type ${ui} of ${ii} bytes`)
         }
       }
     }
-    const fV = new TextEncoder,
-      KV = -(2n ** 63n),
-      yV = 2n ** 63n - 1n,
-      IV = 2n ** 64n - 1n;
+    const mi = new TextEncoder,
+      li = -(2n ** 63n),
+      Gi = 2n ** 63n - 1n,
+      Ii = 2n ** 64n - 1n;
 
-    function dV(VV) {
-      const GV = new XV;
-      return GV.value(VV, 0), GV.bytes()
+    function vi(ii) {
+      const ui = new Si;
+      return ui.value(ii, 0), ui.bytes()
     }
-    class XV {
+    class Si {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(VV, GV) {
-        if (GV > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof VV) {
+      value(ii, ui) {
+        if (ui > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ii) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(VV ? 195 : 194);
+            return void this.u8(ii ? 195 : 194);
           case "number":
-            return void this.number(VV);
+            return void this.number(ii);
           case "bigint":
-            return void this.bigint(VV);
+            return void this.bigint(ii);
           case "string":
-            return void this.string(VV);
+            return void this.string(ii);
           case "object":
-            if (null === VV) this.u8(192);
-            else if (VV instanceof Uint8Array) this.head(VV.length, 196, -1, 197, 198), this.room(VV.length), this.buf.set(VV, this.at), this.at += VV.length;
-            else if (Array.isArray(VV)) {
-              this.head(VV.length, 220, 144, 220, 221);
-              for (const FV of VV) this.value(FV, GV + 1)
+            if (null === ii) this.u8(192);
+            else if (ii instanceof Uint8Array) this.head(ii.length, 196, -1, 197, 198), this.room(ii.length), this.buf.set(ii, this.at), this.at += ii.length;
+            else if (Array.isArray(ii)) {
+              this.head(ii.length, 220, 144, 220, 221);
+              for (const Ui of ii) this.value(Ui, ui + 1)
             } else {
-              var FV, kV;
-              if (Object.getPrototypeOf(VV) !== Object.prototype && null !== Object.getPrototypeOf(VV)) throw new Error(`msgpack: can't encode a ${null!==(FV=null===(kV=VV.constructor)||void 0===kV?void 0:kV.name)&&void 0!==FV?FV:"object"}`);
+              var Ui, ei;
+              if (Object.getPrototypeOf(ii) !== Object.prototype && null !== Object.getPrototypeOf(ii)) throw new Error(`msgpack: can't encode a ${null!==(Ui=null===(ei=ii.constructor)||void 0===ei?void 0:ei.name)&&void 0!==Ui?Ui:"object"}`);
               {
-                const FV = Object.keys(VV);
-                this.head(FV.length, 222, 128, 222, 223);
-                for (const kV of FV) this.string(kV), this.value(VV[kV], GV + 1)
+                const Ui = Object.keys(ii);
+                this.head(Ui.length, 222, 128, 222, 223);
+                for (const ei of Ui) this.string(ei), this.value(ii[ei], ui + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof VV)
+            throw new Error("msgpack: can't encode a " + typeof ii)
         }
       }
-      number(VV) {
-        Number.isInteger(VV) && VV >= -2147483648 && VV <= 4294967295 ? VV >= 0 ? VV < 128 ? this.u8(VV) : VV < 256 ? (this.u8(204), this.u8(VV)) : VV < 65536 ? (this.u8(205), this.u16(VV)) : (this.u8(206), this.u32(VV)) : VV >= -32 ? this.u8(VV + 256) : VV >= -128 ? (this.u8(208), this.u8(VV + 256)) : VV >= -32768 ? (this.u8(209), this.u16(VV + 65536)) : (this.u8(210), this.u32(VV >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, VV, !1), this.at += 8)
+      number(ii) {
+        Number.isInteger(ii) && ii >= -2147483648 && ii <= 4294967295 ? ii >= 0 ? ii < 128 ? this.u8(ii) : ii < 256 ? (this.u8(204), this.u8(ii)) : ii < 65536 ? (this.u8(205), this.u16(ii)) : (this.u8(206), this.u32(ii)) : ii >= -32 ? this.u8(ii + 256) : ii >= -128 ? (this.u8(208), this.u8(ii + 256)) : ii >= -32768 ? (this.u8(209), this.u16(ii + 65536)) : (this.u8(210), this.u32(ii >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ii, !1), this.at += 8)
       }
-      bigint(VV) {
-        const GV = VV >= KV && VV <= yV;
-        if (!GV && (VV < 0n || VV > IV)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(GV ? 211 : 207), this.room(8), GV ? this.view.setBigInt64(this.at, VV, !1) : this.view.setBigUint64(this.at, VV, !1), this.at += 8
+      bigint(ii) {
+        const ui = ii >= li && ii <= Gi;
+        if (!ui && (ii < 0n || ii > Ii)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(ui ? 211 : 207), this.room(8), ui ? this.view.setBigInt64(this.at, ii, !1) : this.view.setBigUint64(this.at, ii, !1), this.at += 8
       }
-      string(VV) {
-        const GV = fV.encode(VV);
-        this.head(GV.length, 217, 160, 218, 219), this.room(GV.length), this.buf.set(GV, this.at), this.at += GV.length
+      string(ii) {
+        const ui = mi.encode(ii);
+        this.head(ui.length, 217, 160, 218, 219), this.room(ui.length), this.buf.set(ui, this.at), this.at += ui.length
       }
-      head(VV, GV, FV, kV, iV) {
-        FV >= 0 && VV < (160 === FV ? 32 : 16) ? this.u8(FV | VV) : GV !== kV && VV < 256 ? (this.u8(GV), this.u8(VV)) : VV < 65536 ? (this.u8(kV), this.u16(VV)) : (this.u8(iV), this.u32(VV))
+      head(ii, ui, Ui, ei, Ri) {
+        Ui >= 0 && ii < (160 === Ui ? 32 : 16) ? this.u8(Ui | ii) : ui !== ei && ii < 256 ? (this.u8(ui), this.u8(ii)) : ii < 65536 ? (this.u8(ei), this.u16(ii)) : (this.u8(Ri), this.u32(ii))
       }
-      room(VV) {
-        if (this.at + VV <= this.buf.length) return;
-        let GV = 2 * this.buf.length;
-        for (; GV < this.at + VV;) GV *= 2;
-        const FV = new Uint8Array(GV);
-        FV.set(this.buf.subarray(0, this.at)), this.buf = FV, this.view = new DataView(FV.buffer)
+      room(ii) {
+        if (this.at + ii <= this.buf.length) return;
+        let ui = 2 * this.buf.length;
+        for (; ui < this.at + ii;) ui *= 2;
+        const Ui = new Uint8Array(ui);
+        Ui.set(this.buf.subarray(0, this.at)), this.buf = Ui, this.view = new DataView(Ui.buffer)
       }
-      u8(VV) {
-        this.room(1), this.buf[this.at++] = VV
+      u8(ii) {
+        this.room(1), this.buf[this.at++] = ii
       }
-      u16(VV) {
-        this.room(2), this.view.setUint16(this.at, VV, !1), this.at += 2
+      u16(ii) {
+        this.room(2), this.view.setUint16(this.at, ii, !1), this.at += 2
       }
-      u32(VV) {
-        this.room(4), this.view.setUint32(this.at, VV, !1), this.at += 4
+      u32(ii) {
+        this.room(4), this.view.setUint32(this.at, ii, !1), this.at += 4
       }
     }
   },
-  55206: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      joinRoom: () => XV,
-      leaveHeldSeat: () => gV,
-      resumeRoom: () => LV
+  55508: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      joinRoom: () => Si,
+      leaveHeldSeat: () => zi,
+      resumeRoom: () => Di
     });
-    var kV = FV(453),
-      iV = FV(1591),
-      lV = FV(9662),
-      fV = FV(43974),
-      KV = FV(7861),
-      yV = FV(41835),
-      IV = FV(44160);
-    const dV = Uint8Array.of(13, ...(0, fV.i)(kV.h));
-    async function XV(VV, GV) {
-      let FV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var ei = Ui(433),
+      Ri = Ui(1495),
+      Wi = Ui(9859),
+      mi = Ui(43952),
+      li = Ui(8120),
+      Gi = Ui(41921),
+      Ii = Ui(44137);
+    const vi = Uint8Array.of(13, ...(0, mi.d)(ei.e));
+    async function Si(ii, ui) {
+      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await MV(VV, GV, FV)
-      } catch (iV) {
-        var kV;
-        const lV = await (null === (kV = GV.optionsAfterRefusal) || void 0 === kV ? void 0 : kV.call(GV, iV));
-        if (!lV) throw iV;
-        return MV(VV, {
-          ...GV,
-          joinOptions: lV
+        return await Pi(ii, ui, Ui)
+      } catch (Ri) {
+        var ei;
+        const Wi = await (null === (ei = ui.optionsAfterRefusal) || void 0 === ei ? void 0 : ei.call(ui, Ri));
+        if (!Wi) throw Ri;
+        return Pi(ii, {
+          ...ui,
+          joinOptions: Wi
         }, {
-          ...FV,
+          ...Ui,
           early: void 0
         })
       }
     }
-    async function MV(VV, GV, FV) {
-      var kV, lV;
+    async function Pi(ii, ui, Ui) {
+      var ei, Wi;
       const {
-        signal: fV
-      } = FV, KV = () => (0, IV.e)(GV.endpoint, GV.roomName, GV.joinOptions, FV), {
-        early: yV
-      } = FV, dV = yV ? null !== (kV = await yV.take(fV)) && void 0 !== kV ? kV : await yV.reserveInstead(KV, fV) : await KV();
-      return (0, iV.t)(fV), null === (lV = VV.seatTaken) || void 0 === lV || lV.call(VV, dV), eV(VV, GV.endpoint, dV, FV, !1)
+        signal: mi
+      } = Ui, li = () => (0, Ii.j)(ui.endpoint, ui.roomName, ui.joinOptions, Ui), {
+        early: Gi
+      } = Ui, vi = Gi ? null !== (ei = await Gi.take(mi)) && void 0 !== ei ? ei : await Gi.reserveInstead(li, mi) : await li();
+      return (0, Ri.n)(mi), null === (Wi = ii.seatTaken) || void 0 === Wi || Wi.call(ii, vi), Qi(ii, ui.endpoint, vi, Ui, !1)
     }
-    async function LV(VV, GV, FV, kV) {
-      let lV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const fV = await (0, IV.d)(GV, FV, kV, lV);
-      return (0, iV.t)(lV.signal), eV(VV, GV, fV, lV, !0)
-    }
-
-    function jV(VV, GV, FV) {
-      const kV = (0, IV.h)(VV, GV);
-      return FV.createSocket ? FV.createSocket(kV) : new WebSocket(kV)
+    async function Di(ii, ui, Ui, ei) {
+      let Wi = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const mi = await (0, Ii.f)(ui, Ui, ei, Wi);
+      return (0, Ri.n)(Wi.signal), Qi(ii, ui, mi, Wi, !0)
     }
 
-    function RV(VV, GV, FV) {
-      var kV;
-      let iV = !1;
-      return (null !== (kV = VV.setTimer) && void 0 !== kV ? kV : (VV, GV) => {
-        setTimeout(VV, GV)
+    function Zi(ii, ui, Ui) {
+      const ei = (0, Ii.l)(ii, ui);
+      return Ui.createSocket ? Ui.createSocket(ei) : new WebSocket(ei)
+    }
+
+    function Xi(ii, ui, Ui) {
+      var ei;
+      let Ri = !1;
+      return (null !== (ei = ii.setTimer) && void 0 !== ei ? ei : (ii, ui) => {
+        setTimeout(ii, ui)
       })((() => {
-        iV || GV()
-      }), FV), () => {
-        iV = !0
+        Ri || ui()
+      }), Ui), () => {
+        Ri = !0
       }
     }
-    async function eV(VV, GV, FV, kV, fV) {
+    async function Qi(ii, ui, Ui, ei, mi) {
       const {
-        signal: IV
-      } = kV, XV = jV(GV, FV, kV);
-      let MV = !1,
-        LV = null,
-        eV = null;
-      const gV = [];
-      let YV = !1,
-        wV = !1;
-      const oV = VV => {
-        var GV;
-        wV = !0, null === (GV = eV) || void 0 === GV || GV.reject(new yV.c("the room socket closed before the resume", "closed", VV.code))
+        signal: Ii
+      } = ei, Si = Zi(ui, Ui, ei);
+      let Pi = !1,
+        Di = null,
+        Qi = null;
+      const zi = [];
+      let Yi = !1,
+        di = !1;
+      const si = ii => {
+        var ui;
+        di = !0, null === (ui = Qi) || void 0 === ui || ui.reject(new Gi.d("the room socket closed before the resume", "closed", ii.code))
       };
-      fV && XV.addEventListener("close", oV);
-      const OV = (VV, GV) => {
-          var FV;
-          if (VV === (fV ? KV.P.Resumed : KV.P.Activated)) YV = !0, null === (FV = eV) || void 0 === FV || FV.resolve();
-          else if (!fV || VV !== KV.P.ResumeRefused && VV !== KV.P.Activated)
-            if (VV === KV.P.Error) {
-              var kV;
-              null === (kV = eV) || void 0 === kV || kV.reject(new yV.c(`the room refused the join (code ${GV})`, "roomError", GV))
+      mi && Si.addEventListener("close", si);
+      const Oi = (ii, ui) => {
+          var Ui;
+          if (ii === (mi ? li.W.Resumed : li.W.Activated)) Yi = !0, null === (Ui = Qi) || void 0 === Ui || Ui.resolve();
+          else if (!mi || ii !== li.W.ResumeRefused && ii !== li.W.Activated)
+            if (ii === li.W.Error) {
+              var ei;
+              null === (ei = Qi) || void 0 === ei || ei.reject(new Gi.d(`the room refused the join (code ${ui})`, "roomError", ui))
             } else {
-              var iV;
-              null === (iV = eV) || void 0 === iV || iV.reject(new yV.c("the room socket closed before the join", "closed", GV, null, MV))
+              var Ri;
+              null === (Ri = Qi) || void 0 === Ri || Ri.reject(new Gi.d("the room socket closed before the join", "closed", ui, null, Pi))
             }
           else {
-            var lV;
-            null === (lV = eV) || void 0 === lV || lV.reject(new yV.n("the core refused the resume: it held no game"))
+            var Wi;
+            null === (Wi = Qi) || void 0 === Wi || Wi.reject(new Gi.r("the core refused the resume: it held no game"))
           }
         },
-        tV = VV.onConnection(((VV, GV, FV) => {
-          null === LV ? gV.push([VV, GV, FV]) : VV === LV && OV(GV, FV)
+        ti = ii.onConnection(((ii, ui, Ui) => {
+          null === Di ? zi.push([ii, ui, Ui]) : ii === Di && Oi(ui, Ui)
         })),
-        qV = VV.attachSocket(XV);
-      if (null === qV) throw tV(), new yV.c("the core could not take the room socket", "attach");
-      var AV;
-      (LV = qV, fV) && (null === (AV = kV.onAttached) || void 0 === AV || AV.call(kV));
-      const TV = fV ? null : new lV.b((() => {
-        var GV, FV;
-        null === (GV = VV.flushNet) || void 0 === GV || GV.call(VV), null === (FV = eV) || void 0 === FV || FV.reject(new lV.f(MV ? "socket" : "socket_unopened"))
+        Ti = ii.attachSocket(Si);
+      if (null === Ti) throw ti(), new Gi.d("the core could not take the room socket", "attach");
+      var qi;
+      (Di = Ti, mi) && (null === (qi = ei.onAttached) || void 0 === qi || qi.call(ei));
+      const gi = mi ? null : new Wi.e((() => {
+        var ui, Ui;
+        null === (ui = ii.flushNet) || void 0 === ui || ui.call(ii), null === (Ui = Qi) || void 0 === Ui || Ui.reject(new Wi.g(Pi ? "socket" : "socket_unopened"))
       }));
-      XV.addEventListener("open", (() => {
-        MV = !0, null === TV || void 0 === TV || TV.socketOpened()
+      Si.addEventListener("open", (() => {
+        Pi = !0, null === gi || void 0 === gi || gi.socketOpened()
       }), {
         once: !0
       });
-      let cV = !1;
-      const pV = () => {
-        if (cV) return;
-        if (cV = !0, tV(), fV && (XV.removeEventListener("close", oV), !YV && !(null !== IV && void 0 !== IV && IV.aborted && (0, iV.g)(IV) instanceof yV.o))) return void(wV || VV.closeSocket(qV));
-        YV && VV.leaveRoom(qV) || VV.sendRaw(qV, yV.i) ? RV(kV, (() => {
-          VV.closeSocket(qV)
-        }), yV.d) : VV.closeSocket(qV)
+      let ri = !1;
+      const ki = () => {
+        if (ri) return;
+        if (ri = !0, ti(), mi && (Si.removeEventListener("close", si), !Yi && !(null !== Ii && void 0 !== Ii && Ii.aborted && (0, Ri.f)(Ii) instanceof Gi.t))) return void(di || ii.closeSocket(Ti));
+        Yi && ii.leaveRoom(Ti) || ii.sendRaw(Ti, Gi.m) ? Xi(ei, (() => {
+          ii.closeSocket(Ti)
+        }), Gi.f) : ii.closeSocket(Ti)
       };
       try {
-        await new Promise(((GV, FV) => {
-          const kV = () => {
-            var GV;
-            fV && (null === (GV = VV.flushNet) || void 0 === GV || GV.call(VV));
-            FV((0, iV.g)(IV))
+        await new Promise(((ui, Ui) => {
+          const ei = () => {
+            var ui;
+            mi && (null === (ui = ii.flushNet) || void 0 === ui || ui.call(ii));
+            Ui((0, Ri.f)(Ii))
           };
-          null === IV || void 0 === IV || IV.addEventListener("abort", kV, {
+          null === Ii || void 0 === Ii || Ii.addEventListener("abort", ei, {
             once: !0
-          }), eV = {
+          }), Qi = {
             resolve: () => {
-              null === IV || void 0 === IV || IV.removeEventListener("abort", kV), GV()
+              null === Ii || void 0 === Ii || Ii.removeEventListener("abort", ei), ui()
             },
-            reject: VV => {
-              null === IV || void 0 === IV || IV.removeEventListener("abort", kV), FV(VV)
+            reject: ii => {
+              null === Ii || void 0 === Ii || Ii.removeEventListener("abort", ei), Ui(ii)
             }
           };
-          for (const [VV, iV, lV] of gV.splice(0)) VV === LV && OV(iV, lV)
-        })), null === TV || void 0 === TV || TV.answered()
-      } catch (aV) {
-        throw pV(), aV
+          for (const [ii, Ri, Wi] of zi.splice(0)) ii === Di && Oi(Ri, Wi)
+        })), null === gi || void 0 === gi || gi.answered()
+      } catch (ji) {
+        throw ki(), ji
       } finally {
-        null === TV || void 0 === TV || TV.stop()
+        null === gi || void 0 === gi || gi.stop()
       }
-      fV && XV.removeEventListener("close", oV);
+      mi && Si.removeEventListener("close", si);
       return {
-        conn: qV,
-        seat: FV,
-        leave: pV,
+        conn: Ti,
+        seat: Ui,
+        leave: ki,
         detach: () => {
-          cV = !0, tV()
+          ri = !0, ti()
         },
-        endJoinAd: () => !cV && VV.sendRaw(qV, dV)
+        endJoinAd: () => !ri && ii.sendRaw(Ti, vi)
       }
     }
-    async function gV(VV, GV, FV) {
-      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function zi(ii, ui, Ui) {
+      let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const iV = jV(VV, await (0, IV.d)(VV, GV, FV, kV), kV);
-        iV.binaryType = "arraybuffer", await new Promise((VV => {
-          const GV = RV(kV, (() => {
-            iV.close(), VV()
-          }), yV.d);
-          iV.addEventListener("open", (() => {
-            iV.send(yV.i)
-          })), iV.addEventListener("close", (() => {
-            GV(), VV()
+        const Ri = Zi(ii, await (0, Ii.f)(ii, ui, Ui, ei), ei);
+        Ri.binaryType = "arraybuffer", await new Promise((ii => {
+          const ui = Xi(ei, (() => {
+            Ri.close(), ii()
+          }), Gi.f);
+          Ri.addEventListener("open", (() => {
+            Ri.send(Gi.m)
+          })), Ri.addEventListener("close", (() => {
+            ui(), ii()
           }))
         }))
-      } catch (iV) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", iV)
+      } catch (Ri) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Ri)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

@@ -1,3 +1,687 @@
+.CharCustomisationBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner {
+  --charItemsWidth: min(46rem, 60%);
+  align-items: stretch;
+  display: flex;
+  flex-grow: 1;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper {
+  background: rgba(23, 29, 51, .6);
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 100%;
+  isolation: isolate;
+  overflow-y: auto;
+  padding-bottom: calc(1rem + var(--notchBottom));
+  position: relative;
+  scroll-padding-bottom: var(--notchBottom);
+  scrollbar-gutter: stable;
+  width: var(--charItemsWidth)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 40rem;
+  padding: 0 1.4rem 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection.CharCustomisationSectionPending {
+  min-height: 40rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading {
+  align-items: center;
+  background-color: #222c4d;
+  border-bottom: .2rem solid hsla(0, 0%, 96%, .1);
+  color: #ffb914;
+  display: flex;
+  font-size: 1.8rem;
+  gap: .6rem;
+  margin: 0 0 .5rem;
+  padding: .6rem .25rem;
+  position: sticky;
+  top: calc(var(--tabbedMenuCornerClear, 0px)*-1);
+  z-index: 2
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationFirstPersonToggle {
+  align-items: center;
+  color: #d2d2d2;
+  cursor: pointer;
+  display: flex;
+  font-size: .7em;
+  gap: .6rem;
+  margin-left: auto
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader {
+  align-items: center;
+  background-color: #2e3a66;
+  color: #ffb914;
+  display: flex;
+  gap: .5rem;
+  margin-bottom: .5rem;
+  padding: .5rem 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader .GoldButton {
+  margin-left: 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader .GoldButton .ButtonBody {
+  padding: .3rem .5rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary {
+  background-color: rgba(57, 73, 128, .4);
+  border: .3rem solid #394980;
+  box-sizing: border-box;
+  color: #ffb914;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  margin-bottom: .5rem;
+  padding: .5rem .75rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary .EmoteLoadoutSummaryText {
+  font-size: 1.4rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary .EmoteLoadoutSummaryHint {
+  color: #d2d2d2;
+  font-size: 1.1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions {
+  align-items: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  padding-bottom: 1rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions .GoldButton {
+  flex: 1 1 10rem;
+  font-size: 1.1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions .GoldButton .ButtonBody {
+  white-space: normal
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationGroup {
+  background-color: rgba(57, 73, 128, .4);
+  border: .3rem solid #394980;
+  font-size: .8rem;
+  margin-bottom: .5rem;
+  overflow: hidden;
+  position: relative
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationGroup .CharCustomisationGroupLabel {
+  color: #ffb914;
+  font-size: 1.5rem;
+  font-weight: 800;
+  padding: .4rem .75rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems {
+  grid-gap: .5rem;
+  align-items: center;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(6, minmax(0, 1fr))
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems.CharCustomisationSectionItemsWide {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems+.CharCustomisationSectionItems {
+  margin-top: .5rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper {
+  margin: 0;
+  width: auto
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.CharCustomPartWrapperProfileEffect {
+  box-sizing: border-box;
+  height: 4rem;
+  padding: .3rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper {
+  align-items: center;
+  background-color: rgba(179, 130, 14, .2);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: .3rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart .EmoteCustomPartIcon {
+  aspect-ratio: 1/1;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart .EmoteCustomPartLabel {
+  color: #ffce5b;
+  font-size: 1rem;
+  text-align: center
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer {
+  align-items: stretch;
+  display: flex;
+  height: 2.5rem;
+  justify-content: center;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartSlotBadge {
+  align-items: center;
+  background-color: #ffb914;
+  color: #2e3a66;
+  display: flex;
+  font-size: 1rem;
+  justify-content: center;
+  padding: 0 .3rem;
+  pointer-events: none;
+  width: 1.5rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle {
+  align-items: center;
+  background-color: #ffb914;
+  border: none;
+  color: #2e3a66;
+  cursor: pointer;
+  display: flex;
+  flex-grow: 1;
+  font-size: 1.2rem;
+  justify-content: center;
+  transition: transform .1s, background-color .1s
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleEquipped {
+  background-color: #e94646
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled {
+  cursor: not-allowed;
+  opacity: .4
+}
+
+@media(hover:hover) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled:hover {
+    transform: none
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled.pad-focused {
+  transform: none
+}
+
+@media(hover:none) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled:active {
+    transform: none
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper {
+  align-items: center;
+  border: .2rem solid transparent;
+  cursor: pointer;
+  display: flex;
+  height: 7rem;
+  justify-content: center;
+  margin: .5rem;
+  position: relative;
+  transition: transform .1s, background-color .1s, border-color .1s;
+  width: 7rem
+}
+
+@media(hover:hover) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper:hover {
+    transform: scale(1.05)
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.pad-focused {
+  transform: scale(1.05)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.SelectedCharCustomPartWrapper {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.TryingOnCharCustomPartWrapper {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914;
+  border-style: dashed
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.DisabledCharCustomPartWrapper {
+  filter: brightness(.5)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon {
+  color: #ffb914;
+  font-size: 2rem;
+  opacity: .7;
+  position: absolute;
+  right: 50%;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  top: 50%;
+  transform: translate(50%, -50%)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon .svg-inline--fa,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon .svg-inline--fa path:only-of-type,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon {
+  bottom: .3rem;
+  color: #fff;
+  font-size: 1.1rem;
+  position: absolute;
+  right: .3rem;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon .svg-inline--fa,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon .svg-inline--fa path:only-of-type,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPart {
+  height: 85%;
+  width: 85%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPart.CharCustomProfileEffect {
+  height: 100%;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid {
+  grid-gap: .5rem;
+  box-sizing: border-box;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(4, 1fr);
+  padding: .5rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard {
+  align-items: center;
+  border: .2rem solid transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  position: relative;
+  transition: transform .15s, border-color .15s, background-color .15s
+}
+
+@media(hover:hover) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard:hover {
+    transform: scale(1.05)
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.pad-focused {
+  transform: scale(1.05)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.CharacterPresetCardActive {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.CharacterPresetCardTryingOn {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914;
+  border-style: dashed
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon {
+  color: #ffb914;
+  font-size: 2.4rem;
+  opacity: .7;
+  position: absolute;
+  right: 50%;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  top: 50%;
+  transform: translate(50%, -50%)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon .svg-inline--fa,
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon .svg-inline--fa path:only-of-type,
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .CharacterPresetCardPreview {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 10rem;
+  width: 8rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn {
+  inset: 0;
+  position: absolute
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPiecePanel {
+  left: calc(var(--charItemsWidth) + 1rem);
+  max-height: calc(100% - 2rem - var(--notchBottom));
+  position: absolute;
+  top: calc(50% - var(--notchBottom)/2);
+  transform: translateY(-50%)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions {
+  bottom: calc(1rem + var(--notchBottom));
+  display: flex;
+  justify-content: flex-end;
+  left: calc(var(--charItemsWidth) + 1rem);
+  pointer-events: none;
+  position: absolute;
+  right: 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions .CharCustomisationGet {
+  font-size: 1.25rem;
+  min-width: 0;
+  pointer-events: auto
+}
+
+@media(pointer:coarse) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions .CharCustomisationGet {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreview {
+  align-items: center;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  left: 0;
+  min-height: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  width: calc(100% + var(--charItemsWidth))
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewFallback {
+  font-size: 5rem
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .CharCustomisationBody .CharCustomisationBodyInner {
+    --charItemsWidth: min(calc(11.2rem + 1.5vmin), 60%)
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper {
+    overflow-x: hidden
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection {
+    padding-left: .9rem;
+    padding-right: .9rem
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading {
+    font-size: 1.4rem
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading.CharCustomisationSectionHeadingSwitch {
+    flex-wrap: wrap
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationFirstPersonToggle {
+    flex-basis: 100%;
+    justify-content: space-between;
+    margin-left: 0
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems,
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems.CharCustomisationSectionItemsWide {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper {
+    justify-self: center
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper,
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper {
+    width: 7rem
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.CharCustomPartWrapperProfileEffect {
+    width: 100%
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid {
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
+.SavedOutfits .SavedOutfitSlot {
+  display: grid;
+  position: relative
+}
+
+.SavedOutfits.CharCustomisationGroup .CharacterPresetsGrid.SavedOutfitsGrid {
+  padding-top: 1.75rem
+}
+
+.SavedOutfits .SavedOutfitDeleteButton {
+  background: none;
+  border: none;
+  bottom: calc(100% - .5rem);
+  box-sizing: content-box;
+  color: inherit;
+  color: #d2d2d2;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.2rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  line-height: 1;
+  margin: 0;
+  padding: .4rem .65rem;
+  position: absolute;
+  right: .4rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  z-index: 1
+}
+
+@media(hover:hover) {
+  .SavedOutfits .SavedOutfitDeleteButton:hover {
+    color: #f39898
+  }
+}
+
+.SavedOutfits .SavedOutfitDeleteButton.pad-focused {
+  color: #f39898
+}
+
+@media(hover:none) {
+  .SavedOutfits .SavedOutfitDeleteButton:active {
+    color: #f39898
+  }
+}
+
+@media(pointer:coarse) {
+  .SavedOutfits .SavedOutfitDeleteButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(1.2rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .SavedOutfits.CharCustomisationGroup .CharacterPresetsGrid.SavedOutfitsGrid {
+    padding-top: .5rem
+  }
+
+  .SavedOutfits .SavedOutfitSlot.SavedOutfitSlotFilled {
+    padding-right: 2rem
+  }
+
+  .SavedOutfits .SavedOutfitDeleteButton {
+    bottom: auto;
+    right: .25rem;
+    top: .4rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
+  .SavedOutfits .SavedOutfitDeleteButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .SavedOutfits .SavedOutfitSlot:hover .SavedOutfitCard {
+    transform: scale(1.05)
+  }
+}
+
+.SavedOutfits .SavedOutfitSlot.pad-focused .SavedOutfitCard {
+  transform: scale(1.05)
+}
+
+.SavedOutfits .SavedOutfitCard {
+  font-size: 1rem;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 10rem;
+  overflow: hidden
+}
+
+.SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
+  color: #d2d2d2
+}
+
+.SavedOutfits .SavedOutfitCard .SavedOutfitCardPicture {
+  font-size: 4rem;
+  isolation: isolate;
+  padding-bottom: .34em
+}
+
+.SavedOutfits .SavedOutfitCard .SecondaryButton {
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .SavedOutfits .SavedOutfitCard .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
+    min-height: 0;
+    padding: .5rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
+  .SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.RankLockedCosmeticPopup .RankLockedCosmeticPicture {
+  align-items: center;
+  background-color: #3c4b68;
+  display: flex;
+  height: 8rem;
+  justify-content: center;
+  margin: 1rem auto;
+  width: 8rem
+}
+
+.RankLockedCosmeticPopup .RankLockedCosmeticPicture .CharCustomPart {
+  height: 85%;
+  width: 85%
+}
+
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -97,527 +781,74 @@
   }
 }
 
-.GameBackgroundScreen.GemsBoughtScreen {
-  z-index: 22
-}
-
-.GemsBought {
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28147,141,233%29%27 stop-opacity=%270.5%27/><stop offset=%271%27 stop-color=%27rgb%28147,141,233%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
-  --pileGlow: rgba(243, 138, 182, .18);
-  --ring: #6b62e1;
-  color: #fff;
-  inset: 0;
-  overflow: hidden;
-  position: fixed;
-  text-align: center;
-  -webkit-user-select: none;
-  user-select: none
-}
-
-.GemsBought.GemsBought_tier2,
-.GemsBought.GemsBought_tier3 {
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28164,158,236%29%27 stop-opacity=%270.55%27/><stop offset=%271%27 stop-color=%27rgb%28164,158,236%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
-  --pileGlow: rgba(243, 138, 182, .28)
-}
-
-.GemsBought.GemsBought_tier4,
-.GemsBought.GemsBought_tier5 {
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
-  --pileGlow: rgba(243, 138, 182, .4);
-  --ring: #ffce5b
-}
-
-.GemsBought .GemsBoughtBackdrop {
-  animation: gemsBoughtFade .25s ease-out both;
-  background: radial-gradient(circle at 50% 42%, #1c4d8f 0, transparent 60%), #171d33;
-  inset: 0;
-  position: absolute
-}
-
-.GemsBought .GemsBoughtStage {
-  contain: layout;
-  height: min(46vmin, 17rem);
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: 40%;
-  translate: -50% -50%;
-  width: min(46vmin, 17rem)
-}
-
-.GemsBought .GemsBoughtRays {
-  background: var(--rays) center/100% 100%;
-  height: 260%;
-  left: 50%;
-  opacity: 0;
-  position: absolute;
-  top: 50%;
-  translate: -50% -50%;
-  width: 260%
-}
-
-.GemsBought .GemsBoughtGlow {
-  background: radial-gradient(closest-side, var(--pileGlow), transparent);
-  inset: -15%;
-  position: absolute
-}
-
-.GemsBought .GemsBoughtRing {
-  background: radial-gradient(closest-side, transparent 62%, var(--ring) 72%, #fff 76%, transparent 86%);
-  inset: 0;
-  opacity: 0;
-  position: absolute
-}
-
-.GemsBought .GemsBoughtShards {
-  left: 50%;
-  position: absolute;
-  top: 50%
-}
-
-.GemsBought .GemsBoughtShard {
-  height: 1.6rem;
-  left: 0;
-  margin: -.8rem 0 0 -.8rem;
-  position: absolute;
-  rotate: var(--angle);
-  top: 0;
-  width: 1.6rem
-}
-
-.GemsBought .GemsBoughtShard .PremiumCurrencyIcon {
-  display: block;
-  height: 100%;
-  opacity: 0;
-  rotate: calc(var(--angle)*-1);
-  width: 100%
-}
-
-.GemsBought .GemsBoughtPileDrop {
-  bottom: 0;
-  left: 50%;
-  opacity: 0;
-  position: absolute;
-  transform-origin: 50% 100%;
-  translate: -50% 0
-}
-
-.GemsBought .GemsBoughtPile {
-  display: block;
-  filter: drop-shadow(0 .6rem 1.2rem rgba(23, 29, 51, .6));
-  height: min(34vmin, 12rem);
-  max-width: calc(min(46vmin, 17rem)*1.6);
-  width: auto
-}
-
-.GemsBought .GemsBoughtText {
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: calc(40% + min(46vmin, 17rem)*.5 + .6rem);
-  translate: -50% 0;
-  width: min(90vw, 26rem)
-}
-
-.GemsBought .GemsBoughtTitle {
-  font-size: 1.4rem;
-  opacity: 0
-}
-
-.GemsBought .GemsBoughtAmount {
-  font-feature-settings: "tnum";
+.CharCustomisationPiecePanel {
   align-items: center;
-  color: #ffce5b;
-  display: inline-flex;
-  font-size: 3.6rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  gap: .6rem;
-  isolation: isolate;
-  line-height: 1;
-  margin-top: .2rem;
-  position: relative;
-  text-shadow: -2px -2px 0 #b3820e, -2px -1px 0 #b3820e, -2px 0 0 #b3820e, -2px 1px 0 #b3820e, -2px 2px 0 #b3820e, -1px -2px 0 #b3820e, -1px -1px 0 #b3820e, -1px 0 0 #b3820e, -1px 1px 0 #b3820e, -1px 2px 0 #b3820e, 0 -2px 0 #b3820e, 0 -1px 0 #b3820e, 0 0 0 #b3820e, 0 1px 0 #b3820e, 0 2px 0 #b3820e, 1px -2px 0 #b3820e, 1px -1px 0 #b3820e, 1px 0 0 #b3820e, 1px 1px 0 #b3820e, 1px 2px 0 #b3820e, 2px -2px 0 #b3820e, 2px -1px 0 #b3820e, 2px 0 0 #b3820e, 2px 1px 0 #b3820e, 2px 2px 0 #b3820e
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  max-height: 100%;
+  padding: .5rem
 }
 
-.GemsBought .GemsBoughtAmount .svg-inline--fa,
-.GemsBought .GemsBoughtAmount.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.GemsBought .GemsBoughtAmount .svg-inline--fa path:only-of-type,
-.GemsBought .GemsBoughtAmount.svg-inline--fa path:only-of-type {
-  stroke: #b3820e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.GemsBought .GemsBoughtAmount {
-  opacity: 0
-}
-
-.GemsBought .GemsBoughtAmount .PremiumCurrencyIcon {
-  height: 3rem;
-  width: 3rem
-}
-
-.GemsBought .GemsBoughtAmountFlash {
-  background: radial-gradient(closest-side, var(--pileGlow), transparent);
-  inset: -40% -15%;
-  opacity: 0;
-  position: absolute;
-  z-index: -1
-}
-
-.GemsBought.GemsBoughtBig .GemsBoughtAmountFlash {
-  background: radial-gradient(closest-side, rgba(255, 206, 91, .55), transparent)
-}
-
-.GemsBought .GemsBoughtName {
-  font-size: 1.3rem;
-  margin-top: .35rem;
-  opacity: 0
-}
-
-.GemsBought .GemsBoughtBonus {
-  font-size: 1rem;
-  margin: .8rem auto 0;
-  opacity: 0;
-  width: -moz-fit-content;
-  width: fit-content
-}
-
-.GemsBought .GemsBoughtFlyingGem {
-  height: 2rem;
-  left: 0;
-  margin: -1rem 0 0 -1rem;
-  opacity: .01;
-  pointer-events: none;
-  position: fixed;
-  top: 0;
-  width: 2rem;
-  will-change: transform, opacity
-}
-
-.GemsBought .GemsBoughtFlyingGem .PremiumCurrencyIcon {
-  display: block;
-  height: 100%;
-  width: 100%
-}
-
-.GemsBought .GemsBoughtWallet {
-  background: rgba(23, 29, 51, .92);
-  border: 2px solid #6b62e1;
-  opacity: .01;
-  padding: .35rem .8rem;
-  pointer-events: none;
-  position: fixed;
-  right: max(.8rem, env(safe-area-inset-right));
-  top: max(.8rem, env(safe-area-inset-top));
-  will-change: opacity
-}
-
-.GemsBought .GemsBoughtWallet .PremiumCurrencyAmountBalance {
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelIcon {
+  color: #ffb914;
+  flex-shrink: 0;
   font-size: 1.6rem
 }
 
-.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtWallet,
-.GemsBought.GemsBoughtOwnWallet.GemsBought_fly .GemsBoughtWallet {
-  opacity: 1;
-  transition: opacity .15s ease-out
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding: .2rem;
+  scrollbar-color: #3c4b68 transparent;
+  scrollbar-width: thin
 }
 
-.GemsBought .GemsBoughtTap {
-  background: none;
-  border: none;
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar-track {
+  background-color: transparent
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption {
+  border: .2rem solid #101010;
+  box-sizing: border-box;
   cursor: pointer;
-  inset: 0;
-  position: absolute
+  flex-shrink: 0;
+  height: 2.6rem;
+  padding: 0;
+  transition: transform .15s;
+  width: 2.6rem
 }
 
-.GemsBought.GemsBought_exit .GemsBoughtRays,
-.GemsBought.GemsBought_fly .GemsBoughtRays,
-.GemsBought.GemsBought_load .GemsBoughtRays,
-.GemsBought.GemsBought_show .GemsBoughtRays {
-  animation: gemsBoughtRaysTurn 2.4s cubic-bezier(.2, .9, .3, 1) both;
-  opacity: 1
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtRing,
-.GemsBought.GemsBought_fly .GemsBoughtRing,
-.GemsBought.GemsBought_load .GemsBoughtRing,
-.GemsBought.GemsBought_show .GemsBoughtRing {
-  animation: gemsBoughtRing .6s ease-out .24s both
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtRingSecond,
-.GemsBought.GemsBought_fly .GemsBoughtRingSecond,
-.GemsBought.GemsBought_load .GemsBoughtRingSecond,
-.GemsBought.GemsBought_show .GemsBoughtRingSecond {
-  animation-delay: .36s
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtShard .PremiumCurrencyIcon,
-.GemsBought.GemsBought_fly .GemsBoughtShard .PremiumCurrencyIcon,
-.GemsBought.GemsBought_load .GemsBoughtShard .PremiumCurrencyIcon,
-.GemsBought.GemsBought_show .GemsBoughtShard .PremiumCurrencyIcon {
-  animation: gemsBoughtShard .9s cubic-bezier(.2, .9, .3, 1) calc(.24s + var(--delay)) both
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtPileDrop,
-.GemsBought.GemsBought_fly .GemsBoughtPileDrop,
-.GemsBought.GemsBought_load .GemsBoughtPileDrop,
-.GemsBought.GemsBought_show .GemsBoughtPileDrop {
-  animation: gemsBoughtDrop .34s both;
-  opacity: 1
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtTitle,
-.GemsBought.GemsBought_fly .GemsBoughtTitle,
-.GemsBought.GemsBought_load .GemsBoughtTitle,
-.GemsBought.GemsBought_show .GemsBoughtTitle {
-  animation: gemsBoughtRise .35s cubic-bezier(.2, .9, .3, 1) .2s both;
-  opacity: 1
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtAmount,
-.GemsBought.GemsBought_fly .GemsBoughtAmount,
-.GemsBought.GemsBought_load .GemsBoughtAmount,
-.GemsBought.GemsBought_show .GemsBoughtAmount {
-  animation: gemsBoughtStamp .4s cubic-bezier(.2, .9, .3, 1) .34s both;
-  opacity: 1
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtAmountFlash,
-.GemsBought.GemsBought_fly .GemsBoughtAmountFlash,
-.GemsBought.GemsBought_load .GemsBoughtAmountFlash,
-.GemsBought.GemsBought_show .GemsBoughtAmountFlash {
-  animation: gemsBoughtFlash .32s ease-out .54s both
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtName,
-.GemsBought.GemsBought_fly .GemsBoughtName,
-.GemsBought.GemsBought_load .GemsBoughtName,
-.GemsBought.GemsBought_show .GemsBoughtName {
-  animation: gemsBoughtRise .35s cubic-bezier(.2, .9, .3, 1) .6s both;
-  opacity: 1
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtBonus,
-.GemsBought.GemsBought_fly .GemsBoughtBonus,
-.GemsBought.GemsBought_load .GemsBoughtBonus,
-.GemsBought.GemsBought_show .GemsBoughtBonus {
-  animation: gemsBoughtStamp .34s cubic-bezier(.2, .9, .3, 1) .72s both;
-  opacity: 1
-}
-
-.GemsBought .GemsBoughtAmount,
-.GemsBought .GemsBoughtAmountFlash,
-.GemsBought .GemsBoughtBackdrop,
-.GemsBought .GemsBoughtBonus,
-.GemsBought .GemsBoughtName,
-.GemsBought .GemsBoughtPileDrop,
-.GemsBought .GemsBoughtRays,
-.GemsBought .GemsBoughtRing,
-.GemsBought .GemsBoughtShard .PremiumCurrencyIcon,
-.GemsBought .GemsBoughtStage,
-.GemsBought .GemsBoughtText,
-.GemsBought .GemsBoughtTitle {
-  will-change: transform, opacity
-}
-
-.GemsBought.GemsBought_load :not(.GemsBoughtBackdrop) {
-  animation-play-state: paused !important
-}
-
-.GemsBought.GemsBought_load .GemsBoughtRing {
-  animation-fill-mode: forwards
-}
-
-.GemsBought.GemsBoughtBig.GemsBought_show .GemsBoughtStage,
-.GemsBought.GemsBoughtBig.GemsBought_show .GemsBoughtText {
-  animation: gemsBoughtKick .12s ease-out .56s
-}
-
-.GemsBought.GemsBought_fly .GemsBoughtStage,
-.GemsBought.GemsBought_fly .GemsBoughtText {
-  opacity: 0;
-  transform: translateY(-1.5rem) scale(.92);
-  transition: opacity .14s ease-in, transform .26s ease-in
-}
-
-.GemsBought.GemsBought_fly .GemsBoughtBackdrop {
-  opacity: 0;
-  transition: opacity .3s ease-in .12s
-}
-
-.GemsBought.GemsBought_exit {
-  opacity: 0;
-  transition: opacity .26s ease-in
-}
-
-.GemsBought.GemsBought_exit .GemsBoughtStage,
-.GemsBought.GemsBought_exit .GemsBoughtText {
-  transform: translateY(-1.5rem) scale(.92);
-  transition: transform .26s ease-in
-}
-
-.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtBackdrop,
-.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtStage,
-.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtText {
-  opacity: 0;
-  transition: none
-}
-
-@media(prefers-reduced-motion:reduce) {
-
-  .GemsBought.GemsBought_exit *,
-  .GemsBought.GemsBought_exit .GemsBoughtBackdrop,
-  .GemsBought.GemsBought_show *,
-  .GemsBought.GemsBought_show .GemsBoughtBackdrop {
-    animation: none !important;
-    transition: none !important
-  }
-
-  .GemsBought.GemsBought_exit .GemsBoughtRing,
-  .GemsBought.GemsBought_exit .GemsBoughtShards,
-  .GemsBought.GemsBought_show .GemsBoughtRing,
-  .GemsBought.GemsBought_show .GemsBoughtShards {
-    opacity: 0
+@media(hover:hover) {
+  .CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption:hover {
+    transform: scale(1.1)
   }
 }
 
-@keyframes gemsBoughtFade {
-  0% {
-    opacity: 0
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption.pad-focused {
+  transform: scale(1.1)
+}
+
+@media(hover:none) {
+  .CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption:active {
+    transform: scale(1.1)
   }
 }
 
-@keyframes gemsBoughtRaysTurn {
-  0% {
-    opacity: 0;
-    rotate: -50deg;
-    scale: .6
-  }
-
-  20% {
-    opacity: 1
-  }
-}
-
-@keyframes gemsBoughtRing {
-  0% {
-    opacity: 1;
-    scale: .3
-  }
-
-  to {
-    opacity: 0;
-    scale: 1.8
-  }
-}
-
-@keyframes gemsBoughtShard {
-  0% {
-    opacity: 0;
-    scale: .4;
-    translate: 0 0
-  }
-
-  15% {
-    opacity: 1;
-    scale: 1
-  }
-
-  70% {
-    opacity: 1
-  }
-
-  to {
-    opacity: 0;
-    scale: .5;
-    translate: calc(min(38vmin, 15rem)*var(--reach)*var(--reachScale)) 0
-  }
-}
-
-@keyframes gemsBoughtDrop {
-  0% {
-    animation-timing-function: cubic-bezier(.55, 0, 1, .45);
-    opacity: .01;
-    scale: .9;
-    translate: -50% -16vmin
-  }
-
-  70% {
-    animation-timing-function: ease-out;
-    opacity: 1;
-    scale: 1.12 .86;
-    translate: -50% 0
-  }
-
-  85% {
-    animation-timing-function: ease-out;
-    scale: .96 1.05
-  }
-
-  to {
-    scale: 1;
-    translate: -50% 0
-  }
-}
-
-@keyframes gemsBoughtRise {
-  0% {
-    opacity: 0;
-    translate: 0 .8rem
-  }
-}
-
-@keyframes gemsBoughtStamp {
-  0% {
-    opacity: 0;
-    scale: var(--stampFrom)
-  }
-
-  60% {
-    opacity: 1;
-    scale: .92
-  }
-
-  to {
-    scale: 1
-  }
-}
-
-@keyframes gemsBoughtFlash {
-  0% {
-    opacity: 0;
-    scale: .6
-  }
-
-  25% {
-    opacity: 1
-  }
-
-  to {
-    opacity: 0;
-    scale: 1.35
-  }
-}
-
-@keyframes gemsBoughtKick {
-  50% {
-    transform: translateY(3px)
-  }
-}
-
-@media(max-height:500px) {
-  .GemsBought .GemsBoughtStage {
-    top: 33%
-  }
-
-  .GemsBought .GemsBoughtText {
-    top: calc(33% + min(46vmin, 17rem)*.5 + .4rem)
-  }
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption.CosmeticColorOptionSelected {
+  border: .25rem solid #ffb914
 }

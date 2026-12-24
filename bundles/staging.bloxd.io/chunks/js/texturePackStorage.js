@@ -1,72 +1,72 @@
-export const id = 78;
-export const ids = [78];
+export const id = 79;
+export const ids = [79];
 export const modules = {
-  39519: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      announceStoredTexturePack: () => iV.b,
-      takeOneShotTexturePack: () => kV.g
+  39534: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      announceStoredTexturePack: () => Ri.d,
+      takeOneShotTexturePack: () => ei.g
     });
-    var kV = FV(39525),
-      iV = FV(39528)
+    var ei = Ui(39539),
+      Ri = Ui(39546)
   },
-  39528: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => iV,
-      c: () => lV
+  39546: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Ri,
+      g: () => Wi
     });
-    var kV = FV(6291);
+    var ei = Ui(6574);
 
-    function iV() {
+    function Ri() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const VV = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const ii = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const GV = new BroadcastChannel(kV.k);
-        GV.postMessage({
-          stored: VV
-        }), GV.close()
+        const ui = new BroadcastChannel(ei.h);
+        ui.postMessage({
+          stored: ii
+        }), ui.close()
       } catch {
         return null
       }
-      return VV
+      return ii
     }
 
-    function lV(VV) {
-      const GV = "object" === typeof VV && null !== VV ? VV.stored : null;
-      return "string" === typeof GV ? GV : null
+    function Wi(ii) {
+      const ui = "object" === typeof ii && null !== ii ? ii.stored : null;
+      return "string" === typeof ui ? ui : null
     }
   },
-  39525: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => fV,
-      c: () => iV,
-      g: () => lV
+  39539: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => mi,
+      f: () => Ri,
+      g: () => Wi
     });
-    var kV = FV(6291);
-    async function iV(VV, GV, FV) {
-      let iV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const lV = fV(await VV.getItem(kV.f, GV));
-      if (null === lV || iV()) return null;
-      const KV = await VV.getItem(kV.i, GV);
-      return iV() ? null : (await async function(VV) {
-        await Promise.all([VV.removeItem(kV.f), VV.removeItem(kV.i)])
-      }(VV).catch(FV), {
-        pack: lV,
-        source: "string" === typeof KV ? KV : null
+    var ei = Ui(6574);
+    async function Ri(ii, ui, Ui) {
+      let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const Wi = mi(await ii.getItem(ei.c, ui));
+      if (null === Wi || Ri()) return null;
+      const li = await ii.getItem(ei.f, ui);
+      return Ri() ? null : (await async function(ii) {
+        await Promise.all([ii.removeItem(ei.c), ii.removeItem(ei.f)])
+      }(ii).catch(Ui), {
+        pack: Wi,
+        source: "string" === typeof li ? li : null
       })
     }
 
-    function lV(VV) {
-      return (0, kV.s)() ? Promise.resolve(null) : iV(VV, !1, (VV => {
-        console.error("Error removing temporary texture pack: ", VV)
-      }), kV.s)
+    function Wi(ii) {
+      return (0, ei.l)() ? Promise.resolve(null) : Ri(ii, !1, (ii => {
+        console.error("Error removing temporary texture pack: ", ii)
+      }), ei.l)
     }
 
-    function fV(VV) {
-      if ("object" !== typeof VV || null === VV) return null;
-      const GV = VV.metaData;
-      return "object" !== typeof GV || null === GV || "string" !== typeof GV.id ? null : VV
+    function mi(ii) {
+      if ("object" !== typeof ii || null === ii) return null;
+      const ui = ii.metaData;
+      return "object" !== typeof ui || null === ui || "string" !== typeof ui.id ? null : ii
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

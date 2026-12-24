@@ -1,382 +1,1028 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  43260: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      emptyColumnHeight: () => wV,
-      loadHeatmapSchematic: () => oV,
-      readSchematicBlocks: () => OV
+  43834: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => zu
     });
-    var kV = FV(3449),
-      iV = FV.n(kV),
-      lV = FV(3408),
-      fV = FV(43267),
-      KV = FV(948),
-      yV = FV(9799),
-      IV = FV(43285);
-    const dV = [{
-        name: "x",
-        type: "int"
-      }, {
-        name: "y",
-        type: "int"
-      }, {
-        name: "z",
-        type: "int"
-      }],
-      XV = [{
-        name: "name",
-        type: "string"
-      }, {
-        name: "startOffset",
-        type: {
-          type: "record",
-          fields: dV
-        }
-      }, {
-        name: "dimensions",
-        type: {
-          type: "record",
-          fields: dV
-        }
-      }, {
-        name: "chunkData",
-        type: {
-          type: "array",
-          items: {
-            type: "record",
-            fields: [...dV, {
-              name: "rle",
-              type: "bytes"
-            }]
-          }
-        }
-      }],
-      MV = iV().Type.forSchema({
-        type: "record",
-        fields: XV
-      }),
-      LV = iV().Type.forSchema({
-        type: "record",
-        fields: [...XV, {
-          name: "blockData",
-          type: {
-            type: "array",
-            items: {
-              type: "record",
-              fields: [...dV, {
-                name: "data",
-                type: "bytes"
-              }]
-            }
-          }
-        }, {
-          name: "pasteOffset",
-          type: {
-            type: "record",
-            fields: dV
-          }
-        }]
-      }),
-      jV = 2,
-      RV = 6,
-      eV = 16,
-      gV = 4096,
-      YV = KV.h.UX,
-      wV = -2147483648;
-    async function oV(VV) {
-      const GV = await (0, IV.e)(),
-        FV = await OV(new Uint8Array(await VV.arrayBuffer()), (VV => GV.get(VV)));
-      return {
-        surface: FV.surface,
-        topDown: qV(FV.columnTops)
-      }
-    }
-    async function OV(VV, GV) {
-      var FV;
-      if (VV.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const kV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength).getUint32(0, !0);
-      if (kV > RV) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const iV = (kV >= jV ? LV : MV).decode(lV.oX.from(VV.subarray(4)), 0).value;
-      if (!iV) throw new Error("The file isn't a schematic.");
-      if (0 === iV.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const KV = null !== (FV = iV.pasteOffset) && void 0 !== FV ? FV : {
-          x: 0,
-          y: 0,
-          z: 0
-        },
-        yV = [KV.x, KV.y, KV.z].map((VV => Math.floor(VV / YV))),
-        IV = iV.chunkData.map((VV => ({
-          x: VV.x + yV[0],
-          y: VV.y + yV[1],
-          z: VV.z + yV[2],
-          rle: VV.rle
-        }))),
-        dV = new Map;
-      for (const [lV, MV] of IV.entries()) {
-        const VV = new Uint16Array(YV ** 3);
-        fV.decode(MV.rle, VV), dV.set(`${MV.x},${MV.y},${MV.z}`, VV), lV % eV === eV - 1 && await AV()
-      }
-      const XV = (VV, GV, FV) => VV * YV * YV + GV * YV + FV,
-        gV = (VV, GV, FV) => {
-          var kV, iV;
-          const lV = Math.floor(VV / YV),
-            fV = Math.floor(GV / YV),
-            KV = Math.floor(FV / YV);
-          return null !== (kV = null === (iV = dV.get(`${lV},${fV},${KV}`)) || void 0 === iV ? void 0 : iV[XV(VV - lV * YV, GV - fV * YV, FV - KV * YV)]) && void 0 !== kV ? kV : 0
-        },
-        oV = new Map,
-        OV = [],
-        qV = [];
-      for (const [lV, fV] of IV.entries()) {
-        const VV = dV.get(`${fV.x},${fV.y},${fV.z}`),
-          FV = [fV.x * YV, fV.y * YV, fV.z * YV],
-          kV = (GV, kV, iV) => GV < 0 || kV < 0 || iV < 0 || GV >= YV || kV >= YV || iV >= YV ? gV(FV[0] + GV, FV[1] + kV, FV[2] + iV) : VV[XV(GV, kV, iV)],
-          iV = `${fV.x},${fV.z}`;
-        let KV = oV.get(iV);
-        void 0 === KV && (KV = {
-          chunkX: fV.x,
-          chunkZ: fV.z,
-          heights: new Int32Array(YV * YV).fill(wV),
-          colours: new Uint8Array(YV * YV * 3)
-        }, oV.set(iV, KV));
-        for (let lV = 0; lV < YV; lV++)
-          for (let iV = 0; iV < YV; iV++)
-            for (let fV = 0; fV < YV; fV++) {
-              const yV = VV[XV(lV, iV, fV)];
-              if (0 === yV) continue;
-              const IV = FV[0] + lV,
-                dV = FV[1] + iV,
-                MV = FV[2] + fV,
-                LV = GV(yV);
-              if (null === LV) continue;
-              const jV = fV * YV + lV;
-              dV > KV.heights[jV] && (KV.heights[jV] = dV, KV.colours.set(LV, 3 * jV));
-              !tV(yV) && (tV(kV(lV + 1, iV, fV)) || tV(kV(lV - 1, iV, fV)) || tV(kV(lV, iV + 1, fV)) || tV(kV(lV, iV - 1, fV)) || tV(kV(lV, iV, fV + 1)) || tV(kV(lV, iV, fV - 1))) && (OV.push(IV, dV, MV), qV.push(LV[0], LV[1], LV[2]))
-            }
-        lV % eV === eV - 1 && await AV()
-      }
-      if (0 === OV.length) throw new Error("The schematic has no blocks in it.");
-      return {
-        name: iV.name,
-        surface: {
-          positions: Int32Array.from(OV),
-          colours: Uint8Array.from(qV),
-          count: OV.length / 3
-        },
-        columnTops: [...oV.values()]
-      }
-    }
-
-    function tV(VV) {
-      if (0 === VV) return !0;
-      const GV = yV.l[VV];
-      return void 0 === GV || GV.gM || GV.transTex || !1 === GV.solid
-    }
-
-    function qV(VV) {
-      let GV = 1 / 0,
-        FV = -1 / 0,
-        kV = 1 / 0,
-        iV = -1 / 0;
-      for (const {
-          chunkX: jV,
-          chunkZ: RV,
-          heights: eV
-        }
-        of VV) eV.forEach(((VV, lV) => {
-        if (VV === wV) return;
-        const fV = jV * YV + lV % YV,
-          KV = RV * YV + Math.floor(lV / YV);
-        GV = Math.min(GV, fV), FV = Math.max(FV, fV), kV = Math.min(kV, KV), iV = Math.max(iV, KV)
+    Ui(8242), Ui(9931), Ui(9902);
+    var ei = Ui(80),
+      Ri = Ui(1470),
+      Wi = Ui(8144),
+      mi = Ui(1845),
+      li = Ui(1956),
+      Gi = Ui(2013),
+      Ii = Ui(1939),
+      vi = Ui(2038),
+      Si = Ui(9925),
+      Pi = Ui(9929),
+      Di = Ui(8225),
+      Zi = Ui(9952),
+      Xi = Ui(1557),
+      Qi = Ui(1807),
+      zi = Ui(1397),
+      Yi = Ui(952),
+      di = Ui(1320),
+      si = Ui.n(di),
+      Oi = Ui(9974),
+      ti = Ui(5328),
+      Ti = Ui(2304),
+      qi = Ui(7470),
+      gi = Ui(10212),
+      ri = Ui(9966),
+      ki = Ui(1366);
+    const ji = 40,
+      ni = (0, ei.memo)((function(ii) {
+        let {
+          name: ui,
+          assets: Ui,
+          picked: ei,
+          onPick: Ri
+        } = ii;
+        const Wi = (0, Oi.l)(ui) ? (0, ri.g)(ui) : ui;
+        return (0, ki.jsx)("button", {
+          type: "button",
+          className: si()("CreatorProductIconTile", {
+            CreatorProductIconTilePicked: ei
+          }),
+          title: Wi,
+          "aria-label": Wi,
+          "aria-pressed": ei,
+          onClick: () => {
+            Ri(ui)
+          },
+          children: (0, ki.jsx)(gi.d, {
+            name: ui,
+            assets: Ui
+          })
+        })
       }));
-      const lV = FV - GV + 1,
-        fV = iV - kV + 1,
-        KV = Math.max(1, Math.ceil(lV / gV), Math.ceil(fV / gV)),
-        yV = Math.ceil(lV / KV),
-        IV = Math.ceil(fV / KV),
-        dV = document.createElement("canvas");
-      dV.width = yV, dV.height = IV;
-      const XV = dV.getContext("2d");
-      if (!XV) throw new Error("Couldn't draw the schematic from above.");
-      const MV = XV.createImageData(yV, IV),
-        LV = new Int32Array(yV * IV).fill(wV);
-      for (const {
-          chunkX: jV,
-          chunkZ: RV,
-          heights: eV,
-          colours: gV
-        }
-        of VV) eV.forEach(((VV, GV) => {
-        const iV = jV * YV + GV % YV,
-          lV = RV * YV + Math.floor(GV / YV),
-          fV = Math.floor((lV - kV) / KV) * yV + Math.floor((FV - iV) / KV);
-        VV === wV || VV <= LV[fV] || (LV[fV] = VV, MV.data.set(gV.subarray(3 * GV, 3 * GV + 3), 4 * fV), MV.data[4 * fV + 3] = 255)
-      }));
-      return XV.putImageData(MV, 0, 0), {
-        maxX: FV,
-        minZ: kV,
-        width: yV * KV,
-        depth: IV * KV,
-        canvas: dV
-      }
+
+    function Vi(ii) {
+      let {
+        names: ui,
+        assets: Ui,
+        picked: ei,
+        onPick: Ri
+      } = ii;
+      const Wi = (0, qi.b)();
+      return (0, ki.jsx)("div", {
+        className: "CreatorProductIconGrid",
+        children: (Wi ? ui : ui.slice(0, ji)).map((ii => (0, ki.jsx)(ni, {
+          name: ii,
+          assets: Ui,
+          picked: ii === ei,
+          onPick: Ri
+        }, ii)))
+      })
     }
 
-    function AV() {
-      return new Promise((VV => {
-        setTimeout(VV, 0)
-      }))
-    }
-  },
-  43285: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => iV
-    });
-    var kV = FV(43292);
-    async function iV() {
+    function Hi(ii) {
+      let {
+        picked: ui,
+        assets: Ui,
+        onPick: Wi
+      } = ii;
       const {
-        averageColors: VV
-      } = await FV.e(9).then((() => FV(39539)));
-      return new kV.d(VV)
+        t: mi
+      } = (0, Ri.H)(), [li, Gi] = (0, ei.useState)((() => (0, Oi.l)(ui) ? "symbols" : "items")), [Ii, vi] = (0, ei.useState)(""), Si = (0, ri.k)(Ii), Pi = "" !== Si, {
+        shown: Di,
+        total: Zi
+      } = (0, ei.useMemo)((() => (0, ri.b)(li, Si)), [li, Si]), Xi = (0, ei.useMemo)((() => [{
+        value: "items",
+        label: mi("creatorMonetise:iconKind_items")
+      }, {
+        value: "symbols",
+        label: mi("creatorMonetise:iconKind_symbols")
+      }]), [mi]);
+      return (0, ki.jsxs)("div", {
+        className: "CreatorProductIconPicker",
+        children: [(0, ki.jsx)(Ti.c, {
+          className: "CreatorProductIconSearch",
+          placeholderText: mi("creatorMonetise:iconSearch"),
+          ariaLabel: mi("creatorMonetise:iconSearch"),
+          onValueChange: vi,
+          enterKeyHint: "search",
+          passEscape: !0
+        }), !Pi && (0, ki.jsx)(ti.e, {
+          className: "CreatorProductIconKind",
+          options: Xi,
+          value: li,
+          onChange: Gi,
+          ariaLabel: mi("creatorMonetise:iconKindLabel")
+        }), 0 === Zi && (0, ki.jsx)("div", {
+          className: "CreatorProductIconNote",
+          children: mi("creatorMonetise:iconNone")
+        }), (0, ki.jsx)(Vi, {
+          names: Di,
+          assets: Ui,
+          picked: ui,
+          onPick: Wi
+        }, Pi ? `search:${Si}` : li), Di.length < Zi && (0, ki.jsx)("div", {
+          className: "CreatorProductIconNote",
+          children: mi(Pi ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
+            shown: Di.length,
+            total: Zi.toLocaleString()
+          })
+        })]
+      })
     }
-  },
-  43292: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => KV,
-      f: () => fV
-    });
-    var kV = FV(9799);
-    const iV = {
-        Water: [63, 118, 228],
-        Lava: [232, 110, 30]
-      },
-      lV = [150, 150, 150],
-      fV = -2147483648;
-    class KV {
-      constructor(VV) {
-        this.averages = VV, this.byId = new Map
-      }
-      get(VV) {
-        var GV, FV, fV, KV, yV;
-        const IV = this.byId.get(VV);
-        if (void 0 !== IV) return IV;
-        const dV = null !== (GV = null === (FV = kV.l[VV]) || void 0 === FV ? void 0 : FV.name) && void 0 !== GV ? GV : "",
-          XV = dV.split("|")[0],
-          MV = null !== (fV = this.averages[dV]) && void 0 !== fV ? fV : this.averages[XV],
-          LV = null !== (KV = null !== (yV = null === MV || void 0 === MV ? void 0 : MV[0]) && void 0 !== yV ? yV : iV[XV]) && void 0 !== KV ? KV : 0 === (null === MV || void 0 === MV ? void 0 : MV.length) ? null : lV;
-        return this.byId.set(VV, LV), LV
-      }
-      getDrawnIds() {
-        const VV = new Uint8Array(65536);
-        for (let GV = 1; GV < 65536; GV++) void 0 !== kV.l[GV] && null !== this.get(GV) && (VV[GV] = 1);
-        return VV
-      }
-      drawPixel(VV, GV, FV, kV, iV, lV) {
-        const KV = function(VV, GV, FV) {
-            const kV = VV - GV + (VV - FV);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * kV))
-          }(kV, iV === fV ? kV : iV, lV === fV ? kV : lV),
-          yV = this.get(FV);
-        VV[GV] = yV[0] * KV, VV[GV + 1] = yV[1] * KV, VV[GV + 2] = yV[2] * KV, VV[GV + 3] = 255
-      }
-    }
-  },
-  9924: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => iV,
-      e: () => lV
-    });
-    var kV = FV(9845);
-    const iV = "Air",
-      lV = Object.freeze(new kV.g(iV, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
-  },
-  43267: (VV, GV, FV) => {
-    var kV = FV(43276);
+    var Ei = Ui(9960),
+      fi = Ui(8280),
+      Ni = Ui(782),
+      yi = Ui(4418),
+      Ki = Ui(5711),
+      ci = Ui(5753);
 
-    function iV(VV) {
-      for (var GV, FV, iV = 0, lV = VV.length, fV = 0; fV < VV.length;) {
-        for (GV = VV[fV], FV = 0; fV < lV && VV[fV] === GV;) ++fV, ++FV;
-        iV += kV.log2(FV) / 7 | 0, iV += kV.log2(GV >>> 0) / 7 | 0, iV += 2
-      }
-      return iV
+    function oi(ii) {
+      let {
+        code: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, Ri.H)(), [Wi, li] = (0, ci.k)(), Gi = (0, ei.useRef)(null), Ii = Ui(Wi ? "general:copied" : "general:copy");
+      return (0, ki.jsxs)("div", {
+        className: "CodeSnippet",
+        children: [(0, ki.jsx)("pre", {
+          ref: Gi,
+          className: "CodeSnippetText",
+          children: ui
+        }), (0, ki.jsx)("button", {
+          type: "button",
+          className: si()("CodeSnippetCopy", {
+            CodeSnippetCopied: Wi
+          }),
+          title: Ii,
+          "aria-label": Ii,
+          onClick: () => {
+            (0, Ki.j)(ui).then(li, (ii => {
+              console.error("Failed to copy a code snippet", ii), document.getSelection().selectAllChildren(Gi.current)
+            }))
+          },
+          children: (0, ki.jsx)(mi.e, {
+            name: Wi ? "check" : "file-clipboard"
+          })
+        })]
+      })
     }
-    GV.size = iV, GV.encode = function(VV, GV) {
-      GV || (GV = new Uint8Array(iV(VV)));
-      for (var FV, kV, lV = 0, fV = GV.length, KV = 0; KV < VV.length;) {
-        for (FV = VV[KV], kV = 0; KV < VV.length && VV[KV] === FV;) ++KV, ++kV;
-        for (; lV < fV && kV >= 128;) GV[lV++] = 128 + (127 & kV), kV >>>= 7;
-        if (lV >= fV) throw new Error("RLE buffer overflow");
-        for (GV[lV++] = kV, FV >>>= 0; lV < fV && FV >= 128;) GV[lV++] = 128 + (127 & FV), FV >>>= 7;
-        if (lV >= fV) throw new Error("RLE buffer overflow");
-        GV[lV++] = FV
+    var Fi = Ui(10185);
+    const xi = {
+      product: {
+        promptMethod: "api.promptProductPurchase",
+        callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
+        idParam: "productId"
+      },
+      membership: {
+        promptMethod: "api.promptMembershipPurchase",
+        callback: "onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {",
+        idParam: "membershipId"
       }
-      return GV
-    }, GV.decode = function(VV, GV) {
-      for (var FV, kV, iV, lV, fV = GV.length, KV = VV.length, yV = 0, IV = 0; IV < KV;) {
-        for (FV = 0, kV = 0; IV < KV && VV[IV] >= 128;) FV += (127 & VV[IV++]) << kV, kV += 7;
-        if (FV += VV[IV++] << kV, IV >= KV) throw new Error("RLE buffer underrun");
-        if (yV + FV > fV) throw new Error("Chunk buffer overflow");
-        for (iV = 0, kV = 0; IV < KV && VV[IV] >= 128;) iV += (127 & VV[IV++]) << kV, kV += 7;
-        if (IV >= KV) throw new Error("RLE buffer underrun");
-        for (iV += VV[IV++] << kV, lV = 0; lV < FV; ++lV) GV[yV++] = iV
-      }
-      return GV
+    };
+
+    function ai(ii, ui, Ui) {
+      const ei = JSON.stringify(ui),
+        {
+          promptMethod: Ri,
+          callback: Wi,
+          idParam: mi
+        } = xi[ii];
+      return [`// ${Ui.prompt}`, `// ${Ri}(playerId, ${ei})`, "", Wi, `\tif (${mi} === ${ei}) {`, `\t\t// ${Ui.grant}`, "\t}", "}"].join("\n")
+    }
+
+    function Ai(ii) {
+      let {
+        kind: ui,
+        sku: Ui
+      } = ii;
+      const {
+        t: ei
+      } = (0, Ri.H)();
+      return (0, ki.jsxs)(ki.Fragment, {
+        children: [(0, ki.jsx)(oi, {
+          code: ai(ui, Ui, {
+            prompt: ei(`creatorMonetise:codePrompt_${ui}`),
+            grant: ei(`creatorMonetise:codeGrant_${ui}`)
+          })
+        }), (0, ki.jsxs)("a", {
+          className: "StudioMonetiseLink StudioMonetiseArrowLink",
+          href: Fi.k,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          onClick: ii => {
+            (0, yi.h)(ii, `${Ni.d}${Fi.k}`)
+          },
+          children: [ei("creatorMonetise:codeExample"), (0, ki.jsx)(mi.e, {
+            name: "arrow-up-right-from-square"
+          })]
+        })]
+      })
+    }
+    var Mi = Ui(10227),
+      bi = Ui(10195);
+
+    function Ji(ii) {
+      let {
+        kind: ui,
+        product: Ui,
+        statusAction: Wi,
+        form: li,
+        assets: Gi,
+        skuFollowsName: vi,
+        iconFollowsName: Si,
+        showCode: Pi,
+        problemOf: Di,
+        update: Xi,
+        showProblem: Qi,
+        onSkuTyped: zi,
+        onPickIcon: Yi
+      } = ii;
+      const {
+        t: di
+      } = (0, Ri.H)(), si = (0, ei.useRef)(null), Oi = null === Ui, ti = "membership" === ui && null != (null === Ui || void 0 === Ui ? void 0 : Ui.live), qi = Di("icon");
+      return (0, ki.jsxs)("div", {
+        className: "CreatorProductEditorForm",
+        children: [null !== Ui && (0, ki.jsx)(Mi.h, {
+          product: Ui,
+          action: Wi
+        }), (0, ki.jsxs)("div", {
+          className: "CreatorProductEditorTop",
+          "data-pad-initial-area": !0,
+          children: [(0, ki.jsxs)(Ii.U, {
+            className: "CreatorProductEditorIcon",
+            ariaLabel: di("creatorMonetise:iconChange"),
+            onClick: Yi,
+            children: [(0, ki.jsx)(gi.d, {
+              name: li.icon,
+              assets: Gi
+            }), (0, ki.jsx)("span", {
+              className: "CreatorProductEditorIconLabel",
+              children: (0, ki.jsx)(mi.e, {
+                name: "pen"
+              })
+            })]
+          }), (0, ki.jsx)(fi.g, {
+            label: di("creatorMonetise:nameLabel"),
+            problem: Di("name"),
+            children: (0, ki.jsx)(Ti.c, {
+              className: "CreatorProductEditorInput",
+              defaultValue: li.name,
+              maxLength: Zi.o,
+              placeholderText: di(`creatorMonetise:namePlaceholder_${ui}`),
+              onValueChange: ii => {
+                const Ui = Si ? {
+                  icon: (0, Ei.i)(ui, ii)
+                } : {};
+                if (!vi) return void Xi({
+                  name: ii,
+                  ...Ui
+                });
+                const ei = (0, Ei.j)(ii);
+                si.current && (si.current.value = ei), Xi({
+                  name: ii,
+                  ...Ui,
+                  sku: ei
+                })
+              },
+              onBlur: () => {
+                Qi("name")
+              }
+            })
+          })]
+        }), null !== qi && (0, ki.jsx)(fi.g, {
+          problem: qi
+        }), (0, ki.jsx)(fi.g, {
+          label: di(`creatorMonetise:descriptionLabel_${ui}`),
+          caption: li.description.length >= .75 * Zi.e ? `${li.description.length} / ${Zi.e}` : void 0,
+          problem: Di("description"),
+          children: (0, ki.jsx)(Ti.c, {
+            className: "CreatorProductEditorInput CreatorProductEditorDescription",
+            useTextarea: !0,
+            defaultValue: li.description,
+            maxLength: Zi.e,
+            placeholderText: di(`creatorMonetise:descriptionPlaceholder_${ui}`),
+            onValueChange: ii => {
+              Xi({
+                description: ii
+              })
+            },
+            onBlur: () => {
+              Qi("description")
+            }
+          })
+        }), (0, ki.jsx)(wi, {
+          kind: ui,
+          price: li.price,
+          locked: ti,
+          problem: Di("price"),
+          onChange: ii => {
+            Xi({
+              price: ii
+            })
+          },
+          onBlur: () => {
+            Qi("price")
+          }
+        }), (0, ki.jsxs)(fi.g, {
+          label: di("creatorMonetise:skuLabel"),
+          caption: Oi ? di("creatorMonetise:skuHint") : void 0,
+          problem: Di("sku"),
+          children: [Oi && (0, ki.jsx)(Ti.c, {
+            className: "CreatorProductEditorInput CreatorProductEditorSku",
+            domRef: si,
+            defaultValue: li.sku,
+            maxLength: Zi.r,
+            placeholderText: "membership" === ui ? "vip" : "speed_boost",
+            autoCapitalize: "none",
+            autoCorrect: "off",
+            onValueChange: ii => {
+              zi(), Xi({
+                sku: ii
+              })
+            },
+            onBlur: () => {
+              Qi("sku")
+            }
+          }), !Oi && (0, ki.jsx)("div", {
+            className: "CreatorProductEditorSkuText",
+            children: li.sku
+          })]
+        }), Pi && (0, ki.jsx)(fi.g, {
+          label: di("creatorMonetise:codeLabel"),
+          children: (0, ki.jsx)(Ai, {
+            kind: ui,
+            sku: li.sku
+          })
+        })]
+      })
+    }
+
+    function wi(ii) {
+      let {
+        kind: ui,
+        price: Ui,
+        locked: ei,
+        problem: Wi,
+        onChange: mi,
+        onBlur: li
+      } = ii;
+      const {
+        t: Gi
+      } = (0, Ri.H)();
+      return (0, ki.jsx)(fi.g, {
+        label: Gi(`creatorMonetise:priceLabel_${ui}`),
+        caption: Gi(ei ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${ui}`, Ei.d),
+        problem: Wi,
+        children: (0, ki.jsxs)("div", {
+          className: "CreatorProductEditorPrice",
+          children: [(0, ki.jsx)(bi.b, {
+            kind: ui
+          }), ei && (0, ki.jsx)("div", {
+            className: "CreatorProductEditorPriceLocked",
+            children: Ui
+          }), !ei && (0, ki.jsx)(Ti.c, {
+            className: "CreatorProductEditorInput",
+            defaultValue: Ui,
+            inputMode: "numeric",
+            maxLength: Zi.q[ui].max.toLocaleString("en").length + 1,
+            ariaLabel: Gi(`creatorMonetise:priceLabel_${ui}`),
+            onValueChange: mi,
+            onBlur: li
+          })]
+        })
+      })
+    }
+    var Bi = Ui(10203),
+      Li = Ui(10176),
+      Ci = Ui(9941);
+
+    function iu(ii) {
+      let {
+        kind: ui,
+        game: Ui,
+        product: Wi,
+        assets: mi,
+        onSaved: li,
+        close: Gi
+      } = ii;
+      const {
+        t: vi
+      } = (0, Ri.H)(), {
+        userContext: Si
+      } = (0, zi.d)(), Pi = null === Wi, [Di, Zi] = (0, ei.useState)((() => null === Wi ? (0, Ei.s)(ui) : (0, Ei.c)(Wi))), [Xi, di] = (0, ei.useState)(new Set), [si, Oi] = (0, ei.useState)(!1), [ti, Ti] = (0, ei.useState)(!1), [qi, gi] = (0, ei.useState)(!1), [ji, ni] = (0, ei.useState)(!1), [Vi, fi] = (0, ei.useState)(!1), [Ni, yi] = (0, ei.useState)(null);
+      (0, ei.useEffect)((() => {
+        if (Pi) return (0, Yi.f)((() => {
+          (0, ri.e)()
+        }))
+      }), [Pi]);
+      const Ki = (0, Ei.e)(ui, Di, Pi ? Ui.products : null),
+        ci = Object.keys(Ki).length > 0,
+        oi = (0, Ei.q)(Wi, Di),
+        Fi = ii => {
+          yi(null), Zi((ui => ({
+            ...ui,
+            ...ii
+          })))
+        },
+        xi = ii => {
+          li(ii), Gi()
+        },
+        ai = ii => {
+          fi(!0), yi(null), (0, Ci.v)(Si, {
+            schematicId: Ui.schematicId,
+            sku: Di.sku,
+            kind: ui,
+            listing: ii,
+            ...null === Wi ? {} : {
+              expectedVersion: Wi.version
+            }
+          }).then((Ui => {
+            if ("saved" !== Ui.outcome) {
+              if ("conflict" === Ui.outcome && null !== Ui.product) {
+                if (Ui.product.kind === ui && (0, Ei.r)(Ui.product, ii) && null === Ui.product.rejectionReason) return void xi(Ui.product);
+                li(Ui.product)
+              }
+              yi((0, Ei.m)(Ui, Pi)), fi(!1)
+            } else xi(Ui.product)
+          })).catch((ii => {
+            console.error("Failed to save a creator product", ii), yi({
+              field: null,
+              key: "creatorMonetise:saveFailed"
+            }), fi(!1)
+          }))
+        },
+        Ai = null === Wi ? null : Wi.live,
+        Mi = null !== Wi && null !== Ai && (null !== Wi.draft || (0, Li.k)(Wi)) && (0, ki.jsx)(Ii.U, {
+          className: "CreatorProductEditorBackToLive",
+          disabled: Vi,
+          onClick: () => {
+            ai(Ai)
+          },
+          children: vi(null === Wi.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
+        }),
+        bi = ii => {
+          fi(!0), yi(null), ii.then((ii => {
+            const {
+              product: ui,
+              problemKey: Ui
+            } = "deleted" in ii ? {
+              product: null,
+              problemKey: "creatorMonetise:saveConflict"
+            } : ii;
+            null !== Ui || null === ui ? (null !== ui && li(ui), ni(!1), yi({
+              field: null,
+              key: null !== Ui && void 0 !== Ui ? Ui : "creatorMonetise:saveFailed"
+            }), fi(!1)) : xi(ui)
+          }))
+        },
+        wi = null !== Ni && null === Ni.field && (0, ki.jsx)("div", {
+          className: "CreatorProductEditorAnswer",
+          children: vi(Ni.key, Ei.d)
+        }),
+        iu = null !== Wi && (0, ki.jsxs)(ki.Fragment, {
+          children: [Mi, (0, ki.jsx)(Bi.b, {
+            product: Wi,
+            disabled: Vi,
+            asDeveloper: !1,
+            askStop: () => {
+              yi(null), ni(!0)
+            },
+            act: bi
+          })]
+        }),
+        uu = `creatorMonetise:${Pi?"add":"edit"}Title_${ui}`;
+      return ji && null !== Wi ? (0, ki.jsx)(Bi.e, {
+        product: Wi,
+        saving: Vi,
+        answer: wi,
+        act: bi,
+        onKeep: () => {
+          ni(!1)
+        }
+      }) : (0, ki.jsxs)(Qi.h, {
+        close: Gi,
+        className: "CreatorProductEditor",
+        title: ti ? "creatorMonetise:iconTitle" : uu,
+        padStartsOn: "content",
+        confirm: ti ? void 0 : {
+          text: "creatorMonetise:sendForReview",
+          disabled: oi || Vi,
+          loading: Vi,
+          onClick: () => {
+            ci ? di(new Set(Object.keys(Ki))) : ai((0, Ei.g)(Di))
+          }
+        },
+        cancel: ti ? {
+          text: "general:back",
+          onClick: () => {
+            Ti(!1)
+          }
+        } : {
+          text: "general:cancel",
+          onClick: Gi
+        },
+        footer: wi,
+        children: [ti && (0, ki.jsx)(Hi, {
+          picked: Di.icon,
+          assets: mi,
+          onPick: ii => {
+            Fi({
+              icon: ii
+            }), gi(!0), Ti(!1)
+          }
+        }), !ti && (0, ki.jsx)(Ji, {
+          kind: ui,
+          product: Wi,
+          statusAction: iu,
+          form: Di,
+          assets: mi,
+          skuFollowsName: Pi && !si,
+          iconFollowsName: Pi && !qi,
+          showCode: void 0 === Ki.sku,
+          problemOf: ii => {
+            if ((null === Ni || void 0 === Ni ? void 0 : Ni.field) === ii) return vi(Ni.key, Ei.d);
+            const ui = Xi.has(ii) ? Ki[ii] : void 0;
+            return void 0 === ui ? null : vi(ui, Ei.d)
+          },
+          update: Fi,
+          showProblem: ii => {
+            di((ui => new Set([...ui, ii])))
+          },
+          onSkuTyped: () => {
+            Oi(!0)
+          },
+          onPickIcon: () => {
+            Ti(!0)
+          }
+        })]
+      })
+    }
+    var uu = Ui(10188);
+    const Uu = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
+
+    function eu(ii) {
+      let {
+        TE: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, Ri.H)();
+      return (0, ki.jsxs)(Xi.e, {
+        level: 2,
+        surface: "card",
+        className: "CreatorProductEmpty",
+        children: [(0, ki.jsx)("ol", {
+          className: "CreatorProductEmptySteps",
+          children: Uu.map(((ii, ui) => (0, ki.jsxs)("li", {
+            children: [(0, ki.jsx)("span", {
+              className: "CreatorProductEmptyStepNumber",
+              children: ui + 1
+            }), Ui(`creatorMonetise:${ii}`)]
+          }, ii)))
+        }), (0, ki.jsxs)(Ii.j, {
+          className: "CreatorProductEmptyAdd",
+          onClick: ui,
+          children: [(0, ki.jsx)(mi.e, {
+            name: "plus"
+          }), Ui("creatorMonetise:add_product")]
+        })]
+      })
+    }
+
+    function Ru(ii) {
+      var ui;
+      let {
+        kind: Ui,
+        game: Wi,
+        countBySku: li,
+        assets: Gi,
+        canEdit: vi,
+        isDeveloper: Si,
+        onProduct: Pi,
+        onDeleted: Di
+      } = ii;
+      const {
+        t: Xi
+      } = (0, Ri.H)(), [Qi, zi] = (0, ei.useState)(void 0), Yi = (0, ei.useMemo)((() => (0, Li.y)(Wi.products.filter((ii => ii.kind === Ui)))), [Wi.products, Ui]), di = Yi.filter((ii => "approved" === ii.status || "pendingReview" === ii.status)).length >= Zi.j[Ui], si = vi && "product" === Ui && 0 === Yi.length, Oi = (0, ei.useCallback)((ii => {
+        zi(ii)
+      }), []), ti = (0, ei.useCallback)((() => {
+        zi(null)
+      }), []), Ti = (0, ei.useCallback)((() => {
+        zi(void 0)
+      }), []), qi = void 0 === Qi || null === Qi ? null : null !== (ui = Yi.find((ii => ii.sku === Qi))) && void 0 !== ui ? ui : null;
+      return (0, ki.jsxs)("section", {
+        className: "StudioMonetiseSection",
+        children: [(0, ki.jsxs)("div", {
+          className: "CreatorProductListHead",
+          children: [(0, ki.jsxs)("div", {
+            className: "CreatorProductListTitle",
+            children: [(0, ki.jsxs)("h2", {
+              className: "StudioMonetiseSectionTitle",
+              children: [(0, ki.jsx)(bi.b, {
+                kind: Ui
+              }), Xi(`creatorMonetise:${Ui}sTitle`)]
+            }), 0 === Yi.length && (0, ki.jsx)("p", {
+              className: "StudioMonetiseSectionIntro",
+              children: Xi(`creatorMonetise:${Ui}sBody`)
+            })]
+          }), vi && !si && (0, ki.jsxs)(Ii.e, {
+            className: "CreatorProductListAdd",
+            disabled: di,
+            onClick: ti,
+            children: [(0, ki.jsx)(mi.e, {
+              name: "plus"
+            }), Xi(`creatorMonetise:add_${Ui}`)]
+          })]
+        }), vi && di && (0, ki.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: Xi(`creatorMonetise:full_${Ui}`, {
+            count: Zi.j[Ui]
+          })
+        }), 0 === Yi.length && !vi && (0, ki.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: Xi(`creatorMonetise:none_${Ui}`)
+        }), si && (0, ki.jsx)(eu, {
+          TE: ti
+        }), Yi.length > 0 && (0, ki.jsx)("ul", {
+          className: "CreatorProductRows",
+          children: Yi.map((ii => {
+            var ui;
+            return (0, ki.jsx)(uu.b, {
+              product: ii,
+              count: null === li ? null : null !== (ui = li.get(ii.sku)) && void 0 !== ui ? ui : 0,
+              assets: Gi,
+              isDeveloper: Si,
+              onEdit: vi ? Oi : void 0,
+              onProduct: Pi,
+              onDeleted: Di
+            }, ii.sku)
+          }))
+        }), void 0 !== Qi && (null === Qi || null !== qi) && (0, ki.jsx)(iu, {
+          kind: Ui,
+          game: Wi,
+          product: qi,
+          assets: Gi,
+          onSaved: Pi,
+          close: Ti
+        })]
+      })
+    }
+    var Wu = Ui(476),
+      mu = Ui(4469),
+      lu = Ui(9910);
+    const Gu = [{
+        id: "superGems",
+        icon: (0, ki.jsx)(mu.k, {}),
+        lead: !0
+      }, {
+        id: "members",
+        icon: (0, ki.jsx)(mi.e, {
+          name: "user-group"
+        })
+      }, {
+        id: "coresDelegated",
+        icon: (0, ki.jsx)(mu.d, {})
+      }],
+      Iu = [{
+        id: "total",
+        icon: (0, ki.jsx)(mi.e, {
+          name: "coins"
+        }),
+        lead: !0
+      }, ...lu.e];
+
+    function vu(ii) {
+      let {
+        label: ui,
+        icon: Ui,
+        value: ei,
+        lead: Ri
+      } = ii;
+      return (0, ki.jsxs)(Xi.e, {
+        level: 2,
+        surface: "card",
+        as: "li",
+        className: si()("StudioMonetiseSalesStat", {
+          StudioMonetiseSalesStatLead: Ri
+        }),
+        children: [(0, ki.jsxs)("span", {
+          className: "StudioMonetiseSalesStatLabel",
+          children: [Ui, ui]
+        }), (0, ki.jsx)("span", {
+          className: "StudioMonetiseSalesStatValue",
+          children: ei
+        })]
+      })
+    }
+
+    function Su(ii) {
+      let {
+        state: ui,
+        hasApproved: Ui,
+        earnings: ei
+      } = ii;
+      const {
+        t: Wi
+      } = (0, Ri.H)(), li = "loaded" === ui.status && (ui.data.superGems > 0 || ui.data.bySku.length > 0);
+      return Ui || li || "error" === ui.status ? (0, ki.jsxs)("section", {
+        className: "StudioMonetiseSection StudioMonetiseSales",
+        children: [(0, ki.jsxs)("h2", {
+          className: "StudioMonetiseSectionTitle",
+          children: [(0, ki.jsx)(mi.e, {
+            name: "coins"
+          }), Wi("creatorMonetise:salesTitle")]
+        }), (0, ki.jsx)("ul", {
+          className: "StudioMonetiseSalesStats",
+          children: Gu.map((ii => {
+            let {
+              id: Ui,
+              icon: ei,
+              lead: Ri
+            } = ii;
+            return (0, ki.jsx)(vu, {
+              label: Wi(`creatorMonetise:sales_${Ui}`),
+              icon: ei,
+              value: "loaded" === ui.status ? ui.data[Ui].toLocaleString() : "\u2026",
+              lead: Ri
+            }, Ui)
+          }))
+        }), "error" === ui.status && (0, ki.jsx)("p", {
+          className: "StudioMonetiseSalesNote",
+          children: Wi("creatorMonetise:salesFailed")
+        }), null !== ei && (0, ki.jsxs)(ki.Fragment, {
+          children: [(0, ki.jsx)("ul", {
+            className: "StudioMonetiseSalesStats",
+            children: Iu.map((ii => {
+              let {
+                id: ui,
+                icon: Ui,
+                lead: Ri
+              } = ii;
+              return (0, ki.jsx)(vu, {
+                label: Wi(`creatorMonetise:earningsPerPlayer_${ui}`),
+                icon: Ui,
+                value: (0, lu.g)(ei[ui]),
+                lead: Ri
+              }, ui)
+            }))
+          }), (0, ki.jsx)("p", {
+            className: "StudioMonetiseSalesNote",
+            children: Wi("creatorMonetise:earningsPerPlayerNote", {
+              days: Wu.tb
+            })
+          })]
+        }), null === ei && (0, ki.jsx)("p", {
+          className: "StudioMonetiseSalesNote",
+          children: Wi("creatorMonetise:earningsPerPlayerNone", {
+            days: Wu.tb
+          })
+        })]
+      }) : null
+    }
+    const Pu = [];
+
+    function Du(ii) {
+      let {
+        status: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, Ri.H)(), [Wi, li] = (0, ei.useState)(!1), Gi = (0, Di.p)(ui, !0).canAccept, Pi = (0, ki.jsxs)(ki.Fragment, {
+        children: [(0, ki.jsx)(mi.e, {
+          name: Di.n.icon
+        }), Ui(Di.n.labelKey)]
+      });
+      return (0, ki.jsxs)("div", {
+        className: "StudioGameMonetiseEnable",
+        children: [(0, ki.jsx)("p", {
+          children: Ui(null !== ui.agreement ? "creatorMonetise:reacceptLine" : Di.n.lineKey)
+        }), Gi && (0, ki.jsx)(Ii.j, {
+          onClick: () => {
+            li(!0)
+          },
+          children: Pi
+        }), !Gi && (0, ki.jsx)(Ii.j, {
+          to: vi.A.monetise,
+          children: Pi
+        }), Wi && (0, ki.jsx)(Si.c, {
+          close: () => {
+            li(!1)
+          },
+          mode: {
+            kind: "accept"
+          }
+        })]
+      })
+    }
+
+    function Zu(ii) {
+      let {
+        schematicId: ui,
+        gameName: Ui,
+        published: Gi,
+        earnings: Ii,
+        isOwner: vi,
+        isDeveloper: Si
+      } = ii;
+      const {
+        t: Pi
+      } = (0, Ri.H)(), {
+        state: Di,
+        onProduct: Zi,
+        onDeleted: Xi
+      } = (0, Ci.y)(ui), Qi = (0, Ci.F)(ui), zi = (0, ei.useMemo)((() => "loaded" === Qi.status ? new Map(Qi.data.bySku.map((ii => {
+        let {
+          sku: ui,
+          count: Ui
+        } = ii;
+        return [ui, Ui]
+      }))) : null), [Qi]), Yi = (0, Wi.d)(), di = "loaded" === Di.status ? Di.data.products : Pu, si = (0, ei.useMemo)((() => ({
+        schematicId: ui,
+        name: Ui,
+        published: Gi,
+        products: di
+      })), [ui, Ui, Gi, di]);
+      if ("loading" === Di.status) return (0, ki.jsx)("div", {
+        className: "StudioPageLoader",
+        children: (0, ki.jsx)(li.e, {})
+      });
+      if ("error" === Di.status) return (0, ki.jsx)("div", {
+        className: "StudioPageMessage",
+        children: Pi("creatorMonetise:productsFailed")
+      });
+      const Oi = di.some((ii => "approved" === ii.status)),
+        ti = Si && !vi && di.some((ii => (0, Li.j)(ii)));
+      return (0, ki.jsxs)(ki.Fragment, {
+        children: [ti && (0, ki.jsx)("div", {
+          className: "StudioMonetiseDevNote SmallTextLight",
+          children: Pi("creatorMonetise:devOnly")
+        }), Oi && !Gi && (0, ki.jsxs)("div", {
+          className: "StudioMonetiseNotice",
+          children: [(0, ki.jsx)(mi.e, {
+            name: "lock"
+          }), Pi("creatorMonetise:gameUnpublished")]
+        }), (0, ki.jsx)(Su, {
+          state: Qi,
+          hasApproved: Oi,
+          earnings: Ii
+        }), (0, ki.jsx)(Ru, {
+          kind: "product",
+          game: si,
+          countBySku: zi,
+          assets: Yi,
+          canEdit: vi,
+          isDeveloper: Si,
+          onProduct: Zi,
+          onDeleted: Xi
+        }), (0, ki.jsx)(Ru, {
+          kind: "membership",
+          game: si,
+          countBySku: zi,
+          assets: Yi,
+          canEdit: vi,
+          isDeveloper: Si,
+          onProduct: Zi,
+          onDeleted: Xi
+        }), Si && !vi && (0, ki.jsx)(Xu, {
+          ownerDbId: Di.data.ownerDbId
+        })]
+      })
+    }
+
+    function Xu(ii) {
+      let {
+        ownerDbId: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, Ri.H)();
+      return (0, ki.jsxs)(Gi.LinkPreserveSearch, {
+        className: "StudioMonetiseLink StudioMonetiseArrowLink",
+        to: (0, Fi.d)(ui),
+        children: [Ui("creatorMonetise:creatorDashboard"), (0, ki.jsx)(mi.e, {
+          name: "arrow-right"
+        })]
+      })
+    }
+
+    function Qu(ii) {
+      let {
+        isDeveloper: ui,
+        ...Ui
+      } = ii;
+      const {
+        t: ei
+      } = (0, Ri.H)(), Wi = (0, Di.t)(void 0, {
+        refresh: !0
+      });
+      if ("loading" === Wi.kind) return (0, ki.jsx)("div", {
+        className: "StudioPageLoader",
+        children: (0, ki.jsx)(li.e, {})
+      });
+      if ("error" === Wi.kind) return (0, ki.jsx)("div", {
+        className: "StudioPageMessage",
+        children: ei("creatorMonetise:failedToLoad")
+      });
+      const {
+        tab: mi
+      } = Wi.status;
+      return (0, ki.jsxs)(ki.Fragment, {
+        children: ["monetiseManage" === mi && (0, ki.jsx)(Zu, {
+          ...Ui,
+          isOwner: !0,
+          isDeveloper: ui
+        }), "monetiseRevoked" === mi && (0, ki.jsx)(Pi.e, {
+          status: Wi.status
+        }), "monetiseOnboarding" === mi && (0, ki.jsx)(Du, {
+          status: Wi.status
+        })]
+      })
+    }
+
+    function zu(ii) {
+      let {
+        isOwner: ui,
+        isDeveloper: Ui,
+        ...ei
+      } = ii;
+      return (0, ki.jsxs)("div", {
+        className: "StudioMonetise StudioGameMonetise",
+        children: [ui && (0, ki.jsx)(Qu, {
+          ...ei,
+          isDeveloper: Ui
+        }), !ui && (0, ki.jsx)(Zu, {
+          ...ei,
+          isOwner: !1,
+          isDeveloper: Ui
+        })]
+      })
     }
   },
-  43276: (VV, GV) => {
-    function FV(VV) {
-      var GV = 32;
-      return (VV &= -VV) && GV--, 65535 & VV && (GV -= 16), 16711935 & VV && (GV -= 8), 252645135 & VV && (GV -= 4), 858993459 & VV && (GV -= 2), 1431655765 & VV && (GV -= 1), GV
+  9910: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Si,
+      e: () => vi,
+      g: () => Ii
+    });
+    var ei = Ui(9905),
+      Ri = Ui(764),
+      Wi = Ui(1470),
+      mi = Ui(4469),
+      li = Ui(1815),
+      Gi = Ui(1366);
+
+    function Ii(ii) {
+      const ui = (0, ei.e)(ii);
+      return 0 === ui ? (0, Ri.Q)(Math.round(ii)) : ii.toLocaleString(void 0, {
+        minimumFractionDigits: ui,
+        maximumFractionDigits: ui
+      })
     }
-    GV.INT_BITS = 32, GV.INT_MAX = 2147483647, GV.INT_MIN = -1 << 31, GV.sign = function(VV) {
-      return (VV > 0) - (VV < 0)
-    }, GV.abs = function(VV) {
-      var GV = VV >> 31;
-      return (VV ^ GV) - GV
-    }, GV.min = function(VV, GV) {
-      return GV ^ (VV ^ GV) & -(VV < GV)
-    }, GV.max = function(VV, GV) {
-      return VV ^ (VV ^ GV) & -(VV < GV)
-    }, GV.isPow2 = function(VV) {
-      return !(VV & VV - 1) && !!VV
-    }, GV.log2 = function(VV) {
-      var GV, FV;
-      return GV = (VV > 65535) << 4, GV |= FV = ((VV >>>= GV) > 255) << 3, GV |= FV = ((VV >>>= FV) > 15) << 2, (GV |= FV = ((VV >>>= FV) > 3) << 1) | (VV >>>= FV) >> 1
-    }, GV.log10 = function(VV) {
-      return VV >= 1e9 ? 9 : VV >= 1e8 ? 8 : VV >= 1e7 ? 7 : VV >= 1e6 ? 6 : VV >= 1e5 ? 5 : VV >= 1e4 ? 4 : VV >= 1e3 ? 3 : VV >= 100 ? 2 : VV >= 10 ? 1 : 0
-    }, GV.popCount = function(VV) {
-      return 16843009 * ((VV = (858993459 & (VV -= VV >>> 1 & 1431655765)) + (VV >>> 2 & 858993459)) + (VV >>> 4) & 252645135) >>> 24
-    }, GV.countTrailingZeros = FV, GV.nextPow2 = function(VV) {
-      return VV += 0 === VV, --VV, VV |= VV >>> 1, VV |= VV >>> 2, VV |= VV >>> 4, VV |= VV >>> 8, (VV |= VV >>> 16) + 1
-    }, GV.prevPow2 = function(VV) {
-      return VV |= VV >>> 1, VV |= VV >>> 2, VV |= VV >>> 4, VV |= VV >>> 8, (VV |= VV >>> 16) - (VV >>> 1)
-    }, GV.parity = function(VV) {
-      return VV ^= VV >>> 16, VV ^= VV >>> 8, VV ^= VV >>> 4, 27030 >>> (VV &= 15) & 1
-    };
-    var kV = new Array(256);
-    ! function(VV) {
-      for (var GV = 0; GV < 256; ++GV) {
-        var FV = GV,
-          kV = GV,
-          iV = 7;
-        for (FV >>>= 1; FV; FV >>>= 1) kV <<= 1, kV |= 1 & FV, --iV;
-        VV[GV] = kV << iV & 255
-      }
-    }(kV), GV.reverse = function(VV) {
-      return kV[255 & VV] << 24 | kV[VV >>> 8 & 255] << 16 | kV[VV >>> 16 & 255] << 8 | kV[VV >>> 24 & 255]
-    }, GV.interleave2 = function(VV, GV) {
-      return (VV = 1431655765 & ((VV = 858993459 & ((VV = 252645135 & ((VV = 16711935 & ((VV &= 65535) | VV << 8)) | VV << 4)) | VV << 2)) | VV << 1)) | (GV = 1431655765 & ((GV = 858993459 & ((GV = 252645135 & ((GV = 16711935 & ((GV &= 65535) | GV << 8)) | GV << 4)) | GV << 2)) | GV << 1)) << 1
-    }, GV.deinterleave2 = function(VV, GV) {
-      return (VV = 65535 & ((VV = 16711935 & ((VV = 252645135 & ((VV = 858993459 & ((VV = VV >>> GV & 1431655765) | VV >>> 1)) | VV >>> 2)) | VV >>> 4)) | VV >>> 16)) << 16 >> 16
-    }, GV.interleave3 = function(VV, GV, FV) {
-      return VV = 1227133513 & ((VV = 3272356035 & ((VV = 251719695 & ((VV = 4278190335 & ((VV &= 1023) | VV << 16)) | VV << 8)) | VV << 4)) | VV << 2), (VV |= (GV = 1227133513 & ((GV = 3272356035 & ((GV = 251719695 & ((GV = 4278190335 & ((GV &= 1023) | GV << 16)) | GV << 8)) | GV << 4)) | GV << 2)) << 1) | (FV = 1227133513 & ((FV = 3272356035 & ((FV = 251719695 & ((FV = 4278190335 & ((FV &= 1023) | FV << 16)) | FV << 8)) | FV << 4)) | FV << 2)) << 2
-    }, GV.deinterleave3 = function(VV, GV) {
-      return (VV = 1023 & ((VV = 4278190335 & ((VV = 251719695 & ((VV = 3272356035 & ((VV = VV >>> GV & 1227133513) | VV >>> 2)) | VV >>> 4)) | VV >>> 8)) | VV >>> 16)) << 22 >> 22
-    }, GV.nextCombination = function(VV) {
-      var GV = VV | VV - 1;
-      return GV + 1 | (~GV & -~GV) - 1 >>> FV(VV) + 1
+    const vi = [{
+      id: "superGems",
+      icon: (0, Gi.jsx)(mi.k, {})
+    }, {
+      id: "memberCores",
+      icon: (0, Gi.jsx)(mi.d, {})
+    }];
+
+    function Si(ii) {
+      let {
+        earnings: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, Wi.H)();
+      return null === ui ? (0, Gi.jsx)("td", {
+        children: "-"
+      }) : (0, Gi.jsxs)("td", {
+        className: "StudioLeaderboardEarnings",
+        children: [(0, Gi.jsx)("div", {
+          className: "StudioLeaderboardEarningsTotal",
+          children: Ii(ui.total)
+        }), (0, Gi.jsx)("div", {
+          className: "StudioLeaderboardEarningsParts",
+          children: vi.map((ii => {
+            let {
+              id: ei,
+              icon: Ri
+            } = ii;
+            const Wi = Ui(`creatorMonetise:earningsPerPlayer_${ei}`),
+              mi = Ii(ui[ei]);
+            return (0, Gi.jsx)(li.i, {
+              tooltipInner: Wi,
+              hoverOnly: !0,
+              children: (0, Gi.jsxs)("span", {
+                className: "StudioLeaderboardEarningsPart",
+                role: "img",
+                "aria-label": `${Wi}: ${mi}`,
+                children: [Ri, mi]
+              })
+            }, ei)
+          }))
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

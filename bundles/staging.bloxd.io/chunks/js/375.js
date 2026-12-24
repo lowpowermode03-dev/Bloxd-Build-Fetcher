@@ -1,176 +1,176 @@
 export const id = 375;
 export const ids = [375];
 export const modules = {
-  54904: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      _TGATextureLoader: () => KV
+  55214: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      _HDRTextureLoader: () => vi
     });
-    var kV = FV(43335);
-
-    function iV(VV) {
-      let GV = 0;
-      return {
-        id_length: VV[GV++],
-        colormap_type: VV[GV++],
-        image_type: VV[GV++],
-        colormap_index: VV[GV++] | VV[GV++] << 8,
-        colormap_length: VV[GV++] | VV[GV++] << 8,
-        colormap_size: VV[GV++],
-        origin: [VV[GV++] | VV[GV++] << 8, VV[GV++] | VV[GV++] << 8],
-        width: VV[GV++] | VV[GV++] << 8,
-        height: VV[GV++] | VV[GV++] << 8,
-        pixel_size: VV[GV++],
-        flags: VV[17]
+    var ei = Ui(43414);
+    class Ri {
+      static ConvertPanoramaToCubemap(ii, ui, Ui, ei) {
+        let Ri, Wi = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          mi = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!ii) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (ii.length != ui * Ui * 3) {
+          if (ii.length != ui * Ui * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          Ri = 4
+        } else Ri = 3;
+        return {
+          front: this.CreateCubemapTexture(ei, this.FACE_FRONT, ii, ui, Ui, Wi, mi, Ri),
+          back: this.CreateCubemapTexture(ei, this.FACE_BACK, ii, ui, Ui, Wi, mi, Ri),
+          left: this.CreateCubemapTexture(ei, this.FACE_LEFT, ii, ui, Ui, Wi, mi, Ri),
+          right: this.CreateCubemapTexture(ei, this.FACE_RIGHT, ii, ui, Ui, Wi, mi, Ri),
+          up: this.CreateCubemapTexture(ei, this.FACE_UP, ii, ui, Ui, Wi, mi, Ri),
+          down: this.CreateCubemapTexture(ei, this.FACE_DOWN, ii, ui, Ui, Wi, mi, Ri),
+          size: ei,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(ii, ui, Ui, ei, Ri, Wi, mi, li) {
+        const Gi = new ArrayBuffer(ii * ii * 4 * 3),
+          Ii = new Float32Array(Gi),
+          vi = Wi ? Math.max(1, Math.round(ei / 4 / ii)) : 1,
+          Si = 1 / vi,
+          Pi = Si * Si,
+          Di = ui[1].subtract(ui[0]).scale(Si / ii),
+          Zi = ui[3].subtract(ui[2]).scale(Si / ii),
+          Xi = 1 / ii;
+        let Qi = 0;
+        for (let zi = 0; zi < ii; zi++)
+          for (let Wi = 0; Wi < vi; Wi++) {
+            let Wi = ui[0],
+              Gi = ui[2];
+            for (let ui = 0; ui < ii; ui++)
+              for (let Si = 0; Si < vi; Si++) {
+                const vi = Gi.subtract(Wi).scale(Qi).add(Wi);
+                vi.normalize();
+                const Si = this.CalcProjectionSpherical(vi, Ui, ei, Ri, li, mi);
+                Ii[zi * ii * 3 + 3 * ui + 0] += Si.r * Pi, Ii[zi * ii * 3 + 3 * ui + 1] += Si.g * Pi, Ii[zi * ii * 3 + 3 * ui + 2] += Si.b * Pi, Wi = Wi.add(Di), Gi = Gi.add(Zi)
+              }
+            Qi += Xi * Si
+          }
+        return Ii
+      }
+      static CalcProjectionSpherical(ii, ui, Ui, ei, Ri, Wi) {
+        let mi = Math.atan2(ii.z, ii.x);
+        const li = Math.acos(ii.y);
+        for (; mi < -Math.PI;) mi += 2 * Math.PI;
+        for (; mi > Math.PI;) mi -= 2 * Math.PI;
+        let Gi = mi / Math.PI;
+        const Ii = li / Math.PI;
+        Gi = .5 * Gi + .5;
+        let vi = Math.round(Gi * Ui);
+        vi < 0 ? vi = 0 : vi >= Ui && (vi = Ui - 1);
+        let Si = Math.round(Ii * ei);
+        Si < 0 ? Si = 0 : Si >= ei && (Si = ei - 1);
+        const Pi = Wi ? ei - Si - 1 : Si;
+        return {
+          r: ui[Pi * Ui * Ri + vi * Ri + 0],
+          g: ui[Pi * Ui * Ri + vi * Ri + 1],
+          b: ui[Pi * Ui * Ri + vi * Ri + 2]
+        }
       }
     }
 
-    function lV(VV, GV) {
-      if (GV.length < 19) return void kV.e.Error("Unable to load TGA file - Not enough data to contain header");
-      let FV = 18;
-      const lV = iV(GV);
-      if (lV.id_length + FV > GV.length) return void kV.e.Error("Unable to load TGA file - Not enough data");
-      FV += lV.id_length;
-      let KV, yV = !1,
-        IV = !1,
-        dV = !1;
-      switch (lV.image_type) {
-        case 9:
-          yV = !0;
-        case 1:
-          IV = !0;
-          break;
-        case 10:
-          yV = !0;
-        case 2:
-          break;
-        case 11:
-          yV = !0;
-        case 3:
-          dV = !0
-      }
-      const XV = lV.pixel_size >> 3,
-        MV = lV.width * lV.height * XV;
-      let LV, jV, RV, eV, gV, YV, wV;
-      if (IV && (LV = GV.subarray(FV, FV += lV.colormap_length * (lV.colormap_size >> 3))), yV) {
-        let VV, kV, iV;
-        KV = new Uint8Array(MV);
-        let lV = 0;
-        const fV = new Uint8Array(XV);
-        for (; FV < MV && lV < MV;)
-          if (VV = GV[FV++], kV = 1 + (127 & VV), 128 & VV) {
-            for (iV = 0; iV < XV; ++iV) fV[iV] = GV[FV++];
-            for (iV = 0; iV < kV; ++iV) KV.set(fV, lV + iV * XV);
-            lV += XV * kV
-          } else {
-            for (kV *= XV, iV = 0; iV < kV; ++iV) KV[lV + iV] = GV[FV++];
-            lV += kV
-          }
-      } else KV = GV.subarray(FV, FV + (IV ? lV.width * lV.height : MV));
-      switch ((48 & lV.flags) >> 4) {
-        default:
-        case 2:
-          jV = 0, eV = 1, wV = lV.width, RV = 0, gV = 1, YV = lV.height;
-          break;
-        case 0:
-          jV = 0, eV = 1, wV = lV.width, RV = lV.height - 1, gV = -1, YV = -1;
-          break;
-        case 3:
-          jV = lV.width - 1, eV = -1, wV = -1, RV = 0, gV = 1, YV = lV.height;
-          break;
-        case 1:
-          jV = lV.width - 1, eV = -1, wV = -1, RV = lV.height - 1, gV = -1, YV = -1
-      }
-      const oV = "_getImageData" + (dV ? "Grey" : "") + lV.pixel_size + "bits",
-        OV = fV[oV](lV, LV, KV, RV, gV, YV, jV, eV, wV);
-      VV.JR()._uploadDataToTextureDirectly(VV, OV)
+    function Wi(ii, ui, Ui, ei, Ri, Wi) {
+      Ri > 0 ? (Ri = function(ii, ui) {
+        return ui > 1023 ? ii * Math.pow(2, 1023) * Math.pow(2, ui - 1023) : ui < -1074 ? ii * Math.pow(2, -1074) * Math.pow(2, ui + 1074) : ii * Math.pow(2, ui)
+      }(1, Ri - 136), ii[Wi + 0] = ui * Ri, ii[Wi + 1] = Ui * Ri, ii[Wi + 2] = ei * Ri) : (ii[Wi + 0] = 0, ii[Wi + 1] = 0, ii[Wi + 2] = 0)
     }
-    const fV = {
-      GetTGAHeader: iV,
-      UploadContent: lV,
-      _getImageData8bits: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
-        const IV = FV,
-          dV = GV,
-          XV = VV.width,
-          MV = VV.height;
-        let LV, jV, RV, eV = 0;
-        const gV = new Uint8Array(XV * MV * 4);
-        for (RV = kV; RV !== lV; RV += iV)
-          for (jV = fV; jV !== yV; jV += KV, eV++) LV = IV[eV], gV[4 * (jV + XV * RV) + 3] = 255, gV[4 * (jV + XV * RV) + 2] = dV[3 * LV + 0], gV[4 * (jV + XV * RV) + 1] = dV[3 * LV + 1], gV[4 * (jV + XV * RV) + 0] = dV[3 * LV + 2];
-        return gV
-      },
-      _getImageData16bits: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
-        const IV = FV,
-          dV = VV.width,
-          XV = VV.height;
-        let MV, LV, jV, RV = 0;
-        const eV = new Uint8Array(dV * XV * 4);
-        for (jV = kV; jV !== lV; jV += iV)
-          for (LV = fV; LV !== yV; LV += KV, RV += 2) {
-            MV = IV[RV + 0] + (IV[RV + 1] << 8);
-            const VV = 255 * ((31744 & MV) >> 10) / 31 | 0,
-              GV = 255 * ((992 & MV) >> 5) / 31 | 0,
-              FV = 255 * (31 & MV) / 31 | 0;
-            eV[4 * (LV + dV * jV) + 0] = VV, eV[4 * (LV + dV * jV) + 1] = GV, eV[4 * (LV + dV * jV) + 2] = FV, eV[4 * (LV + dV * jV) + 3] = 32768 & MV ? 0 : 255
-          }
-        return eV
-      },
-      _getImageData24bits: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
-        const IV = FV,
-          dV = VV.width,
-          XV = VV.height;
-        let MV, LV, jV = 0;
-        const RV = new Uint8Array(dV * XV * 4);
-        for (LV = kV; LV !== lV; LV += iV)
-          for (MV = fV; MV !== yV; MV += KV, jV += 3) RV[4 * (MV + dV * LV) + 3] = 255, RV[4 * (MV + dV * LV) + 2] = IV[jV + 0], RV[4 * (MV + dV * LV) + 1] = IV[jV + 1], RV[4 * (MV + dV * LV) + 0] = IV[jV + 2];
-        return RV
-      },
-      _getImageData32bits: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
-        const IV = FV,
-          dV = VV.width,
-          XV = VV.height;
-        let MV, LV, jV = 0;
-        const RV = new Uint8Array(dV * XV * 4);
-        for (LV = kV; LV !== lV; LV += iV)
-          for (MV = fV; MV !== yV; MV += KV, jV += 4) RV[4 * (MV + dV * LV) + 2] = IV[jV + 0], RV[4 * (MV + dV * LV) + 1] = IV[jV + 1], RV[4 * (MV + dV * LV) + 0] = IV[jV + 2], RV[4 * (MV + dV * LV) + 3] = IV[jV + 3];
-        return RV
-      },
-      _getImageDataGrey8bits: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
-        const IV = FV,
-          dV = VV.width,
-          XV = VV.height;
-        let MV, LV, jV, RV = 0;
-        const eV = new Uint8Array(dV * XV * 4);
-        for (jV = kV; jV !== lV; jV += iV)
-          for (LV = fV; LV !== yV; LV += KV, RV++) MV = IV[RV], eV[4 * (LV + dV * jV) + 0] = MV, eV[4 * (LV + dV * jV) + 1] = MV, eV[4 * (LV + dV * jV) + 2] = MV, eV[4 * (LV + dV * jV) + 3] = 255;
-        return eV
-      },
-      _getImageDataGrey16bits: function(VV, GV, FV, kV, iV, lV, fV, KV, yV) {
-        const IV = FV,
-          dV = VV.width,
-          XV = VV.height;
-        let MV, LV, jV = 0;
-        const RV = new Uint8Array(dV * XV * 4);
-        for (LV = kV; LV !== lV; LV += iV)
-          for (MV = fV; MV !== yV; MV += KV, jV += 2) RV[4 * (MV + dV * LV) + 0] = IV[jV + 0], RV[4 * (MV + dV * LV) + 1] = IV[jV + 0], RV[4 * (MV + dV * LV) + 2] = IV[jV + 0], RV[4 * (MV + dV * LV) + 3] = IV[jV + 1];
-        return RV
+
+    function mi(ii, ui) {
+      let Ui, ei = "";
+      for (let Ri = ui; Ri < ii.length - ui && (Ui = String.fromCharCode(ii[Ri]), "\n" != Ui); Ri++) ei += Ui;
+      return ei
+    }
+
+    function li(ii) {
+      let ui = mi(ii, 0);
+      if ("#" != ui[0] || "?" != ui[1]) throw "Bad HDR Format.";
+      let Ui = !1,
+        ei = !1,
+        Ri = 0;
+      do {
+        Ri += ui.length + 1, ui = mi(ii, Ri), "FORMAT=32-bit_rle_rgbe" == ui ? ei = !0 : 0 == ui.length && (Ui = !0)
+      } while (!Ui);
+      if (!ei) throw "HDR Bad header format, unsupported FORMAT";
+      Ri += ui.length + 1, ui = mi(ii, Ri);
+      const Wi = /^-Y (.*) \+X (.*)$/g.exec(ui);
+      if (!Wi || Wi.length < 3) throw "HDR Bad header format, no size";
+      const li = parseInt(Wi[2]),
+        Gi = parseInt(Wi[1]);
+      if (li < 8 || li > 32767) throw "HDR Bad header format, unsupported size";
+      return Ri += ui.length + 1, {
+        height: Gi,
+        width: li,
+        dataPosition: Ri
       }
-    };
-    class KV {
+    }
+
+    function Gi(ii, ui) {
+      return function(ii, ui) {
+        let Ui = ui.height;
+        const ei = ui.width;
+        let Ri, mi, li, Gi, vi, Si, Pi, Di, Zi = ui.dataPosition;
+        const Xi = new ArrayBuffer(4 * ei),
+          Qi = new Uint8Array(Xi),
+          zi = new ArrayBuffer(ui.width * ui.height * 4 * 3),
+          Yi = new Float32Array(zi);
+        for (; Ui > 0;) {
+          if (Ri = ii[Zi++], mi = ii[Zi++], li = ii[Zi++], Gi = ii[Zi++], 2 != Ri || 2 != mi || 128 & li || ui.width < 8 || ui.width > 32767) return Ii(ii, ui);
+          if ((li << 8 | Gi) != ei) throw "HDR Bad header format, wrong scan line width";
+          for (Si = 0, Di = 0; Di < 4; Di++)
+            for (Pi = (Di + 1) * ei; Si < Pi;)
+              if (Ri = ii[Zi++], mi = ii[Zi++], Ri > 128) {
+                if (vi = Ri - 128, 0 == vi || vi > Pi - Si) throw "HDR Bad Format, bad scanline data (run)";
+                for (; vi-- > 0;) Qi[Si++] = mi
+              } else {
+                if (vi = Ri, 0 == vi || vi > Pi - Si) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (Qi[Si++] = mi, --vi > 0)
+                  for (let ui = 0; ui < vi; ui++) Qi[Si++] = ii[Zi++]
+              } for (Di = 0; Di < ei; Di++) Ri = Qi[Di], mi = Qi[Di + ei], li = Qi[Di + 2 * ei], Gi = Qi[Di + 3 * ei], Wi(Yi, Ri, mi, li, Gi, (ui.height - Ui) * ei * 3 + 3 * Di);
+          Ui--
+        }
+        return Yi
+      }(ii, ui)
+    }
+
+    function Ii(ii, ui) {
+      let Ui = ui.height;
+      const ei = ui.width;
+      let Ri, mi, li, Gi, Ii, vi = ui.dataPosition;
+      const Si = new ArrayBuffer(ui.width * ui.height * 4 * 3),
+        Pi = new Float32Array(Si);
+      for (; Ui > 0;) {
+        for (Ii = 0; Ii < ui.width; Ii++) Ri = ii[vi++], mi = ii[vi++], li = ii[vi++], Gi = ii[vi++], Wi(Pi, Ri, mi, li, Gi, (ui.height - Ui) * ei * 3 + 3 * Ii);
+        Ui--
+      }
+      return Pi
+    }
+    Ri.FACE_LEFT = [new ei.p(-1, -1, -1), new ei.p(1, -1, -1), new ei.p(-1, 1, -1), new ei.p(1, 1, -1)], Ri.FACE_RIGHT = [new ei.p(1, -1, 1), new ei.p(-1, -1, 1), new ei.p(1, 1, 1), new ei.p(-1, 1, 1)], Ri.FACE_FRONT = [new ei.p(1, -1, -1), new ei.p(1, -1, 1), new ei.p(1, 1, -1), new ei.p(1, 1, 1)], Ri.FACE_BACK = [new ei.p(-1, -1, 1), new ei.p(-1, -1, -1), new ei.p(-1, 1, 1), new ei.p(-1, 1, -1)], Ri.FACE_DOWN = [new ei.p(1, 1, -1), new ei.p(1, 1, 1), new ei.p(-1, 1, -1), new ei.p(-1, 1, 1)], Ri.FACE_UP = [new ei.p(-1, -1, -1), new ei.p(-1, -1, 1), new ei.p(1, -1, -1), new ei.p(1, -1, 1)];
+    class vi {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
-        throw ".env not supported in Cube."
+        throw ".hdr not supported in Cube."
       }
-      loadData(VV, GV, FV) {
-        const kV = new Uint8Array(VV.buffer, VV.byteOffset, VV.byteLength),
-          fV = iV(kV);
-        FV(fV.width, fV.height, GV.generateMipMaps, !1, (() => {
-          lV(GV, kV)
+      loadData(ii, ui, Ui) {
+        const ei = new Uint8Array(ii.buffer, ii.byteOffset, ii.byteLength),
+          Ri = li(ei),
+          Wi = Gi(ei, Ri),
+          mi = Ri.width * Ri.height,
+          Ii = new Float32Array(4 * mi);
+        for (let li = 0; li < mi; li += 1) Ii[4 * li] = Wi[3 * li], Ii[4 * li + 1] = Wi[3 * li + 1], Ii[4 * li + 2] = Wi[3 * li + 2], Ii[4 * li + 3] = 1;
+        Ui(Ri.width, Ri.height, ui.generateMipMaps, !1, (() => {
+          const ii = ui.FX();
+          ui.type = 1, ui.format = 5, ui._gammaSpace = !1, ii._uploadDataToTextureDirectly(ui, Ii)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

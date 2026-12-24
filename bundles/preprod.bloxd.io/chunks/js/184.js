@@ -1,703 +1,1009 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  10131: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      default: () => BV
+  10324: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => zi
     });
-    var kV = FV(76),
-      iV = FV(2054),
-      lV = FV(797),
-      fV = FV(2645),
-      KV = FV(1422),
-      yV = FV(7623),
-      IV = FV(1565),
-      dV = FV(1897),
-      XV = FV(1988),
-      MV = FV(2043),
-      LV = FV(1979),
-      jV = FV(7053),
-      RV = FV(1472),
-      eV = FV(1414),
-      gV = FV.n(eV),
-      YV = FV(1664),
-      wV = FV(1649),
-      oV = FV(2941),
-      OV = FV(10137),
-      tV = FV(1444);
-    const qV = {
-        played: "friendsFeed:filterPlayed",
-        achievements: "friendsFeed:filterAchievements",
-        published: "friendsFeed:filterPublished",
-        streakMilestone: "friendsFeed:filterStreakMilestone",
-        streakLost: "friendsFeed:filterStreakLost"
-      },
-      AV = Object.keys(qV);
-
-    function TV(VV) {
+    var ei = Ui(1320),
+      Ri = Ui.n(ei),
+      Wi = Ui(80),
+      mi = Ui(2735),
+      li = Ui(162),
+      Gi = Ui(2046),
+      Ii = Ui(10270),
+      vi = Ui(1470),
+      Si = Ui(1803),
+      Pi = Ui(2013),
+      Di = Ui(8251),
+      Zi = Ui(1939),
+      Xi = Ui(10332),
+      Qi = Ui(1366);
+    const zi = (0, Wi.memo)((function(ii) {
+      var ui;
       let {
-        hidden: GV,
-        setHidden: FV
-      } = VV;
+        delegation: Ui,
+        endsAt: ei,
+        compact: zi = !1
+      } = ii;
       const {
-        t: iV
-      } = (0, IV.D)(), [lV, fV] = (0, kV.useState)(!1), KV = (0, kV.useRef)(null), yV = (0, kV.useRef)(null), XV = (0, kV.useCallback)((() => {
-        fV(!1)
-      }), []);
-      (0, oV.e)(KV, XV), (0, YV.v)("popup", yV, XV, lV), (0, kV.useEffect)((() => {
-        if (!lV) return;
-        const VV = VV => {
-          "Escape" === VV.key && (VV.stopPropagation(), XV())
-        };
-        return window.addEventListener("keydown", VV, !0), () => {
-          window.removeEventListener("keydown", VV, !0)
-        }
-      }), [lV, XV]);
-      return (0, tV.jsxs)("div", {
-        ref: KV,
-        className: "FriendsFeedFilter",
-        onClick: VV => {
-          VV.target === VV.currentTarget && fV(!lV)
-        },
-        children: [(0, tV.jsxs)(LV.d, {
-          className: "FriendsFeedFilterButton",
-          ariaExpanded: lV,
-          onClick: () => {
-            fV(!lV)
-          },
-          children: [iV("friendsFeed:filter"), (0, tV.jsx)(dV.e, {
-            name: lV ? "caret-up" : "caret-down",
-            className: "FriendsFeedFilterCaret"
-          })]
-        }), lV && (0, tV.jsx)(wV.e, {
-          level: 3,
-          surface: "raised",
-          ref: yV,
-          className: "FriendsFeedFilterMenu",
-          children: AV.map((VV => (0, tV.jsxs)("label", {
-            className: "FriendsFeedFilterEntry",
-            "data-pad-focusable": !0,
-            children: [(0, tV.jsxs)("span", {
-              className: gV()("FriendsFeedFilterTick", !GV.has(VV) && "FriendsFeedFilterTickChecked"),
-              children: [(0, tV.jsx)("input", {
-                type: "checkbox",
-                checked: !GV.has(VV),
-                onChange: () => {
-                  (VV => {
-                    const kV = new Set(GV);
-                    kV.has(VV) ? kV.delete(VV) : kV.add(VV), FV(kV)
-                  })(VV)
+        t: Yi,
+        selectedLanguage: di
+      } = (0, vi.H)(), [si, Oi] = (0, Wi.useState)(!1), [ti, Ti] = (0, Wi.useState)(null), {
+        delegationId: qi,
+        game: gi,
+        membershipName: ri,
+        cores: ki,
+        lockedUntil: ji,
+        unlocked: ni
+      } = Ui, Vi = null !== (ui = null === gi || void 0 === gi ? void 0 : gi.name) && void 0 !== ui ? ui : Yi("memberCores:unavailableGame"), Hi = (0, mi.C)(ki), Ei = ni || Date.now() >= ji, fi = ii => Yi("memberCores:lockedUntil", {
+        date: (0, Xi.d)(di.code, "memberCores:lockedUntil", ii)
+      });
+      let Ni = null;
+      null !== ei ? Ni = Yi("memberCores:endsOn", {
+        date: (0, Xi.d)(di.code, "memberCores:endsOn", ei)
+      }) : Ei || (Ni = fi(ji));
+      const yi = async () => {
+        var ii;
+        if (await async function(ii, ui, Ui) {
+            return !0 === await Si.NotificationProvider.showPromptPopup({
+              title: null === ui ? "memberCores:endTitle" : "memberCores:endTitleInGame",
+              subtitle: "memberCores:endSubtitle",
+              textOpts: {
+                title: {
+                  membership: ii,
+                  game: ui
+                },
+                subtitle: {
+                  cores: Ui
+                },
+                cancelText: {
+                  membership: ii
                 }
-              }), (0, tV.jsx)(dV.e, {
-                name: "check",
-                className: "FriendsFeedFilterTickMark"
-              })]
-            }), (0, tV.jsx)("span", {
-              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${VV}`,
-              children: (0, tV.jsx)(dV.e, {
-                name: OV.f[VV]
-              })
-            }), (0, tV.jsx)("span", {
-              className: "FriendsFeedFilterName",
-              children: iV(qV[VV])
-            })]
-          }, VV)))
+              },
+              confirmText: "memberCores:end",
+              confirmTooltip: "",
+              cancelText: "memberCores:keep",
+              cancelTooltip: "",
+              tone: "destructive",
+              unlockPointerKey: "memberCoreEnd"
+            }).getResult()
+          }(ri, null !== (ii = null === gi || void 0 === gi ? void 0 : gi.name) && void 0 !== ii ? ii : null, Hi)) {
+          Oi(!0), Ti(null);
+          try {
+            const ii = await Ii.b.end(qi);
+            "locked" === ii.outcome && Ti(fi(ii.lockedUntil))
+          } catch (ui) {
+            console.error("MemberCores: ending a delegation failed:", ui), Ti(Yi("memberCores:endFailed"))
+          } finally {
+            Oi(!1)
+          }
+        }
+      };
+      return (0, Qi.jsxs)("div", {
+        className: Ri()("MemberCoreDelegation", {
+          MemberCoreDelegationCompact: zi
+        }),
+        children: [!zi && null !== gi && (0, Qi.jsx)(Pi.LinkPreserveSearch, {
+          "aria-label": gi.name,
+          to: (0, Gi.z)((0, li.A)(gi.schematicId), null === gi.urlId ? null : {
+            urlId: gi.urlId,
+            name: gi.name
+          }),
+          children: (0, Qi.jsx)("div", {
+            className: "MemberCoreDelegationImage",
+            children: (0, Qi.jsx)(Di.b, {
+              game: gi
+            })
+          })
+        }), !zi && null === gi && (0, Qi.jsx)("div", {
+          className: "MemberCoreDelegationImage"
+        }), (0, Qi.jsxs)("div", {
+          className: "MemberCoreDelegationText",
+          children: [(0, Qi.jsx)("div", {
+            className: "MemberCoreDelegationName",
+            children: ri
+          }), (0, Qi.jsx)("div", {
+            className: "MemberCoreDelegationGameName",
+            children: Vi
+          }), (0, Qi.jsx)("div", {
+            className: "MemberCoreDelegationStatus",
+            children: null === Ni ? Hi : `${Hi} \xb7 ${Ni}`
+          }), null !== ti && (0, Qi.jsx)("div", {
+            className: "MemberCoreDelegationError",
+            children: ti
+          })]
+        }), (0, Qi.jsxs)("div", {
+          className: "MemberCoreDelegationActions",
+          children: [Ei && (0, Qi.jsx)(Zi.N, {
+            className: "MemberCoreDelegationButton",
+            loading: si,
+            padDestructive: !0,
+            onClick: () => {
+              yi()
+            },
+            children: Yi("memberCores:end")
+          }), !1]
         })]
       })
-    }
-    var cV = FV(10151);
-    const pV = new Set,
-      aV = (0, kV.lazy)((() => (0, cV.c)().then((VV => ({
-        default: VV.FriendsFeedList
-      })))));
+    }))
+  },
+  10341: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Yi,
+      h: () => si,
+      l: () => zi
+    });
+    var ei = Ui(1320),
+      Ri = Ui.n(ei),
+      Wi = Ui(80),
+      mi = Ui(2735),
+      li = Ui(5361),
+      Gi = Ui(10278),
+      Ii = Ui(1470),
+      vi = Ui(5280),
+      Si = Ui(5312),
+      Pi = Ui(4469),
+      Di = Ui(5632),
+      Zi = Ui(1939),
+      Xi = Ui(5640),
+      Qi = Ui(1366);
 
-    function BV() {
+    function zi(ii, ui) {
+      var Ui, ei, Ri;
+      let Wi = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return null === ii ? null : null !== (Ui = null !== (ei = null !== (Ri = ii.find((ii => ii.cores === ui))) && void 0 !== Ri ? Ri : (0, Gi.v)(ii, Wi)) && void 0 !== ei ? ei : ii.at(-1)) && void 0 !== Ui ? Ui : null
+    }
+
+    function Yi(ii) {
+      var ui;
+      let {
+        plans: Ui,
+        loadingLevels: ei = mi.v,
+        actionLabel: Ri,
+        busy: Gi,
+        paymentPending: Pi = !1,
+        notice: Yi,
+        closed: si = !1,
+        analyticsClick: Oi,
+        quiet: ti = !1,
+        startOnCores: Ti = 0,
+        wD: qi,
+        onChoose: gi
+      } = ii;
       const {
-        t: VV
-      } = (0, IV.D)(), GV = (0, MV.useNavigatePreserveSearch)(), FV = (0, iV.o)(), {
-        userContext: eV,
-        isUserContextUpdating: gV
-      } = (0, RV.e)(), {
-        feed: YV,
-        answer: wV,
-        refetch: oV
-      } = (0, cV.e)(eV, gV ? null : cV.d), [OV, qV] = (0, kV.useState)(pV);
-      (0, kV.useEffect)((() => {
-        fV.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), KV.f.close({
-          gameState: "landingPage"
-        })
-      }), [FV.key]);
-      const AV = (0, lV.h)({
-          name: eV.getPlayerName()
+        t: ri
+      } = (0, Ii.H)(), ki = ti ? Zi.e : Zi.j, [ji, ni] = (0, Wi.useState)(null), Vi = void 0 === qi ? ji : qi.cores, Hi = zi(Ui, Vi, Ti), Ei = null === Hi ? "\u2026" : (0, li.d)(ri, Hi.pkg, "short"), fi = null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.map((ii => ({
+        cores: ii.cores,
+        pkg: ii.pkg
+      })))) && void 0 !== ui ? ui : ei.map((ii => ({
+        cores: ii,
+        pkg: null
+      })));
+      return (0, Qi.jsxs)(Qi.Fragment, {
+        children: [(0, Qi.jsx)("div", {
+          className: "MemberCorePlans",
+          children: fi.map((ii => {
+            let {
+              cores: ui,
+              pkg: ei
+            } = ii;
+            return (0, Qi.jsx)(di, {
+              cores: ui,
+              pkg: ei,
+              picked: !si && ui === (null === Hi || void 0 === Hi ? void 0 : Hi.cores),
+              off: si,
+              disabled: null === Ui || Gi || Pi || si,
+              onPick: void 0 === qi ? ni : qi.set
+            }, ui)
+          }))
+        }), (0, Qi.jsx)(ki, {
+          className: "MemberCoresButton MemberCorePlanAction",
+          disabled: null === Hi || Pi || si,
+          loading: Gi,
+          onClick: () => {
+            const ii = Hi;
+            ni(ii.cores), gi(ii)
+          },
+          analyticsClick: Oi,
+          children: (0, Qi.jsxs)("span", {
+            className: "MemberCorePlanActionLabel",
+            children: [(0, Qi.jsx)("span", {
+              children: (0, Qi.jsx)(Xi.c, {
+                label: Ri(Ei),
+                price: null === Hi ? Ei : (0, vi.e)(Hi.pkg)
+              })
+            }), (0, Qi.jsx)("span", {
+              className: "MemberCorePlanRecurring",
+              children: ri("payments:recurring")
+            })]
+          })
+        }), (0, Qi.jsx)(Si.e, {
+          notice: Yi,
+          className: "SmallTextBold MemberCorePlansNotice"
+        }), (null === Yi || void 0 === Yi ? void 0 : Yi.offersRestore) && (0, Qi.jsx)(Di.d, {})]
+      })
+    }
+    const di = (0, Wi.memo)((function(ii) {
+      let {
+        cores: ui,
+        pkg: Ui,
+        picked: ei,
+        off: Wi,
+        disabled: Gi,
+        onPick: Si
+      } = ii;
+      const {
+        t: Di
+      } = (0, Ii.H)(), Zi = null === Ui ? null : {
+        price: (0, vi.e)(Ui),
+        label: (0, li.d)(Di, Ui, "short")
+      };
+      return (0, Qi.jsxs)("button", {
+        type: "button",
+        className: Ri()("MemberCorePlan", {
+          Selected: ei,
+          Off: Wi
         }),
-        aV = () => {
-          const VV = (0, MV.getPreviousLocation)();
-          gV ? (0, MV.navigateToHomePage)() : null === VV || VV.startsWith("/play") ? GV(AV) : GV(-1)
-        };
-      (0, jV.e)(aV);
-      const BV = "answered" === wV && (null === YV || 0 === YV.entries.length);
-      return (0, kV.useEffect)((() => {
-        BV && GV(AV, {
-          replace: !0
-        })
-      }), [BV, GV, AV]), (0, tV.jsxs)("div", {
-        className: "FriendsFeedPage",
-        children: [(0, tV.jsx)("div", {
-          className: "FriendsFeedPageBackground",
-          children: (0, tV.jsx)("div", {
-            className: "FriendsFeedPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${yV})`
-            }
-          })
-        }), (0, tV.jsx)("div", {
-          className: "FriendsFeedPageHeader",
-          children: (0, tV.jsx)(LV.c, {
-            onClick: aV,
-            children: VV("general:back")
-          })
-        }), (0, tV.jsxs)("div", {
-          className: "FriendsFeedPageBody",
-          children: [(0, tV.jsxs)("div", {
-            className: "FriendsFeedPageTitleRow",
-            children: [(0, tV.jsx)("h1", {
-              className: "FriendsFeedPageTitle FullyFancyText",
-              children: VV("friendsFeed:title")
-            }), YV && YV.entries.length > 0 && (0, tV.jsx)(TV, {
-              hidden: OV,
-              setHidden: qV
-            })]
-          }), "failed" === wV && (0, tV.jsxs)("div", {
-            className: "FriendsFeedPageMessage",
-            children: [(0, tV.jsx)(dV.e, {
-              name: "face-dizzy"
-            }), (0, tV.jsx)("div", {
-              children: VV("friendsFeed:loadFailed")
-            }), (0, tV.jsx)(LV.d, {
-              onClick: () => {
-                oV()
-              },
-              children: VV("general:tryAgain")
-            })]
-          }), "waiting" === wV && (0, tV.jsx)("div", {
-            className: "FriendsFeedPageMessage",
-            children: (0, tV.jsx)(XV.c, {})
-          }), YV && YV.entries.length > 0 && (0, tV.jsx)(mV, {
-            feed: YV,
-            hiddenKinds: OV
+        "aria-pressed": ei,
+        "aria-label": null === Zi ? (0, mi.C)(ui) : `${(0,mi.C)(ui)}, ${Zi.label}`,
+        disabled: Gi,
+        onClick: () => {
+          Si(ui)
+        },
+        children: [(0, Qi.jsx)(Pi.b, {
+          amount: ui,
+          className: "MemberCorePlanCount"
+        }), (0, Qi.jsxs)("span", {
+          className: "MemberCorePlanPrice",
+          children: [null === Zi && "\u2026", null !== Zi && (0, Qi.jsx)(Xi.c, {
+            ...Zi
           })]
         })]
       })
-    }
+    }));
 
-    function mV(VV) {
+    function si(ii) {
       let {
-        feed: GV,
-        hiddenKinds: FV
-      } = VV;
-      const {
-        t: iV
-      } = (0, IV.D)(), lV = (0, kV.useMemo)((() => (0, OV.u)(GV.entries)), [GV]), fV = (0, kV.useMemo)((() => lV.filter((VV => !FV.has(VV.ffKind)))), [lV, FV]);
-      return 0 === fV.length ? (0, tV.jsx)("div", {
-        className: "FriendsFeedPageFilteredEmpty",
-        children: iV("friendsFeed:filteredEmpty")
-      }) : (0, tV.jsx)(kV.Suspense, {
-        fallback: (0, tV.jsx)(XV.c, {}),
-        children: (0, tV.jsx)(aV, {
-          feed: GV,
-          entries: fV,
-          expanded: !0
+        retry: ui
+      } = ii;
+      return (0, Qi.jsx)("section", {
+        className: "MemberCoresSection",
+        children: (0, Qi.jsx)(Si.f, {
+          messageKey: "memberCores:plansLoadFailed",
+          retry: ui,
+          unwrapped: !0,
+          noticeClassName: "MemberCoresError",
+          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
         })
       })
     }
   },
-  10137: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => fV,
-      f: () => lV,
-      j: () => oV,
-      n: () => yV,
-      p: () => KV,
-      r: () => wV,
-      u: () => YV,
-      y: () => MV
+  10347: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Si
     });
-    var kV = FV(10145),
-      iV = FV(169);
-    const lV = {
-        published: "hammer",
-        achievements: "trophy",
-        played: "gamepad",
-        streakMilestone: "fire",
-        streakLost: "heart-crack"
-      },
-      fV = 3;
+    var ei = Ui(2696),
+      Ri = Ui(10278),
+      Wi = Ui(5097),
+      mi = Ui(5180),
+      li = Ui(10292),
+      Gi = Ui(1470),
+      Ii = Ui(10341),
+      vi = Ui(1366);
 
-    function KV(VV, GV, FV, kV) {
-      const iV = FV ? VV : VV.slice(0, kV);
-      return {
-        listed: iV,
-        more: Math.max(0, GV - iV.length),
-        canOpen: iV.length < VV.length
-      }
-    }
-
-    function yV(VV, GV, FV, kV) {
-      switch (GV.ffKind) {
-        case "published": {
-          const VV = kV.customGamePath({
-            schematicId: GV.ffSchematicId,
-            urlId: GV.ffGameUrlId,
-            name: GV.ffGameName
-          });
-          return {
-            key: "friendsFeed:published",
-            values: {},
-            game: {
-              name: GV.ffGameName,
-              path: VV
-            }
-          }
-        }
-        case "achievements": {
-          const VV = GV.ffKeys.map(kV.achievementTitle).find((VV => null !== VV));
-          if (VV) {
-            const FV = GV.ffCount - 1;
-            return FV > 0 ? {
-              key: "friendsFeed:achievementAndMore",
-              values: {
-                achievement: VV,
-                count: FV
-              },
-              game: null
-            } : {
-              key: "friendsFeed:achievement",
-              values: {
-                achievement: VV
-              },
-              game: null
-            }
-          }
-          return 1 === GV.ffCount ? {
-            key: "friendsFeed:achievementsOne",
-            values: {},
-            game: null
-          } : {
-            key: "friendsFeed:achievementsMany",
-            values: {
-              count: GV.ffCount
-            },
-            game: null
-          }
-        }
-        case "played": {
-          var iV;
-          const FV = function(VV) {
-            const GV = [];
-            for (const FV of VV) {
-              const VV = null === FV.game.path ? GV.find((VV => null === VV.game.path && VV.game.name === FV.game.name)) : void 0;
-              VV ? VV.minutes = null === VV.minutes || null === FV.minutes ? null : VV.minutes + FV.minutes : GV.push({
-                ...FV
-              })
-            }
-            return GV.sort(((VV, GV) => {
-              var FV, kV;
-              return (null !== (FV = GV.minutes) && void 0 !== FV ? FV : -1) - (null !== (kV = VV.minutes) && void 0 !== kV ? kV : -1)
+    function Si(ii) {
+      let {
+        upgrading: ui,
+        quiet: Ui = !1,
+        wD: Si,
+        startOnCores: Pi = 0,
+        saysWhyClosed: Di = !0
+      } = ii;
+      const {
+        t: Zi
+      } = (0, Gi.H)(), {
+        plans: Xi,
+        loadFailed: Qi,
+        retry: zi,
+        purchaseUnderWay: Yi,
+        subscribeHeld: di,
+        notice: si,
+        changePlan: Oi
+      } = (0, li.d)(mi.d), ti = null === Xi ? null : (0, Ri.i)(Xi, ui.levels), Ti = ui.subscription.actions.planChangedToday;
+      return Qi ? (0, vi.jsx)(Ii.h, {
+        retry: zi
+      }) : 0 === (null === ti || void 0 === ti ? void 0 : ti.length) ? null : (0, vi.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [(0, vi.jsx)("h2", {
+          className: "MemberCoresSectionTitle",
+          children: Zi("memberCores:biggerPlans")
+        }), (0, vi.jsx)("div", {
+          className: "MemberCoresNote",
+          children: Zi((qi = (0, ei.getBillingStore)(), "googlePlay" === qi ? "memberCores:upgradeKeepsRenewalDate" : "appStore" === qi ? "memberCores:upgradeRefundsUnused" : "memberCores:upgradeStartsToday"))
+        }), (0, vi.jsx)(Ii.d, {
+          plans: ti,
+          loadingLevels: ui.levels,
+          quiet: Ui,
+          wD: Si,
+          startOnCores: !0 === (null === ti || void 0 === ti ? void 0 : ti.some((ii => ii.cores >= Pi))) ? Pi : 0,
+          actionLabel: ii => Zi("payments:upgrade", {
+            price: ii
+          }),
+          busy: Yi,
+          paymentPending: di,
+          notice: null !== si && void 0 !== si ? si : Ti && Di ? {
+            kind: "info",
+            key: Wi.g
+          } : null,
+          closed: Ti,
+          analyticsClick: {
+            id: "store.buy",
+            value: "memberCores_upgrade"
+          },
+          onChoose: ii => {
+            Oi(ui, ii, "memberCores").then((ii => {
+              "failed" === (null === ii || void 0 === ii ? void 0 : ii.kind) && ii.errorKey === Wi.f && ui.reload()
             }))
-          }((null !== (iV = GV.ffPlays) && void 0 !== iV ? iV : [GV]).map((GV => ({
-            game: IV(VV, GV, kV),
-            minutes: GV.ffMinutes
-          }))));
-          if (FV.length >= 2) {
-            const VV = FV.map((VV => {
-              let {
-                game: GV,
-                minutes: FV
-              } = VV;
-              return {
-                game: GV,
-                time: null === FV ? null : kV.formatMinutes(FV)
-              }
-            }));
-            return {
-              key: "friendsFeed:playedGames",
-              values: {},
-              game: null,
-              games: VV
-            }
           }
-          const {
-            game: lV,
-            minutes: fV
-          } = FV[0];
-          return null === fV ? {
-            key: "friendsFeed:played",
-            values: {},
-            game: lV
-          } : {
-            key: "friendsFeed:playedFor",
-            values: {
-              time: kV.formatMinutes(fV)
-            },
-            game: lV
-          }
+        })]
+      });
+      var qi
+    }
+  },
+  10337: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => mi
+    });
+    var ei = Ui(1470),
+      Ri = Ui(4469),
+      Wi = Ui(1366);
+
+    function mi(ii) {
+      let {
+        mine: ui,
+        amountClassName: Ui
+      } = ii;
+      const {
+        t: mi
+      } = (0, ei.H)();
+      return (0, Wi.jsxs)(Wi.Fragment, {
+        children: [(0, Wi.jsx)(Ri.b, {
+          amount: ui.freeCores,
+          className: Ui
+        }), mi(1 === ui.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
+          owned: String(ui.ownedCores)
+        })]
+      })
+    }
+  },
+  10304: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Si
+    });
+    var ei = Ui(2735),
+      Ri = Ui(2696),
+      Wi = Ui(1470),
+      mi = Ui(5401),
+      li = Ui(1366);
+    const Gi = {
+        keepsUntil: "memberCores:cancelKeepsUntil",
+        endsNow: "memberCores:cancelEndsNow"
+      },
+      Ii = {
+        appStore: {
+          manage: "memberCores:changeOrCancelInStore"
+        },
+        googlePlay: {
+          renewingNote: "memberCores:newPlanAfterCancel"
         }
-        case "streakMilestone":
-          return {
-            key: "friendsFeed:streakMilestone", values: {
-              count: GV.ffDays
-            }, game: null
-          };
-        case "streakLost":
-          return {
-            key: FV ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: GV.ffDays
-            }, game: null
-          }
-      }
-    }
+      };
 
-    function IV(VV, GV, FV) {
-      const kV = GV.ffPlayed;
-      var iV;
-      return "ffGame" in kV ? null !== (iV = FV.bloxdGame(kV.ffGame)) && void 0 !== iV ? iV : {
-        name: VV("friendsFeed:aGame"),
-        path: null
-      } : null === kV.ffGameName || null === kV.ffSchematicId ? {
-        name: VV("friendsFeed:aWorld"),
-        path: null
-      } : {
-        name: kV.ffGameName,
-        path: FV.customGamePath({
-          schematicId: kV.ffSchematicId,
-          urlId: kV.ffGameUrlId,
-          name: kV.ffGameName
-        })
-      }
-    }
-    const dV = "\0";
-
-    function XV(VV) {
-      return VV.split(dV).map(((VV, GV) => GV % 2 === 1 ? {
-        ffSlotName: VV
-      } : {
-        ffText: VV
-      }))
-    }
-
-    function MV(VV, GV) {
-      return XV(VV(GV.key, {
-        ...GV.values,
-        player: `${dV}player${dV}`,
-        game: `${dV}game${dV}`,
-        games: `${dV}games${dV}`,
-        more: `${dV}more${dV}`
-      })).flatMap((FV => {
-        return "ffText" in FV ? [FV] : "games" === FV.ffSlotName ? function(VV, GV) {
-          return GV.flatMap(((GV, FV) => {
-            const kV = 0 === FV ? [] : [{
-              ffText: VV("friendsFeed:listSeparator")
-            }];
-            if (null === GV.time) return [...kV, {
-              ffGame: GV.game
-            }];
-            const iV = XV(VV("friendsFeed:gameFor", {
-              game: `${dV}game${dV}`,
-              time: GV.time
-            })).map((VV => "ffText" in VV ? VV : {
-              ffGame: GV.game
-            }));
-            return [...kV, ...iV]
-          }))
-        }(VV, null !== (kV = GV.games) && void 0 !== kV ? kV : []) : [{
-          ffSlot: FV.ffSlotName
-        }];
-        var kV
-      })).filter((VV => !("ffText" in VV) || "" !== VV.ffText))
-    }
-
-    function LV(VV) {
-      const GV = new Date(VV);
-      return GV.setHours(0, 0, 0, 0), GV.getTime()
-    }
-
-    function jV(VV) {
-      const GV = VV.ffPlayed;
-      return "ffGame" in GV || null !== GV.ffSchematicId ? "ffGame" in GV ? `g${GV.ffGame}` : `c${GV.ffSchematicId}` : null
-    }
-
-    function RV(VV) {
-      switch (VV.ffKind) {
-        case "played":
-          return `${VV.ffPlayer}|played|${LV(VV.ffAt)}`;
-        case "achievements":
-          return `${VV.ffPlayer}|achievements|${LV(VV.ffAt)}`;
-        default:
-          return null
-      }
-    }
-
-    function eV(VV, GV) {
-      var FV, kV;
-      return (null !== (FV = GV.ffMinutes) && void 0 !== FV ? FV : -1) - (null !== (kV = VV.ffMinutes) && void 0 !== kV ? kV : -1) || GV.ffAt - VV.ffAt
-    }
-
-    function gV(VV, GV) {
-      if ("played" === VV.ffKind && "played" === GV.ffKind) {
-        const {
-          ffPlays: FV,
-          ...kV
-        } = VV, iV = function(VV, GV) {
-          const FV = jV(GV),
-            kV = null === FV ? -1 : VV.findIndex((VV => jV(VV) === FV));
-          if (-1 === kV) return [...VV, GV];
-          const iV = VV[kV],
-            lV = null === iV.ffMinutes || null === GV.ffMinutes ? null : iV.ffMinutes + GV.ffMinutes;
-          return VV.map(((VV, FV) => FV === kV ? {
-            ...iV,
-            ffAt: Math.max(iV.ffAt, GV.ffAt),
-            ffMinutes: lV
-          } : VV))
-        }(null !== FV && void 0 !== FV ? FV : [kV], GV), lV = Math.max(VV.ffAt, GV.ffAt);
-        if (1 === iV.length) return {
-          ...iV[0],
-          ffAt: lV
-        };
-        const fV = [...iV].sort(eV);
-        return {
-          ...fV[0],
-          ffAt: lV,
-          ffPlays: fV
+    function vi(ii) {
+      let {
+        subscription: ui
+      } = ii;
+      if ("googlePlay" !== (0, Ri.getBillingStore)() || null === ui || 0 === ui.actions.changeTo.length || !(0, Ri.storeChangesPlansHere)()) return Ii;
+      const Ui = (0, ei.E)(ui.info.productId) === ei.v[0];
+      return {
+        ...Ii,
+        googlePlay: Ui ? {} : {
+          renewingNote: "memberCores:smallerPlanAfterCancel"
         }
       }
-      if ("achievements" === VV.ffKind && "achievements" === GV.ffKind) {
-        const FV = Array.from(new Set([...VV.ffKeys, ...GV.ffKeys])).slice(0, kV.e);
-        return {
-          ...VV,
-          ffAt: Math.max(VV.ffAt, GV.ffAt),
-          ffKeys: FV,
-          ffCount: VV.ffCount + GV.ffCount
-        }
-      }
-      return VV
     }
 
-    function YV(VV) {
-      const GV = [],
-        FV = new Map;
-      for (const kV of function(VV) {
-          return VV.map((VV => {
-            if ("streakMilestone" !== VV.ffKind && "streakLost" !== VV.ffKind || VV.ffAt % iV.f !== iV.f - 1) return VV;
-            const GV = new Date(VV.ffAt),
-              FV = new Date(GV.getUTCFullYear(), GV.getUTCMonth(), GV.getUTCDate(), 12).getTime();
-            return {
-              ...VV,
-              ffAt: Math.min(VV.ffAt, FV)
-            }
-          })).sort(((VV, GV) => GV.ffAt - VV.ffAt))
-        }(VV)) {
-        const VV = RV(kV),
-          iV = null === VV ? void 0 : FV.get(VV);
-        void 0 === iV ? (null !== VV && FV.set(VV, GV.length), GV.push(kV)) : GV[iV] = gV(GV[iV], kV)
-      }
-      return GV
+    function Si(ii) {
+      let {
+        management: ui,
+        backsMemberships: Ui
+      } = ii;
+      const {
+        t: ei
+      } = (0, Wi.H)();
+      return (0, li.jsx)(mi.f, {
+        management: ui,
+        name: ei("memberCores:planName"),
+        cancelSubtitleKeys: Ui ? Gi : void 0,
+        storePageKeys: vi(ui)
+      })
     }
+  },
+  10332: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Ri
+    });
+    var ei = Ui(1470);
 
-    function wV(VV) {
-      const GV = [];
-      for (const FV of VV) {
-        const VV = LV(FV.ffAt),
-          kV = GV[GV.length - 1];
-        (null === kV || void 0 === kV ? void 0 : kV.dayStart) === VV ? kV.entries.push(FV) : GV.push({
-          dayStart: VV,
-          entries: [FV]
-        })
-      }
-      return GV
-    }
-
-    function oV(VV, GV, FV, kV) {
-      const iV = LV(kV);
-      if (FV >= iV) return VV("friendsFeed:today");
-      const lV = new Date(iV);
-      return lV.setDate(lV.getDate() - 1), FV >= lV.getTime() ? VV("friendsFeed:yesterday") : new Date(FV).toLocaleDateString(GV, {
-        weekday: "short",
+    function Ri(ii, ui, Ui) {
+      return (0, ei.g)(ii, ui, function(ii) {
+        return 6e4 * Math.ceil(ii / 6e4)
+      }(Ui), {
         month: "short",
         day: "numeric"
       })
     }
   },
-  10151: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => fV,
-      d: () => KV,
-      e: () => IV
+  10313: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Di
     });
-    var kV = FV(76),
-      iV = FV(2019),
-      lV = FV(10158);
+    var ei = Ui(1320),
+      Ri = Ui.n(ei),
+      Wi = Ui(80),
+      mi = Ui(162),
+      li = Ui(2046),
+      Gi = Ui(1970),
+      Ii = Ui(2013),
+      vi = Ui(8251),
+      Si = Ui(1366);
+    const Pi = (0, Wi.memo)((function(ii) {
+      let {
+        entry: {
+          game: ui
+        },
+        lit: Ui,
+        analyticsValue: ei,
+        onClick: Wi
+      } = ii;
+      const {
+        schematicId: Pi,
+        name: Di
+      } = ui;
+      return (0, Si.jsx)("li", {
+        className: Ri()("MemberCoresGameTile", {
+          MemberCoresGameTileLit: Ui
+        }),
+        children: (0, Si.jsxs)(Ii.LinkPreserveSearch, {
+          className: "MemberCoresGameTileLink",
+          to: (0, li.z)((0, mi.A)(Pi), ui),
+          showPress: !0,
+          title: Di,
+          ...(0, Gi.getAnalyticsClickAttributes)({
+            id: "store.member_cores",
+            value: ei
+          }),
+          onClick: Wi,
+          children: [(0, Si.jsx)("span", {
+            className: "MemberCoresGameTileImage",
+            children: (0, Si.jsx)(vi.b, {
+              game: ui
+            })
+          }), (0, Si.jsx)("span", {
+            className: "MemberCoresGameTileName",
+            children: Di
+          })]
+        })
+      })
+    }));
 
-    function fV() {
-      return FV.e(185).then((() => FV(43859)))
+    function Di(ii) {
+      let {
+        games: ui,
+        layout: Ui,
+        joinable: ei,
+        analyticsValue: Wi,
+        onClick: mi
+      } = ii;
+      return (0, Si.jsx)("ul", {
+        className: Ri()("MemberCoresGameTiles", {
+          MemberCoresGameTilesPage: "page" === Ui,
+          MemberCoresGameTilesFew: "card" === Ui && ui.length <= 3
+        }),
+        children: ui.map((ii => {
+          var ui;
+          return (0, Si.jsx)(Pi, {
+            entry: ii,
+            lit: null !== (ui = null === ei || void 0 === ei ? void 0 : ei(ii)) && void 0 !== ui && ui,
+            analyticsValue: Wi,
+            onClick: mi
+          }, ii.game.schematicId)
+        }))
+      })
     }
-    const KV = "own";
+  },
+  10318: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Zi,
+      c: () => zi,
+      g: () => Qi
+    });
+    var ei = Ui(80),
+      Ri = Ui(2735),
+      Wi = Ui(2696),
+      mi = Ui(10270),
+      li = Ui(10278),
+      Gi = Ui(5011),
+      Ii = Ui(1996),
+      vi = Ui(1399),
+      Si = Ui(2727);
 
-    function yV(VV, GV, FV) {
-      return iV.e.setFriendsFeedPrivacy(VV, GV, FV)
+    function Pi(ii, ui) {
+      var Ui;
+      const ei = null !== (Ui = ii.settledGames) && void 0 !== Ui ? Ui : null;
+      if (null === ei) return null;
+      if (!ui) return ii.gamesOnly ??= {
+        games: ei,
+        plans: []
+      }, ii.gamesOnly;
+      const Ri = ii.settledPlans;
+      return void 0 === Ri ? null : (ii.withPlans ??= {
+        games: ei,
+        plans: Ri
+      }, ii.withPlans)
+    }
+    const Di = new class {
+      constructor(ii, ui) {
+        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.fetchGames = ii, this.fetchPlans = ui, this.now = Ui, this.current = null
+      }
+      peek(ii) {
+        const ui = this.fresh();
+        return null === ui ? null : Pi(ui, ii)
+      }
+      async load(ii) {
+        var ui;
+        const Ui = null !== (ui = this.fresh()) && void 0 !== ui ? ui : this.start();
+        return ii && (Ui.plans ??= this.fetchPlans().then((ii => (Ui.settledPlans = ii, ii)))), await Promise.all([Ui.games, ii ? Ui.plans : null]), Pi(Ui, ii)
+      }
+      fresh() {
+        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
+      }
+      start() {
+        const ii = {
+          staleAt: this.now() + Si.b,
+          games: this.fetchGames().then((ui => {
+            let {
+              games: Ui
+            } = ui;
+            return ii.settledGames = Ui, Ui
+          }), (ui => (console.error("MemberCores: loading the games to spend MemberCores in failed:", ui), ii.settledGames = null, ii.staleAt = this.now() + 6e4, null)))
+        };
+        return this.current = ii, ii
+      }
+    }((async () => await Ii.d.makeSocialApiRequest("/social/membercore-games", await vi.userContextManager.getCurrentUserContext(), {}, {
+      retries: 1,
+      minTimeout: 3e3
+    })), (async () => (0, li.m)(await (0, Gi.h)(Ri.I))));
+
+    function Zi() {
+      if (!(0, Wi.memberCorePlansSold)()) return;
+      Di.load(!0);
+      const {
+        data: ii,
+        failed: ui
+      } = mi.b.getState();
+      null !== ii || ui || mi.b.refreshUnlessFetching()
     }
 
-    function IV(VV, GV) {
-      var FV;
-      const [IV, dV] = (0, kV.useState)(null), [XV, MV] = (0, kV.useState)(null), LV = (0, kV.useRef)({
-        userContext: VV,
-        target: GV
-      });
-      LV.current = {
-        userContext: VV,
-        target: GV
-      };
-      const jV = (0, kV.useRef)(0),
-        RV = (0, kV.useCallback)(((VV, GV) => {
-          const FV = () => LV.current.userContext === VV && LV.current.target === GV;
-          if (!FV()) return Promise.resolve(!1);
-          const kV = ++jV.current;
-          return MV(null), iV.e.getFriendsFeed(VV, GV === KV ? null : GV).then((iV => {
-            if (kV !== jV.current || !FV()) return !1;
-            const lV = null === iV.ffEntries ? null : {
-              entries: iV.ffEntries,
-              players: iV.ffPlayers,
-              isOwn: GV === KV,
-              viewerName: VV.getPlayerName(),
-              fetchedAt: Date.now()
-            };
-            return dV({
-              userContext: VV,
-              target: GV,
-              feed: lV,
-              privacy: iV.ffPrivacy
-            }), MV(null), !0
-          }), (iV => (console.error("Failed to get the friends feed", iV), kV === jV.current && FV() && MV({
-            userContext: VV,
-            target: GV
-          }), !1)))
-        }), []),
-        eV = (0, kV.useCallback)((() => {
-          jV.current++
-        }), []),
-        gV = (0, kV.useCallback)((() => null === GV ? Promise.resolve(!1) : RV(VV, GV)), [VV, GV, RV]),
+    function Xi(ii, ui) {
+      const [Ui, Ri] = (0, ei.useState)((() => ii ? Di.peek(ui) : null));
+      return (0, ei.useEffect)((() => {
+        if (!ii) return;
+        let Ui = !1;
+        return Di.load(ui).then((ii => {
+          Ui || Ri(ii)
+        })), () => {
+          Ui = !0
+        }
+      }), [ii, ui]), ii ? Ui : null
+    }
+
+    function Qi() {
+      let ii = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const ui = (0, Wi.useMemberCorePlansSold)(),
+        Ui = Xi(ii && ui, !0);
+      return (0, ei.useMemo)((() => null === Ui ? null : function(ii, ui) {
+        const [Ui] = ui;
+        return void 0 === Ui ? null : {
+          games: ii,
+          levels: ui.map((ii => {
+            let {
+              cores: ui
+            } = ii;
+            return ui
+          })),
+          smallestPlan: Ui.pkg
+        }
+      }(Ui.games, Ui.plans)), [Ui])
+    }
+
+    function zi() {
+      var ii, ui;
+      return null !== (ii = null === (ui = Xi(!0, !1)) || void 0 === ui ? void 0 : ui.games) && void 0 !== ii ? ii : null
+    }
+  },
+  10270: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => vi,
+      e: () => Pi,
+      g: () => Si
+    });
+    var ei = Ui(80),
+      Ri = Ui(4943),
+      Wi = Ui(1996),
+      mi = Ui(2199),
+      li = Ui(1397),
+      Gi = Ui(1399);
+    class Ii extends Ri.e {
+      constructor() {
+        super("MemberCore delegations", ((ii, ui) => Wi.d.makeSocialApiRequest("/social/membercores/mine", ii, {}, {
+          retries: ui ? 0 : 1,
+          minTimeout: 3e3
+        })))
+      }
+      refetchWhileShown() {
+        return this.watchAccount(), this.refreshOnPush(mi.b, "memberships")
+      }
+      async end(ii) {
+        const ui = {
+            delegationId: ii
+          },
+          Ui = await this.send("/social/membercores/end", ui);
+        return "ended" === Ui.outcome && this.refresh(), Ui
+      }
+      async endLockNow(ii) {
+        const ui = {
+          delegationId: ii
+        };
+        await this.send("/social/membercores/end-lock-now", ui), this.refresh()
+      }
+      async send(ii, ui) {
+        return await Wi.d.makeSocialApiRequest(ii, await Gi.userContextManager.getCurrentUserContext(), ui, {
+          retries: 0,
+          minTimeout: 3e3
+        })
+      }
+    }
+    const vi = new Ii;
+
+    function Si() {
+      const {
+        userContext: ii
+      } = (0, li.d)();
+      (0, ei.useEffect)((() => vi.refetchWhileShown()), []);
+      const ui = (0, Ri.i)(vi, !0);
+      return ui.accountId === ii.whamm ? ui : {
+        ...ui,
+        data: null
+      }
+    }
+
+    function Pi(ii, ui) {
+      return null !== ii && 0 === ii.ownedCores && ui.loaded && null === ui.subscription
+    }
+  },
+  10278: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Gi,
+      i: () => Ii,
+      m: () => mi,
+      q: () => vi,
+      u: () => li,
+      v: () => Wi
+    });
+    var ei = Ui(2735),
+      Ri = Ui(10283);
+
+    function Wi(ii, ui) {
+      var Ui;
+      return null !== (Ui = ii.find((ii => ii.cores >= ui))) && void 0 !== Ui ? Ui : null
+    }
+
+    function mi(ii) {
+      return ii.flatMap((ii => {
+        const ui = (0, ei.E)(ii.productId);
+        return null === ui ? (console.warn(`Billing: the MemberCores placement sells ${ii.productId}, which is no MemberCore plan`), []) : [{
+          cores: ui,
+          pkg: ii
+        }]
+      })).sort(((ii, ui) => ii.cores - ui.cores))
+    }
+    const li = {
+      entitlementId: ei.A,
+      placementId: ei.I
+    };
+
+    function Gi(ii) {
+      return ii.flatMap((ii => {
+        const ui = (0, ei.E)(ii);
+        return null === ui ? (console.warn(`Billing: a MemberCore subscription can change to ${ii}, which is no MemberCore plan`), []) : [ui]
+      }))
+    }
+
+    function Ii(ii, ui) {
+      return ii.filter((ii => ui.includes(ii.cores)))
+    }
+
+    function vi(ii, ui, Ui) {
+      if (null === ii) return new Map;
+      let ei = [];
+      return ii.date.renews ? null !== ui && (ei = (0, Ri.d)(Ui, ui)) : ei = Ui, new Map(ei.map((ui => {
+        let {
+          delegationId: Ui
+        } = ui;
+        return [Ui, ii.date.at]
+      })))
+    }
+  },
+  10292: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Xi,
+      f: () => Di,
+      g: () => Pi
+    });
+    var ei = Ui(80),
+      Ri = Ui(2735),
+      Wi = Ui(5357),
+      mi = Ui(2696),
+      li = Ui(10270),
+      Gi = Ui(10278),
+      Ii = Ui(5629);
+
+    function vi(ii) {
+      return null !== ii && ii.info.store === (0, mi.getBillingStore)()
+    }
+
+    function Si(ii) {
+      return (0, ei.useMemo)((() => null === ii ? [] : (0, Gi.e)(ii)), [ii])
+    }
+
+    function Pi(ii) {
+      let {
+        subscription: ui,
+        reload: Ui
+      } = ii;
+      const ei = Si(vi(ui) && (0, mi.storeChangesPlansHere)() ? ui.actions.changeTo : null);
+      return null === ui || 0 === ei.length ? null : {
+        subscription: ui,
+        levels: ei,
+        reload: Ui
+      }
+    }
+
+    function Di(ii) {
+      let {
+        subscription: ui
+      } = ii;
+      const Ui = vi(ui),
+        ei = Si(Ui ? ui.actions.changeAtRenewalTo : null),
+        Wi = Ui ? ui.info.pendingProductId : null,
+        mi = null === Wi ? null : (0, Ri.E)(Wi);
+      return null === ui || 0 === ei.length && null === mi ? null : {
+        subscription: ui,
+        levels: ei,
+        movingTo: mi
+      }
+    }
+    const Zi = {
+      placementId: Ri.I,
+      plan: {
+        item: Ri.I
+      },
+      loadPreview: null
+    };
+
+    function Xi(ii) {
+      let {
+        inPopup: ui = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const Ui = (0, mi.useMemberCorePlansSold)(),
         {
-          picks: YV,
-          setPick: wV
-        } = (0, lV.c)(VV, GV, yV, gV, "Failed to set friends feed privacy");
-      (0, kV.useEffect)((() => {
-        if (null !== GV) return fV(), RV(VV, GV), eV
-      }), [VV, GV, RV, eV]);
-      const oV = (null === IV || void 0 === IV ? void 0 : IV.target) === GV && IV.userContext === VV ? IV : null,
-        OV = (0, kV.useMemo)((() => null !== oV && void 0 !== oV && oV.privacy ? {
-          ...oV.privacy,
-          ...YV
-        } : null), [oV, YV]);
-      let tV = "waiting";
-      return oV ? tV = "answered" : (null === XV || void 0 === XV ? void 0 : XV.target) === GV && XV.userContext === VV && (tV = "failed"), {
-        feed: null !== (FV = null === oV || void 0 === oV ? void 0 : oV.feed) && void 0 !== FV ? FV : null,
-        privacy: OV,
-        answer: tV,
-        setPrivacy: wV,
-        refetch: gV
+          offer: vi,
+          purchaseUnderWay: Si,
+          notice: Pi,
+          subscribeHeld: Di,
+          mountedRef: Xi,
+          checkOut: Qi,
+          retry: zi
+        } = (0, Ii.g)(Zi, ii),
+        [Yi, di] = (0, ei.useState)(!1);
+      let si = null;
+      async function Oi(ii) {
+        if (!(0, Wi.f)() || ui) return !0;
+        di(!0);
+        const Ui = await (0, Wi.g)((0, Ri.C)(ii.cores), ii.pkg);
+        return Xi.current && di(!1), Ui && Xi.current
+      }
+      return Ui && "unavailable" !== (null === vi || void 0 === vi ? void 0 : vi.kind) ? "loaded" === (null === vi || void 0 === vi ? void 0 : vi.kind) && (si = (0, Gi.m)(vi.packages)) : si = [], {
+        plans: si,
+        loadFailed: Ui && "loadFailed" === (null === vi || void 0 === vi ? void 0 : vi.kind),
+        retry: zi,
+        purchaseUnderWay: Si || Yi,
+        subscribeHeld: Di,
+        notice: Pi,
+        subscribePlan: async function(ii, ui) {
+          if (!await Oi(ii)) return null;
+          const Ui = await Qi(ii.pkg, ui);
+          return "completed" === (null === Ui || void 0 === Ui ? void 0 : Ui.kind) && li.b.refresh(), Ui
+        },
+        changePlan: async function(ii, ui, Ui) {
+          if (!await Oi(ui)) return null;
+          const ei = await Qi(ui.pkg, Ui, ii.subscription.key);
+          return "completed" === (null === ei || void 0 === ei ? void 0 : ei.kind) && (li.b.refresh(), Xi.current && ii.reload()), ei
+        }
       }
     }
   },
-  10158: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => fV
+  10297: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => zi,
+      d: () => Yi
     });
-    var kV = FV(76),
-      iV = FV(1863);
+    var ei = Ui(80),
+      Ri = Ui(5036),
+      Wi = Ui(5028),
+      mi = Ui(159),
+      li = Ui(1397),
+      Gi = Ui(2199),
+      Ii = Ui(2696),
+      vi = Ui(5087),
+      Si = Ui(5393),
+      Pi = Ui(5397),
+      Di = Ui(5377),
+      Zi = Ui(5011),
+      Xi = Ui(5020);
 
-    function lV(VV, GV, FV) {
-      const kV = {
-        ...VV
-      };
-      return kV[GV] = FV, kV
+    function Qi(ii, ui) {
+      let {
+        customerInfo: Ui
+      } = ii;
+      const ei = (0, mi.e)(Ui.entitlements, ui);
+      if (void 0 !== ei) return Object.entries(Ui.subscriptions).find((ii => {
+        let [, ui] = ii;
+        return ui.productId === ei.productId && ui.store === ei.store && !(0, Ri.g)(ui.status)
+      }))
     }
 
-    function fV(VV, GV, FV, fV, KV) {
-      const [yV, IV] = (0, kV.useState)(null), [dV, XV] = (0, kV.useState)(GV);
-      dV !== GV && (XV(GV), IV(null));
-      const MV = (0, kV.useRef)({}),
-        LV = (0, kV.useRef)(0),
-        jV = (0, kV.useRef)(null),
-        RV = (0, kV.useRef)({}),
-        eV = (0, kV.useRef)(!0);
-      (0, kV.useEffect)((() => (eV.current = !0, () => {
-        eV.current = !1
-      })), []);
-      const gV = (0, kV.useCallback)(((VV, GV, FV) => {
-          IV((kV => {
-            const iV = (null === kV || void 0 === kV ? void 0 : kV.userContext) === VV ? kV.bySection : {};
-            return {
-              userContext: VV,
-              bySection: lV(iV, GV, FV)
-            }
+    function zi(ii) {
+      var ui;
+      return null !== (ui = ii.pendingProductId) && void 0 !== ui ? ui : ii.productId
+    }
+
+    function Yi(ii, ui) {
+      var Ui;
+      const {
+        userContext: Ri
+      } = (0, li.d)(), Yi = (0, Ii.usePurchasesAllowed)(), di = ui && Yi, si = null !== (Ui = null === ii || void 0 === ii ? void 0 : ii.placementId) && void 0 !== Ui ? Ui : null, Oi = (0, ei.useRef)(ii);
+      Oi.current = ii;
+      const [ti, Ti] = (0, ei.useState)(null), [qi, gi] = (0, ei.useState)(!1), [ri, ki] = (0, ei.useState)(!1), [ji, ni] = (0, ei.useState)(null), [Vi, Hi] = (0, ei.useState)(0);
+      (0, ei.useEffect)((() => {
+        if (!di) return;
+        let ii = !1;
+        const ui = () => {
+          (async function(ii) {
+            var ui, Ui;
+            const [ei, Ri] = await Promise.all([(0, Xi.getBillingClient)().getSubscriptions(), null === ii ? [] : (0, Zi.h)(ii.placementId)]), Wi = void 0 === (null === ii || void 0 === ii ? void 0 : ii.renewalPlacementIdOf) ? void 0 : Qi(ei, ii.entitlementId), mi = void 0 === Wi ? null : null !== (ui = null === ii || void 0 === ii || null === (Ui = ii.renewalPlacementIdOf) || void 0 === Ui ? void 0 : Ui.call(ii, zi(Wi[1]))) && void 0 !== ui ? ui : null;
+            return [ei, null === mi ? Ri : await (0, Zi.h)(mi)]
+          })(Oi.current).then((ui => {
+            let [Ui, ei] = ui;
+            ii || (Ti({
+              for: Ri,
+              answer: Ui,
+              packages: ei
+            }), gi(!1))
+          }), (ui => {
+            console.error("Billing: loading the player's subscriptions failed:", ui), ii || gi(!0)
           }))
-        }), []),
-        YV = (0, kV.useCallback)(((GV, kV) => {
-          var yV;
-          const IV = ++LV.current;
-          MV.current[GV] = IV, gV(VV, GV, kV);
-          const dV = () => MV.current[GV] === IV;
-          RV.current[GV] = (null !== (yV = RV.current[GV]) && void 0 !== yV ? yV : Promise.resolve()).then((() => FV(VV, GV, kV))).then((() => {
-            var FV;
-            const iV = (null === (FV = jV.current) || void 0 === FV ? void 0 : FV.userContext) === VV ? jV.current.bySection : {};
-            jV.current = {
-              userContext: VV,
-              bySection: lV(iV, GV, kV)
-            }, dV() && fV(GV)
-          }), (FV => {
-            if (console.error(KV, GV, FV), dV()) {
-              if (eV.current) {
-                gV(VV, GV, (() => {
-                  var FV;
-                  return (null === (FV = jV.current) || void 0 === FV ? void 0 : FV.userContext) === VV ? jV.current.bySection[GV] : void 0
-                })());
-                const kV = null === FV || void 0 === FV ? void 0 : FV.errorMessageForUser;
-                iV.NotificationProvider.showAlertPopup({
-                  title: null !== kV && void 0 !== kV ? kV : "general:error",
-                  confirmText: "general:ok"
-                })
-              }
-              fV(GV).then((FV => {
-                FV && eV.current && dV() && gV(VV, GV, void 0)
-              }))
-            }
-          }))
-        }), [VV, FV, fV, KV, gV]);
-      return {
-        picks: (0, kV.useMemo)((() => {
-          const GV = {},
-            FV = (null === yV || void 0 === yV ? void 0 : yV.userContext) === VV ? yV.bySection : {};
-          for (const VV of Object.keys(FV)) {
-            const kV = FV[VV];
-            void 0 !== kV && (GV[VV] = kV)
+        };
+        ui();
+        const Ui = Gi.b.addRefetchListener("billing", ui);
+        return () => {
+          ii = !0, Ui()
+        }
+      }), [di, Ri, si, Vi]);
+      const Ei = di && null !== ii && null !== ti && ti.for === Ri,
+        fi = Ei ? function(ii, ui, Ui, ei) {
+          var Ri, li;
+          const Gi = (0, Di.b)(ii.customerInfo, ui, ei),
+            vi = null === Gi ? void 0 : Qi(ii, ui);
+          if (null === Gi || void 0 === vi) return null;
+          const [Pi, Zi] = vi, Xi = (0, Ii.getBillingStore)(), Yi = (0, Ii.getBillingSurface)(), di = zi(Zi), si = Zi.store === Xi && null !== (Ri = Ui.find((ii => ii.productId === di))) && void 0 !== Ri ? Ri : null;
+          return {
+            key: Pi,
+            info: Zi,
+            actions: (0, Si.m)(null !== (li = (0, mi.e)(ii.actions, Pi)) && void 0 !== li ? li : Wi.u, Zi, Yi),
+            date: Gi,
+            pkg: si,
+            storePage: (0, Si.g)(Zi, Yi)
           }
-          return GV
-        }), [yV, VV]),
-        setPick: YV
+        }(ti.answer, ii.entitlementId, ti.packages, Date.now()) : null;
+      const Ni = di && null !== ii && qi;
+      return {
+        subscription: fi,
+        loaded: Ei,
+        loading: di && null !== ii && !Ei && !Ni,
+        loadFailed: Ni,
+        busy: ri,
+        errorKey: ji,
+        change: async function(ii, ui) {
+          if (null === fi || ri || (0, Pi.b)(Ri)) return !1;
+          if (void 0 !== ui && !await ui()) return !1;
+          ki(!0), ni(null);
+          try {
+            const ui = await
+            function(ii, ui) {
+              const Ui = (0, Xi.getBillingClient)();
+              switch (ui) {
+                case "cancel":
+                  return Ui.cancelSubscription(ii);
+                case "resume":
+                  return Ui.resumeSubscription(ii);
+                default:
+                  return Ui.changeSubscriptionAtRenewal(ii, ui.changeAtRenewalTo)
+              }
+            }(fi.key, ii);
+            return Ti((ii => null === ii ? null : {
+              ...ii,
+              for: Ri,
+              answer: ui
+            })), (0, vi.h)(), !1
+          } catch (Ui) {
+            return (0, Pi.h)(Ui, ni), !0
+          } finally {
+            ki(!1)
+          }
+        },
+        openManagePage: async function() {
+          if (null !== fi && !ri && !(0, Pi.b)(Ri)) {
+            ki(!0), ni(null);
+            try {
+              await (0, Pi.e)(fi.key)
+            } catch (ii) {
+              (0, Pi.h)(ii, ni)
+            } finally {
+              ki(!1)
+            }
+          }
+        },
+        reload: function() {
+          gi(!1), Hi((ii => ii + 1))
+        }
       }
     }
   },
-  10145: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => kV,
-      i: () => iV,
-      m: () => lV
-    });
-    const kV = 50,
-      iV = ["gameAndTime", "gameOnly", "hidden"],
-      lV = ["shown", "hidden"]
+  10283: (ii, ui, Ui) => {
+    function ei(ii, ui) {
+      let Ui = function(ii) {
+        let ui = 0;
+        for (const {
+            cores: Ui
+          }
+          of ii) ui += Ui;
+        return ui
+      }(ii);
+      const ei = [],
+        Ri = [...ii].sort(((ii, ui) => ui.startedAt - ii.startedAt));
+      for (const Wi of Ri) {
+        if (Ui <= ui) break;
+        ei.push(Wi), Ui -= Wi.cores
+      }
+      return ei
+    }
+    Ui.d(ui, {
+      d: () => ei
+    })
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

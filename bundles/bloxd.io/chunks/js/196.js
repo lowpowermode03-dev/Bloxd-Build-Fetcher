@@ -1,511 +1,251 @@
 export const id = 196;
 export const ids = [196];
 export const modules = {
-  10318: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      default: () => uV
+  10535: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => Wi
     });
-    var kV = FV(76),
-      iV = FV(2054),
-      lV = FV(1414),
-      fV = FV.n(lV),
-      KV = FV(481),
-      yV = FV(7961),
-      IV = FV(1897),
-      dV = FV(2043),
-      XV = FV(7061),
-      MV = FV(1979),
-      LV = FV(5288),
-      jV = FV(7064),
-      RV = FV(2351),
-      eV = FV(7053),
-      gV = FV(1472),
-      YV = FV(1422),
-      wV = FV(2019),
-      oV = FV(1572),
-      OV = FV(116),
-      tV = FV(1565),
-      qV = FV(1988),
-      AV = FV(786),
-      TV = FV(7957),
-      cV = FV(10326),
-      pV = FV(1649),
-      aV = FV(1444);
+    var ei = Ui(1470),
+      Ri = Ui(1366);
 
-    function BV(VV) {
-      let {
-        pack: GV,
-        view: FV,
-        favourite: kV,
-        notice: iV
-      } = VV;
+    function Wi() {
       const {
-        width: lV,
-        height: KV
-      } = yV.A.thumb, {
-        live: XV
-      } = GV;
-      return (0, aV.jsx)("div", {
-        className: "ShaderPackCard",
-        children: (0, aV.jsx)(pV.e, {
-          level: 3,
-          size: "medium",
-          interactive: !0,
-          surface: "raised",
-          className: "ShaderPackCardTile",
-          children: (0, aV.jsxs)("div", {
-            className: "ShaderPackCardClip",
-            children: [(0, aV.jsxs)(dV.LinkPreserveSearch, {
-              to: (0, TV.T)(GV.packId),
-              className: "ShaderPackCardLink",
-              children: [XV && (0, aV.jsx)("img", {
-                className: "ShaderPackCardImage",
-                src: (0, yV.E)(oV.clientSideServerUrls.s3Url, XV, FV, "thumb"),
-                width: lV,
-                height: KV,
-                loading: "lazy",
-                alt: "",
-                draggable: !1
-              }), XV && (0, aV.jsx)(cV.d, {
-                item: XV
-              }), !XV && (0, aV.jsx)("div", {
-                className: "ShaderPackCardImage ShaderPackCardImagePending",
-                children: (0, aV.jsx)(IV.e, {
-                  name: "hourglass"
-                })
-              }), (0, aV.jsxs)("div", {
-                className: "ShaderPackCardText",
-                children: [iV && (0, aV.jsx)("div", {
-                  className: fV()("ShaderPackCardNotice", {
-                    Warning: "warning" === iV.tone
-                  }),
-                  children: iV.text
-                }), (0, aV.jsx)("div", {
-                  className: "ShaderPackCardName SmallTextBold",
-                  children: GV.name
-                })]
-              })]
-            }), XV && (0, aV.jsxs)("div", {
-              className: "ShaderPackCardStats",
-              children: [(0, aV.jsxs)("div", {
-                className: "ShaderPackCardUses SmallTextBold",
-                children: [(0, aV.jsx)(IV.e, {
-                  name: "download"
-                }), (0, AV.I)(XV.downloads)]
-              }), kV && (0, aV.jsx)(MV.r, {
-                onClick: kV.onToggle,
-                isLiked: !0 === kV.isFavourite,
-                isLoading: null === kV.isFavourite
-              })]
+        t: ii
+      } = (0, ei.H)();
+      return (0, Ri.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, Ri.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: ii("homePage:termsOfService")
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsx)("em", {
+            children: "Last updated: December 22, 2026"
+          })
+        }), (0, Ri.jsx)("p", {
+          children: 'These Terms of Service ("Terms") govern your access to and use of the Bloxd.io website, apps and services (the "Services"). These Terms form a legally binding agreement between you and Bloxd LTD ("we," "us" or "our"). By using our Services, you agree to these Terms in full. If you do not agree, you may not access or use our Services.'
+        }), (0, Ri.jsx)("h3", {
+          children: "1. General Information"
+        }), (0, Ri.jsx)("p", {
+          children: "We may update these Terms at any time. When we do, we\u2019ll post the revised version on our website with the new effective date. Your continued use of Bloxd.io after the changes take effect means you accept the updated Terms. If you do not agree to the changes, you must stop using the Services."
+        }), (0, Ri.jsx)("h3", {
+          children: "2. Definitions"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: '"Account" means the account you create to access the Services.'
+            }), (0, Ri.jsx)("li", {
+              children: '"Company" refers to Bloxd LTD and its affiliates, subsidiaries, and associated entities.'
+            }), (0, Ri.jsx)("li", {
+              children: '"Services" includes the Bloxd.io website, our iOS and Android apps, games, content, and related services provided by us.'
+            }), (0, Ri.jsx)("li", {
+              children: '"User", "you", or "your" refers to anyone using the Services.'
+            }), (0, Ri.jsx)("li", {
+              children: '"Content" means all text, graphics, logos, images, software, and other material found in the Services.'
+            }), (0, Ri.jsx)("li", {
+              children: '"Virtual Goods" refers to virtual items obtained or purchased within the Services, such as game items and in-game currency.'
             })]
           })
-        })
-      })
-    }
-    var mV = FV(10331);
-
-    function DV(VV) {
-      let {
-        results: GV,
-        loading: FV,
-        failed: kV,
-        onRetry: iV,
-        view: lV,
-        previewView: KV
-      } = VV;
-      const {
-        t: yV
-      } = (0, tV.D)(), IV = (0, mV.m)(), dV = Date.now(), XV = null === GV ? 0 : "owned" === GV.kind ? GV.packs.length : GV.page.results.length;
-      return (0, aV.jsxs)("div", {
-        className: fV()("ShaderPackBrowseResults", {
-          Loading: FV && null !== GV
-        }),
-        children: [FV && null === GV && (0, aV.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: (0, aV.jsx)(qV.c, {})
-        }), kV && (0, aV.jsxs)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: [yV("shaderPackListing:loadFailed"), (0, aV.jsx)(MV.d, {
-            onClick: iV,
-            children: yV("general:tryAgain")
-          })]
-        }), "listing" === (null === GV || void 0 === GV ? void 0 : GV.kind) && XV > 0 && (0, aV.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: GV.page.results.map((VV => (0, aV.jsx)(BV, {
-            pack: {
-              packId: VV.packId,
-              name: VV.name,
-              live: VV
-            },
-            view: KV,
-            favourite: {
-              isFavourite: IV.isFavourite(VV.packId),
-              onToggle: () => {
-                IV.toggle(VV.packId)
-              }
-            }
-          }, VV.packId)))
-        }), "owned" === (null === GV || void 0 === GV ? void 0 : GV.kind) && XV > 0 && (0, aV.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: GV.packs.map((VV => {
-            var GV;
-            return (0, aV.jsx)(BV, {
-              pack: VV,
-              view: KV,
-              notice: VV.owner ? (0, TV.Q)(VV.owner, !(null === (GV = VV.live) || void 0 === GV || !GV.renderId), dV, yV)[0] : void 0
-            }, VV.packId)
-          }))
-        }), null !== GV && 0 === XV && (0, aV.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: yV(CV(lV))
-        })]
-      })
-    }
-
-    function CV(VV) {
-      return "mine" === VV.section ? "shaderPackListing:noOwnPacks" : (0, TV.q)(VV) ? "general:noResults" : "favourites" === VV.section ? "shaderPackListing:noFavourites" : "general:noResults"
-    }
-    var UV = FV(10343);
-    const JV = 24,
-      EV = {
-        favourites: "general:favourites",
-        mine: "shaderPackListing:mine"
-      };
-
-    function uV() {
-      var VV, GV, FV, lV;
-      const {
-        t: qV
-      } = (0, tV.D)(), AV = (0, dV.useNavigatePreserveSearch)(), cV = (0, iV.o)(), {
-        userContext: pV,
-        isUserContextUpdating: BV
-      } = (0, gV.e)(), [CV, uV] = (0, mV.i)(), [rV, ZV] = (0, mV.e)(), WV = (0, kV.useRef)(!1), [vV, SV] = (0, XV.n)(), PV = (0, TV.z)(vV), [HV, nV] = (0, kV.useState)(null !== (VV = PV.searchQuery) && void 0 !== VV ? VV : ""), xV = (0, kV.useRef)(null), {
-        searchQuery: sV
-      } = PV;
-      (0, kV.useEffect)((() => {
-        nV(null !== sV && void 0 !== sV ? sV : ""), xV.current && (xV.current.value = null !== sV && void 0 !== sV ? sV : "")
-      }), [sV]);
-      const [NV, zV] = (0, kV.useState)(null), [bV, hV] = (0, kV.useState)(!1), [QV, VG] = (0, kV.useState)(!1), [GG, FG] = (0, kV.useState)(0), kG = (0, kV.useRef)(0), iG = JSON.stringify(PV), lG = (0, TV.n)();
-
-      function fG() {
-        null !== lG ? (AV(lG.path), lG.onPauseMenu && YV.f.openEscMenu(), YV.f.openPage(KV.j.SETTINGS, {
-          openSettingsCategory: "DL"
-        })) : AV("/")
-      }
-
-      function KG(VV) {
-        SV((GV => {
-          (0, TV.$)(GV, {
-            ...PV,
-            pageNumber: 1,
-            ...VV
-          })
-        }))
-      }
-
-      function yG() {
-        const VV = HV.trim() || null;
-        KG({
-          searchQuery: VV,
-          ...null !== VV && !WV.current && (0, TV.o)(PV) && {
-            withFeatures: [],
-            withoutFeatures: []
-          }
-        })
-      }(0, eV.e)(fG), (0, mV.b)(), (0, kV.useEffect)((() => {
-        if (BV) return;
-        const VV = ++kG.current,
-          GV = JSON.parse(iG);
-        hV(!0), VG(!1), async function(VV) {
-          if ("mine" === VV.section) return {
-            kind: "owned",
-            packs: await wV.e.getOwnedShaderPacks(pV)
-          };
-          const GV = "favourites" === VV.section,
-            FV = GV && (0, TV.o)(VV),
-            kV = await wV.e.getShaderPacks(pV, {
-              sort: GV ? TV.f : VV.sort,
-              features: FV ? [] : VV.withFeatures,
-              withoutFeatures: FV ? [] : VV.withoutFeatures,
-              searchQuery: VV.searchQuery,
-              pageNumber: VV.pageNumber,
-              pageSize: JV,
-              onlyFavourites: GV,
-              banned: (0, TV.p)(pV) ? (0, TV.e)(VV.banned) : void 0
-            });
-          return {
-            kind: "listing",
-            page: kV
-          }
-        }(GV).then((GV => {
-          kG.current === VV && zV(GV)
-        })).catch((GV => {
-          kG.current === VV && (console.error("Failed to get shader packs", GV), zV(null), VG(!0))
-        })).finally((() => {
-          kG.current === VV && hV(!1)
-        }))
-      }), [iG, pV, BV, GG]);
-      const [IG, dG] = (0, kV.useState)(null), XG = null !== (FV = null === (lV = ("listing" === (null === NV || void 0 === NV ? void 0 : NV.kind) ? NV.page.results : (null !== (GV = null === NV || void 0 === NV ? void 0 : NV.packs) && void 0 !== GV ? GV : []).flatMap((VV => VV.live ? [VV.live] : [])))[0]) || void 0 === lV ? void 0 : lV.baselineVersion) && void 0 !== FV ? FV : null;
-      (0, kV.useEffect)((() => {
-        null !== XG && dG(XG)
-      }), [XG]);
-      const MG = "mine" === PV.section,
-        LG = (0, TV.p)(pV),
-        jG = VV => {
-          "explore" !== PV.section && (VV.stopPropagation(), VV.preventDefault(), KG({
-            section: "explore"
-          }))
-        };
-      return (0, aV.jsxs)("div", {
-        className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, aV.jsx)(MV.c, {
-          onClick: fG,
-          children: qV(null === lG ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, aV.jsxs)("div", {
-          className: "ShaderPackBrowseHeader",
-          children: [(0, aV.jsxs)("div", {
-            className: "ShaderPackBrowseHeaderRow",
-            children: [(0, aV.jsx)("h1", {
-              className: "VisuallyHidden",
-              children: qV("shaderPackListing:title")
-            }), (0, aV.jsxs)("div", {
-              className: "ShaderPackBrowseTabs",
-              children: [(0, aV.jsx)("div", {
-                className: fV()("ShaderPackBrowseSort", {
-                  Active: "explore" === PV.section
-                }),
-                onMouseDownCapture: jG,
-                onTouchEndCapture: jG,
-                children: (0, aV.jsx)(LV.b, {
-                  options: yV.H.map((VV => ({
-                    value: VV,
-                    label: qV(TV.V[VV])
-                  }))),
-                  value: PV.sort,
-                  onChange: VV => {
-                    KG({
-                      section: "explore",
-                      sort: VV.value
-                    })
-                  }
-                })
-              }), Object.keys(EV).map((VV => (0, aV.jsx)(MV.W, {
-                active: PV.section === VV,
-                onClick: () => {
-                  KG({
-                    section: VV
-                  })
-                },
-                children: qV(EV[VV])
-              }, VV)))]
-            }), !MG && (0, aV.jsx)("div", {
-              className: "ShaderPackBrowseDivider"
-            }), !MG && (0, aV.jsxs)("div", {
-              className: "ShaderPackBrowseSearch",
-              children: [(0, aV.jsx)("div", {
-                className: "ShaderPackBrowseSearchIcon",
-                children: (0, aV.jsx)(IV.e, {
-                  name: "magnifying-glass"
-                })
-              }), (0, aV.jsx)(RV.c, {
-                className: "ShaderPackBrowseSearchInput",
-                placeholderText: qV("shaderPackListing:searchPlaceholder"),
-                maxLength: yV.T,
-                defaultValue: HV,
-                domRef: xV,
-                onValueChange: nV,
-                onEnter: yG
-              }), (0, aV.jsx)(MV.d, {
-                onClick: yG,
-                children: qV("general:search")
-              })]
-            }), !MG && (0, aV.jsxs)(MV.W, {
-              className: fV()("ShaderPackBrowseFilterToggle", {
-                Open: rV
-              }),
-              pressed: rV,
-              onClick: () => {
-                ZV(!rV)
-              },
-              children: [qV("shaderPackListing:filter"), " ", (0, aV.jsx)(IV.e, {
-                name: rV ? "angle-up" : "angle-down"
-              })]
-            }), (0, aV.jsx)("div", {
-              className: "ShaderPackBrowseSpace"
-            }), OV.featureFlags.settings.canUseShaderPacks && (0, aV.jsxs)(MV.h, {
-              onClick: () => {
-                AV(TV.U)
-              },
-              children: [(0, aV.jsx)(IV.e, {
-                name: "upload"
-              }), " ", qV("shaderPackListing:publish")]
+        }), (0, Ri.jsx)("h3", {
+          children: "3. Age Requirements"
+        }), (0, Ri.jsx)("p", {
+          children: "To use Bloxd.io, you must be at least 13 years old. If you are under 13, you need permission from a parent or guardian. By using our Services, you confirm that you meet this age or permission requirement."
+        }), (0, Ri.jsx)("h3", {
+          children: "4. Account Creation and Security"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Account Information: You agree to provide accurate and complete information when creating your account. You are responsible for keeping your account information secure and confidential."
+            }), (0, Ri.jsx)("li", {
+              children: "Account Security: Notify us immediately if you suspect unauthorized access to your account. We are not liable for any loss or damage arising from your failure to secure your account."
             })]
-          }), !MG && rV && (0, aV.jsxs)("div", {
-            className: "ShaderPackBrowseFeatures",
-            children: [TV.v.map((VV => {
-              const GV = (0, TV.j)(PV, VV),
-                FV = qV(TV.H[VV]);
-              return (0, aV.jsx)(MV.W, {
-                className: fV()("ShaderPackBrowseFeature", {
-                  Without: "without" === GV
-                }),
-                active: "with" === GV,
-                pressed: null !== GV,
-                onClick: () => {
-                  WV.current = !0, KG((0, TV.Z)(PV, VV))
-                },
-                children: (0, aV.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, aV.jsxs)("span", {
-                    className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, aV.jsx)(IV.e, {
-                      name: "check"
-                    }), " ", FV]
-                  }), (0, aV.jsxs)("span", {
-                    children: [null !== GV && (0, aV.jsx)(IV.e, {
-                      name: "with" === GV ? "check" : "xmark"
-                    }), " ", FV]
-                  })]
-                })
-              }, VV)
-            })), LG && (0, aV.jsx)(MV.W, {
-              className: fV()("ShaderPackBrowseFeature", {
-                Without: "without" === PV.banned
-              }),
-              active: "with" === PV.banned,
-              pressed: null !== PV.banned,
-              onClick: () => {
-                const VV = "without" === PV.banned && !WV.current && (0, TV.o)(PV);
-                KG({
-                  banned: (0, TV.y)(PV.banned),
-                  ...VV && {
-                    withFeatures: [],
-                    withoutFeatures: []
-                  }
-                })
-              },
-              children: (0, aV.jsxs)("span", {
-                className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, aV.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, aV.jsx)(IV.e, {
-                    name: "check"
-                  }), " BANNED"]
-                }), (0, aV.jsxs)("span", {
-                  children: [null !== PV.banned && (0, aV.jsx)(IV.e, {
-                    name: "with" === PV.banned ? "check" : "xmark"
-                  }), " BANNED"]
-                })]
-              })
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "5. User Conduct and Community Guidelines"
+        }), (0, Ri.jsx)("p", {
+          children: "We are committed to creating a fun, safe, and inclusive environment for everyone. By using Bloxd.io, you agree to follow our Community Conduct Guidelines and adhere to the following rules:"
+        }), (0, Ri.jsx)("h4", {
+          children: "Expected Behavior"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Show Respect: Treat others with kindness and consideration in all interactions."
+            }), (0, Ri.jsx)("li", {
+              children: "Promote Positivity: Engage in activities that contribute to a positive community experience."
+            }), (0, Ri.jsx)("li", {
+              children: "Play Fairly: Participate honestly and with integrity, respecting the rules and spirit of the game."
+            })]
+          })
+        }), (0, Ri.jsx)("h4", {
+          children: "Prohibited Behavior"
+        }), (0, Ri.jsxs)("p", {
+          children: ["To maintain a safe and welcoming environment, the following actions are strictly prohibited:", (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Harassment and Threats: Any form of bullying, stalking, or harassment, including making threats or inciting violence."
+            }), (0, Ri.jsx)("li", {
+              children: "Discrimination and Hate Speech: Discriminating against or mocking others based on age, race, ethnicity, gender, sexual orientation, religion, disability, or any other protected characteristic."
+            }), (0, Ri.jsx)("li", {
+              children: "Inappropriate Content and Behavior: Sharing or promoting content that is sexually explicit, violent, or otherwise inappropriate."
+            }), (0, Ri.jsx)("li", {
+              children: "Impersonation: Impersonating other players, staff, or developers with the intent to deceive or harm."
+            }), (0, Ri.jsx)("li", {
+              children: "Account Security and Privacy: Sharing, selling, or trading accounts, or using someone else's account without permission."
+            }), (0, Ri.jsx)("li", {
+              children: "Real-Money Trading: You may not sell, buy, rent or trade your account, or any Virtual Goods, characters, SuperGems, Gold, event currency or other in-game items or progress, for real money or anything else of value outside the Services, including on third-party websites, marketplaces or other secondary markets. Offering or accepting real money, or anything else of value outside the game, from another player in return for a gift also breaks this rule. In-game items have no cash value and cannot be exchanged for money by us or anyone else, except for refunds under section 7 or where the law requires. We may remove items obtained this way and suspend or ban the accounts involved."
+            }), (0, Ri.jsx)("li", {
+              children: "Spam and Advertising: Spamming chat, boards, or other communication channels with repetitive or irrelevant messages."
+            }), (0, Ri.jsx)("li", {
+              children: "Inappropriate World Creation: Creating worlds or lobbies with inappropriate or offensive themes or content."
             })]
           })]
-        }), (!MG || null !== IG) && (0, aV.jsx)("div", {
-          className: "ShaderPackBrowseScenes",
-          children: (0, aV.jsx)(UV.e, {
-            selected: CV,
-            onSelect: uV,
-            imageUrl: VV => null === IG ? null : (0, yV.v)(oV.clientSideServerUrls.s3Url, IG, VV, "thumb")
-          })
-        }), (0, aV.jsx)(DV, {
-          results: NV,
-          loading: bV,
-          failed: QV,
-          onRetry: () => {
-            FG((VV => VV + 1))
-          },
-          view: PV,
-          previewView: CV
-        }), "listing" === (null === NV || void 0 === NV ? void 0 : NV.kind) && (0, aV.jsx)(jV.d, {
-          className: "ShaderPackBrowsePagination",
-          page: NV.page.pageNumber,
-          totalPages: NV.page.totalPages,
-          onSetPage: VV => {
-            SV((GV => {
-              (0, XV.k)(GV, VV)
-            }))
-          },
-          getPageHref: function(VV) {
-            const GV = new URLSearchParams(vV);
-            (0, XV.k)(GV, VV);
-            const FV = GV.toString();
-            return FV ? `${cV.pathname}?${FV}` : cV.pathname
-          }
-        })]
-      })
-    }
-  },
-  10326: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => KV
-    });
-    var kV = FV(1414),
-      iV = FV.n(kV),
-      lV = FV(1565),
-      fV = FV(1444);
-
-    function KV(VV) {
-      let {
-        item: GV,
-        className: FV
-      } = VV;
-      const {
-        t: kV
-      } = (0, lV.D)();
-      return null === GV.renderId || GV.previewsOutdated ? (0, fV.jsx)("div", {
-        className: iV()("ShaderPackPreviewsNotice", FV),
-        children: (0, fV.jsx)("span", {
-          children: kV(null === GV.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
-        })
-      }) : null
-    }
-  },
-  10343: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => IV
-    });
-    var kV = FV(1414),
-      iV = FV.n(kV),
-      lV = FV(7961),
-      fV = FV(1565),
-      KV = FV(7957),
-      yV = FV(1444);
-
-    function IV(VV) {
-      let {
-        selected: GV,
-        onSelect: FV,
-        imageUrl: kV
-      } = VV;
-      const {
-        t: IV
-      } = (0, fV.D)();
-      return (0, yV.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: lV.O.map((VV => {
-          const lV = kV(VV);
-          return (0, yV.jsxs)("button", {
-            type: "button",
-            "aria-pressed": VV === GV,
-            className: iV()("ShaderPackViewOption", {
-              Selected: VV === GV
-            }),
-            onClick: () => {
-              FV(VV)
-            },
-            children: [null !== lV && (0, yV.jsx)("img", {
-              src: lV,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, yV.jsx)("span", {
-              className: "SmallTextBold",
-              children: IV(KV.W[VV])
+        }), (0, Ri.jsx)("h4", {
+          children: "Cheating and Unfair Play"
+        }), (0, Ri.jsxs)("p", {
+          children: ["You may not make, use, share, or promote any cheats, hacks, bots, scripts, or other tools that change how the game works or give players an unfair advantage.", (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "This includes trying to bypass any form of security - including, but not limited to, protections related to client integrity or gameplay action security."
+            }), (0, Ri.jsx)("li", {
+              children: "It also includes trying to reverse engineer our game's code in any way, or trying to gain unauthorised access to our systems."
+            }), (0, Ri.jsx)("li", {
+              children: "If you do any of these things, we may suspend or ban your account, and we reserve the right to take civil and/or criminal legal action for your actions harming our game, our players, and our business."
+            }), (0, Ri.jsx)("li", {
+              children: "If you break these rules - like hacking, cheating, or trying to mess with our game or servers - you agree to pay us \xa325,000 for each violation. This is because it's hard to measure exactly how much damage those actions cause, and this amount is a fair estimate of the harm they can do. This doesn't stop us from taking other legal steps if needed, like our right to seek injunctive relief or any other remedy available at law or in equity."
+            }), (0, Ri.jsx)("li", {
+              children: "These rules apply to everyone, whether or not you have a game account, and even if you used a bot or other automated tool to do it."
             })]
-          }, VV)
-        }))
+          })]
+        }), (0, Ri.jsx)("h3", {
+          children: "6. Software License and IP Restrictions"
+        }), (0, Ri.jsxs)("ul", {
+          children: [(0, Ri.jsx)("li", {
+            children: "License Grant: We grant you a limited, non-exclusive, non-transferable right to download and run the Bloxd game client solely to access and play our Services."
+          }), (0, Ri.jsx)("li", {
+            children: "What You Can't Do: You may not copy, modify, distribute, or create derivative works of the game client, or attempt to reverse-engineer, decompile, disassemble, hack, bypass security, inject cheats, bots, scripts, or any unauthorized tools. Any such action automatically terminates your license and may lead to legal remedies. For the avoidance of doubt, any use of hacks and cheats including but not limited to killaura, fly exploits, and speed exploits automatically terminates your license and may lead to legal remedies."
+          }), (0, Ri.jsx)("li", {
+            children: "Our Ownership: All intellectual property rights in the game client and Services stay with Bloxd LTD, apart from your games (see the next point). You get no ownership or other rights here beyond this limited license."
+          }), (0, Ri.jsx)("li", {
+            children: "Your Games: You keep ownership of the games you create and publish on Bloxd, apart from Bloxd's own blocks, textures, tools and code in them. For each game you publish or have published on Bloxd, you give Bloxd LTD a non-exclusive license to host, run, show and promote it."
+          })]
+        }), (0, Ri.jsx)("h3", {
+          children: "7. Virtual Goods and In-Game Purchases"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsxs)("li", {
+              children: ["Purchases and refunds: Virtual Goods can be purchased within the Services. All purchases are final unless required by law. Refund requests for purchases made on Bloxd.io must be submitted through", " ", (0, Ri.jsx)("a", {
+                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
+                target: "_blank",
+                rel: "noreferrer",
+                children: "Xsolla Support"
+              }), "; for purchases made in our iOS or Android app, contact the App Store or Google Play."]
+            }), (0, Ri.jsxs)("li", {
+              children: ["Payment disputes: If you believe a payment was unauthorised or something went wrong with a purchase, contact", " ", (0, Ri.jsx)("a", {
+                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
+                target: "_blank",
+                rel: "noreferrer",
+                children: "Xsolla Support"
+              }), " ", "first (for App Store or Google Play purchases, contact that store). Accounts involved in chargeback action through a bank will be permanently banned. This does not affect your statutory rights."]
+            }), (0, Ri.jsxs)("li", {
+              children: ["Subscriptions: Subscriptions, such as Hyper Rank or a SuperGem pack every 7 days or every month, renew automatically each period until you cancel; once cancelled, one stays active until the end of the period you have paid for. A SuperGem subscription adds its SuperGems at each payment, and they stay yours after you cancel. Cancel one bought in our iOS or Android app in your App Store or Google Play subscription settings, and one bought on Bloxd.io in your account settings there. On iOS, Apple's", " ", (0, Ri.jsx)("a", {
+                href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+                target: "_blank",
+                rel: "noreferrer",
+                children: "standard End User License Agreement"
+              }), " ", "also applies."]
+            }), (0, Ri.jsx)("li", {
+              children: "License: When you purchase Virtual Goods, you receive a limited, non-transferable license to use them within the Services."
+            }), (0, Ri.jsx)("li", {
+              children: "No monetary value: Virtual Goods, including items received from paid random draws, have no monetary value and may not be sold or transferred outside the Services (see section 5, Real-Money Trading)."
+            }), (0, Ri.jsx)("li", {
+              children: "Termination: We may terminate your access to Virtual Goods if you violate these Terms or our Community Conduct Guidelines."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "8. Modifications and Updates"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Service Changes: We may update or modify the Services at any time without prior notice. We are not liable for any changes, suspensions, or discontinuations of the Services."
+            }), (0, Ri.jsx)("li", {
+              children: "Terms Updates: These Terms may be updated periodically. We will notify you of significant changes, and your continued use of the Services constitutes your acceptance of the new Terms."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "9. Termination"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Termination by You: You can terminate your account at any time by contacting us."
+            }), (0, Ri.jsx)("li", {
+              children: "Termination by Us: We reserve the right to terminate or suspend your account if you violate these Terms, the Community Conduct Guidelines, or engage in harmful behavior."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "10. Reporting and Consequences"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Reporting Violations: If you encounter behavior that violates these Terms or the Community Conduct Guidelines, report it using the in-game tools. Your reports help us maintain a high-quality, enjoyable experience for everyone."
+            }), (0, Ri.jsx)("li", {
+              children: "Consequences for Violations: Breaking these guidelines can result in penalties ranging from temporary suspensions to permanent bans. Players who demonstrate positive behavior over time may see a reduction in penalties."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "11. Disclaimer of Warranties"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: 'As-Is Basis: The Services are provided "as is" and "as available", without any warranties, either express or implied.'
+            }), (0, Ri.jsx)("li", {
+              children: "No Warranty: We do not guarantee that the Services will be uninterrupted or error-free."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "12. Limitation of Liability"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "No Liability: To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages arising from your use of the Services."
+            }), (0, Ri.jsx)("li", {
+              children: "Total Liability: Our total liability to you for any claims related to the Services is limited to the amount you paid us in the past 12 months."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "13. Governing Law and Dispute Resolution"
+        }), (0, Ri.jsx)("p", {
+          children: (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Governing Law: These Terms are governed by the laws of England and Wales."
+            }), (0, Ri.jsx)("li", {
+              children: "Small-Claims Court Option: If you or we seek only money damages up to the small-claims track limit set by the Civil Procedure Rules (currently \xa310,000), you may choose to bring that claim in the County Court small-claims track in England and Wales. This does not cover any other kinds of relief (like injunctions), nor can you split one dispute into several small claims to get around this limit."
+            }), (0, Ri.jsx)("li", {
+              children: "Dispute Resolution: Any other disputes arising from these Terms will be resolved through binding arbitration in London, United Kingdom. You waive any right to participate in a class action or jury trial."
+            }), (0, Ri.jsx)("li", {
+              children: "Equitable Relief for Bloxd: Even though we agree to arbitrate all other non-small claim disputes, only Bloxd LTD (not you) may go to an English or Welsh court for urgent orders - like injunctions or specific-performance - to protect our IP, confidential data, account security, gameplay experience, or the integrity of our service. Asking a court for such relief won't count as breaking our arbitration agreement."
+            }), (0, Ri.jsx)("li", {
+              children: "Identity Verification: If the arbitrator issues any award against you (including for hacks, cheats, or other breaches), you agree that upon request you will promptly provide your full legal name, current address, relevant IP logs, and a copy of a government-issued photo ID to confirm your identity and enable enforcement of the award (including collection of any monetary damages)."
+            })]
+          })
+        }), (0, Ri.jsx)("h3", {
+          children: "14. Severability"
+        }), (0, Ri.jsx)("p", {
+          children: "If any part of these Terms is found to be unenforceable, the remaining provisions will continue to be in full force and effect."
+        }), (0, Ri.jsx)("h3", {
+          children: "15. Contact Information"
+        }), (0, Ri.jsxs)("p", {
+          children: ["If you have any questions about these Terms, please contact us at:", (0, Ri.jsxs)("ul", {
+            children: [(0, Ri.jsx)("li", {
+              children: "Email: privacy@bloxd.io"
+            }), (0, Ri.jsx)("li", {
+              children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
+            })]
+          })]
+        }), (0, Ri.jsx)("h3", {
+          children: "16. Entire Agreement"
+        }), (0, Ri.jsx)("p", {
+          children: "These Terms, together with our Privacy Policy and Community Conduct Guidelines, constitute the entire agreement between you and Bloxd LTD regarding your use of the Services. They supersede any prior agreements or communications."
+        })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

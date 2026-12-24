@@ -1,270 +1,506 @@
 export const id = 294;
-export const ids = [292, 294];
+export const ids = [293, 294, 316];
 export const modules = {
-  44367: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      GameAchievementsPanel: () => mV,
-      default: () => BV
+  42026: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Qi,
+      f: () => Di,
+      i: () => Xi
     });
-    FV(41924);
-    var kV = FV(76),
-      iV = FV(1414),
-      lV = FV.n(iV),
-      fV = FV(1387),
-      KV = FV(41940),
-      yV = FV(44388),
-      IV = FV(1565),
-      dV = FV(44374),
-      XV = FV(1649),
-      MV = FV(1979),
-      LV = FV(1897),
-      jV = FV(44403),
-      RV = FV(44435),
-      eV = (FV(44444), FV(4500)),
-      gV = FV(41933),
-      YV = FV(44450),
-      wV = FV(44455),
-      oV = FV(44465),
-      OV = FV(41961),
-      tV = FV(1444);
+    var ei = Ui(1320),
+      Ri = Ui.n(ei),
+      Wi = Ui(4724),
+      mi = Ui(42039),
+      li = Ui(42062),
+      Gi = Ui(1470),
+      Ii = Ui(42034),
+      vi = Ui(42056),
+      Si = Ui(1366);
 
-    function qV(VV) {
+    function Pi(ii) {
       let {
-        view: GV,
-        className: FV
-      } = VV;
+        achievementKey: ui,
+        unlockedAt: Ui
+      } = ii;
       const {
-        t: kV
-      } = (0, IV.D)(), iV = (0, OV.r)(kV, GV);
-      return null !== iV && (0, tV.jsx)("span", {
-        className: lV()("AchievementProgressNote", FV),
-        title: kV("achievements:progressLimitDetail"),
-        children: iV
-      })
-    }
-    var AV = FV(44462);
-
-    function TV(VV) {
-      let {
-        view: GV,
-        context: FV
-      } = VV;
-      const {
-        t: kV,
-        selectedLanguage: iV
-      } = (0, IV.D)(), fV = null === GV.unlockedAt, KV = (0, OV.l)(kV, GV), yV = fV || GV.toClaim ? (0, OV.I)(kV, iV.code, GV.xp) : null, dV = FV.rarities.get(GV.key), MV = (0, wV.i)(kV, iV.code, GV, Date.now()), jV = null === FV.claims && GV.scope !== eV.V ? kV("achievements:claimIn", {
-        game: (0, OV.t)(kV, GV.scope)
-      }) : kV("achievements:toClaimTag");
-      return (0, tV.jsxs)(XV.e, {
-        level: 2,
-        surface: fV ? "panel" : "card",
-        className: lV()("AchievementRow", (0, YV.h)(GV.difficulty), {
-          Locked: fV
-        }),
-        children: [(0, tV.jsx)(gV.d, {
-          className: "AchievementRowIcon",
-          scope: GV.scope,
-          id: GV.id,
-          locked: fV,
-          hidden: GV.hidden
-        }), (0, tV.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, tV.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, tV.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, OV.x)(kV, GV), GV.tier && (0, tV.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, OV.v)(kV, GV.tier),
-                children: `${(0,AV.y)(GV.tier.index)}/${(0,AV.y)(GV.tier.count)}`
-              })]
-            }), null !== yV && (0, tV.jsx)("span", {
-              className: "AchievementRowXp",
-              children: yV
-            }), (0, tV.jsx)(YV.d, {
-              difficulty: GV.difficulty
-            })]
-          }), KV && (0, tV.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: KV
-          }), (0, tV.jsx)(qV, {
-            view: GV
-          }), (0, tV.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [GV.progress && (0, tV.jsx)(RV.e, {
-              value: GV.progress.value,
-              target: GV.progress.target
-            }), !fV && (0, tV.jsx)("span", {
-              children: kV("achievements:unlockedOn", {
-                date: (0, OV.e)(iV.code, GV.unlockedAt)
-              })
-            }), GV.toClaim && (0, tV.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: jV
-            }), null !== MV && (0, tV.jsx)("span", {
-              children: MV
-            }), dV && (0, tV.jsx)(oV.b, {
-              rarity: dV
-            }), null !== GV.companion && (0, tV.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, tV.jsx)(LV.e, {
-                name: "user-group"
-              }), kV("achievements:earnedWith", {
-                name: GV.companion
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-
-    function cV(VV) {
-      let {
-        secrets: GV
-      } = VV;
-      const {
-        t: FV,
-        selectedLanguage: kV
-      } = (0, IV.D)();
-      return (0, tV.jsxs)(XV.e, {
-        level: 2,
-        surface: "panel",
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, tV.jsx)(gV.d, {
-          className: "AchievementRowIcon",
-          scope: GV[0].scope,
-          id: GV[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, tV.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, tV.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === GV.length ? FV("achievements:secretCountOne") : FV("achievements:secretCountMany", {
-              count: GV.length.toLocaleString(kV.code)
-            })
-          }), (0, AV.n)(GV).map((VV => {
-            let [GV, iV] = VV;
-            return (0, tV.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === iV ? FV("achievements:secretHint", {
-                hint: GV
-              }) : FV("achievements:secretHintShared", {
-                hint: GV,
-                count: iV.toLocaleString(kV.code)
-              })
-            }, GV)
-          }))]
-        })]
-      })
-    }
-    var pV = FV(41979);
-    const aV = 6;
-
-    function BV(VV) {
-      var GV;
-      let {
-        gameNameWithVariation: FV,
-        inEventPanel: kV
-      } = VV;
-      const iV = function(VV) {
-          var GV;
-          return null !== (GV = KV.e.getAchievementSetsForGame((0, fV.f)(VV, !0))[0]) && void 0 !== GV ? GV : null
-        }(FV),
-        lV = (0, pV.usePlayerAchievements)(iV && {
-          achScope: iV.scope
-        }),
-        IV = "loaded" === lV.status ? lV.response : null;
-      return iV && null !== (null === IV || void 0 === IV ? void 0 : IV.achView) && (0, yV.g)(null !== (GV = null === IV || void 0 === IV ? void 0 : IV.achReleasedScopes) && void 0 !== GV ? GV : yV.b.releasedSets, iV.scope) ? (0, tV.jsx)(mV, {
-        set: iV,
-        response: IV,
-        inEventPanel: kV
-      }) : null
-    }
-
-    function mV(VV) {
-      let {
-        set: GV,
-        response: FV,
-        inEventPanel: iV
-      } = VV;
-      const {
-        t: fV,
-        selectedLanguage: KV
-      } = (0, IV.D)(), [eV, gV] = (0, kV.useState)(!1), YV = (0, kV.useMemo)((() => function(VV) {
-        var GV, FV, kV, iV, lV, fV, KV, IV;
-        return (0, dV.b)({
-          hasRecord: null !== VV,
-          releasedScopes: null !== (GV = null === VV || void 0 === VV ? void 0 : VV.achReleasedScopes) && void 0 !== GV ? GV : yV.b.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (FV = null === VV || void 0 === VV || null === (kV = VV.achOwnSet) || void 0 === kV ? void 0 : kV.achUnlocks) && void 0 !== FV ? FV : {},
-          claims: null !== (iV = null === VV || void 0 === VV || null === (lV = VV.achOwnSet) || void 0 === lV ? void 0 : lV.achClaims) && void 0 !== iV ? iV : {},
-          counters: null !== (fV = null === VV || void 0 === VV || null === (KV = VV.achOwnSet) || void 0 === KV ? void 0 : KV.achCounters) && void 0 !== fV ? fV : {},
-          showcase: null !== (IV = null === VV || void 0 === VV ? void 0 : VV.achView.achShowcase) && void 0 !== IV ? IV : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
+        t: ei,
+        selectedLanguage: Ri
+      } = (0, Gi.H)(), li = (0, Wi.k)(ui), Pi = mi.g.getDefinition(ui);
+      if (!li || !Pi) return null;
+      const Di = null === Ui ? Pi.title : `${Pi.title}\n${ei("achievements:unlockedOn",{date:(0,vi.e)(Ri.code,Ui)})}`;
+      return (0, Si.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: Di,
+        children: (0, Si.jsx)(Ii.c, {
+          scope: li.scope,
+          id: li.name,
+          locked: !1
         })
-      }(FV)), [FV]), wV = (0, AV.r)(YV, GV), oV = wV.filter((VV => !VV.hidden)), OV = wV.filter((VV => VV.hidden)), qV = (0, AV.x)(YV, GV), pV = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, jV.c)(),
-        friends: null
-      }, BV = oV.length > aV || OV.length > 0;
-      return 0 === wV.length ? null : (0, tV.jsx)("section", {
-        className: lV()("GameAchievementsPanel", {
-          InEventPanel: iV
+      })
+    }
+
+    function Di(ii) {
+      var ui;
+      let {
+        unlock: Ui,
+        onPick: ei
+      } = ii;
+      const {
+        t: Ri
+      } = (0, Gi.H)(), Wi = null === Ui.achKey ? null : mi.g.getDefinition(Ui.achKey);
+      if (null !== Ui.achKey && !Wi) return null;
+      const li = null !== Ui.achKey ? (0, Si.jsx)(Pi, {
+        achievementKey: Ui.achKey,
+        unlockedAt: Ui.achUnlockedAt
+      }) : (0, Si.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: Ri("achievements:secretTitle"),
+        children: (0, Si.jsx)(Zi, {
+          scope: Ui.achScope
+        })
+      });
+      return ei ? (0, Si.jsx)("button", {
+        type: "button",
+        className: "RecentAchievementButton",
+        "aria-label": null !== (ui = null === Wi || void 0 === Wi ? void 0 : Wi.title) && void 0 !== ui ? ui : Ri("achievements:secretTitle"),
+        onClick: ei,
+        children: li
+      }) : li
+    }
+
+    function Zi(ii) {
+      let {
+        scope: ui
+      } = ii;
+      return (0, Si.jsx)(Ii.c, {
+        scope: ui,
+        id: "",
+        locked: !1,
+        hidden: !0
+      })
+    }
+
+    function Xi(ii) {
+      return mi.g.getKnownKeys(ii)
+    }
+
+    function Qi(ii) {
+      let {
+        showcase: ui,
+        compact: Ui = !1,
+        showsEmptySlots: ei = !1,
+        onPick: Wi
+      } = ii;
+      const Gi = Xi(ui);
+      return (0, Si.jsx)("div", {
+        className: Ri()("AchievementShowcaseBanner", {
+          Compact: Ui
         }),
-        children: (0, tV.jsxs)(XV.e, {
-          level: 3,
-          size: "medium",
-          surface: "panel",
-          className: "GameAchievementsPanelCard",
-          children: [(0, tV.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, tV.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, tV.jsx)(LV.e, {
-                name: "trophy"
-              }), fV("achievements:tab")]
-            }), null !== FV && qV.total > 0 && (0, tV.jsx)(RV.e, {
-              value: qV.unlocked,
-              target: qV.total,
-              compact: !0
-            }), null === FV && qV.total > 0 && (0, tV.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: fV("achievements:gameToEarn", {
-                count: qV.total.toLocaleString(KV.code)
-              })
-            })]
-          }), (0, tV.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(eV ? oV : oV.slice(0, aV)).map((VV => (0, tV.jsx)(TV, {
-              view: VV,
-              context: pV
-            }, VV.key))), eV && OV.length > 0 && (0, tV.jsx)(cV, {
-              secrets: OV
-            })]
-          }), BV && (0, tV.jsx)(MV.W, {
-            className: "GameAchievementsPanelMore SmallTextLight",
+        children: Array.from({
+          length: ei ? li.e : Gi.length
+        }, ((ii, ui) => {
+          const ei = ui < Gi.length ? Gi[ui] : null,
+            li = null === ei ? null : mi.g.getDefinition(ei),
+            Ii = (0, Si.jsxs)(Si.Fragment, {
+              children: [null !== ei && (0, Si.jsx)(Pi, {
+                achievementKey: ei,
+                unlockedAt: null
+              }), !Ui && li && (0, Si.jsx)("span", {
+                className: "AchievementShowcaseSlotTitle",
+                children: li.title
+              })]
+            });
+          return Wi && null !== ei && li ? (0, Si.jsx)("button", {
+            type: "button",
+            className: "AchievementShowcaseSlot Pickable",
+            "aria-label": li.title,
             onClick: () => {
-              gV(!eV)
+              Wi(ei)
             },
-            children: eV ? fV("achievements:showLess") : fV("achievements:showAll", {
-              count: wV.length.toLocaleString(KV.code)
-            })
-          })]
-        })
+            children: Ii
+          }, ei) : (0, Si.jsx)("div", {
+            className: Ri()("AchievementShowcaseSlot", {
+              Empty: null === li
+            }),
+            children: Ii
+          }, null !== ei && void 0 !== ei ? ei : `empty${ui}`)
+        }))
       })
     }
   },
-  39427: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => kV
+  42017: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      ProfileCardAchievements: () => Pi,
+      default: () => Si
     });
-    const kV = 10
+    Ui(42023);
+    var ei = Ui(41650),
+      Ri = Ui(1470),
+      Wi = Ui(1845),
+      mi = Ui(42026),
+      li = Ui(42056),
+      Gi = Ui(42068),
+      Ii = Ui(42074),
+      vi = Ui(1366);
+
+    function Si(ii) {
+      let {
+        player: ui
+      } = ii;
+      const Ui = (0, Gi.usePlayerAchievements)((0, Gi.getPlayerAchievementsRequest)(ui));
+      return "loaded" === Ui.status && null !== Ui.response.achView && (0, Ii.l)(Ui.response.achView, !1) ? (0, vi.jsx)(Pi, {
+        view: Ui.response.achView
+      }) : null
+    }
+
+    function Pi(ii) {
+      var ui;
+      let {
+        view: Ui
+      } = ii;
+      const {
+        t: Gi,
+        selectedLanguage: Ii
+      } = (0, Ri.H)();
+      if (!ei.b && 0 === Ui.achShowcase.length) return null;
+      const Si = (0, ei.l)(null !== (ui = Ui.achXp) && void 0 !== ui ? ui : 0);
+      return (0, vi.jsxs)("div", {
+        className: "ProfileCardAchievements",
+        children: [ei.b && (0, vi.jsxs)("span", {
+          className: "ProfileCardAchievementsLevel SmallTextBold",
+          title: (0, li.Z)(Gi, Ii.code, Si),
+          style: {
+            color: (0, ei.i)(Si.level)
+          },
+          children: [(0, vi.jsx)(Wi.e, {
+            name: "trophy"
+          }), Gi("achievements:accountLevel", {
+            level: Si.level.toLocaleString(Ii.code)
+          })]
+        }), (0, vi.jsx)(mi.b, {
+          showcase: Ui.achShowcase,
+          compact: !0
+        })]
+      })
+    }
+  },
+  42068: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      getPlayerAchievementsRequest: () => Oi,
+      invalidatePlayerAchievements: () => Xi,
+      prefetchPlayerAchievements: () => ti,
+      usePlayerAchievements: () => Ti
+    });
+    var ei = Ui(80),
+      Ri = Ui(2240),
+      Wi = Ui.n(Ri),
+      mi = Ui(433),
+      li = Ui(458),
+      Gi = Ui(2396),
+      Ii = Ui(1996),
+      vi = Ui(2248),
+      Si = Ui(2246),
+      Pi = Ui(1397);
+    const Di = new(Wi())({
+        ttl: 6e4,
+        max: 100
+      }),
+      Zi = new Set;
+
+    function Xi() {
+      Di.clear();
+      for (const ii of Zi) ii()
+    }
+
+    function Qi(ii) {
+      var ui, Ui, ei;
+      return `${null!==(ui=ii.playerUrlId)&&void 0!==ui?ui:""}|${null!==(Ui=ii.playerLowerCaseName)&&void 0!==Ui?Ui:""}|${null!==(ei=ii.achScope)&&void 0!==ei?ei:""}|${!0===ii.achAll}`
+    }
+    const zi = new Set([420, 435]),
+      Yi = new WeakSet;
+    const di = 1500;
+
+    function si(ii, ui) {
+      const Ui = Qi(ui),
+        ei = Di.get(Ui);
+      if ((null === ei || void 0 === ei ? void 0 : ei.userContext) === ii) return ei.response;
+      const Ri = async function(ii, ui) {
+        try {
+          return await ii()
+        } catch (ei) {
+          var Ui;
+          if (!(ei instanceof mi.d) || 429 !== ei.httpCode) throw ei;
+          if (await (0, li.I)((0, vi.i)(Math.max(di, null !== (Ui = ei.retryAfterMs) && void 0 !== Ui ? Ui : 0))), !ui()) throw Yi.add(ei), ei;
+          return ii()
+        }
+      }((() => Ii.d.makeSocialApiRequest("/social/get-player-achievements", ii, ui)), (() => {
+        var ii;
+        return (null === (ii = Di.get(Ui)) || void 0 === ii ? void 0 : ii.response) === Ri
+      })).then((ii => function(ii) {
+        var ui, Ui;
+        return null === ii.achView ? ii : {
+          ...ii,
+          achReleasedScopes: null !== (ui = ii.achReleasedScopes) && void 0 !== ui ? ui : [],
+          achOwnAll: null !== (Ui = ii.achOwnAll) && void 0 !== Ui ? Ui : null
+        }
+      }(ii)));
+      return Di.set(Ui, {
+        userContext: ii,
+        response: Ri
+      }), Ri.catch((ii => {
+        var ui;
+        ! function(ii) {
+          ii instanceof mi.d && zi.has(ii.httpCode) || ii instanceof Error && Yi.has(ii) || (0, Gi.reportClientError)("uncaught", ii, `achievements_${(0,Si.f)(ii)}`)
+        }(ii), (null === (ui = Di.get(Ui)) || void 0 === ui ? void 0 : ui.response) === Ri && Di.delete(Ui)
+      })), Ri
+    }
+
+    function Oi(ii) {
+      return ii.urlId ? {
+        playerUrlId: ii.urlId
+      } : {
+        playerLowerCaseName: ii.name.toLowerCase()
+      }
+    }
+
+    function ti(ii, ui) {
+      si(ii, Oi(ui))
+    }
+
+    function Ti(ii) {
+      const {
+        userContext: ui,
+        isUserContextUpdating: Ui
+      } = (0, Pi.d)(), Ri = null === ii || void 0 === ii ? void 0 : ii.playerUrlId, Wi = null === ii || void 0 === ii ? void 0 : ii.playerLowerCaseName, mi = null === ii || void 0 === ii ? void 0 : ii.achScope, li = null === ii || void 0 === ii ? void 0 : ii.achAll, Gi = ii && Qi(ii), [Ii, vi] = (0, ei.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [Si, Di] = (0, ei.useState)(0);
+      return (0, ei.useEffect)((() => {
+        const ii = () => {
+          Di((ii => ii + 1))
+        };
+        return Zi.add(ii), () => {
+          Zi.delete(ii)
+        }
+      }), []), (0, ei.useEffect)((() => {
+        if (null === Gi || Ui) return;
+        let ii = !0;
+        return vi((ii => ii.key === Gi && ii.userContext === ui && "loaded" === ii.state.status ? ii : {
+          key: Gi,
+          userContext: ui,
+          state: {
+            status: "loading"
+          }
+        })), si(ui, {
+          playerUrlId: Ri,
+          playerLowerCaseName: Wi,
+          achScope: mi,
+          achAll: li
+        }).then((Ui => {
+          ii && vi({
+            key: Gi,
+            userContext: ui,
+            state: {
+              status: "loaded",
+              response: Ui
+            }
+          })
+        })).catch((Ui => {
+          console.error("Failed to load player achievements", Ui), ii && vi({
+            key: Gi,
+            userContext: ui,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          ii = !1
+        }
+      }), [Gi, Ui, ui, Si]), Ii.key === Gi ? Ii.state : {
+        status: "loading"
+      }
+    }
+  },
+  42074: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Pi,
+      e: () => Gi,
+      f: () => Si,
+      g: () => Ii,
+      j: () => mi,
+      l: () => li
+    });
+    var ei = Ui(42039),
+      Ri = Ui(4729),
+      Wi = Ui(4724);
+
+    function mi(ii) {
+      return ii.achRecent.length > 0 || ii.achSets.some((ii => ii.achUnlocked > 0))
+    }
+
+    function li(ii, ui) {
+      var Ui;
+      return ui || (null !== (Ui = ii.achXp) && void 0 !== Ui ? Ui : 0) > 0 || mi(ii)
+    }
+
+    function Gi(ii, ui) {
+      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ei.g;
+      const mi = [],
+        li = [];
+      let Gi = 0;
+      for (const ei of ii) {
+        const ii = Ui.getDefinition(ei);
+        ii && Ui.givesClaimAt(ei, ui) && (Ui.isClaimableIn(ei, []) ? (mi.push(ei), Gi += (0, Ri.fb)(ii)) : li.push((0, Wi.k)(ei).scope))
+      }
+      if (0 === mi.length && 0 === li.length) return null;
+      const Ii = new Set(li);
+      return {
+        keys: mi,
+        xp: Gi,
+        inGames: li.length,
+        inGameScope: 1 === Ii.size ? [...Ii][0] : null
+      }
+    }
+
+    function Ii(ii) {
+      return ii.achSets.filter((ii => ii.achScope !== Ri.mb && ii.achUnlocked > 0)).sort(((ii, ui) => ui.achUnlocked - ii.achUnlocked || ui.achUnlocked / ui.achTotal - ii.achUnlocked / ii.achTotal))
+    }
+    const vi = 4;
+
+    function Si(ii) {
+      return ii > vi + 1 ? vi : ii
+    }
+
+    function Pi(ii) {
+      return ii.achRecent.filter((ui => null === ui.achKey || !ii.achShowcase.includes(ui.achKey)))
+    }
+  },
+  41650: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ri,
+      e: () => Xi,
+      i: () => Zi,
+      l: () => Si
+    });
+    var ei = Ui(39455);
+    const Ri = !1,
+      Wi = 12e3,
+      mi = 101,
+      li = ei.d,
+      Gi = (() => {
+        const ii = (Wi / 1e3) ** (1 / (mi - 2)),
+          ui = 1e3 / li,
+          Ui = [0, 0];
+        for (let ei = 2; ei <= mi; ei++) Ui.push(Ui[ei - 1] + Math.round(ui * ii ** (ei - 2)) * li);
+        return Ui
+      })();
+
+    function Ii(ii) {
+      return ii < mi ? Gi[ii + 1] - Gi[ii] : Wi
+    }
+
+    function vi(ii) {
+      return ii <= mi ? Gi[Math.max(ii, 1)] : Gi[mi] + (ii - mi) * Wi
+    }
+
+    function Si(ii) {
+      let ui;
+      if (ii >= Gi[mi]) ui = mi + Math.floor((ii - Gi[mi]) / Wi);
+      else
+        for (ui = 1; Gi[ui + 1] <= ii;) ui++;
+      return {
+        level: ui,
+        xpIntoLevel: ii - vi(ui),
+        xpForNextLevel: Ii(ui)
+      }
+    }
+    const Pi = [
+        ["plain", 1],
+        ["bronze", 10],
+        ["silver", 20],
+        ["gold", 30],
+        ["diamond", 40],
+        ["emerald", 60],
+        ["amethyst", 80],
+        ["ruby", 100]
+      ],
+      Di = {
+        plain: "#959eab",
+        bronze: "#e3965a",
+        silver: "#aac6ea",
+        gold: "#f5d142",
+        diamond: "#66e6f5",
+        emerald: "#5fe08a",
+        amethyst: "#c79bff",
+        ruby: "#ff6b81"
+      };
+
+    function Zi(ii) {
+      return Di[function(ii) {
+        var ui;
+        return (null !== (ui = Pi.findLast((ui => {
+          let [, Ui] = ui;
+          return ii >= Ui
+        }))) && void 0 !== ui ? ui : Pi[0])[0]
+      }(ii)]
+    }
+    const Xi = "trophy"
+  },
+  42062: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Gi,
+      e: () => li,
+      g: () => Pi,
+      i: () => Ii,
+      m: () => Di
+    });
+    var ei = Ui(159),
+      Ri = Ui(4724),
+      Wi = Ui(4729),
+      mi = Ui(4722);
+    const li = 3,
+      Gi = 64,
+      Ii = 20,
+      vi = 64,
+      Si = 1;
+    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "allowanceFullAt", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
+
+    function Pi() {
+      return {
+        unlocks: (0, ei.j)(),
+        claims: (0, ei.j)(),
+        counters: (0, ei.j)(),
+        modesPlayed: [],
+        showcase: [],
+        showcaseChosenAt: 0,
+        creatorGames: [],
+        seeds: (0, ei.j)(),
+        companions: (0, ei.j)(),
+        announcedOutOfGame: [],
+        allowanceFullAt: (0, ei.j)(),
+        schema: Si,
+        unknownFields: (0, ei.j)()
+      }
+    }
+
+    function Di(ii) {
+      const ui = new Set(ii.filter((ii => {
+          var ui;
+          return "string" === typeof ii && (null === (ui = (0, Ri.k)(ii)) || void 0 === ui ? void 0 : ui.scope) === Wi.mb
+        }))),
+        Ui = mi.d.filter((ii => ui.has(ii)));
+      return [...new Set([...Ui, ...ui])].slice(0, vi)
+    }
+  },
+  39455: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => ei
+    });
+    const ei = 10
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

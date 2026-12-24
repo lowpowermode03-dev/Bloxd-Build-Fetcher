@@ -1,293 +1,293 @@
-export const id = 61;
-export const ids = [61, 297];
+export const id = 62;
+export const ids = [62, 298];
 export const modules = {
-  39537: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      packDisplayName: () => RV,
-      packModelMessage: () => eV,
-      packModelSummary: () => YV,
-      refusedPackModels: () => gV
+  39548: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      packDisplayName: () => Xi,
+      packModelMessage: () => Qi,
+      packModelSummary: () => Yi,
+      refusedPackModels: () => zi
     });
-    var kV = FV(6201),
-      iV = FV(6206);
-    const lV = "DRACO",
-      fV = 0,
-      KV = 1,
-      yV = 0,
-      IV = 1,
-      dV = 32768;
+    var ei = Ui(6510),
+      Ri = Ui(6513);
+    const Wi = "DRACO",
+      mi = 0,
+      li = 1,
+      Gi = 0,
+      Ii = 1,
+      vi = 32768;
 
-    function XV(VV) {
-      const GV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
-      let FV = 0;
-      const kV = () => {
-          if (FV >= VV.byteLength) throw new RangeError("past the stream");
-          return VV[FV++]
+    function Si(ii) {
+      const ui = new DataView(ii.buffer, ii.byteOffset, ii.byteLength);
+      let Ui = 0;
+      const ei = () => {
+          if (Ui >= ii.byteLength) throw new RangeError("past the stream");
+          return ii[Ui++]
         },
-        iV = () => {
-          if (FV + 4 > VV.byteLength) throw new RangeError("past the stream");
-          const kV = GV.getUint32(FV, !0);
-          return FV += 4, kV
+        Ri = () => {
+          if (Ui + 4 > ii.byteLength) throw new RangeError("past the stream");
+          const ei = ui.getUint32(Ui, !0);
+          return Ui += 4, ei
         },
-        XV = () => {
-          let VV = 0;
-          for (let GV = 0; GV < 35; GV += 7) {
-            const FV = kV();
-            if (VV += (127 & FV) * 2 ** GV, 0 === (128 & FV)) return VV
+        Si = () => {
+          let ii = 0;
+          for (let ui = 0; ui < 35; ui += 7) {
+            const Ui = ei();
+            if (ii += (127 & Ui) * 2 ** ui, 0 === (128 & Ui)) return ii
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let VV = 0; VV < lV.length; VV++)
-          if (kV() !== lV.charCodeAt(VV)) return null;
-        const GV = kV(),
-          MV = kV(),
-          LV = kV(),
-          jV = kV(),
-          RV = kV() | kV() << 8;
-        if (2 !== GV) return null;
-        0 !== (RV & dV) && function(VV, GV, FV) {
-          const kV = () => {
-              GV(FV())
+        for (let ii = 0; ii < Wi.length; ii++)
+          if (ei() !== Wi.charCodeAt(ii)) return null;
+        const ui = ei(),
+          Pi = ei(),
+          Di = ei(),
+          Zi = ei(),
+          Xi = ei() | ei() << 8;
+        if (2 !== ui) return null;
+        0 !== (Xi & vi) && function(ii, ui, Ui) {
+          const ei = () => {
+              ui(Ui())
             },
-            iV = () => {
-              let FV = 1,
-                iV = !0;
-              for (; FV > 0;) {
-                FV--, iV || kV(), iV = !1;
-                const lV = VV();
-                for (let FV = 0; FV < lV; FV++) kV(), GV(VV());
-                FV += VV()
+            Ri = () => {
+              let Ui = 1,
+                Ri = !0;
+              for (; Ui > 0;) {
+                Ui--, Ri || ei(), Ri = !1;
+                const Wi = ii();
+                for (let Ui = 0; Ui < Wi; Ui++) ei(), ui(ii());
+                Ui += ii()
               }
             },
-            lV = VV();
-          for (let fV = 0; fV < lV; fV++) VV(), iV();
-          iV()
-        }(XV, (GV => {
-          if (FV + GV > VV.byteLength) throw new RangeError("past the stream");
-          FV += GV
-        }), kV);
-        const eV = MV < 2 ? iV : XV;
-        if (LV === fV) return {
+            Wi = ii();
+          for (let mi = 0; mi < Wi; mi++) ii(), Ri();
+          Ri()
+        }(Si, (ui => {
+          if (Ui + ui > ii.byteLength) throw new RangeError("past the stream");
+          Ui += ui
+        }), ei);
+        const Qi = Pi < 2 ? Ri : Si;
+        if (Di === mi) return {
           faces: 0,
-          vertices: iV(),
-          minor: MV
+          vertices: Ri(),
+          minor: Pi
         };
-        if (LV !== KV) return null;
-        if (jV === yV) {
+        if (Di !== li) return null;
+        if (Zi === Gi) {
           return {
-            faces: eV(),
-            vertices: eV(),
-            minor: MV
+            faces: Qi(),
+            vertices: Qi(),
+            minor: Pi
           }
         }
-        if (jV !== IV) return null;
-        kV(), MV < 2 && XV();
-        const gV = XV();
+        if (Zi !== Ii) return null;
+        ei(), Pi < 2 && Si();
+        const zi = Si();
         return {
-          faces: XV(),
-          vertices: gV,
-          minor: MV
+          faces: Si(),
+          vertices: zi,
+          minor: Pi
         }
       } catch {
         return null
       }
     }
 
-    function MV(VV, GV, FV) {
-      var kV, iV;
-      if (null === (kV = null === (iV = VV.extensionsUsed) || void 0 === iV ? void 0 : iV.includes("KHR_draco_mesh_compression")) || void 0 === kV || !kV) return null;
-      for (const RV of null !== (lV = VV.meshes) && void 0 !== lV ? lV : []) {
-        var lV;
-        for (const kV of RV.primitives) {
-          var fV, KV, yV, IV, dV, MV;
-          const iV = null === (fV = kV.extensions) || void 0 === fV ? void 0 : fV.KHR_draco_mesh_compression;
-          if ("object" !== typeof iV || null === iV) continue;
-          const lV = null === (KV = VV.bufferViews) || void 0 === KV ? void 0 : KV[iV.bufferView];
-          if (null === GV || void 0 === lV) return LV;
-          const RV = null !== (yV = lV.byteOffset) && void 0 !== yV ? yV : 0,
-            eV = XV(GV.subarray(RV, RV + lV.byteLength));
-          if (null === eV && !FV) continue;
-          const gV = null !== (IV = VV.accessors) && void 0 !== IV ? IV : [],
-            YV = null === (dV = gV[kV.attributes.POSITION]) || void 0 === dV ? void 0 : dV.count,
-            wV = void 0 === kV.indices ? 0 : null === (MV = gV[kV.indices]) || void 0 === MV ? void 0 : MV.count;
-          if (null === eV || void 0 === YV || void 0 === wV || 3 * eV.faces !== wV || eV.vertices > YV) return LV;
-          if (FV && eV.minor < 2) return jV
+    function Pi(ii, ui, Ui) {
+      var ei, Ri;
+      if (null === (ei = null === (Ri = ii.extensionsUsed) || void 0 === Ri ? void 0 : Ri.includes("KHR_draco_mesh_compression")) || void 0 === ei || !ei) return null;
+      for (const Xi of null !== (Wi = ii.meshes) && void 0 !== Wi ? Wi : []) {
+        var Wi;
+        for (const ei of Xi.primitives) {
+          var mi, li, Gi, Ii, vi, Pi;
+          const Ri = null === (mi = ei.extensions) || void 0 === mi ? void 0 : mi.KHR_draco_mesh_compression;
+          if ("object" !== typeof Ri || null === Ri) continue;
+          const Wi = null === (li = ii.bufferViews) || void 0 === li ? void 0 : li[Ri.bufferView];
+          if (null === ui || void 0 === Wi) return Di;
+          const Xi = null !== (Gi = Wi.byteOffset) && void 0 !== Gi ? Gi : 0,
+            Qi = Si(ui.subarray(Xi, Xi + Wi.byteLength));
+          if (null === Qi && !Ui) continue;
+          const zi = null !== (Ii = ii.accessors) && void 0 !== Ii ? Ii : [],
+            Yi = null === (vi = zi[ei.attributes.POSITION]) || void 0 === vi ? void 0 : vi.count,
+            di = void 0 === ei.indices ? 0 : null === (Pi = zi[ei.indices]) || void 0 === Pi ? void 0 : Pi.count;
+          if (null === Qi || void 0 === Yi || void 0 === di || 3 * Qi.faces !== di || Qi.vertices > Yi) return Di;
+          if (Ui && Qi.minor < 2) return Zi
         }
       }
       return null
     }
-    const LV = "has a Draco stream whose counts don't match its accessors",
-      jV = "has a Draco stream too old to decode: export it again";
+    const Di = "has a Draco stream whose counts don't match its accessors",
+      Zi = "has a Draco stream too old to decode: export it again";
 
-    function RV(VV) {
-      var GV;
-      return null !== (GV = VV.name) && void 0 !== GV ? GV : VV.fromFolderName || VV.id
+    function Xi(ii) {
+      var ui;
+      return null !== (ui = ii.name) && void 0 !== ui ? ui : ii.fromFolderName || ii.id
     }
 
-    function eV(VV, GV, FV) {
-      return `Texture pack "${VV}": model "${GV}" was not loaded because it ${FV}. The default model is used instead.`
+    function Qi(ii, ui, Ui) {
+      return `Texture pack "${ii}": model "${ui}" was not loaded because it ${Ui}. The default model is used instead.`
     }
 
-    function gV(VV, GV, FV) {
+    function zi(ii, ui, Ui) {
       let {
-        strictDraco: lV = !1
+        strictDraco: Wi = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const fV = {};
-      for (const [KV, yV] of Object.entries(GV)) {
-        let GV;
-        if (yV.startsWith("data:")) try {
-          const VV = new Uint8Array((0, iV.t)(yV));
-          if (GV = (0, kV.b)(VV), null === GV) {
+      const mi = {};
+      for (const [li, Gi] of Object.entries(ui)) {
+        let ui;
+        if (Gi.startsWith("data:")) try {
+          const ii = new Uint8Array((0, Ri.n)(Gi));
+          if (ui = (0, ei.b)(ii), null === ui) {
             const {
-              json: FV,
-              bin: kV
-            } = (0, iV.v)(VV);
-            GV = MV(FV, kV, lV)
+              json: Ui,
+              bin: ei
+            } = (0, Ri.u)(ii);
+            ui = Pi(Ui, ei, Wi)
           }
         } catch {
-          GV = "is not a binary glTF 2.0 file"
-        } else GV = "loads data from outside the file";
-        GV && (fV[KV] = GV, FV && console.warn(eV(VV, KV, GV)))
+          ui = "is not a binary glTF 2.0 file"
+        } else ui = "loads data from outside the file";
+        ui && (mi[li] = ui, Ui && console.warn(Qi(ii, li, ui)))
       }
-      return fV
+      return mi
     }
 
-    function YV(VV, GV) {
-      const FV = Object.keys(GV);
-      if (0 === FV.length) return null;
-      if (1 === FV.length) return eV(VV, FV[0], GV[FV[0]]);
-      const kV = FV.map((VV => `"${VV}" ${GV[VV]}`)).join("; ");
-      return `Texture pack "${VV}": ${FV.length} models were not loaded (${kV}). The default models are used instead.`
+    function Yi(ii, ui) {
+      const Ui = Object.keys(ui);
+      if (0 === Ui.length) return null;
+      if (1 === Ui.length) return Qi(ii, Ui[0], ui[Ui[0]]);
+      const ei = Ui.map((ii => `"${ii}" ${ui[ii]}`)).join("; ");
+      return `Texture pack "${ii}": ${Ui.length} models were not loaded (${ei}). The default models are used instead.`
     }
   },
-  66233: (VV, GV, FV) => {
-    FV.d(GV, {
-      packAssets: () => YV
+  66351: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      packAssets: () => Yi
     });
-    var kV = FV(3054),
-      iV = FV(3036),
-      lV = FV(6193),
-      fV = FV(39537),
-      KV = FV(6244),
-      yV = FV(6276);
+    var ei = Ui(3057),
+      Ri = Ui(3045),
+      Wi = Ui(6506),
+      mi = Ui(39548),
+      li = Ui(6536),
+      Gi = Ui(6561);
 
-    function IV(VV, GV, FV, kV) {
-      const iV = `${(0,KV.b)(VV,GV)}|sheets${FV}`;
-      return kV === yV.b ? iV : `${iV}|layers${kV}`
+    function Ii(ii, ui, Ui, ei) {
+      const Ri = `${(0,li.b)(ii,ui)}|sheets${Ui}`;
+      return ei === Gi.e ? Ri : `${Ri}|layers${ei}`
     }
-    var dV = FV(6284),
-      XV = FV(6180),
-      MV = FV(6167),
-      LV = FV(6251);
-    var jV = FV(55267);
-    const RV = 256;
-    let eV = null,
-      gV = null;
+    var vi = Ui(6566),
+      Si = Ui(6484),
+      Pi = Ui(6473),
+      Di = Ui(6541);
+    var Zi = Ui(55555);
+    const Xi = 256;
+    let Qi = null,
+      zi = null;
 
-    function YV(VV) {
-      var GV;
-      let FV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yV.b;
-      if ((null === (GV = eV) || void 0 === GV ? void 0 : GV.pack) === VV.pack && eV.maxLayerWidth === FV) return eV.assets;
-      const YV = (0, jV.h)(VV.pack, (0, jV.o)(VV));
-      if (null === YV || !(0, iV.h)(YV)) return Promise.resolve(null);
-      const oV = async function(VV, GV, FV) {
-        var jV;
-        const eV = null !== (jV = VV.textureOverrides) && void 0 !== jV ? jV : {},
+    function Yi(ii) {
+      var ui;
+      let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gi.e;
+      if ((null === (ui = Qi) || void 0 === ui ? void 0 : ui.pack) === ii.pack && Qi.maxLayerWidth === Ui) return Qi.assets;
+      const Yi = (0, Zi.d)(ii.pack, (0, Zi.h)(ii));
+      if (null === Yi || !(0, Ri.j)(Yi)) return Promise.resolve(null);
+      const si = async function(ii, ui, Ui) {
+        var Zi;
+        const Qi = null !== (Zi = ii.textureOverrides) && void 0 !== Zi ? Zi : {},
           {
-            id: YV,
-            version: oV
-          } = VV.metaData,
-          OV = GV && YV !== kV.r.CUSTOM,
-          tV = {};
-        OV && (gV = tV);
-        let qV, AV, TV = OV ? await async function(VV, GV, FV, kV) {
-          const iV = IV(VV, GV, FV, yV.b),
-            lV = IV(VV, GV, FV, kV),
-            fV = await (0, KV.d)((VV => VV === iV || VV === lV));
-          return null !== fV && (kV === yV.b || fV.blockAtlasWidth <= kV) ? fV : null
-        }(YV, oV, RV, FV): null;
-        if (null === TV) {
+            id: Yi,
+            version: si
+          } = ii.metaData,
+          Oi = ui && Yi !== ei.m.CUSTOM,
+          ti = {};
+        Oi && (zi = ti);
+        let Ti, qi, gi = Oi ? await async function(ii, ui, Ui, ei) {
+          const Ri = Ii(ii, ui, Ui, Gi.e),
+            Wi = Ii(ii, ui, Ui, ei),
+            mi = await (0, li.h)((ii => ii === Ri || ii === Wi));
+          return null !== mi && (ei === Gi.e || mi.blockAtlasWidth <= ei) ? mi : null
+        }(Yi, si, Xi, Ui): null;
+        if (null === gi) {
           const {
-            blockMetadata: VV,
-            getDefaultTexture: GV,
-            textureNameToIndex: lV
-          } = await (0, iV.k)(), fV = (0, XV.b)(VV, ((VV, FV) => ({
-            url: wV(eV, GV, VV, "block" === FV ? MV.f.BLOCK : MV.f.ITEM)
-          }))), yV = await
-          function(VV, GV, FV, kV, iV, lV) {
-            return (0, LV.c)((fV => fV.WasmTextureWorker.generateRequired(VV, GV, FV, kV, iV, lV)))
-          }(VV, lV, fV, YV === kV.d, FV, RV), dV = yV.assets;
-          TV = {
-            ...dV,
+            blockMetadata: ii,
+            getDefaultTexture: ui,
+            textureNameToIndex: Wi
+          } = await (0, Ri.l)(), mi = (0, Si.d)(ii, ((ii, Ui) => ({
+            url: di(Qi, ui, ii, "block" === Ui ? Pi.h.BLOCK : Pi.h.ITEM)
+          }))), Gi = await
+          function(ii, ui, Ui, ei, Ri, Wi) {
+            return (0, Di.e)((mi => mi.WasmTextureWorker.generateRequired(ii, ui, Ui, ei, Ri, Wi)))
+          }(ii, Wi, mi, Yi === ei.c, Ui, Xi), vi = Gi.assets;
+          gi = {
+            ...vi,
             averageColors: {}
-          }, qV = yV.averageColors(), OV && (AV = qV.then((async VV => {
-            null !== VV && gV === tV && await
-            function(VV, GV, FV, kV, iV) {
-              return (0, KV.g)(IV(VV, GV, kV, iV), FV)
-            }(YV, oV, {
-              ...dV,
-              averageColors: VV
-            }, RV, yV.layerCap)
+          }, Ti = Gi.averageColors(), Oi && (qi = Ti.then((async ii => {
+            null !== ii && zi === ti && await
+            function(ii, ui, Ui, ei, Ri) {
+              return (0, li.j)(Ii(ii, ui, ei, Ri), Ui)
+            }(Yi, si, {
+              ...vi,
+              averageColors: ii
+            }, Xi, Gi.layerCap)
           })))
         }
-        return function(VV, GV) {
-          var FV, kV;
-          let iV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((yV = VV.averageColors, 0 === Object.keys(null !== yV && void 0 !== yV ? yV : {}).length ? null : VV.averageColors)),
-            KV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var yV;
-          const IV = null !== (FV = GV.textureOverrides) && void 0 !== FV ? FV : {},
-            XV = null !== (kV = GV.modelOverrides) && void 0 !== kV ? kV : {},
-            MV = 0 === Object.keys(XV).length ? {} : (0, fV.refusedPackModels)((0, fV.packDisplayName)(GV.metaData), XV, !0, {
+        return function(ii, ui) {
+          var Ui, ei;
+          let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Gi = ii.averageColors, 0 === Object.keys(null !== Gi && void 0 !== Gi ? Gi : {}).length ? null : ii.averageColors)),
+            li = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Gi;
+          const Ii = null !== (Ui = ui.textureOverrides) && void 0 !== Ui ? Ui : {},
+            Si = null !== (ei = ui.modelOverrides) && void 0 !== ei ? ei : {},
+            Pi = 0 === Object.keys(Si).length ? {} : (0, mi.refusedPackModels)((0, mi.packDisplayName)(ui.metaData), Si, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: LV,
-              rotatedBlockTextures: jV
-            } = VV,
-            RV = (0, lV.e)((VV => void 0 === MV[VV] && XV[VV] || null)),
-            eV = VV => {
-              var GV, FV;
-              return null !== (GV = null !== (FV = LV[VV]) && void 0 !== FV ? FV : jV[VV]) && void 0 !== GV ? GV : null
+              animatedBlockTextures: Di,
+              rotatedBlockTextures: Zi
+            } = ii,
+            Xi = (0, Wi.e)((ii => void 0 === Pi[ii] && Si[ii] || null)),
+            Qi = ii => {
+              var ui, Ui;
+              return null !== (ui = null !== (Ui = Di[ii]) && void 0 !== Ui ? Ui : Zi[ii]) && void 0 !== ui ? ui : null
             };
           return {
             terrain: {
-              atlasSheets: VV.blockAtlasArr,
-              texture: eV
+              atlasSheets: ii.blockAtlasArr,
+              texture: Qi
             },
-            sheetPixels: [...VV.blockAtlasPixels],
-            heldUntil: KV,
-            sheetLayout: VV.imagesPerAtlas,
-            sheetWidth: VV.blockAtlasWidth,
-            armourAtlasUrl: VV.armourAtlas,
-            texture: VV => {
-              var GV, FV;
-              return null !== (GV = null !== (FV = eV(VV)) && void 0 !== FV ? FV : (0, dV.g)(IV, VV)) && void 0 !== GV ? GV : null
+            sheetPixels: [...ii.blockAtlasPixels],
+            heldUntil: li,
+            sheetLayout: ii.imagesPerAtlas,
+            sheetWidth: ii.blockAtlasWidth,
+            armourAtlasUrl: ii.armourAtlas,
+            texture: ii => {
+              var ui, Ui;
+              return null !== (ui = null !== (Ui = Qi(ii)) && void 0 !== Ui ? Ui : (0, vi.c)(Ii, ii)) && void 0 !== ui ? ui : null
             },
-            model: RV,
-            averageColours: iV
+            model: Xi,
+            averageColours: Ri
           }
-        }(TV, VV, qV, AV)
-      }(YV, null === VV.gameSource, FV), OV = {
-        pack: VV.pack,
-        maxLayerWidth: FV,
-        assets: oV
+        }(gi, ii, Ti, qi)
+      }(Yi, null === ii.gameSource, Ui), Oi = {
+        pack: ii.pack,
+        maxLayerWidth: Ui,
+        assets: si
       };
-      return eV = OV, oV.catch((() => {
-        eV === OV && (eV = null)
-      })), oV
+      return Qi = Oi, si.catch((() => {
+        Qi === Oi && (Qi = null)
+      })), si
     }
 
-    function wV(VV, GV, kV, iV) {
-      const lV = (0, dV.c)(VV, kV);
-      if (lV) return lV;
+    function di(ii, ui, ei, Ri) {
+      const Wi = (0, vi.b)(ii, ei);
+      if (Wi) return Wi;
       try {
-        return GV(kV, iV).url
+        return ui(ei, Ri).url
       } catch {
-        return FV(6339)
+        return Ui(6618)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

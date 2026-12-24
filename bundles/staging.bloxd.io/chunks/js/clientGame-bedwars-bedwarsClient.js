@@ -1,44 +1,44 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  65240: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      default: () => lV
+  65320: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => Wi
     });
-    var kV = FV(65248),
-      iV = FV(65257);
-    const lV = function(VV, GV, FV) {
-      let lV;
-      const fV = new iV.c({
+    var ei = Ui(65327),
+      Ri = Ui(65333);
+    const Wi = function(ii, ui, Ui) {
+      let Wi;
+      const mi = new Ri.e({
         wallet: !0,
         mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==FV&&void 0!==FV?FV:"4v4v4v4"}`,
+        boardTitleKey: `mode_${null!==Ui&&void 0!==Ui?Ui:"4v4v4v4"}`,
         noTierLossKey: "nothingLost",
         matchEvents: !1
       });
       return {
         plugins: {
-          placeAgainstBeds: (0, kV.d)()
+          placeAgainstBeds: (0, ei.c)()
         },
-        onCreate: VV => {
-          lV = VV, fV.open(lV)
+        onCreate: ii => {
+          Wi = ii, mi.open(Wi)
         },
         onClose: () => {
-          fV.close()
+          mi.close()
         },
-        onReceivedMessageFromServer: (VV, GV) => {
-          fV.WX(VV, GV)
+        onReceivedMessageFromServer: (ii, ui) => {
+          mi.oS(ii, ui)
         },
-        onPlayerAltAction: (VV, GV, FV, kV, iV, fV) => {
-          ((VV, GV) => {
-            if (!GV || "Mesh" !== lV.getEntityType(GV)) return;
-            const FV = lV.getEntityName(GV);
-            "Upgrades" === FV ? lV.openShop(VV, !1, "Upgrades") : "Items" === FV && lV.openShop(VV, !1, "Recommended")
-          })(VV, fV)
+        onPlayerAltAction: (ii, ui, Ui, ei, Ri, mi) => {
+          ((ii, ui) => {
+            if (!ui || "Mesh" !== Wi.getEntityType(ui)) return;
+            const Ui = Wi.getEntityName(ui);
+            "Upgrades" === Ui ? Wi.openShop(ii, !1, "Upgrades") : "Items" === Ui && Wi.openShop(ii, !1, "Recommended")
+          })(ii, mi)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

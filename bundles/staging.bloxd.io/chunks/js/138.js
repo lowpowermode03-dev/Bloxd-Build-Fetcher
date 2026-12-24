@@ -1,1211 +1,897 @@
+/*! For license information please see 4rici8.138.6f366808.chunk.js.LICENSE.txt */
 export const id = 138;
-export const ids = [138, 202];
+export const ids = [138];
 export const modules = {
-  44575: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      ShaderPackCategory: () => dG
-    });
-    var kV = FV(76),
-      iV = FV(1979),
-      lV = FV(1565),
-      fV = FV(116),
-      KV = FV(10375),
-      yV = FV(1035),
-      IV = FV(5846),
-      dV = FV(10411),
-      XV = FV(10405),
-      MV = FV(10419),
-      LV = FV(10409),
-      jV = FV(5822),
-      RV = FV(5860),
-      eV = FV(7957),
-      gV = FV(10423),
-      YV = FV(10440),
-      wV = FV(5086),
-      oV = FV(8115),
-      OV = FV(5841),
-      tV = FV(5868);
-    const qV = ["none", ...LV.SHADER_PACK_PRESETS, "custom"];
-
-    function AV(VV, GV) {
-      return null === VV && GV ? "low" : function(VV) {
-        return null === VV ? "none" : (0, LV.isShaderPackPreset)(VV.preset) ? VV.preset : "custom"
-      }(VV)
-    }
-
-    function TV(VV, GV, FV) {
-      return "low" === VV && tV.h && (FV || null !== GV && (0, tV.p)(GV))
-    }
-
-    function cV(VV, GV) {
-      return VV ? "checking" : !1 === GV ? "noWebGpu" : "unchecked"
-    }
-
-    function pV(VV, GV) {
-      const FV = (0, dV.storedPackOutcome)(VV, GV);
-      return "none" !== FV.kind || "noCompiler" === FV.reason || "presetOff" === FV.reason && null !== VV && null !== GV && (0, dV.shaderPackNeedsCheck)(VV, GV)
-    }
-    var aV = FV(1444);
-    const BV = {
-      none: {
-        title: "shaderPack:choiceNone",
-        subtitle: "shaderPack:noneSubtitle"
-      },
-      low: {
-        title: "shaderPack:choiceLow",
-        subtitle: "shaderPack:lowSubtitle"
-      },
-      high: {
-        title: "shaderPack:choiceHigh",
-        subtitle: "shaderPack:highSubtitle"
-      },
-      ultra: {
-        title: "shaderPack:choiceUltra",
-        subtitle: "shaderPack:ultraSubtitle"
-      },
-      custom: {
-        title: "shaderPack:choiceCustom",
-        subtitle: "shaderPack:customSubtitle"
-      }
-    };
-
-    function mV(VV) {
-      let {
-        value: GV,
-        onChange: FV,
-        busy: kV,
-        presetsDisabled: iV,
-        lowOffered: lV = !1,
-        onlyNone: fV,
-        ownPackName: KV,
-        t: yV
-      } = VV;
-      const IV = qV.map((VV => {
-        const GV = BV[VV];
-        return {
-          value: VV,
-          label: (0, aV.jsxs)(aV.Fragment, {
-            children: [(0, aV.jsx)("span", {
-              className: "ShaderPackChoiceTitle",
-              children: yV(GV.title)
-            }), (0, aV.jsx)("span", {
-              className: "ShaderPackChoiceSubtitle",
-              children: "custom" === VV && null !== KV ? (0, oV.f)(yV, "shaderPack:customSubtitlePack", {
-                name: KV
-              }) : yV(GV.subtitle)
-            })]
-          }),
-          disabled: kV || fV && "none" !== VV || (0, LV.isShaderPackPreset)(VV) && iV && !("low" === VV && lV)
-        }
-      }));
-      return (0, aV.jsx)(wV.c, {
-        className: "ShaderPackChoices",
-        options: IV,
-        value: GV,
-        onChange: FV,
-        ariaLabel: yV("settingsMenu:shaderPack")
-      })
-    }
-    var DV = FV(10369),
-      CV = FV(2054),
-      UV = FV(2043),
-      JV = FV(21),
-      EV = FV(2645),
-      uV = FV(2208),
-      rV = FV(1422),
-      ZV = FV(1428),
-      WV = FV(130),
-      vV = FV(10231);
-
-    function SV() {
-      const {
-        gameState: VV
-      } = (0, JV.l)(["gameState"]);
-      return "landingPage" === VV || "studio" === VV ? "inPlace" : fV.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
-    }
-
-    function PV() {
-      const {
-        pathname: VV,
-        search: GV
-      } = (0, CV.o)();
-      return function() {
-        let {
-          returnPath: FV = `${VV}${GV}`,
-          leavesGame: kV = !1
-        } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        (0, eV.D)(FV, !kV && (0, ZV.n)(rV.f.stack())), (0, uV.g)()
-      }
-    }
-
-    function HV(VV) {
-      const GV = PV(),
-        FV = (0, UV.useNavigatePreserveSearch)(),
-        iV = (0, kV.useRef)(!1);
-      return kV => {
-        if ("newTab" !== VV) return "inPlace" === VV ? (GV(), void FV(kV)) : void(iV.current || (iV.current = !0, async function() {
-          const VV = "shaderPackListing:leaveGameToBrowse";
-          return EV.gameBridge.latest("connectedGame").replay ? (0, vV.e)(VV) : (0, vV.i)(VV)
-        }().then((VV => {
-          VV && (GV({
-            returnPath: "/",
-            leavesGame: !0
-          }), FV(kV))
-        })).finally((() => {
-          iV.current = !1
-        }))));
-        window.open(WV.currentUrl.mergeSearchParamsInto(kV), "_blank", "noopener")
-      }
-    }
-
-    function nV(VV) {
-      let {
-        to: GV,
-        className: FV,
-        children: kV
-      } = VV;
-      const iV = SV(),
-        lV = PV(),
-        fV = HV(iV);
-      return "leaveGame" === iV ? (0, aV.jsx)("a", {
-        className: FV,
-        role: "link",
-        tabIndex: 0,
-        "data-pad-focusable": !0,
-        onClick: () => {
-          fV(GV)
-        },
-        onKeyDown: VV => {
-          "Enter" === VV.key && VV.target === VV.currentTarget && (VV.preventDefault(), fV(GV))
-        },
-        children: kV
-      }) : (0, aV.jsx)(UV.LinkPreserveSearch, {
-        to: GV,
-        className: FV,
-        target: "newTab" === iV ? "_blank" : void 0,
-        onClick: () => {
-          "inPlace" === iV && lV()
-        },
-        children: kV
-      })
-    }
-    var xV = FV(1414),
-      sV = FV.n(xV),
-      NV = FV(8120),
-      zV = FV(1897),
-      bV = FV(10360);
-    const hV = {
-        ready: "shaderPack:statusReady",
-        readyAfterReload: "shaderPack:statusReadyAfterReload",
-        noWebGpu: "shaderPack:statusNoWebGpu",
-        offNoWebGpu: "shaderPack:statusOffNoWebGpu",
-        failed: "shaderPack:statusFailed",
-        failedRecheck: "shaderPack:statusFailedRecheck",
-        wrongApiVersion: "shaderPack:statusWrongApiVersion",
-        checking: "shaderPack:statusChecking",
-        unchecked: "shaderPack:statusUnchecked",
-        noCompiler: "shaderPack:statusNoCompiler"
-      },
-      QV = {
-        failed: "shaderPack:statusFailedPreset",
-        failedRecheck: "shaderPack:statusFailedRecheckPreset",
-        unchecked: "shaderPack:statusUncheckedPreset",
-        noWebGpu: "shaderPack:statusOffNoWebGpu"
+  8198: (ii, ui, Ui) => {
+    var ei;
+    ! function() {
+      var Ri = function() {
+        this.init()
       };
-
-    function VG(VV, GV, FV) {
-      const kV = void 0 !== GV.preset ? QV[VV] : void 0;
-      return void 0 !== kV ? kV : "failed" === VV && FV ? "shaderPack:notThisBrowser" : "failedRecheck" === VV && GV.listing ? "shaderPack:statusFailedRecheckListed" : hV[VV]
-    }
-
-    function GG(VV) {
-      var GV, FV;
-      let {
-        stored: kV,
-        checking: iV,
-        webGpuUsable: lV,
-        changePending: fV,
-        compiler: KV,
-        t: yV
-      } = VV;
-      const IV = function(VV, GV, FV, kV, iV) {
-          const lV = (0, dV.storedPackOutcome)(VV, iV);
-          return "none" === lV.kind ? "noCompiler" === lV.reason ? GV ? "checking" : "noCompiler" : "presetOff" === lV.reason ? (0, dV.shaderPackNeedsCheck)(VV, iV) ? cV(GV, FV) : "failedRecheck" : "otherApiVersion" === lV.reason ? "wrongApiVersion" : "failed" : (0, OV.t)() ? "harnessBuild" : "blocked" === lV.kind ? (0, dV.shaderPackNeedsCheck)(VV, iV) ? cV(GV, FV) : "failedRecheck" : !1 !== FV || tV.h && (0, tV.p)(VV) ? kV ? "readyAfterReload" : "ready" : "offNoWebGpu"
-        }(kV, iV, lV, fV, KV),
-        MV = "failed" === IV || "failedRecheck" === IV,
-        LV = MV || "wrongApiVersion" === IV || "noCompiler" === IV,
-        jV = "ready" === IV || "readyAfterReload" === IV,
-        RV = jV ? kV.validation.offInStrict : [],
-        eV = MV ? (0, XV.b)(kV.validation) : null,
-        gV = null !== (GV = null === eV || void 0 === eV ? void 0 : eV.warnings) && void 0 !== GV ? GV : jV && null !== (FV = kV.validation.warnings) && void 0 !== FV ? FV : [];
-      return (0, aV.jsxs)(aV.Fragment, {
-        children: [(0, aV.jsxs)("div", {
-          className: sV()("ShaderPackStatus", {
-            Ready: "ready" === IV,
-            Failed: LV
-          }),
-          children: ["ready" === IV && (0, aV.jsx)(zV.e, {
-            name: "circle-check"
-          }), LV && (0, aV.jsx)(zV.e, {
-            name: "triangle-exclamation"
-          }), "harnessBuild" === IV ? (0, OV.e)() : yV(VG(IV, kV, !0 === (null === eV || void 0 === eV ? void 0 : eV.forWarnings)), {
-            packVersion: String(kV.manifest.apiVersion),
-            version: String(NV.b)
-          })]
-        }), eV && (0, aV.jsx)(bV.d, {
-          diagnostics: eV.errors,
-          more: kV.validation.moreErrors,
-          t: yV
-        }), (0, aV.jsx)(bV.f, {
-          className: "ShaderPackStatus OffInStrict",
-          label: "shaderPack:offInStrict",
-          diagnostics: RV,
-          t: yV
-        }), (0, aV.jsx)(bV.f, {
-          className: "ShaderPackStatus NotEveryBrowser",
-          label: "shaderPack:notEveryBrowser",
-          diagnostics: gV,
-          t: yV
-        })]
-      })
-    }
-
-    function FG(VV) {
-      let {
-        webGpuUsable: GV,
-        changePending: FV,
-        t: kV
-      } = VV;
-      const iV = function(VV) {
-        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return !1 !== VV || tV.h ? GV ? "readyAfterReload" : "ready" : "offNoWebGpu"
-      }(GV, FV);
-      return (0, aV.jsxs)("div", {
-        className: sV()("ShaderPackStatus", {
-          Ready: "ready" === iV
-        }),
-        children: ["ready" === iV && (0, aV.jsx)(zV.e, {
-          name: "circle-check"
-        }), kV(hV[iV])]
-      })
-    }
-    var kG = FV(1996),
-      iG = FV(1110);
-
-    function lG(VV) {
-      let {
-        pack: GV,
-        keptAside: FV,
-        removeDisabled: kV,
-        IU: lV,
-        paused: fV,
-        t: KV,
-        ...yV
-      } = VV;
-      const {
-        name: IV,
-        author: dV,
-        description: XV
-      } = GV.manifest;
-      return (0, aV.jsxs)("div", {
-        className: sV()("SettingBox ShaderPackSummary", {
-          KeptAside: FV
-        }),
-        children: [(0, aV.jsxs)("div", {
-          className: "ShaderPackSummaryHeader",
-          children: [(0, aV.jsxs)("div", {
-            children: [(0, aV.jsx)("div", {
-              className: "ShaderPackName",
-              children: IV
-            }), dV && (0, aV.jsx)("div", {
-              className: "ShaderPackAuthor",
-              children: (0, oV.f)(KV, "shaderPack:byAuthor", {
-                author: dV
-              })
-            }), XV && (0, aV.jsx)("div", {
-              className: "ShaderPackDescription",
-              children: XV
-            }), GV.listing && (0, aV.jsx)("div", {
-              className: "ShaderPackAuthor",
-              children: (0, aV.jsx)(nV, {
-                to: (0, eV.T)(GV.listing.packId),
-                className: "ShaderPackListingLink",
-                children: KV("shaderPackListing:openPackPage")
-              })
-            })]
-          }), (0, aV.jsx)(iV.P, {
-            disabled: kV,
-            onClick: lV,
-            children: KV("shaderPack:removePack")
-          })]
-        }), !FV && !fV && (0, aV.jsx)(GG, {
-          stored: GV,
-          t: KV,
-          ...yV
-        })]
-      })
-    }
-    var fG = FV(39189);
-    const KG = {
-      none: "settings.shader_pack_preset.none",
-      low: "settings.shader_pack_preset.low",
-      high: "settings.shader_pack_preset.high",
-      ultra: "settings.shader_pack_preset.ultra",
-      custom: "settings.shader_pack_preset.custom"
-    };
-
-    function yG(VV) {
-      const [GV, FV] = (0, kV.useState)(VV);
-      return (0, kV.useEffect)((() => {
-        function GV() {
-          FV(VV())
-        }
-        return GV(), (0, RV.subscribeShaderPackPresetV2)(GV)
-      }), [VV]), GV
-    }
-
-    function IG(VV) {
-      return null !== VV && void 0 === VV.preset ? VV : null
-    }
-
-    function dG(VV) {
-      var GV;
-      let {
-        setApplySettingsCallback: FV
-      } = VV;
-      const {
-        t: wV
-      } = (0, lV.D)(), oV = HV(SV()), [OV, tV] = (0, kV.useState)(null), qV = yG(RV.shaderPackPresetV2ShowsLow) && null === OV, cV = yG(RV.shaderPackPresetV2OffersLow), BV = (0, kV.useRef)(!1);
-      (0, kV.useEffect)((() => {
-        qV && (BV.current = !0)
-      }), [qV]);
-      const [CV, UV] = (0, kV.useState)(null), [JV, EV] = (0, kV.useState)(null), [uV, rV] = (0, kV.useState)(null), [ZV] = (0, kV.useState)(yV.l), [WV, vV] = (0, kV.useState)(!1), [PV, xV] = (0, kV.useState)(!0), [sV, NV] = (0, kV.useState)(!1), zV = (0, iG.b)(), [bV, hV] = (0, kV.useState)(null), {
-        loading: QV,
-        error: VG,
-        setError: dG,
-        onFiles: XG
-      } = (0, DV.e)((async VV => {
-        const GV = await (0, KV.loadPageShaderPackCompiler)();
-        if (!GV) return void dG(wV("shaderPack:compilerUnavailable"));
-        EV(GV);
-        const FV = (0, dV.toStoredShaderPack)(VV, await (0, XV.h)(GV, VV.files));
-        await (0, dV.saveShaderPack)(FV, GV) ? (UV(null), tV(FV), MG(OV, FV, GV)) : dG(wV("shaderPack:saveFailed"))
-      }));
-
-      function MG(VV, GV, kV) {
-        (0, RV.noteShaderPackPresetV2Changed)(),
-        function(VV, GV, FV, kV) {
-          return FV || arguments.length > 4 && void 0 !== arguments[4] && arguments[4] || pV(VV, kV) || pV(GV, kV)
-        }(VV, GV, (0, IV.d)(), kV, BV.current) && ((0, IV.f)(), FV(YV.h))
-      }
-      async function LG(VV, GV) {
-        xV(!0), hV(VV), dG(null);
-        try {
-          await GV()
-        } catch (FV) {
-          console.error("Failed to change the shader pack", FV), dG(wV("shaderPack:unexpectedError"))
-        } finally {
-          xV(!1), hV(null)
-        }
-      }(0, kV.useEffect)((() => {
-        let VV = !1;
-        return async function() {
-          const GV = (0, fV.hasUsableWebGpuAdapter)(),
-            [FV, kV] = await Promise.all([(0, MV.i)(), (0, dV.loadOwnShaderPack)()]);
-          if (VV) return;
-          tV(FV), UV(kV), NV(!0), xV(!1);
-          const iV = null !== FV ? (0, KV.loadPageShaderPackCompiler)() : null,
-            lV = await GV;
-          if (VV) return;
-          rV(lV), lV || (0, fG.e)().then((GV => {
-            VV || vV(GV)
-          }));
-          const yV = await iV;
-          if (VV) return;
-          if (EV(yV), null === FV || null === yV) return;
-          const IV = await (0, LV.withCurrentPreset)(FV, yV),
-            jV = lV && !(0, iG.b)() && (0, dV.shaderPackNeedsCheck)(IV, yV) ? await (0, XV.e)(IV, yV) : IV;
-          VV || jV === FV || tV((VV => VV === FV ? jV : VV))
-        }().catch((GV => {
-          console.error("Failed to load the stored shader pack", GV), VV || dG(wV("shaderPack:unexpectedError"))
-        })).finally((() => {
-          VV || (xV(!1), NV(!1))
-        })), () => {
-          VV = !0
-        }
-      }), []);
-      const jG = null !== bV && void 0 !== bV ? bV : PV ? null : AV(OV, qV),
-        RG = IG(OV),
-        eG = null !== RG && void 0 !== RG ? RG : CV,
-        gG = {
-          checking: sV,
-          webGpuUsable: uV,
-          changePending: (0, IV.d)(),
-          compiler: JV,
-          t: wV
-        };
-      return (0, aV.jsxs)("div", {
-        className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, aV.jsx)("div", {
-          className: "ShaderPackIntro",
-          children: wV("shaderPack:intro")
-        }), (0, aV.jsx)(mV, {
-          value: jG,
-          onChange: function(VV) {
-            const GV = AV(OV, qV);
-            VV !== GV && ("custom" === VV && null === CV || (0, kG.reportAnalyticsClick)({
-              id: KG[VV],
-              value: GV
-            }), "custom" !== VV ? function(VV) {
-              if ("low" === VV && cV) return LG("low", (async () => {
-                if (!await (0, dV.switchShaderPack)(null, JV)) return void dG(wV("shaderPack:saveFailed"));
-                (0, RV.noteShaderPackPresetV2BackToArm)();
-                const VV = IG(OV);
-                null !== VV && UV(VV), tV(null), (0, IV.f)(), FV(YV.h)
-              }));
-              LG(VV, (async () => {
-                let GV = JV,
-                  FV = null;
-                if ("none" !== VV) {
-                  if (GV = await (0, KV.loadPageShaderPackCompiler)(), !GV) return void dG(wV("shaderPack:compilerUnavailable"));
-                  EV(GV);
-                  const kV = await (0, LV.loadShaderPackPreset)(VV);
-                  FV = (0, LV.toStoredPreset)(kV, await (0, XV.h)(GV, kV.files, VV), VV)
+      Ri.prototype = {
+        init: function() {
+          var ii = this || Wi;
+          return ii._counter = 1e3, ii._html5AudioPool = [], ii.html5PoolSize = 10, ii._codecs = {}, ii._howls = [], ii._muted = !1, ii._volume = 1, ii._canPlayEvent = "canplaythrough", ii._navigator = "undefined" !== typeof window && window.navigator ? window.navigator : null, ii.masterGain = null, ii.noAudio = !1, ii.usingWebAudio = !0, ii.autoSuspend = !0, ii.ctx = null, ii.autoUnlock = !0, ii._setup(), ii
+        },
+        volume: function(ii) {
+          var ui = this || Wi;
+          if (ii = parseFloat(ii), ui.ctx || Di(), "undefined" !== typeof ii && ii >= 0 && ii <= 1) {
+            if (ui._volume = ii, ui._muted) return ui;
+            ui.usingWebAudio && ui.masterGain.gain.setValueAtTime(ii, Wi.ctx.currentTime);
+            for (var Ui = 0; Ui < ui._howls.length; Ui++)
+              if (!ui._howls[Ui]._webAudio)
+                for (var ei = ui._howls[Ui]._getSoundIds(), Ri = 0; Ri < ei.length; Ri++) {
+                  var mi = ui._howls[Ui]._soundById(ei[Ri]);
+                  mi && mi._node && (mi._node.volume = mi._volume * ii)
                 }
-                if (!await (0, dV.switchShaderPack)(FV, GV)) return void dG(wV("shaderPack:saveFailed"));
-                "low" === VV && (0, jV.noteLowPresetChosen)();
-                const kV = IG(OV);
-                null !== kV && UV(kV), tV(FV), MG(zV ? null : OV, FV, GV)
-              }))
-            }(VV) : null !== CV ? LG("custom", (async () => {
-              const VV = null !== JV && void 0 !== JV ? JV : await (0, KV.loadPageShaderPackCompiler)();
-              EV(VV);
-              const GV = await (0, dV.restoreOwnShaderPack)(VV);
-              if (null !== GV) {
-                if (UV(null), tV(GV), MG(OV, GV, VV), uV && null !== VV && (0, dV.shaderPackNeedsCheck)(GV, VV)) {
-                  NV(!0);
-                  try {
-                    const FV = await (0, XV.e)(GV, VV);
-                    tV((VV => VV === GV ? FV : VV))
-                  } finally {
-                    NV(!1)
+            return ui
+          }
+          return ui._volume
+        },
+        mute: function(ii) {
+          var ui = this || Wi;
+          ui.ctx || Di(), ui._muted = ii, ui.usingWebAudio && ui.masterGain.gain.setValueAtTime(ii ? 0 : ui._volume, Wi.ctx.currentTime);
+          for (var Ui = 0; Ui < ui._howls.length; Ui++)
+            if (!ui._howls[Ui]._webAudio)
+              for (var ei = ui._howls[Ui]._getSoundIds(), Ri = 0; Ri < ei.length; Ri++) {
+                var mi = ui._howls[Ui]._soundById(ei[Ri]);
+                mi && mi._node && (mi._node.muted = !!ii || mi._muted)
+              }
+          return ui
+        },
+        stop: function() {
+          for (var ii = this || Wi, ui = 0; ui < ii._howls.length; ui++) ii._howls[ui].stop();
+          return ii
+        },
+        unload: function() {
+          for (var ii = this || Wi, ui = ii._howls.length - 1; ui >= 0; ui--) ii._howls[ui].unload();
+          return ii.usingWebAudio && ii.ctx && "undefined" !== typeof ii.ctx.close && (ii.ctx.close(), ii.ctx = null, Di()), ii
+        },
+        codecs: function(ii) {
+          return (this || Wi)._codecs[ii.replace(/^x-/, "")]
+        },
+        _setup: function() {
+          var ii = this || Wi;
+          if (ii.state = ii.ctx && ii.ctx.state || "suspended", ii._autoSuspend(), !ii.usingWebAudio)
+            if ("undefined" !== typeof Audio) try {
+              "undefined" === typeof(new Audio).oncanplaythrough && (ii._canPlayEvent = "canplay")
+            } catch (ui) {
+              ii.noAudio = !0
+            } else ii.noAudio = !0;
+          try {
+            (new Audio).muted && (ii.noAudio = !0)
+          } catch (ui) {}
+          return ii.noAudio || ii._setupCodecs(), ii
+        },
+        _setupCodecs: function() {
+          var ii = this || Wi,
+            ui = null;
+          try {
+            ui = "undefined" !== typeof Audio ? new Audio : null
+          } catch (vi) {
+            return ii
+          }
+          if (!ui || "function" !== typeof ui.canPlayType) return ii;
+          var Ui = ui.canPlayType("audio/mpeg;").replace(/^no$/, ""),
+            ei = ii._navigator ? ii._navigator.userAgent : "",
+            Ri = ei.match(/OPR\/([0-6].)/g),
+            mi = Ri && parseInt(Ri[0].split("/")[1], 10) < 33,
+            li = -1 !== ei.indexOf("Safari") && -1 === ei.indexOf("Chrome"),
+            Gi = ei.match(/Version\/(.*?) /),
+            Ii = li && Gi && parseInt(Gi[1], 10) < 15;
+          return ii._codecs = {
+            mp3: !(mi || !Ui && !ui.canPlayType("audio/mp3;").replace(/^no$/, "")),
+            mpeg: !!Ui,
+            opus: !!ui.canPlayType('audio/ogg; codecs="opus"').replace(/^no$/, ""),
+            ogg: !!ui.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
+            oga: !!ui.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
+            wav: !!(ui.canPlayType('audio/wav; codecs="1"') || ui.canPlayType("audio/wav")).replace(/^no$/, ""),
+            aac: !!ui.canPlayType("audio/aac;").replace(/^no$/, ""),
+            caf: !!ui.canPlayType("audio/x-caf;").replace(/^no$/, ""),
+            m4a: !!(ui.canPlayType("audio/x-m4a;") || ui.canPlayType("audio/m4a;") || ui.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            m4b: !!(ui.canPlayType("audio/x-m4b;") || ui.canPlayType("audio/m4b;") || ui.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            mp4: !!(ui.canPlayType("audio/x-mp4;") || ui.canPlayType("audio/mp4;") || ui.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            weba: !(Ii || !ui.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
+            webm: !(Ii || !ui.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
+            dolby: !!ui.canPlayType('audio/mp4; codecs="ec-3"').replace(/^no$/, ""),
+            flac: !!(ui.canPlayType("audio/x-flac;") || ui.canPlayType("audio/flac;")).replace(/^no$/, "")
+          }, ii
+        },
+        _unlockAudio: function() {
+          var ii = this || Wi;
+          if (!ii._audioUnlocked && ii.ctx) {
+            ii._audioUnlocked = !1, ii.autoUnlock = !1, ii._mobileUnloaded || 44100 === ii.ctx.sampleRate || (ii._mobileUnloaded = !0, ii.unload()), ii._scratchBuffer = ii.ctx.createBuffer(1, 1, 22050);
+            var ui = function(Ui) {
+              for (; ii._html5AudioPool.length < ii.html5PoolSize;) try {
+                var ei = new Audio;
+                ei._unlocked = !0, ii._releaseHtml5Audio(ei)
+              } catch (Ui) {
+                ii.noAudio = !0;
+                break
+              }
+              for (var Ri = 0; Ri < ii._howls.length; Ri++)
+                if (!ii._howls[Ri]._webAudio)
+                  for (var Wi = ii._howls[Ri]._getSoundIds(), mi = 0; mi < Wi.length; mi++) {
+                    var li = ii._howls[Ri]._soundById(Wi[mi]);
+                    li && li._node && !li._node._unlocked && (li._node._unlocked = !0, li._node.load())
                   }
-                }
-              } else dG(wV("shaderPack:saveFailed"))
-            })) : oV(eV.N))
-          },
-          busy: PV || QV,
-          presetsDisabled: sV || !0 !== uV,
-          lowOffered: cV,
-          onlyNone: zV,
-          ownPackName: null !== (GV = null === eG || void 0 === eG ? void 0 : eG.manifest.name) && void 0 !== GV ? GV : null,
-          t: wV
-        }), zV ? (0, aV.jsx)("div", {
-          className: "SettingsBoxWarning",
-          children: wV(null !== OV ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === uV && !TV(jG, OV, cV) && (0, aV.jsx)("div", {
-          className: "SettingsBoxWarning",
-          children: wV(ZV ? "shaderPack:needsWebGpuDisabledUntilRestart" : WV ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== VG && (0, aV.jsxs)("div", {
-          className: "ShaderPackCategoryError",
-          children: [wV("general:error"), ": ", VG]
-        }), (0, LV.isShaderPackPreset)(jG) && !zV && (0, aV.jsx)("div", {
-          className: "SettingBox ShaderPackSummary",
-          children: (null === OV || void 0 === OV ? void 0 : OV.preset) === jG && null === bV ? (0, aV.jsx)(GG, {
-            stored: OV,
-            ...gG
-          }) : qV && null === bV ? (0, aV.jsx)(FG, {
-            webGpuUsable: uV,
-            changePending: (0, IV.d)(),
-            t: wV
-          }) : (0, aV.jsx)("div", {
-            className: "ShaderPackStatus",
-            children: wV("shaderPack:statusChecking")
-          })
-        }), (0, aV.jsx)(nV, {
-          to: eV.N,
-          className: "ShaderPackBrowseLink",
-          children: (0, aV.jsx)(iV.h, {
-            className: "ShaderPackBrowseButton",
-            children: wV("shaderPackListing:browse")
-          })
-        }), eG && (0, aV.jsx)(lG, {
-          pack: eG,
-          keptAside: null === RG,
-          removeDisabled: PV || QV,
-          IU: function() {
-            return LG(null, (async () => {
-              if (null === IG(OV)) return await (0, dV.forgetOwnShaderPack)(), void UV(null);
-              await (0, dV.removeShaderPack)(), tV(null), MG(zV ? null : OV, null, JV)
-            }))
-          },
-          paused: zV,
-          ...gG
-        }), (0, aV.jsx)(DV.b, {
-          busy: PV || QV || sV,
-          disabled: PV || QV || sV || !0 !== uV || zV,
-          onFiles: XG,
-          footer: fV.featureFlags.isOwnTopLevelSite && (0, aV.jsx)(gV.d, {
-            className: "ShaderPackCategoryHelp"
-          })
-        })]
-      })
-    }
-  },
-  10360: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => KV,
-      f: () => yV
-    });
-    var kV = FV(1897),
-      iV = FV(8115),
-      lV = FV(1444);
-    const fV = {
-      strict: "shaderPack:variantStrict",
-      nonStrict: "shaderPack:variantNonStrict",
-      terrain: "shaderPack:variantTerrain",
-      liquid: "shaderPack:variantLiquid",
-      model: "shaderPack:variantModel",
-      sky: "shaderPack:variantSky"
-    };
-
-    function KV(VV) {
-      let {
-        diagnostics: GV,
-        more: FV = 0,
-        t: kV
-      } = VV;
-      return (0, lV.jsxs)("ul", {
-        className: "ShaderPackDiagnostics",
-        children: [GV.map(((VV, GV) => {
-          const FV = (0, iV.d)(VV),
-            KV = function(VV, GV) {
-              const FV = (0, iV.c)(null !== VV && void 0 !== VV ? VV : []);
-              if (0 === FV.length) return null;
-              return FV.map((VV => VV.map((VV => GV(fV[VV]))).join(", "))).join("; ")
-            }(VV.variants, kV);
-          return (0, lV.jsxs)("li", {
-            children: [FV && (0, lV.jsx)("span", {
-              className: "ShaderPackDiagnosticLocation",
-              children: FV
-            }), VV.message, KV && (0, lV.jsx)("span", {
-              className: "ShaderPackDiagnosticVariants",
-              children: kV("shaderPack:onlyIn", {
-                variants: KV
-              })
-            })]
-          }, GV)
-        })), FV > 0 && (0, lV.jsx)("li", {
-          children: kV("shaderPack:moreErrors", {
-            count: String(FV)
-          })
-        })]
-      })
-    }
-
-    function yV(VV) {
-      let {
-        className: GV,
-        label: FV,
-        diagnostics: iV,
-        t: fV
-      } = VV;
-      return 0 === iV.length ? null : (0, lV.jsxs)(lV.Fragment, {
-        children: [(0, lV.jsxs)("div", {
-          className: GV,
-          children: [(0, lV.jsx)(kV.e, {
-            name: "triangle-exclamation"
-          }), " ", fV(FV)]
-        }), (0, lV.jsx)(KV, {
-          diagnostics: iV,
-          t: fV
-        })]
-      })
-    }
-  },
-  10369: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => RV,
-      e: () => eV
-    });
-    var kV = FV(76),
-      iV = FV(1414),
-      lV = FV.n(iV),
-      fV = FV(8070),
-      KV = FV(1988),
-      yV = FV(1897),
-      IV = FV(1565),
-      dV = FV(10372),
-      XV = FV(6159),
-      MV = FV(8115),
-      LV = FV(8133),
-      jV = FV(1444);
-
-    function RV(VV) {
-      let {
-        busy: GV,
-        disabled: FV,
-        onFiles: kV,
-        footer: iV
-      } = VV;
-      const {
-        t: dV
-      } = (0, IV.D)(), {
-        getRootProps: XV,
-        getInputProps: MV,
-        isDragActive: RV,
-        open: eV
-      } = (0, fV.c)({
-        onDrop: kV,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: FV
-      });
-      return (0, jV.jsxs)("div", {
-        ...XV({
-          className: lV()("ShaderPackDropZone", {
-            ActiveDrag: RV,
-            Disabled: FV
-          })
-        }),
-        children: [(0, jV.jsx)("input", {
-          ...MV({
-            webkitdirectory: "true"
-          })
-        }), (0, jV.jsxs)("div", {
-          className: "ShaderPackDropZoneBody",
-          children: [GV && (0, jV.jsx)(KV.c, {}), !GV && (0, jV.jsxs)(jV.Fragment, {
-            children: [(0, jV.jsx)("div", {
-              className: "ShaderPackDropZoneIcon",
-              children: (0, jV.jsx)(yV.e, {
-                name: "up-from-bracket"
-              })
-            }), (0, jV.jsx)("div", {
-              className: "ShaderPackDropZoneInstructions",
-              children: dV((0, LV.c)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, jV.jsx)(LV.b, {
-              disabled: FV,
-              openFolderPicker: eV,
-              onFiles: kV
-            })]
-          })]
-        }), iV && (0, jV.jsx)("div", {
-          className: "ShaderPackDropZoneFooter",
-          onDrop: VV => {
-            VV.preventDefault()
-          },
-          children: iV
-        })]
-      })
-    }
-
-    function eV(VV) {
-      const {
-        t: GV
-      } = (0, IV.D)(), [FV, iV] = (0, kV.useState)(!1), [lV, fV] = (0, kV.useState)(null), KV = (0, kV.useRef)(!1);
-      return {
-        loading: FV,
-        error: lV,
-        setError: fV,
-        onFiles: async function(FV) {
-          if (!KV.current) {
-            KV.current = !0, iV(!0), fV(null);
-            try {
-              await VV(await (0, dV.b)(FV))
-            } catch (kV) {
-              kV instanceof XV.b ? fV((0, MV.f)(GV, kV.translationKey, kV.params)) : (console.error("Failed to load the shader pack", kV), fV(GV("shaderPack:unexpectedError")))
-            } finally {
-              KV.current = !1, iV(!1)
+              ii._autoResume();
+              var Gi = ii.ctx.createBufferSource();
+              Gi.buffer = ii._scratchBuffer, Gi.connect(ii.ctx.destination), "undefined" === typeof Gi.start ? Gi.noteOn(0) : Gi.start(0), "function" === typeof ii.ctx.resume && ii.ctx.resume(), Gi.onended = function() {
+                Gi.disconnect(0), ii._audioUnlocked = !0, document.removeEventListener("touchstart", ui, !0), document.removeEventListener("touchend", ui, !0), document.removeEventListener("click", ui, !0), document.removeEventListener("keydown", ui, !0);
+                for (var Ui = 0; Ui < ii._howls.length; Ui++) ii._howls[Ui]._emit("unlock")
+              }
+            };
+            return document.addEventListener("touchstart", ui, !0), document.addEventListener("touchend", ui, !0), document.addEventListener("click", ui, !0), document.addEventListener("keydown", ui, !0), ii
+          }
+        },
+        _obtainHtml5Audio: function() {
+          var ii = this || Wi;
+          if (ii._html5AudioPool.length) return ii._html5AudioPool.pop();
+          var ui = (new Audio).play();
+          return ui && "undefined" !== typeof Promise && (ui instanceof Promise || "function" === typeof ui.then) && ui.catch((function() {
+            console.warn("HTML5 Audio pool exhausted, returning potentially locked audio object.")
+          })), new Audio
+        },
+        _releaseHtml5Audio: function(ii) {
+          var ui = this || Wi;
+          return ii._unlocked && ui._html5AudioPool.push(ii), ui
+        },
+        _autoSuspend: function() {
+          var ii = this;
+          if (ii.autoSuspend && ii.ctx && "undefined" !== typeof ii.ctx.suspend && Wi.usingWebAudio) {
+            for (var ui = 0; ui < ii._howls.length; ui++)
+              if (ii._howls[ui]._webAudio)
+                for (var Ui = 0; Ui < ii._howls[ui]._sounds.length; Ui++)
+                  if (!ii._howls[ui]._sounds[Ui]._paused) return ii;
+            return ii._suspendTimer && clearTimeout(ii._suspendTimer), ii._suspendTimer = setTimeout((function() {
+              if (ii.autoSuspend) {
+                ii._suspendTimer = null, ii.state = "suspending";
+                var ui = function() {
+                  ii.state = "suspended", ii._resumeAfterSuspend && (delete ii._resumeAfterSuspend, ii._autoResume())
+                };
+                ii.ctx.suspend().then(ui, ui)
+              }
+            }), 3e4), ii
+          }
+        },
+        _autoResume: function() {
+          var ii = this;
+          if (ii.ctx && "undefined" !== typeof ii.ctx.resume && Wi.usingWebAudio) return "running" === ii.state && "interrupted" !== ii.ctx.state && ii._suspendTimer ? (clearTimeout(ii._suspendTimer), ii._suspendTimer = null) : "suspended" === ii.state || "running" === ii.state && "interrupted" === ii.ctx.state ? (ii.ctx.resume().then((function() {
+            ii.state = "running";
+            for (var ui = 0; ui < ii._howls.length; ui++) ii._howls[ui]._emit("resume")
+          })), ii._suspendTimer && (clearTimeout(ii._suspendTimer), ii._suspendTimer = null)) : "suspending" === ii.state && (ii._resumeAfterSuspend = !0), ii
+        }
+      };
+      var Wi = new Ri,
+        mi = function(ii) {
+          ii.src && 0 !== ii.src.length ? this.init(ii) : console.error("An array of source files must be passed with any new Howl.")
+        };
+      mi.prototype = {
+        init: function(ii) {
+          var ui = this;
+          return Wi.ctx || Di(), ui._autoplay = ii.autoplay || !1, ui._format = "string" !== typeof ii.format ? ii.format : [ii.format], ui._html5 = ii.html5 || !1, ui._muted = ii.mute || !1, ui._loop = ii.loop || !1, ui._pool = ii.pool || 5, ui._preload = "boolean" !== typeof ii.preload && "metadata" !== ii.preload || ii.preload, ui._rate = ii.rate || 1, ui._sprite = ii.sprite || {}, ui._src = "string" !== typeof ii.src ? ii.src : [ii.src], ui._volume = void 0 !== ii.volume ? ii.volume : 1, ui._xhr = {
+            method: ii.xhr && ii.xhr.method ? ii.xhr.method : "GET",
+            headers: ii.xhr && ii.xhr.headers ? ii.xhr.headers : null,
+            withCredentials: !(!ii.xhr || !ii.xhr.withCredentials) && ii.xhr.withCredentials
+          }, ui._duration = 0, ui._state = "unloaded", ui._sounds = [], ui._endTimers = {}, ui._queue = [], ui._playLock = !1, ui._onend = ii.onend ? [{
+            fn: ii.onend
+          }] : [], ui._onfade = ii.onfade ? [{
+            fn: ii.onfade
+          }] : [], ui._onload = ii.onload ? [{
+            fn: ii.onload
+          }] : [], ui._onloaderror = ii.onloaderror ? [{
+            fn: ii.onloaderror
+          }] : [], ui._onplayerror = ii.onplayerror ? [{
+            fn: ii.onplayerror
+          }] : [], ui._onpause = ii.onpause ? [{
+            fn: ii.onpause
+          }] : [], ui._onplay = ii.onplay ? [{
+            fn: ii.onplay
+          }] : [], ui._onstop = ii.onstop ? [{
+            fn: ii.onstop
+          }] : [], ui._onmute = ii.onmute ? [{
+            fn: ii.onmute
+          }] : [], ui._onvolume = ii.onvolume ? [{
+            fn: ii.onvolume
+          }] : [], ui._onrate = ii.onrate ? [{
+            fn: ii.onrate
+          }] : [], ui._onseek = ii.onseek ? [{
+            fn: ii.onseek
+          }] : [], ui._onunlock = ii.onunlock ? [{
+            fn: ii.onunlock
+          }] : [], ui._onresume = [], ui._webAudio = Wi.usingWebAudio && !ui._html5, "undefined" !== typeof Wi.ctx && Wi.ctx && Wi.autoUnlock && Wi._unlockAudio(), Wi._howls.push(ui), ui._autoplay && ui._queue.push({
+            event: "play",
+            action: function() {
+              ui.play()
+            }
+          }), ui._preload && "none" !== ui._preload && ui.load(), ui
+        },
+        load: function() {
+          var ii = this,
+            ui = null;
+          if (Wi.noAudio) ii._emit("loaderror", null, "No audio support.");
+          else {
+            "string" === typeof ii._src && (ii._src = [ii._src]);
+            for (var Ui = 0; Ui < ii._src.length; Ui++) {
+              var ei, Ri;
+              if (ii._format && ii._format[Ui]) ei = ii._format[Ui];
+              else {
+                if ("string" !== typeof(Ri = ii._src[Ui])) {
+                  ii._emit("loaderror", null, "Non-string found in selected audio sources - ignoring.");
+                  continue
+                }(ei = /^data:audio\/([^;,]+);/i.exec(Ri)) || (ei = /\.([^.]+)$/.exec(Ri.split("?", 1)[0])), ei && (ei = ei[1].toLowerCase())
+              }
+              if (ei || console.warn('No file extension was found. Consider using the "format" property or specify an extension.'), ei && Wi.codecs(ei)) {
+                ui = ii._src[Ui];
+                break
+              }
+            }
+            if (ui) return ii._src = ui, ii._state = "loading", "https:" === window.location.protocol && "http:" === ui.slice(0, 5) && (ii._html5 = !0, ii._webAudio = !1), new li(ii), ii._webAudio && Ii(ii), ii;
+            ii._emit("loaderror", null, "No codec support for selected audio sources.")
+          }
+        },
+        play: function(ii, ui) {
+          var Ui = this,
+            ei = null;
+          if ("number" === typeof ii) ei = ii, ii = null;
+          else {
+            if ("string" === typeof ii && "loaded" === Ui._state && !Ui._sprite[ii]) return null;
+            if ("undefined" === typeof ii && (ii = "__default", !Ui._playLock)) {
+              for (var Ri = 0, mi = 0; mi < Ui._sounds.length; mi++) Ui._sounds[mi]._paused && !Ui._sounds[mi]._ended && (Ri++, ei = Ui._sounds[mi]._id);
+              1 === Ri ? ii = null : ei = null
             }
           }
+          var li = ei ? Ui._soundById(ei) : Ui._inactiveSound();
+          if (!li) return null;
+          if (ei && !ii && (ii = li._sprite || "__default"), "loaded" !== Ui._state) {
+            li._sprite = ii, li._ended = !1;
+            var Gi = li._id;
+            return Ui._queue.push({
+              event: "play",
+              action: function() {
+                Ui.play(Gi)
+              }
+            }), Gi
+          }
+          if (ei && !li._paused) return ui || Ui._loadQueue("play"), li._id;
+          Ui._webAudio && Wi._autoResume();
+          var Ii = Math.max(0, li._seek > 0 ? li._seek : Ui._sprite[ii][0] / 1e3),
+            vi = Math.max(0, (Ui._sprite[ii][0] + Ui._sprite[ii][1]) / 1e3 - Ii),
+            Si = 1e3 * vi / Math.abs(li._rate),
+            Pi = Ui._sprite[ii][0] / 1e3,
+            Di = (Ui._sprite[ii][0] + Ui._sprite[ii][1]) / 1e3;
+          li._sprite = ii, li._ended = !1;
+          var Zi = function() {
+            li._paused = !1, li._seek = Ii, li._start = Pi, li._stop = Di, li._loop = !(!li._loop && !Ui._sprite[ii][2])
+          };
+          if (!(Ii >= Di)) {
+            var Xi = li._node;
+            if (Ui._webAudio) {
+              var Qi = function() {
+                Ui._playLock = !1, Zi(), Ui._refreshBuffer(li);
+                var ii = li._muted || Ui._muted ? 0 : li._volume;
+                Xi.gain.setValueAtTime(ii, Wi.ctx.currentTime), li._playStart = Wi.ctx.currentTime, "undefined" === typeof Xi.bufferSource.start ? li._loop ? Xi.bufferSource.noteGrainOn(0, Ii, 86400) : Xi.bufferSource.noteGrainOn(0, Ii, vi) : li._loop ? Xi.bufferSource.start(0, Ii, 86400) : Xi.bufferSource.start(0, Ii, vi), Si !== 1 / 0 && (Ui._endTimers[li._id] = setTimeout(Ui._ended.bind(Ui, li), Si)), ui || setTimeout((function() {
+                  Ui._emit("play", li._id), Ui._loadQueue()
+                }), 0)
+              };
+              "running" === Wi.state && "interrupted" !== Wi.ctx.state ? Qi() : (Ui._playLock = !0, Ui.once("resume", Qi), Ui._clearTimer(li._id))
+            } else {
+              var zi = function() {
+                Xi.currentTime = Ii, Xi.muted = li._muted || Ui._muted || Wi._muted || Xi.muted, Xi.volume = li._volume * Wi.volume(), Xi.playbackRate = li._rate;
+                try {
+                  var ei = Xi.play();
+                  if (ei && "undefined" !== typeof Promise && (ei instanceof Promise || "function" === typeof ei.then) ? (Ui._playLock = !0, Zi(), ei.then((function() {
+                      Ui._playLock = !1, Xi._unlocked = !0, ui ? Ui._loadQueue() : Ui._emit("play", li._id)
+                    })).catch((function() {
+                      Ui._playLock = !1, Ui._emit("playerror", li._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction."), li._ended = !0, li._paused = !0
+                    }))) : ui || (Ui._playLock = !1, Zi(), Ui._emit("play", li._id)), Xi.playbackRate = li._rate, Xi.paused) return void Ui._emit("playerror", li._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction.");
+                  "__default" !== ii || li._loop ? Ui._endTimers[li._id] = setTimeout(Ui._ended.bind(Ui, li), Si) : (Ui._endTimers[li._id] = function() {
+                    Ui._ended(li), Xi.removeEventListener("ended", Ui._endTimers[li._id], !1)
+                  }, Xi.addEventListener("ended", Ui._endTimers[li._id], !1))
+                } catch (Ri) {
+                  Ui._emit("playerror", li._id, Ri)
+                }
+              };
+              "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA" === Xi.src && (Xi.src = Ui._src, Xi.load());
+              var Yi = window && window.ejecta || !Xi.readyState && Wi._navigator.isCocoonJS;
+              if (Xi.readyState >= 3 || Yi) zi();
+              else {
+                Ui._playLock = !0, Ui._state = "loading";
+                var di = function() {
+                  Ui._state = "loaded", zi(), Xi.removeEventListener(Wi._canPlayEvent, di, !1)
+                };
+                Xi.addEventListener(Wi._canPlayEvent, di, !1), Ui._clearTimer(li._id)
+              }
+            }
+            return li._id
+          }
+          Ui._ended(li)
+        },
+        pause: function(ii) {
+          var ui = this;
+          if ("loaded" !== ui._state || ui._playLock) return ui._queue.push({
+            event: "pause",
+            action: function() {
+              ui.pause(ii)
+            }
+          }), ui;
+          for (var Ui = ui._getSoundIds(ii), ei = 0; ei < Ui.length; ei++) {
+            ui._clearTimer(Ui[ei]);
+            var Ri = ui._soundById(Ui[ei]);
+            if (Ri && !Ri._paused && (Ri._seek = ui.seek(Ui[ei]), Ri._rateSeek = 0, Ri._paused = !0, ui._stopFade(Ui[ei]), Ri._node))
+              if (ui._webAudio) {
+                if (!Ri._node.bufferSource) continue;
+                "undefined" === typeof Ri._node.bufferSource.stop ? Ri._node.bufferSource.noteOff(0) : Ri._node.bufferSource.stop(0), ui._cleanBuffer(Ri._node)
+              } else isNaN(Ri._node.duration) && Ri._node.duration !== 1 / 0 || Ri._node.pause();
+            arguments[1] || ui._emit("pause", Ri ? Ri._id : null)
+          }
+          return ui
+        },
+        stop: function(ii, ui) {
+          var Ui = this;
+          if ("loaded" !== Ui._state || Ui._playLock) return Ui._queue.push({
+            event: "stop",
+            action: function() {
+              Ui.stop(ii)
+            }
+          }), Ui;
+          for (var ei = Ui._getSoundIds(ii), Ri = 0; Ri < ei.length; Ri++) {
+            Ui._clearTimer(ei[Ri]);
+            var Wi = Ui._soundById(ei[Ri]);
+            Wi && (Wi._seek = Wi._start || 0, Wi._rateSeek = 0, Wi._paused = !0, Wi._ended = !0, Ui._stopFade(ei[Ri]), Wi._node && (Ui._webAudio ? Wi._node.bufferSource && ("undefined" === typeof Wi._node.bufferSource.stop ? Wi._node.bufferSource.noteOff(0) : Wi._node.bufferSource.stop(0), Ui._cleanBuffer(Wi._node)) : isNaN(Wi._node.duration) && Wi._node.duration !== 1 / 0 || (Wi._node.currentTime = Wi._start || 0, Wi._node.pause(), Wi._node.duration === 1 / 0 && Ui._clearSound(Wi._node))), ui || Ui._emit("stop", Wi._id))
+          }
+          return Ui
+        },
+        mute: function(ii, ui) {
+          var Ui = this;
+          if ("loaded" !== Ui._state || Ui._playLock) return Ui._queue.push({
+            event: "mute",
+            action: function() {
+              Ui.mute(ii, ui)
+            }
+          }), Ui;
+          if ("undefined" === typeof ui) {
+            if ("boolean" !== typeof ii) return Ui._muted;
+            Ui._muted = ii
+          }
+          for (var ei = Ui._getSoundIds(ui), Ri = 0; Ri < ei.length; Ri++) {
+            var mi = Ui._soundById(ei[Ri]);
+            mi && (mi._muted = ii, mi._interval && Ui._stopFade(mi._id), Ui._webAudio && mi._node ? mi._node.gain.setValueAtTime(ii ? 0 : mi._volume, Wi.ctx.currentTime) : mi._node && (mi._node.muted = !!Wi._muted || ii), Ui._emit("mute", mi._id))
+          }
+          return Ui
+        },
+        volume: function() {
+          var ii, ui, Ui, ei = this,
+            Ri = arguments;
+          if (0 === Ri.length) return ei._volume;
+          if (1 === Ri.length || 2 === Ri.length && "undefined" === typeof Ri[1] ? ei._getSoundIds().indexOf(Ri[0]) >= 0 ? ui = parseInt(Ri[0], 10) : ii = parseFloat(Ri[0]) : Ri.length >= 2 && (ii = parseFloat(Ri[0]), ui = parseInt(Ri[1], 10)), !("undefined" !== typeof ii && ii >= 0 && ii <= 1)) return (Ui = ui ? ei._soundById(ui) : ei._sounds[0]) ? Ui._volume : 0;
+          if ("loaded" !== ei._state || ei._playLock) return ei._queue.push({
+            event: "volume",
+            action: function() {
+              ei.volume.apply(ei, Ri)
+            }
+          }), ei;
+          "undefined" === typeof ui && (ei._volume = ii), ui = ei._getSoundIds(ui);
+          for (var mi = 0; mi < ui.length; mi++)(Ui = ei._soundById(ui[mi])) && (Ui._volume = ii, Ri[2] || ei._stopFade(ui[mi]), ei._webAudio && Ui._node && !Ui._muted ? Ui._node.gain.setValueAtTime(ii, Wi.ctx.currentTime) : Ui._node && !Ui._muted && (Ui._node.volume = ii * Wi.volume()), ei._emit("volume", Ui._id));
+          return ei
+        },
+        fade: function(ii, ui, Ui, ei) {
+          var Ri = this;
+          if ("loaded" !== Ri._state || Ri._playLock) return Ri._queue.push({
+            event: "fade",
+            action: function() {
+              Ri.fade(ii, ui, Ui, ei)
+            }
+          }), Ri;
+          ii = Math.min(Math.max(0, parseFloat(ii)), 1), ui = Math.min(Math.max(0, parseFloat(ui)), 1), Ui = parseFloat(Ui), Ri.volume(ii, ei);
+          for (var mi = Ri._getSoundIds(ei), li = 0; li < mi.length; li++) {
+            var Gi = Ri._soundById(mi[li]);
+            if (Gi) {
+              if (ei || Ri._stopFade(mi[li]), Ri._webAudio && !Gi._muted) {
+                var Ii = Wi.ctx.currentTime,
+                  vi = Ii + Ui / 1e3;
+                Gi._volume = ii, Gi._node.gain.setValueAtTime(ii, Ii), Gi._node.gain.linearRampToValueAtTime(ui, vi)
+              }
+              Ri._startFadeInterval(Gi, ii, ui, Ui, mi[li], "undefined" === typeof ei)
+            }
+          }
+          return Ri
+        },
+        _startFadeInterval: function(ii, ui, Ui, ei, Ri, Wi) {
+          var mi = this,
+            li = ui,
+            Gi = Ui - ui,
+            Ii = Math.abs(Gi / .01),
+            vi = Math.max(4, Ii > 0 ? ei / Ii : ei),
+            Si = Date.now();
+          ii._fadeTo = Ui, ii._interval = setInterval((function() {
+            var Ri = (Date.now() - Si) / ei;
+            Si = Date.now(), li += Gi * Ri, li = Math.round(100 * li) / 100, li = Gi < 0 ? Math.max(Ui, li) : Math.min(Ui, li), mi._webAudio ? ii._volume = li : mi.volume(li, ii._id, !0), Wi && (mi._volume = li), (Ui < ui && li <= Ui || Ui > ui && li >= Ui) && (clearInterval(ii._interval), ii._interval = null, ii._fadeTo = null, mi.volume(Ui, ii._id), mi._emit("fade", ii._id))
+          }), vi)
+        },
+        _stopFade: function(ii) {
+          var ui = this,
+            Ui = ui._soundById(ii);
+          return Ui && Ui._interval && (ui._webAudio && Ui._node.gain.cancelScheduledValues(Wi.ctx.currentTime), clearInterval(Ui._interval), Ui._interval = null, ui.volume(Ui._fadeTo, ii), Ui._fadeTo = null, ui._emit("fade", ii)), ui
+        },
+        loop: function() {
+          var ii, ui, Ui, ei = this,
+            Ri = arguments;
+          if (0 === Ri.length) return ei._loop;
+          if (1 === Ri.length) {
+            if ("boolean" !== typeof Ri[0]) return !!(Ui = ei._soundById(parseInt(Ri[0], 10))) && Ui._loop;
+            ii = Ri[0], ei._loop = ii
+          } else 2 === Ri.length && (ii = Ri[0], ui = parseInt(Ri[1], 10));
+          for (var Wi = ei._getSoundIds(ui), mi = 0; mi < Wi.length; mi++)(Ui = ei._soundById(Wi[mi])) && (Ui._loop = ii, ei._webAudio && Ui._node && Ui._node.bufferSource && (Ui._node.bufferSource.loop = ii, ii && (Ui._node.bufferSource.loopStart = Ui._start || 0, Ui._node.bufferSource.loopEnd = Ui._stop, ei.playing(Wi[mi]) && (ei.pause(Wi[mi], !0), ei.play(Wi[mi], !0)))));
+          return ei
+        },
+        rate: function() {
+          var ii, ui, Ui, ei = this,
+            Ri = arguments;
+          if (0 === Ri.length) ui = ei._sounds[0]._id;
+          else if (1 === Ri.length) {
+            ei._getSoundIds().indexOf(Ri[0]) >= 0 ? ui = parseInt(Ri[0], 10) : ii = parseFloat(Ri[0])
+          } else 2 === Ri.length && (ii = parseFloat(Ri[0]), ui = parseInt(Ri[1], 10));
+          if ("number" !== typeof ii) return (Ui = ei._soundById(ui)) ? Ui._rate : ei._rate;
+          if ("loaded" !== ei._state || ei._playLock) return ei._queue.push({
+            event: "rate",
+            action: function() {
+              ei.rate.apply(ei, Ri)
+            }
+          }), ei;
+          "undefined" === typeof ui && (ei._rate = ii), ui = ei._getSoundIds(ui);
+          for (var mi = 0; mi < ui.length; mi++)
+            if (Ui = ei._soundById(ui[mi])) {
+              ei.playing(ui[mi]) && (Ui._rateSeek = ei.seek(ui[mi]), Ui._playStart = ei._webAudio ? Wi.ctx.currentTime : Ui._playStart), Ui._rate = ii, ei._webAudio && Ui._node && Ui._node.bufferSource ? Ui._node.bufferSource.playbackRate.setValueAtTime(ii, Wi.ctx.currentTime) : Ui._node && (Ui._node.playbackRate = ii);
+              var li = ei.seek(ui[mi]),
+                Gi = 1e3 * ((ei._sprite[Ui._sprite][0] + ei._sprite[Ui._sprite][1]) / 1e3 - li) / Math.abs(Ui._rate);
+              !ei._endTimers[ui[mi]] && Ui._paused || (ei._clearTimer(ui[mi]), ei._endTimers[ui[mi]] = setTimeout(ei._ended.bind(ei, Ui), Gi)), ei._emit("rate", Ui._id)
+            } return ei
+        },
+        seek: function() {
+          var ii, ui, Ui = this,
+            ei = arguments;
+          if (0 === ei.length) Ui._sounds.length && (ui = Ui._sounds[0]._id);
+          else if (1 === ei.length) {
+            Ui._getSoundIds().indexOf(ei[0]) >= 0 ? ui = parseInt(ei[0], 10) : Ui._sounds.length && (ui = Ui._sounds[0]._id, ii = parseFloat(ei[0]))
+          } else 2 === ei.length && (ii = parseFloat(ei[0]), ui = parseInt(ei[1], 10));
+          if ("undefined" === typeof ui) return 0;
+          if ("number" === typeof ii && ("loaded" !== Ui._state || Ui._playLock)) return Ui._queue.push({
+            event: "seek",
+            action: function() {
+              Ui.seek.apply(Ui, ei)
+            }
+          }), Ui;
+          var Ri = Ui._soundById(ui);
+          if (Ri) {
+            if (!("number" === typeof ii && ii >= 0)) {
+              if (Ui._webAudio) {
+                var mi = Ui.playing(ui) ? Wi.ctx.currentTime - Ri._playStart : 0,
+                  li = Ri._rateSeek ? Ri._rateSeek - Ri._seek : 0;
+                return Ri._seek + (li + mi * Math.abs(Ri._rate))
+              }
+              return Ri._node.currentTime
+            }
+            var Gi = Ui.playing(ui);
+            Gi && Ui.pause(ui, !0), Ri._seek = ii, Ri._ended = !1, Ui._clearTimer(ui), Ui._webAudio || !Ri._node || isNaN(Ri._node.duration) || (Ri._node.currentTime = ii);
+            var Ii = function() {
+              Gi && Ui.play(ui, !0), Ui._emit("seek", ui)
+            };
+            if (Gi && !Ui._webAudio) {
+              var vi = function() {
+                Ui._playLock ? setTimeout(vi, 0) : Ii()
+              };
+              setTimeout(vi, 0)
+            } else Ii()
+          }
+          return Ui
+        },
+        playing: function(ii) {
+          var ui = this;
+          if ("number" === typeof ii) {
+            var Ui = ui._soundById(ii);
+            return !!Ui && !Ui._paused
+          }
+          for (var ei = 0; ei < ui._sounds.length; ei++)
+            if (!ui._sounds[ei]._paused) return !0;
+          return !1
+        },
+        duration: function(ii) {
+          var ui = this,
+            Ui = ui._duration,
+            ei = ui._soundById(ii);
+          return ei && (Ui = ui._sprite[ei._sprite][1] / 1e3), Ui
+        },
+        state: function() {
+          return this._state
+        },
+        unload: function() {
+          for (var ii = this, ui = ii._sounds, Ui = 0; Ui < ui.length; Ui++) ui[Ui]._paused || ii.stop(ui[Ui]._id), ii._webAudio || (ii._clearSound(ui[Ui]._node), ui[Ui]._node.removeEventListener("error", ui[Ui]._errorFn, !1), ui[Ui]._node.removeEventListener(Wi._canPlayEvent, ui[Ui]._loadFn, !1), ui[Ui]._node.removeEventListener("ended", ui[Ui]._endFn, !1), Wi._releaseHtml5Audio(ui[Ui]._node)), delete ui[Ui]._node, ii._clearTimer(ui[Ui]._id);
+          var ei = Wi._howls.indexOf(ii);
+          ei >= 0 && Wi._howls.splice(ei, 1);
+          var Ri = !0;
+          for (Ui = 0; Ui < Wi._howls.length; Ui++)
+            if (Wi._howls[Ui]._src === ii._src || ii._src.indexOf(Wi._howls[Ui]._src) >= 0) {
+              Ri = !1;
+              break
+            } return Gi && Ri && delete Gi[ii._src], Wi.noAudio = !1, ii._state = "unloaded", ii._sounds = [], ii = null, null
+        },
+        on: function(ii, ui, Ui, ei) {
+          var Ri = this["_on" + ii];
+          return "function" === typeof ui && Ri.push(ei ? {
+            id: Ui,
+            fn: ui,
+            once: ei
+          } : {
+            id: Ui,
+            fn: ui
+          }), this
+        },
+        off: function(ii, ui, Ui) {
+          var ei = this,
+            Ri = ei["_on" + ii],
+            Wi = 0;
+          if ("number" === typeof ui && (Ui = ui, ui = null), ui || Ui)
+            for (Wi = 0; Wi < Ri.length; Wi++) {
+              var mi = Ui === Ri[Wi].id;
+              if (ui === Ri[Wi].fn && mi || !ui && mi) {
+                Ri.splice(Wi, 1);
+                break
+              }
+            } else if (ii) ei["_on" + ii] = [];
+            else {
+              var li = Object.keys(ei);
+              for (Wi = 0; Wi < li.length; Wi++) 0 === li[Wi].indexOf("_on") && Array.isArray(ei[li[Wi]]) && (ei[li[Wi]] = [])
+            } return ei
+        },
+        once: function(ii, ui, Ui) {
+          return this.on(ii, ui, Ui, 1), this
+        },
+        _emit: function(ii, ui, Ui) {
+          for (var ei = this, Ri = ei["_on" + ii], Wi = Ri.length - 1; Wi >= 0; Wi--) Ri[Wi].id && Ri[Wi].id !== ui && "load" !== ii || (setTimeout(function(ii) {
+            ii.call(this, ui, Ui)
+          }.bind(ei, Ri[Wi].fn), 0), Ri[Wi].once && ei.off(ii, Ri[Wi].fn, Ri[Wi].id));
+          return ei._loadQueue(ii), ei
+        },
+        _loadQueue: function(ii) {
+          var ui = this;
+          if (ui._queue.length > 0) {
+            var Ui = ui._queue[0];
+            Ui.event === ii && (ui._queue.shift(), ui._loadQueue()), ii || Ui.action()
+          }
+          return ui
+        },
+        _ended: function(ii) {
+          var ui = this,
+            Ui = ii._sprite;
+          if (!ui._webAudio && ii._node && !ii._node.paused && !ii._node.ended && ii._node.currentTime < ii._stop) return setTimeout(ui._ended.bind(ui, ii), 100), ui;
+          var ei = !(!ii._loop && !ui._sprite[Ui][2]);
+          if (ui._emit("end", ii._id), !ui._webAudio && ei && ui.stop(ii._id, !0).play(ii._id), ui._webAudio && ei) {
+            ui._emit("play", ii._id), ii._seek = ii._start || 0, ii._rateSeek = 0, ii._playStart = Wi.ctx.currentTime;
+            var Ri = 1e3 * (ii._stop - ii._start) / Math.abs(ii._rate);
+            ui._endTimers[ii._id] = setTimeout(ui._ended.bind(ui, ii), Ri)
+          }
+          return ui._webAudio && !ei && (ii._paused = !0, ii._ended = !0, ii._seek = ii._start || 0, ii._rateSeek = 0, ui._clearTimer(ii._id), ui._cleanBuffer(ii._node), Wi._autoSuspend()), ui._webAudio || ei || ui.stop(ii._id, !0), ui
+        },
+        _clearTimer: function(ii) {
+          var ui = this;
+          if (ui._endTimers[ii]) {
+            if ("function" !== typeof ui._endTimers[ii]) clearTimeout(ui._endTimers[ii]);
+            else {
+              var Ui = ui._soundById(ii);
+              Ui && Ui._node && Ui._node.removeEventListener("ended", ui._endTimers[ii], !1)
+            }
+            delete ui._endTimers[ii]
+          }
+          return ui
+        },
+        _soundById: function(ii) {
+          for (var ui = this, Ui = 0; Ui < ui._sounds.length; Ui++)
+            if (ii === ui._sounds[Ui]._id) return ui._sounds[Ui];
+          return null
+        },
+        _inactiveSound: function() {
+          var ii = this;
+          ii._drain();
+          for (var ui = 0; ui < ii._sounds.length; ui++)
+            if (ii._sounds[ui]._ended) return ii._sounds[ui].reset();
+          return new li(ii)
+        },
+        _drain: function() {
+          var ii = this,
+            ui = ii._pool,
+            Ui = 0,
+            ei = 0;
+          if (!(ii._sounds.length < ui)) {
+            for (ei = 0; ei < ii._sounds.length; ei++) ii._sounds[ei]._ended && Ui++;
+            for (ei = ii._sounds.length - 1; ei >= 0; ei--) {
+              if (Ui <= ui) return;
+              ii._sounds[ei]._ended && (ii._webAudio && ii._sounds[ei]._node && ii._sounds[ei]._node.disconnect(0), ii._sounds.splice(ei, 1), Ui--)
+            }
+          }
+        },
+        _getSoundIds: function(ii) {
+          if ("undefined" === typeof ii) {
+            for (var ui = [], Ui = 0; Ui < this._sounds.length; Ui++) ui.push(this._sounds[Ui]._id);
+            return ui
+          }
+          return [ii]
+        },
+        _refreshBuffer: function(ii) {
+          return ii._node.bufferSource = Wi.ctx.createBufferSource(), ii._node.bufferSource.buffer = Gi[this._src], ii._panner ? ii._node.bufferSource.connect(ii._panner) : ii._node.bufferSource.connect(ii._node), ii._node.bufferSource.loop = ii._loop, ii._loop && (ii._node.bufferSource.loopStart = ii._start || 0, ii._node.bufferSource.loopEnd = ii._stop || 0), ii._node.bufferSource.playbackRate.setValueAtTime(ii._rate, Wi.ctx.currentTime), this
+        },
+        _cleanBuffer: function(ii) {
+          var ui = Wi._navigator && Wi._navigator.vendor.indexOf("Apple") >= 0;
+          if (Wi._scratchBuffer && ii.bufferSource && (ii.bufferSource.onended = null, ii.bufferSource.disconnect(0), ui)) try {
+            ii.bufferSource.buffer = Wi._scratchBuffer
+          } catch (Ui) {}
+          return ii.bufferSource = null, this
+        },
+        _clearSound: function(ii) {
+          /MSIE |Trident\//.test(Wi._navigator && Wi._navigator.userAgent) || (ii.src = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA")
         }
-      }
-    }
-  },
-  10423: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => MV
-    });
-    var kV = FV(76),
-      iV = FV(7961),
-      lV = FV(1565),
-      fV = FV(7957),
-      KV = FV(1444);
-    const yV = "\ue000",
-      IV = "\ue001",
-      dV = new RegExp(`([${yV}${IV}])`);
-
-    function XV(VV) {
-      let {
-        href: GV,
-        text: FV
-      } = VV;
-      return (0, KV.jsx)("a", {
-        className: "ShaderPackHelpLink",
-        href: GV,
-        target: "_blank",
-        rel: "noopener noreferrer",
-        children: FV
-      })
-    }
-
-    function MV(VV) {
-      let {
-        className: GV
-      } = VV;
-      const {
-        t: FV
-      } = (0, lV.D)(), MV = FV("shaderPackListing:bloxdhubHelp", {
-        site: yV,
-        docs: IV
-      }).split(dV);
-      return (0, KV.jsx)("p", {
-        className: GV,
-        children: MV.map(((VV, GV) => VV === yV ? (0, KV.jsx)(XV, {
-          href: iV.l,
-          text: iV.e
-        }, GV) : VV === IV ? (0, KV.jsx)(XV, {
-          href: fV.d,
-          text: FV("shaderPackListing:docsLinkText")
-        }, GV) : (0, KV.jsx)(kV.Fragment, {
-          children: VV
-        }, GV)))
-      })
-    }
-  },
-  7957: (VV, GV, FV) => {
-    FV.d(GV, {
-      $: () => BV,
-      D: () => XV,
-      E: () => mV,
-      H: () => eV,
-      I: () => ZV,
-      K: () => uV,
-      N: () => fV,
-      Q: () => rV,
-      T: () => IV,
-      U: () => KV,
-      V: () => JV,
-      W: () => EV,
-      Z: () => oV,
-      d: () => yV,
-      e: () => wV,
-      f: () => cV,
-      j: () => gV,
-      k: () => LV,
-      n: () => MV,
-      o: () => DV,
-      p: () => jV,
-      q: () => CV,
-      t: () => WV,
-      v: () => RV,
-      y: () => YV,
-      z: () => aV
-    });
-    var kV = FV(7961),
-      iV = FV(453),
-      lV = FV(7061);
-    const fV = "/shader-packs",
-      KV = `${fV}/publish`,
-      yV = "/docs/shaders";
-
-    function IV(VV) {
-      return `${fV}/${encodeURIComponent(VV)}`
-    }
-    let dV = null;
-
-    function XV(VV) {
-      dV = {
-        path: VV,
-        onPauseMenu: arguments.length > 1 && void 0 !== arguments[1] && arguments[1]
-      }
-    }
-
-    function MV() {
-      return dV
-    }
-
-    function LV() {
-      dV = null
-    }
-
-    function jV(VV) {
-      return VV.playerHasRank("developer") || VV.playerHasRank("admin")
-    }
-    const RV = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      eV = {
-        terrain: "shaderPackListing:filterTerrain",
-        water: "shaderPackListing:filterWater",
-        models: "shaderPackListing:filterModels",
-        sky: "shaderPackListing:filterSky",
-        sunShadows: "shaderPackListing:filterShadows",
-        strict: "shaderPackListing:filterAllGames"
       };
-
-    function gV(VV, GV) {
-      return VV.withFeatures.includes(GV) ? "with" : VV.withoutFeatures.includes(GV) ? "without" : null
-    }
-
-    function YV(VV) {
-      return null === VV ? "with" : "with" === VV ? "without" : null
-    }
-
-    function wV(VV) {
-      return "with" === VV ? "only" : null === VV ? "include" : void 0
-    }
-
-    function oV(VV, GV) {
-      const FV = gV(VV, GV),
-        kV = VV => VV.filter((VV => VV !== GV));
-      return {
-        withFeatures: null === FV ? [...VV.withFeatures, GV] : kV(VV.withFeatures),
-        withoutFeatures: "with" === FV ? [...VV.withoutFeatures, GV] : kV(VV.withoutFeatures)
-      }
-    }
-    const OV = "section",
-      tV = "sort",
-      qV = "filters",
-      AV = "q",
-      TV = "banned",
-      cV = "popular",
-      pV = "strict";
-
-    function aV(VV) {
-      var GV, FV, iV;
-      const fV = VV.get(OV),
-        KV = (null !== (GV = VV.get(qV)) && void 0 !== GV ? GV : pV).split(","),
-        yV = VV.get(TV);
-      return {
-        section: "favourites" === fV || "mine" === fV ? fV : "explore",
-        sort: null !== (FV = kV.H.find((GV => GV === VV.get(tV)))) && void 0 !== FV ? FV : cV,
-        withFeatures: RV.filter((VV => KV.includes(VV) && !KV.includes(`-${VV}`))),
-        withoutFeatures: RV.filter((VV => KV.includes(`-${VV}`))),
-        searchQuery: (null === (iV = VV.get(AV)) || void 0 === iV ? void 0 : iV.slice(0, kV.T)) || null,
-        pageNumber: (0, lV.e)(VV.get(lV.d)),
-        banned: "only" === yV ? "with" : "include" === yV ? null : "without"
-      }
-    }
-
-    function BV(VV, GV) {
-      var FV;
-      const kV = UV(GV);
-      (0, lV.h)(VV, OV, "explore" === GV.section ? null : GV.section), (0, lV.h)(VV, tV, GV.sort === cV ? null : GV.sort), (0, lV.h)(VV, qV, kV === pV ? null : kV), (0, lV.h)(VV, AV, GV.searchQuery), (0, lV.h)(VV, TV, null !== (FV = wV(GV.banned)) && void 0 !== FV ? FV : null), (0, lV.k)(VV, GV.pageNumber)
-    }
-
-    function mV(VV) {
-      const GV = new URLSearchParams;
-      return BV(GV, {
-        section: "explore",
-        sort: cV,
-        withFeatures: "strict" === VV ? [VV] : [VV, "strict"],
-        withoutFeatures: [],
-        searchQuery: null,
-        pageNumber: 1,
-        banned: "without"
-      }), `${fV}?${GV.toString()}`
-    }
-
-    function DV(VV) {
-      return UV(VV) === pV
-    }
-
-    function CV(VV) {
-      return null !== VV.searchQuery || "with" === VV.banned || UV(VV) !== pV
-    }
-
-    function UV(VV) {
-      return RV.flatMap((GV => {
-        const FV = gV(VV, GV);
-        return "with" === FV ? [GV] : "without" === FV ? [`-${GV}`] : []
-      })).join(",")
-    }
-    const JV = {
-        popular: "shaderPackListing:sortPopular",
-        updated: "shaderPackListing:sortUpdated",
-        newest: "shaderPackListing:sortNewest"
-      },
-      EV = {
-        forest: "shaderPackListing:viewForest",
-        desert: "shaderPackListing:viewDesert",
-        water: "shaderPackListing:viewWater",
-        night: "shaderPackListing:viewNight",
-        cave: "shaderPackListing:viewCave"
+      var li = function(ii) {
+        this._parent = ii, this.init()
       };
-
-    function uV(VV) {
-      return Math.round(100 * Math.max(0, 1 - 1 / VV))
-    }
-
-    function rV(VV, GV, FV, iV) {
-      const lV = [];
-      VV.isBanned && lV.push({
-        tone: "warning",
-        text: iV("shaderPackListing:ownerBanned"),
-        detail: null
-      });
-      const {
-        pending: fV
-      } = VV;
-      if (null === VV.brokenError || fV && !fV.error || lV.push({
-          tone: "warning",
-          text: iV("shaderPackListing:ownerBroken"),
-          detail: VV.brokenError
-        }), null !== fV && void 0 !== fV && fV.error) lV.push({
-        tone: "warning",
-        text: iV(GV ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, kV.q)(fV.error) ? null : fV.error
-      });
-      else if (fV) {
-        const VV = null === fV.renderNotBefore ? 0 : fV.renderNotBefore - FV,
-          kV = String(Math.ceil(VV / 6e4)),
-          KV = iV(GV ? VV > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : VV > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: kV
-          });
-        lV.push({
-          tone: "info",
-          text: KV,
-          detail: null
-        })
-      }
-      return VV.listed || lV.push({
-        tone: "info",
-        text: iV("shaderPackListing:ownerUnlisted"),
-        detail: null
-      }), lV
-    }
-
-    function ZV(VV) {
-      return Math.max(1, Math.round(VV / 1024))
-    }
-
-    function WV(VV, GV, FV) {
-      return VV instanceof iV.e && VV.errorMessageForUser ? VV.errorMessageForUser : GV(FV)
-    }
-  },
-  10393: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => fV,
-      shaderPackTextures: () => KV
-    });
-    var kV = FV(8124);
-    let iV = null,
-      lV = null;
-
-    function fV() {
-      return lV ??= Promise.all([FV.e(100), FV.e(176)]).then((() => FV(43867))).then((VV => {
-        let {
-          FORMER_BLOCK_IMAGE_NAMES: GV,
-          textureNameToIndex: FV,
-          textureAnimationData: lV
-        } = VV;
-        return iV ??= (0, kV.o)(FV, lV, GV), iV
-      })), lV
-    }
-
-    function KV() {
-      if (null === iV) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return iV
-    }
-  },
-  10405: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => dV,
-      e: () => LV,
-      h: () => XV
-    });
-    var kV = FV(5868),
-      iV = FV(10409),
-      lV = FV(10411),
-      fV = FV(10393),
-      KV = FV(817);
-    const yV = 100,
-      IV = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function dV(VV) {
-      var GV;
-      const FV = null !== (GV = VV.warnings) && void 0 !== GV ? GV : [],
-        kV = VV.errors.length > 0 && 0 === VV.moreErrors && VV.errors.every((VV => null !== VV.file && IV.some((GV => VV.message.includes(GV))) && FV.some((GV => GV.file === VV.file && GV.line === VV.line))));
-      return kV ? {
-        forWarnings: kV,
-        errors: FV,
-        warnings: []
-      } : {
-        forWarnings: kV,
-        errors: VV.errors,
-        warnings: FV
-      }
-    }
-
-    function XV(VV, GV, FV) {
-      let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, KV.F)();
-      return MV(VV, VV.eW(GV, (0, fV.shaderPackTextures)()), FV, kV)
-    }
-    async function MV(VV, GV, FV, iV) {
-      if (GV.errors.length > 0) return jV(VV, GV.errors, GV);
-      const lV = await
-      function(VV) {
-        return (0, KV.b)(VV, "validate the shader pack")
-      }(iV);
-      if (!lV) return null;
-      if (void 0 !== FV && (0, kV.w)(FV)) return jV(VV, [], GV);
-      const fV = await async function(VV) {
-        try {
-          return await VV.requestDevice()
-        } catch (GV) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", GV), null
+      li.prototype = {
+        init: function() {
+          var ii = this,
+            ui = ii._parent;
+          return ii._muted = ui._muted, ii._loop = ui._loop, ii._volume = ui._volume, ii._rate = ui._rate, ii._seek = 0, ii._paused = !0, ii._ended = !0, ii._sprite = "__default", ii._id = ++Wi._counter, ui._sounds.push(ii), ii.create(), ii
+        },
+        create: function() {
+          var ii = this,
+            ui = ii._parent,
+            Ui = Wi._muted || ii._muted || ii._parent._muted ? 0 : ii._volume;
+          return ui._webAudio ? (ii._node = "undefined" === typeof Wi.ctx.createGain ? Wi.ctx.createGainNode() : Wi.ctx.createGain(), ii._node.gain.setValueAtTime(Ui, Wi.ctx.currentTime), ii._node.paused = !0, ii._node.connect(Wi.masterGain)) : Wi.noAudio || (ii._node = Wi._obtainHtml5Audio(), ii._errorFn = ii._errorListener.bind(ii), ii._node.addEventListener("error", ii._errorFn, !1), ii._loadFn = ii._loadListener.bind(ii), ii._node.addEventListener(Wi._canPlayEvent, ii._loadFn, !1), ii._endFn = ii._endListener.bind(ii), ii._node.addEventListener("ended", ii._endFn, !1), ii._node.src = ui._src, ii._node.preload = !0 === ui._preload ? "auto" : ui._preload, ii._node.volume = Ui * Wi.volume(), ii._node.load()), ii
+        },
+        reset: function() {
+          var ii = this,
+            ui = ii._parent;
+          return ii._muted = ui._muted, ii._loop = ui._loop, ii._volume = ui._volume, ii._rate = ui._rate, ii._seek = 0, ii._rateSeek = 0, ii._paused = !0, ii._ended = !0, ii._sprite = "__default", ii._id = ++Wi._counter, ii
+        },
+        _errorListener: function() {
+          var ii = this;
+          ii._parent._emit("loaderror", ii._id, ii._node.error ? ii._node.error.code : 0), ii._node.removeEventListener("error", ii._errorFn, !1)
+        },
+        _loadListener: function() {
+          var ii = this,
+            ui = ii._parent;
+          ui._duration = Math.ceil(10 * ii._node.duration) / 10, 0 === Object.keys(ui._sprite).length && (ui._sprite = {
+            __default: [0, 1e3 * ui._duration]
+          }), "loaded" !== ui._state && (ui._state = "loaded", ui._emit("load"), ui._loadQueue()), ii._node.removeEventListener(Wi._canPlayEvent, ii._loadFn, !1)
+        },
+        _endListener: function() {
+          var ii = this,
+            ui = ii._parent;
+          ui._duration === 1 / 0 && (ui._duration = Math.ceil(10 * ii._node.duration) / 10, ui._sprite.__default[1] === 1 / 0 && (ui._sprite.__default[1] = 1e3 * ui._duration), ui._ended(ii)), ii._node.removeEventListener("ended", ii._endFn, !1)
         }
-      }(lV);
-      if (!fV) return null;
-      let yV = !1;
-      fV.lost.then((() => {
-        yV = !0
-      }));
-      try {
-        const FV = await Promise.all(GV.validationModules.map((GV => async function(VV, GV, FV) {
-          GV.pushErrorScope("validation");
-          const kV = GV.createShaderModule({
-              code: FV.code
-            }),
-            iV = GV.popErrorScope(),
-            {
-              messages: lV
-            } = await kV.getCompilationInfo(),
-            fV = lV.filter((VV => "error" === VV.type)).map((GV => VV.mapValidationMessage(FV, GV))),
-            KV = await iV;
-          KV && 0 === fV.length && fV.push({
-            file: null,
-            line: 0,
-            message: KV.message,
-            variants: [FV.key]
-          });
-          return fV
-        }(VV, fV, GV))));
-        return yV ? null : jV(VV, VV.wW(FV.flat()), GV)
-      } catch (IV) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", IV), null
-      } finally {
-        fV.destroy()
-      }
-    }
-    async function LV(VV, GV) {
-      var FV, kV;
-      let yV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => GV.eW((0, lV.storedShaderPackFiles)(VV), (0, fV.shaderPackTextures)());
-      if (!(0, lV.shaderPackNeedsCheck)(VV, GV) || (0, lV.isOtherApiVersion)(VV) || null !== (FV = VV.validation) && void 0 !== FV && FV.failedInGame) return VV;
-      const IV = await MV(GV, yV(), (0, iV.shippedPresetOf)(VV), (0, KV.F)());
-      if (!IV) return VV;
-      const dV = !1 === (null === (kV = VV.validation) || void 0 === kV ? void 0 : kV.ok) && !VV.validation.fromRecheck,
-        XV = {
-          ...VV,
-          validation: dV ? IV : {
-            ...IV,
-            fromRecheck: !0
+      };
+      var Gi = {},
+        Ii = function(ii) {
+          var ui = ii._src;
+          if (Gi[ui]) return ii._duration = Gi[ui].duration, void Pi(ii);
+          if (/^data:[^;]+;base64,/.test(ui)) {
+            for (var Ui = atob(ui.split(",")[1]), ei = new Uint8Array(Ui.length), Ri = 0; Ri < Ui.length; ++Ri) ei[Ri] = Ui.charCodeAt(Ri);
+            Si(ei.buffer, ii)
+          } else {
+            var Wi = new XMLHttpRequest;
+            Wi.open(ii._xhr.method, ui, !0), Wi.withCredentials = ii._xhr.withCredentials, Wi.responseType = "arraybuffer", ii._xhr.headers && Object.keys(ii._xhr.headers).forEach((function(ui) {
+              Wi.setRequestHeader(ui, ii._xhr.headers[ui])
+            })), Wi.onload = function() {
+              var ui = (Wi.status + "")[0];
+              "0" === ui || "2" === ui || "3" === ui ? Si(Wi.response, ii) : ii._emit("loaderror", null, "Failed loading audio file with status: " + Wi.status + ".")
+            }, Wi.onerror = function() {
+              ii._webAudio && (ii._html5 = !0, ii._webAudio = !1, ii._sounds = [], delete Gi[ui], ii.load())
+            }, vi(Wi)
+          }
+        },
+        vi = function(ii) {
+          try {
+            ii.send()
+          } catch (ui) {
+            ii.onerror()
+          }
+        },
+        Si = function(ii, ui) {
+          var Ui = function() {
+              ui._emit("loaderror", null, "Decoding audio data failed.")
+            },
+            ei = function(ii) {
+              ii && ui._sounds.length > 0 ? (Gi[ui._src] = ii, Pi(ui, ii)) : Ui()
+            };
+          "undefined" !== typeof Promise && 1 === Wi.ctx.decodeAudioData.length ? Wi.ctx.decodeAudioData(ii).then(ei).catch(Ui) : Wi.ctx.decodeAudioData(ii, ei, Ui)
+        },
+        Pi = function(ii, ui) {
+          ui && !ii._duration && (ii._duration = ui.duration), 0 === Object.keys(ii._sprite).length && (ii._sprite = {
+            __default: [0, 1e3 * ii._duration]
+          }), "loaded" !== ii._state && (ii._state = "loaded", ii._emit("load"), ii._loadQueue())
+        },
+        Di = function() {
+          if (Wi.usingWebAudio) {
+            try {
+              "undefined" !== typeof AudioContext ? Wi.ctx = new AudioContext : "undefined" !== typeof webkitAudioContext ? Wi.ctx = new webkitAudioContext : Wi.usingWebAudio = !1
+            } catch (Ri) {
+              Wi.usingWebAudio = !1
+            }
+            Wi.ctx || (Wi.usingWebAudio = !1);
+            var ii = /iP(hone|od|ad)/.test(Wi._navigator && Wi._navigator.platform),
+              ui = Wi._navigator && Wi._navigator.appVersion.match(/OS (\d+)_(\d+)_?(\d+)?/),
+              Ui = ui ? parseInt(ui[1], 10) : null;
+            if (ii && Ui && Ui < 9) {
+              var ei = /safari/.test(Wi._navigator && Wi._navigator.userAgent.toLowerCase());
+              Wi._navigator && !ei && (Wi.usingWebAudio = !1)
+            }
+            Wi.usingWebAudio && (Wi.masterGain = "undefined" === typeof Wi.ctx.createGain ? Wi.ctx.createGainNode() : Wi.ctx.createGain(), Wi.masterGain.gain.setValueAtTime(Wi._muted ? 0 : Wi._volume, Wi.ctx.currentTime), Wi.masterGain.connect(Wi.ctx.destination)), Wi._setup()
           }
         };
-      return await (0, lV.replaceShaderPack)(VV, XV, GV) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), XV
-    }
-
-    function jV(VV, GV, FV) {
-      return {
-        headerVersion: (0, lV.pageShaderPackValidationVersion)(VV),
-        ok: 0 === GV.length,
-        errors: GV.slice(0, yV),
-        moreErrors: Math.max(0, GV.length - yV),
-        offInStrict: FV.offInStrict,
-        warnings: FV.warnings
-      }
-    }
-  },
-  7961: (VV, GV, FV) => {
-    FV.d(GV, {
-      A: () => iV,
-      E: () => tV,
-      H: () => lV,
-      J: () => KV,
-      K: () => fV,
-      O: () => kV,
-      S: () => MV,
-      T: () => dV,
-      U: () => OV,
-      V: () => XV,
-      Y: () => IV,
-      e: () => RV,
-      i: () => gV,
-      l: () => eV,
-      n: () => LV,
-      q: () => oV,
-      r: () => jV,
-      v: () => qV,
-      y: () => yV
-    });
-    const kV = ["forest", "desert", "water", "night", "cave"];
-    const iV = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
+      void 0 === (ei = function() {
+        return {
+          Howler: Wi,
+          Howl: mi
         }
-      },
-      lV = ["popular", "updated", "newest"],
-      fV = 3,
-      KV = 32,
-      yV = 300;
-
-    function IV(VV, GV) {
-      return VV.slice(0, GV).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const dV = 64,
-      XV = 512,
-      MV = 18e5;
-
-    function LV(VV) {
-      const GV = VV,
-        FV = null === GV || void 0 === GV ? void 0 : GV.files;
-      return "number" === typeof(null === GV || void 0 === GV ? void 0 : GV.apiVersion) && "string" === typeof GV.name && (null === GV.author || "string" === typeof GV.author) && (void 0 === GV.keepCircleShadows || "boolean" === typeof GV.keepCircleShadows) && "object" === typeof FV && null !== FV && Object.values(FV).every((VV => "string" === typeof VV))
-    }
-
-    function jV(VV, GV) {
-      return {
-        apiVersion: GV.apiVersion,
-        name: VV.name,
-        author: VV.ownerName,
-        description: VV.description || null,
-        keepCircleShadows: !0 === GV.keepCircleShadows
+      }.apply(ui, [])) || (ii.exports = ei), ui.Howler = Wi, ui.Howl = mi, "undefined" !== typeof Ui.g ? (Ui.g.HowlerGlobal = Ri, Ui.g.Howler = Wi, Ui.g.Howl = mi, Ui.g.Sound = li) : "undefined" !== typeof window && (window.HowlerGlobal = Ri, window.Howler = Wi, window.Howl = mi, window.Sound = li)
+    }(),
+    function() {
+      var ii;
+      HowlerGlobal.prototype._pos = [0, 0, 0], HowlerGlobal.prototype._orientation = [0, 0, -1, 0, 1, 0], HowlerGlobal.prototype.stereo = function(ii) {
+        var ui = this;
+        if (!ui.ctx || !ui.ctx.listener) return ui;
+        for (var Ui = ui._howls.length - 1; Ui >= 0; Ui--) ui._howls[Ui].stereo(ii);
+        return ui
+      }, HowlerGlobal.prototype.pos = function(ii, ui, Ui) {
+        var ei = this;
+        return ei.ctx && ei.ctx.listener ? (ui = "number" !== typeof ui ? ei._pos[1] : ui, Ui = "number" !== typeof Ui ? ei._pos[2] : Ui, "number" !== typeof ii ? ei._pos : (ei._pos = [ii, ui, Ui], "undefined" !== typeof ei.ctx.listener.positionX ? (ei.ctx.listener.positionX.setTargetAtTime(ei._pos[0], Howler.ctx.currentTime, .1), ei.ctx.listener.positionY.setTargetAtTime(ei._pos[1], Howler.ctx.currentTime, .1), ei.ctx.listener.positionZ.setTargetAtTime(ei._pos[2], Howler.ctx.currentTime, .1)) : ei.ctx.listener.setPosition(ei._pos[0], ei._pos[1], ei._pos[2]), ei)) : ei
+      }, HowlerGlobal.prototype.orientation = function(ii, ui, Ui, ei, Ri, Wi) {
+        var mi = this;
+        if (!mi.ctx || !mi.ctx.listener) return mi;
+        var li = mi._orientation;
+        return ui = "number" !== typeof ui ? li[1] : ui, Ui = "number" !== typeof Ui ? li[2] : Ui, ei = "number" !== typeof ei ? li[3] : ei, Ri = "number" !== typeof Ri ? li[4] : Ri, Wi = "number" !== typeof Wi ? li[5] : Wi, "number" !== typeof ii ? li : (mi._orientation = [ii, ui, Ui, ei, Ri, Wi], "undefined" !== typeof mi.ctx.listener.forwardX ? (mi.ctx.listener.forwardX.setTargetAtTime(ii, Howler.ctx.currentTime, .1), mi.ctx.listener.forwardY.setTargetAtTime(ui, Howler.ctx.currentTime, .1), mi.ctx.listener.forwardZ.setTargetAtTime(Ui, Howler.ctx.currentTime, .1), mi.ctx.listener.upX.setTargetAtTime(ei, Howler.ctx.currentTime, .1), mi.ctx.listener.upY.setTargetAtTime(Ri, Howler.ctx.currentTime, .1), mi.ctx.listener.upZ.setTargetAtTime(Wi, Howler.ctx.currentTime, .1)) : mi.ctx.listener.setOrientation(ii, ui, Ui, ei, Ri, Wi), mi)
+      }, Howl.prototype.init = (ii = Howl.prototype.init, function(ui) {
+        var Ui = this;
+        return Ui._orientation = ui.orientation || [1, 0, 0], Ui._stereo = ui.stereo || null, Ui._pos = ui.pos || null, Ui._pannerAttr = {
+          coneInnerAngle: "undefined" !== typeof ui.coneInnerAngle ? ui.coneInnerAngle : 360,
+          coneOuterAngle: "undefined" !== typeof ui.coneOuterAngle ? ui.coneOuterAngle : 360,
+          coneOuterGain: "undefined" !== typeof ui.coneOuterGain ? ui.coneOuterGain : 0,
+          distanceModel: "undefined" !== typeof ui.distanceModel ? ui.distanceModel : "inverse",
+          maxDistance: "undefined" !== typeof ui.maxDistance ? ui.maxDistance : 1e4,
+          panningModel: "undefined" !== typeof ui.panningModel ? ui.panningModel : "HRTF",
+          refDistance: "undefined" !== typeof ui.refDistance ? ui.refDistance : 1,
+          rolloffFactor: "undefined" !== typeof ui.rolloffFactor ? ui.rolloffFactor : 1
+        }, Ui._onstereo = ui.onstereo ? [{
+          fn: ui.onstereo
+        }] : [], Ui._onpos = ui.onpos ? [{
+          fn: ui.onpos
+        }] : [], Ui._onorientation = ui.onorientation ? [{
+          fn: ui.onorientation
+        }] : [], ii.call(this, ui)
+      }), Howl.prototype.stereo = function(ii, Ui) {
+        var ei = this;
+        if (!ei._webAudio) return ei;
+        if ("loaded" !== ei._state) return ei._queue.push({
+          event: "stereo",
+          action: function() {
+            ei.stereo(ii, Ui)
+          }
+        }), ei;
+        var Ri = "undefined" === typeof Howler.ctx.createStereoPanner ? "spatial" : "stereo";
+        if ("undefined" === typeof Ui) {
+          if ("number" !== typeof ii) return ei._stereo;
+          ei._stereo = ii, ei._pos = [ii, 0, 0]
+        }
+        for (var Wi = ei._getSoundIds(Ui), mi = 0; mi < Wi.length; mi++) {
+          var li = ei._soundById(Wi[mi]);
+          if (li) {
+            if ("number" !== typeof ii) return li._stereo;
+            li._stereo = ii, li._pos = [ii, 0, 0], li._node && (li._pannerAttr.panningModel = "equalpower", li._panner && li._panner.pan || ui(li, Ri), "spatial" === Ri ? "undefined" !== typeof li._panner.positionX ? (li._panner.positionX.setValueAtTime(ii, Howler.ctx.currentTime), li._panner.positionY.setValueAtTime(0, Howler.ctx.currentTime), li._panner.positionZ.setValueAtTime(0, Howler.ctx.currentTime)) : li._panner.setPosition(ii, 0, 0) : li._panner.pan.setValueAtTime(ii, Howler.ctx.currentTime)), ei._emit("stereo", li._id)
+          }
+        }
+        return ei
+      }, Howl.prototype.pos = function(ii, Ui, ei, Ri) {
+        var Wi = this;
+        if (!Wi._webAudio) return Wi;
+        if ("loaded" !== Wi._state) return Wi._queue.push({
+          event: "pos",
+          action: function() {
+            Wi.pos(ii, Ui, ei, Ri)
+          }
+        }), Wi;
+        if (Ui = "number" !== typeof Ui ? 0 : Ui, ei = "number" !== typeof ei ? -.5 : ei, "undefined" === typeof Ri) {
+          if ("number" !== typeof ii) return Wi._pos;
+          Wi._pos = [ii, Ui, ei]
+        }
+        for (var mi = Wi._getSoundIds(Ri), li = 0; li < mi.length; li++) {
+          var Gi = Wi._soundById(mi[li]);
+          if (Gi) {
+            if ("number" !== typeof ii) return Gi._pos;
+            Gi._pos = [ii, Ui, ei], Gi._node && (Gi._panner && !Gi._panner.pan || ui(Gi, "spatial"), "undefined" !== typeof Gi._panner.positionX ? (Gi._panner.positionX.setValueAtTime(ii, Howler.ctx.currentTime), Gi._panner.positionY.setValueAtTime(Ui, Howler.ctx.currentTime), Gi._panner.positionZ.setValueAtTime(ei, Howler.ctx.currentTime)) : Gi._panner.setPosition(ii, Ui, ei)), Wi._emit("pos", Gi._id)
+          }
+        }
+        return Wi
+      }, Howl.prototype.orientation = function(ii, Ui, ei, Ri) {
+        var Wi = this;
+        if (!Wi._webAudio) return Wi;
+        if ("loaded" !== Wi._state) return Wi._queue.push({
+          event: "orientation",
+          action: function() {
+            Wi.orientation(ii, Ui, ei, Ri)
+          }
+        }), Wi;
+        if (Ui = "number" !== typeof Ui ? Wi._orientation[1] : Ui, ei = "number" !== typeof ei ? Wi._orientation[2] : ei, "undefined" === typeof Ri) {
+          if ("number" !== typeof ii) return Wi._orientation;
+          Wi._orientation = [ii, Ui, ei]
+        }
+        for (var mi = Wi._getSoundIds(Ri), li = 0; li < mi.length; li++) {
+          var Gi = Wi._soundById(mi[li]);
+          if (Gi) {
+            if ("number" !== typeof ii) return Gi._orientation;
+            Gi._orientation = [ii, Ui, ei], Gi._node && (Gi._panner || (Gi._pos || (Gi._pos = Wi._pos || [0, 0, -.5]), ui(Gi, "spatial")), "undefined" !== typeof Gi._panner.orientationX ? (Gi._panner.orientationX.setValueAtTime(ii, Howler.ctx.currentTime), Gi._panner.orientationY.setValueAtTime(Ui, Howler.ctx.currentTime), Gi._panner.orientationZ.setValueAtTime(ei, Howler.ctx.currentTime)) : Gi._panner.setOrientation(ii, Ui, ei)), Wi._emit("orientation", Gi._id)
+          }
+        }
+        return Wi
+      }, Howl.prototype.pannerAttr = function() {
+        var ii, Ui, ei, Ri = this,
+          Wi = arguments;
+        if (!Ri._webAudio) return Ri;
+        if (0 === Wi.length) return Ri._pannerAttr;
+        if (1 === Wi.length) {
+          if ("object" !== typeof Wi[0]) return (ei = Ri._soundById(parseInt(Wi[0], 10))) ? ei._pannerAttr : Ri._pannerAttr;
+          ii = Wi[0], "undefined" === typeof Ui && (ii.pannerAttr || (ii.pannerAttr = {
+            coneInnerAngle: ii.coneInnerAngle,
+            coneOuterAngle: ii.coneOuterAngle,
+            coneOuterGain: ii.coneOuterGain,
+            distanceModel: ii.distanceModel,
+            maxDistance: ii.maxDistance,
+            refDistance: ii.refDistance,
+            rolloffFactor: ii.rolloffFactor,
+            panningModel: ii.panningModel
+          }), Ri._pannerAttr = {
+            coneInnerAngle: "undefined" !== typeof ii.pannerAttr.coneInnerAngle ? ii.pannerAttr.coneInnerAngle : Ri._coneInnerAngle,
+            coneOuterAngle: "undefined" !== typeof ii.pannerAttr.coneOuterAngle ? ii.pannerAttr.coneOuterAngle : Ri._coneOuterAngle,
+            coneOuterGain: "undefined" !== typeof ii.pannerAttr.coneOuterGain ? ii.pannerAttr.coneOuterGain : Ri._coneOuterGain,
+            distanceModel: "undefined" !== typeof ii.pannerAttr.distanceModel ? ii.pannerAttr.distanceModel : Ri._distanceModel,
+            maxDistance: "undefined" !== typeof ii.pannerAttr.maxDistance ? ii.pannerAttr.maxDistance : Ri._maxDistance,
+            refDistance: "undefined" !== typeof ii.pannerAttr.refDistance ? ii.pannerAttr.refDistance : Ri._refDistance,
+            rolloffFactor: "undefined" !== typeof ii.pannerAttr.rolloffFactor ? ii.pannerAttr.rolloffFactor : Ri._rolloffFactor,
+            panningModel: "undefined" !== typeof ii.pannerAttr.panningModel ? ii.pannerAttr.panningModel : Ri._panningModel
+          })
+        } else 2 === Wi.length && (ii = Wi[0], Ui = parseInt(Wi[1], 10));
+        for (var mi = Ri._getSoundIds(Ui), li = 0; li < mi.length; li++)
+          if (ei = Ri._soundById(mi[li])) {
+            var Gi = ei._pannerAttr;
+            Gi = {
+              coneInnerAngle: "undefined" !== typeof ii.coneInnerAngle ? ii.coneInnerAngle : Gi.coneInnerAngle,
+              coneOuterAngle: "undefined" !== typeof ii.coneOuterAngle ? ii.coneOuterAngle : Gi.coneOuterAngle,
+              coneOuterGain: "undefined" !== typeof ii.coneOuterGain ? ii.coneOuterGain : Gi.coneOuterGain,
+              distanceModel: "undefined" !== typeof ii.distanceModel ? ii.distanceModel : Gi.distanceModel,
+              maxDistance: "undefined" !== typeof ii.maxDistance ? ii.maxDistance : Gi.maxDistance,
+              refDistance: "undefined" !== typeof ii.refDistance ? ii.refDistance : Gi.refDistance,
+              rolloffFactor: "undefined" !== typeof ii.rolloffFactor ? ii.rolloffFactor : Gi.rolloffFactor,
+              panningModel: "undefined" !== typeof ii.panningModel ? ii.panningModel : Gi.panningModel
+            };
+            var Ii = ei._panner;
+            Ii ? (Ii.coneInnerAngle = Gi.coneInnerAngle, Ii.coneOuterAngle = Gi.coneOuterAngle, Ii.coneOuterGain = Gi.coneOuterGain, Ii.distanceModel = Gi.distanceModel, Ii.maxDistance = Gi.maxDistance, Ii.refDistance = Gi.refDistance, Ii.rolloffFactor = Gi.rolloffFactor, Ii.panningModel = Gi.panningModel) : (ei._pos || (ei._pos = Ri._pos || [0, 0, -.5]), ui(ei, "spatial"))
+          } return Ri
+      }, Sound.prototype.init = function(ii) {
+        return function() {
+          var ui = this,
+            Ui = ui._parent;
+          ui._orientation = Ui._orientation, ui._stereo = Ui._stereo, ui._pos = Ui._pos, ui._pannerAttr = Ui._pannerAttr, ii.call(this), ui._stereo ? Ui.stereo(ui._stereo) : ui._pos && Ui.pos(ui._pos[0], ui._pos[1], ui._pos[2], ui._id)
+        }
+      }(Sound.prototype.init), Sound.prototype.reset = function(ii) {
+        return function() {
+          var ui = this,
+            Ui = ui._parent;
+          return ui._orientation = Ui._orientation, ui._stereo = Ui._stereo, ui._pos = Ui._pos, ui._pannerAttr = Ui._pannerAttr, ui._stereo ? Ui.stereo(ui._stereo) : ui._pos ? Ui.pos(ui._pos[0], ui._pos[1], ui._pos[2], ui._id) : ui._panner && (ui._panner.disconnect(0), ui._panner = void 0, Ui._refreshBuffer(ui)), ii.call(this)
+        }
+      }(Sound.prototype.reset);
+      var ui = function(ii, ui) {
+        "spatial" === (ui = ui || "spatial") ? (ii._panner = Howler.ctx.createPanner(), ii._panner.coneInnerAngle = ii._pannerAttr.coneInnerAngle, ii._panner.coneOuterAngle = ii._pannerAttr.coneOuterAngle, ii._panner.coneOuterGain = ii._pannerAttr.coneOuterGain, ii._panner.distanceModel = ii._pannerAttr.distanceModel, ii._panner.maxDistance = ii._pannerAttr.maxDistance, ii._panner.refDistance = ii._pannerAttr.refDistance, ii._panner.rolloffFactor = ii._pannerAttr.rolloffFactor, ii._panner.panningModel = ii._pannerAttr.panningModel, "undefined" !== typeof ii._panner.positionX ? (ii._panner.positionX.setValueAtTime(ii._pos[0], Howler.ctx.currentTime), ii._panner.positionY.setValueAtTime(ii._pos[1], Howler.ctx.currentTime), ii._panner.positionZ.setValueAtTime(ii._pos[2], Howler.ctx.currentTime)) : ii._panner.setPosition(ii._pos[0], ii._pos[1], ii._pos[2]), "undefined" !== typeof ii._panner.orientationX ? (ii._panner.orientationX.setValueAtTime(ii._orientation[0], Howler.ctx.currentTime), ii._panner.orientationY.setValueAtTime(ii._orientation[1], Howler.ctx.currentTime), ii._panner.orientationZ.setValueAtTime(ii._orientation[2], Howler.ctx.currentTime)) : ii._panner.setOrientation(ii._orientation[0], ii._orientation[1], ii._orientation[2])) : (ii._panner = Howler.ctx.createStereoPanner(), ii._panner.pan.setValueAtTime(ii._stereo, Howler.ctx.currentTime)), ii._panner.connect(ii._node), ii._paused || ii._parent.pause(ii._id, !0).play(ii._id, !0)
       }
-    }
-    const RV = "Bloxdhub",
-      eV = "https://bloxdhub.com/shaders";
-
-    function gV(VV) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(VV)}`
-    }
-    const YV = "Screenshot generation failed.",
-      wV = "Its screenshots couldn't be generated:";
-
-    function oV(VV) {
-      var GV;
-      return VV === YV || null !== (GV = null === VV || void 0 === VV ? void 0 : VV.startsWith(wV)) && void 0 !== GV && GV
-    }
-
-    function OV(VV, GV) {
-      return `shaderPacks/${VV}/${GV}.json`
-    }
-
-    function tV(VV, GV, FV, kV) {
-      return null === GV.renderId ? qV(VV, GV.baselineVersion, FV, kV) : `${VV}/${function(VV,GV,FV,kV){return`shaderPacks/${VV}/${GV}/${FV}-${kV}.webp`}(GV.packId,GV.renderId,FV,kV)}`
-    }
-
-    function qV(VV, GV, FV, kV) {
-      return `${VV}/${function(VV,GV,FV){return`shaderPacks/baseline/${VV}/${GV}-${FV}.webp`}(GV,FV,kV)}`
-    }
+    }()
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

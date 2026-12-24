@@ -1,159 +1,156 @@
 export const id = 352;
 export const ids = [352];
 export const modules = {
-  45202: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      RESET_AFTER_PICK_MS: () => tV,
-      WEBGPU_OFF_RESET_SKIP_VALUES: () => RV,
-      chromiumMajorOf: () => YV,
-      pageGpuClass: () => wV,
-      resetStaleWebGpuOff: () => OV,
-      scheduleWebGpuOffReset: () => AV,
-      webGpuOffResetSkip: () => gV
+  44536: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      BloxdInformation: () => Di
     });
-    var kV = FV(481),
-      iV = FV(2316),
-      lV = FV(983),
-      fV = FV(116),
-      KV = FV(862),
-      yV = FV(829),
-      IV = FV(831),
-      dV = FV(36),
-      XV = FV(817),
-      MV = FV(1072),
-      LV = FV(1066),
-      jV = FV(41648);
-    const RV = {
-        override: "skip:override",
-        webgl_holdback: "skip:webgl_holdback",
-        ios: "skip:ios",
-        win_old_chromium: "skip:win_old_chromium",
-        intel_gen9: "skip:intel_gen9",
-        old_intel: "skip:old_intel",
-        gpu_class_verdict: "skip:gpu_class_verdict",
-        webgl_family: "skip:webgl_family",
-        ld: "skip:gpu_class",
-        windows_intel_unprobed: "skip:windows_intel_unprobed",
-        windows_qualcomm: "skip:windows_qualcomm",
-        vega_igpu: "skip:vega_igpu",
-        unread: "skip:unread"
-      },
-      eV = 134;
+    var ei = Ui(1470),
+      Ri = Ui(80),
+      Wi = Ui(121),
+      mi = Ui(1939),
+      li = Ui(829),
+      Gi = Ui(1845),
+      Ii = Ui(1366);
+    const vi = (0, Ri.lazy)((() => Promise.all([Ui.e(193), Ui.e(708)]).then((() => Ui(10518))))),
+      Si = (0, Ri.lazy)((() => Ui.e(196).then((() => Ui(10535)))));
 
-    function gV(VV) {
-      if (VV.override()) return "override";
-      if (VV.heldBack()) return "webgl_holdback";
-      const GV = VV.os();
-      if ("ios" === GV) return "ios";
-      if ("windows" === GV) {
-        const GV = VV.chromiumMajor();
-        if (null !== GV && GV <= eV) return "win_old_chromium"
-      }
-      if (!0 === VV.stored(XV.Q)) return "intel_gen9";
-      const FV = VV.stored(XV.R);
-      if (!0 === FV || VV.oldIntelSeen()) return "old_intel";
-      const kV = VV.stored(XV.N);
-      if ("string" === typeof kV || !0 === kV) return "gpu_class_verdict";
-      if (!0 === VV.stored(XV.U)) return "webgl_family";
-      const iV = VV.gpuClass();
-      if (null === iV) return "unknown";
-      if (jV.e.has(iV) || "android_qualcomm" === iV && VV.androidApp()) return "ld";
-      if ("windows_intel_unknown" === iV && !1 !== FV) return "windows_intel_unprobed";
-      if ("windows" === GV && ("other" === iV || "windows_amd" === iV)) {
-        const GV = VV.gpuNames();
-        if (null === GV) return "unknown";
-        if ("other" === iV && "qualcomm" === (0, fV.normaliseGpuVendor)(GV.vendor)) return "windows_qualcomm";
-        const FV = (0, lV.l)(GV.renderer);
-        if ("windows_amd" === iV && void 0 !== FV && jV.d.has(FV)) return "vega_igpu"
-      }
-      return null
-    }
-
-    function YV(VV, GV) {
-      const FV = null === GV || void 0 === GV ? void 0 : GV.find((VV => {
-        let {
-          brand: GV
-        } = VV;
-        return "Chromium" === GV
-      }));
-      if (void 0 !== FV) {
-        const VV = Number.parseInt(FV.version, 10);
-        return Number.isFinite(VV) ? VV : null
-      }
-      if (/\b(Firefox|FxiOS|Edge)\//.test(VV)) return null;
-      const kV = /\bChrome\/(\d+)/.exec(VV);
-      return null === kV ? null : Number.parseInt(kV[1], 10)
-    }
-
-    function wV() {
-      var VV;
-      const GV = (0, yV.q)();
-      return "windows" === (0, fV.getOperatingSystem)() ? null === GV ? null : (0, lV.q)(GV) : (0, lV.m)(null !== (VV = null === GV || void 0 === GV ? void 0 : GV.vendor) && void 0 !== VV ? VV : "")
-    }
-    const oV = 2592e6;
-
-    function OV() {
-      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          override: () => null !== (0, jV.O)(),
-          heldBack: () => MV.h,
-          os: fV.getOperatingSystem,
-          chromiumMajor: () => {
-            var VV;
-            const GV = null === (VV = navigator.userAgentData) || void 0 === VV ? void 0 : VV.brands;
-            return YV(navigator.userAgent, GV)
-          },
-          stored: VV => dV.j.getItem(VV),
-          oldIntelSeen: IV.p,
-          gpuClass: wV,
-          androidApp: () => "mobileAndroid" === KV.siteUsed,
-          gpuNames: yV.q
-        },
-        GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const FV = dV.j.getItem(kV.ad);
-      if (null !== FV) return function(VV, GV) {
-        if ("object" !== typeof VV || null === VV) return null;
-        const {
-          at: FV,
-          reset: kV
-        } = VV;
-        if (!0 !== kV || "number" !== typeof FV || !Number.isFinite(FV) || GV - FV >= oV) return null;
-        return `after:${(0,LV.e)(GV-FV)}`
-      }(FV, GV);
-      const iV = !1 === dV.j.getItem(kV._c) && "nostamp" === (0, LV.g)(!1, GV);
-      if (iV) {
-        let GV;
-        try {
-          GV = gV(VV)
-        } catch {
-          GV = "unread"
-        }
-        if ("unknown" === GV) return GV;
-        if (null !== GV) return RV[GV];
-        dV.j.removeItem(kV._c), (0, LV.b)()
-      }
-      const lV = {
-        at: GV,
-        reset: iV
-      };
-      return dV.j.setItem(kV.ad, lV), iV ? "reset" : null
-    }
-    const tV = 2e4;
-    let qV = !1;
-
-    function AV() {
-      qV || (qV = !0, setTimeout((() => {
-        try {
-          const VV = OV();
-          null !== VV && (0, iV.f)({
-            id: "device.webgpu_off_reset",
-            value: VV
+    function Pi() {
+      return (0, Ii.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, Ii.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: "Security Exploit Bounty Program"
+        }), (0, Ii.jsx)("p", {
+          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
+        }), (0, Ii.jsx)("h3", {
+          children: "1. How to Report"
+        }), (0, Ii.jsxs)("p", {
+          children: ["Please follow the instructions on", " ", (0, Ii.jsx)("a", {
+            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "this form"
+          }), " ", "to report the exploit."]
+        }), (0, Ii.jsx)("h3", {
+          children: "2. Frequently Asked Questions"
+        }), (0, Ii.jsx)("p", {
+          children: (0, Ii.jsx)("b", {
+            children: "Q: When can I expect a response?"
           })
-        } catch (VV) {
-          console.error("The WebGPU setting's off reset failed", VV)
+        }), (0, Ii.jsx)("p", {
+          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
+        }), (0, Ii.jsx)("p", {
+          children: (0, Ii.jsx)("b", {
+            children: "Q: Can I remain anonymous?"
+          })
+        }), (0, Ii.jsx)("p", {
+          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
+        }), (0, Ii.jsx)("p", {
+          children: (0, Ii.jsx)("b", {
+            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
+          })
+        }), (0, Ii.jsx)("p", {
+          children: "A: Typically, only the first reporter will receive the reward."
+        }), (0, Ii.jsx)("p", {
+          children: (0, Ii.jsx)("b", {
+            children: "Q: What is out of scope?"
+          })
+        }), (0, Ii.jsxs)("p", {
+          children: ["A:", (0, Ii.jsxs)("ul", {
+            children: [(0, Ii.jsx)("li", {
+              children: "Social engineering / phishing"
+            }), (0, Ii.jsx)("li", {
+              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
+            }), (0, Ii.jsx)("li", {
+              children: "Use of stolen credentials"
+            }), (0, Ii.jsx)("li", {
+              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
+            }), (0, Ii.jsx)("li", {
+              children: "Non-security related bugs - please report in #report-a-bug in our discord"
+            })]
+          })]
+        }), (0, Ii.jsx)("p", {
+          children: (0, Ii.jsx)("b", {
+            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
+          })
+        }), (0, Ii.jsx)("p", {
+          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
+        })]
+      })
+    }
+
+    function Di() {
+      const {
+        t: ii
+      } = (0, ei.H)(), [ui, Ui] = (0, Ri.useState)("partnersAndCredits"), Di = {
+        partnersAndCredits: {
+          title: Wi.featureFlags.usePartnerLinks ? ii("homePage:partnersAndCredits") : ii("homePage:credits"),
+          content: (0, Ii.jsxs)(Ii.Fragment, {
+            children: [(0, Ii.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: Wi.featureFlags.usePartnerLinks ? ii("homePage:partnersAndCredits") : ii("homePage:credits")
+            }), Wi.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
+          })
+        },
+        bloxdIngameRules: {
+          title: ii("homePage:bloxdIngameRules"),
+          content: (0, Ii.jsxs)(Ii.Fragment, {
+            children: [(0, Ii.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: ii("homePage:bloxdIngameRules")
+            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. HyperRank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
+          })
+        },
+        privacyPolicy: {
+          title: ii("homePage:privacyPolicy"),
+          content: (0, Ii.jsx)(Ri.Suspense, {
+            fallback: null,
+            children: (0, Ii.jsx)(vi, {})
+          })
+        },
+        termsOfService: {
+          title: ii("homePage:termsOfService"),
+          content: (0, Ii.jsx)(Ri.Suspense, {
+            fallback: null,
+            children: (0, Ii.jsx)(Si, {})
+          })
+        },
+        securityExploitBounties: {
+          title: ii("homePage:securityExploitBounties"),
+          content: (0, Ii.jsx)(Pi, {})
         }
-      }), tV))
+      };
+      return (0, Ii.jsxs)("div", {
+        className: "BloxdInformation",
+        children: [(0, Ii.jsxs)("div", {
+          className: "BloxdInformationSectionList",
+          children: [Object.keys(Di).map((ei => (0, Ii.jsx)(mi.U, {
+            active: ui === ei,
+            onClick: () => {
+              Ui(ei)
+            },
+            children: ii(Di[ei].title)
+          }, ei))), Wi.featureFlags.usePartnerLinks && (0, Ii.jsx)(Ii.Fragment, {
+            children: (0, Ii.jsxs)(mi.U, {
+              onClick: () => {
+                window.open("https://www.crazygames.com/c/io")
+              },
+              children: [(0, Ii.jsx)(Gi.e, {
+                name: "arrow-up-right-from-square"
+              }), " Crazy Games"]
+            })
+          })]
+        }), (0, Ii.jsx)("div", {
+          className: "BloxdInformationContentWrapper",
+          children: Di[ui].content
+        }), (0, Ii.jsxs)("div", {
+          className: "BloxdInformationText",
+          children: ["SiteUsed: ", li.siteUsed, " | SubSiteUsed: ", li.subsiteUsed]
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

@@ -1,274 +1,253 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  42162: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => iV,
-      f: () => lV
+  13809: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      openRankBenefitPopup: () => Ni
     });
-    let kV = [];
+    var ei = Ui(1320),
+      Ri = Ui.n(ei),
+      Wi = Ui(80),
+      mi = Ui(413),
+      li = Ui(2076),
+      Gi = Ui(4397),
+      Ii = Ui(4990),
+      vi = Ui(1970),
+      Si = Ui(2696),
+      Pi = Ui(5180),
+      Di = Ui(1470),
+      Zi = Ui(1803),
+      Xi = Ui(1807),
+      Qi = Ui(4469),
+      zi = Ui(1939),
+      Yi = Ui(1397),
+      di = Ui(5624),
+      si = Ui(5551),
+      Oi = Ui(2691),
+      ti = Ui(2801),
+      Ti = Ui(4013),
+      qi = Ui(5168),
+      gi = Ui(13813),
+      ri = Ui(13822),
+      ki = Ui(2633),
+      ji = Ui(5928);
+    let ni = null;
+    var Vi = Ui(1366);
+    let Hi = null;
+    const Ei = 4;
 
-    function iV(VV) {
-      kV.push(VV)
-    }
-
-    function lV() {
-      for (let GV = 0; GV < kV.length; GV++) try {
-        kV[GV]()
-      } catch (VV) {
-        console.error("Error in a game reset callback:", VV)
-      }
-      kV = []
-    }
-  },
-  42489: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => wV,
-      e: () => YV,
-      h: () => eV,
-      i: () => gV
-    });
-    var kV = FV(42491),
-      iV = FV(42499);
-    const lV = "Plugin|SeasonPass|RewardsCredited",
-      fV = 40;
-    const KV = "Plugin|CreatorPurchases";
-    var yV = FV(13524),
-      IV = FV(42505),
-      dV = FV(4503),
-      XV = FV(2645),
-      MV = FV(1837),
-      LV = FV(42162),
-      jV = FV(27);
-    let RV = null;
-
-    function eV(VV) {
-      RV = VV
-    }
-
-    function gV() {
-      const VV = RV;
-      return RV = null, VV
-    }
-
-    function YV(VV) {
-      return "refetchCode" === VV || VV === kV.h || VV === kV.e || "devDownloadJson" === VV || VV.startsWith("Plugin")
-    }
-
-    function wV(VV, GV) {
-      if ("refetchCode" !== VV)
-        if (VV !== kV.h)
-          if (VV !== kV.e)
-            if ("Plugin|WorldBuilder|WorldLinked" !== VV)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== VV)
-                if (VV !== iV.h && VV !== iV.l && VV !== iV.e)
-                  if (VV !== IV.h)
-                    if (VV !== lV) {
-                      if (VV === KV) {
-                        if (null === (0, MV.b)().websocketUrl) return;
-                        let kV = !1;
-                        return (0, LV.d)((() => {
-                          kV = !0
-                        })), void Promise.all([FV.e(102), FV.e(101), FV.e(103), FV.e(99), FV.e(174)]).then((() => FV(54804))).then((VV => {
-                          let {
-                            onCreatorPurchaseGameMessage: FV
-                          } = VV;
-                          kV || FV(GV)
-                        })).catch((FV => {
-                          console.error(`Game message ${VV} failed`, FV);
-                          const iV = GV;
-                          kV || "prompt" !== iV.cpMsg || XV.gameBridge.send("answerCreatorPurchase", {
-                            xK: iV.cpPromptId,
-                            accepted: !1,
-                            sK: 0
-                          })
-                        }))
-                      }
-                      if (VV !== yV.j) Promise.all([FV.e(153), FV.e(149), FV.e(146)]).then((() => FV(54809))).then((FV => {
-                        let {
-                          runClientGameMessage: kV
-                        } = FV;
-                        kV(VV, GV)
-                      })).catch((GV => {
-                        console.error(`Game message ${VV} failed`, GV)
-                      }));
-                      else {
-                        const kV = (0, yV.d)(GV);
-                        if (null === kV) return;
-                        FV.e(262).then((() => FV(13515))).then((VV => {
-                          let {
-                            openRankBenefitPopup: GV
-                          } = VV;
-                          GV(kV)
-                        })).catch((GV => {
-                          console.error(`Game message ${VV} failed`, GV)
-                        }))
-                      }
-                    } else {
-                      const kV = function(VV) {
-                        if (!Array.isArray(VV)) return null;
-                        const GV = VV.filter((VV => "string" === typeof(null === VV || void 0 === VV ? void 0 : VV.name) && "number" === typeof(null === VV || void 0 === VV ? void 0 : VV.amount))).slice(0, fV).map((VV => {
-                          let {
-                            name: GV,
-                            amount: FV
-                          } = VV;
-                          return {
-                            name: GV,
-                            amount: FV
-                          }
-                        }));
-                        return GV.length > 0 ? GV : null
-                      }(GV);
-                      if (null === kV) return;
-                      FV.e(365).then((() => FV(54802))).then((VV => {
-                        let {
-                          openSeasonPassRewardsCreditedPopup: GV
-                        } = VV;
-                        GV(kV)
-                      })).catch((GV => {
-                        console.error(`Game message ${VV} failed`, GV)
-                      }))
-                    }
-      else(0, dV.d)() && Promise.all([FV.e(313), FV.e(307), FV.e(292)]).then((() => FV(44411))).then((VV => {
-        let {
-          achievementClientState: FV
-        } = VV;
-        FV.applyServerMessage(GV)
-      })).catch((VV => {
-        console.error("Achievements message failed", VV)
-      }));
-      else FV.e(364).then((() => FV(54799))).then((FV => {
-        let {
-          handleLobbyPromoMessage: kV
-        } = FV;
-        kV(VV, GV)
-      })).catch((GV => {
-        console.error(`Game message ${VV} failed`, GV)
-      }));
-      else jV.i.wX("showPetUi", GV);
-      else jV.i.wX("WorldLinkedSchematic", GV);
-      else jV.i.wX("codeBlockRun", GV);
-      else jV.i.wX("worldCodeCallbackActivity", GV);
-      else jV.i.wX("refetchCode")
-    }
-  },
-  42499: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => fV,
-      h: () => iV,
-      l: () => lV,
-      o: () => KV,
-      q: () => yV
-    });
-    var kV = FV(799);
-    const iV = "Plugin|LobbyPromo|Offer",
-      lV = "Plugin|LobbyPromo|Open",
-      fV = "Plugin|LobbyPromo|Close",
-      KV = "lobbyPromoShown";
-
-    function yV(VV) {
-      if (null === VV || "object" !== typeof VV) return null;
-      const GV = VV.pack;
-      return (0, kV.F)(GV) ? {
-        pack: GV
-      } : null
-    }
-  },
-  42505: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => iV,
-      h: () => kV,
-      l: () => KV
-    });
-    const kV = "Plugin|Achievements",
-      iV = 8,
-      lV = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function fV(VV) {
-      return "object" === typeof VV && null !== VV && !Array.isArray(VV)
-    }
-
-    function KV(VV) {
-      return fV(VV) && lV.includes(VV.achKind) ? VV : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  13524: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => yV,
-      g: () => fV,
-      j: () => kV
-    });
-    const kV = "Plugin|RankBenefits|Popup",
-      iV = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      lV = 32,
-      fV = 4e3,
-      KV = 200;
-
-    function yV(VV) {
-      if ("object" !== typeof VV || null === VV) return null;
+    function fi(ii) {
+      var ui, Ui;
+      let {
+        popup: ei,
+        placement: vi,
+        closePopup: Zi
+      } = ii;
       const {
-        benefit: GV,
-        titleKey: FV,
-        textKey: kV,
-        params: fV,
-        lapsed: yV,
-        textKeyNoPurchase: IV,
-        details: dV,
-        noteKey: XV,
-        onlyWhereSold: MV,
-        limitLine: LV
-      } = VV;
-      if (jV = GV, !iV.includes(jV) || "string" !== typeof FV || "string" !== typeof kV || "boolean" !== typeof yV) return null;
-      var jV;
-      const RV = {};
-      if ("object" === typeof fV && null !== fV)
-        for (const [iV, lV] of Object.entries(fV)) "string" !== typeof lV && "number" !== typeof lV || (RV[iV] = lV);
-      const eV = Array.isArray(dV) ? dV.filter((VV => "string" === typeof VV)).slice(0, lV) : [];
-      return {
-        benefit: GV,
-        titleKey: FV,
-        textKey: kV,
-        params: RV,
-        lapsed: yV,
-        ..."string" === typeof IV ? {
-          textKeyNoPurchase: IV
-        } : {},
-        ...eV.length > 0 ? {
-          details: eV
-        } : {},
-        ..."string" === typeof XV ? {
-          noteKey: XV
-        } : {},
-        ...!0 === MV ? {
-          onlyWhereSold: MV
-        } : {},
-        ..."string" === typeof LV && "" !== LV ? {
-          limitLine: LV.slice(0, KV)
-        } : {}
+        t: ri
+      } = (0, Di.H)(), {
+        userContext: ki
+      } = (0, Yi.d)(), ji = (0, Oi.d)(), ni = ki.getPlayerRanks().includes(mi.f.rank), Hi = (0, Wi.useRef)(ni), [fi, Ni] = (0, Wi.useState)(Si.subscriptionsSold), yi = ji && (0, Si.subscriptionsSold)() && fi, Ki = null !== (ui = ei.noteKey) && void 0 !== ui ? ui : ji ? function(ii) {
+        return "homes" !== ii.benefit ? null : "rankBenefit:homeLockedTitle" === ii.titleKey ? "rankBenefit:homeLockedHint" : ii.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(ei) : null, ci = ji && (0, li.g)(mi.f.id, Date.now()), oi = (0, si.d)(ci && yi), Fi = (0, si.c)(ji), xi = function(ii, ui) {
+        return null === ui ? `rankBenefitPopup:${ii}` : `rankBenefitPopup:${ii}:${ui}`
+      }(ei.benefit, vi), ai = ji ? yi || !ci ? "cancel" : "content" : "confirm";
+
+      function Ai() {
+        const ii = Gi.k.id;
+        (0, gi.d)(Zi, {
+          productId: ii,
+          logIn: (ii, ui) => {
+            (0, Ti.r)(ei.benefit, xi), (0, Pi.f)(ii, ui)
+          },
+          source: xi,
+          doneValue: "self:superRank",
+          pointerKey: "rankBenefitBuy",
+          failedPointerKey: "rankBenefitBuyFailed",
+          onRefused: ui => {
+            ui === Ii.e.rankTierNotSold && (0, qi.e)(ii)
+          }
+        })
       }
+      return (0, Wi.useEffect)((() => {
+        ni && !Hi.current && Zi(), Hi.current = ni
+      }), [ni, Zi]), (0, Vi.jsxs)(Xi.j, {
+        className: "RankBenefitPopup",
+        title: ei.titleKey,
+        subtitle: ji ? ei.textKey : null !== (Ui = ei.textKeyNoPurchase) && void 0 !== Ui ? Ui : ei.textKey,
+        textOpts: {
+          title: ei.params,
+          subtitle: ei.params
+        },
+        confirm: ji ? void 0 : {
+          text: "general:ok",
+          onClick: Zi
+        },
+        padStartsOn: ai,
+        cancel: ji ? {
+          text: "rankBenefit:notNow",
+          onClick: Zi
+        } : void 0,
+        footer: ji && (0, Vi.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            Zi(), (0, Ti.r)(ei.benefit, xi)
+          },
+          children: ri("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, Vi.jsx)(ti.b, {
+          className: "RankBenefitPopupLogo"
+        }), ei.details && (0, Vi.jsx)("ul", {
+          className: Ri()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: ei.details.length > Ei
+          }),
+          children: ei.details.map((ii => (0, Vi.jsx)("li", {
+            children: ii
+          }, ii)))
+        }), Ki && (0, Vi.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: ri(Ki, ei.params)
+        }), ji && (0, Vi.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, Vi.jsx)(di.d, {
+            onOfferedChange: Ni,
+            gold: !0,
+            source: xi,
+            inPopup: !0,
+            lapsed: ei.lapsed,
+            prefetch: !0
+          }), oi && (0, Vi.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, Vi.jsx)(si.b, {
+              days: Gi.k.product.days,
+              price: Gi.k.price,
+              onClick: Ai
+            })
+          }), ci && !oi && (0, Vi.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, Vi.jsxs)(zi.f, {
+              className: Ri()({
+                GemSalientB: Fi
+              }),
+              padDefaultFocus: "content" === ai,
+              touchPressOn: "pointerup",
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
+              },
+              onClick: Ai,
+              children: [(0, Vi.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: ri("store:buyDays", {
+                  days: Gi.k.product.days
+                })
+              }), (0, Vi.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, Vi.jsx)(Qi.h, {
+                  amount: Gi.k.price
+                })]
+              })]
+            })
+          })]
+        })]
+      })
+    }
+
+    function Ni(ii) {
+      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Ui = function(ii, ui, Ui) {
+        return null !== ui || ii.onlyWhereSold && !Ui() ? void 0 !== ii.limitLine && ui !== ii.benefit ? {
+          kind: "line",
+          line: ii.limitLine
+        } : {
+          kind: "drop"
+        } : {
+          kind: "open"
+        }
+      }(ii, Hi, Oi.c);
+      if ("open" !== Ui.kind) return void("line" === Ui.kind && function(ii) {
+        var ui;
+        ji.c.addMessage({
+          content: [ii]
+        });
+        const Ui = null !== (ui = ki.e.get("middleTextLower")) && void 0 !== ui ? ui : "";
+        let ei = Ui;
+        null !== ni && (clearTimeout(ni.timer), Ui === ni.line && (ei = ni.replaced)), ki.e.apply({
+          middleTextLower: ii
+        });
+        const Ri = setTimeout((() => {
+          ni = null, ki.e.get("middleTextLower") === ii && ki.e.apply({
+            middleTextLower: ei
+          })
+        }), ri.g);
+        ni = {
+          line: ii,
+          replaced: ei,
+          timer: Ri
+        }
+      }(Ui.line));
+      Hi = ii.benefit, (0, vi.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: ii.benefit
+      });
+      Zi.NotificationProvider.showCustomPopup({
+        body: Ui => (0, Vi.jsx)(fi, {
+          popup: ii,
+          placement: ui,
+          closePopup: Ui
+        }),
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
+        disableExitButton: !0,
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        Hi = null
+      }))
     }
   },
-  42491: (VV, GV, FV) => {
-    function kV(VV) {
-      return "error" === VV || "notStarted" === VV
-    }
-    FV.d(GV, {
-      e: () => yV,
-      h: () => KV,
-      i: () => lV,
-      k: () => fV,
-      n: () => kV,
-      q: () => iV
+  13813: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => vi
     });
-    const iV = {
-        logs: "worldCodeLogsInChat",
-        errors: "worldCodeErrorsInChat"
-      },
-      lV = "init";
-    const fV = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      KV = "worldCodeCallbackActivity",
-      yV = "codeBlockRun"
+    var ei = Ui(1970),
+      Ri = Ui(1598),
+      Wi = Ui(1803),
+      mi = Ui(4941),
+      li = Ui(4993),
+      Gi = Ui(5172);
+    let Ii = !1;
+
+    function vi(ii, ui) {
+      Ii ? ii() : ((0, Ri.C)(ui.pointerKey), ii(), async function(ii) {
+        let {
+          productId: ui,
+          logIn: Ui,
+          source: vi,
+          doneValue: Si,
+          pointerKey: Pi,
+          failedPointerKey: Di,
+          onRefused: Zi
+        } = ii;
+        Ii = !0;
+        try {
+          const ii = await (0, li.j)(ui, null, Ui, vi);
+          if (!ii) return;
+          const Ri = await mi.premiumCurrencyWalletStore.purchase(ui, null, ii, vi);
+          if (null !== Ri) return null === Zi || void 0 === Zi || Zi(Ri), void Wi.NotificationProvider.showAlertPopup({
+            title: Ri,
+            confirmText: "general:ok",
+            unlockPointerKey: Di
+          });
+          (0, ei.reportAnalyticsClick)({
+            id: "store.purchase_done",
+            value: Si
+          }), (0, Gi.c)(ui)
+        } finally {
+          Ii = !1, (0, Ri.y)(Pi)
+        }
+      }(ui))
+    }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

@@ -1,106 +1,106 @@
-export const id = 92;
-export const ids = [84, 92, 129];
+export const id = 93;
+export const ids = [85, 93, 133];
 export const modules = {
-  39241: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => lV,
-      f: () => fV,
-      j: () => yV,
-      n: () => IV,
-      p: () => KV
+  39276: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Wi,
+      c: () => mi,
+      g: () => Gi,
+      k: () => Ii,
+      n: () => li
     });
-    var kV = FV(116),
-      iV = FV(2435);
-    const lV = ".bloxdreplay",
-      fV = "application/octet-stream";
+    var ei = Ui(121),
+      Ri = Ui(2373);
+    const Wi = ".bloxdreplay",
+      mi = "application/octet-stream";
 
-    function KV() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${lV}`
+    function li() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${Wi}`
     }
 
-    function yV() {
-      return !(0, kV.isMobileApp)()
+    function Gi() {
+      return !(0, ei.isMobileApp)()
     }
 
-    function IV(VV) {
-      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KV();
-      return (0, iV.c)(new Blob([VV], {
-        type: fV
-      }), GV), GV
+    function Ii(ii) {
+      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : li();
+      return (0, Ri.c)(new Blob([ii], {
+        type: mi
+      }), ui), ui
     }
   },
-  42666: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => XV,
-      i: () => MV
+  42650: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Si,
+      c: () => Pi
     });
-    var kV = FV(472),
-      iV = FV(36),
-      lV = FV(10210);
-    const fV = "replayFileKeptForReload",
-      KV = "replayFileKeptForReloadAt",
-      yV = "replayFileKeptForReloadTab",
-      IV = 3e5,
-      dV = 5e3;
-    async function XV(VV, GV) {
-      const FV = Date.now(),
-        lV = {
-          at: FV,
-          bytes: VV,
-          source: GV
+    var ei = Ui(458),
+      Ri = Ui(45),
+      Wi = Ui(10435);
+    const mi = "replayFileKeptForReload",
+      li = "replayFileKeptForReloadAt",
+      Gi = "replayFileKeptForReloadTab",
+      Ii = 3e5,
+      vi = 5e3;
+    async function Si(ii, ui) {
+      const Ui = Date.now(),
+        Wi = {
+          at: Ui,
+          bytes: ii,
+          source: ui
         },
-        IV = await Promise.race([(async () => await iV.g.setItem(KV, FV) && iV.g.setItem(fV, lV))(), (0, kV.J)(dV).then((() => !1))]);
-      IV || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
-      const XV = {
-        at: FV,
-        tX: IV
+        Ii = await Promise.race([(async () => await Ri.g.setItem(li, Ui) && Ri.g.setItem(mi, Wi))(), (0, ei.I)(vi).then((() => !1))]);
+      Ii || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
+      const Si = {
+        at: Ui,
+        OS: Ii
       };
-      iV.m.setItem(yV, XV)
+      Ri.l.setItem(Gi, Si)
     }
-    async function MV() {
-      var VV;
-      const GV = iV.m.getItem(yV);
-      null !== GV && iV.m.removeItem(yV);
-      const FV = Date.now(),
-        kV = await iV.g.getItem(KV),
-        dV = null !== GV && FV - GV.at <= IV,
-        XV = null !== GV && kV === GV.at;
-      let MV = null;
-      if (null !== kV && (XV || ("number" !== typeof kV || FV - kV > IV)) && (MV = dV && XV && GV.tX ? await iV.g.getItem(fV) : null, await Promise.all([iV.g.removeItem(KV), iV.g.removeItem(fV)])), !dV) return null;
-      if ((null === (VV = MV) || void 0 === VV ? void 0 : VV.at) !== GV.at) throw new Error(lV.b.replayNotKept.text);
+    async function Pi() {
+      var ii;
+      const ui = Ri.l.getItem(Gi);
+      null !== ui && Ri.l.removeItem(Gi);
+      const Ui = Date.now(),
+        ei = await Ri.g.getItem(li),
+        vi = null !== ui && Ui - ui.at <= Ii,
+        Si = null !== ui && ei === ui.at;
+      let Pi = null;
+      if (null !== ei && (Si || ("number" !== typeof ei || Ui - ei > Ii)) && (Pi = vi && Si && ui.OS ? await Ri.g.getItem(mi) : null, await Promise.all([Ri.g.removeItem(li), Ri.g.removeItem(mi)])), !vi) return null;
+      if ((null === (ii = Pi) || void 0 === ii ? void 0 : ii.at) !== ui.at) throw new Error(Wi.c.replayNotKept.text);
       return {
-        bytes: MV.bytes,
-        source: MV.source
+        bytes: Pi.bytes,
+        source: Pi.source
       }
     }
   },
-  42664: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => kV,
-      d: () => lV,
-      f: () => iV
+  42643: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => ei,
+      h: () => Wi,
+      j: () => Ri
     });
-    const kV = [9];
+    const ei = [9];
 
-    function iV(VV) {
-      return kV.includes(VV)
+    function Ri(ii) {
+      return ei.includes(ii)
     }
 
-    function lV(VV) {
-      return null !== VV && VV >= 3 && VV < kV[0]
+    function Wi(ii) {
+      return null !== ii && ii >= 3 && ii < ei[0]
     }
   },
-  10210: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => fV,
-      e: () => IV,
-      g: () => dV,
-      h: () => yV
+  10435: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => mi,
+      d: () => Ii,
+      h: () => vi,
+      j: () => Gi
     });
-    var kV = FV(27);
-    const iV = 1500,
-      lV = 1e3,
-      fV = {
+    var ei = Ui(31);
+    const Ri = 1500,
+      Wi = 1e3,
+      mi = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -209,232 +209,232 @@ export const modules = {
           type: "Error"
         }
       },
-      KV = new Set(Object.values(fV).filter((VV => "Error" === VV.type)).map((VV => VV.text)));
+      li = new Set(Object.values(mi).filter((ii => "Error" === ii.type)).map((ii => ii.text)));
 
-    function yV(VV) {
-      return VV instanceof Error && KV.has(VV.message) ? VV.message : void 0
+    function Gi(ii) {
+      return ii instanceof Error && li.has(ii.message) ? ii.message : void 0
     }
 
-    function IV(VV) {
-      kV.i.wX("hideBottomMessage", VV.text)
+    function Ii(ii) {
+      ei.h.dS("hideBottomMessage", ii.text)
     }
 
-    function dV(VV) {
-      var GV;
-      const FV = null !== (GV = VV.timeoutMs) && void 0 !== GV ? GV : "Error" === VV.type ? iV : lV;
-      kV.i.wX("showBottomMessage", {
-        message: VV.text,
-        timeoutLength: FV,
-        type: VV.type
+    function vi(ii) {
+      var ui;
+      const Ui = null !== (ui = ii.timeoutMs) && void 0 !== ui ? ui : "Error" === ii.type ? Ri : Wi;
+      ei.h.dS("showBottomMessage", {
+        message: ii.text,
+        timeoutLength: Ui,
+        type: ii.type
       })
     }
   },
-  7941: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      Howl: () => iV.Howl,
-      Howler: () => iV.Howler,
-      howlerOutput: () => yV,
-      howlerResumed: () => qV,
-      musicOutput: () => oV,
-      readyAudioContext: () => TV,
-      resumeHowler: () => tV,
-      whenAudioOutput: () => eV
+  8195: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      Howl: () => Ri.Howl,
+      Howler: () => Ri.Howler,
+      howlerOutput: () => Gi,
+      howlerResumed: () => Ti,
+      musicOutput: () => si,
+      readyAudioContext: () => gi,
+      resumeHowler: () => ti,
+      whenAudioOutput: () => Qi
     });
-    var kV, iV = FV(7950),
-      lV = FV(1194),
-      fV = FV(7243);
-    const KV = iV.Howler,
-      yV = KV;
+    var ei, Ri = Ui(8198),
+      Wi = Ui(1153),
+      mi = Ui(7481);
+    const li = Ri.Howler,
+      Gi = li;
 
-    function IV() {
-      var VV, GV;
-      if (KV.ctx || !KV.usingWebAudio || "undefined" === typeof AudioContext || !(0, fV.l)()) return;
-      const FV = navigator.audioSession;
-      let kV;
-      "auto" === (null === FV || void 0 === FV ? void 0 : FV.type) && (FV.type = "ambient");
+    function Ii() {
+      var ii, ui;
+      if (li.ctx || !li.usingWebAudio || "undefined" === typeof AudioContext || !(0, mi.f)()) return;
+      const Ui = navigator.audioSession;
+      let ei;
+      "auto" === (null === Ui || void 0 === Ui ? void 0 : Ui.type) && (Ui.type = "ambient");
       try {
-        kV = new AudioContext({
+        ei = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const iV = kV.createGain();
-      iV.gain.setValueAtTime(KV._muted ? 0 : null !== (VV = KV._volume) && void 0 !== VV ? VV : 1, kV.currentTime), iV.connect(kV.destination), KV.ctx = kV, KV.masterGain = iV, null === (GV = KV._setup) || void 0 === GV || GV.call(KV)
+      const Ri = ei.createGain();
+      Ri.gain.setValueAtTime(li._muted ? 0 : null !== (ii = li._volume) && void 0 !== ii ? ii : 1, ei.currentTime), Ri.connect(ei.destination), li.ctx = ei, li.masterGain = Ri, null === (ui = li._setup) || void 0 === ui || ui.call(li)
     }
-    KV._mobileUnloaded = !0;
-    const dV = KV.volume.bind(iV.Howler);
-    KV.volume = function() {
-      return IV(), dV(...arguments)
+    li._mobileUnloaded = !0;
+    const vi = li.volume.bind(Ri.Howler);
+    li.volume = function() {
+      return Ii(), vi(...arguments)
     };
-    const XV = KV.mute.bind(iV.Howler);
-    KV.mute = VV => (IV(), XV(VV));
-    const MV = iV.Howl.prototype,
-      LV = MV.init;
-    MV.init = function(VV) {
-      return IV(), LV.call(this, VV)
+    const Si = li.mute.bind(Ri.Howler);
+    li.mute = ii => (Ii(), Si(ii));
+    const Pi = Ri.Howl.prototype,
+      Di = Pi.init;
+    Pi.init = function(ii) {
+      return Ii(), Di.call(this, ii)
     };
-    let jV = [];
-    const RV = KV._setup;
+    let Zi = [];
+    const Xi = li._setup;
 
-    function eV(VV) {
-      KV.ctx && KV.masterGain ? VV() : jV.push(VV)
+    function Qi(ii) {
+      li.ctx && li.masterGain ? ii() : Zi.push(ii)
     }
 
-    function gV() {
-      for (; KV._html5AudioPool.length < KV.html5PoolSize;) {
-        const VV = new Audio;
-        VV._unlocked = !0, KV._releaseHtml5Audio(VV)
+    function zi() {
+      for (; li._html5AudioPool.length < li.html5PoolSize;) {
+        const ii = new Audio;
+        ii._unlocked = !0, li._releaseHtml5Audio(ii)
       }
-      for (const GV of KV._howls)
-        if (!GV._webAudio)
-          for (const FV of GV._getSoundIds()) {
-            var VV;
-            const kV = null === (VV = GV._soundById(FV)) || void 0 === VV ? void 0 : VV._node;
-            kV && !kV._unlocked && (kV._unlocked = !0, kV.load())
+      for (const ui of li._howls)
+        if (!ui._webAudio)
+          for (const Ui of ui._getSoundIds()) {
+            var ii;
+            const ei = null === (ii = ui._soundById(Ui)) || void 0 === ii ? void 0 : ii._node;
+            ei && !ei._unlocked && (ei._unlocked = !0, ei.load())
           }
     }
-    KV._setup = function() {
-      if (null === RV || void 0 === RV || RV.call(this), KV.ctx && KV.masterGain && jV.length > 0) {
-        const GV = jV;
-        jV = [];
-        for (const FV of GV) try {
-          FV()
-        } catch (VV) {
-          console.error("Audio output waiter failed", VV)
+    li._setup = function() {
+      if (null === Xi || void 0 === Xi || Xi.call(this), li.ctx && li.masterGain && Zi.length > 0) {
+        const ui = Zi;
+        Zi = [];
+        for (const Ui of ui) try {
+          Ui()
+        } catch (ii) {
+          console.error("Audio output waiter failed", ii)
         }
       }
-    }, (0, fV.l)() && (KV._unlockAudio = () => {
-      const VV = KV.ctx;
-      if (KV._audioUnlocked || !VV) return;
-      KV.autoUnlock = !1;
-      const GV = VV.createBuffer(1, 1, 22050);
-      KV._scratchBuffer = GV;
-      const FV = new AbortController;
-      let kV = "afterPaint";
-      const iV = () => {
-          var kV;
-          if (KV._audioUnlocked) return;
-          null === (kV = KV._autoResume) || void 0 === kV || kV.call(KV);
-          const iV = VV.createBufferSource();
-          iV.buffer = GV, iV.connect(VV.destination), iV.start(0), VV.resume().catch((() => {})), iV.onended = () => {
-            iV.disconnect(0), KV._audioUnlocked = !0, FV.abort();
-            for (const VV of KV._howls) VV._emit("unlock")
+    }, (0, mi.f)() && (li._unlockAudio = () => {
+      const ii = li.ctx;
+      if (li._audioUnlocked || !ii) return;
+      li.autoUnlock = !1;
+      const ui = ii.createBuffer(1, 1, 22050);
+      li._scratchBuffer = ui;
+      const Ui = new AbortController;
+      let ei = "afterPaint";
+      const Ri = () => {
+          var ei;
+          if (li._audioUnlocked) return;
+          null === (ei = li._autoResume) || void 0 === ei || ei.call(li);
+          const Ri = ii.createBufferSource();
+          Ri.buffer = ui, Ri.connect(ii.destination), Ri.start(0), ii.resume().catch((() => {})), Ri.onended = () => {
+            Ri.disconnect(0), li._audioUnlocked = !0, Ui.abort();
+            for (const ii of li._howls) ii._emit("unlock")
           }
         },
-        yV = () => {
-          gV(), iV()
+        Gi = () => {
+          zi(), Ri()
         },
-        IV = GV => {
-          if (gV(), "inTap" === kV) {
-            if ("running" === VV.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), iV()
-          } else "afterPaint" === kV && (kV = "queued", (0, lV.e)(GV.timeStamp, (() => {
-            kV = "inTap", iV()
+        Ii = ui => {
+          if (zi(), "inTap" === ei) {
+            if ("running" === ii.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Ri()
+          } else "afterPaint" === ei && (ei = "queued", (0, Wi.b)(ui.timeStamp, (() => {
+            ei = "inTap", Ri()
           })))
         };
-      for (const lV of ["touchstart", "touchend"]) document.addEventListener(lV, yV, {
+      for (const Wi of ["touchstart", "touchend"]) document.addEventListener(Wi, Gi, {
         capture: !0,
-        signal: FV.signal
+        signal: Ui.signal
       });
-      for (const lV of fV.e) document.addEventListener(lV, IV, {
+      for (const Wi of mi.b) document.addEventListener(Wi, Ii, {
         capture: !0,
-        signal: FV.signal
+        signal: Ui.signal
       })
     });
-    let YV = 0;
-    const wV = null === (kV = KV._autoSuspend) || void 0 === kV ? void 0 : kV.bind(iV.Howler);
+    let Yi = 0;
+    const di = null === (ei = li._autoSuspend) || void 0 === ei ? void 0 : ei.bind(Ri.Howler);
 
-    function oV() {
-      TV();
+    function si() {
+      gi();
       const {
-        ctx: VV,
-        masterGain: GV
-      } = KV;
-      return VV && GV ? {
-        ctx: VV,
-        destination: GV,
-        holdAwake: VV => {
-          var GV, FV;
-          (YV += VV ? 1 : -1, VV) ? null === (GV = KV._autoResume) || void 0 === GV || GV.call(KV): null === (FV = KV._autoSuspend) || void 0 === FV || FV.call(KV)
+        ctx: ii,
+        masterGain: ui
+      } = li;
+      return ii && ui ? {
+        ctx: ii,
+        destination: ui,
+        holdAwake: ii => {
+          var ui, Ui;
+          (Yi += ii ? 1 : -1, ii) ? null === (ui = li._autoResume) || void 0 === ui || ui.call(li): null === (Ui = li._autoSuspend) || void 0 === Ui || Ui.call(li)
         },
         sleep: () => {
-          var GV;
-          if (YV > 0 || "suspending" === KV.state || "running" !== VV.state) return;
-          OV(), null === (GV = KV._autoSuspend) || void 0 === GV || GV.call(KV);
-          const FV = KV._suspendTimer;
-          if (null === FV || void 0 === FV) return;
-          clearTimeout(FV), KV._suspendTimer = null, KV.state = "suspending";
-          const kV = () => {
-            var VV, GV;
-            (KV.state = "suspended", KV._resumeAfterSuspend) && (delete KV._resumeAfterSuspend, null === (VV = KV._autoResume) || void 0 === VV || VV.call(KV), null === (GV = KV._autoSuspend) || void 0 === GV || GV.call(KV))
+          var ui;
+          if (Yi > 0 || "suspending" === li.state || "running" !== ii.state) return;
+          Oi(), null === (ui = li._autoSuspend) || void 0 === ui || ui.call(li);
+          const Ui = li._suspendTimer;
+          if (null === Ui || void 0 === Ui) return;
+          clearTimeout(Ui), li._suspendTimer = null, li.state = "suspending";
+          const ei = () => {
+            var ii, ui;
+            (li.state = "suspended", li._resumeAfterSuspend) && (delete li._resumeAfterSuspend, null === (ii = li._autoResume) || void 0 === ii || ii.call(li), null === (ui = li._autoSuspend) || void 0 === ui || ui.call(li))
           };
-          VV.suspend().then(kV, kV)
+          ii.suspend().then(ei, ei)
         },
-        wake: tV
+        wake: ti
       } : null
     }
 
-    function OV() {
-      KV._suspendTimer && (clearTimeout(KV._suspendTimer), KV._suspendTimer = null)
+    function Oi() {
+      li._suspendTimer && (clearTimeout(li._suspendTimer), li._suspendTimer = null)
     }
 
-    function tV() {
-      const VV = KV.ctx;
-      if (VV && "running" !== VV.state) {
-        if ("suspending" === KV.state) return KV._resumeAfterSuspend = !0, void VV.resume().catch((() => {}));
-        OV(), VV.resume().then(AV, (() => {}))
+    function ti() {
+      const ii = li.ctx;
+      if (ii && "running" !== ii.state) {
+        if ("suspending" === li.state) return li._resumeAfterSuspend = !0, void ii.resume().catch((() => {}));
+        Oi(), ii.resume().then(qi, (() => {}))
       }
     }
 
-    function qV() {
-      "suspending" !== KV.state ? AV() : KV._resumeAfterSuspend = !0
+    function Ti() {
+      "suspending" !== li.state ? qi() : li._resumeAfterSuspend = !0
     }
 
-    function AV() {
-      var VV;
-      KV.state = "running";
-      for (const GV of KV._howls) GV._emit("resume");
-      null === (VV = KV._autoSuspend) || void 0 === VV || VV.call(KV)
+    function qi() {
+      var ii;
+      li.state = "running";
+      for (const ui of li._howls) ui._emit("resume");
+      null === (ii = li._autoSuspend) || void 0 === ii || ii.call(li)
     }
 
-    function TV() {
-      var VV;
-      (KV.volume(), KV.ctx && KV.autoUnlock) && (null === (VV = KV._unlockAudio) || void 0 === VV || VV.call(KV))
+    function gi() {
+      var ii;
+      (li.volume(), li.ctx && li.autoUnlock) && (null === (ii = li._unlockAudio) || void 0 === ii || ii.call(li))
     }
-    wV && (KV._autoSuspend = () => YV > 0 ? iV.Howler : wV()), Promise.all([FV.e(260), FV.e(259)]).then((() => FV(13498))).catch((VV => {
-      console.error("Button click sound failed to load", VV)
+    di && (li._autoSuspend = () => Yi > 0 ? Ri.Howler : di()), Promise.all([Ui.e(262), Ui.e(261)]).then((() => Ui(13785))).catch((ii => {
+      console.error("Button click sound failed to load", ii)
     }))
   },
-  54010: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => kV,
-      h: () => iV
+  54312: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => ei,
+      g: () => Ri
     });
-    const kV = ["recording", "freecam", "keyframe"];
+    const ei = ["recording", "freecam", "keyframe"];
 
-    function iV() {
-      const VV = crypto.getRandomValues(new Uint32Array(2));
-      return BigInt(VV[1]) << 32n | BigInt(VV[0])
+    function Ri() {
+      const ii = crypto.getRandomValues(new Uint32Array(2));
+      return BigInt(ii[1]) << 32n | BigInt(ii[0])
     }
   },
-  65171: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      HOLD_TIMEOUT_MS: () => IV,
-      ReplayViewer: () => XV
+  65227: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      HOLD_TIMEOUT_MS: () => Ii,
+      ReplayViewer: () => Si
     });
-    var kV = FV(10210),
-      iV = FV(42666),
-      lV = FV(42664),
-      fV = FV(7256),
-      KV = FV(7861),
-      yV = FV(54010);
-    const IV = 1e4,
-      dV = new Set(["DL"]);
-    class XV {
-      constructor(VV) {
-        var GV;
-        this.deps = VV, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (GV = VV.now) && void 0 !== GV ? GV : () => performance.now()
+    var ei = Ui(10435),
+      Ri = Ui(42650),
+      Wi = Ui(42643),
+      mi = Ui(7492),
+      li = Ui(8120),
+      Gi = Ui(54312);
+    const Ii = 1e4,
+      vi = new Set(["DD"]);
+    class Si {
+      constructor(ii) {
+        var ui;
+        this.deps = ii, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.followEntityId = null, this.lastView = null, this.now = void 0, this.now = null !== (ui = ii.now) && void 0 !== ui ? ui : () => performance.now()
       }
       get inPlayback() {
         return this.playback
@@ -443,7 +443,7 @@ export const modules = {
         return this.lastView
       }
       get isOpen() {
-        return null !== this.lastView && this.lastView.state !== KV.yd.None
+        return null !== this.lastView && this.lastView.state !== li.Jd.None
       }
       get keyframes() {
         return this.deps.client.keyframes()
@@ -455,116 +455,121 @@ export const modules = {
         return null !== this.pendingSave
       }
       get saveRefusal() {
-        return this.cropping ? kV.b.cropBusy.text : null
+        return this.cropping ? ei.c.cropBusy.text : null
       }
       get cropping() {
         return this.cropAsked || this.cropRunning
       }
-      async open(VV, GV) {
-        var FV, lV, fV, yV;
+      async open(ii, ui) {
+        var Ui, Wi, mi, Gi, Ii;
         const {
-          client: IV
+          client: vi
         } = this.deps;
         if (!this.playback) {
-          if (!IV.setPlayback(!0)) throw new Error(kV.b.cantOpen.text);
+          if (!vi.setPlayback(!0)) throw new Error(ei.c.cantOpen.text);
           this.playback = !0, this.deps.onChange()
         }
         this.hold("opening"), this.loadingOpens++;
-        const dV = this.epoch;
-        let XV;
+        const Si = this.epoch;
+        let Pi;
         try {
-          var MV;
-          XV = await IV.open(VV, (() => (0, iV.e)(VV, GV)), null !== (MV = GV.followEntityId) && void 0 !== MV ? MV : null)
+          var Di;
+          Pi = await vi.open(ii, (() => (0, Ri.b)(ii, ui)), null !== (Di = ui.followEntityId) && void 0 !== Di ? Di : null)
         } finally {
           this.loadingOpens--
         }
-        if (dV !== this.epoch && "reloading" !== XV) throw new Error(kV.b.coreStopped.text);
-        if ("opening" !== XV) {
+        if (Si !== this.epoch && "reloading" !== Pi) throw new Error(ei.c.coreStopped.text);
+        if ("opening" !== Pi) {
           this.opening || 0 !== this.loadingOpens || this.release("opening");
-          const VV = function(VV) {
-            switch (VV) {
+          const ii = function(ii) {
+            switch (ii) {
               case "reloading":
                 return null;
               case "stopped":
-              case KV.pd.ModuleTrap:
-                return kV.b.coreStopped;
-              case KV.pd.ModuleLoad:
-                return kV.b.viewerLoadFailed;
-              case KV.pd.TooLarge:
-                return kV.b.cantOpen
+              case li.Ad.ModuleTrap:
+                return ei.c.coreStopped;
+              case li.Ad.ModuleLoad:
+                return ei.c.viewerLoadFailed;
+              case li.Ad.TooLarge:
+                return ei.c.cantOpen
             }
-          }(XV);
-          if (null === VV) return;
-          throw new Error(VV.text)
+          }(Pi);
+          if (null === ii) return;
+          throw new Error(ii.text)
         }
-        return this.rejectSave(new Error(kV.b.saveClosed.text)), this.fileName = null !== (FV = null !== (lV = GV.fileName) && void 0 !== lV ? lV : null === (fV = GV.fileHandle) || void 0 === fV ? void 0 : fV.name) && void 0 !== FV ? FV : null, this.fileHandle = null !== (yV = GV.fileHandle) && void 0 !== yV ? yV : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((VV, GV) => {
+        return this.rejectSave(new Error(ei.c.saveClosed.text)), this.fileName = null !== (Ui = null !== (Wi = ui.fileName) && void 0 !== Wi ? Wi : null === (mi = ui.fileHandle) || void 0 === mi ? void 0 : mi.name) && void 0 !== Ui ? Ui : null, this.fileHandle = null !== (Gi = ui.fileHandle) && void 0 !== Gi ? Gi : null, this.followEntityId = null !== (Ii = ui.followEntityId) && void 0 !== Ii ? Ii : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((ii, ui) => {
           this.pendingOpen = {
-            resolve: VV,
-            reject: GV
+            resolve: ii,
+            reject: ui
           }
         }))
       }
       play() {
-        this.holds.has("DL") || this.deps.client.play()
+        this.holds.has("DD") || this.deps.client.play()
       }
       pause() {
         this.deps.client.pause()
       }
       holdForShaderPackFailure() {
-        this.isOpen && this.pause(), this.hold("DL")
+        this.isOpen && this.pause(), this.hold("DD")
       }
-      seek(VV) {
-        let GV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const FV = this.lastView;
-        null !== FV && (GV || VV < FV.PX) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(VV, GV)
+      seek(ii) {
+        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Ui = this.lastView;
+        null !== Ui && (ui || ii < Ui.xS) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(ii, ui)
       }
-      setSpeed(VV) {
-        this.deps.client.setSpeed(VV)
+      setSpeed(ii) {
+        this.deps.client.setSpeed(ii)
       }
-      setCameraMode(VV) {
-        this.deps.client.setCameraMode(VV)
+      setCameraMode(ii) {
+        this.deps.client.setCameraMode(ii)
       }
       cycleCameraMode() {
-        const VV = this.lastView;
-        null !== VV && VV.state !== KV.yd.None && this.setCameraMode(yV.d[(yV.d.indexOf(VV.cameraMode) + 1) % yV.d.length])
+        const ii = this.lastView;
+        null !== ii && ii.state !== li.Jd.None && this.setCameraMode(Gi.c[(Gi.c.indexOf(ii.cameraMode) + 1) % Gi.c.length])
       }
       addKeyframe() {
         this.edited(this.deps.client.addKeyframe())
       }
-      setKeyframe(VV) {
-        this.edited(this.deps.client.setKeyframe(VV))
+      setKeyframe(ii) {
+        this.edited(this.deps.client.setKeyframe(ii))
       }
-      moveKeyframe(VV, GV) {
-        this.edited(this.deps.client.moveKeyframe(VV, GV))
+      moveKeyframe(ii, ui) {
+        this.edited(this.deps.client.moveKeyframe(ii, ui))
       }
-      deleteKeyframes(VV, GV) {
-        this.edited(this.deps.client.deleteKeyframes(VV, GV))
+      deleteKeyframes(ii, ui) {
+        this.edited(this.deps.client.deleteKeyframes(ii, ui))
       }
-      setMark(VV) {
+      setMark(ii) {
         let {
-          edit: GV = !0
+          edit: ui = !0
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const FV = this.deps.client.setMark(VV);
-        GV && this.edited(FV)
+        const Ui = this.deps.client.setMark(ii);
+        ui && this.edited(Ui)
       }
-      crop(VV, GV) {
-        return !(GV <= VV) && (null !== this.pendingSave ? (this.deps.notify(kV.b.saveBusy), !1) : !!this.deps.client.crop(VV, GV) && (this.cropAsked = !0, this.hold("crop"), !0))
+      playFromStart() {
+        this.setMark(null, {
+          edit: !1
+        }), null !== this.followEntityId && this.deps.client.follow(this.followEntityId), this.seek(0, !0)
+      }
+      crop(ii, ui) {
+        return !(ui <= ii) && (null !== this.pendingSave ? (this.deps.notify(ei.c.saveBusy), !1) : !!this.deps.client.crop(ii, ui) && (this.cropAsked = !0, this.hold("crop"), !0))
       }
       save() {
-        return null !== this.pendingSave ? Promise.reject(new Error(kV.b.saveBusy.text)) : new Promise(((VV, GV) => {
-          const FV = {
-            resolve: VV,
-            reject: GV
+        return null !== this.pendingSave ? Promise.reject(new Error(ei.c.saveBusy.text)) : new Promise(((ii, ui) => {
+          const Ui = {
+            resolve: ii,
+            reject: ui
           };
-          this.pendingSave = FV, this.editsAtSave = this.edits, this.deps.client.save((0, yV.h)()).then((VV => {
-            this.pendingSave === FV && this.saveStarted(VV)
-          }), (VV => {
-            this.pendingSave === FV && this.rejectSave(VV instanceof Error ? VV : new Error(String(VV)))
+          this.pendingSave = Ui, this.editsAtSave = this.edits, this.deps.client.save((0, Gi.g)()).then((ii => {
+            this.pendingSave === Ui && this.saveStarted(ii)
+          }), (ii => {
+            this.pendingSave === Ui && this.rejectSave(ii instanceof Error ? ii : new Error(String(ii)))
           }))
         }))
       }
-      saveStarted(VV) {
-        switch (VV) {
+      saveStarted(ii) {
+        switch (ii) {
           case "sealing":
             return;
           case "busy":
@@ -575,40 +580,40 @@ export const modules = {
             return void this.saveFailed(!1)
         }
       }
-      markSaved(VV, GV) {
-        var FV, kV;
-        this.fileHandle = VV, this.fileName = null !== (FV = null !== (kV = null === VV || void 0 === VV ? void 0 : VV.name) && void 0 !== kV ? kV : GV) && void 0 !== FV ? FV : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
+      markSaved(ii, ui) {
+        var Ui, ei;
+        this.fileHandle = ii, this.fileName = null !== (Ui = null !== (ei = null === ii || void 0 === ii ? void 0 : ii.name) && void 0 !== ei ? ei : ui) && void 0 !== Ui ? Ui : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
       }
       end() {
-        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(kV.b.coreStopped.text)), this.rejectSave(new Error(kV.b.saveClosed.text)), this.lastView = null, this.deps.onChange()
+        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(ei.c.coreStopped.text)), this.rejectSave(new Error(ei.c.saveClosed.text)), this.lastView = null, this.deps.onChange()
       }
       afterFrame() {
-        var VV, GV, FV;
-        const kV = this.deps.client.view(),
-          iV = kV !== this.lastView;
-        this.lastView = kV, this.opening && null !== kV && kV.state !== KV.yd.None && kV.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, fV.g)()), this.cropAsked ? (this.cropAsked = !1, null !== kV && kV.state === KV.yd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== kV && kV.state !== KV.yd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
-        const lV = 0 === this.settleFrames && 0 === (null !== (VV = null === (GV = (FV = this.deps).meshPending) || void 0 === GV ? void 0 : GV.call(FV)) && void 0 !== VV ? VV : 0);
-        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && lV && this.release("opening"), this.holds.has("seek") && lV && this.release("seek"), this.holds.has("crop") && !this.cropRunning && lV && this.release("crop");
-        const yV = this.now();
-        for (const [fV, KV] of this.holds) !dV.has(fV) && yV - KV >= IV && this.release(fV);
-        this.saveRefused && !this.cropping && this.saveFailed(!1), iV && this.deps.onChange()
+        var ii, ui, Ui;
+        const ei = this.deps.client.view(),
+          Ri = ei !== this.lastView;
+        this.lastView = ei, this.opening && null !== ei && ei.state !== li.Jd.None && ei.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, mi.g)()), this.cropAsked ? (this.cropAsked = !1, null !== ei && ei.state === li.Jd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== ei && ei.state !== li.Jd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
+        const Wi = 0 === this.settleFrames && 0 === (null !== (ii = null === (ui = (Ui = this.deps).meshPending) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : 0);
+        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && Wi && this.release("opening"), this.holds.has("seek") && Wi && this.release("seek"), this.holds.has("crop") && !this.cropRunning && Wi && this.release("crop");
+        const Gi = this.now();
+        for (const [mi, li] of this.holds) !vi.has(mi) && Gi - li >= Ii && this.release(mi);
+        this.saveRefused && !this.cropping && this.saveFailed(!1), Ri && this.deps.onChange()
       }
       cropped() {
-        (0, fV.g)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
+        (0, mi.g)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
       }
-      onFailed(VV) {
-        switch (VV.reason) {
-          case KV.pd.TooLarge:
+      onFailed(ii) {
+        switch (ii.reason) {
+          case li.Ad.TooLarge:
             break;
-          case KV.pd.Open:
-          case KV.pd.NothingStaged: {
+          case li.Ad.Open:
+          case li.Ad.NothingStaged: {
             this.opening = !1, this.release("opening");
-            const GV = (0, lV.d)(VV.version) ? kV.b.replayTooOld : kV.b.cantOpen;
-            null === this.pendingOpen && this.deps.notify(GV), this.settleOpen(new Error(GV.text));
+            const ui = (0, Wi.h)(ii.version) ? ei.c.replayTooOld : ei.c.cantOpen;
+            null === this.pendingOpen && this.deps.notify(ui), this.settleOpen(new Error(ui.text));
             break
           }
-          case KV.pd.Crop:
-            if (VV.code === KV.md.Busy) {
+          case li.Ad.Crop:
+            if (ii.code === li.zd.Busy) {
               this.cropBusy();
               break
             }
@@ -616,93 +621,93 @@ export const modules = {
               this.saveFailed(!1);
               break
             }
-            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(kV.b.cropFailed);
+            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(ei.c.cropFailed);
             break;
-          case KV.pd.ModuleTrap:
-          case KV.pd.ModuleLoad:
-          case KV.pd.Port:
-            this.moduleEnded(VV.reason === KV.pd.ModuleTrap ? kV.b.coreStopped : kV.b.cantOpen);
+          case li.Ad.ModuleTrap:
+          case li.Ad.ModuleLoad:
+          case li.Ad.Port:
+            this.moduleEnded(ii.reason === li.Ad.ModuleTrap ? ei.c.coreStopped : ei.c.cantOpen);
             break;
-          case KV.pd.NotLive:
+          case li.Ad.NotLive:
             console.warn("[bloxd-wasm-client] the core refused a recorder command in playback");
             break;
           default:
-            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${VV.reason})`), this.seekAsked = !1, this.release("seek")
+            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${ii.reason})`), this.seekAsked = !1, this.release("seek")
         }
         this.deps.onChange()
       }
-      moduleEnded(VV) {
-        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(VV), this.settleOpen(new Error(VV.text))
+      moduleEnded(ii) {
+        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(ii), this.settleOpen(new Error(ii.text))
       }
-      saveDone(VV) {
-        const GV = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === GV || void 0 === GV || GV.resolve(VV)
+      saveDone(ii) {
+        const ui = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === ui || void 0 === ui || ui.resolve(ii)
       }
-      saveFailed(VV) {
-        this.rejectSave(new Error(VV ? kV.b.saveBusy.text : "The replay couldn't be saved"))
+      saveFailed(ii) {
+        this.rejectSave(new Error(ii ? ei.c.saveBusy.text : "The replay couldn't be saved"))
       }
-      edited(VV) {
-        VV && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
+      edited(ii) {
+        ii && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
       }
       cropBusy() {
-        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(kV.b.cropBusy.text)) : this.deps.notify(kV.b.cropBusy)
+        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(ei.c.cropBusy.text)) : this.deps.notify(ei.c.cropBusy)
       }
       resetInFlight() {
         this.opening = !1, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0
       }
-      settleOpen(VV) {
-        const GV = this.pendingOpen;
-        this.pendingOpen = null, null === VV ? null === GV || void 0 === GV || GV.resolve() : null === GV || void 0 === GV || GV.reject(VV)
+      settleOpen(ii) {
+        const ui = this.pendingOpen;
+        this.pendingOpen = null, null === ii ? null === ui || void 0 === ui || ui.resolve() : null === ui || void 0 === ui || ui.reject(ii)
       }
-      rejectSave(VV) {
-        const GV = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === GV || void 0 === GV || GV.reject(VV)
+      rejectSave(ii) {
+        const ui = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === ui || void 0 === ui || ui.reject(ii)
       }
-      hold(VV) {
-        const GV = 0 === this.holds.size;
-        this.holds.set(VV, this.now()), GV && this.deps.setHoldDraws(!0)
+      hold(ii) {
+        const ui = 0 === this.holds.size;
+        this.holds.set(ii, this.now()), ui && this.deps.setHoldDraws(!0)
       }
-      release(VV) {
-        this.holds.delete(VV) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
+      release(ii) {
+        this.holds.delete(ii) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
       }
       releaseAll() {
         this.holds.size > 0 && (this.holds.clear(), this.deps.setHoldDraws(!1))
       }
     }
   },
-  65167: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      MESH_TAIL_MS: () => WV,
-      PLAY_START_TIMEOUT_MS: () => rV,
-      startWasmReplayVideoExport: () => SV
+  65224: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      MESH_TAIL_MS: () => Fi,
+      PLAY_START_TIMEOUT_MS: () => ci,
+      startWasmReplayVideoExport: () => ai
     });
-    var kV = FV(2435),
-      iV = FV(1863),
-      lV = FV(76),
-      fV = FV(1414),
-      KV = FV.n(fV),
-      yV = FV(1979),
-      IV = FV(1683),
-      dV = FV(116);
-    const XV = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
-      MV = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
+    var ei = Ui(2373),
+      Ri = Ui(1803),
+      Wi = Ui(80),
+      mi = Ui(1320),
+      li = Ui.n(mi),
+      Gi = Ui(1939),
+      Ii = Ui(1590),
+      vi = Ui(121);
+    const Si = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
+      Pi = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
 
-    function LV(VV) {
-      return "webm" === VV ? XV : MV
+    function Di(ii) {
+      return "webm" === ii ? Si : Pi
     }
 
-    function jV(VV) {
-      for (const GV of VV)
-        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(GV)) return GV;
+    function Zi(ii) {
+      for (const ui of ii)
+        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(ui)) return ui;
       return null
     }
 
-    function RV(VV) {
-      return null !== jV(LV(VV))
+    function Xi(ii) {
+      return null !== Zi(Di(ii))
     }
-    var eV = FV(1649),
-      gV = FV(1444);
-    const YV = [{
+    var Qi = Ui(1557),
+      zi = Ui(1366);
+    const Yi = [{
       id: "webm",
       label: "WebM",
       description: "Usually less screen tearing, but may not play in all media players."
@@ -712,179 +717,179 @@ export const modules = {
       description: "Works in more players, but may show graphical glitches on some devices."
     }];
 
-    function wV() {
-      return RV("webm") ? "webm" : RV("mp4") ? "mp4" : "webm"
+    function di() {
+      return Xi("webm") ? "webm" : Xi("mp4") ? "mp4" : "webm"
     }
 
-    function oV(VV) {
+    function si(ii) {
       let {
-        cards: GV
-      } = VV;
-      return (0, gV.jsx)("div", {
+        cards: ui
+      } = ii;
+      return (0, zi.jsx)("div", {
         className: "ReplayVideoExportOptionCards",
-        children: GV.map((VV => (0, gV.jsxs)("div", {
+        children: ui.map((ii => (0, zi.jsxs)("div", {
           className: "ReplayVideoExportOptionColumn",
-          children: [(0, gV.jsx)(eV.e, {
+          children: [(0, zi.jsx)(Qi.e, {
             level: 2,
-            className: KV()("ReplayVideoExportOptionCard", {
-              Selected: VV.selected,
-              Disabled: VV.disabled
+            className: li()("ReplayVideoExportOptionCard", {
+              Selected: ii.selected,
+              Disabled: ii.disabled
             }),
             onClick: () => {
-              VV.disabled || VV.onSelect()
+              ii.disabled || ii.onSelect()
             },
-            children: (0, gV.jsxs)("div", {
+            children: (0, zi.jsxs)("div", {
               className: "ReplayVideoExportOptionCardBody",
-              children: [(0, gV.jsx)("div", {
+              children: [(0, zi.jsx)("div", {
                 className: "ReplayVideoExportOptionCardLabel",
-                children: VV.label
-              }), (0, gV.jsx)("div", {
+                children: ii.label
+              }), (0, zi.jsx)("div", {
                 className: "ReplayVideoExportOptionCardDescription",
-                children: VV.description
+                children: ii.description
               })]
             })
-          }), VV.disabled && VV.disabledReason && (0, gV.jsx)(eV.e, {
+          }), ii.disabled && ii.disabledReason && (0, zi.jsx)(Qi.e, {
             level: 2,
             className: "ReplayVideoExportOptionError SmallTextLight",
-            children: VV.disabledReason
+            children: ii.disabledReason
           })]
-        }, VV.id)))
+        }, ii.id)))
       })
     }
-    const OV = (0, lV.memo)((function(VV) {
+    const Oi = (0, Wi.memo)((function(ii) {
       let {
-        hasPlaybackMark: GV,
-        canIncludeUi: FV,
-        includeUiDisabledReason: kV,
-        selectionRef: iV,
-        closePopup: fV
-      } = VV;
-      const KV = RV("webm") || RV("mp4"),
-        [XV, MV] = (0, lV.useState)(wV),
-        [LV, jV] = (0, lV.useState)(FV),
-        eV = KV && RV(XV);
-      if (!KV) {
-        const VV = (0, dV.isMobile)() ? "screen recording" : "OBS";
-        return (0, gV.jsxs)("div", {
+        hasPlaybackMark: ui,
+        canIncludeUi: Ui,
+        includeUiDisabledReason: ei,
+        selectionRef: Ri,
+        closePopup: mi
+      } = ii;
+      const li = Xi("webm") || Xi("mp4"),
+        [Si, Pi] = (0, Wi.useState)(di),
+        [Di, Zi] = (0, Wi.useState)(Ui),
+        Qi = li && Xi(Si);
+      if (!li) {
+        const ii = (0, vi.isMobile)() ? "screen recording" : "OBS";
+        return (0, zi.jsxs)("div", {
           className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-          children: [(0, gV.jsx)(IV.d, {
+          children: [(0, zi.jsx)(Ii.c, {
             children: "Can't export video"
-          }), (0, gV.jsx)("div", {
+          }), (0, zi.jsx)("div", {
             className: "PromptGenericPopupSubtitle SmallTextLight",
-            children: `Your device does not support exporting. Try recording with an external software like ${VV}.`
-          }), (0, gV.jsx)("div", {
+            children: `Your device does not support exporting. Try recording with an external software like ${ii}.`
+          }), (0, zi.jsx)("div", {
             className: "PromptGenericPopupBody",
-            children: (0, gV.jsx)(yV.N, {
+            children: (0, zi.jsx)(Gi.N, {
               className: "PromptGenericPopupBodyButton",
               onClick: () => {
-                iV.options = null, fV()
+                Ri.options = null, mi()
               },
               children: "Close"
             })
           })]
         })
       }
-      const OV = GV ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
-        tV = [{
+      const Oi = ui ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
+        ti = [{
           id: "withoutUi",
           label: "Without UI",
           description: "Usually cleaner and sharper.",
-          selected: !LV,
+          selected: !Di,
           disabled: !1,
           disabledReason: null,
           onSelect: () => {
-            jV(!1)
+            Zi(!1)
           }
         }, {
           id: "withUi",
           label: "With UI",
           description: "Includes HUD elements. May look worse on some devices.",
-          selected: LV,
-          disabled: !FV,
-          disabledReason: kV,
+          selected: Di,
+          disabled: !Ui,
+          disabledReason: ei,
           onSelect: () => {
-            jV(!0)
+            Zi(!0)
           }
         }],
-        qV = YV.map((VV => {
-          const GV = RV(VV.id);
+        Ti = Yi.map((ii => {
+          const ui = Xi(ii.id);
           return {
-            id: VV.id,
-            label: VV.label,
-            description: VV.description,
-            selected: XV === VV.id,
-            disabled: !GV,
+            id: ii.id,
+            label: ii.label,
+            description: ii.description,
+            selected: Si === ii.id,
+            disabled: !ui,
             disabledReason: "Your device doesn't support this format",
             onSelect: () => {
-              MV(VV.id)
+              Pi(ii.id)
             }
           }
         }));
-      return (0, gV.jsxs)("div", {
+      return (0, zi.jsxs)("div", {
         className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-        children: [(0, gV.jsx)(IV.d, {
+        children: [(0, zi.jsx)(Ii.c, {
           children: "Export video?"
-        }), (0, gV.jsx)("div", {
+        }), (0, zi.jsx)("div", {
           className: "PromptGenericPopupSubtitle SmallTextLight",
-          children: OV
-        }), (0, gV.jsxs)("div", {
+          children: Oi
+        }), (0, zi.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, gV.jsx)("div", {
+          children: [(0, zi.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "UI"
-          }), (0, gV.jsx)(oV, {
-            cards: tV
+          }), (0, zi.jsx)(si, {
+            cards: ti
           })]
-        }), (0, gV.jsxs)("div", {
+        }), (0, zi.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, gV.jsx)("div", {
+          children: [(0, zi.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "Format"
-          }), (0, gV.jsx)(oV, {
-            cards: qV
+          }), (0, zi.jsx)(si, {
+            cards: Ti
           })]
-        }), (0, gV.jsxs)("div", {
+        }), (0, zi.jsxs)("div", {
           className: "PromptGenericPopupBody",
-          children: [(0, gV.jsx)(yV.h, {
+          children: [(0, zi.jsx)(Gi.j, {
             className: "PromptGenericPopupBodyButton PromptGenericPopupBodyPrimaryButton",
-            disabled: !eV,
+            disabled: !Qi,
             onClick: () => {
-              iV.options = {
-                format: XV,
-                includeUi: FV && LV
-              }, fV()
+              Ri.options = {
+                format: Si,
+                includeUi: Ui && Di
+              }, mi()
             },
             children: "Export"
-          }), (0, gV.jsx)(yV.N, {
+          }), (0, zi.jsx)(Gi.N, {
             className: "PromptGenericPopupBodyButton",
             onClick: () => {
-              iV.options = null, fV()
+              Ri.options = null, mi()
             },
             children: "Cancel"
           })]
         })]
       })
     }));
-    var tV = FV(39241),
-      qV = FV(10210),
-      AV = FV(7941),
-      TV = FV(7264),
-      cV = FV(7256);
-    let pV = null;
+    var ti = Ui(39276),
+      Ti = Ui(10435),
+      qi = Ui(8195),
+      gi = Ui(7498),
+      ri = Ui(7492);
+    let ki = null;
 
-    function aV() {
+    function ji() {
       return function() {
-        const VV = (0, cV.c)();
+        const ii = (0, ri.c)();
         for (const {
-            group: GV,
-            dataAttr: FV
+            group: ui,
+            dataAttr: Ui
           }
-          of TV.f)
-          if (FV && VV[GV]) return !0;
+          of gi.h)
+          if (Ui && ii[ui]) return !0;
         return !1
       }() ? function() {
-        var VV;
-        return "function" === typeof(null === (VV = navigator.mediaDevices) || void 0 === VV ? void 0 : VV.getDisplayMedia)
+        var ii;
+        return "function" === typeof(null === (ii = navigator.mediaDevices) || void 0 === ii ? void 0 : ii.getDisplayMedia)
       }() ? {
         canIncludeUi: !0,
         includeUiDisabledReason: null
@@ -896,298 +901,298 @@ export const modules = {
         includeUiDisabledReason: "No UI to include"
       }
     }
-    async function BV(VV, GV, FV) {
-      return VV ? async function() {
-        const VV = await navigator.mediaDevices.getDisplayMedia({
+    async function ni(ii, ui, Ui) {
+      return ii ? async function() {
+        const ii = await navigator.mediaDevices.getDisplayMedia({
           video: !0,
           audio: !1,
           preferCurrentTab: !0,
           selfBrowserSurface: "include"
         });
-        for (const GV of VV.getAudioTracks()) GV.stop(), VV.removeTrack(GV);
-        return VV
-      }(): GV().captureStream(Math.max(1, Math.round(FV)))
+        for (const ui of ii.getAudioTracks()) ui.stop(), ii.removeTrack(ui);
+        return ii
+      }(): ui().captureStream(Math.max(1, Math.round(Ui)))
     }
-    var mV = FV(44102);
-    let DV = !1;
+    var Vi = Ui(44070);
+    let Hi = !1;
 
-    function CV(VV) {
-      VV.holdInput(!1), (0, mV.f)(!1)
+    function Ei(ii) {
+      ii.holdInput(!1), (0, Vi.e)(!1)
     }
-    async function UV(VV) {
-      var GV, FV;
-      if ((0, mV.e)() || DV) return;
-      const lV = VV();
-      if (!lV) return;
-      if (!(0, tV.j)()) return void iV.NotificationProvider.showAlertPopup({
+    async function fi(ii) {
+      var ui, Ui;
+      if ((0, Vi.c)() || Hi) return;
+      const Wi = ii();
+      if (!Wi) return;
+      if (!(0, ti.g)()) return void Ri.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: qV.b.appCantSave.text,
+        subtitle: Ti.c.appCantSave.text,
         confirmText: "OK"
       });
-      DV = !0;
-      let fV = null;
-      const KV = lV.playbackMarkInTick,
+      Hi = !0;
+      let mi = null;
+      const li = Wi.playbackMarkInTick,
         {
-          canIncludeUi: yV,
-          includeUiDisabledReason: IV
-        } = aV();
+          canIncludeUi: Gi,
+          includeUiDisabledReason: Ii
+        } = ji();
       try {
-        fV = await async function(VV) {
+        mi = await async function(ii) {
           let {
-            hasPlaybackMark: GV,
-            canIncludeUi: FV,
-            includeUiDisabledReason: kV
-          } = VV;
-          const lV = {
+            hasPlaybackMark: ui,
+            canIncludeUi: Ui,
+            includeUiDisabledReason: ei
+          } = ii;
+          const Wi = {
               options: null
             },
-            fV = iV.NotificationProvider.showCustomPopup({
-              body: VV => (0, gV.jsx)(OV, {
-                hasPlaybackMark: GV,
-                canIncludeUi: FV,
-                includeUiDisabledReason: kV,
-                selectionRef: lV,
-                closePopup: VV
+            mi = Ri.NotificationProvider.showCustomPopup({
+              body: ii => (0, zi.jsx)(Oi, {
+                hasPlaybackMark: ui,
+                canIncludeUi: Ui,
+                includeUiDisabledReason: ei,
+                selectionRef: Wi,
+                closePopup: ii
               }),
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "replayVideoExportOptions"
             });
-          return "notificationTornDown" === await fV.getResult() ? null : lV.options
+          return "notificationTornDown" === await mi.getResult() ? null : Wi.options
         }({
-          hasPlaybackMark: null !== KV,
-          canIncludeUi: yV,
-          includeUiDisabledReason: IV
+          hasPlaybackMark: null !== li,
+          canIncludeUi: Gi,
+          includeUiDisabledReason: Ii
         })
       } finally {
-        DV = !1
+        Hi = !1
       }
-      if (!fV) return;
-      const dV = null !== (GV = null === (FV = lV.startFailure) || void 0 === FV ? void 0 : FV.call(lV)) && void 0 !== GV ? GV : null;
-      if (null !== dV) return void iV.NotificationProvider.showAlertPopup({
+      if (!mi) return;
+      const vi = null !== (ui = null === (Ui = Wi.startFailure) || void 0 === Ui ? void 0 : Ui.call(Wi)) && void 0 !== ui ? ui : null;
+      if (null !== vi) return void Ri.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: dV
+        subtitle: vi
       });
-      if (! function(VV) {
-          return !(0, mV.e)() && ((0, mV.f)(!0), VV.holdInput(!0), !0)
-        }(lV)) return;
-      let XV = null;
+      if (! function(ii) {
+          return !(0, Vi.c)() && ((0, Vi.e)(!0), ii.holdInput(!0), !0)
+        }(Wi)) return;
+      let Si = null;
       try {
-        XV = await BV(fV.includeUi, (() => lV.canvas()), lV.qM)
-      } catch (cV) {
-        return console.error("Failed to create video stream for export", cV), CV(lV), void iV.NotificationProvider.showAlertPopup({
+        Si = await ni(mi.includeUi, (() => Wi.canvas()), Wi.ZP)
+      } catch (ri) {
+        return console.error("Failed to create video stream for export", ri), Ei(Wi), void Ri.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: cV instanceof Error ? cV.message : "Could not start capture."
+          subtitle: ri instanceof Error ? ri.message : "Could not start capture."
         })
       }
-      let MV = null;
-      const RV = [];
-      let eV = null,
-        YV = null;
+      let Pi = null;
+      const Xi = [];
+      let Qi = null,
+        Yi = null;
       try {
-        var wV, oV, TV;
-        MV = lV.playbackSpeed(), lV.closeViewer(), lV.setPlaybackSpeed(1), lV.pause(), lV.seekToTick(null !== KV && void 0 !== KV ? KV : 0);
-        const VV = await async function() {
-          const VV = AV.Howler.masterGain;
-          if (!AV.Howler.ctx || !VV) return null;
-          await AV.Howler.ctx.resume();
-          const GV = AV.Howler.ctx.createMediaStreamDestination();
-          VV.connect(GV), pV = GV;
-          const [FV] = GV.stream.getAudioTracks();
-          return null !== FV && void 0 !== FV ? FV : null
+        var di, si, gi;
+        Pi = Wi.playbackSpeed(), Wi.closeViewer(), Wi.setPlaybackSpeed(1), Wi.pause(), Wi.seekToTick(null !== li && void 0 !== li ? li : 0);
+        const ii = await async function() {
+          const ii = qi.Howler.masterGain;
+          if (!qi.Howler.ctx || !ii) return null;
+          await qi.Howler.ctx.resume();
+          const ui = qi.Howler.ctx.createMediaStreamDestination();
+          ii.connect(ui), ki = ui;
+          const [Ui] = ui.stream.getAudioTracks();
+          return null !== Ui && void 0 !== Ui ? Ui : null
         }();
-        YV = new MediaStream;
-        for (const kV of XV.getVideoTracks()) YV.addTrack(kV);
-        VV && YV.addTrack(VV);
-        const GV = function(VV) {
-          const GV = jV(LV(VV));
-          if (!GV) throw new Error(`No MediaRecorder mime type available for ${VV}`);
-          return GV
-        }(fV.format);
-        eV = new MediaRecorder(YV, {
-          mimeType: GV,
+        Yi = new MediaStream;
+        for (const ei of Si.getVideoTracks()) Yi.addTrack(ei);
+        ii && Yi.addTrack(ii);
+        const ui = function(ii) {
+          const ui = Zi(Di(ii));
+          if (!ui) throw new Error(`No MediaRecorder mime type available for ${ii}`);
+          return ui
+        }(mi.format);
+        Qi = new MediaRecorder(Yi, {
+          mimeType: ui,
           videoBitsPerSecond: 8e6
-        }), eV.ondataavailable = VV => {
-          VV.data.size > 0 && RV.push(VV.data)
+        }), Qi.ondataavailable = ii => {
+          ii.data.size > 0 && Xi.push(ii.data)
         };
-        const FV = new Promise((VV => {
-          eV.onstop = () => {
-            VV()
+        const Ui = new Promise((ii => {
+          Qi.onstop = () => {
+            ii()
           }
         }));
-        await (null === (wV = lV.seekSettled) || void 0 === wV ? void 0 : wV.call(lV));
-        const [yV] = XV.getVideoTracks();
-        eV.start(250), lV.play();
-        const IV = await
-        function(VV, GV, FV) {
-          return new Promise((kV => {
-            let iV = !1;
-            const lV = VV => {
-                iV || (iV = !0, KV(), GV.removeEventListener("ended", fV), kV(VV))
+        await (null === (di = Wi.seekSettled) || void 0 === di ? void 0 : di.call(Wi));
+        const [Gi] = Si.getVideoTracks();
+        Qi.start(250), Wi.play();
+        const Ii = await
+        function(ii, ui, Ui) {
+          return new Promise((ei => {
+            let Ri = !1;
+            const Wi = ii => {
+                Ri || (Ri = !0, li(), ui.removeEventListener("ended", mi), ei(ii))
               },
-              fV = () => {
-                lV("captureLost")
+              mi = () => {
+                Wi("captureLost")
               },
-              KV = VV.watchPlayback((() => {
-                VV.isPlaying() || lV("completed")
+              li = ii.watchPlayback((() => {
+                ii.isPlaying() || Wi("completed")
               }));
-            GV.addEventListener("ended", fV), FV.onerror = () => {
-              lV("recorderError")
-            }, "ended" !== GV.readyState ? VV.isPlaying() || lV("completed") : lV("captureLost")
+            ui.addEventListener("ended", mi), Ui.onerror = () => {
+              Wi("recorderError")
+            }, "ended" !== ui.readyState ? ii.isPlaying() || Wi("completed") : Wi("captureLost")
           }))
-        }(lV, yV, eV);
-        if (lV.pause(), "inactive" !== eV.state && eV.stop(), await FV, "captureLost" === IV) return void iV.NotificationProvider.showAlertPopup({
+        }(Wi, Gi, Qi);
+        if (Wi.pause(), "inactive" !== Qi.state && Qi.stop(), await Ui, "captureLost" === Ii) return void Ri.NotificationProvider.showAlertPopup({
           title: "Video export stopped",
           subtitle: "Screen sharing ended before the replay finished. Nothing was saved."
         });
-        if ("recorderError" === IV) return void iV.NotificationProvider.showAlertPopup({
+        if ("recorderError" === Ii) return void Ri.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "The recorder encountered an error. Nothing was saved."
         });
-        const dV = null !== (oV = null === (TV = lV.playbackFailure) || void 0 === TV ? void 0 : TV.call(lV)) && void 0 !== oV ? oV : null;
-        if (null !== dV) return void iV.NotificationProvider.showAlertPopup({
+        const vi = null !== (si = null === (gi = Wi.playbackFailure) || void 0 === gi ? void 0 : gi.call(Wi)) && void 0 !== si ? si : null;
+        if (null !== vi) return void Ri.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: `${dV} Nothing was saved.`
+          subtitle: `${vi} Nothing was saved.`
         });
-        const gV = new Blob(RV, {
-          type: GV
+        const zi = new Blob(Xi, {
+          type: ui
         });
-        gV.size > 0 ? (0, kV.c)(gV, function(VV, GV) {
-          const FV = function(VV) {
-            return "mp4" === VV ? "mp4" : "webm"
-          }(GV);
-          if (VV) return `${VV.replace(/\.bloxdreplay$/i,"")}.${FV}`;
-          return `bloxd-replay-${Date.now()}.${FV}`
-        }(lV.fileName(), fV.format)) : iV.NotificationProvider.showAlertPopup({
+        zi.size > 0 ? (0, ei.c)(zi, function(ii, ui) {
+          const Ui = function(ii) {
+            return "mp4" === ii ? "mp4" : "webm"
+          }(ui);
+          if (ii) return `${ii.replace(/\.bloxdreplay$/i,"")}.${Ui}`;
+          return `bloxd-replay-${Date.now()}.${Ui}`
+        }(Wi.fileName(), mi.format)) : Ri.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "No video data was captured. Try again."
         })
-      } catch (cV) {
-        console.error("Replay video export failed", cV), iV.NotificationProvider.showAlertPopup({
+      } catch (ri) {
+        console.error("Replay video export failed", ri), Ri.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: cV instanceof Error ? cV.message : "Something went wrong while exporting."
+          subtitle: ri instanceof Error ? ri.message : "Something went wrong while exporting."
         })
       } finally {
-        if (eV && "inactive" !== eV.state) try {
-          eV.stop()
-        } catch (cV) {
-          console.error("Failed to stop MediaRecorder", cV)
+        if (Qi && "inactive" !== Qi.state) try {
+          Qi.stop()
+        } catch (ri) {
+          console.error("Failed to stop MediaRecorder", ri)
         }! function() {
-          const VV = AV.Howler.masterGain;
-          if (pV && VV) {
+          const ii = qi.Howler.masterGain;
+          if (ki && ii) {
             try {
-              VV.disconnect(pV)
-            } catch (cV) {
-              console.error("Failed to disconnect Howler export tee", cV)
+              ii.disconnect(ki)
+            } catch (ri) {
+              console.error("Failed to disconnect Howler export tee", ri)
             }
-            pV = null
-          } else pV = null
+            ki = null
+          } else ki = null
         }();
-        for (const VV of XV.getTracks()) VV.stop();
-        if (YV)
-          for (const VV of YV.getTracks()) VV.stop();
-        null !== MV && lV.setPlaybackSpeed(MV), lV.pause(), CV(lV), lV.reopenViewer()
+        for (const ii of Si.getTracks()) ii.stop();
+        if (Yi)
+          for (const ii of Yi.getTracks()) ii.stop();
+        null !== Pi && Wi.setPlaybackSpeed(Pi), Wi.pause(), Ei(Wi), Wi.reopenViewer()
       }
     }
-    var JV = FV(65171),
-      EV = FV(7861),
-      uV = FV(4286);
-    const rV = JV.HOLD_TIMEOUT_MS + 5e3,
-      ZV = 50,
-      WV = 200;
+    var Ni = Ui(65227),
+      yi = Ui(8120),
+      Ki = Ui(4515);
+    const ci = Ni.HOLD_TIMEOUT_MS + 5e3,
+      oi = 50,
+      Fi = 200;
 
-    function vV(VV) {
-      var GV;
-      return (null === (GV = VV.view) || void 0 === GV ? void 0 : GV.state) === EV.yd.Cropping || VV.held.includes("crop")
+    function xi(ii) {
+      var ui;
+      return (null === (ui = ii.view) || void 0 === ui ? void 0 : ui.state) === yi.Jd.Cropping || ii.held.includes("crop")
     }
 
-    function SV(VV) {
-      return UV((() => function(VV) {
-        var GV, FV, kV, iV, lV, fV;
-        const KV = VV.viewer(),
-          yV = null !== (GV = null === KV || void 0 === KV ? void 0 : KV.view) && void 0 !== GV ? GV : null,
-          IV = VV.canvas();
-        if (!KV || !yV || yV.state === EV.yd.None || 0 === yV.totalTicks || !IV || vV(KV)) return null;
-        const dV = null !== (FV = VV.now) && void 0 !== FV ? FV : () => performance.now(),
-          XV = KV.id,
-          MV = () => {
-            const GV = VV.viewer();
-            return GV === KV && GV.id === XV && GV.isOpen ? GV : null
+    function ai(ii) {
+      return fi((() => function(ii) {
+        var ui, Ui, ei, Ri, Wi, mi;
+        const li = ii.viewer(),
+          Gi = null !== (ui = null === li || void 0 === li ? void 0 : li.view) && void 0 !== ui ? ui : null,
+          Ii = ii.canvas();
+        if (!li || !Gi || Gi.state === yi.Jd.None || 0 === Gi.totalTicks || !Ii || xi(li)) return null;
+        const vi = null !== (Ui = ii.now) && void 0 !== Ui ? Ui : () => performance.now(),
+          Si = li.id,
+          Pi = () => {
+            const ui = ii.viewer();
+            return ui === li && ui.id === Si && ui.isOpen ? ui : null
           },
-          LV = Math.min(null !== (kV = null === (iV = yV.mark) || void 0 === iV ? void 0 : iV.outTick) && void 0 !== kV ? kV : 1 / 0, yV.totalTicks - 1);
-        let jV = null,
-          RV = !1;
-        const eV = () => {
-          var VV, GV;
-          return (null === (VV = MV()) || void 0 === VV || null === (GV = VV.view) || void 0 === GV ? void 0 : GV.state) === EV.yd.Playing
+          Di = Math.min(null !== (ei = null === (Ri = Gi.mark) || void 0 === Ri ? void 0 : Ri.outTick) && void 0 !== ei ? ei : 1 / 0, Gi.totalTicks - 1);
+        let Zi = null,
+          Xi = !1;
+        const Qi = () => {
+          var ii, ui;
+          return (null === (ii = Pi()) || void 0 === ii || null === (ui = ii.view) || void 0 === ui ? void 0 : ui.state) === yi.Jd.Playing
         };
         return {
-          qM: EV.Jd,
-          playbackMarkInTick: null !== (lV = null === (fV = yV.mark) || void 0 === fV ? void 0 : fV.inTick) && void 0 !== lV ? lV : null,
+          ZP: yi._d,
+          playbackMarkInTick: null !== (Wi = null === (mi = Gi.mark) || void 0 === mi ? void 0 : mi.inTick) && void 0 !== Wi ? Wi : null,
           startFailure: () => {
-            const VV = MV();
-            return null === VV ? "Another replay opened. Export it again from there." : vV(VV) ? "Wait for the crop to finish, then export again." : null
+            const ii = Pi();
+            return null === ii ? "Another replay opened. Export it again from there." : xi(ii) ? "Wait for the crop to finish, then export again." : null
           },
           fileName: () => {
-            var VV, GV;
-            return null !== (VV = null === (GV = MV()) || void 0 === GV ? void 0 : GV.fileName) && void 0 !== VV ? VV : null
+            var ii, ui;
+            return null !== (ii = null === (ui = Pi()) || void 0 === ui ? void 0 : ui.fileName) && void 0 !== ii ? ii : null
           },
           playbackSpeed: () => {
-            var VV, GV, FV;
-            return null !== (VV = null === (GV = MV()) || void 0 === GV || null === (FV = GV.view) || void 0 === FV ? void 0 : FV.speed) && void 0 !== VV ? VV : 1
+            var ii, ui, Ui;
+            return null !== (ii = null === (ui = Pi()) || void 0 === ui || null === (Ui = ui.view) || void 0 === Ui ? void 0 : Ui.speed) && void 0 !== ii ? ii : 1
           },
-          setPlaybackSpeed: VV => {
-            var GV;
-            null === (GV = MV()) || void 0 === GV || GV.setSpeed(VV)
+          setPlaybackSpeed: ii => {
+            var ui;
+            null === (ui = Pi()) || void 0 === ui || ui.setSpeed(ii)
           },
           play: () => {
-            var VV;
-            RV = !1, jV = dV(), null === (VV = MV()) || void 0 === VV || VV.play()
+            var ii;
+            Xi = !1, Zi = vi(), null === (ii = Pi()) || void 0 === ii || ii.play()
           },
           pause: () => {
-            var VV;
-            null === (VV = MV()) || void 0 === VV || VV.pause()
+            var ii;
+            null === (ii = Pi()) || void 0 === ii || ii.pause()
           },
-          seekToTick: VV => {
-            var GV;
-            null === (GV = MV()) || void 0 === GV || GV.seek(VV, !0)
+          seekToTick: ii => {
+            var ui;
+            null === (ui = Pi()) || void 0 === ui || ui.seek(ii, !0)
           },
-          seekSettled: () => new Promise((VV => {
-            const GV = setInterval((() => {
-              const FV = MV();
-              null === FV ? (clearInterval(GV), VV()) : FV.held.includes("seek") || (clearInterval(GV), setTimeout(VV, WV))
-            }), ZV)
+          seekSettled: () => new Promise((ii => {
+            const ui = setInterval((() => {
+              const Ui = Pi();
+              null === Ui ? (clearInterval(ui), ii()) : Ui.held.includes("seek") || (clearInterval(ui), setTimeout(ii, Fi))
+            }), oi)
           })),
           isPlaying: () => {
-            var VV, GV, FV;
-            return null !== jV && null !== MV() && (!!eV() || !RV && (null !== (VV = null === (GV = MV()) || void 0 === GV || null === (FV = GV.view) || void 0 === FV ? void 0 : FV.PX) && void 0 !== VV ? VV : 0) < LV && dV() - jV < rV)
+            var ii, ui, Ui;
+            return null !== Zi && null !== Pi() && (!!Qi() || !Xi && (null !== (ii = null === (ui = Pi()) || void 0 === ui || null === (Ui = ui.view) || void 0 === Ui ? void 0 : Ui.xS) && void 0 !== ii ? ii : 0) < Di && vi() - Zi < ci)
           },
-          watchPlayback: GV => {
-            const FV = VV.watchViewer((() => {
-                RV ||= null !== jV && eV(), GV()
+          watchPlayback: ui => {
+            const Ui = ii.watchViewer((() => {
+                Xi ||= null !== Zi && Qi(), ui()
               })),
-              kV = setTimeout(GV, rV + 1);
+              ei = setTimeout(ui, ci + 1);
             return () => {
-              clearTimeout(kV), FV()
+              clearTimeout(ei), Ui()
             }
           },
           playbackFailure: () => {
-            var VV, GV;
-            const FV = MV();
-            return null === FV ? "The replay closed before the video finished." : (null !== (VV = null === (GV = FV.view) || void 0 === GV ? void 0 : GV.PX) && void 0 !== VV ? VV : 0) >= LV ? null : RV ? "The replay stopped before the video finished." : "The replay didn't start playing."
+            var ii, ui;
+            const Ui = Pi();
+            return null === Ui ? "The replay closed before the video finished." : (null !== (ii = null === (ui = Ui.view) || void 0 === ui ? void 0 : ui.xS) && void 0 !== ii ? ii : 0) >= Di ? null : Xi ? "The replay stopped before the video finished." : "The replay didn't start playing."
           },
-          canvas: () => IV,
+          canvas: () => Ii,
           closeViewer: () => {
-            VV.requestViewer("close")
+            ii.requestViewer("close")
           },
           reopenViewer: () => {
-            VV.requestViewer("open")
+            ii.requestViewer("open")
           },
-          holdInput: uV.e
+          holdInput: Ki.g
         }
-      }(VV)))
+      }(ii)))
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

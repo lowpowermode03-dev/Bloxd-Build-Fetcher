@@ -1,43 +1,2715 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  43870: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      PRESET_SOURCES: () => kV
+  43821: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => oU
     });
-    const kV = {
-      low: {
-        "clouds.wgsl": "// Clouds: a layer of pixelated clouds as blocks, high above the camera,\n// drifting.\n\n#ifdef CLOUDS\n// Each cloud texel's density minus CLOUD_THRESHOLD, so cloud is above 0. The\n// engine bakes it once into a repeating tile, which bloxdCloudTexel reads.\n// The noise repeats with the tile, so there's no seam. It's simplex noise at\n// two sizes, scaled so the threshold leaves about a third of the sky covered.\n// Simplex features are small, so the noise runs 2.68x larger.\nfn bloxdCloudTexture(texel: vec2i) -> f32 {\n    let size = 2.6833 * CLOUD_SIZE;\n    let p = (vec2f(texel) + 0.5) / size;\n    let period = f32(bloxdCloudTextureSize) / size;\n    let coarse = bloxdGradientNoise2dPeriodic(p, period, vec2i(187, 209)).x;\n    let fine = bloxdGradientNoise2dPeriodic(\n        2.5 * p, 2.5 * period, vec2i(27, 231)).y;\n    let density = saturate(0.90913 * (coarse + 0.5 * fine) - 0.18585);\n    return density - CLOUD_THRESHOLD;\n}\n\n// How much sky colour shows where a view crosses the cloud layer, from\n// `bottom` to `top` in texels. That's SKY_IN_CLOUDS for a cloud's bottom,\n// SKY_IN_SIDES for its side, and 1 for no cloud. We walk texel to texel,\n// skipping texels bloxdCloudSignedDistanceAhead says are clear.\nfn blockShare(bottom: vec2f, top: vec2f) -> f32 {\n    let span = abs(floor(top) - floor(bottom));\n    let delta = top - bottom;\n    var texel = floor(bottom);\n    let ahead = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n    if (ahead > max(span.x, span.y) + 1.0) {\n        return 1.0;\n    }\n\n    // 0 means the engine couldn't work out the distance.\n    if (ahead == 0.0) {\n        return walkShare(bottom, top);\n    }\n    if (ahead < 0.0) {\n        return SKY_IN_CLOUDS;\n    }\n\n    // How much of the walk, 0-1, crosses one texel in x and z, and how much\n    // reaches the next texel edge in each.\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    let last = i32(span.x + span.y);\n    var readAt = i32(ahead);\n    for (var i = 1; i <= last; i++) {\n        // Step into the next texel across x or z, so we'd see its side.\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        if (i >= readAt) {\n            let r = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n            if (r < 0.0) {\n                return SKY_IN_SIDES;\n            }\n            readAt = i + i32(r);\n        }\n    }\n    return 1.0;\n}\n\n// blockShare's walk, reading every texel's density.\nfn walkShare(bottom: vec2f, top: vec2f) -> f32 {\n    let delta = top - bottom;\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    var texel = floor(bottom);\n    let crossings = abs(floor(top) - texel);\n    let last = i32(crossings.x + crossings.y);\n    var share = SKY_IN_CLOUDS;\n    for (var i = 0; i <= last; i++) {\n        if (bloxdCloudTexel(vec2i(texel)) > 0.0) {\n            return share;\n        }\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        share = SKY_IN_SIDES;\n    }\n    return 1.0;\n}\n#endif\n",
-        "common.wgsl": "// Helpers the light and water share.\n\nconst BLOCK_TEXELS = 8.0;        // Texels along a block's texture.\n\n// Relative luminance (apparent brightness).\nfn luma(colour: vec3f) -> f32 {\n    return dot(colour, vec3f(0.2126, 0.7152, 0.0722));\n}\n\n// The brightest channel.\nfn peak(colour: vec3f) -> f32 {\n    return max(colour.r, max(colour.g, colour.b));\n}\n\n// Scales a colour down as a whole once its brightest channel passes the\n// knee, easing it towards 1 so it keeps its hue (Natural Pack's softClip,\n// CubeShaders by NotCubeYT).\nfn softClip(colour: vec3f, knee: f32) -> vec3f {\n    let top = peak(colour);\n    if (top <= knee) {\n        return colour;\n    }\n    let room = 1.0 - knee;\n    let squeezed = knee + room * (1.0 - 1.0 / (1.0 + (top - knee) / room));\n    return colour * (squeezed / top);\n}\n\nfn hasSun(sun: vec3f) -> bool {\n    return dot(sun, sun) > 0.25;\n}\n\n// 1 in full daylight, 0 at night, by the sun's height. Worlds without a sun\n// count as day.\nfn dayBySun(sun: vec3f) -> f32 {\n    if (!hasSun(sun)) {\n        return 1.0;\n    }\n    return smoothstep(-0.08, 0.18, sun.y);\n}\n",
-        "light.wgsl": "// Light and colour for terrain and models, which water builds on. We\n// re-weight and tint the game's light, add shadows, then grade the colour.\n\n// ---- Shadows\n\n#ifdef SHADOWS\n// How much of the sun or moon reaches the fragment past what's in its way.\n// bloxdShadow also fades faces turned away from the light, which the game's\n// shading already does, so we divide that back out. Where the light is too\n// low or the face turned too far to tell, it counts as lit.\nfn sunReaching(light: BloxdLightIn) -> f32 {\n    let toLight = -bloxdShadowDirection();\n    let towards = dot(light.normal, toLight);\n    let risen = smoothstep(0.0, 0.1, toLight.y);\n    let facing = risen * smoothstep(0.0, 0.5, towards);\n    let unshadowed = saturate(bloxdShadow() / max(facing, 1e-3));\n    return mix(1.0, unshadowed, smoothstep(0.0, 0.25, facing));\n}\n#else\n// The sky light level, 0-15, as Natural Pack decodes it. The game passes it\n// on through the curve 1 - (1 - x / (3 - 2x))^3, for x = level / 15.\nfn skyLevel(skyLight: f32) -> f32 {\n    let curved = max(1.0 - clamp(skyLight, 0.0, 1.0), 0.0);\n    let base = 1.0 - pow(curved, 1.0 / 3.0);\n    return 45.0 * base / max(1.0 + 2.0 * base, 0.0001);\n}\n\n// Without SHADOWS, we shade under anything overhead, fully from sky light\n// level 14 down, and not at 15. It only shows by day with lighting on, and\n// fades out below about level 5.\nfn shadeUnderCover(light: BloxdLightIn) -> f32 {\n    let sunDirection = bloxdSunDirection();\n    let sky = light.skyLight;\n    if (!hasSun(sunDirection) || sky >= 1.0) {\n        return 0.0;\n    }\n\n    // Sky light 0.99 is level 13.7, so only work out the level above it.\n    var covered = 1.0;\n    if (sky > 0.99) {\n        covered = 1.0 - smoothstep(14.0, 15.0, skyLevel(sky));\n    }\n    let shaded = covered * smoothstep(0.0, 0.35, sky);\n    return shaded * dayBySun(sunDirection) * FAKE_SHADOW_STRENGTH;\n}\n#endif\n\n// ---- Light\n\n// What the hooks work out once from the game's light.\nstruct Lighting {\n    day: f32,     // daylight()\n    block: vec3f, // block and held light, the brighter in each channel\n    world: vec3f, // all the light reaching the fragment, before face shading\n}\n\n// 1 by day or with lighting off, 0 at night. We go by the sky light's colour,\n// as some skies have no sun.\nfn daylight(light: BloxdLightIn) -> f32 {\n    return smoothstep(0.35, 0.85, luma(light.skyLightColour));\n}\n\n// Block or held light, carried further without passing 1 at its source.\n// Warm light is tinted by TORCH_TINT, scaled by `warmth`. Blue light turns\n// whiter and brighter, so it doesn't look weak. White light stays white.\nfn tintedBlockLight(raw: vec3f, warmth: f32) -> vec3f {\n    let strength = min(peak(raw), 1.0);\n    if (strength <= 0.0) {\n        return vec3f(0.0);\n    }\n    let invStrength = 1.0 / strength;\n    let blue = saturate((raw.b - max(raw.r, raw.g)) * invStrength * 3.0);\n    let warm = saturate((raw.r - raw.b) * invStrength * 4.0) * warmth;\n    let reached = (1.0 - pow(1.0 - strength, BLOCK_LIGHT_REACH)) * invStrength;\n    // f32() only sets how the maths rounds: COOL_GAIN to f32 first.\n    let gain = 1.0 + blue * (f32(COOL_GAIN) - 1.0);\n    let whitened = mix(raw, vec3f(strength), blue * COOL_WHITEN) * gain;\n    return whitened * mix(vec3f(1.0), TORCH_TINT, warm) * reached;\n}\n\n// How far the sun or moon's light is shaded here, 0 for not at all.\nfn shadeAmount(light: BloxdLightIn) -> f32 {\n#ifdef SHADOWS\n    return (1.0 - sunReaching(light)) * SHADOW_STRENGTH;\n#else\n    return shadeUnderCover(light);\n#endif\n}\n\n// The ambient light, lifted and tinted where sky light doesn't reach.\nfn caveAmbient(light: BloxdLightIn) -> vec3f {\n    let cave = 1.0 - smoothstep(0.05, 0.5, light.skyLight);\n    return light.ambientLightColour\n        * mix(vec3f(1.0), CAVE_TINT * CAVE_LIFT, cave);\n}\n\n// The sky's light, `ambient` where sky light doesn't reach.\nfn skyLit(light: BloxdLightIn, ambient: vec3f, day: f32, shadowed: vec3f)\n    -> vec3f {\n    let night = mix(MOON_TINT * MOON_GAIN, vec3f(1.0), day);\n    return mix(ambient, light.skyLightColour * night * shadowed,\n        light.skyLight);\n}\n\n// The light reaching the fragment, as bloxdWorldLight but tinted, dimmed by\n// shadows, and with block light filling what sky light leaves dark, up to 1.\nfn lighting(light: BloxdLightIn) -> Lighting {\n    let day = daylight(light);\n    let shade = shadeAmount(light);\n    let block = max(tintedBlockLight(light.blockLight, 1.0),\n        tintedBlockLight(light.heldLight, HELD_WARMTH));\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shade);\n    if (!bloxdLit()) {\n        return Lighting(day, block, shadowed);\n    }\n    let ambient = caveAmbient(light);\n    let sky = skyLit(light, ambient, day, shadowed);\n    let withBlock = ambient + block * max(vec3f(1.0) - ambient, vec3f(0.0));\n    let dark = (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * (vec3f(1.0) - min(withBlock, vec3f(1.0)));\n    return Lighting(day, block, vec3f(1.0) - dark);\n}\n\n// The game's two face lights, which the API doesn't give us: the direction\n// towards each light, and how strong the second is.\nconst KEY_LIGHT = vec3f(-2.0, 2.0, -1.0) / 3.0;\nconst FILL_LIGHT = vec3f(1.0, 2.0, 2.0) / 3.0;\nconst FILL_STRENGTH = 0.35;\n\n// Their light on each face of a block, dimmest first after the bottom's 0:\n// the two sides only the second light reaches, the key light's two, the top.\nconst POS_X_LIGHT = FILL_STRENGTH * FILL_LIGHT.x;\nconst POS_Z_LIGHT = FILL_STRENGTH * FILL_LIGHT.z;\nconst NEG_Z_LIGHT = -KEY_LIGHT.z;\nconst NEG_X_LIGHT = -KEY_LIGHT.x;\nconst TOP_LIGHT = KEY_LIGHT.y + FILL_STRENGTH * FILL_LIGHT.y;\n\n// 0 up to `low`, 1 from `high`, in a straight line between.\nfn rampBetween(x: f32, low: f32, high: f32) -> f32 {\n    return saturate((x - low) / (high - low));\n}\n\n// The game's face light in even steps, one a face: BOTTOM_LIFT on the bottom,\n// then even steps up to 1 on the top. Faces at an angle fall in between.\nconst FACE_STEP = (1.0 - BOTTOM_LIFT) / 5.0;\nfn faceStep(directional: f32) -> f32 {\n    return BOTTOM_LIFT + (rampBetween(directional, 0.0, POS_X_LIGHT)\n        + rampBetween(directional, POS_X_LIGHT, POS_Z_LIGHT)\n        + rampBetween(directional, POS_Z_LIGHT, NEG_Z_LIGHT)\n        + rampBetween(directional, NEG_Z_LIGHT, NEG_X_LIGHT)\n        + rampBetween(directional, NEG_X_LIGHT, TOP_LIGHT)) * FACE_STEP;\n}\n\n// Faces pointing along +x, +y and +z, then along -x, -y and -z: the game's\n// face light on them, and faceStep() there, each one of its steps.\nconst FACE_LIGHT_PLUS = vec3f(POS_X_LIGHT, TOP_LIGHT, POS_Z_LIGHT);\nconst FACE_LIGHT_MINUS = vec3f(NEG_X_LIGHT, 0.0, NEG_Z_LIGHT);\nconst FACE_STEP_PLUS = BOTTOM_LIFT + vec3f(1.0, 5.0, 2.0) * FACE_STEP;\nconst FACE_STEP_MINUS = BOTTOM_LIFT + vec3f(4.0, 0.0, 3.0) * FACE_STEP;\n\n// A face's brightness before its colour, as the game has it under\n// `directional` face light, with the ambient light kept.\nfn gameFaceBase(light: BloxdLightIn, directional: f32) -> vec3f {\n    return saturate(light.ambient * AMBIENT_SCALE + light.emissive\n        + directional * light.diffuse);\n}\n\n// A face's brightness before its colour: the game's on the top, then even\n// steps down to the bottom (faceStep). The game's own brightness reaches full\n// on the top and on the key light's brighter side alike, so blocks of one\n// colour lose the edge between them.\nfn faceBase(light: BloxdLightIn) -> vec3f {\n    return mix(gameFaceBase(light, 0.0), gameFaceBase(light, TOP_LIGHT),\n        faceStep(light.directional));\n}\n\n// How far faces are tinted: fully outdoors by day. Glowing faces, like\n// torches, light themselves, so they aren't tinted.\nfn tintAmount(light: BloxdLightIn, day: f32) -> f32 {\n    let open = smoothstep(0.5, 0.95, light.skyLight);\n    return day * open * (1.0 - saturate(peak(light.emissive)));\n}\n\n// Faces with less of the game's face light than LIT_FROM count as turned\n// away from it, and faces with more than LIT_TO as lit, blending between.\nconst LIT_FROM = 0.15;\nconst LIT_TO = 0.85;\n\n// LIT_TINT on lit faces and SHADE_TINT on faces turned away, as far as\n// `amount` says. `directLit` is how lit the face is, from 0 to 1.\nfn faceTint(directLit: f32, amount: f32) -> vec3f {\n    return mix(vec3f(1.0), mix(SHADE_TINT, LIT_TINT, directLit), amount);\n}\n\n// Face shading from `base` with more contrast. Outdoors by day, faces the\n// game's light lands on take LIT_TINT, and faces turned away SHADE_TINT.\n// plantColour() repeats this and faceBase() for its backdrop: change both.\nfn faceShade(light: BloxdLightIn, base: vec3f, day: f32) -> vec3f {\n    let shaded = max(vec3f(1.0) - (vec3f(1.0) - base) * FACE_CONTRAST,\n        vec3f(0.0));\n    let directLit = smoothstep(LIT_FROM, LIT_TO, light.directional);\n    return shaded * faceTint(directLit, tintAmount(light, day));\n}\n\n// faceShade() for a terrain face behind a plant, at this level of faceStep().\n// plantColour() works out what the three faces share once: `offset + slope\n// * level` is faceShade()'s `1 - (1 - base) * FACE_CONTRAST`.\nfn terrainShade(offset: vec3f, slope: vec3f, level: f32, directLit: f32,\n    amount: f32) -> vec3f {\n    return saturate(offset + slope * level) * faceTint(directLit, amount);\n}\n\n// As bloxdLitColour, with this pack's face shading from `base` and light.\nfn litColour(surface: BloxdSurface, light: BloxdLightIn, base: vec3f,\n    lit: Lighting) -> vec3f {\n    return shadedColour(surface, faceShade(light, base, lit.day), lit);\n}\n\n// litColour(), with the face shading given.\nfn shadedColour(surface: BloxdSurface, shade: vec3f, lit: Lighting) -> vec3f {\n    let overlay = surface.overlayColour;\n    let overlaid = mix(surface.colour, overlay.rgb, overlay.a);\n    let enchant = surface.enchantColour;\n    let enchanted = mix(overlaid * shade, enchant.rgb, enchant.a);\n    return max(enchanted * lit.world, vec3f(0.0));\n}\n\n// ---- Grade\n\n// Lift mid-tones, then saturate, more for dull colours. Bright colours (sand,\n// snow, glowing blocks) take at most BRIGHT_SATURATION, around their\n// brightest channel, so none passes 1 or turns white beside the rest. Then\n// tint dark colours by DARK_TONE, and ease the brightest channel off from KNEE.\nfn grade(colour: vec3f, day: f32) -> vec3f {\n    let saturation = mix(NIGHT_SATURATION, SATURATION, day);\n    let luminance = max(luma(colour), 1e-4);\n    let x = min(luminance, 1.0);\n    let lifted = x + 4.0 * MID_LIFT * x * x * (1.0 - x) * (1.0 - x);\n    let raised = colour * (lifted / luminance);\n    let top = peak(raised);\n    let spread = top - min(raised.r, min(raised.g, raised.b));\n    let dull = 1.0 - saturate(spread * 2.5);\n    let amount = max(saturation + VIBRANCE * dull, 1.0);\n    let bright = min(amount, BRIGHT_SATURATION);\n    let blend = smoothstep(0.6, 0.9, top);\n    // Saturating around luma and around the peak, mixed, is raised * scale +\n    // offset, so its luma before the clamp at 0 is lifted * scale + offset.\n    let scale = mix(amount, bright, blend);\n    let offset = mix(lifted * (1.0 - amount), top * (1.0 - bright), blend);\n    let saturated = max(raised * scale + offset, vec3f(0.0));\n    let brightness = smoothstep(0.05, 0.75, lifted * scale + offset);\n    let tone = mix(DARK_TONE, vec3f(1.0), brightness);\n    return softClip(saturated * tone, KNEE);\n}\n\n// Full daylight leaves block light no room to brighten what it lights, so\n// colours near block light move towards its colour instead. They move SPILL\n// of the way at its source, and less further out. Fog is applied last.\n// spillFrom() below repeats this: change both.\nfn spillAndFog(colour: vec3f, light: BloxdLightIn, lit: Lighting) -> vec3f {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    var spilled = colour;\n    if (spill > 0.0) {\n        let towards = lit.block / max(peak(lit.block), 1e-4);\n        spilled = mix(colour, towards, spill);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n\n// Terrain and models other than plants in the world, before\n// spillAndFog(). pack.wgsl's terrain hook repeats this under\n// __BLOXD_INTERNAL_LEVERS: change both.\nfn solidColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let colour = litColour(surface, light, faceBase(light), lit);\n    return grade(colour + surface.emission, lit.day);\n}\n\n#ifdef __BLOXD_INTERNAL_LEVERS\n// ---- Light per vertex\n\n// The renderer's built-in Low is compiled with __BLOXD_INTERNAL_LEVERS, which\n// no page defines (rust/crates/render-shaders-build's low_preset.rs). There\n// the engine works out what the terrain and liquid hooks take from the light\n// alone once a vertex, not once a fragment, held light included, and passes\n// it on interpolated. It also looks grade() up in a table baked for the\n// frame's daylight. With lighting off, a face's light is even across it, so\n// this changes nothing; with it on, only where light changes across a face\n// (near block and held light, and at the edge of shade under cover). A held\n// light's falloff across a big face is smeared most, which a spotlight's beam\n// shows, so while one is held the engine draws a twin of these programs that\n// works the spotlight's light out per fragment and adds it (spotHere()),\n// all else as here.\n\n// What a hook takes from the light alone: [0].rgb what its colour is\n// multiplied by (`multiply`), [0].a how far it spills towards block light's\n// colour, and [1].rgb that colour, as spillAndFog() works them out.\nfn spillFrom(light: BloxdLightIn, lit: Lighting, multiply: vec3f)\n    -> array<vec4f, 2> {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    let towards = lit.block / max(peak(lit.block), 1e-4);\n    return array<vec4f, 2>(vec4f(multiply, spill), vec4f(towards, 0.0));\n}\n\n// How far block light can still brighten what lighting() works out: its world\n// is 1 - blockRoom() * (1 - block) each channel, for block light up to 1, and\n// light past 1 brightens it no more. 0 with lighting off.\nfn blockRoom(light: BloxdLightIn, day: f32) -> vec3f {\n    if (!bloxdLit()) {\n        return vec3f(0.0);\n    }\n    let ambient = caveAmbient(light);\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shadeAmount(light));\n    let sky = skyLit(light, ambient, day, shadowed);\n    return (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * max(vec3f(1.0) - ambient, vec3f(0.0));\n}\n\n// What the engine works out a vertex for the terrain hook: [0] and [1].rgb\n// its light, solidColour()'s on terrain, whose faces have no overlay or\n// enchantment (the face's shading times the light reaching it), as\n// spillFrom() gives it; then what spotHere() reads, [1].a the peak of\n// lighting()'s block light, whose colour is [1].rgb's, and [2].rgb\n// blockRoom() times the face's shading.\nfn terrainVertexLight(light: BloxdLightIn) -> array<vec4f, 3> {\n    let lit = lighting(light);\n    let shade = faceShade(light, faceBase(light), lit.day);\n    return spotParts(light, lit, shade * lit.world, shade);\n}\n\n// The same for the water hook, whose light is the light reaching it.\nfn liquidVertexLight(light: BloxdLightIn) -> array<vec4f, 3> {\n    let lit = lighting(light);\n    return spotParts(light, lit, lit.world, vec3f(1.0));\n}\n\n// spillFrom()'s light with what spotHere() reads (terrainVertexLight()).\nfn spotParts(light: BloxdLightIn, lit: Lighting, multiply: vec3f,\n    shade: vec3f) -> array<vec4f, 3> {\n    let here = spillFrom(light, lit, multiply);\n    return array<vec4f, 3>(here[0], vec4f(here[1].rgb, peak(lit.block)),\n        vec4f(shade * blockRoom(light, lit.day), 0.0));\n}\n\n// `here`, a vertex's light worked out with no spotlight held, its [1].a the\n// peak of its block light (terrainVertexLight()), with the spotlight held\n// (light.heldLight, at this fragment) added as lighting() and spillFrom()\n// would have it: the brighter of it and block light lights each channel.\n// `room` is terrainVertexLight()'s [2]. Where the beam doesn't reach, `here`\n// as it is.\nfn spotHere(light: BloxdLightIn, here: array<vec4f, 2>, room: vec3f)\n    -> array<vec4f, 2> {\n    let held = tintedBlockLight(light.heldLight, HELD_WARMTH);\n    if (peak(held) <= 0.0) {\n        return here;\n    }\n    let block = here[1].rgb * here[1].a;\n    let brighter = max(max(vec3f(1.0) - block, vec3f(0.0))\n        - max(vec3f(1.0) - held, vec3f(0.0)), vec3f(0.0));\n    let near = pow(min(peak(light.heldLight), 1.0), SPILL_FOCUS);\n    let spill = max(here[0].a,\n        SPILL * near * light.skyLight * daylight(light));\n    return array<vec4f, 2>(vec4f(here[0].rgb + room * brighter, spill),\n        vec4f(max(block, held), 0.0));\n}\n\n// The light at this fragment: the vertex light worked out here, with no\n// light held, and the held light added (spotHere()), which is lighting()'s\n// and spillFrom()'s. The engine's build points these at the vertex stage's:\n// that light, and in the spotlight twin spotHere() adding the spotlight.\nfn terrainLightHere(light: BloxdLightIn) -> array<vec4f, 2> {\n    var unheld = light;\n    unheld.heldLight = vec3f(0.0);\n    let parts = terrainVertexLight(unheld);\n    return spotHere(light, array<vec4f, 2>(parts[0], parts[1]), parts[2].rgb);\n}\n\nfn liquidLightHere(light: BloxdLightIn) -> array<vec4f, 2> {\n    var unheld = light;\n    unheld.heldLight = vec3f(0.0);\n    let parts = liquidVertexLight(unheld);\n    return spotHere(light, array<vec4f, 2>(parts[0], parts[1]), parts[2].rgb);\n}\n\n// spillAndFog(), its spill worked out already (spillFrom()). The colour it\n// spills towards is brought back to a peak of 1, as corners lit by different\n// block light leave it dimmer between them.\nfn spillHereAndFog(colour: vec3f, light: BloxdLightIn,\n    here: array<vec4f, 2>) -> vec3f {\n    var spilled = colour;\n    if (here[0].a > 0.0) {\n        let towards = here[1].rgb / max(peak(here[1].rgb), 1e-4);\n        spilled = mix(colour, towards, here[0].a);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n#endif\n\n// ---- Plants\n\n// The game lights plants more evenly than terrain, which makes them look\n// brighter. So we light them like the terrain behind them instead.\n\n// Plants' material multiplies ambient and face light by these. Terrain's is 1.\nconst PLANT_AMBIENT = 1.6;\nconst PLANT_DIFFUSE = 0.3;\n\n// Each axis's value for the face towards the eye: looking along +x, the -x\n// face. A select per axis, as vector bools are untested on some phones.\nfn faceTowardsEye(plus: vec3f, minus: vec3f, view: vec3f) -> vec3f {\n    return vec3f(select(plus.x, minus.x, view.x > 0.0),\n        select(plus.y, minus.y, view.y > 0.0),\n        select(plus.z, minus.z, view.z > 0.0));\n}\n\n// We can't see what's behind a plant, so we guess from the view direction:\n// looking along an axis, you mostly see faces across it. Looking equally\n// along all three axes, there's no telling, so the plant keeps its own light.\n// Plants can fill the screen, so we mix the faces' shading and work out the\n// colour once, which gives the same colour as mixing the faces' colours.\nfn plantColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let view = normalize(light.position - bloxdEyePosition());\n    let along = abs(view);\n    let share = along / (along.x + along.y + along.z);\n\n    let steps = faceTowardsEye(FACE_STEP_PLUS, FACE_STEP_MINUS, view);\n    // faceShade()'s directLit for each. These would be consts, but naga\n    // can't work out smoothstep() in a const.\n    let litPlus = smoothstep(vec3f(LIT_FROM), vec3f(LIT_TO), FACE_LIGHT_PLUS);\n    let litMinus = smoothstep(vec3f(LIT_FROM), vec3f(LIT_TO), FACE_LIGHT_MINUS);\n    let faceLit = faceTowardsEye(litPlus, litMinus, view);\n\n    // A terrain face's faceBase() mixes its brightness under no face light\n    // and under the top's by its step.\n    let fill = light.ambient / PLANT_AMBIENT * AMBIENT_SCALE + light.emissive;\n    let dark = saturate(fill);\n    let bright = saturate(fill + TOP_LIGHT / PLANT_DIFFUSE * light.diffuse);\n    let offset = vec3f(1.0) - (vec3f(1.0) - dark) * FACE_CONTRAST;\n    let slope = (bright - dark) * FACE_CONTRAST;\n    let amount = tintAmount(light, lit.day);\n    let backdrop =\n        share.x * terrainShade(offset, slope, steps.x, faceLit.x, amount)\n        + share.y * terrainShade(offset, slope, steps.y, faceLit.y, amount)\n        + share.z * terrainShade(offset, slope, steps.z, faceLit.z, amount);\n\n    let diagonal = inverseSqrt(3.0);\n    let straight = saturate((max(along.x, max(along.y, along.z)) - diagonal)\n        / (1.0 - diagonal));\n    let own = faceShade(light, faceBase(light), lit.day);\n    let shade = mix(own, backdrop, PLANT_BACKDROP * straight);\n    return grade(shadedColour(surface, shade, lit) + surface.emission, lit.day);\n}\n\n// ---- Models on a retry\n\n// Models under __BLOXD_INTERNAL_MODEL_RETRY, before spillAndFog(): the game's own face\n// light through faceShade(), with no even steps and nothing read from the\n// face's flags or the eye. The engine compiles this only where a device failed\n// to build the model code above (Android Adreno 6xx/7xx phones, for placed\n// models): see apps/web/src/shaderPack/README.md.\nfn modelColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let base = gameFaceBase(light, light.directional);\n    return grade(litColour(surface, light, base, lit) + surface.emission,\n        lit.day);\n}\n",
-        "pack.json": '{ "apiVersion": 5, "name": "Low Preset", "author": "Bloxd" }\n',
-        "pack.wgsl": "// Low: shade under cover, and deep water with bright crests, without\n// reflections, glints or foam. Ice is lit like other blocks, and there are no\n// clouds.\n\n// Switches: put // before one to turn it off, or remove it to turn it on.\n// #define SHADOWS                          // Real shadows, not shade under\n                                            // cover. Costlier, and hides the\n                                            // game's circle shadows.\n// #define CLOUDS                           // Clouds as blocks in the sky.\n\n// Faces: the game's shading in even steps, with less fill and more contrast.\nconst AMBIENT_SCALE = 0.95;                 // Share of ambient light kept.\nconst FACE_CONTRAST = 1.15;                 // Unlit faces this times as dark.\nconst BOTTOM_LIFT = 0.1;                    // Bottoms this far towards tops.\nconst LIT_TINT = vec3f(1.0, 1.0, 0.98);     // Outdoors by day, lit faces,\nconst SHADE_TINT = vec3f(0.92, 0.96, 1.12); // and faces turned away.\n\n// Plants: lit like the terrain behind them.\nconst PLANT_BACKDROP = 1.0;                 // 0 none, 1 full.\n\n// The sun's colour (Natural Pack's).\nconst SUN_TINT = vec3f(1.0, 0.88, 0.68);\n\n// Shadows only dim sky light, so block light still shows in them. They dim\n// it towards SHADE_COLOUR, Natural Pack's shade relative to its midday sun.\nconst SHADOW_STRENGTH = 0.5;                // With SHADOWS: 0 none, 1 full.\nconst FAKE_SHADOW_STRENGTH = 0.4;           // Without, shade under cover.\nconst SHADE_COLOUR = vec3f(0.56, 0.62, 0.78) / (SUN_TINT * 1.25);\n\n// Block and held light, night and caves (lighting on).\nconst BLOCK_LIGHT_REACH = 1.2;              // Above 1, light carries further.\nconst TORCH_TINT = vec3f(1.23, 1.03, 0.76); // Warm light (torches, lava).\nconst HELD_WARMTH = 0.6;                    // Share of that held light takes.\nconst COOL_WHITEN = 0.4;                    // Blue light turns this far white\nconst COOL_GAIN = 1.1;                      // and this much brighter.\nconst SPILL = 0.2;                          // By day, colours turn this far\nconst SPILL_FOCUS = 4.0;                    // to block light's, near it.\nconst MOON_TINT = vec3f(0.86, 0.96, 1.28);  // Sky light at night,\nconst MOON_GAIN = 1.15;\nconst CAVE_TINT = vec3f(0.98, 0.99, 1.05);  // and ambient light without it.\nconst CAVE_LIFT = 1.23;\n\n// Grade.\nconst SATURATION = 1.18;                    // By day,\nconst NIGHT_SATURATION = 1.28;              // and at night.\nconst VIBRANCE = 0.12;                      // More for dull colours.\nconst BRIGHT_SATURATION = 1.07;             // At most, for sand and snow.\nconst MID_LIFT = 0.16;                      // Brightens mid-tones.\nconst KNEE = 0.94;                          // Channels ease to 1 above this.\nconst DARK_TONE = vec3f(0.96, 0.99, 1.05);  // Dark colours times this.\n\n// Water.\nconst WATER_TINT = vec3f(0.12, 0.41, 0.65);\nconst WATER_ALPHA = 0.82;                   // Opacity.\n\n// Waves.\nconst WIND_ANGLE = 45.0;                    // Degrees from +x towards +z.\nconst SWELL_SPEED = 1.6;                    // Blocks a second, against it.\nconst BEND = 3.0;                           // How far swells bend, in blocks,\nconst SHIFT = 2.5;                          // and shift in patches.\nconst CHOP = 0.35;                          // Share of the height from chop.\nconst CREST_TINT = vec3f(0.15, 0.46, 0.68); // Crests turn to this tint\nconst CREST_FROM = 0.45;                    // from this height,\nconst CREST_TO = 0.8;                       // fully by this one (0-1).\n\n// Clouds.\nconst CLOUD_THRESHOLD = 0.57;               // Controls cloud cover: ~34%.\nconst CLOUD_HEIGHT = 300.0;                 // Blocks above the camera.\nconst CLOUD_DEPTH = 16.0;                   // Blocks from bottom to top.\nconst CLOUD_TEXEL = 16.0;                   // Blocks across a cloud texel.\nconst CLOUD_SIZE = vec2f(9.0, 13.0);        // Texels across a cloud, x and z.\nconst DOME = 0.125;                         // Curves into a dome. 0 = flat.\nconst CLOUD_DRIFT = vec2f(0.0, 2.5);        // Blocks a second along x and z.\nconst HORIZON_FADE = 0.2;                   // Fade out near the horizon.\nconst DAY_CLOUD = vec3f(1.0, 1.0, 1.0);     // Colour by day,\nconst NIGHT_CLOUD = vec3f(0.4, 0.3, 0.4);   // and by night.\nconst SKY_IN_CLOUDS = 0.5;                  // Sky colour bottoms take,\nconst SKY_IN_SIDES = 0.25;                  // and sides take.\n\nfn bloxdTerrainLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n#ifdef __BLOXD_INTERNAL_LEVERS\n    // The built-in Low's light per vertex (light.wgsl): solidColour() and\n    // spillAndFog() with the light worked out already.\n    let here = terrainLightHere(light);\n    let colour = max(surface.colour * here[0].rgb, vec3f(0.0));\n    let graded = grade(colour + surface.emission, daylight(light));\n    out.colour = spillHereAndFog(graded, light, here);\n#else\n    let lit = lighting(light);\n    out.colour = spillAndFog(solidColour(surface, light, lit), light, lit);\n#endif\n    return out;\n}\n\nfn bloxdModelLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n#ifdef __BLOXD_INTERNAL_MODEL_RETRY\n    // A device failed to build the code below: models keep the game's face\n    // light (modelColour()).\n    out.colour = spillAndFog(modelColour(surface, light, lit), light, lit);\n#else\n#ifdef __BLOXD_INTERNAL_PLANTLESS\n    // The built-in Low's plantless twin, for GPUs that fail to build the plant\n    // backdrop: plants shade as every other model.\n    let colour = solidColour(surface, light, lit);\n#else\n    // Only plants in the world, not held or dropped ones.\n    var colour: vec3f;\n    if (light.flags.flat && light.flags.placed) {\n        colour = plantColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n#endif\n    out.colour = spillAndFog(colour, light, lit);\n#endif\n    return out;\n}\n\nfn bloxdLiquidSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n    // The game's colour divided by DEFAULT_WATER leaves its corner shading.\n    let tint = mix(WATER_TINT, CREST_TINT, crestAt(surface));\n    out.colour = tint * (surface.colour / DEFAULT_WATER);\n#ifdef BLOXD_STRICT\n    // Strict games: never easier to see through than the game's water.\n    out.alpha = max(WATER_ALPHA, surface.alpha);\n#else\n    out.alpha = WATER_ALPHA;\n#endif\n    return out;\n}\n\nfn bloxdLiquidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n\n    // Almost fully fogged, the game's colour will do.\n    if (1.0 - light.fogAlpha < 0.02) {\n        return out;\n    }\n\n    // Lit like the land, without the game's face shading, so water's sides\n    // aren't darker than its top.\n#ifdef __BLOXD_INTERNAL_LEVERS\n    // The built-in Low's light per vertex (light.wgsl), as below.\n    let here = liquidLightHere(light);\n    let graded = grade(surface.colour * here[0].rgb, daylight(light));\n    out.colour = spillHereAndFog(graded + surface.emission, light, here);\n#else\n    let lit = lighting(light);\n    let graded = grade(surface.colour * lit.world, lit.day);\n    // Water's emission is 0, but we add it to show where emission goes.\n    out.colour = spillAndFog(graded + surface.emission, light, lit);\n#endif\n    return out;\n}\n\n#ifdef CLOUDS\n// The game's sky, with clouds that hide the stars, sun and moon.\nfn bloxdSkyLight(sky: BloxdSkyIn) -> BloxdSky {\n    var out = bloxdDefaultSkyLight(sky);\n    let up = sky.direction.y;\n    if (up <= 0.0) {\n        return out;\n    }\n\n    // Where the view meets the cloud layer, in world coordinates, so the\n    // clouds stay put as the camera moves, and drift. Then in texels, so\n    // clouds look pixelated rather than filtered.\n    let eye = bloxdWorldPosition(bloxdEyePosition()).xz;\n    let drifted = eye - CLOUD_DRIFT * bloxdSeconds();\n    let slope = sky.direction.xz / (up + DOME);\n    let bottom = (drifted + slope * CLOUD_HEIGHT) / CLOUD_TEXEL;\n    let top = (drifted + slope * (CLOUD_HEIGHT + CLOUD_DEPTH)) / CLOUD_TEXEL;\n    let share = blockShare(bottom, top);\n\n    // Far clouds are small on screen, and would flicker, so fade them out.\n    let fade = smoothstep(0.0, HORIZON_FADE, up);\n\n    // Clouds are bright during the day and dark during the night, and take\n    // some of the sky's colour, such as at sunset or in a game that tints\n    // its sky.\n    let day = smoothstep(-0.1, 0.1, bloxdSunDirection().y);\n    let cloud = mix(NIGHT_CLOUD, DAY_CLOUD, day);\n    out.colour = mix(out.colour, cloud, (1.0 - share) * fade);\n    bloxdSetCloudCover(select(0.0, fade, share < 1.0));\n    return out;\n}\n#endif\n",
-        "water.wgsl": "// Water: one deep colour, turning towards CREST_TINT on the crests of a\n// swell, a cross swell and chop, which each move their own way. One read of\n// the engine's noise bends the swells, shifts them in patches and makes the\n// chop, so no crest runs straight or repeats for long. The swells are based\n// on Natural Pack's water (CubeShaders by NotCubeYT). We work out the waves at\n// the centre of each texel, so their shapes keep to the texel grid.\n\nconst DEFAULT_WATER = vec3f(0.5, 0.5, 0.8); // The game's water colour.\n\n// About 1 - |sin(x)|, with sharp crests and broad troughs, without a sine.\nfn cusp(x: f32) -> f32 {\n    let t = fract(x * 0.3183099) * 2.0 - 1.0; // x / pi: one cusp per pi\n    return t * t;\n}\n\n// The waves' height, 0-1, at a world x and z, `time` seconds into the hour.\nfn waveHeight(world: vec2f, time: f32) -> f32 {\n    let wind = vec2f(cos(radians(WIND_ANGLE)), sin(radians(WIND_ANGLE)));\n    // The wind turned 37 degrees.\n    let across = wind * 0.8 + vec2f(wind.y, -wind.x) * 0.6;\n\n    // The noise's x and y bend the swells, z shifts them back and forth in\n    // patches, and w, folded at its middle, makes thin ridges: the chop.\n    let noise = bloxdValueNoise2d(world * 0.6 + vec2f(-0.1, 0.075) * time);\n    let bent = world + (noise.xy - 0.5) * BEND;\n    let shift = noise.z * SHIFT;\n    let chop = 1.0 - abs(noise.w * 2.0 - 1.0);\n\n    let swell = cusp((dot(bent, wind) + time * SWELL_SPEED) * 0.7 + shift);\n    let crossing = cusp((dot(bent, across) + time * SWELL_SPEED * 0.6) * 1.1\n        - shift);\n    return mix(swell * 0.55 + crossing * 0.45, chop, CHOP);\n}\n\n// How far the fragment's texel is up a crest, 0-1. 0 on sides.\nfn crestAt(surface: BloxdSurfaceIn) -> f32 {\n    if (surface.normal.y < 0.5) {\n        return 0.0;\n    }\n    // The centre of the texel along x and z.\n    let texel = (floor(surface.position.xz * BLOCK_TEXELS) + 0.5)\n        / BLOCK_TEXELS;\n    let world = texel + vec2f(bloxdRenderOffset().xz);\n    let height = waveHeight(world, bloxdSeconds() % 3600.0);\n    return smoothstep(CREST_FROM, CREST_TO, height);\n}\n"
-      },
-      high: {
-        "clouds.wgsl": "// Clouds: a layer of pixelated clouds as blocks, high above the camera,\n// drifting.\n\n#ifdef CLOUDS\n// Each cloud texel's density minus CLOUD_THRESHOLD, so cloud is above 0. The\n// engine bakes it once into a repeating tile, which bloxdCloudTexel reads.\n// The noise repeats with the tile, so there's no seam. It's simplex noise at\n// two sizes, scaled so the threshold leaves about a third of the sky covered.\n// Simplex features are small, so the noise runs 2.68x larger.\nfn bloxdCloudTexture(texel: vec2i) -> f32 {\n    let size = 2.6833 * CLOUD_SIZE;\n    let p = (vec2f(texel) + 0.5) / size;\n    let period = f32(bloxdCloudTextureSize) / size;\n    let coarse = bloxdGradientNoise2dPeriodic(p, period, vec2i(187, 209)).x;\n    let fine = bloxdGradientNoise2dPeriodic(\n        2.5 * p, 2.5 * period, vec2i(27, 231)).y;\n    let density = saturate(0.90913 * (coarse + 0.5 * fine) - 0.18585);\n    return density - CLOUD_THRESHOLD;\n}\n\n// How much sky colour shows where a view crosses the cloud layer, from\n// `bottom` to `top` in texels. That's SKY_IN_CLOUDS for a cloud's bottom,\n// SKY_IN_SIDES for its side, and 1 for no cloud. We walk texel to texel,\n// skipping texels bloxdCloudSignedDistanceAhead says are clear.\nfn blockShare(bottom: vec2f, top: vec2f) -> f32 {\n    let span = abs(floor(top) - floor(bottom));\n    let delta = top - bottom;\n    var texel = floor(bottom);\n    let ahead = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n    if (ahead > max(span.x, span.y) + 1.0) {\n        return 1.0;\n    }\n\n    // 0 means the engine couldn't work out the distance.\n    if (ahead == 0.0) {\n        return walkShare(bottom, top);\n    }\n    if (ahead < 0.0) {\n        return SKY_IN_CLOUDS;\n    }\n\n    // How much of the walk, 0-1, crosses one texel in x and z, and how much\n    // reaches the next texel edge in each.\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    let last = i32(span.x + span.y);\n    var readAt = i32(ahead);\n    for (var i = 1; i <= last; i++) {\n        // Step into the next texel across x or z, so we'd see its side.\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        if (i >= readAt) {\n            let r = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n            if (r < 0.0) {\n                return SKY_IN_SIDES;\n            }\n            readAt = i + i32(r);\n        }\n    }\n    return 1.0;\n}\n\n// blockShare's walk, reading every texel's density.\nfn walkShare(bottom: vec2f, top: vec2f) -> f32 {\n    let delta = top - bottom;\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    var texel = floor(bottom);\n    let crossings = abs(floor(top) - texel);\n    let last = i32(crossings.x + crossings.y);\n    var share = SKY_IN_CLOUDS;\n    for (var i = 0; i <= last; i++) {\n        if (bloxdCloudTexel(vec2i(texel)) > 0.0) {\n            return share;\n        }\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        share = SKY_IN_SIDES;\n    }\n    return 1.0;\n}\n#endif\n",
-        "common.wgsl": "// Helpers the light, ice and water share.\n\nconst BLOCK_TEXELS = 8.0;        // Texels along a block's texture.\n\n// Relative luminance (apparent brightness).\nfn luma(colour: vec3f) -> f32 {\n    return dot(colour, vec3f(0.2126, 0.7152, 0.0722));\n}\n\n// The brightest channel.\nfn peak(colour: vec3f) -> f32 {\n    return max(colour.r, max(colour.g, colour.b));\n}\n\n// Scales a colour down as a whole once its brightest channel passes the\n// knee, easing it towards 1 so it keeps its hue (Natural Pack's softClip,\n// CubeShaders by NotCubeYT).\nfn softClip(colour: vec3f, knee: f32) -> vec3f {\n    let top = peak(colour);\n    if (top <= knee) {\n        return colour;\n    }\n    let room = 1.0 - knee;\n    let squeezed = knee + room * (1.0 - 1.0 / (1.0 + (top - knee) / room));\n    return colour * (squeezed / top);\n}\n\n// Three random values in 0-1 per cell at integer coordinates: PCG3D, from\n// Jarzynski and Olano's \"Hash Functions for GPU Rendering\".\nfn hashCell(cell: vec3i) -> vec3f {\n    var v = bitcast<vec3u>(cell) * 1664525 + 1013904223;\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    v ^= v >> vec3u(16);\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    return vec3f(v >> vec3u(8)) / 16777216.0;\n}\n\n// 0-1 through a cycle that runs a whole number of times an hour, so the\n// timer's hourly wrap doesn't jump.\nfn hourCycle(cyclesPerHour: f32, offset: f32) -> f32 {\n    let hour = (bloxdSeconds() % 3600.0) / 3600.0;\n    return fract(hour * floor(cyclesPerHour) + offset);\n}\n\nfn hasSun(sun: vec3f) -> bool {\n    return dot(sun, sun) > 0.25;\n}\n\n// 1 in full daylight, 0 at night, by the sun's height. Worlds without a sun\n// count as day.\nfn dayBySun(sun: vec3f) -> f32 {\n    if (!hasSun(sun)) {\n        return 1.0;\n    }\n    return smoothstep(-0.08, 0.18, sun.y);\n}\n\n// How golden the sun is at this height: most just above the horizon\n// (Natural Pack's, as is sunColour).\nfn golden(height: f32) -> f32 {\n    let rising = smoothstep(-0.14, 0.02, height);\n    return rising * (1.0 - smoothstep(0.04, 0.45, height)) * 1.2;\n}\n\nfn sunColour(height: f32) -> vec3f {\n    return mix(SUN_TINT, SUNSET_TINT, golden(height));\n}\n",
-        "foam.wgsl": "// Shore foam: a band along the water's edge that laps in and out, with a\n// grain of bubbles, where water.wgsl finds a shore behind the water (with\n// SCENE_DEPTH).\n\n#ifdef SCENE_DEPTH\n// Foam on a top texel, by how far its centre is from the block side its eye\n// ray meets under water. Models never sit on whole blocks, so get none.\nfn shoreFoam(centre: vec3f, behind: vec3f, behindNormal: vec3f,\n    waveHeight: f32, texel: vec3i) -> f32 {\n    let view = normalize(centre - bloxdEyePosition());\n    if (view.y >= 0.0) {\n        return 0.0;\n    }\n\n    // What's behind is a side at a whole x or z, or the bank's top or floor\n    // at a whole y. Its facing is unreliable at edges, so it only breaks ties.\n    let below = centre.y - behind.y;\n    let off = abs(behind - round(behind));\n    let facing = abs(behindNormal);\n    let sideX = off.x < 0.05;\n    let sideZ = off.z < 0.05;\n    let level = off.y < 0.05;\n    let bank = level && below < 0.3;\n    let side = (sideX || sideZ) && (!level || max(facing.x, facing.z) > 0.9);\n    if (!bank && !side) {\n        return 0.0;\n    }\n\n    // The side's plane, or for the bank's top, the plane of its nearest edge.\n    let alongX = select(sideX && (!sideZ || facing.x >= facing.z),\n        off.x <= off.z, bank);\n    let reach = select(abs(centre.z - round(behind.z)),\n        abs(centre.x - round(behind.x)), alongX);\n    let across = max(select(abs(view.z), abs(view.x), alongX), 1e-4);\n    let along = select(abs(view.x), abs(view.z), alongX);\n    let gap = reach * max(along / across, 1.0);\n\n    // Fades by how deep the ray from the texel's far side meets the side,\n    // gone by SHORE_DEPTH, so no ray reaches under it to the floor.\n    let deepest = (reach + 0.5 / BLOCK_TEXELS) * -view.y / across;\n    let shown = saturate(1.0 - deepest / SHORE_DEPTH);\n\n    // The band laps in and out, a little later further along the shore, and\n    // each texel's reach has a fixed grain and bubbles on their own cycles.\n    let random = hashCell(texel + vec3i(0, 77, 0));\n    let world = (vec3f(texel) + 0.5) / BLOCK_TEXELS;\n    let lapCycle = hourCycle(3600.0 / FOAM_LAP_SECONDS, 0.0);\n    let lap = 1.0\n        + FOAM_LAP * sin(bloxdTau * lapCycle + (world.x + world.z) * 0.6);\n    let band = FOAM_WIDTH * lap;\n    let bubbleCycle = hourCycle(240.0 + random.y * 240.0, random.z);\n    let bubble = sin(bloxdTau * bubbleCycle);\n    let edge = gap + (random.x - 0.5) * FOAM_GRAIN + bubble * FOAM_BUBBLE\n        - waveHeight * 0.05;\n    return (1.0 - smoothstep(band * FOAM_SOLID, band, edge)) * shown;\n}\n#endif\n",
-        "ice.wgsl": "// Ice: a wide sheen from the sun and, with ICE_GLINTS, a few texels that\n// glint now and then. It's lit and graded like the rest of the pack, with its\n// own tint and face light. It's paler where it's brightest, by day and night.\n\n// The sheen, added before the grade, and how far the texel turns towards\n// ICE_GLINT_COLOUR, before it's lit (0 without ICE_GLINTS).\nstruct IceShine {\n    sheen: vec3f,\n    glint: f32,\n}\n\n// Both show by day under open sky, and with SHADOWS, out of shadow. A glint\n// is a whole texel switching fully on for a moment every 5 to 10 seconds,\n// whitened by an amount it picks at random. More texels glint within the\n// sun's highlight, but it doesn't change their colour.\nfn iceShine(light: BloxdLightIn, sunlit: f32) -> IceShine {\n    let sunDirection = bloxdSunDirection();\n    let eye = bloxdEyePosition();\n    let halfway = normalize(eye - light.position) + sunDirection;\n    let facing = saturate(dot(light.normal, halfway)\n        / max(length(halfway), 1e-4));\n    let shown = smoothstep(0.0, 0.2, sunDirection.y)\n        * smoothstep(0.45, 0.98, light.skyLight);\n#ifdef ICE_GLINTS\n    let texel = floor(light.position * BLOCK_TEXELS - light.normal * 0.5);\n    let worldTexel = vec3i(texel) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n    let random = hashCell(worldTexel);\n\n    // The highlight at the texel's centre, so it glints or doesn't as a whole.\n    let centre = (texel + 0.5 + light.normal * 0.5) / BLOCK_TEXELS;\n    let centreHalfway = normalize(eye - centre) + sunDirection;\n    let centreFacing = saturate(dot(light.normal, centreHalfway)\n        / max(length(centreHalfway), 1e-4));\n    let highlight = max(pow(centreFacing, ICE_GLINT_FOCUS),\n        centreFacing * ICE_GLINT_FLOOR);\n    let picked = random.z >= 1.0 - ICE_GLINT_SHARE * highlight;\n    let cycle = hourCycle(360.0 + random.x * 360.0, random.y);\n    let on = picked && cycle < ICE_GLINT_ON;\n    // A fourth random value, from the hash of a texel far above.\n    let whiteness = hashCell(worldTexel + vec3i(0, 1048576, 0)).x;\n#endif\n    let sheen = light.skyLightColour * shown * sunlit * ICE_SHEEN\n        * pow(facing, ICE_SHEEN_FOCUS);\n#ifdef ICE_GLINTS\n    return IceShine(sheen, select(0.0, shown * sunlit * whiteness, on));\n#else\n    return IceShine(sheen, 0.0);\n#endif\n}\n\nfn iceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let shine = iceShine(light, lit.sunlit);\n\n#ifdef ICE_GLINTS\n    // Glints dim with the face's light, as ice's shading does. Ice texels'\n    // brightest channel is 0.97-1 before ambient occlusion, so scaling the\n    // glint colour by it keeps the occlusion.\n    let faceLit = pow(saturate(light.directional / TOP_LIGHT), ICE_GLINT_CURVE);\n    var glinted = surface;\n    glinted.colour = mix(surface.colour * ICE_TINT,\n        ICE_GLINT_COLOUR * peak(surface.colour), shine.glint * faceLit);\n#else\n    var glinted = surface;\n    glinted.colour = surface.colour * ICE_TINT;\n#endif\n    var faces = light;\n    faces.directional = ICE_FACE_LIGHT\n        * pow(max(light.directional, 1e-6), ICE_FACE_CURVE);\n    faces.ambient = light.ambient * ICE_AMBIENT;\n    // That already keeps ice's top and sides apart, so it takes the game's\n    // face brightness rather than faceBase's even steps.\n    let base = gameFaceBase(faces, faces.directional);\n\n    // Paler where brightest, and in the sheen. Brightness is judged outdoors\n    // by day, so it's the same anywhere. Paling comes after the grade, which\n    // would undo some of it.\n    let lift = shine.sheen * ICE_SHEEN_LIFT;\n    var outdoors = faces;\n    outdoors.skyLight = 1.0;\n    let outdoorPeak = peak(glinted.colour * faceShade(outdoors, base, 1.0)\n        + lift);\n    let edge = smoothstep(ICE_PALE_FROM, ICE_PALE_TO, outdoorPeak) * ICE_PALE;\n    let litIce = litColour(glinted, faces, base, lit) + lift + surface.emission;\n    let graded = grade(litIce, lit.day);\n    let pale = saturate(edge + peak(shine.sheen) * ICE_SHEEN_PALE);\n    return mix(graded, vec3f(peak(graded)), pale);\n}\n",
-        "light.wgsl": "// Light and colour for terrain and models, which ice and water build on. We\n// re-weight and tint the game's light, add shadows, then grade the colour.\n\n// ---- Shadows\n\n#ifdef SHADOWS\n// How much of the sun or moon reaches the fragment past what's in its way.\n// bloxdShadow also fades faces turned away from the light, which the game's\n// shading already does, so we divide that back out. Where the light is too\n// low or the face turned too far to tell, it counts as lit.\nfn sunReaching(light: BloxdLightIn) -> f32 {\n    let toLight = -bloxdShadowDirection();\n    let towards = dot(light.normal, toLight);\n    let risen = smoothstep(0.0, 0.1, toLight.y);\n    let facing = risen * smoothstep(0.0, 0.5, towards);\n    let unshadowed = saturate(bloxdShadow() / max(facing, 1e-3));\n    return mix(1.0, unshadowed, smoothstep(0.0, 0.25, facing));\n}\n#else\n// The sky light level, 0-15, as Natural Pack decodes it. The game passes it\n// on through the curve 1 - (1 - x / (3 - 2x))^3, for x = level / 15.\nfn skyLevel(skyLight: f32) -> f32 {\n    let curved = max(1.0 - clamp(skyLight, 0.0, 1.0), 0.0);\n    let base = 1.0 - pow(curved, 1.0 / 3.0);\n    return 45.0 * base / max(1.0 + 2.0 * base, 0.0001);\n}\n\n// Without SHADOWS, we shade under anything overhead, fully from sky light\n// level 14 down, and not at 15. It only shows by day with lighting on, and\n// fades out below about level 5.\nfn shadeUnderCover(light: BloxdLightIn) -> f32 {\n    let sunDirection = bloxdSunDirection();\n    let sky = light.skyLight;\n    if (!hasSun(sunDirection) || sky >= 1.0) {\n        return 0.0;\n    }\n\n    // Sky light 0.99 is level 13.7, so only work out the level above it.\n    var covered = 1.0;\n    if (sky > 0.99) {\n        covered = 1.0 - smoothstep(14.0, 15.0, skyLevel(sky));\n    }\n    let shaded = covered * smoothstep(0.0, 0.35, sky);\n    return shaded * dayBySun(sunDirection) * FAKE_SHADOW_STRENGTH;\n}\n#endif\n\n// ---- Light\n\n// What the hooks work out once from the game's light.\nstruct Lighting {\n    day: f32,     // daylight()\n    sunlit: f32,  // sunReaching(), 1 without SHADOWS\n    block: vec3f, // block and held light, the brighter in each channel\n    world: vec3f, // all the light reaching the fragment, before face shading\n}\n\n// 1 by day or with lighting off, 0 at night. We go by the sky light's colour,\n// as some skies have no sun.\nfn daylight(light: BloxdLightIn) -> f32 {\n    return smoothstep(0.35, 0.85, luma(light.skyLightColour));\n}\n\n// Block or held light, carried further without passing 1 at its source.\n// Warm light is tinted by TORCH_TINT, scaled by `warmth`. Blue light turns\n// whiter and brighter, so it doesn't look weak. White light stays white.\nfn tintedBlockLight(raw: vec3f, warmth: f32) -> vec3f {\n    let strength = min(peak(raw), 1.0);\n    if (strength <= 0.0) {\n        return vec3f(0.0);\n    }\n    let invStrength = 1.0 / strength;\n    let blue = saturate((raw.b - max(raw.r, raw.g)) * invStrength * 3.0);\n    let warm = saturate((raw.r - raw.b) * invStrength * 4.0) * warmth;\n    let reached = (1.0 - pow(1.0 - strength, BLOCK_LIGHT_REACH)) * invStrength;\n    // f32() only sets how the maths rounds: COOL_GAIN to f32 first.\n    let gain = 1.0 + blue * (f32(COOL_GAIN) - 1.0);\n    let whitened = mix(raw, vec3f(strength), blue * COOL_WHITEN) * gain;\n    return whitened * mix(vec3f(1.0), TORCH_TINT, warm) * reached;\n}\n\n// The light reaching the fragment, as bloxdWorldLight but tinted, dimmed by\n// shadows, and with block light filling what sky light leaves dark, up to 1.\nfn lighting(light: BloxdLightIn) -> Lighting {\n    let day = daylight(light);\n#ifdef SHADOWS\n    let sunlit = sunReaching(light);\n    let shade = (1.0 - sunlit) * SHADOW_STRENGTH;\n#else\n    let sunlit = 1.0;\n    let shade = shadeUnderCover(light);\n#endif\n    let block = max(tintedBlockLight(light.blockLight, 1.0),\n        tintedBlockLight(light.heldLight, HELD_WARMTH));\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shade);\n    if (!bloxdLit()) {\n        return Lighting(day, sunlit, block, shadowed);\n    }\n    let cave = 1.0 - smoothstep(0.05, 0.5, light.skyLight);\n    let ambient = light.ambientLightColour\n        * mix(vec3f(1.0), CAVE_TINT * CAVE_LIFT, cave);\n    let night = mix(MOON_TINT * MOON_GAIN, vec3f(1.0), day);\n    let sky = mix(ambient, light.skyLightColour * night * shadowed,\n        light.skyLight);\n    let withBlock = ambient + block * max(vec3f(1.0) - ambient, vec3f(0.0));\n    let dark = (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * (vec3f(1.0) - min(withBlock, vec3f(1.0)));\n    return Lighting(day, sunlit, block, vec3f(1.0) - dark);\n}\n\n// The game's two face lights, which the API doesn't give us: the direction\n// towards each light, and how strong the second is.\nconst KEY_LIGHT = vec3f(-2.0, 2.0, -1.0) / 3.0;\nconst FILL_LIGHT = vec3f(1.0, 2.0, 2.0) / 3.0;\nconst FILL_STRENGTH = 0.35;\n\n// Their light on each face of a block, dimmest first after the bottom's 0:\n// the two sides only the second light reaches, the key light's two, the top.\nconst POS_X_LIGHT = FILL_STRENGTH * FILL_LIGHT.x;\nconst POS_Z_LIGHT = FILL_STRENGTH * FILL_LIGHT.z;\nconst NEG_Z_LIGHT = -KEY_LIGHT.z;\nconst NEG_X_LIGHT = -KEY_LIGHT.x;\nconst TOP_LIGHT = KEY_LIGHT.y + FILL_STRENGTH * FILL_LIGHT.y;\n\n// 0 up to `low`, 1 from `high`, in a straight line between.\nfn rampBetween(x: f32, low: f32, high: f32) -> f32 {\n    return saturate((x - low) / (high - low));\n}\n\n// The game's face light in even steps, one a face: BOTTOM_LIFT on the bottom,\n// then even steps up to 1 on the top. Faces at an angle fall in between.\nconst FACE_STEP = (1.0 - BOTTOM_LIFT) / 5.0;\nfn faceStep(directional: f32) -> f32 {\n    return BOTTOM_LIFT + (rampBetween(directional, 0.0, POS_X_LIGHT)\n        + rampBetween(directional, POS_X_LIGHT, POS_Z_LIGHT)\n        + rampBetween(directional, POS_Z_LIGHT, NEG_Z_LIGHT)\n        + rampBetween(directional, NEG_Z_LIGHT, NEG_X_LIGHT)\n        + rampBetween(directional, NEG_X_LIGHT, TOP_LIGHT)) * FACE_STEP;\n}\n\n// Faces pointing along +x, +y and +z, then along -x, -y and -z: the game's\n// face light on them, and faceStep() there, each one of its steps.\nconst FACE_LIGHT_PLUS = vec3f(POS_X_LIGHT, TOP_LIGHT, POS_Z_LIGHT);\nconst FACE_LIGHT_MINUS = vec3f(NEG_X_LIGHT, 0.0, NEG_Z_LIGHT);\nconst FACE_STEP_PLUS = BOTTOM_LIFT + vec3f(1.0, 5.0, 2.0) * FACE_STEP;\nconst FACE_STEP_MINUS = BOTTOM_LIFT + vec3f(4.0, 0.0, 3.0) * FACE_STEP;\n\n// A face's brightness before its colour, as the game has it under\n// `directional` face light, with the ambient light kept.\nfn gameFaceBase(light: BloxdLightIn, directional: f32) -> vec3f {\n    return saturate(light.ambient * AMBIENT_SCALE + light.emissive\n        + directional * light.diffuse);\n}\n\n// A face's brightness before its colour: the game's on the top, then even\n// steps down to the bottom (faceStep). The game's own brightness reaches full\n// on the top and on the key light's brighter side alike, so blocks of one\n// colour lose the edge between them.\nfn faceBase(light: BloxdLightIn) -> vec3f {\n    return mix(gameFaceBase(light, 0.0), gameFaceBase(light, TOP_LIGHT),\n        faceStep(light.directional));\n}\n\n// How far faces are tinted: fully outdoors by day. Glowing faces, like\n// torches, light themselves, so they aren't tinted.\nfn tintAmount(light: BloxdLightIn, day: f32) -> f32 {\n    let open = smoothstep(0.5, 0.95, light.skyLight);\n    return day * open * (1.0 - saturate(peak(light.emissive)));\n}\n\n// Faces with less of the game's face light than LIT_FROM count as turned\n// away from it, and faces with more than LIT_TO as lit, blending between.\nconst LIT_FROM = 0.15;\nconst LIT_TO = 0.85;\n\n// LIT_TINT on lit faces and SHADE_TINT on faces turned away, as far as\n// `amount` says. `directLit` is how lit the face is, from 0 to 1.\nfn faceTint(directLit: f32, amount: f32) -> vec3f {\n    return mix(vec3f(1.0), mix(SHADE_TINT, LIT_TINT, directLit), amount);\n}\n\n// Face shading from `base` with more contrast. Outdoors by day, faces the\n// game's light lands on take LIT_TINT, and faces turned away SHADE_TINT.\n// plantColour() repeats this and faceBase() for its backdrop: change both.\nfn faceShade(light: BloxdLightIn, base: vec3f, day: f32) -> vec3f {\n    let shaded = max(vec3f(1.0) - (vec3f(1.0) - base) * FACE_CONTRAST,\n        vec3f(0.0));\n    let directLit = smoothstep(LIT_FROM, LIT_TO, light.directional);\n    return shaded * faceTint(directLit, tintAmount(light, day));\n}\n\n// faceShade() for a terrain face behind a plant, at this level of faceStep().\n// plantColour() works out what the three faces share once: `offset + slope\n// * level` is faceShade()'s `1 - (1 - base) * FACE_CONTRAST`.\nfn terrainShade(offset: vec3f, slope: vec3f, level: f32, directLit: f32,\n    amount: f32) -> vec3f {\n    return saturate(offset + slope * level) * faceTint(directLit, amount);\n}\n\n// As bloxdLitColour, with this pack's face shading from `base` and light.\nfn litColour(surface: BloxdSurface, light: BloxdLightIn, base: vec3f,\n    lit: Lighting) -> vec3f {\n    return shadedColour(surface, faceShade(light, base, lit.day), lit);\n}\n\n// litColour(), with the face shading given.\nfn shadedColour(surface: BloxdSurface, shade: vec3f, lit: Lighting) -> vec3f {\n    let overlay = surface.overlayColour;\n    let overlaid = mix(surface.colour, overlay.rgb, overlay.a);\n    let enchant = surface.enchantColour;\n    let enchanted = mix(overlaid * shade, enchant.rgb, enchant.a);\n    return max(enchanted * lit.world, vec3f(0.0));\n}\n\n// ---- Grade\n\n// Lift mid-tones, then saturate, more for dull colours. Bright colours (sand,\n// snow, glowing blocks) take at most BRIGHT_SATURATION, around their\n// brightest channel, so none passes 1 or turns white beside the rest. Then\n// tint dark colours by DARK_TONE, and ease the brightest channel off from KNEE.\nfn grade(colour: vec3f, day: f32) -> vec3f {\n    let saturation = mix(NIGHT_SATURATION, SATURATION, day);\n    let luminance = max(luma(colour), 1e-4);\n    let x = min(luminance, 1.0);\n    let lifted = x + 4.0 * MID_LIFT * x * x * (1.0 - x) * (1.0 - x);\n    let raised = colour * (lifted / luminance);\n    let top = peak(raised);\n    let spread = top - min(raised.r, min(raised.g, raised.b));\n    let dull = 1.0 - saturate(spread * 2.5);\n    let amount = max(saturation + VIBRANCE * dull, 1.0);\n    let bright = min(amount, BRIGHT_SATURATION);\n    let blend = smoothstep(0.6, 0.9, top);\n    // Saturating around luma and around the peak, mixed, is raised * scale +\n    // offset, so its luma before the clamp at 0 is lifted * scale + offset.\n    let scale = mix(amount, bright, blend);\n    let offset = mix(lifted * (1.0 - amount), top * (1.0 - bright), blend);\n    let saturated = max(raised * scale + offset, vec3f(0.0));\n    let brightness = smoothstep(0.05, 0.75, lifted * scale + offset);\n    let tone = mix(DARK_TONE, vec3f(1.0), brightness);\n    return softClip(saturated * tone, KNEE);\n}\n\n// Full daylight leaves block light no room to brighten what it lights, so\n// colours near block light move towards its colour instead. They move SPILL\n// of the way at its source, and less further out. Fog is applied last.\nfn spillAndFog(colour: vec3f, light: BloxdLightIn, lit: Lighting) -> vec3f {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    var spilled = colour;\n    if (spill > 0.0) {\n        let towards = lit.block / max(peak(lit.block), 1e-4);\n        spilled = mix(colour, towards, spill);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n\n// Terrain and models other than ice and plants in the world, before\n// spillAndFog().\nfn solidColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let colour = litColour(surface, light, faceBase(light), lit);\n    return grade(colour + surface.emission, lit.day);\n}\n\n// ---- Plants\n\n// The game lights plants more evenly than terrain, which makes them look\n// brighter. So we light them like the terrain behind them instead.\n\n// Plants' material multiplies ambient and face light by these. Terrain's is 1.\nconst PLANT_AMBIENT = 1.6;\nconst PLANT_DIFFUSE = 0.3;\n\n// Each axis's value for the face towards the eye: looking along +x, the -x\n// face. A select per axis, as vector bools are untested on some phones.\nfn faceTowardsEye(plus: vec3f, minus: vec3f, view: vec3f) -> vec3f {\n    return vec3f(select(plus.x, minus.x, view.x > 0.0),\n        select(plus.y, minus.y, view.y > 0.0),\n        select(plus.z, minus.z, view.z > 0.0));\n}\n\n// We can't see what's behind a plant, so we guess from the view direction:\n// looking along an axis, you mostly see faces across it. Looking equally\n// along all three axes, there's no telling, so the plant keeps its own light.\n// Plants can fill the screen, so we mix the faces' shading and work out the\n// colour once, which gives the same colour as mixing the faces' colours.\nfn plantColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let view = normalize(light.position - bloxdEyePosition());\n    let along = abs(view);\n    let share = along / (along.x + along.y + along.z);\n\n    let steps = faceTowardsEye(FACE_STEP_PLUS, FACE_STEP_MINUS, view);\n    // faceShade()'s directLit for each. These would be consts, but naga\n    // can't work out smoothstep() in a const.\n    let litPlus = smoothstep(vec3f(LIT_FROM), vec3f(LIT_TO), FACE_LIGHT_PLUS);\n    let litMinus = smoothstep(vec3f(LIT_FROM), vec3f(LIT_TO), FACE_LIGHT_MINUS);\n    let faceLit = faceTowardsEye(litPlus, litMinus, view);\n\n    // A terrain face's faceBase() mixes its brightness under no face light\n    // and under the top's by its step.\n    let fill = light.ambient / PLANT_AMBIENT * AMBIENT_SCALE + light.emissive;\n    let dark = saturate(fill);\n    let bright = saturate(fill + TOP_LIGHT / PLANT_DIFFUSE * light.diffuse);\n    let offset = vec3f(1.0) - (vec3f(1.0) - dark) * FACE_CONTRAST;\n    let slope = (bright - dark) * FACE_CONTRAST;\n    let amount = tintAmount(light, lit.day);\n    let backdrop =\n        share.x * terrainShade(offset, slope, steps.x, faceLit.x, amount)\n        + share.y * terrainShade(offset, slope, steps.y, faceLit.y, amount)\n        + share.z * terrainShade(offset, slope, steps.z, faceLit.z, amount);\n\n    let diagonal = inverseSqrt(3.0);\n    let straight = saturate((max(along.x, max(along.y, along.z)) - diagonal)\n        / (1.0 - diagonal));\n    let own = faceShade(light, faceBase(light), lit.day);\n    let shade = mix(own, backdrop, PLANT_BACKDROP * straight);\n    return grade(shadedColour(surface, shade, lit) + surface.emission, lit.day);\n}\n\n// ---- Models on a retry\n\n// Models under __BLOXD_INTERNAL_MODEL_RETRY, before spillAndFog(): the game's own face\n// light through faceShade(), with no even steps and nothing read from the\n// face's flags or the eye. The engine compiles this only where a device failed\n// to build the model code above (Android Adreno 6xx/7xx phones, for placed\n// models): see apps/web/src/shaderPack/README.md.\nfn modelColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let base = gameFaceBase(light, light.directional);\n    return grade(litColour(surface, light, base, lit) + surface.emission,\n        lit.day);\n}\n",
-        "pack.json": '{ "apiVersion": 5, "name": "High Preset", "author": "Bloxd" }\n',
-        "pack.wgsl": "// High: shade under cover, glinting water and ice, shore foam and 3D clouds.\n\n// Switches: put // before one to turn it off, or remove it to turn it on.\n// #define SHADOWS                          // Real shadows, not shade under\n                                            // cover. Costlier, and hides the\n                                            // game's circle shadows.\n#define SCENE_DEPTH                         // Water deepens over its floor,\n                                            // with shore foam.\n#define SPARKLES                            // Glitter in water's glint, and\n                                            // texels that catch the light.\n#define ICE_GLINTS                          // Ice texels glint now and then.\n#define CLOUDS                              // Clouds as blocks in the sky.\n\n// Faces: the game's shading in even steps, with less fill and more contrast.\nconst AMBIENT_SCALE = 0.95;                 // Share of ambient light kept.\nconst FACE_CONTRAST = 1.15;                 // Unlit faces this times as dark.\nconst BOTTOM_LIFT = 0.1;                    // Bottoms this far towards tops.\nconst LIT_TINT = vec3f(1.0, 1.0, 0.98);     // Outdoors by day, lit faces,\nconst SHADE_TINT = vec3f(0.92, 0.96, 1.12); // and faces turned away.\n\n// Plants: lit like the terrain behind them.\nconst PLANT_BACKDROP = 1.0;                 // 0 none, 1 full.\n\n// The sun's colour, golden near the horizon (Natural Pack's).\nconst SUN_TINT = vec3f(1.0, 0.88, 0.68);    // High,\nconst SUNSET_TINT = vec3f(1.0, 0.5, 0.22);  // and low.\n\n// Shadows only dim sky light, so block light still shows in them. They dim\n// it towards SHADE_COLOUR, Natural Pack's shade relative to its midday sun.\nconst SHADOW_STRENGTH = 0.5;                // With SHADOWS: 0 none, 1 full.\nconst FAKE_SHADOW_STRENGTH = 0.4;           // Without, shade under cover.\nconst SHADE_COLOUR = vec3f(0.56, 0.62, 0.78) / (SUN_TINT * 1.25);\n\n// Block and held light, night and caves (lighting on).\nconst BLOCK_LIGHT_REACH = 1.2;              // Above 1, light carries further.\nconst TORCH_TINT = vec3f(1.23, 1.03, 0.76); // Warm light (torches, lava).\nconst HELD_WARMTH = 0.6;                    // Share of that held light takes.\nconst COOL_WHITEN = 0.4;                    // Blue light turns this far white\nconst COOL_GAIN = 1.1;                      // and this much brighter.\nconst SPILL = 0.2;                          // By day, colours turn this far\nconst SPILL_FOCUS = 4.0;                    // to block light's, near it.\nconst MOON_TINT = vec3f(0.86, 0.96, 1.28);  // Sky light at night,\nconst MOON_GAIN = 1.15;\nconst CAVE_TINT = vec3f(0.98, 0.99, 1.05);  // and ambient light without it.\nconst CAVE_LIFT = 1.23;\n\n// Grade.\nconst SATURATION = 1.18;                    // By day,\nconst NIGHT_SATURATION = 1.28;              // and at night.\nconst VIBRANCE = 0.12;                      // More for dull colours.\nconst BRIGHT_SATURATION = 1.07;             // At most, for sand and snow.\nconst MID_LIFT = 0.16;                      // Brightens mid-tones.\nconst KNEE = 0.94;                          // Channels ease to 1 above this.\nconst DARK_TONE = vec3f(0.96, 0.99, 1.05);  // Dark colours times this.\n\n// Ice, tinted by ICE_TINT. Its glints turn towards ICE_GLINT_COLOUR.\nconst ICE_TINT = vec3f(0.808, 1.036, 0.944);\nconst ICE_GLINT_COLOUR = vec3f(0.92, 1.0, 1.0);\nconst ICE_FACE_LIGHT = 0.483;               // Scales directional light on ice,\nconst ICE_FACE_CURVE = 0.876;               // after raising it to this power.\nconst ICE_AMBIENT = 1.179;                  // Scales ambient light on ice.\nconst ICE_PALE_FROM = 0.928;                // Paler from this brightness,\nconst ICE_PALE_TO = 1.031;                  // fully by this,\nconst ICE_PALE = 0.346;                     // this far towards grey.\nconst ICE_SHEEN = 0.1377;                   // The sun's sheen,\nconst ICE_SHEEN_FOCUS = 4.0;                // higher is narrower,\nconst ICE_SHEEN_LIFT = 0.469;               // how much it brightens ice,\nconst ICE_SHEEN_PALE = 2.583;               // and how much paler it makes it.\nconst ICE_GLINT_SHARE = 0.34;               // Share glinting at the highlight,\nconst ICE_GLINT_FOCUS = 4.0;                // higher is narrower,\nconst ICE_GLINT_FLOOR = 0.4;                // but at least this times facing.\nconst ICE_GLINT_ON = 0.15;                  // Share of its 5-10 s cycle on.\nconst ICE_GLINT_CURVE = 0.735;              // Glints dim on dim faces: a power.\n\n// Water's colour and opacity.\nconst SHALLOW_TINT = vec3f(0.2, 0.7, 0.72); // Over a shallow floor,\nconst DEEP_TINT = vec3f(0.07, 0.2, 0.58);   // and deep water.\nconst DEEPENING = 0.2;                      // Per block: 18% deep at 1.\n#ifndef SCENE_DEPTH\nconst ASSUMED_DEPTH = 3.0;                  // Depth everywhere, in blocks.\n#endif\nconst SHALLOW_ALPHA = 0.45;                 // Opacity head-on, shallow,\nconst DEEP_ALPHA = 0.82;                    // and deep,\nconst ALPHA_FADE = 0.6;                     // one to the other per block.\nconst GRAZING_ALPHA = 0.5;                  // Grazing, this far to opaque.\nconst WATER_KNEE = 0.9;                     // Channels ease to 1 above this.\n\n// The sky water mirrors: SKY_ZENITH overhead, SKY_HORIZON at the horizon,\n// and NIGHT_SKY at night.\nconst REFLECTIVITY = 0.6;                   // Share mirrored, by fresnel.\nconst SKY_ZENITH = vec3f(0.24, 0.47, 0.88);\nconst SKY_HORIZON = vec3f(0.77, 0.81, 0.97);\nconst NIGHT_SKY = vec3f(0.12, 0.1, 0.2);\n\n// Water's glints. The moon's are MOON_GLINT times the sun's, in\n// MOON_GLINT_COLOUR.\nconst SUN_GLINT = 0.5;                      // On the rippled surface.\n#ifdef SPARKLES\nconst SPARKLE_STRENGTH = 0.6;               // Glitter close by.\nconst TEXEL_GLINT = 0.24;                   // A few fixed texels,\nconst TEXEL_GLINT_SHARE = 0.3;              // this share of them,\nconst TEXEL_GLINT_FOCUS = 450.0;            // lower is wider.\nconst TEXEL_GLINT_ALPHA = 0.6;              // Opacity they add.\n#endif\nconst SHEEN = 0.07;                         // A wide sheen.\nconst SHEEN_FOCUS = 28.0;\nconst GLINT_TINT = vec3f(1.0, 0.92, 1.0);   // Sheen and texel glint colour.\nconst GLINT_SUN_HEIGHT = 0.16;              // Sun tint, sheen and texel glints\n                                            // stop changing above this height.\nconst MOON_GLINT = 0.5;\nconst MOON_GLINT_COLOUR = vec3f(0.65, 0.78, 1.0);\n\n// Waves.\nconst WIND_ANGLE = 45.0;                    // Degrees from +x towards +z.\nconst WIND_STRENGTH = 0.66;                 // Scales drift foam.\nconst FLOW_SPEED = 1.5;                     // Blocks a second swells stream,\nconst CHOP_FLOW = 0.5;                      // and chop, times that.\nconst WAVE_SPEED = 0.65;\nconst WAVE_TILT = 0.06;                     // How far waves tilt the water,\nconst DRIFT_TILT = 0.09;                    // the drift layer,\nconst CHOP_TILT = 0.018;                    // and the chop.\nconst WHITECAP_STRENGTH = 0.08;\nconst CREST_GLOW_STRENGTH = 0.5;            // Sunlight through wave tops.\nconst DRIFT_FOAM_STRENGTH = 0.32;\n\n// Shore foam, with SCENE_DEPTH: a band along the water's edge that laps\n// in and out.\nconst FOAM_WIDTH = 0.7;                     // Blocks out from the shore,\nconst FOAM_SOLID = 0.45;                    // solid this share, then fading.\nconst FOAM_GRAIN = 0.3;                     // Each texel's reach varies by,\nconst FOAM_BUBBLE = 0.08;                   // and swings by, each 7.5-15 s.\nconst FOAM_LAP = 0.15;                      // Share of width it laps by,\nconst FOAM_LAP_SECONDS = 7.0;               // every this many seconds.\nconst FOAM_OPACITY = 0.9;\nconst FOAM_COLOUR = vec3f(0.93, 0.97, 1.0);\nconst SHORE_DEPTH = 0.8;                    // Bank depth where foam is gone.\n\n// Clouds.\nconst CLOUD_THRESHOLD = 0.57;               // Controls cloud cover: ~34%.\nconst CLOUD_HEIGHT = 300.0;                 // Blocks above the camera.\nconst CLOUD_DEPTH = 16.0;                   // Blocks from bottom to top.\nconst CLOUD_TEXEL = 16.0;                   // Blocks across a cloud texel.\nconst CLOUD_SIZE = vec2f(9.0, 13.0);        // Texels across a cloud, x and z.\nconst DOME = 0.125;                         // Curves into a dome. 0 = flat.\nconst CLOUD_DRIFT = vec2f(0.0, 2.5);        // Blocks a second along x and z.\nconst HORIZON_FADE = 0.2;                   // Fade out near the horizon.\nconst DAY_CLOUD = vec3f(1.0, 1.0, 1.0);     // Colour by day,\nconst NIGHT_CLOUD = vec3f(0.4, 0.3, 0.4);   // and by night.\nconst SKY_IN_CLOUDS = 0.5;                  // Sky colour bottoms take,\nconst SKY_IN_SIDES = 0.25;                  // and sides take.\n\nfn bloxdTerrainLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only the Ice texture is lit as ice, not ice bricks.\n    var colour: vec3f;\n    if (light.textureId == bloxdTextureIdIce) {\n        colour = iceColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdModelLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n#ifdef __BLOXD_INTERNAL_MODEL_RETRY\n    // A device failed to build the code below: models keep the game's face\n    // light (modelColour()).\n    out.colour = spillAndFog(modelColour(surface, light, lit), light, lit);\n#else\n    // Only plants in the world, not held or dropped ones.\n    var colour: vec3f;\n    if (light.flags.flat && light.flags.placed) {\n        colour = plantColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n#endif\n    return out;\n}\n\nfn bloxdLiquidSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n\n#ifdef SCENE_DEPTH\n    // The facing of what's behind the water, from its slope across the screen.\n    let behind = bloxdOpaqueBehind();\n    let across = cross(dpdx(behind.position), dpdy(behind.position));\n    let behindNormal = across / max(length(across), 1e-12);\n    water = waterSurface(surface, behind, behindNormal);\n#else\n    water = waterSurface(surface);\n#endif\n\n    // Deeper water is bluer. The game's colour divided by DEFAULT_WATER\n    // leaves its corner shading.\n    let deep = 1.0 - exp(-water.thickness * DEEPENING);\n    let corner = surface.colour / DEFAULT_WATER;\n    out.colour = mix(SHALLOW_TINT, DEEP_TINT, deep) * corner;\n\n    // More opaque when deeper, and evenly towards grazing (not by fresnel).\n    let grazing = 1.0 - saturate(abs(dot(water.rippled, water.toEye)));\n    let body = mix(SHALLOW_ALPHA, DEEP_ALPHA,\n        1.0 - exp(-water.thickness * ALPHA_FADE));\n#ifdef SPARKLES\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA)\n        + water.glint.x * TEXEL_GLINT * TEXEL_GLINT_ALPHA;\n#else\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA);\n#endif\n#ifdef SCENE_DEPTH\n    alpha = max(alpha, water.foam * FOAM_OPACITY);\n#endif\n#ifdef BLOXD_STRICT\n    // Strict games: never easier to see through than the game's water.\n    alpha = max(alpha, surface.alpha);\n#endif\n    out.alpha = clamp(alpha, 0.0, 1.0);\n    return out;\n}\n\nfn bloxdLiquidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n\n    // Almost fully fogged, the game's colour will do.\n    if (1.0 - light.fogAlpha < 0.02) {\n        return out;\n    }\n\n    // Lit like the land, without the game's face shading, so water's sides\n    // aren't darker than its top. Only faces seen from outside the water go\n    // through waterShade().\n    let lit = lighting(light);\n    var colour = surface.colour * lit.world;\n    if (dot(light.normal, water.toEye) > 0.0) {\n        colour = waterShade(colour, light, lit.sunlit);\n    }\n#ifdef SCENE_DEPTH\n    colour = mix(colour, FOAM_COLOUR * lit.world, water.foam);\n#endif\n\n    // Light well past 1 (glints) turns white, not graded gold.\n    let brightest = peak(colour);\n    colour = mix(colour, vec3f(brightest), saturate(brightest - 1.0));\n    let graded = softClip(grade(colour, lit.day), WATER_KNEE);\n    // Water's emission is 0, but we add it to show where emission goes.\n    out.colour = spillAndFog(graded + surface.emission, light, lit);\n    return out;\n}\n\n#ifdef CLOUDS\n// The game's sky, with clouds that hide the stars, sun and moon.\nfn bloxdSkyLight(sky: BloxdSkyIn) -> BloxdSky {\n    var out = bloxdDefaultSkyLight(sky);\n    let up = sky.direction.y;\n    if (up <= 0.0) {\n        return out;\n    }\n\n    // Where the view meets the cloud layer, in world coordinates, so the\n    // clouds stay put as the camera moves, and drift. Then in texels, so\n    // clouds look pixelated rather than filtered.\n    let eye = bloxdWorldPosition(bloxdEyePosition()).xz;\n    let drifted = eye - CLOUD_DRIFT * bloxdSeconds();\n    let slope = sky.direction.xz / (up + DOME);\n    let bottom = (drifted + slope * CLOUD_HEIGHT) / CLOUD_TEXEL;\n    let top = (drifted + slope * (CLOUD_HEIGHT + CLOUD_DEPTH)) / CLOUD_TEXEL;\n    let share = blockShare(bottom, top);\n\n    // Far clouds are small on screen, and would flicker, so fade them out.\n    let fade = smoothstep(0.0, HORIZON_FADE, up);\n\n    // Clouds are bright during the day and dark during the night, and take\n    // some of the sky's colour, such as at sunset or in a game that tints\n    // its sky.\n    let day = smoothstep(-0.1, 0.1, bloxdSunDirection().y);\n    let cloud = mix(NIGHT_CLOUD, DAY_CLOUD, day);\n    out.colour = mix(out.colour, cloud, (1.0 - share) * fade);\n    bloxdSetCloudCover(select(0.0, fade, share < 1.0));\n    return out;\n}\n#endif\n",
-        "water.wgsl": "// Water: teal, deepening to blue, with shore foam (both with SCENE_DEPTH).\n// Its sky, glints, crest glow, whitecaps and drift foam are based on Natural\n// Pack's water (CubeShaders by NotCubeYT). We work out waves, glints and\n// foam at the centre of each texel, so their shapes keep to the texel grid.\n\nconst DEFAULT_WATER = vec3f(0.5, 0.5, 0.8); // The game's water colour.\n\n// The centre of the texel a point on a face is in, on the face's plane.\nfn texelCentre(position: vec3f, normal: vec3f) -> vec3f {\n    let texel = floor(position * BLOCK_TEXELS - normal * 0.5);\n    let centre = (texel + 0.5) / BLOCK_TEXELS;\n    return centre - normal * dot(centre - position, normal);\n}\n\n// Schlick's: water mirrors more at grazing angles.\nfn fresnel(normal: vec3f, toEye: vec3f) -> f32 {\n    let cosTheta = clamp(abs(dot(normal, toEye)), 0.0, 1.0);\n    return 0.02 + 0.98 * pow(1.0 - cosTheta, 5.0);\n}\n\n// A sky of water's own to mirror, cheaper than the game's (bloxdSky).\nfn skyColour(direction: vec3f, sun: vec3f, day: f32) -> vec3f {\n    let zenith = mix(NIGHT_SKY, SKY_ZENITH, day);\n    var sunset = 0.0;\n    if (hasSun(sun)) {\n        sunset = golden(sun.y) * 0.6;\n    }\n    let horizon = mix(mix(NIGHT_SKY, SKY_HORIZON, day), SUNSET_TINT, sunset);\n    let up = pow(clamp(direction.y, 0.0, 1.0), 0.6);\n    var colour = mix(horizon, zenith, up);\n    if (hasSun(sun)) {\n        let toSun = max(dot(direction, sun), 0.0);\n        let glow = pow(toSun, 8.0) * 0.45 + pow(toSun, 64.0) * 0.6;\n        colour = colour + sunColour(sun.y) * (glow * day);\n    }\n    return colour;\n}\n\n#ifdef SPARKLES\n// Glints on a few fixed texels, so the sun's path sparkles rather than\n// turning into a patch of texels, and a wide sheen that ignores the ripples.\n// Both follow the sun, or at night the moon. x = glint, y = sheen.\nfn texelGlint(rippled: vec3f, normal: vec3f, toEye: vec3f, texel: vec3i)\n    -> vec2f {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return vec2f(0.0);\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let facing = saturate(dot(rippled, halfway) * invLength);\n    let random = hashCell(texel + vec3i(5, 0, 37)).x;\n    let sparse = step(1.0 - TEXEL_GLINT_SHARE, random);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    let glint = pow(facing, TEXEL_GLINT_FOCUS) * sparse;\n    let sheen = pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS);\n    return vec2f(glint, sheen) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it and glitter close by (`near`).\nfn glintsTowards(mirrored: vec3f, toLight: vec3f, world: vec2f, time: f32,\n    near: f32) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    var glint = sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n    if (along > 0.5 && near > 0.0) {\n        glint = glint + sparkle(world, time) * pow(along, 10.0)\n            * SPARKLE_STRENGTH * 3.0 * near;\n    }\n    return glint;\n}\n#else\n// A wide sheen that ignores the ripples. It follows the sun, or at night the\n// moon.\nfn sheenTowards(normal: vec3f, toEye: vec3f) -> f32 {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return 0.0;\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    return pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it.\nfn glintsTowards(mirrored: vec3f, toLight: vec3f) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    return sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n}\n#endif\n\n// What the surface hook leaves the light hook, which runs after it in the\n// same fragment. Sides leave the layers, foam, glints and sheen 0.\nstruct WaterSurface {\n    layers: WaterLayers,\n    centre: vec3f,    // of the fragment's texel\n    toEye: vec3f,     // from there\n    rippled: vec3f,   // the normal, tilted by the layers\n    thickness: f32,   // of the water the eye looks through\n    foam: f32,        // with SCENE_DEPTH, else 0\n#ifdef SPARKLES\n    glint: vec2f,     // texelGlint()\n#else\n    sheen: f32,       // sheenTowards()\n#endif\n}\nvar<private> water: WaterSurface;\n\n// The surface hook's work. With SCENE_DEPTH, `behind` is bloxdOpaqueBehind()\n// and `behindNormal` its facing.\n#ifdef SCENE_DEPTH\nfn waterSurface(surface: BloxdSurfaceIn, behind: BloxdOpaqueBehind,\n    behindNormal: vec3f) -> WaterSurface {\n#else\nfn waterSurface(surface: BloxdSurfaceIn) -> WaterSurface {\n#endif\n    let normal = surface.normal;\n    let top = normal.y >= 0.5;\n    let centre = texelCentre(surface.position, normal);\n\n#ifdef SPARKLES\n    // From just inside the face, as texelCentre is. On a texel boundary,\n    // rounding would flip pixels on the face between two texels' hashes.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var layers = WaterLayers(vec3f(0.0), 0.0, vec3f(0.0), vec3f(0.0));\n    if (top) {\n        let world = centre + vec3f(bloxdRenderOffset());\n        layers = waterLayers(world.xz, bloxdSeconds() % 3600.0);\n    }\n\n    // With SCENE_DEPTH, how much water the eye looks through. Below a top\n    // face, that's down to the floor. Through a side, it's to what's behind.\n    let eye = bloxdEyePosition();\n#ifdef SCENE_DEPTH\n    let through = behind.distance - length(eye - surface.position);\n    let depth = select(through, surface.position.y - behind.position.y, top);\n    let thickness = select(64.0, max(depth, 0.0), behind.hit);\n#ifndef SPARKLES\n    // The texel as above, for the foam alone.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var foam = 0.0;\n    if (top && behind.hit) {\n        foam = shoreFoam(centre, behind.position, behindNormal,\n            layers.waves.x, texel);\n    }\n#else\n    let thickness = ASSUMED_DEPTH;\n    let foam = 0.0;\n#endif\n    let toEye = normalize(eye - centre);\n    let rippled = rippleNormal(normal, layers);\n#ifdef SPARKLES\n    var glint = vec2f(0.0);\n    if (top) {\n        glint = texelGlint(rippled, normal, toEye, texel);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        glint);\n#else\n    var sheen = 0.0;\n    if (top) {\n        sheen = sheenTowards(normal, toEye);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        sheen);\n#endif\n}\n\n// The mirrored sky, glints, crest glow and foam over water's lit colour.\nfn waterShade(colour: vec3f, light: BloxdLightIn, sunlit: f32) -> vec3f {\n    let top = light.normal.y >= 0.5;\n    let toEye = water.toEye;\n    let mirrored = reflect(-toEye, water.rippled);\n    let sunDirection = bloxdSunDirection();\n    // Sky, glints, glow and foam here go by the sun, not daylight().\n    let day = dayBySun(sunDirection);\n    let skyLight = light.skyLight;\n    let sky = skyColour(mirrored, sunDirection, day)\n        * mix(0.2, 1.0, skyLight);\n    let share = clamp(fresnel(water.rippled, toEye) * REFLECTIVITY, 0.0,\n        1.0);\n    var shaded = mix(colour, sky, share);\n\n    // The glint and, with SPARKLES, glitter close by. They come from the sun,\n    // or the moon opposite it, whichever the view mirrors towards. The sun's\n    // glint stops changing colour above GLINT_SUN_HEIGHT.\n    let reaching = skyLight * sunlit;\n    let moonward = dot(mirrored, sunDirection) < 0.0;\n    let strength = select(day, MOON_GLINT * (1.0 - day), moonward);\n    if (hasSun(sunDirection) && strength > 0.0 && reaching > 0.0) {\n#ifdef SPARKLES\n        var near = 0.0;\n        if (top) {\n            let far = length(bloxdEyePosition() - water.centre);\n            near = 1.0 - smoothstep(24.0, 70.0, far);\n        }\n        let time = bloxdSeconds() % 3600.0;\n        let world = water.centre + vec3f(bloxdRenderOffset());\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight, world.xz, time, near);\n#else\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight);\n#endif\n        let sunTint = sunColour(min(sunDirection.y, GLINT_SUN_HEIGHT));\n        let byDay = sunTint * (glint * day * reaching);\n        let byNight = MOON_GLINT_COLOUR\n            * (glint * MOON_GLINT * (1.0 - day) * reaching);\n        shaded = shaded + select(byDay, byNight, moonward);\n    }\n    if (!top) {\n        return shaded;\n    }\n\n    // The sheen and, with SPARKLES, texel glints, tinted by the moon at night.\n    let open = smoothstep(0.45, 0.98, skyLight) * sunlit;\n    let moonlit = GLINT_TINT * MOON_GLINT_COLOUR;\n    let tint = select(GLINT_TINT, moonlit, sunDirection.y < 0.0);\n#ifdef SPARKLES\n    let glints = water.glint.x * TEXEL_GLINT + water.glint.y * SHEEN;\n    shaded = shaded + tint * glints * open;\n#else\n    shaded = shaded + tint * (water.sheen * SHEEN) * open;\n#endif\n\n    // Sunlight shining through the tops of the waves.\n    let swell = water.layers.waves.x;\n    let crest = smoothstep(0.15, 0.95, swell);\n    shaded = shaded + vec3f(0.04, 0.30, 0.32)\n        * (crest * CREST_GLOW_STRENGTH * 0.35 * day * skyLight);\n\n    // Whitecaps on tall crests, gathered where ripples are roughest, and\n    // bright splashes.\n    let chop = water.layers.chop.x;\n    let rough = water.layers.rough;\n    let gusts = 0.55 + 0.55 * rough;\n    let caps = smoothstep(0.72, 0.96,\n        swell * 0.62 + chop * 0.48 + rough * 0.22);\n    let splash = smoothstep(0.88, 0.99, swell * 0.5 + chop * 0.7) * gusts;\n    let foam = vec3f(0.60, 0.95, 1.0) * mix(0.40, 1.05, day);\n    shaded = mix(shaded, foam, caps * WHITECAP_STRENGTH * skyLight);\n    shaded = shaded + foam * (splash * 0.45 * WHITECAP_STRENGTH * skyLight);\n\n    // Drift foam: pale blotches from the drift layer, with the chop's grain.\n    let gathered = water.layers.drift.x * 0.5 + chop * 0.35 + abs(swell) * 0.4;\n    let drift = smoothstep(0.55, 0.9, gathered) * WIND_STRENGTH;\n    let pale = vec3f(0.62, 0.80, 1.0) * mix(0.5, 1.05, day);\n    return mix(shaded, pale, drift * DRIFT_FOAM_STRENGTH * skyLight * 0.7);\n}\n",
-        "waves.wgsl": "// Water's moving surface, based on Natural Pack's water (CubeShaders by\n// NotCubeYT). There are swells streaming with a fixed wind, a slow drift\n// layer, chop and glitter (SPARKLES).\n\n// One travelling sine wave: height, and slope along world x and z.\nfn wave(world: vec2f, time: f32, heading: vec2f, frequency: f32, speed: f32,\n    height: f32) -> vec3f {\n    let phase = dot(world, heading) * frequency + time * speed;\n    return vec3f(sin(phase) * height,\n        heading * (cos(phase) * height * frequency));\n}\n\n// Four swells around the wind's heading, streaming with it, and two fine\n// ripples, warped and bent by `bend` so no crest runs straight for long.\nfn waveSum(world: vec2f, time: f32, bend: vec2f, wind: vec2f) -> vec3f {\n    let t = time * WAVE_SPEED;\n    let swirl = bloxdValueNoise2dSlope(world * 0.28\n        + vec2f(t * 0.035, t * 0.03)).yz;\n    let warp = vec2f(-swirl.y, swirl.x) * 0.84;\n    let bent = vec2f(-bend.y, bend.x) * 2.5;\n    let warped = world + warp * 1.1 + bent + wind * (t * 0.035);\n    let flowing = warped + wind * (FLOW_SPEED * time);\n    var w = wave(flowing, t, wind, 1.4, 1.35, 0.38)\n        + wave(flowing, t, normalize(wind + vec2f(0.32, -0.38)), 2.2, 1.7, 0.26)\n        + wave(flowing, t, normalize(wind + vec2f(-0.5, 0.22)), 3.5, 2.2, 0.16)\n        + wave(flowing, t, vec2f(-wind.y, wind.x), 0.85, 0.75, 0.10);\n    w = w + wave(warped, t, vec2f(0.1, 0.99), 17.5, 6.0, 0.02)\n        + wave(warped, t, vec2f(-0.34, 0.94), 24.0, 7.5, 0.012);\n    return w;\n}\n\n// Each vec3f as (value or height, slope along x, slope along z).\nstruct WaterLayers {\n    waves: vec3f,\n    rough: f32,   // big slow patches where ripples and whitecaps gather\n    drift: vec3f, // gathers drift foam, slower than the swells, another way\n    chop: vec3f,  // carried with the swells: foam's grain, fine ripples\n}\n\n// The layers at a world x and z, `time` seconds into the hour.\nfn waterLayers(world: vec2f, time: f32) -> WaterLayers {\n    let wind = vec2f(cos(radians(WIND_ANGLE)), sin(radians(WIND_ANGLE)));\n    let rough = bloxdValueNoise2dSlope(world * 0.07\n        + vec2f(time * 0.03, -time * 0.02));\n    let drift = bloxdValueNoise2dSlope(world * 0.55\n        + vec2f(time * 0.15, -time * 0.11));\n    let carried = world + wind * (FLOW_SPEED * CHOP_FLOW * time);\n    let chop = bloxdValueNoise2dSlope(carried * 2.4\n        + vec2f(time * 0.7, time * 0.45));\n    return WaterLayers(waveSum(world, time, rough.yz, wind), rough.x,\n        vec3f(drift.x, drift.yz * 0.55), vec3f(chop.x, chop.yz * 2.4));\n}\n\n// The surface's normal, tilted by the layers on top faces, rougher in the\n// rough patches.\nfn rippleNormal(normal: vec3f, layers: WaterLayers) -> vec3f {\n    if (normal.y < 0.5) {\n        return normal;\n    }\n    let gusts = 0.65 + 0.7 * layers.rough;\n    let tilt = (layers.waves.yz * WAVE_TILT + layers.chop.yz * CHOP_TILT)\n        * gusts + layers.drift.yz * DRIFT_TILT;\n    return normalize(vec3f(tilt.x, 1.0, tilt.y));\n}\n\n#ifdef SPARKLES\n// Glitter: two drifting noise layers whose rare highest peaks light up,\n// twinkling in place.\nfn sparkle(world: vec2f, time: f32) -> f32 {\n    let x = world.x;\n    let z = world.y;\n    let turned = vec2f(x * 0.8 - z * 0.6, x * 0.6 + z * 0.8);\n    let a = bloxdValueNoise2d(turned * 3.75\n        + vec2f(time * 1.6, -time * 1.0)).x;\n    let b = bloxdValueNoise2d(world * 6.875\n        + vec2f(-time * 1.2, time * 1.8) + 31.0).x;\n    return smoothstep(0.70, 0.88, a * 0.55 + b * 0.45);\n}\n#endif\n"
-      },
-      ultra: {
-        "clouds.wgsl": "// Clouds: a layer of pixelated clouds as blocks, high above the camera,\n// drifting.\n\n#ifdef CLOUDS\n// Each cloud texel's density minus CLOUD_THRESHOLD, so cloud is above 0. The\n// engine bakes it once into a repeating tile, which bloxdCloudTexel reads.\n// The noise repeats with the tile, so there's no seam. It's simplex noise at\n// two sizes, scaled so the threshold leaves about a third of the sky covered.\n// Simplex features are small, so the noise runs 2.68x larger.\nfn bloxdCloudTexture(texel: vec2i) -> f32 {\n    let size = 2.6833 * CLOUD_SIZE;\n    let p = (vec2f(texel) + 0.5) / size;\n    let period = f32(bloxdCloudTextureSize) / size;\n    let coarse = bloxdGradientNoise2dPeriodic(p, period, vec2i(187, 209)).x;\n    let fine = bloxdGradientNoise2dPeriodic(\n        2.5 * p, 2.5 * period, vec2i(27, 231)).y;\n    let density = saturate(0.90913 * (coarse + 0.5 * fine) - 0.18585);\n    return density - CLOUD_THRESHOLD;\n}\n\n// How much sky colour shows where a view crosses the cloud layer, from\n// `bottom` to `top` in texels. That's SKY_IN_CLOUDS for a cloud's bottom,\n// SKY_IN_SIDES for its side, and 1 for no cloud. We walk texel to texel,\n// skipping texels bloxdCloudSignedDistanceAhead says are clear.\nfn blockShare(bottom: vec2f, top: vec2f) -> f32 {\n    let span = abs(floor(top) - floor(bottom));\n    let delta = top - bottom;\n    var texel = floor(bottom);\n    let ahead = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n    if (ahead > max(span.x, span.y) + 1.0) {\n        return 1.0;\n    }\n\n    // 0 means the engine couldn't work out the distance.\n    if (ahead == 0.0) {\n        return walkShare(bottom, top);\n    }\n    if (ahead < 0.0) {\n        return SKY_IN_CLOUDS;\n    }\n\n    // How much of the walk, 0-1, crosses one texel in x and z, and how much\n    // reaches the next texel edge in each.\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    let last = i32(span.x + span.y);\n    var readAt = i32(ahead);\n    for (var i = 1; i <= last; i++) {\n        // Step into the next texel across x or z, so we'd see its side.\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        if (i >= readAt) {\n            let r = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n            if (r < 0.0) {\n                return SKY_IN_SIDES;\n            }\n            readAt = i + i32(r);\n        }\n    }\n    return 1.0;\n}\n\n// blockShare's walk, reading every texel's density.\nfn walkShare(bottom: vec2f, top: vec2f) -> f32 {\n    let delta = top - bottom;\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    var texel = floor(bottom);\n    let crossings = abs(floor(top) - texel);\n    let last = i32(crossings.x + crossings.y);\n    var share = SKY_IN_CLOUDS;\n    for (var i = 0; i <= last; i++) {\n        if (bloxdCloudTexel(vec2i(texel)) > 0.0) {\n            return share;\n        }\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        share = SKY_IN_SIDES;\n    }\n    return 1.0;\n}\n#endif\n",
-        "common.wgsl": "// Helpers the light, ice and water share.\n\nconst BLOCK_TEXELS = 8.0;        // Texels along a block's texture.\n\n// Relative luminance (apparent brightness).\nfn luma(colour: vec3f) -> f32 {\n    return dot(colour, vec3f(0.2126, 0.7152, 0.0722));\n}\n\n// The brightest channel.\nfn peak(colour: vec3f) -> f32 {\n    return max(colour.r, max(colour.g, colour.b));\n}\n\n// Scales a colour down as a whole once its brightest channel passes the\n// knee, easing it towards 1 so it keeps its hue (Natural Pack's softClip,\n// CubeShaders by NotCubeYT).\nfn softClip(colour: vec3f, knee: f32) -> vec3f {\n    let top = peak(colour);\n    if (top <= knee) {\n        return colour;\n    }\n    let room = 1.0 - knee;\n    let squeezed = knee + room * (1.0 - 1.0 / (1.0 + (top - knee) / room));\n    return colour * (squeezed / top);\n}\n\n// Three random values in 0-1 per cell at integer coordinates: PCG3D, from\n// Jarzynski and Olano's \"Hash Functions for GPU Rendering\".\nfn hashCell(cell: vec3i) -> vec3f {\n    var v = bitcast<vec3u>(cell) * 1664525 + 1013904223;\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    v ^= v >> vec3u(16);\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    return vec3f(v >> vec3u(8)) / 16777216.0;\n}\n\n// 0-1 through a cycle that runs a whole number of times an hour, so the\n// timer's hourly wrap doesn't jump.\nfn hourCycle(cyclesPerHour: f32, offset: f32) -> f32 {\n    let hour = (bloxdSeconds() % 3600.0) / 3600.0;\n    return fract(hour * floor(cyclesPerHour) + offset);\n}\n\nfn hasSun(sun: vec3f) -> bool {\n    return dot(sun, sun) > 0.25;\n}\n\n// 1 in full daylight, 0 at night, by the sun's height. Worlds without a sun\n// count as day.\nfn dayBySun(sun: vec3f) -> f32 {\n    if (!hasSun(sun)) {\n        return 1.0;\n    }\n    return smoothstep(-0.08, 0.18, sun.y);\n}\n\n// How golden the sun is at this height: most just above the horizon\n// (Natural Pack's, as is sunColour).\nfn golden(height: f32) -> f32 {\n    let rising = smoothstep(-0.14, 0.02, height);\n    return rising * (1.0 - smoothstep(0.04, 0.45, height)) * 1.2;\n}\n\nfn sunColour(height: f32) -> vec3f {\n    return mix(SUN_TINT, SUNSET_TINT, golden(height));\n}\n",
-        "foam.wgsl": "// Shore foam: a band along the water's edge that laps in and out, with a\n// grain of bubbles, where water.wgsl finds a shore behind the water (with\n// SCENE_DEPTH).\n\n#ifdef SCENE_DEPTH\n// Foam on a top texel, by how far its centre is from the block side its eye\n// ray meets under water. Models never sit on whole blocks, so get none.\nfn shoreFoam(centre: vec3f, behind: vec3f, behindNormal: vec3f,\n    waveHeight: f32, texel: vec3i) -> f32 {\n    let view = normalize(centre - bloxdEyePosition());\n    if (view.y >= 0.0) {\n        return 0.0;\n    }\n\n    // What's behind is a side at a whole x or z, or the bank's top or floor\n    // at a whole y. Its facing is unreliable at edges, so it only breaks ties.\n    let below = centre.y - behind.y;\n    let off = abs(behind - round(behind));\n    let facing = abs(behindNormal);\n    let sideX = off.x < 0.05;\n    let sideZ = off.z < 0.05;\n    let level = off.y < 0.05;\n    let bank = level && below < 0.3;\n    let side = (sideX || sideZ) && (!level || max(facing.x, facing.z) > 0.9);\n    if (!bank && !side) {\n        return 0.0;\n    }\n\n    // The side's plane, or for the bank's top, the plane of its nearest edge.\n    let alongX = select(sideX && (!sideZ || facing.x >= facing.z),\n        off.x <= off.z, bank);\n    let reach = select(abs(centre.z - round(behind.z)),\n        abs(centre.x - round(behind.x)), alongX);\n    let across = max(select(abs(view.z), abs(view.x), alongX), 1e-4);\n    let along = select(abs(view.x), abs(view.z), alongX);\n    let gap = reach * max(along / across, 1.0);\n\n    // Fades by how deep the ray from the texel's far side meets the side,\n    // gone by SHORE_DEPTH, so no ray reaches under it to the floor.\n    let deepest = (reach + 0.5 / BLOCK_TEXELS) * -view.y / across;\n    let shown = saturate(1.0 - deepest / SHORE_DEPTH);\n\n    // The band laps in and out, a little later further along the shore, and\n    // each texel's reach has a fixed grain and bubbles on their own cycles.\n    let random = hashCell(texel + vec3i(0, 77, 0));\n    let world = (vec3f(texel) + 0.5) / BLOCK_TEXELS;\n    let lapCycle = hourCycle(3600.0 / FOAM_LAP_SECONDS, 0.0);\n    let lap = 1.0\n        + FOAM_LAP * sin(bloxdTau * lapCycle + (world.x + world.z) * 0.6);\n    let band = FOAM_WIDTH * lap;\n    let bubbleCycle = hourCycle(240.0 + random.y * 240.0, random.z);\n    let bubble = sin(bloxdTau * bubbleCycle);\n    let edge = gap + (random.x - 0.5) * FOAM_GRAIN + bubble * FOAM_BUBBLE\n        - waveHeight * 0.05;\n    return (1.0 - smoothstep(band * FOAM_SOLID, band, edge)) * shown;\n}\n#endif\n",
-        "ice.wgsl": "// Ice: a wide sheen from the sun and, with ICE_GLINTS, a few texels that\n// glint now and then. It's lit and graded like the rest of the pack, with its\n// own tint and face light. It's paler where it's brightest, by day and night.\n\n// The sheen, added before the grade, and how far the texel turns towards\n// ICE_GLINT_COLOUR, before it's lit (0 without ICE_GLINTS).\nstruct IceShine {\n    sheen: vec3f,\n    glint: f32,\n}\n\n// Both show by day under open sky, and with SHADOWS, out of shadow. A glint\n// is a whole texel switching fully on for a moment every 5 to 10 seconds,\n// whitened by an amount it picks at random. More texels glint within the\n// sun's highlight, but it doesn't change their colour.\nfn iceShine(light: BloxdLightIn, sunlit: f32) -> IceShine {\n    let sunDirection = bloxdSunDirection();\n    let eye = bloxdEyePosition();\n    let halfway = normalize(eye - light.position) + sunDirection;\n    let facing = saturate(dot(light.normal, halfway)\n        / max(length(halfway), 1e-4));\n    let shown = smoothstep(0.0, 0.2, sunDirection.y)\n        * smoothstep(0.45, 0.98, light.skyLight);\n#ifdef ICE_GLINTS\n    let texel = floor(light.position * BLOCK_TEXELS - light.normal * 0.5);\n    let worldTexel = vec3i(texel) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n    let random = hashCell(worldTexel);\n\n    // The highlight at the texel's centre, so it glints or doesn't as a whole.\n    let centre = (texel + 0.5 + light.normal * 0.5) / BLOCK_TEXELS;\n    let centreHalfway = normalize(eye - centre) + sunDirection;\n    let centreFacing = saturate(dot(light.normal, centreHalfway)\n        / max(length(centreHalfway), 1e-4));\n    let highlight = max(pow(centreFacing, ICE_GLINT_FOCUS),\n        centreFacing * ICE_GLINT_FLOOR);\n    let picked = random.z >= 1.0 - ICE_GLINT_SHARE * highlight;\n    let cycle = hourCycle(360.0 + random.x * 360.0, random.y);\n    let on = picked && cycle < ICE_GLINT_ON;\n    // A fourth random value, from the hash of a texel far above.\n    let whiteness = hashCell(worldTexel + vec3i(0, 1048576, 0)).x;\n#endif\n    let sheen = light.skyLightColour * shown * sunlit * ICE_SHEEN\n        * pow(facing, ICE_SHEEN_FOCUS);\n#ifdef ICE_GLINTS\n    return IceShine(sheen, select(0.0, shown * sunlit * whiteness, on));\n#else\n    return IceShine(sheen, 0.0);\n#endif\n}\n\nfn iceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let shine = iceShine(light, lit.sunlit);\n\n#ifdef ICE_GLINTS\n    // Glints dim with the face's light, as ice's shading does. Ice texels'\n    // brightest channel is 0.97-1 before ambient occlusion, so scaling the\n    // glint colour by it keeps the occlusion.\n    let faceLit = pow(saturate(light.directional / TOP_LIGHT), ICE_GLINT_CURVE);\n    var glinted = surface;\n    glinted.colour = mix(surface.colour * ICE_TINT,\n        ICE_GLINT_COLOUR * peak(surface.colour), shine.glint * faceLit);\n#else\n    var glinted = surface;\n    glinted.colour = surface.colour * ICE_TINT;\n#endif\n    var faces = light;\n    faces.directional = ICE_FACE_LIGHT\n        * pow(max(light.directional, 1e-6), ICE_FACE_CURVE);\n    faces.ambient = light.ambient * ICE_AMBIENT;\n    // That already keeps ice's top and sides apart, so it takes the game's\n    // face brightness rather than faceBase's even steps.\n    let base = gameFaceBase(faces, faces.directional);\n\n    // Paler where brightest, and in the sheen. Brightness is judged outdoors\n    // by day, so it's the same anywhere. Paling comes after the grade, which\n    // would undo some of it.\n    let lift = shine.sheen * ICE_SHEEN_LIFT;\n    var outdoors = faces;\n    outdoors.skyLight = 1.0;\n    let outdoorPeak = peak(glinted.colour * faceShade(outdoors, base, 1.0)\n        + lift);\n    let edge = smoothstep(ICE_PALE_FROM, ICE_PALE_TO, outdoorPeak) * ICE_PALE;\n    let litIce = litColour(glinted, faces, base, lit) + lift + surface.emission;\n    let graded = grade(litIce, lit.day);\n    let pale = saturate(edge + peak(shine.sheen) * ICE_SHEEN_PALE);\n    return mix(graded, vec3f(peak(graded)), pale);\n}\n",
-        "light.wgsl": "// Light and colour for terrain and models, which ice and water build on. We\n// re-weight and tint the game's light, add shadows, then grade the colour.\n\n// ---- Shadows\n\n#ifdef SHADOWS\n// How much of the sun or moon reaches the fragment past what's in its way.\n// bloxdShadow also fades faces turned away from the light, which the game's\n// shading already does, so we divide that back out. Where the light is too\n// low or the face turned too far to tell, it counts as lit.\nfn sunReaching(light: BloxdLightIn) -> f32 {\n    let toLight = -bloxdShadowDirection();\n    let towards = dot(light.normal, toLight);\n    let risen = smoothstep(0.0, 0.1, toLight.y);\n    let facing = risen * smoothstep(0.0, 0.5, towards);\n    let unshadowed = saturate(bloxdShadow() / max(facing, 1e-3));\n    return mix(1.0, unshadowed, smoothstep(0.0, 0.25, facing));\n}\n#else\n// The sky light level, 0-15, as Natural Pack decodes it. The game passes it\n// on through the curve 1 - (1 - x / (3 - 2x))^3, for x = level / 15.\nfn skyLevel(skyLight: f32) -> f32 {\n    let curved = max(1.0 - clamp(skyLight, 0.0, 1.0), 0.0);\n    let base = 1.0 - pow(curved, 1.0 / 3.0);\n    return 45.0 * base / max(1.0 + 2.0 * base, 0.0001);\n}\n\n// Without SHADOWS, we shade under anything overhead, fully from sky light\n// level 14 down, and not at 15. It only shows by day with lighting on, and\n// fades out below about level 5.\nfn shadeUnderCover(light: BloxdLightIn) -> f32 {\n    let sunDirection = bloxdSunDirection();\n    let sky = light.skyLight;\n    if (!hasSun(sunDirection) || sky >= 1.0) {\n        return 0.0;\n    }\n\n    // Sky light 0.99 is level 13.7, so only work out the level above it.\n    var covered = 1.0;\n    if (sky > 0.99) {\n        covered = 1.0 - smoothstep(14.0, 15.0, skyLevel(sky));\n    }\n    let shaded = covered * smoothstep(0.0, 0.35, sky);\n    return shaded * dayBySun(sunDirection) * FAKE_SHADOW_STRENGTH;\n}\n#endif\n\n// ---- Light\n\n// What the hooks work out once from the game's light.\nstruct Lighting {\n    day: f32,     // daylight()\n    sunlit: f32,  // sunReaching(), 1 without SHADOWS\n    block: vec3f, // block and held light, the brighter in each channel\n    world: vec3f, // all the light reaching the fragment, before face shading\n}\n\n// 1 by day or with lighting off, 0 at night. We go by the sky light's colour,\n// as some skies have no sun.\nfn daylight(light: BloxdLightIn) -> f32 {\n    return smoothstep(0.35, 0.85, luma(light.skyLightColour));\n}\n\n// Block or held light, carried further without passing 1 at its source.\n// Warm light is tinted by TORCH_TINT, scaled by `warmth`. Blue light turns\n// whiter and brighter, so it doesn't look weak. White light stays white.\nfn tintedBlockLight(raw: vec3f, warmth: f32) -> vec3f {\n    let strength = min(peak(raw), 1.0);\n    if (strength <= 0.0) {\n        return vec3f(0.0);\n    }\n    let invStrength = 1.0 / strength;\n    let blue = saturate((raw.b - max(raw.r, raw.g)) * invStrength * 3.0);\n    let warm = saturate((raw.r - raw.b) * invStrength * 4.0) * warmth;\n    let reached = (1.0 - pow(1.0 - strength, BLOCK_LIGHT_REACH)) * invStrength;\n    // f32() only sets how the maths rounds: COOL_GAIN to f32 first.\n    let gain = 1.0 + blue * (f32(COOL_GAIN) - 1.0);\n    let whitened = mix(raw, vec3f(strength), blue * COOL_WHITEN) * gain;\n    return whitened * mix(vec3f(1.0), TORCH_TINT, warm) * reached;\n}\n\n// The light reaching the fragment, as bloxdWorldLight but tinted, dimmed by\n// shadows, and with block light filling what sky light leaves dark, up to 1.\nfn lighting(light: BloxdLightIn) -> Lighting {\n    let day = daylight(light);\n#ifdef SHADOWS\n    let sunlit = sunReaching(light);\n    let shade = (1.0 - sunlit) * SHADOW_STRENGTH;\n#else\n    let sunlit = 1.0;\n    let shade = shadeUnderCover(light);\n#endif\n    let block = max(tintedBlockLight(light.blockLight, 1.0),\n        tintedBlockLight(light.heldLight, HELD_WARMTH));\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shade);\n    if (!bloxdLit()) {\n        return Lighting(day, sunlit, block, shadowed);\n    }\n    let cave = 1.0 - smoothstep(0.05, 0.5, light.skyLight);\n    let ambient = light.ambientLightColour\n        * mix(vec3f(1.0), CAVE_TINT * CAVE_LIFT, cave);\n    let night = mix(MOON_TINT * MOON_GAIN, vec3f(1.0), day);\n    let sky = mix(ambient, light.skyLightColour * night * shadowed,\n        light.skyLight);\n    let withBlock = ambient + block * max(vec3f(1.0) - ambient, vec3f(0.0));\n    let dark = (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * (vec3f(1.0) - min(withBlock, vec3f(1.0)));\n    return Lighting(day, sunlit, block, vec3f(1.0) - dark);\n}\n\n// The game's two face lights, which the API doesn't give us: the direction\n// towards each light, and how strong the second is.\nconst KEY_LIGHT = vec3f(-2.0, 2.0, -1.0) / 3.0;\nconst FILL_LIGHT = vec3f(1.0, 2.0, 2.0) / 3.0;\nconst FILL_STRENGTH = 0.35;\n\n// Their light on each face of a block, dimmest first after the bottom's 0:\n// the two sides only the second light reaches, the key light's two, the top.\nconst POS_X_LIGHT = FILL_STRENGTH * FILL_LIGHT.x;\nconst POS_Z_LIGHT = FILL_STRENGTH * FILL_LIGHT.z;\nconst NEG_Z_LIGHT = -KEY_LIGHT.z;\nconst NEG_X_LIGHT = -KEY_LIGHT.x;\nconst TOP_LIGHT = KEY_LIGHT.y + FILL_STRENGTH * FILL_LIGHT.y;\n\n// 0 up to `low`, 1 from `high`, in a straight line between.\nfn rampBetween(x: f32, low: f32, high: f32) -> f32 {\n    return saturate((x - low) / (high - low));\n}\n\n// The game's face light in even steps, one a face: BOTTOM_LIFT on the bottom,\n// then even steps up to 1 on the top. Faces at an angle fall in between.\nconst FACE_STEP = (1.0 - BOTTOM_LIFT) / 5.0;\nfn faceStep(directional: f32) -> f32 {\n    return BOTTOM_LIFT + (rampBetween(directional, 0.0, POS_X_LIGHT)\n        + rampBetween(directional, POS_X_LIGHT, POS_Z_LIGHT)\n        + rampBetween(directional, POS_Z_LIGHT, NEG_Z_LIGHT)\n        + rampBetween(directional, NEG_Z_LIGHT, NEG_X_LIGHT)\n        + rampBetween(directional, NEG_X_LIGHT, TOP_LIGHT)) * FACE_STEP;\n}\n\n// Faces pointing along +x, +y and +z, then along -x, -y and -z: the game's\n// face light on them, and faceStep() there, each one of its steps.\nconst FACE_LIGHT_PLUS = vec3f(POS_X_LIGHT, TOP_LIGHT, POS_Z_LIGHT);\nconst FACE_LIGHT_MINUS = vec3f(NEG_X_LIGHT, 0.0, NEG_Z_LIGHT);\nconst FACE_STEP_PLUS = BOTTOM_LIFT + vec3f(1.0, 5.0, 2.0) * FACE_STEP;\nconst FACE_STEP_MINUS = BOTTOM_LIFT + vec3f(4.0, 0.0, 3.0) * FACE_STEP;\n\n// A face's brightness before its colour, as the game has it under\n// `directional` face light, with the ambient light kept.\nfn gameFaceBase(light: BloxdLightIn, directional: f32) -> vec3f {\n    return saturate(light.ambient * AMBIENT_SCALE + light.emissive\n        + directional * light.diffuse);\n}\n\n// A face's brightness before its colour: the game's on the top, then even\n// steps down to the bottom (faceStep). The game's own brightness reaches full\n// on the top and on the key light's brighter side alike, so blocks of one\n// colour lose the edge between them.\nfn faceBase(light: BloxdLightIn) -> vec3f {\n    return mix(gameFaceBase(light, 0.0), gameFaceBase(light, TOP_LIGHT),\n        faceStep(light.directional));\n}\n\n// How far faces are tinted: fully outdoors by day. Glowing faces, like\n// torches, light themselves, so they aren't tinted.\nfn tintAmount(light: BloxdLightIn, day: f32) -> f32 {\n    let open = smoothstep(0.5, 0.95, light.skyLight);\n    return day * open * (1.0 - saturate(peak(light.emissive)));\n}\n\n// Faces with less of the game's face light than LIT_FROM count as turned\n// away from it, and faces with more than LIT_TO as lit, blending between.\nconst LIT_FROM = 0.15;\nconst LIT_TO = 0.85;\n\n// LIT_TINT on lit faces and SHADE_TINT on faces turned away, as far as\n// `amount` says. `directLit` is how lit the face is, from 0 to 1.\nfn faceTint(directLit: f32, amount: f32) -> vec3f {\n    return mix(vec3f(1.0), mix(SHADE_TINT, LIT_TINT, directLit), amount);\n}\n\n// Face shading from `base` with more contrast. Outdoors by day, faces the\n// game's light lands on take LIT_TINT, and faces turned away SHADE_TINT.\n// plantColour() repeats this and faceBase() for its backdrop: change both.\nfn faceShade(light: BloxdLightIn, base: vec3f, day: f32) -> vec3f {\n    let shaded = max(vec3f(1.0) - (vec3f(1.0) - base) * FACE_CONTRAST,\n        vec3f(0.0));\n    let directLit = smoothstep(LIT_FROM, LIT_TO, light.directional);\n    return shaded * faceTint(directLit, tintAmount(light, day));\n}\n\n// faceShade() for a terrain face behind a plant, at this level of faceStep().\n// plantColour() works out what the three faces share once: `offset + slope\n// * level` is faceShade()'s `1 - (1 - base) * FACE_CONTRAST`.\nfn terrainShade(offset: vec3f, slope: vec3f, level: f32, directLit: f32,\n    amount: f32) -> vec3f {\n    return saturate(offset + slope * level) * faceTint(directLit, amount);\n}\n\n// As bloxdLitColour, with this pack's face shading from `base` and light.\nfn litColour(surface: BloxdSurface, light: BloxdLightIn, base: vec3f,\n    lit: Lighting) -> vec3f {\n    return shadedColour(surface, faceShade(light, base, lit.day), lit);\n}\n\n// litColour(), with the face shading given.\nfn shadedColour(surface: BloxdSurface, shade: vec3f, lit: Lighting) -> vec3f {\n    let overlay = surface.overlayColour;\n    let overlaid = mix(surface.colour, overlay.rgb, overlay.a);\n    let enchant = surface.enchantColour;\n    let enchanted = mix(overlaid * shade, enchant.rgb, enchant.a);\n    return max(enchanted * lit.world, vec3f(0.0));\n}\n\n// ---- Grade\n\n// Lift mid-tones, then saturate, more for dull colours. Bright colours (sand,\n// snow, glowing blocks) take at most BRIGHT_SATURATION, around their\n// brightest channel, so none passes 1 or turns white beside the rest. Then\n// tint dark colours by DARK_TONE, and ease the brightest channel off from KNEE.\nfn grade(colour: vec3f, day: f32) -> vec3f {\n    let saturation = mix(NIGHT_SATURATION, SATURATION, day);\n    let luminance = max(luma(colour), 1e-4);\n    let x = min(luminance, 1.0);\n    let lifted = x + 4.0 * MID_LIFT * x * x * (1.0 - x) * (1.0 - x);\n    let raised = colour * (lifted / luminance);\n    let top = peak(raised);\n    let spread = top - min(raised.r, min(raised.g, raised.b));\n    let dull = 1.0 - saturate(spread * 2.5);\n    let amount = max(saturation + VIBRANCE * dull, 1.0);\n    let bright = min(amount, BRIGHT_SATURATION);\n    let blend = smoothstep(0.6, 0.9, top);\n    // Saturating around luma and around the peak, mixed, is raised * scale +\n    // offset, so its luma before the clamp at 0 is lifted * scale + offset.\n    let scale = mix(amount, bright, blend);\n    let offset = mix(lifted * (1.0 - amount), top * (1.0 - bright), blend);\n    let saturated = max(raised * scale + offset, vec3f(0.0));\n    let brightness = smoothstep(0.05, 0.75, lifted * scale + offset);\n    let tone = mix(DARK_TONE, vec3f(1.0), brightness);\n    return softClip(saturated * tone, KNEE);\n}\n\n// Full daylight leaves block light no room to brighten what it lights, so\n// colours near block light move towards its colour instead. They move SPILL\n// of the way at its source, and less further out. Fog is applied last.\nfn spillAndFog(colour: vec3f, light: BloxdLightIn, lit: Lighting) -> vec3f {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    var spilled = colour;\n    if (spill > 0.0) {\n        let towards = lit.block / max(peak(lit.block), 1e-4);\n        spilled = mix(colour, towards, spill);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n\n// Terrain and models other than ice and plants in the world, before\n// spillAndFog().\nfn solidColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let colour = litColour(surface, light, faceBase(light), lit);\n    return grade(colour + surface.emission, lit.day);\n}\n\n// ---- Plants\n\n// The game lights plants more evenly than terrain, which makes them look\n// brighter. So we light them like the terrain behind them instead.\n\n// Plants' material multiplies ambient and face light by these. Terrain's is 1.\nconst PLANT_AMBIENT = 1.6;\nconst PLANT_DIFFUSE = 0.3;\n\n// Each axis's value for the face towards the eye: looking along +x, the -x\n// face. A select per axis, as vector bools are untested on some phones.\nfn faceTowardsEye(plus: vec3f, minus: vec3f, view: vec3f) -> vec3f {\n    return vec3f(select(plus.x, minus.x, view.x > 0.0),\n        select(plus.y, minus.y, view.y > 0.0),\n        select(plus.z, minus.z, view.z > 0.0));\n}\n\n// We can't see what's behind a plant, so we guess from the view direction:\n// looking along an axis, you mostly see faces across it. Looking equally\n// along all three axes, there's no telling, so the plant keeps its own light.\n// Plants can fill the screen, so we mix the faces' shading and work out the\n// colour once, which gives the same colour as mixing the faces' colours.\nfn plantColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let view = normalize(light.position - bloxdEyePosition());\n    let along = abs(view);\n    let share = along / (along.x + along.y + along.z);\n\n    let steps = faceTowardsEye(FACE_STEP_PLUS, FACE_STEP_MINUS, view);\n    // faceShade()'s directLit for each. These would be consts, but naga\n    // can't work out smoothstep() in a const.\n    let litPlus = smoothstep(vec3f(LIT_FROM), vec3f(LIT_TO), FACE_LIGHT_PLUS);\n    let litMinus = smoothstep(vec3f(LIT_FROM), vec3f(LIT_TO), FACE_LIGHT_MINUS);\n    let faceLit = faceTowardsEye(litPlus, litMinus, view);\n\n    // A terrain face's faceBase() mixes its brightness under no face light\n    // and under the top's by its step.\n    let fill = light.ambient / PLANT_AMBIENT * AMBIENT_SCALE + light.emissive;\n    let dark = saturate(fill);\n    let bright = saturate(fill + TOP_LIGHT / PLANT_DIFFUSE * light.diffuse);\n    let offset = vec3f(1.0) - (vec3f(1.0) - dark) * FACE_CONTRAST;\n    let slope = (bright - dark) * FACE_CONTRAST;\n    let amount = tintAmount(light, lit.day);\n    let backdrop =\n        share.x * terrainShade(offset, slope, steps.x, faceLit.x, amount)\n        + share.y * terrainShade(offset, slope, steps.y, faceLit.y, amount)\n        + share.z * terrainShade(offset, slope, steps.z, faceLit.z, amount);\n\n    let diagonal = inverseSqrt(3.0);\n    let straight = saturate((max(along.x, max(along.y, along.z)) - diagonal)\n        / (1.0 - diagonal));\n    let own = faceShade(light, faceBase(light), lit.day);\n    let shade = mix(own, backdrop, PLANT_BACKDROP * straight);\n    return grade(shadedColour(surface, shade, lit) + surface.emission, lit.day);\n}\n\n// ---- Models on a retry\n\n// Models under __BLOXD_INTERNAL_MODEL_RETRY, before spillAndFog(): the game's own face\n// light through faceShade(), with no even steps and nothing read from the\n// face's flags or the eye. The engine compiles this only where a device failed\n// to build the model code above (Android Adreno 6xx/7xx phones, for placed\n// models): see apps/web/src/shaderPack/README.md.\nfn modelColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let base = gameFaceBase(light, light.directional);\n    return grade(litColour(surface, light, base, lit) + surface.emission,\n        lit.day);\n}\n",
-        "pack.json": '{ "apiVersion": 5, "name": "Ultra Preset", "author": "Bloxd" }\n',
-        "pack.wgsl": "// Ultra: real shadows, glinting water and ice, shore foam and 3D clouds.\n\n// Switches: put // before one to turn it off, or remove it to turn it on.\n#define SHADOWS                             // Real shadows, not shade under\n                                            // cover. Costlier, and hides the\n                                            // game's circle shadows.\n#define SCENE_DEPTH                         // Water deepens over its floor,\n                                            // with shore foam.\n#define SPARKLES                            // Glitter in water's glint, and\n                                            // texels that catch the light.\n#define ICE_GLINTS                          // Ice texels glint now and then.\n#define CLOUDS                              // Clouds as blocks in the sky.\n\n// Faces: the game's shading in even steps, with less fill and more contrast.\nconst AMBIENT_SCALE = 0.95;                 // Share of ambient light kept.\nconst FACE_CONTRAST = 1.15;                 // Unlit faces this times as dark.\nconst BOTTOM_LIFT = 0.1;                    // Bottoms this far towards tops.\nconst LIT_TINT = vec3f(1.0, 1.0, 0.98);     // Outdoors by day, lit faces,\nconst SHADE_TINT = vec3f(0.92, 0.96, 1.12); // and faces turned away.\n\n// Plants: lit like the terrain behind them.\nconst PLANT_BACKDROP = 1.0;                 // 0 none, 1 full.\n\n// The sun's colour, golden near the horizon (Natural Pack's).\nconst SUN_TINT = vec3f(1.0, 0.88, 0.68);    // High,\nconst SUNSET_TINT = vec3f(1.0, 0.5, 0.22);  // and low.\n\n// Shadows only dim sky light, so block light still shows in them. They dim\n// it towards SHADE_COLOUR, Natural Pack's shade relative to its midday sun.\nconst SHADOW_STRENGTH = 0.5;                // With SHADOWS: 0 none, 1 full.\nconst FAKE_SHADOW_STRENGTH = 0.4;           // Without, shade under cover.\nconst SHADE_COLOUR = vec3f(0.56, 0.62, 0.78) / (SUN_TINT * 1.25);\n\n// Block and held light, night and caves (lighting on).\nconst BLOCK_LIGHT_REACH = 1.2;              // Above 1, light carries further.\nconst TORCH_TINT = vec3f(1.23, 1.03, 0.76); // Warm light (torches, lava).\nconst HELD_WARMTH = 0.6;                    // Share of that held light takes.\nconst COOL_WHITEN = 0.4;                    // Blue light turns this far white\nconst COOL_GAIN = 1.1;                      // and this much brighter.\nconst SPILL = 0.2;                          // By day, colours turn this far\nconst SPILL_FOCUS = 4.0;                    // to block light's, near it.\nconst MOON_TINT = vec3f(0.86, 0.96, 1.28);  // Sky light at night,\nconst MOON_GAIN = 1.15;\nconst CAVE_TINT = vec3f(0.98, 0.99, 1.05);  // and ambient light without it.\nconst CAVE_LIFT = 1.23;\n\n// Grade.\nconst SATURATION = 1.18;                    // By day,\nconst NIGHT_SATURATION = 1.28;              // and at night.\nconst VIBRANCE = 0.12;                      // More for dull colours.\nconst BRIGHT_SATURATION = 1.07;             // At most, for sand and snow.\nconst MID_LIFT = 0.16;                      // Brightens mid-tones.\nconst KNEE = 0.94;                          // Channels ease to 1 above this.\nconst DARK_TONE = vec3f(0.96, 0.99, 1.05);  // Dark colours times this.\n\n// Ice, tinted by ICE_TINT. Its glints turn towards ICE_GLINT_COLOUR.\nconst ICE_TINT = vec3f(0.808, 1.036, 0.944);\nconst ICE_GLINT_COLOUR = vec3f(0.92, 1.0, 1.0);\nconst ICE_FACE_LIGHT = 0.483;               // Scales directional light on ice,\nconst ICE_FACE_CURVE = 0.876;               // after raising it to this power.\nconst ICE_AMBIENT = 1.179;                  // Scales ambient light on ice.\nconst ICE_PALE_FROM = 0.928;                // Paler from this brightness,\nconst ICE_PALE_TO = 1.031;                  // fully by this,\nconst ICE_PALE = 0.346;                     // this far towards grey.\nconst ICE_SHEEN = 0.1377;                   // The sun's sheen,\nconst ICE_SHEEN_FOCUS = 4.0;                // higher is narrower,\nconst ICE_SHEEN_LIFT = 0.469;               // how much it brightens ice,\nconst ICE_SHEEN_PALE = 2.583;               // and how much paler it makes it.\nconst ICE_GLINT_SHARE = 0.34;               // Share glinting at the highlight,\nconst ICE_GLINT_FOCUS = 4.0;                // higher is narrower,\nconst ICE_GLINT_FLOOR = 0.4;                // but at least this times facing.\nconst ICE_GLINT_ON = 0.15;                  // Share of its 5-10 s cycle on.\nconst ICE_GLINT_CURVE = 0.735;              // Glints dim on dim faces: a power.\n\n// Water's colour and opacity.\nconst SHALLOW_TINT = vec3f(0.2, 0.7, 0.72); // Over a shallow floor,\nconst DEEP_TINT = vec3f(0.07, 0.2, 0.58);   // and deep water.\nconst DEEPENING = 0.2;                      // Per block: 18% deep at 1.\n#ifndef SCENE_DEPTH\nconst ASSUMED_DEPTH = 3.0;                  // Depth everywhere, in blocks.\n#endif\nconst SHALLOW_ALPHA = 0.45;                 // Opacity head-on, shallow,\nconst DEEP_ALPHA = 0.82;                    // and deep,\nconst ALPHA_FADE = 0.6;                     // one to the other per block.\nconst GRAZING_ALPHA = 0.5;                  // Grazing, this far to opaque.\nconst WATER_KNEE = 0.9;                     // Channels ease to 1 above this.\n\n// The sky water mirrors: SKY_ZENITH overhead, SKY_HORIZON at the horizon,\n// and NIGHT_SKY at night.\nconst REFLECTIVITY = 0.6;                   // Share mirrored, by fresnel.\nconst SKY_ZENITH = vec3f(0.24, 0.47, 0.88);\nconst SKY_HORIZON = vec3f(0.77, 0.81, 0.97);\nconst NIGHT_SKY = vec3f(0.12, 0.1, 0.2);\n\n// Water's glints. The moon's are MOON_GLINT times the sun's, in\n// MOON_GLINT_COLOUR.\nconst SUN_GLINT = 0.5;                      // On the rippled surface.\n#ifdef SPARKLES\nconst SPARKLE_STRENGTH = 0.6;               // Glitter close by.\nconst TEXEL_GLINT = 0.24;                   // A few fixed texels,\nconst TEXEL_GLINT_SHARE = 0.3;              // this share of them,\nconst TEXEL_GLINT_FOCUS = 450.0;            // lower is wider.\nconst TEXEL_GLINT_ALPHA = 0.6;              // Opacity they add.\n#endif\nconst SHEEN = 0.07;                         // A wide sheen.\nconst SHEEN_FOCUS = 28.0;\nconst GLINT_TINT = vec3f(1.0, 0.92, 1.0);   // Sheen and texel glint colour.\nconst GLINT_SUN_HEIGHT = 0.16;              // Sun tint, sheen and texel glints\n                                            // stop changing above this height.\nconst MOON_GLINT = 0.5;\nconst MOON_GLINT_COLOUR = vec3f(0.65, 0.78, 1.0);\n\n// Waves.\nconst WIND_ANGLE = 45.0;                    // Degrees from +x towards +z.\nconst WIND_STRENGTH = 0.66;                 // Scales drift foam.\nconst FLOW_SPEED = 1.5;                     // Blocks a second swells stream,\nconst CHOP_FLOW = 0.5;                      // and chop, times that.\nconst WAVE_SPEED = 0.65;\nconst WAVE_TILT = 0.06;                     // How far waves tilt the water,\nconst DRIFT_TILT = 0.09;                    // the drift layer,\nconst CHOP_TILT = 0.018;                    // and the chop.\nconst WHITECAP_STRENGTH = 0.08;\nconst CREST_GLOW_STRENGTH = 0.5;            // Sunlight through wave tops.\nconst DRIFT_FOAM_STRENGTH = 0.32;\n\n// Shore foam, with SCENE_DEPTH: a band along the water's edge that laps\n// in and out.\nconst FOAM_WIDTH = 0.7;                     // Blocks out from the shore,\nconst FOAM_SOLID = 0.45;                    // solid this share, then fading.\nconst FOAM_GRAIN = 0.3;                     // Each texel's reach varies by,\nconst FOAM_BUBBLE = 0.08;                   // and swings by, each 7.5-15 s.\nconst FOAM_LAP = 0.15;                      // Share of width it laps by,\nconst FOAM_LAP_SECONDS = 7.0;               // every this many seconds.\nconst FOAM_OPACITY = 0.9;\nconst FOAM_COLOUR = vec3f(0.93, 0.97, 1.0);\nconst SHORE_DEPTH = 0.8;                    // Bank depth where foam is gone.\n\n// Clouds.\nconst CLOUD_THRESHOLD = 0.57;               // Controls cloud cover: ~34%.\nconst CLOUD_HEIGHT = 300.0;                 // Blocks above the camera.\nconst CLOUD_DEPTH = 16.0;                   // Blocks from bottom to top.\nconst CLOUD_TEXEL = 16.0;                   // Blocks across a cloud texel.\nconst CLOUD_SIZE = vec2f(9.0, 13.0);        // Texels across a cloud, x and z.\nconst DOME = 0.125;                         // Curves into a dome. 0 = flat.\nconst CLOUD_DRIFT = vec2f(0.0, 2.5);        // Blocks a second along x and z.\nconst HORIZON_FADE = 0.2;                   // Fade out near the horizon.\nconst DAY_CLOUD = vec3f(1.0, 1.0, 1.0);     // Colour by day,\nconst NIGHT_CLOUD = vec3f(0.4, 0.3, 0.4);   // and by night.\nconst SKY_IN_CLOUDS = 0.5;                  // Sky colour bottoms take,\nconst SKY_IN_SIDES = 0.25;                  // and sides take.\n\nfn bloxdTerrainLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only the Ice texture is lit as ice, not ice bricks.\n    var colour: vec3f;\n    if (light.textureId == bloxdTextureIdIce) {\n        colour = iceColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdModelLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n#ifdef __BLOXD_INTERNAL_MODEL_RETRY\n    // A device failed to build the code below: models keep the game's face\n    // light (modelColour()).\n    out.colour = spillAndFog(modelColour(surface, light, lit), light, lit);\n#else\n    // Only plants in the world, not held or dropped ones.\n    var colour: vec3f;\n    if (light.flags.flat && light.flags.placed) {\n        colour = plantColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n#endif\n    return out;\n}\n\nfn bloxdLiquidSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n\n#ifdef SCENE_DEPTH\n    // The facing of what's behind the water, from its slope across the screen.\n    let behind = bloxdOpaqueBehind();\n    let across = cross(dpdx(behind.position), dpdy(behind.position));\n    let behindNormal = across / max(length(across), 1e-12);\n    water = waterSurface(surface, behind, behindNormal);\n#else\n    water = waterSurface(surface);\n#endif\n\n    // Deeper water is bluer. The game's colour divided by DEFAULT_WATER\n    // leaves its corner shading.\n    let deep = 1.0 - exp(-water.thickness * DEEPENING);\n    let corner = surface.colour / DEFAULT_WATER;\n    out.colour = mix(SHALLOW_TINT, DEEP_TINT, deep) * corner;\n\n    // More opaque when deeper, and evenly towards grazing (not by fresnel).\n    let grazing = 1.0 - saturate(abs(dot(water.rippled, water.toEye)));\n    let body = mix(SHALLOW_ALPHA, DEEP_ALPHA,\n        1.0 - exp(-water.thickness * ALPHA_FADE));\n#ifdef SPARKLES\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA)\n        + water.glint.x * TEXEL_GLINT * TEXEL_GLINT_ALPHA;\n#else\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA);\n#endif\n#ifdef SCENE_DEPTH\n    alpha = max(alpha, water.foam * FOAM_OPACITY);\n#endif\n#ifdef BLOXD_STRICT\n    // Strict games: never easier to see through than the game's water.\n    alpha = max(alpha, surface.alpha);\n#endif\n    out.alpha = clamp(alpha, 0.0, 1.0);\n    return out;\n}\n\nfn bloxdLiquidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n\n    // Almost fully fogged, the game's colour will do.\n    if (1.0 - light.fogAlpha < 0.02) {\n        return out;\n    }\n\n    // Lit like the land, without the game's face shading, so water's sides\n    // aren't darker than its top. Only faces seen from outside the water go\n    // through waterShade().\n    let lit = lighting(light);\n    var colour = surface.colour * lit.world;\n    if (dot(light.normal, water.toEye) > 0.0) {\n        colour = waterShade(colour, light, lit.sunlit);\n    }\n#ifdef SCENE_DEPTH\n    colour = mix(colour, FOAM_COLOUR * lit.world, water.foam);\n#endif\n\n    // Light well past 1 (glints) turns white, not graded gold.\n    let brightest = peak(colour);\n    colour = mix(colour, vec3f(brightest), saturate(brightest - 1.0));\n    let graded = softClip(grade(colour, lit.day), WATER_KNEE);\n    // Water's emission is 0, but we add it to show where emission goes.\n    out.colour = spillAndFog(graded + surface.emission, light, lit);\n    return out;\n}\n\n#ifdef CLOUDS\n// The game's sky, with clouds that hide the stars, sun and moon.\nfn bloxdSkyLight(sky: BloxdSkyIn) -> BloxdSky {\n    var out = bloxdDefaultSkyLight(sky);\n    let up = sky.direction.y;\n    if (up <= 0.0) {\n        return out;\n    }\n\n    // Where the view meets the cloud layer, in world coordinates, so the\n    // clouds stay put as the camera moves, and drift. Then in texels, so\n    // clouds look pixelated rather than filtered.\n    let eye = bloxdWorldPosition(bloxdEyePosition()).xz;\n    let drifted = eye - CLOUD_DRIFT * bloxdSeconds();\n    let slope = sky.direction.xz / (up + DOME);\n    let bottom = (drifted + slope * CLOUD_HEIGHT) / CLOUD_TEXEL;\n    let top = (drifted + slope * (CLOUD_HEIGHT + CLOUD_DEPTH)) / CLOUD_TEXEL;\n    let share = blockShare(bottom, top);\n\n    // Far clouds are small on screen, and would flicker, so fade them out.\n    let fade = smoothstep(0.0, HORIZON_FADE, up);\n\n    // Clouds are bright during the day and dark during the night, and take\n    // some of the sky's colour, such as at sunset or in a game that tints\n    // its sky.\n    let day = smoothstep(-0.1, 0.1, bloxdSunDirection().y);\n    let cloud = mix(NIGHT_CLOUD, DAY_CLOUD, day);\n    out.colour = mix(out.colour, cloud, (1.0 - share) * fade);\n    bloxdSetCloudCover(select(0.0, fade, share < 1.0));\n    return out;\n}\n#endif\n",
-        "water.wgsl": "// Water: teal, deepening to blue, with shore foam (both with SCENE_DEPTH).\n// Its sky, glints, crest glow, whitecaps and drift foam are based on Natural\n// Pack's water (CubeShaders by NotCubeYT). We work out waves, glints and\n// foam at the centre of each texel, so their shapes keep to the texel grid.\n\nconst DEFAULT_WATER = vec3f(0.5, 0.5, 0.8); // The game's water colour.\n\n// The centre of the texel a point on a face is in, on the face's plane.\nfn texelCentre(position: vec3f, normal: vec3f) -> vec3f {\n    let texel = floor(position * BLOCK_TEXELS - normal * 0.5);\n    let centre = (texel + 0.5) / BLOCK_TEXELS;\n    return centre - normal * dot(centre - position, normal);\n}\n\n// Schlick's: water mirrors more at grazing angles.\nfn fresnel(normal: vec3f, toEye: vec3f) -> f32 {\n    let cosTheta = clamp(abs(dot(normal, toEye)), 0.0, 1.0);\n    return 0.02 + 0.98 * pow(1.0 - cosTheta, 5.0);\n}\n\n// A sky of water's own to mirror, cheaper than the game's (bloxdSky).\nfn skyColour(direction: vec3f, sun: vec3f, day: f32) -> vec3f {\n    let zenith = mix(NIGHT_SKY, SKY_ZENITH, day);\n    var sunset = 0.0;\n    if (hasSun(sun)) {\n        sunset = golden(sun.y) * 0.6;\n    }\n    let horizon = mix(mix(NIGHT_SKY, SKY_HORIZON, day), SUNSET_TINT, sunset);\n    let up = pow(clamp(direction.y, 0.0, 1.0), 0.6);\n    var colour = mix(horizon, zenith, up);\n    if (hasSun(sun)) {\n        let toSun = max(dot(direction, sun), 0.0);\n        let glow = pow(toSun, 8.0) * 0.45 + pow(toSun, 64.0) * 0.6;\n        colour = colour + sunColour(sun.y) * (glow * day);\n    }\n    return colour;\n}\n\n#ifdef SPARKLES\n// Glints on a few fixed texels, so the sun's path sparkles rather than\n// turning into a patch of texels, and a wide sheen that ignores the ripples.\n// Both follow the sun, or at night the moon. x = glint, y = sheen.\nfn texelGlint(rippled: vec3f, normal: vec3f, toEye: vec3f, texel: vec3i)\n    -> vec2f {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return vec2f(0.0);\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let facing = saturate(dot(rippled, halfway) * invLength);\n    let random = hashCell(texel + vec3i(5, 0, 37)).x;\n    let sparse = step(1.0 - TEXEL_GLINT_SHARE, random);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    let glint = pow(facing, TEXEL_GLINT_FOCUS) * sparse;\n    let sheen = pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS);\n    return vec2f(glint, sheen) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it and glitter close by (`near`).\nfn glintsTowards(mirrored: vec3f, toLight: vec3f, world: vec2f, time: f32,\n    near: f32) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    var glint = sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n    if (along > 0.5 && near > 0.0) {\n        glint = glint + sparkle(world, time) * pow(along, 10.0)\n            * SPARKLE_STRENGTH * 3.0 * near;\n    }\n    return glint;\n}\n#else\n// A wide sheen that ignores the ripples. It follows the sun, or at night the\n// moon.\nfn sheenTowards(normal: vec3f, toEye: vec3f) -> f32 {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return 0.0;\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    return pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it.\nfn glintsTowards(mirrored: vec3f, toLight: vec3f) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    return sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n}\n#endif\n\n// What the surface hook leaves the light hook, which runs after it in the\n// same fragment. Sides leave the layers, foam, glints and sheen 0.\nstruct WaterSurface {\n    layers: WaterLayers,\n    centre: vec3f,    // of the fragment's texel\n    toEye: vec3f,     // from there\n    rippled: vec3f,   // the normal, tilted by the layers\n    thickness: f32,   // of the water the eye looks through\n    foam: f32,        // with SCENE_DEPTH, else 0\n#ifdef SPARKLES\n    glint: vec2f,     // texelGlint()\n#else\n    sheen: f32,       // sheenTowards()\n#endif\n}\nvar<private> water: WaterSurface;\n\n// The surface hook's work. With SCENE_DEPTH, `behind` is bloxdOpaqueBehind()\n// and `behindNormal` its facing.\n#ifdef SCENE_DEPTH\nfn waterSurface(surface: BloxdSurfaceIn, behind: BloxdOpaqueBehind,\n    behindNormal: vec3f) -> WaterSurface {\n#else\nfn waterSurface(surface: BloxdSurfaceIn) -> WaterSurface {\n#endif\n    let normal = surface.normal;\n    let top = normal.y >= 0.5;\n    let centre = texelCentre(surface.position, normal);\n\n#ifdef SPARKLES\n    // From just inside the face, as texelCentre is. On a texel boundary,\n    // rounding would flip pixels on the face between two texels' hashes.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var layers = WaterLayers(vec3f(0.0), 0.0, vec3f(0.0), vec3f(0.0));\n    if (top) {\n        let world = centre + vec3f(bloxdRenderOffset());\n        layers = waterLayers(world.xz, bloxdSeconds() % 3600.0);\n    }\n\n    // With SCENE_DEPTH, how much water the eye looks through. Below a top\n    // face, that's down to the floor. Through a side, it's to what's behind.\n    let eye = bloxdEyePosition();\n#ifdef SCENE_DEPTH\n    let through = behind.distance - length(eye - surface.position);\n    let depth = select(through, surface.position.y - behind.position.y, top);\n    let thickness = select(64.0, max(depth, 0.0), behind.hit);\n#ifndef SPARKLES\n    // The texel as above, for the foam alone.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var foam = 0.0;\n    if (top && behind.hit) {\n        foam = shoreFoam(centre, behind.position, behindNormal,\n            layers.waves.x, texel);\n    }\n#else\n    let thickness = ASSUMED_DEPTH;\n    let foam = 0.0;\n#endif\n    let toEye = normalize(eye - centre);\n    let rippled = rippleNormal(normal, layers);\n#ifdef SPARKLES\n    var glint = vec2f(0.0);\n    if (top) {\n        glint = texelGlint(rippled, normal, toEye, texel);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        glint);\n#else\n    var sheen = 0.0;\n    if (top) {\n        sheen = sheenTowards(normal, toEye);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        sheen);\n#endif\n}\n\n// The mirrored sky, glints, crest glow and foam over water's lit colour.\nfn waterShade(colour: vec3f, light: BloxdLightIn, sunlit: f32) -> vec3f {\n    let top = light.normal.y >= 0.5;\n    let toEye = water.toEye;\n    let mirrored = reflect(-toEye, water.rippled);\n    let sunDirection = bloxdSunDirection();\n    // Sky, glints, glow and foam here go by the sun, not daylight().\n    let day = dayBySun(sunDirection);\n    let skyLight = light.skyLight;\n    let sky = skyColour(mirrored, sunDirection, day)\n        * mix(0.2, 1.0, skyLight);\n    let share = clamp(fresnel(water.rippled, toEye) * REFLECTIVITY, 0.0,\n        1.0);\n    var shaded = mix(colour, sky, share);\n\n    // The glint and, with SPARKLES, glitter close by. They come from the sun,\n    // or the moon opposite it, whichever the view mirrors towards. The sun's\n    // glint stops changing colour above GLINT_SUN_HEIGHT.\n    let reaching = skyLight * sunlit;\n    let moonward = dot(mirrored, sunDirection) < 0.0;\n    let strength = select(day, MOON_GLINT * (1.0 - day), moonward);\n    if (hasSun(sunDirection) && strength > 0.0 && reaching > 0.0) {\n#ifdef SPARKLES\n        var near = 0.0;\n        if (top) {\n            let far = length(bloxdEyePosition() - water.centre);\n            near = 1.0 - smoothstep(24.0, 70.0, far);\n        }\n        let time = bloxdSeconds() % 3600.0;\n        let world = water.centre + vec3f(bloxdRenderOffset());\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight, world.xz, time, near);\n#else\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight);\n#endif\n        let sunTint = sunColour(min(sunDirection.y, GLINT_SUN_HEIGHT));\n        let byDay = sunTint * (glint * day * reaching);\n        let byNight = MOON_GLINT_COLOUR\n            * (glint * MOON_GLINT * (1.0 - day) * reaching);\n        shaded = shaded + select(byDay, byNight, moonward);\n    }\n    if (!top) {\n        return shaded;\n    }\n\n    // The sheen and, with SPARKLES, texel glints, tinted by the moon at night.\n    let open = smoothstep(0.45, 0.98, skyLight) * sunlit;\n    let moonlit = GLINT_TINT * MOON_GLINT_COLOUR;\n    let tint = select(GLINT_TINT, moonlit, sunDirection.y < 0.0);\n#ifdef SPARKLES\n    let glints = water.glint.x * TEXEL_GLINT + water.glint.y * SHEEN;\n    shaded = shaded + tint * glints * open;\n#else\n    shaded = shaded + tint * (water.sheen * SHEEN) * open;\n#endif\n\n    // Sunlight shining through the tops of the waves.\n    let swell = water.layers.waves.x;\n    let crest = smoothstep(0.15, 0.95, swell);\n    shaded = shaded + vec3f(0.04, 0.30, 0.32)\n        * (crest * CREST_GLOW_STRENGTH * 0.35 * day * skyLight);\n\n    // Whitecaps on tall crests, gathered where ripples are roughest, and\n    // bright splashes.\n    let chop = water.layers.chop.x;\n    let rough = water.layers.rough;\n    let gusts = 0.55 + 0.55 * rough;\n    let caps = smoothstep(0.72, 0.96,\n        swell * 0.62 + chop * 0.48 + rough * 0.22);\n    let splash = smoothstep(0.88, 0.99, swell * 0.5 + chop * 0.7) * gusts;\n    let foam = vec3f(0.60, 0.95, 1.0) * mix(0.40, 1.05, day);\n    shaded = mix(shaded, foam, caps * WHITECAP_STRENGTH * skyLight);\n    shaded = shaded + foam * (splash * 0.45 * WHITECAP_STRENGTH * skyLight);\n\n    // Drift foam: pale blotches from the drift layer, with the chop's grain.\n    let gathered = water.layers.drift.x * 0.5 + chop * 0.35 + abs(swell) * 0.4;\n    let drift = smoothstep(0.55, 0.9, gathered) * WIND_STRENGTH;\n    let pale = vec3f(0.62, 0.80, 1.0) * mix(0.5, 1.05, day);\n    return mix(shaded, pale, drift * DRIFT_FOAM_STRENGTH * skyLight * 0.7);\n}\n",
-        "waves.wgsl": "// Water's moving surface, based on Natural Pack's water (CubeShaders by\n// NotCubeYT). There are swells streaming with a fixed wind, a slow drift\n// layer, chop and glitter (SPARKLES).\n\n// One travelling sine wave: height, and slope along world x and z.\nfn wave(world: vec2f, time: f32, heading: vec2f, frequency: f32, speed: f32,\n    height: f32) -> vec3f {\n    let phase = dot(world, heading) * frequency + time * speed;\n    return vec3f(sin(phase) * height,\n        heading * (cos(phase) * height * frequency));\n}\n\n// Four swells around the wind's heading, streaming with it, and two fine\n// ripples, warped and bent by `bend` so no crest runs straight for long.\nfn waveSum(world: vec2f, time: f32, bend: vec2f, wind: vec2f) -> vec3f {\n    let t = time * WAVE_SPEED;\n    let swirl = bloxdValueNoise2dSlope(world * 0.28\n        + vec2f(t * 0.035, t * 0.03)).yz;\n    let warp = vec2f(-swirl.y, swirl.x) * 0.84;\n    let bent = vec2f(-bend.y, bend.x) * 2.5;\n    let warped = world + warp * 1.1 + bent + wind * (t * 0.035);\n    let flowing = warped + wind * (FLOW_SPEED * time);\n    var w = wave(flowing, t, wind, 1.4, 1.35, 0.38)\n        + wave(flowing, t, normalize(wind + vec2f(0.32, -0.38)), 2.2, 1.7, 0.26)\n        + wave(flowing, t, normalize(wind + vec2f(-0.5, 0.22)), 3.5, 2.2, 0.16)\n        + wave(flowing, t, vec2f(-wind.y, wind.x), 0.85, 0.75, 0.10);\n    w = w + wave(warped, t, vec2f(0.1, 0.99), 17.5, 6.0, 0.02)\n        + wave(warped, t, vec2f(-0.34, 0.94), 24.0, 7.5, 0.012);\n    return w;\n}\n\n// Each vec3f as (value or height, slope along x, slope along z).\nstruct WaterLayers {\n    waves: vec3f,\n    rough: f32,   // big slow patches where ripples and whitecaps gather\n    drift: vec3f, // gathers drift foam, slower than the swells, another way\n    chop: vec3f,  // carried with the swells: foam's grain, fine ripples\n}\n\n// The layers at a world x and z, `time` seconds into the hour.\nfn waterLayers(world: vec2f, time: f32) -> WaterLayers {\n    let wind = vec2f(cos(radians(WIND_ANGLE)), sin(radians(WIND_ANGLE)));\n    let rough = bloxdValueNoise2dSlope(world * 0.07\n        + vec2f(time * 0.03, -time * 0.02));\n    let drift = bloxdValueNoise2dSlope(world * 0.55\n        + vec2f(time * 0.15, -time * 0.11));\n    let carried = world + wind * (FLOW_SPEED * CHOP_FLOW * time);\n    let chop = bloxdValueNoise2dSlope(carried * 2.4\n        + vec2f(time * 0.7, time * 0.45));\n    return WaterLayers(waveSum(world, time, rough.yz, wind), rough.x,\n        vec3f(drift.x, drift.yz * 0.55), vec3f(chop.x, chop.yz * 2.4));\n}\n\n// The surface's normal, tilted by the layers on top faces, rougher in the\n// rough patches.\nfn rippleNormal(normal: vec3f, layers: WaterLayers) -> vec3f {\n    if (normal.y < 0.5) {\n        return normal;\n    }\n    let gusts = 0.65 + 0.7 * layers.rough;\n    let tilt = (layers.waves.yz * WAVE_TILT + layers.chop.yz * CHOP_TILT)\n        * gusts + layers.drift.yz * DRIFT_TILT;\n    return normalize(vec3f(tilt.x, 1.0, tilt.y));\n}\n\n#ifdef SPARKLES\n// Glitter: two drifting noise layers whose rare highest peaks light up,\n// twinkling in place.\nfn sparkle(world: vec2f, time: f32) -> f32 {\n    let x = world.x;\n    let z = world.y;\n    let turned = vec2f(x * 0.8 - z * 0.6, x * 0.6 + z * 0.8);\n    let a = bloxdValueNoise2d(turned * 3.75\n        + vec2f(time * 1.6, -time * 1.0)).x;\n    let b = bloxdValueNoise2d(world * 6.875\n        + vec2f(-time * 1.2, time * 1.8) + 31.0).x;\n    return smoothstep(0.70, 0.88, a * 0.55 + b * 0.45);\n}\n#endif\n"
+    var ei = Ui(80),
+      Ri = Ui(1320),
+      Wi = Ui.n(Ri);
+    const mi = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
+      li = 3e3;
+
+    function Gi(ii) {
+      return ii.down && ii.inPlay && !ii.bound
+    }
+
+    function Ii(ii, ui) {
+      let Ui = 0,
+        ei = ii.length;
+      for (; Ui < ei;) {
+        const Ri = Ui + ei >> 1;
+        ii[Ri].atMs <= ui ? Ui = Ri + 1 : ei = Ri
       }
+      return Ui - 1
+    }
+
+    function vi(ii) {
+      let {
+        code: ui,
+        unbound: Ui
+      } = ii;
+      return `${ui}:${Ui}`
+    }
+
+    function Si(ii, ui) {
+      return ui[1] - ii[1] || (ii[0] < ui[0] ? -1 : 1)
+    }
+    const Pi = {
+      Mouse1: "Left click",
+      Mouse2: "Middle click",
+      Mouse3: "Right click",
+      Mouse4: "Back button",
+      Mouse5: "Forward button",
+      Space: "Space",
+      Escape: "Esc",
+      ShiftLeft: "Shift",
+      ShiftRight: "Right Shift",
+      ControlLeft: "Ctrl",
+      ControlRight: "Right Ctrl",
+      AltLeft: "Alt",
+      AltRight: "Right Alt",
+      MetaLeft: "Meta",
+      MetaRight: "Right Meta",
+      ArrowUp: "\u2191",
+      ArrowDown: "\u2193",
+      ArrowLeft: "\u2190",
+      ArrowRight: "\u2192",
+      Minus: "-",
+      Equal: "=",
+      BracketLeft: "[",
+      BracketRight: "]",
+      Backslash: "\\",
+      IntlBackslash: "\\",
+      Semicolon: ";",
+      Quote: "'",
+      Backquote: "`",
+      Comma: ",",
+      Period: ".",
+      Slash: "/",
+      Unidentified: "Another key"
+    };
+
+    function Di(ii) {
+      var ui;
+      const Ui = Pi[ii];
+      if (void 0 !== Ui) return Ui;
+      const ei = null !== (ui = /^(?:Key|Digit)(.)$/.exec(ii)) && void 0 !== ui ? ui : /^Numpad(.+)$/.exec(ii);
+      return null !== ei ? ii.startsWith("Numpad") ? `Num ${ei[1]}` : ei[1] : ii
+    }
+    const Zi = 250,
+      Xi = 60;
+    var Qi = Ui(1366);
+    const zi = 6;
+
+    function Yi(ii) {
+      const ui = Math.max(0, Math.floor(ii / 1e3)),
+        Ui = Math.floor(ui / 3600),
+        ei = Math.floor(ui % 3600 / 60),
+        Ri = String(ui % 60).padStart(2, "0");
+      return Ui > 0 ? `${Ui}:${String(ei).padStart(2,"0")}:${Ri}` : `${ei}:${Ri}`
+    }
+
+    function di(ii, ui) {
+      return getComputedStyle(ii).getPropertyValue(ui).trim()
+    }
+
+    function si(ii, ui) {
+      switch (ii.kind) {
+        case "note":
+          return ii.label;
+        case "hidden":
+          return ui.tabHidden;
+        default:
+          return ui[ii.kind]
+      }
+    }
+
+    function Oi(ii) {
+      let {
+        draw: ui,
+        className: Ui
+      } = ii;
+      const Ri = (0, ei.useRef)(null);
+      return (0, ei.useEffect)((() => {
+        const ii = Ri.current,
+          Ui = ii.getContext("2d");
+        if (null === ui || null === Ui) return;
+        const {
+          clientWidth: ei,
+          clientHeight: Wi
+        } = ii, mi = window.devicePixelRatio;
+        ii.width = Math.round(ei * mi), ii.height = Math.round(Wi * mi), Ui.setTransform(mi, 0, 0, mi, 0, 0), ui(Ui, ei, Wi, ii)
+      }), [ui]), (0, Qi.jsx)("canvas", {
+        ref: Ri,
+        className: Ui
+      })
+    }
+
+    function ti(ii) {
+      let {
+        controller: ui,
+        frames: Ui,
+        input: Ri,
+        markers: Wi,
+        inactiveRanges: mi,
+        videoGaps: Ii,
+        labels: vi
+      } = ii;
+      const {
+        timeline: Pi
+      } = ui, ti = (0, ei.useRef)(null), [Ti, qi] = (0, ei.useState)(0), [gi, ri] = (0, ei.useState)(null), ki = (0, ei.useRef)(null), ji = Math.max(1, Pi.durationMs);
+      ! function(ii, ui, Ui) {
+        (0, ei.useEffect)((() => {
+          let ei = 0,
+            Ri = NaN;
+          const Wi = () => {
+            var mi;
+            ei = requestAnimationFrame(Wi);
+            const li = (null !== (mi = ui.current) && void 0 !== mi ? mi : ii.getPositionMs()) / Math.max(1, ii.timeline.durationMs) * 100;
+            li !== Ri && (Ri = li, Ui.current.style.setProperty("--brv-position", `${li}%`))
+          };
+          return Wi(), () => {
+            cancelAnimationFrame(ei)
+          }
+        }), [ii])
+      }(ui, ki, ti), (0, ei.useEffect)((() => {
+        const ii = ti.current,
+          ui = new ResizeObserver((() => {
+            qi(ii.clientWidth)
+          }));
+        return ui.observe(ii), () => {
+          ui.disconnect()
+        }
+      }), []);
+      const ni = (0, ei.useMemo)((() => 0 === Ti ? null : function(ii, ui, Ui) {
+          const ei = Math.max(1, Math.min(Ui, Math.floor(ui.durationMs / Zi))),
+            Ri = ui.durationMs / ei,
+            Wi = new Array(ei).fill(0);
+          for (const mi of ii) ui.contains(mi.atMs) && Wi[Math.min(ei - 1, Math.floor(ui.toPosition(mi.atMs) / Ri))]++;
+          return {
+            bucketMs: Ri,
+            fps: Wi.map((ii => 0 === ii ? null : 1e3 * ii / Ri))
+          }
+        }(Ui, Pi, Math.round(Ti))), [Ui, Pi, Ti]),
+        Vi = ui.lowFps,
+        Hi = (0, ei.useMemo)((() => null === ni ? null : (ii, ui, Ui, ei) => {
+          ! function(ii, ui, Ui, ei, Ri, Wi) {
+            ii.clearRect(0, 0, Ui, ei);
+            const mi = Ui / ui.fps.length;
+            ui.fps.forEach(((ui, Ui) => {
+              if (null === ui) return;
+              const li = Math.max(1, Math.min(ui, Xi) / Xi * ei);
+              ii.fillStyle = ui < Ri ? Wi.lowFps : Wi.fps, ii.fillRect(Ui * mi, ei - li, Math.max(1, mi), li)
+            }))
+          }(ii, ni, ui, Ui, Vi, {
+            fps: di(ei, "--brv-fps"),
+            lowFps: di(ei, "--brv-low-fps")
+          })
+        }), [ni, Vi]),
+        Ei = (0, ei.useMemo)((() => {
+          if (0 === Ti || !Ri.inputRecorded) return null;
+          const ii = function(ii, ui, Ui) {
+            const ei = Math.max(1, ui.durationMs) / Ui,
+              Ri = new Array(Ui).fill(0),
+              Wi = new Array(Ui).fill(0);
+            for (const mi of ii) {
+              if (!mi.down || !ui.contains(mi.atMs)) continue;
+              const ii = Math.min(Ui - 1, Math.floor(ui.toPosition(mi.atMs) / ei));
+              Ri[ii]++, Gi(mi) && Wi[ii]++
+            }
+            return {
+              presses: Ri,
+              unbound: Wi
+            }
+          }(Ri.keys, Pi, Math.max(1, Math.round(Ti)));
+          return (ui, Ui, ei, Ri) => {
+            ! function(ii, ui, Ui, ei, Ri) {
+              ii.clearRect(0, 0, Ui, ei);
+              const Wi = Ui / ui.presses.length;
+              ui.presses.forEach(((Ui, mi) => {
+                if (0 === Ui) return;
+                const li = ui.unbound[mi] > 0;
+                ii.globalAlpha = li ? 1 : Math.min(1, .35 + .15 * Ui), ii.fillStyle = li ? Ri.unbound : Ri.presses, ii.fillRect(mi * Wi, 0, Math.max(li ? 2 : 1, Wi), ei)
+              })), ii.globalAlpha = 1
+            }(ui, ii, Ui, ei, {
+              presses: di(Ri, "--brv-key-press"),
+              unbound: di(Ri, "--brv-key-unbound")
+            })
+          }
+        }), [Ri, Pi, Ti]),
+        fi = (0, ei.useMemo)((() => function(ii) {
+          const ui = [];
+          for (const ei of ii) {
+            var Ui;
+            if (!Gi(ei)) continue;
+            let ii = ui.at(-1);
+            (void 0 === ii || ei.atMs - ii.endMs > li) && (ii = {
+              startMs: ei.atMs,
+              endMs: ei.atMs,
+              counts: new Map
+            }, ui.push(ii)), ii.endMs = ei.atMs, ii.counts.set(ei.code, (null !== (Ui = ii.counts.get(ei.code)) && void 0 !== Ui ? Ui : 0) + 1)
+          }
+          return ui.map((ii => {
+            let {
+              startMs: ui,
+              endMs: Ui,
+              counts: ei
+            } = ii;
+            return {
+              startMs: ui,
+              endMs: Ui,
+              keys: [...ei].sort(Si)
+            }
+          }))
+        }(Ri.keys.filter((ii => Pi.contains(ii.atMs))))), [Ri.keys, Pi]),
+        Ni = ii => Pi.toPosition(ii) / ji * 100,
+        yi = ii => Ni(ii) / 100 * Ti,
+        Ki = ii => {
+          const ui = ti.current.getBoundingClientRect();
+          return {
+            px: ii - ui.left,
+            positionMs: Math.max(0, Math.min(ui.width, ii - ui.left)) / ui.width * ji
+          }
+        },
+        ci = null === gi || 0 === Ti ? null : {
+          px: gi,
+          positionMs: Math.max(0, Math.min(Ti, gi)) / Ti * ji
+        },
+        oi = null === ci || null === ni ? null : function(ii, ui) {
+          const Ui = Math.max(0, Math.min(ii.fps.length - 1, Math.floor(ui / ii.bucketMs))),
+            ei = ii.fps[Ui];
+          return null === ei ? null : Math.round(ei)
+        }(ni, ci.positionMs),
+        Fi = null !== ci && Ii.some((ii => ci.px >= yi(ii.startMs) && ci.px < yi(ii.endMs))),
+        xi = null === ci ? void 0 : Wi.find((ii => {
+          var ui;
+          return ci.px >= yi(ii.atMs) - zi && ci.px <= yi(null !== (ui = ii.endMs) && void 0 !== ui ? ui : ii.atMs) + zi
+        })),
+        ai = null === ci ? void 0 : fi.find((ii => ci.px >= yi(ii.startMs) - zi && ci.px <= yi(ii.endMs) + zi));
+      return (0, Qi.jsxs)("div", {
+        ref: ti,
+        className: Ri.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
+        onPointerDown: ii => {
+          ii.currentTarget.setPointerCapture(ii.pointerId);
+          const ui = Ki(ii.clientX);
+          ri(ui.px), ki.current = ui.positionMs
+        },
+        onPointerMove: ii => {
+          const ui = Ki(ii.clientX);
+          ri(ui.px), null !== ki.current && (ki.current = ui.positionMs)
+        },
+        onPointerUp: ii => {
+          null !== ki.current && (ui.seekToPosition(Ki(ii.clientX).positionMs), ki.current = null)
+        },
+        onPointerCancel: () => {
+          ki.current = null, ri(null)
+        },
+        onPointerLeave: () => {
+          ri(null)
+        },
+        children: [(0, Qi.jsxs)("div", {
+          className: "brv-seekbar-track",
+          children: [(0, Qi.jsx)(Oi, {
+            draw: Hi,
+            className: "brv-seekbar-canvas"
+          }), mi.map((ii => {
+            const ui = Ni(ii.startMs);
+            return (0, Qi.jsx)("div", {
+              className: "brv-seekbar-inactive",
+              style: {
+                left: `${ui}%`,
+                width: Ni(ii.endMs) - ui + "%"
+              }
+            }, ii.startMs)
+          })), Ii.map((ii => {
+            const ui = Ni(ii.startMs);
+            return (0, Qi.jsx)("div", {
+              className: "brv-seekbar-video-gap",
+              style: {
+                left: `${ui}%`,
+                width: Ni(ii.endMs) - ui + "%"
+              }
+            }, ii.startMs)
+          })), (0, Qi.jsx)("div", {
+            className: "brv-seekbar-progress"
+          }), null !== ci && (0, Qi.jsx)("div", {
+            className: "brv-seekbar-hover",
+            style: {
+              left: ci.px
+            }
+          })]
+        }), Ri.inputRecorded && (0, Qi.jsx)(Oi, {
+          draw: Ei,
+          className: "brv-seekbar-input"
+        }), (0, Qi.jsx)("div", {
+          className: "brv-seekbar-markers",
+          children: Wi.map(((ii, ui) => {
+            var Ui;
+            const ei = Ni(ii.atMs),
+              Ri = void 0 !== ii.endMs;
+            return (0, Qi.jsx)("div", {
+              className: `brv-marker brv-marker-${ii.kind}${Ri?" brv-marker-range":""}`,
+              style: {
+                left: `${ei}%`,
+                width: Ri ? Ni(null !== (Ui = ii.endMs) && void 0 !== Ui ? Ui : ii.atMs) - ei + "%" : void 0
+              }
+            }, ui)
+          }))
+        }), (0, Qi.jsx)("div", {
+          className: "brv-seekbar-playhead"
+        }), null !== ci && (0, Qi.jsxs)("div", {
+          className: "brv-tooltip",
+          style: {
+            left: ci.px
+          },
+          children: [Yi(ci.positionMs), null !== oi && ` \xb7 ${vi.fps(oi)}`, void 0 !== xi && ` \xb7 ${si(xi,vi)}`, Fi && ` \xb7 ${vi.videoGap}`, void 0 !== ai && ` \xb7 ${vi.unboundKeys((Ai=ai.keys,Ai.map((ii=>{let[ui,Ui]=ii;return Ui>1?`${Di(ui)} \xd7${Ui}`:Di(ui)})).join(", ")))}`]
+        })]
+      });
+      var Ai
+    }
+    var Ti = Ui(7532),
+      qi = Ui(1470),
+      gi = Ui(7320),
+      ri = Ui(1956),
+      ki = Ui(1939),
+      ji = Ui(1845),
+      ni = Ui(9884),
+      Vi = Ui(8411),
+      Hi = Ui(8407);
+    const Ei = [.5, 1, 2, 4, 8, 16];
+    var fi = Ui(43825);
+
+    function Ni(ii) {
+      const ui = ii.filter((ii => ii.endMs > ii.startMs)).sort(((ii, ui) => ii.startMs - ui.startMs)),
+        Ui = [];
+      for (const ei of ui) {
+        const ii = Ui.at(-1);
+        void 0 !== ii && ei.startMs <= ii.endMs ? ii.endMs = Math.max(ii.endMs, ei.endMs) : Ui.push({
+          ...ei
+        })
+      }
+      return Ui
+    }
+    class yi {
+      constructor(ii) {
+        this.IP = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.IP = Ni(ii), this.positionStarts = [];
+        let ui = 0;
+        for (const Ui of this.IP) this.positionStarts.push(ui), ui += Ui.endMs - Ui.startMs;
+        this.durationMs = ui
+      }
+      get startMs() {
+        var ii, ui;
+        return null !== (ii = null === (ui = this.IP[0]) || void 0 === ui ? void 0 : ui.startMs) && void 0 !== ii ? ii : 0
+      }
+      get endMs() {
+        var ii, ui;
+        return null !== (ii = null === (ui = this.IP.at(-1)) || void 0 === ui ? void 0 : ui.endMs) && void 0 !== ii ? ii : 0
+      }
+      toPosition(ii) {
+        for (let ui = 0; ui < this.IP.length; ui++) {
+          const Ui = this.IP[ui];
+          if (ii < Ui.endMs) return this.positionStarts[ui] + Math.max(0, ii - Ui.startMs)
+        }
+        return this.durationMs
+      }
+      toTime(ii) {
+        const ui = Math.max(0, Math.min(this.durationMs, ii));
+        for (let Ui = this.IP.length - 1; Ui >= 0; Ui--)
+          if (ui >= this.positionStarts[Ui]) return this.IP[Ui].startMs + (ui - this.positionStarts[Ui]);
+        return this.startMs
+      }
+      contains(ii) {
+        return this.IP.some((ui => ii >= ui.startMs && ii < ui.endMs))
+      }
+      nextPlayableTime(ii) {
+        for (const ui of this.IP) {
+          if (ii < ui.startMs) return ui.startMs;
+          if (ii < ui.endMs) return ii
+        }
+        return null
+      }
+    }
+
+    function Ki(ii) {
+      return [...ii].sort(((ii, ui) => ii.startMs - ui.startMs))
+    }
+
+    function ci(ii, ui) {
+      let Ui = 1 / 0,
+        ei = -1 / 0;
+      const Ri = ii => {
+        Ui = Math.min(Ui, ii), ei = Math.max(ei, ii)
+      };
+      for (const Wi of [...ii.videoSegments, ...ii.telemetryChunks]) Ri(Wi.startMs), Ri(Wi.endMs);
+      for (const Wi of ii.domEvents) Ri(ui.toEpoch(Wi.timestamp));
+      return Ui < ei ? {
+        startMs: Ui,
+        endMs: ei
+      } : {
+        startMs: 0,
+        endMs: 0
+      }
+    }
+    class oi {
+      constructor(ii, ui) {
+        this.wallNowMs = ui, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = ii, this.anchorWallMs = ui()
+      }
+      get playing() {
+        return this.playingState
+      }
+      get speed() {
+        return this.speedState
+      }
+      timeMs() {
+        return this.timeAtWall(this.wallNowMs())
+      }
+      timeAtWall(ii) {
+        return this.playingState ? this.anchorTimeMs + (ii - this.anchorWallMs) * this.speedState : this.anchorTimeMs
+      }
+      play() {
+        this.reanchor(), this.playingState = !0
+      }
+      pause() {
+        this.reanchor(), this.playingState = !1
+      }
+      seek(ii) {
+        this.anchorTimeMs = ii, this.anchorWallMs = this.wallNowMs()
+      }
+      setSpeed(ii) {
+        this.reanchor(), this.speedState = ii
+      }
+      reanchor() {
+        const ii = this.wallNowMs();
+        this.anchorTimeMs = this.timeAtWall(ii), this.anchorWallMs = ii
+      }
+    }
+    const Fi = "bloxd-clock";
+    class xi {
+      constructor(ii) {
+        this.samples = void 0, this.samples = [];
+        for (const Ui of ii) {
+          var ui;
+          const ii = Ui.data;
+          Ui.type === fi.d.Custom && (null === ii || void 0 === ii ? void 0 : ii.tag) === Fi && "number" === typeof(null === (ui = ii.payload) || void 0 === ui ? void 0 : ui.epochMs) && this.samples.push({
+            domMs: Ui.timestamp,
+            offsetMs: ii.payload.epochMs - Ui.timestamp
+          })
+        }
+        this.samples.sort(((ii, ui) => ii.domMs - ui.domMs))
+      }
+      toEpoch(ii) {
+        return ii + this.offsetAtDom(ii)
+      }
+      toDom(ii) {
+        return ii - this.offsetAtDom(ii)
+      }
+      offsetAtDom(ii) {
+        var ui, Ui;
+        let ei = 0,
+          Ri = this.samples.length - 1;
+        for (; ei < Ri;) {
+          const ui = Math.ceil((ei + Ri) / 2);
+          this.samples[ui].domMs <= ii ? ei = ui : Ri = ui - 1
+        }
+        return null !== (ui = null === (Ui = this.samples[ei]) || void 0 === Ui ? void 0 : Ui.offsetMs) && void 0 !== ui ? ui : 0
+      }
+    }
+    const ai = new Set([fi.h.MouseMove, fi.h.MouseInteraction, fi.h.Scroll, fi.h.Input, fi.h.TouchMove, fi.h.Drag]),
+      Ai = "bloxd-active",
+      Mi = "player_death",
+      bi = "error",
+      Ji = {
+        $exception: "error",
+        [bi]: "error",
+        death: "death",
+        [Mi]: "death"
+      };
+
+    function wi(ii, ui, Ui) {
+      return function(ii, ui) {
+        const Ui = [];
+        for (const ei of ii) {
+          let ii = ei.startMs;
+          for (const Ri of ui) Ri.endMs <= ii || Ri.startMs >= ei.endMs || (Ri.startMs > ii && Ui.push({
+            startMs: ii,
+            endMs: Ri.startMs
+          }), ii = Math.max(ii, Ri.endMs));
+          ii < ei.endMs && Ui.push({
+            startMs: ii,
+            endMs: ei.endMs
+          })
+        }
+        return Ui
+      }(function(ii) {
+        const ui = [];
+        for (const Ui of ii) {
+          const ii = ui.at(-1);
+          void 0 !== ii && Ui.atMs - ii.endMs <= 5e3 ? ii.endMs = Ui.atMs : ui.push({
+            startMs: Ui.atMs,
+            endMs: Ui.atMs
+          })
+        }
+        return ui
+      }(ii), Ni([...ui, ...Ui])).filter((ii => ii.endMs - ii.startMs >= 1e3))
+    }
+
+    function Bi(ii) {
+      var ui, Ui, ei;
+      return ii.type === fi.d.IncrementalSnapshot ? ai.has(null !== (Ui = null === (ei = ii.data) || void 0 === ei ? void 0 : ei.source) && void 0 !== Ui ? Ui : -1) : ii.type === fi.d.Custom && (null === (ui = ii.data) || void 0 === ui ? void 0 : ui.tag) === Ai
+    }
+    const Li = {
+        [fi.l.MouseDown]: "mouse",
+        [fi.l.TouchStart]: "touch"
+      },
+      Ci = {
+        [fi.l.MouseUp]: "mouse",
+        [fi.l.TouchEnd]: "touch",
+        [fi.l.TouchCancel]: "touch"
+      };
+
+    function iu(ii) {
+      var ui, Ui;
+      const ei = ii.data;
+      if (ii.type !== fi.d.IncrementalSnapshot || (null === ei || void 0 === ei ? void 0 : ei.source) !== fi.h.MouseInteraction) return null;
+      const Ri = Li[null !== (ui = ei.type) && void 0 !== ui ? ui : -1],
+        Wi = null !== Ri && void 0 !== Ri ? Ri : Ci[null !== (Ui = ei.type) && void 0 !== Ui ? Ui : -1];
+      return void 0 === Wi ? null : {
+        kind: 1 === ei.pointerType ? "touch" : Wi,
+        change: void 0 === Ri ? -1 : 1
+      }
+    }
+
+    function uu(ii) {
+      var ui;
+      return ii.type === fi.d.IncrementalSnapshot && (null === (ui = ii.data) || void 0 === ui ? void 0 : ui.source) === fi.h.Scroll
+    }
+
+    function Uu(ii, ui, Ui) {
+      const ei = [],
+        Ri = {},
+        Wi = (ii, ui) => {
+          const Ui = Ri[ii];
+          void 0 !== Ui && (ei.push({
+            startMs: Ui.sinceMs,
+            endMs: Math.min(ui, Ui.sinceMs + 6e4)
+          }), delete Ri[ii])
+        };
+      let mi = 0;
+      const li = ii => {
+        for (; mi < Ui.length && Ui[mi].startMs <= ii; mi++) Wi("mouse", Ui[mi].startMs), Wi("touch", Ui[mi].startMs)
+      };
+      for (const Gi of ii) {
+        const ii = ui.toEpoch(Gi.timestamp);
+        li(ii);
+        for (const ui of ["mouse", "touch"]) void 0 !== Ri[ui] && ii - Ri[ui].sinceMs > 6e4 && Wi(ui, ii);
+        if (uu(Gi)) Wi("touch", ii);
+        else {
+          const ui = iu(Gi),
+            Ui = null === ui ? void 0 : Ri[ui.kind];
+          1 === (null === ui || void 0 === ui ? void 0 : ui.change) && void 0 === Ui ? Ri[ui.kind] = {
+            count: 1,
+            sinceMs: ii
+          } : null !== ui && void 0 !== Ui && (Ui.count += ui.change, 0 === Ui.count && Wi(ui.kind, ii))
+        }
+        Bi(Gi) && ei.push({
+          startMs: ii,
+          endMs: ii
+        })
+      }
+      return li(1 / 0), Wi("mouse", 1 / 0), Wi("touch", 1 / 0), ei.sort(((ii, ui) => ii.startMs - ui.startMs))
+    }
+
+    function eu(ii, ui) {
+      const Ui = [];
+      for (const mi of ii)
+        if (mi.type === fi.d.Custom) {
+          var ei;
+          const ii = null === (ei = mi.data) || void 0 === ei ? void 0 : ei.tag,
+            Ri = void 0 === ii ? void 0 : Ji[ii];
+          void 0 !== Ri && Ui.push({
+            kind: Ri,
+            atMs: ui.toEpoch(mi.timestamp)
+          })
+        } else if (mi.type === fi.d.Plugin) {
+        var Ri, Wi;
+        const ii = mi.data;
+        "rrweb/console@1" !== (null === ii || void 0 === ii ? void 0 : ii.plugin) || "error" !== (null === (Ri = ii.payload) || void 0 === Ri ? void 0 : Ri.level) && "assert" !== (null === (Wi = ii.payload) || void 0 === Wi ? void 0 : Wi.level) || Ui.push({
+          kind: "error",
+          atMs: ui.toEpoch(mi.timestamp)
+        })
+      }
+      return Ui
+    }
+    const Ru = 3e6;
+    class Wu {
+      constructor(ii, ui) {
+        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ru;
+        this.fetchUrls = ii, this.onUrls = ui, this.wallNowMs = Ui, this.refreshableAfterMs = ei, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = Ui()
+      }
+      get refreshing() {
+        return this.inFlight
+      }
+      request() {
+        if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
+        if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
+        const ii = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
+        ii > 0 ? this.timer = setTimeout((() => {
+          this.timer = null, this.request()
+        }), ii) : this.start(this.fetchUrls)
+      }
+      destroy() {
+        this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
+      }
+      start(ii) {
+        this.inFlight = !0;
+        const ui = this.wallNowMs();
+        this.lastRefreshWallMs = ui;
+        let Ui = !1;
+        ii().then((ii => {
+          this.destroyed || (this.urlsFetchedAtWallMs = ui, this.onUrls(ii))
+        })).catch((ii => {
+          console.error("Failed to refresh the replay's URLs.", ii), Ui = !0
+        })).finally((() => {
+          this.inFlight = !1, Ui && this.request()
+        }))
+      }
+    }
+    class mu {
+      constructor(ii, ui) {
+        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ru;
+        this.source = ii, this.description = ui, this.wallNowMs = Ui, this.refreshableAfterMs = ei, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
+      }
+      reset(ii) {
+        this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
+        const ui = this.wallNowMs();
+        for (const Ui of ii) this.entries.set(Ui.sequence, {
+          urls: Ui,
+          fetchedAtWallMs: ui
+        })
+      }
+      get(ii) {
+        const ui = this.getFresh(ii);
+        return null !== ui ? ui : null === this.source || this.unavailable.has(ii) || this.failedFetches > 0 ? "failed" : "pending"
+      }
+      needs(ii) {
+        return null === this.getFresh(ii) && !this.unavailable.has(ii)
+      }
+      request(ii) {
+        if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
+        const ui = ii.filter((ii => this.needs(ii)));
+        ui.length > 0 && this.fetch(this.source, ui.slice(0, this.source.maxSequences))
+      }
+      destroy() {
+        this.destroyed = !0
+      }
+      getFresh(ii) {
+        const ui = this.entries.get(ii);
+        return void 0 === ui ? null : null === this.source || this.wallNowMs() - ui.fetchedAtWallMs < this.refreshableAfterMs ? ui.urls : null
+      }
+      fetch(ii, ui) {
+        this.inFlight = !0;
+        const Ui = this.wallNowMs();
+        ii.load(ui).then((ii => {
+          if (this.destroyed) return;
+          this.failedFetches = 0;
+          const ei = new Set;
+          for (const ui of ii) this.entries.set(ui.sequence, {
+            urls: ui,
+            fetchedAtWallMs: Ui
+          }), ei.add(ui.sequence);
+          for (const Ui of ui) ei.has(Ui) || (console.warn(`Replay sequence ${Ui} has no ${this.description}.`), this.unavailable.add(Ui))
+        })).catch((ii => {
+          console.error(`Failed to fetch the replay's ${this.description}.`, ii), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
+        })).finally((() => {
+          this.inFlight = !1
+        }))
+      }
+    }
+    class lu {
+      constructor(ii, ui, Ui, ei) {
+        let Ri = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          Wi = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
+          mi = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Ru;
+        this.load = ui, this.onLoaded = Ui, this.onFailed = ei, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = Gu([]), this.hidden = [], this.destroyed = !1, this.chunks = [...ii].sort(((ii, ui) => ii.startMs - ui.startMs)).map((ii => ({
+          chunk: ii,
+          status: "idle",
+          attempts: 0,
+          telemetry: null
+        }))), this.urls = new mu(Ri, "telemetry URLs", Wi, mi), this.urls.reset(Su(ii))
+      }
+      get telemetry() {
+        return this.merged
+      }
+      get hiddenRanges() {
+        return this.hidden
+      }
+      get loadedCount() {
+        return this.chunks.filter((ii => "loaded" === ii.status)).length
+      }
+      update(ii, ui, Ui) {
+        if (null === this.load || this.destroyed) return;
+        const ei = ui.toPosition(ii),
+          Ri = ui.toTime(ei - 1e4),
+          Wi = ui.toTime(ei + 6e4 * Math.max(1, Ui)),
+          mi = ui.toTime(ei + 12e4 * Math.max(1, Ui)),
+          li = this.chunks.filter((ii => "idle" === ii.status && ii.chunk.endMs >= Ri && ii.chunk.startMs <= mi)).sort(((ui, Ui) => Pu(ii, ui.chunk) - Pu(ii, Ui.chunk)));
+        this.urls.request(li.flatMap((ii => {
+          var ui;
+          let {
+            chunk: Ui
+          } = ii;
+          return null !== (ui = Ui.sequence) && void 0 !== ui ? ui : []
+        })));
+        for (const Gi of li) {
+          if (this.loading >= 3) return;
+          const ii = Gi.chunk.startMs <= Wi ? this.getUrl(Gi.chunk) : null;
+          null !== ii && this.startLoad(Gi, ii, this.load)
+        }
+      }
+      replaceUrls(ii) {
+        this.urls.reset(Su(ii));
+        for (const ui of this.chunks) {
+          const Ui = ii.find((ii => ii.startMs === ui.chunk.startMs && ii.endMs === ui.chunk.endMs));
+          void 0 !== Ui && (ui.chunk = Ui, "failed" === ui.status && (ui.status = "idle"))
+        }
+      }
+      destroy() {
+        this.destroyed = !0, this.urls.destroy()
+      }
+      getUrl(ii) {
+        var ui;
+        if (void 0 === ii.sequence) return null !== (ui = ii.url) && void 0 !== ui ? ui : null;
+        const Ui = this.urls.get(ii.sequence);
+        return "string" === typeof Ui ? null : Ui.url
+      }
+      startLoad(ii, ui, Ui) {
+        ii.status = "loading", ii.attempts++, this.loading++, Ui(ui).then((ui => {
+          this.destroyed || (ii.status = "loaded", ii.telemetry = ui, this.merge(), this.onLoaded())
+        })).catch((ui => {
+          this.destroyed || (console.error(`Failed to load replay telemetry for ${ii.chunk.startMs}-${ii.chunk.endMs}.`, ui), ii.status = ii.attempts < 2 ? "idle" : "failed", this.onFailed())
+        })).finally((() => {
+          this.loading--
+        }))
+      }
+      merge() {
+        const ii = function(ii) {
+          const ui = [];
+          let Ui = !1;
+          for (const ei of ii) {
+            const ii = ui.at(-1);
+            if (null === ei.telemetry) {
+              Ui = !1;
+              continue
+            }
+            const Ri = Iu(ei.telemetry, ei.chunk);
+            void 0 !== ii && Ui && ei.chunk.startMs <= ii.endMs + 1e3 ? (ii.telemetry.push(Ri), ii.endMs = ei.chunk.endMs) : (ui.push({
+              telemetry: [Ri],
+              endMs: ei.chunk.endMs
+            }), Ui = !0)
+          }
+          return ui.map((ii => ({
+            telemetry: vu(Gu(ii.telemetry), ii.endMs),
+            endMs: ii.endMs
+          })))
+        }(this.chunks);
+        this.merged = Gu(ii.map((ii => ii.telemetry))), this.hidden = ii.flatMap((ii => function(ii, ui) {
+          const Ui = [];
+          let ei = null;
+          for (const {
+              atMs: Ri,
+              event: Wi
+            }
+            of ii.events) "hidden" === Wi && null === ei ? ei = Ri : "visible" === Wi && null !== ei && (Ui.push({
+            startMs: ei,
+            endMs: Ri
+          }), ei = null);
+          return null !== ei && Ui.push({
+            startMs: ei,
+            endMs: ui
+          }), Ni(Ui)
+        }(ii.telemetry, ii.endMs)))
+      }
+    }
+
+    function Gu(ii) {
+      return {
+        inputRecorded: ii.some((ii => ii.keys.length > 0)),
+        frames: ii.flatMap((ii => ii.frames)),
+        states: ii.flatMap((ii => ii.states)),
+        events: ii.flatMap((ii => ii.events)),
+        actions: ii.flatMap((ii => ii.actions)),
+        keys: ii.flatMap((ii => ii.keys))
+      }
+    }
+
+    function Iu(ii, ui) {
+      const {
+        actions: Ui
+      } = ii;
+      return !ii.inputRecorded || Ui.length > 0 && Ui[0].atMs <= ui.startMs + 1 ? ii : {
+        ...ii,
+        actions: [{
+          atMs: ui.startMs,
+          bits: 0
+        }, ...Ui]
+      }
+    }
+
+    function vu(ii, ui) {
+      const Ui = ii.actions.at(-1);
+      return void 0 === Ui || 0 === Ui.bits ? ii : {
+        ...ii,
+        actions: [...ii.actions, {
+          atMs: ui,
+          bits: 0
+        }]
+      }
+    }
+
+    function Su(ii) {
+      return ii.flatMap((ii => {
+        let {
+          sequence: ui,
+          url: Ui
+        } = ii;
+        return void 0 === ui || void 0 === Ui ? [] : [{
+          sequence: ui,
+          url: Ui
+        }]
+      }))
+    }
+
+    function Pu(ii, ui) {
+      return ii < ui.startMs ? ui.startMs - ii : ii > ui.endMs ? 2 * (ii - ui.endMs) : 0
+    }
+    class Du {
+      constructor(ii, ui, Ui, ei) {
+        this.data = ii, this.domClock = ui, this.timeline = Ui, this.options = ei, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new lu(ii.telemetryChunks, ei.loadTelemetryChunk, (() => {
+          this.rebuild()
+        }), ei.onTelemetryFailed, ei.telemetryUrls), this.rebuild()
+      }
+      get markers() {
+        return this.markerList
+      }
+      get inactiveRanges() {
+        return this.inactiveRangeList
+      }
+      get videoGaps() {
+        return this.videoGapRanges
+      }
+      get frames() {
+        return this.telemetry.telemetry.frames
+      }
+      get input() {
+        return this.telemetry.telemetry
+      }
+      get telemetryChunksLoaded() {
+        return this.telemetry.loadedCount
+      }
+      update(ii, ui) {
+        this.telemetry.update(ii, this.timeline, ui)
+      }
+      replaceTelemetryUrls(ii) {
+        this.telemetry.replaceUrls(ii)
+      }
+      destroy() {
+        this.telemetry.destroy()
+      }
+      isHiddenAt(ii) {
+        return this.telemetry.hiddenRanges.some(Zu(ii))
+      }
+      isVideoGapAt(ii) {
+        return this.videoGapRanges.some(Zu(ii))
+      }
+      rebuild() {
+        const ii = this.telemetry.telemetry,
+          ui = this.telemetry.hiddenRanges;
+        var Ui, ei;
+        this.videoGapRanges = wi(ii.frames, this.data.videoSegments, ui), null !== this.activity && (Ui = this.activity.hidden, ei = ui, Ui.length === ei.length && Ui.every(((ii, ui) => ii.startMs === ei[ui].startMs && ii.endMs === ei[ui].endMs))) || (this.activity = {
+          hidden: ui,
+          IP: Uu(this.data.domEvents, this.domClock, ui)
+        }), this.inactiveRangeList = function(ii, ui, Ui, ei) {
+          const Ri = [...ui];
+          if (ii.length > 0) {
+            let ui = Ui.startMs;
+            for (const Wi of [...ii, {
+                startMs: Ui.endMs,
+                endMs: Ui.endMs
+              }]) {
+              const ii = Wi.startMs - 1e3;
+              ii - ui >= ei && Ri.push({
+                startMs: ui,
+                endMs: ii
+              }), ui = Math.max(ui, Wi.endMs)
+            }
+          }
+          return Ni(Ri).filter((ii => ii.endMs - ii.startMs >= ei))
+        }(this.activity.IP, ui, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(ii) {
+          const {
+            timeline: ui
+          } = ii;
+          return [...eu(ii.domEvents, ii.domClock), ...ii.telemetry.events.filter((ii => {
+            let {
+              event: ui
+            } = ii;
+            return "contextLost" === ui
+          })).map((ii => {
+            let {
+              atMs: ui
+            } = ii;
+            return {
+              kind: "graphicsCrash",
+              atMs: ui
+            }
+          })), ...ii.hidden.map((ii => ({
+            kind: "hidden",
+            atMs: ii.startMs,
+            endMs: ii.endMs
+          }))), ...ii.extraMarkers].filter((ii => ii.atMs >= ui.startMs && ii.atMs <= ui.endMs && (ui.contains(ii.atMs) || ui.contains(ii.atMs - 1)))).sort(((ii, ui) => ii.atMs - ui.atMs))
+        }({
+          domEvents: this.data.domEvents,
+          domClock: this.domClock,
+          telemetry: ii,
+          extraMarkers: this.data.markers,
+          hidden: ui,
+          timeline: this.timeline
+        })
+      }
+    }
+
+    function Zu(ii) {
+      return ui => ii >= ui.startMs && ii < ui.endMs
+    }
+    class Xu {
+      constructor() {
+        this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
+          handler: (ii, ui, Ui) => {
+            let {
+              replayer: ei
+            } = Ui;
+            this.record(ii), ui && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
+              this.settleQueued = !1, this.settle(ei)
+            })))
+          }
+        }
+      }
+      settle(ii) {
+        const ui = ii.iframe.contentDocument;
+        if (null === ui || void 0 === ui || !ui.documentElement.classList.contains("rrweb-paused")) return;
+        const Ui = ii.getMetaData().startTime + ii.getCurrentTime();
+        ! function(ii, ui, Ui, ei) {
+          for (const Ri of ii) {
+            const ii = Ri.effect,
+              Wi = Ui.get(ui.getId(ii.target)),
+              mi = void 0 === Wi ? 1 / 0 : ei - Wi,
+              li = Math.min(Math.max(mi, Number(Ri.currentTime)), Number(ii.getComputedTiming().endTime));
+            Number.isFinite(li) && (Ri.currentTime = li)
+          }
+        }(ui.getAnimations(), ii.getMirror(), this.addedAt, Ui)
+      }
+      record(ii) {
+        if (ii.type === fi.d.FullSnapshot) this.addedAt.clear();
+        else if (ii.type === fi.d.IncrementalSnapshot && ii.data.source === fi.h.Mutation) {
+          for (const {
+              id: ui
+            }
+            of ii.data.removes) this.addedAt.delete(ui);
+          for (const {
+              node: ui
+            }
+            of ii.data.adds) this.addedAt.set(ui.id, ii.timestamp)
+        }
+      }
+    }
+    const Qu = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
+      zu = new Set(["srcset", "imagesrcset"]),
+      Yu = new Set(["to", "from", "by", "values"]),
+      du = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
+      su = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
+      Ou = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
+      tu = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
+      Tu = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
+      qu = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
+      hu = /^data:image\/(?!svg)/i,
+      gu = "about:invalid";
+
+    function ru(ii, ui) {
+      let {
+        hosts: Ui
+      } = ui, ei = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const Ri = ii.trim();
+      if (/[\\\u0000-\u001f]/.test(Ri)) return !1;
+      if (!qu.test(Ri)) return !0;
+      let Wi;
+      try {
+        Wi = new URL(Ri.startsWith("//") ? `https:${Ri}` : Ri)
+      } catch {
+        return !1
+      }
+      return "data:" === Wi.protocol ? ei ? "text/css" !== Ri.slice(5).split(/[,;]/)[0].trim().toLowerCase() : hu.test(Ri) : "blob:" === Wi.protocol || ("http:" === Wi.protocol || "https:" === Wi.protocol) && Ui.some((ii => Wi.hostname === ii || Wi.hostname.endsWith(`.${ii}`)))
+    }
+
+    function ku(ii, ui) {
+      return ii.replace(su, (function(ii) {
+        for (var Ui = arguments.length, ei = new Array(Ui > 1 ? Ui - 1 : 0), Ri = 1; Ri < Ui; Ri++) ei[Ri - 1] = arguments[Ri];
+        if (ru(ei.slice(0, 7).find((ii => "string" === typeof ii)), ui, !0)) return ii;
+        const Wi = ii.slice(0, 4).toLowerCase();
+        return "url(" === Wi ? `url("${gu}")` : "@imp" === Wi ? `@import "${gu}"` : `"${gu}"`
+      }))
+    }
+
+    function ju(ii) {
+      return Tu.test(ii.replace(su, '""'))
+    }
+
+    function nu(ii) {
+      let ui = "between";
+      for (let Ui = 0; Ui < ii.length; Ui++) {
+        const ei = ii[Ui];
+        if ("/" === ei && "*" === ii[Ui + 1]) {
+          if (Ui = ii.indexOf("*/", Ui + 2), -1 === Ui) return "open";
+          Ui++, ui = "between"
+        } else if ('"' === ei || "'" === ei) {
+          for (Ui++; Ui < ii.length && ii[Ui] !== ei && !/[\n\r\f]/.test(ii[Ui]); Ui++) "\\" === ii[Ui] && Ui++;
+          if (Ui >= ii.length) return "open";
+          ui = "token"
+        } else "\\" === ei ? (Ui++, ui = "token") : ";" === ei || "{" === ei || "}" === ei ? ui = "between" : /\s/.test(ei) || (ui = "token")
+      }
+      return ui
+    }
+
+    function Vu(ii, ui) {
+      const Ui = ku(ii, ui);
+      if (ju(Ui) || "open" === nu(Ui)) return "";
+      if (!Ui.includes("\\")) return Ui;
+      const ei = function(ii) {
+        return ii.replace(tu, ((ii, ui, Ui) => void 0 !== ui ? String.fromCodePoint(Math.min(parseInt(ui, 16), 1114111)) : null !== Ui && void 0 !== Ui ? Ui : ""))
+      }(Ui);
+      return ku(ei, ui) !== ei || ju(ei) ? "" : Ui
+    }
+
+    function Hu(ii, ui) {
+      const Ui = Ou.test(ii) ? Vu(ii, ui) : ii;
+      return Ui.split("/* rr_split */").every((ii => "between" === nu(ii))) ? Ui : ""
+    }
+
+    function Eu(ii, ui, Ui) {
+      if ("string" === typeof ui) {
+        const ei = ii.toLowerCase();
+        if (du.has(ei)) return null;
+        if (zu.has(ei)) return function(ii, ui) {
+          return ii.split(",").every((ii => {
+            const Ui = ii.trim().split(/\s+/)[0];
+            return void 0 === Ui || "" === Ui || ru(Ui, ui)
+          }))
+        }(ui, Ui) ? ui : null;
+        if (Yu.has(ei)) {
+          return ui.split(";").every((ii => ru(ii, Ui))) ? Eu("", ui, Ui) : null
+        }
+        return Qu.has(ei) ? ru(ui, Ui) ? ui : null : "_csstext" === ei ? Hu(ui, Ui) : Ou.test(ui) ? Vu(ui, Ui) : ui
+      }
+      if (Array.isArray(ui)) return ui.map((ii => Eu("", ii, Ui)));
+      if (null !== ui && "object" === typeof ui) {
+        const ei = "style" === ii.toLowerCase(),
+          Ri = {};
+        for (const [ii, mi] of Object.entries(ui)) Ri[ii] = Eu(ei ? "" : ii, mi, Ui);
+        const {
+          id: Wi
+        } = Ri;
+        if ("number" === typeof Wi && Ui.styleTextIds.has(Wi))
+          for (const ii of ["textContent", "value"]) {
+            const ui = Ri[ii];
+            "string" === typeof ui && (Ri[ii] = Hu(ui, Ui))
+          }
+        return Ri
+      }
+      return ui
+    }
+
+    function fu(ii, ui) {
+      const Ui = (ii, ei) => {
+        if (null === ii || "object" !== typeof ii) return;
+        const Ri = ii;
+        if (ui(Ri, ei), Array.isArray(Ri.childNodes))
+          for (const ui of Ri.childNodes) Ui(ui, Ri.id)
+      };
+      for (const ei of ii) {
+        const ii = ei.data;
+        if (ei.type === fi.d.FullSnapshot) Ui(null === ii || void 0 === ii ? void 0 : ii.node, null);
+        else if (ei.type === fi.d.IncrementalSnapshot && Array.isArray(null === ii || void 0 === ii ? void 0 : ii.adds))
+          for (const ui of ii.adds) Ui(null === ui || void 0 === ui ? void 0 : ui.node, null === ui || void 0 === ui ? void 0 : ui.parentId)
+      }
+    }
+
+    function Nu(ii) {
+      const ui = new Set,
+        Ui = [];
+      fu(ii, ((ii, ei) => {
+        let {
+          id: Ri,
+          tagName: Wi
+        } = ii;
+        "number" === typeof Ri && ("string" === typeof Wi && "style" === Wi.toLowerCase() && ui.add(Ri), Ui.push({
+          id: Ri,
+          parentId: ei
+        }))
+      }));
+      const ei = new Set;
+      for (const {
+          id: Ri,
+          parentId: Wi
+        }
+        of Ui) "number" === typeof Wi && ui.has(Wi) && ei.add(Ri);
+      return ei
+    }
+    const yu = {
+        coarse: {
+          pointer: "coarse",
+          "any-pointer": "coarse",
+          hover: "none",
+          "any-hover": "none"
+        },
+        fine: {
+          pointer: "fine",
+          "any-pointer": "fine",
+          hover: "hover",
+          "any-hover": "hover"
+        }
+      },
+      Ku = {
+        pointer: ["none", "coarse", "fine"],
+        "any-pointer": ["none", "coarse", "fine"],
+        hover: ["none", "hover"],
+        "any-hover": ["none", "hover"]
+      },
+      cu = "(min-width: 0px)",
+      ou = "(not (min-width: 0px))",
+      Fu = /@media\b[^{;]*/gi,
+      xu = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
+      au = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
+      Au = new Set(["_cssText", "rule", "replace", "replaceSync"]);
+
+    function Mu(ii) {
+      const ui = ii.attributes,
+        Ui = null === ui || void 0 === ui ? void 0 : ui.rel,
+        ei = null === ui || void 0 === ui ? void 0 : ui.href;
+      return "link" === ii.tagName && "string" === typeof Ui && Ui.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof ei ? ei : null
+    }
+
+    function bu(ii) {
+      const ui = new Map;
+      fu(ii, (ii => {
+        const Ui = Mu(ii);
+        null !== Ui && ui.set(ii.id, Ui)
+      }));
+      const Ui = new Map;
+      for (const Ri of ii) {
+        const ii = Ri.data;
+        if (Ri.type === fi.d.IncrementalSnapshot && (null === ii || void 0 === ii ? void 0 : ii.source) === fi.h.Mutation)
+          for (const Ri of null !== (ei = ii.attributes) && void 0 !== ei ? ei : []) {
+            var ei;
+            const ii = Ri.attributes._cssText,
+              Wi = ui.get(Ri.id);
+            "string" !== typeof ii || void 0 === Wi || Ui.has(Wi) || Ui.set(Wi, ii)
+          }
+      }
+      return Ui
+    }
+
+    function Ju(ii, ui, Ui) {
+      var ei;
+      if ("string" === typeof ii) {
+        if (!ui) return ii;
+        const ei = function(ii) {
+          return ii.replace(au, "$1-webkit-mask-clip: $3; $2")
+        }(ii);
+        return null === Ui.pointer ? ei : function(ii, ui) {
+          return ii.replace(Fu, (ii => ii.replace(xu, ((ii, Ui, ei) => {
+            const Ri = Ui.toLowerCase(),
+              Wi = yu[ui][Ri];
+            if (void 0 === ei) return "none" === Wi ? ou : cu;
+            const mi = ei.toLowerCase();
+            return Ku[Ri].includes(mi) ? mi === Wi ? cu : ou : ii
+          }))))
+        }(ei, Ui.pointer)
+      }
+      if (Array.isArray(ii)) {
+        let ui = !1;
+        const ei = ii.map((ii => {
+          const ei = Ju(ii, !1, Ui);
+          return ui ||= ei !== ii, ei
+        }));
+        return ui ? ei : ii
+      }
+      if (null === ii || "object" !== typeof ii) return ii;
+      const Ri = function(ii, ui) {
+          const Ui = ii.attributes,
+            ei = Mu(ii),
+            Ri = null !== ei && void 0 === (null === Ui || void 0 === Ui ? void 0 : Ui._cssText) ? ui.sheets.get(ei) : void 0;
+          return void 0 === Ri ? ii : {
+            ...ii,
+            attributes: {
+              ...Ui,
+              _cssText: Ri
+            }
+          }
+        }(ii, Ui),
+        {
+          id: Wi
+        } = Ri,
+        mi = "number" === typeof Wi && Ui.styleTextIds.has(Wi);
+      let li = null;
+      for (const [Gi, Ii] of Object.entries(Ri)) {
+        const ii = Ju(Ii, Au.has(Gi) || mi && ("textContent" === Gi || "value" === Gi), Ui);
+        ii !== Ii && (li ??= {
+          ...Ri
+        }, li[Gi] = ii)
+      }
+      return null !== (ei = li) && void 0 !== ei ? ei : Ri
+    }
+    const wu = "brv-styles",
+      Bu = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
+      pu = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${Bu.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
+    class Lu {
+      static create(ii, ui, Ui, ei, Ri, Wi, mi, li) {
+        if (!ui.some((ii => ii.type === fi.d.FullSnapshot))) return null;
+        const Gi = function(ii, ui) {
+          const Ui = {
+            sheets: bu(ii),
+            styleTextIds: Nu(ii),
+            pointer: ui
+          };
+          return ii.map((ii => {
+            if (ii.type !== fi.d.FullSnapshot && ii.type !== fi.d.IncrementalSnapshot) return ii;
+            const ui = Ju(ii.data, !1, Ui);
+            return ui === ii.data ? ii : {
+              ...ii,
+              data: ui
+            }
+          }))
+        }(function(ii, ui) {
+          const Ui = {
+            hosts: ui,
+            styleTextIds: Nu(ii)
+          };
+          return ii.map((ii => ii.type === fi.d.Meta ? ii : {
+            ...ii,
+            data: Eu("data", ii.data, Ui)
+          }))
+        }(ui, Wi), Ui);
+        return new Lu(ii, Gi, ei, Ri, mi, li)
+      }
+      constructor(ii, ui, Ui, ei, Ri, Wi) {
+        var mi, li, Gi, Ii;
+        this.domClock = Ui, this.canvasSelectors = ei, this.videoLayer = Ri, this.replayer = void 0, this.pausedAnimations = new Xu, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (mi = null === (li = ui[0]) || void 0 === li ? void 0 : li.timestamp) && void 0 !== mi ? mi : 0, this.lastDomMs = null !== (Gi = null === (Ii = ui.at(-1)) || void 0 === Ii ? void 0 : Ii.timestamp) && void 0 !== Gi ? Gi : 0, this.replayer = new fi.n(ui, {
+          root: ii,
+          speed: 1,
+          skipInactive: !1,
+          mouseTail: !1,
+          showWarning: !1,
+          triggerFocus: !1,
+          pauseAnimation: !0,
+          plugins: [this.pausedAnimations.plugin],
+          insertStyleRules: Bu
+        }), this.replayer.on("resize", (ii => {
+          const {
+            width: ui,
+            height: Ui
+          } = ii;
+          Wi({
+            width: ui,
+            height: Ui
+          })
+        })), this.replayer.on("fullsnapshot-rebuilded", (() => {
+          this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
+        }))
+      }
+      sync(ii, ui) {
+        const Ui = this.domOffsetAt(ii);
+        ui ? this.replayer.play(Ui) : this.replayer.pause(Ui), this.lastDomCheckMs = performance.now()
+      }
+      update(ii, ui, Ui) {
+        Ui - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = Ui, this.placeVideoOverCanvas()), ui && Ui - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = Ui, this.checkDrift(ii))
+      }
+      setSpeed(ii) {
+        this.replayer.setConfig({
+          speed: ii
+        })
+      }
+      invalidateCanvasRect() {
+        this.lastCanvasRectMs = -1 / 0
+      }
+      destroy() {
+        this.replayer.destroy()
+      }
+      domOffsetAt(ii) {
+        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(ii)) - this.firstDomMs)
+      }
+      checkDrift(ii) {
+        const ui = this.domOffsetAt(ii);
+        ui >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - ui) > 400 && this.replayer.play(ui)
+      }
+      placeVideoOverCanvas() {
+        const ii = this.replayer.iframe.contentDocument,
+          ui = null === ii ? null : function(ii, ui) {
+            for (const Ui of ui) {
+              const ui = ii.querySelector(Ui);
+              if (null !== ui) return ui
+            }
+            return null
+          }(ii, this.canvasSelectors),
+          Ui = this.videoLayer.element;
+        null !== ui ? (Ui.previousSibling !== ui && ui.after(Ui), Ui.style.display = "", Ui.style.left = `${ui.offsetLeft}px`, Ui.style.top = `${ui.offsetTop}px`, Ui.style.width = `${ui.offsetWidth}px`, Ui.style.height = `${ui.offsetHeight}px`) : Ui.style.display = "none"
+      }
+    }
+    const Cu = {
+      width: 1280,
+      height: 720
+    };
+    class iU {
+      constructor(ii, ui) {
+        this.root = ii, this.onViewportChanged = ui, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", ii.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
+          this.fit()
+        })), this.resizeObserver.observe(ii)
+      }
+      setViewport(ii) {
+        var ui;
+        null === ii || ii.width <= 0 || ii.height <= 0 || ii.width === (null === (ui = this.viewport) || void 0 === ui ? void 0 : ui.width) && ii.height === this.viewport.height || (this.viewport = ii, this.element.style.width = `${ii.width}px`, this.element.style.height = `${ii.height}px`, this.onViewportChanged(), this.fit())
+      }
+      destroy() {
+        this.resizeObserver.disconnect(), this.element.remove()
+      }
+      fit() {
+        var ii;
+        const ui = null !== (ii = this.viewport) && void 0 !== ii ? ii : Cu,
+          Ui = this.root.getBoundingClientRect(),
+          ei = Math.min(Ui.width / ui.width, Ui.height / ui.height),
+          Ri = (Ui.width - ui.width * ei) / 2,
+          Wi = (Ui.height - ui.height * ei) / 2;
+        this.element.style.transform = `translate(${Ri}px, ${Wi}px) scale(${ei})`
+      }
+    }
+    class uU {
+      constructor(ii) {
+        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ru;
+        this.urls = void 0, this.urls = new mu(ii, "video URLs", ui, Ui)
+      }
+      reset(ii) {
+        this.urls.reset(ii.flatMap((ii => {
+          var ui;
+          return null !== (ui = function(ii) {
+            return "url" in ii ? null === ii.url ? null : {
+              sequence: ii.sequence,
+              url: ii.url
+            } : void 0 === ii.partUrls ? null : {
+              sequence: ii.sequence,
+              partUrls: ii.partUrls
+            }
+          }(ii)) && void 0 !== ui ? ui : []
+        })))
+      }
+      get(ii) {
+        return this.urls.get(ii)
+      }
+      update(ii, ui, Ui) {
+        this.urls.request(function(ii, ui, Ui, ei) {
+          return ii.filter((ii => ii.endMs > ui && ii.startMs < ui + Ui && ei(ii.sequence))).map((ii => ii.sequence))
+        }(ii, ui, 12e4 * Math.max(1, Ui), (ii => this.urls.needs(ii))))
+      }
+      destroy() {
+        this.urls.destroy()
+      }
+    }
+    async function UU(ii, ui, Ui) {
+      const ei = [];
+      let Ri = ii.length,
+        Wi = 0;
+      return await Promise.all(Array.from({
+        length: Math.min(3, ii.length)
+      }, (() => (async () => {
+        for (; Wi < Ri;) {
+          const li = Wi++;
+          try {
+            ei[li] = await ui(ii[li], Ui)
+          } catch (mi) {
+            if (Ui.aborted) throw mi;
+            console.warn(`Replay video part ${li} failed to load; playing the parts before it.`, mi), Ri = Math.min(Ri, li)
+          }
+        }
+      })()))), ei.slice(0, Ri)
+    }
+
+    function eU(ii) {
+      const ui = [];
+      let Ui = 0;
+      for (const vi of ii) ui.push(Ui), Ui += vi.byteLength;
+      let ei = 0;
+      const Ri = Ui => {
+          for (; ui[ei] > Ui;) ei--;
+          for (; ei + 1 < ui.length && ui[ei + 1] <= Ui;) ei++;
+          return ii[ei][Ui - ui[ei]]
+        },
+        Wi = ii => Ri(ii) * 2 ** 24 + 65536 * Ri(ii + 1) + 256 * Ri(ii + 2) + Ri(ii + 3);
+      let mi = 0,
+        li = !1,
+        Gi = !1,
+        Ii = 0;
+      for (; mi + 8 <= Ui;) {
+        const ii = String.fromCharCode(Ri(mi + 4), Ri(mi + 5), Ri(mi + 6), Ri(mi + 7));
+        let ui = Wi(mi);
+        if (1 === ui) {
+          if (mi + 16 > Ui) break;
+          ui = Wi(mi + 8) * 2 ** 32 + Wi(mi + 12)
+        } else 0 === ui && (ui = Ui - mi);
+        if (ui < 8 || mi + ui > Ui) break;
+        mi += ui, "moov" === ii ? li = !0 : "moof" === ii ? Gi = !0 : "mdat" === ii && Gi ? (Gi = !1, Ii = mi) : !Gi && Ii > 0 && (Ii = mi)
+      }
+      return li && Ii > 0 ? Ii : null
+    }
+    async function RU(ii, ui) {
+      const Ui = await fetch(ii, {
+        signal: ui
+      });
+      if (!Ui.ok) throw new Error(`HTTP ${Ui.status}`);
+      return Ui.arrayBuffer()
+    }
+    class WU {
+      constructor() {
+        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : RU,
+          ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        this.fetchPart = ii, this.capacity = ui, this.blobs = new Map
+      }
+      get(ii, ui) {
+        const Ui = mU(ii, ui),
+          ei = this.blobs.get(Ui);
+        return void 0 === ei ? null : (this.remember(Ui, ei), ei)
+      }
+      async load(ii, ui, Ui) {
+        const ei = await UU(ui, this.fetchPart, Ui),
+          Ri = function(ii) {
+            const ui = ii.map((ii => new Uint8Array(ii))),
+              Ui = eU(ui);
+            return null === Ui ? null : new Blob(function(ii, ui) {
+              const Ui = [];
+              let ei = ui;
+              for (const Ri of ii) {
+                if (ei <= 0) break;
+                Ui.push(Ri.byteLength <= ei ? Ri : Ri.subarray(0, ei)), ei -= Ri.byteLength
+              }
+              return Ui
+            }(ui, Ui), {
+              type: "video/mp4"
+            })
+          }(ei);
+        return null !== Ri && ei.length === ui.length && this.remember(mU(ii, ui.length), Ri), Ri
+      }
+      remember(ii, ui) {
+        this.blobs.delete(ii), this.blobs.set(ii, ui), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
+      }
+    }
+
+    function mU(ii, ui) {
+      return `${ii}/${ui}`
+    }
+
+    function lU(ii) {
+      const ui = function(ii) {
+        return ii.map(((ui, Ui) => {
+          const ei = ii[Ui + 1];
+          return void 0 === ei ? ui.endMs : Math.min(ui.endMs, ei.startMs)
+        }))
+      }(ii);
+      return ii.map(((ii, Ui) => ({
+        ...ii,
+        endMs: ui[Ui]
+      }))).filter((ii => ii.endMs > ii.startMs))
+    }
+
+    function GU(ii, ui) {
+      let Ui = 0,
+        ei = ii.length - 1;
+      for (; Ui <= ei;) {
+        const Ri = Ui + ei >> 1,
+          Wi = ii[Ri];
+        if (ui < Wi.startMs) ei = Ri - 1;
+        else {
+          if (!(ui >= Wi.endMs)) return Wi;
+          Ui = Ri + 1
+        }
+      }
+      return null
+    }
+
+    function IU(ii, ui) {
+      return (ui - ii.startMs) / 1e3
+    }
+
+    function vU(ii) {
+      return Math.max(.4, .1 * ii)
+    }
+
+    function SU(ii) {
+      return Math.max(.0625, Math.min(16, ii))
+    }
+    class PU {
+      constructor(ii, ui, Ui, ei, Ri, Wi, mi) {
+        this.still = ui, this.clock = Ui, this.frameDurationS = ei, this.wallNowMs = Ri, this.onLoadFailed = mi, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
+          frames: 0,
+          sumAbsDriftMs: 0,
+          maxAbsDriftMs: 0,
+          withinOneFrame: 0,
+          seeks: 0
+        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new WU, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = lU(ii), this.segmentUrls = new uU(Wi), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
+          console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
+        })), this.element.appendChild(this.stillImage)
+      }
+      get visible() {
+        return null !== this.shown || this.stillShown
+      }
+      getVideoSizeAt(ii) {
+        var ui, Ui;
+        const ei = null !== (ui = null !== (Ui = GU(this.segments, ii)) && void 0 !== Ui ? Ui : this.segments.find((ui => ui.startMs > ii))) && void 0 !== ui ? ui : this.segments.at(-1);
+        return void 0 === ei ? null : {
+          width: ei.width,
+          height: ei.height
+        }
+      }
+      failedAt(ii) {
+        const ui = GU(this.segments, ii);
+        return null !== ui && this.failed.has(ui.sequence)
+      }
+      replaceSegments(ii, ui) {
+        for (const Ui of this.slots.values()) this.release(Ui);
+        this.slots.clear(), this.failed.clear(), this.segments = lU(ii), this.segmentUrls.reset(this.segments), this.still = ui
+      }
+      update(ii) {
+        var ui, Ui;
+        this.segmentUrls.update(this.segments, ii, this.clock.speed);
+        const ei = GU(this.segments, ii),
+          Ri = function(ii, ui) {
+            const Ui = ii.find((ii => ii.startMs > ui));
+            return void 0 === Ui ? null : Ui.startMs - ui <= ("parts" in Ui ? 15e3 : 8e3) ? Ui : null
+          }(this.segments, ii);
+        this.evictExcept([ei, Ri, null !== (ui = null === (Ui = this.shown) || void 0 === Ui ? void 0 : Ui.segment) && void 0 !== ui ? ui : null]), null !== Ri && this.getSlot(Ri), this.showStill(null === ei ? function(ii, ui, Ui) {
+          if (null === ui) return null;
+          const ei = ii.at(-1);
+          return void 0 === ei ? Ui >= ui.atMs - 1e4 ? ui : null : Ui >= ei.endMs && Math.abs(ui.atMs - ei.endMs) <= 1e4 ? ui : null
+        }(this.segments, this.still, ii) : null);
+        const Wi = null === ei ? null : this.getSlot(ei);
+        if (null !== Wi) {
+          this.sync(Wi, IU(Wi.segment, ii)), Wi.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !Wi.video.seeking && this.show(Wi);
+          for (const ii of this.slots.values()) ii === Wi || ii.video.paused || ii.video.pause()
+        } else {
+          null === ei && this.show(null);
+          for (const ii of this.slots.values()) ii.video.pause()
+        }
+      }
+      getSyncStats() {
+        const {
+          frames: ii,
+          sumAbsDriftMs: ui,
+          maxAbsDriftMs: Ui,
+          withinOneFrame: ei,
+          seeks: Ri
+        } = this.stats;
+        return {
+          frames: ii,
+          meanAbsDriftMs: 0 === ii ? 0 : ui / ii,
+          maxAbsDriftMs: Ui,
+          withinOneFrame: 0 === ii ? 1 : ei / ii,
+          seeks: Ri
+        }
+      }
+      resetSyncStats() {
+        this.stats = {
+          frames: 0,
+          sumAbsDriftMs: 0,
+          maxAbsDriftMs: 0,
+          withinOneFrame: 0,
+          seeks: 0
+        }
+      }
+      noteClockJump() {
+        this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
+      }
+      destroy() {
+        for (const ii of this.slots.values()) this.release(ii);
+        this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
+      }
+      sync(ii, ui) {
+        const {
+          video: Ui
+        } = ii;
+        if (Ui.seeking) return;
+        const {
+          playing: ei,
+          speed: Ri
+        } = this.clock, Wi = ei && Ri < 16, mi = function(ii) {
+          let {
+            targetS: ui,
+            currentS: Ui,
+            playing: ei,
+            speed: Ri,
+            frameDurationS: Wi
+          } = ii;
+          const mi = Ui - ui;
+          if (!ei) return Math.abs(mi) > Wi / 2 ? {
+            kind: "seek",
+            mediaTimeS: ui
+          } : {
+            kind: "none"
+          };
+          if (Math.abs(mi) > vU(Ri)) return {
+            kind: "seek",
+            mediaTimeS: ui
+          };
+          if (Math.abs(mi) < Wi / 4) return {
+            kind: "rate",
+            playbackRate: SU(Ri)
+          };
+          const li = Ri - mi / .5;
+          return {
+            kind: "rate",
+            playbackRate: SU(Math.max(.5 * Ri, Math.min(1.5 * Ri, li)))
+          }
+        }({
+          targetS: ui,
+          currentS: Ui.currentTime,
+          playing: Wi,
+          speed: Ri,
+          frameDurationS: this.frameDurationS
+        });
+        if ("seek" === mi.kind) {
+          const ui = this.seekLatencyS * Ri,
+            li = ei ? Wi ? Math.min(ui, vU(Ri) / 2) : ui : 0;
+          ii.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, Wi && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), Ui.currentTime = Math.max(0, mi.mediaTimeS + li)
+        } else "rate" === mi.kind && Math.abs(Ui.playbackRate - mi.playbackRate) > .001 && (Ui.playbackRate = mi.playbackRate);
+        Wi && Ui.paused && Ui.currentTime < Ui.duration ? (Ui.playbackRate = SU(Ri), Ui.play().catch((ii => {
+          console.warn("Replay video refused to play.", ii)
+        }))) : Wi || Ui.paused || Ui.pause()
+      }
+      getSlot(ii) {
+        const ui = this.slots.get(ii.sequence);
+        if (void 0 !== ui) return ui;
+        const Ui = "parts" in ii ? this.blobs.get(ii.sequence, ii.parts) : null,
+          ei = null === Ui ? this.segmentUrls.get(ii.sequence) : null;
+        if ("pending" === ei) return null;
+        if ("failed" === ei) return this.failed.has(ii.sequence) || (console.error(`Replay video segment ${ii.sequence} has no URLs to load.`), this.markFailed(ii)), null;
+        const Ri = document.createElement("video");
+        Ri.className = "brv-video", Ri.muted = !0, Ri.playsInline = !0, Ri.preload = "auto", Ri.disablePictureInPicture = !0;
+        const Wi = {
+          segment: ii,
+          video: Ri,
+          seekStartedWallMs: null,
+          objectUrl: null,
+          abort: new AbortController
+        };
+        return null !== Ui ? this.playBlob(Wi, Ui) : null !== ei && ("url" in ei ? Ri.src = ei.url : this.loadParts(Wi, ei.partUrls)), Ri.addEventListener("seeked", (() => {
+          if (null !== Wi.seekStartedWallMs) {
+            const ii = (this.wallNowMs() - Wi.seekStartedWallMs) / 1e3;
+            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, ii), Wi.seekStartedWallMs = null
+          }
+        })), Ri.addEventListener("loadeddata", (() => {
+          this.slots.get(ii.sequence) === Wi && this.failed.delete(ii.sequence)
+        })), Ri.addEventListener("error", (() => {
+          this.slots.get(ii.sequence) === Wi && (console.error(`Replay video segment ${ii.sequence} failed to load.`, Ri.error), this.markFailed(ii))
+        })), this.watchFrames(Wi), this.element.appendChild(Ri), this.slots.set(ii.sequence, Wi), Wi
+      }
+      loadParts(ii, ui) {
+        this.blobs.load(ii.segment.sequence, ui, ii.abort.signal).then((ui => {
+          if (this.slots.get(ii.segment.sequence) === ii) return null === ui ? (console.error(`Replay video segment ${ii.segment.sequence} has no playable parts.`), void this.markFailed(ii.segment)) : void this.playBlob(ii, ui)
+        }), (ui => {
+          this.slots.get(ii.segment.sequence) === ii && (console.error(`Replay video segment ${ii.segment.sequence} failed to load.`, ui), this.markFailed(ii.segment))
+        }))
+      }
+      playBlob(ii, ui) {
+        ii.objectUrl = URL.createObjectURL(ui), ii.video.src = ii.objectUrl
+      }
+      markFailed(ii) {
+        this.failed.add(ii.sequence), this.onLoadFailed()
+      }
+      showStill(ii) {
+        const ui = null !== ii && ii.url !== this.failedStillUrl ? ii : null;
+        null !== ui && this.stillImage.getAttribute("src") !== ui.url && (this.stillImage.src = ui.url);
+        const Ui = null !== ui && this.stillImage.complete && this.stillImage.naturalWidth > 0;
+        Ui !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", Ui), this.stillShown = Ui)
+      }
+      show(ii) {
+        var ui;
+        this.shown !== ii && (null === (ui = this.shown) || void 0 === ui || ui.video.classList.remove("brv-video-shown"), null === ii || void 0 === ii || ii.video.classList.add("brv-video-shown"), this.shown = ii)
+      }
+      evictExcept(ii) {
+        for (const [ui, Ui] of this.slots) ii.includes(Ui.segment) || (this.release(Ui), this.slots.delete(ui))
+      }
+      release(ii) {
+        this.shown === ii && (this.shown = null), ii.abort.abort(), ii.video.pause(), ii.video.removeAttribute("src"), ii.video.load(), ii.video.remove(), null !== ii.objectUrl && URL.revokeObjectURL(ii.objectUrl)
+      }
+      watchFrames(ii) {
+        const {
+          video: ui
+        } = ii;
+        if ("function" !== typeof ui.requestVideoFrameCallback) return;
+        const Ui = (ei, Ri) => {
+          if (!this.slots.has(ii.segment.sequence)) return;
+          const Wi = ui.ownerDocument.defaultView,
+            mi = null === Wi ? 0 : Wi.performance.timeOrigin - performance.timeOrigin,
+            li = IU(ii.segment, this.clock.timeAtWall(Ri.expectedDisplayTime + mi)),
+            Gi = this.lastPresented,
+            Ii = this.wallNowMs() - this.lastSeekWallMs > 1e3;
+          if (null !== Gi && Gi.slot === ii && Ii && this.clock.playing && Ri.mediaTime > Gi.mediaTimeS) {
+            const ii = Math.abs(function(ii, ui, Ui) {
+              return Ui < ii ? 1e3 * (Ui - ii) : 1e3 * Math.max(0, Ui - ui)
+            }(Gi.mediaTimeS, Ri.mediaTime, Gi.clockMediaTimeS));
+            this.stats.frames++, this.stats.sumAbsDriftMs += ii, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, ii), ii <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
+          }
+          this.lastPresented = {
+            slot: ii,
+            mediaTimeS: Ri.mediaTime,
+            clockMediaTimeS: li
+          }, ui.requestVideoFrameCallback(Ui)
+        };
+        ui.requestVideoFrameCallback(Ui)
+      }
+    }
+    const DU = 1 / 30,
+      ZU = ["#noa-canvas", "#noa-container"];
+    class XU {
+      constructor(ii, ui) {
+        var Ui, ei, Ri, Wi, mi, li, Gi, Ii;
+        let vi = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.xS = () => {
+          this.frame = requestAnimationFrame(this.xS);
+          const ii = performance.now();
+          this.applySkips();
+          const ui = this.clock.timeMs();
+          this.annotations.update(ui, this.clock.speed), this.videoLayer.update(ui), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(ui)) : this.domLayer.update(ui, this.clock.playing, ii);
+          const Ui = this.getState();
+          (null === this.lastState || function(ii, ui) {
+            return Object.keys(ii).some((Ui => "positionMs" === Ui ? Math.floor(ii.positionMs / 1e3) !== Math.floor(ui.positionMs / 1e3) : ii[Ui] !== ui[Ui]))
+          }(Ui, this.lastState)) && this.emitState(Ui)
+        };
+        const Si = () => performance.now();
+        this.lowFps = null !== (Ui = vi.lowFps) && void 0 !== Ui ? Ui : 25;
+        const Pi = new xi(ui.domEvents);
+        this.timeline = new yi(ui.windows.length > 0 ? ui.windows : [ci(ui, Pi)]), this.chapters = [...ui.chapters].sort(((ii, ui) => ii.startMs - ui.startMs)), this.annotations = new Du(ui, Pi, this.timeline, {
+          inactivityThresholdMs: null !== (ei = vi.inactivityThresholdMs) && void 0 !== ei ? ei : 1e4,
+          loadTelemetryChunk: null !== (Ri = vi.loadTelemetryChunk) && void 0 !== Ri ? Ri : null,
+          telemetryUrls: null !== (Wi = vi.telemetryUrls) && void 0 !== Wi ? Wi : null,
+          onTelemetryFailed: () => {
+            this.urlRefresher.request()
+          }
+        }), this.urlRefresher = new Wu(null !== (mi = vi.refreshUrls) && void 0 !== mi ? mi : null, (ii => {
+          this.videoLayer.replaceSegments(Ki(ii.videoSegments), ii.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(ii.telemetryChunks)
+        })), this.clock = new oi(this.timeline.startMs, Si), this.stage = new iU(ii, (() => {
+          var ii;
+          null === (ii = this.domLayer) || void 0 === ii || ii.invalidateCanvasRect()
+        })), this.videoLayer = new PU(Ki(ui.videoSegments), ui.still, this.clock, DU, Si, null !== (li = vi.segmentUrls) && void 0 !== li ? li : null, (() => {
+          this.urlRefresher.request()
+        })), this.domLayer = Lu.create(this.stage.element, ui.domEvents, ui.recordedPointer, Pi, null !== (Gi = vi.canvasSelectors) && void 0 !== Gi ? Gi : ZU, null !== (Ii = vi.resourceHosts) && void 0 !== Ii ? Ii : [], this.videoLayer, (ii => {
+          this.stage.setViewport(ii)
+        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.xS()
+      }
+      get markers() {
+        return this.annotations.markers
+      }
+      get inactiveRanges() {
+        return this.annotations.inactiveRanges
+      }
+      get videoGaps() {
+        return this.annotations.videoGaps
+      }
+      get frames() {
+        return this.annotations.frames
+      }
+      get input() {
+        return this.annotations.input
+      }
+      subscribe(ii) {
+        return this.listeners.add(ii), ii(this.getState()), () => {
+          this.listeners.delete(ii)
+        }
+      }
+      getState() {
+        const ii = this.clock.timeMs();
+        return {
+          positionMs: this.timeline.toPosition(ii),
+          durationMs: this.timeline.durationMs,
+          playing: this.clock.playing,
+          speed: this.clock.speed,
+          skipInactive: this.skipInactive,
+          ended: this.ended,
+          notice: this.getNotice(ii),
+          telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
+        }
+      }
+      getPositionMs() {
+        return this.timeline.toPosition(this.clock.timeMs())
+      }
+      getSyncStats() {
+        return this.videoLayer.getSyncStats()
+      }
+      resetSyncStats() {
+        this.videoLayer.resetSyncStats()
+      }
+      play() {
+        this.ended && this.seekToTime(this.timeline.startMs), this.clock.play(), this.syncDom(), this.emit()
+      }
+      pause() {
+        this.clock.pause(), this.syncDom(), this.emit()
+      }
+      togglePlay() {
+        this.clock.playing ? this.pause() : this.play()
+      }
+      seekToPosition(ii) {
+        this.seekToTime(this.timeline.toTime(ii))
+      }
+      seekBy(ii) {
+        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + ii)
+      }
+      stepFrame(ii) {
+        this.clock.pause(), this.seekBy(ii * DU * 1e3)
+      }
+      setSpeed(ii) {
+        var ui;
+        this.clock.setSpeed(ii), null === (ui = this.domLayer) || void 0 === ui || ui.setSpeed(ii), this.emit()
+      }
+      setSkipInactive(ii) {
+        this.skipInactive = ii, this.emit()
+      }
+      goToChapter(ii) {
+        const ui = this.clock.timeMs(),
+          Ui = 1 === ii ? this.chapters.find((ii => ii.startMs > ui + 500)) : this.chapters.findLast((ii => ii.startMs < ui - 2e3));
+        void 0 !== Ui && this.seekToTime(Ui.startMs)
+      }
+      destroy() {
+        var ii;
+        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (ii = this.domLayer) || void 0 === ii || ii.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
+      }
+      getNotice(ii) {
+        return this.annotations.isHiddenAt(ii) ? "tabHidden" : this.videoLayer.failedAt(ii) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(ii) ? "videoGap" : null : "nothingToShow"
+      }
+      applySkips() {
+        var ii;
+        if (!this.clock.playing) return;
+        const ui = this.clock.timeMs(),
+          Ui = this.timeline.nextPlayableTime(ui);
+        if (null === Ui) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
+        const ei = this.skipInactive ? this.annotations.inactiveRanges.find((ii => Ui >= ii.startMs && Ui < ii.endMs - 500)) : void 0,
+          Ri = null !== (ii = null === ei || void 0 === ei ? void 0 : ei.endMs) && void 0 !== ii ? ii : Ui;
+        Ri !== ui && this.seekToTime(Ri)
+      }
+      seekToTime(ii) {
+        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, ii))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
+      }
+      syncDom() {
+        var ii;
+        null === (ii = this.domLayer) || void 0 === ii || ii.sync(this.clock.timeMs(), this.clock.playing)
+      }
+      emit() {
+        this.emitState(this.getState())
+      }
+      emitState(ii) {
+        this.lastState = ii;
+        for (const ui of this.listeners) ui(ii)
+      }
+    }
+    const QU = 2500,
+      zU = 5;
+
+    function YU(ii) {
+      let {
+        label: ui,
+        held: Ui,
+        wide: ei = !1
+      } = ii;
+      return (0, Qi.jsx)("span", {
+        className: `brv-key${Ui?" brv-key-held":""}${ei?" brv-key-wide":""}`,
+        children: ui
+      })
+    }
+    const dU = [{
+      action: "primary",
+      className: "brv-mouse-left"
+    }, {
+      action: "middle",
+      className: "brv-mouse-middle"
+    }, {
+      action: "secondary",
+      className: "brv-mouse-right"
+    }];
+
+    function sU(ii) {
+      const [ui, Ui] = (0, ei.useState)({
+        bits: 0,
+        presses: []
+      });
+      return (0, ei.useEffect)((() => {
+        let ui = 0,
+          ei = "";
+        const Ri = () => {
+          ui = requestAnimationFrame(Ri);
+          const Wi = ii.timeline.toTime(ii.getPositionMs()),
+            {
+              actions: mi,
+              keys: li
+            } = ii.input,
+            Pi = function(ii, ui) {
+              const Ui = Ii(ii, ui);
+              return Ui < 0 ? 0 : ii[Ui].bits
+            }(mi, Wi),
+            Di = function(ii, ui, Ui, ei) {
+              const Ri = Math.floor(ui / Ui) * Ui,
+                Wi = new Map;
+              for (let mi = Ii(ii, Ri + Ui); mi >= 0 && ii[mi].atMs >= Ri; mi--) {
+                const ui = ii[mi];
+                if (!ui.down || !ui.inPlay || ui.atMs === Ri + Ui) continue;
+                const ei = {
+                    code: ui.code,
+                    unbound: Gi(ui)
+                  },
+                  li = vi(ei),
+                  Ii = Wi.get(li);
+                void 0 === Ii ? Wi.set(li, {
+                  key: ei,
+                  presses: 1
+                }) : Ii.presses++
+              }
+              return [...Wi].sort(((ii, ui) => Si([ii[0], ii[1].presses], [ui[0], ui[1].presses]))).slice(0, ei).map((ii => {
+                let [, {
+                  key: ui
+                }] = ii;
+                return ui
+              }))
+            }(li, Wi, QU, zU),
+            Zi = `${Pi};${Di.map((ii=>vi(ii))).join(",")}`;
+          Zi !== ei && (ei = Zi, Ui({
+            bits: Pi,
+            presses: Di
+          }))
+        };
+        return Ri(), () => {
+          cancelAnimationFrame(ui)
+        }
+      }), [ii]), ui
+    }
+
+    function OU(ii) {
+      let {
+        controller: ui,
+        labels: Ui
+      } = ii;
+      const {
+        bits: ei,
+        presses: Ri
+      } = sU(ui), Wi = ii => function(ii, ui) {
+        return 0 !== (ii & 1 << mi.indexOf(ui))
+      }(ei, ii);
+      return (0, Qi.jsxs)("div", {
+        className: "brv-input",
+        "aria-hidden": !0,
+        children: [(0, Qi.jsx)("div", {
+          className: "brv-input-slot",
+          children: Ri.map((ii => {
+            const ui = Di(ii.code);
+            return (0, Qi.jsx)("span", {
+              className: ii.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
+              children: ii.unbound ? Ui.unboundKey(ui) : ui
+            }, vi(ii))
+          }))
+        }), (0, Qi.jsxs)("div", {
+          className: "brv-input-devices",
+          children: [(0, Qi.jsxs)("div", {
+            className: "brv-keys",
+            children: [(0, Qi.jsx)("div", {
+              className: "brv-keys-row",
+              children: (0, Qi.jsx)(YU, {
+                label: "W",
+                held: Wi("forward")
+              })
+            }), (0, Qi.jsxs)("div", {
+              className: "brv-keys-row",
+              children: [(0, Qi.jsx)(YU, {
+                label: "A",
+                held: Wi("left")
+              }), (0, Qi.jsx)(YU, {
+                label: "S",
+                held: Wi("backward")
+              }), (0, Qi.jsx)(YU, {
+                label: "D",
+                held: Wi("right")
+              })]
+            }), (0, Qi.jsxs)("div", {
+              className: "brv-keys-row",
+              children: [(0, Qi.jsx)(YU, {
+                label: "Shift",
+                held: Wi("sprint")
+              }), (0, Qi.jsx)(YU, {
+                label: "Ctrl",
+                held: Wi("crouch")
+              }), (0, Qi.jsx)(YU, {
+                label: "Space",
+                held: Wi("jump"),
+                wide: !0
+              })]
+            })]
+          }), (0, Qi.jsx)("div", {
+            className: "brv-mouse",
+            children: dU.map((ii => {
+              let {
+                action: ui,
+                className: Ui
+              } = ii;
+              return (0, Qi.jsx)("span", {
+                className: `${Ui}${Wi(ui)?" brv-key-held":""}`
+              }, ui)
+            }))
+          })]
+        })]
+      })
+    }
+    const tU = {
+      play: "Play (space)",
+      pause: "Pause (space)",
+      speed: "Playback speed",
+      skipInactive: "Skip idle",
+      fullscreen: "Fullscreen (F)",
+      tabHidden: "They switched to another tab.",
+      videoFailed: "The video couldn't load.",
+      nothingToShow: "Nothing was recorded here.",
+      videoGap: "The game's video wasn't recorded here.",
+      error: "Error",
+      graphicsCrash: "The game's graphics crashed",
+      death: "Died",
+      fps: ii => `${ii} FPS`,
+      keys: "Keys",
+      unboundKey: ii => `${ii} does nothing here`,
+      unboundKeys: ii => `${ii} did nothing`
+    };
+
+    function TU(ii) {
+      let {
+        path: ui
+      } = ii;
+      return (0, Qi.jsx)("svg", {
+        viewBox: "0 0 24 24",
+        "aria-hidden": !0,
+        children: (0, Qi.jsx)("path", {
+          d: ui
+        })
+      })
+    }
+    const qU = {
+      play: "M7 4v16l13-8z",
+      pause: "M6 4h4v16H6zm8 0h4v16h-4z",
+      fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
+    };
+
+    function hU(ii) {
+      let {
+        label: ui,
+        onClick: Ui,
+        children: ei
+      } = ii;
+      return (0, Qi.jsx)("button", {
+        type: "button",
+        className: "brv-button",
+        title: ui,
+        "aria-label": ui,
+        onClick: Ui,
+        children: ei
+      })
+    }
+
+    function gU(ii) {
+      if (!document.fullscreenEnabled) return;
+      (document.fullscreenElement === ii ? document.exitFullscreen() : ii.requestFullscreen()).catch((ii => {
+        console.warn("Couldn't toggle fullscreen.", ii)
+      }))
+    }
+
+    function rU(ii) {
+      let {
+        data: ui,
+        className: Ui,
+        autoPlay: Ri = !1,
+        options: Wi,
+        labels: mi = tU,
+        onController: li
+      } = ii;
+      const Gi = (0, ei.useRef)(null),
+        Ii = (0, ei.useRef)(null),
+        vi = (0, ei.useRef)(Wi);
+      vi.current = Wi;
+      const Si = (0, ei.useRef)(Ri);
+      Si.current = Ri;
+      const Pi = (0, ei.useRef)(li);
+      Pi.current = li;
+      const [Di, Zi] = (0, ei.useState)(null), [Xi, zi] = (0, ei.useState)(null), [di, si] = (0, ei.useState)(!0), Oi = () => {
+        si((ii => !ii))
+      };
+      (0, ei.useEffect)((() => {
+        var ii;
+        ! function(ii) {
+          if (null !== ii.getElementById(wu)) return;
+          const ui = ii.createElement("style");
+          ui.id = wu, ui.textContent = pu, ii.head.appendChild(ui)
+        }(document);
+        const Ui = new XU(Gi.current, ui, vi.current),
+          ei = Ui.subscribe(zi);
+        return Zi(Ui), null === (ii = Pi.current) || void 0 === ii || ii.call(Pi, Ui), Si.current && Ui.play(), Ii.current.focus({
+          preventScroll: !0
+        }), () => {
+          var ii;
+          ei(), Ui.destroy(), null === (ii = Pi.current) || void 0 === ii || ii.call(Pi, null)
+        }
+      }), [ui]);
+      const Ti = null !== Di && Di.input.inputRecorded,
+        qi = null === Di || null === Xi ? void 0 : Di.chapters.findLast((ii => Di.timeline.toPosition(ii.startMs) <= Xi.positionMs));
+      return (0, Qi.jsxs)("div", {
+        ref: Ii,
+        className: void 0 === Ui ? "brv-player" : `brv-player ${Ui}`,
+        tabIndex: 0,
+        onKeyDown: ii => {
+          if (ii.target instanceof HTMLSelectElement) return;
+          if (" " === ii.key && ii.target !== ii.currentTarget && ii.target instanceof HTMLButtonElement) return;
+          const ui = function(ii) {
+            let {
+              key: ui,
+              shiftKey: Ui,
+              ctrlKey: ei,
+              metaKey: Ri,
+              altKey: Wi
+            } = ii;
+            if (ei || Ri || Wi) return null;
+            const mi = Number(ui) - 1;
+            if (/^[1-9]$/.test(ui) && mi < Ei.length) return {
+              type: "setSpeed",
+              speed: Ei[mi]
+            };
+            switch (ui.toLowerCase()) {
+              case " ":
+              case "k":
+                return {
+                  type: "togglePlay"
+                };
+              case "arrowleft":
+                return {
+                  type: "seekBy", deltaMs: Ui ? -1e3 : -5e3
+                };
+              case "arrowright":
+                return {
+                  type: "seekBy", deltaMs: Ui ? 1e3 : 5e3
+                };
+              case "j":
+                return {
+                  type: "seekBy", deltaMs: -1e4
+                };
+              case "l":
+                return {
+                  type: "seekBy", deltaMs: 1e4
+                };
+              case ",":
+                return {
+                  type: "stepFrame", direction: -1
+                };
+              case ".":
+                return {
+                  type: "stepFrame", direction: 1
+                };
+              case "n":
+                return {
+                  type: "chapter", direction: Ui ? -1 : 1
+                };
+              case "s":
+                return {
+                  type: "toggleSkipInactive"
+                };
+              case "f":
+                return {
+                  type: "toggleFullscreen"
+                };
+              case "i":
+                return {
+                  type: "toggleKeys"
+                };
+              default:
+                return null
+            }
+          }(ii);
+          null !== ui && null !== Di && null !== Xi && (ii.preventDefault(), function(ii, ui, Ui, ei) {
+            switch (ui.type) {
+              case "togglePlay":
+                ii.togglePlay();
+                break;
+              case "seekBy":
+                ii.seekBy(ui.deltaMs);
+                break;
+              case "stepFrame":
+                ii.stepFrame(ui.direction);
+                break;
+              case "setSpeed":
+                ii.setSpeed(ui.speed);
+                break;
+              case "chapter":
+                ii.goToChapter(ui.direction);
+                break;
+              case "toggleSkipInactive":
+                ii.setSkipInactive(!Ui.skipInactive);
+                break;
+              case "toggleFullscreen":
+                gU(ei.root);
+                break;
+              case "toggleKeys":
+                ei.toggleKeys()
+            }
+          }(Di, ui, Xi, {
+            root: ii.currentTarget,
+            toggleKeys: Oi
+          }))
+        },
+        children: [(0, Qi.jsxs)("div", {
+          ref: Gi,
+          className: "brv-viewport",
+          onClick: () => {
+            null === Di || void 0 === Di || Di.togglePlay()
+          },
+          children: [null !== Xi && null !== Xi.notice && (0, Qi.jsx)("div", {
+            className: "brv-overlay",
+            children: mi[Xi.notice]
+          }), null !== Di && di && Ti && (0, Qi.jsx)(OU, {
+            controller: Di,
+            labels: mi
+          })]
+        }), null !== Di && null !== Xi && (0, Qi.jsxs)(Qi.Fragment, {
+          children: [(0, Qi.jsx)(ti, {
+            controller: Di,
+            frames: Di.frames,
+            input: Di.input,
+            markers: Di.markers,
+            inactiveRanges: Di.inactiveRanges,
+            videoGaps: Di.videoGaps,
+            labels: mi
+          }), Di.chapters.length > 1 && (0, Qi.jsx)("div", {
+            className: "brv-chapters",
+            children: Di.chapters.map((ii => (0, Qi.jsxs)("button", {
+              type: "button",
+              className: ii === qi ? "brv-chapter brv-chapter-current" : "brv-chapter",
+              onClick: () => {
+                Di.seekToPosition(Di.timeline.toPosition(ii.startMs))
+              },
+              children: [ii.label, " \xb7 ", Yi(ii.endMs - ii.startMs)]
+            }, ii.startMs)))
+          }), (0, Qi.jsxs)("div", {
+            className: "brv-controls",
+            children: [(0, Qi.jsx)(hU, {
+              label: Xi.playing ? mi.pause : mi.play,
+              onClick: () => {
+                Di.togglePlay()
+              },
+              children: (0, Qi.jsx)(TU, {
+                path: Xi.playing ? qU.pause : qU.play
+              })
+            }), (0, Qi.jsxs)("span", {
+              className: "brv-time",
+              children: [Yi(Xi.positionMs), " / ", Yi(Xi.durationMs)]
+            }), (0, Qi.jsx)("select", {
+              className: "brv-speed",
+              value: Xi.speed,
+              title: `${mi.speed} (1-${Ei.length})`,
+              "aria-label": mi.speed,
+              onChange: ii => {
+                Di.setSpeed(Number(ii.target.value))
+              },
+              children: Ei.map((ii => (0, Qi.jsxs)("option", {
+                value: ii,
+                children: [ii, "x"]
+              }, ii)))
+            }), (0, Qi.jsxs)("button", {
+              type: "button",
+              role: "switch",
+              className: "brv-switch",
+              "aria-checked": Xi.skipInactive,
+              title: `${mi.skipInactive} (S)`,
+              onClick: () => {
+                Di.setSkipInactive(!Xi.skipInactive)
+              },
+              children: [(0, Qi.jsx)("span", {
+                className: "brv-switch-track",
+                "aria-hidden": !0
+              }), mi.skipInactive]
+            }), Ti && (0, Qi.jsxs)("button", {
+              type: "button",
+              role: "switch",
+              className: "brv-switch",
+              "aria-checked": di,
+              title: `${mi.keys} (I)`,
+              onClick: Oi,
+              children: [(0, Qi.jsx)("span", {
+                className: "brv-switch-track",
+                "aria-hidden": !0
+              }), mi.keys]
+            }), document.fullscreenEnabled && (0, Qi.jsx)(hU, {
+              label: mi.fullscreen,
+              onClick: () => {
+                gU(Ii.current)
+              },
+              children: (0, Qi.jsx)(TU, {
+                path: qU.fullscreen
+              })
+            })]
+          })]
+        })]
+      })
+    }
+    var kU = Ui(8404);
+    const jU = ["bloxd.io", window.location.hostname];
+
+    function nU(ii) {
+      let {
+        gameAnalyticsId: ui,
+        recordingId: Ui,
+        userContext: Ri,
+        autoPlay: Wi
+      } = ii;
+      const {
+        t: mi
+      } = (0, qi.H)(), [li, Gi] = (0, ei.useState)({
+        status: "loading"
+      }), [Ii, vi] = (0, ei.useState)(0), Si = (0, ei.useMemo)((() => function(ii) {
+        return {
+          play: ii("studio:replayPlay"),
+          pause: ii("studio:replayPause"),
+          speed: ii("studio:replaySpeed"),
+          skipInactive: ii("studio:replaySkipIdle"),
+          fullscreen: ii("studio:replayFullscreen"),
+          tabHidden: ii("studio:replayTabHidden"),
+          videoFailed: ii("studio:replayVideoFailed"),
+          nothingToShow: ii("studio:replayNothingToShow"),
+          videoGap: ii("studio:replayVideoGap"),
+          error: ii("general:error"),
+          graphicsCrash: ii("studio:replayMarkerGraphicsCrash"),
+          death: ii("studio:replayMarkerDeath"),
+          fps: ui => ii("studio:replayFps", {
+            fps: ui
+          }),
+          keys: ii("studio:replayKeys"),
+          unboundKey: ui => ii("studio:replayUnboundKey", {
+            key: ui
+          }),
+          unboundKeys: ui => ii("studio:replayUnboundKeys", {
+            keys: ui
+          })
+        }
+      }(mi)), [mi]), Pi = (0, ei.useMemo)((() => ({
+        resourceHosts: jU,
+        loadTelemetryChunk: ni.D,
+        refreshUrls: async () => (0, ni.u)(await kU.d.getReplay(Ri, ui, Ui)),
+        segmentUrls: {
+          load: async ii => (await kU.d.getReplaySegmentUrls(Ri, ui, Ui, ii, [])).videoSegments,
+          maxSequences: Hi.c
+        },
+        telemetryUrls: {
+          load: async ii => (await kU.d.getReplaySegmentUrls(Ri, ui, Ui, [], ii)).telemetrySegments,
+          maxSequences: Hi.h
+        }
+      })), [ui, Ui]);
+      return (0, ei.useEffect)((() => {
+        let ii = !1;
+        return Gi({
+          status: "loading"
+        }), (0, ni.E)({
+          getReplay: () => kU.d.getReplay(Ri, ui, Ui),
+          loadDomEvents: ni.C,
+          onPreparing: () => {
+            Gi({
+              status: "preparing"
+            })
+          },
+          wait: ii => new Promise((ui => {
+            setTimeout(ui, ii)
+          })),
+          isCancelled: () => ii
+        }).then((ui => {
+          if (!ii && null !== ui) {
+            const ii = (0, ni.y)(ui.replay, ui.domEvents, (ii => mi("studio:replayVisit", {
+              number: ii
+            })));
+            Gi({
+              status: "loaded",
+              value: ii
+            })
+          }
+        })).catch((ui => {
+          console.error("Failed to load studio replay", ui), ii || Gi({
+            status: "error",
+            message: (0, ni.o)(ui, mi("studio:replayLoadFailed"))
+          })
+        })), () => {
+          ii = !0
+        }
+      }), [ui, Ui, Ii]), "loading" === li.status ? (0, Qi.jsx)("div", {
+        className: "StudioReplaysMessage",
+        children: (0, Qi.jsx)(ri.e, {})
+      }) : "preparing" === li.status ? (0, Qi.jsxs)("div", {
+        className: "StudioReplaysMessage",
+        children: [(0, Qi.jsx)(ri.e, {}), mi("studio:replayPreparing")]
+      }) : "error" === li.status ? (0, Qi.jsxs)("div", {
+        className: "StudioReplaysMessage",
+        children: [li.message, (0, Qi.jsx)(ki.U, {
+          onClick: () => {
+            vi((ii => ii + 1))
+          },
+          children: mi("general:tryAgain")
+        })]
+      }) : (0, Qi.jsx)(rU, {
+        className: "StudioReplayPlayer",
+        data: li.value,
+        labels: Si,
+        options: Pi,
+        autoPlay: Wi || Ii > 0
+      })
+    }
+
+    function VU(ii) {
+      let {
+        onPlay: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, qi.H)();
+      return (0, Qi.jsx)("button", {
+        type: "button",
+        className: "StudioReplayPlaceholder",
+        "aria-label": Ui("general:play"),
+        onClick: ui,
+        children: (0, Qi.jsx)("span", {
+          className: "StudioReplayPlaceholderPlay",
+          children: (0, Qi.jsx)(ji.e, {
+            name: "play"
+          })
+        })
+      })
+    }
+    var HU = Ui(1557);
+    const EU = ni.S.replay,
+      fU = ni.S.filters,
+      NU = ni.S.endedAt,
+      yU = {
+        newPlayers: "studio:replaysFilterNewPlayers",
+        quickQuits: "studio:replaysFilterQuickQuits",
+        neverMoved: "studio:replaysFilterNeverMoved",
+        leftAfterDying: "studio:replaysFilterLeftAfterDying",
+        unboundKeys: "studio:replaysFilterUnboundKeys",
+        lowFps: "studio:replaysFilterLowFps",
+        mobile: "studio:replaysFilterMobile",
+        chromebooks: "studio:replaysFilterChromebooks",
+        errors: "studio:replaysFilterErrors"
+      },
+      KU = {
+        mobile: "studio:replayTagMobile",
+        tablet: "studio:replayTagTablet",
+        chromebook: "studio:replayTagChromebook",
+        newPlayer: "studio:replayTagNewPlayer",
+        quickQuit: "studio:replayTagQuickQuit",
+        neverMoved: "studio:replayTagNeverMoved",
+        leftAfterDying: "studio:replayTagLeftAfterDying",
+        unboundKeys: "studio:replayTagUnboundKeys",
+        lowFps: "studio:replayTagLowFps",
+        error: "studio:replayTagError"
+      };
+
+    function cU(ii) {
+      let {
+        item: ui,
+        selected: Ui,
+        onSelect: ei
+      } = ii;
+      const {
+        t: Ri
+      } = (0, qi.H)(), mi = (0, ni.q)(ui);
+      return (0, Qi.jsxs)("button", {
+        type: "button",
+        className: Wi()("StudioReplayListItem", {
+          StudioReplayListItemSelected: Ui
+        }),
+        onClick: ei,
+        children: [(0, Qi.jsxs)("div", {
+          className: "StudioReplayListItemTop",
+          children: [(0, Qi.jsx)("span", {
+            children: (0, ni.k)(ui.startedAtMs)
+          }), (0, Qi.jsx)("span", {
+            className: "StudioReplayListItemDuration",
+            children: Yi(ui.inGameDurationMs)
+          })]
+        }), mi.length > 0 && (0, Qi.jsx)("div", {
+          className: "StudioReplayListItemTags",
+          children: mi.map((ii => (0, Qi.jsx)("span", {
+            className: Wi()("StudioReplayTag", `StudioReplayTag-${ii}`),
+            children: Ri(KU[ii])
+          }, ii)))
+        })]
+      })
+    }
+
+    function oU(ii) {
+      let {
+        gameAnalyticsId: ui,
+        userContext: Ui,
+        availability: ei
+      } = ii;
+      const {
+        t: Ri
+      } = (0, qi.H)();
+      return "on" === ei ? (0, Qi.jsx)(FU, {
+        gameAnalyticsId: ui,
+        userContext: Ui
+      }) : "failed" === ei ? (0, Qi.jsxs)("div", {
+        className: "StudioReplaysTab StudioReplaysMessage",
+        children: [(0, Qi.jsx)(ji.e, {
+          name: "face-dizzy"
+        }), Ri("studio:replaysStartFailed"), (0, Qi.jsx)(ki.U, {
+          onClick: () => {
+            Ti.c.startNow()
+          },
+          children: Ri("general:tryAgain")
+        })]
+      }) : (0, Qi.jsx)("div", {
+        className: "StudioReplaysTab StudioReplaysMessage",
+        children: (0, Qi.jsx)(ri.e, {})
+      })
+    }
+
+    function FU(ii) {
+      var ui, Ui;
+      let {
+        gameAnalyticsId: Ri,
+        userContext: mi
+      } = ii;
+      const {
+        t: li
+      } = (0, qi.H)(), Gi = function(ii, ui) {
+        const {
+          t: Ui
+        } = (0, qi.H)(), [Ri, Wi] = (0, ei.useState)({
+          status: "loading"
+        });
+        return (0, ei.useEffect)((() => {
+          let ei = !1;
+          return Wi({
+            status: "loading"
+          }), kU.d.listReplays(ui, ii).then((ii => {
+            ei || Wi({
+              status: "loaded",
+              value: ii
+            })
+          })).catch((ii => {
+            console.error("Failed to list studio replays", ii), ei || Wi({
+              status: "error",
+              message: (0, ni.o)(ii, Ui("studio:replaysLoadFailed"))
+            })
+          })), () => {
+            ei = !0
+          }
+        }), [ii]), Ri
+      }(Ri, mi), [Ii, vi] = (0, gi.m)(), Si = (0, ni.O)(Ii.get(fU)), Pi = (0, ni.K)(Ii.get(NU)), Di = Ii.get(EU), Zi = "loaded" === Gi.status ? (0, ni.e)(Gi.value.recordings, Si, Pi) : [], Xi = "loaded" === Gi.status ? (0, ni.U)(Gi.value.recordings, Zi, Di) : [], zi = null !== (ui = null !== Di && void 0 !== Di ? Di : null === (Ui = Xi[0]) || void 0 === Ui ? void 0 : Ui.recordingId) && void 0 !== ui ? ui : null, [Yi, di] = (0, ei.useState)(Di), [si, Oi] = (0, ei.useState)(!1), ti = (0, ei.useRef)(null), Ti = (0, ei.useRef)(null !== Di), Hi = (0, ei.useRef)(null);
+
+      function Ei(ii) {
+        ii === Yi && ii === zi || (Hi.current = null, Ti.current = !0, Oi(!0), di(ii), vi((ui => {
+          (0, gi.f)(ui, EU, ii)
+        }), {
+          push: !0
+        }))
+      }
+
+      function fi(ii) {
+        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        zi !== Yi && (Hi.current = zi), vi((Ui => {
+          (0, gi.f)(Ui, EU, zi), (0, gi.f)(Ui, fU, (0, ni.j)(ii)), ui && (0, gi.f)(Ui, NU, null)
+        }))
+      }
+      if ((0, ei.useEffect)((() => {
+          null !== Di && Di !== Hi.current && di(Di)
+        }), [Di]), (0, ei.useEffect)((() => {
+          Ti.current && null !== ti.current && (Ti.current = !1, ti.current.scrollIntoView({
+            block: "nearest",
+            behavior: "smooth"
+          }))
+        }), [Yi, Gi.status]), "loading" === Gi.status) return (0, Qi.jsx)("div", {
+        className: "StudioReplaysTab StudioReplaysMessage",
+        children: (0, Qi.jsx)(ri.e, {})
+      });
+      if ("error" === Gi.status) return (0, Qi.jsxs)("div", {
+        className: "StudioReplaysTab StudioReplaysMessage",
+        children: [(0, Qi.jsx)(ji.e, {
+          name: "face-dizzy"
+        }), Gi.message]
+      });
+      const {
+        recordings: Ni,
+        dailyQuota: yi
+      } = Gi.value;
+      if (0 === Ni.length) return (0, Qi.jsxs)("div", {
+        className: "StudioReplaysTab StudioReplaysMessage",
+        children: [(0, Qi.jsx)(ji.e, {
+          name: "video"
+        }), li(0 === yi ? "studio:replaysOff" : "studio:replaysEmpty")]
+      });
+      const Ki = ni.R.filter((ii => Ni.some((ui => (0, ni.I)(ui, ii))))),
+        ci = zi !== Yi;
+      return (0, Qi.jsxs)("div", {
+        className: "StudioReplaysTab",
+        children: [(0, Qi.jsxs)("div", {
+          className: "StudioReplaysToolbar",
+          children: [null !== Pi && (0, Qi.jsxs)(ki.U, {
+            active: !0,
+            onClick: () => {
+              fi(Si, !0)
+            },
+            children: [li("studio:replaysFilterEndedAt", {
+              minutes: (0, Vi.t)(Pi.minute, Pi.orLonger ? Pi.minute : 1 / 0)
+            }), (0, Qi.jsx)(ji.e, {
+              name: "xmark"
+            })]
+          }), Ki.map((ii => (0, Qi.jsx)(ki.U, {
+            active: Si.includes(ii),
+            onClick: () => {
+              ! function(ii) {
+                fi(Si.includes(ii) ? Si.filter((ui => ui !== ii)) : [...Si, ii])
+              }(ii)
+            },
+            children: li(yU[ii])
+          }, ii))), yi > 0 && (0, Qi.jsx)("span", {
+            className: "StudioReplaysQuota",
+            children: li("studio:replaysQuota", {
+              count: yi
+            })
+          })]
+        }), (0, Qi.jsxs)("div", {
+          className: "StudioReplaysBody",
+          children: [(0, Qi.jsxs)("div", {
+            className: "StudioReplaysList",
+            children: [0 === Zi.length && (0, Qi.jsxs)("div", {
+              className: "StudioReplaysListEmpty",
+              children: [li("studio:replaysNoMatch"), (0, Qi.jsx)(ki.U, {
+                onClick: () => {
+                  fi([], !0)
+                },
+                children: li("studio:replaysClearFilters")
+              })]
+            }), Xi.map((ii => (0, Qi.jsx)(cU, {
+              item: ii,
+              selected: ii.recordingId === zi,
+              onSelect: () => {
+                Ei(ii.recordingId)
+              }
+            }, ii.recordingId)))]
+          }), null !== zi && (0, Qi.jsxs)(HU.e, {
+            level: 2,
+            surface: "page",
+            ref: ti,
+            className: Wi()("StudioReplayViewer", {
+              StudioReplayViewerWaiting: ci
+            }),
+            children: [!ci && (0, Qi.jsx)(nU, {
+              gameAnalyticsId: Ri,
+              recordingId: zi,
+              userContext: mi,
+              autoPlay: si
+            }, zi), ci && (0, Qi.jsx)(VU, {
+              onPlay: () => {
+                Ei(zi)
+              }
+            })]
+          })]
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

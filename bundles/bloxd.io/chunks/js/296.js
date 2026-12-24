@@ -1,462 +1,835 @@
 export const id = 296;
-export const ids = [296];
+export const ids = [293, 296];
 export const modules = {
-  39528: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => iV,
-      c: () => lV
+  44513: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Xi,
+      e: () => Di
     });
-    var kV = FV(6291);
+    Ui(44408);
+    var ei = Ui(80),
+      Ri = Ui(1320),
+      Wi = Ui.n(Ri),
+      mi = Ui(1470),
+      li = Ui(1557),
+      Gi = Ui(42034),
+      Ii = Ui(44399),
+      vi = Ui(42056),
+      Si = Ui(44517),
+      Pi = Ui(1366);
 
-    function iV() {
-      if ("undefined" === typeof BroadcastChannel) return null;
-      const VV = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      try {
-        const GV = new BroadcastChannel(kV.k);
-        GV.postMessage({
-          stored: VV
-        }), GV.close()
-      } catch {
-        return null
-      }
-      return VV
-    }
-
-    function lV(VV) {
-      const GV = "object" === typeof VV && null !== VV ? VV.stored : null;
-      return "string" === typeof GV ? GV : null
-    }
-  },
-  39525: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => fV,
-      c: () => iV,
-      g: () => lV
-    });
-    var kV = FV(6291);
-    async function iV(VV, GV, FV) {
-      let iV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const lV = fV(await VV.getItem(kV.f, GV));
-      if (null === lV || iV()) return null;
-      const KV = await VV.getItem(kV.i, GV);
-      return iV() ? null : (await async function(VV) {
-        await Promise.all([VV.removeItem(kV.f), VV.removeItem(kV.i)])
-      }(VV).catch(FV), {
-        pack: lV,
-        source: "string" === typeof KV ? KV : null
-      })
-    }
-
-    function lV(VV) {
-      return (0, kV.s)() ? Promise.resolve(null) : iV(VV, !1, (VV => {
-        console.error("Error removing temporary texture pack: ", VV)
-      }), kV.s)
-    }
-
-    function fV(VV) {
-      if ("object" !== typeof VV || null === VV) return null;
-      const GV = VV.metaData;
-      return "object" !== typeof GV || null === GV || "string" !== typeof GV.id ? null : VV
-    }
-  },
-  55267: (VV, GV, FV) => {
-    function kV(VV) {
-      return null === VV.gameSource ? "player" : "customGame"
-    }
-    FV.d(GV, {
-      e: () => lV,
-      h: () => RV,
-      k: () => jV,
-      o: () => kV
-    });
-    const iV = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
-
-    function lV(VV) {
-      return "" === VV || "string" === typeof VV && iV.test(VV)
-    }
-
-    function fV(VV) {
-      return "object" === typeof VV && null !== VV && ("earth" === VV.type || Object.entries(VV).every((VV => {
-        let [GV, FV] = VV;
-        return "type" === GV || lV(FV)
-      })))
-    }
-    const KV = /(?:src|image|image-set|cross-fade)\(/i,
-      yV = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      IV = /url\(/gi,
-      dV = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      XV = new Set([...dV.map((VV => new URL(VV).origin)), "https://fonts.gstatic.com"]),
-      MV = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
-
-    function LV(VV) {
-      var GV, FV;
-      if (VV.includes("\\") || KV.test(VV)) return !0;
-      const kV = [...VV.matchAll(yV)];
-      return kV.length !== (null !== (GV = null === (FV = VV.match(IV)) || void 0 === FV ? void 0 : FV.length) && void 0 !== GV ? GV : 0) || !kV.every((VV => {
-        var GV, FV, kV;
-        let {
-          groups: iV
-        } = VV;
-        return function(VV) {
-          try {
-            return dV.every((GV => {
-              const FV = new URL(VV, GV);
-              return "data:" === FV.protocol || XV.has(FV.origin) || MV.has(FV.href)
-            }))
-          } catch {
-            return !1
-          }
-        }(null !== (GV = null !== (FV = null !== (kV = null === iV || void 0 === iV ? void 0 : iV.doubleQuoted) && void 0 !== kV ? kV : null === iV || void 0 === iV ? void 0 : iV.singleQuoted) && void 0 !== FV ? FV : null === iV || void 0 === iV ? void 0 : iV.unquoted) && void 0 !== GV ? GV : "")
-      }))
-    }
-
-    function jV(VV) {
-      var GV, FV, kV, iV, KV, yV, IV;
-      const dV = [...Object.values(null !== (GV = VV.textureOverrides) && void 0 !== GV ? GV : {}), ...Object.values(null !== (FV = VV.modelOverrides) && void 0 !== FV ? FV : {})],
-        XV = [...Object.values(null !== (kV = null === (iV = VV.customCss) || void 0 === iV ? void 0 : iV.fontFaces) && void 0 !== kV ? kV : {}), ...Object.values(null !== (KV = null === (yV = VV.customCss) || void 0 === yV ? void 0 : yV.classStyles) && void 0 !== KV ? KV : {})].flatMap((VV => Object.values(null !== VV && void 0 !== VV ? VV : {})));
-      return !dV.every(lV) || !Object.values(null !== (IV = VV.skyBoxes) && void 0 !== IV ? IV : {}).every(fV) || XV.some((VV => "string" === typeof VV && LV(VV)))
-    }
-
-    function RV(VV, GV) {
-      if (null === VV || "player" === GV || !jV(VV)) return VV;
-      const FV = {
-        ...VV
-      };
-      return VV.textureOverrides && (FV.textureOverrides = gV(VV.textureOverrides, lV, "texture")), VV.modelOverrides && (FV.modelOverrides = gV(VV.modelOverrides, lV, "model")), VV.skyBoxes && (FV.skyBoxes = gV(VV.skyBoxes, fV, "sky")), VV.customCss && (FV.customCss = function(VV) {
-        const GV = VV => gV(VV, (VV => "string" === typeof VV && !LV(VV)), "CSS"),
-          {
-            fontFaces: FV,
-            classStyles: kV
-          } = eV(VV) ? VV : {},
-          iV = {};
-        for (const [lV, fV] of Object.entries(eV(kV) ? kV : {})) iV[lV] = GV(fV);
-        return {
-          fontFaces: (Array.isArray(FV) ? FV : []).map(GV),
-          classStyles: iV
-        }
-      }(VV.customCss)), FV
-    }
-
-    function eV(VV) {
-      return "object" === typeof VV && null !== VV && !Array.isArray(VV)
-    }
-
-    function gV(VV, GV, FV) {
-      const kV = Object.entries(eV(VV) ? VV : {}),
-        iV = kV.filter((VV => {
-          let [, FV] = VV;
-          return !GV(FV)
-        }));
-      if (iV.length > 0) {
-        const VV = iV.map((VV => {
-          let [GV] = VV;
-          return GV
-        }));
-        console.warn(`Ignoring a custom game texture pack's ${FV} files that name another site: ${VV.join(", ")}`)
-      }
-      return Object.fromEntries(kV.filter((VV => {
-        let [, FV] = VV;
-        return GV(FV)
-      })))
-    }
-  },
-  55270: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => jV,
-      f: () => wV,
-      j: () => YV
-    });
-    var kV = FV(167),
-      iV = FV(3054),
-      lV = FV(6276),
-      fV = FV(6291),
-      KV = FV(39528),
-      yV = FV(39525),
-      IV = FV(55267),
-      dV = FV(44282),
-      XV = FV(44253),
-      MV = FV(8143);
-    const LV = {
-      pack: null,
-      gameSource: null
-    };
-    class jV {
-      constructor(VV) {
-        this.host = VV, this.ready = void 0, this.state = LV, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.jj = !1, (0, fV.m)(), this.ready = this.readStored()
-      }
-      readyWithin(VV) {
-        return Promise.race([this.ready, new Promise((GV => {
-          setTimeout(GV, VV)
-        }))])
-      }
-      current() {
-        return this.state
-      }
-      playerState() {
-        return {
-          pack: this.playerPack,
-          gameSource: null
-        }
-      }
-      onPlayerPackChange(VV) {
-        return this.ownListeners.add(VV), () => {
-          this.ownListeners.delete(VV)
-        }
-      }
-      isUsingCustomGameTexturePack(VV) {
-        return (0, XV.d)(this.state, VV)
-      }
-      setGamePackConfirm(VV) {
-        this.confirmGamePack = VV
-      }
-      subscribe(VV) {
-        return this.listeners.set(VV, null), this.ready.then((() => {
-          this.deliver(VV)
-        })), () => {
-          this.listeners.delete(VV)
-        }
-      }
-      async setPlayerPack(VV) {
-        const GV = eV(VV) ? null : VV;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(GV), this.change({
-          pack: GV,
-          gameSource: null
-        }, !1);
-        const FV = await this.storePlayerPack(GV);
-        return FV && this.announce(), FV
-      }
-      async packForGame(VV, GV, FV) {
-        let iV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== FV && void 0 !== FV ? FV : performance.now() + dV.b) - performance.now()));
-        const lV = ++this.picks,
-          fV = () => this.jj || this.picks !== lV || !iV(),
-          KV = () => {
-            this.jj || this.picks !== lV || iV() || this.usePlayerPack()
-          },
-          yV = (0, kV.j)(VV) ? (0, kV.v)(VV) : null;
-        if (null === yV) return void this.usePlayerPack();
-        let XV = null,
-          LV = null;
-        const jV = function(VV) {
-          let GV;
-          const FV = new Promise(((FV, kV) => {
-            GV = setTimeout((() => {
-              kV(new Error(`no answer in ${VV} ms`))
-            }), VV)
-          }));
-          return FV.catch((() => {})), {
-            passed: FV,
-            clear: () => {
-              clearTimeout(GV)
-            }
-          }
-        }(2e4);
-        try {
-          const VV = await Promise.race([GV.packKey(yV), jV.passed]);
-          if (null !== VV && this.onGamePack && this.state.gameSource === VV) return void KV();
-          if (null !== VV && VV === this.skippedKey) return void(this.jj || this.picks !== lV || this.usePlayerPack());
-          XV = null === VV ? null : await Promise.race([RV(yV, VV, GV), jV.passed])
-        } catch (YV) {
-          const VV = !this.jj && this.picks === lV && this.holdsOtherGamePack(yV);
-          this.host.warn(`the texture pack of ${yV} didn't load: ${VV?"the player's own shows":"the pack in play stays"}`, YV), VV && this.usePlayerPack(), KV(), LV = {
-            error: YV
-          }
-        } finally {
-          jV.clear()
-        }
-        if (null !== LV) return void(fV() || this.isUsingCustomGameTexturePack(yV) || !await this.retryAfterFailure(yV, LV.error) || fV() || await this.packForGame(VV, GV, void 0, iV));
-        if (fV()) return void KV();
-        null !== XV && (0, IV.k)(XV.pack) && (this.host.warn(`the texture pack of ${yV} names files on other sites: the player's own shows`, null), XV = null);
-        const eV = null !== XV && null !== this.playerPack && (0, MV.b)(XV.pack, this.playerPack),
-          gV = null === XV || eV || await this.confirmed(XV.pack, yV) ? null : XV.key;
-        fV() ? KV() : (null !== gV && (this.skippedKey = gV, XV = null), null === XV ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: XV.pack,
-          gameSource: XV.key
-        }, !0)))
-      }
-      endGamePack() {
-        this.picks++, this.usePlayerPack()
-      }
-      holdsOtherGamePack(VV) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(VV)
-      }
-      async confirmed(VV, GV) {
-        const FV = this.confirmGamePack;
-        if (null === FV) return !0;
-        try {
-          return await FV(VV, GV)
-        } catch (kV) {
-          return this.host.warn(`the texture pack prompt of ${GV} failed: the pack is skipped`, kV), !1
-        }
-      }
-      async retryAfterFailure(VV, GV) {
-        var FV;
-        const kV = null === (FV = this.confirmGamePack) || void 0 === FV ? void 0 : FV.failed;
-        if (void 0 === kV) return !1;
-        try {
-          return await kV(VV, GV)
-        } catch (GV) {
-          return this.host.warn(`the texture pack failure prompt of ${VV} failed: the pack is skipped`, GV), !1
-        }
-      }
-      async readPlayerPack() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== VV && this.ownAnnouncements.delete(VV)) return;
-        await this.ready;
-        const GV = this.ownChanges;
-        let FV;
-        try {
-          FV = await this.host.store.getItem(fV.e, !0)
-        } catch (iV) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", iV)
-        }
-        if (this.jj || this.ownChanges !== GV) return;
-        const kV = gV(FV);
-        (0, MV.c)(kV, this.playerPack) || (this.ownChanges++, this.setOwn(kV), this.onGamePack || this.change({
-          pack: kV,
-          gameSource: null
-        }, !1))
-      }
-      joinedWithout() {
-        this.picks++
-      }
-      dispose() {
-        this.jj = !0, this.listeners.clear()
-      }
-      async readStored() {
-        const {
-          store: VV,
-          warn: GV
-        } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, yV.c)(VV, !0, (VV => {
-          GV("the custom game's texture pack wasn't removed from storage", VV)
-        })).then((VV => {
-          this.takeOneShot(VV)
-        }), (VV => {
-          GV("the custom game's texture pack didn't read: the player's own shows", VV)
-        })), VV.getItem(fV.e, !0).then((VV => {
-          this.takeStoredOwn(VV)
-        }), (VV => {
-          GV("the stored texture pack didn't read: the default pack shows", VV), this.takeStoredOwn(null)
-        }))]), this.update()
-      }
-      takeOneShot(VV) {
-        var GV;
-        null === VV || this.jj || this.changes > 0 || this.picks > 0 || ((0, IV.k)(VV.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: VV.pack,
-          gameSource: null !== (GV = VV.source) && void 0 !== GV ? GV : ""
-        }))
-      }
-      takeStoredOwn(VV) {
-        if (this.playerPicked || this.jj) return;
-        if (this.ownChanges++, this.setOwn(gV(VV)), this.onGamePack) return;
-        const GV = {
-          pack: this.playerPack,
-          gameSource: null
-        };
-        0 === this.changes ? this.state = GV : this.change(GV, !1)
-      }
-      async update() {
-        const VV = this.playerPack,
-          GV = null === VV || void 0 === VV ? void 0 : VV.metaData.id;
-        if (!VV || !GV || !this.host.fetchLatest || GV === iV.d || GV === iV.r.CUSTOM) return;
-        const FV = iV.u[GV];
-        if (void 0 === FV || VV.metaData.version >= FV) return;
-        let kV;
-        try {
-          kV = gV(await this.host.fetchLatest(GV))
-        } catch (lV) {
-          return void this.host.warn(`texture pack ${GV} didn't update to version ${FV}`, lV)
-        }
-        null === kV || this.jj || this.playerPack !== VV || (this.ownChanges++, this.setOwn(kV), this.onGamePack || this.change({
-          pack: kV,
-          gameSource: null
-        }, !1), await this.storePlayerPack(kV) && this.announce())
-      }
-      announce() {
-        const VV = (0, KV.b)();
-        null !== VV && this.ownAnnouncements.add(VV)
-      }
-      setOwn(VV) {
-        this.playerPack = VV;
-        for (const FV of [...this.ownListeners]) try {
-          FV()
-        } catch (GV) {
-          this.host.warn("a texture pack listener threw", GV)
-        }
-      }
-      usePlayerPack() {
-        this.onGamePack && this.change({
-          pack: this.playerPack,
-          gameSource: null
-        }, !1)
-      }
-      async storePlayerPack(VV) {
-        try {
-          return null === VV ? (await this.host.store.removeItem(fV.e), !0) : await this.host.store.setItem(fV.e, VV)
-        } catch (GV) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", GV), !1
-        }
-      }
-      change(VV, GV) {
-        if (!this.jj) {
-          this.changes++, this.onGamePack = GV, this.state = VV;
-          for (const VV of [...this.listeners.keys()]) this.deliver(VV)
-        }
-      }
-      deliver(VV) {
-        if (!this.jj && this.listeners.has(VV) && this.listeners.get(VV) !== this.state) {
-          this.listeners.set(VV, this.state);
-          try {
-            VV(this.state)
-          } catch (GV) {
-            this.host.warn("a texture pack listener threw", GV)
-          }
-        }
-      }
-    }
-    async function RV(VV, GV, FV) {
-      const kV = (0, yV.b)(await FV.fetchPack(GV));
-      if (null !== kV) return {
-        pack: kV,
-        key: GV
-      };
-      const iV = await FV.packKey(VV);
-      if (null === iV) return null;
-      const lV = (0, yV.b)(await FV.fetchPack(iV));
-      if (null === lV) throw new Error(`no texture pack at ${iV}`);
-      return {
-        pack: lV,
-        key: iV
-      }
-    }
-
-    function eV(VV) {
-      return null === VV || VV.metaData.id === iV.d
-    }
-
-    function gV(VV) {
-      const GV = (0, yV.b)(VV);
-      return eV(GV) ? null : GV
-    }
-    async function YV(VV) {
-      let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lV.b;
-      if (null === VV.pack) return null;
+    function Di() {
       const {
-        packAssets: kV
-      } = await FV.e(61).then((() => FV(66233)));
-      return kV(VV, GV)
-    }
-
-    function wV(VV) {
-      const GV = (0, fV.w)();
-      return null === GV ? () => {} : (GV.onmessage = GV => {
-        VV.readPlayerPack((0, KV.c)(GV.data))
-      }, () => {
-        GV.close()
+        t: ii
+      } = (0, mi.H)();
+      return (0, Pi.jsx)("span", {
+        className: "AchievementUnverifiedBadge",
+        title: ii("achievements:unverifiedHint"),
+        children: ii("achievements:unverified")
       })
     }
-  }
+
+    function Zi(ii) {
+      let {
+        snapshot: ui
+      } = ii;
+      const {
+        t: Ui,
+        selectedLanguage: ei
+      } = (0, mi.H)(), Ri = ei.code, li = (0, Si.h)(ui);
+      return (0, Pi.jsxs)("div", {
+        className: "AchievementCreatorGames",
+        children: [(0, Pi.jsx)("p", {
+          className: "AchievementCreatorGamesNotice",
+          children: 0 === li.length ? Ui("achievements:creatorGamesEmpty") : Ui((0, vi._)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), li.map((ii => (0, Pi.jsxs)("section", {
+          className: Wi()("AchievementCreatorGame", {
+            Current: ii.current
+          }),
+          children: [(0, Pi.jsxs)("div", {
+            className: "AchievementCreatorGameHeading",
+            children: [(0, Pi.jsx)("span", {
+              className: "AchievementCreatorGameName",
+              children: ii.name
+            }), (0, Pi.jsx)(Di, {}), (0, Pi.jsx)("span", {
+              className: "AchievementCreatorGameCount",
+              children: null === ii.total ? Ui("achievements:creatorUnlockedCount", {
+                count: ii.unlocked.toLocaleString(Ri)
+              }) : Ui("achievements:unlockedCount", {
+                unlocked: ii.unlocked.toLocaleString(Ri),
+                total: ii.total.toLocaleString(Ri)
+              })
+            })]
+          }), ii.achievements.map((ii => (0, Pi.jsx)(Qi, {
+            view: ii
+          }, ii.key)))]
+        }, ii.scope)))]
+      })
+    }
+    const Xi = (0, ei.memo)((function(ii) {
+      let {
+        snapshot: ui
+      } = ii;
+      const {
+        t: Ui
+      } = (0, mi.H)();
+      return 0 === (0, Si.h)(ui).length ? null : (0, Pi.jsxs)("section", {
+        className: "AchievementCreatorGamesSection",
+        children: [(0, Pi.jsx)("h3", {
+          className: "AchievementCreatorGamesSectionTitle",
+          children: Ui("achievements:creatorGames")
+        }), (0, Pi.jsx)(Zi, {
+          snapshot: ui
+        })]
+      })
+    }));
+
+    function Qi(ii) {
+      let {
+        view: ui
+      } = ii;
+      const {
+        t: Ui,
+        selectedLanguage: ei
+      } = (0, mi.H)(), Ri = null === ui.unlockedAt;
+      return (0, Pi.jsxs)(li.e, {
+        level: 2,
+        surface: Ri ? "panel" : "card",
+        className: Wi()("AchievementRow", {
+          Locked: Ri
+        }),
+        children: [(0, Pi.jsx)(Gi.c, {
+          className: "AchievementRowIcon",
+          scope: ui.scope,
+          id: ui.id,
+          locked: Ri
+        }), (0, Pi.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, Pi.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: ui.title
+          }), (0, Pi.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: ui.description
+          }), (0, Pi.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [ui.progress && (0, Pi.jsx)(Ii.d, {
+              value: ui.progress.value,
+              target: ui.progress.target
+            }), null !== ui.unlockedAt && (0, Pi.jsx)("span", {
+              children: Ui("achievements:unlockedOn", {
+                date: (0, vi.e)(ei.code, ui.unlockedAt)
+              })
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  44410: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Gi,
+      g: () => li
+    });
+    var ei = Ui(4729),
+      Ri = Ui(1470),
+      Wi = Ui(42056),
+      mi = Ui(1366);
+
+    function li(ii) {
+      return `AchievementDifficulty-${ii}`
+    }
+
+    function Gi(ii) {
+      let {
+        difficulty: ui,
+        labelShown: Ui = !0
+      } = ii;
+      const {
+        t: Gi
+      } = (0, Ri.H)(), Ii = ei.d.indexOf(ui) + 1;
+      return (0, mi.jsxs)("span", {
+        className: `AchievementDifficultyPips ${li(ui)}`,
+        children: [(0, mi.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: ei.d.map(((ii, ui) => (0, mi.jsx)("span", {
+            className: ui < Ii ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, ii)))
+        }), (0, mi.jsx)("span", {
+          className: Ui ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, Wi.o)(Gi, ui)
+        })]
+      })
+    }
+  },
+  44399: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => li
+    });
+    var ei = Ui(1320),
+      Ri = Ui.n(ei),
+      Wi = Ui(1470),
+      mi = Ui(1366);
+
+    function li(ii) {
+      let {
+        value: ui,
+        target: Ui,
+        compact: ei = !1
+      } = ii;
+      const {
+        t: li,
+        selectedLanguage: Gi
+      } = (0, Wi.H)(), Ii = li("achievements:progress", {
+        value: ui.toLocaleString(Gi.code),
+        target: Ui.toLocaleString(Gi.code)
+      });
+      return (0, mi.jsxs)("div", {
+        className: Ri()("AchievementProgress", {
+          Compact: ei
+        }),
+        children: [(0, mi.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": Ui,
+          "aria-valuenow": ui,
+          "aria-valuetext": Ii,
+          children: (0, mi.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*ui/Ui)}%`
+            }
+          })
+        }), (0, mi.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: Ii
+        })]
+      })
+    }
+  },
+  54727: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => Mi
+    });
+    var ei = Ui(80),
+      Ri = Ui(476),
+      Wi = Ui(22),
+      mi = Ui(1329),
+      li = Ui(1347),
+      Gi = Ui(44385),
+      Ii = Ui(2209),
+      vi = Ui(44390);
+
+    function Si(ii) {
+      switch (ii.kind) {
+        case "unlock":
+          return [ii.event.key];
+        case "moreUnlocks":
+          return ii.events.map((ii => ii.key));
+        case "backfill":
+          return ii.backfill.keys;
+        case "claimed":
+          return ii.claimed.keys
+      }
+    }
+
+    function Pi(ii, ui) {
+      return "moreUnlocks" === ii.kind && "moreUnlocks" === ui.kind ? {
+        kind: "moreUnlocks",
+        events: [...ii.events, ...ui.events]
+      } : "claimed" === ii.kind && "claimed" === ui.kind ? {
+        kind: "claimed",
+        claimed: (0, vi.h)(ii.claimed, ui.claimed)
+      } : null
+    }
+    var Di = Ui(2226),
+      Zi = (Ui(42023), Ui(1320)),
+      Xi = Ui.n(Zi),
+      Qi = Ui(159),
+      zi = Ui(4724),
+      Yi = Ui(42039),
+      di = Ui(4729),
+      si = Ui(1470),
+      Oi = Ui(3064),
+      ti = Ui(3071),
+      Ti = Ui(44376),
+      qi = Ui(44531),
+      gi = Ui(44513),
+      ri = Ui(42034),
+      ki = Ui(44410),
+      ji = Ui(42056),
+      ni = Ui(44517),
+      Vi = Ui(4050),
+      Hi = Ui(1366);
+
+    function Ei(ii, ui) {
+      var Ui;
+      const ei = null !== (Ui = (0, Qi.e)(ui.companions, ii)) && void 0 !== Ui ? Ui : null,
+        Ri = (0, ni.e)(ui, ii);
+      if (Ri) {
+        const {
+          scope: ui,
+          id: Ui,
+          title: Wi,
+          description: mi,
+          gameName: li
+        } = Ri;
+        return {
+          key: ii,
+          scope: ui,
+          id: Ui,
+          title: Wi,
+          description: mi,
+          difficulty: "easy",
+          claimXp: 0,
+          reward: null,
+          creatorGameName: li,
+          companion: ei
+        }
+      }
+      const Wi = (0, zi.k)(ii),
+        mi = Yi.g.getDefinition(ii);
+      return Wi && mi ? {
+        key: ii,
+        scope: Wi.scope,
+        id: Wi.name,
+        title: mi.title,
+        description: mi.description,
+        difficulty: (0, di.R)(mi),
+        claimXp: (0, di.fb)(mi),
+        reward: Yi.g.getReward(ii),
+        creatorGameName: null,
+        companion: ei
+      } : (console.warn(`No achievement ${ii} to announce`), null)
+    }
+
+    function fi(ii) {
+      return ii.reduce(((ii, ui) => di.d.indexOf(ui.difficulty) > di.d.indexOf(ii.difficulty) ? ui : ii))
+    }
+
+    function Ni(ii) {
+      return ii.filter((ii => null !== ii && "" !== ii)).join(" \xb7 ")
+    }
+
+    function yi(ii, ui, Ui, ei, Ri, Wi) {
+      const mi = ei.length.toLocaleString(ui);
+      if ("claimed" === Ui.kind) {
+        const Ri = Ni((0, ji.V)(ii, ui, Ui.claimed.xp, Ui.claimed.rewards)),
+          Wi = "" === Ri ? null : Ri;
+        return 1 === ei.length ? {
+          name: ei[0].title,
+          happened: ii("achievements:toastClaimedOne"),
+          gains: Wi,
+          description: null
+        } : {
+          name: ii("achievements:toastClaimedMany", {
+            count: mi
+          }),
+          happened: null,
+          gains: Wi,
+          description: null
+        }
+      }
+      const li = function(ii, ui, Ui, ei) {
+          const Ri = Ui.filter((ii => ei.unclaimed.includes(ii.key)));
+          let Wi = 0;
+          for (const Ii of Ri) Wi += Ii.claimXp;
+          const mi = ii => ei.rewardScopes.includes(ii.scope),
+            [li] = Ri;
+          if (1 === Ri.length && li.reward && !mi(li)) return (0, ji.P)(ii, ui, Wi, [li.reward], li.scope);
+          const Gi = (0, vi.k)(Ri.map((ii => mi(ii) ? ii.reward : null)));
+          return (0, ji.P)(ii, ui, Wi, Gi, null)
+        }(ii, ui, ei, Ri),
+        Gi = Wi && null !== li ? ii("achievements:toastToClaim", {
+          what: li
+        }) : li;
+      if ("backfill" === Ui.kind) return {
+        name: (0, ji.L)(ii, ui, Ui.backfill.scope, Ui.backfill.keys),
+        happened: null,
+        gains: Gi,
+        description: null
+      };
+      if ("unlock" === Ui.kind || 1 === ei.length) {
+        const [ui] = ei;
+        if (null !== ui.creatorGameName) return {
+          name: ui.title,
+          happened: (0, Hi.jsxs)(Hi.Fragment, {
+            children: [(0, Hi.jsx)(gi.e, {}), Ni([ii("achievements:toastCreator"), ui.creatorGameName])]
+          }),
+          gains: null,
+          description: ui.description
+        };
+        const Ui = null === ui.companion ? ii("achievements:toastUnlocked") : ii("achievements:toastUnlockedWith", {
+          name: ui.companion
+        });
+        return {
+          name: ui.title,
+          happened: (0, Hi.jsxs)(Hi.Fragment, {
+            children: [(0, Hi.jsx)(ki.e, {
+              difficulty: ui.difficulty,
+              labelShown: !1
+            }), Ui]
+          }),
+          gains: Gi,
+          description: `${(0,ji.B)(ii,ui.scope)} \xb7 ${ui.description}`
+        }
+      }
+      return {
+        name: ii("achievements:toastMoreUnlocked", {
+          count: mi
+        }),
+        happened: null,
+        gains: Gi,
+        description: null
+      }
+    }
+
+    function Ki(ii, ui) {
+      return "claimed" !== ii.kind && Si(ii).some((ii => ui.claimable.includes(ii)))
+    }
+
+    function ci(ii) {
+      const ui = function(ii, ui) {
+        const Ui = Si(ii).flatMap((ii => {
+          var Ui;
+          return ui.claimable.includes(ii) && null !== (Ui = Ei(ii, ui)) && void 0 !== Ui ? Ui : []
+        }));
+        return Ui.length > 0 ? fi(Ui).key : null
+      }(ii, Gi.achievementClientState.getSnapshot());
+      null !== ui && (0, qi.i)(ui), mi.h.openPageOver(Ri.J)
+    }
+    var oi = Ui(1390),
+      Fi = Ui(1148),
+      xi = Ui(4716);
+    (0, Di.g)({
+      View: function(ii) {
+        let {
+          toastKey: ui,
+          card: Ui,
+          showKeys: Ri,
+          hide: Wi
+        } = ii;
+        const {
+          t: mi,
+          selectedLanguage: li
+        } = (0, si.H)(), Gi = (0, Ti.f)(), vi = Ki(Ui, Gi);
+        (0, ei.useEffect)((() => {
+          Ri && vi && Ii.h.noteActionShown(ui, ti.F)
+        }), [ui, Ui, Ri, vi]);
+        const Pi = Si(Ui).flatMap((ii => {
+          var ui;
+          return null !== (ui = Ei(ii, Gi)) && void 0 !== ui ? ui : []
+        }));
+        if (0 === Pi.length) return null;
+        const Di = fi(Pi),
+          {
+            name: Zi,
+            happened: Qi,
+            gains: zi,
+            description: Yi
+          } = yi(mi, li.code, Ui, Pi, Gi, vi);
+        return (0, Hi.jsxs)(Vi.b, {
+          className: Xi()("NotificationToastNamed AchievementNotificationToast", (0, ki.g)(Di.difficulty)),
+          children: [(0, Hi.jsx)("div", {
+            className: "NotificationToastIcon",
+            children: (0, Hi.jsx)(ri.c, {
+              className: "AchievementNotificationToastIcon",
+              scope: Di.scope,
+              id: Di.id,
+              locked: !1
+            })
+          }), (0, Hi.jsxs)("div", {
+            className: "NotificationToastText",
+            title: null !== Yi && void 0 !== Yi ? Yi : void 0,
+            children: [(0, Hi.jsx)("div", {
+              className: "NotificationToastName",
+              children: Zi
+            }), [{
+              line: Qi,
+              phoneHidden: !1
+            }, {
+              line: zi,
+              phoneHidden: null !== Qi
+            }].map(((ii, ui) => {
+              let {
+                line: Ui,
+                phoneHidden: ei
+              } = ii;
+              return Ui && (0, Hi.jsx)("div", {
+                className: Xi()("NotificationToastStatus", {
+                  AchievementNotificationToastPhoneHidden: ei
+                }),
+                children: (0, Hi.jsx)("span", {
+                  children: Ui
+                })
+              }, ui)
+            }))]
+          }), (0, Hi.jsx)(Oi.c, {
+            action: vi ? {
+              label: mi("achievements:toastShow"),
+              answersToY: !0,
+              analyticsClick: {
+                id: "achievements.toast_show",
+                value: "click"
+              },
+              onClick: () => {
+                ci(Ui), Wi()
+              }
+            } : null,
+            showKeys: Ri,
+            hide: Wi
+          })]
+        })
+      },
+      isClaimable: ii => Ki(ii, Gi.achievementClientState.getSnapshot()),
+      show: ci
+    });
+    const ai = 5e3,
+      Ai = new class {
+        constructor(ii) {
+          this.options = ii, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.KD = [], this.isFeedScheduled = !1
+        }
+        attach(ii) {
+          var ui = this;
+          const Ui = [ii.onUnlock((ii => {
+              this.push(ii)
+            })), ii.onBackfill((ii => {
+              this.pushBackfill(ii)
+            })), ii.onClaimed((ii => {
+              this.pushClaimed(ii)
+            })), ii.subscribe((() => {
+              !0 === ii.getSnapshot().hidden && this.clear()
+            })), Ii.h.addListener((() => {
+              this.scheduleFeed()
+            }))],
+            ei = this.KD.splice(0);
+          if (!0 !== ii.getSnapshot().hidden)
+            for (const Ri of ei) this.announceAgain(Ri);
+          return function() {
+            let ii = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            for (const ui of Ui) ui();
+            const ei = [...ui.waiting, ...ui.pending.map((ii => ({
+              kind: "unlock",
+              event: ii
+            })))];
+            ui.clear(), ui.KD = ii ? ei : []
+          }
+        }
+        setHeld(ii) {
+          this.isHeld = ii, this.feed()
+        }
+        achievementsMenuOpened() {
+          this.pending = [], this.waiting = this.waiting.filter((ii => "claimed" === ii.kind)), Ii.h.hideAchievements((ii => "claimed" !== ii.kind))
+        }
+        push(ii) {
+          this.pending.push(ii), this.flushTimeout ??= setTimeout((() => {
+            this.flushTimeout = null, this.flush()
+          }), 250)
+        }
+        pushBackfill(ii) {
+          !this.options.isAchievementsMenuOpen() && ii.keys.some(this.options.isAnnounceable) && this.enqueue({
+            kind: "backfill",
+            backfill: ii
+          })
+        }
+        pushClaimed(ii) {
+          ii.keys.some(this.options.isAnnounceable) && this.enqueue({
+            kind: "claimed",
+            claimed: ii
+          })
+        }
+        announceAgain(ii) {
+          switch (ii.kind) {
+            case "unlock":
+              this.push(ii.event);
+              break;
+            case "moreUnlocks":
+              for (const ui of ii.events) this.push(ui);
+              break;
+            case "backfill":
+              this.pushBackfill(ii.backfill);
+              break;
+            case "claimed":
+              this.pushClaimed(ii.claimed)
+          }
+        }
+        clear() {
+          null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], Ii.h.hideAchievements((() => !0))
+        }
+        flush() {
+          const ii = this.pending.filter((ii => {
+            var ui, Ui, ei;
+            return this.options.isAnnounceable(ii.key) && (null === (ui = null === (Ui = (ei = this.options).announcesUnlock) || void 0 === Ui ? void 0 : Ui.call(ei, ii.key)) || void 0 === ui || ui)
+          }));
+          if (this.pending = [], !this.options.isAchievementsMenuOpen())
+            for (const ui of ii) {
+              const ii = this.getCards(),
+                Ui = ii.filter((ii => "unlock" === ii.kind)).length < 3 && !ii.some((ii => "moreUnlocks" === ii.kind));
+              this.enqueue(Ui ? {
+                kind: "unlock",
+                event: ui
+              } : {
+                kind: "moreUnlocks",
+                events: [ui]
+              })
+            }
+        }
+        getCards() {
+          return [...this.getShownCards(), ...this.waiting]
+        }
+        getShownCards() {
+          return Ii.h.getToasts().flatMap((ii => "achievement" === ii.kind ? [ii.card] : []))
+        }
+        enqueue(ii) {
+          for (const [ui, Ui] of this.waiting.entries()) {
+            const ei = Pi(Ui, ii);
+            if (ei) return void(this.waiting[ui] = ei)
+          }
+          this.waiting.push(ii), this.feed()
+        }
+        scheduleFeed() {
+          this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
+            this.isFeedScheduled = !1, this.feed()
+          })))
+        }
+        feed() {
+          if (!this.isHeld && (this.waiting = this.waiting.filter((ii => !!Si(ii).some(this.options.isAnnounceable) && !Ii.h.joinAchievement((ui => Pi(ui, ii))))), !this.options.isAchievementsMenuOpen()))
+            for (; this.waiting.length > 0 && Ii.h.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
+              const [ii, ...ui] = this.waiting;
+              this.waiting = ui, Ii.h.showAchievement("moreUnlocks" === ii.kind && 1 === ii.events.length ? {
+                kind: "unlock",
+                event: ii.events[0]
+              } : ii)
+            }
+        }
+      }({
+        isAchievementsMenuOpen: () => (0, li.k)(mi.h.stack(), Ri.J),
+        isAnnounceable: ii => null !== Ei(ii, Gi.achievementClientState.getSnapshot()),
+        announcesUnlock: xi.f,
+        getShownLimit: () => Wi.c.get("isTouchScreen") ? 2 : 3
+      });
+
+    function Mi() {
+      const {
+        loadingOverlayVisible: ii,
+        menuStack: ui,
+        deathScreenShown: Ui
+      } = (0, Wi.j)(["loadingOverlayVisible", "menuStack", "deathScreenShown"]), mi = function(ii) {
+        const ui = (0, Fi.n)(oi.v) && ii,
+          [Ui, Ri] = (0, ei.useState)(!1);
+        return (0, ei.useEffect)((() => {
+          if (!ui) return void Ri(!1);
+          const ii = setTimeout((() => {
+            Ri(!0)
+          }), ai);
+          return () => {
+            clearTimeout(ii)
+          }
+        }), [ui]), ui && !Ui
+      }(Ui), Ii = (0, li.k)(ui, Ri.J);
+      (0, ei.useEffect)((() => {
+        Ai.setHeld(ii || Ii || mi)
+      }), [ii, Ii, mi]);
+      const vi = (0, ei.useRef)(mi);
+      return vi.current = mi, (0, ei.useEffect)((() => {
+        const ii = Ai.attach(Gi.achievementClientState);
+        return () => {
+          ii(vi.current)
+        }
+      }), []), (0, ei.useEffect)((() => {
+        Ii && Ai.achievementsMenuOpened()
+      }), [Ii]), null
+    }
+  },
+  44376: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Si,
+      f: () => Ii,
+      g: () => Di
+    });
+    var ei = Ui(80),
+      Ri = Ui(44385);
+
+    function Wi(ii) {
+      let {
+        achRarities: ui
+      } = ii;
+      return new Map(Object.entries(ui).map((ii => {
+        let [ui, {
+          achPercent: Ui,
+          achTier: ei
+        }] = ii;
+        return [ui, {
+          percent: Ui,
+          tier: ei
+        }]
+      })))
+    }
+    var mi = Ui(1996),
+      li = Ui(1399),
+      Gi = Ui(22);
+
+    function Ii() {
+      const [ii, ui] = (0, ei.useState)((() => Ri.achievementClientState.getSnapshot()));
+      return (0, ei.useEffect)((() => (ui(Ri.achievementClientState.getSnapshot()), Ri.achievementClientState.subscribe((() => {
+        ui(Ri.achievementClientState.getSnapshot())
+      })))), []), ii
+    }
+    const vi = new class {
+      constructor(ii) {
+        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = ii, this.now = ui, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(ii) {
+        return this.listeners.add(ii), () => {
+          this.listeners.delete(ii)
+        }
+      }
+      load() {
+        const ii = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && ii - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ii, this.fetchRarities().then((ii => {
+          this.mocked || this.set(Wi(ii))
+        }), (ii => {
+          console.error("Failed to load achievement rarities", ii)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(ii) {
+        this.mocked = !0, this.set(Wi(ii))
+      }
+      set(ii) {
+        this.rarities = ii;
+        for (const ui of this.listeners) ui()
+      }
+    }((async () => mi.d.makeSocialApiRequest("/social/get-achievement-rarity", await li.userContextManager.getCurrentUserContext())));
+
+    function Si() {
+      const [ii, ui] = (0, ei.useState)((() => vi.get()));
+      return (0, ei.useEffect)((() => (vi.load(), ui(vi.get()), vi.subscribe((() => {
+        ui(vi.get())
+      })))), []), ii
+    }
+    const Pi = (0, ei.createContext)(null);
+
+    function Di() {
+      const ii = (0, ei.useContext)(Pi),
+        {
+          gameState: ui
+        } = (0, Gi.j)(["gameState"]),
+        {
+          hasRecord: Ui
+        } = Ii();
+      return null !== ii && void 0 !== ii ? ii : "inGame" === ui && Ui
+    }
+  },
+  44531: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => li,
+      f: () => mi,
+      i: () => Wi
+    });
+    const ei = 5e3;
+    let Ri = null;
+
+    function Wi(ii) {
+      Ri = {
+        key: ii,
+        atMs: performance.now()
+      }
+    }
+
+    function mi() {
+      return Ri && performance.now() - Ri.atMs < ei ? Ri.key : null
+    }
+
+    function li() {
+      Ri = null
+    }
+  },
+  44517: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => mi,
+      h: () => Wi
+    });
+    var ei = Ui(4724);
+
+    function Ri(ii, ui) {
+      let Ui = 0;
+      for (const Wi in ii.unlocks) {
+        var Ri;
+        (null === (Ri = (0, ei.k)(Wi)) || void 0 === Ri ? void 0 : Ri.scope) === ui && Ui++
+      }
+      return Ui
+    }
+
+    function Wi(ii) {
+      const {
+        creatorSet: ui
+      } = ii, Ui = [];
+      if (ui) {
+        const {
+          scope: Wi,
+          name: mi
+        } = ui.game, li = ui.achievements.map((ui => {
+          const Ui = (0, ei.c)(Wi, ui.id),
+            Ri = Object.hasOwn(ii.unlocks, Ui) ? ii.unlocks[Ui] : null,
+            mi = Object.hasOwn(ii.counters, Ui) ? ii.counters[Ui] : 0;
+          return {
+            key: Ui,
+            scope: Wi,
+            id: ui.id,
+            title: ui.title,
+            description: ui.description,
+            unlockedAt: Ri,
+            progress: null === Ri && void 0 !== ui.target ? {
+              value: Math.min(mi, ui.target),
+              target: ui.target
+            } : null
+          }
+        }));
+        Ui.push({
+          scope: Wi,
+          name: mi,
+          current: !0,
+          unlocked: Ri(ii, Wi),
+          total: li.length,
+          achievements: [...li.filter((ii => null !== ii.unlockedAt)), ...li.filter((ii => null === ii.unlockedAt))]
+        })
+      }
+      for (const ei of ii.creatorGames) ei.scope !== (null === ui || void 0 === ui ? void 0 : ui.game.scope) && Ui.push({
+        scope: ei.scope,
+        name: ei.name,
+        current: !1,
+        unlocked: Ri(ii, ei.scope),
+        total: null,
+        achievements: []
+      });
+      return Ui
+    }
+
+    function mi(ii, ui) {
+      const Ui = (0, ei.k)(ui);
+      if (!Ui || !(0, ei.g)(Ui.scope)) return null;
+      const [Ri] = Wi(ii), mi = null !== Ri && void 0 !== Ri && Ri.current && Ri.scope === Ui.scope ? Ri.achievements.find((ii => ii.key === ui)) : void 0;
+      return mi ? {
+        ...mi,
+        gameName: Ri.name
+      } : null
+    }
+  },
+  39455: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => ei
+    });
+    const ei = 10
+  },
+  44408: () => {}
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

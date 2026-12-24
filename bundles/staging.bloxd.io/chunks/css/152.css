@@ -1,277 +1,618 @@
-.StudioPage {
+.SchematicPage {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
-  margin: 0 auto;
-  max-width: 100rem;
-  padding-bottom: 4rem
+  position: relative;
+  width: 100%
 }
 
-.StudioPage .StudioPageHeader {
+.SchematicPage>* {
+  flex-shrink: 0
+}
+
+.SchematicPage.SchematicPagePopupVariant {
+  height: 70rem;
+  overflow-x: hidden;
+  overflow-y: auto
+}
+
+.SchematicPage .SchematicPageBody {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  width: 100%
+}
+
+.SchematicPage .SchematicPageBody>* {
+  flex-shrink: 0
+}
+
+.SchematicPage .BackButton {
+  font-size: 1.5rem
+}
+
+.SchematicPage .PublishingPolicyLink {
+  align-self: flex-start
+}
+
+.SchematicPage .ButtonBody .fa-info-circle {
+  color: #d2d2d2
+}
+
+.SchematicPage .SchematicPageName {
+  font-size: 1.4rem;
+  font-weight: 700;
+  width: 22rem
+}
+
+.SchematicPage .SchematicPageDescription,
+.SchematicPage .SchematicPageName {
+  box-shadow: none;
+  box-sizing: border-box;
+  padding: .25rem .75rem;
+  text-align: start
+}
+
+.SchematicPage .SchematicPageDescription {
+  color: #d2d2d2;
+  font-size: 1.2rem;
+  font-weight: 600;
+  height: 4rem;
+  max-height: 4rem;
+  max-width: 100%;
+  min-height: 4rem;
+  min-width: 100%;
+  width: 100%
+}
+
+.SchematicPage .SchematicPageFooter {
   align-items: center;
+  background-color: #2e3a66;
+  bottom: 0;
+  box-sizing: border-box;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .75rem;
+  justify-content: flex-end;
+  padding: 1rem;
+  position: sticky;
+  width: 100%
+}
+
+.SchematicPage .SchematicPageFooterStatus {
+  align-items: center;
+  color: #ffb914;
+  display: flex;
+  font-weight: 700;
+  gap: .4rem;
+  margin-right: auto
+}
+
+.SchematicPage .SchematicPageFooterNotice {
+  background-color: rgba(255, 185, 20, .15);
+  border: 1px solid #ffb914;
+  box-sizing: border-box;
+  color: #ffce5b;
+  font-size: .95rem;
+  font-weight: 600;
+  margin-right: auto;
+  padding: .6rem .9rem
+}
+
+.SchematicPage .SchematicPageFooterStatusDot {
+  background-color: #ffb914;
+  flex-shrink: 0;
+  height: .45rem;
+  width: .45rem
+}
+
+.SchematicPage .GameCategoryPicker {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem
+}
+
+.SchematicPage .GameCategoryPicker .GameCategoryGroup .Dropdown-placeholder {
+  width: 10rem
+}
+
+.SchematicPage .SaveChangesButton {
+  display: inline-block;
+  flex-shrink: 0
+}
+
+.SchematicPage .SaveChangesButton .SaveChangesButtonBodyHidden {
+  visibility: hidden
+}
+
+.SchematicPage .SaveChangesButton .LogoLoader {
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.BloxdForm .SectionTitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  padding-bottom: .5rem;
+  text-align: left
+}
+
+.BloxdForm .SectionBody {
+  --boxEdgeColour: #2e3a66;
+  align-items: center;
+  border-width: 2px;
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: space-between
-}
-
-.StudioPage .StudioPageHeader .StudioPageTitle {
-  font-size: 2rem;
-  margin: 0
-}
-
-.StudioPageLoader {
-  display: flex;
-  justify-content: center;
-  padding: 4rem 0
-}
-
-.StudioPageMessage {
-  color: #d2d2d2;
-  font-size: max(1.2rem, 13px);
-  padding: 4rem 0;
-  text-align: center
-}
-
-.StudioPage.StudioMonetise {
-  max-width: 62rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 1.8rem 1.6rem 1.6rem;
+  gap: .5rem;
+  padding: .5rem;
   position: relative
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding {
-    gap: .8rem;
-    padding: 1.4rem .8rem .8rem
-  }
+.BloxdForm .SectionBody.SectionBodyHasWarning {
+  --boxEdgeColour: #ffb914;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0
 }
 
-.StudioMonetise .StudioMonetiseOnboarding:before {
-  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d);
-  content: "";
-  height: .35rem;
+.BloxdForm .SectionBody .SectionBodyOverlay {
+  align-items: center;
+  background-color: transparent;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  justify-content: center;
   left: 0;
+  pointer-events: none;
   position: absolute;
   right: 0;
-  top: 0
+  top: 0;
+  transition: background-color .2s;
+  z-index: 2
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero {
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
+  background-color: rgba(0, 0, 0, .75);
+  pointer-events: all
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
+  color: #ffb914;
+  font-size: 3rem
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError {
+  background-color: rgba(0, 0, 0, .75);
+  pointer-events: all
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError .svg-inline--fa {
+  color: #f39898;
+  font-size: 3rem
+}
+
+.BloxdForm .SectionBodyWarning {
+  background-color: #ffb914;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  color: #000;
+  font-size: 1rem;
+  padding: .5rem 0 .5rem .5rem;
+  text-shadow: none
+}
+
+.LabeledInput {
+  align-items: stretch;
+  display: flex;
+  min-height: 3rem;
+  transition: filter .2s
+}
+
+.LabeledInput.DisabledLabelInput {
+  filter: brightness(.6);
+  pointer-events: none
+}
+
+.LabeledInput.DisabledLabelInput .rc-checkbox-disabled {
+  filter: none
+}
+
+.LabeledInput .LabeledInputTooltip {
+  font-size: 1.2rem;
+  max-width: 25rem
+}
+
+.LabeledInput .Label {
   align-items: center;
+  border-bottom-right-radius: 0;
+  border-right: none;
+  border-top-right-radius: 0;
+  color: #d2d2d2;
   display: flex;
-  gap: .6rem;
-  justify-content: center
+  font-size: 1.2rem;
+  gap: .4rem;
+  justify-content: center;
+  padding: .2rem .5rem
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon {
-  display: flex;
-  font-size: max(2.4rem, 24px)
+.LabeledInput .Label.ClickableLabel {
+  cursor: pointer;
+  position: relative
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon .svg-inline--fa path {
-  fill: url(#RainbowGradient)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroTitle {
-  font-size: max(2.6rem, 22px);
-  line-height: 1.15;
-  margin: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon,
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroTitle {
-    font-size: 22px
+@media(pointer:coarse) {
+  .LabeledInput .Label.ClickableLabel:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
   }
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks {
-  grid-gap: .8rem;
-  display: grid;
-  gap: .8rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  list-style: none;
-  margin: 0;
-  padding: 0
+.LabeledInput .TextInput,
+.LabeledInput input[type=number] {
+  background-color: #2e3a66;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  font-size: 1.2rem;
+  padding: .5rem;
+  text-align: left
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk {
-  grid-gap: .3rem 1rem;
+.LabeledInput input[type=number] {
+  width: 7rem
+}
+
+.LabeledInput .BloxdDropdownControl {
   align-items: center;
-  display: grid;
-  gap: .3rem 1rem;
-  grid-template-areas: "icon title" "icon body";
-  grid-template-columns: auto 1fr;
-  padding: .9rem 1rem
+  background-color: #2e3a66;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  display: flex;
+  font-size: 1.2rem;
+  height: 100%;
+  padding: 0 2rem 0 .5rem;
+  text-align: left
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon {
+.LabeledInput .Dropdown-option {
+  font-size: 1.2rem;
+  text-align: left
+}
+
+.LabeledInput .OtherInput {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem
+}
+
+.SwitchContainer {
+  align-items: center;
+  cursor: pointer;
+  display: inline-flex
+}
+
+.SwitchContainer.SwitchContainerDisabled {
+  cursor: default;
+  pointer-events: none
+}
+
+.PluginsGrid {
+  grid-gap: .5rem;
+  align-items: stretch;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(2, 1fr)
+}
+
+.PluginCard {
+  --boxBackground: rgba(46, 58, 102, .5);
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  gap: .75rem;
+  min-width: 0;
+  padding: .6rem .75rem;
+  transition: scale .15s, background-color .15s, border-color .15s
+}
+
+@media(hover:hover) {
+  .PluginCard:hover {
+    scale: 1.03
+  }
+}
+
+.PluginCard.pad-focused {
+  scale: 1.03
+}
+
+@media(hover:none) {
+  .PluginCard:active {
+    scale: 1.03
+  }
+}
+
+.PluginCard.PluginCardDisabledForm {
+  filter: brightness(.6);
+  pointer-events: none
+}
+
+.PluginCard .PluginCardIcon {
   align-items: center;
   display: flex;
-  grid-area: icon;
-  height: max(3.2rem, 34px);
+  flex-shrink: 0;
+  height: 4rem;
   justify-content: center;
-  width: max(3.2rem, 34px)
+  width: 4rem
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon img {
+.PluginCard .PluginCardIcon img {
+  -ms-interpolation-mode: nearest-neighbor;
   height: 100%;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
   object-fit: contain;
   width: 100%
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkTitle {
-  align-self: end;
-  font-size: max(1.3rem, 14px);
-  grid-area: title;
-  margin: 0;
+.PluginCard .PluginCardBody {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15rem;
   min-width: 0;
-  overflow-wrap: break-word
+  text-align: left
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkBody {
-  align-self: start;
+.PluginCard .PluginCardTitle {
+  color: #f6f6f6;
+  font-size: 1.2rem;
+  font-weight: 700;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PluginCard .PluginCardDescription {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
   color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  grid-area: body;
-  line-height: 1.35;
-  margin: 0
+  display: -webkit-box;
+  font-size: .75rem;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk {
-    gap: .3rem .7rem;
-    padding: .7rem
-  }
+.PluginCard .PluginCardToggleLabel {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: 1rem;
+  font-weight: 700
+}
 
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon {
-    height: 30px;
-    width: 30px
-  }
+.PluginCard.PluginCardEnabled {
+  --boxBackground: rgba(255, 185, 20, .2);
+  --boxEdgeColour: #ffb914
+}
 
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks {
+.PluginCard.PluginCardEnabled .PluginCardToggleLabel {
+  color: #ffb914
+}
+
+.SchematicPage .ManageWarningBanner {
+  background-color: rgba(255, 185, 20, .15);
+  border: 1px solid #ffb914;
+  box-sizing: border-box;
+  color: #ffce5b;
+  font-size: .95rem;
+  font-weight: 600;
+  padding: .6rem .9rem;
+  width: 100%
+}
+
+.SchematicPage .ManageSettingsGrid {
+  grid-gap: 1rem;
+  align-items: start;
+  box-sizing: border-box;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%
+}
+
+@media(max-width:60rem) {
+  .SchematicPage .ManageSettingsGrid {
     grid-template-columns: 1fr
   }
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList {
+.SchematicPage .ManageCard {
+  box-sizing: border-box;
+  overflow: hidden;
+  width: 100%
+}
+
+.SchematicPage .ManageCard:has(.GameCategoryPicker) {
+  overflow: visible
+}
+
+.SchematicPage .ManageCard.ManageCardDisabled .ManageCardBody {
+  filter: brightness(.6)
+}
+
+.SchematicPage .ManageCardHead {
+  align-items: center;
+  border-bottom: 1px solid #1d2540;
+  display: flex;
+  gap: .65rem;
+  padding: .85rem 1rem .7rem
+}
+
+.SchematicPage .ManageCardIcon {
+  align-items: center;
+  background-color: #3c4b68;
+  color: #ffb914;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.6rem;
+  justify-content: center
+}
+
+.SchematicPage .ManageCardTitle {
+  color: #f6f6f6;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin: 0
+}
+
+.SchematicPage .ManageCardBody {
+  background-color: #3c4b68;
   display: flex;
   flex-direction: column;
-  gap: .6rem;
-  list-style: none;
-  margin: 0;
+  gap: 1rem;
+  padding: 1rem;
+  position: relative
+}
+
+.SchematicPage .ManageCardDisabledOverlay {
+  cursor: not-allowed;
+  inset: 0;
+  position: absolute
+}
+
+.SchematicPage .ManageCard .BloxdForm .SectionTitle {
+  color: #adadad;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .03em;
+  padding-bottom: .4rem;
+  text-transform: uppercase
+}
+
+.SchematicPage .ManageCard .BloxdForm .SectionBody {
+  background: none;
+  border: none;
+  box-shadow: none;
   padding: 0
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement {
-  grid-gap: .6rem 1rem;
+.SchematicPage .ManageField {
+  grid-gap: .4rem 1rem;
   align-items: center;
+  border-bottom: 1px solid rgba(57, 73, 128, .4);
   display: grid;
-  gap: .6rem 1rem;
-  grid-template-columns: auto 1fr auto;
-  padding: .7rem .9rem
+  gap: .4rem 1rem;
+  grid-template-columns: 1fr auto;
+  transition: filter .15s
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement {
-    gap: .6rem .7rem;
-    grid-template-columns: auto 1fr;
-    padding: .7rem
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-    grid-column: 2
-  }
+.SchematicPage .ManageField:last-child {
+  border-bottom: none
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementIcon {
-  align-items: center;
-  background-color: #5c1414;
-  color: #f39898;
-  display: flex;
-  font-size: max(1.25rem, 14px);
-  height: max(2.4rem, 26px);
-  justify-content: center;
-  width: max(2.4rem, 26px)
+.SchematicPage .ManageField.ManageFieldDisabled {
+  filter: brightness(.6);
+  pointer-events: none
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText {
+.SchematicPage .ManageFieldText {
   min-width: 0
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText .StudioMonetiseRequirementTitle {
-  font-size: max(1.2rem, 13px);
-  font-weight: 800
+.SchematicPage .ManageFieldLabel {
+  color: #f6f6f6;
+  font-size: .95rem;
+  font-weight: 600
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText .StudioMonetiseRequirementHow {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  line-height: 1.35;
-  margin-top: .25rem
+.SchematicPage .ManageFieldCaption {
+  color: #adadad;
+  font-size: .78rem;
+  line-height: 1.3;
+  margin-top: .15rem
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-  font-size: max(1.1rem, 13px);
-  justify-self: start
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement.StudioMonetiseRequirementMet .StudioMonetiseRequirementIcon {
-  background-color: #0c532c;
-  color: #1dd06d
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseReaccept {
-  font-size: max(1.2rem, 14px);
-  margin: 0;
-  text-align: center
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow {
+.SchematicPage .ManageFieldControl {
   align-items: center;
   display: flex;
+  flex-shrink: 0;
+  justify-self: end
+}
+
+.SchematicPage .ManageDropdown.Dropdown-root {
+  min-width: 11rem
+}
+
+.SchematicPage .ManageNumberField {
+  align-items: center;
+  display: flex;
+  gap: .4rem
+}
+
+.SchematicPage .ManageNumberField input[type=number] {
+  font-feature-settings: "tnum";
+  background-color: #2e3a66;
+  border: 1px solid #3c4b68;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #f6f6f6;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  padding: .4rem .5rem;
+  text-align: right;
+  width: 6rem
+}
+
+.SchematicPage .ManageNumberField input[type=number]:focus {
+  border-color: #ffb914;
+  outline: none
+}
+
+.SchematicPage .ManageFieldUnit {
+  color: #adadad;
+  font-size: .78rem;
+  white-space: nowrap
+}
+
+.ManageStackedField {
+  display: flex;
   flex-direction: column;
-  margin-top: .4rem
+  gap: .35rem
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAcceptError {
+.ManageStackedField .ManageStackedFieldLabel {
+  color: #adadad;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .03em;
+  text-transform: uppercase
+}
+
+.ManageStackedField .ManageStackedFieldCaption {
+  color: #adadad;
+  font-size: .78rem;
+  line-height: 1.3
+}
+
+.ManageStackedField .ManageStackedFieldProblem {
   color: #f39898;
-  margin-top: .75rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-  font-size: max(1.5rem, 15px);
-  max-width: 100%
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-    font-size: 15px;
-    width: 100%
-  }
+  font-size: .78rem
 }
 
 .ScrollToEndText {
@@ -283,443 +624,683 @@
   -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 3rem), transparent)
 }
 
-.StudioMonetise .StudioMonetiseGames {
+.PolicyList {
   display: flex;
   flex-direction: column;
-  gap: .6rem;
+  gap: 1rem;
   list-style: none;
   margin: 0;
-  padding: 0
+  padding-left: .5rem
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame {
-  align-items: center;
-  background-color: #3c4b68;
-  border: 1px solid #101010;
-  color: #fff;
+.PolicyList .PolicyListItem {
+  align-items: flex-start;
   display: flex;
-  gap: 1rem;
-  justify-content: space-between;
-  padding: .9rem 1.1rem
-}
-
-@media(hover:hover) {
-  .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame:hover {
-    background-color: #394980
-  }
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame.pad-focused {
-  background-color: #394980
-}
-
-@media(hover:none) {
-  .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame:active {
-    background-color: #394980
-  }
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameText {
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  min-width: 0
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameTitle {
-  font-size: max(1.25rem, 14px);
-  font-weight: 800;
-  overflow-wrap: anywhere
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts {
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(1.05rem, 12px);
-  gap: .3rem .8rem
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameRejected {
-  color: #f39898
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameInReview {
-  color: #ffd572
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame>.svg-inline--fa {
-  color: #82b3f5;
-  flex-shrink: 0
-}
-
-.StudioMonetise .StudioMonetiseNoGames {
-  align-items: center;
-  font-size: max(1.15rem, 13px);
-  text-align: center
-}
-
-.StudioMonetise .StudioMonetiseNoGames>.svg-inline--fa {
-  color: #ffb914;
-  font-size: max(2.4rem, 26px)
-}
-
-.StudioMonetise .StudioMonetiseNoGames p {
-  color: #d2d2d2;
-  margin: 0
-}
-
-.StudioMonetise .StudioMonetiseNoGames .StudioMonetiseNoGamesLink {
-  align-items: center;
-  display: inline-flex;
-  gap: .4rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow {
-  align-items: center;
-  display: flex;
-  gap: .5rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton {
-  color: #d2d2d2;
-  cursor: pointer;
-  display: flex;
-  font-size: max(1.4rem, 16px);
-  position: relative
-}
-
-@media(hover:hover) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:hover {
-    color: #fff
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton.pad-focused {
-  color: #fff
-}
-
-@media(hover:none) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:active {
-    color: #fff
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  justify-content: space-between
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot {
-    align-items: stretch;
-    flex-direction: column
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutLegend {
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(.95rem, 11px);
-  gap: .3rem 1rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutLegend .CreatorPayoutLegendItem {
-  align-items: center;
-  display: inline-flex;
-  gap: .4rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-  gap: .5rem
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawButton {
-  font-size: max(1.3rem, 14px);
-  white-space: nowrap
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawNote {
-  align-items: center;
-  color: #d2d2d2;
-  display: inline-flex;
-  font-size: max(1rem, 11px);
-  gap: .4rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw {
-    align-items: stretch
-  }
-
-  .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawNote {
-    justify-content: center
-  }
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup {
-  display: flex;
-  flex-direction: column;
-  max-height: calc(100vh - 5rem);
-  max-height: calc(100dvh - 5rem)
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup>* {
-  flex-shrink: 0
-}
-
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody {
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 1;
-  font-size: max(1.1rem, 13px);
-  gap: .7rem;
+  font-size: 1.1rem;
+  gap: .6rem;
   line-height: 1.4;
-  max-width: 34rem;
-  padding: 0 .4rem;
   text-align: left
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody p {
-  margin: 0
+.PolicyList .PolicyListItem .svg-inline--fa {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  margin-top: .15rem
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul {
+.PolicyList .PolicyListItem.Allowed .svg-inline--fa {
+  color: #1dd06d
+}
+
+.PolicyList .PolicyListItem.NotAllowed .svg-inline--fa {
+  color: #f39898
+}
+
+.PromptGenericPopup.PublishingPolicyPopup {
   display: flex;
   flex-direction: column;
+  max-height: calc(100vh - 5rem);
+  max-height: calc(100dvh - 5rem);
+  max-width: min(90vw, 40rem)
+}
+
+.PromptGenericPopup.PublishingPolicyPopup>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.PublishingPolicyPopup .PublishingPolicyRows {
+  background-color: #3c4b68;
+  flex-shrink: 1;
+  min-height: 0;
+  padding: 1rem 1.2rem
+}
+
+.PromptGenericPopup.PublishingPolicyPopup .PublishingPolicyAgree {
+  margin: 1rem 0
+}
+
+.PromptGenericPopup.PublishingPolicyPopup .PublishingPolicyAgree .Label {
+  flex: 1 1;
+  justify-content: flex-start;
+  text-align: left
+}
+
+.PublishButtonContainer {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
   gap: .5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
+  justify-content: flex-start
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul li {
-  grid-gap: .6rem;
-  align-items: baseline;
-  display: grid;
-  gap: .6rem;
-  grid-template-columns: 1.6rem 1fr
+.PublishButtonContainer .ButtonBody {
+  padding: .5rem 1rem
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul li .svg-inline--fa {
+.PublishButtonContainer .ButtonBody .fa-info-circle {
+  color: #d2d2d2
+}
+
+.PublishButtonContainer .SecondaryButton {
+  font-size: 1rem
+}
+
+.PublishButtonContainer .LogoLoader {
+  font-size: 1.8rem
+}
+
+.PublishButtonContainer .PublishSuspendedNotice {
+  background-color: rgba(255, 185, 20, .15);
+  border: 1px solid #ffb914;
+  box-sizing: border-box;
+  color: #ffce5b;
+  flex-basis: 100%;
+  font-size: .95rem;
+  font-weight: 600;
+  padding: .6rem .9rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailPolicyError,
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadError {
+  background-color: #e94646;
+  border: 1px solid #e94646;
+  color: #fff;
+  font-size: 1rem;
+  padding: .1rem .6rem .4rem;
+  text-shadow: 0 0 0 #000
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup {
+  width: 56rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .PopupHeader {
+  margin-bottom: .85rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner {
+  position: relative
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner.ThumbnailUploaderSuccess {
+  overflow: hidden
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner .ThumbnailUploadSuccessOverlay {
+  align-items: center;
+  background-color: #2e3a66;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 10
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner .ThumbnailUploadSuccessOverlay .ThumbnailUploadSuccessIcon {
+  align-items: center;
+  animation-delay: .2s;
+  background-color: rgba(179, 130, 14, .2);
   color: #ffb914;
-  justify-self: center
+  display: flex;
+  font-size: 8rem;
+  height: 10rem;
+  justify-content: center;
+  position: relative;
+  width: 10rem
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody .CreatorPayoutHelpYours {
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner .ThumbnailUploadSuccessOverlay .ThumbnailUploadSuccessIcon .Confetti {
+  font-size: 4rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner .ThumbnailUploadSuccessOverlay .ThumbnailUploadSuccessIcon .Confetti .ConfettiParticle {
+  animation-delay: .2s
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner .ThumbnailUploadSuccessOverlay .ThumbnailUploadSuccessText {
+  animation-delay: .3s;
+  font-size: 1.8rem;
   font-weight: 800
 }
 
-.PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody .CreatorPayoutHelpSmall {
-  color: #d2d2d2;
-  font-size: max(.95rem, 11px)
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadCheckbox {
+  align-items: flex-start;
+  align-self: center;
+  border: 2px solid transparent;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .5rem;
+  padding: .5rem;
+  text-align: start;
+  -webkit-user-select: none;
+  user-select: none
 }
 
-.StudioMonetise .CreatorPayoutSales {
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadCheckbox.Policy {
+  font-weight: 700;
+  margin-bottom: .5rem;
+  margin-top: 1.5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadCheckbox.ValidationError {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-color: #e94646
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailPolicyError {
+  border-radius: 0 0 0 0;
+  margin-top: -.75rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .CannotUploadThumbnailItem {
+  align-items: center;
+  color: #f39898;
+  display: flex;
+  font-size: 1.3rem;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  text-align: start
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .CannotUploadThumbnailItem .svg-inline--fa {
+  flex-shrink: 0;
+  font-size: 2rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderBody {
+  display: flex;
+  gap: 1.5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderBody .ThumbnailUploaderLeft {
+  box-sizing: border-box;
+  flex: 1 1;
+  min-width: 0;
+  padding: 1rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderBody .ThumbnailUploaderLeft .SchematicPopupSubtitle {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 .75rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderBody .ThumbnailUploadPolicy {
+  background-color: rgba(57, 73, 128, .35);
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  padding: 1rem 1.2rem;
+  width: 24rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderBody .ThumbnailUploadPolicy .ThumbnailUploadPolicyTitle {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 .75rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer {
+  align-items: stretch;
   display: flex;
   flex-direction: column;
   gap: .5rem
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutSubTitle {
-  font-size: max(1.25rem, 14px);
-  margin: 0
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutSalesNone {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  margin: 0
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLines {
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone {
+  align-items: center;
+  border: 3px solid #2e3a66;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: .4rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
+  gap: 1rem;
+  height: 16rem;
+  justify-content: center;
+  padding: 2rem 1rem
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine {
-  grid-gap: .4rem 1rem;
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone.ValidationError {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-color: #e94646
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone .ThumbnailUploadIcon {
+  font-size: 3rem;
+  opacity: .4;
+  text-shadow: 0 0 0 #000;
+  transition: color .2s, opacity .3s
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone .ThumbnailUploadPreview {
+  max-height: 8rem;
+  max-width: 100%;
+  object-fit: contain
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone .ThumbnailUploadInstructions {
+  font-size: 1.2rem;
+  opacity: .4;
+  padding: .1rem;
+  text-shadow: 0 0 0 #000;
+  transition: opacity .2s, color .3s
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone .ThumbnailUploadInstructions.Active {
+  opacity: 1
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone .ThumbnailUploadInstructions.Preview {
+  font-size: 1rem;
+  opacity: .5
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone.ActiveDrag .ThumbnailUploadIcon,
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadDropzone.ActiveDrag .ThumbnailUploadInstructions {
+  opacity: 1
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews {
+  display: flex;
+  gap: 1rem;
+  justify-content: center
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews .ThumbnailAspectPreview {
   align-items: center;
-  display: grid;
-  gap: .4rem 1rem;
-  grid-template-columns: minmax(0, 1fr) auto;
-  padding: .6rem .9rem
+  display: flex;
+  flex-direction: column;
+  gap: .35rem
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 40%)
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews .ThumbnailAspectPreview .ThumbnailAspectLabel {
+  font-size: 1rem;
+  font-weight: 800;
+  opacity: .5
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews .ThumbnailAspectPreview .ThumbnailAspectFrame {
+  border: 0 solid transparent;
+  height: 8rem;
+  overflow: hidden
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews .ThumbnailAspectPreview .ThumbnailAspectFrame.Square {
+  aspect-ratio: 1/1
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews .ThumbnailAspectPreview .ThumbnailAspectFrame.Wide {
+  aspect-ratio: 16/9
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailAspectPreviews .ThumbnailAspectPreview .ThumbnailAspectFrame img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadNameInput {
+  border: 2px solid transparent;
+  box-sizing: border-box;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 1rem;
+  padding: .25rem .75rem;
+  text-align: center;
+  width: 100%
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadNameInput.ValidationError {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-color: #e94646
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadWarning {
+  color: #ffb914;
+  font-size: 1.15rem;
+  padding: .4rem .6rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ValidationError+.ThumbnailUploadError {
+  border-radius: 0 0 0 0;
+  margin-top: -.5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadButton {
+  box-sizing: border-box;
+  margin-top: auto
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploadContainer .ThumbnailUploadButton .ButtonBody {
+  padding: 1rem
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailActionMsg {
+  margin-left: .5rem
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailActionMsg--success {
+  color: #1dd06d
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailActionMsg--error {
+  color: #f39898
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailActionMsg--info {
+  color: #ffce5b
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  margin-bottom: .75rem;
+  text-align: start
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .ThumbnailRejectionNoticeTitle {
+  font-weight: 800
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail {
+  align-items: flex-start;
+  display: flex;
+  gap: .75rem
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailImage {
+  align-items: center;
+  background-color: #394980;
+  color: #adadad;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.5rem;
+  height: 4.5rem;
+  justify-content: center;
+  width: 8rem
+}
+
+@media(max-width:30rem) {
+  .SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailImage {
+    height: 2.8rem;
+    width: 5rem
   }
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText {
-  display: flex;
-  flex-direction: column;
-  gap: .2rem;
-  min-width: 0
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailImage img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineTitle {
-  font-size: max(1.15rem, 13px);
-  font-weight: 800;
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailDetails {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0;
   overflow-wrap: anywhere
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
-  color: #d2d2d2;
-  display: flex;
-  font-size: max(.95rem, 11px);
-  gap: .35em;
-  min-width: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
-    flex-direction: column;
-    gap: .1rem
-  }
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho {
-  display: flex;
-  gap: .35em;
-  min-width: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho {
-    flex-direction: column;
-    gap: .1rem
-  }
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineBuyer,
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame {
-  min-width: 0;
-  overflow: hidden;
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailDetails .RejectedThumbnailName {
+  font-weight: 800;
+  overflow-x: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
-  content: "· "
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailDetails .RejectedThumbnailPolicyRows {
+  list-style: none;
+  margin: 0;
+  padding: 0
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
-    content: none
-  }
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailDetails .RejectedThumbnailPolicyRows li {
+  align-items: baseline;
+  display: flex;
+  gap: .4rem
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWhen {
-  flex-shrink: 0;
-  white-space: nowrap
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho+.CreatorPayoutLineWhen:before {
-  content: "· "
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho+.CreatorPayoutLineWhen:before {
-    content: none
-  }
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount {
-  align-items: center;
-  display: inline-flex;
-  flex-wrap: wrap;
-  font-size: max(1.1rem, 12px);
-  font-weight: 800;
-  gap: .15rem .35rem;
-  justify-content: flex-end
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineStruck {
-  color: #d2d2d2;
-  font-weight: 600;
-  -webkit-text-decoration-color: #f39898;
-  text-decoration-color: #f39898;
-  text-decoration-thickness: 2px
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineReason {
-  color: #ffd572;
-  flex-basis: 100%;
-  font-size: max(.9rem, 11px);
-  font-weight: 600;
-  text-align: right
-}
-
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount.CreatorPayoutLineCountLost .CreatorPayoutLineReason {
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .RejectedThumbnail .RejectedThumbnailDetails .RejectedThumbnailPolicyRows li .svg-inline--fa {
   color: #f39898
 }
 
-.StudioMonetise .CreatorPayoutSales .CreatorPayoutSalesFoot {
-  padding: .2rem .9rem 0
+.SchematicPage .ThumbnailSection .ThumbnailRejectionNotice .ThumbnailRejectionNoticeButton {
+  min-width: 8rem
 }
 
-.CreatorPayoutSwatch {
-  border: 1px solid #101010;
-  display: inline-block;
-  flex-shrink: 0;
-  height: .8em;
-  width: .8em
+.SchematicPage .ThumbnailSection .ThumbnailGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding-bottom: .5rem
 }
 
-.CreatorPayoutSwatch.CreatorPayoutSwatchRolledOver {
-  background-color: #3ecea3
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem {
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  height: 5rem;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  width: 8rem;
+  z-index: 0
 }
 
-.CreatorPayoutSwatch.CreatorPayoutSwatchGems {
-  background-color: #f38ab6
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .SchematicImageContainer,
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%
 }
 
-.CreatorPayoutSwatch.CreatorPayoutSwatchCores {
-  background-color: #af61dd
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem:after {
+  border: 2px solid transparent;
+  border-radius: inherit;
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  transition: border-color .15s;
+  z-index: 3
+}
+
+@media(hover:hover) {
+  .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem:hover:after {
+    border-color: #2e3a66
+  }
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem.pad-focused:after {
+  border-color: #2e3a66
+}
+
+@media(hover:none) {
+  .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem:active:after {
+    border-color: #2e3a66
+  }
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem.ThumbnailGridItemSelected:after {
+  border-color: #ffb914
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem.ThumbnailGridItemPending {
+  cursor: not-allowed
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailGridItemLabel {
+  background-color: rgba(57, 73, 128, .5);
+  bottom: 0;
+  font-size: .7rem;
+  left: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding: .1rem .5rem;
+  position: absolute;
+  text-align: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  z-index: 2
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailUnapprovedIcon {
+  background-color: rgba(23, 29, 51, .6);
+  display: flex;
+  font-size: 1rem;
+  left: .2rem;
+  padding: .2rem .3rem;
+  position: absolute;
+  top: .2rem;
+  z-index: 1
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailDefaultLabel {
+  font-weight: 800
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailPendingLabel {
+  color: #ffb914
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailDeleteButton {
+  font-size: .7rem;
+  position: absolute;
+  right: .2rem;
+  top: calc(.2rem + var(--boxOffset, 0px));
+  z-index: 4
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile {
+  border: 2px dashed #a4a4a4;
+  box-sizing: border-box;
+  color: #adadad;
+  flex-direction: column;
+  font-size: 1.3rem;
+  gap: .3rem;
+  transition: border-color .15s, color .15s
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile:after {
+  content: none
+}
+
+@media(hover:hover) {
+  .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile:hover {
+    border-color: #ffb914;
+    color: #ffb914
+  }
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile.pad-focused {
+  border-color: #ffb914;
+  color: #ffb914
+}
+
+@media(hover:none) {
+  .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile:active {
+    border-color: #ffb914;
+    color: #ffb914
+  }
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile .ThumbnailGridItemLabel {
+  background-color: transparent;
+  font-size: .75rem;
+  padding: 0;
+  position: static
+}
+
+.SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailUploadTile.ThumbnailUploadTileDisabled {
+  cursor: not-allowed;
+  opacity: .5
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup {
+  --popupPadding: 1.5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .PopupHeader {
+  align-self: stretch
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmImageContainer {
+  --boxEdgeWidth: 2px;
+  --boxEdgeColour: #e94646;
+  min-height: 3rem;
+  overflow: hidden;
+  position: relative;
+  width: 16rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmImageContainer .ThumbnailDeleteConfirmImage {
+  display: block;
+  object-fit: cover;
+  width: 100%
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmImageContainer .ThumbnailGridItemLabel {
+  background-color: rgba(57, 73, 128, .5);
+  bottom: 0;
+  font-size: 2rem;
+  left: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding: .1rem .5rem;
+  position: absolute;
+  text-align: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  z-index: 2
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmSubtitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  text-align: center
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmButtons {
+  display: flex;
+  gap: .75rem
 }
 
 @keyframes rainbowShimmer {
@@ -821,335 +1402,37 @@
   }
 }
 
-@keyframes CreatorPayoutTrackRun {
-  0% {
-    transform: translateX(-100%)
-  }
+.SchematicPage .TexturePackSection .TexturePackList {
+  grid-gap: .6rem;
+  display: grid;
+  gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr))
 }
 
-@keyframes CreatorPayoutTrackArrive {
-  0% {
-    opacity: 0;
-    transform: translateX(2rem)
-  }
+.SchematicPage .TexturePackSection .TexturePackList .TexturePack {
+  height: auto;
+  width: auto
 }
 
-@keyframes CreatorPayoutTrackLight {
-  0% {
-    opacity: 0
-  }
+.SchematicPage .TexturePackSection .TexturePackList .TexturePack .TexturePackName {
+  font-size: .95rem
 }
 
-.StudioMonetise .CreatorPayoutTrack {
-  padding: 0 max(2.8rem, 28px) 0 max(1.6rem, 16px)
+.SchematicPage .TexturePackSection .TexturePackList .TexturePack .TexturePackAuthor {
+  display: none
 }
 
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRoad {
-  margin: calc(max(2.4rem, 24px) + max(6.4rem, 64px)/2) 0 max(3rem, 30px);
-  position: relative
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackGlow {
-  box-shadow: 0 0 1.4rem .2rem rgba(243, 138, 182, .35), 0 0 .5rem rgba(243, 138, 182, .5);
-  height: max(2rem, 20px);
-  left: 0;
-  position: absolute;
-  top: 0
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackGlow {
-    animation: CreatorPayoutTrackLight .5s ease-out 1.4s backwards
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackBar {
-  background-color: #303c53;
-  border: 1px solid #101010;
-  box-sizing: border-box;
-  height: max(2rem, 20px);
-  overflow: hidden;
-  position: relative
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner {
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 100%
-}
-
-@media(prefers-reduced-motion:no-preference) {
-
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill,
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner {
-    animation: CreatorPayoutTrackRun 1.3s cubic-bezier(.2, .7, .2, 1) .3s backwards
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill {
-  bottom: 0;
-  display: flex;
-  justify-content: flex-end
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span {
-  flex-shrink: 0;
-  min-width: 4px
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillRolledOver {
-  background-color: #3ecea3
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillGems {
-  background-color: #f38ab6
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillCores {
-  background-color: #af61dd
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner {
-  height: max(2rem, 20px);
-  pointer-events: none
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRunner .CreatorPayoutTrackTraveller {
+.LabeledInput.GameCategory .GameCategoryOptions {
   align-items: center;
-  background-color: #394980;
-  border: 2px solid #ffb914;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-sizing: border-box;
-  color: #fff;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
   display: flex;
-  font-size: max(1.1rem, 11px);
-  height: max(2.2rem, 21px);
-  justify-content: center;
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translate(50%, -50%);
-  width: max(2.2rem, 21px)
+  flex-wrap: wrap;
+  gap: .4rem;
+  max-width: 32rem;
+  padding: .4rem
 }
 
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestones {
-  inset: 0;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  position: absolute
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestones {
-    animation: CreatorPayoutTrackArrive .5s ease-out backwards
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone {
-  height: max(2rem, 20px);
-  position: absolute;
-  top: 0;
-  width: 0
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_start {
-  left: 0
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd {
-  color: #d2d2d2;
-  font-size: max(1.2rem, 12px);
-  font-weight: 800;
-  left: 0;
-  position: absolute;
-  top: calc(max(2.4rem, 24px)*-1);
-  transform: translate(-50%, -50%);
-  white-space: nowrap
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd {
-    font-size: max(1.05rem, 11px)
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd:before {
-  aspect-ratio: 1;
-  background-image: radial-gradient(closest-side, var(--aura-colour), transparent);
-  content: "";
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: var(--aura-size, 0);
-  z-index: -1
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackMarker {
-  align-items: center;
-  background-color: #3c4b68;
-  border: 1px solid #101010;
-  box-sizing: border-box;
-  color: #d2d2d2;
-  display: flex;
-  font-size: max(1rem, 10px);
-  height: max(2.2rem, 21px);
-  justify-content: center;
-  left: 0;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: max(2.2rem, 21px)
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackGems {
-  align-items: center;
-  color: #d2d2d2;
-  display: inline-flex;
-  font-size: max(1rem, 11px);
-  font-weight: 800;
-  gap: .2rem;
-  left: 0;
-  position: absolute;
-  top: calc(max(2rem, 20px) + .4rem);
-  transform: translateX(-50%);
-  white-space: nowrap
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd {
-  --aura-size: max(5rem, 50px);
-  --aura-colour: rgba(255, 185, 20, .4);
-  color: #ffd572;
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd .svg-inline--fa,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd .svg-inline--fa path:only-of-type,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackMarker {
-  background-color: #ffb914;
-  color: #171d33
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackGems {
-  color: #ffd572
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next {
-  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.5%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
-  contain: layout
-}
-
-@keyframes spinningRays {
-  to {
-    rotate: 1turn
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-  aspect-ratio: 1;
-  background: var(--spinningRays) center/100% 100%;
-  left: 50%;
-  position: absolute;
-  top: calc(max(2.4rem, 24px)*-1);
-  translate: -50% -50%;
-  width: max(6.4rem, 64px)
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-    animation-duration: 40s;
-    animation-iteration-count: infinite;
-    animation-name: spinningRays;
-    animation-timing-function: linear
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-  pointer-events: none
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-  --aura-size: max(7rem, 70px);
-  --aura-colour: rgba(255, 206, 91, .6);
-  color: #fff;
-  font-size: max(1.6rem, 16px)
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-    font-size: max(1.3rem, 13px)
-  }
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd .svg-inline--fa,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd .svg-inline--fa path:only-of-type,
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackGems {
-  color: #fff;
-  font-size: max(1.1rem, 12px)
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next[data-off-screen] .CreatorPayoutTrackRays,
-html[data-app-covered] .WholeAppWrapper .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-  animation-play-state: paused
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_far1 {
-  opacity: .45
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_far2 {
-  opacity: .2
-}
-
-.StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFade {
-  background-image: linear-gradient(90deg, transparent, #2e3a66 calc(100% - max(2.2rem, 21px)/2 - 2px));
-  height: calc(max(2.2rem, 21px) + 4px);
-  pointer-events: none;
-  position: absolute;
-  right: calc(max(2.2rem, 21px)*-1/2 - 2px);
-  top: calc((max(2rem, 20px) - max(2.2rem, 21px))/2 - 2px)
-}
-
-.StudioMonetise .StudioMonetiseReviewQueue .StudioMonetiseQueueGames {
-  display: flex;
-  flex-direction: column;
-  gap: 1.2rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseReviewQueue .StudioMonetiseQueueGames .StudioMonetiseQueueGame {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
+.LabeledInput.GameCategory .GameCategoryOptions .SecondaryButton {
+  font-size: 1.1rem
 }

@@ -1,236 +1,236 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  42365: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => KV,
-      e: () => yV
+  42344: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => li,
+      e: () => Gi
     });
-    var kV = FV(76),
-      iV = FV(27),
-      lV = FV(1966);
-    const fV = "crouchKeyHint";
+    var ei = Ui(80),
+      Ri = Ui(31),
+      Wi = Ui(1928);
+    const mi = "crouchKeyHint";
 
-    function KV(VV) {
-      iV.i.wX(fV, VV)
+    function li(ii) {
+      Ri.h.dS(mi, ii)
     }
 
-    function yV() {
-      const [VV, GV] = (0, kV.useState)(!1), FV = (0, kV.useRef)(null);
-      return (0, lV.d)("crouchKeyHint", (VV => {
-        null !== FV.current && clearTimeout(FV.current), GV(VV > 0), FV.current = VV > 0 ? setTimeout((() => {
-          GV(!1)
-        }), VV) : null
-      })), (0, kV.useEffect)((() => () => {
-        null !== FV.current && clearTimeout(FV.current)
-      }), []), VV
+    function Gi() {
+      const [ii, ui] = (0, ei.useState)(!1), Ui = (0, ei.useRef)(null);
+      return (0, Wi.h)("crouchKeyHint", (ii => {
+        null !== Ui.current && clearTimeout(Ui.current), ui(ii > 0), Ui.current = ii > 0 ? setTimeout((() => {
+          ui(!1)
+        }), ii) : null
+      })), (0, ei.useEffect)((() => () => {
+        null !== Ui.current && clearTimeout(Ui.current)
+      }), []), ii
     }
   },
-  65215: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => IV,
-      f: () => kV,
-      g: () => KV,
-      k: () => iV,
-      o: () => fV
+  65265: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ii,
+      e: () => ei,
+      f: () => li,
+      j: () => Ri,
+      m: () => mi
     });
-    const kV = 1.001,
-      iV = .501,
-      lV = .025,
-      fV = .75;
-    const KV = .08,
-      yV = 4;
+    const ei = 1.001,
+      Ri = .501,
+      Wi = .025,
+      mi = .75;
+    const li = .08,
+      Gi = 4;
 
-    function IV() {
-      const VV = iV,
-        GV = lV,
-        FV = VV - GV / 2,
-        kV = (2 * VV - 2 * GV) / (2 * yV - 1),
-        fV = [];
-      for (const iV of [-FV, FV])
-        for (const lV of [-FV, FV])
-          for (let FV = 0; FV < yV; FV++) {
-            const KV = -VV + GV + kV * (2 * FV + .5);
-            fV.push([kV, GV, GV, KV, iV, lV]), fV.push([GV, kV, GV, iV, KV, lV]), fV.push([GV, GV, kV, iV, lV, KV])
+    function Ii() {
+      const ii = Ri,
+        ui = Wi,
+        Ui = ii - ui / 2,
+        ei = (2 * ii - 2 * ui) / (2 * Gi - 1),
+        mi = [];
+      for (const Ri of [-Ui, Ui])
+        for (const Wi of [-Ui, Ui])
+          for (let Ui = 0; Ui < Gi; Ui++) {
+            const li = -ii + ui + ei * (2 * Ui + .5);
+            mi.push([ei, ui, ui, li, Ri, Wi]), mi.push([ui, ei, ui, Ri, li, Wi]), mi.push([ui, ui, ei, Ri, Wi, li])
           }
-      for (const iV of [-FV, FV])
-        for (const VV of [-FV, FV])
-          for (const kV of [-FV, FV]) fV.push([GV, GV, GV, iV, VV, kV]);
-      return fV
+      for (const Ri of [-Ui, Ui])
+        for (const ii of [-Ui, Ui])
+          for (const ei of [-Ui, Ui]) mi.push([ui, ui, ui, Ri, ii, ei]);
+      return mi
     }
   },
-  54424: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => lV,
-      g: () => fV
+  54722: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Wi,
+      c: () => mi
     });
-    var kV = FV(3972);
+    var ei = Ui(3983);
 
-    function iV(VV) {
-      return void 0 === VV ? void 0 : [VV[0], VV[1], VV[2]]
+    function Ri(ii) {
+      return void 0 === ii ? void 0 : [ii[0], ii[1], ii[2]]
     }
 
-    function lV(VV) {
-      const GV = VV.particles;
+    function Wi(ii) {
+      const ui = ii.particles;
       return {
         opts: {
-          texture: GV.texture,
-          capacity: GV.capacity,
-          minLifeTime: GV.minLifeTime,
-          maxLifeTime: GV.maxLifeTime,
-          minSize: GV.minSize,
-          maxSize: GV.maxSize,
-          minEmitPower: GV.minEmitPower,
-          maxEmitPower: GV.maxEmitPower,
-          emitRate: GV.emitRate,
-          gravity: iV(GV.gravity),
-          dir1: iV(GV.dir1),
-          dir2: iV(GV.dir2),
-          colorGradients: GV.colorGradients,
-          blendMode: GV.blendMode
+          texture: ui.texture,
+          capacity: ui.capacity,
+          minLifeTime: ui.minLifeTime,
+          maxLifeTime: ui.maxLifeTime,
+          minSize: ui.minSize,
+          maxSize: ui.maxSize,
+          minEmitPower: ui.minEmitPower,
+          maxEmitPower: ui.maxEmitPower,
+          emitRate: ui.emitRate,
+          gravity: Ri(ui.gravity),
+          dir1: Ri(ui.dir1),
+          dir2: Ri(ui.dir2),
+          colorGradients: ui.colorGradients,
+          blendMode: ui.blendMode
         },
-        half: [GV.width / 2, GV.height / 2, GV.depth / 2]
+        half: [ui.width / 2, ui.height / 2, ui.depth / 2]
       }
     }
 
-    function fV(VV, GV) {
-      const FV = FV => {
-        switch (VV.blendMode) {
-          case kV.b.OneOne:
-            return [FV[0] * GV, FV[1] * GV, FV[2] * GV, FV[3]];
-          case kV.b.Multiply:
-            return [255 - (255 - FV[0]) * GV, 255 - (255 - FV[1]) * GV, 255 - (255 - FV[2]) * GV, FV[3]];
+    function mi(ii, ui) {
+      const Ui = Ui => {
+        switch (ii.blendMode) {
+          case ei.d.OneOne:
+            return [Ui[0] * ui, Ui[1] * ui, Ui[2] * ui, Ui[3]];
+          case ei.d.Multiply:
+            return [255 - (255 - Ui[0]) * ui, 255 - (255 - Ui[1]) * ui, 255 - (255 - Ui[2]) * ui, Ui[3]];
           default:
-            return [FV[0], FV[1], FV[2], FV[3] * GV]
+            return [Ui[0], Ui[1], Ui[2], Ui[3] * ui]
         }
       };
       return {
-        ...VV,
-        colorGradients: VV.colorGradients.map((VV => ({
-          ...VV,
-          minColor: FV(VV.minColor),
-          ...VV.maxColor && {
-            maxColor: FV(VV.maxColor)
+        ...ii,
+        colorGradients: ii.colorGradients.map((ii => ({
+          ...ii,
+          minColor: Ui(ii.minColor),
+          ...ii.maxColor && {
+            maxColor: Ui(ii.maxColor)
           }
         })))
       }
     }
   },
-  7938: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => dV,
-      g: () => XV
+  8190: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => vi,
+      g: () => Si
     });
-    var kV = FV(7941),
-      iV = FV(21);
-    const lV = .25,
-      fV = .85,
-      KV = .02,
-      yV = .01;
+    var ei = Ui(8195),
+      Ri = Ui(22);
+    const Wi = .25,
+      mi = .85,
+      li = .02,
+      Gi = .01;
 
-    function IV(VV, GV, FV, kV, iV, lV, KV) {
+    function Ii(ii, ui, Ui, ei, Ri, Wi, li) {
       const {
-        waveform: yV,
-        pitchHz: IV,
-        attackMs: dV,
-        releaseMs: XV,
-        lowpassHz: MV
-      } = FV, LV = iV + kV.durationMs / 1e3, jV = IV * 2 ** (kV.semitones / 12), RV = VV.createOscillator();
-      RV.type = yV, RV.frequency.setValueAtTime(jV, iV), RV.frequency.exponentialRampToValueAtTime(jV * 2 ** (kV.glideSemitones / 12), LV);
-      const eV = iV + Math.min(dV, kV.durationMs) / 1e3,
-        gV = VV.createGain();
-      gV.gain.setValueAtTime(0, iV), gV.gain.linearRampToValueAtTime(lV, eV), gV.gain.linearRampToValueAtTime(lV * fV, Math.max(eV, LV - XV / 1e3)), gV.gain.linearRampToValueAtTime(0, LV);
-      const YV = [RV];
-      if (null !== MV) {
-        const GV = VV.createBiquadFilter();
-        GV.type = "lowpass", GV.frequency.value = MV, YV.push(GV)
+        waveform: Gi,
+        pitchHz: Ii,
+        attackMs: vi,
+        releaseMs: Si,
+        lowpassHz: Pi
+      } = Ui, Di = Ri + ei.durationMs / 1e3, Zi = Ii * 2 ** (ei.semitones / 12), Xi = ii.createOscillator();
+      Xi.type = Gi, Xi.frequency.setValueAtTime(Zi, Ri), Xi.frequency.exponentialRampToValueAtTime(Zi * 2 ** (ei.glideSemitones / 12), Di);
+      const Qi = Ri + Math.min(vi, ei.durationMs) / 1e3,
+        zi = ii.createGain();
+      zi.gain.setValueAtTime(0, Ri), zi.gain.linearRampToValueAtTime(Wi, Qi), zi.gain.linearRampToValueAtTime(Wi * mi, Math.max(Qi, Di - Si / 1e3)), zi.gain.linearRampToValueAtTime(0, Di);
+      const Yi = [Xi];
+      if (null !== Pi) {
+        const ui = ii.createBiquadFilter();
+        ui.type = "lowpass", ui.frequency.value = Pi, Yi.push(ui)
       }
-      YV.push(gV, GV);
-      for (let fV = 1; fV < YV.length; fV++) YV[fV - 1].connect(YV[fV]);
-      return RV.onended = () => {
-        for (const VV of YV.slice(0, -1)) VV.disconnect();
-        KV()
-      }, RV.start(iV), RV.stop(LV), RV
+      Yi.push(zi, ui);
+      for (let mi = 1; mi < Yi.length; mi++) Yi[mi - 1].connect(Yi[mi]);
+      return Xi.onended = () => {
+        for (const ii of Yi.slice(0, -1)) ii.disconnect();
+        li()
+      }, Xi.start(Ri), Xi.stop(Di), Xi
     }
 
-    function dV(VV, GV, FV, kV, iV, fV) {
-      if (0 === kV.length) return fV(), () => {};
-      const dV = lV * FV.volume * iV,
-        XV = VV.createGain();
-      XV.connect(GV);
-      const MV = VV.currentTime + KV,
-        LV = new Set;
-      for (const lV of kV) {
-        const GV = IV(VV, XV, FV, lV, MV + lV.atMs / 1e3, dV * lV.level, (() => {
-          LV.delete(GV), 0 === LV.size && (XV.disconnect(), fV())
+    function vi(ii, ui, Ui, ei, Ri, mi) {
+      if (0 === ei.length) return mi(), () => {};
+      const vi = Wi * Ui.volume * Ri,
+        Si = ii.createGain();
+      Si.connect(ui);
+      const Pi = ii.currentTime + li,
+        Di = new Set;
+      for (const Wi of ei) {
+        const ui = Ii(ii, Si, Ui, Wi, Pi + Wi.atMs / 1e3, vi * Wi.level, (() => {
+          Di.delete(ui), 0 === Di.size && (Si.disconnect(), mi())
         }));
-        LV.add(GV)
+        Di.add(ui)
       }
       return () => {
-        const GV = VV.currentTime;
-        XV.gain.setTargetAtTime(0, GV, yV);
-        for (const VV of LV) try {
-          VV.stop(GV + 5 * yV)
+        const ui = ii.currentTime;
+        Si.gain.setTargetAtTime(0, ui, Gi);
+        for (const ii of Di) try {
+          ii.stop(ui + 5 * Gi)
         } catch {}
       }
     }
 
-    function XV(VV, GV) {
-      var FV;
-      const lV = kV.Howler.ctx,
-        fV = kV.Howler.masterGain;
-      if (!lV || !fV || !iV.e.get("soundOnFromAd")) return () => {};
-      const KV = kV.Howler;
-      return null === (FV = KV._autoResume) || void 0 === FV || FV.call(KV), dV(lV, fV, VV, GV, iV.e.get("soundVolume"), (() => {
-        var VV;
-        null === (VV = KV._autoSuspend) || void 0 === VV || VV.call(KV)
+    function Si(ii, ui) {
+      var Ui;
+      const Wi = ei.Howler.ctx,
+        mi = ei.Howler.masterGain;
+      if (!Wi || !mi || !Ri.c.get("soundOnFromAd")) return () => {};
+      const li = ei.Howler;
+      return null === (Ui = li._autoResume) || void 0 === Ui || Ui.call(li), vi(Wi, mi, ii, ui, Ri.c.get("soundVolume"), (() => {
+        var ii;
+        null === (ii = li._autoSuspend) || void 0 === ii || ii.call(li)
       }))
     }
   },
-  65186: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      closeClientGame: () => gF,
-      createDefaultClientPlugins: () => eF
+  65243: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      closeClientGame: () => dU,
+      createDefaultClientPlugins: () => YU
     });
-    var kV = FV(169);
+    var ei = Ui(171);
 
-    function iV() {
-      let VV;
+    function Ri() {
+      let ii;
       return {
-        onCreate(GV) {
-          VV = GV
+        onCreate(ui) {
+          ii = ui
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(GV, FV, iV, lV, fV, KV) {
-          var yV, IV;
-          if ("Iron Chest" !== VV.getMetaInfo(fV).rootName) return;
-          if (!VV.hasEffect(GV, "Thief")) return;
-          const dV = VV.getBlockData(FV, iV, lV);
-          return VV.getPlayerDbId(GV) !== (null === dV || void 0 === dV || null === (yV = dV.persisted) || void 0 === yV || null === (IV = yV.shared) || void 0 === IV ? void 0 : IV.ownerDbId) ? (VV.sendMessage(GV, [{
+        onPlayerAttemptAltAction(ui, Ui, Ri, Wi, mi, li) {
+          var Gi, Ii;
+          if ("Iron Chest" !== ii.getMetaInfo(mi).rootName) return;
+          if (!ii.hasEffect(ui, "Thief")) return;
+          const vi = ii.getBlockData(Ui, Ri, Wi);
+          return ii.getPlayerDbId(ui) !== (null === vi || void 0 === vi || null === (Gi = vi.persisted) || void 0 === Gi || null === (Ii = Gi.shared) || void 0 === Ii ? void 0 : Ii.ownerDbId) ? (ii.sendMessage(ui, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: kV.s.redUiText
+              color: ei.v.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var lV = FV(3972),
-      fV = FV(799);
-    const KV = 8.4,
-      yV = 1e-4,
-      IV = .15,
-      dV = .04,
-      XV = [.12, .04, .12],
-      MV = 26,
-      LV = {
+    var Wi = Ui(3983),
+      mi = Ui(780);
+    const li = 8.4,
+      Gi = 1e-4,
+      Ii = .15,
+      vi = .04,
+      Si = [.12, .04, .12],
+      Pi = 26,
+      Di = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: yV,
-        maxLifeTime: yV,
+        minLifeTime: Gi,
+        maxLifeTime: Gi,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -243,9 +243,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: lV.b.Standard
+        blendMode: Wi.d.Standard
       },
-      jV = {
+      Zi = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -255,7 +255,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: MV,
+        emitRate: Pi,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -269,161 +269,161 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: lV.b.Standard
+        blendMode: Wi.d.Standard
       },
-      RV = [0, 0, 0],
-      eV = [0, 0, 0];
+      Xi = [0, 0, 0],
+      Qi = [0, 0, 0];
 
-    function gV(VV) {
-      const GV = new Map;
-      let FV = null;
+    function zi(ii) {
+      const ui = new Map;
+      let Ui = null;
 
-      function kV(VV) {
-        var GV, FV;
-        null === (GV = VV.bubbles) || void 0 === GV || GV.stop(), null === (FV = VV.fish) || void 0 === FV || FV.stop()
+      function ei(ii) {
+        var ui, Ui;
+        null === (ui = ii.bubbles) || void 0 === ui || ui.stop(), null === (Ui = ii.fish) || void 0 === Ui || Ui.stop()
       }
 
-      function iV(FV) {
-        if (!FV.readDrawnPosition(VV, eV)) {
-          for (const VV of GV.values()) {
-            var kV;
-            null === (kV = VV.bubbles) || void 0 === kV || kV.setEmitRate(0)
+      function Ri(Ui) {
+        if (!Ui.readDrawnPosition(ii, Qi)) {
+          for (const ii of ui.values()) {
+            var ei;
+            null === (ei = ii.bubbles) || void 0 === ei || ei.setEmitRate(0)
           }
           return
         }
-        const iV = performance.now();
-        for (const [VV, fV] of GV) {
-          var lV;
-          if (null === (lV = fV.bubbles) || void 0 === lV || lV.setEmitRate(0), !FV.readDrawnPosition(VV, RV)) continue;
-          if (!((RV[0] - eV[0]) ** 2 + (RV[1] - eV[1]) ** 2 + (RV[2] - eV[2]) ** 2 < 900)) continue;
-          const GV = Math.max(0, fV.biteAt - iV),
-            kV = fV.approachDurationMs > 0 ? Math.min(1, 1 - GV / fV.approachDurationMs) : 1,
-            yV = (fV.approachDurationMs - GV) / 1e3,
-            gV = fV.phase + .25 * Math.sin(1.7 * yV + fV.phase),
-            YV = Math.min(fV.approachDurationMs / 3e3 * 2.8, KV) * (1 - kV) * (1 + .15 * Math.sin(2.1 * yV + fV.phase)),
-            wV = Math.min(1, 4 * (1 - kV)),
-            oV = (.45 * Math.sin(4.1 * yV + fV.phase) + .18 * Math.sin(9.7 * yV + 2 * fV.phase)) * wV,
-            OV = RV[0] + Math.cos(gV) * YV - Math.sin(gV) * oV,
-            tV = Math.ceil(fV.surfaceY),
-            qV = RV[2] + Math.sin(gV) * YV + Math.cos(gV) * oV,
+        const Ri = performance.now();
+        for (const [ii, mi] of ui) {
+          var Wi;
+          if (null === (Wi = mi.bubbles) || void 0 === Wi || Wi.setEmitRate(0), !Ui.readDrawnPosition(ii, Xi)) continue;
+          if (!((Xi[0] - Qi[0]) ** 2 + (Xi[1] - Qi[1]) ** 2 + (Xi[2] - Qi[2]) ** 2 < 900)) continue;
+          const ui = Math.max(0, mi.biteAt - Ri),
+            ei = mi.approachDurationMs > 0 ? Math.min(1, 1 - ui / mi.approachDurationMs) : 1,
+            Gi = (mi.approachDurationMs - ui) / 1e3,
+            zi = mi.phase + .25 * Math.sin(1.7 * Gi + mi.phase),
+            Yi = Math.min(mi.approachDurationMs / 3e3 * 2.8, li) * (1 - ei) * (1 + .15 * Math.sin(2.1 * Gi + mi.phase)),
+            di = Math.min(1, 4 * (1 - ei)),
+            si = (.45 * Math.sin(4.1 * Gi + mi.phase) + .18 * Math.sin(9.7 * Gi + 2 * mi.phase)) * di,
+            Oi = Xi[0] + Math.cos(zi) * Yi - Math.sin(zi) * si,
+            ti = Math.ceil(mi.surfaceY),
+            Ti = Xi[2] + Math.sin(zi) * Yi + Math.cos(zi) * si,
             {
-              fishAt: AV,
-              bubblesAt: TV
-            } = fV;
-          AV[0] = TV[0] = OV, AV[1] = tV + IV, TV[1] = tV + dV, AV[2] = TV[2] = qV, fV.fish ??= FV.createParticles(LV, {
-            pos: AV
-          }), fV.fish.moveTo(AV), fV.fish.emit(1), fV.bubbles ??= FV.createParticles(jV, {
-            pos: TV,
-            half: XV
-          }), fV.bubbles.moveTo(TV), fV.bubbles.setEmitRate(MV + 32 * (.5 + .5 * Math.sin(9 * yV + fV.phase)) ** 4 + 13 * kV)
+              fishAt: qi,
+              bubblesAt: gi
+            } = mi;
+          qi[0] = gi[0] = Oi, qi[1] = ti + Ii, gi[1] = ti + vi, qi[2] = gi[2] = Ti, mi.fish ??= Ui.createParticles(Di, {
+            pos: qi
+          }), mi.fish.moveTo(qi), mi.fish.emit(1), mi.bubbles ??= Ui.createParticles(Zi, {
+            pos: gi,
+            half: Si
+          }), mi.bubbles.moveTo(gi), mi.bubbles.setEmitRate(Pi + 32 * (.5 + .5 * Math.sin(9 * Gi + mi.phase)) ** 4 + 13 * ei)
         }
       }
       return {
-        onCreate(VV) {
-          FV = VV
+        onCreate(ii) {
+          Ui = ii
         },
         onAfterRender() {
-          FV && iV(FV)
+          Ui && Ri(Ui)
         },
         onClose() {
-          for (const VV of GV.values()) kV(VV);
-          GV.clear(), FV = null
+          for (const ii of ui.values()) ei(ii);
+          ui.clear(), Ui = null
         },
-        onReceivedMessageFromServer(VV, FV) {
-          if (VV !== fV.x) return;
+        onReceivedMessageFromServer(ii, Ui) {
+          if (ii !== mi.C) return;
           const {
-            hookId: iV,
-            waiting: lV
-          } = FV;
-          if (lV) GV.has(iV) || GV.set(iV, {
+            hookId: Ri,
+            waiting: Wi
+          } = Ui;
+          if (Wi) ui.has(Ri) || ui.set(Ri, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + lV.remainingMs,
-            approachDurationMs: lV.durationMs,
-            surfaceY: lV.surfaceY,
+            biteAt: performance.now() + Wi.remainingMs,
+            approachDurationMs: Wi.durationMs,
+            surfaceY: Wi.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const VV = GV.get(iV);
-            VV && kV(VV), GV.delete(iV)
+            const ii = ui.get(Ri);
+            ii && ei(ii), ui.delete(Ri)
           }
         }
       }
     }
-    var YV = FV(7938),
-      wV = FV(7931);
+    var Yi = Ui(8190),
+      di = Ui(8176);
 
-    function oV(VV) {
-      let GV, FV = null,
-        kV = null;
-      const iV = () => {
-        var VV;
-        null === (VV = kV) || void 0 === VV || VV(), kV = null
+    function si(ii) {
+      let ui, Ui = null,
+        ei = null;
+      const Ri = () => {
+        var ii;
+        null === (ii = ei) || void 0 === ii || ii(), ei = null
       };
       return {
-        onCreate(kV) {
-          GV = kV, FV = GV.getClientOption(VV, "dialogue")
+        onCreate(ei) {
+          ui = ei, Ui = ui.getClientOption(ii, "dialogue")
         },
         onAfterRender() {
-          if (!GV) return;
-          const lV = GV.getClientOption(VV, "dialogue");
-          if (lV === FV) return;
-          if (FV = lV, iV(), !lV || !1 === lV.animateIn) return;
+          if (!ui) return;
+          const Wi = ui.getClientOption(ii, "dialogue");
+          if (Wi === Ui) return;
+          if (Ui = Wi, Ri(), !Wi || !1 === Wi.animateIn) return;
           const {
-            plan: fV,
-            synth: KV
-          } = (0, wV.e)(lV);
-          KV && (kV = (0, YV.g)(KV, fV.blips))
+            plan: mi,
+            synth: li
+          } = (0, di.c)(Wi);
+          li && (ei = (0, Yi.g)(li, mi.blips))
         },
-        onClose: iV
+        onClose: Ri
       }
     }
-    var OV = FV(9907),
-      tV = FV(65188);
-    const qV = [
+    var Oi = Ui(10123),
+      ti = Ui(65245);
+    const Ti = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      AV = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      TV = [0, 1, 2, 0, 2, 3];
+      qi = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      gi = [0, 1, 2, 0, 2, 3];
 
-    function cV(VV, GV, FV) {
-      var kV;
-      let [iV, lV, fV] = GV;
-      if (VV.hasPackModel("Furnace")) return null;
-      const KV = ((null !== (kV = VV.getMetaInfo(FV).rot) && void 0 !== kV ? kV : 1) - 1) * Math.PI / 2,
-        yV = Math.PI + KV,
-        IV = Math.cos(yV),
-        dV = Math.sin(yV),
-        XV = [];
-      for (const [jV, RV] of qV) XV.push(jV * IV, RV, -jV * dV);
-      const MV = {
-          positions: XV,
-          indices: TV,
-          uvs: AV
+    function ri(ii, ui, Ui) {
+      var ei;
+      let [Ri, Wi, mi] = ui;
+      if (ii.hasPackModel("Furnace")) return null;
+      const li = ((null !== (ei = ii.getMetaInfo(Ui).rot) && void 0 !== ei ? ei : 1) - 1) * Math.PI / 2,
+        Gi = Math.PI + li,
+        Ii = Math.cos(Gi),
+        vi = Math.sin(Gi),
+        Si = [];
+      for (const [Zi, Xi] of Ti) Si.push(Zi * Ii, Xi, -Zi * vi);
+      const Pi = {
+          positions: Si,
+          indices: gi,
+          uvs: qi
         },
-        LV = [iV + .5 + .51 * Math.sin(KV), lV + .375, fV + .5 + .51 * Math.cos(KV)];
-      return VV.createGameMesh(MV, {
+        Di = [Ri + .5 + .51 * Math.sin(li), Wi + .375, mi + .5 + .51 * Math.cos(li)];
+      return ii.createGameMesh(Pi, {
         kind: "furnaceFire"
-      }, LV)
+      }, Di)
     }
 
-    function pV(VV) {
-      return Math.floor(VV / 200) % 3
+    function ki(ii) {
+      return Math.floor(ii / 200) % 3
     }
 
-    function aV(VV, GV, FV) {
-      VV.setGameMesh(GV, {
-        uvOffset: [0, FV / 3]
+    function ji(ii, ui, Ui) {
+      ii.setGameMesh(ui, {
+        uvOffset: [0, Ui / 3]
       })
     }
-    const BV = [.12, .025, .12],
-      mV = OV.d,
-      DV = [{
+    const ni = [.12, .025, .12],
+      Vi = Oi.b,
+      Hi = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -436,7 +436,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: lV.b.Standard,
+          blendMode: Wi.d.Standard,
           soft: !0
         },
         perSecond: 7
@@ -453,125 +453,125 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: lV.b.Add,
+          blendMode: Wi.d.Add,
           soft: !1
         },
         perSecond: 6
       }];
 
-    function CV(VV, GV) {
-      var FV;
-      const kV = VV.getMetaInfo(GV);
-      return "Furnace" === kV.rootName ? null !== (FV = kV.rot) && void 0 !== FV ? FV : 1 : null
+    function Ei(ii, ui) {
+      var Ui;
+      const ei = ii.getMetaInfo(ui);
+      return "Furnace" === ei.rootName ? null !== (Ui = ei.rot) && void 0 !== Ui ? Ui : 1 : null
     }
-    class UV {
+    class fi {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(VV, GV) {
-        const FV = VV.getBlockId(GV[0], GV[1], GV[2]),
-          kV = CV(VV, FV);
-        if (null === kV) return;
-        const iV = performance.now();
-        let lV = this.smokes.find((VV => VV.pos[0] === GV[0] && VV.pos[1] === GV[1] && VV.pos[2] === GV[2] && VV.rot === kV));
-        if (lV || (lV = {
-            pos: [GV[0], GV[1], GV[2]],
-            rot: kV,
-            endMs: iV,
+      start(ii, ui) {
+        const Ui = ii.getBlockId(ui[0], ui[1], ui[2]),
+          ei = Ei(ii, Ui);
+        if (null === ei) return;
+        const Ri = performance.now();
+        let Wi = this.smokes.find((ii => ii.pos[0] === ui[0] && ii.pos[1] === ui[1] && ii.pos[2] === ui[2] && ii.rot === ei));
+        if (Wi || (Wi = {
+            pos: [ui[0], ui[1], ui[2]],
+            rot: ei,
+            endMs: Ri,
             lastBurstMs: -1 / 0,
-            pending: new Array(DV.length).fill(0),
-            fire: cV(VV, GV, FV)
-          }, this.smokes.push(lV), null !== lV.fire && (aV(VV, lV.fire, pV(iV)), this.shownFireFrame = -1)), lV.endMs = iV + mV, this.smokes.length > 4) {
-          const GV = this.smokes.reduce(((VV, GV) => GV.endMs < VV.endMs ? GV : VV));
-          JV(VV, GV), this.smokes.splice(this.smokes.indexOf(GV), 1)
+            pending: new Array(Hi.length).fill(0),
+            fire: ri(ii, ui, Ui)
+          }, this.smokes.push(Wi), null !== Wi.fire && (ji(ii, Wi.fire, ki(Ri)), this.shownFireFrame = -1)), Wi.endMs = Ri + Vi, this.smokes.length > 4) {
+          const ui = this.smokes.reduce(((ii, ui) => ui.endMs < ii.endMs ? ui : ii));
+          Ni(ii, ui), this.smokes.splice(this.smokes.indexOf(ui), 1)
         }
-        iV - lV.lastBurstMs >= 300 && (lV.lastBurstMs = iV, DV.forEach(((VV, GV) => {
-          lV.pending[GV] += VV.style.count
+        Ri - Wi.lastBurstMs >= 300 && (Wi.lastBurstMs = Ri, Hi.forEach(((ii, ui) => {
+          Wi.pending[ui] += ii.style.count
         })))
       }
-      onAfterRender(VV, GV) {
+      onAfterRender(ii, ui) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const FV = performance.now();
-        this.smokes = this.smokes.filter((GV => {
-          const [kV, iV, lV] = GV.pos, fV = FV < GV.endMs && CV(VV, VV.getBlockId(kV, iV, lV)) === GV.rot;
-          return fV || JV(VV, GV), fV
+        const Ui = performance.now();
+        this.smokes = this.smokes.filter((ui => {
+          const [ei, Ri, Wi] = ui.pos, mi = Ui < ui.endMs && Ei(ii, ii.getBlockId(ei, Ri, Wi)) === ui.rot;
+          return mi || Ni(ii, ui), mi
         }));
-        const kV = pV(FV);
-        if (kV !== this.shownFireFrame) {
-          this.shownFireFrame = kV;
-          for (const GV of this.smokes) null !== GV.fire && aV(VV, GV.fire, kV)
+        const ei = ki(Ui);
+        if (ei !== this.shownFireFrame) {
+          this.shownFireFrame = ei;
+          for (const ui of this.smokes) null !== ui.fire && ji(ii, ui.fire, ei)
         }
-        if (!VV.particlesEnabled()) {
-          for (const VV of this.smokes) VV.pending.fill(0);
+        if (!ii.particlesEnabled()) {
+          for (const ii of this.smokes) ii.pending.fill(0);
           return
         }
-        const iV = Math.min(GV, 250) / 1e3;
-        for (const lV of this.smokes) {
-          const [GV, kV, fV] = lV.pos;
-          if (0 !== VV.getBlockId(GV, kV + 1, fV)) {
-            lV.pending.fill(0);
+        const Ri = Math.min(ui, 250) / 1e3;
+        for (const Wi of this.smokes) {
+          const [ui, ei, mi] = Wi.pos;
+          if (0 !== ii.getBlockId(ui, ei + 1, mi)) {
+            Wi.pending.fill(0);
             continue
           }
-          const KV = (lV.endMs - FV) / mV,
-            yV = this.centre;
-          yV[0] = GV + .5, yV[1] = kV + 1.275, yV[2] = fV + .5, DV.forEach(((GV, FV) => {
-            lV.pending[FV] += GV.perSecond * KV * iV;
-            const kV = Math.floor(lV.pending[FV]);
-            kV > 0 && this.emit(VV, FV, yV, kV) && (lV.pending[FV] -= kV)
+          const li = (Wi.endMs - Ui) / Vi,
+            Gi = this.centre;
+          Gi[0] = ui + .5, Gi[1] = ei + 1.275, Gi[2] = mi + .5, Hi.forEach(((ui, Ui) => {
+            Wi.pending[Ui] += ui.perSecond * li * Ri;
+            const ei = Math.floor(Wi.pending[Ui]);
+            ei > 0 && this.emit(ii, Ui, Gi, ei) && (Wi.pending[Ui] -= ei)
           }))
         }
       }
-      dispose(VV) {
-        for (const FV of this.smokes) JV(VV, FV);
+      dispose(ii) {
+        for (const Ui of this.smokes) Ni(ii, Ui);
         this.smokes = [];
-        for (const FV of null !== (GV = this.puffers) && void 0 !== GV ? GV : []) {
-          var GV;
-          FV.dispose()
+        for (const Ui of null !== (ui = this.puffers) && void 0 !== ui ? ui : []) {
+          var ui;
+          Ui.dispose()
         }
         this.puffers = null
       }
-      emit(VV, GV, FV, kV) {
-        return this.puffers ??= DV.map((VV => {
+      emit(ii, ui, Ui, ei) {
+        return this.puffers ??= Hi.map((ii => {
           let {
-            style: GV,
-            perSecond: FV
-          } = VV;
-          const kV = (GV.count / .3 + FV) * GV.life[1];
-          return new tV.h(GV, Math.ceil(4 * kV), BV)
-        })), this.puffers[GV].emit(VV, FV, this.renderFrame, kV)
+            style: ui,
+            perSecond: Ui
+          } = ii;
+          const ei = (ui.count / .3 + Ui) * ui.life[1];
+          return new ti.e(ui, Math.ceil(4 * ei), ni)
+        })), this.puffers[ui].emit(ii, Ui, this.renderFrame, ei)
       }
     }
 
-    function JV(VV, GV) {
-      null !== GV.fire && (VV.disposeGameMesh(GV.fire), GV.fire = null)
+    function Ni(ii, ui) {
+      null !== ui.fire && (ii.disposeGameMesh(ui.fire), ui.fire = null)
     }
 
-    function EV() {
-      let VV;
-      const GV = new UV;
+    function yi() {
+      let ii;
+      const ui = new fi;
       return {
-        onCreate(GV) {
-          VV = GV
+        onCreate(ui) {
+          ii = ui
         },
-        onReceivedMessageFromServer(FV, kV) {
-          FV === fV.B && GV.start(VV, kV)
+        onReceivedMessageFromServer(Ui, ei) {
+          Ui === mi.D && ui.start(ii, ei)
         },
-        onAfterRender(FV) {
-          GV.onAfterRender(VV, FV)
+        onAfterRender(Ui) {
+          ui.onAfterRender(ii, Ui)
         },
         onClose() {
-          GV.dispose(VV)
+          ui.dispose(ii)
         }
       }
     }
-    var uV = FV(948),
-      rV = FV(54032),
-      ZV = FV(39330),
-      WV = FV(162),
-      vV = FV(3315),
-      SV = FV(4570);
-    const PV = {
+    var Ki = Ui(914),
+      ci = Ui(54330),
+      oi = Ui(39371),
+      Fi = Ui(159),
+      xi = Ui(3307),
+      ai = Ui(4793);
+    const Ai = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -695,136 +695,136 @@ export const modules = {
           head_21_4: 131
         }
       },
-      HV = ["hat", "head"];
-    class nV {
+      Mi = ["hat", "head"];
+    class bi {
       constructor() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = VV, this.pose = {
+        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ii, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.eC = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.jH = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(VV) {
-        var GV;
+      step(ii) {
+        var ui;
         const {
-          feet: FV,
-          heading: kV,
-          tuning: iV
-        } = VV, lV = Math.min(Math.max(VV.dt, 0), .1), {
-          pose: fV,
-          eC: KV,
-          target: yV
+          feet: Ui,
+          heading: ei,
+          tuning: Ri
+        } = ii, Wi = Math.min(Math.max(ii.dt, 0), .1), {
+          pose: mi,
+          jH: li,
+          target: Gi
         } = this;
-        if (this.started && lV > 0) {
-          const VV = Math.hypot(FV[0] - this.lastFeet[0], FV[1] - this.lastFeet[1], FV[2] - this.lastFeet[2]);
-          this.speed += (VV / lV - this.speed) * Math.min(lV / .15, 1)
+        if (this.started && Wi > 0) {
+          const ii = Math.hypot(Ui[0] - this.lastFeet[0], Ui[1] - this.lastFeet[1], Ui[2] - this.lastFeet[2]);
+          this.speed += (ii / Wi - this.speed) * Math.min(Wi / .15, 1)
         }
-        this.lastFeet[0] = FV[0], this.lastFeet[1] = FV[1], this.lastFeet[2] = FV[2];
-        const IV = this.speed > .3;
-        this.stillS = IV ? 0 : this.stillS + lV;
-        const dV = this.stillS >= .6 && !this.tricking(iV) ? "perched" : "flying";
-        "flying" === dV && "perched" === fV.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += lV, this.stepTrick(iV, "flying" === dV && IV && this.sinceTakeOffS >= .4, lV), fV.mode = dV, fV.moving = IV;
-        const XV = Math.sin(kV),
-          MV = Math.cos(kV);
-        "perched" === dV ? (NV(yV, FV, iV.perchOffset, XV, MV), yV[1] += VV.headTopY - FV[1]) : (NV(yV, FV, iV.followOffset, XV, MV), yV[1] += function(VV, GV) {
-          return VV.bobAmplitude * Math.sin(2 * Math.PI * VV.bobHz * GV)
-        }(iV, VV.timeS));
+        this.lastFeet[0] = Ui[0], this.lastFeet[1] = Ui[1], this.lastFeet[2] = Ui[2];
+        const Ii = this.speed > .3;
+        this.stillS = Ii ? 0 : this.stillS + Wi;
+        const vi = this.stillS >= .6 && !this.tricking(Ri) ? "perched" : "flying";
+        "flying" === vi && "perched" === mi.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Wi, this.stepTrick(Ri, "flying" === vi && Ii && this.sinceTakeOffS >= .4, Wi), mi.mode = vi, mi.moving = Ii;
+        const Si = Math.sin(ei),
+          Pi = Math.cos(ei);
+        "perched" === vi ? (Bi(Gi, Ui, Ri.perchOffset, Si, Pi), Gi[1] += ii.headTopY - Ui[1]) : (Bi(Gi, Ui, Ri.followOffset, Si, Pi), Gi[1] += function(ii, ui) {
+          return ii.bobAmplitude * Math.sin(2 * Math.PI * ii.bobHz * ui)
+        }(Ri, ii.timeS));
         const {
-          pos: LV
-        } = fV, jV = Math.hypot(yV[0] - LV[0], yV[1] - LV[1], yV[2] - LV[2]);
-        if (!this.started || jV > 8 || "perched" === dV && (this.perchLocked || jV < .05)) this.perchLocked = this.started && "perched" === dV, LV[0] = yV[0], LV[1] = yV[1], LV[2] = yV[2], KV[0] = KV[1] = KV[2] = 0;
+          pos: Di
+        } = mi, Zi = Math.hypot(Gi[0] - Di[0], Gi[1] - Di[1], Gi[2] - Di[2]);
+        if (!this.started || Zi > 8 || "perched" === vi && (this.perchLocked || Zi < .05)) this.perchLocked = this.started && "perched" === vi, Di[0] = Gi[0], Di[1] = Gi[1], Di[2] = Gi[2], li[0] = li[1] = li[2] = 0;
         else {
-          const VV = iV.followStiffness;
-          for (let GV = 0; GV < 3; GV++) KV[GV] += (VV * VV * (yV[GV] - LV[GV]) - 2 * VV * KV[GV]) * lV, LV[GV] += KV[GV] * lV
+          const ii = Ri.followStiffness;
+          for (let ui = 0; ui < 3; ui++) li[ui] += (ii * ii * (Gi[ui] - Di[ui]) - 2 * ii * li[ui]) * Wi, Di[ui] += li[ui] * Wi
         }
-        const RV = kV + iV.yawOffset;
-        var eV;
-        return this.started ? fV.yaw += ((eV = RV - fV.yaw) - 2 * Math.PI * Math.round(eV / (2 * Math.PI))) * Math.min(8 * lV, 1) : fV.yaw = RV, this.started = !0, fV.seated = "perched" === dV && this.perchLocked, fV.clip = null === (GV = iV.clips) || void 0 === GV ? void 0 : GV[this.rV(dV, iV)], fV
+        const Xi = ei + Ri.yawOffset;
+        var Qi;
+        return this.started ? mi.yaw += ((Qi = Xi - mi.yaw) - 2 * Math.PI * Math.round(Qi / (2 * Math.PI))) * Math.min(8 * Wi, 1) : mi.yaw = Xi, this.started = !0, mi.seated = "perched" === vi && this.perchLocked, mi.clip = null === (ui = Ri.clips) || void 0 === ui ? void 0 : ui[this.He(vi, Ri)], mi
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(VV) {
-        return void 0 !== VV.trick && this.trickS < VV.trick.lengthS
+      tricking(ii) {
+        return void 0 !== ii.trick && this.trickS < ii.trick.lengthS
       }
-      stepTrick(VV, GV, FV) {
-        var kV;
-        this.trickS += FV;
+      stepTrick(ii, ui, Ui) {
+        var ei;
+        this.trickS += Ui;
         const {
-          trick: iV
-        } = VV;
-        iV && void 0 !== (null === (kV = VV.clips) || void 0 === kV ? void 0 : kV.trick) && GV && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(iV)), this.untilTrickS -= FV, this.untilTrickS <= 0 && !this.tricking(VV) && (this.trickS = 0, this.untilTrickS = this.trickGap(iV)))
+          trick: Ri
+        } = ii;
+        Ri && void 0 !== (null === (ei = ii.clips) || void 0 === ei ? void 0 : ei.trick) && ui && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Ri)), this.untilTrickS -= Ui, this.untilTrickS <= 0 && !this.tricking(ii) && (this.trickS = 0, this.untilTrickS = this.trickGap(Ri)))
       }
-      trickGap(VV) {
+      trickGap(ii) {
         let {
-          minGapS: GV,
-          maxGapS: FV
-        } = VV;
-        return GV + (FV - GV) * this.random()
+          minGapS: ui,
+          maxGapS: Ui
+        } = ii;
+        return ui + (Ui - ui) * this.random()
       }
-      rV(VV, GV) {
-        return "perched" === VV ? this.perchLocked ? "perch" : "land" : this.tricking(GV) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      He(ii, ui) {
+        return "perched" === ii ? this.perchLocked ? "perch" : "land" : this.tricking(ui) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function xV(VV, GV) {
-      let FV = SV.f;
-      for (const kV of HV) {
-        const iV = VV[kV];
-        if (void 0 === iV) continue;
-        const lV = (0, WV.d)(PV[kV], iV);
-        void 0 !== lV && lV > FV && !sV((0, WV.d)(vV.d[kV], iV), GV) && (FV = lV)
+    function Ji(ii, ui) {
+      let Ui = ai.f;
+      for (const ei of Mi) {
+        const Ri = ii[ei];
+        if (void 0 === Ri) continue;
+        const Wi = (0, Fi.e)(Ai[ei], Ri);
+        void 0 !== Wi && Wi > Ui && !wi((0, Fi.e)(xi.d[ei], Ri), ui) && (Ui = Wi)
       }
-      return (FV - SV.f) / 64
+      return (Ui - ai.f) / 64
     }
 
-    function sV(VV, GV) {
-      var FV;
-      const kV = null !== (FV = null === VV || void 0 === VV ? void 0 : VV.attachments) && void 0 !== FV ? FV : [];
-      return kV.length > 0 && kV.every((VV => {
-        var FV, kV;
-        return null !== (FV = null === (kV = VV.hideOnArmourPartsEquip) || void 0 === kV ? void 0 : kV.some(GV)) && void 0 !== FV && FV
+    function wi(ii, ui) {
+      var Ui;
+      const ei = null !== (Ui = null === ii || void 0 === ii ? void 0 : ii.attachments) && void 0 !== Ui ? Ui : [];
+      return ei.length > 0 && ei.every((ii => {
+        var Ui, ei;
+        return null !== (Ui = null === (ei = ii.hideOnArmourPartsEquip) || void 0 === ei ? void 0 : ei.some(ui)) && void 0 !== Ui && Ui
       }))
     }
 
-    function NV(VV, GV, FV, kV, iV) {
-      const [lV, fV, KV] = FV;
-      VV[0] = GV[0] + lV * iV + KV * kV, VV[1] = GV[1] + fV, VV[2] = GV[2] - lV * kV + KV * iV
+    function Bi(ii, ui, Ui, ei, Ri) {
+      const [Wi, mi, li] = Ui;
+      ii[0] = ui[0] + Wi * Ri + li * ei, ii[1] = ui[1] + mi, ii[2] = ui[2] - Wi * ei + li * Ri
     }
-    var zV = FV(54424);
-    class bV {
-      constructor(VV, GV, FV) {
-        this.api = VV, this.wearer = GV, this.name = FV, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new nV, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new VG(VV, {
+    var Li = Ui(54722);
+    class Ci {
+      constructor(ii, ui, Ui) {
+        this.api = ii, this.wearer = ui, this.name = Ui, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new bi, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Uu(ii, {
           local: !1
         })
       }
-      update(VV) {
-        var GV;
-        const FV = (0, ZV.h)(this.name);
-        if (!FV) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === FV.model && this.madeFrom.scale === FV.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(FV.model, FV.scale), this.madeFrom = FV, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(VV.opacity), !VV.petShown) return this.trail.update(this.trailOf(FV, VV.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const kV = this.motion.step({
-          dt: VV.dt,
-          feet: VV.feet,
-          heading: VV.heading,
-          headTopY: VV.headTopY + this.rise,
-          tuning: FV,
-          timeS: VV.timeS
+      update(ii) {
+        var ui;
+        const Ui = (0, oi.i)(this.name);
+        if (!Ui) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === Ui.model && this.madeFrom.scale === Ui.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Ui.model, Ui.scale), this.madeFrom = Ui, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(ii.opacity), !ii.petShown) return this.trail.update(this.trailOf(Ui, ii.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const ei = this.motion.step({
+          dt: ii.dt,
+          feet: ii.feet,
+          heading: ii.heading,
+          headTopY: ii.headTopY + this.rise,
+          tuning: Ui,
+          timeS: ii.timeS
         });
-        this.model.setPose(kV.pos, kV.yaw + Math.PI), this.model.setClip(null !== (GV = kV.clip) && void 0 !== GV ? GV : null);
-        const iV = kV.seated && VV.onDrawnHead ? FV : null;
-        iV !== this.perchedWith && (this.perchedWith = iV, this.setPerch()), this.setShown(!0), this.raiseNametag(FV.nametagRaise + this.rise), this.trail.update(this.trailOf(FV, VV.opacity), "flying" === kV.mode && kV.moving ? kV.pos : null, kV.yaw)
+        this.model.setPose(ei.pos, ei.yaw + Math.PI), this.model.setClip(null !== (ui = ei.clip) && void 0 !== ui ? ui : null);
+        const Ri = ei.seated && ii.onDrawnHead ? Ui : null;
+        Ri !== this.perchedWith && (this.perchedWith = Ri, this.setPerch()), this.setShown(!0), this.raiseNametag(Ui.nametagRaise + this.rise), this.trail.update(this.trailOf(Ui, ii.opacity), "flying" === ei.mode && ei.moving ? ei.pos : null, ei.yaw)
       }
-      allowTrail(VV) {
-        this.trailAllowed = VV
+      allowTrail(ii) {
+        this.trailAllowed = ii
       }
-      wearOver(VV) {
-        VV !== this.rise && (this.rise = VV, this.setPerch())
+      wearOver(ii) {
+        ii !== this.rise && (this.rise = ii, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -832,115 +832,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(VV, GV) {
-        return this.trailAllowed && VV.trail ? QV(VV.trail, GV) : null
+      trailOf(ii, ui) {
+        return this.trailAllowed && ii.trail ? uu(ii.trail, ui) : null
       }
-      raiseNametag(VV) {
-        VV !== this.raised && (this.raised = VV, this.api.setNametagOffset(this.wearer, VV))
+      raiseNametag(ii) {
+        ii !== this.raised && (this.raised = ii, this.api.setNametagOffset(this.wearer, ii))
       }
       freeModel() {
-        var VV;
-        null === (VV = this.model) || void 0 === VV || VV.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var ii;
+        null === (ii = this.model) || void 0 === ii || ii.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var VV;
-        const GV = this.perchedWith;
-        var FV;
-        if (!GV) return void(null === (FV = this.model) || void 0 === FV || FV.setPerch(null));
-        const [kV, iV, lV] = GV.perchOffset;
-        null === (VV = this.model) || void 0 === VV || VV.setPerch({
-          CV: this.wearer,
-          offset: [kV, iV + this.rise, lV],
-          yaw: GV.yawOffset
+        var ii;
+        const ui = this.perchedWith;
+        var Ui;
+        if (!ui) return void(null === (Ui = this.model) || void 0 === Ui || Ui.setPerch(null));
+        const [ei, Ri, Wi] = ui.perchOffset;
+        null === (ii = this.model) || void 0 === ii || ii.setPerch({
+          ke: this.wearer,
+          offset: [ei, Ri + this.rise, Wi],
+          yaw: ui.yawOffset
         })
       }
-      setShown(VV) {
-        this.model && VV !== this.shown && (this.shown = VV, this.model.setVisible(VV))
+      setShown(ii) {
+        this.model && ii !== this.shown && (this.shown = ii, this.model.setVisible(ii))
       }
     }
-    const hV = new WeakMap;
+    const iu = new WeakMap;
 
-    function QV(VV, GV) {
-      if (GV >= 1) return VV;
-      let FV = hV.get(VV);
-      FV || (FV = new Map, hV.set(VV, FV));
-      let kV = FV.get(GV);
-      return kV || (kV = {
-        particles: (0, zV.g)(VV.particles, GV),
-        offset: VV.offset
-      }, FV.set(GV, kV)), kV
+    function uu(ii, ui) {
+      if (ui >= 1) return ii;
+      let Ui = iu.get(ii);
+      Ui || (Ui = new Map, iu.set(ii, Ui));
+      let ei = Ui.get(ui);
+      return ei || (ei = {
+        particles: (0, Li.c)(ii.particles, ui),
+        offset: ii.offset
+      }, Ui.set(ui, ei)), ei
     }
-    class VG {
-      constructor(VV, GV) {
-        this.api = VV, this.opts = GV, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class Uu {
+      constructor(ii, ui) {
+        this.api = ii, this.opts = ui, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(VV, GV, FV) {
-        let kV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== GV;
-        if (VV !== this.madeFrom && this.stop(), !VV) return;
-        const iV = kV && null !== GV;
-        if (GV) {
+      update(ii, ui, Ui) {
+        let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== ui;
+        if (ii !== this.madeFrom && this.stop(), !ii) return;
+        const Ri = ei && null !== ui;
+        if (ui) {
           const {
-            centre: kV
+            centre: ei
           } = this;
-          if (NV(kV, GV, VV.offset, Math.sin(FV), Math.cos(FV)), this.particles) this.particles.moveTo(kV, this.half);
-          else if (iV) {
-            const GV = (0, zV.e)(VV);
-            this.half = GV.half, this.particles = this.api.createParticles({
-              ...GV.opts,
+          if (Bi(ei, ui, ii.offset, Math.sin(Ui), Math.cos(Ui)), this.particles) this.particles.moveTo(ei, this.half);
+          else if (Ri) {
+            const ui = (0, Li.b)(ii);
+            this.half = ui.half, this.particles = this.api.createParticles({
+              ...ui.opts,
               isLocal: this.opts.local
             }, {
-              pos: kV,
-              half: GV.half
-            }), this.madeFrom = VV, this.emitting = !0
+              pos: ei,
+              half: ui.half
+            }), this.madeFrom = ii, this.emitting = !0
           }
         }
-        this.particles && iV !== this.emitting && (this.emitting = iV, this.particles.setEmitRate(iV ? VV.particles.emitRate : 0))
+        this.particles && Ri !== this.emitting && (this.emitting = Ri, this.particles.setEmitRate(Ri ? ii.particles.emitRate : 0))
       }
       stop() {
-        var VV;
-        null === (VV = this.particles) || void 0 === VV || VV.stop(), this.particles = null, this.madeFrom = null
+        var ii;
+        null === (ii = this.particles) || void 0 === ii || ii.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class GG {
-      constructor(VV, GV) {
-        this.name = GV, this.particles = void 0, this.particles = new VG(VV, {
+    class eu {
+      constructor(ii, ui) {
+        this.name = ui, this.particles = void 0, this.particles = new Uu(ii, {
           local: !0
         })
       }
-      update(VV) {
-        const GV = (0, ZV.g)(this.name),
-          FV = null !== GV && VV.auraShown;
-        this.particles.update(GV && QV(GV, VV.opacity), VV.placed ? VV.feet : null, VV.heading, FV)
+      update(ii) {
+        const ui = (0, oi.h)(this.name),
+          Ui = null !== ui && ii.auraShown;
+        this.particles.update(ui && uu(ui, ii.opacity), ii.placed ? ii.feet : null, ii.heading, Ui)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const FG = .25,
-      kG = 48,
-      iG = 4,
-      lG = 24,
-      fG = 12,
-      KG = 12,
-      yG = .6,
-      IG = 1 / uV.h.playerEyeToHeightRatio;
+    const Ru = .25,
+      Wu = 48,
+      mu = 4,
+      lu = 24,
+      Gu = 12,
+      Iu = 12,
+      vu = .6,
+      Su = 1 / Ki.e.playerEyeToHeightRatio;
 
-    function dG(VV, GV, FV) {
-      const kV = VV.filter((VV => VV[GV] <= kG));
-      return kV.sort(((VV, FV) => VV[GV] - FV[GV])), new Set(kV.slice(0, FV).map((VV => VV.id)))
+    function Pu(ii, ui, Ui) {
+      const ei = ii.filter((ii => ii[ui] <= Wu));
+      return ei.sort(((ii, Ui) => ii[ui] - Ui[ui])), new Set(ei.slice(0, Ui).map((ii => ii.id)))
     }
 
-    function XG() {
-      let VV;
-      const GV = new Map;
-      let FV = 0,
-        kV = 0;
-      const iV = [0, 0, 0],
-        lV = (0, rV.i)();
-      let fV = !1,
-        KV = 0;
-      const yV = {
-        feet: iV,
+    function Du() {
+      let ii;
+      const ui = new Map;
+      let Ui = 0,
+        ei = 0;
+      const Ri = [0, 0, 0],
+        Wi = (0, ci.f)();
+      let mi = !1,
+        li = 0;
+      const Gi = {
+        feet: Ri,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -952,218 +952,218 @@ export const modules = {
         timeS: 0
       };
 
-      function IV(VV) {
-        var GV, FV;
-        null === (GV = VV.pet) || void 0 === GV || GV.dispose(), null === (FV = VV.aura) || void 0 === FV || FV.stop()
+      function Ii(ii) {
+        var ui, Ui;
+        null === (ui = ii.pet) || void 0 === ui || ui.dispose(), null === (Ui = ii.aura) || void 0 === Ui || Ui.stop()
       }
 
-      function dV(GV, FV) {
-        var kV, lV;
+      function vi(ui, Ui) {
+        var ei, Wi;
         const {
-          id: fV
-        } = GV, IV = VV.readDrawnPosition(fV, iV) ? VV.getDrawnHeading(fV) : null, dV = null === IV ? null : VV.getDrawnEyeHeight(fV);
-        yV.placed = null !== IV && null !== dV, yV.petShown = !1, yV.auraShown = !1;
-        let XV = !1;
-        if (null !== IV && null !== dV) {
-          const kV = FV.cameraPosition;
-          yV.heading = IV, yV.headTopY = iV[1] + dV * IG;
-          const lV = VV.isAlive(fV);
-          if (XV = lV && VV.isLocalPlayer(fV) && Math.hypot(kV[0] - iV[0], kV[1] - iV[1] - dV, kV[2] - iV[2]) < yG, yV.onDrawnHead = !XV, XV) yV.heading = FV.cameraHeading, yV.petShown = null !== GV.pet && VV.showOwnInFirstPerson(GV.pet.name), yV.auraShown = null !== GV.aura && VV.showOwnInFirstPerson(GV.aura.name);
+          id: mi
+        } = ui, Ii = ii.readDrawnPosition(mi, Ri) ? ii.getDrawnHeading(mi) : null, vi = null === Ii ? null : ii.getDrawnEyeHeight(mi);
+        Gi.placed = null !== Ii && null !== vi, Gi.petShown = !1, Gi.auraShown = !1;
+        let Si = !1;
+        if (null !== Ii && null !== vi) {
+          const ei = Ui.cameraPosition;
+          Gi.heading = Ii, Gi.headTopY = Ri[1] + vi * Su;
+          const Wi = ii.isAlive(mi);
+          if (Si = Wi && ii.isLocalPlayer(mi) && Math.hypot(ei[0] - Ri[0], ei[1] - Ri[1] - vi, ei[2] - Ri[2]) < vu, Gi.onDrawnHead = !Si, Si) Gi.heading = Ui.cameraHeading, Gi.petShown = null !== ui.pet && ii.showOwnInFirstPerson(ui.pet.name), Gi.auraShown = null !== ui.aura && ii.showOwnInFirstPerson(ui.aura.name);
           else {
-            const FV = lV && VV.isEntityDrawn(fV);
-            yV.petShown = FV, yV.auraShown = FV, FV && (GV.opacity = VV.getServerOpacity(fV))
+            const Ui = Wi && ii.isEntityDrawn(mi);
+            Gi.petShown = Ui, Gi.auraShown = Ui, Ui && (ui.opacity = ii.getServerOpacity(mi))
           }
         }
-        yV.opacity = XV ? 1 : GV.opacity, null === (kV = GV.pet) || void 0 === kV || kV.update(yV), null === (lV = GV.aura) || void 0 === lV || lV.update(yV), KV += (GV.pet && yV.petShown ? 1 : 0) + (GV.aura && yV.auraShown ? 1 : 0)
+        Gi.opacity = Si ? 1 : ui.opacity, null === (ei = ui.pet) || void 0 === ei || ei.update(Gi), null === (Wi = ui.aura) || void 0 === Wi || Wi.update(Gi), li += (ui.pet && Gi.petShown ? 1 : 0) + (ui.aura && Gi.auraShown ? 1 : 0)
       }
       return {
-        onCreate(GV) {
-          VV = GV
+        onCreate(ui) {
+          ii = ui
         },
-        onAfterRender(XV, MV) {
-          const LV = XV / 1e3;
-          kV += LV, FV -= LV, FV <= 0 && (FV = FG, function(FV) {
-            const kV = [];
-            (0, rV.e)(lV);
-            for (const fV of VV.getPlayerIds()) {
-              const KV = VV.getPlayerCosmetics(fV);
-              if (!KV || !VV.readDrawnPosition(fV, iV)) continue;
-              const yV = (0, ZV.e)(KV, "pet"),
-                IV = (0, ZV.e)(KV, "aura"),
-                dV = Math.hypot(iV[0] - FV[0], iV[1] - FV[1], iV[2] - FV[2]);
-              if (dV <= kG && VV.isAlive(fV) && (VV.isLocalPlayer(fV) || VV.isEntityDrawn(fV)) && (0, rV.l)(lV, KV, null !== IV, null !== yV), null === yV && null === IV) continue;
-              const XV = GV.get(fV);
-              kV.push({
-                id: fV,
-                pet: yV,
-                aura: IV,
-                rise: null === yV ? 0 : xV(KV, (GV => VV.isArmourPartWorn(fV, GV))),
-                petDist: null === yV ? 1 / 0 : dV - (null !== XV && void 0 !== XV && XV.pet ? iG : 0),
-                auraDist: null === IV ? 1 / 0 : dV - (null !== XV && void 0 !== XV && XV.aura ? iG : 0)
+        onAfterRender(Si, Pi) {
+          const Di = Si / 1e3;
+          ei += Di, Ui -= Di, Ui <= 0 && (Ui = Ru, function(Ui) {
+            const ei = [];
+            (0, ci.c)(Wi);
+            for (const mi of ii.getPlayerIds()) {
+              const li = ii.getPlayerCosmetics(mi);
+              if (!li || !ii.readDrawnPosition(mi, Ri)) continue;
+              const Gi = (0, oi.e)(li, "pet"),
+                Ii = (0, oi.e)(li, "aura"),
+                vi = Math.hypot(Ri[0] - Ui[0], Ri[1] - Ui[1], Ri[2] - Ui[2]);
+              if (vi <= Wu && ii.isAlive(mi) && (ii.isLocalPlayer(mi) || ii.isEntityDrawn(mi)) && (0, ci.o)(Wi, li, null !== Ii, null !== Gi), null === Gi && null === Ii) continue;
+              const Si = ui.get(mi);
+              ei.push({
+                id: mi,
+                pet: Gi,
+                aura: Ii,
+                rise: null === Gi ? 0 : Ji(li, (ui => ii.isArmourPartWorn(mi, ui))),
+                petDist: null === Gi ? 1 / 0 : vi - (null !== Si && void 0 !== Si && Si.pet ? mu : 0),
+                auraDist: null === Ii ? 1 / 0 : vi - (null !== Si && void 0 !== Si && Si.aura ? mu : 0)
               })
             }
-            const KV = dG(kV, "petDist", lG),
-              yV = VV.particlesEnabled(),
-              dV = yV ? dG(kV, "auraDist", fG) : new Set,
-              XV = yV ? dG(kV.filter((VV => {
-                var GV;
-                return null !== VV.pet && KV.has(VV.id) && void 0 !== (null === (GV = (0, ZV.h)(VV.pet)) || void 0 === GV ? void 0 : GV.trail)
-              })), "petDist", KG) : new Set,
-              MV = new Set;
+            const li = Pu(ei, "petDist", lu),
+              Gi = ii.particlesEnabled(),
+              vi = Gi ? Pu(ei, "auraDist", Gu) : new Set,
+              Si = Gi ? Pu(ei.filter((ii => {
+                var ui;
+                return null !== ii.pet && li.has(ii.id) && void 0 !== (null === (ui = (0, oi.i)(ii.pet)) || void 0 === ui ? void 0 : ui.trail)
+              })), "petDist", Iu) : new Set,
+              Pi = new Set;
             for (const {
-                id: iV,
-                pet: lV,
-                aura: fV,
-                rise: IV
+                id: Ri,
+                pet: Wi,
+                aura: mi,
+                rise: Ii
               }
-              of kV) {
-              var LV, jV, RV, eV, gV;
-              const FV = null !== (LV = GV.get(iV)) && void 0 !== LV ? LV : {
-                  id: iV,
+              of ei) {
+              var Di, Zi, Xi, Qi, zi;
+              const Ui = null !== (Di = ui.get(Ri)) && void 0 !== Di ? Di : {
+                  id: Ri,
                   pet: null,
                   aura: null,
                   opacity: 1
                 },
-                kV = KV.has(iV) ? lV : null,
-                yV = dV.has(iV) ? fV : null;
-              var YV, wV, oV;
-              (null === (jV = FV.pet) || void 0 === jV ? void 0 : jV.name) !== kV ? (null === (YV = FV.pet) || void 0 === YV || YV.dispose(), FV.pet = null === kV ? null : new bV(VV, iV, kV)) : null === (wV = FV.pet) || void 0 === wV || wV.refreshNametag(), null === (RV = FV.pet) || void 0 === RV || RV.wearOver(IV), null === (eV = FV.pet) || void 0 === eV || eV.allowTrail(XV.has(iV)), (null === (gV = FV.aura) || void 0 === gV ? void 0 : gV.name) !== yV && (null === (oV = FV.aura) || void 0 === oV || oV.stop(), FV.aura = null === yV ? null : new GG(VV, yV)), (FV.pet || FV.aura) && (GV.set(iV, FV), MV.add(iV))
+                ei = li.has(Ri) ? Wi : null,
+                Gi = vi.has(Ri) ? mi : null;
+              var Yi, di, si;
+              (null === (Zi = Ui.pet) || void 0 === Zi ? void 0 : Zi.name) !== ei ? (null === (Yi = Ui.pet) || void 0 === Yi || Yi.dispose(), Ui.pet = null === ei ? null : new Ci(ii, Ri, ei)) : null === (di = Ui.pet) || void 0 === di || di.refreshNametag(), null === (Xi = Ui.pet) || void 0 === Xi || Xi.wearOver(Ii), null === (Qi = Ui.pet) || void 0 === Qi || Qi.allowTrail(Si.has(Ri)), (null === (zi = Ui.aura) || void 0 === zi ? void 0 : zi.name) !== Gi && (null === (si = Ui.aura) || void 0 === si || si.stop(), Ui.aura = null === Gi ? null : new eu(ii, Gi)), (Ui.pet || Ui.aura) && (ui.set(Ri, Ui), Pi.add(Ri))
             }
-            for (const [VV, iV] of GV) MV.has(VV) || (IV(iV), GV.delete(VV));
-            fV = !0
-          }(MV.cameraPosition)), yV.dt = LV, yV.timeS = kV, KV = 0;
-          for (const VV of GV.values()) dV(VV, MV);
-          fV && (fV = !1, (0, rV.j)(lV, KV))
+            for (const [ii, Ri] of ui) Pi.has(ii) || (Ii(Ri), ui.delete(ii));
+            mi = !0
+          }(Pi.cameraPosition)), Gi.dt = Di, Gi.timeS = ei, li = 0;
+          for (const ii of ui.values()) vi(ii, Pi);
+          mi && (mi = !1, (0, ci.i)(Wi, li))
         },
         onClose() {
-          for (const VV of GV.values()) IV(VV);
-          GV.clear()
+          for (const ii of ui.values()) Ii(ii);
+          ui.clear()
         }
       }
     }
-    var MG = FV(12833),
-      LG = FV(9799),
-      jG = FV(65193),
-      RG = FV(9886),
-      eG = FV(1828),
-      gG = FV(2626),
-      YG = FV(21),
-      wG = FV(2674),
-      oG = FV(1909),
-      OG = FV(42365),
-      tG = FV(2619),
-      qG = FV(1795),
-      AG = FV(27),
-      TG = FV(36);
-    const cG = 10,
-      pG = "glassJoinCount",
-      aG = "glassCrouchTipSeen",
-      BG = 5e3,
-      mG = 2e3,
-      DG = 3,
-      CG = 3e5;
-    let UG = !1,
-      JG = null,
-      EG = !1,
-      uG = 0;
+    var Zu = Ui(13199),
+      Xu = Ui(10003),
+      Qu = Ui(65248),
+      zu = Ui(10103),
+      Yu = Ui(1746),
+      du = Ui(2593),
+      su = Ui(22),
+      Ou = Ui(2633),
+      tu = Ui(1859),
+      Tu = Ui(42344),
+      qu = Ui(2591),
+      hu = Ui(1708),
+      gu = Ui(31),
+      ru = Ui(45);
+    const ku = 10,
+      ju = "glassJoinCount",
+      nu = "glassCrouchTipSeen",
+      Vu = 5e3,
+      Hu = 2e3,
+      Eu = 3,
+      fu = 3e5;
+    let Nu = !1,
+      yu = null,
+      Ku = !1,
+      cu = 0;
 
-    function rG() {
-      return UG || !0 !== TG.j.getItem(aG) || (UG = !0), UG
+    function ou() {
+      return Nu || !0 !== ru.i.getItem(nu) || (Nu = !0), Nu
     }
 
-    function ZG() {
-      UG = !0, TG.j.setItem(aG, !0)
+    function Fu() {
+      Nu = !0, ru.i.setItem(nu, !0)
     }
 
-    function WG(VV) {
-      rG() || ("separate" !== VV ? (JG ??= Number(TG.j.getItem(pG)) || 0, JG < cG && (JG++, TG.j.setItem(pG, JG)), JG < cG || EG || !1 === wG.b.values.canCrouch || vG() || (EG = !0, (0, qG.o)(eG.w, {
-        maxAgeMs: CG
-      }).then((VV => {
-        !0 !== VV || rG() || vG() ? EG = !1 : function() {
+    function xu(ii) {
+      ou() || ("separate" !== ii ? (yu ??= Number(ru.i.getItem(ju)) || 0, yu < ku && (yu++, ru.i.setItem(ju, yu)), yu < ku || Ku || !1 === Ou.e.values.canCrouch || au() || (Ku = !0, (0, hu.l)(Yu.v, {
+        maxAgeMs: fu
+      }).then((ii => {
+        !0 !== ii || ou() || au() ? Ku = !1 : function() {
           if (function() {
-              if (YG.e.get("isTouchScreen")) return AG.i.wX("showBottomMessage", {
+              if (su.c.get("isTouchScreen")) return gu.h.dS("showBottomMessage", {
                 message: [{
                   translationKey: "glassTip:crouchTouch"
                 }],
-                timeoutLength: BG,
+                timeoutLength: Vu,
                 type: "Warning",
                 raised: !0
-              }), (0, OG.d)(BG), !0;
-              const VV = function() {
-                var VV;
-                if ((0, oG.k)()) return "";
-                const GV = null === (VV = tG.y.crouch) || void 0 === VV ? void 0 : VV.find((VV => !(0, gG.g)(VV) && "ControlLeft" !== VV && "ControlRight" !== VV));
-                return (0, tG.n)(null !== GV && void 0 !== GV ? GV : (0, tG.p)("crouch"))
+              }), (0, Tu.c)(Vu), !0;
+              const ii = function() {
+                var ii;
+                if ((0, tu.l)()) return "";
+                const ui = null === (ii = qu.x.crouch) || void 0 === ii ? void 0 : ii.find((ii => !(0, du.g)(ii) && "ControlLeft" !== ii && "ControlRight" !== ii));
+                return (0, qu.m)(null !== ui && void 0 !== ui ? ui : (0, qu.q)("crouch"))
               }();
-              return AG.i.wX("showBottomMessage", {
-                message: [VV ? {
+              return gu.h.dS("showBottomMessage", {
+                message: [ii ? {
                   translationKey: "glassTip:crouchKey",
                   params: {
-                    key: VV
+                    key: ii
                   }
                 } : {
                   translationKey: "glassTip:crouch"
                 }],
-                timeoutLength: BG,
+                timeoutLength: Vu,
                 type: "Warning"
               }), !1
             }()) {
-            const VV = (0, AG.m)("showBottomMessage", (() => {
-                clearTimeout(GV), VV(), (0, OG.d)(0)
+            const ii = (0, gu.k)("showBottomMessage", (() => {
+                clearTimeout(ui), ii(), (0, Tu.c)(0)
               })),
-              GV = setTimeout(VV, BG)
+              ui = setTimeout(ii, Vu)
           }
-          const VV = (0, AG.m)("showBottomMessage", (() => {
-              clearTimeout(GV), VV(), uG++, uG >= DG && ZG(), EG = !1
+          const ii = (0, gu.k)("showBottomMessage", (() => {
+              clearTimeout(ui), ii(), cu++, cu >= Eu && Fu(), Ku = !1
             })),
-            GV = setTimeout((() => {
-              VV(), vG() || ZG(), EG = !1
-            }), mG)
+            ui = setTimeout((() => {
+              ii(), au() || Fu(), Ku = !1
+            }), Hu)
         }()
-      })))) : ZG())
+      })))) : Fu())
     }
 
-    function vG() {
-      return YG.e.get("isUiHiddenByCamera") || YG.e.get("isUiHiddenByPostMatch")
+    function au() {
+      return su.c.get("isUiHiddenByCamera") || su.c.get("isUiHiddenByPostMatch")
     }
 
-    function SG(VV) {
-      let GV;
+    function Au(ii) {
+      let ui;
       return {
-        onCreate(VV) {
-          GV = VV
+        onCreate(ii) {
+          ui = ii
         },
-        onPlayerChangeBlock(FV, kV, iV, lV, fV, KV) {
-          if (FV !== VV || !(KV in LG.l)) return;
-          const yV = (0, LG.n)(KV);
-          if (void 0 === (0, jG.D)(yV) || 0 !== (0, jG.p)(yV)) return;
-          const IV = (0, jG.i)(yV),
-            dV = (0, jG.m)(yV);
-          if (0 === (IV & dV)) return void WG("separate");
-          RG.h.some(((VV, FV) => {
-            let [fV, KV, XV] = VV;
-            const MV = GV.getBlockId(kV + fV, iV + KV, lV + XV);
-            return 0 !== (IV & dV & 1 << FV) && (0, jG.I)(yV, MV) && 0 !== ((0, jG.i)(MV) & 1 << (0, RG.p)(FV))
-          })) && WG("joined")
+        onPlayerChangeBlock(Ui, ei, Ri, Wi, mi, li) {
+          if (Ui !== ii || !(li in Xu.n)) return;
+          const Gi = (0, Xu.q)(li);
+          if (void 0 === (0, Qu.C)(Gi) || 0 !== (0, Qu.m)(Gi)) return;
+          const Ii = (0, Qu.g)(Gi),
+            vi = (0, Qu.j)(Gi);
+          if (0 === (Ii & vi)) return void xu("separate");
+          zu.j.some(((ii, Ui) => {
+            let [mi, li, Si] = ii;
+            const Pi = ui.getBlockId(ei + mi, Ri + li, Wi + Si);
+            return 0 !== (Ii & vi & 1 << Ui) && (0, Qu.J)(Gi, Pi) && 0 !== ((0, Qu.g)(Pi) & 1 << (0, zu.q)(Ui))
+          })) && xu("joined")
         }
       }
     }
-    const PG = "skyblockLoot",
-      HG = "autoPickupClick";
-    var nG = FV(2316);
+    const Mu = "skyblockLoot",
+      bu = "autoPickupClick";
+    var Ju = Ui(2277);
 
-    function xG(VV, GV) {
+    function wu(ii, ui) {
       return [{
         timeFraction: 0,
-        minColor: [255 * VV[0], 255 * VV[1], 255 * VV[2], 1],
-        maxColor: [255 * GV[0], 255 * GV[1], 255 * GV[2], 1]
+        minColor: [255 * ii[0], 255 * ii[1], 255 * ii[2], 1],
+        maxColor: [255 * ui[0], 255 * ui[1], 255 * ui[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const sG = [0, 0, 0],
-      NG = {
+    const Bu = [0, 0, 0],
+      pu = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1174,20 +1174,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: sG,
-        dir2: sG,
-        blendMode: lV.b.OneOne
+        dir1: Bu,
+        dir2: Bu,
+        blendMode: Wi.d.OneOne
       },
-      zG = {
-        ...NG,
-        colorGradients: xG([1, .88, .38], [1, .65, .15])
+      Lu = {
+        ...pu,
+        colorGradients: wu([1, .88, .38], [1, .65, .15])
       },
-      bG = {
-        ...NG,
-        colorGradients: xG([.55, .95, 1], [.9, 1, 1])
+      Cu = {
+        ...pu,
+        colorGradients: wu([.55, .95, 1], [.9, 1, 1])
       },
-      hG = [.5, .5, .5],
-      QG = {
+      iU = [.5, .5, .5],
+      uU = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1198,24 +1198,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: xG([1, .12, .12], [1, .35, .2]),
-        blendMode: lV.b.OneOne
+        colorGradients: wu([1, .12, .12], [1, .35, .2]),
+        blendMode: Wi.d.OneOne
       };
-    class VF {
+    class UU {
       constructor() {
         this.drops = new Map
       }
-      WX(VV, GV) {
-        if ("overflowFlash" === GV.kind) {
-          const [FV, kV, iV] = GV.position, lV = VV.createParticles(QG, {
-            pos: [FV, kV, iV],
-            half: hG
+      oS(ii, ui) {
+        if ("overflowFlash" === ui.kind) {
+          const [Ui, ei, Ri] = ui.position, Wi = ii.createParticles(uU, {
+            pos: [Ui, ei, Ri],
+            half: iU
           });
-          return lV.emit(18), void lV.stop()
+          return Wi.emit(18), void Wi.stop()
         }
-        this.drops.has(GV.itemId) || this.drops.set(GV.itemId, {
-          owner: GV.owner,
-          cosmetic: GV.cosmetic,
+        this.drops.has(ui.itemId) || this.drops.set(ui.itemId, {
+          owner: ui.owner,
+          cosmetic: ui.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1224,437 +1224,437 @@ export const modules = {
           particles: null
         })
       }
-      PX(VV) {
+      xS(ii) {
         if (0 === this.drops.size) return;
-        const GV = performance.now(),
-          FV = VV.getCameraPosition();
-        let kV = 0;
-        for (const lV of this.drops.values()) null !== lV.particles && kV++;
-        for (const [lV, fV] of this.drops) {
-          const KV = VV.getPositionView(lV);
-          if (null === KV) {
-            var iV;
-            if (fV.seen || GV - fV.markedAt > 5e3) null !== fV.particles && kV--, null === (iV = fV.particles) || void 0 === iV || iV.stop(), this.drops.delete(lV);
+        const ui = performance.now(),
+          Ui = ii.getCameraPosition();
+        let ei = 0;
+        for (const Wi of this.drops.values()) null !== Wi.particles && ei++;
+        for (const [Wi, mi] of this.drops) {
+          const li = ii.getPositionView(Wi);
+          if (null === li) {
+            var Ri;
+            if (mi.seen || ui - mi.markedAt > 5e3) null !== mi.particles && ei--, null === (Ri = mi.particles) || void 0 === Ri || Ri.stop(), this.drops.delete(Wi);
             continue
           }
-          fV.cosmetic || !VV.isLocalPlayer(fV.owner) || fV.pickupDelayCleared || (VV.clearPickupDelay(lV), fV.pickupDelayCleared = !0);
-          const yV = fV.lastPosition,
-            IV = fV.seen && (KV[0] - yV[0]) ** 2 + (KV[1] - yV[1]) ** 2 + (KV[2] - yV[2]) ** 2 > 4e-4,
-            dV = (KV[0] - FV[0]) ** 2 + (KV[1] - FV[1]) ** 2 + (KV[2] - FV[2]) ** 2 < 2025;
-          fV.seen = !0, yV[0] = KV[0], yV[1] = KV[1], yV[2] = KV[2], IV && (fV.lastMovingAt = GV), null !== fV.particles && (!dV || GV - fV.lastMovingAt > 500) && (fV.particles.stop(), fV.particles = null, kV--), IV && dV && null === fV.particles && kV < 32 && (fV.particles = VV.createParticles(fV.cosmetic ? bG : zG, {
-            pos: KV
-          }), kV++), null !== fV.particles && (fV.particles.moveTo(KV), fV.particles.setEmitRate(IV ? 12 : 0)), !IV && null === fV.particles && GV - Math.max(fV.lastMovingAt, fV.markedAt) > 2e3 && this.drops.delete(lV)
+          mi.cosmetic || !ii.isLocalPlayer(mi.owner) || mi.pickupDelayCleared || (ii.clearPickupDelay(Wi), mi.pickupDelayCleared = !0);
+          const Gi = mi.lastPosition,
+            Ii = mi.seen && (li[0] - Gi[0]) ** 2 + (li[1] - Gi[1]) ** 2 + (li[2] - Gi[2]) ** 2 > 4e-4,
+            vi = (li[0] - Ui[0]) ** 2 + (li[1] - Ui[1]) ** 2 + (li[2] - Ui[2]) ** 2 < 2025;
+          mi.seen = !0, Gi[0] = li[0], Gi[1] = li[1], Gi[2] = li[2], Ii && (mi.lastMovingAt = ui), null !== mi.particles && (!vi || ui - mi.lastMovingAt > 500) && (mi.particles.stop(), mi.particles = null, ei--), Ii && vi && null === mi.particles && ei < 32 && (mi.particles = ii.createParticles(mi.cosmetic ? Cu : Lu, {
+            pos: li
+          }), ei++), null !== mi.particles && (mi.particles.moveTo(li), mi.particles.setEmitRate(Ii ? 12 : 0)), !Ii && null === mi.particles && ui - Math.max(mi.lastMovingAt, mi.markedAt) > 2e3 && this.drops.delete(Wi)
         }
       }
       dispose() {
-        for (const GV of this.drops.values()) {
-          var VV;
-          null === (VV = GV.particles) || void 0 === VV || VV.stop()
+        for (const ui of this.drops.values()) {
+          var ii;
+          null === (ii = ui.particles) || void 0 === ii || ii.stop()
         }
         this.drops.clear()
       }
     }
-    const GF = new Set;
+    const eU = new Set;
 
-    function FF() {
-      let VV;
-      const GV = new VF;
+    function RU() {
+      let ii;
+      const ui = new UU;
       return {
-        onCreate(GV) {
-          VV = GV
+        onCreate(ui) {
+          ii = ui
         },
-        onReceivedMessageFromServer(FV, kV) {
-          if (FV === PG) GV.WX(VV, kV);
-          else if (FV === HG) {
-            const VV = kV,
-              GV = `${VV.id}|${VV.value}`;
-            GF.has(GV) || (GF.add(GV), (0, nG.f)({
-              id: VV.id,
-              value: VV.value
+        onReceivedMessageFromServer(Ui, ei) {
+          if (Ui === Mu) ui.oS(ii, ei);
+          else if (Ui === bu) {
+            const ii = ei,
+              ui = `${ii.id}|${ii.value}`;
+            eU.has(ui) || (eU.add(ui), (0, Ju.g)({
+              id: ii.id,
+              value: ii.value
             }))
           }
         },
-        PX() {
-          GV.PX(VV)
+        xS() {
+          ui.xS(ii)
         },
         onClose() {
-          GV.dispose()
+          ui.dispose()
         }
       }
     }
-    var kF = FV(65199),
-      iF = FV(42579);
-    const lF = "worldBuilderSelection";
-    var fF = FV(65215),
-      KF = FV(65217);
-    const yF = .06,
-      IF = .02,
-      dF = {
+    var WU = Ui(65253),
+      mU = Ui(42545);
+    const lU = "worldBuilderSelection";
+    var GU = Ui(65265),
+      IU = Ui(65270);
+    const vU = .06,
+      SU = .02,
+      PU = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      XF = {
+      DU = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      MF = (fF.k + IF) / fF.k,
-      LF = (0, fF.b)().map((VV => {
-        let [GV, FV, kV, iV, lV, fV] = VV;
-        return [GV * MF, FV * MF, kV * MF, iV * MF, lV * MF, fV * MF]
+      ZU = (GU.j + SU) / GU.j,
+      XU = (0, GU.b)().map((ii => {
+        let [ui, Ui, ei, Ri, Wi, mi] = ii;
+        return [ui * ZU, Ui * ZU, ei * ZU, Ri * ZU, Wi * ZU, mi * ZU]
       })),
-      jF = [{
+      QU = [{
         rgb: [1, .45, .35],
-        alpha: fF.o
+        alpha: GU.m
       }, {
         rgb: [.35, .65, 1],
-        alpha: fF.o
+        alpha: GU.m
       }];
 
-    function RF() {
-      let VV, GV = [];
-      const FV = [null, null];
+    function zU() {
+      let ii, ui = [];
+      const Ui = [null, null];
 
-      function iV(GV, kV) {
-        const iV = FV[GV];
-        null !== iV ? VV.setGameMesh(iV, kV ? {
-          anchor: kV,
+      function Ri(ui, ei) {
+        const Ri = Ui[ui];
+        null !== Ri ? ii.setGameMesh(Ri, ei ? {
+          anchor: ei,
           visible: !0
         } : {
           visible: !1
-        }) : kV && (FV[GV] = (0, KF.p)(VV, LF, jF[GV], kV))
+        }) : ei && (Ui[ui] = (0, IU.p)(ii, XU, QU[ui], ei))
       }
       return {
-        onCreate(GV) {
-          VV = GV
+        onCreate(ui) {
+          ii = ui
         },
-        onReceivedMessageFromServer(FV, lV) {
-          FV === lF && function(FV) {
-            let [lV, fV] = FV;
-            for (const kV of GV) VV.disposeGameMesh(kV);
-            if (GV = [], lV && fV) {
+        onReceivedMessageFromServer(Ui, Wi) {
+          Ui === lU && function(Ui) {
+            let [Wi, mi] = Ui;
+            for (const ei of ui) ii.disposeGameMesh(ei);
+            if (ui = [], Wi && mi) {
               const {
-                low: FV,
-                high: iV
-              } = (0, kV.Gb)(lV, fV), KV = [iV[0] + 1, iV[1] + 1, iV[2] + 1], yV = [(FV[0] + KV[0]) / 2, (FV[1] + KV[1]) / 2, (FV[2] + KV[2]) / 2], IV = [KV[0] - FV[0] + 2 * IF, KV[1] - FV[1] + 2 * IF, KV[2] - FV[2] + 2 * IF];
-              GV = [(0, KF.m)(VV, [
-                [yV, IV]
-              ], XF), (0, KF.m)(VV, (0, KF.r)(FV, KV, yF), dF)]
+                low: Ui,
+                high: Ri
+              } = (0, ei.Pb)(Wi, mi), li = [Ri[0] + 1, Ri[1] + 1, Ri[2] + 1], Gi = [(Ui[0] + li[0]) / 2, (Ui[1] + li[1]) / 2, (Ui[2] + li[2]) / 2], Ii = [li[0] - Ui[0] + 2 * SU, li[1] - Ui[1] + 2 * SU, li[2] - Ui[2] + 2 * SU];
+              ui = [(0, IU.m)(ii, [
+                [Gi, Ii]
+              ], DU), (0, IU.m)(ii, (0, IU.s)(Ui, li, vU), PU)]
             }
-            iV(0, lV), iV(1, (0, iF.f)(lV, fV) ? null : fV)
-          }(lV)
+            Ri(0, Wi), Ri(1, (0, mU.g)(Wi, mi) ? null : mi)
+          }(Wi)
         }
       }
     }
 
-    function eF(VV, GV, FV, kV) {
+    function YU(ii, ui, Ui, ei) {
       return {
-        cosmeticCompanions: XG(),
-        dialogue: oV(kV.localPlayerId),
-        fishing: gV(kV.localPlayerId),
-        furnaceSmoke: EV(),
-        glassCrouchTip: SG(kV.localPlayerId),
-        ironChest: iV(),
-        lavaParticles: (0, kF.d)(kV.localPlayerId),
-        localBlockBroken: (0, MG.b)(),
-        magnetLoot: FF(),
-        worldBuilderSelection: RF()
+        cosmeticCompanions: Du(),
+        dialogue: si(ei.localPlayerId),
+        fishing: zi(ei.localPlayerId),
+        furnaceSmoke: yi(),
+        glassCrouchTip: Au(ei.localPlayerId),
+        ironChest: Ri(),
+        lavaParticles: (0, WU.b)(ei.localPlayerId),
+        localBlockBroken: (0, Zu.c)(),
+        magnetLoot: RU(),
+        worldBuilderSelection: zU()
       }
     }
 
-    function gF(VV, GV) {
-      for (const iV of [VV, ...null !== GV && void 0 !== GV ? GV : []]) try {
-        var FV;
-        null === iV || void 0 === iV || null === (FV = iV.onClose) || void 0 === FV || FV.call(iV)
-      } catch (kV) {
-        console.error("Error in client onClose callback", kV)
+    function dU(ii, ui) {
+      for (const Ri of [ii, ...null !== ui && void 0 !== ui ? ui : []]) try {
+        var Ui;
+        null === Ri || void 0 === Ri || null === (Ui = Ri.onClose) || void 0 === Ui || Ui.call(Ri)
+      } catch (ei) {
+        console.error("Error in client onClose callback", ei)
       }
     }
   },
-  65217: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => yV,
-      g: () => fV,
-      j: () => KV,
-      l: () => IV,
-      m: () => XV,
-      p: () => MV,
-      r: () => dV
+  65270: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Gi,
+      g: () => mi,
+      h: () => li,
+      k: () => Ii,
+      m: () => Si,
+      p: () => Pi,
+      s: () => vi
     });
-    const kV = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      iV = [0, 1, 2, 0, 2, 3],
-      lV = [4, 5];
+    const ei = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Ri = [0, 1, 2, 0, 2, 3],
+      Wi = [4, 5];
 
-    function fV(VV, GV, FV, kV, iV) {
-      for (let fV = 0; fV < 6; fV++) lV.includes(fV) === iV && LV(VV, GV, FV, kV, fV)
+    function mi(ii, ui, Ui, ei, Ri) {
+      for (let mi = 0; mi < 6; mi++) Wi.includes(mi) === Ri && Di(ii, ui, Ui, ei, mi)
     }
 
-    function KV(VV, GV, FV, kV) {
-      for (let iV = 0; iV < 6; iV++) LV(VV, GV, FV, kV, iV)
+    function li(ii, ui, Ui, ei) {
+      for (let Ri = 0; Ri < 6; Ri++) Di(ii, ui, Ui, ei, Ri)
     }
 
-    function yV(VV, GV, FV, kV, iV) {
-      for (let lV = 0; lV < 3; lV++) {
-        const [fV, yV] = [(lV + 1) % 3, (lV + 2) % 3];
-        for (const IV of [-1, 1])
-          for (const dV of [-1, 1]) {
-            const XV = [FV[0], FV[1], FV[2]];
-            XV[fV] += IV * kV[fV] / 2, XV[yV] += dV * kV[yV] / 2;
-            const MV = [iV, iV, iV];
-            MV[lV] = kV[lV] + iV, KV(VV, GV, XV, MV)
+    function Gi(ii, ui, Ui, ei, Ri) {
+      for (let Wi = 0; Wi < 3; Wi++) {
+        const [mi, Gi] = [(Wi + 1) % 3, (Wi + 2) % 3];
+        for (const Ii of [-1, 1])
+          for (const vi of [-1, 1]) {
+            const Si = [Ui[0], Ui[1], Ui[2]];
+            Si[mi] += Ii * ei[mi] / 2, Si[Gi] += vi * ei[Gi] / 2;
+            const Pi = [Ri, Ri, Ri];
+            Pi[Wi] = ei[Wi] + Ri, li(ii, ui, Si, Pi)
           }
       }
     }
 
-    function IV(VV, GV, FV, lV, fV) {
-      for (let KV = 0; KV < 6; KV++)
-        for (const yV of [0, 1]) {
-          const [IV, dV, XV] = [yV + 2, yV + 1, (yV + 3) % 4], MV = VV.length / 3;
-          for (const [GV, iV] of [
-              [yV, dV],
-              [IV, dV],
-              [IV, XV],
-              [yV, XV]
+    function Ii(ii, ui, Ui, Wi, mi) {
+      for (let li = 0; li < 6; li++)
+        for (const Gi of [0, 1]) {
+          const [Ii, vi, Si] = [Gi + 2, Gi + 1, (Gi + 3) % 4], Pi = ii.length / 3;
+          for (const [ui, Ri] of [
+              [Gi, vi],
+              [Ii, vi],
+              [Ii, Si],
+              [Gi, Si]
             ])
-            for (let yV = 0; yV < 3; yV++) {
-              const IV = kV[3 * (4 * KV + GV) + yV],
-                dV = kV[3 * (4 * KV + iV) + yV];
-              VV.push((IV + (dV - IV) * fV) * lV / 2 + FV[yV])
+            for (let Gi = 0; Gi < 3; Gi++) {
+              const Ii = ei[3 * (4 * li + ui) + Gi],
+                vi = ei[3 * (4 * li + Ri) + Gi];
+              ii.push((Ii + (vi - Ii) * mi) * Wi / 2 + Ui[Gi])
             }
-          for (const VV of iV) GV.push(MV + VV)
+          for (const ii of Ri) ui.push(Pi + ii)
         }
     }
 
-    function dV(VV, GV, FV) {
-      const kV = [GV[0] - VV[0], GV[1] - VV[1], GV[2] - VV[2]],
-        iV = [(VV[0] + GV[0]) / 2, (VV[1] + GV[1]) / 2, (VV[2] + GV[2]) / 2],
-        lV = [];
-      for (let fV = 0; fV < 3; fV++) {
-        const KV = (fV + 1) % 3,
-          yV = (fV + 2) % 3;
-        for (const IV of [VV[KV], GV[KV]])
-          for (const dV of [VV[yV], GV[yV]]) {
-            const VV = [0, 0, 0],
-              GV = [FV, FV, FV];
-            VV[fV] = iV[fV], GV[fV] = kV[fV] + FV, VV[KV] = IV, VV[yV] = dV, lV.push([VV, GV])
+    function vi(ii, ui, Ui) {
+      const ei = [ui[0] - ii[0], ui[1] - ii[1], ui[2] - ii[2]],
+        Ri = [(ii[0] + ui[0]) / 2, (ii[1] + ui[1]) / 2, (ii[2] + ui[2]) / 2],
+        Wi = [];
+      for (let mi = 0; mi < 3; mi++) {
+        const li = (mi + 1) % 3,
+          Gi = (mi + 2) % 3;
+        for (const Ii of [ii[li], ui[li]])
+          for (const vi of [ii[Gi], ui[Gi]]) {
+            const ii = [0, 0, 0],
+              ui = [Ui, Ui, Ui];
+            ii[mi] = Ri[mi], ui[mi] = ei[mi] + Ui, ii[li] = Ii, ii[Gi] = vi, Wi.push([ii, ui])
           }
       }
-      return lV
+      return Wi
     }
 
-    function XV(VV, GV, FV) {
-      const kV = GV[0][0],
-        iV = [],
-        lV = [];
-      for (const [fV, yV] of GV) KV(iV, lV, [fV[0] - kV[0], fV[1] - kV[1], fV[2] - kV[2]], yV);
-      return VV.createGameMesh({
-        positions: iV,
-        indices: lV
-      }, FV, kV)
+    function Si(ii, ui, Ui) {
+      const ei = ui[0][0],
+        Ri = [],
+        Wi = [];
+      for (const [mi, Gi] of ui) li(Ri, Wi, [mi[0] - ei[0], mi[1] - ei[1], mi[2] - ei[2]], Gi);
+      return ii.createGameMesh({
+        positions: Ri,
+        indices: Wi
+      }, Ui, ei)
     }
 
-    function MV(VV, GV, FV, kV) {
-      const iV = [],
-        lV = [];
-      for (const [fV, yV, IV, dV, XV, MV] of GV) KV(iV, lV, [dV + .5, XV + .5, MV + .5], [fV, yV, IV]);
-      return VV.createGameMesh({
-        positions: iV,
-        indices: lV
-      }, FV, kV)
+    function Pi(ii, ui, Ui, ei) {
+      const Ri = [],
+        Wi = [];
+      for (const [mi, Gi, Ii, vi, Si, Pi] of ui) li(Ri, Wi, [vi + .5, Si + .5, Pi + .5], [mi, Gi, Ii]);
+      return ii.createGameMesh({
+        positions: Ri,
+        indices: Wi
+      }, Ui, ei)
     }
 
-    function LV(VV, GV, FV, lV, fV) {
-      let [KV, yV, IV] = FV, [dV, XV, MV] = lV;
-      const LV = VV.length / 3;
-      for (let iV = 4 * fV; iV < 4 * fV + 4; iV++) VV.push(kV[3 * iV] * dV / 2 + KV, kV[3 * iV + 1] * XV / 2 + yV, kV[3 * iV + 2] * MV / 2 + IV);
-      for (const kV of iV) GV.push(LV + kV)
+    function Di(ii, ui, Ui, Wi, mi) {
+      let [li, Gi, Ii] = Ui, [vi, Si, Pi] = Wi;
+      const Di = ii.length / 3;
+      for (let Ri = 4 * mi; Ri < 4 * mi + 4; Ri++) ii.push(ei[3 * Ri] * vi / 2 + li, ei[3 * Ri + 1] * Si / 2 + Gi, ei[3 * Ri + 2] * Pi / 2 + Ii);
+      for (const ei of Ri) ui.push(Di + ei)
     }
   },
-  12833: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => lV,
-      c: () => iV
+  13199: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Wi,
+      e: () => Ri
     });
-    var kV = FV(27);
-    const iV = "localBlockBroken";
+    var ei = Ui(31);
+    const Ri = "localBlockBroken";
 
-    function lV() {
+    function Wi() {
       return {
-        onPlayerChangeBlock(VV, GV, FV, lV, fV, KV) {
-          "Air" === KV && kV.i.wX(iV)
+        onPlayerChangeBlock(ii, ui, Ui, Wi, mi, li) {
+          "Air" === li && ei.h.dS(Ri)
         }
       }
     }
   },
-  42579: (VV, GV, FV) => {
-    function kV(VV, GV) {
-      return null === VV || null === GV ? VV === GV : VV[0] === GV[0] && VV[1] === GV[1] && VV[2] === GV[2]
+  42545: (ii, ui, Ui) => {
+    function ei(ii, ui) {
+      return null === ii || null === ui ? ii === ui : ii[0] === ui[0] && ii[1] === ui[1] && ii[2] === ui[2]
     }
 
-    function iV(VV) {
-      return [VV[0] + .5, VV[1] + .5, VV[2] + .5]
+    function Ri(ii) {
+      return [ii[0] + .5, ii[1] + .5, ii[2] + .5]
     }
-    FV.d(GV, {
-      e: () => iV,
-      f: () => kV
+    Ui.d(ui, {
+      c: () => Ri,
+      g: () => ei
     })
   },
-  65193: (VV, GV, FV) => {
-    FV.d(GV, {
-      B: () => YV,
-      D: () => dV,
-      G: () => wV,
-      I: () => oV,
-      e: () => LV,
-      i: () => XV,
-      m: () => MV,
-      p: () => jV,
-      q: () => eV,
-      u: () => RV,
-      y: () => gV
+  65248: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      A: () => Yi,
+      C: () => vi,
+      G: () => di,
+      J: () => si,
+      c: () => Di,
+      g: () => Si,
+      j: () => Pi,
+      m: () => Zi,
+      p: () => Qi,
+      t: () => Xi,
+      w: () => zi
     });
-    var kV = FV(9799),
-      iV = FV(9886),
-      lV = FV(9895),
-      fV = FV(9904);
-    let KV;
+    var ei = Ui(10003),
+      Ri = Ui(10103),
+      Wi = Ui(10108),
+      mi = Ui(10115);
+    let li;
 
-    function yV(VV, GV, FV) {
-      return 64 * (VV - 1 + Number(VV === lV.m && void 0 !== FV && (0, lV.V)(GV, FV))) + GV
+    function Gi(ii, ui, Ui) {
+      return 64 * (ii - 1 + Number(ii === Wi.m && void 0 !== Ui && (0, Wi.db)(ui, Ui))) + ui
     }
 
-    function IV() {
-      if (KV) return KV;
-      let VV = 0;
-      for (const iV of Object.keys(kV.l)) VV = Math.max(VV, kV.l[iV].id);
-      const GV = {
-          rootOf: new Uint16Array(VV + 1),
-          maskOf: new Int8Array(VV + 1).fill(-1),
+    function Ii() {
+      if (li) return li;
+      let ii = 0;
+      for (const Ri of Object.keys(ei.n)) ii = Math.max(ii, ei.n[Ri].id);
+      const ui = {
+          rootOf: new Uint16Array(ii + 1),
+          maskOf: new Int8Array(ii + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(VV + 1),
-          fixedOf: new Uint8Array(VV + 1),
-          paneAxisOf: new Uint8Array(VV + 1),
-          paneRootOf: new Uint16Array(VV + 1),
-          paneArmsOf: new Uint8Array(VV + 1),
-          paneSheetOf: new Uint8Array(VV + 1),
+          joinableOf: new Uint8Array(ii + 1),
+          fixedOf: new Uint8Array(ii + 1),
+          paneAxisOf: new Uint8Array(ii + 1),
+          paneRootOf: new Uint16Array(ii + 1),
+          paneArmsOf: new Uint8Array(ii + 1),
+          paneSheetOf: new Uint8Array(ii + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(VV + 1)
+          lookOf: new Uint16Array(ii + 1)
         },
-        FV = (VV, FV, iV, fV, KV, IV, dV) => {
-          const XV = (0, kV.n)(KV);
-          GV.paneAxisOf[XV] = iV, GV.paneRootOf[XV] = VV, iV === lV.m && (GV.paneArmsOf[XV] = fV & lV.c), GV.paneSheetOf[XV] = null !== dV && void 0 !== dV ? dV : 0, GV.lookOf[XV] = FV, IV && (GV.rootOf[XV] = VV, GV.maskOf[XV] = fV, GV.joinableOf[XV] = iV === lV.m ? 0 : (0, lV.I)(iV));
-          let MV = GV.paneVariants.get(VV);
-          MV || (MV = [], GV.paneVariants.set(VV, MV)), MV[yV(iV, fV, dV)] = XV
+        Ui = (ii, Ui, Ri, mi, li, Ii, vi) => {
+          const Si = (0, ei.q)(li);
+          ui.paneAxisOf[Si] = Ri, ui.paneRootOf[Si] = ii, Ri === Wi.m && (ui.paneArmsOf[Si] = mi & Wi.c), ui.paneSheetOf[Si] = null !== vi && void 0 !== vi ? vi : 0, ui.lookOf[Si] = Ui, Ii && (ui.rootOf[Si] = ii, ui.maskOf[Si] = mi, ui.joinableOf[Si] = Ri === Wi.m ? 0 : (0, Wi.K)(Ri));
+          let Pi = ui.paneVariants.get(ii);
+          Pi || (Pi = [], ui.paneVariants.set(ii, Pi)), Pi[Gi(Ri, mi, vi)] = Si
         },
-        IV = (VV, GV, kV, iV, fV) => {
-          const KV = (0, lV.K)(kV);
-          for (const yV of (0, lV.Y)(kV) ? [KV, (0, lV._)(KV)] : [(0, lV.F)(kV)]) FV(VV, GV, lV.m, kV, (0, lV.R)(iV, lV.m, kV, yV), fV, yV)
+        Ii = (ii, ui, ei, Ri, mi) => {
+          const li = (0, Wi.O)(ei);
+          for (const Gi of (0, Wi.hb)(ei) ? [li, (0, Wi.mb)(li)] : [(0, Wi.I)(ei)]) Ui(ii, ui, Wi.m, ei, (0, Wi.$)(Ri, Wi.m, ei, Gi), mi, Gi)
         };
-      for (const fV of Object.keys(kV.l)) {
-        const VV = kV.l[fV];
-        if (Number.isNaN(Number(fV)) && "" === VV.meta.metaStr)
-          if ((0, iV.u)(fV, kV.l)) {
-            const KV = [];
-            for (let FV = 0; FV <= iV.e; FV++) {
-              const lV = (0, kV.n)((0, iV.t)(fV, FV));
-              KV.push(lV), GV.rootOf[lV] = VV.id, GV.maskOf[lV] = FV, GV.joinableOf[lV] = iV.e, lV !== VV.id && 0 !== FV && (GV.lookOf[lV] = VV.id)
+      for (const mi of Object.keys(ei.n)) {
+        const ii = ei.n[mi];
+        if (Number.isNaN(Number(mi)) && "" === ii.meta.metaStr)
+          if ((0, Ri.t)(mi, ei.n)) {
+            const li = [];
+            for (let Ui = 0; Ui <= Ri.b; Ui++) {
+              const Wi = (0, ei.q)((0, Ri.s)(mi, Ui));
+              li.push(Wi), ui.rootOf[Wi] = ii.id, ui.maskOf[Wi] = Ui, ui.joinableOf[Wi] = Ri.b, Wi !== ii.id && 0 !== Ui && (ui.lookOf[Wi] = ii.id)
             }
-            GV.variants.set(VV.id, KV);
-            const yV = (0, kV.n)((0, lV.N)(fV), !0);
-            if (null !== yV) {
-              for (const GV of [lV.i, lV.f])
-                for (const kV of (0, lV.M)(GV)) FV(yV, VV.id, GV, kV, (0, lV.R)((0, lV.N)(fV), GV, kV), !0, GV);
-              for (const GV of lV.l)
-                for (const FV of lV.s) IV(yV, VV.id, GV | FV, (0, lV.N)(fV), !0)
+            ui.variants.set(ii.id, li);
+            const Gi = (0, ei.q)((0, Wi.W)(mi), !0);
+            if (null !== Gi) {
+              for (const ui of [Wi.h, Wi.g])
+                for (const ei of (0, Wi.S)(ui)) Ui(Gi, ii.id, ui, ei, (0, Wi.$)((0, Wi.W)(mi), ui, ei), !0, ui);
+              for (const ui of Wi.l)
+                for (const Ui of Wi.r) Ii(Gi, ii.id, ui | Ui, (0, Wi.W)(mi), !0)
             }
-          } else if ((0, lV.Z)(fV)) {
-          const GV = (0, lV.N)(fV),
-            iV = (0, kV.n)(GV, !0);
-          if (null !== iV) {
-            for (const kV of [lV.i, lV.f]) FV(iV, VV.id, kV, 0, (0, lV.ab)(GV, kV), !1, kV);
-            for (const FV of lV.l) IV(iV, VV.id, FV, GV, !1)
+          } else if ((0, Wi.jb)(mi)) {
+          const ui = (0, Wi.W)(mi),
+            Ri = (0, ei.q)(ui, !0);
+          if (null !== Ri) {
+            for (const ei of [Wi.h, Wi.g]) Ui(Ri, ii.id, ei, 0, (0, Wi.pb)(ui, ei), !1, ei);
+            for (const Ui of Wi.l) Ii(Ri, ii.id, Ui, ui, !1)
           }
         }
       }
-      for (const lV of Object.keys(kV.l)) {
-        var dV;
-        const VV = kV.l[lV];
-        if (!Number.isNaN(Number(lV)) || !0 !== VV.connectedTexture || !((0, fV.v)(lV) in kV.l)) continue;
-        const FV = (0, fV.p)(null !== (dV = VV.texturePerSide) && void 0 !== dV ? dV : []),
-          KV = [];
-        for (let yV = 0; yV < 16; yV++) {
-          const IV = (0, fV.s)(FV, yV),
-            dV = (0, kV.n)((0, fV.y)(lV, IV, FV));
-          KV[IV] = dV, GV.rootOf[dV] = VV.id, GV.maskOf[dV] = IV, GV.joinableOf[dV] = iV.e & ~FV, GV.fixedOf[dV] = FV
+      for (const Wi of Object.keys(ei.n)) {
+        var vi;
+        const ii = ei.n[Wi];
+        if (!Number.isNaN(Number(Wi)) || !0 !== ii.connectedTexture || !((0, mi.u)(Wi) in ei.n)) continue;
+        const Ui = (0, mi.r)(null !== (vi = ii.texturePerSide) && void 0 !== vi ? vi : []),
+          li = [];
+        for (let Gi = 0; Gi < 16; Gi++) {
+          const Ii = (0, mi.t)(Ui, Gi),
+            vi = (0, ei.q)((0, mi.v)(Wi, Ii, Ui));
+          li[Ii] = vi, ui.rootOf[vi] = ii.id, ui.maskOf[vi] = Ii, ui.joinableOf[vi] = Ri.b & ~Ui, ui.fixedOf[vi] = Ui
         }
-        GV.variants.set(VV.id, KV)
+        ui.variants.set(ii.id, li)
       }
-      return KV = GV, GV
+      return li = ui, ui
     }
 
-    function dV(VV) {
-      return IV().rootOf[VV] || void 0
+    function vi(ii) {
+      return Ii().rootOf[ii] || void 0
     }
 
-    function XV(VV) {
-      var GV;
-      return null !== (GV = IV().maskOf[VV]) && void 0 !== GV ? GV : -1
+    function Si(ii) {
+      var ui;
+      return null !== (ui = Ii().maskOf[ii]) && void 0 !== ui ? ui : -1
     }
 
-    function MV(VV) {
-      var GV;
-      return null !== (GV = IV().joinableOf[VV]) && void 0 !== GV ? GV : 0
+    function Pi(ii) {
+      var ui;
+      return null !== (ui = Ii().joinableOf[ii]) && void 0 !== ui ? ui : 0
     }
 
-    function LV(VV) {
-      var GV;
-      return null !== (GV = IV().fixedOf[VV]) && void 0 !== GV ? GV : 0
+    function Di(ii) {
+      var ui;
+      return null !== (ui = Ii().fixedOf[ii]) && void 0 !== ui ? ui : 0
     }
 
-    function jV(VV) {
-      var GV;
-      return null !== (GV = IV().paneAxisOf[VV]) && void 0 !== GV ? GV : 0
+    function Zi(ii) {
+      var ui;
+      return null !== (ui = Ii().paneAxisOf[ii]) && void 0 !== ui ? ui : 0
     }
 
-    function RV(VV) {
-      return IV().paneRootOf[VV] || void 0
+    function Xi(ii) {
+      return Ii().paneRootOf[ii] || void 0
     }
 
-    function eV(VV) {
-      var GV;
-      return null !== (GV = IV().paneArmsOf[VV]) && void 0 !== GV ? GV : 0
+    function Qi(ii) {
+      var ui;
+      return null !== (ui = Ii().paneArmsOf[ii]) && void 0 !== ui ? ui : 0
     }
 
-    function gV(VV) {
-      return IV().paneSheetOf[VV] || void 0
+    function zi(ii) {
+      return Ii().paneSheetOf[ii] || void 0
     }
 
-    function YV(VV, GV, FV, kV) {
-      var iV;
-      if (GV === lV.m && (0, lV.Y)(FV) && void 0 === kV) throw new Error(`The L of ${VV} with joins ${FV} needs its sheet`);
-      const fV = 0 === (FV & ~(GV === lV.m ? 63 : (0, lV.I)(GV))) ? null === (iV = IV().paneVariants.get(VV)) || void 0 === iV ? void 0 : iV[yV(GV, FV, kV)] : void 0;
-      if (void 0 === fV) throw new Error(`No glass pane variant of ${VV} across ${GV} with joins ${FV}`);
-      return fV
+    function Yi(ii, ui, Ui, ei) {
+      var Ri;
+      if (ui === Wi.m && (0, Wi.hb)(Ui) && void 0 === ei) throw new Error(`The L of ${ii} with joins ${Ui} needs its sheet`);
+      const mi = 0 === (Ui & ~(ui === Wi.m ? 63 : (0, Wi.K)(ui))) ? null === (Ri = Ii().paneVariants.get(ii)) || void 0 === Ri ? void 0 : Ri[Gi(ui, Ui, ei)] : void 0;
+      if (void 0 === mi) throw new Error(`No glass pane variant of ${ii} across ${ui} with joins ${Ui}`);
+      return mi
     }
 
-    function wV(VV, GV) {
-      const FV = dV(VV),
-        kV = jV(VV);
-      if (void 0 === FV) throw new Error(`${VV} is no connected glass`);
-      return 0 === kV ? function(VV, GV) {
-        var FV;
-        const kV = null === (FV = IV().variants.get(VV)) || void 0 === FV ? void 0 : FV[GV];
-        if (void 0 === kV) throw new Error(`No connected glass variant of ${VV} with joins ${GV}`);
-        return kV
-      }(FV, GV) : YV(FV, kV, GV, gV(VV))
+    function di(ii, ui) {
+      const Ui = vi(ii),
+        ei = Zi(ii);
+      if (void 0 === Ui) throw new Error(`${ii} is no connected glass`);
+      return 0 === ei ? function(ii, ui) {
+        var Ui;
+        const ei = null === (Ui = Ii().variants.get(ii)) || void 0 === Ui ? void 0 : Ui[ui];
+        if (void 0 === ei) throw new Error(`No connected glass variant of ${ii} with joins ${ui}`);
+        return ei
+      }(Ui, ui) : Yi(Ui, ei, ui, zi(ii))
     }
 
-    function oV(VV, GV) {
-      const FV = dV(VV),
-        kV = jV(VV);
-      return void 0 !== FV && kV !== lV.m && dV(GV) === FV && jV(GV) === kV
+    function si(ii, ui) {
+      const Ui = vi(ii),
+        ei = Zi(ii);
+      return void 0 !== Ui && ei !== Wi.m && vi(ui) === Ui && Zi(ui) === ei
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

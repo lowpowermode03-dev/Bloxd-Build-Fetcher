@@ -1,87 +1,82 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  54799: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      handleLobbyPromoMessage: () => eV
+  55137: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      collectImportedWorldCodePluginNames: () => Ii
     });
-    var kV = FV(1828),
-      iV = FV(42499),
-      lV = FV(2727),
-      fV = FV(2645),
-      KV = FV(1795),
-      yV = FV(1841),
-      IV = FV(3340),
-      dV = FV(838);
-    let XV = null;
+    var ei = Ui(4533),
+      Ri = Ui(42495),
+      Wi = Ui(54839),
+      mi = Ui.n(Wi);
 
-    function MV() {
-      var VV;
-      null === (VV = XV) || void 0 === VV || VV(), XV = null
+    function li(ii) {
+      return mi().isImportDeclaration(ii) && mi().isStringLiteral(ii.moduleSpecifier) && function(ii) {
+        const ui = ii.importClause;
+        if (!ui) return !0;
+        if (ui.isTypeOnly) return !1;
+        const Ui = ui.namedBindings;
+        return !(Ui && !mi().isNamespaceImport(Ui)) || !!ui.name || Ui.elements.some((ii => !ii.isTypeOnly))
+      }(ii) || mi().isExportDeclaration(ii) && ii.moduleSpecifier && mi().isStringLiteral(ii.moduleSpecifier) && function(ii) {
+        return !ii.isTypeOnly && (!ii.exportClause || !mi().isNamedExports(ii.exportClause) || 0 === ii.exportClause.elements.length || ii.exportClause.elements.some((ii => !ii.isTypeOnly)))
+      }(ii) ? ii.moduleSpecifier.text : mi().isImportEqualsDeclaration(ii) && !ii.isTypeOnly && mi().isExternalModuleReference(ii.moduleReference) && ii.moduleReference.expression && mi().isStringLiteral(ii.moduleReference.expression) ? ii.moduleReference.expression.text : mi().isCallExpression(ii) && mi().isIdentifier(ii.expression) && "require" === ii.expression.text && 1 === ii.arguments.length && mi().isStringLiteral(ii.arguments[0]) ? ii.arguments[0].text : void 0
     }
-    const LV = 6e5;
 
-    function jV(VV) {
-      if (null === (0, iV.q)(VV)) return;
-      const GV = function() {
-        MV();
-        let VV = !1,
-          GV = null;
-        const {
-          websocketUrl: FV,
-          lobbyName: kV
-        } = fV.gameBridge.latest("connectedGame"), iV = fV.gameBridge.subscribe("connectedGame", (VV => {
-          VV.websocketUrl === FV && VV.lobbyName === kV || lV()
-        }));
-
-        function lV() {
-          var FV;
-          VV = !0, null === (FV = GV) || void 0 === FV || FV(), iV()
-        }
-        return XV = lV, () => {
-          if (VV) return;
-          (0, dV.m)("lobby_promo_v1"), (0, IV.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-          const FV = performance.now();
-          GV = (0, yV.o)((VV => {
-            let {
-              fps: GV,
-              startMs: kV
-            } = VV;
-            kV >= FV && (lV(), (0, IV.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", GV.toFixed(1)))
-          }))
-        }
-      }();
-      (0, KV.y)(kV.K, {
-        maxAgeMs: LV
-      }).catch((() => null)).then((VV => {
-        if (null === VV) return;
-        const FV = VV && (0, lV.purchasesAllowed)();
-        fV.gameBridge.send("setLobbyPromoShown", FV && "display" === dV.e.lobby_promo_v1), FV && GV()
-      }))
+    function Gi(ii, ui, Ui) {
+      if (!ui.startsWith("./") && !ui.startsWith("../")) return;
+      const Ri = ((ii.includes("/") ? ii.slice(0, ii.lastIndexOf("/") + 1) : "") + ui).split("/"),
+        Wi = [];
+      for (const ei of Ri)
+        if ("" !== ei && "." !== ei)
+          if (".." !== ei) Wi.push(ei);
+          else {
+            if (0 === Wi.length) return;
+            Wi.pop()
+          } const mi = Wi.join("/");
+      for (const li of [mi, `${mi}.ts`, `${mi}.js`])
+        if (li in Ui && !(0, ei.j)(li)) return li
     }
-    let RV = !1;
 
-    function eV(VV, GV) {
-      VV === iV.h ? jV(GV) : VV === iV.l ? function(VV) {
-        const GV = (0, iV.q)(VV);
-        null !== GV && (RV = !0, FV.e(263).then((() => FV(65983))).then((VV => {
-          let {
-            openLobbyPromoPopup: FV
-          } = VV;
-          FV(GV.pack)
-        })).catch((VV => {
-          console.error("Lobby promo popup failed to load", VV)
-        })))
-      }(GV) : VV === iV.e && (MV(), RV && FV.e(263).then((() => FV(65983))).then((VV => {
-        let {
-          closeLobbyPromoPopup: GV
-        } = VV;
-        GV()
-      })).catch((VV => {
-        console.error("Lobby promo popup failed to load", VV)
-      })))
+    function Ii(ii) {
+      const ui = new Set,
+        Ui = (0, Ri.c)(ii);
+      if (!Ui) return [];
+      const ei = [Ui],
+        Wi = new Set;
+      for (; ei.length > 0;) {
+        const Ui = ei.pop();
+        if (!Ui || Wi.has(Ui)) continue;
+        Wi.add(Ui);
+        const Ii = mi().createSourceFile(Ui, ii[Ui], mi().ScriptTarget.Latest, !1),
+          vi = Ii => {
+            const Si = li(Ii),
+              Pi = Si ? (0, Ri.q)(Si) : null;
+            if (Pi) ui.add(Pi);
+            else if (Si) {
+              const ui = Gi(Ui, Si, ii);
+              ui && !Wi.has(ui) && ei.push(ui)
+            }
+            mi().forEachChild(Ii, vi)
+          };
+        vi(Ii)
+      }
+      return [...ui].sort()
     }
-  }
+  },
+  54879: ii => {
+    function ui(ii) {
+      var ui = new Error("Cannot find module '" + ii + "'");
+      throw ui.code = "MODULE_NOT_FOUND", ui
+    }
+    ui.keys = () => [], ui.resolve = ui, ui.id = 54879, ii.exports = ui
+  },
+  54868: () => {},
+  54853: () => {},
+  54888: () => {},
+  54864: () => {},
+  54861: () => {},
+  54844: () => {},
+  54871: () => {}
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

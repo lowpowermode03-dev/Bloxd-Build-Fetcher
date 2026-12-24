@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  65734: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      default: () => GG
+  65832: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => eu
     });
-    const kV = {
+    const ei = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,279 +15,279 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var iV = FV(76),
-      lV = FV(65248),
-      fV = FV(169);
-    const KV = ["Basic", "Rare", "Super"];
+    var Ri = Ui(80),
+      Wi = Ui(65327),
+      mi = Ui(171);
+    const li = ["Basic", "Rare", "Super"];
 
-    function yV(VV, GV) {
-      return `${"Basic"===GV?"":`${GV} `}${"Simple"===VV?"":`${VV} `}Lucky Block`
+    function Gi(ii, ui) {
+      return `${"Basic"===ui?"":`${ui} `}${"Simple"===ii?"":`${ii} `}Lucky Block`
     }
-    const IV = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((VV => KV.map((GV => [yV(VV, GV), {
-      category: VV,
-      rarity: GV
+    const Ii = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ii => li.map((ui => [Gi(ii, ui), {
+      category: ii,
+      rarity: ui
     }])))));
-    IV.keys();
+    Ii.keys();
 
-    function dV(VV) {
-      return IV.get(VV)
+    function vi(ii) {
+      return Ii.get(ii)
     }
-    const XV = "Obsidian",
-      MV = ["Cobweb"],
-      LV = [...["Red", "Blue", "Green", "Yellow"].map((VV => `${(0,fV.E)(VV)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", XV, ...MV];
+    const Si = "Obsidian",
+      Pi = ["Cobweb"],
+      Di = [...["Red", "Blue", "Green", "Yellow"].map((ii => `${(0,mi.K)(ii)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", Si, ...Pi];
 
-    function jV(VV) {
-      return LV.includes(VV)
+    function Zi(ii) {
+      return Di.includes(ii)
     }
-    var RV = FV(472);
+    var Xi = Ui(458);
 
-    function eV(VV, GV) {
-      const FV = dV(VV);
-      if (FV) {
-        const VV = dV(GV);
-        if (!VV) return;
-        const kV = KV.length - 1 - KV.indexOf(VV.rarity);
-        return (VV.category === FV.category ? 0 : 1) * KV.length + kV
+    function Qi(ii, ui) {
+      const Ui = vi(ii);
+      if (Ui) {
+        const ii = vi(ui);
+        if (!ii) return;
+        const ei = li.length - 1 - li.indexOf(ii.rarity);
+        return (ii.category === Ui.category ? 0 : 1) * li.length + ei
       }
-      if (!jV(VV)) return;
-      if (GV === VV) return 0;
-      const kV = VV => jV(VV) && !MV.includes(VV) && VV !== XV;
-      return kV(VV) && kV(GV) ? 1 : void 0
+      if (!Zi(ii)) return;
+      if (ui === ii) return 0;
+      const ei = ii => Zi(ii) && !Pi.includes(ii) && ii !== Si;
+      return ei(ii) && ei(ui) ? 1 : void 0
     }
-    const gV = [...Array.from({
-      length: RV.m - RV.i
-    }, ((VV, GV) => RV.i + GV)), ...Array.from({
-      length: RV.i
-    }, ((VV, GV) => GV))];
-    class YV {
-      constructor(VV) {
-        this.inventory = VV, this.pending = new Map
+    const zi = [...Array.from({
+      length: Xi.m - Xi.k
+    }, ((ii, ui) => Xi.k + ui)), ...Array.from({
+      length: Xi.k
+    }, ((ii, ui) => ui))];
+    class Yi {
+      constructor(ii) {
+        this.inventory = ii, this.pending = new Map
       }
-      onPlace(VV) {
-        var GV;
-        const FV = this.inventory.selectedSlot(),
-          kV = this.inventory.itemAt(FV);
-        (null === kV || void 0 === kV ? void 0 : kV.name) === VV && (null !== (GV = kV.amount) && void 0 !== GV ? GV : 1) <= 1 && wV(VV) && this.pending.set(FV, VV)
+      onPlace(ii) {
+        var ui;
+        const Ui = this.inventory.selectedSlot(),
+          ei = this.inventory.itemAt(Ui);
+        (null === ei || void 0 === ei ? void 0 : ei.name) === ii && (null !== (ui = ei.amount) && void 0 !== ui ? ui : 1) <= 1 && di(ii) && this.pending.set(Ui, ii)
       }
-      onDrop(VV, GV) {
-        GV < RV.i && null === this.inventory.itemAt(GV) && wV(VV) && this.refill(GV, VV)
+      onDrop(ii, ui) {
+        ui < Xi.k && null === this.inventory.itemAt(ui) && di(ii) && this.refill(ui, ii)
       }
-      PX() {
-        const VV = [...this.pending];
+      xS() {
+        const ii = [...this.pending];
         this.pending.clear();
-        for (const [GV, FV] of VV) null === this.inventory.itemAt(GV) && this.refill(GV, FV)
+        for (const [ui, Ui] of ii) null === this.inventory.itemAt(ui) && this.refill(ui, Ui)
       }
-      refill(VV, GV) {
-        const FV = function(VV, GV, FV, kV) {
-          let iV, lV = 1 / 0;
-          for (const fV of gV) {
-            if (fV === GV) continue;
-            const KV = kV(fV);
-            if (!KV || fV < RV.i && GV !== FV) continue;
-            const yV = eV(VV, KV.name);
-            void 0 !== yV && yV < lV && (iV = fV, lV = yV)
+      refill(ii, ui) {
+        const Ui = function(ii, ui, Ui, ei) {
+          let Ri, Wi = 1 / 0;
+          for (const mi of zi) {
+            if (mi === ui) continue;
+            const li = ei(mi);
+            if (!li || mi < Xi.k && ui !== Ui) continue;
+            const Gi = Qi(ii, li.name);
+            void 0 !== Gi && Gi < Wi && (Ri = mi, Wi = Gi)
           }
-          return iV
-        }(GV, VV, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== FV && this.inventory.swap(VV, FV)
+          return Ri
+        }(ui, ii, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== Ui && this.inventory.swap(ii, Ui)
       }
     }
 
-    function wV(VV) {
-      return !!dV(VV) || jV(VV)
+    function di(ii) {
+      return !!vi(ii) || Zi(ii)
     }
-    var oV = FV(65257),
-      OV = FV(89),
-      tV = FV(1414),
-      qV = FV.n(tV);
-    const AV = "Lucky Clover",
-      TV = {
+    var si = Ui(65333),
+      Oi = Ui(96),
+      ti = Ui(1320),
+      Ti = Ui.n(ti);
+    const qi = "Lucky Clover",
+      gi = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function cV(VV) {
-      return TV[VV][0]
+    function ri(ii) {
+      return gi[ii][0]
     }
 
-    function pV(VV) {
-      return KV.filter((GV => VV >= cV(GV)))
+    function ki(ii) {
+      return li.filter((ui => ii >= ri(ui)))
     }
-    var aV = FV(481),
-      BV = FV(4304),
-      mV = FV(1422),
-      DV = FV(1428),
-      CV = FV(5400),
-      UV = FV(2812),
-      JV = FV(42367),
-      EV = FV(1897);
-    var uV = FV(4576),
-      rV = FV(1444);
-    const ZV = {
-      Basic: fV.s.whiteUiText,
-      Rare: fV.s.goldUiText,
-      Super: fV.s.cyanUiText
+    var ji = Ui(476),
+      ni = Ui(4538),
+      Vi = Ui(1329),
+      Hi = Ui(1347),
+      Ei = Ui(5671),
+      fi = Ui(2778),
+      Ni = Ui(42352),
+      yi = Ui(1845);
+    var Ki = Ui(4800),
+      ci = Ui(1366);
+    const oi = {
+      Basic: mi.v.whiteUiText,
+      Rare: mi.v.goldUiText,
+      Super: mi.v.cyanUiText
     };
-    let WV = 1;
+    let Fi = 1;
 
-    function vV() {
-      const VV = (0, BV.l)("currencyAmounts"),
-        GV = null === VV || void 0 === VV ? void 0 : VV.Clovers;
-      return !GV || GV.hidden ? null : (0, rV.jsx)(JV.f, {
-        children: (0, rV.jsx)(SV, {
-          amount: GV.amount
+    function xi() {
+      const ii = (0, ni.o)("currencyAmounts"),
+        ui = null === ii || void 0 === ii ? void 0 : ii.Clovers;
+      return !ui || ui.hidden ? null : (0, ci.jsx)(Ni.g, {
+        children: (0, ci.jsx)(ai, {
+          amount: ui.amount
         })
       })
     }
 
-    function SV(VV) {
-      var GV, FV, kV;
+    function ai(ii) {
+      var ui, Ui, ei;
       let {
-        amount: lV
-      } = VV;
-      const yV = (0, mV.k)(),
-        IV = (0, CV.d)(),
-        [dV, XV] = (0, iV.useState)(lV),
-        [MV, LV] = (0, iV.useState)(null),
-        [jV, RV] = (0, iV.useState)(0),
-        [eV, gV] = (0, iV.useState)([]),
-        YV = (0, iV.useRef)(lV),
-        wV = (0, iV.useRef)(!1),
-        oV = (0, iV.useRef)(null),
-        tV = (0, DV.l)(yV, aV.j.SHOP);
-      (0, iV.useEffect)((() => {
-        const VV = YV.current;
-        if (YV.current = lV, lV <= VV || tV) return void XV(lV);
-        const GV = IV || eV.length > 0 || (0, uV.e)() ? 0 : (FV = lV - VV, kV = !wV.current, FV <= 0 || !kV && FV < 40 ? 0 : Math.min(4, Math.ceil(FV / 30)));
-        var FV, kV;
-        if (wV.current = !0, pV(lV).length > pV(VV).length && RV(WV++), GV > 0) {
-          const VV = [];
-          for (let FV = 0; FV < GV; FV++) VV.push({
-            id: WV++,
+        amount: Wi
+      } = ii;
+      const Gi = (0, Vi.l)(),
+        Ii = (0, Ei.c)(),
+        [vi, Si] = (0, Ri.useState)(Wi),
+        [Pi, Di] = (0, Ri.useState)(null),
+        [Zi, Xi] = (0, Ri.useState)(0),
+        [Qi, zi] = (0, Ri.useState)([]),
+        Yi = (0, Ri.useRef)(Wi),
+        di = (0, Ri.useRef)(!1),
+        si = (0, Ri.useRef)(null),
+        ti = (0, Hi.k)(Gi, ji.r.SHOP);
+      (0, Ri.useEffect)((() => {
+        const ii = Yi.current;
+        if (Yi.current = Wi, Wi <= ii || ti) return void Si(Wi);
+        const ui = Ii || Qi.length > 0 || (0, Ki.e)() ? 0 : (Ui = Wi - ii, ei = !di.current, Ui <= 0 || !ei && Ui < 40 ? 0 : Math.min(4, Math.ceil(Ui / 30)));
+        var Ui, ei;
+        if (di.current = !0, ki(Wi).length > ki(ii).length && Xi(Fi++), ui > 0) {
+          const ii = [];
+          for (let Ui = 0; Ui < ui; Ui++) ii.push({
+            id: Fi++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * FV
+            delayMs: 70 * Ui
           });
-          gV((GV => [...GV, ...VV]))
+          zi((ui => [...ui, ...ii]))
         }
-        const iV = GV > 0 ? 600 : 0;
-        LV({
-          id: WV++,
-          delayMs: iV
+        const Ri = ui > 0 ? 600 : 0;
+        Di({
+          id: Fi++,
+          delayMs: Ri
         });
-        const KV = performance.now() + iV;
-        let yV = 0;
-        const dV = GV => {
-          const FV = fV.b.clamp((GV - KV) / 600, 0, 1);
-          XV(Math.round(VV + (lV - VV) * FV)), FV < 1 && (yV = requestAnimationFrame(dV))
+        const li = performance.now() + Ri;
+        let Gi = 0;
+        const vi = ui => {
+          const Ui = mi.c.clamp((ui - li) / 600, 0, 1);
+          Si(Math.round(ii + (Wi - ii) * Ui)), Ui < 1 && (Gi = requestAnimationFrame(vi))
         };
-        return yV = requestAnimationFrame(dV), () => {
-          cancelAnimationFrame(yV)
+        return Gi = requestAnimationFrame(vi), () => {
+          cancelAnimationFrame(Gi)
         }
-      }), [lV, tV]);
-      const TV = function(VV) {
-          var GV;
-          const FV = null !== (GV = KV.find((GV => VV < cV(GV)))) && void 0 !== GV ? GV : "Super";
+      }), [Wi, ti]);
+      const gi = function(ii) {
+          var ui;
+          const Ui = null !== (ui = li.find((ui => ii < ri(ui)))) && void 0 !== ui ? ui : "Super";
           return {
-            rarity: FV,
-            progress: fV.b.clamp(VV / cV(FV), 0, 1)
+            rarity: Ui,
+            progress: mi.c.clamp(ii / ri(Ui), 0, 1)
           }
-        }(dV),
-        BV = pV(dV).at(-1);
-      return (0, rV.jsxs)(rV.Fragment, {
-        children: [(0, rV.jsx)("div", {
+        }(vi),
+        ni = ki(vi).at(-1);
+      return (0, ci.jsxs)(ci.Fragment, {
+        children: [(0, ci.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, rV.jsxs)("div", {
-            className: qV()("LuckyCloverWallet", {
-              Capped: BV && "Basic" !== BV
+          children: (0, ci.jsxs)("div", {
+            className: Ti()("LuckyCloverWallet", {
+              Capped: ni && "Basic" !== ni
             }),
-            style: BV && {
-              "--luckyTierColour": ZV[BV]
+            style: ni && {
+              "--luckyTierColour": oi[ni]
             },
-            children: [(0, rV.jsx)("div", {
+            children: [(0, ci.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${TV.progress})`
+                transform: `scaleX(${gi.progress})`
               }
-            }), jV > 0 && (0, rV.jsx)("div", {
+            }), Zi > 0 && (0, ci.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(GV=null===MV||void 0===MV?void 0:MV.delayMs)&&void 0!==GV?GV:0}ms`
+                animationDelay: `${null!==(ui=null===Pi||void 0===Pi?void 0:Pi.delayMs)&&void 0!==ui?ui:0}ms`
               }
-            }, jV), (0, rV.jsx)("div", {
-              ref: oV,
-              className: qV()("LuckyCloverWalletIcon", MV && "Bounce"),
+            }, Zi), (0, ci.jsx)("div", {
+              ref: si,
+              className: Ti()("LuckyCloverWalletIcon", Pi && "Bounce"),
               style: {
-                animationDelay: `${null!==(kV=null===MV||void 0===MV?void 0:MV.delayMs)&&void 0!==kV?kV:0}ms`
+                animationDelay: `${null!==(ei=null===Pi||void 0===Pi?void 0:Pi.delayMs)&&void 0!==ei?ei:0}ms`
               },
-              children: (0, rV.jsx)(UV.e, {
-                itemName: AV,
+              children: (0, ci.jsx)(fi.c, {
+                itemName: qi,
                 amount: 0
               })
-            }, null !== (FV = null === MV || void 0 === MV ? void 0 : MV.id) && void 0 !== FV ? FV : 0), (0, rV.jsx)("span", {
+            }, null !== (Ui = null === Pi || void 0 === Pi ? void 0 : Pi.id) && void 0 !== Ui ? Ui : 0), (0, ci.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: dV
-            }), BV && (0, rV.jsx)(EV.e, {
+              children: vi
+            }), ni && (0, ci.jsx)(yi.e, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, OV.createPortal)(eV.map((VV => (0, rV.jsx)(PV, {
-          flyer: VV,
-          target: oV,
+        }), (0, Oi.createPortal)(Qi.map((ii => (0, ci.jsx)(Ai, {
+          flyer: ii,
+          target: si,
           onDone: () => {
-            gV((GV => GV.filter((GV => GV.id !== VV.id))))
+            zi((ui => ui.filter((ui => ui.id !== ii.id))))
           }
-        }, VV.id))), document.body)]
+        }, ii.id))), document.body)]
       })
     }
 
-    function PV(VV) {
+    function Ai(ii) {
       let {
-        flyer: GV,
-        target: FV,
-        onDone: kV
-      } = VV;
-      const lV = (0, iV.useRef)(null);
-      return (0, iV.useEffect)((() => {
-        var VV;
-        const iV = null === (VV = FV.current) || void 0 === VV ? void 0 : VV.getBoundingClientRect();
-        if (!lV.current || !iV) return void kV();
+        flyer: ui,
+        target: Ui,
+        onDone: ei
+      } = ii;
+      const Wi = (0, Ri.useRef)(null);
+      return (0, Ri.useEffect)((() => {
+        var ii;
+        const Ri = null === (ii = Ui.current) || void 0 === ii ? void 0 : ii.getBoundingClientRect();
+        if (!Wi.current || !Ri) return void ei();
         const {
-          x: fV,
-          y: KV
-        } = GV, yV = fV + 140 * (Math.random() - .5), IV = KV - 30 - 40 * Math.random(), dV = lV.current.offsetWidth || iV.width, XV = iV.left + (iV.width - dV) / 2, MV = iV.top + (iV.height - dV) / 2, LV = lV.current.animate([{
-          transform: `translate(${fV}px, ${KV}px) scale(0.3)`,
+          x: mi,
+          y: li
+        } = ui, Gi = mi + 140 * (Math.random() - .5), Ii = li - 30 - 40 * Math.random(), vi = Wi.current.offsetWidth || Ri.width, Si = Ri.left + (Ri.width - vi) / 2, Pi = Ri.top + (Ri.height - vi) / 2, Di = Wi.current.animate([{
+          transform: `translate(${mi}px, ${li}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${yV}px, ${IV}px) scale(1.3)`,
+          transform: `translate(${Gi}px, ${Ii}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${XV}px, ${MV}px) scale(${iV.width/dV})`,
+          transform: `translate(${Si}px, ${Pi}px) scale(${Ri.width/vi})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: GV.delayMs,
+          delay: ui.delayMs,
           fill: "backwards"
         });
-        return LV.onfinish = kV, () => {
-          LV.cancel()
+        return Di.onfinish = ei, () => {
+          Di.cancel()
         }
-      }), []), (0, rV.jsx)("div", {
-        ref: lV,
+      }), []), (0, ci.jsx)("div", {
+        ref: Wi,
         className: "LuckyCloverFlying",
-        children: (0, rV.jsx)(UV.e, {
-          itemName: AV,
+        children: (0, ci.jsx)(fi.c, {
+          itemName: qi,
           amount: 0
         })
       })
     }
-    var HV = FV(27);
-    const nV = "luckyGearUpgradeView",
-      xV = {
+    var Mi = Ui(31);
+    const bi = "luckyGearUpgradeView",
+      Ji = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -295,13 +295,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function sV(VV) {
-      var GV;
-      return null !== (GV = xV[VV.split(" ")[0]]) && void 0 !== GV ? GV : "#e07bff"
+    function wi(ii) {
+      var ui;
+      return null !== (ui = Ji[ii.split(" ")[0]]) && void 0 !== ui ? ui : "#e07bff"
     }
-    class NV {
-      constructor(VV, GV) {
-        this.selectedSlot = VV, this.itemAt = GV, this.rings = [], this.unseen = new Map, this.view = {
+    class Bi {
+      constructor(ii, ui) {
+        this.selectedSlot = ii, this.itemAt = ui, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -309,167 +309,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      WX(VV) {
-        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [FV, kV, iV] of VV) this.rings.push({
+      oS(ii) {
+        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [Ui, ei, Ri] of ii) this.rings.push({
           id: this.nextId++,
-          slot: FV,
-          colour: sV(iV),
-          until: GV + 1200
-        }), FV !== this.selectedSlot() && this.unseen.set(FV, {
-          from: kV,
-          to: iV
+          slot: Ui,
+          colour: wi(Ri),
+          until: ui + 1200
+        }), Ui !== this.selectedSlot() && this.unseen.set(Ui, {
+          from: ei,
+          to: Ri
         });
-        this.wX()
+        this.dS()
       }
-      PX() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      xS() {
+        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const GV = this.rings.filter((GV => GV.until > VV));
-        let FV = GV.length !== this.rings.length;
-        this.rings = GV;
-        for (const [kV, {
-            from: iV,
-            to: lV
+        const ui = this.rings.filter((ui => ui.until > ii));
+        let Ui = ui.length !== this.rings.length;
+        this.rings = ui;
+        for (const [ei, {
+            from: Ri,
+            to: Wi
           }] of this.unseen) {
-          const VV = this.itemAt(kV);
-          (kV === this.selectedSlot() || VV !== lV && VV !== iV) && (this.unseen.delete(kV), FV = !0)
+          const ii = this.itemAt(ei);
+          (ei === this.selectedSlot() || ii !== Wi && ii !== Ri) && (this.unseen.delete(ei), Ui = !0)
         }
-        FV && this.wX()
+        Ui && this.dS()
       }
-      wX() {
+      dS() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, HV.i.wX(nV, this.view)
+        }, Mi.h.dS(bi, this.view)
       }
     }
-    var zV = FV(1966),
-      bV = FV(65657);
+    var Li = Ui(1928),
+      Ci = Ui(65757);
 
-    function hV(VV) {
+    function iu(ii) {
       let {
-        ring: GV
-      } = VV;
-      const [FV, kV] = (0, iV.useState)(null);
-      return (0, iV.useLayoutEffect)((() => {
-        var VV, FV;
-        kV(null !== (VV = null === (FV = (0, bV.e)(GV.slot)) || void 0 === FV ? void 0 : FV.getBoundingClientRect()) && void 0 !== VV ? VV : null)
-      }), [GV]), FV ? (0, rV.jsx)("div", {
+        ring: ui
+      } = ii;
+      const [Ui, ei] = (0, Ri.useState)(null);
+      return (0, Ri.useLayoutEffect)((() => {
+        var ii, Ui;
+        ei(null !== (ii = null === (Ui = (0, Ci.d)(ui.slot)) || void 0 === Ui ? void 0 : Ui.getBoundingClientRect()) && void 0 !== ii ? ii : null)
+      }), [ui]), Ui ? (0, ci.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: FV.left,
-          top: FV.top,
-          width: FV.width,
-          height: FV.height,
-          "--ringColour": GV.colour,
+          left: Ui.left,
+          top: Ui.top,
+          width: Ui.width,
+          height: Ui.height,
+          "--ringColour": ui.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function QV(VV) {
+    function uu(ii) {
       let {
-        slot: GV
-      } = VV;
-      const [FV, kV] = (0, iV.useState)(null);
-      return (0, iV.useLayoutEffect)((() => {
-        const VV = new MutationObserver((() => {
-          iV()
+        slot: ui
+      } = ii;
+      const [Ui, ei] = (0, Ri.useState)(null);
+      return (0, Ri.useLayoutEffect)((() => {
+        const ii = new MutationObserver((() => {
+          Ri()
         }));
-        let FV = null;
-        const iV = () => {
-          var iV, lV;
-          const fV = null !== (iV = null !== (lV = document.querySelector(".BottomMiddleElements")) && void 0 !== lV ? lV : document.querySelector(".InGameUi")) && void 0 !== iV ? iV : document.body;
-          fV !== FV && (VV.disconnect(), VV.observe(fV, {
+        let Ui = null;
+        const Ri = () => {
+          var Ri, Wi;
+          const mi = null !== (Ri = null !== (Wi = document.querySelector(".BottomMiddleElements")) && void 0 !== Wi ? Wi : document.querySelector(".InGameUi")) && void 0 !== Ri ? Ri : document.body;
+          mi !== Ui && (ii.disconnect(), ii.observe(mi, {
             childList: !0,
             subtree: !0
-          }), FV = fV), kV((0, bV.e)(GV))
+          }), Ui = mi), ei((0, Ci.d)(ui))
         };
-        return iV(), () => {
-          VV.disconnect()
+        return Ri(), () => {
+          ii.disconnect()
         }
-      }), [GV]), FV ? (0, OV.createPortal)((0, rV.jsx)("div", {
+      }), [ui]), Ui ? (0, Oi.createPortal)((0, ci.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), FV) : null
+      }), Ui) : null
     }
 
-    function VG(VV) {
+    function Uu(ii) {
       let {
-        controller: GV
-      } = VV;
-      const FV = (0, zV.f)(nV, GV.getView());
-      return (0, rV.jsxs)(rV.Fragment, {
-        children: [FV.rings.map((VV => (0, rV.jsx)(hV, {
-          ring: VV
-        }, VV.id))), FV.unseenSlots.map((VV => (0, rV.jsx)(QV, {
-          slot: VV
-        }, VV)))]
+        controller: ui
+      } = ii;
+      const Ui = (0, Li.i)(bi, ui.getView());
+      return (0, ci.jsxs)(ci.Fragment, {
+        children: [Ui.rings.map((ii => (0, ci.jsx)(iu, {
+          ring: ii
+        }, ii.id))), Ui.unseenSlots.map((ii => (0, ci.jsx)(uu, {
+          slot: ii
+        }, ii)))]
       })
     }
-    const GG = function(VV, GV, FV, fV) {
-      let KV, {
-        localPlayerId: yV
-      } = fV;
-      const IV = new oV.c({
+    const eu = function(ii, ui, Ui, mi) {
+      let li, {
+        localPlayerId: Gi
+      } = mi;
+      const Ii = new si.e({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        dV = new YV({
-          itemAt: VV => KV.getItemSlot(yV, VV),
-          selectedSlot: () => KV.getSelectedInventorySlotI(yV),
-          swap: (VV, GV) => {
-            KV.swapInventorySlots(VV, GV)
+        vi = new Yi({
+          itemAt: ii => li.getItemSlot(Gi, ii),
+          selectedSlot: () => li.getSelectedInventorySlotI(Gi),
+          swap: (ii, ui) => {
+            li.swapInventorySlots(ii, ui)
           }
         }),
-        XV = new NV((() => KV.getSelectedInventorySlotI(yV)), (VV => {
-          var GV;
-          return null === (GV = KV.getItemSlot(yV, VV)) || void 0 === GV ? void 0 : GV.name
+        Si = new Bi((() => li.getSelectedInventorySlotI(Gi)), (ii => {
+          var ui;
+          return null === (ui = li.getItemSlot(Gi, ii)) || void 0 === ui ? void 0 : ui.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, lV.d)()
+          placeAgainstBeds: (0, Wi.c)()
         },
-        onCreate: VV => {
-          KV = VV, IV.open(KV, (0, iV.createElement)(iV.Fragment, null, (0, iV.createElement)(vV), (0, iV.createElement)(VG, {
-            controller: XV
+        onCreate: ii => {
+          li = ii, Ii.open(li, (0, Ri.createElement)(Ri.Fragment, null, (0, Ri.createElement)(xi), (0, Ri.createElement)(Uu, {
+            controller: Si
           })))
         },
         onClose: () => {
-          IV.close()
+          Ii.close()
         },
-        PX: () => {
-          dV.PX(), XV.PX()
+        xS: () => {
+          vi.xS(), Si.xS()
         },
-        onReceivedMessageFromServer: (VV, GV) => {
-          "luckyGearUpgrade" !== VV ? IV.WX(VV, GV) : XV.WX(GV)
+        onReceivedMessageFromServer: (ii, ui) => {
+          "luckyGearUpgrade" !== ii ? Ii.oS(ii, ui) : Si.oS(ui)
         },
-        onPlayerChangeBlock: (VV, GV, FV, kV, iV, lV) => {
-          "Air" !== lV && dV.onPlace(lV)
+        onPlayerChangeBlock: (ii, ui, Ui, ei, Ri, Wi) => {
+          "Air" !== Wi && vi.onPlace(Wi)
         },
-        onPlayerDropItem: (VV, GV, FV, kV) => {
-          dV.onDrop(GV, kV)
+        onPlayerDropItem: (ii, ui, Ui, ei) => {
+          vi.onDrop(ui, ei)
         },
-        onPlayerAltAction: (VV, GV, FV, iV, lV, fV) => {
-          if (!fV || "Mesh" !== KV.getEntityType(fV)) return;
-          const yV = KV.getEntityName(fV),
-            IV = Object.values(kV).find((VV => VV.name === yV));
-          IV && KV.openShop(VV, !1, IV.shopTab)
+        onPlayerAltAction: (ii, ui, Ui, Ri, Wi, mi) => {
+          if (!mi || "Mesh" !== li.getEntityType(mi)) return;
+          const Gi = li.getEntityName(mi),
+            Ii = Object.values(ei).find((ii => ii.name === Gi));
+          Ii && li.openShop(ii, !1, Ii.shopTab)
         }
       }
     }
   },
-  65657: (VV, GV, FV) => {
-    function kV(VV) {
-      return document.querySelector(`.HotBar [data-inven-idx="${VV}"]`)
+  65757: (ii, ui, Ui) => {
+    function ei(ii) {
+      return document.querySelector(`.HotBar [data-inven-idx="${ii}"]`)
     }
-    FV.d(GV, {
-      e: () => kV
+    Ui.d(ui, {
+      d: () => ei
     })
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

@@ -1,19 +1,19 @@
 export const id = 394;
 export const ids = [394];
 export const modules = {
-  66183: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      lod3DPixelShader: () => fV
+  66264: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      postprocessVertexShaderWGSL: () => mi
     });
-    var kV = FV(43342);
-    const iV = "lod3DPixelShader",
-      lV = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    kV.c.ShadersStore[iV] || (kV.c.ShadersStore[iV] = lV);
-    const fV = {
-      name: iV,
-      shader: lV
+    var ei = Ui(43295);
+    const Ri = "postprocessVertexShader",
+      Wi = "attribute position: vec2<f32>;uniform scale: vec2<f32>;varying vUV: vec2<f32>;const madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd)*uniforms.scale;vertexOutputs.position=vec4(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    ei.b.ShadersStoreWGSL[Ri] || (ei.b.ShadersStoreWGSL[Ri] = Wi);
+    const mi = {
+      name: Ri,
+      shader: Wi
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

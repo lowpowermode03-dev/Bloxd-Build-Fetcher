@@ -1,56 +1,56 @@
-export const id = 94;
-export const ids = [94];
+export const id = 95;
+export const ids = [95];
 export const modules = {
-    42023: (VV, GV, FV) => {
-      FV.r(GV), FV.d(GV, {
-        noteWasmJoin: () => EV,
-        noteWasmPick: () => JV,
-        noteWebGpuLoss: () => uV,
-        startWebGpuLossDebug: () => UV
+    42107: (ii, ui, Ui) => {
+      Ui.r(ui), Ui.d(ui, {
+        noteWasmJoin: () => yi,
+        noteWasmPick: () => Ni,
+        noteWebGpuLoss: () => Ki,
+        startWebGpuLossDebug: () => fi
       });
-      var kV = FV(481),
-        iV = FV(21),
-        lV = FV(5834),
-        fV = FV(116),
-        KV = FV(130),
-        yV = FV(41656),
-        IV = FV(36),
-        dV = FV(817),
-        XV = FV(838),
-        MV = FV(831),
-        LV = FV(1021),
-        jV = FV(1035),
-        RV = FV(1061),
-        eV = FV(1754),
-        gV = FV(169),
-        YV = FV(1044);
-      const wV = 40,
-        oV = 160;
+      var ei = Ui(476),
+        Ri = Ui(22),
+        Wi = Ui(6140),
+        mi = Ui(121),
+        li = Ui(135),
+        Gi = Ui(41764),
+        Ii = Ui(45),
+        vi = Ui(792),
+        Si = Ui(812),
+        Pi = Ui(810),
+        Di = Ui(1004),
+        Zi = Ui(1017),
+        Xi = Ui(1037),
+        Qi = Ui(1653),
+        zi = Ui(171),
+        Yi = Ui(1026);
+      const di = 40,
+        si = 160;
 
-      function OV(VV, GV) {
-        return `"${(VV.length>GV?`${VV.slice(0,GV)}...`:VV).replace(/[^ -~]|["\\]/g,"?")}"`
+      function Oi(ii, ui) {
+        return `"${(ii.length>ui?`${ii.slice(0,ui)}...`:ii).replace(/[^ -~]|["\\]/g,"?")}"`
       }
 
-      function tV(VV) {
-        return VV ? "yes" : "no"
+      function ti(ii) {
+        return ii ? "yes" : "no"
       }
 
-      function qV(VV) {
-        var GV, FV;
-        const kV = VV.storedRenderer;
-        return [`loss holds ${tV(VV.lossHolds)}`, `stops packs ${tV(VV.lossStopsPack)}`, `any loss ${tV(VV.anyLoss)}`, `old intel ${tV(VV.oldIntelDriver)}`, `few wasm memories ${tV(VV.fewWasmMemories)}`, `default off for packs ${tV(VV.defaultOffForPacks)}`, `default off reason ${null!==(GV=VV.defaultOffReason)&&void 0!==GV?GV:"none"}`, `setting ${VV.setting?"on":"off"} (stored ${null===VV.settingStored?"unset":VV.settingStored?"on":"off"})`, `renderer url ${null===VV.urlRenderer?"none":OV(VV.urlRenderer,12)}, stored ${null===kV||void 0===kV?"none":OV(String(kV),12)}`, `old intel arm ${VV.oldIntelArm.arm} (seen ${tV(VV.oldIntelArm.seen)}, check ${null!==(FV=VV.oldIntelArm.check)&&void 0!==FV?FV:"none"})`].join(", ")
+      function Ti(ii) {
+        var ui, Ui;
+        const ei = ii.storedRenderer;
+        return [`loss holds ${ti(ii.lossHolds)}`, `stops packs ${ti(ii.lossStopsPack)}`, `any loss ${ti(ii.anyLoss)}`, `old intel ${ti(ii.oldIntelDriver)}`, `few wasm memories ${ti(ii.fewWasmMemories)}`, `default off for packs ${ti(ii.defaultOffForPacks)}`, `default off reason ${null!==(ui=ii.defaultOffReason)&&void 0!==ui?ui:"none"}`, `setting ${ii.setting?"on":"off"} (stored ${null===ii.settingStored?"unset":ii.settingStored?"on":"off"})`, `renderer url ${null===ii.urlRenderer?"none":Oi(ii.urlRenderer,12)}, stored ${null===ei||void 0===ei?"none":Oi(String(ei),12)}`, `old intel arm ${ii.oldIntelArm.arm} (seen ${ti(ii.oldIntelArm.seen)}, check ${null!==(Ui=ii.oldIntelArm.check)&&void 0!==Ui?Ui:"none"})`].join(", ")
       }
 
-      function AV(VV) {
-        var GV, FV, kV;
-        return `pick (wasm): backend ${null!==(GV=VV.backend)&&void 0!==GV?GV:"none"}, webgpu fallback ${null!==(FV=VV.reason)&&void 0!==FV?FV:"none"}, from ${null!==(kV=VV.source)&&void 0!==kV?kV:"none"}, storage pull breaks ${tV(VV.storagePullBreaks)}; packs run ${tV("webgpu"===VV.backend)}, else ${VV.noWebGpu}`
+      function qi(ii) {
+        var ui, Ui, ei;
+        return `pick (wasm): backend ${null!==(ui=ii.backend)&&void 0!==ui?ui:"none"}, webgpu fallback ${null!==(Ui=ii.reason)&&void 0!==Ui?Ui:"none"}, from ${null!==(ei=ii.source)&&void 0!==ei?ei:"none"}, storage pull breaks ${ti(ii.storagePullBreaks)}; packs run ${ti("webgpu"===ii.backend&&"compatibility_mode"!==ii.reason)}, else ${ii.noWebGpu}`
       }
 
-      function TV(VV, GV, FV) {
-        return `pack ${null===VV?"(name not read)":OV(VV,wV)} ${GV}${null===FV?"":`, ${FV} variants`}`
+      function gi(ii, ui, Ui) {
+        return `pack ${null===ii?"(name not read)":Oi(ii,di)} ${ui}${null===Ui?"":`, ${Ui} variants`}`
       }
-      const cV = "shaderPack:failedWebGpuOff",
-        pV = new class {
+      const ri = "shaderPack:failedWebGpuOff",
+        ki = new class {
           constructor() {
             this.joins = 0, this.losses = 0, this.noPackSaid = !1
           }
@@ -58,148 +58,148 @@ export const modules = {
             return this.joins++, this.joins <= 5 ? "detail" : this.joins <= 30 ? "outcome" : 31 === this.joins ? "cap" : "none"
           }
           noPack() {
-            const VV = !this.noPackSaid;
-            return this.noPackSaid = !0, VV
+            const ii = !this.noPackSaid;
+            return this.noPackSaid = !0, ii
           }
           loss() {
             return this.losses++, this.losses <= 10 ? "line" : 11 === this.losses ? "cap" : "none"
           }
         };
-      let aV = null,
-        BV = 0;
+      let ji = null,
+        ni = 0;
 
-      function mV(VV) {
-        (0, eV.l)("webgpuloss", VV)
+      function Vi(ii) {
+        (0, Qi.m)("webgpuloss", ii)
       }
 
-      function DV() {
+      function Hi() {
         return {
-          lossHolds: (0, jV.E)(),
-          lossStopsPack: (0, jV.M)(),
-          anyLoss: (0, jV.l)(),
-          oldIntelDriver: !0 === IV.j.getItem(dV.R),
+          lossHolds: (0, Zi.z)(),
+          lossStopsPack: (0, Zi.H)(),
+          anyLoss: (0, Zi.k)(),
+          oldIntelDriver: !0 === Ii.i.getItem(vi.M),
           oldIntelArm: {
-            seen: (0, MV.p)(),
-            arm: XV.e.old_intel_webgpu_v1,
-            check: (0, MV.n)()
+            seen: (0, Pi.s)(),
+            arm: Si.c.old_intel_webgpu_v1,
+            check: (0, Pi.n)()
           },
-          fewWasmMemories: (0, LV.e)(),
-          defaultOffForPacks: iV.e.isWebGpuDefaultOff(),
-          defaultOffReason: iV.e.webGpuDefaultOffReason(),
-          settingStored: IV.j.getItem(kV._c),
-          setting: iV.e.get("clientEscMenuOptions").useWebGpu,
-          urlRenderer: KV.currentUrl.getSearchParam(yV.e),
-          storedRenderer: IV.j.getItem(yV.i)
+          fewWasmMemories: (0, Di.d)(),
+          defaultOffForPacks: Ri.c.isWebGpuDefaultOff(),
+          defaultOffReason: Ri.c.webGpuDefaultOffReason(),
+          settingStored: Ii.i.getItem(ei._c),
+          setting: Ri.c.get("clientEscMenuOptions").useWebGpu,
+          urlRenderer: li.currentUrl.getSearchParam(Gi.d),
+          storedRenderer: Ii.i.getItem(Gi.h)
         }
       }
 
-      function CV(VV) {
-        return function(VV, GV, FV) {
-          let kV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-          if (null === VV || void 0 === VV) return "none";
-          if ("object" !== typeof VV) return `unreadable (${typeof VV})`;
-          const iV = VV,
-            lV = "number" === typeof iV.at ? iV.at : null,
-            fV = ["browser " + (GV ? "this one" : "another"), null === lV ? "no time" : `set ${((FV-lV)/gV.g).toFixed(1)} h ago`, `losses ${"number"===typeof iV.losses?iV.losses:"unset (1)"}${null!==lV&&FV-lV<gV.f?", the last within a day":""}`, `first page ${"hidden"===iV.firstPage||"visible"===iV.firstPage?iV.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof iV.holdStep?iV.holdStep:"unset (1)"}${kV?" (not read on iOS: a kept loss holds its whole life)":""}`];
-          if (void 0 !== iV.reason || void 0 !== iV.message) {
-            const VV = "string" === typeof iV.reason ? OV(iV.reason, YV.d) : "no reason";
-            fV.push(`cause ${VV} ${!0===iV.causeSent?"reported":"unreported"}`)
+      function Ei(ii) {
+        return function(ii, ui, Ui) {
+          let ei = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+          if (null === ii || void 0 === ii) return "none";
+          if ("object" !== typeof ii) return `unreadable (${typeof ii})`;
+          const Ri = ii,
+            Wi = "number" === typeof Ri.at ? Ri.at : null,
+            mi = ["browser " + (ui ? "this one" : "another"), null === Wi ? "no time" : `set ${((Ui-Wi)/zi.g).toFixed(1)} h ago`, `losses ${"number"===typeof Ri.losses?Ri.losses:"unset (1)"}${null!==Wi&&Ui-Wi<zi.f?", the last within a day":""}`, `first page ${"hidden"===Ri.firstPage||"visible"===Ri.firstPage?Ri.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof Ri.holdStep?Ri.holdStep:"unset (1)"}${ei?" (not read on iOS: a kept loss holds its whole life)":""}`];
+          if (void 0 !== Ri.reason || void 0 !== Ri.message) {
+            const ii = "string" === typeof Ri.reason ? Oi(Ri.reason, Yi.b) : "no reason";
+            mi.push(`cause ${ii} ${!0===Ri.causeSent?"reported":"unreported"}`)
           }
-          return fV.join(", ")
-        }(VV, function(VV) {
+          return mi.join(", ")
+        }(ii, function(ii) {
           try {
-            return "object" === typeof VV && null !== VV && VV.browser === (0, jV.j)()
+            return "object" === typeof ii && null !== ii && ii.browser === (0, Zi.g)()
           } catch {
             return !1
           }
-        }(VV), Date.now(), "ios" === (0, fV.getOperatingSystem)())
+        }(ii), Date.now(), "ios" === (0, mi.getOperatingSystem)())
       }
 
-      function UV() {
+      function fi() {
         const {
-          atLoad: VV,
-          now: GV,
-          unreported: FV
-        } = (0, jV.w)(), kV = JSON.stringify(VV) === JSON.stringify(GV) ? "tX" : `now ${CV(GV)}`;
-        mV(`load (wasm, os ${(0,fV.getOperatingSystem)()}): stored loss ${CV(VV)}; ${kV}; cause kept apart ${function(VV,GV){if(null===VV||void 0===VV)return"none";const{reason:FV,at:kV}="object"===typeof VV?VV:{},iV="number"===typeof kV?`
+          atLoad: ii,
+          now: ui,
+          unreported: Ui
+        } = (0, Zi.t)(), ei = JSON.stringify(ii) === JSON.stringify(ui) ? "OS" : `now ${Ei(ui)}`;
+        Vi(`load (wasm, os ${(0,mi.getOperatingSystem)()}): stored loss ${Ei(ii)}; ${ei}; cause kept apart ${function(ii,ui){if(null===ii||void 0===ii)return"none";const{reason:Ui,at:ei}="object"===typeof ii?ii:{},Ri="number"===typeof ei?`
           set $ {
-            ((GV - kV) / gV.g).toFixed(1)
+            ((ui - ei) / zi.g).toFixed(1)
           }
           h ago`:"no time";return`
           $ {
-            "string" === typeof FV ? OV(FV, YV.d) : "no reason"
+            "string" === typeof Ui ? Oi(Ui, Yi.b) : "no reason"
           }, $ {
-            iV
+            Ri
           }
-          `}((0,RV.i)(),Date.now())}; unreported ${function(VV,GV){if(null===VV||void 0===VV||"object"!==typeof VV)return"none";const FV=VV;return GV.map((VV=>`${VV} ${"number"===typeof FV[VV]?FV[VV]:0}`)).join(", ")}(FV,jV.f)}; webgpu_loss_page ${jV.I}`), mV(`load: ${qV(DV())}; pack expected ${(0,lV.f)(fV.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
+          `}((0,Xi.h)(),Date.now())}; unreported ${function(ii,ui){if(null===ii||void 0===ii||"object"!==typeof ii)return"none";const Ui=ii;return ui.map((ii=>`${ii} ${"number"===typeof Ui[ii]?Ui[ii]:0}`)).join(", ")}(Ui,Zi.f)}; webgpu_loss_page ${Zi.D}`), Vi(`load: ${Ti(Hi())}; pack expected ${(0,Wi.e)(mi.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
       }
 
-      function JV(VV) {
-        aV = VV, mV(AV(VV))
+      function Ni(ii) {
+        ji = ii, Vi(qi(ii))
       }
-      async function EV(VV, GV, kV) {
-        const iV = ++BV,
-          lV = await async function(VV) {
-            var GV, kV, iV, lV, fV;
+      async function yi(ii, ui, ei) {
+        const Ri = ++ni,
+          Wi = await async function(ii) {
+            var ui, ei, Ri, Wi, mi;
             const [{
-              shaderPackPage: KV,
-              harnessShaderPackMode: yV
+              shaderPackPage: li,
+              harnessShaderPackMode: Gi
             }, {
-              getShaderPackPolicy: IV
+              getShaderPackPolicy: Ii
             }, {
-              packRunsIn: dV,
-              pagePackRunsIn: XV
-            }] = await Promise.all([FV.e(164).then((() => FV(42096))), FV.e(323).then((() => FV(54041))), FV.e(205).then((() => FV(54377)))]), MV = await KV.load();
-            if ("none" === MV.status) return null;
-            const LV = null !== (GV = yV()) && void 0 !== GV ? GV : IV(VV),
-              jV = "active" === MV.status ? XV(MV.pack, LV) : dV(MV.variants, LV);
+              packRunsIn: vi,
+              pagePackRunsIn: Si
+            }] = await Promise.all([Ui.e(166).then((() => Ui(42198))), Ui.e(325).then((() => Ui(54346))), Ui.e(207).then((() => Ui(54656)))]), Pi = await li.load();
+            if ("none" === Pi.status) return null;
+            const Di = null !== (ui = Gi()) && void 0 !== ui ? ui : Ii(ii),
+              Zi = "active" === Pi.status ? Si(Pi.pack, Di) : vi(Pi.variants, Di);
             return {
-              text: `${"active"===MV.status?TV(MV.pack.name,void 0===MV.pack.builtIn?"active":`active (built in: ${MV.pack.builtIn})`,null!==(kV=null===(iV=MV.pack.variants)||void 0===iV?void 0:iV.length)&&void 0!==kV?kV:null):TV(null,`blocked (${MV.messageKey})`,null!==(lV=null===(fV=MV.variants)||void 0===fV?void 0:fV.length)&&void 0!==lV?lV:null)}; game policy ${LV}, runs in it ${jV?"yes":"no"}`,
-              runs: jV
+              text: `${"active"===Pi.status?gi(Pi.pack.name,void 0===Pi.pack.builtIn?"active":`active (built in: ${Pi.pack.builtIn})`,null!==(ei=null===(Ri=Pi.pack.variants)||void 0===Ri?void 0:Ri.length)&&void 0!==ei?ei:null):gi(null,`blocked (${Pi.messageKey})`,null!==(Wi=null===(mi=Pi.variants)||void 0===mi?void 0:mi.length)&&void 0!==Wi?Wi:null)}; game policy ${Di}, runs in it ${Zi?"yes":"no"}`,
+              runs: Zi
             }
-          }(VV);
-        if (null === lV) return void(pV.noPack() && mV(`join ${iV}: no shader pack on this page (further joins without one not logged)`));
-        const KV = pV.join();
-        if ("none" === KV) return;
-        if ("cap" === KV) return void mV(`join ${iV}: further joins not logged`);
-        const yV = function(VV, GV) {
-            return null !== VV ? `failed: ${VV}` : null === GV ? "joined" : `joined without the pack: ${GV}`
-          }(GV, kV),
-          IV = (null !== GV && void 0 !== GV ? GV : kV) === cV ? `; cause: ${function(VV,GV,FV,kV){var iV,lV,fV,KV;return null===VV?"pick not seen":"off_after_loss"===VV.reason?`off after a loss, ${"pack"===VV.source?function(VV,GV){return VV?`stopping packs: iOS, ${null!==GV&&void 0!==GV?GV:1} losses in a row within a day`:"stopping packs"}(FV,kV):`from ${null!==(KV=VV.source)&&void 0!==KV?KV:"none"}`
+          }(ii);
+        if (null === Wi) return void(ki.noPack() && Vi(`join ${Ri}: no shader pack on this page (further joins without one not logged)`));
+        const li = ki.join();
+        if ("none" === li) return;
+        if ("cap" === li) return void Vi(`join ${Ri}: further joins not logged`);
+        const Gi = function(ii, ui) {
+            return null !== ii ? `failed: ${ii}` : null === ui ? "joined" : `joined without the pack: ${ui}`
+          }(ui, ei),
+          Ii = (null !== ui && void 0 !== ui ? ui : ei) === ri ? `; cause: ${function(ii,ui,Ui,ei){var Ri,Wi,mi,li;return null===ii?"pick not seen":"off_after_loss"===ii.reason?`off after a loss, ${"pack"===ii.source?function(ii,ui){return ii?`stopping packs: iOS, ${null!==ui&&void 0!==ui?ui:1} losses in a row within a day`:"stopping packs"}(Ui,ei):`from ${null!==(li=ii.source)&&void 0!==li?li:"none"}`
       }
-      `:"not_requested"===VV.reason?`
+      `:"not_requested"===ii.reason?`
       not requested, from $ {
-        null !== (fV = VV.source) && void 0 !== fV ? fV : "none"
+        null !== (mi = ii.source) && void 0 !== mi ? mi : "none"
       }(setting $ {
-        GV.setting ? "on" : "off"
+        ui.setting ? "on" : "off"
       })`:`
       $ {
-        null !== (iV = VV.reason) && void 0 !== iV ? iV : "none"
+        null !== (Ri = ii.reason) && void 0 !== Ri ? Ri : "none"
       }, from $ {
-        null !== (lV = VV.source) && void 0 !== lV ? lV : "none"
+        null !== (Wi = ii.source) && void 0 !== Wi ? Wi : "none"
       }
-      `}(aV,DV(),"ios"===(0,fV.getOperatingSystem)(),function(){const VV=(0,jV.w)().now;return"number"===typeof(null===VV||void 0===VV?void 0:VV.losses)?VV.losses:null}())}`: "";
-      "outcome" !== KV ? (mV(`join ${iV}: ${lV.text}`), lV.runs && (mV(`join ${iV}: needs WebGPU; ${null===aV?"pick not seen":AV(aV)}`), mV(`join ${iV}: ${qV(DV())}`)), mV(`join ${iV}: ${yV}${IV}`)) : mV(`join ${iV}: ${yV}${IV}`)
+      `}(ji,Hi(),"ios"===(0,mi.getOperatingSystem)(),function(){const ii=(0,Zi.t)().now;return"number"===typeof(null===ii||void 0===ii?void 0:ii.losses)?ii.losses:null}())}`: "";
+      "outcome" !== li ? (Vi(`join ${Ri}: ${Wi.text}`), Wi.runs && (Vi(`join ${Ri}: needs WebGPU; ${null===ji?"pick not seen":qi(ji)}`), Vi(`join ${Ri}: ${Ti(Hi())}`)), Vi(`join ${Ri}: ${Gi}${Ii}`)) : Vi(`join ${Ri}: ${Gi}${Ii}`)
     }
 
-    function uV(VV, GV) {
-      const FV = pV.loss();
-      if ("none" === FV) return;
-      if ("cap" === FV) return void mV("further losses not logged");
-      const kV = DV();
-      mV(function(VV, GV, FV) {
-        return `loss (wasm): ${VV}${null===GV?"":` ${OV(GV,oV)}`}; ${FV}`
-      }(VV, GV, `stored ${CV((0,jV.w)().now)}; holds ${kV.lossHolds?"yes":"no"}, stops packs ${kV.lossStopsPack?"yes":"no"}`))
+    function Ki(ii, ui) {
+      const Ui = ki.loss();
+      if ("none" === Ui) return;
+      if ("cap" === Ui) return void Vi("further losses not logged");
+      const ei = Hi();
+      Vi(function(ii, ui, Ui) {
+        return `loss (wasm): ${ii}${null===ui?"":` ${Oi(ui,si)}`}; ${Ui}`
+      }(ii, ui, `stored ${Ei((0,Zi.t)().now)}; holds ${ei.lossHolds?"yes":"no"}, stops packs ${ei.lossStopsPack?"yes":"no"}`))
     }
   },
-  41656: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => kV,
-      i: () => iV
+  41764: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => ei,
+      h: () => Ri
     });
-    const kV = "renderer",
-      iV = "bloxdRenderer"
+    const ei = "renderer",
+      Ri = "bloxdRenderer"
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

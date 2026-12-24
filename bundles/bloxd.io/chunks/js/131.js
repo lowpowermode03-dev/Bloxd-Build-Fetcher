@@ -1,256 +1,762 @@
 export const id = 131;
-export const ids = [129, 131];
+export const ids = [131];
 export const modules = {
-  38968: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      countDecodesAs: () => XV,
-      decodedAudio: () => MV
+  10405: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Si,
+      c: () => Qi,
+      d: () => Pi,
+      h: () => li,
+      i: () => Ii,
+      j: () => vi,
+      m: () => Di,
+      o: () => zi,
+      r: () => Xi,
+      s: () => mi
     });
-    var kV = FV(5994),
-      iV = FV(7941);
-    const lV = iV.Howler,
-      fV = new Map;
-    let KV = 0;
-    const yV = {
-        song: 0,
-        sound: 0
-      },
-      IV = new WeakMap,
-      dV = new WeakSet;
+    var ei = Ui(171),
+      Ri = Ui(7465);
+    const Wi = 4;
 
-    function XV(VV, GV) {
-      return IV.set(VV, GV), VV
+    function mi(ii) {
+      return Math.min(ii.winners.length, Wi)
     }
 
-    function MV() {
-      return {
-        bytes: KV,
-        songsDecoded: yV.song,
-        soundsDecoded: yV.sound
-      }
-    }
-
-    function LV(VV) {
-      if (dV.has(VV)) return;
-      dV.add(VV);
-      const GV = 1 === VV.decodeAudioData.length,
-        FV = VV.decodeAudioData.bind(VV);
-      VV.decodeAudioData = (VV, kV, iV) => {
-        const dV = VV => {
-          const GV = lV._howls.filter((VV => "loaded" !== VV._state));
-          try {
-            null === kV || void 0 === kV || kV(VV)
-          } finally {
-            const FV = GV.find((VV => "loaded" === VV._state));
-            void 0 !== FV && "string" === typeof FV._src && function(VV, GV, FV) {
-              var kV;
-              KV += FV - (null !== (kV = fV.get(GV)) && void 0 !== kV ? kV : 0), fV.set(GV, FV);
-              const iV = IV.get(VV);
-              void 0 !== iV && yV[iV]++
-            }(FV, FV._src, VV.length * VV.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
+    function li(ii, ui) {
+      var Ui;
+      let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Wi = new Set(ii.winnerIndices),
+        mi = new Set(ii.svpIndices),
+        li = ii.players.map(((Ui, li) => {
+          var Gi;
+          return {
+            ...Ui,
+            index: li,
+            isLocal: null !== ui && Ui.id === ui,
+            isViewer: null !== Ri && Ri !== ui && Ui.id === Ri,
+            won: Wi.has(li),
+            isMvp: ii.mvpIndex === li,
+            isSvp: mi.has(li),
+            colour: ii.teams && null !== Ui.team && null !== (Gi = (0, ei.lb)(Ui.team)) && void 0 !== Gi ? Gi : null
           }
-          return VV
-        };
-        if (!GV) return FV(VV, dV, iV);
-        const XV = FV(VV).then(dV);
-        return XV.catch((VV => {
-          null === iV || void 0 === iV || iV(VV)
-        })), XV
+        })),
+        Ii = null !== (Ui = li.find((ii => ii.isLocal))) && void 0 !== Ui ? Ui : null,
+        vi = ii.teams ? function(ii) {
+          const ui = new Map;
+          for (const ei of ii) {
+            var Ui;
+            const ii = null !== (Ui = ei.team) && void 0 !== Ui ? Ui : "";
+            let Ri = ui.get(ii);
+            void 0 === Ri && (Ri = {
+              team: ii,
+              colour: ei.colour,
+              won: !1,
+              rows: []
+            }, ui.set(ii, Ri)), Ri.won ||= ei.won, Ri.rows.push(ei)
+          }
+          return [...ui.values()]
+        }(li) : [{
+          team: "",
+          colour: null,
+          won: !1,
+          rows: li
+        }];
+      return {
+        report: ii,
+        result: Gi(ii, Ii),
+        rows: li,
+        local: Ii,
+        groups: vi,
+        winners: li.filter((ii => ii.won && !0 !== ii.left)),
+        winningGroup: ii.teams ? vi.find((ii => ii.won)) : void 0,
+        advanced: Zi(ii, li)
       }
-    }(0, kV.f)(MV);
-    const jV = iV.Howl.prototype,
-      RV = jV.init;
-    jV.init = function(VV) {
-      return iV.Howler.volume(), lV.ctx && LV(lV.ctx), RV.call(this, VV)
+    }
+
+    function Gi(ii, ui) {
+      switch (ii.outcome) {
+        case "coop":
+          return "coop";
+        case "draw":
+          return "draw";
+        case "noWinner":
+          return "over";
+        case "teamWin":
+          return null === ui ? "over" : ui.won ? "victory" : "defeat"
+      }
+    }
+
+    function Ii(ii) {
+      return ii.players.some((ii => null !== ii.place))
+    }
+
+    function vi(ii) {
+      var ui;
+      return !0 === ii.left ? ii.index + 1 : null !== (ui = ii.place) && void 0 !== ui ? ui : ii.index + 1
+    }
+    const Si = {
+      ids: [],
+      byId: {},
+      localId: null
     };
-    const eV = jV.unload;
-    jV.unload = function() {
-      const VV = this._src,
-        GV = eV.call(this);
-      if ("string" !== typeof VV) return GV;
-      const FV = fV.get(VV);
-      return void 0 !== FV && function(VV) {
-        return !lV._howls.some((GV => GV._src === VV || "string" === typeof GV._src && VV.indexOf(GV._src) >= 0))
-      }(VV) && (fV.delete(VV), KV -= FV), GV
+
+    function Pi(ii, ui) {
+      var Ui, ei;
+      const Wi = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
+      return Wi ? Object.entries((0, Ri.l)(Wi)) : null !== (ei = ii.cosmetics) && void 0 !== ei ? ei : []
+    }
+
+    function Di(ii, ui) {
+      var Ui;
+      const ei = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
+      return ei || (void 0 !== ii.cosmetics ? Object.fromEntries(ii.cosmetics) : void 0)
+    }
+
+    function Zi(ii, ui) {
+      return ii.advanced.map((ii => ({
+        ...ii,
+        columns: ii.columns.filter((ii => ui.some((ui => {
+          var Ui;
+          return 0 !== (null !== (Ui = ui.stats[ii.key]) && void 0 !== Ui ? Ui : 0)
+        }))))
+      }))).filter((ii => ii.columns.length > 0))
+    }
+
+    function Xi(ii) {
+      var ui;
+      const Ui = null === (ui = ii.winningGroup) || void 0 === ui ? void 0 : ui.rows;
+      return ii.groups.every((ii => 1 === ii.rows.length)) && 1 === (null === Ui || void 0 === Ui ? void 0 : Ui.length) && !0 !== Ui[0].left ? Ui[0] : void 0
+    }
+    const Qi = 3e3;
+
+    function zi(ii) {
+      return "coop" !== ii.outcome
     }
   },
-  7941: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      Howl: () => iV.Howl,
-      Howler: () => iV.Howler,
-      howlerOutput: () => yV,
-      howlerResumed: () => qV,
-      musicOutput: () => oV,
-      readyAudioContext: () => TV,
-      resumeHowler: () => tV,
-      whenAudioOutput: () => eV
+  10417: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Gi,
+      f: () => Ii
     });
-    var kV, iV = FV(7950),
-      lV = FV(1194),
-      fV = FV(7243);
-    const KV = iV.Howler,
-      yV = KV;
+    var ei = Ui(8154);
+    const Ri = "#35436e",
+      Wi = 3,
+      mi = "#35436e",
+      li = 4.5;
 
-    function IV() {
-      var VV, GV;
-      if (KV.ctx || !KV.usingWebAudio || "undefined" === typeof AudioContext || !(0, fV.l)()) return;
-      const FV = navigator.audioSession;
-      let kV;
-      "auto" === (null === FV || void 0 === FV ? void 0 : FV.type) && (FV.type = "ambient");
-      try {
-        kV = new AudioContext({
-          sampleRate: 44100
-        })
-      } catch {
-        return
-      }
-      const iV = kV.createGain();
-      iV.gain.setValueAtTime(KV._muted ? 0 : null !== (VV = KV._volume) && void 0 !== VV ? VV : 1, kV.currentTime), iV.connect(kV.destination), KV.ctx = kV, KV.masterGain = iV, null === (GV = KV._setup) || void 0 === GV || GV.call(KV)
-    }
-    KV._mobileUnloaded = !0;
-    const dV = KV.volume.bind(iV.Howler);
-    KV.volume = function() {
-      return IV(), dV(...arguments)
-    };
-    const XV = KV.mute.bind(iV.Howler);
-    KV.mute = VV => (IV(), XV(VV));
-    const MV = iV.Howl.prototype,
-      LV = MV.init;
-    MV.init = function(VV) {
-      return IV(), LV.call(this, VV)
-    };
-    let jV = [];
-    const RV = KV._setup;
-
-    function eV(VV) {
-      KV.ctx && KV.masterGain ? VV() : jV.push(VV)
+    function Gi(ii) {
+      return vi(ii, Ri, Wi)
     }
 
-    function gV() {
-      for (; KV._html5AudioPool.length < KV.html5PoolSize;) {
-        const VV = new Audio;
-        VV._unlocked = !0, KV._releaseHtml5Audio(VV)
-      }
-      for (const GV of KV._howls)
-        if (!GV._webAudio)
-          for (const FV of GV._getSoundIds()) {
-            var VV;
-            const kV = null === (VV = GV._soundById(FV)) || void 0 === VV ? void 0 : VV._node;
-            kV && !kV._unlocked && (kV._unlocked = !0, kV.load())
-          }
+    function Ii(ii) {
+      return vi(ii, mi, li)
     }
-    KV._setup = function() {
-      if (null === RV || void 0 === RV || RV.call(this), KV.ctx && KV.masterGain && jV.length > 0) {
-        const GV = jV;
-        jV = [];
-        for (const FV of GV) try {
-          FV()
-        } catch (VV) {
-          console.error("Audio output waiter failed", VV)
-        }
-      }
-    }, (0, fV.l)() && (KV._unlockAudio = () => {
-      const VV = KV.ctx;
-      if (KV._audioUnlocked || !VV) return;
-      KV.autoUnlock = !1;
-      const GV = VV.createBuffer(1, 1, 22050);
-      KV._scratchBuffer = GV;
-      const FV = new AbortController;
-      let kV = "afterPaint";
-      const iV = () => {
-          var kV;
-          if (KV._audioUnlocked) return;
-          null === (kV = KV._autoResume) || void 0 === kV || kV.call(KV);
-          const iV = VV.createBufferSource();
-          iV.buffer = GV, iV.connect(VV.destination), iV.start(0), VV.resume().catch((() => {})), iV.onended = () => {
-            iV.disconnect(0), KV._audioUnlocked = !0, FV.abort();
-            for (const VV of KV._howls) VV._emit("unlock")
-          }
+
+    function vi(ii, ui, Ui) {
+      const Ri = Si((0, ei.e)(ui)),
+        Wi = ii => {
+          return ui = Si(ii), ei = Ri, (Math.max(ui, ei) + .05) / (Math.min(ui, ei) + .05) >= Ui;
+          var ui, ei
         },
-        yV = () => {
-          gV(), iV()
-        },
-        IV = GV => {
-          if (gV(), "inTap" === kV) {
-            if ("running" === VV.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), iV()
-          } else "afterPaint" === kV && (kV = "queued", (0, lV.e)(GV.timeStamp, (() => {
-            kV = "inTap", iV()
-          })))
-        };
-      for (const lV of ["touchstart", "touchend"]) document.addEventListener(lV, yV, {
-        capture: !0,
-        signal: FV.signal
-      });
-      for (const lV of fV.e) document.addEventListener(lV, IV, {
-        capture: !0,
-        signal: FV.signal
-      })
+        mi = (0, ei.e)(ii);
+      if (Wi(mi)) return ii;
+      for (let li = 5; li < 100; li += 5) {
+        const ii = (0, ei.e)((0, ei.f)(mi.map((ii => ii + (255 - ii) * li / 100))));
+        if (Wi(ii)) return (0, ei.f)(ii)
+      }
+      return "#ffffff"
+    }
+
+    function Si(ii) {
+      const [ui, Ui, ei] = ii.map((ii => {
+        const ui = ii / 255;
+        return ui <= .03928 ? ui / 12.92 : ((ui + .055) / 1.055) ** 2.4
+      }));
+      return .2126 * ui + .7152 * Ui + .0722 * ei
+    }
+  },
+  10504: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Gi,
+      c: () => Ii
     });
-    let YV = 0;
-    const wV = null === (kV = KV._autoSuspend) || void 0 === kV ? void 0 : kV.bind(iV.Howler);
+    var ei = Ui(7820),
+      Ri = Ui(1470),
+      Wi = Ui(1939),
+      mi = Ui(7315),
+      li = Ui(1366);
 
-    function oV() {
-      TV();
+    function Gi(ii) {
+      let {
+        title: ui,
+        owner: Ui,
+        goBack: Gi,
+        children: Ii
+      } = ii;
       const {
-        ctx: VV,
-        masterGain: GV
-      } = KV;
-      return VV && GV ? {
-        ctx: VV,
-        destination: GV,
-        holdAwake: VV => {
-          var GV, FV;
-          (YV += VV ? 1 : -1, VV) ? null === (GV = KV._autoResume) || void 0 === GV || GV.call(KV): null === (FV = KV._autoSuspend) || void 0 === FV || FV.call(KV)
-        },
-        sleep: () => {
-          var GV;
-          if (YV > 0 || "suspending" === KV.state || "running" !== VV.state) return;
-          OV(), null === (GV = KV._autoSuspend) || void 0 === GV || GV.call(KV);
-          const FV = KV._suspendTimer;
-          if (null === FV || void 0 === FV) return;
-          clearTimeout(FV), KV._suspendTimer = null, KV.state = "suspending";
-          const kV = () => {
-            var VV, GV;
-            (KV.state = "suspended", KV._resumeAfterSuspend) && (delete KV._resumeAfterSuspend, null === (VV = KV._autoResume) || void 0 === VV || VV.call(KV), null === (GV = KV._autoSuspend) || void 0 === GV || GV.call(KV))
-          };
-          VV.suspend().then(kV, kV)
-        },
-        wake: tV
-      } : null
+        t: vi
+      } = (0, Ri.H)();
+      return (0, mi.d)(Gi), (0, li.jsxs)("div", {
+        className: "MatchListPage",
+        children: [(0, li.jsx)("div", {
+          className: "MatchListPageBackground",
+          children: (0, li.jsx)("div", {
+            className: "MatchListPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${ei})`
+            }
+          })
+        }), (0, li.jsx)("div", {
+          className: "MatchListPageHeader",
+          children: (0, li.jsx)(Wi.b, {
+            onClick: Gi,
+            children: vi("general:back")
+          })
+        }), (0, li.jsxs)("div", {
+          className: "MatchListPageBody",
+          children: [(0, li.jsxs)("h1", {
+            className: "MatchListPageTitle FullyFancyText",
+            children: [ui, null !== Ui && (0, li.jsx)("span", {
+              className: "MatchListPageOwner SmallTextLight",
+              children: Ui
+            })]
+          }), Ii]
+        })]
+      })
     }
 
-    function OV() {
-      KV._suspendTimer && (clearTimeout(KV._suspendTimer), KV._suspendTimer = null)
+    function Ii(ii) {
+      let {
+        children: ui
+      } = ii;
+      return (0, li.jsx)("div", {
+        className: "MatchListPageMessage",
+        children: ui
+      })
+    }
+  },
+  10515: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Di,
+      e: () => Xi,
+      i: () => Zi
+    });
+    Ui(10390);
+    var ei = Ui(80),
+      Ri = Ui(10495),
+      Wi = Ui(1470),
+      mi = Ui(1803),
+      li = Ui(1970),
+      Gi = Ui(1939),
+      Ii = Ui(1845),
+      vi = Ui(10486),
+      Si = Ui(10480),
+      Pi = Ui(1366);
+
+    function Di(ii) {
+      let {
+        clips: ui,
+        saver: Ui,
+        goTo: mi,
+        openFullList: Gi
+      } = ii;
+      const {
+        t: Ii
+      } = (0, Wi.H)(), [vi, Si] = (0, ei.useState)(!1), Di = Zi(ui);
+      if (0 === Di.length) return null;
+      const Qi = Di.length > Ri.g && !vi;
+      return (0, Pi.jsxs)("div", {
+        className: "ProfileMatchList PlayerProfileSavedMatches",
+        children: [(0, Pi.jsx)("div", {
+          className: "ProfileMatchListTitle SmallTextBold",
+          children: Ii("matchHistory:savedMatches")
+        }), (0, Pi.jsx)(Xi, {
+          clips: Qi ? Di.slice(0, Ri.g) : Di,
+          saver: Ui,
+          goTo: mi
+        }), Qi && (0, Pi.jsx)("button", {
+          type: "button",
+          className: "ProfileMatchListSeeMore SmallTextBold",
+          onClick: () => {
+            null === Gi ? Si(!0) : Gi()
+          },
+          ...(0, li.getAnalyticsClickAttributes)({
+            id: "profile.saved_matches_see_more"
+          }),
+          children: Ii("matchHistory:seeMore")
+        })]
+      })
     }
 
-    function tV() {
-      const VV = KV.ctx;
-      if (VV && "running" !== VV.state) {
-        if ("suspending" === KV.state) return KV._resumeAfterSuspend = !0, void VV.resume().catch((() => {}));
-        OV(), VV.resume().then(AV, (() => {}))
+    function Zi(ii) {
+      const {
+        removed: ui
+      } = (0, vi.q)();
+      return ii.filter((ii => !ui.has(ii.key)))
+    }
+
+    function Xi(ii) {
+      let {
+        clips: ui,
+        saver: Ui,
+        goTo: Ri
+      } = ii;
+      const {
+        t: Di,
+        selectedLanguage: Zi
+      } = (0, Wi.H)(), [Xi, Qi] = (0, ei.useState)(new Set), [zi] = (0, ei.useState)(Date.now), Yi = (0, Wi.s)(Zi.code, "homePage:profileTimeAgo");
+      return (0, Pi.jsx)("div", {
+        className: "MatchHistoryRows",
+        children: ui.map((ii => {
+          const ui = (0, Si.v)(ii.game);
+          return (0, Pi.jsxs)("div", {
+            className: "SavedMatchRow",
+            children: [(0, Pi.jsxs)("button", {
+              type: "button",
+              className: "MatchHistoryRow Result-none",
+              onClick: () => {
+                Ri((0, Si.A)(ii.key, ii.game))
+              },
+              ...(0, li.getAnalyticsClickAttributes)({
+                id: "profile.watch_saved_match",
+                value: ii.game
+              }),
+              children: [(0, Pi.jsx)(Ii.e, {
+                name: "play",
+                className: "SavedMatchRowPlay"
+              }), (0, Pi.jsxs)("span", {
+                className: "MatchHistoryRowMain",
+                children: [(0, Pi.jsx)("span", {
+                  className: "MatchHistoryRowTop",
+                  children: null === ui ? ii.game : Di(ui)
+                }), (0, Pi.jsx)("span", {
+                  className: "MatchHistoryRowInfo SmallTextLight",
+                  children: Di("homePage:profileTimeAgo", {
+                    time: (0, Si.C)(Yi, ii.at, zi)
+                  })
+                })]
+              }), (0, Pi.jsx)("span", {
+                className: "VisuallyHidden",
+                children: Di("matchHistory:watch")
+              })]
+            }), null !== Ui && (0, Pi.jsx)(Gi.N, {
+              className: "SavedMatchRowRemove",
+              ariaLabel: Di("matchHistory:removeSaved"),
+              title: Di("matchHistory:removeSaved"),
+              padDestructive: !0,
+              loading: Xi.has(ii.clipId),
+              onClick: () => {
+                !async function(ii, ui) {
+                  const {
+                    clipId: Ui
+                  } = ui;
+                  if (!0 !== await mi.NotificationProvider.showPromptPopup({
+                      title: "matchHistory:removeSavedConfirm",
+                      confirmText: "matchHistory:removeSaved",
+                      cancelText: "general:cancel",
+                      tone: "destructive"
+                    }).getResult()) return;
+                  Qi((ii => new Set([...ii, Ui])));
+                  const ei = await ii.remove(Ui);
+                  Qi((ii => {
+                    const ui = new Set(ii);
+                    return ui.delete(Ui), ui
+                  })), ei ? (0, vi.i)(ui.key) : mi.NotificationProvider.showAlertPopup({
+                    title: "matchHistory:removeSavedFailed",
+                    confirmText: "general:ok"
+                  })
+                }(Ui, ii)
+              },
+              analyticsClick: {
+                id: "profile.remove_saved_match",
+                value: ii.game
+              },
+              children: (0, Pi.jsx)(Ii.e, {
+                name: "trash-can"
+              })
+            })]
+          }, ii.clipId)
+        }))
+      })
+    }
+  },
+  10510: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      default: () => Oi
+    });
+    Ui(10390);
+    var ei = Ui(80),
+      Ri = Ui(2020),
+      Wi = Ui(10486),
+      mi = Ui(2616),
+      li = Ui(1329),
+      Gi = Ui(1470),
+      Ii = Ui(1845),
+      vi = Ui(1956),
+      Si = Ui(2013),
+      Pi = Ui(1939),
+      Di = Ui(1397),
+      Zi = Ui(5203),
+      Xi = Ui(10504),
+      Qi = Ui(7832),
+      zi = Ui(10507),
+      Yi = Ui(10480),
+      di = Ui(10515),
+      si = Ui(1366);
+
+    function Oi() {
+      var ii;
+      const {
+        t: ui
+      } = (0, Gi.H)(), Ui = (0, Si.useNavigatePreserveSearch)(), Oi = (0, Ri.x)(), {
+        urlId: ti = ""
+      } = (0, Ri.C)(), {
+        userContext: Ti,
+        isUserContextUpdating: qi
+      } = (0, Di.d)(), [gi, ri] = (0, ei.useState)({
+        status: "loading"
+      }), [ki, ji] = (0, ei.useState)(0), ni = (0, Wi.q)().version, Vi = (0, ei.useRef)(null);
+      (0, ei.useEffect)((() => {
+        mi.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), li.h.close({
+          gameState: "landingPage"
+        })
+      }), [Oi.key]), (0, ei.useEffect)((() => {
+        if (qi) return void(Vi.current = null);
+        let ii = !1;
+        const ui = Vi.current,
+          Ui = null !== ui && ui.urlId === ti && ui.userContext === Ti && ui.attempt === ki;
+        return Vi.current = {
+          urlId: ti,
+          userContext: Ti,
+          attempt: ki
+        }, ri((ii => Ui && "loaded" === ii.status ? ii : {
+          status: "loading"
+        })), ni > 0 && Zi.d.invalidate({
+          urlId: ti
+        }), Zi.d.get(Ti, {
+          urlId: ti
+        }).then((ui => {
+          ii || ri({
+            status: "loaded",
+            profile: ui
+          })
+        }), (ui => {
+          console.warn("Failed to load the profile of a Saved matches page", ui), ii || ri((ii => Ui && "loaded" === ii.status ? ii : {
+            status: "failed"
+          }))
+        })), () => {
+          ii = !0
+        }
+      }), [ti, Ti, qi, ki, ni]);
+      const Hi = "loaded" !== gi.status || qi ? null : gi.profile,
+        Ei = null !== (ii = null === Hi || void 0 === Hi ? void 0 : Hi.player.name) && void 0 !== ii ? ii : null,
+        fi = null !== Ei && Ti.getPlayerName().toLowerCase() === Ei.toLowerCase(),
+        Ni = null === Hi ? null : (0, Yi.I)(Hi),
+        yi = (0, di.i)(null !== Ni && void 0 !== Ni ? Ni : []),
+        Ki = (0, Qi.h)(Oi.pathname);
+      return (0, si.jsxs)(Xi.e, {
+        title: ui("matchHistory:savedMatches"),
+        owner: null === Ei || fi ? null : Ei,
+        goBack: () => {
+          const ii = (0, Si.getPreviousLocation)();
+          qi ? (0, Si.navigateToHomePage)() : null === ii || ii.startsWith("/play") ? Ui(Ki) : Ui(-1)
+        },
+        children: ["failed" === gi.status && (0, si.jsxs)(Xi.c, {
+          children: [(0, si.jsx)(Ii.e, {
+            name: "face-dizzy"
+          }), (0, si.jsx)("div", {
+            children: ui("matchHistory:loadFailed")
+          }), (0, si.jsx)(Pi.e, {
+            onClick: () => {
+              ji(ki + 1)
+            },
+            children: ui("general:tryAgain")
+          })]
+        }), "failed" !== gi.status && null === Hi && (0, si.jsx)(Xi.c, {
+          children: (0, si.jsx)(vi.e, {})
+        }), null !== Hi && !0 === Hi.savedMatchesHidden && (0, si.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: ui("matchHistory:hidden", {
+            name: Hi.player.name
+          })
+        }), null !== Hi && !0 !== Hi.savedMatchesHidden && 0 === yi.length && (0, si.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: ui("matchHistory:savedEmpty")
+        }), yi.length > 0 && (0, si.jsx)(di.e, {
+          clips: yi,
+          saver: fi ? zi.f : null,
+          goTo: Ui
+        }, `${ti}:${String(fi)}`)]
+      })
+    }
+  },
+  10430: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Xi,
+      h: () => Zi,
+      k: () => Di,
+      o: () => Si,
+      q: () => Pi
+    });
+    var ei = Ui(10443),
+      Ri = Ui(433),
+      Wi = Ui(1996),
+      mi = Ui(135),
+      li = Ui(1399),
+      Gi = Ui(10435);
+    const Ii = "~potg",
+      vi = "~start";
+
+    function Si(ii, ui) {
+      const {
+        from: Ui,
+        followEntityId: Ri
+      } = ui, Wi = null !== Ri && ei.e.test(Ri) ? `~${Ri}` : "";
+      return "start" === Ui ? "" === Wi ? ii : `${ii}${vi}${Wi}` : `${ii}${Ii}${Wi}`
+    }
+
+    function Pi() {
+      const ii = mi.currentUrl.getSearchParam(mi.MATCH_REPLAY_PARAM);
+      return null === ii ? null : (mi.currentUrl.removeSearchParam(mi.MATCH_REPLAY_PARAM), function(ii) {
+        const ui = ii.includes(vi),
+          Ui = ui ? vi : Ii,
+          Ri = ii.indexOf(Ui),
+          Wi = Ri < 0 ? ii : ii.slice(0, Ri);
+        if (!(0, ei.m)(Wi)) return null;
+        if (Ri < 0) return {
+          key: Wi,
+          start: {
+            from: "start",
+            followEntityId: null
+          }
+        };
+        const mi = ii.slice(Ri + Ui.length);
+        return "" === mi || mi.startsWith("~") ? {
+          key: Wi,
+          start: {
+            from: ui ? "start" : "playOfTheGame",
+            followEntityId: ei.e.test(mi.slice(1)) ? mi.slice(1) : null
+          }
+        } : null
+      }(ii))
+    }
+
+    function Di() {
+      return mi.currentUrl.getSearchParam(mi.MATCH_REPLAY_PARAM)
+    }
+
+    function Zi(ii) {
+      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Di();
+      if (null === ui) return ii;
+      const Ui = new URL(ii, window.location.origin);
+      return Ui.searchParams.set(mi.MATCH_REPLAY_PARAM, ui), Ui.pathname + Ui.search + Ui.hash
+    }
+    async function Xi(ii) {
+      (0, Gi.h)(Gi.c.matchDownloading);
+      try {
+        return {
+          bytes: await Wi.d.getMatchReplay(await li.userContextManager.getCurrentUserContext(), ii),
+          source: {
+            fileName: ii.slice(ii.lastIndexOf("/") + 1),
+            matchKey: ii
+          }
+        }
+      } catch (ui) {
+        const ii = ui instanceof Ri.d && 435 === ui.httpCode && (0, ei.k)(ui.responseBody) ? Gi.c.matchNotKept : Gi.c.matchDownloadFailed;
+        throw new Error(ii.text, {
+          cause: ui
+        })
+      } finally {
+        (0, Gi.d)(Gi.c.matchDownloading)
       }
     }
+  },
+  10435: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => mi,
+      d: () => Ii,
+      h: () => vi,
+      j: () => Gi
+    });
+    var ei = Ui(31);
+    const Ri = 1500,
+      Wi = 1e3,
+      mi = {
+        recordingStarted: {
+          text: "Started recording",
+          type: "Success"
+        },
+        recordingStopped: {
+          text: "Stopped recording",
+          type: "Success"
+        },
+        recordingSaved: {
+          text: "Recording saved",
+          type: "Success"
+        },
+        clipSaved: {
+          text: "Clip saved",
+          type: "Success"
+        },
+        limitReached: {
+          text: "Your recording reached its size limit, so it was saved.",
+          type: "Warning"
+        },
+        recordingDiscarded: {
+          text: "Your recording stopped and couldn't be saved.",
+          type: "Error"
+        },
+        recordingTurnedOff: {
+          text: "This game turned off recording, so your recording was discarded",
+          type: "Error",
+          timeoutMs: 3e3
+        },
+        recordingFailed: {
+          text: "Your recording couldn't be saved, so try again.",
+          type: "Error"
+        },
+        clipFailed: {
+          text: "Your clip couldn't be saved, so try again.",
+          type: "Error"
+        },
+        clipEmpty: {
+          text: "Clip buffer is empty",
+          type: "Error"
+        },
+        clippingNotOn: {
+          text: "Clipping is not enabled",
+          type: "Error"
+        },
+        disallowed: {
+          text: "Recording is turned off in this game",
+          type: "Error"
+        },
+        closeViewerFirst: {
+          text: "Close Replay Mode to start recording",
+          type: "Error"
+        },
+        appCantSave: {
+          text: "Saving replays and videos isn't in the app yet, so use bloxd.io in a browser.",
+          type: "Error",
+          timeoutMs: 3e3
+        },
+        saveBusy: {
+          text: "Wait for the last save to finish, then try again.",
+          type: "Error"
+        },
+        saveClosed: {
+          text: "The replay closed or changed before it was saved, so save it again.",
+          type: "Error"
+        },
+        cantOpen: {
+          text: "This replay can't be opened, so try a different file.",
+          type: "Error"
+        },
+        replayTooOld: {
+          text: "This replay was made with an older version of Bloxd and can't be opened.",
+          type: "Error"
+        },
+        replayNotKept: {
+          text: "Bloxd updated as your replay opened, so open it again.",
+          type: "Error"
+        },
+        matchDownloading: {
+          text: "Loading the match's replay",
+          type: "Success",
+          timeoutMs: 12e4
+        },
+        matchNotKept: {
+          text: "This match's replay is no longer kept.",
+          type: "Error"
+        },
+        matchDownloadFailed: {
+          text: "The match's replay didn't load, so try again shortly.",
+          type: "Error"
+        },
+        cropFailed: {
+          text: "The crop didn't work, so try again.",
+          type: "Error"
+        },
+        cropBusy: {
+          text: "Wait for the crop to finish, then try again.",
+          type: "Error"
+        },
+        viewerLoadFailed: {
+          text: "The replay viewer didn't load, so try again.",
+          type: "Error"
+        },
+        coreStopped: {
+          text: "Reload the page to watch another replay.",
+          type: "Error"
+        }
+      },
+      li = new Set(Object.values(mi).filter((ii => "Error" === ii.type)).map((ii => ii.text)));
 
-    function qV() {
-      "suspending" !== KV.state ? AV() : KV._resumeAfterSuspend = !0
+    function Gi(ii) {
+      return ii instanceof Error && li.has(ii.message) ? ii.message : void 0
     }
 
-    function AV() {
-      var VV;
-      KV.state = "running";
-      for (const GV of KV._howls) GV._emit("resume");
-      null === (VV = KV._autoSuspend) || void 0 === VV || VV.call(KV)
+    function Ii(ii) {
+      ei.h.dS("hideBottomMessage", ii.text)
     }
 
-    function TV() {
-      var VV;
-      (KV.volume(), KV.ctx && KV.autoUnlock) && (null === (VV = KV._unlockAudio) || void 0 === VV || VV.call(KV))
+    function vi(ii) {
+      var ui;
+      const Ui = null !== (ui = ii.timeoutMs) && void 0 !== ui ? ui : "Error" === ii.type ? Ri : Wi;
+      ei.h.dS("showBottomMessage", {
+        message: ii.text,
+        timeoutLength: Ui,
+        type: ii.type
+      })
     }
-    wV && (KV._autoSuspend = () => YV > 0 ? iV.Howler : wV()), Promise.all([FV.e(260), FV.e(259)]).then((() => FV(13498))).catch((VV => {
-      console.error("Button click sound failed to load", VV)
-    }))
+  },
+  8154: (ii, ui, Ui) => {
+    function ei(ii) {
+      return `#${[0,1,2].map((ui=>Math.round(Math.min(255,Math.max(0,ii[ui]))).toString(16).padStart(2,"0"))).join("")}`
+    }
+
+    function Ri(ii) {
+      return [parseInt(ii.slice(1, 3), 16), parseInt(ii.slice(3, 5), 16), parseInt(ii.slice(5, 7), 16)]
+    }
+    Ui.d(ui, {
+      e: () => Ri,
+      f: () => ei
+    })
+  },
+  10443: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => vi,
+      i: () => mi,
+      k: () => Ri,
+      m: () => Pi
+    });
+    const ei = {
+      reason: "matchNotKept"
+    };
+
+    function Ri(ii) {
+      return "object" === typeof ii && null !== ii && ii.reason === ei.reason
+    }
+    const Wi = "replays/m/",
+      mi = 7776e6,
+      li = "A-Za-z0-9_",
+      Gi = new RegExp(`^${Wi.replace(/\//g,"\\/")}\\d{8}\\/[${li}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+
+    function Ii(ii) {
+      return "string" === typeof ii && Gi.test(ii)
+    }
+    const vi = /^[0-9A-Za-z_-]{1,24}$/;
+    const Si = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Gi.source})|(${Si.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+
+    function Pi(ii) {
+      return Ii(ii) || function(ii) {
+        return "string" === typeof ii && Si.test(ii)
+      }(ii)
+    }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

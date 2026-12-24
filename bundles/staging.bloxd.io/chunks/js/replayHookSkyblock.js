@@ -1,52 +1,52 @@
-export const id = 68;
-export const ids = [68];
+export const id = 69;
+export const ids = [69];
 export const modules = {
-  65233: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      SkyblockEntityFacing: () => KV,
-      needsSkyblockEntityFacing: () => fV
+  65307: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      SkyblockEntityFacing: () => li,
+      needsSkyblockEntityFacing: () => mi
     });
-    var kV = FV(463),
-      iV = FV(3972),
-      lV = FV(54019);
+    var ei = Ui(451),
+      Ri = Ui(3983),
+      Wi = Ui(54316);
 
-    function fV(VV, GV) {
-      if (VV.metaInfo === kV.e || "Iron Guardian" === VV.type || "Gold Guardian" === VV.type) return !0;
-      if ("Pig" === VV.type) return "sitting" === VV.pose;
-      if ("Person" !== VV.meshKind || void 0 === VV.meshOpts) return !1;
-      let FV = null === GV || void 0 === GV ? void 0 : GV.get(VV.meshOpts);
-      if (void 0 === FV) {
-        var lV, fV;
-        const kV = (0, iV.c)(VV);
-        FV = !1, "pig_napoleon" === (null === kV || void 0 === kV || null === (lV = kV.opts.textures) || void 0 === lV ? void 0 : lV.head) ? FV = !0 : "npc_pig_head" === (null === kV || void 0 === kV || null === (fV = kV.opts.textures) || void 0 === fV ? void 0 : fV.head) && (FV = "sitting" === kV.opts.pose || "sitting"), GV && (GV.size >= 256 && GV.clear(), GV.set(VV.meshOpts, FV))
+    function mi(ii, ui) {
+      if (ii.metaInfo === ei.e || "Iron Guardian" === ii.type || "Gold Guardian" === ii.type) return !0;
+      if ("Pig" === ii.type) return "sitting" === ii.pose;
+      if ("Person" !== ii.meshKind || void 0 === ii.meshOpts) return !1;
+      let Ui = null === ui || void 0 === ui ? void 0 : ui.get(ii.meshOpts);
+      if (void 0 === Ui) {
+        var Wi, mi;
+        const ei = (0, Ri.f)(ii);
+        Ui = !1, "pig_napoleon" === (null === ei || void 0 === ei || null === (Wi = ei.opts.textures) || void 0 === Wi ? void 0 : Wi.head) ? Ui = !0 : "npc_pig_head" === (null === ei || void 0 === ei || null === (mi = ei.opts.textures) || void 0 === mi ? void 0 : mi.head) && (Ui = "sitting" === ei.opts.pose || "sitting"), ui && (ui.size >= 256 && ui.clear(), ui.set(ii.meshOpts, Ui))
       }
-      return "sitting" === FV ? "sitting" === VV.pose : FV
-    }(0, lV.h)("skyblock", ((VV, GV) => {
-      GV.setFacingTolerance(fV(VV) ? 0 : null)
+      return "sitting" === Ui ? "sitting" === ii.pose : Ui
+    }(0, Wi.e)("skyblock", ((ii, ui) => {
+      ui.setFacingTolerance(mi(ii) ? 0 : null)
     }));
-    class KV {
-      constructor(VV) {
-        let GV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.api = VV, this.alsoVisit = GV, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = VV => {
-          var GV;
-          const FV = this.api.getEntityInfo(VV);
-          FV && (fV(FV, this.meshFacingCache) && (this.api.setFacingTolerance(VV, 0), this.nextFacing.add(VV)), null === (GV = this.alsoVisit) || void 0 === GV || GV.call(this, VV, FV))
+    class li {
+      constructor(ii) {
+        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.api = ii, this.alsoVisit = ui, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = ii => {
+          var ui;
+          const Ui = this.api.getEntityInfo(ii);
+          Ui && (mi(Ui, this.meshFacingCache) && (this.api.setFacingTolerance(ii, 0), this.nextFacing.add(ii)), null === (ui = this.alsoVisit) || void 0 === ui || ui.call(this, ii, Ui))
         }
       }
-      PX() {
+      xS() {
         const {
-          api: VV
-        } = this, GV = this.nextFacing;
-        VV.forEachEntity(this.visit);
-        for (const FV of this.facing) GV.has(FV) || VV.setFacingTolerance(FV, null);
-        this.facing.clear(), this.nextFacing = this.facing, this.facing = GV
+          api: ii
+        } = this, ui = this.nextFacing;
+        ii.forEachEntity(this.visit);
+        for (const Ui of this.facing) ui.has(Ui) || ii.setFacingTolerance(Ui, null);
+        this.facing.clear(), this.nextFacing = this.facing, this.facing = ui
       }
       dispose() {
-        for (const VV of this.facing) this.api.setFacingTolerance(VV, null);
+        for (const ii of this.facing) this.api.setFacingTolerance(ii, null);
         this.facing.clear(), this.meshFacingCache.clear()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

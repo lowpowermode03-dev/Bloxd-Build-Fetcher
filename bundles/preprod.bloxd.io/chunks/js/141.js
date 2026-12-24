@@ -1,331 +1,389 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  7969: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => YV,
-      d: () => jV,
-      f: () => RV,
-      h: () => dV,
-      l: () => gV,
-      o: () => LV,
-      r: () => eV,
-      v: () => XV,
-      y: () => MV
+  10554: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => Pi,
+      f: () => Di,
+      g: () => Si,
+      h: () => Zi
     });
-    var kV = FV(76),
-      iV = FV(7972),
-      lV = FV(2019),
-      fV = FV(4854),
-      KV = FV(1472);
-    const yV = {
-        kind: "loading"
-      },
-      IV = "own";
-    const dV = new class {
-      constructor() {
-        this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
-      }
-      getState() {
-        return this.states
-      }
-      subscribe(VV) {
-        return this.listeners.add(VV), () => {
-          this.listeners.delete(VV)
-        }
-      }
-      load(VV, GV, FV) {
-        VV !== this.userContext && (this.userContext = VV, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const kV = this.states.get(GV);
-        if (this.fetching.has(GV) || "loaded" === (null === kV || void 0 === kV ? void 0 : kV.kind) && !FV) return;
-        this.fetching.add(GV), "loaded" !== (null === kV || void 0 === kV ? void 0 : kV.kind) && this.set(GV, yV);
-        const iV = GV === IV ? {} : {
-            dbId: GV
-          },
-          fV = this.generations.get(GV),
-          KV = FV => {
-            var kV;
-            VV === this.userContext && (this.fetching.delete(GV), fV === this.generations.get(GV) && ("loaded" !== FV.kind && "loaded" === (null === (kV = this.states.get(GV)) || void 0 === kV ? void 0 : kV.kind) || this.set(GV, FV)))
-          };
-        lV.e.makeSocialApiRequest("/social/creator-monetisation/status", VV, iV, {
-          retries: 2
-        }).then((VV => {
-          KV("ok" === VV.outcome ? {
-            kind: "loaded",
-            status: VV.status
-          } : {
-            kind: "error"
-          })
-        })).catch((VV => {
-          console.error("Failed to load creator monetisation status", VV), KV({
-            kind: "error"
-          })
+    var ei = Ui(80),
+      Ri = Ui(8217),
+      Wi = Ui(1996),
+      mi = Ui(8208),
+      li = Ui(10562),
+      Gi = Ui(1397);
+    const Ii = "shaderPackListingView",
+      vi = "shaderPackListingFilterOpen";
+
+    function Si() {
+      var ii;
+      const [ui, Ui] = (0, li.e)(Ii, Ri.Q[0]);
+      return [null !== (ii = Ri.Q.find((ii => ii === ui))) && void 0 !== ii ? ii : Ri.Q[0], Ui]
+    }
+
+    function Pi() {
+      (0, ei.useEffect)((() => () => {
+        window.location.pathname.startsWith(mi.Z) || (0, mi.l)()
+      }), [])
+    }
+
+    function Di() {
+      return (0, li.e)(vi, !1)
+    }
+
+    function Zi() {
+      const {
+        userContext: ii,
+        isUserContextUpdating: ui
+      } = (0, Gi.d)(), [Ui, Ri] = (0, ei.useState)(null), mi = (0, ei.useRef)(new Set);
+
+      function li(ii, ui) {
+        Ri((Ui => {
+          const ei = new Set(Ui);
+          return ui ? ei.add(ii) : ei.delete(ii), ei
         }))
       }
-      answered(VV, GV) {
-        VV === this.userContext && (this.setAnswer(GV.dbId, GV), this.setAnswer(IV, GV))
+      return (0, ei.useEffect)((() => {
+        if (ui) return;
+        let Ui = !1;
+        return Wi.d.getFavouriteShaderPacks(ii).then((ii => {
+          Ui || Ri(new Set(ii))
+        })).catch((ii => {
+          console.error("Failed to get favourite shader packs", ii), Ui || Ri(new Set)
+        })), () => {
+          Ui = !0
+        }
+      }), [ii, ui]), {
+        isFavourite: ii => null === Ui ? null : Ui.has(ii),
+        toggle: function(ui) {
+          if (null === Ui || mi.current.has(ui)) return;
+          mi.current.add(ui);
+          const ei = !Ui.has(ui);
+          li(ui, ei), (ei ? Wi.d.favouriteShaderPack(ii, ui) : Wi.d.unfavouriteShaderPack(ii, ui)).catch((ii => {
+            console.error("Failed to change a favourite shader pack", ii), li(ui, !ei)
+          })).finally((() => {
+            mi.current.delete(ui)
+          }))
+        }
       }
-      setAnswer(VV, GV) {
-        var FV;
-        this.generations.set(VV, (null !== (FV = this.generations.get(VV)) && void 0 !== FV ? FV : 0) + 1), this.set(VV, {
-          kind: "loaded",
-          status: GV
+    }
+  },
+  8208: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      D: () => Yi,
+      E: () => ji,
+      H: () => Si,
+      L: () => Vi,
+      N: () => Qi,
+      R: () => oi,
+      V: () => Ki,
+      Z: () => mi,
+      _: () => ci,
+      b: () => Gi,
+      cb: () => Ii,
+      e: () => di,
+      eb: () => li,
+      fb: () => Ni,
+      g: () => ri,
+      i: () => zi,
+      jb: () => yi,
+      l: () => Di,
+      m: () => Pi,
+      nb: () => si,
+      p: () => Hi,
+      qb: () => ni,
+      r: () => Zi,
+      u: () => Ei,
+      y: () => Fi,
+      z: () => Xi
+    });
+    var ei = Ui(8217),
+      Ri = Ui(433),
+      Wi = Ui(7320);
+    const mi = "/shader-packs",
+      li = `${mi}/publish`,
+      Gi = "/docs/shaders";
+
+    function Ii(ii) {
+      return `${mi}/${encodeURIComponent(ii)}`
+    }
+    let vi = null;
+
+    function Si(ii) {
+      vi = {
+        path: ii,
+        onPauseMenu: arguments.length > 1 && void 0 !== arguments[1] && arguments[1]
+      }
+    }
+
+    function Pi() {
+      return vi
+    }
+
+    function Di() {
+      vi = null
+    }
+
+    function Zi(ii) {
+      return ii.playerHasRank("developer") || ii.playerHasRank("admin")
+    }
+    const Xi = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      Qi = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sky: "shaderPackListing:filterSky",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
+      };
+
+    function zi(ii, ui) {
+      return ii.withFeatures.includes(ui) ? "with" : ii.withoutFeatures.includes(ui) ? "without" : null
+    }
+
+    function Yi(ii) {
+      return null === ii ? "with" : "with" === ii ? "without" : null
+    }
+
+    function di(ii) {
+      return "with" === ii ? "only" : null === ii ? "include" : void 0
+    }
+
+    function si(ii, ui) {
+      const Ui = zi(ii, ui),
+        ei = ii => ii.filter((ii => ii !== ui));
+      return {
+        withFeatures: null === Ui ? [...ii.withFeatures, ui] : ei(ii.withFeatures),
+        withoutFeatures: "with" === Ui ? [...ii.withoutFeatures, ui] : ei(ii.withoutFeatures)
+      }
+    }
+    const Oi = "section",
+      ti = "sort",
+      Ti = "filters",
+      qi = "q",
+      gi = "banned",
+      ri = "popular",
+      ki = "strict";
+
+    function ji(ii) {
+      var ui, Ui, Ri;
+      const mi = ii.get(Oi),
+        li = (null !== (ui = ii.get(Ti)) && void 0 !== ui ? ui : ki).split(","),
+        Gi = ii.get(gi);
+      return {
+        section: "favourites" === mi || "mine" === mi ? mi : "explore",
+        sort: null !== (Ui = ei.K.find((ui => ui === ii.get(ti)))) && void 0 !== Ui ? Ui : ri,
+        withFeatures: Xi.filter((ii => li.includes(ii) && !li.includes(`-${ii}`))),
+        withoutFeatures: Xi.filter((ii => li.includes(`-${ii}`))),
+        searchQuery: (null === (Ri = ii.get(qi)) || void 0 === Ri ? void 0 : Ri.slice(0, ei.U)) || null,
+        pageNumber: (0, Wi.e)(ii.get(Wi.d)),
+        banned: "only" === Gi ? "with" : "include" === Gi ? null : "without"
+      }
+    }
+
+    function ni(ii, ui) {
+      var Ui;
+      const ei = fi(ui);
+      (0, Wi.f)(ii, Oi, "explore" === ui.section ? null : ui.section), (0, Wi.f)(ii, ti, ui.sort === ri ? null : ui.sort), (0, Wi.f)(ii, Ti, ei === ki ? null : ei), (0, Wi.f)(ii, qi, ui.searchQuery), (0, Wi.f)(ii, gi, null !== (Ui = di(ui.banned)) && void 0 !== Ui ? Ui : null), (0, Wi.i)(ii, ui.pageNumber)
+    }
+
+    function Vi(ii) {
+      const ui = new URLSearchParams;
+      return ni(ui, {
+        section: "explore",
+        sort: ri,
+        withFeatures: "strict" === ii ? [ii] : [ii, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${mi}?${ui.toString()}`
+    }
+
+    function Hi(ii) {
+      return fi(ii) === ki
+    }
+
+    function Ei(ii) {
+      return null !== ii.searchQuery || "with" === ii.banned || fi(ii) !== ki
+    }
+
+    function fi(ii) {
+      return Xi.flatMap((ui => {
+        const Ui = zi(ii, ui);
+        return "with" === Ui ? [ui] : "without" === Ui ? [`-${ui}`] : []
+      })).join(",")
+    }
+    const Ni = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      yi = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function Ki(ii) {
+      return Math.round(100 * Math.max(0, 1 - 1 / ii))
+    }
+
+    function ci(ii, ui, Ui, Ri) {
+      const Wi = [];
+      ii.isBanned && Wi.push({
+        tone: "warning",
+        text: Ri("shaderPackListing:ownerBanned"),
+        detail: null
+      });
+      const {
+        pending: mi
+      } = ii;
+      if (null === ii.brokenError || mi && !mi.error || Wi.push({
+          tone: "warning",
+          text: Ri("shaderPackListing:ownerBroken"),
+          detail: ii.brokenError
+        }), null !== mi && void 0 !== mi && mi.error) Wi.push({
+        tone: "warning",
+        text: Ri(ui ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, ei.p)(mi.error) ? null : mi.error
+      });
+      else if (mi) {
+        const ii = null === mi.renderNotBefore ? 0 : mi.renderNotBefore - Ui,
+          ei = String(Math.ceil(ii / 6e4)),
+          li = Ri(ui ? ii > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ii > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: ei
+          });
+        Wi.push({
+          tone: "info",
+          text: li,
+          detail: null
         })
       }
-      set(VV, GV) {
-        this.states = new Map(this.states).set(VV, GV);
-        for (const FV of this.listeners) FV()
-      }
-    };
-
-    function XV(VV) {
-      var GV;
-      let {
-        refresh: FV = !1
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const {
-        userContext: iV,
-        isUserContextUpdating: lV
-      } = (0, KV.e)(), XV = null !== VV && void 0 !== VV ? VV : IV, MV = (0, fV.d)(dV);
-      return (0, kV.useEffect)((() => {
-        lV || dV.load(iV, XV, FV)
-      }), [iV, lV, XV, FV]), null !== (GV = MV.get(XV)) && void 0 !== GV ? GV : yV
+      return ii.listed || Wi.push({
+        tone: "info",
+        text: Ri("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), Wi
     }
 
-    function MV(VV, GV) {
-      const FV = XV();
-      return GV || !VV ? GV : "loaded" === FV.kind ? null !== FV.status.tab : null
+    function oi(ii) {
+      return Math.max(1, Math.round(ii / 1024))
     }
-    const LV = iV.e ? {
-      icon: "file-lines",
-      labelKey: "creatorMonetise:accept",
-      lineKey: "creatorMonetise:acceptLine"
-    } : {
-      icon: "sparkle",
-      labelKey: "creatorMonetise:enableButton",
-      lineKey: "creatorMonetise:enableLine"
-    };
-    const jV = new class {
-        constructor() {
-          this.prefetched = null
-        }
-        prefetch(VV) {
-          const GV = {
-            userContext: VV,
-            response: this.fetch(VV)
-          };
-          this.prefetched = GV;
-          const FV = () => {
-            this.prefetched === GV && (this.prefetched = null)
-          };
-          return GV.response.then((VV => {
-            "ok" !== VV.outcome && FV()
-          }), FV), FV
-        }
-        load(VV) {
-          const GV = this.prefetched;
-          return this.prefetched = null, (null === GV || void 0 === GV ? void 0 : GV.userContext) === VV ? GV.response : this.fetch(VV)
-        }
-        fetch(VV) {
-          const GV = lV.e.makeSocialApiRequest("/social/creator-monetisation/agreement", VV, {}, {
-            retries: 2
-          });
-          return GV.catch((VV => {
-            console.error("Failed to load the creator agreement", VV)
-          })), GV
+
+    function Fi(ii, ui, Ui) {
+      return ii instanceof Ri.d && ii.errorMessageForUser ? ii.errorMessageForUser : ui(Ui)
+    }
+  },
+  10562: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Wi
+    });
+    var ei = Ui(80),
+      Ri = Ui(45);
+
+    function Wi(ii, ui) {
+      var Ui;
+      const [Wi, mi] = (0, ei.useState)(null !== (Ui = Ri.i.getItem(ii)) && void 0 !== Ui ? Ui : ui);
+      return [Wi, ui => {
+        Ri.i.setItem(ii, ui), mi(ui)
+      }]
+    }
+  },
+  8217: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      C: () => Ri,
+      G: () => ti,
+      K: () => Wi,
+      L: () => li,
+      N: () => mi,
+      Q: () => ei,
+      S: () => Pi,
+      U: () => vi,
+      Y: () => Oi,
+      Z: () => Si,
+      _: () => Ii,
+      c: () => Xi,
+      g: () => zi,
+      k: () => Qi,
+      o: () => Di,
+      p: () => si,
+      s: () => Zi,
+      v: () => Ti,
+      z: () => Gi
+    });
+    const ei = ["forest", "desert", "water", "night", "cave"];
+    const Ri = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
         }
       },
-      RV = ["accountLogin", "creatorRank"];
+      Wi = ["popular", "updated", "newest"],
+      mi = 3,
+      li = 32,
+      Gi = 300;
 
-    function eV(VV, GV) {
-      const {
-        userContext: FV
-      } = (0, KV.e)(), lV = null !== VV.agreement ? 0 : RV.filter((GV => !VV.requirements[GV])).length, fV = GV && 0 === lV;
-      return (0, kV.useEffect)((() => {
-        if (fV && iV.e) return jV.prefetch(FV)
-      }), [fV, FV]), {
-        unmetCount: lV,
-        canAccept: fV
+    function Ii(ii, ui) {
+      return ii.slice(0, ui).replace(/[\uD800-\uDBFF]$/, "")
+    }
+    const vi = 64,
+      Si = 512,
+      Pi = 18e5;
+
+    function Di(ii) {
+      const ui = ii,
+        Ui = null === ui || void 0 === ui ? void 0 : ui.files;
+      return "number" === typeof(null === ui || void 0 === ui ? void 0 : ui.apiVersion) && "string" === typeof ui.name && (null === ui.author || "string" === typeof ui.author) && (void 0 === ui.keepCircleShadows || "boolean" === typeof ui.keepCircleShadows) && "object" === typeof Ui && null !== Ui && Object.values(Ui).every((ii => "string" === typeof ii))
+    }
+
+    function Zi(ii, ui) {
+      return {
+        apiVersion: ui.apiVersion,
+        name: ii.name,
+        author: ii.ownerName,
+        description: ii.description || null,
+        keepCircleShadows: !0 === ui.keepCircleShadows
       }
     }
+    const Xi = "Bloxdhub",
+      Qi = "https://bloxdhub.com/shaders";
 
-    function gV(VV, GV) {
-      var FV;
-      return VV("creatorMonetise:creatorTitle", {
-        name: null !== (FV = GV.name) && void 0 !== FV ? FV : GV.dbId
-      })
+    function zi(ii) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ii)}`
     }
-    async function YV(VV, GV) {
-      return await lV.e.makeSocialApiRequest("/social/creator-monetisation/accept", VV, {
-        agreementVersion: GV
-      }, {
-        retries: 1
-      })
-    }
-  },
-  7967: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      default: () => AV
-    });
-    var kV = FV(2054),
-      iV = FV(76),
-      lV = FV(1565),
-      fV = FV(1472),
-      KV = FV(1463),
-      yV = FV(2910),
-      IV = FV(2043),
-      dV = FV(1988),
-      XV = FV(1455),
-      MV = FV(1422),
-      LV = FV(1979),
-      jV = FV(5393),
-      RV = FV(2069),
-      eV = FV(1897),
-      gV = FV(1444);
+    const Yi = "Screenshot generation failed.",
+      di = "Its screenshots couldn't be generated:";
 
-    function YV(VV) {
-      let {
-        tab: GV,
-        icon: FV,
-        active: kV,
-        rainbow: iV = !1,
-        className: lV,
-        children: fV
-      } = VV;
-      const KV = (0, IV.useNavigatePreserveSearch)(),
-        yV = iV ? LV.M : LV.W;
-      return (0, gV.jsxs)(yV, {
-        className: lV,
-        active: kV,
-        href: RV.u[GV],
-        onClick: () => {
-          KV(RV.u[GV])
-        },
-        children: [(0, gV.jsx)(eV.e, {
-          name: FV
-        }), fV]
-      })
+    function si(ii) {
+      var ui;
+      return ii === Yi || null !== (ui = null === ii || void 0 === ii ? void 0 : ii.startsWith(di)) && void 0 !== ui && ui
     }
-    var wV = FV(1414),
-      oV = FV.n(wV),
-      OV = FV(7969);
 
-    function tV(VV) {
-      var GV;
-      let {
-        active: FV,
-        isPortrait: kV
-      } = VV;
-      const {
-        t: iV
-      } = (0, lV.D)(), fV = (0, OV.v)(), KV = "loaded" === fV.kind ? fV.status : null, yV = null !== (GV = null === KV || void 0 === KV ? void 0 : KV.tab) && void 0 !== GV ? GV : null;
-      if (null === yV && !0 !== (null === KV || void 0 === KV ? void 0 : KV.viewerIsDeveloper)) return null;
-      const IV = "monetiseOnboarding" === yV;
-      return (0, gV.jsxs)(YV, {
-        tab: "monetise",
-        icon: "sparkle",
-        active: FV,
-        rainbow: IV,
-        className: oV()({
-          StudioMonetiseTab: IV
-        }),
-        children: [IV && (0, gV.jsx)("span", {
-          className: oV()("StudioMonetiseTabLabel", {
-            StudioMonetiseTabLabelShimmer: !FV
-          }),
-          children: iV("creatorMonetise:tab")
-        }), !IV && !kV && iV("creatorMonetise:tab")]
-      })
+    function Oi(ii, ui) {
+      return `shaderPacks/${ii}/${ui}.json`
     }
-    const qV = [{
-      id: "myGames",
-      icon: "joystick",
-      title: "studio:myGames"
-    }, {
-      id: "leaderboard",
-      icon: "trophy",
-      title: "studio:leaderboard"
-    }, {
-      id: "docs",
-      icon: "file-lines",
-      title: "general:docs"
-    }];
 
-    function AV() {
-      const {
-        t: VV
-      } = (0, lV.D)(), GV = (0, IV.useNavigatePreserveSearch)(), FV = (0, kV.o)(), {
-        isUserContextUpdating: eV
-      } = (0, fV.e)(), wV = (0, yV.h)("studio"), oV = (0, KV.y)(), OV = (AV = FV.pathname).startsWith(RV.t) ? null : AV.startsWith(RV.u.docs) ? "docs" : AV.startsWith(RV.u.leaderboard) ? "leaderboard" : AV.startsWith(RV.u.monetise) ? "monetise" : "myGames";
-      var AV;
-      const TV = function(VV) {
-        return VV.startsWith(RV.t) ? {
-          title: "studio:backToStudio",
-          icon: "arrow-left",
-          to: RV.u.myGames
-        } : {
-          title: "studio:leaveStudio",
-          icon: "left-from-bracket",
-          to: "/"
-        }
-      }(FV.pathname);
-      return (0, iV.useEffect)((() => {
-        MV.f.close({
-          gameState: "studio"
-        })
-      }), []), (0, gV.jsxs)("div", {
-        className: "StudioLayout AnimFadeIn",
-        children: [wV && (0, gV.jsx)("aside", {
-          className: "StudioLayoutLeft",
-          children: (0, gV.jsx)(jV.d, {})
-        }), (0, gV.jsxs)("div", {
-          className: "StudioLayoutRight",
-          children: [(0, gV.jsxs)("div", {
-            className: "StudioTop",
-            children: [(0, gV.jsx)(XV.d, {
-              show: !0,
-              socialBarIsDocked: wV
-            }), (0, gV.jsxs)("nav", {
-              className: "StudioNav",
-              children: [(0, gV.jsx)(LV.c, {
-                icon: TV.icon,
-                onClick: () => {
-                  GV(TV.to)
-                },
-                children: VV(TV.title)
-              }), (0, gV.jsxs)("div", {
-                className: "StudioNavTabs",
-                children: [qV.map((GV => (0, gV.jsx)(YV, {
-                  tab: GV.id,
-                  icon: GV.icon,
-                  active: OV === GV.id,
-                  children: !oV && VV(GV.title)
-                }, GV.id))), (0, gV.jsx)(tV, {
-                  active: "monetise" === OV,
-                  isPortrait: oV
-                })]
-              })]
-            })]
-          }), (0, gV.jsxs)("main", {
-            className: "StudioBottom",
-            children: [eV && (0, gV.jsx)("div", {
-              className: "StudioCentredMessage",
-              children: (0, gV.jsx)(dV.c, {})
-            }), !eV && (0, gV.jsx)("div", {
-              className: "StudioContent",
-              children: (0, gV.jsx)(kV.f, {})
-            })]
-          })]
-        })]
-      })
+    function ti(ii, ui, Ui, ei) {
+      return null === ui.renderId ? Ti(ii, ui.baselineVersion, Ui, ei) : `${ii}/${function(ii,ui,Ui,ei){return`shaderPacks/${ii}/${ui}/${Ui}-${ei}.webp`}(ui.packId,ui.renderId,Ui,ei)}`
     }
-  },
-  7972: (VV, GV, FV) => {
-    FV.d(GV, {
-      e: () => kV
-    });
-    const kV = !0
+
+    function Ti(ii, ui, Ui, ei) {
+      return `${ii}/${function(ii,ui,Ui){return`shaderPacks/baseline/${ii}/${ui}-${Ui}.webp`}(ui,Ui,ei)}`
+    }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

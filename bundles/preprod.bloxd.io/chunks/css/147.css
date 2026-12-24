@@ -1,473 +1,125 @@
-.MemberCoresPage {
-  animation-duration: .3s;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeIn;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  isolation: isolate;
-  min-height: 100%
-}
-
-.MemberCoresPage .MemberCoresPageBackground {
-  background-color: #1d2540;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  position: absolute;
-  z-index: -1
-}
-
-.MemberCoresPage .MemberCoresPageBackground .MemberCoresPageBackgroundTexture {
-  -ms-interpolation-mode: nearest-neighbor;
-  background-position: 50%;
-  background-size: 8rem;
-  filter: brightness(.6);
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  inset: 0;
-  position: absolute
-}
-
-.MemberCoresPage .MemberCoresPageHeader {
-  align-items: center;
-  display: flex;
-  padding: .6rem .75rem
-}
-
-.MemberCoresPage .MemberCoresPageHeader .BackButton {
-  font-size: 1.5rem;
-  padding-left: .3rem;
-  position: relative
-}
-
-@media(pointer:coarse) {
-  .MemberCoresPage .MemberCoresPageHeader .BackButton:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.MemberCoresPage .MemberCoresButton {
-  align-items: center;
-  display: flex;
-  font-size: max(1rem, 12px);
-  justify-content: center
-}
-
-@media(pointer:coarse) {
-  .MemberCoresPage .MemberCoresButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MemberCoresPage .MemberCoresButton.MemberCoresReturnToJoin {
-  align-self: center;
-  font-size: max(1.5rem, 14px);
-  font-weight: 800;
-  max-width: max(30rem, 400px);
-  width: 100%
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoresPage .MemberCoresButton.MemberCoresReturnToJoin {
-    max-width: none
-  }
-}
-
-.MemberCoresPage .MemberCoresButton.MemberCoresReturnToJoin .ButtonBody {
-  white-space: normal
-}
-
-.MemberCoresPage .MemberCoresPageBody {
-  box-sizing: border-box;
+.StudioPage {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  padding: 0 1.5rem 2rem;
-  width: 100%
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoresPage .MemberCoresPageBody {
-    padding: 0 .75rem 1.5rem
-  }
-}
-
-.MemberCoresPage .MemberCoresPageBody {
   margin: 0 auto;
-  max-width: max(60rem, 640px)
+  max-width: 100rem;
+  padding-bottom: 4rem
 }
 
-.MemberCoresPage .MemberCoresPageBody .MemberCoresPageTitle {
-  font-size: 2rem;
-  font-weight: inherit;
-  margin: 0
-}
-
-.MemberCoresPage .MemberCoresPageBody .MemberCoresReturn {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  text-align: center
-}
-
-.MemberCoresPage .MemberCoresNote {
-  color: #d2d2d2;
-  font-size: max(1.1rem, 12px)
-}
-
-.MemberCoresPage .MemberCoresPageMessage {
+.StudioPage .StudioPageHeader {
   align-items: center;
   display: flex;
-  flex-direction: column;
-  font-size: 2rem;
-  gap: .75rem;
-  justify-content: center;
-  min-height: 30vh;
-  text-align: center
-}
-
-.MemberCoresPage .MemberCoresPageMessage .svg-inline--fa {
-  color: #ffb914;
-  font-size: 3rem
-}
-
-.MemberCoresPage .MemberCoresPageMessage .MemberCoresPageMessageText {
-  font-size: 1.25rem
-}
-
-.MemberCoresPage .MemberCoresSummary {
-  align-items: center;
-  background-color: #394980;
-  border: 2px solid #101010;
-  display: flex;
-  gap: 1.2rem;
-  padding: 1rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoresPage .MemberCoresSummary {
-    flex-wrap: wrap
-  }
-}
-
-.MemberCoresPage .MemberCoresSummary {
   flex-wrap: wrap;
   gap: 1rem;
   justify-content: space-between
 }
 
-.MemberCoresPage .MemberCoresSummary .MemberCoresCount {
-  align-items: baseline;
-  display: flex;
-  font-size: max(1.4rem, 13px);
-  gap: .5rem
-}
-
-.MemberCoresPage .MemberCoresSummary .MemberCoresCount .MemberCoresCountFree {
-  align-items: baseline;
-  color: #ffb914;
-  font-size: max(2.6rem, 24px)
-}
-
-.MemberCoresPage .MemberCoresSummary .MemberCoresCount .MemberCoresCountFree .CurrencyIcon {
-  align-self: center
-}
-
-.MemberCoresPage .MemberCoresSection {
-  display: flex;
-  flex-direction: column;
-  gap: max(.75rem, 8px)
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCoresSectionTitle {
-  font-size: max(1.25rem, 14px);
+.StudioPage .StudioPageHeader .StudioPageTitle {
+  font-size: 2rem;
   margin: 0
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCoresRenewalLink {
-  align-self: flex-start
+.StudioPageLoader {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 0
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCoresError {
-  font-size: max(1.1rem, 12px);
-  text-align: left
+.StudioPageMessage {
+  color: #d2d2d2;
+  font-size: max(1.2rem, 13px);
+  padding: 4rem 0;
+  text-align: center
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCoresList {
+.StudioLeaderboard .StudioLeaderboardBanner {
+  background-color: rgba(255, 185, 20, .12);
+  border-left: .2rem solid #ffb914;
   display: flex;
   flex-direction: column;
-  gap: .75rem
+  font-size: .9rem;
+  gap: .35rem;
+  padding: .75rem 1rem
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlansRetry {
-  align-self: flex-start
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlanActionLabel {
-  align-items: center;
+.StudioLeaderboard .StudioLeaderboardCategories,
+.StudioLeaderboard .StudioLeaderboardScopes {
   display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-  max-width: 100%;
-  min-width: 0
+  flex-wrap: wrap;
+  gap: .5rem
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlanRecurring {
-  color: var(--buttonTextColour, #d2d2d2);
-  font-size: max(.6em, 11px);
-  font-weight: 400
+.StudioLeaderboard .StudioLeaderboardScopes+.StudioLeaderboardCategories {
+  margin-top: -1rem
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlansNotice {
-  font-size: max(1.1rem, 12px);
-  text-align: left
+.StudioLeaderboard .StudioLeaderboardTableScroll {
+  overflow-x: auto;
+  overflow-y: hidden
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlans {
-  grid-gap: max(.6rem, 8px);
-  display: grid;
-  gap: max(.6rem, 8px);
-  grid-template-columns: repeat(4, minmax(0, 1fr))
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan {
-  background: none;
-  background-color: #3c4b68;
-  border: 3px solid transparent;
-  box-sizing: content-box;
-  color: inherit;
-  cursor: pointer;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
+.StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview {
+  background-color: #2e3a66;
+  font-size: .85rem
 }
 
 @media(hover:hover) {
-  .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan:not(:disabled):hover {
+  .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview:hover {
     background-color: #394980
   }
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan:not(:disabled).pad-focused {
+.StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview.pad-focused {
   background-color: #394980
 }
 
 @media(hover:none) {
-  .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan:not(:disabled):active {
+  .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview:active {
     background-color: #394980
   }
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Selected {
-  border-color: #ffb914
+.StudioLeaderboard .StudioLeaderboardOwner .ProfilePreviewLeft {
+  transform: none
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off {
-  background: none;
-  color: #adadad
+.StudioLeaderboard .StudioLeaderboardEngagementScore {
+  font-weight: 800
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan:disabled {
-  cursor: default
-}
-
-@media(pointer:coarse) {
-  .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .2rem;
-  justify-content: center;
-  min-width: 0;
-  overflow-wrap: anywhere;
-  padding: .6rem .2rem;
-  text-align: center
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan .MemberCorePlanCount {
-  color: #ffb914;
-  font-size: max(2.2rem, 20px)
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan .MemberCorePlanPrice {
+.StudioLeaderboard .StudioLeaderboardPosition {
   color: #d2d2d2;
-  font-size: max(1rem, 11px)
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan .MemberCorePlanPrice .LabelKeepingPriceWholePrice {
-  white-space: normal
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanCount,
-.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanPrice {
-  color: inherit
-}
-
-.MemberCoresPage .MemberCoresSection .MemberCorePlanAction {
-  align-self: center;
-  font-size: max(1.5rem, 14px);
   font-weight: 800;
-  max-width: max(30rem, 400px);
-  width: 100%
+  white-space: nowrap
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoresPage .MemberCoresSection .MemberCorePlanAction {
-    max-width: none
-  }
+.StudioLeaderboard .StudioLeaderboardPosition .StudioLeaderboardPositionItem {
+  -ms-interpolation-mode: nearest-neighbor;
+  height: 1.5rem;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  margin-right: .4rem;
+  vertical-align: -.35rem;
+  width: 1.5rem
 }
 
-.MemberCoresPage .MemberCoresSection .MemberCorePlanAction .ButtonBody {
-  white-space: normal
+.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition {
+  color: var(--studioTopRankColour)
 }
 
-.MemberCoresGameTiles {
-  grid-gap: max(1rem, 8px);
-  display: grid;
-  gap: max(1rem, 8px);
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  list-style: none;
-  margin: 0;
-  padding: 0
+.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition1 {
+  --studioTopRankColour: #5ce1d8
 }
 
-.MemberCoresGameTiles:where(.MemberCoresGameTilesPage, .MemberCoresGameTilesFew) {
-  grid-template-columns: repeat(3, minmax(0, 1fr))
+.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition2 {
+  --studioTopRankColour: #ffb914
 }
 
-@media(orientation:landscape) {
-  .StoreCompact .MemberCoresGameTiles:where(.MemberCoresGameTilesFew) {
-    grid-template-columns: repeat(6, minmax(0, 1fr))
-  }
-}
-
-.MemberCoresGameTiles .MemberCoresGameTile {
-  min-width: 0
-}
-
-.MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileImage {
-  border-color: #ffb914
-}
-
-@media(prefers-reduced-motion:no-preference) {
-  .MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileImage .SchematicImageContainer:after {
-    animation: memberCoresGameTileLit .6s ease-out;
-    background-color: #ffb914;
-    content: "";
-    inset: 0;
-    opacity: 0;
-    pointer-events: none;
-    position: absolute
-  }
-}
-
-.MemberCoresGameTiles .MemberCoresGameTileLink {
-  color: inherit;
-  display: flex;
-  flex-direction: column;
-  gap: .4rem;
-  min-width: 0;
-  text-decoration: none
-}
-
-@media(hover:hover) {
-  .MemberCoresGameTiles .MemberCoresGameTileLink:hover .MemberCoresGameTileImage {
-    border-color: #fff
-  }
-
-  .MemberCoresGameTiles .MemberCoresGameTileLink:hover .MemberCoresGameTileName {
-    color: #fff
-  }
-}
-
-.MemberCoresGameTiles .MemberCoresGameTileLink.pad-focused .MemberCoresGameTileImage {
-  border-color: #fff
-}
-
-.MemberCoresGameTiles .MemberCoresGameTileLink.pad-focused .MemberCoresGameTileName {
-  color: #fff
-}
-
-@media(hover:none) {
-  .MemberCoresGameTiles .MemberCoresGameTileLink:active .MemberCoresGameTileImage {
-    border-color: #fff
-  }
-
-  .MemberCoresGameTiles .MemberCoresGameTileLink:active .MemberCoresGameTileName {
-    color: #fff
-  }
-}
-
-.MemberCoresGameTiles .MemberCoresGameTileImage {
-  aspect-ratio: 16/9;
-  background-color: #171d33;
-  border: .2rem solid #101010;
-  box-sizing: border-box;
-  overflow: hidden;
-  position: relative;
-  width: 100%
-}
-
-.MemberCoresGameTiles .MemberCoresGameTileName {
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  color: #f6f6f6;
-  display: -webkit-box;
-  font-size: 1.4rem;
-  font-weight: 800;
-  overflow-wrap: anywhere;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  white-space: normal
-}
-
-@keyframes memberCoresGameTileLit {
-  0% {
-    opacity: .55
-  }
-}
-
-.StorePortrait .MemberCoresGameTiles {
-  gap: .8rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr))
-}
-
-.StorePortrait .MemberCoresGameTiles .MemberCoresGameTileName {
-  font-size: 1.2rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoresGameTiles {
-    gap: .8rem;
-    grid-template-columns: repeat(2, minmax(0, 1fr))
-  }
-
-  .MemberCoresGameTiles .MemberCoresGameTileName {
-    font-size: 1.2rem
-  }
+.StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition3 {
+  --studioTopRankColour: #d2d2d2
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup {
@@ -544,6 +196,32 @@
 .SchematicImageContainer .SchematicImageError {
   color: #d2d2d2;
   opacity: .4
+}
+
+.Table {
+  border-collapse: collapse;
+  width: 100%
+}
+
+.StudioLeaderboardEarnings {
+  white-space: nowrap
+}
+
+.StudioLeaderboardEarnings .StudioLeaderboardEarningsTotal {
+  font-weight: 800
+}
+
+.StudioLeaderboardEarnings .StudioLeaderboardEarningsParts {
+  color: #d2d2d2;
+  display: flex;
+  font-size: max(.75rem, 10px);
+  gap: .6rem
+}
+
+.StudioLeaderboardEarnings .StudioLeaderboardEarningsParts .StudioLeaderboardEarningsPart {
+  align-items: center;
+  display: flex;
+  gap: .2rem
 }
 
 @keyframes rainbowShimmer {
@@ -645,108 +323,89 @@
   }
 }
 
-.MemberCoreDelegation {
-  align-items: center;
-  background-color: #394980;
-  border: 2px solid #101010;
-  display: flex;
-  gap: 1.2rem;
-  padding: 1rem
+.StudioTable {
+  background-color: #3c4b68;
+  border: 1px solid #101010;
+  box-sizing: border-box;
+  text-align: left
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoreDelegation {
-    flex-wrap: wrap
+.StudioTable thead {
+  background-color: #394980
+}
+
+.StudioTable thead th {
+  color: #adadad;
+  font-size: .85em;
+  font-weight: 800;
+  padding: .75rem 1rem;
+  text-transform: uppercase
+}
+
+.StudioTable tbody tr {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  cursor: pointer
+}
+
+@media(hover:hover) {
+  .StudioTable tbody tr:hover {
+    background-color: #394980
   }
 }
 
-.MemberCoreDelegation.MemberCoreDelegationCompact {
-  flex-wrap: nowrap
+.StudioTable tbody tr.pad-focused {
+  background-color: #394980
 }
 
-.MemberCoreDelegation.MemberCoreDelegationCompact .MemberCoreDelegationActions {
-  width: auto
+@media(hover:none) {
+  .StudioTable tbody tr:active {
+    background-color: #394980
+  }
 }
 
-.MemberCoreDelegation .MemberCoreDelegationImage {
-  aspect-ratio: 16/9;
-  background-color: #2e3a66;
+.StudioTable tbody tr td {
+  padding: .6rem 1rem
+}
+
+.StudioTable .StudioTableGameCell {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.StudioTable .StudioTableGameCell .StudioTableThumbnail {
+  aspect-ratio: 3/2;
   flex-shrink: 0;
+  height: 3rem;
   overflow: hidden;
-  position: relative;
-  width: 8rem
+  position: relative
 }
 
-@media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
-  .MemberCoreDelegation .MemberCoreDelegationImage {
-    width: max(8rem, 78.2222222222px)
-  }
+.StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailImage {
+  height: 100%;
+  object-fit: cover;
+  width: 100%
 }
 
-@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
-  .MemberCoreDelegation .MemberCoreDelegationImage {
-    width: max(8rem, 78.2222222222px)
-  }
-}
-
-.MemberCoreDelegation .MemberCoreDelegationText {
+.StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailCcu {
+  align-items: center;
+  background-color: rgba(29, 37, 64, .4);
+  color: #d2d2d2;
   display: flex;
-  flex: 1 1 10rem;
-  flex-direction: column;
-  gap: .2rem;
+  font-size: 1rem;
+  font-size: max(.7rem, 9px);
+  gap: .3rem;
+  height: 1.7rem;
+  height: auto;
+  justify-content: center;
+  min-width: 2rem;
   min-width: 0;
-  overflow-wrap: anywhere
+  padding: .05rem .25rem;
+  position: absolute;
+  right: 0;
+  top: 0
 }
 
-.MemberCoreDelegation .MemberCoreDelegationText .MemberCoreDelegationName {
-  font-size: 1.4rem
-}
-
-.MemberCoreDelegation .MemberCoreDelegationText .MemberCoreDelegationGameName,
-.MemberCoreDelegation .MemberCoreDelegationText .MemberCoreDelegationStatus {
-  color: #d2d2d2;
-  font-size: 1.1rem
-}
-
-.MemberCoreDelegation .MemberCoreDelegationText .MemberCoreDelegationError {
-  color: #f39898;
-  font-size: 1.1rem
-}
-
-.MemberCoreDelegation .MemberCoreDelegationActions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MemberCoreDelegation .MemberCoreDelegationActions {
-    width: 100%
-  }
-}
-
-.MemberCoreDelegation .MemberCoreDelegationActions .MemberCoreDelegationButton {
-  align-items: center;
-  display: flex;
-  font-size: max(1rem, 12px);
-  justify-content: center
-}
-
-@media(pointer:coarse) {
-  .MemberCoreDelegation .MemberCoreDelegationActions .MemberCoreDelegationButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MemberCoreDelegation .MemberCoreDevButton {
-  align-items: center;
-  display: flex;
-  flex-direction: column
-}
-
-.MemberCoreDelegation .MemberCoreDevButton .MemberCoreDevButtonNote {
-  color: #d2d2d2;
-  font-size: .8em
+.StudioTable .StudioTableGameCell .StudioTableGameName {
+  font-weight: 800
 }

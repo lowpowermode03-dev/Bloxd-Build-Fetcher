@@ -1,17 +1,13 @@
 # WASM module: `bloxd_wasm_anim_bg`
 
-> environment **staging.bloxd.io** · build `teh2lt.de3f7299` · analyzed 2026-12-24T02:02:16+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.e842978423819b5fdf54.wasm
-> 429,190 bytes (419.1 KB) · sha256 `5e70632cea77dc93…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `4rici8.5a649d89` · analyzed 2026-12-25T00:02:15+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.7806736491851fd3b34d.wasm
+> 429,190 bytes (419.1 KB) · sha256 `3177526810935da3…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 429,398 → 429,190 bytes (-208)
-- data bytes 171,254 → 171,046
-- name-section module id `66c548416e683dbd.821` → `db3c255c2a39818a.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `db3c255c2a39818a.821` → `930611e91735d7c3.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/10 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `assertion failed: psize <= size + max_overhead`; `cannot modify the panic hook from a panicking thread`
-- removed embedded strings: `cannot modify the panic hook from a panicking threadMW`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
 
 ## Overview
 
@@ -25,7 +21,7 @@
 | Data segments / bytes | 23 / 171,046 |
 | Element segments / entries | 1 / 60 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `db3c255c2a39818a.821` |
+| name-section module id | `930611e91735d7c3.821` |
 | Sections | 12 |
 
 ## Sections
@@ -55,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `Pcp8.nnOJ` | func | `(i32 i32) -> ()` |
-| 1 | `Pcp8.gZQp` | func | `(i32) -> ()` |
-| 2 | `Pcp8.VDEP` | func | `(i32 i32) -> ()` |
-| 3 | `Pcp8.tTlN` | func | `(i32 i32) -> (i32)` |
-| 4 | `Pcp8.pMz6` | func | `(i32 i32) -> ()` |
+| 0 | `XvY5.qQJo` | func | `(i32 i32) -> ()` |
+| 1 | `XvY5.Jv1O` | func | `(i32) -> ()` |
+| 2 | `XvY5.i97p` | func | `(i32 i32) -> ()` |
+| 3 | `XvY5.e1DD` | func | `(i32 i32) -> (i32)` |
+| 4 | `XvY5.YbYu` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -67,16 +63,16 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `vpKZ` | func | 261 | `() -> ()` |
-| `TI0b` | global | 2 | `` |
-| `Lqi7` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
-| `WadB` | global | 1 | `` |
-| `nCLM` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `bZsy` | func | 261 | `() -> ()` |
-| `xneb` | func | 222 | `(i32 i32) -> (i32)` |
-| `Emgh` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `zndq` | func | 261 | `() -> ()` |
+| `OqvP` | global | 1 | `` |
+| `ayj6` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `vQA2` | func | 237 | `(i32 i32 i32) -> ()` |
+| `kwo7` | func | 222 | `(i32 i32) -> (i32)` |
+| `Yf0O` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `eXkV` | func | 237 | `(i32 i32 i32) -> ()` |
+| `vDIB` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `q5xx` | func | 261 | `() -> ()` |
+| `kKcJ` | global | 2 | `` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

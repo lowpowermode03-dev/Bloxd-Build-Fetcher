@@ -5418,6 +5418,17 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   flex-grow: 1
 }
 
+.LoginOptionListButtons.LoginOptionListLinks {
+  width: 100%
+}
+
+.LoginOptionListButtons .LoginOptionListStays {
+  color: #d2d2d2;
+  font-size: .9rem;
+  text-align: center;
+  width: 100%
+}
+
 .LoginOptionListButtons .LoginOptionListLegacyHeader {
   align-items: center;
   color: #d2d2d2;
@@ -6116,13 +6127,6 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   font-size: 1.05rem;
   line-height: 1.4;
   text-align: center
-}
-
-.SaveProgressPopup .SaveProgressStays {
-  color: #d2d2d2;
-  font-size: .9rem;
-  text-align: center;
-  width: 100%
 }
 
 .SaveProgressChip {
@@ -7215,8 +7219,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   background-image: url(/static/media/halloween-hills-far.2a9db4b21c8e60356203.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsFar {
+    background-image: url(/static/media/halloween-hills-far.47ea210dc4022f779f4a.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsNear {
   background-image: url(/static/media/halloween-hills-near.443ece8fd230d5e58b49.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsNear {
+    background-image: url(/static/media/halloween-hills-near.11e34f5ce220e2acca5d.webp)
+  }
 }
 
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenTree {
@@ -7227,20 +7243,50 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   background-image: url(/static/media/halloween-manor.1e8ae22e6cf85dde79ba.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor {
+    background-image: url(/static/media/halloween-manor.b2337d76867b0b178942.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor:before {
   background-image: url(/static/media/halloween-manor-windows.8bf88979cc65bdb11fd8.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor:before {
+    background-image: url(/static/media/halloween-manor-windows.f3f08dcd9a91cad51a8c.webp)
+  }
 }
 
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing {
   background-image: url(/static/media/halloween-bat-wing.5fad5ac68a247a29cde5.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing {
+    background-image: url(/static/media/halloween-bat-wing.05d06928d611d091afd7.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing.HalloweenBatWingRight {
   background-image: url(/static/media/halloween-bat-wing-right.e368a95cf9a625d68f64.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing.HalloweenBatWingRight {
+    background-image: url(/static/media/halloween-bat-wing-right.22642a87806b7918dd02.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatBody {
   background-image: url(/static/media/halloween-bat-body.c7f8ffdc73eac142abf1.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatBody {
+    background-image: url(/static/media/halloween-bat-body.05883ab6613c29103cfb.webp)
+  }
 }
 
 @keyframes halloweenStarfieldShimmer {
@@ -7404,6 +7450,42 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   background-image: url(/static/media/candy-cane.6a2cb77dba454db36370.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .CandyCanePackBackground.PackBackgroundSimple .CandyCanePackBackgroundInner .CandyCaneWrap .CandyCane {
+    background-image: url(/static/media/candy-cane.d46abb4718c5d7f88c5d.webp)
+  }
+}
+
+.CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner:before {
+  background: url(/static/media/candy-cane-speckles.2569b1bb3cdfaab97c8b.svg) 0 0/100% 100% no-repeat
+}
+
+.CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner .CandyCanePeppermint {
+  background: #fff7f8;
+  box-shadow: 0 0 0 .08em #ac293d;
+  opacity: 1
+}
+
+.CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner .CandyCanePeppermint:after {
+  background: url(/static/media/candy-peppermint.029a594aeec377e3294a.webp) 50%/100% 100% no-repeat;
+  content: "";
+  image-rendering: pixelated;
+  inset: 0;
+  position: absolute
+}
+
+.CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner .CandyCaneWrap:before {
+  background: url(/static/media/candy-cane-shadow.0172401c1e9847ff2773.webp) 50%/100% 100% no-repeat;
+  content: "";
+  inset: .1em -.06em -.1em .06em;
+  position: absolute;
+  z-index: -1
+}
+
+.CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner .CandyCaneWrap .CandyCane {
+  filter: none
+}
+
 .CandyCanePackBackground .CandyCanePackBackgroundInner {
   inset: 0;
   pointer-events: none;
@@ -7465,16 +7547,40 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   background-image: url(/static/media/jingle-garland.1e97cfec72bb6e69b661.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagGarland {
+    background-image: url(/static/media/jingle-garland.7cd2a1ebdc4f08f4ab63.webp)
+  }
+}
+
 .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBow {
   background-image: url(/static/media/jingle-bow.cd2ff75c6d839193e012.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBow {
+    background-image: url(/static/media/jingle-bow.6ec85ceeef8b2fe2f601.webp)
+  }
 }
 
 .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagHang.JingleMistletoe {
   background-image: url(/static/media/jingle-mistletoe.e2757cc6799a79cd9b66.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagHang.JingleMistletoe {
+    background-image: url(/static/media/jingle-mistletoe.629d561e83fde5bdac61.webp)
+  }
+}
+
 .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
   background-image: url(/static/media/jingle-bell.d1f586c0008cb19f7204.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
+    background-image: url(/static/media/jingle-bell.153bb0ff49b858efd591.webp)
+  }
 }
 
 .JingleBellsPackBackground .JingleBellsPackBackgroundInner {
@@ -7688,6 +7794,12 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   background-image: url(/static/media/snowflakes-crystal.aab354c65c8b77c0fab3.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .SnowflakesPackBackground.PackBackgroundSimple .SnowflakesPackBackgroundInner .SnowflakesCrystal .SnowflakesCrystalSpin {
+    background-image: url(/static/media/snowflakes-crystal.c143892bc1a0e1fdea4c.webp)
+  }
+}
+
 .SnowflakesPackBackground .SnowflakesPackBackgroundInner {
   inset: 0;
   pointer-events: none;
@@ -7892,16 +8004,40 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   background-image: url(/static/media/aurora-violet.f36766b37636be583b9b.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainViolet {
+    background-image: url(/static/media/aurora-violet.14cb856af84c8bfc699a.webp)
+  }
+}
+
 .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainGreen {
   background-image: url(/static/media/aurora-green.0b41aab0b7e9678f0336.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainGreen {
+    background-image: url(/static/media/aurora-green.e8df4d9d5ea66100a1dd.webp)
+  }
 }
 
 .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainCyan {
   background-image: url(/static/media/aurora-cyan.ec10744a9576b86dd038.webp)
 }
 
+@supports(-webkit-touch-callout:none) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainCyan {
+    background-image: url(/static/media/aurora-cyan.2974c8e3db353bd07638.webp)
+  }
+}
+
 .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraRidge {
   background-image: url(/static/media/aurora-ridge.12dfd899e33ef0a49cb4.webp)
+}
+
+@supports(-webkit-touch-callout:none) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraRidge {
+    background-image: url(/static/media/aurora-ridge.62531d23a76c9b009506.webp)
+  }
 }
 
 .AuroraPackBackground .AuroraPackBackgroundInner {
@@ -16126,14 +16262,27 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: flex;
   flex: none;
   flex-direction: column;
-  width: max(3.24rem, 44px)
+  width: max(1.6rem, 24px)
 }
 
 .OwnProfilePreview .OwnProfilePreviewEditSlot {
   align-items: center;
   display: flex;
-  height: max(3.24rem, 44px);
+  height: 3.24rem;
   justify-content: center
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .OwnProfilePreviewEditSlot {
+    height: max(3.24rem, 44px);
+    position: relative
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditSlot:before {
+    content: "";
+    inset: 0 0 0 min(0px, 100% - 44px);
+    position: absolute
+  }
 }
 
 .OwnProfilePreview .OwnProfilePreviewEdit {
@@ -16144,7 +16293,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   color: #adadad;
   cursor: pointer;
   font: inherit;
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   letter-spacing: inherit;
   line-height: inherit;
   margin: 0;
@@ -16181,37 +16330,40 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .OwnProfilePreview .OwnProfilePreviewSettingsButton {
+  align-items: center;
   background: none;
   border: none;
   box-sizing: content-box;
+  box-sizing: border-box;
   color: inherit;
+  display: flex;
+  flex: none;
   font: inherit;
+  font-size: 1.1rem;
+  justify-content: flex-end;
   letter-spacing: inherit;
   line-height: inherit;
   margin: 0;
-  padding: 0;
+  padding: 0 .55rem 0 0;
   text-align: inherit;
   text-shadow: inherit;
-  text-transform: inherit
+  text-transform: inherit;
+  width: calc(max(1.6rem, 24px) + .55rem)
 }
 
 @media(pointer:coarse) {
   .OwnProfilePreview .OwnProfilePreviewSettingsButton {
     box-sizing: border-box;
+    justify-content: center;
     min-height: 44px;
-    min-width: 44px
+    min-width: 44px;
+    padding-right: 0
   }
 }
 
 .OwnProfilePreview .OwnProfilePreviewSettingsButton {
-  align-items: center;
   color: #adadad;
   cursor: pointer;
-  display: flex;
-  flex: none;
-  font-size: 1.3rem;
-  justify-content: center;
-  padding: 0 .9rem;
   transition: color .2s, background-color .2s
 }
 
@@ -16299,6 +16451,41 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: none
 }
 
+.OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewRight {
+  flex: 1 1;
+  padding: 0 0 0 .42rem
+}
+
+.OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameWithTags {
+  gap: .1em
+}
+
+.OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+  flex: none;
+  font-size: .8em
+}
+
+@supports(width:1cqw) {
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewName {
+    container-type: inline-size;
+    overflow-x: clip
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameWithTags {
+    --nameFade: clamp(0px, (100% - 100cqw) * 2, 1em);
+    --nameMask: linear-gradient(to right, #000 calc(100cqw - var(--nameFade)), transparent 100cqw);
+    -webkit-mask-image: var(--nameMask);
+    mask-image: var(--nameMask);
+    max-width: none;
+    width: max-content
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName {
+    flex: none;
+    overflow: visible
+  }
+}
+
 .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
   align-items: center;
   background-color: rgba(255, 185, 20, .3);
@@ -16376,9 +16563,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonRow {
   align-items: center;
   display: flex;
-  gap: .6rem;
-  min-height: 3.24rem;
-  padding: 0 .7rem
+  gap: .42rem;
+  min-height: 3.24rem
 }
 
 .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonAvatar,
@@ -16400,7 +16586,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 
 .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonAvatar {
   flex: 0 0 2.4rem;
-  height: 2.4rem
+  height: 2.4rem;
+  margin: 0 .42rem
 }
 
 .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonName {
@@ -16409,8 +16596,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonEdit {
-  height: 1.3rem;
-  width: 1.3rem
+  height: 1.1rem;
+  width: 1.1rem
+}
+
+.OwnProfilePreview.OwnProfilePreviewLoading .SocialBarWallet {
+  pointer-events: none
 }
 
 @keyframes ownProfilePreviewSkeletonPulse {
@@ -20267,127 +20458,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   font-size: max(11px, 1.2rem)
 }
 
-.PopupsBlockedHelp {
-  align-items: center;
-  -webkit-backdrop-filter: blur(4px);
-  backdrop-filter: blur(4px);
-  background-color: rgba(23, 29, 51, .85);
-  box-sizing: border-box;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  gap: min(3vh, 18px);
-  inset: 0;
-  justify-content: center;
-  padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
-  pointer-events: all;
-  position: fixed;
-  text-align: center;
-  z-index: 22
-}
-
-.PopupsBlockedHelp .PopupsBlockedHelpTitle {
-  font-size: clamp(22px, 6vmin, 36px)
-}
-
-.PopupsBlockedHelp .PopupsBlockedHelpStep {
-  color: #f6f6f6;
-  font-size: clamp(15px, 4vmin, 20px);
-  font-weight: 800;
-  max-width: min(92vw, 460px)
-}
-
-.PopupsBlockedHelp .PopupsBlockedHelpOk {
-  font-size: clamp(16px, 4.5vmin, 22px);
-  min-height: 44px;
-  min-width: 140px
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture {
-  display: flex;
-  justify-content: center;
-  width: min(88vw, 400px)
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture svg {
-  max-height: min(34vh, 180px);
-  width: 100%
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedBar {
-  fill: #3c4b68
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedRow {
-  fill: #2e3a66
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedAction,
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedHeading,
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedLabel {
-  fill: #fff;
-  font-family: system-ui, -apple-system, sans-serif;
-  font-size: 15px
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedHeading {
-  font-weight: 800
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedAction {
-  fill: #82b3f5;
-  font-weight: 800
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedSwitchOn {
-  fill: #1dd06d
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedSwitchKnob {
-  fill: #fff
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedIconFrame {
-  fill: none;
-  stroke: #f6f6f6;
-  stroke-width: 2.5
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedIconSlash {
-  stroke: #ee6f6f;
-  stroke-width: 3;
-  stroke-linecap: round
-}
-
-.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedTarget {
-  fill: none;
-  stroke: #ffb914;
-  stroke-width: 4;
-  animation: PopupsBlockedPulse 1.2s ease-in-out infinite;
-  transform-box: fill-box;
-  transform-origin: center
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedTarget {
-    animation: none
-  }
-}
-
-@keyframes PopupsBlockedPulse {
-
-  0%,
-  to {
-    opacity: 1;
-    transform: scale(1)
-  }
-
-  50% {
-    opacity: .55;
-    transform: scale(1.1)
-  }
-}
-
 .GenericVideoWrapper {
   align-items: center;
   background-color: #000;
@@ -20422,6 +20492,25 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   aspect-ratio: 16/9;
   height: auto;
   width: min(80vw, 160vh)
+}
+
+.CheckoutLoadingClose {
+  position: fixed;
+  right: max(.5rem, env(safe-area-inset-right));
+  top: max(.5rem, env(safe-area-inset-top));
+  z-index: 1001
+}
+
+.CheckoutLoadingClose .ExitButton {
+  font-size: 2.4rem
+}
+
+.CheckoutLoadingClose.CheckoutLoadingCloseOverScreenX {
+  transform: translate(50%, -50%)
+}
+
+.CheckoutLoadingClose.CheckoutLoadingCloseOverScreenX .ExitButton {
+  font-size: var(--checkoutCloseFontSize)
 }
 
 .LoadingOverlay {

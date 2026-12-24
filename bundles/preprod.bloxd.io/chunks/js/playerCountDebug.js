@@ -1,163 +1,163 @@
-export const id = 64;
-export const ids = [64];
+export const id = 65;
+export const ids = [65];
 export const modules = {
-  55246: (VV, GV, FV) => {
-    FV.d(GV, {
-      startPlayerCountDebug: () => KV
+  55540: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      startPlayerCountDebug: () => li
     });
-    var kV = FV(44293),
-      iV = FV(1754);
-    let lV = 0,
-      fV = !1;
+    var ei = Ui(44279),
+      Ri = Ui(1653);
+    let Wi = 0,
+      mi = !1;
 
-    function KV() {
-      fV || (fV = !0, (0, kV.c)((VV => {
-        "reset" !== VV.kind || VV.resume || (lV = 0), yV()
-      })), yV())
+    function li() {
+      mi || (mi = !0, (0, ei.c)((ii => {
+        "reset" !== ii.kind || ii.resume || (Wi = 0), Gi()
+      })), Gi())
     }
 
-    function yV() {
-      const VV = kV.g.ids().length;
-      0 !== VV && VV !== lV && (lV = VV, (0, iV.l)("playercount", `players ${VV}`))
+    function Gi() {
+      const ii = ei.f.ids().length;
+      0 !== ii && ii !== Wi && (Wi = ii, (0, Ri.m)("playercount", `players ${ii}`))
     }
   },
-  44293: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => MV,
-      g: () => yV,
-      h: () => dV
+  44279: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Pi,
+      f: () => Gi,
+      i: () => vi
     });
-    var kV = FV(2653),
-      iV = FV(1692),
-      lV = FV(43966),
-      fV = FV(43970),
-      KV = FV(43980);
-    const yV = new class {
+    var ei = Ui(2618),
+      Ri = Ui(1605),
+      Wi = Ui(43943),
+      mi = Ui(43950),
+      li = Ui(43964);
+    const Gi = new class {
       constructor() {
         this.members = new Map
       }
-      apply(VV) {
-        const GV = {
+      apply(ii) {
+        const ui = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const kV of VV.tV) {
-          let VV = this.members.get(kV.qV);
-          if (VV || (VV = {
+        for (const ei of ii.KR) {
+          let ii = this.members.get(ei.cR);
+          if (ii || (ii = {
               name: null,
               settings: {}
-            }, this.members.set(kV.qV, VV), GV.added.push(kV.qV)), null !== kV.AV && (VV.name = kV.AV), null !== kV.TV || kV.cV.length > 0) {
-            const FV = null === kV.TV ? {} : JSON.parse(kV.TV);
-            Object.assign(VV.settings, FV);
-            for (const GV of kV.cV) delete VV.settings[GV], FV[GV] = void 0;
-            GV.settingChanges.push({
-              playerId: kV.qV,
-              settings: FV
+            }, this.members.set(ei.cR, ii), ui.added.push(ei.cR)), null !== ei.oR && (ii.name = ei.oR), null !== ei.FR || ei.xR.length > 0) {
+            const Ui = null === ei.FR ? {} : JSON.parse(ei.FR);
+            Object.assign(ii.settings, Ui);
+            for (const ui of ei.xR) delete ii.settings[ui], Ui[ui] = void 0;
+            ui.settingChanges.push({
+              playerId: ei.cR,
+              settings: Ui
             })
           }
         }
-        for (const kV of VV.pV) {
-          const VV = this.members.get(kV);
-          var FV;
-          if (VV) this.members.delete(kV), GV.removed.push({
-            playerId: kV,
-            name: null !== (FV = VV.name) && void 0 !== FV ? FV : void 0
+        for (const ei of ii.aR) {
+          const ii = this.members.get(ei);
+          var Ui;
+          if (ii) this.members.delete(ei), ui.removed.push({
+            playerId: ei,
+            name: null !== (Ui = ii.name) && void 0 !== Ui ? Ui : void 0
           })
         }
-        return GV
+        return ui
       }
-      has(VV) {
-        return this.members.has(VV)
+      has(ii) {
+        return this.members.has(ii)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(VV) {
-        var GV, FV;
-        return null !== (GV = null === (FV = this.members.get(VV)) || void 0 === FV ? void 0 : FV.name) && void 0 !== GV ? GV : void 0
+      getName(ii) {
+        var ui, Ui;
+        return null !== (ui = null === (Ui = this.members.get(ii)) || void 0 === Ui ? void 0 : Ui.name) && void 0 !== ui ? ui : void 0
       }
-      getSettings(VV) {
-        var GV;
-        return null === (GV = this.members.get(VV)) || void 0 === GV ? void 0 : GV.settings
+      getSettings(ii) {
+        var ui;
+        return null === (ui = this.members.get(ii)) || void 0 === ui ? void 0 : ui.settings
       }
-      getSetting(VV, GV) {
-        var FV;
-        return null === (FV = this.members.get(VV)) || void 0 === FV ? void 0 : FV.settings[GV]
+      getSetting(ii, ui) {
+        var Ui;
+        return null === (Ui = this.members.get(ii)) || void 0 === Ui ? void 0 : Ui.settings[ui]
       }
       clear() {
         this.members.clear()
       }
     };
-    let IV = {};
+    let Ii = {};
 
-    function dV(VV) {
-      return IV[VV]
+    function vi(ii) {
+      return Ii[ii]
     }
-    const XV = new iV.b;
+    const Si = new Ri.b;
 
-    function MV(VV) {
-      return XV.add(VV)
+    function Pi(ii) {
+      return Si.add(ii)
     }
 
-    function LV(VV) {
-      XV.callEach(VV, "a roster listener")
-    }(0, KV.o)(lV.T, (VV => {
-      const GV = (0, fV.h)(lV.T, VV);
-      if (void 0 === GV) return;
-      const FV = GV.tV.some((VV => {
+    function Di(ii) {
+      Si.callEach(ii, "a roster listener")
+    }(0, li.l)(Wi._, (ii => {
+      const ui = (0, mi.h)(Wi._, ii);
+      if (void 0 === ui) return;
+      const Ui = ui.KR.some((ii => {
           let {
-            qV: GV,
-            AV: FV
-          } = VV;
-          return null !== FV && yV.has(GV) && yV.getName(GV) !== FV
+            cR: ui,
+            oR: Ui
+          } = ii;
+          return null !== Ui && Gi.has(ui) && Gi.getName(ui) !== Ui
         })),
         {
-          added: iV,
-          removed: KV,
-          settingChanges: IV
-        } = yV.apply(GV),
-        dV = new Set;
-      for (const kV of IV)
-        for (const VV in kV.settings) dV.add(VV);
-      const XV = FV || iV.length > 0 || KV.length > 0;
-      (XV || dV.has("hideNameSeed")) && function() {
-        const VV = new Map;
-        for (const GV of yV.ids()) {
-          const FV = yV.getName(GV),
-            kV = yV.getSetting(GV, "hideNameSeed");
-          void 0 !== FV && void 0 !== kV && null !== kV && VV.set(FV, kV)
+          added: Ri,
+          removed: li,
+          settingChanges: Ii
+        } = Gi.apply(ui),
+        vi = new Set;
+      for (const ei of Ii)
+        for (const ii in ei.settings) vi.add(ii);
+      const Si = Ui || Ri.length > 0 || li.length > 0;
+      (Si || vi.has("hideNameSeed")) && function() {
+        const ii = new Map;
+        for (const ui of Gi.ids()) {
+          const Ui = Gi.getName(ui),
+            ei = Gi.getSetting(ui, "hideNameSeed");
+          void 0 !== Ui && void 0 !== ei && null !== ei && ii.set(Ui, ei)
         }
-        kV.b.replaceAll(VV)
-      }(), LV({
+        ei.d.replaceAll(ii)
+      }(), Di({
         kind: "roster",
-        members: XV,
-        settings: dV
+        members: Si,
+        settings: vi
       })
-    })), (0, KV.o)(lV.L, (VV => {
-      const GV = (0, fV.h)(lV.L, VV);
-      if (void 0 !== GV) {
+    })), (0, li.l)(Wi.M, (ii => {
+      const ui = (0, mi.h)(Wi.M, ii);
+      if (void 0 !== ui) {
         for (const {
-            yi: VV,
-            Ii: FV,
-            di: kV
+            mU: ii,
+            lU: Ui,
+            GU: ei
           }
-          of GV) IV[VV] = {
-          ...IV[VV],
-          [FV]: kV
+          of ui) Ii[ii] = {
+          ...Ii[ii],
+          [Ui]: ei
         };
-        LV({
+        Di({
           kind: "cosmetics",
-          updates: GV
+          updates: ui
         })
       }
-    })), (0, KV.i)((() => {
-      yV.clear(), IV = {}, kV.b.clear(), LV({
+    })), (0, li.f)((() => {
+      Gi.clear(), Ii = {}, ei.d.clear(), Di({
         kind: "reset",
         resume: !1
       })
-    })), (0, KV.l)((() => {
-      yV.clear(), LV({
+    })), (0, li.j)((() => {
+      Gi.clear(), Di({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);

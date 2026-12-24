@@ -1,232 +1,232 @@
-export const id = 52;
-export const ids = [52, 347];
+export const id = 53;
+export const ids = [53, 349];
 export const modules = {
-  44351: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => RV,
-      defaultPackChunkKib: () => OV,
-      sendJsHeapCutReport: () => tV,
-      startJsHeapCutReport: () => wV
+  44329: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => Xi,
+      defaultPackChunkKib: () => Oi,
+      sendJsHeapCutReport: () => ti,
+      startJsHeapCutReport: () => di
     });
-    var kV = FV(940),
-      iV = FV(2005),
-      lV = FV(2013),
-      fV = FV(2008),
-      KV = FV(1771),
-      yV = FV(1837),
-      IV = FV(3036),
-      dV = FV(5951),
-      XV = FV(27),
-      MV = FV(41457),
-      LV = FV(44257),
-      jV = FV(44347);
-    const RV = 9e4;
-    let eV, gV = !1;
-    const YV = new Map;
+    var ei = Ui(910),
+      Ri = Ui(1978),
+      Wi = Ui(1991),
+      mi = Ui(1982),
+      li = Ui(1686),
+      Gi = Ui(1771),
+      Ii = Ui(3045),
+      vi = Ui(6264),
+      Si = Ui(31),
+      Pi = Ui(41550),
+      Di = Ui(44247),
+      Zi = Ui(44327);
+    const Xi = 9e4;
+    let Qi, zi = !1;
+    const Yi = new Map;
 
-    function wV() {
-      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      gV || (gV = !0, (0, dV.m)() && ((0, KV.d)("resource", (VV => {
-        oV(VV.name, VV.decodedBodySize)
-      })), XV.i.subscribe("gameJoined", (() => {
-        clearTimeout(eV)
-      })), XV.i.subscribe("gamePlayable", (() => {
-        clearTimeout(eV), eV = setTimeout(tV, RV)
-      })), null !== VV && (eV = setTimeout(tV, Math.max(0, RV - (performance.now() - VV))))))
+    function di() {
+      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      zi || (zi = !0, (0, vi.l)() && ((0, li.d)("resource", (ii => {
+        si(ii.name, ii.decodedBodySize)
+      })), Si.h.subscribe("gameJoined", (() => {
+        clearTimeout(Qi)
+      })), Si.h.subscribe("gamePlayable", (() => {
+        clearTimeout(Qi), Qi = setTimeout(ti, Xi)
+      })), null !== ii && (Qi = setTimeout(ti, Math.max(0, Xi - (performance.now() - ii))))))
     }
 
-    function oV(VV, GV) {
-      const FV = VV.split("?")[0];
-      var kV;
-      FV.endsWith(".js") && void 0 !== GV && Number.isFinite(GV) && YV.set(FV, Math.max(null !== (kV = YV.get(FV)) && void 0 !== kV ? kV : 0, GV))
+    function si(ii, ui) {
+      const Ui = ii.split("?")[0];
+      var ei;
+      Ui.endsWith(".js") && void 0 !== ui && Number.isFinite(ui) && Yi.set(Ui, Math.max(null !== (ei = Yi.get(Ui)) && void 0 !== ei ? ei : 0, ui))
     }
 
-    function OV() {
-      var VV;
-      if (null === (0, IV.m)()) return 0;
-      for (const kV of performance.getEntriesByType("resource")) oV(kV.name, kV.decodedBodySize);
-      const GV = (null !== (VV = (0, IV.b)()) && void 0 !== VV ? VV : []).filter((VV => VV.endsWith(".js")));
-      let FV = 0;
-      for (const [kV, iV] of YV) {
-        (GV.length > 0 ? GV.some((VV => kV.endsWith(VV))) : kV.includes("defaultTexturePack")) && (FV += iV)
+    function Oi() {
+      var ii;
+      if (null === (0, Ii.o)()) return 0;
+      for (const ei of performance.getEntriesByType("resource")) si(ei.name, ei.decodedBodySize);
+      const ui = (null !== (ii = (0, Ii.e)()) && void 0 !== ii ? ii : []).filter((ii => ii.endsWith(".js")));
+      let Ui = 0;
+      for (const [ei, Ri] of Yi) {
+        (ui.length > 0 ? ui.some((ii => ei.endsWith(ii))) : ei.includes("defaultTexturePack")) && (Ui += Ri)
       }
-      return 0 === FV ? null : Math.round(FV / 1024)
+      return 0 === Ui ? null : Math.round(Ui / 1024)
     }
 
-    function tV() {
-      const VV = (0, LV.h)();
-      if (null === VV || null === (0, yV.b)().websocketUrl) return;
-      const GV = (0, iV.e)(),
-        FV = (VV, FV) => {
-          (0, lV.reportClientAnalyticsEvent)({
+    function ti() {
+      const ii = (0, Di.g)();
+      if (null === ii || null === (0, Gi.b)().websocketUrl) return;
+      const ui = (0, Ri.e)(),
+        Ui = (ii, Ui) => {
+          (0, Wi.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: VV,
-            durationMs: (0, fV.e)(FV, kV.fb),
-            ...GV
+            milestone: ii,
+            durationMs: (0, mi.b)(Ui, ei.rb),
+            ...ui
           })
         },
-        KV = OV();
-      null !== KV && FV("default_pack_chunk_kib", KV), FV("icon_pack_kib", (0, jV.iconPackKib)()), FV("footprint_estimate_mib", Math.round(VV / MV.c))
+        li = Oi();
+      null !== li && Ui("default_pack_chunk_kib", li), Ui("icon_pack_kib", (0, Zi.iconPackKib)()), Ui("footprint_estimate_mib", Math.round(ii / Pi.h))
     }
   },
-  39184: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => KV,
-      e: () => lV,
-      f: () => fV
+  39222: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => li,
+      g: () => Wi,
+      h: () => mi
     });
-    var kV = FV(39046);
-    let iV = null;
+    var ei = Ui(39076);
+    let Ri = null;
 
-    function lV(VV) {
-      iV = null === VV ? null : {
-        ...VV
+    function Wi(ii) {
+      Ri = null === ii ? null : {
+        ...ii
       }
     }
 
-    function fV(VV) {
-      return null === iV ? VV : {
-        horizontal: Math.min(VV.horizontal, iV.horizontal),
-        vertical: Math.min(VV.vertical, iV.vertical)
+    function mi(ii) {
+      return null === Ri ? ii : {
+        horizontal: Math.min(ii.horizontal, Ri.horizontal),
+        vertical: Math.min(ii.vertical, Ri.vertical)
       }
     }
 
-    function KV(VV) {
-      const [GV, FV] = (0, kV.c)(VV);
-      return null === iV ? [GV, FV] : [Math.max(VV[0], Math.min(GV, iV.horizontal)), Math.max(VV[1], Math.min(FV, iV.vertical))]
+    function li(ii) {
+      const [ui, Ui] = (0, ei.b)(ii);
+      return null === Ri ? [ui, Ui] : [Math.max(ii[0], Math.min(ui, Ri.horizontal)), Math.max(ii[1], Math.min(Ui, Ri.vertical))]
     }
   },
-  41457: (VV, GV, FV) => {
-    FV.d(GV, {
-      b: () => kV,
-      c: () => iV,
-      d: () => lV
+  41550: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      d: () => ei,
+      h: () => Ri,
+      k: () => Wi
     });
-    const kV = 1024,
-      iV = 1024 * kV;
+    const ei = 1024,
+      Ri = 1024 * ei;
 
-    function lV(VV) {
-      return (VV / iV).toFixed(1)
+    function Wi(ii) {
+      return (ii / Ri).toFixed(1)
     }
   },
-  44163: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => MV,
-      e: () => KV,
-      i: () => dV,
-      j: () => fV,
-      m: () => yV,
-      o: () => XV
+  44143: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      c: () => Pi,
+      e: () => li,
+      h: () => vi,
+      k: () => mi,
+      l: () => Gi,
+      m: () => Si
     });
-    var kV = FV(5913);
-    let iV = null,
-      lV = null;
+    var ei = Ui(6212);
+    let Ri = null,
+      Wi = null;
 
-    function fV(VV, GV) {
-      return iV = VV, lV = null, yV(GV), () => {
-        iV === VV && (iV = null, lV = null)
+    function mi(ii, ui) {
+      return Ri = ii, Wi = null, Gi(ui), () => {
+        Ri === ii && (Ri = null, Wi = null)
       }
     }
 
-    function KV() {
-      return null === lV ? null : {
-        ...lV
+    function li() {
+      return null === Wi ? null : {
+        ...Wi
       }
     }
 
-    function yV(VV) {
-      var GV;
-      null !== (GV = iV) && void 0 !== GV && GV(VV) && (lV = {
-        ...VV
+    function Gi(ii) {
+      var ui;
+      null !== (ui = Ri) && void 0 !== ui && ui(ii) && (Wi = {
+        ...ii
       })
     }
-    const IV = 1;
+    const Ii = 1;
 
-    function dV() {
-      return function(VV, GV) {
-        return null === VV ? GV : null === GV ? VV : Math.min(VV, GV)
-      }("undefined" === typeof location ? null : function(VV) {
-        const GV = new URLSearchParams(VV).get("renderDistanceMax");
-        if (null === GV || !/^\d{1,2}$/.test(GV)) return null;
-        const FV = Number(GV);
-        return FV >= 1 && FV <= 64 ? FV : null
-      }(location.search), (0, kV.l)() ? IV : null)
+    function vi() {
+      return function(ii, ui) {
+        return null === ii ? ui : null === ui ? ii : Math.min(ii, ui)
+      }("undefined" === typeof location ? null : function(ii) {
+        const ui = new URLSearchParams(ii).get("renderDistanceMax");
+        if (null === ui || !/^\d{1,2}$/.test(ui)) return null;
+        const Ui = Number(ui);
+        return Ui >= 1 && Ui <= 64 ? Ui : null
+      }(location.search), (0, ei.l)() ? Ii : null)
     }
 
-    function XV(VV, GV) {
-      return null === GV ? VV : {
-        horizontal: Math.min(VV.horizontal, GV),
-        vertical: VV.vertical
+    function Si(ii, ui) {
+      return null === ui ? ii : {
+        horizontal: Math.min(ii.horizontal, ui),
+        vertical: ii.vertical
       }
     }
 
-    function MV(VV, GV) {
-      return null === GV ? VV : XV(null !== VV && void 0 !== VV ? VV : {
+    function Pi(ii, ui) {
+      return null === ui ? ii : Si(null !== ii && void 0 !== ii ? ii : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, GV)
+      }, ui)
     }
   },
-  41875: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => KV,
-      g: () => lV,
-      k: () => fV
+  41968: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => li,
+      i: () => Wi,
+      l: () => mi
     });
-    var kV = FV(41457);
-    const iV = {
+    var ei = Ui(41550);
+    const Ri = {
       horizontal: 2,
       vertical: 2
     };
 
-    function lV(VV) {
-      return VV()
+    function Wi(ii) {
+      return ii()
     }
 
-    function fV(VV, GV) {
-      return null === GV ? VV : {
-        horizontal: Math.min(VV.horizontal, GV.horizontal),
-        vertical: Math.min(VV.vertical, GV.vertical)
+    function mi(ii, ui) {
+      return null === ui ? ii : {
+        horizontal: Math.min(ii.horizontal, ui.horizontal),
+        vertical: Math.min(ii.vertical, ui.vertical)
       }
     }
-    class KV {
-      constructor(VV, GV, FV, kV) {
-        let lV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = VV, this.signals = GV, this.clock = FV, this.onCeiling = kV, this.log = lV, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = VV => this.pacing() || this.held ? new Promise(((GV, FV) => {
+    class li {
+      constructor(ii, ui, Ui, ei) {
+        let Wi = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = ii, this.signals = ui, this.clock = Ui, this.onCeiling = ei, this.log = Wi, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ii => this.pacing() || this.held ? new Promise(((ui, Ui) => {
           this.queue.push((() => {
-            let kV;
+            let ei;
             try {
-              kV = VV()
-            } catch (iV) {
-              kV = Promise.reject(iV)
+              ei = ii()
+            } catch (Ri) {
+              ei = Promise.reject(Ri)
             }
-            return kV.then(GV, FV)
+            return ei.then(ui, Ui)
           })), this.pump()
-        })) : VV(), this.ceiling = VV ? {
-          ...iV
+        })) : ii(), this.ceiling = ii ? {
+          ...Ri
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const VV = this.reachableTarget();
-        this.setCeiling(null !== VV && yV(iV, VV) ? null : {
-          ...iV
+        const ii = this.reachableTarget();
+        this.setCeiling(null !== ii && Gi(Ri, ii) ? null : {
+          ...Ri
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (VV ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let ii = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (ii ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(VV) {
+      setTarget(ii) {
         this.target = {
-          ...VV
+          ...ii
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: VV
+          generation: ii
         } = this;
-        return GV => VV !== this.generation ? new Promise((() => {})) : this.pace(GV)
+        return ui => ii !== this.generation ? new Promise((() => {})) : this.pace(ui)
       }
       check() {
         if (null === this.joinedAt) return;
-        const VV = this.clock.now(),
-          GV = VV - this.joinedAt,
-          FV = GV >= 36e4,
-          kV = FV ? !this.gcHigh() : this.calm();
-        GV >= 3e4 && this.signals.markBaseline(), VV - this.lastLogAt >= 3e4 && (this.lastLogAt = VV, this.logState(GV)), !this.loadsReleased && GV >= 18e4 && kV && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(GV/1e3)} s after the join`), this.drainBacklog());
+        const ii = this.clock.now(),
+          ui = ii - this.joinedAt,
+          Ui = ui >= 36e4,
+          ei = Ui ? !this.gcHigh() : this.calm();
+        ui >= 3e4 && this.signals.markBaseline(), ii - this.lastLogAt >= 3e4 && (this.lastLogAt = ii, this.logState(ui)), !this.loadsReleased && ui >= 18e4 && ei && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(ui/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: iV
-        } = this, lV = this.reachableTarget(), fV = this.signals.sheds() > this.shedsAtJoin;
-        if (fV && null !== iV && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(GV/1e3)} s after the join`)), null !== iV && null !== lV && !fV && kV && GV >= 9e4 && VV - this.lastStepAt >= 3e4) {
-          var KV;
-          const kV = function(VV, GV) {
-            return VV.horizontal < GV.horizontal ? {
-              horizontal: VV.horizontal + 1,
-              vertical: VV.vertical
-            } : VV.vertical < GV.vertical ? {
-              horizontal: VV.horizontal,
-              vertical: VV.vertical + 1
+          ceiling: Ri
+        } = this, Wi = this.reachableTarget(), mi = this.signals.sheds() > this.shedsAtJoin;
+        if (mi && null !== Ri && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(ui/1e3)} s after the join`)), null !== Ri && null !== Wi && !mi && ei && ui >= 9e4 && ii - this.lastStepAt >= 3e4) {
+          var li;
+          const ei = function(ii, ui) {
+            return ii.horizontal < ui.horizontal ? {
+              horizontal: ii.horizontal + 1,
+              vertical: ii.vertical
+            } : ii.vertical < ui.vertical ? {
+              horizontal: ii.horizontal,
+              vertical: ii.vertical + 1
             } : null
-          }(iV, lV);
-          null === kV ? (this.lastStepAt = VV, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(GV/1e3)} s after the join`)) : (FV || (null !== (KV = this.signals.headroomBytes()) && void 0 !== KV ? KV : 1) > 0) && (this.lastStepAt = VV, this.rings++, this.setCeiling(yV(kV, lV) ? null : kV), this.log(`ring ${this.rings} up: render distance [${kV.horizontal}, ${kV.vertical}] of [${lV.horizontal}, ${lV.vertical}], ${Math.round(GV/1e3)} s after the join${FV?" (backstop)":""}`))
+          }(Ri, Wi);
+          null === ei ? (this.lastStepAt = ii, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(ui/1e3)} s after the join`)) : (Ui || (null !== (li = this.signals.headroomBytes()) && void 0 !== li ? li : 1) > 0) && (this.lastStepAt = ii, this.rings++, this.setCeiling(Gi(ei, Wi) ? null : ei), this.log(`ring ${this.rings} up: render distance [${ei.horizontal}, ${ei.vertical}] of [${Wi.horizontal}, ${Wi.vertical}], ${Math.round(ui/1e3)} s after the join${Ui?" (backstop)":""}`))
         }
-        var IV;
-        if (this.loadsReleased && (null === this.ceiling || fV)) return this.log(`done ${Math.round(GV/1e3)} s after the join: rings ${this.rings}`), null === (IV = this.stopCheck) || void 0 === IV || IV.call(this), void(this.stopCheck = null);
+        var Ii;
+        if (this.loadsReleased && (null === this.ceiling || mi)) return this.log(`done ${Math.round(ui/1e3)} s after the join: rings ${this.rings}`), null === (Ii = this.stopCheck) || void 0 === Ii || Ii.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var VV;
-        null === (VV = this.stopCheck) || void 0 === VV || VV.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var ii;
+        null === (ii = this.stopCheck) || void 0 === ii || ii.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(VV) {
-        const GV = this.signals.gc(),
-          FV = this.signals.headroomBytes(),
-          iV = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(VV/1e3)} s: rings ${this.rings}, ceiling ${iV}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===GV?"-":GV.full30s}${!0===(null===GV||void 0===GV?void 0:GV.high)?" high":""}, headroom ` + (null === FV ? "-" : `${Math.round(FV/kV.c)} MiB`))
+      logState(ii) {
+        const ui = this.signals.gc(),
+          Ui = this.signals.headroomBytes(),
+          Ri = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(ii/1e3)} s: rings ${this.rings}, ceiling ${Ri}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===ui?"-":ui.full30s}${!0===(null===ui||void 0===ui?void 0:ui.high)?" high":""}, headroom ` + (null === Ui ? "-" : `${Math.round(Ui/ei.h)} MiB`))
       }
       snapshot() {
-        var VV, GV;
+        var ii, ui;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (VV = null === (GV = this.ceiling) || void 0 === GV ? void 0 : GV.horizontal) && void 0 !== VV ? VV : -1,
+          rampCeiling: null !== (ii = null === (ui = this.ceiling) || void 0 === ui ? void 0 : ui.horizontal) && void 0 !== ii ? ii : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const VV = this.signals.gc();
-        return null === VV || VV.full30s <= 1 && !VV.high
+        const ii = this.signals.gc();
+        return null === ii || ii.full30s <= 1 && !ii.high
       }
       gcHigh() {
-        var VV;
-        return !0 === (null === (VV = this.signals.gc()) || void 0 === VV ? void 0 : VV.high)
+        var ii;
+        return !0 === (null === (ii = this.signals.gc()) || void 0 === ii ? void 0 : ii.high)
       }
-      setCeiling(VV) {
-        this.ceiling = VV, this.onCeiling(null === VV ? null : {
-          ...VV
+      setCeiling(ii) {
+        this.ceiling = ii, this.onCeiling(null === ii ? null : {
+          ...ii
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var VV, GV, FV;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (VV = this.stopCheck) || void 0 === VV || VV.call(this), this.stopCheck = null, null !== this.ceiling && (GV = this.ceiling, FV = iV, GV.horizontal === FV.horizontal && GV.vertical === FV.vertical) || this.setCeiling({
-          ...iV
+        var ii, ui, Ui;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ii = this.stopCheck) || void 0 === ii || ii.call(this), this.stopCheck = null, null !== this.ceiling && (ui = this.ceiling, Ui = Ri, ui.horizontal === Ui.horizontal && ui.vertical === Ui.vertical) || this.setCeiling({
+          ...Ri
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const VV = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!VV || 0 === this.running);) {
+        const ii = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!ii || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const VV = this.clock.now();
-            if (this.pressureSince ??= VV, VV - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const ii = this.clock.now();
+            if (this.pressureSince ??= ii, ii - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const VV = this.queue.shift();
-          if (void 0 === VV) return;
-          this.start(VV)
+          const ii = this.queue.shift();
+          if (void 0 === ii) return;
+          this.start(ii)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var VV;
-        null === (VV = this.stopPump) || void 0 === VV || VV.call(this), this.stopPump = null
+        var ii;
+        null === (ii = this.stopPump) || void 0 === ii || ii.call(this), this.stopPump = null
       }
-      start(VV) {
+      start(ii) {
         this.running++;
         const {
-          generation: GV
+          generation: ui
         } = this;
-        let FV = !1,
-          kV = null;
-        const iV = () => {
-          var VV;
-          FV || (FV = !0, null === (VV = kV) || void 0 === VV || VV(), GV === this.generation && (this.running--, this.pump()))
+        let Ui = !1,
+          ei = null;
+        const Ri = () => {
+          var ii;
+          Ui || (Ui = !0, null === (ii = ei) || void 0 === ii || ii(), ui === this.generation && (this.running--, this.pump()))
         };
-        kV = this.clock.after(1e4, iV), VV().finally(iV)
+        ei = this.clock.after(1e4, Ri), ii().finally(Ri)
       }
     }
 
-    function yV(VV, GV) {
-      return GV.horizontal <= VV.horizontal && GV.vertical <= VV.vertical
+    function Gi(ii, ui) {
+      return ui.horizontal <= ii.horizontal && ui.vertical <= ii.vertical
     }
   },
-  44257: (VV, GV, FV) => {
-    FV.d(GV, {
-      d: () => jV,
-      h: () => MV,
-      l: () => XV,
-      p: () => LV
+  44247: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      e: () => Zi,
+      g: () => Pi,
+      k: () => Si,
+      m: () => Di
     });
-    var kV = FV(6001),
-      iV = FV(39184),
-      lV = FV(5978),
-      fV = FV(44163),
-      KV = FV(41875);
-    let yV = null,
-      IV = null,
-      dV = null;
+    var ei = Ui(6316),
+      Ri = Ui(39222),
+      Wi = Ui(6290),
+      mi = Ui(44143),
+      li = Ui(41968);
+    let Gi = null,
+      Ii = null,
+      vi = null;
 
-    function XV(VV) {
-      yV = VV, IV = null
+    function Si(ii) {
+      Gi = ii, Ii = null
     }
 
-    function MV() {
-      var VV, GV;
-      return null !== (VV = null === (GV = yV) || void 0 === GV ? void 0 : GV.footprint()) && void 0 !== VV ? VV : null
+    function Pi() {
+      var ii, ui;
+      return null !== (ii = null === (ui = Gi) || void 0 === ui ? void 0 : ui.footprint()) && void 0 !== ii ? ii : null
     }
 
-    function LV() {
-      var VV;
-      yV = null, IV = null, null === (VV = dV) || void 0 === VV || VV.sessionStopped()
+    function Di() {
+      var ii;
+      Gi = null, Ii = null, null === (ii = vi) || void 0 === ii || ii.sessionStopped()
     }
 
-    function jV() {
-      return dV ??= new KV.c((0, lV.k)(), {
+    function Zi() {
+      return vi ??= new li.e((0, Wi.j)(), {
         gc: () => {
-          const VV = (0, kV.c)();
-          return null === VV ? null : {
-            full30s: VV.fullGcs30s(),
-            high: null !== VV.highEpisode()
+          const ii = (0, ei.d)();
+          return null === ii ? null : {
+            full30s: ii.fullGcs30s(),
+            high: null !== ii.highEpisode()
           }
         },
         resetBaseline: () => {
-          IV = null
+          Ii = null
         },
         markBaseline: () => {
-          IV ??= MV()
+          Ii ??= Pi()
         },
         headroomBytes: () => {
-          const VV = MV();
-          return null === VV || null === IV ? null : IV + (0, lV.j)() - VV
+          const ii = Pi();
+          return null === ii || null === Ii ? null : Ii + (0, Wi.g)() - ii
         },
         sheds: () => {
-          var VV, GV;
-          return null !== (VV = null === (GV = yV) || void 0 === GV ? void 0 : GV.sheds()) && void 0 !== VV ? VV : 0
+          var ii, ui;
+          return null !== (ii = null === (ui = Gi) || void 0 === ui ? void 0 : ui.sheds()) && void 0 !== ii ? ii : 0
         },
-        reachable: iV.f
+        reachable: Ri.h
       }, {
         now: () => performance.now(),
-        after: (VV, GV) => {
-          const FV = setTimeout(GV, VV);
+        after: (ii, ui) => {
+          const Ui = setTimeout(ui, ii);
           return () => {
-            clearTimeout(FV)
+            clearTimeout(Ui)
           }
         }
       }, (() => {
-        const VV = (0, fV.e)();
-        null !== VV && (0, fV.m)(VV)
-      }), (VV => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${VV}`)
-      })), dV
+        const ii = (0, mi.e)();
+        null !== ii && (0, mi.l)(ii)
+      }), (ii => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${ii}`)
+      })), vi
     }
   },
-  44347: (VV, GV, FV) => {
-    FV.r(GV), FV.d(GV, {
-      iconPackKib: () => MV,
-      loadIconPack: () => yV,
-      packedBlockTexture: () => dV,
-      packedItemSprite: () => XV
+  44327: (ii, ui, Ui) => {
+    Ui.r(ui), Ui.d(ui, {
+      iconPackKib: () => Pi,
+      loadIconPack: () => Gi,
+      packedBlockTexture: () => vi,
+      packedItemSprite: () => Si
     });
-    let kV = null,
-      iV = null,
-      lV = null;
-    const fV = new Map,
-      KV = new Set;
+    let ei = null,
+      Ri = null,
+      Wi = null;
+    const mi = new Map,
+      li = new Set;
 
-    function yV() {
-      const VV = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return lV ??= (async () => {
-        const GV = await fetch(`${FV.p}${VV}`, {
+    function Gi() {
+      const ii = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return Wi ??= (async () => {
+        const ui = await fetch(`${Ui.p}${ii}`, {
           priority: "low"
         });
-        if (!GV.ok) throw new Error(`HTTP ${GV.status}`);
-        const lV = await GV.blob(),
-          fV = new DataView(await lV.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          KV = JSON.parse(await lV.slice(4, 4 + fV).text());
-        let yV = 4 + fV;
-        const IV = VV => {
-            const GV = new Map;
-            for (const [FV, kV] of VV) GV.set(FV, {
-              start: yV,
-              end: yV + kV
-            }), yV += kV;
-            return GV
+        if (!ui.ok) throw new Error(`HTTP ${ui.status}`);
+        const Wi = await ui.blob(),
+          mi = new DataView(await Wi.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          li = JSON.parse(await Wi.slice(4, 4 + mi).text());
+        let Gi = 4 + mi;
+        const Ii = ii => {
+            const ui = new Map;
+            for (const [Ui, ei] of ii) ui.set(Ui, {
+              start: Gi,
+              end: Gi + ei
+            }), Gi += ei;
+            return ui
           },
-          dV = IV(KV.blocks),
-          XV = IV(KV.items);
-        if (yV !== lV.size) throw new Error(`its header lists ${yV} bytes of its ${lV.size}`);
-        return kV = lV, iV = {
-          blocks: dV,
-          items: XV
+          vi = Ii(li.blocks),
+          Si = Ii(li.items);
+        if (Gi !== Wi.size) throw new Error(`its header lists ${Gi} bytes of its ${Wi.size}`);
+        return ei = Wi, Ri = {
+          blocks: vi,
+          items: Si
         }, !0
-      })().catch((VV => (lV = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", VV), !1))), lV
+      })().catch((ii => (Wi = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ii), !1))), Wi
     }
 
-    function IV(VV, GV, FV) {
-      if (null === FV) return null;
-      const lV = `${VV}/${GV}`;
-      if (null === kV || null === iV) return KV.add(lV), FV;
-      const yV = fV.get(lV);
-      if (void 0 !== yV) return yV;
-      const IV = iV[VV].get(GV);
-      if (void 0 === IV || KV.has(lV)) return FV;
-      const dV = URL.createObjectURL(kV.slice(IV.start, IV.end, "image/png"));
-      return fV.set(lV, dV), dV
+    function Ii(ii, ui, Ui) {
+      if (null === Ui) return null;
+      const Wi = `${ii}/${ui}`;
+      if (null === ei || null === Ri) return li.add(Wi), Ui;
+      const Gi = mi.get(Wi);
+      if (void 0 !== Gi) return Gi;
+      const Ii = Ri[ii].get(ui);
+      if (void 0 === Ii || li.has(Wi)) return Ui;
+      const vi = URL.createObjectURL(ei.slice(Ii.start, Ii.end, "image/png"));
+      return mi.set(Wi, vi), vi
     }
 
-    function dV(VV, GV) {
-      return IV("blocks", VV, GV)
+    function vi(ii, ui) {
+      return Ii("blocks", ii, ui)
     }
 
-    function XV(VV, GV) {
-      return IV("items", VV, GV)
+    function Si(ii, ui) {
+      return Ii("items", ii, ui)
     }
 
-    function MV() {
-      return null === kV ? 0 : Math.round(kV.size / 1024)
+    function Pi() {
+      return null === ei ? 0 : Math.round(ei.size / 1024)
     }
   },
-  39046: (VV, GV, FV) => {
-    FV.d(GV, {
-      c: () => iV
+  39076: (ii, ui, Ui) => {
+    Ui.d(ui, {
+      b: () => Ri
     });
-    var kV = FV(948);
+    var ei = Ui(914);
 
-    function iV(VV) {
-      return [Math.max(kV.h.maxChunkHorizAddDistance, VV[0]), Math.max(kV.h.maxChunkVertAddDistance, VV[1])]
+    function Ri(ii) {
+      return [Math.max(ei.e.maxChunkHorizAddDistance, ii[0]), Math.max(ei.e.maxChunkVertAddDistance, ii[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const ii in modules) Object.freeze(modules[ii]);
