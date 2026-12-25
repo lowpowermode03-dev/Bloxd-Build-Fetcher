@@ -1,236 +1,236 @@
 export const id = 106;
 export const ids = [106, 283, 284];
 export const modules = {
-  39294: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      g: () => mi,
-      j: () => li,
-      m: () => Wi
+  39343: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt,
+      e: () => gt,
+      h: () => Lt,
+      i: () => Nt
     });
-    var ei = Ui(171),
-      Ri = Ui(39303);
+    var kt = Bt(155),
+      St = Bt(39348);
 
-    function Wi(ii) {
-      return Object.entries(ii).sort(((ii, ui) => ui[1] - ii[1]))
+    function Nt(tt) {
+      return Object.entries(tt).sort(((tt, rt) => rt[1] - tt[1]))
     }
 
-    function mi(ii, ui) {
-      var Ui, ei;
-      return null !== (Ui = null === ui || void 0 === ui || null === (ei = ui[ii]) || void 0 === ei ? void 0 : ei.icon) && void 0 !== Ui ? Ui : `${ii} Enchantment`
+    function gt(tt, rt) {
+      var Bt, kt;
+      return null !== (Bt = null === rt || void 0 === rt || null === (kt = rt[tt]) || void 0 === kt ? void 0 : kt.icon) && void 0 !== Bt ? Bt : `${tt} Enchantment`
     }
 
-    function li(ii, ui) {
-      var Ui;
-      return `${ii}\xa0${null!==(Ui=(0,ei.F)(ui))&&void 0!==Ui?Ui:ui}`
+    function Lt(tt, rt) {
+      var Bt;
+      return `${tt}\xa0${null!==(Bt=(0,kt.B)(rt))&&void 0!==Bt?Bt:rt}`
     }
 
-    function Gi(ii, ui, Ui) {
-      const Gi = Wi(ui),
-        Ii = (0, ei.tb)(ii);
-      Ii.push(ii ? "\n\n" : "\n");
-      for (const [ei, Ri] of Gi) Ii.push({
-        icon: mi(ei, Ui),
+    function Yt(tt, rt, Bt) {
+      const Yt = Nt(rt),
+        Dt = (0, kt.hb)(tt);
+      Dt.push(tt ? "\n\n" : "\n");
+      for (const [kt, St] of Yt) Dt.push({
+        icon: gt(kt, Bt),
         style: {
           fontSize: "1.5rem"
         }
-      }), Ii.push({
-        str: `${li(ei,Ri)}\n`
+      }), Dt.push({
+        str: `${Lt(kt,St)}\n`
       });
-      Ii.push({
+      Dt.push({
         str: "\n"
       });
-      for (const [ei, Wi] of Gi) {
-        var vi, Si;
-        const ii = mi(ei, Ui),
-          ui = null !== (vi = null === Ui || void 0 === Ui || null === (Si = Ui[ei]) || void 0 === Si ? void 0 : Si.description) && void 0 !== vi ? vi : (0, Ri.f)(ei);
-        Ii.push({
-          icon: ii,
+      for (const [kt, Nt] of Yt) {
+        var dt, xt;
+        const tt = gt(kt, Bt),
+          rt = null !== (dt = null === Bt || void 0 === Bt || null === (xt = Bt[kt]) || void 0 === xt ? void 0 : xt.description) && void 0 !== dt ? dt : (0, St.f)(kt);
+        Dt.push({
+          icon: tt,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Ii.push({
-          str: ui,
+        }), Dt.push({
+          str: rt,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Ii.push({
+        }), Dt.push({
           str: "\n"
         })
       }
-      return Ii
+      return Dt
     }
   },
-  39369: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Yi,
-      e: () => Xi,
-      h: () => Si,
-      l: () => Pi,
-      o: () => vi,
-      s: () => zi,
-      u: () => Zi,
-      x: () => Di,
-      z: () => Qi
+  39402: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => it,
+      e: () => xt,
+      f: () => nt,
+      i: () => dt,
+      m: () => ft,
+      q: () => Mt,
+      s: () => Ut,
+      v: () => Wt,
+      y: () => Kt
     });
-    var ei = Ui(442),
-      Ri = Ui(780),
-      Wi = Ui(3307),
-      mi = Ui(5254),
-      li = Ui(39371),
-      Gi = Ui(6763);
-    const Ii = 420,
-      vi = 200,
-      Si = .146,
-      Pi = 16;
+    var kt = Bt(461),
+      St = Bt(799),
+      Nt = Bt(3240),
+      gt = Bt(5133),
+      Lt = Bt(39409),
+      Yt = Bt(6592);
+    const Dt = 420,
+      dt = 200,
+      xt = .146,
+      nt = 16;
 
-    function Di(ii, ui) {
-      const Ui = (ii - 2 * Pi) / Gi.d,
-        ei = Math.floor(Math.min(ui, Ii, Ui));
-      return ei >= vi ? ei : 0
+    function Ut(tt, rt) {
+      const Bt = (tt - 2 * nt) / Yt.e,
+        kt = Math.floor(Math.min(rt, Dt, Bt));
+      return kt >= dt ? kt : 0
     }
 
-    function Zi(ii, ui) {
-      const Ui = ii.slice(-ei.b.length),
-        Ri = new Uint32Array(ei.b.length);
-      for (let mi = 0; mi < ei.b.length; mi++) {
-        var Wi;
-        const ii = null !== (Wi = Ui[mi]) && void 0 !== Wi ? Wi : null,
-          ei = null === ii ? void 0 : ui(ii.name);
-        void 0 !== ei && (Ri[mi] = ei | di(ii) << 16)
+    function Mt(tt, rt) {
+      const Bt = tt.slice(-kt.c.length),
+        St = new Uint32Array(kt.c.length);
+      for (let gt = 0; gt < kt.c.length; gt++) {
+        var Nt;
+        const tt = null !== (Nt = Bt[gt]) && void 0 !== Nt ? Nt : null,
+          kt = null === tt ? void 0 : rt(tt.name);
+        void 0 !== kt && (St[gt] = kt | Zt(tt) << 16)
       }
-      return Ri
+      return St
     }
-    const Xi = 15;
+    const it = 15;
 
-    function Qi(ii, ui, Ui) {
-      return Ui || !ii && !ui ? "still" : ii && ui ? "glint_animated" : ii ? "glint" : "animated"
-    }
-
-    function zi(ii) {
-      return ii.some((ii => ii >>> 16 > 0))
+    function Wt(tt, rt, Bt) {
+      return Bt || !tt && !rt ? "still" : tt && rt ? "glint_animated" : tt ? "glint" : "animated"
     }
 
-    function Yi(ii) {
-      const ui = void 0 !== ii.pet && null !== (0, li.i)(ii.pet),
-        Ui = void 0 !== ii.aura && null !== (0, li.h)(ii.aura);
-      return !(!ui && !Ui) || Ri.x.some((ui => {
-        var Ui, ei;
-        const Ri = ii[ui],
-          li = void 0 === Ri || null === (Ui = (0, Wi.i)(ui, Ri)) || void 0 === Ui ? void 0 : Ui.attachments;
-        return null !== (ei = null === li || void 0 === li ? void 0 : li.some((ii => {
-          var ui;
-          return void 0 !== ii.animation || void 0 !== (0, mi.e)(null !== (ui = ii.texture) && void 0 !== ui ? ui : ii.modelGlb)
-        }))) && void 0 !== ei && ei
+    function ft(tt) {
+      return tt.some((tt => tt >>> 16 > 0))
+    }
+
+    function Kt(tt) {
+      const rt = void 0 !== tt.pet && null !== (0, Lt.j)(tt.pet),
+        Bt = void 0 !== tt.aura && null !== (0, Lt.g)(tt.aura);
+      return !(!rt && !Bt) || St.s.some((rt => {
+        var Bt, kt;
+        const St = tt[rt],
+          Lt = void 0 === St || null === (Bt = (0, Nt.j)(rt, St)) || void 0 === Bt ? void 0 : Bt.attachments;
+        return null !== (kt = null === Lt || void 0 === Lt ? void 0 : Lt.some((tt => {
+          var rt;
+          return void 0 !== tt.animation || void 0 !== (0, gt.c)(null !== (rt = tt.texture) && void 0 !== rt ? rt : tt.modelGlb)
+        }))) && void 0 !== kt && kt
       }))
     }
 
-    function di(ii) {
-      var ui, Ui;
-      const ei = null === ii || void 0 === ii || null === (ui = ii.attributes) || void 0 === ui || null === (Ui = ui.customAttributes) || void 0 === Ui ? void 0 : Ui.enchantmentTier,
-        Ri = "string" === typeof ei ? /^Tier ([1-5])$/.exec(ei) : null;
-      return null === Ri ? 0 : Number(Ri[1])
+    function Zt(tt) {
+      var rt, Bt;
+      const kt = null === tt || void 0 === tt || null === (rt = tt.attributes) || void 0 === rt || null === (Bt = rt.customAttributes) || void 0 === Bt ? void 0 : Bt.enchantmentTier,
+        St = "string" === typeof kt ? /^Tier ([1-5])$/.exec(kt) : null;
+      return null === St ? 0 : Number(St[1])
     }
   },
-  39311: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Zi,
-      d: () => Ti,
-      e: () => Oi,
-      h: () => Si,
-      j: () => Pi,
-      l: () => ti,
-      m: () => Xi,
-      n: () => zi,
-      r: () => si,
-      v: () => Di,
-      z: () => Qi
+  39354: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      A: () => Ut,
+      C: () => Wt,
+      c: () => Mt,
+      f: () => ht,
+      j: () => Qt,
+      n: () => xt,
+      q: () => nt,
+      t: () => wt,
+      u: () => it,
+      w: () => ft,
+      x: () => Xt
     });
-    var ei = Ui(442),
-      Ri = Ui(476),
-      Wi = Ui(458),
-      mi = Ui(171),
-      li = Ui(3968),
-      Gi = Ui(39313),
-      Ii = Ui(5450),
-      vi = Ui(39294);
+    var kt = Bt(461),
+      St = Bt(471),
+      Nt = Bt(467),
+      gt = Bt(155),
+      Lt = Bt(3840),
+      Yt = Bt(39358),
+      Dt = Bt(5331),
+      dt = Bt(39343);
 
-    function Si(ii, ui) {
-      var Ui;
+    function xt(tt, rt) {
+      var Bt;
       let {
-        player: ei,
-        chestOrCreative: Ri
-      } = ii;
-      var Wi;
-      return ui < ei.length ? null !== (Wi = ei[ui]) && void 0 !== Wi ? Wi : null : null !== (Ui = Ri[ui - ei.length]) && void 0 !== Ui ? Ui : null
+        player: kt,
+        chestOrCreative: St
+      } = tt;
+      var Nt;
+      return rt < kt.length ? null !== (Nt = kt[rt]) && void 0 !== Nt ? Nt : null : null !== (Bt = St[rt - kt.length]) && void 0 !== Bt ? Bt : null
     }
 
-    function Pi(ii, ui) {
-      return ii.creative && !ii.chest && ui >= ii.player.length
+    function nt(tt, rt) {
+      return tt.creative && !tt.chest && rt >= tt.player.length
     }
 
-    function Di(ii, ui) {
-      var Ui, Ri;
-      const Wi = ii.player.length;
-      if (ui >= Wi || !ii.chest) return [0, Wi - ei.b.length];
-      const [mi, li] = null !== (Ui = null === (Ri = (0, Gi.e)(ii.chest.type)) || void 0 === Ri ? void 0 : Ri.quickMoveRange) && void 0 !== Ui ? Ui : [0, ii.chest.numSlots];
-      return [Wi + mi, Wi + li]
+    function Ut(tt, rt) {
+      var Bt, St;
+      const Nt = tt.player.length;
+      if (rt >= Nt || !tt.chest) return [0, Nt - kt.c.length];
+      const [gt, Lt] = null !== (Bt = null === (St = (0, Yt.b)(tt.chest.type)) || void 0 === St ? void 0 : St.quickMoveRange) && void 0 !== Bt ? Bt : [0, tt.chest.numSlots];
+      return [Nt + gt, Nt + Lt]
     }
 
-    function Zi(ii) {
-      var ui;
-      return null !== (ui = ii.amount) && void 0 !== ui ? ui : 0
+    function Mt(tt) {
+      var rt;
+      return null !== (rt = tt.amount) && void 0 !== rt ? rt : 0
     }
 
-    function Xi(ii) {
-      return 0 === ii.button || void 0 === ii.button
+    function it(tt) {
+      return 0 === tt.button || void 0 === tt.button
     }
 
-    function Qi(ii) {
-      return !!ii.shiftKey
+    function Wt(tt) {
+      return !!tt.shiftKey
     }
 
-    function zi(ii) {
-      return "touches" in ii || "touch" === ii.pointerType || "pen" === ii.pointerType
+    function ft(tt) {
+      return "touches" in tt || "touch" === tt.pointerType || "pen" === tt.pointerType
     }
-    const Yi = new Set,
-      di = 50;
+    const Kt = new Set,
+      Zt = 50;
 
-    function si(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ii[ui]) || void 0 === Ui ? void 0 : Ui.displayName;
-      return (0, Wi.C)(ei) ? "string" !== typeof ui ? "" : (!Yi.has(ui) && Yi.size < di && (Yi.add(ui), console.warn(`No item called "${ui}", so its hover shows the name as given`)), ui) : ei
+    function Xt(tt, rt) {
+      var Bt;
+      const kt = null === (Bt = tt[rt]) || void 0 === Bt ? void 0 : Bt.displayName;
+      return (0, Nt.D)(kt) ? "string" !== typeof rt ? "" : (!Kt.has(rt) && Kt.size < Zt && (Kt.add(rt), console.warn(`No item called "${rt}", so its hover shows the name as given`)), rt) : kt
     }
 
-    function Oi(ii, ui, Ui) {
-      var ei, Gi, Si, Pi, Di, Zi, Xi, Qi, zi, Yi, di, Oi, ti, Ti;
-      const qi = ii.attributes,
-        gi = null !== (ei = null === (Gi = ui[ii.name]) || void 0 === Gi ? void 0 : Gi.rootName) && void 0 !== ei ? ei : ii.name,
-        ri = null !== (Si = null !== (Pi = qi.customDisplayName) && void 0 !== Pi ? Pi : null === (Di = ui[ii.name]) || void 0 === Di ? void 0 : Di.displayName) && void 0 !== Si ? Si : si(ui, gi);
-      let ki = ri;
-      const ji = null === (Zi = qi.customAttributes) || void 0 === Zi ? void 0 : Zi.enchantmentTier;
-      ji && (ki = (0, mi.tb)(ri, {
-        colour: mi.hb[ji]
+    function Qt(tt, rt, Bt) {
+      var kt, Yt, xt, nt, Ut, Mt, it, Wt, ft, Kt, Zt, Qt, wt, ht;
+      const Ot = tt.attributes,
+        jt = null !== (kt = null === (Yt = rt[tt.name]) || void 0 === Yt ? void 0 : Yt.rootName) && void 0 !== kt ? kt : tt.name,
+        Pt = null !== (xt = null !== (nt = Ot.customDisplayName) && void 0 !== nt ? nt : null === (Ut = rt[tt.name]) || void 0 === Ut ? void 0 : Ut.displayName) && void 0 !== xt ? xt : Xt(rt, jt);
+      let ct = Pt;
+      const bt = null === (Mt = Ot.customAttributes) || void 0 === Mt ? void 0 : Mt.enchantmentTier;
+      bt && (ct = (0, gt.hb)(Pt, {
+        colour: gt.Z[bt]
       }));
-      const ni = null !== (Xi = null !== (Qi = null !== (zi = function(ii, ui) {
-        var Ui;
-        if (void 0 === ii || null !== (Ui = ui.customAttributes) && void 0 !== Ui && Ui.author) return ii;
-        const ei = (0, Ri.Qc)(ii);
-        return ei.every((ii => "string" === typeof ii)) ? ii : ei.map((ii => "string" === typeof ii ? ii : {
-          icon: ii.icon,
+      const mt = null !== (it = null !== (Wt = null !== (ft = function(tt, rt) {
+        var Bt;
+        if (void 0 === tt || null !== (Bt = rt.customAttributes) && void 0 !== Bt && Bt.author) return tt;
+        const kt = (0, St.Lc)(tt);
+        return kt.every((tt => "string" === typeof tt)) ? tt : kt.map((tt => "string" === typeof tt ? tt : {
+          icon: tt.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(qi.customDescription, qi)) && void 0 !== zi ? zi : null === (Yi = ui[ii.name]) || void 0 === Yi ? void 0 : Yi.description) && void 0 !== Qi ? Qi : null === (di = ui[gi]) || void 0 === di ? void 0 : di.description) && void 0 !== Xi ? Xi : "";
-      let Vi = ni;
-      if (null !== (Oi = qi.customAttributes) && void 0 !== Oi && Oi.enchantments) Vi = (0, vi.e)(ni, qi.customAttributes.enchantments, qi.customAttributes.enchantmentData);
-      else if (Ui[gi]) Vi = (0, mi.tb)(ni), Vi.push({
+      }(Ot.customDescription, Ot)) && void 0 !== ft ? ft : null === (Kt = rt[tt.name]) || void 0 === Kt ? void 0 : Kt.description) && void 0 !== Wt ? Wt : null === (Zt = rt[jt]) || void 0 === Zt ? void 0 : Zt.description) && void 0 !== it ? it : "";
+      let yt = mt;
+      if (null !== (Qt = Ot.customAttributes) && void 0 !== Qt && Qt.enchantments) yt = (0, dt.b)(mt, Ot.customAttributes.enchantments, Ot.customAttributes.enchantmentData);
+      else if (Bt[jt]) yt = (0, gt.hb)(mt), yt.push({
         str: "\n"
-      }), Vi.push({
+      }), yt.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -238,1081 +238,1081 @@ export const modules = {
           opacity: .75
         }
       });
-      else if (null !== (ti = qi.customAttributes) && void 0 !== ti && ti.mobSettings) {
-        var Hi, Ei;
-        const ii = qi.customAttributes.mobSettings;
-        var fi, Ni;
-        if (Vi = [], (0, Wi.C)(qi.customAttributes.health) || (Vi.push({
+      else if (null !== (wt = Ot.customAttributes) && void 0 !== wt && wt.mobSettings) {
+        var Ft, pt;
+        const tt = Ot.customAttributes.mobSettings;
+        var st, Ct;
+        if (yt = [], (0, Nt.D)(Ot.customAttributes.health) || (yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
-          }), Vi.push({
-            str: qi.customAttributes.health.toString()
-          }), (0, Wi.C)(ii.maxHealth) || (Vi.push({
+          }), yt.push({
+            str: Ot.customAttributes.health.toString()
+          }), (0, Nt.D)(tt.maxHealth) || (yt.push({
             str: "/"
-          }), Vi.push({
-            str: ii.maxHealth.toString()
-          }))), !(0, Wi.C)(ii.attackDamage) && ii.attackDamage > 0 && (Vi.push({
+          }), yt.push({
+            str: tt.maxHealth.toString()
+          }))), !(0, Nt.D)(tt.attackDamage) && tt.attackDamage > 0 && (yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
-          }), Vi.push({
-            str: ii.attackDamage.toString()
-          })), !(0, Wi.C)(ii.secondaryAttackDamage) && ii.secondaryAttackDamage > 0 && (Vi.push({
+          }), yt.push({
+            str: tt.attackDamage.toString()
+          })), !(0, Nt.D)(tt.secondaryAttackDamage) && tt.secondaryAttackDamage > 0 && (yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
-          }), Vi.push({
-            str: ii.secondaryAttackDamage.toString()
-          })), (0, Wi.C)(ii.baseRunningSpeed) || (Vi.push({
+          }), yt.push({
+            str: tt.secondaryAttackDamage.toString()
+          })), (0, Nt.D)(tt.baseRunningSpeed) || (yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
-          }), Vi.push({
-            str: ii.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === ii.metaInfo) Vi.push({
+          }), yt.push({
+            str: tt.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === tt.metaInfo) yt.push({
           str: "\n"
-        }), Vi.push({
+        }), yt.push({
           str: {
             translationKey: "general:has"
           }
-        }), Vi.push({
+        }), yt.push({
           str: " "
-        }), Vi.push({
-          icon: null !== (fi = null === (Ni = ii.tameInfo) || void 0 === Ni ? void 0 : Ni.saddleItemName) && void 0 !== fi ? fi : "Saddle",
+        }), yt.push({
+          icon: null !== (st = null === (Ct = tt.tameInfo) || void 0 === Ct ? void 0 : Ct.saddleItemName) && void 0 !== st ? st : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (Vi.push({
+        if (yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             str: "\n"
-          }), ii.petInfo && null !== (Hi = ii.tameInfo) && void 0 !== Hi && Hi.supportsFriendship) {
-          const ui = li.e.getIconsFromFriendshipPoints(ii.petInfo.friendshipPoints);
-          for (const ii of ui) Vi.push({
-            icon: ii,
+          }), tt.petInfo && null !== (Ft = tt.tameInfo) && void 0 !== Ft && Ft.supportsFriendship) {
+          const rt = Lt.b.getIconsFromFriendshipPoints(tt.petInfo.friendshipPoints);
+          for (const tt of rt) yt.push({
+            icon: tt,
             style: {
               fontSize: "1.5em"
             }
           });
-          Vi.push({
+          yt.push({
             str: "\n"
           });
-          const Ui = li.e.getMobHungerLevel(ii.petInfo.lastFedAt, (0, Ii.z)());
-          for (const ii of li.e.hungerLevelIcons[Ui]) Vi.push({
-            icon: ii,
+          const Bt = Lt.b.getMobHungerLevel(tt.petInfo.lastFedAt, (0, Dt.w)());
+          for (const tt of Lt.b.hungerLevelIcons[Bt]) yt.push({
+            icon: tt,
             style: {
               fontSize: "1.5em"
             }
           });
-          Vi.push({
+          yt.push({
             str: " "
-          }), Vi.push({
-            str: li.e.hungerLevelTranslations[Ui],
+          }), yt.push({
+            str: Lt.b.hungerLevelTranslations[Bt],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (ii.tameInfo && null !== (Ei = ii.tameInfo) && void 0 !== Ei && Ei.supportsFriendship) {
-          var yi, Ki;
-          let ui = null !== (yi = ii.tameInfo.likedFoods) && void 0 !== yi ? yi : [];
-          Vi.push({
+        if (tt.tameInfo && null !== (pt = tt.tameInfo) && void 0 !== pt && pt.supportsFriendship) {
+          var Vt, Tt;
+          let rt = null !== (Vt = tt.tameInfo.likedFoods) && void 0 !== Vt ? Vt : [];
+          yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Superliked]
+              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Superliked]
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
-          }), null !== (Ki = ii.petInfo) && void 0 !== Ki && Ki.superlikedFoodKnown ? (Vi.push({
-            icon: ii.petInfo.superlikedFood,
+          }), null !== (Tt = tt.petInfo) && void 0 !== Tt && Tt.superlikedFoodKnown ? (yt.push({
+            icon: tt.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), ui = ui.filter((ui => ui !== ii.petInfo.superlikedFood))) : Vi.push({
+          }), rt = rt.filter((rt => rt !== tt.petInfo.superlikedFood))) : yt.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Liked]
+              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Liked]
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
           });
-          for (const ii of ui) Vi.push({
-            icon: ii,
+          for (const tt of rt) yt.push({
+            icon: tt,
             style: {
               fontSize: "1.5em"
             }
           });
-          Vi.push({
+          yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Neutral]
+              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Neutral]
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
           });
-          for (const Ui of null !== (ci = ii.tameInfo.neutralFoods) && void 0 !== ci ? ci : []) {
-            var ci;
-            Vi.push({
-              icon: Ui,
+          for (const Bt of null !== (ut = tt.tameInfo.neutralFoods) && void 0 !== ut ? ut : []) {
+            var ut;
+            yt.push({
+              icon: Bt,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          Vi.push({
+          yt.push({
             str: "\n"
-          }), Vi.push({
+          }), yt.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Disliked]
+              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Disliked]
             }
-          }), Vi.push({
+          }), yt.push({
             str: " "
           });
-          for (const Ui of null !== (oi = ii.tameInfo.dislikedFoods) && void 0 !== oi ? oi : []) {
-            var oi;
-            Vi.push({
-              icon: Ui,
+          for (const Bt of null !== (Jt = tt.tameInfo.dislikedFoods) && void 0 !== Jt ? Jt : []) {
+            var Jt;
+            yt.push({
+              icon: Bt,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        Vi.length > 0 ? (Vi.shift(), Vi.unshift(...(0, mi.tb)(ni))) : Vi = (0, mi.tb)(ni)
+        yt.length > 0 ? (yt.shift(), yt.unshift(...(0, gt.hb)(mt))) : yt = (0, gt.hb)(mt)
       }
       return {
-        name: ki,
-        desc: Vi,
-        fontStyle: null !== (Ti = qi.customAttributes) && void 0 !== Ti && Ti.author ? "italic" : "normal"
+        name: ct,
+        desc: yt,
+        fontStyle: null !== (ht = Ot.customAttributes) && void 0 !== ht && ht.author ? "italic" : "normal"
       }
     }
 
-    function ti(ii, ui, Ui, ei) {
-      const Ri = Si(ii, Ui),
-        Wi = Si(ii, ei);
-      if (!Ri) return !1;
-      const mi = ui[Ri.name].armourReduction,
-        li = ui[Wi.name].armourReduction;
-      if (li === mi) {
-        var Gi, Ii, vi, Pi;
-        const ii = null !== (Gi = null === (Ii = Ri.attributes.customAttributes) || void 0 === Ii ? void 0 : Ii.enchantmentTier) && void 0 !== Gi ? Gi : "Tier 0",
-          ui = null !== (vi = null === (Pi = Wi.attributes.customAttributes) || void 0 === Pi ? void 0 : Pi.enchantmentTier) && void 0 !== vi ? vi : "Tier 0";
-        return parseInt(ii.replace("Tier ", "")) >= parseInt(ui.replace("Tier ", ""))
+    function wt(tt, rt, Bt, kt) {
+      const St = xt(tt, Bt),
+        Nt = xt(tt, kt);
+      if (!St) return !1;
+      const gt = rt[St.name].armourReduction,
+        Lt = rt[Nt.name].armourReduction;
+      if (Lt === gt) {
+        var Yt, Dt, dt, nt;
+        const tt = null !== (Yt = null === (Dt = St.attributes.customAttributes) || void 0 === Dt ? void 0 : Dt.enchantmentTier) && void 0 !== Yt ? Yt : "Tier 0",
+          rt = null !== (dt = null === (nt = Nt.attributes.customAttributes) || void 0 === nt ? void 0 : nt.enchantmentTier) && void 0 !== dt ? dt : "Tier 0";
+        return parseInt(tt.replace("Tier ", "")) >= parseInt(rt.replace("Tier ", ""))
       }
-      return mi > li
+      return gt > Lt
     }
 
-    function Ti(ii) {
-      let ui;
-      if ("number" === typeof ii) {
-        const Ui = document.querySelector(`[data-inven-idx="${ii}"]`);
-        if (!Ui) return null;
-        ui = Ui.getBoundingClientRect()
-      } else ui = ii.getBoundingClientRect();
+    function ht(tt) {
+      let rt;
+      if ("number" === typeof tt) {
+        const Bt = document.querySelector(`[data-inven-idx="${tt}"]`);
+        if (!Bt) return null;
+        rt = Bt.getBoundingClientRect()
+      } else rt = tt.getBoundingClientRect();
       return {
-        x: ui.left + ui.width / 2,
-        y: ui.top + ui.height / 2
+        x: rt.left + rt.width / 2,
+        y: rt.top + rt.height / 2
       }
     }
   },
-  39172: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Di,
-      e: () => Zi,
-      f: () => Xi
+  39230: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Ut,
+      h: () => Mt,
+      k: () => it
     });
-    var ei = Ui(1557),
-      Ri = Ui(80),
-      Wi = Ui(39175),
-      mi = Ui(1755),
-      li = Ui(7291),
-      Gi = Ui(4452),
-      Ii = Ui(121),
-      vi = Ui(2659),
-      Si = Ui(1956),
-      Pi = Ui(1366);
+    var kt = Bt(1540),
+      St = Bt(69),
+      Nt = Bt(39236),
+      gt = Bt(1745),
+      Lt = Bt(7135),
+      Yt = Bt(4338),
+      Dt = Bt(112),
+      dt = Bt(2625),
+      xt = Bt(1912),
+      nt = Bt(1338);
 
-    function Di(ii) {
+    function Ut(tt) {
       let {
-        show: ui,
-        onClose: Ui
-      } = ii;
+        show: rt,
+        onClose: Bt
+      } = tt;
       const {
-        requestedGameNameWithVariation: Ri,
-        lobbyName: Wi,
-        shownLobbyName: mi
-      } = (0, vi.j)("connectedGame"), Di = (0, Gi.d)(Ri, Wi, !1);
-      return Ii.featureFlags.canUseInviteLinks && (0, Pi.jsx)(li.d, {
+        requestedGameNameWithVariation: St,
+        lobbyName: Nt,
+        shownLobbyName: gt
+      } = (0, dt.h)("connectedGame"), Ut = (0, Yt.e)(St, Nt, !1);
+      return Dt.featureFlags.canUseInviteLinks && (0, nt.jsx)(Lt.d, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: ui,
-        close: Ui,
+        show: rt,
+        close: Bt,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, Pi.jsxs)(ei.e, {
+        children: (0, nt.jsxs)(kt.d, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, Pi.jsx)("div", {
+          children: [(0, nt.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, Pi.jsxs)("div", {
+          }), (0, nt.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, Pi.jsx)("div", {
+            children: [(0, nt.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Di ? (0, Pi.jsx)(Si.e, {}) : Di, (0, Pi.jsx)("br", {}), "Lobby Name: ", mi, (0, Pi.jsx)("br", {}), (0, Pi.jsx)("br", {}), (0, Pi.jsx)("br", {}), (0, Pi.jsx)("div", {
+            }), "Game: ", null === Ut ? (0, nt.jsx)(xt.c, {}) : Ut, (0, nt.jsx)("br", {}), "Lobby Name: ", gt, (0, nt.jsx)("br", {}), (0, nt.jsx)("br", {}), (0, nt.jsx)("br", {}), (0, nt.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, Pi.jsx)(Zi, {})]
+          }), (0, nt.jsx)(Mt, {})]
         })
       })
     }
 
-    function Zi() {
-      var ii;
-      const ui = null !== (ii = Xi(Ii.featureFlags.canUseInviteLinks)) && void 0 !== ii ? ii : "Loading Link...";
-      return Ii.featureFlags.canUseInviteLinks && (0, Pi.jsx)(Wi.c, {
-        text: ui
+    function Mt() {
+      var tt;
+      const rt = null !== (tt = it(Dt.featureFlags.canUseInviteLinks)) && void 0 !== tt ? tt : "Loading Link...";
+      return Dt.featureFlags.canUseInviteLinks && (0, nt.jsx)(Nt.c, {
+        text: rt
       })
     }
 
-    function Xi(ii) {
-      const [ui, Ui] = (0, Ri.useState)(null);
-      return (0, Ri.useEffect)((() => {
-        if (!ii) return;
-        let ui = !0;
-        return (0, mi.x)().then((ii => {
-          ui && Ui(ii)
-        })).catch((ii => {
-          console.error("Failed to get invite link:", ii)
+    function it(tt) {
+      const [rt, Bt] = (0, St.useState)(null);
+      return (0, St.useEffect)((() => {
+        if (!tt) return;
+        let rt = !0;
+        return (0, gt.I)().then((tt => {
+          rt && Bt(tt)
+        })).catch((tt => {
+          console.error("Failed to get invite link:", tt)
         })), () => {
-          ui = !1
+          rt = !1
         }
-      }), [ii]), ui
+      }), [tt]), rt
     }
   },
-  39098: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => zi
+  39160: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => ft
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(96),
-      li = Ui(39107),
-      Gi = Ui(39089),
-      Ii = Ui(10719),
-      vi = Ui(5583),
-      Si = Ui(5328),
-      Pi = Ui(1390),
-      Di = Ui(39110),
-      Zi = Ui(1148),
-      Xi = Ui(5591),
-      Qi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(69),
+      gt = Bt(91),
+      Lt = Bt(39169),
+      Yt = Bt(39149),
+      Dt = Bt(10700),
+      dt = Bt(5453),
+      xt = Bt(5200),
+      nt = Bt(1357),
+      Ut = Bt(39177),
+      Mt = Bt(1117),
+      it = Bt(5468),
+      Wt = Bt(1338);
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        tabs: ui,
-        value: Ui,
-        onChange: ei,
-        ariaLabel: zi,
-        reselectable: Yi,
-        rowRef: di,
-        swipeable: si = !1,
-        dropdown: Oi = !1
-      } = ii;
-      const ti = (0, Wi.useRef)(null),
-        Ti = null !== di && void 0 !== di ? di : ti,
+        tabs: rt,
+        value: Bt,
+        onChange: kt,
+        ariaLabel: ft,
+        reselectable: Kt,
+        rowRef: Zt,
+        swipeable: Xt = !1,
+        dropdown: Qt = !1
+      } = tt;
+      const wt = (0, Nt.useRef)(null),
+        ht = null !== Zt && void 0 !== Zt ? Zt : wt,
         {
-          tabs: qi,
-          body: gi,
-          pageTabs: ri
-        } = (0, Wi.useContext)(Gi.h);
-      (0, Ii.f)(gi, si && null !== qi, (ii => {
-        const Ri = ui.findIndex((ii => ii.value === Ui)),
-          Wi = ui[Ri + ii];
-        void 0 !== Wi && ei(Wi.value)
+          tabs: Ot,
+          body: jt,
+          pageTabs: Pt
+        } = (0, Nt.useContext)(Yt.k);
+      (0, Dt.d)(jt, Xt && null !== Ot, (tt => {
+        const St = rt.findIndex((tt => tt.value === Bt)),
+          Nt = rt[St + tt];
+        void 0 !== Nt && kt(Nt.value)
       }));
-      const ki = (0, Zi.n)(Pi.v),
-        ji = ui.length > 1 && (ki || Oi || ri),
-        ni = ri && ui.length < 2;
-      if ((0, Di.e)(Ti, {
-          attached: null !== qi && !ni
-        }), (0, Wi.useLayoutEffect)((() => {
-          const ii = Ti.current,
-            ui = null === ii || void 0 === ii ? void 0 : ii.querySelector(".SegmentedToggleOptionSelected");
-          ii && ui && (0, Xi.c)(ii, ui, "x")
-        }), [Ui, qi, Ti, ji]), null === qi || ni) return null;
-      const Vi = ui.map((ii => ({
-        value: ii.value,
-        label: (0, Qi.jsxs)("span", {
+      const ct = (0, Mt.n)(nt.v),
+        bt = rt.length > 1 && (ct || Qt || Pt),
+        mt = Pt && rt.length < 2;
+      if ((0, Ut.c)(ht, {
+          attached: null !== Ot && !mt
+        }), (0, Nt.useLayoutEffect)((() => {
+          const tt = ht.current,
+            rt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".SegmentedToggleOptionSelected");
+          tt && rt && (0, it.e)(tt, rt, "x")
+        }), [Bt, Ot, ht, bt]), null === Ot || mt) return null;
+      const yt = rt.map((tt => ({
+        value: tt.value,
+        label: (0, Wt.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": ii.value,
-          children: [(0, Qi.jsx)("span", {
+          "data-menu-tab": tt.value,
+          children: [(0, Wt.jsx)("span", {
             className: "MenuBarTabIcon",
-            children: (0, Qi.jsx)(li.b, {
-              icon: ii.icon
+            children: (0, Wt.jsx)(Lt.b, {
+              icon: tt.icon
             })
-          }), (0, Qi.jsx)("span", {
+          }), (0, Wt.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: ii.label
+            children: tt.label
           })]
         }),
-        ariaLabel: ii.label
+        ariaLabel: tt.label
       })));
-      return (0, mi.createPortal)((0, Qi.jsxs)("div", {
-        ref: Ti,
-        className: Ri()({
-          MenuBarTabsDropdown: ji,
-          MenuBarTabs: !ji
+      return (0, gt.createPortal)((0, Wt.jsxs)("div", {
+        ref: ht,
+        className: St()({
+          MenuBarTabsDropdown: bt,
+          MenuBarTabs: !bt
         }),
-        children: [ji && (0, Qi.jsx)(vi.e, {
-          options: Vi,
-          value: Ui,
+        children: [bt && (0, Wt.jsx)(dt.e, {
+          options: yt,
+          value: Bt,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: ii => {
-            ei(ii.value)
+          onChange: tt => {
+            kt(tt.value)
           }
-        }), !ji && (0, Qi.jsx)(Si.e, {
-          options: Vi,
-          value: Ui,
+        }), !bt && (0, Wt.jsx)(xt.c, {
+          options: yt,
+          value: Bt,
           padTabs: "2",
-          ariaLabel: zi,
-          reselectable: Yi,
-          onChange: ei
+          ariaLabel: ft,
+          reselectable: Kt,
+          onChange: kt
         })]
-      }), qi)
+      }), Ot)
     }
   },
-  39094: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Zi,
-      f: () => Xi
+  39155: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Mt,
+      d: () => it
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(39089),
-      li = Ui(39098),
-      Gi = Ui(39119),
-      Ii = Ui(39127),
-      vi = Ui(1390),
-      Si = Ui(1148),
-      Pi = Ui(5591),
-      Di = Ui(1366);
-    const Zi = (0, Wi.forwardRef)((function(ii, ui) {
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(69),
+      gt = Bt(39149),
+      Lt = Bt(39160),
+      Yt = Bt(39185),
+      Dt = Bt(39187),
+      dt = Bt(1357),
+      xt = Bt(1117),
+      nt = Bt(5468),
+      Ut = Bt(1338);
+    const Mt = (0, Nt.forwardRef)((function(tt, rt) {
       let {
-        className: Ui,
-        bleed: ei = !1,
-        clearFoot: Wi = !1,
-        ...mi
-      } = ii;
-      return (0, Di.jsx)("div", {
-        ref: ui,
-        className: Ri()("FullScreenMenu", {
-          FullScreenMenuBleed: ei,
-          FullScreenMenuClearFoot: Wi
-        }, Ui),
-        ...mi
+        className: Bt,
+        bleed: kt = !1,
+        clearFoot: Nt = !1,
+        ...gt
+      } = tt;
+      return (0, Ut.jsx)("div", {
+        ref: rt,
+        className: St()("FullScreenMenu", {
+          FullScreenMenuBleed: kt,
+          FullScreenMenuClearFoot: Nt
+        }, Bt),
+        ...gt
       })
     }));
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        tabs: ui,
-        value: Ui,
-        onChange: ei,
-        ariaLabel: Zi,
-        reselectable: Xi = !1,
-        swipeable: Qi = !1,
-        tabsRef: zi,
-        tallTabs: Yi = !1,
-        children: di
-      } = ii;
-      const si = (0, Si.n)(vi.i),
+        tabs: rt,
+        value: Bt,
+        onChange: kt,
+        ariaLabel: Mt,
+        reselectable: it = !1,
+        swipeable: Wt = !1,
+        tabsRef: ft,
+        tallTabs: Kt = !1,
+        children: Zt
+      } = tt;
+      const Xt = (0, xt.n)(dt.i),
         {
-          pageTabs: Oi
-        } = (0, Wi.useContext)(mi.h);
-      (0, mi.l)(!si && !Oi);
-      const ti = (0, Wi.useRef)(null),
-        Ti = (0, Wi.useCallback)((ii => {
-          ti.current = ii, null === zi || void 0 === zi || zi(ii)
-        }), [zi]);
-      return (0, Wi.useLayoutEffect)((() => {
-        const ii = ti.current,
-          ui = null === ii || void 0 === ii ? void 0 : ii.querySelector(".ActiveMenuSideBarBodyTab");
-        ii && ui && (0, Pi.c)(ii, ui, "y")
-      }), [Ui, si]), (0, Di.jsxs)("div", {
-        className: Ri()("TabbedMenu", {
-          TabbedMenuTabsInBar: si,
-          TabbedMenuUnderBar: Oi && !si
+          pageTabs: Qt
+        } = (0, Nt.useContext)(gt.k);
+      (0, gt.o)(!Xt && !Qt);
+      const wt = (0, Nt.useRef)(null),
+        ht = (0, Nt.useCallback)((tt => {
+          wt.current = tt, null === ft || void 0 === ft || ft(tt)
+        }), [ft]);
+      return (0, Nt.useLayoutEffect)((() => {
+        const tt = wt.current,
+          rt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".ActiveMenuSideBarBodyTab");
+        tt && rt && (0, nt.e)(tt, rt, "y")
+      }), [Bt, Xt]), (0, Ut.jsxs)("div", {
+        className: St()("TabbedMenu", {
+          TabbedMenuTabsInBar: Xt,
+          TabbedMenuUnderBar: Qt && !Xt
         }),
-        children: [si && (0, Di.jsx)(li.d, {
-          tabs: ui,
-          value: Ui,
-          onChange: ei,
-          ariaLabel: Zi,
-          reselectable: Xi,
-          swipeable: Qi,
+        children: [Xt && (0, Ut.jsx)(Lt.d, {
+          tabs: rt,
+          value: Bt,
+          onChange: kt,
+          ariaLabel: Mt,
+          reselectable: it,
+          swipeable: Wt,
           dropdown: !0
-        }), !si && (0, Di.jsxs)("div", {
+        }), !Xt && (0, Ut.jsxs)("div", {
           className: "TabbedMenuSide",
-          children: [!Oi && (0, Di.jsx)(Gi.f, {
+          children: [!Qt && (0, Ut.jsx)(Yt.d, {
             place: "tabs"
-          }), (0, Di.jsx)("div", {
-            ref: Ti,
+          }), (0, Ut.jsx)("div", {
+            ref: ht,
             className: "TabbedMenuTabs",
-            children: (0, Di.jsx)(Ii.c, {
-              items: ui.map((ii => ({
-                id: ii.value,
-                title: ii.label,
-                icon: ii.icon,
+            children: (0, Ut.jsx)(Dt.d, {
+              items: rt.map((tt => ({
+                id: tt.value,
+                title: tt.label,
+                icon: tt.icon,
                 redDot: !1
               }))),
-              selectedItemId: Ui,
-              ariaLabel: Zi,
-              onClick: ii => {
-                (ii !== Ui || Xi) && ei(ii)
+              selectedItemId: Bt,
+              ariaLabel: Mt,
+              onClick: tt => {
+                (tt !== Bt || it) && kt(tt)
               },
-              tall: Yi
+              tall: Kt
             })
           })]
-        }), (0, Di.jsx)("div", {
+        }), (0, Ut.jsx)("div", {
           className: "TabbedMenuContent",
           "data-pad-tab-panel": !0,
-          children: di
+          children: Zt
         })]
       })
     }
   },
-  39119: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Xi,
-      f: () => Qi
+  39185: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => it,
+      d: () => Wt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(22),
-      li = Ui(13363),
-      Gi = Ui(1329),
-      Ii = Ui(1351),
-      vi = Ui(1347),
-      Si = Ui(1470),
-      Pi = Ui(1845),
-      Di = Ui(1939),
-      Zi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(13),
+      Lt = Bt(13272),
+      Yt = Bt(1316),
+      Dt = Bt(1330),
+      dt = Bt(1326),
+      xt = Bt(1452),
+      nt = Bt(1815),
+      Ut = Bt(1902),
+      Mt = Bt(1338);
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        className: ui,
-        labelClassName: Ui,
-        quiet: ei,
-        titled: Ri,
-        analyticsClick: Wi
-      } = ii;
+        className: rt,
+        labelClassName: Bt,
+        quiet: kt,
+        titled: St,
+        analyticsClick: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, Si.H)(), Gi = mi("settingsMenu:exitGame");
-      return (0, Zi.jsx)(Di.N, {
-        quiet: ei,
-        className: ui,
-        analyticsClick: Wi,
-        title: Ri ? Gi : void 0,
+        t: gt
+      } = (0, xt.B)(), Yt = gt("settingsMenu:exitGame");
+      return (0, Mt.jsx)(Ut.R, {
+        quiet: kt,
+        className: rt,
+        analyticsClick: Nt,
+        title: St ? Yt : void 0,
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, li.b)()
+          (0, Lt.d)()
         },
-        children: (0, Zi.jsxs)("span", {
-          className: Ui,
-          children: [(0, Zi.jsx)(Pi.e, {
+        children: (0, Mt.jsxs)("span", {
+          className: Bt,
+          children: [(0, Mt.jsx)(nt.b, {
             name: "right-from-bracket"
-          }), (0, Zi.jsx)("span", {
+          }), (0, Mt.jsx)("span", {
             className: "LeaveLobbyText",
-            children: Gi
+            children: Yt
           })]
         })
       })
     }
-    const Qi = (0, ei.memo)((function(ii) {
+    const Wt = (0, kt.memo)((function(tt) {
       let {
-        place: ui
-      } = ii;
+        place: rt
+      } = tt;
       const {
-        gameState: Ui
-      } = (0, mi.j)(["gameState"]), ei = (0, vi.M)((0, Ii.e)((0, Gi.l)()));
-      return "inGame" !== Ui || "page" !== (null === ei || void 0 === ei ? void 0 : ei.kind) ? null : (0, Zi.jsx)(Xi, {
+        gameState: Bt
+      } = (0, gt.j)(["gameState"]), kt = (0, dt.P)((0, Dt.b)((0, Yt.m)()));
+      return "inGame" !== Bt || "page" !== (null === kt || void 0 === kt ? void 0 : kt.kind) ? null : (0, Mt.jsx)(it, {
         quiet: !0,
-        className: Wi()("MenuPageLeave", {
-          MenuPageLeaveInBar: "bar" === ui,
-          MenuPageLeaveOnTabs: "tabs" === ui
+        className: Nt()("MenuPageLeave", {
+          MenuPageLeaveInBar: "bar" === rt,
+          MenuPageLeaveOnTabs: "tabs" === rt
         }),
         labelClassName: "MenuPageLeaveLabel",
-        titled: "bar" === ui,
+        titled: "bar" === rt,
         analyticsClick: {
           id: "menu.leave_lobby",
-          value: (0, vi.r)(ei)
+          value: (0, dt.t)(kt)
         }
       })
     }))
   },
-  39523: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Qi,
-      i: () => zi,
-      j: () => Gi,
-      n: () => vi,
-      o: () => Pi,
-      q: () => Xi
+  39569: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Wt,
+      h: () => ft,
+      j: () => Yt,
+      m: () => dt,
+      o: () => nt,
+      s: () => it
     });
-    var ei = Ui(80),
-      Ri = Ui(1605),
-      Wi = Ui(22);
-    let mi = !1;
-    const li = new Ri.b;
+    var kt = Bt(69),
+      St = Bt(1588),
+      Nt = Bt(13);
+    let gt = !1;
+    const Lt = new St.d;
 
-    function Gi() {
-      const [ii, ui] = (0, ei.useState)(mi);
-      return (0, ei.useEffect)((() => (ui(mi), li.add(ui))), []), ii
+    function Yt() {
+      const [tt, rt] = (0, kt.useState)(gt);
+      return (0, kt.useEffect)((() => (rt(gt), Lt.add(rt))), []), tt
     }
-    const Ii = 800;
+    const Dt = 800;
 
-    function vi(ii) {
-      return di(ii + Ii)
+    function dt(tt) {
+      return Zt(tt + Dt)
     }
-    const Si = 600;
+    const xt = 600;
 
-    function Pi(ii) {
-      return di(ii + Si)
+    function nt(tt) {
+      return Zt(tt + xt)
     }
-    let Di = 0,
-      Zi = 0;
+    let Ut = 0,
+      Mt = 0;
 
-    function Xi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Yi(Di + 1, Zi), () => {
-          Yi(Di - 1, Zi)
+    function it(tt) {
+      (0, kt.useEffect)((() => {
+        if (tt) return Kt(Ut + 1, Mt), () => {
+          Kt(Ut - 1, Mt)
         }
-      }), [ii])
+      }), [tt])
     }
 
-    function Qi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Wi.c.set({
+    function Wt(tt) {
+      (0, kt.useEffect)((() => {
+        if (tt) return Nt.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Wi.c.set({
+          Nt.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [ii])
+      }), [tt])
     }
 
-    function zi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Yi(Di, Zi + 1), () => {
-          Yi(Di, Zi - 1)
+    function ft(tt) {
+      (0, kt.useEffect)((() => {
+        if (tt) return Kt(Ut, Mt + 1), () => {
+          Kt(Ut, Mt - 1)
         }
-      }), [ii])
+      }), [tt])
     }
 
-    function Yi(ii, ui) {
-      Di = ii, Zi = ui, Wi.c.set({
-        isUiHiddenByPostMatch: ii > 0
+    function Kt(tt, rt) {
+      Ut = tt, Mt = rt, Nt.e.set({
+        isUiHiddenByPostMatch: tt > 0
       });
-      const Ui = ii + ui > 0;
-      Ui !== mi && (mi = Ui, li.forEach((ii => {
-        ii(Ui)
+      const Bt = tt + rt > 0;
+      Bt !== gt && (gt = Bt, Lt.forEach((tt => {
+        tt(Bt)
       })))
     }
 
-    function di(ii) {
-      const [ui, Ui] = (0, ei.useState)(null);
-      return (0, ei.useEffect)((() => {
-        const ui = ii - performance.now();
-        if (ui <= 0) return void Ui(ii);
-        const ei = window.setTimeout((() => {
-          Ui(ii)
-        }), ui);
+    function Zt(tt) {
+      const [rt, Bt] = (0, kt.useState)(null);
+      return (0, kt.useEffect)((() => {
+        const rt = tt - performance.now();
+        if (rt <= 0) return void Bt(tt);
+        const kt = window.setTimeout((() => {
+          Bt(tt)
+        }), rt);
         return () => {
-          window.clearTimeout(ei)
+          window.clearTimeout(kt)
         }
-      }), [ii]), ui === ii || performance.now() >= ii
+      }), [tt]), rt === tt || performance.now() >= tt
     }
   },
-  39273: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ii
+  39320: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(2659),
-      li = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(2625),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
-      const ui = Math.floor(ii / 3600),
-        Ui = Math.floor(ii % 3600 / 60),
-        ei = Math.floor(ii % 60),
-        Ri = `${Ui.toString().padStart(2,"0")}:${ei.toString().padStart(2,"0")}`;
-      return ui > 0 ? `${ui}:${Ri}` : Ri
+    function Yt(tt) {
+      const rt = Math.floor(tt / 3600),
+        Bt = Math.floor(tt % 3600 / 60),
+        kt = Math.floor(tt % 60),
+        St = `${Bt.toString().padStart(2,"0")}:${kt.toString().padStart(2,"0")}`;
+      return rt > 0 ? `${rt}:${St}` : St
     }
-    const Ii = (0, ei.memo)((function(ii) {
+    const Dt = (0, kt.memo)((function(tt) {
       let {
-        className: ui
-      } = ii;
+        className: rt
+      } = tt;
       const {
-        recording: Ui,
-        seconds: ei
-      } = (0, mi.j)("replayRecorder");
-      return Ui ? (0, li.jsxs)("div", {
-        className: Wi()("RecordingIndicator", ui),
+        recording: Bt,
+        seconds: kt
+      } = (0, gt.h)("replayRecorder");
+      return Bt ? (0, Lt.jsxs)("div", {
+        className: Nt()("RecordingIndicator", rt),
         "data-camera-keeper": "",
-        children: [(0, li.jsx)("span", {
+        children: [(0, Lt.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, li.jsx)("span", {
+        }), (0, Lt.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, li.jsx)("span", {
+        }), (0, Lt.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Gi(ei)
+          children: Yt(kt)
         })]
       }) : null
     }))
   },
-  39519: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      f: () => li,
-      g: () => mi
+  39567: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      d: () => Lt,
+      f: () => gt
     });
-    var ei = Ui(1803),
-      Ri = Ui(10435);
-    const Wi = "Failed to load recording";
+    var kt = Bt(1781),
+      St = Bt(10429);
+    const Nt = "Failed to load recording";
 
-    function mi(ii, ui, Ui) {
-      var Wi;
-      console.error(ui), ei.NotificationProvider.showAlertPopup({
-        title: ii,
-        subtitle: null !== (Wi = (0, Ri.j)(ui)) && void 0 !== Wi ? Wi : Ui,
+    function gt(tt, rt, Bt) {
+      var Nt;
+      console.error(rt), kt.NotificationProvider.showAlertPopup({
+        title: tt,
+        subtitle: null !== (Nt = (0, St.i)(rt)) && void 0 !== Nt ? Nt : Bt,
         confirmText: "OK"
       })
     }
 
-    function li(ii) {
-      mi(Wi, ii, Ri.c.cantOpen.text)
+    function Lt(tt) {
+      gt(Nt, tt, St.c.cantOpen.text)
     }
   },
-  39517: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  39561: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt
     });
-    var ei = Ui(2659),
-      Ri = Ui(6901);
+    var kt = Bt(2625),
+      St = Bt(6732);
 
-    function Wi() {
-      const ii = (0, Ri.k)(),
-        ui = (0, ei.i)("replay", (ii => null !== ii));
-      return ii || ui
+    function Nt() {
+      const tt = (0, St.j)(),
+        rt = (0, kt.e)("replay", (tt => null !== tt));
+      return tt || rt
     }
   },
-  8251: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi
+  8199: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => nt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(1956),
-      li = Ui(5526),
-      Gi = Ui(829),
-      Ii = Ui(5444),
-      vi = Ui(6831),
-      Si = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1815),
+      gt = Bt(1912),
+      Lt = Bt(5407),
+      Yt = Bt(855),
+      Dt = Bt(5314),
+      dt = Bt(6635),
+      xt = Bt(1338);
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        game: ui
-      } = ii;
-      const Ui = (0, Gi.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        ei = (0, Ii.c)(ui, Ui),
-        Pi = (0, li.f)(ei),
-        Di = void 0 !== Pi.blurhash;
-      return (0, Si.jsxs)("div", {
+        game: rt
+      } = tt;
+      const Bt = (0, Yt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kt = (0, Dt.g)(rt, Bt),
+        nt = (0, Lt.c)(kt),
+        Ut = void 0 !== nt.blurhash;
+      return (0, xt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Pi.isLoading && !Di && (0, Si.jsx)(mi.e, {
+        children: [nt.isLoading && !Ut && (0, xt.jsx)(gt.c, {
           loaderType: "Secondary"
-        }), !Pi.failed && (null !== Pi.src || Di) && (0, Si.jsx)("div", {
-          className: Ri()("SchematicImage", vi.j, {
-            SchematicImageFadeIn: Pi.fadeIn && !Di
+        }), !nt.failed && (null !== nt.src || Ut) && (0, xt.jsx)("div", {
+          className: St()("SchematicImage", dt.h, {
+            SchematicImageFadeIn: nt.fadeIn && !Ut
           }),
-          style: (0, vi.g)(Pi),
-          children: (0, Si.jsx)(vi.d, {
-            image: Pi
+          style: (0, dt.g)(nt),
+          children: (0, xt.jsx)(dt.c, {
+            image: nt
           })
-        }), Pi.failed && (0, Si.jsx)("div", {
+        }), nt.failed && (0, xt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Si.jsx)(Wi.e, {
+          children: (0, xt.jsx)(Nt.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39488: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Gi
+  39517: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1366);
-    const mi = 21,
-      li = 2 * Math.PI * mi;
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1338);
+    const gt = 21,
+      Lt = 2 * Math.PI * gt;
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        tier: ui,
-        state: Ui,
-        progress: ei,
-        size: Gi = "large"
-      } = ii;
-      const Ii = Ri()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Gi,
-        SeasonPassTierNodeLarge: "large" === Gi,
-        SeasonPassTierNodeReached: "reached" === Ui,
-        SeasonPassTierNodeEarning: "earning" === Ui
+        tier: rt,
+        state: Bt,
+        progress: kt,
+        size: Yt = "large"
+      } = tt;
+      const Dt = St()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === Yt,
+        SeasonPassTierNodeLarge: "large" === Yt,
+        SeasonPassTierNodeReached: "reached" === Bt,
+        SeasonPassTierNodeEarning: "earning" === Bt
       });
-      if ("earning" !== Ui || "large" === Gi) return (0, Wi.jsx)("span", {
-        className: Ii,
-        children: (0, Wi.jsx)("span", {
+      if ("earning" !== Bt || "large" === Yt) return (0, Nt.jsx)("span", {
+        className: Dt,
+        children: (0, Nt.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ui
+          children: rt
         })
       });
-      const vi = Math.max(0, Math.min(1, ei));
-      return (0, Wi.jsxs)("span", {
-        className: Ii,
+      const dt = Math.max(0, Math.min(1, kt));
+      return (0, Nt.jsxs)("span", {
+        className: Dt,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * vi),
-        children: [(0, Wi.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * dt),
+        children: [(0, Nt.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Wi.jsx)("circle", {
+          children: [(0, Nt.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Wi.jsx)("circle", {
+          }), (0, Nt.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: mi
-          }), (0, Wi.jsx)("circle", {
+            r: gt
+          }), (0, Nt.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: mi,
-            strokeDasharray: `${vi*li} ${li}`,
+            r: gt,
+            strokeDasharray: `${dt*Lt} ${Lt}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Wi.jsx)("circle", {
+          }), (0, Nt.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Wi.jsx)("span", {
+        }), (0, Nt.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ui
+          children: rt
         })]
       })
     }
   },
-  8360: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi
+  8312: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Wt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(8324),
-      li = Ui(1956),
-      Gi = Ui(1470),
-      Ii = Ui(6466),
-      vi = Ui(6608),
-      Si = Ui(1845),
-      Pi = Ui(6469),
-      Di = Ui(8369),
-      Zi = Ui(8386),
-      Xi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(8263),
+      Lt = Bt(1912),
+      Yt = Bt(1452),
+      Dt = Bt(6307),
+      dt = Bt(6451),
+      xt = Bt(1815),
+      nt = Bt(6309),
+      Ut = Bt(8321),
+      Mt = Bt(8336),
+      it = Bt(1338);
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        folderName: ui,
-        onTexturePackUpdated: Ri,
-        disabled: Qi = !1,
-        maxFileSizeMb: zi,
-        packOwner: Yi
-      } = ii;
+        folderName: rt,
+        onTexturePackUpdated: St,
+        disabled: Wt = !1,
+        maxFileSizeMb: ft,
+        packOwner: Kt
+      } = tt;
       const {
-        t: di
-      } = (0, Gi.H)(), [si, Oi] = (0, ei.useState)(!1), [ti, Ti] = (0, ei.useState)(null), [qi, gi] = (0, ei.useState)([]), ri = (0, ei.useRef)(null);
-      async function ki(ii) {
-        Oi(!0), gi([]), ri.current = null;
+        t: Zt
+      } = (0, Yt.B)(), [Xt, Qt] = (0, kt.useState)(!1), [wt, ht] = (0, kt.useState)(null), [Ot, jt] = (0, kt.useState)([]), Pt = (0, kt.useRef)(null);
+      async function ct(tt) {
+        Qt(!0), jt([]), Pt.current = null;
         try {
           const {
-            texturePackJson: ui,
-            warnings: ei
-          } = await (0, Ii.l)(ii);
-          if ("customGame" === Yi && (0, vi.l)(ui)) return void Ti(di(vi.e));
-          if (void 0 !== zi) {
-            const ii = JSON.stringify(ui).length / 1048576;
-            if (ii > zi) return void Ti(di("customTexturePack:packTooBig", {
-              size: ii.toFixed(1),
-              max: zi
+            texturePackJson: rt,
+            warnings: kt
+          } = await (0, Dt.j)(tt);
+          if ("customGame" === Kt && (0, dt.o)(rt)) return void ht(Zt(dt.e));
+          if (void 0 !== ft) {
+            const tt = JSON.stringify(rt).length / 1048576;
+            if (tt > ft) return void ht(Zt("customTexturePack:packTooBig", {
+              size: tt.toFixed(1),
+              max: ft
             }))
           }
-          Ti(null);
-          const Wi = ei.map((ii => {
+          ht(null);
+          const Nt = kt.map((tt => {
             let {
-              translationKey: ui,
-              params: Ui
-            } = ii;
-            return (0, Di.i)(di, ui, Ui)
+              translationKey: rt,
+              params: Bt
+            } = tt;
+            return (0, Ut.l)(Zt, rt, Bt)
           }));
-          gi(Wi), Ri(ui), ri.current = ui,
-            function(ii, ui) {
-              const ei = ii.modelOverrides;
-              ei && Ui.e(298).then((() => Ui(39548))).then((Ui => {
+          jt(Nt), St(rt), Pt.current = rt,
+            function(tt, rt) {
+              const kt = tt.modelOverrides;
+              kt && Bt.e(298).then((() => Bt(39605))).then((Bt => {
                 let {
-                  packDisplayName: Ri,
-                  refusedPackModels: Wi,
-                  packModelSummary: mi
-                } = Ui;
-                const li = Ri(ii.metaData),
-                  Gi = mi(li, Wi(li, ei, !1));
-                Gi && ui(Gi)
-              })).catch((ii => {
-                console.error("Checking the texture pack's models failed:", ii)
+                  packDisplayName: St,
+                  refusedPackModels: Nt,
+                  packModelSummary: gt
+                } = Bt;
+                const Lt = St(tt.metaData),
+                  Yt = gt(Lt, Nt(Lt, kt, !1));
+                Yt && rt(Yt)
+              })).catch((tt => {
+                console.error("Checking the texture pack's models failed:", tt)
               }))
-            }(ui, (ii => {
-              ri.current === ui && gi([...Wi, ii])
+            }(rt, (tt => {
+              Pt.current === rt && jt([...Nt, tt])
             }))
-        } catch (ui) {
-          if (ui instanceof Pi.e) {
-            const ii = "customTexturePack:invalidPack" !== ui.translationKey || (0, Zi.h)() ? ui.translationKey : "customTexturePack:invalidPackZip";
-            Ti((0, Di.i)(di, ii, ui.params))
-          } else console.error("Couldn't read the texture pack", ui), Ti(di("customTexturePack:errorTitle"))
+        } catch (rt) {
+          if (rt instanceof nt.e) {
+            const tt = "customTexturePack:invalidPack" !== rt.translationKey || (0, Mt.g)() ? rt.translationKey : "customTexturePack:invalidPackZip";
+            ht((0, Ut.l)(Zt, tt, rt.params))
+          } else console.error("Couldn't read the texture pack", rt), ht(Zt("customTexturePack:errorTitle"))
         } finally {
-          Oi(!1)
+          Qt(!1)
         }
       }
       const {
-        getRootProps: ji,
-        getInputProps: ni,
-        isDragActive: Vi,
-        open: Hi
-      } = (0, mi.b)({
-        onDrop: ki,
+        getRootProps: bt,
+        getInputProps: mt,
+        isDragActive: yt,
+        open: Ft
+      } = (0, gt.b)({
+        onDrop: ct,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Qi
+        disabled: Wt
       });
-      return (0, Xi.jsxs)("div", {
+      return (0, it.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Xi.jsxs)("div", {
+        children: [(0, it.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [di("settingsMenu:customTextureWarning"), ".", (0, Xi.jsx)("br", {}), di("settingsMenu:viewDocumentation"), ":", " ", (0, Xi.jsx)("a", {
+          children: [Zt("settingsMenu:customTextureWarning"), ".", (0, it.jsx)("br", {}), Zt("settingsMenu:viewDocumentation"), ":", " ", (0, it.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), ti && (0, Xi.jsxs)("div", {
+        }), wt && (0, it.jsxs)("div", {
           className: "CustomTextureError",
-          children: [di("general:error"), ": ", ti]
-        }), qi.length > 0 && (0, Xi.jsxs)("div", {
+          children: [Zt("general:error"), ": ", wt]
+        }), Ot.length > 0 && (0, it.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, Xi.jsx)("div", {
-            children: di("customTexturePack:loadedWithSkips")
-          }), qi.map((ii => (0, Xi.jsx)("div", {
-            children: ii
-          }, ii)))]
-        }), (0, Xi.jsxs)("div", {
-          ...ji({
-            className: Wi()("CustomTextureFolderUpload", {
-              ActiveDrag: Vi,
-              Disabled: Qi
+          children: [(0, it.jsx)("div", {
+            children: Zt("customTexturePack:loadedWithSkips")
+          }), Ot.map((tt => (0, it.jsx)("div", {
+            children: tt
+          }, tt)))]
+        }), (0, it.jsxs)("div", {
+          ...bt({
+            className: Nt()("CustomTextureFolderUpload", {
+              ActiveDrag: yt,
+              Disabled: Wt
             })
           }),
-          children: [(0, Xi.jsx)("input", {
-            ...ni({
+          children: [(0, it.jsx)("input", {
+            ...mt({
               webkitdirectory: "true"
             })
-          }), si && (0, Xi.jsx)("div", {
+          }), Xt && (0, it.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Xi.jsx)(li.e, {})
-          }), !si && !Vi && ui && (0, Xi.jsxs)(Xi.Fragment, {
-            children: [(0, Xi.jsx)("div", {
+            children: (0, it.jsx)(Lt.c, {})
+          }), !Xt && !yt && rt && (0, it.jsxs)(it.Fragment, {
+            children: [(0, it.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Xi.jsx)(Si.e, {
+              children: (0, it.jsx)(xt.b, {
                 name: "folder-image"
               })
-            }), (0, Xi.jsx)("div", {
+            }), (0, it.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: ui
+              children: rt
             })]
-          }), !si && (Vi || !ui) && (0, Xi.jsxs)(Xi.Fragment, {
-            children: [(0, Xi.jsx)("div", {
+          }), !Xt && (yt || !rt) && (0, it.jsxs)(it.Fragment, {
+            children: [(0, it.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Xi.jsx)(Si.e, {
+              children: (0, it.jsx)(xt.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Xi.jsx)("div", {
+            }), (0, it.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: di((0, Zi.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: Zt((0, Mt.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !si && (0, Xi.jsx)(Zi.e, {
-            disabled: Qi,
-            openFolderPicker: Hi,
-            onFiles: ii => {
-              ki(ii)
+          }), !Xt && (0, it.jsx)(Mt.c, {
+            disabled: Wt,
+            openFolderPicker: Ft,
+            onFiles: tt => {
+              ct(tt)
             }
           })]
         })]
       })
     }
   },
-  8386: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      h: () => Ii
+  8336: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => dt,
+      g: () => Dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1939),
-      Wi = Ui(1470),
-      mi = Ui(121),
-      li = Ui(6413),
-      Gi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1902),
+      Nt = Bt(1452),
+      gt = Bt(112),
+      Lt = Bt(6236),
+      Yt = Bt(1338);
 
-    function Ii() {
-      return !(0, mi.isMobile)()
+    function Dt() {
+      return !(0, gt.isMobile)()
     }
 
-    function vi(ii) {
+    function dt(tt) {
       let {
-        disabled: ui,
-        openFolderPicker: Ui,
-        onFiles: mi
-      } = ii;
+        disabled: rt,
+        openFolderPicker: Bt,
+        onFiles: gt
+      } = tt;
       const {
-        t: vi
-      } = (0, Wi.H)(), Si = (0, ei.useRef)(null);
-      return (0, Gi.jsxs)("div", {
+        t: dt
+      } = (0, Nt.B)(), xt = (0, kt.useRef)(null);
+      return (0, Yt.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Gi.jsx)("input", {
-          ref: Si,
+        children: [(0, Yt.jsx)("input", {
+          ref: xt,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ii) {
-            const ui = Array.from(ii.target.files);
-            ii.target.value = "", mi(ui)
+          onChange: function(tt) {
+            const rt = Array.from(tt.target.files);
+            tt.target.value = "", gt(rt)
           }
-        }), Ii() && (0, Gi.jsx)(Ri.e, {
-          disabled: ui,
-          onClick: Ui,
-          children: vi("general:chooseFolder")
-        }), (0, Gi.jsx)(Ri.e, {
-          disabled: ui,
+        }), Dt() && (0, Yt.jsx)(St.g, {
+          disabled: rt,
+          onClick: Bt,
+          children: dt("general:chooseFolder")
+        }), (0, Yt.jsx)(St.g, {
+          disabled: rt,
           onClick: () => {
-            (0, li.e)(Si.current)
+            (0, Lt.e)(xt.current)
           },
-          children: vi("general:chooseZip")
+          children: dt("general:chooseZip")
         })]
       })
     }
   },
-  8357: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Xi,
-      h: () => Qi
+  8304: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => it,
+      f: () => Wt
     });
-    var ei = Ui(6466),
-      Ri = Ui(3057),
-      Wi = Ui(80),
-      mi = Ui(1320),
-      li = Ui.n(mi),
-      Gi = Ui(1557),
-      Ii = Ui(1956),
-      vi = Ui(6464),
-      Si = Ui(1803),
-      Pi = Ui(8360),
-      Di = Ui(8391),
-      Zi = Ui(1366);
+    var kt = Bt(6307),
+      St = Bt(3013),
+      Nt = Bt(69),
+      gt = Bt(1313),
+      Lt = Bt.n(gt),
+      Yt = Bt(1540),
+      Dt = Bt(1912),
+      dt = Bt(6299),
+      xt = Bt(1781),
+      nt = Bt(8312),
+      Ut = Bt(8341),
+      Mt = Bt(1338);
 
-    function Xi() {
-      var ii;
-      const [, ui] = (0, Wi.useReducer)((ii => ii + 1), 0);
+    function it() {
+      var tt;
+      const [, rt] = (0, Nt.useReducer)((tt => tt + 1), 0);
 
-      function Ui(ii) {
-        vi.b.setFromJson(ii, "player");
-        const Ui = vi.b.saveTexturePack(),
-          ei = vi.b.toJson();
-        Ui.then((ii => {
-          ii && (0, Di.b)(ei)
-        })), ui()
+      function Bt(tt) {
+        dt.b.setFromJson(tt, "player");
+        const Bt = dt.b.saveTexturePack(),
+          kt = dt.b.toJson();
+        Bt.then((tt => {
+          tt && (0, Ut.c)(kt)
+        })), rt()
       }
-      async function mi(ii) {
-        if (vi.b.getId() !== ii.metaData.id) {
-          if (vi.b.getId() === Ri.m.CUSTOM && vi.b.getFromFolderName()) {
-            const ii = Si.NotificationProvider.showPromptPopup({
+      async function gt(tt) {
+        if (dt.b.getId() !== tt.metaData.id) {
+          if (dt.b.getId() === St.t.CUSTOM && dt.b.getFromFolderName()) {
+            const tt = xt.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -1321,27 +1321,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await ii.getResult()) return
+            if (!0 !== await tt.getResult()) return
           }
-          Ui(ii)
+          Bt(tt)
         }
       }
-      const li = ei.b,
-        Gi = [li, ...Object.values(Ri.m).filter((ii => ii !== li))];
-      return (0, Zi.jsx)(Zi.Fragment, {
-        children: (0, Zi.jsxs)("div", {
+      const Lt = kt.b,
+        Yt = [Lt, ...Object.values(St.t).filter((tt => tt !== Lt))];
+      return (0, Mt.jsx)(Mt.Fragment, {
+        children: (0, Mt.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Zi.jsx)("div", {
+          children: [(0, Mt.jsx)("div", {
             className: "TexturePackList",
-            children: Gi.map((ii => (0, Zi.jsx)(Qi, {
-              id: ii,
-              isSelected: ii === vi.b.getId(),
-              setSelected: mi
-            }, ii)))
-          }), vi.b.getId() === Ri.m.CUSTOM && (0, Zi.jsx)(Pi.c, {
-            folderName: null !== (ii = vi.b.getFromFolderName()) && void 0 !== ii ? ii : null,
-            onTexturePackUpdated: function(ii) {
-              Ui(ii)
+            children: Yt.map((tt => (0, Mt.jsx)(Wt, {
+              id: tt,
+              isSelected: tt === dt.b.getId(),
+              setSelected: gt
+            }, tt)))
+          }), dt.b.getId() === St.t.CUSTOM && (0, Mt.jsx)(nt.c, {
+            folderName: null !== (tt = dt.b.getFromFolderName()) && void 0 !== tt ? tt : null,
+            onTexturePackUpdated: function(tt) {
+              Bt(tt)
             },
             packOwner: "player"
           })]
@@ -1349,238 +1349,238 @@ export const modules = {
       })
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        id: ui,
-        isSelected: Ui,
-        setSelected: mi,
-        disabled: vi = !1
-      } = ii;
-      const [Si, Pi] = (0, Wi.useState)(!0), [Di, Xi] = (0, Wi.useState)(""), [Qi, zi] = (0, Wi.useState)(""), [Yi, di] = (0, Wi.useState)(""), si = (0, Wi.useRef)({});
-      return (0, Wi.useEffect)((() => {
-        (0, ei.j)(ui).then((ii => {
-          var ui;
-          ii && (si.current = ii, Pi(!1), Xi(si.current.metaData.name), zi(si.current.metaData.author), di(null !== (ui = si.current.metaData.previewImage) && void 0 !== ui ? ui : ""))
-        })).catch((ii => {
-          console.warn(`Failed to fetch texture pack ${ui}`, ii)
+        id: rt,
+        isSelected: Bt,
+        setSelected: gt,
+        disabled: dt = !1
+      } = tt;
+      const [xt, nt] = (0, Nt.useState)(!0), [Ut, it] = (0, Nt.useState)(""), [Wt, ft] = (0, Nt.useState)(""), [Kt, Zt] = (0, Nt.useState)(""), Xt = (0, Nt.useRef)({});
+      return (0, Nt.useEffect)((() => {
+        (0, kt.g)(rt).then((tt => {
+          var rt;
+          tt && (Xt.current = tt, nt(!1), it(Xt.current.metaData.name), ft(Xt.current.metaData.author), Zt(null !== (rt = Xt.current.metaData.previewImage) && void 0 !== rt ? rt : ""))
+        })).catch((tt => {
+          console.warn(`Failed to fetch texture pack ${rt}`, tt)
         }))
-      }), [ui]), (0, Zi.jsxs)(Gi.e, {
+      }), [rt]), (0, Mt.jsxs)(Yt.d, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": vi || void 0,
-        className: li()("TexturePack", {
-          Selected: Ui,
-          Custom: ui === Ri.m.CUSTOM,
-          Disabled: vi
+        "aria-disabled": dt || void 0,
+        className: Lt()("TexturePack", {
+          Selected: Bt,
+          Custom: rt === St.t.CUSTOM,
+          Disabled: dt
         }),
         onClick: () => {
-          Si || vi || mi(si.current)
+          xt || dt || gt(Xt.current)
         },
-        children: [(0, Zi.jsx)("div", {
+        children: [(0, Mt.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Yi ? `url(${Yi})` : void 0
+            backgroundImage: Kt ? `url(${Kt})` : void 0
           }
-        }), Si && (0, Zi.jsx)("div", {
+        }), xt && (0, Mt.jsx)("div", {
           className: "TexturePackName",
-          children: (0, Zi.jsx)(Ii.e, {})
-        }), !Si && Di && (0, Zi.jsx)("div", {
+          children: (0, Mt.jsx)(Dt.c, {})
+        }), !xt && Ut && (0, Mt.jsx)("div", {
           className: "TexturePackName",
-          children: Di
-        }), !Si && Qi && (0, Zi.jsx)("div", {
+          children: Ut
+        }), !xt && Wt && (0, Mt.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Qi
+          children: Wt
         })]
       })
     }
   },
-  8369: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      g: () => mi,
-      i: () => Wi
+  8321: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Lt,
+      i: () => gt,
+      l: () => Nt
     });
-    var ei = Ui(8378);
-    const Ri = [ii => ii.strict ? "strict" : "nonStrict", ii => ii.program];
+    var kt = Bt(8330);
+    const St = [tt => tt.strict ? "strict" : "nonStrict", tt => tt.program];
 
-    function Wi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const ei = {};
-      for (const Ri in Ui) ei[Ri] = `\0${Ri}\0`;
-      return ii(ui, ei).replace(/\0(\w+)\0/g, ((ii, ui) => Ui[ui]))
+    function Nt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kt = {};
+      for (const St in Bt) kt[St] = `\0${St}\0`;
+      return tt(rt, kt).replace(/\0(\w+)\0/g, ((tt, rt) => Bt[rt]))
     }
 
-    function mi(ii) {
-      return null === ii.file ? null : ii.line > 0 ? `${ii.file}:${ii.line}` : ii.file
+    function gt(tt) {
+      return null === tt.file ? null : tt.line > 0 ? `${tt.file}:${tt.line}` : tt.file
     }
 
-    function li(ii) {
-      const ui = new Map(ii.map((ii => [Gi(ii).join("."), ii])));
-      if (0 === ui.size) return [];
-      const Ui = vi([...ui.values()]);
-      return 0 === Ui[0].length ? [] : Ui
+    function Lt(tt) {
+      const rt = new Map(tt.map((tt => [Yt(tt).join("."), tt])));
+      if (0 === rt.size) return [];
+      const Bt = dt([...rt.values()]);
+      return 0 === Bt[0].length ? [] : Bt
     }
 
-    function Gi(ii) {
-      return Ri.map((ui => ui(ii)))
+    function Yt(tt) {
+      return St.map((rt => rt(tt)))
     }
-    const Ii = Ri.map((ii => new Set(ei.e.map(ii)).size));
+    const Dt = St.map((tt => new Set(kt.f.map(tt)).size));
 
-    function vi(ii) {
-      const ui = Ri.map((ui => new Set(ii.map(ui)))),
-        Ui = ui.reduce(((ii, ui) => ii * ui.size), 1),
-        ei = ui.every(((ii, ui) => 1 === ii.size || ii.size === Ii[ui]));
-      if (Ui === ii.length && ei) return [Ri.filter(((ii, Ui) => 1 === ui[Ui].size)).map((ui => ui(ii[0])))];
-      let Wi = null;
-      for (let mi = 0; mi < Ri.length; mi++) {
-        if (1 === ui[mi].size) continue;
-        const Ui = Si(ii, Ri[mi]).flatMap(vi);
-        (null === Wi || Ui.length < Wi.length) && (Wi = Ui)
+    function dt(tt) {
+      const rt = St.map((rt => new Set(tt.map(rt)))),
+        Bt = rt.reduce(((tt, rt) => tt * rt.size), 1),
+        kt = rt.every(((tt, rt) => 1 === tt.size || tt.size === Dt[rt]));
+      if (Bt === tt.length && kt) return [St.filter(((tt, Bt) => 1 === rt[Bt].size)).map((rt => rt(tt[0])))];
+      let Nt = null;
+      for (let gt = 0; gt < St.length; gt++) {
+        if (1 === rt[gt].size) continue;
+        const Bt = xt(tt, St[gt]).flatMap(dt);
+        (null === Nt || Bt.length < Nt.length) && (Nt = Bt)
       }
-      return Wi
+      return Nt
     }
 
-    function Si(ii, ui) {
-      const Ui = new Map;
-      for (const Ri of ii) {
-        var ei;
-        const ii = ui(Ri);
-        Ui.set(ii, [...null !== (ei = Ui.get(ii)) && void 0 !== ei ? ei : [], Ri])
+    function xt(tt, rt) {
+      const Bt = new Map;
+      for (const St of tt) {
+        var kt;
+        const tt = rt(St);
+        Bt.set(tt, [...null !== (kt = Bt.get(tt)) && void 0 !== kt ? kt : [], St])
       }
-      return [...Ui.values()]
+      return [...Bt.values()]
     }
   },
-  39175: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi
+  39236: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Yt
     });
-    var ei = Ui(5711),
-      Ri = Ui(1470),
-      Wi = Ui(5753),
-      mi = Ui(1939),
-      li = Ui(1366);
+    var kt = Bt(5585),
+      St = Bt(1452),
+      Nt = Bt(5620),
+      gt = Bt(1902),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        text: ui,
-        shareLabel: Ui
-      } = ii;
+        text: rt,
+        shareLabel: Bt
+      } = tt;
       const {
-        t: Gi
-      } = (0, Ri.H)(), [Ii, vi] = (0, Wi.k)(), Si = void 0 !== Ui && (0, Wi.f)();
-      return (0, li.jsxs)("div", {
+        t: Yt
+      } = (0, St.B)(), [Dt, dt] = (0, Nt.l)(), xt = void 0 !== Bt && (0, Nt.f)();
+      return (0, Lt.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, li.jsx)("div", {
+        children: [(0, Lt.jsx)("div", {
           className: "CopyTextRowText",
-          children: ui
-        }), (0, li.jsx)(mi.e, {
+          children: rt
+        }), (0, Lt.jsx)(gt.g, {
           className: "CopyTextRowButton",
           onClick: () => {
-            Si ? (0, Wi.j)(ui, {
+            xt ? (0, Nt.h)(rt, {
               useShareSheet: !0,
-              onOutcome: ii => {
-                "copied" === ii && vi()
+              onOutcome: tt => {
+                "copied" === tt && dt()
               }
-            }) : ((0, ei.j)(ui).catch((ii => {
-              console.error("Failed to copy text:", ii)
-            })), vi())
+            }) : ((0, kt.l)(rt).catch((tt => {
+              console.error("Failed to copy text:", tt)
+            })), dt())
           },
-          disabled: Ii,
-          children: Ii ? Gi("general:copied") : Si ? Ui : Gi("general:copy")
+          disabled: Dt,
+          children: Dt ? Yt("general:copied") : xt ? Bt : Yt("general:copy")
         })]
       })
     }
   },
-  39285: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi
+  39339: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Nt
     });
-    var ei = Ui(7296),
-      Ri = Ui(7288);
+    var kt = Bt(7143),
+      St = Bt(7127);
 
-    function Wi(ii) {
+    function Nt(tt) {
       let {
-        children: ui,
-        showing: Ui,
-        globallyUniqueKey: Wi,
-        alwaysMountChildren: mi = !1,
-        doGameplayStartStopOnShow: li = !0,
-        keepsMovement: Gi = !1
-      } = ii;
-      return (0, Ri.b)(!0, Ui, Wi, Gi), (0, ei.e)(li, Ui), Ui || mi ? ui : null
+        children: rt,
+        showing: Bt,
+        globallyUniqueKey: Nt,
+        alwaysMountChildren: gt = !1,
+        doGameplayStartStopOnShow: Lt = !0,
+        keepsMovement: Yt = !1
+      } = tt;
+      return (0, St.d)(!0, Bt, Nt, Yt), (0, kt.b)(Lt, Bt), Bt || gt ? rt : null
     }
   },
-  39127: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => vi
+  39187: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(2873),
-      li = Ui(1939),
-      Gi = Ui(39107),
-      Ii = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1815),
+      gt = Bt(2841),
+      Lt = Bt(1902),
+      Yt = Bt(39169),
+      Dt = Bt(1338);
 
-    function vi(ii) {
+    function dt(tt) {
       let {
-        items: ui,
-        link: Ui,
-        onClick: ei,
-        selectedItemId: vi,
-        padStartsOnTab: Si = !0,
-        ariaLabel: Pi,
-        tall: Di = !1
-      } = ii;
-      return (0, Ii.jsxs)("div", {
-        className: Ri()("MenuSideBarBody", {
-          MenuSideBarBodyTall: Di
+        items: rt,
+        link: Bt,
+        onClick: kt,
+        selectedItemId: dt,
+        padStartsOnTab: xt = !0,
+        ariaLabel: nt,
+        tall: Ut = !1
+      } = tt;
+      return (0, Dt.jsxs)("div", {
+        className: St()("MenuSideBarBody", {
+          MenuSideBarBodyTall: Ut
         }),
         "data-pad-tabs": "2",
-        children: [(0, Ii.jsx)("div", {
+        children: [(0, Dt.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": Pi,
-          children: ui.map((ii => (0, Ii.jsxs)("button", {
+          "aria-label": nt,
+          children: rt.map((tt => (0, Dt.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": ii.id,
-            "data-pad-selected": vi === ii.id ? "true" : void 0,
-            "data-pad-default-focus": Si && vi === ii.id || void 0,
-            "aria-pressed": vi === ii.id,
-            className: Ri()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: vi === ii.id
+            "data-menu-tab": tt.id,
+            "data-pad-selected": dt === tt.id ? "true" : void 0,
+            "data-pad-default-focus": xt && dt === tt.id || void 0,
+            "aria-pressed": dt === tt.id,
+            className: St()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: dt === tt.id
             }),
-            onMouseDown: li.$,
+            onMouseDown: Lt.hb,
             onClick: () => {
-              ei(ii.id)
+              kt(tt.id)
             },
-            children: [void 0 !== ii.icon && (0, Ii.jsx)("div", {
+            children: [void 0 !== tt.icon && (0, Dt.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, Ii.jsx)(Gi.b, {
-                icon: ii.icon
+              children: (0, Dt.jsx)(Yt.b, {
+                icon: tt.icon
               })
-            }), (0, Ii.jsx)("div", {
+            }), (0, Dt.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: ii.title
-            }), ii.redDot && (0, Ii.jsx)(mi.b, {
+              children: tt.title
+            }), tt.redDot && (0, Dt.jsx)(gt.d, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, ii.id)))
-        }), Ui && (0, Ii.jsxs)("div", {
-          ...(0, li.cb)(),
+          }, tt.id)))
+        }), Bt && (0, Dt.jsxs)("div", {
+          ...(0, Lt.jb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: Ui.onClick,
-          children: [(0, Ii.jsx)("div", {
+          onClick: Bt.onClick,
+          children: [(0, Dt.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Ii.jsx)(Wi.e, {
-              name: Ui.faIcon
+            children: (0, Dt.jsx)(Nt.b, {
+              name: Bt.faIcon
             })
-          }), (0, Ii.jsx)("div", {
-            children: Ui.title
-          }), (0, Ii.jsx)(Wi.e, {
+          }), (0, Dt.jsx)("div", {
+            children: Bt.title
+          }), (0, Dt.jsx)(Nt.b, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1588,633 +1588,633 @@ export const modules = {
       })
     }
   },
-  39373: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li
+  39414: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Lt
     });
-    var ei = Ui(162),
-      Ri = Ui(2659),
-      Wi = Ui(4538),
-      mi = Ui(4452);
+    var kt = Bt(153),
+      St = Bt(2625),
+      Nt = Bt(4414),
+      gt = Bt(4338);
 
-    function li() {
+    function Lt() {
       const {
-        requestedGameNameWithVariation: ii,
-        gameNameWithVariation: ui,
-        lobbyName: Ui
-      } = (0, Ri.j)("connectedGame"), li = (0, mi.d)(ii, Ui, !1), Gi = (0, Wi.o)("customVariationTitle") || (0, ei.r)(ui || ii || "");
-      return null !== li && Gi ? `${li} ${Gi}` : li
+        requestedGameNameWithVariation: tt,
+        gameNameWithVariation: rt,
+        lobbyName: Bt
+      } = (0, St.h)("connectedGame"), Lt = (0, gt.e)(tt, Bt, !1), Yt = (0, Nt.n)("customVariationTitle") || (0, kt.s)(rt || tt || "");
+      return null !== Lt && Yt ? `${Lt} ${Yt}` : Lt
     }
   },
-  39501: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi
+  39536: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt
     });
-    var ei = Ui(80),
-      Ri = Ui(22),
-      Wi = Ui(1928);
+    var kt = Bt(69),
+      St = Bt(13),
+      Nt = Bt(1895);
 
-    function mi(ii) {
-      const [ui, Ui] = (0, ei.useState)((() => Ri.c.get("clientEscMenuOptions")[ii]));
-      return (0, Wi.h)("appManagerUpdated|clientEscMenuOptions", (ui => {
-        Ui(ui[ii])
-      })), ui
+    function gt(tt) {
+      const [rt, Bt] = (0, kt.useState)((() => St.e.get("clientEscMenuOptions")[tt]));
+      return (0, Nt.e)("appManagerUpdated|clientEscMenuOptions", (rt => {
+        Bt(rt[tt])
+      })), rt
     }
   },
-  10562: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  10572: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt
     });
-    var ei = Ui(80),
-      Ri = Ui(45);
+    var kt = Bt(69),
+      St = Bt(31);
 
-    function Wi(ii, ui) {
-      var Ui;
-      const [Wi, mi] = (0, ei.useState)(null !== (Ui = Ri.i.getItem(ii)) && void 0 !== Ui ? Ui : ui);
-      return [Wi, ui => {
-        Ri.i.setItem(ii, ui), mi(ui)
+    function Nt(tt, rt) {
+      var Bt;
+      const [Nt, gt] = (0, kt.useState)(null !== (Bt = St.i.getItem(tt)) && void 0 !== Bt ? Bt : rt);
+      return [Nt, rt => {
+        St.i.setItem(tt, rt), gt(rt)
       }]
     }
   },
-  39376: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li
+  39419: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt
     });
-    var ei = Ui(80),
-      Ri = Ui(952);
-    const Wi = 2e3,
-      mi = 1e3;
+    var kt = Bt(69),
+      St = Bt(956);
+    const Nt = 2e3,
+      gt = 1e3;
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        idleOnly: ui = !1
+        idleOnly: rt = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const [Ui, li] = (0, ei.useState)(ii);
-      return ii && !Ui && li(!0), (0, ei.useEffect)((() => {
-        if (Ui) return;
-        if (ui) return (0, Ri.c)() ? (0, Ri.f)((() => {
-          li(!0)
+      const [Bt, Lt] = (0, kt.useState)(tt);
+      return tt && !Bt && Lt(!0), (0, kt.useEffect)((() => {
+        if (Bt) return;
+        if (rt) return (0, St.b)() ? (0, St.c)((() => {
+          Lt(!0)
         })) : void 0;
-        let ii = !0;
-        const ei = () => {
-            ii && (ii = !1, li(!0))
+        let tt = !0;
+        const kt = () => {
+            tt && (tt = !1, Lt(!0))
           },
-          Gi = "function" === typeof window.requestIdleCallback,
-          Ii = Gi ? window.requestIdleCallback(ei, {
-            timeout: Wi
+          Yt = "function" === typeof window.requestIdleCallback,
+          Dt = Yt ? window.requestIdleCallback(kt, {
+            timeout: Nt
           }) : void 0,
-          vi = setTimeout(ei, Gi ? Wi : mi);
+          dt = setTimeout(kt, Yt ? Nt : gt);
         return () => {
-          ii = !1, clearTimeout(vi), void 0 !== Ii && window.cancelIdleCallback(Ii)
+          tt = !1, clearTimeout(dt), void 0 !== Dt && window.cancelIdleCallback(Dt)
         }
-      }), [Ui, ui]), Ui
+      }), [Bt, rt]), Bt
     }
   },
-  39508: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri
+  39546: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St
     });
-    var ei = Ui(80);
+    var kt = Bt(69);
 
-    function Ri(ii, ui) {
-      (0, ei.useLayoutEffect)((() => {
-        if (!ui) return;
-        const Ui = document.documentElement.classList;
-        return Ui.add(ii), () => {
-          Ui.remove(ii)
+    function St(tt, rt) {
+      (0, kt.useLayoutEffect)((() => {
+        if (!rt) return;
+        const Bt = document.documentElement.classList;
+        return Bt.add(tt), () => {
+          Bt.remove(tt)
         }
-      }), [ii, ui])
+      }), [tt, rt])
     }
   },
-  39110: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri
+  39177: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => St
     });
-    var ei = Ui(80);
+    var kt = Bt(69);
 
-    function Ri(ii) {
+    function St(tt) {
       let {
-        attached: ui = !0,
-        onWheel: Ui
+        attached: rt = !0,
+        onWheel: Bt
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Ri = (0, ei.useRef)(Ui);
-      Ri.current = Ui, (0, ei.useEffect)((() => {
-        if (!ui) return;
-        const Ui = ii.current;
+      const St = (0, kt.useRef)(Bt);
+      St.current = Bt, (0, kt.useEffect)((() => {
+        if (!rt) return;
+        const Bt = tt.current;
 
-        function ei(ii) {
-          var ui;
-          null === (ui = Ri.current) || void 0 === ui || ui.call(Ri), Math.abs(ii.deltaY) <= Math.abs(ii.deltaX) || Ui.scrollWidth <= Ui.clientWidth || (ii.preventDefault(), Ui.scrollLeft += ii.deltaY)
+        function kt(tt) {
+          var rt;
+          null === (rt = St.current) || void 0 === rt || rt.call(St), Math.abs(tt.deltaY) <= Math.abs(tt.deltaX) || Bt.scrollWidth <= Bt.clientWidth || (tt.preventDefault(), Bt.scrollLeft += tt.deltaY)
         }
-        return Ui.addEventListener("wheel", ei, {
+        return Bt.addEventListener("wheel", kt, {
           passive: !1
         }), () => {
-          Ui.removeEventListener("wheel", ei)
+          Bt.removeEventListener("wheel", kt)
         }
-      }), [ii, ui])
+      }), [tt, rt])
     }
   },
-  39346: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => vi,
-      g: () => Si
+  39388: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt,
+      d: () => xt
     });
-    var ei = Ui(13250),
-      Ri = Ui(31),
-      Wi = Ui(1928),
-      mi = Ui(39322),
-      li = Ui(39332);
-    const Gi = "bedwarsShopKey";
-    let Ii = null;
+    var kt = Bt(13146),
+      St = Bt(19),
+      Nt = Bt(1895),
+      gt = Bt(39367),
+      Lt = Bt(39377);
+    const Yt = "bedwarsShopKey";
+    let Dt = null;
 
-    function vi(ii, ui) {
-      const Ui = (0, li.A)(ii, (ii => (0, mi.i)(ui, ii, (0, ei.c)(ii, null))));
-      JSON.stringify(Ui) !== JSON.stringify(Ii) && (Ii = Ui, Ri.h.dS(Gi, Ui, !0))
+    function dt(tt, rt) {
+      const Bt = (0, Lt.I)(tt, (tt => (0, gt.c)(rt, tt, (0, kt.b)(tt, null))));
+      JSON.stringify(Bt) !== JSON.stringify(Dt) && (Dt = Bt, St.g.Fx(Yt, Bt, !0))
     }
 
-    function Si() {
-      return (0, Wi.i)(Gi, Ii)
+    function xt() {
+      return (0, Nt.g)(Yt, Dt)
     }
   },
-  39332: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Vi,
-      B: () => qi,
-      D: () => Ti,
-      F: () => Oi,
-      J: () => di,
-      b: () => Qi,
-      c: () => Gi,
-      d: () => Pi,
-      f: () => gi,
-      i: () => Di,
-      l: () => ti,
-      n: () => Si,
-      q: () => Ii,
-      s: () => vi,
-      v: () => ki,
-      w: () => zi
+  39377: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      B: () => dt,
+      E: () => ct,
+      G: () => ft,
+      I: () => yt,
+      K: () => Ot,
+      O: () => ht,
+      P: () => Qt,
+      R: () => Zt,
+      d: () => Wt,
+      g: () => Yt,
+      k: () => nt,
+      o: () => jt,
+      p: () => Ut,
+      q: () => wt,
+      u: () => xt,
+      y: () => Dt
     });
-    var ei = Ui(39341),
-      Ri = Ui(39322),
-      Wi = Ui(1390);
-    const mi = {
+    var kt = Bt(39383),
+      St = Bt(39367),
+      Nt = Bt(1357);
+    const gt = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      li = {
+      Lt = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function Gi(ii, ui) {
-      return (0, Wi.v)(ii, ui) ? "upright" : (0, Wi.m)(ii, ui) ? "phone" : "wide"
+    function Yt(tt, rt) {
+      return (0, Nt.v)(tt, rt) ? "upright" : (0, Nt.m)(tt, rt) ? "phone" : "wide"
     }
 
-    function Ii(ii) {
-      return null === ii || "recycle" === ii
+    function Dt(tt) {
+      return null === tt || "recycle" === tt
     }
 
-    function vi(ii) {
-      return "done" === ii || "lost" === ii
+    function dt(tt) {
+      return "done" === tt || "lost" === tt
     }
 
-    function Si(ii) {
-      return Object.keys(ii).some((ui => !!ii[ui].bedwars))
+    function xt(tt) {
+      return Object.keys(tt).some((rt => !!tt[rt].bedwars))
     }
 
-    function Pi(ii) {
-      const ui = [],
-        Ui = [];
-      for (const ei of (0, Ri.o)(ii)) {
-        const Ri = ii[ei].bedwars;
-        Ri ? ui.push({
-          categoryKey: ei,
-          tab: Ri.tab
-        }) : Ui.push({
-          categoryKey: ei,
+    function nt(tt) {
+      const rt = [],
+        Bt = [];
+      for (const kt of (0, St.j)(tt)) {
+        const St = tt[kt].bedwars;
+        St ? rt.push({
+          categoryKey: kt,
+          tab: St.tab
+        }) : Bt.push({
+          categoryKey: kt,
           tab: null
         })
       }
-      return [...ui, ...Ui]
+      return [...rt, ...Bt]
     }
 
-    function Di(ii) {
-      return Pi(ii).map((ii => {
+    function Ut(tt) {
+      return nt(tt).map((tt => {
         let {
-          categoryKey: ui
-        } = ii;
-        return ui
+          categoryKey: rt
+        } = tt;
+        return rt
       }))
     }
 
-    function Zi(ii, ui) {
-      var Ui, ei;
-      return null !== (Ui = null === (ei = Pi(ii).find((ii => {
+    function Mt(tt, rt) {
+      var Bt, kt;
+      return null !== (Bt = null === (kt = nt(tt).find((tt => {
         let {
-          tab: Ui
-        } = ii;
-        return ui(Ui)
-      }))) || void 0 === ei ? void 0 : ei.categoryKey) && void 0 !== Ui ? Ui : null
+          tab: Bt
+        } = tt;
+        return rt(Bt)
+      }))) || void 0 === kt ? void 0 : kt.categoryKey) && void 0 !== Bt ? Bt : null
     }
 
-    function Xi(ii) {
-      for (const Ui in ii) {
-        var ui;
-        const ei = null === (ui = ii[Ui].bedwars) || void 0 === ui ? void 0 : ui.grid;
-        if (ei) return ei
+    function it(tt) {
+      for (const Bt in tt) {
+        var rt;
+        const kt = null === (rt = tt[Bt].bedwars) || void 0 === rt ? void 0 : rt.grid;
+        if (kt) return kt
       }
       return null
     }
 
-    function Qi(ii, ui) {
-      const Ui = Xi(ii);
-      return Ui ? "upright" === ui ? {
-        ...li,
-        columns: Ui.uprightColumns,
+    function Wt(tt, rt) {
+      const Bt = it(tt);
+      return Bt ? "upright" === rt ? {
+        ...Lt,
+        columns: Bt.uprightColumns,
         fullTiles: !0
-      } : "phone" === ui ? {
-        columns: Ui.columns,
+      } : "phone" === rt ? {
+        columns: Bt.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...mi,
-        columns: Ui.columns
-      } : "upright" === ui ? li : mi
+        ...gt,
+        columns: Bt.columns
+      } : "upright" === rt ? Lt : gt
     }
 
-    function zi(ii, ui) {
-      return Xi(ii) ? ui.maxRows : Math.min(ui.maxRows, function(ii, ui) {
+    function ft(tt, rt) {
+      return it(tt) ? rt.maxRows : Math.min(rt.maxRows, function(tt, rt) {
         let {
-          columns: Ui
-        } = ui, ei = 1;
+          columns: Bt
+        } = rt, kt = 1;
         for (const {
-            categoryKey: Ri,
-            tab: Wi
+            categoryKey: St,
+            tab: Nt
           }
-          of Pi(ii)) Ii(Wi) || (ei = Math.max(ei, si(ii[Ri].items, Ui)));
-        return ei
-      }(ii, ui))
+          of nt(tt)) Dt(Nt) || (kt = Math.max(kt, Xt(tt[St].items, Bt)));
+        return kt
+      }(tt, rt))
     }
 
-    function Yi(ii, ui, Ui) {
-      const ei = new Map;
+    function Kt(tt, rt, Bt) {
+      const kt = new Map;
       for (const {
-          categoryKey: Ri,
-          tab: Wi
+          categoryKey: St,
+          tab: Nt
         }
-        of Pi(ii)) {
-        if (Ii(Wi)) continue;
-        const mi = ii[Ri].items,
-          li = Math.max(1, si(mi, ui.columns, Oi(ii, Ri, Ui))),
-          Gi = ti(mi) ? li : 0;
-        ei.set(`${li}:${Gi}`, {
-          rows: li,
-          chipRows: Gi
+        of nt(tt)) {
+        if (Dt(Nt)) continue;
+        const gt = tt[St].items,
+          Lt = Math.max(1, Xt(gt, rt.columns, Qt(tt, St, Bt))),
+          Yt = wt(gt) ? Lt : 0;
+        kt.set(`${Lt}:${Yt}`, {
+          rows: Lt,
+          chipRows: Yt
         })
       }
-      return [...ei.values()]
+      return [...kt.values()]
     }
 
-    function di(ii, ui, Ui) {
-      return `max(${[{rows:zi(ii,ui),chipRows:0},...Yi(ii,ui,Ui)].map((ii=>{let{rows:ui,chipRows:Ui}=ii;return`
+    function Zt(tt, rt, Bt) {
+      return `max(${[{rows:ft(tt,rt),chipRows:0},...Kt(tt,rt,Bt)].map((tt=>{let{rows:rt,chipRows:Bt}=tt;return`
       $ {
-        ui
+        rt
       }*
       var (--bwTileH) + $ {
-        Ui
+        Bt
       }*
       var (--bwChipH) + $ {
-        ui - 1
+        rt - 1
       }*
       var (--bwGap)`})).join(", ")})`
     }
 
-    function si(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ei = null !== Ui && void 0 !== Ui ? Ui : Math.ceil(qi(ii).length / ui);
-      return gi(ii).length > 0 ? ei + 1 : ei
+    function Xt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kt = null !== Bt && void 0 !== Bt ? Bt : Math.ceil(Ot(tt).length / rt);
+      return jt(tt).length > 0 ? kt + 1 : kt
     }
 
-    function Oi(ii, ui, Ui) {
-      var ei;
-      const Ri = Xi(ii);
-      return "upright" === Ui && Ri && null !== (ei = ii[ui].bedwars) && void 0 !== ei && ei.transposeUpright ? Ri.columns : null
+    function Qt(tt, rt, Bt) {
+      var kt;
+      const St = it(tt);
+      return "upright" === Bt && St && null !== (kt = tt[rt].bedwars) && void 0 !== kt && kt.transposeUpright ? St.columns : null
     }
 
-    function ti(ii) {
-      return Object.values(ii).some((ii => {
-        var ui;
-        return void 0 !== (null === (ui = ii.bedwars) || void 0 === ui ? void 0 : ui.chipIn)
+    function wt(tt) {
+      return Object.values(tt).some((tt => {
+        var rt;
+        return void 0 !== (null === (rt = tt.bedwars) || void 0 === rt ? void 0 : rt.chipIn)
       }))
     }
 
-    function Ti(ii, ui) {
-      const Ui = ii.bedwars;
-      return null !== Ui && void 0 !== Ui && Ui.lost ? "lost" : !1 === ii.canBuy || null !== Ui && void 0 !== Ui && Ui.tiers && Ui.tiers.owned >= Ui.tiers.total ? "done" : ui ? "buy" : "short"
+    function ht(tt, rt) {
+      const Bt = tt.bedwars;
+      return null !== Bt && void 0 !== Bt && Bt.lost ? "lost" : !1 === tt.canBuy || null !== Bt && void 0 !== Bt && Bt.tiers && Bt.tiers.owned >= Bt.tiers.total ? "done" : rt ? "buy" : "short"
     }
 
-    function qi(ii) {
-      return (0, Ri.o)(ii).filter((ui => {
-        var Ui;
-        return !(null !== (Ui = ii[ui].bedwars) && void 0 !== Ui && Ui.board)
+    function Ot(tt) {
+      return (0, St.j)(tt).filter((rt => {
+        var Bt;
+        return !(null !== (Bt = tt[rt].bedwars) && void 0 !== Bt && Bt.board)
       }))
     }
 
-    function gi(ii) {
-      const ui = [];
-      for (const Ri of ei.g)
-        for (const ei in ii) {
-          var Ui;
-          (null === (Ui = ii[ei].bedwars) || void 0 === Ui ? void 0 : Ui.board) === Ri && ui.push({
-            stat: Ri,
-            itemKey: ei
+    function jt(tt) {
+      const rt = [];
+      for (const St of kt.f)
+        for (const kt in tt) {
+          var Bt;
+          (null === (Bt = tt[kt].bedwars) || void 0 === Bt ? void 0 : Bt.board) === St && rt.push({
+            stat: St,
+            itemKey: kt
           })
         }
-      return ui
+      return rt
     }
-    const ri = ["quickBuy", "luckyBlocks"];
+    const Pt = ["quickBuy", "luckyBlocks"];
 
-    function ki(ii) {
-      return null !== ii && ri.includes(ii)
-    }
-
-    function ji(ii) {
-      var ui;
-      return null !== (ui = Zi(ii, ki)) && void 0 !== ui ? ui : Zi(ii, (ii => "upgrades" === ii))
+    function ct(tt) {
+      return null !== tt && Pt.includes(tt)
     }
 
-    function ni(ii, ui) {
-      const Ui = Zi(ii, ki);
-      return null !== Ui && Object.values(ii[Ui].items).some(ui)
+    function bt(tt) {
+      var rt;
+      return null !== (rt = Mt(tt, ct)) && void 0 !== rt ? rt : Mt(tt, (tt => "upgrades" === tt))
     }
 
-    function Vi(ii, ui) {
-      return Si(ii) ? {
-        opens: ji(ii),
-        goldDot: ni(ii, ui)
+    function mt(tt, rt) {
+      const Bt = Mt(tt, ct);
+      return null !== Bt && Object.values(tt[Bt].items).some(rt)
+    }
+
+    function yt(tt, rt) {
+      return xt(tt) ? {
+        opens: bt(tt),
+        goldDot: mt(tt, rt)
       } : null
     }
   },
-  39246: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => zi
+  39306: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => ft
     });
-    Ui(39252);
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(39244);
+    Bt(39308);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(69),
+      gt = Bt(39304);
 
-    function li(ii, ui) {
-      return Math.max(1, Math.round(ii * ui))
+    function Lt(tt, rt) {
+      return Math.max(1, Math.round(tt * rt))
     }
 
-    function Gi(ii, ui) {
-      const Ui = ui * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        ei = function(ii, ui) {
-          if (ii.lines) return li(ii.lineThickness, ui) % 2;
-          if (ii.dot) return li(ii.dotSize, ui) % 2;
-          return Ii(ii, ui) % 2
-        }(ii, ui),
-        Ri = vi(ii.lineThickness * Ui, ei),
-        Wi = li(ii.lineLength, Ui),
-        mi = Math.round(ii.gap * Ui),
-        Gi = ii.outline > 0 ? li(ii.outline, Ui) : 0,
-        Pi = [];
-      if (ii.lines && (Pi.push({
-          x: Ri + mi,
+    function Yt(tt, rt) {
+      const Bt = rt * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        kt = function(tt, rt) {
+          if (tt.lines) return Lt(tt.lineThickness, rt) % 2;
+          if (tt.dot) return Lt(tt.dotSize, rt) % 2;
+          return Dt(tt, rt) % 2
+        }(tt, rt),
+        St = dt(tt.lineThickness * Bt, kt),
+        Nt = Lt(tt.lineLength, Bt),
+        gt = Math.round(tt.gap * Bt),
+        Yt = tt.outline > 0 ? Lt(tt.outline, Bt) : 0,
+        nt = [];
+      if (tt.lines && (nt.push({
+          x: St + gt,
           y: 0,
-          w: Wi,
-          h: Ri,
+          w: Nt,
+          h: St,
           arm: "right"
-        }), Pi.push({
-          x: -mi - Wi,
+        }), nt.push({
+          x: -gt - Nt,
           y: 0,
-          w: Wi,
-          h: Ri,
+          w: Nt,
+          h: St,
           arm: "left"
-        }), Pi.push({
+        }), nt.push({
           x: 0,
-          y: Ri + mi,
-          w: Ri,
-          h: Wi,
+          y: St + gt,
+          w: St,
+          h: Nt,
           arm: "down"
-        }), ii.tStyle || Pi.push({
+        }), tt.tStyle || nt.push({
           x: 0,
-          y: -mi - Wi,
-          w: Ri,
-          h: Wi,
+          y: -gt - Nt,
+          w: St,
+          h: Nt,
           arm: "up"
-        }), 0 === mi && Pi.push({
+        }), 0 === gt && nt.push({
           x: 0,
           y: 0,
-          w: Ri,
-          h: Ri
-        })), ii.dot) {
-        const ui = vi(ii.dotSize * Ui, ei),
-          Wi = ii.lines && 0 === mi && ii.dotSize > ii.lineThickness ? Math.max(ui, Ri + 2) : ui,
-          li = (Ri - Wi) / 2;
-        Pi.push({
-          x: li,
-          y: li,
-          w: Wi,
-          h: Wi
+          w: St,
+          h: St
+        })), tt.dot) {
+        const rt = dt(tt.dotSize * Bt, kt),
+          Nt = tt.lines && 0 === gt && tt.dotSize > tt.lineThickness ? Math.max(rt, St + 2) : rt,
+          Lt = (St - Nt) / 2;
+        nt.push({
+          x: Lt,
+          y: Lt,
+          w: Nt,
+          h: Nt
         })
       }
-      const Di = Pi.map((ii => ({
-        ...ii,
-        x: ii.x - Gi,
-        y: ii.y - Gi,
-        w: ii.w + 2 * Gi,
-        h: ii.h + 2 * Gi
+      const Ut = nt.map((tt => ({
+        ...tt,
+        x: tt.x - Yt,
+        y: tt.y - Yt,
+        w: tt.w + 2 * Yt,
+        h: tt.h + 2 * Yt
       })));
-      let Zi = null,
-        Xi = null;
-      if (ii.circle) {
-        const ui = li(ii.circleThickness, Ui),
-          Wi = function(ii, ui) {
-            return ii + (ii % 2 === ui ? 0 : 1)
-          }(Ii(ii, Ui), ei),
-          mi = (Ri - Wi) / 2;
-        Zi = Si(mi, Wi, ui), Gi > 0 && (Xi = Si(mi - Gi, Wi + 2 * Gi, ui + 2 * Gi))
+      let Mt = null,
+        it = null;
+      if (tt.circle) {
+        const rt = Lt(tt.circleThickness, Bt),
+          Nt = function(tt, rt) {
+            return tt + (tt % 2 === rt ? 0 : 1)
+          }(Dt(tt, Bt), kt),
+          gt = (St - Nt) / 2;
+        Mt = xt(gt, Nt, rt), Yt > 0 && (it = xt(gt - Yt, Nt + 2 * Yt, rt + 2 * Yt))
       }
       return {
-        cell: Ri,
-        fills: Pi,
-        outlines: Gi > 0 ? Di : [],
-        ring: Zi,
-        ringOutline: Xi
+        cell: St,
+        fills: nt,
+        outlines: Yt > 0 ? Ut : [],
+        ring: Mt,
+        ringOutline: it
       }
     }
 
-    function Ii(ii, ui) {
-      return Math.round(ii.circleRadius * ui * 2 + li(ii.circleThickness, ui))
+    function Dt(tt, rt) {
+      return Math.round(tt.circleRadius * rt * 2 + Lt(tt.circleThickness, rt))
     }
 
-    function vi(ii, ui) {
-      return Math.max(2 - ui, 2 * Math.round((ii - ui) / 2) + ui)
+    function dt(tt, rt) {
+      return Math.max(2 - rt, 2 * Math.round((tt - rt) / 2) + rt)
     }
 
-    function Si(ii, ui, Ui) {
-      const ei = 2 * Ui >= ui - 1;
+    function xt(tt, rt, Bt) {
+      const kt = 2 * Bt >= rt - 1;
       return {
-        x: ii,
-        y: ii,
-        size: ui,
-        border: Math.min(Ui, Math.floor(ui / 2)),
-        filled: ei
+        x: tt,
+        y: tt,
+        size: rt,
+        border: Math.min(Bt, Math.floor(rt / 2)),
+        filled: kt
       }
     }
-    var Pi = Ui(1366);
-    const Di = 1.4,
-      Zi = .999,
-      Xi = .001;
+    var nt = Bt(1338);
+    const Ut = 1.4,
+      Mt = .999,
+      it = .001;
 
-    function Qi(ii) {
-      return String(ii ? Zi : Xi)
+    function Wt(tt) {
+      return String(tt ? Mt : it)
     }
 
-    function zi(ii) {
-      return "classic" === ii.settings.style ? (0, Pi.jsx)(si, {
-        ...ii
-      }) : (0, Pi.jsx)(ki, {
-        ...ii
+    function ft(tt) {
+      return "classic" === tt.settings.style ? (0, nt.jsx)(Xt, {
+        ...tt
+      }) : (0, nt.jsx)(ct, {
+        ...tt
       })
     }
-    const Yi = .125;
+    const Kt = .125;
 
-    function di(ii, ui) {
-      const Ui = {};
-      if (ii.color !== mi.g.color && (Ui.color = (0, mi.m)(ii.color)), ii.opacity !== mi.g.opacity && (Ui.opacity = ii.opacity / 100), ii.outline !== mi.g.outline || ii.outlineColor !== mi.g.outlineColor) {
-        const ui = ii.outline,
-          ei = (0, mi.m)(ii.outlineColor);
-        Ui.textShadow = ui > 0 ? `-${ui}px 0 ${ei}, 0 ${ui}px ${ei}, ${ui}px 0 ${ei}, 0 -${ui}px ${ei}` : "none"
+    function Zt(tt, rt) {
+      const Bt = {};
+      if (tt.color !== gt.f.color && (Bt.color = (0, gt.i)(tt.color)), tt.opacity !== gt.f.opacity && (Bt.opacity = tt.opacity / 100), tt.outline !== gt.f.outline || tt.outlineColor !== gt.f.outlineColor) {
+        const rt = tt.outline,
+          kt = (0, gt.i)(tt.outlineColor);
+        Bt.textShadow = rt > 0 ? `-${rt}px 0 ${kt}, 0 ${rt}px ${kt}, ${rt}px 0 ${kt}, 0 -${rt}px ${kt}` : "none"
       }
-      if (ii.size !== mi.g.size) {
-        const ei = ii.size / 100;
-        Ui.fontSize = ui ? `calc(max(1.3rem, 18px) * ${ei})` : `calc(1.3rem * ${ei})`, Ui.marginTop = `-${Yi}em`, Ui.transformOrigin = `50% calc(50% + ${Yi}em)`
+      if (tt.size !== gt.f.size) {
+        const kt = tt.size / 100;
+        Bt.fontSize = rt ? `calc(max(1.3rem, 18px) * ${kt})` : `calc(1.3rem * ${kt})`, Bt.marginTop = `-${Kt}em`, Bt.transformOrigin = `50% calc(50% + ${Kt}em)`
       }
-      return Ui
+      return Bt
     }
 
-    function si(ii) {
+    function Xt(tt) {
       let {
-        settings: ui,
-        touch: Ui,
-        inPreview: ei,
-        inEditor: mi,
-        pressed: li = !1,
-        pressRef: Gi
-      } = ii;
-      const Ii = (0, Wi.useRef)(null),
-        vi = (0, Wi.useRef)(null),
-        Si = void 0 !== Gi && ui.growOnClick;
-      (0, Wi.useLayoutEffect)((() => {
-        if (Gi && Si) return Gi.current = ii => {
-          Ii.current && vi.current && (Ii.current.style.opacity = Qi(!ii), vi.current.style.opacity = Qi(ii))
+        settings: rt,
+        touch: Bt,
+        inPreview: kt,
+        inEditor: gt,
+        pressed: Lt = !1,
+        pressRef: Yt
+      } = tt;
+      const Dt = (0, Nt.useRef)(null),
+        dt = (0, Nt.useRef)(null),
+        xt = void 0 !== Yt && rt.growOnClick;
+      (0, Nt.useLayoutEffect)((() => {
+        if (Yt && xt) return Yt.current = tt => {
+          Dt.current && dt.current && (Dt.current.style.opacity = Wt(!tt), dt.current.style.opacity = Wt(tt))
         }, () => {
-          Gi.current = null
+          Yt.current = null
         }
-      }), [Gi, Si]);
-      const Zi = ii => (0, Pi.jsx)("div", {
-        className: Ri()("Crosshair", {
-          Touch: Ui,
-          CrosshairInPreview: ei,
-          CrosshairInEditor: mi || ei
+      }), [Yt, xt]);
+      const Mt = tt => (0, nt.jsx)("div", {
+        className: St()("Crosshair", {
+          Touch: Bt,
+          CrosshairInPreview: kt,
+          CrosshairInEditor: gt || kt
         }),
         style: {
-          transform: ii ? `scale(${Di})` : "scale(1)",
-          ...di(ui, Ui)
+          transform: tt ? `scale(${Ut})` : "scale(1)",
+          ...Zt(rt, Bt)
         },
         children: "+"
       });
-      return Si ? (0, Pi.jsxs)(Pi.Fragment, {
-        children: [(0, Pi.jsx)("div", {
+      return xt ? (0, nt.jsxs)(nt.Fragment, {
+        children: [(0, nt.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: Ii,
+          ref: Dt,
           style: {
-            opacity: Qi(!li)
+            opacity: Wt(!Lt)
           },
-          children: Zi(!1)
-        }), (0, Pi.jsx)("div", {
+          children: Mt(!1)
+        }), (0, nt.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: vi,
+          ref: dt,
           style: {
-            opacity: Qi(li)
+            opacity: Wt(Lt)
           },
-          children: Zi(!0)
+          children: Mt(!0)
         })]
-      }) : Zi(li && ui.growOnClick)
+      }) : Mt(Lt && rt.growOnClick)
     }
 
-    function Oi(ii, ui) {
-      return ii / ui + "px"
+    function Qt(tt, rt) {
+      return tt / rt + "px"
     }
 
-    function ti(ii, ui, Ui, ei) {
+    function wt(tt, rt, Bt, kt) {
       return {
-        ...gi(ii, ui, Ui),
-        width: Oi(ii.w, Ui),
-        height: Oi(ii.h, Ui),
-        background: ei
+        ...jt(tt, rt, Bt),
+        width: Qt(tt.w, Bt),
+        height: Qt(tt.h, Bt),
+        background: kt
       }
     }
 
-    function Ti(ii, ui, Ui) {
+    function ht(tt, rt, Bt) {
       return {
-        left: Oi(ii.x, ui),
-        top: Oi(ii.y, ui),
-        width: Oi(ii.size, ui),
-        height: Oi(ii.size, ui),
-        borderWidth: Oi(ii.border, ui),
-        borderColor: Ui,
-        background: ii.filled ? Ui : void 0
+        left: Qt(tt.x, rt),
+        top: Qt(tt.y, rt),
+        width: Qt(tt.size, rt),
+        height: Qt(tt.size, rt),
+        borderWidth: Qt(tt.border, rt),
+        borderColor: Bt,
+        background: tt.filled ? Bt : void 0
       }
     }
-    const qi = {
+    const Ot = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function gi(ii, ui, Ui) {
-      const [ei, Ri] = ii.arm ? qi[ii.arm] : [0, 0], Wi = Math.round(ui * Ui);
+    function jt(tt, rt, Bt) {
+      const [kt, St] = tt.arm ? Ot[tt.arm] : [0, 0], Nt = Math.round(rt * Bt);
       return {
-        left: Oi(ii.x + ei * Wi, Ui),
-        top: Oi(ii.y + Ri * Wi, Ui)
+        left: Qt(tt.x + kt * Nt, Bt),
+        top: Qt(tt.y + St * Nt, Bt)
       }
     }
 
-    function ri(ii) {
-      return ii.arm ? {
-        "data-arm": ii.arm,
-        "data-x": ii.x,
-        "data-y": ii.y
+    function Pt(tt) {
+      return tt.arm ? {
+        "data-arm": tt.arm,
+        "data-x": tt.x,
+        "data-y": tt.y
       } : {}
     }
 
-    function ki(ii) {
+    function ct(tt) {
       let {
-        settings: ui,
-        inPreview: Ui,
-        inEditor: ei,
-        pressed: li = !1,
-        spread: Ii,
-        spreadRef: vi
-      } = ii;
-      const Si = (0, Wi.useRef)(null),
+        settings: rt,
+        inPreview: Bt,
+        inEditor: kt,
+        pressed: Lt = !1,
+        spread: Dt,
+        spreadRef: dt
+      } = tt;
+      const xt = (0, Nt.useRef)(null),
         {
-          box: Zi,
-          dpr: Xi
-        } = function(ii) {
-          const [ui, Ui] = (0, Wi.useState)({
+          box: Mt,
+          dpr: it
+        } = function(tt) {
+          const [rt, Bt] = (0, Nt.useState)({
             box: {
               left: 0,
               top: 0,
@@ -2223,200 +2223,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Wi.useLayoutEffect)((() => {
-            const ui = ii.current;
-            if (!ui) return;
-            const ei = () => {
-              const ii = ui.getBoundingClientRect(),
-                ei = window.devicePixelRatio || 1;
-              Ui((ui => ui.dpr === ei && ui.box.left === ii.left && ui.box.top === ii.top && ui.box.width === ii.width && ui.box.height === ii.height ? ui : {
+          return (0, Nt.useLayoutEffect)((() => {
+            const rt = tt.current;
+            if (!rt) return;
+            const kt = () => {
+              const tt = rt.getBoundingClientRect(),
+                kt = window.devicePixelRatio || 1;
+              Bt((rt => rt.dpr === kt && rt.box.left === tt.left && rt.box.top === tt.top && rt.box.width === tt.width && rt.box.height === tt.height ? rt : {
                 box: {
-                  left: ii.left,
-                  top: ii.top,
-                  width: ii.width,
-                  height: ii.height
+                  left: tt.left,
+                  top: tt.top,
+                  width: tt.width,
+                  height: tt.height
                 },
-                dpr: ei
+                dpr: kt
               }))
             };
-            ei();
-            const Ri = new ResizeObserver(ei);
-            return Ri.observe(ui), window.addEventListener("resize", ei), window.addEventListener("scroll", ei, !0), () => {
-              Ri.disconnect(), window.removeEventListener("resize", ei), window.removeEventListener("scroll", ei, !0)
+            kt();
+            const St = new ResizeObserver(kt);
+            return St.observe(rt), window.addEventListener("resize", kt), window.addEventListener("scroll", kt, !0), () => {
+              St.disconnect(), window.removeEventListener("resize", kt), window.removeEventListener("scroll", kt, !0)
             }
-          }), [ii]), ui
-        }(Si),
-        Qi = (0, Wi.useRef)(Xi);
-      Qi.current = Xi;
-      const zi = Gi(ui, Xi, li && ui.growOnClick ? Di : 1),
-        Yi = function(ii, ui, Ui) {
-          const ei = Math.round((ii.left + ii.width / 2) * Ui - ui / 2),
-            Ri = Math.round((ii.top + ii.height / 2) * Ui - ui / 2);
+          }), [tt]), rt
+        }(xt),
+        Wt = (0, Nt.useRef)(it);
+      Wt.current = it;
+      const ft = Yt(rt, it, Lt && rt.growOnClick ? Ut : 1),
+        Kt = function(tt, rt, Bt) {
+          const kt = Math.round((tt.left + tt.width / 2) * Bt - rt / 2),
+            St = Math.round((tt.top + tt.height / 2) * Bt - rt / 2);
           return {
-            x: ei / Ui - ii.left,
-            y: Ri / Ui - ii.top
+            x: kt / Bt - tt.left,
+            y: St / Bt - tt.top
           }
-        }(Zi, zi.cell, Xi),
-        di = (0, mi.m)(ui.color),
-        si = (0, mi.m)(ui.outlineColor),
-        Oi = (0, Wi.useRef)(0);
-      (0, Wi.useLayoutEffect)((() => {
-        if (vi) return vi.current = ii => {
-          var ui;
-          Oi.current = ii, null === (ui = Si.current) || void 0 === ui || ui.querySelectorAll("[data-arm]").forEach((ui => {
-            Object.assign(ui.style, gi(function(ii) {
+        }(Mt, ft.cell, it),
+        Zt = (0, gt.i)(rt.color),
+        Xt = (0, gt.i)(rt.outlineColor),
+        Qt = (0, Nt.useRef)(0);
+      (0, Nt.useLayoutEffect)((() => {
+        if (dt) return dt.current = tt => {
+          var rt;
+          Qt.current = tt, null === (rt = xt.current) || void 0 === rt || rt.querySelectorAll("[data-arm]").forEach((rt => {
+            Object.assign(rt.style, jt(function(tt) {
               return {
-                x: Number(ii.dataset.x),
-                y: Number(ii.dataset.y),
-                arm: ii.dataset.arm
+                x: Number(tt.dataset.x),
+                y: Number(tt.dataset.y),
+                arm: tt.dataset.arm
               }
-            }(ui), ii, Qi.current))
+            }(rt), tt, Wt.current))
           }))
         }, () => {
-          vi.current = null
+          dt.current = null
         }
-      }), [vi]);
-      const qi = null !== Ii && void 0 !== Ii ? Ii : Oi.current;
-      return (0, Pi.jsx)("div", {
-        ref: Si,
-        className: Ri()("CrosshairShapes", {
-          CrosshairInPreview: Ui,
-          CrosshairInEditor: ei || Ui,
-          CrosshairSpreads: void 0 !== vi
+      }), [dt]);
+      const Ot = null !== Dt && void 0 !== Dt ? Dt : Qt.current;
+      return (0, nt.jsx)("div", {
+        ref: xt,
+        className: St()("CrosshairShapes", {
+          CrosshairInPreview: Bt,
+          CrosshairInEditor: kt || Bt,
+          CrosshairSpreads: void 0 !== dt
         }),
-        children: (0, Pi.jsx)("div", {
+        children: (0, nt.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Yi.x,
-            top: Yi.y,
-            opacity: ui.opacity / 100
+            left: Kt.x,
+            top: Kt.y,
+            opacity: rt.opacity / 100
           },
-          children: (0, Pi.jsxs)("div", {
+          children: (0, nt.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [zi.ringOutline && (0, Pi.jsx)("div", {
+            children: [ft.ringOutline && (0, nt.jsx)("div", {
               className: "CrosshairRing",
-              style: Ti(zi.ringOutline, Xi, si)
-            }), zi.outlines.map(((ii, ui) => (0, Pi.jsx)("div", {
+              style: ht(ft.ringOutline, it, Xt)
+            }), ft.outlines.map(((tt, rt) => (0, nt.jsx)("div", {
               className: "CrosshairPart",
-              ...ri(ii),
-              style: ti(ii, qi, Xi, si)
-            }, `o${ui}`))), zi.ring && (0, Pi.jsx)("div", {
+              ...Pt(tt),
+              style: wt(tt, Ot, it, Xt)
+            }, `o${rt}`))), ft.ring && (0, nt.jsx)("div", {
               className: "CrosshairRing",
-              style: Ti(zi.ring, Xi, di)
-            }), zi.fills.map(((ii, ui) => (0, Pi.jsx)("div", {
+              style: ht(ft.ring, it, Zt)
+            }), ft.fills.map(((tt, rt) => (0, nt.jsx)("div", {
               className: "CrosshairPart",
-              ...ri(ii),
-              style: ti(ii, qi, Xi, di)
-            }, `f${ui}`)))]
+              ...Pt(tt),
+              style: wt(tt, Ot, it, Zt)
+            }, `f${rt}`)))]
           })
         })
       })
     }
   },
-  39258: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => vi,
-      e: () => Qi,
-      g: () => Xi
+  39311: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => dt,
+      d: () => Wt,
+      f: () => it
     });
-    var ei = Ui(39244);
-    const Ri = "XH1-",
-      Wi = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      mi = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      li = ["color", "outlineColor"],
-      Gi = 1 + 3 * li.length + mi.length + 1,
-      Ii = Math.ceil(8 * Gi / Math.log2(62)),
-      vi = Ri.length + Ii;
+    var kt = Bt(39304);
+    const St = "XH1-",
+      Nt = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      gt = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Lt = ["color", "outlineColor"],
+      Yt = 1 + 3 * Lt.length + gt.length + 1,
+      Dt = Math.ceil(8 * Yt / Math.log2(62)),
+      dt = St.length + Dt;
 
-    function Si(ii) {
-      let ui = 90;
-      for (const Ui of ii) ui = 31 * ui + Ui & 255;
-      return ui
+    function xt(tt) {
+      let rt = 90;
+      for (const Bt of tt) rt = 31 * rt + Bt & 255;
+      return rt
     }
-    const Pi = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Di = BigInt(Pi.length);
+    const nt = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      Ut = BigInt(nt.length);
 
-    function Zi(ii, ui) {
-      let Ui = 0n;
-      for (const Ri of ii) {
-        const ii = Pi.indexOf(Ri);
-        if (ii < 0) return null;
-        Ui = Ui * Di + BigInt(ii)
+    function Mt(tt, rt) {
+      let Bt = 0n;
+      for (const St of tt) {
+        const tt = nt.indexOf(St);
+        if (tt < 0) return null;
+        Bt = Bt * Ut + BigInt(tt)
       }
-      if (Ui >> BigInt(8 * ui) !== 0n) return null;
-      const ei = [];
-      for (let Ri = 0; Ri < ui; Ri++) ei.unshift(Number(0xffn & Ui)), Ui >>= 8n;
-      return ei
+      if (Bt >> BigInt(8 * rt) !== 0n) return null;
+      const kt = [];
+      for (let St = 0; St < rt; St++) kt.unshift(Number(0xffn & Bt)), Bt >>= 8n;
+      return kt
     }
 
-    function Xi(ii) {
-      let ui = "shapes" === ii.style ? 1 : 0;
-      Wi.forEach(((Ui, ei) => {
-        ii[Ui] && (ui |= 1 << ei + 1)
+    function it(tt) {
+      let rt = "shapes" === tt.style ? 1 : 0;
+      Nt.forEach(((Bt, kt) => {
+        tt[Bt] && (rt |= 1 << kt + 1)
       }));
-      const Ui = [ui];
-      for (const Ri of li) {
-        const ui = (0, ei.i)(Ri, ii[Ri]);
-        Ui.push(ui >> 16 & 255, ui >> 8 & 255, 255 & ui)
+      const Bt = [rt];
+      for (const St of Lt) {
+        const rt = (0, kt.g)(St, tt[St]);
+        Bt.push(rt >> 16 & 255, rt >> 8 & 255, 255 & rt)
       }
-      for (const Ri of mi) {
+      for (const St of gt) {
         const {
-          min: ui,
-          step: Wi
-        } = ei.d[Ri];
-        Ui.push(Math.round(((0, ei.i)(Ri, ii[Ri]) - ui) / Wi))
+          min: rt,
+          step: Nt
+        } = kt.c[St];
+        Bt.push(Math.round(((0, kt.g)(St, tt[St]) - rt) / Nt))
       }
-      return Ui.push(Si(Ui)), Ri + function(ii, ui) {
-        let Ui = 0n;
-        for (const Ri of ii) Ui = Ui << 8n | BigInt(Ri);
-        let ei = "";
-        for (let Ri = 0; Ri < ui; Ri++) ei = Pi[Number(Ui % Di)] + ei, Ui /= Di;
-        return ei
-      }(Ui, Ii)
+      return Bt.push(xt(Bt)), St + function(tt, rt) {
+        let Bt = 0n;
+        for (const St of tt) Bt = Bt << 8n | BigInt(St);
+        let kt = "";
+        for (let St = 0; St < rt; St++) kt = nt[Number(Bt % Ut)] + kt, Bt /= Ut;
+        return kt
+      }(Bt, Dt)
     }
 
-    function Qi(ii) {
-      for (const ui of ii.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Ii}})`, "gi"))) {
-        const ii = zi(Zi(ui[1], Gi));
-        if (ii) return ii
+    function Wt(tt) {
+      for (const rt of tt.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Dt}})`, "gi"))) {
+        const tt = ft(Mt(rt[1], Yt));
+        if (tt) return tt
       }
       return null
     }
 
-    function zi(ii) {
-      if (!ii || ii.length !== Gi || Si(ii.slice(0, -1)) !== ii[ii.length - 1]) return null;
-      const ui = ii[0],
-        Ui = {
-          ...ei.g,
-          style: 1 & ui ? "shapes" : "classic"
+    function ft(tt) {
+      if (!tt || tt.length !== Yt || xt(tt.slice(0, -1)) !== tt[tt.length - 1]) return null;
+      const rt = tt[0],
+        Bt = {
+          ...kt.f,
+          style: 1 & rt ? "shapes" : "classic"
         };
-      Wi.forEach(((ii, ei) => {
-        Ui[ii] = 0 !== (ui & 1 << ei + 1)
+      Nt.forEach(((tt, kt) => {
+        Bt[tt] = 0 !== (rt & 1 << kt + 1)
       }));
-      let Ri = 1;
-      for (const ei of li) Ui[ei] = ii[Ri] << 16 | ii[Ri + 1] << 8 | ii[Ri + 2], Ri += 3;
-      for (const Wi of mi) {
+      let St = 1;
+      for (const kt of Lt) Bt[kt] = tt[St] << 16 | tt[St + 1] << 8 | tt[St + 2], St += 3;
+      for (const Nt of gt) {
         const {
-          min: ui,
-          step: mi
-        } = ei.d[Wi];
-        Ui[Wi] = (0, ei.i)(Wi, ui + ii[Ri] * mi), Ri++
+          min: rt,
+          step: gt
+        } = kt.c[Nt];
+        Bt[Nt] = (0, kt.g)(Nt, rt + tt[St] * gt), St++
       }
-      return Ui
+      return Bt
     }
   },
-  39244: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei,
-      g: () => Ri,
-      i: () => Wi,
-      m: () => Ii,
-      q: () => Gi,
-      s: () => vi,
-      u: () => li,
-      v: () => mi
+  39304: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => kt,
+      f: () => St,
+      g: () => Nt,
+      i: () => Dt,
+      j: () => Yt,
+      l: () => dt,
+      o: () => Lt,
+      q: () => gt
     });
-    const ei = {
+    const kt = {
         opacity: {
           min: 5,
           max: 100,
@@ -2473,7 +2473,7 @@ export const modules = {
           step: 1
         }
       },
-      Ri = Object.freeze({
+      St = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -2494,114 +2494,114 @@ export const modules = {
         forGuns: !1
       });
 
-    function Wi(ii, ui) {
-      var Ui;
+    function Nt(tt, rt) {
+      var Bt;
       const {
-        min: Wi,
-        max: mi,
-        step: li
-      } = ei[ii];
-      if (!Number.isFinite(ui)) return Ri[ii];
-      const Gi = (null !== (Ui = String(li).split(".")[1]) && void 0 !== Ui ? Ui : "").length,
-        Ii = Number((Math.round(ui / li) * li).toFixed(Gi));
-      return Math.min(mi, Math.max(Wi, Ii))
+        min: Nt,
+        max: gt,
+        step: Lt
+      } = kt[tt];
+      if (!Number.isFinite(rt)) return St[tt];
+      const Yt = (null !== (Bt = String(Lt).split(".")[1]) && void 0 !== Bt ? Bt : "").length,
+        Dt = Number((Math.round(rt / Lt) * Lt).toFixed(Yt));
+      return Math.min(gt, Math.max(Nt, Dt))
     }
 
-    function mi(ii, ui, Ui) {
-      const ei = "number" === typeof Ui ? Wi(ui, Ui) : Ui;
+    function gt(tt, rt, Bt) {
+      const kt = "number" === typeof Bt ? Nt(rt, Bt) : Bt;
       return {
-        ...ii,
-        [ui]: ei
+        ...tt,
+        [rt]: kt
       }
     }
 
-    function li(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Ri).every((ei => Ui.includes(ei) || ii[ei] === ui[ei]))
+    function Lt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(St).every((kt => Bt.includes(kt) || tt[kt] === rt[kt]))
     }
 
-    function Gi(ii) {
-      return li(ii, Ri)
+    function Yt(tt) {
+      return Lt(tt, St)
     }
 
-    function Ii(ii) {
-      return `#${ii.toString(16).padStart(6,"0")}`
+    function Dt(tt) {
+      return `#${tt.toString(16).padStart(6,"0")}`
     }
 
-    function vi(ii) {
-      const ui = /^#?([0-9a-f]{6})$/i.exec(ii.trim());
-      return ui ? parseInt(ui[1], 16) : null
+    function dt(tt) {
+      const rt = /^#?([0-9a-f]{6})$/i.exec(tt.trim());
+      return rt ? parseInt(rt[1], 16) : null
     }
   },
-  39267: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => vi,
-      f: () => Si,
-      h: () => Pi,
-      k: () => Di
+  39313: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => dt,
+      f: () => xt,
+      g: () => nt,
+      i: () => Ut
     });
-    var ei = Ui(80),
-      Ri = Ui(45),
-      Wi = Ui(39258),
-      mi = Ui(39244);
-    const li = "crosshairCode";
-    let Gi = null;
-    const Ii = new Set;
+    var kt = Bt(69),
+      St = Bt(31),
+      Nt = Bt(39311),
+      gt = Bt(39304);
+    const Lt = "crosshairCode";
+    let Yt = null;
+    const Dt = new Set;
 
-    function vi() {
-      if (null === Gi) {
-        var ii;
-        const ui = Ri.i.getItem(li);
-        Gi = null !== (ii = "string" === typeof ui ? (0, Wi.e)(ui) : null) && void 0 !== ii ? ii : mi.g
+    function dt() {
+      if (null === Yt) {
+        var tt;
+        const rt = St.i.getItem(Lt);
+        Yt = null !== (tt = "string" === typeof rt ? (0, Nt.d)(rt) : null) && void 0 !== tt ? tt : gt.f
       }
-      return Gi
+      return Yt
     }
 
-    function Si(ii) {
-      Gi = ii, (0, mi.q)(ii) ? Ri.i.removeItem(li) : Ri.i.setItem(li, (0, Wi.g)(ii));
-      for (const ui of Ii) ui()
+    function xt(tt) {
+      Yt = tt, (0, gt.j)(tt) ? St.i.removeItem(Lt) : St.i.setItem(Lt, (0, Nt.f)(tt));
+      for (const rt of Dt) rt()
     }
 
-    function Pi(ii) {
-      return Ii.add(ii), () => {
-        Ii.delete(ii)
+    function nt(tt) {
+      return Dt.add(tt), () => {
+        Dt.delete(tt)
       }
     }
 
-    function Di() {
-      const [ii, ui] = (0, ei.useState)(vi);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          ui(vi())
+    function Ut() {
+      const [tt, rt] = (0, kt.useState)(dt);
+      return (0, kt.useEffect)((() => {
+        const tt = () => {
+          rt(dt())
         };
-        return ii(), Pi(ii)
-      }), []), ii
+        return tt(), nt(tt)
+      }), []), tt
     }
   },
-  39201: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return ui || "hotbar" !== ii
+  39265: (tt, rt, Bt) => {
+    function kt(tt, rt) {
+      return rt || "hotbar" !== tt
     }
 
-    function Ri(ii, ui) {
-      const Ui = ii.hudInfoPosition;
-      return null !== Ui && ei(Ui, ui) ? Ui : "bottomLeft"
+    function St(tt, rt) {
+      const Bt = tt.hudInfoPosition;
+      return null !== Bt && kt(Bt, rt) ? Bt : "bottomLeft"
     }
-    Ui.d(ui, {
-      b: () => ei,
-      c: () => Ri
+    Bt.d(rt, {
+      c: () => kt,
+      e: () => St
     })
   },
-  39089: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi,
-      f: () => li,
-      h: () => Wi,
-      l: () => Gi
+  39149: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => gt,
+      h: () => Lt,
+      k: () => Nt,
+      o: () => Yt
     });
-    var ei = Ui(80),
-      Ri = Ui(96);
-    const Wi = (0, ei.createContext)({
+    var kt = Bt(69),
+      St = Bt(91);
+    const Nt = (0, kt.createContext)({
         page: null,
         tabs: null,
         body: {
@@ -2609,420 +2609,420 @@ export const modules = {
         },
         pageTabs: !1
       }),
-      mi = (0, ei.createContext)((() => {
+      gt = (0, kt.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        children: ui
-      } = ii;
-      const Ui = (0, ei.useContext)(Wi).page;
-      return null === Ui ? null : (0, Ri.createPortal)(ui, Ui)
+        children: rt
+      } = tt;
+      const Bt = (0, kt.useContext)(Nt).page;
+      return null === Bt ? null : (0, St.createPortal)(rt, Bt)
     }
 
-    function Gi(ii) {
-      const ui = (0, ei.useContext)(mi);
-      (0, ei.useLayoutEffect)((() => {
-        if (ii) return ui((ii => ii + 1)), () => {
-          ui((ii => ii - 1))
+    function Yt(tt) {
+      const rt = (0, kt.useContext)(gt);
+      (0, kt.useLayoutEffect)((() => {
+        if (tt) return rt((tt => tt + 1)), () => {
+          rt((tt => tt - 1))
         }
-      }), [ii, ui])
+      }), [tt, rt])
     }
   },
-  39107: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi
+  39169: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Nt
     });
-    var ei = Ui(1845),
-      Ri = Ui(1366);
+    var kt = Bt(1815),
+      St = Bt(1338);
 
-    function Wi(ii) {
+    function Nt(tt) {
       let {
-        icon: ui
-      } = ii;
-      return "string" === typeof ui ? (0, Ri.jsx)(ei.e, {
-        name: ui
-      }) : (0, Ri.jsx)(ui, {})
+        icon: rt
+      } = tt;
+      return "string" === typeof rt ? (0, St.jsx)(kt.b, {
+        name: rt
+      }) : (0, St.jsx)(rt, {})
     }
   },
-  10719: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      f: () => Si
+  10700: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      d: () => xt
     });
-    var ei = Ui(80);
-    const Ri = "data-tab-swipe-ignore",
-      Wi = {
-        [Ri]: ""
+    var kt = Bt(69);
+    const St = "data-tab-swipe-ignore",
+      Nt = {
+        [St]: ""
       },
-      mi = 60,
-      li = 2.5,
-      Gi = 700,
-      Ii = 24,
-      vi = `input, textarea, select, [contenteditable], [${Ri}]`;
+      gt = 60,
+      Lt = 2.5,
+      Yt = 700,
+      Dt = 24,
+      dt = `input, textarea, select, [contenteditable], [${St}]`;
 
-    function Si(ii, ui, Ui) {
-      const Ri = (0, ei.useRef)(Ui);
-      Ri.current = Ui, (0, ei.useEffect)((() => {
-        const Ui = ii.current;
-        if (!ui || null === Ui) return;
-        let ei = null;
-        const Wi = ii => {
-            ei = null;
-            const ui = ii.touches[0];
-            1 !== ii.touches.length || !(ii.target instanceof Element) || ui.clientX < Ii || ui.clientX > window.innerWidth - Ii || null !== ii.target.closest(vi) || (ei = {
-              x: ui.clientX,
-              y: ui.clientY,
-              time: ii.timeStamp,
-              target: ii.target
+    function xt(tt, rt, Bt) {
+      const St = (0, kt.useRef)(Bt);
+      St.current = Bt, (0, kt.useEffect)((() => {
+        const Bt = tt.current;
+        if (!rt || null === Bt) return;
+        let kt = null;
+        const Nt = tt => {
+            kt = null;
+            const rt = tt.touches[0];
+            1 !== tt.touches.length || !(tt.target instanceof Element) || rt.clientX < Dt || rt.clientX > window.innerWidth - Dt || null !== tt.target.closest(dt) || (kt = {
+              x: rt.clientX,
+              y: rt.clientY,
+              time: tt.timeStamp,
+              target: tt.target
             })
           },
-          Si = ii => {
-            const ui = ei;
-            if (ei = null, null === ui || ii.touches.length > 0 || ii.timeStamp - ui.time > Gi) return;
-            const Wi = ii.changedTouches[0],
-              Ii = Wi.clientX - ui.x,
-              vi = Wi.clientY - ui.y;
-            Math.abs(Ii) >= mi && Math.abs(Ii) >= li * Math.abs(vi) && ! function(ii, ui) {
-              for (let Ui = ii; null !== Ui && Ui !== ui; Ui = Ui.parentElement)
-                if (Ui.scrollWidth > Ui.clientWidth + 1) {
-                  const ii = getComputedStyle(Ui).overflowX;
-                  if ("auto" === ii || "scroll" === ii) return !0
+          xt = tt => {
+            const rt = kt;
+            if (kt = null, null === rt || tt.touches.length > 0 || tt.timeStamp - rt.time > Yt) return;
+            const Nt = tt.changedTouches[0],
+              Dt = Nt.clientX - rt.x,
+              dt = Nt.clientY - rt.y;
+            Math.abs(Dt) >= gt && Math.abs(Dt) >= Lt * Math.abs(dt) && ! function(tt, rt) {
+              for (let Bt = tt; null !== Bt && Bt !== rt; Bt = Bt.parentElement)
+                if (Bt.scrollWidth > Bt.clientWidth + 1) {
+                  const tt = getComputedStyle(Bt).overflowX;
+                  if ("auto" === tt || "scroll" === tt) return !0
                 } return !1
-            }(ui.target, Ui) && Ri.current(Ii < 0 ? 1 : -1)
+            }(rt.target, Bt) && St.current(Dt < 0 ? 1 : -1)
           },
-          Pi = () => {
-            ei = null
+          nt = () => {
+            kt = null
           };
-        return Ui.addEventListener("touchstart", Wi, {
+        return Bt.addEventListener("touchstart", Nt, {
           passive: !0
-        }), Ui.addEventListener("touchend", Si, {
+        }), Bt.addEventListener("touchend", xt, {
           passive: !0
-        }), Ui.addEventListener("touchcancel", Pi, {
+        }), Bt.addEventListener("touchcancel", nt, {
           passive: !0
         }), () => {
-          Ui.removeEventListener("touchstart", Wi), Ui.removeEventListener("touchend", Si), Ui.removeEventListener("touchcancel", Pi)
+          Bt.removeEventListener("touchstart", Nt), Bt.removeEventListener("touchend", xt), Bt.removeEventListener("touchcancel", nt)
         }
-      }), [ii, ui])
+      }), [tt, rt])
     }
   },
-  39190: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      g: () => ei
+  39254: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      d: () => kt
     });
-    const ei = "image/jpeg",
-      Ri = "jpg"
+    const kt = "image/jpeg",
+      St = "jpg"
   },
-  39196: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi,
-      e: () => Ii,
-      h: () => vi
+  39263: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt,
+      e: () => Dt,
+      i: () => dt
     });
-    var ei = Ui(2319),
-      Ri = Ui(6521),
-      Wi = Ui(121),
-      mi = Ui(2373),
-      li = Ui(39190);
+    var kt = Bt(2256),
+      St = Bt(6360),
+      Nt = Bt(112),
+      gt = Bt(2329),
+      Lt = Bt(39254);
 
-    function Gi() {
-      return !(0, Wi.isMobileApp)() || ei.appBridge.supports("photos")
+    function Yt() {
+      return !(0, Nt.isMobileApp)() || kt.appBridge.supports("photos")
     }
-    async function Ii(ii) {
-      var ui, Ui;
-      if ((0, Wi.isMobileApp)()) {
+    async function Dt(tt) {
+      var rt, Bt;
+      if ((0, Nt.isMobileApp)()) {
         const {
-          saved: ui
-        } = await ei.appBridge.request("photos.save", {
-          data: await (0, Ri.f)(ii),
-          mimeType: li.g
+          saved: rt
+        } = await kt.appBridge.request("photos.save", {
+          data: await (0, St.i)(tt),
+          mimeType: Lt.d
         });
-        return ui ? "saved" : "denied"
+        return rt ? "saved" : "denied"
       }
-      return (0, Wi.isIOS)() && null !== (ui = (Ui = navigator).canShare) && void 0 !== ui && ui.call(Ui, {
-        files: [ii]
-      }) ? vi(ii) : ((0, mi.c)(ii, ii.name), "saved")
+      return (0, Nt.isIOS)() && null !== (rt = (Bt = navigator).canShare) && void 0 !== rt && rt.call(Bt, {
+        files: [tt]
+      }) ? dt(tt) : ((0, gt.d)(tt, tt.name), "saved")
     }
-    async function vi(ii) {
+    async function dt(tt) {
       try {
         return await navigator.share({
-          files: [ii]
+          files: [tt]
         }), "shared"
-      } catch (ui) {
-        if (ui instanceof DOMException && "AbortError" === ui.name) return "YU";
-        if (ui instanceof DOMException && "NotAllowedError" === ui.name) return "needsTap";
-        throw ui
+      } catch (rt) {
+        if (rt instanceof DOMException && "AbortError" === rt.name) return "PB";
+        if (rt instanceof DOMException && "NotAllowedError" === rt.name) return "needsTap";
+        throw rt
       }
     }
   },
-  39186: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Zi,
-      e: () => Xi,
-      h: () => Qi,
-      l: () => zi
+  39250: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Mt,
+      f: () => it,
+      i: () => Wt,
+      m: () => ft
     });
-    var ei = Ui(22),
-      Ri = Ui(39134),
-      Wi = Ui(2190),
-      mi = Ui(13329);
-    const li = 64,
-      Gi = 8;
-    async function Ii(ii) {
+    var kt = Bt(13),
+      St = Bt(39191),
+      Nt = Bt(2127),
+      gt = Bt(13226);
+    const Lt = 64,
+      Yt = 8;
+    async function Dt(tt) {
       try {
-        const ui = await createImageBitmap(ii, {
-          resizeWidth: li,
-          resizeHeight: li,
+        const rt = await createImageBitmap(tt, {
+          resizeWidth: Lt,
+          resizeHeight: Lt,
           resizeQuality: "high"
         });
         try {
-          const ii = document.createElement("canvas");
-          ii.width = li, ii.height = li;
-          const Ui = ii.getContext("2d", {
+          const tt = document.createElement("canvas");
+          tt.width = Lt, tt.height = Lt;
+          const Bt = tt.getContext("2d", {
             willReadFrequently: !0
           });
-          return Ui.drawImage(ui, 0, 0, li, li),
-            function(ii) {
-              for (let ui = 0; ui < ii.length; ui += 4)
-                if (ii[ui] > Gi || ii[ui + 1] > Gi || ii[ui + 2] > Gi) return !1;
+          return Bt.drawImage(rt, 0, 0, Lt, Lt),
+            function(tt) {
+              for (let rt = 0; rt < tt.length; rt += 4)
+                if (tt[rt] > Yt || tt[rt + 1] > Yt || tt[rt + 2] > Yt) return !1;
               return !0
-            }(Ui.getImageData(0, 0, li, li).data)
+            }(Bt.getImageData(0, 0, Lt, Lt).data)
         } finally {
-          ui.close()
+          rt.close()
         }
-      } catch (ui) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", ui), !1
+      } catch (rt) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", rt), !1
       }
     }
-    var vi = Ui(39190);
-    const Si = 8294400,
-      Pi = .92,
-      Di = 3;
-    class Zi extends Error {
-      constructor(ii) {
-        super(`The photo came out blank ${ii} times`), this.name = "BlankPhotoError"
+    var dt = Bt(39254);
+    const xt = 8294400,
+      nt = .92,
+      Ut = 3;
+    class Mt extends Error {
+      constructor(tt) {
+        super(`The photo came out blank ${tt} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Xi() {
-      (0, Wi.e)(), ei.c.set({
+    function it() {
+      (0, Nt.f)(), kt.e.set({
         screenshotMode: !0
       })
     }
 
-    function Qi() {
-      ei.c.set({
+    function Wt() {
+      kt.e.set({
         screenshotMode: !1
       })
     }
-    async function zi() {
-      const ii = performance.now(),
-        ui = await async function(ii, ui) {
-          let Ui = 0;
-          for (; Ui < Di;) {
-            let Ri;
+    async function ft() {
+      const tt = performance.now(),
+        rt = await async function(tt, rt) {
+          let Bt = 0;
+          for (; Bt < Ut;) {
+            let St;
             try {
-              Ri = await ii()
-            } catch (ei) {
-              if (0 === Ui) throw ei;
+              St = await tt()
+            } catch (kt) {
+              if (0 === Bt) throw kt;
               return {
                 outcome: "failed",
-                error: ei,
-                blanks: Ui
+                error: kt,
+                blanks: Bt
               }
             }
-            if (!await ui(Ri)) return {
+            if (!await rt(St)) return {
               outcome: "saved",
-              blob: Ri,
-              blanks: Ui
+              blob: St,
+              blanks: Bt
             };
-            Ui++
+            Bt++
           }
           return {
             outcome: "refused",
-            blanks: Ui
+            blanks: Bt
           }
         }((async () => {
           const {
-            width: ii,
-            height: ui,
-            scale: Ui
-          } = function(ii, ui, Ui) {
-            const ei = Math.max(1, ii),
-              Ri = Math.max(1, ui),
-              Wi = Math.min(Math.max(1, Ui), Math.sqrt(Si / (ei * Ri)));
+            width: tt,
+            height: rt,
+            scale: Bt
+          } = function(tt, rt, Bt) {
+            const kt = Math.max(1, tt),
+              St = Math.max(1, rt),
+              Nt = Math.min(Math.max(1, Bt), Math.sqrt(xt / (kt * St)));
             return {
-              width: Math.round(ei * Wi),
-              height: Math.round(Ri * Wi),
-              scale: Wi
+              width: Math.round(kt * Nt),
+              height: Math.round(St * Nt),
+              scale: Nt
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await Ri.devTools.capturePhoto(ii, ui, {
-            scale: Ui,
-            type: vi.g,
-            quality: Pi
+          return (await St.devTools.capturePhoto(tt, rt, {
+            scale: Bt,
+            type: dt.d,
+            quality: nt
           })).blob
-        }), Ii);
-      if (ui.blanks > 0) {
-        const ei = (0, mi.d)();
-        Ui.e(353).then((() => Ui(44543))).then((Ui => {
+        }), Dt);
+      if (rt.blanks > 0) {
+        const kt = (0, gt.d)();
+        Bt.e(353).then((() => Bt(44571))).then((Bt => {
           let {
-            reportBlankPhoto: Ri
-          } = Ui;
-          Ri(ui.blanks, ui.outcome, ii, ei)
-        })).catch((ii => {
-          console.warn("Screenshot mode: couldn't report a blank photo", ii)
+            reportBlankPhoto: St
+          } = Bt;
+          St(rt.blanks, rt.outcome, tt, kt)
+        })).catch((tt => {
+          console.warn("Screenshot mode: couldn't report a blank photo", tt)
         }))
       }
-      switch (ui.outcome) {
+      switch (rt.outcome) {
         case "saved":
-          return new File([ui.blob], function(ii) {
-            const ui = ii => String(ii).padStart(2, "0"),
-              Ui = `${ii.getFullYear()}${ui(ii.getMonth()+1)}${ui(ii.getDate())}`,
-              ei = `${ui(ii.getHours())}${ui(ii.getMinutes())}${ui(ii.getSeconds())}`;
-            return `bloxd-${Ui}-${ei}.${vi.e}`
+          return new File([rt.blob], function(tt) {
+            const rt = tt => String(tt).padStart(2, "0"),
+              Bt = `${tt.getFullYear()}${rt(tt.getMonth()+1)}${rt(tt.getDate())}`,
+              kt = `${rt(tt.getHours())}${rt(tt.getMinutes())}${rt(tt.getSeconds())}`;
+            return `bloxd-${Bt}-${kt}.${dt.b}`
           }(new Date), {
-            type: vi.g
+            type: dt.d
           });
         case "refused":
-          throw new Zi(ui.blanks);
+          throw new Mt(rt.blanks);
         case "failed":
-          throw ui.error
+          throw rt.error
       }
     }
   },
-  39322: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      i: () => Wi,
-      l: () => Ri,
-      n: () => Gi,
-      o: () => mi
+  39367: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Lt,
+      c: () => Nt,
+      d: () => St,
+      f: () => Yt,
+      j: () => gt
     });
-    var ei = Ui(458);
+    var kt = Bt(467);
 
-    function Ri(ii, ui) {
-      return !(0, ei.C)(ui) && !(0, ei.C)(ii) && ui in ii
+    function St(tt, rt) {
+      return !(0, kt.D)(rt) && !(0, kt.D)(tt) && rt in tt
     }
 
-    function Wi(ii, ui, Ui) {
-      var Ri, Wi;
-      return (isNaN(Ui) || (0, ei.C)(ui.currency) || !(0, ei.C)(ii) && ui.currency in ii && Ui <= ii[ui.currency].amount) && (null === (Ri = ui.canBuy) || void 0 === Ri || Ri) && !(null !== (Wi = ui.hidden) && void 0 !== Wi && Wi)
+    function Nt(tt, rt, Bt) {
+      var St, Nt;
+      return (isNaN(Bt) || (0, kt.D)(rt.currency) || !(0, kt.D)(tt) && rt.currency in tt && Bt <= tt[rt.currency].amount) && (null === (St = rt.canBuy) || void 0 === St || St) && !(null !== (Nt = rt.hidden) && void 0 !== Nt && Nt)
     }
 
-    function mi(ii) {
-      return ii ? Object.keys(ii).sort(((ui, Ui) => {
-        var ei, Ri, Wi, mi;
-        const li = (null !== (ei = null === (Ri = ii[Ui]) || void 0 === Ri ? void 0 : Ri.sortPriority) && void 0 !== ei ? ei : 0) - (null !== (Wi = null === (mi = ii[ui]) || void 0 === mi ? void 0 : mi.sortPriority) && void 0 !== Wi ? Wi : 0);
-        return 0 !== li ? li : ui.localeCompare(Ui)
+    function gt(tt) {
+      return tt ? Object.keys(tt).sort(((rt, Bt) => {
+        var kt, St, Nt, gt;
+        const Lt = (null !== (kt = null === (St = tt[Bt]) || void 0 === St ? void 0 : St.sortPriority) && void 0 !== kt ? kt : 0) - (null !== (Nt = null === (gt = tt[rt]) || void 0 === gt ? void 0 : gt.sortPriority) && void 0 !== Nt ? Nt : 0);
+        return 0 !== Lt ? Lt : rt.localeCompare(Bt)
       })) : []
     }
-    const li = 3e3,
-      Gi = "openShopOnCategory"
+    const Lt = 3e3,
+      Yt = "openShopOnCategory"
   },
-  39181: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Si,
-      g: () => Pi,
-      i: () => vi,
-      l: () => Zi
+  39244: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => xt,
+      g: () => nt,
+      k: () => dt,
+      o: () => Mt
     });
-    var ei = Ui(80),
-      Ri = Ui(5934),
-      Wi = Ui(22),
-      mi = Ui(2616),
-      li = Ui(1755),
-      Gi = Ui(1796),
-      Ii = Ui(1928);
+    var kt = Bt(69),
+      St = Bt(5806),
+      Nt = Bt(13),
+      gt = Bt(2571),
+      Lt = Bt(1745),
+      Yt = Bt(1776),
+      Dt = Bt(1895);
 
-    function vi() {
-      const [ii, ui] = (0, ei.useState)(li.v);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          ui((0, li.v)())
+    function dt() {
+      const [tt, rt] = (0, kt.useState)(Lt.E);
+      return (0, kt.useEffect)((() => {
+        const tt = () => {
+          rt((0, Lt.E)())
         };
-        return ii(), (0, Gi.g)(ii)
-      }), []), ii
+        return tt(), (0, Yt.h)(tt)
+      }), []), tt
     }
 
-    function Si() {
-      return null === (0, li.v)() && Wi.c.get("clientEscMenuOptions").showChat
+    function xt() {
+      return null === (0, Lt.E)() && Nt.e.get("clientEscMenuOptions").showChat
     }
 
-    function Pi() {
-      return (0, Wi.j)(["clientEscMenuOptions"]), vi(), Si()
+    function nt() {
+      return (0, Nt.j)(["clientEscMenuOptions"]), dt(), xt()
     }
 
-    function Di(ii) {
-      mi.gameBridge.send("setServerCookie", {
-        key: Ri.e,
-        value: String(ii)
+    function Ut(tt) {
+      gt.gameBridge.send("setServerCookie", {
+        key: St.e,
+        value: String(tt)
       })
     }
 
-    function Zi() {
-      const ii = !Pi();
-      (0, ei.useEffect)((() => {
-        Di(ii)
-      }), [ii]), (0, Ii.h)("gameConnectionResumed", (() => {
-        Di(ii)
+    function Mt() {
+      const tt = !nt();
+      (0, kt.useEffect)((() => {
+        Ut(tt)
+      }), [tt]), (0, Dt.e)("gameConnectionResumed", (() => {
+        Ut(tt)
       }))
     }
   },
-  39503: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi,
-      f: () => li
+  39539: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt,
+      f: () => Lt
     });
-    var ei = Ui(80),
-      Ri = Ui(7877),
-      Wi = Ui(121),
-      mi = Ui(2659);
+    var kt = Bt(69),
+      St = Bt(7829),
+      Nt = Bt(112),
+      gt = Bt(2625);
 
-    function li(ii, ui, Ui, mi) {
-      (0, ei.useEffect)((() => {
-        var ei;
-        const li = (0, Ri.b)();
-        if (!ui || null === li || (0, Wi.isMobileApp)()) return;
-        const Gi = null === (ei = ii.current) || void 0 === ei ? void 0 : ei.querySelector(Ui);
-        return Gi ? li(Gi, mi) : void 0
-      }), [ii, ui, Ui, mi])
+    function Lt(tt, rt, Bt, gt) {
+      (0, kt.useEffect)((() => {
+        var kt;
+        const Lt = (0, St.d)();
+        if (!rt || null === Lt || (0, Nt.isMobileApp)()) return;
+        const Yt = null === (kt = tt.current) || void 0 === kt ? void 0 : kt.querySelector(Bt);
+        return Yt ? Lt(Yt, gt) : void 0
+      }), [tt, rt, Bt, gt])
     }
 
-    function Gi(ii) {
-      const ui = (0, ei.useRef)(null);
-      return li(ui, ii, ".InvenBody", (0, mi.i)("inventory", (ii => null !== ii.chest)) ? "chest" : "inventory"), ui
+    function Yt(tt) {
+      const rt = (0, kt.useRef)(null);
+      return Lt(rt, tt, ".InvenBody", (0, gt.e)("inventory", (tt => null !== tt.chest)) ? "chest" : "inventory"), rt
     }
   },
-  13130: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      e: () => ei
+  13010: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => St,
+      e: () => kt
     });
-    const ei = "controllerOpenKeyboard",
-      Ri = "controllerKeyboardVisible"
+    const kt = "controllerOpenKeyboard",
+      St = "controllerKeyboardVisible"
   },
-  13265: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => zi,
-      e: () => Oi,
-      i: () => si,
-      l: () => di,
-      m: () => ti,
-      n: () => Ti
+  13164: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => ft,
+      c: () => Qt,
+      e: () => Xt,
+      i: () => Zt,
+      j: () => wt,
+      l: () => ht
     });
-    var ei = Ui(171),
-      Ri = Ui(80),
-      Wi = Ui(1928),
-      mi = Ui(1470),
-      li = Ui(31),
-      Gi = Ui(45),
-      Ii = Ui(13258);
-    const vi = "quickChatPhrases",
-      Si = "quickChatCustomPhrasesChanged",
-      Pi = {
+    var kt = Bt(155),
+      St = Bt(69),
+      Nt = Bt(1895),
+      gt = Bt(1452),
+      Lt = Bt(19),
+      Yt = Bt(31),
+      Dt = Bt(13155);
+    const dt = "quickChatPhrases",
+      xt = "quickChatCustomPhrasesChanged",
+      nt = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -3032,148 +3032,148 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      Di = ii => {
-        if ("string" !== typeof ii) return null;
-        const ui = ii.trim().slice(0, ei.Pc).trim();
-        return "" === ui || ui.startsWith("/") ? null : ui
+      Ut = tt => {
+        if ("string" !== typeof tt) return null;
+        const rt = tt.trim().slice(0, kt.Dc).trim();
+        return "" === rt || rt.startsWith("/") ? null : rt
       },
-      Zi = ii => {
-        const ui = {};
-        if (!Array.isArray(ii)) return ui;
-        for (const Ui of ii) {
-          if (!Array.isArray(Ui)) continue;
-          const ii = Ii.g.find((ii => Pi[ii] === Ui[0])),
-            ei = Di(Ui[1]);
-          void 0 !== ii && null !== ei && (ui[ii] = ei)
+      Mt = tt => {
+        const rt = {};
+        if (!Array.isArray(tt)) return rt;
+        for (const Bt of tt) {
+          if (!Array.isArray(Bt)) continue;
+          const tt = Dt.f.find((tt => nt[tt] === Bt[0])),
+            kt = Ut(Bt[1]);
+          void 0 !== tt && null !== kt && (rt[tt] = kt)
         }
-        return ui
+        return rt
       };
-    let Xi = Zi(Gi.i.getItem(vi));
-    const Qi = () => {
-      Xi = Zi(Gi.i.getItem(vi))
+    let it = Mt(Yt.i.getItem(dt));
+    const Wt = () => {
+      it = Mt(Yt.i.getItem(dt))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (ii => {
-      ii.key !== Gi.i.userKeyToStorageKey(vi) && null !== ii.key || (Qi(), li.h.dS(Si, Xi))
+    "undefined" !== typeof window && window.addEventListener("storage", (tt => {
+      tt.key !== Yt.i.userKeyToStorageKey(dt) && null !== tt.key || (Wt(), Lt.g.Fx(xt, it))
     }));
-    const zi = () => Xi,
-      Yi = ii => {
-        Xi = ii;
-        const ui = (ii => Ii.g.flatMap((ui => {
-          const Ui = ii[ui];
-          return void 0 === Ui ? [] : [
-            [Pi[ui], Ui]
+    const ft = () => it,
+      Kt = tt => {
+        it = tt;
+        const rt = (tt => Dt.f.flatMap((rt => {
+          const Bt = tt[rt];
+          return void 0 === Bt ? [] : [
+            [nt[rt], Bt]
           ]
-        })))(ii);
-        0 === ui.length ? Gi.i.removeItem(vi) : Gi.i.setItem(vi, ui), li.h.dS(Si, ii)
+        })))(tt);
+        0 === rt.length ? Yt.i.removeItem(dt) : Yt.i.setItem(dt, rt), Lt.g.Fx(xt, tt)
       },
-      di = (ii, ui, Ui) => {
-        const ei = Di(ui),
-          Ri = {
-            ...Xi
+      Zt = (tt, rt, Bt) => {
+        const kt = Ut(rt),
+          St = {
+            ...it
           };
-        null === ei || ei === Ui ? delete Ri[ii] : Ri[ii] = ei, Ri[ii] !== Xi[ii] && Yi(Ri)
+        null === kt || kt === Bt ? delete St[tt] : St[tt] = kt, St[tt] !== it[tt] && Kt(St)
       },
-      si = ii => {
-        if (void 0 !== Xi[ii]) {
-          const ui = {
-            ...Xi
+      Xt = tt => {
+        if (void 0 !== it[tt]) {
+          const rt = {
+            ...it
           };
-          delete ui[ii], Yi(ui)
+          delete rt[tt], Kt(rt)
         }
       },
-      Oi = () => {
-        Object.keys(Xi).length > 0 && Yi({})
+      Qt = () => {
+        Object.keys(it).length > 0 && Kt({})
       },
-      ti = () => (0, Wi.i)(Si, Xi),
-      Ti = () => {
+      wt = () => (0, Nt.g)(xt, it),
+      ht = () => {
         const {
-          t: ii
-        } = (0, mi.H)(), ui = ti();
-        return (0, Ri.useMemo)((() => Ii.g.map((Ui => {
-          var ei;
-          return null !== (ei = ui[Ui]) && void 0 !== ei ? ei : ii(Ui)
-        }))), [ii, ui])
+          t: tt
+        } = (0, gt.B)(), rt = wt();
+        return (0, St.useMemo)((() => Dt.f.map((Bt => {
+          var kt;
+          return null !== (kt = rt[Bt]) && void 0 !== kt ? kt : tt(Bt)
+        }))), [tt, rt])
       }
   },
-  13258: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      g: () => ei,
-      j: () => Ri
+  13155: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt,
+      f: () => kt,
+      h: () => St
     });
-    const ei = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const Ri = new class {
+    const kt = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const St = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(ii) {
-          return !(ii - this.lastSendMs < 2e3) && (this.lastSendMs = ii, !0)
+        claim(tt) {
+          return !(tt - this.lastSendMs < 2e3) && (this.lastSendMs = tt, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      Wi = (ii, ui, Ui) => {
-        if (!ii.startsWith("/")) return [];
-        const ei = [];
-        for (let Ri = ui.length - 1; Ri >= 0 && ei.length < Ui; Ri--) {
-          const Ui = ui[Ri].trim();
-          Ui.startsWith(ii) && Ui !== ii && !ei.includes(Ui) && ei.push(Ui)
+      Nt = (tt, rt, Bt) => {
+        if (!tt.startsWith("/")) return [];
+        const kt = [];
+        for (let St = rt.length - 1; St >= 0 && kt.length < Bt; St--) {
+          const Bt = rt[St].trim();
+          Bt.startsWith(tt) && Bt !== tt && !kt.includes(Bt) && kt.push(Bt)
         }
-        return ei
+        return kt
       }
   },
-  13363: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  13272: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt
     });
-    var ei = Ui(22),
-      Ri = Ui(3043),
-      Wi = Ui(1803),
-      mi = Ui(1859),
-      li = Ui(6975);
-    const Gi = async () => {
-      if ((0, mi.l)()) {
-        if (!0 !== await Wi.NotificationProvider.showPromptPopup({
+    var kt = Bt(13),
+      St = Bt(2991),
+      Nt = Bt(1781),
+      gt = Bt(1825),
+      Lt = Bt(6799);
+    const Yt = async () => {
+      if ((0, gt.j)()) {
+        if (!0 !== await Nt.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== ei.c.get("gameState")) return
+          }).getResult() || "inGame" !== kt.e.get("gameState")) return
       }
-      const ii = await (0, li.b)();
-      "stay" !== ii && "inGame" === ei.c.get("gameState") && ("save" === ii && (0, li.g)(), (0, Ri.e)())
+      const tt = await (0, Lt.d)();
+      "stay" !== tt && "inGame" === kt.e.get("gameState") && ("save" === tt && (0, Lt.i)(), (0, St.h)())
     }
   },
-  7877: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      d: () => Ri
+  7829: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Nt,
+      h: () => St
     });
-    let ei = null;
+    let kt = null;
 
-    function Ri(ii) {
-      ei = ii
+    function St(tt) {
+      kt = tt
     }
 
-    function Wi() {
-      return ei
+    function Nt() {
+      return kt
     }
   },
-  39140: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei
+  39197: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt
     });
-    const ei = new Set(["chunkBorders"])
+    const kt = new Set(["chunkBorders"])
   },
-  39134: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      coreDevTools: () => Ri,
-      devTools: () => Wi
+  39191: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      coreDevTools: () => St,
+      devTools: () => Nt
     });
-    var ei = Ui(1609);
-    const Ri = {
-      tools: Ui(39140).e,
+    var kt = Bt(1590);
+    const St = {
+      tools: Bt(39197).b,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -3187,84 +3187,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Wi = new class {
+    const Nt = new class {
       constructor() {
-        this.host = Ri
+        this.host = St
       }
-      setHost(ii) {
-        this.host = null !== ii && void 0 !== ii ? ii : Ri
+      setHost(tt) {
+        this.host = null !== tt && void 0 !== tt ? tt : St
       }
-      supports(ii) {
-        return this.host.tools.has(ii)
+      supports(tt) {
+        return this.host.tools.has(tt)
       }
-      downloadScene(ii, ui) {
-        return this.host.downloadScene(ii, ui)
+      downloadScene(tt, rt) {
+        return this.host.downloadScene(tt, rt)
       }
-      setAmbientLightIntensity(ii) {
-        return this.host.setAmbientLightIntensity(ii)
+      setAmbientLightIntensity(tt) {
+        return this.host.setAmbientLightIntensity(tt)
       }
-      capturePhoto(ii, ui, Ui) {
-        return this.host.capturePhoto(ii, ui, Ui)
+      capturePhoto(tt, rt, Bt) {
+        return this.host.capturePhoto(tt, rt, Bt)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, ei.eb)((() => {
-      Wi.setHost(Ri)
+    (0, kt.jb)((() => {
+      Nt.setHost(St)
     }))
   },
-  39391: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ii
+  39436: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt,
+      i: () => Dt
     });
-    var ei = Ui(2067),
-      Ri = Ui(4785);
+    var kt = Bt(2018),
+      St = Bt(4675);
 
-    function Wi(ii) {
-      var ui;
+    function Nt(tt) {
+      var rt;
       return {
-        ...Ri.e.store,
-        yaw: Ri.e.store.yaw + (null !== (ui = ei.b[ii].previewYaw) && void 0 !== ui ? ui : 0)
+        ...St.d.store,
+        yaw: St.d.store.yaw + (null !== (rt = kt.c[tt].previewYaw) && void 0 !== rt ? rt : 0)
       }
     }
 
-    function mi(ii, ui) {
-      ii instanceof Promise ? ii.then(ui).catch((ii => {
-        console.error("Couldn't open the preview", ii)
-      })) : ui(ii)
+    function gt(tt, rt) {
+      tt instanceof Promise ? tt.then(rt).catch((tt => {
+        console.error("Couldn't open the preview", tt)
+      })) : rt(tt)
     }
-    class li {
-      constructor(ii) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, mi(ii, (ii => {
-          this.closed ? ii.close() : (this.opened = ii, null !== this.size && ii.resize(this.size.width, this.size.height), null !== this.view && ii.show(this.view))
+    class Lt {
+      constructor(tt) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, gt(tt, (tt => {
+          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
         }))
       }
-      show(ii) {
-        var ui;
-        this.view = ii, null === (ui = this.opened) || void 0 === ui || ui.show(ii)
+      show(tt) {
+        var rt;
+        this.view = tt, null === (rt = this.opened) || void 0 === rt || rt.show(tt)
       }
-      resize(ii, ui) {
-        var Ui;
+      resize(tt, rt) {
+        var Bt;
         this.size = {
-          width: ii,
-          height: ui
-        }, null === (Ui = this.opened) || void 0 === Ui || Ui.resize(ii, ui)
+          width: tt,
+          height: rt
+        }, null === (Bt = this.opened) || void 0 === Bt || Bt.resize(tt, rt)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    class Gi {
-      constructor(ii) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ii).then((ii => ii.ready)), mi(ii, (ii => {
-          if (this.closed) ii.close();
+    class Yt {
+      constructor(tt) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), gt(tt, (tt => {
+          if (this.closed) tt.close();
           else {
-            this.opened = ii, null !== this.size && ii.resize(...this.size);
-            for (const [ui, Ui] of this.cosmetics) ii.setCosmetic(ui, Ui);
-            null !== this.armour && ii.setArmour(this.armour), this.still && ii.setStill(!0), this.sceneShown && ii.showScene(!0), this.parked && ii.setParked(!0)
+            this.opened = tt, null !== this.size && tt.resize(...this.size);
+            for (const [rt, Bt] of this.cosmetics) tt.setCosmetic(rt, Bt);
+            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.sceneShown && tt.showScene(!0), this.parked && tt.setParked(!0)
           }
         }))
       }
@@ -3272,85 +3272,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ii, ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui ? void 0 : ui.isReady()) && void 0 !== ii && ii
+        var tt, rt;
+        return null !== (tt = null === (rt = this.opened) || void 0 === rt ? void 0 : rt.isReady()) && void 0 !== tt && tt
       }
-      setCosmetic(ii, ui) {
-        var Ui;
-        this.cosmetics.set(ii, ui), null === (Ui = this.opened) || void 0 === Ui || Ui.setCosmetic(ii, ui)
+      setCosmetic(tt, rt) {
+        var Bt;
+        this.cosmetics.set(tt, rt), null === (Bt = this.opened) || void 0 === Bt || Bt.setCosmetic(tt, rt)
       }
-      setNametag(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setNametag(ii)
+      setNametag(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setNametag(tt)
       }
-      playEmote(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.playEmote(ii)
+      playEmote(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.playEmote(tt)
       }
-      setArmour(ii) {
-        var ui;
-        this.armour = ii, null === (ui = this.opened) || void 0 === ui || ui.setArmour(ii)
+      setArmour(tt) {
+        var rt;
+        this.armour = tt, null === (rt = this.opened) || void 0 === rt || rt.setArmour(tt)
       }
-      showScene(ii) {
-        var ui;
-        this.sceneShown = ii, null === (ui = this.opened) || void 0 === ui || ui.showScene(ii)
+      showScene(tt) {
+        var rt;
+        this.sceneShown = tt, null === (rt = this.opened) || void 0 === rt || rt.showScene(tt)
       }
-      setParked(ii) {
-        var ui;
-        this.parked = ii, null === (ui = this.opened) || void 0 === ui || ui.setParked(ii)
+      setParked(tt) {
+        var rt;
+        this.parked = tt, null === (rt = this.opened) || void 0 === rt || rt.setParked(tt)
       }
-      setStill(ii) {
-        var ui;
-        this.still = ii, null === (ui = this.opened) || void 0 === ui || ui.setStill(ii)
+      setStill(tt) {
+        var rt;
+        this.still = tt, null === (rt = this.opened) || void 0 === rt || rt.setStill(tt)
       }
-      setOrbit(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setOrbit(ii)
+      setOrbit(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setOrbit(tt)
       }
       resetCamera() {
-        var ii;
-        null === (ii = this.opened) || void 0 === ii || ii.resetCamera()
+        var tt;
+        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
       }
-      setZoom(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setZoom(ii)
+      setZoom(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setZoom(tt)
       }
-      async untilDrawn(ii) {
-        var ui;
-        await this.ready, await (null === (ui = this.opened) || void 0 === ui ? void 0 : ui.untilDrawn(ii))
+      async untilDrawn(tt) {
+        var rt;
+        await this.ready, await (null === (rt = this.opened) || void 0 === rt ? void 0 : rt.untilDrawn(tt))
       }
       async untilShown() {
-        var ii, ui;
-        await this.ready, await (null === (ii = this.opened) || void 0 === ii || null === (ui = ii.untilShown) || void 0 === ui ? void 0 : ui.call(ii))
+        var tt, rt;
+        await this.ready, await (null === (tt = this.opened) || void 0 === tt || null === (rt = tt.untilShown) || void 0 === rt ? void 0 : rt.call(tt))
       }
       drawWaitState() {
-        var ii, ui, Ui;
+        var tt, rt, Bt;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (ii = null === (ui = (Ui = this.opened).drawWaitState) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : {}
+        } : null !== (tt = null === (rt = (Bt = this.opened).drawWaitState) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : {}
       }
       cantDraw() {
-        var ii, ui, Ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui || null === (Ui = ui.cantDraw) || void 0 === Ui ? void 0 : Ui.call(ui)) && void 0 !== ii && ii
+        var tt, rt, Bt;
+        return null !== (tt = null === (rt = this.opened) || void 0 === rt || null === (Bt = rt.cantDraw) || void 0 === Bt ? void 0 : Bt.call(rt)) && void 0 !== tt && tt
       }
       resize() {
-        for (var ii, ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
-        this.size = Ui, null === (ii = this.opened) || void 0 === ii || ii.resize(...Ui)
+        for (var tt, rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
+        this.size = Bt, null === (tt = this.opened) || void 0 === tt || tt.resize(...Bt)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    const Ii = new class {
+    const Dt = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ii) {
-        this.host = ii
+      setHost(tt) {
+        this.host = tt
       }
-      setDefaultHost(ii) {
-        this.makeDefault = ii
+      setDefaultHost(tt) {
+        this.makeDefault = tt
       }
       hostNow() {
         return this.current()
@@ -3362,87 +3362,87 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ii) {
-        return new li(this.current().openMob(ii))
+      openMob(tt) {
+        return new Lt(this.current().openMob(tt))
       }
-      openPet(ii) {
-        return new li(this.current().openPet(ii))
+      openPet(tt) {
+        return new Lt(this.current().openPet(tt))
       }
-      openMobLineup(ii) {
-        return new li(this.current().openMobLineup(ii))
+      openMobLineup(tt) {
+        return new Lt(this.current().openMobLineup(tt))
       }
       client() {
         return this.current().client
       }
-      openCharacter(ii, ui) {
-        return new Gi(this.current().openCharacter(ii, ui))
+      openCharacter(tt, rt) {
+        return new Yt(this.current().openCharacter(tt, rt))
       }
     }
   },
-  39387: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei.c,
-      e: () => Wi,
-      i: () => ei.e
+  39432: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => kt.e,
+      e: () => Nt,
+      h: () => kt.i
     });
-    var ei = Ui(39391);
-    class Ri {
+    var kt = Bt(39436);
+    class St {
       constructor() {
         this.client = "wasm"
       }
-      open(ii) {
-        return Ui.e(231).then((() => Ui(13439))).then((ii => ii.loadWasmPreviews())).then((() => {
-          const ui = ei.e.hostNow();
-          if (ui === this) throw new Error("the wasm client's previews set no host");
-          return ii(ui)
+      open(tt) {
+        return Bt.e(231).then((() => Bt(13360))).then((tt => tt.loadWasmPreviews())).then((() => {
+          const rt = kt.i.hostNow();
+          if (rt === this) throw new Error("the wasm client's previews set no host");
+          return tt(rt)
         }))
       }
-      openMob(ii) {
-        return this.open((ui => ui.openMob(ii)))
+      openMob(tt) {
+        return this.open((rt => rt.openMob(tt)))
       }
-      openPet(ii) {
-        return this.open((ui => ui.openPet(ii)))
+      openPet(tt) {
+        return this.open((rt => rt.openPet(tt)))
       }
-      openMobLineup(ii) {
-        return this.open((ui => ui.openMobLineup(ii)))
+      openMobLineup(tt) {
+        return this.open((rt => rt.openMobLineup(tt)))
       }
-      openCharacter(ii, ui) {
-        return this.open((Ui => Ui.openCharacter(ii, ui)))
+      openCharacter(tt, rt) {
+        return this.open((Bt => Bt.openCharacter(tt, rt)))
       }
     }
 
-    function Wi(ii) {
-      return ei.e.openMobLineup(ii)
+    function Nt(tt) {
+      return kt.i.openMobLineup(tt)
     }
-    ei.e.setDefaultHost((() => new Ri))
+    kt.i.setDefaultHost((() => new St))
   },
-  39313: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      f: () => Wi
+  39358: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      e: () => Nt
     });
-    const ei = new Map;
+    const kt = new Map;
 
-    function Ri(ii) {
-      var ui;
-      return null === ii ? null : null !== (ui = ei.get(ii)) && void 0 !== ui ? ui : null
+    function St(tt) {
+      var rt;
+      return null === tt ? null : null !== (rt = kt.get(tt)) && void 0 !== rt ? rt : null
     }
 
-    function Wi(ii, ui) {
-      return ei.set(ii, ui), () => {
-        ei.get(ii) === ui && ei.delete(ii)
+    function Nt(tt, rt) {
+      return kt.set(tt, rt), () => {
+        kt.get(tt) === rt && kt.delete(tt)
       }
     }
   },
-  13405: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li,
-      h: () => Gi
+  13329: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Lt,
+      f: () => Yt
     });
-    var ei = Ui(22),
-      Ri = Ui(1771),
-      Wi = Ui(121);
-    const mi = {
+    var kt = Bt(13),
+      St = Bt(1759),
+      Nt = Bt(112);
+    const gt = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -3490,140 +3490,140 @@ export const modules = {
       }
     };
 
-    function li() {
-      return (0, Wi.isMobile)() && "function" === typeof navigator.vibrate
+    function Lt() {
+      return (0, Nt.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Gi = new class {
-      constructor(ii) {
-        this.deps = ii, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const Yt = new class {
+      constructor(tt) {
+        this.deps = tt, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(ii, ui) {
-        var Ui;
+      play(tt, rt) {
+        var Bt;
         if (!this.deps.enabled()) return;
-        const ei = mi[ii],
-          Ri = null !== ui && void 0 !== ui ? ui : ei.pattern;
-        if (null === Ri) return void console.warn("No vibration pattern for", ii);
-        const Wi = this.deps.now();
-        Wi - this.lastAnyAt < 40 && ei.priority < this.playingPriority || Wi - (null !== (Ui = this.lastAt.get(ii)) && void 0 !== Ui ? Ui : -1 / 0) < ei.minGapMs || Wi < this.playingUntil && ei.priority < this.playingPriority || (this.lastAt.set(ii, Wi), this.lastAnyAt = Wi, this.playingUntil = Wi + Ri.reduce(((ii, ui) => ii + ui), 0), this.playingPriority = ei.priority, this.deps.vibrate(Ri))
+        const kt = gt[tt],
+          St = null !== rt && void 0 !== rt ? rt : kt.pattern;
+        if (null === St) return void console.warn("No vibration pattern for", tt);
+        const Nt = this.deps.now();
+        Nt - this.lastAnyAt < 40 && kt.priority < this.playingPriority || Nt - (null !== (Bt = this.lastAt.get(tt)) && void 0 !== Bt ? Bt : -1 / 0) < kt.minGapMs || Nt < this.playingUntil && kt.priority < this.playingPriority || (this.lastAt.set(tt, Nt), this.lastAnyAt = Nt, this.playingUntil = Nt + St.reduce(((tt, rt) => tt + rt), 0), this.playingPriority = kt.priority, this.deps.vibrate(St))
       }
     }({
-      vibrate: ii => {
-        navigator.vibrate([...ii])
+      vibrate: tt => {
+        navigator.vibrate([...tt])
       },
       now: () => performance.now(),
-      enabled: () => li() && ei.c.get("isTouchScreen") && ei.c.get("clientEscMenuOptions").vibration && !(0, Ri.d)()
+      enabled: () => Lt() && kt.e.get("isTouchScreen") && kt.e.get("clientEscMenuOptions").vibration && !(0, St.e)()
     })
   },
-  13329: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi,
-      f: () => Ri
+  13226: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Nt,
+      g: () => St
     });
-    let ei = null;
+    let kt = null;
 
-    function Ri() {
-      ei = performance.now()
+    function St() {
+      kt = performance.now()
     }
 
-    function Wi() {
-      return ei
+    function Nt() {
+      return kt
     }
   },
-  8393: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return mi(ii, ui)
+  8344: (tt, rt, Bt) => {
+    function kt(tt, rt) {
+      return gt(tt, rt)
     }
 
-    function Ri(ii, ui) {
-      return mi(Wi(ii), Wi(ui))
+    function St(tt, rt) {
+      return gt(Nt(tt), Nt(rt))
     }
 
-    function Wi(ii) {
-      var ui, Ui, ei, Ri, Wi;
+    function Nt(tt) {
+      var rt, Bt, kt, St, Nt;
       return {
-        textureOverrides: null !== (ui = ii.textureOverrides) && void 0 !== ui ? ui : {},
-        modelOverrides: null !== (Ui = ii.modelOverrides) && void 0 !== Ui ? Ui : {},
-        skyBoxes: null !== (ei = ii.skyBoxes) && void 0 !== ei ? ei : {},
-        customCss: null !== (Ri = ii.customCss) && void 0 !== Ri ? Ri : {
+        textureOverrides: null !== (rt = tt.textureOverrides) && void 0 !== rt ? rt : {},
+        modelOverrides: null !== (Bt = tt.modelOverrides) && void 0 !== Bt ? Bt : {},
+        skyBoxes: null !== (kt = tt.skyBoxes) && void 0 !== kt ? kt : {},
+        customCss: null !== (St = tt.customCss) && void 0 !== St ? St : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Wi = ii.animations) && void 0 !== Wi ? Wi : {}
+        animations: null !== (Nt = tt.animations) && void 0 !== Nt ? Nt : {}
       }
     }
 
-    function mi(ii, ui) {
-      if (ii === ui) return !0;
-      if ("object" !== typeof ii || "object" !== typeof ui || null === ii || null === ui || Array.isArray(ii) !== Array.isArray(ui)) return !1;
-      const Ui = ii,
-        ei = ui,
-        Ri = Object.keys(Ui);
-      return Ri.length === Object.keys(ei).length && Ri.every((ii => Object.prototype.hasOwnProperty.call(ei, ii) && mi(Ui[ii], ei[ii])))
+    function gt(tt, rt) {
+      if (tt === rt) return !0;
+      if ("object" !== typeof tt || "object" !== typeof rt || null === tt || null === rt || Array.isArray(tt) !== Array.isArray(rt)) return !1;
+      const Bt = tt,
+        kt = rt,
+        St = Object.keys(Bt);
+      return St.length === Object.keys(kt).length && St.every((tt => Object.prototype.hasOwnProperty.call(kt, tt) && gt(Bt[tt], kt[tt])))
     }
-    Ui.d(ui, {
-      d: () => Ri,
-      g: () => ei
+    Bt.d(rt, {
+      b: () => St,
+      f: () => kt
     })
   },
-  8391: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      e: () => li
+  8341: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      d: () => Lt
     });
-    var ei = Ui(3057),
-      Ri = Ui(8393);
-    let Wi = null;
+    var kt = Bt(3013),
+      St = Bt(8344);
+    let Nt = null;
 
-    function mi(ii) {
-      Wi = {
-        pack: ii.metaData.id === ei.c ? null : ii
+    function gt(tt) {
+      Nt = {
+        pack: tt.metaData.id === kt.d ? null : tt
       }
     }
 
-    function li(ii) {
-      return !(null === Wi || !(0, Ri.g)(Wi.pack, ii)) && (Wi = null, !0)
+    function Lt(tt) {
+      return !(null === Nt || !(0, St.f)(Nt.pack, tt)) && (Nt = null, !0)
     }
   },
-  13250: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return !ii.hidden && (ui || !ii.isRewardedAd)
+  13146: (tt, rt, Bt) => {
+    function kt(tt, rt) {
+      return !tt.hidden && (rt || !tt.isRewardedAd)
     }
 
-    function Ri(ii) {
-      return "object" === typeof ii ? ii.option : ii
+    function St(tt) {
+      return "object" === typeof tt ? tt.option : tt
     }
 
-    function Wi(ii, ui) {
-      var Ui;
-      if ("dropdown" === (null === (Ui = ii.userInput) || void 0 === Ui ? void 0 : Ui.type) && "object" === typeof ii.userInput.dropdownOptions[0]) {
-        for (const Ui of ii.userInput.dropdownOptions)
-          if (Ri(Ui) === ui) return "object" === typeof Ui ? Ui.cost : ii.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", ii, "input:", ui)
+    function Nt(tt, rt) {
+      var Bt;
+      if ("dropdown" === (null === (Bt = tt.userInput) || void 0 === Bt ? void 0 : Bt.type) && "object" === typeof tt.userInput.dropdownOptions[0]) {
+        for (const Bt of tt.userInput.dropdownOptions)
+          if (St(Bt) === rt) return "object" === typeof Bt ? Bt.cost : tt.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", tt, "input:", rt)
       }
-      return ii.cost
+      return tt.cost
     }
 
-    function mi(ii, ui, Ui) {
-      var ei;
-      const Ri = null !== (ei = Ui.excludedPlayers) && void 0 !== ei ? ei : [ui];
-      return ii.filter((ii => !Ri.includes(ii)))
+    function gt(tt, rt, Bt) {
+      var kt;
+      const St = null !== (kt = Bt.excludedPlayers) && void 0 !== kt ? kt : [rt];
+      return tt.filter((tt => !St.includes(tt)))
     }
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ri,
-      h: () => mi,
-      i: () => ei
+    Bt.d(rt, {
+      b: () => Nt,
+      f: () => St,
+      i: () => gt,
+      j: () => kt
     })
   },
-  39341: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei,
-      g: () => Ri
+  39383: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt,
+      f: () => St
     });
-    const ei = "bedwarsQuickBuy",
-      Ri = ["damage", "protection", "generator"]
+    const kt = "bedwarsQuickBuy",
+      St = ["damage", "protection", "generator"]
   },
-  39252: () => {}
+  39308: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

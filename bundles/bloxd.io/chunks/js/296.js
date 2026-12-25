@@ -1,124 +1,124 @@
 export const id = 296;
 export const ids = [293, 296];
 export const modules = {
-  44513: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Xi,
-      e: () => Di
+  44545: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => it,
+      f: () => Ut
     });
-    Ui(44408);
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1470),
-      li = Ui(1557),
-      Gi = Ui(42034),
-      Ii = Ui(44399),
-      vi = Ui(42056),
-      Si = Ui(44517),
-      Pi = Ui(1366);
+    Bt(44453);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1452),
+      Lt = Bt(1540),
+      Yt = Bt(42105),
+      Dt = Bt(44447),
+      dt = Bt(42139),
+      xt = Bt(44547),
+      nt = Bt(1338);
 
-    function Di() {
+    function Ut() {
       const {
-        t: ii
-      } = (0, mi.H)();
-      return (0, Pi.jsx)("span", {
+        t: tt
+      } = (0, gt.B)();
+      return (0, nt.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: ii("achievements:unverifiedHint"),
-        children: ii("achievements:unverified")
+        title: tt("achievements:unverifiedHint"),
+        children: tt("achievements:unverified")
       })
     }
 
-    function Zi(ii) {
+    function Mt(tt) {
       let {
-        snapshot: ui
-      } = ii;
+        snapshot: rt
+      } = tt;
       const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, mi.H)(), Ri = ei.code, li = (0, Si.h)(ui);
-      return (0, Pi.jsxs)("div", {
+        t: Bt,
+        selectedLanguage: kt
+      } = (0, gt.B)(), St = kt.code, Lt = (0, xt.g)(rt);
+      return (0, nt.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, Pi.jsx)("p", {
+        children: [(0, nt.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === li.length ? Ui("achievements:creatorGamesEmpty") : Ui((0, vi._)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), li.map((ii => (0, Pi.jsxs)("section", {
-          className: Wi()("AchievementCreatorGame", {
-            Current: ii.current
+          children: 0 === Lt.length ? Bt("achievements:creatorGamesEmpty") : Bt((0, dt.U)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), Lt.map((tt => (0, nt.jsxs)("section", {
+          className: Nt()("AchievementCreatorGame", {
+            Current: tt.current
           }),
-          children: [(0, Pi.jsxs)("div", {
+          children: [(0, nt.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, Pi.jsx)("span", {
+            children: [(0, nt.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: ii.name
-            }), (0, Pi.jsx)(Di, {}), (0, Pi.jsx)("span", {
+              children: tt.name
+            }), (0, nt.jsx)(Ut, {}), (0, nt.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === ii.total ? Ui("achievements:creatorUnlockedCount", {
-                count: ii.unlocked.toLocaleString(Ri)
-              }) : Ui("achievements:unlockedCount", {
-                unlocked: ii.unlocked.toLocaleString(Ri),
-                total: ii.total.toLocaleString(Ri)
+              children: null === tt.total ? Bt("achievements:creatorUnlockedCount", {
+                count: tt.unlocked.toLocaleString(St)
+              }) : Bt("achievements:unlockedCount", {
+                unlocked: tt.unlocked.toLocaleString(St),
+                total: tt.total.toLocaleString(St)
               })
             })]
-          }), ii.achievements.map((ii => (0, Pi.jsx)(Qi, {
-            view: ii
-          }, ii.key)))]
-        }, ii.scope)))]
+          }), tt.achievements.map((tt => (0, nt.jsx)(Wt, {
+            view: tt
+          }, tt.key)))]
+        }, tt.scope)))]
       })
     }
-    const Xi = (0, ei.memo)((function(ii) {
+    const it = (0, kt.memo)((function(tt) {
       let {
-        snapshot: ui
-      } = ii;
+        snapshot: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, mi.H)();
-      return 0 === (0, Si.h)(ui).length ? null : (0, Pi.jsxs)("section", {
+        t: Bt
+      } = (0, gt.B)();
+      return 0 === (0, xt.g)(rt).length ? null : (0, nt.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, Pi.jsx)("h3", {
+        children: [(0, nt.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: Ui("achievements:creatorGames")
-        }), (0, Pi.jsx)(Zi, {
-          snapshot: ui
+          children: Bt("achievements:creatorGames")
+        }), (0, nt.jsx)(Mt, {
+          snapshot: rt
         })]
       })
     }));
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        view: ui
-      } = ii;
+        view: rt
+      } = tt;
       const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, mi.H)(), Ri = null === ui.unlockedAt;
-      return (0, Pi.jsxs)(li.e, {
+        t: Bt,
+        selectedLanguage: kt
+      } = (0, gt.B)(), St = null === rt.unlockedAt;
+      return (0, nt.jsxs)(Lt.d, {
         level: 2,
-        surface: Ri ? "panel" : "card",
-        className: Wi()("AchievementRow", {
-          Locked: Ri
+        surface: St ? "panel" : "card",
+        className: Nt()("AchievementRow", {
+          Locked: St
         }),
-        children: [(0, Pi.jsx)(Gi.c, {
+        children: [(0, nt.jsx)(Yt.c, {
           className: "AchievementRowIcon",
-          scope: ui.scope,
-          id: ui.id,
-          locked: Ri
-        }), (0, Pi.jsxs)("div", {
+          scope: rt.scope,
+          id: rt.id,
+          locked: St
+        }), (0, nt.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Pi.jsx)("span", {
+          children: [(0, nt.jsx)("span", {
             className: "AchievementRowTitle",
-            children: ui.title
-          }), (0, Pi.jsx)("span", {
+            children: rt.title
+          }), (0, nt.jsx)("span", {
             className: "AchievementRowDescription",
-            children: ui.description
-          }), (0, Pi.jsxs)("div", {
+            children: rt.description
+          }), (0, nt.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [ui.progress && (0, Pi.jsx)(Ii.d, {
-              value: ui.progress.value,
-              target: ui.progress.target
-            }), null !== ui.unlockedAt && (0, Pi.jsx)("span", {
-              children: Ui("achievements:unlockedOn", {
-                date: (0, vi.e)(ei.code, ui.unlockedAt)
+            children: [rt.progress && (0, nt.jsx)(Dt.c, {
+              value: rt.progress.value,
+              target: rt.progress.target
+            }), null !== rt.unlockedAt && (0, nt.jsx)("span", {
+              children: Bt("achievements:unlockedOn", {
+                date: (0, dt.c)(kt.code, rt.unlockedAt)
               })
             })]
           })]
@@ -126,453 +126,453 @@ export const modules = {
       })
     }
   },
-  44410: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      g: () => li
+  44458: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt,
+      e: () => Lt
     });
-    var ei = Ui(4729),
-      Ri = Ui(1470),
-      Wi = Ui(42056),
-      mi = Ui(1366);
+    var kt = Bt(4610),
+      St = Bt(1452),
+      Nt = Bt(42139),
+      gt = Bt(1338);
 
-    function li(ii) {
-      return `AchievementDifficulty-${ii}`
+    function Lt(tt) {
+      return `AchievementDifficulty-${tt}`
     }
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        difficulty: ui,
-        labelShown: Ui = !0
-      } = ii;
+        difficulty: rt,
+        labelShown: Bt = !0
+      } = tt;
       const {
-        t: Gi
-      } = (0, Ri.H)(), Ii = ei.d.indexOf(ui) + 1;
-      return (0, mi.jsxs)("span", {
-        className: `AchievementDifficultyPips ${li(ui)}`,
-        children: [(0, mi.jsx)("span", {
+        t: Yt
+      } = (0, St.B)(), Dt = kt.c.indexOf(rt) + 1;
+      return (0, gt.jsxs)("span", {
+        className: `AchievementDifficultyPips ${Lt(rt)}`,
+        children: [(0, gt.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: ei.d.map(((ii, ui) => (0, mi.jsx)("span", {
-            className: ui < Ii ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, ii)))
-        }), (0, mi.jsx)("span", {
-          className: Ui ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, Wi.o)(Gi, ui)
+          children: kt.c.map(((tt, rt) => (0, gt.jsx)("span", {
+            className: rt < Dt ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, tt)))
+        }), (0, gt.jsx)("span", {
+          className: Bt ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, Nt.m)(Yt, rt)
         })]
       })
     }
   },
-  44399: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li
+  44447: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1470),
-      mi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1452),
+      gt = Bt(1338);
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        value: ui,
-        target: Ui,
-        compact: ei = !1
-      } = ii;
+        value: rt,
+        target: Bt,
+        compact: kt = !1
+      } = tt;
       const {
-        t: li,
-        selectedLanguage: Gi
-      } = (0, Wi.H)(), Ii = li("achievements:progress", {
-        value: ui.toLocaleString(Gi.code),
-        target: Ui.toLocaleString(Gi.code)
+        t: Lt,
+        selectedLanguage: Yt
+      } = (0, Nt.B)(), Dt = Lt("achievements:progress", {
+        value: rt.toLocaleString(Yt.code),
+        target: Bt.toLocaleString(Yt.code)
       });
-      return (0, mi.jsxs)("div", {
-        className: Ri()("AchievementProgress", {
-          Compact: ei
+      return (0, gt.jsxs)("div", {
+        className: St()("AchievementProgress", {
+          Compact: kt
         }),
-        children: [(0, mi.jsx)("div", {
+        children: [(0, gt.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Ui,
-          "aria-valuenow": ui,
-          "aria-valuetext": Ii,
-          children: (0, mi.jsx)("div", {
+          "aria-valuemax": Bt,
+          "aria-valuenow": rt,
+          "aria-valuetext": Dt,
+          children: (0, gt.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*ui/Ui)}%`
+              width: `${Math.min(100,100*rt/Bt)}%`
             }
           })
-        }), (0, mi.jsx)("span", {
+        }), (0, gt.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: Ii
+          children: Dt
         })]
       })
     }
   },
-  54727: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => Mi
+  54569: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => ot
     });
-    var ei = Ui(80),
-      Ri = Ui(476),
-      Wi = Ui(22),
-      mi = Ui(1329),
-      li = Ui(1347),
-      Gi = Ui(44385),
-      Ii = Ui(2209),
-      vi = Ui(44390);
+    var kt = Bt(69),
+      St = Bt(471),
+      Nt = Bt(13),
+      gt = Bt(1316),
+      Lt = Bt(1326),
+      Yt = Bt(44427),
+      Dt = Bt(2153),
+      dt = Bt(44436);
 
-    function Si(ii) {
-      switch (ii.kind) {
+    function xt(tt) {
+      switch (tt.kind) {
         case "unlock":
-          return [ii.event.key];
+          return [tt.event.key];
         case "moreUnlocks":
-          return ii.events.map((ii => ii.key));
+          return tt.events.map((tt => tt.key));
         case "backfill":
-          return ii.backfill.keys;
+          return tt.backfill.keys;
         case "claimed":
-          return ii.claimed.keys
+          return tt.claimed.keys
       }
     }
 
-    function Pi(ii, ui) {
-      return "moreUnlocks" === ii.kind && "moreUnlocks" === ui.kind ? {
+    function nt(tt, rt) {
+      return "moreUnlocks" === tt.kind && "moreUnlocks" === rt.kind ? {
         kind: "moreUnlocks",
-        events: [...ii.events, ...ui.events]
-      } : "claimed" === ii.kind && "claimed" === ui.kind ? {
+        events: [...tt.events, ...rt.events]
+      } : "claimed" === tt.kind && "claimed" === rt.kind ? {
         kind: "claimed",
-        claimed: (0, vi.h)(ii.claimed, ui.claimed)
+        claimed: (0, dt.g)(tt.claimed, rt.claimed)
       } : null
     }
-    var Di = Ui(2226),
-      Zi = (Ui(42023), Ui(1320)),
-      Xi = Ui.n(Zi),
-      Qi = Ui(159),
-      zi = Ui(4724),
-      Yi = Ui(42039),
-      di = Ui(4729),
-      si = Ui(1470),
-      Oi = Ui(3064),
-      ti = Ui(3071),
-      Ti = Ui(44376),
-      qi = Ui(44531),
-      gi = Ui(44513),
-      ri = Ui(42034),
-      ki = Ui(44410),
-      ji = Ui(42056),
-      ni = Ui(44517),
-      Vi = Ui(4050),
-      Hi = Ui(1366);
+    var Ut = Bt(2178),
+      Mt = (Bt(42091), Bt(1313)),
+      it = Bt.n(Mt),
+      Wt = Bt(147),
+      ft = Bt(4607),
+      Kt = Bt(42123),
+      Zt = Bt(4610),
+      Xt = Bt(1452),
+      Qt = Bt(3027),
+      wt = Bt(3034),
+      ht = Bt(44422),
+      Ot = Bt(44561),
+      jt = Bt(44545),
+      Pt = Bt(42105),
+      ct = Bt(44458),
+      bt = Bt(42139),
+      mt = Bt(44547),
+      yt = Bt(3921),
+      Ft = Bt(1338);
 
-    function Ei(ii, ui) {
-      var Ui;
-      const ei = null !== (Ui = (0, Qi.e)(ui.companions, ii)) && void 0 !== Ui ? Ui : null,
-        Ri = (0, ni.e)(ui, ii);
-      if (Ri) {
+    function pt(tt, rt) {
+      var Bt;
+      const kt = null !== (Bt = (0, Wt.c)(rt.companions, tt)) && void 0 !== Bt ? Bt : null,
+        St = (0, mt.e)(rt, tt);
+      if (St) {
         const {
-          scope: ui,
-          id: Ui,
-          title: Wi,
-          description: mi,
-          gameName: li
-        } = Ri;
+          scope: rt,
+          id: Bt,
+          title: Nt,
+          description: gt,
+          gameName: Lt
+        } = St;
         return {
-          key: ii,
-          scope: ui,
-          id: Ui,
-          title: Wi,
-          description: mi,
+          key: tt,
+          scope: rt,
+          id: Bt,
+          title: Nt,
+          description: gt,
           difficulty: "easy",
           claimXp: 0,
           reward: null,
-          creatorGameName: li,
-          companion: ei
+          creatorGameName: Lt,
+          companion: kt
         }
       }
-      const Wi = (0, zi.k)(ii),
-        mi = Yi.g.getDefinition(ii);
-      return Wi && mi ? {
-        key: ii,
-        scope: Wi.scope,
-        id: Wi.name,
-        title: mi.title,
-        description: mi.description,
-        difficulty: (0, di.R)(mi),
-        claimXp: (0, di.fb)(mi),
-        reward: Yi.g.getReward(ii),
+      const Nt = (0, ft.l)(tt),
+        gt = Kt.d.getDefinition(tt);
+      return Nt && gt ? {
+        key: tt,
+        scope: Nt.scope,
+        id: Nt.name,
+        title: gt.title,
+        description: gt.description,
+        difficulty: (0, Zt.E)(gt),
+        claimXp: (0, Zt.Z)(gt),
+        reward: Kt.d.getReward(tt),
         creatorGameName: null,
-        companion: ei
-      } : (console.warn(`No achievement ${ii} to announce`), null)
+        companion: kt
+      } : (console.warn(`No achievement ${tt} to announce`), null)
     }
 
-    function fi(ii) {
-      return ii.reduce(((ii, ui) => di.d.indexOf(ui.difficulty) > di.d.indexOf(ii.difficulty) ? ui : ii))
+    function st(tt) {
+      return tt.reduce(((tt, rt) => Zt.c.indexOf(rt.difficulty) > Zt.c.indexOf(tt.difficulty) ? rt : tt))
     }
 
-    function Ni(ii) {
-      return ii.filter((ii => null !== ii && "" !== ii)).join(" \xb7 ")
+    function Ct(tt) {
+      return tt.filter((tt => null !== tt && "" !== tt)).join(" \xb7 ")
     }
 
-    function yi(ii, ui, Ui, ei, Ri, Wi) {
-      const mi = ei.length.toLocaleString(ui);
-      if ("claimed" === Ui.kind) {
-        const Ri = Ni((0, ji.V)(ii, ui, Ui.claimed.xp, Ui.claimed.rewards)),
-          Wi = "" === Ri ? null : Ri;
-        return 1 === ei.length ? {
-          name: ei[0].title,
-          happened: ii("achievements:toastClaimedOne"),
-          gains: Wi,
+    function Vt(tt, rt, Bt, kt, St, Nt) {
+      const gt = kt.length.toLocaleString(rt);
+      if ("claimed" === Bt.kind) {
+        const St = Ct((0, bt.P)(tt, rt, Bt.claimed.xp, Bt.claimed.rewards)),
+          Nt = "" === St ? null : St;
+        return 1 === kt.length ? {
+          name: kt[0].title,
+          happened: tt("achievements:toastClaimedOne"),
+          gains: Nt,
           description: null
         } : {
-          name: ii("achievements:toastClaimedMany", {
-            count: mi
+          name: tt("achievements:toastClaimedMany", {
+            count: gt
           }),
           happened: null,
-          gains: Wi,
+          gains: Nt,
           description: null
         }
       }
-      const li = function(ii, ui, Ui, ei) {
-          const Ri = Ui.filter((ii => ei.unclaimed.includes(ii.key)));
-          let Wi = 0;
-          for (const Ii of Ri) Wi += Ii.claimXp;
-          const mi = ii => ei.rewardScopes.includes(ii.scope),
-            [li] = Ri;
-          if (1 === Ri.length && li.reward && !mi(li)) return (0, ji.P)(ii, ui, Wi, [li.reward], li.scope);
-          const Gi = (0, vi.k)(Ri.map((ii => mi(ii) ? ii.reward : null)));
-          return (0, ji.P)(ii, ui, Wi, Gi, null)
-        }(ii, ui, ei, Ri),
-        Gi = Wi && null !== li ? ii("achievements:toastToClaim", {
-          what: li
-        }) : li;
-      if ("backfill" === Ui.kind) return {
-        name: (0, ji.L)(ii, ui, Ui.backfill.scope, Ui.backfill.keys),
+      const Lt = function(tt, rt, Bt, kt) {
+          const St = Bt.filter((tt => kt.unclaimed.includes(tt.key)));
+          let Nt = 0;
+          for (const Dt of St) Nt += Dt.claimXp;
+          const gt = tt => kt.rewardScopes.includes(tt.scope),
+            [Lt] = St;
+          if (1 === St.length && Lt.reward && !gt(Lt)) return (0, bt.J)(tt, rt, Nt, [Lt.reward], Lt.scope);
+          const Yt = (0, dt.k)(St.map((tt => gt(tt) ? tt.reward : null)));
+          return (0, bt.J)(tt, rt, Nt, Yt, null)
+        }(tt, rt, kt, St),
+        Yt = Nt && null !== Lt ? tt("achievements:toastToClaim", {
+          what: Lt
+        }) : Lt;
+      if ("backfill" === Bt.kind) return {
+        name: (0, bt.D)(tt, rt, Bt.backfill.scope, Bt.backfill.keys),
         happened: null,
-        gains: Gi,
+        gains: Yt,
         description: null
       };
-      if ("unlock" === Ui.kind || 1 === ei.length) {
-        const [ui] = ei;
-        if (null !== ui.creatorGameName) return {
-          name: ui.title,
-          happened: (0, Hi.jsxs)(Hi.Fragment, {
-            children: [(0, Hi.jsx)(gi.e, {}), Ni([ii("achievements:toastCreator"), ui.creatorGameName])]
+      if ("unlock" === Bt.kind || 1 === kt.length) {
+        const [rt] = kt;
+        if (null !== rt.creatorGameName) return {
+          name: rt.title,
+          happened: (0, Ft.jsxs)(Ft.Fragment, {
+            children: [(0, Ft.jsx)(jt.f, {}), Ct([tt("achievements:toastCreator"), rt.creatorGameName])]
           }),
           gains: null,
-          description: ui.description
+          description: rt.description
         };
-        const Ui = null === ui.companion ? ii("achievements:toastUnlocked") : ii("achievements:toastUnlockedWith", {
-          name: ui.companion
+        const Bt = null === rt.companion ? tt("achievements:toastUnlocked") : tt("achievements:toastUnlockedWith", {
+          name: rt.companion
         });
         return {
-          name: ui.title,
-          happened: (0, Hi.jsxs)(Hi.Fragment, {
-            children: [(0, Hi.jsx)(ki.e, {
-              difficulty: ui.difficulty,
+          name: rt.title,
+          happened: (0, Ft.jsxs)(Ft.Fragment, {
+            children: [(0, Ft.jsx)(ct.b, {
+              difficulty: rt.difficulty,
               labelShown: !1
-            }), Ui]
+            }), Bt]
           }),
-          gains: Gi,
-          description: `${(0,ji.B)(ii,ui.scope)} \xb7 ${ui.description}`
+          gains: Yt,
+          description: `${(0,bt.t)(tt,rt.scope)} \xb7 ${rt.description}`
         }
       }
       return {
-        name: ii("achievements:toastMoreUnlocked", {
-          count: mi
+        name: tt("achievements:toastMoreUnlocked", {
+          count: gt
         }),
         happened: null,
-        gains: Gi,
+        gains: Yt,
         description: null
       }
     }
 
-    function Ki(ii, ui) {
-      return "claimed" !== ii.kind && Si(ii).some((ii => ui.claimable.includes(ii)))
+    function Tt(tt, rt) {
+      return "claimed" !== tt.kind && xt(tt).some((tt => rt.claimable.includes(tt)))
     }
 
-    function ci(ii) {
-      const ui = function(ii, ui) {
-        const Ui = Si(ii).flatMap((ii => {
-          var Ui;
-          return ui.claimable.includes(ii) && null !== (Ui = Ei(ii, ui)) && void 0 !== Ui ? Ui : []
+    function ut(tt) {
+      const rt = function(tt, rt) {
+        const Bt = xt(tt).flatMap((tt => {
+          var Bt;
+          return rt.claimable.includes(tt) && null !== (Bt = pt(tt, rt)) && void 0 !== Bt ? Bt : []
         }));
-        return Ui.length > 0 ? fi(Ui).key : null
-      }(ii, Gi.achievementClientState.getSnapshot());
-      null !== ui && (0, qi.i)(ui), mi.h.openPageOver(Ri.J)
+        return Bt.length > 0 ? st(Bt).key : null
+      }(tt, Yt.achievementClientState.getSnapshot());
+      null !== rt && (0, Ot.e)(rt), gt.g.openPageOver(St.x)
     }
-    var oi = Ui(1390),
-      Fi = Ui(1148),
-      xi = Ui(4716);
-    (0, Di.g)({
-      View: function(ii) {
+    var Jt = Bt(1357),
+      At = Bt(1117),
+      qt = Bt(4598);
+    (0, Ut.h)({
+      View: function(tt) {
         let {
-          toastKey: ui,
-          card: Ui,
-          showKeys: Ri,
-          hide: Wi
-        } = ii;
+          toastKey: rt,
+          card: Bt,
+          showKeys: St,
+          hide: Nt
+        } = tt;
         const {
-          t: mi,
-          selectedLanguage: li
-        } = (0, si.H)(), Gi = (0, Ti.f)(), vi = Ki(Ui, Gi);
-        (0, ei.useEffect)((() => {
-          Ri && vi && Ii.h.noteActionShown(ui, ti.F)
-        }), [ui, Ui, Ri, vi]);
-        const Pi = Si(Ui).flatMap((ii => {
-          var ui;
-          return null !== (ui = Ei(ii, Gi)) && void 0 !== ui ? ui : []
+          t: gt,
+          selectedLanguage: Lt
+        } = (0, Xt.B)(), Yt = (0, ht.g)(), dt = Tt(Bt, Yt);
+        (0, kt.useEffect)((() => {
+          St && dt && Dt.m.noteActionShown(rt, wt.M)
+        }), [rt, Bt, St, dt]);
+        const nt = xt(Bt).flatMap((tt => {
+          var rt;
+          return null !== (rt = pt(tt, Yt)) && void 0 !== rt ? rt : []
         }));
-        if (0 === Pi.length) return null;
-        const Di = fi(Pi),
+        if (0 === nt.length) return null;
+        const Ut = st(nt),
           {
-            name: Zi,
-            happened: Qi,
-            gains: zi,
-            description: Yi
-          } = yi(mi, li.code, Ui, Pi, Gi, vi);
-        return (0, Hi.jsxs)(Vi.b, {
-          className: Xi()("NotificationToastNamed AchievementNotificationToast", (0, ki.g)(Di.difficulty)),
-          children: [(0, Hi.jsx)("div", {
+            name: Mt,
+            happened: Wt,
+            gains: ft,
+            description: Kt
+          } = Vt(gt, Lt.code, Bt, nt, Yt, dt);
+        return (0, Ft.jsxs)(yt.e, {
+          className: it()("NotificationToastNamed AchievementNotificationToast", (0, ct.e)(Ut.difficulty)),
+          children: [(0, Ft.jsx)("div", {
             className: "NotificationToastIcon",
-            children: (0, Hi.jsx)(ri.c, {
+            children: (0, Ft.jsx)(Pt.c, {
               className: "AchievementNotificationToastIcon",
-              scope: Di.scope,
-              id: Di.id,
+              scope: Ut.scope,
+              id: Ut.id,
               locked: !1
             })
-          }), (0, Hi.jsxs)("div", {
+          }), (0, Ft.jsxs)("div", {
             className: "NotificationToastText",
-            title: null !== Yi && void 0 !== Yi ? Yi : void 0,
-            children: [(0, Hi.jsx)("div", {
+            title: null !== Kt && void 0 !== Kt ? Kt : void 0,
+            children: [(0, Ft.jsx)("div", {
               className: "NotificationToastName",
-              children: Zi
+              children: Mt
             }), [{
-              line: Qi,
+              line: Wt,
               phoneHidden: !1
             }, {
-              line: zi,
-              phoneHidden: null !== Qi
-            }].map(((ii, ui) => {
+              line: ft,
+              phoneHidden: null !== Wt
+            }].map(((tt, rt) => {
               let {
-                line: Ui,
-                phoneHidden: ei
-              } = ii;
-              return Ui && (0, Hi.jsx)("div", {
-                className: Xi()("NotificationToastStatus", {
-                  AchievementNotificationToastPhoneHidden: ei
+                line: Bt,
+                phoneHidden: kt
+              } = tt;
+              return Bt && (0, Ft.jsx)("div", {
+                className: it()("NotificationToastStatus", {
+                  AchievementNotificationToastPhoneHidden: kt
                 }),
-                children: (0, Hi.jsx)("span", {
-                  children: Ui
+                children: (0, Ft.jsx)("span", {
+                  children: Bt
                 })
-              }, ui)
+              }, rt)
             }))]
-          }), (0, Hi.jsx)(Oi.c, {
-            action: vi ? {
-              label: mi("achievements:toastShow"),
+          }), (0, Ft.jsx)(Qt.c, {
+            action: dt ? {
+              label: gt("achievements:toastShow"),
               answersToY: !0,
               analyticsClick: {
                 id: "achievements.toast_show",
                 value: "click"
               },
               onClick: () => {
-                ci(Ui), Wi()
+                ut(Bt), Nt()
               }
             } : null,
-            showKeys: Ri,
-            hide: Wi
+            showKeys: St,
+            hide: Nt
           })]
         })
       },
-      isClaimable: ii => Ki(ii, Gi.achievementClientState.getSnapshot()),
-      show: ci
+      isClaimable: tt => Tt(tt, Yt.achievementClientState.getSnapshot()),
+      show: ut
     });
-    const ai = 5e3,
-      Ai = new class {
-        constructor(ii) {
-          this.options = ii, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.KD = [], this.isFeedScheduled = !1
+    const zt = 5e3,
+      lt = new class {
+        constructor(tt) {
+          this.options = tt, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.kM = [], this.isFeedScheduled = !1
         }
-        attach(ii) {
-          var ui = this;
-          const Ui = [ii.onUnlock((ii => {
-              this.push(ii)
-            })), ii.onBackfill((ii => {
-              this.pushBackfill(ii)
-            })), ii.onClaimed((ii => {
-              this.pushClaimed(ii)
-            })), ii.subscribe((() => {
-              !0 === ii.getSnapshot().hidden && this.clear()
-            })), Ii.h.addListener((() => {
+        attach(tt) {
+          var rt = this;
+          const Bt = [tt.onUnlock((tt => {
+              this.push(tt)
+            })), tt.onBackfill((tt => {
+              this.pushBackfill(tt)
+            })), tt.onClaimed((tt => {
+              this.pushClaimed(tt)
+            })), tt.subscribe((() => {
+              !0 === tt.getSnapshot().hidden && this.clear()
+            })), Dt.m.addListener((() => {
               this.scheduleFeed()
             }))],
-            ei = this.KD.splice(0);
-          if (!0 !== ii.getSnapshot().hidden)
-            for (const Ri of ei) this.announceAgain(Ri);
+            kt = this.kM.splice(0);
+          if (!0 !== tt.getSnapshot().hidden)
+            for (const St of kt) this.announceAgain(St);
           return function() {
-            let ii = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            for (const ui of Ui) ui();
-            const ei = [...ui.waiting, ...ui.pending.map((ii => ({
+            let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            for (const rt of Bt) rt();
+            const kt = [...rt.waiting, ...rt.pending.map((tt => ({
               kind: "unlock",
-              event: ii
+              event: tt
             })))];
-            ui.clear(), ui.KD = ii ? ei : []
+            rt.clear(), rt.kM = tt ? kt : []
           }
         }
-        setHeld(ii) {
-          this.isHeld = ii, this.feed()
+        setHeld(tt) {
+          this.isHeld = tt, this.feed()
         }
         achievementsMenuOpened() {
-          this.pending = [], this.waiting = this.waiting.filter((ii => "claimed" === ii.kind)), Ii.h.hideAchievements((ii => "claimed" !== ii.kind))
+          this.pending = [], this.waiting = this.waiting.filter((tt => "claimed" === tt.kind)), Dt.m.hideAchievements((tt => "claimed" !== tt.kind))
         }
-        push(ii) {
-          this.pending.push(ii), this.flushTimeout ??= setTimeout((() => {
+        push(tt) {
+          this.pending.push(tt), this.flushTimeout ??= setTimeout((() => {
             this.flushTimeout = null, this.flush()
           }), 250)
         }
-        pushBackfill(ii) {
-          !this.options.isAchievementsMenuOpen() && ii.keys.some(this.options.isAnnounceable) && this.enqueue({
+        pushBackfill(tt) {
+          !this.options.isAchievementsMenuOpen() && tt.keys.some(this.options.isAnnounceable) && this.enqueue({
             kind: "backfill",
-            backfill: ii
+            backfill: tt
           })
         }
-        pushClaimed(ii) {
-          ii.keys.some(this.options.isAnnounceable) && this.enqueue({
+        pushClaimed(tt) {
+          tt.keys.some(this.options.isAnnounceable) && this.enqueue({
             kind: "claimed",
-            claimed: ii
+            claimed: tt
           })
         }
-        announceAgain(ii) {
-          switch (ii.kind) {
+        announceAgain(tt) {
+          switch (tt.kind) {
             case "unlock":
-              this.push(ii.event);
+              this.push(tt.event);
               break;
             case "moreUnlocks":
-              for (const ui of ii.events) this.push(ui);
+              for (const rt of tt.events) this.push(rt);
               break;
             case "backfill":
-              this.pushBackfill(ii.backfill);
+              this.pushBackfill(tt.backfill);
               break;
             case "claimed":
-              this.pushClaimed(ii.claimed)
+              this.pushClaimed(tt.claimed)
           }
         }
         clear() {
-          null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], Ii.h.hideAchievements((() => !0))
+          null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], Dt.m.hideAchievements((() => !0))
         }
         flush() {
-          const ii = this.pending.filter((ii => {
-            var ui, Ui, ei;
-            return this.options.isAnnounceable(ii.key) && (null === (ui = null === (Ui = (ei = this.options).announcesUnlock) || void 0 === Ui ? void 0 : Ui.call(ei, ii.key)) || void 0 === ui || ui)
+          const tt = this.pending.filter((tt => {
+            var rt, Bt, kt;
+            return this.options.isAnnounceable(tt.key) && (null === (rt = null === (Bt = (kt = this.options).announcesUnlock) || void 0 === Bt ? void 0 : Bt.call(kt, tt.key)) || void 0 === rt || rt)
           }));
           if (this.pending = [], !this.options.isAchievementsMenuOpen())
-            for (const ui of ii) {
-              const ii = this.getCards(),
-                Ui = ii.filter((ii => "unlock" === ii.kind)).length < 3 && !ii.some((ii => "moreUnlocks" === ii.kind));
-              this.enqueue(Ui ? {
+            for (const rt of tt) {
+              const tt = this.getCards(),
+                Bt = tt.filter((tt => "unlock" === tt.kind)).length < 3 && !tt.some((tt => "moreUnlocks" === tt.kind));
+              this.enqueue(Bt ? {
                 kind: "unlock",
-                event: ui
+                event: rt
               } : {
                 kind: "moreUnlocks",
-                events: [ui]
+                events: [rt]
               })
             }
         }
@@ -580,14 +580,14 @@ export const modules = {
           return [...this.getShownCards(), ...this.waiting]
         }
         getShownCards() {
-          return Ii.h.getToasts().flatMap((ii => "achievement" === ii.kind ? [ii.card] : []))
+          return Dt.m.getToasts().flatMap((tt => "achievement" === tt.kind ? [tt.card] : []))
         }
-        enqueue(ii) {
-          for (const [ui, Ui] of this.waiting.entries()) {
-            const ei = Pi(Ui, ii);
-            if (ei) return void(this.waiting[ui] = ei)
+        enqueue(tt) {
+          for (const [rt, Bt] of this.waiting.entries()) {
+            const kt = nt(Bt, tt);
+            if (kt) return void(this.waiting[rt] = kt)
           }
-          this.waiting.push(ii), this.feed()
+          this.waiting.push(tt), this.feed()
         }
         scheduleFeed() {
           this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
@@ -595,241 +595,241 @@ export const modules = {
           })))
         }
         feed() {
-          if (!this.isHeld && (this.waiting = this.waiting.filter((ii => !!Si(ii).some(this.options.isAnnounceable) && !Ii.h.joinAchievement((ui => Pi(ui, ii))))), !this.options.isAchievementsMenuOpen()))
-            for (; this.waiting.length > 0 && Ii.h.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
-              const [ii, ...ui] = this.waiting;
-              this.waiting = ui, Ii.h.showAchievement("moreUnlocks" === ii.kind && 1 === ii.events.length ? {
+          if (!this.isHeld && (this.waiting = this.waiting.filter((tt => !!xt(tt).some(this.options.isAnnounceable) && !Dt.m.joinAchievement((rt => nt(rt, tt))))), !this.options.isAchievementsMenuOpen()))
+            for (; this.waiting.length > 0 && Dt.m.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
+              const [tt, ...rt] = this.waiting;
+              this.waiting = rt, Dt.m.showAchievement("moreUnlocks" === tt.kind && 1 === tt.events.length ? {
                 kind: "unlock",
-                event: ii.events[0]
-              } : ii)
+                event: tt.events[0]
+              } : tt)
             }
         }
       }({
-        isAchievementsMenuOpen: () => (0, li.k)(mi.h.stack(), Ri.J),
-        isAnnounceable: ii => null !== Ei(ii, Gi.achievementClientState.getSnapshot()),
-        announcesUnlock: xi.f,
-        getShownLimit: () => Wi.c.get("isTouchScreen") ? 2 : 3
+        isAchievementsMenuOpen: () => (0, Lt.j)(gt.g.stack(), St.x),
+        isAnnounceable: tt => null !== pt(tt, Yt.achievementClientState.getSnapshot()),
+        announcesUnlock: qt.e,
+        getShownLimit: () => Nt.e.get("isTouchScreen") ? 2 : 3
       });
 
-    function Mi() {
+    function ot() {
       const {
-        loadingOverlayVisible: ii,
-        menuStack: ui,
-        deathScreenShown: Ui
-      } = (0, Wi.j)(["loadingOverlayVisible", "menuStack", "deathScreenShown"]), mi = function(ii) {
-        const ui = (0, Fi.n)(oi.v) && ii,
-          [Ui, Ri] = (0, ei.useState)(!1);
-        return (0, ei.useEffect)((() => {
-          if (!ui) return void Ri(!1);
-          const ii = setTimeout((() => {
-            Ri(!0)
-          }), ai);
+        loadingOverlayVisible: tt,
+        menuStack: rt,
+        deathScreenShown: Bt
+      } = (0, Nt.j)(["loadingOverlayVisible", "menuStack", "deathScreenShown"]), gt = function(tt) {
+        const rt = (0, At.n)(Jt.v) && tt,
+          [Bt, St] = (0, kt.useState)(!1);
+        return (0, kt.useEffect)((() => {
+          if (!rt) return void St(!1);
+          const tt = setTimeout((() => {
+            St(!0)
+          }), zt);
           return () => {
-            clearTimeout(ii)
+            clearTimeout(tt)
           }
-        }), [ui]), ui && !Ui
-      }(Ui), Ii = (0, li.k)(ui, Ri.J);
-      (0, ei.useEffect)((() => {
-        Ai.setHeld(ii || Ii || mi)
-      }), [ii, Ii, mi]);
-      const vi = (0, ei.useRef)(mi);
-      return vi.current = mi, (0, ei.useEffect)((() => {
-        const ii = Ai.attach(Gi.achievementClientState);
+        }), [rt]), rt && !Bt
+      }(Bt), Dt = (0, Lt.j)(rt, St.x);
+      (0, kt.useEffect)((() => {
+        lt.setHeld(tt || Dt || gt)
+      }), [tt, Dt, gt]);
+      const dt = (0, kt.useRef)(gt);
+      return dt.current = gt, (0, kt.useEffect)((() => {
+        const tt = lt.attach(Yt.achievementClientState);
         return () => {
-          ii(vi.current)
+          tt(dt.current)
         }
-      }), []), (0, ei.useEffect)((() => {
-        Ii && Ai.achievementsMenuOpened()
-      }), [Ii]), null
+      }), []), (0, kt.useEffect)((() => {
+        Dt && lt.achievementsMenuOpened()
+      }), [Dt]), null
     }
   },
-  44376: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Si,
-      f: () => Ii,
-      g: () => Di
+  44422: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => xt,
+      g: () => Dt,
+      i: () => Ut
     });
-    var ei = Ui(80),
-      Ri = Ui(44385);
+    var kt = Bt(69),
+      St = Bt(44427);
 
-    function Wi(ii) {
+    function Nt(tt) {
       let {
-        achRarities: ui
-      } = ii;
-      return new Map(Object.entries(ui).map((ii => {
-        let [ui, {
-          achPercent: Ui,
-          achTier: ei
-        }] = ii;
-        return [ui, {
-          percent: Ui,
-          tier: ei
+        achRarities: rt
+      } = tt;
+      return new Map(Object.entries(rt).map((tt => {
+        let [rt, {
+          achPercent: Bt,
+          achTier: kt
+        }] = tt;
+        return [rt, {
+          percent: Bt,
+          tier: kt
         }]
       })))
     }
-    var mi = Ui(1996),
-      li = Ui(1399),
-      Gi = Ui(22);
+    var gt = Bt(1960),
+      Lt = Bt(1375),
+      Yt = Bt(13);
 
-    function Ii() {
-      const [ii, ui] = (0, ei.useState)((() => Ri.achievementClientState.getSnapshot()));
-      return (0, ei.useEffect)((() => (ui(Ri.achievementClientState.getSnapshot()), Ri.achievementClientState.subscribe((() => {
-        ui(Ri.achievementClientState.getSnapshot())
-      })))), []), ii
+    function Dt() {
+      const [tt, rt] = (0, kt.useState)((() => St.achievementClientState.getSnapshot()));
+      return (0, kt.useEffect)((() => (rt(St.achievementClientState.getSnapshot()), St.achievementClientState.subscribe((() => {
+        rt(St.achievementClientState.getSnapshot())
+      })))), []), tt
     }
-    const vi = new class {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = ii, this.now = ui, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const dt = new class {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = tt, this.now = rt, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(ii) {
-        return this.listeners.add(ii), () => {
-          this.listeners.delete(ii)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
       load() {
-        const ii = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && ii - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ii, this.fetchRarities().then((ii => {
-          this.mocked || this.set(Wi(ii))
-        }), (ii => {
-          console.error("Failed to load achievement rarities", ii)
+        const tt = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && tt - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = tt, this.fetchRarities().then((tt => {
+          this.mocked || this.set(Nt(tt))
+        }), (tt => {
+          console.error("Failed to load achievement rarities", tt)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(ii) {
-        this.mocked = !0, this.set(Wi(ii))
+      setMock(tt) {
+        this.mocked = !0, this.set(Nt(tt))
       }
-      set(ii) {
-        this.rarities = ii;
-        for (const ui of this.listeners) ui()
+      set(tt) {
+        this.rarities = tt;
+        for (const rt of this.listeners) rt()
       }
-    }((async () => mi.d.makeSocialApiRequest("/social/get-achievement-rarity", await li.userContextManager.getCurrentUserContext())));
+    }((async () => gt.e.makeSocialApiRequest("/social/get-achievement-rarity", await Lt.userContextManager.getCurrentUserContext())));
 
-    function Si() {
-      const [ii, ui] = (0, ei.useState)((() => vi.get()));
-      return (0, ei.useEffect)((() => (vi.load(), ui(vi.get()), vi.subscribe((() => {
-        ui(vi.get())
-      })))), []), ii
+    function xt() {
+      const [tt, rt] = (0, kt.useState)((() => dt.get()));
+      return (0, kt.useEffect)((() => (dt.load(), rt(dt.get()), dt.subscribe((() => {
+        rt(dt.get())
+      })))), []), tt
     }
-    const Pi = (0, ei.createContext)(null);
+    const nt = (0, kt.createContext)(null);
 
-    function Di() {
-      const ii = (0, ei.useContext)(Pi),
+    function Ut() {
+      const tt = (0, kt.useContext)(nt),
         {
-          gameState: ui
-        } = (0, Gi.j)(["gameState"]),
+          gameState: rt
+        } = (0, Yt.j)(["gameState"]),
         {
-          hasRecord: Ui
-        } = Ii();
-      return null !== ii && void 0 !== ii ? ii : "inGame" === ui && Ui
+          hasRecord: Bt
+        } = Dt();
+      return null !== tt && void 0 !== tt ? tt : "inGame" === rt && Bt
     }
   },
-  44531: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li,
-      f: () => mi,
-      i: () => Wi
+  44561: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Lt,
+      d: () => gt,
+      e: () => Nt
     });
-    const ei = 5e3;
-    let Ri = null;
+    const kt = 5e3;
+    let St = null;
 
-    function Wi(ii) {
-      Ri = {
-        key: ii,
+    function Nt(tt) {
+      St = {
+        key: tt,
         atMs: performance.now()
       }
     }
 
-    function mi() {
-      return Ri && performance.now() - Ri.atMs < ei ? Ri.key : null
+    function gt() {
+      return St && performance.now() - St.atMs < kt ? St.key : null
     }
 
-    function li() {
-      Ri = null
+    function Lt() {
+      St = null
     }
   },
-  44517: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi,
-      h: () => Wi
+  44547: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => gt,
+      g: () => Nt
     });
-    var ei = Ui(4724);
+    var kt = Bt(4607);
 
-    function Ri(ii, ui) {
-      let Ui = 0;
-      for (const Wi in ii.unlocks) {
-        var Ri;
-        (null === (Ri = (0, ei.k)(Wi)) || void 0 === Ri ? void 0 : Ri.scope) === ui && Ui++
+    function St(tt, rt) {
+      let Bt = 0;
+      for (const Nt in tt.unlocks) {
+        var St;
+        (null === (St = (0, kt.l)(Nt)) || void 0 === St ? void 0 : St.scope) === rt && Bt++
       }
-      return Ui
+      return Bt
     }
 
-    function Wi(ii) {
+    function Nt(tt) {
       const {
-        creatorSet: ui
-      } = ii, Ui = [];
-      if (ui) {
+        creatorSet: rt
+      } = tt, Bt = [];
+      if (rt) {
         const {
-          scope: Wi,
-          name: mi
-        } = ui.game, li = ui.achievements.map((ui => {
-          const Ui = (0, ei.c)(Wi, ui.id),
-            Ri = Object.hasOwn(ii.unlocks, Ui) ? ii.unlocks[Ui] : null,
-            mi = Object.hasOwn(ii.counters, Ui) ? ii.counters[Ui] : 0;
+          scope: Nt,
+          name: gt
+        } = rt.game, Lt = rt.achievements.map((rt => {
+          const Bt = (0, kt.f)(Nt, rt.id),
+            St = Object.hasOwn(tt.unlocks, Bt) ? tt.unlocks[Bt] : null,
+            gt = Object.hasOwn(tt.counters, Bt) ? tt.counters[Bt] : 0;
           return {
-            key: Ui,
-            scope: Wi,
-            id: ui.id,
-            title: ui.title,
-            description: ui.description,
-            unlockedAt: Ri,
-            progress: null === Ri && void 0 !== ui.target ? {
-              value: Math.min(mi, ui.target),
-              target: ui.target
+            key: Bt,
+            scope: Nt,
+            id: rt.id,
+            title: rt.title,
+            description: rt.description,
+            unlockedAt: St,
+            progress: null === St && void 0 !== rt.target ? {
+              value: Math.min(gt, rt.target),
+              target: rt.target
             } : null
           }
         }));
-        Ui.push({
-          scope: Wi,
-          name: mi,
+        Bt.push({
+          scope: Nt,
+          name: gt,
           current: !0,
-          unlocked: Ri(ii, Wi),
-          total: li.length,
-          achievements: [...li.filter((ii => null !== ii.unlockedAt)), ...li.filter((ii => null === ii.unlockedAt))]
+          unlocked: St(tt, Nt),
+          total: Lt.length,
+          achievements: [...Lt.filter((tt => null !== tt.unlockedAt)), ...Lt.filter((tt => null === tt.unlockedAt))]
         })
       }
-      for (const ei of ii.creatorGames) ei.scope !== (null === ui || void 0 === ui ? void 0 : ui.game.scope) && Ui.push({
-        scope: ei.scope,
-        name: ei.name,
+      for (const kt of tt.creatorGames) kt.scope !== (null === rt || void 0 === rt ? void 0 : rt.game.scope) && Bt.push({
+        scope: kt.scope,
+        name: kt.name,
         current: !1,
-        unlocked: Ri(ii, ei.scope),
+        unlocked: St(tt, kt.scope),
         total: null,
         achievements: []
       });
-      return Ui
+      return Bt
     }
 
-    function mi(ii, ui) {
-      const Ui = (0, ei.k)(ui);
-      if (!Ui || !(0, ei.g)(Ui.scope)) return null;
-      const [Ri] = Wi(ii), mi = null !== Ri && void 0 !== Ri && Ri.current && Ri.scope === Ui.scope ? Ri.achievements.find((ii => ii.key === ui)) : void 0;
-      return mi ? {
-        ...mi,
-        gameName: Ri.name
+    function gt(tt, rt) {
+      const Bt = (0, kt.l)(rt);
+      if (!Bt || !(0, kt.i)(Bt.scope)) return null;
+      const [St] = Nt(tt), gt = null !== St && void 0 !== St && St.current && St.scope === Bt.scope ? St.achievements.find((tt => tt.key === rt)) : void 0;
+      return gt ? {
+        ...gt,
+        gameName: St.name
       } : null
     }
   },
-  39455: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  39491: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt
     });
-    const ei = 10
+    const kt = 10
   },
-  44408: () => {}
+  44453: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

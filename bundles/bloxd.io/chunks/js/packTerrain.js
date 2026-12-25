@@ -1,240 +1,240 @@
 export const id = 63;
 export const ids = [63];
 export const modules = {
-  55548: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      MAX_LAYER_WIDTH: () => vi,
-      PackTextures: () => di,
-      deviceMaxLayerWidth: () => Si,
-      layerWidthFor: () => Zi,
-      packFileUrl: () => Xi,
-      packFilesOf: () => Yi,
-      packTerrainSources: () => Qi,
-      webgl1GridColumns: () => Pi,
-      webgl1LayerWidth: () => Di
+  55428: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      MAX_LAYER_WIDTH: () => dt,
+      PackTextures: () => Zt,
+      deviceMaxLayerWidth: () => xt,
+      layerWidthFor: () => Mt,
+      packFileUrl: () => it,
+      packFilesOf: () => Kt,
+      packTerrainSources: () => Wt,
+      webgl1GridColumns: () => nt,
+      webgl1LayerWidth: () => Ut
     });
-    var ei = Ui(7152),
-      Ri = Ui(3137),
-      Wi = Ui(41771),
-      mi = Ui(41986),
-      li = Ui(55555),
-      Gi = Ui(41984),
-      Ii = Ui(55557);
-    const vi = {
+    var kt = Bt(6969),
+      St = Bt(3094),
+      Nt = Bt(41819),
+      gt = Bt(42055),
+      Lt = Bt(55430),
+      Yt = Bt(42048),
+      Dt = Bt(55433);
+    const dt = {
       webgpu: 128,
       webgl: 128,
       webgl1: 64
     };
 
-    function Si(ii) {
-      return (0, Ri.e)() || (0, ei.n)() ? Math.min(vi[ii], 64) : vi[ii]
+    function xt(tt) {
+      return (0, St.b)() || (0, kt.n)() ? Math.min(dt[tt], 64) : dt[tt]
     }
 
-    function Pi(ii) {
-      const ui = Math.ceil(Math.log2(Math.max(1, ii)));
-      return 2 ** Math.ceil(ui / 2)
+    function nt(tt) {
+      const rt = Math.ceil(Math.log2(Math.max(1, tt)));
+      return 2 ** Math.ceil(rt / 2)
     }
 
-    function Di(ii, ui, Ui) {
-      const ei = null !== Ui && Ui > 0 ? Ui : Wi.d.limits.MAX_TEXTURE_SIZE;
-      return Zi(Math.max(1, Math.floor(ei / Pi(ui))), ii)
+    function Ut(tt, rt, Bt) {
+      const kt = null !== Bt && Bt > 0 ? Bt : Nt.c.limits.MAX_TEXTURE_SIZE;
+      return Mt(Math.max(1, Math.floor(kt / nt(rt))), tt)
     }
 
-    function Zi(ii, ui) {
-      let Ui = 1;
-      for (; 2 * Ui <= Math.min(ii, ui);) Ui *= 2;
-      return Ui
+    function Mt(tt, rt) {
+      let Bt = 1;
+      for (; 2 * Bt <= Math.min(tt, rt);) Bt *= 2;
+      return Bt
     }
 
-    function Xi(ii, ui) {
-      return "string" !== typeof ii || "" === ii ? null : "player" === ui || (0, li.b)(ii) ? ii : null
+    function it(tt, rt) {
+      return "string" !== typeof tt || "" === tt ? null : "player" === rt || (0, Lt.e)(tt) ? tt : null
     }
-    async function Qi(ii, ui, ei) {
-      const Ri = await Ui.e(9).then((() => Ui(39557))),
+    async function Wt(tt, rt, kt) {
+      const St = await Bt.e(9).then((() => Bt(39609))),
         {
-          sheetLayout: Wi,
-          sheetWidth: li
-        } = ii;
-      if (li > ui) throw new Error(`the pack's atlas is ${li} px wide, not within ${ui} px`);
-      if (!(Wi.length === Ri.imagesPerAtlas.length && Wi.every(((ii, ui) => ii === Ri.imagesPerAtlas[ui])))) {
-        const ii = `the pack's atlas is sheets of ${Wi.join(", ")} layers, the built atlas's ${Ri.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
-        if (Wi.length < Ri.imagesPerAtlas.length) throw new Error(ii);
-        console.warn(ii)
+          sheetLayout: Nt,
+          sheetWidth: Lt
+        } = tt;
+      if (Lt > rt) throw new Error(`the pack's atlas is ${Lt} px wide, not within ${rt} px`);
+      if (!(Nt.length === St.imagesPerAtlas.length && Nt.every(((tt, rt) => tt === St.imagesPerAtlas[rt])))) {
+        const tt = `the pack's atlas is sheets of ${Nt.join(", ")} layers, the built atlas's ${St.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
+        if (Nt.length < St.imagesPerAtlas.length) throw new Error(tt);
+        console.warn(tt)
       }
       return {
         atlasSheets: [],
-        heldUntil: ii.heldUntil,
-        texture: ui => {
-          var Ui, Wi, li;
-          return null !== (Ui = null !== (Wi = null !== (li = Xi(ii.terrain.texture(ui), ei)) && void 0 !== li ? li : Ri.animatedBlockTextures[ui]) && void 0 !== Wi ? Wi : Ri.rotatedBlockTextures[ui]) && void 0 !== Ui ? Ui : function(ii, ui, Ui) {
-            var ei, Ri;
-            const Wi = null !== (ei = mi.e[ii]) && void 0 !== ei ? ei : null;
-            return null === Wi ? null : null !== (Ri = Xi(ui.texture(ii), Ui)) && void 0 !== Ri ? Ri : Wi
-          }(ui, ii, ei)
+        heldUntil: tt.heldUntil,
+        texture: rt => {
+          var Bt, Nt, Lt;
+          return null !== (Bt = null !== (Nt = null !== (Lt = it(tt.terrain.texture(rt), kt)) && void 0 !== Lt ? Lt : St.animatedBlockTextures[rt]) && void 0 !== Nt ? Nt : St.rotatedBlockTextures[rt]) && void 0 !== Bt ? Bt : function(tt, rt, Bt) {
+            var kt, St;
+            const Nt = null !== (kt = gt.c[tt]) && void 0 !== kt ? kt : null;
+            return null === Nt ? null : null !== (St = it(rt.texture(tt), Bt)) && void 0 !== St ? St : Nt
+          }(rt, tt, kt)
         },
-        decoded: ui => {
-          const Ui = (0, Gi.h)(ui);
-          return null === Ui ? null : (async ui => {
-            const Ui = ii.sheetPixels.at(ui);
-            if (Ui) {
-              ii.sheetPixels[ui] = null;
-              const ei = li > 0 ? Ui.byteLength / (4 * li) : 0;
+        decoded: rt => {
+          const Bt = (0, Yt.j)(rt);
+          return null === Bt ? null : (async rt => {
+            const Bt = tt.sheetPixels.at(rt);
+            if (Bt) {
+              tt.sheetPixels[rt] = null;
+              const kt = Lt > 0 ? Bt.byteLength / (4 * Lt) : 0;
               return {
-                width: li,
-                height: ei,
-                pixels: new Uint8Array(Ui.buffer, Ui.byteOffset, Ui.byteLength)
+                width: Lt,
+                height: kt,
+                pixels: new Uint8Array(Bt.buffer, Bt.byteOffset, Bt.byteLength)
               }
             }
-            const Ri = ii.terrain.atlasSheets.at(ui);
-            if (void 0 === Ri) throw new Error(`the pack has no atlas sheet ${ui}`);
-            const Wi = Xi(Ri, ei);
-            if (null === Wi) throw new Error(`the pack's atlas sheet ${ui} isn't a pack file`);
-            return (0, Gi.m)(Wi)
-          })(Ui)
+            const St = tt.terrain.atlasSheets.at(rt);
+            if (void 0 === St) throw new Error(`the pack has no atlas sheet ${rt}`);
+            const Nt = it(St, kt);
+            if (null === Nt) throw new Error(`the pack's atlas sheet ${rt} isn't a pack file`);
+            return (0, Yt.o)(Nt)
+          })(Bt)
         }
       }
     }
-    const zi = new WeakMap;
+    const ft = new WeakMap;
 
-    function Yi(ii, ui) {
-      if (null === ii) return null;
-      let Ui = zi.get(ii);
-      void 0 === Ui && (Ui = {}, zi.set(ii, Ui));
-      const ei = Ui[ui];
-      if (void 0 !== ei) return ei;
+    function Kt(tt, rt) {
+      if (null === tt) return null;
+      let Bt = ft.get(tt);
+      void 0 === Bt && (Bt = {}, ft.set(tt, Bt));
+      const kt = Bt[rt];
+      if (void 0 !== kt) return kt;
       const {
-        armourAtlasUrl: Ri,
-        texture: Wi,
-        model: mi
-      } = ii, li = {
-        armourAtlasUrl: () => Xi(Ri, ui),
-        textureUrl: ii => Xi(Wi(ii), ui),
-        modelUrl: ii => Xi(mi(ii), ui)
+        armourAtlasUrl: St,
+        texture: Nt,
+        model: gt
+      } = tt, Lt = {
+        armourAtlasUrl: () => it(St, rt),
+        textureUrl: tt => it(Nt(tt), rt),
+        modelUrl: tt => it(gt(tt), rt)
       };
-      return Ui[ui] = li, li
+      return Bt[rt] = Lt, Lt
     }
-    class di {
-      constructor(ii) {
-        this.host = ii, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
+    class Zt {
+      constructor(tt) {
+        this.host = tt, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
       }
       maxLayerWidth() {
-        return this.maxWidth ??= (async (ii, ui, ei) => {
+        return this.maxWidth ??= (async (tt, rt, kt) => {
           const {
-            backend: Ri
-          } = this.host, Wi = Si(Ri);
-          if ("webgl1" !== Ri) return Wi;
-          const [mi, li] = await Promise.all([Ui.e(9).then((() => Ui(39557))), null !== (ii = null === (ui = (ei = this.host).maxTextureSize) || void 0 === ui ? void 0 : ui.call(ei)) && void 0 !== ii ? ii : null]);
-          return Di(Wi, mi.imagesPerAtlas.length * Math.max(0, ...mi.imagesPerAtlas), li)
-        })().catch((ii => {
-          throw this.maxWidth = null, ii
+            backend: St
+          } = this.host, Nt = xt(St);
+          if ("webgl1" !== St) return Nt;
+          const [gt, Lt] = await Promise.all([Bt.e(9).then((() => Bt(39609))), null !== (tt = null === (rt = (kt = this.host).maxTextureSize) || void 0 === rt ? void 0 : rt.call(kt)) && void 0 !== tt ? tt : null]);
+          return Ut(Nt, gt.imagesPerAtlas.length * Math.max(0, ...gt.imagesPerAtlas), Lt)
+        })().catch((tt => {
+          throw this.maxWidth = null, tt
         })), this.maxWidth
       }
       files() {
-        return Yi(this.assets, this.owner)
+        return Kt(this.assets, this.owner)
       }
       start() {
-        let ii = null;
-        const ui = this.host.feed.subscribe((ui => {
-          const Ui = ++this.latest,
-            ei = null !== ui.gameSource ? "game" : null !== ii && null !== ii.gameSource ? "join" : "page";
-          ii = ui, this.host.settling(), this.assetsFor(ui).then((ii => this.apply(Ui, ii, ui, ei).catch((ii => {
-            this.host.warn("the texture pack landed, but reloading what it overrides failed", ii)
-          }))), (ii => {
-            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", ii), this.settled(Ui, ui, null, {
-              error: ii,
-              source: ei
+        let tt = null;
+        const rt = this.host.feed.subscribe((rt => {
+          const Bt = ++this.latest,
+            kt = null !== rt.gameSource ? "game" : null !== tt && null !== tt.gameSource ? "join" : "page";
+          tt = rt, this.host.settling(), this.assetsFor(rt).then((tt => this.apply(Bt, tt, rt, kt).catch((tt => {
+            this.host.warn("the texture pack landed, but reloading what it overrides failed", tt)
+          }))), (tt => {
+            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", tt), this.settled(Bt, rt, null, {
+              error: tt,
+              source: kt
             })
           }))
         }));
         return () => {
-          ui(), this.latest++, this.ended = !0
+          rt(), this.latest++, this.ended = !0
         }
       }
-      async apply(ii, ui, Ui, ei) {
+      async apply(tt, rt, Bt, kt) {
         const {
-          host: Ri
+          host: St
         } = this;
-        if (ii !== this.latest || Ri.stopped()) return;
-        const Wi = (0, li.h)(Ui);
-        if (this.texturesIn(ui, Wi) && 0 === this.swapping) return void this.settled(ii, Ui, Yi(ui, Wi));
-        let mi;
+        if (tt !== this.latest || St.stopped()) return;
+        const Nt = (0, Lt.k)(Bt);
+        if (this.texturesIn(rt, Nt) && 0 === this.swapping) return void this.settled(tt, Bt, Kt(rt, Nt));
+        let gt;
         this.swapping++;
-        let Ii = null;
+        let Dt = null;
         try {
-          mi = await Ri.terrain.swap((ii => {
-            var ui;
-            Ri.warn(`texture pack texture ${null!==(ui=ii.name)&&void 0!==ui?ui:"(all)"} failed`, ii.error), null !== ii.name && null === (0, Gi.h)(ii.name) || (Ii = ii.error)
-          }), (async () => Ri.sourcesOf ? Ri.sourcesOf(ui) : null === ui ? (0, Gi.i)() : Qi(ui, await this.maxLayerWidth(), Wi)), {
-            wholeAtlas: null !== ui,
-            wanted: () => ii === this.latest
+          gt = await St.terrain.swap((tt => {
+            var rt;
+            St.warn(`texture pack texture ${null!==(rt=tt.name)&&void 0!==rt?rt:"(all)"} failed`, tt.error), null !== tt.name && null === (0, Yt.j)(tt.name) || (Dt = tt.error)
+          }), (async () => St.sourcesOf ? St.sourcesOf(rt) : null === rt ? (0, Yt.l)() : Wt(rt, await this.maxLayerWidth(), Nt)), {
+            wholeAtlas: null !== rt,
+            wanted: () => tt === this.latest
           })
-        } catch (vi) {
-          return Ri.warn("the texture pack's swap failed: the textures in stay", vi), void this.settled(ii, Ui, null, {
-            error: vi,
-            source: ei
+        } catch (dt) {
+          return St.warn("the texture pack's swap failed: the textures in stay", dt), void this.settled(tt, Bt, null, {
+            error: dt,
+            source: kt
           })
         } finally {
           this.swapping--
         }
-        if (!0 !== mi || this.ended) this.settled(ii, Ui, null, {
-          error: Ii,
-          source: ei
+        if (!0 !== gt || this.ended) this.settled(tt, Bt, null, {
+          error: Dt,
+          source: kt
         });
         else {
-          Ri.landed(), this.assets = ui, this.owner = Wi;
+          St.landed(), this.assets = rt, this.owner = Nt;
           try {
-            Ri.packSwapped()
+            St.packSwapped()
           } finally {
-            this.settled(ii, Ui, this.files())
+            this.settled(tt, Bt, this.files())
           }
         }
       }
-      async assetsFor(ii) {
-        var ui;
-        return (null !== (ui = this.host.assetsOf) && void 0 !== ui ? ui : Ii.l)(ii, await this.maxLayerWidth())
+      async assetsFor(tt) {
+        var rt;
+        return (null !== (rt = this.host.assetsOf) && void 0 !== rt ? rt : Dt.g)(tt, await this.maxLayerWidth())
       }
-      texturesIn(ii, ui) {
-        return ii === this.assets && (null === ii || ui === this.owner)
+      texturesIn(tt, rt) {
+        return tt === this.assets && (null === tt || rt === this.owner)
       }
-      settled(ii, ui, Ui) {
-        let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        ii !== this.latest || this.ended || this.host.stopped() || this.host.settled(ui, Ui, ei)
+      settled(tt, rt, Bt) {
+        let kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        tt !== this.latest || this.ended || this.host.stopped() || this.host.settled(rt, Bt, kt)
       }
     }
   },
-  55562: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      followPagePackFiles: () => Wi
+  55435: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      followPagePackFiles: () => Nt
     });
-    var ei = Ui(55548),
-      Ri = Ui(55557);
+    var kt = Bt(55428),
+      St = Bt(55433);
 
-    function Wi(ii, ui, Ui, Wi, mi) {
-      let li, Gi = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ii => (0, Ri.l)(ii, (0, ei.deviceMaxLayerWidth)(Ui)),
-        Ii = 0,
-        vi = null;
-      const Si = () => {
-          if (null === vi || null !== vi.gameSource && !ui.showsPage()) return;
-          const Ui = null === vi.gameSource ? vi : ii.playerState();
-          if (Ui.pack === li) return;
-          li = Ui.pack;
-          const Ri = ++Ii;
-          Gi(Ui).then((ii => {
-            Ri === Ii && Wi((0, ei.packFilesOf)(ii, "player"))
-          }), (ii => {
-            Ri === Ii && (li = void 0), mi("the texture pack's files couldn't be had for the previews: the files in stay", ii)
+    function Nt(tt, rt, Bt, Nt, gt) {
+      let Lt, Yt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : tt => (0, St.g)(tt, (0, kt.deviceMaxLayerWidth)(Bt)),
+        Dt = 0,
+        dt = null;
+      const xt = () => {
+          if (null === dt || null !== dt.gameSource && !rt.showsPage()) return;
+          const Bt = null === dt.gameSource ? dt : tt.playerState();
+          if (Bt.pack === Lt) return;
+          Lt = Bt.pack;
+          const St = ++Dt;
+          Yt(Bt).then((tt => {
+            St === Dt && Nt((0, kt.packFilesOf)(tt, "player"))
+          }), (tt => {
+            St === Dt && (Lt = void 0), gt("the texture pack's files couldn't be had for the previews: the files in stay", tt)
           }))
         },
-        Pi = ii.subscribe((ii => {
-          vi = ii, Si()
+        nt = tt.subscribe((tt => {
+          dt = tt, xt()
         })),
-        Di = ii.onPlayerPackChange(Si),
-        Zi = ui.onPageShown(Si);
+        Ut = tt.onPlayerPackChange(xt),
+        Mt = rt.onPageShown(xt);
       return () => {
-        Pi(), Di(), Zi(), Ii++
+        nt(), Ut(), Mt(), Dt++
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

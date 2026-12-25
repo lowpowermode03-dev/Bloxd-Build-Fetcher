@@ -1,52 +1,52 @@
 export const id = 142;
 export const ids = [142, 204];
 export const modules = {
-  44547: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      ShaderPackCategory: () => Pu
+  44579: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      ShaderPackCategory: () => xr
     });
-    var ei = Ui(80),
-      Ri = Ui(1939),
-      Wi = Ui(1470),
-      mi = Ui(121),
-      li = Ui(10607),
-      Gi = Ui(1017),
-      Ii = Ui(6157),
-      vi = Ui(10652),
-      Si = Ui(10641),
-      Pi = Ui(10660),
-      Di = Ui(10646),
-      Zi = Ui(6131),
-      Xi = Ui(6167),
-      Qi = Ui(8208),
-      zi = Ui(10669),
-      Yi = Ui(10690),
-      di = Ui(5328),
-      si = Ui(8369),
-      Oi = Ui(6149),
-      ti = Ui(6174);
-    const Ti = ["none", ...Di.SHADER_PACK_PRESETS, "custom"];
+    var kt = Bt(69),
+      St = Bt(1902),
+      Nt = Bt(1452),
+      gt = Bt(112),
+      Lt = Bt(10617),
+      Yt = Bt(1003),
+      Dt = Bt(6014),
+      dt = Bt(10652),
+      xt = Bt(10647),
+      nt = Bt(10657),
+      Ut = Bt(10649),
+      Mt = Bt(5990),
+      it = Bt(6027),
+      Wt = Bt(8176),
+      ft = Bt(10661),
+      Kt = Bt(10678),
+      Zt = Bt(5200),
+      Xt = Bt(8321),
+      Qt = Bt(6008),
+      wt = Bt(6035);
+    const ht = ["none", ...Ut.SHADER_PACK_PRESETS, "custom"];
 
-    function qi(ii, ui) {
-      return null === ii && ui ? "low" : function(ii) {
-        return null === ii ? "none" : (0, Di.isShaderPackPreset)(ii.preset) ? ii.preset : "custom"
-      }(ii)
+    function Ot(tt, rt) {
+      return null === tt && rt ? "low" : function(tt) {
+        return null === tt ? "none" : (0, Ut.isShaderPackPreset)(tt.preset) ? tt.preset : "custom"
+      }(tt)
     }
 
-    function gi(ii, ui, Ui) {
-      return "low" === ii && ti.f && (Ui || null !== ui && (0, ti.k)(ui))
+    function jt(tt, rt, Bt) {
+      return "low" === tt && wt.f && (Bt || null !== rt && (0, wt.m)(rt))
     }
 
-    function ri(ii, ui) {
-      return ii ? "checking" : !1 === ui ? "noWebGpu" : "unchecked"
+    function Pt(tt, rt) {
+      return tt ? "checking" : !1 === rt ? "noWebGpu" : "unchecked"
     }
 
-    function ki(ii, ui) {
-      const Ui = (0, vi.storedPackOutcome)(ii, ui);
-      return "none" !== Ui.kind || "noCompiler" === Ui.reason || "presetOff" === Ui.reason && null !== ii && null !== ui && (0, vi.shaderPackNeedsCheck)(ii, ui)
+    function ct(tt, rt) {
+      const Bt = (0, dt.storedPackOutcome)(tt, rt);
+      return "none" !== Bt.kind || "noCompiler" === Bt.reason || "presetOff" === Bt.reason && null !== tt && null !== rt && (0, dt.shaderPackNeedsCheck)(tt, rt)
     }
-    var ji = Ui(1366);
-    const ni = {
+    var bt = Bt(1338);
+    const mt = {
       none: {
         title: "shaderPack:choiceNone",
         subtitle: "shaderPack:noneSubtitle"
@@ -69,132 +69,132 @@ export const modules = {
       }
     };
 
-    function Vi(ii) {
+    function yt(tt) {
       let {
-        value: ui,
-        onChange: Ui,
-        busy: ei,
-        presetsDisabled: Ri,
-        lowOffered: Wi = !1,
-        onlyNone: mi,
-        ownPackName: li,
-        t: Gi
-      } = ii;
-      const Ii = Ti.map((ii => {
-        const ui = ni[ii];
+        value: rt,
+        onChange: Bt,
+        busy: kt,
+        presetsDisabled: St,
+        lowOffered: Nt = !1,
+        onlyNone: gt,
+        ownPackName: Lt,
+        t: Yt
+      } = tt;
+      const Dt = ht.map((tt => {
+        const rt = mt[tt];
         return {
-          value: ii,
-          label: (0, ji.jsxs)(ji.Fragment, {
-            children: [(0, ji.jsx)("span", {
+          value: tt,
+          label: (0, bt.jsxs)(bt.Fragment, {
+            children: [(0, bt.jsx)("span", {
               className: "ShaderPackChoiceTitle",
-              children: Gi(ui.title)
-            }), (0, ji.jsx)("span", {
+              children: Yt(rt.title)
+            }), (0, bt.jsx)("span", {
               className: "ShaderPackChoiceSubtitle",
-              children: "custom" === ii && null !== li ? (0, si.i)(Gi, "shaderPack:customSubtitlePack", {
-                name: li
-              }) : Gi(ui.subtitle)
+              children: "custom" === tt && null !== Lt ? (0, Xt.l)(Yt, "shaderPack:customSubtitlePack", {
+                name: Lt
+              }) : Yt(rt.subtitle)
             })]
           }),
-          disabled: ei || mi && "none" !== ii || (0, Di.isShaderPackPreset)(ii) && Ri && !("low" === ii && Wi)
+          disabled: kt || gt && "none" !== tt || (0, Ut.isShaderPackPreset)(tt) && St && !("low" === tt && Nt)
         }
       }));
-      return (0, ji.jsx)(di.e, {
+      return (0, bt.jsx)(Zt.c, {
         className: "ShaderPackChoices",
-        options: Ii,
-        value: ui,
-        onChange: Ui,
-        ariaLabel: Gi("settingsMenu:shaderPack")
+        options: Dt,
+        value: rt,
+        onChange: Bt,
+        ariaLabel: Yt("settingsMenu:shaderPack")
       })
     }
-    var Hi = Ui(10598),
-      Ei = Ui(2020),
-      fi = Ui(2013),
-      Ni = Ui(22),
-      yi = Ui(2616),
-      Ki = Ui(2190),
-      ci = Ui(1329),
-      oi = Ui(1347),
-      Fi = Ui(135),
-      xi = Ui(10469);
+    var Ft = Bt(10604),
+      pt = Bt(1989),
+      st = Bt(1977),
+      Ct = Bt(13),
+      Vt = Bt(2571),
+      Tt = Bt(2127),
+      ut = Bt(1316),
+      Jt = Bt(1326),
+      At = Bt(122),
+      qt = Bt(10469);
 
-    function ai() {
+    function zt() {
       const {
-        gameState: ii
-      } = (0, Ni.j)(["gameState"]);
-      return "landingPage" === ii || "studio" === ii ? "inPlace" : mi.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
+        gameState: tt
+      } = (0, Ct.j)(["gameState"]);
+      return "landingPage" === tt || "studio" === tt ? "inPlace" : gt.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
     }
 
-    function Ai() {
+    function lt() {
       const {
-        pathname: ii,
-        search: ui
-      } = (0, Ei.x)();
+        pathname: tt,
+        search: rt
+      } = (0, pt.q)();
       return function() {
         let {
-          returnPath: Ui = `${ii}${ui}`,
-          leavesGame: ei = !1
+          returnPath: Bt = `${tt}${rt}`,
+          leavesGame: kt = !1
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        (0, Qi.H)(Ui, !ei && (0, oi.m)(ci.h.stack())), (0, Ki.e)()
+        (0, Wt.E)(Bt, !kt && (0, Jt.m)(ut.g.stack())), (0, Tt.f)()
       }
     }
 
-    function Mi(ii) {
-      const ui = Ai(),
-        Ui = (0, fi.useNavigatePreserveSearch)(),
-        Ri = (0, ei.useRef)(!1);
-      return ei => {
-        if ("newTab" !== ii) return "inPlace" === ii ? (ui(), void Ui(ei)) : void(Ri.current || (Ri.current = !0, async function() {
-          const ii = "shaderPackListing:leaveGameToBrowse";
-          return yi.gameBridge.latest("connectedGame").replay ? (0, xi.c)(ii) : (0, xi.g)(ii)
-        }().then((ii => {
-          ii && (ui({
+    function ot(tt) {
+      const rt = lt(),
+        Bt = (0, st.useNavigatePreserveSearch)(),
+        St = (0, kt.useRef)(!1);
+      return kt => {
+        if ("newTab" !== tt) return "inPlace" === tt ? (rt(), void Bt(kt)) : void(St.current || (St.current = !0, async function() {
+          const tt = "shaderPackListing:leaveGameToBrowse";
+          return Vt.gameBridge.latest("connectedGame").replay ? (0, qt.c)(tt) : (0, qt.g)(tt)
+        }().then((tt => {
+          tt && (rt({
             returnPath: "/",
             leavesGame: !0
-          }), Ui(ei))
+          }), Bt(kt))
         })).finally((() => {
-          Ri.current = !1
+          St.current = !1
         }))));
-        window.open(Fi.currentUrl.mergeSearchParamsInto(ei), "_blank", "noopener")
+        window.open(At.currentUrl.mergeSearchParamsInto(kt), "_blank", "noopener")
       }
     }
 
-    function bi(ii) {
+    function et(tt) {
       let {
-        to: ui,
-        className: Ui,
-        children: ei
-      } = ii;
-      const Ri = ai(),
-        Wi = Ai(),
-        mi = Mi(Ri);
-      return "leaveGame" === Ri ? (0, ji.jsx)("a", {
-        className: Ui,
+        to: rt,
+        className: Bt,
+        children: kt
+      } = tt;
+      const St = zt(),
+        Nt = lt(),
+        gt = ot(St);
+      return "leaveGame" === St ? (0, bt.jsx)("a", {
+        className: Bt,
         role: "link",
         tabIndex: 0,
         "data-pad-focusable": !0,
         onClick: () => {
-          mi(ui)
+          gt(rt)
         },
-        onKeyDown: ii => {
-          "Enter" === ii.key && ii.target === ii.currentTarget && (ii.preventDefault(), mi(ui))
+        onKeyDown: tt => {
+          "Enter" === tt.key && tt.target === tt.currentTarget && (tt.preventDefault(), gt(rt))
         },
-        children: ei
-      }) : (0, ji.jsx)(fi.LinkPreserveSearch, {
-        to: ui,
-        className: Ui,
-        target: "newTab" === Ri ? "_blank" : void 0,
+        children: kt
+      }) : (0, bt.jsx)(st.LinkPreserveSearch, {
+        to: rt,
+        className: Bt,
+        target: "newTab" === St ? "_blank" : void 0,
         onClick: () => {
-          "inPlace" === Ri && Wi()
+          "inPlace" === St && Nt()
         },
-        children: ei
+        children: kt
       })
     }
-    var Ji = Ui(1320),
-      wi = Ui.n(Ji),
-      Bi = Ui(8378),
-      Li = Ui(1845),
-      Ci = Ui(10590);
-    const iu = {
+    var Ht = Bt(1313),
+      vt = Bt.n(Ht),
+      It = Bt(8330),
+      Gt = Bt(1815),
+      Rt = Bt(10597);
+    const Et = {
         ready: "shaderPack:statusReady",
         readyAfterReload: "shaderPack:statusReadyAfterReload",
         noWebGpu: "shaderPack:statusNoWebGpu",
@@ -206,147 +206,147 @@ export const modules = {
         unchecked: "shaderPack:statusUnchecked",
         noCompiler: "shaderPack:statusNoCompiler"
       },
-      uu = {
+      tr = {
         failed: "shaderPack:statusFailedPreset",
         failedRecheck: "shaderPack:statusFailedRecheckPreset",
         unchecked: "shaderPack:statusUncheckedPreset",
         noWebGpu: "shaderPack:statusOffNoWebGpu"
       };
 
-    function Uu(ii, ui, Ui) {
-      const ei = void 0 !== ui.preset ? uu[ii] : void 0;
-      return void 0 !== ei ? ei : "failed" === ii && Ui ? "shaderPack:notThisBrowser" : "failedRecheck" === ii && ui.listing ? "shaderPack:statusFailedRecheckListed" : iu[ii]
+    function rr(tt, rt, Bt) {
+      const kt = void 0 !== rt.preset ? tr[tt] : void 0;
+      return void 0 !== kt ? kt : "failed" === tt && Bt ? "shaderPack:notThisBrowser" : "failedRecheck" === tt && rt.listing ? "shaderPack:statusFailedRecheckListed" : Et[tt]
     }
 
-    function eu(ii) {
-      var ui, Ui;
+    function Br(tt) {
+      var rt, Bt;
       let {
-        stored: ei,
-        checking: Ri,
-        webGpuUsable: Wi,
-        changePending: mi,
-        compiler: li,
-        t: Gi
-      } = ii;
-      const Ii = function(ii, ui, Ui, ei, Ri) {
-          const Wi = (0, vi.storedPackOutcome)(ii, Ri);
-          return "none" === Wi.kind ? "noCompiler" === Wi.reason ? ui ? "checking" : "noCompiler" : "presetOff" === Wi.reason ? (0, vi.shaderPackNeedsCheck)(ii, Ri) ? ri(ui, Ui) : "failedRecheck" : "otherApiVersion" === Wi.reason ? "wrongApiVersion" : "failed" : (0, Oi.x)() ? "harnessBuild" : "blocked" === Wi.kind ? (0, vi.shaderPackNeedsCheck)(ii, Ri) ? ri(ui, Ui) : "failedRecheck" : !1 !== Ui || ti.f && (0, ti.k)(ii) ? ei ? "readyAfterReload" : "ready" : "offNoWebGpu"
-        }(ei, Ri, Wi, mi, li),
-        Pi = "failed" === Ii || "failedRecheck" === Ii,
-        Di = Pi || "wrongApiVersion" === Ii || "noCompiler" === Ii,
-        Zi = "ready" === Ii || "readyAfterReload" === Ii,
-        Xi = Zi ? ei.validation.offInStrict : [],
-        Qi = Pi ? (0, Si.c)(ei.validation) : null,
-        zi = null !== (ui = null === Qi || void 0 === Qi ? void 0 : Qi.warnings) && void 0 !== ui ? ui : Zi && null !== (Ui = ei.validation.warnings) && void 0 !== Ui ? Ui : [];
-      return (0, ji.jsxs)(ji.Fragment, {
-        children: [(0, ji.jsxs)("div", {
-          className: wi()("ShaderPackStatus", {
-            Ready: "ready" === Ii,
-            Failed: Di
+        stored: kt,
+        checking: St,
+        webGpuUsable: Nt,
+        changePending: gt,
+        compiler: Lt,
+        t: Yt
+      } = tt;
+      const Dt = function(tt, rt, Bt, kt, St) {
+          const Nt = (0, dt.storedPackOutcome)(tt, St);
+          return "none" === Nt.kind ? "noCompiler" === Nt.reason ? rt ? "checking" : "noCompiler" : "presetOff" === Nt.reason ? (0, dt.shaderPackNeedsCheck)(tt, St) ? Pt(rt, Bt) : "failedRecheck" : "otherApiVersion" === Nt.reason ? "wrongApiVersion" : "failed" : (0, Qt.u)() ? "harnessBuild" : "blocked" === Nt.kind ? (0, dt.shaderPackNeedsCheck)(tt, St) ? Pt(rt, Bt) : "failedRecheck" : !1 !== Bt || wt.f && (0, wt.m)(tt) ? kt ? "readyAfterReload" : "ready" : "offNoWebGpu"
+        }(kt, St, Nt, gt, Lt),
+        nt = "failed" === Dt || "failedRecheck" === Dt,
+        Ut = nt || "wrongApiVersion" === Dt || "noCompiler" === Dt,
+        Mt = "ready" === Dt || "readyAfterReload" === Dt,
+        it = Mt ? kt.validation.offInStrict : [],
+        Wt = nt ? (0, xt.b)(kt.validation) : null,
+        ft = null !== (rt = null === Wt || void 0 === Wt ? void 0 : Wt.warnings) && void 0 !== rt ? rt : Mt && null !== (Bt = kt.validation.warnings) && void 0 !== Bt ? Bt : [];
+      return (0, bt.jsxs)(bt.Fragment, {
+        children: [(0, bt.jsxs)("div", {
+          className: vt()("ShaderPackStatus", {
+            Ready: "ready" === Dt,
+            Failed: Ut
           }),
-          children: ["ready" === Ii && (0, ji.jsx)(Li.e, {
+          children: ["ready" === Dt && (0, bt.jsx)(Gt.b, {
             name: "circle-check"
-          }), Di && (0, ji.jsx)(Li.e, {
+          }), Ut && (0, bt.jsx)(Gt.b, {
             name: "triangle-exclamation"
-          }), "harnessBuild" === Ii ? (0, Oi.g)() : Gi(Uu(Ii, ei, !0 === (null === Qi || void 0 === Qi ? void 0 : Qi.forWarnings)), {
-            packVersion: String(ei.manifest.apiVersion),
-            version: String(Bi.c)
+          }), "harnessBuild" === Dt ? (0, Qt.g)() : Yt(rr(Dt, kt, !0 === (null === Wt || void 0 === Wt ? void 0 : Wt.forWarnings)), {
+            packVersion: String(kt.manifest.apiVersion),
+            version: String(It.b)
           })]
-        }), Qi && (0, ji.jsx)(Ci.e, {
-          diagnostics: Qi.errors,
-          more: ei.validation.moreErrors,
-          t: Gi
-        }), (0, ji.jsx)(Ci.i, {
+        }), Wt && (0, bt.jsx)(Rt.d, {
+          diagnostics: Wt.errors,
+          more: kt.validation.moreErrors,
+          t: Yt
+        }), (0, bt.jsx)(Rt.e, {
           className: "ShaderPackStatus OffInStrict",
           label: "shaderPack:offInStrict",
-          diagnostics: Xi,
-          t: Gi
-        }), (0, ji.jsx)(Ci.i, {
+          diagnostics: it,
+          t: Yt
+        }), (0, bt.jsx)(Rt.e, {
           className: "ShaderPackStatus NotEveryBrowser",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: zi,
-          t: Gi
+          diagnostics: ft,
+          t: Yt
         })]
       })
     }
 
-    function Ru(ii) {
+    function kr(tt) {
       let {
-        webGpuUsable: ui,
-        changePending: Ui,
-        t: ei
-      } = ii;
-      const Ri = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return !1 !== ii || ti.f ? ui ? "readyAfterReload" : "ready" : "offNoWebGpu"
-      }(ui, Ui);
-      return (0, ji.jsxs)("div", {
-        className: wi()("ShaderPackStatus", {
-          Ready: "ready" === Ri
+        webGpuUsable: rt,
+        changePending: Bt,
+        t: kt
+      } = tt;
+      const St = function(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return !1 !== tt || wt.f ? rt ? "readyAfterReload" : "ready" : "offNoWebGpu"
+      }(rt, Bt);
+      return (0, bt.jsxs)("div", {
+        className: vt()("ShaderPackStatus", {
+          Ready: "ready" === St
         }),
-        children: ["ready" === Ri && (0, ji.jsx)(Li.e, {
+        children: ["ready" === St && (0, bt.jsx)(Gt.b, {
           name: "circle-check"
-        }), ei(iu[Ri])]
+        }), kt(Et[St])]
       })
     }
-    var Wu = Ui(1970),
-      mu = Ui(1082);
+    var Sr = Bt(1938),
+      Nr = Bt(1064);
 
-    function lu(ii) {
+    function gr(tt) {
       let {
-        pack: ui,
-        keptAside: Ui,
-        removeDisabled: ei,
-        kN: Wi,
-        paused: mi,
-        t: li,
-        ...Gi
-      } = ii;
+        pack: rt,
+        keptAside: Bt,
+        removeDisabled: kt,
+        ZC: Nt,
+        paused: gt,
+        t: Lt,
+        ...Yt
+      } = tt;
       const {
-        name: Ii,
-        author: vi,
-        description: Si
-      } = ui.manifest;
-      return (0, ji.jsxs)("div", {
-        className: wi()("SettingBox ShaderPackSummary", {
-          KeptAside: Ui
+        name: Dt,
+        author: dt,
+        description: xt
+      } = rt.manifest;
+      return (0, bt.jsxs)("div", {
+        className: vt()("SettingBox ShaderPackSummary", {
+          KeptAside: Bt
         }),
-        children: [(0, ji.jsxs)("div", {
+        children: [(0, bt.jsxs)("div", {
           className: "ShaderPackSummaryHeader",
-          children: [(0, ji.jsxs)("div", {
-            children: [(0, ji.jsx)("div", {
+          children: [(0, bt.jsxs)("div", {
+            children: [(0, bt.jsx)("div", {
               className: "ShaderPackName",
-              children: Ii
-            }), vi && (0, ji.jsx)("div", {
+              children: Dt
+            }), dt && (0, bt.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, si.i)(li, "shaderPack:byAuthor", {
-                author: vi
+              children: (0, Xt.l)(Lt, "shaderPack:byAuthor", {
+                author: dt
               })
-            }), Si && (0, ji.jsx)("div", {
+            }), xt && (0, bt.jsx)("div", {
               className: "ShaderPackDescription",
-              children: Si
-            }), ui.listing && (0, ji.jsx)("div", {
+              children: xt
+            }), rt.listing && (0, bt.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, ji.jsx)(bi, {
-                to: (0, Qi.cb)(ui.listing.packId),
+              children: (0, bt.jsx)(et, {
+                to: (0, Wt._)(rt.listing.packId),
                 className: "ShaderPackListingLink",
-                children: li("shaderPackListing:openPackPage")
+                children: Lt("shaderPackListing:openPackPage")
               })
             })]
-          }), (0, ji.jsx)(Ri.P, {
-            disabled: ei,
-            onClick: Wi,
-            children: li("shaderPack:removePack")
+          }), (0, bt.jsx)(St.T, {
+            disabled: kt,
+            onClick: Nt,
+            children: Lt("shaderPack:removePack")
           })]
-        }), !Ui && !mi && (0, ji.jsx)(eu, {
-          stored: ui,
-          t: li,
-          ...Gi
+        }), !Bt && !gt && (0, bt.jsx)(Br, {
+          stored: rt,
+          t: Lt,
+          ...Yt
         })]
       })
     }
-    var Gu = Ui(39229);
-    const Iu = {
+    var Lr = Bt(39298);
+    const Yr = {
       none: "settings.shader_pack_preset.none",
       low: "settings.shader_pack_preset.low",
       high: "settings.shader_pack_preset.high",
@@ -354,213 +354,213 @@ export const modules = {
       custom: "settings.shader_pack_preset.custom"
     };
 
-    function vu(ii) {
-      const [ui, Ui] = (0, ei.useState)(ii);
-      return (0, ei.useEffect)((() => {
-        function ui() {
-          Ui(ii())
+    function Dr(tt) {
+      const [rt, Bt] = (0, kt.useState)(tt);
+      return (0, kt.useEffect)((() => {
+        function rt() {
+          Bt(tt())
         }
-        return ui(), (0, Xi.subscribeShaderPackPresetV2)(ui)
-      }), [ii]), ui
+        return rt(), (0, it.subscribeShaderPackPresetV2)(rt)
+      }), [tt]), rt
     }
 
-    function Su(ii) {
-      return null !== ii && void 0 === ii.preset ? ii : null
+    function dr(tt) {
+      return null !== tt && void 0 === tt.preset ? tt : null
     }
 
-    function Pu(ii) {
-      var ui;
+    function xr(tt) {
+      var rt;
       let {
-        setApplySettingsCallback: Ui
-      } = ii;
+        setApplySettingsCallback: Bt
+      } = tt;
       const {
-        t: di
-      } = (0, Wi.H)(), si = Mi(ai()), [Oi, ti] = (0, ei.useState)(null), Ti = vu(Xi.shaderPackPresetV2ShowsLow) && null === Oi, ri = vu(Xi.shaderPackPresetV2OffersLow), ni = (0, ei.useRef)(!1);
-      (0, ei.useEffect)((() => {
-        Ti && (ni.current = !0)
-      }), [Ti]);
-      const [Ei, fi] = (0, ei.useState)(null), [Ni, yi] = (0, ei.useState)(null), [Ki, ci] = (0, ei.useState)(null), [oi] = (0, ei.useState)(Gi.k), [Fi, xi] = (0, ei.useState)(!1), [Ai, Ji] = (0, ei.useState)(!0), [wi, Bi] = (0, ei.useState)(!1), Li = (0, mu.e)(), [Ci, iu] = (0, ei.useState)(null), {
-        loading: uu,
-        error: Uu,
-        setError: Pu,
-        onFiles: Du
-      } = (0, Hi.i)((async ii => {
-        const ui = await (0, li.loadPageShaderPackCompiler)();
-        if (!ui) return void Pu(di("shaderPack:compilerUnavailable"));
-        yi(ui);
-        const Ui = (0, vi.toStoredShaderPack)(ii, await (0, Si.i)(ui, ii.files));
-        await (0, vi.saveShaderPack)(Ui, ui) ? (fi(null), ti(Ui), Zu(Oi, Ui, ui)) : Pu(di("shaderPack:saveFailed"))
+        t: Zt
+      } = (0, Nt.B)(), Xt = ot(zt()), [Qt, wt] = (0, kt.useState)(null), ht = Dr(it.shaderPackPresetV2ShowsLow) && null === Qt, Pt = Dr(it.shaderPackPresetV2OffersLow), mt = (0, kt.useRef)(!1);
+      (0, kt.useEffect)((() => {
+        ht && (mt.current = !0)
+      }), [ht]);
+      const [pt, st] = (0, kt.useState)(null), [Ct, Vt] = (0, kt.useState)(null), [Tt, ut] = (0, kt.useState)(null), [Jt] = (0, kt.useState)(Yt.l), [At, qt] = (0, kt.useState)(!1), [lt, Ht] = (0, kt.useState)(!0), [vt, It] = (0, kt.useState)(!1), Gt = (0, Nr.d)(), [Rt, Et] = (0, kt.useState)(null), {
+        loading: tr,
+        error: rr,
+        setError: xr,
+        onFiles: nr
+      } = (0, Ft.i)((async tt => {
+        const rt = await (0, Lt.loadPageShaderPackCompiler)();
+        if (!rt) return void xr(Zt("shaderPack:compilerUnavailable"));
+        Vt(rt);
+        const Bt = (0, dt.toStoredShaderPack)(tt, await (0, xt.i)(rt, tt.files));
+        await (0, dt.saveShaderPack)(Bt, rt) ? (st(null), wt(Bt), Ur(Qt, Bt, rt)) : xr(Zt("shaderPack:saveFailed"))
       }));
 
-      function Zu(ii, ui, ei) {
-        (0, Xi.noteShaderPackPresetV2Changed)(),
-        function(ii, ui, Ui, ei) {
-          return Ui || arguments.length > 4 && void 0 !== arguments[4] && arguments[4] || ki(ii, ei) || ki(ui, ei)
-        }(ii, ui, (0, Ii.d)(), ei, ni.current) && ((0, Ii.f)(), Ui(Yi.j))
+      function Ur(tt, rt, kt) {
+        (0, it.noteShaderPackPresetV2Changed)(),
+        function(tt, rt, Bt, kt) {
+          return Bt || arguments.length > 4 && void 0 !== arguments[4] && arguments[4] || ct(tt, kt) || ct(rt, kt)
+        }(tt, rt, (0, Dt.b)(), kt, mt.current) && ((0, Dt.d)(), Bt(Kt.m))
       }
-      async function Xu(ii, ui) {
-        Ji(!0), iu(ii), Pu(null);
+      async function Mr(tt, rt) {
+        Ht(!0), Et(tt), xr(null);
         try {
-          await ui()
-        } catch (Ui) {
-          console.error("Failed to change the shader pack", Ui), Pu(di("shaderPack:unexpectedError"))
+          await rt()
+        } catch (Bt) {
+          console.error("Failed to change the shader pack", Bt), xr(Zt("shaderPack:unexpectedError"))
         } finally {
-          Ji(!1), iu(null)
+          Ht(!1), Et(null)
         }
-      }(0, ei.useEffect)((() => {
-        let ii = !1;
+      }(0, kt.useEffect)((() => {
+        let tt = !1;
         return async function() {
-          const ui = (0, mi.hasUsableWebGpuAdapter)(),
-            [Ui, ei] = await Promise.all([(0, Pi.g)(), (0, vi.loadOwnShaderPack)()]);
-          if (ii) return;
-          ti(Ui), fi(ei), Bi(!0), Ji(!1);
-          const Ri = null !== Ui ? (0, li.loadPageShaderPackCompiler)() : null,
-            Wi = await ui;
-          if (ii) return;
-          ci(Wi), Wi || (0, Gu.f)().then((ui => {
-            ii || xi(ui)
+          const rt = (0, gt.hasUsableWebGpuAdapter)(),
+            [Bt, kt] = await Promise.all([(0, nt.g)(), (0, dt.loadOwnShaderPack)()]);
+          if (tt) return;
+          wt(Bt), st(kt), It(!0), Ht(!1);
+          const St = null !== Bt ? (0, Lt.loadPageShaderPackCompiler)() : null,
+            Nt = await rt;
+          if (tt) return;
+          ut(Nt), Nt || (0, Lr.d)().then((rt => {
+            tt || qt(rt)
           }));
-          const Gi = await Ri;
-          if (ii) return;
-          if (yi(Gi), null === Ui || null === Gi) return;
-          const Ii = await (0, Di.withCurrentPreset)(Ui, Gi),
-            Zi = Wi && !(0, mu.e)() && (0, vi.shaderPackNeedsCheck)(Ii, Gi) ? await (0, Si.g)(Ii, Gi) : Ii;
-          ii || Zi === Ui || ti((ii => ii === Ui ? Zi : ii))
-        }().catch((ui => {
-          console.error("Failed to load the stored shader pack", ui), ii || Pu(di("shaderPack:unexpectedError"))
+          const Yt = await St;
+          if (tt) return;
+          if (Vt(Yt), null === Bt || null === Yt) return;
+          const Dt = await (0, Ut.withCurrentPreset)(Bt, Yt),
+            Mt = Nt && !(0, Nr.d)() && (0, dt.shaderPackNeedsCheck)(Dt, Yt) ? await (0, xt.f)(Dt, Yt) : Dt;
+          tt || Mt === Bt || wt((tt => tt === Bt ? Mt : tt))
+        }().catch((rt => {
+          console.error("Failed to load the stored shader pack", rt), tt || xr(Zt("shaderPack:unexpectedError"))
         })).finally((() => {
-          ii || (Ji(!1), Bi(!1))
+          tt || (Ht(!1), It(!1))
         })), () => {
-          ii = !0
+          tt = !0
         }
       }), []);
-      const Qu = null !== Ci && void 0 !== Ci ? Ci : Ai ? null : qi(Oi, Ti),
-        zu = Su(Oi),
-        Yu = null !== zu && void 0 !== zu ? zu : Ei,
-        du = {
-          checking: wi,
-          webGpuUsable: Ki,
-          changePending: (0, Ii.d)(),
-          compiler: Ni,
-          t: di
+      const ir = null !== Rt && void 0 !== Rt ? Rt : lt ? null : Ot(Qt, ht),
+        Wr = dr(Qt),
+        fr = null !== Wr && void 0 !== Wr ? Wr : pt,
+        Kr = {
+          checking: vt,
+          webGpuUsable: Tt,
+          changePending: (0, Dt.b)(),
+          compiler: Ct,
+          t: Zt
         };
-      return (0, ji.jsxs)("div", {
+      return (0, bt.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, ji.jsx)("div", {
+        children: [(0, bt.jsx)("div", {
           className: "ShaderPackIntro",
-          children: di("shaderPack:intro")
-        }), (0, ji.jsx)(Vi, {
-          value: Qu,
-          onChange: function(ii) {
-            const ui = qi(Oi, Ti);
-            ii !== ui && ("custom" === ii && null === Ei || (0, Wu.reportAnalyticsClick)({
-              id: Iu[ii],
-              value: ui
-            }), "custom" !== ii ? function(ii) {
-              if ("low" === ii && ri) return Xu("low", (async () => {
-                if (!await (0, vi.switchShaderPack)(null, Ni)) return void Pu(di("shaderPack:saveFailed"));
-                (0, Xi.noteShaderPackPresetV2BackToArm)();
-                const ii = Su(Oi);
-                null !== ii && fi(ii), ti(null), (0, Ii.f)(), Ui(Yi.j)
+          children: Zt("shaderPack:intro")
+        }), (0, bt.jsx)(yt, {
+          value: ir,
+          onChange: function(tt) {
+            const rt = Ot(Qt, ht);
+            tt !== rt && ("custom" === tt && null === pt || (0, Sr.reportAnalyticsClick)({
+              id: Yr[tt],
+              value: rt
+            }), "custom" !== tt ? function(tt) {
+              if ("low" === tt && Pt) return Mr("low", (async () => {
+                if (!await (0, dt.switchShaderPack)(null, Ct)) return void xr(Zt("shaderPack:saveFailed"));
+                (0, it.noteShaderPackPresetV2BackToArm)();
+                const tt = dr(Qt);
+                null !== tt && st(tt), wt(null), (0, Dt.d)(), Bt(Kt.m)
               }));
-              Xu(ii, (async () => {
-                let ui = Ni,
-                  Ui = null;
-                if ("none" !== ii) {
-                  if (ui = await (0, li.loadPageShaderPackCompiler)(), !ui) return void Pu(di("shaderPack:compilerUnavailable"));
-                  yi(ui);
-                  const ei = await (0, Di.loadShaderPackPreset)(ii);
-                  Ui = (0, Di.toStoredPreset)(ei, await (0, Si.i)(ui, ei.files, ii), ii)
+              Mr(tt, (async () => {
+                let rt = Ct,
+                  Bt = null;
+                if ("none" !== tt) {
+                  if (rt = await (0, Lt.loadPageShaderPackCompiler)(), !rt) return void xr(Zt("shaderPack:compilerUnavailable"));
+                  Vt(rt);
+                  const kt = await (0, Ut.loadShaderPackPreset)(tt);
+                  Bt = (0, Ut.toStoredPreset)(kt, await (0, xt.i)(rt, kt.files, tt), tt)
                 }
-                if (!await (0, vi.switchShaderPack)(Ui, ui)) return void Pu(di("shaderPack:saveFailed"));
-                "low" === ii && (0, Zi.noteLowPresetChosen)();
-                const ei = Su(Oi);
-                null !== ei && fi(ei), ti(Ui), Zu(Li ? null : Oi, Ui, ui)
+                if (!await (0, dt.switchShaderPack)(Bt, rt)) return void xr(Zt("shaderPack:saveFailed"));
+                "low" === tt && (0, Mt.noteLowPresetChosen)();
+                const kt = dr(Qt);
+                null !== kt && st(kt), wt(Bt), Ur(Gt ? null : Qt, Bt, rt)
               }))
-            }(ii) : null !== Ei ? Xu("custom", (async () => {
-              const ii = null !== Ni && void 0 !== Ni ? Ni : await (0, li.loadPageShaderPackCompiler)();
-              yi(ii);
-              const ui = await (0, vi.restoreOwnShaderPack)(ii);
-              if (null !== ui) {
-                if (fi(null), ti(ui), Zu(Oi, ui, ii), Ki && null !== ii && (0, vi.shaderPackNeedsCheck)(ui, ii)) {
-                  Bi(!0);
+            }(tt) : null !== pt ? Mr("custom", (async () => {
+              const tt = null !== Ct && void 0 !== Ct ? Ct : await (0, Lt.loadPageShaderPackCompiler)();
+              Vt(tt);
+              const rt = await (0, dt.restoreOwnShaderPack)(tt);
+              if (null !== rt) {
+                if (st(null), wt(rt), Ur(Qt, rt, tt), Tt && null !== tt && (0, dt.shaderPackNeedsCheck)(rt, tt)) {
+                  It(!0);
                   try {
-                    const Ui = await (0, Si.g)(ui, ii);
-                    ti((ii => ii === ui ? Ui : ii))
+                    const Bt = await (0, xt.f)(rt, tt);
+                    wt((tt => tt === rt ? Bt : tt))
                   } finally {
-                    Bi(!1)
+                    It(!1)
                   }
                 }
-              } else Pu(di("shaderPack:saveFailed"))
-            })) : si(Qi.Z))
+              } else xr(Zt("shaderPack:saveFailed"))
+            })) : Xt(Wt.V))
           },
-          busy: Ai || uu,
-          presetsDisabled: wi || !0 !== Ki,
-          lowOffered: ri,
-          onlyNone: Li,
-          ownPackName: null !== (ui = null === Yu || void 0 === Yu ? void 0 : Yu.manifest.name) && void 0 !== ui ? ui : null,
-          t: di
-        }), Li ? (0, ji.jsx)("div", {
+          busy: lt || tr,
+          presetsDisabled: vt || !0 !== Tt,
+          lowOffered: Pt,
+          onlyNone: Gt,
+          ownPackName: null !== (rt = null === fr || void 0 === fr ? void 0 : fr.manifest.name) && void 0 !== rt ? rt : null,
+          t: Zt
+        }), Gt ? (0, bt.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: di(null !== Oi ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === Ki && !gi(Qu, Oi, ri) && (0, ji.jsx)("div", {
+          children: Zt(null !== Qt ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === Tt && !jt(ir, Qt, Pt) && (0, bt.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: di(oi ? "shaderPack:needsWebGpuDisabledUntilRestart" : Fi ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== Uu && (0, ji.jsxs)("div", {
+          children: Zt(Jt ? "shaderPack:needsWebGpuDisabledUntilRestart" : At ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== rr && (0, bt.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [di("general:error"), ": ", Uu]
-        }), (0, Di.isShaderPackPreset)(Qu) && !Li && (0, ji.jsx)("div", {
+          children: [Zt("general:error"), ": ", rr]
+        }), (0, Ut.isShaderPackPreset)(ir) && !Gt && (0, bt.jsx)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: (null === Oi || void 0 === Oi ? void 0 : Oi.preset) === Qu && null === Ci ? (0, ji.jsx)(eu, {
-            stored: Oi,
-            ...du
-          }) : Ti && null === Ci ? (0, ji.jsx)(Ru, {
-            webGpuUsable: Ki,
-            changePending: (0, Ii.d)(),
-            t: di
-          }) : (0, ji.jsx)("div", {
+          children: (null === Qt || void 0 === Qt ? void 0 : Qt.preset) === ir && null === Rt ? (0, bt.jsx)(Br, {
+            stored: Qt,
+            ...Kr
+          }) : ht && null === Rt ? (0, bt.jsx)(kr, {
+            webGpuUsable: Tt,
+            changePending: (0, Dt.b)(),
+            t: Zt
+          }) : (0, bt.jsx)("div", {
             className: "ShaderPackStatus",
-            children: di("shaderPack:statusChecking")
+            children: Zt("shaderPack:statusChecking")
           })
-        }), (0, ji.jsx)(bi, {
-          to: Qi.Z,
+        }), (0, bt.jsx)(et, {
+          to: Wt.V,
           className: "ShaderPackBrowseLink",
-          children: (0, ji.jsx)(Ri.j, {
+          children: (0, bt.jsx)(St.l, {
             className: "ShaderPackBrowseButton",
-            children: di("shaderPackListing:browse")
+            children: Zt("shaderPackListing:browse")
           })
-        }), Yu && (0, ji.jsx)(lu, {
-          pack: Yu,
-          keptAside: null === zu,
-          removeDisabled: Ai || uu,
-          kN: function() {
-            return Xu(null, (async () => {
-              if (null === Su(Oi)) return await (0, vi.forgetOwnShaderPack)(), void fi(null);
-              await (0, vi.removeShaderPack)(), ti(null), Zu(Li ? null : Oi, null, Ni)
+        }), fr && (0, bt.jsx)(gr, {
+          pack: fr,
+          keptAside: null === Wr,
+          removeDisabled: lt || tr,
+          ZC: function() {
+            return Mr(null, (async () => {
+              if (null === dr(Qt)) return await (0, dt.forgetOwnShaderPack)(), void st(null);
+              await (0, dt.removeShaderPack)(), wt(null), Ur(Gt ? null : Qt, null, Ct)
             }))
           },
-          paused: Li,
-          ...du
-        }), (0, ji.jsx)(Hi.e, {
-          busy: Ai || uu || wi,
-          disabled: Ai || uu || wi || !0 !== Ki || Li,
-          onFiles: Du,
-          footer: mi.featureFlags.isOwnTopLevelSite && (0, ji.jsx)(zi.d, {
+          paused: Gt,
+          ...Kr
+        }), (0, bt.jsx)(Ft.e, {
+          busy: lt || tr || vt,
+          disabled: lt || tr || vt || !0 !== Tt || Gt,
+          onFiles: nr,
+          footer: gt.featureFlags.isOwnTopLevelSite && (0, bt.jsx)(ft.e, {
             className: "ShaderPackCategoryHelp"
           })
         })]
       })
     }
   },
-  10590: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      i: () => Gi
+  10597: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Lt,
+      e: () => Yt
     });
-    var ei = Ui(1845),
-      Ri = Ui(8369),
-      Wi = Ui(1366);
-    const mi = {
+    var kt = Bt(1815),
+      St = Bt(8321),
+      Nt = Bt(1338);
+    const gt = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -569,272 +569,272 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        diagnostics: ui,
-        more: Ui = 0,
-        t: ei
-      } = ii;
-      return (0, Wi.jsxs)("ul", {
+        diagnostics: rt,
+        more: Bt = 0,
+        t: kt
+      } = tt;
+      return (0, Nt.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [ui.map(((ii, ui) => {
-          const Ui = (0, Ri.g)(ii),
-            li = function(ii, ui) {
-              const Ui = (0, Ri.e)(null !== ii && void 0 !== ii ? ii : []);
-              if (0 === Ui.length) return null;
-              return Ui.map((ii => ii.map((ii => ui(mi[ii]))).join(", "))).join("; ")
-            }(ii.variants, ei);
-          return (0, Wi.jsxs)("li", {
-            children: [Ui && (0, Wi.jsx)("span", {
+        children: [rt.map(((tt, rt) => {
+          const Bt = (0, St.i)(tt),
+            Lt = function(tt, rt) {
+              const Bt = (0, St.e)(null !== tt && void 0 !== tt ? tt : []);
+              if (0 === Bt.length) return null;
+              return Bt.map((tt => tt.map((tt => rt(gt[tt]))).join(", "))).join("; ")
+            }(tt.variants, kt);
+          return (0, Nt.jsxs)("li", {
+            children: [Bt && (0, Nt.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: Ui
-            }), ii.message, li && (0, Wi.jsx)("span", {
+              children: Bt
+            }), tt.message, Lt && (0, Nt.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: ei("shaderPack:onlyIn", {
-                variants: li
+              children: kt("shaderPack:onlyIn", {
+                variants: Lt
               })
             })]
-          }, ui)
-        })), Ui > 0 && (0, Wi.jsx)("li", {
-          children: ei("shaderPack:moreErrors", {
-            count: String(Ui)
+          }, rt)
+        })), Bt > 0 && (0, Nt.jsx)("li", {
+          children: kt("shaderPack:moreErrors", {
+            count: String(Bt)
           })
         })]
       })
     }
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        className: ui,
-        label: Ui,
-        diagnostics: Ri,
-        t: mi
-      } = ii;
-      return 0 === Ri.length ? null : (0, Wi.jsxs)(Wi.Fragment, {
-        children: [(0, Wi.jsxs)("div", {
-          className: ui,
-          children: [(0, Wi.jsx)(ei.e, {
+        className: rt,
+        label: Bt,
+        diagnostics: St,
+        t: gt
+      } = tt;
+      return 0 === St.length ? null : (0, Nt.jsxs)(Nt.Fragment, {
+        children: [(0, Nt.jsxs)("div", {
+          className: rt,
+          children: [(0, Nt.jsx)(kt.b, {
             name: "triangle-exclamation"
-          }), " ", mi(Ui)]
-        }), (0, Wi.jsx)(li, {
-          diagnostics: Ri,
-          t: mi
+          }), " ", gt(Bt)]
+        }), (0, Nt.jsx)(Lt, {
+          diagnostics: St,
+          t: gt
         })]
       })
     }
   },
-  10598: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Xi,
-      i: () => Qi
+  10604: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => it,
+      i: () => Wt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(8324),
-      li = Ui(1956),
-      Gi = Ui(1845),
-      Ii = Ui(1470),
-      vi = Ui(10603),
-      Si = Ui(6469),
-      Pi = Ui(8369),
-      Di = Ui(8386),
-      Zi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(8263),
+      Lt = Bt(1912),
+      Yt = Bt(1815),
+      Dt = Bt(1452),
+      dt = Bt(10610),
+      xt = Bt(6309),
+      nt = Bt(8321),
+      Ut = Bt(8336),
+      Mt = Bt(1338);
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        busy: ui,
-        disabled: Ui,
-        onFiles: ei,
-        footer: Ri
-      } = ii;
+        busy: rt,
+        disabled: Bt,
+        onFiles: kt,
+        footer: St
+      } = tt;
       const {
-        t: vi
-      } = (0, Ii.H)(), {
-        getRootProps: Si,
-        getInputProps: Pi,
-        isDragActive: Xi,
-        open: Qi
-      } = (0, mi.b)({
-        onDrop: ei,
+        t: dt
+      } = (0, Dt.B)(), {
+        getRootProps: xt,
+        getInputProps: nt,
+        isDragActive: it,
+        open: Wt
+      } = (0, gt.b)({
+        onDrop: kt,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Ui
+        disabled: Bt
       });
-      return (0, Zi.jsxs)("div", {
-        ...Si({
-          className: Wi()("ShaderPackDropZone", {
-            ActiveDrag: Xi,
-            Disabled: Ui
+      return (0, Mt.jsxs)("div", {
+        ...xt({
+          className: Nt()("ShaderPackDropZone", {
+            ActiveDrag: it,
+            Disabled: Bt
           })
         }),
-        children: [(0, Zi.jsx)("input", {
-          ...Pi({
+        children: [(0, Mt.jsx)("input", {
+          ...nt({
             webkitdirectory: "true"
           })
-        }), (0, Zi.jsxs)("div", {
+        }), (0, Mt.jsxs)("div", {
           className: "ShaderPackDropZoneBody",
-          children: [ui && (0, Zi.jsx)(li.e, {}), !ui && (0, Zi.jsxs)(Zi.Fragment, {
-            children: [(0, Zi.jsx)("div", {
+          children: [rt && (0, Mt.jsx)(Lt.c, {}), !rt && (0, Mt.jsxs)(Mt.Fragment, {
+            children: [(0, Mt.jsx)("div", {
               className: "ShaderPackDropZoneIcon",
-              children: (0, Zi.jsx)(Gi.e, {
+              children: (0, Mt.jsx)(Yt.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Zi.jsx)("div", {
+            }), (0, Mt.jsx)("div", {
               className: "ShaderPackDropZoneInstructions",
-              children: vi((0, Di.h)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, Zi.jsx)(Di.e, {
-              disabled: Ui,
-              openFolderPicker: Qi,
-              onFiles: ei
+              children: dt((0, Ut.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, Mt.jsx)(Ut.c, {
+              disabled: Bt,
+              openFolderPicker: Wt,
+              onFiles: kt
             })]
           })]
-        }), Ri && (0, Zi.jsx)("div", {
+        }), St && (0, Mt.jsx)("div", {
           className: "ShaderPackDropZoneFooter",
-          onDrop: ii => {
-            ii.preventDefault()
+          onDrop: tt => {
+            tt.preventDefault()
           },
-          children: Ri
+          children: St
         })]
       })
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       const {
-        t: ui
-      } = (0, Ii.H)(), [Ui, Ri] = (0, ei.useState)(!1), [Wi, mi] = (0, ei.useState)(null), li = (0, ei.useRef)(!1);
+        t: rt
+      } = (0, Dt.B)(), [Bt, St] = (0, kt.useState)(!1), [Nt, gt] = (0, kt.useState)(null), Lt = (0, kt.useRef)(!1);
       return {
-        loading: Ui,
-        error: Wi,
-        setError: mi,
-        onFiles: async function(Ui) {
-          if (!li.current) {
-            li.current = !0, Ri(!0), mi(null);
+        loading: Bt,
+        error: Nt,
+        setError: gt,
+        onFiles: async function(Bt) {
+          if (!Lt.current) {
+            Lt.current = !0, St(!0), gt(null);
             try {
-              await ii(await (0, vi.c)(Ui))
-            } catch (ei) {
-              ei instanceof Si.e ? mi((0, Pi.i)(ui, ei.translationKey, ei.params)) : (console.error("Failed to load the shader pack", ei), mi(ui("shaderPack:unexpectedError")))
+              await tt(await (0, dt.e)(Bt))
+            } catch (kt) {
+              kt instanceof xt.e ? gt((0, nt.l)(rt, kt.translationKey, kt.params)) : (console.error("Failed to load the shader pack", kt), gt(rt("shaderPack:unexpectedError")))
             } finally {
-              li.current = !1, Ri(!1)
+              Lt.current = !1, St(!1)
             }
           }
         }
       }
     }
   },
-  10669: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Pi
+  10661: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => nt
     });
-    var ei = Ui(80),
-      Ri = Ui(8217),
-      Wi = Ui(1470),
-      mi = Ui(8208),
-      li = Ui(1366);
-    const Gi = "\ue000",
-      Ii = "\ue001",
-      vi = new RegExp(`([${Gi}${Ii}])`);
+    var kt = Bt(69),
+      St = Bt(8179),
+      Nt = Bt(1452),
+      gt = Bt(8176),
+      Lt = Bt(1338);
+    const Yt = "\ue000",
+      Dt = "\ue001",
+      dt = new RegExp(`([${Yt}${Dt}])`);
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        href: ui,
-        text: Ui
-      } = ii;
-      return (0, li.jsx)("a", {
+        href: rt,
+        text: Bt
+      } = tt;
+      return (0, Lt.jsx)("a", {
         className: "ShaderPackHelpLink",
-        href: ui,
+        href: rt,
         target: "_blank",
         rel: "noopener noreferrer",
-        children: Ui
+        children: Bt
       })
     }
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        className: ui
-      } = ii;
+        className: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Wi.H)(), Pi = Ui("shaderPackListing:bloxdhubHelp", {
-        site: Gi,
-        docs: Ii
-      }).split(vi);
-      return (0, li.jsx)("p", {
-        className: ui,
-        children: Pi.map(((ii, ui) => ii === Gi ? (0, li.jsx)(Si, {
-          href: Ri.k,
-          text: Ri.c
-        }, ui) : ii === Ii ? (0, li.jsx)(Si, {
-          href: mi.b,
-          text: Ui("shaderPackListing:docsLinkText")
-        }, ui) : (0, li.jsx)(ei.Fragment, {
-          children: ii
-        }, ui)))
+        t: Bt
+      } = (0, Nt.B)(), nt = Bt("shaderPackListing:bloxdhubHelp", {
+        site: Yt,
+        docs: Dt
+      }).split(dt);
+      return (0, Lt.jsx)("p", {
+        className: rt,
+        children: nt.map(((tt, rt) => tt === Yt ? (0, Lt.jsx)(xt, {
+          href: St.h,
+          text: St.b
+        }, rt) : tt === Dt ? (0, Lt.jsx)(xt, {
+          href: gt.d,
+          text: Bt("shaderPackListing:docsLinkText")
+        }, rt) : (0, Lt.jsx)(kt.Fragment, {
+          children: tt
+        }, rt)))
       })
     }
   },
-  8208: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      D: () => Yi,
-      E: () => ji,
-      H: () => Si,
-      L: () => Vi,
-      N: () => Qi,
-      R: () => oi,
-      V: () => Ki,
-      Z: () => mi,
-      _: () => ci,
-      b: () => Gi,
-      cb: () => Ii,
-      e: () => di,
-      eb: () => li,
-      fb: () => Ni,
-      g: () => ri,
-      i: () => zi,
-      jb: () => yi,
-      l: () => Di,
-      m: () => Pi,
-      nb: () => si,
-      p: () => Hi,
-      qb: () => ni,
-      r: () => Zi,
-      u: () => Ei,
-      y: () => Fi,
-      z: () => Xi
+  8176: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      C: () => bt,
+      E: () => xt,
+      H: () => yt,
+      L: () => Wt,
+      P: () => Jt,
+      S: () => Tt,
+      V: () => gt,
+      Y: () => ut,
+      _: () => Dt,
+      bb: () => Lt,
+      d: () => Yt,
+      eb: () => Ct,
+      f: () => Zt,
+      gb: () => Vt,
+      h: () => Pt,
+      j: () => ft,
+      k: () => Ut,
+      kb: () => Xt,
+      m: () => nt,
+      n: () => Ft,
+      nb: () => mt,
+      o: () => Mt,
+      s: () => pt,
+      u: () => At,
+      v: () => it,
+      y: () => Kt
     });
-    var ei = Ui(8217),
-      Ri = Ui(433),
-      Wi = Ui(7320);
-    const mi = "/shader-packs",
-      li = `${mi}/publish`,
-      Gi = "/docs/shaders";
+    var kt = Bt(8179),
+      St = Bt(459),
+      Nt = Bt(7181);
+    const gt = "/shader-packs",
+      Lt = `${gt}/publish`,
+      Yt = "/docs/shaders";
 
-    function Ii(ii) {
-      return `${mi}/${encodeURIComponent(ii)}`
+    function Dt(tt) {
+      return `${gt}/${encodeURIComponent(tt)}`
     }
-    let vi = null;
+    let dt = null;
 
-    function Si(ii) {
-      vi = {
-        path: ii,
+    function xt(tt) {
+      dt = {
+        path: tt,
         onPauseMenu: arguments.length > 1 && void 0 !== arguments[1] && arguments[1]
       }
     }
 
-    function Pi() {
-      return vi
+    function nt() {
+      return dt
     }
 
-    function Di() {
-      vi = null
+    function Ut() {
+      dt = null
     }
 
-    function Zi(ii) {
-      return ii.playerHasRank("developer") || ii.playerHasRank("admin")
+    function Mt(tt) {
+      return tt.playerHasRank("developer") || tt.playerHasRank("admin")
     }
-    const Xi = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      Qi = {
+    const it = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      Wt = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -843,89 +843,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function zi(ii, ui) {
-      return ii.withFeatures.includes(ui) ? "with" : ii.withoutFeatures.includes(ui) ? "without" : null
+    function ft(tt, rt) {
+      return tt.withFeatures.includes(rt) ? "with" : tt.withoutFeatures.includes(rt) ? "without" : null
     }
 
-    function Yi(ii) {
-      return null === ii ? "with" : "with" === ii ? "without" : null
+    function Kt(tt) {
+      return null === tt ? "with" : "with" === tt ? "without" : null
     }
 
-    function di(ii) {
-      return "with" === ii ? "only" : null === ii ? "include" : void 0
+    function Zt(tt) {
+      return "with" === tt ? "only" : null === tt ? "include" : void 0
     }
 
-    function si(ii, ui) {
-      const Ui = zi(ii, ui),
-        ei = ii => ii.filter((ii => ii !== ui));
+    function Xt(tt, rt) {
+      const Bt = ft(tt, rt),
+        kt = tt => tt.filter((tt => tt !== rt));
       return {
-        withFeatures: null === Ui ? [...ii.withFeatures, ui] : ei(ii.withFeatures),
-        withoutFeatures: "with" === Ui ? [...ii.withoutFeatures, ui] : ei(ii.withoutFeatures)
+        withFeatures: null === Bt ? [...tt.withFeatures, rt] : kt(tt.withFeatures),
+        withoutFeatures: "with" === Bt ? [...tt.withoutFeatures, rt] : kt(tt.withoutFeatures)
       }
     }
-    const Oi = "section",
-      ti = "sort",
-      Ti = "filters",
-      qi = "q",
-      gi = "banned",
-      ri = "popular",
-      ki = "strict";
+    const Qt = "section",
+      wt = "sort",
+      ht = "filters",
+      Ot = "q",
+      jt = "banned",
+      Pt = "popular",
+      ct = "strict";
 
-    function ji(ii) {
-      var ui, Ui, Ri;
-      const mi = ii.get(Oi),
-        li = (null !== (ui = ii.get(Ti)) && void 0 !== ui ? ui : ki).split(","),
-        Gi = ii.get(gi);
+    function bt(tt) {
+      var rt, Bt, St;
+      const gt = tt.get(Qt),
+        Lt = (null !== (rt = tt.get(ht)) && void 0 !== rt ? rt : ct).split(","),
+        Yt = tt.get(jt);
       return {
-        section: "favourites" === mi || "mine" === mi ? mi : "explore",
-        sort: null !== (Ui = ei.K.find((ui => ui === ii.get(ti)))) && void 0 !== Ui ? Ui : ri,
-        withFeatures: Xi.filter((ii => li.includes(ii) && !li.includes(`-${ii}`))),
-        withoutFeatures: Xi.filter((ii => li.includes(`-${ii}`))),
-        searchQuery: (null === (Ri = ii.get(qi)) || void 0 === Ri ? void 0 : Ri.slice(0, ei.U)) || null,
-        pageNumber: (0, Wi.e)(ii.get(Wi.d)),
-        banned: "only" === Gi ? "with" : "include" === Gi ? null : "without"
+        section: "favourites" === gt || "mine" === gt ? gt : "explore",
+        sort: null !== (Bt = kt.C.find((rt => rt === tt.get(wt)))) && void 0 !== Bt ? Bt : Pt,
+        withFeatures: it.filter((tt => Lt.includes(tt) && !Lt.includes(`-${tt}`))),
+        withoutFeatures: it.filter((tt => Lt.includes(`-${tt}`))),
+        searchQuery: (null === (St = tt.get(Ot)) || void 0 === St ? void 0 : St.slice(0, kt.Q)) || null,
+        pageNumber: (0, Nt.i)(tt.get(Nt.e)),
+        banned: "only" === Yt ? "with" : "include" === Yt ? null : "without"
       }
     }
 
-    function ni(ii, ui) {
-      var Ui;
-      const ei = fi(ui);
-      (0, Wi.f)(ii, Oi, "explore" === ui.section ? null : ui.section), (0, Wi.f)(ii, ti, ui.sort === ri ? null : ui.sort), (0, Wi.f)(ii, Ti, ei === ki ? null : ei), (0, Wi.f)(ii, qi, ui.searchQuery), (0, Wi.f)(ii, gi, null !== (Ui = di(ui.banned)) && void 0 !== Ui ? Ui : null), (0, Wi.i)(ii, ui.pageNumber)
+    function mt(tt, rt) {
+      var Bt;
+      const kt = st(rt);
+      (0, Nt.j)(tt, Qt, "explore" === rt.section ? null : rt.section), (0, Nt.j)(tt, wt, rt.sort === Pt ? null : rt.sort), (0, Nt.j)(tt, ht, kt === ct ? null : kt), (0, Nt.j)(tt, Ot, rt.searchQuery), (0, Nt.j)(tt, jt, null !== (Bt = Zt(rt.banned)) && void 0 !== Bt ? Bt : null), (0, Nt.m)(tt, rt.pageNumber)
     }
 
-    function Vi(ii) {
-      const ui = new URLSearchParams;
-      return ni(ui, {
+    function yt(tt) {
+      const rt = new URLSearchParams;
+      return mt(rt, {
         section: "explore",
-        sort: ri,
-        withFeatures: "strict" === ii ? [ii] : [ii, "strict"],
+        sort: Pt,
+        withFeatures: "strict" === tt ? [tt] : [tt, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${mi}?${ui.toString()}`
+      }), `${gt}?${rt.toString()}`
     }
 
-    function Hi(ii) {
-      return fi(ii) === ki
+    function Ft(tt) {
+      return st(tt) === ct
     }
 
-    function Ei(ii) {
-      return null !== ii.searchQuery || "with" === ii.banned || fi(ii) !== ki
+    function pt(tt) {
+      return null !== tt.searchQuery || "with" === tt.banned || st(tt) !== ct
     }
 
-    function fi(ii) {
-      return Xi.flatMap((ui => {
-        const Ui = zi(ii, ui);
-        return "with" === Ui ? [ui] : "without" === Ui ? [`-${ui}`] : []
+    function st(tt) {
+      return it.flatMap((rt => {
+        const Bt = ft(tt, rt);
+        return "with" === Bt ? [rt] : "without" === Bt ? [`-${rt}`] : []
       })).join(",")
     }
-    const Ni = {
+    const Ct = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      yi = {
+      Vt = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -933,213 +933,213 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function Ki(ii) {
-      return Math.round(100 * Math.max(0, 1 - 1 / ii))
+    function Tt(tt) {
+      return Math.round(100 * Math.max(0, 1 - 1 / tt))
     }
 
-    function ci(ii, ui, Ui, Ri) {
-      const Wi = [];
-      ii.isBanned && Wi.push({
+    function ut(tt, rt, Bt, St) {
+      const Nt = [];
+      tt.isBanned && Nt.push({
         tone: "warning",
-        text: Ri("shaderPackListing:ownerBanned"),
+        text: St("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: mi
-      } = ii;
-      if (null === ii.brokenError || mi && !mi.error || Wi.push({
+        pending: gt
+      } = tt;
+      if (null === tt.brokenError || gt && !gt.error || Nt.push({
           tone: "warning",
-          text: Ri("shaderPackListing:ownerBroken"),
-          detail: ii.brokenError
-        }), null !== mi && void 0 !== mi && mi.error) Wi.push({
+          text: St("shaderPackListing:ownerBroken"),
+          detail: tt.brokenError
+        }), null !== gt && void 0 !== gt && gt.error) Nt.push({
         tone: "warning",
-        text: Ri(ui ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, ei.p)(mi.error) ? null : mi.error
+        text: St(rt ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, kt.k)(gt.error) ? null : gt.error
       });
-      else if (mi) {
-        const ii = null === mi.renderNotBefore ? 0 : mi.renderNotBefore - Ui,
-          ei = String(Math.ceil(ii / 6e4)),
-          li = Ri(ui ? ii > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ii > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: ei
+      else if (gt) {
+        const tt = null === gt.renderNotBefore ? 0 : gt.renderNotBefore - Bt,
+          kt = String(Math.ceil(tt / 6e4)),
+          Lt = St(rt ? tt > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : tt > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: kt
           });
-        Wi.push({
+        Nt.push({
           tone: "info",
-          text: li,
+          text: Lt,
           detail: null
         })
       }
-      return ii.listed || Wi.push({
+      return tt.listed || Nt.push({
         tone: "info",
-        text: Ri("shaderPackListing:ownerUnlisted"),
+        text: St("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), Wi
+      }), Nt
     }
 
-    function oi(ii) {
-      return Math.max(1, Math.round(ii / 1024))
+    function Jt(tt) {
+      return Math.max(1, Math.round(tt / 1024))
     }
 
-    function Fi(ii, ui, Ui) {
-      return ii instanceof Ri.d && ii.errorMessageForUser ? ii.errorMessageForUser : ui(Ui)
+    function At(tt, rt, Bt) {
+      return tt instanceof St.c && tt.errorMessageForUser ? tt.errorMessageForUser : rt(Bt)
     }
   },
-  10630: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      shaderPackTextures: () => li
+  10638: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => gt,
+      shaderPackTextures: () => Lt
     });
-    var ei = Ui(8383);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(8334);
+    let St = null,
+      Nt = null;
 
-    function mi() {
-      return Wi ??= Promise.all([Ui.e(101), Ui.e(178)]).then((() => Ui(43852))).then((ii => {
+    function gt() {
+      return Nt ??= Promise.all([Bt.e(101), Bt.e(178)]).then((() => Bt(43893))).then((tt => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ui,
-          textureNameToIndex: Ui,
-          textureAnimationData: Wi
-        } = ii;
-        return Ri ??= (0, ei.j)(Ui, Wi, ui), Ri
-      })), Wi
+          FORMER_BLOCK_IMAGE_NAMES: rt,
+          textureNameToIndex: Bt,
+          textureAnimationData: Nt
+        } = tt;
+        return St ??= (0, kt.h)(Bt, Nt, rt), St
+      })), Nt
     }
 
-    function li() {
-      if (null === Ri) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Ri
+    function Lt() {
+      if (null === St) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return St
     }
   },
-  10641: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => vi,
-      g: () => Di,
-      i: () => Si
+  10647: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt,
+      f: () => Ut,
+      i: () => xt
     });
-    var ei = Ui(6174),
-      Ri = Ui(10646),
-      Wi = Ui(10652),
-      mi = Ui(10630),
-      li = Ui(792);
-    const Gi = 100,
-      Ii = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var kt = Bt(6035),
+      St = Bt(10649),
+      Nt = Bt(10652),
+      gt = Bt(10638),
+      Lt = Bt(814);
+    const Yt = 100,
+      Dt = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function vi(ii) {
-      var ui;
-      const Ui = null !== (ui = ii.warnings) && void 0 !== ui ? ui : [],
-        ei = ii.errors.length > 0 && 0 === ii.moreErrors && ii.errors.every((ii => null !== ii.file && Ii.some((ui => ii.message.includes(ui))) && Ui.some((ui => ui.file === ii.file && ui.line === ii.line))));
-      return ei ? {
-        forWarnings: ei,
-        errors: Ui,
+    function dt(tt) {
+      var rt;
+      const Bt = null !== (rt = tt.warnings) && void 0 !== rt ? rt : [],
+        kt = tt.errors.length > 0 && 0 === tt.moreErrors && tt.errors.every((tt => null !== tt.file && Dt.some((rt => tt.message.includes(rt))) && Bt.some((rt => rt.file === tt.file && rt.line === tt.line))));
+      return kt ? {
+        forWarnings: kt,
+        errors: Bt,
         warnings: []
       } : {
-        forWarnings: ei,
-        errors: ii.errors,
-        warnings: Ui
+        forWarnings: kt,
+        errors: tt.errors,
+        warnings: Bt
       }
     }
 
-    function Si(ii, ui, Ui) {
-      let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, li.z)();
-      return Pi(ii, ii.JF(ui, (0, mi.shaderPackTextures)()), Ui, ei)
+    function xt(tt, rt, Bt) {
+      let kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Lt.y)();
+      return nt(tt, tt.RJ(rt, (0, gt.shaderPackTextures)()), Bt, kt)
     }
-    async function Pi(ii, ui, Ui, Ri) {
-      if (ui.errors.length > 0) return Zi(ii, ui.errors, ui);
-      const Wi = await
-      function(ii) {
-        return (0, li.d)(ii, "validate the shader pack")
-      }(Ri);
-      if (!Wi) return null;
-      if (void 0 !== Ui && (0, ei.y)(Ui)) return Zi(ii, [], ui);
-      const mi = await async function(ii) {
+    async function nt(tt, rt, Bt, St) {
+      if (rt.errors.length > 0) return Mt(tt, rt.errors, rt);
+      const Nt = await
+      function(tt) {
+        return (0, Lt.e)(tt, "validate the shader pack")
+      }(St);
+      if (!Nt) return null;
+      if (void 0 !== Bt && (0, kt.z)(Bt)) return Mt(tt, [], rt);
+      const gt = await async function(tt) {
         try {
-          return await ii.requestDevice()
-        } catch (ui) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", ui), null
+          return await tt.requestDevice()
+        } catch (rt) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", rt), null
         }
-      }(Wi);
-      if (!mi) return null;
-      let Gi = !1;
-      mi.lost.then((() => {
-        Gi = !0
+      }(Nt);
+      if (!gt) return null;
+      let Yt = !1;
+      gt.lost.then((() => {
+        Yt = !0
       }));
       try {
-        const Ui = await Promise.all(ui.validationModules.map((ui => async function(ii, ui, Ui) {
-          ui.pushErrorScope("validation");
-          const ei = ui.createShaderModule({
-              code: Ui.code
+        const Bt = await Promise.all(rt.validationModules.map((rt => async function(tt, rt, Bt) {
+          rt.pushErrorScope("validation");
+          const kt = rt.createShaderModule({
+              code: Bt.code
             }),
-            Ri = ui.popErrorScope(),
+            St = rt.popErrorScope(),
             {
-              messages: Wi
-            } = await ei.getCompilationInfo(),
-            mi = Wi.filter((ii => "error" === ii.type)).map((ui => ii.mapValidationMessage(Ui, ui))),
-            li = await Ri;
-          li && 0 === mi.length && mi.push({
+              messages: Nt
+            } = await kt.getCompilationInfo(),
+            gt = Nt.filter((tt => "error" === tt.type)).map((rt => tt.mapValidationMessage(Bt, rt))),
+            Lt = await St;
+          Lt && 0 === gt.length && gt.push({
             file: null,
             line: 0,
-            message: li.message,
-            variants: [Ui.key]
+            message: Lt.message,
+            variants: [Bt.key]
           });
-          return mi
-        }(ii, mi, ui))));
-        return Gi ? null : Zi(ii, ii.Rx(Ui.flat()), ui)
-      } catch (Ii) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Ii), null
+          return gt
+        }(tt, gt, rt))));
+        return Yt ? null : Mt(tt, tt.Yq(Bt.flat()), rt)
+      } catch (Dt) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Dt), null
       } finally {
-        mi.destroy()
+        gt.destroy()
       }
     }
-    async function Di(ii, ui) {
-      var Ui, ei;
-      let Gi = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => ui.JF((0, Wi.storedShaderPackFiles)(ii), (0, mi.shaderPackTextures)());
-      if (!(0, Wi.shaderPackNeedsCheck)(ii, ui) || (0, Wi.isOtherApiVersion)(ii) || null !== (Ui = ii.validation) && void 0 !== Ui && Ui.failedInGame) return ii;
-      const Ii = await Pi(ui, Gi(), (0, Ri.shippedPresetOf)(ii), (0, li.z)());
-      if (!Ii) return ii;
-      const vi = !1 === (null === (ei = ii.validation) || void 0 === ei ? void 0 : ei.ok) && !ii.validation.fromRecheck,
-        Si = {
-          ...ii,
-          validation: vi ? Ii : {
-            ...Ii,
+    async function Ut(tt, rt) {
+      var Bt, kt;
+      let Yt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => rt.RJ((0, Nt.storedShaderPackFiles)(tt), (0, gt.shaderPackTextures)());
+      if (!(0, Nt.shaderPackNeedsCheck)(tt, rt) || (0, Nt.isOtherApiVersion)(tt) || null !== (Bt = tt.validation) && void 0 !== Bt && Bt.failedInGame) return tt;
+      const Dt = await nt(rt, Yt(), (0, St.shippedPresetOf)(tt), (0, Lt.y)());
+      if (!Dt) return tt;
+      const dt = !1 === (null === (kt = tt.validation) || void 0 === kt ? void 0 : kt.ok) && !tt.validation.fromRecheck,
+        xt = {
+          ...tt,
+          validation: dt ? Dt : {
+            ...Dt,
             fromRecheck: !0
           }
         };
-      return await (0, Wi.replaceShaderPack)(ii, Si, ui) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Si
+      return await (0, Nt.replaceShaderPack)(tt, xt, rt) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xt
     }
 
-    function Zi(ii, ui, Ui) {
+    function Mt(tt, rt, Bt) {
       return {
-        headerVersion: (0, Wi.pageShaderPackValidationVersion)(ii),
-        ok: 0 === ui.length,
-        errors: ui.slice(0, Gi),
-        moreErrors: Math.max(0, ui.length - Gi),
-        offInStrict: Ui.offInStrict,
-        warnings: Ui.warnings
+        headerVersion: (0, Nt.pageShaderPackValidationVersion)(tt),
+        ok: 0 === rt.length,
+        errors: rt.slice(0, Yt),
+        moreErrors: Math.max(0, rt.length - Yt),
+        offInStrict: Bt.offInStrict,
+        warnings: Bt.warnings
       }
     }
   },
-  8217: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      C: () => Ri,
-      G: () => ti,
-      K: () => Wi,
-      L: () => li,
-      N: () => mi,
-      Q: () => ei,
-      S: () => Pi,
-      U: () => vi,
-      Y: () => Oi,
-      Z: () => Si,
-      _: () => Ii,
-      c: () => Xi,
-      g: () => zi,
-      k: () => Qi,
-      o: () => Di,
-      p: () => si,
-      s: () => Zi,
-      v: () => Ti,
-      z: () => Gi
+  8179: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      C: () => Nt,
+      F: () => Lt,
+      J: () => gt,
+      M: () => kt,
+      P: () => nt,
+      Q: () => dt,
+      R: () => Qt,
+      T: () => xt,
+      V: () => Dt,
+      b: () => it,
+      e: () => ft,
+      h: () => Wt,
+      i: () => Ut,
+      k: () => Xt,
+      l: () => Mt,
+      p: () => ht,
+      s: () => Yt,
+      w: () => St,
+      z: () => wt
     });
-    const ei = ["forest", "desert", "water", "night", "cave"];
-    const Ri = {
+    const kt = ["forest", "desert", "water", "night", "cave"];
+    const St = {
         full: {
           width: 3840,
           height: 2160
@@ -1153,59 +1153,59 @@ export const modules = {
           height: 360
         }
       },
-      Wi = ["popular", "updated", "newest"],
-      mi = 3,
-      li = 32,
-      Gi = 300;
+      Nt = ["popular", "updated", "newest"],
+      gt = 3,
+      Lt = 32,
+      Yt = 300;
 
-    function Ii(ii, ui) {
-      return ii.slice(0, ui).replace(/[\uD800-\uDBFF]$/, "")
+    function Dt(tt, rt) {
+      return tt.slice(0, rt).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const vi = 64,
-      Si = 512,
-      Pi = 18e5;
+    const dt = 64,
+      xt = 512,
+      nt = 18e5;
 
-    function Di(ii) {
-      const ui = ii,
-        Ui = null === ui || void 0 === ui ? void 0 : ui.files;
-      return "number" === typeof(null === ui || void 0 === ui ? void 0 : ui.apiVersion) && "string" === typeof ui.name && (null === ui.author || "string" === typeof ui.author) && (void 0 === ui.keepCircleShadows || "boolean" === typeof ui.keepCircleShadows) && "object" === typeof Ui && null !== Ui && Object.values(Ui).every((ii => "string" === typeof ii))
+    function Ut(tt) {
+      const rt = tt,
+        Bt = null === rt || void 0 === rt ? void 0 : rt.files;
+      return "number" === typeof(null === rt || void 0 === rt ? void 0 : rt.apiVersion) && "string" === typeof rt.name && (null === rt.author || "string" === typeof rt.author) && (void 0 === rt.keepCircleShadows || "boolean" === typeof rt.keepCircleShadows) && "object" === typeof Bt && null !== Bt && Object.values(Bt).every((tt => "string" === typeof tt))
     }
 
-    function Zi(ii, ui) {
+    function Mt(tt, rt) {
       return {
-        apiVersion: ui.apiVersion,
-        name: ii.name,
-        author: ii.ownerName,
-        description: ii.description || null,
-        keepCircleShadows: !0 === ui.keepCircleShadows
+        apiVersion: rt.apiVersion,
+        name: tt.name,
+        author: tt.ownerName,
+        description: tt.description || null,
+        keepCircleShadows: !0 === rt.keepCircleShadows
       }
     }
-    const Xi = "Bloxdhub",
-      Qi = "https://bloxdhub.com/shaders";
+    const it = "Bloxdhub",
+      Wt = "https://bloxdhub.com/shaders";
 
-    function zi(ii) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ii)}`
+    function ft(tt) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(tt)}`
     }
-    const Yi = "Screenshot generation failed.",
-      di = "Its screenshots couldn't be generated:";
+    const Kt = "Screenshot generation failed.",
+      Zt = "Its screenshots couldn't be generated:";
 
-    function si(ii) {
-      var ui;
-      return ii === Yi || null !== (ui = null === ii || void 0 === ii ? void 0 : ii.startsWith(di)) && void 0 !== ui && ui
-    }
-
-    function Oi(ii, ui) {
-      return `shaderPacks/${ii}/${ui}.json`
+    function Xt(tt) {
+      var rt;
+      return tt === Kt || null !== (rt = null === tt || void 0 === tt ? void 0 : tt.startsWith(Zt)) && void 0 !== rt && rt
     }
 
-    function ti(ii, ui, Ui, ei) {
-      return null === ui.renderId ? Ti(ii, ui.baselineVersion, Ui, ei) : `${ii}/${function(ii,ui,Ui,ei){return`shaderPacks/${ii}/${ui}/${Ui}-${ei}.webp`}(ui.packId,ui.renderId,Ui,ei)}`
+    function Qt(tt, rt) {
+      return `shaderPacks/${tt}/${rt}.json`
     }
 
-    function Ti(ii, ui, Ui, ei) {
-      return `${ii}/${function(ii,ui,Ui){return`shaderPacks/baseline/${ii}/${ui}-${Ui}.webp`}(ui,Ui,ei)}`
+    function wt(tt, rt, Bt, kt) {
+      return null === rt.renderId ? ht(tt, rt.baselineVersion, Bt, kt) : `${tt}/${function(tt,rt,Bt,kt){return`shaderPacks/${tt}/${rt}/${Bt}-${kt}.webp`}(rt.packId,rt.renderId,Bt,kt)}`
+    }
+
+    function ht(tt, rt, Bt, kt) {
+      return `${tt}/${function(tt,rt,Bt){return`shaderPacks/baseline/${tt}/${rt}-${Bt}.webp`}(rt,Bt,kt)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

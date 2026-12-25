@@ -1,213 +1,213 @@
 export const id = 167;
 export const ids = [167, 204];
 export const modules = {
-  10630: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      shaderPackTextures: () => li
+  10638: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => gt,
+      shaderPackTextures: () => Lt
     });
-    var ei = Ui(8383);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(8334);
+    let St = null,
+      Nt = null;
 
-    function mi() {
-      return Wi ??= Promise.all([Ui.e(101), Ui.e(178)]).then((() => Ui(43852))).then((ii => {
+    function gt() {
+      return Nt ??= Promise.all([Bt.e(101), Bt.e(178)]).then((() => Bt(43893))).then((tt => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ui,
-          textureNameToIndex: Ui,
-          textureAnimationData: Wi
-        } = ii;
-        return Ri ??= (0, ei.j)(Ui, Wi, ui), Ri
-      })), Wi
+          FORMER_BLOCK_IMAGE_NAMES: rt,
+          textureNameToIndex: Bt,
+          textureAnimationData: Nt
+        } = tt;
+        return St ??= (0, kt.h)(Bt, Nt, rt), St
+      })), Nt
     }
 
-    function li() {
-      if (null === Ri) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Ri
+    function Lt() {
+      if (null === St) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return St
     }
   },
-  8383: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Pi,
-      c: () => li,
-      e: () => mi,
-      h: () => ei,
-      j: () => Xi,
-      n: () => Si,
-      p: () => Ri,
-      s: () => Wi,
-      w: () => Ii,
-      z: () => vi
+  8334: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt,
+      e: () => gt,
+      g: () => kt,
+      h: () => it,
+      k: () => xt,
+      l: () => St,
+      m: () => Nt,
+      o: () => Dt,
+      p: () => dt,
+      q: () => nt
     });
-    const ei = 5;
+    const kt = 5;
 
-    function Ri(ii) {
-      return ii === ei
+    function St(tt) {
+      return tt === kt
     }
 
-    function Wi(ii) {
-      return [...ii.features]
+    function Nt(tt) {
+      return [...tt.features]
     }
-    const mi = 262144,
-      li = 256,
-      Gi = 256;
+    const gt = 262144,
+      Lt = 256,
+      Yt = 256;
 
-    function Ii(ii) {
-      if ("object" !== typeof ii || null === ii || Array.isArray(ii)) return "The pack has no files.";
-      const ui = [];
-      for (const [Ui, ei] of Object.entries(ii)) {
-        if ("string" !== typeof ei) return `${Ui} isn't text.`;
-        ui.push({
-          path: Ui,
-          source: ei
+    function Dt(tt) {
+      if ("object" !== typeof tt || null === tt || Array.isArray(tt)) return "The pack has no files.";
+      const rt = [];
+      for (const [Bt, kt] of Object.entries(tt)) {
+        if ("string" !== typeof kt) return `${Bt} isn't text.`;
+        rt.push({
+          path: Bt,
+          source: kt
         })
       }
-      return ui.sort(((ii, ui) => Si(ii.path, ui.path))),
-        function(ii) {
-          if (0 === ii.length) return "The pack has no .wgsl files.";
-          if (ii.length > li) return `The pack has more than ${li} .wgsl files.`;
-          const ui = new Set;
+      return rt.sort(((tt, rt) => xt(tt.path, rt.path))),
+        function(tt) {
+          if (0 === tt.length) return "The pack has no .wgsl files.";
+          if (tt.length > Lt) return `The pack has more than ${Lt} .wgsl files.`;
+          const rt = new Set;
           for (const {
-              path: Ui
+              path: Bt
             }
-            of ii) {
-            const ii = Di(Ui);
-            if (null !== ii) return ii;
-            if (ui.has(Ui)) return `The pack has two files at ${Ui}.`;
-            ui.add(Ui)
+            of tt) {
+            const tt = Ut(Bt);
+            if (null !== tt) return tt;
+            if (rt.has(Bt)) return `The pack has two files at ${Bt}.`;
+            rt.add(Bt)
           }
-          return Pi(ii) > mi ? `The pack's .wgsl files are over ${mi/1024} KB in total.` : null
-        }(ui) ?? ui
+          return nt(tt) > gt ? `The pack's .wgsl files are over ${gt/1024} KB in total.` : null
+        }(rt) ?? rt
     }
 
-    function vi(ii) {
-      const ui = {};
-      for (const Ui of ii) ui[Ui.path] = Ui.source;
-      return ui
+    function dt(tt) {
+      const rt = {};
+      for (const Bt of tt) rt[Bt.path] = Bt.source;
+      return rt
     }
 
-    function Si(ii, ui) {
-      return ii < ui ? -1 : ii > ui ? 1 : 0
+    function xt(tt, rt) {
+      return tt < rt ? -1 : tt > rt ? 1 : 0
     }
 
-    function Pi(ii) {
-      const ui = new TextEncoder;
-      let Ui = 0;
+    function nt(tt) {
+      const rt = new TextEncoder;
+      let Bt = 0;
       for (const {
-          source: ei
+          source: kt
         }
-        of ii) Ui += ui.encode(ei).byteLength;
-      return Ui
+        of tt) Bt += rt.encode(kt).byteLength;
+      return Bt
     }
 
-    function Di(ii) {
-      if (!ii.toLowerCase().endsWith(".wgsl")) return `${ii} isn't a .wgsl file.`;
-      if (ii.length > Gi) return `A file path is over ${Gi} characters.`;
-      if (ii.includes("\\") || /[\u0000-\u001f]/.test(ii)) return `${ii} isn't a valid file path.`;
-      return ii.split("/").some((ii => "" === ii || "." === ii || ".." === ii)) ? `${ii} isn't a valid file path.` : null
+    function Ut(tt) {
+      if (!tt.toLowerCase().endsWith(".wgsl")) return `${tt} isn't a .wgsl file.`;
+      if (tt.length > Yt) return `A file path is over ${Yt} characters.`;
+      if (tt.includes("\\") || /[\u0000-\u001f]/.test(tt)) return `${tt} isn't a valid file path.`;
+      return tt.split("/").some((tt => "" === tt || "." === tt || ".." === tt)) ? `${tt} isn't a valid file path.` : null
     }
-    const Zi = /^(.*)\[rot\[([1-4])$/;
+    const Mt = /^(.*)\[rot\[([1-4])$/;
 
-    function Xi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const ei = new Map;
-      ui.forEach(((ii, ui) => {
+    function it(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const kt = new Map;
+      rt.forEach(((tt, rt) => {
         let {
-          numAnimStates: Ui,
-          animStartIdx: Ri
-        } = ii;
-        for (let Wi = 1; Wi < Ui; Wi++) ei.set(Ri + Wi - 1, ui)
+          numAnimStates: Bt,
+          animStartIdx: St
+        } = tt;
+        for (let Nt = 1; Nt < Bt; Nt++) kt.set(St + Nt - 1, rt)
       }));
-      const Ri = Object.entries(ii),
-        Wi = new Map;
-      for (const [Xi, Qi] of Ri) {
-        const ii = Zi.exec(Xi);
-        "1" === ii?.[2] && Wi.set(ii[1], Qi + 1)
+      const St = Object.entries(tt),
+        Nt = new Map;
+      for (const [it, Wt] of St) {
+        const tt = Mt.exec(it);
+        "1" === tt?.[2] && Nt.set(tt[1], Wt + 1)
       }
-      const mi = ii => {
-          const ui = Zi.exec(ii);
-          return ui && Wi.has(ui[1]) ? {
-            root: ui[1],
-            rotation: Number(ui[2]) - 1
+      const gt = tt => {
+          const rt = Mt.exec(tt);
+          return rt && Nt.has(rt[1]) ? {
+            root: rt[1],
+            rotation: Number(rt[2]) - 1
           } : null
         },
-        li = new Set(Ri.map((ii => {
-          let [ui] = ii;
-          return mi(ui)?.root ?? ui
+        Lt = new Set(St.map((tt => {
+          let [rt] = tt;
+          return gt(rt)?.root ?? rt
         }))),
-        Gi = (ii, Ui) => {
-          const ei = ii.replace(/_?0$/, "");
-          return (ui[Ui]?.numAnimStates ?? 0) > 1 && !li.has(ei) ? ei : ii
+        Yt = (tt, Bt) => {
+          const kt = tt.replace(/_?0$/, "");
+          return (rt[Bt]?.numAnimStates ?? 0) > 1 && !Lt.has(kt) ? kt : tt
         },
-        Ii = new Map;
-      for (const [Zi, Xi] of Ri) Ii.set(Xi, Gi(mi(Zi)?.root ?? Zi, Xi));
-      const vi = Ri.reduce(((ii, ui) => {
-          let [, Ui] = ui;
-          return Math.max(ii, Ui + 1)
+        Dt = new Map;
+      for (const [Mt, it] of St) Dt.set(it, Yt(gt(Mt)?.root ?? Mt, it));
+      const dt = St.reduce(((tt, rt) => {
+          let [, Bt] = rt;
+          return Math.max(tt, Bt + 1)
         }), 0),
-        Si = Array.from({
-          length: vi
-        }, ((ii, ui) => ({
-          id: ui + 1,
+        xt = Array.from({
+          length: dt
+        }, ((tt, rt) => ({
+          id: rt + 1,
           rotation: 0
         }))),
-        Pi = new Map,
-        Di = new Map;
-      for (const [Zi, Xi] of Ri) {
-        const ii = mi(Zi),
-          ui = ei.get(Xi);
-        if (void 0 !== ui) {
-          const Ui = Ii.get(ui);
-          Di.set(Zi, {
-            name: Zi,
-            texture: Ui,
+        nt = new Map,
+        Ut = new Map;
+      for (const [Mt, it] of St) {
+        const tt = gt(Mt),
+          rt = kt.get(it);
+        if (void 0 !== rt) {
+          const Bt = Dt.get(rt);
+          Ut.set(Mt, {
+            name: Mt,
+            texture: Bt,
             kind: "frame"
-          }), ii && !Di.has(ii.root) && Di.set(ii.root, {
-            name: ii.root,
-            texture: Ui,
+          }), tt && !Ut.has(tt.root) && Ut.set(tt.root, {
+            name: tt.root,
+            texture: Bt,
             kind: "frame"
           });
           continue
         }
-        const Ui = Ii.get(Xi),
-          Ri = ii?.root ?? Zi;
-        if (Ui !== Ri && Di.set(Ri, {
-            name: Ri,
-            texture: Ui,
+        const Bt = Dt.get(it),
+          St = tt?.root ?? Mt;
+        if (Bt !== St && Ut.set(St, {
+            name: St,
+            texture: Bt,
             kind: "frame"
-          }), ii) {
-          const ui = Wi.get(ii.root);
-          Si[Xi] = {
-            id: ui,
-            rotation: ii.rotation
-          }, Pi.set(Ui, ui), Di.set(Zi, {
-            name: Zi,
-            texture: Ui,
+          }), tt) {
+          const rt = Nt.get(tt.root);
+          xt[it] = {
+            id: rt,
+            rotation: tt.rotation
+          }, nt.set(Bt, rt), Ut.set(Mt, {
+            name: Mt,
+            texture: Bt,
             kind: "rotation"
           })
-        } else Pi.set(Ui, Xi + 1)
+        } else nt.set(Bt, it + 1)
       }
-      for (const Zi of Pi.keys()) Di.delete(Zi);
-      for (const [Zi, Xi] of Ui) {
-        const ii = Pi.get(Xi);
-        void 0 === ii || Pi.has(Zi) || (Pi.set(Zi, ii), Di.delete(Zi))
+      for (const Mt of nt.keys()) Ut.delete(Mt);
+      for (const [Mt, it] of Bt) {
+        const tt = nt.get(it);
+        void 0 === tt || nt.has(Mt) || (nt.set(Mt, tt), Ut.delete(Mt))
       }
       return {
-        named: [...Pi].sort(((ii, ui) => {
-          let [Ui] = ii, [ei] = ui;
-          return Ui < ei ? -1 : Ui > ei ? 1 : 0
-        })).map((ii => {
-          let [ui, Ui] = ii;
+        named: [...nt].sort(((tt, rt) => {
+          let [Bt] = tt, [kt] = rt;
+          return Bt < kt ? -1 : Bt > kt ? 1 : 0
+        })).map((tt => {
+          let [rt, Bt] = tt;
           return {
-            name: ui,
-            id: Ui
+            name: rt,
+            id: Bt
           }
         })),
-        aliases: [...Di.values()],
-        layers: Si
+        aliases: [...Ut.values()],
+        layers: xt
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,67 +1,67 @@
 export const id = 358;
 export const ids = [358];
 export const modules = {
-  54738: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => We
+  54583: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Sk
     });
-    var ei = Ui(54742),
-      Ri = Ui(54787),
-      Wi = Ui(54793),
-      mi = Ui(80),
-      li = Ui(96),
-      Gi = Ui(54812),
-      Ii = Ui(54814),
-      vi = Ui(8074),
-      Si = Ui(54818),
-      Pi = Ui(2579),
-      Di = Ui(54825),
-      Zi = Ui(54839),
-      Xi = Ui.n(Zi),
-      Qi = Ui(54798),
-      zi = Ui(54805),
-      Yi = Ui(1956),
-      di = Ui(42491),
-      si = Ui(780),
-      Oi = Ui(4533),
-      ti = Ui(41708),
-      Ti = Ui(1928),
-      qi = Ui(458),
-      gi = Ui(1515),
-      ri = Ui(54895),
-      ki = Ui(54751),
-      ji = Ui(54755),
-      ni = Ui(2616),
-      Vi = Ui(3465),
-      Hi = Ui(31),
-      Ei = Ui(1399),
-      fi = Ui(42561);
-    const Ni = 1e4,
-      yi = 250,
-      Ki = 250;
-    var ci = Ui(54776);
-    const oi = 50,
-      Fi = 100;
-    const xi = 2e3,
-      ai = ki.D.define(),
-      Ai = ki.D.define(),
-      Mi = ki.D.define();
-    class bi extends ji.n {
-      constructor(ii, ui, Ui) {
-        super(), this.colour = ii, this.playerName = ui, this.showName = Ui
+    var kt = Bt(54589),
+      St = Bt(54636),
+      Nt = Bt(54640),
+      gt = Bt(69),
+      Lt = Bt(91),
+      Yt = Bt(54657),
+      Dt = Bt(54659),
+      dt = Bt(8054),
+      xt = Bt(54666),
+      nt = Bt(2532),
+      Ut = Bt(54675),
+      Mt = Bt(54690),
+      it = Bt.n(Mt),
+      Wt = Bt(54648),
+      ft = Bt(54654),
+      Kt = Bt(1912),
+      Zt = Bt(42603),
+      Xt = Bt(799),
+      Qt = Bt(4409),
+      wt = Bt(41763),
+      ht = Bt(1895),
+      Ot = Bt(467),
+      jt = Bt(1501),
+      Pt = Bt(54736),
+      ct = Bt(54598),
+      bt = Bt(54607),
+      mt = Bt(2571),
+      yt = Bt(3371),
+      Ft = Bt(19),
+      pt = Bt(1375),
+      st = Bt(42671);
+    const Ct = 1e4,
+      Vt = 250,
+      Tt = 250;
+    var ut = Bt(54624);
+    const Jt = 50,
+      At = 100;
+    const qt = 2e3,
+      zt = ct.I.define(),
+      lt = ct.I.define(),
+      ot = ct.I.define();
+    class et extends bt.r {
+      constructor(tt, rt, Bt) {
+        super(), this.colour = tt, this.playerName = rt, this.showName = Bt
       }
       toDOM() {
-        const ii = document.createElement("span");
-        ii.className = "cm-remote-cursor-wrapper", ii.style.borderLeftColor = this.colour;
-        const ui = document.createElement("span");
-        if (ui.className = "cm-remote-cursor", ui.style.borderLeftColor = this.colour, ii.appendChild(ui), this.showName) {
-          const ui = document.createElement("span");
-          ui.className = "cm-remote-cursor-name", ui.style.backgroundColor = this.colour, ui.textContent = this.playerName, ii.appendChild(ui)
+        const tt = document.createElement("span");
+        tt.className = "cm-remote-cursor-wrapper", tt.style.borderLeftColor = this.colour;
+        const rt = document.createElement("span");
+        if (rt.className = "cm-remote-cursor", rt.style.borderLeftColor = this.colour, tt.appendChild(rt), this.showName) {
+          const rt = document.createElement("span");
+          rt.className = "cm-remote-cursor-name", rt.style.backgroundColor = this.colour, rt.textContent = this.playerName, tt.appendChild(rt)
         }
-        return ii
+        return tt
       }
-      eq(ii) {
-        return this.colour === ii.colour && this.playerName === ii.playerName && this.showName === ii.showName
+      eq(tt) {
+        return this.colour === tt.colour && this.playerName === tt.playerName && this.showName === tt.showName
       }
       get estimatedHeight() {
         return -1
@@ -71,136 +71,136 @@ export const modules = {
       }
     }
 
-    function Ji(ii, ui) {
-      const Ui = [],
-        ei = [];
-      for (const [, mi] of ii) {
-        const ii = ui - mi.lastMoved < xi;
-        if (Ui.push({
-            pos: mi.head,
-            decoration: ji.b.widget({
-              widget: new bi(mi.colour, mi.playerName, ii),
+    function Ht(tt, rt) {
+      const Bt = [],
+        kt = [];
+      for (const [, gt] of tt) {
+        const tt = rt - gt.lastMoved < qt;
+        if (Bt.push({
+            pos: gt.head,
+            decoration: bt.c.widget({
+              widget: new et(gt.colour, gt.playerName, tt),
               side: 1
             })
-          }), mi.anchor !== mi.head) {
-          const ii = Math.min(mi.anchor, mi.head),
-            ui = Math.max(mi.anchor, mi.head);
-          ei.push({
-            from: ii,
-            to: ui,
-            decoration: ji.b.mark({
+          }), gt.anchor !== gt.head) {
+          const tt = Math.min(gt.anchor, gt.head),
+            rt = Math.max(gt.anchor, gt.head);
+          kt.push({
+            from: tt,
+            to: rt,
+            decoration: bt.c.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${mi.colour}33`
+                style: `background-color: ${gt.colour}33`
               }
             })
           })
         }
       }
-      const Ri = new ki.w,
-        Wi = [];
-      for (const mi of Ui) Wi.push({
+      const St = new ct.B,
+        Nt = [];
+      for (const gt of Bt) Nt.push({
         bias: 1,
-        deco: mi.decoration,
-        from: mi.pos,
-        to: mi.pos
+        deco: gt.decoration,
+        from: gt.pos,
+        to: gt.pos
       });
-      for (const mi of ei) Wi.push({
+      for (const gt of kt) Nt.push({
         bias: 0,
-        deco: mi.decoration,
-        from: mi.from,
-        to: mi.to
+        deco: gt.decoration,
+        from: gt.from,
+        to: gt.to
       });
-      Wi.sort(((ii, ui) => ii.from - ui.from || ii.deco.startSide - ui.deco.startSide || ii.bias - ui.bias));
-      for (const mi of Wi) Ri.add(mi.from, mi.to, mi.deco);
-      return Ri.finish()
+      Nt.sort(((tt, rt) => tt.from - rt.from || tt.deco.startSide - rt.deco.startSide || tt.bias - rt.bias));
+      for (const gt of Nt) St.add(gt.from, gt.to, gt.deco);
+      return St.finish()
     }
-    const wi = ki.G.define({
+    const vt = ct.M.define({
       create: () => ({
         cursors: new Map,
-        lu: ji.b.none
+        dr: bt.c.none
       }),
-      update(ii, ui) {
-        let Ui = ii.cursors,
-          ei = !1;
-        if (ui.docChanged) {
-          const ii = new Map;
-          for (const [ei, Ri] of Ui) ii.set(ei, {
-            ...Ri,
-            anchor: ui.changes.mapPos(Ri.anchor, 1),
-            head: ui.changes.mapPos(Ri.head, 1)
+      update(tt, rt) {
+        let Bt = tt.cursors,
+          kt = !1;
+        if (rt.docChanged) {
+          const tt = new Map;
+          for (const [kt, St] of Bt) tt.set(kt, {
+            ...St,
+            anchor: rt.changes.mapPos(St.anchor, 1),
+            head: rt.changes.mapPos(St.head, 1)
           });
-          Ui = ii, ei = !0
+          Bt = tt, kt = !0
         }
-        for (const Ri of ui.effects)
-          if (Ri.is(ai)) {
-            if (!Number.isInteger(Ri.value.anchor) || !Number.isInteger(Ri.value.head)) {
-              console.warn(`Code Editor: ignored player ${Ri.value.playerId}'s cursor at ${Ri.value.anchor}-${Ri.value.head}`);
+        for (const St of rt.effects)
+          if (St.is(zt)) {
+            if (!Number.isInteger(St.value.anchor) || !Number.isInteger(St.value.head)) {
+              console.warn(`Code Editor: ignored player ${St.value.playerId}'s cursor at ${St.value.anchor}-${St.value.head}`);
               continue
             }
-            const Wi = ui.state.doc.length,
-              mi = {
-                ...Ri.value,
-                anchor: Math.min(Ri.value.anchor, Wi),
-                head: Math.min(Ri.value.head, Wi)
+            const Nt = rt.state.doc.length,
+              gt = {
+                ...St.value,
+                anchor: Math.min(St.value.anchor, Nt),
+                head: Math.min(St.value.head, Nt)
               };
-            Ui === ii.cursors && (Ui = new Map(Ui)), Ui.set(mi.playerId, mi), ei = !0
-          } else Ri.is(Ai) ? Ui.has(Ri.value) && (Ui === ii.cursors && (Ui = new Map(Ui)), Ui.delete(Ri.value), ei = !0) : Ri.is(Mi) && (ei = !0);
-        return ei ? {
-          cursors: Ui,
-          lu: Ji(Ui, Date.now())
-        } : ii
+            Bt === tt.cursors && (Bt = new Map(Bt)), Bt.set(gt.playerId, gt), kt = !0
+          } else St.is(lt) ? Bt.has(St.value) && (Bt === tt.cursors && (Bt = new Map(Bt)), Bt.delete(St.value), kt = !0) : St.is(ot) && (kt = !0);
+        return kt ? {
+          cursors: Bt,
+          dr: Ht(Bt, Date.now())
+        } : tt
       },
-      provide: ii => ji.i.lu.from(ii, (ii => ii.lu))
+      provide: tt => bt.h.dr.from(tt, (tt => tt.dr))
     });
-    const Bi = ki.D.define(),
-      Li = ji.b.mark({
+    const It = ct.I.define(),
+      Gt = bt.c.mark({
         class: "CodeInsertFlash"
       }),
-      Ci = ki.G.define({
-        create: () => ji.b.none,
-        update(ii, ui) {
-          let Ui = ii.map(ui.changes);
-          for (const ei of ui.effects) ei.is(Bi) && (Ui = ei.value ? ji.b.set(Li.range(ei.value.from, ei.value.to)) : ji.b.none);
-          return Ui
+      Rt = ct.M.define({
+        create: () => bt.c.none,
+        update(tt, rt) {
+          let Bt = tt.map(rt.changes);
+          for (const kt of rt.effects) kt.is(It) && (Bt = kt.value ? bt.c.set(Gt.range(kt.value.from, kt.value.to)) : bt.c.none);
+          return Bt
         },
-        provide: ii => ji.i.lu.from(ii)
+        provide: tt => bt.h.dr.from(tt)
       }),
-      iu = ki.G.define({
+      Et = ct.M.define({
         create: () => !1,
-        update: (ii, ui) => ii || void 0 !== ui.annotation(ki.M.userEvent) && !ui.annotation(ki.M.remote)
+        update: (tt, rt) => tt || void 0 !== rt.annotation(ct.Q.userEvent) && !rt.annotation(ct.Q.remote)
       }),
-      uu = [Ci, iu];
+      tr = [Rt, Et];
 
-    function Uu(ii) {
-      return ii.field(iu)
+    function rr(tt) {
+      return tt.field(Et)
     }
-    const eu = ki.D.define(),
-      Ru = ["CodeLineFlash", "CodeLineFlashAgain"].map((ii => ji.b.line({
+    const Br = ct.I.define(),
+      kr = ["CodeLineFlash", "CodeLineFlashAgain"].map((tt => bt.c.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${ii} 1500ms ease-out`
+          style: `animation: ${tt} 1500ms ease-out`
         }
       }))),
-      Wu = [ki.G.define({
-        create: () => ji.b.none,
-        update(ii, ui) {
-          let Ui = ii.map(ui.changes);
-          for (const ei of ui.effects)
-            if (ei.is(eu)) {
-              const ii = Ru[Ui.iter().value === Ru[0] ? 1 : 0];
-              Ui = null === ei.value ? ji.b.none : ji.b.set(ii.range(ei.value))
-            } return Ui
+      Sr = [ct.M.define({
+        create: () => bt.c.none,
+        update(tt, rt) {
+          let Bt = tt.map(rt.changes);
+          for (const kt of rt.effects)
+            if (kt.is(Br)) {
+              const tt = kr[Bt.iter().value === kr[0] ? 1 : 0];
+              Bt = null === kt.value ? bt.c.none : bt.c.set(tt.range(kt.value))
+            } return Bt
         },
-        provide: ii => ji.i.lu.from(ii)
-      }), ji.m.fromClass(class {
-        constructor(ii) {
-          this.view = ii, this.timer = void 0
+        provide: tt => bt.h.dr.from(tt)
+      }), bt.o.fromClass(class {
+        constructor(tt) {
+          this.view = tt, this.timer = void 0
         }
-        update(ii) {
-          ii.transactions.some((ii => ii.effects.some((ii => ii.is(eu) && null !== ii.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(tt) {
+          tt.transactions.some((tt => tt.effects.some((tt => tt.is(Br) && null !== tt.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: eu.of(null)
+              effects: Br.of(null)
             })
           }), 1500))
         }
@@ -208,331 +208,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      mu = 3e4;
+      Nr = 3e4;
 
-    function lu(ii, ui) {
-      const Ui = (0, mi.useRef)(null);
-      (0, mi.useEffect)((() => {
-        var ii;
-        (null === (ii = Ui.current) || void 0 === ii ? void 0 : ii.path) !== ui && (Ui.current = null)
-      }), [ui]);
-      const ei = ii => {
-        var ei;
-        const Ri = Ui.current;
-        if (null === ii || void 0 === ii || !ii.dom.isConnected || !Ri || Ri.path !== ui) return;
-        Ui.current = null;
+    function gr(tt, rt) {
+      const Bt = (0, gt.useRef)(null);
+      (0, gt.useEffect)((() => {
+        var tt;
+        (null === (tt = Bt.current) || void 0 === tt ? void 0 : tt.path) !== rt && (Bt.current = null)
+      }), [rt]);
+      const kt = tt => {
+        var kt;
+        const St = Bt.current;
+        if (null === tt || void 0 === tt || !tt.dom.isConnected || !St || St.path !== rt) return;
+        Bt.current = null;
         const {
-          OS: mi
-        } = Ri;
-        if (mi && null !== mi.text && performance.now() - mi.at < mu) {
-          const ui = function(ii, ui) {
-            if (ii === ui) return null;
-            const Ui = Math.min(ii.length, ui.length);
-            let ei = 0;
-            for (; ei < Ui && ii[ei] === ui[ei];) ei++;
-            let Ri = 0;
-            for (; Ri < Ui - ei && ii[ii.length - 1 - Ri] === ui[ui.length - 1 - Ri];) Ri++;
+          Vx: gt
+        } = St;
+        if (gt && null !== gt.text && performance.now() - gt.at < Nr) {
+          const rt = function(tt, rt) {
+            if (tt === rt) return null;
+            const Bt = Math.min(tt.length, rt.length);
+            let kt = 0;
+            for (; kt < Bt && tt[kt] === rt[kt];) kt++;
+            let St = 0;
+            for (; St < Bt - kt && tt[tt.length - 1 - St] === rt[rt.length - 1 - St];) St++;
             return {
-              from: ei,
-              to: ii.length - Ri,
-              insert: ui.slice(ei, ui.length - Ri)
+              from: kt,
+              to: tt.length - St,
+              insert: rt.slice(kt, rt.length - St)
             }
-          }(ii.state.doc.toString(), mi.text);
-          null !== ui && ii.dispatch({
-            changes: ui,
-            userEvent: mi.placed ? "input" : void 0
+          }(tt.state.doc.toString(), gt.text);
+          null !== rt && tt.dispatch({
+            changes: rt,
+            userEvent: gt.placed ? "input" : void 0
           })
         }
         const {
-          doc: li
-        } = ii.state, Gi = li.line(Math.min(Math.max(Ri.line, 1), li.lines)), Ii = Gi.from + Math.min(null !== (ei = Ri.column) && void 0 !== ei ? ei : 0, Gi.length), vi = [Wi.b.scrollIntoView(Ii, {
+          doc: Lt
+        } = tt.state, Yt = Lt.line(Math.min(Math.max(St.line, 1), Lt.lines)), Dt = Yt.from + Math.min(null !== (kt = St.column) && void 0 !== kt ? kt : 0, Yt.length), dt = [Nt.d.scrollIntoView(Dt, {
           y: "center"
-        }), ...mi ? [] : [eu.of(Gi.from)]];
-        ii.dispatch({
+        }), ...gt ? [] : [Br.of(Yt.from)]];
+        tt.dispatch({
           selection: {
-            anchor: Ii
+            anchor: Dt
           },
-          effects: vi,
-          userEvent: null !== mi && void 0 !== mi && mi.placed ? "select" : void 0
-        }), !1 !== (null === mi || void 0 === mi ? void 0 : mi.focused) && ii.focus()
+          effects: dt,
+          userEvent: null !== gt && void 0 !== gt && gt.placed ? "select" : void 0
+        }), !1 !== (null === gt || void 0 === gt ? void 0 : gt.focused) && tt.focus()
       };
-      return (0, Ti.h)("CodeEditorGoToLine", (ui => {
-        Ui.current = ui, ei(ii.current)
-      })), (0, Ti.h)("CodeEditorKeepEdits", (() => {
-        const ei = ii.current;
-        if (null === ei || !ei.dom.isConnected || null === ui) return;
+      return (0, ht.e)("CodeEditorGoToLine", (rt => {
+        Bt.current = rt, kt(tt.current)
+      })), (0, ht.e)("CodeEditorKeepEdits", (() => {
+        const kt = tt.current;
+        if (null === kt || !kt.dom.isConnected || null === rt) return;
         const {
-          doc: Ri,
-          selection: Wi
-        } = ei.state, {
-          head: mi
-        } = Wi.main, li = Ri.lineAt(mi), Gi = {
-          text: (0, ri.k)(ei.state).length > 0 ? Ri.toString() : null,
+          doc: St,
+          selection: Nt
+        } = kt.state, {
+          head: gt
+        } = Nt.main, Lt = St.lineAt(gt), Yt = {
+          text: (0, Pt.k)(kt.state).length > 0 ? St.toString() : null,
           at: performance.now(),
-          focused: ei.hasFocus,
-          placed: Uu(ei.state)
+          focused: kt.hasFocus,
+          placed: rr(kt.state)
         };
-        Ui.current = {
-          path: ui,
-          line: li.number,
-          column: mi - li.from,
-          OS: Gi
+        Bt.current = {
+          path: rt,
+          line: Lt.number,
+          column: gt - Lt.from,
+          Vx: Yt
         }
-      })), ii => {
-        var Ri;
-        const Wi = Ui.current;
-        !1 === (null === Wi || void 0 === Wi || null === (Ri = Wi.OS) || void 0 === Ri ? void 0 : Ri.focused) && Wi.path === ui || ii.focus(), ei(ii)
+      })), tt => {
+        var St;
+        const Nt = Bt.current;
+        !1 === (null === Nt || void 0 === Nt || null === (St = Nt.Vx) || void 0 === St ? void 0 : St.focused) && Nt.path === rt || tt.focus(), kt(tt)
       }
     }
-    var Gu = Ui(5711),
-      Iu = Ui(1470);
+    var Lr = Bt(5585),
+      Yr = Bt(1452);
 
-    function vu(ii, ui) {
+    function Dr(tt, rt) {
       const {
-        t: Ui
-      } = (0, Iu.H)();
-      (0, Ti.h)("CodeEditorInsertText", (ei => {
+        t: Bt
+      } = (0, Yr.B)();
+      (0, ht.e)("CodeEditorInsertText", (kt => {
         let {
-          text: Ri,
-          focus: Wi
-        } = ei;
-        const mi = ii.current,
-          li = null !== mi && void 0 !== mi && mi.dom.isConnected ? function(ii, ui) {
-            if (!Uu(ii)) return null;
+          text: St,
+          focus: Nt
+        } = kt;
+        const gt = tt.current,
+          Lt = null !== gt && void 0 !== gt && gt.dom.isConnected ? function(tt, rt) {
+            if (!rr(tt)) return null;
             const {
-              from: Ui,
-              to: ei
-            } = ii.selection.main, Ri = Ui + ui.length;
+              from: Bt,
+              to: kt
+            } = tt.selection.main, St = Bt + rt.length;
             return {
               changes: {
-                from: Ui,
-                to: ei,
-                insert: ui
+                from: Bt,
+                to: kt,
+                insert: rt
               },
               selection: {
-                anchor: Ri
+                anchor: St
               },
-              effects: [ji.i.scrollIntoView(Ri, {
+              effects: [bt.h.scrollIntoView(St, {
                 y: "center"
-              }), Bi.of({
-                from: Ui,
-                to: Ri
+              }), It.of({
+                from: Bt,
+                to: St
               })],
               userEvent: "input"
             }
-          }(mi.state, Ri) : null;
-        null !== mi && null !== li ? (mi.dispatch(li), Wi && mi.focus(), setTimeout((() => {
-          mi.dom.isConnected && mi.dispatch({
-            effects: Bi.of(null)
+          }(gt.state, St) : null;
+        null !== gt && null !== Lt ? (gt.dispatch(Lt), Nt && gt.focus(), setTimeout((() => {
+          gt.dom.isConnected && gt.dispatch({
+            effects: It.of(null)
           })
-        }), 1500)) : (0, Gu.j)(Ri).then((() => {
-          ui({
-            message: Ui("codeEditorWorld:pickCopied", {
-              coords: Ri
+        }), 1500)) : (0, Lr.l)(St).then((() => {
+          rt({
+            message: Bt("codeEditorWorld:pickCopied", {
+              coords: St
             }),
             type: "success"
           })
-        }), (ii => {
-          console.error("Pick could not copy the coordinates", ii), ui({
-            message: Ui("codeEditorWorld:pickPlaceCursor", {
-              coords: Ri
+        }), (tt => {
+          console.error("Pick could not copy the coordinates", tt), rt({
+            message: Bt("codeEditorWorld:pickPlaceCursor", {
+              coords: St
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Su = Ui(42557);
+    var dr = Bt(42669);
 
-    function Pu(ii, ui) {
-      var Ui;
-      if ("ExportDeclaration" === ii.name) {
-        var ei;
-        const Ui = null !== (ei = ii.getChild("FunctionDeclaration")) && void 0 !== ei ? ei : ii.getChild("VariableDeclaration");
-        return Ui ? Pu(Ui, ui) : []
+    function xr(tt, rt) {
+      var Bt;
+      if ("ExportDeclaration" === tt.name) {
+        var kt;
+        const Bt = null !== (kt = tt.getChild("FunctionDeclaration")) && void 0 !== kt ? kt : tt.getChild("VariableDeclaration");
+        return Bt ? xr(Bt, rt) : []
       }
-      if ("FunctionDeclaration" === ii.name || "VariableDeclaration" === ii.name) return ii.getChildren("VariableDefinition");
-      const Ri = "ExpressionStatement" === ii.name ? null === (Ui = ii.getChild("AssignmentExpression")) || void 0 === Ui ? void 0 : Ui.firstChild : null;
-      return "VariableName" === (null === Ri || void 0 === Ri ? void 0 : Ri.name) ? [Ri] : "MemberExpression" === (null === Ri || void 0 === Ri ? void 0 : Ri.name) && "globalThis." === ui(Ri.from, Ri.from + 11) && Ri.lastChild ? [Ri.lastChild] : []
+      if ("FunctionDeclaration" === tt.name || "VariableDeclaration" === tt.name) return tt.getChildren("VariableDefinition");
+      const St = "ExpressionStatement" === tt.name ? null === (Bt = tt.getChild("AssignmentExpression")) || void 0 === Bt ? void 0 : Bt.firstChild : null;
+      return "VariableName" === (null === St || void 0 === St ? void 0 : St.name) ? [St] : "MemberExpression" === (null === St || void 0 === St ? void 0 : St.name) && "globalThis." === rt(St.from, St.from + 11) && St.lastChild ? [St.lastChild] : []
     }
-    var Du = Ui(42476);
-    const Zu = 3e3;
+    var nr = Bt(42586);
+    const Ur = 3e3;
 
-    function Xu(ii) {
-      return ii >= 10 ? 5 * Math.round(ii / 5) : Math.max(1, Math.round(ii))
-    }
-
-    function Qu(ii) {
-      return ii < 10 ? Math.round(10 * ii) / 10 : ii < 1e3 ? Math.round(ii) : 100 * Math.round(ii / 100)
+    function Mr(tt) {
+      return tt >= 10 ? 5 * Math.round(tt / 5) : Math.max(1, Math.round(tt))
     }
 
-    function zu(ii) {
-      const ui = Math.floor(ii / 1e3);
-      return ui < 60 ? {
+    function ir(tt) {
+      return tt < 10 ? Math.round(10 * tt) / 10 : tt < 1e3 ? Math.round(tt) : 100 * Math.round(tt / 100)
+    }
+
+    function Wr(tt) {
+      const rt = Math.floor(tt / 1e3);
+      return rt < 60 ? {
         unit: "s",
-        count: ui
+        count: rt
       } : {
         unit: "min",
-        count: Math.floor(ui / 60)
+        count: Math.floor(rt / 60)
       }
     }
-    var Yu = Ui(9807),
-      du = Ui(1521);
+    var fr = Bt(9804),
+      Kr = Bt(1503);
 
-    function su(ii, ui) {
-      return (0, Iu.C)(du.d.get().getCurrentLanguageCode(), ii, ui)
+    function Zr(tt, rt) {
+      return (0, Yr.w)(Kr.d.get().getCurrentLanguageCode(), tt, rt)
     }
 
-    function Ou() {
-      return du.d.get().getCurrentLanguageCode() === du.b.ENGLISH ? Yu.r : new Map
+    function Xr() {
+      return Kr.d.get().getCurrentLanguageCode() === Kr.c.ENGLISH ? fr.p : new Map
     }
 
-    function tu(ii, ui) {
+    function Qr(tt, rt) {
       let {
-        agoMs: Ui
-      } = ii;
-      if (null === Ui || Ui < 1e3) return ui("codeEditorWhatRan:justNow");
+        agoMs: Bt
+      } = tt;
+      if (null === Bt || Bt < 1e3) return rt("codeEditorWhatRan:justNow");
       const {
-        unit: ei,
-        count: Ri
-      } = zu(Ui);
-      return ui("s" === ei ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(Ri)
+        unit: kt,
+        count: St
+      } = Wr(Bt);
+      return rt("s" === kt ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(St)
       })
     }
 
-    function Tu(ii, ui) {
+    function wr(tt, rt) {
       let {
-        errors: Ui
-      } = ii;
-      return 1 === Ui ? ui("codeEditorConsole:activityErrorsOne") : ui("codeEditorConsole:activityErrors", {
-        count: String(Ui)
+        errors: Bt
+      } = tt;
+      return 1 === Bt ? rt("codeEditorConsole:activityErrorsOne") : rt("codeEditorConsole:activityErrors", {
+        count: String(Bt)
       })
     }
 
-    function qu(ii, ui) {
+    function hr(tt, rt) {
       let {
-        ms: Ui
-      } = ii;
-      const ei = Qu(Ui);
-      return ei < 1e3 ? ui("codeEditorWhatRan:msTotal", {
-        ms: String(ei)
-      }) : ui("codeEditorWhatRan:secondsTotal", {
-        seconds: (ei / 1e3).toFixed(1)
+        ms: Bt
+      } = tt;
+      const kt = ir(Bt);
+      return kt < 1e3 ? rt("codeEditorWhatRan:msTotal", {
+        ms: String(kt)
+      }) : rt("codeEditorWhatRan:secondsTotal", {
+        seconds: (kt / 1e3).toFixed(1)
       })
     }
 
-    function hu(ii, ui) {
-      let Ui;
-      return "waiting" === ii.state ? ui("codeEditorWhatRan:notYet") : (Ui = "running" === ii.state ? ui("codeEditorWhatRan:running", {
-        count: String(Xu(ii.perSecond))
-      }) : 1 === ii.runs ? ui("codeEditorWhatRan:ranOnce", {
-        ago: tu(ii, ui)
-      }) : ui("codeEditorWhatRan:ranTimes", {
-        count: String(ii.runs),
-        ago: tu(ii, ui)
-      }), Ui = ui("codeEditorWhatRan:withTotal", {
-        label: Ui,
-        total: qu(ii, ui)
-      }), ii.errors > 0 ? ui("codeEditorWhatRan:withErrors", {
-        label: Ui,
-        errors: Tu(ii, ui)
-      }) : Ui)
+    function Or(tt, rt) {
+      let Bt;
+      return "waiting" === tt.state ? rt("codeEditorWhatRan:notYet") : (Bt = "running" === tt.state ? rt("codeEditorWhatRan:running", {
+        count: String(Mr(tt.perSecond))
+      }) : 1 === tt.runs ? rt("codeEditorWhatRan:ranOnce", {
+        ago: Qr(tt, rt)
+      }) : rt("codeEditorWhatRan:ranTimes", {
+        count: String(tt.runs),
+        ago: Qr(tt, rt)
+      }), Bt = rt("codeEditorWhatRan:withTotal", {
+        label: Bt,
+        total: hr(tt, rt)
+      }), tt.errors > 0 ? rt("codeEditorWhatRan:withErrors", {
+        label: Bt,
+        errors: wr(tt, rt)
+      }) : Bt)
     }
 
-    function gu(ii, ui, Ui) {
-      const ei = Ui.get(ii);
-      return void 0 === ei ? ui("codeEditorWhatRan:waitsForUnknown") : ui("codeEditorWhatRan:waitsFor", {
-        when: ei
+    function jr(tt, rt, Bt) {
+      const kt = Bt.get(tt);
+      return void 0 === kt ? rt("codeEditorWhatRan:waitsForUnknown") : rt("codeEditorWhatRan:waitsFor", {
+        when: kt
       })
     }
-    const ru = 1e3,
-      ku = 3e3,
-      ju = ki.D.define(),
-      nu = ki.G.define({
+    const Pr = 1e3,
+      cr = 3e3,
+      br = ct.I.define(),
+      mr = ct.M.define({
         create: () => null,
-        update(ii, ui) {
-          for (const Ui of ui.effects) Ui.is(ju) && (ii = Ui.value);
-          return ii
+        update(tt, rt) {
+          for (const Bt of rt.effects) Bt.is(br) && (tt = Bt.value);
+          return tt
         }
       });
 
-    function Vu(ii) {
-      var ui;
-      return JSON.stringify(null !== (ui = null === ii || void 0 === ii ? void 0 : ii.map((ii => {
+    function yr(tt) {
+      var rt;
+      return JSON.stringify(null !== (rt = null === tt || void 0 === tt ? void 0 : tt.map((tt => {
         let {
-          callback: ui,
-          state: Ui,
-          runs: ei,
-          errors: Ri,
-          ms: Wi,
-          fresh: mi,
-          perSecond: li,
-          agoMs: Gi
-        } = ii;
-        return [ui, Ui, ei, Ri, Qu(Wi), mi, Xu(li), null === Gi ? null : zu(Gi)]
-      }))) && void 0 !== ui ? ui : null)
+          callback: rt,
+          state: Bt,
+          runs: kt,
+          errors: St,
+          ms: Nt,
+          fresh: gt,
+          perSecond: Lt,
+          agoMs: Yt
+        } = tt;
+        return [rt, Bt, kt, St, ir(Nt), gt, Mr(Lt), null === Yt ? null : Wr(Yt)]
+      }))) && void 0 !== rt ? rt : null)
     }
 
-    function Hu(ii) {
-      var ui;
+    function Fr(tt) {
+      var rt;
       let {
-        source: Ui,
-        now: ei
-      } = ii;
+        source: Bt,
+        now: kt
+      } = tt;
       const {
-        activity: Ri,
-        runs: Wi
-      } = Ui.getState();
-      return null === Ri || "notStarted" === (null === (ui = (0, Su.i)(Wi)) || void 0 === ui ? void 0 : ui.verdict) ? null : function(ii, ui) {
-        const Ui = Math.max(1, ii.windowMs / 1e3);
-        return ii.callbacks.filter((ii => {
+        activity: St,
+        runs: Nt
+      } = Bt.getState();
+      return null === St || "notStarted" === (null === (rt = (0, dr.j)(Nt)) || void 0 === rt ? void 0 : rt.verdict) ? null : function(tt, rt) {
+        const Bt = Math.max(1, tt.windowMs / 1e3);
+        return tt.callbacks.filter((tt => {
           let {
-            callback: ui
-          } = ii;
-          return ui !== Du.i
-        })).map((ii => {
+            callback: rt
+          } = tt;
+          return rt !== nr.j
+        })).map((tt => {
           let {
-            callback: ei,
-            runs: Ri,
-            recentRuns: Wi,
-            errors: mi,
-            ms: li,
-            lastRanAt: Gi
-          } = ii;
-          const Ii = null === Gi ? null : Math.max(0, ui - Gi),
-            vi = Wi / Ui;
-          let Si = "waiting";
-          return null !== Ii && (Si = vi > 1 ? "running" : "ran"), {
-            callback: ei,
-            state: Si,
-            runs: Ri,
-            errors: mi,
-            ms: li,
-            fresh: null !== Ii && Ii <= Zu,
-            perSecond: vi,
-            agoMs: Ii
+            callback: kt,
+            runs: St,
+            recentRuns: Nt,
+            errors: gt,
+            ms: Lt,
+            lastRanAt: Yt
+          } = tt;
+          const Dt = null === Yt ? null : Math.max(0, rt - Yt),
+            dt = Nt / Bt;
+          let xt = "waiting";
+          return null !== Dt && (xt = dt > 1 ? "running" : "ran"), {
+            callback: kt,
+            state: xt,
+            runs: St,
+            errors: gt,
+            ms: Lt,
+            fresh: null !== Dt && Dt <= Ur,
+            perSecond: dt,
+            agoMs: Dt
           }
         }))
-      }(Ri, ei())
+      }(St, kt())
     }
 
-    function Eu(ii) {
-      return ji.m.fromClass(class {
-        constructor(ui) {
-          this.view = ui, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Vu(ui.state.field(nu)), this.unsubscribe = ii.source.subscribe((() => {
+    function pr(tt) {
+      return bt.o.fromClass(class {
+        constructor(rt) {
+          this.view = rt, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = yr(rt.state.field(mr)), this.unsubscribe = tt.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), ru)
+          }), Pr)
         }
         refresh() {
-          let ui = Hu(ii);
-          const Ui = this.view.state.field(nu);
-          null === ui && null !== Ui ? (this.clearedAt ??= ii.now(), ii.now() - this.clearedAt < ku && (ui = Ui)) : this.clearedAt = null;
-          const ei = Vu(ui);
-          ei !== this.shown && (this.shown = ei, this.view.dispatch({
-            effects: ju.of(ui)
+          let rt = Fr(tt);
+          const Bt = this.view.state.field(mr);
+          null === rt && null !== Bt ? (this.clearedAt ??= tt.now(), tt.now() - this.clearedAt < cr && (rt = Bt)) : this.clearedAt = null;
+          const kt = yr(rt);
+          kt !== this.shown && (this.shown = kt, this.view.dispatch({
+            effects: br.of(rt)
           }))
         }
         destroy() {
@@ -540,129 +540,129 @@ export const modules = {
         }
       })
     }
-    class fu extends ji.n {
-      constructor(ii, ui) {
-        super(), this.text = ii, this.className = ui
+    class ar extends bt.r {
+      constructor(tt, rt) {
+        super(), this.text = tt, this.className = rt
       }
-      eq(ii) {
-        return ii.text === this.text && ii.className === this.className
+      eq(tt) {
+        return tt.text === this.text && tt.className === this.className
       }
       toDOM() {
-        const ii = document.createElement("span");
-        return ii.className = this.className, ii.textContent = this.text, ii
+        const tt = document.createElement("span");
+        return tt.className = this.className, tt.textContent = this.text, tt
       }
     }
-    class Nu extends ji.n {
-      constructor(ii, ui) {
-        super(), this.title = ii, this.text = ui
+    class sr extends bt.r {
+      constructor(tt, rt) {
+        super(), this.title = tt, this.text = rt
       }
-      eq(ii) {
-        return ii.title === this.title && ii.text === this.text
+      eq(tt) {
+        return tt.title === this.title && tt.text === this.text
       }
       toDOM() {
-        const ii = document.createElement("div");
-        ii.className = "WhatRanWaitingBox";
-        const ui = document.createElement("strong");
-        return ui.textContent = this.title, ii.append(ui, ` ${this.text}`), ii
+        const tt = document.createElement("div");
+        tt.className = "WhatRanWaitingBox";
+        const rt = document.createElement("strong");
+        return rt.textContent = this.title, tt.append(rt, ` ${this.text}`), tt
       }
     }
 
-    function yu(ii) {
+    function Cr(tt) {
       let {
-        state: ui,
-        fresh: Ui,
-        errors: ei
-      } = ii;
-      return `WhatRan-${ui}${Ui?" WhatRanFresh":""}${ei>0?" WhatRanErrors":""}`
+        state: rt,
+        fresh: Bt,
+        errors: kt
+      } = tt;
+      return `WhatRan-${rt}${Bt?" WhatRanFresh":""}${kt>0?" WhatRanErrors":""}`
     }
 
-    function Ku(ii, ui) {
+    function Vr(tt, rt) {
       let {
-        translate: Ui,
-        plainWords: ei
-      } = ui;
-      const Ri = ii.field(nu);
-      if (null === Ri) return ji.b.none;
-      const Wi = new Map(Ri.map((ii => [ii.callback, ii]))),
-        mi = (ui, Ui) => ii.sliceDoc(ui, Ui),
-        li = ei(),
-        Gi = [];
+        translate: Bt,
+        plainWords: kt
+      } = rt;
+      const St = tt.field(mr);
+      if (null === St) return bt.c.none;
+      const Nt = new Map(St.map((tt => [tt.callback, tt]))),
+        gt = (rt, Bt) => tt.sliceDoc(rt, Bt),
+        Lt = kt(),
+        Yt = [];
       for (const {
-          callback: Ii,
-          from: vi,
-          to: Si
+          callback: Dt,
+          from: dt,
+          to: xt
         }
         of
-        function(ii, ui, Ui) {
-          const ei = new Map;
-          for (let Ri = ii.topNode.firstChild; null !== Ri; Ri = Ri.nextSibling)
-            for (const ii of Pu(Ri, ui)) {
-              const Wi = ui(ii.from, ii.to);
-              Ui.has(Wi) && (ei.delete(Wi), ei.set(Wi, {
-                callback: Wi,
-                from: Ri.from,
-                to: Ri.to
+        function(tt, rt, Bt) {
+          const kt = new Map;
+          for (let St = tt.topNode.firstChild; null !== St; St = St.nextSibling)
+            for (const tt of xr(St, rt)) {
+              const Nt = rt(tt.from, tt.to);
+              Bt.has(Nt) && (kt.delete(Nt), kt.set(Nt, {
+                callback: Nt,
+                from: St.from,
+                to: St.to
               }))
             }
-          return [...ei.values()]
-        }((0, ci.lb)(ii), mi, new Set(Wi.keys()))) {
-        const ui = Wi.get(Ii),
-          ei = yu(ui),
-          Ri = ji.b.line({
-            class: `WhatRanLine ${ei}`
+          return [...kt.values()]
+        }((0, ut.pb)(tt), gt, new Set(Nt.keys()))) {
+        const rt = Nt.get(Dt),
+          kt = Cr(rt),
+          St = bt.c.line({
+            class: `WhatRanLine ${kt}`
           }),
-          mi = ii.doc.lineAt(vi),
-          Pi = ii.doc.lineAt(Si);
-        for (let Ui = mi.number; Ui <= Pi.number; Ui++) Gi.push(Ri.range(ii.doc.line(Ui).from));
-        const Di = new fu(hu(ui, Ui), `WhatRanLabel ${ei}`);
-        if (Gi.push(ji.b.widget({
-            widget: Di,
+          gt = tt.doc.lineAt(dt),
+          nt = tt.doc.lineAt(xt);
+        for (let Bt = gt.number; Bt <= nt.number; Bt++) Yt.push(St.range(tt.doc.line(Bt).from));
+        const Ut = new ar(Or(rt, Bt), `WhatRanLabel ${kt}`);
+        if (Yt.push(bt.c.widget({
+            widget: Ut,
             side: 1
-          }).range(mi.to)), "waiting" === ui.state) {
-          const ii = new Nu(Ui("codeEditorWhatRan:waitingTitle"), gu(Ii, Ui, li));
-          Gi.push(ji.b.widget({
-            widget: ii,
+          }).range(gt.to)), "waiting" === rt.state) {
+          const tt = new sr(Bt("codeEditorWhatRan:waitingTitle"), jr(Dt, Bt, Lt));
+          Yt.push(bt.c.widget({
+            widget: tt,
             block: !0,
             side: 2
-          }).range(mi.to))
+          }).range(gt.to))
         }
       }
-      return ji.b.set(Gi, !0)
+      return bt.c.set(Yt, !0)
     }
 
-    function cu(ii) {
-      return ki.G.define({
-        create: ui => Ku(ui, ii),
-        update: (ui, Ui) => Ui.state.field(nu) !== Ui.startState.field(nu, !1) || Ui.docChanged || (0, ci.lb)(Ui.state) !== (0, ci.lb)(Ui.startState) ? Ku(Ui.state, ii) : ui,
-        provide: ii => ji.i.lu.from(ii)
+    function Tr(tt) {
+      return ct.M.define({
+        create: rt => Vr(rt, tt),
+        update: (rt, Bt) => Bt.state.field(mr) !== Bt.startState.field(mr, !1) || Bt.docChanged || (0, ut.pb)(Bt.state) !== (0, ut.pb)(Bt.startState) ? Vr(Bt.state, tt) : rt,
+        provide: tt => bt.h.dr.from(tt)
       })
     }
-    var ou = Ui(54783);
-    const Fu = "#e45649",
-      xu = "#383a42",
-      au = "#696c77",
-      Au = "#986801",
-      Mu = "#e5e5e6",
-      bu = "#fafafa",
-      Ju = "#eaeaeb",
-      wu = "#526fff",
-      Bu = ji.i.theme({
+    var ur = Bt(54628);
+    const Jr = "#e45649",
+      Ar = "#383a42",
+      qr = "#696c77",
+      zr = "#986801",
+      lr = "#e5e5e6",
+      or = "#fafafa",
+      er = "#eaeaeb",
+      Hr = "#526fff",
+      vr = bt.h.theme({
         "&": {
-          color: xu,
-          backgroundColor: bu
+          color: Ar,
+          backgroundColor: or
         },
         ".cm-content": {
-          caretColor: wu
+          caretColor: Hr
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: wu
+          borderLeftColor: Hr
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: xu
+          color: Ar
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -687,12 +687,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: bu,
-          color: au,
+          backgroundColor: or,
+          color: qr,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: Mu
+          backgroundColor: lr
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -701,88 +701,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: Ju
+          backgroundColor: er
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: Ju,
-          borderBottomColor: Ju
+          borderTopColor: er,
+          borderBottomColor: er
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: Mu,
-            color: xu
+            backgroundColor: lr,
+            color: Ar
           }
         }
       }, {
         dark: !1
       }),
-      pu = ci.e.define([{
-        tag: ou.k.keyword,
+      Ir = ut.d.define([{
+        tag: ur.k.keyword,
         color: "#a626a4"
       }, {
-        tag: [ou.k.name, ou.k.deleted, ou.k.character, ou.k.propertyName, ou.k.macroName],
-        color: Fu
+        tag: [ur.k.name, ur.k.deleted, ur.k.character, ur.k.propertyName, ur.k.macroName],
+        color: Jr
       }, {
-        tag: [ou.k.function(ou.k.variableName), ou.k.labelName],
+        tag: [ur.k.function(ur.k.variableName), ur.k.labelName],
         color: "#4078f2"
       }, {
-        tag: [ou.k.color, ou.k.constant(ou.k.name), ou.k.standard(ou.k.name)],
-        color: Au
+        tag: [ur.k.color, ur.k.constant(ur.k.name), ur.k.standard(ur.k.name)],
+        color: zr
       }, {
-        tag: [ou.k.definition(ou.k.name), ou.k.separator],
-        color: xu
+        tag: [ur.k.definition(ur.k.name), ur.k.separator],
+        color: Ar
       }, {
-        tag: [ou.k.typeName, ou.k.className, ou.k.number, ou.k.changed, ou.k.annotation, ou.k.modifier, ou.k.self, ou.k.namespace],
+        tag: [ur.k.typeName, ur.k.className, ur.k.number, ur.k.changed, ur.k.annotation, ur.k.modifier, ur.k.self, ur.k.namespace],
         color: "#c18401"
       }, {
-        tag: [ou.k.operator, ou.k.operatorKeyword, ou.k.url, ou.k.escape, ou.k.regexp, ou.k.link, ou.k.special(ou.k.string)],
+        tag: [ur.k.operator, ur.k.operatorKeyword, ur.k.url, ur.k.escape, ur.k.regexp, ur.k.link, ur.k.special(ur.k.string)],
         color: "#0184bc"
       }, {
-        tag: [ou.k.meta, ou.k.comment],
-        color: au
+        tag: [ur.k.meta, ur.k.comment],
+        color: qr
       }, {
-        tag: ou.k.strong,
+        tag: ur.k.strong,
         fontWeight: "bold"
       }, {
-        tag: ou.k.emphasis,
+        tag: ur.k.emphasis,
         fontStyle: "italic"
       }, {
-        tag: ou.k.strikethrough,
+        tag: ur.k.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: ou.k.link,
-        color: au,
+        tag: ur.k.link,
+        color: qr,
         textDecoration: "underline"
       }, {
-        tag: ou.k.heading,
+        tag: ur.k.heading,
         fontWeight: "bold",
-        color: Fu
+        color: Jr
       }, {
-        tag: [ou.k.atom, ou.k.bool, ou.k.special(ou.k.variableName)],
-        color: Au
+        tag: [ur.k.atom, ur.k.bool, ur.k.special(ur.k.variableName)],
+        color: zr
       }, {
-        tag: [ou.k.processingInstruction, ou.k.string, ou.k.inserted],
+        tag: [ur.k.processingInstruction, ur.k.string, ur.k.inserted],
         color: "#50a14f"
       }, {
-        tag: ou.k.invalid,
+        tag: ur.k.invalid,
         color: "#000000"
       }]),
-      Lu = [Bu, (0, ci.fb)(pu)];
-    var Cu = Ui(42583),
-      iU = Ui(54903);
-    const uU = Wi.f.define(),
-      UU = Wi.i.define({
+      Gr = [vr, (0, ut.ib)(Ir)];
+    var Rr = Bt(42689),
+      Er = Bt(54744);
+    const tB = Nt.i.define(),
+      rB = Nt.l.define({
         create: () => !1,
-        update(ii, ui) {
-          for (const Ui of ui.effects) Ui.is(uU) && (ii = Ui.value);
-          return ii
+        update(tt, rt) {
+          for (const Bt of rt.effects) Bt.is(tB) && (tt = Bt.value);
+          return tt
         }
       }),
-      eU = [{
+      BB = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -793,661 +793,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function RU(ii, ui) {
-      return [UU, Wi.j.fromClass(class {
-        constructor(ii) {
-          this.view = ii, this.onDown = ii => {
-            const ui = ii.target instanceof Element && null !== ii.target.closest(".cm-tooltip");
-            0 !== ii.button || ui || this.view.state.field(UU) || this.view.dispatch({
-              effects: uU.of(!0)
+    function kB(tt, rt) {
+      return [rB, Nt.n.fromClass(class {
+        constructor(tt) {
+          this.view = tt, this.onDown = tt => {
+            const rt = tt.target instanceof Element && null !== tt.target.closest(".cm-tooltip");
+            0 !== tt.button || rt || this.view.state.field(rB) || this.view.dispatch({
+              effects: tB.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(UU) && this.view.dispatch({
-              effects: uU.of(!1)
+            this.view.state.field(rB) && this.view.dispatch({
+              effects: tB.of(!1)
             })
-          }, ii.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, tt.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), Wi.r.compute(["selection", UU], (Ui => function(ii, ui, Ui) {
-        const ei = ii.selection.main;
-        return ei.empty || ii.field(UU) || ii.sliceDoc(ei.from, ei.to).trim().length < 2 ? null : {
-          pos: ei.from,
+      }), Nt.t.compute(["selection", rB], (Bt => function(tt, rt, Bt) {
+        const kt = tt.selection.main;
+        return kt.empty || tt.field(rB) || tt.sliceDoc(kt.from, kt.to).trim().length < 2 ? null : {
+          pos: kt.from,
           above: !0,
-          create: ii => {
-            const ei = document.createElement("div");
-            ei.className = "CodeSelectionActions", ei.setAttribute("role", "toolbar"), ei.setAttribute("aria-label", "AI Helper: picked code");
+          create: tt => {
+            const kt = document.createElement("div");
+            kt.className = "CodeSelectionActions", kt.setAttribute("role", "toolbar"), kt.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: Ri,
-                label: Wi
+                action: St,
+                label: Nt
               }
-              of eU) {
-              if (!Ui && "explain" !== Ri) continue;
-              const mi = document.createElement("button");
-              mi.type = "button", mi.textContent = Wi, "change" !== Ri && (mi.title = iU.c, mi.dataset.asksAi = "true"), mi.addEventListener("mousedown", (ii => {
-                ii.preventDefault()
-              })), mi.addEventListener("click", (() => {
-                const Ui = ii.state.selection.main;
-                if (Ui.empty) return;
-                const ei = {
-                  action: Ri,
-                  path: ui,
-                  fromLine: ii.state.doc.lineAt(Ui.from).number,
-                  toLine: ii.state.doc.lineAt(Ui.to > Ui.from && ii.state.doc.lineAt(Ui.to).from === Ui.to ? Ui.to - 1 : Ui.to).number,
-                  text: ii.state.sliceDoc(Ui.from, Ui.to)
+              of BB) {
+              if (!Bt && "explain" !== St) continue;
+              const gt = document.createElement("button");
+              gt.type = "button", gt.textContent = Nt, "change" !== St && (gt.title = Er.d, gt.dataset.asksAi = "true"), gt.addEventListener("mousedown", (tt => {
+                tt.preventDefault()
+              })), gt.addEventListener("click", (() => {
+                const Bt = tt.state.selection.main;
+                if (Bt.empty) return;
+                const kt = {
+                  action: St,
+                  path: rt,
+                  fromLine: tt.state.doc.lineAt(Bt.from).number,
+                  toLine: tt.state.doc.lineAt(Bt.to > Bt.from && tt.state.doc.lineAt(Bt.to).from === Bt.to ? Bt.to - 1 : Bt.to).number,
+                  text: tt.state.sliceDoc(Bt.from, Bt.to)
                 };
-                Hi.h.dS("WorldCodeAiSelection", ei), ii.dispatch({
+                Ft.g.Fx("WorldCodeAiSelection", kt), tt.dispatch({
                   selection: {
-                    anchor: Ui.to
+                    anchor: Bt.to
                   }
                 })
-              })), ei.appendChild(mi)
+              })), kt.appendChild(gt)
             }
             return {
-              dom: ei
+              dom: kt
             }
           }
         }
-      }(Ui, ii, ui)))]
+      }(Bt, tt, rt)))]
     }
-    var WU = Ui(42552);
-    const mU = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      lU = {
+    var SB = Bt(42667);
+    const NB = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      gB = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function GU(ii, ui) {
-      const Ui = ii[ui];
-      let ei = "",
-        Ri = !1,
-        Wi = ui + 1;
-      for (; Wi < ii.length && ii[Wi] !== Ui && ("`" === Ui || "\n" !== ii[Wi]);)
-        if ("\\" !== ii[Wi]) "`" === Ui && "$" === ii[Wi] && "{" === ii[Wi + 1] && (Ri = !0), Ri || (ei += ii[Wi]), Wi++;
+    function LB(tt, rt) {
+      const Bt = tt[rt];
+      let kt = "",
+        St = !1,
+        Nt = rt + 1;
+      for (; Nt < tt.length && tt[Nt] !== Bt && ("`" === Bt || "\n" !== tt[Nt]);)
+        if ("\\" !== tt[Nt]) "`" === Bt && "$" === tt[Nt] && "{" === tt[Nt + 1] && (St = !0), St || (kt += tt[Nt]), Nt++;
         else {
-          var mi;
-          const ui = null !== (mi = ii[Wi + 1]) && void 0 !== mi ? mi : "";
-          var li;
-          Ri || (ei += null !== (li = lU[ui]) && void 0 !== li ? li : ui), Wi += 2
+          var gt;
+          const rt = null !== (gt = tt[Nt + 1]) && void 0 !== gt ? gt : "";
+          var Lt;
+          St || (kt += null !== (Lt = gB[rt]) && void 0 !== Lt ? Lt : rt), Nt += 2
         } return {
-        end: Wi + 1,
-        text: ei,
-        dynamic: Ri
+        end: Nt + 1,
+        text: kt,
+        dynamic: St
       }
     }
 
-    function IU(ii) {
-      const ui = [],
-        Ui = new Map,
-        ei = [];
-      let Ri = 1,
-        Wi = 0;
-      for (; Wi < ii.length;) {
-        const li = ii[Wi];
-        if ("\n" === li) Ri++, Wi++;
-        else if ("/" === li && "/" === ii[Wi + 1]) Wi = ii.indexOf("\n", Wi), Wi = -1 === Wi ? ii.length : Wi;
-        else if ("/" === li && "*" === ii[Wi + 1]) {
-          const ui = ii.indexOf("*/", Wi + 2),
-            Ui = -1 === ui ? ii.length : ui + 2;
-          Ri += ii.slice(Wi, Ui).split("\n").length - 1, Wi = Ui
-        } else if ("'" === li || '"' === li || "`" === li) {
+    function YB(tt) {
+      const rt = [],
+        Bt = new Map,
+        kt = [];
+      let St = 1,
+        Nt = 0;
+      for (; Nt < tt.length;) {
+        const Lt = tt[Nt];
+        if ("\n" === Lt) St++, Nt++;
+        else if ("/" === Lt && "/" === tt[Nt + 1]) Nt = tt.indexOf("\n", Nt), Nt = -1 === Nt ? tt.length : Nt;
+        else if ("/" === Lt && "*" === tt[Nt + 1]) {
+          const rt = tt.indexOf("*/", Nt + 2),
+            Bt = -1 === rt ? tt.length : rt + 2;
+          St += tt.slice(Nt, Bt).split("\n").length - 1, Nt = Bt
+        } else if ("'" === Lt || '"' === Lt || "`" === Lt) {
           const {
-            end: ui
-          } = GU(ii, Wi);
-          Ri += ii.slice(Wi, ui).split("\n").length - 1, Wi = ui
-        } else if ("{" === li) ei.push(Wi++);
-        else if ("}" === li) {
-          const ii = ei.pop();
-          void 0 !== ii && Ui.set(ii, Wi), Wi++
+            end: rt
+          } = LB(tt, Nt);
+          St += tt.slice(Nt, rt).split("\n").length - 1, Nt = rt
+        } else if ("{" === Lt) kt.push(Nt++);
+        else if ("}" === Lt) {
+          const tt = kt.pop();
+          void 0 !== tt && Bt.set(tt, Nt), Nt++
         } else {
-          var mi;
-          mU.lastIndex = Wi;
-          if (!(/[\w$.]/.test(null !== (mi = ii[Wi - 1]) && void 0 !== mi ? mi : "") ? null : mU.exec(ii))) {
-            Wi++;
+          var gt;
+          NB.lastIndex = Nt;
+          if (!(/[\w$.]/.test(null !== (gt = tt[Nt - 1]) && void 0 !== gt ? gt : "") ? null : NB.exec(tt))) {
+            Nt++;
             continue
           }
-          const Ui = mU.lastIndex,
-            ei = ii[Ui],
-            li = "'" === ei || '"' === ei || "`" === ei ? GU(ii, Ui).text : "";
-          ui.push({
-            pos: Wi,
-            line: Ri,
-            literal: "" === li ? null : li
-          }), Wi = Ui
+          const Bt = NB.lastIndex,
+            kt = tt[Bt],
+            Lt = "'" === kt || '"' === kt || "`" === kt ? LB(tt, Bt).text : "";
+          rt.push({
+            pos: Nt,
+            line: St,
+            literal: "" === Lt ? null : Lt
+          }), Nt = Bt
         }
       }
       return {
-        code: ii,
-        logCalls: ui,
-        closingBrace: Ui
+        code: tt,
+        logCalls: rt,
+        closingBrace: Bt
       }
     }
 
-    function vU(ii, ui) {
-      const Ui = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${ei=ui,ei.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var ei;
-      const Ri = [...ii.matchAll(Ui)];
-      if (1 !== Ri.length) return;
+    function DB(tt, rt) {
+      const Bt = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${kt=rt,kt.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var kt;
+      const St = [...tt.matchAll(Bt)];
+      if (1 !== St.length) return;
       const {
-        index: Wi
-      } = Ri[0];
+        index: Nt
+      } = St[0];
       return {
-        line: ii.slice(0, Wi).split("\n").length,
-        index: Wi,
-        end: Wi + Ri[0][0].length
+        line: tt.slice(0, Nt).split("\n").length,
+        index: Nt,
+        end: Nt + St[0][0].length
       }
     }
 
-    function SU(ii, ui) {
-      var Ui;
-      return null === (Ui = vU(ii, ui)) || void 0 === Ui ? void 0 : Ui.line
+    function dB(tt, rt) {
+      var Bt;
+      return null === (Bt = DB(tt, rt)) || void 0 === Bt ? void 0 : Bt.line
     }
 
-    function PU(ii, ui) {
-      const Ui = vU(ii.code, ui);
-      if (!Ui) return;
-      const ei = ii.code.indexOf("\n", ii.code.indexOf("\n", Ui.end) + 1),
-        Ri = -1 === ei ? ii.code.length : ei;
-      for (const [Wi, mi] of ii.closingBrace)
-        if (Wi >= Ui.end && Wi < Ri) return {
-          from: Wi,
-          to: mi
+    function xB(tt, rt) {
+      const Bt = DB(tt.code, rt);
+      if (!Bt) return;
+      const kt = tt.code.indexOf("\n", tt.code.indexOf("\n", Bt.end) + 1),
+        St = -1 === kt ? tt.code.length : kt;
+      for (const [Nt, gt] of tt.closingBrace)
+        if (Nt >= Bt.end && Nt < St) return {
+          from: Nt,
+          to: gt
         }
     }
 
-    function DU(ii, ui, Ui, ei) {
-      const Ri = new Map;
-      for (const mi of new Set([...ei, Ui])) {
-        const ui = PU(ii, mi);
-        ui && Ri.set(mi, ui)
+    function nB(tt, rt, Bt, kt) {
+      const St = new Map;
+      for (const gt of new Set([...kt, Bt])) {
+        const rt = xB(tt, gt);
+        rt && St.set(gt, rt)
       }
-      if (Ui !== Du.i && !Ri.has(Ui)) return;
-      const Wi = ii.logCalls.filter((ii => {
-        if (null !== ii.literal && !ui.startsWith(`"${ii.literal}`)) return !1;
-        for (const [ui, ei] of Ri)
-          if (ui !== Ui && ii.pos > ei.from && ii.pos < ei.to) return !1;
+      if (Bt !== nr.j && !St.has(Bt)) return;
+      const Nt = tt.logCalls.filter((tt => {
+        if (null !== tt.literal && !rt.startsWith(`"${tt.literal}`)) return !1;
+        for (const [rt, kt] of St)
+          if (rt !== Bt && tt.pos > kt.from && tt.pos < kt.to) return !1;
         return !0
       }));
-      return 1 === Wi.length ? Wi[0].line : void 0
+      return 1 === Nt.length ? Nt[0].line : void 0
     }
 
-    function ZU(ii) {
-      var ui;
-      const Ui = ii.runs.at(-1);
-      return "pending" === (null === Ui || void 0 === Ui ? void 0 : Ui.verdict) ? null : null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.id) && void 0 !== ui ? ui : 0
+    function UB(tt) {
+      var rt;
+      const Bt = tt.runs.at(-1);
+      return "pending" === (null === Bt || void 0 === Bt ? void 0 : Bt.verdict) ? null : null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.id) && void 0 !== rt ? rt : 0
     }
 
-    function XU(ii, ui) {
-      return "notStarted" === ii.kind || "notStarted" !== (null === ui || void 0 === ui ? void 0 : ui.verdict) && ("error" === ii.kind || "log" === ii.kind)
+    function MB(tt, rt) {
+      return "notStarted" === tt.kind || "notStarted" !== (null === rt || void 0 === rt ? void 0 : rt.verdict) && ("error" === tt.kind || "log" === tt.kind)
     }
 
-    function QU(ii, ui, Ui) {
-      const ei = (0, Du.q)(ii.kind);
+    function iB(tt, rt, Bt) {
+      const kt = (0, nr.m)(tt.kind);
       return {
-        line: ui,
-        kind: ei ? "error" : "log",
-        anchor: Ui,
-        ...void 0 !== ii.callback ? {
-          callback: ii.callback
+        line: rt,
+        kind: kt ? "error" : "log",
+        anchor: Bt,
+        ...void 0 !== tt.callback ? {
+          callback: tt.callback
         } : {},
-        text: ei ? (0, WU.d)(ii.text).text : ii.text,
-        raw: ii.text,
-        count: ii.count,
-        lastAt: ii.lastAt,
-        emptyValue: ei && /\b(?:undefined|null)\b/.test(ii.text),
-        entryIds: [ii.id]
+        text: kt ? (0, SB.b)(tt.text).text : tt.text,
+        raw: tt.text,
+        count: tt.count,
+        lastAt: tt.lastAt,
+        emptyValue: kt && /\b(?:undefined|null)\b/.test(tt.text),
+        entryIds: [tt.id]
       }
     }
 
-    function zU(ii) {
-      return ("error" === ii.kind ? 2 : 0) + ("line" === ii.anchor ? 1 : 0)
+    function WB(tt) {
+      return ("error" === tt.kind ? 2 : 0) + ("line" === tt.anchor ? 1 : 0)
     }
 
-    function YU(ii, ui, Ui, ei) {
-      var Ri;
-      const Wi = ii.runs.at(-1),
-        mi = null !== (Ri = null === Wi || void 0 === Wi ? void 0 : Wi.callbacks) && void 0 !== Ri ? Ri : [],
-        li = new Map,
-        Gi = ii => {
-          const ui = li.get(ii.line);
-          li.set(ii.line, ui ? function(ii, ui) {
-            const [Ui, ei] = zU(ui) > zU(ii) || zU(ui) === zU(ii) && ui.lastAt >= ii.lastAt ? [ui, ii] : [ii, ui];
+    function fB(tt, rt, Bt, kt) {
+      var St;
+      const Nt = tt.runs.at(-1),
+        gt = null !== (St = null === Nt || void 0 === Nt ? void 0 : Nt.callbacks) && void 0 !== St ? St : [],
+        Lt = new Map,
+        Yt = tt => {
+          const rt = Lt.get(tt.line);
+          Lt.set(tt.line, rt ? function(tt, rt) {
+            const [Bt, kt] = WB(rt) > WB(tt) || WB(rt) === WB(tt) && rt.lastAt >= tt.lastAt ? [rt, tt] : [tt, rt];
             return {
-              ...Ui,
-              count: Ui.kind === ei.kind ? Ui.count + ei.count : Ui.count,
-              lastAt: Math.max(Ui.lastAt, ei.lastAt),
-              entryIds: [...Ui.entryIds, ...ei.entryIds]
+              ...Bt,
+              count: Bt.kind === kt.kind ? Bt.count + kt.count : Bt.count,
+              lastAt: Math.max(Bt.lastAt, kt.lastAt),
+              entryIds: [...Bt.entryIds, ...kt.entryIds]
             }
-          }(ui, ii) : ii)
+          }(rt, tt) : tt)
         };
-      let Ii;
-      for (const vi of function(ii) {
-          const ui = ZU(ii);
-          return ii.entries.filter((ii => ii.runId === ui))
-        }(ii)) {
-        if (!XU(vi, Wi) || !((0, Du.q)(vi.kind) ? ei.errors : ei.logs)) continue;
-        if (vi.location) {
-          vi.location.path === ui && Gi(QU(vi, vi.location.line, "line"));
+      let Dt;
+      for (const dt of function(tt) {
+          const rt = UB(tt);
+          return tt.entries.filter((tt => tt.runId === rt))
+        }(tt)) {
+        if (!MB(dt, Nt) || !((0, nr.m)(dt.kind) ? kt.errors : kt.logs)) continue;
+        if (dt.location) {
+          dt.location.path === rt && Yt(iB(dt, dt.location.line, "line"));
           continue
         }
-        const ii = vi.codeBlock && ui === Cu.d ? Du.i : vi.callback;
-        if (void 0 === ii) continue;
-        if ("log" === vi.kind) {
-          Ii ??= IU(Ui);
-          const ui = DU(Ii, vi.text, ii, mi);
-          void 0 !== ui && Gi(QU(vi, ui, "line"));
+        const tt = dt.codeBlock && rt === Rr.d ? nr.j : dt.callback;
+        if (void 0 === tt) continue;
+        if ("log" === dt.kind) {
+          Dt ??= YB(Bt);
+          const rt = nB(Dt, dt.text, tt, gt);
+          void 0 !== rt && Yt(iB(dt, rt, "line"));
           continue
         }
-        const Ri = ii === Du.i ? void 0 : SU(Ui, ii);
-        void 0 !== Ri && Gi(QU(vi, Ri, "callback"))
+        const St = tt === nr.j ? void 0 : dB(Bt, tt);
+        void 0 !== St && Yt(iB(dt, St, "callback"))
       }
-      return [...li.values()].sort(((ii, ui) => ii.line - ui.line))
+      return [...Lt.values()].sort(((tt, rt) => tt.line - rt.line))
     }
 
-    function dU(ii, ui) {
-      return (0, Iu.C)(du.d.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${ii}`, ui)
+    function KB(tt, rt) {
+      return (0, Yr.w)(Kr.d.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${tt}`, rt)
     }
 
-    function sU(ii, ui, Ui) {
-      const ei = document.createElement(ii);
-      return ei.className = ui, Ui.appendChild(ei), ei
+    function ZB(tt, rt, Bt) {
+      const kt = document.createElement(tt);
+      return kt.className = rt, Bt.appendChild(kt), kt
     }
-    class OU {
-      constructor(ii) {
+    class XB {
+      constructor(tt) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const ui = sU("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = sU("strong", "cm-codeNotePopoverTitle", ui);
-        const Ui = sU("button", "cm-codeNotePopoverClose", ui);
-        Ui.type = "button", Ui.textContent = "\xd7", Ui.setAttribute("aria-label", dU("close")), Ui.addEventListener("mousedown", (ii => {
-          ii.preventDefault()
-        })), Ui.addEventListener("click", ii), this.value = sU("pre", "cm-codeNotePopoverValue", this.dom), this.count = sU("div", "cm-codeNotePopoverCount", this.dom), this.where = sU("div", "cm-codeNotePopoverWhere", this.dom), this.stale = sU("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = dU("stale"), this.raw = sU("details", "cm-codeNotePopoverRaw", this.dom), sU("summary", "", this.raw).textContent = dU("raw"), this.rawText = sU("pre", "", this.raw)
+        const rt = ZB("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = ZB("strong", "cm-codeNotePopoverTitle", rt);
+        const Bt = ZB("button", "cm-codeNotePopoverClose", rt);
+        Bt.type = "button", Bt.textContent = "\xd7", Bt.setAttribute("aria-label", KB("close")), Bt.addEventListener("mousedown", (tt => {
+          tt.preventDefault()
+        })), Bt.addEventListener("click", tt), this.value = ZB("pre", "cm-codeNotePopoverValue", this.dom), this.count = ZB("div", "cm-codeNotePopoverCount", this.dom), this.where = ZB("div", "cm-codeNotePopoverWhere", this.dom), this.stale = ZB("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = KB("stale"), this.raw = ZB("details", "cm-codeNotePopoverRaw", this.dom), ZB("summary", "", this.raw).textContent = KB("raw"), this.rawText = ZB("pre", "", this.raw)
       }
-      show(ii) {
-        var ui;
-        const Ui = "error" === ii.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", Ui), this.title.textContent = Ui ? ii.text : dU("logTitle"), this.value.hidden = Ui, this.value.textContent = Ui ? "" : ii.text, this.count.hidden = ii.count < 2, this.count.textContent = dU(Ui ? "happened" : "printed", {
-          count: String(ii.count)
-        }), this.where.textContent = dU(function(ii) {
-          return "log" === ii.kind ? "whereLog" : "callback" === ii.anchor ? "whereCallback" : ii.emptyValue ? "whereEmpty" : "whereLine"
-        }(ii), {
-          callback: null !== (ui = ii.callback) && void 0 !== ui ? ui : ""
-        }), this.stale.hidden = !ii.stale, this.raw.hidden = !Ui || ii.raw === ii.text, this.rawText.textContent = ii.raw
+      show(tt) {
+        var rt;
+        const Bt = "error" === tt.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", Bt), this.title.textContent = Bt ? tt.text : KB("logTitle"), this.value.hidden = Bt, this.value.textContent = Bt ? "" : tt.text, this.count.hidden = tt.count < 2, this.count.textContent = KB(Bt ? "happened" : "printed", {
+          count: String(tt.count)
+        }), this.where.textContent = KB(function(tt) {
+          return "log" === tt.kind ? "whereLog" : "callback" === tt.anchor ? "whereCallback" : tt.emptyValue ? "whereEmpty" : "whereLine"
+        }(tt), {
+          callback: null !== (rt = tt.callback) && void 0 !== rt ? rt : ""
+        }), this.stale.hidden = !tt.stale, this.raw.hidden = !Bt || tt.raw === tt.text, this.rawText.textContent = tt.raw
       }
     }
-    const tU = 3,
-      TU = 250,
-      qU = new WeakMap,
-      hU = ki.D.define(),
-      gU = ki.D.define();
+    const QB = 3,
+      wB = 250,
+      hB = new WeakMap,
+      OB = ct.I.define(),
+      jB = ct.I.define();
 
-    function rU(ii, ui, Ui) {
-      return ui.notes.flatMap((ei => {
-        const Ri = function(ii, ui, Ui) {
-          if (Ui < 1 || Ui > ii.lines) return null;
+    function PB(tt, rt, Bt) {
+      return rt.notes.flatMap((kt => {
+        const St = function(tt, rt, Bt) {
+          if (Bt < 1 || Bt > tt.lines) return null;
           const {
-            from: ei,
-            to: Ri
-          } = ii.line(Ui);
+            from: kt,
+            to: St
+          } = tt.line(Bt);
           return {
-            pos: ui.mapPos(ei, 1),
-            stale: !1 !== ui.touchesRange(ei, Ri)
+            pos: rt.mapPos(kt, 1),
+            stale: !1 !== rt.touchesRange(kt, St)
           }
-        }(ui.ran, ui.changes, ei.line);
-        return Ri ? [{
-          ...ei,
-          path: ii,
-          lineNow: Ui.lineAt(Ri.pos).number,
-          stale: Ri.stale || ui.lostEdits
+        }(rt.ran, rt.changes, kt.line);
+        return St ? [{
+          ...kt,
+          path: tt,
+          lineNow: Bt.lineAt(St.pos).number,
+          stale: St.stale || rt.lostEdits
         }] : []
       }))
     }
 
-    function kU(ii) {
-      return JSON.stringify(ii.map((ii => {
+    function cB(tt) {
+      return JSON.stringify(tt.map((tt => {
         let {
-          line: ui,
-          kind: Ui,
-          anchor: ei,
-          count: Ri,
-          text: Wi
-        } = ii;
-        return [ui, Ui, ei, Ri, Wi]
+          line: rt,
+          kind: Bt,
+          anchor: kt,
+          count: St,
+          text: Nt
+        } = tt;
+        return [rt, Bt, kt, St, Nt]
       })))
     }
-    class jU extends ji.n {
-      constructor(ii, ui) {
-        super(), this.note = ii, this.toggle = ui
+    class bB extends bt.r {
+      constructor(tt, rt) {
+        super(), this.note = tt, this.toggle = rt
       }
-      eq(ii) {
-        const [ui, Ui] = [this.note, ii.note];
-        return ui.line === Ui.line && ui.kind === Ui.kind && ui.anchor === Ui.anchor && ui.text === Ui.text && ui.count === Ui.count && ui.stale === Ui.stale
+      eq(tt) {
+        const [rt, Bt] = [this.note, tt.note];
+        return rt.line === Bt.line && rt.kind === Bt.kind && rt.anchor === Bt.anchor && rt.text === Bt.text && rt.count === Bt.count && rt.stale === Bt.stale
       }
       toDOM() {
         const {
-          note: ii
-        } = this, ui = document.createElement("span");
-        ui.className = `cm-codeNoteChip cm-codeNote-${ii.kind}`, ui.classList.toggle("cm-codeNoteSomewhere", "callback" === ii.anchor), ui.classList.toggle("cm-codeNoteStale", ii.stale), ui.setAttribute("role", "button"), ui.title = ii.text;
-        const Ui = document.createElement("span");
-        if (Ui.className = "cm-codeNoteChipText", Ui.textContent = function(ii) {
-            return "log" === ii.kind ? ii.text : (0, WU.d)(ii.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(ii), ui.appendChild(Ui), ii.count > 1) {
-          const Ui = document.createElement("span");
-          Ui.className = "cm-codeNoteChipCount", Ui.textContent = `\xd7${ii.count}`, ui.appendChild(Ui)
+          note: tt
+        } = this, rt = document.createElement("span");
+        rt.className = `cm-codeNoteChip cm-codeNote-${tt.kind}`, rt.classList.toggle("cm-codeNoteSomewhere", "callback" === tt.anchor), rt.classList.toggle("cm-codeNoteStale", tt.stale), rt.setAttribute("role", "button"), rt.title = tt.text;
+        const Bt = document.createElement("span");
+        if (Bt.className = "cm-codeNoteChipText", Bt.textContent = function(tt) {
+            return "log" === tt.kind ? tt.text : (0, SB.b)(tt.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(tt), rt.appendChild(Bt), tt.count > 1) {
+          const Bt = document.createElement("span");
+          Bt.className = "cm-codeNoteChipCount", Bt.textContent = `\xd7${tt.count}`, rt.appendChild(Bt)
         }
-        return ui.addEventListener("mousedown", (ii => {
-          ii.preventDefault()
-        })), ui.addEventListener("click", (() => {
-          this.toggle(ii.line)
-        })), ui
+        return rt.addEventListener("mousedown", (tt => {
+          tt.preventDefault()
+        })), rt.addEventListener("click", (() => {
+          this.toggle(tt.line)
+        })), rt
       }
     }
-    class nU extends ji.j {
-      constructor(ii) {
-        super(), this.note = ii
+    class mB extends bt.k {
+      constructor(tt) {
+        super(), this.note = tt
       }
-      eq(ii) {
-        var ui, Ui, ei, Ri, Wi, mi;
-        return (null === (ui = this.note) || void 0 === ui ? void 0 : ui.kind) === (null === (Ui = ii.note) || void 0 === Ui ? void 0 : Ui.kind) && (null === (ei = this.note) || void 0 === ei ? void 0 : ei.anchor) === (null === (Ri = ii.note) || void 0 === Ri ? void 0 : Ri.anchor) && (null === (Wi = this.note) || void 0 === Wi ? void 0 : Wi.stale) === (null === (mi = ii.note) || void 0 === mi ? void 0 : mi.stale)
+      eq(tt) {
+        var rt, Bt, kt, St, Nt, gt;
+        return (null === (rt = this.note) || void 0 === rt ? void 0 : rt.kind) === (null === (Bt = tt.note) || void 0 === Bt ? void 0 : Bt.kind) && (null === (kt = this.note) || void 0 === kt ? void 0 : kt.anchor) === (null === (St = tt.note) || void 0 === St ? void 0 : St.anchor) && (null === (Nt = this.note) || void 0 === Nt ? void 0 : Nt.stale) === (null === (gt = tt.note) || void 0 === gt ? void 0 : gt.stale)
       }
       toDOM() {
-        const ii = document.createElement("span"),
+        const tt = document.createElement("span"),
           {
-            note: ui
+            note: rt
           } = this;
-        return ii.className = ui ? `cm-codeNoteDot cm-codeNote-${ui.kind}` : "cm-codeNoteDot", ii.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === ui || void 0 === ui ? void 0 : ui.anchor)), ii.classList.toggle("cm-codeNoteStale", !0 === (null === ui || void 0 === ui ? void 0 : ui.stale)), ii
+        return tt.className = rt ? `cm-codeNoteDot cm-codeNote-${rt.kind}` : "cm-codeNoteDot", tt.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === rt || void 0 === rt ? void 0 : rt.anchor)), tt.classList.toggle("cm-codeNoteStale", !0 === (null === rt || void 0 === rt ? void 0 : rt.stale)), tt
       }
     }
 
-    function VU(ii, ui, Ui) {
-      var ei;
-      if (!ui.errors && !ui.logs) return [];
-      const Ri = null !== (ei = qU.get(Ui)) && void 0 !== ei ? ei : new Map;
-      qU.set(Ui, Ri);
-      const Wi = ki.G.define({
-          create(ei) {
-            const Wi = Ui.getState(),
-              mi = ZU(Wi),
-              li = Ri.get(ii),
-              Gi = {
-                ran: ei.doc,
-                changes: ki.ChangeSet.empty(ei.doc.length),
+    function yB(tt, rt, Bt) {
+      var kt;
+      if (!rt.errors && !rt.logs) return [];
+      const St = null !== (kt = hB.get(Bt)) && void 0 !== kt ? kt : new Map;
+      hB.set(Bt, St);
+      const Nt = ct.M.define({
+          create(kt) {
+            const Nt = Bt.getState(),
+              gt = UB(Nt),
+              Lt = St.get(tt),
+              Yt = {
+                ran: kt.doc,
+                changes: ct.ChangeSet.empty(kt.doc.length),
                 lostEdits: !1
               };
-            let Ii = Gi;
-            li && li.runKey === mi && (Ii = li.changes.apply(li.ran).eq(ei.doc) ? li : {
-              ...Gi,
+            let Dt = Yt;
+            Lt && Lt.runKey === gt && (Dt = Lt.changes.apply(Lt.ran).eq(kt.doc) ? Lt : {
+              ...Yt,
               lostEdits: !0
             });
-            const vi = null === mi ? [] : YU(Wi, ii, Ii.ran.toString(), ui),
-              Si = {
-                runKey: mi,
-                ran: Ii.ran,
-                changes: Ii.changes,
-                lostEdits: Ii.lostEdits,
-                notes: vi,
+            const dt = null === gt ? [] : fB(Nt, tt, Dt.ran.toString(), rt),
+              xt = {
+                runKey: gt,
+                ran: Dt.ran,
+                changes: Dt.changes,
+                lostEdits: Dt.lostEdits,
+                notes: dt,
                 openLine: null
               };
             return {
-              ...Si,
-              placed: rU(ii, Si, ei.doc)
+              ...xt,
+              placed: PB(tt, xt, kt.doc)
             }
           },
-          update(ui, Ui) {
-            let ei = ui;
-            Ui.docChanged && (ei = {
-              ...ei,
-              changes: ei.changes.compose(Ui.changes)
+          update(rt, Bt) {
+            let kt = rt;
+            Bt.docChanged && (kt = {
+              ...kt,
+              changes: kt.changes.compose(Bt.changes)
             });
-            for (const ii of Ui.effects)
-              if (ii.is(hU)) {
+            for (const tt of Bt.effects)
+              if (tt.is(OB)) {
                 const {
-                  runKey: ui,
-                  notes: Ri
-                } = ii.value, Wi = ui !== ei.runKey;
-                Wi && null !== ei.runKey && (ei = {
-                  ...ei,
-                  ran: Ui.state.doc,
-                  changes: ki.ChangeSet.empty(Ui.state.doc.length),
+                  runKey: rt,
+                  notes: St
+                } = tt.value, Nt = rt !== kt.runKey;
+                Nt && null !== kt.runKey && (kt = {
+                  ...kt,
+                  ran: Bt.state.doc,
+                  changes: ct.ChangeSet.empty(Bt.state.doc.length),
                   lostEdits: !1
-                }), ei = {
-                  ...ei,
-                  runKey: ui,
-                  notes: Ri,
-                  openLine: Wi ? null : ei.openLine
+                }), kt = {
+                  ...kt,
+                  runKey: rt,
+                  notes: St,
+                  openLine: Nt ? null : kt.openLine
                 }
-              } else ii.is(gU) && (ei = {
-                ...ei,
-                openLine: ii.value
+              } else tt.is(jB) && (kt = {
+                ...kt,
+                openLine: tt.value
               });
-            return ei === ui ? ui : {
-              ...ei,
-              placed: rU(ii, ei, Ui.state.doc)
+            return kt === rt ? rt : {
+              ...kt,
+              placed: PB(tt, kt, Bt.state.doc)
             }
           },
-          provide: ii => ji.gb.compute([ii], (ui => {
+          provide: tt => bt.hb.compute([tt], (rt => {
             const {
-              openLine: Ui,
-              placed: ei
-            } = ui.field(ii), Ri = ei.find((ii => ii.line === Ui));
-            return Ri ? {
-              pos: ui.doc.line(Ri.lineNow).to,
+              openLine: Bt,
+              placed: kt
+            } = rt.field(tt), St = kt.find((tt => tt.line === Bt));
+            return St ? {
+              pos: rt.doc.line(St.lineNow).to,
               above: !1,
-              create: li(Ri.line)
+              create: Lt(St.line)
             } : null
           }))
         }),
-        mi = new Map;
+        gt = new Map;
 
-      function li(ii) {
-        let ui = mi.get(ii);
-        return ui || (ui = ui => {
-          const Ui = new OU((() => {
-              ui.dispatch({
-                effects: gU.of(null)
+      function Lt(tt) {
+        let rt = gt.get(tt);
+        return rt || (rt = rt => {
+          const Bt = new XB((() => {
+              rt.dispatch({
+                effects: jB.of(null)
               })
             })),
-            ei = ui => {
-              const ei = ui.field(Wi).placed.find((ui => ui.line === ii));
-              ei && Ui.show(ei)
+            kt = rt => {
+              const kt = rt.field(Nt).placed.find((rt => rt.line === tt));
+              kt && Bt.show(kt)
             };
-          return ei(ui.state), {
-            dom: Ui.dom,
-            update: ii => {
-              ei(ii.state)
+          return kt(rt.state), {
+            dom: Bt.dom,
+            update: tt => {
+              kt(tt.state)
             }
           }
-        }, mi.set(ii, ui)), ui
+        }, gt.set(tt, rt)), rt
       }
-      const Gi = ji.m.fromClass(class {
-        constructor(ii) {
-          this.view = ii, this.lu = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = ii => {
-            const ui = this.view.state.field(Wi).openLine;
+      const Yt = bt.o.fromClass(class {
+        constructor(tt) {
+          this.view = tt, this.dr = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = tt => {
+            const rt = this.view.state.field(Nt).openLine;
             this.view.dispatch({
-              effects: gU.of(ui === ii ? null : ii)
+              effects: jB.of(rt === tt ? null : tt)
             })
-          }, this.lu = this.chips(), this.unsubscribe = Ui.subscribe((() => {
+          }, this.dr = this.chips(), this.unsubscribe = Bt.subscribe((() => {
             this.schedule()
           }))
         }
-        update(ui) {
-          const Ui = ui.state.field(Wi);
-          (ui.docChanged || ui.viewportChanged || ui.startState.field(Wi) !== Ui) && (this.lu = this.chips()), ui.docChanged && this.schedule(), Ri.set(ii, Ui)
+        update(rt) {
+          const Bt = rt.state.field(Nt);
+          (rt.docChanged || rt.viewportChanged || rt.startState.field(Nt) !== Bt) && (this.dr = this.chips()), rt.docChanged && this.schedule(), St.set(tt, Bt)
         }
         destroy() {
-          var ii;
-          window.clearTimeout(null !== (ii = this.timer) && void 0 !== ii ? ii : void 0), this.unsubscribe()
+          var tt;
+          window.clearTimeout(null !== (tt = this.timer) && void 0 !== tt ? tt : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: ii
-          } = this.view, ui = [... function(ii, ui, Ui) {
-            const ei = ii.filter(ui).sort(((ii, ui) => zU(ui) - zU(ii) || ii.line - ui.line));
-            return new Set(ei.slice(0, Ui))
-          }(ii.field(Wi).placed, (ui => {
+            state: tt
+          } = this.view, rt = [... function(tt, rt, Bt) {
+            const kt = tt.filter(rt).sort(((tt, rt) => WB(rt) - WB(tt) || tt.line - rt.line));
+            return new Set(kt.slice(0, Bt))
+          }(tt.field(Nt).placed, (rt => {
             const {
-              from: Ui,
-              to: ei
-            } = ii.doc.line(ui.lineNow);
-            return this.view.Kui.some((ii => ii.from <= ei && ii.to >= Ui))
-          }), tU)].map((ui => ji.b.widget({
-            widget: new jU(ui, this.toggle),
+              from: Bt,
+              to: kt
+            } = tt.doc.line(rt.lineNow);
+            return this.view.Jrt.some((tt => tt.from <= kt && tt.to >= Bt))
+          }), QB)].map((rt => bt.c.widget({
+            widget: new bB(rt, this.toggle),
             side: 1
-          }).range(ii.doc.line(ui.lineNow).to)));
-          return ji.b.set(ui, !0)
+          }).range(tt.doc.line(rt.lineNow).to)));
+          return bt.c.set(rt, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), TU))
+          }), wB))
         }
         refresh() {
-          const ei = Ui.getState(),
-            Ri = ZU(ei),
-            mi = this.view.state.field(Wi),
-            li = Ri !== mi.runKey && null !== mi.runKey ? this.view.state.doc : mi.ran,
-            Gi = null === Ri ? [] : YU(ei, ii, li.toString(), ui);
-          Ri === mi.runKey && kU(Gi) === kU(mi.notes) || this.view.dispatch({
-            effects: hU.of({
-              runKey: Ri,
-              notes: Gi
+          const kt = Bt.getState(),
+            St = UB(kt),
+            gt = this.view.state.field(Nt),
+            Lt = St !== gt.runKey && null !== gt.runKey ? this.view.state.doc : gt.ran,
+            Yt = null === St ? [] : fB(kt, tt, Lt.toString(), rt);
+          St === gt.runKey && cB(Yt) === cB(gt.notes) || this.view.dispatch({
+            effects: OB.of({
+              runKey: St,
+              notes: Yt
             })
           })
         }
       }, {
-        provide: ii => ji.i.lu.of((ui => {
-          var Ui, ei;
-          return null !== (Ui = null === (ei = ui.plugin(ii)) || void 0 === ei ? void 0 : ei.lu) && void 0 !== Ui ? Ui : ji.b.none
+        provide: tt => bt.h.dr.of((rt => {
+          var Bt, kt;
+          return null !== (Bt = null === (kt = rt.plugin(tt)) || void 0 === kt ? void 0 : kt.dr) && void 0 !== Bt ? Bt : bt.c.none
         }))
       });
-      return [Wi, Gi, (0, ji.C)({
+      return [Nt, Yt, (0, bt.E)({
         class: "cm-codeNotesGutter",
-        markers: ii => {
+        markers: tt => {
           const {
-            doc: ui
-          } = ii.state, Ui = ii.state.field(Wi).placed.map((ii => new nU(ii).range(ui.line(ii.lineNow).from)));
-          return ki.y.of(Ui, !0)
+            doc: rt
+          } = tt.state, Bt = tt.state.field(Nt).placed.map((tt => new mB(tt).range(rt.line(tt.lineNow).from)));
+          return ct.F.of(Bt, !0)
         },
-        initialSpacer: () => new nU(null),
+        initialSpacer: () => new mB(null),
         domEventHandlers: {
-          mousedown: (ii, ui, Ui) => {
-            const ei = ((ii, ui) => {
+          mousedown: (tt, rt, Bt) => {
+            const kt = ((tt, rt) => {
               const {
-                placed: Ui,
-                openLine: ei
-              } = ii.state.field(Wi), Ri = Ui.find((ii => ii.lineNow === ui));
-              return !!Ri && (ii.dispatch({
-                effects: gU.of(ei === Ri.line ? null : Ri.line)
+                placed: Bt,
+                openLine: kt
+              } = tt.state.field(Nt), St = Bt.find((tt => tt.lineNow === rt));
+              return !!St && (tt.dispatch({
+                effects: jB.of(kt === St.line ? null : St.line)
               }), !0)
-            })(ii, ii.state.doc.lineAt(ui.from).number);
-            return ei && Ui.preventDefault(), ei
+            })(tt, tt.state.doc.lineAt(rt.from).number);
+            return kt && Bt.preventDefault(), kt
           }
         }
       })]
     }
-    var HU = Ui(42527);
+    var FB = Bt(42646);
 
-    function EU(ii, ui, Ui) {
-      const ei = Ui || "\n",
-        Ri = ii.getSourceFile(ui);
-      (null === Ri || void 0 === Ri ? void 0 : Ri.text) !== ei && (Ri && ii.deleteFile(ui), ii.createFile(ui, ei))
+    function pB(tt, rt, Bt) {
+      const kt = Bt || "\n",
+        St = tt.getSourceFile(rt);
+      (null === St || void 0 === St ? void 0 : St.text) !== kt && (St && tt.deleteFile(rt), tt.createFile(rt, kt))
     }
-    const fU = new WeakMap;
+    const aB = new WeakMap;
 
-    function NU(ii, ui) {
-      let Ui;
-      const ei = new Map;
-      return Ri => {
-        var Wi, mi, li;
-        null === (Wi = Ui) || void 0 === Wi || Wi.disconnect(), Ui = new KU;
-        const Gi = Ui.whenVisible,
-          Ii = ii.languageService.getCompletionsAtPosition(ui, Ri.pos, {}),
-          vi = ii.getSourceFile(ui);
-        if (!Ii) return {
-          from: Ri.pos,
+    function sB(tt, rt) {
+      let Bt;
+      const kt = new Map;
+      return St => {
+        var Nt, gt, Lt;
+        null === (Nt = Bt) || void 0 === Nt || Nt.disconnect(), Bt = new VB;
+        const Yt = Bt.whenVisible,
+          Dt = tt.languageService.getCompletionsAtPosition(rt, St.pos, {}),
+          dt = tt.getSourceFile(rt);
+        if (!Dt) return {
+          from: St.pos,
           options: []
         };
-        let Si = null !== (mi = null === (li = Ii.optionalReplacementSpan) || void 0 === li ? void 0 : li.start) && void 0 !== mi ? mi : Ri.pos;
-        if (!Ii.optionalReplacementSpan) {
-          const ii = Ri.state.doc.sliceString(0, Ri.pos);
-          for (; Si > 0 && /[\w$]/.test(ii[Si - 1]);) Si--
+        let xt = null !== (gt = null === (Lt = Dt.optionalReplacementSpan) || void 0 === Lt ? void 0 : Lt.start) && void 0 !== gt ? gt : St.pos;
+        if (!Dt.optionalReplacementSpan) {
+          const tt = St.state.doc.sliceString(0, St.pos);
+          for (; xt > 0 && /[\w$]/.test(tt[xt - 1]);) xt--
         }
-        const Pi = Ii.entries.filter((ii => ii.kind !== Xi().ScriptElementKind.warning));
+        const nt = Dt.entries.filter((tt => tt.kind !== it().ScriptElementKind.warning));
         return {
-          from: Si,
-          options: Pi.map((Ui => {
-            var Wi, mi, li, Ii;
-            const Pi = null !== (Wi = null === (mi = Ui.replacementSpan) || void 0 === mi ? void 0 : mi.start) && void 0 !== Wi ? Wi : Si,
-              Di = Ui.replacementSpan ? Ui.replacementSpan.start + Ui.replacementSpan.length : Ri.pos,
-              Zi = null !== (li = Ui.insertText) && void 0 !== li ? li : Ui.name;
-            let Qi;
-            const zi = () => (Qi || ii.getSourceFile(ui) !== vi || (Qi = ii.languageService.getCompletionEntryDetails(ui, Ri.pos, Ui.name, {}, Ui.source, {}, Ui.data)), Qi),
-              Yi = {
-                label: Ui.name,
+          from: xt,
+          options: nt.map((Bt => {
+            var Nt, gt, Lt, Dt;
+            const nt = null !== (Nt = null === (gt = Bt.replacementSpan) || void 0 === gt ? void 0 : gt.start) && void 0 !== Nt ? Nt : xt,
+              Ut = Bt.replacementSpan ? Bt.replacementSpan.start + Bt.replacementSpan.length : St.pos,
+              Mt = null !== (Lt = Bt.insertText) && void 0 !== Lt ? Lt : Bt.name;
+            let Wt;
+            const ft = () => (Wt || tt.getSourceFile(rt) !== dt || (Wt = tt.languageService.getCompletionEntryDetails(rt, St.pos, Bt.name, {}, Bt.source, {}, Bt.data)), Wt),
+              Kt = {
+                label: Bt.name,
                 info: () => {
-                  var ii;
-                  const ui = Xi().displayPartsToString(null === (ii = zi()) || void 0 === ii ? void 0 : ii.documentation);
-                  return ui ? document.createTextNode(ui) : null
+                  var tt;
+                  const rt = it().displayPartsToString(null === (tt = ft()) || void 0 === tt ? void 0 : tt.documentation);
+                  return rt ? document.createTextNode(rt) : null
                 },
-                apply: ii => {
-                  ii.dispatch({
+                apply: tt => {
+                  tt.dispatch({
                     changes: {
-                      from: Pi,
-                      to: Di,
-                      insert: Zi
+                      from: nt,
+                      to: Ut,
+                      insert: Mt
                     },
                     selection: {
-                      anchor: Pi + Zi.length
+                      anchor: nt + Mt.length
                     }
                   })
                 }
               };
-            return fU.set(Yi, {
-              details: zi,
-              whenVisible: Gi,
-              knownType: ei,
-              typeKey: `${Ui.name}\0${null!==(Ii=Ui.source)&&void 0!==Ii?Ii:""}`
-            }), Yi
+            return aB.set(Kt, {
+              details: ft,
+              whenVisible: Yt,
+              knownType: kt,
+              typeKey: `${Bt.name}\0${null!==(Dt=Bt.source)&&void 0!==Dt?Dt:""}`
+            }), Kt
           }))
         }
       }
     }
-    const yU = {
+    const CB = {
       position: 80,
-      render(ii) {
-        const ui = fU.get(ii);
-        if (!ui) return null;
-        const Ui = document.createElement("span");
-        return Ui.className = "cm-completionDetail", Ui.textContent = ui.knownType.get(ui.typeKey) || "\xa0", ui.whenVisible(Ui, (() => {
-          const ii = ui.details();
-          if (ii) {
-            const ei = Xi().displayPartsToString(ii.displayParts);
-            ui.knownType.set(ui.typeKey, ei), Ui.textContent = ei || "\xa0"
+      render(tt) {
+        const rt = aB.get(tt);
+        if (!rt) return null;
+        const Bt = document.createElement("span");
+        return Bt.className = "cm-completionDetail", Bt.textContent = rt.knownType.get(rt.typeKey) || "\xa0", rt.whenVisible(Bt, (() => {
+          const tt = rt.details();
+          if (tt) {
+            const kt = it().displayPartsToString(tt.displayParts);
+            rt.knownType.set(rt.typeKey, kt), Bt.textContent = kt || "\xa0"
           }
-        })), Ui
+        })), Bt
       }
     };
-    class KU {
+    class VB {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ii => {
-          for (const ei of ii) {
-            var ui, Ui;
-            if (ei.isIntersecting) null === (ui = this.observer) || void 0 === ui || ui.unobserve(ei.target), null === (Ui = this.callbacks.get(ei.target)) || void 0 === Ui || Ui()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((tt => {
+          for (const kt of tt) {
+            var rt, Bt;
+            if (kt.isIntersecting) null === (rt = this.observer) || void 0 === rt || rt.unobserve(kt.target), null === (Bt = this.callbacks.get(kt.target)) || void 0 === Bt || Bt()
           }
-        })), this.whenVisible = (ii, ui) => {
-          this.observer ? (this.callbacks.set(ii, ui), this.observer.observe(ii)) : ui()
+        })), this.whenVisible = (tt, rt) => {
+          this.observer ? (this.callbacks.set(tt, rt), this.observer.observe(tt)) : rt()
         }
       }
       disconnect() {
-        var ii;
-        null === (ii = this.observer) || void 0 === ii || ii.disconnect()
+        var tt;
+        null === (tt = this.observer) || void 0 === tt || tt.disconnect()
       }
     }
-    var cU = Ui(1366);
-    const oU = new Set(["(", "{", "[", "<"]),
-      FU = new Set([")", "}", "]", ">"]),
-      xU = {
+    var TB = Bt(1338);
+    const uB = new Set(["(", "{", "[", "<"]),
+      JB = new Set([")", "}", "]", ">"]),
+      AB = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1455,170 +1455,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function aU(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function qB(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function Ui(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const ei = [];
-        for (const Ri of ii) {
-          let ii;
-          ii = "punctuation" === Ri.kind ? xU.text : "parameterName" === Ri.kind ? xU.parameterName : ui, ei.push({
-            str: Ri.text,
+      function Bt(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const kt = [];
+        for (const St of tt) {
+          let tt;
+          tt = "punctuation" === St.kind ? AB.text : "parameterName" === St.kind ? AB.parameterName : rt, kt.push({
+            str: St.text,
             style: {
-              color: ii,
-              opacity: Ui ? .5 : void 0
+              color: tt,
+              opacity: Bt ? .5 : void 0
             }
           })
         }
-        return ei
+        return kt
       }
-      const ei = [];
-      if (ei.push(...Ui(ii.prefixDisplayParts, xU.text)), ii.parameters.length > 0) {
-        ei.push("\n");
-        for (let Ri = 0; Ri < ii.parameters.length; Ri++) {
-          const Wi = ii.parameters[Ri];
-          ei.push("\t"), ei.push(...Ui(Wi.displayParts, xU.parameter, null !== ui && Ri !== ui)), ei.push("\n")
+      const kt = [];
+      if (kt.push(...Bt(tt.prefixDisplayParts, AB.text)), tt.parameters.length > 0) {
+        kt.push("\n");
+        for (let St = 0; St < tt.parameters.length; St++) {
+          const Nt = tt.parameters[St];
+          kt.push("\t"), kt.push(...Bt(Nt.displayParts, AB.parameter, null !== rt && St !== rt)), kt.push("\n")
         }
       }
-      return ei.push(...Ui(ii.suffixDisplayParts, xU.suffix)), ii.documentation && (ei.push("\n\n"), ei.push(...Ui(ii.documentation, xU.docs))), ei
+      return kt.push(...Bt(tt.suffixDisplayParts, AB.suffix)), tt.documentation && (kt.push("\n\n"), kt.push(...Bt(tt.documentation, AB.docs))), kt
     }
-    var AU = function(ii) {
-      return ii[ii.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ii[ii.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ii
-    }(AU || {});
-    const MU = new Set([AU.DuplicateIdentifier]),
-      bU = new Set([AU.VariableDefinedElsewhere]),
-      JU = new Set([]),
-      wU = "/index.js";
+    var zB = function(tt) {
+      return tt[tt.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", tt[tt.DuplicateIdentifier = 2300] = "DuplicateIdentifier", tt
+    }(zB || {});
+    const lB = new Set([zB.DuplicateIdentifier]),
+      oB = new Set([zB.VariableDefinedElsewhere]),
+      eB = new Set([]),
+      HB = "/index.js";
 
-    function BU(ii) {
-      return "/" + ii
-    }
-
-    function pU(ii) {
-      return !!ii && ((0, Oi.n)(ii) || (0, Oi.j)(ii))
+    function vB(tt) {
+      return "/" + tt
     }
 
-    function LU(ii, ui, Ui) {
+    function IB(tt) {
+      return !!tt && ((0, Qt.o)(tt) || (0, Qt.l)(tt))
+    }
+
+    function GB(tt, rt, Bt) {
       return () => {
-        let ei = [...ui.languageService.getSemanticDiagnostics(Ui), ...ui.languageService.getSyntacticDiagnostics(Ui)];
-        return ei = ei.filter((ii => !(0, qi.C)(ii.start) && !(0, qi.C)(ii.length) && !MU.has(ii.code))), ii || (ei = ei.filter((ii => !bU.has(ii.code)))), ei.map((ii => ({
-          from: ii.start,
-          to: ii.start + ii.length,
-          message: "string" === typeof ii.messageText ? ii.messageText : ii.messageText.messageText,
-          severity: JU.has(ii.code) ? "warning" : "error"
+        let kt = [...rt.languageService.getSemanticDiagnostics(Bt), ...rt.languageService.getSyntacticDiagnostics(Bt)];
+        return kt = kt.filter((tt => !(0, Ot.D)(tt.start) && !(0, Ot.D)(tt.length) && !lB.has(tt.code))), tt || (kt = kt.filter((tt => !oB.has(tt.code)))), kt.map((tt => ({
+          from: tt.start,
+          to: tt.start + tt.length,
+          message: "string" === typeof tt.messageText ? tt.messageText : tt.messageText.messageText,
+          severity: eB.has(tt.code) ? "warning" : "error"
         })))
       }
     }
 
-    function CU(ii) {
-      return ui => {
-        const Ui = document.createElement("div");
-        Ui.className = "CodeEditorTooltip";
-        let ei = !1;
+    function RB(tt) {
+      return rt => {
+        const Bt = document.createElement("div");
+        Bt.className = "CodeEditorTooltip";
+        let kt = !1;
         return queueMicrotask((() => {
-          ei || (li.render((0, cU.jsx)(Pi.b, {
-            text: ii
-          }), Ui), ui.requestMeasure())
+          kt || (Lt.render((0, TB.jsx)(nt.c, {
+            text: tt
+          }), Bt), rt.requestMeasure())
         })), {
-          dom: Ui,
+          dom: Bt,
           destroy() {
-            ei = !0, queueMicrotask((() => {
-              li.unmountComponentAtNode(Ui)
+            kt = !0, queueMicrotask((() => {
+              Lt.unmountComponentAtNode(Bt)
             }))
           }
         }
       }
     }
 
-    function ie(ii, ui, Ui) {
-      return ei => {
-        var Ri;
-        if (!ui) return [];
-        const Wi = null === (Ri = ei.selection.IP[0]) || void 0 === Ri ? void 0 : Ri.head;
-        if (void 0 === Wi) return [];
-        const mi = ii.languageService.getSignatureHelpItems(Ui, Wi, {});
-        if (!mi || !mi.items.length) return [];
-        const li = mi.applicableSpan.start - mi.items[0].prefixDisplayParts.map((ii => ii.text)).join("").length,
-          Gi = mi.applicableSpan.start,
-          Ii = ei.doc.lineAt(Wi),
-          vi = Ii.from,
-          Si = Math.min(Ii.to, Wi);
-        let Pi, Di;
-        return li < vi ? (Pi = vi, Di = Si) : (Pi = li, Di = Gi), [{
-          pos: Pi,
-          end: Di,
+    function EB(tt, rt, Bt) {
+      return kt => {
+        var St;
+        if (!rt) return [];
+        const Nt = null === (St = kt.selection.Kn[0]) || void 0 === St ? void 0 : St.head;
+        if (void 0 === Nt) return [];
+        const gt = tt.languageService.getSignatureHelpItems(Bt, Nt, {});
+        if (!gt || !gt.items.length) return [];
+        const Lt = gt.applicableSpan.start - gt.items[0].prefixDisplayParts.map((tt => tt.text)).join("").length,
+          Yt = gt.applicableSpan.start,
+          Dt = kt.doc.lineAt(Nt),
+          dt = Dt.from,
+          xt = Math.min(Dt.to, Nt);
+        let nt, Ut;
+        return Lt < dt ? (nt = dt, Ut = xt) : (nt = Lt, Ut = Yt), [{
+          pos: nt,
+          end: Ut,
           above: !1,
-          create: CU(aU(mi.items[0], mi.argumentIndex))
+          create: RB(qB(gt.items[0], gt.argumentIndex))
         }]
       }
     }
 
-    function ue(ii, ui) {
-      return (Ui, ei, Ri) => {
-        const Wi = ii.languageService.getQuickInfoAtPosition(ui, ei);
-        if (!Wi) return [];
-        const mi = Wi.textSpan.start,
-          li = Wi.textSpan.start + Wi.textSpan.length;
-        if (ei < mi || ei >= li) return [];
-        if (Wi.kind === Xi().ScriptElementKind.memberFunctionElement || Wi.kind === Xi().ScriptElementKind.variableElement && "declare" === Wi.kindModifiers) {
-          const ii = Wi.displayParts.findIndex((ii => "space" === ii.kind)); - 1 !== ii && (Wi.displayParts = Wi.displayParts.slice(ii));
-          const ui = {
+    function tk(tt, rt) {
+      return (Bt, kt, St) => {
+        const Nt = tt.languageService.getQuickInfoAtPosition(rt, kt);
+        if (!Nt) return [];
+        const gt = Nt.textSpan.start,
+          Lt = Nt.textSpan.start + Nt.textSpan.length;
+        if (kt < gt || kt >= Lt) return [];
+        if (Nt.kind === it().ScriptElementKind.memberFunctionElement || Nt.kind === it().ScriptElementKind.variableElement && "declare" === Nt.kindModifiers) {
+          const tt = Nt.displayParts.findIndex((tt => "space" === tt.kind)); - 1 !== tt && (Nt.displayParts = Nt.displayParts.slice(tt));
+          const rt = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            Ui = Wi.displayParts.findIndex((ii => "punctuation" === ii.kind && "(" === ii.text)); - 1 !== Ui && (ui.prefixDisplayParts = Wi.displayParts.slice(0, Ui + 1), Wi.displayParts = Wi.displayParts.slice(Ui + 1));
-          const ei = Wi.displayParts.findLastIndex((ii => "punctuation" === ii.kind && ")" === ii.text)); - 1 !== ei && (ui.suffixDisplayParts = Wi.displayParts.slice(ei), Wi.displayParts = Wi.displayParts.slice(0, ei));
-          let Ri = 0,
-            Gi = [];
-          for (const mi of Wi.displayParts)
-            if (oU.has(mi.text) ? Ri++ : FU.has(mi.text) && Ri--, "lineBreak" !== mi.kind) {
-              if ("space" === mi.kind) {
-                if (0 === Gi.length) continue;
-                Gi.push({
+            Bt = Nt.displayParts.findIndex((tt => "punctuation" === tt.kind && "(" === tt.text)); - 1 !== Bt && (rt.prefixDisplayParts = Nt.displayParts.slice(0, Bt + 1), Nt.displayParts = Nt.displayParts.slice(Bt + 1));
+          const kt = Nt.displayParts.findLastIndex((tt => "punctuation" === tt.kind && ")" === tt.text)); - 1 !== kt && (rt.suffixDisplayParts = Nt.displayParts.slice(kt), Nt.displayParts = Nt.displayParts.slice(0, kt));
+          let St = 0,
+            Yt = [];
+          for (const gt of Nt.displayParts)
+            if (uB.has(gt.text) ? St++ : JB.has(gt.text) && St--, "lineBreak" !== gt.kind) {
+              if ("space" === gt.kind) {
+                if (0 === Yt.length) continue;
+                Yt.push({
                   kind: "space",
                   text: " "
                 })
-              } else Gi.push(mi);
-              0 === Ri && "," === mi.text && (ui.parameters.push({
-                displayParts: Gi
-              }), Gi = [])
-            } return Gi.length > 0 && ui.parameters.push({
-            displayParts: Gi
-          }), ui.documentation = Wi.documentation, [{
-            pos: mi,
-            end: li,
+              } else Yt.push(gt);
+              0 === St && "," === gt.text && (rt.parameters.push({
+                displayParts: Yt
+              }), Yt = [])
+            } return Yt.length > 0 && rt.parameters.push({
+            displayParts: Yt
+          }), rt.documentation = Nt.documentation, [{
+            pos: gt,
+            end: Lt,
             above: !0,
-            create: CU(aU(ui))
+            create: RB(qB(rt))
           }]
         }
-        const Gi = [];
-        for (const ii of Wi.displayParts) Gi.push({
-          str: ii.text,
+        const Yt = [];
+        for (const tt of Nt.displayParts) Yt.push({
+          str: tt.text,
           style: {
-            color: xU.text
+            color: AB.text
           }
         });
-        if (Wi.documentation) {
-          Gi.push("\n\n");
-          for (const ii of Wi.documentation) Gi.push({
-            str: ii.text,
+        if (Nt.documentation) {
+          Yt.push("\n\n");
+          for (const tt of Nt.documentation) Yt.push({
+            str: tt.text,
             style: {
-              color: xU.docs
+              color: AB.docs
             }
           })
         }
         return [{
-          pos: mi,
-          end: li,
+          pos: gt,
+          end: Lt,
           above: !0,
-          create: CU(Gi)
+          create: RB(Yt)
         }]
       }
     }
-    const Ue = {
+    const rk = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1637,213 +1637,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Xi().SemicolonPreference.Insert
+      semicolons: it().SemicolonPreference.Insert
     };
-    const ee = Wi.f.define(),
-      Re = {
+    const Bk = Nt.i.define(),
+      kk = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function We(ii) {
+    function Sk(tt) {
       let {
-        isLobbyCode: ui,
-        code: Ui,
-        onChange: li,
-        canEditCode: Pi,
-        setTemporaryMessage: Zi,
-        onEscape: qi,
-        showTooltips: bi,
-        lightMode: Ji,
-        collabState: Bi,
-        onRemoteDocChange: Li,
-        files: Ci,
-        activePath: iu,
-        pluginName: Uu,
-        pluginFile: eu,
-        pluginSource: Ru,
-        setActiveDocReplacer: mu,
-        showAiHints: Gu,
-        canAiChangeCode: Iu = Pi,
-        consoleStore: Su
-      } = ii;
-      const [Pu, Du] = (0, mi.useState)(null), Zu = null === Bi || void 0 === Bi ? void 0 : Bi.version, Xu = null === Bi || void 0 === Bi ? void 0 : Bi.clientID, Qu = (0, mi.useRef)({
-        isLobbyCode: ui,
-        files: Ci,
-        code: Ui,
-        activePath: iu
-      }), zu = (0, mi.useRef)(Li);
-      zu.current = Li;
-      const Yu = (0, mi.useRef)(null),
-        du = (0, mi.useRef)(Bi);
-      du.current = Bi;
-      const tu = (0, mi.useRef)(null),
-        Tu = (0, mi.useRef)(null),
-        qu = (0, mi.useRef)(null),
-        hu = (0, mi.useRef)(qi);
-      hu.current = qi;
-      const gu = (0, mi.useRef)(Ui);
-      gu.current = Ui;
-      const ru = (0, mi.useRef)(Ru);
-      ru.current = Ru;
-      const [ku] = (0, HU.v)(HU.l), [ju] = (0, HU.v)(HU.q), [Vu] = (0, HU.v)(HU.s), fu = function(ii, ui, Ui, ei) {
-        return Ui ? `/plugin-preview/${Ui}/${null!==ei&&void 0!==ei?ei:"index.ts"}` : ii ? BU(null !== ui && void 0 !== ui ? ui : si.g) : wU
-      }(ui, iu, Uu, eu);
-      (0, mi.useEffect)((() => {
+        isLobbyCode: rt,
+        code: Bt,
+        onChange: Lt,
+        canEditCode: nt,
+        setTemporaryMessage: Mt,
+        onEscape: Ot,
+        showTooltips: et,
+        lightMode: Ht,
+        collabState: It,
+        onRemoteDocChange: Gt,
+        files: Rt,
+        activePath: Et,
+        pluginName: rr,
+        pluginFile: Br,
+        pluginSource: kr,
+        setActiveDocReplacer: Nr,
+        showAiHints: Lr,
+        canAiChangeCode: Yr = nt,
+        consoleStore: dr
+      } = tt;
+      const [xr, nr] = (0, gt.useState)(null), Ur = null === It || void 0 === It ? void 0 : It.version, Mr = null === It || void 0 === It ? void 0 : It.clientID, ir = (0, gt.useRef)({
+        isLobbyCode: rt,
+        files: Rt,
+        code: Bt,
+        activePath: Et
+      }), Wr = (0, gt.useRef)(Gt);
+      Wr.current = Gt;
+      const fr = (0, gt.useRef)(null),
+        Kr = (0, gt.useRef)(It);
+      Kr.current = It;
+      const Qr = (0, gt.useRef)(null),
+        wr = (0, gt.useRef)(null),
+        hr = (0, gt.useRef)(null),
+        Or = (0, gt.useRef)(Ot);
+      Or.current = Ot;
+      const jr = (0, gt.useRef)(Bt);
+      jr.current = Bt;
+      const Pr = (0, gt.useRef)(kr);
+      Pr.current = kr;
+      const [cr] = (0, FB.u)(FB.o), [br] = (0, FB.u)(FB.r), [yr] = (0, FB.u)(FB.s), ar = function(tt, rt, Bt, kt) {
+        return Bt ? `/plugin-preview/${Bt}/${null!==kt&&void 0!==kt?kt:"index.ts"}` : tt ? vB(null !== rt && void 0 !== rt ? rt : Xt.f) : HB
+      }(rt, Et, rr, Br);
+      (0, gt.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: ii,
-            files: ui,
-            code: Ui,
-            activePath: ei
-          } = Qu.current, Ri = {
+            isLobbyCode: tt,
+            files: rt,
+            code: Bt,
+            activePath: kt
+          } = ir.current, St = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: Xi().ModuleKind.ESNext,
-            moduleResolution: Xi().ModuleResolutionKind.Bundler,
-            target: Xi().ScriptTarget.ES2015,
+            module: it().ModuleKind.ESNext,
+            moduleResolution: it().ModuleResolutionKind.Bundler,
+            target: it().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(di.g).map((ii => [ii.specifier, [ii.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(Zt.g).map((tt => [tt.specifier, [tt.typesVfsPath]])))
             }
-          }, Wi = new Map, mi = [];
-          if (ii) {
-            const ii = null !== ui && void 0 !== ui ? ui : {
-              [si.g]: Ui || "\n"
+          }, Nt = new Map, gt = [];
+          if (tt) {
+            const tt = null !== rt && void 0 !== rt ? rt : {
+              [Xt.f]: Bt || "\n"
             };
-            for (const [ui, Ui] of Object.entries(ii)) {
-              const ii = BU(ui);
-              Wi.set(ii, Ui || "\n"), mi.push(ii)
+            for (const [rt, Bt] of Object.entries(tt)) {
+              const tt = vB(rt);
+              Nt.set(tt, Bt || "\n"), gt.push(tt)
             }
-            const Ri = BU(null !== ei && void 0 !== ei ? ei : si.g);
-            Wi.has(Ri) ? Wi.set(Ri, Ui || "\n") : (Wi.set(Ri, Ui || "\n"), mi.push(Ri)), Wi.set("/node_modules/@bloxd/index.d.ts", vi.default), mi.push("/node_modules/@bloxd/index.d.ts");
-            for (const ui of Object.values(di.g)) {
-              Wi.set(ui.typesVfsPath, ui.types), mi.push(ui.typesVfsPath);
-              for (const [ii, Ui] of Object.entries(ui.files)) {
-                const ei = `/plugin-preview/${ui.name}/${ii}`;
-                Wi.set(ei, Ui || "\n"), mi.push(ei)
+            const St = vB(null !== kt && void 0 !== kt ? kt : Xt.f);
+            Nt.has(St) ? Nt.set(St, Bt || "\n") : (Nt.set(St, Bt || "\n"), gt.push(St)), Nt.set("/node_modules/@bloxd/index.d.ts", dt.default), gt.push("/node_modules/@bloxd/index.d.ts");
+            for (const rt of Object.values(Zt.g)) {
+              Nt.set(rt.typesVfsPath, rt.types), gt.push(rt.typesVfsPath);
+              for (const [tt, Bt] of Object.entries(rt.files)) {
+                const kt = `/plugin-preview/${rt.name}/${tt}`;
+                Nt.set(kt, Bt || "\n"), gt.push(kt)
               }
             }
-          } else Wi.set(wU, Ui || "\n"), mi.push(wU);
-          Wi.set("/globals.d.ts", ii ? Ii.d : Gi.d), Wi.set("/lib.d.ts", Si.c), mi.push("/globals.d.ts", "/lib.d.ts");
-          const li = Di.e(Wi),
-            Pi = Di.i(li, mi, Xi(), Ri);
-          Du({
-            yS: Pi,
-            fsMap: Wi
+          } else Nt.set(HB, Bt || "\n"), gt.push(HB);
+          Nt.set("/globals.d.ts", tt ? Dt.b : Yt.e), Nt.set("/lib.d.ts", xt.e), gt.push("/globals.d.ts", "/lib.d.ts");
+          const Lt = Ut.b(Nt),
+            nt = Ut.c(Lt, gt, it(), St);
+          nr({
+            Rx: nt,
+            fsMap: Nt
           })
         }()
-      }), []), (0, mi.useEffect)((() => {
-        var ii, ei;
-        if (!Pu || !ui) return;
+      }), []), (0, gt.useEffect)((() => {
+        var tt, kt;
+        if (!xr || !rt) return;
         const {
-          yS: Ri,
-          fsMap: Wi
-        } = Pu;
-        if (function(ii, ui, Ui) {
-            const ei = new Set;
-            for (const [Ri, Wi] of Object.entries(Ui)) {
-              const Ui = BU(Ri);
-              ei.add(Ui);
-              const mi = Wi || "\n";
-              ui.get(Ui) !== mi && (ui.set(Ui, mi), EU(ii, Ui, mi))
+          Rx: St,
+          fsMap: Nt
+        } = xr;
+        if (function(tt, rt, Bt) {
+            const kt = new Set;
+            for (const [St, Nt] of Object.entries(Bt)) {
+              const Bt = vB(St);
+              kt.add(Bt);
+              const gt = Nt || "\n";
+              rt.get(Bt) !== gt && (rt.set(Bt, gt), pB(tt, Bt, gt))
             }
-            for (const Ri of [...ui.keys()]) "/globals.d.ts" === Ri || "/lib.d.ts" === Ri || Ri.startsWith("/node_modules/") || Ri.startsWith("/plugin-preview/") || ei.has(Ri) || (ui.delete(Ri), ii.getSourceFile(Ri) && ii.deleteFile(Ri))
-          }(Ri, Wi, null !== Ci && void 0 !== Ci ? Ci : {
-            [si.g]: Ui || "\n"
-          }), Uu) return void EU(Ri, fu, Ru || "\n");
-        const mi = null !== (ii = null === (ei = Yu.current) || void 0 === ei ? void 0 : ei.state.doc.toString()) && void 0 !== ii ? ii : Ui;
-        EU(Ri, fu, mi || "\n")
-      }), [Ci, iu, Pu, Uu, Ru, fu, Ui, ui]), (0, mi.useEffect)((() => {
-        if (!Pu) return;
+            for (const St of [...rt.keys()]) "/globals.d.ts" === St || "/lib.d.ts" === St || St.startsWith("/node_modules/") || St.startsWith("/plugin-preview/") || kt.has(St) || (rt.delete(St), tt.getSourceFile(St) && tt.deleteFile(St))
+          }(St, Nt, null !== Rt && void 0 !== Rt ? Rt : {
+            [Xt.f]: Bt || "\n"
+          }), rr) return void pB(St, ar, kr || "\n");
+        const gt = null !== (tt = null === (kt = fr.current) || void 0 === kt ? void 0 : kt.state.doc.toString()) && void 0 !== tt ? tt : Bt;
+        pB(St, ar, gt || "\n")
+      }), [Rt, Et, xr, rr, kr, ar, Bt, rt]), (0, gt.useEffect)((() => {
+        if (!xr) return;
         const {
-          yS: ii
-        } = Pu;
-        EU(ii, fu, (Uu ? Ru : Ui) || "\n")
-      }), [Ui, Uu, Ru, fu, Pu]), (0, mi.useEffect)((() => () => {
-        Tu.current && (Tu.current(), Tu.current = null)
-      }), []), (0, mi.useEffect)((() => (mu(((ii, ui) => {
-        if (Uu) return !1;
-        const Ui = Yu.current,
-          ei = du.current,
-          Ri = ei ? (0, Oi.t)(ei.docKey) : null;
-        if (!Ui || !ei || tu.current !== ei.clientID || ii !== Ri) return !1;
-        const Wi = Ui.state.doc.toString();
-        return Wi !== ui && Ui.dispatch({
+          Rx: tt
+        } = xr;
+        pB(tt, ar, (rr ? kr : Bt) || "\n")
+      }), [Bt, rr, kr, ar, xr]), (0, gt.useEffect)((() => () => {
+        wr.current && (wr.current(), wr.current = null)
+      }), []), (0, gt.useEffect)((() => (Nr(((tt, rt) => {
+        if (rr) return !1;
+        const Bt = fr.current,
+          kt = Kr.current,
+          St = kt ? (0, Qt.z)(kt.docKey) : null;
+        if (!Bt || !kt || Qr.current !== kt.clientID || tt !== St) return !1;
+        const Nt = Bt.state.doc.toString();
+        return Nt !== rt && Bt.dispatch({
           changes: {
             from: 0,
-            to: Wi.length,
-            insert: ui
+            to: Nt.length,
+            insert: rt
           }
         }), !0
       })), () => {
-        Yu.current = null, tu.current = null, mu(null)
-      })), [mu, Uu]);
-      const Nu = ui ? Uu ? null : null !== iu && void 0 !== iu ? iu : si.g : Cu.d,
-        yu = lu(Yu, Nu);
-      vu(Yu, Zi), (0, Ti.h)("FormatCode", (() => {
-        if (!Pu || !Yu.current || Uu) return;
+        fr.current = null, Qr.current = null, Nr(null)
+      })), [Nr, rr]);
+      const sr = rt ? rr ? null : null !== Et && void 0 !== Et ? Et : Xt.f : Rr.d,
+        Cr = gr(fr, sr);
+      Dr(fr, Mt), (0, ht.e)("FormatCode", (() => {
+        if (!xr || !fr.current || rr) return;
         const {
-          yS: ii,
-          fsMap: Ui
-        } = Pu, ei = ii.getSourceFile(fu).getFullText();
-        let Ri = 0;
-        if (ui && Ci)
-          for (const [ui, li] of Object.entries(Ci)) ui !== (null !== iu && void 0 !== iu ? iu : si.g) && (Ri += li.length);
-        const Wi = function(ii, ui, Ui, ei, Ri) {
-          const Wi = ii.languageService.getFormattingEditsForDocument(ei, Ue);
-          if (!Wi.length) return gi.c.error("Code is already formatted.");
-          Wi.sort(((ii, ui) => ui.span.start - ii.span.start));
-          let mi = ii.getSourceFile(ei).getFullText();
-          for (const li of Wi) mi = mi.slice(0, li.span.start) + li.ev + mi.slice(li.span.start + li.span.length);
-          return mi !== (Ui ? (0, ti.o)(mi, Ri) : (0, ti.k)(mi)) ? gi.c.error("Formatting the code will go beyond the character limit.") : gi.c.value(mi)
-        }(ii, 0, ui, fu, Ri);
-        if (Wi.isError()) return void Zi({
-          message: Wi.asError().message,
+          Rx: tt,
+          fsMap: Bt
+        } = xr, kt = tt.getSourceFile(ar).getFullText();
+        let St = 0;
+        if (rt && Rt)
+          for (const [rt, Lt] of Object.entries(Rt)) rt !== (null !== Et && void 0 !== Et ? Et : Xt.f) && (St += Lt.length);
+        const Nt = function(tt, rt, Bt, kt, St) {
+          const Nt = tt.languageService.getFormattingEditsForDocument(kt, rk);
+          if (!Nt.length) return jt.b.error("Code is already formatted.");
+          Nt.sort(((tt, rt) => rt.span.start - tt.span.start));
+          let gt = tt.getSourceFile(kt).getFullText();
+          for (const Lt of Nt) gt = gt.slice(0, Lt.span.start) + Lt.Yd + gt.slice(Lt.span.start + Lt.span.length);
+          return gt !== (Bt ? (0, wt.j)(gt, St) : (0, wt.h)(gt)) ? jt.b.error("Formatting the code will go beyond the character limit.") : jt.b.value(gt)
+        }(tt, 0, rt, ar, St);
+        if (Nt.isError()) return void Mt({
+          message: Nt.asError().message,
           type: "warning"
         });
-        const mi = Wi.getValue();
-        mi && (Yu.current.dispatch({
+        const gt = Nt.getValue();
+        gt && (fr.current.dispatch({
           changes: {
             from: 0,
-            to: ei.length,
-            insert: mi
+            to: kt.length,
+            insert: gt
           },
           selection: {
-            anchor: mi.length
+            anchor: gt.length
           }
-        }), EU(ii, fu, mi), li(mi))
+        }), pB(tt, ar, gt), Lt(gt))
       }));
-      const Ku = (0, mi.useMemo)((() => {
-        if (!Pu) return [];
+      const Vr = (0, gt.useMemo)((() => {
+        if (!xr) return [];
         const {
-          yS: ii,
-          fsMap: Ui
-        } = Pu;
-        ! function(ii, ui, Ui, ei) {
-          if (ii.getSourceFile(Ui)) return;
-          const Ri = ei || "\n";
-          ui.set(Ui, Ri), ii.createFile(Ui, Ri)
-        }(ii, Ui, fu, (Uu ? ru.current : gu.current) || "\n");
-        const mi = ui && pU(Uu ? null !== eu && void 0 !== eu ? eu : "index.ts" : iu),
-          li = [(0, Ri.d)({
+          Rx: tt,
+          fsMap: Bt
+        } = xr;
+        ! function(tt, rt, Bt, kt) {
+          if (tt.getSourceFile(Bt)) return;
+          const St = kt || "\n";
+          rt.set(Bt, St), tt.createFile(Bt, St)
+        }(tt, Bt, ar, (rr ? Pr.current : jr.current) || "\n");
+        const gt = rt && IB(rr ? null !== Br && void 0 !== Br ? Br : "index.ts" : Et),
+          Lt = [(0, St.b)({
             jsx: !1,
-            typescript: mi
-          }), Wi.d.highest(Wi.b.domEventHandlers({
-            keydown: ii => (ii.stopPropagation(), !1)
-          })), Wi.d.lowest(Wi.b.domEventHandlers({
-            keydown: ii => "Escape" === ii.key && (hu.current(), !0)
-          })), (0, ei.c)({
-            override: [NU(ii, fu)],
-            addToOptions: [yU]
-          }), ji.m.fromClass(class {
-            constructor(ii) {
-              this.view = ii, this.timeout = null, this.scheduleParse()
+            typescript: gt
+          }), Nt.f.highest(Nt.d.domEventHandlers({
+            keydown: tt => (tt.stopPropagation(), !1)
+          })), Nt.f.lowest(Nt.d.domEventHandlers({
+            keydown: tt => "Escape" === tt.key && (Or.current(), !0)
+          })), (0, kt.c)({
+            override: [sB(tt, ar)],
+            addToOptions: [CB]
+          }), bt.o.fromClass(class {
+            constructor(tt) {
+              this.view = tt, this.timeout = null, this.scheduleParse()
             }
-            update(ii) {
-              (ii.docChanged || ii.viewportChanged) && this.scheduleParse()
+            update(tt) {
+              (tt.docChanged || tt.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1851,243 +1851,243 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const ii = this.view.viewport.to;
-                (0, ci.hb)(this.view.state, ii) || (0, ci.H)(this.view, ii, oi) || this.scheduleParse()
-              }), Fi))
+                const tt = this.view.viewport.to;
+                (0, ut.mb)(this.view.state, tt) || (0, ut.K)(this.view, tt, Jt) || this.scheduleParse()
+              }), At))
             }
-          }), ...uu, ...Wu, Wi.b.lineWrapping, Wi.i.define({
-            create: ie(ii, bi, fu),
-            update(ui, Ui) {
-              const ei = Ui.effects.some((ii => ii.is(ee)));
-              return Ui.docChanged || Ui.selection || ei ? (EU(ii, fu, Ui.state.doc.toString()), ie(ii, bi, fu)(Ui.state)) : ui
+          }), ...tr, ...Sr, Nt.d.lineWrapping, Nt.l.define({
+            create: EB(tt, et, ar),
+            update(rt, Bt) {
+              const kt = Bt.effects.some((tt => tt.is(Bk)));
+              return Bt.docChanged || Bt.selection || kt ? (pB(tt, ar, Bt.state.doc.toString()), EB(tt, et, ar)(Bt.state)) : rt
             },
-            provide: ii => Wi.r.computeN([ii], (ui => ui.field(ii)))
-          }), (0, Wi.o)(ue(ii, fu)), (0, zi.g)(LU(ui, ii, fu)), Wi.j.fromClass(class {
-            constructor(ii) {
-              this.view = ii, this.searchPanel = null
+            provide: tt => Nt.t.computeN([tt], (rt => rt.field(tt)))
+          }), (0, Nt.q)(tk(tt, ar)), (0, ft.i)(GB(rt, tt, ar)), Nt.n.fromClass(class {
+            constructor(tt) {
+              this.view = tt, this.searchPanel = null
             }
-            update(ii) {
-              const ui = ii.view.dom.querySelector(".cm-search");
-              if (ui !== this.searchPanel) {
-                if (this.searchPanel = ui, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (ii => {
-                  "Escape" === ii.key && (0, Qi.d)(this.view), ii.stopPropagation()
+            update(tt) {
+              const rt = tt.view.dom.querySelector(".cm-search");
+              if (rt !== this.searchPanel) {
+                if (this.searchPanel = rt, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (tt => {
+                  "Escape" === tt.key && (0, Wt.c)(this.view), tt.stopPropagation()
                 }))
               }
             }
           })];
-        var Gi;
-        ui && !Uu && Vu && li.push((Gi = {
-          source: fi.c,
+        var Yt;
+        rt && !rr && yr && Lt.push((Yt = {
+          source: st.f,
           now: Date.now,
-          translate: su,
-          plainWords: Ou
-        }, [nu.init((() => Hu(Gi))), Eu(Gi), cu(Gi)])), Gu && !Uu && li.push(RU(ui ? null !== iu && void 0 !== iu ? iu : si.g : Cu.d, Iu)), Su && !Uu && li.push(VU(ui ? null !== iu && void 0 !== iu ? iu : si.g : Cu.d, {
-          errors: ku,
-          logs: ju
-        }, Su));
-        const Ii = du.current;
-        if (Ii && !Uu) {
-          li.push(... function(ii, ui, Ui, ei, Ri) {
-            let Wi = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const mi = (0, Oi.t)(Ui),
-              li = ji.m.fromClass(class {
-                constructor(ii) {
-                  this.view = ii, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = Hi.h.subscribe("codeCollab", (ii => {
-                    ii.docKey === mi && ii.type === Oi.e.Updates && (ii.updates ? this.applyUpdates(ii.updates) : this.pull())
-                  })), this.runToken = Hi.h.subscribe("codeCollabRun", (ii => {
-                    ii.docKey === mi && (this.queuedRuns.push({
-                      runId: ii.runId,
+          translate: Zr,
+          plainWords: Xr
+        }, [mr.init((() => Fr(Yt))), pr(Yt), Tr(Yt)])), Lr && !rr && Lt.push(kB(rt ? null !== Et && void 0 !== Et ? Et : Xt.f : Rr.d, Yr)), dr && !rr && Lt.push(yB(rt ? null !== Et && void 0 !== Et ? Et : Xt.f : Rr.d, {
+          errors: cr,
+          logs: br
+        }, dr));
+        const Dt = Kr.current;
+        if (Dt && !rr) {
+          Lt.push(... function(tt, rt, Bt, kt, St) {
+            let Nt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const gt = (0, Qt.z)(Bt),
+              Lt = bt.o.fromClass(class {
+                constructor(tt) {
+                  this.view = tt, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = Ft.g.subscribe("codeCollab", (tt => {
+                    tt.docKey === gt && tt.type === Qt.g.Updates && (tt.updates ? this.applyUpdates(tt.updates) : this.pull())
+                  })), this.runToken = Ft.g.subscribe("codeCollabRun", (tt => {
+                    tt.docKey === gt && (this.queuedRuns.push({
+                      runId: tt.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, ri.k)(this.view.state).length > 0) return;
-                  const ii = Date.now() - fi.b / 2;
+                  if ((0, Pt.k)(this.view.state).length > 0) return;
+                  const tt = Date.now() - st.b / 2;
                   for (const {
-                      runId: ui,
-                      queuedAt: Ui
+                      runId: rt,
+                      queuedAt: Bt
                     }
-                    of this.queuedRuns) Ui >= ii && ni.gameBridge.send("sendCodeCollab", {
-                    kU: Oi.c.Run,
-                    jU: mi,
-                    nU: ui
+                    of this.queuedRuns) Bt >= tt && mt.gameBridge.send("sendCodeCollab", {
+                    VB: Qt.c.Run,
+                    TB: gt,
+                    uB: rt
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(ii) {
-                  const ui = JSON.parse(ii).map((ii => ({
-                    clientID: ii.clientID,
-                    changes: ki.ChangeSet.fromJSON(ii.changes)
+                applyUpdates(tt) {
+                  const rt = JSON.parse(tt).map((tt => ({
+                    clientID: tt.clientID,
+                    changes: ct.ChangeSet.fromJSON(tt.changes)
                   })));
-                  ui.length > 0 && (this.view.dispatch((0, ri.i)(this.view.state, ui)), Ri && Ri(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  rt.length > 0 && (this.view.dispatch((0, Pt.j)(this.view.state, rt)), St && St(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(ii) {
-                  Wi && (ii.docChanged && this.push(), this.sendCursor())
+                update(tt) {
+                  Nt && (tt.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const ii = (0, ri.k)(this.view.state);
-                  if (this.pushing || !ii.length) return;
-                  const ui = Date.now() - this.lastPushTime;
-                  if (ui < Ki) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const tt = (0, Pt.k)(this.view.state);
+                  if (this.pushing || !tt.length) return;
+                  const rt = Date.now() - this.lastPushTime;
+                  if (rt < Tt) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), Ki - ui)));
+                  }), Tt - rt)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), Ni);
-                  const Ui = (0, ri.g)(this.view.state),
-                    Ri = ii.map((ii => ({
-                      clientID: ii.clientID,
-                      changes: ii.changes.toJSON()
+                  }), Ct);
+                  const Bt = (0, Pt.h)(this.view.state),
+                    St = tt.map((tt => ({
+                      clientID: tt.clientID,
+                      changes: tt.changes.toJSON()
                     }))),
-                    Wi = JSON.stringify(Ri);
-                  Wi.length <= Oi.f ? ni.gameBridge.send("sendCodeCollab", {
-                    kU: Oi.c.Push,
-                    jU: mi,
-                    nU: Ui,
-                    EU: Wi
-                  }) : (0, Ei.postJsonWithMetricsCookiesAndJsonResponse)(`${ei.gsUrl}/code/collab-push`, Vi.i["collab-push"].toBuffer({
-                    gameNameWithVariation: ei.gameNameWithVariation,
-                    lobbyName: ei.lobbyName,
-                    docKey: mi,
-                    version: Ui,
-                    updates: Wi
+                    Nt = JSON.stringify(St);
+                  Nt.length <= Qt.h ? mt.gameBridge.send("sendCodeCollab", {
+                    VB: Qt.c.Push,
+                    TB: gt,
+                    uB: Bt,
+                    qB: Nt
+                  }) : (0, pt.postJsonWithMetricsCookiesAndJsonResponse)(`${kt.gsUrl}/code/collab-push`, yt.i["collab-push"].toBuffer({
+                    gameNameWithVariation: kt.gameNameWithVariation,
+                    lobbyName: kt.lobbyName,
+                    docKey: gt,
+                    version: Bt,
+                    updates: Nt
                   }), {
                     retries: 0
-                  }).catch((ii => {
-                    console.error("[CodeCollab] HTTP push failed", ii)
+                  }).catch((tt => {
+                    console.error("[CodeCollab] HTTP push failed", tt)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const ii = (0, ri.g)(this.view.state);
-                  (0, Ei.postJsonWithMetricsCookiesAndJsonResponse)(`${ei.gsUrl}/code/collab-pull`, Vi.i["collab-pull"].toBuffer({
-                    gameNameWithVariation: ei.gameNameWithVariation,
-                    lobbyName: ei.lobbyName,
-                    docKey: mi,
-                    fromVersion: ii
+                  const tt = (0, Pt.h)(this.view.state);
+                  (0, pt.postJsonWithMetricsCookiesAndJsonResponse)(`${kt.gsUrl}/code/collab-pull`, yt.i["collab-pull"].toBuffer({
+                    gameNameWithVariation: kt.gameNameWithVariation,
+                    lobbyName: kt.lobbyName,
+                    docKey: gt,
+                    fromVersion: tt
                   }), {
                     retries: 1
-                  }).then((ii => {
-                    this.destroyed || (ii.fullDoc ? Hi.h.dS("codeCollabRejoin", {
-                      docKey: mi,
-                      doc: ii.fullDoc,
-                      version: ii.version
-                    }) : this.applyUpdates(ii.updates))
-                  })).catch((ii => {
-                    console.error("[CodeCollab] Pull failed", ii)
+                  }).then((tt => {
+                    this.destroyed || (tt.fullDoc ? Ft.g.Fx("codeCollabRejoin", {
+                      docKey: gt,
+                      doc: tt.fullDoc,
+                      version: tt.version
+                    }) : this.applyUpdates(tt.updates))
+                  })).catch((tt => {
+                    console.error("[CodeCollab] Pull failed", tt)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const ii = Date.now();
-                  if (ii - this.lastCursorSent < yi) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const tt = Date.now();
+                  if (tt - this.lastCursorSent < Vt) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), yi)));
-                  this.lastCursorSent = ii;
-                  const ui = this.view.state.selection.main;
-                  ni.gameBridge.send("sendCodeCollab", {
-                    kU: Oi.c.Cursor,
-                    jU: mi,
-                    KU: ui.anchor,
-                    cU: ui.head
+                  }), Vt)));
+                  this.lastCursorSent = tt;
+                  const rt = this.view.state.selection.main;
+                  mt.gameBridge.send("sendCodeCollab", {
+                    VB: Qt.c.Cursor,
+                    TB: gt,
+                    eB: rt.anchor,
+                    HB: rt.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, Hi.h.unsubscribe(this.subToken), Hi.h.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Ft.g.unsubscribe(this.subToken), Ft.g.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, ri.e)({
-              startVersion: ii,
-              clientID: ui
-            }), li]
-          }(Zu, Xu, Ii.docKey, Ii.httpConfig, (ii => {
-            var ui;
-            null === (ui = zu.current) || void 0 === ui || ui.call(zu, ii)
-          }), Pi));
-          const ii = function(ii, ui) {
-            const Ui = (0, Oi.t)(ii);
+            return [(0, Pt.e)({
+              startVersion: tt,
+              clientID: rt
+            }), Lt]
+          }(Ur, Mr, Dt.docKey, Dt.httpConfig, (tt => {
+            var rt;
+            null === (rt = Wr.current) || void 0 === rt || rt.call(Wr, tt)
+          }), nt));
+          const tt = function(tt, rt) {
+            const Bt = (0, Qt.z)(tt);
             return {
-              extensions: [wi],
-              connect(ii) {
-                if (ui) {
-                  const Ui = ui.map((ii => ai.of({
-                    playerId: ii.playerId,
-                    playerName: ii.playerName,
-                    colour: ii.colour,
-                    anchor: ii.anchor,
-                    head: ii.head,
+              extensions: [vt],
+              connect(tt) {
+                if (rt) {
+                  const Bt = rt.map((tt => zt.of({
+                    playerId: tt.playerId,
+                    playerName: tt.playerName,
+                    colour: tt.colour,
+                    anchor: tt.anchor,
+                    head: tt.head,
                     lastMoved: Date.now()
                   })));
-                  Ui.length > 0 && ii.dispatch({
-                    effects: Ui
+                  Bt.length > 0 && tt.dispatch({
+                    effects: Bt
                   })
                 }
-                const ei = Hi.h.subscribe("codeCollab", (ui => {
-                    if (ui.docKey === Ui)
-                      if (ui.type === Oi.e.RemoteCursor) ii.dispatch({
-                        effects: ai.of({
-                          playerId: ui.playerId,
-                          playerName: ui.playerName,
-                          colour: ui.colour,
-                          anchor: ui.anchor,
-                          head: ui.head,
+                const kt = Ft.g.subscribe("codeCollab", (rt => {
+                    if (rt.docKey === Bt)
+                      if (rt.type === Qt.g.RemoteCursor) tt.dispatch({
+                        effects: zt.of({
+                          playerId: rt.playerId,
+                          playerName: rt.playerName,
+                          colour: rt.colour,
+                          anchor: rt.anchor,
+                          head: rt.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (ui.type === Oi.e.Presence) {
-                      const Ui = JSON.parse(ui.peers),
-                        ei = new Set(Ui.map((ii => ii.playerId))),
-                        Ri = ii.state.field(wi),
-                        Wi = [];
-                      for (const [ii] of Ri.cursors) ei.has(ii) || Wi.push(Ai.of(ii));
-                      Wi.length > 0 && ii.dispatch({
-                        effects: Wi
+                      else if (rt.type === Qt.g.Presence) {
+                      const Bt = JSON.parse(rt.peers),
+                        kt = new Set(Bt.map((tt => tt.playerId))),
+                        St = tt.state.field(vt),
+                        Nt = [];
+                      for (const [tt] of St.cursors) kt.has(tt) || Nt.push(lt.of(tt));
+                      Nt.length > 0 && tt.dispatch({
+                        effects: Nt
                       })
                     }
                   })),
-                  Ri = setInterval((() => {
-                    ii.dom.isConnected ? ii.dispatch({
-                      effects: Mi.of(Date.now())
-                    }) : clearInterval(Ri)
-                  }), xi);
+                  St = setInterval((() => {
+                    tt.dom.isConnected ? tt.dispatch({
+                      effects: ot.of(Date.now())
+                    }) : clearInterval(St)
+                  }), qt);
                 return () => {
-                  Hi.h.unsubscribe(ei), clearInterval(Ri)
+                  Ft.g.unsubscribe(kt), clearInterval(St)
                 }
               }
             }
-          }(Ii.docKey, Ii.existingCursors);
-          li.push(...ii.extensions), qu.current = ii.connect
-        } else qu.current = null;
-        return li
-      }), [ui, Pu, bi, Zu, Xu, fu, iu, Uu, eu, Pi, Gu, Iu, ku, ju, Vu, Su]);
-      if (!Pu || !Bi && !Uu) return (0, cU.jsx)("div", {
+          }(Dt.docKey, Dt.existingCursors);
+          Lt.push(...tt.extensions), hr.current = tt.connect
+        } else hr.current = null;
+        return Lt
+      }), [rt, xr, et, Ur, Mr, ar, Et, rr, Br, nt, Lr, Yr, cr, br, yr, dr]);
+      if (!xr || !It && !rr) return (0, TB.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, cU.jsx)(Yi.e, {})
+        children: (0, TB.jsx)(Kt.c, {})
       });
-      const ou = Uu ? `plugin-${Uu}-${null!==eu&&void 0!==eu?eu:"index.ts"}` : Bi ? `collab-${Bi.clientID}` : `local-${ui}`;
-      return (0, cU.jsx)(Wi.l, {
-        value: Uu ? null !== Ru && void 0 !== Ru ? Ru : "" : Ui,
-        onChange: li,
-        extensions: Ku,
+      const ur = rr ? `plugin-${rr}-${null!==Br&&void 0!==Br?Br:"index.ts"}` : It ? `collab-${It.clientID}` : `local-${rt}`;
+      return (0, TB.jsx)(Nt.p, {
+        value: rr ? null !== kr && void 0 !== kr ? kr : "" : Bt,
+        onChange: Lt,
+        extensions: Vr,
         className: "CodeEditorContent",
-        theme: Ji ? Lu : "dark",
-        editable: Pi && !Uu,
-        basicSetup: Re,
-        onCreateEditor: ii => {
-          var ui;
-          Yu.current = ii, tu.current = null !== (ui = null === Bi || void 0 === Bi ? void 0 : Bi.clientID) && void 0 !== ui ? ui : null, yu(ii), Tu.current && Tu.current(), qu.current && (Tu.current = qu.current(ii))
+        theme: Ht ? Gr : "dark",
+        editable: nt && !rr,
+        basicSetup: kk,
+        onCreateEditor: tt => {
+          var rt;
+          fr.current = tt, Qr.current = null !== (rt = null === It || void 0 === It ? void 0 : It.clientID) && void 0 !== rt ? rt : null, Cr(tt), wr.current && wr.current(), hr.current && (wr.current = hr.current(tt))
         }
-      }, ou)
+      }, ur)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

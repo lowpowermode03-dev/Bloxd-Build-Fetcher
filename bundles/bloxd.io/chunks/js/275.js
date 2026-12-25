@@ -1,270 +1,270 @@
 export const id = 275;
 export const ids = [275];
 export const modules = {
-  42089: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      isMoreOptionsInFooter: () => bi,
-      isOnboardingShort: () => Ji,
-      showOnboardingPopup: () => wi
+  42173: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      isMoreOptionsInFooter: () => et,
+      isOnboardingShort: () => Ht,
+      showOnboardingPopup: () => vt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1470),
-      li = Ui(1578),
-      Gi = Ui(1803),
-      Ii = Ui(2958),
-      vi = Ui(1939),
-      Si = Ui(1590),
-      Pi = Ui(1148),
-      Di = Ui(7020),
-      Zi = Ui(2067),
-      Xi = Ui(171),
-      Qi = Ui(2059),
-      zi = Ui(3307),
-      Yi = Ui(1399),
-      di = Ui(38983),
-      si = Ui(4460),
-      Oi = Ui(3028),
-      ti = Ui(1397),
-      Ti = Ui(1845),
-      qi = Ui(1366);
-    const gi = "OnboardingMorePanel";
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1452),
+      Lt = Bt(1564),
+      Yt = Bt(1781),
+      Dt = Bt(2915),
+      dt = Bt(1902),
+      xt = Bt(1577),
+      nt = Bt(1117),
+      Ut = Bt(6840),
+      Mt = Bt(2018),
+      it = Bt(155),
+      Wt = Bt(2016),
+      ft = Bt(3240),
+      Kt = Bt(1375),
+      Zt = Bt(39033),
+      Xt = Bt(4343),
+      Qt = Bt(2976),
+      wt = Bt(1366),
+      ht = Bt(1815),
+      Ot = Bt(1338);
+    const jt = "OnboardingMorePanel";
 
-    function ri(ii) {
+    function Pt(tt) {
       let {
-        open: ui,
-        onToggle: Ui
-      } = ii;
+        open: rt,
+        onToggle: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, mi.H)();
-      return (0, qi.jsxs)("button", {
+        t: kt
+      } = (0, gt.B)();
+      return (0, Ot.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": ui,
-        "aria-controls": ui ? gi : void 0,
+        "aria-expanded": rt,
+        "aria-controls": rt ? jt : void 0,
         onClick: () => {
-          ui || (0, Di.l)("more"), Ui()
+          rt || (0, Ut.i)("more"), Bt()
         },
-        children: [ei("homePage:onboardingMoreOptions"), (0, qi.jsx)(Ti.e, {
-          name: ui ? "caret-up" : "caret-down"
+        children: [kt("homePage:onboardingMoreOptions"), (0, Ot.jsx)(ht.b, {
+          name: rt ? "caret-up" : "caret-down"
         })]
       })
     }
-    const ki = Object.entries(Zi.b).filter((ii => {
-      let [, ui] = ii;
-      return "default" === ui.cosmeticPack
+    const ct = Object.entries(Mt.c).filter((tt => {
+      let [, rt] = tt;
+      return "default" === rt.cosmeticPack
     }));
 
-    function ji(ii) {
-      return Qi.d.default.colourGroups[ii].colours.map(((ii, ui) => {
+    function bt(tt) {
+      return Wt.c.default.colourGroups[tt].colours.map(((tt, rt) => {
         let {
-          rbg: Ui,
-          order: ei
-        } = ii;
+          rbg: Bt,
+          order: kt
+        } = tt;
         return {
-          rbg: Ui,
-          order: ei,
-          index: ui
+          rbg: Bt,
+          order: kt,
+          index: rt
         }
-      })).sort(((ii, ui) => ii.order - ui.order))
+      })).sort(((tt, rt) => tt.order - rt.order))
     }
-    const ni = ji("eyes"),
-      Vi = ji("skin");
+    const mt = bt("eyes"),
+      yt = bt("skin");
 
-    function Hi(ii, ui) {
-      var Ui;
-      if (void 0 === ui || "default" !== (null === (Ui = (0, zi.i)(ii, ui)) || void 0 === Ui ? void 0 : Ui.cosmeticPack)) return null;
-      const ei = (0, zi.g)(ui);
-      return ei && [ei[0], Number(ei[1])]
-    }
-
-    function Ei(ii, ui, Ui) {
-      return `${ii}_${ui}_${Ui}`
+    function Ft(tt, rt) {
+      var Bt;
+      if (void 0 === rt || "default" !== (null === (Bt = (0, ft.j)(tt, rt)) || void 0 === Bt ? void 0 : Bt.cosmeticPack)) return null;
+      const kt = (0, ft.g)(rt);
+      return kt && [kt[0], Number(kt[1])]
     }
 
-    function fi(ii) {
+    function pt(tt, rt, Bt) {
+      return `${tt}_${rt}_${Bt}`
+    }
+
+    function st(tt) {
       let {
-        label: ui,
-        colours: Ui,
-        picked: ei,
-        onPick: Ri
-      } = ii;
+        label: rt,
+        colours: Bt,
+        picked: kt,
+        onPick: St
+      } = tt;
       const {
-        t: li
-      } = (0, mi.H)();
-      return (0, qi.jsxs)("div", {
+        t: Lt
+      } = (0, gt.B)();
+      return (0, Ot.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, qi.jsx)("div", {
+        children: [(0, Ot.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: ui
-        }), (0, qi.jsx)("div", {
+          children: rt
+        }), (0, Ot.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": ui,
-          children: Ui.map(((ii, ui) => {
+          "aria-label": rt,
+          children: Bt.map(((tt, rt) => {
             let {
-              rbg: Ui,
-              index: mi
-            } = ii;
-            return (0, qi.jsx)("button", {
+              rbg: Bt,
+              index: gt
+            } = tt;
+            return (0, Ot.jsx)("button", {
               type: "button",
-              className: Wi()("OnboardingSwatch", {
-                OnboardingSwatchSelected: mi === ei
+              className: Nt()("OnboardingSwatch", {
+                OnboardingSwatchSelected: gt === kt
               }),
               style: {
-                backgroundColor: `rgb(${Ui.join(",")})`
+                backgroundColor: `rgb(${Bt.join(",")})`
               },
               role: "radio",
-              "aria-checked": mi === ei,
-              "aria-label": li("homePage:onboardingColour", {
-                number: ui + 1
+              "aria-checked": gt === kt,
+              "aria-label": Lt("homePage:onboardingColour", {
+                number: rt + 1
               }),
               onClick: () => {
-                Ri(mi)
+                St(gt)
               }
-            }, mi)
+            }, gt)
           }))
         })]
       })
     }
 
-    function Ni(ii) {
+    function Ct(tt) {
       let {
-        moreOptions: ui,
-        onToggleMoreOptions: Ui,
-        moreOptionsBelowPresets: Ri
-      } = ii;
+        moreOptions: rt,
+        onToggleMoreOptions: Bt,
+        moreOptionsBelowPresets: St
+      } = tt;
       const {
-        t: li
-      } = (0, mi.H)(), {
-        userContext: Gi,
-        isUserContextUpdating: Ii
-      } = (0, ti.d)(), [, vi] = (0, ei.useReducer)((ii => ii + 1), 0), Si = (0, ei.useRef)({}), Pi = (0, ei.useRef)(null), Zi = (0, ei.useRef)({}), Qi = (0, Oi.d)(), zi = {
-        ...Gi.getPlayerCosmetics(),
-        ...Pi.current
-      }, Ti = (0, ei.useRef)(null);
-      (0, ei.useEffect)((() => {
-        var ii;
-        ui && (null === (ii = Ti.current) || void 0 === ii || ii.scrollIntoView({
+        t: Lt
+      } = (0, gt.B)(), {
+        userContext: Yt,
+        isUserContextUpdating: Dt
+      } = (0, wt.e)(), [, dt] = (0, kt.useReducer)((tt => tt + 1), 0), xt = (0, kt.useRef)({}), nt = (0, kt.useRef)(null), Mt = (0, kt.useRef)({}), Wt = (0, Qt.d)(), ft = {
+        ...Yt.getPlayerCosmetics(),
+        ...nt.current
+      }, ht = (0, kt.useRef)(null);
+      (0, kt.useEffect)((() => {
+        var tt;
+        rt && (null === (tt = ht.current) || void 0 === tt || tt.scrollIntoView({
           block: "nearest"
         }))
-      }), [ui]);
-      const ji = (ii, ui) => {
-          (0, di.e)(ii, Object.entries(ui)), Qi.current ? vi() : ii.publishUpdateIfCurrent()
+      }), [rt]);
+      const bt = (tt, rt) => {
+          (0, Zt.e)(tt, Object.entries(rt)), Wt.current ? dt() : tt.publishUpdateIfCurrent()
         },
-        Ni = function(ii) {
+        Ct = function(tt) {
           let {
-            isDefault: ui = !1
+            isDefault: rt = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Ui = {
-            ...!Ii && Gi.isLoggedIn() ? Zi.current : Pi.current,
-            ...ii
+          const Bt = {
+            ...!Dt && Yt.isLoggedIn() ? Mt.current : nt.current,
+            ...tt
           };
-          if (!Ii) return Pi.current = null, Zi.current = {}, void ji(Gi, Ui);
-          Pi.current = Ui, ui || (Zi.current = {
-            ...Zi.current,
-            ...ii
-          }), vi(), Yi.userContextManager.getCurrentUserContext().then((ii => {
-            if (Pi.current !== Ui) return;
-            Pi.current = null;
-            const ui = Zi.current;
-            Zi.current = {};
-            const ei = ii.isLoggedIn() ? ui : Ui;
-            0 !== Object.keys(ei).length ? ji(ii, ei) : Qi.current && vi()
-          })).catch((ii => {
-            console.warn("Couldn't put on the onboarding look held for the account", ii), Pi.current === Ui && (Pi.current = null, Zi.current = {}, Qi.current && vi())
+          if (!Dt) return nt.current = null, Mt.current = {}, void bt(Yt, Bt);
+          nt.current = Bt, rt || (Mt.current = {
+            ...Mt.current,
+            ...tt
+          }), dt(), Kt.userContextManager.getCurrentUserContext().then((tt => {
+            if (nt.current !== Bt) return;
+            nt.current = null;
+            const rt = Mt.current;
+            Mt.current = {};
+            const kt = tt.isLoggedIn() ? rt : Bt;
+            0 !== Object.keys(kt).length ? bt(tt, kt) : Wt.current && dt()
+          })).catch((tt => {
+            console.warn("Couldn't put on the onboarding look held for the account", tt), nt.current === Bt && (nt.current = null, Mt.current = {}, Wt.current && dt())
           }))
         },
-        yi = (0, ei.useRef)(!1);
-      (0, ei.useEffect)((() => {
-        yi.current || (yi.current = !0, !Ii && Gi.isLoggedIn() || Ni((0, Xi.Yb)(ki)[1].cosmetics, {
+        Vt = (0, kt.useRef)(!1);
+      (0, kt.useEffect)((() => {
+        Vt.current || (Vt.current = !0, !Dt && Yt.isLoggedIn() || Ct((0, it.Pb)(ct)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, ei.useEffect)((() => () => {
-        Gi.publishUpdateIfCurrent()
-      }), [Gi]);
-      const Ki = Hi("eyes", zi.eyes),
-        ci = Hi("skin", zi.skin);
-      return (0, qi.jsxs)(qi.Fragment, {
-        children: [(0, qi.jsx)("div", {
+      }), []), (0, kt.useEffect)((() => () => {
+        Yt.publishUpdateIfCurrent()
+      }), [Yt]);
+      const Tt = Ft("eyes", ft.eyes),
+        ut = Ft("skin", ft.skin);
+      return (0, Ot.jsxs)(Ot.Fragment, {
+        children: [(0, Ot.jsx)("div", {
           className: "OnboardingPresets",
-          children: ki.map(((ii, ui) => {
-            let [Ui, {
-              cosmetics: ei
-            }] = ii;
-            const Ri = function(ii, ui) {
-              return Object.entries(ui).every((ui => {
-                let [Ui, ei] = ui;
-                return "skin" === Ui || ("eyes" === Ui ? (null === (Ri = Hi("eyes", ii.eyes)) || void 0 === Ri ? void 0 : Ri[0]) === (null === (Wi = Hi("eyes", ei)) || void 0 === Wi ? void 0 : Wi[0]) : ii[Ui] === ei);
-                var Ri, Wi
+          children: ct.map(((tt, rt) => {
+            let [Bt, {
+              cosmetics: kt
+            }] = tt;
+            const St = function(tt, rt) {
+              return Object.entries(rt).every((rt => {
+                let [Bt, kt] = rt;
+                return "skin" === Bt || ("eyes" === Bt ? (null === (St = Ft("eyes", tt.eyes)) || void 0 === St ? void 0 : St[0]) === (null === (Nt = Ft("eyes", kt)) || void 0 === Nt ? void 0 : Nt[0]) : tt[Bt] === kt);
+                var St, Nt
               }))
-            }(zi, ei);
-            return (0, qi.jsx)("button", {
+            }(ft, kt);
+            return (0, Ot.jsx)("button", {
               type: "button",
-              className: Wi()("OnboardingPreset", {
-                OnboardingPresetSelected: Ri
+              className: Nt()("OnboardingPreset", {
+                OnboardingPresetSelected: St
               }),
-              "aria-label": li("homePage:onboardingPreset", {
-                number: ui + 1
+              "aria-label": Lt("homePage:onboardingPreset", {
+                number: rt + 1
               }),
-              "aria-pressed": Ri,
+              "aria-pressed": St,
               onClick: () => {
-                (0, Di.l)(`preset.${Ui}`);
+                (0, Ut.i)(`preset.${Bt}`);
                 const {
-                  eyes: ii,
-                  skin: ui
-                } = Si.current;
-                Ni({
-                  ...ei,
-                  ...void 0 !== ii && {
-                    eyes: Ei("eyes", Hi("eyes", ei.eyes)[0], ii)
+                  eyes: tt,
+                  skin: rt
+                } = xt.current;
+                Ct({
+                  ...kt,
+                  ...void 0 !== tt && {
+                    eyes: pt("eyes", Ft("eyes", kt.eyes)[0], tt)
                   },
-                  ...void 0 !== ui && {
-                    skin: Ei("skin", "0", ui)
+                  ...void 0 !== rt && {
+                    skin: pt("skin", "0", rt)
                   }
                 })
               },
-              children: (0, qi.jsx)("div", {
+              children: (0, Ot.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${Ui}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${Bt}_preview.png)`
                 }
               })
-            }, Ui)
+            }, Bt)
           }))
-        }), Ri && (0, qi.jsx)(ri, {
-          open: ui,
-          onToggle: Ui
-        }), ui && (0, qi.jsxs)("div", {
-          ref: Ti,
-          id: gi,
+        }), St && (0, Ot.jsx)(Pt, {
+          open: rt,
+          onToggle: Bt
+        }), rt && (0, Ot.jsxs)("div", {
+          ref: ht,
+          id: jt,
           className: "OnboardingMore",
-          children: [(0, qi.jsx)("div", {
+          children: [(0, Ot.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, qi.jsx)(si.b, {
-              cosmetics: zi
+            children: (0, Ot.jsx)(Xt.c, {
+              cosmetics: ft
             })
-          }), (0, qi.jsxs)("div", {
+          }), (0, Ot.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, qi.jsx)(fi, {
-              label: li("homePage:onboardingEyeColour"),
-              colours: ni,
-              picked: null === Ki || void 0 === Ki ? void 0 : Ki[1],
-              onPick: ii => {
-                var ui;
-                (0, Di.l)("eyes"), Si.current.eyes = ii, Ni({
-                  eyes: Ei("eyes", null !== (ui = null === Ki || void 0 === Ki ? void 0 : Ki[0]) && void 0 !== ui ? ui : "0", ii)
+            children: [(0, Ot.jsx)(st, {
+              label: Lt("homePage:onboardingEyeColour"),
+              colours: mt,
+              picked: null === Tt || void 0 === Tt ? void 0 : Tt[1],
+              onPick: tt => {
+                var rt;
+                (0, Ut.i)("eyes"), xt.current.eyes = tt, Ct({
+                  eyes: pt("eyes", null !== (rt = null === Tt || void 0 === Tt ? void 0 : Tt[0]) && void 0 !== rt ? rt : "0", tt)
                 })
               }
-            }), (0, qi.jsx)(fi, {
-              label: li("homePage:onboardingSkinColour"),
-              colours: Vi,
-              picked: null === ci || void 0 === ci ? void 0 : ci[1],
-              onPick: ii => {
-                (0, Di.l)("skin"), Si.current.skin = ii, Ni({
-                  skin: Ei("skin", "0", ii)
+            }), (0, Ot.jsx)(st, {
+              label: Lt("homePage:onboardingSkinColour"),
+              colours: yt,
+              picked: null === ut || void 0 === ut ? void 0 : ut[1],
+              onPick: tt => {
+                (0, Ut.i)("skin"), xt.current.skin = tt, Ct({
+                  skin: pt("skin", "0", tt)
                 })
               }
             })]
@@ -272,518 +272,518 @@ export const modules = {
         })]
       })
     }
-    var yi = Ui(812),
-      Ki = Ui(2931);
+    var Vt = Bt(831),
+      Tt = Bt(2900);
 
-    function ci(ii) {
+    function ut(tt) {
       let {
-        disabled: ui,
-        loading: Ui,
-        onPress: ei,
-        held: Ri
-      } = ii;
+        disabled: rt,
+        loading: Bt,
+        onPress: kt,
+        held: St
+      } = tt;
       const {
-        t: li
-      } = (0, mi.H)();
-      return (0, qi.jsxs)("div", {
-        className: Wi()("OnboardingSignIn", {
-          OnboardingSignInHeld: Ri
+        t: Lt
+      } = (0, gt.B)();
+      return (0, Ot.jsxs)("div", {
+        className: Nt()("OnboardingSignIn", {
+          OnboardingSignInHeld: St
         }),
-        "aria-hidden": Ri || void 0,
-        children: [(0, qi.jsx)(Ti.e, {
+        "aria-hidden": St || void 0,
+        children: [(0, Ot.jsx)(ht.b, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, qi.jsx)("div", {
+        }), (0, Ot.jsx)("div", {
           className: "OnboardingSignInText",
-          children: li("appPrompts:signInTitleOptional")
-        }), (0, qi.jsx)(vi.e, {
+          children: Lt("appPrompts:signInTitleOptional")
+        }), (0, Ot.jsx)(dt.g, {
           className: "OnboardingSignInButton",
-          disabled: ui || Ri,
-          loading: Ui,
-          onClick: ei,
-          children: li("appPrompts:signInAction")
+          disabled: rt || St,
+          loading: Bt,
+          onClick: kt,
+          children: Lt("appPrompts:signInAction")
         })]
       })
     }
-    var oi = Ui(1545),
-      Fi = Ui(22),
-      xi = Ui(38974),
-      ai = Ui(1956),
-      Ai = Ui(2304);
+    var Jt = Bt(1525),
+      At = Bt(13),
+      qt = Bt(39025),
+      zt = Bt(1912),
+      lt = Bt(2241);
 
-    function Mi(ii) {
+    function ot(tt) {
       const {
-        t: ui
-      } = (0, mi.H)(), {
-        userContext: Ui,
-        isUserContextUpdating: Ri
-      } = (0, ti.d)(), Wi = Ri ? null : Ui.getPlayerName(), li = (0, ei.useRef)(null), [Gi, Ii] = (0, ei.useState)((() => null === Wi ? (0, oi.h)() : null)), [Si, Pi] = (0, ei.useState)(null), [Zi, Xi] = (0, ei.useState)(!1), [Qi, zi] = (0, ei.useState)(!1), Yi = (0, ei.useRef)("OS"), di = (0, Oi.d)(), si = (0, ei.useRef)(null !== Gi), gi = (0, ei.useRef)(!1), ri = (0, ei.useRef)(null), ki = null !== Gi && void 0 !== Gi ? Gi : Wi, ji = (0, ei.useRef)(null), ni = ii => {
-        li.current && (li.current.value = ii), Ii(ii)
-      }, Vi = (0, ei.useRef)(!1);
-      (0, ei.useEffect)((() => {
-        var ii, ui;
-        !Qi && Vi.current && (Vi.current = !1, null === (ii = li.current) || void 0 === ii || ii.focus(), null === (ui = li.current) || void 0 === ui || ui.select())
-      }), [Qi]);
-      const Hi = (0, ei.useRef)(null);
-      (0, ei.useEffect)((() => {
-        var ii;
-        null !== Si && (null === (ii = Hi.current) || void 0 === ii || ii.scrollIntoView({
+        t: rt
+      } = (0, gt.B)(), {
+        userContext: Bt,
+        isUserContextUpdating: St
+      } = (0, wt.e)(), Nt = St ? null : Bt.getPlayerName(), Lt = (0, kt.useRef)(null), [Yt, Dt] = (0, kt.useState)((() => null === Nt ? (0, Jt.d)() : null)), [xt, nt] = (0, kt.useState)(null), [Mt, it] = (0, kt.useState)(!1), [Wt, ft] = (0, kt.useState)(!1), Kt = (0, kt.useRef)("Vx"), Zt = (0, Qt.d)(), Xt = (0, kt.useRef)(null !== Yt), jt = (0, kt.useRef)(!1), Pt = (0, kt.useRef)(null), ct = null !== Yt && void 0 !== Yt ? Yt : Nt, bt = (0, kt.useRef)(null), mt = tt => {
+        Lt.current && (Lt.current.value = tt), Dt(tt)
+      }, yt = (0, kt.useRef)(!1);
+      (0, kt.useEffect)((() => {
+        var tt, rt;
+        !Wt && yt.current && (yt.current = !1, null === (tt = Lt.current) || void 0 === tt || tt.focus(), null === (rt = Lt.current) || void 0 === rt || rt.select())
+      }), [Wt]);
+      const Ft = (0, kt.useRef)(null);
+      (0, kt.useEffect)((() => {
+        var tt;
+        null !== xt && (null === (tt = Ft.current) || void 0 === tt || tt.scrollIntoView({
           block: "nearest"
         }))
-      }), [Si]);
-      const Ei = (ii, ui) => {
-        const Ui = document.activeElement === li.current || Vi.current;
-        zi(!0), Pi(null), ii.then((ii => {
-          di.current && (zi(!1), Vi.current = Ui, ui(ii))
+      }), [xt]);
+      const pt = (tt, rt) => {
+        const Bt = document.activeElement === Lt.current || yt.current;
+        ft(!0), nt(null), tt.then((tt => {
+          Zt.current && (ft(!1), yt.current = Bt, rt(tt))
         }))
       };
-      (0, ei.useEffect)((() => {
-        var ii, ui;
-        Fi.c.get("isTouchScreen") || (null === (ii = li.current) || void 0 === ii || ii.focus(), null === (ui = li.current) || void 0 === ui || ui.select())
+      (0, kt.useEffect)((() => {
+        var tt, rt;
+        At.e.get("isTouchScreen") || (null === (tt = Lt.current) || void 0 === tt || tt.focus(), null === (rt = Lt.current) || void 0 === rt || rt.select())
       }), []);
-      const fi = () => {
-          (0, Di.m)(Yi.current), ii()
+      const st = () => {
+          (0, Ut.j)(Kt.current), tt()
         },
-        Ni = (ii, ui) => {
-          var Ui, ei;
-          if (ri.current === ii) return Yi.current = null !== (Ui = null === (ei = ji.current) || void 0 === ei ? void 0 : ei.outcome) && void 0 !== Ui ? Ui : "OS", void fi();
-          ri.current = ii, Pi(ui)
+        Ct = (tt, rt) => {
+          var Bt, kt;
+          if (Pt.current === tt) return Kt.current = null !== (Bt = null === (kt = bt.current) || void 0 === kt ? void 0 : kt.outcome) && void 0 !== Bt ? Bt : "Vx", void st();
+          Pt.current = tt, nt(rt)
         },
-        yi = ii => "refused" === ii.outcome ? ii.message : ui((0, xi.i)(ii.failure)),
-        Ki = ii => !(ii.length >= oi.m) && (Pi({
+        Vt = tt => "refused" === tt.outcome ? tt.message : rt((0, qt.f)(tt.failure)),
+        Tt = tt => !(tt.length >= Jt.k) && (nt({
           kind: "error",
-          message: ui("homePage:changeNameMinLengthError", {
-            length: oi.m
+          message: rt("homePage:changeNameMinLengthError", {
+            length: Jt.k
           })
         }), !0),
-        ci = ii => {
-          var ei, Ri, mi;
-          ii.toLowerCase() !== (null === (ei = null !== (Ri = null === (mi = ji.current) || void 0 === mi ? void 0 : mi.name) && void 0 !== Ri ? Ri : Wi) || void 0 === ei ? void 0 : ei.toLowerCase()) ? Ki(ii) || Ei((0, xi.e)(Ui, ii), (Ui => {
-            "taken" !== Ui.outcome ? "refused" !== Ui.outcome && "failed" !== Ui.outcome ? Ui.name !== ii ? (Yi.current = "suffixed", ji.current = {
-              name: Ui.name,
-              outcome: Yi.current
-            }, ni(Ui.name), Pi({
+        ut = tt => {
+          var kt, St, gt;
+          tt.toLowerCase() !== (null === (kt = null !== (St = null === (gt = bt.current) || void 0 === gt ? void 0 : gt.name) && void 0 !== St ? St : Nt) || void 0 === kt ? void 0 : kt.toLowerCase()) ? Tt(tt) || pt((0, qt.c)(Bt, tt), (Bt => {
+            "taken" !== Bt.outcome ? "refused" !== Bt.outcome && "failed" !== Bt.outcome ? Bt.name !== tt ? (Kt.current = "suffixed", bt.current = {
+              name: Bt.name,
+              outcome: Kt.current
+            }, mt(Bt.name), nt({
               kind: "suffixed",
-              taken: ii,
-              name: Ui.name
-            })) : fi() : Ni(ii, {
+              taken: tt,
+              name: Bt.name
+            })) : st() : Ct(tt, {
               kind: "error",
-              message: yi(Ui)
-            }) : Ni(ii, {
+              message: Vt(Bt)
+            }) : Ct(tt, {
               kind: "error",
-              message: ui("homePage:onboardingNameAllTaken")
+              message: rt("homePage:onboardingNameAllTaken")
             })
-          })) : fi()
+          })) : st()
         };
-      (0, ei.useEffect)((() => {
-        if (!Qi || null !== Wi || !gi.current) return;
-        const ii = setTimeout((() => {
-          gi.current = !1, zi(!1), Ni(ki, {
+      (0, kt.useEffect)((() => {
+        if (!Wt || null !== Nt || !jt.current) return;
+        const tt = setTimeout((() => {
+          jt.current = !1, ft(!1), Ct(ct, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(ii)
+          clearTimeout(tt)
         }
-      }), [Qi, Wi]), (0, ei.useEffect)((() => {
-        if (null === Wi) return;
-        const ii = si.current && "OS" === Yi.current && Ui.isLoggedIn();
-        si.current = !1, ri.current = null, "noAccount" === (null === Si || void 0 === Si ? void 0 : Si.kind) && Pi(null), ii && ni(Wi), gi.current && (gi.current = !1, zi(!1), ci(ii ? Wi : ki))
-      }), [Wi]);
-      const Mi = "error" === (null === Si || void 0 === Si ? void 0 : Si.kind) ? Si.message : "noAccount" === (null === Si || void 0 === Si ? void 0 : Si.kind) ? ui("homePage:onboardingNameNoAccount") : null;
+      }), [Wt, Nt]), (0, kt.useEffect)((() => {
+        if (null === Nt) return;
+        const tt = Xt.current && "Vx" === Kt.current && Bt.isLoggedIn();
+        Xt.current = !1, Pt.current = null, "noAccount" === (null === xt || void 0 === xt ? void 0 : xt.kind) && nt(null), tt && mt(Nt), jt.current && (jt.current = !1, ft(!1), ut(tt ? Nt : ct))
+      }), [Nt]);
+      const ot = "error" === (null === xt || void 0 === xt ? void 0 : xt.kind) ? xt.message : "noAccount" === (null === xt || void 0 === xt ? void 0 : xt.kind) ? rt("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, qi.jsxs)("div", {
+        field: (0, Ot.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: Hi,
-          onFocus: ii => {
-            ii.target === li.current && Xi(!0)
+          ref: Ft,
+          onFocus: tt => {
+            tt.target === Lt.current && it(!0)
           },
-          children: [(0, qi.jsx)("div", {
+          children: [(0, Ot.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: ui("general:name")
-          }), null === ki && (0, qi.jsx)(ai.e, {}), null !== ki && (0, qi.jsxs)("div", {
+            children: rt("general:name")
+          }), null === ct && (0, Ot.jsx)(zt.c, {}), null !== ct && (0, Ot.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, qi.jsx)(Ai.c, {
+            children: [(0, Ot.jsx)(lt.e, {
               className: "OnboardingNameInput",
-              ariaLabel: ui("general:name"),
-              maxLength: oi.k,
-              defaultValue: ki,
-              domRef: li,
-              forcedText: Qi ? ki : null,
+              ariaLabel: rt("general:name"),
+              maxLength: Jt.h,
+              defaultValue: ct,
+              domRef: Lt,
+              forcedText: Wt ? ct : null,
               onEnter: () => {
-                var ii;
-                null === (ii = li.current) || void 0 === ii || ii.blur()
+                var tt;
+                null === (tt = Lt.current) || void 0 === tt || tt.blur()
               },
-              onValueChange: ii => {
-                const Ui = (0, oi.s)(ii);
-                Ui !== ii && li.current && (li.current.value = Ui), Pi(Ui !== ii ? {
+              onValueChange: tt => {
+                const Bt = (0, Jt.q)(tt);
+                Bt !== tt && Lt.current && (Lt.current.value = Bt), nt(Bt !== tt ? {
                   kind: "error",
-                  message: ui("homePage:nameCharacters")
-                } : null), Ui !== ki && (Yi.current = "changed"), Ii(Ui)
+                  message: rt("homePage:nameCharacters")
+                } : null), Bt !== ct && (Kt.current = "changed"), Dt(Bt)
               }
-            }), (0, qi.jsx)(vi.e, {
+            }), (0, Ot.jsx)(dt.g, {
               className: "OnboardingRandomName",
-              ariaLabel: ui("homePage:onboardingRandomName"),
-              disabled: Qi,
+              ariaLabel: rt("homePage:onboardingRandomName"),
+              disabled: Wt,
               onClick: () => {
                 (() => {
-                  if (Pi(null), null === Wi || Ui.isLoggedIn()) return ni((0, oi.h)()), void(Yi.current = "rolled");
-                  Ei((0, xi.n)(Ui), (ii => {
-                    var ui, ei;
-                    if ("refused" === ii.outcome || "failed" === ii.outcome) return ni(Ui.getPlayerName()), Yi.current = null !== (ui = null === (ei = ji.current) || void 0 === ei ? void 0 : ei.outcome) && void 0 !== ui ? ui : "OS", void Pi({
+                  if (nt(null), null === Nt || Bt.isLoggedIn()) return mt((0, Jt.d)()), void(Kt.current = "rolled");
+                  pt((0, qt.k)(Bt), (tt => {
+                    var rt, kt;
+                    if ("refused" === tt.outcome || "failed" === tt.outcome) return mt(Bt.getPlayerName()), Kt.current = null !== (rt = null === (kt = bt.current) || void 0 === kt ? void 0 : kt.outcome) && void 0 !== rt ? rt : "Vx", void nt({
                       kind: "error",
-                      message: yi(ii)
+                      message: Vt(tt)
                     });
-                    Yi.current = "rolled", ji.current = {
-                      name: ii.name,
+                    Kt.current = "rolled", bt.current = {
+                      name: tt.name,
                       outcome: "rolled"
-                    }, ni(ii.name)
+                    }, mt(tt.name)
                   }))
                 })()
               },
-              children: (0, qi.jsx)(Ti.e, {
+              children: (0, Ot.jsx)(ht.b, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === Si || void 0 === Si ? void 0 : Si.kind) && (0, qi.jsx)("div", {
+          }), "suffixed" === (null === xt || void 0 === xt ? void 0 : xt.kind) && (0, Ot.jsx)("div", {
             className: "OnboardingNameNote",
-            children: ui("homePage:onboardingNameSuffixed", {
-              taken: Si.taken,
-              name: Si.name
+            children: rt("homePage:onboardingNameSuffixed", {
+              taken: xt.taken,
+              name: xt.name
             })
-          }), null !== Mi && (0, qi.jsx)("div", {
+          }), null !== ot && (0, Ot.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: Mi
+            children: ot
           })]
         }),
         submit: () => {
-          if (!Qi && null !== ki) {
-            if (null === Wi) {
-              if (Ki(ki)) return;
-              return Vi.current = document.activeElement === li.current, gi.current = !0, zi(!0), void Pi(null)
+          if (!Wt && null !== ct) {
+            if (null === Nt) {
+              if (Tt(ct)) return;
+              return yt.current = document.activeElement === Lt.current, jt.current = !0, ft(!0), void nt(null)
             }
-            ci(ki)
+            ut(ct)
           }
         },
-        busy: Qi,
-        ready: null !== ki,
-        hadFocus: Zi
+        busy: Wt,
+        ready: null !== ct,
+        hadFocus: Mt
       }
     }
 
-    function bi(ii) {
-      return ii < 500
+    function et(tt) {
+      return tt < 500
     }
 
-    function Ji(ii) {
-      return ii < 320
+    function Ht(tt) {
+      return tt < 320
     }
 
-    function wi() {
-      const ii = {
+    function vt() {
+      const tt = {
           finished: !1,
           signIn: !1
         },
-        ui = {
+        rt = {
           press: null
         };
-      return Gi.NotificationProvider.showCustomPopup({
-        body: Ui => (0, qi.jsx)(Bi, {
-          onFinish: ui => {
-            ii.finished || ((0, Di.h)(), ui && (0, Di.t)(), ii.finished = !0, ii.signIn = ui, Ui())
+      return Yt.NotificationProvider.showCustomPopup({
+        body: Bt => (0, Ot.jsx)(It, {
+          onFinish: rt => {
+            tt.finished || ((0, Ut.g)(), rt && (0, Ut.r)(), tt.finished = !0, tt.signIn = rt, Bt())
           },
-          doneRef: ui
+          doneRef: rt
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var ii;
-          null === (ii = ui.press) || void 0 === ii || ii.call(ui)
+          var tt;
+          null === (tt = rt.press) || void 0 === tt || tt.call(rt)
         },
         onClose: () => {
-          ii.finished || (0, Di.d)(), ii.signIn && (0, Ii.d)()
+          tt.finished || (0, Ut.f)(), tt.signIn && (0, Dt.g)()
         }
       })
     }
 
-    function Bi(ii) {
+    function It(tt) {
       let {
-        onFinish: ui,
-        doneRef: Ui
-      } = ii;
+        onFinish: rt,
+        doneRef: Bt
+      } = tt;
       const {
-        t: Ri
-      } = (0, mi.H)(), [Gi, Ii] = (0, ei.useState)(!1), Zi = (0, ei.useRef)(!1), Xi = Mi((() => {
-        ui(Zi.current)
-      })), Qi = ii => {
-        Zi.current = ii, Ii(ii), Xi.submit()
+        t: St
+      } = (0, gt.B)(), [Yt, Dt] = (0, kt.useState)(!1), Mt = (0, kt.useRef)(!1), it = ot((() => {
+        rt(Mt.current)
+      })), Wt = tt => {
+        Mt.current = tt, Dt(tt), it.submit()
       };
-      (0, ei.useEffect)((() => {
-        !Xi.busy && Gi && Ii(!1)
-      }), [Xi.busy, Gi]);
-      const zi = Xi.busy ? Gi ? "signIn" : "done" : null,
-        Yi = ii => ({
-          loading: zi === ii,
-          disabled: !Xi.ready || null !== zi && zi !== ii
+      (0, kt.useEffect)((() => {
+        !it.busy && Yt && Dt(!1)
+      }), [it.busy, Yt]);
+      const ft = it.busy ? Yt ? "signIn" : "done" : null,
+        Kt = tt => ({
+          loading: ft === tt,
+          disabled: !it.ready || null !== ft && ft !== tt
         }),
-        di = Xi.ready && !Xi.busy ? () => {
-          Qi(!1)
+        Zt = it.ready && !it.busy ? () => {
+          Wt(!1)
         } : null,
-        si = function() {
-          const ii = "one_screen_signin" === yi.c.onboarding_popup_v1,
-            [ui, Ui] = (0, ei.useState)(null),
-            Ri = (0, Oi.d)();
-          (0, ei.useEffect)((() => {
-            ii && (0, Ki.f)().then((ii => {
-              Ri.current && Ui(ii)
+        Xt = function() {
+          const tt = "one_screen_signin" === Vt.d.onboarding_popup_v1,
+            [rt, Bt] = (0, kt.useState)(null),
+            St = (0, Qt.d)();
+          (0, kt.useEffect)((() => {
+            tt && (0, Tt.g)().then((tt => {
+              St.current && Bt(tt)
             }))
-          }), [ii, Ri]);
+          }), [tt, St]);
           const {
-            userContext: Wi,
-            isUserContextUpdating: mi
-          } = (0, ti.d)(), [li, Gi] = (0, ei.useState)(!mi);
-          (0, ei.useEffect)((() => {
-            mi || Gi(!0)
-          }), [mi]);
-          const Ii = li && Wi.isLoggedIn(),
-            vi = ii && !0 === ui && li && !Ii,
-            Si = ii && !1 !== ui && !Ii && (null === ui || !li),
-            Pi = (0, ei.useRef)(!1);
-          return (0, ei.useEffect)((() => {
-            vi && !Pi.current && (Pi.current = !0, (0, Di.q)())
-          }), [vi]), vi ? "shown" : Si ? "held" : null
+            userContext: Nt,
+            isUserContextUpdating: gt
+          } = (0, wt.e)(), [Lt, Yt] = (0, kt.useState)(!gt);
+          (0, kt.useEffect)((() => {
+            gt || Yt(!0)
+          }), [gt]);
+          const Dt = Lt && Nt.isLoggedIn(),
+            dt = tt && !0 === rt && Lt && !Dt,
+            xt = tt && !1 !== rt && !Dt && (null === rt || !Lt),
+            nt = (0, kt.useRef)(!1);
+          return (0, kt.useEffect)((() => {
+            dt && !nt.current && (nt.current = !0, (0, Ut.q)())
+          }), [dt]), dt ? "shown" : xt ? "held" : null
         }();
-      (0, ei.useEffect)((() => (Ui.press = di, () => {
-        Ui.press = null
+      (0, kt.useEffect)((() => (Bt.press = Zt, () => {
+        Bt.press = null
       })));
-      const [Ti, gi] = (0, ei.useState)(!1), ki = function(ii) {
-        const [ui, Ui] = (0, ei.useState)(!1);
-        return (0, ei.useLayoutEffect)((() => {
-          if (ii) return (0, li.d)((ii => {
+      const [ht, jt] = (0, kt.useState)(!1), ct = function(tt) {
+        const [rt, Bt] = (0, kt.useState)(!1);
+        return (0, kt.useLayoutEffect)((() => {
+          if (tt) return (0, Lt.c)((tt => {
             let {
-              height: ui
-            } = ii;
-            Ui(Ji(ui))
+              height: rt
+            } = tt;
+            Bt(Ht(rt))
           }))
-        }), [ii]), ii && ui
-      }(Xi.hadFocus), ji = (0, ei.useRef)(null);
-      (0, ei.useLayoutEffect)((() => {
-        ki && ji.current && (ji.current.scrollTop = 0)
-      }), [ki]);
-      const ni = (0, Pi.n)(((ii, ui) => bi(ui))) || ki,
-        Vi = () => {
-          gi(!Ti)
+        }), [tt]), tt && rt
+      }(it.hadFocus), bt = (0, kt.useRef)(null);
+      (0, kt.useLayoutEffect)((() => {
+        ct && bt.current && (bt.current.scrollTop = 0)
+      }), [ct]);
+      const mt = (0, nt.n)(((tt, rt) => et(rt))) || ct,
+        yt = () => {
+          jt(!ht)
         };
-      return (0, ei.useEffect)((() => {
-        (0, Di.n)()
-      }), []), (0, qi.jsxs)("div", {
-        className: Wi()("Onboarding", {
-          OnboardingShort: ki
+      return (0, kt.useEffect)((() => {
+        (0, Ut.m)()
+      }), []), (0, Ot.jsxs)("div", {
+        className: Nt()("Onboarding", {
+          OnboardingShort: ct
         }),
-        children: [(0, qi.jsx)(Si.c, {
-          children: Ri("homePage:onboardingTitle")
-        }), (0, qi.jsxs)("div", {
+        children: [(0, Ot.jsx)(xt.e, {
+          children: St("homePage:onboardingTitle")
+        }), (0, Ot.jsxs)("div", {
           className: "OnboardingBody",
-          ref: ji,
-          children: [Xi.field, null !== si && (0, qi.jsx)(ci, {
-            ...Yi("signIn"),
+          ref: bt,
+          children: [it.field, null !== Xt && (0, Ot.jsx)(ut, {
+            ...Kt("signIn"),
             onPress: () => {
-              Qi(!0)
+              Wt(!0)
             },
-            held: "held" === si
-          }), (0, qi.jsx)(Ni, {
-            moreOptions: Ti,
-            onToggleMoreOptions: Vi,
-            moreOptionsBelowPresets: !ni
+            held: "held" === Xt
+          }), (0, Ot.jsx)(Ct, {
+            moreOptions: ht,
+            onToggleMoreOptions: yt,
+            moreOptionsBelowPresets: !mt
           })]
-        }), (0, qi.jsxs)("div", {
+        }), (0, Ot.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [ni && (0, qi.jsx)(ri, {
-            open: Ti,
-            onToggle: Vi
-          }), (0, qi.jsx)(vi.j, {
+          children: [mt && (0, Ot.jsx)(Pt, {
+            open: ht,
+            onToggle: yt
+          }), (0, Ot.jsx)(dt.l, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...Yi("done"),
+            ...Kt("done"),
             onClick: () => {
-              Qi(!1)
+              Wt(!1)
             },
-            children: Ri("homePage:onboardingDone")
+            children: St("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  38983: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      h: () => mi
+  39033: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Lt,
+      h: () => gt
     });
-    var ei = Ui(2616),
-      Ri = Ui(1996);
-    const Wi = new class {
+    var kt = Bt(2571),
+      St = Bt(1960);
+    const Nt = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(ii, ui) {
-        ii !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = ii;
-        for (const [ei, Ri] of ui) this.pending.set(ei, Ri);
+      save(tt, rt) {
+        tt !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = tt;
+        for (const [kt, St] of rt) this.pending.set(kt, St);
         if (null !== this.timer) return;
-        const Ui = this.lastSentAt + 1100 - Date.now();
-        Ui <= 0 ? this.send(ii) : (this.timer = setTimeout((() => {
+        const Bt = this.lastSentAt + 1100 - Date.now();
+        Bt <= 0 ? this.send(tt) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Ui), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Bt), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(ii) {
-        const ui = Array.from(this.pending, (ii => {
-          let [ui, Ui] = ii;
+      send(tt) {
+        const rt = Array.from(this.pending, (tt => {
+          let [rt, Bt] = tt;
           return {
-            lU: ui,
-            GU: Ui
+            UB: rt,
+            iB: Bt
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Ui = ++this.sends;
+        const Bt = ++this.sends;
         for (const {
-            lU: Ri
+            UB: St
           }
-          of ui) this.latestSend.set(Ri, Ui);
-        const ei = ii => {
+          of rt) this.latestSend.set(St, Bt);
+        const kt = tt => {
             for (const {
-                lU: ei
+                UB: kt
               }
-              of ui) this.latestSend.get(ei) === Ui && (ii ? this.unsaved.delete(ei) : this.unsaved.set(ei, Ui))
+              of rt) this.latestSend.get(kt) === Bt && (tt ? this.unsaved.delete(kt) : this.unsaved.set(kt, Bt))
           },
-          Wi = this.heldWaiters;
+          Nt = this.heldWaiters;
         this.heldWaiters = [];
-        const mi = Ri.d.updateCosmetics(ii, ui).then((() => (ei(!0), !0)), (ii => (console.error("Failed to update cosmetics", ii), ei(!1), !1))),
-          li = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([li, mi]).then((ii => {
-          let [ui, Ui] = ii;
-          return this.sendsInFlight--, ui && Ui
-        })), this.inFlight.then((ii => {
-          for (const ui of Wi) ui(ii)
+        const gt = St.e.updateCosmetics(tt, rt).then((() => (kt(!0), !0)), (tt => (console.error("Failed to update cosmetics", tt), kt(!1), !1))),
+          Lt = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([Lt, gt]).then((tt => {
+          let [rt, Bt] = tt;
+          return this.sendsInFlight--, rt && Bt
+        })), this.inFlight.then((tt => {
+          for (const rt of Nt) rt(tt)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(ii) {
-        return [...this.unsaved.values()].some((ui => ui > ii))
+      failedSince(tt) {
+        return [...this.unsaved.values()].some((rt => rt > tt))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((ii => {
-          this.heldWaiters.push(ii)
+        return null === this.timer ? this.inFlight : new Promise((tt => {
+          this.heldWaiters.push(tt)
         }))
       }
     };
 
-    function mi() {
-      const ii = Wi.sendCount;
+    function gt() {
+      const tt = Nt.sendCount;
       return {
         whenSaved: async () => {
-          const ui = await Wi.whenSaved();
-          return Wi.failedSince(ii) ? "failed" : ui ? "saved" : "unsaved"
+          const rt = await Nt.whenSaved();
+          return Nt.failedSince(tt) ? "failed" : rt ? "saved" : "unsaved"
         }
       }
     }
 
-    function li(ii, ui) {
-      for (const [Ui, ei] of ui) ii.setPlayerCosmetics(Ui, ei);
-      if (null === ei.gameBridge.latest("connectedGame").websocketUrl) Wi.save(ii, ui);
+    function Lt(tt, rt) {
+      for (const [Bt, kt] of rt) tt.setPlayerCosmetics(Bt, kt);
+      if (null === kt.gameBridge.latest("connectedGame").websocketUrl) Nt.save(tt, rt);
       else
-        for (const [Ui, Ri] of ui) ei.gameBridge.send("updateMyCosmetic", {
-          lU: Ui,
-          GU: Ri
+        for (const [Bt, St] of rt) kt.gameBridge.send("updateMyCosmetic", {
+          UB: Bt,
+          iB: St
         })
     }
   },
-  38974: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Yi,
-      i: () => Ii,
-      l: () => Xi,
-      n: () => Zi
+  39025: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Kt,
+      f: () => Dt,
+      i: () => it,
+      k: () => Mt
     });
-    var ei = Ui(433),
-      Ri = Ui(1545),
-      Wi = Ui(1478),
-      mi = Ui(1399),
-      li = Ui(2363);
-    const Gi = {
+    var kt = Bt(459),
+      St = Bt(1525),
+      Nt = Bt(1465),
+      gt = Bt(1375),
+      Lt = Bt(2312);
+    const Yt = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function Ii(ii) {
-      return Gi[ii]
+    function Dt(tt) {
+      return Yt[tt]
     }
 
-    function vi(ii) {
-      return (0, li.b)(ii) ? "outdated" : ii instanceof ei.d ? 429 === ii.httpCode ? "busy" : "server" : "offline"
+    function dt(tt) {
+      return (0, Lt.e)(tt) ? "outdated" : tt instanceof kt.c ? 429 === tt.httpCode ? "busy" : "server" : "offline"
     }
 
-    function Si(ii, ui, Ui) {
-      return (0, mi.postJsonWithMetricsCookiesAndJsonResponse)(`${Wi.clientSideServerUrls.indexUrl}${ui}`, Ui, {
+    function xt(tt, rt, Bt) {
+      return (0, gt.postJsonWithMetricsCookiesAndJsonResponse)(`${Nt.clientSideServerUrls.indexUrl}${rt}`, Bt, {
         retries: 3
-      }, ii.getMetricsCookies()).catch((ii => (console.error("Bad response from the server when trying to change name:", ui, ii), {
+      }, tt.getMetricsCookies()).catch((tt => (console.error("Bad response from the server when trying to change name:", rt, tt), {
         outcome: "failed",
-        failure: vi(ii)
+        failure: dt(tt)
       })))
     }
 
-    function Pi(ii) {
-      return "outcome" in ii && "failed" === ii.outcome
+    function nt(tt) {
+      return "outcome" in tt && "failed" === tt.outcome
     }
 
-    function Di(ii) {
-      return console.error("Error when trying to get with new name from DB", ii), {
+    function Ut(tt) {
+      return console.error("Error when trying to get with new name from DB", tt), {
         outcome: "refused",
-        message: ii
+        message: tt
       }
     }
-    async function Zi(ii) {
-      const ui = await Si(ii, "/index/name/random", {});
-      return Pi(ui) ? ui : "err" in ui ? Di(ui.err) : (ii.setPlayerName(ui.name), {
+    async function Mt(tt) {
+      const rt = await xt(tt, "/index/name/random", {});
+      return nt(rt) ? rt : "err" in rt ? Ut(rt.err) : (tt.setPlayerName(rt.name), {
         outcome: "changed",
-        name: ui.name
+        name: rt.name
       })
     }
-    async function Xi(ii, ui) {
-      const Ui = await Si(ii, "/index/name/update", {
-        name: ui
+    async function it(tt, rt) {
+      const Bt = await xt(tt, "/index/name/update", {
+        name: rt
       });
-      return Pi(Ui) ? Ui : "err" in Ui ? Di(Ui.err) : Ui.nameExists ? {
+      return nt(Bt) ? Bt : "err" in Bt ? Ut(Bt.err) : Bt.nameExists ? {
         outcome: "taken"
-      } : (ii.setPlayerName(ui), {
+      } : (tt.setPlayerName(rt), {
         outcome: "changed",
-        name: ui
+        name: rt
       })
     }
 
-    function Qi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const ei = 1 === ui ? 1 : 10 ** (ui - 1),
-        Wi = String(ei + Math.floor(Ui() * (10 ** ui - ei)));
-      return `${ii.slice(0,Ri.k-ui)}${Wi}`
+    function Wt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const kt = 1 === rt ? 1 : 10 ** (rt - 1),
+        Nt = String(kt + Math.floor(Bt() * (10 ** rt - kt)));
+      return `${tt.slice(0,St.h-rt)}${Nt}`
     }
-    const zi = [1, 2, 3, 4];
-    async function Yi(ii, ui) {
-      const Ui = await Xi(ii, ui);
-      if ("taken" !== Ui.outcome) return Ui;
-      for (const ei of zi) {
-        const Ui = Qi(ui, ei),
-          Ri = await Xi(ii, Ui);
-        if ("taken" !== Ri.outcome) return Ri
+    const ft = [1, 2, 3, 4];
+    async function Kt(tt, rt) {
+      const Bt = await it(tt, rt);
+      if ("taken" !== Bt.outcome) return Bt;
+      for (const kt of ft) {
+        const Bt = Wt(rt, kt),
+          St = await it(tt, Bt);
+        if ("taken" !== St.outcome) return St
       }
       return {
         outcome: "taken"
@@ -792,4 +792,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,146 +1,146 @@
 export const id = 316;
 export const ids = [316];
 export const modules = {
-  42068: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      getPlayerAchievementsRequest: () => Oi,
-      invalidatePlayerAchievements: () => Xi,
-      prefetchPlayerAchievements: () => ti,
-      usePlayerAchievements: () => Ti
+  42152: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      getPlayerAchievementsRequest: () => Qt,
+      invalidatePlayerAchievements: () => it,
+      prefetchPlayerAchievements: () => wt,
+      usePlayerAchievements: () => ht
     });
-    var ei = Ui(80),
-      Ri = Ui(2240),
-      Wi = Ui.n(Ri),
-      mi = Ui(433),
-      li = Ui(458),
-      Gi = Ui(2396),
-      Ii = Ui(1996),
-      vi = Ui(2248),
-      Si = Ui(2246),
-      Pi = Ui(1397);
-    const Di = new(Wi())({
+    var kt = Bt(69),
+      St = Bt(2188),
+      Nt = Bt.n(St),
+      gt = Bt(459),
+      Lt = Bt(467),
+      Yt = Bt(2362),
+      Dt = Bt(1960),
+      dt = Bt(2200),
+      xt = Bt(2194),
+      nt = Bt(1366);
+    const Ut = new(Nt())({
         ttl: 6e4,
         max: 100
       }),
-      Zi = new Set;
+      Mt = new Set;
 
-    function Xi() {
-      Di.clear();
-      for (const ii of Zi) ii()
+    function it() {
+      Ut.clear();
+      for (const tt of Mt) tt()
     }
 
-    function Qi(ii) {
-      var ui, Ui, ei;
-      return `${null!==(ui=ii.playerUrlId)&&void 0!==ui?ui:""}|${null!==(Ui=ii.playerLowerCaseName)&&void 0!==Ui?Ui:""}|${null!==(ei=ii.achScope)&&void 0!==ei?ei:""}|${!0===ii.achAll}`
+    function Wt(tt) {
+      var rt, Bt, kt;
+      return `${null!==(rt=tt.playerUrlId)&&void 0!==rt?rt:""}|${null!==(Bt=tt.playerLowerCaseName)&&void 0!==Bt?Bt:""}|${null!==(kt=tt.achScope)&&void 0!==kt?kt:""}|${!0===tt.achAll}`
     }
-    const zi = new Set([420, 435]),
-      Yi = new WeakSet;
-    const di = 1500;
+    const ft = new Set([420, 435]),
+      Kt = new WeakSet;
+    const Zt = 1500;
 
-    function si(ii, ui) {
-      const Ui = Qi(ui),
-        ei = Di.get(Ui);
-      if ((null === ei || void 0 === ei ? void 0 : ei.userContext) === ii) return ei.response;
-      const Ri = async function(ii, ui) {
+    function Xt(tt, rt) {
+      const Bt = Wt(rt),
+        kt = Ut.get(Bt);
+      if ((null === kt || void 0 === kt ? void 0 : kt.userContext) === tt) return kt.response;
+      const St = async function(tt, rt) {
         try {
-          return await ii()
-        } catch (ei) {
-          var Ui;
-          if (!(ei instanceof mi.d) || 429 !== ei.httpCode) throw ei;
-          if (await (0, li.I)((0, vi.i)(Math.max(di, null !== (Ui = ei.retryAfterMs) && void 0 !== Ui ? Ui : 0))), !ui()) throw Yi.add(ei), ei;
-          return ii()
+          return await tt()
+        } catch (kt) {
+          var Bt;
+          if (!(kt instanceof gt.c) || 429 !== kt.httpCode) throw kt;
+          if (await (0, Lt.I)((0, dt.l)(Math.max(Zt, null !== (Bt = kt.retryAfterMs) && void 0 !== Bt ? Bt : 0))), !rt()) throw Kt.add(kt), kt;
+          return tt()
         }
-      }((() => Ii.d.makeSocialApiRequest("/social/get-player-achievements", ii, ui)), (() => {
-        var ii;
-        return (null === (ii = Di.get(Ui)) || void 0 === ii ? void 0 : ii.response) === Ri
-      })).then((ii => function(ii) {
-        var ui, Ui;
-        return null === ii.achView ? ii : {
-          ...ii,
-          achReleasedScopes: null !== (ui = ii.achReleasedScopes) && void 0 !== ui ? ui : [],
-          achOwnAll: null !== (Ui = ii.achOwnAll) && void 0 !== Ui ? Ui : null
+      }((() => Dt.e.makeSocialApiRequest("/social/get-player-achievements", tt, rt)), (() => {
+        var tt;
+        return (null === (tt = Ut.get(Bt)) || void 0 === tt ? void 0 : tt.response) === St
+      })).then((tt => function(tt) {
+        var rt, Bt;
+        return null === tt.achView ? tt : {
+          ...tt,
+          achReleasedScopes: null !== (rt = tt.achReleasedScopes) && void 0 !== rt ? rt : [],
+          achOwnAll: null !== (Bt = tt.achOwnAll) && void 0 !== Bt ? Bt : null
         }
-      }(ii)));
-      return Di.set(Ui, {
-        userContext: ii,
-        response: Ri
-      }), Ri.catch((ii => {
-        var ui;
-        ! function(ii) {
-          ii instanceof mi.d && zi.has(ii.httpCode) || ii instanceof Error && Yi.has(ii) || (0, Gi.reportClientError)("uncaught", ii, `achievements_${(0,Si.f)(ii)}`)
-        }(ii), (null === (ui = Di.get(Ui)) || void 0 === ui ? void 0 : ui.response) === Ri && Di.delete(Ui)
-      })), Ri
+      }(tt)));
+      return Ut.set(Bt, {
+        userContext: tt,
+        response: St
+      }), St.catch((tt => {
+        var rt;
+        ! function(tt) {
+          tt instanceof gt.c && ft.has(tt.httpCode) || tt instanceof Error && Kt.has(tt) || (0, Yt.reportClientError)("uncaught", tt, `achievements_${(0,xt.g)(tt)}`)
+        }(tt), (null === (rt = Ut.get(Bt)) || void 0 === rt ? void 0 : rt.response) === St && Ut.delete(Bt)
+      })), St
     }
 
-    function Oi(ii) {
-      return ii.urlId ? {
-        playerUrlId: ii.urlId
+    function Qt(tt) {
+      return tt.urlId ? {
+        playerUrlId: tt.urlId
       } : {
-        playerLowerCaseName: ii.name.toLowerCase()
+        playerLowerCaseName: tt.name.toLowerCase()
       }
     }
 
-    function ti(ii, ui) {
-      si(ii, Oi(ui))
+    function wt(tt, rt) {
+      Xt(tt, Qt(rt))
     }
 
-    function Ti(ii) {
+    function ht(tt) {
       const {
-        userContext: ui,
-        isUserContextUpdating: Ui
-      } = (0, Pi.d)(), Ri = null === ii || void 0 === ii ? void 0 : ii.playerUrlId, Wi = null === ii || void 0 === ii ? void 0 : ii.playerLowerCaseName, mi = null === ii || void 0 === ii ? void 0 : ii.achScope, li = null === ii || void 0 === ii ? void 0 : ii.achAll, Gi = ii && Qi(ii), [Ii, vi] = (0, ei.useState)({
+        userContext: rt,
+        isUserContextUpdating: Bt
+      } = (0, nt.e)(), St = null === tt || void 0 === tt ? void 0 : tt.playerUrlId, Nt = null === tt || void 0 === tt ? void 0 : tt.playerLowerCaseName, gt = null === tt || void 0 === tt ? void 0 : tt.achScope, Lt = null === tt || void 0 === tt ? void 0 : tt.achAll, Yt = tt && Wt(tt), [Dt, dt] = (0, kt.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [Si, Di] = (0, ei.useState)(0);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          Di((ii => ii + 1))
+      }), [xt, Ut] = (0, kt.useState)(0);
+      return (0, kt.useEffect)((() => {
+        const tt = () => {
+          Ut((tt => tt + 1))
         };
-        return Zi.add(ii), () => {
-          Zi.delete(ii)
+        return Mt.add(tt), () => {
+          Mt.delete(tt)
         }
-      }), []), (0, ei.useEffect)((() => {
-        if (null === Gi || Ui) return;
-        let ii = !0;
-        return vi((ii => ii.key === Gi && ii.userContext === ui && "loaded" === ii.state.status ? ii : {
-          key: Gi,
-          userContext: ui,
+      }), []), (0, kt.useEffect)((() => {
+        if (null === Yt || Bt) return;
+        let tt = !0;
+        return dt((tt => tt.key === Yt && tt.userContext === rt && "loaded" === tt.state.status ? tt : {
+          key: Yt,
+          userContext: rt,
           state: {
             status: "loading"
           }
-        })), si(ui, {
-          playerUrlId: Ri,
-          playerLowerCaseName: Wi,
-          achScope: mi,
-          achAll: li
-        }).then((Ui => {
-          ii && vi({
-            key: Gi,
-            userContext: ui,
+        })), Xt(rt, {
+          playerUrlId: St,
+          playerLowerCaseName: Nt,
+          achScope: gt,
+          achAll: Lt
+        }).then((Bt => {
+          tt && dt({
+            key: Yt,
+            userContext: rt,
             state: {
               status: "loaded",
-              response: Ui
+              response: Bt
             }
           })
-        })).catch((Ui => {
-          console.error("Failed to load player achievements", Ui), ii && vi({
-            key: Gi,
-            userContext: ui,
+        })).catch((Bt => {
+          console.error("Failed to load player achievements", Bt), tt && dt({
+            key: Yt,
+            userContext: rt,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          ii = !1
+          tt = !1
         }
-      }), [Gi, Ui, ui, Si]), Ii.key === Gi ? Ii.state : {
+      }), [Yt, Bt, rt, xt]), Dt.key === Yt ? Dt.state : {
         status: "loading"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

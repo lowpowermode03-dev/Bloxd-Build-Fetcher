@@ -1,20 +1,20 @@
 export const id = 284;
 export const ids = [283, 284];
 export const modules = {
-  39140: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei
+  39197: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt
     });
-    const ei = new Set(["chunkBorders"])
+    const kt = new Set(["chunkBorders"])
   },
-  39134: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      coreDevTools: () => Ri,
-      devTools: () => Wi
+  39191: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      coreDevTools: () => St,
+      devTools: () => Nt
     });
-    var ei = Ui(1609);
-    const Ri = {
-      tools: Ui(39140).e,
+    var kt = Bt(1590);
+    const St = {
+      tools: Bt(39197).b,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -28,33 +28,33 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Wi = new class {
+    const Nt = new class {
       constructor() {
-        this.host = Ri
+        this.host = St
       }
-      setHost(ii) {
-        this.host = null !== ii && void 0 !== ii ? ii : Ri
+      setHost(tt) {
+        this.host = null !== tt && void 0 !== tt ? tt : St
       }
-      supports(ii) {
-        return this.host.tools.has(ii)
+      supports(tt) {
+        return this.host.tools.has(tt)
       }
-      downloadScene(ii, ui) {
-        return this.host.downloadScene(ii, ui)
+      downloadScene(tt, rt) {
+        return this.host.downloadScene(tt, rt)
       }
-      setAmbientLightIntensity(ii) {
-        return this.host.setAmbientLightIntensity(ii)
+      setAmbientLightIntensity(tt) {
+        return this.host.setAmbientLightIntensity(tt)
       }
-      capturePhoto(ii, ui, Ui) {
-        return this.host.capturePhoto(ii, ui, Ui)
+      capturePhoto(tt, rt, Bt) {
+        return this.host.capturePhoto(tt, rt, Bt)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, ei.eb)((() => {
-      Wi.setHost(Ri)
+    (0, kt.jb)((() => {
+      Nt.setHost(St)
     }))
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

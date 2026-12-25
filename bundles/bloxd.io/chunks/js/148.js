@@ -1,294 +1,294 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  8251: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi
+  8199: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => nt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(1956),
-      li = Ui(5526),
-      Gi = Ui(829),
-      Ii = Ui(5444),
-      vi = Ui(6831),
-      Si = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1815),
+      gt = Bt(1912),
+      Lt = Bt(5407),
+      Yt = Bt(855),
+      Dt = Bt(5314),
+      dt = Bt(6635),
+      xt = Bt(1338);
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        game: ui
-      } = ii;
-      const Ui = (0, Gi.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        ei = (0, Ii.c)(ui, Ui),
-        Pi = (0, li.f)(ei),
-        Di = void 0 !== Pi.blurhash;
-      return (0, Si.jsxs)("div", {
+        game: rt
+      } = tt;
+      const Bt = (0, Yt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kt = (0, Dt.g)(rt, Bt),
+        nt = (0, Lt.c)(kt),
+        Ut = void 0 !== nt.blurhash;
+      return (0, xt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Pi.isLoading && !Di && (0, Si.jsx)(mi.e, {
+        children: [nt.isLoading && !Ut && (0, xt.jsx)(gt.c, {
           loaderType: "Secondary"
-        }), !Pi.failed && (null !== Pi.src || Di) && (0, Si.jsx)("div", {
-          className: Ri()("SchematicImage", vi.j, {
-            SchematicImageFadeIn: Pi.fadeIn && !Di
+        }), !nt.failed && (null !== nt.src || Ut) && (0, xt.jsx)("div", {
+          className: St()("SchematicImage", dt.h, {
+            SchematicImageFadeIn: nt.fadeIn && !Ut
           }),
-          style: (0, vi.g)(Pi),
-          children: (0, Si.jsx)(vi.d, {
-            image: Pi
+          style: (0, dt.g)(nt),
+          children: (0, xt.jsx)(dt.c, {
+            image: nt
           })
-        }), Pi.failed && (0, Si.jsx)("div", {
+        }), nt.failed && (0, xt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Si.jsx)(Wi.e, {
+          children: (0, xt.jsx)(Nt.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39317: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Pi
+  39364: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => nt
     });
-    var ei = Ui(1557),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1970),
-      li = Ui(1965),
-      Gi = Ui(2801),
-      Ii = Ui(2579),
-      vi = Ui(1366);
+    var kt = Bt(1540),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1938),
+      Lt = Bt(1929),
+      Yt = Bt(2779),
+      Dt = Bt(2532),
+      dt = Bt(1338);
 
-    function Si(ii) {
-      return Array.isArray(ii) ? ii.map((ii => "object" === typeof ii && "style" in ii && ii.style ? {
-        ...ii,
+    function xt(tt) {
+      return Array.isArray(tt) ? tt.map((tt => "object" === typeof tt && "style" in tt && tt.style ? {
+        ...tt,
         style: {
-          ...ii.style,
+          ...tt.style,
           colour: void 0,
           color: void 0
         }
-      } : ii)) : ii
+      } : tt)) : tt
     }
 
-    function Pi(ii) {
-      var ui, Ui;
+    function nt(tt) {
+      var rt, Bt;
       let {
-        title: Ri,
-        buttonText: Pi,
-        onClick: Di,
-        analyticsClick: Zi,
-        touchPressOn: Xi,
-        compact: Qi = !1
-      } = ii;
-      return (0, vi.jsxs)(ei.e, {
+        title: St,
+        buttonText: nt,
+        onClick: Ut,
+        analyticsClick: Mt,
+        touchPressOn: it,
+        compact: Wt = !1
+      } = tt;
+      return (0, dt.jsxs)(kt.d, {
         level: 2,
-        className: Wi()("ShopHyperOffer", {
-          Compact: Qi
+        className: Nt()("ShopHyperOffer", {
+          Compact: Wt
         }),
         "data-pad-focusable": !0,
-        ...(0, mi.getAnalyticsClickAttributes)(Zi),
-        ...Xi ? (0, li.h)(Di, Xi) : {
-          onClick: Di
+        ...(0, gt.getAnalyticsClickAttributes)(Mt),
+        ...it ? (0, Lt.e)(Ut, it) : {
+          onClick: Ut
         },
-        children: [(0, vi.jsx)(Gi.b, {
+        children: [(0, dt.jsx)(Yt.e, {
           className: "ShopHyperOfferLogo"
-        }), (0, vi.jsx)("div", {
+        }), (0, dt.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, vi.jsx)(Ii.b, {
-            text: null !== (ui = Si(Ri)) && void 0 !== ui ? ui : ""
+          children: (0, dt.jsx)(Dt.c, {
+            text: null !== (rt = xt(St)) && void 0 !== rt ? rt : ""
           })
-        }), !Qi && void 0 !== Pi && (0, vi.jsx)("div", {
+        }), !Wt && void 0 !== nt && (0, dt.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, vi.jsx)(Ii.b, {
-            text: null !== (Ui = Si(Pi)) && void 0 !== Ui ? Ui : ""
+          children: (0, dt.jsx)(Dt.c, {
+            text: null !== (Bt = xt(nt)) && void 0 !== Bt ? Bt : ""
           })
         })]
       })
     }
   },
-  8257: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li
+  8204: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1338);
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        columns: ui,
-        rows: Ui,
-        getRowKey: Ri,
-        renderRow: li,
-        className: Gi,
-        style: Ii
-      } = ii;
-      return (0, mi.jsxs)("table", {
-        className: Wi()("Table", Gi),
-        style: Ii,
-        children: [(0, mi.jsx)("thead", {
-          children: (0, mi.jsx)("tr", {
-            children: ui.map((ii => (0, mi.jsx)("th", {
-              children: ii.header
-            }, ii.key)))
+        columns: rt,
+        rows: Bt,
+        getRowKey: St,
+        renderRow: Lt,
+        className: Yt,
+        style: Dt
+      } = tt;
+      return (0, gt.jsxs)("table", {
+        className: Nt()("Table", Yt),
+        style: Dt,
+        children: [(0, gt.jsx)("thead", {
+          children: (0, gt.jsx)("tr", {
+            children: rt.map((tt => (0, gt.jsx)("th", {
+              children: tt.header
+            }, tt.key)))
           })
-        }), (0, mi.jsx)("tbody", {
-          children: Ui.map(((ii, ui) => (0, mi.jsx)(ei.Fragment, {
-            children: li(ii, ui)
-          }, Ri(ii))))
+        }), (0, gt.jsx)("tbody", {
+          children: Bt.map(((tt, rt) => (0, gt.jsx)(kt.Fragment, {
+            children: Lt(tt, rt)
+          }, St(tt))))
         })]
       })
     }
   },
-  42275: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      c: () => Wi,
-      e: () => Pi,
-      i: () => li,
-      m: () => Gi,
-      p: () => Di,
-      q: () => Ii
+  42356: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt,
+      f: () => Nt,
+      i: () => nt,
+      l: () => Lt,
+      p: () => Yt,
+      r: () => Ut,
+      v: () => Dt
     });
-    var ei = Ui(31),
-      Ri = Ui(1771);
-    const Wi = "clientGameKillfeedChanged";
-    let mi = null;
+    var kt = Bt(19),
+      St = Bt(1759);
+    const Nt = "clientGameKillfeedChanged";
+    let gt = null;
 
-    function li() {
-      return (0, Ri.d)() ? null : mi
+    function Lt() {
+      return (0, St.e)() ? null : gt
     }
 
-    function Gi() {
-      ei.h.dS(Wi)
+    function Yt() {
+      kt.g.Fx(Nt)
     }
 
-    function Ii(ii) {
-      return mi = ii, Gi(), () => {
-        mi === ii && (mi = null, Gi())
+    function Dt(tt) {
+      return gt = tt, Yt(), () => {
+        gt === tt && (gt = null, Yt())
       }
     }
-    const vi = "clientGameHeldItemLabelChanged";
-    let Si = null;
+    const dt = "clientGameHeldItemLabelChanged";
+    let xt = null;
 
-    function Pi() {
-      return (0, Ri.d)() ? null : Si
+    function nt() {
+      return (0, St.e)() ? null : xt
     }
 
-    function Di(ii) {
-      return Si = ii, ei.h.dS(vi), () => {
-        Si === ii && (Si = null, ei.h.dS(vi))
+    function Ut(tt) {
+      return xt = tt, kt.g.Fx(dt), () => {
+        xt === tt && (xt = null, kt.g.Fx(dt))
       }
     }
   },
-  65361: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi,
-      h: () => mi
+  65254: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      f: () => gt
     });
-    var ei = Ui(31),
-      Ri = Ui(1867);
-    class Wi {
-      constructor(ii, ui) {
-        this.sliceEvent = ii, this.slices = ui, this.seq = 0
+    var kt = Bt(19),
+      St = Bt(1830);
+    class Nt {
+      constructor(tt, rt) {
+        this.sliceEvent = tt, this.slices = rt, this.seq = 0
       }
-      get(ii) {
-        return this.slices[ii]
+      get(tt) {
+        return this.slices[tt]
       }
-      set(ii, ui) {
-        this.slices[ii] = ui, ei.h.dS(this.sliceEvent(ii), ui, !0)
+      set(tt, rt) {
+        this.slices[tt] = rt, kt.g.Fx(this.sliceEvent(tt), rt, !0)
       }
-      entry(ii) {
+      entry(tt) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: ii
+          wire: tt
         }
       }
     }
 
-    function mi(ii, ui) {
-      return (0, Ri.c)(ii.sliceEvent(ui), (() => ii.get(ui)))
+    function gt(tt, rt) {
+      return (0, St.c)(tt.sliceEvent(rt), (() => tt.get(rt)))
     }
   },
-  65418: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => li
+  65307: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Lt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(42352),
-      mi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(42447),
+      gt = Bt(1338);
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        place: ui,
-        hidden: Ui = !1,
-        children: ei
-      } = ii;
-      return "OverHotbar" !== ui ? (0, mi.jsx)("div", {
-        className: Ri()("ClientGameCentreSlot", ui, {
-          Hidden: Ui
+        place: rt,
+        hidden: Bt = !1,
+        children: kt
+      } = tt;
+      return "OverHotbar" !== rt ? (0, gt.jsx)("div", {
+        className: St()("ClientGameCentreSlot", rt, {
+          Hidden: Bt
         }),
-        children: ei
-      }) : (0, mi.jsx)(Wi.g, {
-        children: (0, mi.jsx)("div", {
+        children: kt
+      }) : (0, gt.jsx)(Nt.i, {
+        children: (0, gt.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, mi.jsx)("div", {
+          children: (0, gt.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: ei
+            children: kt
           })
         })
       })
     }
   },
-  65337: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi,
-      e: () => Gi
+  65224: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => gt,
+      c: () => Yt
     });
-    var ei = Ui(65339),
-      Ri = Ui(45332),
-      Wi = Ui(31);
-    const mi = "clientGame:mapVote";
-    class li {
-      constructor(ii, ui) {
-        this.dS = ii, this.api = ui, this.view = {
+    var kt = Bt(65233),
+      St = Bt(45343),
+      Nt = Bt(19);
+    const gt = "clientGame:mapVote";
+    class Lt {
+      constructor(tt, rt) {
+        this.Fx = tt, this.api = rt, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ii => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = tt => {
           this.unsent = !0, this.set({
             hidden: !0,
-            pending: ii
+            pending: tt
           }), this.flush()
-        }, this.addMap = (ii, ui) => {
-          this.api.sendMessageToServer(ei.f, {
-            lobbyMapKey: ii,
-            shownPrice: ui
+        }, this.addMap = (tt, rt) => {
+          this.api.sendMessageToServer(kt.g, {
+            lobbyMapKey: tt,
+            shownPrice: rt
           })
-        }, this.showAddMap = ii => {
-          this.api.sendMessageToServer(ei.h, {
-            shown: ii
+        }, this.showAddMap = tt => {
+          this.api.sendMessageToServer(kt.j, {
+            shown: tt
           })
-        }, this.setHidden = ii => {
+        }, this.setHidden = tt => {
           this.set({
             ...this.view,
-            hidden: ii
+            hidden: tt
           })
         }
       }
       getView() {
         return this.view
       }
-      onCards(ii) {
-        const ui = ii.map((ii => ii[0])).join("\n");
-        if (ui !== this.cardsKey) return this.cardsKey = ui, this.unsent = !1, void this.set({
+      onCards(tt) {
+        const rt = tt.map((tt => tt[0])).join("\n");
+        if (rt !== this.cardsKey) return this.cardsKey = rt, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const Ui = this.view.pending;
-        if (null === Ui) return;
-        const ei = ii.find((ii => ii[0] === Ui));
-        (!ei || ei[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const Bt = this.view.pending;
+        if (null === Bt) return;
+        const kt = tt.find((tt => tt[0] === Bt));
+        (!kt || kt[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
@@ -297,436 +297,436 @@ export const modules = {
         this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
       }
       flush() {
-        const ii = this.view.pending;
-        this.unsent && null !== ii && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(ei.l, {
-          lobbyMapKey: ii
+        const tt = this.view.pending;
+        this.unsent && null !== tt && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(kt.n, {
+          lobbyMapKey: tt
         }), this.spacingTimer = setTimeout((() => {
           this.spacingTimer = null, this.flush()
         }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ii || this.set({
+          this.pendingTimer = null, this.unsent || this.view.pending !== tt || this.set({
             ...this.view,
             pending: null
           })
-        }), Ri.d))
+        }), St.e))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(ii) {
-        this.view = ii, this.dS(ii)
+      set(tt) {
+        this.view = tt, this.Fx(tt)
       }
     }
 
-    function Gi(ii) {
-      return new li((ii => {
-        Wi.h.dS(mi, ii, !0)
-      }), ii)
+    function Yt(tt) {
+      return new Lt((tt => {
+        Nt.g.Fx(gt, tt, !0)
+      }), tt)
     }
   },
-  65407: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wu
+  65297: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Sr
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(65339),
-      li = Ui(42352),
-      Gi = Ui(1845),
-      Ii = Ui(39317),
-      vi = Ui(2691),
-      Si = Ui(2679),
-      Pi = Ui(8251),
-      Di = Ui(1557),
-      Zi = Ui(4460),
-      Xi = Ui(2586),
-      Qi = Ui(7288),
-      zi = Ui(5671),
-      Yi = Ui(1928),
-      di = Ui(1598),
-      si = Ui(1609),
-      Oi = Ui(22),
-      ti = Ui(1329),
-      Ti = Ui(2659),
-      qi = Ui(1470),
-      gi = Ui(1965),
-      ri = Ui(65337),
-      ki = Ui(1746),
-      ji = Ui(159);
-    const ni = {
-      [mi.c]: {
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(65233),
+      Lt = Bt(42447),
+      Yt = Bt(1815),
+      Dt = Bt(39364),
+      dt = Bt(2654),
+      xt = Bt(2642),
+      nt = Bt(8199),
+      Ut = Bt(1540),
+      Mt = Bt(4343),
+      it = Bt(2534),
+      Wt = Bt(7127),
+      ft = Bt(5548),
+      Kt = Bt(1895),
+      Zt = Bt(1582),
+      Xt = Bt(1590),
+      Qt = Bt(13),
+      wt = Bt(1316),
+      ht = Bt(2625),
+      Ot = Bt(1452),
+      jt = Bt(1929),
+      Pt = Bt(65224),
+      ct = Bt(1739),
+      bt = Bt(147);
+    const mt = {
+      [gt.e]: {
         price: 150,
         games: ["bedwars", "shooting"],
-        liveFlag: ki.N
+        liveFlag: ct.H
       }
     };
     new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function Vi(ii) {
-      var ui;
-      let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ni;
-      return null !== (ui = (0, ji.e)(Ui, ii)) && void 0 !== ui ? ui : null
+    function yt(tt) {
+      var rt;
+      let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mt;
+      return null !== (rt = (0, bt.c)(Bt, tt)) && void 0 !== rt ? rt : null
     }
-    var Hi = Ui(45332),
-      Ei = Ui(2277),
-      fi = Ui(4993);
-    var Ni = Ui(4469),
-      yi = Ui(2616),
-      Ki = Ui(1708),
-      ci = Ui(1537),
-      oi = Ui(4941),
-      Fi = Ui(1366);
-    const xi = 1e4,
-      ai = 6e4;
-    let Ai = null;
+    var Ft = Bt(45343),
+      pt = Bt(2227),
+      st = Bt(4893);
+    var Ct = Bt(4354),
+      Vt = Bt(2571),
+      Tt = Bt(1704),
+      ut = Bt(1518),
+      Jt = Bt(4825),
+      At = Bt(1338);
+    const qt = 1e4,
+      zt = 6e4;
+    let lt = null;
 
-    function Mi() {
-      var ii, ui;
-      return null !== (ii = null === (ui = Vi(mi.c)) || void 0 === ui ? void 0 : ui.price) && void 0 !== ii ? ii : null
+    function ot() {
+      var tt, rt;
+      return null !== (tt = null === (rt = yt(gt.e)) || void 0 === rt ? void 0 : rt.price) && void 0 !== tt ? tt : null
     }
 
-    function bi(ii, ui, Ui, Ri) {
+    function et(tt, rt, Bt, St) {
       const {
-        t: Wi
-      } = (0, qi.H)(), [li, Gi] = (0, ei.useState)(!1), [Ii, vi] = (0, ei.useState)(!1), Si = Ri && "open" === (null === ii || void 0 === ii ? void 0 : ii[0]) ? ii[1] : null, Pi = Ri && "pending" === (null === ii || void 0 === ii ? void 0 : ii[0]);
-      (0, ei.useEffect)((() => {
-        if (!Ri) return;
-        ui.showAddMap(!0);
-        const ii = setInterval((() => {
-          ui.showAddMap(!0)
-        }), xi);
+        t: Nt
+      } = (0, Ot.B)(), [Lt, Yt] = (0, kt.useState)(!1), [Dt, dt] = (0, kt.useState)(!1), xt = St && "open" === (null === tt || void 0 === tt ? void 0 : tt[0]) ? tt[1] : null, nt = St && "pending" === (null === tt || void 0 === tt ? void 0 : tt[0]);
+      (0, kt.useEffect)((() => {
+        if (!St) return;
+        rt.showAddMap(!0);
+        const tt = setInterval((() => {
+          rt.showAddMap(!0)
+        }), qt);
         return () => {
-          clearInterval(ii), ui.showAddMap(!1)
+          clearInterval(tt), rt.showAddMap(!1)
         }
-      }), [Ri, ui]), (0, ei.useEffect)((() => {
-        if (!Ii) return;
-        const ii = setTimeout((() => {
-          vi(!1)
-        }), Hi.d);
+      }), [St, rt]), (0, kt.useEffect)((() => {
+        if (!Dt) return;
+        const tt = setTimeout((() => {
+          dt(!1)
+        }), Ft.e);
         return () => {
-          clearTimeout(ii)
+          clearTimeout(tt)
         }
-      }), [Ii, ii]);
-      const Di = Pi || void 0 !== ii && null !== ii && "open" !== ii[0];
-      (0, ei.useEffect)((() => {
-        Di && Ii && vi(!1)
-      }), [Di, Ii]), (0, ei.useEffect)((() => {
-        null === Si && Gi(!1)
-      }), [Si]);
+      }), [Dt, tt]);
+      const Ut = nt || void 0 !== tt && null !== tt && "open" !== tt[0];
+      (0, kt.useEffect)((() => {
+        Ut && Dt && dt(!1)
+      }), [Ut, Dt]), (0, kt.useEffect)((() => {
+        null === xt && Yt(!1)
+      }), [xt]);
       return {
-        maps: Si,
-        adding: Pi || Ii,
-        pickerOpen: li && null !== Si,
+        maps: xt,
+        adding: nt || Dt,
+        pickerOpen: Lt && null !== xt,
         pressAdd: () => {
-          (0, Ei.g)({
+          (0, pt.g)({
             id: "map_vote.add_map"
-          }), Gi(!0)
+          }), Yt(!0)
         },
         pressBack: () => {
-          (0, Ei.g)({
+          (0, pt.g)({
             id: "map_vote.add_map_back"
-          }), Gi(!1)
+          }), Yt(!1)
         },
-        buy: ii => {
-          const [ei, Ri, li] = ii;
-          (0, Ei.g)({
+        buy: tt => {
+          const [kt, St, Lt] = tt;
+          (0, pt.g)({
             id: "map_vote.add_map_pick",
-            value: ei
+            value: kt
           });
-          const Ii = function() {
-            var ii, ui;
-            const Ui = null !== (ii = null === (ui = oi.premiumCurrencyWalletStore.getState().data) || void 0 === ui ? void 0 : ui.balance) && void 0 !== ii ? ii : null,
-              ei = Mi();
-            if (null === Ui || null === ei) return null;
-            return Ui < ei ? "short" : "decline"
+          const Dt = function() {
+            var tt, rt;
+            const Bt = null !== (tt = null === (rt = Jt.premiumCurrencyWalletStore.getState().data) || void 0 === rt ? void 0 : rt.balance) && void 0 !== tt ? tt : null,
+              kt = ot();
+            if (null === Bt || null === kt) return null;
+            return Bt < kt ? "short" : "decline"
           }();
-          (async function(ii, ui, Ui) {
-            const ei = Vi(ii);
-            return null === ei ? null : await (0, fi.k)(ui, Ui, ei.price, `inGameItem:${ii}`) ? ei.price : null
-          })(mi.c, Wi("mapPick:confirmTitle", {
-            map: Ri
-          }), (0, Fi.jsx)(Ji, {
-            name: Ri,
-            src: `/textures/games/${Ui}/${li}`
-          })).then((ii => {
-            (0, Ei.g)({
+          (async function(tt, rt, Bt) {
+            const kt = yt(tt);
+            return null === kt ? null : await (0, st.n)(rt, Bt, kt.price, `inGameItem:${tt}`) ? kt.price : null
+          })(gt.e, Nt("mapPick:confirmTitle", {
+            map: St
+          }), (0, At.jsx)(Ht, {
+            name: St,
+            src: `/textures/games/${Bt}/${Lt}`
+          })).then((tt => {
+            (0, pt.g)({
               id: "map_vote.add_map_confirm",
-              value: null !== ii ? "buy" : null !== Ii && void 0 !== Ii ? Ii : "unknown"
-            }), null !== ii && (Gi(!1), vi(!0), ui.addMap(ei, ii))
+              value: null !== tt ? "buy" : null !== Dt && void 0 !== Dt ? Dt : "unknown"
+            }), null !== tt && (Yt(!1), dt(!0), rt.addMap(kt, tt))
           }))
         }
       }
     }
 
-    function Ji(ii) {
+    function Ht(tt) {
       let {
-        name: ui,
-        src: Ui
-      } = ii;
+        name: rt,
+        src: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, qi.H)();
-      return (0, Fi.jsxs)("div", {
+        t: kt
+      } = (0, Ot.B)();
+      return (0, At.jsxs)("div", {
         className: "MapAddConfirmCard",
-        children: [(0, Fi.jsx)("img", {
+        children: [(0, At.jsx)("img", {
           alt: "",
-          src: Ui
-        }), (0, Fi.jsx)("div", {
+          src: Bt
+        }), (0, At.jsx)("div", {
           className: "MapAddConfirmName",
-          children: ui
-        }), (0, Fi.jsx)("div", {
+          children: rt
+        }), (0, At.jsx)("div", {
           className: "MapAddConfirmText",
-          children: ei("mapPick:confirmText")
+          children: kt("mapPick:confirmText")
         })]
       })
     }
 
-    function wi(ii) {
+    function vt(tt) {
       let {
-        price: ui
-      } = ii;
-      return (0, Fi.jsxs)("span", {
+        price: rt
+      } = tt;
+      return (0, At.jsxs)("span", {
         className: "MapAddPrice",
-        children: [(0, Fi.jsx)(Ni.k, {}), ui]
+        children: [(0, At.jsx)(Ct.i, {}), rt]
       })
     }
 
-    function Bi(ii) {
+    function It(tt) {
       let {
-        adding: ui,
-        price: Ui,
-        onOpen: ei
-      } = ii;
+        adding: rt,
+        price: Bt,
+        onOpen: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, qi.H)();
-      return (0, Fi.jsxs)("button", {
+        t: St
+      } = (0, Ot.B)();
+      return (0, At.jsxs)("button", {
         type: "button",
         className: "MapAddHeaderButton",
-        disabled: ui,
-        ...(0, gi.h)(ei, "pointerup"),
-        children: [(0, Fi.jsx)(Gi.e, {
+        disabled: rt,
+        ...(0, jt.e)(kt, "pointerup"),
+        children: [(0, At.jsx)(Yt.b, {
           name: "plus"
-        }), Ri(ui ? "mapPick:adding" : "mapPick:addMapShort"), !ui && (0, Fi.jsx)(wi, {
-          price: Ui
+        }), St(rt ? "mapPick:adding" : "mapPick:addMapShort"), !rt && (0, At.jsx)(vt, {
+          price: Bt
         })]
       })
     }
 
-    function Li(ii) {
+    function Gt(tt) {
       let {
-        maps: ui,
-        imageDir: Ui,
-        onPick: ei,
-        onBack: Ri
-      } = ii;
+        maps: rt,
+        imageDir: Bt,
+        onPick: kt,
+        onBack: St
+      } = tt;
       const {
-        t: Wi
-      } = (0, qi.H)();
-      return (0, Fi.jsxs)("div", {
+        t: Nt
+      } = (0, Ot.B)();
+      return (0, At.jsxs)("div", {
         className: "MapAddPicker",
-        children: [(0, Fi.jsxs)("div", {
+        children: [(0, At.jsxs)("div", {
           className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, Fi.jsx)("span", {
+          children: [(0, At.jsx)("span", {
             className: "MapVoteTitle",
-            children: Wi("mapPick:pickTitle")
-          }), (0, Fi.jsxs)("button", {
+            children: Nt("mapPick:pickTitle")
+          }), (0, At.jsxs)("button", {
             type: "button",
             className: "MapVoteHide",
-            ...(0, gi.h)(Ri, "pointerup"),
-            children: [(0, Fi.jsx)(Gi.e, {
+            ...(0, jt.e)(St, "pointerup"),
+            children: [(0, At.jsx)(Yt.b, {
               name: "arrow-left"
-            }), Wi("mapPick:back")]
+            }), Nt("mapPick:back")]
           })]
-        }), (0, Fi.jsx)("div", {
+        }), (0, At.jsx)("div", {
           className: "MapAddPickerMaps",
-          children: ui.map((ii => {
-            const [ui, Ri, Wi] = ii;
-            return (0, Fi.jsx)(Ci, {
-              name: Ri,
-              src: `/textures/games/${Ui}/${Wi}`,
+          children: rt.map((tt => {
+            const [rt, St, Nt] = tt;
+            return (0, At.jsx)(Rt, {
+              name: St,
+              src: `/textures/games/${Bt}/${Nt}`,
               onPick: () => {
-                ei(ii)
+                kt(tt)
               }
-            }, ui)
+            }, rt)
           }))
         })]
       })
     }
 
-    function Ci(ii) {
+    function Rt(tt) {
       let {
-        name: ui,
-        src: Ui,
-        onPick: Ri
-      } = ii;
-      const [Wi, mi] = (0, ei.useState)(!1);
-      return (0, Fi.jsxs)(Di.e, {
+        name: rt,
+        src: Bt,
+        onPick: St
+      } = tt;
+      const [Nt, gt] = (0, kt.useState)(!1);
+      return (0, At.jsxs)(Ut.d, {
         as: "button",
         level: 2,
         surface: "tint",
         type: "button",
         className: "MapAddPickerMap",
-        ...(0, gi.h)(Ri, "pointerup"),
-        children: [(0, Fi.jsx)("span", {
+        ...(0, jt.e)(St, "pointerup"),
+        children: [(0, At.jsx)("span", {
           className: "MapAddPickerMapImage",
-          children: !Wi && (0, Fi.jsx)("img", {
+          children: !Nt && (0, At.jsx)("img", {
             alt: "",
-            src: Ui,
+            src: Bt,
             onError: () => {
-              mi(!0)
+              gt(!0)
             }
           })
-        }), (0, Fi.jsx)("span", {
+        }), (0, At.jsx)("span", {
           className: "MapAddPickerMapName",
-          children: ui
+          children: rt
         })]
       })
     }
 
-    function iu(ii) {
-      var ui;
+    function Et(tt) {
+      var rt;
       let {
-        addedBy: Ui
-      } = ii;
+        addedBy: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, qi.H)(), Ri = null === (ui = (0, Ti.j)("players").byId[Ui]) || void 0 === ui ? void 0 : ui.name, Wi = Ri ? ei("mapPick:addedBy", {
-        player: (0, ci.i)(Ri, yi.gameBridge.latest("hiddenPlayerNames"))
-      }) : ei("mapPick:addedTag");
-      return (0, Fi.jsxs)("span", {
+        t: kt
+      } = (0, Ot.B)(), St = null === (rt = (0, ht.h)("players").byId[Bt]) || void 0 === rt ? void 0 : rt.name, Nt = St ? kt("mapPick:addedBy", {
+        player: (0, ut.e)(St, Vt.gameBridge.latest("hiddenPlayerNames"))
+      }) : kt("mapPick:addedTag");
+      return (0, At.jsxs)("span", {
         className: "MapVoteCardAdded",
-        children: [(0, Fi.jsx)(Gi.e, {
+        children: [(0, At.jsx)(Yt.b, {
           name: "plus"
-        }), (0, Fi.jsx)("span", {
+        }), (0, At.jsx)("span", {
           className: "MapVoteCardAddedText",
-          children: Wi
+          children: Nt
         })]
       })
     }
-    var uu = Ui(65399);
-    const Uu = "mapVoteStrip",
-      eu = 8;
+    var tr = Bt(65293);
+    const rr = "mapVoteStrip",
+      Br = 8;
 
-    function Ru() {
-      const ii = (0, di.u)();
-      return 1 === ii.length && ii[0] === Uu && ((0, di.y)(Uu), !0)
+    function kr() {
+      const tt = (0, Zt.v)();
+      return 1 === tt.length && tt[0] === rr && ((0, Zt.z)(rr), !0)
     }
 
-    function Wu(ii) {
-      var ui, Ui, Ri, Pi, Zi;
+    function Sr(tt) {
+      var rt, Bt, St, nt, Mt;
       let {
-        maps: di,
-        myVoteWeight: Ti,
-        votes: ji,
-        imageDir: ni,
-        mutationLabel: Vi,
-        className: Hi,
-        mapAdd: fi
-      } = ii;
+        maps: Zt,
+        myVoteWeight: ht,
+        votes: bt,
+        imageDir: mt,
+        mutationLabel: yt,
+        className: Ft,
+        mapAdd: st
+      } = tt;
       const {
-        t: Ni
-      } = (0, qi.H)(), yi = Ti > 1, ci = (0, vi.d)(), oi = !yi && ci, [xi, Ji] = (0, ei.useState)(null), wi = (0, Yi.i)(ri.d, ji.getView()), {
-        isTouchScreen: Ci,
-        loadingOverlayVisible: iu
-      } = (0, Oi.j)(["isTouchScreen", "loadingOverlayVisible"]), eu = (0, ti.l)().length > 0, Wu = (0, uu.e)(xi, Ci), lu = function() {
-        const ii = !1,
-          [ui, Ui] = (0, ei.useState)(!0 === Ai);
-        return (0, ei.useEffect)((() => {
-          let ii = !0;
-          return (0, Ki.l)(ki.N, {
-            maxAgeMs: ai
-          }).catch((() => null)).then((ui => {
-            Ai = null !== ui && void 0 !== ui ? ui : Ai, ii && Ui(!0 === Ai)
+        t: Ct
+      } = (0, Ot.B)(), Vt = ht > 1, ut = (0, dt.e)(), Jt = !Vt && ut, [qt, Ht] = (0, kt.useState)(null), vt = (0, Kt.g)(Pt.b, bt.getView()), {
+        isTouchScreen: Rt,
+        loadingOverlayVisible: Et
+      } = (0, Qt.j)(["isTouchScreen", "loadingOverlayVisible"]), Br = (0, wt.m)().length > 0, Sr = (0, tr.g)(qt, Rt), gr = function() {
+        const tt = !1,
+          [rt, Bt] = (0, kt.useState)(!0 === lt);
+        return (0, kt.useEffect)((() => {
+          let tt = !0;
+          return (0, Tt.o)(ct.H, {
+            maxAgeMs: zt
+          }).catch((() => null)).then((rt => {
+            lt = null !== rt && void 0 !== rt ? rt : lt, tt && Bt(!0 === lt)
           })), () => {
-            ii = !1
+            tt = !1
           }
-        }), [ii]), ui
-      }(), Gu = bi(fi, ji, ni, lu), Iu = Mi(), vu = lu && null !== Iu && (null !== Gu.maps || Gu.adding);
-      ! function(ii) {
-        const ui = (0, ei.useRef)(!1);
-        (0, ei.useEffect)((() => {
-          ii && !ui.current && (ui.current = !0, (0, Ei.g)({
+        }), [tt]), rt
+      }(), Lr = et(st, bt, mt, gr), Yr = ot(), Dr = gr && null !== Yr && (null !== Lr.maps || Lr.adding);
+      ! function(tt) {
+        const rt = (0, kt.useRef)(!1);
+        (0, kt.useEffect)((() => {
+          tt && !rt.current && (rt.current = !0, (0, pt.g)({
             id: "map_vote.add_map_shown"
           }))
-        }), [ii])
-      }(vu && !Gu.adding && !wi.hidden && !iu && !eu);
-      const Su = (0, zi.c)(),
-        Pu = !Ci && !wi.hidden && !eu && !Su;
-      (0, Qi.b)(!0, Pu, Uu, !0);
-      const Du = Pu && !iu;
-      (0, ei.useEffect)((() => {
-        if (!Du) return;
-        const ii = ii => {
-          var ui;
-          ii.isTrusted && "mouse" === ii.pointerType && ii.target === (null === (ui = (0, si.jb)().gameRender()) || void 0 === ui ? void 0 : ui.canvas) && Ru() && ji.setHidden(!0)
+        }), [tt])
+      }(Dr && !Lr.adding && !vt.hidden && !Et && !Br);
+      const dr = (0, ft.e)(),
+        xr = !Rt && !vt.hidden && !Br && !dr;
+      (0, Wt.d)(!0, xr, rr, !0);
+      const nr = xr && !Et;
+      (0, kt.useEffect)((() => {
+        if (!nr) return;
+        const tt = tt => {
+          var rt;
+          tt.isTrusted && "mouse" === tt.pointerType && tt.target === (null === (rt = (0, Xt.rb)().gameRender()) || void 0 === rt ? void 0 : rt.canvas) && kr() && bt.setHidden(!0)
         };
-        return window.addEventListener("pointerdown", ii, {
+        return window.addEventListener("pointerdown", tt, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", ii, {
+          window.removeEventListener("pointerdown", tt, {
             capture: !0
           })
         }
-      }), [Du, ji]);
-      const Zu = oi && !iu;
-      (0, ei.useEffect)((() => {
-        Zu && (0, Si.d)()
-      }), [Zu]);
-      const Xu = null !== (ui = null !== (Ui = wi.pending) && void 0 !== Ui ? Ui : null === (Ri = di.find((ii => ii[6]))) || void 0 === Ri ? void 0 : Ri[0]) && void 0 !== ui ? ui : null,
-        Qu = null !== (Pi = null === (Zi = di.find((ii => ii[0] === Xu))) || void 0 === Zi ? void 0 : Zi[1]) && void 0 !== Pi ? Pi : null;
-      return iu ? null : wi.hidden ? (0, Fi.jsx)(li.g, {
-        children: (0, Fi.jsxs)(Di.e, {
+      }), [nr, bt]);
+      const Ur = Jt && !Et;
+      (0, kt.useEffect)((() => {
+        Ur && (0, xt.e)()
+      }), [Ur]);
+      const Mr = null !== (rt = null !== (Bt = vt.pending) && void 0 !== Bt ? Bt : null === (St = Zt.find((tt => tt[6]))) || void 0 === St ? void 0 : St[0]) && void 0 !== rt ? rt : null,
+        ir = null !== (nt = null === (Mt = Zt.find((tt => tt[0] === Mr))) || void 0 === Mt ? void 0 : Mt[1]) && void 0 !== nt ? nt : null;
+      return Et ? null : vt.hidden ? (0, At.jsx)(Lt.i, {
+        children: (0, At.jsxs)(Ut.d, {
           as: "button",
           level: 3,
           surface: "hud",
           type: "button",
           className: "MapVoteChip",
           "data-over-keys": "",
-          ...(0, gi.h)((() => {
-            ji.setHidden(!1)
+          ...(0, jt.e)((() => {
+            bt.setHidden(!1)
           }), "pointerup"),
-          children: [(0, Fi.jsx)("span", {
+          children: [(0, At.jsx)("span", {
             className: "MapVoteChipLabel",
-            children: Ni("clientGameLobby:mapVote")
-          }), (0, Fi.jsx)("span", {
+            children: Ct("clientGameLobby:mapVote")
+          }), (0, At.jsx)("span", {
             className: "MapVoteChipVote",
-            children: null !== Qu && void 0 !== Qu ? Qu : Ni("clientGameLobby:notVoted")
-          }), !Ci && (0, Fi.jsxs)("span", {
+            children: null !== ir && void 0 !== ir ? ir : Ct("clientGameLobby:notVoted")
+          }), !Rt && (0, At.jsxs)("span", {
             className: "MapVoteChipShop",
-            children: [Ni("clientGameLobby:voteInShop"), (0, Fi.jsx)(Xi.c, {
+            children: [Ct("clientGameLobby:voteInShop"), (0, At.jsx)(it.c, {
               noaAction: "OpenShop",
               padHidesKey: !0
             })]
-          }), (0, Fi.jsx)(Gi.e, {
+          }), (0, At.jsx)(Yt.b, {
             name: "angle-up"
           })]
         })
-      }) : (0, Fi.jsx)("div", {
-        className: Wi()("MapVoteOverlay", {
-          Touch: Ci
+      }) : (0, At.jsx)("div", {
+        className: Nt()("MapVoteOverlay", {
+          Touch: Rt
         }),
-        style: null === Wu ? void 0 : {
-          top: Wu.top,
-          height: Wu.bottom - Wu.top
+        style: null === Sr ? void 0 : {
+          top: Sr.top,
+          height: Sr.bottom - Sr.top
         },
-        children: (0, Fi.jsxs)(Di.e, {
+        children: (0, At.jsxs)(Ut.d, {
           level: 3,
           surface: "hud",
-          ref: Ji,
-          className: Wi()("MapVoteStrip", Hi, {
-            Touch: Ci
+          ref: Ht,
+          className: Nt()("MapVoteStrip", Ft, {
+            Touch: Rt
           }),
-          children: [(0, Fi.jsxs)("div", {
+          children: [(0, At.jsxs)("div", {
             className: "MapVoteHeader",
-            children: [(0, Fi.jsx)("span", {
+            children: [(0, At.jsx)("span", {
               className: "MapVoteTitle",
-              children: Ni("clientGameLobby:voteTitle")
-            }), (0, Fi.jsx)("span", {
+              children: Ct("clientGameLobby:voteTitle")
+            }), (0, At.jsx)("span", {
               className: "MapVoteHint",
-              children: Ni("clientGameLobby:voteHint")
-            }), oi && (0, Fi.jsx)(Ii.c, {
-              title: Ni("hyperMapVote:popupTitle"),
+              children: Ct("clientGameLobby:voteHint")
+            }), Jt && (0, At.jsx)(Dt.c, {
+              title: Ct("hyperMapVote:popupTitle"),
               compact: !0,
               analyticsClick: {
                 id: "map_vote.get_hyper",
@@ -734,481 +734,481 @@ export const modules = {
               },
               touchPressOn: "pointerup",
               onClick: () => {
-                (0, Si.b)("voteStrip")
+                (0, xt.d)("voteStrip")
               }
-            }), vu && (0, Fi.jsx)(Bi, {
-              adding: Gu.adding,
-              price: Iu,
+            }), Dr && (0, At.jsx)(It, {
+              adding: Lr.adding,
+              price: Yr,
               onOpen: () => {
-                Gu.adding || Gu.pressAdd()
+                Lr.adding || Lr.pressAdd()
               }
-            }), (0, Fi.jsxs)("button", {
+            }), (0, At.jsxs)("button", {
               type: "button",
               className: "MapVoteHide",
-              ...(0, gi.h)((() => {
-                ji.setHidden(!0)
+              ...(0, jt.e)((() => {
+                bt.setHidden(!0)
               }), "pointerup"),
-              children: [Ni("clientGameLobby:hide"), (0, Fi.jsx)(Gi.e, {
+              children: [Ct("clientGameLobby:hide"), (0, At.jsx)(Yt.b, {
                 name: "angle-down"
               })]
             })]
-          }), yi && (0, Fi.jsx)("div", {
+          }), Vt && (0, At.jsx)("div", {
             className: "MapVoteHyperLine",
-            children: Ni("hyperMapVote:yourVoteCounts")
-          }), Gu.pickerOpen && null !== Gu.maps && (0, Fi.jsx)(Li, {
-            maps: Gu.maps,
-            imageDir: ni,
-            onPick: Gu.buy,
-            onBack: Gu.pressBack
-          }), (0, Fi.jsx)("div", {
+            children: Ct("hyperMapVote:yourVoteCounts")
+          }), Lr.pickerOpen && null !== Lr.maps && (0, At.jsx)(Gt, {
+            maps: Lr.maps,
+            imageDir: mt,
+            onPick: Lr.buy,
+            onBack: Lr.pressBack
+          }), (0, At.jsx)("div", {
             className: "MapVoteCards",
-            hidden: Gu.pickerOpen,
+            hidden: Lr.pickerOpen,
             style: {
-              "--map-cards": di.length
+              "--map-cards": Zt.length
             },
-            children: di.map(((ii, ui) => (0, Fi.jsx)(mu, {
-              map: ii,
-              chance: (0, mi.o)(di, ui),
-              mine: Xu === ii[0],
-              onVote: ii => {
-                ji.vote(ii), Ru()
+            children: Zt.map(((tt, rt) => (0, At.jsx)(Nr, {
+              map: tt,
+              chance: (0, gt.q)(Zt, rt),
+              mine: Mr === tt[0],
+              onVote: tt => {
+                bt.vote(tt), kr()
               },
-              showHeads: !Ci,
-              imageDir: ni,
-              mutationLabel: Vi(ii[3]),
-              addShown: lu
-            }, ii[0])))
+              showHeads: !Rt,
+              imageDir: mt,
+              mutationLabel: yt(tt[3]),
+              addShown: gr
+            }, tt[0])))
           })]
         })
       })
     }
 
-    function mu(ii) {
+    function Nr(tt) {
       let {
-        map: ui,
-        chance: Ui,
-        mine: Ri,
-        onVote: mi,
-        showHeads: li,
-        imageDir: Ii,
-        mutationLabel: vi,
-        addShown: Si
-      } = ii;
+        map: rt,
+        chance: Bt,
+        mine: St,
+        onVote: gt,
+        showHeads: Lt,
+        imageDir: Dt,
+        mutationLabel: dt,
+        addShown: xt
+      } = tt;
       const {
-        t: Zi
-      } = (0, qi.H)(), [Xi, Qi, zi, , Yi, , , di, si, Oi] = ui, [ti, Ti] = (0, ei.useState)(!1);
-      return (0, Fi.jsxs)(Di.e, {
+        t: Mt
+      } = (0, Ot.B)(), [it, Wt, ft, , Kt, , , Zt, Xt, Qt] = rt, [wt, ht] = (0, kt.useState)(!1);
+      return (0, At.jsxs)(Ut.d, {
         as: "button",
         level: 2,
         surface: "tint",
         type: "button",
-        className: Wi()("MapVoteCard", {
-          Mine: Ri
+        className: Nt()("MapVoteCard", {
+          Mine: St
         }),
-        "aria-pressed": Ri,
-        ...(0, gi.h)((() => {
-          Ri || mi(Xi)
+        "aria-pressed": St,
+        ...(0, jt.e)((() => {
+          St || gt(it)
         }), "pointerup"),
-        children: [(0, Fi.jsxs)("div", {
+        children: [(0, At.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== si && (0, Fi.jsx)(Pi.b, {
+          children: [null !== Xt && (0, At.jsx)(nt.d, {
             game: {
-              schematicId: si
+              schematicId: Xt
             }
-          }), null === si && !ti && (0, Fi.jsx)("img", {
+          }), null === Xt && !wt && (0, At.jsx)("img", {
             alt: "",
-            src: `/textures/games/${Ii}/${zi}`,
+            src: `/textures/games/${Dt}/${ft}`,
             onError: () => {
-              Ti(!0)
+              ht(!0)
             }
-          }), Yi && (0, Fi.jsx)("span", {
+          }), Kt && (0, At.jsx)("span", {
             className: "MapVoteCardNew",
-            children: Zi("clientGameLobby:new")
-          }), Oi && Si && (0, Fi.jsx)(iu, {
-            addedBy: Oi
-          }), null !== vi && (0, Fi.jsx)("span", {
+            children: Mt("clientGameLobby:new")
+          }), Qt && xt && (0, At.jsx)(Et, {
+            addedBy: Qt
+          }), null !== dt && (0, At.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: vi
-          }), !Ri && (0, Fi.jsx)("span", {
+            children: dt
+          }), !St && (0, At.jsx)("span", {
             className: "MapVoteCardVoteLabel",
-            children: Zi("clientGameLobby:vote")
-          }), Ri && (0, Fi.jsx)("span", {
+            children: Mt("clientGameLobby:vote")
+          }), St && (0, At.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, Fi.jsx)(Gi.e, {
+            children: (0, At.jsx)(Yt.b, {
               name: "check"
             })
           })]
-        }), (0, Fi.jsxs)("div", {
+        }), (0, At.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, Fi.jsx)("span", {
+          children: [(0, At.jsx)("span", {
             className: "MapVoteCardName",
-            children: Qi
-          }), (0, Fi.jsxs)("span", {
+            children: Wt
+          }), (0, At.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [di.length, (0, Fi.jsx)(Gi.e, {
+            children: [Zt.length, (0, At.jsx)(Yt.b, {
               name: "user"
             })]
           })]
-        }), (0, Fi.jsx)("div", {
+        }), (0, At.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, Fi.jsx)("i", {
+          children: (0, At.jsx)("i", {
             style: {
-              width: `${Ui}%`
+              width: `${Bt}%`
             }
           })
-        }), (0, Fi.jsxs)("div", {
+        }), (0, At.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [li && (0, Fi.jsx)(lu, {
-            voters: di
-          }), (0, Fi.jsx)("span", {
+          children: [Lt && (0, At.jsx)(gr, {
+            voters: Zt
+          }), (0, At.jsx)("span", {
             className: "MapVoteCardChance",
-            children: Zi("clientGameLobby:chance", {
-              percent: Ui
+            children: Mt("clientGameLobby:chance", {
+              percent: Bt
             })
           })]
         })]
       })
     }
 
-    function lu(ii) {
+    function gr(tt) {
       let {
-        voters: ui
-      } = ii;
-      const Ui = (0, Ti.j)("players");
-      return (0, Fi.jsx)("span", {
+        voters: rt
+      } = tt;
+      const Bt = (0, ht.h)("players");
+      return (0, At.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: ui.slice(0, eu).map((ii => {
-          var ui;
-          const ei = null === (ui = Ui.byId[ii]) || void 0 === ui ? void 0 : ui.cosmetics;
-          return ei && (0, Fi.jsx)(Zi.b, {
-            cosmetics: ei
-          }, ii)
+        children: rt.slice(0, Br).map((tt => {
+          var rt;
+          const kt = null === (rt = Bt.byId[tt]) || void 0 === rt ? void 0 : rt.cosmetics;
+          return kt && (0, At.jsx)(Mt.c, {
+            cosmetics: kt
+          }, tt)
         }))
       })
     }
   },
-  65347: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      l: () => Di,
-      e: () => Xi,
-      i: () => Zi
+  65239: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      f: () => Ut,
+      d: () => it,
+      e: () => Mt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(1557),
-      li = Ui(1939),
-      Gi = Ui(7291),
-      Ii = Ui(8257),
-      vi = Ui(4573),
-      Si = Ui(65353),
-      Pi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1815),
+      gt = Bt(1540),
+      Lt = Bt(1902),
+      Yt = Bt(7135),
+      Dt = Bt(8204),
+      dt = Bt(4453),
+      xt = Bt(65246),
+      nt = Bt(1338);
 
-    function Di(ii) {
+    function Ut(tt) {
       let {
-        titleId: ui,
-        title: Ui,
-        meta: ei,
-        leading: Ii,
-        className: Si,
-        children: Di,
-        footer: Zi
-      } = ii;
-      return (0, Pi.jsx)(Gi.d, {
-        close: vi.m,
+        titleId: rt,
+        title: Bt,
+        meta: kt,
+        leading: Dt,
+        className: xt,
+        children: Ut,
+        footer: Mt
+      } = tt;
+      return (0, nt.jsx)(Yt.d, {
+        close: dt.r,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, Pi.jsxs)(mi.e, {
+        children: (0, nt.jsxs)(gt.d, {
           as: "section",
           level: 3,
           surface: "page",
-          className: Ri()("MatchBoard", Si),
+          className: St()("MatchBoard", xt),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": ui,
-          children: [(0, Pi.jsxs)("header", {
+          "aria-labelledby": rt,
+          children: [(0, nt.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [Ii, (0, Pi.jsxs)("h2", {
-              id: ui,
+            children: [Dt, (0, nt.jsxs)("h2", {
+              id: rt,
               className: "SmallTextBold",
-              children: [(0, Pi.jsx)(Wi.e, {
+              children: [(0, nt.jsx)(Nt.b, {
                 name: "list"
-              }), Ui]
-            }), (0, Pi.jsx)("div", {
+              }), Bt]
+            }), (0, nt.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: ei
-            }), (0, Pi.jsx)(li.h, {
+              children: kt
+            }), (0, nt.jsx)(Lt.k, {
               className: "MatchBoardClose",
-              onClick: vi.m
+              onClick: dt.r
             })]
-          }), (0, Pi.jsx)("div", {
+          }), (0, nt.jsx)("div", {
             className: "MatchBoardColumns",
-            children: Di
-          }), Zi && (0, Pi.jsx)("footer", {
+            children: Ut
+          }), Mt && (0, nt.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: Zi
+            children: Mt
           })]
         })
       })
     }
 
-    function Zi(ii) {
+    function Mt(tt) {
       let {
-        columns: ui,
-        teamStyle: Ui,
-        rows: ei,
-        getRowKey: Wi,
-        renderRow: li,
-        className: Gi,
-        card: vi = !1
-      } = ii;
-      const Si = (0, Pi.jsx)(Ii.e, {
-        className: Ri()("MatchBoardTable", {
-          Team: void 0 !== Ui
+        columns: rt,
+        teamStyle: Bt,
+        rows: kt,
+        getRowKey: Nt,
+        renderRow: Lt,
+        className: Yt,
+        card: dt = !1
+      } = tt;
+      const xt = (0, nt.jsx)(Dt.c, {
+        className: St()("MatchBoardTable", {
+          Team: void 0 !== Bt
         }),
-        columns: ui,
-        rows: ei,
-        getRowKey: Wi,
-        renderRow: li
+        columns: rt,
+        rows: kt,
+        getRowKey: Nt,
+        renderRow: Lt
       });
-      return vi ? (0, Pi.jsx)(mi.e, {
+      return dt ? (0, nt.jsx)(gt.d, {
         level: 2,
         surface: "content",
-        className: Ri()("MatchBoardColumn", Gi),
-        style: Ui,
-        children: Si
-      }) : (0, Pi.jsx)("div", {
-        className: Ri()("MatchBoardColumn", Gi),
-        style: Ui,
-        children: Si
+        className: St()("MatchBoardColumn", Yt),
+        style: Bt,
+        children: xt
+      }) : (0, nt.jsx)("div", {
+        className: St()("MatchBoardColumn", Yt),
+        style: Bt,
+        children: xt
       })
     }
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        playerId: ui,
-        name: Ui,
-        mine: ei,
-        dead: Wi,
-        values: mi,
-        lead: li,
-        note: Gi,
-        style: Ii
-      } = ii;
-      return (0, Pi.jsxs)("tr", {
-        className: Ri()({
-          Mine: ei,
-          Dead: Wi
+        playerId: rt,
+        name: Bt,
+        mine: kt,
+        dead: Nt,
+        values: gt,
+        lead: Lt,
+        note: Yt,
+        style: Dt
+      } = tt;
+      return (0, nt.jsxs)("tr", {
+        className: St()({
+          Mine: kt,
+          Dead: Nt
         }),
-        style: Ii,
-        children: [(0, Pi.jsx)("td", {
-          children: (0, Pi.jsxs)("span", {
+        style: Dt,
+        children: [(0, nt.jsx)("td", {
+          children: (0, nt.jsxs)("span", {
             className: "MatchBoardName",
-            children: [li, (0, Pi.jsx)(Si.e, {
-              playerId: ui
-            }), (0, Pi.jsx)("span", {
+            children: [Lt, (0, nt.jsx)(xt.d, {
+              playerId: rt
+            }), (0, nt.jsx)("span", {
               className: "MatchBoardNameText",
-              children: Ui
-            }), Gi && (0, Pi.jsx)("small", {
+              children: Bt
+            }), Yt && (0, nt.jsx)("small", {
               className: "MatchBoardNote",
-              children: Gi
+              children: Yt
             })]
           })
-        }), mi.map(((ii, ui) => (0, Pi.jsx)("td", {
-          children: ii
-        }, ui)))]
+        }), gt.map(((tt, rt) => (0, nt.jsx)("td", {
+          children: tt
+        }, rt)))]
       })
     }
   },
-  65441: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ii
+  65334: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(1366);
-    const li = 19,
-      Gi = 2 * Math.PI * li;
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1815),
+      gt = Bt(1338);
+    const Lt = 19,
+      Yt = 2 * Math.PI * Lt;
 
-    function Ii(ii) {
+    function Dt(tt) {
       let {
-        secondsLeft: ui,
-        totalSeconds: Ui,
-        done: ei,
-        className: Ii
-      } = ii;
-      const vi = Ui > 0 ? Math.min(1, ui / Ui) : 0;
-      return (0, mi.jsxs)("div", {
-        className: Ri()("MatchCountdownRing", Ii),
-        children: [(0, mi.jsxs)("svg", {
+        secondsLeft: rt,
+        totalSeconds: Bt,
+        done: kt,
+        className: Dt
+      } = tt;
+      const dt = Bt > 0 ? Math.min(1, rt / Bt) : 0;
+      return (0, gt.jsxs)("div", {
+        className: St()("MatchCountdownRing", Dt),
+        children: [(0, gt.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, mi.jsx)("circle", {
+          children: [(0, gt.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: li
-          }), (0, mi.jsx)("circle", {
+            r: Lt
+          }), (0, gt.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: li,
-            strokeDasharray: Gi,
-            strokeDashoffset: Gi * (1 - (ei ? 0 : vi))
+            r: Lt,
+            strokeDasharray: Yt,
+            strokeDashoffset: Yt * (1 - (kt ? 0 : dt))
           })]
-        }), (0, mi.jsxs)("b", {
+        }), (0, gt.jsxs)("b", {
           className: "FullyFancyText",
-          children: [ei && (0, mi.jsx)(Wi.e, {
+          children: [kt && (0, gt.jsx)(Nt.b, {
             name: "check"
-          }), !ei && ui]
+          }), !kt && rt]
         })]
       })
     }
   },
-  65435: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Gi
+  65327: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt
     });
-    var ei = Ui(1845),
-      Ri = Ui(1557),
-      Wi = Ui(65441),
-      mi = Ui(65353),
-      li = Ui(1366);
+    var kt = Bt(1815),
+      St = Bt(1540),
+      Nt = Bt(65334),
+      gt = Bt(65246),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        killerId: ui,
-        eyebrow: Ui,
-        title: Gi,
-        detail: Ii,
-        state: vi
-      } = ii;
-      return (0, li.jsxs)(Ri.e, {
+        killerId: rt,
+        eyebrow: Bt,
+        title: Yt,
+        detail: Dt,
+        state: dt
+      } = tt;
+      return (0, Lt.jsxs)(St.d, {
         level: 3,
         surface: "panel",
         className: "MatchDeathKiller",
-        children: [null !== ui && (0, li.jsx)("div", {
+        children: [null !== rt && (0, Lt.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, li.jsx)(mi.e, {
-            playerId: ui
+          children: (0, Lt.jsx)(gt.d, {
+            playerId: rt
           })
-        }), null === ui && (0, li.jsx)("div", {
+        }), null === rt && (0, Lt.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, li.jsx)(ei.e, {
+          children: (0, Lt.jsx)(kt.b, {
             name: "skull"
           })
-        }), (0, li.jsxs)("div", {
+        }), (0, Lt.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [Ui && (0, li.jsx)("div", {
+          children: [Bt && (0, Lt.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: Ui
-          }), (0, li.jsx)("div", {
+            children: Bt
+          }), (0, Lt.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: Gi
-          }), Ii && (0, li.jsx)("div", {
+            children: Yt
+          }), Dt && (0, Lt.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: Ii
+            children: Dt
           })]
-        }), (0, li.jsx)(Wi.b, {
-          secondsLeft: vi.secondsLeft,
-          totalSeconds: vi.totalSeconds,
-          done: vi.alive || vi.secondsLeft <= 0
+        }), (0, Lt.jsx)(Nt.e, {
+          secondsLeft: dt.secondsLeft,
+          totalSeconds: dt.totalSeconds,
+          done: dt.alive || dt.secondsLeft <= 0
         })]
       })
     }
   },
-  65430: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  65321: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt
     });
-    var ei = Ui(80),
-      Ri = Ui(4573);
+    var kt = Bt(69),
+      St = Bt(4453);
 
-    function Wi(ii) {
-      (0, ei.useEffect)((() => {
-        if (!ii) return;
-        const ui = (0, Ri.B)(Ri.w);
+    function Nt(tt) {
+      (0, kt.useEffect)((() => {
+        if (!tt) return;
+        const rt = (0, St.J)(St.F);
         return () => {
-          ui(), (0, Ri.i)()
+          rt(), (0, St.p)()
         }
-      }), [ii])
+      }), [tt])
     }
   },
-  65423: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi,
-      f: () => mi
+  65315: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt,
+      i: () => gt
     });
-    var ei = Ui(80);
-    const Ri = 3e3;
+    var kt = Bt(69);
+    const St = 3e3;
 
-    function Wi(ii, ui) {
-      return ii >= ui - Ri
+    function Nt(tt, rt) {
+      return tt >= rt - St
     }
 
-    function mi(ii, ui) {
-      var Ui;
-      const Ri = (0, ei.useRef)(performance.now()),
-        mi = (0, ei.useRef)(ui);
-      !ui && mi.current && (Ri.current = performance.now()), mi.current = ui;
-      const li = (0, ei.useRef)(null);
-      return ii && Wi(ii.at, Ri.current) && (li.current = {
-        diedAt: Ri.current,
-        wire: ii.wire
-      }), (null === (Ui = li.current) || void 0 === Ui ? void 0 : Ui.diedAt) === Ri.current ? li.current.wire : null
+    function gt(tt, rt) {
+      var Bt;
+      const St = (0, kt.useRef)(performance.now()),
+        gt = (0, kt.useRef)(rt);
+      !rt && gt.current && (St.current = performance.now()), gt.current = rt;
+      const Lt = (0, kt.useRef)(null);
+      return tt && Nt(tt.at, St.current) && (Lt.current = {
+        diedAt: St.current,
+        wire: tt.wire
+      }), (null === (Bt = Lt.current) || void 0 === Bt ? void 0 : Bt.diedAt) === St.current ? Lt.current.wire : null
     }
   },
-  65415: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  65301: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt
     });
-    var ei = Ui(65394);
-    const Ri = {
+    var kt = Bt(65286);
+    const St = {
       offsetVar: "--clientGameKillfeedOffset",
       gapRem: .3,
       find: () => document.querySelector(".InGameUi .Killfeed")
     };
 
-    function Wi(ii, ui) {
-      (0, ei.b)(null === ui ? null : ii, ui, Ri)
+    function Nt(tt, rt) {
+      (0, kt.d)(null === rt ? null : tt, rt, St)
     }
   },
-  65420: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  65309: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St
     });
-    var ei = Ui(80);
+    var kt = Bt(69);
 
-    function Ri(ii) {
-      const [ui, Ui] = (0, ei.useReducer)((ii => ii + 1), 0);
-      (0, ei.useEffect)((() => {
-        const ui = ii - performance.now();
-        if (0 === ii || ui <= 0) return;
-        const ei = window.setTimeout(Ui, Math.ceil(ui));
+    function St(tt) {
+      const [rt, Bt] = (0, kt.useReducer)((tt => tt + 1), 0);
+      (0, kt.useEffect)((() => {
+        const rt = tt - performance.now();
+        if (0 === tt || rt <= 0) return;
+        const kt = window.setTimeout(Bt, Math.ceil(rt));
         return () => {
-          window.clearTimeout(ei)
+          window.clearTimeout(kt)
         }
-      }), [ii, ui])
+      }), [tt, rt])
     }
   },
-  65339: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li,
-      f: () => Wi,
-      h: () => mi,
-      l: () => ei,
-      o: () => Ri
+  65233: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Lt,
+      g: () => Nt,
+      j: () => gt,
+      n: () => kt,
+      q: () => St
     });
-    const ei = "lobbyMapVote";
+    const kt = "lobbyMapVote";
 
-    function Ri(ii, ui) {
-      const Ui = ii.reduce(((ii, ui) => ii + ui[5]), 0);
-      return 0 === Ui ? 0 === ii.length ? 0 : Math.round(100 / ii.length) : Math.round(ii[ui][5] / Ui * 100)
+    function St(tt, rt) {
+      const Bt = tt.reduce(((tt, rt) => tt + rt[5]), 0);
+      return 0 === Bt ? 0 === tt.length ? 0 : Math.round(100 / tt.length) : Math.round(tt[rt][5] / Bt * 100)
     }
-    const Wi = "lobbyMapAdd",
-      mi = "lobbyMapAddShown",
-      li = "addMapToVote"
+    const Nt = "lobbyMapAdd",
+      gt = "lobbyMapAddShown",
+      Lt = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

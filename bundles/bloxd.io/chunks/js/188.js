@@ -1,173 +1,173 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  10378: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => si
+  10383: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Xt
     });
-    var ei = Ui(80),
-      Ri = Ui(2020),
-      Wi = Ui(2616),
-      mi = Ui(1329),
-      li = Ui(1470),
-      Gi = Ui(1845),
-      Ii = Ui(1956),
-      vi = Ui(2013),
-      Si = Ui(1939),
-      Pi = Ui(1397),
-      Di = Ui(5203),
-      Zi = Ui(10382),
-      Xi = Ui(10504),
-      Qi = Ui(7832),
-      zi = Ui(10507),
-      Yi = Ui(10492),
-      di = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1989),
+      Nt = Bt(2571),
+      gt = Bt(1316),
+      Lt = Bt(1452),
+      Yt = Bt(1815),
+      Dt = Bt(1912),
+      dt = Bt(1977),
+      xt = Bt(1902),
+      nt = Bt(1366),
+      Ut = Bt(5086),
+      Mt = Bt(10386),
+      it = Bt(10505),
+      Wt = Bt(7783),
+      ft = Bt(10510),
+      Kt = Bt(10495),
+      Zt = Bt(1338);
 
-    function si() {
-      var ii;
+    function Xt() {
+      var tt;
       const {
-        t: ui
-      } = (0, li.H)(), Ui = (0, vi.useNavigatePreserveSearch)(), si = (0, Ri.x)(), {
-        urlId: Oi = ""
-      } = (0, Ri.C)(), {
-        userContext: ti,
-        isUserContextUpdating: Ti
-      } = (0, Pi.d)(), [qi, gi] = (0, ei.useState)({
+        t: rt
+      } = (0, Lt.B)(), Bt = (0, dt.useNavigatePreserveSearch)(), Xt = (0, St.q)(), {
+        urlId: Qt = ""
+      } = (0, St.x)(), {
+        userContext: wt,
+        isUserContextUpdating: ht
+      } = (0, nt.e)(), [Ot, jt] = (0, kt.useState)({
         status: "loading"
-      }), [ri, ki] = (0, ei.useState)(0), [ji] = (0, ei.useState)(Date.now);
-      (0, ei.useEffect)((() => {
-        Wi.gameBridge.send("leaveGame", {
+      }), [Pt, ct] = (0, kt.useState)(0), [bt] = (0, kt.useState)(Date.now);
+      (0, kt.useEffect)((() => {
+        Nt.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), mi.h.close({
+        }), gt.g.close({
           gameState: "landingPage"
         })
-      }), [si.key]), (0, ei.useEffect)((() => {
-        if (Ti) return;
-        let ii = !1;
-        return gi({
+      }), [Xt.key]), (0, kt.useEffect)((() => {
+        if (ht) return;
+        let tt = !1;
+        return jt({
           status: "loading"
-        }), Di.d.get(ti, {
-          urlId: Oi
-        }).then((ui => {
-          ii || gi({
+        }), Ut.b.get(wt, {
+          urlId: Qt
+        }).then((rt => {
+          tt || jt({
             status: "loaded",
-            profile: ui
+            profile: rt
           })
-        }), (ui => {
-          console.warn("Failed to load the profile of a Match history page", ui), ii || gi({
+        }), (rt => {
+          console.warn("Failed to load the profile of a Match history page", rt), tt || jt({
             status: "failed"
           })
         })), () => {
-          ii = !0
+          tt = !0
         }
-      }), [Oi, ti, Ti, ri]);
-      const ni = "loaded" !== qi.status || Ti ? null : qi.profile,
-        Vi = null !== (ii = null === ni || void 0 === ni ? void 0 : ni.player.name) && void 0 !== ii ? ii : null,
-        Hi = null !== Vi && ti.getPlayerName().toLowerCase() === Vi.toLowerCase(),
-        Ei = (0, ei.useMemo)((() => null === Vi ? null : (0, zi.d)(ti, {
-          urlId: Oi
-        }, Hi)), [Vi, Oi, ti, Hi]),
-        fi = (0, Qi.h)(si.pathname);
-      return (0, di.jsxs)(Xi.e, {
-        title: ui("matchHistory:title"),
-        owner: null === Vi || Hi ? null : Vi,
+      }), [Qt, wt, ht, Pt]);
+      const mt = "loaded" !== Ot.status || ht ? null : Ot.profile,
+        yt = null !== (tt = null === mt || void 0 === mt ? void 0 : mt.player.name) && void 0 !== tt ? tt : null,
+        Ft = null !== yt && wt.getPlayerName().toLowerCase() === yt.toLowerCase(),
+        pt = (0, kt.useMemo)((() => null === yt ? null : (0, ft.c)(wt, {
+          urlId: Qt
+        }, Ft)), [yt, Qt, wt, Ft]),
+        st = (0, Wt.k)(Xt.pathname);
+      return (0, Zt.jsxs)(it.g, {
+        title: rt("matchHistory:title"),
+        owner: null === yt || Ft ? null : yt,
         goBack: () => {
-          const ii = (0, vi.getPreviousLocation)();
-          Ti ? (0, vi.navigateToHomePage)() : null === ii || ii.startsWith("/play") ? Ui(fi) : Ui(-1)
+          const tt = (0, dt.getPreviousLocation)();
+          ht ? (0, dt.navigateToHomePage)() : null === tt || tt.startsWith("/play") ? Bt(st) : Bt(-1)
         },
-        children: ["failed" === qi.status && (0, di.jsxs)(Xi.c, {
-          children: [(0, di.jsx)(Gi.e, {
+        children: ["failed" === Ot.status && (0, Zt.jsxs)(it.c, {
+          children: [(0, Zt.jsx)(Yt.b, {
             name: "face-dizzy"
-          }), (0, di.jsx)("div", {
-            children: ui("matchHistory:loadFailed")
-          }), (0, di.jsx)(Si.e, {
+          }), (0, Zt.jsx)("div", {
+            children: rt("matchHistory:loadFailed")
+          }), (0, Zt.jsx)(xt.g, {
             onClick: () => {
-              ki(ri + 1)
+              ct(Pt + 1)
             },
-            children: ui("general:tryAgain")
+            children: rt("general:tryAgain")
           })]
-        }), "failed" !== qi.status && (null === Vi || null === Ei) && (0, di.jsx)(Xi.c, {
-          children: (0, di.jsx)(Ii.e, {})
-        }), null !== Vi && null !== Ei && (0, di.jsx)(Yi.c, {
-          texts: (0, Zi.d)(ui, Vi, Hi),
-          source: Ei,
-          now: ji,
-          onOpen: ii => {
-            null !== Vi && null !== Ei && (0, Zi.f)({
-              name: Vi,
-              isOwnProfile: Hi,
-              source: Ei,
+        }), "failed" !== Ot.status && (null === yt || null === pt) && (0, Zt.jsx)(it.c, {
+          children: (0, Zt.jsx)(Dt.c, {})
+        }), null !== yt && null !== pt && (0, Zt.jsx)(Kt.d, {
+          texts: (0, Mt.d)(rt, yt, Ft),
+          source: pt,
+          now: bt,
+          onOpen: tt => {
+            null !== yt && null !== pt && (0, Mt.g)({
+              name: yt,
+              isOwnProfile: Ft,
+              source: pt,
               start: {
                 kind: "match",
-                entry: ii
+                entry: tt
               },
-              goTo: Ui
+              goTo: Bt
             })
           }
-        }, `${Oi}:${String(Hi)}`)]
+        }, `${Qt}:${String(Ft)}`)]
       })
     }
   },
-  10504: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      c: () => Ii
+  10505: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      g: () => Yt,
+      c: () => Dt
     });
-    var ei = Ui(7820),
-      Ri = Ui(1470),
-      Wi = Ui(1939),
-      mi = Ui(7315),
-      li = Ui(1366);
+    var kt = Bt(7762),
+      St = Bt(1452),
+      Nt = Bt(1902),
+      gt = Bt(7174),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        title: ui,
-        owner: Ui,
-        goBack: Gi,
-        children: Ii
-      } = ii;
+        title: rt,
+        owner: Bt,
+        goBack: Yt,
+        children: Dt
+      } = tt;
       const {
-        t: vi
-      } = (0, Ri.H)();
-      return (0, mi.d)(Gi), (0, li.jsxs)("div", {
+        t: dt
+      } = (0, St.B)();
+      return (0, gt.e)(Yt), (0, Lt.jsxs)("div", {
         className: "MatchListPage",
-        children: [(0, li.jsx)("div", {
+        children: [(0, Lt.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, li.jsx)("div", {
+          children: (0, Lt.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${ei})`
+              backgroundImage: `url(${kt})`
             }
           })
-        }), (0, li.jsx)("div", {
+        }), (0, Lt.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, li.jsx)(Wi.b, {
-            onClick: Gi,
-            children: vi("general:back")
+          children: (0, Lt.jsx)(Nt.e, {
+            onClick: Yt,
+            children: dt("general:back")
           })
-        }), (0, li.jsxs)("div", {
+        }), (0, Lt.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, li.jsxs)("h1", {
+          children: [(0, Lt.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [ui, null !== Ui && (0, li.jsx)("span", {
+            children: [rt, null !== Bt && (0, Lt.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: Ui
+              children: Bt
             })]
-          }), Ii]
+          }), Dt]
         })]
       })
     }
 
-    function Ii(ii) {
+    function Dt(tt) {
       let {
-        children: ui
-      } = ii;
-      return (0, li.jsx)("div", {
+        children: rt
+      } = tt;
+      return (0, Lt.jsx)("div", {
         className: "MatchListPageMessage",
-        children: ui
+        children: rt
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

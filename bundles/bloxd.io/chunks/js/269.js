@@ -1,44 +1,44 @@
 export const id = 269;
 export const ids = [269, 270];
 export const modules = {
-  38931: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      logProfilePictureLayerFailure: () => Wi
+  38993: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      logProfilePictureLayerFailure: () => Nt
     });
-    var ei = Ui(1612),
-      Ri = Ui(38940);
+    var kt = Bt(1595),
+      St = Bt(39001);
 
-    function Wi(ii, ui, Ui, Wi) {
-      (0, ei.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function Nt(tt, rt, Bt, Nt) {
+      (0, kt.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: ii,
-        src: ui,
-        outcome: Ui,
-        failures: String(Wi),
-        ...(0, Ri.deviceLogFields)()
+        layer: tt,
+        src: rt,
+        outcome: Bt,
+        failures: String(Nt),
+        ...(0, St.deviceLogFields)()
       })
     }
   },
-  38940: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      deviceLogFields: () => mi
+  39001: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      deviceLogFields: () => gt
     });
-    var ei = Ui(3137),
-      Ri = Ui(966);
+    var kt = Bt(3094),
+      St = Bt(969);
 
-    function Wi(ii) {
-      return "number" === typeof ii && Number.isFinite(ii) && ii > 0 ? String(ii) : "unknown"
+    function Nt(tt) {
+      return "number" === typeof tt && Number.isFinite(tt) && tt > 0 ? String(tt) : "unknown"
     }
 
-    function mi() {
-      var ii;
+    function gt() {
+      var tt;
       return {
-        gpu: null !== (ii = (0, Ri.t)()) && void 0 !== ii ? ii : "unknown",
-        deviceMemory: Wi((0, ei.r)()),
-        cores: Wi(navigator.hardwareConcurrency)
+        gpu: null !== (tt = (0, St.x)()) && void 0 !== tt ? tt : "unknown",
+        deviceMemory: Nt((0, kt.r)()),
+        cores: Nt(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

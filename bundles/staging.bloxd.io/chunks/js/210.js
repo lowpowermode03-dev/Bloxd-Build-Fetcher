@@ -1,432 +1,432 @@
 export const id = 210;
 export const ids = [210];
 export const modules = {
-  13396: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li
+  13313: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Lt
     });
-    var ei = Ui(22),
-      Ri = Ui(1470),
-      Wi = Ui(10690),
-      mi = Ui(1366);
+    var kt = Bt(13),
+      St = Bt(1452),
+      Nt = Bt(10678),
+      gt = Bt(1338);
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        note: ui
-      } = ii;
+        note: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Ri.H)(), {
-        clientEscMenuOptions: li
-      } = (0, ei.j)(["clientEscMenuOptions"]);
-      return (0, mi.jsx)(Wi.d, {
-        label: Ui("touchSettings:actionButtons"),
-        checked: li.touchActionButtons,
-        onClick: ii => {
-          ei.c.setClientEscMenuOptions({
-            touchActionButtons: ii
+        t: Bt
+      } = (0, St.B)(), {
+        clientEscMenuOptions: Lt
+      } = (0, kt.j)(["clientEscMenuOptions"]);
+      return (0, gt.jsx)(Nt.c, {
+        label: Bt("touchSettings:actionButtons"),
+        checked: Lt.touchActionButtons,
+        onClick: tt => {
+          kt.e.setClientEscMenuOptions({
+            touchActionButtons: tt
           })
         },
-        circleInfoText: Ui("touchSettings:actionButtonsInfo"),
-        note: ui
+        circleInfoText: Bt("touchSettings:actionButtonsInfo"),
+        note: rt
       })
     }
   },
-  13386: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ve,
-      d: () => Ie
+  13303: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Dk,
+      e: () => Yk
     });
-    var ei = Ui(1470),
-      Ri = Ui(80),
-      Wi = Ui(2591),
-      mi = Ui(2593),
-      li = Ui(1320),
-      Gi = Ui.n(li),
-      Ii = Ui(1557),
-      vi = Ui(1939),
-      Si = Ui(22),
-      Pi = Ui(121),
-      Di = Ui(785),
-      Zi = Ui(10690),
-      Xi = Ui(4538),
-      Qi = Ui(2595),
-      zi = Ui(2603),
-      Yi = Ui(13388),
-      di = Ui(13396),
-      si = Ui(476),
-      Oi = Ui(1366);
-    const ti = {
+    var kt = Bt(1452),
+      St = Bt(69),
+      Nt = Bt(2542),
+      gt = Bt(2544),
+      Lt = Bt(1313),
+      Yt = Bt.n(Lt),
+      Dt = Bt(1540),
+      dt = Bt(1902),
+      xt = Bt(13),
+      nt = Bt(112),
+      Ut = Bt(811),
+      Mt = Bt(10678),
+      it = Bt(4414),
+      Wt = Bt(2550),
+      ft = Bt(2556),
+      Kt = Bt(13310),
+      Zt = Bt(13313),
+      Xt = Bt(471),
+      Qt = Bt(1338);
+    const wt = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
 
-    function Ti() {
+    function ht() {
       const {
-        t: ii
-      } = (0, ei.H)(), {
-        joystickMode: ui,
-        touchSpeedCurve: Ui,
-        autorun: Ri,
-        jumpLock: Wi,
-        touchEdgeGuard: mi
-      } = (0, Si.j)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, Oi.jsxs)(Oi.Fragment, {
-        children: [(0, Oi.jsx)(Zi.f, {
-          label: ii("settingsMenu:joystick"),
-          options: si.ec.map((ui => ({
-            value: ui,
-            label: ii(ti[ui])
+        t: tt
+      } = (0, kt.B)(), {
+        joystickMode: rt,
+        touchSpeedCurve: Bt,
+        autorun: St,
+        jumpLock: Nt,
+        touchEdgeGuard: gt
+      } = (0, xt.j)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, Qt.jsxs)(Qt.Fragment, {
+        children: [(0, Qt.jsx)(Mt.e, {
+          label: tt("settingsMenu:joystick"),
+          options: Xt._b.map((rt => ({
+            value: rt,
+            label: tt(wt[rt])
           }))),
-          value: ui,
-          onChange: ii => {
-            Si.c.setClientEscMenuOptions({
-              joystickMode: ii
+          value: rt,
+          onChange: tt => {
+            xt.e.setClientEscMenuOptions({
+              joystickMode: tt
             })
           },
-          circleInfoText: ii("settingsMenu:joystickInfo")
-        }), (0, Oi.jsx)(Zi.d, {
-          label: ii("settingsMenu:preciseWalking"),
-          checked: Ui,
-          onClick: ii => {
-            Si.c.setClientEscMenuOptions({
-              touchSpeedCurve: ii
+          circleInfoText: tt("settingsMenu:joystickInfo")
+        }), (0, Qt.jsx)(Mt.c, {
+          label: tt("settingsMenu:preciseWalking"),
+          checked: Bt,
+          onClick: tt => {
+            xt.e.setClientEscMenuOptions({
+              touchSpeedCurve: tt
             })
           },
-          circleInfoText: ii("settingsMenu:preciseWalkingInfo")
-        }), (0, Oi.jsx)(Zi.d, {
-          label: ii("settingsMenu:autoRun"),
-          checked: Ri,
-          onClick: ii => {
-            Si.c.setClientEscMenuOptions({
-              autorun: ii
+          circleInfoText: tt("settingsMenu:preciseWalkingInfo")
+        }), (0, Qt.jsx)(Mt.c, {
+          label: tt("settingsMenu:autoRun"),
+          checked: St,
+          onClick: tt => {
+            xt.e.setClientEscMenuOptions({
+              autorun: tt
             })
           },
-          circleInfoText: ii("settingsMenu:autoRunInfo")
-        }), (0, Oi.jsx)(Zi.d, {
-          label: ii("settingsMenu:jumpLock"),
-          checked: Wi,
-          onClick: ii => {
-            Si.c.setClientEscMenuOptions({
-              jumpLock: ii
+          circleInfoText: tt("settingsMenu:autoRunInfo")
+        }), (0, Qt.jsx)(Mt.c, {
+          label: tt("settingsMenu:jumpLock"),
+          checked: Nt,
+          onClick: tt => {
+            xt.e.setClientEscMenuOptions({
+              jumpLock: tt
             })
           },
-          circleInfoText: ii("settingsMenu:jumpLockInfo")
-        }), (0, Oi.jsx)(Zi.d, {
-          label: ii("touchSettings:stopAtEdges"),
-          checked: mi,
-          onClick: ii => {
-            Si.c.setClientEscMenuOptions({
-              touchEdgeGuard: ii
+          circleInfoText: tt("settingsMenu:jumpLockInfo")
+        }), (0, Qt.jsx)(Mt.c, {
+          label: tt("touchSettings:stopAtEdges"),
+          checked: gt,
+          onClick: tt => {
+            xt.e.setClientEscMenuOptions({
+              touchEdgeGuard: tt
             })
           },
-          circleInfoText: ii("touchSettings:stopAtEdgesInfo")
+          circleInfoText: tt("touchSettings:stopAtEdgesInfo")
         })]
       })
     }
-    var qi = Ui(1970),
-      gi = Ui(13400),
-      ri = Ui(4604),
-      ki = Ui(4677);
+    var Ot = Bt(1938),
+      jt = Bt(13322),
+      Pt = Bt(4487),
+      ct = Bt(4565);
 
-    function ji() {
+    function bt() {
       const {
-        t: ii
-      } = (0, ei.H)(), {
-        gameState: ui
-      } = (0, Si.j)(["gameState"]), Ui = (0, gi.m)((0, Xi.o)("runningSpeed"), (0, Xi.o)("walkingSpeed")), Ri = !(0, ri.E)((0, ki.h)().hudElements, "sprint");
-      return "inGame" !== ui || Ui ? (0, Oi.jsx)(Zi.d, {
-        label: ii("touchSettings:sprintKey"),
-        checked: Ri,
-        onClick: ii => {
-          (0, ri.hb)("sprint", !ii), (0, qi.reportAnalyticsClick)({
+        t: tt
+      } = (0, kt.B)(), {
+        gameState: rt
+      } = (0, xt.j)(["gameState"]), Bt = (0, jt.i)((0, it.n)("runningSpeed"), (0, it.n)("walkingSpeed")), St = !(0, Pt.z)((0, ct.e)().hudElements, "sprint");
+      return "inGame" !== rt || Bt ? (0, Qt.jsx)(Mt.c, {
+        label: tt("touchSettings:sprintKey"),
+        checked: St,
+        onClick: tt => {
+          (0, Pt.mb)("sprint", !tt), (0, Ot.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: ii ? "show" : "hide"
+            value: tt ? "show" : "hide"
           })
         },
-        circleInfoText: ii("touchSettings:sprintKeyInfo")
+        circleInfoText: tt("touchSettings:sprintKeyInfo")
       }) : null
     }
-    var ni = Ui(13405);
+    var mt = Bt(13329);
 
-    function Vi() {
+    function yt() {
       const {
-        t: ii
-      } = (0, ei.H)(), {
-        clientEscMenuOptions: ui
-      } = (0, Si.j)(["clientEscMenuOptions"]);
-      return (0, ni.d)() ? (0, Oi.jsx)(Zi.d, {
-        label: ii("settingsMenu:vibration"),
-        checked: ui.vibration,
-        onClick: ii => {
-          Si.c.setClientEscMenuOptions({
-            vibration: ii
+        t: tt
+      } = (0, kt.B)(), {
+        clientEscMenuOptions: rt
+      } = (0, xt.j)(["clientEscMenuOptions"]);
+      return (0, mt.e)() ? (0, Qt.jsx)(Mt.c, {
+        label: tt("settingsMenu:vibration"),
+        checked: rt.vibration,
+        onClick: tt => {
+          xt.e.setClientEscMenuOptions({
+            vibration: tt
           })
         },
-        circleInfoText: ii("settingsMenu:vibrationInfo")
+        circleInfoText: tt("settingsMenu:vibrationInfo")
       }) : null
     }
-    var Hi = Ui(96),
-      Ei = Ui(13410),
-      fi = Ui(1845),
-      Ni = Ui(1807),
-      yi = Ui(1881),
-      Ki = Ui(7947);
+    var Ft = Bt(91),
+      pt = Bt(13336),
+      st = Bt(1815),
+      Ct = Bt(1784),
+      Vt = Bt(1841),
+      Tt = Bt(7913);
 
-    function ci(ii) {
+    function ut(tt) {
       let {
-        className: ui,
-        keepPlace: Ui
-      } = ii;
-      return Ui ? (0, Oi.jsx)("div", {
-        className: Gi()(ui, "Placeholder")
+        className: rt,
+        keepPlace: Bt
+      } = tt;
+      return Bt ? (0, Qt.jsx)("div", {
+        className: Yt()(rt, "Placeholder")
       }) : null
     }
 
-    function oi(ii) {
+    function Jt(tt) {
       let {
-        id: ui,
-        elements: Ui,
-        actionButtons: Ri,
-        keyNames: Wi,
-        className: mi,
-        keepPlace: li,
-        onHidden: Gi
-      } = ii;
+        id: rt,
+        elements: Bt,
+        actionButtons: St,
+        keyNames: Nt,
+        className: gt,
+        keepPlace: Lt,
+        onHidden: Yt
+      } = tt;
       const {
-        t: Ii
-      } = (0, ei.H)();
-      if (!Ki.f[ui].hide) return (0, Oi.jsx)(ci, {
-        className: mi,
-        keepPlace: li
+        t: Dt
+      } = (0, kt.B)();
+      if (!Tt.j[rt].hide) return (0, Qt.jsx)(ut, {
+        className: gt,
+        keepPlace: Lt
       });
-      const Si = (0, ri.E)(Ui, ui);
-      return (0, Oi.jsx)(vi.U, {
-        className: mi,
-        ariaLabel: Ii(Si ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, Ki.w)(ui, Ri, Ii, Wi)
+      const xt = (0, Pt.z)(Bt, rt);
+      return (0, Qt.jsx)(dt.X, {
+        className: gt,
+        ariaLabel: Dt(xt ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, Tt.y)(rt, St, Dt, Nt)
         }),
-        pressed: !Si,
+        pressed: !xt,
         onClick: () => {
-          Gi(ui, !Si)
+          Yt(rt, !xt)
         },
-        children: (0, Oi.jsx)(fi.e, {
-          name: Si ? "eye-slash" : "eye"
+        children: (0, Qt.jsx)(st.b, {
+          name: xt ? "eye-slash" : "eye"
         })
       })
     }
 
-    function Fi(ii) {
-      var ui, Ui;
+    function At(tt) {
+      var rt, Bt;
       let {
-        id: Ri,
-        elements: Wi,
-        actionButtons: mi,
-        keyNames: li,
-        className: Gi,
-        keepPlace: Ii,
-        onlyWhenMoved: Si,
-        locked: Pi,
-        sizeOnly: Di = !1,
-        onReset: Zi
-      } = ii;
+        id: St,
+        elements: Nt,
+        actionButtons: gt,
+        keyNames: Lt,
+        className: Yt,
+        keepPlace: Dt,
+        onlyWhenMoved: xt,
+        locked: nt,
+        sizeOnly: Ut = !1,
+        onReset: Mt
+      } = tt;
       const {
-        t: Xi
-      } = (0, ei.H)(), Qi = Di ? 1 === (null !== (ui = null === (Ui = Wi[Ri]) || void 0 === Ui ? void 0 : Ui[2]) && void 0 !== ui ? ui : 1) : (0, ri.T)(Wi[Ri]);
-      return Si && Qi ? (0, Oi.jsx)(ci, {
-        className: Gi,
-        keepPlace: Ii
-      }) : (0, Oi.jsx)(vi.U, {
-        className: Gi,
-        disabled: Qi || Pi,
-        ariaLabel: Xi("hudLayout:resetElement", {
-          name: (0, Ki.w)(Ri, mi, Xi, li)
+        t: it
+      } = (0, kt.B)(), Wt = Ut ? 1 === (null !== (rt = null === (Bt = Nt[St]) || void 0 === Bt ? void 0 : Bt[2]) && void 0 !== rt ? rt : 1) : (0, Pt.T)(Nt[St]);
+      return xt && Wt ? (0, Qt.jsx)(ut, {
+        className: Yt,
+        keepPlace: Dt
+      }) : (0, Qt.jsx)(dt.X, {
+        className: Yt,
+        disabled: Wt || nt,
+        ariaLabel: it("hudLayout:resetElement", {
+          name: (0, Tt.y)(St, gt, it, Lt)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: Ri
+          value: St
         },
-        onClick: ii => {
-          Si && Ai(ii.currentTarget), Zi(Ri)
+        onClick: tt => {
+          xt && lt(tt.currentTarget), Mt(St)
         },
-        children: (0, Oi.jsx)(fi.e, {
+        children: (0, Qt.jsx)(st.b, {
           name: "rotate-left"
         })
       })
     }
 
-    function xi(ii) {
+    function qt(tt) {
       let {
-        id: ui,
-        actionButtons: Ui,
-        keyNames: Ri,
-        className: Wi,
-        keepPlace: mi,
-        locked: li,
-        lockable: Gi,
-        onLocked: Ii
-      } = ii;
+        id: rt,
+        actionButtons: Bt,
+        keyNames: St,
+        className: Nt,
+        keepPlace: gt,
+        locked: Lt,
+        lockable: Yt,
+        onLocked: Dt
+      } = tt;
       const {
-        t: Si
-      } = (0, ei.H)();
-      return Gi || li ? (0, Oi.jsx)(vi.U, {
-        className: Wi,
-        ariaLabel: Si(li ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, Ki.w)(ui, Ui, Si, Ri)
+        t: xt
+      } = (0, kt.B)();
+      return Yt || Lt ? (0, Qt.jsx)(dt.X, {
+        className: Nt,
+        ariaLabel: xt(Lt ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, Tt.y)(rt, Bt, xt, St)
         }),
-        pressed: li,
-        active: li,
+        pressed: Lt,
+        active: Lt,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${li?"unlock":"lock"}:${ui}`
+          value: `${Lt?"unlock":"lock"}:${rt}`
         },
         onClick: () => {
-          Ii(ui, !li)
+          Dt(rt, !Lt)
         },
-        children: (0, Oi.jsx)(fi.e, {
-          name: li ? "lock" : "lock-open"
+        children: (0, Qt.jsx)(st.b, {
+          name: Lt ? "lock" : "lock-open"
         })
-      }) : (0, Oi.jsx)(ci, {
-        className: Wi,
-        keepPlace: mi
+      }) : (0, Qt.jsx)(ut, {
+        className: Nt,
+        keepPlace: gt
       })
     }
 
-    function ai(ii) {
+    function zt(tt) {
       let {
-        className: ui,
-        open: Ui,
-        name: Ri,
-        onToggle: Wi
-      } = ii;
+        className: rt,
+        open: Bt,
+        name: St,
+        onToggle: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, ei.H)();
-      return (0, Oi.jsx)(vi.U, {
-        className: ui,
-        ariaLabel: mi(Ui ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: Ri
+        t: gt
+      } = (0, kt.B)();
+      return (0, Qt.jsx)(dt.X, {
+        className: rt,
+        ariaLabel: gt(Bt ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: St
         }),
-        pressed: Ui,
+        pressed: Bt,
         analyticsClick: {
           id: "hud_layout.children",
-          value: Ui ? "close" : "open"
+          value: Bt ? "close" : "open"
         },
         onClick: () => {
-          Wi(!Ui)
+          Nt(!Bt)
         },
-        children: (0, Oi.jsx)(fi.e, {
-          name: Ui ? "angle-up" : "angle-down"
+        children: (0, Qt.jsx)(st.b, {
+          name: Bt ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function Ai(ii) {
-      const ui = ii.closest("[data-hud-row]"),
-        Ui = null === ui || void 0 === ui ? void 0 : ui.querySelector(".HudElementRowName");
-      ui && Ui && function(ii, ui) {
-        var Ui;
-        ii.contains(document.activeElement) && ui.focus({
+    function lt(tt) {
+      const rt = tt.closest("[data-hud-row]"),
+        Bt = null === rt || void 0 === rt ? void 0 : rt.querySelector(".HudElementRowName");
+      rt && Bt && function(tt, rt) {
+        var Bt;
+        tt.contains(document.activeElement) && rt.focus({
           preventScroll: !0
-        }), null === (Ui = (0, yi.c)()) || void 0 === Ui || Ui.handOverPadFocus(ii, ui)
-      }(ui, Ui)
+        }), null === (Bt = (0, Vt.e)()) || void 0 === Bt || Bt.handOverPadFocus(tt, rt)
+      }(rt, Bt)
     }
 
-    function Mi() {
+    function ot() {
       const {
-        t: ii
-      } = (0, ei.H)();
-      return (0, Oi.jsx)(vi.U, {
+        t: tt
+      } = (0, kt.B)();
+      return (0, Qt.jsx)(dt.X, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: ii => {
-          Ai(ii.currentTarget), Si.c.setClientEscMenuOptions({
+        onClick: tt => {
+          lt(tt.currentTarget), xt.e.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: ii("hudLayout:fixJoystick")
+        children: tt("hudLayout:fixJoystick")
       })
     }
-    var bi = Ui(1569),
-      Ji = Ui(5275),
-      wi = Ui(6035),
-      Bi = Ui(7925),
-      Li = Ui(7942);
-    const Ci = 1.65,
-      iu = .68,
-      uu = 1,
-      Uu = 14,
-      eu = /[\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef\u{20000}-\u{3fffd}\p{Extended_Pictographic}]/u,
-      Ru = 5,
-      Wu = ["Above", "Below", "Left", "Right"],
-      mu = (ii, ui) => ii.left <= ui.left && ii.top <= ui.top && ii.right >= ui.right && ii.bottom >= ui.bottom;
-    var lu = Ui(4670),
-      Gu = Ui(4681),
-      Iu = Ui(6464),
-      vu = Ui(171),
-      Su = Ui(1956),
-      Pu = Ui(7937),
-      Du = Ui(4588);
-    const Zu = ii => ({
-      [Ki.d]: ii
+    var et = Bt(1559),
+      Ht = Bt(5153),
+      vt = Bt(5898),
+      It = Bt(7888),
+      Gt = Bt(7910);
+    const Rt = 1.65,
+      Et = .68,
+      tr = 1,
+      rr = 14,
+      Br = /[\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef\u{20000}-\u{3fffd}\p{Extended_Pictographic}]/u,
+      kr = 5,
+      Sr = ["Above", "Below", "Left", "Right"],
+      Nr = (tt, rt) => tt.left <= rt.left && tt.top <= rt.top && tt.right >= rt.right && tt.bottom >= rt.bottom;
+    var gr = Bt(4562),
+      Lr = Bt(4574),
+      Yr = Bt(6299),
+      Dr = Bt(155),
+      dr = Bt(1912),
+      xr = Bt(7901),
+      nr = Bt(4477);
+    const Ur = tt => ({
+      [Tt.i]: tt
     });
 
-    function Xu(ii) {
+    function Mr(tt) {
       let {
-        id: ui,
-        slot: Ui,
-        icon: ei,
-        label: Wi,
-        hidden: mi,
-        className: li,
-        face: Ii
-      } = ii;
-      const vi = (0, Ri.useRef)(null);
-      return (0, Ri.useLayoutEffect)((() => {
-        Ii && vi.current && (0, Pu.r)(vi.current, Ii)
-      }), [Ii]), (0, Oi.jsxs)("div", {
-        className: Gi()("TouchKeyHit", `TouchSlot${Ui}`, li, {
-          HudPreviewGhost: mi.has(ui)
+        id: rt,
+        slot: Bt,
+        icon: kt,
+        label: Nt,
+        hidden: gt,
+        className: Lt,
+        face: Dt
+      } = tt;
+      const dt = (0, St.useRef)(null);
+      return (0, St.useLayoutEffect)((() => {
+        Dt && dt.current && (0, xr.n)(dt.current, Dt)
+      }), [Dt]), (0, Qt.jsxs)("div", {
+        className: Yt()("TouchKeyHit", `TouchSlot${Bt}`, Lt, {
+          HudPreviewGhost: gt.has(rt)
         }),
-        ...Zu(ui),
-        children: [Ii && (0, Oi.jsx)("div", {
-          ref: vi,
-          className: Gi()("TouchKey", {
-            Labelled: Ii.classList.contains("Labelled")
+        ...Ur(rt),
+        children: [Dt && (0, Qt.jsx)("div", {
+          ref: dt,
+          className: Yt()("TouchKey", {
+            Labelled: Dt.classList.contains("Labelled")
           })
-        }), !Ii && (0, Oi.jsxs)("div", {
-          className: Gi()("TouchKey", {
-            Labelled: void 0 !== Wi
+        }), !Dt && (0, Qt.jsxs)("div", {
+          className: Yt()("TouchKey", {
+            Labelled: void 0 !== Nt
           }),
-          children: [ei && (0, Oi.jsx)(fi.e, {
-            name: ei
-          }), void 0 !== Wi && (0, Oi.jsx)("span", {
+          children: [kt && (0, Qt.jsx)(st.b, {
+            name: kt
+          }), void 0 !== Nt && (0, Qt.jsx)("span", {
             className: "TouchKeyLabel",
-            children: Wi
+            children: Nt
           })]
         })]
       })
     }
 
-    function Qu(ii) {
+    function ir(tt) {
       let {
-        item: ui,
-        selected: Ui
-      } = ii;
-      const ei = (0, Ri.useRef)(null);
-      return (0, Ri.useLayoutEffect)((() => {
-        ei.current && (0, Pu.r)(ei.current, ui)
-      }), [ui]), (0, Oi.jsx)("div", {
-        ref: ei,
-        className: Gi()("InvenItem", {
-          Selected: Ui
+        item: rt,
+        selected: Bt
+      } = tt;
+      const kt = (0, St.useRef)(null);
+      return (0, St.useLayoutEffect)((() => {
+        kt.current && (0, xr.n)(kt.current, rt)
+      }), [rt]), (0, Qt.jsx)("div", {
+        ref: kt,
+        className: Yt()("InvenItem", {
+          Selected: Bt
         })
       })
     }
-    const zu = {
+    const Wr = {
       emotes: "face-smile",
       perspective: "video",
       settings: "gear",
@@ -434,62 +434,62 @@ export const modules = {
       social: "user-group"
     };
 
-    function Yu(ii) {
+    function fr(tt) {
       let {
-        id: ui,
-        hidden: Ui,
-        parked: ei,
-        unslotted: Ri
-      } = ii;
-      return (0, Oi.jsx)("div", {
-        className: Gi()("TopRightIcon", Gu.n[ui], {
-          HudPreviewGhost: Ui.has(ui),
-          [lu.d]: void 0 !== ei,
-          [lu.g]: Ri
+        id: rt,
+        hidden: Bt,
+        parked: kt,
+        unslotted: St
+      } = tt;
+      return (0, Qt.jsx)("div", {
+        className: Yt()("TopRightIcon", Lr.t[rt], {
+          HudPreviewGhost: Bt.has(rt),
+          [gr.e]: void 0 !== kt,
+          [gr.i]: St
         }),
-        style: void 0 === ei ? void 0 : {
-          "--parked": ei
+        style: void 0 === kt ? void 0 : {
+          "--parked": kt
         },
-        children: (0, Oi.jsx)("div", {
+        children: (0, Qt.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...Zu(ui),
-          children: (0, Oi.jsx)("div", {
+          ...Ur(rt),
+          children: (0, Qt.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, Oi.jsx)(fi.e, {
-              name: zu[ui]
+            children: (0, Qt.jsx)(st.b, {
+              name: Wr[rt]
             })
           })
         })
       })
     }
 
-    function du(ii) {
+    function Kr(tt) {
       let {
-        portraitPhone: ui,
-        hidden: Ui,
-        moved: ei
-      } = ii;
-      const Ri = [...ri.P].reverse(),
-        Wi = Ri.filter((ii => Ui.has(ii) && !ei.has(ii))),
-        mi = (0, Du.d)();
-      return (0, Oi.jsx)("div", {
-        className: Gi()("TopRightIcons TouchInGame", {
-          Column: ui
+        portraitPhone: rt,
+        hidden: Bt,
+        moved: kt
+      } = tt;
+      const St = [...Pt.O].reverse(),
+        Nt = St.filter((tt => Bt.has(tt) && !kt.has(tt))),
+        gt = (0, nr.d)();
+      return (0, Qt.jsx)("div", {
+        className: Yt()("TopRightIcons TouchInGame", {
+          Column: rt
         }),
-        children: Ri.map((ii => {
-          const ui = Wi.indexOf(ii);
-          return [(0, Oi.jsx)(Yu, {
-            id: ii,
-            hidden: Ui,
-            parked: ui < 0 ? void 0 : ui,
-            unslotted: Ui.has(ii) && ei.has(ii)
-          }, ii), "settings" === ii && mi && (0, Oi.jsx)("div", {
+        children: St.map((tt => {
+          const rt = Nt.indexOf(tt);
+          return [(0, Qt.jsx)(fr, {
+            id: tt,
+            hidden: Bt,
+            parked: rt < 0 ? void 0 : rt,
+            unslotted: Bt.has(tt) && kt.has(tt)
+          }, tt), "settings" === tt && gt && (0, Qt.jsx)("div", {
             className: "TopRightIcon TopRightPlayerList",
-            children: (0, Oi.jsx)("div", {
+            children: (0, Qt.jsx)("div", {
               className: "UiItemIcon SmallTextBold",
-              children: (0, Oi.jsx)("div", {
+              children: (0, Qt.jsx)("div", {
                 className: "ScaleOnHover",
-                children: (0, Oi.jsx)(fi.e, {
+                children: (0, Qt.jsx)(st.b, {
                   name: "list"
                 })
               })
@@ -499,77 +499,77 @@ export const modules = {
       })
     }
 
-    function su(ii) {
+    function Zr(tt) {
       let {
-        social: ui,
-        hidden: Ui,
-        moved: ei
-      } = ii;
-      const Ri = ri.bb.filter((ii => ui || "social" !== ii)),
-        Wi = Ri.filter((ii => Ui.has(ii) && !ei.has(ii)));
-      return (0, Oi.jsx)("div", {
+        social: rt,
+        hidden: Bt,
+        moved: kt
+      } = tt;
+      const St = Pt.cb.filter((tt => rt || "social" !== tt)),
+        Nt = St.filter((tt => Bt.has(tt) && !kt.has(tt)));
+      return (0, Qt.jsx)("div", {
         className: "LeftMenuButtons",
-        ...Zu("menuRow"),
-        children: Ri.map((ii => {
-          const ui = Wi.indexOf(ii);
-          return (0, Oi.jsxs)("div", {
-            className: Gi()("SecondaryButton LeftMenuButton", Gu.n[ii], {
-              HudPreviewGhost: Ui.has(ii),
-              [lu.d]: ui >= 0
+        ...Ur("menuRow"),
+        children: St.map((tt => {
+          const rt = Nt.indexOf(tt);
+          return (0, Qt.jsxs)("div", {
+            className: Yt()("SecondaryButton LeftMenuButton", Lr.t[tt], {
+              HudPreviewGhost: Bt.has(tt),
+              [gr.e]: rt >= 0
             }),
-            style: ui < 0 ? void 0 : {
-              "--parked": ui
+            style: rt < 0 ? void 0 : {
+              "--parked": rt
             },
-            ...Zu(ii),
-            children: ["settings" === ii && (0, Oi.jsx)(Su.e, {
+            ...Ur(tt),
+            children: ["settings" === tt && (0, Qt.jsx)(dr.c, {
               showFace: !0,
               faceHat: !1,
               loading: !1
-            }), "settings" !== ii && (0, Oi.jsx)(fi.e, {
-              name: zu[ii]
+            }), "settings" !== tt && (0, Qt.jsx)(st.b, {
+              name: Wr[tt]
             })]
-          }, ii)
+          }, tt)
         }))
       })
     }
 
-    function Ou() {
-      return (0, Oi.jsx)("div", {
+    function Xr() {
+      return (0, Qt.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, Oi.jsx)("div", {
+        children: (0, Qt.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, Oi.jsx)("div", {
+          children: (0, Qt.jsx)("div", {
             className: "SocialBar",
-            children: (0, Oi.jsx)("div", {
+            children: (0, Qt.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, Oi.jsx)("div", {
+              children: (0, Qt.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, Oi.jsxs)("div", {
+                children: (0, Qt.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, Oi.jsxs)("div", {
+                  children: [(0, Qt.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, Oi.jsx)("div", {
+                    children: [(0, Qt.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, Oi.jsx)("div", {
+                    }), (0, Qt.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, Oi.jsx)(fi.e, {
+                      children: (0, Qt.jsx)(st.b, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, Oi.jsx)("div", {
+                  }), (0, Qt.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, Oi.jsx)("div", {
+                    children: (0, Qt.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, Oi.jsxs)("div", {
+                  }), (0, Qt.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, Oi.jsx)("div", {
+                    children: [(0, Qt.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, Oi.jsx)("div", {
+                    }), (0, Qt.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, Oi.jsx)(fi.e, {
+                      children: (0, Qt.jsx)(st.b, {
                         name: "user"
                       })
                     })]
@@ -581,7 +581,7 @@ export const modules = {
         })
       })
     }
-    const tu = [{
+    const Qr = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -598,61 +598,61 @@ export const modules = {
       leftMs: null
     }];
 
-    function Tu(ii) {
+    function wr(tt) {
       let {
-        ghost: ui
-      } = ii;
+        ghost: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, ei.H)();
-      return (0, Oi.jsx)("div", {
-        className: Gi()("EffectInfosWrapper", {
-          HudPreviewGhost: ui
+        t: Bt
+      } = (0, kt.B)();
+      return (0, Qt.jsx)("div", {
+        className: Yt()("EffectInfosWrapper", {
+          HudPreviewGhost: rt
         }),
-        ...Zu("effects"),
-        children: tu.map((ii => {
+        ...Ur("effects"),
+        children: Qr.map((tt => {
           let {
-            icon: ui,
-            labelKey: ei,
-            level: Ri,
-            leftMs: Wi
-          } = ii;
-          return (0, Oi.jsxs)("div", {
+            icon: rt,
+            labelKey: kt,
+            level: St,
+            leftMs: Nt
+          } = tt;
+          return (0, Qt.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, Oi.jsx)("span", {
+            children: [(0, Qt.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, Oi.jsx)(fi.e, {
-                name: ui
+              children: (0, Qt.jsx)(st.b, {
+                name: rt
               })
-            }), (0, Oi.jsxs)("div", {
-              className: Gi()("EffectInfoRightSide", {
-                Untimed: null === Wi
+            }), (0, Qt.jsxs)("div", {
+              className: Yt()("EffectInfoRightSide", {
+                Untimed: null === Nt
               }),
-              children: [(0, Oi.jsxs)("div", {
+              children: [(0, Qt.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, Oi.jsx)("div", {
+                children: [(0, Qt.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: Ui(ei)
-                }), Ri > 1 && (0, Oi.jsx)("div", {
+                  children: Bt(kt)
+                }), St > 1 && (0, Qt.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, vu.F)(Ri)
+                  children: (0, Dr.B)(St)
                 })]
-              }), null !== Wi && (0, Oi.jsx)("div", {
+              }), null !== Nt && (0, Qt.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, vu.X)(Wi)
+                children: (0, Dr.Q)(Nt)
               })]
             })]
-          }, ei)
+          }, kt)
         }))
       })
     }
-    var qu = Ui(7200),
-      hu = Ui(6929);
-    const gu = {
+    var hr = Bt(7017),
+      Or = Bt(6755);
+    const jr = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      ru = {
+      Pr = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -662,8 +662,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      ku = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      ju = {
+      cr = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      br = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -671,94 +671,94 @@ export const modules = {
         5: "cookie"
       };
 
-    function nu(ii) {
+    function mr(tt) {
       let {
-        presence: ui,
-        portraitPhone: Ui,
-        hidden: Ri,
-        actionButtons: Wi,
-        joystickFixed: mi,
-        keysAbove: li,
-        auraBar: vi,
-        moved: Si,
-        newHud: Di = !1
-      } = ii;
+        presence: rt,
+        portraitPhone: Bt,
+        hidden: St,
+        actionButtons: Nt,
+        joystickFixed: gt,
+        keysAbove: Lt,
+        auraBar: dt,
+        moved: xt,
+        newHud: Ut = !1
+      } = tt;
       const {
-        t: Zi
-      } = (0, ei.H)(), {
-        faces: Xi,
-        items: Qi
-      } = ui, zi = ii => ({
-        HudPreviewGhost: (0, Ki.F)(ii, Di).some((ii => Ri.has(ii)))
-      }), Yi = (0, Oi.jsxs)("div", {
+        t: Mt
+      } = (0, kt.B)(), {
+        faces: it,
+        items: Wt
+      } = rt, ft = tt => ({
+        HudPreviewGhost: (0, Tt.H)(tt, Ut).some((tt => St.has(tt)))
+      }), Kt = (0, Qt.jsxs)("div", {
         className: "InGameHeader",
-        children: [(0, Oi.jsx)("div", {
+        children: [(0, Qt.jsx)("div", {
           className: "InGameHeaderLogo",
           children: "bloxd.io"
-        }), (0, Oi.jsx)("div", {
+        }), (0, Qt.jsx)("div", {
           className: "InGameHeaderSpacer"
-        }), (0, Oi.jsx)("div", {
+        }), (0, Qt.jsx)("div", {
           className: "InGameHeaderGameName",
-          children: Zi("hudLayout:previewGameName")
+          children: Mt("hudLayout:previewGameName")
         })]
       });
-      return (0, Oi.jsxs)("div", {
-        className: Gi()("InGameUi HudPreviewInGameUi", {
-          [qu.c]: Di
+      return (0, Qt.jsxs)("div", {
+        className: Yt()("InGameUi HudPreviewInGameUi", {
+          [hr.b]: Ut
         }),
-        children: [Di && (0, Oi.jsxs)("div", {
-          className: hu.i,
-          children: [Yi, (0, Oi.jsx)(su, {
-            social: Pi.featureFlags.useSocialFeatures,
-            hidden: Ri,
-            moved: Si
+        children: [Ut && (0, Qt.jsxs)("div", {
+          className: Or.k,
+          children: [Kt, (0, Qt.jsx)(Zr, {
+            social: nt.featureFlags.useSocialFeatures,
+            hidden: St,
+            moved: xt
           })]
-        }), !Di && (0, Oi.jsx)("div", {
+        }), !Ut && (0, Qt.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: Yi
-        }), (0, Oi.jsx)("div", {
+          children: Kt
+        }), (0, Qt.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, Oi.jsx)("div", {
+          children: (0, Qt.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, Oi.jsxs)("div", {
-              className: Gi()("Chat", {
-                MinTouchText: Di
+            children: (0, Qt.jsxs)("div", {
+              className: Yt()("Chat", {
+                MinTouchText: Ut
               }),
-              children: [(0, Oi.jsx)("div", {
+              children: [(0, Qt.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [Zi("hudLayout:previewChatLine"), Zi("hudLayout:previewChatJoined", {
+                children: [Mt("hudLayout:previewChatLine"), Mt("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), Zi("hudLayout:previewChatJoined", {
+                }), Mt("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((ii => (0, Oi.jsx)("div", {
+                })].map((tt => (0, Qt.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, Oi.jsx)("div", {
+                  children: (0, Qt.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, Oi.jsx)("div", {
+                    children: (0, Qt.jsx)("div", {
                       className: "IndividualText",
-                      children: ii
+                      children: tt
                     })
                   })
-                }, ii)))
-              }), !Di && (0, Oi.jsxs)("div", {
+                }, tt)))
+              }), !Ut && (0, Qt.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, Oi.jsx)("button", {
+                children: [(0, Qt.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: Gi()("ChatIconWrapper SmallTextLight", zi("chat")),
-                  ...Zu("chat"),
-                  children: (0, Oi.jsx)(fi.e, {
+                  className: Yt()("ChatIconWrapper SmallTextLight", ft("chat")),
+                  ...Ur("chat"),
+                  children: (0, Qt.jsx)(st.b, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, Oi.jsx)("div", {
+                }), (0, Qt.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, Oi.jsx)("button", {
+                  children: (0, Qt.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: Gi()("QuickChatIconWrapper SmallTextLight", zi("quickChat")),
-                    ...Zu("quickChat"),
-                    children: (0, Oi.jsx)(fi.e, {
+                    className: Yt()("QuickChatIconWrapper SmallTextLight", ft("quickChat")),
+                    ...Ur("quickChat"),
+                    children: (0, Qt.jsx)(st.b, {
                       name: "message-lines",
                       className: "QuickChatIcon"
                     })
@@ -767,262 +767,262 @@ export const modules = {
               })]
             })
           })
-        }), !Di && (0, Oi.jsx)("div", {
+        }), !Ut && (0, Qt.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, Oi.jsxs)("div", {
+          children: (0, Qt.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, Oi.jsx)("div", {
+            children: [(0, Qt.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, Oi.jsx)("div", {
+              children: (0, Qt.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...Zu("menu"),
-                children: (0, Oi.jsx)(du, {
-                  portraitPhone: Ui,
-                  hidden: Ri,
-                  moved: Si
+                ...Ur("menu"),
+                children: (0, Qt.jsx)(Kr, {
+                  portraitPhone: Bt,
+                  hidden: St,
+                  moved: xt
                 })
               })
-            }), Pi.featureFlags.useSocialFeatures && (0, Oi.jsx)("div", {
+            }), nt.featureFlags.useSocialFeatures && (0, Qt.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, Oi.jsx)(Ou, {})
+              children: (0, Qt.jsx)(Xr, {})
             })]
           })
-        }), (0, Oi.jsx)("div", {
+        }), (0, Qt.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, Oi.jsx)("div", {
+        }), (0, Qt.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, Oi.jsxs)("div", {
+          children: (0, Qt.jsxs)("div", {
             className: "TouchInteractKey",
-            ...Zu("interact"),
-            children: [(0, Oi.jsx)("div", {
+            ...Ur("interact"),
+            children: [(0, Qt.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, Oi.jsx)(fi.e, {
+              children: (0, Qt.jsx)(st.b, {
                 name: "hand-back-point-up"
               })
-            }), (0, Oi.jsx)("div", {
-              children: Zi("hudLayout:previewInteract")
+            }), (0, Qt.jsx)("div", {
+              children: Mt("hudLayout:previewInteract")
             })]
           })
-        }), (0, Oi.jsx)("div", {
+        }), (0, Qt.jsx)("div", {
           className: "BottomCentre",
-          children: (0, Oi.jsxs)("div", {
+          children: (0, Qt.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, Oi.jsx)("div", {
+            children: [(0, Qt.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, Oi.jsx)(Tu, {
-                ghost: Ri.has("effects")
+              children: (0, Qt.jsx)(wr, {
+                ghost: St.has("effects")
               })
-            }), (0, Oi.jsxs)("div", {
+            }), (0, Qt.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, Oi.jsx)("div", {
+              children: [(0, Qt.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...Zu("hotbar"),
-                children: (0, Oi.jsx)("div", {
+                ...Ur("hotbar"),
+                children: (0, Qt.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, Oi.jsxs)("div", {
+                  children: (0, Qt.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, Oi.jsx)("div", {
+                    children: [(0, Qt.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, Oi.jsxs)("div", {
+                    }), (0, Qt.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, Oi.jsx)(fi.e, {
+                      children: [(0, Qt.jsx)(st.b, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), vi && (0, Oi.jsxs)("div", {
+              }), dt && (0, Qt.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, Oi.jsxs)("div", {
+                children: [(0, Qt.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, Oi.jsx)("img", {
+                  children: [(0, Qt.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, Iu.d)("glint"),
+                    src: (0, Yr.e)("glint"),
                     alt: ""
-                  }), (0, Oi.jsx)("div", {
+                  }), (0, Qt.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, Oi.jsx)(Ii.e, {
+                }), (0, Qt.jsx)(Dt.d, {
                   level: 2,
                   surface: "page",
                   className: "AuraBar",
-                  children: (0, Oi.jsx)("div", {
+                  children: (0, Qt.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, Oi.jsx)("div", {
+              }), (0, Qt.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, Oi.jsx)("div", {
-                  className: Gi()("HotBarContainer Touch", {
-                    KeysAbove: li
+                children: (0, Qt.jsx)("div", {
+                  className: Yt()("HotBarContainer Touch", {
+                    KeysAbove: Lt
                   }),
-                  children: (0, Oi.jsxs)("div", {
+                  children: (0, Qt.jsxs)("div", {
                     className: "HotBar",
-                    ...Zu("hotbar"),
-                    children: [(0, Oi.jsxs)("div", {
-                      className: Gi()("TouchInventoryKeys", {
-                        NoAuraBar: !vi
+                    ...Ur("hotbar"),
+                    children: [(0, Qt.jsxs)("div", {
+                      className: Yt()("TouchInventoryKeys", {
+                        NoAuraBar: !dt
                       }),
-                      children: [(0, Oi.jsx)("div", {
-                        className: Gi()("TouchInventoryKey ShopKey", zi("shop"), {
-                          Hidden: !ui.shop
+                      children: [(0, Qt.jsx)("div", {
+                        className: Yt()("TouchInventoryKey ShopKey", ft("shop"), {
+                          Hidden: !rt.shop
                         }),
-                        ...Zu("shop"),
-                        children: (0, Oi.jsx)("div", {
+                        ...Ur("shop"),
+                        children: (0, Qt.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, Oi.jsx)("div", {
+                          children: (0, Qt.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, Oi.jsx)(fi.e, {
+                            children: (0, Qt.jsx)(st.b, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, Oi.jsx)("div", {
-                        className: Gi()("TouchInventoryKey BagKey", zi("bag"), {
-                          Hidden: !ui.bag
+                      }), (0, Qt.jsx)("div", {
+                        className: Yt()("TouchInventoryKey BagKey", ft("bag"), {
+                          Hidden: !rt.bag
                         }),
-                        ...Zu("bag"),
-                        children: (0, Oi.jsx)("div", {
+                        ...Ur("bag"),
+                        children: (0, Qt.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, Oi.jsx)("div", {
+                          children: (0, Qt.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, Oi.jsx)(fi.e, {
+                            children: (0, Qt.jsx)(st.b, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, Oi.jsxs)("div", {
+                    }), (0, Qt.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== Qi && Qi.map(((ii, ui) => (0, Oi.jsx)(Qu, {
-                        item: ii,
-                        selected: ii.classList.contains("Selected")
-                      }, ui))), null === Qi && ku.map((ii => {
-                        const ui = ju[ii];
-                        return (0, Oi.jsx)("div", {
-                          className: Gi()("InvenItem", {
-                            Selected: 0 === ii
+                      children: [null !== Wt && Wt.map(((tt, rt) => (0, Qt.jsx)(ir, {
+                        item: tt,
+                        selected: tt.classList.contains("Selected")
+                      }, rt))), null === Wt && cr.map((tt => {
+                        const rt = br[tt];
+                        return (0, Qt.jsx)("div", {
+                          className: Yt()("InvenItem", {
+                            Selected: 0 === tt
                           }),
-                          children: ui && (0, Oi.jsx)("div", {
+                          children: rt && (0, Qt.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, Oi.jsx)(fi.e, {
-                              name: ui
+                            children: (0, Qt.jsx)(st.b, {
+                              name: rt
                             })
                           })
-                        }, ii)
+                        }, tt)
                       }))]
                     })]
                   })
                 })
               })]
-            }), (0, Oi.jsx)("div", {
+            }), (0, Qt.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, Oi.jsxs)("div", {
+              children: (0, Qt.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== Xi && Pu.m.map((ii => {
-                  const ui = Xi[ii];
-                  return !ui && "U" === ii && Wi && Xi.A ? (0, Oi.jsx)(Xu, {
+                children: [null !== it && xr.j.map((tt => {
+                  const rt = it[tt];
+                  return !rt && "U" === tt && Nt && it.A ? (0, Qt.jsx)(Mr, {
                     id: "use",
-                    slot: ii,
+                    slot: tt,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: Ri
-                  }, ii) : ui && (0, Oi.jsx)(Xu, {
-                    id: Pu.i[ii],
-                    slot: ii,
-                    face: ui,
-                    className: gu[ii],
-                    hidden: Ri
-                  }, ii)
-                })), (0, Pu.v)(ui, Wi).map((ii => (0, Oi.jsx)(Xu, {
-                  id: Pu.i[ii],
-                  slot: ii,
-                  icon: ru[ii].icon,
-                  label: Zi(ru[ii].labelKey),
+                    hidden: St
+                  }, tt) : rt && (0, Qt.jsx)(Mr, {
+                    id: xr.g[tt],
+                    slot: tt,
+                    face: rt,
+                    className: jr[tt],
+                    hidden: St
+                  }, tt)
+                })), (0, xr.v)(rt, Nt).map((tt => (0, Qt.jsx)(Mr, {
+                  id: xr.g[tt],
+                  slot: tt,
+                  icon: Pr[tt].icon,
+                  label: Mt(Pr[tt].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: Ri
-                }, ii))), null === Xi && (0, Oi.jsxs)(Oi.Fragment, {
-                  children: [(0, Oi.jsx)(Xu, {
+                  hidden: St
+                }, tt))), null === it && (0, Qt.jsxs)(Qt.Fragment, {
+                  children: [(0, Qt.jsx)(Mr, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: Ri
-                  }), (0, Oi.jsx)(Xu, {
+                    hidden: St
+                  }), (0, Qt.jsx)(Mr, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: Ri
-                  }), Wi && (0, Oi.jsxs)(Oi.Fragment, {
-                    children: [(0, Oi.jsx)(Xu, {
+                    hidden: St
+                  }), Nt && (0, Qt.jsxs)(Qt.Fragment, {
+                    children: [(0, Qt.jsx)(Mr, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: Ri
-                    }), (0, Oi.jsx)(Xu, {
+                      hidden: St
+                    }), (0, Qt.jsx)(Mr, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: Ri
+                      hidden: St
                     })]
-                  }), (0, Pu.q)(Wi).map((ii => (0, Oi.jsx)(Xu, {
-                    id: Pu.i[ii],
-                    slot: ii,
-                    icon: ru[ii].icon,
-                    label: Zi(ru[ii].labelKey),
-                    hidden: Ri
-                  }, ii))), (0, Oi.jsx)(Xu, {
+                  }), (0, xr.m)(Nt).map((tt => (0, Qt.jsx)(Mr, {
+                    id: xr.g[tt],
+                    slot: tt,
+                    icon: Pr[tt].icon,
+                    label: Mt(Pr[tt].labelKey),
+                    hidden: St
+                  }, tt))), (0, Qt.jsx)(Mr, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: Ri
-                  }), (0, Oi.jsx)(Xu, {
+                    hidden: St
+                  }), (0, Qt.jsx)(Mr, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: Ri
-                  }), (0, Oi.jsx)(Xu, {
+                    hidden: St
+                  }), (0, Qt.jsx)(Mr, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: Ri
+                    hidden: St
                   })]
                 })]
               })
             })]
           })
-        }), (0, Oi.jsxs)("div", {
+        }), (0, Qt.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, Oi.jsx)("div", {
+          children: [(0, Qt.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, Oi.jsxs)("div", {
-              className: Gi()("Joystick Resting HudPreviewJoystick", {
-                Floating: !mi
+            children: (0, Qt.jsxs)("div", {
+              className: Yt()("Joystick Resting HudPreviewJoystick", {
+                Floating: !gt
               }),
-              ...Zu("joystick"),
-              children: [(0, Oi.jsx)("div", {
+              ...Ur("joystick"),
+              children: [(0, Qt.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, Oi.jsx)("div", {
+              }), (0, Qt.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), ui.sprint && (0, Oi.jsx)("div", {
-            className: Gi()("TouchSprintHit", zi("sprint"), {
-              AtHome: !mi
+          }), rt.sprint && (0, Qt.jsx)("div", {
+            className: Yt()("TouchSprintHit", ft("sprint"), {
+              AtHome: !gt
             }),
-            ...Zu("sprint"),
-            children: (0, Oi.jsx)("div", {
+            ...Ur("sprint"),
+            children: (0, Qt.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, Oi.jsx)(fi.e, {
+              children: (0, Qt.jsx)(st.b, {
                 name: "person-running"
               })
             })
@@ -1030,1091 +1030,1091 @@ export const modules = {
         })]
       })
     }
-    var Vu = Ui(1390),
-      Hu = Ui(7196),
-      Eu = Ui(7202);
-    const fu = "HudPreviewDoc",
-      Nu = {
+    var yr = Bt(1357),
+      Fr = Bt(7009),
+      pr = Bt(7024);
+    const ar = "HudPreviewDoc",
+      sr = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         bagOnly: "TouchHotbarBagOnly",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      yu = new Set([fu, ...Object.values(Nu), ...Object.values(Eu.b)]),
-      Ku = new Set(ri.J.map(Gu.z)),
-      cu = new Set(Gu.g),
-      ou = 'style, link[rel="stylesheet"]';
+      Cr = new Set([ar, ...Object.values(sr), ...Object.values(pr.c)]),
+      Vr = new Set(Pt.E.map(Lr.E)),
+      Tr = new Set(Lr.i),
+      ur = 'style, link[rel="stylesheet"]';
 
-    function Fu(ii, ui, Ui, ei) {
-      const Ri = new Map,
-        Wi = new Set,
-        mi = new URL(ii.baseURI).origin,
-        li = ui => {
-          var Ui;
-          if ("LINK" !== ui.nodeName) return !0;
-          const ei = null === (Ui = ui.getAttribute("href")) || void 0 === Ui ? void 0 : Ui.trim();
-          if (!ei) return !1;
+    function Jr(tt, rt, Bt, kt) {
+      const St = new Map,
+        Nt = new Set,
+        gt = new URL(tt.baseURI).origin,
+        Lt = rt => {
+          var Bt;
+          if ("LINK" !== rt.nodeName) return !0;
+          const kt = null === (Bt = rt.getAttribute("href")) || void 0 === Bt ? void 0 : Bt.trim();
+          if (!kt) return !1;
           try {
-            return new URL(ei, ii.baseURI).origin === mi
+            return new URL(kt, tt.baseURI).origin === gt
           } catch {
             return !1
           }
         };
-      let Gi = null;
-      const Ii = () => {
-          Gi !== (0 === Wi.size) && (Gi = 0 === Wi.size, null === ei || void 0 === ei || ei(Gi))
+      let Yt = null;
+      const Dt = () => {
+          Yt !== (0 === Nt.size) && (Yt = 0 === Nt.size, null === kt || void 0 === kt || kt(Yt))
         },
-        vi = ii => {
-          const ui = ii.cloneNode(!0);
-          if ("LINK" === ui.tagName) {
-            Wi.add(ui);
-            const ii = () => {
-              Wi.delete(ui), Ii()
+        dt = tt => {
+          const rt = tt.cloneNode(!0);
+          if ("LINK" === rt.tagName) {
+            Nt.add(rt);
+            const tt = () => {
+              Nt.delete(rt), Dt()
             };
-            ui.addEventListener("load", ii), ui.addEventListener("error", ii), Ui && ui.addEventListener("load", Ui)
+            rt.addEventListener("load", tt), rt.addEventListener("error", tt), Bt && rt.addEventListener("load", Bt)
           }
-          return ui
+          return rt
         },
-        Si = () => {
-          const ei = function(ii) {
-              const ui = [...ii.body.children].filter((ii => ii.matches(ou)));
-              return [...ii.head.querySelectorAll(ou), ...ui]
-            }(ii).filter(li),
-            mi = new Set(ei);
-          for (const [ii, ui] of Ri) mi.has(ii) || (ui.remove(), Ri.delete(ii), Wi.delete(ui));
-          let Gi = null;
-          for (let ii = ei.length - 1; ii >= 0; ii--) {
-            const Wi = ei[ii];
-            let mi = Ri.get(Wi);
-            mi ? "STYLE" === Wi.tagName && mi.textContent !== Wi.textContent && (mi.textContent = Wi.textContent, null === Ui || void 0 === Ui || Ui()) : (mi = vi(Wi), Ri.set(Wi, mi), ui.head.insertBefore(mi, Gi)), Gi = mi
+        xt = () => {
+          const kt = function(tt) {
+              const rt = [...tt.body.children].filter((tt => tt.matches(ur)));
+              return [...tt.head.querySelectorAll(ur), ...rt]
+            }(tt).filter(Lt),
+            gt = new Set(kt);
+          for (const [tt, rt] of St) gt.has(tt) || (rt.remove(), St.delete(tt), Nt.delete(rt));
+          let Yt = null;
+          for (let tt = kt.length - 1; tt >= 0; tt--) {
+            const Nt = kt[tt];
+            let gt = St.get(Nt);
+            gt ? "STYLE" === Nt.tagName && gt.textContent !== Nt.textContent && (gt.textContent = Nt.textContent, null === Bt || void 0 === Bt || Bt()) : (gt = dt(Nt), St.set(Nt, gt), rt.head.insertBefore(gt, Yt)), Yt = gt
           }
-          Ii()
+          Dt()
         };
-      Si();
-      const Pi = new MutationObserver(Si);
-      return Pi.observe(ii.head, {
+      xt();
+      const nt = new MutationObserver(xt);
+      return nt.observe(tt.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), Pi.observe(ii.body, {
+      }), nt.observe(tt.body, {
         childList: !0
       }), () => {
-        Pi.disconnect()
+        nt.disconnect()
       }
     }
 
-    function xu(ii, ui, Ui) {
-      const ei = [...ii.documentElement.classList].filter((ii => !yu.has(ii) && !cu.has(ii))),
-        Ri = [...ui.documentElement.classList].filter((ii => cu.has(ii))),
-        Wi = [fu, Nu.hotbar, Nu.hasShop, Nu.hasBag, ...Object.values(Eu.b)];
-      "above" === Ui ? Wi.push(Nu.keysAbove) : "bagOnly" === Ui && Wi.push(Nu.bagOnly), ui.documentElement.className = [...ei, ...Wi, ...Ri].join(" ")
+    function Ar(tt, rt, Bt) {
+      const kt = [...tt.documentElement.classList].filter((tt => !Cr.has(tt) && !Tr.has(tt))),
+        St = [...rt.documentElement.classList].filter((tt => Tr.has(tt))),
+        Nt = [ar, sr.hotbar, sr.hasShop, sr.hasBag, ...Object.values(pr.c)];
+      "above" === Bt ? Nt.push(sr.keysAbove) : "bagOnly" === Bt && Nt.push(sr.bagOnly), rt.documentElement.className = [...kt, ...Nt, ...St].join(" ")
     }
-    const au = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
-      Au = Object.values(Eu.e);
+    const qr = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
+      zr = Object.values(pr.d);
 
-    function Mu(ii, ui, Ui, ei, Ri) {
-      let Wi = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const mi = (0, ri.K)(Ui, ei, "joystick"),
-        li = (0, Gu.D)((0, Gu.S)(Ui, ei, Ri), ei),
-        Gi = li.classes.filter((ii => !Ku.has(ii))),
-        Ii = ui.documentElement,
-        vi = Ui.hudLayouts[ei].hudSafe,
-        Si = (0, Gu.G)(vi, window.innerWidth, window.innerHeight, bu(), vi ? (0, Gu.U)(ui) : 0);
-      (0, Gu.V)({
-        ...li,
-        classes: Gi
+    function lr(tt, rt, Bt, kt, St) {
+      let Nt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const gt = (0, Pt.G)(Bt, kt, "joystick"),
+        Lt = (0, Lr.G)((0, Lr.P)(Bt, kt, St), kt),
+        Yt = Lt.classes.filter((tt => !Vr.has(tt))),
+        Dt = rt.documentElement,
+        dt = Bt.hudLayouts[kt].hudSafe,
+        xt = (0, Lr.L)(dt, window.innerWidth, window.innerHeight, or(), dt ? (0, Lr.R)(rt) : 0);
+      (0, Lr.U)({
+        ...Lt,
+        classes: Yt
       }, {
-        vars: Ii,
-        safe: Ii,
-        classes: Ii
-      }), Ii.style.setProperty("--preview-joystick-shift-left", `${Si[3]}px`), Ii.style.setProperty("--preview-joystick-shift-bottom", `${Si[2]}px`), Ii.style.setProperty("--preview-joystick-scale", String(mi[2])), (0, Hu.e)(Ii, ui, Ui, ei, Wi);
-      for (const Pi of au) Ii.style.setProperty(Pi, ii.documentElement.style.getPropertyValue(Pi) || "0px");
-      for (const Pi of Au) Ii.style.setProperty(Pi, ii.documentElement.style.getPropertyValue(Pi))
+        vars: Dt,
+        safe: Dt,
+        classes: Dt
+      }), Dt.style.setProperty("--preview-joystick-shift-left", `${xt[3]}px`), Dt.style.setProperty("--preview-joystick-shift-bottom", `${xt[2]}px`), Dt.style.setProperty("--preview-joystick-scale", String(gt[2])), (0, Fr.e)(Dt, rt, Bt, kt, Nt);
+      for (const nt of qr) Dt.style.setProperty(nt, tt.documentElement.style.getPropertyValue(nt) || "0px");
+      for (const nt of zr) Dt.style.setProperty(nt, tt.documentElement.style.getPropertyValue(nt))
     }
 
-    function bu() {
-      return (0, Gu.P)(Si.c.get("notchSize"), window.innerWidth, window.innerHeight)
+    function or() {
+      return (0, Lr.O)(xt.e.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function Ju(ii) {
-      return (0, Gu.t)(bu(), (0, Gu.U)(ii))
+    function er(tt) {
+      return (0, Lr.z)(or(), (0, Lr.R)(tt))
     }
 
-    function wu(ii, ui, Ui) {
-      const ei = ii.documentElement.style,
-        Ri = (0, Gu.M)(ui),
-        Wi = ei.getPropertyValue(Ri);
+    function Hr(tt, rt, Bt) {
+      const kt = tt.documentElement.style,
+        St = (0, Lr.N)(rt),
+        Nt = kt.getPropertyValue(St);
       try {
-        return Ui((ii => {
-          ei.setProperty(Ri, String(ii))
+        return Bt((tt => {
+          kt.setProperty(St, String(tt))
         }))
       } finally {
-        "" === Wi ? ei.removeProperty(Ri) : ei.setProperty(Ri, Wi)
+        "" === Nt ? kt.removeProperty(St) : kt.setProperty(St, Nt)
       }
     }
 
-    function Bu(ii, ui) {
-      const [Ui, ei] = wu(ii, "hotbar", (ui => {
-        const Ui = Ui => {
-          var ei, Ri;
-          return ui(Ui), null !== (ei = null === (Ri = ii.querySelector(".HotBarGameItemsContainer")) || void 0 === Ri ? void 0 : Ri.getBoundingClientRect().width) && void 0 !== ei ? ei : 0
+    function vr(tt, rt) {
+      const [Bt, kt] = Hr(tt, "hotbar", (rt => {
+        const Bt = Bt => {
+          var kt, St;
+          return rt(Bt), null !== (kt = null === (St = tt.querySelector(".HotBarGameItemsContainer")) || void 0 === St ? void 0 : St.getBoundingClientRect().width) && void 0 !== kt ? kt : 0
         };
-        return [Ui(1), Ui(ri.h)]
+        return [Bt(1), Bt(Pt.j)]
       }));
-      return Ui <= 0 ? ri.h : Math.min(ri.h, Math.max(1, Math.floor(ei / Ui / ui + 1e-6) * ui))
+      return Bt <= 0 ? Pt.j : Math.min(Pt.j, Math.max(1, Math.floor(kt / Bt / rt + 1e-6) * rt))
     }
-    const pu = 3,
-      Lu = .5,
-      Cu = ii => ii.right - ii.left;
-    const iU = (ii, ui) => Math.abs((0, Bi.d)(ii).x - (0, Bi.d)(ui).x) + Math.abs((0, Bi.d)(ii).y - (0, Bi.d)(ui).y) + Math.abs(Cu(ii) - Cu(ui));
+    const Ir = 3,
+      Gr = .5,
+      Rr = tt => tt.right - tt.left;
+    const Er = (tt, rt) => Math.abs((0, It.c)(tt).x - (0, It.c)(rt).x) + Math.abs((0, It.c)(tt).y - (0, It.c)(rt).y) + Math.abs(Rr(tt) - Rr(rt));
 
-    function uU(ii, ui, Ui, ei, Ri) {
+    function tB(tt, rt, Bt, kt, St) {
       let {
-        canKeep: Wi = () => !0,
-        passes: mi = pu,
-        before: li
+        canKeep: Nt = () => !0,
+        passes: gt = Ir,
+        before: Lt
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const Gi = ui.hudLayouts[Ui].hudLocked.filter(Wi);
-      if (0 === Gi.length) return ui;
-      const Ii = [...Ki.b].filter((ei => !Gi.includes(ei) && (0, ri.K)(ii, Ui, ei).join() === (0, ri.K)(ui, Ui, ei).join())),
-        vi = ii => {
-          const ui = (0, Bi.O)(Ii.flatMap((ui => ii[ui] ? [ii[ui]] : [])));
+      const Yt = rt.hudLayouts[Bt].hudLocked.filter(Nt);
+      if (0 === Yt.length) return rt;
+      const Dt = [...Tt.e].filter((kt => !Yt.includes(kt) && (0, Pt.G)(tt, Bt, kt).join() === (0, Pt.G)(rt, Bt, kt).join())),
+        dt = tt => {
+          const rt = (0, It.C)(Dt.flatMap((rt => tt[rt] ? [tt[rt]] : [])));
           return {
-            ...ii,
-            cluster: null !== ui && void 0 !== ui ? ui : void 0
+            ...tt,
+            cluster: null !== rt && void 0 !== rt ? rt : void 0
           }
         };
-      let Si = null;
-      const Pi = ii => {
-          Si = ii;
-          const ui = Ri(ii);
-          return ui && {
-            ...ui,
-            boxes: vi(ui.boxes)
+      let xt = null;
+      const nt = tt => {
+          xt = tt;
+          const rt = St(tt);
+          return rt && {
+            ...rt,
+            boxes: dt(rt.boxes)
           }
         },
-        Di = li ? {
-          ...li,
-          boxes: vi(li.boxes)
-        } : Pi(ii),
-        Zi = Di && Pi(ui);
-      if (!Di || !Zi) return ui;
-      const Xi = Di.boxes;
-      let Qi = Zi.boxes;
-      const zi = Di.keysAbove !== Zi.keysAbove,
-        Yi = zi || Boolean(Di.shopAlone) !== Boolean(Zi.shopAlone),
-        di = new Set(Gi.filter((ii => !(0, Ki.z)(ii) || !("bag" === ii ? zi : Yi))));
-      let si = ui;
-      for (let Ti = 0; Ti < mi && di.size > 0; Ti++) {
-        var Oi, ti;
-        const ii = new Map;
-        for (const ui of di) {
-          const Ri = Xi[ui],
-            Wi = Qi[ui],
-            mi = Ri && Wi ? UU((0, ri.K)(si, Ui, ui), Ri, Wi, ei) : null;
-          mi ? ii.set(ui, mi) : di.delete(ui)
+        Ut = Lt ? {
+          ...Lt,
+          boxes: dt(Lt.boxes)
+        } : nt(tt),
+        Mt = Ut && nt(rt);
+      if (!Ut || !Mt) return rt;
+      const it = Ut.boxes;
+      let Wt = Mt.boxes;
+      const ft = Ut.keysAbove !== Mt.keysAbove,
+        Kt = ft || Boolean(Ut.shopAlone) !== Boolean(Mt.shopAlone),
+        Zt = new Set(Yt.filter((tt => !(0, Tt.z)(tt) || !("bag" === tt ? ft : Kt))));
+      let Xt = rt;
+      for (let ht = 0; ht < gt && Zt.size > 0; ht++) {
+        var Qt, wt;
+        const tt = new Map;
+        for (const rt of Zt) {
+          const St = it[rt],
+            Nt = Wt[rt],
+            gt = St && Nt ? rB((0, Pt.G)(Xt, Bt, rt), St, Nt, kt) : null;
+          gt ? tt.set(rt, gt) : Zt.delete(rt)
         }
-        if (0 === ii.size) break;
-        let Ri = si;
-        for (const [ui, ei] of ii) Ri = (0, ri.vb)(Ri, Ui, ui, ei);
-        const Wi = null === (Oi = Pi(Ri)) || void 0 === Oi ? void 0 : Oi.boxes;
-        if (!Wi) return ui;
-        let mi = si;
-        for (const [ui, ei] of ii) {
-          const ii = Wi[ui];
-          ii && iU(Xi[ui], ii) < iU(Xi[ui], Qi[ui]) - Lu ? mi = (0, ri.vb)(mi, Ui, ui, ei) : di.delete(ui)
+        if (0 === tt.size) break;
+        let St = Xt;
+        for (const [rt, kt] of tt) St = (0, Pt.Eb)(St, Bt, rt, kt);
+        const Nt = null === (Qt = nt(St)) || void 0 === Qt ? void 0 : Qt.boxes;
+        if (!Nt) return rt;
+        let gt = Xt;
+        for (const [rt, kt] of tt) {
+          const tt = Nt[rt];
+          tt && Er(it[rt], tt) < Er(it[rt], Wt[rt]) - Gr ? gt = (0, Pt.Eb)(gt, Bt, rt, kt) : Zt.delete(rt)
         }
-        if (mi === si) break;
-        const li = [...ii.keys()].every((ii => di.has(ii)));
-        si = li ? Ri : mi;
-        const Gi = li ? Wi : null === (ti = Pi(si)) || void 0 === ti ? void 0 : ti.boxes;
-        if (!Gi) return ui;
-        Qi = Gi
+        if (gt === Xt) break;
+        const Lt = [...tt.keys()].every((tt => Zt.has(tt)));
+        Xt = Lt ? St : gt;
+        const Yt = Lt ? Nt : null === (wt = nt(Xt)) || void 0 === wt ? void 0 : wt.boxes;
+        if (!Yt) return rt;
+        Wt = Yt
       }
-      return Si !== si && Ri(si), si
+      return xt !== Xt && St(Xt), Xt
     }
 
-    function UU(ii, ui, Ui, ei) {
-      let [Ri, Wi, mi] = ii;
-      const li = {};
-      Cu(Ui) > 0 && Math.abs(Cu(ui) - Cu(Ui)) > Lu && (li.scale = Math.max(ri.l, Math.min(ri.h, mi * Cu(ui) / Cu(Ui))));
-      const Gi = (0, Bi.d)(ui).x - (0, Bi.d)(Ui).x,
-        Ii = (0, Bi.d)(ui).y - (0, Bi.d)(Ui).y;
-      return (Math.abs(Gi) > Lu || Math.abs(Ii) > Lu) && (li.dx = Ri + Gi / ei.width, li.dy = Wi + Ii / ei.height), void 0 === li.scale && void 0 === li.dx ? null : li
+    function rB(tt, rt, Bt, kt) {
+      let [St, Nt, gt] = tt;
+      const Lt = {};
+      Rr(Bt) > 0 && Math.abs(Rr(rt) - Rr(Bt)) > Gr && (Lt.scale = Math.max(Pt.k, Math.min(Pt.j, gt * Rr(rt) / Rr(Bt))));
+      const Yt = (0, It.c)(rt).x - (0, It.c)(Bt).x,
+        Dt = (0, It.c)(rt).y - (0, It.c)(Bt).y;
+      return (Math.abs(Yt) > Gr || Math.abs(Dt) > Gr) && (Lt.dx = St + Yt / kt.width, Lt.dy = Nt + Dt / kt.height), void 0 === Lt.scale && void 0 === Lt.dx ? null : Lt
     }
-    const eU = 40,
-      RU = 5,
-      WU = 6,
-      mU = eU / 2,
-      lU = 8;
-    let GU = 0;
+    const BB = 40,
+      kB = 5,
+      SB = 6,
+      NB = BB / 2,
+      gB = 8;
+    let LB = 0;
 
-    function IU() {
-      return GU > 0
+    function YB() {
+      return LB > 0
     }
-    const vU = ii => 0 === ii.dx && 0 === ii.dy,
-      SU = .001,
-      PU = ii => Math.abs(ii.dx) >= 5e-4 || Math.abs(ii.dy) >= 5e-4 ? ii : {
-        dx: ii.dx,
-        dy: ii.dy < 0 ? -.001 : SU
+    const DB = tt => 0 === tt.dx && 0 === tt.dy,
+      dB = .001,
+      xB = tt => Math.abs(tt.dx) >= 5e-4 || Math.abs(tt.dy) >= 5e-4 ? tt : {
+        dx: tt.dx,
+        dy: tt.dy < 0 ? -.001 : dB
       };
 
-    function DU(ii) {
+    function nB(tt) {
       let {
-        preview: ui,
-        stageRef: Ui,
-        ringRef: ei,
-        centreLineRef: Wi,
-        snapCentre: mi,
-        ready: li,
-        measure: Gi,
-        k: Ii,
-        viewport: vi,
-        boxes: Si,
-        pieces: Pi,
-        selected: Di,
-        insets: Zi,
-        layout: Xi,
-        canMove: Qi,
-        onSelect: zi,
-        onMove: Yi,
-        newHud: di = !1
-      } = ii;
-      const si = (0, Ri.useRef)(null),
-        Oi = (0, Ri.useCallback)((() => null !== si.current), []),
-        ti = (ii, ui) => {
-          if (!ui) return null;
-          const Ui = (0, Bi.d)(ii.origin),
-            ei = (0, Bi.d)(ui),
-            Ri = (ii.to.dx - ii.from.dx) * vi.width,
-            Wi = (ii.to.dy - ii.from.dy) * vi.height,
-            mi = ui.right - ui.left,
-            li = ui.bottom - ui.top;
+        preview: rt,
+        stageRef: Bt,
+        ringRef: kt,
+        centreLineRef: Nt,
+        snapCentre: gt,
+        ready: Lt,
+        measure: Yt,
+        k: Dt,
+        viewport: dt,
+        boxes: xt,
+        pieces: nt,
+        selected: Ut,
+        insets: Mt,
+        layout: it,
+        canMove: Wt,
+        onSelect: ft,
+        onMove: Kt,
+        newHud: Zt = !1
+      } = tt;
+      const Xt = (0, St.useRef)(null),
+        Qt = (0, St.useCallback)((() => null !== Xt.current), []),
+        wt = (tt, rt) => {
+          if (!rt) return null;
+          const Bt = (0, It.c)(tt.origin),
+            kt = (0, It.c)(rt),
+            St = (tt.to.dx - tt.from.dx) * dt.width,
+            Nt = (tt.to.dy - tt.from.dy) * dt.height,
+            gt = rt.right - rt.left,
+            Lt = rt.bottom - rt.top;
           return {
             skew: {
-              x: ei.x - Ui.x - Ri,
-              y: ei.y - Ui.y - Wi
+              x: kt.x - Bt.x - St,
+              y: kt.y - Bt.y - Nt
             },
             box: {
-              left: Ui.x - mi / 2,
-              top: Ui.y - li / 2,
-              right: Ui.x + mi / 2,
-              bottom: Ui.y + li / 2
+              left: Bt.x - gt / 2,
+              top: Bt.y - Lt / 2,
+              right: Bt.x + gt / 2,
+              bottom: Bt.y + Lt / 2
             }
           }
         },
-        Ti = (ii, Ui) => {
-          var Ri;
-          const mi = si.current;
-          if (!mi || mi.pointerId !== ii.pointerId) return;
-          si.current = null, null === (Ri = Wi.current) || void 0 === Ri || Ri.classList.remove("Shown", "Snapped");
-          const li = ei.current;
-          if (li && null !== mi.ringStyle && li.setAttribute("style", mi.ringStyle), Ui && mi.moved) {
-            const ii = vU(mi.to) ? null : Gi(mi.id),
-              ui = ii ? (0, Bi.K)(ii, (0, Bi.I)(vi.width, vi.height, Zi)) : {
+        ht = (tt, Bt) => {
+          var St;
+          const gt = Xt.current;
+          if (!gt || gt.pointerId !== tt.pointerId) return;
+          Xt.current = null, null === (St = Nt.current) || void 0 === St || St.classList.remove("Shown", "Snapped");
+          const Lt = kt.current;
+          if (Lt && null !== gt.ringStyle && Lt.setAttribute("style", gt.ringStyle), Bt && gt.moved) {
+            const tt = DB(gt.to) ? null : Yt(gt.id),
+              rt = tt ? (0, It.A)(tt, (0, It.x)(dt.width, dt.height, Mt)) : {
                 x: 0,
                 y: 0
               },
-              Ui = {
-                dx: mi.to.dx + ui.x / vi.width,
-                dy: mi.to.dy + ui.y / vi.height
+              Bt = {
+                dx: gt.to.dx + rt.x / dt.width,
+                dy: gt.to.dy + rt.y / dt.height
               },
-              ei = vU(mi.to) ? Ui : PU(Ui);
-            Yi(mi.id, ei.dx, ei.dy)
-          } else ui(mi.id, null), Ui && mi.tapPick && zi(mi.tapPick)
+              kt = DB(gt.to) ? Bt : xB(Bt);
+            Kt(gt.id, kt.dx, kt.dy)
+          } else rt(gt.id, null), Bt && gt.tapPick && ft(gt.tapPick)
         };
       return {
-        busy: Oi,
+        busy: Qt,
         handlers: {
-          onPointerDown: ii => {
-            var ui;
-            if (!li || si.current || !ii.target.closest(".HudPreviewHandle")) return;
-            const ei = Ui.current.getBoundingClientRect(),
-              Ri = {
-                x: (ii.clientX - ei.left) / Ii,
-                y: (ii.clientY - ei.top) / Ii
+          onPointerDown: tt => {
+            var rt;
+            if (!Lt || Xt.current || !tt.target.closest(".HudPreviewHandle")) return;
+            const kt = Bt.current.getBoundingClientRect(),
+              St = {
+                x: (tt.clientX - kt.left) / Dt,
+                y: (tt.clientY - kt.top) / Dt
               },
-              Wi = (0, Bi.E)(Ri, Pi, eU / Ii),
-              mi = null !== Di ? Ki.l.get(Di) : void 0,
-              Gi = void 0 !== mi && null !== (0, Bi.E)(Ri, Pi.filter((ii => {
+              Nt = (0, It.v)(St, nt, BB / Dt),
+              gt = null !== Ut ? Tt.o.get(Ut) : void 0,
+              Yt = void 0 !== gt && null !== (0, It.v)(St, nt.filter((tt => {
                 let {
-                  id: ui
-                } = ii;
-                return mi.has(ui)
-              })), eU / Ii),
-              vi = null !== Di && (0, ri.$)(Di) ? Si[Di] : void 0,
-              Zi = void 0 !== vi && (0, Bi.g)(vi, Ri) && (Wi === Di || null !== Wi && (0, lu.q)(Wi, Xi.hudElements[Wi], di)),
-              Yi = Gi || Zi ? Di : null,
-              Oi = null !== Yi,
-              ti = null !== Yi && void 0 !== Yi ? Yi : Wi;
-            if (!ti) return;
-            if (function(ii) {
-                GU++;
-                const ui = Ui => {
-                  Ui.pointerId === ii && (GU = Math.max(0, GU - 1), window.removeEventListener("pointerup", ui, !0), window.removeEventListener("pointercancel", ui, !0))
+                  id: rt
+                } = tt;
+                return gt.has(rt)
+              })), BB / Dt),
+              dt = null !== Ut && (0, Pt.ab)(Ut) ? xt[Ut] : void 0,
+              Mt = void 0 !== dt && (0, It.e)(dt, St) && (Nt === Ut || null !== Nt && (0, gr.A)(Nt, it.hudElements[Nt], Zt)),
+              Kt = Yt || Mt ? Ut : null,
+              Qt = null !== Kt,
+              wt = null !== Kt && void 0 !== Kt ? Kt : Nt;
+            if (!wt) return;
+            if (function(tt) {
+                LB++;
+                const rt = Bt => {
+                  Bt.pointerId === tt && (LB = Math.max(0, LB - 1), window.removeEventListener("pointerup", rt, !0), window.removeEventListener("pointercancel", rt, !0))
                 };
-                window.addEventListener("pointerup", ui, !0), window.addEventListener("pointercancel", ui, !0)
-              }(ii.pointerId), !Qi(ti)) return void zi(Oi && Wi ? Wi : ti);
-            zi(ti);
-            const [Ti, qi] = null !== (ui = Xi.hudElements[ti]) && void 0 !== ui ? ui : [0, 0], gi = {
-              dx: Ti,
-              dy: qi
-            }, ki = {
+                window.addEventListener("pointerup", rt, !0), window.addEventListener("pointercancel", rt, !0)
+              }(tt.pointerId), !Wt(wt)) return void ft(Qt && Nt ? Nt : wt);
+            ft(wt);
+            const [ht, Ot] = null !== (rt = it.hudElements[wt]) && void 0 !== rt ? rt : [0, 0], jt = {
+              dx: ht,
+              dy: Ot
+            }, ct = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: Si[ti]
+              box: xt[wt]
             };
-            si.current = {
-              id: ti,
-              pointerId: ii.pointerId,
-              startX: ii.clientX,
-              startY: ii.clientY,
-              origin: Si[ti],
-              from: gi,
-              to: gi,
+            Xt.current = {
+              id: wt,
+              pointerId: tt.pointerId,
+              startX: tt.clientX,
+              startY: tt.clientY,
+              origin: xt[wt],
+              from: jt,
+              to: jt,
               moved: !1,
-              home: vU(gi) ? {
-                centre: (0, Bi.d)(Si[ti]),
-                anchor: ki
+              home: DB(jt) ? {
+                centre: (0, It.c)(xt[wt]),
+                anchor: ct
               } : null,
-              away: vU(gi) ? null : ki,
-              anchor: ki,
+              away: DB(jt) ? null : ct,
+              anchor: ct,
               ringStyle: null,
-              tapPick: Oi ? Wi : null
-            }, ii.currentTarget.setPointerCapture(ii.pointerId)
+              tapPick: Qt ? Nt : null
+            }, tt.currentTarget.setPointerCapture(tt.pointerId)
           },
-          onPointerMove: ii => {
-            const Ui = si.current;
-            if (!Ui || Ui.pointerId !== ii.pointerId) return;
-            const Ri = ii.clientX - Ui.startX,
-              li = ii.clientY - Ui.startY;
-            if (!Ui.moved && Math.hypot(Ri, li) < RU) return;
-            const Si = !Ui.moved;
-            var Pi, Di;
-            (Ui.moved = !0, Si) && (Ui.ringStyle = null !== (Pi = null === (Di = ei.current) || void 0 === Di ? void 0 : Di.getAttribute("style")) && void 0 !== Pi ? Pi : null);
-            const Xi = (0, Bi.I)(vi.width, vi.height, Zi);
-            if (!Ui.home) {
-              var Qi;
-              Ui.to = {
+          onPointerMove: tt => {
+            const Bt = Xt.current;
+            if (!Bt || Bt.pointerId !== tt.pointerId) return;
+            const St = tt.clientX - Bt.startX,
+              Lt = tt.clientY - Bt.startY;
+            if (!Bt.moved && Math.hypot(St, Lt) < kB) return;
+            const xt = !Bt.moved;
+            var nt, Ut;
+            (Bt.moved = !0, xt) && (Bt.ringStyle = null !== (nt = null === (Ut = kt.current) || void 0 === Ut ? void 0 : Ut.getAttribute("style")) && void 0 !== nt ? nt : null);
+            const it = (0, It.x)(dt.width, dt.height, Mt);
+            if (!Bt.home) {
+              var Wt;
+              Bt.to = {
                 dx: 0,
                 dy: 0
-              }, ui(Ui.id, Ui.to);
-              const ii = Gi(Ui.id),
-                ei = null !== (Qi = ti(Ui, ii)) && void 0 !== Qi ? Qi : {
+              }, rt(Bt.id, Bt.to);
+              const tt = Yt(Bt.id),
+                kt = null !== (Wt = wt(Bt, tt)) && void 0 !== Wt ? Wt : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: Ui.origin
+                  box: Bt.origin
                 },
-                Ri = (0, Bi.d)(Ui.origin);
-              Ui.home = {
-                centre: ii ? (0, Bi.d)(ii) : {
-                  x: Ri.x - Ui.from.dx * vi.width,
-                  y: Ri.y - Ui.from.dy * vi.height
+                St = (0, It.c)(Bt.origin);
+              Bt.home = {
+                centre: tt ? (0, It.c)(tt) : {
+                  x: St.x - Bt.from.dx * dt.width,
+                  y: St.y - Bt.from.dy * dt.height
                 },
-                anchor: ei
+                anchor: kt
               }
             }
-            const zi = Ui.home;
-            let Yi = !1;
-            const Oi = ii => {
-                Yi = !1;
-                let ei = (0, Bi.q)(ii.box, Ri / Ii, li / Ii, Xi);
-                const Wi = vi.width / 2;
-                if (mi && Math.abs((0, Bi.d)(Ui.origin).x + ei.x - Wi) <= lU / Ii) {
-                  const ui = Wi - (0, Bi.d)(Ui.origin).x,
-                    Ri = (0, Bi.q)(ii.box, ui, ei.y, Xi);
-                  Yi = Math.abs(Ri.x - ui) < .01, Yi && (ei = Ri)
+            const ft = Bt.home;
+            let Kt = !1;
+            const Qt = tt => {
+                Kt = !1;
+                let kt = (0, It.j)(tt.box, St / Dt, Lt / Dt, it);
+                const Nt = dt.width / 2;
+                if (gt && Math.abs((0, It.c)(Bt.origin).x + kt.x - Nt) <= gB / Dt) {
+                  const rt = Nt - (0, It.c)(Bt.origin).x,
+                    St = (0, It.j)(tt.box, rt, kt.y, it);
+                  Kt = Math.abs(St.x - rt) < .01, Kt && (kt = St)
                 }
-                const Gi = (0, Bi.y)(Ui.from, ei.x - ii.skew.x, ei.y - ii.skew.y, vi.width, vi.height);
-                Ui.to = PU(Gi), Ui.anchor = ii, ui(Ui.id, Ui.to)
+                const Yt = (0, It.q)(Bt.from, kt.x - tt.skew.x, kt.y - tt.skew.y, dt.width, dt.height);
+                Bt.to = xB(Yt), Bt.anchor = tt, rt(Bt.id, Bt.to)
               },
-              Ti = (0, Bi.q)(zi.anchor.box, Ri / Ii, li / Ii, Xi),
-              qi = Wi.current,
-              gi = (0, Bi.d)(Ui.origin),
-              ki = ((0, ri.Z)(Ui.id, di) ? mU : WU) / Ii;
-            if (Math.abs(gi.x + Ti.x - zi.centre.x) <= ki && Math.abs(gi.y + Ti.y - zi.centre.y) <= ki) Ui.to = {
+              ht = (0, It.j)(ft.anchor.box, St / Dt, Lt / Dt, it),
+              Ot = Nt.current,
+              jt = (0, It.c)(Bt.origin),
+              ct = ((0, Pt.Y)(Bt.id, Zt) ? NB : SB) / Dt;
+            if (Math.abs(jt.x + ht.x - ft.centre.x) <= ct && Math.abs(jt.y + ht.y - ft.centre.y) <= ct) Bt.to = {
               dx: 0,
               dy: 0
-            }, Ui.anchor = zi.anchor, Yi = mi && Math.abs(zi.centre.x - vi.width / 2) < 1, ui(Ui.id, Ui.to);
-            else if (Ui.away) Oi(Ui.away);
+            }, Bt.anchor = ft.anchor, Kt = gt && Math.abs(ft.centre.x - dt.width / 2) < 1, rt(Bt.id, Bt.to);
+            else if (Bt.away) Qt(Bt.away);
             else {
-              var ji;
-              Oi(zi.anchor), Ui.away = null !== (ji = ti(Ui, Gi(Ui.id))) && void 0 !== ji ? ji : zi.anchor, Oi(Ui.away)
+              var bt;
+              Qt(ft.anchor), Bt.away = null !== (bt = wt(Bt, Yt(Bt.id))) && void 0 !== bt ? bt : ft.anchor, Qt(Bt.away)
             }
-            null === qi || void 0 === qi || qi.classList.add("Shown"), null === qi || void 0 === qi || qi.classList.toggle("Snapped", Yi), (ii => {
-              const ui = ei.current;
-              if (ui) {
+            null === Ot || void 0 === Ot || Ot.classList.add("Shown"), null === Ot || void 0 === Ot || Ot.classList.toggle("Snapped", Kt), (tt => {
+              const rt = kt.current;
+              if (rt) {
                 const {
-                  skew: Ui,
-                  box: ei
-                } = ii.anchor;
-                ui.style.left = ei.left * Ii + "px", ui.style.top = ei.top * Ii + "px", ui.style.width = (ei.right - ei.left) * Ii + "px", ui.style.height = (ei.bottom - ei.top) * Ii + "px", ui.style.translate = `${((ii.to.dx-ii.from.dx)*vi.width+Ui.x)*Ii}px ${((ii.to.dy-ii.from.dy)*vi.height+Ui.y)*Ii}px`
+                  skew: Bt,
+                  box: kt
+                } = tt.anchor;
+                rt.style.left = kt.left * Dt + "px", rt.style.top = kt.top * Dt + "px", rt.style.width = (kt.right - kt.left) * Dt + "px", rt.style.height = (kt.bottom - kt.top) * Dt + "px", rt.style.translate = `${((tt.to.dx-tt.from.dx)*dt.width+Bt.x)*Dt}px ${((tt.to.dy-tt.from.dy)*dt.height+Bt.y)*Dt}px`
               }
-            })(Ui)
+            })(Bt)
           },
-          onPointerUp: ii => {
-            Ti(ii, !0)
+          onPointerUp: tt => {
+            ht(tt, !0)
           },
-          onPointerCancel: ii => {
-            Ti(ii, !1)
+          onPointerCancel: tt => {
+            ht(tt, !1)
           }
         }
       }
     }
-    var ZU = Ui(10719),
-      XU = Ui(7963),
-      QU = Ui(7922),
-      zU = Ui(7967),
-      YU = Ui(7969);
-    const dU = "<!DOCTYPE html><html><head></head><body></body></html>";
+    var UB = Bt(10700),
+      MB = Bt(7932),
+      iB = Bt(7880),
+      WB = Bt(7941),
+      fB = Bt(7950);
+    const KB = "<!DOCTYPE html><html><head></head><body></body></html>";
 
-    function sU(ii) {
-      return ii.map((ii => {
+    function ZB(tt) {
+      return tt.map((tt => {
         let {
-          id: ui,
-          box: Ui
-        } = ii;
-        return `${ui}:${Ui.left},${Ui.top},${Ui.right},${Ui.bottom}`
+          id: rt,
+          box: Bt
+        } = tt;
+        return `${rt}:${Bt.left},${Bt.top},${Bt.right},${Bt.bottom}`
       })).join(";")
     }
 
-    function OU(ii) {
-      const ui = [],
-        Ui = ui => (0, ri.Z)(ui) && !ii.documentElement.classList.contains((0, Gu.F)(ui));
-      for (const li of ii.querySelectorAll(`[${Ki.d}]`)) {
-        if (li.matches(".TouchInventoryKey.Hidden")) continue;
-        const ii = Ui(li.getAttribute(Ki.d)) ? li.querySelector(".ScaleOnHover") : null,
-          ei = (null !== ii && void 0 !== ii ? ii : li).getBoundingClientRect();
-        (ei.width > 0 || ei.height > 0) && ui.push({
-          id: li.getAttribute(Ki.d),
-          box: (0, Bi.j)(ei)
+    function XB(tt) {
+      const rt = [],
+        Bt = rt => (0, Pt.Y)(rt) && !tt.documentElement.classList.contains((0, Lr.H)(rt));
+      for (const Lt of tt.querySelectorAll(`[${Tt.i}]`)) {
+        if (Lt.matches(".TouchInventoryKey.Hidden")) continue;
+        const tt = Bt(Lt.getAttribute(Tt.i)) ? Lt.querySelector(".ScaleOnHover") : null,
+          kt = (null !== tt && void 0 !== tt ? tt : Lt).getBoundingClientRect();
+        (kt.width > 0 || kt.height > 0) && rt.push({
+          id: Lt.getAttribute(Tt.i),
+          box: (0, It.f)(kt)
         })
       }
-      const ei = ii => (0, Bi.O)(ui.filter((ui => {
+      const kt = tt => (0, It.C)(rt.filter((rt => {
           let {
-            id: Ui
-          } = ui;
-          return ii(Ui)
-        })).map((ii => {
+            id: Bt
+          } = rt;
+          return tt(Bt)
+        })).map((tt => {
           let {
-            box: ui
-          } = ii;
-          return ui
+            box: rt
+          } = tt;
+          return rt
         }))),
-        Ri = {};
-      for (const li of new Set(ui.map((ii => ii.id)))) Ri[li] = ei((ii => ii === li));
-      for (const [li, Gi] of Ki.l) {
-        const ii = ei((ii => Gi.has(ii)));
-        ii && (Ri[li] = ii)
+        St = {};
+      for (const Lt of new Set(rt.map((tt => tt.id)))) St[Lt] = kt((tt => tt === Lt));
+      for (const [Lt, Yt] of Tt.o) {
+        const tt = kt((tt => Yt.has(tt)));
+        tt && (St[Lt] = tt)
       }
-      const Wi = ii.querySelector(".TouchInventoryKeys"),
-        mi = Wi ? (0, Bi.j)(Wi.getBoundingClientRect()) : null;
+      const Nt = tt.querySelector(".TouchInventoryKeys"),
+        gt = Nt ? (0, It.f)(Nt.getBoundingClientRect()) : null;
       return {
-        boxes: Ri,
-        pieces: ui,
-        pairHome: mi
+        boxes: St,
+        pieces: rt,
+        pairHome: gt
       }
     }
 
-    function tU(ii, ui, Ui) {
-      const ei = ui.right - ui.left,
-        Ri = ui.bottom - ui.top;
-      return wu(ii, "cluster", (ui => {
-        const Wi = Ui => {
-            ui(Ui);
-            const ei = [...ii.querySelectorAll(`[${Ki.d}]:not(.HudPreviewGhost)`)].filter((ii => Ki.b.has(ii.getAttribute(Ki.d)))).map((ii => (0, Bi.j)(ii.getBoundingClientRect()))),
-              Ri = (0, Bi.O)(ei);
-            return Ri ? {
-              w: Ri.right - Ri.left,
-              h: Ri.bottom - Ri.top
+    function QB(tt, rt, Bt) {
+      const kt = rt.right - rt.left,
+        St = rt.bottom - rt.top;
+      return Hr(tt, "cluster", (rt => {
+        const Nt = Bt => {
+            rt(Bt);
+            const kt = [...tt.querySelectorAll(`[${Tt.i}]:not(.HudPreviewGhost)`)].filter((tt => Tt.e.has(tt.getAttribute(Tt.i)))).map((tt => (0, It.f)(tt.getBoundingClientRect()))),
+              St = (0, It.C)(kt);
+            return St ? {
+              w: St.right - St.left,
+              h: St.bottom - St.top
             } : null
           },
-          mi = ii => !ii || ii.w <= ei && ii.h <= Ri,
-          li = Wi(1),
-          Gi = Wi(ri.h);
-        if (!li || mi(Gi)) return ri.h;
-        const Ii = (ii, ui, Ui) => ui > ii ? 1 + (Ui - ii) * (ri.h - 1) / (ui - ii) : ri.h;
-        let vi = Math.floor(Math.min(ri.h, Ii(li.w, Gi.w, ei), Ii(li.h, Gi.h, Ri)) / Ui + 1e-6) * Ui;
-        for (; vi > 1 && !mi(Wi(vi));) vi = Math.round(100 * (vi - Ui)) / 100;
-        return Math.max(1, vi)
+          gt = tt => !tt || tt.w <= kt && tt.h <= St,
+          Lt = Nt(1),
+          Yt = Nt(Pt.j);
+        if (!Lt || gt(Yt)) return Pt.j;
+        const Dt = (tt, rt, Bt) => rt > tt ? 1 + (Bt - tt) * (Pt.j - 1) / (rt - tt) : Pt.j;
+        let dt = Math.floor(Math.min(Pt.j, Dt(Lt.w, Yt.w, kt), Dt(Lt.h, Yt.h, St)) / Bt + 1e-6) * Bt;
+        for (; dt > 1 && !gt(Nt(dt));) dt = Math.round(100 * (dt - Bt)) / 100;
+        return Math.max(1, dt)
       }))
     }
 
-    function TU(ii) {
-      xu(document, ii, "ends");
-      const ui = (0, YU.i)(ii);
-      return xu(document, ii, ui), (0, QU.g)(ii, {
+    function wB(tt) {
+      Ar(document, tt, "ends");
+      const rt = (0, fB.h)(tt);
+      return Ar(document, tt, rt), (0, iB.d)(tt, {
         inGame: !1
-      }), ui
+      }), rt
     }
 
-    function qU(ii) {
-      return "above" === TU(ii)
+    function hB(tt) {
+      return "above" === wB(tt)
     }
 
-    function hU(ii) {
-      const ui = ii.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== ui && "1" === getComputedStyle(ui).getPropertyValue("--touch-shop-above").trim()
+    function OB(tt) {
+      const rt = tt.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== rt && "1" === getComputedStyle(rt).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function gU(ii, ui) {
+    function jB(tt, rt) {
       let {
-        layout: Ui,
-        orientation: ei,
-        viewport: Wi,
-        replicaKey: mi,
-        joystickFixed: li,
-        newHud: Gi = !1,
-        busy: Ii
-      } = ui;
-      const [vi, Si] = (0, Ri.useState)(null), [Pi, Di] = (0, Ri.useState)({
+        layout: Bt,
+        orientation: kt,
+        viewport: Nt,
+        replicaKey: gt,
+        joystickFixed: Lt,
+        newHud: Yt = !1,
+        busy: Dt
+      } = rt;
+      const [dt, xt] = (0, St.useState)(null), [nt, Ut] = (0, St.useState)({
         boxes: {},
         pieces: []
-      }), [Zi, Xi] = (0, Ri.useState)({
+      }), [Mt, it] = (0, St.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [Qi, zi] = (0, Ri.useState)("ends"), [Yi, di] = (0, Ri.useState)(!1), [si, Oi] = (0, Ri.useState)(!1), ti = (0, Ri.useCallback)((ii => {
-        di(ii), ii && Oi(!0)
-      }), []), Ti = Ui.hudLayouts[ei].hudSafe;
-      (0, Ri.useLayoutEffect)((() => function(ii, ui) {
-        const Ui = ii.contentDocument;
+      }), [Wt, ft] = (0, St.useState)("ends"), [Kt, Zt] = (0, St.useState)(!1), [Xt, Qt] = (0, St.useState)(!1), wt = (0, St.useCallback)((tt => {
+        Zt(tt), tt && Qt(!0)
+      }), []), ht = Bt.hudLayouts[kt].hudSafe;
+      (0, St.useLayoutEffect)((() => function(tt, rt) {
+        const Bt = tt.contentDocument;
         try {
-          Ui.open(), Ui.write(dU), Ui.close()
+          Bt.open(), Bt.write(KB), Bt.close()
         } catch {
-          const Ui = () => {
-            const ei = ii.contentDocument;
-            "about:srcdoc" === (null === ei || void 0 === ei ? void 0 : ei.URL) && "complete" === ei.readyState && (ii.removeEventListener("load", Ui), ui(ei))
+          const Bt = () => {
+            const kt = tt.contentDocument;
+            "about:srcdoc" === (null === kt || void 0 === kt ? void 0 : kt.URL) && "complete" === kt.readyState && (tt.removeEventListener("load", Bt), rt(kt))
           };
-          return ii.addEventListener("load", Ui), ii.srcdoc = dU, () => {
-            ii.removeEventListener("load", Ui)
+          return tt.addEventListener("load", Bt), tt.srcdoc = KB, () => {
+            tt.removeEventListener("load", Bt)
           }
         }
-        return ui(Ui), () => {}
-      }(ii.current, Si)), [ii]);
-      const qi = (0, Ri.useCallback)((() => {
-          vi && ((0, lu.u)(vi), function(ii) {
-            const ui = ii.querySelector(`.${hu.i}`),
-              Ui = ui ? `${ui.offsetHeight}px` : "",
-              ei = ii.documentElement.style;
-            ei.getPropertyValue(hu.f) !== Ui && ei.setProperty(hu.f, Ui)
-          }(vi), Di(OU(vi)), Xi(function(ii, ui) {
-            const Ui = Ju(ii),
-              [ei, Ri, Wi, mi] = ui ? (0, Gu.w)(ui, window.innerWidth, window.innerHeight, Ui) : Ui;
+        return rt(Bt), () => {}
+      }(tt.current, xt)), [tt]);
+      const Ot = (0, St.useCallback)((() => {
+          dt && ((0, gr.E)(dt), function(tt) {
+            const rt = tt.querySelector(`.${Or.k}`),
+              Bt = rt ? `${rt.offsetHeight}px` : "",
+              kt = tt.documentElement.style;
+            kt.getPropertyValue(Or.g) !== Bt && kt.setProperty(Or.g, Bt)
+          }(dt), Ut(XB(dt)), it(function(tt, rt) {
+            const Bt = er(tt),
+              [kt, St, Nt, gt] = rt ? (0, Lr.D)(rt, window.innerWidth, window.innerHeight, Bt) : Bt;
             return {
-              top: ei,
-              right: Ri,
-              bottom: Wi,
-              left: mi
+              top: kt,
+              right: St,
+              bottom: Nt,
+              left: gt
             }
-          }(vi, Ti)))
-        }), [vi, Ti]),
-        gi = (0, Ri.useCallback)((() => {
-          vi && zi(TU(vi))
-        }), [vi]),
-        ri = (0, Ri.useRef)((() => {}));
-      return ri.current = () => {
-        gi(), Ii() || qi()
-      }, (0, Ri.useLayoutEffect)((() => {
-        if (vi) return Fu(document, vi, (() => {
-          ri.current()
-        }), ti)
-      }), [vi, ti]), (0, Ri.useLayoutEffect)(gi, [gi, Wi]), (0, Ri.useLayoutEffect)((() => {
-        vi && (xu(document, vi, Qi), Mu(document, vi, Ui, ei, li, Gi), gi(), qi())
-      }), [vi, Ui, ei, Qi, mi, li, Gi, Wi, qi, gi]), (0, Ri.useEffect)((() => {
-        var ii;
-        if (!vi) return;
-        const ui = new ResizeObserver((() => {
-          Ii() || qi()
+          }(dt, ht)))
+        }), [dt, ht]),
+        jt = (0, St.useCallback)((() => {
+          dt && ft(wB(dt))
+        }), [dt]),
+        Pt = (0, St.useRef)((() => {}));
+      return Pt.current = () => {
+        jt(), Dt() || Ot()
+      }, (0, St.useLayoutEffect)((() => {
+        if (dt) return Jr(document, dt, (() => {
+          Pt.current()
+        }), wt)
+      }), [dt, wt]), (0, St.useLayoutEffect)(jt, [jt, Nt]), (0, St.useLayoutEffect)((() => {
+        dt && (Ar(document, dt, Wt), lr(document, dt, Bt, kt, Lt, Yt), jt(), Ot())
+      }), [dt, Bt, kt, Wt, gt, Lt, Yt, Nt, Ot, jt]), (0, St.useEffect)((() => {
+        var tt;
+        if (!dt) return;
+        const rt = new ResizeObserver((() => {
+          Dt() || Ot()
         }));
-        for (const Ui of vi.querySelectorAll(`[${Ki.d}]`)) ui.observe(Ui);
-        return null === (ii = vi.fonts) || void 0 === ii || ii.ready.then(qi), () => {
-          ui.disconnect()
+        for (const Bt of dt.querySelectorAll(`[${Tt.i}]`)) rt.observe(Bt);
+        return null === (tt = dt.fonts) || void 0 === tt || tt.ready.then(Ot), () => {
+          rt.disconnect()
         }
-      }), [vi, qi, Ii, mi]), {
-        doc: vi,
-        boxes: Pi.boxes,
-        pieces: Pi.pieces,
-        insets: Zi,
-        keysAbove: "above" === Qi,
-        ready: Yi,
-        settled: si
+      }), [dt, Ot, Dt, gt]), {
+        doc: dt,
+        boxes: nt.boxes,
+        pieces: nt.pieces,
+        insets: Mt,
+        keysAbove: "above" === Wt,
+        ready: Kt,
+        settled: Xt
       }
     }
-    const rU = 250;
+    const PB = 250;
 
-    function kU(ii) {
-      var ui;
+    function cB(tt) {
+      var rt;
       const {
-        layout: Ui,
-        orientation: Wi,
-        selected: mi,
-        onSelect: li,
-        onMove: Ii,
-        canMove: vi,
-        actionButtons: Si,
-        joystickFixed: Pi,
-        presence: Di,
-        keyNames: Zi,
-        maxHeight: Qi,
-        apiRef: zi,
-        newHud: Yi
-      } = ii, {
-        t: di
-      } = (0, ei.H)(), si = function() {
-        const [ii, ui] = (0, Ji.c)();
-        return (0, Ri.useMemo)((() => ({
-          width: ii,
-          height: ui
-        })), [ii, ui])
-      }(), ti = (null !== (ui = (0, Xi.i)("maxAuraLevel")) && void 0 !== ui ? ui : 0) > 0, Ti = Ui.hudLayouts[Wi], qi = (0, Ri.useRef)(null), gi = (0, Ri.useRef)(null), ki = (0, Ri.useRef)(null), ji = (0, Ri.useRef)(null), ni = (0, Ri.useRef)(null), Vi = (0, Ri.useRef)(null), Ei = (0, wi.b)(qi).width, Ni = Ei > 0 ? (0, Bi.H)(Ei, si.width, si.height, Qi) : 0, yi = (0, Ri.useRef)((() => !1)), ci = (0, Ri.useCallback)((() => yi.current()), []), oi = `${Si}:${Pi}:${ti}:${Yi}`, {
-        doc: Fi,
-        boxes: xi,
-        pieces: ai,
-        insets: Ai,
-        keysAbove: Mi,
-        ready: bi,
-        settled: Iu
-      } = gU(ki, {
-        layout: Ui,
-        orientation: Wi,
-        viewport: si,
-        replicaKey: oi,
-        joystickFixed: Pi,
-        newHud: Yi,
-        busy: ci
-      }), vu = (0, Ri.useCallback)((function(ii) {
-        Fi && function(ii, ui, Ui, ei, Ri) {
-          Mu(document, ii, ui, Ui, ei, arguments.length > 5 && void 0 !== arguments[5] && arguments[5]), "shop" === Ri ? qU(ii) : ("bag" !== Ri && "inventory" !== Ri && "hotbar" !== Ri || (0, XU.e)(ii), (0, zU.l)(ii))
-        }(Fi, ii, Wi, Pi, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, Yi)
-      }), [Fi, Wi, Pi, Yi]), Su = (0, Ri.useCallback)((ii => {
-        if (!Fi || !Iu) return null;
-        vu(ii);
-        const ui = qU(Fi),
-          Ui = function(ii, ui) {
+        layout: Bt,
+        orientation: Nt,
+        selected: gt,
+        onSelect: Lt,
+        onMove: Dt,
+        canMove: dt,
+        actionButtons: xt,
+        joystickFixed: nt,
+        presence: Ut,
+        keyNames: Mt,
+        maxHeight: Wt,
+        apiRef: ft,
+        newHud: Kt
+      } = tt, {
+        t: Zt
+      } = (0, kt.B)(), Xt = function() {
+        const [tt, rt] = (0, Ht.b)();
+        return (0, St.useMemo)((() => ({
+          width: tt,
+          height: rt
+        })), [tt, rt])
+      }(), wt = (null !== (rt = (0, it.h)("maxAuraLevel")) && void 0 !== rt ? rt : 0) > 0, ht = Bt.hudLayouts[Nt], Ot = (0, St.useRef)(null), jt = (0, St.useRef)(null), ct = (0, St.useRef)(null), bt = (0, St.useRef)(null), mt = (0, St.useRef)(null), yt = (0, St.useRef)(null), pt = (0, vt.d)(Ot).width, Ct = pt > 0 ? (0, It.w)(pt, Xt.width, Xt.height, Wt) : 0, Vt = (0, St.useRef)((() => !1)), ut = (0, St.useCallback)((() => Vt.current()), []), Jt = `${xt}:${nt}:${wt}:${Kt}`, {
+        doc: At,
+        boxes: qt,
+        pieces: zt,
+        insets: lt,
+        keysAbove: ot,
+        ready: et,
+        settled: Yr
+      } = jB(ct, {
+        layout: Bt,
+        orientation: Nt,
+        viewport: Xt,
+        replicaKey: Jt,
+        joystickFixed: nt,
+        newHud: Kt,
+        busy: ut
+      }), Dr = (0, St.useCallback)((function(tt) {
+        At && function(tt, rt, Bt, kt, St) {
+          lr(document, tt, rt, Bt, kt, arguments.length > 5 && void 0 !== arguments[5] && arguments[5]), "shop" === St ? hB(tt) : ("bag" !== St && "inventory" !== St && "hotbar" !== St || (0, MB.d)(tt), (0, WB.k)(tt))
+        }(At, tt, Nt, nt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, Kt)
+      }), [At, Nt, nt, Kt]), dr = (0, St.useCallback)((tt => {
+        if (!At || !Yr) return null;
+        Dr(tt);
+        const rt = hB(At),
+          Bt = function(tt, rt) {
             let {
-              boxes: Ui,
-              pieces: ei,
-              pairHome: Ri
-            } = ii;
-            const Wi = ei.find((ii => Ki.i.has(ii.id)));
-            if (!Wi || !Ri) return Ui;
-            const mi = (0, Bi.d)(Ri),
-              li = ui(Wi.id),
-              Gi = Cu(Wi.box) / li / 2,
-              Ii = (Wi.box.bottom - Wi.box.top) / li / 2;
+              boxes: Bt,
+              pieces: kt,
+              pairHome: St
+            } = tt;
+            const Nt = kt.find((tt => Tt.n.has(tt.id)));
+            if (!Nt || !St) return Bt;
+            const gt = (0, It.c)(St),
+              Lt = rt(Nt.id),
+              Yt = Rr(Nt.box) / Lt / 2,
+              Dt = (Nt.box.bottom - Nt.box.top) / Lt / 2;
             return {
-              ...Ui,
+              ...Bt,
               inventory: {
-                left: mi.x - Gi,
-                top: mi.y - Ii,
-                right: mi.x + Gi,
-                bottom: mi.y + Ii
+                left: gt.x - Yt,
+                top: gt.y - Dt,
+                right: gt.x + Yt,
+                bottom: gt.y + Dt
               }
             }
-          }(OU(Fi), (ui => (0, ri.K)(ii, Wi, ui)[2]));
+          }(XB(At), (rt => (0, Pt.G)(tt, Nt, rt)[2]));
         return {
-          boxes: Ui,
-          keysAbove: ui,
-          shopAlone: hU(Fi)
+          boxes: Bt,
+          keysAbove: rt,
+          shopAlone: OB(At)
         }
-      }), [Fi, Iu, vu, Wi]), Pu = (0, Ri.useRef)(null), Du = (0, Ri.useRef)(null), Zu = (0, Ri.useRef)(Ui);
-      Zu.current = Ui;
-      const Xu = (0, Ri.useCallback)((() => {
-        null !== Pu.current && (cancelAnimationFrame(Pu.current), Pu.current = null)
+      }), [At, Yr, Dr, Nt]), xr = (0, St.useRef)(null), nr = (0, St.useRef)(null), Ur = (0, St.useRef)(Bt);
+      Ur.current = Bt;
+      const Mr = (0, St.useCallback)((() => {
+        null !== xr.current && (cancelAnimationFrame(xr.current), xr.current = null)
       }), []);
-      (0, Ri.useEffect)((() => Xu), [Ui, Xu]);
-      const Qu = (0, Ri.useRef)(-1 / 0),
+      (0, St.useEffect)((() => Mr), [Bt, Mr]);
+      const ir = (0, St.useRef)(-1 / 0),
         {
-          lockable: zu
-        } = ii,
-        Yu = (0, Ri.useCallback)((function(ii) {
-          let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (vu(ii, ui), Qu.current = performance.now(), !Iu || 0 === Ui.hudLayouts[Wi].hudLocked.length) return;
-          const ei = Ui;
-          Xu(), Pu.current = requestAnimationFrame((() => {
-            var Ui;
-            if (Pu.current = null, Zu.current !== ei) return;
-            const Ri = (null === (Ui = Du.current) || void 0 === Ui ? void 0 : Ui.from) === ei ? Du.current.measured : Su(ei);
-            Ri && (Du.current = {
-              from: ei,
-              measured: Ri
-            }), vu(Ri ? uU(ei, ii, Wi, si, Su, {
-              canKeep: zu,
+          lockable: Wr
+        } = tt,
+        fr = (0, St.useCallback)((function(tt) {
+          let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (Dr(tt, rt), ir.current = performance.now(), !Yr || 0 === Bt.hudLayouts[Nt].hudLocked.length) return;
+          const kt = Bt;
+          Mr(), xr.current = requestAnimationFrame((() => {
+            var Bt;
+            if (xr.current = null, Ur.current !== kt) return;
+            const St = (null === (Bt = nr.current) || void 0 === Bt ? void 0 : Bt.from) === kt ? nr.current.measured : dr(kt);
+            St && (nr.current = {
+              from: kt,
+              measured: St
+            }), Dr(St ? tB(kt, tt, Nt, Xt, dr, {
+              canKeep: Wr,
               passes: 1,
-              before: Ri
-            }) : ii, ui)
+              before: St
+            }) : tt, rt)
           }))
-        }), [vu, Iu, Ui, Wi, si, Su, zu, Xu]),
-        du = DU({
-          preview: (ii, ui) => {
-            ui ? Yu((0, ri.vb)(Ui, Wi, ii, ui), ii) : (Xu(), vu(Ui, ii))
+        }), [Dr, Yr, Bt, Nt, Xt, dr, Wr, Mr]),
+        Kr = nB({
+          preview: (tt, rt) => {
+            rt ? fr((0, Pt.Eb)(Bt, Nt, tt, rt), tt) : (Mr(), Dr(Bt, tt))
           },
-          stageRef: gi,
-          ringRef: ji,
-          centreLineRef: ni,
-          snapCentre: Ui.hudSnapCentre,
-          ready: Iu,
-          measure: ii => {
-            const ui = Fi && bi ? OU(Fi).boxes[ii] : void 0;
-            return ui && (0, Bi.n)(ui, si.width, si.height) ? ui : null
+          stageRef: jt,
+          ringRef: bt,
+          centreLineRef: mt,
+          snapCentre: Bt.hudSnapCentre,
+          ready: Yr,
+          measure: tt => {
+            const rt = At && et ? XB(At).boxes[tt] : void 0;
+            return rt && (0, It.h)(rt, Xt.width, Xt.height) ? rt : null
           },
-          k: Ni,
-          viewport: si,
-          boxes: xi,
-          pieces: ai,
-          selected: mi,
-          insets: Ai,
-          layout: Ti,
-          canMove: vi,
-          onSelect: li,
-          onMove: (ii, ui, Ui) => {
-            Xu(), Ii(ii, ui, Ui)
+          k: Ct,
+          viewport: Xt,
+          boxes: qt,
+          pieces: zt,
+          selected: gt,
+          insets: lt,
+          layout: ht,
+          canMove: dt,
+          onSelect: Lt,
+          onMove: (tt, rt, Bt) => {
+            Mr(), Dt(tt, rt, Bt)
           },
-          newHud: Yi
+          newHud: Kt
         });
-      (0, Ri.useLayoutEffect)((() => {
-        yi.current = du.busy
-      }), [du.busy]);
-      const su = (0, Ri.useRef)([]),
-        Ou = (0, Ri.useRef)(Ti.hudElements);
-      (0, Ri.useEffect)((() => {
-        for (const Ri of Object.keys(Ti.hudElements)) {
-          var ii, ui, Ui, ei;
-          (null !== (ii = null === (ui = Ti.hudElements[Ri]) || void 0 === ui ? void 0 : ui[2]) && void 0 !== ii ? ii : 1) > (null !== (Ui = null === (ei = Ou.current[Ri]) || void 0 === ei ? void 0 : ei[2]) && void 0 !== Ui ? Ui : 1) && vi(Ri) && !(0, lu.q)(Ri, Ti.hudElements[Ri], Yi) && su.current.push(...(0, Ki.C)(Ri, Mi, vi))
+      (0, St.useLayoutEffect)((() => {
+        Vt.current = Kr.busy
+      }), [Kr.busy]);
+      const Zr = (0, St.useRef)([]),
+        Xr = (0, St.useRef)(ht.hudElements);
+      (0, St.useEffect)((() => {
+        for (const St of Object.keys(ht.hudElements)) {
+          var tt, rt, Bt, kt;
+          (null !== (tt = null === (rt = ht.hudElements[St]) || void 0 === rt ? void 0 : rt[2]) && void 0 !== tt ? tt : 1) > (null !== (Bt = null === (kt = Xr.current[St]) || void 0 === kt ? void 0 : kt[2]) && void 0 !== Bt ? Bt : 1) && dt(St) && !(0, gr.A)(St, ht.hudElements[St], Kt) && Zr.current.push(...(0, Tt.E)(St, ot, dt))
         }
-        Ou.current = Ti.hudElements
-      }), [Ti.hudElements, vi, Mi, Yi]), (0, Ri.useEffect)((() => {
-        if (!bi) return;
-        const ii = (0, Bi.I)(si.width, si.height, Ai);
-        for (const Ui of (0, Ki.B)(su.current.splice(0), xi, ii, vi)) {
-          const ei = xi[Ui];
-          if (!ei || du.busy() || !(0, Bi.n)(ei, si.width, si.height)) continue;
-          const Ri = (0, Bi.K)(ei, ii);
-          if (0 !== Ri.x || 0 !== Ri.y) {
-            var ui;
-            const [ii, ei] = null !== (ui = Ti.hudElements[Ui]) && void 0 !== ui ? ui : [0, 0];
-            Ii(Ui, ii + Ri.x / si.width, ei + Ri.y / si.height, !0)
+        Xr.current = ht.hudElements
+      }), [ht.hudElements, dt, ot, Kt]), (0, St.useEffect)((() => {
+        if (!et) return;
+        const tt = (0, It.x)(Xt.width, Xt.height, lt);
+        for (const Bt of (0, Tt.C)(Zr.current.splice(0), qt, tt, dt)) {
+          const kt = qt[Bt];
+          if (!kt || Kr.busy() || !(0, It.h)(kt, Xt.width, Xt.height)) continue;
+          const St = (0, It.A)(kt, tt);
+          if (0 !== St.x || 0 !== St.y) {
+            var rt;
+            const [tt, kt] = null !== (rt = ht.hudElements[Bt]) && void 0 !== rt ? rt : [0, 0];
+            Dt(Bt, tt + St.x / Xt.width, kt + St.y / Xt.height, !0)
           }
         }
-      }), [xi, bi]), (0, Ri.useImperativeHandle)(zi, (() => ({
-        setScale: (ii, ui) => {
-          Yu((0, ri.vb)(Ui, Wi, ii, {
-            scale: ui
+      }), [qt, et]), (0, St.useImperativeHandle)(ft, (() => ({
+        setScale: (tt, rt) => {
+          fr((0, Pt.Eb)(Bt, Nt, tt, {
+            scale: rt
           }))
         },
-        setKeyStyle: ii => {
-          vu({
-            ...Ui,
-            ...ii
+        setKeyStyle: tt => {
+          Dr({
+            ...Bt,
+            ...tt
           })
         },
-        keepLocks: (ii, ui) => (Xu(), uU(ii, ui, Wi, si, Su, {
-          canKeep: zu
+        keepLocks: (tt, rt) => (Mr(), tB(tt, rt, Nt, Xt, dr, {
+          canKeep: Wr
         })),
-        setSafe: ii => {
-          const ui = (0, Gu.w)(ii, si.width, si.height, Ju(null !== Fi && void 0 !== Fi ? Fi : document));
-          Yu((0, ri.Db)(Ui, Wi, ii)), Vi.current && (Vi.current.style.inset = ui.map((ii => ii * Ni + "px")).join(" "))
+        setSafe: tt => {
+          const rt = (0, Lr.D)(tt, Xt.width, Xt.height, er(null !== At && void 0 !== At ? At : document));
+          fr((0, Pt.Gb)(Bt, Nt, tt)), yt.current && (yt.current.style.inset = rt.map((tt => tt * Ct + "px")).join(" "))
         }
-      })), [vu, Yu, Su, Xu, zu, Fi, Ui, Wi, si, Ni]);
-      const tu = (0, ri.A)(Ti.hudElements),
-        Tu = mi ? xi[mi] : void 0,
-        qu = mi ? (0, Ki.w)(mi, Si, di, Zi) : "",
-        hu = Math.max(11, .8 * parseFloat(getComputedStyle(document.documentElement).fontSize)),
-        gu = mi && Tu ? function(ii, ui, Ui, ei, Ri, Wi, mi) {
-          var li;
-          let Gi = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-          const Ii = (ui.left + ui.right) / 2,
-            vi = (ui.top + ui.bottom) / 2,
-            Si = ([...Ui].reduce(((ii, ui) => ii + (eu.test(ui) ? uu : iu)), 0) * mi + Uu) / Ri,
-            Pi = Ci * mi / Ri,
-            Di = Ru / Ri,
-            Zi = {
+      })), [Dr, fr, dr, Mr, Wr, At, Bt, Nt, Xt, Ct]);
+      const Qr = (0, Pt.v)(ht.hudElements),
+        wr = gt ? qt[gt] : void 0,
+        hr = gt ? (0, Tt.y)(gt, xt, Zt, Mt) : "",
+        Or = Math.max(11, .8 * parseFloat(getComputedStyle(document.documentElement).fontSize)),
+        jr = gt && wr ? function(tt, rt, Bt, kt, St, Nt, gt) {
+          var Lt;
+          let Yt = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+          const Dt = (rt.left + rt.right) / 2,
+            dt = (rt.top + rt.bottom) / 2,
+            xt = ([...Bt].reduce(((tt, rt) => tt + (Br.test(rt) ? tr : Et)), 0) * gt + rr) / St,
+            nt = Rt * gt / St,
+            Ut = kr / St,
+            Mt = {
               Above: {
-                left: Ii - Si / 2,
-                top: ui.top - Di - Pi,
-                right: Ii + Si / 2,
-                bottom: ui.top - Di
+                left: Dt - xt / 2,
+                top: rt.top - Ut - nt,
+                right: Dt + xt / 2,
+                bottom: rt.top - Ut
               },
               Below: {
-                left: Ii - Si / 2,
-                top: ui.bottom + Di,
-                right: Ii + Si / 2,
-                bottom: ui.bottom + Di + Pi
+                left: Dt - xt / 2,
+                top: rt.bottom + Ut,
+                right: Dt + xt / 2,
+                bottom: rt.bottom + Ut + nt
               },
               Left: {
-                left: ui.left - Di - Si,
-                top: vi - Pi / 2,
-                right: ui.left - Di,
-                bottom: vi + Pi / 2
+                left: rt.left - Ut - xt,
+                top: dt - nt / 2,
+                right: rt.left - Ut,
+                bottom: dt + nt / 2
               },
               Right: {
-                left: ui.right + Di,
-                top: vi - Pi / 2,
-                right: ui.right + Di + Si,
-                bottom: vi + Pi / 2
+                left: rt.right + Ut,
+                top: dt - nt / 2,
+                right: rt.right + Ut + xt,
+                bottom: dt + nt / 2
               }
             },
-            Xi = (0, Ki.m)(ii, Gi),
-            Qi = ei.filter((Ui => {
+            it = (0, Tt.p)(tt, Yt),
+            Wt = kt.filter((Bt => {
               let {
-                id: ei,
-                box: Ri
-              } = Ui;
-              return ei !== ii && !(Xi.includes(ei) && mu(Ri, ui))
+                id: kt,
+                box: St
+              } = Bt;
+              return kt !== tt && !(it.includes(kt) && Nr(St, rt))
             }));
-          return null !== (li = Wu.find((ii => {
-            const ui = Zi[ii];
-            return ui.left >= 0 && ui.top >= 0 && ui.right <= Wi.width && ui.bottom <= Wi.height && !Qi.some((ii => {
+          return null !== (Lt = Sr.find((tt => {
+            const rt = Mt[tt];
+            return rt.left >= 0 && rt.top >= 0 && rt.right <= Nt.width && rt.bottom <= Nt.height && !Wt.some((tt => {
               let {
-                box: Ui
-              } = ii;
-              return (0, Bi.o)(ui, Ui, 0)
+                box: Bt
+              } = tt;
+              return (0, It.i)(rt, Bt, 0)
             }))
-          }))) && void 0 !== li ? li : null
-        }(mi, Tu, qu, ai, Ni, si, hu, Yi) : null,
-        ru = mi ? (0, Li.h)(mi, ai, Ti, Yi) : [],
-        ku = new Set((0, lu.p)(Ti.hudElements, Yi)),
-        ju = ru.join(),
-        Hu = (0, Ri.useRef)(ii.onReady);
-      Hu.current = ii.onReady, (0, Ri.useEffect)((() => {
-        var ii;
-        null === (ii = Hu.current) || void 0 === ii || ii.call(Hu, Iu)
-      }), [Iu]);
-      const Eu = (0, Ri.useRef)(ii.onMeasured);
-      (0, Ri.useLayoutEffect)((() => {
-        Eu.current = ii.onMeasured
+          }))) && void 0 !== Lt ? Lt : null
+        }(gt, wr, hr, zt, Ct, Xt, Or, Kt) : null,
+        Pr = gt ? (0, Gt.g)(gt, zt, ht, Kt) : [],
+        cr = new Set((0, gr.x)(ht.hudElements, Kt)),
+        br = Pr.join(),
+        Fr = (0, St.useRef)(tt.onReady);
+      Fr.current = tt.onReady, (0, St.useEffect)((() => {
+        var tt;
+        null === (tt = Fr.current) || void 0 === tt || tt.call(Fr, Yr)
+      }), [Yr]);
+      const pr = (0, St.useRef)(tt.onMeasured);
+      (0, St.useLayoutEffect)((() => {
+        pr.current = tt.onMeasured
       }));
-      const fu = (0, Ri.useRef)({
+      const ar = (0, St.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        Nu = [sU(ai), si.width, si.height, Ai.top, Ai.right, Ai.bottom, Ai.left, bi, oi].join("|");
-      (0, Ri.useEffect)((() => {
-        const ii = ju ? ju.split(",") : [],
-          ui = () => {
-            var ui;
-            null === (ui = Eu.current) || void 0 === ui || ui.call(Eu, xi, ii, fu.current.caps)
+        sr = [ZB(zt), Xt.width, Xt.height, lt.top, lt.right, lt.bottom, lt.left, et, Jt].join("|");
+      (0, St.useEffect)((() => {
+        const tt = br ? br.split(",") : [],
+          rt = () => {
+            var rt;
+            null === (rt = pr.current) || void 0 === rt || rt.call(pr, qt, tt, ar.current.caps)
           };
-        let Ui;
-        const ei = () => {
-          const ii = Zu.current;
-          if (!Fi || ii === fu.current.layout && Nu === fu.current.input) return !1;
-          const Ri = Qu.current + rU - performance.now();
-          return ii === fu.current.layout && (Ri > 0 || ci()) ? (Ui = setTimeout((() => {
-            ei() && ui()
-          }), Math.max(Ri, rU / 4)), !1) : (fu.current = {
-            layout: ii,
-            input: Nu,
+        let Bt;
+        const kt = () => {
+          const tt = Ur.current;
+          if (!At || tt === ar.current.layout && sr === ar.current.input) return !1;
+          const St = ir.current + PB - performance.now();
+          return tt === ar.current.layout && (St > 0 || ut()) ? (Bt = setTimeout((() => {
+            kt() && rt()
+          }), Math.max(St, PB / 4)), !1) : (ar.current = {
+            layout: tt,
+            input: sr,
             caps: {
-              hotbar: Bu(Fi, ri.p),
-              cluster: tU(Fi, (0, Bi.I)(si.width, si.height, Ai), ri.p)
+              hotbar: vr(At, Pt.m),
+              cluster: QB(At, (0, It.x)(Xt.width, Xt.height, lt), Pt.m)
             }
           }, !0)
         };
-        return ei(), ui(), () => {
-          clearTimeout(Ui)
+        return kt(), rt(), () => {
+          clearTimeout(Bt)
         }
-      }), [xi, ju, Fi, si, Ai, Nu, ci]);
-      const yu = ii => ({
-        left: ii.left * Ni,
-        top: ii.top * Ni,
-        width: (ii.right - ii.left) * Ni,
-        height: (ii.bottom - ii.top) * Ni
+      }), [qt, br, At, Xt, lt, sr, ut]);
+      const Cr = tt => ({
+        left: tt.left * Ct,
+        top: tt.top * Ct,
+        width: (tt.right - tt.left) * Ct,
+        height: (tt.bottom - tt.top) * Ct
       });
-      return (0, Oi.jsx)("div", {
-        ref: qi,
+      return (0, Qt.jsx)("div", {
+        ref: Ot,
         className: "HudPreviewBox",
         style: {
-          height: si.height * Ni
+          height: Xt.height * Ct
         },
-        children: (0, Oi.jsxs)("div", {
-          ref: gi,
+        children: (0, Qt.jsxs)("div", {
+          ref: jt,
           className: "HudPreviewStage",
           style: {
-            width: si.width * Ni,
-            height: si.height * Ni
+            width: Xt.width * Ct,
+            height: Xt.height * Ct
           },
-          children: [(0, Oi.jsx)("iframe", {
-            ref: ki,
+          children: [(0, Qt.jsx)("iframe", {
+            ref: ct,
             className: "HudPreviewFrame",
-            title: di("hudLayout:preview"),
+            title: Zt("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: si.width,
-              height: si.height,
-              transform: `scale(${Ni})`
+              width: Xt.width,
+              height: Xt.height,
+              transform: `scale(${Ct})`
             }
-          }), Fi && (0, Hi.createPortal)((0, Oi.jsx)(nu, {
-            presence: Di,
-            portraitPhone: (0, Vu.v)(si.width, si.height),
-            hidden: tu,
-            actionButtons: Si,
-            joystickFixed: Pi,
-            keysAbove: Mi,
-            auraBar: ti,
-            moved: ku,
-            newHud: Yi
-          }), Fi.body), (0, Oi.jsxs)("div", {
+          }), At && (0, Ft.createPortal)((0, Qt.jsx)(mr, {
+            presence: Ut,
+            portraitPhone: (0, yr.v)(Xt.width, Xt.height),
+            hidden: Qr,
+            actionButtons: xt,
+            joystickFixed: nt,
+            keysAbove: ot,
+            auraBar: wt,
+            moved: cr,
+            newHud: Kt
+          }), At.body), (0, Qt.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...du.handlers,
-            ...ZU.c,
-            children: [(0, Oi.jsx)("div", {
-              ref: Vi,
+            ...Kr.handlers,
+            ...UB.c,
+            children: [(0, Qt.jsx)("div", {
+              ref: yt,
               className: "HudPreviewSafeZone",
               style: {
-                top: Ai.top * Ni,
-                right: Ai.right * Ni,
-                bottom: Ai.bottom * Ni,
-                left: Ai.left * Ni
+                top: lt.top * Ct,
+                right: lt.right * Ct,
+                bottom: lt.bottom * Ct,
+                left: lt.left * Ct
               }
-            }), ai.map(((ii, ui) => {
+            }), zt.map(((tt, rt) => {
               let {
-                id: Ui,
-                box: ei
-              } = ii;
-              return (0, Oi.jsx)("div", {
+                id: Bt,
+                box: kt
+              } = tt;
+              return (0, Qt.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: yu((0, Bi.r)(ei, eU / Ni))
-              }, `${Ui}:${ui}`)
-            })), Ti.hudLocked.filter((ii => !(0, lu.n)(ii, Yi))).map((ii => {
-              const ui = xi[ii];
-              return ui && (0, Oi.jsx)("span", {
+                style: Cr((0, It.n)(kt, BB / Ct))
+              }, `${Bt}:${rt}`)
+            })), ht.hudLocked.filter((tt => !(0, gr.p)(tt, Kt))).map((tt => {
+              const rt = qt[tt];
+              return rt && (0, Qt.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: ui.right * Ni,
-                  top: ui.top * Ni
+                  left: rt.right * Ct,
+                  top: rt.top * Ct
                 },
-                children: (0, Oi.jsx)(fi.e, {
+                children: (0, Qt.jsx)(st.b, {
                   name: "lock"
                 })
-              }, ii)
-            })), (0, Oi.jsx)("div", {
-              ref: ni,
+              }, tt)
+            })), (0, Qt.jsx)("div", {
+              ref: mt,
               className: "HudPreviewCentreLine",
               style: {
-                left: si.width / 2 * Ni
+                left: Xt.width / 2 * Ct
               }
-            }), mi && Tu && (0, Oi.jsx)("div", {
-              ref: ji,
-              className: Gi()("HudPreviewRing", {
-                Fixed: !vi(mi),
-                Overlap: ru.length > 0
+            }), gt && wr && (0, Qt.jsx)("div", {
+              ref: bt,
+              className: Yt()("HudPreviewRing", {
+                Fixed: !dt(gt),
+                Overlap: Pr.length > 0
               }),
-              style: yu(Tu),
-              children: gu && (0, Oi.jsx)("span", {
-                className: Gi()("HudPreviewRingLabel", gu),
-                children: qu
+              style: Cr(wr),
+              children: jr && (0, Qt.jsx)("span", {
+                className: Yt()("HudPreviewRingLabel", jr),
+                children: hr
               })
             })]
           })]
         })
       })
     }
-    var jU = Ui(6043);
-    const nU = "hudFullScreen";
+    var bB = Bt(5902);
+    const mB = "hudFullScreen";
 
-    function VU(ii) {
+    function yB(tt) {
       let {
-        onClose: ui,
-        onUndo: Ui,
-        undoSteps: Wi,
-        closePopup: mi,
-        children: li,
-        ...Ii
-      } = ii;
+        onClose: rt,
+        onUndo: Bt,
+        undoSteps: Nt,
+        closePopup: gt,
+        children: Lt,
+        ...Dt
+      } = tt;
       const {
-        t: Si
-      } = (0, ei.H)(), Pi = (0, Ri.useRef)(null);
-      (0, bi.q)("popup", Pi, ui),
-      function(ii) {
-        const ui = (0, Ri.useRef)(ii);
-        ui.current = ii, (0, Ri.useEffect)((() => {
+        t: xt
+      } = (0, kt.B)(), nt = (0, St.useRef)(null);
+      (0, et.z)("popup", nt, rt),
+      function(tt) {
+        const rt = (0, St.useRef)(tt);
+        rt.current = tt, (0, St.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [nU]: !0
+            [mB]: !0
           }, "");
-          let ii = !1;
-          const Ui = () => {
-            ii = !0, ui.current()
+          let tt = !1;
+          const Bt = () => {
+            tt = !0, rt.current()
           };
-          return window.addEventListener("popstate", Ui), () => {
-            var ui;
-            window.removeEventListener("popstate", Ui), !ii && null !== (ui = window.history.state) && void 0 !== ui && ui[nU] && window.history.back()
+          return window.addEventListener("popstate", Bt), () => {
+            var rt;
+            window.removeEventListener("popstate", Bt), !tt && null !== (rt = window.history.state) && void 0 !== rt && rt[mB] && window.history.back()
           }
         }), [])
-      }(ui), (0, Ri.useEffect)((() => {
-        function ii(ii) {
-          if ("Escape" === ii.key) {
-            if (ii.stopPropagation(), ii.repeat) return;
-            (null !== mi && void 0 !== mi ? mi : ui)()
+      }(rt), (0, St.useEffect)((() => {
+        function tt(tt) {
+          if ("Escape" === tt.key) {
+            if (tt.stopPropagation(), tt.repeat) return;
+            (null !== gt && void 0 !== gt ? gt : rt)()
           }
         }
-        return window.addEventListener("keydown", ii, !0), () => {
-          window.removeEventListener("keydown", ii, !0)
+        return window.addEventListener("keydown", tt, !0), () => {
+          window.removeEventListener("keydown", tt, !0)
         }
-      }), [ui, mi]);
-      const [Di, Zi] = (0, Ri.useState)(!1), {
-        onReady: Xi
-      } = Ii, Qi = (0, Ri.useCallback)((ii => {
-        Zi(ii), null === Xi || void 0 === Xi || Xi(ii)
-      }), [Xi]), zi = (0, Ri.useRef)(null), Yi = (0, Ri.useRef)(null);
-      (0, jU.d)(zi, !Di), (0, jU.d)(Yi, !Di);
-      const di = (0, Ri.useRef)(null),
-        si = (0, wi.b)(di).height;
-      return (0, Hi.createPortal)((0, Oi.jsxs)("div", {
-        ref: Pi,
-        className: Gi()("HudFullScreenEditor TooltipLayer", {
-          Upright: "portrait" === Ii.orientation
+      }), [rt, gt]);
+      const [Ut, Mt] = (0, St.useState)(!1), {
+        onReady: it
+      } = Dt, Wt = (0, St.useCallback)((tt => {
+        Mt(tt), null === it || void 0 === it || it(tt)
+      }), [it]), ft = (0, St.useRef)(null), Kt = (0, St.useRef)(null);
+      (0, bB.b)(ft, !Ut), (0, bB.b)(Kt, !Ut);
+      const Zt = (0, St.useRef)(null),
+        Xt = (0, vt.d)(Zt).height;
+      return (0, Ft.createPortal)((0, Qt.jsxs)("div", {
+        ref: nt,
+        className: Yt()("HudFullScreenEditor TooltipLayer", {
+          Upright: "portrait" === Dt.orientation
         }),
-        children: [(0, Oi.jsxs)("div", {
+        children: [(0, Qt.jsxs)("div", {
           className: "HudEditorSide",
-          children: [(0, Oi.jsxs)("div", {
+          children: [(0, Qt.jsxs)("div", {
             className: "HudEditorHead",
-            children: [(0, Oi.jsx)("div", {
-              ref: zi,
-              children: (0, Oi.jsx)(vi.U, {
+            children: [(0, Qt.jsx)("div", {
+              ref: ft,
+              children: (0, Qt.jsx)(dt.X, {
                 className: "HudEditorUndo",
-                disabled: 0 === Wi,
+                disabled: 0 === Nt,
                 analyticsClick: {
                   id: "hud_layout.undo"
                 },
-                onClick: Ui,
-                children: Si("hudLayout:undo")
+                onClick: Bt,
+                children: xt("hudLayout:undo")
               })
-            }), (0, Oi.jsx)(vi.e, {
+            }), (0, Qt.jsx)(dt.g, {
               className: "HudEditorDone",
-              onClick: ui,
+              onClick: rt,
               padDefaultFocus: !0,
-              children: Si("hudLayout:done")
+              children: xt("hudLayout:done")
             })]
-          }), (0, Oi.jsx)("div", {
-            ref: Yi,
+          }), (0, Qt.jsx)("div", {
+            ref: Kt,
             className: "HudEditorScroll",
-            children: li
+            children: Lt
           })]
-        }), (0, Oi.jsx)("div", {
-          ref: di,
+        }), (0, Qt.jsx)("div", {
+          ref: Zt,
           className: "HudEditorStage",
-          children: si > 0 && (0, Oi.jsx)(kU, {
-            ...Ii,
-            maxHeight: si,
-            onReady: Qi
+          children: Xt > 0 && (0, Qt.jsx)(cB, {
+            ...Dt,
+            maxHeight: Xt,
+            onReady: Wt
           })
         })]
       }), document.body)
     }
-    var HU = Ui(13412);
-    const EU = [{
-        colour: Ui(4607).c,
+    var FB = Bt(13340);
+    const pB = [{
+        colour: Bt(4495).d,
         name: "default"
       }, {
         colour: "#e34f4f",
@@ -2138,278 +2138,278 @@ export const modules = {
         colour: "#0f0f0f",
         name: "black"
       }],
-      fU = 250;
+      aB = 250;
 
-    function NU(ii) {
+    function sB(tt) {
       let {
-        colour: ui,
-        previewApi: Ui,
-        flushRef: Wi
-      } = ii;
+        colour: rt,
+        previewApi: Bt,
+        flushRef: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, ei.H)(), [li, Gi] = (0, Ri.useState)(null), Ii = (0, Ri.useRef)(null), vi = (0, Ri.useRef)(), Si = (0, Ri.useRef)(!1), Pi = (0, Ri.useCallback)((() => {
-        clearTimeout(vi.current), null !== Ii.current && ((0, ri.jb)(Ii.current), Ii.current = null)
+        t: gt
+      } = (0, kt.B)(), [Lt, Yt] = (0, St.useState)(null), Dt = (0, St.useRef)(null), dt = (0, St.useRef)(), xt = (0, St.useRef)(!1), nt = (0, St.useCallback)((() => {
+        clearTimeout(dt.current), null !== Dt.current && ((0, Pt.qb)(Dt.current), Dt.current = null)
       }), []);
-      (0, Ri.useEffect)((() => Pi), [Pi]);
-      const Di = (0, Ri.useCallback)((() => {
-        Pi(), Gi(null)
-      }), [Pi]);
-      return (0, Ri.useImperativeHandle)(Wi, (() => Di), [Di]), (0, Oi.jsx)(HU.c, {
-        label: mi("hudLayout:keyColour"),
-        value: null !== li && void 0 !== li ? li : ui,
-        swatches: EU.map((ii => ({
-          colour: ii.colour,
-          label: mi(`hudLayout:keyColour_${ii.name}`)
+      (0, St.useEffect)((() => nt), [nt]);
+      const Ut = (0, St.useCallback)((() => {
+        nt(), Yt(null)
+      }), [nt]);
+      return (0, St.useImperativeHandle)(Nt, (() => Ut), [Ut]), (0, Qt.jsx)(FB.d, {
+        label: gt("hudLayout:keyColour"),
+        value: null !== Lt && void 0 !== Lt ? Lt : rt,
+        swatches: pB.map((tt => ({
+          colour: tt.colour,
+          label: gt(`hudLayout:keyColour_${tt.name}`)
         }))),
-        customLabel: mi("hudLayout:keyColourCustom"),
-        onChange: ii => {
-          var ui;
-          Ii.current = ii, Gi(ii), null === (ui = Ui.current) || void 0 === ui || ui.setKeyStyle({
-            hudKeyColour: ii
-          }), clearTimeout(vi.current), vi.current = setTimeout(Di, fU), Si.current || (Si.current = !0, (0, qi.reportAnalyticsClick)({
+        customLabel: gt("hudLayout:keyColourCustom"),
+        onChange: tt => {
+          var rt;
+          Dt.current = tt, Yt(tt), null === (rt = Bt.current) || void 0 === rt || rt.setKeyStyle({
+            hudKeyColour: tt
+          }), clearTimeout(dt.current), dt.current = setTimeout(Ut, aB), xt.current || (xt.current = !0, (0, Ot.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const yU = ".HudEditorScroll",
-      KU = 150,
-      cU = 1500;
-    const oU = ii => `${Math.round(100*ii)}%`;
+    const CB = ".HudEditorScroll",
+      VB = 150,
+      TB = 1500;
+    const uB = tt => `${Math.round(100*tt)}%`;
 
-    function FU(ii) {
+    function JB(tt) {
       let {
-        info: ui,
-        tuple: Ui,
-        props: Ri
-      } = ii;
+        info: rt,
+        tuple: Bt,
+        props: St
+      } = tt;
       const {
-        t: Wi
-      } = (0, ei.H)();
-      return (0, Oi.jsx)(Zi.h, {
-        name: Wi("hudLayout:size"),
-        min: ri.l,
-        max: ri.h,
-        step: ri.p,
-        initValue: Ui[2],
-        disabled: Ri.locked.has(ui.id),
-        selectableMax: Ri.scaleCaps[ui.id],
-        cappedNote: Wi("hudLayout:sizeCapped"),
-        format: oU,
-        onChange: ii => {
-          Ri.onScalePreview(ui.id, ii)
+        t: Nt
+      } = (0, kt.B)();
+      return (0, Qt.jsx)(Mt.i, {
+        name: Nt("hudLayout:size"),
+        min: Pt.k,
+        max: Pt.j,
+        step: Pt.m,
+        initValue: Bt[2],
+        disabled: St.locked.has(rt.id),
+        selectableMax: St.scaleCaps[rt.id],
+        cappedNote: Nt("hudLayout:sizeCapped"),
+        format: uB,
+        onChange: tt => {
+          St.onScalePreview(rt.id, tt)
         },
-        onChangeComplete: ii => {
-          Ri.onScale(ui.id, ii)
+        onChangeComplete: tt => {
+          St.onScale(rt.id, tt)
         }
       })
     }
 
-    function xU(ii) {
+    function AB(tt) {
       const {
-        t: ui
-      } = (0, ei.H)(), {
-        present: Ui,
-        elements: Wi,
-        selected: mi,
-        onSelect: li,
-        onHidden: Ii,
-        onReset: vi,
-        note: Si,
-        actionButtons: Pi,
-        keyNames: Di,
-        locked: Zi,
-        lockable: Xi,
-        onLocked: Qi
-      } = ii, {
-        rowIconsOpen: zi,
-        onRowIconsOpen: Yi,
-        newHud: di = !1
-      } = ii, si = (0, Ri.useRef)(null), ti = null !== mi && (zi || !(0, ri.Z)(mi, di));
-      return (0, Ri.useEffect)((() => {
-        var ii;
-        const ui = mi ? null === (ii = si.current) || void 0 === ii ? void 0 : ii.querySelector(`[data-hud-row="${mi}"]`) : null;
-        if (!ui) return;
-        const Ui = ui.closest(yU),
-          ei = performance.now();
-        let Ri = null;
-        const Wi = () => {
-            clearInterval(Gi), null === Ui || void 0 === Ui || Ui.removeEventListener("scroll", li)
+        t: rt
+      } = (0, kt.B)(), {
+        present: Bt,
+        elements: Nt,
+        selected: gt,
+        onSelect: Lt,
+        onHidden: Dt,
+        onReset: dt,
+        note: xt,
+        actionButtons: nt,
+        keyNames: Ut,
+        locked: Mt,
+        lockable: it,
+        onLocked: Wt
+      } = tt, {
+        rowIconsOpen: ft,
+        onRowIconsOpen: Kt,
+        newHud: Zt = !1
+      } = tt, Xt = (0, St.useRef)(null), wt = null !== gt && (ft || !(0, Pt.Y)(gt, Zt));
+      return (0, St.useEffect)((() => {
+        var tt;
+        const rt = gt ? null === (tt = Xt.current) || void 0 === tt ? void 0 : tt.querySelector(`[data-hud-row="${gt}"]`) : null;
+        if (!rt) return;
+        const Bt = rt.closest(CB),
+          kt = performance.now();
+        let St = null;
+        const Nt = () => {
+            clearInterval(Yt), null === Bt || void 0 === Bt || Bt.removeEventListener("scroll", Lt)
           },
-          li = () => {
-            IU() || Wi()
+          Lt = () => {
+            YB() || Nt()
           },
-          Gi = setInterval((() => {
-            const ii = performance.now();
-            ii - ei > cU ? Wi() : IU() ? Ri = null : null === Ri ? Ri = ii : ii - Ri >= KU && (Wi(), function(ii) {
-              const ui = ii.closest(yU);
-              if (!ui) return;
+          Yt = setInterval((() => {
+            const tt = performance.now();
+            tt - kt > TB ? Nt() : YB() ? St = null : null === St ? St = tt : tt - St >= VB && (Nt(), function(tt) {
+              const rt = tt.closest(CB);
+              if (!rt) return;
               const {
-                top: Ui,
-                bottom: ei
-              } = ui.getBoundingClientRect(), Ri = Ui + 8, Wi = ei - 8, mi = ii.getBoundingClientRect();
-              mi.top < Ri ? ui.scrollBy({
-                top: mi.top - Ri,
+                top: Bt,
+                bottom: kt
+              } = rt.getBoundingClientRect(), St = Bt + 8, Nt = kt - 8, gt = tt.getBoundingClientRect();
+              gt.top < St ? rt.scrollBy({
+                top: gt.top - St,
                 behavior: "smooth"
-              }) : mi.bottom > Wi && ui.scrollBy({
-                top: Math.min(mi.bottom - Wi, mi.top - Ri),
+              }) : gt.bottom > Nt && rt.scrollBy({
+                top: Math.min(gt.bottom - Nt, gt.top - St),
                 behavior: "smooth"
               })
-            }(ui))
+            }(rt))
           }), 50);
-        return null === Ui || void 0 === Ui || Ui.addEventListener("scroll", li, {
+        return null === Bt || void 0 === Bt || Bt.addEventListener("scroll", Lt, {
           passive: !0
-        }), Wi
-      }), [mi, ti]), (0, Oi.jsx)("div", {
-        ref: si,
+        }), Nt
+      }), [gt, wt]), (0, Qt.jsx)("div", {
+        ref: Xt,
         className: "SettingBoxGroup HudElementList",
-        children: (0, Ki.q)(di).filter((ii => Ui.has(ii.id) && (zi || !(0, ri.Z)(ii.id, di)))).map((Ui => {
-          const ei = (0, ri.L)(Wi, Ui.id),
-            Ri = (0, ri.E)(Wi, Ui.id),
-            si = Ui.id === mi,
-            ti = Si(Ui.id, si);
-          return (0, Oi.jsxs)("div", {
-            "data-hud-row": Ui.id,
-            className: Gi()("SettingBox HudElementRow", {
-              Open: si,
-              Hidden: Ri,
-              Child: void 0 !== Ui.parent,
-              Grandchild: (0, Ki.m)(Ui.id, di).length > 1
+        children: (0, Tt.q)(Zt).filter((tt => Bt.has(tt.id) && (ft || !(0, Pt.Y)(tt.id, Zt)))).map((Bt => {
+          const kt = (0, Pt.K)(Nt, Bt.id),
+            St = (0, Pt.z)(Nt, Bt.id),
+            Xt = Bt.id === gt,
+            wt = xt(Bt.id, Xt);
+          return (0, Qt.jsxs)("div", {
+            "data-hud-row": Bt.id,
+            className: Yt()("SettingBox HudElementRow", {
+              Open: Xt,
+              Hidden: St,
+              Child: void 0 !== Bt.parent,
+              Grandchild: (0, Tt.p)(Bt.id, Zt).length > 1
             }),
-            children: [(0, Oi.jsxs)("div", {
+            children: [(0, Qt.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, Oi.jsx)("button", {
+              children: [(0, Qt.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": si,
+                "aria-expanded": Xt,
                 onClick: () => {
-                  li(Ui.id)
+                  Lt(Bt.id)
                 },
-                children: (0, Oi.jsxs)("span", {
+                children: (0, Qt.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, Ki.w)(Ui.id, Pi, ui, Di), 1 !== ei[2] && !si && (0, Oi.jsxs)(Oi.Fragment, {
-                    children: [" ", (0, Oi.jsx)("span", {
+                  children: [(0, Tt.y)(Bt.id, nt, rt, Ut), 1 !== kt[2] && !Xt && (0, Qt.jsxs)(Qt.Fragment, {
+                    children: [" ", (0, Qt.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: oU(ei[2])
+                      children: uB(kt[2])
                     })]
-                  }), " ", (0, Oi.jsx)("span", {
+                  }), " ", (0, Qt.jsx)("span", {
                     className: "HudElementRowChevron",
                     children: "\u25be"
                   })]
                 })
-              }), (0, Oi.jsx)(xi, {
+              }), (0, Qt.jsx)(qt, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: Ui.id,
-                actionButtons: Pi,
-                keyNames: Di,
-                locked: Zi.has(Ui.id),
-                lockable: Xi(Ui.id),
-                onLocked: Qi
-              }), (0, ri.$)(Ui.id) && (0, Oi.jsx)(ai, {
+                id: Bt.id,
+                actionButtons: nt,
+                keyNames: Ut,
+                locked: Mt.has(Bt.id),
+                lockable: it(Bt.id),
+                onLocked: Wt
+              }), (0, Pt.ab)(Bt.id) && (0, Qt.jsx)(zt, {
                 className: "HudElementRowIcon",
-                open: zi,
-                name: (0, Ki.w)(Ui.id, Pi, ui, Di),
-                onToggle: Yi
-              }), !(0, ri.$)(Ui.id) && (0, Oi.jsx)(oi, {
+                open: ft,
+                name: (0, Tt.y)(Bt.id, nt, rt, Ut),
+                onToggle: Kt
+              }), !(0, Pt.ab)(Bt.id) && (0, Qt.jsx)(Jt, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: Ui.id,
-                elements: Wi,
-                actionButtons: Pi,
-                keyNames: Di,
-                onHidden: Ii
-              }), (0, Oi.jsx)(Fi, {
+                id: Bt.id,
+                elements: Nt,
+                actionButtons: nt,
+                keyNames: Ut,
+                onHidden: Dt
+              }), (0, Qt.jsx)(At, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: Zi.has(Ui.id),
-                sizeOnly: (0, lu.n)(Ui.id, di),
-                id: Ui.id,
-                elements: Wi,
-                actionButtons: Pi,
-                keyNames: Di,
-                onReset: vi
+                locked: Mt.has(Bt.id),
+                sizeOnly: (0, gr.p)(Bt.id, Zt),
+                id: Bt.id,
+                elements: Nt,
+                actionButtons: nt,
+                keyNames: Ut,
+                onReset: dt
               })]
-            }), si && (0, Oi.jsx)(FU, {
-              info: Ui,
-              tuple: ei,
-              props: ii
-            }), ti && (0, Oi.jsx)("div", {
+            }), Xt && (0, Qt.jsx)(JB, {
+              info: Bt,
+              tuple: kt,
+              props: tt
+            }), wt && (0, Qt.jsx)("div", {
               className: "HudElementNote",
-              children: ti
+              children: wt
             })]
-          }, Ui.id)
+          }, Bt.id)
         }))
       })
     }
-    var aU = Ui(7187);
-    const AU = 2,
-      MU = ii => {
-        const ui = Gu.q * ("sides" === ii ? window.innerWidth : window.innerHeight);
-        return Math.min(64, Math.floor(ui / AU) * AU)
+    var qB = Bt(7006);
+    const zB = 2,
+      lB = tt => {
+        const rt = Lr.v * ("sides" === tt ? window.innerWidth : window.innerHeight);
+        return Math.min(64, Math.floor(rt / zB) * zB)
       };
 
-    function bU(ii, ui, Ui) {
-      const [ei, Ri, Wi, mi] = ii;
-      return "sides" === ui ? [ei, Ui, Wi, Ui] : [Ui, Ri, Ui, mi]
+    function oB(tt, rt, Bt) {
+      const [kt, St, Nt, gt] = tt;
+      return "sides" === rt ? [kt, Bt, Nt, Bt] : [Bt, St, Bt, gt]
     }
-    const JU = [null, null, null, null],
-      wU = ii => `${ii}px`;
+    const eB = [null, null, null, null],
+      HB = tt => `${tt}px`;
 
-    function BU(ii) {
+    function vB(tt) {
       let {
-        safe: ui,
-        onPreview: Ui,
-        onCommit: Wi
-      } = ii;
+        safe: rt,
+        onPreview: Bt,
+        onCommit: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, ei.H)(), li = (0, Gu.w)(null !== ui && void 0 !== ui ? ui : JU, window.innerWidth, window.innerHeight, Ju(document).map(Math.round)), Gi = (0, Ri.useRef)(null !== ui && void 0 !== ui ? ui : JU);
-      Gi.current = null !== ui && void 0 !== ui ? ui : JU;
-      const Ii = ii => {
-        const ui = Math.min(MU(ii), "sides" === ii ? Math.max(li[1], li[3]) : Math.max(li[0], li[2]));
-        return (0, Oi.jsx)(Zi.h, {
-          name: mi("sides" === ii ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: gt
+      } = (0, kt.B)(), Lt = (0, Lr.D)(null !== rt && void 0 !== rt ? rt : eB, window.innerWidth, window.innerHeight, er(document).map(Math.round)), Yt = (0, St.useRef)(null !== rt && void 0 !== rt ? rt : eB);
+      Yt.current = null !== rt && void 0 !== rt ? rt : eB;
+      const Dt = tt => {
+        const rt = Math.min(lB(tt), "sides" === tt ? Math.max(Lt[1], Lt[3]) : Math.max(Lt[0], Lt[2]));
+        return (0, Qt.jsx)(Mt.i, {
+          name: gt("sides" === tt ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: MU(ii),
-          step: AU,
-          initValue: ui,
-          format: wU,
-          onChange: ui => {
-            Ui(bU(Gi.current, ii, ui))
+          max: lB(tt),
+          step: zB,
+          initValue: rt,
+          format: HB,
+          onChange: rt => {
+            Bt(oB(Yt.current, tt, rt))
           },
-          onChangeComplete: ei => {
-            if (ei === ui) return void Ui(Gi.current);
-            const Ri = bU(Gi.current, ii, ei);
-            Gi.current = Ri, Wi(Ri), (0, qi.reportAnalyticsClick)({
+          onChangeComplete: kt => {
+            if (kt === rt) return void Bt(Yt.current);
+            const St = oB(Yt.current, tt, kt);
+            Yt.current = St, Nt(St), (0, Ot.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: ii
+              value: tt
             })
           }
         })
       };
-      return (0, Oi.jsxs)("div", {
+      return (0, Qt.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, Oi.jsxs)("div", {
+        children: [(0, Qt.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, Oi.jsx)("div", {
-            children: mi("hudLayout:safeZone")
-          }), (0, Oi.jsx)(vi.U, {
-            active: null === ui,
-            pressed: null === ui,
+          children: [(0, Qt.jsx)("div", {
+            children: gt("hudLayout:safeZone")
+          }), (0, Qt.jsx)(dt.X, {
+            active: null === rt,
+            pressed: null === rt,
             onClick: () => {
-              Wi(null)
+              Nt(null)
             },
-            children: mi("hudLayout:safeZoneAuto")
+            children: gt("hudLayout:safeZoneAuto")
           })]
-        }), Ii("sides"), Ii("ends")]
+        }), Dt("sides"), Dt("ends")]
       })
     }
-    const pU = 50;
-    const LU = {
+    const IB = 50;
+    const GB = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2420,794 +2420,794 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function CU(ii) {
+    function RB(tt) {
       let {
-        onClose: ui
-      } = ii;
+        onClose: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, ei.H)(), Wi = (0, ri.ub)(), {
-        clientEscMenuOptions: mi
-      } = (0, Si.j)(["clientEscMenuOptions"]), li = (0, ki.k)(), Gi = mi.experimentalNewHud, Ii = Wi.hudLayouts[li], [Pi, Di] = (0, Ri.useState)(null), {
-        rowIconsOpen: Xi,
-        onRowIconsOpen: Qi,
-        select: zi
-      } = function(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const [ei, Wi] = (0, Ri.useState)((() => (0, ri.eb)(Ui).some((ui => void 0 !== ii.hudElements[ui] || ii.hudLocked.includes(ui))))), mi = (0, Ri.useCallback)((ii => {
-          ui(ii), (0, ri.Z)(ii, Ui) && Wi(!0)
-        }), [ui, Ui]);
+        t: Bt
+      } = (0, kt.B)(), Nt = (0, Pt.Cb)(), {
+        clientEscMenuOptions: gt
+      } = (0, xt.j)(["clientEscMenuOptions"]), Lt = (0, ct.g)(), Yt = gt.experimentalNewHud, Dt = Nt.hudLayouts[Lt], [nt, Ut] = (0, St.useState)(null), {
+        rowIconsOpen: it,
+        onRowIconsOpen: Wt,
+        select: ft
+      } = function(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const [kt, Nt] = (0, St.useState)((() => (0, Pt.ib)(Bt).some((rt => void 0 !== tt.hudElements[rt] || tt.hudLocked.includes(rt))))), gt = (0, St.useCallback)((tt => {
+          rt(tt), (0, Pt.Y)(tt, Bt) && Nt(!0)
+        }), [rt, Bt]);
         return {
-          rowIconsOpen: ei,
-          onRowIconsOpen: Wi,
-          select: mi
+          rowIconsOpen: kt,
+          onRowIconsOpen: Nt,
+          select: gt
         }
-      }(Ii, Di, Gi), [Yi, di] = (0, Ri.useState)([]), [si, ti] = (0, Ri.useState)(null), [Ti, gi] = function() {
-        const [ii, ui] = (0, Ri.useState)({}), Ui = (0, Ri.useCallback)((ii => {
-          ui((ui => [...new Set([...Object.keys(ui), ...Object.keys(ii)])].every((Ui => ui[Ui] === ii[Ui])) ? ui : ii))
+      }(Dt, Ut, Yt), [Kt, Zt] = (0, St.useState)([]), [Xt, wt] = (0, St.useState)(null), [ht, jt] = function() {
+        const [tt, rt] = (0, St.useState)({}), Bt = (0, St.useCallback)((tt => {
+          rt((rt => [...new Set([...Object.keys(rt), ...Object.keys(tt)])].every((Bt => rt[Bt] === tt[Bt])) ? rt : tt))
         }), []);
-        return [ii, Ui]
-      }(), ji = (0, Ri.useCallback)(((ii, ui, Ui) => {
-        di(ui), gi(Ui);
-        const ei = Object.keys(ii);
-        ti((ii => (null === ii || void 0 === ii ? void 0 : ii.size) === ei.length && ei.every((ui => ii.has(ui))) ? ii : new Set(ei)))
-      }), [gi]), {
-        gameState: ni
-      } = (0, Si.j)(["gameState"]), [Vi] = (0, Ri.useState)((() => "inGame" === ni ? (0, Pu.C)(document) : Pu.e)), Hi = (0, Ri.useRef)(null), Ei = (0, aU.r)(mi.joystickMode), Ni = mi.touchActionButtons, yi = (0, Ri.useMemo)((() => (0, Pu.y)(Vi, Ni)), [Vi, Ni]), ci = (0, Ri.useMemo)((() => new Set((0, Pu.v)(Vi, Ni).map((ii => Pu.i[ii])))), [Vi, Ni]);
-      (0, Ri.useEffect)((() => {
-        (0, qi.reportAnalyticsClick)({
+        return [tt, Bt]
+      }(), bt = (0, St.useCallback)(((tt, rt, Bt) => {
+        Zt(rt), jt(Bt);
+        const kt = Object.keys(tt);
+        wt((tt => (null === tt || void 0 === tt ? void 0 : tt.size) === kt.length && kt.every((rt => tt.has(rt))) ? tt : new Set(kt)))
+      }), [jt]), {
+        gameState: mt
+      } = (0, xt.j)(["gameState"]), [yt] = (0, St.useState)((() => "inGame" === mt ? (0, xr.z)(document) : xr.c)), Ft = (0, St.useRef)(null), pt = (0, qB.n)(gt.joystickMode), Ct = gt.touchActionButtons, Vt = (0, St.useMemo)((() => (0, xr.w)(yt, Ct)), [yt, Ct]), ut = (0, St.useMemo)((() => new Set((0, xr.v)(yt, Ct).map((tt => xr.g[tt])))), [yt, Ct]);
+      (0, St.useEffect)((() => {
+        (0, Ot.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const oi = function(ii, ui) {
-          const Ui = (0, Ri.useRef)([]),
-            ei = (0, Ri.useRef)(ii),
-            [Wi, mi] = (0, Ri.useState)(0),
-            li = (0, Ri.useCallback)((ii => {
-              ii !== ei.current && (Ui.current.push(ei.current), Ui.current.length > pU && Ui.current.shift(), ei.current = ii, mi(Ui.current.length))
+      const Jt = function(tt, rt) {
+          const Bt = (0, St.useRef)([]),
+            kt = (0, St.useRef)(tt),
+            [Nt, gt] = (0, St.useState)(0),
+            Lt = (0, St.useCallback)((tt => {
+              tt !== kt.current && (Bt.current.push(kt.current), Bt.current.length > IB && Bt.current.shift(), kt.current = tt, gt(Bt.current.length))
             }), []);
-          (0, Ri.useEffect)((() => {
-            li((0, ri.w)())
-          }), [ii, li]), (0, Ri.useEffect)((() => {
-            Ui.current = [], mi(0)
-          }), [ui]);
-          const Gi = (0, Ri.useCallback)((ii => {
-            li((0, ri.w)()), ii() && (ei.current = (0, ri.w)())
-          }), [li]);
+          (0, St.useEffect)((() => {
+            Lt((0, Pt.r)())
+          }), [tt, Lt]), (0, St.useEffect)((() => {
+            Bt.current = [], gt(0)
+          }), [rt]);
+          const Yt = (0, St.useCallback)((tt => {
+            Lt((0, Pt.r)()), tt() && (kt.current = (0, Pt.r)())
+          }), [Lt]);
           return {
-            steps: Wi,
-            onUndo: (0, Ri.useCallback)((() => {
-              li((0, ri.w)());
-              const ii = Ui.current.pop();
-              mi(Ui.current.length), ii && Gi((() => (0, ri.rb)(ii)))
-            }), [li, Gi]),
-            amend: Gi
+            steps: Nt,
+            onUndo: (0, St.useCallback)((() => {
+              Lt((0, Pt.r)());
+              const tt = Bt.current.pop();
+              gt(Bt.current.length), tt && Yt((() => (0, Pt.xb)(tt)))
+            }), [Lt, Yt]),
+            amend: Yt
           }
-        }(Wi, li),
-        Fi = (0, Ri.useRef)(null),
-        [xi, ai] = (0, Ri.useState)(!1),
-        Ai = (0, Ri.useCallback)((() => {
-          ai(!1)
+        }(Nt, Lt),
+        At = (0, St.useRef)(null),
+        [qt, zt] = (0, St.useState)(!1),
+        lt = (0, St.useCallback)((() => {
+          zt(!1)
         }), []),
-        bi = (0, Ri.useMemo)((() => new Set(Ii.hudLocked.filter((ii => !(0, lu.n)(ii, Gi))))), [Ii.hudLocked, Gi]),
-        Ji = ii => {
-          var ui, Ui;
-          const ei = (0, ri.w)(),
-            Ri = ii(ei);
-          return (0, ri.rb)(null !== (ui = null === (Ui = Hi.current) || void 0 === Ui ? void 0 : Ui.keepLocks(ei, Ri)) && void 0 !== ui ? ui : Ri)
+        et = (0, St.useMemo)((() => new Set(Dt.hudLocked.filter((tt => !(0, gr.p)(tt, Yt))))), [Dt.hudLocked, Yt]),
+        Ht = tt => {
+          var rt, Bt;
+          const kt = (0, Pt.r)(),
+            St = tt(kt);
+          return (0, Pt.xb)(null !== (rt = null === (Bt = Ft.current) || void 0 === Bt ? void 0 : Bt.keepLocks(kt, St)) && void 0 !== rt ? rt : St)
         },
-        wi = (ii, ui) => Ji((Ui => (0, ri.vb)(Ui, li, ii, ui))),
-        Bi = ii => ("joystick" !== ii || Ei) && !(0, lu.q)(ii, Ii.hudElements[ii], Gi),
-        Li = ii => ("joystick" !== ii || Ei) && !bi.has(ii) && !(0, lu.n)(ii, Gi),
-        Ci = new Set((0, Ki.q)(Gi).map((ii => ii.id)).filter((ii => {
-          const ui = ri.G[ii].hiddenByDefault && !(0, Pu.u)(Vi, ii);
-          return null === si || si.has(ii) || (0, ri.E)(Ii.hudElements, ii) && !ui
+        vt = (tt, rt) => Ht((Bt => (0, Pt.Eb)(Bt, Lt, tt, rt))),
+        It = tt => ("joystick" !== tt || pt) && !(0, gr.A)(tt, Dt.hudElements[tt], Yt),
+        Gt = tt => ("joystick" !== tt || pt) && !et.has(tt) && !(0, gr.p)(tt, Yt),
+        Rt = new Set((0, Tt.q)(Yt).map((tt => tt.id)).filter((tt => {
+          const rt = Pt.D[tt].hiddenByDefault && !(0, xr.r)(yt, tt);
+          return null === Xt || Xt.has(tt) || (0, Pt.z)(Dt.hudElements, tt) && !rt
         }))),
-        iu = {
-          present: Ci,
-          actionButtons: Ni,
-          keyNames: yi,
-          scaleCaps: Ti,
-          elements: Ii.hudElements,
-          selected: Pi,
-          onSelect: zi,
-          rowIconsOpen: Xi,
-          onRowIconsOpen: Qi,
-          newHud: Gi,
-          onScalePreview: (ii, ui) => {
-            var Ui;
-            null === (Ui = Hi.current) || void 0 === Ui || Ui.setScale(ii, ui)
+        Et = {
+          present: Rt,
+          actionButtons: Ct,
+          keyNames: Vt,
+          scaleCaps: ht,
+          elements: Dt.hudElements,
+          selected: nt,
+          onSelect: ft,
+          rowIconsOpen: it,
+          onRowIconsOpen: Wt,
+          newHud: Yt,
+          onScalePreview: (tt, rt) => {
+            var Bt;
+            null === (Bt = Ft.current) || void 0 === Bt || Bt.setScale(tt, rt)
           },
-          onScale: (ii, ui) => {
-            wi(ii, {
-              scale: ui
-            }), (0, qi.reportAnalyticsClick)({
+          onScale: (tt, rt) => {
+            vt(tt, {
+              scale: rt
+            }), (0, Ot.reportAnalyticsClick)({
               id: "hud_layout.edit",
-              value: `size:${ii}`
+              value: `size:${tt}`
             })
           },
-          onHidden: (ii, ui) => {
-            wi(ii, {
-              hidden: ui
-            }), (0, qi.reportAnalyticsClick)({
+          onHidden: (tt, rt) => {
+            vt(tt, {
+              hidden: rt
+            }), (0, Ot.reportAnalyticsClick)({
               id: "hud_layout.edit",
-              value: `${ui?"hide":"show"}:${ii}`
+              value: `${rt?"hide":"show"}:${tt}`
             })
           },
-          onReset: ii => {
-            wi(ii, (0, lu.n)(ii, Gi) ? {
+          onReset: tt => {
+            vt(tt, (0, gr.p)(tt, Yt) ? {
               scale: 1
-            } : ri.c)
+            } : Pt.d)
           },
-          locked: bi,
-          lockable: Bi,
-          onLocked: (ii, ui) => {
-            Ji((Ui => (0, ri.zb)(Ui, li, ii, ui)))
+          locked: et,
+          lockable: It,
+          onLocked: (tt, rt) => {
+            Ht((Bt => (0, Pt.Fb)(Bt, Lt, tt, rt)))
           },
-          note: (ii, ui) => {
-            const ei = ui && Yi.length > 0 ? (0, Oi.jsxs)("span", {
+          note: (tt, rt) => {
+            const kt = rt && Kt.length > 0 ? (0, Qt.jsxs)("span", {
               className: "HudElementOverlap",
-              children: [(0, Oi.jsx)(fi.e, {
+              children: [(0, Qt.jsx)(st.b, {
                 name: "triangle-exclamation"
-              }), Ui("hudLayout:overlapsNote", {
-                names: (0, Ki.s)(Yi, Ni, Ui, yi)
+              }), Bt("hudLayout:overlapsNote", {
+                names: (0, Tt.u)(Kt, Ct, Bt, Vt)
               })]
             }) : null;
-            if (ui && function(ii, ui) {
-                return "joystick" === ii && !ui
-              }(ii, Ei)) return (0, Oi.jsxs)(Oi.Fragment, {
-              children: [ei, (0, Oi.jsx)("span", {
-                children: Ui("hudLayout:floatingJoystickNote")
-              }), (0, Oi.jsx)(Mi, {})]
+            if (rt && function(tt, rt) {
+                return "joystick" === tt && !rt
+              }(tt, pt)) return (0, Qt.jsxs)(Qt.Fragment, {
+              children: [kt, (0, Qt.jsx)("span", {
+                children: Bt("hudLayout:floatingJoystickNote")
+              }), (0, Qt.jsx)(ot, {})]
             });
-            if (ei) return ei;
-            const Ri = ui && bi.has(ii) ? Ui("hudLayout:lockedNote") : null,
-              Wi = ui && ci.has(ii) ? Ui("hudLayout:contextSlotNote") : null;
-            if (Ri || Wi) return (0, Oi.jsxs)(Oi.Fragment, {
-              children: [Ri && (0, Oi.jsx)("span", {
-                children: Ri
-              }), Wi && (0, Oi.jsx)("span", {
-                children: Wi
+            if (kt) return kt;
+            const St = rt && et.has(tt) ? Bt("hudLayout:lockedNote") : null,
+              Nt = rt && ut.has(tt) ? Bt("hudLayout:contextSlotNote") : null;
+            if (St || Nt) return (0, Qt.jsxs)(Qt.Fragment, {
+              children: [St && (0, Qt.jsx)("span", {
+                children: St
+              }), Nt && (0, Qt.jsx)("span", {
+                children: Nt
               })]
             });
-            if (ui && (0, lu.q)(ii, Ii.hudElements[ii], Gi) && Li(ii)) return Ui("hudLayout:rowIconNote");
-            const mi = (0, lu.n)(ii, Gi) ? "hudLayout:menuKeyNote" : LU[ii];
-            return ui && mi ? Ui(mi) : (0, Ki.z)(ii) && (0, ri.E)(Ii.hudElements, ii) ? Ui("hudLayout:inventoryHiddenNote", {
-              name: (0, Ki.w)(ii, Ni, Ui, yi)
+            if (rt && (0, gr.A)(tt, Dt.hudElements[tt], Yt) && Gt(tt)) return Bt("hudLayout:rowIconNote");
+            const gt = (0, gr.p)(tt, Yt) ? "hudLayout:menuKeyNote" : GB[tt];
+            return rt && gt ? Bt(gt) : (0, Tt.z)(tt) && (0, Pt.z)(Dt.hudElements, tt) ? Bt("hudLayout:inventoryHiddenNote", {
+              name: (0, Tt.y)(tt, Ct, Bt, Vt)
             }) : null
           }
         };
-      return (0, Oi.jsxs)(VU, {
-        layout: Wi,
-        orientation: li,
-        selected: Pi,
-        onSelect: zi,
-        onMove: function(ii, ui, Ui) {
-          arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? oi.amend((() => wi(ii, {
-            dx: ui,
-            dy: Ui
-          }))) : (wi(ii, {
-            dx: ui,
-            dy: Ui
-          }), (0, qi.reportAnalyticsClick)({
+      return (0, Qt.jsxs)(yB, {
+        layout: Nt,
+        orientation: Lt,
+        selected: nt,
+        onSelect: ft,
+        onMove: function(tt, rt, Bt) {
+          arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? Jt.amend((() => vt(tt, {
+            dx: rt,
+            dy: Bt
+          }))) : (vt(tt, {
+            dx: rt,
+            dy: Bt
+          }), (0, Ot.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `move:${ii}`
+            value: `move:${tt}`
           }))
         },
-        canMove: Li,
-        actionButtons: Ni,
-        joystickFixed: Ei,
-        presence: Vi,
-        keyNames: yi,
-        apiRef: Hi,
-        onMeasured: ji,
-        lockable: Bi,
-        newHud: Gi,
-        onClose: ui,
+        canMove: Gt,
+        actionButtons: Ct,
+        joystickFixed: pt,
+        presence: yt,
+        keyNames: Vt,
+        apiRef: Ft,
+        onMeasured: bt,
+        lockable: It,
+        newHud: Yt,
+        onClose: rt,
         onUndo: () => {
-          var ii;
-          null === (ii = Fi.current) || void 0 === ii || ii.call(Fi), oi.onUndo()
+          var tt;
+          null === (tt = At.current) || void 0 === tt || tt.call(At), Jt.onUndo()
         },
-        undoSteps: oi.steps,
-        closePopup: xi ? Ai : null,
-        children: [(0, Oi.jsxs)("div", {
+        undoSteps: Jt.steps,
+        closePopup: qt ? lt : null,
+        children: [(0, Qt.jsxs)("div", {
           className: "HudLayoutSettings",
-          children: [(0, Oi.jsx)("div", {
+          children: [(0, Qt.jsx)("div", {
             className: "HudLayoutHint",
-            children: Ui("hudLayout:editorHint")
-          }), (0, Oi.jsx)("div", {
+            children: Bt("hudLayout:editorHint")
+          }), (0, Qt.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: Ui("landscape" === li ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, Oi.jsx)(xU, {
-            ...iu
-          }), (0, Oi.jsx)("div", {
+            children: Bt("landscape" === Lt ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, Qt.jsx)(AB, {
+            ...Et
+          }), (0, Qt.jsx)("div", {
             className: "HudLayoutHeading",
-            children: Ui("hudLayout:lookHeading")
-          }), (0, Oi.jsx)(NU, {
-            colour: Wi.hudKeyColour,
-            flushRef: Fi,
-            previewApi: Hi
-          }), (0, Oi.jsx)(Zi.h, {
-            name: Ui("hudLayout:opacity"),
-            min: ri.f,
+            children: Bt("hudLayout:lookHeading")
+          }), (0, Qt.jsx)(sB, {
+            colour: Nt.hudKeyColour,
+            flushRef: At,
+            previewApi: Ft
+          }), (0, Qt.jsx)(Mt.i, {
+            name: Bt("hudLayout:opacity"),
+            min: Pt.h,
             max: 1,
             step: .05,
-            initValue: Wi.hudKeyOpacity,
-            format: ii => `${Math.round(100*ii)}%`,
-            circleInfoText: Ui("hudLayout:opacityInfo"),
-            onChange: ii => {
-              var ui;
-              null === (ui = Hi.current) || void 0 === ui || ui.setKeyStyle({
-                hudKeyOpacity: ii
+            initValue: Nt.hudKeyOpacity,
+            format: tt => `${Math.round(100*tt)}%`,
+            circleInfoText: Bt("hudLayout:opacityInfo"),
+            onChange: tt => {
+              var rt;
+              null === (rt = Ft.current) || void 0 === rt || rt.setKeyStyle({
+                hudKeyOpacity: tt
               })
             },
-            onChangeComplete: ii => {
-              (0, ri.kb)(ii), (0, qi.reportAnalyticsClick)({
+            onChangeComplete: tt => {
+              (0, Pt.tb)(tt), (0, Ot.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, Oi.jsx)(Zi.f, {
-            label: Ui("hudLayout:shape"),
-            options: ri.Q.map((ii => ({
-              value: ii,
-              label: Ui(`hudLayout:shape_${ii}`)
+          }), (0, Qt.jsx)(Mt.e, {
+            label: Bt("hudLayout:shape"),
+            options: Pt.Q.map((tt => ({
+              value: tt,
+              label: Bt(`hudLayout:shape_${tt}`)
             }))),
-            value: Wi.hudShape,
-            onChange: ii => {
-              Ji((ui => ({
-                ...ui,
-                hudShape: ii
-              }))), (0, qi.reportAnalyticsClick)({
+            value: Nt.hudShape,
+            onChange: tt => {
+              Ht((rt => ({
+                ...rt,
+                hudShape: tt
+              }))), (0, Ot.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: ii
+                value: tt
               })
             }
-          }), (0, Oi.jsx)("div", {
+          }), (0, Qt.jsx)("div", {
             className: "HudLayoutHeading",
-            children: Ui("hudLayout:layoutHeading")
-          }), (0, Oi.jsx)(BU, {
-            safe: Ii.hudSafe,
-            onCommit: ii => {
-              Ji((ui => (0, ri.Db)(ui, li, ii)))
+            children: Bt("hudLayout:layoutHeading")
+          }), (0, Qt.jsx)(vB, {
+            safe: Dt.hudSafe,
+            onCommit: tt => {
+              Ht((rt => (0, Pt.Gb)(rt, Lt, tt)))
             },
-            onPreview: ii => {
-              var ui;
-              null === (ui = Hi.current) || void 0 === ui || ui.setSafe(ii)
+            onPreview: tt => {
+              var rt;
+              null === (rt = Ft.current) || void 0 === rt || rt.setSafe(tt)
             }
-          }), (0, Oi.jsx)(Zi.d, {
-            label: Ui("hudLayout:snapCentre"),
-            checked: Wi.hudSnapCentre,
-            onClick: ii => {
-              (0, ri.ob)(ii)
+          }), (0, Qt.jsx)(Mt.c, {
+            label: Bt("hudLayout:snapCentre"),
+            checked: Nt.hudSnapCentre,
+            onClick: tt => {
+              (0, Pt.ub)(tt)
             },
-            circleInfoText: Ui("hudLayout:snapCentreInfo")
-          }), (0, Oi.jsx)(vi.N, {
+            circleInfoText: Bt("hudLayout:snapCentreInfo")
+          }), (0, Qt.jsx)(dt.R, {
             className: "HudLayoutResetAll",
             analyticsClick: {
               id: "hud_layout.reset_all"
             },
             onClick: () => {
-              ai(!0)
+              zt(!0)
             },
-            children: Ui("hudLayout:resetAll")
+            children: Bt("hudLayout:resetAll")
           })]
-        }), xi && (0, Oi.jsx)(ie, {
-          close: Ai
+        }), qt && (0, Qt.jsx)(EB, {
+          close: lt
         })]
       })
     }
 
-    function ie(ii) {
+    function EB(tt) {
       let {
-        close: ui
-      } = ii;
-      return (0, Hi.createPortal)((0, Oi.jsx)(Ni.c, {
-        close: ui,
+        close: rt
+      } = tt;
+      return (0, Ft.createPortal)((0, Qt.jsx)(Ct.b, {
+        close: rt,
         disableExitButton: !0,
-        body: (0, Oi.jsx)(Ni.j, {
+        body: (0, Qt.jsx)(Ct.k, {
           title: "hudLayout:resetAllTitle",
           subtitle: "hudLayout:resetAllSubtitle",
           tone: "destructive",
           confirm: {
             text: "hudLayout:resetAllConfirm",
             onClick: () => {
-              ui(), (0, ri.db)()
+              rt(), (0, Pt.fb)()
             }
           },
           cancel: {
             text: "general:cancel",
-            onClick: ui
+            onClick: rt
           }
         })
       }), document.body)
     }
 
-    function ue() {
+    function tk() {
       const {
-        t: ii
-      } = (0, ei.H)(), [ui, Ui] = (0, Ri.useState)(!1), Wi = (0, Ri.useCallback)((() => {
-        Ui(!1)
+        t: tt
+      } = (0, kt.B)(), [rt, Bt] = (0, St.useState)(!1), Nt = (0, St.useCallback)((() => {
+        Bt(!1)
       }), []);
-      return (0, Oi.jsxs)(Oi.Fragment, {
-        children: [(0, Oi.jsx)(Ei.d, {
+      return (0, Qt.jsxs)(Qt.Fragment, {
+        children: [(0, Qt.jsx)(pt.c, {
           icon: "arrows-up-down-left-right",
-          title: ii("hudLayout:title"),
-          sub: ii("hudLayout:entrySub"),
+          title: tt("hudLayout:title"),
+          sub: tt("hudLayout:entrySub"),
           onClick: () => {
-            Ui(!0)
+            Bt(!0)
           }
-        }), ui && (0, Oi.jsx)(CU, {
-          onClose: Wi
+        }), rt && (0, Qt.jsx)(RB, {
+          onClose: Nt
         })]
       })
     }
 
-    function Ue() {
-      return (0, Oi.jsxs)(Oi.Fragment, {
-        children: [(0, Oi.jsx)(ue, {}), (0, Oi.jsxs)("div", {
+    function rk() {
+      return (0, Qt.jsxs)(Qt.Fragment, {
+        children: [(0, Qt.jsx)(tk, {}), (0, Qt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Oi.jsx)(ji, {}), (0, Oi.jsx)(Ti, {}), (0, Oi.jsx)(di.c, {}), (0, Oi.jsx)(Vi, {})]
+          children: [(0, Qt.jsx)(bt, {}), (0, Qt.jsx)(ht, {}), (0, Qt.jsx)(Zt.e, {}), (0, Qt.jsx)(yt, {})]
         })]
       })
     }
-    var ee = Ui(13265),
-      Re = Ui(13258),
-      We = Ui(2304);
+    var Bk = Bt(13164),
+      kk = Bt(13155),
+      Sk = Bt(2241);
 
-    function me() {
+    function Nk() {
       const {
-        t: ii
-      } = (0, ei.H)(), ui = (0, ee.m)(), Ui = Re.g.filter((ii => void 0 !== ui[ii])).length;
-      return (0, Oi.jsx)("div", {
+        t: tt
+      } = (0, kt.B)(), rt = (0, Bk.j)(), Bt = kk.f.filter((tt => void 0 !== rt[tt])).length;
+      return (0, Qt.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, Oi.jsxs)(ve, {
-          title: ii("quickChat:settingsTitle"),
+        children: (0, Qt.jsxs)(Dk, {
+          title: tt("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [Re.g.map(((ii, Ui) => (0, Oi.jsx)(le, {
-            phraseKey: ii,
-            number: Ui + 1,
-            custom: ui[ii]
-          }, ii))), Ui > 1 && (0, Oi.jsx)(vi.N, {
+          children: [kk.f.map(((tt, Bt) => (0, Qt.jsx)(gk, {
+            phraseKey: tt,
+            number: Bt + 1,
+            custom: rt[tt]
+          }, tt))), Bt > 1 && (0, Qt.jsx)(dt.R, {
             className: "QuickChatPhrasesResetAll",
-            onClick: ee.e,
-            children: ii("quickChat:resetAll")
+            onClick: Bk.c,
+            children: tt("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function le(ii) {
+    function gk(tt) {
       let {
-        phraseKey: ui,
-        number: Ui,
-        custom: Wi
-      } = ii;
+        phraseKey: rt,
+        number: Bt,
+        custom: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, ei.H)(), li = mi(ui), Gi = null !== Wi && void 0 !== Wi ? Wi : li, Si = (0, Ri.useRef)(null);
-      return (0, Ri.useEffect)((() => {
-        const ii = Si.current;
+        t: gt
+      } = (0, kt.B)(), Lt = gt(rt), Yt = null !== Nt && void 0 !== Nt ? Nt : Lt, xt = (0, St.useRef)(null);
+      return (0, St.useEffect)((() => {
+        const tt = xt.current;
         return () => {
-          var Ui;
-          ii && (null !== (Ui = (0, ee.b)()[ui]) && void 0 !== Ui ? Ui : li) === Gi && (0, ee.l)(ui, ii.value, li)
+          var Bt;
+          tt && (null !== (Bt = (0, Bk.b)()[rt]) && void 0 !== Bt ? Bt : Lt) === Yt && (0, Bk.i)(rt, tt.value, Lt)
         }
-      }), [ui, li, Gi]), (0, Oi.jsxs)(Ii.e, {
+      }), [rt, Lt, Yt]), (0, Qt.jsxs)(Dt.d, {
         level: 3,
         surface: "panel",
         className: "ControlRow QuickChatPhraseRow",
         "data-replay-mask-input": !0,
-        children: [(0, Oi.jsx)(We.c, {
-          domRef: Si,
+        children: [(0, Qt.jsx)(Sk.e, {
+          domRef: xt,
           className: "QuickChatPhraseInput",
-          defaultValue: Gi,
-          maxLength: vu.Pc,
-          ariaLabel: mi("quickChat:phraseNumber", {
-            number: Ui
+          defaultValue: Yt,
+          maxLength: Dr.Dc,
+          ariaLabel: gt("quickChat:phraseNumber", {
+            number: Bt
           }),
           onEnter: () => {
-            var ii;
-            null === (ii = Si.current) || void 0 === ii || ii.blur()
+            var tt;
+            null === (tt = xt.current) || void 0 === tt || tt.blur()
           },
           onBlur: () => {
-            var ii;
-            const Ui = Si.current;
-            Ui && ((0, ee.l)(ui, Ui.value, li), Ui.value = null !== (ii = (0, ee.b)()[ui]) && void 0 !== ii ? ii : li)
+            var tt;
+            const Bt = xt.current;
+            Bt && ((0, Bk.i)(rt, Bt.value, Lt), Bt.value = null !== (tt = (0, Bk.b)()[rt]) && void 0 !== tt ? tt : Lt)
           }
-        }, Gi), (0, Oi.jsx)(vi.U, {
+        }, Yt), (0, Qt.jsx)(dt.X, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === Wi,
-          ariaLabel: mi("quickChat:resetPhrase", {
-            number: Ui
+          disabled: void 0 === Nt,
+          ariaLabel: gt("quickChat:resetPhrase", {
+            number: Bt
           }),
           onClick: () => {
-            (0, ee.i)(ui)
+            (0, Bk.e)(rt)
           },
-          children: (0, Oi.jsx)(fi.e, {
+          children: (0, Qt.jsx)(st.b, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var Ge = Ui(7110);
+    var Lk = Bt(6925);
 
-    function Ie() {
+    function Yk() {
       const {
-        t: ii
-      } = (0, ei.H)(), {
-        isTouchScreen: ui,
-        clientEscMenuOptions: Ui,
-        gameState: mi
-      } = (0, Si.j)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), li = (0, Xi.o)("ezBridging"), Gi = (0, Xi.o)("ezTowering"), Ii = "inGame" !== mi || !0 === li, Qi = "inGame" !== mi || !0 === Gi, [, zi] = (0, Ri.useReducer)((ii => ii + 1), 0), di = (0, Yi.f)(), [si, ti] = (0, Ri.useState)(Ge.g);
-      return (0, Oi.jsxs)("div", {
+        t: tt
+      } = (0, kt.B)(), {
+        isTouchScreen: rt,
+        clientEscMenuOptions: Bt,
+        gameState: gt
+      } = (0, xt.j)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), Lt = (0, it.n)("ezBridging"), Yt = (0, it.n)("ezTowering"), Dt = "inGame" !== gt || !0 === Lt, Wt = "inGame" !== gt || !0 === Yt, [, ft] = (0, St.useReducer)((tt => tt + 1), 0), Zt = (0, Kt.f)(), [Xt, wt] = (0, St.useState)(Lk.f);
+      return (0, Qt.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [di && (0, Oi.jsxs)("div", {
+        children: [Zt && (0, Qt.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, Oi.jsx)("div", {
-            children: ii("controller:settingsControlsNote")
-          }), (0, Oi.jsx)(vi.U, {
+          children: [(0, Qt.jsx)("div", {
+            children: tt("controller:settingsControlsNote")
+          }), (0, Qt.jsx)(dt.X, {
             onClick: () => {
-              Si.c.set({
+              xt.e.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: ii("controller:settingsOpenController")
+            children: tt("controller:settingsOpenController")
           })]
-        }), (0, Pi.isTouchscreen)() && !(0, Pi.isMobile)() && (0, Oi.jsx)(Zi.d, {
-          label: ii("settingsMenu:useTouchControls"),
-          checked: si,
-          onClick: ii => {
-            (0, Ge.d)(ii), ti(ii)
+        }), (0, nt.isTouchscreen)() && !(0, nt.isMobile)() && (0, Qt.jsx)(Mt.c, {
+          label: tt("settingsMenu:useTouchControls"),
+          checked: Xt,
+          onClick: tt => {
+            (0, Lk.b)(tt), wt(tt)
           }
-        }), ui && (0, Oi.jsx)(Ue, {}), "mouseOnly" !== (0, Di.d)() && (0, Oi.jsx)(Zi.h, {
-          name: ii("settingsMenu:touchscreenSensitivity"),
+        }), rt && (0, Qt.jsx)(rk, {}), "mouseOnly" !== (0, Ut.b)() && (0, Qt.jsx)(Mt.i, {
+          name: tt("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: Ui.touchscreenSensitivity,
-          onChange: ii => {
-            Si.c.setClientEscMenuOptions({
-              touchscreenSensitivity: ii
+          initValue: Bt.touchscreenSensitivity,
+          onChange: tt => {
+            xt.e.setClientEscMenuOptions({
+              touchscreenSensitivity: tt
             })
           }
-        }), !(0, Pi.isMobile)() && (0, Oi.jsx)(Zi.h, {
-          name: ii("settingsMenu:mouseSensitivity"),
+        }), !(0, nt.isMobile)() && (0, Qt.jsx)(Mt.i, {
+          name: tt("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: Ui.mouseSensitivity,
-          onChange: ii => {
-            Si.c.setClientEscMenuOptions({
-              mouseSensitivity: ii
+          initValue: Bt.mouseSensitivity,
+          onChange: tt => {
+            xt.e.setClientEscMenuOptions({
+              mouseSensitivity: tt
             })
           }
-        }), (0, Oi.jsxs)("div", {
+        }), (0, Qt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Ii && (0, Oi.jsx)(Zi.d, {
-            label: ii("settingsMenu:ezBridging"),
-            checked: Ui.ezBridging,
-            onClick: ii => {
-              Si.c.setClientEscMenuOptions({
-                ezBridging: ii
+          children: [Dt && (0, Qt.jsx)(Mt.c, {
+            label: tt("settingsMenu:ezBridging"),
+            checked: Bt.ezBridging,
+            onClick: tt => {
+              xt.e.setClientEscMenuOptions({
+                ezBridging: tt
               })
             },
-            circleInfoText: ii("settingsMenu:ezBridgingInfo")
-          }), Qi && (0, Oi.jsx)(Zi.d, {
-            label: ii("settingsMenu:ezTowering"),
-            checked: Ui.ezTowering,
-            onClick: ii => {
-              Si.c.setClientEscMenuOptions({
-                ezTowering: ii
+            circleInfoText: tt("settingsMenu:ezBridgingInfo")
+          }), Wt && (0, Qt.jsx)(Mt.c, {
+            label: tt("settingsMenu:ezTowering"),
+            checked: Bt.ezTowering,
+            onClick: tt => {
+              xt.e.setClientEscMenuOptions({
+                ezTowering: tt
               })
             },
-            circleInfoText: ii("settingsMenu:ezToweringInfo")
-          }), (0, Oi.jsx)(Zi.d, {
-            label: ii("settingsMenu:disableBunnyHopping"),
-            checked: Ui.disableBunnyHopping,
-            onClick: ii => {
-              Si.c.setClientEscMenuOptions({
-                disableBunnyHopping: ii
+            circleInfoText: tt("settingsMenu:ezToweringInfo")
+          }), (0, Qt.jsx)(Mt.c, {
+            label: tt("settingsMenu:disableBunnyHopping"),
+            checked: Bt.disableBunnyHopping,
+            onClick: tt => {
+              xt.e.setClientEscMenuOptions({
+                disableBunnyHopping: tt
               })
             }
-          }), (0, Oi.jsx)(Zi.d, {
-            label: ii("settingsMenu:crouchToggle"),
-            checked: Ui.crouchIsToggle,
-            onClick: ii => {
-              Si.c.setClientEscMenuOptions({
-                crouchIsToggle: ii
+          }), (0, Qt.jsx)(Mt.c, {
+            label: tt("settingsMenu:crouchToggle"),
+            checked: Bt.crouchIsToggle,
+            onClick: tt => {
+              xt.e.setClientEscMenuOptions({
+                crouchIsToggle: tt
               })
             },
-            circleInfoText: ii("settingsMenu:crouchToggleInfo")
-          }), (0, Oi.jsx)(Zi.d, {
-            label: ii("settingsMenu:hideUiToggle"),
-            checked: Ui.hideUiIsToggle,
-            onClick: ii => {
-              Si.c.setClientEscMenuOptions({
-                hideUiIsToggle: ii
+            circleInfoText: tt("settingsMenu:crouchToggleInfo")
+          }), (0, Qt.jsx)(Mt.c, {
+            label: tt("settingsMenu:hideUiToggle"),
+            checked: Bt.hideUiIsToggle,
+            onClick: tt => {
+              xt.e.setClientEscMenuOptions({
+                hideUiIsToggle: tt
               })
             },
-            circleInfoText: ii("settingsMenu:hideUiToggleInfo")
+            circleInfoText: tt("settingsMenu:hideUiToggleInfo")
           })]
-        }), (ui || di) && (0, Oi.jsx)(me, {}), !(0, Pi.isMobile)() && (0, Oi.jsxs)("div", {
+        }), (rt || Zt) && (0, Qt.jsx)(Nk, {}), !(0, nt.isMobile)() && (0, Qt.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, Oi.jsx)("div", {
+          children: [(0, Qt.jsx)("div", {
             className: "SliderText",
-            children: ii("settingsMenu:keyBindings")
-          }), Wi.f.map((ui => (0, Oi.jsx)(ve, {
-            title: ii(ui.name.translationKey, ui.name.params),
-            defaultOpen: Wi.g.has(ui.id),
-            children: ui.actions.map((ii => (0, Oi.jsx)(Se, {
-              noaAction: ii,
-              forceUpdate: zi,
-              clashesWith: ui.clashesWith,
-              showPadGlyph: di
-            }, ii)))
-          }, ui.name.translationKey))), (0, Oi.jsx)(vi.N, {
+            children: tt("settingsMenu:keyBindings")
+          }), Nt.e.map((rt => (0, Qt.jsx)(Dk, {
+            title: tt(rt.name.translationKey, rt.name.params),
+            defaultOpen: Nt.h.has(rt.id),
+            children: rt.actions.map((tt => (0, Qt.jsx)(dk, {
+              noaAction: tt,
+              forceUpdate: ft,
+              clashesWith: rt.clashesWith,
+              showPadGlyph: Zt
+            }, tt)))
+          }, rt.name.translationKey))), (0, Qt.jsx)(dt.R, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, Wi.K)(), zi()
+              (0, Nt.A)(), ft()
             },
-            children: ii("controls:resetBindings")
+            children: tt("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function ve(ii) {
+    function Dk(tt) {
       let {
-        title: ui,
-        defaultOpen: Ui,
-        children: ei
-      } = ii;
-      const [Wi, mi] = (0, Ri.useState)(Ui);
-      return (0, Oi.jsxs)("div", {
-        className: Gi()("ControlsSection", {
-          Collapsed: !Wi
+        title: rt,
+        defaultOpen: Bt,
+        children: kt
+      } = tt;
+      const [Nt, gt] = (0, St.useState)(Bt);
+      return (0, Qt.jsxs)("div", {
+        className: Yt()("ControlsSection", {
+          Collapsed: !Nt
         }),
-        children: [(0, Oi.jsxs)("div", {
+        children: [(0, Qt.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            mi(!Wi)
+            gt(!Nt)
           },
-          children: [(0, Oi.jsx)("div", {
+          children: [(0, Qt.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: ui
-          }), (0, Oi.jsx)("div", {
+            children: rt
+          }), (0, Qt.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), Wi && (0, Oi.jsx)("div", {
+        }), Nt && (0, Qt.jsx)("div", {
           className: "ControlsSectionRows",
-          children: ei
+          children: kt
         })]
       })
     }
 
-    function Se(ii) {
+    function dk(tt) {
       let {
-        noaAction: ui,
-        forceUpdate: Ui,
-        clashesWith: li,
-        showPadGlyph: Si
-      } = ii;
+        noaAction: rt,
+        forceUpdate: Bt,
+        clashesWith: Lt,
+        showPadGlyph: xt
+      } = tt;
       const {
-        t: Pi
-      } = (0, ei.H)(), Di = (0, zi.d)(ui), [Zi, Xi] = (0, Ri.useState)(!1), [Yi, di] = (0, Ri.useState)("controls:clickToEnterNewBinding"), [si, ti] = (0, Ri.useState)(null), [Ti, qi] = (0, Ri.useState)(null), gi = (0, Ri.useRef)(null);
-      (0, Ri.useEffect)((() => {
-        Zi && gi.current && gi.current.focus()
-      }), [Zi]);
-      const ri = Wi.x[ui].filter((ii => mi.k[ii]));
-      let ki = null;
-      const ji = [],
-        ni = li.flatMap((ii => {
-          var ui, Ui;
-          return null !== (ui = null === (Ui = Wi.f.find((ui => ui.id === ii))) || void 0 === Ui ? void 0 : Ui.actions) && void 0 !== ui ? ui : []
+        t: nt
+      } = (0, kt.B)(), Ut = (0, ft.c)(rt), [Mt, it] = (0, St.useState)(!1), [Kt, Zt] = (0, St.useState)("controls:clickToEnterNewBinding"), [Xt, wt] = (0, St.useState)(null), [ht, Ot] = (0, St.useState)(null), jt = (0, St.useRef)(null);
+      (0, St.useEffect)((() => {
+        Mt && jt.current && jt.current.focus()
+      }), [Mt]);
+      const Pt = Nt.t[rt].filter((tt => gt.e[tt]));
+      let ct = null;
+      const bt = [],
+        mt = Lt.flatMap((tt => {
+          var rt, Bt;
+          return null !== (rt = null === (Bt = Nt.e.find((rt => rt.id === tt))) || void 0 === Bt ? void 0 : Bt.actions) && void 0 !== rt ? rt : []
         }));
-      for (const ei of ni) {
-        if (ei === ui) continue;
-        const ii = Wi.x[ei];
-        for (const ui of ii) ri.includes(ui) && ji.push(Pi(Wi.A[ei].translationKey, Wi.A[ei].params))
+      for (const kt of mt) {
+        if (kt === rt) continue;
+        const tt = Nt.t[kt];
+        for (const rt of tt) Pt.includes(rt) && bt.push(nt(Nt.v[kt].translationKey, Nt.v[kt].params))
       }
-      ji.length > 0 && (ki = Pi("controls:sharedBindingsWarning") + " ", ki += ji.join(", "));
-      const Vi = () => {
-          Xi(!1), ti(null), di("controls:clickToEnterNewBinding"), qi(null)
+      bt.length > 0 && (ct = nt("controls:sharedBindingsWarning") + " ", ct += bt.join(", "));
+      const yt = () => {
+          it(!1), wt(null), Zt("controls:clickToEnterNewBinding"), Ot(null)
         },
-        Hi = () => "BindingInput_" + ui;
-      return (0, Oi.jsxs)(Ii.e, {
+        Ft = () => "BindingInput_" + rt;
+      return (0, Qt.jsxs)(Dt.d, {
         level: 3,
         surface: "panel",
-        className: Gi()("ControlRow", {
-          WarningBorder: null !== ki
+        className: Yt()("ControlRow", {
+          WarningBorder: null !== ct
         }),
-        children: [(0, Oi.jsxs)("div", {
+        children: [(0, Qt.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, Oi.jsxs)("div", {
+          children: [(0, Qt.jsxs)("div", {
             className: "ControlName",
-            children: [Pi(Wi.A[ui].translationKey, Wi.A[ui].params), Si && Di && (0, Oi.jsx)(Qi.c, {
-              glyph: Di,
+            children: [nt(Nt.v[rt].translationKey, Nt.v[rt].params), xt && Ut && (0, Qt.jsx)(Wt.c, {
+              glyph: Ut,
               className: "ControlPadGlyph"
             })]
-          }), (0, Oi.jsxs)("div", {
+          }), (0, Qt.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, Oi.jsxs)("div", {
+            children: [(0, Qt.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [ri.map((ii => (0, Oi.jsxs)("div", {
+              children: [Pt.map((tt => (0, Qt.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, Oi.jsx)("div", {
-                  children: (0, Wi.m)(ii)
-                }), (0, Oi.jsx)("div", {
+                children: [(0, Qt.jsx)("div", {
+                  children: (0, Nt.j)(tt)
+                }), (0, Qt.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const ei = (0, Wi.D)(ui, ii);
-                    ei.isError() ? qi(ei.asError().message) : qi(null), Ui()
+                    const kt = (0, Nt.w)(rt, tt);
+                    kt.isError() ? Ot(kt.asError().message) : Ot(null), Bt()
                   },
                   children: "\xd7"
                 })]
-              }, ii))), !Zi && (0, Oi.jsx)("div", {
+              }, tt))), !Mt && (0, Qt.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  Xi(!0), qi(null)
+                  it(!0), Ot(null)
                 },
-                children: (0, Oi.jsx)("div", {
+                children: (0, Qt.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), Zi && (0, Oi.jsxs)("div", {
+            }), Mt && (0, Qt.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, Oi.jsxs)("div", {
+              children: [(0, Qt.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, Oi.jsx)("div", {
+                children: [(0, Qt.jsx)("div", {
                   className: "InputOverlay",
-                  children: si ? (0, Wi.m)(si) : (0, Oi.jsx)("div", {
+                  children: Xt ? (0, Nt.j)(Xt) : (0, Qt.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: Pi(Yi)
+                    children: nt(Kt)
                   })
-                }), (0, Oi.jsx)("input", {
-                  ref: gi,
-                  id: Hi(),
+                }), (0, Qt.jsx)("input", {
+                  ref: jt,
+                  id: Ft(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: ii => {
-                    if ("Escape" === ii.code) return Vi(), ii.preventDefault(), void ii.stopPropagation();
-                    const ui = ii.code;
-                    mi.d.includes(ui) ? (qi(null), ti(ui)) : (qi("controls:keyIsReserved"), ti(null)), ii.preventDefault(), ii.stopPropagation()
+                  onKeyDown: tt => {
+                    if ("Escape" === tt.code) return yt(), tt.preventDefault(), void tt.stopPropagation();
+                    const rt = tt.code;
+                    gt.b.includes(rt) ? (Ot(null), wt(rt)) : (Ot("controls:keyIsReserved"), wt(null)), tt.preventDefault(), tt.stopPropagation()
                   },
-                  onMouseDown: ii => {
-                    const ui = "Mouse" + (ii.button + 1);
-                    document.activeElement && document.activeElement.id === Hi() ? mi.d.includes(ui) ? (qi(null), ti(ui)) : (qi("controls:keyIsReserved"), ti(null)) : di("controls:enterNewBinding"), ii.stopPropagation()
+                  onMouseDown: tt => {
+                    const rt = "Mouse" + (tt.button + 1);
+                    document.activeElement && document.activeElement.id === Ft() ? gt.b.includes(rt) ? (Ot(null), wt(rt)) : (Ot("controls:keyIsReserved"), wt(null)) : Zt("controls:enterNewBinding"), tt.stopPropagation()
                   },
                   onBlur: () => {
-                    di("controls:clickToEnterNewBinding")
+                    Zt("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, Oi.jsx)(vi.e, {
-                onPointerDown: ii => {
-                  ii.preventDefault()
+              }), (0, Qt.jsx)(dt.g, {
+                onPointerDown: tt => {
+                  tt.preventDefault()
                 },
                 onClick: () => {
-                  (0, Wi.d)(ui, si), Ui(), Vi()
+                  (0, Nt.d)(rt, Xt), Bt(), yt()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === si,
-                children: Pi("general:add")
-              }), (0, Oi.jsx)("div", {
+                disabled: null === Xt,
+                children: nt("general:add")
+              }), (0, Qt.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  Vi()
+                  yt()
                 },
                 children: "\xd7"
               })]
-            }), Ti && (0, Oi.jsx)("div", {
+            }), ht && (0, Qt.jsx)("div", {
               className: "ControlBindingError",
-              children: Pi(Ti)
+              children: nt(ht)
             })]
           })]
-        }), ki && (0, Oi.jsx)("div", {
+        }), ct && (0, Qt.jsx)("div", {
           className: "ControlRowWarning",
-          children: ki
+          children: ct
         })]
       })
     }
   },
-  13410: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi
+  13336: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt
     });
-    var ei = Ui(80),
-      Ri = Ui(1845),
-      Wi = Ui(1366);
-    const mi = (0, ei.forwardRef)((function(ii, ui) {
+    var kt = Bt(69),
+      St = Bt(1815),
+      Nt = Bt(1338);
+    const gt = (0, kt.forwardRef)((function(tt, rt) {
       let {
-        icon: Ui,
-        title: ei,
-        sub: mi,
-        expanded: li,
-        onClick: Gi
-      } = ii;
-      return (0, Wi.jsxs)("button", {
-        ref: ui,
+        icon: Bt,
+        title: kt,
+        sub: gt,
+        expanded: Lt,
+        onClick: Yt
+      } = tt;
+      return (0, Nt.jsxs)("button", {
+        ref: rt,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": li,
-        onClick: Gi,
-        children: [(0, Wi.jsx)(Ri.e, {
-          name: Ui,
+        "aria-expanded": Lt,
+        onClick: Yt,
+        children: [(0, Nt.jsx)(St.b, {
+          name: Bt,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, Wi.jsxs)("span", {
+        }), (0, Nt.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, Wi.jsx)("span", {
+          children: [(0, Nt.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: ei
-          }), (0, Wi.jsx)("span", {
+            children: kt
+          }), (0, Nt.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: mi
+            children: gt
           })]
-        }), (0, Wi.jsx)("span", {
+        }), (0, Nt.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  13412: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi
+  13340: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1338);
 
-    function mi(ii) {
+    function gt(tt) {
       let {
-        label: ui,
-        value: Ui,
-        swatches: ei,
-        customLabel: mi,
-        onChange: li
-      } = ii;
-      const Gi = !ei.some((ii => ii.colour === Ui));
-      return (0, Wi.jsxs)("div", {
+        label: rt,
+        value: Bt,
+        swatches: kt,
+        customLabel: gt,
+        onChange: Lt
+      } = tt;
+      const Yt = !kt.some((tt => tt.colour === Bt));
+      return (0, Nt.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, Wi.jsx)("div", {
+        children: [(0, Nt.jsx)("div", {
           className: "SliderText",
-          children: ui
-        }), (0, Wi.jsxs)("div", {
+          children: rt
+        }), (0, Nt.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": ui,
-          children: [ei.map((ii => (0, Wi.jsx)("button", {
+          "aria-label": rt,
+          children: [kt.map((tt => (0, Nt.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": ii.colour === Ui,
-            "aria-label": ii.label,
+            "aria-checked": tt.colour === Bt,
+            "aria-label": tt.label,
             "data-pad-focusable": !0,
-            className: Ri()("SettingsSwatch", {
-              Selected: ii.colour === Ui
+            className: St()("SettingsSwatch", {
+              Selected: tt.colour === Bt
             }),
             style: {
-              background: ii.colour
+              background: tt.colour
             },
             onClick: () => {
-              li(ii.colour)
+              Lt(tt.colour)
             }
-          }, ii.colour))), (0, Wi.jsx)("label", {
-            className: Ri()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: Gi
+          }, tt.colour))), (0, Nt.jsx)("label", {
+            className: St()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: Yt
             }),
-            style: Gi ? {
-              background: Ui
+            style: Yt ? {
+              background: Bt
             } : void 0,
-            title: mi,
+            title: gt,
             "data-pad-focusable": !0,
-            children: (0, Wi.jsx)("input", {
+            children: (0, Nt.jsx)("input", {
               type: "color",
-              "aria-label": mi,
-              value: Ui,
-              onChange: ii => {
-                li(ii.target.value)
+              "aria-label": gt,
+              value: Bt,
+              onChange: tt => {
+                Lt(tt.target.value)
               }
             })
           })]
@@ -3215,280 +3215,280 @@ export const modules = {
       })
     }
   },
-  10690: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => zi,
-      f: () => Ti,
-      h: () => Yi,
-      j: () => ti
+  10678: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => ft,
+      e: () => ht,
+      i: () => Kt,
+      m: () => wt
     });
-    var ei = Ui(80),
-      Ri = Ui(10698),
-      Wi = Ui(7103),
-      mi = Ui(1815),
-      li = Ui(5328),
-      Gi = Ui(1320),
-      Ii = Ui.n(Gi),
-      vi = Ui(22),
-      Si = Ui(2190),
-      Pi = Ui(1803),
-      Di = Ui(2365),
-      Zi = Ui(10685),
-      Xi = Ui(10719),
-      Qi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(10683),
+      Nt = Bt(6920),
+      gt = Bt(1787),
+      Lt = Bt(5200),
+      Yt = Bt(1313),
+      Dt = Bt.n(Yt),
+      dt = Bt(13),
+      xt = Bt(2127),
+      nt = Bt(1781),
+      Ut = Bt(2320),
+      Mt = Bt(10676),
+      it = Bt(10700),
+      Wt = Bt(1338);
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        label: ui,
-        onClick: Ui,
-        checked: ei,
-        circleInfoText: Ri,
-        className: li,
-        disabled: Gi,
-        note: vi
-      } = ii;
-      return (0, Qi.jsxs)("div", {
-        "aria-disabled": Gi || void 0,
+        label: rt,
+        onClick: Bt,
+        checked: kt,
+        circleInfoText: St,
+        className: Lt,
+        disabled: Yt,
+        note: dt
+      } = tt;
+      return (0, Wt.jsxs)("div", {
+        "aria-disabled": Yt || void 0,
         "data-pad-focusable": !0,
-        className: Ii()("SettingBox CheckboxContainer", {
-          [li]: li,
-          SettingBoxDisabled: Gi
+        className: Dt()("SettingBox CheckboxContainer", {
+          [Lt]: Lt,
+          SettingBoxDisabled: Yt
         }),
         onClick: () => {
-          Gi || Ui(!ei)
+          Yt || Bt(!kt)
         },
-        children: [(0, Qi.jsxs)("div", {
+        children: [(0, Wt.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, Qi.jsx)("label", {
+          children: [(0, Wt.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, Qi.jsx)(Wi.d, {
+            children: (0, Wt.jsx)(Nt.e, {
               className: "SettingsCheckbox",
-              checked: ei,
-              disabled: Gi,
+              checked: kt,
+              disabled: Yt,
               onChange: () => {}
             })
-          }), (0, Qi.jsxs)("div", {
+          }), (0, Wt.jsxs)("div", {
             className: "CheckboxText",
-            children: [ui, Ri && (0, Qi.jsx)("span", {
-              onClick: ii => ii.stopPropagation(),
-              children: (0, Qi.jsx)(mi.e, {
+            children: [rt, St && (0, Wt.jsx)("span", {
+              onClick: tt => tt.stopPropagation(),
+              children: (0, Wt.jsx)(gt.e, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: Ri
+                hoverInfo: St
               })
             })]
           })]
-        }), vi && (0, Qi.jsx)("div", {
+        }), dt && (0, Wt.jsx)("div", {
           className: "SettingNote",
-          children: vi
+          children: dt
         })]
       })
     }
 
-    function Yi(ii) {
+    function Kt(tt) {
       let {
-        name: ui,
-        onChange: Ui,
-        min: Ri,
-        max: Wi,
-        step: li,
-        initValue: Gi,
-        circleInfoText: vi,
-        format: Si,
-        formatLabel: Pi = Si,
-        className: Di,
-        padStep: Zi,
-        disabled: Xi = !1,
-        selectableMax: zi,
-        cappedNote: Yi,
-        cappedNoteOnPush: di = !1,
-        note: si,
-        onChangeComplete: ti,
-        labelAction: Ti
-      } = ii;
-      const [qi, gi] = (0, ei.useState)(Gi), ri = (0, ei.useRef)(Gi), [ki, ji] = (0, ei.useState)(!1);
-      (0, ei.useEffect)((() => {
-        Gi !== ri.current && ji(!1), ri.current = Gi, gi(Gi)
-      }), [Gi]), (0, ei.useEffect)((() => {
-        ji(!1)
-      }), [zi]);
-      const ni = void 0 !== zi && zi < Wi,
-        Vi = ni ? {
-          "--slider-selectable": (zi - Ri) / (Wi - Ri)
+        name: rt,
+        onChange: Bt,
+        min: St,
+        max: Nt,
+        step: Lt,
+        initValue: Yt,
+        circleInfoText: dt,
+        format: xt,
+        formatLabel: nt = xt,
+        className: Ut,
+        padStep: Mt,
+        disabled: it = !1,
+        selectableMax: ft,
+        cappedNote: Kt,
+        cappedNoteOnPush: Zt = !1,
+        note: Xt,
+        onChangeComplete: wt,
+        labelAction: ht
+      } = tt;
+      const [Ot, jt] = (0, kt.useState)(Yt), Pt = (0, kt.useRef)(Yt), [ct, bt] = (0, kt.useState)(!1);
+      (0, kt.useEffect)((() => {
+        Yt !== Pt.current && bt(!1), Pt.current = Yt, jt(Yt)
+      }), [Yt]), (0, kt.useEffect)((() => {
+        bt(!1)
+      }), [ft]);
+      const mt = void 0 !== ft && ft < Nt,
+        yt = mt ? {
+          "--slider-selectable": (ft - St) / (Nt - St)
         } : void 0,
-        Hi = ni && Yi && (!di || ki) ? Yi : si,
-        Ei = (0, Qi.jsxs)("div", {
+        Ft = mt && Kt && (!Zt || ct) ? Kt : Xt,
+        pt = (0, Wt.jsxs)("div", {
           className: "SliderText",
-          children: [`${ui}: ${Pi?Pi(qi):qi}`, vi && (0, Qi.jsx)(mi.e, {
+          children: [`${rt}: ${nt?nt(Ot):Ot}`, dt && (0, Wt.jsx)(gt.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: vi
+            hoverInfo: dt
           })]
         });
-      return (0, Qi.jsxs)("div", {
-        className: Ii()("SettingBox SettingsSliderDiv", {
-          [Di]: Di,
-          SettingBoxDisabled: Xi,
-          SliderCapped: ni
+      return (0, Wt.jsxs)("div", {
+        className: Dt()("SettingBox SettingsSliderDiv", {
+          [Ut]: Ut,
+          SettingBoxDisabled: it,
+          SliderCapped: mt
         }),
-        style: Vi,
-        children: [void 0 === Ti && Ei, void 0 !== Ti && (0, Qi.jsxs)("div", {
+        style: yt,
+        children: [void 0 === ht && pt, void 0 !== ht && (0, Wt.jsxs)("div", {
           className: "SliderHeader",
-          children: [Ei, Ti]
-        }), (0, Qi.jsx)("div", {
+          children: [pt, ht]
+        }), (0, Wt.jsx)("div", {
           className: "SliderDiv",
-          children: (0, Qi.jsx)(Oi, {
-            value: qi,
-            min: Ri,
-            max: Wi,
-            step: li,
-            onChange: ii => {
-              if (ni && ii > zi && ji(!0), ni && ii >= zi && qi === zi) return;
-              const ui = ni ? Math.min(ii, zi) : ii;
-              ni && ui < zi && ji(!1), ri.current = ui, gi(ui), Ui(ui)
+          children: (0, Wt.jsx)(Qt, {
+            value: Ot,
+            min: St,
+            max: Nt,
+            step: Lt,
+            onChange: tt => {
+              if (mt && tt > ft && bt(!0), mt && tt >= ft && Ot === ft) return;
+              const rt = mt ? Math.min(tt, ft) : tt;
+              mt && rt < ft && bt(!1), Pt.current = rt, jt(rt), Bt(rt)
             },
-            onChangeComplete: ti && (() => {
-              ti(ri.current)
+            onChangeComplete: wt && (() => {
+              wt(Pt.current)
             }),
-            format: Si,
-            padStep: Zi,
-            disabled: Xi
+            format: xt,
+            padStep: Mt,
+            disabled: it
           })
-        }), Hi && (0, Qi.jsx)("div", {
+        }), Ft && (0, Wt.jsx)("div", {
           className: "SettingNote",
-          children: Hi
+          children: Ft
         })]
       })
     }
-    const di = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Zt = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function si(ii) {
-      var ui;
-      return (null !== (ui = String(ii).split(".")[1]) && void 0 !== ui ? ui : "").length
+    function Xt(tt) {
+      var rt;
+      return (null !== (rt = String(tt).split(".")[1]) && void 0 !== rt ? rt : "").length
     }
 
-    function Oi(ii) {
+    function Qt(tt) {
       let {
-        value: ui,
-        min: Ui,
-        max: Wi,
-        step: mi,
-        onChange: li,
-        orientation: Gi,
-        reverse: Ii,
-        setIsChanging: vi,
-        tooltip: Si,
-        labels: Pi,
-        handleLabel: Di,
-        format: zi,
-        onChangeStart: Yi,
-        onChangeComplete: Oi,
-        padStep: ti,
-        disabled: Ti = !1
-      } = ii;
-      const qi = (0, ei.useRef)(null),
-        gi = (0, ei.useRef)(null);
-      (0, ei.useLayoutEffect)((() => {
-        var ii, ui, Ui;
-        const ei = null !== (ii = null === (ui = qi.current) || void 0 === ui ? void 0 : ui.querySelector(".rangeslider")) && void 0 !== ii ? ii : null;
-        null === ei || void 0 === ei || ei.setAttribute("data-pad-slider", ""), null === ei || void 0 === ei || ei.setAttribute("data-pad-focusable", ""), null === ei || void 0 === ei || null === (Ui = ei.querySelector(".rangeslider__handle")) || void 0 === Ui || Ui.setAttribute("data-pad-slider-handle", ""), gi.current = ei
-      }), []), (0, ei.useLayoutEffect)((() => {
-        var ii, ui;
-        Ti ? null === (ii = gi.current) || void 0 === ii || ii.setAttribute("aria-disabled", "true") : null === (ui = gi.current) || void 0 === ui || ui.removeAttribute("aria-disabled")
-      }), [Ti]);
-      const ri = Math.max(si(mi), si(Ui)),
-        ki = ii => {
-          if (ii >= Wi) return Wi;
-          if (ii <= Ui) return Ui;
-          const ui = Number((Math.round((ii - Ui) / mi) * mi + Ui).toFixed(ri));
-          return Math.min(Wi, Math.max(Ui, ui))
+        value: rt,
+        min: Bt,
+        max: Nt,
+        step: gt,
+        onChange: Lt,
+        orientation: Yt,
+        reverse: Dt,
+        setIsChanging: dt,
+        tooltip: xt,
+        labels: nt,
+        handleLabel: Ut,
+        format: ft,
+        onChangeStart: Kt,
+        onChangeComplete: Qt,
+        padStep: wt,
+        disabled: ht = !1
+      } = tt;
+      const Ot = (0, kt.useRef)(null),
+        jt = (0, kt.useRef)(null);
+      (0, kt.useLayoutEffect)((() => {
+        var tt, rt, Bt;
+        const kt = null !== (tt = null === (rt = Ot.current) || void 0 === rt ? void 0 : rt.querySelector(".rangeslider")) && void 0 !== tt ? tt : null;
+        null === kt || void 0 === kt || kt.setAttribute("data-pad-slider", ""), null === kt || void 0 === kt || kt.setAttribute("data-pad-focusable", ""), null === kt || void 0 === kt || null === (Bt = kt.querySelector(".rangeslider__handle")) || void 0 === Bt || Bt.setAttribute("data-pad-slider-handle", ""), jt.current = kt
+      }), []), (0, kt.useLayoutEffect)((() => {
+        var tt, rt;
+        ht ? null === (tt = jt.current) || void 0 === tt || tt.setAttribute("aria-disabled", "true") : null === (rt = jt.current) || void 0 === rt || rt.removeAttribute("aria-disabled")
+      }), [ht]);
+      const Pt = Math.max(Xt(gt), Xt(Bt)),
+        ct = tt => {
+          if (tt >= Nt) return Nt;
+          if (tt <= Bt) return Bt;
+          const rt = Number((Math.round((tt - Bt) / gt) * gt + Bt).toFixed(Pt));
+          return Math.min(Nt, Math.max(Bt, rt))
         },
-        ji = (0, ei.useRef)(Oi);
-      ji.current = Oi, (0, ei.useEffect)((() => {
-        const ii = qi.current;
-        if (!ii) return;
-        const ui = ii => {
-          var ui;
-          di.has(ii.key) && (null === (ui = ji.current) || void 0 === ui || ui.call(ji))
+        bt = (0, kt.useRef)(Qt);
+      bt.current = Qt, (0, kt.useEffect)((() => {
+        const tt = Ot.current;
+        if (!tt) return;
+        const rt = tt => {
+          var rt;
+          Zt.has(tt.key) && (null === (rt = bt.current) || void 0 === rt || rt.call(bt))
         };
-        return ii.addEventListener("keyup", ui), () => {
-          ii.removeEventListener("keyup", ui)
+        return tt.addEventListener("keyup", rt), () => {
+          tt.removeEventListener("keyup", rt)
         }
       }), []);
-      const ni = (0, ei.useRef)(null),
-        Vi = (0, ei.useRef)((() => {}));
-      Vi.current = () => {
-        null === vi || void 0 === vi || vi(!1), null === Oi || void 0 === Oi || Oi()
-      }, (0, ei.useLayoutEffect)((() => {
-        const ii = ni.current,
-          ui = qi.current;
-        let Ui = !1;
-        const ei = () => {
-            ii.state.active && ii.handleEnd()
+      const mt = (0, kt.useRef)(null),
+        yt = (0, kt.useRef)((() => {}));
+      yt.current = () => {
+        null === dt || void 0 === dt || dt(!1), null === Qt || void 0 === Qt || Qt()
+      }, (0, kt.useLayoutEffect)((() => {
+        const tt = mt.current,
+          rt = Ot.current;
+        let Bt = !1;
+        const kt = () => {
+            tt.state.active && tt.handleEnd()
           },
-          Ri = ii => {
-            Ui = Array.from(ii.touches).some((ii => ii.target instanceof Node && ui.contains(ii.target))), "touchcancel" !== ii.type || Ui || ei()
+          St = tt => {
+            Bt = Array.from(tt.touches).some((tt => tt.target instanceof Node && rt.contains(tt.target))), "touchcancel" !== tt.type || Bt || kt()
           },
-          Wi = () => {
-            Ui || document.hasFocus() || ei()
+          Nt = () => {
+            Bt || document.hasFocus() || kt()
           },
-          mi = ii => {
-            Ui || ii.buttons !== 1 << [0, 2, 1][ii.button] || ei()
+          gt = tt => {
+            Bt || tt.buttons !== 1 << [0, 2, 1][tt.button] || kt()
           };
-        return ui.addEventListener("touchstart", Ri, !0), ui.addEventListener("touchend", Ri, !0), ui.addEventListener("touchcancel", Ri, !0), window.addEventListener("blur", Wi), document.addEventListener("mousedown", mi, !0), () => {
-          ui.removeEventListener("touchstart", Ri, !0), ui.removeEventListener("touchend", Ri, !0), ui.removeEventListener("touchcancel", Ri, !0), window.removeEventListener("blur", Wi), document.removeEventListener("mousedown", mi, !0), document.removeEventListener("mousemove", ii.handleDrag), document.removeEventListener("mouseup", ii.handleEnd), ii.state.active && Vi.current()
+        return rt.addEventListener("touchstart", St, !0), rt.addEventListener("touchend", St, !0), rt.addEventListener("touchcancel", St, !0), window.addEventListener("blur", Nt), document.addEventListener("mousedown", gt, !0), () => {
+          rt.removeEventListener("touchstart", St, !0), rt.removeEventListener("touchend", St, !0), rt.removeEventListener("touchcancel", St, !0), window.removeEventListener("blur", Nt), document.removeEventListener("mousedown", gt, !0), document.removeEventListener("mousemove", tt.handleDrag), document.removeEventListener("mouseup", tt.handleEnd), tt.state.active && yt.current()
         }
       }), []);
-      const Hi = (0, ei.useRef)(!1);
-      return (0, Zi.e)(gi, {
-        adjust: ii => {
-          if (Ti) return;
-          const ei = null !== ti && void 0 !== ti ? ti : Math.max(mi, Math.round((Wi - Ui) / 20 / mi) * mi),
-            Ri = ki(ui + ii * ei * (Ii ? -1 : 1));
-          Ri !== ui && (null === Yi || void 0 === Yi || Yi(), li(Ri), null === Oi || void 0 === Oi || Oi())
+      const Ft = (0, kt.useRef)(!1);
+      return (0, Mt.f)(jt, {
+        adjust: tt => {
+          if (ht) return;
+          const kt = null !== wt && void 0 !== wt ? wt : Math.max(gt, Math.round((Nt - Bt) / 20 / gt) * gt),
+            St = ct(rt + tt * kt * (Dt ? -1 : 1));
+          St !== rt && (null === Kt || void 0 === Kt || Kt(), Lt(St), null === Qt || void 0 === Qt || Qt())
         },
-        setFraction: ii => {
-          if (Ti) return;
-          const ei = ki(Ui + (Ii ? 1 - ii : ii) * (Wi - Ui));
-          ei !== ui && (Hi.current || (Hi.current = !0, null === Yi || void 0 === Yi || Yi()), li(ei))
+        setFraction: tt => {
+          if (ht) return;
+          const kt = ct(Bt + (Dt ? 1 - tt : tt) * (Nt - Bt));
+          kt !== rt && (Ft.current || (Ft.current = !0, null === Kt || void 0 === Kt || Kt()), Lt(kt))
         },
         endDrag: () => {
-          Hi.current && (Hi.current = !1, null === Oi || void 0 === Oi || Oi())
+          Ft.current && (Ft.current = !1, null === Qt || void 0 === Qt || Qt())
         }
-      }), (0, Qi.jsx)("div", {
-        ref: qi,
+      }), (0, Wt.jsx)("div", {
+        ref: Ot,
         style: {
           display: "contents"
         },
-        ...Xi.c,
-        children: (0, Qi.jsx)(Ri.e, {
-          ref: ni,
-          value: ui,
-          min: Ui,
-          max: Wi,
-          step: mi,
-          onChange: (ii, ui) => {
-            if ("keydown" !== ui.type) {
-              if ("mousemove" === ui.type && 0 === ui.buttons) return void ni.current.handleEnd();
-              if (ni.current.state.limit <= 0) return
+        ...it.c,
+        children: (0, Wt.jsx)(St.b, {
+          ref: mt,
+          value: rt,
+          min: Bt,
+          max: Nt,
+          step: gt,
+          onChange: (tt, rt) => {
+            if ("keydown" !== rt.type) {
+              if ("mousemove" === rt.type && 0 === rt.buttons) return void mt.current.handleEnd();
+              if (mt.current.state.limit <= 0) return
             }
-            li(ki(ii))
+            Lt(ct(tt))
           },
-          orientation: Gi,
-          reverse: Ii,
-          tooltip: Si,
-          labels: Pi,
-          handleLabel: Di,
-          format: zi,
+          orientation: Yt,
+          reverse: Dt,
+          tooltip: xt,
+          labels: nt,
+          handleLabel: Ut,
+          format: ft,
           onChangeStart: () => {
-            null === Yi || void 0 === Yi || Yi(), null === vi || void 0 === vi || vi(!0)
+            null === Kt || void 0 === Kt || Kt(), null === dt || void 0 === dt || dt(!0)
           },
           onChangeComplete: () => {
-            Vi.current()
+            yt.current()
           }
         })
       })
     }
-    async function ti() {
-      const ii = Pi.NotificationProvider.showPromptPopup({
+    async function wt() {
+      const tt = nt.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -3496,370 +3496,370 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: "",
         unlockPointerKey: "reloadToApplyPopup",
-        padStartsOn: "inGame" !== vi.c.get("gameState") || (0, Si.q)() ? "confirm" : "cancel"
+        padStartsOn: "inGame" !== dt.e.get("gameState") || (0, xt.s)() ? "confirm" : "cancel"
       });
-      !0 === await ii.getResult() && (0, Di.reloadBloxd)()
+      !0 === await tt.getResult() && (0, Ut.reloadBloxd)()
     }
 
-    function Ti(ii) {
+    function ht(tt) {
       let {
-        label: ui,
-        options: Ui,
-        value: ei,
-        onChange: Ri,
-        circleInfoText: Wi,
-        note: Gi
-      } = ii;
-      return (0, Qi.jsxs)("div", {
+        label: rt,
+        options: Bt,
+        value: kt,
+        onChange: St,
+        circleInfoText: Nt,
+        note: Yt
+      } = tt;
+      return (0, Wt.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, Qi.jsxs)("div", {
+        children: [(0, Wt.jsxs)("div", {
           className: "SliderText",
-          children: [ui, Wi && (0, Qi.jsx)(mi.e, {
+          children: [rt, Nt && (0, Wt.jsx)(gt.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Wi
+            hoverInfo: Nt
           })]
-        }), (0, Qi.jsx)(li.e, {
-          ariaLabel: ui,
-          options: Ui,
-          value: ei,
-          onChange: Ri
-        }), Gi && (0, Qi.jsx)("div", {
+        }), (0, Wt.jsx)(Lt.c, {
+          ariaLabel: rt,
+          options: Bt,
+          value: kt,
+          onChange: St
+        }), Yt && (0, Wt.jsx)("div", {
           className: "SettingNote",
-          children: Gi
+          children: Yt
         })]
       })
     }
   },
-  13137: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => zi,
-      f: () => Qi,
-      j: () => vi,
-      m: () => Yi,
-      p: () => di,
-      r: () => Pi
+  13019: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => ft,
+      e: () => Wt,
+      g: () => dt,
+      h: () => Kt,
+      k: () => Zt,
+      o: () => nt
     });
-    var ei = Ui(2280),
-      Ri = Ui(7205);
-    const Wi = ii => ii >= 56320 && ii <= 57343,
-      mi = ii => ii >= 55296 && ii <= 56319,
-      li = (ii, ui) => ui >= 2 && Wi(ii.charCodeAt(ui - 1)) && mi(ii.charCodeAt(ui - 2)) ? ui - 2 : Math.max(0, ui - 1),
-      Gi = (ii, ui) => {
-        let Ui;
-        var ei, Ri;
-        return Ui = ii.start !== ii.end ? ui < 0 ? ii.start : ii.end : ui < 0 ? li(ii.value, ii.start) : (ei = ii.value, (Ri = ii.start) + 1 < ei.length && mi(ei.charCodeAt(Ri)) && Wi(ei.charCodeAt(Ri + 1)) ? Ri + 2 : Math.min(ei.length, Ri + 1)), {
-          value: ii.value,
-          start: Ui,
-          end: Ui
+    var kt = Bt(2231),
+      St = Bt(7030);
+    const Nt = tt => tt >= 56320 && tt <= 57343,
+      gt = tt => tt >= 55296 && tt <= 56319,
+      Lt = (tt, rt) => rt >= 2 && Nt(tt.charCodeAt(rt - 1)) && gt(tt.charCodeAt(rt - 2)) ? rt - 2 : Math.max(0, rt - 1),
+      Yt = (tt, rt) => {
+        let Bt;
+        var kt, St;
+        return Bt = tt.start !== tt.end ? rt < 0 ? tt.start : tt.end : rt < 0 ? Lt(tt.value, tt.start) : (kt = tt.value, (St = tt.start) + 1 < kt.length && gt(kt.charCodeAt(St)) && Nt(kt.charCodeAt(St + 1)) ? St + 2 : Math.min(kt.length, St + 1)), {
+          value: tt.value,
+          start: Bt,
+          end: Bt
         }
       },
-      Ii = ["text", "search", "url", "email", "tel", "password", "number"],
-      vi = ii => !(!(0, Ri.f)(ii) || ii.isContentEditable || ii.hasAttribute("data-pad-no-osk")) && (ii instanceof HTMLTextAreaElement || ii instanceof HTMLInputElement && Ii.includes(ii.type)),
-      Si = ii => null !== ii.selectionStart,
-      Pi = ii => {
-        var ui, Ui;
+      Dt = ["text", "search", "url", "email", "tel", "password", "number"],
+      dt = tt => !(!(0, St.f)(tt) || tt.isContentEditable || tt.hasAttribute("data-pad-no-osk")) && (tt instanceof HTMLTextAreaElement || tt instanceof HTMLInputElement && Dt.includes(tt.type)),
+      xt = tt => null !== tt.selectionStart,
+      nt = tt => {
+        var rt, Bt;
         const {
-          value: ei
-        } = ii;
+          value: kt
+        } = tt;
         return {
-          value: ei,
-          start: null !== (ui = ii.selectionStart) && void 0 !== ui ? ui : ei.length,
-          end: null !== (Ui = ii.selectionEnd) && void 0 !== Ui ? Ui : ei.length
+          value: kt,
+          start: null !== (rt = tt.selectionStart) && void 0 !== rt ? rt : kt.length,
+          end: null !== (Bt = tt.selectionEnd) && void 0 !== Bt ? Bt : kt.length
         }
       },
-      Di = (ii, ui, Ui) => {
-        if (ii.readOnly) return;
-        const Ri = ii instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(Ri, "value").set.call(ii, ui.value), Si(ii) && ii.setSelectionRange(ui.start, ui.end), (0, ei.e)(ii, new InputEvent("input", {
+      Ut = (tt, rt, Bt) => {
+        if (tt.readOnly) return;
+        const St = tt instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(St, "value").set.call(tt, rt.value), xt(tt) && tt.setSelectionRange(rt.start, rt.end), (0, kt.e)(tt, new InputEvent("input", {
           bubbles: !0,
-          inputType: Ui
+          inputType: Bt
         }))
       };
-    let Zi = !1;
-    const Xi = (ii, ui) => !!document.execCommand(ii, !1, ui) || (Zi || (Zi = !0, console.warn(`execCommand("${ii}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      Qi = (ii, ui) => {
-        Xi("insertText", ui) || Di(ii, function(ii, ui) {
-          let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const ei = ii.value.slice(0, ii.start),
-            Ri = ii.value.slice(ii.end);
-          let Wi = Ui < 0 ? ui.length : Math.max(0, Ui - ei.length - Ri.length);
-          Wi > 0 && Wi < ui.length && mi(ui.charCodeAt(Wi - 1)) && Wi--;
-          const li = ui.slice(0, Wi),
-            Gi = ei.length + li.length;
+    let Mt = !1;
+    const it = (tt, rt) => !!document.execCommand(tt, !1, rt) || (Mt || (Mt = !0, console.warn(`execCommand("${tt}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      Wt = (tt, rt) => {
+        it("insertText", rt) || Ut(tt, function(tt, rt) {
+          let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const kt = tt.value.slice(0, tt.start),
+            St = tt.value.slice(tt.end);
+          let Nt = Bt < 0 ? rt.length : Math.max(0, Bt - kt.length - St.length);
+          Nt > 0 && Nt < rt.length && gt(rt.charCodeAt(Nt - 1)) && Nt--;
+          const Lt = rt.slice(0, Nt),
+            Yt = kt.length + Lt.length;
           return {
-            value: ei + li + Ri,
-            start: Gi,
-            end: Gi
+            value: kt + Lt + St,
+            start: Yt,
+            end: Yt
           }
-        }(Pi(ii), ui, ii.maxLength), "insertText")
+        }(nt(tt), rt, tt.maxLength), "insertText")
       },
-      zi = ii => {
-        Xi("delete") || Di(ii, (ii => {
-          const ui = ii.start === ii.end ? li(ii.value, ii.start) : ii.start;
+      ft = tt => {
+        it("delete") || Ut(tt, (tt => {
+          const rt = tt.start === tt.end ? Lt(tt.value, tt.start) : tt.start;
           return {
-            value: ii.value.slice(0, ui) + ii.value.slice(ii.end),
-            start: ui,
-            end: ui
+            value: tt.value.slice(0, rt) + tt.value.slice(tt.end),
+            start: rt,
+            end: rt
           }
-        })(Pi(ii)), "deleteContentBackward")
+        })(nt(tt)), "deleteContentBackward")
       },
-      Yi = (ii, ui) => {
-        if (!Si(ii)) return;
-        const Ui = Gi(Pi(ii), ui);
-        ii.setSelectionRange(Ui.start, Ui.end)
+      Kt = (tt, rt) => {
+        if (!xt(tt)) return;
+        const Bt = Yt(nt(tt), rt);
+        tt.setSelectionRange(Bt.start, Bt.end)
       },
-      di = ii => {
-        Si(ii) && 0 === ii.selectionStart && 0 === ii.selectionEnd && ii.setSelectionRange(ii.value.length, ii.value.length)
+      Zt = tt => {
+        xt(tt) && 0 === tt.selectionStart && 0 === tt.selectionEnd && tt.setSelectionRange(tt.value.length, tt.value.length)
       }
   },
-  13367: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Gi,
-      g: () => Wi,
-      j: () => mi,
-      m: () => Ri,
-      p: () => li
+  13281: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt,
+      f: () => Nt,
+      j: () => gt,
+      l: () => St,
+      p: () => Lt
     });
-    var ei = Ui(2636);
-    const Ri = "controllerPadShopOpen",
-      Wi = ii => ei.r.includes(ii),
-      mi = ii => Object.values(ii).some((ii => !1 !== ii.canBuy && !ii.isRewardedAd)),
-      li = (ii, ui, Ui) => {
-        var ei, Ri, mi, li;
-        const Gi = ii.filter((ii => !Wi(ii))),
-          Ii = null !== ui && ii.includes(ui) ? ui : null;
-        return null !== Ii && !Wi(Ii) && Ui(Ii) ? Ii : null !== (ei = null !== (Ri = null !== (mi = null !== (li = Gi.find(Ui)) && void 0 !== li ? li : Gi[0]) && void 0 !== mi ? mi : Ii) && void 0 !== Ri ? Ri : ii[0]) && void 0 !== ei ? ei : null
+    var kt = Bt(2605);
+    const St = "controllerPadShopOpen",
+      Nt = tt => kt.o.includes(tt),
+      gt = tt => Object.values(tt).some((tt => !1 !== tt.canBuy && !tt.isRewardedAd)),
+      Lt = (tt, rt, Bt) => {
+        var kt, St, gt, Lt;
+        const Yt = tt.filter((tt => !Nt(tt))),
+          Dt = null !== rt && tt.includes(rt) ? rt : null;
+        return null !== Dt && !Nt(Dt) && Bt(Dt) ? Dt : null !== (kt = null !== (St = null !== (gt = null !== (Lt = Yt.find(Bt)) && void 0 !== Lt ? Lt : Yt[0]) && void 0 !== gt ? gt : Dt) && void 0 !== St ? St : tt[0]) && void 0 !== kt ? kt : null
       },
-      Gi = ii => ii.userInput || ii.isRewardedAd || "boolean" === typeof ii.isSelected ? null : JSON.stringify([ii.image, ii.cost, ii.currency, ii.amount, ii.customTitle, ii.buyButtonText, ii.description, ii.canBuy])
+      Yt = tt => tt.userInput || tt.isRewardedAd || "boolean" === typeof tt.isSelected ? null : JSON.stringify([tt.image, tt.cost, tt.currency, tt.amount, tt.customTitle, tt.buyButtonText, tt.description, tt.canBuy])
   },
-  13388: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ii,
-      f: () => vi
+  13310: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Dt,
+      f: () => dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1928),
-      Wi = Ui(2612),
-      mi = Ui(1881),
-      li = Ui(1899),
-      Gi = Ui(1366);
-    const Ii = () => {
-        const ii = (0, mi.m)();
-        if ((0, ei.useEffect)((() => {
-            (0, mi.f)()
-          }), []), !ii) return null;
+    var kt = Bt(69),
+      St = Bt(1895),
+      Nt = Bt(2564),
+      gt = Bt(1841),
+      Lt = Bt(1867),
+      Yt = Bt(1338);
+    const Dt = () => {
+        const tt = (0, gt.n)();
+        if ((0, kt.useEffect)((() => {
+            (0, gt.i)()
+          }), []), !tt) return null;
         const {
-          ControllerCategory: ui
-        } = ii;
-        return (0, Gi.jsx)(li.d, {
-          children: (0, Gi.jsx)(ui, {})
+          ControllerCategory: rt
+        } = tt;
+        return (0, Yt.jsx)(Lt.e, {
+          children: (0, Yt.jsx)(rt, {})
         })
       },
-      vi = () => {
-        var ii;
-        const ui = (0, mi.m)(),
-          [, Ui] = (0, ei.useReducer)((ii => ii + 1), 0);
-        return (0, Ri.h)(Wi.c, Ui), null !== (ii = null === ui || void 0 === ui ? void 0 : ui.hasActivePad()) && void 0 !== ii && ii
+      dt = () => {
+        var tt;
+        const rt = (0, gt.n)(),
+          [, Bt] = (0, kt.useReducer)((tt => tt + 1), 0);
+        return (0, St.e)(Nt.b, Bt), null !== (tt = null === rt || void 0 === rt ? void 0 : rt.hasActivePad()) && void 0 !== tt && tt
       }
   },
-  13124: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Ii,
-      E: () => ri,
-      I: () => ti,
-      J: () => Ti,
-      K: () => Qi,
-      L: () => Gi,
-      P: () => vi,
-      e: () => zi,
-      g: () => gi,
-      j: () => Oi,
-      k: () => si,
-      m: () => Zi,
-      p: () => Xi,
-      q: () => Pi,
-      u: () => Di,
-      y: () => qi
+  13003: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      B: () => Pt,
+      F: () => wt,
+      J: () => ht,
+      L: () => Wt,
+      P: () => Yt,
+      S: () => dt,
+      b: () => ft,
+      d: () => jt,
+      h: () => Qt,
+      i: () => Xt,
+      k: () => Mt,
+      m: () => it,
+      p: () => nt,
+      t: () => Ut,
+      x: () => Ot,
+      y: () => Dt
     });
-    var ei = Ui(31),
-      Ri = Ui(2280),
-      Wi = Ui(13130),
-      mi = Ui(13137),
-      li = Ui(3182);
-    const Gi = ii => (0, mi.j)(ii),
-      Ii = ii => {
-        const ui = ii.getBoundingClientRect();
+    var kt = Bt(19),
+      St = Bt(2231),
+      Nt = Bt(13010),
+      gt = Bt(13019),
+      Lt = Bt(3129);
+    const Yt = tt => (0, gt.g)(tt),
+      Dt = tt => {
+        const rt = tt.getBoundingClientRect();
         return {
-          x: ui.left + ui.width / 2,
-          y: ui.top + ui.height / 2
+          x: rt.left + rt.width / 2,
+          y: rt.top + rt.height / 2
         }
       },
-      vi = (ii, ui, Ui) => ({
+      dt = (tt, rt, Bt) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: ii.x,
-        clientY: ii.y,
-        screenX: ii.x,
-        screenY: ii.y,
-        button: ui,
-        buttons: Ui,
+        clientX: tt.x,
+        clientY: tt.y,
+        screenX: tt.x,
+        screenY: tt.y,
+        button: rt,
+        buttons: Bt,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      Si = (ii, ui) => {
-        (0, Ri.e)(ii, ui)
+      xt = (tt, rt) => {
+        (0, St.e)(tt, rt)
       },
-      Pi = function(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const ei = 0 === Ui ? 1 : 2;
-        Si(ii, new PointerEvent("pointerdown", vi(ui, Ui, ei))), Si(ii, new MouseEvent("mousedown", vi(ui, Ui, ei)))
+      nt = function(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const kt = 0 === Bt ? 1 : 2;
+        xt(tt, new PointerEvent("pointerdown", dt(rt, Bt, kt))), xt(tt, new MouseEvent("mousedown", dt(rt, Bt, kt)))
       },
-      Di = function(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        Si(ii, new PointerEvent("pointerup", vi(ui, Ui, 0))), Si(ii, new MouseEvent("mouseup", vi(ui, Ui, 0)))
+      Ut = function(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        xt(tt, new PointerEvent("pointerup", dt(rt, Bt, 0))), xt(tt, new MouseEvent("mouseup", dt(rt, Bt, 0)))
       },
-      Zi = function(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        Pi(ii, ui, Ui), Di(ii, ui, Ui), Si(ii, 0 === Ui ? new MouseEvent("click", vi(ui, 0, 0)) : new MouseEvent("contextmenu", vi(ui, 2, 0)))
+      Mt = function(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        nt(tt, rt, Bt), Ut(tt, rt, Bt), xt(tt, 0 === Bt ? new MouseEvent("click", dt(rt, 0, 0)) : new MouseEvent("contextmenu", dt(rt, 2, 0)))
       },
-      Xi = function(ii, ui, Ui) {
+      it = function(tt, rt, Bt) {
         let {
-          leaveBelow: ei = null,
-          enterBelow: Ri = null
+          leaveBelow: kt = null,
+          enterBelow: St = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (ii !== ui) {
-          if (null !== ii && void 0 !== ii && ii.isConnected) {
-            const Ri = {
-              ...vi(Ui, 0, 0),
-              relatedTarget: ui
+        if (tt !== rt) {
+          if (null !== tt && void 0 !== tt && tt.isConnected) {
+            const St = {
+              ...dt(Bt, 0, 0),
+              relatedTarget: rt
             };
-            Si(ii, new PointerEvent("pointerout", Ri)), Si(ii, new MouseEvent("mouseout", Ri));
-            const Wi = ii => !!ui && ii.contains(ui) || !!ei && ii.contains(ei);
-            for (let ui = ii; ui && !Wi(ui); ui = ui.parentElement) Si(ui, new PointerEvent("pointerleave", {
-              ...Ri,
+            xt(tt, new PointerEvent("pointerout", St)), xt(tt, new MouseEvent("mouseout", St));
+            const Nt = tt => !!rt && tt.contains(rt) || !!kt && tt.contains(kt);
+            for (let rt = tt; rt && !Nt(rt); rt = rt.parentElement) xt(rt, new PointerEvent("pointerleave", {
+              ...St,
               bubbles: !1
-            })), Si(ui, new MouseEvent("mouseleave", {
-              ...Ri,
+            })), xt(rt, new MouseEvent("mouseleave", {
+              ...St,
               bubbles: !1
             }))
           }
-          if (ui) {
-            const ei = {
-              ...vi(Ui, 0, 0),
-              relatedTarget: ii
+          if (rt) {
+            const kt = {
+              ...dt(Bt, 0, 0),
+              relatedTarget: tt
             };
-            Si(ui, new PointerEvent("pointerover", ei)), Si(ui, new MouseEvent("mouseover", ei));
-            const Wi = [],
-              mi = ui => !(null === ii || void 0 === ii || !ii.isConnected) && ui.contains(ii) || !!Ri && ui.contains(Ri);
-            for (let ii = ui; ii && !mi(ii); ii = ii.parentElement) Wi.push(ii);
-            for (const ii of Wi.reverse()) Si(ii, new PointerEvent("pointerenter", {
-              ...ei,
+            xt(rt, new PointerEvent("pointerover", kt)), xt(rt, new MouseEvent("mouseover", kt));
+            const Nt = [],
+              gt = rt => !(null === tt || void 0 === tt || !tt.isConnected) && rt.contains(tt) || !!St && rt.contains(St);
+            for (let tt = rt; tt && !gt(tt); tt = tt.parentElement) Nt.push(tt);
+            for (const tt of Nt.reverse()) xt(tt, new PointerEvent("pointerenter", {
+              ...kt,
               bubbles: !1
-            })), Si(ii, new MouseEvent("mouseenter", {
-              ...ei,
+            })), xt(tt, new MouseEvent("mouseenter", {
+              ...kt,
               bubbles: !1
             }));
-            Si(ui, new PointerEvent("pointermove", vi(Ui, 0, 0))), Si(ui, new MouseEvent("mousemove", vi(Ui, 0, 0)))
+            xt(rt, new PointerEvent("pointermove", dt(Bt, 0, 0))), xt(rt, new MouseEvent("mousemove", dt(Bt, 0, 0)))
           }
-        } else ui && (Si(ui, new PointerEvent("pointermove", vi(Ui, 0, 0))), Si(ui, new MouseEvent("mousemove", vi(Ui, 0, 0))))
+        } else rt && (xt(rt, new PointerEvent("pointermove", dt(Bt, 0, 0))), xt(rt, new MouseEvent("mousemove", dt(Bt, 0, 0))))
       },
-      Qi = ii => {
-        ei.h.dS(Wi.e, ii)
+      Wt = tt => {
+        kt.g.Fx(Nt.e, tt)
       },
-      zi = ii => {
-        if (Gi(ii)) return void Qi(ii);
-        const ui = ii.hasAttribute("data-pad-focusable") ? ii.querySelector("a[href]") : null,
-          Ui = null !== ui && void 0 !== ui ? ui : ii;
-        Zi(Ui, Ii(Ui))
+      ft = tt => {
+        if (Yt(tt)) return void Wt(tt);
+        const rt = tt.hasAttribute("data-pad-focusable") ? tt.querySelector("a[href]") : null,
+          Bt = null !== rt && void 0 !== rt ? rt : tt;
+        Mt(Bt, Dt(Bt))
       },
-      Yi = ".Dropdown-root.is-open",
-      di = ii => {
-        const ui = ii.querySelector(".Dropdown-control");
-        return zi(ui), ui
+      Kt = ".Dropdown-root.is-open",
+      Zt = tt => {
+        const rt = tt.querySelector(".Dropdown-control");
+        return ft(rt), rt
       },
-      si = ii => {
-        var ui;
-        const Ui = null !== (ui = ii.closest(Yi)) && void 0 !== ui ? ui : ii.querySelector(Yi);
-        return Ui ? di(Ui) : null
+      Xt = tt => {
+        var rt;
+        const Bt = null !== (rt = tt.closest(Kt)) && void 0 !== rt ? rt : tt.querySelector(Kt);
+        return Bt ? Zt(Bt) : null
       },
-      Oi = ii => {
-        for (const ui of document.querySelectorAll(Yi)) ui.contains(ii) || di(ui)
+      Qt = tt => {
+        for (const rt of document.querySelectorAll(Kt)) rt.contains(tt) || Zt(rt)
       },
-      ti = ii => null !== ii.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      Ti = ii => {
-        const ui = ii ? document.elementFromPoint(ii.x, ii.y) : null;
-        return !(null === ui || void 0 === ui || !ui.closest("[data-pad-repeat]"))
+      wt = tt => null !== tt.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      ht = tt => {
+        const rt = tt ? document.elementFromPoint(tt.x, tt.y) : null;
+        return !(null === rt || void 0 === rt || !rt.closest("[data-pad-repeat]"))
       },
-      qi = ii => {
-        var ui;
-        return null !== (ui = [...ii.querySelectorAll("[data-pad-back]")].find(li.m)) && void 0 !== ui ? ui : null
+      Ot = tt => {
+        var rt;
+        return null !== (rt = [...tt.querySelectorAll("[data-pad-back]")].find(Lt.t)) && void 0 !== rt ? rt : null
       },
-      gi = ii => {
-        const ui = qi(ii);
-        return !!ui && (zi(ui), !0)
+      jt = tt => {
+        const rt = Ot(tt);
+        return !!rt && (ft(rt), !0)
       },
-      ri = ii => {
-        var ui, Ui, ei, Ri;
-        return null !== (ui = null !== (Ui = null !== (ei = ii.getAttribute("data-pad-key")) && void 0 !== ei ? ei : ii.getAttribute("href")) && void 0 !== Ui ? Ui : null === (Ri = ii.querySelector("a[href]")) || void 0 === Ri ? void 0 : Ri.getAttribute("href")) && void 0 !== ui ? ui : null
+      Pt = tt => {
+        var rt, Bt, kt, St;
+        return null !== (rt = null !== (Bt = null !== (kt = tt.getAttribute("data-pad-key")) && void 0 !== kt ? kt : tt.getAttribute("href")) && void 0 !== Bt ? Bt : null === (St = tt.querySelector("a[href]")) || void 0 === St ? void 0 : St.getAttribute("href")) && void 0 !== rt ? rt : null
       }
   },
-  10685: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi,
-      e: () => mi
+  10676: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      f: () => gt
     });
-    var ei = Ui(80);
-    const Ri = new WeakMap,
-      Wi = ii => {
-        var ui;
-        const Ui = ii.closest("[data-pad-slider]");
-        return Ui && null !== (ui = Ri.get(Ui)) && void 0 !== ui ? ui : null
+    var kt = Bt(69);
+    const St = new WeakMap,
+      Nt = tt => {
+        var rt;
+        const Bt = tt.closest("[data-pad-slider]");
+        return Bt && null !== (rt = St.get(Bt)) && void 0 !== rt ? rt : null
       },
-      mi = (ii, ui) => {
-        const Ui = (0, ei.useRef)(ui);
-        Ui.current = ui, (0, ei.useEffect)((() => {
-          if (ii.current) return ((ii, ui) => (Ri.set(ii, ui), () => {
-            Ri.get(ii) === ui && Ri.delete(ii)
-          }))(ii.current, {
-            adjust: ii => {
-              Ui.current.adjust(ii)
+      gt = (tt, rt) => {
+        const Bt = (0, kt.useRef)(rt);
+        Bt.current = rt, (0, kt.useEffect)((() => {
+          if (tt.current) return ((tt, rt) => (St.set(tt, rt), () => {
+            St.get(tt) === rt && St.delete(tt)
+          }))(tt.current, {
+            adjust: tt => {
+              Bt.current.adjust(tt)
             },
-            setFraction: ii => {
-              Ui.current.setFraction(ii)
+            setFraction: tt => {
+              Bt.current.setFraction(tt)
             },
             endDrag: () => {
-              Ui.current.endDrag()
+              Bt.current.endDrag()
             }
           })
-        }), [ii])
+        }), [tt])
       }
   },
-  13400: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      g: () => mi,
-      j: () => li,
-      m: () => Gi
+  13322: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      d: () => gt,
+      e: () => Lt,
+      i: () => Yt
     });
-    var ei = Ui(31);
-    const Ri = "touchSprintChanged";
-    let Wi = !0;
+    var kt = Bt(19);
+    const St = "touchSprintChanged";
+    let Nt = !0;
 
-    function mi() {
-      return Wi
+    function gt() {
+      return Nt
     }
 
-    function li(ii) {
-      ii !== Wi && (Wi = ii, ei.h.dS(Ri, ii))
+    function Lt(tt) {
+      tt !== Nt && (Nt = tt, kt.g.Fx(St, tt))
     }
 
-    function Gi(ii, ui) {
-      return null !== ii && null !== ui && ii > ui
+    function Yt(tt, rt) {
+      return null !== tt && null !== rt && tt > rt
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

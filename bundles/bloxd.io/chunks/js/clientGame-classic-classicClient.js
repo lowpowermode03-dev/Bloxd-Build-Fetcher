@@ -1,35 +1,35 @@
 export const id = 14;
 export const ids = [14, 15];
 export const modules = {
-  65487: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi
+  65366: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => gt
     });
-    var ei = Ui(45319);
-    const Ri = [0, 0, 0];
-    class Wi {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ri;
-        this.pool = ii, this.origin = ui, this.count = 0, this.free = []
+    var kt = Bt(45329);
+    const St = [0, 0, 0];
+    class Nt {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : St;
+        this.pool = tt, this.origin = rt, this.count = 0, this.free = []
       }
       take() {
-        var ii;
-        const ui = null !== (ii = this.free.pop()) && void 0 !== ii ? ii : this.count++;
-        return ui >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, ui + 1)), this.hide(ui), ui
+        var tt;
+        const rt = null !== (tt = this.free.pop()) && void 0 !== tt ? tt : this.count++;
+        return rt >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, rt + 1)), this.hide(rt), rt
       }
-      release(ii) {
-        this.hide(ii), this.free.push(ii)
+      release(tt) {
+        this.hide(tt), this.free.push(tt)
       }
-      write(ii, ui, Ui, Ri) {
+      write(tt, rt, Bt, St) {
         const {
-          records: Wi
+          records: Nt
         } = this.pool, {
-          origin: mi
-        } = this, li = ii * ei.c;
-        Wi[li] = ui - mi[0], Wi[li + 1] = Ui - mi[1], Wi[li + 2] = Ri - mi[2], Wi[li + ei.d] = 0, this.pool.markDirty(ii)
+          origin: gt
+        } = this, Lt = tt * kt.e;
+        Nt[Lt] = rt - gt[0], Nt[Lt + 1] = Bt - gt[1], Nt[Lt + 2] = St - gt[2], Nt[Lt + kt.g] = 0, this.pool.markDirty(tt)
       }
-      hide(ii) {
-        this.pool.records[ii * ei.c + ei.d] = 1, this.pool.markDirty(ii)
+      hide(tt) {
+        this.pool.records[tt * kt.e + kt.g] = 1, this.pool.markDirty(tt)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class mi {
-      constructor(ii, ui, Ui) {
-        this.api = ii, this.model = ui, this.initialCapacity = Ui, this.kinds = new Map, this.origin = [0, 0, 0]
+    class gt {
+      constructor(tt, rt, Bt) {
+        this.api = tt, this.model = rt, this.initialCapacity = Bt, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(ii) {
-        let ui = this.kinds.get(ii);
-        if (void 0 === ui) {
-          const Ui = this.api.createInstancePool({
+      kindOf(tt) {
+        let rt = this.kinds.get(tt);
+        if (void 0 === rt) {
+          const Bt = this.api.createInstancePool({
             ...this.model,
-            item: ii
+            item: tt
           }, this.initialCapacity);
-          null === Ui || void 0 === Ui || Ui.setOrigin(this.origin[0], this.origin[1], this.origin[2]), ui = Ui && new Wi(Ui, this.origin), this.kinds.set(ii, ui)
+          null === Bt || void 0 === Bt || Bt.setOrigin(this.origin[0], this.origin[1], this.origin[2]), rt = Bt && new Nt(Bt, this.origin), this.kinds.set(tt, rt)
         }
-        return ui
+        return rt
       }
-      follow(ii) {
+      follow(tt) {
         const {
-          origin: ui
+          origin: rt
         } = this;
-        if (Math.abs(ii[0] - ui[0]) <= 512 && Math.abs(ii[1] - ui[1]) <= 512 && Math.abs(ii[2] - ui[2]) <= 512) return !1;
-        ui[0] = Math.floor(ii[0]), ui[1] = Math.floor(ii[1]), ui[2] = Math.floor(ii[2]);
-        for (const Ui of this.kinds.values()) null === Ui || void 0 === Ui || Ui.pool.setOrigin(ui[0], ui[1], ui[2]);
+        if (Math.abs(tt[0] - rt[0]) <= 512 && Math.abs(tt[1] - rt[1]) <= 512 && Math.abs(tt[2] - rt[2]) <= 512) return !1;
+        rt[0] = Math.floor(tt[0]), rt[1] = Math.floor(tt[1]), rt[2] = Math.floor(tt[2]);
+        for (const Bt of this.kinds.values()) null === Bt || void 0 === Bt || Bt.pool.setOrigin(rt[0], rt[1], rt[2]);
         return !0
       }
       commit() {
-        for (const ii of this.kinds.values()) null === ii || void 0 === ii || ii.commit()
+        for (const tt of this.kinds.values()) null === tt || void 0 === tt || tt.commit()
       }
       dispose() {
-        for (const ii of this.kinds.values()) null === ii || void 0 === ii || ii.dispose();
+        for (const tt of this.kinds.values()) null === tt || void 0 === tt || tt.dispose();
         this.kinds.clear()
       }
     }
   },
-  65519: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => Pi
+  65396: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => nt
     });
-    const ei = "Pipe",
-      Ri = "Extractor Pipe",
-      Wi = (new Set([ei, Ri]), new Set([ei, Ri, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var mi = Ui(65487);
-    class li {
-      constructor(ii) {
-        this.api = ii, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new mi.e(ii, {
+    const kt = "Pipe",
+      St = "Extractor Pipe",
+      Nt = (new Set([kt, St]), new Set([kt, St, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var gt = Bt(65366);
+    class Lt {
+      constructor(tt) {
+        this.api = tt, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new gt.e(tt, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(ii) {
-        if (ii.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${ii.id} with < 2 waypoints`);
-        const ui = this.kinds.kindOf(ii.itemName);
-        if (!ui) return void(this.unshown.has(ii.itemName) || (this.unshown.add(ii.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${ii.itemName}"`)));
-        this.remove(ii.id);
-        const Ui = function(ii) {
-          return (ii.waypoints.length - 1) / 2 * 1e3
-        }(ii);
-        if (Date.now() - ii.startTimeMs > Ui + 2e3) return;
-        const ei = ui.take();
-        this.items.set(ii.id, {
-          kind: ui,
-          slot: ei,
-          waypoints: ii.waypoints,
-          startTimeMs: ii.startTimeMs,
-          durationMs: Ui
+      onSpawn(tt) {
+        if (tt.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${tt.id} with < 2 waypoints`);
+        const rt = this.kinds.kindOf(tt.itemName);
+        if (!rt) return void(this.unshown.has(tt.itemName) || (this.unshown.add(tt.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${tt.itemName}"`)));
+        this.remove(tt.id);
+        const Bt = function(tt) {
+          return (tt.waypoints.length - 1) / 2 * 1e3
+        }(tt);
+        if (Date.now() - tt.startTimeMs > Bt + 2e3) return;
+        const kt = rt.take();
+        this.items.set(tt.id, {
+          kind: rt,
+          slot: kt,
+          waypoints: tt.waypoints,
+          startTimeMs: tt.startTimeMs,
+          durationMs: Bt
         })
       }
-      onEnd(ii) {
-        this.remove(ii.id)
+      onEnd(tt) {
+        this.remove(tt.id)
       }
-      EY() {
+      lK() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const ii = Date.now();
+        const tt = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [ui, Ui] of this.items) ii - Ui.startTimeMs > Ui.durationMs + 2e3 ? this.remove(ui) : this.write(Ui, ii);
+        for (const [rt, Bt] of this.items) tt - Bt.startTimeMs > Bt.durationMs + 2e3 ? this.remove(rt) : this.write(Bt, tt);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(ii) {
-        const ui = this.items.get(ii);
-        ui && (ui.kind.release(ui.slot), this.items.delete(ii))
+      remove(tt) {
+        const rt = this.items.get(tt);
+        rt && (rt.kind.release(rt.slot), this.items.delete(tt))
       }
-      write(ii, ui) {
-        const Ui = ii.waypoints.length - 1;
-        let ei = (ui - ii.startTimeMs) / ii.durationMs;
-        ei < 0 ? ei = 0 : ei > 1 && (ei = 1);
-        const Ri = ei * Ui;
-        let Wi = Math.floor(Ri);
-        Wi >= Ui && (Wi = Ui - 1);
-        const mi = Ri - Wi,
-          [li, Gi, Ii] = ii.waypoints[Wi],
-          [vi, Si, Pi] = ii.waypoints[Wi + 1];
-        ii.kind.write(ii.slot, li + (vi - li) * mi + .5, Gi + (Si - Gi) * mi + .5, Ii + (Pi - Ii) * mi + .5)
+      write(tt, rt) {
+        const Bt = tt.waypoints.length - 1;
+        let kt = (rt - tt.startTimeMs) / tt.durationMs;
+        kt < 0 ? kt = 0 : kt > 1 && (kt = 1);
+        const St = kt * Bt;
+        let Nt = Math.floor(St);
+        Nt >= Bt && (Nt = Bt - 1);
+        const gt = St - Nt,
+          [Lt, Yt, Dt] = tt.waypoints[Nt],
+          [dt, xt, nt] = tt.waypoints[Nt + 1];
+        tt.kind.write(tt.slot, Lt + (dt - Lt) * gt + .5, Yt + (xt - Yt) * gt + .5, Dt + (nt - Dt) * gt + .5)
       }
     }
-    const Gi = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      Ii = new Set(Gi);
-    class vi {
+    const Yt = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      Dt = new Set(Yt);
+    class dt {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(ii) {
-        this.api = ii, this.pipeVisualizer = new li(ii)
+      onCreate(tt) {
+        this.api = tt, this.pipeVisualizer = new Lt(tt)
       }
       onClose() {
-        var ii;
-        null === (ii = this.pipeVisualizer) || void 0 === ii || ii.dispose(), this.pipeVisualizer = null
+        var tt;
+        null === (tt = this.pipeVisualizer) || void 0 === tt || tt.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(ii, ui) {
+      onReceivedMessageFromServer(tt, rt) {
         const {
-          pipeVisualizer: Ui
+          pipeVisualizer: Bt
         } = this;
-        if (Ui)
-          if ("pipeItemSpawnBatch" === ii)
-            for (const ei of ui.items) Ui.onSpawn(ei);
-          else if ("pipeItemEndBatch" === ii)
-          for (const ei of ui.items) Ui.onEnd(ei)
+        if (Bt)
+          if ("pipeItemSpawnBatch" === tt)
+            for (const kt of rt.items) Bt.onSpawn(kt);
+          else if ("pipeItemEndBatch" === tt)
+          for (const kt of rt.items) Bt.onEnd(kt)
       }
-      EY() {
-        var ii;
-        null === (ii = this.pipeVisualizer) || void 0 === ii || ii.EY()
+      lK() {
+        var tt;
+        null === (tt = this.pipeVisualizer) || void 0 === tt || tt.lK()
       }
-      onPlayerAttemptAltAction(ii, ui, Ui, ei, Ri, mi) {
-        var li;
-        if (!Ii.has(this.api.getMetaInfo(Ri).rootName)) return;
-        const Gi = null === (li = this.api.jK(ii)) || void 0 === li ? void 0 : li.name;
-        return void 0 !== Gi && Wi.has(Gi) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(tt, rt, Bt, kt, St, gt) {
+        var Lt;
+        if (!Dt.has(this.api.getMetaInfo(St).rootName)) return;
+        const Yt = null === (Lt = this.api.gJ(tt)) || void 0 === Lt ? void 0 : Lt.name;
+        return void 0 !== Yt && Nt.has(Yt) ? "preventAction" : void 0
       }
     }
-    var Si = Ui(65522);
-    const Pi = function(ii, ui, Ui) {
-      if ("smp2" === Ui) return (0, Si.makeSmp2ClientGame)();
-      if ("survivalFactory" !== Ui && "survivalFactoryPersistent" !== Ui) {
+    var xt = Bt(65402);
+    const nt = function(tt, rt, Bt) {
+      if ("smp2" === Bt) return (0, xt.makeSmp2ClientGame)();
+      if ("survivalFactory" !== Bt && "survivalFactoryPersistent" !== Bt) {
         return {}
       }
-      const ei = new vi;
+      const kt = new dt;
       return {
-        onCreate: ii => {
-          ei.onCreate(ii)
+        onCreate: tt => {
+          kt.onCreate(tt)
         },
         onClose: () => {
-          ei.onClose()
+          kt.onClose()
         },
-        onReceivedMessageFromServer: (ii, ui) => {
-          ei.onReceivedMessageFromServer(ii, ui)
+        onReceivedMessageFromServer: (tt, rt) => {
+          kt.onReceivedMessageFromServer(tt, rt)
         },
-        xS: () => {
-          ei.EY()
+        kn: () => {
+          kt.lK()
         },
-        altVetoBlocks: Gi,
-        onPlayerAttemptAltAction: (ii, ui, Ui, Ri, Wi, mi) => ei.onPlayerAttemptAltAction(ii, ui, Ui, Ri, Wi, mi)
+        altVetoBlocks: Yt,
+        onPlayerAttemptAltAction: (tt, rt, Bt, St, Nt, gt) => kt.onPlayerAttemptAltAction(tt, rt, Bt, St, Nt, gt)
       }
     }
   },
-  65531: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi,
-      e: () => mi,
-      i: () => li
+  65406: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      d: () => gt,
+      e: () => Lt
     });
-    var ei = Ui(65537),
-      Ri = Ui(31);
-    const Wi = "smp2OnboardingView",
-      mi = 5e3;
-    class li {
+    var kt = Bt(65411),
+      St = Bt(19);
+    const Nt = "smp2OnboardingView",
+      gt = 5e3;
+    class Lt {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(ii) {
-        let [ui, Ui, Ri] = ii;
-        const Wi = ei.d[ui];
-        if (void 0 === Wi) return;
+      receivePath(tt) {
+        let [rt, Bt, St] = tt;
+        const Nt = kt.g[rt];
+        if (void 0 === Nt) return;
         const {
-          title: mi,
-          steps: li
-        } = ei.b[Wi];
-        this.dS({
+          title: gt,
+          steps: Lt
+        } = kt.c[Nt];
+        this.Fx({
           ...this.view,
-          path: Ui < li.length ? {
-            title: mi,
-            steps: li,
-            step: Ui,
-            progress: Ri
+          path: Bt < Lt.length ? {
+            title: gt,
+            steps: Lt,
+            step: Bt,
+            progress: St
           } : null
         })
       }
-      receiveReward(ii) {
-        let [ui, Ui] = ii;
-        const Ri = ei.g[ui];
-        if (void 0 !== Ri && !this.seenRewardIds.has(Ui)) {
-          var Wi;
-          if (this.seenRewardIds.add(Ui), this.queued.push({
-              ...Ri,
-              id: Ui
-            }), null === this.view.reward) this.dS({
+      receiveReward(tt) {
+        let [rt, Bt] = tt;
+        const St = kt.j[rt];
+        if (void 0 !== St && !this.seenRewardIds.has(Bt)) {
+          var Nt;
+          if (this.seenRewardIds.add(Bt), this.queued.push({
+              ...St,
+              id: Bt
+            }), null === this.view.reward) this.Fx({
             ...this.view,
-            reward: null !== (Wi = this.queued.shift()) && void 0 !== Wi ? Wi : null
+            reward: null !== (Nt = this.queued.shift()) && void 0 !== Nt ? Nt : null
           });
           this.runTimers()
         }
       }
-      setShowing(ii) {
-        this.showing = ii, this.runTimers()
+      setShowing(tt) {
+        this.showing = tt, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var ii;
-          this.rewardTimer = null, this.dS({
+          var tt;
+          this.rewardTimer = null, this.Fx({
             ...this.view,
-            reward: null !== (ii = this.queued.shift()) && void 0 !== ii ? ii : null
+            reward: null !== (tt = this.queued.shift()) && void 0 !== tt ? tt : null
           }), this.runTimers()
-        }), mi)) : this.clearTimers()
+        }), gt)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      dS(ii) {
-        this.view = ii, Ri.h.dS(Wi, ii)
+      Fx(tt) {
+        this.view = tt, St.g.Fx(Nt, tt)
       }
     }
   },
-  65522: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      makeSmp2ClientGame: () => Si
+  65402: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      makeSmp2ClientGame: () => xt
     });
-    var ei = Ui(80);
-    const Ri = "smp2FirstSpawn",
-      Wi = "smp2Path",
-      mi = "smp2Reward";
-    var li = Ui(2277),
-      Gi = Ui(4815),
-      Ii = Ui(4573),
-      vi = Ui(65531);
+    var kt = Bt(69);
+    const St = "smp2FirstSpawn",
+      Nt = "smp2Path",
+      gt = "smp2Reward";
+    var Lt = Bt(2227),
+      Yt = Bt(4694),
+      Dt = Bt(4453),
+      dt = Bt(65406);
 
-    function Si() {
-      let ii = !1,
-        ui = !1,
-        Si = "loading",
-        Pi = !1;
-      const Di = () => {
-          !ii || ui || Pi || "loading" === Si || (ui = !0, (0, li.g)({
+    function xt() {
+      let tt = !1,
+        rt = !1,
+        xt = "loading",
+        nt = !1;
+      const Ut = () => {
+          !tt || rt || nt || "loading" === xt || (rt = !0, (0, Lt.g)({
             id: "smp2.first_spawn",
-            value: Si
+            value: xt
           }))
         },
-        Zi = new vi.i;
-      let Xi = null;
+        Mt = new dt.e;
+      let it = null;
       return {
         onCreate: () => {
-          Ui.e(228).then((() => Ui(68054))).then((ii => {
+          Bt.e(228).then((() => Bt(67892))).then((tt => {
             let {
-              Smp2OnboardingUi: ui
-            } = ii;
-            Pi || (Xi = (0, Ii.J)((0, ei.createElement)(ui, {
-              store: Zi
-            })), Si = "cards")
-          })).catch((ii => {
-            Pi || (Si = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Gi.g)(ii) ? " (chunk load failed)" : ""), ii))
-          })).finally(Di)
+              Smp2OnboardingUi: rt
+            } = tt;
+            nt || (it = (0, Dt.R)((0, kt.createElement)(rt, {
+              store: Mt
+            })), xt = "cards")
+          })).catch((tt => {
+            nt || (xt = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Yt.d)(tt) ? " (chunk load failed)" : ""), tt))
+          })).finally(Ut)
         },
         onClose: () => {
-          var ii;
-          "loading" === Si && (Si = "no_cards"), Di(), Pi = !0, null === (ii = Xi) || void 0 === ii || ii(), Zi.dispose()
+          var tt;
+          "loading" === xt && (xt = "no_cards"), Ut(), nt = !0, null === (tt = it) || void 0 === tt || tt(), Mt.dispose()
         },
-        onReceivedMessageFromServer: (ui, Ui) => {
-          ui === Ri ? (ii = !0, Di()) : ui === Wi ? Zi.receivePath(Ui) : ui === mi && Zi.receiveReward(Ui)
+        onReceivedMessageFromServer: (rt, Bt) => {
+          rt === St ? (tt = !0, Ut()) : rt === Nt ? Mt.receivePath(Bt) : rt === gt && Mt.receiveReward(Bt)
         }
       }
     }
   },
-  65537: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      d: () => ei,
-      g: () => li,
-      j: () => mi
+  65411: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      g: () => kt,
+      j: () => Lt,
+      m: () => gt
     });
-    const ei = ["starter_path", "portal_first"],
-      Ri = "Iron Pickaxe",
-      Wi = {
+    const kt = ["starter_path", "portal_first"],
+      St = "Iron Pickaxe",
+      Nt = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function mi(ii) {
-      return "logs" === ii.goal ? ii.amount : 1
+    function gt(tt) {
+      return "logs" === tt.goal ? tt.amount : 1
     }
-    const li = [{
+    const Lt = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${Ri} is waiting for you`,
-      icon: Ri
+      text: `A free ${St} is waiting for you`,
+      icon: St
     }, {
       title: "Welcome back!",
-      text: `Here's your ${Ri}`,
-      icon: Ri
+      text: `Here's your ${St}`,
+      icon: St
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    ei.flatMap((ii => [...Wi[ii].steps.map((ui => `${ii}:${ui.key}`)), `${ii}:done`]))
+    kt.flatMap((tt => [...Nt[tt].steps.map((rt => `${tt}:${rt.key}`)), `${tt}:done`]))
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

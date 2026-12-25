@@ -1,68 +1,68 @@
 export const id = 391;
 export const ids = [391];
 export const modules = {
-  55478: (ii, ui, Ui) => {
-    function ei(ii) {
-      return Math.floor(ii / 8)
+  55343: (tt, rt, Bt) => {
+    function kt(tt) {
+      return Math.floor(tt / 8)
     }
 
-    function Ri(ii) {
-      return 1 << ii % 8
+    function St(tt) {
+      return 1 << tt % 8
     }
-    Ui.d(ui, {
-      OptimizeIndices: () => mi
+    Bt.d(rt, {
+      OptimizeIndices: () => gt
     });
-    class Wi {
-      constructor(ii) {
-        this.size = ii, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class Nt {
+      constructor(tt) {
+        this.size = tt, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(ii) {
-        if (ii >= this.size) throw new RangeError("Bit index out of range");
-        const ui = ei(ii),
-          Ui = Ri(ii);
-        return 0 !== (this._byteArray[ui] & Ui)
+      get(tt) {
+        if (tt >= this.size) throw new RangeError("Bit index out of range");
+        const rt = kt(tt),
+          Bt = St(tt);
+        return 0 !== (this._byteArray[rt] & Bt)
       }
-      set(ii, ui) {
-        if (ii >= this.size) throw new RangeError("Bit index out of range");
-        const Ui = ei(ii),
-          Wi = Ri(ii);
-        ui ? this._byteArray[Ui] |= Wi : this._byteArray[Ui] &= ~Wi
+      set(tt, rt) {
+        if (tt >= this.size) throw new RangeError("Bit index out of range");
+        const Bt = kt(tt),
+          Nt = St(tt);
+        rt ? this._byteArray[Bt] |= Nt : this._byteArray[Bt] &= ~Nt
       }
     }
 
-    function mi(ii) {
-      const ui = [],
-        Ui = ii.length / 3;
-      for (let Wi = 0; Wi < Ui; Wi++) ui.push([ii[3 * Wi], ii[3 * Wi + 1], ii[3 * Wi + 2]]);
-      const ei = new Map;
-      for (let Wi = 0; Wi < ui.length; Wi++) {
-        const ii = ui[Wi];
-        for (const ui of ii) {
-          let ii = ei.get(ui);
-          ii || ei.set(ui, ii = []), ii.push(Wi)
+    function gt(tt) {
+      const rt = [],
+        Bt = tt.length / 3;
+      for (let Nt = 0; Nt < Bt; Nt++) rt.push([tt[3 * Nt], tt[3 * Nt + 1], tt[3 * Nt + 2]]);
+      const kt = new Map;
+      for (let Nt = 0; Nt < rt.length; Nt++) {
+        const tt = rt[Nt];
+        for (const rt of tt) {
+          let tt = kt.get(rt);
+          tt || kt.set(rt, tt = []), tt.push(Nt)
         }
       }
-      const Ri = new Wi(Ui),
-        mi = [],
-        li = ii => {
-          const Ui = [ii];
-          for (; Ui.length > 0;) {
-            const ii = Ui.pop();
-            if (!Ri.get(ii)) {
-              Ri.set(ii, !0), mi.push(ui[ii]);
-              for (const Wi of ui[ii]) {
-                const ii = ei.get(Wi);
-                if (!ii) return;
-                for (const ui of ii) Ri.get(ui) || Ui.push(ui)
+      const St = new Nt(Bt),
+        gt = [],
+        Lt = tt => {
+          const Bt = [tt];
+          for (; Bt.length > 0;) {
+            const tt = Bt.pop();
+            if (!St.get(tt)) {
+              St.set(tt, !0), gt.push(rt[tt]);
+              for (const Nt of rt[tt]) {
+                const tt = kt.get(Nt);
+                if (!tt) return;
+                for (const rt of tt) St.get(rt) || Bt.push(rt)
               }
             }
           }
         };
-      for (let Wi = 0; Wi < Ui; Wi++) Ri.get(Wi) || li(Wi);
-      let Gi = 0;
-      for (const Wi of mi) ii[Gi++] = Wi[0], ii[Gi++] = Wi[1], ii[Gi++] = Wi[2]
+      for (let Nt = 0; Nt < Bt; Nt++) St.get(Nt) || Lt(Nt);
+      let Yt = 0;
+      for (const Nt of gt) tt[Yt++] = Nt[0], tt[Yt++] = Nt[1], tt[Yt++] = Nt[2]
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

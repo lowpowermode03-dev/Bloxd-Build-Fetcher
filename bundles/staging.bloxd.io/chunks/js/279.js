@@ -1,61 +1,61 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  39004: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      soundManager: () => zi,
-      soundVolumes: () => Xi
+  39058: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      soundManager: () => ft,
+      soundVolumes: () => it
     });
-    var ei = Ui(13801),
-      Ri = Ui(8195),
-      Wi = Ui(13794),
-      mi = Ui(39007),
-      li = Ui(39046),
-      Gi = Ui(31),
-      Ii = Ui(22),
-      vi = Ui(39015),
-      Si = Ui(39018),
-      Pi = Ui(39022),
-      Di = Ui(39034),
-      Zi = Ui(39041);
-    const Xi = {
+    var kt = Bt(13672),
+      St = Bt(8159),
+      Nt = Bt(13665),
+      gt = Bt(39064),
+      Lt = Bt(39109),
+      Yt = Bt(19),
+      Dt = Bt(13),
+      dt = Bt(39069),
+      xt = Bt(39073),
+      nt = Bt(39075),
+      Ut = Bt(39091),
+      Mt = Bt(39103);
+    const it = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class Qi {
-      constructor(ii, ui) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new li.d, this._volumeMultiplier.setMultiplierType("globalVolume", ui), this._howl = (0, mi.countDecodesAs)(new Ri.Howl({
-          src: [...(0, ei.n)(ii).src],
+    class Wt {
+      constructor(tt, rt) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new Lt.e, this._volumeMultiplier.setMultiplierType("globalVolume", rt), this._howl = (0, gt.countDecodesAs)(new St.Howl({
+          src: [...(0, kt.v)(tt).src],
           pool: 15
         }), "sound")
       }
       play() {
-        const ii = this._howl.play(Wi.b);
-        (0, Wi.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), ii);
-        const ui = {
+        const tt = this._howl.play(Nt.e);
+        (0, Nt.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), tt);
+        const rt = {
           stop: () => {
-            var Ui;
-            return null === (Ui = this.liveHowl()) || void 0 === Ui || Ui.stop(ii), ui
+            var Bt;
+            return null === (Bt = this.liveHowl()) || void 0 === Bt || Bt.stop(tt), rt
           },
-          fade: (Ui, ei, Ri) => {
-            var Wi;
-            return null === (Wi = this.liveHowl()) || void 0 === Wi || Wi.fade(Ui, ei, Ri, ii), ui
+          fade: (Bt, kt, St) => {
+            var Nt;
+            return null === (Nt = this.liveHowl()) || void 0 === Nt || Nt.fade(Bt, kt, St, tt), rt
           },
-          rate: Ui => {
-            var ei;
-            return null === (ei = this.liveHowl()) || void 0 === ei || ei.rate(Ui, ii), ui
+          rate: Bt => {
+            var kt;
+            return null === (kt = this.liveHowl()) || void 0 === kt || kt.rate(Bt, tt), rt
           },
-          setRelativeVolume: Ui => {
-            if (Ui > 1) throw new Error("Volume should be <= 1");
-            const ei = Ii.c.get("soundOnFromAd") ? Ui : 0,
-              Ri = this.liveHowl();
-            return Ri && (0, Wi.c)(Ri, Math.min(1, ei * this._volumeMultiplier.getTotalMultipliedVal()), ii), ui
+          setRelativeVolume: Bt => {
+            if (Bt > 1) throw new Error("Volume should be <= 1");
+            const kt = Dt.e.get("soundOnFromAd") ? Bt : 0,
+              St = this.liveHowl();
+            return St && (0, Nt.f)(St, Math.min(1, kt * this._volumeMultiplier.getTotalMultipliedVal()), tt), rt
           }
         };
-        return ui
+        return rt
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -64,70 +64,70 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Wi.f)(this._howl, (() => {
+        (0, Nt.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(ii) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ii), this._howl.volume(ii)
+      setGlobalVolume(tt) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", tt), this._howl.volume(tt)
       }
     }
-    const zi = new class {
+    const ft = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gi.h.subscribe("appManagerUpdated|soundVolume", (ii => {
-          for (const ui of Object.values(this.stereoSounds)) ui.setGlobalVolume(ii)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Yt.g.subscribe("appManagerUpdated|soundVolume", (tt => {
+          for (const rt of Object.values(this.stereoSounds)) rt.setGlobalVolume(tt)
         }))
       }
-      play(ii, ui) {
-        const Ui = this.loadSound(this.stereoSounds, ii).play();
-        return Ui.setRelativeVolume(ui), Ui
+      play(tt, rt) {
+        const Bt = this.loadSound(this.stereoSounds, tt).play();
+        return Bt.setRelativeVolume(rt), Bt
       }
-      preload(ii) {
-        const ui = (0, ei.i)(ii) ? [ii] : (0, ei.r)(ii);
-        if (0 === ui.length) throw new Error(`Invalid sound name ${ii} (no sound has it or starts with it)`);
-        for (const Ui of ui) this.loadSound(this.stereoSounds, Ui)
+      preload(tt) {
+        const rt = (0, kt.q)(tt) ? [tt] : (0, kt.y)(tt);
+        if (0 === rt.length) throw new Error(`Invalid sound name ${tt} (no sound has it or starts with it)`);
+        for (const Bt of rt) this.loadSound(this.stereoSounds, Bt)
       }
-      preloadAtIdle(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pi.f;
-        const Ui = ii.filter((ii => !this.idlePreloads.has(ii)));
-        for (const Ri of Ui) this.idlePreloads.add(Ri);
-        const ei = this.idlePreloadGeneration;
-        (0, Si.b)(Ui, {
-          ...ui,
-          YU: () => ei !== this.idlePreloadGeneration,
-          fetchFile: ii => {
-            this.idlePreloads.delete(ii);
+      preloadAtIdle(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nt.c;
+        const Bt = tt.filter((tt => !this.idlePreloads.has(tt)));
+        for (const St of Bt) this.idlePreloads.add(St);
+        const kt = this.idlePreloadGeneration;
+        (0, xt.c)(Bt, {
+          ...rt,
+          PB: () => kt !== this.idlePreloadGeneration,
+          fetchFile: tt => {
+            this.idlePreloads.delete(tt);
             try {
-              return this.preload(ii), Promise.resolve()
-            } catch (ui) {
-              return Promise.reject(ui)
+              return this.preload(tt), Promise.resolve()
+            } catch (rt) {
+              return Promise.reject(rt)
             }
           }
         })
       }
-      loadSound(ii, ui) {
-        const Ui = ii[ui];
-        if (Ui) return Ui;
-        const Ri = this.makeSound(ii, ui);
-        for (const mi of null !== (Wi = (0, ei.j)(ui)) && void 0 !== Wi ? Wi : []) {
-          var Wi;
-          ii[mi] || this.makeSound(ii, mi)
+      loadSound(tt, rt) {
+        const Bt = tt[rt];
+        if (Bt) return Bt;
+        const St = this.makeSound(tt, rt);
+        for (const gt of null !== (Nt = (0, kt.t)(rt)) && void 0 !== Nt ? Nt : []) {
+          var Nt;
+          tt[gt] || this.makeSound(tt, gt)
         }
-        return Ri
+        return St
       }
-      makeSound(ii, ui) {
-        (0, Di.b)(ui);
-        const Ui = new Qi(ui, Ii.c.get("soundVolume"));
-        return ii[ui] = Ui, Ui
+      makeSound(tt, rt) {
+        (0, Ut.c)(rt);
+        const Bt = new Wt(rt, Dt.e.get("soundVolume"));
+        return tt[rt] = Bt, Bt
       }
       freeSoundsAfterGame() {
-        (0, Zi.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Mt.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [ii, ui] of Object.entries(this.stereoSounds)) !vi.d.has((0, ei.e)(ii)) && ui.loaded() && (ui.unloadOnceIdle(), delete this.stereoSounds[ii])
+        for (const [tt, rt] of Object.entries(this.stereoSounds)) !dt.b.has((0, kt.k)(tt)) && rt.loaded() && (rt.unloadOnceIdle(), delete this.stereoSounds[tt])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

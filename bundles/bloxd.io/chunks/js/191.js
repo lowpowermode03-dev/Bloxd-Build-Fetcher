@@ -1,715 +1,715 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  10461: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri
+  10465: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St
     });
-    var ei = Ui(10469);
+    var kt = Bt(10469);
 
-    function Ri() {
-      return (0, ei.g)("Leave current game and play recording?")
+    function St() {
+      return (0, kt.g)("Leave current game and play recording?")
     }
   },
-  10458: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      C: () => Qi,
-      G: () => Si,
-      K: () => li,
-      b: () => Ri,
-      e: () => ei,
-      f: () => Wi,
-      i: () => mi,
-      j: () => Ii,
-      k: () => vi,
-      o: () => Pi,
-      r: () => Zi,
-      v: () => Xi,
-      w: () => Di,
-      z: () => Gi
+  10456: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      C: () => xt,
+      E: () => Lt,
+      d: () => St,
+      f: () => kt,
+      g: () => Nt,
+      j: () => gt,
+      k: () => Dt,
+      l: () => dt,
+      p: () => nt,
+      t: () => Mt,
+      v: () => it,
+      w: () => Ut,
+      x: () => Yt,
+      z: () => Wt
     });
-    const ei = [1, 2, 4, 8, 16, 32, 64],
-      Ri = 5;
+    const kt = [1, 2, 4, 8, 16, 32, 64],
+      St = 5;
 
-    function Wi(ii, ui) {
-      return Math.max(0, Math.min(ii, ui))
+    function Nt(tt, rt) {
+      return Math.max(0, Math.min(tt, rt))
     }
 
-    function mi(ii) {
-      const ui = ii.maxTick + 1,
-        Ui = Math.max(1, Math.ceil(ui / ii.zoomLevel)),
-        ei = Math.floor(Ui / 2);
-      let Ri = ii.centerTick - ei;
-      Ri = Math.max(0, Math.min(Ri, ii.maxTick - Ui + 1));
+    function gt(tt) {
+      const rt = tt.maxTick + 1,
+        Bt = Math.max(1, Math.ceil(rt / tt.zoomLevel)),
+        kt = Math.floor(Bt / 2);
+      let St = tt.centerTick - kt;
+      St = Math.max(0, Math.min(St, tt.maxTick - Bt + 1));
       return {
-        viewStart: Ri,
-        viewEnd: Math.min(ii.maxTick, Ri + Ui - 1)
+        viewStart: St,
+        viewEnd: Math.min(tt.maxTick, St + Bt - 1)
       }
     }
 
-    function li(ii, ui, Ui) {
-      return Ui <= ui ? 0 : (ii - ui) / (Ui - ui) * 100
+    function Lt(tt, rt, Bt) {
+      return Bt <= rt ? 0 : (tt - rt) / (Bt - rt) * 100
     }
 
-    function Gi(ii, ui, Ui) {
-      const ei = Ui - ui;
-      return Math.round(ui + ii / 100 * ei)
+    function Yt(tt, rt, Bt) {
+      const kt = Bt - rt;
+      return Math.round(rt + tt / 100 * kt)
     }
 
-    function Ii(ii, ui) {
-      const Ui = Math.floor(ii / ui / 60),
-        ei = Math.floor(ii / ui % 60),
-        Ri = ii % ui;
-      return `${Ui.toString().padStart(2,"0")}:${ei.toString().padStart(2,"0")}:${Ri.toString().padStart(2,"0")}`
+    function Dt(tt, rt) {
+      const Bt = Math.floor(tt / rt / 60),
+        kt = Math.floor(tt / rt % 60),
+        St = tt % rt;
+      return `${Bt.toString().padStart(2,"0")}:${kt.toString().padStart(2,"0")}:${St.toString().padStart(2,"0")}`
     }
 
-    function vi(ii) {
-      return Number.isInteger(ii) || ei.includes(ii) ? `${Math.round(ii)}\xd7` : `${ii.toFixed(1)}\xd7`
+    function dt(tt) {
+      return Number.isInteger(tt) || kt.includes(tt) ? `${Math.round(tt)}\xd7` : `${tt.toFixed(1)}\xd7`
     }
 
-    function Si(ii, ui) {
-      const Ui = ei.indexOf(ii);
-      if (-1 !== Ui) return "in" === ui ? ei[Math.min(Ui + 1, ei.length - 1)] : ei[Math.max(Ui - 1, 0)];
-      if ("in" === ui) {
-        for (const ui of ei)
-          if (ui >= ii) return ui;
-        return ii
+    function xt(tt, rt) {
+      const Bt = kt.indexOf(tt);
+      if (-1 !== Bt) return "in" === rt ? kt[Math.min(Bt + 1, kt.length - 1)] : kt[Math.max(Bt - 1, 0)];
+      if ("in" === rt) {
+        for (const rt of kt)
+          if (rt >= tt) return rt;
+        return tt
       }
-      for (let Ri = ei.length - 1; Ri >= 0; Ri--)
-        if (ei[Ri] <= ii) return ei[Ri];
-      return ei[0]
+      for (let St = kt.length - 1; St >= 0; St--)
+        if (kt[St] <= tt) return kt[St];
+      return kt[0]
     }
 
-    function Pi(ii, ui) {
-      const Ui = ui.getBoundingClientRect();
-      if (Ui.width <= 0) return 0;
-      const ei = (ii - Ui.left) / Ui.width * 100;
-      return Math.max(0, Math.min(100, ei))
+    function nt(tt, rt) {
+      const Bt = rt.getBoundingClientRect();
+      if (Bt.width <= 0) return 0;
+      const kt = (tt - Bt.left) / Bt.width * 100;
+      return Math.max(0, Math.min(100, kt))
     }
 
-    function Di(ii, ui) {
-      return ui <= 0 ? 0 : ii / ui * 100
+    function Ut(tt, rt) {
+      return rt <= 0 ? 0 : tt / rt * 100
     }
 
-    function Zi(ii, ui, Ui) {
-      const ei = [];
-      let Ri = Math.ceil(ii / Ui) * Ui;
-      for (; Ri <= ui;) ei.push(Ri), Ri += Ui;
-      return ei
+    function Mt(tt, rt, Bt) {
+      const kt = [];
+      let St = Math.ceil(tt / Bt) * Bt;
+      for (; St <= rt;) kt.push(St), St += Bt;
+      return kt
     }
 
-    function Xi(ii, ui) {
-      return null !== ii && null !== ui && ii.inTick === ui.inTick && ii.outTick === ui.outTick
+    function it(tt, rt) {
+      return null !== tt && null !== rt && tt.inTick === rt.inTick && tt.outTick === rt.outTick
     }
 
-    function Qi(ii, ui, Ui, ei) {
-      const Ri = null !== Ui && (ii < Ui.inTick || ii > Ui.outTick),
-        Wi = Xi(Ui, ei);
+    function Wt(tt, rt, Bt, kt) {
+      const St = null !== Bt && (tt < Bt.inTick || tt > Bt.outTick),
+        Nt = it(Bt, kt);
       return {
-        xS: Math.max(0, ii - 3 * ui),
-        clearMark: Ri && Wi,
-        pastMark: Ri && !Wi
+        kn: Math.max(0, tt - 3 * rt),
+        clearMark: St && Nt,
+        pastMark: St && !Nt
       }
     }
   },
-  10445: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Di,
-      g: () => Xi,
-      i: () => Zi,
-      j: () => Qi
+  10444: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Ut,
+      f: () => it,
+      j: () => Mt,
+      l: () => Wt
     });
-    var ei = Ui(80),
-      Ri = Ui(2616),
-      Wi = Ui(10450),
-      mi = Ui(171);
-    const li = "Someone";
-    class Gi {
-      constructor(ii, ui) {
-        this.found = ii, this.scope = ui, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ii.me, this.myTeam = null === ii.me ? void 0 : ii.teams.get(ii.me), this.subject = ii.ownRecording || "me" === ui ? ii.me : null
+    var kt = Bt(69),
+      St = Bt(2571),
+      Nt = Bt(10447),
+      gt = Bt(155);
+    const Lt = "Someone";
+    class Yt {
+      constructor(tt, rt) {
+        this.found = tt, this.scope = rt, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = tt.me, this.myTeam = null === tt.me ? void 0 : tt.teams.get(tt.me), this.subject = tt.ownRecording || "me" === rt ? tt.me : null
       }
-      shows(ii) {
+      shows(tt) {
         const {
-          me: ui,
-          myTeam: Ui
-        } = this, ei = "me" === this.scope;
-        switch (ii.kind) {
+          me: rt,
+          myTeam: Bt
+        } = this, kt = "me" === this.scope;
+        switch (tt.kind) {
           case "kill":
-            return !ei || ii.killer === ui || ii.victim === ui;
+            return !kt || tt.killer === rt || tt.victim === rt;
           case "death":
-            return !ei || ii.victim === ui;
+            return !kt || tt.victim === rt;
           case "bed":
-            return !ei || ii.breaker === ui || ii.team === Ui;
+            return !kt || tt.breaker === rt || tt.team === Bt;
           case "feed":
-            return !ei || ii.actor === ui || ii.targetId === ui;
+            return !kt || tt.actor === rt || tt.targetId === rt;
           case "armour":
-            return !ei && !this.found.ownRecording || ii.player === ui;
+            return !kt && !this.found.ownRecording || tt.player === rt;
           case "upgrade":
-            return !ei && !this.found.ownRecording || ii.team === Ui
+            return !kt && !this.found.ownRecording || tt.team === Bt
         }
       }
-      marker(ii) {
+      marker(tt) {
         const {
-          subject: ui
-        } = this, Ui = null === ui ? void 0 : this.myTeam;
-        switch (ii.kind) {
+          subject: rt
+        } = this, Bt = null === rt ? void 0 : this.myTeam;
+        switch (tt.kind) {
           case "kill": {
-            const Ui = ii.streak > 0 ? ` \xb7 ${ii.streak} kill streak` : "",
-              ei = `${ii.finalKill?"Final kill: ":""}${this.name(ii.killer)} eliminated ${this.name(ii.victim,"you")}${Ui}`;
-            if (ii.victim === ui) return {
-              xS: ii.xS,
+            const Bt = tt.streak > 0 ? ` \xb7 ${tt.streak} kill streak` : "",
+              kt = `${tt.finalKill?"Final kill: ":""}${this.name(tt.killer)} eliminated ${this.name(tt.victim,"you")}${Bt}`;
+            if (tt.victim === rt) return {
+              kn: tt.kn,
               icon: "skull",
               tone: "bad",
-              label: ei
+              label: kt
             };
-            const Ri = ii.finalKill ? "star" : ii.streak > 0 ? "fire" : "swords";
+            const St = tt.finalKill ? "star" : tt.streak > 0 ? "fire" : "swords";
             return {
-              xS: ii.xS,
-              icon: Ri,
-              tone: ii.killer === ui ? "good" : "neutral",
-              label: ei
+              kn: tt.kn,
+              icon: St,
+              tone: tt.killer === rt ? "good" : "neutral",
+              label: kt
             }
           }
           case "death":
             return {
-              xS: ii.xS, icon: "skull", tone: ii.victim === ui ? "bad" : "neutral", label: `${this.name(ii.victim)} died`
+              kn: tt.kn, icon: "skull", tone: tt.victim === rt ? "bad" : "neutral", label: `${this.name(tt.victim)} died`
             };
           case "bed": {
-            var ei;
-            const Ri = null === ii.breaker ? null !== (ei = ii.breakerName) && void 0 !== ei ? ei : "Something" : this.name(ii.breaker),
-              Wi = ii.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,mi.B)(ii.team)} bed`,
-              li = ii.team === Ui ? "bad" : ii.breaker === ui && null !== ui ? "good" : "neutral";
+            var kt;
+            const St = null === tt.breaker ? null !== (kt = tt.breakerName) && void 0 !== kt ? kt : "Something" : this.name(tt.breaker),
+              Nt = tt.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,gt.z)(tt.team)} bed`,
+              Lt = tt.team === Bt ? "bad" : tt.breaker === rt && null !== rt ? "good" : "neutral";
             return {
-              xS: ii.xS,
+              kn: tt.kn,
               icon: "hammer",
-              tone: li,
-              label: `${Ri} broke ${Wi}`
+              tone: Lt,
+              label: `${St} broke ${Nt}`
             }
           }
           case "feed": {
-            const ui = null === ii.targetId ? ii.targetName : this.name(ii.targetId, "you"),
-              Ui = null === ui ? "" : ` \u2192 ${ui}`,
-              ei = "" === ii.withItem ? "" : ` (${ii.withItem})`;
+            const rt = null === tt.targetId ? tt.targetName : this.name(tt.targetId, "you"),
+              Bt = null === rt ? "" : ` \u2192 ${rt}`,
+              kt = "" === tt.withItem ? "" : ` (${tt.withItem})`;
             return {
-              xS: ii.xS,
+              kn: tt.kn,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(ii.actor)}${Ui}${ei}`
+              label: `${this.name(tt.actor)}${Bt}${kt}`
             }
           }
           case "armour":
             return {
-              xS: ii.xS, icon: "shield", tone: ii.player === ui ? "good" : "neutral", label: `${this.name(ii.player)} got ${ii.material} armour`
+              kn: tt.kn, icon: "shield", tone: tt.player === rt ? "good" : "neutral", label: `${this.name(tt.player)} got ${tt.material} armour`
             };
           case "upgrade": {
-            const ui = ii.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,mi.B)(ii.team)} team`;
+            const rt = tt.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,gt.z)(tt.team)} team`;
             return {
-              xS: ii.xS,
+              kn: tt.kn,
               icon: "angles-up",
-              tone: ii.team === Ui ? "good" : "neutral",
-              label: `${ui} upgraded armour to ${ii.tier}`
+              tone: tt.team === Bt ? "good" : "neutral",
+              label: `${rt} upgraded armour to ${tt.tier}`
             }
           }
         }
       }
-      name(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return ii === this.me && this.found.ownRecording ? ui : this.found.names.get(ii) || li
+      name(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return tt === this.me && this.found.ownRecording ? rt : this.found.names.get(tt) || Lt
       }
     }
-    var Ii = Ui(1605);
-    var vi = Ui(10458);
-    const Si = new class {
-      constructor(ii, ui, Ui) {
-        this.scan = ii, this.replayId = ui, this.playbackMark = Ui, this.listeners = new Ii.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var Dt = Bt(1588);
+    var dt = Bt(10456);
+    const xt = new class {
+      constructor(tt, rt, Bt) {
+        this.scan = tt, this.replayId = rt, this.playbackMark = Bt, this.listeners = new Dt.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(ii, ui) {
-        var Ui, ei;
-        let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const Wi = ++this.opens;
-        this.opening.add(Wi), this.crop = null;
-        const mi = this.startScan(ii, Wi, Ri);
+      async open(tt, rt) {
+        var Bt, kt;
+        let St = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const Nt = ++this.opens;
+        this.opening.add(Nt), this.crop = null;
+        const gt = this.startScan(tt, Nt, St);
         try {
-          await ui()
-        } catch (vi) {
-          var li;
-          throw this.opening.delete(Wi), null === (li = this.scanning.get(Wi)) || void 0 === li || li.abort(), this.showSettled(), vi
+          await rt()
+        } catch (dt) {
+          var Lt;
+          throw this.opening.delete(Nt), null === (Lt = this.scanning.get(Nt)) || void 0 === Lt || Lt.abort(), this.showSettled(), dt
         }
-        this.opening.delete(Wi);
-        const Gi = this.replayId(),
-          Ii = this.playbackMark();
-        null !== Gi && Wi > (null !== (Ui = null === (ei = this.settled) || void 0 === ei ? void 0 : ei.open) && void 0 !== Ui ? Ui : this.shownOpen) && (this.settled = {
-          open: Wi,
-          replayId: Gi,
-          scan: mi,
-          openedMark: Ii
+        this.opening.delete(Nt);
+        const Yt = this.replayId(),
+          Dt = this.playbackMark();
+        null !== Yt && Nt > (null !== (Bt = null === (kt = this.settled) || void 0 === kt ? void 0 : kt.open) && void 0 !== Bt ? Bt : this.shownOpen) && (this.settled = {
+          open: Nt,
+          replayId: Yt,
+          scan: gt,
+          openedMark: Dt
         }), this.showSettled()
       }
-      noteCrop(ii, ui, Ui) {
-        var ei;
-        const Ri = (null === (ei = this.shown) || void 0 === ei ? void 0 : ei.replayId) === ii ? this.shown : null;
-        this.crop = Ri && {
-          fromId: ii,
-          scan: Ri.scan,
-          crops: [...Ri.crops, {
-            start: ui,
-            end: Ui
+      noteCrop(tt, rt, Bt) {
+        var kt;
+        const St = (null === (kt = this.shown) || void 0 === kt ? void 0 : kt.replayId) === tt ? this.shown : null;
+        this.crop = St && {
+          fromId: tt,
+          scan: St.scan,
+          crops: [...St.crops, {
+            start: rt,
+            end: Bt
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(ii) {
+      noteReplayId(tt) {
         const {
-          crop: ui
+          crop: rt
         } = this;
-        null !== ui && null !== ii && ii !== ui.fromId && (this.crop = null, this.show(ii, ui.scan, ui.crops, null))
+        null !== rt && null !== tt && tt !== rt.fromId && (this.crop = null, this.show(tt, rt.scan, rt.crops, null))
       }
-      momentsFor(ii) {
-        return null !== this.shown && this.shown.replayId === ii ? this.shown.moments : null
+      momentsFor(tt) {
+        return null !== this.shown && this.shown.replayId === tt ? this.shown.moments : null
       }
-      scopeFor(ii) {
-        return null !== this.shown && this.shown.replayId === ii ? this.shown.scan.scope : null
+      scopeFor(tt) {
+        return null !== this.shown && this.shown.replayId === tt ? this.shown.scan.scope : null
       }
-      openedMarkFor(ii) {
-        return null !== this.shown && this.shown.replayId === ii ? this.shown.openedMark : null
+      openedMarkFor(tt) {
+        return null !== this.shown && this.shown.replayId === tt ? this.shown.openedMark : null
       }
-      followedFor(ii) {
-        var ui;
-        if (null === this.shown || this.shown.replayId !== ii) return null;
+      followedFor(tt) {
+        var rt;
+        if (null === this.shown || this.shown.replayId !== tt) return null;
         const {
-          crops: Ui,
-          scan: ei
+          crops: Bt,
+          scan: kt
         } = this.shown;
-        return 0 === Ui.length || !0 === (null === (ui = ei.followed) || void 0 === ui ? void 0 : ui.whole) ? ei.followed : null
+        return 0 === Bt.length || !0 === (null === (rt = kt.followed) || void 0 === rt ? void 0 : rt.whole) ? kt.followed : null
       }
-      chooseScope(ii, ui) {
-        var Ui;
-        (null === (Ui = this.shown) || void 0 === Ui ? void 0 : Ui.replayId) === ii && (this.shown.scan.scope = ui, this.changed())
+      chooseScope(tt, rt) {
+        var Bt;
+        (null === (Bt = this.shown) || void 0 === Bt ? void 0 : Bt.replayId) === tt && (this.shown.scan.scope = rt, this.changed())
       }
-      subscribe(ii) {
-        return this.listeners.add(ii)
+      subscribe(tt) {
+        return this.listeners.add(tt)
       }
-      startScan(ii, ui, Ui) {
-        const ei = {
+      startScan(tt, rt, Bt) {
+        const kt = {
             found: null,
             scope: null,
-            followed: Ui
+            followed: Bt
           },
-          Ri = new AbortController;
-        return this.scanning.set(ui, Ri), this.scan(ii, Ri.signal).then((ii => {
-          var ui;
-          ei.found = ii, (null === (ui = this.shown) || void 0 === ui ? void 0 : ui.scan) === ei && this.show(this.shown.replayId, ei, this.shown.crops, this.shown.openedMark)
-        }), (ii => {
-          console.error(ii)
+          St = new AbortController;
+        return this.scanning.set(rt, St), this.scan(tt, St.signal).then((tt => {
+          var rt;
+          kt.found = tt, (null === (rt = this.shown) || void 0 === rt ? void 0 : rt.scan) === kt && this.show(this.shown.replayId, kt, this.shown.crops, this.shown.openedMark)
+        }), (tt => {
+          console.error(tt)
         })).finally((() => {
-          this.scanning.delete(ui)
-        })), ei
+          this.scanning.delete(rt)
+        })), kt
       }
       showSettled() {
         const {
-          settled: ii
+          settled: tt
         } = this;
-        if (null !== ii && ![...this.opening].some((ui => ui > ii.open)) && (this.settled = null, this.replayId() === ii.replayId)) {
-          for (const [ui, Ui] of this.scanning) ui < ii.open && Ui.abort();
-          this.shownOpen = ii.open, this.show(ii.replayId, ii.scan, [], ii.openedMark)
+        if (null !== tt && ![...this.opening].some((rt => rt > tt.open)) && (this.settled = null, this.replayId() === tt.replayId)) {
+          for (const [rt, Bt] of this.scanning) rt < tt.open && Bt.abort();
+          this.shownOpen = tt.open, this.show(tt.replayId, tt.scan, [], tt.openedMark)
         }
       }
-      show(ii, ui, Ui, ei) {
-        const Ri = ui.found && Ui.reduce(((ii, ui) => function(ii, ui, Ui) {
-          const ei = ii.moments.filter((ii => ii.xS >= ui && ii.xS <= Ui)).map((ii => ({
-            ...ii,
-            xS: ii.xS - ui
+      show(tt, rt, Bt, kt) {
+        const St = rt.found && Bt.reduce(((tt, rt) => function(tt, rt, Bt) {
+          const kt = tt.moments.filter((tt => tt.kn >= rt && tt.kn <= Bt)).map((tt => ({
+            ...tt,
+            kn: tt.kn - rt
           })));
           return {
-            ...ii,
-            moments: ei
+            ...tt,
+            moments: kt
           }
-        }(ii, ui.start, ui.end)), ui.found);
+        }(tt, rt.start, rt.end)), rt.found);
         this.shown = {
-          replayId: ii,
-          scan: ui,
-          crops: Ui,
-          moments: Ri,
-          openedMark: ei
+          replayId: tt,
+          scan: rt,
+          crops: Bt,
+          moments: St,
+          openedMark: kt
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((ii => {
-          ii()
+        this.listeners.forEach((tt => {
+          tt()
         }))
       }
-    }((async function(ii, ui) {
-      var ei;
-      if (ii.byteLength > (null !== (ei = (0, Wi.d)().maxBytes) && void 0 !== ei ? ei : 1 / 0)) return null;
-      const Ri = ii.slice(),
-        mi = await Ui.e(300).then((() => Ui(43845)));
-      if (ui.aborted) return null;
-      const li = new mi.default;
-      return new Promise(((ii, Ui) => {
-        ui.addEventListener("abort", (() => {
-          li.terminate(), ii(null)
-        })), li.onmessage = ui => {
-          li.terminate(), ii(ui.data)
-        }, li.onerror = ii => {
-          li.terminate(), Ui(new Error(`Reading the replay's moments failed: ${ii.message}`))
-        }, li.postMessage(Ri, [Ri.buffer])
+    }((async function(tt, rt) {
+      var kt;
+      if (tt.byteLength > (null !== (kt = (0, Nt.d)().maxBytes) && void 0 !== kt ? kt : 1 / 0)) return null;
+      const St = tt.slice(),
+        gt = await Bt.e(300).then((() => Bt(43891)));
+      if (rt.aborted) return null;
+      const Lt = new gt.default;
+      return new Promise(((tt, Bt) => {
+        rt.addEventListener("abort", (() => {
+          Lt.terminate(), tt(null)
+        })), Lt.onmessage = rt => {
+          Lt.terminate(), tt(rt.data)
+        }, Lt.onerror = tt => {
+          Lt.terminate(), Bt(new Error(`Reading the replay's moments failed: ${tt.message}`))
+        }, Lt.postMessage(St, [St.buffer])
       }))
     }), (() => {
-      var ii, ui;
-      return null !== (ii = null === (ui = Ri.gameBridge.latest("replay")) || void 0 === ui ? void 0 : ui.id) && void 0 !== ii ? ii : null
+      var tt, rt;
+      return null !== (tt = null === (rt = St.gameBridge.latest("replay")) || void 0 === rt ? void 0 : rt.id) && void 0 !== tt ? tt : null
     }), (() => {
-      var ii, ui;
-      return null !== (ii = null === (ui = Ri.gameBridge.latest("replayEdits")) || void 0 === ui ? void 0 : ui.playbackMark) && void 0 !== ii ? ii : null
+      var tt, rt;
+      return null !== (tt = null === (rt = St.gameBridge.latest("replayEdits")) || void 0 === rt ? void 0 : rt.playbackMark) && void 0 !== tt ? tt : null
     }));
-    let Pi = !1;
+    let nt = !1;
 
-    function Di() {
-      return Pi
+    function Ut() {
+      return nt
     }
-    async function Zi(ii, ui) {
-      var Ui;
-      const ei = Pi;
-      Pi = void 0 !== ui.matchKey;
-      const Ri = null !== (Ui = ui.followEntityId) && void 0 !== Ui ? Ui : null;
+    async function Mt(tt, rt) {
+      var Bt;
+      const kt = nt;
+      nt = void 0 !== rt.matchKey;
+      const St = null !== (Bt = rt.followEntityId) && void 0 !== Bt ? Bt : null;
       try {
-        await Si.open(ii, (() => (0, Wi.d)().open(ii, ui)), null === Ri ? null : {
-          ke: Ri,
-          whole: !0 === ui.fromStart
+        await xt.open(tt, (() => (0, Nt.d)().open(tt, rt)), null === St ? null : {
+          Fk: St,
+          whole: !0 === rt.fromStart
         })
-      } catch (mi) {
-        throw Pi = ei, mi
+      } catch (gt) {
+        throw nt = kt, gt
       }
     }
 
-    function Xi(ii, ui, Ui) {
-      Si.noteCrop(ii, ui, Ui)
+    function it(tt, rt, Bt) {
+      xt.noteCrop(tt, rt, Bt)
     }
 
-    function Qi(ii, ui) {
-      const [, Ui] = (0, ei.useReducer)((ii => ii + 1), 0);
-      (0, ei.useEffect)((() => (Ui(), Si.subscribe(Ui))), []), (0, ei.useEffect)((() => {
-        Si.noteReplayId(ii)
-      }), [ii]);
-      const Ri = Si.momentsFor(ii),
-        Wi = Si.openedMarkFor(ii),
-        mi = Si.followedFor(ii),
-        Ii = (0, ei.useMemo)((() => null === Ri ? null : function(ii, ui, Ui, ei) {
-          return null !== ui && ii.names.has(ui.ke) && (ui.whole || null === ei || (0, vi.v)(Ui, ei)) ? {
-            ...ii,
-            me: ui.ke
-          } : ii
-        }(Ri, mi, ui, Wi)), [Ri, mi, ui, Wi]),
-        Pi = Si.scopeFor(ii),
-        Di = null === Ii || null === Ii.me ? "all" : null !== Pi && void 0 !== Pi ? Pi : Ii.ownRecording ? "me" : "all",
-        Zi = (0, ei.useMemo)((() => null === Ii ? [] : function(ii, ui) {
-          const Ui = new Gi(ii, null === ii.me ? "all" : ui);
-          return ii.moments.filter((ii => Ui.shows(ii))).map((ii => Ui.marker(ii)))
-        }(Ii, Di)), [Ii, Di]),
-        Xi = (0, ei.useCallback)((ui => {
-          null !== ii && Si.chooseScope(ii, ui)
-        }), [ii]);
-      return (0, ei.useMemo)((() => {
-        if (null === Ii || 0 === Ii.moments.length) return null;
-        const ii = null === Ii.me ? null : Ii.ownRecording ? "Me" : Ii.names.get(Ii.me) || li,
-          ui = Ii.ownRecording ? null : Wi;
+    function Wt(tt, rt) {
+      const [, Bt] = (0, kt.useReducer)((tt => tt + 1), 0);
+      (0, kt.useEffect)((() => (Bt(), xt.subscribe(Bt))), []), (0, kt.useEffect)((() => {
+        xt.noteReplayId(tt)
+      }), [tt]);
+      const St = xt.momentsFor(tt),
+        Nt = xt.openedMarkFor(tt),
+        gt = xt.followedFor(tt),
+        Dt = (0, kt.useMemo)((() => null === St ? null : function(tt, rt, Bt, kt) {
+          return null !== rt && tt.names.has(rt.Fk) && (rt.whole || null === kt || (0, dt.v)(Bt, kt)) ? {
+            ...tt,
+            me: rt.Fk
+          } : tt
+        }(St, gt, rt, Nt)), [St, gt, rt, Nt]),
+        nt = xt.scopeFor(tt),
+        Ut = null === Dt || null === Dt.me ? "all" : null !== nt && void 0 !== nt ? nt : Dt.ownRecording ? "me" : "all",
+        Mt = (0, kt.useMemo)((() => null === Dt ? [] : function(tt, rt) {
+          const Bt = new Yt(tt, null === tt.me ? "all" : rt);
+          return tt.moments.filter((tt => Bt.shows(tt))).map((tt => Bt.marker(tt)))
+        }(Dt, Ut)), [Dt, Ut]),
+        it = (0, kt.useCallback)((rt => {
+          null !== tt && xt.chooseScope(tt, rt)
+        }), [tt]);
+      return (0, kt.useMemo)((() => {
+        if (null === Dt || 0 === Dt.moments.length) return null;
+        const tt = null === Dt.me ? null : Dt.ownRecording ? "Me" : Dt.names.get(Dt.me) || Lt,
+          rt = Dt.ownRecording ? null : Nt;
         return {
-          markers: Zi,
-          followed: ii,
-          scope: Di,
-          onScopeChange: Xi,
-          gameMark: ui
+          markers: Mt,
+          followed: tt,
+          scope: Ut,
+          onScopeChange: it,
+          gameMark: rt
         }
-      }), [Ii, Zi, Xi, Wi, Di])
+      }), [Dt, Mt, it, Nt, Ut])
     }
   },
-  10422: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => si,
-      e: () => Zi,
-      i: () => Xi,
-      m: () => Qi
+  10418: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Xt,
+      e: () => Mt,
+      f: () => it,
+      h: () => Wt
     });
-    var ei = Ui(2616),
-      Ri = Ui(2633),
-      Wi = Ui(10430),
-      mi = Ui(10435),
-      li = Ui(6901),
-      Gi = Ui(10445),
-      Ii = Ui(10461),
-      vi = Ui(10475),
-      Si = Ui(2190);
-    let Pi = !1;
-    const Di = new Set;
+    var kt = Bt(2571),
+      St = Bt(2600),
+      Nt = Bt(10426),
+      gt = Bt(10429),
+      Lt = Bt(6732),
+      Yt = Bt(10444),
+      Dt = Bt(10465),
+      dt = Bt(10473),
+      xt = Bt(2127);
+    let nt = !1;
+    const Ut = new Set;
 
-    function Zi(ii) {
-      return Di.has(ii)
+    function Mt(tt) {
+      return Ut.has(tt)
     }
-    async function Xi(ii, ui) {
-      const Ui = await (0, Wi.e)(ii).catch((ui => {
-          throw ui instanceof Error && ui.message === mi.c.matchNotKept.text && Di.add(ii), ui
+    async function it(tt, rt) {
+      const Bt = await (0, Nt.b)(tt).catch((rt => {
+          throw rt instanceof Error && rt.message === gt.c.matchNotKept.text && Ut.add(tt), rt
         })),
         {
-          followEntityId: ei
-        } = ui;
-      await di(null === ei ? Ui : {
-        bytes: Ui.bytes,
+          followEntityId: kt
+        } = rt;
+      await Zt(null === kt ? Bt : {
+        bytes: Bt.bytes,
         source: {
-          ...Ui.source,
-          followEntityId: ei
+          ...Bt.source,
+          followEntityId: kt
         }
       }, {
-        fromStart: "start" === ui.from
+        fromStart: "start" === rt.from
       })
     }
-    async function Qi(ii, ui) {
-      if (!Pi && zi(ii)) {
-        Pi = !0;
+    async function Wt(tt, rt) {
+      if (!nt && ft(tt)) {
+        nt = !0;
         try {
-          if (!await (0, Ii.e)() || !zi(ii)) return;
-          const ei = await (0, Wi.e)(ii).catch((ui => {
-            var Ui;
-            ui instanceof Error && ui.message === mi.c.matchNotKept.text && (Di.add(ii), (null === (Ui = Ri.e.values.matchReplay) || void 0 === Ui ? void 0 : Ui.key) === ii && Ri.e.apply({
+          if (!await (0, Dt.b)() || !ft(tt)) return;
+          const kt = await (0, Nt.b)(tt).catch((rt => {
+            var Bt;
+            rt instanceof Error && rt.message === gt.c.matchNotKept.text && (Ut.add(tt), (null === (Bt = St.c.values.matchReplay) || void 0 === Bt ? void 0 : Bt.key) === tt && St.c.apply({
               matchReplay: null
             }));
-            throw ui
+            throw rt
           }));
-          if (!zi(ii)) return;
-          (0, Si.e)();
+          if (!ft(tt)) return;
+          (0, xt.f)();
           const {
-            pathname: li,
-            search: Gi
+            pathname: Lt,
+            search: Yt
           } = window.location;
-          li.startsWith("/play/") && (0, vi.i)(li + Gi);
+          Lt.startsWith("/play/") && (0, dt.g)(Lt + Yt);
           try {
-            await di({
-              bytes: ei.bytes,
+            await Zt({
+              bytes: kt.bytes,
               source: {
-                ...ei.source,
-                followEntityId: ui
+                ...kt.source,
+                followEntityId: rt
               }
             }, {
               fromStart: !1
             })
-          } catch (Ui) {
-            throw Yi() && (0, vi.i)("/"), Ui
+          } catch (Bt) {
+            throw Kt() && (0, dt.g)("/"), Bt
           }
         } finally {
-          Pi = !1
+          nt = !1
         }
       }
     }
 
-    function zi(ii) {
-      var ui;
-      return (null === (ui = Ri.e.values.matchReplay) || void 0 === ui ? void 0 : ui.key) === ii && Yi() && !(0, li.f)()
+    function ft(tt) {
+      var rt;
+      return (null === (rt = St.c.values.matchReplay) || void 0 === rt ? void 0 : rt.key) === tt && Kt() && !(0, Lt.e)()
     }
 
-    function Yi() {
+    function Kt() {
       const {
-        websocketUrl: ii,
-        replay: ui
-      } = ei.gameBridge.latest("connectedGame");
-      return null !== ii && !ui
+        websocketUrl: tt,
+        replay: rt
+      } = kt.gameBridge.latest("connectedGame");
+      return null !== tt && !rt
     }
-    async function di(ii, ui) {
+    async function Zt(tt, rt) {
       let {
-        fromStart: Ui
-      } = ui;
-      await Oi({
-        bytes: ii.bytes,
-        source: Ui ? {
-          ...ii.source,
-          fromStart: Ui
-        } : ii.source
-      }), ei.gameBridge.send("setReplayPlaying", !0)
+        fromStart: Bt
+      } = rt;
+      await Qt({
+        bytes: tt.bytes,
+        source: Bt ? {
+          ...tt.source,
+          fromStart: Bt
+        } : tt.source
+      }), kt.gameBridge.send("setReplayPlaying", !0)
     }
-    async function si(ii) {
-      await Oi(ii);
+    async function Xt(tt) {
+      await Qt(tt);
       const {
-        fromStart: ui,
-        followEntityId: Ui,
-        matchKey: Ri
-      } = ii.source;
-      !0 !== ui && null === (null !== Ui && void 0 !== Ui ? Ui : null) && void 0 === Ri || ei.gameBridge.send("setReplayPlaying", !0)
+        fromStart: rt,
+        followEntityId: Bt,
+        matchKey: St
+      } = tt.source;
+      !0 !== rt && null === (null !== Bt && void 0 !== Bt ? Bt : null) && void 0 === St || kt.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Oi(ii) {
+    async function Qt(tt) {
       let {
-        bytes: ui,
-        source: Ui
-      } = ii;
-      (0, li.i)(!0), await (0, Gi.i)(ui, Ui), !0 === Ui.fromStart && ei.gameBridge.send("playReplayFromStart", null)
+        bytes: rt,
+        source: Bt
+      } = tt;
+      (0, Lt.h)(!0), await (0, Yt.j)(rt, Bt), !0 === Bt.fromStart && kt.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10430: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Xi,
-      h: () => Zi,
-      k: () => Di,
-      o: () => Si,
-      q: () => Pi
+  10426: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => it,
+      f: () => Mt,
+      j: () => Ut,
+      l: () => xt,
+      o: () => nt
     });
-    var ei = Ui(10443),
-      Ri = Ui(433),
-      Wi = Ui(1996),
-      mi = Ui(135),
-      li = Ui(1399),
-      Gi = Ui(10435);
-    const Ii = "~potg",
-      vi = "~start";
+    var kt = Bt(10437),
+      St = Bt(459),
+      Nt = Bt(1960),
+      gt = Bt(122),
+      Lt = Bt(1375),
+      Yt = Bt(10429);
+    const Dt = "~potg",
+      dt = "~start";
 
-    function Si(ii, ui) {
+    function xt(tt, rt) {
       const {
-        from: Ui,
-        followEntityId: Ri
-      } = ui, Wi = null !== Ri && ei.e.test(Ri) ? `~${Ri}` : "";
-      return "start" === Ui ? "" === Wi ? ii : `${ii}${vi}${Wi}` : `${ii}${Ii}${Wi}`
+        from: Bt,
+        followEntityId: St
+      } = rt, Nt = null !== St && kt.b.test(St) ? `~${St}` : "";
+      return "start" === Bt ? "" === Nt ? tt : `${tt}${dt}${Nt}` : `${tt}${Dt}${Nt}`
     }
 
-    function Pi() {
-      const ii = mi.currentUrl.getSearchParam(mi.MATCH_REPLAY_PARAM);
-      return null === ii ? null : (mi.currentUrl.removeSearchParam(mi.MATCH_REPLAY_PARAM), function(ii) {
-        const ui = ii.includes(vi),
-          Ui = ui ? vi : Ii,
-          Ri = ii.indexOf(Ui),
-          Wi = Ri < 0 ? ii : ii.slice(0, Ri);
-        if (!(0, ei.m)(Wi)) return null;
-        if (Ri < 0) return {
-          key: Wi,
+    function nt() {
+      const tt = gt.currentUrl.getSearchParam(gt.MATCH_REPLAY_PARAM);
+      return null === tt ? null : (gt.currentUrl.removeSearchParam(gt.MATCH_REPLAY_PARAM), function(tt) {
+        const rt = tt.includes(dt),
+          Bt = rt ? dt : Dt,
+          St = tt.indexOf(Bt),
+          Nt = St < 0 ? tt : tt.slice(0, St);
+        if (!(0, kt.g)(Nt)) return null;
+        if (St < 0) return {
+          key: Nt,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const mi = ii.slice(Ri + Ui.length);
-        return "" === mi || mi.startsWith("~") ? {
-          key: Wi,
+        const gt = tt.slice(St + Bt.length);
+        return "" === gt || gt.startsWith("~") ? {
+          key: Nt,
           start: {
-            from: ui ? "start" : "playOfTheGame",
-            followEntityId: ei.e.test(mi.slice(1)) ? mi.slice(1) : null
+            from: rt ? "start" : "playOfTheGame",
+            followEntityId: kt.b.test(gt.slice(1)) ? gt.slice(1) : null
           }
         } : null
-      }(ii))
+      }(tt))
     }
 
-    function Di() {
-      return mi.currentUrl.getSearchParam(mi.MATCH_REPLAY_PARAM)
+    function Ut() {
+      return gt.currentUrl.getSearchParam(gt.MATCH_REPLAY_PARAM)
     }
 
-    function Zi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Di();
-      if (null === ui) return ii;
-      const Ui = new URL(ii, window.location.origin);
-      return Ui.searchParams.set(mi.MATCH_REPLAY_PARAM, ui), Ui.pathname + Ui.search + Ui.hash
+    function Mt(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ut();
+      if (null === rt) return tt;
+      const Bt = new URL(tt, window.location.origin);
+      return Bt.searchParams.set(gt.MATCH_REPLAY_PARAM, rt), Bt.pathname + Bt.search + Bt.hash
     }
-    async function Xi(ii) {
-      (0, Gi.h)(Gi.c.matchDownloading);
+    async function it(tt) {
+      (0, Yt.h)(Yt.c.matchDownloading);
       try {
         return {
-          bytes: await Wi.d.getMatchReplay(await li.userContextManager.getCurrentUserContext(), ii),
+          bytes: await Nt.e.getMatchReplay(await Lt.userContextManager.getCurrentUserContext(), tt),
           source: {
-            fileName: ii.slice(ii.lastIndexOf("/") + 1),
-            matchKey: ii
+            fileName: tt.slice(tt.lastIndexOf("/") + 1),
+            matchKey: tt
           }
         }
-      } catch (ui) {
-        const ii = ui instanceof Ri.d && 435 === ui.httpCode && (0, ei.k)(ui.responseBody) ? Gi.c.matchNotKept : Gi.c.matchDownloadFailed;
-        throw new Error(ii.text, {
-          cause: ui
+      } catch (rt) {
+        const tt = rt instanceof St.c && 435 === rt.httpCode && (0, kt.f)(rt.responseBody) ? Yt.c.matchNotKept : Yt.c.matchDownloadFailed;
+        throw new Error(tt.text, {
+          cause: rt
         })
       } finally {
-        (0, Gi.d)(Gi.c.matchDownloading)
+        (0, Yt.f)(Yt.c.matchDownloading)
       }
     }
   },
-  10475: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li,
-      e: () => Wi,
-      i: () => Ri
+  10473: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Lt,
+      e: () => Nt,
+      g: () => St
     });
-    let ei = "/";
+    let kt = "/";
 
-    function Ri(ii) {
-      ei = ii
+    function St(tt) {
+      kt = tt
     }
 
-    function Wi() {
-      return ei
+    function Nt() {
+      return kt
     }
-    let mi = !1;
-    async function li(ii, ui) {
-      if (!mi) {
-        mi = !0;
+    let gt = !1;
+    async function Lt(tt, rt) {
+      if (!gt) {
+        gt = !0;
         try {
           const [{
-            reloadBloxd: ei
+            reloadBloxd: kt
           }, {
-            NotificationProvider: Ri
-          }] = await Promise.all([Promise.resolve().then((() => Ui(2365))), Promise.resolve().then((() => Ui(1803)))]);
-          if (!ii || !0 === await Ri.showPromptPopup({
+            NotificationProvider: St
+          }] = await Promise.all([Promise.resolve().then((() => Bt(2320))), Promise.resolve().then((() => Bt(1781)))]);
+          if (!tt || !0 === await St.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void ei(ui)
-        } catch (ei) {
-          console.error("Leaving the replay failed", ei)
+            }).getResult()) return void kt(rt)
+        } catch (kt) {
+          console.error("Leaving the replay failed", kt)
         }
-        mi = !1
+        gt = !1
       }
     }
   },
-  10469: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      g: () => mi
+  10469: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      g: () => gt
     });
-    var ei = Ui(2616),
-      Ri = Ui(1803);
-    async function Wi(ii) {
-      return !0 === await Ri.NotificationProvider.showPromptPopup({
-        title: ii,
+    var kt = Bt(2571),
+      St = Bt(1781);
+    async function Nt(tt) {
+      return !0 === await St.NotificationProvider.showPromptPopup({
+        title: tt,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function mi(ii) {
-      return null === ei.gameBridge.latest("connectedGame").websocketUrl || Wi(ii)
+    async function gt(tt) {
+      return null === kt.gameBridge.latest("connectedGame").websocketUrl || Nt(tt)
     }
   },
-  10443: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      i: () => mi,
-      k: () => Ri,
-      m: () => Pi
+  10437: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt,
+      e: () => gt,
+      f: () => St,
+      g: () => nt
     });
-    const ei = {
+    const kt = {
       reason: "matchNotKept"
     };
 
-    function Ri(ii) {
-      return "object" === typeof ii && null !== ii && ii.reason === ei.reason
+    function St(tt) {
+      return "object" === typeof tt && null !== tt && tt.reason === kt.reason
     }
-    const Wi = "replays/m/",
-      mi = 7776e6,
-      li = "A-Za-z0-9_",
-      Gi = new RegExp(`^${Wi.replace(/\//g,"\\/")}\\d{8}\\/[${li}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const Nt = "replays/m/",
+      gt = 7776e6,
+      Lt = "A-Za-z0-9_",
+      Yt = new RegExp(`^${Nt.replace(/\//g,"\\/")}\\d{8}\\/[${Lt}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Ii(ii) {
-      return "string" === typeof ii && Gi.test(ii)
+    function Dt(tt) {
+      return "string" === typeof tt && Yt.test(tt)
     }
-    const vi = /^[0-9A-Za-z_-]{1,24}$/;
-    const Si = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Gi.source})|(${Si.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const dt = /^[0-9A-Za-z_-]{1,24}$/;
+    const xt = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Yt.source})|(${xt.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function Pi(ii) {
-      return Ii(ii) || function(ii) {
-        return "string" === typeof ii && Si.test(ii)
-      }(ii)
+    function nt(tt) {
+      return Dt(tt) || function(tt) {
+        return "string" === typeof tt && xt.test(tt)
+      }(tt)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

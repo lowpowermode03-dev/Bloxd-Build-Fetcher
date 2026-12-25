@@ -1,370 +1,370 @@
 export const id = 271;
 export const ids = [270, 271];
 export const modules = {
-  54666: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      CharacterPreview: () => si
+  54522: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      CharacterPreview: () => Xt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(6035),
-      li = Ui(780),
-      Gi = Ui(4893),
-      Ii = Ui(4785),
-      vi = Ui(39387),
-      Si = Ui(5981),
-      Pi = Ui(4800),
-      Di = Ui(1612),
-      Zi = Ui(4778),
-      Xi = Ui(4789),
-      Qi = Ui(38940),
-      zi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(69),
+      gt = Bt(5898),
+      Lt = Bt(799),
+      Yt = Bt(4772),
+      Dt = Bt(4675),
+      dt = Bt(39432),
+      xt = Bt(5845),
+      nt = Bt(4688),
+      Ut = Bt(1595),
+      Mt = Bt(4673),
+      it = Bt(4678),
+      Wt = Bt(39001),
+      ft = Bt(1338);
 
-    function Yi(ii, ui, Ui, ei) {
+    function Kt(tt, rt, Bt, kt) {
       let {
-        framing: Ri,
-        owner: Wi
-      } = Ui;
+        framing: St,
+        owner: Nt
+      } = Bt;
       try {
-        (0, Di.logClientErrorFromEveryPage)(ui, {
+        (0, Ut.logClientErrorFromEveryPage)(rt, {
           site: "characterPreview",
-          step: ii,
-          framing: Ri,
-          owner: Wi,
-          client: vi.i.client(),
-          ...null === ei || void 0 === ei ? void 0 : ei()
+          step: tt,
+          framing: St,
+          owner: Nt,
+          client: dt.h.client(),
+          ...null === kt || void 0 === kt ? void 0 : kt()
         })
-      } catch (mi) {
-        console.warn("Failed to log the character preview's failure", mi)
+      } catch (gt) {
+        console.warn("Failed to log the character preview's failure", gt)
       }
     }
-    const di = new Set;
-    const si = (0, Wi.memo)((0, Wi.forwardRef)((function(ii, ui) {
+    const Zt = new Set;
+    const Xt = (0, Nt.memo)((0, Nt.forwardRef)((function(tt, rt) {
       let {
-        onReady: Ui,
-        onDrawn: ei,
-        onLateDrawn: Di,
-        onSetupFailed: si,
-        owner: Oi = "other",
-        framing: ti = "player",
-        forcedCosmetics: Ti,
-        Fv: qi,
-        emotePlaySeq: gi,
-        turntableFromYaw: ri = null,
-        nametag: ki,
-        loadingCover: ji = !0,
-        loadingOutfit: ni,
-        zoom: Vi,
-        still: Hi = !1,
-        OR: Ei = !1
-      } = ii;
-      const fi = (0, Wi.useRef)(null),
+        onReady: Bt,
+        onDrawn: kt,
+        onLateDrawn: Ut,
+        onSetupFailed: Xt,
+        owner: Qt = "other",
+        framing: wt = "player",
+        forcedCosmetics: ht,
+        Gd: Ot,
+        emotePlaySeq: jt,
+        turntableFromYaw: Pt = null,
+        nametag: ct,
+        loadingCover: bt = !0,
+        loadingOutfit: mt,
+        zoom: yt,
+        still: Ft = !1,
+        KB: pt = !1
+      } = tt;
+      const st = (0, Nt.useRef)(null),
         {
-          width: Ni,
-          height: yi
-        } = (0, mi.b)(fi),
-        Ki = (0, Wi.useRef)(null),
-        ci = (0, Wi.useRef)({}),
-        oi = (0, Wi.useRef)({}),
-        [Fi, xi] = (0, Wi.useState)(0),
-        ai = (0, Wi.useRef)(0),
-        Ai = Fi > 0,
-        Mi = (0, Wi.useRef)(Ui);
-      Mi.current = Ui;
-      const bi = (0, Wi.useRef)(ei);
-      bi.current = ei;
-      const Ji = (0, Wi.useRef)(Di);
-      Ji.current = Di;
-      const wi = (0, Wi.useRef)(si);
-      wi.current = si;
-      const Bi = (0, Wi.useRef)(null),
-        Li = (0, Wi.useRef)(!1),
-        Ci = (0, Wi.useRef)(ki);
-      Ci.current = ki;
-      const iu = (0, Wi.useRef)(Vi);
-      iu.current = Vi;
-      const uu = (0, Wi.useRef)(Vi),
-        Uu = (0, Wi.useRef)(0),
-        eu = (0, Wi.useRef)(!1),
-        [Ru, Wu] = (0, Wi.useState)(!0),
-        mu = (0, Wi.useRef)(!0),
-        lu = (0, Wi.useCallback)((ii => {
-          mu.current = ii, Wu(ii)
+          width: Ct,
+          height: Vt
+        } = (0, gt.d)(st),
+        Tt = (0, Nt.useRef)(null),
+        ut = (0, Nt.useRef)({}),
+        Jt = (0, Nt.useRef)({}),
+        [At, qt] = (0, Nt.useState)(0),
+        zt = (0, Nt.useRef)(0),
+        lt = At > 0,
+        ot = (0, Nt.useRef)(Bt);
+      ot.current = Bt;
+      const et = (0, Nt.useRef)(kt);
+      et.current = kt;
+      const Ht = (0, Nt.useRef)(Ut);
+      Ht.current = Ut;
+      const vt = (0, Nt.useRef)(Xt);
+      vt.current = Xt;
+      const It = (0, Nt.useRef)(null),
+        Gt = (0, Nt.useRef)(!1),
+        Rt = (0, Nt.useRef)(ct);
+      Rt.current = ct;
+      const Et = (0, Nt.useRef)(yt);
+      Et.current = yt;
+      const tr = (0, Nt.useRef)(yt),
+        rr = (0, Nt.useRef)(0),
+        Br = (0, Nt.useRef)(!1),
+        [kr, Sr] = (0, Nt.useState)(!0),
+        Nr = (0, Nt.useRef)(!0),
+        gr = (0, Nt.useCallback)((tt => {
+          Nr.current = tt, Sr(tt)
         }), []),
-        Gu = ji && Ru,
-        [Iu, vu] = (0, Wi.useState)(Gu),
-        [Su, Pu] = (0, Wi.useState)(!1);
-      Iu !== Gu && (vu(Gu), Pu(!Gu && ji));
-      const Du = (0, Wi.useCallback)((() => {
-          Pu(!1)
+        Lr = bt && kr,
+        [Yr, Dr] = (0, Nt.useState)(Lr),
+        [dr, xr] = (0, Nt.useState)(!1);
+      Yr !== Lr && (Dr(Lr), xr(!Lr && bt));
+      const nr = (0, Nt.useCallback)((() => {
+          xr(!1)
         }), []),
-        [Zu, Xu] = (0, Wi.useState)(),
-        Qu = Object.keys(ci.current).length > 0 ? ci.current : null !== ni && void 0 !== ni ? ni : {},
-        zu = null !== Zu && void 0 !== Zu ? Zu : (0, Xi.w)(Qu, Ti),
-        Yu = (0, Wi.useRef)({
-          framing: ti,
-          owner: Oi
+        [Ur, Mr] = (0, Nt.useState)(),
+        ir = Object.keys(ut.current).length > 0 ? ut.current : null !== mt && void 0 !== mt ? mt : {},
+        Wr = null !== Ur && void 0 !== Ur ? Ur : (0, it.u)(ir, ht),
+        fr = (0, Nt.useRef)({
+          framing: wt,
+          owner: Qt
         }),
-        du = (0, Wi.useCallback)((() => {
-          const ii = Ki.current,
-            ui = Boolean(bi.current) && !Li.current,
-            Ui = mu.current;
-          if (!ii || !ui && !Ui || !eu.current) return;
-          const ei = {};
-          Bi.current = ei, queueMicrotask((() => {
-            if (Bi.current !== ei) return;
-            Ui && Ki.current === ii && Xu((0, Xi.w)(ci.current, oi.current));
-            const Ri = Promise.all(li.x.map((ui => ii.untilDrawn(ui)))),
-              Wi = Ri.then((() => function(ii) {
-                var ui;
-                const Ui = null === (ui = ii.untilShown) || void 0 === ui ? void 0 : ui.call(ii);
-                return Ui ? new Promise((ii => {
-                  const ui = setTimeout(ii, 1e4);
-                  Ui.finally((() => {
-                    clearTimeout(ui), ii()
+        Kr = (0, Nt.useCallback)((() => {
+          const tt = Tt.current,
+            rt = Boolean(et.current) && !Gt.current,
+            Bt = Nr.current;
+          if (!tt || !rt && !Bt || !Br.current) return;
+          const kt = {};
+          It.current = kt, queueMicrotask((() => {
+            if (It.current !== kt) return;
+            Bt && Tt.current === tt && Mr((0, it.u)(ut.current, Jt.current));
+            const St = Promise.all(Lt.s.map((rt => tt.untilDrawn(rt)))),
+              Nt = St.then((() => function(tt) {
+                var rt;
+                const Bt = null === (rt = tt.untilShown) || void 0 === rt ? void 0 : rt.call(tt);
+                return Bt ? new Promise((tt => {
+                  const rt = setTimeout(tt, 1e4);
+                  Bt.finally((() => {
+                    clearTimeout(rt), tt()
                   }))
                 })) : Promise.resolve()
-              }(ii))).then((() => {
-                var ui;
-                return !(null !== (ui = ii.cantDraw) && void 0 !== ui && ui.call(ii))
-              }), (ui => (console.error("Failed to draw the character preview", ui), Ki.current === ii && Bi.current === ei && ii.isReady() && Yi("draw", ui, Yu.current), !1))),
-              mi = new Promise((ii => {
+              }(tt))).then((() => {
+                var rt;
+                return !(null !== (rt = tt.cantDraw) && void 0 !== rt && rt.call(tt))
+              }), (rt => (console.error("Failed to draw the character preview", rt), Tt.current === tt && It.current === kt && tt.isReady() && Kt("draw", rt, fr.current), !1))),
+              gt = new Promise((tt => {
                 setTimeout((() => {
-                  ii("capped")
+                  tt("capped")
                 }), 1e4)
               })),
-              Gi = Ri.then((() => "ended"), (() => "ended"));
-            Promise.race([Gi, mi]).then((ii => "capped" === ii ? ii : Wi)).then((Ri => {
-              if (Ki.current !== ii || Bi.current !== ei) return;
-              Ui && mu.current && lu(!1);
-              const mi = bi.current;
-              ui && !Li.current && mi && (Li.current = !0, "capped" === Ri ? function(ii, ui, Ui, ei, Ri) {
-                di.has(Ui.owner) || (di.add(Ui.owner), Yi("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Ui, (() => {
-                  var ui;
+              Yt = St.then((() => "ended"), (() => "ended"));
+            Promise.race([Yt, gt]).then((tt => "capped" === tt ? tt : Nt)).then((St => {
+              if (Tt.current !== tt || It.current !== kt) return;
+              Bt && Nr.current && gr(!1);
+              const gt = et.current;
+              rt && !Gt.current && gt && (Gt.current = !0, "capped" === St ? function(tt, rt, Bt, kt, St) {
+                Zt.has(Bt.owner) || (Zt.add(Bt.owner), Kt("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Bt, (() => {
+                  var rt;
                   return {
-                    ...null === (ui = ii.drawWaitState) || void 0 === ui ? void 0 : ui.call(ii),
-                    ...(0, Qi.deviceLogFields)()
+                    ...null === (rt = tt.drawWaitState) || void 0 === rt ? void 0 : rt.call(tt),
+                    ...(0, Wt.deviceLogFields)()
                   }
-                }))), ei(!1), ui.then((ii => {
-                  ii && Ri()
+                }))), kt(!1), rt.then((tt => {
+                  tt && St()
                 }))
-              }(ii, Wi, Yu.current, mi, (() => {
-                var ui;
-                Ki.current === ii && Bi.current === ei && ii.isReady() && (null === (ui = Ji.current) || void 0 === ui || ui.call(Ji))
-              })) : mi(Ri))
+              }(tt, Nt, fr.current, gt, (() => {
+                var rt;
+                Tt.current === tt && It.current === kt && tt.isReady() && (null === (rt = Ht.current) || void 0 === rt || rt.call(Ht))
+              })) : gt(St))
             }))
           }))
-        }), [lu]);
-      return (0, Wi.useImperativeHandle)(ui, (() => {
-        const ii = (ii, ui) => {
-          var Ui;
-          (ci.current[ii] = ui, null !== Ti && void 0 !== Ti && Ti[ii]) || (null === (Ui = Ki.current) || void 0 === Ui || Ui.setCosmetic(ii, ui), du())
+        }), [gr]);
+      return (0, Nt.useImperativeHandle)(rt, (() => {
+        const tt = (tt, rt) => {
+          var Bt;
+          (ut.current[tt] = rt, null !== ht && void 0 !== ht && ht[tt]) || (null === (Bt = Tt.current) || void 0 === Bt || Bt.setCosmetic(tt, rt), Kr())
         };
         return {
-          updateCosmetic: ii,
-          setAllCosmetics(ui) {
-            for (const ei of li.x) {
-              var Ui;
-              ii(ei, null !== (Ui = ui[ei]) && void 0 !== Ui ? Ui : (0, Gi.e)(ei))
+          updateCosmetic: tt,
+          setAllCosmetics(rt) {
+            for (const kt of Lt.s) {
+              var Bt;
+              tt(kt, null !== (Bt = rt[kt]) && void 0 !== Bt ? Bt : (0, Yt.d)(kt))
             }
           },
           isReady() {
-            var ii, ui;
-            return null !== (ii = null === (ui = Ki.current) || void 0 === ui ? void 0 : ui.isReady()) && void 0 !== ii && ii
+            var tt, rt;
+            return null !== (tt = null === (rt = Tt.current) || void 0 === rt ? void 0 : rt.isReady()) && void 0 !== tt && tt
           },
           resetCamera() {
-            var ii;
-            null === (ii = Ki.current) || void 0 === ii || ii.resetCamera()
+            var tt;
+            null === (tt = Tt.current) || void 0 === tt || tt.resetCamera()
           },
-          setOrbit(ii) {
-            var ui;
-            null === (ui = Ki.current) || void 0 === ui || ui.setOrbit(ii)
+          setOrbit(tt) {
+            var rt;
+            null === (rt = Tt.current) || void 0 === rt || rt.setOrbit(tt)
           },
-          turnCamera(ii) {
-            var ui;
-            const Ui = Ii.e[ti];
-            null === (ui = Ki.current) || void 0 === ui || ui.setOrbit({
-              ...Ui,
-              yaw: Ui.yaw + ii
+          turnCamera(tt) {
+            var rt;
+            const Bt = Dt.d[wt];
+            null === (rt = Tt.current) || void 0 === rt || rt.setOrbit({
+              ...Bt,
+              yaw: Bt.yaw + tt
             })
           },
-          async ensureReadyForCapture(ii) {
-            var ui;
-            await (null === (ui = Ki.current) || void 0 === ui ? void 0 : ui.untilDrawn(ii))
+          async ensureReadyForCapture(tt) {
+            var rt;
+            await (null === (rt = Tt.current) || void 0 === rt ? void 0 : rt.untilDrawn(tt))
           },
           getDevTools() {
-            var ii;
-            return null !== (ii = Ki.current) && void 0 !== ii && ii.isReady() ? Ki.current.dev : null
+            var tt;
+            return null !== (tt = Tt.current) && void 0 !== tt && tt.isReady() ? Tt.current.dev : null
           },
           hideNametag() {
-            var ii;
-            return Uu.current++, null === (ii = Ki.current) || void 0 === ii || ii.setNametag(null), () => {
-              var ii, ui;
-              (Uu.current--, 0 === Uu.current) && (null === (ii = Ki.current) || void 0 === ii || ii.setNametag(null !== (ui = Ci.current) && void 0 !== ui ? ui : null))
+            var tt;
+            return rr.current++, null === (tt = Tt.current) || void 0 === tt || tt.setNametag(null), () => {
+              var tt, rt;
+              (rr.current--, 0 === rr.current) && (null === (tt = Tt.current) || void 0 === tt || tt.setNametag(null !== (rt = Rt.current) && void 0 !== rt ? rt : null))
             }
           }
         }
-      }), [Ti, ti, du]), (0, Wi.useEffect)((() => {
-        const ii = Si.b.register(Oi);
-        let ui = !0;
+      }), [ht, wt, Kr]), (0, Nt.useEffect)((() => {
+        const tt = xt.e.register(Qt);
+        let rt = !0;
         return (() => {
-          const ii = vi.i.openCharacter(fi.current, ti);
-          Ki.current = ii, oi.current = {}, xi(0), ii.ready.then((() => {
-            ui && Ki.current === ii && (ai.current++, xi(ai.current), uu.current = iu.current, void 0 !== iu.current && ii.setZoom(iu.current), Mi.current())
-          })).catch((Ui => {
-            var ei;
-            (console.error("Failed to set up the character preview", Ui), ui && Ki.current === ii) && (lu(!1), Yi("setup", Ui, Yu.current), null === (ei = wi.current) || void 0 === ei || ei.call(wi))
+          const tt = dt.h.openCharacter(st.current, wt);
+          Tt.current = tt, Jt.current = {}, qt(0), tt.ready.then((() => {
+            rt && Tt.current === tt && (zt.current++, qt(zt.current), tr.current = Et.current, void 0 !== Et.current && tt.setZoom(Et.current), ot.current())
+          })).catch((Bt => {
+            var kt;
+            (console.error("Failed to set up the character preview", Bt), rt && Tt.current === tt) && (gr(!1), Kt("setup", Bt, fr.current), null === (kt = vt.current) || void 0 === kt || kt.call(vt))
           }))
         })(), () => {
-          ui = !1, ii();
-          Ki.current.close(), Ki.current = null
+          rt = !1, tt();
+          Tt.current.close(), Tt.current = null
         }
-      }), []), (0, Wi.useEffect)((() => {
-        Ki.current.setStill(Hi)
-      }), [Hi]), (0, Wi.useEffect)((() => {
-        Ni <= 0 || yi <= 0 || Ki.current.resize(Ni, yi)
-      }), [Ni, yi]), (0, Wi.useEffect)((() => {
-        if (!Ai || uu.current === Vi) return;
-        uu.current = Vi;
-        const ii = Ki.current;
-        void 0 === Vi ? (ii.resetCamera(), ii.setOrbit(Ii.e[ti])) : ii.setZoom(Vi)
-      }), [Vi, Ai, ti]), (0, Wi.useEffect)((() => {
-        if (0 === Fi) return;
-        const ii = oi.current;
-        for (const ui of li.x) {
-          const Ui = null === Ti || void 0 === Ti ? void 0 : Ti[ui],
-            ei = ii[ui];
-          Ui && Ui !== ei ? Ki.current.setCosmetic(ui, Ui) : !Ui && ei && ci.current[ui] && Ki.current.setCosmetic(ui, ci.current[ui])
+      }), []), (0, Nt.useEffect)((() => {
+        Tt.current.setStill(Ft)
+      }), [Ft]), (0, Nt.useEffect)((() => {
+        Ct <= 0 || Vt <= 0 || Tt.current.resize(Ct, Vt)
+      }), [Ct, Vt]), (0, Nt.useEffect)((() => {
+        if (!lt || tr.current === yt) return;
+        tr.current = yt;
+        const tt = Tt.current;
+        void 0 === yt ? (tt.resetCamera(), tt.setOrbit(Dt.d[wt])) : tt.setZoom(yt)
+      }), [yt, lt, wt]), (0, Nt.useEffect)((() => {
+        if (0 === At) return;
+        const tt = Jt.current;
+        for (const rt of Lt.s) {
+          const Bt = null === ht || void 0 === ht ? void 0 : ht[rt],
+            kt = tt[rt];
+          Bt && Bt !== kt ? Tt.current.setCosmetic(rt, Bt) : !Bt && kt && ut.current[rt] && Tt.current.setCosmetic(rt, ut.current[rt])
         }
-        oi.current = {
-          ...Ti
-        }, eu.current = !0, du()
-      }), [Ti, Fi, du]), (0, Wi.useEffect)((() => {
-        Ai && Ki.current.playEmote(null !== qi && void 0 !== qi ? qi : null)
-      }), [qi, gi, Ai]), (0, Wi.useEffect)((() => {
-        Ai && Ki.current.showScene(Ei)
-      }), [Ei, Ai]), (0, Wi.useEffect)((() => {
-        Ai && 0 === Uu.current && Ki.current.setNametag(null !== ki && void 0 !== ki ? ki : null)
-      }), [ki, Ai]), (0, Wi.useEffect)((() => {
-        if (!Su) return;
-        const ii = window.setTimeout(Du, 500);
+        Jt.current = {
+          ...ht
+        }, Br.current = !0, Kr()
+      }), [ht, At, Kr]), (0, Nt.useEffect)((() => {
+        lt && Tt.current.playEmote(null !== Ot && void 0 !== Ot ? Ot : null)
+      }), [Ot, jt, lt]), (0, Nt.useEffect)((() => {
+        lt && Tt.current.showScene(pt)
+      }), [pt, lt]), (0, Nt.useEffect)((() => {
+        lt && 0 === rr.current && Tt.current.setNametag(null !== ct && void 0 !== ct ? ct : null)
+      }), [ct, lt]), (0, Nt.useEffect)((() => {
+        if (!dr) return;
+        const tt = window.setTimeout(nr, 500);
         return () => {
-          window.clearTimeout(ii)
+          window.clearTimeout(tt)
         }
-      }), [Su, Du]), (0, Wi.useEffect)((() => {
-        if (!Ai || null === ri || Gu) return;
-        const ii = Ki.current,
+      }), [dr, nr]), (0, Nt.useEffect)((() => {
+        if (!lt || null === Pt || Lr) return;
+        const tt = Tt.current,
           {
-            pitch: ui,
-            radius: Ui
-          } = Ii.e[ti];
-        if (ii.setOrbit({
-            yaw: (0, Xi.o)(ri),
-            pitch: ui,
-            radius: Ui
-          }), (0, Pi.e)()) return () => {
-          Ki.current === ii && ii.resetCamera()
+            pitch: rt,
+            radius: Bt
+          } = Dt.d[wt];
+        if (tt.setOrbit({
+            yaw: (0, it.p)(Pt),
+            pitch: rt,
+            radius: Bt
+          }), (0, nt.d)()) return () => {
+          Tt.current === tt && tt.resetCamera()
         };
-        const ei = performance.now();
-        let Ri = 0;
-        const Wi = mi => {
-          Ki.current === ii && (ii.setOrbit({
-            yaw: ri + (mi - ei) / 6e3 * 2 * Math.PI,
-            pitch: ui,
-            radius: Ui
-          }), Ri = requestAnimationFrame(Wi))
+        const kt = performance.now();
+        let St = 0;
+        const Nt = gt => {
+          Tt.current === tt && (tt.setOrbit({
+            yaw: Pt + (gt - kt) / 6e3 * 2 * Math.PI,
+            pitch: rt,
+            radius: Bt
+          }), St = requestAnimationFrame(Nt))
         };
-        return Ri = requestAnimationFrame(Wi), () => {
-          cancelAnimationFrame(Ri), Ki.current === ii && ii.resetCamera()
+        return St = requestAnimationFrame(Nt), () => {
+          cancelAnimationFrame(St), Tt.current === tt && tt.resetCamera()
         }
-      }), [Ai, ri, Gu]), (0, zi.jsx)("div", {
-        className: Ri()("CharCustomisationPreview", {
-          CharCustomisationPreviewLoading: Gu
+      }), [lt, Pt, Lr]), (0, ft.jsx)("div", {
+        className: St()("CharCustomisationPreview", {
+          CharCustomisationPreviewLoading: Lr
         }),
-        ref: fi,
-        children: (Gu || Su) && (0, zi.jsx)(Zi.f, {
-          framing: ti,
-          turntableFromYaw: ri,
-          zoom: Vi,
-          outfit: zu,
-          leaving: !Gu,
-          onGone: Du
+        ref: st,
+        children: (Lr || dr) && (0, ft.jsx)(Mt.e, {
+          framing: wt,
+          turntableFromYaw: Pt,
+          zoom: yt,
+          outfit: Wr,
+          leaving: !Lr,
+          onGone: nr
         })
       })
     })))
   },
-  38940: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      deviceLogFields: () => mi
+  39001: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      deviceLogFields: () => gt
     });
-    var ei = Ui(3137),
-      Ri = Ui(966);
+    var kt = Bt(3094),
+      St = Bt(969);
 
-    function Wi(ii) {
-      return "number" === typeof ii && Number.isFinite(ii) && ii > 0 ? String(ii) : "unknown"
+    function Nt(tt) {
+      return "number" === typeof tt && Number.isFinite(tt) && tt > 0 ? String(tt) : "unknown"
     }
 
-    function mi() {
-      var ii;
+    function gt() {
+      var tt;
       return {
-        gpu: null !== (ii = (0, Ri.t)()) && void 0 !== ii ? ii : "unknown",
-        deviceMemory: Wi((0, ei.r)()),
-        cores: Wi(navigator.hardwareConcurrency)
+        gpu: null !== (tt = (0, St.x)()) && void 0 !== tt ? tt : "unknown",
+        deviceMemory: Nt((0, kt.r)()),
+        cores: Nt(navigator.hardwareConcurrency)
       }
     }
   },
-  39391: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ii
+  39436: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt,
+      i: () => Dt
     });
-    var ei = Ui(2067),
-      Ri = Ui(4785);
+    var kt = Bt(2018),
+      St = Bt(4675);
 
-    function Wi(ii) {
-      var ui;
+    function Nt(tt) {
+      var rt;
       return {
-        ...Ri.e.store,
-        yaw: Ri.e.store.yaw + (null !== (ui = ei.b[ii].previewYaw) && void 0 !== ui ? ui : 0)
+        ...St.d.store,
+        yaw: St.d.store.yaw + (null !== (rt = kt.c[tt].previewYaw) && void 0 !== rt ? rt : 0)
       }
     }
 
-    function mi(ii, ui) {
-      ii instanceof Promise ? ii.then(ui).catch((ii => {
-        console.error("Couldn't open the preview", ii)
-      })) : ui(ii)
+    function gt(tt, rt) {
+      tt instanceof Promise ? tt.then(rt).catch((tt => {
+        console.error("Couldn't open the preview", tt)
+      })) : rt(tt)
     }
-    class li {
-      constructor(ii) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, mi(ii, (ii => {
-          this.closed ? ii.close() : (this.opened = ii, null !== this.size && ii.resize(this.size.width, this.size.height), null !== this.view && ii.show(this.view))
+    class Lt {
+      constructor(tt) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, gt(tt, (tt => {
+          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
         }))
       }
-      show(ii) {
-        var ui;
-        this.view = ii, null === (ui = this.opened) || void 0 === ui || ui.show(ii)
+      show(tt) {
+        var rt;
+        this.view = tt, null === (rt = this.opened) || void 0 === rt || rt.show(tt)
       }
-      resize(ii, ui) {
-        var Ui;
+      resize(tt, rt) {
+        var Bt;
         this.size = {
-          width: ii,
-          height: ui
-        }, null === (Ui = this.opened) || void 0 === Ui || Ui.resize(ii, ui)
+          width: tt,
+          height: rt
+        }, null === (Bt = this.opened) || void 0 === Bt || Bt.resize(tt, rt)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    class Gi {
-      constructor(ii) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ii).then((ii => ii.ready)), mi(ii, (ii => {
-          if (this.closed) ii.close();
+    class Yt {
+      constructor(tt) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), gt(tt, (tt => {
+          if (this.closed) tt.close();
           else {
-            this.opened = ii, null !== this.size && ii.resize(...this.size);
-            for (const [ui, Ui] of this.cosmetics) ii.setCosmetic(ui, Ui);
-            null !== this.armour && ii.setArmour(this.armour), this.still && ii.setStill(!0), this.sceneShown && ii.showScene(!0), this.parked && ii.setParked(!0)
+            this.opened = tt, null !== this.size && tt.resize(...this.size);
+            for (const [rt, Bt] of this.cosmetics) tt.setCosmetic(rt, Bt);
+            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.sceneShown && tt.showScene(!0), this.parked && tt.setParked(!0)
           }
         }))
       }
@@ -372,85 +372,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ii, ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui ? void 0 : ui.isReady()) && void 0 !== ii && ii
+        var tt, rt;
+        return null !== (tt = null === (rt = this.opened) || void 0 === rt ? void 0 : rt.isReady()) && void 0 !== tt && tt
       }
-      setCosmetic(ii, ui) {
-        var Ui;
-        this.cosmetics.set(ii, ui), null === (Ui = this.opened) || void 0 === Ui || Ui.setCosmetic(ii, ui)
+      setCosmetic(tt, rt) {
+        var Bt;
+        this.cosmetics.set(tt, rt), null === (Bt = this.opened) || void 0 === Bt || Bt.setCosmetic(tt, rt)
       }
-      setNametag(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setNametag(ii)
+      setNametag(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setNametag(tt)
       }
-      playEmote(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.playEmote(ii)
+      playEmote(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.playEmote(tt)
       }
-      setArmour(ii) {
-        var ui;
-        this.armour = ii, null === (ui = this.opened) || void 0 === ui || ui.setArmour(ii)
+      setArmour(tt) {
+        var rt;
+        this.armour = tt, null === (rt = this.opened) || void 0 === rt || rt.setArmour(tt)
       }
-      showScene(ii) {
-        var ui;
-        this.sceneShown = ii, null === (ui = this.opened) || void 0 === ui || ui.showScene(ii)
+      showScene(tt) {
+        var rt;
+        this.sceneShown = tt, null === (rt = this.opened) || void 0 === rt || rt.showScene(tt)
       }
-      setParked(ii) {
-        var ui;
-        this.parked = ii, null === (ui = this.opened) || void 0 === ui || ui.setParked(ii)
+      setParked(tt) {
+        var rt;
+        this.parked = tt, null === (rt = this.opened) || void 0 === rt || rt.setParked(tt)
       }
-      setStill(ii) {
-        var ui;
-        this.still = ii, null === (ui = this.opened) || void 0 === ui || ui.setStill(ii)
+      setStill(tt) {
+        var rt;
+        this.still = tt, null === (rt = this.opened) || void 0 === rt || rt.setStill(tt)
       }
-      setOrbit(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setOrbit(ii)
+      setOrbit(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setOrbit(tt)
       }
       resetCamera() {
-        var ii;
-        null === (ii = this.opened) || void 0 === ii || ii.resetCamera()
+        var tt;
+        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
       }
-      setZoom(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setZoom(ii)
+      setZoom(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setZoom(tt)
       }
-      async untilDrawn(ii) {
-        var ui;
-        await this.ready, await (null === (ui = this.opened) || void 0 === ui ? void 0 : ui.untilDrawn(ii))
+      async untilDrawn(tt) {
+        var rt;
+        await this.ready, await (null === (rt = this.opened) || void 0 === rt ? void 0 : rt.untilDrawn(tt))
       }
       async untilShown() {
-        var ii, ui;
-        await this.ready, await (null === (ii = this.opened) || void 0 === ii || null === (ui = ii.untilShown) || void 0 === ui ? void 0 : ui.call(ii))
+        var tt, rt;
+        await this.ready, await (null === (tt = this.opened) || void 0 === tt || null === (rt = tt.untilShown) || void 0 === rt ? void 0 : rt.call(tt))
       }
       drawWaitState() {
-        var ii, ui, Ui;
+        var tt, rt, Bt;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (ii = null === (ui = (Ui = this.opened).drawWaitState) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : {}
+        } : null !== (tt = null === (rt = (Bt = this.opened).drawWaitState) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : {}
       }
       cantDraw() {
-        var ii, ui, Ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui || null === (Ui = ui.cantDraw) || void 0 === Ui ? void 0 : Ui.call(ui)) && void 0 !== ii && ii
+        var tt, rt, Bt;
+        return null !== (tt = null === (rt = this.opened) || void 0 === rt || null === (Bt = rt.cantDraw) || void 0 === Bt ? void 0 : Bt.call(rt)) && void 0 !== tt && tt
       }
       resize() {
-        for (var ii, ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
-        this.size = Ui, null === (ii = this.opened) || void 0 === ii || ii.resize(...Ui)
+        for (var tt, rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
+        this.size = Bt, null === (tt = this.opened) || void 0 === tt || tt.resize(...Bt)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    const Ii = new class {
+    const Dt = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ii) {
-        this.host = ii
+      setHost(tt) {
+        this.host = tt
       }
-      setDefaultHost(ii) {
-        this.makeDefault = ii
+      setDefaultHost(tt) {
+        this.makeDefault = tt
       }
       hostNow() {
         return this.current()
@@ -462,60 +462,60 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ii) {
-        return new li(this.current().openMob(ii))
+      openMob(tt) {
+        return new Lt(this.current().openMob(tt))
       }
-      openPet(ii) {
-        return new li(this.current().openPet(ii))
+      openPet(tt) {
+        return new Lt(this.current().openPet(tt))
       }
-      openMobLineup(ii) {
-        return new li(this.current().openMobLineup(ii))
+      openMobLineup(tt) {
+        return new Lt(this.current().openMobLineup(tt))
       }
       client() {
         return this.current().client
       }
-      openCharacter(ii, ui) {
-        return new Gi(this.current().openCharacter(ii, ui))
+      openCharacter(tt, rt) {
+        return new Yt(this.current().openCharacter(tt, rt))
       }
     }
   },
-  39387: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei.c,
-      e: () => Wi,
-      i: () => ei.e
+  39432: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => kt.e,
+      e: () => Nt,
+      h: () => kt.i
     });
-    var ei = Ui(39391);
-    class Ri {
+    var kt = Bt(39436);
+    class St {
       constructor() {
         this.client = "wasm"
       }
-      open(ii) {
-        return Ui.e(231).then((() => Ui(13439))).then((ii => ii.loadWasmPreviews())).then((() => {
-          const ui = ei.e.hostNow();
-          if (ui === this) throw new Error("the wasm client's previews set no host");
-          return ii(ui)
+      open(tt) {
+        return Bt.e(231).then((() => Bt(13360))).then((tt => tt.loadWasmPreviews())).then((() => {
+          const rt = kt.i.hostNow();
+          if (rt === this) throw new Error("the wasm client's previews set no host");
+          return tt(rt)
         }))
       }
-      openMob(ii) {
-        return this.open((ui => ui.openMob(ii)))
+      openMob(tt) {
+        return this.open((rt => rt.openMob(tt)))
       }
-      openPet(ii) {
-        return this.open((ui => ui.openPet(ii)))
+      openPet(tt) {
+        return this.open((rt => rt.openPet(tt)))
       }
-      openMobLineup(ii) {
-        return this.open((ui => ui.openMobLineup(ii)))
+      openMobLineup(tt) {
+        return this.open((rt => rt.openMobLineup(tt)))
       }
-      openCharacter(ii, ui) {
-        return this.open((Ui => Ui.openCharacter(ii, ui)))
+      openCharacter(tt, rt) {
+        return this.open((Bt => Bt.openCharacter(tt, rt)))
       }
     }
 
-    function Wi(ii) {
-      return ei.e.openMobLineup(ii)
+    function Nt(tt) {
+      return kt.i.openMobLineup(tt)
     }
-    ei.e.setDefaultHost((() => new Ri))
+    kt.i.setDefaultHost((() => new St))
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

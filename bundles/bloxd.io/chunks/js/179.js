@@ -1,90 +1,90 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  42965: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      getBlockFaces: () => Pi,
-      getBlockTextureUrl: () => Di,
-      getIngameIconUrl: () => Qi,
-      getItemIconUrl: () => Xi,
-      getItemTextureUrl: () => Zi,
-      getParticleTextureUrl: () => zi
+  43054: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      getBlockFaces: () => nt,
+      getBlockTextureUrl: () => Ut,
+      getIngameIconUrl: () => Wt,
+      getItemIconUrl: () => it,
+      getItemTextureUrl: () => Mt,
+      getParticleTextureUrl: () => ft
     });
-    var ei = Ui(10086),
-      Ri = Ui(9997),
-      Wi = Ui(13824),
-      mi = Ui(6466);
-    const li = new Set,
-      Gi = new Set;
-    let Ii = null;
+    var kt = Bt(10072),
+      St = Bt(9991),
+      Nt = Bt(13690),
+      gt = Bt(6307);
+    const Lt = new Set,
+      Yt = new Set;
+    let Dt = null;
 
-    function vi(ii) {
-      li.has(ii) || (li.add(ii), Gi.add(ii), Ii ??= setTimeout((() => {
-        console.warn(`Default textures: no default texture for ${Gi.size} names`, [...Gi]), Gi.clear(), Ii = null
+    function dt(tt) {
+      Lt.has(tt) || (Lt.add(tt), Yt.add(tt), Dt ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${Yt.size} names`, [...Yt]), Yt.clear(), Dt = null
       }), 1e3))
     }
 
-    function Si(ii, ui) {
+    function xt(tt, rt) {
       try {
-        return (0, Wi.getDefaultTexture)(ii, ui).url
+        return (0, Nt.getDefaultTexture)(tt, rt).url
       } catch {
-        return vi(ii), null
+        return dt(tt), null
       }
     }
 
-    function Pi(ii) {
-      var ui, Ui;
-      const Wi = Ri.l[ii];
-      if (!Wi || Wi.itemTexture || !Wi.textureInfo) return null;
+    function nt(tt) {
+      var rt, Bt;
+      const Nt = St.f[tt];
+      if (!Nt || Nt.itemTexture || !Nt.textureInfo) return null;
       const {
-        textureInfo: li,
-        texturePerSide: Gi
-      } = Wi, Ii = ii => {
-        return "string" === typeof(ui = Gi && Array.isArray(li) ? li[Gi[ii]] : li) ? Si(ui, mi.f.BLOCK) : ui && "object" === typeof ui && "animTextures" in ui ? Si((0, ei.e)(ui), mi.f.BLOCK) : null;
-        var ui
-      }, vi = Ii(2);
-      return vi ? {
-        top: vi,
-        left: null !== (ui = Ii(4)) && void 0 !== ui ? ui : vi,
-        right: null !== (Ui = Ii(0)) && void 0 !== Ui ? Ui : vi
+        textureInfo: Lt,
+        texturePerSide: Yt
+      } = Nt, Dt = tt => {
+        return "string" === typeof(rt = Yt && Array.isArray(Lt) ? Lt[Yt[tt]] : Lt) ? xt(rt, gt.e.BLOCK) : rt && "object" === typeof rt && "animTextures" in rt ? xt((0, kt.i)(rt), gt.e.BLOCK) : null;
+        var rt
+      }, dt = Dt(2);
+      return dt ? {
+        top: dt,
+        left: null !== (rt = Dt(4)) && void 0 !== rt ? rt : dt,
+        right: null !== (Bt = Dt(0)) && void 0 !== Bt ? Bt : dt
       } : null
     }
 
-    function Di(ii) {
-      return Si(ii.replace(/\.png$/, ""), mi.f.BLOCK)
+    function Ut(tt) {
+      return xt(tt.replace(/\.png$/, ""), gt.e.BLOCK)
     }
 
-    function Zi(ii) {
-      var ui;
-      const Ui = Ri.l[ii];
-      return Si(null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.itemTexture) && void 0 !== ui ? ui : "string" === typeof(null === Ui || void 0 === Ui ? void 0 : Ui.textureInfo) ? Ui.textureInfo : ii, mi.f.ITEM)
+    function Mt(tt) {
+      var rt;
+      const Bt = St.f[tt];
+      return xt(null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.itemTexture) && void 0 !== rt ? rt : "string" === typeof(null === Bt || void 0 === Bt ? void 0 : Bt.textureInfo) ? Bt.textureInfo : tt, gt.e.ITEM)
     }
 
-    function Xi(ii) {
-      var ui, Ui;
-      return Ri.l[ii] ? null !== (ui = null === (Ui = Pi(ii)) || void 0 === Ui ? void 0 : Ui.top) && void 0 !== ui ? ui : Zi(ii) : null
+    function it(tt) {
+      var rt, Bt;
+      return St.f[tt] ? null !== (rt = null === (Bt = nt(tt)) || void 0 === Bt ? void 0 : Bt.top) && void 0 !== rt ? rt : Mt(tt) : null
     }
 
-    function Qi(ii) {
-      return Si(ii, mi.f.ICON)
+    function Wt(tt) {
+      return xt(tt, gt.e.ICON)
     }
 
-    function zi(ii) {
+    function ft(tt) {
       try {
         return Object(function() {
-          var ii = new Error("Cannot find module 'undefined'");
-          throw ii.code = "MODULE_NOT_FOUND", ii
+          var tt = new Error("Cannot find module 'undefined'");
+          throw tt.code = "MODULE_NOT_FOUND", tt
         }())
       } catch {
-        return vi(ii), null
+        return dt(tt), null
       }
     }
   },
-  10161: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  10144: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt
     });
-    const ei = {
+    const kt = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -246,4 +246,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

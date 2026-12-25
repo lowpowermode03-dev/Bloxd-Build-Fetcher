@@ -1,703 +1,703 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  10353: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => ni
+  10351: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => mt
     });
-    var ei = Ui(80),
-      Ri = Ui(2020),
-      Wi = Ui(778),
-      mi = Ui(2616),
-      li = Ui(1329),
-      Gi = Ui(7820),
-      Ii = Ui(1470),
-      vi = Ui(1845),
-      Si = Ui(1956),
-      Pi = Ui(2013),
-      Di = Ui(1939),
-      Zi = Ui(7315),
-      Xi = Ui(1397),
-      Qi = Ui(1320),
-      zi = Ui.n(Qi),
-      Yi = Ui(1569),
-      di = Ui(1557),
-      si = Ui(2921),
-      Oi = Ui(10356),
-      ti = Ui(1366);
-    const Ti = {
+    var kt = Bt(69),
+      St = Bt(1989),
+      Nt = Bt(790),
+      gt = Bt(2571),
+      Lt = Bt(1316),
+      Yt = Bt(7762),
+      Dt = Bt(1452),
+      dt = Bt(1815),
+      xt = Bt(1912),
+      nt = Bt(1977),
+      Ut = Bt(1902),
+      Mt = Bt(7174),
+      it = Bt(1366),
+      Wt = Bt(1313),
+      ft = Bt.n(Wt),
+      Kt = Bt(1559),
+      Zt = Bt(1540),
+      Xt = Bt(2889),
+      Qt = Bt(10359),
+      wt = Bt(1338);
+    const ht = {
         played: "friendsFeed:filterPlayed",
         achievements: "friendsFeed:filterAchievements",
         published: "friendsFeed:filterPublished",
         streakMilestone: "friendsFeed:filterStreakMilestone",
         streakLost: "friendsFeed:filterStreakLost"
       },
-      qi = Object.keys(Ti);
+      Ot = Object.keys(ht);
 
-    function gi(ii) {
+    function jt(tt) {
       let {
-        hidden: ui,
-        setHidden: Ui
-      } = ii;
+        hidden: rt,
+        setHidden: Bt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Ii.H)(), [Wi, mi] = (0, ei.useState)(!1), li = (0, ei.useRef)(null), Gi = (0, ei.useRef)(null), Si = (0, ei.useCallback)((() => {
-        mi(!1)
+        t: St
+      } = (0, Dt.B)(), [Nt, gt] = (0, kt.useState)(!1), Lt = (0, kt.useRef)(null), Yt = (0, kt.useRef)(null), xt = (0, kt.useCallback)((() => {
+        gt(!1)
       }), []);
-      (0, si.b)(li, Si), (0, Yi.q)("popup", Gi, Si, Wi), (0, ei.useEffect)((() => {
-        if (!Wi) return;
-        const ii = ii => {
-          "Escape" === ii.key && (ii.stopPropagation(), Si())
+      (0, Xt.b)(Lt, xt), (0, Kt.z)("popup", Yt, xt, Nt), (0, kt.useEffect)((() => {
+        if (!Nt) return;
+        const tt = tt => {
+          "Escape" === tt.key && (tt.stopPropagation(), xt())
         };
-        return window.addEventListener("keydown", ii, !0), () => {
-          window.removeEventListener("keydown", ii, !0)
+        return window.addEventListener("keydown", tt, !0), () => {
+          window.removeEventListener("keydown", tt, !0)
         }
-      }), [Wi, Si]);
-      return (0, ti.jsxs)("div", {
-        ref: li,
+      }), [Nt, xt]);
+      return (0, wt.jsxs)("div", {
+        ref: Lt,
         className: "FriendsFeedFilter",
-        onClick: ii => {
-          ii.target === ii.currentTarget && mi(!Wi)
+        onClick: tt => {
+          tt.target === tt.currentTarget && gt(!Nt)
         },
-        children: [(0, ti.jsxs)(Di.e, {
+        children: [(0, wt.jsxs)(Ut.g, {
           className: "FriendsFeedFilterButton",
-          ariaExpanded: Wi,
+          ariaExpanded: Nt,
           onClick: () => {
-            mi(!Wi)
+            gt(!Nt)
           },
-          children: [Ri("friendsFeed:filter"), (0, ti.jsx)(vi.e, {
-            name: Wi ? "caret-up" : "caret-down",
+          children: [St("friendsFeed:filter"), (0, wt.jsx)(dt.b, {
+            name: Nt ? "caret-up" : "caret-down",
             className: "FriendsFeedFilterCaret"
           })]
-        }), Wi && (0, ti.jsx)(di.e, {
+        }), Nt && (0, wt.jsx)(Zt.d, {
           level: 3,
           surface: "raised",
-          ref: Gi,
+          ref: Yt,
           className: "FriendsFeedFilterMenu",
-          children: qi.map((ii => (0, ti.jsxs)("label", {
+          children: Ot.map((tt => (0, wt.jsxs)("label", {
             className: "FriendsFeedFilterEntry",
             "data-pad-focusable": !0,
-            children: [(0, ti.jsxs)("span", {
-              className: zi()("FriendsFeedFilterTick", !ui.has(ii) && "FriendsFeedFilterTickChecked"),
-              children: [(0, ti.jsx)("input", {
+            children: [(0, wt.jsxs)("span", {
+              className: ft()("FriendsFeedFilterTick", !rt.has(tt) && "FriendsFeedFilterTickChecked"),
+              children: [(0, wt.jsx)("input", {
                 type: "checkbox",
-                checked: !ui.has(ii),
+                checked: !rt.has(tt),
                 onChange: () => {
-                  (ii => {
-                    const ei = new Set(ui);
-                    ei.has(ii) ? ei.delete(ii) : ei.add(ii), Ui(ei)
-                  })(ii)
+                  (tt => {
+                    const kt = new Set(rt);
+                    kt.has(tt) ? kt.delete(tt) : kt.add(tt), Bt(kt)
+                  })(tt)
                 }
-              }), (0, ti.jsx)(vi.e, {
+              }), (0, wt.jsx)(dt.b, {
                 name: "check",
                 className: "FriendsFeedFilterTickMark"
               })]
-            }), (0, ti.jsx)("span", {
-              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${ii}`,
-              children: (0, ti.jsx)(vi.e, {
-                name: Oi.d[ii]
+            }), (0, wt.jsx)("span", {
+              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${tt}`,
+              children: (0, wt.jsx)(dt.b, {
+                name: Qt.e[tt]
               })
-            }), (0, ti.jsx)("span", {
+            }), (0, wt.jsx)("span", {
               className: "FriendsFeedFilterName",
-              children: Ri(Ti[ii])
+              children: St(ht[tt])
             })]
-          }, ii)))
+          }, tt)))
         })]
       })
     }
-    var ri = Ui(10364);
-    const ki = new Set,
-      ji = (0, ei.lazy)((() => (0, ri.e)().then((ii => ({
-        default: ii.FriendsFeedList
+    var Pt = Bt(10370);
+    const ct = new Set,
+      bt = (0, kt.lazy)((() => (0, Pt.c)().then((tt => ({
+        default: tt.FriendsFeedList
       })))));
 
-    function ni() {
+    function mt() {
       const {
-        t: ii
-      } = (0, Ii.H)(), ui = (0, Pi.useNavigatePreserveSearch)(), Ui = (0, Ri.x)(), {
-        userContext: Qi,
-        isUserContextUpdating: zi
-      } = (0, Xi.d)(), {
-        feed: Yi,
-        answer: di,
-        refetch: si
-      } = (0, ri.k)(Qi, zi ? null : ri.h), [Oi, Ti] = (0, ei.useState)(ki);
-      (0, ei.useEffect)((() => {
-        mi.gameBridge.send("leaveGame", {
+        t: tt
+      } = (0, Dt.B)(), rt = (0, nt.useNavigatePreserveSearch)(), Bt = (0, St.q)(), {
+        userContext: Wt,
+        isUserContextUpdating: ft
+      } = (0, it.e)(), {
+        feed: Kt,
+        answer: Zt,
+        refetch: Xt
+      } = (0, Pt.i)(Wt, ft ? null : Pt.e), [Qt, ht] = (0, kt.useState)(ct);
+      (0, kt.useEffect)((() => {
+        gt.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), li.h.close({
+        }), Lt.g.close({
           gameState: "landingPage"
         })
-      }), [Ui.key]);
-      const qi = (0, Wi.k)({
-          name: Qi.getPlayerName()
+      }), [Bt.key]);
+      const Ot = (0, Nt.h)({
+          name: Wt.getPlayerName()
         }),
-        ji = () => {
-          const ii = (0, Pi.getPreviousLocation)();
-          zi ? (0, Pi.navigateToHomePage)() : null === ii || ii.startsWith("/play") ? ui(qi) : ui(-1)
+        bt = () => {
+          const tt = (0, nt.getPreviousLocation)();
+          ft ? (0, nt.navigateToHomePage)() : null === tt || tt.startsWith("/play") ? rt(Ot) : rt(-1)
         };
-      (0, Zi.d)(ji);
-      const ni = "answered" === di && (null === Yi || 0 === Yi.entries.length);
-      return (0, ei.useEffect)((() => {
-        ni && ui(qi, {
+      (0, Mt.e)(bt);
+      const mt = "answered" === Zt && (null === Kt || 0 === Kt.entries.length);
+      return (0, kt.useEffect)((() => {
+        mt && rt(Ot, {
           replace: !0
         })
-      }), [ni, ui, qi]), (0, ti.jsxs)("div", {
+      }), [mt, rt, Ot]), (0, wt.jsxs)("div", {
         className: "FriendsFeedPage",
-        children: [(0, ti.jsx)("div", {
+        children: [(0, wt.jsx)("div", {
           className: "FriendsFeedPageBackground",
-          children: (0, ti.jsx)("div", {
+          children: (0, wt.jsx)("div", {
             className: "FriendsFeedPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Gi})`
+              backgroundImage: `url(${Yt})`
             }
           })
-        }), (0, ti.jsx)("div", {
+        }), (0, wt.jsx)("div", {
           className: "FriendsFeedPageHeader",
-          children: (0, ti.jsx)(Di.b, {
-            onClick: ji,
-            children: ii("general:back")
+          children: (0, wt.jsx)(Ut.e, {
+            onClick: bt,
+            children: tt("general:back")
           })
-        }), (0, ti.jsxs)("div", {
+        }), (0, wt.jsxs)("div", {
           className: "FriendsFeedPageBody",
-          children: [(0, ti.jsxs)("div", {
+          children: [(0, wt.jsxs)("div", {
             className: "FriendsFeedPageTitleRow",
-            children: [(0, ti.jsx)("h1", {
+            children: [(0, wt.jsx)("h1", {
               className: "FriendsFeedPageTitle FullyFancyText",
-              children: ii("friendsFeed:title")
-            }), Yi && Yi.entries.length > 0 && (0, ti.jsx)(gi, {
-              hidden: Oi,
-              setHidden: Ti
+              children: tt("friendsFeed:title")
+            }), Kt && Kt.entries.length > 0 && (0, wt.jsx)(jt, {
+              hidden: Qt,
+              setHidden: ht
             })]
-          }), "failed" === di && (0, ti.jsxs)("div", {
+          }), "failed" === Zt && (0, wt.jsxs)("div", {
             className: "FriendsFeedPageMessage",
-            children: [(0, ti.jsx)(vi.e, {
+            children: [(0, wt.jsx)(dt.b, {
               name: "face-dizzy"
-            }), (0, ti.jsx)("div", {
-              children: ii("friendsFeed:loadFailed")
-            }), (0, ti.jsx)(Di.e, {
+            }), (0, wt.jsx)("div", {
+              children: tt("friendsFeed:loadFailed")
+            }), (0, wt.jsx)(Ut.g, {
               onClick: () => {
-                si()
+                Xt()
               },
-              children: ii("general:tryAgain")
+              children: tt("general:tryAgain")
             })]
-          }), "waiting" === di && (0, ti.jsx)("div", {
+          }), "waiting" === Zt && (0, wt.jsx)("div", {
             className: "FriendsFeedPageMessage",
-            children: (0, ti.jsx)(Si.e, {})
-          }), Yi && Yi.entries.length > 0 && (0, ti.jsx)(Vi, {
-            feed: Yi,
-            hiddenKinds: Oi
+            children: (0, wt.jsx)(xt.c, {})
+          }), Kt && Kt.entries.length > 0 && (0, wt.jsx)(yt, {
+            feed: Kt,
+            hiddenKinds: Qt
           })]
         })]
       })
     }
 
-    function Vi(ii) {
+    function yt(tt) {
       let {
-        feed: ui,
-        hiddenKinds: Ui
-      } = ii;
+        feed: rt,
+        hiddenKinds: Bt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Ii.H)(), Wi = (0, ei.useMemo)((() => (0, Oi.r)(ui.entries)), [ui]), mi = (0, ei.useMemo)((() => Wi.filter((ii => !Ui.has(ii.ffKind)))), [Wi, Ui]);
-      return 0 === mi.length ? (0, ti.jsx)("div", {
+        t: St
+      } = (0, Dt.B)(), Nt = (0, kt.useMemo)((() => (0, Qt.s)(rt.entries)), [rt]), gt = (0, kt.useMemo)((() => Nt.filter((tt => !Bt.has(tt.ffKind)))), [Nt, Bt]);
+      return 0 === gt.length ? (0, wt.jsx)("div", {
         className: "FriendsFeedPageFilteredEmpty",
-        children: Ri("friendsFeed:filteredEmpty")
-      }) : (0, ti.jsx)(ei.Suspense, {
-        fallback: (0, ti.jsx)(Si.e, {}),
-        children: (0, ti.jsx)(ji, {
-          feed: ui,
-          entries: mi,
+        children: St("friendsFeed:filteredEmpty")
+      }) : (0, wt.jsx)(kt.Suspense, {
+        fallback: (0, wt.jsx)(xt.c, {}),
+        children: (0, wt.jsx)(bt, {
+          feed: rt,
+          entries: gt,
           expanded: !0
         })
       })
     }
   },
-  10356: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      d: () => Wi,
-      f: () => si,
-      h: () => Gi,
-      l: () => li,
-      p: () => di,
-      r: () => Yi,
-      u: () => Pi
+  10359: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      e: () => Nt,
+      h: () => Xt,
+      i: () => Yt,
+      m: () => Lt,
+      p: () => Zt,
+      s: () => Kt,
+      u: () => nt
     });
-    var ei = Ui(10358),
-      Ri = Ui(171);
-    const Wi = {
+    var kt = Bt(10361),
+      St = Bt(155);
+    const Nt = {
         published: "hammer",
         achievements: "trophy",
         played: "gamepad",
         streakMilestone: "fire",
         streakLost: "heart-crack"
       },
-      mi = 3;
+      gt = 3;
 
-    function li(ii, ui, Ui, ei) {
-      const Ri = Ui ? ii : ii.slice(0, ei);
+    function Lt(tt, rt, Bt, kt) {
+      const St = Bt ? tt : tt.slice(0, kt);
       return {
-        listed: Ri,
-        more: Math.max(0, ui - Ri.length),
-        canOpen: Ri.length < ii.length
+        listed: St,
+        more: Math.max(0, rt - St.length),
+        canOpen: St.length < tt.length
       }
     }
 
-    function Gi(ii, ui, Ui, ei) {
-      switch (ui.ffKind) {
+    function Yt(tt, rt, Bt, kt) {
+      switch (rt.ffKind) {
         case "published": {
-          const ii = ei.customGamePath({
-            schematicId: ui.ffSchematicId,
-            urlId: ui.ffGameUrlId,
-            name: ui.ffGameName
+          const tt = kt.customGamePath({
+            schematicId: rt.ffSchematicId,
+            urlId: rt.ffGameUrlId,
+            name: rt.ffGameName
           });
           return {
             key: "friendsFeed:published",
             values: {},
             game: {
-              name: ui.ffGameName,
-              path: ii
+              name: rt.ffGameName,
+              path: tt
             }
           }
         }
         case "achievements": {
-          const ii = ui.ffKeys.map(ei.achievementTitle).find((ii => null !== ii));
-          if (ii) {
-            const Ui = ui.ffCount - 1;
-            return Ui > 0 ? {
+          const tt = rt.ffKeys.map(kt.achievementTitle).find((tt => null !== tt));
+          if (tt) {
+            const Bt = rt.ffCount - 1;
+            return Bt > 0 ? {
               key: "friendsFeed:achievementAndMore",
               values: {
-                achievement: ii,
-                count: Ui
+                achievement: tt,
+                count: Bt
               },
               game: null
             } : {
               key: "friendsFeed:achievement",
               values: {
-                achievement: ii
+                achievement: tt
               },
               game: null
             }
           }
-          return 1 === ui.ffCount ? {
+          return 1 === rt.ffCount ? {
             key: "friendsFeed:achievementsOne",
             values: {},
             game: null
           } : {
             key: "friendsFeed:achievementsMany",
             values: {
-              count: ui.ffCount
+              count: rt.ffCount
             },
             game: null
           }
         }
         case "played": {
-          var Ri;
-          const Ui = function(ii) {
-            const ui = [];
-            for (const Ui of ii) {
-              const ii = null === Ui.game.path ? ui.find((ii => null === ii.game.path && ii.game.name === Ui.game.name)) : void 0;
-              ii ? ii.minutes = null === ii.minutes || null === Ui.minutes ? null : ii.minutes + Ui.minutes : ui.push({
-                ...Ui
+          var St;
+          const Bt = function(tt) {
+            const rt = [];
+            for (const Bt of tt) {
+              const tt = null === Bt.game.path ? rt.find((tt => null === tt.game.path && tt.game.name === Bt.game.name)) : void 0;
+              tt ? tt.minutes = null === tt.minutes || null === Bt.minutes ? null : tt.minutes + Bt.minutes : rt.push({
+                ...Bt
               })
             }
-            return ui.sort(((ii, ui) => {
-              var Ui, ei;
-              return (null !== (Ui = ui.minutes) && void 0 !== Ui ? Ui : -1) - (null !== (ei = ii.minutes) && void 0 !== ei ? ei : -1)
+            return rt.sort(((tt, rt) => {
+              var Bt, kt;
+              return (null !== (Bt = rt.minutes) && void 0 !== Bt ? Bt : -1) - (null !== (kt = tt.minutes) && void 0 !== kt ? kt : -1)
             }))
-          }((null !== (Ri = ui.ffPlays) && void 0 !== Ri ? Ri : [ui]).map((ui => ({
-            game: Ii(ii, ui, ei),
-            minutes: ui.ffMinutes
+          }((null !== (St = rt.ffPlays) && void 0 !== St ? St : [rt]).map((rt => ({
+            game: Dt(tt, rt, kt),
+            minutes: rt.ffMinutes
           }))));
-          if (Ui.length >= 2) {
-            const ii = Ui.map((ii => {
+          if (Bt.length >= 2) {
+            const tt = Bt.map((tt => {
               let {
-                game: ui,
-                minutes: Ui
-              } = ii;
+                game: rt,
+                minutes: Bt
+              } = tt;
               return {
-                game: ui,
-                time: null === Ui ? null : ei.formatMinutes(Ui)
+                game: rt,
+                time: null === Bt ? null : kt.formatMinutes(Bt)
               }
             }));
             return {
               key: "friendsFeed:playedGames",
               values: {},
               game: null,
-              games: ii
+              games: tt
             }
           }
           const {
-            game: Wi,
-            minutes: mi
-          } = Ui[0];
-          return null === mi ? {
+            game: Nt,
+            minutes: gt
+          } = Bt[0];
+          return null === gt ? {
             key: "friendsFeed:played",
             values: {},
-            game: Wi
+            game: Nt
           } : {
             key: "friendsFeed:playedFor",
             values: {
-              time: ei.formatMinutes(mi)
+              time: kt.formatMinutes(gt)
             },
-            game: Wi
+            game: Nt
           }
         }
         case "streakMilestone":
           return {
             key: "friendsFeed:streakMilestone", values: {
-              count: ui.ffDays
+              count: rt.ffDays
             }, game: null
           };
         case "streakLost":
           return {
-            key: Ui ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: ui.ffDays
+            key: Bt ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: rt.ffDays
             }, game: null
           }
       }
     }
 
-    function Ii(ii, ui, Ui) {
-      const ei = ui.ffPlayed;
-      var Ri;
-      return "ffGame" in ei ? null !== (Ri = Ui.bloxdGame(ei.ffGame)) && void 0 !== Ri ? Ri : {
-        name: ii("friendsFeed:aGame"),
+    function Dt(tt, rt, Bt) {
+      const kt = rt.ffPlayed;
+      var St;
+      return "ffGame" in kt ? null !== (St = Bt.bloxdGame(kt.ffGame)) && void 0 !== St ? St : {
+        name: tt("friendsFeed:aGame"),
         path: null
-      } : null === ei.ffGameName || null === ei.ffSchematicId ? {
-        name: ii("friendsFeed:aWorld"),
+      } : null === kt.ffGameName || null === kt.ffSchematicId ? {
+        name: tt("friendsFeed:aWorld"),
         path: null
       } : {
-        name: ei.ffGameName,
-        path: Ui.customGamePath({
-          schematicId: ei.ffSchematicId,
-          urlId: ei.ffGameUrlId,
-          name: ei.ffGameName
+        name: kt.ffGameName,
+        path: Bt.customGamePath({
+          schematicId: kt.ffSchematicId,
+          urlId: kt.ffGameUrlId,
+          name: kt.ffGameName
         })
       }
     }
-    const vi = "\0";
+    const dt = "\0";
 
-    function Si(ii) {
-      return ii.split(vi).map(((ii, ui) => ui % 2 === 1 ? {
-        ffSlotName: ii
+    function xt(tt) {
+      return tt.split(dt).map(((tt, rt) => rt % 2 === 1 ? {
+        ffSlotName: tt
       } : {
-        ffText: ii
+        ffText: tt
       }))
     }
 
-    function Pi(ii, ui) {
-      return Si(ii(ui.key, {
-        ...ui.values,
-        player: `${vi}player${vi}`,
-        game: `${vi}game${vi}`,
-        games: `${vi}games${vi}`,
-        more: `${vi}more${vi}`
-      })).flatMap((Ui => {
-        return "ffText" in Ui ? [Ui] : "games" === Ui.ffSlotName ? function(ii, ui) {
-          return ui.flatMap(((ui, Ui) => {
-            const ei = 0 === Ui ? [] : [{
-              ffText: ii("friendsFeed:listSeparator")
+    function nt(tt, rt) {
+      return xt(tt(rt.key, {
+        ...rt.values,
+        player: `${dt}player${dt}`,
+        game: `${dt}game${dt}`,
+        games: `${dt}games${dt}`,
+        more: `${dt}more${dt}`
+      })).flatMap((Bt => {
+        return "ffText" in Bt ? [Bt] : "games" === Bt.ffSlotName ? function(tt, rt) {
+          return rt.flatMap(((rt, Bt) => {
+            const kt = 0 === Bt ? [] : [{
+              ffText: tt("friendsFeed:listSeparator")
             }];
-            if (null === ui.time) return [...ei, {
-              ffGame: ui.game
+            if (null === rt.time) return [...kt, {
+              ffGame: rt.game
             }];
-            const Ri = Si(ii("friendsFeed:gameFor", {
-              game: `${vi}game${vi}`,
-              time: ui.time
-            })).map((ii => "ffText" in ii ? ii : {
-              ffGame: ui.game
+            const St = xt(tt("friendsFeed:gameFor", {
+              game: `${dt}game${dt}`,
+              time: rt.time
+            })).map((tt => "ffText" in tt ? tt : {
+              ffGame: rt.game
             }));
-            return [...ei, ...Ri]
+            return [...kt, ...St]
           }))
-        }(ii, null !== (ei = ui.games) && void 0 !== ei ? ei : []) : [{
-          ffSlot: Ui.ffSlotName
+        }(tt, null !== (kt = rt.games) && void 0 !== kt ? kt : []) : [{
+          ffSlot: Bt.ffSlotName
         }];
-        var ei
-      })).filter((ii => !("ffText" in ii) || "" !== ii.ffText))
+        var kt
+      })).filter((tt => !("ffText" in tt) || "" !== tt.ffText))
     }
 
-    function Di(ii) {
-      const ui = new Date(ii);
-      return ui.setHours(0, 0, 0, 0), ui.getTime()
+    function Ut(tt) {
+      const rt = new Date(tt);
+      return rt.setHours(0, 0, 0, 0), rt.getTime()
     }
 
-    function Zi(ii) {
-      const ui = ii.ffPlayed;
-      return "ffGame" in ui || null !== ui.ffSchematicId ? "ffGame" in ui ? `g${ui.ffGame}` : `c${ui.ffSchematicId}` : null
+    function Mt(tt) {
+      const rt = tt.ffPlayed;
+      return "ffGame" in rt || null !== rt.ffSchematicId ? "ffGame" in rt ? `g${rt.ffGame}` : `c${rt.ffSchematicId}` : null
     }
 
-    function Xi(ii) {
-      switch (ii.ffKind) {
+    function it(tt) {
+      switch (tt.ffKind) {
         case "played":
-          return `${ii.ffPlayer}|played|${Di(ii.ffAt)}`;
+          return `${tt.ffPlayer}|played|${Ut(tt.ffAt)}`;
         case "achievements":
-          return `${ii.ffPlayer}|achievements|${Di(ii.ffAt)}`;
+          return `${tt.ffPlayer}|achievements|${Ut(tt.ffAt)}`;
         default:
           return null
       }
     }
 
-    function Qi(ii, ui) {
-      var Ui, ei;
-      return (null !== (Ui = ui.ffMinutes) && void 0 !== Ui ? Ui : -1) - (null !== (ei = ii.ffMinutes) && void 0 !== ei ? ei : -1) || ui.ffAt - ii.ffAt
+    function Wt(tt, rt) {
+      var Bt, kt;
+      return (null !== (Bt = rt.ffMinutes) && void 0 !== Bt ? Bt : -1) - (null !== (kt = tt.ffMinutes) && void 0 !== kt ? kt : -1) || rt.ffAt - tt.ffAt
     }
 
-    function zi(ii, ui) {
-      if ("played" === ii.ffKind && "played" === ui.ffKind) {
+    function ft(tt, rt) {
+      if ("played" === tt.ffKind && "played" === rt.ffKind) {
         const {
-          ffPlays: Ui,
-          ...ei
-        } = ii, Ri = function(ii, ui) {
-          const Ui = Zi(ui),
-            ei = null === Ui ? -1 : ii.findIndex((ii => Zi(ii) === Ui));
-          if (-1 === ei) return [...ii, ui];
-          const Ri = ii[ei],
-            Wi = null === Ri.ffMinutes || null === ui.ffMinutes ? null : Ri.ffMinutes + ui.ffMinutes;
-          return ii.map(((ii, Ui) => Ui === ei ? {
-            ...Ri,
-            ffAt: Math.max(Ri.ffAt, ui.ffAt),
-            ffMinutes: Wi
-          } : ii))
-        }(null !== Ui && void 0 !== Ui ? Ui : [ei], ui), Wi = Math.max(ii.ffAt, ui.ffAt);
-        if (1 === Ri.length) return {
-          ...Ri[0],
-          ffAt: Wi
+          ffPlays: Bt,
+          ...kt
+        } = tt, St = function(tt, rt) {
+          const Bt = Mt(rt),
+            kt = null === Bt ? -1 : tt.findIndex((tt => Mt(tt) === Bt));
+          if (-1 === kt) return [...tt, rt];
+          const St = tt[kt],
+            Nt = null === St.ffMinutes || null === rt.ffMinutes ? null : St.ffMinutes + rt.ffMinutes;
+          return tt.map(((tt, Bt) => Bt === kt ? {
+            ...St,
+            ffAt: Math.max(St.ffAt, rt.ffAt),
+            ffMinutes: Nt
+          } : tt))
+        }(null !== Bt && void 0 !== Bt ? Bt : [kt], rt), Nt = Math.max(tt.ffAt, rt.ffAt);
+        if (1 === St.length) return {
+          ...St[0],
+          ffAt: Nt
         };
-        const mi = [...Ri].sort(Qi);
+        const gt = [...St].sort(Wt);
         return {
-          ...mi[0],
-          ffAt: Wi,
-          ffPlays: mi
+          ...gt[0],
+          ffAt: Nt,
+          ffPlays: gt
         }
       }
-      if ("achievements" === ii.ffKind && "achievements" === ui.ffKind) {
-        const Ui = Array.from(new Set([...ii.ffKeys, ...ui.ffKeys])).slice(0, ei.b);
+      if ("achievements" === tt.ffKind && "achievements" === rt.ffKind) {
+        const Bt = Array.from(new Set([...tt.ffKeys, ...rt.ffKeys])).slice(0, kt.e);
         return {
-          ...ii,
-          ffAt: Math.max(ii.ffAt, ui.ffAt),
-          ffKeys: Ui,
-          ffCount: ii.ffCount + ui.ffCount
+          ...tt,
+          ffAt: Math.max(tt.ffAt, rt.ffAt),
+          ffKeys: Bt,
+          ffCount: tt.ffCount + rt.ffCount
         }
       }
-      return ii
+      return tt
     }
 
-    function Yi(ii) {
-      const ui = [],
-        Ui = new Map;
-      for (const ei of function(ii) {
-          return ii.map((ii => {
-            if ("streakMilestone" !== ii.ffKind && "streakLost" !== ii.ffKind || ii.ffAt % Ri.f !== Ri.f - 1) return ii;
-            const ui = new Date(ii.ffAt),
-              Ui = new Date(ui.getUTCFullYear(), ui.getUTCMonth(), ui.getUTCDate(), 12).getTime();
+    function Kt(tt) {
+      const rt = [],
+        Bt = new Map;
+      for (const kt of function(tt) {
+          return tt.map((tt => {
+            if ("streakMilestone" !== tt.ffKind && "streakLost" !== tt.ffKind || tt.ffAt % St.d !== St.d - 1) return tt;
+            const rt = new Date(tt.ffAt),
+              Bt = new Date(rt.getUTCFullYear(), rt.getUTCMonth(), rt.getUTCDate(), 12).getTime();
             return {
-              ...ii,
-              ffAt: Math.min(ii.ffAt, Ui)
+              ...tt,
+              ffAt: Math.min(tt.ffAt, Bt)
             }
-          })).sort(((ii, ui) => ui.ffAt - ii.ffAt))
-        }(ii)) {
-        const ii = Xi(ei),
-          Ri = null === ii ? void 0 : Ui.get(ii);
-        void 0 === Ri ? (null !== ii && Ui.set(ii, ui.length), ui.push(ei)) : ui[Ri] = zi(ui[Ri], ei)
+          })).sort(((tt, rt) => rt.ffAt - tt.ffAt))
+        }(tt)) {
+        const tt = it(kt),
+          St = null === tt ? void 0 : Bt.get(tt);
+        void 0 === St ? (null !== tt && Bt.set(tt, rt.length), rt.push(kt)) : rt[St] = ft(rt[St], kt)
       }
-      return ui
+      return rt
     }
 
-    function di(ii) {
-      const ui = [];
-      for (const Ui of ii) {
-        const ii = Di(Ui.ffAt),
-          ei = ui[ui.length - 1];
-        (null === ei || void 0 === ei ? void 0 : ei.dayStart) === ii ? ei.entries.push(Ui) : ui.push({
-          dayStart: ii,
-          entries: [Ui]
+    function Zt(tt) {
+      const rt = [];
+      for (const Bt of tt) {
+        const tt = Ut(Bt.ffAt),
+          kt = rt[rt.length - 1];
+        (null === kt || void 0 === kt ? void 0 : kt.dayStart) === tt ? kt.entries.push(Bt) : rt.push({
+          dayStart: tt,
+          entries: [Bt]
         })
       }
-      return ui
+      return rt
     }
 
-    function si(ii, ui, Ui, ei) {
-      const Ri = Di(ei);
-      if (Ui >= Ri) return ii("friendsFeed:today");
-      const Wi = new Date(Ri);
-      return Wi.setDate(Wi.getDate() - 1), Ui >= Wi.getTime() ? ii("friendsFeed:yesterday") : new Date(Ui).toLocaleDateString(ui, {
+    function Xt(tt, rt, Bt, kt) {
+      const St = Ut(kt);
+      if (Bt >= St) return tt("friendsFeed:today");
+      const Nt = new Date(St);
+      return Nt.setDate(Nt.getDate() - 1), Bt >= Nt.getTime() ? tt("friendsFeed:yesterday") : new Date(Bt).toLocaleDateString(rt, {
         weekday: "short",
         month: "short",
         day: "numeric"
       })
     }
   },
-  10364: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi,
-      h: () => li,
-      k: () => Ii
+  10370: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      e: () => Lt,
+      i: () => Dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1996),
-      Wi = Ui(10372);
+    var kt = Bt(69),
+      St = Bt(1960),
+      Nt = Bt(10376);
 
-    function mi() {
-      return Ui.e(187).then((() => Ui(43839)))
+    function gt() {
+      return Bt.e(187).then((() => Bt(43889)))
     }
-    const li = "own";
+    const Lt = "own";
 
-    function Gi(ii, ui, Ui) {
-      return Ri.d.setFriendsFeedPrivacy(ii, ui, Ui)
+    function Yt(tt, rt, Bt) {
+      return St.e.setFriendsFeedPrivacy(tt, rt, Bt)
     }
 
-    function Ii(ii, ui) {
-      var Ui;
-      const [Ii, vi] = (0, ei.useState)(null), [Si, Pi] = (0, ei.useState)(null), Di = (0, ei.useRef)({
-        userContext: ii,
-        target: ui
+    function Dt(tt, rt) {
+      var Bt;
+      const [Dt, dt] = (0, kt.useState)(null), [xt, nt] = (0, kt.useState)(null), Ut = (0, kt.useRef)({
+        userContext: tt,
+        target: rt
       });
-      Di.current = {
-        userContext: ii,
-        target: ui
+      Ut.current = {
+        userContext: tt,
+        target: rt
       };
-      const Zi = (0, ei.useRef)(0),
-        Xi = (0, ei.useCallback)(((ii, ui) => {
-          const Ui = () => Di.current.userContext === ii && Di.current.target === ui;
-          if (!Ui()) return Promise.resolve(!1);
-          const ei = ++Zi.current;
-          return Pi(null), Ri.d.getFriendsFeed(ii, ui === li ? null : ui).then((Ri => {
-            if (ei !== Zi.current || !Ui()) return !1;
-            const Wi = null === Ri.ffEntries ? null : {
-              entries: Ri.ffEntries,
-              players: Ri.ffPlayers,
-              isOwn: ui === li,
-              viewerName: ii.getPlayerName(),
+      const Mt = (0, kt.useRef)(0),
+        it = (0, kt.useCallback)(((tt, rt) => {
+          const Bt = () => Ut.current.userContext === tt && Ut.current.target === rt;
+          if (!Bt()) return Promise.resolve(!1);
+          const kt = ++Mt.current;
+          return nt(null), St.e.getFriendsFeed(tt, rt === Lt ? null : rt).then((St => {
+            if (kt !== Mt.current || !Bt()) return !1;
+            const Nt = null === St.ffEntries ? null : {
+              entries: St.ffEntries,
+              players: St.ffPlayers,
+              isOwn: rt === Lt,
+              viewerName: tt.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return vi({
-              userContext: ii,
-              target: ui,
-              feed: Wi,
-              privacy: Ri.ffPrivacy
-            }), Pi(null), !0
-          }), (Ri => (console.error("Failed to get the friends feed", Ri), ei === Zi.current && Ui() && Pi({
-            userContext: ii,
-            target: ui
+            return dt({
+              userContext: tt,
+              target: rt,
+              feed: Nt,
+              privacy: St.ffPrivacy
+            }), nt(null), !0
+          }), (St => (console.error("Failed to get the friends feed", St), kt === Mt.current && Bt() && nt({
+            userContext: tt,
+            target: rt
           }), !1)))
         }), []),
-        Qi = (0, ei.useCallback)((() => {
-          Zi.current++
+        Wt = (0, kt.useCallback)((() => {
+          Mt.current++
         }), []),
-        zi = (0, ei.useCallback)((() => null === ui ? Promise.resolve(!1) : Xi(ii, ui)), [ii, ui, Xi]),
+        ft = (0, kt.useCallback)((() => null === rt ? Promise.resolve(!1) : it(tt, rt)), [tt, rt, it]),
         {
-          picks: Yi,
-          setPick: di
-        } = (0, Wi.b)(ii, ui, Gi, zi, "Failed to set friends feed privacy");
-      (0, ei.useEffect)((() => {
-        if (null !== ui) return mi(), Xi(ii, ui), Qi
-      }), [ii, ui, Xi, Qi]);
-      const si = (null === Ii || void 0 === Ii ? void 0 : Ii.target) === ui && Ii.userContext === ii ? Ii : null,
-        Oi = (0, ei.useMemo)((() => null !== si && void 0 !== si && si.privacy ? {
-          ...si.privacy,
-          ...Yi
-        } : null), [si, Yi]);
-      let ti = "waiting";
-      return si ? ti = "answered" : (null === Si || void 0 === Si ? void 0 : Si.target) === ui && Si.userContext === ii && (ti = "failed"), {
-        feed: null !== (Ui = null === si || void 0 === si ? void 0 : si.feed) && void 0 !== Ui ? Ui : null,
-        privacy: Oi,
-        answer: ti,
-        setPrivacy: di,
-        refetch: zi
+          picks: Kt,
+          setPick: Zt
+        } = (0, Nt.e)(tt, rt, Yt, ft, "Failed to set friends feed privacy");
+      (0, kt.useEffect)((() => {
+        if (null !== rt) return gt(), it(tt, rt), Wt
+      }), [tt, rt, it, Wt]);
+      const Xt = (null === Dt || void 0 === Dt ? void 0 : Dt.target) === rt && Dt.userContext === tt ? Dt : null,
+        Qt = (0, kt.useMemo)((() => null !== Xt && void 0 !== Xt && Xt.privacy ? {
+          ...Xt.privacy,
+          ...Kt
+        } : null), [Xt, Kt]);
+      let wt = "waiting";
+      return Xt ? wt = "answered" : (null === xt || void 0 === xt ? void 0 : xt.target) === rt && xt.userContext === tt && (wt = "failed"), {
+        feed: null !== (Bt = null === Xt || void 0 === Xt ? void 0 : Xt.feed) && void 0 !== Bt ? Bt : null,
+        privacy: Qt,
+        answer: wt,
+        setPrivacy: Zt,
+        refetch: ft
       }
     }
   },
-  10372: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi
+  10376: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => gt
     });
-    var ei = Ui(80),
-      Ri = Ui(1803);
+    var kt = Bt(69),
+      St = Bt(1781);
 
-    function Wi(ii, ui, Ui) {
-      const ei = {
-        ...ii
+    function Nt(tt, rt, Bt) {
+      const kt = {
+        ...tt
       };
-      return ei[ui] = Ui, ei
+      return kt[rt] = Bt, kt
     }
 
-    function mi(ii, ui, Ui, mi, li) {
-      const [Gi, Ii] = (0, ei.useState)(null), [vi, Si] = (0, ei.useState)(ui);
-      vi !== ui && (Si(ui), Ii(null));
-      const Pi = (0, ei.useRef)({}),
-        Di = (0, ei.useRef)(0),
-        Zi = (0, ei.useRef)(null),
-        Xi = (0, ei.useRef)({}),
-        Qi = (0, ei.useRef)(!0);
-      (0, ei.useEffect)((() => (Qi.current = !0, () => {
-        Qi.current = !1
+    function gt(tt, rt, Bt, gt, Lt) {
+      const [Yt, Dt] = (0, kt.useState)(null), [dt, xt] = (0, kt.useState)(rt);
+      dt !== rt && (xt(rt), Dt(null));
+      const nt = (0, kt.useRef)({}),
+        Ut = (0, kt.useRef)(0),
+        Mt = (0, kt.useRef)(null),
+        it = (0, kt.useRef)({}),
+        Wt = (0, kt.useRef)(!0);
+      (0, kt.useEffect)((() => (Wt.current = !0, () => {
+        Wt.current = !1
       })), []);
-      const zi = (0, ei.useCallback)(((ii, ui, Ui) => {
-          Ii((ei => {
-            const Ri = (null === ei || void 0 === ei ? void 0 : ei.userContext) === ii ? ei.bySection : {};
+      const ft = (0, kt.useCallback)(((tt, rt, Bt) => {
+          Dt((kt => {
+            const St = (null === kt || void 0 === kt ? void 0 : kt.userContext) === tt ? kt.bySection : {};
             return {
-              userContext: ii,
-              bySection: Wi(Ri, ui, Ui)
+              userContext: tt,
+              bySection: Nt(St, rt, Bt)
             }
           }))
         }), []),
-        Yi = (0, ei.useCallback)(((ui, ei) => {
-          var Gi;
-          const Ii = ++Di.current;
-          Pi.current[ui] = Ii, zi(ii, ui, ei);
-          const vi = () => Pi.current[ui] === Ii;
-          Xi.current[ui] = (null !== (Gi = Xi.current[ui]) && void 0 !== Gi ? Gi : Promise.resolve()).then((() => Ui(ii, ui, ei))).then((() => {
-            var Ui;
-            const Ri = (null === (Ui = Zi.current) || void 0 === Ui ? void 0 : Ui.userContext) === ii ? Zi.current.bySection : {};
-            Zi.current = {
-              userContext: ii,
-              bySection: Wi(Ri, ui, ei)
-            }, vi() && mi(ui)
-          }), (Ui => {
-            if (console.error(li, ui, Ui), vi()) {
-              if (Qi.current) {
-                zi(ii, ui, (() => {
-                  var Ui;
-                  return (null === (Ui = Zi.current) || void 0 === Ui ? void 0 : Ui.userContext) === ii ? Zi.current.bySection[ui] : void 0
+        Kt = (0, kt.useCallback)(((rt, kt) => {
+          var Yt;
+          const Dt = ++Ut.current;
+          nt.current[rt] = Dt, ft(tt, rt, kt);
+          const dt = () => nt.current[rt] === Dt;
+          it.current[rt] = (null !== (Yt = it.current[rt]) && void 0 !== Yt ? Yt : Promise.resolve()).then((() => Bt(tt, rt, kt))).then((() => {
+            var Bt;
+            const St = (null === (Bt = Mt.current) || void 0 === Bt ? void 0 : Bt.userContext) === tt ? Mt.current.bySection : {};
+            Mt.current = {
+              userContext: tt,
+              bySection: Nt(St, rt, kt)
+            }, dt() && gt(rt)
+          }), (Bt => {
+            if (console.error(Lt, rt, Bt), dt()) {
+              if (Wt.current) {
+                ft(tt, rt, (() => {
+                  var Bt;
+                  return (null === (Bt = Mt.current) || void 0 === Bt ? void 0 : Bt.userContext) === tt ? Mt.current.bySection[rt] : void 0
                 })());
-                const ei = null === Ui || void 0 === Ui ? void 0 : Ui.errorMessageForUser;
-                Ri.NotificationProvider.showAlertPopup({
-                  title: null !== ei && void 0 !== ei ? ei : "general:error",
+                const kt = null === Bt || void 0 === Bt ? void 0 : Bt.errorMessageForUser;
+                St.NotificationProvider.showAlertPopup({
+                  title: null !== kt && void 0 !== kt ? kt : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              mi(ui).then((Ui => {
-                Ui && Qi.current && vi() && zi(ii, ui, void 0)
+              gt(rt).then((Bt => {
+                Bt && Wt.current && dt() && ft(tt, rt, void 0)
               }))
             }
           }))
-        }), [ii, Ui, mi, li, zi]);
+        }), [tt, Bt, gt, Lt, ft]);
       return {
-        picks: (0, ei.useMemo)((() => {
-          const ui = {},
-            Ui = (null === Gi || void 0 === Gi ? void 0 : Gi.userContext) === ii ? Gi.bySection : {};
-          for (const ii of Object.keys(Ui)) {
-            const ei = Ui[ii];
-            void 0 !== ei && (ui[ii] = ei)
+        picks: (0, kt.useMemo)((() => {
+          const rt = {},
+            Bt = (null === Yt || void 0 === Yt ? void 0 : Yt.userContext) === tt ? Yt.bySection : {};
+          for (const tt of Object.keys(Bt)) {
+            const kt = Bt[tt];
+            void 0 !== kt && (rt[tt] = kt)
           }
-          return ui
-        }), [Gi, ii]),
-        setPick: Yi
+          return rt
+        }), [Yt, tt]),
+        setPick: Kt
       }
     }
   },
-  10358: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => ei,
-      c: () => Ri,
-      f: () => Wi
+  10361: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt,
+      f: () => St,
+      j: () => Nt
     });
-    const ei = 50,
-      Ri = ["gameAndTime", "gameOnly", "hidden"],
-      Wi = ["shown", "hidden"]
+    const kt = 50,
+      St = ["gameAndTime", "gameOnly", "hidden"],
+      Nt = ["shown", "hidden"]
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

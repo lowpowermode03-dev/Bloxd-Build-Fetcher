@@ -1,139 +1,139 @@
 export const id = 41;
 export const ids = [41];
 export const modules = {
-  10732: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      BaseExtension: () => UU,
-      BaseInstrumentation: () => eU,
-      BaseTransport: () => CR,
-      CSPInstrumentation: () => gR,
-      ConsoleInstrumentation: () => EU,
-      ConsoleTransport: () => RW,
-      EVENT_CLICK: () => Ou,
-      EVENT_NAVIGATION: () => tu,
-      EVENT_ROUTE_CHANGE: () => ku,
-      EVENT_SESSION_EXTEND: () => gu,
-      EVENT_SESSION_RESUME: () => hu,
-      EVENT_SESSION_START: () => qu,
-      EVENT_VIEW_CHANGED: () => Tu,
-      ErrorsInstrumentation: () => NU,
-      FetchTransport: () => tW,
-      InternalLoggerLevel: () => bu,
-      LogLevel: () => OU,
-      MAX_SESSION_PERSISTENCE_TIME: () => Gi,
-      NavigationInstrumentation: () => xR,
-      Observable: () => sU,
-      PerformanceInstrumentation: () => we,
-      PersistentSessionsManager: () => cu,
-      SESSION_EXPIRATION_TIME: () => Wi,
-      SESSION_INACTIVITY_TIME: () => mi,
-      STORAGE_KEY: () => Ri,
-      SessionInstrumentation: () => WU,
-      TransportItemType: () => iW,
-      UserActionInstrumentation: () => hR,
-      UserActionState: () => QR,
-      VERSION: () => RU,
-      ViewInstrumentation: () => KU,
-      VolatileSessionsManager: () => ou,
-      WebVitalsInstrumentation: () => fe,
-      allLogLevels: () => TU,
-      browserMeta: () => wR,
-      buildStackFrame: () => mU,
-      captureMetas: () => KW,
-      createInternalLogger: () => rW,
-      createPromiseBuffer: () => ZW,
-      createSession: () => pR,
-      deepEqual: () => su,
-      defaultEventDomain: () => ei,
-      defaultExceptionType: () => rU,
-      defaultGlobalObjectKey: () => kW,
-      defaultInternalLoggerLevel: () => wu,
-      defaultLogLevel: () => tU,
-      faro: () => Xi,
-      genShortID: () => du,
-      getCurrentTimestamp: () => Qu,
-      getDataFromSafariExtensions: () => ZU,
-      getIgnoreUrls: () => wi,
-      getInternalFaroFromGlobalObject: () => Pi,
-      getStackFramesFromError: () => QU,
-      getTransportBody: () => eW,
-      getUrlFromResource: () => Li,
-      getWebInstrumentations: () => aR,
-      globalObject: () => vi,
-      initializeFaro: () => CW,
-      internalGlobalObjectKey: () => Si,
-      isArray: () => ni,
-      isBoolean: () => gi,
-      isDomError: () => oi,
-      isDomException: () => Fi,
-      isElement: () => ai,
-      isElementDefined: () => xi,
-      isEmpty: () => Ji,
-      isError: () => Ki,
-      isErrorDefined: () => yi,
-      isErrorEvent: () => ci,
-      isEvent: () => Ni,
-      isEventDefined: () => fi,
-      isFunction: () => ji,
-      isInstanceOf: () => di,
-      isInt: () => qi,
-      isInternalFaroOnGlobalObject: () => Zi,
-      isMap: () => Mi,
-      isMapDefined: () => Ai,
-      isNull: () => Oi,
-      isNumber: () => Ti,
-      isObject: () => ki,
-      isPrimitive: () => Ei,
-      isRegExp: () => Vi,
-      isString: () => ti,
-      isSymbol: () => ri,
-      isSyntheticEvent: () => bi,
-      isThenable: () => Hi,
-      isToString: () => Yi,
-      isTypeof: () => zi,
-      isUndefined: () => si,
-      makeCoreConfig: () => VW,
-      noop: () => Mu,
-      osMeta: () => BR,
-      parseStacktrace: () => zU,
-      sdkMeta: () => LR,
-      setInternalFaroOnGlobalObject: () => Di,
-      transportItemTypeToBodyKey: () => uW,
-      unknownString: () => yU,
-      userActionDataAttribute: () => Be,
-      userActionTimeoutDataAttribute: () => pe
+  10717: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      BaseExtension: () => rB,
+      BaseInstrumentation: () => BB,
+      BaseTransport: () => ES,
+      CSPInstrumentation: () => PS,
+      ConsoleInstrumentation: () => pB,
+      ConsoleTransport: () => SN,
+      EVENT_CLICK: () => Xr,
+      EVENT_NAVIGATION: () => Qr,
+      EVENT_ROUTE_CHANGE: () => cr,
+      EVENT_SESSION_EXTEND: () => jr,
+      EVENT_SESSION_RESUME: () => Or,
+      EVENT_SESSION_START: () => hr,
+      EVENT_VIEW_CHANGED: () => wr,
+      ErrorsInstrumentation: () => sB,
+      FetchTransport: () => wN,
+      InternalLoggerLevel: () => or,
+      LogLevel: () => XB,
+      MAX_SESSION_PERSISTENCE_TIME: () => Yt,
+      NavigationInstrumentation: () => qS,
+      Observable: () => ZB,
+      PerformanceInstrumentation: () => vk,
+      PersistentSessionsManager: () => Tr,
+      SESSION_EXPIRATION_TIME: () => Nt,
+      SESSION_INACTIVITY_TIME: () => gt,
+      STORAGE_KEY: () => St,
+      SessionInstrumentation: () => SB,
+      TransportItemType: () => tN,
+      UserActionInstrumentation: () => jS,
+      UserActionState: () => WS,
+      VERSION: () => kB,
+      ViewInstrumentation: () => VB,
+      VolatileSessionsManager: () => ur,
+      WebVitalsInstrumentation: () => ak,
+      allLogLevels: () => wB,
+      browserMeta: () => vS,
+      buildStackFrame: () => NB,
+      captureMetas: () => TN,
+      createInternalLogger: () => cN,
+      createPromiseBuffer: () => MN,
+      createSession: () => GS,
+      deepEqual: () => Zr,
+      defaultEventDomain: () => kt,
+      defaultExceptionType: () => PB,
+      defaultGlobalObjectKey: () => bN,
+      defaultInternalLoggerLevel: () => Hr,
+      defaultLogLevel: () => QB,
+      faro: () => it,
+      genShortID: () => Kr,
+      getCurrentTimestamp: () => ir,
+      getDataFromSafariExtensions: () => UB,
+      getIgnoreUrls: () => vt,
+      getInternalFaroFromGlobalObject: () => nt,
+      getStackFramesFromError: () => iB,
+      getTransportBody: () => kN,
+      getUrlFromResource: () => Gt,
+      getWebInstrumentations: () => zS,
+      globalObject: () => dt,
+      initializeFaro: () => EN,
+      internalGlobalObjectKey: () => xt,
+      isArray: () => mt,
+      isBoolean: () => jt,
+      isDomError: () => Jt,
+      isDomException: () => At,
+      isElement: () => zt,
+      isElementDefined: () => qt,
+      isEmpty: () => Ht,
+      isError: () => Tt,
+      isErrorDefined: () => Vt,
+      isErrorEvent: () => ut,
+      isEvent: () => Ct,
+      isEventDefined: () => st,
+      isFunction: () => bt,
+      isInstanceOf: () => Zt,
+      isInt: () => Ot,
+      isInternalFaroOnGlobalObject: () => Mt,
+      isMap: () => ot,
+      isMapDefined: () => lt,
+      isNull: () => Qt,
+      isNumber: () => ht,
+      isObject: () => ct,
+      isPrimitive: () => pt,
+      isRegExp: () => yt,
+      isString: () => wt,
+      isSymbol: () => Pt,
+      isSyntheticEvent: () => et,
+      isThenable: () => Ft,
+      isToString: () => Kt,
+      isTypeof: () => ft,
+      isUndefined: () => Xt,
+      makeCoreConfig: () => FN,
+      noop: () => lr,
+      osMeta: () => IS,
+      parseStacktrace: () => WB,
+      sdkMeta: () => RS,
+      setInternalFaroOnGlobalObject: () => Ut,
+      transportItemTypeToBodyKey: () => rN,
+      unknownString: () => CB,
+      userActionDataAttribute: () => Ik,
+      userActionTimeoutDataAttribute: () => Gk
     });
-    const ei = "browser",
-      Ri = "com.grafana.faro.session",
-      Wi = 144e5,
-      mi = 9e5,
-      li = 1e3,
-      Gi = mi,
-      Ii = {
+    const kt = "browser",
+      St = "com.grafana.faro.session",
+      Nt = 144e5,
+      gt = 9e5,
+      Lt = 1e3,
+      Yt = gt,
+      Dt = {
         enabled: !0,
         persistent: !1,
-        maxSessionPersistenceTime: Gi
+        maxSessionPersistenceTime: Yt
       };
-    const vi = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof Ui.g ? Ui.g : "undefined" !== typeof self ? self : void 0;
-    const Si = "_faroInternal";
+    const dt = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof Bt.g ? Bt.g : "undefined" !== typeof self ? self : void 0;
+    const xt = "_faroInternal";
 
-    function Pi() {
-      return vi[Si]
+    function nt() {
+      return dt[xt]
     }
 
-    function Di(ii) {
-      ii.config.isolate ? ii.internalLogger.debug("Skipping registering internal Faro instance on global object") : (ii.internalLogger.debug("Registering internal Faro instance on global object"), Object.defineProperty(vi, Si, {
+    function Ut(tt) {
+      tt.config.isolate ? tt.internalLogger.debug("Skipping registering internal Faro instance on global object") : (tt.internalLogger.debug("Registering internal Faro instance on global object"), Object.defineProperty(dt, xt, {
         configurable: !1,
         enumerable: !1,
         writable: !1,
-        value: ii
+        value: tt
       }))
     }
 
-    function Zi() {
-      return Si in vi
+    function Mt() {
+      return xt in dt
     }
-    let Xi = {
+    let it = {
       api: {
         pushLog: () => {},
         pushError: () => {},
@@ -160,592 +160,592 @@ export const modules = {
       }
     };
 
-    function Qi(ii, ui, Ui, ei, Ri, Wi, mi) {
-      return ui.debug("Initializing Faro"), Xi = {
-          api: Wi,
-          config: Ui,
-          instrumentations: mi,
-          internalLogger: ui,
-          metas: ei,
-          pause: Ri.pause,
-          transports: Ri,
-          unpatchedConsole: ii,
-          unpause: Ri.unpause
-        }, Di(Xi),
-        function(ii) {
-          if (ii.config.preventGlobalExposure) ii.internalLogger.debug("Skipping registering public Faro instance in the global scope");
+    function Wt(tt, rt, Bt, kt, St, Nt, gt) {
+      return rt.debug("Initializing Faro"), it = {
+          api: Nt,
+          config: Bt,
+          instrumentations: gt,
+          internalLogger: rt,
+          metas: kt,
+          pause: St.pause,
+          transports: St,
+          unpatchedConsole: tt,
+          unpause: St.unpause
+        }, Ut(it),
+        function(tt) {
+          if (tt.config.preventGlobalExposure) tt.internalLogger.debug("Skipping registering public Faro instance in the global scope");
           else {
-            if (ii.internalLogger.debug(`Registering public faro reference in the global scope using "${ii.config.globalObjectKey}" key`), ii.config.globalObjectKey in vi) return void ii.internalLogger.warn(`Skipping global registration due to key "${ii.config.globalObjectKey}" being used already. Please set "globalObjectKey" to something else or set "preventGlobalExposure" to "true"`);
-            Object.defineProperty(vi, ii.config.globalObjectKey, {
+            if (tt.internalLogger.debug(`Registering public faro reference in the global scope using "${tt.config.globalObjectKey}" key`), tt.config.globalObjectKey in dt) return void tt.internalLogger.warn(`Skipping global registration due to key "${tt.config.globalObjectKey}" being used already. Please set "globalObjectKey" to something else or set "preventGlobalExposure" to "true"`);
+            Object.defineProperty(dt, tt.config.globalObjectKey, {
               configurable: !1,
               writable: !1,
-              value: ii
+              value: tt
             })
           }
-        }(Xi), Xi
+        }(it), it
     }
 
-    function zi(ii, ui) {
-      return typeof ii === ui
+    function ft(tt, rt) {
+      return typeof tt === rt
     }
 
-    function Yi(ii, ui) {
-      return Object.prototype.toString.call(ii) === `[object ${ui}]`
+    function Kt(tt, rt) {
+      return Object.prototype.toString.call(tt) === `[object ${rt}]`
     }
 
-    function di(ii, ui) {
+    function Zt(tt, rt) {
       try {
-        return ii instanceof ui
-      } catch (Ui) {
+        return tt instanceof rt
+      } catch (Bt) {
         return !1
       }
     }
-    const si = ii => zi(ii, "undefined"),
-      Oi = ii => zi(ii, "null"),
-      ti = ii => zi(ii, "string"),
-      Ti = ii => zi(ii, "number") && !isNaN(ii) || zi(ii, "bigint"),
-      qi = ii => Ti(ii) && Number.isInteger(ii),
-      gi = ii => zi(ii, "boolean"),
-      ri = ii => zi(ii, "symbol"),
-      ki = ii => !Oi(ii) && zi(ii, "object"),
-      ji = ii => zi(ii, "function"),
-      ni = ii => Yi(ii, "Array"),
-      Vi = ii => Yi(ii, "RegExp"),
-      Hi = ii => ji(null === ii || void 0 === ii ? void 0 : ii.then),
-      Ei = ii => !ki(ii) && !ji(ii),
-      fi = "undefined" !== typeof Event,
-      Ni = ii => fi && di(ii, Event),
-      yi = "undefined" !== typeof Error,
-      Ki = ii => yi && di(ii, Error),
-      ci = ii => Yi(ii, "ErrorEvent"),
-      oi = ii => Yi(ii, "DOMError"),
-      Fi = ii => Yi(ii, "DOMException"),
-      xi = "undefined" !== typeof Element,
-      ai = ii => xi && di(ii, Element),
-      Ai = "undefined" !== typeof Map,
-      Mi = ii => Ai && di(ii, Map),
-      bi = ii => ki(ii) && "nativeEvent" in ii && "preventDefault" in ii && "stopPropagation" in ii;
+    const Xt = tt => ft(tt, "undefined"),
+      Qt = tt => ft(tt, "null"),
+      wt = tt => ft(tt, "string"),
+      ht = tt => ft(tt, "number") && !isNaN(tt) || ft(tt, "bigint"),
+      Ot = tt => ht(tt) && Number.isInteger(tt),
+      jt = tt => ft(tt, "boolean"),
+      Pt = tt => ft(tt, "symbol"),
+      ct = tt => !Qt(tt) && ft(tt, "object"),
+      bt = tt => ft(tt, "function"),
+      mt = tt => Kt(tt, "Array"),
+      yt = tt => Kt(tt, "RegExp"),
+      Ft = tt => bt(null === tt || void 0 === tt ? void 0 : tt.then),
+      pt = tt => !ct(tt) && !bt(tt),
+      st = "undefined" !== typeof Event,
+      Ct = tt => st && Zt(tt, Event),
+      Vt = "undefined" !== typeof Error,
+      Tt = tt => Vt && Zt(tt, Error),
+      ut = tt => Kt(tt, "ErrorEvent"),
+      Jt = tt => Kt(tt, "DOMError"),
+      At = tt => Kt(tt, "DOMException"),
+      qt = "undefined" !== typeof Element,
+      zt = tt => qt && Zt(tt, Element),
+      lt = "undefined" !== typeof Map,
+      ot = tt => lt && Zt(tt, Map),
+      et = tt => ct(tt) && "nativeEvent" in tt && "preventDefault" in tt && "stopPropagation" in tt;
 
-    function Ji(ii) {
-      return null == ii || (ni(ii) || ti(ii) ? 0 === ii.length : !!ki(ii) && 0 === Object.keys(ii).length)
+    function Ht(tt) {
+      return null == tt || (mt(tt) || wt(tt) ? 0 === tt.length : !!ct(tt) && 0 === Object.keys(tt).length)
     }
 
-    function wi() {
-      return Xi.transports.transports.flatMap((ii => ii.getIgnoreUrls()))
+    function vt() {
+      return it.transports.transports.flatMap((tt => tt.getIgnoreUrls()))
     }
 
-    function Bi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-      return wi().some((ui => ii && null != ii.match(ui)))
+    function It() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+      return vt().some((rt => tt && null != tt.match(rt)))
     }
 
-    function Li(ii) {
-      return ti(ii) ? ii : ii instanceof URL ? ii.href : !Ji(ii) && ji(null === ii || void 0 === ii ? void 0 : ii.toString) ? ii.toString() : void 0
+    function Gt(tt) {
+      return wt(tt) ? tt : tt instanceof URL ? tt.href : !Ht(tt) && bt(null === tt || void 0 === tt ? void 0 : tt.toString) ? tt.toString() : void 0
     }
-    const Ci = "sessionStorage",
-      iu = "localStorage";
+    const Rt = "sessionStorage",
+      Et = "localStorage";
 
-    function uu(ii) {
+    function tr(tt) {
       try {
-        let ui;
-        ui = window[ii];
-        const Ui = "__faro_storage_test__";
-        return ui.setItem(Ui, Ui), ui.removeItem(Ui), !0
-      } catch (Ui) {
-        var ui;
-        return null === (ui = Xi.internalLogger) || void 0 === ui || ui.info(`Web storage of type ${ii} is not available. Reason: ${Ui}`), !1
+        let rt;
+        rt = window[tt];
+        const Bt = "__faro_storage_test__";
+        return rt.setItem(Bt, Bt), rt.removeItem(Bt), !0
+      } catch (Bt) {
+        var rt;
+        return null === (rt = it.internalLogger) || void 0 === rt || rt.info(`Web storage of type ${tt} is not available. Reason: ${Bt}`), !1
       }
     }
 
-    function Uu(ii, ui) {
-      return lu(ui) ? window[ui].getItem(ii) : null
+    function rr(tt, rt) {
+      return gr(rt) ? window[rt].getItem(tt) : null
     }
 
-    function eu(ii, ui, Ui) {
-      if (lu(Ui)) try {
-        window[Ui].setItem(ii, ui)
-      } catch (ei) {}
+    function Br(tt, rt, Bt) {
+      if (gr(Bt)) try {
+        window[Bt].setItem(tt, rt)
+      } catch (kt) {}
     }
 
-    function Ru(ii, ui) {
-      lu(ui) && window[ui].removeItem(ii)
+    function kr(tt, rt) {
+      gr(rt) && window[rt].removeItem(tt)
     }
-    const Wu = uu(iu),
-      mu = uu(Ci);
+    const Sr = tr(Et),
+      Nr = tr(Rt);
 
-    function lu(ii) {
-      return ii === iu ? Wu : ii === Ci && mu
-    }
-
-    function Gu(ii) {
-      return Gu = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ii) {
-        return typeof ii
-      } : function(ii) {
-        return ii && "function" == typeof Symbol && ii.constructor === Symbol && ii !== Symbol.prototype ? "symbol" : typeof ii
-      }, Gu(ii)
+    function gr(tt) {
+      return tt === Et ? Sr : tt === Rt && Nr
     }
 
-    function Iu(ii) {
-      var ui = function(ii, ui) {
-        if ("object" != Gu(ii) || !ii) return ii;
-        var Ui = ii[Symbol.toPrimitive];
-        if (void 0 !== Ui) {
-          var ei = Ui.call(ii, ui || "default");
-          if ("object" != Gu(ei)) return ei;
+    function Lr(tt) {
+      return Lr = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(tt) {
+        return typeof tt
+      } : function(tt) {
+        return tt && "function" == typeof Symbol && tt.constructor === Symbol && tt !== Symbol.prototype ? "symbol" : typeof tt
+      }, Lr(tt)
+    }
+
+    function Yr(tt) {
+      var rt = function(tt, rt) {
+        if ("object" != Lr(tt) || !tt) return tt;
+        var Bt = tt[Symbol.toPrimitive];
+        if (void 0 !== Bt) {
+          var kt = Bt.call(tt, rt || "default");
+          if ("object" != Lr(kt)) return kt;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === ui ? String : Number)(ii)
-      }(ii, "string");
-      return "symbol" == Gu(ui) ? ui : ui + ""
+        return ("string" === rt ? String : Number)(tt)
+      }(tt, "string");
+      return "symbol" == Lr(rt) ? rt : rt + ""
     }
 
-    function vu(ii, ui, Ui) {
-      return (ui = Iu(ui)) in ii ? Object.defineProperty(ii, ui, {
-        value: Ui,
+    function Dr(tt, rt, Bt) {
+      return (rt = Yr(rt)) in tt ? Object.defineProperty(tt, rt, {
+        value: Bt,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : ii[ui] = Ui, ii
+      }) : tt[rt] = Bt, tt
     }
 
-    function Su(ii, ui) {
-      var Ui = Object.keys(ii);
+    function dr(tt, rt) {
+      var Bt = Object.keys(tt);
       if (Object.getOwnPropertySymbols) {
-        var ei = Object.getOwnPropertySymbols(ii);
-        ui && (ei = ei.filter((function(ui) {
-          return Object.getOwnPropertyDescriptor(ii, ui).enumerable
-        }))), Ui.push.apply(Ui, ei)
+        var kt = Object.getOwnPropertySymbols(tt);
+        rt && (kt = kt.filter((function(rt) {
+          return Object.getOwnPropertyDescriptor(tt, rt).enumerable
+        }))), Bt.push.apply(Bt, kt)
       }
-      return Ui
+      return Bt
     }
 
-    function Pu(ii) {
-      for (var ui = 1; ui < arguments.length; ui++) {
-        var Ui = null != arguments[ui] ? arguments[ui] : {};
-        ui % 2 ? Su(Object(Ui), !0).forEach((function(ui) {
-          vu(ii, ui, Ui[ui])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(ii, Object.getOwnPropertyDescriptors(Ui)) : Su(Object(Ui)).forEach((function(ui) {
-          Object.defineProperty(ii, ui, Object.getOwnPropertyDescriptor(Ui, ui))
+    function xr(tt) {
+      for (var rt = 1; rt < arguments.length; rt++) {
+        var Bt = null != arguments[rt] ? arguments[rt] : {};
+        rt % 2 ? dr(Object(Bt), !0).forEach((function(rt) {
+          Dr(tt, rt, Bt[rt])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(tt, Object.getOwnPropertyDescriptors(Bt)) : dr(Object(Bt)).forEach((function(rt) {
+          Object.defineProperty(tt, rt, Object.getOwnPropertyDescriptor(Bt, rt))
         }))
       }
-      return ii
+      return tt
     }
 
-    function Du() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xi;
-      var ui, Ui, ei;
-      const Ri = ii.config.sessionTracking,
-        Wi = null !== (ui = null !== (Ui = null === Ri || void 0 === Ri || null === (ei = Ri.sampler) || void 0 === ei ? void 0 : ei.call(Ri, {
-          metas: ii.metas.value
-        })) && void 0 !== Ui ? Ui : null === Ri || void 0 === Ri ? void 0 : Ri.samplingRate) && void 0 !== ui ? ui : 1,
-        mi = "number" === typeof Wi ? function(ii) {
-          return Math.min(1, Math.max(0, ii))
-        }(Wi) : 0;
-      if (!(mi > 0)) return !1;
-      if (1 === mi) return !0;
+    function nr() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : it;
+      var rt, Bt, kt;
+      const St = tt.config.sessionTracking,
+        Nt = null !== (rt = null !== (Bt = null === St || void 0 === St || null === (kt = St.sampler) || void 0 === kt ? void 0 : kt.call(St, {
+          metas: tt.metas.value
+        })) && void 0 !== Bt ? Bt : null === St || void 0 === St ? void 0 : St.samplingRate) && void 0 !== rt ? rt : 1,
+        gt = "number" === typeof Nt ? function(tt) {
+          return Math.min(1, Math.max(0, tt))
+        }(Nt) : 0;
+      if (!(gt > 0)) return !1;
+      if (1 === gt) return !0;
       try {
-        const ii = "undefined" !== typeof window ? window.crypto : void 0;
-        if ("function" === typeof(null === ii || void 0 === ii ? void 0 : ii.getRandomValues)) {
-          const ui = new Uint32Array(1);
-          return ii.getRandomValues(ui), ui[0] / Math.pow(2, 32) < mi
+        const tt = "undefined" !== typeof window ? window.crypto : void 0;
+        if ("function" === typeof(null === tt || void 0 === tt ? void 0 : tt.getRandomValues)) {
+          const rt = new Uint32Array(1);
+          return tt.getRandomValues(rt), rt[0] / Math.pow(2, 32) < gt
         }
-      } catch (li) {}
-      return Math.random() < mi
+      } catch (Lt) {}
+      return Math.random() < gt
     }
 
-    function Zu() {
+    function Ur() {
       return Date.now()
     }
 
-    function Xu() {
+    function Mr() {
       return "undefined" !== typeof performance && "function" === typeof performance.now ? performance.now() : Date.now()
     }
 
-    function Qu() {
+    function ir() {
       return (new Date).toISOString()
     }
 
-    function zu(ii) {
-      return new Date(ii).toISOString()
+    function Wr(tt) {
+      return new Date(tt).toISOString()
     }
-    const Yu = "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
+    const fr = "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
 
-    function du() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      const ui = new Uint32Array(ii),
-        Ui = "undefined" !== typeof globalThis ? globalThis.crypto : void 0;
-      if (null === Ui || void 0 === Ui ? void 0 : Ui.getRandomValues) Ui.getRandomValues(ui);
+    function Kr() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      const rt = new Uint32Array(tt),
+        Bt = "undefined" !== typeof globalThis ? globalThis.crypto : void 0;
+      if (null === Bt || void 0 === Bt ? void 0 : Bt.getRandomValues) Bt.getRandomValues(rt);
       else
-        for (let Ri = 0; Ri < ii; Ri++) ui[Ri] = Math.floor(4294967296 * Math.random());
-      let ei = "";
-      for (let Ri = 0; Ri < ii; Ri++) ei += Yu[ui[Ri] % 59];
-      return ei
+        for (let St = 0; St < tt; St++) rt[St] = Math.floor(4294967296 * Math.random());
+      let kt = "";
+      for (let St = 0; St < tt; St++) kt += fr[rt[St] % 59];
+      return kt
     }
 
-    function su(ii, ui) {
-      if (ii === ui) return !0;
-      if (zi(ii, "number") && isNaN(ii)) return zi(ui, "number") && isNaN(ui);
-      const Ui = ni(ii),
-        ei = ni(ui);
-      if (Ui !== ei) return !1;
-      if (Ui && ei) {
-        const Ui = ii.length;
-        if (Ui !== ui.length) return !1;
-        for (let ei = Ui; 0 !== ei--;)
-          if (!su(ii[ei], ui[ei])) return !1;
+    function Zr(tt, rt) {
+      if (tt === rt) return !0;
+      if (ft(tt, "number") && isNaN(tt)) return ft(rt, "number") && isNaN(rt);
+      const Bt = mt(tt),
+        kt = mt(rt);
+      if (Bt !== kt) return !1;
+      if (Bt && kt) {
+        const Bt = tt.length;
+        if (Bt !== rt.length) return !1;
+        for (let kt = Bt; 0 !== kt--;)
+          if (!Zr(tt[kt], rt[kt])) return !1;
         return !0
       }
-      const Ri = ki(ii),
-        Wi = ki(ui);
-      if (Ri !== Wi) return !1;
-      if (ii && ui && Ri && Wi) {
-        const Ui = Object.keys(ii),
-          ei = Object.keys(ui);
-        if (Ui.length !== ei.length) return !1;
-        for (let ii of Ui)
-          if (!ei.includes(ii)) return !1;
-        for (let Ri of Ui)
-          if (!su(ii[Ri], ui[Ri])) return !1;
+      const St = ct(tt),
+        Nt = ct(rt);
+      if (St !== Nt) return !1;
+      if (tt && rt && St && Nt) {
+        const Bt = Object.keys(tt),
+          kt = Object.keys(rt);
+        if (Bt.length !== kt.length) return !1;
+        for (let tt of Bt)
+          if (!kt.includes(tt)) return !1;
+        for (let St of Bt)
+          if (!Zr(tt[St], rt[St])) return !1;
         return !0
       }
       return !1
     }
-    const Ou = "click",
-      tu = "navigation",
-      Tu = "view_changed",
-      qu = "session_start",
-      hu = "session_resume",
-      gu = "session_extend",
-      ru = "service_name_override",
-      ku = "route_change";
+    const Xr = "click",
+      Qr = "navigation",
+      wr = "view_changed",
+      hr = "session_start",
+      Or = "session_resume",
+      jr = "session_extend",
+      Pr = "service_name_override",
+      cr = "route_change";
 
-    function ju() {
+    function br() {
       let {
-        sessionId: ii,
-        started: ui,
-        lastActivity: Ui,
-        isSampled: ei = !0
-      } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}, Ri = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xi;
-      var Wi;
-      const mi = Zu(),
-        li = null === (Wi = Ri.config) || void 0 === Wi || null === (Wi = Wi.sessionTracking) || void 0 === Wi ? void 0 : Wi.generateSessionId;
-      return null == ii && (ii = "function" === typeof li ? li() : du()), {
-        sessionId: ii,
-        lastActivity: null !== Ui && void 0 !== Ui ? Ui : mi,
-        started: null !== ui && void 0 !== ui ? ui : mi,
-        isSampled: ei
+        sessionId: tt,
+        started: rt,
+        lastActivity: Bt,
+        isSampled: kt = !0
+      } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}, St = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : it;
+      var Nt;
+      const gt = Ur(),
+        Lt = null === (Nt = St.config) || void 0 === Nt || null === (Nt = Nt.sessionTracking) || void 0 === Nt ? void 0 : Nt.generateSessionId;
+      return null == tt && (tt = "function" === typeof Lt ? Lt() : Kr()), {
+        sessionId: tt,
+        lastActivity: null !== Bt && void 0 !== Bt ? Bt : gt,
+        started: null !== rt && void 0 !== rt ? rt : gt,
+        isSampled: kt
       }
     }
 
-    function nu(ii) {
-      if (null == ii) return !1;
-      const ui = Zu();
-      return ui - ii.started < 144e5 && ui - ii.lastActivity < mi
+    function mr(tt) {
+      if (null == tt) return !1;
+      const rt = Ur();
+      return rt - tt.started < 144e5 && rt - tt.lastActivity < gt
     }
 
-    function Vu(ii) {
+    function yr(tt) {
       let {
-        fetchUserSession: ui,
-        storeUserSession: Ui,
-        adoptSession: ei,
-        updateInterval: Ri = 0
-      } = ii, li = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xi, Gi = 0;
+        fetchUserSession: rt,
+        storeUserSession: Bt,
+        adoptSession: kt,
+        updateInterval: St = 0
+      } = tt, Lt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : it, Yt = 0;
       return function() {
         let {
-          forceSessionExtend: ii = !1,
-          refreshActivity: Ii = !0
+          forceSessionExtend: tt = !1,
+          refreshActivity: Dt = !0
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        var vi, Si;
-        if (!ui || !Ui) return;
-        const Pi = Zu();
-        if (!ii && Pi < Gi && Gi - Pi <= Ri) return;
-        const Di = li.config.sessionTracking,
-          Zi = null === Di || void 0 === Di ? void 0 : Di.persistent;
-        if (Zi && !Wu || !Zi && !mu) return;
-        const Xi = ui();
-        if (Gi = Math.min(Pi + Ri, (null !== (vi = null === Xi || void 0 === Xi ? void 0 : Xi.started) && void 0 !== vi ? vi : Pi) + Wi, (null !== (Si = null === Xi || void 0 === Xi ? void 0 : Xi.lastActivity) && void 0 !== Si ? Si : Pi) + mi), !1 === ii && nu(Xi)) {
-          var Qi;
-          Ii && Ui(Pu(Pu({}, Xi), {}, {
-            lastActivity: Pi
+        var dt, xt;
+        if (!rt || !Bt) return;
+        const nt = Ur();
+        if (!tt && nt < Yt && Yt - nt <= St) return;
+        const Ut = Lt.config.sessionTracking,
+          Mt = null === Ut || void 0 === Ut ? void 0 : Ut.persistent;
+        if (Mt && !Sr || !Mt && !Nr) return;
+        const it = rt();
+        if (Yt = Math.min(nt + St, (null !== (dt = null === it || void 0 === it ? void 0 : it.started) && void 0 !== dt ? dt : nt) + Nt, (null !== (xt = null === it || void 0 === it ? void 0 : it.lastActivity) && void 0 !== xt ? xt : nt) + gt), !1 === tt && mr(it)) {
+          var Wt;
+          Dt && Bt(xr(xr({}, it), {}, {
+            lastActivity: nt
           }));
-          const ii = null === (Qi = li.metas.value.session) || void 0 === Qi ? void 0 : Qi.id;
-          null != ei && null != Xi.sessionMeta && Xi.sessionId !== ii && ei(Xi.sessionMeta)
+          const tt = null === (Wt = Lt.metas.value.session) || void 0 === Wt ? void 0 : Wt.id;
+          null != kt && null != it.sessionMeta && it.sessionId !== tt && kt(it.sessionMeta)
         } else {
-          var zi, Yi, di;
-          let ii = Eu(ju({
-            isSampled: Du(li)
-          }, li), Xi, li);
-          Gi = Pi + Ri, Ui(ii), null === (zi = li.api) || void 0 === zi || zi.setSession(ii.sessionMeta), null === Di || void 0 === Di || null === (Yi = Di.onSessionChange) || void 0 === Yi || Yi.call(Di, null !== (di = null === Xi || void 0 === Xi ? void 0 : Xi.sessionMeta) && void 0 !== di ? di : null, ii.sessionMeta)
+          var ft, Kt, Zt;
+          let tt = pr(br({
+            isSampled: nr(Lt)
+          }, Lt), it, Lt);
+          Yt = nt + St, Bt(tt), null === (ft = Lt.api) || void 0 === ft || ft.setSession(tt.sessionMeta), null === Ut || void 0 === Ut || null === (Kt = Ut.onSessionChange) || void 0 === Kt || Kt.call(Ut, null !== (Zt = null === it || void 0 === it ? void 0 : it.sessionMeta) && void 0 !== Zt ? Zt : null, tt.sessionMeta)
         }
       }
     }
 
-    function Hu(ii) {
-      let ui, {
-          fetchUserSession: Ui,
-          storeUserSession: ei,
-          updateInterval: Ri = 0
-        } = ii,
-        Wi = 0;
-      return ii => {
-        const mi = Zu();
-        if (ii === ui && mi < Wi && Wi - mi <= Ri) return;
-        ui = ii, Wi = mi + Ri;
-        const li = Ui();
-        (null === li || void 0 === li ? void 0 : li.sessionId) === ii && nu(li) && ei(Pu(Pu({}, li), {}, {
-          lastActivity: mi
+    function Fr(tt) {
+      let rt, {
+          fetchUserSession: Bt,
+          storeUserSession: kt,
+          updateInterval: St = 0
+        } = tt,
+        Nt = 0;
+      return tt => {
+        const gt = Ur();
+        if (tt === rt && gt < Nt && Nt - gt <= St) return;
+        rt = tt, Nt = gt + St;
+        const Lt = Bt();
+        (null === Lt || void 0 === Lt ? void 0 : Lt.sessionId) === tt && mr(Lt) && kt(xr(xr({}, Lt), {}, {
+          lastActivity: gt
         }))
       }
     }
 
-    function Eu(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xi;
-      var ei, Ri, Wi, mi, li, Gi;
-      const Ii = Pu(Pu({}, ii), {}, {
+    function pr(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : it;
+      var kt, St, Nt, gt, Lt, Yt;
+      const Dt = xr(xr({}, tt), {}, {
           sessionMeta: {
-            id: ii.sessionId,
-            attributes: Nu(Pu(Pu(Pu({}, null === (ei = Ui.config.sessionTracking) || void 0 === ei || null === (ei = ei.session) || void 0 === ei ? void 0 : ei.attributes), null !== (Ri = null === (Wi = Ui.metas.value.session) || void 0 === Wi ? void 0 : Wi.attributes) && void 0 !== Ri ? Ri : {}), {}, {
-              isSampled: ii.isSampled.toString()
+            id: tt.sessionId,
+            attributes: sr(xr(xr(xr({}, null === (kt = Bt.config.sessionTracking) || void 0 === kt || null === (kt = kt.session) || void 0 === kt ? void 0 : kt.attributes), null !== (St = null === (Nt = Bt.metas.value.session) || void 0 === Nt ? void 0 : Nt.attributes) && void 0 !== St ? St : {}), {}, {
+              isSampled: tt.isSampled.toString()
             }))
           }
         }),
-        vi = null !== (mi = null === (li = Ui.metas.value.session) || void 0 === li ? void 0 : li.overrides) && void 0 !== mi ? mi : null === ui || void 0 === ui || null === (Gi = ui.sessionMeta) || void 0 === Gi ? void 0 : Gi.overrides;
-      Ji(vi) || (Ii.sessionMeta.overrides = vi);
-      const Si = null === ui || void 0 === ui ? void 0 : ui.sessionId;
-      return null != Si && (Ii.sessionMeta.attributes.previousSession = Si), Ii
+        dt = null !== (gt = null === (Lt = Bt.metas.value.session) || void 0 === Lt ? void 0 : Lt.overrides) && void 0 !== gt ? gt : null === rt || void 0 === rt || null === (Yt = rt.sessionMeta) || void 0 === Yt ? void 0 : Yt.overrides;
+      Ht(dt) || (Dt.sessionMeta.overrides = dt);
+      const xt = null === rt || void 0 === rt ? void 0 : rt.sessionId;
+      return null != xt && (Dt.sessionMeta.attributes.previousSession = xt), Dt
     }
 
-    function fu(ii) {
+    function ar(tt) {
       let {
-        fetchUserSession: ui,
-        storeUserSession: Ui
-      } = ii, ei = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xi, Ri = !1;
-      return function(ii) {
-        if (Ri) return;
-        const Wi = ii.session,
-          mi = ui();
-        let li = null === Wi || void 0 === Wi ? void 0 : Wi.id;
-        const Gi = null === Wi || void 0 === Wi ? void 0 : Wi.attributes,
-          Ii = null === Wi || void 0 === Wi ? void 0 : Wi.overrides,
-          vi = null === mi || void 0 === mi ? void 0 : mi.sessionMeta,
-          Si = null === vi || void 0 === vi ? void 0 : vi.overrides,
-          Pi = !!Ii && !su(Ii, Si),
-          Di = !!Gi && !su(Gi, null === vi || void 0 === vi ? void 0 : vi.attributes);
-        if (Wi && li !== (null === mi || void 0 === mi ? void 0 : mi.sessionId) || Di || Pi) {
-          var Zi, Xi;
-          const ii = null != mi && li === mi.sessionId,
-            ui = Eu(ii ? mi : ju({
-              sessionId: li,
-              isSampled: Du(ei)
-            }, ei), mi, ei),
-            Wi = null === mi || void 0 === mi || null === (Zi = mi.sessionMeta) || void 0 === Zi || null === (Zi = Zi.attributes) || void 0 === Zi ? void 0 : Zi.previousSession;
-          ii && null != Wi && Wi !== ui.sessionId && (ui.sessionMeta.attributes.previousSession = Wi), (null === (Xi = ui.sessionMeta.attributes) || void 0 === Xi ? void 0 : Xi.previousSession) === ui.sessionId && delete ui.sessionMeta.attributes.previousSession, Ui(ui),
-            function(ii, ui) {
-              let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-                ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-              var Ri, Wi, mi;
-              if (!ui) return;
-              const li = Ui.serviceName,
-                Gi = null !== (Ri = null !== (Wi = ei.serviceName) && void 0 !== Wi ? Wi : null === (mi = ii.metas.value.app) || void 0 === mi ? void 0 : mi.name) && void 0 !== Ri ? Ri : "";
-              li && li !== Gi && ii.api.pushEvent(ru, {
-                serviceName: li,
-                previousServiceName: Gi
+        fetchUserSession: rt,
+        storeUserSession: Bt
+      } = tt, kt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : it, St = !1;
+      return function(tt) {
+        if (St) return;
+        const Nt = tt.session,
+          gt = rt();
+        let Lt = null === Nt || void 0 === Nt ? void 0 : Nt.id;
+        const Yt = null === Nt || void 0 === Nt ? void 0 : Nt.attributes,
+          Dt = null === Nt || void 0 === Nt ? void 0 : Nt.overrides,
+          dt = null === gt || void 0 === gt ? void 0 : gt.sessionMeta,
+          xt = null === dt || void 0 === dt ? void 0 : dt.overrides,
+          nt = !!Dt && !Zr(Dt, xt),
+          Ut = !!Yt && !Zr(Yt, null === dt || void 0 === dt ? void 0 : dt.attributes);
+        if (Nt && Lt !== (null === gt || void 0 === gt ? void 0 : gt.sessionId) || Ut || nt) {
+          var Mt, it;
+          const tt = null != gt && Lt === gt.sessionId,
+            rt = pr(tt ? gt : br({
+              sessionId: Lt,
+              isSampled: nr(kt)
+            }, kt), gt, kt),
+            Nt = null === gt || void 0 === gt || null === (Mt = gt.sessionMeta) || void 0 === Mt || null === (Mt = Mt.attributes) || void 0 === Mt ? void 0 : Mt.previousSession;
+          tt && null != Nt && Nt !== rt.sessionId && (rt.sessionMeta.attributes.previousSession = Nt), (null === (it = rt.sessionMeta.attributes) || void 0 === it ? void 0 : it.previousSession) === rt.sessionId && delete rt.sessionMeta.attributes.previousSession, Bt(rt),
+            function(tt, rt) {
+              let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+                kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+              var St, Nt, gt;
+              if (!rt) return;
+              const Lt = Bt.serviceName,
+                Yt = null !== (St = null !== (Nt = kt.serviceName) && void 0 !== Nt ? Nt : null === (gt = tt.metas.value.app) || void 0 === gt ? void 0 : gt.name) && void 0 !== St ? St : "";
+              Lt && Lt !== Yt && tt.api.pushEvent(Pr, {
+                serviceName: Lt,
+                previousServiceName: Yt
               })
-            }(ei, Pi, Ii, Si), Ri = !0;
+            }(kt, nt, Dt, xt), St = !0;
           try {
-            ei.api.setSession(ui.sessionMeta)
+            kt.api.setSession(rt.sessionMeta)
           } finally {
-            Ri = !1
+            St = !1
           }
         }
       }
     }
 
-    function Nu(ii) {
-      const ui = {};
-      for (const Ui of Object.keys(ii)) {
-        const ei = ii[Ui];
-        void 0 !== ei && (ui[Ui] = ei)
+    function sr(tt) {
+      const rt = {};
+      for (const Bt of Object.keys(tt)) {
+        const kt = tt[Bt];
+        void 0 !== kt && (rt[Bt] = kt)
       }
-      return ui
+      return rt
     }
 
-    function yu() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return JSON.stringify(null !== ii && void 0 !== ii ? ii : {}, function() {
-        const ii = new WeakSet;
-        return function(ui, Ui) {
-          if (ki(Ui) && null !== Ui) {
-            if (ii.has(Ui)) return null;
-            ii.add(Ui)
+    function Cr() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      return JSON.stringify(null !== tt && void 0 !== tt ? tt : {}, function() {
+        const tt = new WeakSet;
+        return function(rt, Bt) {
+          if (ct(Bt) && null !== Bt) {
+            if (tt.has(Bt)) return null;
+            tt.add(Bt)
           }
-          return Ui
+          return Bt
         }
       }())
     }
 
-    function Ku() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const ui = {};
-      for (const [Ui, ei] of Object.entries(ii)) ui[Ui] = ki(ei) && null !== ei ? yu(ei) : String(ei);
-      return ui
+    function Vr() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const rt = {};
+      for (const [Bt, kt] of Object.entries(tt)) rt[Bt] = ct(kt) && null !== kt ? Cr(kt) : String(kt);
+      return rt
     }
-    var cu = class ii {
+    var Tr = class tt {
       constructor() {
-        var ui = this;
-        let Ui = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xi;
-        this.context = Ui, this.adopting = !1, this.isAdopting = () => this.adopting, this.adoptSession = ii => {
+        var rt = this;
+        let Bt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : it;
+        this.context = Bt, this.adopting = !1, this.isAdopting = () => this.adopting, this.adoptSession = tt => {
           this.adopting = !0;
           try {
-            var ui;
-            null === (ui = this.context.api) || void 0 === ui || ui.setSession(ii)
+            var rt;
+            null === (rt = this.context.api) || void 0 === rt || rt.setSession(tt)
           } finally {
             this.adopting = !1
           }
         }, this.updateSession = function() {
           let {
-            refreshActivity: ii = !0
+            refreshActivity: tt = !0
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return ui.updateUserSession({
-            refreshActivity: ii
+          return rt.updateUserSession({
+            refreshActivity: tt
           })
-        }, this.recordActivity = Hu({
-          fetchUserSession: ii.fetchUserSession,
-          storeUserSession: ii.storeUserSession,
-          updateInterval: li
-        }), this.updateUserSession = Vu({
-          fetchUserSession: ii.fetchUserSession,
-          storeUserSession: ii.storeUserSession,
+        }, this.recordActivity = Fr({
+          fetchUserSession: tt.fetchUserSession,
+          storeUserSession: tt.storeUserSession,
+          updateInterval: Lt
+        }), this.updateUserSession = yr({
+          fetchUserSession: tt.fetchUserSession,
+          storeUserSession: tt.storeUserSession,
           adoptSession: this.adoptSession,
-          updateInterval: li
-        }, Ui), this.init()
+          updateInterval: Lt
+        }, Bt), this.init()
       }
       static removeUserSession() {
-        Ru(Ri, ii.storageTypeLocal)
+        kr(St, tt.storageTypeLocal)
       }
-      static storeUserSession(ui) {
-        eu(Ri, yu(ui), ii.storageTypeLocal)
+      static storeUserSession(rt) {
+        Br(St, Cr(rt), tt.storageTypeLocal)
       }
       static fetchUserSession() {
-        const ui = Uu(Ri, ii.storageTypeLocal);
-        return ui ? JSON.parse(ui) : null
+        const rt = rr(St, tt.storageTypeLocal);
+        return rt ? JSON.parse(rt) : null
       }
       init() {
         document.addEventListener("visibilitychange", (() => {
           if ("visible" === document.visibilityState) {
-            var ii;
+            var tt;
             this.updateSession({
               refreshActivity: !1
             });
-            const ui = null === (ii = this.context.api) || void 0 === ii || null === (ii = ii.getSession()) || void 0 === ii ? void 0 : ii.id;
-            ui && this.recordActivity(ui)
+            const rt = null === (tt = this.context.api) || void 0 === tt || null === (tt = tt.getSession()) || void 0 === tt ? void 0 : tt.id;
+            rt && this.recordActivity(rt)
           }
-        })), this.context.metas.addListener(fu({
-          fetchUserSession: ii.fetchUserSession,
-          storeUserSession: ii.storeUserSession
+        })), this.context.metas.addListener(ar({
+          fetchUserSession: tt.fetchUserSession,
+          storeUserSession: tt.storeUserSession
         }, this.context))
       }
     };
-    cu.storageTypeLocal = iu;
-    var ou = class ii {
+    Tr.storageTypeLocal = Et;
+    var ur = class tt {
       constructor() {
-        var ui = this;
-        let Ui = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xi;
-        this.context = Ui, this.isAdopting = () => !1, this.updateSession = function() {
+        var rt = this;
+        let Bt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : it;
+        this.context = Bt, this.isAdopting = () => !1, this.updateSession = function() {
           let {
-            refreshActivity: ii = !0
+            refreshActivity: tt = !0
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return ui.updateUserSession({
-            refreshActivity: ii
+          return rt.updateUserSession({
+            refreshActivity: tt
           })
-        }, this.recordActivity = Hu({
-          fetchUserSession: ii.fetchUserSession,
-          storeUserSession: ii.storeUserSession,
-          updateInterval: li
-        }), this.updateUserSession = Vu({
-          fetchUserSession: ii.fetchUserSession,
-          storeUserSession: ii.storeUserSession,
-          updateInterval: li
-        }, Ui), this.init()
+        }, this.recordActivity = Fr({
+          fetchUserSession: tt.fetchUserSession,
+          storeUserSession: tt.storeUserSession,
+          updateInterval: Lt
+        }), this.updateUserSession = yr({
+          fetchUserSession: tt.fetchUserSession,
+          storeUserSession: tt.storeUserSession,
+          updateInterval: Lt
+        }, Bt), this.init()
       }
       static removeUserSession() {
-        Ru(Ri, ii.storageTypeSession)
+        kr(St, tt.storageTypeSession)
       }
-      static storeUserSession(ui) {
-        eu(Ri, yu(ui), ii.storageTypeSession)
+      static storeUserSession(rt) {
+        Br(St, Cr(rt), tt.storageTypeSession)
       }
       static fetchUserSession() {
-        const ui = Uu(Ri, ii.storageTypeSession);
-        return ui ? JSON.parse(ui) : null
+        const rt = rr(St, tt.storageTypeSession);
+        return rt ? JSON.parse(rt) : null
       }
       init() {
         document.addEventListener("visibilitychange", (() => {
           if ("visible" === document.visibilityState) {
-            var ii;
+            var tt;
             this.updateSession({
               refreshActivity: !1
             });
-            const ui = null === (ii = this.context.api) || void 0 === ii || null === (ii = ii.getSession()) || void 0 === ii ? void 0 : ii.id;
-            ui && this.recordActivity(ui)
+            const rt = null === (tt = this.context.api) || void 0 === tt || null === (tt = tt.getSession()) || void 0 === tt ? void 0 : tt.id;
+            rt && this.recordActivity(rt)
           }
-        })), this.context.metas.addListener(fu({
-          fetchUserSession: ii.fetchUserSession,
-          storeUserSession: ii.storeUserSession
+        })), this.context.metas.addListener(ar({
+          fetchUserSession: tt.fetchUserSession,
+          storeUserSession: tt.storeUserSession
         }, this.context))
       }
     };
-    ou.storageTypeSession = Ci;
-    const Fu = new WeakMap;
+    ur.storageTypeSession = Rt;
+    const Jr = new WeakMap;
 
-    function xu(ii) {
-      let ui = Fu.get(ii);
-      if (!ui) {
-        let Ui = [],
-          ei = [];
-        ui = {
-          addSessionUpdateListener: ii => {
-            Ui.push(ii)
+    function Ar(tt) {
+      let rt = Jr.get(tt);
+      if (!rt) {
+        let Bt = [],
+          kt = [];
+        rt = {
+          addSessionUpdateListener: tt => {
+            Bt.push(tt)
           },
-          removeSessionUpdateListener: ii => {
-            Ui = Ui.filter((ui => ui !== ii))
+          removeSessionUpdateListener: tt => {
+            Bt = Bt.filter((rt => rt !== tt))
           },
-          notifySessionUpdate: ii => {
-            Ui.forEach((ui => ui(ii)))
+          notifySessionUpdate: tt => {
+            Bt.forEach((rt => rt(tt)))
           },
-          shouldCapture: () => ei.every((ii => ii())),
-          addCaptureFilter: ii => {
-            ei.push(ii)
+          shouldCapture: () => kt.every((tt => tt())),
+          addCaptureFilter: tt => {
+            kt.push(tt)
           },
-          removeCaptureFilter: ii => {
-            ei = ei.filter((ui => ui !== ii))
+          removeCaptureFilter: tt => {
+            kt = kt.filter((rt => rt !== tt))
           }
-        }, Fu.set(ii, ui)
+        }, Jr.set(tt, rt)
       }
-      return ui
+      return rt
     }
-    var au = class {
-      constructor(ii, ui, Ui) {
-        this.metas = ii, this.transports = ui, this.onActivate = Ui, this.waiting = !1, this.shouldCapture = () => !document.prerendering, this.discard = () => null, this.recordUpdate = ii => {
-          var ui, Ui, ei;
-          const Ri = this.pending;
-          var Wi, mi;
-          if ("overrides" === ii.type) return void(this.pending = {
-            reset: null !== (Wi = null === Ri || void 0 === Ri ? void 0 : Ri.reset) && void 0 !== Wi && Wi,
-            inheritOverrides: null === (mi = null === Ri || void 0 === Ri ? void 0 : Ri.inheritOverrides) || void 0 === mi || mi,
-            session: Pu(Pu({}, null === Ri || void 0 === Ri ? void 0 : Ri.session), {}, {
-              overrides: Pu(Pu({}, null === Ri || void 0 === Ri ? void 0 : Ri.session.overrides), ii.overrides)
+    var qr = class {
+      constructor(tt, rt, Bt) {
+        this.metas = tt, this.transports = rt, this.onActivate = Bt, this.waiting = !1, this.shouldCapture = () => !document.prerendering, this.discard = () => null, this.recordUpdate = tt => {
+          var rt, Bt, kt;
+          const St = this.pending;
+          var Nt, gt;
+          if ("overrides" === tt.type) return void(this.pending = {
+            reset: null !== (Nt = null === St || void 0 === St ? void 0 : St.reset) && void 0 !== Nt && Nt,
+            inheritOverrides: null === (gt = null === St || void 0 === St ? void 0 : St.inheritOverrides) || void 0 === gt || gt,
+            session: xr(xr({}, null === St || void 0 === St ? void 0 : St.session), {}, {
+              overrides: xr(xr({}, null === St || void 0 === St ? void 0 : St.session.overrides), tt.overrides)
             })
           });
-          const li = ii.session,
-            Gi = Ji(li) || null != li && "id" in li && !li.id,
-            Ii = null !== (ui = null === li || void 0 === li ? void 0 : li.overrides) && void 0 !== ui ? ui : null === Ri || void 0 === Ri ? void 0 : Ri.session.overrides;
+          const Lt = tt.session,
+            Yt = Ht(Lt) || null != Lt && "id" in Lt && !Lt.id,
+            Dt = null !== (rt = null === Lt || void 0 === Lt ? void 0 : Lt.overrides) && void 0 !== rt ? rt : null === St || void 0 === St ? void 0 : St.session.overrides;
           this.pending = {
-            reset: Gi || !(null === li || void 0 === li ? void 0 : li.id) && null !== (Ui = null === Ri || void 0 === Ri ? void 0 : Ri.reset) && void 0 !== Ui && Ui,
-            inheritOverrides: !(!ii.overrides && void 0 !== (null === li || void 0 === li ? void 0 : li.overrides)) && (null === (ei = null === Ri || void 0 === Ri ? void 0 : Ri.inheritOverrides) || void 0 === ei || ei),
+            reset: Yt || !(null === Lt || void 0 === Lt ? void 0 : Lt.id) && null !== (Bt = null === St || void 0 === St ? void 0 : St.reset) && void 0 !== Bt && Bt,
+            inheritOverrides: !(!tt.overrides && void 0 !== (null === Lt || void 0 === Lt ? void 0 : Lt.overrides)) && (null === (kt = null === St || void 0 === St ? void 0 : St.inheritOverrides) || void 0 === kt || kt),
             session: {
-              id: null === li || void 0 === li ? void 0 : li.id,
-              attributes: (null === li || void 0 === li ? void 0 : li.attributes) && Pu({}, li.attributes),
-              overrides: ii.overrides ? Pu(Pu({}, null === Ri || void 0 === Ri ? void 0 : Ri.session.overrides), ii.overrides) : Ii && Pu({}, Ii)
+              id: null === Lt || void 0 === Lt ? void 0 : Lt.id,
+              attributes: (null === Lt || void 0 === Lt ? void 0 : Lt.attributes) && xr({}, Lt.attributes),
+              overrides: tt.overrides ? xr(xr({}, null === St || void 0 === St ? void 0 : St.session.overrides), tt.overrides) : Dt && xr({}, Dt)
             }
           }
         }, this.activate = () => {
@@ -753,553 +753,553 @@ export const modules = {
         }
       }
       initialize() {
-        var ii, ui;
-        this.waiting = !0, xu(this.metas).addSessionUpdateListener(this.recordUpdate), xu(this.metas).addCaptureFilter(this.shouldCapture), this.transports.addBeforeSendHooks(this.discard), document.addEventListener("prerenderingchange", this.activate), null === (ii = (ui = this.metas).addCaptureListener) || void 0 === ii || ii.call(ui, this.activate), this.activate()
+        var tt, rt;
+        this.waiting = !0, Ar(this.metas).addSessionUpdateListener(this.recordUpdate), Ar(this.metas).addCaptureFilter(this.shouldCapture), this.transports.addBeforeSendHooks(this.discard), document.addEventListener("prerenderingchange", this.activate), null === (tt = (rt = this.metas).addCaptureListener) || void 0 === tt || tt.call(rt, this.activate), this.activate()
       }
       destroy() {
-        var ii, ui;
-        this.waiting = !1, document.removeEventListener("prerenderingchange", this.activate), xu(this.metas).removeSessionUpdateListener(this.recordUpdate), null === (ii = (ui = this.metas).removeCaptureListener) || void 0 === ii || ii.call(ui, this.activate), xu(this.metas).removeCaptureFilter(this.shouldCapture), this.transports.removeBeforeSendHooks(this.discard)
+        var tt, rt;
+        this.waiting = !1, document.removeEventListener("prerenderingchange", this.activate), Ar(this.metas).removeSessionUpdateListener(this.recordUpdate), null === (tt = (rt = this.metas).removeCaptureListener) || void 0 === tt || tt.call(rt, this.activate), Ar(this.metas).removeCaptureFilter(this.shouldCapture), this.transports.removeBeforeSendHooks(this.discard)
       }
     };
 
-    function Au(ii) {
-      return (null === ii || void 0 === ii ? void 0 : ii.persistent) ? cu : ou
+    function zr(tt) {
+      return (null === tt || void 0 === tt ? void 0 : tt.persistent) ? Tr : ur
     }
 
-    function Mu() {}
-    let bu = function(ii) {
-      return ii[ii.OFF = 0] = "OFF", ii[ii.ERROR = 1] = "ERROR", ii[ii.WARN = 2] = "WARN", ii[ii.INFO = 3] = "INFO", ii[ii.VERBOSE = 4] = "VERBOSE", ii
+    function lr() {}
+    let or = function(tt) {
+      return tt[tt.OFF = 0] = "OFF", tt[tt.ERROR = 1] = "ERROR", tt[tt.WARN = 2] = "WARN", tt[tt.INFO = 3] = "INFO", tt[tt.VERBOSE = 4] = "VERBOSE", tt
     }({});
-    const Ju = {
-        debug: Mu,
-        error: Mu,
-        info: Mu,
+    const er = {
+        debug: lr,
+        error: lr,
+        info: lr,
         prefix: "Faro",
-        warn: Mu
+        warn: lr
       },
-      wu = 1;
+      Hr = 1;
 
-    function Bu(ii) {
-      return Bu = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ii) {
-        return typeof ii
-      } : function(ii) {
-        return ii && "function" == typeof Symbol && ii.constructor === Symbol && ii !== Symbol.prototype ? "symbol" : typeof ii
-      }, Bu(ii)
+    function vr(tt) {
+      return vr = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(tt) {
+        return typeof tt
+      } : function(tt) {
+        return tt && "function" == typeof Symbol && tt.constructor === Symbol && tt !== Symbol.prototype ? "symbol" : typeof tt
+      }, vr(tt)
     }
 
-    function pu(ii) {
-      var ui = function(ii, ui) {
-        if ("object" != Bu(ii) || !ii) return ii;
-        var Ui = ii[Symbol.toPrimitive];
-        if (void 0 !== Ui) {
-          var ei = Ui.call(ii, ui || "default");
-          if ("object" != Bu(ei)) return ei;
+    function Ir(tt) {
+      var rt = function(tt, rt) {
+        if ("object" != vr(tt) || !tt) return tt;
+        var Bt = tt[Symbol.toPrimitive];
+        if (void 0 !== Bt) {
+          var kt = Bt.call(tt, rt || "default");
+          if ("object" != vr(kt)) return kt;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === ui ? String : Number)(ii)
-      }(ii, "string");
-      return "symbol" == Bu(ui) ? ui : ui + ""
+        return ("string" === rt ? String : Number)(tt)
+      }(tt, "string");
+      return "symbol" == vr(rt) ? rt : rt + ""
     }
 
-    function Lu(ii, ui, Ui) {
-      return (ui = pu(ui)) in ii ? Object.defineProperty(ii, ui, {
-        value: Ui,
+    function Gr(tt, rt, Bt) {
+      return (rt = Ir(rt)) in tt ? Object.defineProperty(tt, rt, {
+        value: Bt,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : ii[ui] = Ui, ii
+      }) : tt[rt] = Bt, tt
     }
 
-    function Cu(ii, ui) {
-      var Ui = Object.keys(ii);
+    function Rr(tt, rt) {
+      var Bt = Object.keys(tt);
       if (Object.getOwnPropertySymbols) {
-        var ei = Object.getOwnPropertySymbols(ii);
-        ui && (ei = ei.filter((function(ui) {
-          return Object.getOwnPropertyDescriptor(ii, ui).enumerable
-        }))), Ui.push.apply(Ui, ei)
+        var kt = Object.getOwnPropertySymbols(tt);
+        rt && (kt = kt.filter((function(rt) {
+          return Object.getOwnPropertyDescriptor(tt, rt).enumerable
+        }))), Bt.push.apply(Bt, kt)
       }
-      return Ui
+      return Bt
     }
 
-    function iU(ii) {
-      for (var ui = 1; ui < arguments.length; ui++) {
-        var Ui = null != arguments[ui] ? arguments[ui] : {};
-        ui % 2 ? Cu(Object(Ui), !0).forEach((function(ui) {
-          Lu(ii, ui, Ui[ui])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(ii, Object.getOwnPropertyDescriptors(Ui)) : Cu(Object(Ui)).forEach((function(ui) {
-          Object.defineProperty(ii, ui, Object.getOwnPropertyDescriptor(Ui, ui))
+    function Er(tt) {
+      for (var rt = 1; rt < arguments.length; rt++) {
+        var Bt = null != arguments[rt] ? arguments[rt] : {};
+        rt % 2 ? Rr(Object(Bt), !0).forEach((function(rt) {
+          Gr(tt, rt, Bt[rt])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(tt, Object.getOwnPropertyDescriptors(Bt)) : Rr(Object(Bt)).forEach((function(rt) {
+          Object.defineProperty(tt, rt, Object.getOwnPropertyDescriptor(Bt, rt))
         }))
       }
-      return ii
+      return tt
     }
-    const uU = iU({}, console);
-    var UU = class {
+    const tB = Er({}, console);
+    var rB = class {
         constructor() {
-          this.unpatchedConsole = uU, this.internalLogger = Ju, this.config = {}, this.metas = {}
+          this.unpatchedConsole = tB, this.internalLogger = er, this.config = {}, this.metas = {}
         }
         logDebug() {
-          for (var ii = arguments.length, ui = new Array(ii), Ui = 0; Ui < ii; Ui++) ui[Ui] = arguments[Ui];
-          this.internalLogger.debug(`${this.name}\n`, ...ui)
+          for (var tt = arguments.length, rt = new Array(tt), Bt = 0; Bt < tt; Bt++) rt[Bt] = arguments[Bt];
+          this.internalLogger.debug(`${this.name}\n`, ...rt)
         }
         logInfo() {
-          for (var ii = arguments.length, ui = new Array(ii), Ui = 0; Ui < ii; Ui++) ui[Ui] = arguments[Ui];
-          this.internalLogger.info(`${this.name}\n`, ...ui)
+          for (var tt = arguments.length, rt = new Array(tt), Bt = 0; Bt < tt; Bt++) rt[Bt] = arguments[Bt];
+          this.internalLogger.info(`${this.name}\n`, ...rt)
         }
         logWarn() {
-          for (var ii = arguments.length, ui = new Array(ii), Ui = 0; Ui < ii; Ui++) ui[Ui] = arguments[Ui];
-          this.internalLogger.warn(`${this.name}\n`, ...ui)
+          for (var tt = arguments.length, rt = new Array(tt), Bt = 0; Bt < tt; Bt++) rt[Bt] = arguments[Bt];
+          this.internalLogger.warn(`${this.name}\n`, ...rt)
         }
         logError() {
-          for (var ii = arguments.length, ui = new Array(ii), Ui = 0; Ui < ii; Ui++) ui[Ui] = arguments[Ui];
-          this.internalLogger.error(`${this.name}\n`, ...ui)
+          for (var tt = arguments.length, rt = new Array(tt), Bt = 0; Bt < tt; Bt++) rt[Bt] = arguments[Bt];
+          this.internalLogger.error(`${this.name}\n`, ...rt)
         }
       },
-      eU = class extends UU {
+      BB = class extends rB {
         constructor() {
           super(...arguments), this.api = {}, this.transports = {}
         }
       };
-    const RU = "2.12.1";
-    var WU = class extends eU {
+    const kB = "2.12.1";
+    var SB = class extends BB {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-session", this.version = RU, this.isAdoptingSession = () => !1
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-session", this.version = kB, this.isAdoptingSession = () => !1
       }
-      sendSessionStartEvent(ii) {
-        var ui;
-        const Ui = ii.session;
-        if (Ui && Ui.id !== (null === (ui = this.notifiedSession) || void 0 === ui ? void 0 : ui.id)) {
-          var ei;
-          if (this.isAdoptingSession()) return void(this.notifiedSession = Ui);
-          if (this.notifiedSession && this.notifiedSession.id === (null === (ei = Ui.attributes) || void 0 === ei ? void 0 : ei.previousSession)) return this.api.pushEvent(gu, {}, void 0, {
+      sendSessionStartEvent(tt) {
+        var rt;
+        const Bt = tt.session;
+        if (Bt && Bt.id !== (null === (rt = this.notifiedSession) || void 0 === rt ? void 0 : rt.id)) {
+          var kt;
+          if (this.isAdoptingSession()) return void(this.notifiedSession = Bt);
+          if (this.notifiedSession && this.notifiedSession.id === (null === (kt = Bt.attributes) || void 0 === kt ? void 0 : kt.previousSession)) return this.api.pushEvent(jr, {}, void 0, {
             skipDedupe: !0
-          }), void(this.notifiedSession = Ui);
-          this.notifiedSession = Ui, this.api.pushEvent(qu, {}, void 0, {
+          }), void(this.notifiedSession = Bt);
+          this.notifiedSession = Bt, this.api.pushEvent(hr, {}, void 0, {
             skipDedupe: !0
           })
         }
       }
-      createInitialSession(ii, ui, Ui) {
-        const ei = null === Ui || void 0 === Ui ? void 0 : Ui.session;
-        let Ri, Wi, mi = ii.fetchUserSession();
-        if (ui.persistent && ui.maxSessionPersistenceTime && mi) {
-          const ii = Zu();
-          mi.lastActivity < ii - ui.maxSessionPersistenceTime && (cu.removeUserSession(), mi = null)
+      createInitialSession(tt, rt, Bt) {
+        const kt = null === Bt || void 0 === Bt ? void 0 : Bt.session;
+        let St, Nt, gt = tt.fetchUserSession();
+        if (rt.persistent && rt.maxSessionPersistenceTime && gt) {
+          const tt = Ur();
+          gt.lastActivity < tt - rt.maxSessionPersistenceTime && (Tr.removeUserSession(), gt = null)
         }
-        const li = nu(mi);
-        if ((null === Ui || void 0 === Ui ? void 0 : Ui.reset) || !li || (null === ei || void 0 === ei ? void 0 : ei.id) && ei.id !== (null === mi || void 0 === mi ? void 0 : mi.sessionId)) {
-          var Gi, Ii, vi, Si, Pi, Di;
-          Wi = ju({
-            sessionId: (null === Ui || void 0 === Ui ? void 0 : Ui.reset) ? void 0 : null !== (Gi = null === ei || void 0 === ei ? void 0 : ei.id) && void 0 !== Gi ? Gi : null === (Ii = ui.session) || void 0 === Ii ? void 0 : Ii.id,
-            isSampled: Du(this)
+        const Lt = mr(gt);
+        if ((null === Bt || void 0 === Bt ? void 0 : Bt.reset) || !Lt || (null === kt || void 0 === kt ? void 0 : kt.id) && kt.id !== (null === gt || void 0 === gt ? void 0 : gt.sessionId)) {
+          var Yt, Dt, dt, xt, nt, Ut;
+          Nt = br({
+            sessionId: (null === Bt || void 0 === Bt ? void 0 : Bt.reset) ? void 0 : null !== (Yt = null === kt || void 0 === kt ? void 0 : kt.id) && void 0 !== Yt ? Yt : null === (Dt = rt.session) || void 0 === Dt ? void 0 : Dt.id,
+            isSampled: nr(this)
           }, this);
-          const ii = Wi.sessionId,
-            Zi = Ui && li ? null === mi || void 0 === mi || null === (vi = mi.sessionMeta) || void 0 === vi ? void 0 : vi.overrides : void 0,
-            Xi = Zi ? Pu(Pu({}, null === (Si = ui.session) || void 0 === Si ? void 0 : Si.overrides), Zi) : null === (Pi = ui.session) || void 0 === Pi ? void 0 : Pi.overrides;
-          Wi.sessionMeta = Pu({
-            id: ii,
-            attributes: Pu({
-              isSampled: Wi.isSampled.toString()
-            }, null === (Di = ui.session) || void 0 === Di ? void 0 : Di.attributes)
-          }, Xi ? {
-            overrides: Xi
-          } : {}), Ri = qu
+          const tt = Nt.sessionId,
+            Mt = Bt && Lt ? null === gt || void 0 === gt || null === (dt = gt.sessionMeta) || void 0 === dt ? void 0 : dt.overrides : void 0,
+            it = Mt ? xr(xr({}, null === (xt = rt.session) || void 0 === xt ? void 0 : xt.overrides), Mt) : null === (nt = rt.session) || void 0 === nt ? void 0 : nt.overrides;
+          Nt.sessionMeta = xr({
+            id: tt,
+            attributes: xr({
+              isSampled: Nt.isSampled.toString()
+            }, null === (Ut = rt.session) || void 0 === Ut ? void 0 : Ut.attributes)
+          }, it ? {
+            overrides: it
+          } : {}), St = hr
         } else {
-          var Zi, Xi;
-          const ii = null === mi || void 0 === mi ? void 0 : mi.sessionId;
-          Wi = ju({
-            sessionId: ii,
-            isSampled: mi.isSampled || !1,
-            started: null === mi || void 0 === mi ? void 0 : mi.started
+          var Mt, it;
+          const tt = null === gt || void 0 === gt ? void 0 : gt.sessionId;
+          Nt = br({
+            sessionId: tt,
+            isSampled: gt.isSampled || !1,
+            started: null === gt || void 0 === gt ? void 0 : gt.started
           }, this);
-          const Ui = null === mi || void 0 === mi ? void 0 : mi.sessionMeta,
-            ei = Pu(Pu({}, null === (Zi = ui.session) || void 0 === Zi ? void 0 : Zi.overrides), null === Ui || void 0 === Ui ? void 0 : Ui.overrides);
-          Wi.sessionMeta = Pu(Pu({}, ui.session), {}, {
-            id: ii,
-            attributes: Pu(Pu(Pu({}, null === (Xi = ui.session) || void 0 === Xi ? void 0 : Xi.attributes), null === Ui || void 0 === Ui ? void 0 : Ui.attributes), {}, {
-              isSampled: Wi.isSampled.toString()
+          const Bt = null === gt || void 0 === gt ? void 0 : gt.sessionMeta,
+            kt = xr(xr({}, null === (Mt = rt.session) || void 0 === Mt ? void 0 : Mt.overrides), null === Bt || void 0 === Bt ? void 0 : Bt.overrides);
+          Nt.sessionMeta = xr(xr({}, rt.session), {}, {
+            id: tt,
+            attributes: xr(xr(xr({}, null === (it = rt.session) || void 0 === it ? void 0 : it.attributes), null === Bt || void 0 === Bt ? void 0 : Bt.attributes), {}, {
+              isSampled: Nt.isSampled.toString()
             }),
-            overrides: ei
-          }), Ri = hu
+            overrides: kt
+          }), St = Or
         }
-        var Qi;
-        if (ei && (Wi.sessionMeta = Pu(Pu({}, Wi.sessionMeta), {}, {
-            attributes: Pu(Pu(Pu({}, null === (Qi = Wi.sessionMeta) || void 0 === Qi ? void 0 : Qi.attributes), ei.attributes), {}, {
-              isSampled: Wi.isSampled.toString()
+        var Wt;
+        if (kt && (Nt.sessionMeta = xr(xr({}, Nt.sessionMeta), {}, {
+            attributes: xr(xr(xr({}, null === (Wt = Nt.sessionMeta) || void 0 === Wt ? void 0 : Wt.attributes), kt.attributes), {}, {
+              isSampled: Nt.isSampled.toString()
             })
-          }), ei.overrides)) {
-          const ii = (null === Ui || void 0 === Ui ? void 0 : Ui.inheritOverrides) ? Pu(Pu({}, Wi.sessionMeta.overrides), ei.overrides) : ei.overrides;
-          Object.keys(ii).length > 0 ? Wi.sessionMeta.overrides = ii : delete Wi.sessionMeta.overrides
+          }), kt.overrides)) {
+          const tt = (null === Bt || void 0 === Bt ? void 0 : Bt.inheritOverrides) ? xr(xr({}, Nt.sessionMeta.overrides), kt.overrides) : kt.overrides;
+          Object.keys(tt).length > 0 ? Nt.sessionMeta.overrides = tt : delete Nt.sessionMeta.overrides
         }
         return {
-          initialSession: Wi,
-          lifecycleType: Ri
+          initialSession: Nt,
+          lifecycleType: St
         }
       }
-      registerBeforeSendHook(ii) {
-        var ui;
-        this.beforeSendHook = ui => {
-          var Ui, ei;
-          const Ri = null === (Ui = ui.meta.session) || void 0 === Ui ? void 0 : Ui.id;
-          Ri && !this.transports.isPaused() && ii(Ri);
-          const Wi = null === (ei = ui.meta.session) || void 0 === ei ? void 0 : ei.attributes;
-          if (Wi && "true" === (null === Wi || void 0 === Wi ? void 0 : Wi.isSampled)) {
-            var mi;
-            let ii = JSON.parse(JSON.stringify(ui));
-            const Ui = null === (mi = ii.meta.session) || void 0 === mi ? void 0 : mi.attributes;
-            var li;
-            if (null === Ui || void 0 === Ui || delete Ui.isSampled, 0 === Object.keys(null !== Ui && void 0 !== Ui ? Ui : {}).length) null === (li = ii.meta.session) || void 0 === li || delete li.attributes;
-            return ii
+      registerBeforeSendHook(tt) {
+        var rt;
+        this.beforeSendHook = rt => {
+          var Bt, kt;
+          const St = null === (Bt = rt.meta.session) || void 0 === Bt ? void 0 : Bt.id;
+          St && !this.transports.isPaused() && tt(St);
+          const Nt = null === (kt = rt.meta.session) || void 0 === kt ? void 0 : kt.attributes;
+          if (Nt && "true" === (null === Nt || void 0 === Nt ? void 0 : Nt.isSampled)) {
+            var gt;
+            let tt = JSON.parse(JSON.stringify(rt));
+            const Bt = null === (gt = tt.meta.session) || void 0 === gt ? void 0 : gt.attributes;
+            var Lt;
+            if (null === Bt || void 0 === Bt || delete Bt.isSampled, 0 === Object.keys(null !== Bt && void 0 !== Bt ? Bt : {}).length) null === (Lt = tt.meta.session) || void 0 === Lt || delete Lt.attributes;
+            return tt
           }
           return null
-        }, null === (ui = this.transports) || void 0 === ui || ui.addBeforeSendHooks(this.beforeSendHook)
+        }, null === (rt = this.transports) || void 0 === rt || rt.addBeforeSendHooks(this.beforeSendHook)
       }
       initialize() {
-        var ii;
+        var tt;
         this.logDebug("init session instrumentation");
-        const ui = document.prerendering;
-        var Ui;
-        if ((null === (ii = this.config.sessionTracking) || void 0 === ii ? void 0 : ii.enabled) && (ui || this.prerenderSession)) return null !== (Ui = this.prerenderSession) && void 0 !== Ui || (this.prerenderSession = new au(this.metas, this.transports, (ii => {
-          this.prerenderSession = void 0, this.initializeSession(ii)
+        const rt = document.prerendering;
+        var Bt;
+        if ((null === (tt = this.config.sessionTracking) || void 0 === tt ? void 0 : tt.enabled) && (rt || this.prerenderSession)) return null !== (Bt = this.prerenderSession) && void 0 !== Bt || (this.prerenderSession = new qr(this.metas, this.transports, (tt => {
+          this.prerenderSession = void 0, this.initializeSession(tt)
         }))), void this.prerenderSession.initialize();
         this.initializeSession()
       }
-      initializeSession(ii) {
-        const ui = this.config.sessionTracking;
-        if (null === ui || void 0 === ui ? void 0 : ui.enabled) {
-          var Ui, ei;
-          const Ri = Au(ui),
-            Wi = new Ri(this);
-          this.isAdoptingSession = Wi.isAdopting, this.registerBeforeSendHook(Wi.recordActivity);
+      initializeSession(tt) {
+        const rt = this.config.sessionTracking;
+        if (null === rt || void 0 === rt ? void 0 : rt.enabled) {
+          var Bt, kt;
+          const St = zr(rt),
+            Nt = new St(this);
+          this.isAdoptingSession = Nt.isAdopting, this.registerBeforeSendHook(Nt.recordActivity);
           const {
-            initialSession: mi,
-            lifecycleType: li
-          } = this.createInitialSession(Ri, ui, ii);
-          Ri.storeUserSession(mi);
-          const Gi = mi.sessionMeta;
-          this.notifiedSession = Gi, this.api.setSession(Gi), this.captureListener = () => {
-            this.transports.isPaused() || Wi.updateSession({
+            initialSession: gt,
+            lifecycleType: Lt
+          } = this.createInitialSession(St, rt, tt);
+          St.storeUserSession(gt);
+          const Yt = gt.sessionMeta;
+          this.notifiedSession = Yt, this.api.setSession(Yt), this.captureListener = () => {
+            this.transports.isPaused() || Nt.updateSession({
               refreshActivity: !1
             })
-          }, null === (Ui = (ei = this.metas).addCaptureListener) || void 0 === Ui || Ui.call(ei, this.captureListener), li === qu && this.api.pushEvent(qu, {}, void 0, {
+          }, null === (Bt = (kt = this.metas).addCaptureListener) || void 0 === Bt || Bt.call(kt, this.captureListener), Lt === hr && this.api.pushEvent(hr, {}, void 0, {
             skipDedupe: !0
-          }), li === hu && this.api.pushEvent(hu, {}, void 0, {
+          }), Lt === Or && this.api.pushEvent(Or, {}, void 0, {
             skipDedupe: !0
           })
         }
         this.sessionStartListener = this.sendSessionStartEvent.bind(this), this.metas.addListener(this.sessionStartListener)
       }
       destroy() {
-        var ii, ui, Ui;
-        (null === (ii = this.prerenderSession) || void 0 === ii || ii.destroy(), this.captureListener) && (null === (ui = (Ui = this.metas).removeCaptureListener) || void 0 === ui || ui.call(Ui, this.captureListener), this.captureListener = void 0);
+        var tt, rt, Bt;
+        (null === (tt = this.prerenderSession) || void 0 === tt || tt.destroy(), this.captureListener) && (null === (rt = (Bt = this.metas).removeCaptureListener) || void 0 === rt || rt.call(Bt, this.captureListener), this.captureListener = void 0);
         this.beforeSendHook && (this.transports.removeBeforeSendHooks(this.beforeSendHook), this.beforeSendHook = void 0), this.sessionStartListener && (this.metas.removeListener(this.sessionStartListener), this.sessionStartListener = void 0)
       }
     };
 
-    function mU(ii, ui, Ui, ei) {
-      const Ri = {
-        filename: ii || document.location.href,
-        function: ui || "?"
+    function NB(tt, rt, Bt, kt) {
+      const St = {
+        filename: tt || document.location.href,
+        function: rt || "?"
       };
-      return void 0 !== Ui && (Ri.lineno = Ui), void 0 !== ei && (Ri.colno = ei), Ri
+      return void 0 !== Bt && (St.lineno = Bt), void 0 !== kt && (St.colno = kt), St
     }
-    const lU = /^\s*at (?:(?![a-z]+:\/\/)([^(]+?) ?\((?:address at )?)?((?:file|https?|blob|chrome-extension|address|native|eval|webpack|<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i,
-      GU = /\((\S*)(?::(\d+))(?::(\d+))\)/,
-      IU = /^(?=[\s\S]*?(?:\/|bundle|\.js|\[native code]))\s*(.*?)(?:\((.*?)\))?(?:^|@)?((?:file|https?|blob|chrome|webpack|resource|moz-extension|safari-extension|safari-web-extension|capacitor)?:\/.*?|\[native code]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i,
-      vU = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i,
-      SU = "safari-extension",
-      PU = "safari-web-extension",
-      DU = /Minified React error #\d+;/i;
+    const gB = /^\s*at (?:(?![a-z]+:\/\/)([^(]+?) ?\((?:address at )?)?((?:file|https?|blob|chrome-extension|address|native|eval|webpack|<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i,
+      LB = /\((\S*)(?::(\d+))(?::(\d+))\)/,
+      YB = /^(?=[\s\S]*?(?:\/|bundle|\.js|\[native code]))\s*(.*?)(?:\((.*?)\))?(?:^|@)?((?:file|https?|blob|chrome|webpack|resource|moz-extension|safari-extension|safari-web-extension|capacitor)?:\/.*?|\[native code]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i,
+      DB = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i,
+      dB = "safari-extension",
+      xB = "safari-web-extension",
+      nB = /Minified React error #\d+;/i;
 
-    function ZU(ii, ui) {
-      const Ui = null === ii || void 0 === ii ? void 0 : ii.includes(SU),
-        ei = !Ui && (null === ii || void 0 === ii ? void 0 : ii.includes("safari-web-extension"));
-      return Ui || ei ? [(null === ii || void 0 === ii ? void 0 : ii.includes("@")) ? ii.split("@")[0] : ii, Ui ? `${SU}:${ui}` : `${PU}:${ui}`] : [ii, ui]
+    function UB(tt, rt) {
+      const Bt = null === tt || void 0 === tt ? void 0 : tt.includes(dB),
+        kt = !Bt && (null === tt || void 0 === tt ? void 0 : tt.includes("safari-web-extension"));
+      return Bt || kt ? [(null === tt || void 0 === tt ? void 0 : tt.includes("@")) ? tt.split("@")[0] : tt, Bt ? `${dB}:${rt}` : `${xB}:${rt}`] : [tt, rt]
     }
-    const XU = 1024;
+    const MB = 1024;
 
-    function QU(ii) {
-      let ui = [];
-      ii.stacktrace ? ui = ii.stacktrace.split("\n").filter(((ii, ui) => ui % 2 === 0)) : ii.stack && (ui = ii.stack.split("\n"));
-      const Ui = ui.reduce(((ui, Ui, ei) => {
-        if (Ui.length > XU) return ui;
-        let Ri, Wi, mi, li, Gi;
-        if (Ri = lU.exec(Ui)) {
-          if (Wi = Ri[1], mi = Ri[2], li = Ri[3], Gi = Ri[4], null === mi || void 0 === mi ? void 0 : mi.startsWith("eval")) {
-            const ii = GU.exec(mi);
-            ii && (mi = ii[1], li = ii[2], Gi = ii[3])
+    function iB(tt) {
+      let rt = [];
+      tt.stacktrace ? rt = tt.stacktrace.split("\n").filter(((tt, rt) => rt % 2 === 0)) : tt.stack && (rt = tt.stack.split("\n"));
+      const Bt = rt.reduce(((rt, Bt, kt) => {
+        if (Bt.length > MB) return rt;
+        let St, Nt, gt, Lt, Yt;
+        if (St = gB.exec(Bt)) {
+          if (Nt = St[1], gt = St[2], Lt = St[3], Yt = St[4], null === gt || void 0 === gt ? void 0 : gt.startsWith("eval")) {
+            const tt = LB.exec(gt);
+            tt && (gt = tt[1], Lt = tt[2], Yt = tt[3])
           }
-          mi = (null === mi || void 0 === mi ? void 0 : mi.startsWith("address at ")) ? mi.substring(11) : mi, [Wi, mi] = ZU(Wi, mi)
-        } else if (Ri = IU.exec(Ui)) {
-          if (Wi = Ri[1], mi = Ri[3], li = Ri[4], Gi = Ri[5], mi && mi.includes(" > eval")) {
-            const ii = vU.exec(mi);
-            ii && (Wi = Wi || "eval", mi = ii[1], li = ii[2])
-          } else 0 === ei && !Gi && Ti(ii.columnNumber) && (Gi = String(ii.columnNumber + 1));
-          [Wi, mi] = ZU(Wi, mi)
+          gt = (null === gt || void 0 === gt ? void 0 : gt.startsWith("address at ")) ? gt.substring(11) : gt, [Nt, gt] = UB(Nt, gt)
+        } else if (St = YB.exec(Bt)) {
+          if (Nt = St[1], gt = St[3], Lt = St[4], Yt = St[5], gt && gt.includes(" > eval")) {
+            const tt = DB.exec(gt);
+            tt && (Nt = Nt || "eval", gt = tt[1], Lt = tt[2])
+          } else 0 === kt && !Yt && ht(tt.columnNumber) && (Yt = String(tt.columnNumber + 1));
+          [Nt, gt] = UB(Nt, gt)
         }
-        return (mi || Wi) && ui.push(mU(mi, Wi, li ? Number(li) : void 0, Gi ? Number(Gi) : void 0)), ui
+        return (gt || Nt) && rt.push(NB(gt, Nt, Lt ? Number(Lt) : void 0, Yt ? Number(Yt) : void 0)), rt
       }), []);
-      return DU.test(ii.message) ? Ui.slice(1) : Ui
+      return nB.test(tt.message) ? Bt.slice(1) : Bt
     }
 
-    function zU(ii) {
+    function WB(tt) {
       return {
-        frames: QU(ii)
+        frames: iB(tt)
       }
     }
-    const YU = "http-request-start",
-      dU = "http-request-end";
-    var sU = class ii {
+    const fB = "http-request-start",
+      KB = "http-request-end";
+    var ZB = class tt {
       constructor() {
         this.subscribers = []
       }
-      subscribe(ii) {
-        return this.subscribers.push(ii), {
-          unsubscribe: () => this.unsubscribe(ii)
+      subscribe(tt) {
+        return this.subscribers.push(tt), {
+          unsubscribe: () => this.unsubscribe(tt)
         }
       }
-      unsubscribe(ii) {
-        this.subscribers = this.subscribers.filter((ui => ui !== ii))
+      unsubscribe(tt) {
+        this.subscribers = this.subscribers.filter((rt => rt !== tt))
       }
-      notify(ii) {
-        this.subscribers.forEach((ui => ui(ii)))
+      notify(tt) {
+        this.subscribers.forEach((rt => rt(tt)))
       }
       first() {
-        const ui = new ii,
-          Ui = ii => {
-            ui.notify(ii), ei.unsubscribe()
+        const rt = new tt,
+          Bt = tt => {
+            rt.notify(tt), kt.unsubscribe()
           },
-          ei = this.subscribe(Ui),
-          Ri = ui.unsubscribe.bind(ui);
-        return this.withUnsubscribeOverride(ui, Ri, Ui)
+          kt = this.subscribe(Bt),
+          St = rt.unsubscribe.bind(rt);
+        return this.withUnsubscribeOverride(rt, St, Bt)
       }
-      takeWhile(ui) {
-        const Ui = new ii,
-          ei = ii => {
-            ui(ii) ? Ui.notify(ii) : Ui.unsubscribe(ei)
+      takeWhile(rt) {
+        const Bt = new tt,
+          kt = tt => {
+            rt(tt) ? Bt.notify(tt) : Bt.unsubscribe(kt)
           };
-        this.subscribe(ei);
-        const Ri = Ui.unsubscribe.bind(Ui);
-        return this.withUnsubscribeOverride(Ui, Ri, ei)
+        this.subscribe(kt);
+        const St = Bt.unsubscribe.bind(Bt);
+        return this.withUnsubscribeOverride(Bt, St, kt)
       }
-      filter(ui) {
-        const Ui = new ii,
-          ei = ii => {
-            ui(ii) && Ui.notify(ii)
+      filter(rt) {
+        const Bt = new tt,
+          kt = tt => {
+            rt(tt) && Bt.notify(tt)
           };
-        this.subscribe(ei);
-        const Ri = Ui.unsubscribe.bind(Ui);
-        return this.withUnsubscribeOverride(Ui, Ri, ei)
+        this.subscribe(kt);
+        const St = Bt.unsubscribe.bind(Bt);
+        return this.withUnsubscribeOverride(Bt, St, kt)
       }
       merge() {
-        const ui = new ii,
-          Ui = [];
-        for (var ei = arguments.length, Ri = new Array(ei), Wi = 0; Wi < ei; Wi++) Ri[Wi] = arguments[Wi];
-        Ri.forEach((ii => {
-          const ei = ii.subscribe((ii => {
-            ui.notify(ii)
+        const rt = new tt,
+          Bt = [];
+        for (var kt = arguments.length, St = new Array(kt), Nt = 0; Nt < kt; Nt++) St[Nt] = arguments[Nt];
+        St.forEach((tt => {
+          const kt = tt.subscribe((tt => {
+            rt.notify(tt)
           }));
-          Ui.push(ei)
+          Bt.push(kt)
         }));
-        const mi = ui.unsubscribeAll.bind(ui);
-        return ui.unsubscribe = () => {
-          Ui.forEach((ii => ii.unsubscribe())), mi()
-        }, ui
+        const gt = rt.unsubscribeAll.bind(rt);
+        return rt.unsubscribe = () => {
+          Bt.forEach((tt => tt.unsubscribe())), gt()
+        }, rt
       }
-      withUnsubscribeOverride(ii, ui, Ui) {
-        return ii.unsubscribe = ii => {
-          ui(ii), this.unsubscribe(Ui)
-        }, ii
+      withUnsubscribeOverride(tt, rt, Bt) {
+        return tt.unsubscribe = tt => {
+          rt(tt), this.unsubscribe(Bt)
+        }, tt
       }
       unsubscribeAll() {
         this.subscribers = []
       }
     };
-    let OU = function(ii) {
-      return ii.TRACE = "trace", ii.DEBUG = "debug", ii.INFO = "info", ii.LOG = "log", ii.WARN = "warn", ii.ERROR = "error", ii
+    let XB = function(tt) {
+      return tt.TRACE = "trace", tt.DEBUG = "debug", tt.INFO = "info", tt.LOG = "log", tt.WARN = "warn", tt.ERROR = "error", tt
     }({});
-    const tU = "log",
-      TU = ["trace", "debug", "info", "log", "warn", "error"];
-    let qU, hU = !1;
-    const gU = /^(?:[Uu]ncaught (?:exception: )?)?(?:((?:Eval|Internal|Range|Reference|Syntax|Type|URI|)Error): )?(.*)$/i,
-      rU = "Error",
-      kU = ii => ii.map((ii => ki(ii) ? yu(ii) : String(ii))).join(" ");
+    const QB = "log",
+      wB = ["trace", "debug", "info", "log", "warn", "error"];
+    let hB, OB = !1;
+    const jB = /^(?:[Uu]ncaught (?:exception: )?)?(?:((?:Eval|Internal|Range|Reference|Syntax|Type|URI|)Error): )?(.*)$/i,
+      PB = "Error",
+      cB = tt => tt.map((tt => ct(tt) ? Cr(tt) : String(tt))).join(" ");
 
-    function jU(ii) {
-      let ui, Ui, ei, Ri, Wi = [];
-      if (ci(ii) && ii.error) ui = ii.error.message, Ui = ii.error.name, Wi = QU(ii.error);
-      else if ((ei = oi(ii)) || Fi(ii)) {
+    function bB(tt) {
+      let rt, Bt, kt, St, Nt = [];
+      if (ut(tt) && tt.error) rt = tt.error.message, Bt = tt.error.name, Nt = iB(tt.error);
+      else if ((kt = Jt(tt)) || At(tt)) {
         const {
-          name: Ri,
-          message: Wi
-        } = ii;
-        Ui = null !== Ri && void 0 !== Ri ? Ri : ei ? "DOMError" : "DOMException", ui = Wi ? `${Ui}: ${Wi}` : Ui
-      } else Ki(ii) ? (Ui = ii.name, ui = ii.message, Wi = QU(ii)) : (ki(ii) || (Ri = Ni(ii))) && (Ui = Ri ? ii.constructor.name : void 0, ui = `Non-Error exception captured with keys: ${Object.keys(ii)}`);
-      return [ui, Ui, Wi]
+          name: St,
+          message: Nt
+        } = tt;
+        Bt = null !== St && void 0 !== St ? St : kt ? "DOMError" : "DOMException", rt = Nt ? `${Bt}: ${Nt}` : Bt
+      } else Tt(tt) ? (Bt = tt.name, rt = tt.message, Nt = iB(tt)) : (ct(tt) || (St = Ct(tt))) && (Bt = St ? tt.constructor.name : void 0, rt = `Non-Error exception captured with keys: ${Object.keys(tt)}`);
+      return [rt, Bt, Nt]
     }
 
-    function nU(ii) {
-      const [ui, Ui, ei, Ri, Wi] = ii;
-      let mi, li, Gi = [];
-      const Ii = ti(ui),
-        vi = mU(Ui, "?", ei, Ri);
-      return Wi || !Ii ? ([mi, li, Gi] = jU(null !== Wi && void 0 !== Wi ? Wi : ui), 0 === Gi.length && (Gi = [vi])) : Ii && ([mi, li] = function(ii) {
-        var ui, Ui;
-        const ei = ii.match(gU),
-          Ri = null !== (ui = null === ei || void 0 === ei ? void 0 : ei[1]) && void 0 !== ui ? ui : rU;
-        return [null !== (Ui = null === ei || void 0 === ei ? void 0 : ei[2]) && void 0 !== Ui ? Ui : ii, Ri]
-      }(ui), Gi = [vi]), {
-        value: mi,
-        type: li,
-        stackFrames: Gi
+    function mB(tt) {
+      const [rt, Bt, kt, St, Nt] = tt;
+      let gt, Lt, Yt = [];
+      const Dt = wt(rt),
+        dt = NB(Bt, "?", kt, St);
+      return Nt || !Dt ? ([gt, Lt, Yt] = bB(null !== Nt && void 0 !== Nt ? Nt : rt), 0 === Yt.length && (Yt = [dt])) : Dt && ([gt, Lt] = function(tt) {
+        var rt, Bt;
+        const kt = tt.match(jB),
+          St = null !== (rt = null === kt || void 0 === kt ? void 0 : kt[1]) && void 0 !== rt ? rt : PB;
+        return [null !== (Bt = null === kt || void 0 === kt ? void 0 : kt[2]) && void 0 !== Bt ? Bt : tt, St]
+      }(rt), Yt = [dt]), {
+        value: gt,
+        type: Lt,
+        stackFrames: Yt
       }
     }
 
-    function VU(ii, ui) {
-      return Ki(ii[0]) ? nU(ii) : {
-        value: ui(ii)
+    function yB(tt, rt) {
+      return Tt(tt[0]) ? mB(tt) : {
+        value: rt(tt)
       }
     }
-    const HU = ii => ii.map((ii => {
+    const FB = tt => tt.map((tt => {
       try {
-        return String(ii)
-      } catch (ui) {
+        return String(tt)
+      } catch (rt) {
         return ""
       }
     })).join(" ");
-    var EU = class ii extends eU {
+    var pB = class tt extends BB {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-console", this.version = RU, this.errorSerializer = HU
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-console", this.version = kB, this.errorSerializer = FB
       }
       initialize() {
-        var ui, Ui;
-        const ei = this.config.consoleInstrumentation,
-          Ri = (null === ei || void 0 === ei ? void 0 : ei.serializeErrors) || !!(null === ei || void 0 === ei ? void 0 : ei.errorSerializer);
-        this.errorSerializer = Ri ? null !== (ui = null === ei || void 0 === ei ? void 0 : ei.errorSerializer) && void 0 !== ui ? ui : kU : HU;
-        const Wi = null !== (Ui = null === ei || void 0 === ei ? void 0 : ei.disabledLevels) && void 0 !== Ui ? Ui : ii.defaultDisabledLevels,
-          mi = function(ii) {
-            if (qU || (qU = new sU), !hU) {
-              const ui = null !== ii && void 0 !== ii ? ii : uU;
-              TU.forEach((ii => {
-                console[ii] = function() {
-                  for (var Ui, ei = arguments.length, Ri = new Array(ei), Wi = 0; Wi < ei; Wi++) Ri[Wi] = arguments[Wi];
-                  qU.notify({
+        var rt, Bt;
+        const kt = this.config.consoleInstrumentation,
+          St = (null === kt || void 0 === kt ? void 0 : kt.serializeErrors) || !!(null === kt || void 0 === kt ? void 0 : kt.errorSerializer);
+        this.errorSerializer = St ? null !== (rt = null === kt || void 0 === kt ? void 0 : kt.errorSerializer) && void 0 !== rt ? rt : cB : FB;
+        const Nt = null !== (Bt = null === kt || void 0 === kt ? void 0 : kt.disabledLevels) && void 0 !== Bt ? Bt : tt.defaultDisabledLevels,
+          gt = function(tt) {
+            if (hB || (hB = new ZB), !OB) {
+              const rt = null !== tt && void 0 !== tt ? tt : tB;
+              wB.forEach((tt => {
+                console[tt] = function() {
+                  for (var Bt, kt = arguments.length, St = new Array(kt), Nt = 0; Nt < kt; Nt++) St[Nt] = arguments[Nt];
+                  hB.notify({
                     type: "console",
-                    level: ii,
-                    args: Ri
-                  }), null === (Ui = ui[ii]) || void 0 === Ui || Ui.apply(console, Ri)
+                    level: tt,
+                    args: St
+                  }), null === (Bt = rt[tt]) || void 0 === Bt || Bt.apply(console, St)
                 }
-              })), hU = !0
+              })), OB = !0
             }
-            return qU
+            return hB
           }(this.unpatchedConsole);
-        this.subscription = mi.subscribe((ui => {
+        this.subscription = gt.subscribe((rt => {
           let {
-            level: Ui,
-            args: Ri
-          } = ui;
-          if (!Wi.includes(Ui)) try {
-            if (Ui !== OU.ERROR || (null === ei || void 0 === ei ? void 0 : ei.consoleErrorAsLog))
-              if (Ui === OU.ERROR && (null === ei || void 0 === ei ? void 0 : ei.consoleErrorAsLog)) {
+            level: Bt,
+            args: St
+          } = rt;
+          if (!Nt.includes(Bt)) try {
+            if (Bt !== XB.ERROR || (null === kt || void 0 === kt ? void 0 : kt.consoleErrorAsLog))
+              if (Bt === XB.ERROR && (null === kt || void 0 === kt ? void 0 : kt.consoleErrorAsLog)) {
                 const {
-                  value: ui,
-                  type: ei,
-                  stackFrames: Wi
-                } = VU(Ri, this.errorSerializer);
-                this.api.pushLog(ui ? [ii.consoleErrorPrefix + ui] : Ri, {
-                  level: Ui,
+                  value: rt,
+                  type: kt,
+                  stackFrames: Nt
+                } = yB(St, this.errorSerializer);
+                this.api.pushLog(rt ? [tt.consoleErrorPrefix + rt] : St, {
+                  level: Bt,
                   context: {
-                    value: null !== ui && void 0 !== ui ? ui : "",
-                    type: null !== ei && void 0 !== ei ? ei : "",
-                    stackFrames: (null === Wi || void 0 === Wi ? void 0 : Wi.length) ? kU(Wi) : ""
+                    value: null !== rt && void 0 !== rt ? rt : "",
+                    type: null !== kt && void 0 !== kt ? kt : "",
+                    stackFrames: (null === Nt || void 0 === Nt ? void 0 : Nt.length) ? cB(Nt) : ""
                   }
                 })
-              } else this.api.pushLog(Ri, {
-                level: Ui
+              } else this.api.pushLog(St, {
+                level: Bt
               });
             else {
               const {
-                value: ui,
-                type: Ui,
-                stackFrames: ei
-              } = VU(Ri, this.errorSerializer);
-              if (ui && !Ui && !ei) return void this.api.pushError(new Error(ii.consoleErrorPrefix + ui));
-              this.api.pushError(new Error(ii.consoleErrorPrefix + ui), {
-                type: Ui,
-                stackFrames: ei
+                value: rt,
+                type: Bt,
+                stackFrames: kt
+              } = yB(St, this.errorSerializer);
+              if (rt && !Bt && !kt) return void this.api.pushError(new Error(tt.consoleErrorPrefix + rt));
+              this.api.pushError(new Error(tt.consoleErrorPrefix + rt), {
+                type: Bt,
+                stackFrames: kt
               })
             }
-          } catch (mi) {
-            this.logError(mi)
+          } catch (gt) {
+            this.logError(gt)
           }
         }))
       }
       destroy() {
-        var ii;
-        null === (ii = this.subscription) || void 0 === ii || ii.unsubscribe(), this.subscription = void 0
+        var tt;
+        null === (tt = this.subscription) || void 0 === tt || tt.unsubscribe(), this.subscription = void 0
       }
     };
-    EU.defaultDisabledLevels = [OU.DEBUG, OU.TRACE, OU.LOG], EU.consoleErrorPrefix = "console.error: ";
-    const fU = [];
-    var NU = class extends eU {
+    pB.defaultDisabledLevels = [XB.DEBUG, XB.TRACE, XB.LOG], pB.consoleErrorPrefix = "console.error: ";
+    const aB = [];
+    var sB = class extends BB {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-errors", this.version = RU
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-errors", this.version = kB
       }
       initialize() {
         this.logDebug("Initializing"),
-          function(ii) {
-            const ui = window.onerror;
+          function(tt) {
+            const rt = window.onerror;
             window.onerror = function() {
-              for (var Ui = arguments.length, ei = new Array(Ui), Ri = 0; Ri < Ui; Ri++) ei[Ri] = arguments[Ri];
+              for (var Bt = arguments.length, kt = new Array(Bt), St = 0; St < Bt; St++) kt[St] = arguments[St];
               try {
                 const {
-                  value: ui,
-                  type: Ui,
-                  stackFrames: Ri
-                } = nU(ei), Wi = ei[4];
-                if (ui) {
-                  const ei = {
-                    type: Ui,
-                    stackFrames: Ri
+                  value: rt,
+                  type: Bt,
+                  stackFrames: St
+                } = mB(kt), Nt = kt[4];
+                if (rt) {
+                  const kt = {
+                    type: Bt,
+                    stackFrames: St
                   };
-                  null != Wi && (ei.originalError = Wi), ii.pushError(new Error(ui), ei)
+                  null != Nt && (kt.originalError = Nt), tt.pushError(new Error(rt), kt)
                 }
               } finally {
-                null === ui || void 0 === ui || ui.apply(window, ei)
+                null === rt || void 0 === rt || rt.apply(window, kt)
               }
             }
           }(this.api),
-          function(ii) {
-            const ui = ui => {
-              var Ui;
-              let ei, Ri, Wi = ui;
-              if (Wi.reason) Wi = ui.reason;
-              else if (null === (Ui = ui.detail) || void 0 === Ui ? void 0 : Ui.reason) {
-                var mi;
-                Wi = null === (mi = ui.detail) || void 0 === mi ? void 0 : mi.reason
+          function(tt) {
+            const rt = rt => {
+              var Bt;
+              let kt, St, Nt = rt;
+              if (Nt.reason) Nt = rt.reason;
+              else if (null === (Bt = rt.detail) || void 0 === Bt ? void 0 : Bt.reason) {
+                var gt;
+                Nt = null === (gt = rt.detail) || void 0 === gt ? void 0 : gt.reason
               }
-              let li = [];
-              Ei(Wi) ? (ei = `Non-Error promise rejection captured with value: ${String(Wi)}`, Ri = "UnhandledRejection") : [ei, Ri, li] = jU(Wi), ei && ii.pushError(new Error(ei), {
-                type: Ri,
-                stackFrames: li
+              let Lt = [];
+              pt(Nt) ? (kt = `Non-Error promise rejection captured with value: ${String(Nt)}`, St = "UnhandledRejection") : [kt, St, Lt] = bB(Nt), kt && tt.pushError(new Error(kt), {
+                type: St,
+                stackFrames: Lt
               })
             };
-            window.addEventListener("unhandledrejection", ui), fU.push(ui)
+            window.addEventListener("unhandledrejection", rt), aB.push(rt)
           }(this.api)
       }
     };
-    const yU = "unknown";
-    var KU = class extends eU {
+    const CB = "unknown";
+    var VB = class extends BB {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-view", this.version = RU, this.waitingForActivation = !1, this.sendViewChangedEvent = ii => {
-          var ui;
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-view", this.version = kB, this.waitingForActivation = !1, this.sendViewChangedEvent = tt => {
+          var rt;
           if (this.waitingForActivation || document.prerendering) return;
-          const Ui = ii.view;
-          if (Ui && Ui.name !== (null === (ui = this.notifiedView) || void 0 === ui ? void 0 : ui.name)) {
-            var ei, Ri, Wi;
-            const ii = null !== (ei = null === (Ri = this.notifiedView) || void 0 === Ri ? void 0 : Ri.name) && void 0 !== ei ? ei : yU;
-            this.notifiedView = Ui, this.api.pushEvent(Tu, {
-              fromView: ii,
-              toView: null !== (Wi = Ui.name) && void 0 !== Wi ? Wi : yU
+          const Bt = tt.view;
+          if (Bt && Bt.name !== (null === (rt = this.notifiedView) || void 0 === rt ? void 0 : rt.name)) {
+            var kt, St, Nt;
+            const tt = null !== (kt = null === (St = this.notifiedView) || void 0 === St ? void 0 : St.name) && void 0 !== kt ? kt : CB;
+            this.notifiedView = Bt, this.api.pushEvent(wr, {
+              fromView: tt,
+              toView: null !== (Nt = Bt.name) && void 0 !== Nt ? Nt : CB
             }, void 0, {
               skipDedupe: !0
             })
@@ -1319,1292 +1319,1292 @@ export const modules = {
         this.waitingForActivation = !1, this.metas.removeListener(this.sendViewChangedEvent), document.removeEventListener("prerenderingchange", this.prerenderListener)
       }
     };
-    class cU {
+    class TB {
       t;
       o = 0;
       i = [];
-      l(ii) {
-        if (ii.hadRecentInput) return;
-        const ui = this.i[0],
-          Ui = this.i.at(-1);
-        this.o && ui && Ui && ii.startTime - Ui.startTime < 1e3 && ii.startTime - ui.startTime < 5e3 ? (this.o += ii.value, this.i.push(ii)) : (this.o = ii.value, this.i = [ii]), this.t?.(ii)
+      l(tt) {
+        if (tt.hadRecentInput) return;
+        const rt = this.i[0],
+          Bt = this.i.at(-1);
+        this.o && rt && Bt && tt.startTime - Bt.startTime < 1e3 && tt.startTime - rt.startTime < 5e3 ? (this.o += tt.value, this.i.push(tt)) : (this.o = tt.value, this.i = [tt]), this.t?.(tt)
       }
     }
-    const oU = () => {
-        const ii = performance.getEntriesByType("navigation")[0];
-        if (ii && ii.responseStart > 0 && ii.responseStart < performance.now()) return ii
+    const uB = () => {
+        const tt = performance.getEntriesByType("navigation")[0];
+        if (tt && tt.responseStart > 0 && tt.responseStart < performance.now()) return tt
       },
-      FU = ii => {
+      JB = tt => {
         if ("loading" === document.readyState) return "loading";
-        const ui = oU();
-        if (ui) {
-          if (ii < ui.domInteractive) return "loading";
-          if (0 === ui.domContentLoadedEventStart || ii < ui.domContentLoadedEventStart) return "dom-interactive";
-          if (0 === ui.domComplete || ii < ui.domComplete) return "dom-content-loaded"
+        const rt = uB();
+        if (rt) {
+          if (tt < rt.domInteractive) return "loading";
+          if (0 === rt.domContentLoadedEventStart || tt < rt.domContentLoadedEventStart) return "dom-interactive";
+          if (0 === rt.domComplete || tt < rt.domComplete) return "dom-content-loaded"
         }
         return "complete"
       },
-      xU = ii => {
-        const ui = ii.nodeName;
-        return 1 === ii.nodeType ? ui.toLowerCase() : ui.toUpperCase().replace(/^#/, "")
+      AB = tt => {
+        const rt = tt.nodeName;
+        return 1 === tt.nodeType ? rt.toLowerCase() : rt.toUpperCase().replace(/^#/, "")
       },
-      aU = ii => {
-        let ui = "";
+      qB = tt => {
+        let rt = "";
         try {
-          for (; 9 !== ii?.nodeType;) {
-            const Ui = ii,
-              ei = Ui.id ? "#" + Ui.id : [xU(Ui), ...Array.from(Ui.classList ?? []).sort()].join(".");
-            if (ui.length + ei.length > 99) return ui || ei;
-            if (ui = ui ? ei + ">" + ui : ei, Ui.id) break;
-            ii = Ui.parentNode
+          for (; 9 !== tt?.nodeType;) {
+            const Bt = tt,
+              kt = Bt.id ? "#" + Bt.id : [AB(Bt), ...Array.from(Bt.classList ?? []).sort()].join(".");
+            if (rt.length + kt.length > 99) return rt || kt;
+            if (rt = rt ? kt + ">" + rt : kt, Bt.id) break;
+            tt = Bt.parentNode
           }
         } catch {}
-        return ui
+        return rt
       },
-      AU = new WeakMap;
+      zB = new WeakMap;
 
-    function MU(ii, ui) {
-      let Ui = AU.get(ui);
-      return Ui || (Ui = new WeakMap, AU.set(ui, Ui)), Ui.get(ii) || Ui.set(ii, new ui), Ui.get(ii)
+    function lB(tt, rt) {
+      let Bt = zB.get(rt);
+      return Bt || (Bt = new WeakMap, zB.set(rt, Bt)), Bt.get(tt) || Bt.set(tt, new rt), Bt.get(tt)
     }
-    let bU = -1;
-    const JU = () => bU,
-      wU = ii => {
-        addEventListener("pageshow", (ui => {
-          ui.persisted && (bU = ui.timeStamp, ii(ui))
+    let oB = -1;
+    const eB = () => oB,
+      HB = tt => {
+        addEventListener("pageshow", (rt => {
+          rt.persisted && (oB = rt.timeStamp, tt(rt))
         }), !0)
       },
-      BU = (ii, ui, Ui, ei) => {
-        let Ri, Wi;
-        return mi => {
-          ui.value >= 0 && (mi || ei) && (Wi = ui.value - (Ri ?? 0), (Wi || void 0 === Ri) && (Ri = ui.value, ui.delta = Wi, ui.rating = ((ii, ui) => ii > ui[1] ? "poor" : ii > ui[0] ? "needs-improvement" : "good")(ui.value, Ui), ii(ui)))
+      vB = (tt, rt, Bt, kt) => {
+        let St, Nt;
+        return gt => {
+          rt.value >= 0 && (gt || kt) && (Nt = rt.value - (St ?? 0), (Nt || void 0 === St) && (St = rt.value, rt.delta = Nt, rt.rating = ((tt, rt) => tt > rt[1] ? "poor" : tt > rt[0] ? "needs-improvement" : "good")(rt.value, Bt), tt(rt)))
         }
       },
-      pU = ii => {
-        requestAnimationFrame((() => requestAnimationFrame((() => ii()))))
+      IB = tt => {
+        requestAnimationFrame((() => requestAnimationFrame((() => tt()))))
       },
-      LU = () => oU()?.activationStart ?? 0;
-    let CU = -1;
-    const ie = new Set,
-      ue = () => "hidden" !== document.visibilityState || document.prerendering ? 1 / 0 : 0,
-      Ue = ii => {
+      GB = () => uB()?.activationStart ?? 0;
+    let RB = -1;
+    const EB = new Set,
+      tk = () => "hidden" !== document.visibilityState || document.prerendering ? 1 / 0 : 0,
+      rk = tt => {
         if ("hidden" === document.visibilityState) {
-          if ("visibilitychange" === ii.type)
-            for (const ii of ie) ii();
-          isFinite(CU) || (CU = "visibilitychange" === ii.type ? ii.timeStamp : 0, removeEventListener("prerenderingchange", Ue, !0))
+          if ("visibilitychange" === tt.type)
+            for (const tt of EB) tt();
+          isFinite(RB) || (RB = "visibilitychange" === tt.type ? tt.timeStamp : 0, removeEventListener("prerenderingchange", rk, !0))
         }
       },
-      ee = function() {
-        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && (CU = 1 / 0), CU < 0) {
-          const ii = LU(),
-            ui = document.prerendering ? void 0 : globalThis.performance.getEntriesByType("visibility-state").find((ui => "hidden" === ui.name && ui.startTime >= ii))?.startTime;
-          CU = ui ?? ue(), addEventListener("visibilitychange", Ue, !0), addEventListener("prerenderingchange", Ue, !0), wU((() => {
+      Bk = function() {
+        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && (RB = 1 / 0), RB < 0) {
+          const tt = GB(),
+            rt = document.prerendering ? void 0 : globalThis.performance.getEntriesByType("visibility-state").find((rt => "hidden" === rt.name && rt.startTime >= tt))?.startTime;
+          RB = rt ?? tk(), addEventListener("visibilitychange", rk, !0), addEventListener("prerenderingchange", rk, !0), HB((() => {
             setTimeout((() => {
-              CU = ue()
+              RB = tk()
             }))
           }))
         }
         return {
           get firstHiddenTime() {
-            return CU
+            return RB
           },
-          onHidden(ii) {
-            ie.add(ii)
+          onHidden(tt) {
+            EB.add(tt)
           }
         }
       },
-      Re = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Ui = arguments.length > 2 ? arguments[2] : void 0,
-          ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Ri = arguments.length > 4 ? arguments[4] : void 0,
-          Wi = arguments.length > 5 ? arguments[5] : void 0,
-          mi = arguments.length > 6 ? arguments[6] : void 0;
-        const li = oU(),
-          Gi = li?.navigationId || 0;
-        let Ii = "navigate";
-        return Ui ? Ii = Ui : JU() >= 0 ? Ii = "back-forward-cache" : li && (document.prerendering || LU() > 0 ? Ii = "prerender" : document.wasDiscarded ? Ii = "restore" : li.type && (Ii = li.type.replace(/_/g, "-"))), {
-          name: ii,
-          value: ui,
+      kk = function(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          Bt = arguments.length > 2 ? arguments[2] : void 0,
+          kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          St = arguments.length > 4 ? arguments[4] : void 0,
+          Nt = arguments.length > 5 ? arguments[5] : void 0,
+          gt = arguments.length > 6 ? arguments[6] : void 0;
+        const Lt = uB(),
+          Yt = Lt?.navigationId || 0;
+        let Dt = "navigate";
+        return Bt ? Dt = Bt : eB() >= 0 ? Dt = "back-forward-cache" : Lt && (document.prerendering || GB() > 0 ? Dt = "prerender" : document.wasDiscarded ? Dt = "restore" : Lt.type && (Dt = Lt.type.replace(/_/g, "-"))), {
+          name: tt,
+          value: rt,
           rating: "good",
           delta: 0,
           entries: [],
           id: `v6-${Date.now()}-${Math.floor(8999999999999*Math.random())+1e12}`,
-          navigationType: Ii,
-          navigationId: ei || Gi,
-          navigationInteractionId: Ri,
-          navigationURL: Wi || li?.name,
-          navigationStartTime: mi || 0
+          navigationType: Dt,
+          navigationId: kt || Yt,
+          navigationInteractionId: St,
+          navigationURL: Nt || Lt?.name,
+          navigationStartTime: gt || 0
         }
       },
-      We = function(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      Sk = function(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
         try {
-          const ei = ii.filter((ii => PerformanceObserver.supportedEntryTypes.includes(ii)));
-          if (ei.length > 0) {
-            const ii = new PerformanceObserver((ii => {
+          const kt = tt.filter((tt => PerformanceObserver.supportedEntryTypes.includes(tt)));
+          if (kt.length > 0) {
+            const tt = new PerformanceObserver((tt => {
               queueMicrotask((() => {
-                const Ui = ii.getEntries();
-                ei.length > 1 && Ui.sort(((ii, ui) => ii.startTime + ii.duration - (ui.startTime + ui.duration))), ui(Ui)
+                const Bt = tt.getEntries();
+                kt.length > 1 && Bt.sort(((tt, rt) => tt.startTime + tt.duration - (rt.startTime + rt.duration))), rt(Bt)
               }))
             }));
-            for (const ui of ei) ii.observe({
-              type: ui,
+            for (const rt of kt) tt.observe({
+              type: rt,
               buffered: !0,
-              ...Ui
+              ...Bt
             });
-            return ii
+            return tt
           }
         } catch {}
       },
-      me = ii => globalThis.PerformanceObserver?.supportedEntryTypes?.includes("soft-navigation") && "function" == typeof globalThis.PerformanceSoftNavigation?.prototype?.getLargestInteractionContentfulPaint && ii && ii.reportSoftNavs,
-      le = (ii, ui) => {
-        if (ii.set(ui.navigationId, ui), ii.size > 2) {
-          const ui = ii.keys().next().value;
-          void 0 !== ui && ii.delete(ui)
+      Nk = tt => globalThis.PerformanceObserver?.supportedEntryTypes?.includes("soft-navigation") && "function" == typeof globalThis.PerformanceSoftNavigation?.prototype?.getLargestInteractionContentfulPaint && tt && tt.reportSoftNavs,
+      gk = (tt, rt) => {
+        if (tt.set(rt.navigationId, rt), tt.size > 2) {
+          const rt = tt.keys().next().value;
+          void 0 !== rt && tt.delete(rt)
         }
       },
-      Ge = ii => {
-        let ui = !1;
+      Lk = tt => {
+        let rt = !1;
         return () => {
-          ui || (ii(), ui = !0)
+          rt || (tt(), rt = !0)
         }
       };
-    class Ie {
+    class Yk {
       u
     }
-    const ve = ii => {
-        document.prerendering ? addEventListener("prerenderingchange", ii, !0) : ii()
+    const Dk = tt => {
+        document.prerendering ? addEventListener("prerenderingchange", tt, !0) : tt()
       },
-      Se = [1800, 3e3],
-      Pe = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Ui = me(ui);
-        ve((() => {
-          const ei = MU(ui, Ie),
-            Ri = ee();
-          let Wi, mi = Re("FCP");
-          const li = We(["paint"], (ii => {
-            for (const ui of ii) "first-contentful-paint" === ui.name && (li.disconnect(), ui.startTime < Ri.firstHiddenTime && (mi.value = Math.max(ui.startTime - LU(), 0), mi.entries.push(ui), mi.navigationId = ui.navigationId || mi.navigationId, Wi(!0)))
+      dk = [1800, 3e3],
+      xk = function(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const Bt = Nk(rt);
+        Dk((() => {
+          const kt = lB(rt, Yk),
+            St = Bk();
+          let Nt, gt = kk("FCP");
+          const Lt = Sk(["paint"], (tt => {
+            for (const rt of tt) "first-contentful-paint" === rt.name && (Lt.disconnect(), rt.startTime < St.firstHiddenTime && (gt.value = Math.max(rt.startTime - GB(), 0), gt.entries.push(rt), gt.navigationId = rt.navigationId || gt.navigationId, Nt(!0)))
           }));
-          li && (Wi = BU(ii, mi, Se, ui.reportAllChanges), wU((Ui => {
-            mi = Re("FCP", -1, "back-forward-cache", mi.navigationId, mi.navigationInteractionId, mi.navigationURL, JU()), Wi = BU(ii, mi, Se, ui.reportAllChanges), pU((() => {
-              mi.value = performance.now() - Ui.timeStamp, Wi(!0)
+          Lt && (Nt = vB(tt, gt, dk, rt.reportAllChanges), HB((Bt => {
+            gt = kk("FCP", -1, "back-forward-cache", gt.navigationId, gt.navigationInteractionId, gt.navigationURL, eB()), Nt = vB(tt, gt, dk, rt.reportAllChanges), IB((() => {
+              gt.value = performance.now() - Bt.timeStamp, Nt(!0)
             }))
-          }))), Ui && We(["soft-navigation"], (Ui => {
-            Ui.forEach((Ui => {
-              ei.u && Ui.navigationId && le(ei.u, Ui);
-              const Ri = Math.max((Ui.presentationTime || Ui.paintTime || 0) - Ui.startTime, 0);
-              mi = Re("FCP", Ri, "soft-navigation", Ui.navigationId, Ui.interactionId, Ui.name, Ui.startTime), Wi = BU(ii, mi, Se, ui.reportAllChanges), Wi(!0)
+          }))), Bt && Sk(["soft-navigation"], (Bt => {
+            Bt.forEach((Bt => {
+              kt.u && Bt.navigationId && gk(kt.u, Bt);
+              const St = Math.max((Bt.presentationTime || Bt.paintTime || 0) - Bt.startTime, 0);
+              gt = kk("FCP", St, "soft-navigation", Bt.navigationId, Bt.interactionId, Bt.name, Bt.startTime), Nt = vB(tt, gt, dk, rt.reportAllChanges), Nt(!0)
             }))
-          }), ui)
+          }), rt)
         }))
       },
-      De = [.1, .25],
-      Ze = ii => ii.find((ii => 1 === ii.node?.nodeType)) || ii[0];
-    let Xe = 0,
-      Qe = 1 / 0,
-      ze = 0;
-    const Ye = ii => {
-      for (const ui of ii) ui.interactionId && (Qe = Math.min(Qe, ui.interactionId), ze = Math.max(ze, ui.interactionId), Xe = ze ? (ze - Qe) / 7 + 1 : 0)
+      nk = [.1, .25],
+      Uk = tt => tt.find((tt => 1 === tt.node?.nodeType)) || tt[0];
+    let Mk = 0,
+      ik = 1 / 0,
+      Wk = 0;
+    const fk = tt => {
+      for (const rt of tt) rt.interactionId && (ik = Math.min(ik, rt.interactionId), Wk = Math.max(Wk, rt.interactionId), Mk = Wk ? (Wk - ik) / 7 + 1 : 0)
     };
-    let de;
-    const se = () => de ? Xe : performance.interactionCount ?? 0;
-    class Oe {
+    let Kk;
+    const Zk = () => Kk ? Mk : performance.interactionCount ?? 0;
+    class Xk {
       h = 0;
       v = [];
       p = new Map;
       m;
       M;
       T() {
-        return se() - this.h
+        return Zk() - this.h
       }
       D() {
-        this.h = se(), this.v.length = 0, this.p.clear()
+        this.h = Zk(), this.v.length = 0, this.p.clear()
       }
-      S(ii) {
-        const ui = this.T(),
-          Ui = Math.min(this.v.length - 1, Math.floor(ui / 50));
-        return !ui || -1 !== Ui || "soft-navigation" !== ii && "back-forward-cache" !== ii ? this.v[Ui] : {
+      S(tt) {
+        const rt = this.T(),
+          Bt = Math.min(this.v.length - 1, Math.floor(rt / 50));
+        return !rt || -1 !== Bt || "soft-navigation" !== tt && "back-forward-cache" !== tt ? this.v[Bt] : {
           k: 8,
           id: -1,
           entries: []
         }
       }
-      l(ii) {
-        if (this.m?.(ii), !ii.interactionId) return;
-        const ui = this.v.at(-1);
-        let Ui = this.p.get(ii.interactionId);
-        if (Ui || this.v.length < 10 || ii.duration > ui.k) {
-          if (Ui ? ii.duration > Ui.k ? (Ui.entries = [ii], Ui.k = ii.duration) : ii.duration === Ui.k && ii.startTime === Ui.entries[0].startTime && Ui.entries.push(ii) : (Ui = {
-              id: ii.interactionId,
-              entries: [ii],
-              k: ii.duration
-            }, this.p.set(Ui.id, Ui), this.v.push(Ui)), this.v.sort(((ii, ui) => ui.k - ii.k)), this.v.length > 10) {
-            const ii = this.v.splice(10);
-            for (const ui of ii) this.p.delete(ui.id)
+      l(tt) {
+        if (this.m?.(tt), !tt.interactionId) return;
+        const rt = this.v.at(-1);
+        let Bt = this.p.get(tt.interactionId);
+        if (Bt || this.v.length < 10 || tt.duration > rt.k) {
+          if (Bt ? tt.duration > Bt.k ? (Bt.entries = [tt], Bt.k = tt.duration) : tt.duration === Bt.k && tt.startTime === Bt.entries[0].startTime && Bt.entries.push(tt) : (Bt = {
+              id: tt.interactionId,
+              entries: [tt],
+              k: tt.duration
+            }, this.p.set(Bt.id, Bt), this.v.push(Bt)), this.v.sort(((tt, rt) => rt.k - tt.k)), this.v.length > 10) {
+            const tt = this.v.splice(10);
+            for (const rt of tt) this.p.delete(rt.id)
           }
-          this.M?.(Ui)
+          this.M?.(Bt)
         }
       }
     }
-    const te = ii => {
-        const ui = "requestIdleCallback" in globalThis ? 1e3 : 0,
-          Ui = globalThis.requestIdleCallback || setTimeout,
-          ei = globalThis.cancelIdleCallback || clearTimeout;
-        if ("hidden" === document.visibilityState) ii();
+    const Qk = tt => {
+        const rt = "requestIdleCallback" in globalThis ? 1e3 : 0,
+          Bt = globalThis.requestIdleCallback || setTimeout,
+          kt = globalThis.cancelIdleCallback || clearTimeout;
+        if ("hidden" === document.visibilityState) tt();
         else {
-          const Ri = Ge(ii);
-          let Wi = -1;
-          const mi = () => {
-            ei(Wi), Ri()
+          const St = Lk(tt);
+          let Nt = -1;
+          const gt = () => {
+            kt(Nt), St()
           };
-          addEventListener("visibilitychange", mi, {
+          addEventListener("visibilitychange", gt, {
             once: !0,
             capture: !0
-          }), Wi = Ui((() => {
-            removeEventListener("visibilitychange", mi, {
+          }), Nt = Bt((() => {
+            removeEventListener("visibilitychange", gt, {
               capture: !0
-            }), Ri()
+            }), St()
           }), {
-            timeout: ui
+            timeout: rt
           })
         }
       },
-      Te = [200, 500],
-      qe = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Ui = MU(ui = Object.assign({}, ui), Oe);
-        let ei = [],
-          Ri = [],
-          Wi = 0;
-        const mi = new WeakMap,
-          li = new WeakMap;
-        let Gi = !1;
-        const Ii = () => {
-            Gi || (Gi = !0, te(vi))
+      wk = [200, 500],
+      hk = function(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const Bt = lB(rt = Object.assign({}, rt), Xk);
+        let kt = [],
+          St = [],
+          Nt = 0;
+        const gt = new WeakMap,
+          Lt = new WeakMap;
+        let Yt = !1;
+        const Dt = () => {
+            Yt || (Yt = !0, Qk(dt))
           },
-          vi = () => {
-            const ii = new Set(Ui.v.map((ii => mi.get(ii.entries[0])))),
-              ui = Ri.length - 10;
-            Ri = Ri.filter(((Ui, ei) => ei >= ui || ii.has(Ui)));
-            const li = new Set;
-            for (const Ui of Ri) {
-              const ii = Si(Ui.startTime, Ui.processingEnd);
-              for (const ui of ii) li.add(ui)
+          dt = () => {
+            const tt = new Set(Bt.v.map((tt => gt.get(tt.entries[0])))),
+              rt = St.length - 10;
+            St = St.filter(((Bt, kt) => kt >= rt || tt.has(Bt)));
+            const Lt = new Set;
+            for (const Bt of St) {
+              const tt = xt(Bt.startTime, Bt.processingEnd);
+              for (const rt of tt) Lt.add(rt)
             }
-            const Ii = ei.length - 10;
-            ei = ei.filter(((ii, ui) => li.has(ii) || ui >= Ii && ii.startTime > Wi)), Gi = !1
+            const Dt = kt.length - 10;
+            kt = kt.filter(((tt, rt) => Lt.has(tt) || rt >= Dt && tt.startTime > Nt)), Yt = !1
           };
-        Ui.m = ii => {
-          const Ui = ii.startTime + ii.duration;
-          let ei;
-          Wi = Math.max(Wi, ii.processingEnd);
-          for (let Wi = Ri.length - 1; Wi >= 0; Wi--) {
-            const mi = Ri[Wi];
-            if (Math.abs(Ui - mi.renderTime) <= 8) {
-              ei = mi, ei.startTime = Math.min(ii.startTime, ei.startTime), ei.processingStart = Math.min(ii.processingStart, ei.processingStart), ei.processingEnd = Math.max(ii.processingEnd, ei.processingEnd), ui.includeProcessedEventEntries && ei.entries.push(ii);
+        Bt.m = tt => {
+          const Bt = tt.startTime + tt.duration;
+          let kt;
+          Nt = Math.max(Nt, tt.processingEnd);
+          for (let Nt = St.length - 1; Nt >= 0; Nt--) {
+            const gt = St[Nt];
+            if (Math.abs(Bt - gt.renderTime) <= 8) {
+              kt = gt, kt.startTime = Math.min(tt.startTime, kt.startTime), kt.processingStart = Math.min(tt.processingStart, kt.processingStart), kt.processingEnd = Math.max(tt.processingEnd, kt.processingEnd), rt.includeProcessedEventEntries && kt.entries.push(tt);
               break
             }
           }
-          ei || (ei = {
-            startTime: ii.startTime,
-            processingStart: ii.processingStart,
-            processingEnd: ii.processingEnd,
-            renderTime: Ui,
-            entries: ui.includeProcessedEventEntries ? [ii] : []
-          }, Ri.push(ei)), ii.interactionId && mi.set(ii, ei), Ii()
-        }, Ui.M = ii => {
-          if (!li.get(ii)) {
-            const Ui = ii.entries.find((ii => ii.target))?.target;
-            if (Ui) {
-              const ei = ui.generateTarget?.(Ui) ?? aU(Ui);
-              li.set(ii, ei)
+          kt || (kt = {
+            startTime: tt.startTime,
+            processingStart: tt.processingStart,
+            processingEnd: tt.processingEnd,
+            renderTime: Bt,
+            entries: rt.includeProcessedEventEntries ? [tt] : []
+          }, St.push(kt)), tt.interactionId && gt.set(tt, kt), Dt()
+        }, Bt.M = tt => {
+          if (!Lt.get(tt)) {
+            const Bt = tt.entries.find((tt => tt.target))?.target;
+            if (Bt) {
+              const kt = rt.generateTarget?.(Bt) ?? qB(Bt);
+              Lt.set(tt, kt)
             } else {
-              const ui = ii.entries.find((ii => ii.targetSelector))?.targetSelector;
-              ui && li.set(ii, ui)
+              const rt = tt.entries.find((tt => tt.targetSelector))?.targetSelector;
+              rt && Lt.set(tt, rt)
             }
           }
         };
-        const Si = (ii, ui) => {
-          const Ui = [];
-          for (const Ri of ei)
-            if (!(Ri.startTime + Ri.duration < ii)) {
-              if (Ri.startTime > ui) break;
-              Ui.push(Ri)
-            } return Ui
+        const xt = (tt, rt) => {
+          const Bt = [];
+          for (const St of kt)
+            if (!(St.startTime + St.duration < tt)) {
+              if (St.startTime > rt) break;
+              Bt.push(St)
+            } return Bt
         };
-        We(["long-animation-frame"], (ii => {
-            ei = ei.concat(ii), Ii()
-          }), ui),
-          function(ii) {
-            let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        Sk(["long-animation-frame"], (tt => {
+            kt = kt.concat(tt), Dt()
+          }), rt),
+          function(tt) {
+            let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             if (!globalThis.PerformanceEventTiming || !("interactionId" in PerformanceEventTiming.prototype)) return;
-            const Ui = ee();
-            ve((() => {
-              "interactionCount" in performance || de || (de = We(["event"], Ye, {
+            const Bt = Bk();
+            Dk((() => {
+              "interactionCount" in performance || Kk || (Kk = Sk(["event"], fk, {
                 durationThreshold: 0
               }));
-              let ei, Ri = Re("INP");
-              const Wi = MU(ui, Oe),
-                mi = (Ui, mi, li, Gi, Ii) => {
-                  Wi.D(), Ri = Re("INP", -1, Ui, mi, li, Gi, Ii), ei = BU(ii, Ri, Te, ui.reportAllChanges)
+              let kt, St = kk("INP");
+              const Nt = lB(rt, Xk),
+                gt = (Bt, gt, Lt, Yt, Dt) => {
+                  Nt.D(), St = kk("INP", -1, Bt, gt, Lt, Yt, Dt), kt = vB(tt, St, wk, rt.reportAllChanges)
                 },
-                li = () => {
-                  const ii = Wi.S(Ri.navigationType);
-                  ii && ii.k !== Ri.value && (Ri.value = ii.k, Ri.entries = ii.entries, ei())
+                Lt = () => {
+                  const tt = Nt.S(St.navigationType);
+                  tt && tt.k !== St.value && (St.value = tt.k, St.entries = tt.entries, kt())
                 },
-                Gi = ii => {
-                  li(), ei(!0), mi("soft-navigation", ii.navigationId, ii.interactionId, ii.name, ii.startTime)
+                Yt = tt => {
+                  Lt(), kt(!0), gt("soft-navigation", tt.navigationId, tt.interactionId, tt.name, tt.startTime)
                 },
-                Ii = function(ii) {
-                  let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-                  te((() => {
-                    for (const ui of ii) "soft-navigation" !== ui.entryType ? Wi.l(ui) : Gi(ui);
-                    li(), ui && ei(!0)
+                Dt = function(tt) {
+                  let rt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+                  Qk((() => {
+                    for (const rt of tt) "soft-navigation" !== rt.entryType ? Nt.l(rt) : Yt(rt);
+                    Lt(), rt && kt(!0)
                   }))
                 },
-                vi = ["event", "first-input"];
-              me(ui) && vi.push("soft-navigation");
-              const Si = We(vi, Ii, {
-                ...ui,
-                durationThreshold: ui.durationThreshold ?? 40
+                dt = ["event", "first-input"];
+              Nk(rt) && dt.push("soft-navigation");
+              const xt = Sk(dt, Dt, {
+                ...rt,
+                durationThreshold: rt.durationThreshold ?? 40
               });
-              ei = BU(ii, Ri, Te, ui.reportAllChanges), Si && (Ui.onHidden((() => {
-                Ii(Si.takeRecords(), !0)
-              })), wU((() => {
-                mi("back-forward-cache", Ri.navigationId, Ri.navigationInteractionId, Ri.navigationURL, JU())
+              kt = vB(tt, St, wk, rt.reportAllChanges), xt && (Bt.onHidden((() => {
+                Dt(xt.takeRecords(), !0)
+              })), HB((() => {
+                gt("back-forward-cache", St.navigationId, St.navigationInteractionId, St.navigationURL, eB())
               })))
             }))
-          }((ui => {
-            ii((ii => {
-              if (0 === ii.entries.length) {
-                const ui = ii.navigationStartTime || 0,
-                  Ui = {
+          }((rt => {
+            tt((tt => {
+              if (0 === tt.entries.length) {
+                const rt = tt.navigationStartTime || 0,
+                  Bt = {
                     processedEventEntries: [],
                     longAnimationFrameEntries: [],
                     inputDelay: 0,
                     processingDuration: 0,
-                    presentationDelay: ii.value,
-                    loadState: FU(ui)
+                    presentationDelay: tt.value,
+                    loadState: JB(rt)
                   };
-                return Object.assign(ii, {
-                  attribution: Ui
+                return Object.assign(tt, {
+                  attribution: Bt
                 })
               }
-              const ui = ii.entries[0],
-                ei = mi.get(ui),
-                Ri = Math.max(ei.processingStart, ui.startTime),
-                Wi = Math.max(ui.startTime + ui.duration, Ri),
-                Gi = Math.min(ei.processingEnd, Wi),
-                Ii = ei.entries.sort(((ii, ui) => ii.processingStart - ui.processingStart)),
-                vi = Si(ui.startTime, Gi),
-                Pi = Ui.p.get(ui.interactionId),
-                Di = {
-                  interactionTarget: li.get(Pi),
-                  interactionType: ui.name.startsWith("key") ? "keyboard" : "pointer",
-                  interactionTime: ui.startTime,
-                  nextPaintTime: Wi,
-                  processedEventEntries: Ii,
-                  longAnimationFrameEntries: vi,
-                  inputDelay: Ri - ui.startTime,
-                  processingDuration: Gi - Ri,
-                  presentationDelay: Wi - Gi,
-                  loadState: FU(ui.startTime),
+              const rt = tt.entries[0],
+                kt = gt.get(rt),
+                St = Math.max(kt.processingStart, rt.startTime),
+                Nt = Math.max(rt.startTime + rt.duration, St),
+                Yt = Math.min(kt.processingEnd, Nt),
+                Dt = kt.entries.sort(((tt, rt) => tt.processingStart - rt.processingStart)),
+                dt = xt(rt.startTime, Yt),
+                nt = Bt.p.get(rt.interactionId),
+                Ut = {
+                  interactionTarget: Lt.get(nt),
+                  interactionType: rt.name.startsWith("key") ? "keyboard" : "pointer",
+                  interactionTime: rt.startTime,
+                  nextPaintTime: Nt,
+                  processedEventEntries: Dt,
+                  longAnimationFrameEntries: dt,
+                  inputDelay: St - rt.startTime,
+                  processingDuration: Yt - St,
+                  presentationDelay: Nt - Yt,
+                  loadState: JB(rt.startTime),
                   longestScript: void 0,
                   totalScriptDuration: void 0,
                   totalStyleAndLayoutDuration: void 0,
                   totalPaintDuration: void 0,
                   totalUnattributedDuration: void 0
                 };
-              return (ii => {
-                const ui = ii.interactionTime,
-                  Ui = ii.nextPaintTime;
-                if (!ii.longAnimationFrameEntries?.length || !ui || !Ui) return;
-                const ei = ii.inputDelay,
-                  Ri = ii.processingDuration;
-                let Wi, mi, li = 0,
-                  Gi = 0,
-                  Ii = 0,
-                  vi = 0;
-                for (const Di of ii.longAnimationFrameEntries) {
-                  Gi = Gi + Di.startTime + Di.duration - Di.styleAndLayoutStart;
-                  for (const ii of Di.scripts) {
-                    const Ui = ii.startTime + ii.duration;
-                    if (Ui < ui) continue;
-                    const Ii = Ui - Math.max(ui, ii.startTime),
-                      Si = ii.duration ? Ii / ii.duration * ii.forcedStyleAndLayoutDuration : 0;
-                    li += Ii - Si, Gi += Si, Ii > vi && (mi = ii.startTime < ui + ei ? "input-delay" : ii.startTime >= ui + ei + Ri ? "presentation-delay" : "processing-duration", Wi = ii, vi = Ii)
+              return (tt => {
+                const rt = tt.interactionTime,
+                  Bt = tt.nextPaintTime;
+                if (!tt.longAnimationFrameEntries?.length || !rt || !Bt) return;
+                const kt = tt.inputDelay,
+                  St = tt.processingDuration;
+                let Nt, gt, Lt = 0,
+                  Yt = 0,
+                  Dt = 0,
+                  dt = 0;
+                for (const Ut of tt.longAnimationFrameEntries) {
+                  Yt = Yt + Ut.startTime + Ut.duration - Ut.styleAndLayoutStart;
+                  for (const tt of Ut.scripts) {
+                    const Bt = tt.startTime + tt.duration;
+                    if (Bt < rt) continue;
+                    const Dt = Bt - Math.max(rt, tt.startTime),
+                      xt = tt.duration ? Dt / tt.duration * tt.forcedStyleAndLayoutDuration : 0;
+                    Lt += Dt - xt, Yt += xt, Dt > dt && (gt = tt.startTime < rt + kt ? "input-delay" : tt.startTime >= rt + kt + St ? "presentation-delay" : "processing-duration", Nt = tt, dt = Dt)
                   }
                 }
-                const Si = ii.longAnimationFrameEntries.at(-1),
-                  Pi = Si ? Si.startTime + Si.duration : 0;
-                Pi >= ui + ei + Ri && (Ii = Ui - Pi), Wi && mi && (ii.longestScript = {
-                  entry: Wi,
-                  subpart: mi,
-                  intersectingDuration: vi
-                }), ii.totalScriptDuration = li, ii.totalStyleAndLayoutDuration = Gi, ii.totalPaintDuration = Ii, ii.totalUnattributedDuration = Ui - ui - li - Gi - Ii
-              })(Di), Object.assign(ii, {
-                attribution: Di
+                const xt = tt.longAnimationFrameEntries.at(-1),
+                  nt = xt ? xt.startTime + xt.duration : 0;
+                nt >= rt + kt + St && (Dt = Bt - nt), Nt && gt && (tt.longestScript = {
+                  entry: Nt,
+                  subpart: gt,
+                  intersectingDuration: dt
+                }), tt.totalScriptDuration = Lt, tt.totalStyleAndLayoutDuration = Yt, tt.totalPaintDuration = Dt, tt.totalUnattributedDuration = Bt - rt - Lt - Yt - Dt
+              })(Ut), Object.assign(tt, {
+                attribution: Ut
               })
-            })(ui))
-          }), ui)
+            })(rt))
+          }), rt)
       };
-    class he {
+    class Ok {
       m;
       u;
-      l(ii) {
-        this.m?.(ii)
+      l(tt) {
+        this.m?.(tt)
       }
     }
-    const ge = [2500, 4e3];
-    let re = 50;
-    const ke = [];
-    We(["resource"], (ii => {
-      for (const ui of ii) ke.push(ui), ke.length > re && ke.shift()
+    const jk = [2500, 4e3];
+    let Pk = 50;
+    const ck = [];
+    Sk(["resource"], (tt => {
+      for (const rt of tt) ck.push(rt), ck.length > Pk && ck.shift()
     }));
-    const je = [800, 1800],
-      ne = ii => {
-        document.prerendering ? ve((() => ne(ii))) : "complete" !== document.readyState ? addEventListener("load", (() => ne(ii)), !0) : setTimeout(ii)
+    const bk = [800, 1800],
+      mk = tt => {
+        document.prerendering ? Dk((() => mk(tt))) : "complete" !== document.readyState ? addEventListener("load", (() => mk(tt)), !0) : setTimeout(tt)
       },
-      Ve = "load_state",
-      He = "time_to_first_byte";
-    var Ee = class {
-        constructor(ii, ui) {
-          this.corePushMeasurement = ii, this.webVitalConfig = ui
+      yk = "load_state",
+      Fk = "time_to_first_byte";
+    var pk = class {
+        constructor(tt, rt) {
+          this.corePushMeasurement = tt, this.webVitalConfig = rt
         }
         initialize() {
           this.measureCLS(), this.measureFCP(), this.measureINP(), this.measureLCP(), this.measureTTFB()
         }
         measureCLS() {
-          var ii;
-          ! function(ii) {
-            let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            const Ui = MU(ui = Object.assign({}, ui), cU),
-              ei = new WeakMap;
-            Ui.t = ii => {
-                if (ii?.sources?.length) {
-                  const Ui = Ze(ii.sources),
-                    Ri = Ui?.node;
-                  if (Ri) {
-                    const ii = ui.generateTarget?.(Ri) ?? aU(Ri);
-                    ei.set(Ui, ii)
+          var tt;
+          ! function(tt) {
+            let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            const Bt = lB(rt = Object.assign({}, rt), TB),
+              kt = new WeakMap;
+            Bt.t = tt => {
+                if (tt?.sources?.length) {
+                  const Bt = Uk(tt.sources),
+                    St = Bt?.node;
+                  if (St) {
+                    const tt = rt.generateTarget?.(St) ?? qB(St);
+                    kt.set(Bt, tt)
                   }
                 }
               },
-              function(ii) {
-                let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-                const Ui = ee();
-                Pe(Ge((() => {
-                  let ei, Ri = Re("CLS", 0);
-                  const Wi = MU(ui, cU),
-                    mi = (Ui, mi, li, Gi, Ii) => {
-                      Ri = Re("CLS", 0, Ui, mi, li, Gi, Ii), Wi.o = 0, ei = BU(ii, Ri, De, ui.reportAllChanges)
+              function(tt) {
+                let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+                const Bt = Bk();
+                xk(Lk((() => {
+                  let kt, St = kk("CLS", 0);
+                  const Nt = lB(rt, TB),
+                    gt = (Bt, gt, Lt, Yt, Dt) => {
+                      St = kk("CLS", 0, Bt, gt, Lt, Yt, Dt), Nt.o = 0, kt = vB(tt, St, nk, rt.reportAllChanges)
                     },
-                    li = function() {
-                      let ii = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                      Wi.o > Ri.value && (Ri.value = Wi.o, Ri.entries = Wi.i), ei(ii)
+                    Lt = function() {
+                      let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                      Nt.o > St.value && (St.value = Nt.o, St.entries = Nt.i), kt(tt)
                     },
-                    Gi = ii => {
-                      li(!0), mi("soft-navigation", ii.navigationId, ii.interactionId, ii.name, ii.startTime)
+                    Yt = tt => {
+                      Lt(!0), gt("soft-navigation", tt.navigationId, tt.interactionId, tt.name, tt.startTime)
                     },
-                    Ii = ii => {
-                      for (const ui of ii) "soft-navigation" !== ui.entryType ? Wi.l(ui) : Gi(ui);
-                      li()
+                    Dt = tt => {
+                      for (const rt of tt) "soft-navigation" !== rt.entryType ? Nt.l(rt) : Yt(rt);
+                      Lt()
                     },
-                    vi = ["layout-shift"];
-                  me(ui) && vi.push("soft-navigation");
-                  const Si = We(vi, Ii);
-                  Si && (ei = BU(ii, Ri, De, ui.reportAllChanges), Ui.onHidden((() => {
-                    Ii(Si.takeRecords()), ei(!0)
-                  })), wU((() => {
-                    mi("back-forward-cache", Ri.navigationId, Ri.navigationInteractionId, Ri.navigationURL, JU()), pU(ei)
-                  })), setTimeout(ei))
+                    dt = ["layout-shift"];
+                  Nk(rt) && dt.push("soft-navigation");
+                  const xt = Sk(dt, Dt);
+                  xt && (kt = vB(tt, St, nk, rt.reportAllChanges), Bt.onHidden((() => {
+                    Dt(xt.takeRecords()), kt(!0)
+                  })), HB((() => {
+                    gt("back-forward-cache", St.navigationId, St.navigationInteractionId, St.navigationURL, eB()), IB(kt)
+                  })), setTimeout(kt))
                 })))
-              }((ui => {
-                ii((ii => {
-                  let ui = {};
-                  if (ii.entries.length) {
-                    const Ui = ii.entries.reduce(((ii, ui) => ii.value > ui.value ? ii : ui));
-                    if (Ui?.sources?.length) {
-                      const ii = Ze(Ui.sources);
-                      ii && (ui = {
-                        largestShiftTarget: ei.get(ii),
-                        largestShiftTime: Ui.startTime,
-                        largestShiftValue: Ui.value,
-                        largestShiftSource: ii,
-                        largestShiftEntry: Ui,
-                        loadState: FU(Ui.startTime)
+              }((rt => {
+                tt((tt => {
+                  let rt = {};
+                  if (tt.entries.length) {
+                    const Bt = tt.entries.reduce(((tt, rt) => tt.value > rt.value ? tt : rt));
+                    if (Bt?.sources?.length) {
+                      const tt = Uk(Bt.sources);
+                      tt && (rt = {
+                        largestShiftTarget: kt.get(tt),
+                        largestShiftTime: Bt.startTime,
+                        largestShiftValue: Bt.value,
+                        largestShiftSource: tt,
+                        largestShiftEntry: Bt,
+                        loadState: JB(Bt.startTime)
                       })
                     }
                   }
-                  return Object.assign(ii, {
-                    attribution: ui
+                  return Object.assign(tt, {
+                    attribution: rt
                   })
-                })(ui))
-              }), ui)
-          }((ii => {
+                })(rt))
+              }), rt)
+          }((tt => {
             const {
-              loadState: ui,
-              largestShiftValue: Ui,
-              largestShiftTime: ei,
-              largestShiftTarget: Ri
-            } = ii.attribution, Wi = this.buildInitialValues(ii);
-            this.addIfPresent(Wi, "largest_shift_value", Ui), this.addIfPresent(Wi, "largest_shift_time", ei);
-            const mi = this.buildInitialContext(ii);
-            this.addIfPresent(mi, Ve, ui), this.addIfPresent(mi, "largest_shift_target", Ri), this.pushMeasurement(Wi, mi)
+              loadState: rt,
+              largestShiftValue: Bt,
+              largestShiftTime: kt,
+              largestShiftTarget: St
+            } = tt.attribution, Nt = this.buildInitialValues(tt);
+            this.addIfPresent(Nt, "largest_shift_value", Bt), this.addIfPresent(Nt, "largest_shift_time", kt);
+            const gt = this.buildInitialContext(tt);
+            this.addIfPresent(gt, yk, rt), this.addIfPresent(gt, "largest_shift_target", St), this.pushMeasurement(Nt, gt)
           }), {
-            reportAllChanges: null === (ii = this.webVitalConfig) || void 0 === ii ? void 0 : ii.reportAllChanges
+            reportAllChanges: null === (tt = this.webVitalConfig) || void 0 === tt ? void 0 : tt.reportAllChanges
           })
         }
         measureFCP() {
-          var ii;
-          ! function(ii) {
-            let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            const Ui = MU(ui = Object.assign({}, ui), Ie);
-            me(ui) && (Ui.u = new Map), Pe((ui => {
-              ii((ii => {
-                let ui = {
+          var tt;
+          ! function(tt) {
+            let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            const Bt = lB(rt = Object.assign({}, rt), Yk);
+            Nk(rt) && (Bt.u = new Map), xk((rt => {
+              tt((tt => {
+                let rt = {
                   timeToFirstByte: 0,
-                  firstByteToFCP: ii.value,
-                  loadState: FU(JU())
+                  firstByteToFCP: tt.value,
+                  loadState: JB(eB())
                 };
-                if ("soft-navigation" !== ii.navigationType) {
-                  if (ii.entries.length) {
-                    const Ui = oU(),
-                      ei = ii.entries.at(-1);
-                    if (Ui) {
-                      const Ri = Ui.responseStart,
-                        Wi = Ui.activationStart || 0,
-                        mi = Math.max(0, Ri - Wi);
-                      ui = {
-                        timeToFirstByte: mi,
-                        firstByteToFCP: ii.value - mi,
-                        loadState: FU(ii.entries[0].startTime),
-                        navigationEntry: Ui,
-                        fcpEntry: ei
+                if ("soft-navigation" !== tt.navigationType) {
+                  if (tt.entries.length) {
+                    const Bt = uB(),
+                      kt = tt.entries.at(-1);
+                    if (Bt) {
+                      const St = Bt.responseStart,
+                        Nt = Bt.activationStart || 0,
+                        gt = Math.max(0, St - Nt);
+                      rt = {
+                        timeToFirstByte: gt,
+                        firstByteToFCP: tt.value - gt,
+                        loadState: JB(tt.entries[0].startTime),
+                        navigationEntry: Bt,
+                        fcpEntry: kt
                       }
                     }
                   }
                 } else {
-                  const ei = Ui.u?.get(ii.navigationId);
-                  ei && (ui = {
+                  const kt = Bt.u?.get(tt.navigationId);
+                  kt && (rt = {
                     timeToFirstByte: 0,
-                    firstByteToFCP: ii.value,
+                    firstByteToFCP: tt.value,
                     loadState: "complete",
-                    navigationEntry: ei
+                    navigationEntry: kt
                   })
                 }
-                return Object.assign(ii, {
-                  attribution: ui
+                return Object.assign(tt, {
+                  attribution: rt
                 })
-              })(ui))
-            }), ui)
-          }((ii => {
+              })(rt))
+            }), rt)
+          }((tt => {
             const {
-              firstByteToFCP: ui,
-              timeToFirstByte: Ui,
-              loadState: ei
-            } = ii.attribution, Ri = this.buildInitialValues(ii);
-            this.addIfPresent(Ri, "first_byte_to_fcp", ui), this.addIfPresent(Ri, He, Ui);
-            const Wi = this.buildInitialContext(ii);
-            this.addIfPresent(Wi, Ve, ei), this.pushMeasurement(Ri, Wi)
+              firstByteToFCP: rt,
+              timeToFirstByte: Bt,
+              loadState: kt
+            } = tt.attribution, St = this.buildInitialValues(tt);
+            this.addIfPresent(St, "first_byte_to_fcp", rt), this.addIfPresent(St, Fk, Bt);
+            const Nt = this.buildInitialContext(tt);
+            this.addIfPresent(Nt, yk, kt), this.pushMeasurement(St, Nt)
           }), {
-            reportAllChanges: null === (ii = this.webVitalConfig) || void 0 === ii ? void 0 : ii.reportAllChanges
+            reportAllChanges: null === (tt = this.webVitalConfig) || void 0 === tt ? void 0 : tt.reportAllChanges
           })
         }
         measureINP() {
-          var ii;
-          qe((ii => {
-            var ui;
+          var tt;
+          hk((tt => {
+            var rt;
             const {
-              interactionTime: Ui,
-              presentationDelay: ei,
-              inputDelay: Ri,
-              processingDuration: Wi,
-              nextPaintTime: mi,
-              loadState: li,
-              interactionTarget: Gi,
-              interactionType: Ii,
-              totalScriptDuration: vi,
-              totalStyleAndLayoutDuration: Si,
-              totalPaintDuration: Pi,
-              totalUnattributedDuration: Di,
-              longestScript: Zi
-            } = ii.attribution, Xi = this.buildInitialValues(ii);
-            this.addIfPresent(Xi, "interaction_time", Ui), this.addIfPresent(Xi, "presentation_delay", ei), this.addIfPresent(Xi, "input_delay", Ri), this.addIfPresent(Xi, "processing_duration", Wi), this.addIfPresent(Xi, "next_paint_time", mi), this.addNumberIfDefined(Xi, "total_script_duration", vi), this.addNumberIfDefined(Xi, "total_style_and_layout_duration", Si), this.addNumberIfDefined(Xi, "total_paint_duration", Pi), this.addNumberIfDefined(Xi, "total_unattributed_duration", Di), this.addNumberIfDefined(Xi, "longest_script_intersecting_duration", null === Zi || void 0 === Zi ? void 0 : Zi.intersectingDuration);
-            const Qi = this.buildInitialContext(ii);
-            this.addIfPresent(Qi, Ve, li), this.addIfPresent(Qi, "interaction_target", Gi), this.addIfPresent(Qi, "interaction_type", Ii), this.addIfPresent(Qi, "longest_script_subpart", null === Zi || void 0 === Zi ? void 0 : Zi.subpart), this.addIfPresent(Qi, "longest_script_invoker_type", null === Zi || void 0 === Zi ? void 0 : Zi.entry.invokerType), (null === (ui = this.webVitalConfig) || void 0 === ui ? void 0 : ui.trackAttributionSources) && (this.addIfPresent(Qi, "longest_script_invoker", null === Zi || void 0 === Zi ? void 0 : Zi.entry.invoker), this.addIfPresent(Qi, "longest_script_source_url", null === Zi || void 0 === Zi ? void 0 : Zi.entry.sourceURL), this.addIfPresent(Qi, "longest_script_source_function_name", null === Zi || void 0 === Zi ? void 0 : Zi.entry.sourceFunctionName), this.addIfPresent(Qi, "longest_script_source_char_position", void 0 !== (null === Zi || void 0 === Zi ? void 0 : Zi.entry.sourceCharPosition) ? String(Zi.entry.sourceCharPosition) : void 0)), this.pushMeasurement(Xi, Qi)
+              interactionTime: Bt,
+              presentationDelay: kt,
+              inputDelay: St,
+              processingDuration: Nt,
+              nextPaintTime: gt,
+              loadState: Lt,
+              interactionTarget: Yt,
+              interactionType: Dt,
+              totalScriptDuration: dt,
+              totalStyleAndLayoutDuration: xt,
+              totalPaintDuration: nt,
+              totalUnattributedDuration: Ut,
+              longestScript: Mt
+            } = tt.attribution, it = this.buildInitialValues(tt);
+            this.addIfPresent(it, "interaction_time", Bt), this.addIfPresent(it, "presentation_delay", kt), this.addIfPresent(it, "input_delay", St), this.addIfPresent(it, "processing_duration", Nt), this.addIfPresent(it, "next_paint_time", gt), this.addNumberIfDefined(it, "total_script_duration", dt), this.addNumberIfDefined(it, "total_style_and_layout_duration", xt), this.addNumberIfDefined(it, "total_paint_duration", nt), this.addNumberIfDefined(it, "total_unattributed_duration", Ut), this.addNumberIfDefined(it, "longest_script_intersecting_duration", null === Mt || void 0 === Mt ? void 0 : Mt.intersectingDuration);
+            const Wt = this.buildInitialContext(tt);
+            this.addIfPresent(Wt, yk, Lt), this.addIfPresent(Wt, "interaction_target", Yt), this.addIfPresent(Wt, "interaction_type", Dt), this.addIfPresent(Wt, "longest_script_subpart", null === Mt || void 0 === Mt ? void 0 : Mt.subpart), this.addIfPresent(Wt, "longest_script_invoker_type", null === Mt || void 0 === Mt ? void 0 : Mt.entry.invokerType), (null === (rt = this.webVitalConfig) || void 0 === rt ? void 0 : rt.trackAttributionSources) && (this.addIfPresent(Wt, "longest_script_invoker", null === Mt || void 0 === Mt ? void 0 : Mt.entry.invoker), this.addIfPresent(Wt, "longest_script_source_url", null === Mt || void 0 === Mt ? void 0 : Mt.entry.sourceURL), this.addIfPresent(Wt, "longest_script_source_function_name", null === Mt || void 0 === Mt ? void 0 : Mt.entry.sourceFunctionName), this.addIfPresent(Wt, "longest_script_source_char_position", void 0 !== (null === Mt || void 0 === Mt ? void 0 : Mt.entry.sourceCharPosition) ? String(Mt.entry.sourceCharPosition) : void 0)), this.pushMeasurement(it, Wt)
           }), {
-            reportAllChanges: null === (ii = this.webVitalConfig) || void 0 === ii ? void 0 : ii.reportAllChanges
+            reportAllChanges: null === (tt = this.webVitalConfig) || void 0 === tt ? void 0 : tt.reportAllChanges
           })
         }
         measureLCP() {
-          var ii;
-          ! function(ii) {
-            let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            null != (ui = Object.assign({}, ui)).resourceBufferSize && (re = ui.resourceBufferSize);
-            const Ui = MU(ui, he),
-              ei = new WeakMap;
-            me(ui) && (Ui.u = new Map), Ui.m = ii => {
-                const Ui = ii.element;
-                if (Ui) {
-                  const Ri = ui.generateTarget?.(Ui) ?? aU(Ui);
-                  ei.set(ii, Ri)
-                } else ii.id && ei.set(ii, `#${ii.id}`)
+          var tt;
+          ! function(tt) {
+            let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            null != (rt = Object.assign({}, rt)).resourceBufferSize && (Pk = rt.resourceBufferSize);
+            const Bt = lB(rt, Ok),
+              kt = new WeakMap;
+            Nk(rt) && (Bt.u = new Map), Bt.m = tt => {
+                const Bt = tt.element;
+                if (Bt) {
+                  const St = rt.generateTarget?.(Bt) ?? qB(Bt);
+                  kt.set(tt, St)
+                } else tt.id && kt.set(tt, `#${tt.id}`)
               },
-              function(ii) {
-                let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                  Ui = !1;
-                const ei = me(ui);
-                ve((() => {
-                  let Ri, Wi = ee(),
-                    mi = Re("LCP");
-                  const li = MU(ui, he),
-                    Gi = (ei, li, Gi, Ii, vi) => {
-                      mi = Re("LCP", -1, ei, li, Gi, Ii, vi), Ri = BU(ii, mi, ge, ui.reportAllChanges), Ui = !1, "soft-navigation" === ei && (Wi = ee(!0))
+              function(tt) {
+                let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                  Bt = !1;
+                const kt = Nk(rt);
+                Dk((() => {
+                  let St, Nt = Bk(),
+                    gt = kk("LCP");
+                  const Lt = lB(rt, Ok),
+                    Yt = (kt, Lt, Yt, Dt, dt) => {
+                      gt = kk("LCP", -1, kt, Lt, Yt, Dt, dt), St = vB(tt, gt, jk, rt.reportAllChanges), Bt = !1, "soft-navigation" === kt && (Nt = Bk(!0))
                     },
-                    Ii = ii => {
-                      li.u && ii.navigationId && le(li.u, ii), Ui || Ri(!0), Gi("soft-navigation", ii.navigationId, ii.interactionId, ii.name, ii.startTime);
-                      const ui = ii.getLargestInteractionContentfulPaint?.();
-                      ui && vi([ui])
+                    Dt = tt => {
+                      Lt.u && tt.navigationId && gk(Lt.u, tt), Bt || St(!0), Yt("soft-navigation", tt.navigationId, tt.interactionId, tt.name, tt.startTime);
+                      const rt = tt.getLargestInteractionContentfulPaint?.();
+                      rt && dt([rt])
                     },
-                    vi = ii => {
-                      ui.reportAllChanges || ei || (ii = ii.slice(-1));
-                      for (const ui of ii) {
-                        if (!ui) continue;
-                        if ("soft-navigation" === ui.entryType) {
-                          Ii(ui);
+                    dt = tt => {
+                      rt.reportAllChanges || kt || (tt = tt.slice(-1));
+                      for (const rt of tt) {
+                        if (!rt) continue;
+                        if ("soft-navigation" === rt.entryType) {
+                          Dt(rt);
                           continue
                         }
-                        let ii = 0,
-                          Ui = [],
-                          ei = ui.startTime;
-                        if ("largest-contentful-paint" === ui.entryType) ii = Math.max(ui.startTime - LU(), 0), li.l(ui), Ui = [ui];
-                        else if ("interaction-contentful-paint" === ui.entryType) {
-                          const Ri = ui;
-                          if (!mi.navigationId) continue;
-                          if ("interactionId" in Ri && Ri.interactionId != mi.navigationInteractionId) continue;
-                          ei = Ri.largestContentfulPaint?.renderTime || 0, ii = Math.max(ei - ui.startTime, 0), Ri.largestContentfulPaint && (li.l(Ri.largestContentfulPaint), Ui = [Ri.largestContentfulPaint])
+                        let tt = 0,
+                          Bt = [],
+                          kt = rt.startTime;
+                        if ("largest-contentful-paint" === rt.entryType) tt = Math.max(rt.startTime - GB(), 0), Lt.l(rt), Bt = [rt];
+                        else if ("interaction-contentful-paint" === rt.entryType) {
+                          const St = rt;
+                          if (!gt.navigationId) continue;
+                          if ("interactionId" in St && St.interactionId != gt.navigationInteractionId) continue;
+                          kt = St.largestContentfulPaint?.renderTime || 0, tt = Math.max(kt - rt.startTime, 0), St.largestContentfulPaint && (Lt.l(St.largestContentfulPaint), Bt = [St.largestContentfulPaint])
                         }
-                        ei < Wi.firstHiddenTime && (mi.value = ii, mi.entries = Ui, Ri())
+                        kt < Nt.firstHiddenTime && (gt.value = tt, gt.entries = Bt, St())
                       }
                     },
-                    Si = ["largest-contentful-paint"];
-                  ei && Si.push("interaction-contentful-paint", "soft-navigation");
-                  const Pi = We(Si, vi);
-                  if (Pi) {
-                    Ri = BU(ii, mi, ge, ui.reportAllChanges);
-                    const Wi = ["keydown", "click", "visibilitychange"],
-                      li = ii => {
-                        if (ii.isTrusted && !Ui) {
-                          const ii = mi.id;
-                          te((() => {
-                            if (!Ui) {
-                              if (!ei) {
-                                Pi.disconnect();
-                                for (const ii of Wi) removeEventListener(ii, li, {
+                    xt = ["largest-contentful-paint"];
+                  kt && xt.push("interaction-contentful-paint", "soft-navigation");
+                  const nt = Sk(xt, dt);
+                  if (nt) {
+                    St = vB(tt, gt, jk, rt.reportAllChanges);
+                    const Nt = ["keydown", "click", "visibilitychange"],
+                      Lt = tt => {
+                        if (tt.isTrusted && !Bt) {
+                          const tt = gt.id;
+                          Qk((() => {
+                            if (!Bt) {
+                              if (!kt) {
+                                nt.disconnect();
+                                for (const tt of Nt) removeEventListener(tt, Lt, {
                                   capture: !0
                                 })
                               }
-                              ii === mi.id && (Ui = !0, Ri(!0))
+                              tt === gt.id && (Bt = !0, St(!0))
                             }
                           }))
                         }
                       };
-                    for (const ii of Wi) addEventListener(ii, li, {
+                    for (const tt of Nt) addEventListener(tt, Lt, {
                       capture: !0
                     });
-                    wU((ei => {
-                      Gi("back-forward-cache", mi.navigationId, mi.navigationInteractionId, mi.navigationURL, JU()), Ri = BU(ii, mi, ge, ui.reportAllChanges), pU((() => {
-                        mi.value = performance.now() - ei.timeStamp, Ui = !0, Ri(!0)
+                    HB((kt => {
+                      Yt("back-forward-cache", gt.navigationId, gt.navigationInteractionId, gt.navigationURL, eB()), St = vB(tt, gt, jk, rt.reportAllChanges), IB((() => {
+                        gt.value = performance.now() - kt.timeStamp, Bt = !0, St(!0)
                       }))
                     }))
                   }
                 }))
-              }((ui => {
-                ii((ii => {
-                  let ui = {
+              }((rt => {
+                tt((tt => {
+                  let rt = {
                     timeToFirstByte: 0,
                     resourceLoadDelay: 0,
                     resourceLoadDuration: 0,
-                    elementRenderDelay: ii.value
+                    elementRenderDelay: tt.value
                   };
-                  if (ii.entries.length) {
-                    const Ri = ii.entries.at(-1),
-                      Wi = ii => ii.name === Ri.url && (ii.requestStart || ii.startTime) <= Ri.startTime,
-                      mi = Ri.url && (ke.findLast(Wi) || performance.getEntriesByType("resource").findLast(Wi));
-                    let li;
-                    ui.target = ei.get(Ri), ui.lcpEntry = Ri, Ri.url && (ui.url = Ri.url), mi && (ui.lcpResourceEntry = mi);
-                    let Gi = 0,
-                      Ii = 0;
-                    if ("soft-navigation" !== ii.navigationType ? (li = oU(), Gi = li?.activationStart ?? 0, Ii = li?.responseStart ?? 0) : (Gi = ii.navigationStartTime || 0, li = Ui.u?.get(ii.navigationId)), li) {
-                      const Ui = Math.max(0, Ii - Gi),
-                        ei = Math.max(Ui, mi ? (mi.requestStart || mi.startTime) - Gi : 0),
-                        Ri = Math.min(ii.value, Math.max(ei, mi ? mi.responseEnd - Gi : 0));
-                      ui = {
-                        ...ui,
-                        timeToFirstByte: Ui,
-                        resourceLoadDelay: ei - Ui,
-                        resourceLoadDuration: Ri - ei,
-                        elementRenderDelay: ii.value - Ri,
-                        navigationEntry: li
+                  if (tt.entries.length) {
+                    const St = tt.entries.at(-1),
+                      Nt = tt => tt.name === St.url && (tt.requestStart || tt.startTime) <= St.startTime,
+                      gt = St.url && (ck.findLast(Nt) || performance.getEntriesByType("resource").findLast(Nt));
+                    let Lt;
+                    rt.target = kt.get(St), rt.lcpEntry = St, St.url && (rt.url = St.url), gt && (rt.lcpResourceEntry = gt);
+                    let Yt = 0,
+                      Dt = 0;
+                    if ("soft-navigation" !== tt.navigationType ? (Lt = uB(), Yt = Lt?.activationStart ?? 0, Dt = Lt?.responseStart ?? 0) : (Yt = tt.navigationStartTime || 0, Lt = Bt.u?.get(tt.navigationId)), Lt) {
+                      const Bt = Math.max(0, Dt - Yt),
+                        kt = Math.max(Bt, gt ? (gt.requestStart || gt.startTime) - Yt : 0),
+                        St = Math.min(tt.value, Math.max(kt, gt ? gt.responseEnd - Yt : 0));
+                      rt = {
+                        ...rt,
+                        timeToFirstByte: Bt,
+                        resourceLoadDelay: kt - Bt,
+                        resourceLoadDuration: St - kt,
+                        elementRenderDelay: tt.value - St,
+                        navigationEntry: Lt
                       }
                     }
                   }
-                  return Object.assign(ii, {
-                    attribution: ui
+                  return Object.assign(tt, {
+                    attribution: rt
                   })
-                })(ui))
-              }), ui)
-          }((ii => {
-            var ui;
+                })(rt))
+              }), rt)
+          }((tt => {
+            var rt;
             const {
-              elementRenderDelay: Ui,
-              resourceLoadDelay: ei,
-              resourceLoadDuration: Ri,
-              timeToFirstByte: Wi,
-              target: mi,
-              url: li,
-              lcpResourceEntry: Gi
-            } = ii.attribution, Ii = this.buildInitialValues(ii);
-            this.addIfPresent(Ii, "element_render_delay", Ui), this.addIfPresent(Ii, "resource_load_delay", ei), this.addIfPresent(Ii, "resource_load_duration", Ri), this.addIfPresent(Ii, He, Wi);
-            const vi = this.buildInitialContext(ii);
-            this.addIfPresent(vi, "element", mi), (null === (ui = this.webVitalConfig) || void 0 === ui ? void 0 : ui.trackAttributionSources) && (this.addIfPresent(vi, "resource_url", li), this.addIfPresent(vi, "resource_delivery_type", null === Gi || void 0 === Gi ? void 0 : Gi.deliveryType), this.addIfPresent(vi, "resource_initiator_type", null === Gi || void 0 === Gi ? void 0 : Gi.initiatorType)), this.pushMeasurement(Ii, vi)
+              elementRenderDelay: Bt,
+              resourceLoadDelay: kt,
+              resourceLoadDuration: St,
+              timeToFirstByte: Nt,
+              target: gt,
+              url: Lt,
+              lcpResourceEntry: Yt
+            } = tt.attribution, Dt = this.buildInitialValues(tt);
+            this.addIfPresent(Dt, "element_render_delay", Bt), this.addIfPresent(Dt, "resource_load_delay", kt), this.addIfPresent(Dt, "resource_load_duration", St), this.addIfPresent(Dt, Fk, Nt);
+            const dt = this.buildInitialContext(tt);
+            this.addIfPresent(dt, "element", gt), (null === (rt = this.webVitalConfig) || void 0 === rt ? void 0 : rt.trackAttributionSources) && (this.addIfPresent(dt, "resource_url", Lt), this.addIfPresent(dt, "resource_delivery_type", null === Yt || void 0 === Yt ? void 0 : Yt.deliveryType), this.addIfPresent(dt, "resource_initiator_type", null === Yt || void 0 === Yt ? void 0 : Yt.initiatorType)), this.pushMeasurement(Dt, dt)
           }), {
-            reportAllChanges: null === (ii = this.webVitalConfig) || void 0 === ii ? void 0 : ii.reportAllChanges
+            reportAllChanges: null === (tt = this.webVitalConfig) || void 0 === tt ? void 0 : tt.reportAllChanges
           })
         }
         measureTTFB() {
-          var ii;
-          ! function(ii) {
-            ! function(ii) {
-              let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-              const Ui = me(ui);
-              let ei = Re("TTFB"),
-                Ri = BU(ii, ei, je, ui.reportAllChanges);
-              ne((() => {
-                const Wi = oU();
-                if (Wi) {
-                  const mi = Wi.responseStart;
-                  ei.value = Math.max(mi - LU(), 0), ei.entries = [Wi], Ri(!0), wU((() => {
-                    ei = Re("TTFB", 0, "back-forward-cache", ei.navigationId, ei.navigationInteractionId, ei.navigationURL, JU()), Ri = BU(ii, ei, je, ui.reportAllChanges), Ri(!0)
-                  })), Ui && We(["soft-navigation"], (Ui => {
-                    Ui.forEach((Ui => {
-                      Ui.navigationId && (ei = Re("TTFB", 0, "soft-navigation", Ui.navigationId, Ui.interactionId, Ui.name, Ui.startTime), ei.entries = [Ui], Ri = BU(ii, ei, je, ui.reportAllChanges), Ri(!0))
+          var tt;
+          ! function(tt) {
+            ! function(tt) {
+              let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+              const Bt = Nk(rt);
+              let kt = kk("TTFB"),
+                St = vB(tt, kt, bk, rt.reportAllChanges);
+              mk((() => {
+                const Nt = uB();
+                if (Nt) {
+                  const gt = Nt.responseStart;
+                  kt.value = Math.max(gt - GB(), 0), kt.entries = [Nt], St(!0), HB((() => {
+                    kt = kk("TTFB", 0, "back-forward-cache", kt.navigationId, kt.navigationInteractionId, kt.navigationURL, eB()), St = vB(tt, kt, bk, rt.reportAllChanges), St(!0)
+                  })), Bt && Sk(["soft-navigation"], (Bt => {
+                    Bt.forEach((Bt => {
+                      Bt.navigationId && (kt = kk("TTFB", 0, "soft-navigation", Bt.navigationId, Bt.interactionId, Bt.name, Bt.startTime), kt.entries = [Bt], St = vB(tt, kt, bk, rt.reportAllChanges), St(!0))
                     }))
-                  }), ui)
+                  }), rt)
                 }
               }))
-            }((ui => {
-              ii((ii => {
-                const ui = ii.entries[0];
-                let Ui = {
+            }((rt => {
+              tt((tt => {
+                const rt = tt.entries[0];
+                let Bt = {
                   waitingDuration: 0,
                   cacheDuration: 0,
                   dnsDuration: 0,
                   connectionDuration: 0,
                   requestDuration: 0,
-                  navigationEntry: ui
+                  navigationEntry: rt
                 };
-                if (ii.entries.length && ui instanceof PerformanceNavigationTiming) {
-                  const ei = ui.activationStart || 0,
-                    Ri = Math.max((ui.workerStart || ui.fetchStart || 0) - ei, 0),
-                    Wi = Math.max(ui.domainLookupStart - ei, 0),
-                    mi = Math.max(ui.connectStart - ei, 0),
-                    li = Math.max(ui.connectEnd - ei, 0);
-                  Ui = {
-                    waitingDuration: Ri,
-                    cacheDuration: Wi - Ri,
-                    dnsDuration: mi - Wi,
-                    connectionDuration: li - mi,
-                    requestDuration: ii.value - li,
-                    navigationEntry: ui
+                if (tt.entries.length && rt instanceof PerformanceNavigationTiming) {
+                  const kt = rt.activationStart || 0,
+                    St = Math.max((rt.workerStart || rt.fetchStart || 0) - kt, 0),
+                    Nt = Math.max(rt.domainLookupStart - kt, 0),
+                    gt = Math.max(rt.connectStart - kt, 0),
+                    Lt = Math.max(rt.connectEnd - kt, 0);
+                  Bt = {
+                    waitingDuration: St,
+                    cacheDuration: Nt - St,
+                    dnsDuration: gt - Nt,
+                    connectionDuration: Lt - gt,
+                    requestDuration: tt.value - Lt,
+                    navigationEntry: rt
                   }
                 }
-                return Object.assign(ii, {
-                  attribution: Ui
+                return Object.assign(tt, {
+                  attribution: Bt
                 })
-              })(ui))
+              })(rt))
             }), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
-          }((ii => {
+          }((tt => {
             const {
-              dnsDuration: ui,
-              connectionDuration: Ui,
-              requestDuration: ei,
-              waitingDuration: Ri,
-              cacheDuration: Wi
-            } = ii.attribution, mi = this.buildInitialValues(ii);
-            this.addIfPresent(mi, "dns_duration", ui), this.addIfPresent(mi, "connection_duration", Ui), this.addIfPresent(mi, "request_duration", ei), this.addIfPresent(mi, "waiting_duration", Ri), this.addIfPresent(mi, "cache_duration", Wi);
-            const li = this.buildInitialContext(ii);
-            this.pushMeasurement(mi, li)
+              dnsDuration: rt,
+              connectionDuration: Bt,
+              requestDuration: kt,
+              waitingDuration: St,
+              cacheDuration: Nt
+            } = tt.attribution, gt = this.buildInitialValues(tt);
+            this.addIfPresent(gt, "dns_duration", rt), this.addIfPresent(gt, "connection_duration", Bt), this.addIfPresent(gt, "request_duration", kt), this.addIfPresent(gt, "waiting_duration", St), this.addIfPresent(gt, "cache_duration", Nt);
+            const Lt = this.buildInitialContext(tt);
+            this.pushMeasurement(gt, Lt)
           }), {
-            reportAllChanges: null === (ii = this.webVitalConfig) || void 0 === ii ? void 0 : ii.reportAllChanges
+            reportAllChanges: null === (tt = this.webVitalConfig) || void 0 === tt ? void 0 : tt.reportAllChanges
           })
         }
-        buildInitialValues(ii) {
+        buildInitialValues(tt) {
           return {
-            [ii.name.toLowerCase()]: ii.value,
-            delta: ii.delta
+            [tt.name.toLowerCase()]: tt.value,
+            delta: tt.delta
           }
         }
-        buildInitialContext(ii) {
-          var ui;
-          const Ui = null !== (ui = Uu("com.grafana.faro.lastNavigationId", Ci)) && void 0 !== ui ? ui : yU;
+        buildInitialContext(tt) {
+          var rt;
+          const Bt = null !== (rt = rr("com.grafana.faro.lastNavigationId", Rt)) && void 0 !== rt ? rt : CB;
           return {
-            id: ii.id,
-            rating: ii.rating,
-            navigation_type: ii.navigationType,
-            navigation_entry_id: Ui
+            id: tt.id,
+            rating: tt.rating,
+            navigation_type: tt.navigationType,
+            navigation_entry_id: Bt
           }
         }
-        pushMeasurement(ii, ui) {
+        pushMeasurement(tt, rt) {
           this.corePushMeasurement({
             type: "web-vitals",
-            values: ii
+            values: tt
           }, {
-            context: ui
+            context: rt
           })
         }
-        addIfPresent(ii, ui, Ui) {
-          Ui && (ii[ui] = Ui)
+        addIfPresent(tt, rt, Bt) {
+          Bt && (tt[rt] = Bt)
         }
-        addNumberIfDefined(ii, ui, Ui) {
-          void 0 !== Ui && (ii[ui] = Ui)
+        addNumberIfDefined(tt, rt, Bt) {
+          void 0 !== Bt && (tt[rt] = Bt)
         }
       },
-      fe = class extends eU {
+      ak = class extends BB {
         constructor() {
-          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-web-vitals", this.version = RU
+          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-web-vitals", this.version = kB
         }
         initialize() {
-          this.logDebug("Initializing"), new Ee(this.api.pushMeasurement, this.config.webVitalsInstrumentation).initialize()
+          this.logDebug("Initializing"), new pk(this.api.pushMeasurement, this.config.webVitalsInstrumentation).initialize()
         }
       };
-    const Ne = /^00-[a-f0-9]{32}-[a-f0-9]{16}-[0-9]{1,2}$/;
+    const sk = /^00-[a-f0-9]{32}-[a-f0-9]{16}-[0-9]{1,2}$/;
 
-    function ye() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-      for (const ui of ii)
-        if ("traceparent" === ui.name) {
-          if (!Ne.test(ui.description)) continue;
-          const [, ii, Ui] = ui.description.split("-");
-          if (null != ii && null != Ui) return {
-            traceId: ii,
-            spanId: Ui
+    function Ck() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+      for (const rt of tt)
+        if ("traceparent" === rt.name) {
+          if (!sk.test(rt.description)) continue;
+          const [, tt, Bt] = rt.description.split("-");
+          if (null != tt && null != Bt) return {
+            traceId: tt,
+            spanId: Bt
           };
           break
         }
     }
 
-    function Ke(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    function Vk(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         wallNow: Date.now(),
         monoNow: performance.now()
       };
       const {
-        wallNow: Ui,
-        monoNow: ei
-      } = ui;
-      return Math.min(Ui, Ui - (ei - ii))
+        wallNow: Bt,
+        monoNow: kt
+      } = rt;
+      return Math.min(Bt, Bt - (kt - tt))
     }
 
-    function ce(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      for (const [Ui, ei] of Object.entries(ui)) {
-        const ui = ii[Ui];
-        return null != ui && (ni(ei) ? ei.includes(ui) : ui === ei)
+    function Tk(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      for (const [Bt, kt] of Object.entries(rt)) {
+        const rt = tt[Bt];
+        return null != rt && (mt(kt) ? kt.includes(rt) : rt === kt)
       }
       return !0
     }
 
-    function oe(ii) {
+    function uk(tt) {
       const {
-        connectEnd: ui,
-        connectStart: Ui,
-        decodedBodySize: ei,
-        domainLookupEnd: Ri,
-        domainLookupStart: Wi,
-        duration: mi,
-        encodedBodySize: li,
-        fetchStart: Gi,
-        initiatorType: Ii,
-        name: vi,
-        nextHopProtocol: Si,
-        redirectEnd: Pi,
-        redirectStart: Di,
-        renderBlockingStatus: Zi,
-        requestStart: Xi,
-        responseEnd: Qi,
-        responseStart: zi,
-        responseStatus: Yi,
-        secureConnectionStart: di,
-        transferSize: si,
-        workerStart: Oi
-      } = ii;
+        connectEnd: rt,
+        connectStart: Bt,
+        decodedBodySize: kt,
+        domainLookupEnd: St,
+        domainLookupStart: Nt,
+        duration: gt,
+        encodedBodySize: Lt,
+        fetchStart: Yt,
+        initiatorType: Dt,
+        name: dt,
+        nextHopProtocol: xt,
+        redirectEnd: nt,
+        redirectStart: Ut,
+        renderBlockingStatus: Mt,
+        requestStart: it,
+        responseEnd: Wt,
+        responseStart: ft,
+        responseStatus: Kt,
+        secureConnectionStart: Zt,
+        transferSize: Xt,
+        workerStart: Qt
+      } = tt;
       return {
-        name: vi,
-        httpHost: xe(vi),
-        duration: ae(mi),
-        tcpHandshakeTime: ae(ui - Ui),
-        dnsLookupTime: ae(Ri - Wi),
-        tlsNegotiationTime: ae(ui - di),
-        responseStatus: ae(Yi),
-        redirectTime: ae(Pi - Di),
-        requestTime: ae(zi - Xi),
-        responseTime: ae(Qi - zi),
-        fetchTime: ae(Qi - Gi),
-        serviceWorkerTime: ae(Oi > 0 ? Gi - Oi : 0),
-        decodedBodySize: ae(ei),
-        encodedBodySize: ae(li),
+        name: dt,
+        httpHost: Ak(dt),
+        duration: qk(gt),
+        tcpHandshakeTime: qk(rt - Bt),
+        dnsLookupTime: qk(St - Nt),
+        tlsNegotiationTime: qk(rt - Zt),
+        responseStatus: qk(Kt),
+        redirectTime: qk(nt - Ut),
+        requestTime: qk(ft - it),
+        responseTime: qk(Wt - ft),
+        fetchTime: qk(Wt - Yt),
+        serviceWorkerTime: qk(Qt > 0 ? Yt - Qt : 0),
+        decodedBodySize: qk(kt),
+        encodedBodySize: qk(Lt),
         cacheHitStatus: function() {
-          let ii = "fullLoad";
-          0 === si ? ei > 0 && (ii = "cache") : null != Yi ? 304 === Yi && (ii = "conditionalFetch") : li > 0 && si < li && (ii = "conditionalFetch");
-          return ii
+          let tt = "fullLoad";
+          0 === Xt ? kt > 0 && (tt = "cache") : null != Kt ? 304 === Kt && (tt = "conditionalFetch") : Lt > 0 && Xt < Lt && (tt = "conditionalFetch");
+          return tt
         }(),
-        renderBlockingStatus: ae(Zi),
-        protocol: Si,
-        initiatorType: Ii,
+        renderBlockingStatus: qk(Mt),
+        protocol: xt,
+        initiatorType: Dt,
         visibilityState: document.visibilityState,
-        ttfb: ae(zi - Xi),
-        transferSize: ae(si)
+        ttfb: qk(ft - it),
+        transferSize: qk(Xt)
       }
     }
 
-    function Fe(ii) {
+    function Jk(tt) {
       const {
-        activationStart: ui,
-        domComplete: Ui,
-        domContentLoadedEventEnd: ei,
-        domContentLoadedEventStart: Ri,
-        domInteractive: Wi,
-        fetchStart: mi,
-        loadEventEnd: li,
-        loadEventStart: Gi,
-        responseStart: Ii,
-        type: vi
-      } = ii, Si = function() {
-        var ii;
-        return null != (null === (ii = performance.timing) || void 0 === ii ? void 0 : ii.domLoading) ? performance.timing.domLoading - performance.timeOrigin : null
+        activationStart: rt,
+        domComplete: Bt,
+        domContentLoadedEventEnd: kt,
+        domContentLoadedEventStart: St,
+        domInteractive: Nt,
+        fetchStart: gt,
+        loadEventEnd: Lt,
+        loadEventStart: Yt,
+        responseStart: Dt,
+        type: dt
+      } = tt, xt = function() {
+        var tt;
+        return null != (null === (tt = performance.timing) || void 0 === tt ? void 0 : tt.domLoading) ? performance.timing.domLoading - performance.timeOrigin : null
       }();
-      return Pu(Pu({}, oe(ii)), {}, {
-        pageLoadTime: ae(Ui - mi),
-        documentParsingTime: ae(Si ? Wi - Si : null),
-        domProcessingTime: ae(Ui - Wi),
-        domContentLoadHandlerTime: ae(ei - Ri),
-        onLoadTime: ae(li - Gi),
-        ttfb: ae(Math.max(Ii - (null !== ui && void 0 !== ui ? ui : 0), 0)),
-        type: vi
+      return xr(xr({}, uk(tt)), {}, {
+        pageLoadTime: qk(Bt - gt),
+        documentParsingTime: qk(xt ? Nt - xt : null),
+        domProcessingTime: qk(Bt - Nt),
+        domContentLoadHandlerTime: qk(kt - St),
+        onLoadTime: qk(Lt - Yt),
+        ttfb: qk(Math.max(Dt - (null !== rt && void 0 !== rt ? rt : 0), 0)),
+        type: dt
       })
     }
 
-    function xe(ii) {
+    function Ak(tt) {
       try {
-        return new URL(ii).host || yU
-      } catch (ui) {
-        return yU
+        return new URL(tt).host || CB
+      } catch (rt) {
+        return CB
       }
     }
 
-    function ae(ii) {
-      return null == ii ? yU : "number" === typeof ii ? Math.round(ii > 0 ? ii : 0).toString() : ii.toString()
+    function qk(tt) {
+      return null == tt ? CB : "number" === typeof tt ? Math.round(tt > 0 ? tt : 0).toString() : tt.toString()
     }
-    const Ae = {
+    const zk = {
       initiatorType: ["xmlhttprequest", "fetch"]
     };
 
-    function Me(ii, ui, Ui, ei, Ri, Wi, mi) {
+    function lk(tt, rt, Bt, kt, St, Nt, gt) {
       try {
-        var li = ii[Wi](mi),
-          Gi = li.value
-      } catch (ii) {
-        return void Ui(ii)
+        var Lt = tt[Nt](gt),
+          Yt = Lt.value
+      } catch (tt) {
+        return void Bt(tt)
       }
-      li.done ? ui(Gi) : Promise.resolve(Gi).then(ei, Ri)
+      Lt.done ? rt(Yt) : Promise.resolve(Yt).then(kt, St)
     }
 
-    function be(ii) {
+    function ek(tt) {
       return function() {
-        var ui = this,
-          Ui = arguments;
-        return new Promise((function(ei, Ri) {
-          var Wi = ii.apply(ui, Ui);
+        var rt = this,
+          Bt = arguments;
+        return new Promise((function(kt, St) {
+          var Nt = tt.apply(rt, Bt);
 
-          function mi(ii) {
-            Me(Wi, ei, Ri, mi, li, "next", ii)
+          function gt(tt) {
+            lk(Nt, kt, St, gt, Lt, "next", tt)
           }
 
-          function li(ii) {
-            Me(Wi, ei, Ri, mi, li, "throw", ii)
+          function Lt(tt) {
+            lk(Nt, kt, St, gt, Lt, "throw", tt)
           }
-          mi(void 0)
+          gt(void 0)
         }))
       }
     }
-    const Je = new sU;
-    var we = class extends eU {
+    const Hk = new ZB;
+    var vk = class extends BB {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-performance", this.version = RU
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-performance", this.version = kB
       }
       initialize() {
-        var ii = this;
+        var tt = this;
         if (!("PerformanceObserver" in window)) return void this.logDebug("performance observer not supported. Disable performance instrumentation.");
-        let ui = !1;
-        const Ui = () => {
-          ! function(ii) {
-            if ("complete" === document.readyState) ii();
+        let rt = !1;
+        const Bt = () => {
+          ! function(tt) {
+            if ("complete" === document.readyState) tt();
             else {
-              const ui = () => {
-                "complete" === document.readyState && (ii(), document.removeEventListener("readystatechange", ui))
+              const rt = () => {
+                "complete" === document.readyState && (tt(), document.removeEventListener("readystatechange", rt))
               };
-              document.addEventListener("readystatechange", ui)
+              document.addEventListener("readystatechange", rt)
             }
-          }(be((function*() {
-            if (ui) return;
-            const Ui = ii.api.pushEvent,
+          }(ek((function*() {
+            if (rt) return;
+            const Bt = tt.api.pushEvent,
               {
-                faroNavigationId: ei
-              } = yield function(ii) {
-                let ui;
-                const Ui = new Promise((ii => {
-                  ui = ii
+                faroNavigationId: kt
+              } = yield function(tt) {
+                let rt;
+                const Bt = new Promise((tt => {
+                  rt = tt
                 }));
-                return new PerformanceObserver((Ui => {
-                  var ei;
-                  const [Ri] = Ui.getEntries();
-                  if (null == Ri || Bi(Ri.name)) return;
-                  const Wi = Ri.toJSON();
-                  let mi = ye(null === Wi || void 0 === Wi ? void 0 : Wi.serverTiming);
-                  const li = null !== (ei = Uu("com.grafana.faro.lastNavigationId", Ci)) && void 0 !== ei ? ei : yU,
-                    Gi = Pu(Pu({}, Fe(Wi)), {}, {
-                      faroNavigationId: du(),
-                      faroPreviousNavigationId: li
+                return new PerformanceObserver((Bt => {
+                  var kt;
+                  const [St] = Bt.getEntries();
+                  if (null == St || It(St.name)) return;
+                  const Nt = St.toJSON();
+                  let gt = Ck(null === Nt || void 0 === Nt ? void 0 : Nt.serverTiming);
+                  const Lt = null !== (kt = rr("com.grafana.faro.lastNavigationId", Rt)) && void 0 !== kt ? kt : CB,
+                    Yt = xr(xr({}, Jk(Nt)), {}, {
+                      faroNavigationId: Kr(),
+                      faroPreviousNavigationId: Lt
                     });
-                  eu("com.grafana.faro.lastNavigationId", Gi.faroNavigationId, Ci), ii("faro.performance.navigation", Gi, void 0, {
-                    spanContext: mi,
-                    timestampOverwriteMs: Ke(Wi.startTime)
-                  }), ui(Gi)
+                  Br("com.grafana.faro.lastNavigationId", Yt.faroNavigationId, Rt), tt("faro.performance.navigation", Yt, void 0, {
+                    spanContext: gt,
+                    timestampOverwriteMs: Vk(Nt.startTime)
+                  }), rt(Yt)
                 })).observe({
                   type: "navigation",
                   buffered: !0
-                }), Ui
-              }(Ui);
-            ui || null == ei || function(ii, ui, Ui, ei) {
-              const Ri = ei.trackResources;
-              new PerformanceObserver((ei => {
-                const Wi = ei.getEntries(),
-                  mi = {
+                }), Bt
+              }(Bt);
+            rt || null == kt || function(tt, rt, Bt, kt) {
+              const St = kt.trackResources;
+              new PerformanceObserver((kt => {
+                const Nt = kt.getEntries(),
+                  gt = {
                     wallNow: Date.now(),
                     monoNow: performance.now()
                   };
-                for (const li of Wi) {
-                  if (Bi(li.name)) continue;
-                  null === Ui || void 0 === Ui || Ui.notify({
+                for (const Lt of Nt) {
+                  if (It(Lt.name)) continue;
+                  null === Bt || void 0 === Bt || Bt.notify({
                     type: "resource"
                   });
-                  const ei = li.toJSON();
-                  let Wi = ye(null === ei || void 0 === ei ? void 0 : ei.serverTiming);
-                  (null == Ri && ce(ei, Ae) || Ri) && ui("faro.performance.resource", Pu(Pu({}, oe(ei)), {}, {
-                    faroNavigationId: ii,
-                    faroResourceId: du()
+                  const kt = Lt.toJSON();
+                  let Nt = Ck(null === kt || void 0 === kt ? void 0 : kt.serverTiming);
+                  (null == St && Tk(kt, zk) || St) && rt("faro.performance.resource", xr(xr({}, uk(kt)), {}, {
+                    faroNavigationId: tt,
+                    faroResourceId: Kr()
                   }), void 0, {
-                    spanContext: Wi,
-                    timestampOverwriteMs: Ke(ei.startTime, mi)
+                    spanContext: Nt,
+                    timestampOverwriteMs: Vk(kt.startTime, gt)
                   })
                 }
               })).observe({
                 type: "resource",
                 buffered: !0
               })
-            }(ei, Ui, Je, ii.config)
+            }(kt, Bt, Hk, tt.config)
           })))
         };
         this.cancelInitialization = () => {
-          ui = !0, document.removeEventListener("prerenderingchange", Ui)
-        }, document.prerendering ? document.addEventListener("prerenderingchange", Ui, {
+          rt = !0, document.removeEventListener("prerenderingchange", Bt)
+        }, document.prerendering ? document.addEventListener("prerenderingchange", Bt, {
           once: !0
-        }) : Ui()
+        }) : Bt()
       }
       destroy() {
-        var ii;
-        null === (ii = this.cancelInitialization) || void 0 === ii || ii.call(this), this.cancelInitialization = void 0
+        var tt;
+        null === (tt = this.cancelInitialization) || void 0 === tt || tt.call(this), this.cancelInitialization = void 0
       }
     };
-    const Be = "data-faro-user-action-name",
-      pe = Be.replace(/-name$/, "-timeout"),
-      Le = 1e3;
+    const Ik = "data-faro-user-action-name",
+      Gk = Ik.replace(/-name$/, "-timeout"),
+      Rk = 1e3;
 
-    function Ce(ii) {
-      return `data-${(ii.startsWith("data-")?ii.slice(5):ii).replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase()}`
+    function Ek(tt) {
+      return `data-${(tt.startsWith("data-")?tt.slice(5):tt).replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase()}`
     }
 
-    function iR(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100,
-        Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Mu;
-      if (void 0 === ii) return ui;
-      let ei = NaN;
+    function tS(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100,
+        Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lr;
+      if (void 0 === tt) return rt;
+      let kt = NaN;
       try {
-        ei = "string" === typeof ii && "" === ii.trim() ? NaN : Number(ii)
-      } catch (Ri) {}
-      return !Number.isFinite(ei) || ei <= 0 ? (Ui(`initialActivityTimeout must be a finite number greater than zero; using ${ui} ms`), ui) : ei > 1e3 ? (Ui(`initialActivityTimeout cannot exceed ${Le} ms; clamping to the maximum`), Le) : ei
+        kt = "string" === typeof tt && "" === tt.trim() ? NaN : Number(tt)
+      } catch (St) {}
+      return !Number.isFinite(kt) || kt <= 0 ? (Bt(`initialActivityTimeout must be a finite number greater than zero; using ${rt} ms`), rt) : kt > 1e3 ? (Bt(`initialActivityTimeout cannot exceed ${Rk} ms; clamping to the maximum`), Rk) : kt
     }
 
-    function uR(ii, ui, Ui) {
-      return void 0 !== ii && window.clearTimeout(ii), window.setTimeout((() => {
-        ui()
-      }), Ui)
+    function rS(tt, rt, Bt) {
+      return void 0 !== tt && window.clearTimeout(tt), window.setTimeout((() => {
+        rt()
+      }), Bt)
     }
 
-    function UR(ii) {
-      return ii.type === dU
+    function BS(tt) {
+      return tt.type === KB
     }
-    let eR, RR;
+    let kS, SS;
 
-    function WR() {
-      return eR || (eR = new sU), RR || (RR = new MutationObserver(((ii, ui) => {
-        eR.notify({
+    function NS() {
+      return kS || (kS = new ZB), SS || (SS = new MutationObserver(((tt, rt) => {
+        kS.notify({
           type: "dom-mutation"
         })
-      })), RR.observe(document, {
+      })), SS.observe(document, {
         attributes: !0,
         childList: !0,
         subtree: !0,
         characterData: !0
-      })), eR
+      })), kS
     }
-    const mR = "fetch",
-      lR = "xhr";
-    let GR, IR, vR, SR, PR = !1;
+    const gS = "fetch",
+      LS = "xhr";
+    let YS, DS, dS, xS, nS = !1;
 
-    function DR() {
-      if (GR) return GR;
+    function US() {
+      if (YS) return YS;
 
-      function ii(ii) {
-        GR.notify({
-          type: YU,
-          request: ii
+      function tt(tt) {
+        YS.notify({
+          type: fB,
+          request: tt
         })
       }
 
-      function ui(ii) {
-        GR.notify({
-          type: dU,
-          request: ii
+      function rt(tt) {
+        YS.notify({
+          type: KB,
+          request: tt
         })
       }
-      return GR = new sU, PR || (! function(ii) {
+      return YS = new ZB, nS || (! function(tt) {
         let {
-          onRequestEnd: ui,
-          onRequestStart: Ui
-        } = ii;
-        vR || (vR = window.fetch);
+          onRequestEnd: rt,
+          onRequestStart: Bt
+        } = tt;
+        dS || (dS = window.fetch);
         window.fetch = function() {
-          var ii, ei;
-          const Ri = null !== (ii = Li(arguments[0])) && void 0 !== ii ? ii : "",
-            Wi = Bi(Ri),
-            mi = (null !== (ei = arguments[1]) && void 0 !== ei ? ei : {}).method,
-            li = du();
-          return Wi || Ui({
-            url: Ri,
-            method: mi,
-            requestId: li,
-            apiType: mR
-          }), vR.apply(this, arguments).then((ii => (Wi || ui({
-            url: Ri,
-            method: mi,
-            requestId: li,
-            apiType: mR
-          }), ii))).catch((ii => {
-            throw Wi || ui({
-              url: Ri,
-              method: mi,
-              requestId: li,
-              apiType: mR
-            }), ii
+          var tt, kt;
+          const St = null !== (tt = Gt(arguments[0])) && void 0 !== tt ? tt : "",
+            Nt = It(St),
+            gt = (null !== (kt = arguments[1]) && void 0 !== kt ? kt : {}).method,
+            Lt = Kr();
+          return Nt || Bt({
+            url: St,
+            method: gt,
+            requestId: Lt,
+            apiType: gS
+          }), dS.apply(this, arguments).then((tt => (Nt || rt({
+            url: St,
+            method: gt,
+            requestId: Lt,
+            apiType: gS
+          }), tt))).catch((tt => {
+            throw Nt || rt({
+              url: St,
+              method: gt,
+              requestId: Lt,
+              apiType: gS
+            }), tt
           }))
         }
       }({
-        onRequestStart: ii,
-        onRequestEnd: ui
-      }), function(ii) {
+        onRequestStart: tt,
+        onRequestEnd: rt
+      }), function(tt) {
         let {
-          onRequestStart: ui,
-          onRequestEnd: Ui
-        } = ii;
-        IR || (IR = XMLHttpRequest.prototype.open);
+          onRequestStart: rt,
+          onRequestEnd: Bt
+        } = tt;
+        DS || (DS = XMLHttpRequest.prototype.open);
         XMLHttpRequest.prototype.open = function() {
-          const ii = arguments[1],
-            ei = Bi(ii),
-            Ri = arguments[0],
-            Wi = du();
+          const tt = arguments[1],
+            kt = It(tt),
+            St = arguments[0],
+            Nt = Kr();
           this.addEventListener("loadstart", (function() {
-            ei || ui({
-              url: ii,
-              method: Ri,
-              requestId: Wi,
-              apiType: lR
+            kt || rt({
+              url: tt,
+              method: St,
+              requestId: Nt,
+              apiType: LS
             })
           })), this.addEventListener("load", (function() {
-            ei || Ui({
-              url: ii,
-              method: Ri,
-              requestId: Wi,
-              apiType: lR
+            kt || Bt({
+              url: tt,
+              method: St,
+              requestId: Nt,
+              apiType: LS
             })
           })), this.addEventListener("error", (function() {
-            ei || Ui({
-              url: ii,
-              method: Ri,
-              requestId: Wi,
-              apiType: lR
+            kt || Bt({
+              url: tt,
+              method: St,
+              requestId: Nt,
+              apiType: LS
             })
           })), this.addEventListener("abort", (function() {
-            ei || Ui({
-              url: ii,
-              method: Ri,
-              requestId: Wi,
-              apiType: lR
+            kt || Bt({
+              url: tt,
+              method: St,
+              requestId: Nt,
+              apiType: LS
             })
-          })), IR.apply(this, arguments)
+          })), DS.apply(this, arguments)
         }
       }({
-        onRequestStart: ii,
-        onRequestEnd: ui
-      }), PR = !0), GR
+        onRequestStart: tt,
+        onRequestEnd: rt
+      }), nS = !0), YS
     }
-    let ZR, XR = !1;
-    let QR = function(ii) {
-      return ii[ii.Started = 0] = "Started", ii[ii.Halted = 1] = "Halted", ii[ii.Cancelled = 2] = "Cancelled", ii[ii.Ended = 3] = "Ended", ii
+    let MS, iS = !1;
+    let WS = function(tt) {
+      return tt[tt.Started = 0] = "Started", tt[tt.Halted = 1] = "Halted", tt[tt.Cancelled = 2] = "Cancelled", tt[tt.Ended = 3] = "Ended", tt
     }({});
-    var zR = class {
-      constructor(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100;
-        this.userAction = ii, this.logDebug = ui, this.initialActivityTimeout = Ui, this.http = DR(), this.dom = WR(), this.perf = (SR || (SR = new sU), XR || (ZR = Je.subscribe((ii => {
-          "resource" === ii.type && SR.notify({
+    var fS = class {
+      constructor(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100;
+        this.userAction = tt, this.logDebug = rt, this.initialActivityTimeout = Bt, this.http = US(), this.dom = NS(), this.perf = (xS || (xS = new ZB), iS || (MS = Hk.subscribe((tt => {
+          "resource" === tt.type && xS.notify({
             type: "resource-entry"
           })
-        })), XR = !0), SR), this.isValid = !1, this.runningRequests = new Map
+        })), iS = !0), xS), this.isValid = !1, this.runningRequests = new Map
       }
       attach() {
-        this.allMonitorsSub = (new sU).merge(this.http, this.dom, this.perf).takeWhile((() => [QR.Started, QR.Halted].includes(this.userAction.getState()))).filter((ii => !!(this.userAction.getState() !== QR.Halted || UR(ii) && this.runningRequests.has(ii.request.requestId)))).subscribe((ii => {
-          (function(ii) {
-            return ii.type === YU
-          })(ii) && this.runningRequests.set(ii.request.requestId, ii.request), UR(ii) && this.runningRequests.delete(ii.request.requestId), UR(ii) ? this.userAction.getState() === QR.Halted && 0 === this.runningRequests.size && this.endAction() : (this.isValid || (this.isValid = !0, this.clearTimer(this.startupTid)), this.scheduleFollowUp())
-        })), this.stateSub = this.userAction.filter((ii => [QR.Ended, QR.Cancelled].includes(ii))).first().subscribe((() => this.cleanup())), this.startupTid = uR(this.startupTid, (() => {
+        this.allMonitorsSub = (new ZB).merge(this.http, this.dom, this.perf).takeWhile((() => [WS.Started, WS.Halted].includes(this.userAction.getState()))).filter((tt => !!(this.userAction.getState() !== WS.Halted || BS(tt) && this.runningRequests.has(tt.request.requestId)))).subscribe((tt => {
+          (function(tt) {
+            return tt.type === fB
+          })(tt) && this.runningRequests.set(tt.request.requestId, tt.request), BS(tt) && this.runningRequests.delete(tt.request.requestId), BS(tt) ? this.userAction.getState() === WS.Halted && 0 === this.runningRequests.size && this.endAction() : (this.isValid || (this.isValid = !0, this.clearTimer(this.startupTid)), this.scheduleFollowUp())
+        })), this.stateSub = this.userAction.filter((tt => [WS.Ended, WS.Cancelled].includes(tt))).first().subscribe((() => this.cleanup())), this.startupTid = rS(this.startupTid, (() => {
           this.logDebug("User action not sent; no DOM, resource, or HTTP activity:", this.userAction.name), this.cancelAction()
         }), this.initialActivityTimeout)
       }
       scheduleFollowUp() {
         this.clearTimer(this.followUpTid), this.followUpTid = window.setTimeout((() => {
-          this.userAction.getState() === QR.Started && this.runningRequests.size > 0 ? this.haltAction() : this.isValid ? this.endAction() : this.cancelAction()
+          this.userAction.getState() === WS.Started && this.runningRequests.size > 0 ? this.haltAction() : this.isValid ? this.endAction() : this.cancelAction()
         }), 100)
       }
       haltAction() {
-        this.userAction.getState() === QR.Started && (this.userAction.halt(), this.startHaltTimeout())
+        this.userAction.getState() === WS.Started && (this.userAction.halt(), this.startHaltTimeout())
       }
       startHaltTimeout() {
-        this.clearTimer(this.haltTid), this.haltTid = uR(this.haltTid, (() => {
-          this.userAction.getState() === QR.Halted && this.endAction()
+        this.clearTimer(this.haltTid), this.haltTid = rS(this.haltTid, (() => {
+          this.userAction.getState() === WS.Halted && this.endAction()
         }), 1e4)
       }
       endAction() {
@@ -2614,183 +2614,183 @@ export const modules = {
         this.userAction.cancel(), this.cleanup()
       }
       cleanup() {
-        var ii, ui;
-        this.clearTimer(this.startupTid), this.clearTimer(this.followUpTid), this.clearTimer(this.haltTid), null === (ii = this.allMonitorsSub) || void 0 === ii || ii.unsubscribe(), null === (ui = this.stateSub) || void 0 === ui || ui.unsubscribe(), this.allMonitorsSub = void 0, this.stateSub = void 0, this.runningRequests.clear()
+        var tt, rt;
+        this.clearTimer(this.startupTid), this.clearTimer(this.followUpTid), this.clearTimer(this.haltTid), null === (tt = this.allMonitorsSub) || void 0 === tt || tt.unsubscribe(), null === (rt = this.stateSub) || void 0 === rt || rt.unsubscribe(), this.allMonitorsSub = void 0, this.stateSub = void 0, this.runningRequests.clear()
       }
-      clearTimer(ii) {
-        void 0 !== ii && window.clearTimeout(ii)
+      clearTimer(tt) {
+        void 0 !== tt && window.clearTimeout(tt)
       }
     };
 
-    function YR(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Mu;
-      var Ui;
+    function KS(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lr;
+      var Bt;
       const {
-        api: ei,
-        config: Ri,
-        internalLogger: Wi
-      } = ii, mi = iR(null === (Ui = Ri.userActionsInstrumentation) || void 0 === Ui ? void 0 : Ui.initialActivityTimeout, 100, ui);
+        api: kt,
+        config: St,
+        internalLogger: Nt
+      } = tt, gt = tS(null === (Bt = St.userActionsInstrumentation) || void 0 === Bt ? void 0 : Bt.initialActivityTimeout, 100, rt);
       return {
-        processUserEvent: function(ii) {
-          var ui, Ui;
-          const Wi = null !== (ui = null === (Ui = Ri.userActionsInstrumentation) || void 0 === Ui ? void 0 : Ui.dataAttributeName) && void 0 !== ui ? ui : Be,
-            mi = ii.target;
-          if (!(mi instanceof Element)) return;
-          const li = function(ii, ui) {
-              let Ui = ii;
-              for (; Ui;) {
-                if (Ui.hasAttribute(ui)) return Ui;
-                Ui = Ui.parentElement
+        processUserEvent: function(tt) {
+          var rt, Bt;
+          const Nt = null !== (rt = null === (Bt = St.userActionsInstrumentation) || void 0 === Bt ? void 0 : Bt.dataAttributeName) && void 0 !== rt ? rt : Ik,
+            gt = tt.target;
+          if (!(gt instanceof Element)) return;
+          const Lt = function(tt, rt) {
+              let Bt = tt;
+              for (; Bt;) {
+                if (Bt.hasAttribute(rt)) return Bt;
+                Bt = Bt.parentElement
               }
               return null
-            }(mi, Ce(Wi)),
-            Gi = function(ii, ui) {
-              if (!ii) return;
-              const Ui = function(ii) {
-                  return Ce(ii).slice(5).replace(/-(.)/g, ((ii, ui) => ui.toUpperCase()))
-                }(ui),
-                ei = ii.dataset;
-              for (const Ri in ei)
-                if (Ri === Ui) return ei[Ri]
-            }(li, Wi);
-          if (!li || !Gi) return;
-          const Ii = function(ii, ui) {
-            const Ui = ii.getAttribute(function(ii) {
-              const ui = Ce(ii);
-              return ui.endsWith("-name") ? `${ui.slice(0,-5)}-timeout` : `${ui}-timeout`
-            }(ui));
-            return null === Ui ? void 0 : Number(Ui)
-          }(li, Wi);
-          ei.startUserAction(Gi, {}, {
-            triggerName: ii.type,
-            initialActivityTimeout: Ii
+            }(gt, Ek(Nt)),
+            Yt = function(tt, rt) {
+              if (!tt) return;
+              const Bt = function(tt) {
+                  return Ek(tt).slice(5).replace(/-(.)/g, ((tt, rt) => rt.toUpperCase()))
+                }(rt),
+                kt = tt.dataset;
+              for (const St in kt)
+                if (St === Bt) return kt[St]
+            }(Lt, Nt);
+          if (!Lt || !Yt) return;
+          const Dt = function(tt, rt) {
+            const Bt = tt.getAttribute(function(tt) {
+              const rt = Ek(tt);
+              return rt.endsWith("-name") ? `${rt.slice(0,-5)}-timeout` : `${rt}-timeout`
+            }(rt));
+            return null === Bt ? void 0 : Number(Bt)
+          }(Lt, Nt);
+          kt.startUserAction(Yt, {}, {
+            triggerName: tt.type,
+            initialActivityTimeout: Dt
           })
         },
-        processUserActionStarted: function(ii, Ui) {
-          const ei = ii,
-            Ri = iR(Ui, mi, ui);
-          new zR(ei, Wi.debug, Ri).attach()
+        processUserActionStarted: function(tt, Bt) {
+          const kt = tt,
+            St = tS(Bt, gt, rt);
+          new fS(kt, Nt.debug, St).attach()
         }
       }
     }
-    const dR = "user_action_start",
-      sR = {
+    const ZS = "user_action_start",
+      XS = {
         Normal: "normal",
         Critical: "critical"
       };
-    var OR = class {
+    var QS = class {
         constructor() {
           this.buffer = []
         }
-        addItem(ii) {
-          this.buffer.push(ii)
+        addItem(tt) {
+          this.buffer.push(tt)
         }
-        flushBuffer(ii) {
-          if (ji(ii))
-            for (const ui of this.buffer) ii(ui);
+        flushBuffer(tt) {
+          if (bt(tt))
+            for (const rt of this.buffer) tt(rt);
           this.buffer.length = 0
         }
         size() {
           return this.buffer.length
         }
       },
-      tR = class extends sU {
-        constructor(ii) {
+      wS = class extends ZB {
+        constructor(tt) {
           let {
-            name: ui,
-            parentId: Ui,
-            trigger: ei,
-            transports: Ri,
-            attributes: Wi,
-            trackUserActionsExcludeItem: mi,
-            importance: li = sR.Normal,
-            pushEvent: Gi
-          } = ii;
-          super(), this.name = ui, this.attributes = Wi, this.id = du(), this.trigger = ei, this.parentId = null !== Ui && void 0 !== Ui ? Ui : this.id, this.trackUserActionsExcludeItem = mi, this.importance = li, this._pushEvent = Gi, this._itemBuffer = new OR, this._transports = Ri, this._state = 0, this._start()
+            name: rt,
+            parentId: Bt,
+            trigger: kt,
+            transports: St,
+            attributes: Nt,
+            trackUserActionsExcludeItem: gt,
+            importance: Lt = XS.Normal,
+            pushEvent: Yt
+          } = tt;
+          super(), this.name = rt, this.attributes = Nt, this.id = Kr(), this.trigger = kt, this.parentId = null !== Bt && void 0 !== Bt ? Bt : this.id, this.trackUserActionsExcludeItem = gt, this.importance = Lt, this._pushEvent = Yt, this._itemBuffer = new QS, this._transports = St, this._state = 0, this._start()
         }
-        addItem(ii) {
-          return 0 === this._state && (this._itemBuffer.addItem(ii), !0)
+        addItem(tt) {
+          return 0 === this._state && (this._itemBuffer.addItem(tt), !0)
         }
         _start() {
-          this._state = 0, 0 === this._state && (this.startTime = Zu(), this._startTimeMono = Xu())
+          this._state = 0, 0 === this._state && (this.startTime = Ur(), this._startTimeMono = Mr())
         }
         halt() {
           0 === this._state && (this._state = 1, this.notify(this._state))
         }
         cancel() {
-          0 === this._state && this._itemBuffer.flushBuffer((ii => {
-            this._transports.execute(ii)
+          0 === this._state && this._itemBuffer.flushBuffer((tt => {
+            this._transports.execute(tt)
           })), this._state = 2, this.notify(this._state)
         }
         end() {
           if (2 === this._state) return;
-          const ii = Zu(),
-            ui = Xu() - this._startTimeMono;
-          this._state = 3, this._itemBuffer.flushBuffer((ii => {
-            if (function(ii, ui) {
-                return (null === ui || void 0 === ui ? void 0 : ui(ii)) || "measurement" === ii.type && "web-vitals" === ii.payload.type
-              }(ii, this.trackUserActionsExcludeItem)) return void this._transports.execute(ii);
-            const ui = iU(iU({}, ii), {}, {
-              payload: iU(iU({}, ii.payload), {}, {
+          const tt = Ur(),
+            rt = Mr() - this._startTimeMono;
+          this._state = 3, this._itemBuffer.flushBuffer((tt => {
+            if (function(tt, rt) {
+                return (null === rt || void 0 === rt ? void 0 : rt(tt)) || "measurement" === tt.type && "web-vitals" === tt.payload.type
+              }(tt, this.trackUserActionsExcludeItem)) return void this._transports.execute(tt);
+            const rt = Er(Er({}, tt), {}, {
+              payload: Er(Er({}, tt.payload), {}, {
                 action: {
                   parentId: this.id,
                   name: this.name
                 }
               })
             });
-            this._transports.execute(ui)
-          })), this._state = 3, this.notify(this._state), this._pushEvent("faro.user.action", iU({
+            this._transports.execute(rt)
+          })), this._state = 3, this.notify(this._state), this._pushEvent("faro.user.action", Er({
             userActionName: this.name,
             userActionStartTime: this.startTime.toString(),
-            userActionEndTime: ii.toString(),
-            userActionDuration: ui.toString(),
+            userActionEndTime: tt.toString(),
+            userActionDuration: rt.toString(),
             userActionTrigger: this.trigger,
             userActionImportance: this.importance
-          }, Ku(this.attributes)), void 0, {
+          }, Vr(this.attributes)), void 0, {
             timestampOverwriteMs: this.startTime,
-            customPayloadTransformer: ii => (ii.action = {
+            customPayloadTransformer: tt => (tt.action = {
               id: this.id,
               name: this.name
-            }, ii)
+            }, tt)
           })
         }
         getState() {
           return this._state
         }
       };
-    const TR = new sU;
+    const hS = new ZB;
 
-    function qR(ii, ui) {
-      return !!ii && (0 === (null === ii || void 0 === ii ? void 0 : ii.getState()) && (ii.addItem(ui), !0))
+    function OS(tt, rt) {
+      return !!tt && (0 === (null === tt || void 0 === tt ? void 0 : tt.getState()) && (tt.addItem(rt), !0))
     }
-    var hR = class extends eU {
+    var jS = class extends BB {
         constructor() {
-          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-user-action", this.version = RU
+          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-user-action", this.version = kB
         }
         initialize() {
           const {
-            processUserEvent: ii,
-            processUserActionStarted: ui
-          } = YR(Xi, (ii => this.logWarn(ii)));
-          this._processUserEvent = ii, this._processKeydown = ui => {
-            [" ", "Enter"].includes(ui.key) && ii(ui)
-          }, window.addEventListener("pointerdown", this._processUserEvent), window.addEventListener("keydown", this._processKeydown), this._userActionSub = TR.subscribe((ii => {
+            processUserEvent: tt,
+            processUserActionStarted: rt
+          } = KS(it, (tt => this.logWarn(tt)));
+          this._processUserEvent = tt, this._processKeydown = rt => {
+            [" ", "Enter"].includes(rt.key) && tt(rt)
+          }, window.addEventListener("pointerdown", this._processUserEvent), window.addEventListener("keydown", this._processKeydown), this._userActionSub = hS.subscribe((tt => {
             let {
-              type: Ui,
-              userAction: ei,
-              initialActivityTimeout: Ri
-            } = ii;
-            "user_action_start" === Ui && ui(ei, Ri)
+              type: Bt,
+              userAction: kt,
+              initialActivityTimeout: St
+            } = tt;
+            "user_action_start" === Bt && rt(kt, St)
           }))
         }
         destroy() {
-          var ii;
-          this._processUserEvent && window.removeEventListener("pointerdown", this._processUserEvent), this._processKeydown && window.removeEventListener("keydown", this._processKeydown), null === (ii = this._userActionSub) || void 0 === ii || ii.unsubscribe()
+          var tt;
+          this._processUserEvent && window.removeEventListener("pointerdown", this._processUserEvent), this._processKeydown && window.removeEventListener("keydown", this._processKeydown), null === (tt = this._userActionSub) || void 0 === tt || tt.unsubscribe()
         }
       },
-      gR = class extends eU {
+      PS = class extends BB {
         constructor() {
-          super(), this.name = "@grafana/faro-web-sdk:instrumentation-csp", this.version = RU, this.boundSecuritypolicyviolationHandler = this.securitypolicyviolationHandler.bind(this)
+          super(), this.name = "@grafana/faro-web-sdk:instrumentation-csp", this.version = kB, this.boundSecuritypolicyviolationHandler = this.securitypolicyviolationHandler.bind(this)
         }
         initialize() {
           document.addEventListener("securitypolicyviolation", this.boundSecuritypolicyviolationHandler)
@@ -2798,239 +2798,239 @@ export const modules = {
         destroy() {
           document.removeEventListener("securitypolicyviolation", this.boundSecuritypolicyviolationHandler)
         }
-        securitypolicyviolationHandler(ii) {
-          const ui = {
-            blockedURI: ii.blockedURI,
-            columnNumber: ii.columnNumber,
-            disposition: ii.disposition,
-            documentURI: ii.documentURI,
-            effectiveDirective: ii.effectiveDirective,
-            lineNumber: ii.lineNumber,
-            originalPolicy: ii.originalPolicy,
-            referrer: ii.referrer,
-            sample: ii.sample,
-            sourceFile: ii.sourceFile,
-            statusCode: ii.statusCode,
-            violatedDirective: ii.violatedDirective
+        securitypolicyviolationHandler(tt) {
+          const rt = {
+            blockedURI: tt.blockedURI,
+            columnNumber: tt.columnNumber,
+            disposition: tt.disposition,
+            documentURI: tt.documentURI,
+            effectiveDirective: tt.effectiveDirective,
+            lineNumber: tt.lineNumber,
+            originalPolicy: tt.originalPolicy,
+            referrer: tt.referrer,
+            sample: tt.sample,
+            sourceFile: tt.sourceFile,
+            statusCode: tt.statusCode,
+            violatedDirective: tt.violatedDirective
           };
-          this.api.pushEvent("securitypolicyviolation", Ku(ui))
+          this.api.pushEvent("securitypolicyviolation", Vr(rt))
         }
       };
-    var rR = class extends sU {
-      constructor(ii, ui) {
-        var Ui, ei, Ri, Wi;
-        super(), this._tracking = !1, this.eventsObservable = ii, this._options = {
-          inactivityMs: null !== (Ui = null === ui || void 0 === ui ? void 0 : ui.inactivityMs) && void 0 !== Ui ? Ui : 100,
-          drainTimeoutMs: null !== (ei = null === ui || void 0 === ui ? void 0 : ui.drainTimeoutMs) && void 0 !== ei ? ei : 1e4,
-          isOperationStart: null !== (Ri = null === ui || void 0 === ui ? void 0 : ui.isOperationStart) && void 0 !== Ri ? Ri : () => {},
-          isOperationEnd: null !== (Wi = null === ui || void 0 === ui ? void 0 : ui.isOperationEnd) && void 0 !== Wi ? Wi : () => {}
+    var cS = class extends ZB {
+      constructor(tt, rt) {
+        var Bt, kt, St, Nt;
+        super(), this._tracking = !1, this.eventsObservable = tt, this._options = {
+          inactivityMs: null !== (Bt = null === rt || void 0 === rt ? void 0 : rt.inactivityMs) && void 0 !== Bt ? Bt : 100,
+          drainTimeoutMs: null !== (kt = null === rt || void 0 === rt ? void 0 : rt.drainTimeoutMs) && void 0 !== kt ? kt : 1e4,
+          isOperationStart: null !== (St = null === rt || void 0 === rt ? void 0 : rt.isOperationStart) && void 0 !== St ? St : () => {},
+          isOperationEnd: null !== (Nt = null === rt || void 0 === rt ? void 0 : rt.isOperationEnd) && void 0 !== Nt ? Nt : () => {}
         }, this._initialize()
       }
       _initialize() {
-        this.eventsObservable.filter((() => this._tracking)).subscribe((ii => {
-          var ui;
-          this._lastEventTime = Xu(), null === (ui = this._currentEvents) || void 0 === ui || ui.push(ii);
-          const Ui = this._options.isOperationStart(ii);
-          var ei;
-          Ui && (null === (ei = this._activeOperations) || void 0 === ei || ei.set(Ui, !0));
-          const Ri = this._options.isOperationEnd(ii);
-          var Wi;
-          Ri && (null === (Wi = this._activeOperations) || void 0 === Wi || Wi.delete(Ri));
+        this.eventsObservable.filter((() => this._tracking)).subscribe((tt => {
+          var rt;
+          this._lastEventTime = Mr(), null === (rt = this._currentEvents) || void 0 === rt || rt.push(tt);
+          const Bt = this._options.isOperationStart(tt);
+          var kt;
+          Bt && (null === (kt = this._activeOperations) || void 0 === kt || kt.set(Bt, !0));
+          const St = this._options.isOperationEnd(tt);
+          var Nt;
+          St && (null === (Nt = this._activeOperations) || void 0 === Nt || Nt.delete(St));
           this._scheduleInactivityCheck()
         }))
       }
       startTracking() {
-        this._tracking || (this._tracking = !0, this._startTime = Xu(), this._lastEventTime = this._startTime, this.notify({
+        this._tracking || (this._tracking = !0, this._startTime = Mr(), this._lastEventTime = this._startTime, this.notify({
           message: "tracking-started"
         }), this._currentEvents = [], this._activeOperations = new Map, this._scheduleInactivityCheck())
       }
       stopTracking() {
-        let ii;
-        this._tracking = !1, this._clearTimer(this._inactivityTid), this._clearTimer(this._drainTid), ii = this.hasActiveOperations() ? Xu() - this._startTime : this._lastEventTime ? this._lastEventTime - this._startTime : 0, this.notify({
+        let tt;
+        this._tracking = !1, this._clearTimer(this._inactivityTid), this._clearTimer(this._drainTid), tt = this.hasActiveOperations() ? Mr() - this._startTime : this._lastEventTime ? this._lastEventTime - this._startTime : 0, this.notify({
           message: "tracking-ended",
           events: this._currentEvents,
-          duration: ii
+          duration: tt
         })
       }
       _scheduleInactivityCheck() {
-        this._inactivityTid = kR(this._inactivityTid, (() => {
+        this._inactivityTid = bS(this._inactivityTid, (() => {
           this.hasActiveOperations() ? this._startDrainTimeout() : this.stopTracking()
         }), this._options.inactivityMs)
       }
       _startDrainTimeout() {
-        this._drainTid = kR(this._drainTid, (() => {
+        this._drainTid = bS(this._drainTid, (() => {
           this.stopTracking()
         }), this._options.drainTimeoutMs)
       }
       hasActiveOperations() {
         return !!this._activeOperations && this._activeOperations.size > 0
       }
-      _clearTimer(ii) {
-        ii && clearTimeout(ii)
+      _clearTimer(tt) {
+        tt && clearTimeout(tt)
       }
     };
 
-    function kR(ii, ui, Ui) {
-      return ii && clearTimeout(ii), ii = setTimeout((() => {
-        ui()
-      }), Ui)
+    function bS(tt, rt, Bt) {
+      return tt && clearTimeout(tt), tt = setTimeout((() => {
+        rt()
+      }), Bt)
     }
-    let jR;
-    const nR = new Set,
-      VR = new Map;
-    let HR, ER, fR, NR, yR, KR, cR, oR, FR = !1;
-    var xR = class extends eU {
+    let mS;
+    const yS = new Set,
+      FS = new Map;
+    let pS, aS, sS, CS, VS, TS, uS, JS, AS = !1;
+    var qS = class extends BB {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-navigation", this.version = RU
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-navigation", this.version = kB
       }
       initialize() {
-        const ii = DR(),
-          ui = WR(),
-          Ui = function() {
-            function ii(ii, ui) {
-              const Ui = null !== ui && void 0 !== ui ? ui : location.href;
-              Ui !== ER && (HR.notify({
+        const tt = US(),
+          rt = NS(),
+          Bt = function() {
+            function tt(tt, rt) {
+              const Bt = null !== rt && void 0 !== rt ? rt : location.href;
+              Bt !== aS && (pS.notify({
                 type: "url-change",
-                from: ER,
-                to: Ui,
-                trigger: ii
-              }), ER = Ui)
+                from: aS,
+                to: Bt,
+                trigger: tt
+              }), aS = Bt)
             }
-            if (HR || (HR = new sU, ER = location.href), !FR)
+            if (pS || (pS = new ZB, aS = location.href), !AS)
               if ("navigation" in window && "NavigateEvent" in window) {
-                cR = ui => {
+                uS = rt => {
                   try {
-                    const Ui = null === ui || void 0 === ui ? void 0 : ui.destination;
-                    (null === Ui || void 0 === Ui ? void 0 : Ui.sameDocument) && "string" === typeof Ui.url && ii("navigate", Ui.url)
-                  } catch (Ui) {}
-                }, window.navigation.addEventListener("navigate", cR);
-                const ui = window.NavigateEvent;
-                ui && ui.prototype && "function" === typeof ui.prototype.intercept && (oR || (oR = ui.prototype.intercept), ui.prototype.intercept = function(ui) {
+                    const Bt = null === rt || void 0 === rt ? void 0 : rt.destination;
+                    (null === Bt || void 0 === Bt ? void 0 : Bt.sameDocument) && "string" === typeof Bt.url && tt("navigate", Bt.url)
+                  } catch (Bt) {}
+                }, window.navigation.addEventListener("navigate", uS);
+                const rt = window.NavigateEvent;
+                rt && rt.prototype && "function" === typeof rt.prototype.intercept && (JS || (JS = rt.prototype.intercept), rt.prototype.intercept = function(rt) {
                   try {
-                    const ui = !!(null === this || void 0 === this ? void 0 : this.canIntercept),
-                      Ui = null === this || void 0 === this ? void 0 : this.destination;
-                    ui && Ui && !1 === Ui.sameDocument && "string" === typeof Ui.url && ii("navigate-intercept", Ui.url)
-                  } catch (Ui) {}
-                  return oR.call(this, ui)
-                }), FR = !0
-              } else fR || (fR = window.history.pushState), window.history.pushState = function() {
-                for (var ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
-                const Ri = fR.apply(window.history, Ui);
-                return ii("pushState"), Ri
-              }, NR || (NR = window.history.replaceState), window.history.replaceState = function() {
-                for (var ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
-                const Ri = NR.apply(window.history, Ui);
-                return ii("replaceState"), Ri
-              }, yR = () => ii("popstate"), KR = () => ii("hashchange"), window.addEventListener("popstate", yR), window.addEventListener("hashchange", KR), FR = !0;
-            return HR
+                    const rt = !!(null === this || void 0 === this ? void 0 : this.canIntercept),
+                      Bt = null === this || void 0 === this ? void 0 : this.destination;
+                    rt && Bt && !1 === Bt.sameDocument && "string" === typeof Bt.url && tt("navigate-intercept", Bt.url)
+                  } catch (Bt) {}
+                  return JS.call(this, rt)
+                }), AS = !0
+              } else sS || (sS = window.history.pushState), window.history.pushState = function() {
+                for (var rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
+                const St = sS.apply(window.history, Bt);
+                return tt("pushState"), St
+              }, CS || (CS = window.history.replaceState), window.history.replaceState = function() {
+                for (var rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
+                const St = CS.apply(window.history, Bt);
+                return tt("replaceState"), St
+              }, VS = () => tt("popstate"), TS = () => tt("hashchange"), window.addEventListener("popstate", VS), window.addEventListener("hashchange", TS), AS = !0;
+            return pS
           }(),
-          ei = (Ri = ["pointerdown", "keydown"], jR || (jR = new sU), Ri.forEach((ii => {
-            if (!nR.has(ii)) {
-              const ui = () => {
-                jR.notify({
+          kt = (St = ["pointerdown", "keydown"], mS || (mS = new ZB), St.forEach((tt => {
+            if (!yS.has(tt)) {
+              const rt = () => {
+                mS.notify({
                   type: "interaction",
-                  name: ii
+                  name: tt
                 })
               };
-              window.addEventListener(ii, ui), nR.add(ii), VR.set(ii, ui)
+              window.addEventListener(tt, rt), yS.add(tt), FS.set(tt, rt)
             }
-          })), jR);
-        var Ri;
-        const Wi = new rR((new sU).merge(ii, ui, Ui), {
+          })), mS);
+        var St;
+        const Nt = new cS((new ZB).merge(tt, rt, Bt), {
           inactivityMs: 100,
           drainTimeoutMs: 1e4,
-          isOperationStart: ii => function(ii) {
-            return ii.type === YU
-          }(ii) ? ii.request.requestId : void 0,
-          isOperationEnd: ii => function(ii) {
-            return ii.type === dU
-          }(ii) ? ii.request.requestId : void 0
+          isOperationStart: tt => function(tt) {
+            return tt.type === fB
+          }(tt) ? tt.request.requestId : void 0,
+          isOperationEnd: tt => function(tt) {
+            return tt.type === KB
+          }(tt) ? tt.request.requestId : void 0
         });
-        Wi.filter((ii => "tracking-ended" === ii.message)).subscribe((ii => {
-          var ui, Ui;
-          if ((null === (ui = ii.events) || void 0 === ui ? void 0 : ui.some((ii => "url-change" === ii.type))) && (null === (Ui = ii.events) || void 0 === Ui ? void 0 : Ui.some((ii => "dom-mutation" === ii.type)))) {
-            var ei;
-            const ui = null === (ei = ii.events) || void 0 === ei ? void 0 : ei.find((ii => "url-change" === ii.type));
-            Xi.api.pushEvent("faro.navigation", {
-              fromUrl: null === ui || void 0 === ui ? void 0 : ui.from,
-              toUrl: null === ui || void 0 === ui ? void 0 : ui.to,
+        Nt.filter((tt => "tracking-ended" === tt.message)).subscribe((tt => {
+          var rt, Bt;
+          if ((null === (rt = tt.events) || void 0 === rt ? void 0 : rt.some((tt => "url-change" === tt.type))) && (null === (Bt = tt.events) || void 0 === Bt ? void 0 : Bt.some((tt => "dom-mutation" === tt.type)))) {
+            var kt;
+            const rt = null === (kt = tt.events) || void 0 === kt ? void 0 : kt.find((tt => "url-change" === tt.type));
+            it.api.pushEvent("faro.navigation", {
+              fromUrl: null === rt || void 0 === rt ? void 0 : rt.from,
+              toUrl: null === rt || void 0 === rt ? void 0 : rt.to,
               sameDocument: String(!0),
-              duration: ii.duration
+              duration: tt.duration
             })
           }
-        })), ei.subscribe((() => {
-          Wi.startTracking()
+        })), kt.subscribe((() => {
+          Nt.startTracking()
         }))
       }
     };
 
-    function aR() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const ui = [new hR, new NU, new fe, new WU, new KU, new xR];
-      return !1 !== ii.enablePerformanceInstrumentation && ui.unshift(new we), !1 !== ii.enableContentSecurityPolicyInstrumentation && ui.push(new gR), !1 !== ii.captureConsole && ui.push(new EU), ui
+    function zS() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const rt = [new jS, new sB, new ak, new SB, new VB, new qS];
+      return !1 !== tt.enablePerformanceInstrumentation && rt.unshift(new vk), !1 !== tt.enableContentSecurityPolicyInstrumentation && rt.push(new PS), !1 !== tt.captureConsole && rt.push(new pB), rt
     }
-    var AR = Ui(10735);
-    let MR, bR;
+    var lS = Bt(10721);
+    let oS, eS;
 
-    function JR() {
-      const ii = "undefined" !== typeof navigator ? navigator.userAgent : "";
-      return MR === ii && bR || (bR = new AR.UAParser(ii).getResult(), MR = ii), bR
+    function HS() {
+      const tt = "undefined" !== typeof navigator ? navigator.userAgent : "";
+      return oS === tt && eS || (eS = new lS.UAParser(tt).getResult(), oS = tt), eS
     }
-    const wR = () => {
+    const vS = () => {
         const {
-          browser: ii,
-          os: ui,
-          ua: Ui
-        } = JR(), {
-          name: ei,
-          version: Ri
-        } = ii, {
-          name: Wi,
-          version: mi
-        } = ui, li = navigator.language, Gi = Ui.includes("Mobi"), Ii = function() {
-          if (!ei || !Ri) return;
+          browser: tt,
+          os: rt,
+          ua: Bt
+        } = HS(), {
+          name: kt,
+          version: St
+        } = tt, {
+          name: Nt,
+          version: gt
+        } = rt, Lt = navigator.language, Yt = Bt.includes("Mobi"), Dt = function() {
+          if (!kt || !St) return;
           if ("userAgentData" in navigator && navigator.userAgentData) return navigator.userAgentData.brands
         }();
         return {
           browser: {
-            name: null !== ei && void 0 !== ei ? ei : yU,
-            version: null !== Ri && void 0 !== Ri ? Ri : yU,
-            os: `${null!==Wi&&void 0!==Wi?Wi:yU} ${null!==mi&&void 0!==mi?mi:yU}`,
-            userAgent: null !== Ui && void 0 !== Ui ? Ui : yU,
-            language: null !== li && void 0 !== li ? li : yU,
-            mobile: Gi,
-            brands: null !== Ii && void 0 !== Ii ? Ii : yU,
+            name: null !== kt && void 0 !== kt ? kt : CB,
+            version: null !== St && void 0 !== St ? St : CB,
+            os: `${null!==Nt&&void 0!==Nt?Nt:CB} ${null!==gt&&void 0!==gt?gt:CB}`,
+            userAgent: null !== Bt && void 0 !== Bt ? Bt : CB,
+            language: null !== Lt && void 0 !== Lt ? Lt : CB,
+            mobile: Yt,
+            brands: null !== Dt && void 0 !== Dt ? Dt : CB,
             viewportWidth: `${window.innerWidth}`,
             viewportHeight: `${window.innerHeight}`
           }
         }
       },
-      BR = () => {
+      IS = () => {
         const {
-          name: ii,
-          version: ui
-        } = JR().os;
-        if (!ii && !ui) return {};
-        const Ui = {};
-        return ii && (Ui.name = ii), ui && (Ui.version = ui), {
-          os: Ui
+          name: tt,
+          version: rt
+        } = HS().os;
+        if (!tt && !rt) return {};
+        const Bt = {};
+        return tt && (Bt.name = tt), rt && (Bt.version = rt), {
+          os: Bt
         }
       };
 
-    function pR(ii) {
-      var ui, Ui, ei;
+    function GS(tt) {
+      var rt, Bt, kt;
       return {
-        id: null !== (ui = null === (Ui = Xi.config) || void 0 === Ui || null === (Ui = Ui.sessionTracking) || void 0 === Ui || null === (ei = Ui.generateSessionId) || void 0 === ei ? void 0 : ei.call(Ui)) && void 0 !== ui ? ui : du(),
-        attributes: ii
+        id: null !== (rt = null === (Bt = it.config) || void 0 === Bt || null === (Bt = Bt.sessionTracking) || void 0 === Bt || null === (kt = Bt.generateSessionId) || void 0 === kt ? void 0 : kt.call(Bt)) && void 0 !== rt ? rt : Kr(),
+        attributes: tt
       }
     }
-    const LR = () => ({
+    const RS = () => ({
       sdk: {
         name: "faro-web",
-        version: RU
+        version: kB
       }
     });
-    var CR = class extends UU {
+    var ES = class extends rB {
       isBatched() {
         return !1
       }
@@ -3038,10 +3038,10 @@ export const modules = {
         return []
       }
     };
-    let iW = function(ii) {
-      return ii.EXCEPTION = "exception", ii.LOG = "log", ii.MEASUREMENT = "measurement", ii.TRACE = "trace", ii.EVENT = "event", ii
+    let tN = function(tt) {
+      return tt.EXCEPTION = "exception", tt.LOG = "log", tt.MEASUREMENT = "measurement", tt.TRACE = "trace", tt.EVENT = "event", tt
     }({});
-    const uW = {
+    const rN = {
       exception: "exceptions",
       log: "logs",
       measurement: "measurements",
@@ -3049,356 +3049,356 @@ export const modules = {
       event: "events"
     };
 
-    function UW(ii, ui) {
-      var Ui, ei;
-      if (void 0 === ui) return ii;
-      if (void 0 === ii) return {
-        resourceSpans: ui
+    function BN(tt, rt) {
+      var Bt, kt;
+      if (void 0 === rt) return tt;
+      if (void 0 === tt) return {
+        resourceSpans: rt
       };
-      const Ri = null === (Ui = ii.resourceSpans) || void 0 === Ui ? void 0 : Ui[0];
-      if (void 0 === Ri) return ii;
-      const Wi = (null === Ri || void 0 === Ri ? void 0 : Ri.scopeSpans) || [],
-        mi = (null === ui || void 0 === ui || null === (ei = ui[0]) || void 0 === ei ? void 0 : ei.scopeSpans) || [];
-      return iU(iU({}, ii), {}, {
-        resourceSpans: [iU(iU({}, Ri), {}, {
-          scopeSpans: [...Wi, ...mi]
+      const St = null === (Bt = tt.resourceSpans) || void 0 === Bt ? void 0 : Bt[0];
+      if (void 0 === St) return tt;
+      const Nt = (null === St || void 0 === St ? void 0 : St.scopeSpans) || [],
+        gt = (null === rt || void 0 === rt || null === (kt = rt[0]) || void 0 === kt ? void 0 : kt.scopeSpans) || [];
+      return Er(Er({}, tt), {}, {
+        resourceSpans: [Er(Er({}, St), {}, {
+          scopeSpans: [...Nt, ...gt]
         })]
       })
     }
 
-    function eW(ii) {
-      let ui = {
+    function kN(tt) {
+      let rt = {
         meta: {}
       };
-      return void 0 !== ii[0] && (ui.meta = ii[0].meta), ii.forEach((ii => {
-        switch (ii.type) {
+      return void 0 !== tt[0] && (rt.meta = tt[0].meta), tt.forEach((tt => {
+        switch (tt.type) {
           case "log":
           case "event":
           case "exception":
           case "measurement": {
-            const Ui = uW[ii.type],
-              ei = ui[Ui];
-            ui = iU(iU({}, ui), {}, {
-              [Ui]: void 0 === ei ? [ii.payload] : [...ei, ii.payload]
+            const Bt = rN[tt.type],
+              kt = rt[Bt];
+            rt = Er(Er({}, rt), {}, {
+              [Bt]: void 0 === kt ? [tt.payload] : [...kt, tt.payload]
             });
             break
           }
           case "trace":
-            ui = iU(iU({}, ui), {}, {
-              traces: UW(ui.traces, ii.payload.resourceSpans)
+            rt = Er(Er({}, rt), {}, {
+              traces: BN(rt.traces, tt.payload.resourceSpans)
             })
         }
-      })), ui
+      })), rt
     }
-    var RW = class extends CR {
+    var SN = class extends ES {
       constructor() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        super(), this.options = ii, this.name = "@grafana/faro-web-sdk:transport-console", this.version = RU
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        super(), this.options = tt, this.name = "@grafana/faro-web-sdk:transport-console", this.version = kB
       }
-      send(ii) {
-        var ui;
-        return this.unpatchedConsole[null !== (ui = this.options.level) && void 0 !== ui ? ui : OU.DEBUG]("New event", eW([ii]))
+      send(tt) {
+        var rt;
+        return this.unpatchedConsole[null !== (rt = this.options.level) && void 0 !== rt ? rt : XB.DEBUG]("New event", kN([tt]))
       }
     };
-    const WW = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([0-9]{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
-      mW = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), ([0-9]{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-([0-9]{2}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
-      lW = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:(?:([0-9]{2}))|(?: ([0-9]))) ([0-9]{2}):([0-9]{2}):([0-9]{2}) ([0-9]{4})$/,
-      GW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-      IW = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      vW = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const NN = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([0-9]{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
+      gN = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), ([0-9]{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-([0-9]{2}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
+      LN = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:(?:([0-9]{2}))|(?: ([0-9]))) ([0-9]{2}):([0-9]{2}):([0-9]{2}) ([0-9]{4})$/,
+      YN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      DN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      dN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-    function SW(ii) {
+    function xN(tt) {
       let {
-        weekday: ui,
-        day: Ui,
-        month: ei,
-        year: Ri,
-        hour: Wi,
-        minute: mi,
-        second: li
-      } = ii;
-      if (Ri < 1900 || Ui < 1 || Wi > 23 || mi > 59 || li > 60) return;
-      const Gi = 60 === li,
-        Ii = new Date(0);
-      return Ii.setUTCFullYear(Ri, ei, Ui), Ii.setUTCHours(Wi, mi, Gi ? 59 : li, 0), Ii.getUTCDay() === ui && Ii.getUTCDate() === Ui && Ii.getUTCMonth() === ei && Ii.getUTCFullYear() === Ri && Ii.getUTCHours() === Wi && Ii.getUTCMinutes() === mi && Ii.getUTCSeconds() === (Gi ? 59 : li) ? Ii.getTime() + (Gi ? 1e3 : 0) : void 0
+        weekday: rt,
+        day: Bt,
+        month: kt,
+        year: St,
+        hour: Nt,
+        minute: gt,
+        second: Lt
+      } = tt;
+      if (St < 1900 || Bt < 1 || Nt > 23 || gt > 59 || Lt > 60) return;
+      const Yt = 60 === Lt,
+        Dt = new Date(0);
+      return Dt.setUTCFullYear(St, kt, Bt), Dt.setUTCHours(Nt, gt, Yt ? 59 : Lt, 0), Dt.getUTCDay() === rt && Dt.getUTCDate() === Bt && Dt.getUTCMonth() === kt && Dt.getUTCFullYear() === St && Dt.getUTCHours() === Nt && Dt.getUTCMinutes() === gt && Dt.getUTCSeconds() === (Yt ? 59 : Lt) ? Dt.getTime() + (Yt ? 1e3 : 0) : void 0
     }
-    var PW = class {
-      constructor(ii) {
-        this.options = ii, this.admitted = 0, this.inProgress = 0, this.sequence = 0, this.nextSendAt = 0, this.attemptQueue = [], this.waiting = [], this.unloading = !1
+    var nN = class {
+      constructor(tt) {
+        this.options = tt, this.admitted = 0, this.inProgress = 0, this.sequence = 0, this.nextSendAt = 0, this.attemptQueue = [], this.waiting = [], this.unloading = !1
       }
       reserve() {
-        var ii = this;
+        var tt = this;
         if (this.admitted >= this.options.bufferSize) return;
         this.admitted++;
-        const ui = this.sequence++;
-        let Ui = !1;
+        const rt = this.sequence++;
+        let Bt = !1;
         return {
           deliver: function() {
-            var Ui = be((function*(Ui) {
-              const ei = ii.options.getNow();
-              let Ri, Wi = 0;
+            var Bt = ek((function*(Bt) {
+              const kt = tt.options.getNow();
+              let St, Nt = 0;
               for (;;) {
-                var mi, li, Gi;
-                const Ii = ii.options.retry.maxAttempts - Wi,
-                  vi = yield ii.runAttempt((() => Ui(Ii, ii.unloading)), Wi > 0);
-                if (Wi += vi.attemptsMade, "success" === vi.kind) return {
+                var gt, Lt, Yt;
+                const Dt = tt.options.retry.maxAttempts - Nt,
+                  dt = yield tt.runAttempt((() => Bt(Dt, tt.unloading)), Nt > 0);
+                if (Nt += dt.attemptsMade, "success" === dt.kind) return {
                   kind: "success",
-                  attempts: Wi,
-                  elapsedTimeMs: ii.options.getNow() - ei
+                  attempts: Nt,
+                  elapsedTimeMs: tt.options.getNow() - kt
                 };
-                if (Ri = vi.failure, "terminal" === vi.kind || ii.unloading) return {
+                if (St = dt.failure, "terminal" === dt.kind || tt.unloading) return {
                   kind: "terminal",
-                  attempts: Wi,
-                  elapsedTimeMs: ii.options.getNow() - ei,
-                  failure: Ri
+                  attempts: Nt,
+                  elapsedTimeMs: tt.options.getNow() - kt,
+                  failure: St
                 };
-                if (Wi >= ii.options.retry.maxAttempts) return {
+                if (Nt >= tt.options.retry.maxAttempts) return {
                   kind: "terminal",
-                  attempts: Wi,
-                  elapsedTimeMs: ii.options.getNow() - ei,
-                  failure: Ri,
+                  attempts: Nt,
+                  elapsedTimeMs: tt.options.getNow() - kt,
+                  failure: St,
                   reason: "retries-exhausted"
                 };
-                if (null != vi.retryAfterMs && vi.retryAfterMs > ii.options.retry.maxBackoffMs) return {
+                if (null != dt.retryAfterMs && dt.retryAfterMs > tt.options.retry.maxBackoffMs) return {
                   kind: "terminal",
-                  attempts: Wi,
-                  elapsedTimeMs: ii.options.getNow() - ei,
-                  failure: Ri,
+                  attempts: Nt,
+                  elapsedTimeMs: tt.options.getNow() - kt,
+                  failure: St,
                   reason: "retry-after-too-long"
                 };
-                const Si = Math.min(null !== (mi = vi.retryAfterMs) && void 0 !== mi ? mi : ii.options.retry.initialBackoffMs * Math.pow(ii.options.retry.backoffMultiplier, Wi - 1), ii.options.retry.maxBackoffMs);
-                if (null === (li = (Gi = ii.options).onRetry) || void 0 === li || li.call(Gi, Si, Wi + 1), yield ii.waitForTurn(ui, Si)) {
-                  const ui = ii.options.retry.maxAttempts - Wi,
-                    Ri = yield ii.runAttempt((() => Ui(ui, !0)));
-                  return Wi += Ri.attemptsMade, {
-                    kind: "success" === Ri.kind ? "success" : "terminal",
-                    attempts: Wi,
-                    elapsedTimeMs: ii.options.getNow() - ei,
-                    failure: "success" === Ri.kind ? void 0 : Ri.failure
+                const xt = Math.min(null !== (gt = dt.retryAfterMs) && void 0 !== gt ? gt : tt.options.retry.initialBackoffMs * Math.pow(tt.options.retry.backoffMultiplier, Nt - 1), tt.options.retry.maxBackoffMs);
+                if (null === (Lt = (Yt = tt.options).onRetry) || void 0 === Lt || Lt.call(Yt, xt, Nt + 1), yield tt.waitForTurn(rt, xt)) {
+                  const rt = tt.options.retry.maxAttempts - Nt,
+                    St = yield tt.runAttempt((() => Bt(rt, !0)));
+                  return Nt += St.attemptsMade, {
+                    kind: "success" === St.kind ? "success" : "terminal",
+                    attempts: Nt,
+                    elapsedTimeMs: tt.options.getNow() - kt,
+                    failure: "success" === St.kind ? void 0 : St.failure
                   }
                 }
               }
             }));
-            return function(ii) {
-              return Ui.apply(this, arguments)
+            return function(tt) {
+              return Bt.apply(this, arguments)
             }
           }(),
           release: () => {
-            Ui || (Ui = !0, this.admitted--)
+            Bt || (Bt = !0, this.admitted--)
           }
         }
       }
       flush() {
         this.unloading = !0, this.nextSendAt = 0;
-        const ii = this.waiting.splice(0);
+        const tt = this.waiting.splice(0);
         null != this.redeliveryTimer && (clearTimeout(this.redeliveryTimer), this.redeliveryTimer = void 0), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0);
-        for (const ui of ii) ui.resolve(!0);
+        for (const rt of tt) rt.resolve(!0);
         this.runNextAttempt()
       }
       resume() {
         this.unloading = !1
       }
-      runAttempt(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return new Promise(((Ui, ei) => {
+      runAttempt(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return new Promise(((Bt, kt) => {
           this.attemptQueue.push({
             run: () => {
               this.inProgress++;
-              const ui = () => {
+              const rt = () => {
                 this.inProgress--, this.runNextAttempt()
               };
-              ii().then((ii => {
-                ui(), Ui(ii)
-              }), (ii => {
-                ui(), ei(ii)
+              tt().then((tt => {
+                rt(), Bt(tt)
+              }), (tt => {
+                rt(), kt(tt)
               }))
             },
-            isRedelivery: ui
+            isRedelivery: rt
           }), this.runNextAttempt()
         }))
       }
       runNextAttempt() {
         for (null != this.redeliveryTimer && (clearTimeout(this.redeliveryTimer), this.redeliveryTimer = void 0); this.inProgress < this.options.concurrency && this.attemptQueue.length > 0;) {
-          const ii = this.options.getNow(),
-            ui = this.attemptQueue.findIndex((ui => {
+          const tt = this.options.getNow(),
+            rt = this.attemptQueue.findIndex((rt => {
               let {
-                isRedelivery: Ui
-              } = ui;
-              return this.unloading || !Ui || ii >= this.nextSendAt
+                isRedelivery: Bt
+              } = rt;
+              return this.unloading || !Bt || tt >= this.nextSendAt
             }));
-          if (ui < 0) return void(this.redeliveryTimer = setTimeout((() => {
+          if (rt < 0) return void(this.redeliveryTimer = setTimeout((() => {
             this.redeliveryTimer = void 0, this.runNextAttempt()
-          }), Math.max(0, this.nextSendAt - ii)));
-          const [Ui] = this.attemptQueue.splice(ui, 1);
-          Ui.isRedelivery && !this.unloading && (this.nextSendAt = ii + 1), Ui.run()
+          }), Math.max(0, this.nextSendAt - tt)));
+          const [Bt] = this.attemptQueue.splice(rt, 1);
+          Bt.isRedelivery && !this.unloading && (this.nextSendAt = tt + 1), Bt.run()
         }
       }
-      waitForTurn(ii, ui) {
-        const Ui = Math.min(ui * (1 + .2 * this.options.getRandom()), this.options.retry.maxBackoffMs);
-        return new Promise((ui => {
+      waitForTurn(tt, rt) {
+        const Bt = Math.min(rt * (1 + .2 * this.options.getRandom()), this.options.retry.maxBackoffMs);
+        return new Promise((rt => {
           this.waiting.push({
-            sequence: ii,
-            readyAt: this.options.getNow() + Ui,
-            resolve: ui
-          }), this.waiting.sort(((ii, ui) => ii.readyAt === ui.readyAt ? ii.sequence - ui.sequence : ii.readyAt - ui.readyAt)), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0), this.scheduleNext()
+            sequence: tt,
+            readyAt: this.options.getNow() + Bt,
+            resolve: rt
+          }), this.waiting.sort(((tt, rt) => tt.readyAt === rt.readyAt ? tt.sequence - rt.sequence : tt.readyAt - rt.readyAt)), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0), this.scheduleNext()
         }))
       }
       scheduleNext() {
         if (null != this.waitingTimer || 0 === this.waiting.length) return;
-        const ii = this.waiting[0],
-          ui = ii.readyAt;
+        const tt = this.waiting[0],
+          rt = tt.readyAt;
         this.waitingTimer = setTimeout((() => {
           this.waitingTimer = void 0;
-          const ui = this.waiting.indexOf(ii);
-          ui >= 0 && this.waiting.splice(ui, 1), ii.resolve(!1), this.scheduleNext()
-        }), Math.max(0, ui - this.options.getNow()))
+          const rt = this.waiting.indexOf(tt);
+          rt >= 0 && this.waiting.splice(rt, 1), tt.resolve(!1), this.scheduleNext()
+        }), Math.max(0, rt - this.options.getNow()))
       }
     };
 
-    function DW(ii, ui) {
-      if (null == ii) return {};
-      var Ui, ei, Ri = function(ii, ui) {
-        if (null == ii) return {};
-        var Ui = {};
-        for (var ei in ii)
-          if ({}.hasOwnProperty.call(ii, ei)) {
-            if (ui.includes(ei)) continue;
-            Ui[ei] = ii[ei]
-          } return Ui
-      }(ii, ui);
+    function UN(tt, rt) {
+      if (null == tt) return {};
+      var Bt, kt, St = function(tt, rt) {
+        if (null == tt) return {};
+        var Bt = {};
+        for (var kt in tt)
+          if ({}.hasOwnProperty.call(tt, kt)) {
+            if (rt.includes(kt)) continue;
+            Bt[kt] = tt[kt]
+          } return Bt
+      }(tt, rt);
       if (Object.getOwnPropertySymbols) {
-        var Wi = Object.getOwnPropertySymbols(ii);
-        for (ei = 0; ei < Wi.length; ei++) Ui = Wi[ei], ui.includes(Ui) || {}.propertyIsEnumerable.call(ii, Ui) && (Ri[Ui] = ii[Ui])
+        var Nt = Object.getOwnPropertySymbols(tt);
+        for (kt = 0; kt < Nt.length; kt++) Bt = Nt[kt], rt.includes(Bt) || {}.propertyIsEnumerable.call(tt, Bt) && (St[Bt] = tt[Bt])
       }
-      return Ri
+      return St
     }
 
-    function ZW(ii) {
+    function MN(tt) {
       const {
-        size: ui,
-        concurrency: Ui
-      } = ii, ei = [];
-      let Ri = 0;
-      const Wi = () => {
-        if (Ri < Ui && ei.length) {
+        size: rt,
+        concurrency: Bt
+      } = tt, kt = [];
+      let St = 0;
+      const Nt = () => {
+        if (St < Bt && kt.length) {
           const {
-            producer: ii,
-            resolve: ui,
-            reject: Ui
-          } = ei.shift();
-          Ri++, ii().then((ii => {
-            Ri--, Wi(), ui(ii)
-          }), (ii => {
-            Ri--, Wi(), Ui(ii)
+            producer: tt,
+            resolve: rt,
+            reject: Bt
+          } = kt.shift();
+          St++, tt().then((tt => {
+            St--, Nt(), rt(tt)
+          }), (tt => {
+            St--, Nt(), Bt(tt)
           }))
         }
       };
       return {
-        add: ii => {
-          if (ei.length + Ri >= ui) throw new Error("Task buffer full");
-          return new Promise(((ui, Ui) => {
-            ei.push({
-              producer: ii,
-              resolve: ui,
-              reject: Ui
-            }), Wi()
+        add: tt => {
+          if (kt.length + St >= rt) throw new Error("Task buffer full");
+          return new Promise(((rt, Bt) => {
+            kt.push({
+              producer: tt,
+              resolve: rt,
+              reject: Bt
+            }), Nt()
           }))
         }
       }
     }
-    const XW = ["headers"],
-      QW = ["keepalive", "signal"],
-      zW = new Set([408, 425, 429, 500, 502, 503, 504]),
-      YW = new Set([429, 503]);
-    let dW = 0,
-      sW = 0;
-    var OW = class extends Error {};
-    var tW = class extends CR {
-      constructor(ii) {
-        var ui, Ui, ei, Ri, Wi, mi, li, Gi, Ii, vi, Si, Pi, Di, Zi, Xi, Qi, zi;
-        super(), this.options = ii, this.name = "@grafana/faro-web-sdk:transport-fetch", this.version = RU, this.pendingCustomSends = 0, this.getNow = null !== (ui = ii.getNow) && void 0 !== ui ? ui : Date.now, this.requestTimeoutMs = null !== (Ui = ii.requestTimeoutMs) && void 0 !== Ui ? Ui : 1e4, this.compressionEnabled = null !== (ei = ii.requestCompression) && void 0 !== ei && ei && "undefined" !== typeof CompressionStream, ii.requestCompression && !this.compressionEnabled && this.logWarn("requestCompression is enabled but CompressionStream is not available. Falling back to uncompressed."), this.requestTimeoutMs > 0 && "undefined" === typeof AbortController && this.logWarn("AbortController is unavailable. Requests will be sent without the configured timeout."), this.deliveryQueue = new PW({
-          bufferSize: null !== (Ri = ii.bufferSize) && void 0 !== Ri ? Ri : 30,
-          concurrency: null !== (Wi = ii.concurrency) && void 0 !== Wi ? Wi : 5,
+    const iN = ["headers"],
+      WN = ["keepalive", "signal"],
+      fN = new Set([408, 425, 429, 500, 502, 503, 504]),
+      KN = new Set([429, 503]);
+    let ZN = 0,
+      XN = 0;
+    var QN = class extends Error {};
+    var wN = class extends ES {
+      constructor(tt) {
+        var rt, Bt, kt, St, Nt, gt, Lt, Yt, Dt, dt, xt, nt, Ut, Mt, it, Wt, ft;
+        super(), this.options = tt, this.name = "@grafana/faro-web-sdk:transport-fetch", this.version = kB, this.pendingCustomSends = 0, this.getNow = null !== (rt = tt.getNow) && void 0 !== rt ? rt : Date.now, this.requestTimeoutMs = null !== (Bt = tt.requestTimeoutMs) && void 0 !== Bt ? Bt : 1e4, this.compressionEnabled = null !== (kt = tt.requestCompression) && void 0 !== kt && kt && "undefined" !== typeof CompressionStream, tt.requestCompression && !this.compressionEnabled && this.logWarn("requestCompression is enabled but CompressionStream is not available. Falling back to uncompressed."), this.requestTimeoutMs > 0 && "undefined" === typeof AbortController && this.logWarn("AbortController is unavailable. Requests will be sent without the configured timeout."), this.deliveryQueue = new nN({
+          bufferSize: null !== (St = tt.bufferSize) && void 0 !== St ? St : 30,
+          concurrency: null !== (Nt = tt.concurrency) && void 0 !== Nt ? Nt : 5,
           retry: {
-            maxAttempts: null !== (mi = null === (li = ii.retry) || void 0 === li ? void 0 : li.maxAttempts) && void 0 !== mi ? mi : 3,
-            initialBackoffMs: null !== (Gi = null !== (Ii = null === (vi = ii.retry) || void 0 === vi ? void 0 : vi.initialBackoffMs) && void 0 !== Ii ? Ii : ii.defaultRateLimitBackoffMs) && void 0 !== Gi ? Gi : 1e3,
-            maxBackoffMs: null !== (Si = null === (Pi = ii.retry) || void 0 === Pi ? void 0 : Pi.maxBackoffMs) && void 0 !== Si ? Si : 3e4,
-            backoffMultiplier: null !== (Di = null === (Zi = ii.retry) || void 0 === Zi ? void 0 : Zi.backoffMultiplier) && void 0 !== Di ? Di : 2
+            maxAttempts: null !== (gt = null === (Lt = tt.retry) || void 0 === Lt ? void 0 : Lt.maxAttempts) && void 0 !== gt ? gt : 3,
+            initialBackoffMs: null !== (Yt = null !== (Dt = null === (dt = tt.retry) || void 0 === dt ? void 0 : dt.initialBackoffMs) && void 0 !== Dt ? Dt : tt.defaultRateLimitBackoffMs) && void 0 !== Yt ? Yt : 1e3,
+            maxBackoffMs: null !== (xt = null === (nt = tt.retry) || void 0 === nt ? void 0 : nt.maxBackoffMs) && void 0 !== xt ? xt : 3e4,
+            backoffMultiplier: null !== (Ut = null === (Mt = tt.retry) || void 0 === Mt ? void 0 : Mt.backoffMultiplier) && void 0 !== Ut ? Ut : 2
           },
           getNow: this.getNow,
-          getRandom: null !== (Xi = ii.getRandom) && void 0 !== Xi ? Xi : Math.random,
-          onRetry: (ii, ui) => {
-            this.logDebug(`Retrying failed request after ${ii}ms. Attempt ${ui}.`)
+          getRandom: null !== (it = tt.getRandom) && void 0 !== it ? it : Math.random,
+          onRetry: (tt, rt) => {
+            this.logDebug(`Retrying failed request after ${tt}ms. Attempt ${rt}.`)
           }
-        }), this.customPromiseBuffer = ZW({
-          size: null !== (Qi = ii.bufferSize) && void 0 !== Qi ? Qi : 30,
-          concurrency: null !== (zi = ii.concurrency) && void 0 !== zi ? zi : 5
+        }), this.customPromiseBuffer = MN({
+          size: null !== (Wt = tt.bufferSize) && void 0 !== Wt ? Wt : 30,
+          concurrency: null !== (ft = tt.concurrency) && void 0 !== ft ? ft : 5
         }), this.defaultPromiseBuffer = {
-          add: ii => {
-            if (this.promiseBuffer !== this.defaultPromiseBuffer || this.promiseBuffer.add !== this.defaultBufferAdd || this.pendingCustomSends > 0) return this.customPromiseBuffer.add(ii);
-            const ui = this.deliveryQueue.reserve();
-            if (!ui) throw new Error("Task buffer full");
-            return this.runBufferedTask(ui, ii)
+          add: tt => {
+            if (this.promiseBuffer !== this.defaultPromiseBuffer || this.promiseBuffer.add !== this.defaultBufferAdd || this.pendingCustomSends > 0) return this.customPromiseBuffer.add(tt);
+            const rt = this.deliveryQueue.reserve();
+            if (!rt) throw new Error("Task buffer full");
+            return this.runBufferedTask(rt, tt)
           }
-        }, this.defaultBufferAdd = this.defaultPromiseBuffer.add, this.promiseBuffer = this.defaultPromiseBuffer, "undefined" !== typeof window && (window.addEventListener("pagehide", (() => this.deliveryQueue.flush())), window.addEventListener("pageshow", (ii => {
-          ii.persisted && this.deliveryQueue.resume()
+        }, this.defaultBufferAdd = this.defaultPromiseBuffer.add, this.promiseBuffer = this.defaultPromiseBuffer, "undefined" !== typeof window && (window.addEventListener("pagehide", (() => this.deliveryQueue.flush())), window.addEventListener("pageshow", (tt => {
+          tt.persisted && this.deliveryQueue.resume()
         })))
       }
-      send(ii) {
-        var ui = this;
-        return be((function*() {
-          const Ui = ui.promiseBuffer;
-          if (Ui !== ui.defaultPromiseBuffer || Ui.add !== ui.defaultBufferAdd) {
-            ui.pendingCustomSends++;
+      send(tt) {
+        var rt = this;
+        return ek((function*() {
+          const Bt = rt.promiseBuffer;
+          if (Bt !== rt.defaultPromiseBuffer || Bt.add !== rt.defaultBufferAdd) {
+            rt.pendingCustomSends++;
             try {
-              yield Ui.add((() => ui.deliver(ii)))
-            } catch (ei) {
-              ui.logError("Permanent delivery failure", {
-                error: ei,
+              yield Bt.add((() => rt.deliver(tt)))
+            } catch (kt) {
+              rt.logError("Permanent delivery failure", {
+                error: kt,
                 attempts: 0,
                 elapsedTimeMs: 0
               })
             } finally {
-              ui.pendingCustomSends--
+              rt.pendingCustomSends--
             }
-          } else yield ui.deliver(ii)
+          } else yield rt.deliver(tt)
         }))()
       }
-      runBufferedTask(ii, ui) {
-        return be((function*() {
-          let Ui;
+      runBufferedTask(tt, rt) {
+        return ek((function*() {
+          let Bt;
           try {
-            return yield ii.deliver(be((function*() {
-              return Ui = yield ui(), {
+            return yield tt.deliver(ek((function*() {
+              return Bt = yield rt(), {
                 kind: "success",
                 attemptsMade: 1
               }
-            }))), Ui
+            }))), Bt
           } finally {
-            ii.release()
+            tt.release()
           }
         }))()
       }
-      deliver(ii) {
-        var ui = this;
-        return be((function*() {
-          const Ui = ui.deliveryQueue.reserve();
-          if (Ui) try {
-            const ei = yield ui.prepareRequest(ii), Ri = yield Ui.deliver(((ii, Ui) => ui.performAttempt(ei, ii, Ui)));
-            "terminal" === Ri.kind && ui.logError("retries-exhausted" === Ri.reason ? "Delivery retries exhausted" : "Permanent delivery failure", Pu(Pu({}, Ri.failure), {}, {
-              reason: Ri.reason,
-              attempts: Ri.attempts,
-              elapsedTimeMs: Ri.elapsedTimeMs
+      deliver(tt) {
+        var rt = this;
+        return ek((function*() {
+          const Bt = rt.deliveryQueue.reserve();
+          if (Bt) try {
+            const kt = yield rt.prepareRequest(tt), St = yield Bt.deliver(((tt, Bt) => rt.performAttempt(kt, tt, Bt)));
+            "terminal" === St.kind && rt.logError("retries-exhausted" === St.reason ? "Delivery retries exhausted" : "Permanent delivery failure", xr(xr({}, St.failure), {}, {
+              reason: St.reason,
+              attempts: St.attempts,
+              elapsedTimeMs: St.elapsedTimeMs
             }))
-          } catch (ei) {
-            ui.logError("Permanent delivery failure", {
-              error: ei,
+          } catch (kt) {
+            rt.logError("Permanent delivery failure", {
+              error: kt,
               attempts: 0,
               elapsedTimeMs: 0
             })
           } finally {
-            Ui.release()
-          } else ui.logError("Permanent delivery failure", {
+            Bt.release()
+          } else rt.logError("Permanent delivery failure", {
             error: "Reliable delivery queue is full",
             attempts: 0,
             elapsedTimeMs: 0
@@ -3406,477 +3406,477 @@ export const modules = {
         }))()
       }
       getIgnoreUrls() {
-        var ii;
-        return [this.options.url].concat(null !== (ii = this.config.ignoreUrls) && void 0 !== ii ? ii : [])
+        var tt;
+        return [this.options.url].concat(null !== (tt = this.config.ignoreUrls) && void 0 !== tt ? tt : [])
       }
       isBatched() {
         return !0
       }
-      prepareRequest(ii) {
-        var ui = this;
-        return be((function*() {
-          var Ui, ei;
-          const Ri = eW(ii),
-            Wi = null === (Ui = Ri.meta.session) || void 0 === Ui ? void 0 : Ui.id,
-            mi = JSON.stringify(Ri),
-            li = null !== (ei = ui.options.requestOptions) && void 0 !== ei ? ei : {},
+      prepareRequest(tt) {
+        var rt = this;
+        return ek((function*() {
+          var Bt, kt;
+          const St = kN(tt),
+            Nt = null === (Bt = St.meta.session) || void 0 === Bt ? void 0 : Bt.id,
+            gt = JSON.stringify(St),
+            Lt = null !== (kt = rt.options.requestOptions) && void 0 !== kt ? kt : {},
             {
-              headers: Gi = {}
-            } = li,
-            Ii = DW(li, XW),
+              headers: Yt = {}
+            } = Lt,
+            Dt = UN(Lt, iN),
             {
-              keepalive: vi,
-              signal: Si
-            } = Ii,
-            Pi = DW(Ii, QW),
-            Di = {};
-          for (const [ii, ui] of Object.entries(Gi)) Di[ii] = "function" === typeof ui ? yield ui(): ui;
-          let Zi = mi,
-            Xi = function(ii) {
-              return "undefined" === typeof TextEncoder ? ii.length : (new TextEncoder).encode(ii).byteLength
-            }(mi);
-          const Qi = {};
-          return ui.compressionEnabled && (Zi = yield ui.compress(mi), Xi = Zi.size, Qi["Content-Encoding"] = "gzip"), {
-            bodySize: Xi,
-            sessionId: Wi,
-            requestInit: Pu({
+              keepalive: dt,
+              signal: xt
+            } = Dt,
+            nt = UN(Dt, WN),
+            Ut = {};
+          for (const [tt, rt] of Object.entries(Yt)) Ut[tt] = "function" === typeof rt ? yield rt(): rt;
+          let Mt = gt,
+            it = function(tt) {
+              return "undefined" === typeof TextEncoder ? tt.length : (new TextEncoder).encode(tt).byteLength
+            }(gt);
+          const Wt = {};
+          return rt.compressionEnabled && (Mt = yield rt.compress(gt), it = Mt.size, Wt["Content-Encoding"] = "gzip"), {
+            bodySize: it,
+            sessionId: Nt,
+            requestInit: xr({
               method: "POST",
-              headers: Pu(Pu(Pu(Pu(Pu({
+              headers: xr(xr(xr(xr(xr({
                 "Content-Type": "application/json"
-              }, Qi), Di), ui.options.apiKey ? {
-                "x-api-key": ui.options.apiKey
-              } : {}), Wi ? {
-                "x-faro-session-id": Wi
+              }, Wt), Ut), rt.options.apiKey ? {
+                "x-api-key": rt.options.apiKey
+              } : {}), Nt ? {
+                "x-faro-session-id": Nt
               } : {}), {}, {
-                "Idempotency-Key": du(20)
+                "Idempotency-Key": Kr(20)
               }),
-              body: Zi
-            }, Pi)
+              body: Mt
+            }, nt)
           }
         }))()
       }
-      performAttempt(ii, ui, Ui) {
-        var ei = this;
-        return be((function*() {
-          var Ri;
-          const Wi = null === (Ri = ei.options.requestOptions) || void 0 === Ri ? void 0 : Ri.signal;
-          if (null === Wi || void 0 === Wi ? void 0 : Wi.aborted) return {
+      performAttempt(tt, rt, Bt) {
+        var kt = this;
+        return ek((function*() {
+          var St;
+          const Nt = null === (St = kt.options.requestOptions) || void 0 === St ? void 0 : St.signal;
+          if (null === Nt || void 0 === Nt ? void 0 : Nt.aborted) return {
             kind: "terminal",
             failure: {
-              error: Wi.reason
+              error: Nt.reason
             },
             attemptsMade: 0
           };
-          let mi = 0;
+          let gt = 0;
           try {
-            var li;
-            const Ri = yield ei.fetchWithKeepaliveFallback(ii.requestInit, ii.bodySize, !!Ui || (null === (li = ei.options.requestOptions) || void 0 === li ? void 0 : li.keepalive), ui, (() => mi++));
-            if (ei.handleResponse(Ri, ii.sessionId), Ri.status >= 200 && Ri.status < 300) return {
+            var Lt;
+            const St = yield kt.fetchWithKeepaliveFallback(tt.requestInit, tt.bodySize, !!Bt || (null === (Lt = kt.options.requestOptions) || void 0 === Lt ? void 0 : Lt.keepalive), rt, (() => gt++));
+            if (kt.handleResponse(St, tt.sessionId), St.status >= 200 && St.status < 300) return {
               kind: "success",
-              attemptsMade: mi
+              attemptsMade: gt
             };
-            const Wi = {
-              status: Ri.status
+            const Nt = {
+              status: St.status
             };
-            return !zW.has(Ri.status) || Ui ? {
+            return !fN.has(St.status) || Bt ? {
               kind: "terminal",
-              failure: Wi,
-              attemptsMade: mi
+              failure: Nt,
+              attemptsMade: gt
             } : {
               kind: "retry",
-              failure: Wi,
-              attemptsMade: mi,
-              retryAfterMs: YW.has(Ri.status) ? ei.getRetryAfterDelayMs(Ri) : void 0
+              failure: Nt,
+              attemptsMade: gt,
+              retryAfterMs: KN.has(St.status) ? kt.getRetryAfterDelayMs(St) : void 0
             }
-          } catch (Gi) {
-            const ii = {
-              error: Gi
+          } catch (Yt) {
+            const tt = {
+              error: Yt
             };
-            return (null === Wi || void 0 === Wi ? void 0 : Wi.aborted) || !ei.isFetchNetworkError(Gi) || Ui ? {
+            return (null === Nt || void 0 === Nt ? void 0 : Nt.aborted) || !kt.isFetchNetworkError(Yt) || Bt ? {
               kind: "terminal",
-              failure: ii,
-              attemptsMade: mi
+              failure: tt,
+              attemptsMade: gt
             } : {
               kind: "retry",
-              failure: ii,
-              attemptsMade: mi
+              failure: tt,
+              attemptsMade: gt
             }
           }
         }))()
       }
-      fetchWithKeepaliveFallback(ii, ui, Ui, ei, Ri) {
-        var Wi = this;
-        return be((function*() {
-          const mi = Wi.getNow(),
-            li = Wi.reserveKeepalive(ui, Ui);
+      fetchWithKeepaliveFallback(tt, rt, Bt, kt, St) {
+        var Nt = this;
+        return ek((function*() {
+          const gt = Nt.getNow(),
+            Lt = Nt.reserveKeepalive(rt, Bt);
           try {
-            return yield Wi.fetchWithTimeout(Pu(Pu({}, ii), {}, {
-              keepalive: li.keepalive
-            }), Wi.requestTimeoutMs, Ri)
-          } catch (Ii) {
-            var Gi;
-            if (li.keepalive && ei > 1 && Wi.isFetchNetworkError(Ii) && !(Ii instanceof OW) && !(null === (Gi = Wi.options.requestOptions) || void 0 === Gi || null === (Gi = Gi.signal) || void 0 === Gi ? void 0 : Gi.aborted)) {
-              Wi.logDebug("Retrying failed keepalive request with keepalive disabled.");
-              const ui = Wi.requestTimeoutMs - (Wi.getNow() - mi);
-              return Wi.fetchWithTimeout(Pu(Pu({}, ii), {}, {
+            return yield Nt.fetchWithTimeout(xr(xr({}, tt), {}, {
+              keepalive: Lt.keepalive
+            }), Nt.requestTimeoutMs, St)
+          } catch (Dt) {
+            var Yt;
+            if (Lt.keepalive && kt > 1 && Nt.isFetchNetworkError(Dt) && !(Dt instanceof QN) && !(null === (Yt = Nt.options.requestOptions) || void 0 === Yt || null === (Yt = Yt.signal) || void 0 === Yt ? void 0 : Yt.aborted)) {
+              Nt.logDebug("Retrying failed keepalive request with keepalive disabled.");
+              const rt = Nt.requestTimeoutMs - (Nt.getNow() - gt);
+              return Nt.fetchWithTimeout(xr(xr({}, tt), {}, {
                 keepalive: !1
-              }), ui, Ri)
+              }), rt, St)
             }
-            throw Ii
+            throw Dt
           } finally {
-            li.release()
+            Lt.release()
           }
         }))()
       }
-      fetchWithTimeout(ii, ui, Ui) {
-        var ei = this;
-        return be((function*() {
-          var Ri;
-          const Wi = null === (Ri = ei.options.requestOptions) || void 0 === Ri ? void 0 : Ri.signal;
-          if (ei.requestTimeoutMs <= 0 || "undefined" === typeof AbortController) return Ui(), fetch(ei.options.url, Pu(Pu({}, ii), {}, {
-            signal: Wi
+      fetchWithTimeout(tt, rt, Bt) {
+        var kt = this;
+        return ek((function*() {
+          var St;
+          const Nt = null === (St = kt.options.requestOptions) || void 0 === St ? void 0 : St.signal;
+          if (kt.requestTimeoutMs <= 0 || "undefined" === typeof AbortController) return Bt(), fetch(kt.options.url, xr(xr({}, tt), {}, {
+            signal: Nt
           }));
-          if (ui <= 0) throw new OW("Request timed out");
-          const mi = new AbortController,
-            li = () => mi.abort(null === Wi || void 0 === Wi ? void 0 : Wi.reason);
-          null === Wi || void 0 === Wi || Wi.addEventListener("abort", li, {
+          if (rt <= 0) throw new QN("Request timed out");
+          const gt = new AbortController,
+            Lt = () => gt.abort(null === Nt || void 0 === Nt ? void 0 : Nt.reason);
+          null === Nt || void 0 === Nt || Nt.addEventListener("abort", Lt, {
             once: !0
           });
-          let Gi = !1;
-          const Ii = setTimeout((() => {
-            Gi = !0, mi.abort()
-          }), ui);
+          let Yt = !1;
+          const Dt = setTimeout((() => {
+            Yt = !0, gt.abort()
+          }), rt);
           try {
-            return Ui(), yield fetch(ei.options.url, Pu(Pu({}, ii), {}, {
-              signal: mi.signal
+            return Bt(), yield fetch(kt.options.url, xr(xr({}, tt), {}, {
+              signal: gt.signal
             }))
-          } catch (vi) {
-            if (Gi && !(null === Wi || void 0 === Wi ? void 0 : Wi.aborted)) throw new OW("Request timed out");
-            throw vi
+          } catch (dt) {
+            if (Yt && !(null === Nt || void 0 === Nt ? void 0 : Nt.aborted)) throw new QN("Request timed out");
+            throw dt
           } finally {
-            clearTimeout(Ii), null === Wi || void 0 === Wi || Wi.removeEventListener("abort", li)
+            clearTimeout(Dt), null === Nt || void 0 === Nt || Nt.removeEventListener("abort", Lt)
           }
         }))()
       }
-      getRetryAfterDelayMs(ii) {
-        const ui = ii.headers.get("Retry-After");
-        if (!ui) return;
-        if (/^\d+$/.test(ui)) {
-          const ii = 1e3 * Number(ui);
-          return Number.isFinite(ii) ? ii : Number.POSITIVE_INFINITY
+      getRetryAfterDelayMs(tt) {
+        const rt = tt.headers.get("Retry-After");
+        if (!rt) return;
+        if (/^\d+$/.test(rt)) {
+          const tt = 1e3 * Number(rt);
+          return Number.isFinite(tt) ? tt : Number.POSITIVE_INFINITY
         }
-        const Ui = this.getNow(),
-          ei = function(ii, ui) {
-            const Ui = WW.exec(ii);
-            if (Ui) {
-              const [, ii, ui, ei, Ri, Wi, mi, li] = Ui;
-              return SW({
-                weekday: GW.indexOf(ii),
-                day: Number(ui),
-                month: vW.indexOf(ei),
-                year: Number(Ri),
-                hour: Number(Wi),
-                minute: Number(mi),
-                second: Number(li)
+        const Bt = this.getNow(),
+          kt = function(tt, rt) {
+            const Bt = NN.exec(tt);
+            if (Bt) {
+              const [, tt, rt, kt, St, Nt, gt, Lt] = Bt;
+              return xN({
+                weekday: YN.indexOf(tt),
+                day: Number(rt),
+                month: dN.indexOf(kt),
+                year: Number(St),
+                hour: Number(Nt),
+                minute: Number(gt),
+                second: Number(Lt)
               })
             }
-            const ei = mW.exec(ii);
-            if (ei) {
-              const [, ii, Ui, mi, li, Gi, Ii, vi] = ei, Si = new Date(ui);
-              if (Number.isNaN(Si.getTime())) return;
-              const Pi = Si.getUTCFullYear();
-              let Di = 100 * Math.floor(Pi / 100) + Number(li);
-              Di < Pi && (Di += 100);
-              const Zi = vW.indexOf(mi),
-                Xi = {
-                  month: Zi,
-                  day: Number(Ui),
-                  hour: Number(Gi),
-                  minute: Number(Ii),
-                  second: Number(vi),
+            const kt = gN.exec(tt);
+            if (kt) {
+              const [, tt, Bt, gt, Lt, Yt, Dt, dt] = kt, xt = new Date(rt);
+              if (Number.isNaN(xt.getTime())) return;
+              const nt = xt.getUTCFullYear();
+              let Ut = 100 * Math.floor(nt / 100) + Number(Lt);
+              Ut < nt && (Ut += 100);
+              const Mt = dN.indexOf(gt),
+                it = {
+                  month: Mt,
+                  day: Number(Bt),
+                  hour: Number(Yt),
+                  minute: Number(Dt),
+                  second: Number(dt),
                   millisecond: 0
                 },
-                Qi = {
-                  month: Si.getUTCMonth(),
-                  day: Si.getUTCDate(),
-                  hour: Si.getUTCHours(),
-                  minute: Si.getUTCMinutes(),
-                  second: Si.getUTCSeconds(),
-                  millisecond: Si.getUTCMilliseconds()
+                Wt = {
+                  month: xt.getUTCMonth(),
+                  day: xt.getUTCDate(),
+                  hour: xt.getUTCHours(),
+                  minute: xt.getUTCMinutes(),
+                  second: xt.getUTCSeconds(),
+                  millisecond: xt.getUTCMilliseconds()
                 };
-              return (Di > Pi + 50 || Di === Pi + 50 && (Wi = Qi, ((Ri = Xi).month - Wi.month || Ri.day - Wi.day || Ri.hour - Wi.hour || Ri.minute - Wi.minute || Ri.second - Wi.second || Ri.millisecond - Wi.millisecond) > 0)) && (Di -= 100), SW({
-                weekday: IW.indexOf(ii),
-                day: Number(Ui),
-                month: Zi,
-                year: Di,
-                hour: Number(Gi),
-                minute: Number(Ii),
-                second: Number(vi)
+              return (Ut > nt + 50 || Ut === nt + 50 && (Nt = Wt, ((St = it).month - Nt.month || St.day - Nt.day || St.hour - Nt.hour || St.minute - Nt.minute || St.second - Nt.second || St.millisecond - Nt.millisecond) > 0)) && (Ut -= 100), xN({
+                weekday: DN.indexOf(tt),
+                day: Number(Bt),
+                month: Mt,
+                year: Ut,
+                hour: Number(Yt),
+                minute: Number(Dt),
+                second: Number(dt)
               })
             }
-            var Ri, Wi;
-            const mi = lW.exec(ii);
-            if (!mi) return;
-            const [, li, Gi, Ii, vi, Si, Pi, Di, Zi] = mi;
-            return SW({
-              weekday: GW.indexOf(li),
-              day: Number(null !== Ii && void 0 !== Ii ? Ii : vi),
-              month: vW.indexOf(Gi),
-              year: Number(Zi),
-              hour: Number(Si),
-              minute: Number(Pi),
-              second: Number(Di)
+            var St, Nt;
+            const gt = LN.exec(tt);
+            if (!gt) return;
+            const [, Lt, Yt, Dt, dt, xt, nt, Ut, Mt] = gt;
+            return xN({
+              weekday: YN.indexOf(Lt),
+              day: Number(null !== Dt && void 0 !== Dt ? Dt : dt),
+              month: dN.indexOf(Yt),
+              year: Number(Mt),
+              hour: Number(xt),
+              minute: Number(nt),
+              second: Number(Ut)
             })
-          }(ui, Ui);
-        return null == ei ? void 0 : Math.max(0, ei - Ui)
+          }(rt, Bt);
+        return null == kt ? void 0 : Math.max(0, kt - Bt)
       }
-      reserveKeepalive(ii, ui) {
-        if (!1 === ui || ii > 6e4 || dW + ii > 6e4 || sW >= 9) return {
+      reserveKeepalive(tt, rt) {
+        if (!1 === rt || tt > 6e4 || ZN + tt > 6e4 || XN >= 9) return {
           keepalive: !1,
-          release: Mu
+          release: lr
         };
-        dW += ii, sW++;
-        let Ui = !1;
+        ZN += tt, XN++;
+        let Bt = !1;
         return {
           keepalive: !0,
           release: () => {
-            Ui || (Ui = !0, dW -= ii, sW--)
+            Bt || (Bt = !0, ZN -= tt, XN--)
           }
         }
       }
-      handleResponse(ii, ui) {
-        202 === ii.status && "invalid" === ii.headers.get("X-Faro-Session-Status") && this.extendFaroSession(this.config, this.logDebug.bind(this), ui), ii.text().catch(Mu)
+      handleResponse(tt, rt) {
+        202 === tt.status && "invalid" === tt.headers.get("X-Faro-Session-Status") && this.extendFaroSession(this.config, this.logDebug.bind(this), rt), tt.text().catch(lr)
       }
-      isFetchNetworkError(ii) {
-        return ii instanceof TypeError || ii instanceof OW || ii instanceof DOMException && "AbortError" === ii.name
+      isFetchNetworkError(tt) {
+        return tt instanceof TypeError || tt instanceof QN || tt instanceof DOMException && "AbortError" === tt.name
       }
-      compress(ii) {
-        return be((function*() {
-          const ui = [],
-            Ui = new ReadableStream({
-              start(ui) {
-                ui.enqueue((new TextEncoder).encode(ii)), ui.close()
+      compress(tt) {
+        return ek((function*() {
+          const rt = [],
+            Bt = new ReadableStream({
+              start(rt) {
+                rt.enqueue((new TextEncoder).encode(tt)), rt.close()
               }
             }).pipeThrough(new CompressionStream("gzip")).getReader();
           for (;;) {
             const {
-              done: ii,
-              value: ei
-            } = yield Ui.read();
-            if (ii) return new Blob(ui);
-            ui.push(ei)
+              done: tt,
+              value: kt
+            } = yield Bt.read();
+            if (tt) return new Blob(rt);
+            rt.push(kt)
           }
         }))()
       }
-      extendFaroSession(ii, ui, Ui) {
-        var ei, Ri;
-        const Wi = ii.sessionTracking;
-        if (!(null === Wi || void 0 === Wi ? void 0 : Wi.enabled)) return void ui("Session expired.");
+      extendFaroSession(tt, rt, Bt) {
+        var kt, St;
+        const Nt = tt.sessionTracking;
+        if (!(null === Nt || void 0 === Nt ? void 0 : Nt.enabled)) return void rt("Session expired.");
         const {
-          fetchUserSession: mi,
-          storeUserSession: li
-        } = Au(Wi), Gi = null === (ei = this.metas.value.session) || void 0 === ei ? void 0 : ei.id, Ii = null === (Ri = mi()) || void 0 === Ri ? void 0 : Ri.sessionId;
-        Ui && Ui === Gi && Ui === Ii ? (Vu({
-          fetchUserSession: mi,
-          storeUserSession: li
+          fetchUserSession: gt,
+          storeUserSession: Lt
+        } = zr(Nt), Yt = null === (kt = this.metas.value.session) || void 0 === kt ? void 0 : kt.id, Dt = null === (St = gt()) || void 0 === St ? void 0 : St.sessionId;
+        Bt && Bt === Yt && Bt === Dt ? (yr({
+          fetchUserSession: gt,
+          storeUserSession: Lt
         })({
           forceSessionExtend: !0
-        }), ui("Session expired; created new session.")) : ui("Ignoring stale or cross-tab session-invalid response; request session no longer current.")
+        }), rt("Session expired; created new session.")) : rt("Ignoring stale or cross-tab session-invalid response; request session no longer current.")
       }
     };
-    const TW = () => {
-      const ii = window.k6;
+    const hN = () => {
+      const tt = window.k6;
       return {
-        k6: Pu({
+        k6: xr({
           isK6Browser: !0
-        }, (null === ii || void 0 === ii ? void 0 : ii.testRunId) && {
-          testRunId: null === ii || void 0 === ii ? void 0 : ii.testRunId
+        }, (null === tt || void 0 === tt ? void 0 : tt.testRunId) && {
+          testRunId: null === tt || void 0 === tt ? void 0 : tt.testRunId
         })
       }
     };
-    let qW, hW;
+    let ON, jN;
 
-    function gW() {
+    function PN() {
       let {
-        generatePageId: ii,
-        initialPageMeta: ui
+        generatePageId: tt,
+        initialPageMeta: rt
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       return () => {
-        const Ui = location.href;
-        return ji(ii) && qW !== Ui && (qW = Ui, hW = ii(location)), {
-          page: Pu(Pu({
-            url: Ui
-          }, hW ? {
-            id: hW
-          } : {}), ui)
+        const Bt = location.href;
+        return bt(tt) && ON !== Bt && (ON = Bt, jN = tt(location)), {
+          page: xr(xr({
+            url: Bt
+          }, jN ? {
+            id: jN
+          } : {}), rt)
         }
       }
     }
 
-    function rW() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uU,
-        ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Ui = Ju;
-      return ui > 0 && (Ui.error = ui >= 1 ? function() {
-        for (var ui = arguments.length, ei = new Array(ui), Ri = 0; Ri < ui; Ri++) ei[Ri] = arguments[Ri];
-        ii.error(`${Ui.prefix}\n`, ...ei)
-      } : Mu, Ui.warn = ui >= 2 ? function() {
-        for (var ui = arguments.length, ei = new Array(ui), Ri = 0; Ri < ui; Ri++) ei[Ri] = arguments[Ri];
-        ii.warn(`${Ui.prefix}\n`, ...ei)
-      } : Mu, Ui.info = ui >= 3 ? function() {
-        for (var ui = arguments.length, ei = new Array(ui), Ri = 0; Ri < ui; Ri++) ei[Ri] = arguments[Ri];
-        ii.info(`${Ui.prefix}\n`, ...ei)
-      } : Mu, Ui.debug = ui >= 4 ? function() {
-        for (var ui = arguments.length, ei = new Array(ui), Ri = 0; Ri < ui; Ri++) ei[Ri] = arguments[Ri];
-        ii.debug(`${Ui.prefix}\n`, ...ei)
-      } : Mu), Ui
+    function cN() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : tB,
+        rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const Bt = er;
+      return rt > 0 && (Bt.error = rt >= 1 ? function() {
+        for (var rt = arguments.length, kt = new Array(rt), St = 0; St < rt; St++) kt[St] = arguments[St];
+        tt.error(`${Bt.prefix}\n`, ...kt)
+      } : lr, Bt.warn = rt >= 2 ? function() {
+        for (var rt = arguments.length, kt = new Array(rt), St = 0; St < rt; St++) kt[St] = arguments[St];
+        tt.warn(`${Bt.prefix}\n`, ...kt)
+      } : lr, Bt.info = rt >= 3 ? function() {
+        for (var rt = arguments.length, kt = new Array(rt), St = 0; St < rt; St++) kt[St] = arguments[St];
+        tt.info(`${Bt.prefix}\n`, ...kt)
+      } : lr, Bt.debug = rt >= 4 ? function() {
+        for (var rt = arguments.length, kt = new Array(rt), St = 0; St < rt; St++) kt[St] = arguments[St];
+        tt.debug(`${Bt.prefix}\n`, ...kt)
+      } : lr), Bt
     }
-    const kW = "faro",
-      jW = {
+    const bN = "faro",
+      mN = {
         enabled: !0,
         sendTimeout: 250,
         itemLimit: 50
       },
-      nW = ["dedupe", "eventDomain", "globalObjectKey", "instrumentations", "internalLoggerLevel", "isolate", "logArgsSerializer", "metas", "paused", "preventGlobalExposure", "unpatchedConsole", "url", "experimental"];
+      yN = ["dedupe", "eventDomain", "globalObjectKey", "instrumentations", "internalLoggerLevel", "isolate", "logArgsSerializer", "metas", "paused", "preventGlobalExposure", "unpatchedConsole", "url", "experimental"];
 
-    function VW(ii) {
-      var ui, Ui, Ri, Wi, mi, li;
-      const Gi = [],
-        vi = rW(ii.unpatchedConsole, ii.internalLoggerLevel);
-      ii.transports ? ((ii.url || ii.apiKey) && vi.error('if "transports" is defined, "url" and "apiKey" should not be defined'), Gi.push(...ii.transports)) : ii.url ? Gi.push(new tW({
-        url: ii.url,
-        apiKey: ii.apiKey,
-        requestCompression: ii.requestCompression
-      })) : vi.error('either "url" or "transports" must be defined');
+    function FN(tt) {
+      var rt, Bt, St, Nt, gt, Lt;
+      const Yt = [],
+        dt = cN(tt.unpatchedConsole, tt.internalLoggerLevel);
+      tt.transports ? ((tt.url || tt.apiKey) && dt.error('if "transports" is defined, "url" and "apiKey" should not be defined'), Yt.push(...tt.transports)) : tt.url ? Yt.push(new wN({
+        url: tt.url,
+        apiKey: tt.apiKey,
+        requestCompression: tt.requestCompression
+      })) : dt.error('either "url" or "transports" must be defined');
       const {
-        dedupe: Si = !0,
-        eventDomain: Pi = ei,
-        globalObjectKey: Di = kW,
-        instrumentations: Zi = aR(),
-        internalLoggerLevel: Xi = wu,
-        isolate: Qi = !1,
-        logArgsSerializer: zi = HU,
-        metas: Yi = EW(ii),
-        paused: di = !1,
-        preventGlobalExposure: si = !1,
-        unpatchedConsole: Oi = uU,
-        url: ti,
-        experimental: Ti
-      } = ii, qi = DW(ii, nW), gi = null !== (ui = null === Ti || void 0 === Ti ? void 0 : Ti.trackNavigation) && void 0 !== ui && ui, ri = {
-        dataAttributeName: Ce(null !== (Ui = null === (Ri = ii.userActionsInstrumentation) || void 0 === Ri ? void 0 : Ri.dataAttributeName) && void 0 !== Ui ? Ui : Be),
-        excludeItem: null === (Wi = ii.userActionsInstrumentation) || void 0 === Wi ? void 0 : Wi.excludeItem,
-        initialActivityTimeout: iR(null === (mi = ii.userActionsInstrumentation) || void 0 === mi ? void 0 : mi.initialActivityTimeout, 100, (ii => vi.warn(ii)))
+        dedupe: xt = !0,
+        eventDomain: nt = kt,
+        globalObjectKey: Ut = bN,
+        instrumentations: Mt = zS(),
+        internalLoggerLevel: it = Hr,
+        isolate: Wt = !1,
+        logArgsSerializer: ft = FB,
+        metas: Kt = aN(tt),
+        paused: Zt = !1,
+        preventGlobalExposure: Xt = !1,
+        unpatchedConsole: Qt = tB,
+        url: wt,
+        experimental: ht
+      } = tt, Ot = UN(tt, yN), jt = null !== (rt = null === ht || void 0 === ht ? void 0 : ht.trackNavigation) && void 0 !== rt && rt, Pt = {
+        dataAttributeName: Ek(null !== (Bt = null === (St = tt.userActionsInstrumentation) || void 0 === St ? void 0 : St.dataAttributeName) && void 0 !== Bt ? Bt : Ik),
+        excludeItem: null === (Nt = tt.userActionsInstrumentation) || void 0 === Nt ? void 0 : Nt.excludeItem,
+        initialActivityTimeout: tS(null === (gt = tt.userActionsInstrumentation) || void 0 === gt ? void 0 : gt.initialActivityTimeout, 100, (tt => dt.warn(tt)))
       };
-      return Pu(Pu({}, qi), {}, {
-        batching: Pu(Pu({}, jW), ii.batching),
-        dedupe: Si,
-        globalObjectKey: Di,
-        instrumentations: HW(Zi, ii),
-        internalLoggerLevel: Xi,
-        isolate: Qi,
-        logArgsSerializer: zi,
-        metas: Yi,
-        parseStacktrace: zU,
-        paused: di,
-        preventGlobalExposure: si,
-        transports: Gi,
-        unpatchedConsole: Oi,
-        eventDomain: Pi,
-        ignoreUrls: [...null !== (li = ii.ignoreUrls) && void 0 !== li ? li : [], ...ti ? [ti] : [], /\/collect(?:\/[\w]*)?$/],
-        sessionTracking: Pu(Pu(Pu({}, Ii), ii.sessionTracking), fW({
-          trackGeolocation: ii.trackGeolocation,
-          sessionTracking: ii.sessionTracking
+      return xr(xr({}, Ot), {}, {
+        batching: xr(xr({}, mN), tt.batching),
+        dedupe: xt,
+        globalObjectKey: Ut,
+        instrumentations: pN(Mt, tt),
+        internalLoggerLevel: it,
+        isolate: Wt,
+        logArgsSerializer: ft,
+        metas: Kt,
+        parseStacktrace: WB,
+        paused: Zt,
+        preventGlobalExposure: Xt,
+        transports: Yt,
+        unpatchedConsole: Qt,
+        eventDomain: nt,
+        ignoreUrls: [...null !== (Lt = tt.ignoreUrls) && void 0 !== Lt ? Lt : [], ...wt ? [wt] : [], /\/collect(?:\/[\w]*)?$/],
+        sessionTracking: xr(xr(xr({}, Dt), tt.sessionTracking), sN({
+          trackGeolocation: tt.trackGeolocation,
+          sessionTracking: tt.sessionTracking
         })),
-        userActionsInstrumentation: ri,
+        userActionsInstrumentation: Pt,
         experimental: {
-          trackNavigation: gi
+          trackNavigation: jt
         }
       })
     }
 
-    function HW(ii, ui) {
+    function pN(tt, rt) {
       let {
-        experimental: Ui
-      } = ui;
-      var ei;
-      const Ri = null !== (ei = null === Ui || void 0 === Ui ? void 0 : Ui.trackNavigation) && void 0 !== ei && ei;
-      return ii.filter((ii => !("@grafana/faro-web-sdk:instrumentation-navigation" === ii.name && !Ri)))
+        experimental: Bt
+      } = rt;
+      var kt;
+      const St = null !== (kt = null === Bt || void 0 === Bt ? void 0 : Bt.trackNavigation) && void 0 !== kt && kt;
+      return tt.filter((tt => !("@grafana/faro-web-sdk:instrumentation-navigation" === tt.name && !St)))
     }
 
-    function EW(ii) {
-      var ui, Ui, ei;
+    function aN(tt) {
+      var rt, Bt, kt;
       const {
-        page: Ri,
-        generatePageId: Wi
-      } = null !== (ui = null === ii || void 0 === ii ? void 0 : ii.pageTracking) && void 0 !== ui ? ui : {}, mi = [wR, BR, gW({
-        generatePageId: Wi,
-        initialPageMeta: Ri
-      }), ...null !== (Ui = ii.metas) && void 0 !== Ui ? Ui : [], LR];
-      return ki(null === (ei = window) || void 0 === ei ? void 0 : ei.k6) ? [...mi, TW] : mi
+        page: St,
+        generatePageId: Nt
+      } = null !== (rt = null === tt || void 0 === tt ? void 0 : tt.pageTracking) && void 0 !== rt ? rt : {}, gt = [vS, IS, PN({
+        generatePageId: Nt,
+        initialPageMeta: St
+      }), ...null !== (Bt = tt.metas) && void 0 !== Bt ? Bt : [], RS];
+      return ct(null === (kt = window) || void 0 === kt ? void 0 : kt.k6) ? [...gt, hN] : gt
     }
 
-    function fW(ii) {
+    function sN(tt) {
       let {
-        trackGeolocation: ui,
-        sessionTracking: Ui
-      } = ii;
-      var ei;
-      const Ri = {};
-      return gi(ui) && (Ri.geoLocationTrackingEnabled = ui), Ji(Ri) ? {} : {
-        session: Pu(Pu({}, null !== (ei = null === Ui || void 0 === Ui ? void 0 : Ui.session) && void 0 !== ei ? ei : {}), {}, {
-          overrides: Ri
+        trackGeolocation: rt,
+        sessionTracking: Bt
+      } = tt;
+      var kt;
+      const St = {};
+      return jt(rt) && (St.geoLocationTrackingEnabled = rt), Ht(St) ? {} : {
+        session: xr(xr({}, null !== (kt = null === Bt || void 0 === Bt ? void 0 : Bt.session) && void 0 !== kt ? kt : {}), {}, {
+          overrides: St
         })
       }
     }
-    const NW = new WeakSet;
+    const CN = new WeakSet;
 
-    function yW(ii) {
-      return NW.add(ii), ii
+    function VN(tt) {
+      return CN.add(tt), tt
     }
 
-    function KW(ii, ui) {
-      if (ii.capture) return yW(ii.capture(ui));
-      const Ui = yW(ii.value);
-      return null === ui || void 0 === ui || ui(), Ui
+    function TN(tt, rt) {
+      if (tt.capture) return VN(tt.capture(rt));
+      const Bt = VN(tt.value);
+      return null === rt || void 0 === rt || rt(), Bt
     }
 
-    function cW(ii) {
-      const ui = `__faroBundleId_${ii}`,
-        Ui = null === vi || void 0 === vi ? void 0 : vi[ui];
-      if ("string" === typeof Ui && "" !== Ui) return Ui;
-      const ei = "undefined" !== typeof window ? window[ui] : void 0;
-      return "string" === typeof ei && "" !== ei ? ei : void 0
+    function uN(tt) {
+      const rt = `__faroBundleId_${tt}`,
+        Bt = null === dt || void 0 === dt ? void 0 : dt[rt];
+      if ("string" === typeof Bt && "" !== Bt) return Bt;
+      const kt = "undefined" !== typeof window ? window[rt] : void 0;
+      return "string" === typeof kt && "" !== kt ? kt : void 0
     }
 
-    function oW(ii) {
-      var ui, Ui;
-      const ei = ii.config.app.name,
-        Ri = ei ? function(ii) {
-          return null === vi || void 0 === vi ? void 0 : vi[`__faroGitHash_${ii}`]
-        }(ei) : void 0,
-        Wi = {
+    function JN(tt) {
+      var rt, Bt;
+      const kt = tt.config.app.name,
+        St = kt ? function(tt) {
+          return null === dt || void 0 === dt ? void 0 : dt[`__faroGitHash_${tt}`]
+        }(kt) : void 0,
+        Nt = {
           sdk: {
-            version: RU,
+            version: kB,
             name: "faro"
           },
-          app: iU({
-            bundleId: ei && cW(ei)
-          }, void 0 !== Ri ? {
-            gitHash: Ri
+          app: Er({
+            bundleId: kt && uN(kt)
+          }, void 0 !== St ? {
+            gitHash: St
           } : {})
         },
-        mi = null === (ui = ii.config.sessionTracking) || void 0 === ui ? void 0 : ui.session;
-      mi && ii.api.setSession(mi), ii.config.app && (Wi.app = iU(iU({}, ii.config.app), Wi.app)), ii.config.user && (Wi.user = ii.config.user), ii.config.view && (Wi.view = ii.config.view), ii.metas.add(Wi, ...null !== (Ui = ii.config.metas) && void 0 !== Ui ? Ui : [])
+        gt = null === (rt = tt.config.sessionTracking) || void 0 === rt ? void 0 : rt.session;
+      gt && tt.api.setSession(gt), tt.config.app && (Nt.app = Er(Er({}, tt.config.app), Nt.app)), tt.config.user && (Nt.user = tt.config.user), tt.config.view && (Nt.view = tt.config.view), tt.metas.add(Nt, ...null !== (Bt = tt.config.metas) && void 0 !== Bt ? Bt : [])
     }
-    var FW = class {
-      constructor(ii, ui) {
-        var Ui, ei;
-        this.signalBuffer = [], this.itemLimit = null !== (Ui = null === ui || void 0 === ui ? void 0 : ui.itemLimit) && void 0 !== Ui ? Ui : 50, this.sendTimeout = null !== (ei = null === ui || void 0 === ui ? void 0 : ui.sendTimeout) && void 0 !== ei ? ei : 250, this.paused = (null === ui || void 0 === ui ? void 0 : ui.paused) || !1, this.sendFn = ii, this.paused || this.start(), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
+    var AN = class {
+      constructor(tt, rt) {
+        var Bt, kt;
+        this.signalBuffer = [], this.itemLimit = null !== (Bt = null === rt || void 0 === rt ? void 0 : rt.itemLimit) && void 0 !== Bt ? Bt : 50, this.sendTimeout = null !== (kt = null === rt || void 0 === rt ? void 0 : rt.sendTimeout) && void 0 !== kt ? kt : 250, this.paused = (null === rt || void 0 === rt ? void 0 : rt.paused) || !1, this.sendFn = tt, this.paused || this.start(), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.flush()
         }))
       }
-      addItem(ii) {
-        this.paused || (this.signalBuffer.push(ii), this.signalBuffer.length >= this.itemLimit && this.flush())
+      addItem(tt) {
+        this.paused || (this.signalBuffer.push(tt), this.signalBuffer.length >= this.itemLimit && this.flush())
       }
       start() {
         this.paused = !1, this.sendTimeout > 0 && (this.flushInterval = setInterval((() => this.flush()), this.sendTimeout))
@@ -3884,22 +3884,22 @@ export const modules = {
       pause() {
         this.paused = !0, clearInterval(this.flushInterval)
       }
-      groupItems(ii) {
-        const ui = new Map;
-        return ii.forEach((ii => {
-          const Ui = JSON.stringify(ii.meta);
-          let ei = ui.get(Ui);
-          ei = void 0 === ei ? [ii] : [...ei, ii], ui.set(Ui, ei)
-        })), Array.from(ui.values())
+      groupItems(tt) {
+        const rt = new Map;
+        return tt.forEach((tt => {
+          const Bt = JSON.stringify(tt.meta);
+          let kt = rt.get(Bt);
+          kt = void 0 === kt ? [tt] : [...kt, tt], rt.set(Bt, kt)
+        })), Array.from(rt.values())
       }
       flush() {
         if (this.paused || 0 === this.signalBuffer.length) return;
-        const ii = this.signalBuffer;
+        const tt = this.signalBuffer;
         this.signalBuffer = [];
         try {
-          this.groupItems(ii).forEach(this.sendFn)
-        } catch (ui) {
-          throw this.signalBuffer = [...ii, ...this.signalBuffer], this.trimBufferToLimit(), ui
+          this.groupItems(tt).forEach(this.sendFn)
+        } catch (rt) {
+          throw this.signalBuffer = [...tt, ...this.signalBuffer], this.trimBufferToLimit(), rt
         }
       }
       trimBufferToLimit() {
@@ -3907,710 +3907,710 @@ export const modules = {
       }
     };
 
-    function xW(ii, ui, Ui, ei) {
-      var Ri;
-      ui.debug("Initializing transports");
-      const Wi = [];
-      let mi = [];
-      const li = ii => {
-        let ui = ii;
-        for (const ei of mi) {
-          const ii = ui.map(ei).filter(Boolean);
-          if (0 === ii.length) return [];
-          ui = aW(ii, Ui)
+    function qN(tt, rt, Bt, kt) {
+      var St;
+      rt.debug("Initializing transports");
+      const Nt = [];
+      let gt = [];
+      const Lt = tt => {
+        let rt = tt;
+        for (const kt of gt) {
+          const tt = rt.map(kt).filter(Boolean);
+          if (0 === tt.length) return [];
+          rt = zN(tt, Bt)
         }
-        return ui
+        return rt
       };
-      let Gi;
-      (null === (Ri = Ui.batching) || void 0 === Ri ? void 0 : Ri.enabled) && (Gi = new FW((ii => {
-        const Ui = li(ii);
-        if (0 !== Ui.length)
-          for (const ei of Wi) ui.debug(`Transporting item using ${ei.name}\n`, Ui), ei.isBatched() && ei.send(Ui)
+      let Yt;
+      (null === (St = Bt.batching) || void 0 === St ? void 0 : St.enabled) && (Yt = new AN((tt => {
+        const Bt = Lt(tt);
+        if (0 !== Bt.length)
+          for (const kt of Nt) rt.debug(`Transporting item using ${kt.name}\n`, Bt), kt.isBatched() && kt.send(Bt)
       }), {
-        sendTimeout: Ui.batching.sendTimeout,
-        itemLimit: Ui.batching.itemLimit,
-        paused: Ui.paused
+        sendTimeout: Bt.batching.sendTimeout,
+        itemLimit: Bt.batching.itemLimit,
+        paused: Bt.paused
       }));
       return {
         add: function() {
-          ui.debug("Adding transports");
-          for (var Ri = arguments.length, mi = new Array(Ri), li = 0; li < Ri; li++) mi[li] = arguments[li];
-          mi.forEach((Ri => {
-            ui.debug(`Adding "${Ri.name}" transport`), Wi.some((ii => ii === Ri)) ? ui.warn(`Transport ${Ri.name} is already added`) : (Ri.unpatchedConsole = ii, Ri.internalLogger = ui, Ri.config = Ui, Ri.metas = ei, Wi.push(Ri))
+          rt.debug("Adding transports");
+          for (var St = arguments.length, gt = new Array(St), Lt = 0; Lt < St; Lt++) gt[Lt] = arguments[Lt];
+          gt.forEach((St => {
+            rt.debug(`Adding "${St.name}" transport`), Nt.some((tt => tt === St)) ? rt.warn(`Transport ${St.name} is already added`) : (St.unpatchedConsole = tt, St.internalLogger = rt, St.config = Bt, St.metas = kt, Nt.push(St))
           }))
         },
         addBeforeSendHooks: function() {
-          ui.debug("Adding beforeSendHooks\n", mi);
-          for (var ii = arguments.length, Ui = new Array(ii), ei = 0; ei < ii; ei++) Ui[ei] = arguments[ei];
-          Ui.forEach((ii => {
-            ii && mi.push(ii)
+          rt.debug("Adding beforeSendHooks\n", gt);
+          for (var tt = arguments.length, Bt = new Array(tt), kt = 0; kt < tt; kt++) Bt[kt] = arguments[kt];
+          Bt.forEach((tt => {
+            tt && gt.push(tt)
           }))
         },
-        getBeforeSendHooks: () => [...mi],
-        execute: ii => {
-          var Ri;
-          if (!Ui.paused && xu(ei).shouldCapture()) {
-            if (Si = ii.meta, !NW.has(Si)) {
-              var mi, Ii, vi;
-              const ui = null === (mi = ei.value.session) || void 0 === mi ? void 0 : mi.id,
-                Ri = KW(ei);
-              if (Ui.paused) return;
-              const Wi = iU({}, ii.meta);
-              (null === (Ii = Wi.session) || void 0 === Ii ? void 0 : Ii.id) === ui && (null === (vi = Ri.session) || void 0 === vi ? void 0 : vi.id) !== ui && (void 0 === Ri.session ? delete Wi.session : Wi.session = Ri.session), ii = iU(iU({}, ii), {}, {
-                meta: yW(Wi)
+        getBeforeSendHooks: () => [...gt],
+        execute: tt => {
+          var St;
+          if (!Bt.paused && Ar(kt).shouldCapture()) {
+            if (xt = tt.meta, !CN.has(xt)) {
+              var gt, Dt, dt;
+              const rt = null === (gt = kt.value.session) || void 0 === gt ? void 0 : gt.id,
+                St = TN(kt);
+              if (Bt.paused) return;
+              const Nt = Er({}, tt.meta);
+              (null === (Dt = Nt.session) || void 0 === Dt ? void 0 : Dt.id) === rt && (null === (dt = St.session) || void 0 === dt ? void 0 : dt.id) !== rt && (void 0 === St.session ? delete Nt.session : Nt.session = St.session), tt = Er(Er({}, tt), {}, {
+                meta: VN(Nt)
               })
             }
-            var Si;
-            (null === (Ri = Ui.batching) || void 0 === Ri ? void 0 : Ri.enabled) && (null === Gi || void 0 === Gi || Gi.addItem(ii)), (ii => {
-              var ei;
-              if ((null === (ei = Ui.batching) || void 0 === ei ? void 0 : ei.enabled) && Wi.every((ii => ii.isBatched()))) return;
-              const [Ri] = li([ii]);
-              if (void 0 !== Ri)
-                for (const li of Wi) {
-                  var mi;
-                  ui.debug(`Transporting item using ${li.name}\n`, Ri), li.isBatched() ? (null === (mi = Ui.batching) || void 0 === mi ? void 0 : mi.enabled) || li.send([Ri]) : li.send(Ri)
+            var xt;
+            (null === (St = Bt.batching) || void 0 === St ? void 0 : St.enabled) && (null === Yt || void 0 === Yt || Yt.addItem(tt)), (tt => {
+              var kt;
+              if ((null === (kt = Bt.batching) || void 0 === kt ? void 0 : kt.enabled) && Nt.every((tt => tt.isBatched()))) return;
+              const [St] = Lt([tt]);
+              if (void 0 !== St)
+                for (const Lt of Nt) {
+                  var gt;
+                  rt.debug(`Transporting item using ${Lt.name}\n`, St), Lt.isBatched() ? (null === (gt = Bt.batching) || void 0 === gt ? void 0 : gt.enabled) || Lt.send([St]) : Lt.send(St)
                 }
-            })(ii)
+            })(tt)
           }
         },
-        isPaused: () => Ui.paused,
+        isPaused: () => Bt.paused,
         pause: () => {
-          ui.debug("Pausing transports"), null === Gi || void 0 === Gi || Gi.pause(), Ui.paused = !0
+          rt.debug("Pausing transports"), null === Yt || void 0 === Yt || Yt.pause(), Bt.paused = !0
         },
         remove: function() {
-          ui.debug("Removing transports");
-          for (var ii = arguments.length, Ui = new Array(ii), ei = 0; ei < ii; ei++) Ui[ei] = arguments[ei];
-          Ui.forEach((ii => {
-            ui.debug(`Removing "${ii.name}" transport`);
-            const Ui = Wi.indexOf(ii); - 1 !== Ui ? Wi.splice(Ui, 1) : ui.warn(`Transport "${ii.name}" is not added`)
+          rt.debug("Removing transports");
+          for (var tt = arguments.length, Bt = new Array(tt), kt = 0; kt < tt; kt++) Bt[kt] = arguments[kt];
+          Bt.forEach((tt => {
+            rt.debug(`Removing "${tt.name}" transport`);
+            const Bt = Nt.indexOf(tt); - 1 !== Bt ? Nt.splice(Bt, 1) : rt.warn(`Transport "${tt.name}" is not added`)
           }))
         },
         removeBeforeSendHooks: function() {
-          for (var ii = arguments.length, Ui = new Array(ii), ei = 0; ei < ii; ei++) Ui[ei] = arguments[ei];
-          ui.debug("Removing beforeSendHooks"), mi = mi.filter((ii => !Ui.includes(ii)))
+          for (var tt = arguments.length, Bt = new Array(tt), kt = 0; kt < tt; kt++) Bt[kt] = arguments[kt];
+          rt.debug("Removing beforeSendHooks"), gt = gt.filter((tt => !Bt.includes(tt)))
         },
         get transports() {
-          return [...Wi]
+          return [...Nt]
         },
         unpause: () => {
-          ui.debug("Unpausing transports"), null === Gi || void 0 === Gi || Gi.start(), Ui.paused = !1
+          rt.debug("Unpausing transports"), null === Yt || void 0 === Yt || Yt.start(), Bt.paused = !1
         }
       }
     }
 
-    function aW(ii, ui) {
-      if (ui.preserveOriginalError)
-        for (const Ui of ii) "exception" === Ui.type && delete Ui.payload.originalError;
-      return ii
+    function zN(tt, rt) {
+      if (rt.preserveOriginalError)
+        for (const Bt of tt) "exception" === Bt.type && delete Bt.payload.originalError;
+      return tt
     }
-    let AW = uU;
+    let lN = tB;
 
-    function MW(ii) {
-      var ui;
-      return AW = null !== (ui = ii.unpatchedConsole) && void 0 !== ui ? ui : AW, AW
+    function oN(tt) {
+      var rt;
+      return lN = null !== (rt = tt.unpatchedConsole) && void 0 !== rt ? rt : lN, lN
     }
-    let bW, JW = Ju;
+    let eN, HN = er;
 
-    function wW(ii, ui) {
-      return JW = rW(ii, ui.internalLoggerLevel), JW
+    function vN(tt, rt) {
+      return HN = cN(tt, rt.internalLoggerLevel), HN
     }
 
-    function BW(ii) {
+    function IN(tt) {
       let {
-        internalLogger: ui,
-        config: Ui,
-        metas: ei,
-        transports: Ri,
-        tracesApi: Wi,
-        userActionsApi: mi
-      } = ii;
-      var li;
-      ui.debug("Initializing exceptions API");
-      let Gi = null;
-      bW = null !== (li = Ui.parseStacktrace) && void 0 !== li ? li : bW;
-      const Ii = ii => {
-          ui.debug("Changing stacktrace parser"), bW = null !== ii && void 0 !== ii ? ii : bW
+        internalLogger: rt,
+        config: Bt,
+        metas: kt,
+        transports: St,
+        tracesApi: Nt,
+        userActionsApi: gt
+      } = tt;
+      var Lt;
+      rt.debug("Initializing exceptions API");
+      let Yt = null;
+      eN = null !== (Lt = Bt.parseStacktrace) && void 0 !== Lt ? Lt : eN;
+      const Dt = tt => {
+          rt.debug("Changing stacktrace parser"), eN = null !== tt && void 0 !== tt ? tt : eN
         },
         {
-          ignoreErrors: vi = [],
-          preserveOriginalError: Si
-        } = Ui;
-      return Ii(Ui.parseStacktrace), {
-        changeStacktraceParser: Ii,
-        getStacktraceParser: () => bW,
-        pushError: function(ii) {
+          ignoreErrors: dt = [],
+          preserveOriginalError: xt
+        } = Bt;
+      return Dt(Bt.parseStacktrace), {
+        changeStacktraceParser: Dt,
+        getStacktraceParser: () => eN,
+        pushError: function(tt) {
           let {
-            skipDedupe: li,
-            stackFrames: Ii,
-            type: Pi,
-            context: Di,
-            spanContext: Zi,
-            timestampOverwriteMs: Xi,
-            originalError: Qi,
-            fingerprint: zi,
-            fatal: Yi
+            skipDedupe: Lt,
+            stackFrames: Dt,
+            type: nt,
+            context: Ut,
+            spanContext: Mt,
+            timestampOverwriteMs: it,
+            originalError: Wt,
+            fingerprint: ft,
+            fatal: Kt
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (! function(ii, ui) {
+          if (! function(tt, rt) {
               const {
-                message: Ui,
-                name: ei,
-                stack: Ri
-              } = ui;
-              return Wi = ii, mi = Ui + " " + ei + " " + Ri, Wi.some((ii => ti(ii) ? mi.includes(ii) : !!mi.match(ii)));
-              var Wi, mi
-            }(vi, null !== Qi && void 0 !== Qi ? Qi : ii)) try {
-            var di, si;
-            if (!xu(ei).shouldCapture()) return;
-            const vi = Ku(iU(iU({}, function(ii) {
-                let ui = ii.cause;
-                Ki(ui) ? ui = ii.cause.toString() : null !== ui && (ki(ii.cause) || ni(ii.cause)) ? ui = yu(ii.cause) : null != ui && (ui = ii.cause.toString());
-                return null == ui ? {} : {
-                  cause: ui
+                message: Bt,
+                name: kt,
+                stack: St
+              } = rt;
+              return Nt = tt, gt = Bt + " " + kt + " " + St, Nt.some((tt => wt(tt) ? gt.includes(tt) : !!gt.match(tt)));
+              var Nt, gt
+            }(dt, null !== Wt && void 0 !== Wt ? Wt : tt)) try {
+            var Zt, Xt;
+            if (!Ar(kt).shouldCapture()) return;
+            const dt = Vr(Er(Er({}, function(tt) {
+                let rt = tt.cause;
+                Tt(rt) ? rt = tt.cause.toString() : null !== rt && (ct(tt.cause) || mt(tt.cause)) ? rt = Cr(tt.cause) : null != rt && (rt = tt.cause.toString());
+                return null == rt ? {} : {
+                  cause: rt
                 }
-              }(null !== Qi && void 0 !== Qi ? Qi : ii)), null !== Di && void 0 !== Di ? Di : {})),
-              ti = iU(iU(iU(iU({
-                type: Pi || ii.name || "Error",
-                value: ii.message,
-                timestamp: Xi ? zu(Xi) : Qu(),
-                trace: Zi ? {
-                  trace_id: Zi.traceId,
-                  span_id: Zi.spanId
-                } : Wi.getTraceContext()
-              }, Ji(vi) ? {} : {
-                context: vi
-              }), Si ? {
-                originalError: Qi
-              } : {}), zi ? {
-                fingerprint: zi
-              } : {}), void 0 !== Yi ? {
-                fatal: Yi
+              }(null !== Wt && void 0 !== Wt ? Wt : tt)), null !== Ut && void 0 !== Ut ? Ut : {})),
+              wt = Er(Er(Er(Er({
+                type: nt || tt.name || "Error",
+                value: tt.message,
+                timestamp: it ? Wr(it) : ir(),
+                trace: Mt ? {
+                  trace_id: Mt.traceId,
+                  span_id: Mt.spanId
+                } : Nt.getTraceContext()
+              }, Ht(dt) ? {} : {
+                context: dt
+              }), xt ? {
+                originalError: Wt
+              } : {}), ft ? {
+                fingerprint: ft
+              } : {}), void 0 !== Kt ? {
+                fatal: Kt
               } : {});
-            Ii = null !== (di = Ii) && void 0 !== di ? di : ii.stack ? null === bW || void 0 === bW ? void 0 : bW(ii).frames : void 0, (null === Ii || void 0 === Ii ? void 0 : Ii.length) && (ti.stacktrace = {
-              frames: Ii
+            Dt = null !== (Zt = Dt) && void 0 !== Zt ? Zt : tt.stack ? null === eN || void 0 === eN ? void 0 : eN(tt).frames : void 0, (null === Dt || void 0 === Dt ? void 0 : Dt.length) && (wt.stacktrace = {
+              frames: Dt
             });
-            const Ti = {
-              type: ti.type,
-              value: ti.value,
-              stacktrace: ti.stacktrace,
-              context: ti.context,
-              fingerprint: ti.fingerprint,
-              fatal: null !== (si = ti.fatal) && void 0 !== si && si
+            const ht = {
+              type: wt.type,
+              value: wt.value,
+              stacktrace: wt.stacktrace,
+              context: wt.context,
+              fingerprint: wt.fingerprint,
+              fatal: null !== (Xt = wt.fatal) && void 0 !== Xt && Xt
             };
-            if (!li && Ui.dedupe && !Oi(Gi) && su(Ti, Gi)) return void ui.debug("Skipping error push because it is the same as the last one\n", ti);
-            const qi = Gi,
-              gi = KW(ei);
-            if (Gi !== qi && !li && Ui.dedupe && su(Ti, Gi)) return;
-            Gi = Ti;
-            const ri = {
-              meta: gi,
-              payload: ti,
+            if (!Lt && Bt.dedupe && !Qt(Yt) && Zr(ht, Yt)) return void rt.debug("Skipping error push because it is the same as the last one\n", wt);
+            const Ot = Yt,
+              jt = TN(kt);
+            if (Yt !== Ot && !Lt && Bt.dedupe && Zr(ht, Yt)) return;
+            Yt = ht;
+            const Pt = {
+              meta: jt,
+              payload: wt,
               type: "exception"
             };
-            ui.debug("Pushing exception\n", ri), qR(mi.getActiveUserAction(), ri) || Ri.execute(ri)
-          } catch (Ti) {
-            ui.error("Error pushing event", Ti)
+            rt.debug("Pushing exception\n", Pt), OS(gt.getActiveUserAction(), Pt) || St.execute(Pt)
+          } catch (ht) {
+            rt.error("Error pushing event", ht)
           }
         }
       }
     }
 
-    function pW(ii, ui, Ui, ei, Ri) {
-      ui.debug("Initializing API");
-      let Wi = null;
-      const mi = function(ii) {
+    function GN(tt, rt, Bt, kt, St) {
+      rt.debug("Initializing API");
+      let Nt = null;
+      const gt = function(tt) {
           let {
-            transports: ui,
-            internalLogger: Ui,
-            config: ei,
-            pushEvent: Ri
-          } = ii;
-          var Wi;
-          const mi = null === (Wi = ei.userActionsInstrumentation) || void 0 === Wi ? void 0 : Wi.excludeItem;
-          let li;
-          const Gi = () => li;
+            transports: rt,
+            internalLogger: Bt,
+            config: kt,
+            pushEvent: St
+          } = tt;
+          var Nt;
+          const gt = null === (Nt = kt.userActionsInstrumentation) || void 0 === Nt ? void 0 : Nt.excludeItem;
+          let Lt;
+          const Yt = () => Lt;
           return {
-            startUserAction: (ii, ei, Wi) => {
-              if (void 0 === Gi()) {
-                const Ui = new tR({
-                  name: ii,
-                  transports: ui,
-                  attributes: ei,
-                  trigger: (null === Wi || void 0 === Wi ? void 0 : Wi.triggerName) || "faroApiCall",
-                  importance: (null === Wi || void 0 === Wi ? void 0 : Wi.importance) || sR.Normal,
-                  trackUserActionsExcludeItem: mi,
-                  pushEvent: Ri
+            startUserAction: (tt, kt, Nt) => {
+              if (void 0 === Yt()) {
+                const Bt = new wS({
+                  name: tt,
+                  transports: rt,
+                  attributes: kt,
+                  trigger: (null === Nt || void 0 === Nt ? void 0 : Nt.triggerName) || "faroApiCall",
+                  importance: (null === Nt || void 0 === Nt ? void 0 : Nt.importance) || XS.Normal,
+                  trackUserActionsExcludeItem: gt,
+                  pushEvent: St
                 });
-                return Ui.filter((ii => [3, 2].includes(ii))).first().subscribe((() => {
-                  li = void 0
-                })), TR.notify({
-                  type: dR,
-                  userAction: Ui,
-                  initialActivityTimeout: null === Wi || void 0 === Wi ? void 0 : Wi.initialActivityTimeout
-                }), li = Ui, li
+                return Bt.filter((tt => [3, 2].includes(tt))).first().subscribe((() => {
+                  Lt = void 0
+                })), hS.notify({
+                  type: ZS,
+                  userAction: Bt,
+                  initialActivityTimeout: null === Nt || void 0 === Nt ? void 0 : Nt.initialActivityTimeout
+                }), Lt = Bt, Lt
               }
-              Ui.error("Attempted to create a new user action while one is already running. This is not possible.")
+              Bt.error("Attempted to create a new user action while one is already running. This is not possible.")
             },
-            getActiveUserAction: Gi
+            getActiveUserAction: Yt
           }
         }({
-          transports: Ri,
-          config: Ui,
-          internalLogger: ui,
-          pushEvent: (ii, Ui, ei, Ri) => {
-            Wi ? Wi(ii, Ui, ei, Ri) : ui.warn("pushEventImpl is not initialized. Event dropped:", {
-              name: ii,
-              attributes: Ui,
-              domain: ei,
-              options: Ri
+          transports: St,
+          config: Bt,
+          internalLogger: rt,
+          pushEvent: (tt, Bt, kt, St) => {
+            Nt ? Nt(tt, Bt, kt, St) : rt.warn("pushEventImpl is not initialized. Event dropped:", {
+              name: tt,
+              attributes: Bt,
+              domain: kt,
+              options: St
             })
           }
         }),
-        li = function(ii, ui, Ui, ei, Ri) {
-          let Wi;
-          return ui.debug("Initializing traces API"), {
-            getOTEL: () => Wi,
+        Lt = function(tt, rt, Bt, kt, St) {
+          let Nt;
+          return rt.debug("Initializing traces API"), {
+            getOTEL: () => Nt,
             getTraceContext: () => {
-              const ii = null === Wi || void 0 === Wi ? void 0 : Wi.trace.getSpanContext(Wi.context.active());
-              return ii ? {
-                trace_id: ii.traceId,
-                span_id: ii.spanId
+              const tt = null === Nt || void 0 === Nt ? void 0 : Nt.trace.getSpanContext(Nt.context.active());
+              return tt ? {
+                trace_id: tt.traceId,
+                span_id: tt.spanId
               } : void 0
             },
-            initOTEL: (ii, Ui) => {
-              ui.debug("Initializing OpenTelemetry"), Wi = {
-                trace: ii,
-                context: Ui
+            initOTEL: (tt, Bt) => {
+              rt.debug("Initializing OpenTelemetry"), Nt = {
+                trace: tt,
+                context: Bt
               }
             },
-            isOTELInitialized: () => !!Wi,
-            pushTraces: ii => {
+            isOTELInitialized: () => !!Nt,
+            pushTraces: tt => {
               try {
-                if (!xu(ei).shouldCapture()) return;
-                const Ui = {
+                if (!Ar(kt).shouldCapture()) return;
+                const Bt = {
                   type: "trace",
-                  payload: ii,
-                  meta: KW(ei)
+                  payload: tt,
+                  meta: TN(kt)
                 };
-                ui.debug("Pushing trace\n", Ui), Ri.execute(Ui)
-              } catch (Ui) {
-                ui.error("Error pushing trace\n", Ui)
+                rt.debug("Pushing trace\n", Bt), St.execute(Bt)
+              } catch (Bt) {
+                rt.error("Error pushing trace\n", Bt)
               }
             }
           }
-        }(0, ui, 0, ei, Ri),
-        Gi = {
-          unpatchedConsole: ii,
-          internalLogger: ui,
-          userActionsApi: mi,
-          config: Ui,
-          metas: ei,
-          transports: Ri,
-          tracesApi: li
+        }(0, rt, 0, kt, St),
+        Yt = {
+          unpatchedConsole: tt,
+          internalLogger: rt,
+          userActionsApi: gt,
+          config: Bt,
+          metas: kt,
+          transports: St,
+          tracesApi: Lt
         },
-        Ii = function(ii) {
+        Dt = function(tt) {
           let {
-            internalLogger: ui,
-            config: Ui,
-            metas: ei,
-            transports: Ri,
-            tracesApi: Wi,
-            userActionsApi: mi
-          } = ii, li = null;
+            internalLogger: rt,
+            config: Bt,
+            metas: kt,
+            transports: St,
+            tracesApi: Nt,
+            userActionsApi: gt
+          } = tt, Lt = null;
           return {
-            pushEvent: function(ii, Gi, Ii) {
+            pushEvent: function(tt, Yt, Dt) {
               let {
-                skipDedupe: vi,
-                spanContext: Si,
-                timestampOverwriteMs: Pi,
-                customPayloadTransformer: Di = ii => ii
+                skipDedupe: dt,
+                spanContext: xt,
+                timestampOverwriteMs: nt,
+                customPayloadTransformer: Ut = tt => tt
               } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
               try {
-                if (!xu(ei).shouldCapture()) return;
-                const Zi = Ku(Gi),
-                  Xi = Di({
-                    name: ii,
-                    domain: null !== Ii && void 0 !== Ii ? Ii : Ui.eventDomain,
-                    attributes: Ji(Zi) ? void 0 : Zi,
-                    timestamp: Pi ? zu(Pi) : Qu(),
-                    trace: Si ? {
-                      trace_id: Si.traceId,
-                      span_id: Si.spanId
-                    } : Wi.getTraceContext()
+                if (!Ar(kt).shouldCapture()) return;
+                const Mt = Vr(Yt),
+                  it = Ut({
+                    name: tt,
+                    domain: null !== Dt && void 0 !== Dt ? Dt : Bt.eventDomain,
+                    attributes: Ht(Mt) ? void 0 : Mt,
+                    timestamp: nt ? Wr(nt) : ir(),
+                    trace: xt ? {
+                      trace_id: xt.traceId,
+                      span_id: xt.spanId
+                    } : Nt.getTraceContext()
                   }),
-                  Qi = {
-                    name: Xi.name,
-                    attributes: Xi.attributes,
-                    domain: Xi.domain
+                  Wt = {
+                    name: it.name,
+                    attributes: it.attributes,
+                    domain: it.domain
                   };
-                if (!vi && Ui.dedupe && !Oi(li) && su(Qi, li)) return void ui.debug("Skipping event push because it is the same as the last one\n", Xi);
-                const zi = li,
-                  Yi = KW(ei);
-                if (li !== zi && !vi && Ui.dedupe && su(Qi, li)) return;
-                li = Qi;
-                const di = {
-                  meta: Yi,
-                  payload: Xi,
+                if (!dt && Bt.dedupe && !Qt(Lt) && Zr(Wt, Lt)) return void rt.debug("Skipping event push because it is the same as the last one\n", it);
+                const ft = Lt,
+                  Kt = TN(kt);
+                if (Lt !== ft && !dt && Bt.dedupe && Zr(Wt, Lt)) return;
+                Lt = Wt;
+                const Zt = {
+                  meta: Kt,
+                  payload: it,
                   type: "event"
                 };
-                ui.debug("Pushing event\n", di), qR(mi.getActiveUserAction(), di) || Ri.execute(di)
-              } catch (Zi) {
-                ui.error("Error pushing event", Zi)
+                rt.debug("Pushing event\n", Zt), OS(gt.getActiveUserAction(), Zt) || St.execute(Zt)
+              } catch (Mt) {
+                rt.error("Error pushing event", Mt)
               }
             }
           }
-        }(Gi);
-      return Wi = Ii.pushEvent, iU(iU(iU(iU(iU(iU(iU({}, li), BW(Gi)), function(ii) {
-        let ui, Ui, ei, Ri, {
-          internalLogger: Wi,
-          metas: mi
-        } = ii;
-        Wi.debug("Initializing meta API");
-        const li = ii => {
-            Ui && mi.remove(Ui), Ui = {
-              user: ii
-            }, mi.add(Ui)
+        }(Yt);
+      return Nt = Dt.pushEvent, Er(Er(Er(Er(Er(Er(Er({}, Lt), IN(Yt)), function(tt) {
+        let rt, Bt, kt, St, {
+          internalLogger: Nt,
+          metas: gt
+        } = tt;
+        Nt.debug("Initializing meta API");
+        const Lt = tt => {
+            Bt && gt.remove(Bt), Bt = {
+              user: tt
+            }, gt.add(Bt)
           },
-          Gi = (ii, Ui) => {
-            var ei;
-            const Ri = null === Ui || void 0 === Ui ? void 0 : Ui.overrides,
-              Wi = Ri ? {
-                overrides: iU(iU({}, null === ui || void 0 === ui || null === (ei = ui.session) || void 0 === ei ? void 0 : ei.overrides), Ri)
+          Yt = (tt, Bt) => {
+            var kt;
+            const St = null === Bt || void 0 === Bt ? void 0 : Bt.overrides,
+              Nt = St ? {
+                overrides: Er(Er({}, null === rt || void 0 === rt || null === (kt = rt.session) || void 0 === kt ? void 0 : kt.overrides), St)
               } : {};
-            ui && mi.remove(ui), ui = {
-              session: iU(iU({}, Ji(ii) ? void 0 : ii), Wi)
-            }, mi.add(ui)
+            rt && gt.remove(rt), rt = {
+              session: Er(Er({}, Ht(tt) ? void 0 : tt), Nt)
+            }, gt.add(rt)
           },
-          Ii = (ii, ui) => {
-            xu(mi).notifySessionUpdate({
+          Dt = (tt, rt) => {
+            Ar(gt).notifySessionUpdate({
               type: "replace",
-              session: ii,
-              overrides: null === ui || void 0 === ui ? void 0 : ui.overrides
-            }), Gi(ii, ui)
+              session: tt,
+              overrides: null === rt || void 0 === rt ? void 0 : rt.overrides
+            }), Yt(tt, rt)
           },
-          vi = () => mi.value.session,
-          Si = () => mi.value.page;
+          dt = () => gt.value.session,
+          xt = () => gt.value.page;
         return {
-          setUser: li,
-          resetUser: li,
-          setSession: Ii,
-          resetSession: Ii,
-          getSession: vi,
-          setView: (ii, ui) => {
-            var Ui;
-            if ((null === ui || void 0 === ui ? void 0 : ui.overrides) && (xu(mi).notifySessionUpdate({
+          setUser: Lt,
+          resetUser: Lt,
+          setSession: Dt,
+          resetSession: Dt,
+          getSession: dt,
+          setView: (tt, rt) => {
+            var Bt;
+            if ((null === rt || void 0 === rt ? void 0 : rt.overrides) && (Ar(gt).notifySessionUpdate({
                 type: "overrides",
-                overrides: ui.overrides
-              }), Gi(vi(), {
-                overrides: ui.overrides
-              })), (null === ei || void 0 === ei || null === (Ui = ei.view) || void 0 === Ui ? void 0 : Ui.name) === (null === ii || void 0 === ii ? void 0 : ii.name)) return;
-            const Ri = ei;
-            ei = {
-              view: ii
-            }, mi.add(ei), Ri && mi.remove(Ri)
+                overrides: rt.overrides
+              }), Yt(dt(), {
+                overrides: rt.overrides
+              })), (null === kt || void 0 === kt || null === (Bt = kt.view) || void 0 === Bt ? void 0 : Bt.name) === (null === tt || void 0 === tt ? void 0 : tt.name)) return;
+            const St = kt;
+            kt = {
+              view: tt
+            }, gt.add(kt), St && gt.remove(St)
           },
-          getView: () => mi.value.view,
-          setPage: ii => {
-            var ui;
-            const Ui = ti(ii) ? iU(iU({}, null !== (ui = null === Ri || void 0 === Ri ? void 0 : Ri.page) && void 0 !== ui ? ui : Si()), {}, {
-              id: ii
-            }) : ii;
-            Ri && mi.remove(Ri), Ri = {
-              page: Ui
-            }, mi.add(Ri)
+          getView: () => gt.value.view,
+          setPage: tt => {
+            var rt;
+            const Bt = wt(tt) ? Er(Er({}, null !== (rt = null === St || void 0 === St ? void 0 : St.page) && void 0 !== rt ? rt : xt()), {}, {
+              id: tt
+            }) : tt;
+            St && gt.remove(St), St = {
+              page: Bt
+            }, gt.add(St)
           },
-          getPage: Si
+          getPage: xt
         }
-      }(Gi)), function(ii) {
+      }(Yt)), function(tt) {
         let {
-          internalLogger: ui,
-          config: Ui,
-          metas: ei,
-          transports: Ri,
-          tracesApi: Wi,
-          userActionsApi: mi
-        } = ii;
-        var li;
-        ui.debug("Initializing logs API");
-        let Gi = null;
-        const Ii = null !== (li = Ui.logArgsSerializer) && void 0 !== li ? li : HU;
+          internalLogger: rt,
+          config: Bt,
+          metas: kt,
+          transports: St,
+          tracesApi: Nt,
+          userActionsApi: gt
+        } = tt;
+        var Lt;
+        rt.debug("Initializing logs API");
+        let Yt = null;
+        const Dt = null !== (Lt = Bt.logArgsSerializer) && void 0 !== Lt ? Lt : FB;
         return {
-          pushLog: function(ii) {
+          pushLog: function(tt) {
             let {
-              context: li,
-              level: vi,
-              skipDedupe: Si,
-              spanContext: Pi,
-              timestampOverwriteMs: Di
+              context: Lt,
+              level: dt,
+              skipDedupe: xt,
+              spanContext: nt,
+              timestampOverwriteMs: Ut
             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             try {
-              if (!xu(ei).shouldCapture()) return;
-              const Zi = Ku(li),
-                Xi = {
-                  message: Ii(ii),
-                  level: null !== vi && void 0 !== vi ? vi : "log",
-                  context: Ji(Zi) ? void 0 : Zi,
-                  timestamp: Di ? zu(Di) : Qu(),
-                  trace: Pi ? {
-                    trace_id: Pi.traceId,
-                    span_id: Pi.spanId
-                  } : Wi.getTraceContext()
+              if (!Ar(kt).shouldCapture()) return;
+              const Mt = Vr(Lt),
+                it = {
+                  message: Dt(tt),
+                  level: null !== dt && void 0 !== dt ? dt : "log",
+                  context: Ht(Mt) ? void 0 : Mt,
+                  timestamp: Ut ? Wr(Ut) : ir(),
+                  trace: nt ? {
+                    trace_id: nt.traceId,
+                    span_id: nt.spanId
+                  } : Nt.getTraceContext()
                 },
-                Qi = {
-                  message: Xi.message,
-                  level: Xi.level,
-                  context: Xi.context
+                Wt = {
+                  message: it.message,
+                  level: it.level,
+                  context: it.context
                 };
-              if (!Si && Ui.dedupe && !Oi(Gi) && su(Qi, Gi)) return void ui.debug("Skipping log push because it is the same as the last one\n", Xi);
-              const zi = Gi,
-                Yi = KW(ei);
-              if (Gi !== zi && !Si && Ui.dedupe && su(Qi, Gi)) return;
-              Gi = Qi;
-              const di = {
+              if (!xt && Bt.dedupe && !Qt(Yt) && Zr(Wt, Yt)) return void rt.debug("Skipping log push because it is the same as the last one\n", it);
+              const ft = Yt,
+                Kt = TN(kt);
+              if (Yt !== ft && !xt && Bt.dedupe && Zr(Wt, Yt)) return;
+              Yt = Wt;
+              const Zt = {
                 type: "log",
-                payload: Xi,
-                meta: Yi
+                payload: it,
+                meta: Kt
               };
-              ui.debug("Pushing log\n", di), qR(mi.getActiveUserAction(), di) || Ri.execute(di)
-            } catch (Zi) {
-              ui.error("Error pushing log\n", Zi)
+              rt.debug("Pushing log\n", Zt), OS(gt.getActiveUserAction(), Zt) || St.execute(Zt)
+            } catch (Mt) {
+              rt.error("Error pushing log\n", Mt)
             }
           }
         }
-      }(Gi)), function(ii) {
+      }(Yt)), function(tt) {
         let {
-          internalLogger: ui,
-          config: Ui,
-          metas: ei,
-          transports: Ri,
-          tracesApi: Wi,
-          userActionsApi: mi
-        } = ii;
-        ui.debug("Initializing measurements API");
-        let li = null;
+          internalLogger: rt,
+          config: Bt,
+          metas: kt,
+          transports: St,
+          tracesApi: Nt,
+          userActionsApi: gt
+        } = tt;
+        rt.debug("Initializing measurements API");
+        let Lt = null;
         return {
-          pushMeasurement: function(ii) {
+          pushMeasurement: function(tt) {
             let {
-              skipDedupe: Gi,
-              context: Ii,
-              spanContext: vi,
-              timestampOverwriteMs: Si
+              skipDedupe: Yt,
+              context: Dt,
+              spanContext: dt,
+              timestampOverwriteMs: xt
             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             try {
-              if (!xu(ei).shouldCapture()) return;
-              const Pi = Ku(Ii),
-                Di = iU(iU({}, ii), {}, {
-                  trace: vi ? {
-                    trace_id: vi.traceId,
-                    span_id: vi.spanId
-                  } : Wi.getTraceContext(),
-                  timestamp: Si ? zu(Si) : Qu(),
-                  context: Ji(Pi) ? void 0 : Pi
+              if (!Ar(kt).shouldCapture()) return;
+              const nt = Vr(Dt),
+                Ut = Er(Er({}, tt), {}, {
+                  trace: dt ? {
+                    trace_id: dt.traceId,
+                    span_id: dt.spanId
+                  } : Nt.getTraceContext(),
+                  timestamp: xt ? Wr(xt) : ir(),
+                  context: Ht(nt) ? void 0 : nt
                 }),
-                Zi = {
-                  type: Di.type,
-                  values: Di.values,
-                  context: Di.context
+                Mt = {
+                  type: Ut.type,
+                  values: Ut.values,
+                  context: Ut.context
                 };
-              if (!Gi && Ui.dedupe && !Oi(li) && su(Zi, li)) return void ui.debug("Skipping measurement push because it is the same as the last one\n", Di);
-              const Xi = li,
-                Qi = KW(ei);
-              if (li !== Xi && !Gi && Ui.dedupe && su(Zi, li)) return;
-              li = Zi;
-              const zi = {
+              if (!Yt && Bt.dedupe && !Qt(Lt) && Zr(Mt, Lt)) return void rt.debug("Skipping measurement push because it is the same as the last one\n", Ut);
+              const it = Lt,
+                Wt = TN(kt);
+              if (Lt !== it && !Yt && Bt.dedupe && Zr(Mt, Lt)) return;
+              Lt = Mt;
+              const ft = {
                 type: "measurement",
-                payload: Di,
-                meta: Qi
+                payload: Ut,
+                meta: Wt
               };
-              ui.debug("Pushing measurement\n", zi), qR(mi.getActiveUserAction(), zi) || Ri.execute(zi)
-            } catch (Pi) {
-              ui.error("Error pushing measurement\n", Pi)
+              rt.debug("Pushing measurement\n", ft), OS(gt.getActiveUserAction(), ft) || St.execute(ft)
+            } catch (nt) {
+              rt.error("Error pushing measurement\n", nt)
             }
           }
         }
-      }(Gi)), Ii), mi)
+      }(Yt)), Dt), gt)
     }
 
-    function LW(ii) {
-      const ui = MW(ii),
-        Ui = wW(ui, ii);
-      if (Zi() && !ii.isolate) return void Ui.error('Faro is already registered. Either add instrumentations, transports etc. to the global faro instance or use the "isolate" property');
-      Ui.debug("Initializing");
-      const ei = function(ii, ui) {
-          let Ui, ei = [],
-            Ri = [],
-            Wi = [],
-            mi = 0,
-            li = 0;
-          const Gi = () => ei.reduce(((ii, ui) => Object.assign(ii, ji(ui) ? ui() : ui)), {}),
-            Ii = () => {
-              if (Ri.length) {
-                const ii = Gi();
-                Ri.forEach((ui => ui(ii)))
+    function RN(tt) {
+      const rt = oN(tt),
+        Bt = vN(rt, tt);
+      if (Mt() && !tt.isolate) return void Bt.error('Faro is already registered. Either add instrumentations, transports etc. to the global faro instance or use the "isolate" property');
+      Bt.debug("Initializing");
+      const kt = function(tt, rt) {
+          let Bt, kt = [],
+            St = [],
+            Nt = [],
+            gt = 0,
+            Lt = 0;
+          const Yt = () => kt.reduce(((tt, rt) => Object.assign(tt, bt(rt) ? rt() : rt)), {}),
+            Dt = () => {
+              if (St.length) {
+                const tt = Yt();
+                St.forEach((rt => rt(tt)))
               }
             };
           return {
             add: function() {
-              for (var ii = arguments.length, Ui = new Array(ii), Ri = 0; Ri < ii; Ri++) Ui[Ri] = arguments[Ri];
-              ui.debug("Adding metas\n", Ui), ei.push(...Ui), Ii()
+              for (var tt = arguments.length, Bt = new Array(tt), St = 0; St < tt; St++) Bt[St] = arguments[St];
+              rt.debug("Adding metas\n", Bt), kt.push(...Bt), Dt()
             },
             remove: function() {
-              for (var ii = arguments.length, Ui = new Array(ii), Ri = 0; Ri < ii; Ri++) Ui[Ri] = arguments[Ri];
-              ui.debug("Removing metas\n", Ui), ei = ei.filter((ii => !Ui.includes(ii))), Ii()
+              for (var tt = arguments.length, Bt = new Array(tt), St = 0; St < tt; St++) Bt[St] = arguments[St];
+              rt.debug("Removing metas\n", Bt), kt = kt.filter((tt => !Bt.includes(tt))), Dt()
             },
-            addListener: ii => {
-              ui.debug("Adding metas listener\n", ii), Ri.push(ii)
+            addListener: tt => {
+              rt.debug("Adding metas listener\n", tt), St.push(tt)
             },
-            removeListener: ii => {
-              ui.debug("Removing metas listener\n", ii), Ri = Ri.filter((ui => ui !== ii))
+            removeListener: tt => {
+              rt.debug("Removing metas listener\n", tt), St = St.filter((rt => rt !== tt))
             },
-            capture: ii => {
-              var ui;
-              const ei = void 0 !== Ui,
-                Ri = null !== (ui = Ui) && void 0 !== ui ? ui : Wi;
-              ei || (Ui = Ri, mi = 0, li = Ri.length);
+            capture: tt => {
+              var rt;
+              const kt = void 0 !== Bt,
+                St = null !== (rt = Bt) && void 0 !== rt ? rt : Nt;
+              kt || (Bt = St, gt = 0, Lt = St.length);
               try {
-                for (; mi < li;) {
-                  const ii = Ri[mi++];
-                  null === ii || void 0 === ii || ii()
+                for (; gt < Lt;) {
+                  const tt = St[gt++];
+                  null === tt || void 0 === tt || tt()
                 }
-                const ui = yW(Gi());
-                return null === ii || void 0 === ii || ii(), ui
+                const rt = VN(Yt());
+                return null === tt || void 0 === tt || tt(), rt
               } finally {
-                ei || (Ui = void 0)
+                kt || (Bt = void 0)
               }
             },
-            addCaptureListener: ii => {
-              Wi.push(ii)
+            addCaptureListener: tt => {
+              Nt.push(tt)
             },
-            removeCaptureListener: ii => {
-              Wi = Wi.filter((ui => ui !== ii))
+            removeCaptureListener: tt => {
+              Nt = Nt.filter((rt => rt !== tt))
             },
             get value() {
-              return Gi()
+              return Yt()
             }
           }
-        }(0, Ui),
-        Ri = xW(ui, Ui, ii, ei),
-        Wi = pW(ui, Ui, ii, ei, Ri),
-        mi = function(ii, ui, Ui, ei, Ri, Wi) {
-          ui.debug("Initializing instrumentations");
-          const mi = [];
+        }(0, Bt),
+        St = qN(rt, Bt, tt, kt),
+        Nt = GN(rt, Bt, tt, kt, St),
+        gt = function(tt, rt, Bt, kt, St, Nt) {
+          rt.debug("Initializing instrumentations");
+          const gt = [];
           return {
             add: function() {
-              ui.debug("Adding instrumentations");
-              for (var li = arguments.length, Gi = new Array(li), Ii = 0; Ii < li; Ii++) Gi[Ii] = arguments[Ii];
-              Gi.forEach((li => {
-                ui.debug(`Adding "${li.name}" instrumentation`), mi.some((ii => ii.name === li.name)) ? ui.warn(`Instrumentation ${li.name} is already added`) : (li.unpatchedConsole = ii, li.internalLogger = ui, li.config = Ui, li.metas = ei, li.transports = Ri, li.api = Wi, mi.push(li), li.initialize())
+              rt.debug("Adding instrumentations");
+              for (var Lt = arguments.length, Yt = new Array(Lt), Dt = 0; Dt < Lt; Dt++) Yt[Dt] = arguments[Dt];
+              Yt.forEach((Lt => {
+                rt.debug(`Adding "${Lt.name}" instrumentation`), gt.some((tt => tt.name === Lt.name)) ? rt.warn(`Instrumentation ${Lt.name} is already added`) : (Lt.unpatchedConsole = tt, Lt.internalLogger = rt, Lt.config = Bt, Lt.metas = kt, Lt.transports = St, Lt.api = Nt, gt.push(Lt), Lt.initialize())
               }))
             },
             get instrumentations() {
-              return [...mi]
+              return [...gt]
             },
             remove: function() {
-              ui.debug("Removing instrumentations");
-              for (var ii = arguments.length, Ui = new Array(ii), ei = 0; ei < ii; ei++) Ui[ei] = arguments[ei];
-              Ui.forEach((ii => {
-                var Ui, ei;
-                ui.debug(`Removing "${ii.name}" instrumentation`);
-                const Ri = mi.reduce(((ui, Ui, ei) => null === ui && Ui.name === ii.name ? ei : null), null);
-                null !== Ri ? (null === (Ui = (ei = mi[Ri]).destroy) || void 0 === Ui || Ui.call(ei), mi.splice(Ri, 1)) : ui.warn(`Instrumentation "${ii.name}" is not added`)
+              rt.debug("Removing instrumentations");
+              for (var tt = arguments.length, Bt = new Array(tt), kt = 0; kt < tt; kt++) Bt[kt] = arguments[kt];
+              Bt.forEach((tt => {
+                var Bt, kt;
+                rt.debug(`Removing "${tt.name}" instrumentation`);
+                const St = gt.reduce(((rt, Bt, kt) => null === rt && Bt.name === tt.name ? kt : null), null);
+                null !== St ? (null === (Bt = (kt = gt[St]).destroy) || void 0 === Bt || Bt.call(kt), gt.splice(St, 1)) : rt.warn(`Instrumentation "${tt.name}" is not added`)
               }))
             }
           }
-        }(ui, Ui, ii, ei, Ri, Wi),
-        li = Qi(ui, Ui, ii, ei, Ri, Wi, mi);
-      return oW(li),
-        function(ii) {
-          ii.transports.add(...ii.config.transports), ii.transports.addBeforeSendHooks(ii.config.beforeSend)
-        }(li),
-        function(ii) {
-          ii.instrumentations.add(...ii.config.instrumentations)
-        }(li), li
+        }(rt, Bt, tt, kt, St, Nt),
+        Lt = Wt(rt, Bt, tt, kt, St, Nt, gt);
+      return JN(Lt),
+        function(tt) {
+          tt.transports.add(...tt.config.transports), tt.transports.addBeforeSendHooks(tt.config.beforeSend)
+        }(Lt),
+        function(tt) {
+          tt.instrumentations.add(...tt.config.instrumentations)
+        }(Lt), Lt
     }
 
-    function CW(ii) {
-      const ui = VW(ii);
-      if (ui) return LW(ui)
+    function EN(tt) {
+      const rt = FN(tt);
+      if (rt) return RN(rt)
     }
   },
-  10735: function(ii, ui, Ui) {
-    var ei;
-    ! function(Ri, Wi) {
-      var mi = "function",
-        li = "undefined",
-        Gi = "object",
-        Ii = "string",
-        vi = "major",
-        Si = "model",
-        Pi = "name",
-        Di = "type",
-        Zi = "vendor",
-        Xi = "version",
-        Qi = "architecture",
-        zi = "console",
-        Yi = "mobile",
-        di = "tablet",
-        si = "smarttv",
-        Oi = "wearable",
-        ti = "embedded",
-        Ti = "Amazon",
-        qi = "Apple",
-        gi = "ASUS",
-        ri = "BlackBerry",
-        ki = "Browser",
-        ji = "Chrome",
-        ni = "Firefox",
-        Vi = "Google",
-        Hi = "Honor",
-        Ei = "Huawei",
-        fi = "LG",
-        Ni = "Microsoft",
-        yi = "Motorola",
-        Ki = "Nvidia",
-        ci = "OnePlus",
-        oi = "Opera",
-        Fi = "OPPO",
-        xi = "Samsung",
-        ai = "Sharp",
-        Ai = "Sony",
-        Mi = "Xiaomi",
-        bi = "Zebra",
-        Ji = "Facebook",
-        wi = "Chromium OS",
-        Bi = "Mac OS",
-        Li = " Browser",
-        Ci = function(ii) {
-          for (var ui = {}, Ui = 0; Ui < ii.length; Ui++) ui[ii[Ui].toUpperCase()] = ii[Ui];
-          return ui
+  10721: function(tt, rt, Bt) {
+    var kt;
+    ! function(St, Nt) {
+      var gt = "function",
+        Lt = "undefined",
+        Yt = "object",
+        Dt = "string",
+        dt = "major",
+        xt = "model",
+        nt = "name",
+        Ut = "type",
+        Mt = "vendor",
+        it = "version",
+        Wt = "architecture",
+        ft = "console",
+        Kt = "mobile",
+        Zt = "tablet",
+        Xt = "smarttv",
+        Qt = "wearable",
+        wt = "embedded",
+        ht = "Amazon",
+        Ot = "Apple",
+        jt = "ASUS",
+        Pt = "BlackBerry",
+        ct = "Browser",
+        bt = "Chrome",
+        mt = "Firefox",
+        yt = "Google",
+        Ft = "Honor",
+        pt = "Huawei",
+        st = "LG",
+        Ct = "Microsoft",
+        Vt = "Motorola",
+        Tt = "Nvidia",
+        ut = "OnePlus",
+        Jt = "Opera",
+        At = "OPPO",
+        qt = "Samsung",
+        zt = "Sharp",
+        lt = "Sony",
+        ot = "Xiaomi",
+        et = "Zebra",
+        Ht = "Facebook",
+        vt = "Chromium OS",
+        It = "Mac OS",
+        Gt = " Browser",
+        Rt = function(tt) {
+          for (var rt = {}, Bt = 0; Bt < tt.length; Bt++) rt[tt[Bt].toUpperCase()] = tt[Bt];
+          return rt
         },
-        iu = function(ii, ui) {
-          return typeof ii === Ii && -1 !== uu(ui).indexOf(uu(ii))
+        Et = function(tt, rt) {
+          return typeof tt === Dt && -1 !== tr(rt).indexOf(tr(tt))
         },
-        uu = function(ii) {
-          return ii.toLowerCase()
+        tr = function(tt) {
+          return tt.toLowerCase()
         },
-        Uu = function(ii, ui) {
-          if (typeof ii === Ii) return ii = ii.replace(/^\s\s*/, ""), typeof ui === li ? ii : ii.substring(0, 500)
+        rr = function(tt, rt) {
+          if (typeof tt === Dt) return tt = tt.replace(/^\s\s*/, ""), typeof rt === Lt ? tt : tt.substring(0, 500)
         },
-        eu = function(ii, ui) {
-          for (var Ui, ei, Ri, li, Ii, vi, Si = 0; Si < ui.length && !Ii;) {
-            var Pi = ui[Si],
-              Di = ui[Si + 1];
-            for (Ui = ei = 0; Ui < Pi.length && !Ii && Pi[Ui];)
-              if (Ii = Pi[Ui++].exec(ii))
-                for (Ri = 0; Ri < Di.length; Ri++) vi = Ii[++ei], typeof(li = Di[Ri]) === Gi && li.length > 0 ? 2 === li.length ? typeof li[1] == mi ? this[li[0]] = li[1].call(this, vi) : this[li[0]] = li[1] : 3 === li.length ? typeof li[1] !== mi || li[1].exec && li[1].test ? this[li[0]] = vi ? vi.replace(li[1], li[2]) : Wi : this[li[0]] = vi ? li[1].call(this, vi, li[2]) : Wi : 4 === li.length && (this[li[0]] = vi ? li[3].call(this, vi.replace(li[1], li[2])) : Wi) : this[li] = vi || Wi;
-            Si += 2
+        Br = function(tt, rt) {
+          for (var Bt, kt, St, Lt, Dt, dt, xt = 0; xt < rt.length && !Dt;) {
+            var nt = rt[xt],
+              Ut = rt[xt + 1];
+            for (Bt = kt = 0; Bt < nt.length && !Dt && nt[Bt];)
+              if (Dt = nt[Bt++].exec(tt))
+                for (St = 0; St < Ut.length; St++) dt = Dt[++kt], typeof(Lt = Ut[St]) === Yt && Lt.length > 0 ? 2 === Lt.length ? typeof Lt[1] == gt ? this[Lt[0]] = Lt[1].call(this, dt) : this[Lt[0]] = Lt[1] : 3 === Lt.length ? typeof Lt[1] !== gt || Lt[1].exec && Lt[1].test ? this[Lt[0]] = dt ? dt.replace(Lt[1], Lt[2]) : Nt : this[Lt[0]] = dt ? Lt[1].call(this, dt, Lt[2]) : Nt : 4 === Lt.length && (this[Lt[0]] = dt ? Lt[3].call(this, dt.replace(Lt[1], Lt[2])) : Nt) : this[Lt] = dt || Nt;
+            xt += 2
           }
         },
-        Ru = function(ii, ui) {
-          for (var Ui in ui)
-            if (typeof ui[Ui] === Gi && ui[Ui].length > 0) {
-              for (var ei = 0; ei < ui[Ui].length; ei++)
-                if (iu(ui[Ui][ei], ii)) return "?" === Ui ? Wi : Ui
-            } else if (iu(ui[Ui], ii)) return "?" === Ui ? Wi : Ui;
-          return ui.hasOwnProperty("*") ? ui["*"] : ii
+        kr = function(tt, rt) {
+          for (var Bt in rt)
+            if (typeof rt[Bt] === Yt && rt[Bt].length > 0) {
+              for (var kt = 0; kt < rt[Bt].length; kt++)
+                if (Et(rt[Bt][kt], tt)) return "?" === Bt ? Nt : Bt
+            } else if (Et(rt[Bt], tt)) return "?" === Bt ? Nt : Bt;
+          return rt.hasOwnProperty("*") ? rt["*"] : tt
         },
-        Wu = {
+        Sr = {
           ME: "4.90",
           "NT 3.11": "NT3.51",
           "NT 4.0": "NT4.0",
@@ -4623,110 +4623,110 @@ export const modules = {
           10: ["NT 6.4", "NT 10.0"],
           RT: "ARM"
         },
-        mu = {
+        Nr = {
           browser: [
             [/\b(?:crmo|crios)\/([\w\.]+)/i],
-            [Xi, [Pi, "Chrome"]],
+            [it, [nt, "Chrome"]],
             [/edg(?:e|ios|a)?\/([\w\.]+)/i],
-            [Xi, [Pi, "Edge"]],
+            [it, [nt, "Edge"]],
             [/(opera mini)\/([-\w\.]+)/i, /(opera [mobiletab]{3,6})\b.+version\/([-\w\.]+)/i, /(opera)(?:.+version\/|[\/ ]+)([\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/opios[\/ ]+([\w\.]+)/i],
-            [Xi, [Pi, oi + " Mini"]],
+            [it, [nt, Jt + " Mini"]],
             [/\bop(?:rg)?x\/([\w\.]+)/i],
-            [Xi, [Pi, oi + " GX"]],
+            [it, [nt, Jt + " GX"]],
             [/\bopr\/([\w\.]+)/i],
-            [Xi, [Pi, oi]],
+            [it, [nt, Jt]],
             [/\bb[ai]*d(?:uhd|[ub]*[aekoprswx]{5,6})[\/ ]?([\w\.]+)/i],
-            [Xi, [Pi, "Baidu"]],
+            [it, [nt, "Baidu"]],
             [/\b(?:mxbrowser|mxios|myie2)\/?([-\w\.]*)\b/i],
-            [Xi, [Pi, "Maxthon"]],
+            [it, [nt, "Maxthon"]],
             [/(kindle)\/([\w\.]+)/i, /(lunascape|maxthon|netfront|jasmine|blazer|sleipnir)[\/ ]?([\w\.]*)/i, /(avant|iemobile|slim(?:browser|boat|jet))[\/ ]?([\d\.]*)/i, /(?:ms|\()(ie) ([\w\.]+)/i, /(flock|rockmelt|midori|epiphany|silk|skyfire|ovibrowser|bolt|iron|vivaldi|iridium|phantomjs|bowser|qupzilla|falkon|rekonq|puffin|brave|whale(?!.+naver)|qqbrowserlite|duckduckgo|klar|helio|(?=comodo_)?dragon)\/([-\w\.]+)/i, /(heytap|ovi|115)browser\/([\d\.]+)/i, /(weibo)__([\d\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/quark(?:pc)?\/([-\w\.]+)/i],
-            [Xi, [Pi, "Quark"]],
+            [it, [nt, "Quark"]],
             [/\bddg\/([\w\.]+)/i],
-            [Xi, [Pi, "DuckDuckGo"]],
+            [it, [nt, "DuckDuckGo"]],
             [/(?:\buc? ?browser|(?:juc.+)ucweb)[\/ ]?([\w\.]+)/i],
-            [Xi, [Pi, "UC" + ki]],
+            [it, [nt, "UC" + ct]],
             [/microm.+\bqbcore\/([\w\.]+)/i, /\bqbcore\/([\w\.]+).+microm/i, /micromessenger\/([\w\.]+)/i],
-            [Xi, [Pi, "WeChat"]],
+            [it, [nt, "WeChat"]],
             [/konqueror\/([\w\.]+)/i],
-            [Xi, [Pi, "Konqueror"]],
+            [it, [nt, "Konqueror"]],
             [/trident.+rv[: ]([\w\.]{1,9})\b.+like gecko/i],
-            [Xi, [Pi, "IE"]],
+            [it, [nt, "IE"]],
             [/ya(?:search)?browser\/([\w\.]+)/i],
-            [Xi, [Pi, "Yandex"]],
+            [it, [nt, "Yandex"]],
             [/slbrowser\/([\w\.]+)/i],
-            [Xi, [Pi, "Smart Lenovo " + ki]],
+            [it, [nt, "Smart Lenovo " + ct]],
             [/(avast|avg)\/([\w\.]+)/i],
             [
-              [Pi, /(.+)/, "$1 Secure " + ki], Xi
+              [nt, /(.+)/, "$1 Secure " + ct], it
             ],
             [/\bfocus\/([\w\.]+)/i],
-            [Xi, [Pi, ni + " Focus"]],
+            [it, [nt, mt + " Focus"]],
             [/\bopt\/([\w\.]+)/i],
-            [Xi, [Pi, oi + " Touch"]],
+            [it, [nt, Jt + " Touch"]],
             [/coc_coc\w+\/([\w\.]+)/i],
-            [Xi, [Pi, "Coc Coc"]],
+            [it, [nt, "Coc Coc"]],
             [/dolfin\/([\w\.]+)/i],
-            [Xi, [Pi, "Dolphin"]],
+            [it, [nt, "Dolphin"]],
             [/coast\/([\w\.]+)/i],
-            [Xi, [Pi, oi + " Coast"]],
+            [it, [nt, Jt + " Coast"]],
             [/miuibrowser\/([\w\.]+)/i],
-            [Xi, [Pi, "MIUI" + Li]],
+            [it, [nt, "MIUI" + Gt]],
             [/fxios\/([\w\.-]+)/i],
-            [Xi, [Pi, ni]],
+            [it, [nt, mt]],
             [/\bqihoobrowser\/?([\w\.]*)/i],
-            [Xi, [Pi, "360"]],
+            [it, [nt, "360"]],
             [/\b(qq)\/([\w\.]+)/i],
             [
-              [Pi, /(.+)/, "$1Browser"], Xi
+              [nt, /(.+)/, "$1Browser"], it
             ],
             [/(oculus|sailfish|huawei|vivo|pico)browser\/([\w\.]+)/i],
             [
-              [Pi, /(.+)/, "$1" + Li], Xi
+              [nt, /(.+)/, "$1" + Gt], it
             ],
             [/samsungbrowser\/([\w\.]+)/i],
-            [Xi, [Pi, xi + " Internet"]],
+            [it, [nt, qt + " Internet"]],
             [/metasr[\/ ]?([\d\.]+)/i],
-            [Xi, [Pi, "Sogou Explorer"]],
+            [it, [nt, "Sogou Explorer"]],
             [/(sogou)mo\w+\/([\d\.]+)/i],
             [
-              [Pi, "Sogou Mobile"], Xi
+              [nt, "Sogou Mobile"], it
             ],
             [/(electron)\/([\w\.]+) safari/i, /(tesla)(?: qtcarbrowser|\/(20\d\d\.[-\w\.]+))/i, /m?(qqbrowser|2345(?=browser|chrome|explorer))\w*[\/ ]?v?([\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/(lbbrowser|rekonq)/i, /\[(linkedin)app\]/i],
-            [Pi],
+            [nt],
             [/ome\/([\w\.]+) \w* ?(iron) saf/i, /ome\/([\w\.]+).+qihu (360)[es]e/i],
-            [Xi, Pi],
+            [it, nt],
             [/((?:fban\/fbios|fb_iab\/fb4a)(?!.+fbav)|;fbav\/([\w\.]+);)/i],
             [
-              [Pi, Ji], Xi
+              [nt, Ht], it
             ],
             [/(Klarna)\/([\w\.]+)/i, /(kakao(?:talk|story))[\/ ]([\w\.]+)/i, /(naver)\(.*?(\d+\.[\w\.]+).*\)/i, /(daum)apps[\/ ]([\w\.]+)/i, /safari (line)\/([\w\.]+)/i, /\b(line)\/([\w\.]+)\/iab/i, /(alipay)client\/([\w\.]+)/i, /(twitter)(?:and| f.+e\/([\w\.]+))/i, /(chromium|instagram|snapchat)[\/ ]([-\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/\bgsa\/([\w\.]+) .*safari\//i],
-            [Xi, [Pi, "GSA"]],
+            [it, [nt, "GSA"]],
             [/musical_ly(?:.+app_?version\/|_)([\w\.]+)/i],
-            [Xi, [Pi, "TikTok"]],
+            [it, [nt, "TikTok"]],
             [/headlesschrome(?:\/([\w\.]+)| )/i],
-            [Xi, [Pi, ji + " Headless"]],
+            [it, [nt, bt + " Headless"]],
             [/ wv\).+(chrome)\/([\w\.]+)/i],
             [
-              [Pi, ji + " WebView"], Xi
+              [nt, bt + " WebView"], it
             ],
             [/droid.+ version\/([\w\.]+)\b.+(?:mobile safari|safari)/i],
-            [Xi, [Pi, "Android " + ki]],
+            [it, [nt, "Android " + ct]],
             [/(chrome|omniweb|arora|[tizenoka]{5} ?browser)\/v?([\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/version\/([\w\.\,]+) .*mobile\/\w+ (safari)/i],
-            [Xi, [Pi, "Mobile Safari"]],
+            [it, [nt, "Mobile Safari"]],
             [/version\/([\w(\.|\,)]+) .*(mobile ?safari|safari)/i],
-            [Xi, Pi],
+            [it, nt],
             [/webkit.+?(mobile ?safari|safari)(\/[\w\.]+)/i],
-            [Pi, [Xi, Ru, {
+            [nt, [it, kr, {
               "1.0": "/8",
               1.2: "/1",
               1.3: "/3",
@@ -4737,642 +4737,642 @@ export const modules = {
               "?": "/"
             }]],
             [/(webkit|khtml)\/([\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/(navigator|netscape\d?)\/([-\w\.]+)/i],
             [
-              [Pi, "Netscape"], Xi
+              [nt, "Netscape"], it
             ],
             [/(wolvic|librewolf)\/([\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/mobile vr; rv:([\w\.]+)\).+firefox/i],
-            [Xi, [Pi, ni + " Reality"]],
+            [it, [nt, mt + " Reality"]],
             [/ekiohf.+(flow)\/([\w\.]+)/i, /(swiftfox)/i, /(icedragon|iceweasel|camino|chimera|fennec|maemo browser|minimo|conkeror)[\/ ]?([\w\.\+]+)/i, /(seamonkey|k-meleon|icecat|iceape|firebird|phoenix|palemoon|basilisk|waterfox)\/([-\w\.]+)$/i, /(firefox)\/([\w\.]+)/i, /(mozilla)\/([\w\.]+) .+rv\:.+gecko\/\d+/i, /(amaya|dillo|doris|icab|ladybird|lynx|mosaic|netsurf|obigo|polaris|w3m|(?:go|ice|up)[\. ]?browser)[-\/ ]?v?([\w\.]+)/i, /\b(links) \(([\w\.]+)/i],
-            [Pi, [Xi, /_/g, "."]],
+            [nt, [it, /_/g, "."]],
             [/(cobalt)\/([\w\.]+)/i],
-            [Pi, [Xi, /master.|lts./, ""]]
+            [nt, [it, /master.|lts./, ""]]
           ],
           cpu: [
             [/\b((amd|x|x86[-_]?|wow|win)64)\b/i],
             [
-              [Qi, "amd64"]
+              [Wt, "amd64"]
             ],
             [/(ia32(?=;))/i, /\b((i[346]|x)86)(pc)?\b/i],
             [
-              [Qi, "ia32"]
+              [Wt, "ia32"]
             ],
             [/\b(aarch64|arm(v?[89]e?l?|_?64))\b/i],
             [
-              [Qi, "arm64"]
+              [Wt, "arm64"]
             ],
             [/\b(arm(v[67])?ht?n?[fl]p?)\b/i],
             [
-              [Qi, "armhf"]
+              [Wt, "armhf"]
             ],
             [/( (ce|mobile); ppc;|\/[\w\.]+arm\b)/i],
             [
-              [Qi, "arm"]
+              [Wt, "arm"]
             ],
             [/((ppc|powerpc)(64)?)( mac|;|\))/i],
             [
-              [Qi, /ower/, "", uu]
+              [Wt, /ower/, "", tr]
             ],
             [/ sun4\w[;\)]/i],
             [
-              [Qi, "sparc"]
+              [Wt, "sparc"]
             ],
             [/\b(avr32|ia64(?=;)|68k(?=\))|\barm(?=v([1-7]|[5-7]1)l?|;|eabi)|(irix|mips|sparc)(64)?\b|pa-risc)/i],
             [
-              [Qi, uu]
+              [Wt, tr]
             ]
           ],
           device: [
             [/\b(sch-i[89]0\d|shw-m380s|sm-[ptx]\w{2,4}|gt-[pn]\d{2,4}|sgh-t8[56]9|nexus 10)/i],
-            [Si, [Zi, xi],
-              [Di, di]
+            [xt, [Mt, qt],
+              [Ut, Zt]
             ],
             [/\b((?:s[cgp]h|gt|sm)-(?![lr])\w+|sc[g-]?[\d]+a?|galaxy nexus)/i, /samsung[- ]((?!sm-[lr])[-\w]+)/i, /sec-(sgh\w+)/i],
-            [Si, [Zi, xi],
-              [Di, Yi]
+            [xt, [Mt, qt],
+              [Ut, Kt]
             ],
             [/(?:\/|\()(ip(?:hone|od)[\w, ]*)(?:\/|;)/i],
-            [Si, [Zi, qi],
-              [Di, Yi]
+            [xt, [Mt, Ot],
+              [Ut, Kt]
             ],
             [/\((ipad);[-\w\),; ]+apple/i, /applecoremedia\/[\w\.]+ \((ipad)/i, /\b(ipad)\d\d?,\d\d?[;\]].+ios/i],
-            [Si, [Zi, qi],
-              [Di, di]
+            [xt, [Mt, Ot],
+              [Ut, Zt]
             ],
             [/(macintosh);/i],
-            [Si, [Zi, qi]],
+            [xt, [Mt, Ot]],
             [/\b(sh-?[altvz]?\d\d[a-ekm]?)/i],
-            [Si, [Zi, ai],
-              [Di, Yi]
+            [xt, [Mt, zt],
+              [Ut, Kt]
             ],
             [/\b((?:brt|eln|hey2?|gdi|jdn)-a?[lnw]09|(?:ag[rm]3?|jdn2|kob2)-a?[lw]0[09]hn)(?: bui|\)|;)/i],
-            [Si, [Zi, Hi],
-              [Di, di]
+            [xt, [Mt, Ft],
+              [Ut, Zt]
             ],
             [/honor([-\w ]+)[;\)]/i],
-            [Si, [Zi, Hi],
-              [Di, Yi]
+            [xt, [Mt, Ft],
+              [Ut, Kt]
             ],
             [/\b((?:ag[rs][2356]?k?|bah[234]?|bg[2o]|bt[kv]|cmr|cpn|db[ry]2?|jdn2|got|kob2?k?|mon|pce|scm|sht?|[tw]gr|vrd)-[ad]?[lw][0125][09]b?|605hw|bg2-u03|(?:gem|fdr|m2|ple|t1)-[7a]0[1-4][lu]|t1-a2[13][lw]|mediapad[\w\. ]*(?= bui|\)))\b(?!.+d\/s)/i],
-            [Si, [Zi, Ei],
-              [Di, di]
+            [xt, [Mt, pt],
+              [Ut, Zt]
             ],
             [/(?:huawei)([-\w ]+)[;\)]/i, /\b(nexus 6p|\w{2,4}e?-[atu]?[ln][\dx][012359c][adn]?)\b(?!.+d\/s)/i],
-            [Si, [Zi, Ei],
-              [Di, Yi]
+            [xt, [Mt, pt],
+              [Ut, Kt]
             ],
             [/oid[^\)]+; (2[\dbc]{4}(182|283|rp\w{2})[cgl]|m2105k81a?c)(?: bui|\))/i, /\b((?:red)?mi[-_ ]?pad[\w- ]*)(?: bui|\))/i],
             [
-              [Si, /_/g, " "],
-              [Zi, Mi],
-              [Di, di]
+              [xt, /_/g, " "],
+              [Mt, ot],
+              [Ut, Zt]
             ],
             [/\b(poco[\w ]+|m2\d{3}j\d\d[a-z]{2})(?: bui|\))/i, /\b; (\w+) build\/hm\1/i, /\b(hm[-_ ]?note?[_ ]?(?:\d\w)?) bui/i, /\b(redmi[\-_ ]?(?:note|k)?[\w_ ]+)(?: bui|\))/i, /oid[^\)]+; (m?[12][0-389][01]\w{3,6}[c-y])( bui|; wv|\))/i, /\b(mi[-_ ]?(?:a\d|one|one[_ ]plus|note lte|max|cc)?[_ ]?(?:\d?\w?)[_ ]?(?:plus|se|lite|pro)?)(?: bui|\))/i, / ([\w ]+) miui\/v?\d/i],
             [
-              [Si, /_/g, " "],
-              [Zi, Mi],
-              [Di, Yi]
+              [xt, /_/g, " "],
+              [Mt, ot],
+              [Ut, Kt]
             ],
             [/; (\w+) bui.+ oppo/i, /\b(cph[12]\d{3}|p(?:af|c[al]|d\w|e[ar])[mt]\d0|x9007|a101op)\b/i],
-            [Si, [Zi, Fi],
-              [Di, Yi]
+            [xt, [Mt, At],
+              [Ut, Kt]
             ],
             [/\b(opd2(\d{3}a?))(?: bui|\))/i],
-            [Si, [Zi, Ru, {
+            [xt, [Mt, kr, {
                 OnePlus: ["304", "403", "203"],
-                "*": Fi
+                "*": At
               }],
-              [Di, di]
+              [Ut, Zt]
             ],
             [/vivo (\w+)(?: bui|\))/i, /\b(v[12]\d{3}\w?[at])(?: bui|;)/i],
-            [Si, [Zi, "Vivo"],
-              [Di, Yi]
+            [xt, [Mt, "Vivo"],
+              [Ut, Kt]
             ],
             [/\b(rmx[1-3]\d{3})(?: bui|;|\))/i],
-            [Si, [Zi, "Realme"],
-              [Di, Yi]
+            [xt, [Mt, "Realme"],
+              [Ut, Kt]
             ],
             [/\b(milestone|droid(?:[2-4x]| (?:bionic|x2|pro|razr))?:?( 4g)?)\b[\w ]+build\//i, /\bmot(?:orola)?[- ](\w*)/i, /((?:moto(?! 360)[\w\(\) ]+|xt\d{3,4}|nexus 6)(?= bui|\)))/i],
-            [Si, [Zi, yi],
-              [Di, Yi]
+            [xt, [Mt, Vt],
+              [Ut, Kt]
             ],
             [/\b(mz60\d|xoom[2 ]{0,2}) build\//i],
-            [Si, [Zi, yi],
-              [Di, di]
+            [xt, [Mt, Vt],
+              [Ut, Zt]
             ],
             [/((?=lg)?[vl]k\-?\d{3}) bui| 3\.[-\w; ]{10}lg?-([06cv9]{3,4})/i],
-            [Si, [Zi, fi],
-              [Di, di]
+            [xt, [Mt, st],
+              [Ut, Zt]
             ],
             [/(lm(?:-?f100[nv]?|-[\w\.]+)(?= bui|\))|nexus [45])/i, /\blg[-e;\/ ]+((?!browser|netcast|android tv|watch)\w+)/i, /\blg-?([\d\w]+) bui/i],
-            [Si, [Zi, fi],
-              [Di, Yi]
+            [xt, [Mt, st],
+              [Ut, Kt]
             ],
             [/(ideatab[-\w ]+|602lv|d-42a|a101lv|a2109a|a3500-hv|s[56]000|pb-6505[my]|tb-?x?\d{3,4}(?:f[cu]|xu|[av])|yt\d?-[jx]?\d+[lfmx])( bui|;|\)|\/)/i, /lenovo ?(b[68]0[08]0-?[hf]?|tab(?:[\w- ]+?)|tb[\w-]{6,7})( bui|;|\)|\/)/i],
-            [Si, [Zi, "Lenovo"],
-              [Di, di]
+            [xt, [Mt, "Lenovo"],
+              [Ut, Zt]
             ],
             [/(nokia) (t[12][01])/i],
-            [Zi, Si, [Di, di]],
+            [Mt, xt, [Ut, Zt]],
             [/(?:maemo|nokia).*(n900|lumia \d+|rm-\d+)/i, /nokia[-_ ]?(([-\w\. ]*))/i],
             [
-              [Si, /_/g, " "],
-              [Di, Yi],
-              [Zi, "Nokia"]
+              [xt, /_/g, " "],
+              [Ut, Kt],
+              [Mt, "Nokia"]
             ],
             [/(pixel (c|tablet))\b/i],
-            [Si, [Zi, Vi],
-              [Di, di]
+            [xt, [Mt, yt],
+              [Ut, Zt]
             ],
             [/droid.+; (pixel[\daxl ]{0,6})(?: bui|\))/i],
-            [Si, [Zi, Vi],
-              [Di, Yi]
+            [xt, [Mt, yt],
+              [Ut, Kt]
             ],
             [/droid.+; (a?\d[0-2]{2}so|[c-g]\d{4}|so[-gl]\w+|xq-a\w[4-7][12])(?= bui|\).+chrome\/(?![1-6]{0,1}\d\.))/i],
-            [Si, [Zi, Ai],
-              [Di, Yi]
+            [xt, [Mt, lt],
+              [Ut, Kt]
             ],
             [/sony tablet [ps]/i, /\b(?:sony)?sgp\w+(?: bui|\))/i],
             [
-              [Si, "Xperia Tablet"],
-              [Zi, Ai],
-              [Di, di]
+              [xt, "Xperia Tablet"],
+              [Mt, lt],
+              [Ut, Zt]
             ],
             [/ (kb2005|in20[12]5|be20[12][59])\b/i, /(?:one)?(?:plus)? (a\d0\d\d)(?: b|\))/i],
-            [Si, [Zi, ci],
-              [Di, Yi]
+            [xt, [Mt, ut],
+              [Ut, Kt]
             ],
             [/(alexa)webm/i, /(kf[a-z]{2}wi|aeo(?!bc)\w\w)( bui|\))/i, /(kf[a-z]+)( bui|\)).+silk\//i],
-            [Si, [Zi, Ti],
-              [Di, di]
+            [xt, [Mt, ht],
+              [Ut, Zt]
             ],
             [/((?:sd|kf)[0349hijorstuw]+)( bui|\)).+silk\//i],
             [
-              [Si, /(.+)/g, "Fire Phone $1"],
-              [Zi, Ti],
-              [Di, Yi]
+              [xt, /(.+)/g, "Fire Phone $1"],
+              [Mt, ht],
+              [Ut, Kt]
             ],
             [/(playbook);[-\w\),; ]+(rim)/i],
-            [Si, Zi, [Di, di]],
+            [xt, Mt, [Ut, Zt]],
             [/\b((?:bb[a-f]|st[hv])100-\d)/i, /\(bb10; (\w+)/i],
-            [Si, [Zi, ri],
-              [Di, Yi]
+            [xt, [Mt, Pt],
+              [Ut, Kt]
             ],
             [/(?:\b|asus_)(transfo[prime ]{4,10} \w+|eeepc|slider \w+|nexus 7|padfone|p00[cj])/i],
-            [Si, [Zi, gi],
-              [Di, di]
+            [xt, [Mt, jt],
+              [Ut, Zt]
             ],
             [/ (z[bes]6[027][012][km][ls]|zenfone \d\w?)\b/i],
-            [Si, [Zi, gi],
-              [Di, Yi]
+            [xt, [Mt, jt],
+              [Ut, Kt]
             ],
             [/(nexus 9)/i],
-            [Si, [Zi, "HTC"],
-              [Di, di]
+            [xt, [Mt, "HTC"],
+              [Ut, Zt]
             ],
             [/(htc)[-;_ ]{1,2}([\w ]+(?=\)| bui)|\w+)/i, /(zte)[- ]([\w ]+?)(?: bui|\/|\))/i, /(alcatel|geeksphone|nexian|panasonic(?!(?:;|\.))|sony(?!-bra))[-_ ]?([-\w]*)/i],
-            [Zi, [Si, /_/g, " "],
-              [Di, Yi]
+            [Mt, [xt, /_/g, " "],
+              [Ut, Kt]
             ],
             [/droid [\w\.]+; ((?:8[14]9[16]|9(?:0(?:48|60|8[01])|1(?:3[27]|66)|2(?:6[69]|9[56])|466))[gqswx])\w*(\)| bui)/i],
-            [Si, [Zi, "TCL"],
-              [Di, di]
+            [xt, [Mt, "TCL"],
+              [Ut, Zt]
             ],
             [/(itel) ((\w+))/i],
             [
-              [Zi, uu], Si, [Di, Ru, {
+              [Mt, tr], xt, [Ut, kr, {
                 tablet: ["p10001l", "w7001"],
                 "*": "mobile"
               }]
             ],
             [/droid.+; ([ab][1-7]-?[0178a]\d\d?)/i],
-            [Si, [Zi, "Acer"],
-              [Di, di]
+            [xt, [Mt, "Acer"],
+              [Ut, Zt]
             ],
             [/droid.+; (m[1-5] note) bui/i, /\bmz-([-\w]{2,})/i],
-            [Si, [Zi, "Meizu"],
-              [Di, Yi]
+            [xt, [Mt, "Meizu"],
+              [Ut, Kt]
             ],
             [/; ((?:power )?armor(?:[\w ]{0,8}))(?: bui|\))/i],
-            [Si, [Zi, "Ulefone"],
-              [Di, Yi]
+            [xt, [Mt, "Ulefone"],
+              [Ut, Kt]
             ],
             [/; (energy ?\w+)(?: bui|\))/i, /; energizer ([\w ]+)(?: bui|\))/i],
-            [Si, [Zi, "Energizer"],
-              [Di, Yi]
+            [xt, [Mt, "Energizer"],
+              [Ut, Kt]
             ],
             [/; cat (b35);/i, /; (b15q?|s22 flip|s48c|s62 pro)(?: bui|\))/i],
-            [Si, [Zi, "Cat"],
-              [Di, Yi]
+            [xt, [Mt, "Cat"],
+              [Ut, Kt]
             ],
             [/((?:new )?andromax[\w- ]+)(?: bui|\))/i],
-            [Si, [Zi, "Smartfren"],
-              [Di, Yi]
+            [xt, [Mt, "Smartfren"],
+              [Ut, Kt]
             ],
             [/droid.+; (a(?:015|06[35]|142p?))/i],
-            [Si, [Zi, "Nothing"],
-              [Di, Yi]
+            [xt, [Mt, "Nothing"],
+              [Ut, Kt]
             ],
             [/; (x67 5g|tikeasy \w+|ac[1789]\d\w+)( b|\))/i, /archos ?(5|gamepad2?|([\w ]*[t1789]|hello) ?\d+[\w ]*)( b|\))/i],
-            [Si, [Zi, "Archos"],
-              [Di, di]
+            [xt, [Mt, "Archos"],
+              [Ut, Zt]
             ],
             [/archos ([\w ]+)( b|\))/i, /; (ac[3-6]\d\w{2,8})( b|\))/i],
-            [Si, [Zi, "Archos"],
-              [Di, Yi]
+            [xt, [Mt, "Archos"],
+              [Ut, Kt]
             ],
             [/(imo) (tab \w+)/i, /(infinix) (x1101b?)/i],
-            [Zi, Si, [Di, di]],
+            [Mt, xt, [Ut, Zt]],
             [/(blackberry|benq|palm(?=\-)|sonyericsson|acer|asus(?! zenw)|dell|jolla|meizu|motorola|polytron|infinix|tecno|micromax|advan)[-_ ]?([-\w]*)/i, /; (hmd|imo) ([\w ]+?)(?: bui|\))/i, /(hp) ([\w ]+\w)/i, /(microsoft); (lumia[\w ]+)/i, /(lenovo)[-_ ]?([-\w ]+?)(?: bui|\)|\/)/i, /(oppo) ?([\w ]+) bui/i],
-            [Zi, Si, [Di, Yi]],
+            [Mt, xt, [Ut, Kt]],
             [/(kobo)\s(ereader|touch)/i, /(hp).+(touchpad(?!.+tablet)|tablet)/i, /(kindle)\/([\w\.]+)/i, /(nook)[\w ]+build\/(\w+)/i, /(dell) (strea[kpr\d ]*[\dko])/i, /(le[- ]+pan)[- ]+(\w{1,9}) bui/i, /(trinity)[- ]*(t\d{3}) bui/i, /(gigaset)[- ]+(q\w{1,9}) bui/i, /(vodafone) ([\w ]+)(?:\)| bui)/i],
-            [Zi, Si, [Di, di]],
+            [Mt, xt, [Ut, Zt]],
             [/(surface duo)/i],
-            [Si, [Zi, Ni],
-              [Di, di]
+            [xt, [Mt, Ct],
+              [Ut, Zt]
             ],
             [/droid [\d\.]+; (fp\du?)(?: b|\))/i],
-            [Si, [Zi, "Fairphone"],
-              [Di, Yi]
+            [xt, [Mt, "Fairphone"],
+              [Ut, Kt]
             ],
             [/(u304aa)/i],
-            [Si, [Zi, "AT&T"],
-              [Di, Yi]
+            [xt, [Mt, "AT&T"],
+              [Ut, Kt]
             ],
             [/\bsie-(\w*)/i],
-            [Si, [Zi, "Siemens"],
-              [Di, Yi]
+            [xt, [Mt, "Siemens"],
+              [Ut, Kt]
             ],
             [/\b(rct\w+) b/i],
-            [Si, [Zi, "RCA"],
-              [Di, di]
+            [xt, [Mt, "RCA"],
+              [Ut, Zt]
             ],
             [/\b(venue[\d ]{2,7}) b/i],
-            [Si, [Zi, "Dell"],
-              [Di, di]
+            [xt, [Mt, "Dell"],
+              [Ut, Zt]
             ],
             [/\b(q(?:mv|ta)\w+) b/i],
-            [Si, [Zi, "Verizon"],
-              [Di, di]
+            [xt, [Mt, "Verizon"],
+              [Ut, Zt]
             ],
             [/\b(?:barnes[& ]+noble |bn[rt])([\w\+ ]*) b/i],
-            [Si, [Zi, "Barnes & Noble"],
-              [Di, di]
+            [xt, [Mt, "Barnes & Noble"],
+              [Ut, Zt]
             ],
             [/\b(tm\d{3}\w+) b/i],
-            [Si, [Zi, "NuVision"],
-              [Di, di]
+            [xt, [Mt, "NuVision"],
+              [Ut, Zt]
             ],
             [/\b(k88) b/i],
-            [Si, [Zi, "ZTE"],
-              [Di, di]
+            [xt, [Mt, "ZTE"],
+              [Ut, Zt]
             ],
             [/\b(nx\d{3}j) b/i],
-            [Si, [Zi, "ZTE"],
-              [Di, Yi]
+            [xt, [Mt, "ZTE"],
+              [Ut, Kt]
             ],
             [/\b(gen\d{3}) b.+49h/i],
-            [Si, [Zi, "Swiss"],
-              [Di, Yi]
+            [xt, [Mt, "Swiss"],
+              [Ut, Kt]
             ],
             [/\b(zur\d{3}) b/i],
-            [Si, [Zi, "Swiss"],
-              [Di, di]
+            [xt, [Mt, "Swiss"],
+              [Ut, Zt]
             ],
             [/\b((zeki)?tb.*\b) b/i],
-            [Si, [Zi, "Zeki"],
-              [Di, di]
+            [xt, [Mt, "Zeki"],
+              [Ut, Zt]
             ],
             [/\b([yr]\d{2}) b/i, /\b(dragon[- ]+touch |dt)(\w{5}) b/i],
             [
-              [Zi, "Dragon Touch"], Si, [Di, di]
+              [Mt, "Dragon Touch"], xt, [Ut, Zt]
             ],
             [/\b(ns-?\w{0,9}) b/i],
-            [Si, [Zi, "Insignia"],
-              [Di, di]
+            [xt, [Mt, "Insignia"],
+              [Ut, Zt]
             ],
             [/\b((nxa|next)-?\w{0,9}) b/i],
-            [Si, [Zi, "NextBook"],
-              [Di, di]
+            [xt, [Mt, "NextBook"],
+              [Ut, Zt]
             ],
             [/\b(xtreme\_)?(v(1[045]|2[015]|[3469]0|7[05])) b/i],
             [
-              [Zi, "Voice"], Si, [Di, Yi]
+              [Mt, "Voice"], xt, [Ut, Kt]
             ],
             [/\b(lvtel\-)?(v1[12]) b/i],
             [
-              [Zi, "LvTel"], Si, [Di, Yi]
+              [Mt, "LvTel"], xt, [Ut, Kt]
             ],
             [/\b(ph-1) /i],
-            [Si, [Zi, "Essential"],
-              [Di, Yi]
+            [xt, [Mt, "Essential"],
+              [Ut, Kt]
             ],
             [/\b(v(100md|700na|7011|917g).*\b) b/i],
-            [Si, [Zi, "Envizen"],
-              [Di, di]
+            [xt, [Mt, "Envizen"],
+              [Ut, Zt]
             ],
             [/\b(trio[-\w\. ]+) b/i],
-            [Si, [Zi, "MachSpeed"],
-              [Di, di]
+            [xt, [Mt, "MachSpeed"],
+              [Ut, Zt]
             ],
             [/\btu_(1491) b/i],
-            [Si, [Zi, "Rotor"],
-              [Di, di]
+            [xt, [Mt, "Rotor"],
+              [Ut, Zt]
             ],
             [/((?:tegranote|shield t(?!.+d tv))[\w- ]*?)(?: b|\))/i],
-            [Si, [Zi, Ki],
-              [Di, di]
+            [xt, [Mt, Tt],
+              [Ut, Zt]
             ],
             [/(sprint) (\w+)/i],
-            [Zi, Si, [Di, Yi]],
+            [Mt, xt, [Ut, Kt]],
             [/(kin\.[onetw]{3})/i],
             [
-              [Si, /\./g, " "],
-              [Zi, Ni],
-              [Di, Yi]
+              [xt, /\./g, " "],
+              [Mt, Ct],
+              [Ut, Kt]
             ],
             [/droid.+; (cc6666?|et5[16]|mc[239][23]x?|vc8[03]x?)\)/i],
-            [Si, [Zi, bi],
-              [Di, di]
+            [xt, [Mt, et],
+              [Ut, Zt]
             ],
             [/droid.+; (ec30|ps20|tc[2-8]\d[kx])\)/i],
-            [Si, [Zi, bi],
-              [Di, Yi]
+            [xt, [Mt, et],
+              [Ut, Kt]
             ],
             [/smart-tv.+(samsung)/i],
-            [Zi, [Di, si]],
+            [Mt, [Ut, Xt]],
             [/hbbtv.+maple;(\d+)/i],
             [
-              [Si, /^/, "SmartTV"],
-              [Zi, xi],
-              [Di, si]
+              [xt, /^/, "SmartTV"],
+              [Mt, qt],
+              [Ut, Xt]
             ],
             [/(nux; netcast.+smarttv|lg (netcast\.tv-201\d|android tv))/i],
             [
-              [Zi, fi],
-              [Di, si]
+              [Mt, st],
+              [Ut, Xt]
             ],
             [/(apple) ?tv/i],
-            [Zi, [Si, qi + " TV"],
-              [Di, si]
+            [Mt, [xt, Ot + " TV"],
+              [Ut, Xt]
             ],
             [/crkey/i],
             [
-              [Si, ji + "cast"],
-              [Zi, Vi],
-              [Di, si]
+              [xt, bt + "cast"],
+              [Mt, yt],
+              [Ut, Xt]
             ],
             [/droid.+aft(\w+)( bui|\))/i],
-            [Si, [Zi, Ti],
-              [Di, si]
+            [xt, [Mt, ht],
+              [Ut, Xt]
             ],
             [/(shield \w+ tv)/i],
-            [Si, [Zi, Ki],
-              [Di, si]
+            [xt, [Mt, Tt],
+              [Ut, Xt]
             ],
             [/\(dtv[\);].+(aquos)/i, /(aquos-tv[\w ]+)\)/i],
-            [Si, [Zi, ai],
-              [Di, si]
+            [xt, [Mt, zt],
+              [Ut, Xt]
             ],
             [/(bravia[\w ]+)( bui|\))/i],
-            [Si, [Zi, Ai],
-              [Di, si]
+            [xt, [Mt, lt],
+              [Ut, Xt]
             ],
             [/(mi(tv|box)-?\w+) bui/i],
-            [Si, [Zi, Mi],
-              [Di, si]
+            [xt, [Mt, ot],
+              [Ut, Xt]
             ],
             [/Hbbtv.*(technisat) (.*);/i],
-            [Zi, Si, [Di, si]],
+            [Mt, xt, [Ut, Xt]],
             [/\b(roku)[\dx]*[\)\/]((?:dvp-)?[\d\.]*)/i, /hbbtv\/\d+\.\d+\.\d+ +\([\w\+ ]*; *([\w\d][^;]*);([^;]*)/i],
             [
-              [Zi, Uu],
-              [Si, Uu],
-              [Di, si]
+              [Mt, rr],
+              [xt, rr],
+              [Ut, Xt]
             ],
             [/droid.+; ([\w- ]+) (?:android tv|smart[- ]?tv)/i],
-            [Si, [Di, si]],
+            [xt, [Ut, Xt]],
             [/\b(android tv|smart[- ]?tv|opera tv|tv; rv:)\b/i],
             [
-              [Di, si]
+              [Ut, Xt]
             ],
             [/(ouya)/i, /(nintendo) ([wids3utch]+)/i],
-            [Zi, Si, [Di, zi]],
+            [Mt, xt, [Ut, ft]],
             [/droid.+; (shield)( bui|\))/i],
-            [Si, [Zi, Ki],
-              [Di, zi]
+            [xt, [Mt, Tt],
+              [Ut, ft]
             ],
             [/(playstation \w+)/i],
-            [Si, [Zi, Ai],
-              [Di, zi]
+            [xt, [Mt, lt],
+              [Ut, ft]
             ],
             [/\b(xbox(?: one)?(?!; xbox))[\); ]/i],
-            [Si, [Zi, Ni],
-              [Di, zi]
+            [xt, [Mt, Ct],
+              [Ut, ft]
             ],
             [/\b(sm-[lr]\d\d[0156][fnuw]?s?|gear live)\b/i],
-            [Si, [Zi, xi],
-              [Di, Oi]
+            [xt, [Mt, qt],
+              [Ut, Qt]
             ],
             [/((pebble))app/i, /(asus|google|lg|oppo) ((pixel |zen)?watch[\w ]*)( bui|\))/i],
-            [Zi, Si, [Di, Oi]],
+            [Mt, xt, [Ut, Qt]],
             [/(ow(?:19|20)?we?[1-3]{1,3})/i],
-            [Si, [Zi, Fi],
-              [Di, Oi]
+            [xt, [Mt, At],
+              [Ut, Qt]
             ],
             [/(watch)(?: ?os[,\/]|\d,\d\/)[\d\.]+/i],
-            [Si, [Zi, qi],
-              [Di, Oi]
+            [xt, [Mt, Ot],
+              [Ut, Qt]
             ],
             [/(opwwe\d{3})/i],
-            [Si, [Zi, ci],
-              [Di, Oi]
+            [xt, [Mt, ut],
+              [Ut, Qt]
             ],
             [/(moto 360)/i],
-            [Si, [Zi, yi],
-              [Di, Oi]
+            [xt, [Mt, Vt],
+              [Ut, Qt]
             ],
             [/(smartwatch 3)/i],
-            [Si, [Zi, Ai],
-              [Di, Oi]
+            [xt, [Mt, lt],
+              [Ut, Qt]
             ],
             [/(g watch r)/i],
-            [Si, [Zi, fi],
-              [Di, Oi]
+            [xt, [Mt, st],
+              [Ut, Qt]
             ],
             [/droid.+; (wt63?0{2,3})\)/i],
-            [Si, [Zi, bi],
-              [Di, Oi]
+            [xt, [Mt, et],
+              [Ut, Qt]
             ],
             [/droid.+; (glass) \d/i],
-            [Si, [Zi, Vi],
-              [Di, Oi]
+            [xt, [Mt, yt],
+              [Ut, Qt]
             ],
             [/(pico) (4|neo3(?: link|pro)?)/i],
-            [Zi, Si, [Di, Oi]],
+            [Mt, xt, [Ut, Qt]],
             [/; (quest( \d| pro)?)/i],
-            [Si, [Zi, Ji],
-              [Di, Oi]
+            [xt, [Mt, Ht],
+              [Ut, Qt]
             ],
             [/(tesla)(?: qtcarbrowser|\/[-\w\.]+)/i],
-            [Zi, [Di, ti]],
+            [Mt, [Ut, wt]],
             [/(aeobc)\b/i],
-            [Si, [Zi, Ti],
-              [Di, ti]
+            [xt, [Mt, ht],
+              [Ut, wt]
             ],
             [/(homepod).+mac os/i],
-            [Si, [Zi, qi],
-              [Di, ti]
+            [xt, [Mt, Ot],
+              [Ut, wt]
             ],
             [/windows iot/i],
             [
-              [Di, ti]
+              [Ut, wt]
             ],
             [/droid .+?; ([^;]+?)(?: bui|; wv\)|\) applew).+? mobile safari/i],
-            [Si, [Di, Yi]],
+            [xt, [Ut, Kt]],
             [/droid .+?; ([^;]+?)(?: bui|\) applew).+?(?! mobile) safari/i],
-            [Si, [Di, di]],
+            [xt, [Ut, Zt]],
             [/\b((tablet|tab)[;\/]|focus\/\d(?!.+mobile))/i],
             [
-              [Di, di]
+              [Ut, Zt]
             ],
             [/(phone|mobile(?:[;\/]| [ \w\/\.]*safari)|pda(?=.+windows ce))/i],
             [
-              [Di, Yi]
+              [Ut, Kt]
             ],
             [/droid .+?; ([\w\. -]+)( bui|\))/i],
-            [Si, [Zi, "Generic"]]
+            [xt, [Mt, "Generic"]]
           ],
           engine: [
             [/windows.+ edge\/([\w\.]+)/i],
-            [Xi, [Pi, "EdgeHTML"]],
+            [it, [nt, "EdgeHTML"]],
             [/(arkweb)\/([\w\.]+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/webkit\/537\.36.+chrome\/(?!27)([\w\.]+)/i],
-            [Xi, [Pi, "Blink"]],
+            [it, [nt, "Blink"]],
             [/(presto)\/([\w\.]+)/i, /(webkit|trident|netfront|netsurf|amaya|lynx|w3m|goanna|servo)\/([\w\.]+)/i, /ekioh(flow)\/([\w\.]+)/i, /(khtml|tasman|links)[\/ ]\(?([\w\.]+)/i, /(icab)[\/ ]([23]\.[\d\.]+)/i, /\b(libweb)/i],
-            [Pi, Xi],
+            [nt, it],
             [/ladybird\//i],
             [
-              [Pi, "LibWeb"]
+              [nt, "LibWeb"]
             ],
             [/rv\:([\w\.]{1,9})\b.+(gecko)/i],
-            [Xi, Pi]
+            [it, nt]
           ],
           os: [
             [/microsoft (windows) (vista|xp)/i],
-            [Pi, Xi],
+            [nt, it],
             [/(windows (?:phone(?: os)?|mobile|iot))[\/ ]?([\d\.\w ]*)/i],
-            [Pi, [Xi, Ru, Wu]],
+            [nt, [it, kr, Sr]],
             [/windows nt 6\.2; (arm)/i, /windows[\/ ]([ntce\d\. ]+\w)(?!.+xbox)/i, /(?:win(?=3|9|n)|win 9x )([nt\d\.]+)/i],
             [
-              [Xi, Ru, Wu],
-              [Pi, "Windows"]
+              [it, kr, Sr],
+              [nt, "Windows"]
             ],
             [/[adehimnop]{4,7}\b(?:.*os ([\w]+) like mac|; opera)/i, /(?:ios;fbsv\/|iphone.+ios[\/ ])([\d\.]+)/i, /cfnetwork\/.+darwin/i],
             [
-              [Xi, /_/g, "."],
-              [Pi, "iOS"]
+              [it, /_/g, "."],
+              [nt, "iOS"]
             ],
             [/(mac os x) ?([\w\. ]*)/i, /(macintosh|mac_powerpc\b)(?!.+haiku)/i],
             [
-              [Pi, Bi],
-              [Xi, /_/g, "."]
+              [nt, It],
+              [it, /_/g, "."]
             ],
             [/droid ([\w\.]+)\b.+(android[- ]x86|harmonyos)/i],
-            [Xi, Pi],
+            [it, nt],
             [/(ubuntu) ([\w\.]+) like android/i],
             [
-              [Pi, /(.+)/, "$1 Touch"], Xi
+              [nt, /(.+)/, "$1 Touch"], it
             ],
             [/(android|bada|blackberry|kaios|maemo|meego|openharmony|qnx|rim tablet os|sailfish|series40|symbian|tizen|webos)\w*[-\/; ]?([\d\.]*)/i],
-            [Pi, Xi],
+            [nt, it],
             [/\(bb(10);/i],
-            [Xi, [Pi, ri]],
+            [it, [nt, Pt]],
             [/(?:symbian ?os|symbos|s60(?=;)|series ?60)[-\/ ]?([\w\.]*)/i],
-            [Xi, [Pi, "Symbian"]],
+            [it, [nt, "Symbian"]],
             [/mozilla\/[\d\.]+ \((?:mobile|tablet|tv|mobile; [\w ]+); rv:.+ gecko\/([\w\.]+)/i],
-            [Xi, [Pi, ni + " OS"]],
+            [it, [nt, mt + " OS"]],
             [/web0s;.+rt(tv)/i, /\b(?:hp)?wos(?:browser)?\/([\w\.]+)/i],
-            [Xi, [Pi, "webOS"]],
+            [it, [nt, "webOS"]],
             [/watch(?: ?os[,\/]|\d,\d\/)([\d\.]+)/i],
-            [Xi, [Pi, "watchOS"]],
+            [it, [nt, "watchOS"]],
             [/crkey\/([\d\.]+)/i],
-            [Xi, [Pi, ji + "cast"]],
+            [it, [nt, bt + "cast"]],
             [/(cros) [\w]+(?:\)| ([\w\.]+)\b)/i],
             [
-              [Pi, wi], Xi
+              [nt, vt], it
             ],
             [/panasonic;(viera)/i, /(netrange)mmh/i, /(nettv)\/(\d+\.[\w\.]+)/i, /(nintendo|playstation) ([wids345portablevuch]+)/i, /(xbox); +xbox ([^\);]+)/i, /\b(joli|palm)\b ?(?:os)?\/?([\w\.]*)/i, /(mint)[\/\(\) ]?(\w*)/i, /(mageia|vectorlinux)[; ]/i, /([kxln]?ubuntu|debian|suse|opensuse|gentoo|arch(?= linux)|slackware|fedora|mandriva|centos|pclinuxos|red ?hat|zenwalk|linpus|raspbian|plan 9|minix|risc os|contiki|deepin|manjaro|elementary os|sabayon|linspire)(?: gnu\/linux)?(?: enterprise)?(?:[- ]linux)?(?:-gnu)?[-\/ ]?(?!chrom|package)([-\w\.]*)/i, /(hurd|linux)(?: arm\w*| x86\w*| ?)([\w\.]*)/i, /(gnu) ?([\w\.]*)/i, /\b([-frentopcghs]{0,5}bsd|dragonfly)[\/ ]?(?!amd|[ix346]{1,2}86)([\w\.]*)/i, /(haiku) (\w+)/i],
-            [Pi, Xi],
+            [nt, it],
             [/(sunos) ?([\w\.\d]*)/i],
             [
-              [Pi, "Solaris"], Xi
+              [nt, "Solaris"], it
             ],
             [/((?:open)?solaris)[-\/ ]?([\w\.]*)/i, /(aix) ((\d)(?=\.|\)| )[\w\.])*/i, /\b(beos|os\/2|amigaos|morphos|openvms|fuchsia|hp-ux|serenityos)/i, /(unix) ?([\w\.]*)/i],
-            [Pi, Xi]
+            [nt, it]
           ]
         },
-        lu = function(ii, ui) {
-          if (typeof ii === Gi && (ui = ii, ii = Wi), !(this instanceof lu)) return new lu(ii, ui).getResult();
-          var Ui = typeof Ri !== li && Ri.navigator ? Ri.navigator : Wi,
-            ei = ii || (Ui && Ui.userAgent ? Ui.userAgent : ""),
-            zi = Ui && Ui.userAgentData ? Ui.userAgentData : Wi,
-            si = ui ? function(ii, ui) {
-              var Ui = {};
-              for (var ei in ii) ui[ei] && ui[ei].length % 2 === 0 ? Ui[ei] = ui[ei].concat(ii[ei]) : Ui[ei] = ii[ei];
-              return Ui
-            }(mu, ui) : mu,
-            Oi = Ui && Ui.userAgent == ei;
+        gr = function(tt, rt) {
+          if (typeof tt === Yt && (rt = tt, tt = Nt), !(this instanceof gr)) return new gr(tt, rt).getResult();
+          var Bt = typeof St !== Lt && St.navigator ? St.navigator : Nt,
+            kt = tt || (Bt && Bt.userAgent ? Bt.userAgent : ""),
+            ft = Bt && Bt.userAgentData ? Bt.userAgentData : Nt,
+            Xt = rt ? function(tt, rt) {
+              var Bt = {};
+              for (var kt in tt) rt[kt] && rt[kt].length % 2 === 0 ? Bt[kt] = rt[kt].concat(tt[kt]) : Bt[kt] = tt[kt];
+              return Bt
+            }(Nr, rt) : Nr,
+            Qt = Bt && Bt.userAgent == kt;
           return this.getBrowser = function() {
-            var ii, ui = {};
-            return ui[Pi] = Wi, ui[Xi] = Wi, eu.call(ui, ei, si.browser), ui[vi] = typeof(ii = ui[Xi]) === Ii ? ii.replace(/[^\d\.]/g, "").split(".")[0] : Wi, Oi && Ui && Ui.brave && typeof Ui.brave.isBrave == mi && (ui[Pi] = "Brave"), ui
+            var tt, rt = {};
+            return rt[nt] = Nt, rt[it] = Nt, Br.call(rt, kt, Xt.browser), rt[dt] = typeof(tt = rt[it]) === Dt ? tt.replace(/[^\d\.]/g, "").split(".")[0] : Nt, Qt && Bt && Bt.brave && typeof Bt.brave.isBrave == gt && (rt[nt] = "Brave"), rt
           }, this.getCPU = function() {
-            var ii = {};
-            return ii[Qi] = Wi, eu.call(ii, ei, si.cpu), ii
+            var tt = {};
+            return tt[Wt] = Nt, Br.call(tt, kt, Xt.cpu), tt
           }, this.getDevice = function() {
-            var ii = {};
-            return ii[Zi] = Wi, ii[Si] = Wi, ii[Di] = Wi, eu.call(ii, ei, si.device), Oi && !ii[Di] && zi && zi.mobile && (ii[Di] = Yi), Oi && "Macintosh" == ii[Si] && Ui && typeof Ui.standalone !== li && Ui.maxTouchPoints && Ui.maxTouchPoints > 2 && (ii[Si] = "iPad", ii[Di] = di), ii
-          }, this.FX = function() {
-            var ii = {};
-            return ii[Pi] = Wi, ii[Xi] = Wi, eu.call(ii, ei, si.engine), ii
+            var tt = {};
+            return tt[Mt] = Nt, tt[xt] = Nt, tt[Ut] = Nt, Br.call(tt, kt, Xt.device), Qt && !tt[Ut] && ft && ft.mobile && (tt[Ut] = Kt), Qt && "Macintosh" == tt[xt] && Bt && typeof Bt.standalone !== Lt && Bt.maxTouchPoints && Bt.maxTouchPoints > 2 && (tt[xt] = "iPad", tt[Ut] = Zt), tt
+          }, this.eW = function() {
+            var tt = {};
+            return tt[nt] = Nt, tt[it] = Nt, Br.call(tt, kt, Xt.engine), tt
           }, this.getOS = function() {
-            var ii = {};
-            return ii[Pi] = Wi, ii[Xi] = Wi, eu.call(ii, ei, si.os), Oi && !ii[Pi] && zi && zi.platform && "Unknown" != zi.platform && (ii[Pi] = zi.platform.replace(/chrome os/i, wi).replace(/macos/i, Bi)), ii
+            var tt = {};
+            return tt[nt] = Nt, tt[it] = Nt, Br.call(tt, kt, Xt.os), Qt && !tt[nt] && ft && ft.platform && "Unknown" != ft.platform && (tt[nt] = ft.platform.replace(/chrome os/i, vt).replace(/macos/i, It)), tt
           }, this.getResult = function() {
             return {
               ua: this.getUA(),
               browser: this.getBrowser(),
-              engine: this.FX(),
+              engine: this.eW(),
               os: this.getOS(),
               device: this.getDevice(),
               cpu: this.getCPU()
             }
           }, this.getUA = function() {
-            return ei
-          }, this.setUA = function(ii) {
-            return ei = typeof ii === Ii && ii.length > 500 ? Uu(ii, 500) : ii, this
-          }, this.setUA(ei), this
+            return kt
+          }, this.setUA = function(tt) {
+            return kt = typeof tt === Dt && tt.length > 500 ? rr(tt, 500) : tt, this
+          }, this.setUA(kt), this
         };
-      lu.VERSION = "1.0.41", lu.BROWSER = Ci([Pi, Xi, vi]), lu.CPU = Ci([Qi]), lu.DEVICE = Ci([Si, Zi, Di, zi, Yi, si, di, Oi, ti]), lu.ENGINE = lu.OS = Ci([Pi, Xi]), typeof ui !== li ? (ii.exports && (ui = ii.exports = lu), ui.UAParser = lu) : Ui.amdO ? (ei = function() {
-        return lu
-      }.call(ui, Ui, ui, ii)) === Wi || (ii.exports = ei) : typeof Ri !== li && (Ri.UAParser = lu);
-      var Gu = typeof Ri !== li && (Ri.jQuery || Ri.Zepto);
-      if (Gu && !Gu.ua) {
-        var Iu = new lu;
-        Gu.ua = Iu.getResult(), Gu.ua.get = function() {
-          return Iu.getUA()
-        }, Gu.ua.set = function(ii) {
-          Iu.setUA(ii);
-          var ui = Iu.getResult();
-          for (var Ui in ui) Gu.ua[Ui] = ui[Ui]
+      gr.VERSION = "1.0.41", gr.BROWSER = Rt([nt, it, dt]), gr.CPU = Rt([Wt]), gr.DEVICE = Rt([xt, Mt, Ut, ft, Kt, Xt, Zt, Qt, wt]), gr.ENGINE = gr.OS = Rt([nt, it]), typeof rt !== Lt ? (tt.exports && (rt = tt.exports = gr), rt.UAParser = gr) : Bt.amdO ? (kt = function() {
+        return gr
+      }.call(rt, Bt, rt, tt)) === Nt || (tt.exports = kt) : typeof St !== Lt && (St.UAParser = gr);
+      var Lr = typeof St !== Lt && (St.jQuery || St.Zepto);
+      if (Lr && !Lr.ua) {
+        var Yr = new gr;
+        Lr.ua = Yr.getResult(), Lr.ua.get = function() {
+          return Yr.getUA()
+        }, Lr.ua.set = function(tt) {
+          Yr.setUA(tt);
+          var rt = Yr.getResult();
+          for (var Bt in rt) Lr.ua[Bt] = rt[Bt]
         }
       }
     }("object" === typeof window ? window : this)
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

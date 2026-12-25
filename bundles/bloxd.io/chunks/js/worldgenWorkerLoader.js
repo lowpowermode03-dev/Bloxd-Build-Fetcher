@@ -1,41 +1,41 @@
 export const id = 98;
 export const ids = [98];
 export const modules = {
-  55576: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      createWorldgenWorker: () => vi,
-      prefetchWorldgenWorker: () => li,
-      stopWorldgenWorkerPrefetch: () => Gi,
-      worldgenWorkerReady: () => mi,
-      worldgenWorkerScriptUrl: () => Ii
+  55451: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      createWorldgenWorker: () => dt,
+      prefetchWorldgenWorker: () => Lt,
+      stopWorldgenWorkerPrefetch: () => Yt,
+      worldgenWorkerReady: () => gt,
+      worldgenWorkerScriptUrl: () => Dt
     });
-    const ei = new(Ui(41611).b)(new URL(Ui.p + Ui.u(97), Ui.b), {
+    const kt = new(Bt(41667).e)(new URL(Bt.p + Bt.u(97), Bt.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let Ri = !1,
-      Wi = !1;
+    let St = !1,
+      Nt = !1;
 
-    function mi() {
-      return Ri = !0, ei.ready()
+    function gt() {
+      return St = !0, kt.ready()
     }
 
-    function li() {
-      ei.ready()
+    function Lt() {
+      kt.ready()
     }
 
-    function Gi() {
-      Ri || Wi || (Wi = !0, ei.cancel())
+    function Yt() {
+      St || Nt || (Nt = !0, kt.cancel())
     }
 
-    function Ii() {
-      return ei.href
+    function Dt() {
+      return kt.href
     }
 
-    function vi() {
-      return ei.start()
+    function dt() {
+      return kt.start()
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

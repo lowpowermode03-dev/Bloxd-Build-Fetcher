@@ -1,26 +1,26 @@
 export const id = 270;
 export const ids = [270];
 export const modules = {
-  38940: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      deviceLogFields: () => mi
+  39001: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      deviceLogFields: () => gt
     });
-    var ei = Ui(3137),
-      Ri = Ui(966);
+    var kt = Bt(3094),
+      St = Bt(969);
 
-    function Wi(ii) {
-      return "number" === typeof ii && Number.isFinite(ii) && ii > 0 ? String(ii) : "unknown"
+    function Nt(tt) {
+      return "number" === typeof tt && Number.isFinite(tt) && tt > 0 ? String(tt) : "unknown"
     }
 
-    function mi() {
-      var ii;
+    function gt() {
+      var tt;
       return {
-        gpu: null !== (ii = (0, Ri.t)()) && void 0 !== ii ? ii : "unknown",
-        deviceMemory: Wi((0, ei.r)()),
-        cores: Wi(navigator.hardwareConcurrency)
+        gpu: null !== (tt = (0, St.x)()) && void 0 !== tt ? tt : "unknown",
+        deviceMemory: Nt((0, kt.r)()),
+        cores: Nt(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

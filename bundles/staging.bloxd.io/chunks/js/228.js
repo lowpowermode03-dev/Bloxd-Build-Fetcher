@@ -1,256 +1,256 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  42352: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi,
-      g: () => Yi,
-      i: () => Di,
-      l: () => si,
-      p: () => Pi,
-      t: () => di,
-      w: () => zi
+  42447: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Wt,
+      i: () => Kt,
+      m: () => Ut,
+      n: () => Xt,
+      r: () => nt,
+      v: () => Zt,
+      w: () => ft
     });
-    var ei = Ui(39285),
-      Ri = Ui(4573),
-      Wi = Ui(4575),
-      mi = Ui(13175),
-      li = Ui(1928),
-      Gi = Ui(6951),
-      Ii = Ui(80),
-      vi = Ui(96),
-      Si = Ui(1366);
+    var kt = Bt(39339),
+      St = Bt(4453),
+      Nt = Bt(4461),
+      gt = Bt(13063),
+      Lt = Bt(1895),
+      Yt = Bt(6778),
+      Dt = Bt(69),
+      dt = Bt(91),
+      xt = Bt(1338);
 
-    function Pi() {
-      var ii;
-      return (0, li.i)(Ri.e, (0, Ri.u)()), (0, Si.jsx)(Si.Fragment, {
-        children: null === (ii = (0, Ri.u)()) || void 0 === ii ? void 0 : ii.content
+    function nt() {
+      var tt;
+      return (0, Lt.g)(St.f, (0, St.E)()), (0, xt.jsx)(xt.Fragment, {
+        children: null === (tt = (0, St.E)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Di(ii) {
-      var ui;
+    function Ut(tt) {
+      var rt;
       let {
-        show: Ui
-      } = ii;
-      (0, li.i)(Ri.e, (0, Ri.u)());
-      const Gi = null === (ui = (0, Ri.u)()) || void 0 === ui ? void 0 : ui.menu;
-      return (0, Ii.useEffect)((() => {
-        var ii;
-        Ui || (null === Gi || void 0 === Gi || null === (ii = Gi.onClose) || void 0 === ii || ii.call(Gi), (0, Wi.p)())
-      }), [Ui, Gi]), (0, Ii.useEffect)((() => Ui ? (0, mi.g)(Wi.v, Wi.e) : void 0), [Ui]), (0, Si.jsx)(ei.d, {
-        showing: Ui,
+        show: Bt
+      } = tt;
+      (0, Lt.g)(St.f, (0, St.E)());
+      const Yt = null === (rt = (0, St.E)()) || void 0 === rt ? void 0 : rt.menu;
+      return (0, Dt.useEffect)((() => {
+        var tt;
+        Bt || (null === Yt || void 0 === Yt || null === (tt = Yt.onClose) || void 0 === tt || tt.call(Yt), (0, Nt.p)())
+      }), [Bt, Yt]), (0, Dt.useEffect)((() => Bt ? (0, gt.g)(Nt.z, Nt.f) : void 0), [Bt]), (0, xt.jsx)(kt.d, {
+        showing: Bt,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Gi || void 0 === Gi ? void 0 : Gi.content
+        children: null === Yt || void 0 === Yt ? void 0 : Yt.content
       })
     }
-    const Zi = new Map;
+    const Mt = new Map;
 
-    function Xi(ii) {
-      let ui = Zi.get(ii);
-      return ui || (ui = new Gi.c, Zi.set(ii, ui)), ui
+    function it(tt) {
+      let rt = Mt.get(tt);
+      return rt || (rt = new Yt.e, Mt.set(tt, rt)), rt
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        placement: ui = "bottom"
-      } = ii;
-      const Ui = (0, Ii.useRef)(null);
-      return (0, Ii.useLayoutEffect)((() => Xi(ui).claim(Ui.current)), [ui]), (0, Si.jsx)("div", {
-        ref: Ui,
-        id: `clientGameHud-${ui}`,
+        placement: rt = "bottom"
+      } = tt;
+      const Bt = (0, Dt.useRef)(null);
+      return (0, Dt.useLayoutEffect)((() => it(rt).claim(Bt.current)), [rt]), (0, xt.jsx)("div", {
+        ref: Bt,
+        id: `clientGameHud-${rt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zi(ii) {
-      return (0, Gi.g)(Xi(ii))
+    function ft(tt) {
+      return (0, Yt.i)(it(tt))
     }
 
-    function Yi(ii) {
+    function Kt(tt) {
       let {
-        children: ui,
-        placement: Ui = "bottom"
-      } = ii;
-      const ei = zi(Ui);
-      return ei ? (0, vi.createPortal)(ui, ei) : null
+        children: rt,
+        placement: Bt = "bottom"
+      } = tt;
+      const kt = ft(Bt);
+      return kt ? (0, dt.createPortal)(rt, kt) : null
     }
-    const di = new Gi.c;
+    const Zt = new Yt.e;
 
-    function si() {
-      const ii = (0, Gi.g)(di);
-      return (0, Si.jsx)("div", {
+    function Xt() {
+      const tt = (0, Yt.i)(Zt);
+      return (0, xt.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ii ? void 0 : {
-          "--top-hud-floor": `${ii}px`
+        style: null === tt ? void 0 : {
+          "--top-hud-floor": `${tt}px`
         },
-        children: (0, Si.jsx)(Qi, {
+        children: (0, xt.jsx)(Wt, {
           placement: "topCentre"
         })
       })
     }
   },
-  39285: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi
+  39339: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Nt
     });
-    var ei = Ui(7296),
-      Ri = Ui(7288);
+    var kt = Bt(7143),
+      St = Bt(7127);
 
-    function Wi(ii) {
+    function Nt(tt) {
       let {
-        children: ui,
-        showing: Ui,
-        globallyUniqueKey: Wi,
-        alwaysMountChildren: mi = !1,
-        doGameplayStartStopOnShow: li = !0,
-        keepsMovement: Gi = !1
-      } = ii;
-      return (0, Ri.b)(!0, Ui, Wi, Gi), (0, ei.e)(li, Ui), Ui || mi ? ui : null
+        children: rt,
+        showing: Bt,
+        globallyUniqueKey: Nt,
+        alwaysMountChildren: gt = !1,
+        doGameplayStartStopOnShow: Lt = !0,
+        keepsMovement: Yt = !1
+      } = tt;
+      return (0, St.d)(!0, Bt, Nt, Yt), (0, kt.b)(Lt, Bt), Bt || gt ? rt : null
     }
   },
-  13175: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      g: () => Ri
+  13063: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt,
+      g: () => St
     });
-    let ei = null;
-    const Ri = function(ii) {
-        const ui = {
-          cycle: ii,
+    let kt = null;
+    const St = function(tt) {
+        const rt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return ei = ui, () => {
-          ei === ui && (ei = null)
+        return kt = rt, () => {
+          kt === rt && (kt = null)
         }
       },
-      Wi = () => {
-        var ii;
-        return null !== (ii = ei) && void 0 !== ii && ii.canCycle() ? ei.cycle : null
+      Nt = () => {
+        var tt;
+        return null !== (tt = kt) && void 0 !== tt && tt.canCycle() ? kt.cycle : null
       }
   },
-  68054: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      Smp2OnboardingUi: () => Qi
+  67892: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      Smp2OnboardingUi: () => Wt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(65537),
-      li = Ui(31),
-      Gi = Ui(42352),
-      Ii = Ui(4036),
-      vi = Ui(2778),
-      Si = Ui(1557),
-      Pi = Ui(5671),
-      Di = Ui(1329),
-      Zi = Ui(65531),
-      Xi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(65411),
+      Lt = Bt(19),
+      Yt = Bt(42447),
+      Dt = Bt(3912),
+      dt = Bt(2755),
+      xt = Bt(1540),
+      nt = Bt(5548),
+      Ut = Bt(1316),
+      Mt = Bt(65406),
+      it = Bt(1338);
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        store: ui
-      } = ii;
-      const Ui = function(ii) {
-          const [ui, Ui] = (0, ei.useState)((() => ii.get()));
-          return (0, ei.useEffect)((() => {
-            const ui = li.h.subscribe(Zi.d, (ii => {
-              Ui(ii)
+        store: rt
+      } = tt;
+      const Bt = function(tt) {
+          const [rt, Bt] = (0, kt.useState)((() => tt.get()));
+          return (0, kt.useEffect)((() => {
+            const rt = Lt.g.subscribe(Mt.c, (tt => {
+              Bt(tt)
             }));
-            return Ui(ii.get()), () => {
-              li.h.unsubscribe(ui)
+            return Bt(tt.get()), () => {
+              Lt.g.unsubscribe(rt)
             }
-          }), [ii]), ui
-        }(ui),
-        Ri = (0, Pi.c)(),
-        Wi = (0, Di.l)().length > 0,
-        mi = !Ri && !Wi;
-      (0, ei.useEffect)((() => {
-        ui.setShowing(mi)
-      }), [ui, mi]);
-      const Qi = Boolean(Ui.path);
-      return (0, ei.useEffect)((() => {
-        if (Qi) return (0, Ii.e)()
-      }), [Qi]), mi ? (0, Xi.jsxs)(Xi.Fragment, {
-        children: [Ui.path && (0, Xi.jsx)(Gi.g, {
+          }), [tt]), rt
+        }(rt),
+        St = (0, nt.e)(),
+        Nt = (0, Ut.m)().length > 0,
+        gt = !St && !Nt;
+      (0, kt.useEffect)((() => {
+        rt.setShowing(gt)
+      }), [rt, gt]);
+      const Wt = Boolean(Bt.path);
+      return (0, kt.useEffect)((() => {
+        if (Wt) return (0, Dt.h)()
+      }), [Wt]), gt ? (0, it.jsxs)(it.Fragment, {
+        children: [Bt.path && (0, it.jsx)(Yt.i, {
           placement: "topRight",
-          children: (0, Xi.jsx)(zi, {
-            path: Ui.path
+          children: (0, it.jsx)(ft, {
+            path: Bt.path
           })
-        }), Ui.reward && (0, Xi.jsxs)(Si.e, {
+        }), Bt.reward && (0, it.jsxs)(xt.d, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${Zi.e}ms`
+            "--smp2-reward-show-ms": `${Mt.d}ms`
           },
-          children: [(0, Xi.jsx)("span", {
+          children: [(0, it.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Xi.jsx)("div", {
+          }), (0, it.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Xi.jsx)(vi.c, {
-              itemName: Ui.reward.icon,
+            children: (0, it.jsx)(dt.e, {
+              itemName: Bt.reward.icon,
               amount: 1
             })
-          }), (0, Xi.jsxs)("div", {
+          }), (0, it.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Xi.jsx)("strong", {
-              children: Ui.reward.title
-            }), (0, Xi.jsx)("span", {
-              children: Ui.reward.text
+            children: [(0, it.jsx)("strong", {
+              children: Bt.reward.title
+            }), (0, it.jsx)("span", {
+              children: Bt.reward.text
             })]
           })]
-        }, Ui.reward.id)]
+        }, Bt.reward.id)]
       }) : null
     }
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        path: ui
-      } = ii;
-      const Ui = ui.steps[ui.step],
-        ei = (0, mi.j)(Ui);
-      return (0, Xi.jsxs)(Si.e, {
+        path: rt
+      } = tt;
+      const Bt = rt.steps[rt.step],
+        kt = (0, gt.m)(Bt);
+      return (0, it.jsxs)(xt.d, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, Xi.jsx)("span", {
+        children: [(0, it.jsx)("span", {
           className: "Smp2PathTitle",
-          children: ui.title
-        }), (0, Xi.jsx)("div", {
+          children: rt.title
+        }), (0, it.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: ui.steps.map(((ii, Ui) => (0, Xi.jsx)("span", {
-            className: Wi()("Smp2PathSegment", {
-              Filled: Ui < ui.step,
-              Current: Ui === ui.step
+          children: rt.steps.map(((tt, Bt) => (0, it.jsx)("span", {
+            className: Nt()("Smp2PathSegment", {
+              Filled: Bt < rt.step,
+              Current: Bt === rt.step
             })
-          }, ii.key)))
-        }), (0, Xi.jsxs)("div", {
+          }, tt.key)))
+        }), (0, it.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Xi.jsx)(Si.e, {
+          children: [(0, it.jsx)(xt.d, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, Xi.jsx)(vi.c, {
-              itemName: Ui.icon,
+            children: (0, it.jsx)(dt.e, {
+              itemName: Bt.icon,
               amount: 1
             })
-          }), (0, Xi.jsx)("span", {
+          }), (0, it.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Ui.text
-          }), ei > 1 && (0, Xi.jsxs)("span", {
+            children: Bt.text
+          }), kt > 1 && (0, it.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [ui.progress, "/", ei]
+            children: [rt.progress, "/", kt]
           })]
-        }, `${ui.step}`)]
+        }, `${rt.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

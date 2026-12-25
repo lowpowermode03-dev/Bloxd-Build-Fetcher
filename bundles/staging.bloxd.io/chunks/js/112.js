@@ -1,25 +1,25 @@
 export const id = 112;
 export const ids = [112, 293, 310];
 export const modules = {
-  7989: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      h: () => Gi,
-      j: () => Pi,
-      m: () => mi,
-      o: () => Di,
-      q: () => Zi
+  7968: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Lt,
+      i: () => Yt,
+      m: () => nt,
+      n: () => gt,
+      o: () => Ut,
+      q: () => Mt
     });
-    var ei = Ui(1771),
-      Ri = Ui(7992);
-    const Wi = "skyblock_hub";
+    var kt = Bt(1759),
+      St = Bt(7972);
+    const Nt = "skyblock_hub";
 
-    function mi() {
-      var ii;
-      const ui = (0, ei.b)();
-      return ui.gameNameWithVariation !== Wi || null === ui.websocketUrl ? null : `${ui.websocketUrl} ${null!==(ii=ui.lobbyName)&&void 0!==ii?ii:""}`
+    function gt() {
+      var tt;
+      const rt = (0, kt.b)();
+      return rt.gameNameWithVariation !== Nt || null === rt.websocketUrl ? null : `${rt.websocketUrl} ${null!==(tt=rt.lobbyName)&&void 0!==tt?tt:""}`
     }
-    const li = new Map([
+    const Lt = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Gi = "other",
-      Ii = new Map;
-    let vi = null,
-      Si = new Map;
+      Yt = "other",
+      Dt = new Map;
+    let dt = null,
+      xt = new Map;
 
-    function Pi() {
-      Ii.clear(), vi = null
+    function nt() {
+      Dt.clear(), dt = null
     }
 
-    function Di(ii, ui, Ui, ei) {
-      var Wi, Pi;
-      const Di = mi();
-      if (null === Di) return;
-      Di !== vi && (Ii.clear(), vi = Di);
-      const Zi = (0, Ri.n)(ii, {}),
-        Xi = "string" === typeof Zi.opts ? Zi.opts : null,
-        Qi = "string" === typeof Zi.top ? Zi.top : null,
-        zi = JSON.stringify(null !== (Wi = Zi.around) && void 0 !== Wi ? Wi : null),
-        Yi = function(ii) {
-          var ui;
-          const Ui = null === (ui = (0, Ri.n)(ii, null)) || void 0 === ui ? void 0 : ui.leaderboard;
-          return "string" === typeof Ui ? Ui : ""
-        }(Xi),
-        di = null !== (Pi = li.get(Yi)) && void 0 !== Pi ? Pi : Gi;
-      let si = Si.get(di);
-      void 0 === si && (si = {
+    function Ut(tt, rt, Bt, kt) {
+      var Nt, nt;
+      const Ut = gt();
+      if (null === Ut) return;
+      Ut !== dt && (Dt.clear(), dt = Ut);
+      const Mt = (0, St.m)(tt, {}),
+        it = "string" === typeof Mt.opts ? Mt.opts : null,
+        Wt = "string" === typeof Mt.top ? Mt.top : null,
+        ft = JSON.stringify(null !== (Nt = Mt.around) && void 0 !== Nt ? Nt : null),
+        Kt = function(tt) {
+          var rt;
+          const Bt = null === (rt = (0, St.m)(tt, null)) || void 0 === rt ? void 0 : rt.leaderboard;
+          return "string" === typeof Bt ? Bt : ""
+        }(it),
+        Zt = null !== (nt = Lt.get(Kt)) && void 0 !== nt ? nt : Yt;
+      let Xt = xt.get(Zt);
+      void 0 === Xt && (Xt = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,283 +61,283 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Si.set(di, si)), si.rasters++, si.pixels += ui * Ui, si.ms += ei;
-      const Oi = Ii.get(Yi);
-      void 0 === Oi ? si.first++ : Oi.text === ii ? si.same++ : Oi.top !== Qi ? si.top++ : Oi.around !== zi ? si.around++ : si.opts++, Ii.set(Yi, {
-        text: ii,
-        top: Qi,
-        around: zi
+      }, xt.set(Zt, Xt)), Xt.rasters++, Xt.pixels += rt * Bt, Xt.ms += kt;
+      const Qt = Dt.get(Kt);
+      void 0 === Qt ? Xt.first++ : Qt.text === tt ? Xt.same++ : Qt.top !== Wt ? Xt.top++ : Qt.around !== ft ? Xt.around++ : Xt.opts++, Dt.set(Kt, {
+        text: tt,
+        top: Wt,
+        around: ft
       })
     }
 
-    function Zi() {
-      const ii = Si;
-      return Si = new Map, ii
+    function Mt() {
+      const tt = xt;
+      return xt = new Map, tt
     }
   },
-  41748: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      g: () => mi
+  41799: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt,
+      d: () => gt
     });
-    var ei = Ui(6602);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(6444);
+    let St = null,
+      Nt = null;
 
-    function mi() {
-      return Wi ??= Ui.e(304).then((() => Ui(41578))).then((ii => {
+    function gt() {
+      return Nt ??= Bt.e(304).then((() => Bt(41632))).then((tt => {
         let {
-          ITEM_SPRITES: ui,
-          ITEM_SPRITES_WITHOUT_FILE: Ui,
-          ITEM_FILES_WITHOUT_SPRITE: Wi
-        } = ii;
-        Ri = function(ii, ui, Ui) {
-          const Ri = new Set,
-            Wi = (0, ei.v)(ui);
-          let mi = 0;
-          for (const [ei, li] of ii.entries()) ei === Wi[mi] ? mi++ : Ri.add(li);
-          if ("" !== Ui)
-            for (const li of Ui.split(ei.r)) Ri.add(li);
-          return Ri
-        }(ui.split(ei.r), Ui, Wi)
-      }), (ii => {
-        throw Wi = null, ii
-      })), Wi
+          ITEM_SPRITES: rt,
+          ITEM_SPRITES_WITHOUT_FILE: Bt,
+          ITEM_FILES_WITHOUT_SPRITE: Nt
+        } = tt;
+        St = function(tt, rt, Bt) {
+          const St = new Set,
+            Nt = (0, kt.z)(rt);
+          let gt = 0;
+          for (const [kt, Lt] of tt.entries()) kt === Nt[gt] ? gt++ : St.add(Lt);
+          if ("" !== Bt)
+            for (const Lt of Bt.split(kt.t)) St.add(Lt);
+          return St
+        }(rt.split(kt.t), Bt, Nt)
+      }), (tt => {
+        throw Nt = null, tt
+      })), Nt
     }
 
-    function li(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = Ri) || void 0 === Ui ? void 0 : Ui.has(ii)) && void 0 !== ui && ui
+    function Lt(tt) {
+      var rt, Bt;
+      return null !== (rt = null === (Bt = St) || void 0 === Bt ? void 0 : Bt.has(tt)) && void 0 !== rt && rt
     }
   },
-  7992: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Xi,
-      i: () => Zi,
-      j: () => Pi,
-      n: () => vi,
-      q: () => Si
+  7972: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => it,
+      h: () => Mt,
+      k: () => nt,
+      m: () => dt,
+      q: () => xt
     });
-    var ei = Ui(3983),
-      Ri = Ui(171);
-    const Wi = 1024,
-      mi = 1536,
-      li = 2 * ei.i + 1,
-      Gi = new Intl.NumberFormat("en", {
+    var kt = Bt(3846),
+      St = Bt(155);
+    const Nt = 1024,
+      gt = 1536,
+      Lt = 2 * kt.f + 1,
+      Yt = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Ii = 1.5;
+      Dt = 1.5;
 
-    function vi(ii, ui, Ui) {
-      if ("string" !== typeof ii) return ui;
+    function dt(tt, rt, Bt) {
+      if ("string" !== typeof tt) return rt;
       try {
-        const Ui = JSON.parse(ii);
-        return Ui && "object" === typeof Ui ? Ui : ui
-      } catch (ei) {
-        return void 0 !== Ui && console.error(`Couldn't parse ${Ui}`, ei), ui
+        const Bt = JSON.parse(tt);
+        return Bt && "object" === typeof Bt ? Bt : rt
+      } catch (kt) {
+        return void 0 !== Bt && console.error(`Couldn't parse ${Bt}`, kt), rt
       }
     }
 
-    function Si(ii) {
-      return vi(ii, null, "a leaderboard's rows")
+    function xt(tt) {
+      return dt(tt, null, "a leaderboard's rows")
     }
 
-    function Pi(ii, ui) {
-      var Ui, ei;
-      return null !== ui && void 0 !== ui ? ui : {
-        status: null !== (Ui = ii.status) && void 0 !== Ui ? Ui : "loading",
-        entries: null !== (ei = ii.entries) && void 0 !== ei ? ei : []
+    function nt(tt, rt) {
+      var Bt, kt;
+      return null !== rt && void 0 !== rt ? rt : {
+        status: null !== (Bt = tt.status) && void 0 !== Bt ? Bt : "loading",
+        entries: null !== (kt = tt.entries) && void 0 !== kt ? kt : []
       }
     }
 
-    function Di(ii, ui) {
-      return "number" === typeof ii && Number.isFinite(ii) && ii > 0 ? ii : ui
+    function Ut(tt, rt) {
+      return "number" === typeof tt && Number.isFinite(tt) && tt > 0 ? tt : rt
     }
 
-    function Zi(ii, ui) {
-      const Ui = Di(ii.size, 1);
-      let ei = Di(ii.width, Di(2.5 * Ui, 2.5)),
-        Ri = Di(ii.height, Di(3.75 * Ui, 3.75));
-      Number.isFinite(Wi * Ri / ei) && Number.isFinite(mi * ei / Ri) || (ei = 2.5, Ri = 3.75);
-      const li = Ri / ei,
-        Gi = Math.max(1, Math.min(Wi, ui / li));
+    function Mt(tt, rt) {
+      const Bt = Ut(tt.size, 1);
+      let kt = Ut(tt.width, Ut(2.5 * Bt, 2.5)),
+        St = Ut(tt.height, Ut(3.75 * Bt, 3.75));
+      Number.isFinite(Nt * St / kt) && Number.isFinite(gt * kt / St) || (kt = 2.5, St = 3.75);
+      const Lt = St / kt,
+        Yt = Math.max(1, Math.min(Nt, rt / Lt));
       return {
-        width: ei,
-        height: Ri,
-        layoutWidth: Math.max(Wi, mi / li),
-        layoutHeight: Math.max(mi, Wi * li),
-        pixelWidth: Math.round(Gi),
-        pixelHeight: Math.round(Math.max(1, Math.min(ui, Gi * li)))
+        width: kt,
+        height: St,
+        layoutWidth: Math.max(Nt, gt / Lt),
+        layoutHeight: Math.max(gt, Nt * Lt),
+        pixelWidth: Math.round(Yt),
+        pixelHeight: Math.round(Math.max(1, Math.min(rt, Yt * Lt)))
       }
     }
 
-    function Xi(ii, ui, Ui, mi, vi, Si) {
-      ii.setTransform(1, 0, 0, 1, 0, 0), ii.fillStyle = Ri.v.defaultNameTagBackground, ii.fillRect(0, 0, ui, Ui), ii.scale(ui / mi.layoutWidth, Ui / mi.layoutHeight), ii.translate((mi.layoutWidth - Wi) / 2, 0),
-        function(ii, ui, Ui, Wi) {
-          var mi, vi, Si, Pi;
+    function it(tt, rt, Bt, gt, dt, xt) {
+      tt.setTransform(1, 0, 0, 1, 0, 0), tt.fillStyle = St.w.defaultNameTagBackground, tt.fillRect(0, 0, rt, Bt), tt.scale(rt / gt.layoutWidth, Bt / gt.layoutHeight), tt.translate((gt.layoutWidth - Nt) / 2, 0),
+        function(tt, rt, Bt, Nt) {
+          var gt, dt, xt, nt;
           const {
-            top: Di,
-            around: Zi,
-            showPlayerText: Xi,
-            localPlayerDbId: Yi
-          } = Ui, {
-            whiteUiText: di,
-            grayUiText: si,
-            yellowUiText: Oi
-          } = Ri.v;
-          ii.textBaseline = "middle";
-          const ti = function(ui, Ui, ei, Ri, Wi, mi) {
-              let li = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ii.font = `bold ${Ri}px 'Jetbrains Mono', monospace`, ii.fillStyle = Wi, ii.textAlign = li;
-              let Gi = ui.replace(/[\r\n\t]/g, " ");
-              if (ii.measureText(Gi).width > mi) {
-                for (; Gi.length > 0 && ii.measureText(`${Gi}\u2026`).width > mi;) Gi = Gi.slice(0, -1);
-                Gi += "\u2026"
+            top: Ut,
+            around: Mt,
+            showPlayerText: it,
+            localPlayerDbId: Kt
+          } = Bt, {
+            whiteUiText: Zt,
+            grayUiText: Xt,
+            yellowUiText: Qt
+          } = St.w;
+          tt.textBaseline = "middle";
+          const wt = function(rt, Bt, kt, St, Nt, gt) {
+              let Lt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              tt.font = `bold ${St}px 'Jetbrains Mono', monospace`, tt.fillStyle = Nt, tt.textAlign = Lt;
+              let Yt = rt.replace(/[\r\n\t]/g, " ");
+              if (tt.measureText(Yt).width > gt) {
+                for (; Yt.length > 0 && tt.measureText(`${Yt}\u2026`).width > gt;) Yt = Yt.slice(0, -1);
+                Yt += "\u2026"
               }
-              ii.fillText(Gi, Ui, ei)
+              tt.fillText(Yt, Bt, kt)
             },
-            Ti = ui => {
-              ii.fillStyle = di, ii.globalAlpha = .15, ii.fillRect(24, ui, 976, 2), ii.globalAlpha = 1
+            ht = rt => {
+              tt.fillStyle = Zt, tt.globalAlpha = .15, tt.fillRect(24, rt, 976, 2), tt.globalAlpha = 1
             },
-            qi = null === Yi ? null : (0, Ri.jc)(Yi),
-            gi = ii => null !== qi && ii.playerHash === qi,
-            ri = Qi(Di.entries, ei.l),
-            ki = "ready" === Di.status && ri.length > 0,
-            ji = null === Zi ? [] : Qi(Zi.entries, li),
-            ni = ri.some(gi),
-            Vi = null === Zi ? null : function(ii) {
-              const ui = ii;
-              if (!ui || !Number.isFinite(ui.rank) || !Number.isFinite(ui.tied) || !Number.isFinite(ui.total)) return null;
-              return ui
-            }(Zi.standing),
-            Hi = ji.find(gi),
-            Ei = ri.find(gi),
-            fi = null === Vi || void 0 === Hi ? null : {
-              value: Hi.value,
-              rank: Vi.rank
+            Ot = null === Kt ? null : (0, St.ac)(Kt),
+            jt = tt => null !== Ot && tt.playerHash === Ot,
+            Pt = Wt(Ut.entries, kt.g),
+            ct = "ready" === Ut.status && Pt.length > 0,
+            bt = null === Mt ? [] : Wt(Mt.entries, Lt),
+            mt = Pt.some(jt),
+            yt = null === Mt ? null : function(tt) {
+              const rt = tt;
+              if (!rt || !Number.isFinite(rt.rank) || !Number.isFinite(rt.tied) || !Number.isFinite(rt.total)) return null;
+              return rt
+            }(Mt.standing),
+            Ft = bt.find(jt),
+            pt = Pt.find(jt),
+            st = null === yt || void 0 === Ft ? null : {
+              value: Ft.value,
+              rank: yt.rank
             },
-            Ni = zi(ri, void 0 === Ei || Ei.value === (null === fi || void 0 === fi ? void 0 : fi.value) ? fi : null),
-            yi = zi(ji, fi),
-            Ki = (ii, ui) => {
-              const Ui = ii.findIndex(gi);
-              return Ui >= 0 ? ui[Ui] : null
+            Ct = ft(Pt, void 0 === pt || pt.value === (null === st || void 0 === st ? void 0 : st.value) ? st : null),
+            Vt = ft(bt, st),
+            Tt = (tt, rt) => {
+              const Bt = tt.findIndex(jt);
+              return Bt >= 0 ? rt[Bt] : null
             },
-            ci = null !== (mi = null !== (vi = null === Vi || void 0 === Vi ? void 0 : Vi.rank) && void 0 !== vi ? vi : Ki(ji, yi)) && void 0 !== mi ? mi : Ki(ri, Ni);
-          ii.font = "bold 34px 'Jetbrains Mono', monospace";
-          const oi = [...ki ? Ni : [], ...ni ? [] : yi],
-            Fi = Math.min(280, Math.max(0, ...oi.map((ui => ii.measureText(Gi.format(ui)).width)))),
-            xi = Fi <= 80,
-            ai = xi ? 80 : 32 + Fi,
-            Ai = xi ? 148 : ai + 28,
-            Mi = 660 - Ai;
-          ti(`TOP ${ei.l}  /  ALL TIME`, 24, 52, 28, si, 976), ti(Xi ? String(null !== (Si = ui.title) && void 0 !== Si ? Si : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, di, 976), ti("RANK", 32, 174, 28, si, Ai - 40), ti("PLAYER", Ai, 174, 28, si, Mi), ti(Xi ? String(null !== (Pi = ui.scoreLabel) && void 0 !== Pi ? Pi : "Score").slice(0, 24) : "Score", 992, 174, 28, si, 304, "right"), Ti(202);
-          const bi = (Wi - 232) / (ei.l + Ii + li),
-            Ji = 208 + ei.l * bi,
-            wi = Ji + Ii * bi,
-            Bi = (ui, Ui, ei, Ri) => {
-              const Wi = gi(ui);
-              ii.fillStyle = Wi ? Oi : di, ii.globalAlpha = Wi ? .15 : Ri ? .035 : 0, ii.fillRect(24, ei - bi / 2 + 1, 976, bi - 2), ii.globalAlpha = 1;
-              const mi = Wi ? Oi : di;
-              ti(Gi.format(Ui), ai, ei, 34, mi, xi ? 80 : Fi, xi ? "center" : "right"), ti(Xi ? String(ui.name).slice(0, 64) : "Player", Ai, ei, 34, mi, Mi);
-              const li = Gi.format(ui.value);
-              ti(ii.measureText(li).width > 304 ? ui.value.toExponential(6) : li, 992, ei, 34, mi, 304, "right")
+            ut = null !== (gt = null !== (dt = null === yt || void 0 === yt ? void 0 : yt.rank) && void 0 !== dt ? dt : Tt(bt, Vt)) && void 0 !== gt ? gt : Tt(Pt, Ct);
+          tt.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Jt = [...ct ? Ct : [], ...mt ? [] : Vt],
+            At = Math.min(280, Math.max(0, ...Jt.map((rt => tt.measureText(Yt.format(rt)).width)))),
+            qt = At <= 80,
+            zt = qt ? 80 : 32 + At,
+            lt = qt ? 148 : zt + 28,
+            ot = 660 - lt;
+          wt(`TOP ${kt.g}  /  ALL TIME`, 24, 52, 28, Xt, 976), wt(it ? String(null !== (xt = rt.title) && void 0 !== xt ? xt : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Zt, 976), wt("RANK", 32, 174, 28, Xt, lt - 40), wt("PLAYER", lt, 174, 28, Xt, ot), wt(it ? String(null !== (nt = rt.scoreLabel) && void 0 !== nt ? nt : "Score").slice(0, 24) : "Score", 992, 174, 28, Xt, 304, "right"), ht(202);
+          const et = (Nt - 232) / (kt.g + Dt + Lt),
+            Ht = 208 + kt.g * et,
+            vt = Ht + Dt * et,
+            It = (rt, Bt, kt, St) => {
+              const Nt = jt(rt);
+              tt.fillStyle = Nt ? Qt : Zt, tt.globalAlpha = Nt ? .15 : St ? .035 : 0, tt.fillRect(24, kt - et / 2 + 1, 976, et - 2), tt.globalAlpha = 1;
+              const gt = Nt ? Qt : Zt;
+              wt(Yt.format(Bt), zt, kt, 34, gt, qt ? 80 : At, qt ? "center" : "right"), wt(it ? String(rt.name).slice(0, 64) : "Player", lt, kt, 34, gt, ot);
+              const Lt = Yt.format(rt.value);
+              wt(tt.measureText(Lt).width > 304 ? rt.value.toExponential(6) : Lt, 992, kt, 34, gt, 304, "right")
             };
-          if (ki)
-            for (const [ei, Ri] of ri.entries()) Bi(Ri, Ni[ei], 208 + (ei + .5) * bi, ei % 2 === 0);
+          if (ct)
+            for (const [kt, St] of Pt.entries()) It(St, Ct[kt], 208 + (kt + .5) * et, kt % 2 === 0);
           else {
-            const ii = "error" === Di.status,
-              ui = ii ? "Couldn't load leaderboard" : "ready" === Di.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Ui = ii ? "Trying again shortly" : "ready" === Di.status ? "Be the first on the board!" : "Fetching the top players",
-              ei = (208 + Ji) / 2;
-            ti(ui, 512, ei - 28, 40, ii ? Ri.v.redUiText : di, 960, "center"), ti(Ui, 512, ei + 27, 30, si, 960, "center")
+            const tt = "error" === Ut.status,
+              rt = tt ? "Couldn't load leaderboard" : "ready" === Ut.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Bt = tt ? "Trying again shortly" : "ready" === Ut.status ? "Be the first on the board!" : "Fetching the top players",
+              kt = (208 + Ht) / 2;
+            wt(rt, 512, kt - 28, 40, tt ? St.w.redUiText : Zt, 960, "center"), wt(Bt, 512, kt + 27, 30, Xt, 960, "center")
           }
-          const Li = Ji + Ii * bi / 2;
-          if (null === ci) Ti(Li);
+          const Gt = Ht + Dt * et / 2;
+          if (null === ut) ht(Gt);
           else {
-            const ui = null === Vi ? 0 : Vi.tied - 1,
-              Ui = `YOUR RANK #${Gi.format(ci)}${null===Vi?"":` of ${Gi.format(Vi.total)}`}`;
-            ii.font = "bold 36px 'Jetbrains Mono', monospace";
-            const ei = Math.max(20, Math.min(36, Math.floor(34560 / ii.measureText(Ui).width)));
-            ti(Ui, 512, Li - (ui > 0 ? 15 : 0), ei, Oi, 960, "center"), ui > 0 && ti(`Tied with ${Gi.format(ui)} other${1===ui?"":"s"}`, 512, Li + 24, 24, si, 960, "center")
+            const rt = null === yt ? 0 : yt.tied - 1,
+              Bt = `YOUR RANK #${Yt.format(ut)}${null===yt?"":` of ${Yt.format(yt.total)}`}`;
+            tt.font = "bold 36px 'Jetbrains Mono', monospace";
+            const kt = Math.max(20, Math.min(36, Math.floor(34560 / tt.measureText(Bt).width)));
+            wt(Bt, 512, Gt - (rt > 0 ? 15 : 0), kt, Qt, 960, "center"), rt > 0 && wt(`Tied with ${Yt.format(rt)} other${1===rt?"":"s"}`, 512, Gt + 24, 24, Xt, 960, "center")
           }
-          if (null === Zi) return;
-          const Ci = wi + li * bi / 2;
-          if (ni) ti(`You're in the top ${ei.l}!`, 512, Ci, 40, Oi, 960, "center");
-          else if (0 === ji.length) ti("You're not on this board yet", 512, Ci, 34, si, 960, "center");
+          if (null === Mt) return;
+          const Rt = vt + Lt * et / 2;
+          if (mt) wt(`You're in the top ${kt.g}!`, 512, Rt, 40, Qt, 960, "center");
+          else if (0 === bt.length) wt("You're not on this board yet", 512, Rt, 34, Xt, 960, "center");
           else
-            for (const [ei, Ri] of ji.entries()) Bi(Ri, yi[ei], wi + (ei + .5) * bi, ei % 2 === 0)
-        }(ii, vi, Si, mi.layoutHeight)
+            for (const [kt, St] of bt.entries()) It(St, Vt[kt], vt + (kt + .5) * et, kt % 2 === 0)
+        }(tt, dt, xt, gt.layoutHeight)
     }
 
-    function Qi(ii, ui) {
-      return Array.isArray(ii) ? ii.slice(0, ui).filter((ii => ii && Number.isFinite(ii.rank) && Number.isFinite(ii.value))) : []
+    function Wt(tt, rt) {
+      return Array.isArray(tt) ? tt.slice(0, rt).filter((tt => tt && Number.isFinite(tt.rank) && Number.isFinite(tt.value))) : []
     }
 
-    function zi(ii, ui) {
-      const Ui = [];
-      let ei = !1;
-      return ii.forEach(((Ri, Wi) => {
-        if (null !== ui && Ri.value === ui.value) return void Ui.push(ui.rank);
-        const mi = Wi > 0 && Ri.value === ii[Wi - 1].value;
-        mi || (ei = 0 === Wi && 1 !== Ri.rank), Ui.push(mi && !ei ? Ui[Wi - 1] : Ri.rank)
-      })), Ui
+    function ft(tt, rt) {
+      const Bt = [];
+      let kt = !1;
+      return tt.forEach(((St, Nt) => {
+        if (null !== rt && St.value === rt.value) return void Bt.push(rt.rank);
+        const gt = Nt > 0 && St.value === tt[Nt - 1].value;
+        gt || (kt = 0 === Nt && 1 !== St.rank), Bt.push(gt && !kt ? Bt[Nt - 1] : St.rank)
+      })), Bt
     }
   },
-  41656: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ti,
-      h: () => ki,
-      l: () => ji,
-      m: () => ni
+  41706: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => wt,
+      e: () => ct,
+      i: () => bt,
+      k: () => mt
     });
-    var ei = Ui(41658),
-      Ri = Ui(11019),
-      Wi = Ui(11119),
-      mi = Ui(41663),
-      li = Ui(41667),
-      Gi = Ui(41671),
-      Ii = Ui(11489),
-      vi = Ui(11608),
-      Si = Ui(41674),
-      Pi = Ui(11836),
-      Di = Ui(10854),
-      Zi = Ui(12096),
-      Xi = Ui(41681),
-      Qi = Ui(41688),
-      zi = Ui(12123),
-      Yi = Ui(41691),
-      di = Ui(41699),
-      si = Ui(171);
-    const Oi = {
-        redTeam: Wi.f,
-        blueTeam: Qi.c,
-        greenTeam: di.f,
-        yellowTeam: zi.i,
-        cyanTeam: Gi.f,
-        whiteTeam: Di.faPlus,
-        pinkTeam: vi.d,
-        grayTeam: Si.g,
-        blackTeam: Xi.h,
-        orangeTeam: Yi.h,
-        lilacTeam: mi.d,
-        purpleTeam: Pi.h,
-        magentaTeam: li.c,
-        brownTeam: ei.e,
-        limeTeam: Ri.faBolt,
-        lightGrayTeam: Ii.e,
-        lightBlueTeam: Zi.f
+    var kt = Bt(41712),
+      St = Bt(10975),
+      Nt = Bt(11071),
+      gt = Bt(41719),
+      Lt = Bt(41721),
+      Yt = Bt(41730),
+      Dt = Bt(11426),
+      dt = Bt(11566),
+      xt = Bt(41739),
+      nt = Bt(11787),
+      Ut = Bt(10843),
+      Mt = Bt(12048),
+      it = Bt(41741),
+      Wt = Bt(41745),
+      ft = Bt(12081),
+      Kt = Bt(41749),
+      Zt = Bt(41754),
+      Xt = Bt(155);
+    const Qt = {
+        redTeam: Nt.h,
+        blueTeam: Wt.i,
+        greenTeam: Zt.e,
+        yellowTeam: ft.h,
+        cyanTeam: Yt.g,
+        whiteTeam: Ut.faPlus,
+        pinkTeam: dt.e,
+        grayTeam: xt.f,
+        blackTeam: it.g,
+        orangeTeam: Kt.e,
+        lilacTeam: gt.d,
+        purpleTeam: nt.d,
+        magentaTeam: Lt.g,
+        brownTeam: kt.g,
+        limeTeam: St.faBolt,
+        lightGrayTeam: Dt.g,
+        lightBlueTeam: Mt.h
       },
-      ti = Object.fromEntries(Object.values(Oi).map((ii => [Ti(ii), ii])));
+      wt = Object.fromEntries(Object.values(Qt).map((tt => [ht(tt), tt])));
 
-    function Ti(ii) {
-      return `team-${ii.iconName}`
+    function ht(tt) {
+      return `team-${tt.iconName}`
     }
-    const qi = new Map;
-    for (const [Vi, Hi] of Object.entries(Oi)) {
-      const ii = Ti(Hi),
-        ui = si.v[Vi];
-      ui && qi.set(ui.toLowerCase(), {
-        icon: ii,
+    const Ot = new Map;
+    for (const [yt, Ft] of Object.entries(Qt)) {
+      const tt = ht(Ft),
+        rt = Xt.w[yt];
+      rt && Ot.set(rt.toLowerCase(), {
+        icon: tt,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -347,485 +347,485 @@ export const modules = {
         visible: !0
       })
     }
-    let gi = !1;
-    const ri = new Set;
+    let jt = !1;
+    const Pt = new Set;
 
-    function ki(ii) {
-      if (ii !== gi) {
-        gi = ii;
-        for (const ii of ri) ii()
+    function ct(tt) {
+      if (tt !== jt) {
+        jt = tt;
+        for (const tt of Pt) tt()
       }
     }
 
-    function ji(ii) {
-      var ui;
-      return "string" === typeof ii && gi && null !== (ui = qi.get(ii.toLowerCase())) && void 0 !== ui ? ui : null
+    function bt(tt) {
+      var rt;
+      return "string" === typeof tt && jt && null !== (rt = Ot.get(tt.toLowerCase())) && void 0 !== rt ? rt : null
     }
 
-    function ni(ii) {
-      return ri.add(ii), () => {
-        ri.delete(ii)
+    function mt(tt) {
+      return Pt.add(tt), () => {
+        Pt.delete(tt)
       }
     }
   },
-  41642: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      f: () => Ii,
-      j: () => Pi,
-      n: () => Si,
-      p: () => Di
+  41692: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt,
+      f: () => Dt,
+      h: () => nt,
+      k: () => xt,
+      l: () => Ut
     });
-    var ei = Ui(12222),
-      Ri = Ui(9982),
-      Wi = Ui(41650),
-      mi = Ui(1855);
+    var kt = Bt(12167),
+      St = Bt(9985),
+      Nt = Bt(41701),
+      gt = Bt(1823);
 
-    function li(ii) {
-      const [ui, Ui, , , ei] = ii.icon;
+    function Lt(tt) {
+      const [rt, Bt, , , kt] = tt.icon;
       return {
-        width: ui,
-        height: Ui,
-        path: "string" === typeof ei ? ei : ei.join(" ")
+        width: rt,
+        height: Bt,
+        path: "string" === typeof kt ? kt : kt.join(" ")
       }
     }
-    const Gi = new Map([
-      ["trophy", li(ei.h)]
+    const Yt = new Map([
+      ["trophy", Lt(kt.g)]
     ]);
 
-    function Ii(ii) {
-      var ui;
-      return null !== (ui = Gi.get(ii)) && void 0 !== ui ? ui : null
+    function Dt(tt) {
+      var rt;
+      return null !== (rt = Yt.get(tt)) && void 0 !== rt ? rt : null
     }
-    const vi = new Set(Ri.e.filter((ii => ii !== Wi.e)));
+    const dt = new Set(St.e.filter((tt => tt !== Nt.f)));
 
-    function Si(ii, ui) {
-      return vi.has(ii) && !ui(ii)
-    }
-
-    function Pi() {
-      return void 0 !== (0, mi.j)("brands") && void 0 !== (0, mi.j)("solid")
+    function xt(tt, rt) {
+      return dt.has(tt) && !rt(tt)
     }
 
-    function Di(ii) {
-      const ui = (0, mi.f)(ii, (0, mi.k)(ii));
-      return ui ? li(ui) : null
-    }
-  },
-  41723: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      i: () => Gi,
-      k: () => li,
-      m: () => Ii
-    });
-    var ei = Ui(2622);
-    let Ri = null,
-      Wi = 0;
-    const mi = new Set;
-
-    function li() {
-      return Ri
+    function nt() {
+      return void 0 !== (0, gt.g)("brands") && void 0 !== (0, gt.g)("solid")
     }
 
-    function Gi() {
-      return Wi
-    }
-
-    function Ii(ii) {
-      Ri = ii, Wi++, (0, ei.d)();
-      for (const ui of mi) ui()
-    }
-
-    function vi(ii) {
-      mi.add(ii)
+    function Ut(tt) {
+      const rt = (0, gt.e)(tt, (0, gt.j)(tt));
+      return rt ? Lt(rt) : null
     }
   },
-  41744: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      e: () => li
+  41774: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => dt,
+      f: () => Yt,
+      j: () => Lt,
+      m: () => Dt
     });
-    var ei = Ui(41748);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(2582);
+    let St = null,
+      Nt = 0;
+    const gt = new Set;
 
-    function mi() {
-      return Ri ??= Ui.e(86).then((() => Ui(44560))).catch((ii => {
-        throw Ri = null, ii
-      })), Ri
+    function Lt() {
+      return St
     }
 
-    function li() {
-      return Wi ??= Promise.all([mi(), (0, ei.g)()]).then((ii => {
-        let [ui] = ii;
-        return ui
-      }), (ii => {
-        throw Wi = null, ii
-      })), Wi
+    function Yt() {
+      return Nt
+    }
+
+    function Dt(tt) {
+      St = tt, Nt++, (0, kt.c)();
+      for (const rt of gt) rt()
+    }
+
+    function dt(tt) {
+      gt.add(tt)
     }
   },
-  41715: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => eu,
-      d: () => vu,
-      f: () => Li,
-      g: () => iu,
-      i: () => mu,
-      k: () => uu,
-      n: () => Uu,
-      o: () => Du,
-      q: () => Ci,
-      r: () => wi
+  41794: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt,
+      g: () => Lt
     });
-    var ei = Ui(8158),
-      Ri = Ui(9990),
-      Wi = Ui(39328),
-      mi = Ui(6599),
-      li = Ui(6591),
-      Gi = Ui(1855),
-      Ii = Ui(41638),
-      vi = Ui(121),
-      Si = Ui(1537),
-      Pi = Ui(41656),
-      Di = Ui(41723),
-      Zi = Ui(171),
-      Xi = Ui(41730);
-    const Qi = "Jetbrains Mono",
-      zi = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      Yi = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var kt = Bt(41799);
+    let St = null,
+      Nt = null;
 
-    function di(ii) {
-      return ii.split(",").map((ii => {
-        const [ui, Ui = ui] = ii.slice(2).split("-");
-        return [parseInt(ui, 16), parseInt(Ui, 16)]
+    function gt() {
+      return St ??= Bt.e(86).then((() => Bt(44592))).catch((tt => {
+        throw St = null, tt
+      })), St
+    }
+
+    function Lt() {
+      return Nt ??= Promise.all([gt(), (0, kt.d)()]).then((tt => {
+        let [rt] = tt;
+        return rt
+      }), (tt => {
+        throw Nt = null, tt
+      })), Nt
+    }
+  },
+  41770: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Br,
+      i: () => Dr,
+      k: () => Gt,
+      l: () => Et,
+      m: () => Nr,
+      q: () => tr,
+      s: () => rr,
+      v: () => nr,
+      z: () => Rt,
+      B: () => vt
+    });
+    var kt = Bt(8128),
+      St = Bt(9987),
+      Nt = Bt(39372),
+      gt = Bt(6439),
+      Lt = Bt(6435),
+      Yt = Bt(1823),
+      Dt = Bt(41688),
+      dt = Bt(112),
+      xt = Bt(1518),
+      nt = Bt(41706),
+      Ut = Bt(41774),
+      Mt = Bt(155),
+      it = Bt(41778);
+    const Wt = "Jetbrains Mono",
+      ft = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      Kt = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+
+    function Zt(tt) {
+      return tt.split(",").map((tt => {
+        const [rt, Bt = rt] = tt.slice(2).split("-");
+        return [parseInt(rt, 16), parseInt(Bt, 16)]
       }))
     }
-    const si = {
-        latin: di(zi),
-        rest: di(Yi)
+    const Xt = {
+        latin: Zt(ft),
+        rest: Zt(Kt)
       },
-      Oi = new RegExp(`[${si.rest.map((ii=>{let[ui,Ui]=ii;return`\\u{${ui.toString(16)}}-\\u{${Ui.toString(16)}}`})).join("")}]`, "u");
+      Qt = new RegExp(`[${Xt.rest.map((tt=>{let[rt,Bt]=tt;return`\\u{${rt.toString(16)}}-\\u{${Bt.toString(16)}}`})).join("")}]`, "u");
 
-    function ti(ii) {
-      return ui => {
-        console.warn(`[bloxd-wasm-client] the text font's ${ii} file did not load`, ui)
+    function wt(tt) {
+      return rt => {
+        console.warn(`[bloxd-wasm-client] the text font's ${tt} file did not load`, rt)
       }
     }
-    const Ti = ["latin", "rest"];
-    const qi = new Set,
-      gi = new Set;
-    let ri = !1;
-    var ki = Ui(41744),
-      ji = Ui(12542),
-      ni = Ui(11927),
-      Vi = Ui(12103),
-      Hi = Ui(12246),
-      Ei = Ui(12387),
-      fi = Ui(12406),
-      Ni = Ui(12416),
-      yi = Ui(41642);
-    const Ki = {
-        youtube: ji.d,
-        "person-military-pointing": ni.e,
-        sparkle: Vi.e,
-        user: Hi.h,
-        wifi: Ei.faWifi,
-        wrench: fi.c,
-        zap: Ni.h,
-        ...Pi.d
+    const ht = ["latin", "rest"];
+    const Ot = new Set,
+      jt = new Set;
+    let Pt = !1;
+    var ct = Bt(41794),
+      bt = Bt(12479),
+      mt = Bt(11882),
+      yt = Bt(12060),
+      Ft = Bt(12185),
+      pt = Bt(12322),
+      st = Bt(12335),
+      Ct = Bt(12346),
+      Vt = Bt(41692);
+    const Tt = {
+        youtube: bt.g,
+        "person-military-pointing": mt.e,
+        sparkle: yt.f,
+        user: Ft.h,
+        wifi: pt.faWifi,
+        wrench: st.g,
+        zap: Ct.f,
+        ...nt.d
       },
-      ci = new Map(Object.entries(Ki).map((ii => {
-        let [ui, Ui] = ii;
-        return [ui, (0, yi.e)(Ui)]
+      ut = new Map(Object.entries(Tt).map((tt => {
+        let [rt, Bt] = tt;
+        return [rt, (0, Vt.c)(Bt)]
       })));
-    let oi = !1;
-    const Fi = new Set;
-    const xi = 397,
-      ai = 1,
-      Ai = {
-        translate: ii => [ii],
-        keyBindingText: ii => ii,
+    let Jt = !1;
+    const At = new Set;
+    const qt = 397,
+      zt = 1,
+      lt = {
+        translate: tt => [tt],
+        keyBindingText: tt => tt,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let Mi = null,
-      bi = 0,
-      Ji = "none";
+    let ot = null,
+      et = 0,
+      Ht = "none";
 
-    function wi() {
-      return bi
+    function vt() {
+      return et
     }
-    const Bi = new Set;
+    const It = new Set;
 
-    function Li(ii) {
-      return Bi.add(ii), () => {
-        Bi.delete(ii)
+    function Gt(tt) {
+      return It.add(tt), () => {
+        It.delete(tt)
       }
     }
 
-    function Ci() {
-      bi++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (qi.clear(), gi.clear(), ri = !1, Ji = "all") : "none" === Ji && (Ji = "notBoards");
-      for (const ii of Bi) ii()
-    }(0, Pi.m)((() => {
-      Ci(!1)
-    })), (0, Gi.r)((() => {
+    function Rt() {
+      et++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (Ot.clear(), jt.clear(), Pt = !1, Ht = "all") : "none" === Ht && (Ht = "notBoards");
+      for (const tt of It) tt()
+    }(0, nt.k)((() => {
+      Rt(!1)
+    })), (0, Yt.q)((() => {
       (function() {
-        const ii = oi;
-        return oi = !1, ii
-      })() && Ci(!1)
+        const tt = Jt;
+        return Jt = !1, tt
+      })() && Rt(!1)
     }));
-    const iu = new class {
-      constructor(ii) {
-        this.loaded = ii, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const Et = new class {
+      constructor(tt) {
+        this.loaded = tt, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(Qi, `url(${(0,Xi.c)()}) format("woff2")`, {
-            unicodeRange: zi
-          }).load().then((ii => {
-            document.fonts.add(ii), this.land("latin")
-          }), ti("Latin"));
-          const ii = new FontFace(Qi, `url(${(0,Xi.e)()}) format("woff2")`, {
-            unicodeRange: Yi,
+          this.latin = new FontFace(Wt, `url(${(0,it.h)()}) format("woff2")`, {
+            unicodeRange: ft
+          }).load().then((tt => {
+            document.fonts.add(tt), this.land("latin")
+          }), wt("Latin"));
+          const tt = new FontFace(Wt, `url(${(0,it.l)()}) format("woff2")`, {
+            unicodeRange: Kt,
             display: "swap"
           });
-          document.fonts.add(ii), ii.loaded.then((() => {
+          document.fonts.add(tt), tt.loaded.then((() => {
             this.land("rest")
-          }), ti("rest")), this.rest = ii, this.restWanted && ii.load()
+          }), wt("rest")), this.rest = tt, this.restWanted && tt.load()
         }
         return this.latin
       }
-      land(ii) {
-        this.landed.add(ii), this.loaded(ii)
+      land(tt) {
+        this.landed.add(tt), this.loaded(tt)
       }
-      drawsWithout(ii, ui) {
-        return !this.landed.has(ii) && ("latin" === ii || Oi.test(ui) || ui.includes("\\u"))
+      drawsWithout(tt, rt) {
+        return !this.landed.has(tt) && ("latin" === tt || Qt.test(rt) || rt.includes("\\u"))
       }
       loadRest() {
-        var ii;
-        this.restWanted || (this.restWanted = !0, null === (ii = this.rest) || void 0 === ii || ii.load())
+        var tt;
+        this.restWanted || (this.restWanted = !0, null === (tt = this.rest) || void 0 === tt || tt.load())
       }
-      async untilLoadedFor(ii) {
-        await this.load(), this.loadFor(ii), await document.fonts.load(`16px '${Qi}'`, ii).catch((ui => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", ii, ui)
+      async untilLoadedFor(tt) {
+        await this.load(), this.loadFor(tt), await document.fonts.load(`16px '${Wt}'`, tt).catch((rt => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", tt, rt)
         }))
       }
-      loadFor(ii) {
-        !this.restWanted && Oi.test(ii) && this.loadRest()
+      loadFor(tt) {
+        !this.restWanted && Qt.test(tt) && this.loadRest()
       }
-    }((ii => {
-      Ci(function(ii) {
-        return qi.has(ii)
-      }(ii))
+    }((tt => {
+      Rt(function(tt) {
+        return Ot.has(tt)
+      }(tt))
     }));
 
-    function uu(ii) {
-      Object.assign(Ai, ii), Ai.loadsFontRest && iu.loadRest(), Ci(!1)
+    function tr(tt) {
+      Object.assign(lt, tt), lt.loadsFontRest && Et.loadRest(), Rt(!1)
     }
 
-    function Uu(ii) {
-      if (ii === Mi) return;
-      const ui = Mi;
-      Mi = ii,
-        function(ii) {
-          if (ri) return !0;
-          const ui = ii.flatMap((ii => null === ii ? [] : [(0, Zi.jc)(ii)]));
-          for (const Ui of gi)
-            for (const ii of ui)
-              if (Ui.includes(ii)) return !0;
+    function rr(tt) {
+      if (tt === ot) return;
+      const rt = ot;
+      ot = tt,
+        function(tt) {
+          if (Pt) return !0;
+          const rt = tt.flatMap((tt => null === tt ? [] : [(0, Mt.ac)(tt)]));
+          for (const Bt of jt)
+            for (const tt of rt)
+              if (Bt.includes(tt)) return !0;
           return !1
-        }([ui, ii]) && Ci()
+        }([rt, tt]) && Rt()
     }
 
-    function eu(ii) {
-      if ("none" === Ji || null === ii) return;
-      ii(xi, "all" === Ji ? 0 : ai, new Uint8Array(0)) && (Ji = "none")
+    function Br(tt) {
+      if ("none" === Ht || null === tt) return;
+      tt(qt, "all" === Ht ? 0 : zt, new Uint8Array(0)) && (Ht = "none")
     }
-    const Ru = new Map,
-      Wu = new Map;
+    const kr = new Map,
+      Sr = new Map;
 
-    function mu() {
-      Wu.clear();
-      for (const [ii, {
-          image: ui
-        }] of Ru) null !== ui && Wu.set(ii, ui);
-      Ru.clear(), Ci(!1)
+    function Nr() {
+      Sr.clear();
+      for (const [tt, {
+          image: rt
+        }] of kr) null !== rt && Sr.set(tt, rt);
+      kr.clear(), Rt(!1)
     }
 
-    function lu(ii, ui, Ui) {
-      var ei;
-      const Ri = Ui ? `${ii}#${Ui.join(",")}` : ii,
-        Wi = Ru.get(Ri);
-      if (Wi) return Wi.image;
-      const mi = {
-        image: null !== (ei = Wu.get(Ri)) && void 0 !== ei ? ei : null
+    function gr(tt, rt, Bt) {
+      var kt;
+      const St = Bt ? `${tt}#${Bt.join(",")}` : tt,
+        Nt = kr.get(St);
+      if (Nt) return Nt.image;
+      const gt = {
+        image: null !== (kt = Sr.get(St)) && void 0 !== kt ? kt : null
       };
-      return Ru.set(Ri, mi), ui().then((async ii => {
-        if (null === ii) return null;
-        const ui = new Image;
-        ui.crossOrigin = "anonymous", ui.src = ii, await ui.decode();
-        const ei = await createImageBitmap(ui);
-        if (!Ui) return ei;
+      return kr.set(St, gt), rt().then((async tt => {
+        if (null === tt) return null;
+        const rt = new Image;
+        rt.crossOrigin = "anonymous", rt.src = tt, await rt.decode();
+        const kt = await createImageBitmap(rt);
+        if (!Bt) return kt;
         try {
-          return function(ii, ui) {
-            let [Ui, ei, Ri] = ui;
-            const Wi = (0, Ii.h)(ii.width, ii.height),
+          return function(tt, rt) {
+            let [Bt, kt, St] = rt;
+            const Nt = (0, Dt.h)(tt.width, tt.height),
               {
-                canvas: mi
-              } = Wi;
-            return Wi.drawImage(ii, 0, 0), Wi.globalCompositeOperation = "multiply", Wi.fillStyle = `rgb(${Ui}, ${ei}, ${Ri})`, Wi.fillRect(0, 0, mi.width, mi.height), Wi.globalCompositeOperation = "destination-in", Wi.drawImage(ii, 0, 0), mi
-          }(ei, Ui)
+                canvas: gt
+              } = Nt;
+            return Nt.drawImage(tt, 0, 0), Nt.globalCompositeOperation = "multiply", Nt.fillStyle = `rgb(${Bt}, ${kt}, ${St})`, Nt.fillRect(0, 0, gt.width, gt.height), Nt.globalCompositeOperation = "destination-in", Nt.drawImage(tt, 0, 0), gt
+          }(kt, Bt)
         } finally {
-          ei.close()
+          kt.close()
         }
-      })).then((ii => {
-        Ru.get(Ri) === mi && Wu.delete(Ri), ii !== mi.image && (mi.image = ii, Ci(!1))
-      }), (ui => {
-        console.warn(`[bloxd-wasm-client] text icon ${ii} did not load`, ui), Ru.get(Ri) === mi && (Ru.delete(Ri), Wu.delete(Ri), null !== mi.image && Ci(!1))
-      })), mi.image
-    }(0, Di.e)(mu);
-    const Gu = new Set(ei.d),
-      Iu = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+      })).then((tt => {
+        kr.get(St) === gt && Sr.delete(St), tt !== gt.image && (gt.image = tt, Rt(!1))
+      }), (rt => {
+        console.warn(`[bloxd-wasm-client] text icon ${tt} did not load`, rt), kr.get(St) === gt && (kr.delete(St), Sr.delete(St), null !== gt.image && Rt(!1))
+      })), gt.image
+    }(0, Ut.e)(Nr);
+    const Lr = new Set(kt.c),
+      Yr = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function vu() {
-      (0, ki.e)().catch((() => {}))
+    function Dr() {
+      (0, ct.g)().catch((() => {}))
     }
 
-    function Su(ii) {
-      return Gu.has(ii) ? lu(`icon:${ii}`, (async () => {
-        var ui, Ui;
-        return null !== (ui = null === (Ui = (0, Di.k)()) || void 0 === Ui ? void 0 : Ui.textureUrl(ii)) && void 0 !== ui ? ui : (await (0, ki.b)()).ingameIconUrl(ii)
+    function dr(tt) {
+      return Lr.has(tt) ? gr(`icon:${tt}`, (async () => {
+        var rt, Bt;
+        return null !== (rt = null === (Bt = (0, Ut.j)()) || void 0 === Bt ? void 0 : Bt.textureUrl(tt)) && void 0 !== rt ? rt : (await (0, ct.d)()).ingameIconUrl(tt)
       })) : null
     }
-    let Pu = "unasked";
-    const Du = {
+    let xr = "unasked";
+    const nr = {
       get canSeeRealPlayerNames() {
-        return vi.featureFlags.canSeeRealPlayerNames
+        return dt.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return vi.featureFlags.canSeePlayerWrittenText
+        return dt.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return Mi
+        return ot
       },
-      shownPlayerName: ii => (0, Si.i)(ii, Ai.hiddenNames),
-      translate: (ii, ui) => {
-        const Ui = "object" === typeof ui && null !== ui ? ui : void 0;
-        return Ai.translate(ii, (0, Si.m)(Ui, Ai.hiddenNames))
+      shownPlayerName: tt => (0, xt.e)(tt, lt.hiddenNames),
+      translate: (tt, rt) => {
+        const Bt = "object" === typeof rt && null !== rt ? rt : void 0;
+        return lt.translate(tt, (0, xt.i)(Bt, lt.hiddenNames))
       },
-      keyBindingText: ii => Ai.keyBindingText(ii),
-      socialBadge: ii => Ai.socialBadge(ii, Ai.hiddenNames),
-      iconImage: function(ii) {
-        if (Gu.has(ii)) return Su(ii);
-        if ("unasked" === Pu && (Pu = "loading", (0, li.h)().then((() => {
-            Pu = "in", Ci(!1)
-          }), (ii => {
-            Pu = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ii)
-          }))), "in" !== Pu) return null;
-        const ui = (0, mi.c)(ii),
-          Ui = void 0 === ui ? void 0 : (0, Wi.itemTypeNameOf)(ui);
-        if ("Gun" === Ui) return null;
-        const ei = (0, li.e)(ii),
-          Gi = void 0 !== Ui && Iu.has(Ui);
-        if (Gi && void 0 === ei) return null;
-        const Ii = void 0 !== ui && "GrayscaleArmour" === (0, Wi.itemTypeOf)(ui) || Object.hasOwn(Ri.d, ii),
-          vi = null !== ei && void 0 !== ei ? ei : ii;
-        return lu(Gi ? `block:${vi}` : `item:${vi}`, (async () => {
-          var ii, ui;
-          const Ui = (0, Di.k)(),
-            ei = await (0, ki.e)();
-          return null !== (ii = null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.textureUrl(vi)) && void 0 !== ui ? ui : ei.itemSpriteUrl(vi)) && void 0 !== ii ? ii : Gi ? null : ei.notFoundUrl()
-        }), Ii ? (0, Ri.f)(ii) : void 0)
+      keyBindingText: tt => lt.keyBindingText(tt),
+      socialBadge: tt => lt.socialBadge(tt, lt.hiddenNames),
+      iconImage: function(tt) {
+        if (Lr.has(tt)) return dr(tt);
+        if ("unasked" === xr && (xr = "loading", (0, Lt.g)().then((() => {
+            xr = "in", Rt(!1)
+          }), (tt => {
+            xr = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", tt)
+          }))), "in" !== xr) return null;
+        const rt = (0, gt.b)(tt),
+          Bt = void 0 === rt ? void 0 : (0, Nt.itemTypeNameOf)(rt);
+        if ("Gun" === Bt) return null;
+        const kt = (0, Lt.d)(tt),
+          Yt = void 0 !== Bt && Yr.has(Bt);
+        if (Yt && void 0 === kt) return null;
+        const Dt = void 0 !== rt && "GrayscaleArmour" === (0, Nt.itemTypeOf)(rt) || Object.hasOwn(St.e, tt),
+          dt = null !== kt && void 0 !== kt ? kt : tt;
+        return gr(Yt ? `block:${dt}` : `item:${dt}`, (async () => {
+          var tt, rt;
+          const Bt = (0, Ut.j)(),
+            kt = await (0, ct.g)();
+          return null !== (tt = null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.textureUrl(dt)) && void 0 !== rt ? rt : kt.itemSpriteUrl(dt)) && void 0 !== tt ? tt : Yt ? null : kt.notFoundUrl()
+        }), Dt ? (0, St.g)(tt) : void 0)
       },
-      effectImage: Su,
-      rankIcon: function(ii) {
-        const ui = ci.get(ii);
-        if (ui) return ui;
-        const Ui = (0, yi.p)(ii);
-        return Ui ? (ci.set(ii, Ui), Ui) : ((0, yi.j)() ? Fi.has(ii) || (Fi.add(ii), console.warn(`[bloxd-wasm-client] unknown rank icon "${ii}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : oi = !0, null)
+      effectImage: dr,
+      rankIcon: function(tt) {
+        const rt = ut.get(tt);
+        if (rt) return rt;
+        const Bt = (0, Vt.l)(tt);
+        return Bt ? (ut.set(tt, Bt), Bt) : ((0, Vt.h)() ? At.has(tt) || (At.add(tt), console.warn(`[bloxd-wasm-client] unknown rank icon "${tt}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Jt = !0, null)
       },
-      isItemName: ii => void 0 !== (0, mi.c)(ii),
-      glyphsShown: ii => {
-        iu.loadFor(ii)
+      isItemName: tt => void 0 !== (0, gt.b)(tt),
+      glyphsShown: tt => {
+        Et.loadFor(tt)
       },
-      boardDrawn: (ii, ui) => {
-        ! function(ii, ui, Ui) {
-          for (const ei of Ti) Ui.drawsWithout(ei, ii) && qi.add(ei);
-          !ui || ri || gi.has(ii) || (gi.add(ii), gi.size > 64 && (gi.clear(), ri = !0))
-        }(ii, ui, iu)
+      boardDrawn: (tt, rt) => {
+        ! function(tt, rt, Bt) {
+          for (const kt of ht) Bt.drawsWithout(kt, tt) && Ot.add(kt);
+          !rt || Pt || jt.has(tt) || (jt.add(tt), jt.size > 64 && (jt.clear(), Pt = !0))
+        }(tt, rt, Et)
       }
     }
   },
-  41730: (ii, ui, Ui) => {
-    function ei() {
-      return Ui(41735)
+  41778: (tt, rt, Bt) => {
+    function kt() {
+      return Bt(41784)
     }
 
-    function Ri() {
-      return Ui(41741)
+    function St() {
+      return Bt(41788)
     }
 
-    function Wi(ii) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ii)
+    function Nt(tt) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(tt)
     }
-    Ui.d(ui, {
-      b: () => Wi,
-      c: () => ei,
-      e: () => Ri
+    Bt.d(rt, {
+      e: () => Nt,
+      h: () => kt,
+      l: () => St
     })
   },
-  41621: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => ei
+  41681: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt
     });
-    const ei = {
+    const kt = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  41629: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => xu,
-      i: () => nu,
-      j: () => Eu
+  41685: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Ar,
+      f: () => mr,
+      j: () => pr
     });
-    var ei = Ui(41708),
-      Ri = Ui(7989),
-      Wi = Ui(1653),
-      mi = Ui(41638);
-    const li = 32;
+    var kt = Bt(41763),
+      St = Bt(7968),
+      Nt = Bt(1652),
+      gt = Bt(41688);
+    const Lt = 32;
 
-    function Gi(ii) {
-      return Array.from(ii).length
+    function Yt(tt) {
+      return Array.from(tt).length
     }
 
-    function Ii(ii) {
-      const ui = [""];
-      let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        ei = "";
-      const Ri = () => {
-        ui.push(""), Ui = 0, ei = ""
+    function Dt(tt) {
+      const rt = [""];
+      let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        kt = "";
+      const St = () => {
+        rt.push(""), Bt = 0, kt = ""
       };
-      for (const Wi of ii.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(Wi)) Ri();
-        else if (/^\s+$/.test(Wi)) ei += Wi;
-      else if (Wi.length > 0) {
-        const ii = Array.from(Wi);
-        Ui > 0 && Ui + ei.length + ii.length > li && Ri(), ui[ui.length - 1] += ei, Ui += ei.length, ei = "";
-        for (const ei of ii) Ui >= li && Ri(), ui[ui.length - 1] += ei, Ui++
+      for (const Nt of tt.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(Nt)) St();
+        else if (/^\s+$/.test(Nt)) kt += Nt;
+      else if (Nt.length > 0) {
+        const tt = Array.from(Nt);
+        Bt > 0 && Bt + kt.length + tt.length > Lt && St(), rt[rt.length - 1] += kt, Bt += kt.length, kt = "";
+        for (const kt of tt) Bt >= Lt && St(), rt[rt.length - 1] += kt, Bt++
       }
-      return ui[ui.length - 1] += ei, ui
+      return rt[rt.length - 1] += kt, rt
     }
-    var vi = Ui(424),
-      Si = Ui(476),
-      Pi = Ui(2816),
-      Di = Ui(2809),
-      Zi = Ui(41642);
-    const Xi = {
+    var dt = Bt(455),
+      xt = Bt(471),
+      nt = Bt(2792),
+      Ut = Bt(2784),
+      Mt = Bt(41692);
+    const it = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -834,271 +834,271 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      Qi = 41;
+      Wt = 41;
 
-    function zi(ii) {
-      return (0, Pi.q)(ii.size, ii.face)
+    function ft(tt) {
+      return (0, nt.p)(tt.size, tt.face)
     }
 
-    function Yi(ii) {
-      return "object" === typeof ii && null !== ii
+    function Kt(tt) {
+      return "object" === typeof tt && null !== tt
     }
 
-    function di(ii, ui) {
-      const Ui = "number" === typeof ii ? ii : "string" === typeof ii ? Number(ii.replace("px", "")) : NaN;
-      return Number.isFinite(Ui) && Ui > 0 ? Ui : ui
+    function Zt(tt, rt) {
+      const Bt = "number" === typeof tt ? tt : "string" === typeof tt ? Number(tt.replace("px", "")) : NaN;
+      return Number.isFinite(Bt) && Bt > 0 ? Bt : rt
     }
 
-    function si(ii) {
-      return Yi(ii) ? ii : void 0
+    function Xt(tt) {
+      return Kt(tt) ? tt : void 0
     }
 
-    function Oi(ii) {
-      const ui = "number" === typeof ii ? vi.v[ii] : ii;
-      return "string" === typeof ui && Object.hasOwn(vi.m, ui) ? vi.m[ui] : void 0
+    function Qt(tt) {
+      const rt = "number" === typeof tt ? dt.w[tt] : tt;
+      return "string" === typeof rt && Object.hasOwn(dt.i, rt) ? dt.i[rt] : void 0
     }
 
-    function ti(ii, ui) {
-      return "string" === typeof ii ? ii : Yi(ii) ? "string" === typeof ii.translationKey ? ui.translate(ii.translationKey, ii.params).map((ii => "string" === typeof ii ? ii : ii.icon)).join("") : "string" === typeof ii.entityName ? ui.shownPlayerName(ii.entityName) : "" : void 0 === ii || null === ii ? "" : String(ii)
+    function wt(tt, rt) {
+      return "string" === typeof tt ? tt : Kt(tt) ? "string" === typeof tt.translationKey ? rt.translate(tt.translationKey, tt.params).map((tt => "string" === typeof tt ? tt : tt.icon)).join("") : "string" === typeof tt.entityName ? rt.shownPlayerName(tt.entityName) : "" : void 0 === tt || null === tt ? "" : String(tt)
     }
 
-    function Ti(ii, ui, Ui, ei) {
-      if (!Array.isArray(ii)) return [];
-      const Ri = [];
-      for (const vi of ii) {
-        var Wi, mi, li, Gi, Ii;
-        if (Yi(vi) && "chatTag" in vi) {
-          Ri.push({
+    function ht(tt, rt, Bt, kt) {
+      if (!Array.isArray(tt)) return [];
+      const St = [];
+      for (const dt of tt) {
+        var Nt, gt, Lt, Yt, Dt;
+        if (Kt(dt) && "chatTag" in dt) {
+          St.push({
             kind: "rank",
-            rank: vi
+            rank: dt
           });
           continue
         }
-        if (Yi(vi) && "icon" in vi && !("mainRGB" in vi)) {
-          const ii = si(vi.style);
-          Ri.push({
+        if (Kt(dt) && "icon" in dt && !("mainRGB" in dt)) {
+          const tt = Xt(dt.style);
+          St.push({
             kind: "icon",
-            icon: String(vi.icon),
-            size: di(null === ii || void 0 === ii ? void 0 : ii.fontSize, Xi.DEFAULT_FONT_SIZE),
-            colour: (0, Si.Jc)(ii),
-            opacity: (0, Pi.k)(null === ii || void 0 === ii ? void 0 : ii.opacity)
+            icon: String(dt.icon),
+            size: Zt(null === tt || void 0 === tt ? void 0 : tt.fontSize, it.DEFAULT_FONT_SIZE),
+            colour: (0, xt.Dc)(tt),
+            opacity: (0, nt.h)(null === tt || void 0 === tt ? void 0 : tt.opacity)
           });
           continue
         }
-        if (Yi(vi) && (0, Si.ac)(vi)) {
-          const ii = vi;
-          Ri.push({
+        if (Kt(dt) && (0, xt.Xb)(dt)) {
+          const tt = dt;
+          St.push({
             kind: "bar",
-            bar: ii,
-            ...(0, Pi.x)(ii, ui)
+            bar: tt,
+            ...(0, nt.w)(tt, rt)
           });
           continue
         }
-        let ii, Di;
-        Yi(vi) && (0, Si.$b)(vi) ? (ii = Ui.keyBindingText(String(vi.action)), Di = si(vi.style)) : Yi(vi) && "str" in vi ? (ii = vi.str, Di = si(vi.style)) : (ii = vi, Di = Yi(vi) && "entityName" in vi ? {
-          color: (0, Si.Jc)(si(vi.style))
+        let tt, Ut;
+        Kt(dt) && (0, xt.Ub)(dt) ? (tt = Bt.keyBindingText(String(dt.action)), Ut = Xt(dt.style)) : Kt(dt) && "str" in dt ? (tt = dt.str, Ut = Xt(dt.style)) : (tt = dt, Ut = Kt(dt) && "entityName" in dt ? {
+          color: (0, xt.Dc)(Xt(dt.style))
         } : void 0);
-        const Zi = di(null === (Wi = Di) || void 0 === Wi ? void 0 : Wi.fontSize, ui),
-          Qi = null !== (mi = (0, Si.Jc)(Di)) && void 0 !== mi ? mi : ei,
-          zi = {
-            fontWeight: null === (li = Di) || void 0 === li ? void 0 : li.fontWeight,
-            fontStyle: null === (Gi = Di) || void 0 === Gi ? void 0 : Gi.fontStyle
+        const Mt = Zt(null === (Nt = Ut) || void 0 === Nt ? void 0 : Nt.fontSize, rt),
+          Wt = null !== (gt = (0, xt.Dc)(Ut)) && void 0 !== gt ? gt : kt,
+          ft = {
+            fontWeight: null === (Lt = Ut) || void 0 === Lt ? void 0 : Lt.fontWeight,
+            fontStyle: null === (Yt = Ut) || void 0 === Yt ? void 0 : Yt.fontStyle
           },
-          Oi = (0, Pi.k)(null === (Ii = Di) || void 0 === Ii ? void 0 : Ii.opacity);
-        if (Yi(ii) && "string" === typeof ii.translationKey) {
-          const ui = Ui.translate(ii.translationKey, ii.params);
-          if (ui.some((ii => "string" !== typeof ii))) {
-            for (const ii of ui) Ri.push("string" === typeof ii ? {
+          Qt = (0, nt.h)(null === (Dt = Ut) || void 0 === Dt ? void 0 : Dt.opacity);
+        if (Kt(tt) && "string" === typeof tt.translationKey) {
+          const rt = Bt.translate(tt.translationKey, tt.params);
+          if (rt.some((tt => "string" !== typeof tt))) {
+            for (const tt of rt) St.push("string" === typeof tt ? {
               kind: "text",
-              text: ii,
-              size: Zi,
-              colour: Qi,
-              face: zi,
-              opacity: Oi
+              text: tt,
+              size: Mt,
+              colour: Wt,
+              face: ft,
+              opacity: Qt
             } : {
               kind: "icon",
-              icon: ii.icon,
-              size: Zi,
-              opacity: Oi
+              icon: tt.icon,
+              size: Mt,
+              opacity: Qt
             });
             continue
           }
         }
-        Ri.push({
+        St.push({
           kind: "text",
-          text: ti(ii, Ui),
-          size: Zi,
-          colour: Qi,
-          face: zi,
-          opacity: Oi
+          text: wt(tt, Bt),
+          size: Mt,
+          colour: Wt,
+          face: ft,
+          opacity: Qt
         })
       }
-      return Ri
+      return St
     }
 
-    function qi(ii) {
-      return void 0 !== ii && "rank" !== ii.kind
+    function Ot(tt) {
+      return void 0 !== tt && "rank" !== tt.kind
     }
 
-    function gi(ii, ui) {
-      const Ui = qi(ii),
-        ei = qi(ui);
-      return void 0 === ii && !ei || !Ui && void 0 === ui ? 0 : Ui !== ei ? .5 * Xi.HORIZONTAL_PADDING : 0
+    function jt(tt, rt) {
+      const Bt = Ot(tt),
+        kt = Ot(rt);
+      return void 0 === tt && !kt || !Bt && void 0 === rt ? 0 : Bt !== kt ? .5 * it.HORIZONTAL_PADDING : 0
     }
 
-    function ri(ii) {
-      return "bar" === ii.kind ? ii.height : "rank" === ii.kind ? Xi.DEFAULT_FONT_SIZE : ii.size
+    function Pt(tt) {
+      return "bar" === tt.kind ? tt.height : "rank" === tt.kind ? it.DEFAULT_FONT_SIZE : tt.size
     }
 
-    function ki(ii, ui, Ui) {
-      return "icon" === ii.kind ? ii.size : "bar" === ii.kind ? ii.width : "rank" === ii.kind ? ii.rank.icon === vi.q ? Di.c + Xi.HORIZONTAL_PADDING : function(ii, ui) {
-        const Ui = ui.rankIcon(ii.rank.icon);
-        return Ui ? Qi * (Ui.width / Ui.height) : Qi
-      }(ii, Ui) + Xi.HORIZONTAL_PADDING : (Ui.glyphsShown(ii.text), ui.font = zi(ii), ui.measureText(ii.text).width)
+    function ct(tt, rt, Bt) {
+      return "icon" === tt.kind ? tt.size : "bar" === tt.kind ? tt.width : "rank" === tt.kind ? tt.rank.icon === dt.m ? Ut.b + it.HORIZONTAL_PADDING : function(tt, rt) {
+        const Bt = rt.rankIcon(tt.rank.icon);
+        return Bt ? Wt * (Bt.width / Bt.height) : Wt
+      }(tt, Bt) + it.HORIZONTAL_PADDING : (Bt.glyphsShown(tt.text), rt.font = ft(tt), rt.measureText(tt.text).width)
     }
 
-    function ji(ii, ui, Ui) {
-      if (0 === ii.length) return {
+    function bt(tt, rt, Bt) {
+      if (0 === tt.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let ei = 0;
-      for (const mi of ii) ei = Math.max(ei, ri(mi));
-      const Ri = [];
-      let Wi = gi(void 0, ii[0]);
-      for (let mi = 0; mi < ii.length; mi++) {
-        const ei = Wi;
-        Wi += ki(ii[mi], ui, Ui), Wi += gi(ii[mi], ii[mi + 1]), Ri.push({
-          x: ei,
-          width: Wi - ei
+      let kt = 0;
+      for (const gt of tt) kt = Math.max(kt, Pt(gt));
+      const St = [];
+      let Nt = jt(void 0, tt[0]);
+      for (let gt = 0; gt < tt.length; gt++) {
+        const kt = Nt;
+        Nt += ct(tt[gt], rt, Bt), Nt += jt(tt[gt], tt[gt + 1]), St.push({
+          x: kt,
+          width: Nt - kt
         })
       }
       return {
-        width: Wi,
-        height: ei + Xi.VERTICAL_PADDING,
-        sizes: Ri
+        width: Nt,
+        height: kt + it.VERTICAL_PADDING,
+        sizes: St
       }
     }
 
-    function ni(ii, ui, Ui, ei, Ri, Wi, mi) {
-      ui += gi(void 0, ii[0]);
-      for (let li = 0; li < ii.length; li++) {
-        const Gi = Vi(ii[li], ui, Ui, ei, Ri, Wi, mi);
-        ui += 0 === Gi ? 0 : Gi + gi(ii[li], ii[li + 1])
+    function mt(tt, rt, Bt, kt, St, Nt, gt) {
+      rt += jt(void 0, tt[0]);
+      for (let Lt = 0; Lt < tt.length; Lt++) {
+        const Yt = yt(tt[Lt], rt, Bt, kt, St, Nt, gt);
+        rt += 0 === Yt ? 0 : Yt + jt(tt[Lt], tt[Lt + 1])
       }
     }
 
-    function Vi(ii, ui, Ui, ei, Ri, Wi, mi, li) {
-      var Gi;
-      if ("icon" === ii.kind) {
-        var Ii;
-        const ei = Ui + Xi.VERTICAL_PADDING / 2,
-          li = null !== (Ii = ii.opacity) && void 0 !== Ii ? Ii : 1,
-          Gi = (0, Zi.f)(ii.icon);
-        var Si;
-        if (Gi) return Ei(Gi, ui, ei, ii.size, null !== (Si = ii.colour) && void 0 !== Si ? Si : "white", li, Ri), ii.size;
-        if ((0, Zi.n)(ii.icon, Wi.isItemName)) {
-          const Ui = Wi.rankIcon(ii.icon);
-          var Yi;
-          if (Ui) Ei(Ui, ui, ei, ii.size, null !== (Yi = ii.colour) && void 0 !== Yi ? Yi : "white", li, Ri);
-          return ii.size
+    function yt(tt, rt, Bt, kt, St, Nt, gt, Lt) {
+      var Yt;
+      if ("icon" === tt.kind) {
+        var Dt;
+        const kt = Bt + it.VERTICAL_PADDING / 2,
+          Lt = null !== (Dt = tt.opacity) && void 0 !== Dt ? Dt : 1,
+          Yt = (0, Mt.f)(tt.icon);
+        var xt;
+        if (Yt) return pt(Yt, rt, kt, tt.size, null !== (xt = tt.colour) && void 0 !== xt ? xt : "white", Lt, St), tt.size;
+        if ((0, Mt.k)(tt.icon, Nt.isItemName)) {
+          const Bt = Nt.rankIcon(tt.icon);
+          var Kt;
+          if (Bt) pt(Bt, rt, kt, tt.size, null !== (Kt = tt.colour) && void 0 !== Kt ? Kt : "white", Lt, St);
+          return tt.size
         }
-        const vi = Wi.iconImage(ii.icon);
-        return vi && mi.push({
-          image: vi,
-          x: ui,
-          y: ei,
-          size: ii.size,
-          opacity: li
-        }), ii.size
+        const dt = Nt.iconImage(tt.icon);
+        return dt && gt.push({
+          image: dt,
+          x: rt,
+          y: kt,
+          size: tt.size,
+          opacity: Lt
+        }), tt.size
       }
-      if ("bar" === ii.kind) return (0, Pi.r)(Ri, ii.bar, {
-        x: ui,
-        y: Ui + (ei - ii.height) / 2,
-        width: ii.width,
-        height: ii.height
-      }), ii.width;
-      if ("rank" === ii.kind) {
-        const mi = null !== li && void 0 !== li ? li : ki(ii, Ri, Wi);
-        return function(ii, ui, Ui, ei, Ri, Wi, mi) {
-          var li, Gi;
+      if ("bar" === tt.kind) return (0, nt.r)(St, tt.bar, {
+        x: rt,
+        y: Bt + (kt - tt.height) / 2,
+        width: tt.width,
+        height: tt.height
+      }), tt.width;
+      if ("rank" === tt.kind) {
+        const gt = null !== Lt && void 0 !== Lt ? Lt : ct(tt, St, Nt);
+        return function(tt, rt, Bt, kt, St, Nt, gt) {
+          var Lt, Yt;
           const {
-            rank: Ii
-          } = ii;
-          if (Ii.icon === vi.q) return void(0, Di.g)(Wi, ui, Ui, ei, Ri, ((ii, ui, Ui, ei, Ri, mi) => {
-            fi(Wi, ii, ui, Ui, ei, Ri, mi)
+            rank: Dt
+          } = tt;
+          if (Dt.icon === dt.m) return void(0, Ut.h)(Nt, rt, Bt, kt, St, ((tt, rt, Bt, kt, St, gt) => {
+            st(Nt, tt, rt, Bt, kt, St, gt)
           }));
-          Wi.fillStyle = Ii.mainRGB, Wi.fillRect(ui, Ui, ei, Ri);
-          const Si = mi.rankIcon(Ii.icon);
-          if (!Si) return;
-          const Pi = Qi / Si.height,
-            Zi = ui + (ei - Si.width * Pi) / 2,
-            Xi = Ui + (Ri - Qi) / 2;
-          fi(Wi, new Path2D(Si.path), Zi, Xi, Pi, (null === (li = Ii.nameTag) || void 0 === li ? void 0 : li.iconRGB) || "white", (null === (Gi = Ii.nameTag) || void 0 === Gi ? void 0 : Gi.iconShadowRGB) || "black")
-        }(ii, ui, Ui, mi, ei, Ri, Wi), mi
+          Nt.fillStyle = Dt.mainRGB, Nt.fillRect(rt, Bt, kt, St);
+          const xt = gt.rankIcon(Dt.icon);
+          if (!xt) return;
+          const nt = Wt / xt.height,
+            Mt = rt + (kt - xt.width * nt) / 2,
+            it = Bt + (St - Wt) / 2;
+          st(Nt, new Path2D(xt.path), Mt, it, nt, (null === (Lt = Dt.nameTag) || void 0 === Lt ? void 0 : Lt.iconRGB) || "white", (null === (Yt = Dt.nameTag) || void 0 === Yt ? void 0 : Yt.iconShadowRGB) || "black")
+        }(tt, rt, Bt, gt, kt, St, Nt), gt
       }
-      if (0 === ii.text.length) return 0;
-      const di = zi(ii);
-      Ri.font = di;
-      const si = null !== li && void 0 !== li ? li : Ri.measureText(ii.text).width;
-      return (0, Pi.C)(Ri, null !== (Gi = ii.opacity) && void 0 !== Gi ? Gi : 1, (() => {
-        var Wi;
-        ! function(ii, ui, Ui, ei, Ri, Wi) {
-          const mi = Xi.TEXT_SHADOW_WIDTH;
-          Wi.font = ei, Wi.fillStyle = "black";
-          for (const li of [-1, 1])
-            for (const ei of [-1, 1]) Wi.fillText(ii, ui + mi * li, Ui + mi * ei);
-          Wi.fillStyle = Ri, Wi.fillText(ii, ui, Ui)
-        }(ii.text, ui, Ui + ei - Xi.VERTICAL_PADDING + 5, di, null !== (Wi = ii.colour) && void 0 !== Wi ? Wi : "white", Ri)
-      })), si
+      if (0 === tt.text.length) return 0;
+      const Zt = ft(tt);
+      St.font = Zt;
+      const Xt = null !== Lt && void 0 !== Lt ? Lt : St.measureText(tt.text).width;
+      return (0, nt.B)(St, null !== (Yt = tt.opacity) && void 0 !== Yt ? Yt : 1, (() => {
+        var Nt;
+        ! function(tt, rt, Bt, kt, St, Nt) {
+          const gt = it.TEXT_SHADOW_WIDTH;
+          Nt.font = kt, Nt.fillStyle = "black";
+          for (const Lt of [-1, 1])
+            for (const kt of [-1, 1]) Nt.fillText(tt, rt + gt * Lt, Bt + gt * kt);
+          Nt.fillStyle = St, Nt.fillText(tt, rt, Bt)
+        }(tt.text, rt, Bt + kt - it.VERTICAL_PADDING + 5, Zt, null !== (Nt = tt.colour) && void 0 !== Nt ? Nt : "white", St)
+      })), Xt
     }
 
-    function Hi(ii, ui) {
+    function Ft(tt, rt) {
       for (const {
-          image: Ui,
-          x: ei,
-          y: Ri,
-          size: Wi,
-          opacity: mi
+          image: Bt,
+          x: kt,
+          y: St,
+          size: Nt,
+          opacity: gt
         }
-        of ii) ui.imageSmoothingEnabled = !1, (0, Pi.C)(ui, mi, (() => {
-        ui.drawImage(Ui, ei, Ri, Wi, Wi)
+        of tt) rt.imageSmoothingEnabled = !1, (0, nt.B)(rt, gt, (() => {
+        rt.drawImage(Bt, kt, St, Nt, Nt)
       }))
     }
 
-    function Ei(ii, ui, Ui, ei, Ri, Wi, mi) {
-      const li = ei / Math.max(ii.width, ii.height);
-      (0, Pi.C)(mi, Wi, (() => {
-        fi(mi, new Path2D(ii.path), ui + (ei - ii.width * li) / 2, Ui + (ei - ii.height * li) / 2, li, Ri, "black")
+    function pt(tt, rt, Bt, kt, St, Nt, gt) {
+      const Lt = kt / Math.max(tt.width, tt.height);
+      (0, nt.B)(gt, Nt, (() => {
+        st(gt, new Path2D(tt.path), rt + (kt - tt.width * Lt) / 2, Bt + (kt - tt.height * Lt) / 2, Lt, St, "black")
       }))
     }
 
-    function fi(ii, ui, Ui, ei, Ri, Wi, mi) {
-      const li = Xi.TEXT_SHADOW_WIDTH;
-      for (const Gi of [-1, 1])
-        for (const Wi of [-1, 1]) Ni(ii, ui, Ui + li * Gi, ei + li * Wi, Ri, mi);
-      Ni(ii, ui, Ui, ei, Ri, Wi)
+    function st(tt, rt, Bt, kt, St, Nt, gt) {
+      const Lt = it.TEXT_SHADOW_WIDTH;
+      for (const Yt of [-1, 1])
+        for (const Nt of [-1, 1]) Ct(tt, rt, Bt + Lt * Yt, kt + Lt * Nt, St, gt);
+      Ct(tt, rt, Bt, kt, St, Nt)
     }
 
-    function Ni(ii, ui, Ui, ei, Ri, Wi) {
-      ii.save(), ii.translate(Ui, ei), ii.scale(Ri, Ri), ii.fillStyle = Wi, ii.fill(ui), ii.restore()
+    function Ct(tt, rt, Bt, kt, St, Nt) {
+      tt.save(), tt.translate(Bt, kt), tt.scale(St, St), tt.fillStyle = Nt, tt.fill(rt), tt.restore()
     }
 
-    function yi(ii, ui, Ui) {
-      const ei = "object" === typeof ii && null !== ii ? ii : {},
-        Ri = function(ii, ui, Ui) {
-          if (!Array.isArray(ii) || 0 === ii.length) return [];
-          const ei = [{
+    function Vt(tt, rt, Bt) {
+      const kt = "object" === typeof tt && null !== tt ? tt : {},
+        St = function(tt, rt, Bt) {
+          if (!Array.isArray(tt) || 0 === tt.length) return [];
+          const kt = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const Wi of Ti(ii, Xi.DEFAULT_FONT_SIZE, Ui)) {
-            if ("text" !== Wi.kind) {
-              ei[ei.length - 1].items.push({
-                content: Wi,
+          for (const Nt of ht(tt, it.DEFAULT_FONT_SIZE, Bt)) {
+            if ("text" !== Nt.kind) {
+              kt[kt.length - 1].items.push({
+                content: Nt,
                 chars: 1,
                 size: {
                   x: 0,
@@ -1107,20 +1107,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === Wi.text.length) continue;
-            const ii = ei[ei.length - 1].items.reduce(((ii, ui) => ii + ("text" === ui.content.kind ? Gi(ui.content.text) : ui.chars)), 0);
-            Ii(Wi.text, ii).forEach(((ii, ui) => {
-              ui > 0 && ei.push({
+            if (0 === Nt.text.length) continue;
+            const tt = kt[kt.length - 1].items.reduce(((tt, rt) => tt + ("text" === rt.content.kind ? Yt(rt.content.text) : rt.chars)), 0);
+            Dt(Nt.text, tt).forEach(((tt, rt) => {
+              rt > 0 && kt.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), ii.length > 0 && ei[ei.length - 1].items.push({
+              }), tt.length > 0 && kt[kt.length - 1].items.push({
                 content: {
-                  ...Wi,
-                  text: ii
+                  ...Nt,
+                  text: tt
                 },
-                chars: ii.length,
+                chars: tt.length,
                 size: {
                   x: 0,
                   width: 0
@@ -1128,62 +1128,62 @@ export const modules = {
               })
             }))
           }
-          let Ri = Xi.VERTICAL_PADDING / 2;
-          for (const Wi of ei) {
-            if (0 === Wi.items.length) continue;
+          let St = it.VERTICAL_PADDING / 2;
+          for (const Nt of kt) {
+            if (0 === Nt.items.length) continue;
             const {
-              width: ii,
-              height: ei,
-              sizes: mi
-            } = ji(Wi.items.map((ii => ii.content)), ui, Ui);
-            Wi.items.forEach(((ii, ui) => {
-              ii.size = mi[ui]
-            })), Wi.width = ii, Wi.height = ei, Wi.y = Ri, Ri += ei + Xi.LINE_SPACING
+              width: tt,
+              height: kt,
+              sizes: gt
+            } = bt(Nt.items.map((tt => tt.content)), rt, Bt);
+            Nt.items.forEach(((tt, rt) => {
+              tt.size = gt[rt]
+            })), Nt.width = tt, Nt.height = kt, Nt.y = St, St += kt + it.LINE_SPACING
           }
-          return ei
-        }(ei.content, ui, Ui);
-      let Wi = 0,
-        mi = Xi.VERTICAL_PADDING,
-        li = 0;
-      for (const Gi of Ri) {
-        Wi = Math.max(Wi, Gi.width + 2 * Xi.HORIZONTAL_PADDING), mi += Gi.height + Xi.LINE_SPACING;
-        for (const ii of Gi.items) li += ii.chars
+          return kt
+        }(kt.content, rt, Bt);
+      let Nt = 0,
+        gt = it.VERTICAL_PADDING,
+        Lt = 0;
+      for (const Yt of St) {
+        Nt = Math.max(Nt, Yt.width + 2 * it.HORIZONTAL_PADDING), gt += Yt.height + it.LINE_SPACING;
+        for (const tt of Yt.items) Lt += tt.chars
       }
-      const vi = "string" === typeof ei.backgroundColor ? ei.backgroundColor : "#22283b";
+      const dt = "string" === typeof kt.backgroundColor ? kt.backgroundColor : "#22283b";
       return {
-        width: Wi,
-        height: mi,
-        chars: li,
-        draw: (ii, ui) => {
-          const ei = [];
-          if (ii.fillStyle = vi, ii.fillRect(0, 0, Wi, mi), null === ui)
-            for (const Wi of Ri) Wi.items.length > 0 && ni(Wi.items.map((ii => ii.content)), 0, Wi.y, Wi.height, ii, Ui, ei);
+        width: Nt,
+        height: gt,
+        chars: Lt,
+        draw: (tt, rt) => {
+          const kt = [];
+          if (tt.fillStyle = dt, tt.fillRect(0, 0, Nt, gt), null === rt)
+            for (const Nt of St) Nt.items.length > 0 && mt(Nt.items.map((tt => tt.content)), 0, Nt.y, Nt.height, tt, Bt, kt);
           else {
-            let Wi = 0;
-            for (const mi of Ri)
-              for (const Ri of mi.items) {
-                if (Wi >= ui) break;
-                Vi("text" === Ri.content.kind ? {
-                  ...Ri.content,
-                  text: Ri.content.text.substring(0, ui - Wi)
-                } : Ri.content, Ri.size.x, mi.y, mi.height, ii, Ui, ei, Ri.size.width), Wi += Ri.chars
+            let Nt = 0;
+            for (const gt of St)
+              for (const St of gt.items) {
+                if (Nt >= rt) break;
+                yt("text" === St.content.kind ? {
+                  ...St.content,
+                  text: St.content.text.substring(0, rt - Nt)
+                } : St.content, St.size.x, gt.y, gt.height, tt, Bt, kt, St.size.width), Nt += St.chars
               }
           }
-          Hi(ei, ii)
+          Ft(kt, tt)
         }
       }
     }
-    var Ki = Ui(8158),
-      ci = Ui(1545),
-      oi = Ui(2820);
-    const Fi = "#22283b",
-      xi = "#1a1e2d",
-      ai = 10,
-      Ai = 3,
-      Mi = 3;
-    var bi = Ui(2675),
-      Ji = Ui(41656);
-    const wi = [{
+    var Tt = Bt(8128),
+      ut = Bt(1525),
+      Jt = Bt(2796);
+    const At = "#22283b",
+      qt = "#1a1e2d",
+      zt = 10,
+      lt = 3,
+      ot = 3;
+    var et = Bt(2634),
+      Ht = Bt(41706);
+    const vt = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -1193,202 +1193,202 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      Bi = 64,
-      Li = 69;
+      It = 64,
+      Gt = 69;
 
-    function Ci(ii) {
-      return "object" !== typeof ii || null === ii || Array.isArray(ii) ? void 0 : ii
+    function Rt(tt) {
+      return "object" !== typeof tt || null === tt || Array.isArray(tt) ? void 0 : tt
     }
-    const iu = new Set(Ki.d);
+    const Et = new Set(Tt.c);
 
-    function uu(ii, ui) {
-      return "string" === typeof ii ? di(ii, ui) : ui
-    }
-
-    function Uu(ii) {
-      return uu(ii.width, Ai)
+    function tr(tt, rt) {
+      return "string" === typeof tt ? Zt(tt, rt) : rt
     }
 
-    function eu(ii, ui) {
-      var Ui;
-      const ei = null !== (Ui = ii.applyTo) && void 0 !== Ui ? Ui : "both";
-      return "both" === ei || ei === ui
+    function rr(tt) {
+      return tr(tt.width, lt)
     }
 
-    function Ru(ii) {
-      const ui = Uu(ii);
-      return "glow" === ii.style ? ui * Mi : Math.ceil(ui / 2) + 1
+    function Br(tt, rt) {
+      var Bt;
+      const kt = null !== (Bt = tt.applyTo) && void 0 !== Bt ? Bt : "both";
+      return "both" === kt || kt === rt
     }
 
-    function Wu(ii, ui, Ui) {
-      var ei, Ri;
-      const Wi = null !== (ei = Ci(ii.info)) && void 0 !== ei ? ei : {},
-        mi = "string" === typeof ii.name ? ii.name : "",
-        li = Wi.subtitle;
-      if (Array.isArray(Wi.content) && 0 === Wi.content.length && !(Array.isArray(li) && li.length > 0)) return null;
-      const Gi = "number" === typeof ii.hideNameSeed ? ii.hideNameSeed : null,
-        Ii = "" === mi || !0 === ii.mesh ? mi : (0, ci.e)(mi, !Ui.canSeeRealPlayerNames, Gi);
-      if (!Ii && !Wi.content) return null;
-      const Si = "string" === typeof ii.colour ? ii.colour : "default",
-        Di = Object.hasOwn(vi.t, Si) ? vi.t[Si] : void 0,
-        Zi = Wi.content ? Ti(Wi.content, Xi.DEFAULT_FONT_SIZE, Ui, Di) : [{
+    function kr(tt) {
+      const rt = rr(tt);
+      return "glow" === tt.style ? rt * ot : Math.ceil(rt / 2) + 1
+    }
+
+    function Sr(tt, rt, Bt) {
+      var kt, St;
+      const Nt = null !== (kt = Rt(tt.info)) && void 0 !== kt ? kt : {},
+        gt = "string" === typeof tt.name ? tt.name : "",
+        Lt = Nt.subtitle;
+      if (Array.isArray(Nt.content) && 0 === Nt.content.length && !(Array.isArray(Lt) && Lt.length > 0)) return null;
+      const Yt = "number" === typeof tt.hideNameSeed ? tt.hideNameSeed : null,
+        Dt = "" === gt || !0 === tt.mesh ? gt : (0, ut.c)(gt, !Bt.canSeeRealPlayerNames, Yt);
+      if (!Dt && !Nt.content) return null;
+      const xt = "string" === typeof tt.colour ? tt.colour : "default",
+        Ut = Object.hasOwn(dt.v, xt) ? dt.v[xt] : void 0,
+        Mt = Nt.content ? ht(Nt.content, it.DEFAULT_FONT_SIZE, Bt, Ut) : [{
           kind: "text",
-          text: Ii,
-          size: Xi.DEFAULT_FONT_SIZE,
-          colour: Di
+          text: Dt,
+          size: it.DEFAULT_FONT_SIZE,
+          colour: Ut
         }],
-        Qi = [],
-        zi = "boolean" === typeof ii.player ? ii.player : Array.isArray(ii.ranks),
-        Yi = zi ? (0, Ji.l)(Wi.backgroundColor) : null;
-      Yi && Qi.push({
+        Wt = [],
+        ft = "boolean" === typeof tt.player ? tt.player : Array.isArray(tt.ranks),
+        Kt = ft ? (0, Ht.i)(Nt.backgroundColor) : null;
+      Kt && Wt.push({
         kind: "rank",
-        rank: Yi
+        rank: Kt
       });
-      for (const vi of Array.isArray(ii.ranks) ? ii.ranks : []) {
-        const ii = Oi(vi);
-        null !== ii && void 0 !== ii && ii.nameTag && ii.visible && Qi.push({
+      for (const dt of Array.isArray(tt.ranks) ? tt.ranks : []) {
+        const tt = Qt(dt);
+        null !== tt && void 0 !== tt && tt.nameTag && tt.visible && Wt.push({
           kind: "rank",
-          rank: ii
+          rank: tt
         })
       }
-      Qi.push(...Zi);
-      const di = zi && "" !== mi ? Ui.socialBadge(mi) : null;
-      null !== di && Qi.push({
+      Wt.push(...Mt);
+      const Zt = ft && "" !== gt ? Bt.socialBadge(gt) : null;
+      null !== Zt && Wt.push({
         kind: "rank",
-        rank: bi.h[di]
-      }), "number" === typeof ii.jv && Qi.push({
+        rank: et.h[Zt]
+      }), "number" === typeof tt.ud && Wt.push({
         kind: "text",
-        text: ` ${ii.jv}m`,
-        size: Xi.DEFAULT_FONT_SIZE,
+        text: ` ${tt.ud}m`,
+        size: it.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const si = li ? Ti(li, Xi.DEFAULT_SUBTITLE_FONT_SIZE, Ui) : null,
-        ti = Ci(Wi.healthbar),
-        qi = Ci(Wi.border),
-        gi = Array.isArray(ii.effects) ? ii.effects.filter((ii => "string" === typeof ii && iu.has(ii))) : [],
-        ri = "number" === typeof ii.health ? Math.max(0, Math.min(1, ii.health)) : null,
-        ki = ji(Qi, ui, Ui),
-        Vi = ji(null !== si && void 0 !== si ? si : [], ui, Ui),
-        Ei = {
-          width: Xi.EFFECT_ICON_SIZE * gi.length,
-          height: gi.length > 0 ? Xi.EFFECT_ICON_SIZE : 0
+      const Xt = Lt ? ht(Lt, it.DEFAULT_SUBTITLE_FONT_SIZE, Bt) : null,
+        wt = Rt(Nt.healthbar),
+        Ot = Rt(Nt.border),
+        jt = Array.isArray(tt.effects) ? tt.effects.filter((tt => "string" === typeof tt && Et.has(tt))) : [],
+        Pt = "number" === typeof tt.health ? Math.max(0, Math.min(1, tt.health)) : null,
+        ct = bt(Wt, rt, Bt),
+        yt = bt(null !== Xt && void 0 !== Xt ? Xt : [], rt, Bt),
+        pt = {
+          width: it.EFFECT_ICON_SIZE * jt.length,
+          height: jt.length > 0 ? it.EFFECT_ICON_SIZE : 0
         },
-        fi = qi && eu(qi, "nametag") ? Ru(qi) : 0,
-        Ni = uu(null === ti || void 0 === ti ? void 0 : ti.height, ai),
-        yi = qi && eu(qi, "healthbar") ? Ru(qi) : 0,
-        Ki = "never" === (null !== (Ri = null === ti || void 0 === ti ? void 0 : ti.display) && void 0 !== Ri ? Ri : "onDamage") ? 0 : Ni + yi,
-        Ai = Math.max(Ei.height, fi),
-        Wu = Math.max(Xi.VERTICAL_PADDING, Ki, fi);
-      let mu = Math.max(ki.width, Vi.width, Ei.width);
-      if (qi) {
-        const ii = Ru(qi) + Xi.HORIZONTAL_PADDING / 2;
-        mu = Math.max(mu, Math.max(ki.width, Vi.width) + Xi.HORIZONTAL_PADDING + 2 * ii)
+        st = Ot && Br(Ot, "nametag") ? kr(Ot) : 0,
+        Ct = tr(null === wt || void 0 === wt ? void 0 : wt.height, zt),
+        Vt = Ot && Br(Ot, "healthbar") ? kr(Ot) : 0,
+        Tt = "never" === (null !== (St = null === wt || void 0 === wt ? void 0 : wt.display) && void 0 !== St ? St : "onDamage") ? 0 : Ct + Vt,
+        lt = Math.max(pt.height, st),
+        Sr = Math.max(it.VERTICAL_PADDING, Tt, st);
+      let Nr = Math.max(ct.width, yt.width, pt.width);
+      if (Ot) {
+        const tt = kr(Ot) + it.HORIZONTAL_PADDING / 2;
+        Nr = Math.max(Nr, Math.max(ct.width, yt.width) + it.HORIZONTAL_PADDING + 2 * tt)
       }
-      const lu = ki.height + Vi.height + Ai + Wu,
-        Gu = ki.width + Xi.HORIZONTAL_PADDING,
-        Iu = Vi.width + Xi.HORIZONTAL_PADDING,
-        vu = Math.max(Gu, Iu),
-        Su = (mu - vu) / 2,
-        Pu = Math.max(Ei.height, fi);
+      const gr = ct.height + yt.height + lt + Sr,
+        Lr = ct.width + it.HORIZONTAL_PADDING,
+        Yr = yt.width + it.HORIZONTAL_PADDING,
+        Dr = Math.max(Lr, Yr),
+        dr = (Nr - Dr) / 2,
+        xr = Math.max(pt.height, st);
       return {
-        width: mu,
-        height: lu,
-        draw: ii => {
-          const ui = [],
-            ei = {
-              x: Su,
-              y: Pu,
-              width: vu,
-              height: ki.height
+        width: Nr,
+        height: gr,
+        draw: tt => {
+          const rt = [],
+            kt = {
+              x: dr,
+              y: xr,
+              width: Dr,
+              height: ct.height
             };
-          if ((0, Pi.t)(ii, Wi.backgroundColor, ei, Fi), ni(Qi, (mu - Gu) / 2 + Xi.HORIZONTAL_PADDING / 2, Pu, ki.height, ii, Ui, ui), si) {
-            const ei = Pu + ki.height,
-              Ri = {
-                x: Su,
-                y: ei,
-                width: vu,
-                height: Vi.height
+          if ((0, nt.v)(tt, Nt.backgroundColor, kt, At), mt(Wt, (Nr - Lr) / 2 + it.HORIZONTAL_PADDING / 2, xr, ct.height, tt, Bt, rt), Xt) {
+            const kt = xr + ct.height,
+              St = {
+                x: dr,
+                y: kt,
+                width: Dr,
+                height: yt.height
               };
-            (0, Pi.t)(ii, Wi.subtitleBackgroundColor, Ri, xi), ni(si, (mu - Iu) / 2 + Xi.HORIZONTAL_PADDING / 2, ei, Vi.height, ii, Ui, ui)
+            (0, nt.v)(tt, Nt.subtitleBackgroundColor, St, qt), mt(Xt, (Nr - Yr) / 2 + it.HORIZONTAL_PADDING / 2, kt, yt.height, tt, Bt, rt)
           }
-          let Ri = null;
-          if (null !== ri) {
-            const ui = lu - Ni - yi;
-            null !== ti && void 0 !== ti && ti.backgroundColour && (ii.fillStyle = ti.backgroundColour, ii.fillRect(Su, ui, vu, Ni)), ii.fillStyle = function(ii, ui) {
-              const Ui = null === ii || void 0 === ii ? void 0 : ii.foregroundColour;
-              if ("string" === typeof Ui) return Ui;
-              const ei = [...Array.isArray(Ui) && Ui.length > 0 ? Ui : wi].sort(((ii, ui) => ii.healthFraction - ui.healthFraction)),
-                Ri = ei.find((ii => ui <= ii.healthFraction));
-              return (null !== Ri && void 0 !== Ri ? Ri : ei[ei.length - 1]).colour
-            }(ti, ri), ii.fillRect(Su, ui, Math.round(vu * ri), Ni), Ri = {
-              x: Su,
-              y: ui,
-              width: vu,
-              height: Ni
+          let St = null;
+          if (null !== Pt) {
+            const rt = gr - Ct - Vt;
+            null !== wt && void 0 !== wt && wt.backgroundColour && (tt.fillStyle = wt.backgroundColour, tt.fillRect(dr, rt, Dr, Ct)), tt.fillStyle = function(tt, rt) {
+              const Bt = null === tt || void 0 === tt ? void 0 : tt.foregroundColour;
+              if ("string" === typeof Bt) return Bt;
+              const kt = [...Array.isArray(Bt) && Bt.length > 0 ? Bt : vt].sort(((tt, rt) => tt.healthFraction - rt.healthFraction)),
+                St = kt.find((tt => rt <= tt.healthFraction));
+              return (null !== St && void 0 !== St ? St : kt[kt.length - 1]).colour
+            }(wt, Pt), tt.fillRect(dr, rt, Math.round(Dr * Pt), Ct), St = {
+              x: dr,
+              y: rt,
+              width: Dr,
+              height: Ct
             }
           }
-          if (qi) {
-            const ui = [];
-            eu(qi, "nametag") && ui.push({
-              x: Su,
-              y: Pu,
-              width: vu,
-              height: ki.height + (si ? Vi.height : 0)
-            }), Ri && eu(qi, "healthbar") && ui.push(Ri), ui.length > 0 && function(ii, ui, Ui) {
-              const ei = Uu(ui),
-                Ri = ei / 2,
-                Wi = ii => ii.width > 0 && ii.height > 0,
-                mi = Ui.map((ii => ({
-                  x: ii.x + Ri,
-                  y: ii.y + Ri,
-                  width: ii.width - ei,
-                  height: ii.height - ei
-                }))).filter(Wi);
-              if (0 === mi.length) return;
-              const li = ui => {
-                const Ui = ui.filter(Wi);
-                if (0 !== Ui.length) {
-                  ii.beginPath();
-                  for (const ui of Ui) ii.rect(ui.x, ui.y, ui.width, ui.height);
-                  ii.stroke()
+          if (Ot) {
+            const rt = [];
+            Br(Ot, "nametag") && rt.push({
+              x: dr,
+              y: xr,
+              width: Dr,
+              height: ct.height + (Xt ? yt.height : 0)
+            }), St && Br(Ot, "healthbar") && rt.push(St), rt.length > 0 && function(tt, rt, Bt) {
+              const kt = rr(rt),
+                St = kt / 2,
+                Nt = tt => tt.width > 0 && tt.height > 0,
+                gt = Bt.map((tt => ({
+                  x: tt.x + St,
+                  y: tt.y + St,
+                  width: tt.width - kt,
+                  height: tt.height - kt
+                }))).filter(Nt);
+              if (0 === gt.length) return;
+              const Lt = rt => {
+                const Bt = rt.filter(Nt);
+                if (0 !== Bt.length) {
+                  tt.beginPath();
+                  for (const rt of Bt) tt.rect(rt.x, rt.y, rt.width, rt.height);
+                  tt.stroke()
                 }
               };
-              if (ii.save(), (0, Pi.y)(ii, "strokeStyle", (0, Pi.o)(ii, ui.colour, (0, Pi.h)(mi), "black"), "black"), ii.lineWidth = ei, ii.lineJoin = "round", "glow" === ui.style) {
-                var Gi;
-                (0, Pi.y)(ii, "shadowColor", null !== (Gi = (0, oi.g)(ui.colour)) && void 0 !== Gi ? Gi : "black", "black"), ii.shadowBlur = ei * Mi, li(mi), li(mi)
-              } else if ("double" === ui.style) {
-                li(mi);
-                const ii = ei + 2;
-                li(mi.map((ui => ({
-                  x: ui.x + ii,
-                  y: ui.y + ii,
-                  width: ui.width - 2 * ii,
-                  height: ui.height - 2 * ii
+              if (tt.save(), (0, nt.A)(tt, "strokeStyle", (0, nt.l)(tt, rt.colour, (0, nt.g)(gt), "black"), "black"), tt.lineWidth = kt, tt.lineJoin = "round", "glow" === rt.style) {
+                var Yt;
+                (0, nt.A)(tt, "shadowColor", null !== (Yt = (0, Jt.i)(rt.colour)) && void 0 !== Yt ? Yt : "black", "black"), tt.shadowBlur = kt * ot, Lt(gt), Lt(gt)
+              } else if ("double" === rt.style) {
+                Lt(gt);
+                const tt = kt + 2;
+                Lt(gt.map((rt => ({
+                  x: rt.x + tt,
+                  y: rt.y + tt,
+                  width: rt.width - 2 * tt,
+                  height: rt.height - 2 * tt
                 }))))
-              } else li(mi);
-              ii.restore()
-            }(ii, qi, ui)
+              } else Lt(gt);
+              tt.restore()
+            }(tt, Ot, rt)
           }
-          Hi(ui, ii);
-          for (let Wi = 0; Wi < gi.length; Wi++) {
-            const ui = Ui.effectImage(gi[Wi]);
-            ui && (ii.imageSmoothingEnabled = !1, ii.drawImage(ui, 5 + Li * Wi, 5, Bi, Bi))
+          Ft(rt, tt);
+          for (let Nt = 0; Nt < jt.length; Nt++) {
+            const rt = Bt.effectImage(jt[Nt]);
+            rt && (tt.imageSmoothingEnabled = !1, tt.drawImage(rt, 5 + Gt * Nt, 5, It, It))
           }
         }
       }
     }
-    var mu = Ui(764);
+    var Nr = Bt(778);
 
-    function lu(ii) {
-      const ui = /(\d*\.?\d+)px/.exec(ii);
-      return ui ? Number(ui[1]) : null
+    function gr(tt) {
+      const rt = /(\d*\.?\d+)px/.exec(tt);
+      return rt ? Number(rt[1]) : null
     }
 
-    function Gu(ii) {
-      return ii.split(/[\s,]+/).pop()
+    function Lr(tt) {
+      return tt.split(/[\s,]+/).pop()
     }
-    let Iu = !1;
-    const vu = {
+    let Yr = !1;
+    const Dr = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -1399,366 +1399,366 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(ii, ui, ei, Ri, Wi, mi) {
-          if (Wi <= 0 || mi <= 0 || this.fontSize <= 0) return {
+        drawText: function(tt, rt, kt, St, Nt, gt) {
+          if (Nt <= 0 || gt <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: li,
-            fontVariant: Gi,
-            fontWeight: Ii,
-            fontSize: vi,
-            font: Si
-          } = this, Pi = [li, Gi, Ii, `${vi}px`, Si].filter(Boolean).join(" "), Di = [
-            [Ii, `${vi}px`, Gu(Si)].filter(Boolean).join(" "), `${vi}px sans-serif`
-          ], Zi = ii.font, Xi = function(ii, ui, Ui) {
-            for (const ei of ui) {
-              ii.font = ei;
-              const ui = lu(ii.font),
-                Ri = Gu(ei);
-              if (null !== ui && Math.abs(ui - Ui) <= .5 && ii.font.toLowerCase().includes(Ri.toLowerCase())) return ei
+            fontStyle: Lt,
+            fontVariant: Yt,
+            fontWeight: Dt,
+            fontSize: dt,
+            font: xt
+          } = this, nt = [Lt, Yt, Dt, `${dt}px`, xt].filter(Boolean).join(" "), Ut = [
+            [Dt, `${dt}px`, Lr(xt)].filter(Boolean).join(" "), `${dt}px sans-serif`
+          ], Mt = tt.font, it = function(tt, rt, Bt) {
+            for (const kt of rt) {
+              tt.font = kt;
+              const rt = gr(tt.font),
+                St = Lr(kt);
+              if (null !== rt && Math.abs(rt - Bt) <= .5 && tt.font.toLowerCase().includes(St.toLowerCase())) return kt
             }
             return null
-          }(ii, [Pi, ...Di], vi);
-          Xi !== Pi && function(ii, ui, ei) {
-            Iu || (Iu = !0, Promise.resolve().then((() => Ui(1612))).then((Ui => {
+          }(tt, [nt, ...Ut], dt);
+          it !== nt && function(tt, rt, kt) {
+            Yr || (Yr = !0, Promise.resolve().then((() => Bt(1595))).then((Bt => {
               let {
-                rY: Ri
-              } = Ui;
-              Ri(new Error("A canvas didn't take canvasTxt's font"), {
-                font: ii,
-                OS: ui,
-                drawnWith: null !== ei && void 0 !== ei ? ei : "the kept font, scaled"
+                sK: St
+              } = Bt;
+              St(new Error("A canvas didn't take canvasTxt's font"), {
+                font: tt,
+                Vx: rt,
+                drawnWith: null !== kt && void 0 !== kt ? kt : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(Pi, Zi, Xi);
-          const Qi = lu(ii.font);
-          if (null === Xi && null !== Qi && Qi > 0) {
-            const Ui = vi / Qi;
-            ii.save();
+          }(nt, Mt, it);
+          const Wt = gr(tt.font);
+          if (null === it && null !== Wt && Wt > 0) {
+            const Bt = dt / Wt;
+            tt.save();
             try {
-              return ii.scale(Ui, Ui), {
-                height: this.drawLines(ii, ui, ei / Ui, Ri / Ui, Wi / Ui, mi / Ui, Qi).height * Ui
+              return tt.scale(Bt, Bt), {
+                height: this.drawLines(tt, rt, kt / Bt, St / Bt, Nt / Bt, gt / Bt, Wt).height * Bt
               }
             } finally {
-              ii.restore()
+              tt.restore()
             }
           }
-          return this.drawLines(ii, ui, ei, Ri, Wi, mi, vi)
+          return this.drawLines(tt, rt, kt, St, Nt, gt, dt)
         },
-        drawLines: function(ii, ui, Ui, ei, Ri, Wi, mi) {
-          const li = Ui + Ri,
-            Gi = ei + Wi;
-          let Ii, vi = ei + Wi / 2 + mi / 2;
-          "right" === this.align ? (Ii = li, ii.textAlign = "right") : "left" === this.align ? (Ii = Ui, ii.textAlign = "left") : (Ii = Ui + Ri / 2, ii.textAlign = "center");
-          for (const Yi of ui) {
-            ii.measureText(Yi).width >= Ri && (ui = ui.replace(Yi, ""))
+        drawLines: function(tt, rt, Bt, kt, St, Nt, gt) {
+          const Lt = Bt + St,
+            Yt = kt + Nt;
+          let Dt, dt = kt + Nt / 2 + gt / 2;
+          "right" === this.align ? (Dt = Lt, tt.textAlign = "right") : "left" === this.align ? (Dt = Bt, tt.textAlign = "left") : (Dt = Bt + St / 2, tt.textAlign = "center");
+          for (const Kt of rt) {
+            tt.measureText(Kt).width >= St && (rt = rt.replace(Kt, ""))
           }
-          ui = (0, mu.S)(ui);
-          const Si = [],
-            Pi = ui.split("\n"),
-            Di = this.justify ? ii.measureText("\u200a").width : 0;
-          Pi.forEach((ui => {
-            let Ui = ii.measureText(ui).width;
-            if (Ui <= Ri) Si.push(ui);
+          rt = (0, Nr.N)(rt);
+          const xt = [],
+            nt = rt.split("\n"),
+            Ut = this.justify ? tt.measureText("\u200a").width : 0;
+          nt.forEach((rt => {
+            let Bt = tt.measureText(rt).width;
+            if (Bt <= St) xt.push(rt);
             else {
-              let ei = ui;
-              const Wi = Ri;
-              let mi, li, Gi;
-              for (Ui = ii.measureText(ei).width; Ui > Wi;) {
-                for (mi = 0, li = 0, Gi = ""; li < Wi;) mi++, Gi = ei.substr(0, mi), li = ii.measureText(Gi).width;
-                mi--, Gi = Gi.substr(0, mi);
-                const ui = mi;
-                if (" " !== ei.substr(mi, 1)) {
+              let kt = rt;
+              const Nt = St;
+              let gt, Lt, Yt;
+              for (Bt = tt.measureText(kt).width; Bt > Nt;) {
+                for (gt = 0, Lt = 0, Yt = ""; Lt < Nt;) gt++, Yt = kt.substr(0, gt), Lt = tt.measureText(Yt).width;
+                gt--, Yt = Yt.substr(0, gt);
+                const rt = gt;
+                if (" " !== kt.substr(gt, 1)) {
                   for (;
-                    " " !== ei.substr(mi, 1) && 0 !== mi;) mi--;
-                  0 === mi && (mi = ui), Gi = ei.substr(0, mi)
+                    " " !== kt.substr(gt, 1) && 0 !== gt;) gt--;
+                  0 === gt && (gt = rt), Yt = kt.substr(0, gt)
                 }
-                Gi = this.justify ? this.justifyLine(ii, Gi, Di, "\u200a", Ri) : Gi, ei = ei.substr(mi), Ui = ii.measureText(ei).width, Si.push(Gi)
+                Yt = this.justify ? this.justifyLine(tt, Yt, Ut, "\u200a", St) : Yt, kt = kt.substr(gt), Bt = tt.measureText(kt).width, xt.push(Yt)
               }
-              Ui > 0 && Si.push(ei)
+              Bt > 0 && xt.push(kt)
             }
           }));
-          const Zi = this.lineHeight ? this.lineHeight : this.getTextHeight(ii, ui),
-            Xi = Zi * (Si.length - 1),
-            Qi = Xi / 2;
-          let zi = ei;
-          "top" === this.vAlign ? vi = ei + mi : "bottom" === this.vAlign ? (vi = Gi - Xi, zi = Gi) : (zi = ei + Wi / 2, vi -= Qi), Si.forEach((ui => {
-            ui = ui.trim(), ii.fillText(ui, Ii, vi), vi += Zi
-          })), this.debug && (ii.lineWidth = 3, ii.strokeStyle = "#00909e", ii.strokeRect(Ui, ei, Ri, Wi), ii.lineWidth = 2, ii.strokeStyle = "#f6d743", ii.beginPath(), ii.moveTo(Ii, ei), ii.lineTo(Ii, Gi), ii.stroke(), ii.strokeStyle = "#ff6363", ii.beginPath(), ii.moveTo(Ui, zi), ii.lineTo(li, zi), ii.stroke());
+          const Mt = this.lineHeight ? this.lineHeight : this.getTextHeight(tt, rt),
+            it = Mt * (xt.length - 1),
+            Wt = it / 2;
+          let ft = kt;
+          "top" === this.vAlign ? dt = kt + gt : "bottom" === this.vAlign ? (dt = Yt - it, ft = Yt) : (ft = kt + Nt / 2, dt -= Wt), xt.forEach((rt => {
+            rt = rt.trim(), tt.fillText(rt, Dt, dt), dt += Mt
+          })), this.debug && (tt.lineWidth = 3, tt.strokeStyle = "#00909e", tt.strokeRect(Bt, kt, St, Nt), tt.lineWidth = 2, tt.strokeStyle = "#f6d743", tt.beginPath(), tt.moveTo(Dt, kt), tt.lineTo(Dt, Yt), tt.stroke(), tt.strokeStyle = "#ff6363", tt.beginPath(), tt.moveTo(Bt, ft), tt.lineTo(Lt, ft), tt.stroke());
           return {
-            height: Xi + Zi
+            height: it + Mt
           }
         },
-        getTextHeight: function(ii, ui) {
-          const Ui = ii.textBaseline;
-          ii.textBaseline = "bottom";
+        getTextHeight: function(tt, rt) {
+          const Bt = tt.textBaseline;
+          tt.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: ei
-          } = ii.measureText(ui);
-          return ii.textBaseline = Ui, ei
+            actualBoundingBoxAscent: kt
+          } = tt.measureText(rt);
+          return tt.textBaseline = Bt, kt
         },
-        justifyLine: function(ii, ui, Ui, ei, Ri) {
-          const Wi = ui.trim(),
-            mi = ii.measureText(Wi).width,
-            li = Wi.split(/\s+/).length - 1,
-            Gi = Math.floor((Ri - mi) / Ui);
-          if (li <= 0 || Gi <= 0) return Wi;
-          const Ii = Math.floor(Gi / li);
-          let vi = Gi - li * Ii,
-            Si = [];
-          for (let Pi = 0; Pi < Ii; Pi++) Si.push(ei);
-          Si = Si.join("");
-          return Wi.replace(/\s+/g, (ii => {
-            const ui = vi > 0 ? Si + ei : Si;
-            return vi--, ii + ui
+        justifyLine: function(tt, rt, Bt, kt, St) {
+          const Nt = rt.trim(),
+            gt = tt.measureText(Nt).width,
+            Lt = Nt.split(/\s+/).length - 1,
+            Yt = Math.floor((St - gt) / Bt);
+          if (Lt <= 0 || Yt <= 0) return Nt;
+          const Dt = Math.floor(Yt / Lt);
+          let dt = Yt - Lt * Dt,
+            xt = [];
+          for (let nt = 0; nt < Dt; nt++) xt.push(kt);
+          xt = xt.join("");
+          return Nt.replace(/\s+/g, (tt => {
+            const rt = dt > 0 ? xt + kt : xt;
+            return dt--, tt + rt
           }))
         }
       },
-      Su = 256,
-      Pu = 1024,
-      Du = {
+      dr = 256,
+      xr = 1024,
+      nr = {
         width: 1,
         height: 7 / 8
       };
-    var Zu = Ui(7992);
-    const Xu = {
+    var Ur = Bt(7972);
+    const Mr = {
       leaderboard: ""
     };
-    var Qu = Ui(41715),
-      zu = Ui(41621);
-    const Yu = 2048,
-      du = 256,
-      su = 10,
-      Ou = 4,
-      tu = 65536,
-      Tu = new TextDecoder;
-    let qu = Qu.o,
-      hu = -1;
-    const gu = new Map,
-      ru = new Map;
-    let ku = 0;
-    const ju = new TextEncoder;
+    var ir = Bt(41770),
+      Wr = Bt(41681);
+    const fr = 2048,
+      Kr = 256,
+      Zr = 10,
+      Xr = 4,
+      Qr = 65536,
+      wr = new TextDecoder;
+    let hr = ir.v,
+      Or = -1;
+    const jr = new Map,
+      Pr = new Map;
+    let cr = 0;
+    const br = new TextEncoder;
 
-    function nu(ii, ui) {
-      const Ui = ju.encode(JSON.stringify(ui)),
-        ei = new Uint8Array(Ui.length + 1);
-      return ei[0] = ii, ei.set(Ui, 1), ei
+    function mr(tt, rt) {
+      const Bt = br.encode(JSON.stringify(rt)),
+        kt = new Uint8Array(Bt.length + 1);
+      return kt[0] = tt, kt.set(Bt, 1), kt
     }
-    const Vu = {
+    const yr = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        jv: null,
+        ud: null,
         hideNameSeed: null
       },
-      Hu = [nu(zu.b.Nametag, Vu), nu(zu.b.Nametag, {
-        ...Vu,
+      Fr = [mr(Wr.e.Nametag, yr), mr(Wr.e.Nametag, {
+        ...yr,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), nu(zu.b.MultilineText, {
+      }), mr(Wr.e.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...ei.c.map(((ii, ui) => nu(zu.b.Board, {
+      }), ...kt.e.map(((tt, rt) => mr(Wr.e.Board, {
         shared: {
           text: "Ag",
-          textSize: ui
+          textSize: rt
         },
         w: 0,
         h: 0
       })))];
 
-    function Eu(ii) {
-      Qu.g.load().then((() => {
-        if (ii()) return;
-        const ui = "undefined" === typeof document ? (0, mi.h)(1, 1, {
+    function pr(tt) {
+      ir.l.load().then((() => {
+        if (tt()) return;
+        const rt = "undefined" === typeof document ? (0, gt.h)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var Ui;
-        ui && (Ui = ui.canvas, Hu.map((ii => xu(ii, Ui))))
+        var Bt;
+        rt && (Bt = rt.canvas, Fr.map((tt => Ar(tt, Bt))))
       }))
     }
-    let fu = Qu.r;
+    let ar = ir.B;
 
-    function Nu() {
-      gu.clear(), ru.clear()
+    function sr() {
+      jr.clear(), Pr.clear()
     }
 
-    function yu(ii, ui) {
-      const Ui = ii.get(ui);
-      return void 0 !== Ui && (ii.delete(ui), ii.set(ui, Ui)), Ui
+    function Cr(tt, rt) {
+      const Bt = tt.get(rt);
+      return void 0 !== Bt && (tt.delete(rt), tt.set(rt, Bt)), Bt
     }
 
-    function Ku(ii, ui, Ui) {
-      ii.set(ui, Ui), ii.size > du && ii.delete(ii.keys().next().value)
+    function Vr(tt, rt, Bt) {
+      tt.set(rt, Bt), tt.size > Kr && tt.delete(tt.keys().next().value)
     }
 
-    function cu(ii, ui, Ui) {
-      if (ii === zu.b.Nametag) {
-        let ii = yu(gu, ui);
-        return void 0 === ii && (ii = Wu(JSON.parse(ui), Ui, qu), Ku(gu, ui, ii)), ii
+    function Tr(tt, rt, Bt) {
+      if (tt === Wr.e.Nametag) {
+        let tt = Cr(jr, rt);
+        return void 0 === tt && (tt = Sr(JSON.parse(rt), Bt, hr), Vr(jr, rt, tt)), tt
       }
-      if (ii === zu.b.MultilineText) {
-        var Ri;
-        const ii = JSON.parse(ui),
-          ei = JSON.stringify(null !== (Ri = ii.box) && void 0 !== Ri ? Ri : null),
-          Wi = "number" === typeof ii.shown ? ii.shown : null;
-        let mi = yu(ru, ei);
-        void 0 === mi && (mi = yi(ii.box, Ui, qu), Ku(ru, ei, mi));
-        const li = null === Wi ? null : Math.min(Math.max(0, Math.floor(Wi)), mi.chars),
-          Gi = mi;
+      if (tt === Wr.e.MultilineText) {
+        var St;
+        const tt = JSON.parse(rt),
+          kt = JSON.stringify(null !== (St = tt.box) && void 0 !== St ? St : null),
+          Nt = "number" === typeof tt.shown ? tt.shown : null;
+        let gt = Cr(Pr, kt);
+        void 0 === gt && (gt = Vt(tt.box, Bt, hr), Vr(Pr, kt, gt));
+        const Lt = null === Nt ? null : Math.min(Math.max(0, Math.floor(Nt)), gt.chars),
+          Yt = gt;
         return {
-          width: Gi.width,
-          height: Gi.height,
-          draw: ii => {
-            Gi.draw(ii, li)
+          width: Yt.width,
+          height: Yt.height,
+          draw: tt => {
+            Yt.draw(tt, Lt)
           }
         }
       }
-      if (ii === zu.b.Board) return function(ii, ui) {
-        var Ui;
-        if (!ui.canSeePlayerWrittenText) return null;
+      if (tt === Wr.e.Board) return function(tt, rt) {
+        var Bt;
+        if (!rt.canSeePlayerWrittenText) return null;
         const {
-          shared: Ri,
-          w: Wi = 0,
-          h: mi = 0
-        } = ii, li = !Wi;
-        let Gi;
-        if (li) {
-          var Ii, vi;
-          Gi = null !== (Ii = null === Ri || void 0 === Ri || null === (vi = Ri.text) || void 0 === vi ? void 0 : vi.toString()) && void 0 !== Ii ? Ii : ""
+          shared: St,
+          w: Nt = 0,
+          h: gt = 0
+        } = tt, Lt = !Nt;
+        let Yt;
+        if (Lt) {
+          var Dt, dt;
+          Yt = null !== (Dt = null === St || void 0 === St || null === (dt = St.text) || void 0 === dt ? void 0 : dt.toString()) && void 0 !== Dt ? Dt : ""
         } else {
-          if ("string" !== typeof(null === Ri || void 0 === Ri ? void 0 : Ri.text)) return null;
-          Gi = Ri.text
+          if ("string" !== typeof(null === St || void 0 === St ? void 0 : St.text)) return null;
+          Yt = St.text
         }
-        if ("" === Gi.trim()) return null;
-        const Si = null !== (Ui = null === Ri || void 0 === Ri ? void 0 : Ri.textSize) && void 0 !== Ui ? Ui : 0,
-          Pi = ei.c[Si].ingameFontSize;
-        let Di = Du,
-          Zi = Su;
-        li || (Gi = (0, ei.r)(Gi, Si, Wi, mi), Di = (0, ei.v)(Wi, mi), Zi = Math.min(Su, Pu / Math.max(Di.width, Di.height)));
-        const Xi = Math.round(Zi * Di.width),
-          Qi = Math.round(Zi * Di.height),
-          zi = Zi / Su;
+        if ("" === Yt.trim()) return null;
+        const xt = null !== (Bt = null === St || void 0 === St ? void 0 : St.textSize) && void 0 !== Bt ? Bt : 0,
+          nt = kt.e[xt].ingameFontSize;
+        let Ut = nr,
+          Mt = dr;
+        Lt || (Yt = (0, kt.k)(Yt, xt, Nt, gt), Ut = (0, kt.p)(Nt, gt), Mt = Math.min(dr, xr / Math.max(Ut.width, Ut.height)));
+        const it = Math.round(Mt * Ut.width),
+          Wt = Math.round(Mt * Ut.height),
+          ft = Mt / dr;
         return {
-          width: Xi,
-          height: Qi,
-          draw: ii => {
-            vu.fontSize = Pi * zi, vu.fontWeight = "bold", vu.font = "'Jetbrains Mono', monospace", vu.drawText(ii, Gi, 0, (-10 - 7 * Si) * zi, Xi, Qi)
+          width: it,
+          height: Wt,
+          draw: tt => {
+            Dr.fontSize = nt * ft, Dr.fontWeight = "bold", Dr.font = "'Jetbrains Mono', monospace", Dr.drawText(tt, Yt, 0, (-10 - 7 * xt) * ft, it, Wt)
           }
         }
-      }(JSON.parse(ui), qu);
-      if (ii === zu.b.Leaderboard) return function(ii, ui, Ui) {
-        var ei;
-        const Ri = (0, Zu.n)(ii.opts, Xu),
-          Wi = (0, Zu.i)(Ri, Ui),
-          mi = {
-            top: (0, Zu.j)(Ri, (0, Zu.q)(ii.top)),
-            around: null !== (ei = ii.around) && void 0 !== ei ? ei : null,
-            showPlayerText: ui.canSeePlayerWrittenText,
-            localPlayerDbId: ui.localPlayerDbId
+      }(JSON.parse(rt), hr);
+      if (tt === Wr.e.Leaderboard) return function(tt, rt, Bt) {
+        var kt;
+        const St = (0, Ur.m)(tt.opts, Mr),
+          Nt = (0, Ur.h)(St, Bt),
+          gt = {
+            top: (0, Ur.k)(St, (0, Ur.q)(tt.top)),
+            around: null !== (kt = tt.around) && void 0 !== kt ? kt : null,
+            showPlayerText: rt.canSeePlayerWrittenText,
+            localPlayerDbId: rt.localPlayerDbId
           };
         return {
-          width: Wi.pixelWidth,
-          height: Wi.pixelHeight,
-          draw: ii => {
+          width: Nt.pixelWidth,
+          height: Nt.pixelHeight,
+          draw: tt => {
             const {
-              a: ui,
-              d: Ui
-            } = ii.getTransform();
-            (0, Zu.e)(ii, Math.round(Wi.pixelWidth * ui), Math.round(Wi.pixelHeight * Ui), Wi, Ri, mi)
+              a: rt,
+              d: Bt
+            } = tt.getTransform();
+            (0, Ur.d)(tt, Math.round(Nt.pixelWidth * rt), Math.round(Nt.pixelHeight * Bt), Nt, St, gt)
           }
         }
-      }(JSON.parse(ui), qu, Yu);
-      throw new Error(`unknown text plane kind ${ii}`)
+      }(JSON.parse(rt), hr, fr);
+      throw new Error(`unknown text plane kind ${tt}`)
     }
 
-    function ou(ii, ui) {
-      ku < su && (ku++, console.warn(`[bloxd-wasm-client] ${ii}`, ui))
+    function ur(tt, rt) {
+      cr < Zr && (cr++, console.warn(`[bloxd-wasm-client] ${tt}`, rt))
     }
-    const Fu = 2 ** Math.floor(Math.log2(Yu));
+    const Jr = 2 ** Math.floor(Math.log2(fr));
 
-    function xu(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        ei = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function Ar(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        kt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (ii.length < 2) return [0, 0];
-        const Gi = (0, mi.e)(ui);
-        if (!Gi) return [0, 0];
-        const Ii = fu();
-        Ii !== hu && (hu = Ii, Nu());
-        const [vi] = ii, Si = Tu.decode(ii.subarray(1));
-        vi !== zu.b.Board && vi !== zu.b.Leaderboard || (qu.boardDrawn(Si, vi === zu.b.Leaderboard), qu.canSeePlayerWrittenText && qu.glyphsShown(Si));
-        const Pi = vi === zu.b.Leaderboard && (0, Wi.q)("boards") ? performance.now() : null;
-        let Di;
-        Gi.save();
+        if (tt.length < 2) return [0, 0];
+        const Yt = (0, gt.d)(rt);
+        if (!Yt) return [0, 0];
+        const Dt = ar();
+        Dt !== Or && (Or = Dt, sr());
+        const [dt] = tt, xt = wr.decode(tt.subarray(1));
+        dt !== Wr.e.Board && dt !== Wr.e.Leaderboard || (hr.boardDrawn(xt, dt === Wr.e.Leaderboard), hr.canSeePlayerWrittenText && hr.glyphsShown(xt));
+        const nt = dt === Wr.e.Leaderboard && (0, Nt.p)("boards") ? performance.now() : null;
+        let Ut;
+        Yt.save();
         try {
-          Di = cu(vi, Si, Gi)
+          Ut = Tr(dt, xt, Yt)
         } finally {
-          Gi.restore()
+          Yt.restore()
         }
-        if (null === Di || !(Di.width > 0 && Di.height > 0)) return [0, 0];
-        const Zi = Math.min(1, Yu / Di.width, Yu / Di.height),
-          Xi = ii => ei ? function(ii) {
-            const ui = 2 ** Math.ceil(Math.log2(ii));
-            return Math.min(Fu, ui - ii > ii - ui / 2 ? ui / 2 : ui)
-          }(ii) : Math.min(Yu, Math.ceil(ii * Zi)),
-          [Qi, zi] = [Xi(Di.width), Xi(Di.height)];
-        ! function(ii, ui, Ui, ei, Ri) {
-          const Wi = Math.max(ii.width, Ui),
-            mi = Math.max(ii.height, ei),
-            li = Ri || Wi * mi > Math.max(Ou * Ui * ei, tu),
-            [Gi, Ii] = li ? [Ui, ei] : [Wi, mi];
-          Gi === ii.width && Ii === ii.height ? ui.clearRect(0, 0, Gi, Ii) : (ii.width = Gi, ii.height = Ii)
-        }(ui, Gi, Qi, zi, Ui), Gi.save();
+        if (null === Ut || !(Ut.width > 0 && Ut.height > 0)) return [0, 0];
+        const Mt = Math.min(1, fr / Ut.width, fr / Ut.height),
+          it = tt => kt ? function(tt) {
+            const rt = 2 ** Math.ceil(Math.log2(tt));
+            return Math.min(Jr, rt - tt > tt - rt / 2 ? rt / 2 : rt)
+          }(tt) : Math.min(fr, Math.ceil(tt * Mt)),
+          [Wt, ft] = [it(Ut.width), it(Ut.height)];
+        ! function(tt, rt, Bt, kt, St) {
+          const Nt = Math.max(tt.width, Bt),
+            gt = Math.max(tt.height, kt),
+            Lt = St || Nt * gt > Math.max(Xr * Bt * kt, Qr),
+            [Yt, Dt] = Lt ? [Bt, kt] : [Nt, gt];
+          Yt === tt.width && Dt === tt.height ? rt.clearRect(0, 0, Yt, Dt) : (tt.width = Yt, tt.height = Dt)
+        }(rt, Yt, Wt, ft, Bt), Yt.save();
         try {
-          const [ii, ui] = ei ? [Qi / Di.width, zi / Di.height] : [Zi, Zi];
-          1 === ii && 1 === ui || Gi.scale(ii, ui), Di.draw(Gi)
+          const [tt, rt] = kt ? [Wt / Ut.width, ft / Ut.height] : [Mt, Mt];
+          1 === tt && 1 === rt || Yt.scale(tt, rt), Ut.draw(Yt)
         } finally {
-          Gi.restore()
+          Yt.restore()
         }
-        if (null !== Pi) try {
-          (0, Ri.o)(Si, Qi, zi, performance.now() - Pi)
-        } catch (li) {
-          ou("could not count a leaderboard raster", li)
+        if (null !== nt) try {
+          (0, St.o)(xt, Wt, ft, performance.now() - nt)
+        } catch (Lt) {
+          ur("could not count a leaderboard raster", Lt)
         }
-        return [Qi, zi]
-      } catch (li) {
-        ou("could not raster a text plane", li);
+        return [Wt, ft]
+      } catch (Lt) {
+        ur("could not raster a text plane", Lt);
         try {
-          ui.width = 1
+          rt.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  9990: (ii, ui, Ui) => {
-    function ei(ii) {
-      let ui = Wi[ii];
-      const Ui = ii.split(" ");
-      if (Ui.splice(Ui.length - 2, 2), Ui.length > 0) {
-        const ii = Ui.join(" "),
-          ei = Ri[ii];
-        ei && (ui = ei)
+  9987: (tt, rt, Bt) => {
+    function kt(tt) {
+      let rt = Nt[tt];
+      const Bt = tt.split(" ");
+      if (Bt.splice(Bt.length - 2, 2), Bt.length > 0) {
+        const tt = Bt.join(" "),
+          kt = St[tt];
+        kt && (rt = kt)
       }
-      return ui
+      return rt
     }
-    Ui.d(ui, {
-      d: () => Wi,
-      f: () => ei
+    Bt.d(rt, {
+      e: () => Nt,
+      g: () => kt
     });
-    const Ri = {
+    const St = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1776,7 +1776,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      Wi = {
+      Nt = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1784,25 +1784,25 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41708: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      B: () => zi,
-      F: () => Yi,
-      J: () => Oi,
-      c: () => Ri,
-      e: () => Zi,
-      i: () => mi,
-      k: () => Xi,
-      o: () => si,
-      r: () => Pi,
-      s: () => ti,
-      u: () => Wi,
-      v: () => vi,
-      w: () => Si,
-      x: () => di
+  41763: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      C: () => Kt,
+      G: () => Qt,
+      e: () => St,
+      f: () => Mt,
+      g: () => gt,
+      h: () => it,
+      j: () => Xt,
+      k: () => nt,
+      m: () => wt,
+      o: () => Nt,
+      p: () => dt,
+      r: () => xt,
+      u: () => Zt,
+      y: () => ft
     });
-    var ei = Ui(2573);
-    const Ri = [{
+    var kt = Bt(2525);
+    const St = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1819,78 +1819,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Wi(ii) {
-      return (0, ei.p)(ii.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Nt(tt) {
+      return (0, kt.p)(tt.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function mi(ii, ui) {
+    function gt(tt, rt) {
       const {
-        numLines: Ui,
-        charsPerLine: ei
-      } = Ri[ui];
-      return Ti(ii, Ui, ei, !1)
+        numLines: Bt,
+        charsPerLine: kt
+      } = St[rt];
+      return ht(tt, Bt, kt, !1)
     }
-    const li = 7 / 8,
-      Gi = .25,
-      Ii = 8;
+    const Lt = 7 / 8,
+      Yt = .25,
+      Dt = 8;
 
-    function vi(ii, ui) {
+    function dt(tt, rt) {
       return {
-        width: Math.min(ii, Ii) - 2 * Gi,
-        height: Math.min(ui, Ii) - 2 * Gi
+        width: Math.min(tt, Dt) - 2 * Yt,
+        height: Math.min(rt, Dt) - 2 * Yt
       }
     }
 
-    function Si(ii, ui, Ui) {
-      const ei = vi(ii, ui),
+    function xt(tt, rt, Bt) {
+      const kt = dt(tt, rt),
         {
-          numLines: Wi,
-          charsPerLine: mi
-        } = Ri[Ui];
+          numLines: Nt,
+          charsPerLine: gt
+        } = St[Bt];
       return {
-        numLines: Math.max(1, Math.floor(Wi / li * ei.height)),
-        charsPerLine: Math.max(1, Math.floor(mi * ei.width))
+        numLines: Math.max(1, Math.floor(Nt / Lt * kt.height)),
+        charsPerLine: Math.max(1, Math.floor(gt * kt.width))
       }
     }
 
-    function Pi(ii, ui, Ui, ei) {
+    function nt(tt, rt, Bt, kt) {
       const {
-        numLines: Ri,
-        charsPerLine: Wi
-      } = Si(Ui, ei, ui);
-      return Ti(ii, Ri, Wi, !1)
+        numLines: St,
+        charsPerLine: Nt
+      } = xt(Bt, kt, rt);
+      return ht(tt, St, Nt, !1)
     }
-    const Di = Math.max(...Ri.map(((ii, ui) => {
+    const Ut = Math.max(...St.map(((tt, rt) => {
         const {
-          numLines: Ui,
-          charsPerLine: ei
-        } = Si(Ii, Ii, ui);
-        return Ui * (3 * ei + 1)
+          numLines: Bt,
+          charsPerLine: kt
+        } = xt(Dt, Dt, rt);
+        return Bt * (3 * kt + 1)
       }))),
-      Zi = (Math.max(17e3, Di + 1e3), 32e3);
+      Mt = (Math.max(17e3, Ut + 1e3), 32e3);
 
-    function Xi(ii) {
-      return ii.slice(0, Zi)
+    function it(tt) {
+      return tt.slice(0, Mt)
     }
-    const Qi = 512e3,
-      zi = 64,
-      Yi = Qi;
+    const Wt = 512e3,
+      ft = 64,
+      Kt = Wt;
 
-    function di(ii) {
-      const ui = Math.max(0, Yi - ii);
-      return Math.min(Qi, ui)
+    function Zt(tt) {
+      const rt = Math.max(0, Kt - tt);
+      return Math.min(Wt, rt)
     }
 
-    function si(ii, ui) {
-      return ii.slice(0, di(ui))
+    function Xt(tt, rt) {
+      return tt.slice(0, Zt(rt))
     }
-    const Oi = {
+    const Qt = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      eI: {
+      ND: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1902,65 +1902,65 @@ export const modules = {
       }
     };
 
-    function ti(ii, ui) {
+    function wt(tt, rt) {
       const {
-        numLines: Ui,
-        charsPerLine: ei
-      } = Oi[ui];
-      return Ti(ii, Ui, ei, !1)
+        numLines: Bt,
+        charsPerLine: kt
+      } = Qt[rt];
+      return ht(tt, Bt, kt, !1)
     }
 
-    function Ti(ii, ui, Ui, ei, Ri) {
-      (Ri || ei) && (ii = ii.slice(0, null !== Ri && void 0 !== Ri ? Ri : ui * Ui));
-      const Wi = ii.split("\n");
-      if (Wi.length > ui && Wi.splice(ui, Wi.length - ui), !ei)
-        for (let mi = 0; mi < Wi.length; mi++) {
-          const ii = Wi[mi];
-          ii.length > Ui && (Wi[mi] = ii.substring(0, Ui), Wi.length < ui && Wi.splice(mi + 1, 0, ii.substring(Ui)))
+    function ht(tt, rt, Bt, kt, St) {
+      (St || kt) && (tt = tt.slice(0, null !== St && void 0 !== St ? St : rt * Bt));
+      const Nt = tt.split("\n");
+      if (Nt.length > rt && Nt.splice(rt, Nt.length - rt), !kt)
+        for (let gt = 0; gt < Nt.length; gt++) {
+          const tt = Nt[gt];
+          tt.length > Bt && (Nt[gt] = tt.substring(0, Bt), Nt.length < rt && Nt.splice(gt + 1, 0, tt.substring(Bt)))
         }
-      return Wi.join("\n")
+      return Nt.join("\n")
     }
   },
-  41650: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri,
-      e: () => Xi,
-      i: () => Zi,
-      l: () => Si
+  41701: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      f: () => it,
+      i: () => Mt,
+      m: () => xt
     });
-    var ei = Ui(39455);
-    const Ri = !1,
-      Wi = 12e3,
-      mi = 101,
-      li = ei.d,
-      Gi = (() => {
-        const ii = (Wi / 1e3) ** (1 / (mi - 2)),
-          ui = 1e3 / li,
-          Ui = [0, 0];
-        for (let ei = 2; ei <= mi; ei++) Ui.push(Ui[ei - 1] + Math.round(ui * ii ** (ei - 2)) * li);
-        return Ui
+    var kt = Bt(39491);
+    const St = !1,
+      Nt = 12e3,
+      gt = 101,
+      Lt = kt.e,
+      Yt = (() => {
+        const tt = (Nt / 1e3) ** (1 / (gt - 2)),
+          rt = 1e3 / Lt,
+          Bt = [0, 0];
+        for (let kt = 2; kt <= gt; kt++) Bt.push(Bt[kt - 1] + Math.round(rt * tt ** (kt - 2)) * Lt);
+        return Bt
       })();
 
-    function Ii(ii) {
-      return ii < mi ? Gi[ii + 1] - Gi[ii] : Wi
+    function Dt(tt) {
+      return tt < gt ? Yt[tt + 1] - Yt[tt] : Nt
     }
 
-    function vi(ii) {
-      return ii <= mi ? Gi[Math.max(ii, 1)] : Gi[mi] + (ii - mi) * Wi
+    function dt(tt) {
+      return tt <= gt ? Yt[Math.max(tt, 1)] : Yt[gt] + (tt - gt) * Nt
     }
 
-    function Si(ii) {
-      let ui;
-      if (ii >= Gi[mi]) ui = mi + Math.floor((ii - Gi[mi]) / Wi);
+    function xt(tt) {
+      let rt;
+      if (tt >= Yt[gt]) rt = gt + Math.floor((tt - Yt[gt]) / Nt);
       else
-        for (ui = 1; Gi[ui + 1] <= ii;) ui++;
+        for (rt = 1; Yt[rt + 1] <= tt;) rt++;
       return {
-        level: ui,
-        xpIntoLevel: ii - vi(ui),
-        xpForNextLevel: Ii(ui)
+        level: rt,
+        xpIntoLevel: tt - dt(rt),
+        xpForNextLevel: Dt(rt)
       }
     }
-    const Pi = [
+    const nt = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -1970,7 +1970,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Di = {
+      Ut = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -1981,43 +1981,43 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function Zi(ii) {
-      return Di[function(ii) {
-        var ui;
-        return (null !== (ui = Pi.findLast((ui => {
-          let [, Ui] = ui;
-          return ii >= Ui
-        }))) && void 0 !== ui ? ui : Pi[0])[0]
-      }(ii)]
+    function Mt(tt) {
+      return Ut[function(tt) {
+        var rt;
+        return (null !== (rt = nt.findLast((rt => {
+          let [, Bt] = rt;
+          return tt >= Bt
+        }))) && void 0 !== rt ? rt : nt[0])[0]
+      }(tt)]
     }
-    const Xi = "trophy"
+    const it = "trophy"
   },
-  9982: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei,
-      g: () => Ri
+  9985: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt,
+      h: () => St
     });
-    const ei = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      Ri = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const kt = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      St = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   },
-  39455: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  39491: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt
     });
-    const ei = 10
+    const kt = 10
   },
-  8158: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  8128: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => kt
     });
-    const ei = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const kt = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  41735: (ii, ui, Ui) => {
-    ii.exports = Ui.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  41784: (tt, rt, Bt) => {
+    tt.exports = Bt.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  41741: (ii, ui, Ui) => {
-    ii.exports = Ui.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  41788: (tt, rt, Bt) => {
+    tt.exports = Bt.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

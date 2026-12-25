@@ -1,291 +1,291 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  39050: function(ii) {
-    var ui;
-    "undefined" !== typeof self && self, ui = function() {
-      return function(ii) {
-        var ui = {};
+  39112: function(tt) {
+    var rt;
+    "undefined" !== typeof self && self, rt = function() {
+      return function(tt) {
+        var rt = {};
 
-        function Ui(ei) {
-          if (ui[ei]) return ui[ei].exports;
-          var Ri = ui[ei] = {
-            i: ei,
+        function Bt(kt) {
+          if (rt[kt]) return rt[kt].exports;
+          var St = rt[kt] = {
+            i: kt,
             l: !1,
             exports: {}
           };
-          return ii[ei].call(Ri.exports, Ri, Ri.exports, Ui), Ri.l = !0, Ri.exports
+          return tt[kt].call(St.exports, St, St.exports, Bt), St.l = !0, St.exports
         }
-        return Ui.m = ii, Ui.c = ui, Ui.d = function(ii, ui, ei) {
-          Ui.o(ii, ui) || Object.defineProperty(ii, ui, {
+        return Bt.m = tt, Bt.c = rt, Bt.d = function(tt, rt, kt) {
+          Bt.o(tt, rt) || Object.defineProperty(tt, rt, {
             configurable: !1,
             enumerable: !0,
-            get: ei
+            get: kt
           })
-        }, Ui.n = function(ii) {
-          var ui = ii && ii.__esModule ? function() {
-            return ii.default
+        }, Bt.n = function(tt) {
+          var rt = tt && tt.__esModule ? function() {
+            return tt.default
           } : function() {
-            return ii
+            return tt
           };
-          return Ui.d(ui, "a", ui), ui
-        }, Ui.o = function(ii, ui) {
-          return Object.prototype.hasOwnProperty.call(ii, ui)
-        }, Ui.p = "", Ui(Ui.s = 3)
-      }([function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+          return Bt.d(rt, "a", rt), rt
+        }, Bt.o = function(tt, rt) {
+          return Object.prototype.hasOwnProperty.call(tt, rt)
+        }, Bt.p = "", Bt(Bt.s = 3)
+      }([function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = function() {
-          function ii(ii, ui) {
-            this.width = ui, this.height = ii.length / ui, this.data = ii
+        var kt = function() {
+          function tt(tt, rt) {
+            this.width = rt, this.height = tt.length / rt, this.data = tt
           }
-          return ii.createEmpty = function(ui, Ui) {
-            return new ii(new Uint8ClampedArray(ui * Ui), ui)
-          }, ii.prototype.get = function(ii, ui) {
-            return !(ii < 0 || ii >= this.width || ui < 0 || ui >= this.height) && !!this.data[ui * this.width + ii]
-          }, ii.prototype.set = function(ii, ui, Ui) {
-            this.data[ui * this.width + ii] = Ui ? 1 : 0
-          }, ii.prototype.setRegion = function(ii, ui, Ui, ei, Ri) {
-            for (var Wi = ui; Wi < ui + ei; Wi++)
-              for (var mi = ii; mi < ii + Ui; mi++) this.set(mi, Wi, !!Ri)
-          }, ii
+          return tt.createEmpty = function(rt, Bt) {
+            return new tt(new Uint8ClampedArray(rt * Bt), rt)
+          }, tt.prototype.get = function(tt, rt) {
+            return !(tt < 0 || tt >= this.width || rt < 0 || rt >= this.height) && !!this.data[rt * this.width + tt]
+          }, tt.prototype.set = function(tt, rt, Bt) {
+            this.data[rt * this.width + tt] = Bt ? 1 : 0
+          }, tt.prototype.setRegion = function(tt, rt, Bt, kt, St) {
+            for (var Nt = rt; Nt < rt + kt; Nt++)
+              for (var gt = tt; gt < tt + Bt; gt++) this.set(gt, Nt, !!St)
+          }, tt
         }();
-        ui.BitMatrix = ei
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+        rt.BitMatrix = kt
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(2);
-        ui.addOrSubtractGF = function(ii, ui) {
-          return ii ^ ui
+        var kt = Bt(2);
+        rt.addOrSubtractGF = function(tt, rt) {
+          return tt ^ rt
         };
-        var Ri = function() {
-          function ii(ii, ui, Ui) {
-            this.primitive = ii, this.size = ui, this.generatorBase = Ui, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var Ri = 1, Wi = 0; Wi < this.size; Wi++) this.expTable[Wi] = Ri, (Ri *= 2) >= this.size && (Ri = (Ri ^ this.primitive) & this.size - 1);
-            for (Wi = 0; Wi < this.size - 1; Wi++) this.logTable[this.expTable[Wi]] = Wi;
-            this.zero = new ei.default(this, Uint8ClampedArray.from([0])), this.one = new ei.default(this, Uint8ClampedArray.from([1]))
+        var St = function() {
+          function tt(tt, rt, Bt) {
+            this.primitive = tt, this.size = rt, this.generatorBase = Bt, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var St = 1, Nt = 0; Nt < this.size; Nt++) this.expTable[Nt] = St, (St *= 2) >= this.size && (St = (St ^ this.primitive) & this.size - 1);
+            for (Nt = 0; Nt < this.size - 1; Nt++) this.logTable[this.expTable[Nt]] = Nt;
+            this.zero = new kt.default(this, Uint8ClampedArray.from([0])), this.one = new kt.default(this, Uint8ClampedArray.from([1]))
           }
-          return ii.prototype.multiply = function(ii, ui) {
-            return 0 === ii || 0 === ui ? 0 : this.expTable[(this.logTable[ii] + this.logTable[ui]) % (this.size - 1)]
-          }, ii.prototype.inverse = function(ii) {
-            if (0 === ii) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[ii] - 1]
-          }, ii.prototype.buildMonomial = function(ii, ui) {
-            if (ii < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === ui) return this.zero;
-            var Ui = new Uint8ClampedArray(ii + 1);
-            return Ui[0] = ui, new ei.default(this, Ui)
-          }, ii.prototype.log = function(ii) {
-            if (0 === ii) throw new Error("Can't take log(0)");
-            return this.logTable[ii]
-          }, ii.prototype.exp = function(ii) {
-            return this.expTable[ii]
-          }, ii
+          return tt.prototype.multiply = function(tt, rt) {
+            return 0 === tt || 0 === rt ? 0 : this.expTable[(this.logTable[tt] + this.logTable[rt]) % (this.size - 1)]
+          }, tt.prototype.inverse = function(tt) {
+            if (0 === tt) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[tt] - 1]
+          }, tt.prototype.buildMonomial = function(tt, rt) {
+            if (tt < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === rt) return this.zero;
+            var Bt = new Uint8ClampedArray(tt + 1);
+            return Bt[0] = rt, new kt.default(this, Bt)
+          }, tt.prototype.log = function(tt) {
+            if (0 === tt) throw new Error("Can't take log(0)");
+            return this.logTable[tt]
+          }, tt.prototype.exp = function(tt) {
+            return this.expTable[tt]
+          }, tt
         }();
-        ui.default = Ri
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+        rt.default = St
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(1),
-          Ri = function() {
-            function ii(ii, ui) {
-              if (0 === ui.length) throw new Error("No coefficients.");
-              this.field = ii;
-              var Ui = ui.length;
-              if (Ui > 1 && 0 === ui[0]) {
-                for (var ei = 1; ei < Ui && 0 === ui[ei];) ei++;
-                if (ei === Ui) this.coefficients = ii.zero.coefficients;
+        var kt = Bt(1),
+          St = function() {
+            function tt(tt, rt) {
+              if (0 === rt.length) throw new Error("No coefficients.");
+              this.field = tt;
+              var Bt = rt.length;
+              if (Bt > 1 && 0 === rt[0]) {
+                for (var kt = 1; kt < Bt && 0 === rt[kt];) kt++;
+                if (kt === Bt) this.coefficients = tt.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(Ui - ei);
-                  for (var Ri = 0; Ri < this.coefficients.length; Ri++) this.coefficients[Ri] = ui[ei + Ri]
+                  this.coefficients = new Uint8ClampedArray(Bt - kt);
+                  for (var St = 0; St < this.coefficients.length; St++) this.coefficients[St] = rt[kt + St]
                 }
-              } else this.coefficients = ui
+              } else this.coefficients = rt
             }
-            return ii.prototype.degree = function() {
+            return tt.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, ii.prototype.isZero = function() {
+            }, tt.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, ii.prototype.getCoefficient = function(ii) {
-              return this.coefficients[this.coefficients.length - 1 - ii]
-            }, ii.prototype.addOrSubtract = function(ui) {
-              var Ui;
-              if (this.isZero()) return ui;
-              if (ui.isZero()) return this;
-              var Ri = this.coefficients,
-                Wi = ui.coefficients;
-              Ri.length > Wi.length && (Ri = (Ui = [Wi, Ri])[0], Wi = Ui[1]);
-              for (var mi = new Uint8ClampedArray(Wi.length), li = Wi.length - Ri.length, Gi = 0; Gi < li; Gi++) mi[Gi] = Wi[Gi];
-              for (Gi = li; Gi < Wi.length; Gi++) mi[Gi] = ei.addOrSubtractGF(Ri[Gi - li], Wi[Gi]);
-              return new ii(this.field, mi)
-            }, ii.prototype.multiply = function(ui) {
-              if (0 === ui) return this.field.zero;
-              if (1 === ui) return this;
-              for (var Ui = this.coefficients.length, ei = new Uint8ClampedArray(Ui), Ri = 0; Ri < Ui; Ri++) ei[Ri] = this.field.multiply(this.coefficients[Ri], ui);
-              return new ii(this.field, ei)
-            }, ii.prototype.multiplyPoly = function(ui) {
-              if (this.isZero() || ui.isZero()) return this.field.zero;
-              for (var Ui = this.coefficients, Ri = Ui.length, Wi = ui.coefficients, mi = Wi.length, li = new Uint8ClampedArray(Ri + mi - 1), Gi = 0; Gi < Ri; Gi++)
-                for (var Ii = Ui[Gi], vi = 0; vi < mi; vi++) li[Gi + vi] = ei.addOrSubtractGF(li[Gi + vi], this.field.multiply(Ii, Wi[vi]));
-              return new ii(this.field, li)
-            }, ii.prototype.multiplyByMonomial = function(ui, Ui) {
-              if (ui < 0) throw new Error("Invalid degree less than 0");
-              if (0 === Ui) return this.field.zero;
-              for (var ei = this.coefficients.length, Ri = new Uint8ClampedArray(ei + ui), Wi = 0; Wi < ei; Wi++) Ri[Wi] = this.field.multiply(this.coefficients[Wi], Ui);
-              return new ii(this.field, Ri)
-            }, ii.prototype.evaluateAt = function(ii) {
-              var ui = 0;
-              if (0 === ii) return this.getCoefficient(0);
-              var Ui = this.coefficients.length;
-              if (1 === ii) return this.coefficients.forEach((function(ii) {
-                ui = ei.addOrSubtractGF(ui, ii)
-              })), ui;
-              ui = this.coefficients[0];
-              for (var Ri = 1; Ri < Ui; Ri++) ui = ei.addOrSubtractGF(this.field.multiply(ii, ui), this.coefficients[Ri]);
-              return ui
-            }, ii
+            }, tt.prototype.getCoefficient = function(tt) {
+              return this.coefficients[this.coefficients.length - 1 - tt]
+            }, tt.prototype.addOrSubtract = function(rt) {
+              var Bt;
+              if (this.isZero()) return rt;
+              if (rt.isZero()) return this;
+              var St = this.coefficients,
+                Nt = rt.coefficients;
+              St.length > Nt.length && (St = (Bt = [Nt, St])[0], Nt = Bt[1]);
+              for (var gt = new Uint8ClampedArray(Nt.length), Lt = Nt.length - St.length, Yt = 0; Yt < Lt; Yt++) gt[Yt] = Nt[Yt];
+              for (Yt = Lt; Yt < Nt.length; Yt++) gt[Yt] = kt.addOrSubtractGF(St[Yt - Lt], Nt[Yt]);
+              return new tt(this.field, gt)
+            }, tt.prototype.multiply = function(rt) {
+              if (0 === rt) return this.field.zero;
+              if (1 === rt) return this;
+              for (var Bt = this.coefficients.length, kt = new Uint8ClampedArray(Bt), St = 0; St < Bt; St++) kt[St] = this.field.multiply(this.coefficients[St], rt);
+              return new tt(this.field, kt)
+            }, tt.prototype.multiplyPoly = function(rt) {
+              if (this.isZero() || rt.isZero()) return this.field.zero;
+              for (var Bt = this.coefficients, St = Bt.length, Nt = rt.coefficients, gt = Nt.length, Lt = new Uint8ClampedArray(St + gt - 1), Yt = 0; Yt < St; Yt++)
+                for (var Dt = Bt[Yt], dt = 0; dt < gt; dt++) Lt[Yt + dt] = kt.addOrSubtractGF(Lt[Yt + dt], this.field.multiply(Dt, Nt[dt]));
+              return new tt(this.field, Lt)
+            }, tt.prototype.multiplyByMonomial = function(rt, Bt) {
+              if (rt < 0) throw new Error("Invalid degree less than 0");
+              if (0 === Bt) return this.field.zero;
+              for (var kt = this.coefficients.length, St = new Uint8ClampedArray(kt + rt), Nt = 0; Nt < kt; Nt++) St[Nt] = this.field.multiply(this.coefficients[Nt], Bt);
+              return new tt(this.field, St)
+            }, tt.prototype.evaluateAt = function(tt) {
+              var rt = 0;
+              if (0 === tt) return this.getCoefficient(0);
+              var Bt = this.coefficients.length;
+              if (1 === tt) return this.coefficients.forEach((function(tt) {
+                rt = kt.addOrSubtractGF(rt, tt)
+              })), rt;
+              rt = this.coefficients[0];
+              for (var St = 1; St < Bt; St++) rt = kt.addOrSubtractGF(this.field.multiply(tt, rt), this.coefficients[St]);
+              return rt
+            }, tt
           }();
-        ui.default = Ri
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+        rt.default = St
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(4),
-          Ri = Ui(5),
-          Wi = Ui(11),
-          mi = Ui(12);
+        var kt = Bt(4),
+          St = Bt(5),
+          Nt = Bt(11),
+          gt = Bt(12);
 
-        function li(ii) {
-          var ui = mi.locate(ii);
-          if (!ui) return null;
-          for (var Ui = 0, ei = ui; Ui < ei.length; Ui++) {
-            var li = ei[Ui],
-              Gi = Wi.extract(ii, li),
-              Ii = Ri.decode(Gi.matrix);
-            if (Ii) return {
-              binaryData: Ii.bytes,
-              data: Ii.text,
-              chunks: Ii.chunks,
-              version: Ii.version,
+        function Lt(tt) {
+          var rt = gt.locate(tt);
+          if (!rt) return null;
+          for (var Bt = 0, kt = rt; Bt < kt.length; Bt++) {
+            var Lt = kt[Bt],
+              Yt = Nt.extract(tt, Lt),
+              Dt = St.decode(Yt.matrix);
+            if (Dt) return {
+              binaryData: Dt.bytes,
+              data: Dt.text,
+              chunks: Dt.chunks,
+              version: Dt.version,
               location: {
-                topRightCorner: Gi.mappingFunction(li.dimension, 0),
-                topLeftCorner: Gi.mappingFunction(0, 0),
-                bottomRightCorner: Gi.mappingFunction(li.dimension, li.dimension),
-                bottomLeftCorner: Gi.mappingFunction(0, li.dimension),
-                topRightFinderPattern: li.topRight,
-                topLeftFinderPattern: li.topLeft,
-                bottomLeftFinderPattern: li.bottomLeft,
-                bottomRightAlignmentPattern: li.alignmentPattern
+                topRightCorner: Yt.mappingFunction(Lt.dimension, 0),
+                topLeftCorner: Yt.mappingFunction(0, 0),
+                bottomRightCorner: Yt.mappingFunction(Lt.dimension, Lt.dimension),
+                bottomLeftCorner: Yt.mappingFunction(0, Lt.dimension),
+                topRightFinderPattern: Lt.topRight,
+                topLeftFinderPattern: Lt.topLeft,
+                bottomLeftFinderPattern: Lt.bottomLeft,
+                bottomRightAlignmentPattern: Lt.alignmentPattern
               }
             }
           }
           return null
         }
-        var Gi = {
+        var Yt = {
           inversionAttempts: "attemptBoth"
         };
 
-        function Ii(ii, ui, Ui, Ri) {
-          void 0 === Ri && (Ri = {});
-          var Wi = Gi;
-          Object.keys(Wi || {}).forEach((function(ii) {
-            Wi[ii] = Ri[ii] || Wi[ii]
+        function Dt(tt, rt, Bt, St) {
+          void 0 === St && (St = {});
+          var Nt = Yt;
+          Object.keys(Nt || {}).forEach((function(tt) {
+            Nt[tt] = St[tt] || Nt[tt]
           }));
-          var mi = "attemptBoth" === Wi.inversionAttempts || "invertFirst" === Wi.inversionAttempts,
-            Ii = "onlyInvert" === Wi.inversionAttempts || "invertFirst" === Wi.inversionAttempts,
-            vi = ei.binarize(ii, ui, Ui, mi),
-            Si = vi.binarized,
-            Pi = vi.inverted,
-            Di = li(Ii ? Pi : Si);
-          return Di || "attemptBoth" !== Wi.inversionAttempts && "invertFirst" !== Wi.inversionAttempts || (Di = li(Ii ? Si : Pi)), Di
+          var gt = "attemptBoth" === Nt.inversionAttempts || "invertFirst" === Nt.inversionAttempts,
+            Dt = "onlyInvert" === Nt.inversionAttempts || "invertFirst" === Nt.inversionAttempts,
+            dt = kt.binarize(tt, rt, Bt, gt),
+            xt = dt.binarized,
+            nt = dt.inverted,
+            Ut = Lt(Dt ? nt : xt);
+          return Ut || "attemptBoth" !== Nt.inversionAttempts && "invertFirst" !== Nt.inversionAttempts || (Ut = Lt(Dt ? xt : nt)), Ut
         }
-        Ii.default = Ii, ui.default = Ii
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+        Dt.default = Dt, rt.default = Dt
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(0);
+        var kt = Bt(0);
 
-        function Ri(ii, ui, Ui) {
-          return ii < ui ? ui : ii > Ui ? Ui : ii
+        function St(tt, rt, Bt) {
+          return tt < rt ? rt : tt > Bt ? Bt : tt
         }
-        var Wi = function() {
-          function ii(ii, ui) {
-            this.width = ii, this.data = new Uint8ClampedArray(ii * ui)
+        var Nt = function() {
+          function tt(tt, rt) {
+            this.width = tt, this.data = new Uint8ClampedArray(tt * rt)
           }
-          return ii.prototype.get = function(ii, ui) {
-            return this.data[ui * this.width + ii]
-          }, ii.prototype.set = function(ii, ui, Ui) {
-            this.data[ui * this.width + ii] = Ui
-          }, ii
+          return tt.prototype.get = function(tt, rt) {
+            return this.data[rt * this.width + tt]
+          }, tt.prototype.set = function(tt, rt, Bt) {
+            this.data[rt * this.width + tt] = Bt
+          }, tt
         }();
-        ui.binarize = function(ii, ui, Ui, mi) {
-          if (ii.length !== ui * Ui * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var li = new Wi(ui, Ui), Gi = 0; Gi < ui; Gi++)
-            for (var Ii = 0; Ii < Ui; Ii++) {
-              var vi = ii[4 * (Ii * ui + Gi) + 0],
-                Si = ii[4 * (Ii * ui + Gi) + 1],
-                Pi = ii[4 * (Ii * ui + Gi) + 2];
-              li.set(Gi, Ii, .2126 * vi + .7152 * Si + .0722 * Pi)
+        rt.binarize = function(tt, rt, Bt, gt) {
+          if (tt.length !== rt * Bt * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var Lt = new Nt(rt, Bt), Yt = 0; Yt < rt; Yt++)
+            for (var Dt = 0; Dt < Bt; Dt++) {
+              var dt = tt[4 * (Dt * rt + Yt) + 0],
+                xt = tt[4 * (Dt * rt + Yt) + 1],
+                nt = tt[4 * (Dt * rt + Yt) + 2];
+              Lt.set(Yt, Dt, .2126 * dt + .7152 * xt + .0722 * nt)
             }
-          for (var Di = Math.ceil(ui / 8), Zi = Math.ceil(Ui / 8), Xi = new Wi(Di, Zi), Qi = 0; Qi < Zi; Qi++)
-            for (var zi = 0; zi < Di; zi++) {
-              var Yi = 0,
-                di = 1 / 0,
-                si = 0;
-              for (Ii = 0; Ii < 8; Ii++)
-                for (Gi = 0; Gi < 8; Gi++) {
-                  var Oi = li.get(8 * zi + Gi, 8 * Qi + Ii);
-                  Yi += Oi, di = Math.min(di, Oi), si = Math.max(si, Oi)
+          for (var Ut = Math.ceil(rt / 8), Mt = Math.ceil(Bt / 8), it = new Nt(Ut, Mt), Wt = 0; Wt < Mt; Wt++)
+            for (var ft = 0; ft < Ut; ft++) {
+              var Kt = 0,
+                Zt = 1 / 0,
+                Xt = 0;
+              for (Dt = 0; Dt < 8; Dt++)
+                for (Yt = 0; Yt < 8; Yt++) {
+                  var Qt = Lt.get(8 * ft + Yt, 8 * Wt + Dt);
+                  Kt += Qt, Zt = Math.min(Zt, Qt), Xt = Math.max(Xt, Qt)
                 }
-              var ti = Yi / Math.pow(8, 2);
-              if (si - di <= 24 && (ti = di / 2, Qi > 0 && zi > 0)) {
-                var Ti = (Xi.get(zi, Qi - 1) + 2 * Xi.get(zi - 1, Qi) + Xi.get(zi - 1, Qi - 1)) / 4;
-                di < Ti && (ti = Ti)
+              var wt = Kt / Math.pow(8, 2);
+              if (Xt - Zt <= 24 && (wt = Zt / 2, Wt > 0 && ft > 0)) {
+                var ht = (it.get(ft, Wt - 1) + 2 * it.get(ft - 1, Wt) + it.get(ft - 1, Wt - 1)) / 4;
+                Zt < ht && (wt = ht)
               }
-              Xi.set(zi, Qi, ti)
+              it.set(ft, Wt, wt)
             }
-          var qi = ei.BitMatrix.createEmpty(ui, Ui),
-            gi = null;
-          for (mi && (gi = ei.BitMatrix.createEmpty(ui, Ui)), Qi = 0; Qi < Zi; Qi++)
-            for (zi = 0; zi < Di; zi++) {
-              for (var ri = Ri(zi, 2, Di - 3), ki = Ri(Qi, 2, Zi - 3), ji = (Yi = 0, -2); ji <= 2; ji++)
-                for (var ni = -2; ni <= 2; ni++) Yi += Xi.get(ri + ji, ki + ni);
-              var Vi = Yi / 25;
-              for (ji = 0; ji < 8; ji++)
-                for (ni = 0; ni < 8; ni++) {
-                  Gi = 8 * zi + ji, Ii = 8 * Qi + ni;
-                  var Hi = li.get(Gi, Ii);
-                  qi.set(Gi, Ii, Hi <= Vi), mi && gi.set(Gi, Ii, !(Hi <= Vi))
+          var Ot = kt.BitMatrix.createEmpty(rt, Bt),
+            jt = null;
+          for (gt && (jt = kt.BitMatrix.createEmpty(rt, Bt)), Wt = 0; Wt < Mt; Wt++)
+            for (ft = 0; ft < Ut; ft++) {
+              for (var Pt = St(ft, 2, Ut - 3), ct = St(Wt, 2, Mt - 3), bt = (Kt = 0, -2); bt <= 2; bt++)
+                for (var mt = -2; mt <= 2; mt++) Kt += it.get(Pt + bt, ct + mt);
+              var yt = Kt / 25;
+              for (bt = 0; bt < 8; bt++)
+                for (mt = 0; mt < 8; mt++) {
+                  Yt = 8 * ft + bt, Dt = 8 * Wt + mt;
+                  var Ft = Lt.get(Yt, Dt);
+                  Ot.set(Yt, Dt, Ft <= yt), gt && jt.set(Yt, Dt, !(Ft <= yt))
                 }
             }
-          return mi ? {
-            binarized: qi,
-            inverted: gi
+          return gt ? {
+            binarized: Ot,
+            inverted: jt
           } : {
-            binarized: qi
+            binarized: Ot
           }
         }
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(0),
-          Ri = Ui(6),
-          Wi = Ui(9),
-          mi = Ui(10);
+        var kt = Bt(0),
+          St = Bt(6),
+          Nt = Bt(9),
+          gt = Bt(10);
 
-        function li(ii, ui) {
-          for (var Ui = ii ^ ui, ei = 0; Ui;) ei++, Ui &= Ui - 1;
-          return ei
+        function Lt(tt, rt) {
+          for (var Bt = tt ^ rt, kt = 0; Bt;) kt++, Bt &= Bt - 1;
+          return kt
         }
 
-        function Gi(ii, ui) {
-          return ui << 1 | ii
+        function Yt(tt, rt) {
+          return rt << 1 | tt
         }
-        var Ii = [{
+        var Dt = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          vi = [function(ii) {
-            return (ii.y + ii.x) % 2 === 0
-          }, function(ii) {
-            return ii.y % 2 === 0
-          }, function(ii) {
-            return ii.x % 3 === 0
-          }, function(ii) {
-            return (ii.y + ii.x) % 3 === 0
-          }, function(ii) {
-            return (Math.floor(ii.y / 2) + Math.floor(ii.x / 3)) % 2 === 0
-          }, function(ii) {
-            return ii.x * ii.y % 2 + ii.x * ii.y % 3 === 0
-          }, function(ii) {
-            return (ii.y * ii.x % 2 + ii.y * ii.x % 3) % 2 === 0
-          }, function(ii) {
-            return ((ii.y + ii.x) % 2 + ii.y * ii.x % 3) % 2 === 0
+          dt = [function(tt) {
+            return (tt.y + tt.x) % 2 === 0
+          }, function(tt) {
+            return tt.y % 2 === 0
+          }, function(tt) {
+            return tt.x % 3 === 0
+          }, function(tt) {
+            return (tt.y + tt.x) % 3 === 0
+          }, function(tt) {
+            return (Math.floor(tt.y / 2) + Math.floor(tt.x / 3)) % 2 === 0
+          }, function(tt) {
+            return tt.x * tt.y % 2 + tt.x * tt.y % 3 === 0
+          }, function(tt) {
+            return (tt.y * tt.x % 2 + tt.y * tt.x % 3) % 2 === 0
+          }, function(tt) {
+            return ((tt.y + tt.x) % 2 + tt.y * tt.x % 3) % 2 === 0
           }];
 
-        function Si(ii, ui, Ui) {
-          for (var Ri = vi[Ui.dataMask], Wi = ii.height, mi = function(ii) {
-              var ui = 17 + 4 * ii.versionNumber,
-                Ui = ei.BitMatrix.createEmpty(ui, ui);
-              Ui.setRegion(0, 0, 9, 9, !0), Ui.setRegion(ui - 8, 0, 8, 9, !0), Ui.setRegion(0, ui - 8, 9, 8, !0);
-              for (var Ri = 0, Wi = ii.alignmentPatternCenters; Ri < Wi.length; Ri++)
-                for (var mi = Wi[Ri], li = 0, Gi = ii.alignmentPatternCenters; li < Gi.length; li++) {
-                  var Ii = Gi[li];
-                  6 === mi && 6 === Ii || 6 === mi && Ii === ui - 7 || mi === ui - 7 && 6 === Ii || Ui.setRegion(mi - 2, Ii - 2, 5, 5, !0)
+        function xt(tt, rt, Bt) {
+          for (var St = dt[Bt.dataMask], Nt = tt.height, gt = function(tt) {
+              var rt = 17 + 4 * tt.versionNumber,
+                Bt = kt.BitMatrix.createEmpty(rt, rt);
+              Bt.setRegion(0, 0, 9, 9, !0), Bt.setRegion(rt - 8, 0, 8, 9, !0), Bt.setRegion(0, rt - 8, 9, 8, !0);
+              for (var St = 0, Nt = tt.alignmentPatternCenters; St < Nt.length; St++)
+                for (var gt = Nt[St], Lt = 0, Yt = tt.alignmentPatternCenters; Lt < Yt.length; Lt++) {
+                  var Dt = Yt[Lt];
+                  6 === gt && 6 === Dt || 6 === gt && Dt === rt - 7 || gt === rt - 7 && 6 === Dt || Bt.setRegion(gt - 2, Dt - 2, 5, 5, !0)
                 }
-              return Ui.setRegion(6, 9, 1, ui - 17, !0), Ui.setRegion(9, 6, ui - 17, 1, !0), ii.versionNumber > 6 && (Ui.setRegion(ui - 11, 0, 3, 6, !0), Ui.setRegion(0, ui - 11, 6, 3, !0)), Ui
-            }(ui), li = [], Ii = 0, Si = 0, Pi = !0, Di = Wi - 1; Di > 0; Di -= 2) {
-            6 === Di && Di--;
-            for (var Zi = 0; Zi < Wi; Zi++)
-              for (var Xi = Pi ? Wi - 1 - Zi : Zi, Qi = 0; Qi < 2; Qi++) {
-                var zi = Di - Qi;
-                if (!mi.get(zi, Xi)) {
-                  Si++;
-                  var Yi = ii.get(zi, Xi);
-                  Ri({
-                    y: Xi,
-                    x: zi
-                  }) && (Yi = !Yi), Ii = Gi(Yi, Ii), 8 === Si && (li.push(Ii), Si = 0, Ii = 0)
+              return Bt.setRegion(6, 9, 1, rt - 17, !0), Bt.setRegion(9, 6, rt - 17, 1, !0), tt.versionNumber > 6 && (Bt.setRegion(rt - 11, 0, 3, 6, !0), Bt.setRegion(0, rt - 11, 6, 3, !0)), Bt
+            }(rt), Lt = [], Dt = 0, xt = 0, nt = !0, Ut = Nt - 1; Ut > 0; Ut -= 2) {
+            6 === Ut && Ut--;
+            for (var Mt = 0; Mt < Nt; Mt++)
+              for (var it = nt ? Nt - 1 - Mt : Mt, Wt = 0; Wt < 2; Wt++) {
+                var ft = Ut - Wt;
+                if (!gt.get(ft, it)) {
+                  xt++;
+                  var Kt = tt.get(ft, it);
+                  St({
+                    y: it,
+                    x: ft
+                  }) && (Kt = !Kt), Dt = Yt(Kt, Dt), 8 === xt && (Lt.push(Dt), xt = 0, Dt = 0)
                 }
               }
-            Pi = !Pi
+            nt = !nt
           }
-          return li
+          return Lt
         }
 
-        function Pi(ii) {
-          var ui = function(ii) {
-            var ui = ii.height,
-              Ui = Math.floor((ui - 17) / 4);
-            if (Ui <= 6) return mi.VERSIONS[Ui - 1];
-            for (var ei = 0, Ri = 5; Ri >= 0; Ri--)
-              for (var Wi = ui - 9; Wi >= ui - 11; Wi--) ei = Gi(ii.get(Wi, Ri), ei);
-            var Ii = 0;
-            for (Wi = 5; Wi >= 0; Wi--)
-              for (Ri = ui - 9; Ri >= ui - 11; Ri--) Ii = Gi(ii.get(Wi, Ri), Ii);
-            for (var vi, Si = 1 / 0, Pi = 0, Di = mi.VERSIONS; Pi < Di.length; Pi++) {
-              var Zi = Di[Pi];
-              if (Zi.infoBits === ei || Zi.infoBits === Ii) return Zi;
-              var Xi = li(ei, Zi.infoBits);
-              Xi < Si && (vi = Zi, Si = Xi), (Xi = li(Ii, Zi.infoBits)) < Si && (vi = Zi, Si = Xi)
+        function nt(tt) {
+          var rt = function(tt) {
+            var rt = tt.height,
+              Bt = Math.floor((rt - 17) / 4);
+            if (Bt <= 6) return gt.VERSIONS[Bt - 1];
+            for (var kt = 0, St = 5; St >= 0; St--)
+              for (var Nt = rt - 9; Nt >= rt - 11; Nt--) kt = Yt(tt.get(Nt, St), kt);
+            var Dt = 0;
+            for (Nt = 5; Nt >= 0; Nt--)
+              for (St = rt - 9; St >= rt - 11; St--) Dt = Yt(tt.get(Nt, St), Dt);
+            for (var dt, xt = 1 / 0, nt = 0, Ut = gt.VERSIONS; nt < Ut.length; nt++) {
+              var Mt = Ut[nt];
+              if (Mt.infoBits === kt || Mt.infoBits === Dt) return Mt;
+              var it = Lt(kt, Mt.infoBits);
+              it < xt && (dt = Mt, xt = it), (it = Lt(Dt, Mt.infoBits)) < xt && (dt = Mt, xt = it)
             }
-            return Si <= 3 ? vi : void 0
-          }(ii);
-          if (!ui) return null;
-          var Ui = function(ii) {
-            for (var ui = 0, Ui = 0; Ui <= 8; Ui++) 6 !== Ui && (ui = Gi(ii.get(Ui, 8), ui));
-            for (var ei = 7; ei >= 0; ei--) 6 !== ei && (ui = Gi(ii.get(8, ei), ui));
-            var Ri = ii.height,
-              Wi = 0;
-            for (ei = Ri - 1; ei >= Ri - 7; ei--) Wi = Gi(ii.get(8, ei), Wi);
-            for (Ui = Ri - 8; Ui < Ri; Ui++) Wi = Gi(ii.get(Ui, 8), Wi);
-            for (var mi = 1 / 0, vi = null, Si = 0, Pi = Ii; Si < Pi.length; Si++) {
-              var Di = Pi[Si],
-                Zi = Di.bits,
-                Xi = Di.formatInfo;
-              if (Zi === ui || Zi === Wi) return Xi;
-              var Qi = li(ui, Zi);
-              Qi < mi && (vi = Xi, mi = Qi), ui !== Wi && (Qi = li(Wi, Zi)) < mi && (vi = Xi, mi = Qi)
+            return xt <= 3 ? dt : void 0
+          }(tt);
+          if (!rt) return null;
+          var Bt = function(tt) {
+            for (var rt = 0, Bt = 0; Bt <= 8; Bt++) 6 !== Bt && (rt = Yt(tt.get(Bt, 8), rt));
+            for (var kt = 7; kt >= 0; kt--) 6 !== kt && (rt = Yt(tt.get(8, kt), rt));
+            var St = tt.height,
+              Nt = 0;
+            for (kt = St - 1; kt >= St - 7; kt--) Nt = Yt(tt.get(8, kt), Nt);
+            for (Bt = St - 8; Bt < St; Bt++) Nt = Yt(tt.get(Bt, 8), Nt);
+            for (var gt = 1 / 0, dt = null, xt = 0, nt = Dt; xt < nt.length; xt++) {
+              var Ut = nt[xt],
+                Mt = Ut.bits,
+                it = Ut.formatInfo;
+              if (Mt === rt || Mt === Nt) return it;
+              var Wt = Lt(rt, Mt);
+              Wt < gt && (dt = it, gt = Wt), rt !== Nt && (Wt = Lt(Nt, Mt)) < gt && (dt = it, gt = Wt)
             }
-            return mi <= 3 ? vi : null
-          }(ii);
-          if (!Ui) return null;
-          var ei = function(ii, ui, Ui) {
-            var ei = ui.errorCorrectionLevels[Ui],
-              Ri = [],
-              Wi = 0;
-            if (ei.ecBlocks.forEach((function(ii) {
-                for (var ui = 0; ui < ii.numBlocks; ui++) Ri.push({
-                  numDataCodewords: ii.dataCodewordsPerBlock,
+            return gt <= 3 ? dt : null
+          }(tt);
+          if (!Bt) return null;
+          var kt = function(tt, rt, Bt) {
+            var kt = rt.errorCorrectionLevels[Bt],
+              St = [],
+              Nt = 0;
+            if (kt.ecBlocks.forEach((function(tt) {
+                for (var rt = 0; rt < tt.numBlocks; rt++) St.push({
+                  numDataCodewords: tt.dataCodewordsPerBlock,
                   codewords: []
-                }), Wi += ii.dataCodewordsPerBlock + ei.ecCodewordsPerBlock
-              })), ii.length < Wi) return null;
-            ii = ii.slice(0, Wi);
-            for (var mi = ei.ecBlocks[0].dataCodewordsPerBlock, li = 0; li < mi; li++)
-              for (var Gi = 0, Ii = Ri; Gi < Ii.length; Gi++) Ii[Gi].codewords.push(ii.shift());
-            if (ei.ecBlocks.length > 1) {
-              var vi = ei.ecBlocks[0].numBlocks,
-                Si = ei.ecBlocks[1].numBlocks;
-              for (li = 0; li < Si; li++) Ri[vi + li].codewords.push(ii.shift())
+                }), Nt += tt.dataCodewordsPerBlock + kt.ecCodewordsPerBlock
+              })), tt.length < Nt) return null;
+            tt = tt.slice(0, Nt);
+            for (var gt = kt.ecBlocks[0].dataCodewordsPerBlock, Lt = 0; Lt < gt; Lt++)
+              for (var Yt = 0, Dt = St; Yt < Dt.length; Yt++) Dt[Yt].codewords.push(tt.shift());
+            if (kt.ecBlocks.length > 1) {
+              var dt = kt.ecBlocks[0].numBlocks,
+                xt = kt.ecBlocks[1].numBlocks;
+              for (Lt = 0; Lt < xt; Lt++) St[dt + Lt].codewords.push(tt.shift())
             }
-            for (; ii.length > 0;)
-              for (var Pi = 0, Di = Ri; Pi < Di.length; Pi++) Di[Pi].codewords.push(ii.shift());
-            return Ri
-          }(Si(ii, ui, Ui), ui, Ui.errorCorrectionLevel);
-          if (!ei) return null;
-          for (var vi = ei.reduce((function(ii, ui) {
-              return ii + ui.numDataCodewords
-            }), 0), Pi = new Uint8ClampedArray(vi), Di = 0, Zi = 0, Xi = ei; Zi < Xi.length; Zi++) {
-            var Qi = Xi[Zi],
-              zi = Wi.decode(Qi.codewords, Qi.codewords.length - Qi.numDataCodewords);
-            if (!zi) return null;
-            for (var Yi = 0; Yi < Qi.numDataCodewords; Yi++) Pi[Di++] = zi[Yi]
+            for (; tt.length > 0;)
+              for (var nt = 0, Ut = St; nt < Ut.length; nt++) Ut[nt].codewords.push(tt.shift());
+            return St
+          }(xt(tt, rt, Bt), rt, Bt.errorCorrectionLevel);
+          if (!kt) return null;
+          for (var dt = kt.reduce((function(tt, rt) {
+              return tt + rt.numDataCodewords
+            }), 0), nt = new Uint8ClampedArray(dt), Ut = 0, Mt = 0, it = kt; Mt < it.length; Mt++) {
+            var Wt = it[Mt],
+              ft = Nt.decode(Wt.codewords, Wt.codewords.length - Wt.numDataCodewords);
+            if (!ft) return null;
+            for (var Kt = 0; Kt < Wt.numDataCodewords; Kt++) nt[Ut++] = ft[Kt]
           }
           try {
-            return Ri.decode(Pi, ui.versionNumber)
-          } catch (di) {
+            return St.decode(nt, rt.versionNumber)
+          } catch (Zt) {
             return null
           }
         }
-        ui.decode = function(ii) {
-          if (null == ii) return null;
-          var ui = Pi(ii);
-          if (ui) return ui;
-          for (var Ui = 0; Ui < ii.width; Ui++)
-            for (var ei = Ui + 1; ei < ii.height; ei++) ii.get(Ui, ei) !== ii.get(ei, Ui) && (ii.set(Ui, ei, !ii.get(Ui, ei)), ii.set(ei, Ui, !ii.get(ei, Ui)));
-          return Pi(ii)
+        rt.decode = function(tt) {
+          if (null == tt) return null;
+          var rt = nt(tt);
+          if (rt) return rt;
+          for (var Bt = 0; Bt < tt.width; Bt++)
+            for (var kt = Bt + 1; kt < tt.height; kt++) tt.get(Bt, kt) !== tt.get(kt, Bt) && (tt.set(Bt, kt, !tt.get(Bt, kt)), tt.set(kt, Bt, !tt.get(kt, Bt)));
+          return nt(tt)
         }
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei, Ri, Wi = Ui(7),
-          mi = Ui(8);
+        var kt, St, Nt = Bt(7),
+          gt = Bt(8);
 
-        function li(ii, ui) {
-          for (var Ui = [], ei = "", Ri = [10, 12, 14][ui], Wi = ii.readBits(Ri); Wi >= 3;) {
-            if ((Ii = ii.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var mi = Math.floor(Ii / 100),
-              li = Math.floor(Ii / 10) % 10,
-              Gi = Ii % 10;
-            Ui.push(48 + mi, 48 + li, 48 + Gi), ei += mi.toString() + li.toString() + Gi.toString(), Wi -= 3
+        function Lt(tt, rt) {
+          for (var Bt = [], kt = "", St = [10, 12, 14][rt], Nt = tt.readBits(St); Nt >= 3;) {
+            if ((Dt = tt.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var gt = Math.floor(Dt / 100),
+              Lt = Math.floor(Dt / 10) % 10,
+              Yt = Dt % 10;
+            Bt.push(48 + gt, 48 + Lt, 48 + Yt), kt += gt.toString() + Lt.toString() + Yt.toString(), Nt -= 3
           }
-          if (2 === Wi) {
-            if ((Ii = ii.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            mi = Math.floor(Ii / 10), li = Ii % 10, Ui.push(48 + mi, 48 + li), ei += mi.toString() + li.toString()
-          } else if (1 === Wi) {
-            var Ii;
-            if ((Ii = ii.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            Ui.push(48 + Ii), ei += Ii.toString()
+          if (2 === Nt) {
+            if ((Dt = tt.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            gt = Math.floor(Dt / 10), Lt = Dt % 10, Bt.push(48 + gt, 48 + Lt), kt += gt.toString() + Lt.toString()
+          } else if (1 === Nt) {
+            var Dt;
+            if ((Dt = tt.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            Bt.push(48 + Dt), kt += Dt.toString()
           }
           return {
-            bytes: Ui,
-            text: ei
+            bytes: Bt,
+            text: kt
           }
-        }! function(ii) {
-          ii.Numeric = "numeric", ii.Alphanumeric = "alphanumeric", ii.Byte = "byte", ii.Kanji = "kanji", ii.ECI = "eci"
-        }(ei = ui.Mode || (ui.Mode = {})),
-        function(ii) {
-          ii[ii.Terminator = 0] = "Terminator", ii[ii.Numeric = 1] = "Numeric", ii[ii.Alphanumeric = 2] = "Alphanumeric", ii[ii.Byte = 4] = "Byte", ii[ii.Kanji = 8] = "Kanji", ii[ii.ECI = 7] = "ECI"
-        }(Ri || (Ri = {}));
-        var Gi = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(tt) {
+          tt.Numeric = "numeric", tt.Alphanumeric = "alphanumeric", tt.Byte = "byte", tt.Kanji = "kanji", tt.ECI = "eci"
+        }(kt = rt.Mode || (rt.Mode = {})),
+        function(tt) {
+          tt[tt.Terminator = 0] = "Terminator", tt[tt.Numeric = 1] = "Numeric", tt[tt.Alphanumeric = 2] = "Alphanumeric", tt[tt.Byte = 4] = "Byte", tt[tt.Kanji = 8] = "Kanji", tt[tt.ECI = 7] = "ECI"
+        }(St || (St = {}));
+        var Yt = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function Ii(ii, ui) {
-          for (var Ui = [], ei = "", Ri = [9, 11, 13][ui], Wi = ii.readBits(Ri); Wi >= 2;) {
-            var mi = ii.readBits(11),
-              li = Math.floor(mi / 45),
-              Ii = mi % 45;
-            Ui.push(Gi[li].charCodeAt(0), Gi[Ii].charCodeAt(0)), ei += Gi[li] + Gi[Ii], Wi -= 2
+        function Dt(tt, rt) {
+          for (var Bt = [], kt = "", St = [9, 11, 13][rt], Nt = tt.readBits(St); Nt >= 2;) {
+            var gt = tt.readBits(11),
+              Lt = Math.floor(gt / 45),
+              Dt = gt % 45;
+            Bt.push(Yt[Lt].charCodeAt(0), Yt[Dt].charCodeAt(0)), kt += Yt[Lt] + Yt[Dt], Nt -= 2
           }
-          return 1 === Wi && (li = ii.readBits(6), Ui.push(Gi[li].charCodeAt(0)), ei += Gi[li]), {
-            bytes: Ui,
-            text: ei
+          return 1 === Nt && (Lt = tt.readBits(6), Bt.push(Yt[Lt].charCodeAt(0)), kt += Yt[Lt]), {
+            bytes: Bt,
+            text: kt
           }
         }
 
-        function vi(ii, ui) {
-          for (var Ui = [], ei = "", Ri = [8, 16, 16][ui], Wi = ii.readBits(Ri), mi = 0; mi < Wi; mi++) {
-            var li = ii.readBits(8);
-            Ui.push(li)
+        function dt(tt, rt) {
+          for (var Bt = [], kt = "", St = [8, 16, 16][rt], Nt = tt.readBits(St), gt = 0; gt < Nt; gt++) {
+            var Lt = tt.readBits(8);
+            Bt.push(Lt)
           }
           try {
-            ei += decodeURIComponent(Ui.map((function(ii) {
-              return "%" + ("0" + ii.toString(16)).substr(-2)
+            kt += decodeURIComponent(Bt.map((function(tt) {
+              return "%" + ("0" + tt.toString(16)).substr(-2)
             })).join(""))
-          } catch (Gi) {}
+          } catch (Yt) {}
           return {
-            bytes: Ui,
-            text: ei
+            bytes: Bt,
+            text: kt
           }
         }
 
-        function Si(ii, ui) {
-          for (var Ui = [], ei = "", Ri = [8, 10, 12][ui], Wi = ii.readBits(Ri), li = 0; li < Wi; li++) {
-            var Gi = ii.readBits(13),
-              Ii = Math.floor(Gi / 192) << 8 | Gi % 192;
-            Ii += Ii < 7936 ? 33088 : 49472, Ui.push(Ii >> 8, 255 & Ii), ei += String.fromCharCode(mi.shiftJISTable[Ii])
+        function xt(tt, rt) {
+          for (var Bt = [], kt = "", St = [8, 10, 12][rt], Nt = tt.readBits(St), Lt = 0; Lt < Nt; Lt++) {
+            var Yt = tt.readBits(13),
+              Dt = Math.floor(Yt / 192) << 8 | Yt % 192;
+            Dt += Dt < 7936 ? 33088 : 49472, Bt.push(Dt >> 8, 255 & Dt), kt += String.fromCharCode(gt.shiftJISTable[Dt])
           }
           return {
-            bytes: Ui,
-            text: ei
+            bytes: Bt,
+            text: kt
           }
         }
-        ui.decode = function(ii, ui) {
-          for (var Ui, mi, Gi, Pi, Di = new Wi.BitStream(ii), Zi = ui <= 9 ? 0 : ui <= 26 ? 1 : 2, Xi = {
+        rt.decode = function(tt, rt) {
+          for (var Bt, gt, Yt, nt, Ut = new Nt.BitStream(tt), Mt = rt <= 9 ? 0 : rt <= 26 ? 1 : 2, it = {
               text: "",
               bytes: [],
               chunks: [],
-              version: ui
-            }; Di.available() >= 4;) {
-            var Qi = Di.readBits(4);
-            if (Qi === Ri.Terminator) return Xi;
-            if (Qi === Ri.ECI) 0 === Di.readBits(1) ? Xi.chunks.push({
-              type: ei.ECI,
-              assignmentNumber: Di.readBits(7)
-            }) : 0 === Di.readBits(1) ? Xi.chunks.push({
-              type: ei.ECI,
-              assignmentNumber: Di.readBits(14)
-            }) : 0 === Di.readBits(1) ? Xi.chunks.push({
-              type: ei.ECI,
-              assignmentNumber: Di.readBits(21)
-            }) : Xi.chunks.push({
-              type: ei.ECI,
+              version: rt
+            }; Ut.available() >= 4;) {
+            var Wt = Ut.readBits(4);
+            if (Wt === St.Terminator) return it;
+            if (Wt === St.ECI) 0 === Ut.readBits(1) ? it.chunks.push({
+              type: kt.ECI,
+              assignmentNumber: Ut.readBits(7)
+            }) : 0 === Ut.readBits(1) ? it.chunks.push({
+              type: kt.ECI,
+              assignmentNumber: Ut.readBits(14)
+            }) : 0 === Ut.readBits(1) ? it.chunks.push({
+              type: kt.ECI,
+              assignmentNumber: Ut.readBits(21)
+            }) : it.chunks.push({
+              type: kt.ECI,
               assignmentNumber: -1
             });
-            else if (Qi === Ri.Numeric) {
-              var zi = li(Di, Zi);
-              Xi.text += zi.text, (Ui = Xi.bytes).push.apply(Ui, zi.bytes), Xi.chunks.push({
-                type: ei.Numeric,
-                text: zi.text
+            else if (Wt === St.Numeric) {
+              var ft = Lt(Ut, Mt);
+              it.text += ft.text, (Bt = it.bytes).push.apply(Bt, ft.bytes), it.chunks.push({
+                type: kt.Numeric,
+                text: ft.text
               })
-            } else if (Qi === Ri.Alphanumeric) {
-              var Yi = Ii(Di, Zi);
-              Xi.text += Yi.text, (mi = Xi.bytes).push.apply(mi, Yi.bytes), Xi.chunks.push({
-                type: ei.Alphanumeric,
-                text: Yi.text
+            } else if (Wt === St.Alphanumeric) {
+              var Kt = Dt(Ut, Mt);
+              it.text += Kt.text, (gt = it.bytes).push.apply(gt, Kt.bytes), it.chunks.push({
+                type: kt.Alphanumeric,
+                text: Kt.text
               })
-            } else if (Qi === Ri.Byte) {
-              var di = vi(Di, Zi);
-              Xi.text += di.text, (Gi = Xi.bytes).push.apply(Gi, di.bytes), Xi.chunks.push({
-                type: ei.Byte,
-                bytes: di.bytes,
-                text: di.text
+            } else if (Wt === St.Byte) {
+              var Zt = dt(Ut, Mt);
+              it.text += Zt.text, (Yt = it.bytes).push.apply(Yt, Zt.bytes), it.chunks.push({
+                type: kt.Byte,
+                bytes: Zt.bytes,
+                text: Zt.text
               })
-            } else if (Qi === Ri.Kanji) {
-              var si = Si(Di, Zi);
-              Xi.text += si.text, (Pi = Xi.bytes).push.apply(Pi, si.bytes), Xi.chunks.push({
-                type: ei.Kanji,
-                bytes: si.bytes,
-                text: si.text
+            } else if (Wt === St.Kanji) {
+              var Xt = xt(Ut, Mt);
+              it.text += Xt.text, (nt = it.bytes).push.apply(nt, Xt.bytes), it.chunks.push({
+                type: kt.Kanji,
+                bytes: Xt.bytes,
+                text: Xt.text
               })
             }
           }
-          if (0 === Di.available() || 0 === Di.readBits(Di.available())) return Xi
+          if (0 === Ut.available() || 0 === Ut.readBits(Ut.available())) return it
         }
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = function() {
-          function ii(ii) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = ii
+        var kt = function() {
+          function tt(tt) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = tt
           }
-          return ii.prototype.readBits = function(ii) {
-            if (ii < 1 || ii > 32 || ii > this.available()) throw new Error("Cannot read " + ii.toString() + " bits");
-            var ui = 0;
+          return tt.prototype.readBits = function(tt) {
+            if (tt < 1 || tt > 32 || tt > this.available()) throw new Error("Cannot read " + tt.toString() + " bits");
+            var rt = 0;
             if (this.bitOffset > 0) {
-              var Ui = 8 - this.bitOffset,
-                ei = ii < Ui ? ii : Ui,
-                Ri = 255 >> 8 - ei << (Wi = Ui - ei);
-              ui = (this.bytes[this.byteOffset] & Ri) >> Wi, ii -= ei, this.bitOffset += ei, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var Bt = 8 - this.bitOffset,
+                kt = tt < Bt ? tt : Bt,
+                St = 255 >> 8 - kt << (Nt = Bt - kt);
+              rt = (this.bytes[this.byteOffset] & St) >> Nt, tt -= kt, this.bitOffset += kt, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (ii > 0) {
-              for (; ii >= 8;) ui = ui << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, ii -= 8;
-              var Wi;
-              if (ii > 0) Ri = 255 >> (Wi = 8 - ii) << Wi, ui = ui << ii | (this.bytes[this.byteOffset] & Ri) >> Wi, this.bitOffset += ii
+            if (tt > 0) {
+              for (; tt >= 8;) rt = rt << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, tt -= 8;
+              var Nt;
+              if (tt > 0) St = 255 >> (Nt = 8 - tt) << Nt, rt = rt << tt | (this.bytes[this.byteOffset] & St) >> Nt, this.bitOffset += tt
             }
-            return ui
-          }, ii.prototype.available = function() {
+            return rt
+          }, tt.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, ii
+          }, tt
         }();
-        ui.BitStream = ei
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+        rt.BitStream = kt
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
-        }), ui.shiftJISTable = {
+        }), rt.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(1),
-          Ri = Ui(2);
-        ui.decode = function(ii, ui) {
-          var Ui = new Uint8ClampedArray(ii.length);
-          Ui.set(ii);
-          for (var Wi = new ei.default(285, 256, 0), mi = new Ri.default(Wi, Ui), li = new Uint8ClampedArray(ui), Gi = !1, Ii = 0; Ii < ui; Ii++) {
-            var vi = mi.evaluateAt(Wi.exp(Ii + Wi.generatorBase));
-            li[li.length - 1 - Ii] = vi, 0 !== vi && (Gi = !0)
+        var kt = Bt(1),
+          St = Bt(2);
+        rt.decode = function(tt, rt) {
+          var Bt = new Uint8ClampedArray(tt.length);
+          Bt.set(tt);
+          for (var Nt = new kt.default(285, 256, 0), gt = new St.default(Nt, Bt), Lt = new Uint8ClampedArray(rt), Yt = !1, Dt = 0; Dt < rt; Dt++) {
+            var dt = gt.evaluateAt(Nt.exp(Dt + Nt.generatorBase));
+            Lt[Lt.length - 1 - Dt] = dt, 0 !== dt && (Yt = !0)
           }
-          if (!Gi) return Ui;
-          var Si = new Ri.default(Wi, li),
-            Pi = function(ii, ui, Ui, ei) {
-              var Ri;
-              ui.degree() < Ui.degree() && (ui = (Ri = [Ui, ui])[0], Ui = Ri[1]);
-              for (var Wi = ui, mi = Ui, li = ii.zero, Gi = ii.one; mi.degree() >= ei / 2;) {
-                var Ii = Wi,
-                  vi = li;
-                if (li = Gi, (Wi = mi).isZero()) return null;
-                mi = Ii;
-                for (var Si = ii.zero, Pi = Wi.getCoefficient(Wi.degree()), Di = ii.inverse(Pi); mi.degree() >= Wi.degree() && !mi.isZero();) {
-                  var Zi = mi.degree() - Wi.degree(),
-                    Xi = ii.multiply(mi.getCoefficient(mi.degree()), Di);
-                  Si = Si.addOrSubtract(ii.buildMonomial(Zi, Xi)), mi = mi.addOrSubtract(Wi.multiplyByMonomial(Zi, Xi))
+          if (!Yt) return Bt;
+          var xt = new St.default(Nt, Lt),
+            nt = function(tt, rt, Bt, kt) {
+              var St;
+              rt.degree() < Bt.degree() && (rt = (St = [Bt, rt])[0], Bt = St[1]);
+              for (var Nt = rt, gt = Bt, Lt = tt.zero, Yt = tt.one; gt.degree() >= kt / 2;) {
+                var Dt = Nt,
+                  dt = Lt;
+                if (Lt = Yt, (Nt = gt).isZero()) return null;
+                gt = Dt;
+                for (var xt = tt.zero, nt = Nt.getCoefficient(Nt.degree()), Ut = tt.inverse(nt); gt.degree() >= Nt.degree() && !gt.isZero();) {
+                  var Mt = gt.degree() - Nt.degree(),
+                    it = tt.multiply(gt.getCoefficient(gt.degree()), Ut);
+                  xt = xt.addOrSubtract(tt.buildMonomial(Mt, it)), gt = gt.addOrSubtract(Nt.multiplyByMonomial(Mt, it))
                 }
-                if (Gi = Si.multiplyPoly(li).addOrSubtract(vi), mi.degree() >= Wi.degree()) return null
+                if (Yt = xt.multiplyPoly(Lt).addOrSubtract(dt), gt.degree() >= Nt.degree()) return null
               }
-              var Qi = Gi.getCoefficient(0);
-              if (0 === Qi) return null;
-              var zi = ii.inverse(Qi);
-              return [Gi.multiply(zi), mi.multiply(zi)]
-            }(Wi, Wi.buildMonomial(ui, 1), Si, ui);
-          if (null === Pi) return null;
-          var Di = function(ii, ui) {
-            var Ui = ui.degree();
-            if (1 === Ui) return [ui.getCoefficient(1)];
-            for (var ei = new Array(Ui), Ri = 0, Wi = 1; Wi < ii.size && Ri < Ui; Wi++) 0 === ui.evaluateAt(Wi) && (ei[Ri] = ii.inverse(Wi), Ri++);
-            return Ri !== Ui ? null : ei
-          }(Wi, Pi[0]);
-          if (null == Di) return null;
-          for (var Zi = function(ii, ui, Ui) {
-              for (var Ri = Ui.length, Wi = new Array(Ri), mi = 0; mi < Ri; mi++) {
-                for (var li = ii.inverse(Ui[mi]), Gi = 1, Ii = 0; Ii < Ri; Ii++) mi !== Ii && (Gi = ii.multiply(Gi, ei.addOrSubtractGF(1, ii.multiply(Ui[Ii], li))));
-                Wi[mi] = ii.multiply(ui.evaluateAt(li), ii.inverse(Gi)), 0 !== ii.generatorBase && (Wi[mi] = ii.multiply(Wi[mi], li))
+              var Wt = Yt.getCoefficient(0);
+              if (0 === Wt) return null;
+              var ft = tt.inverse(Wt);
+              return [Yt.multiply(ft), gt.multiply(ft)]
+            }(Nt, Nt.buildMonomial(rt, 1), xt, rt);
+          if (null === nt) return null;
+          var Ut = function(tt, rt) {
+            var Bt = rt.degree();
+            if (1 === Bt) return [rt.getCoefficient(1)];
+            for (var kt = new Array(Bt), St = 0, Nt = 1; Nt < tt.size && St < Bt; Nt++) 0 === rt.evaluateAt(Nt) && (kt[St] = tt.inverse(Nt), St++);
+            return St !== Bt ? null : kt
+          }(Nt, nt[0]);
+          if (null == Ut) return null;
+          for (var Mt = function(tt, rt, Bt) {
+              for (var St = Bt.length, Nt = new Array(St), gt = 0; gt < St; gt++) {
+                for (var Lt = tt.inverse(Bt[gt]), Yt = 1, Dt = 0; Dt < St; Dt++) gt !== Dt && (Yt = tt.multiply(Yt, kt.addOrSubtractGF(1, tt.multiply(Bt[Dt], Lt))));
+                Nt[gt] = tt.multiply(rt.evaluateAt(Lt), tt.inverse(Yt)), 0 !== tt.generatorBase && (Nt[gt] = tt.multiply(Nt[gt], Lt))
               }
-              return Wi
-            }(Wi, Pi[1], Di), Xi = 0; Xi < Di.length; Xi++) {
-            var Qi = Ui.length - 1 - Wi.log(Di[Xi]);
-            if (Qi < 0) return null;
-            Ui[Qi] = ei.addOrSubtractGF(Ui[Qi], Zi[Xi])
+              return Nt
+            }(Nt, nt[1], Ut), it = 0; it < Ut.length; it++) {
+            var Wt = Bt.length - 1 - Nt.log(Ut[it]);
+            if (Wt < 0) return null;
+            Bt[Wt] = kt.addOrSubtractGF(Bt[Wt], Mt[it])
           }
-          return Ui
+          return Bt
         }
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
-        }), ui.VERSIONS = [{
+        }), rt.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = Ui(0);
+        var kt = Bt(0);
 
-        function Ri(ii, ui, Ui, ei) {
-          var Ri = ii.x - ui.x + Ui.x - ei.x,
-            Wi = ii.y - ui.y + Ui.y - ei.y;
-          if (0 === Ri && 0 === Wi) return {
-            a11: ui.x - ii.x,
-            a12: ui.y - ii.y,
+        function St(tt, rt, Bt, kt) {
+          var St = tt.x - rt.x + Bt.x - kt.x,
+            Nt = tt.y - rt.y + Bt.y - kt.y;
+          if (0 === St && 0 === Nt) return {
+            a11: rt.x - tt.x,
+            a12: rt.y - tt.y,
             a13: 0,
-            a21: Ui.x - ui.x,
-            a22: Ui.y - ui.y,
+            a21: Bt.x - rt.x,
+            a22: Bt.y - rt.y,
             a23: 0,
-            a31: ii.x,
-            a32: ii.y,
+            a31: tt.x,
+            a32: tt.y,
             a33: 1
           };
-          var mi = ui.x - Ui.x,
-            li = ei.x - Ui.x,
-            Gi = ui.y - Ui.y,
-            Ii = ei.y - Ui.y,
-            vi = mi * Ii - li * Gi,
-            Si = (Ri * Ii - li * Wi) / vi,
-            Pi = (mi * Wi - Ri * Gi) / vi;
+          var gt = rt.x - Bt.x,
+            Lt = kt.x - Bt.x,
+            Yt = rt.y - Bt.y,
+            Dt = kt.y - Bt.y,
+            dt = gt * Dt - Lt * Yt,
+            xt = (St * Dt - Lt * Nt) / dt,
+            nt = (gt * Nt - St * Yt) / dt;
           return {
-            a11: ui.x - ii.x + Si * ui.x,
-            a12: ui.y - ii.y + Si * ui.y,
-            a13: Si,
-            a21: ei.x - ii.x + Pi * ei.x,
-            a22: ei.y - ii.y + Pi * ei.y,
-            a23: Pi,
-            a31: ii.x,
-            a32: ii.y,
+            a11: rt.x - tt.x + xt * rt.x,
+            a12: rt.y - tt.y + xt * rt.y,
+            a13: xt,
+            a21: kt.x - tt.x + nt * kt.x,
+            a22: kt.y - tt.y + nt * kt.y,
+            a23: nt,
+            a31: tt.x,
+            a32: tt.y,
             a33: 1
           }
         }
-        ui.extract = function(ii, ui) {
-          for (var Ui, Wi, mi = function(ii, ui, Ui, ei) {
-              var Wi = Ri(ii, ui, Ui, ei);
+        rt.extract = function(tt, rt) {
+          for (var Bt, Nt, gt = function(tt, rt, Bt, kt) {
+              var Nt = St(tt, rt, Bt, kt);
               return {
-                a11: Wi.a22 * Wi.a33 - Wi.a23 * Wi.a32,
-                a12: Wi.a13 * Wi.a32 - Wi.a12 * Wi.a33,
-                a13: Wi.a12 * Wi.a23 - Wi.a13 * Wi.a22,
-                a21: Wi.a23 * Wi.a31 - Wi.a21 * Wi.a33,
-                a22: Wi.a11 * Wi.a33 - Wi.a13 * Wi.a31,
-                a23: Wi.a13 * Wi.a21 - Wi.a11 * Wi.a23,
-                a31: Wi.a21 * Wi.a32 - Wi.a22 * Wi.a31,
-                a32: Wi.a12 * Wi.a31 - Wi.a11 * Wi.a32,
-                a33: Wi.a11 * Wi.a22 - Wi.a12 * Wi.a21
+                a11: Nt.a22 * Nt.a33 - Nt.a23 * Nt.a32,
+                a12: Nt.a13 * Nt.a32 - Nt.a12 * Nt.a33,
+                a13: Nt.a12 * Nt.a23 - Nt.a13 * Nt.a22,
+                a21: Nt.a23 * Nt.a31 - Nt.a21 * Nt.a33,
+                a22: Nt.a11 * Nt.a33 - Nt.a13 * Nt.a31,
+                a23: Nt.a13 * Nt.a21 - Nt.a11 * Nt.a23,
+                a31: Nt.a21 * Nt.a32 - Nt.a22 * Nt.a31,
+                a32: Nt.a12 * Nt.a31 - Nt.a11 * Nt.a32,
+                a33: Nt.a11 * Nt.a22 - Nt.a12 * Nt.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: ui.dimension - 3.5,
+              x: rt.dimension - 3.5,
               y: 3.5
             }, {
-              x: ui.dimension - 6.5,
-              y: ui.dimension - 6.5
+              x: rt.dimension - 6.5,
+              y: rt.dimension - 6.5
             }, {
               x: 3.5,
-              y: ui.dimension - 3.5
-            }), li = Ri(ui.topLeft, ui.topRight, ui.alignmentPattern, ui.bottomLeft), Gi = (Wi = mi, {
-              a11: (Ui = li).a11 * Wi.a11 + Ui.a21 * Wi.a12 + Ui.a31 * Wi.a13,
-              a12: Ui.a12 * Wi.a11 + Ui.a22 * Wi.a12 + Ui.a32 * Wi.a13,
-              a13: Ui.a13 * Wi.a11 + Ui.a23 * Wi.a12 + Ui.a33 * Wi.a13,
-              a21: Ui.a11 * Wi.a21 + Ui.a21 * Wi.a22 + Ui.a31 * Wi.a23,
-              a22: Ui.a12 * Wi.a21 + Ui.a22 * Wi.a22 + Ui.a32 * Wi.a23,
-              a23: Ui.a13 * Wi.a21 + Ui.a23 * Wi.a22 + Ui.a33 * Wi.a23,
-              a31: Ui.a11 * Wi.a31 + Ui.a21 * Wi.a32 + Ui.a31 * Wi.a33,
-              a32: Ui.a12 * Wi.a31 + Ui.a22 * Wi.a32 + Ui.a32 * Wi.a33,
-              a33: Ui.a13 * Wi.a31 + Ui.a23 * Wi.a32 + Ui.a33 * Wi.a33
-            }), Ii = ei.BitMatrix.createEmpty(ui.dimension, ui.dimension), vi = function(ii, ui) {
-              var Ui = Gi.a13 * ii + Gi.a23 * ui + Gi.a33;
+              y: rt.dimension - 3.5
+            }), Lt = St(rt.topLeft, rt.topRight, rt.alignmentPattern, rt.bottomLeft), Yt = (Nt = gt, {
+              a11: (Bt = Lt).a11 * Nt.a11 + Bt.a21 * Nt.a12 + Bt.a31 * Nt.a13,
+              a12: Bt.a12 * Nt.a11 + Bt.a22 * Nt.a12 + Bt.a32 * Nt.a13,
+              a13: Bt.a13 * Nt.a11 + Bt.a23 * Nt.a12 + Bt.a33 * Nt.a13,
+              a21: Bt.a11 * Nt.a21 + Bt.a21 * Nt.a22 + Bt.a31 * Nt.a23,
+              a22: Bt.a12 * Nt.a21 + Bt.a22 * Nt.a22 + Bt.a32 * Nt.a23,
+              a23: Bt.a13 * Nt.a21 + Bt.a23 * Nt.a22 + Bt.a33 * Nt.a23,
+              a31: Bt.a11 * Nt.a31 + Bt.a21 * Nt.a32 + Bt.a31 * Nt.a33,
+              a32: Bt.a12 * Nt.a31 + Bt.a22 * Nt.a32 + Bt.a32 * Nt.a33,
+              a33: Bt.a13 * Nt.a31 + Bt.a23 * Nt.a32 + Bt.a33 * Nt.a33
+            }), Dt = kt.BitMatrix.createEmpty(rt.dimension, rt.dimension), dt = function(tt, rt) {
+              var Bt = Yt.a13 * tt + Yt.a23 * rt + Yt.a33;
               return {
-                x: (Gi.a11 * ii + Gi.a21 * ui + Gi.a31) / Ui,
-                y: (Gi.a12 * ii + Gi.a22 * ui + Gi.a32) / Ui
+                x: (Yt.a11 * tt + Yt.a21 * rt + Yt.a31) / Bt,
+                y: (Yt.a12 * tt + Yt.a22 * rt + Yt.a32) / Bt
               }
-            }, Si = 0; Si < ui.dimension; Si++)
-            for (var Pi = 0; Pi < ui.dimension; Pi++) {
-              var Di = vi(Pi + .5, Si + .5);
-              Ii.set(Pi, Si, ii.get(Math.floor(Di.x), Math.floor(Di.y)))
+            }, xt = 0; xt < rt.dimension; xt++)
+            for (var nt = 0; nt < rt.dimension; nt++) {
+              var Ut = dt(nt + .5, xt + .5);
+              Dt.set(nt, xt, tt.get(Math.floor(Ut.x), Math.floor(Ut.y)))
             }
           return {
-            matrix: Ii,
-            mappingFunction: vi
+            matrix: Dt,
+            mappingFunction: dt
           }
         }
-      }, function(ii, ui, Ui) {
-        Object.defineProperty(ui, "__esModule", {
+      }, function(tt, rt, Bt) {
+        Object.defineProperty(rt, "__esModule", {
           value: !0
         });
-        var ei = function(ii, ui) {
-          return Math.sqrt(Math.pow(ui.x - ii.x, 2) + Math.pow(ui.y - ii.y, 2))
+        var kt = function(tt, rt) {
+          return Math.sqrt(Math.pow(rt.x - tt.x, 2) + Math.pow(rt.y - tt.y, 2))
         };
 
-        function Ri(ii) {
-          return ii.reduce((function(ii, ui) {
-            return ii + ui
+        function St(tt) {
+          return tt.reduce((function(tt, rt) {
+            return tt + rt
           }))
         }
 
-        function Wi(ii, ui, Ui, Ri) {
-          var Wi, mi, li, Gi, Ii = [{
-              x: Math.floor(ii.x),
-              y: Math.floor(ii.y)
+        function Nt(tt, rt, Bt, St) {
+          var Nt, gt, Lt, Yt, Dt = [{
+              x: Math.floor(tt.x),
+              y: Math.floor(tt.y)
             }],
-            vi = Math.abs(ui.y - ii.y) > Math.abs(ui.x - ii.x);
-          vi ? (Wi = Math.floor(ii.y), mi = Math.floor(ii.x), li = Math.floor(ui.y), Gi = Math.floor(ui.x)) : (Wi = Math.floor(ii.x), mi = Math.floor(ii.y), li = Math.floor(ui.x), Gi = Math.floor(ui.y));
-          for (var Si = Math.abs(li - Wi), Pi = Math.abs(Gi - mi), Di = Math.floor(-Si / 2), Zi = Wi < li ? 1 : -1, Xi = mi < Gi ? 1 : -1, Qi = !0, zi = Wi, Yi = mi; zi !== li + Zi; zi += Zi) {
-            var di = vi ? Yi : zi,
-              si = vi ? zi : Yi;
-            if (Ui.get(di, si) !== Qi && (Qi = !Qi, Ii.push({
-                x: di,
-                y: si
-              }), Ii.length === Ri + 1)) break;
-            if ((Di += Pi) > 0) {
-              if (Yi === Gi) break;
-              Yi += Xi, Di -= Si
+            dt = Math.abs(rt.y - tt.y) > Math.abs(rt.x - tt.x);
+          dt ? (Nt = Math.floor(tt.y), gt = Math.floor(tt.x), Lt = Math.floor(rt.y), Yt = Math.floor(rt.x)) : (Nt = Math.floor(tt.x), gt = Math.floor(tt.y), Lt = Math.floor(rt.x), Yt = Math.floor(rt.y));
+          for (var xt = Math.abs(Lt - Nt), nt = Math.abs(Yt - gt), Ut = Math.floor(-xt / 2), Mt = Nt < Lt ? 1 : -1, it = gt < Yt ? 1 : -1, Wt = !0, ft = Nt, Kt = gt; ft !== Lt + Mt; ft += Mt) {
+            var Zt = dt ? Kt : ft,
+              Xt = dt ? ft : Kt;
+            if (Bt.get(Zt, Xt) !== Wt && (Wt = !Wt, Dt.push({
+                x: Zt,
+                y: Xt
+              }), Dt.length === St + 1)) break;
+            if ((Ut += nt) > 0) {
+              if (Kt === Yt) break;
+              Kt += it, Ut -= xt
             }
           }
-          for (var Oi = [], ti = 0; ti < Ri; ti++) Ii[ti] && Ii[ti + 1] ? Oi.push(ei(Ii[ti], Ii[ti + 1])) : Oi.push(0);
-          return Oi
+          for (var Qt = [], wt = 0; wt < St; wt++) Dt[wt] && Dt[wt + 1] ? Qt.push(kt(Dt[wt], Dt[wt + 1])) : Qt.push(0);
+          return Qt
         }
 
-        function mi(ii, ui, Ui, ei) {
-          var Ri, mi = ui.y - ii.y,
-            li = ui.x - ii.x,
-            Gi = Wi(ii, ui, Ui, Math.ceil(ei / 2)),
-            Ii = Wi(ii, {
-              x: ii.x - li,
-              y: ii.y - mi
-            }, Ui, Math.ceil(ei / 2)),
-            vi = Gi.shift() + Ii.shift() - 1;
-          return (Ri = Ii.concat(vi)).concat.apply(Ri, Gi)
+        function gt(tt, rt, Bt, kt) {
+          var St, gt = rt.y - tt.y,
+            Lt = rt.x - tt.x,
+            Yt = Nt(tt, rt, Bt, Math.ceil(kt / 2)),
+            Dt = Nt(tt, {
+              x: tt.x - Lt,
+              y: tt.y - gt
+            }, Bt, Math.ceil(kt / 2)),
+            dt = Yt.shift() + Dt.shift() - 1;
+          return (St = Dt.concat(dt)).concat.apply(St, Yt)
         }
 
-        function li(ii, ui) {
-          var Ui = Ri(ii) / Ri(ui),
-            ei = 0;
-          return ui.forEach((function(ui, Ri) {
-            ei += Math.pow(ii[Ri] - ui * Ui, 2)
+        function Lt(tt, rt) {
+          var Bt = St(tt) / St(rt),
+            kt = 0;
+          return rt.forEach((function(rt, St) {
+            kt += Math.pow(tt[St] - rt * Bt, 2)
           })), {
-            averageSize: Ui,
-            error: ei
+            averageSize: Bt,
+            error: kt
           }
         }
 
-        function Gi(ii, ui, Ui) {
+        function Yt(tt, rt, Bt) {
           try {
-            var ei = mi(ii, {
+            var kt = gt(tt, {
                 x: -1,
-                y: ii.y
-              }, Ui, ui.length),
-              Ri = mi(ii, {
-                x: ii.x,
+                y: tt.y
+              }, Bt, rt.length),
+              St = gt(tt, {
+                x: tt.x,
                 y: -1
-              }, Ui, ui.length),
-              Wi = mi(ii, {
-                x: Math.max(0, ii.x - ii.y) - 1,
-                y: Math.max(0, ii.y - ii.x) - 1
-              }, Ui, ui.length),
-              Gi = mi(ii, {
-                x: Math.min(Ui.width, ii.x + ii.y) + 1,
-                y: Math.min(Ui.height, ii.y + ii.x) + 1
-              }, Ui, ui.length),
-              Ii = li(ei, ui),
-              vi = li(Ri, ui),
-              Si = li(Wi, ui),
-              Pi = li(Gi, ui),
-              Di = Math.sqrt(Ii.error * Ii.error + vi.error * vi.error + Si.error * Si.error + Pi.error * Pi.error),
-              Zi = (Ii.averageSize + vi.averageSize + Si.averageSize + Pi.averageSize) / 4;
-            return Di + (Math.pow(Ii.averageSize - Zi, 2) + Math.pow(vi.averageSize - Zi, 2) + Math.pow(Si.averageSize - Zi, 2) + Math.pow(Pi.averageSize - Zi, 2)) / Zi
-          } catch (Xi) {
+              }, Bt, rt.length),
+              Nt = gt(tt, {
+                x: Math.max(0, tt.x - tt.y) - 1,
+                y: Math.max(0, tt.y - tt.x) - 1
+              }, Bt, rt.length),
+              Yt = gt(tt, {
+                x: Math.min(Bt.width, tt.x + tt.y) + 1,
+                y: Math.min(Bt.height, tt.y + tt.x) + 1
+              }, Bt, rt.length),
+              Dt = Lt(kt, rt),
+              dt = Lt(St, rt),
+              xt = Lt(Nt, rt),
+              nt = Lt(Yt, rt),
+              Ut = Math.sqrt(Dt.error * Dt.error + dt.error * dt.error + xt.error * xt.error + nt.error * nt.error),
+              Mt = (Dt.averageSize + dt.averageSize + xt.averageSize + nt.averageSize) / 4;
+            return Ut + (Math.pow(Dt.averageSize - Mt, 2) + Math.pow(dt.averageSize - Mt, 2) + Math.pow(xt.averageSize - Mt, 2) + Math.pow(nt.averageSize - Mt, 2)) / Mt
+          } catch (it) {
             return 1 / 0
           }
         }
 
-        function Ii(ii, ui) {
-          for (var Ui = Math.round(ui.x); ii.get(Ui, Math.round(ui.y));) Ui--;
-          for (var ei = Math.round(ui.x); ii.get(ei, Math.round(ui.y));) ei++;
-          for (var Ri = (Ui + ei) / 2, Wi = Math.round(ui.y); ii.get(Math.round(Ri), Wi);) Wi--;
-          for (var mi = Math.round(ui.y); ii.get(Math.round(Ri), mi);) mi++;
+        function Dt(tt, rt) {
+          for (var Bt = Math.round(rt.x); tt.get(Bt, Math.round(rt.y));) Bt--;
+          for (var kt = Math.round(rt.x); tt.get(kt, Math.round(rt.y));) kt++;
+          for (var St = (Bt + kt) / 2, Nt = Math.round(rt.y); tt.get(Math.round(St), Nt);) Nt--;
+          for (var gt = Math.round(rt.y); tt.get(Math.round(St), gt);) gt++;
           return {
-            x: Ri,
-            y: (Wi + mi) / 2
+            x: St,
+            y: (Nt + gt) / 2
           }
         }
 
-        function vi(ii, ui, Ui, Wi, li) {
-          var Ii, vi, Si;
+        function dt(tt, rt, Bt, Nt, Lt) {
+          var Dt, dt, xt;
           try {
-            Ii = function(ii, ui, Ui, Wi) {
-              var li = (Ri(mi(ii, Ui, Wi, 5)) / 7 + Ri(mi(ii, ui, Wi, 5)) / 7 + Ri(mi(Ui, ii, Wi, 5)) / 7 + Ri(mi(ui, ii, Wi, 5)) / 7) / 4;
-              if (li < 1) throw new Error("Invalid module size");
-              var Gi = Math.round(ei(ii, ui) / li),
-                Ii = Math.round(ei(ii, Ui) / li),
-                vi = Math.floor((Gi + Ii) / 2) + 7;
-              switch (vi % 4) {
+            Dt = function(tt, rt, Bt, Nt) {
+              var Lt = (St(gt(tt, Bt, Nt, 5)) / 7 + St(gt(tt, rt, Nt, 5)) / 7 + St(gt(Bt, tt, Nt, 5)) / 7 + St(gt(rt, tt, Nt, 5)) / 7) / 4;
+              if (Lt < 1) throw new Error("Invalid module size");
+              var Yt = Math.round(kt(tt, rt) / Lt),
+                Dt = Math.round(kt(tt, Bt) / Lt),
+                dt = Math.floor((Yt + Dt) / 2) + 7;
+              switch (dt % 4) {
                 case 0:
-                  vi++;
+                  dt++;
                   break;
                 case 2:
-                  vi--
+                  dt--
               }
               return {
-                dimension: vi,
-                moduleSize: li
+                dimension: dt,
+                moduleSize: Lt
               }
-            }(Wi, Ui, li, ii), vi = Ii.dimension, Si = Ii.moduleSize
-          } catch (Yi) {
+            }(Nt, Bt, Lt, tt), dt = Dt.dimension, xt = Dt.moduleSize
+          } catch (Kt) {
             return null
           }
-          var Pi = Ui.x - Wi.x + li.x,
-            Di = Ui.y - Wi.y + li.y,
-            Zi = (ei(Wi, li) + ei(Wi, Ui)) / 2 / Si,
-            Xi = 1 - 3 / Zi,
-            Qi = {
-              x: Wi.x + Xi * (Pi - Wi.x),
-              y: Wi.y + Xi * (Di - Wi.y)
+          var nt = Bt.x - Nt.x + Lt.x,
+            Ut = Bt.y - Nt.y + Lt.y,
+            Mt = (kt(Nt, Lt) + kt(Nt, Bt)) / 2 / xt,
+            it = 1 - 3 / Mt,
+            Wt = {
+              x: Nt.x + it * (nt - Nt.x),
+              y: Nt.y + it * (Ut - Nt.y)
             },
-            zi = ui.map((function(ui) {
-              var Ui = (ui.top.startX + ui.top.endX + ui.bottom.startX + ui.bottom.endX) / 4,
-                Wi = (ui.top.y + ui.bottom.y + 1) / 2;
-              if (ii.get(Math.floor(Ui), Math.floor(Wi))) {
-                var mi = [ui.top.endX - ui.top.startX, ui.bottom.endX - ui.bottom.startX, ui.bottom.y - ui.top.y + 1];
-                return Ri(mi), {
-                  x: Ui,
-                  y: Wi,
-                  score: Gi({
-                    x: Math.floor(Ui),
-                    y: Math.floor(Wi)
-                  }, [1, 1, 1], ii) + ei({
-                    x: Ui,
-                    y: Wi
-                  }, Qi)
+            ft = rt.map((function(rt) {
+              var Bt = (rt.top.startX + rt.top.endX + rt.bottom.startX + rt.bottom.endX) / 4,
+                Nt = (rt.top.y + rt.bottom.y + 1) / 2;
+              if (tt.get(Math.floor(Bt), Math.floor(Nt))) {
+                var gt = [rt.top.endX - rt.top.startX, rt.bottom.endX - rt.bottom.startX, rt.bottom.y - rt.top.y + 1];
+                return St(gt), {
+                  x: Bt,
+                  y: Nt,
+                  score: Yt({
+                    x: Math.floor(Bt),
+                    y: Math.floor(Nt)
+                  }, [1, 1, 1], tt) + kt({
+                    x: Bt,
+                    y: Nt
+                  }, Wt)
                 }
               }
-            })).filter((function(ii) {
-              return !!ii
-            })).sort((function(ii, ui) {
-              return ii.score - ui.score
+            })).filter((function(tt) {
+              return !!tt
+            })).sort((function(tt, rt) {
+              return tt.score - rt.score
             }));
           return {
-            alignmentPattern: Zi >= 15 && zi.length ? zi[0] : Qi,
-            dimension: vi
+            alignmentPattern: Mt >= 15 && ft.length ? ft[0] : Wt,
+            dimension: dt
           }
         }
-        ui.locate = function(ii) {
-          for (var ui = [], Ui = [], Wi = [], mi = [], li = function(ei) {
-              for (var li = 0, Gi = !1, Ii = [0, 0, 0, 0, 0], vi = function(ui) {
-                  var Wi = ii.get(ui, ei);
-                  if (Wi === Gi) li++;
+        rt.locate = function(tt) {
+          for (var rt = [], Bt = [], Nt = [], gt = [], Lt = function(kt) {
+              for (var Lt = 0, Yt = !1, Dt = [0, 0, 0, 0, 0], dt = function(rt) {
+                  var Nt = tt.get(rt, kt);
+                  if (Nt === Yt) Lt++;
                   else {
-                    Ii = [Ii[1], Ii[2], Ii[3], Ii[4], li], li = 1, Gi = Wi;
-                    var vi = Ri(Ii) / 7,
-                      Si = Math.abs(Ii[0] - vi) < vi && Math.abs(Ii[1] - vi) < vi && Math.abs(Ii[2] - 3 * vi) < 3 * vi && Math.abs(Ii[3] - vi) < vi && Math.abs(Ii[4] - vi) < vi && !Wi,
-                      Pi = Ri(Ii.slice(-3)) / 3,
-                      Di = Math.abs(Ii[2] - Pi) < Pi && Math.abs(Ii[3] - Pi) < Pi && Math.abs(Ii[4] - Pi) < Pi && Wi;
-                    if (Si) {
-                      var Zi = ui - Ii[3] - Ii[4],
-                        Xi = Zi - Ii[2],
-                        Qi = {
-                          startX: Xi,
-                          endX: Zi,
-                          y: ei
+                    Dt = [Dt[1], Dt[2], Dt[3], Dt[4], Lt], Lt = 1, Yt = Nt;
+                    var dt = St(Dt) / 7,
+                      xt = Math.abs(Dt[0] - dt) < dt && Math.abs(Dt[1] - dt) < dt && Math.abs(Dt[2] - 3 * dt) < 3 * dt && Math.abs(Dt[3] - dt) < dt && Math.abs(Dt[4] - dt) < dt && !Nt,
+                      nt = St(Dt.slice(-3)) / 3,
+                      Ut = Math.abs(Dt[2] - nt) < nt && Math.abs(Dt[3] - nt) < nt && Math.abs(Dt[4] - nt) < nt && Nt;
+                    if (xt) {
+                      var Mt = rt - Dt[3] - Dt[4],
+                        it = Mt - Dt[2],
+                        Wt = {
+                          startX: it,
+                          endX: Mt,
+                          y: kt
                         };
-                      (zi = Ui.filter((function(ii) {
-                        return Xi >= ii.bottom.startX && Xi <= ii.bottom.endX || Zi >= ii.bottom.startX && Xi <= ii.bottom.endX || Xi <= ii.bottom.startX && Zi >= ii.bottom.endX && Ii[2] / (ii.bottom.endX - ii.bottom.startX) < 1.5 && Ii[2] / (ii.bottom.endX - ii.bottom.startX) > .5
-                      }))).length > 0 ? zi[0].bottom = Qi : Ui.push({
-                        top: Qi,
-                        bottom: Qi
+                      (ft = Bt.filter((function(tt) {
+                        return it >= tt.bottom.startX && it <= tt.bottom.endX || Mt >= tt.bottom.startX && it <= tt.bottom.endX || it <= tt.bottom.startX && Mt >= tt.bottom.endX && Dt[2] / (tt.bottom.endX - tt.bottom.startX) < 1.5 && Dt[2] / (tt.bottom.endX - tt.bottom.startX) > .5
+                      }))).length > 0 ? ft[0].bottom = Wt : Bt.push({
+                        top: Wt,
+                        bottom: Wt
                       })
                     }
-                    if (Di) {
-                      var zi, Yi = ui - Ii[4],
-                        di = Yi - Ii[3];
-                      Qi = {
-                        startX: di,
-                        y: ei,
-                        endX: Yi
-                      }, (zi = mi.filter((function(ii) {
-                        return di >= ii.bottom.startX && di <= ii.bottom.endX || Yi >= ii.bottom.startX && di <= ii.bottom.endX || di <= ii.bottom.startX && Yi >= ii.bottom.endX && Ii[2] / (ii.bottom.endX - ii.bottom.startX) < 1.5 && Ii[2] / (ii.bottom.endX - ii.bottom.startX) > .5
-                      }))).length > 0 ? zi[0].bottom = Qi : mi.push({
-                        top: Qi,
-                        bottom: Qi
+                    if (Ut) {
+                      var ft, Kt = rt - Dt[4],
+                        Zt = Kt - Dt[3];
+                      Wt = {
+                        startX: Zt,
+                        y: kt,
+                        endX: Kt
+                      }, (ft = gt.filter((function(tt) {
+                        return Zt >= tt.bottom.startX && Zt <= tt.bottom.endX || Kt >= tt.bottom.startX && Zt <= tt.bottom.endX || Zt <= tt.bottom.startX && Kt >= tt.bottom.endX && Dt[2] / (tt.bottom.endX - tt.bottom.startX) < 1.5 && Dt[2] / (tt.bottom.endX - tt.bottom.startX) > .5
+                      }))).length > 0 ? ft[0].bottom = Wt : gt.push({
+                        top: Wt,
+                        bottom: Wt
                       })
                     }
                   }
-                }, Si = -1; Si <= ii.width; Si++) vi(Si);
-              ui.push.apply(ui, Ui.filter((function(ii) {
-                return ii.bottom.y !== ei && ii.bottom.y - ii.top.y >= 2
-              }))), Ui = Ui.filter((function(ii) {
-                return ii.bottom.y === ei
-              })), Wi.push.apply(Wi, mi.filter((function(ii) {
-                return ii.bottom.y !== ei
-              }))), mi = mi.filter((function(ii) {
-                return ii.bottom.y === ei
+                }, xt = -1; xt <= tt.width; xt++) dt(xt);
+              rt.push.apply(rt, Bt.filter((function(tt) {
+                return tt.bottom.y !== kt && tt.bottom.y - tt.top.y >= 2
+              }))), Bt = Bt.filter((function(tt) {
+                return tt.bottom.y === kt
+              })), Nt.push.apply(Nt, gt.filter((function(tt) {
+                return tt.bottom.y !== kt
+              }))), gt = gt.filter((function(tt) {
+                return tt.bottom.y === kt
               }))
-            }, Si = 0; Si <= ii.height; Si++) li(Si);
-          ui.push.apply(ui, Ui.filter((function(ii) {
-            return ii.bottom.y - ii.top.y >= 2
-          }))), Wi.push.apply(Wi, mi);
-          var Pi = ui.filter((function(ii) {
-            return ii.bottom.y - ii.top.y >= 2
-          })).map((function(ui) {
-            var Ui = (ui.top.startX + ui.top.endX + ui.bottom.startX + ui.bottom.endX) / 4,
-              ei = (ui.top.y + ui.bottom.y + 1) / 2;
-            if (ii.get(Math.round(Ui), Math.round(ei))) {
-              var Wi = [ui.top.endX - ui.top.startX, ui.bottom.endX - ui.bottom.startX, ui.bottom.y - ui.top.y + 1],
-                mi = Ri(Wi) / Wi.length;
+            }, xt = 0; xt <= tt.height; xt++) Lt(xt);
+          rt.push.apply(rt, Bt.filter((function(tt) {
+            return tt.bottom.y - tt.top.y >= 2
+          }))), Nt.push.apply(Nt, gt);
+          var nt = rt.filter((function(tt) {
+            return tt.bottom.y - tt.top.y >= 2
+          })).map((function(rt) {
+            var Bt = (rt.top.startX + rt.top.endX + rt.bottom.startX + rt.bottom.endX) / 4,
+              kt = (rt.top.y + rt.bottom.y + 1) / 2;
+            if (tt.get(Math.round(Bt), Math.round(kt))) {
+              var Nt = [rt.top.endX - rt.top.startX, rt.bottom.endX - rt.bottom.startX, rt.bottom.y - rt.top.y + 1],
+                gt = St(Nt) / Nt.length;
               return {
-                score: Gi({
-                  x: Math.round(Ui),
-                  y: Math.round(ei)
-                }, [1, 1, 3, 1, 1], ii),
-                x: Ui,
-                y: ei,
-                size: mi
+                score: Yt({
+                  x: Math.round(Bt),
+                  y: Math.round(kt)
+                }, [1, 1, 3, 1, 1], tt),
+                x: Bt,
+                y: kt,
+                size: gt
               }
             }
-          })).filter((function(ii) {
-            return !!ii
-          })).sort((function(ii, ui) {
-            return ii.score - ui.score
-          })).map((function(ii, ui, Ui) {
-            if (ui > 4) return null;
-            var ei = Ui.filter((function(ii, Ui) {
-              return ui !== Ui
-            })).map((function(ui) {
+          })).filter((function(tt) {
+            return !!tt
+          })).sort((function(tt, rt) {
+            return tt.score - rt.score
+          })).map((function(tt, rt, Bt) {
+            if (rt > 4) return null;
+            var kt = Bt.filter((function(tt, Bt) {
+              return rt !== Bt
+            })).map((function(rt) {
               return {
-                x: ui.x,
-                y: ui.y,
-                score: ui.score + Math.pow(ui.size - ii.size, 2) / ii.size,
-                size: ui.size
+                x: rt.x,
+                y: rt.y,
+                score: rt.score + Math.pow(rt.size - tt.size, 2) / tt.size,
+                size: rt.size
               }
-            })).sort((function(ii, ui) {
-              return ii.score - ui.score
+            })).sort((function(tt, rt) {
+              return tt.score - rt.score
             }));
-            if (ei.length < 2) return null;
-            var Ri = ii.score + ei[0].score + ei[1].score;
+            if (kt.length < 2) return null;
+            var St = tt.score + kt[0].score + kt[1].score;
             return {
-              points: [ii].concat(ei.slice(0, 2)),
-              score: Ri
+              points: [tt].concat(kt.slice(0, 2)),
+              score: St
             }
-          })).filter((function(ii) {
-            return !!ii
-          })).sort((function(ii, ui) {
-            return ii.score - ui.score
+          })).filter((function(tt) {
+            return !!tt
+          })).sort((function(tt, rt) {
+            return tt.score - rt.score
           }));
-          if (0 === Pi.length) return null;
-          var Di = function(ii, ui, Ui) {
-              var Ri, Wi, mi, li, Gi, Ii, vi, Si = ei(ii, ui),
-                Pi = ei(ui, Ui),
-                Di = ei(ii, Ui);
-              return Pi >= Si && Pi >= Di ? (Gi = (Ri = [ui, ii, Ui])[0], Ii = Ri[1], vi = Ri[2]) : Di >= Pi && Di >= Si ? (Gi = (Wi = [ii, ui, Ui])[0], Ii = Wi[1], vi = Wi[2]) : (Gi = (mi = [ii, Ui, ui])[0], Ii = mi[1], vi = mi[2]), (vi.x - Ii.x) * (Gi.y - Ii.y) - (vi.y - Ii.y) * (Gi.x - Ii.x) < 0 && (Gi = (li = [vi, Gi])[0], vi = li[1]), {
-                bottomLeft: Gi,
-                topLeft: Ii,
-                topRight: vi
+          if (0 === nt.length) return null;
+          var Ut = function(tt, rt, Bt) {
+              var St, Nt, gt, Lt, Yt, Dt, dt, xt = kt(tt, rt),
+                nt = kt(rt, Bt),
+                Ut = kt(tt, Bt);
+              return nt >= xt && nt >= Ut ? (Yt = (St = [rt, tt, Bt])[0], Dt = St[1], dt = St[2]) : Ut >= nt && Ut >= xt ? (Yt = (Nt = [tt, rt, Bt])[0], Dt = Nt[1], dt = Nt[2]) : (Yt = (gt = [tt, Bt, rt])[0], Dt = gt[1], dt = gt[2]), (dt.x - Dt.x) * (Yt.y - Dt.y) - (dt.y - Dt.y) * (Yt.x - Dt.x) < 0 && (Yt = (Lt = [dt, Yt])[0], dt = Lt[1]), {
+                bottomLeft: Yt,
+                topLeft: Dt,
+                topRight: dt
               }
-            }(Pi[0].points[0], Pi[0].points[1], Pi[0].points[2]),
-            Zi = Di.topRight,
-            Xi = Di.topLeft,
-            Qi = Di.bottomLeft,
-            zi = vi(ii, Wi, Zi, Xi, Qi),
-            Yi = [];
-          zi && Yi.push({
+            }(nt[0].points[0], nt[0].points[1], nt[0].points[2]),
+            Mt = Ut.topRight,
+            it = Ut.topLeft,
+            Wt = Ut.bottomLeft,
+            ft = dt(tt, Nt, Mt, it, Wt),
+            Kt = [];
+          ft && Kt.push({
             alignmentPattern: {
-              x: zi.alignmentPattern.x,
-              y: zi.alignmentPattern.y
+              x: ft.alignmentPattern.x,
+              y: ft.alignmentPattern.y
             },
             bottomLeft: {
-              x: Qi.x,
-              y: Qi.y
+              x: Wt.x,
+              y: Wt.y
             },
-            dimension: zi.dimension,
+            dimension: ft.dimension,
             topLeft: {
-              x: Xi.x,
-              y: Xi.y
+              x: it.x,
+              y: it.y
             },
             topRight: {
-              x: Zi.x,
-              y: Zi.y
+              x: Mt.x,
+              y: Mt.y
             }
           });
-          var di = Ii(ii, Zi),
-            si = Ii(ii, Xi),
-            Oi = Ii(ii, Qi),
-            ti = vi(ii, Wi, di, si, Oi);
-          return ti && Yi.push({
+          var Zt = Dt(tt, Mt),
+            Xt = Dt(tt, it),
+            Qt = Dt(tt, Wt),
+            wt = dt(tt, Nt, Zt, Xt, Qt);
+          return wt && Kt.push({
             alignmentPattern: {
-              x: ti.alignmentPattern.x,
-              y: ti.alignmentPattern.y
+              x: wt.alignmentPattern.x,
+              y: wt.alignmentPattern.y
             },
             bottomLeft: {
-              x: Oi.x,
-              y: Oi.y
+              x: Qt.x,
+              y: Qt.y
             },
             topLeft: {
-              x: si.x,
-              y: si.y
+              x: Xt.x,
+              y: Xt.y
             },
             topRight: {
-              x: di.x,
-              y: di.y
+              x: Zt.x,
+              y: Zt.y
             },
-            dimension: ti.dimension
-          }), 0 === Yi.length ? null : Yi
+            dimension: wt.dimension
+          }), 0 === Kt.length ? null : Kt
         }
       }]).default
-    }, ii.exports = ui()
+    }, tt.exports = rt()
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

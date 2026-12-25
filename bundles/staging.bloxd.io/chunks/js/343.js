@@ -1,65 +1,65 @@
 export const id = 343;
 export const ids = [343];
 export const modules = {
-  43909: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      VenatusHashedEmailId: () => Si,
-      hashEmailForVenatus: () => vi,
-      normaliseEmailForVenatus: () => Ii,
-      startVenatusHashedEmailId: () => Pi
+  43967: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      VenatusHashedEmailId: () => xt,
+      hashEmailForVenatus: () => dt,
+      normaliseEmailForVenatus: () => Dt,
+      startVenatusHashedEmailId: () => nt
     });
-    var ei = Ui(1073),
-      Ri = Ui(1182),
-      Wi = Ui(1755),
-      mi = Ui(6521),
-      li = Ui(31),
-      Gi = Ui(1399);
+    var kt = Bt(1057),
+      St = Bt(1156),
+      Nt = Bt(1745),
+      gt = Bt(6360),
+      Lt = Bt(19),
+      Yt = Bt(1375);
 
-    function Ii(ii) {
-      const ui = ii.trim().toLowerCase(),
-        Ui = ui.lastIndexOf("@");
-      return "gmail.com" !== ui.slice(Ui + 1) ? ui : `${ui.slice(0,Ui).replace(/\+.*$/,"").replaceAll(".","")}@gmail.com`
+    function Dt(tt) {
+      const rt = tt.trim().toLowerCase(),
+        Bt = rt.lastIndexOf("@");
+      return "gmail.com" !== rt.slice(Bt + 1) ? rt : `${rt.slice(0,Bt).replace(/\+.*$/,"").replaceAll(".","")}@gmail.com`
     }
-    async function vi(ii) {
-      const ui = await crypto.subtle.digest("SHA-256", (new TextEncoder).encode(Ii(ii)));
-      return (0, mi.g)(new Uint8Array(ui))
+    async function dt(tt) {
+      const rt = await crypto.subtle.digest("SHA-256", (new TextEncoder).encode(Dt(tt)));
+      return (0, gt.k)(new Uint8Array(rt))
     }
-    class Si {
-      constructor(ii, ui, Ui) {
-        this.firebaseSdk = ii, this.setHashedEmail = ui, this.clearHashedEmail = Ui, this.sentHash = null, this.latestUpdate = 0
+    class xt {
+      constructor(tt, rt, Bt) {
+        this.firebaseSdk = tt, this.setHashedEmail = rt, this.clearHashedEmail = Bt, this.sentHash = null, this.latestUpdate = 0
       }
-      async onLogin(ii) {
-        const ui = ++this.latestUpdate,
-          Ui = (0, ei.j)(Ri.n, ii) ? await this.emailOf(ii) : null,
-          Wi = null === Ui ? null : await vi(Ui);
-        ui === this.latestUpdate && Wi !== this.sentHash && (this.sentHash = Wi, null === Wi ? this.clearHashedEmail() : this.setHashedEmail(Wi))
+      async onLogin(tt) {
+        const rt = ++this.latestUpdate,
+          Bt = (0, kt.j)(St.p, tt) ? await this.emailOf(tt) : null,
+          Nt = null === Bt ? null : await dt(Bt);
+        rt === this.latestUpdate && Nt !== this.sentHash && (this.sentHash = Nt, null === Nt ? this.clearHashedEmail() : this.setHashedEmail(Nt))
       }
-      async emailOf(ii) {
-        var ui, Ui;
-        const ei = null !== (ui = await (null === (Ui = await this.firebaseSdk()) || void 0 === Ui ? void 0 : Ui.getCurrentUserEmail(ii))) && void 0 !== ui ? ui : null;
-        return null === ei && console.warn(`AD: The ${ii} login has no email to hash for Venatus`), ei
+      async emailOf(tt) {
+        var rt, Bt;
+        const kt = null !== (rt = await (null === (Bt = await this.firebaseSdk()) || void 0 === Bt ? void 0 : Bt.getCurrentUserEmail(tt))) && void 0 !== rt ? rt : null;
+        return null === kt && console.warn(`AD: The ${tt} login has no email to hash for Venatus`), kt
       }
     }
 
-    function Pi() {
-      const ii = new Si((() => Wi.bloxdSdkManager.firebase()), (ii => {
-          window.__VM.push(((ui, Ui) => {
-            Ui.Instances.userIdentityManager.setUserHashedUserEmail(ii), console.log("AD: Gave Venatus the hashed email ID", ii)
+    function nt() {
+      const tt = new xt((() => Nt.bloxdSdkManager.firebase()), (tt => {
+          window.__VM.push(((rt, Bt) => {
+            Bt.Instances.userIdentityManager.setUserHashedUserEmail(tt), console.log("AD: Gave Venatus the hashed email ID", tt)
           }))
         }), (() => {
-          window.__VM.push(((ii, ui) => {
-            ui.Instances.userIdentityManager.clear(), console.log("AD: Cleared Venatus's hashed email ID")
+          window.__VM.push(((tt, rt) => {
+            rt.Instances.userIdentityManager.clear(), console.log("AD: Cleared Venatus's hashed email ID")
           }))
         })),
-        ui = ui => {
-          ii.onLogin(ui.type).catch((ii => {
-            console.error("AD: Failed to give Venatus the hashed email ID:", ii)
+        rt = rt => {
+          tt.onLogin(rt.type).catch((tt => {
+            console.error("AD: Failed to give Venatus the hashed email ID:", tt)
           }))
         },
-        Ui = Gi.userContextManager.peekCurrentUserContext();
-      null !== Ui && ui(Ui), li.h.subscribe("userContextUpdated", ui)
+        Bt = Yt.userContextManager.peekCurrentUserContext();
+      null !== Bt && rt(Bt), Lt.g.subscribe("userContextUpdated", rt)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,243 +1,243 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  44244: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      d: () => Wi
+  44316: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt,
+      g: () => Nt
     });
-    var ei = Ui(3057),
-      Ri = Ui(162);
+    var kt = Bt(3013),
+      St = Bt(153);
 
-    function Wi(ii, ui) {
-      return null !== ii.gameSource && (0, ei.k)(ui, ii.gameSource)
+    function Nt(tt, rt) {
+      return null !== tt.gameSource && (0, kt.r)(rt, tt.gameSource)
     }
 
-    function mi(ii, ui) {
-      if (null === ii.gameSource || "" === ii.gameSource || null === ui) return !0;
-      const Ui = (0, Ri.j)(ui) ? (0, Ri.t)(ui) : null;
-      return null !== Ui && Wi(ii, Ui)
+    function gt(tt, rt) {
+      if (null === tt.gameSource || "" === tt.gameSource || null === rt) return !0;
+      const Bt = (0, St.j)(rt) ? (0, St.u)(rt) : null;
+      return null !== Bt && Nt(tt, Bt)
     }
   },
-  44182: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ii
+  44252: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Dt
     });
-    var ei = Ui(442);
+    var kt = Bt(461);
 
-    function Ri(ii, ui) {
+    function St(tt, rt) {
       const {
-        width: Ui,
-        height: ei
-      } = ii, Ri = 32 - Math.clz32(Math.max(Ui, ei)), mi = Array.from({
-        length: Ri
-      }, ((ii, ui) => [Math.max(Ui >> ui, 1), Math.max(ei >> ui, 1)])), li = new Uint8Array(mi.reduce(((ii, ui) => {
-        let [Ui, ei] = ui;
-        return ii + Ui * ei * 4
+        width: Bt,
+        height: kt
+      } = tt, St = 32 - Math.clz32(Math.max(Bt, kt)), gt = Array.from({
+        length: St
+      }, ((tt, rt) => [Math.max(Bt >> rt, 1), Math.max(kt >> rt, 1)])), Lt = new Uint8Array(gt.reduce(((tt, rt) => {
+        let [Bt, kt] = rt;
+        return tt + Bt * kt * 4
       }), 0));
-      let Gi = ii.pixels,
-        Ii = mi[0],
-        vi = 0;
-      for (const [Si, Pi] of mi.entries()) {
-        const ii = li.subarray(vi, vi + Pi[0] * Pi[1] * 4);
-        0 !== Si || ui ? Wi(Gi, Ii, ii, Pi, ui) : ii.set(Gi), Gi = ii, Ii = Pi, vi += ii.length
+      let Yt = tt.pixels,
+        Dt = gt[0],
+        dt = 0;
+      for (const [xt, nt] of gt.entries()) {
+        const tt = Lt.subarray(dt, dt + nt[0] * nt[1] * 4);
+        0 !== xt || rt ? Nt(Yt, Dt, tt, nt, rt) : tt.set(Yt), Yt = tt, Dt = nt, dt += tt.length
       }
       return {
-        width: Ui,
-        height: ei,
-        texels: li
+        width: Bt,
+        height: kt,
+        texels: Lt
       }
     }
 
-    function Wi(ii, ui, Ui, ei, Ri) {
-      let [Wi, mi] = ui, [li, Gi] = ei;
-      const Ii = new Float64Array(7),
-        vi = (ui, Ui, ei, Ri) => {
-          Ii.fill(0);
-          for (let mi = Ui; mi < Ri; mi++)
-            for (let Ui = ui; Ui < ei; Ui++) {
-              const ui = 4 * (mi * Wi + Ui),
-                ei = ii[ui + 3];
-              Ii[3] += ei;
-              for (let Ui = 0; Ui < 3; Ui++) Ii[Ui] += ii[ui + Ui] * ei, Ii[4 + Ui] += ii[ui + Ui]
+    function Nt(tt, rt, Bt, kt, St) {
+      let [Nt, gt] = rt, [Lt, Yt] = kt;
+      const Dt = new Float64Array(7),
+        dt = (rt, Bt, kt, St) => {
+          Dt.fill(0);
+          for (let gt = Bt; gt < St; gt++)
+            for (let Bt = rt; Bt < kt; Bt++) {
+              const rt = 4 * (gt * Nt + Bt),
+                kt = tt[rt + 3];
+              Dt[3] += kt;
+              for (let Bt = 0; Bt < 3; Bt++) Dt[Bt] += tt[rt + Bt] * kt, Dt[4 + Bt] += tt[rt + Bt]
             }
         },
-        Si = (ii, ui, Ui) => Math.floor(Math.max(ii, 0) * Ui / ui),
-        Pi = (ii, ui, Ui) => Math.min(Math.ceil((Math.min(ii, ui - 1) + 1) * Ui / ui), Ui);
-      for (let Di = 0, Zi = 0; Di < Gi; Di++) {
-        const [ii, ui] = [Si(Di, Gi, mi), Pi(Di, Gi, mi)];
-        for (let ei = 0; ei < li; ei++, Zi += 4) {
-          const [Xi, Qi] = [Si(ei, li, Wi), Pi(ei, li, Wi)], zi = (Qi - Xi) * (ui - ii);
-          vi(Xi, ii, Qi, ui);
-          let [Yi, di] = [Ii[3], 0];
-          if (Ui[Zi + 3] = Math.round(Yi / zi), 0 === Yi) {
-            const [ii, ui, Ui] = Ii.subarray(4);
-            Ri && (vi(Si(ei - 2, li, Wi), Si(Di - 2, Gi, mi), Pi(ei + 2, li, Wi), Pi(Di + 2, Gi, mi)), Yi = Ii[3]), 0 === Yi && (Ii.set([ii, ui, Ui], 4), [Yi, di] = [zi, 4])
+        xt = (tt, rt, Bt) => Math.floor(Math.max(tt, 0) * Bt / rt),
+        nt = (tt, rt, Bt) => Math.min(Math.ceil((Math.min(tt, rt - 1) + 1) * Bt / rt), Bt);
+      for (let Ut = 0, Mt = 0; Ut < Yt; Ut++) {
+        const [tt, rt] = [xt(Ut, Yt, gt), nt(Ut, Yt, gt)];
+        for (let kt = 0; kt < Lt; kt++, Mt += 4) {
+          const [it, Wt] = [xt(kt, Lt, Nt), nt(kt, Lt, Nt)], ft = (Wt - it) * (rt - tt);
+          dt(it, tt, Wt, rt);
+          let [Kt, Zt] = [Dt[3], 0];
+          if (Bt[Mt + 3] = Math.round(Kt / ft), 0 === Kt) {
+            const [tt, rt, Bt] = Dt.subarray(4);
+            St && (dt(xt(kt - 2, Lt, Nt), xt(Ut - 2, Yt, gt), nt(kt + 2, Lt, Nt), nt(Ut + 2, Yt, gt)), Kt = Dt[3]), 0 === Kt && (Dt.set([tt, rt, Bt], 4), [Kt, Zt] = [ft, 4])
           }
-          for (let ii = 0; ii < 3; ii++) Ui[Zi + ii] = Math.round(Ii[di + ii] / Yi)
+          for (let tt = 0; tt < 3; tt++) Bt[Mt + tt] = Math.round(Dt[Zt + tt] / Kt)
         }
       }
     }
-    var mi = Ui(44184),
-      li = Ui(41984);
-    async function Gi(ii) {
-      const ui = await (0, mi.l)({
-        Helmet: Ui(44216),
-        Chestplate: Ui(44223),
-        Gauntlets: Ui(44225),
-        Leggings: Ui(44228),
-        Boots: Ui(44236)
-      } [ei.b[ii]]);
+    var gt = Bt(44257),
+      Lt = Bt(42048);
+    async function Yt(tt) {
+      const rt = await (0, gt.m)({
+        Helmet: Bt(44282),
+        Chestplate: Bt(44288),
+        Gauntlets: Bt(44291),
+        Leggings: Bt(44300),
+        Boots: Bt(44305)
+      } [kt.c[tt]]);
       try {
-        return (0, li.p)(ui)
+        return (0, Lt.r)(rt)
       } finally {
-        ui.close()
+        rt.close()
       }
     }
-    const Ii = new class {
+    const Dt = new class {
       constructor() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Gi,
-          ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mi.x,
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mi.v;
-        this.decode = ii, this.register = ui, this.registerWithLevels = Ui, this.decoded = new Map
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Yt,
+          rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gt.x,
+          Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : gt.u;
+        this.decode = tt, this.register = rt, this.registerWithLevels = Bt, this.decoded = new Map
       }
       warm() {
-        for (let ii = 0; ii < ei.b.length; ii++) this.part(ii).catch((ui => {
-          console.warn(`The grayscale armour ${ei.b[ii]} image didn't decode ahead of use`, ui)
+        for (let tt = 0; tt < kt.c.length; tt++) this.part(tt).catch((rt => {
+          console.warn(`The grayscale armour ${kt.c[tt]} image didn't decode ahead of use`, rt)
         }))
       }
-      async load(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async load(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         const {
-          width: Wi,
-          height: li,
-          pixels: Gi
-        } = await this.part(ii), Ii = function(ii, ui) {
-          const Ui = new Uint8ClampedArray(ii.length);
-          for (let ei = 0; ei < ii.length; ei += 4) Ui[ei] = Math.round(ii[ei] * ui[0] / 255), Ui[ei + 1] = Math.round(ii[ei + 1] * ui[1] / 255), Ui[ei + 2] = Math.round(ii[ei + 2] * ui[2] / 255), Ui[ei + 3] = ii[ei + 3];
-          return Ui
-        }(Gi, function(ii) {
-          return [ii >>> 16 & 255, ii >>> 8 & 255, 255 & ii]
-        }(ui)), vi = null === Ui ? null : this.registerWithLevels((() => Ri({
-          width: Wi,
-          height: li,
-          pixels: new Uint8Array(Ii.buffer)
-        }, Ui.bleed)));
-        if (null !== vi) return vi;
-        const Si = `grayscale armour ${ei.b[ii]}`,
-          Pi = () => createImageBitmap(new ImageData(Ii, Wi, li), {
+          width: Nt,
+          height: Lt,
+          pixels: Yt
+        } = await this.part(tt), Dt = function(tt, rt) {
+          const Bt = new Uint8ClampedArray(tt.length);
+          for (let kt = 0; kt < tt.length; kt += 4) Bt[kt] = Math.round(tt[kt] * rt[0] / 255), Bt[kt + 1] = Math.round(tt[kt + 1] * rt[1] / 255), Bt[kt + 2] = Math.round(tt[kt + 2] * rt[2] / 255), Bt[kt + 3] = tt[kt + 3];
+          return Bt
+        }(Yt, function(tt) {
+          return [tt >>> 16 & 255, tt >>> 8 & 255, 255 & tt]
+        }(rt)), dt = null === Bt ? null : this.registerWithLevels((() => St({
+          width: Nt,
+          height: Lt,
+          pixels: new Uint8Array(Dt.buffer)
+        }, Bt.bleed)));
+        if (null !== dt) return dt;
+        const xt = `grayscale armour ${kt.c[tt]}`,
+          nt = () => createImageBitmap(new ImageData(Dt, Nt, Lt), {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           });
-        let Di;
+        let Ut;
         try {
-          Di = await Pi()
-        } catch (Zi) {
-          throw new mi.g("decode", Si, {
-            cause: Zi
+          Ut = await nt()
+        } catch (Mt) {
+          throw new gt.f("decode", xt, {
+            cause: Mt
           })
         }
         return {
-          id: this.register(Di, new Uint8Array(Ii.buffer), Pi, Si),
-          width: Wi,
-          height: li
+          id: this.register(Ut, new Uint8Array(Dt.buffer), nt, xt),
+          width: Nt,
+          height: Lt
         }
       }
-      part(ii) {
-        const ui = this.decoded.get(ii);
-        if (void 0 !== ui) return ui;
-        const Ui = this.decode(ii).catch((ui => {
-          throw this.decoded.delete(ii), ui instanceof mi.g ? ui : new mi.g("decode", `grayscale armour ${ei.b[ii]}`, {
-            cause: ui
+      part(tt) {
+        const rt = this.decoded.get(tt);
+        if (void 0 !== rt) return rt;
+        const Bt = this.decode(tt).catch((rt => {
+          throw this.decoded.delete(tt), rt instanceof gt.f ? rt : new gt.f("decode", `grayscale armour ${kt.c[tt]}`, {
+            cause: rt
           })
         }));
-        return this.decoded.set(ii, Ui), Ui
+        return this.decoded.set(tt, Bt), Bt
       }
     }
   },
-  44104: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Si
+  44175: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => xt
     });
-    var ei = Ui(7164),
-      Ri = Ui(1019),
-      Wi = Ui(45),
-      mi = Ui(1017),
-      li = Ui(6242),
-      Gi = Ui(41756);
-    const Ii = "webGpuHiddenKills";
+    var kt = Bt(6983),
+      St = Bt(1005),
+      Nt = Bt(31),
+      gt = Bt(1003),
+      Lt = Bt(6101),
+      Yt = Bt(41806);
+    const Dt = "webGpuHiddenKills";
 
-    function vi(ii, ui) {
-      const Ui = ii;
+    function dt(tt, rt) {
+      const Bt = tt;
       return {
-        lastKillAt: "number" === typeof(null === Ui || void 0 === Ui ? void 0 : Ui.lastKillAt) && Number.isFinite(Ui.lastKillAt) && Ui.lastKillAt <= ui ? Ui.lastKillAt : null,
-        restoresAt: Array.isArray(null === Ui || void 0 === Ui ? void 0 : Ui.restoresAt) ? Ui.restoresAt.filter((ii => "number" === typeof ii && ii > ui - 864e5 && ii <= ui)) : []
+        lastKillAt: "number" === typeof(null === Bt || void 0 === Bt ? void 0 : Bt.lastKillAt) && Number.isFinite(Bt.lastKillAt) && Bt.lastKillAt <= rt ? Bt.lastKillAt : null,
+        restoresAt: Array.isArray(null === Bt || void 0 === Bt ? void 0 : Bt.restoresAt) ? Bt.restoresAt.filter((tt => "number" === typeof tt && tt > rt - 864e5 && tt <= rt)) : []
       }
     }
-    const Si = new class {
-      constructor(ii) {
-        this.deps = ii, this.enabled = void 0, this.restoredCount = 0, this.lossCount = 0, this.frameAt = null, this.gameFrameAt = null, this.frameHidden = !1, this.log = null, this.unshown = null, this.restoredInShow = void 0, this.heldBack = null, this.due = null, this.fellBack = null
+    const xt = new class {
+      constructor(tt) {
+        this.deps = tt, this.enabled = void 0, this.restoredCount = 0, this.lossCount = 0, this.frameAt = null, this.gameFrameAt = null, this.frameHidden = !1, this.log = null, this.unshown = null, this.restoredInShow = void 0, this.heldBack = null, this.due = null, this.fellBack = null
       }
-      beforeFrame(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "game",
-          ei = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      beforeFrame(tt, rt) {
+        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "game",
+          kt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
         this.enabled ??= this.deps.on();
-        let Ri = null;
-        "game" === Ui && (Ri = this.watch(ui, ei), this.gameFrameAt = ui), this.frameAt = ui;
-        const Wi = this.mark(ui, Ui),
+        let St = null;
+        "game" === Bt && (St = this.watch(rt, kt), this.gameFrameAt = rt), this.frameAt = rt;
+        const Nt = this.mark(rt, Bt),
           {
-            Iw: mi
-          } = ii;
-        return null === mi || void 0 === mi || mi(Wi), Ri
+            pG: gt
+          } = tt;
+        return null === gt || void 0 === gt || gt(Nt), St
       }
-      mark(ii, ui) {
+      mark(tt, rt) {
         if (this.heldBack = null, this.frameHidden = !1, !this.enabled || !0 !== this.deps.restoresSkipped()) return !1;
-        if (this.frameHidden = this.deps.hidden(ii) && (void 0 === this.restoredInShow || this.deps.visibilityChangedAt() !== this.restoredInShow), !this.frameHidden || "game" !== ui || null !== this.fellBack || !1 !== this.deps.adapterRestoreLost()) return !1;
-        const Ui = this.deps.wallNow(),
-          ei = this.readLog(Ui);
-        return this.restoredCount >= 3 ? this.heldBack = "max" : ei.restoresAt.length >= 3 ? this.heldBack = "day" : null !== ei.lastKillAt && Ui - ei.lastKillAt < 18e4 && (this.heldBack = "gap"), null === this.heldBack
+        if (this.frameHidden = this.deps.hidden(tt) && (void 0 === this.restoredInShow || this.deps.visibilityChangedAt() !== this.restoredInShow), !this.frameHidden || "game" !== rt || null !== this.fellBack || !1 !== this.deps.adapterRestoreLost()) return !1;
+        const Bt = this.deps.wallNow(),
+          kt = this.readLog(Bt);
+        return this.restoredCount >= 3 ? this.heldBack = "max" : kt.restoresAt.length >= 3 ? this.heldBack = "day" : null !== kt.lastKillAt && Bt - kt.lastKillAt < 18e4 && (this.heldBack = "gap"), null === this.heldBack
       }
-      readLog(ii) {
-        return (null === this.log || Math.abs(ii - this.log.readAt) >= 1e3) && (this.log = {
-          log: vi(this.deps.readLog(), ii),
-          readAt: ii
+      readLog(tt) {
+        return (null === this.log || Math.abs(tt - this.log.readAt) >= 1e3) && (this.log = {
+          log: dt(this.deps.readLog(), tt),
+          readAt: tt
         }), this.log.log
       }
-      noteKill(ii) {
-        const ui = this.deps.wallNow(),
+      noteKill(tt) {
+        const rt = this.deps.wallNow(),
           {
-            restoresAt: Ui
-          } = vi(this.deps.readLog(), ui),
-          ei = {
-            lastKillAt: ui,
-            restoresAt: ii ? [...Ui, ui] : Ui
+            restoresAt: Bt
+          } = dt(this.deps.readLog(), rt),
+          kt = {
+            lastKillAt: rt,
+            restoresAt: tt ? [...Bt, rt] : Bt
           };
         this.log = {
-          log: ei,
-          readAt: ui
-        }, this.deps.writeLog(ei)
+          log: kt,
+          readAt: rt
+        }, this.deps.writeLog(kt)
       }
-      watch(ii, ui) {
+      watch(tt, rt) {
         const {
-          unshown: Ui
+          unshown: Bt
         } = this;
-        if (null !== Ui && null === this.due) {
-          const ei = this.deps.drewAt();
-          null !== ei && ei > Ui.since ? this.unshown = null : ui && !this.deps.pageHidden() && null !== this.gameFrameAt && (Ui.shownMs += Math.min(Math.max(0, ii - this.gameFrameAt), 1e3), Ui.shownMs >= 2e4 && (this.due = "unshown"))
+        if (null !== Bt && null === this.due) {
+          const kt = this.deps.drewAt();
+          null !== kt && kt > Bt.since ? this.unshown = null : rt && !this.deps.pageHidden() && null !== this.gameFrameAt && (Bt.shownMs += Math.min(Math.max(0, tt - this.gameFrameAt), 1e3), Bt.shownMs >= 2e4 && (this.due = "unshown"))
         }
-        const ei = this.due;
-        return null === ei || null !== this.fellBack ? null : (this.fellBack = ei, this.unshown = null, ei)
+        const kt = this.due;
+        return null === kt || null !== this.fellBack ? null : (this.fellBack = kt, this.unshown = null, kt)
       }
-      lost(ii, ui) {
-        var Ui, Ri;
+      lost(tt, rt) {
+        var Bt, St;
         this.lossCount++;
-        const Wi = !0 === this.enabled && !0 === (null === ii || void 0 === ii || null === (Ui = (Ri = ii).Jw) || void 0 === Ui ? void 0 : Ui.call(Ri));
-        var mi;
-        (this.frameHidden && this.noteKill(Wi), Wi) ? (this.restoredCount++, this.unshown = {
-          since: null !== (mi = this.frameAt) && void 0 !== mi ? mi : 0,
+        const Nt = !0 === this.enabled && !0 === (null === tt || void 0 === tt || null === (Bt = (St = tt).JG) || void 0 === Bt ? void 0 : Bt.call(St));
+        var gt;
+        (this.frameHidden && this.noteKill(Nt), Nt) ? (this.restoredCount++, this.unshown = {
+          since: null !== (gt = this.frameAt) && void 0 !== gt ? gt : 0,
           shownMs: 0
-        }, this.restoredInShow = this.deps.visibilityChangedAt(), void 0 !== ui && (0, ei.n)(ui) || (this.due ??= "not_process")) : null !== this.heldBack && null === this.fellBack && (this.fellBack = this.heldBack);
-        return Wi
+        }, this.restoredInShow = this.deps.visibilityChangedAt(), void 0 !== rt && (0, kt.t)(rt) || (this.due ??= "not_process")) : null !== this.heldBack && null === this.fellBack && (this.fellBack = this.heldBack);
+        return Nt
       }
       get restored() {
         return this.restoredCount
@@ -246,46 +246,46 @@ export const modules = {
         return this.lossCount
       }
       get fallback() {
-        var ii;
-        return null !== (ii = this.fellBack) && void 0 !== ii ? ii : this.heldBack
+        var tt;
+        return null !== (tt = this.fellBack) && void 0 !== tt ? tt : this.heldBack
       }
     }({
-      on: li.d,
-      hidden: ii => "hidden" === (0, mi.m)((0, Ri.i)(), ii),
-      restoresSkipped: () => (0, Gi.P)(),
-      adapterRestoreLost: () => (0, Gi.N)(),
-      drewAt: () => (0, Ri.i)(),
+      on: Lt.f,
+      hidden: tt => "hidden" === (0, gt.n)((0, St.f)(), tt),
+      restoresSkipped: () => (0, Yt.$)(),
+      adapterRestoreLost: () => (0, Yt.X)(),
+      drewAt: () => (0, St.f)(),
       pageHidden: () => document.hidden,
-      visibilityChangedAt: () => (0, Ri.e)(),
+      visibilityChangedAt: () => (0, St.e)(),
       wallNow: () => Date.now(),
-      readLog: () => Wi.i.getItem(Ii),
-      writeLog: ii => {
-        Wi.i.setItem(Ii, ii)
+      readLog: () => Nt.i.getItem(Dt),
+      writeLog: tt => {
+        Nt.i.setItem(Dt, tt)
       }
     })
   },
-  44176: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => vi,
-      e: () => si,
-      g: () => Qi,
-      i: () => zi,
-      m: () => di
+  44247: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => dt,
+      g: () => Xt,
+      i: () => Wt,
+      k: () => ft,
+      m: () => Zt
     });
-    var ei = Ui(3395),
-      Ri = Ui(4815),
-      Wi = Ui(41918),
-      mi = Ui(41975),
-      li = Ui(41968),
-      Gi = Ui(44182),
-      Ii = Ui(44184);
-    const vi = 396,
-      Si = 1,
-      Pi = 2,
-      Di = 3,
-      Zi = 1,
-      Xi = 2,
-      Qi = {
+    var kt = Bt(3304),
+      St = Bt(4694),
+      Nt = Bt(41976),
+      gt = Bt(42033),
+      Lt = Bt(42030),
+      Yt = Bt(44252),
+      Dt = Bt(44257);
+    const dt = 396,
+      xt = 1,
+      nt = 2,
+      Ut = 3,
+      Mt = 1,
+      it = 2,
+      Wt = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -296,39 +296,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      zi = {
+      ft = {
         File: 0,
         Item: 1
       },
-      Yi = [15e3, 6e4];
+      Kt = [15e3, 6e4];
 
-    function di(ii) {
-      (0, mi.j)().catch((() => {}));
-      let ui = null;
+    function Zt(tt) {
+      (0, gt.l)().catch((() => {}));
+      let rt = null;
       return {
-        glbUrl: ii,
-        lifeformAtlasUrl: async ii => (await (0, mi.j)()).lifeformAtlasUrl(ii),
-        armourAtlasUrl: async () => (await Ui.e(9).then((() => Ui(39557)))).armourAtlasUrl,
-        capeUrl: async ii => (await (0, mi.j)()).capeUrl(ii),
-        attachmentImageUrl: async ii => (await (0, mi.j)()).attachmentImageUrl(ii),
-        blockImageUrl: async ii => (await (0, mi.j)()).blockImageUrl(ii),
-        groupAtlasUrl: async ii => (await (0, mi.j)()).groupAtlasUrl(ii),
-        particleTextureUrl: async ii => (await (0, mi.j)()).particleTextureUrl(ii),
-        particleItemUrl: async ii => (ui ??= Ui.e(52).then((() => Ui(55592))).catch((ii => {
-          throw ui = null, ii
-        })), (await ui).particleItemUrl(ii))
+        glbUrl: tt,
+        lifeformAtlasUrl: async tt => (await (0, gt.l)()).lifeformAtlasUrl(tt),
+        armourAtlasUrl: async () => (await Bt.e(9).then((() => Bt(39609)))).armourAtlasUrl,
+        capeUrl: async tt => (await (0, gt.l)()).capeUrl(tt),
+        attachmentImageUrl: async tt => (await (0, gt.l)()).attachmentImageUrl(tt),
+        blockImageUrl: async tt => (await (0, gt.l)()).blockImageUrl(tt),
+        groupAtlasUrl: async tt => (await (0, gt.l)()).groupAtlasUrl(tt),
+        particleTextureUrl: async tt => (await (0, gt.l)()).particleTextureUrl(tt),
+        particleItemUrl: async tt => (rt ??= Bt.e(52).then((() => Bt(55473))).catch((tt => {
+          throw rt = null, tt
+        })), (await rt).particleItemUrl(tt))
       }
     }
-    class si {
-      constructor(ii, ui) {
-        var Ui, ei, Ri, Wi, vi;
-        let Si = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = ii, this.onFailure = ui, this.loading = new Map, this.late = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.onLateAnswer = void 0, this.JD = !1;
-        const Pi = null !== (Ui = Si.pace) && void 0 !== Ui ? Ui : li.i,
-          Di = null !== (ei = Si.load) && void 0 !== ei ? ei : (ii, ui, Ui, ei) => (0, Ii.p)(this, ii, Si.fetchImage, ui, Ui, ei);
-        this.load = (ii, ui, Ui, ei) => Pi((() => Di(ii, ui, Ui, ei))), this.release = null !== (Ri = Si.release) && void 0 !== Ri ? Ri : ii => {
-          (0, Ii.D)(this, ii)
-        }, this.fetchFile = null !== (Wi = Si.fetchFile) && void 0 !== Wi ? Wi : ii => (0, mi.h)(ii), this.greyscaleArmour = null !== (vi = Si.greyscaleArmour) && void 0 !== vi ? vi : Gi.e, this.onLateAnswer = Si.onLateAnswer
+    class Xt {
+      constructor(tt, rt) {
+        var Bt, kt, St, Nt, dt;
+        let xt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = tt, this.onFailure = rt, this.loading = new Map, this.late = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.onLateAnswer = void 0, this.nM = !1;
+        const nt = null !== (Bt = xt.pace) && void 0 !== Bt ? Bt : Lt.f,
+          Ut = null !== (kt = xt.load) && void 0 !== kt ? kt : (tt, rt, Bt, kt) => (0, Dt.q)(this, tt, xt.fetchImage, rt, Bt, kt);
+        this.load = (tt, rt, Bt, kt) => nt((() => Ut(tt, rt, Bt, kt))), this.release = null !== (St = xt.release) && void 0 !== St ? St : tt => {
+          (0, Dt.C)(this, tt)
+        }, this.fetchFile = null !== (Nt = xt.fetchFile) && void 0 !== Nt ? Nt : tt => (0, gt.f)(tt), this.greyscaleArmour = null !== (dt = xt.greyscaleArmour) && void 0 !== dt ? dt : Yt.e, this.onLateAnswer = xt.onLateAnswer
       }
       get waiting() {
         return this.ready.length
@@ -336,620 +336,620 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(ii, ui) {
-        this.glbWrittenImages.set(ii, Vi(ui))
+      glbWritten(tt, rt) {
+        this.glbWrittenImages.set(tt, yt(rt))
       }
-      glbTaken(ii, ui) {
-        const Ui = this.glbWrittenImages.get(ii);
-        this.glbWrittenImages.delete(ii), ui && this.setGlbImages(ii, void 0 !== Ui && Ui.length > 0 ? Ui : void 0)
+      glbTaken(tt, rt) {
+        const Bt = this.glbWrittenImages.get(tt);
+        this.glbWrittenImages.delete(tt), rt && this.setGlbImages(tt, void 0 !== Bt && Bt.length > 0 ? Bt : void 0)
       }
-      setGlbImages(ii, ui) {
-        var Ui;
-        this.glbTakenCount.set(ii, (null !== (Ui = this.glbTakenCount.get(ii)) && void 0 !== Ui ? Ui : 0) + 1), void 0 === ui ? this.glbImages.delete(ii) : this.glbImages.set(ii, ui);
-        const ei = new Map;
-        for (const Ri of [this.loading, this.late])
-          for (const [ui, {
-              key: Ui
-            }] of Ri) Ui.kind === Qi.Glb && Ui.word === ii && ei.set(ui, Ui);
-        for (let Ri = this.ready.length - 1; Ri >= 0; Ri--) {
+      setGlbImages(tt, rt) {
+        var Bt;
+        this.glbTakenCount.set(tt, (null !== (Bt = this.glbTakenCount.get(tt)) && void 0 !== Bt ? Bt : 0) + 1), void 0 === rt ? this.glbImages.delete(tt) : this.glbImages.set(tt, rt);
+        const kt = new Map;
+        for (const St of [this.loading, this.late])
+          for (const [rt, {
+              key: Bt
+            }] of St) Bt.kind === Wt.Glb && Bt.word === tt && kt.set(rt, Bt);
+        for (let St = this.ready.length - 1; St >= 0; St--) {
           const {
-            key: ui,
-            id: Ui
-          } = this.ready[Ri];
-          ui.kind === Qi.Glb && ui.word === ii && (this.ready.splice(Ri, 1), null !== Ui && (this.answered.delete(Ui), this.release(Ui)), ei.set(Oi(ui), ui))
+            key: rt,
+            id: Bt
+          } = this.ready[St];
+          rt.kind === Wt.Glb && rt.word === tt && (this.ready.splice(St, 1), null !== Bt && (this.answered.delete(Bt), this.release(Bt)), kt.set(Qt(rt), rt))
         }
-        this.loadAgain(ei.values())
+        this.loadAgain(kt.values())
       }
-      onEvent(ii) {
-        if (this.JD) return;
-        const ui = new DataView(ii.buffer, ii.byteOffset, ii.byteLength);
-        for (let Ui = 0; Ui + 8 <= ii.byteLength; Ui += 8) {
-          const ii = ui.getUint8(Ui),
-            ei = ui.getUint32(Ui + 4, !0);
-          if (ii === Di) {
-            this.onReleased(ei);
+      onEvent(tt) {
+        if (this.nM) return;
+        const rt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+        for (let Bt = 0; Bt + 8 <= tt.byteLength; Bt += 8) {
+          const tt = rt.getUint8(Bt),
+            kt = rt.getUint32(Bt + 4, !0);
+          if (tt === Ut) {
+            this.onReleased(kt);
             continue
           }
-          const Ri = ui.getUint8(Ui + 3),
-            Wi = 0 === (Ri & Zi) ? void 0 : {
-              bleed: 0 !== (Ri & Xi)
+          const St = rt.getUint8(Bt + 3),
+            Nt = 0 === (St & Mt) ? void 0 : {
+              bleed: 0 !== (St & it)
             },
-            mi = {
-              kind: ui.getUint8(Ui + 1),
-              index: ui.getUint8(Ui + 2),
-              word: ei,
-              mips: Wi
+            gt = {
+              kind: rt.getUint8(Bt + 1),
+              index: rt.getUint8(Bt + 2),
+              word: kt,
+              mips: Nt
             };
-          ii === Si ? this.want(mi) : ii === Pi && (this.loading.delete(Oi(mi)), this.endLate(Oi(mi)))
+          tt === xt ? this.want(gt) : tt === nt && (this.loading.delete(Qt(gt)), this.endLate(Qt(gt)))
         }
       }
-      onReleased(ii) {
-        const ui = this.answered.get(ii);
-        if (this.answered.delete(ii), this.release(ii), void 0 !== ui) {
-          for (const ii of this.answered.values())
-            if (Oi(ii) === Oi(ui)) return;
-          this.endLate(Oi(ui))
+      onReleased(tt) {
+        const rt = this.answered.get(tt);
+        if (this.answered.delete(tt), this.release(tt), void 0 !== rt) {
+          for (const tt of this.answered.values())
+            if (Qt(tt) === Qt(rt)) return;
+          this.endLate(Qt(rt))
         }
       }
-      reload(ii, ui) {
-        const Ui = Ui => ii.includes(Ui.kind) && (void 0 === ui || ui(Ui)),
-          ei = new Map;
-        for (const Ri of this.answered.values()) Ui(Ri) && ei.set(Oi(Ri), Ri);
-        for (const Ri of [this.loading, this.late])
-          for (const [ii, {
-              key: ui
-            }] of Ri) Ui(ui) && ei.set(ii, ui);
-        this.loadAgain(ei.values())
+      reload(tt, rt) {
+        const Bt = Bt => tt.includes(Bt.kind) && (void 0 === rt || rt(Bt)),
+          kt = new Map;
+        for (const St of this.answered.values()) Bt(St) && kt.set(Qt(St), St);
+        for (const St of [this.loading, this.late])
+          for (const [tt, {
+              key: rt
+            }] of St) Bt(rt) && kt.set(tt, rt);
+        this.loadAgain(kt.values())
       }
-      loadAgain(ii) {
-        for (const ui of ii) this.loading.delete(Oi(ui)), this.want(ui)
+      loadAgain(tt) {
+        for (const rt of tt) this.loading.delete(Qt(rt)), this.want(rt)
       }
-      drain(ii) {
-        if (null !== ii)
+      drain(tt) {
+        if (null !== tt)
           for (; this.ready.length > 0;) {
-            if (!ii(vi, 0, this.ready[0].record)) return;
+            if (!tt(dt, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.JD = !0, this.loading.clear();
-        for (const ii of this.late.keys()) this.endLate(ii);
+        this.nM = !0, this.loading.clear();
+        for (const tt of this.late.keys()) this.endLate(tt);
         this.ready.length = 0;
-        for (const ii of this.answered.keys()) this.release(ii);
+        for (const tt of this.answered.keys()) this.release(tt);
         this.answered.clear()
       }
-      want(ii) {
-        const ui = Oi(ii);
-        if (this.loading.has(ui)) return;
-        this.endLate(ui);
-        const Ui = {
-          key: ii
+      want(tt) {
+        const rt = Qt(tt);
+        if (this.loading.has(rt)) return;
+        this.endLate(rt);
+        const Bt = {
+          key: tt
         };
-        this.loading.set(ui, Ui), this.loadKey(ii).then((ei => {
-          this.JD || this.loading.get(ui) !== Ui ? this.release(ei.id) : (this.loading.delete(ui), this.answerLoaded(ii, ei))
-        }), (ei => {
-          if (this.JD || this.loading.get(ui) !== Ui) return;
-          this.loading.delete(ui), this.onFailure({
-            key: ii,
-            error: ei
+        this.loading.set(rt, Bt), this.loadKey(tt).then((kt => {
+          this.nM || this.loading.get(rt) !== Bt ? this.release(kt.id) : (this.loading.delete(rt), this.answerLoaded(tt, kt))
+        }), (kt => {
+          if (this.nM || this.loading.get(rt) !== Bt) return;
+          this.loading.delete(rt), this.onFailure({
+            key: tt,
+            error: kt
           });
-          const Ri = qi(ei);
+          const St = Ot(kt);
           this.ready.push({
-            record: ri(ii, Ri, null),
-            key: ii,
+            record: Pt(tt, St, null),
+            key: tt,
             id: null
-          }), this.tryLater(ii, Ri, 0)
+          }), this.tryLater(tt, St, 0)
         }))
       }
-      answerLoaded(ii, ui) {
-        this.answered.set(ui.id, ii), this.ready.push({
-          record: ri(ii, Wi.d.Loaded, ui),
-          key: ii,
-          id: ui.id
+      answerLoaded(tt, rt) {
+        this.answered.set(rt.id, tt), this.ready.push({
+          record: Pt(tt, Nt.b.Loaded, rt),
+          key: tt,
+          id: rt.id
         })
       }
-      tryLater(ii, ui, Ui) {
-        if (Ui >= Yi.length || gi.includes(ui) || ii.kind === Qi.Particle) return;
-        const ei = Oi(ii),
-          Ri = setTimeout((() => {
-            this.loadKey(ii).then((ui => {
-              var Ui;
-              this.late.get(ei) === Wi ? (this.late.delete(ei), this.answerLoaded(ii, ui), null === (Ui = this.onLateAnswer) || void 0 === Ui || Ui.call(this)) : this.release(ui.id)
-            }), (ui => {
-              this.late.get(ei) === Wi && (this.late.delete(ei), this.tryLater(ii, qi(ui), Ui + 1))
+      tryLater(tt, rt, Bt) {
+        if (Bt >= Kt.length || jt.includes(rt) || tt.kind === Wt.Particle) return;
+        const kt = Qt(tt),
+          St = setTimeout((() => {
+            this.loadKey(tt).then((rt => {
+              var Bt;
+              this.late.get(kt) === Nt ? (this.late.delete(kt), this.answerLoaded(tt, rt), null === (Bt = this.onLateAnswer) || void 0 === Bt || Bt.call(this)) : this.release(rt.id)
+            }), (rt => {
+              this.late.get(kt) === Nt && (this.late.delete(kt), this.tryLater(tt, Ot(rt), Bt + 1))
             }))
-          }), Yi[Ui]),
-          Wi = {
-            key: ii,
-            timer: Ri
+          }), Kt[Bt]),
+          Nt = {
+            key: tt,
+            timer: St
           };
-        this.late.set(ei, Wi)
+        this.late.set(kt, Nt)
       }
-      endLate(ii) {
-        var ui;
-        clearTimeout(null === (ui = this.late.get(ii)) || void 0 === ui ? void 0 : ui.timer), this.late.delete(ii)
+      endLate(tt) {
+        var rt;
+        clearTimeout(null === (rt = this.late.get(tt)) || void 0 === rt ? void 0 : rt.timer), this.late.delete(tt)
       }
-      async loadKey(ii) {
-        var ui, Ui = this;
-        const ei = function(ui, ei) {
-          var Ri;
-          let Wi = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          return Ui.load(ui, ei, Wi, null !== (Ri = ii.mips) && void 0 !== Ri ? Ri : null)
+      async loadKey(tt) {
+        var rt, Bt = this;
+        const kt = function(rt, kt) {
+          var St;
+          let Nt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          return Bt.load(rt, kt, Nt, null !== (St = tt.mips) && void 0 !== St ? St : null)
         };
-        switch (ii.kind) {
-          case Qi.Glb:
-            return ei(await this.glbImage(ii), "none");
-          case Qi.LifeformAtlas:
-            return ei(ti(await this.sources.lifeformAtlasUrl(ii.word), ii), "none", !0);
-          case Qi.ArmourAtlas:
-            return ei(ti(await this.sources.armourAtlasUrl(), ii), "none");
-          case Qi.Cape:
-            return ei(ti(await this.sources.capeUrl(ii.word), ii), "none");
-          case Qi.AttachmentImage:
-            return ei(ti(await this.sources.attachmentImageUrl(ii.word), ii), "none");
-          case Qi.GroupAtlas:
-            return ei(ti(await this.sources.groupAtlasUrl(ii.word), ii), "none");
-          case Qi.BlockImage:
-            return ei(ti(await this.sources.blockImageUrl(ii.word), ii), "none");
-          case Qi.Particle:
-            return ei(ti(await (ii.index === zi.Item ? this.sources.particleItemUrl(ii.word) : this.sources.particleTextureUrl(ii.word)), ii), "flipY");
-          case Qi.GreyscaleArmour:
-            return this.greyscaleArmour.load(ii.index, ii.word, null !== (ui = ii.mips) && void 0 !== ui ? ui : null);
+        switch (tt.kind) {
+          case Wt.Glb:
+            return kt(await this.glbImage(tt), "none");
+          case Wt.LifeformAtlas:
+            return kt(wt(await this.sources.lifeformAtlasUrl(tt.word), tt), "none", !0);
+          case Wt.ArmourAtlas:
+            return kt(wt(await this.sources.armourAtlasUrl(), tt), "none");
+          case Wt.Cape:
+            return kt(wt(await this.sources.capeUrl(tt.word), tt), "none");
+          case Wt.AttachmentImage:
+            return kt(wt(await this.sources.attachmentImageUrl(tt.word), tt), "none");
+          case Wt.GroupAtlas:
+            return kt(wt(await this.sources.groupAtlasUrl(tt.word), tt), "none");
+          case Wt.BlockImage:
+            return kt(wt(await this.sources.blockImageUrl(tt.word), tt), "none");
+          case Wt.Particle:
+            return kt(wt(await (tt.index === ft.Item ? this.sources.particleItemUrl(tt.word) : this.sources.particleTextureUrl(tt.word)), tt), "flipY");
+          case Wt.GreyscaleArmour:
+            return this.greyscaleArmour.load(tt.index, tt.word, null !== (rt = tt.mips) && void 0 !== rt ? rt : null);
           default:
-            throw new Ti(Wi.d.NoUrl, `image kind ${ii.kind}`)
+            throw new ht(Nt.b.NoUrl, `image kind ${tt.kind}`)
         }
       }
-      async glbImage(ii) {
-        var ui;
-        let Ui = this.glbImages.get(ii.word);
-        if (void 0 === Ui) {
-          const ui = this.glbTakenCount.get(ii.word),
-            ei = ti(await this.sources.glbUrl(ii.word), ii);
+      async glbImage(tt) {
+        var rt;
+        let Bt = this.glbImages.get(tt.word);
+        if (void 0 === Bt) {
+          const rt = this.glbTakenCount.get(tt.word),
+            kt = wt(await this.sources.glbUrl(tt.word), tt);
           try {
-            Ui = Vi(await this.fetchFile(ei))
-          } catch (Ri) {
-            throw new Ii.g("fetch", ei, {
-              cause: Ri
+            Bt = yt(await this.fetchFile(kt))
+          } catch (St) {
+            throw new Dt.f("fetch", kt, {
+              cause: St
             })
           }
-          this.glbTakenCount.get(ii.word) === ui && this.glbImages.set(ii.word, Ui)
+          this.glbTakenCount.get(tt.word) === rt && this.glbImages.set(tt.word, Bt)
         }
-        const ei = null === (ui = Ui) || void 0 === ui ? void 0 : ui[ii.index];
-        if (!ei) throw new Ti(Wi.d.NoImage, `image ${ii.index} of file ${2147483647&ii.word}`);
-        return ei
+        const kt = null === (rt = Bt) || void 0 === rt ? void 0 : rt[tt.index];
+        if (!kt) throw new ht(Nt.b.NoImage, `image ${tt.index} of file ${2147483647&tt.word}`);
+        return kt
       }
     }
 
-    function Oi(ii) {
+    function Qt(tt) {
       let {
-        kind: ui,
-        index: Ui,
-        word: ei
-      } = ii;
-      return `${ui}:${Ui}:${ei}`
+        kind: rt,
+        index: Bt,
+        word: kt
+      } = tt;
+      return `${rt}:${Bt}:${kt}`
     }
 
-    function ti(ii, ui) {
-      if (null === ii) throw new Ti(Wi.d.NoUrl, `no URL for image ${Oi(ui)}`);
-      return ii
+    function wt(tt, rt) {
+      if (null === tt) throw new ht(Nt.b.NoUrl, `no URL for image ${Qt(rt)}`);
+      return tt
     }
-    class Ti extends Error {
-      constructor(ii, ui) {
-        super(`${ui} is missing`), this.status = ii, this.name = "MissingImageError"
+    class ht extends Error {
+      constructor(tt, rt) {
+        super(`${rt} is missing`), this.status = tt, this.name = "MissingImageError"
       }
     }
 
-    function qi(ii) {
-      if (ii instanceof Ti) return ii.status;
-      const ui = !(ii instanceof Ii.g);
-      if (ui && !(0, Ri.g)(ii)) return Wi.d.Other;
-      if (!ui && "decode" === ii.stage) return Wi.d.Decode;
-      const Ui = ui ? null : ii.cause;
-      return Ui instanceof ei.f ? Ui.retryable ? Wi.d.HttpServer : Wi.d.HttpRefused : "onLine" in navigator && !navigator.onLine ? Wi.d.Offline : ui ? Wi.d.VS : Ui instanceof ei.k ? Wi.d.Stalled : Wi.d.Fetch
+    function Ot(tt) {
+      if (tt instanceof ht) return tt.status;
+      const rt = !(tt instanceof Dt.f);
+      if (rt && !(0, St.d)(tt)) return Nt.b.Other;
+      if (!rt && "decode" === tt.stage) return Nt.b.Decode;
+      const Bt = rt ? null : tt.cause;
+      return Bt instanceof kt.f ? Bt.retryable ? Nt.b.HttpServer : Nt.b.HttpRefused : "onLine" in navigator && !navigator.onLine ? Nt.b.Offline : rt ? Nt.b.Hx : Bt instanceof kt.l ? Nt.b.Stalled : Nt.b.Fetch
     }
-    const gi = [Wi.d.HttpRefused, Wi.d.NoUrl, Wi.d.NoImage, Wi.d.Other];
+    const jt = [Nt.b.HttpRefused, Nt.b.NoUrl, Nt.b.NoImage, Nt.b.Other];
 
-    function ri(ii, ui, Ui) {
-      var ei, Ri, Wi;
-      const mi = new Uint8Array(16),
-        li = new DataView(mi.buffer);
-      return li.setUint8(0, ii.kind), li.setUint8(1, ii.index), li.setUint8(2, ui), li.setUint32(4, ii.word, !0), li.setUint32(8, null !== (ei = null === Ui || void 0 === Ui ? void 0 : Ui.id) && void 0 !== ei ? ei : 0, !0), li.setUint16(12, Math.min(null !== (Ri = null === Ui || void 0 === Ui ? void 0 : Ui.width) && void 0 !== Ri ? Ri : 0, 65535), !0), li.setUint16(14, Math.min(null !== (Wi = null === Ui || void 0 === Ui ? void 0 : Ui.height) && void 0 !== Wi ? Wi : 0, 65535), !0), mi
+    function Pt(tt, rt, Bt) {
+      var kt, St, Nt;
+      const gt = new Uint8Array(16),
+        Lt = new DataView(gt.buffer);
+      return Lt.setUint8(0, tt.kind), Lt.setUint8(1, tt.index), Lt.setUint8(2, rt), Lt.setUint32(4, tt.word, !0), Lt.setUint32(8, null !== (kt = null === Bt || void 0 === Bt ? void 0 : Bt.id) && void 0 !== kt ? kt : 0, !0), Lt.setUint16(12, Math.min(null !== (St = null === Bt || void 0 === Bt ? void 0 : Bt.width) && void 0 !== St ? St : 0, 65535), !0), Lt.setUint16(14, Math.min(null !== (Nt = null === Bt || void 0 === Bt ? void 0 : Bt.height) && void 0 !== Nt ? Nt : 0, 65535), !0), gt
     }
-    const ki = 1179937895,
-      ji = 1313821514,
-      ni = 5130562;
+    const ct = 1179937895,
+      bt = 1313821514,
+      mt = 5130562;
 
-    function Vi(ii) {
-      var ui;
-      const Ui = new DataView(ii.buffer, ii.byteOffset, ii.byteLength);
-      if (ii.byteLength < 20 || Ui.getUint32(0, !0) !== ki || Ui.getUint32(16, !0) !== ji) return [];
-      let ei, Ri = 20 + Ui.getUint32(12, !0);
+    function yt(tt) {
+      var rt;
+      const Bt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+      if (tt.byteLength < 20 || Bt.getUint32(0, !0) !== ct || Bt.getUint32(16, !0) !== bt) return [];
+      let kt, St = 20 + Bt.getUint32(12, !0);
       try {
-        ei = JSON.parse((new TextDecoder).decode(ii.subarray(20, Ri)))
+        kt = JSON.parse((new TextDecoder).decode(tt.subarray(20, St)))
       } catch {
         return []
       }
-      for (; Ri + 8 <= ii.byteLength && Ui.getUint32(Ri + 4, !0) !== ni;) Ri += 8 + Ui.getUint32(Ri, !0);
-      const Wi = null !== (ui = ei.images) && void 0 !== ui ? ui : [];
-      if (0 === Wi.length || Ri + 8 > ii.byteLength) return Wi.map((() => null));
-      const mi = ii.subarray(Ri + 8, Math.min(ii.byteLength, Ri + 8 + Ui.getUint32(Ri, !0)));
-      return Wi.map((ii => {
-        var ui, Ui, Ri;
-        const Wi = void 0 === ii.bufferView || null === (ui = ei.bufferViews) || void 0 === ui ? void 0 : ui[ii.bufferView];
-        if (!Wi || 0 !== (null !== (Ui = Wi.buffer) && void 0 !== Ui ? Ui : 0) || void 0 === Wi.byteLength) return null;
-        const li = null !== (Ri = Wi.byteOffset) && void 0 !== Ri ? Ri : 0,
-          Gi = li + Wi.byteLength;
-        return Gi <= mi.byteLength ? mi.slice(li, Gi) : null
+      for (; St + 8 <= tt.byteLength && Bt.getUint32(St + 4, !0) !== mt;) St += 8 + Bt.getUint32(St, !0);
+      const Nt = null !== (rt = kt.images) && void 0 !== rt ? rt : [];
+      if (0 === Nt.length || St + 8 > tt.byteLength) return Nt.map((() => null));
+      const gt = tt.subarray(St + 8, Math.min(tt.byteLength, St + 8 + Bt.getUint32(St, !0)));
+      return Nt.map((tt => {
+        var rt, Bt, St;
+        const Nt = void 0 === tt.bufferView || null === (rt = kt.bufferViews) || void 0 === rt ? void 0 : rt[tt.bufferView];
+        if (!Nt || 0 !== (null !== (Bt = Nt.buffer) && void 0 !== Bt ? Bt : 0) || void 0 === Nt.byteLength) return null;
+        const Lt = null !== (St = Nt.byteOffset) && void 0 !== St ? St : 0,
+          Yt = Lt + Nt.byteLength;
+        return Yt <= gt.byteLength ? gt.slice(Lt, Yt) : null
       }))
     }
   },
-  44238: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      e: () => Wi,
-      h: () => Si,
-      k: () => mi
+  44308: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => dt,
+      e: () => Nt,
+      f: () => xt,
+      h: () => gt
     });
-    var ei = Ui(44176),
-      Ri = Ui(41975);
-    const Wi = new class {
+    var kt = Bt(44247),
+      St = Bt(42033);
+    const Nt = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(ii) {
+      setPageFiles(tt) {
         this.change((() => {
-          this.page = ii
+          this.page = tt
         }))
       }
-      setSessionFiles(ii) {
-        const ui = void 0 !== this.session && void 0 === ii;
+      setSessionFiles(tt) {
+        const rt = void 0 !== this.session && void 0 === tt;
         if (this.change((() => {
-            this.session = ii
-          })), ui)
-          for (const Ui of [...this.pageListeners]) Ui()
+            this.session = tt
+          })), rt)
+          for (const Bt of [...this.pageListeners]) Bt()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(ii) {
-        return this.pageListeners.add(ii), () => {
-          this.pageListeners.delete(ii)
+      onPageShown(tt) {
+        return this.pageListeners.add(tt), () => {
+          this.pageListeners.delete(tt)
         }
       }
-      setFollower(ii) {
-        this.follower = ii, this.startFollower()
+      setFollower(tt) {
+        this.follower = tt, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const ii of [...this.wantedListeners]) ii();
+        for (const tt of [...this.wantedListeners]) tt();
         this.startFollower()
       }
-      onWanted(ii) {
-        return this.wantedListeners.add(ii), () => {
-          this.wantedListeners.delete(ii)
+      onWanted(tt) {
+        return this.wantedListeners.add(tt), () => {
+          this.wantedListeners.delete(tt)
         }
       }
-      onChange(ii) {
-        return this.listeners.add(ii), () => {
-          this.listeners.delete(ii)
+      onChange(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
       startFollower() {
-        const ii = this.follower;
-        this.isWanted && null !== ii && (this.follower = null, ii((() => {
-          this.follower = ii
+        const tt = this.follower;
+        this.isWanted && null !== tt && (this.follower = null, tt((() => {
+          this.follower = tt
         })))
       }
-      change(ii) {
-        const ui = this.current;
-        if (ii(), this.current !== ui)
-          for (const Ui of this.listeners) Ui()
+      change(tt) {
+        const rt = this.current;
+        if (tt(), this.current !== rt)
+          for (const Bt of this.listeners) Bt()
       }
     };
 
-    function mi(ii, ui) {
+    function gt(tt, rt) {
       return {
-        ...ii,
+        ...tt,
         armourAtlasUrl: () => {
-          var Ui, ei;
-          return null !== (Ui = null === (ei = ui()) || void 0 === ei ? void 0 : ei.armourAtlasUrl()) && void 0 !== Ui ? Ui : ii.armourAtlasUrl()
+          var Bt, kt;
+          return null !== (Bt = null === (kt = rt()) || void 0 === kt ? void 0 : kt.armourAtlasUrl()) && void 0 !== Bt ? Bt : tt.armourAtlasUrl()
         },
-        lifeformAtlasUrl: Ui => Gi(ui(), (ii => ii.LIFEFORM_ATLAS_PATHS[Ui]), (() => ii.lifeformAtlasUrl(Ui))),
-        groupAtlasUrl: Ui => Gi(ui(), (ii => ii.GROUP_ATLAS_PATHS[Ui]), (() => ii.groupAtlasUrl(Ui))),
-        particleItemUrl: ei => Ii(ui(), (async () => {
-          const ii = await Ui.e(52).then((() => Ui(55592))).catch((() => null));
-          return (null === ii || void 0 === ii ? void 0 : ii.particleItemSprite(ei)) || null
-        }), (() => ii.particleItemUrl(ei))),
-        blockImageUrl: Ui => Ii(ui(), (async () => {
-          var ii, ui;
-          return null !== (ii = null === (ui = await li()) || void 0 === ui ? void 0 : ui.blockImageName(Ui)) && void 0 !== ii ? ii : null
-        }), (() => ii.blockImageUrl(Ui)))
+        lifeformAtlasUrl: Bt => Yt(rt(), (tt => tt.LIFEFORM_ATLAS_PATHS[Bt]), (() => tt.lifeformAtlasUrl(Bt))),
+        groupAtlasUrl: Bt => Yt(rt(), (tt => tt.GROUP_ATLAS_PATHS[Bt]), (() => tt.groupAtlasUrl(Bt))),
+        particleItemUrl: kt => Dt(rt(), (async () => {
+          const tt = await Bt.e(52).then((() => Bt(55473))).catch((() => null));
+          return (null === tt || void 0 === tt ? void 0 : tt.particleItemSprite(kt)) || null
+        }), (() => tt.particleItemUrl(kt))),
+        blockImageUrl: Bt => Dt(rt(), (async () => {
+          var tt, rt;
+          return null !== (tt = null === (rt = await Lt()) || void 0 === rt ? void 0 : rt.blockImageName(Bt)) && void 0 !== tt ? tt : null
+        }), (() => tt.blockImageUrl(Bt)))
       }
     }
 
-    function li() {
-      return (0, Ri.j)().catch((() => null))
+    function Lt() {
+      return (0, St.l)().catch((() => null))
     }
 
-    function Gi(ii, ui, Ui) {
-      return Ii(ii, (async () => {
-        var ii;
-        const Ui = await li(),
-          ei = null === Ui ? null : ui(Ui),
-          Ri = null !== (ii = null === ei || void 0 === ei ? void 0 : ei.slice(ei.lastIndexOf("/") + 1)) && void 0 !== ii ? ii : null;
-        return "Player_Atlas" === Ri ? null : Ri
-      }), Ui)
+    function Yt(tt, rt, Bt) {
+      return Dt(tt, (async () => {
+        var tt;
+        const Bt = await Lt(),
+          kt = null === Bt ? null : rt(Bt),
+          St = null !== (tt = null === kt || void 0 === kt ? void 0 : kt.slice(kt.lastIndexOf("/") + 1)) && void 0 !== tt ? tt : null;
+        return "Player_Atlas" === St ? null : St
+      }), Bt)
     }
-    async function Ii(ii, ui, Ui) {
-      if (null !== ii) {
-        const Ui = await ui(),
-          ei = null === Ui ? null : ii.textureUrl(Ui);
-        if (null !== ei) return ei
+    async function Dt(tt, rt, Bt) {
+      if (null !== tt) {
+        const Bt = await rt(),
+          kt = null === Bt ? null : tt.textureUrl(Bt);
+        if (null !== kt) return kt
       }
-      return Ui()
+      return Bt()
     }
-    const vi = 0;
+    const dt = 0;
 
-    function Si(ii) {
-      const ui = [ei.g.ArmourAtlas, ei.g.LifeformAtlas, ei.g.GroupAtlas, ei.g.BlockImage, ei.g.Particle];
-      ii.reload(ui, (ii => {
-        switch (ii.kind) {
-          case ei.g.Particle:
-            return ii.index === ei.i.Item;
-          case ei.g.LifeformAtlas:
-            return ii.word !== vi;
+    function xt(tt) {
+      const rt = [kt.i.ArmourAtlas, kt.i.LifeformAtlas, kt.i.GroupAtlas, kt.i.BlockImage, kt.i.Particle];
+      tt.reload(rt, (tt => {
+        switch (tt.kind) {
+          case kt.i.Particle:
+            return tt.index === kt.k.Item;
+          case kt.i.LifeformAtlas:
+            return tt.word !== dt;
           default:
             return !0
         }
       }))
     }
   },
-  44091: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ei,
-      e: () => li,
-      f: () => Ri,
-      h: () => Wi
+  44156: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => kt,
+      e: () => Lt,
+      h: () => St,
+      i: () => Nt
     });
-    const ei = 1e3;
+    const kt = 1e3;
 
-    function Ri() {
-      Gi((() => {
+    function St() {
+      Yt((() => {
         window.location.reload()
       }))
     }
 
-    function Wi() {
+    function Nt() {
       return new Promise((() => {}))
     }
 
-    function mi(ii) {
-      Gi((() => {
-        window.location.replace(ii(window.location.href))
+    function gt(tt) {
+      Yt((() => {
+        window.location.replace(tt(window.location.href))
       }))
     }
 
-    function li(ii) {
-      Promise.resolve().then((() => Ui(135))).then((ui => {
+    function Lt(tt) {
+      Promise.resolve().then((() => Bt(122))).then((rt => {
         let {
-          currentUrl: Ui
-        } = ui;
-        mi((() => Ui.mergeSearchParamsInto(ii)))
+          currentUrl: Bt
+        } = rt;
+        gt((() => Bt.mergeSearchParamsInto(tt)))
       }), (() => {
-        mi((() => ii))
+        gt((() => tt))
       }))
     }
 
-    function Gi(ii) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => Ui(2365))).then((ui => {
+    function Yt(tt) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => Bt(2320))).then((rt => {
         let {
-          prepareForUnloadWithoutConfirmation: Ui
-        } = ui;
+          prepareForUnloadWithoutConfirmation: Bt
+        } = rt;
         try {
-          Ui()
-        } catch (ei) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", ei), window.onbeforeunload = null
+          Bt()
+        } catch (kt) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", kt), window.onbeforeunload = null
         }
-        ii()
+        tt()
       }), (() => {
-        window.onbeforeunload = null, ii()
-      })) : ii()
+        window.onbeforeunload = null, tt()
+      })) : tt()
     }
   },
-  41589: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => ti,
-      E: () => qi,
-      e: () => Hi,
-      g: () => di,
-      i: () => Vi,
-      m: () => gi,
-      n: () => Oi,
-      q: () => Ti,
-      r: () => si,
-      s: () => Ei,
-      t: () => ri,
-      x: () => ki
+  41648: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      A: () => Pt,
+      D: () => ct,
+      E: () => wt,
+      I: () => Ot,
+      c: () => Ft,
+      e: () => Zt,
+      f: () => yt,
+      j: () => jt,
+      m: () => Qt,
+      o: () => ht,
+      s: () => Xt,
+      w: () => pt
     });
-    var ei = Ui(7442);
-    const Ri = 30,
-      Wi = 4,
-      mi = 10,
-      li = 5,
-      Gi = 3;
-    let Ii = 0,
-      vi = [],
-      Si = !1,
-      Pi = !1,
-      Di = null,
-      Zi = !1,
-      Xi = Number.NEGATIVE_INFINITY,
-      Qi = [],
-      zi = [],
-      Yi = [];
+    var kt = Bt(7323);
+    const St = 30,
+      Nt = 4,
+      gt = 10,
+      Lt = 5,
+      Yt = 3;
+    let Dt = 0,
+      dt = [],
+      xt = !1,
+      nt = !1,
+      Ut = null,
+      Mt = !1,
+      it = Number.NEGATIVE_INFINITY,
+      Wt = [],
+      ft = [],
+      Kt = [];
 
-    function di() {
-      0 === Ii && (Si = !1, Pi = !1, Di = null, Zi = !1), Ii++;
-      let ii = !1;
+    function Zt() {
+      0 === Dt && (xt = !1, nt = !1, Ut = null, Mt = !1), Dt++;
+      let tt = !1;
       return () => {
-        ii || (ii = !0, Ii--)
+        tt || (tt = !0, Dt--)
       }
     }
 
-    function si() {
-      var ii;
-      let ui = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ri,
-        Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      Ii + vi.length === 0 && (Si = !1);
-      const ei = {
-        fps: ui,
-        costAware: null !== (ii = Ui.costAware) && void 0 !== ii && ii
+    function Xt() {
+      var tt;
+      let rt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : St,
+        Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      Dt + dt.length === 0 && (xt = !1);
+      const kt = {
+        fps: rt,
+        costAware: null !== (tt = Bt.costAware) && void 0 !== tt && tt
       };
-      return ei.costAware && !vi.some(ji) && (zi = []), vi.push(ei), () => {
-        const ii = vi.indexOf(ei);
-        ii >= 0 && vi.splice(ii, 1)
+      return kt.costAware && !dt.some(bt) && (ft = []), dt.push(kt), () => {
+        const tt = dt.indexOf(kt);
+        tt >= 0 && dt.splice(tt, 1)
       }
     }
 
-    function Oi(ii) {
-      ii && !Pi && (Pi = !0, Di = performance.now())
+    function Qt(tt) {
+      tt && !nt && (nt = !0, Ut = performance.now())
     }
 
-    function ti() {
-      return Di
+    function wt() {
+      return Ut
     }
 
-    function Ti(ii) {
-      Zi = ii
+    function ht(tt) {
+      Mt = tt
     }
 
-    function qi() {
-      return Zi
+    function Ot() {
+      return Mt
     }
 
-    function gi(ii) {
-      Si = ii
+    function jt(tt) {
+      xt = tt
     }
 
-    function ri() {
-      return Ii > 0
+    function Pt() {
+      return Dt > 0
     }
 
-    function ki(ii) {
-      if ((0, ei.b)(ii), Ii + vi.length > 0) {
-        const ui = ni() ? zi.length < Gi ? 0 : Math.min(...zi) : 0;
-        if (Si || ii - Xi < function(ii, ui) {
-            return Math.max(1e3 / ii, mi * ui)
-          }(Math.min(Ii > 0 ? Ri : 1 / 0, ...vi.map((ii => ii.fps))), ui) - Wi) return !1
+    function ct(tt) {
+      if ((0, kt.d)(tt), Dt + dt.length > 0) {
+        const rt = mt() ? ft.length < Yt ? 0 : Math.min(...ft) : 0;
+        if (xt || tt - it < function(tt, rt) {
+            return Math.max(1e3 / tt, gt * rt)
+          }(Math.min(Dt > 0 ? St : 1 / 0, ...dt.map((tt => tt.fps))), rt) - Nt) return !1
       }
-      return Xi = ii, !0
+      return it = tt, !0
     }
 
-    function ji(ii) {
-      return ii.costAware
+    function bt(tt) {
+      return tt.costAware
     }
 
-    function ni() {
-      return 0 === Ii && vi.length > 0 && vi.every(ji)
+    function mt() {
+      return 0 === Dt && dt.length > 0 && dt.every(bt)
     }
 
-    function Vi() {
-      const ii = {
+    function yt() {
+      const tt = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return Yi.push(ii), () => (Yi = Yi.filter((ui => ui !== ii)), ii)
+      return Kt.push(tt), () => (Kt = Kt.filter((rt => rt !== tt)), tt)
     }
 
-    function Hi(ii) {
-      return Qi.push(ii), () => {
-        Qi = Qi.filter((ui => ui !== ii))
+    function Ft(tt) {
+      return Wt.push(tt), () => {
+        Wt = Wt.filter((rt => rt !== tt))
       }
     }
 
-    function Ei(ii) {
-      ni() && (zi.push(ii), zi.length > li && zi.shift());
-      for (const ei of Yi) ei.draws++, ei.costMs += ii, ei.maxMs = Math.max(ei.maxMs, ii);
-      if (0 === Qi.length) return;
-      const ui = Qi;
-      Qi = [];
-      for (const ei of ui) try {
-        ei()
-      } catch (Ui) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Ui)
+    function pt(tt) {
+      mt() && (ft.push(tt), ft.length > Lt && ft.shift());
+      for (const kt of Kt) kt.draws++, kt.costMs += tt, kt.maxMs = Math.max(kt.maxMs, tt);
+      if (0 === Wt.length) return;
+      const rt = Wt;
+      Wt = [];
+      for (const kt of rt) try {
+        kt()
+      } catch (Bt) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Bt)
       }
     }
   },
-  44240: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi
+  44312: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt
     });
-    var ei = Ui(44244),
-      Ri = Ui(44238);
-    const Wi = new class {
-      constructor(ii) {
-        this.pack = ii, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ii.onWanted((() => {
+    var kt = Bt(44316),
+      St = Bt(44308);
+    const Nt = new class {
+      constructor(tt) {
+        this.pack = tt, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, tt.onWanted((() => {
           this.release()
         }))
       }
-      setGame(ii) {
-        if (void 0 === ii && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(tt) {
+        if (void 0 === tt && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const ui = this.inGame();
-        if (this.game = ii, this.update(), this.inGame() !== ui)
-          for (const Ui of this.gameListeners) Ui()
+        const rt = this.inGame();
+        if (this.game = tt, this.update(), this.inGame() !== rt)
+          for (const Bt of this.gameListeners) Bt()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(ii) {
-        return this.gameListeners.add(ii), () => {
-          this.gameListeners.delete(ii)
+      onGameChange(tt) {
+        return this.gameListeners.add(tt), () => {
+          this.gameListeners.delete(tt)
         }
       }
-      unwantedLeave(ii) {
-        ii && void 0 !== this.game ? this.hold = {
+      unwantedLeave(tt) {
+        tt && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(ii) {
-        null !== ii && ii === this.hold && this.release()
+      releaseHold(tt) {
+        null !== tt && tt === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const ii = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, ii && this.setGame(void 0)
+        const tt = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, tt && this.setGame(void 0)
       }
-      setSettled(ii) {
-        this.settle = ii, this.update()
+      setSettled(tt) {
+        this.settle = tt, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, ei.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, kt.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(Ri.e)
+    }(St.e)
   },
-  44236: ii => {
-    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  44305: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  44223: ii => {
-    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  44288: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  44225: ii => {
-    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44291: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  44216: ii => {
-    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  44282: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  44228: ii => {
-    ii.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44300: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

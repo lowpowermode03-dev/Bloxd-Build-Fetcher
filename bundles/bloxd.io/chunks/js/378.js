@@ -1,582 +1,582 @@
 export const id = 378;
 export const ids = [378];
 export const modules = {
-  55233: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      ReadExrDataAsync: () => Du,
-      _ExrTextureLoader: () => Pu
+  55071: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      ReadExrDataAsync: () => nr,
+      _ExrTextureLoader: () => xr
     });
-    var ei = Ui(43288),
-      Ri = Ui(43429),
-      Wi = Ui(43527);
-    const mi = 4,
-      li = 4,
-      Gi = 1,
-      Ii = 2,
-      vi = 8,
-      Si = 65536,
-      Pi = Si >> 3,
-      Di = 14,
-      Zi = 65537,
-      Xi = 1 << Di,
-      Qi = Xi - 1,
-      zi = 59,
-      Yi = 63,
-      di = 2 + Yi - zi;
-    var si, Oi;
+    var kt = Bt(43394),
+      St = Bt(43519),
+      Nt = Bt(43603);
+    const gt = 4,
+      Lt = 4,
+      Yt = 1,
+      Dt = 2,
+      dt = 8,
+      xt = 65536,
+      nt = xt >> 3,
+      Ut = 14,
+      Mt = 65537,
+      it = 1 << Ut,
+      Wt = it - 1,
+      ft = 59,
+      Kt = 63,
+      Zt = 2 + Kt - ft;
+    var Xt, Qt;
 
-    function ti(ii, ui) {
-      const Ui = new Uint8Array(ii);
-      let ei = 0;
-      for (; 0 != Ui[ui.value + ei];) ei += 1;
-      const Ri = (new TextDecoder).decode(Ui.slice(ui.value, ui.value + ei));
-      return ui.value = ui.value + ei + 1, Ri
+    function wt(tt, rt) {
+      const Bt = new Uint8Array(tt);
+      let kt = 0;
+      for (; 0 != Bt[rt.value + kt];) kt += 1;
+      const St = (new TextDecoder).decode(Bt.slice(rt.value, rt.value + kt));
+      return rt.value = rt.value + kt + 1, St
     }
 
-    function Ti(ii, ui) {
-      const Ui = ii.getInt32(ui.value, !0);
-      return ui.value += mi, Ui
+    function ht(tt, rt) {
+      const Bt = tt.getInt32(rt.value, !0);
+      return rt.value += gt, Bt
     }
 
-    function qi(ii, ui) {
-      const Ui = ii.getUint32(ui.value, !0);
-      return ui.value += mi, Ui
+    function Ot(tt, rt) {
+      const Bt = tt.getUint32(rt.value, !0);
+      return rt.value += gt, Bt
     }
 
-    function gi(ii, ui) {
-      const Ui = ii.getUint8(ui.value);
-      return ui.value += Gi, Ui
+    function jt(tt, rt) {
+      const Bt = tt.getUint8(rt.value);
+      return rt.value += Yt, Bt
     }
 
-    function ri(ii, ui) {
-      const Ui = ii.getUint16(ui.value, !0);
-      return ui.value += Ii, Ui
+    function Pt(tt, rt) {
+      const Bt = tt.getUint16(rt.value, !0);
+      return rt.value += Dt, Bt
     }
 
-    function ki(ii, ui) {
-      const Ui = ii[ui.value];
-      return ui.value += Gi, Ui
+    function ct(tt, rt) {
+      const Bt = tt[rt.value];
+      return rt.value += Yt, Bt
     }
 
-    function ji(ii, ui) {
-      let Ui;
-      return Ui = "getBigInt64" in DataView.prototype ? Number(ii.getBigInt64(ui.value, !0)) : ii.getUint32(ui.value + 4, !0) + Number(ii.getUint32(ui.value, !0) << 32), ui.value += vi, Ui
+    function bt(tt, rt) {
+      let Bt;
+      return Bt = "getBigInt64" in DataView.prototype ? Number(tt.getBigInt64(rt.value, !0)) : tt.getUint32(rt.value + 4, !0) + Number(tt.getUint32(rt.value, !0) << 32), rt.value += dt, Bt
     }
 
-    function ni(ii, ui) {
-      const Ui = ii.getFloat32(ui.value, !0);
-      return ui.value += li, Ui
+    function mt(tt, rt) {
+      const Bt = tt.getFloat32(rt.value, !0);
+      return rt.value += Lt, Bt
     }
 
-    function Vi(ii, ui) {
-      return (0, Wi.d)(ri(ii, ui))
+    function yt(tt, rt) {
+      return (0, Nt.b)(Pt(tt, rt))
     }
 
-    function Hi(ii, ui) {
-      return (0, Wi.f)((0, Ri.d)(ni(ii, ui), -Wi.e, Wi.e))
+    function Ft(tt, rt) {
+      return (0, Nt.h)((0, St.e)(mt(tt, rt), -Nt.f, Nt.f))
     }
 
-    function Ei(ii, ui, Ui, ei) {
-      switch (Ui) {
+    function pt(tt, rt, Bt, kt) {
+      switch (Bt) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(ii, ui, Ui) {
-            const ei = (new TextDecoder).decode(new Uint8Array(ii).slice(ui.value, ui.value + Ui));
-            return ui.value = ui.value + Ui, ei
-          }(ii.buffer, ui, ei);
+          return function(tt, rt, Bt) {
+            const kt = (new TextDecoder).decode(new Uint8Array(tt).slice(rt.value, rt.value + Bt));
+            return rt.value = rt.value + Bt, kt
+          }(tt.buffer, rt, kt);
         case "chlist":
-          return function(ii, ui, Ui) {
-            const ei = ui.value,
-              Ri = [];
-            for (; ui.value < ei + Ui - 1;) {
-              const Ui = ti(ii.buffer, ui),
-                ei = Ti(ii, ui),
-                Wi = gi(ii, ui);
-              ui.value += 3;
-              const mi = Ti(ii, ui),
-                li = Ti(ii, ui);
-              Ri.push({
-                name: Ui,
-                pixelType: ei,
-                pLinear: Wi,
-                xSampling: mi,
-                ySampling: li
+          return function(tt, rt, Bt) {
+            const kt = rt.value,
+              St = [];
+            for (; rt.value < kt + Bt - 1;) {
+              const Bt = wt(tt.buffer, rt),
+                kt = ht(tt, rt),
+                Nt = jt(tt, rt);
+              rt.value += 3;
+              const gt = ht(tt, rt),
+                Lt = ht(tt, rt);
+              St.push({
+                name: Bt,
+                pixelType: kt,
+                pLinear: Nt,
+                xSampling: gt,
+                ySampling: Lt
               })
             }
-            return ui.value += 1, Ri
-          }(ii, ui, ei);
+            return rt.value += 1, St
+          }(tt, rt, kt);
         case "chromaticities":
-          return function(ii, ui) {
+          return function(tt, rt) {
             return {
-              redX: ni(ii, ui),
-              redY: ni(ii, ui),
-              greenX: ni(ii, ui),
-              greenY: ni(ii, ui),
-              blueX: ni(ii, ui),
-              blueY: ni(ii, ui),
-              whiteX: ni(ii, ui),
-              whiteY: ni(ii, ui)
+              redX: mt(tt, rt),
+              redY: mt(tt, rt),
+              greenX: mt(tt, rt),
+              greenY: mt(tt, rt),
+              blueX: mt(tt, rt),
+              blueY: mt(tt, rt),
+              whiteX: mt(tt, rt),
+              whiteY: mt(tt, rt)
             }
-          }(ii, ui);
+          }(tt, rt);
         case "compression":
-          return function(ii, ui) {
-            return gi(ii, ui)
-          }(ii, ui);
+          return function(tt, rt) {
+            return jt(tt, rt)
+          }(tt, rt);
         case "box2i":
-          return function(ii, ui) {
+          return function(tt, rt) {
             return {
-              xMin: Ti(ii, ui),
-              yMin: Ti(ii, ui),
-              xMax: Ti(ii, ui),
-              yMax: Ti(ii, ui)
+              xMin: ht(tt, rt),
+              yMin: ht(tt, rt),
+              xMax: ht(tt, rt),
+              yMax: ht(tt, rt)
             }
-          }(ii, ui);
+          }(tt, rt);
         case "lineOrder":
-          return function(ii, ui) {
-            const Ui = gi(ii, ui);
-            return Oi[Ui]
-          }(ii, ui);
+          return function(tt, rt) {
+            const Bt = jt(tt, rt);
+            return Qt[Bt]
+          }(tt, rt);
         case "float":
-          return ni(ii, ui);
+          return mt(tt, rt);
         case "v2f":
-          return function(ii, ui) {
-            return [ni(ii, ui), ni(ii, ui)]
-          }(ii, ui);
+          return function(tt, rt) {
+            return [mt(tt, rt), mt(tt, rt)]
+          }(tt, rt);
         case "v3f":
-          return function(ii, ui) {
-            return [ni(ii, ui), ni(ii, ui), ni(ii, ui)]
-          }(ii, ui);
+          return function(tt, rt) {
+            return [mt(tt, rt), mt(tt, rt), mt(tt, rt)]
+          }(tt, rt);
         case "int":
-          return Ti(ii, ui);
+          return ht(tt, rt);
         case "rational":
-          return function(ii, ui) {
-            return [Ti(ii, ui), qi(ii, ui)]
-          }(ii, ui);
+          return function(tt, rt) {
+            return [ht(tt, rt), Ot(tt, rt)]
+          }(tt, rt);
         case "timecode":
-          return function(ii, ui) {
-            return [qi(ii, ui), qi(ii, ui)]
-          }(ii, ui);
+          return function(tt, rt) {
+            return [Ot(tt, rt), Ot(tt, rt)]
+          }(tt, rt);
         case "preview":
-          return ui.value += ei, "skipped";
+          return rt.value += kt, "skipped";
         default:
-          return void(ui.value += ei)
+          return void(rt.value += kt)
       }
     }
 
-    function fi(ii) {
-      for (let ui = 1; ui < ii.length; ui++) {
-        const Ui = ii[ui - 1] + ii[ui] - 128;
-        ii[ui] = Ui
+    function st(tt) {
+      for (let rt = 1; rt < tt.length; rt++) {
+        const Bt = tt[rt - 1] + tt[rt] - 128;
+        tt[rt] = Bt
       }
     }
 
-    function Ni(ii, ui) {
-      let Ui = 0,
-        ei = Math.floor((ii.length + 1) / 2),
-        Ri = 0;
-      const Wi = ii.length - 1;
-      for (; !(Ri > Wi) && (ui[Ri++] = ii[Ui++], !(Ri > Wi));) ui[Ri++] = ii[ei++]
-    }! function(ii) {
-      ii[ii.NO_COMPRESSION = 0] = "NO_COMPRESSION", ii[ii.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ii[ii.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ii[ii.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ii[ii.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ii[ii.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(si || (si = {})),
-    function(ii) {
-      ii[ii.INCREASING_Y = 0] = "INCREASING_Y", ii[ii.DECREASING_Y = 1] = "DECREASING_Y"
-    }(Oi || (Oi = {}));
-    const yi = 20000630;
+    function Ct(tt, rt) {
+      let Bt = 0,
+        kt = Math.floor((tt.length + 1) / 2),
+        St = 0;
+      const Nt = tt.length - 1;
+      for (; !(St > Nt) && (rt[St++] = tt[Bt++], !(St > Nt));) rt[St++] = tt[kt++]
+    }! function(tt) {
+      tt[tt.NO_COMPRESSION = 0] = "NO_COMPRESSION", tt[tt.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", tt[tt.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", tt[tt.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", tt[tt.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", tt[tt.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(Xt || (Xt = {})),
+    function(tt) {
+      tt[tt.INCREASING_Y = 0] = "INCREASING_Y", tt[tt.DECREASING_Y = 1] = "DECREASING_Y"
+    }(Qt || (Qt = {}));
+    const Vt = 20000630;
 
-    function Ki(ii, ui) {
-      if (ii.getUint32(0, !0) != yi) throw new Error("Incorrect OpenEXR format");
-      const Ui = ii.getUint8(4),
-        Ri = ii.getUint8(5),
-        Wi = {
-          singleTile: !!(2 & Ri),
-          longName: !!(4 & Ri),
-          deepFormat: !!(8 & Ri),
-          multiPart: !!(16 & Ri)
+    function Tt(tt, rt) {
+      if (tt.getUint32(0, !0) != Vt) throw new Error("Incorrect OpenEXR format");
+      const Bt = tt.getUint8(4),
+        St = tt.getUint8(5),
+        Nt = {
+          singleTile: !!(2 & St),
+          longName: !!(4 & St),
+          deepFormat: !!(8 & St),
+          multiPart: !!(16 & St)
         };
-      ui.value = 8;
-      const mi = {};
-      let li = !0;
-      for (; li;) {
-        const Ui = ti(ii.buffer, ui);
-        if (Ui) {
-          const Ri = ti(ii.buffer, ui),
-            Wi = Ei(ii, ui, Ri, qi(ii, ui));
-          void 0 === Wi ? ei.d.Warn(`Unknown header attribute type ${Ri}'.`) : mi[Ui] = Wi
-        } else li = !1
+      rt.value = 8;
+      const gt = {};
+      let Lt = !0;
+      for (; Lt;) {
+        const Bt = wt(tt.buffer, rt);
+        if (Bt) {
+          const St = wt(tt.buffer, rt),
+            Nt = pt(tt, rt, St, Ot(tt, rt));
+          void 0 === Nt ? kt.d.Warn(`Unknown header attribute type ${St}'.`) : gt[Bt] = Nt
+        } else Lt = !1
       }
-      if (0 != (-5 & Ri)) throw new Error("Unsupported file format");
+      if (0 != (-5 & St)) throw new Error("Unsupported file format");
       return {
-        version: Ui,
-        spec: Wi,
-        ...mi
-      }
-    }
-    const ci = 32768,
-      oi = 65535;
-
-    function Fi(ii, ui, Ui, ei, Ri) {
-      for (; Ui < ii;) ui = ui << 8 | ki(ei, Ri), Ui += 8;
-      return {
-        l: ui >> (Ui -= ii) & (1 << ii) - 1,
-        c: ui,
-        lc: Ui
+        version: Bt,
+        spec: Nt,
+        ...gt
       }
     }
+    const ut = 32768,
+      Jt = 65535;
 
-    function xi(ii, ui, Ui, ei) {
+    function At(tt, rt, Bt, kt, St) {
+      for (; Bt < tt;) rt = rt << 8 | ct(kt, St), Bt += 8;
       return {
-        c: ii = ii << 8 | ki(Ui, ei),
-        lc: ui += 8
+        l: rt >> (Bt -= tt) & (1 << tt) - 1,
+        c: rt,
+        lc: Bt
       }
     }
 
-    function ai(ii, ui, Ui, ei, Ri, Wi, mi, li, Gi) {
-      if (ii == ui) {
-        if (ei < 8) {
-          const ii = xi(Ui, ei, Ri, Wi);
-          Ui = ii.c, ei = ii.lc
+    function qt(tt, rt, Bt, kt) {
+      return {
+        c: tt = tt << 8 | ct(Bt, kt),
+        lc: rt += 8
+      }
+    }
+
+    function zt(tt, rt, Bt, kt, St, Nt, gt, Lt, Yt) {
+      if (tt == rt) {
+        if (kt < 8) {
+          const tt = qt(Bt, kt, St, Nt);
+          Bt = tt.c, kt = tt.lc
         }
-        let ii = Ui >> (ei -= 8);
-        if (ii = new Uint8Array([ii])[0], li.value + ii > Gi) return null;
-        const ui = mi[li.value - 1];
-        for (; ii-- > 0;) mi[li.value++] = ui
+        let tt = Bt >> (kt -= 8);
+        if (tt = new Uint8Array([tt])[0], Lt.value + tt > Yt) return null;
+        const rt = gt[Lt.value - 1];
+        for (; tt-- > 0;) gt[Lt.value++] = rt
       } else {
-        if (!(li.value < Gi)) return null;
-        mi[li.value++] = ii
+        if (!(Lt.value < Yt)) return null;
+        gt[Lt.value++] = tt
       }
       return {
-        c: Ui,
-        lc: ei
+        c: Bt,
+        lc: kt
       }
     }
-    const Ai = new Array(59);
+    const lt = new Array(59);
 
-    function Mi(ii, ui, Ui, ei, Ri, Wi) {
-      const mi = ui;
-      let li = 0,
-        Gi = 0;
-      for (; ei <= Ri; ei++) {
-        if (mi.value - ui.value > Ui) return;
-        let Ii = Fi(6, li, Gi, ii, mi);
-        const vi = Ii.l;
-        if (li = Ii.c, Gi = Ii.lc, Wi[ei] = vi, vi == Yi) {
-          if (mi.value - ui.value > Ui) throw new Error("Error in HufUnpackEncTable");
-          Ii = Fi(8, li, Gi, ii, mi);
-          let vi = Ii.l + di;
-          if (li = Ii.c, Gi = Ii.lc, ei + vi > Ri + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; vi--;) Wi[ei++] = 0;
-          ei--
-        } else if (vi >= zi) {
-          let ii = vi - zi + 2;
-          if (ei + ii > Ri + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; ii--;) Wi[ei++] = 0;
-          ei--
+    function ot(tt, rt, Bt, kt, St, Nt) {
+      const gt = rt;
+      let Lt = 0,
+        Yt = 0;
+      for (; kt <= St; kt++) {
+        if (gt.value - rt.value > Bt) return;
+        let Dt = At(6, Lt, Yt, tt, gt);
+        const dt = Dt.l;
+        if (Lt = Dt.c, Yt = Dt.lc, Nt[kt] = dt, dt == Kt) {
+          if (gt.value - rt.value > Bt) throw new Error("Error in HufUnpackEncTable");
+          Dt = At(8, Lt, Yt, tt, gt);
+          let dt = Dt.l + Zt;
+          if (Lt = Dt.c, Yt = Dt.lc, kt + dt > St + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; dt--;) Nt[kt++] = 0;
+          kt--
+        } else if (dt >= ft) {
+          let tt = dt - ft + 2;
+          if (kt + tt > St + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; tt--;) Nt[kt++] = 0;
+          kt--
         }
-      }! function(ii) {
-        for (let Ui = 0; Ui <= 58; ++Ui) Ai[Ui] = 0;
-        for (let Ui = 0; Ui < Zi; ++Ui) Ai[ii[Ui]] += 1;
-        let ui = 0;
-        for (let Ui = 58; Ui > 0; --Ui) {
-          const ii = ui + Ai[Ui] >> 1;
-          Ai[Ui] = ui, ui = ii
+      }! function(tt) {
+        for (let Bt = 0; Bt <= 58; ++Bt) lt[Bt] = 0;
+        for (let Bt = 0; Bt < Mt; ++Bt) lt[tt[Bt]] += 1;
+        let rt = 0;
+        for (let Bt = 58; Bt > 0; --Bt) {
+          const tt = rt + lt[Bt] >> 1;
+          lt[Bt] = rt, rt = tt
         }
-        for (let Ui = 0; Ui < Zi; ++Ui) {
-          const ui = ii[Ui];
-          ui > 0 && (ii[Ui] = ui | Ai[ui]++ << 6)
+        for (let Bt = 0; Bt < Mt; ++Bt) {
+          const rt = tt[Bt];
+          rt > 0 && (tt[Bt] = rt | lt[rt]++ << 6)
         }
-      }(Wi)
+      }(Nt)
     }
 
-    function bi(ii) {
-      return 63 & ii
+    function et(tt) {
+      return 63 & tt
     }
 
-    function Ji(ii) {
-      return ii >> 6
+    function Ht(tt) {
+      return tt >> 6
     }
 
-    function wi(ii, ui, Ui, ei, Ri, Wi) {
-      const mi = Ui.value,
-        li = qi(ui, Ui),
-        Gi = qi(ui, Ui);
-      Ui.value += 4;
-      const Ii = qi(ui, Ui);
-      if (Ui.value += 4, li < 0 || li >= Zi || Gi < 0 || Gi >= Zi) throw new Error("Wrong HUF_ENCSIZE");
-      const vi = new Array(Zi),
-        Si = new Array(Xi);
-      ! function(ii) {
-        for (let ui = 0; ui < Xi; ui++) ii[ui] = {}, ii[ui].len = 0, ii[ui].lit = 0, ii[ui].p = null
-      }(Si);
-      if (Mi(ii, Ui, ei - (Ui.value - mi), li, Gi, vi), Ii > 8 * (ei - (Ui.value - mi))) throw new Error("Wrong hufUncompress");
-      ! function(ii, ui, Ui, ei) {
-        for (; ui <= Ui; ui++) {
-          const Ui = Ji(ii[ui]),
-            Ri = bi(ii[ui]);
-          if (Ui >> Ri) throw new Error("Invalid table entry");
-          if (Ri > Di) {
-            const ii = ei[Ui >> Ri - Di];
-            if (ii.len) throw new Error("Invalid table entry");
-            if (ii.lit++, ii.p) {
-              const ui = ii.p;
-              ii.p = new Array(ii.lit);
-              for (let Ui = 0; Ui < ii.lit - 1; ++Ui) ii.p[Ui] = ui[Ui]
-            } else ii.p = new Array(1);
-            ii.p[ii.lit - 1] = ui
-          } else if (Ri) {
-            let ii = 0;
-            for (let Wi = 1 << Di - Ri; Wi > 0; Wi--) {
-              const Wi = ei[(Ui << Di - Ri) + ii];
-              if (Wi.len || Wi.p) throw new Error("Invalid table entry");
-              Wi.len = Ri, Wi.lit = ui, ii++
+    function vt(tt, rt, Bt, kt, St, Nt) {
+      const gt = Bt.value,
+        Lt = Ot(rt, Bt),
+        Yt = Ot(rt, Bt);
+      Bt.value += 4;
+      const Dt = Ot(rt, Bt);
+      if (Bt.value += 4, Lt < 0 || Lt >= Mt || Yt < 0 || Yt >= Mt) throw new Error("Wrong HUF_ENCSIZE");
+      const dt = new Array(Mt),
+        xt = new Array(it);
+      ! function(tt) {
+        for (let rt = 0; rt < it; rt++) tt[rt] = {}, tt[rt].len = 0, tt[rt].lit = 0, tt[rt].p = null
+      }(xt);
+      if (ot(tt, Bt, kt - (Bt.value - gt), Lt, Yt, dt), Dt > 8 * (kt - (Bt.value - gt))) throw new Error("Wrong hufUncompress");
+      ! function(tt, rt, Bt, kt) {
+        for (; rt <= Bt; rt++) {
+          const Bt = Ht(tt[rt]),
+            St = et(tt[rt]);
+          if (Bt >> St) throw new Error("Invalid table entry");
+          if (St > Ut) {
+            const tt = kt[Bt >> St - Ut];
+            if (tt.len) throw new Error("Invalid table entry");
+            if (tt.lit++, tt.p) {
+              const rt = tt.p;
+              tt.p = new Array(tt.lit);
+              for (let Bt = 0; Bt < tt.lit - 1; ++Bt) tt.p[Bt] = rt[Bt]
+            } else tt.p = new Array(1);
+            tt.p[tt.lit - 1] = rt
+          } else if (St) {
+            let tt = 0;
+            for (let Nt = 1 << Ut - St; Nt > 0; Nt--) {
+              const Nt = kt[(Bt << Ut - St) + tt];
+              if (Nt.len || Nt.p) throw new Error("Invalid table entry");
+              Nt.len = St, Nt.lit = rt, tt++
             }
           }
         }
-      }(vi, li, Gi, Si),
-      function(ii, ui, Ui, ei, Ri, Wi, mi, li, Gi) {
-        let Ii = 0,
-          vi = 0;
-        const Si = mi,
-          Pi = Math.trunc(ei.value + (Ri + 7) / 8);
-        for (; ei.value < Pi;) {
-          let Ri = xi(Ii, vi, Ui, ei);
-          for (Ii = Ri.c, vi = Ri.lc; vi >= Di;) {
-            const mi = ui[Ii >> vi - Di & Qi];
-            if (mi.len) {
-              vi -= mi.len;
-              const ii = ai(mi.lit, Wi, Ii, vi, Ui, ei, li, Gi, Si);
-              ii && (Ii = ii.c, vi = ii.lc)
+      }(dt, Lt, Yt, xt),
+      function(tt, rt, Bt, kt, St, Nt, gt, Lt, Yt) {
+        let Dt = 0,
+          dt = 0;
+        const xt = gt,
+          nt = Math.trunc(kt.value + (St + 7) / 8);
+        for (; kt.value < nt;) {
+          let St = qt(Dt, dt, Bt, kt);
+          for (Dt = St.c, dt = St.lc; dt >= Ut;) {
+            const gt = rt[Dt >> dt - Ut & Wt];
+            if (gt.len) {
+              dt -= gt.len;
+              const tt = zt(gt.lit, Nt, Dt, dt, Bt, kt, Lt, Yt, xt);
+              tt && (Dt = tt.c, dt = tt.lc)
             } else {
-              if (!mi.p) throw new Error("hufDecode issues");
-              let ui;
-              for (ui = 0; ui < mi.lit; ui++) {
-                const Di = bi(ii[mi.p[ui]]);
-                for (; vi < Di && ei.value < Pi;) Ri = xi(Ii, vi, Ui, ei), Ii = Ri.c, vi = Ri.lc;
-                if (vi >= Di && Ji(ii[mi.p[ui]]) == (Ii >> vi - Di & (1 << Di) - 1)) {
-                  vi -= Di;
-                  const ii = ai(mi.p[ui], Wi, Ii, vi, Ui, ei, li, Gi, Si);
-                  ii && (Ii = ii.c, vi = ii.lc);
+              if (!gt.p) throw new Error("hufDecode issues");
+              let rt;
+              for (rt = 0; rt < gt.lit; rt++) {
+                const Ut = et(tt[gt.p[rt]]);
+                for (; dt < Ut && kt.value < nt;) St = qt(Dt, dt, Bt, kt), Dt = St.c, dt = St.lc;
+                if (dt >= Ut && Ht(tt[gt.p[rt]]) == (Dt >> dt - Ut & (1 << Ut) - 1)) {
+                  dt -= Ut;
+                  const tt = zt(gt.p[rt], Nt, Dt, dt, Bt, kt, Lt, Yt, xt);
+                  tt && (Dt = tt.c, dt = tt.lc);
                   break
                 }
               }
-              if (ui == mi.lit) throw new Error("HufDecode issues")
+              if (rt == gt.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const Zi = 8 - Ri & 7;
-        for (Ii >>= Zi, vi -= Zi; vi > 0;) {
-          const ii = ui[Ii << Di - vi & Qi];
-          if (!ii.len) throw new Error("HufDecode issues");
+        const Mt = 8 - St & 7;
+        for (Dt >>= Mt, dt -= Mt; dt > 0;) {
+          const tt = rt[Dt << Ut - dt & Wt];
+          if (!tt.len) throw new Error("HufDecode issues");
           {
-            vi -= ii.len;
-            const ui = ai(ii.lit, Wi, Ii, vi, Ui, ei, li, Gi, Si);
-            ui && (Ii = ui.c, vi = ui.lc)
+            dt -= tt.len;
+            const rt = zt(tt.lit, Nt, Dt, dt, Bt, kt, Lt, Yt, xt);
+            rt && (Dt = rt.c, dt = rt.lc)
           }
         }
-      }(vi, Si, ii, Ui, Ii, Gi, Wi, Ri, {
+      }(dt, xt, tt, Bt, Dt, Yt, Nt, St, {
         value: 0
       })
     }
 
-    function Bi(ii) {
-      return 65535 & ii
+    function It(tt) {
+      return 65535 & tt
     }
 
-    function Li(ii) {
-      const ui = Bi(ii);
-      return ui > 32767 ? ui - 65536 : ui
+    function Gt(tt) {
+      const rt = It(tt);
+      return rt > 32767 ? rt - 65536 : rt
     }
 
-    function Ci(ii, ui) {
-      const Ui = Li(ii),
-        ei = Li(ui),
-        Ri = Ui + (1 & ei) + (ei >> 1);
+    function Rt(tt, rt) {
+      const Bt = Gt(tt),
+        kt = Gt(rt),
+        St = Bt + (1 & kt) + (kt >> 1);
       return {
-        a: Ri,
-        b: Ri - ei
+        a: St,
+        b: St - kt
       }
     }
 
-    function iu(ii, ui) {
-      const Ui = Bi(ii),
-        ei = Bi(ui),
-        Ri = Ui - (ei >> 1) & oi;
+    function Et(tt, rt) {
+      const Bt = It(tt),
+        kt = It(rt),
+        St = Bt - (kt >> 1) & Jt;
       return {
-        a: ei + Ri - ci & oi,
-        b: Ri
+        a: kt + St - ut & Jt,
+        b: St
       }
     }
 
-    function uu(ii, ui, Ui, ei, Ri, Wi, mi) {
-      const li = mi < 16384,
-        Gi = Ui > Ri ? Ri : Ui;
-      let Ii, vi, Si = 1;
-      for (; Si <= Gi;) Si <<= 1;
-      for (Si >>= 1, Ii = Si, Si >>= 1; Si >= 1;) {
-        vi = 0;
-        const mi = vi + Wi * (Ri - Ii),
-          Gi = Wi * Si,
-          Pi = Wi * Ii,
-          Di = ei * Si,
-          Zi = ei * Ii;
-        let Xi, Qi, zi, Yi;
-        for (; vi <= mi; vi += Pi) {
-          let Ri = vi;
-          const Wi = vi + ei * (Ui - Ii);
-          for (; Ri <= Wi; Ri += Zi) {
-            const Ui = Ri + Di,
-              ei = Ri + Gi,
-              Wi = ei + Di;
-            if (li) {
-              let mi = Ci(ii[Ri + ui], ii[ei + ui]);
-              Xi = mi.a, zi = mi.b, mi = Ci(ii[Ui + ui], ii[Wi + ui]), Qi = mi.a, Yi = mi.b, mi = Ci(Xi, Qi), ii[Ri + ui] = mi.a, ii[Ui + ui] = mi.b, mi = Ci(zi, Yi), ii[ei + ui] = mi.a, ii[Wi + ui] = mi.b
+    function tr(tt, rt, Bt, kt, St, Nt, gt) {
+      const Lt = gt < 16384,
+        Yt = Bt > St ? St : Bt;
+      let Dt, dt, xt = 1;
+      for (; xt <= Yt;) xt <<= 1;
+      for (xt >>= 1, Dt = xt, xt >>= 1; xt >= 1;) {
+        dt = 0;
+        const gt = dt + Nt * (St - Dt),
+          Yt = Nt * xt,
+          nt = Nt * Dt,
+          Ut = kt * xt,
+          Mt = kt * Dt;
+        let it, Wt, ft, Kt;
+        for (; dt <= gt; dt += nt) {
+          let St = dt;
+          const Nt = dt + kt * (Bt - Dt);
+          for (; St <= Nt; St += Mt) {
+            const Bt = St + Ut,
+              kt = St + Yt,
+              Nt = kt + Ut;
+            if (Lt) {
+              let gt = Rt(tt[St + rt], tt[kt + rt]);
+              it = gt.a, ft = gt.b, gt = Rt(tt[Bt + rt], tt[Nt + rt]), Wt = gt.a, Kt = gt.b, gt = Rt(it, Wt), tt[St + rt] = gt.a, tt[Bt + rt] = gt.b, gt = Rt(ft, Kt), tt[kt + rt] = gt.a, tt[Nt + rt] = gt.b
             } else {
-              let mi = iu(ii[Ri + ui], ii[ei + ui]);
-              Xi = mi.a, zi = mi.b, mi = iu(ii[Ui + ui], ii[Wi + ui]), Qi = mi.a, Yi = mi.b, mi = iu(Xi, Qi), ii[Ri + ui] = mi.a, ii[Ui + ui] = mi.b, mi = iu(zi, Yi), ii[ei + ui] = mi.a, ii[Wi + ui] = mi.b
+              let gt = Et(tt[St + rt], tt[kt + rt]);
+              it = gt.a, ft = gt.b, gt = Et(tt[Bt + rt], tt[Nt + rt]), Wt = gt.a, Kt = gt.b, gt = Et(it, Wt), tt[St + rt] = gt.a, tt[Bt + rt] = gt.b, gt = Et(ft, Kt), tt[kt + rt] = gt.a, tt[Nt + rt] = gt.b
             }
           }
-          if (Ui & Si) {
-            const Ui = Ri + Gi;
-            let ei;
-            ei = li ? Ci(ii[Ri + ui], ii[Ui + ui]) : iu(ii[Ri + ui], ii[Ui + ui]), Xi = ei.a, ii[Ui + ui] = ei.b, ii[Ri + ui] = Xi
+          if (Bt & xt) {
+            const Bt = St + Yt;
+            let kt;
+            kt = Lt ? Rt(tt[St + rt], tt[Bt + rt]) : Et(tt[St + rt], tt[Bt + rt]), it = kt.a, tt[Bt + rt] = kt.b, tt[St + rt] = it
           }
         }
-        if (Ri & Si) {
-          let Ri = vi;
-          const Wi = vi + ei * (Ui - Ii);
-          for (; Ri <= Wi; Ri += Zi) {
-            const Ui = Ri + Di;
-            let ei;
-            ei = li ? Ci(ii[Ri + ui], ii[Ui + ui]) : iu(ii[Ri + ui], ii[Ui + ui]), Xi = ei.a, ii[Ui + ui] = ei.b, ii[Ri + ui] = Xi
+        if (St & xt) {
+          let St = dt;
+          const Nt = dt + kt * (Bt - Dt);
+          for (; St <= Nt; St += Mt) {
+            const Bt = St + Ut;
+            let kt;
+            kt = Lt ? Rt(tt[St + rt], tt[Bt + rt]) : Et(tt[St + rt], tt[Bt + rt]), it = kt.a, tt[Bt + rt] = kt.b, tt[St + rt] = it
           }
         }
-        Ii = Si, Si >>= 1
+        Dt = xt, xt >>= 1
       }
-      return vi
+      return dt
     }
 
-    function Uu(ii) {
-      return new DataView(ii.array.buffer, ii.offset.value, ii.size)
+    function rr(tt) {
+      return new DataView(tt.array.buffer, tt.offset.value, tt.size)
     }
 
-    function eu(ii) {
-      const ui = ii.viewer.buffer.slice(ii.offset.value, ii.offset.value + ii.size),
-        Ui = new Uint8Array(function(ii) {
-          let ui = ii.byteLength;
-          const Ui = [];
-          let ei = 0;
-          const Ri = new DataView(ii);
-          for (; ui > 0;) {
-            const ii = Ri.getInt8(ei++);
-            if (ii < 0) {
-              const Wi = -ii;
-              ui -= Wi + 1;
-              for (let ii = 0; ii < Wi; ii++) Ui.push(Ri.getUint8(ei++))
+    function Br(tt) {
+      const rt = tt.viewer.buffer.slice(tt.offset.value, tt.offset.value + tt.size),
+        Bt = new Uint8Array(function(tt) {
+          let rt = tt.byteLength;
+          const Bt = [];
+          let kt = 0;
+          const St = new DataView(tt);
+          for (; rt > 0;) {
+            const tt = St.getInt8(kt++);
+            if (tt < 0) {
+              const Nt = -tt;
+              rt -= Nt + 1;
+              for (let tt = 0; tt < Nt; tt++) Bt.push(St.getUint8(kt++))
             } else {
-              const Wi = ii;
-              ui -= 2;
-              const mi = Ri.getUint8(ei++);
-              for (let ii = 0; ii < Wi + 1; ii++) Ui.push(mi)
+              const Nt = tt;
+              rt -= 2;
+              const gt = St.getUint8(kt++);
+              for (let tt = 0; tt < Nt + 1; tt++) Bt.push(gt)
             }
           }
-          return Ui
-        }(ui)),
-        ei = new Uint8Array(Ui.length);
-      return fi(Ui), Ni(Ui, ei), new DataView(ei.buffer)
+          return Bt
+        }(rt)),
+        kt = new Uint8Array(Bt.length);
+      return st(Bt), Ct(Bt, kt), new DataView(kt.buffer)
     }
 
-    function Ru(ii) {
-      const ui = ii.array.slice(ii.offset.value, ii.offset.value + ii.size),
-        Ui = fflate.unzlibSync(ui),
-        ei = new Uint8Array(Ui.length);
-      return fi(Ui), Ni(Ui, ei), new DataView(ei.buffer)
+    function kr(tt) {
+      const rt = tt.array.slice(tt.offset.value, tt.offset.value + tt.size),
+        Bt = fflate.unzlibSync(rt),
+        kt = new Uint8Array(Bt.length);
+      return st(Bt), Ct(Bt, kt), new DataView(kt.buffer)
     }
 
-    function Wu(ii) {
-      const ui = ii.array.slice(ii.offset.value, ii.offset.value + ii.size),
-        Ui = fflate.unzlibSync(ui),
-        ei = ii.lines * ii.channels * ii.width,
-        Ri = 1 == ii.type ? new Uint16Array(ei) : new Uint32Array(ei);
-      let Wi = 0,
-        mi = 0;
-      const li = new Array(4);
-      for (let Gi = 0; Gi < ii.lines; Gi++)
-        for (let ui = 0; ui < ii.channels; ui++) {
-          let ui = 0;
-          switch (ii.type) {
+    function Sr(tt) {
+      const rt = tt.array.slice(tt.offset.value, tt.offset.value + tt.size),
+        Bt = fflate.unzlibSync(rt),
+        kt = tt.lines * tt.channels * tt.width,
+        St = 1 == tt.type ? new Uint16Array(kt) : new Uint32Array(kt);
+      let Nt = 0,
+        gt = 0;
+      const Lt = new Array(4);
+      for (let Yt = 0; Yt < tt.lines; Yt++)
+        for (let rt = 0; rt < tt.channels; rt++) {
+          let rt = 0;
+          switch (tt.type) {
             case 1:
-              li[0] = Wi, li[1] = li[0] + ii.width, Wi = li[1] + ii.width;
-              for (let ei = 0; ei < ii.width; ++ei) {
-                ui += Ui[li[0]++] << 8 | Ui[li[1]++], Ri[mi] = ui, mi++
+              Lt[0] = Nt, Lt[1] = Lt[0] + tt.width, Nt = Lt[1] + tt.width;
+              for (let kt = 0; kt < tt.width; ++kt) {
+                rt += Bt[Lt[0]++] << 8 | Bt[Lt[1]++], St[gt] = rt, gt++
               }
               break;
             case 2:
-              li[0] = Wi, li[1] = li[0] + ii.width, li[2] = li[1] + ii.width, Wi = li[2] + ii.width;
-              for (let ei = 0; ei < ii.width; ++ei) {
-                ui += Ui[li[0]++] << 24 | Ui[li[1]++] << 16 | Ui[li[2]++] << 8, Ri[mi] = ui, mi++
+              Lt[0] = Nt, Lt[1] = Lt[0] + tt.width, Lt[2] = Lt[1] + tt.width, Nt = Lt[2] + tt.width;
+              for (let kt = 0; kt < tt.width; ++kt) {
+                rt += Bt[Lt[0]++] << 24 | Bt[Lt[1]++] << 16 | Bt[Lt[2]++] << 8, St[gt] = rt, gt++
               }
           }
         }
-      return new DataView(Ri.buffer)
+      return new DataView(St.buffer)
     }
 
-    function mu(ii) {
-      const ui = ii.viewer,
-        Ui = {
-          value: ii.offset.value
+    function Nr(tt) {
+      const rt = tt.viewer,
+        Bt = {
+          value: tt.offset.value
         },
-        ei = new Uint16Array(ii.width * ii.scanlineBlockSize * (ii.channels * ii.type)),
-        Ri = new Uint8Array(Pi);
-      let Wi = 0;
-      const mi = new Array(ii.channels);
-      for (let Ii = 0; Ii < ii.channels; Ii++) mi[Ii] = {}, mi[Ii].start = Wi, mi[Ii].end = mi[Ii].start, mi[Ii].nx = ii.width, mi[Ii].ny = ii.lines, mi[Ii].size = ii.type, Wi += mi[Ii].nx * mi[Ii].ny * mi[Ii].size;
-      const li = ri(ui, Ui),
-        Gi = ri(ui, Ui);
-      if (Gi >= Pi) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (li <= Gi)
-        for (let Ii = 0; Ii < Gi - li + 1; Ii++) Ri[Ii + li] = gi(ui, Ui);
-      const vi = new Uint16Array(Si),
-        Di = function(ii, ui) {
-          let Ui = 0;
-          for (let Ri = 0; Ri < Si; ++Ri)(0 == Ri || ii[Ri >> 3] & 1 << (7 & Ri)) && (ui[Ui++] = Ri);
-          const ei = Ui - 1;
-          for (; Ui < Si;) ui[Ui++] = 0;
-          return ei
-        }(Ri, vi),
-        Zi = qi(ui, Ui);
-      wi(ii.array, ui, Ui, Zi, ei, Wi);
-      for (let Ii = 0; Ii < ii.channels; ++Ii) {
-        const ii = mi[Ii];
-        for (let ui = 0; ui < mi[Ii].size; ++ui) uu(ei, ii.start + ui, ii.nx, ii.size, ii.ny, ii.nx * ii.size, Di)
-      }! function(ii, ui, Ui) {
-        for (let ei = 0; ei < Ui; ++ei) ui[ei] = ii[ui[ei]]
-      }(vi, ei, Wi);
-      let Xi = 0;
-      const Qi = new Uint8Array(ei.buffer.byteLength);
-      for (let Si = 0; Si < ii.lines; Si++)
-        for (let ui = 0; ui < ii.channels; ui++) {
-          const ii = mi[ui],
-            Ui = ii.nx * ii.size,
-            Ri = new Uint8Array(ei.buffer, ii.end * Ii, Ui * Ii);
-          Qi.set(Ri, Xi), Xi += Ui * Ii, ii.end += Ui
+        kt = new Uint16Array(tt.width * tt.scanlineBlockSize * (tt.channels * tt.type)),
+        St = new Uint8Array(nt);
+      let Nt = 0;
+      const gt = new Array(tt.channels);
+      for (let Dt = 0; Dt < tt.channels; Dt++) gt[Dt] = {}, gt[Dt].start = Nt, gt[Dt].end = gt[Dt].start, gt[Dt].nx = tt.width, gt[Dt].ny = tt.lines, gt[Dt].size = tt.type, Nt += gt[Dt].nx * gt[Dt].ny * gt[Dt].size;
+      const Lt = Pt(rt, Bt),
+        Yt = Pt(rt, Bt);
+      if (Yt >= nt) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (Lt <= Yt)
+        for (let Dt = 0; Dt < Yt - Lt + 1; Dt++) St[Dt + Lt] = jt(rt, Bt);
+      const dt = new Uint16Array(xt),
+        Ut = function(tt, rt) {
+          let Bt = 0;
+          for (let St = 0; St < xt; ++St)(0 == St || tt[St >> 3] & 1 << (7 & St)) && (rt[Bt++] = St);
+          const kt = Bt - 1;
+          for (; Bt < xt;) rt[Bt++] = 0;
+          return kt
+        }(St, dt),
+        Mt = Ot(rt, Bt);
+      vt(tt.array, rt, Bt, Mt, kt, Nt);
+      for (let Dt = 0; Dt < tt.channels; ++Dt) {
+        const tt = gt[Dt];
+        for (let rt = 0; rt < gt[Dt].size; ++rt) tr(kt, tt.start + rt, tt.nx, tt.size, tt.ny, tt.nx * tt.size, Ut)
+      }! function(tt, rt, Bt) {
+        for (let kt = 0; kt < Bt; ++kt) rt[kt] = tt[rt[kt]]
+      }(dt, kt, Nt);
+      let it = 0;
+      const Wt = new Uint8Array(kt.buffer.byteLength);
+      for (let xt = 0; xt < tt.lines; xt++)
+        for (let rt = 0; rt < tt.channels; rt++) {
+          const tt = gt[rt],
+            Bt = tt.nx * tt.size,
+            St = new Uint8Array(kt.buffer, tt.end * Dt, Bt * Dt);
+          Wt.set(St, it), it += Bt * Dt, tt.end += Bt
         }
-      return new DataView(Qi.buffer)
+      return new DataView(Wt.buffer)
     }
-    var lu, Gu = Ui(43552);
-    ! function(ii) {
-      ii[ii.Float = 0] = "Float", ii[ii.HalfFloat = 1] = "HalfFloat"
-    }(lu || (lu = {}));
-    class Iu {}
-    async function vu(ii, ui, Ui, ei) {
-      const Ri = {
+    var gr, Lr = Bt(43616);
+    ! function(tt) {
+      tt[tt.Float = 0] = "Float", tt[tt.HalfFloat = 1] = "HalfFloat"
+    }(gr || (gr = {}));
+    class Yr {}
+    async function Dr(tt, rt, Bt, kt) {
+      const St = {
         size: 0,
-        viewer: ui,
-        array: new Uint8Array(ui.buffer),
-        offset: Ui,
-        width: ii.dataWindow.xMax - ii.dataWindow.xMin + 1,
-        height: ii.dataWindow.yMax - ii.dataWindow.yMin + 1,
-        channels: ii.channels.length,
+        viewer: rt,
+        array: new Uint8Array(rt.buffer),
+        offset: Bt,
+        width: tt.dataWindow.xMax - tt.dataWindow.xMin + 1,
+        height: tt.dataWindow.yMax - tt.dataWindow.yMin + 1,
+        channels: tt.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (ii.compression) {
-        case si.NO_COMPRESSION:
-          Ri.lines = 1, Ri.uncompress = Uu;
+      switch (tt.compression) {
+        case Xt.NO_COMPRESSION:
+          St.lines = 1, St.uncompress = rr;
           break;
-        case si.RLE_COMPRESSION:
-          Ri.lines = 1, Ri.uncompress = eu;
+        case Xt.RLE_COMPRESSION:
+          St.lines = 1, St.uncompress = Br;
           break;
-        case si.ZIPS_COMPRESSION:
-          Ri.lines = 1, Ri.uncompress = Ru, await Gu.f.LoadScriptAsync(Iu.FFLATEUrl);
+        case Xt.ZIPS_COMPRESSION:
+          St.lines = 1, St.uncompress = kr, await Lr.f.LoadScriptAsync(Yr.FFLATEUrl);
           break;
-        case si.ZIP_COMPRESSION:
-          Ri.lines = 16, Ri.uncompress = Ru, await Gu.f.LoadScriptAsync(Iu.FFLATEUrl);
+        case Xt.ZIP_COMPRESSION:
+          St.lines = 16, St.uncompress = kr, await Lr.f.LoadScriptAsync(Yr.FFLATEUrl);
           break;
-        case si.PIZ_COMPRESSION:
-          Ri.lines = 32, Ri.uncompress = mu;
+        case Xt.PIZ_COMPRESSION:
+          St.lines = 32, St.uncompress = Nr;
           break;
-        case si.PXR24_COMPRESSION:
-          Ri.lines = 16, Ri.uncompress = Wu, await Gu.f.LoadScriptAsync(Iu.FFLATEUrl);
+        case Xt.PXR24_COMPRESSION:
+          St.lines = 16, St.uncompress = Sr, await Lr.f.LoadScriptAsync(Yr.FFLATEUrl);
           break;
         default:
-          throw new Error(si[ii.compression] + " is unsupported")
+          throw new Error(Xt[tt.compression] + " is unsupported")
       }
-      Ri.scanlineBlockSize = Ri.lines;
-      const Wi = {};
-      for (const li of ii.channels) switch (li.name) {
+      St.scanlineBlockSize = St.lines;
+      const Nt = {};
+      for (const Lt of tt.channels) switch (Lt.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          Wi[li.name] = !0, Ri.type = li.pixelType
+          Nt[Lt.name] = !0, St.type = Lt.pixelType
       }
-      let mi = !1;
-      if (Wi.R && Wi.G && Wi.B && Wi.A) Ri.outputChannels = 4, Ri.decodeChannels = {
+      let gt = !1;
+      if (Nt.R && Nt.G && Nt.B && Nt.A) St.outputChannels = 4, St.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (Wi.R && Wi.G && Wi.B) mi = !0, Ri.outputChannels = 4, Ri.decodeChannels = {
+      else if (Nt.R && Nt.G && Nt.B) gt = !0, St.outputChannels = 4, St.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (Wi.R && Wi.G) Ri.outputChannels = 2, Ri.decodeChannels = {
+      else if (Nt.R && Nt.G) St.outputChannels = 2, St.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (Wi.R) Ri.outputChannels = 1, Ri.decodeChannels = {
+      else if (Nt.R) St.outputChannels = 1, St.decodeChannels = {
         R: 0
       };
       else {
-        if (!Wi.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        Ri.outputChannels = 1, Ri.decodeChannels = {
+        if (!Nt.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        St.outputChannels = 1, St.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === Ri.type) switch (ei) {
-        case lu.Float:
-          Ri.getter = Vi, Ri.inputSize = Ii;
+      if (1 === St.type) switch (kt) {
+        case gr.Float:
+          St.getter = yt, St.inputSize = Dt;
           break;
-        case lu.HalfFloat:
-          Ri.getter = ri, Ri.inputSize = Ii
+        case gr.HalfFloat:
+          St.getter = Pt, St.inputSize = Dt
       } else {
-        if (2 !== Ri.type) throw new Error("Unsupported pixelType " + Ri.type + " for " + ii.compression);
-        switch (ei) {
-          case lu.Float:
-            Ri.getter = ni, Ri.inputSize = li;
+        if (2 !== St.type) throw new Error("Unsupported pixelType " + St.type + " for " + tt.compression);
+        switch (kt) {
+          case gr.Float:
+            St.getter = mt, St.inputSize = Lt;
             break;
-          case lu.HalfFloat:
-            Ri.getter = Hi, Ri.inputSize = li
+          case gr.HalfFloat:
+            St.getter = Ft, St.inputSize = Lt
         }
       }
-      Ri.blockCount = Ri.height / Ri.scanlineBlockSize;
-      for (let li = 0; li < Ri.blockCount; li++) ji(ui, Ui);
-      const Gi = Ri.width * Ri.height * Ri.outputChannels;
-      switch (ei) {
-        case lu.Float:
-          Ri.byteArray = new Float32Array(Gi), Ri.textureType = 1, mi && Ri.byteArray.fill(1, 0, Gi);
+      St.blockCount = St.height / St.scanlineBlockSize;
+      for (let Lt = 0; Lt < St.blockCount; Lt++) bt(rt, Bt);
+      const Yt = St.width * St.height * St.outputChannels;
+      switch (kt) {
+        case gr.Float:
+          St.byteArray = new Float32Array(Yt), St.textureType = 1, gt && St.byteArray.fill(1, 0, Yt);
           break;
-        case lu.HalfFloat:
-          Ri.byteArray = new Uint16Array(Gi), Ri.textureType = 2, mi && Ri.byteArray.fill(15360, 0, Gi);
+        case gr.HalfFloat:
+          St.byteArray = new Uint16Array(Yt), St.textureType = 2, gt && St.byteArray.fill(15360, 0, Yt);
           break;
         default:
-          throw new Error("Unsupported type: " + ei)
+          throw new Error("Unsupported type: " + kt)
       }
-      let vi = 0;
-      for (const li of ii.channels) void 0 !== Ri.decodeChannels[li.name] && (Ri.channelLineOffsets[li.name] = vi * Ri.width), vi += 2 * li.pixelType;
-      return Ri.bytesPerLine = Ri.width * vi, Ri.outLineWidth = Ri.width * Ri.outputChannels, "INCREASING_Y" === ii.lineOrder ? Ri.scanOrder = ii => ii : Ri.scanOrder = ii => Ri.height - 1 - ii, 4 == Ri.outputChannels ? (Ri.format = 5, Ri.linearSpace = !0) : (Ri.format = 6, Ri.linearSpace = !1), Ri
+      let dt = 0;
+      for (const Lt of tt.channels) void 0 !== St.decodeChannels[Lt.name] && (St.channelLineOffsets[Lt.name] = dt * St.width), dt += 2 * Lt.pixelType;
+      return St.bytesPerLine = St.width * dt, St.outLineWidth = St.width * St.outputChannels, "INCREASING_Y" === tt.lineOrder ? St.scanOrder = tt => tt : St.scanOrder = tt => St.height - 1 - tt, 4 == St.outputChannels ? (St.format = 5, St.linearSpace = !0) : (St.format = 6, St.linearSpace = !1), St
     }
 
-    function Su(ii, ui, Ui, ei) {
-      const Ri = {
+    function dr(tt, rt, Bt, kt) {
+      const St = {
         value: 0
       };
-      for (let Wi = 0; Wi < ii.height / ii.scanlineBlockSize; Wi++) {
-        const mi = Ti(Ui, ei) - ui.dataWindow.yMin;
-        ii.size = qi(Ui, ei), ii.lines = mi + ii.scanlineBlockSize > ii.height ? ii.height - mi : ii.scanlineBlockSize;
-        const li = ii.size < ii.lines * ii.bytesPerLine && ii.uncompress ? ii.uncompress(ii) : Uu(ii);
-        ei.value += ii.size;
-        for (let Ui = 0; Ui < ii.scanlineBlockSize; Ui++) {
-          const ei = Wi * ii.scanlineBlockSize,
-            mi = Ui + ii.scanOrder(ei);
-          if (mi >= ii.height) continue;
-          const Gi = Ui * ii.bytesPerLine,
-            Ii = (ii.height - 1 - mi) * ii.outLineWidth;
-          for (let Ui = 0; Ui < ii.channels; Ui++) {
-            const ei = ui.channels[Ui].name,
-              Wi = ii.channelLineOffsets[ei],
-              mi = ii.decodeChannels[ei];
-            if (void 0 !== mi) {
-              Ri.value = Gi + Wi;
-              for (let ui = 0; ui < ii.width; ui++) {
-                const Ui = Ii + ui * ii.outputChannels + mi;
-                ii.byteArray && (ii.byteArray[Ui] = ii.getter(li, Ri))
+      for (let Nt = 0; Nt < tt.height / tt.scanlineBlockSize; Nt++) {
+        const gt = ht(Bt, kt) - rt.dataWindow.yMin;
+        tt.size = Ot(Bt, kt), tt.lines = gt + tt.scanlineBlockSize > tt.height ? tt.height - gt : tt.scanlineBlockSize;
+        const Lt = tt.size < tt.lines * tt.bytesPerLine && tt.uncompress ? tt.uncompress(tt) : rr(tt);
+        kt.value += tt.size;
+        for (let Bt = 0; Bt < tt.scanlineBlockSize; Bt++) {
+          const kt = Nt * tt.scanlineBlockSize,
+            gt = Bt + tt.scanOrder(kt);
+          if (gt >= tt.height) continue;
+          const Yt = Bt * tt.bytesPerLine,
+            Dt = (tt.height - 1 - gt) * tt.outLineWidth;
+          for (let Bt = 0; Bt < tt.channels; Bt++) {
+            const kt = rt.channels[Bt].name,
+              Nt = tt.channelLineOffsets[kt],
+              gt = tt.decodeChannels[kt];
+            if (void 0 !== gt) {
+              St.value = Yt + Nt;
+              for (let rt = 0; rt < tt.width; rt++) {
+                const Bt = Dt + rt * tt.outputChannels + gt;
+                tt.byteArray && (tt.byteArray[Bt] = tt.getter(Lt, St))
               }
             }
           }
         }
       }
     }
-    Iu.DefaultOutputType = lu.HalfFloat, Iu.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class Pu {
+    Yr.DefaultOutputType = gr.HalfFloat, Yr.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class xr {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(ii, ui, Ui, ei, Ri) {
+      loadCubeData(tt, rt, Bt, kt, St) {
         throw ".exr not supported in Cube."
       }
-      loadData(ii, ui, Ui) {
-        const Ri = new DataView(ii.buffer),
-          Wi = {
+      loadData(tt, rt, Bt) {
+        const St = new DataView(tt.buffer),
+          Nt = {
             value: 0
           },
-          mi = Ki(Ri, Wi);
-        vu(mi, Ri, Wi, Iu.DefaultOutputType).then((ii => {
-          Su(ii, mi, Ri, Wi);
-          const ei = mi.dataWindow.xMax - mi.dataWindow.xMin + 1,
-            li = mi.dataWindow.yMax - mi.dataWindow.yMin + 1;
-          Ui(ei, li, ui.generateMipMaps, !1, (() => {
-            const Ui = ui.FX();
-            ui.format = mi.format, ui.type = ii.textureType, ui.invertY = !1, ui._gammaSpace = !mi.linearSpace, ii.byteArray && Ui._uploadDataToTextureDirectly(ui, ii.byteArray, 0, 0, void 0, !0)
+          gt = Tt(St, Nt);
+        Dr(gt, St, Nt, Yr.DefaultOutputType).then((tt => {
+          dr(tt, gt, St, Nt);
+          const kt = gt.dataWindow.xMax - gt.dataWindow.xMin + 1,
+            Lt = gt.dataWindow.yMax - gt.dataWindow.yMin + 1;
+          Bt(kt, Lt, rt.generateMipMaps, !1, (() => {
+            const Bt = rt.eW();
+            rt.format = gt.format, rt.type = tt.textureType, rt.invertY = !1, rt._gammaSpace = !gt.linearSpace, tt.byteArray && Bt._uploadDataToTextureDirectly(rt, tt.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((ii => {
-          ei.d.Error("Failed to load EXR texture: ", ii)
+        })).catch((tt => {
+          kt.d.Error("Failed to load EXR texture: ", tt)
         }))
       }
     }
-    async function Du(ii) {
-      const ui = new DataView(ii),
-        Ui = {
+    async function nr(tt) {
+      const rt = new DataView(tt),
+        Bt = {
           value: 0
         },
-        Ri = Ki(ui, Ui);
+        St = Tt(rt, Bt);
       try {
-        const ii = await vu(Ri, ui, Ui, lu.Float);
-        return Su(ii, Ri, ui, Ui), ii.byteArray ? {
-          width: Ri.dataWindow.xMax - Ri.dataWindow.xMin + 1,
-          height: Ri.dataWindow.yMax - Ri.dataWindow.yMin + 1,
-          data: new Float32Array(ii.byteArray)
-        } : (ei.d.Error("Failed to decode EXR data: No byte array available."), {
+        const tt = await Dr(St, rt, Bt, gr.Float);
+        return dr(tt, St, rt, Bt), tt.byteArray ? {
+          width: St.dataWindow.xMax - St.dataWindow.xMin + 1,
+          height: St.dataWindow.yMax - St.dataWindow.yMin + 1,
+          data: new Float32Array(tt.byteArray)
+        } : (kt.d.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (Wi) {
-        ei.d.Error("Failed to load EXR data: ", Wi)
+      } catch (Nt) {
+        kt.d.Error("Failed to load EXR data: ", Nt)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

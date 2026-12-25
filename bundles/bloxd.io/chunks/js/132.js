@@ -1,380 +1,380 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  8176: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => fi,
-      c: () => Ei
+  8145: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => st,
+      g: () => pt
     });
-    var ei = Ui(8182),
-      Ri = Ui(476);
-    const Wi = 120,
-      mi = 260,
-      li = 1.15,
-      Gi = 1.2,
-      Ii = 2,
-      vi = 1.08,
-      Si = .8,
-      Pi = .95,
-      Di = 8,
-      Zi = "[\"')\\]\u300d\u300f\uff09]*",
-      Xi = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Zi}$`),
-      Qi = new RegExp(`[?\uff1f]${Zi}$`),
-      zi = new RegExp(`[!\uff01]${Zi}$`),
-      Yi = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      di = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      si = new RegExp(`[${di}]`),
-      Oi = new RegExp(`[${di}]|[^${di}]+`, "g"),
-      ti = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var kt = Bt(8150),
+      St = Bt(471);
+    const Nt = 120,
+      gt = 260,
+      Lt = 1.15,
+      Yt = 1.2,
+      Dt = 2,
+      dt = 1.08,
+      xt = .8,
+      nt = .95,
+      Ut = 8,
+      Mt = "[\"')\\]\u300d\u300f\uff09]*",
+      it = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Mt}$`),
+      Wt = new RegExp(`[?\uff1f]${Mt}$`),
+      ft = new RegExp(`[!\uff01]${Mt}$`),
+      Kt = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      Zt = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      Xt = new RegExp(`[${Zt}]`),
+      Qt = new RegExp(`[${Zt}]|[^${Zt}]+`, "g"),
+      wt = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function Ti(ii) {
-      let ui = 2166136261;
-      for (let Ui = 0; Ui < ii.length; Ui++) ui ^= ii.charCodeAt(Ui), ui = Math.imul(ui, 16777619);
-      return (ui >>> 0) / 4294967295 * 2 - 1
+    function ht(tt) {
+      let rt = 2166136261;
+      for (let Bt = 0; Bt < tt.length; Bt++) rt ^= tt.charCodeAt(Bt), rt = Math.imul(rt, 16777619);
+      return (rt >>> 0) / 4294967295 * 2 - 1
     }
 
-    function qi(ii) {
-      var ui;
-      if (si.test(ii)) return 1;
-      const Ui = ii.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        ei = Ui.replace(/[^0-9]/g, "");
-      if (ei.length > 0 && !/\p{L}/u.test(Ui)) return Math.min(ei.length, 4);
-      const Ri = null !== (ui = Ui.match(ti)) && void 0 !== ui ? ui : [];
-      if (0 === Ri.length) {
-        var Wi, mi;
-        const ii = null !== (Wi = null === (mi = Ui.match(/\p{L}/gu)) || void 0 === mi ? void 0 : mi.length) && void 0 !== Wi ? Wi : 0;
-        return 0 === ii ? 0 : Math.min(Math.max(1, Math.round(ii / 2.5)), Di)
+    function Ot(tt) {
+      var rt;
+      if (Xt.test(tt)) return 1;
+      const Bt = tt.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        kt = Bt.replace(/[^0-9]/g, "");
+      if (kt.length > 0 && !/\p{L}/u.test(Bt)) return Math.min(kt.length, 4);
+      const St = null !== (rt = Bt.match(wt)) && void 0 !== rt ? rt : [];
+      if (0 === St.length) {
+        var Nt, gt;
+        const tt = null !== (Nt = null === (gt = Bt.match(/\p{L}/gu)) || void 0 === gt ? void 0 : gt.length) && void 0 !== Nt ? Nt : 0;
+        return 0 === tt ? 0 : Math.min(Math.max(1, Math.round(tt / 2.5)), Ut)
       }
-      const li = Ui.replace(/[^\p{L}]/gu, ""),
-        Gi = Ri.length > 1 && "e" === Ri.at(-1) && li.endsWith("e") && !li.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ii.replace(/[^\p{L}]/gu, ""));
-      return Math.min(Ri.length - (Gi ? 1 : 0), Di)
+      const Lt = Bt.replace(/[^\p{L}]/gu, ""),
+        Yt = St.length > 1 && "e" === St.at(-1) && Lt.endsWith("e") && !Lt.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(tt.replace(/[^\p{L}]/gu, ""));
+      return Math.min(St.length - (Yt ? 1 : 0), Ut)
     }
 
-    function gi(ii) {
-      return ii.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function jt(tt) {
+      return tt.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function ri(ii) {
-      const ui = ii.replace(/[^\p{L}]/gu, "");
-      return ui.length >= 2 && ui === ui.toUpperCase() && ui !== ui.toLowerCase()
+    function Pt(tt) {
+      const rt = tt.replace(/[^\p{L}]/gu, "");
+      return rt.length >= 2 && rt === rt.toUpperCase() && rt !== rt.toLowerCase()
     }
 
-    function ki(ii, ui) {
-      var Ui;
-      const Di = ui && (0, ei.m)(ui),
-        Zi = null !== (Ui = null === Di || void 0 === Di ? void 0 : Di.syllableMs) && void 0 !== Ui ? Ui : ei.e,
-        di = function(ii) {
-          const ui = [];
-          for (const ei of (0, Ri.Qc)(ii))
-            if ("string" === typeof ei)
-              for (const ii of ei.split(/(\s+)/)) {
-                if ("" === ii) continue;
-                if (/^\s+$/.test(ii)) {
-                  ui.push({
+    function ct(tt, rt) {
+      var Bt;
+      const Ut = rt && (0, kt.m)(rt),
+        Mt = null !== (Bt = null === Ut || void 0 === Ut ? void 0 : Ut.syllableMs) && void 0 !== Bt ? Bt : kt.c,
+        Zt = function(tt) {
+          const rt = [];
+          for (const kt of (0, St.Lc)(tt))
+            if ("string" === typeof kt)
+              for (const tt of kt.split(/(\s+)/)) {
+                if ("" === tt) continue;
+                if (/^\s+$/.test(tt)) {
+                  rt.push({
                     kind: "space",
-                    text: ii
+                    text: tt
                   });
                   continue
                 }
-                if (!si.test(ii)) {
-                  ui.push({
+                if (!Xt.test(tt)) {
+                  rt.push({
                     kind: "word",
-                    text: ii,
+                    text: tt,
                     delayMs: 0
                   });
                   continue
                 }
-                let ei = !0;
-                for (const Ri of null !== (Ui = ii.match(Oi)) && void 0 !== Ui ? Ui : []) {
-                  var Ui;
-                  const ii = ui.at(-1);
-                  ei || "word" !== (null === ii || void 0 === ii ? void 0 : ii.kind) || si.test(Ri) || /[\p{L}\p{N}]/u.test(Ri) ? (ei || ui.push({
+                let kt = !0;
+                for (const St of null !== (Bt = tt.match(Qt)) && void 0 !== Bt ? Bt : []) {
+                  var Bt;
+                  const tt = rt.at(-1);
+                  kt || "word" !== (null === tt || void 0 === tt ? void 0 : tt.kind) || Xt.test(St) || /[\p{L}\p{N}]/u.test(St) ? (kt || rt.push({
                     kind: "space",
                     text: "\u200b"
-                  }), ui.push({
+                  }), rt.push({
                     kind: "word",
-                    text: Ri,
+                    text: St,
                     delayMs: 0
-                  }), ei = !1) : ii.text += Ri
+                  }), kt = !1) : tt.text += St
                 }
-              } else ui.push({
+              } else rt.push({
                 kind: "icon",
-                text: ei.icon,
+                text: kt.icon,
                 delayMs: 0
               });
-          return ui
-        }(ii),
-        ti = [];
-      let ki = [];
-      for (const ei of di) "space" !== ei.kind && (ki.push(ei), Xi.test(ei.text) && (ti.push(ki), ki = []));
-      ti.push(ki);
-      const ji = [];
-      let ni = 0;
-      for (const ei of ti) {
-        var Vi, Hi;
-        const ii = null !== (Vi = null === (Hi = ei.at(-1)) || void 0 === Hi ? void 0 : Hi.text) && void 0 !== Vi ? Vi : "",
-          ui = Qi.test(ii),
-          Ui = zi.test(ii),
-          Ri = ei.map((ii => "word" === ii.kind ? qi(ii.text) : 1)),
-          di = Ri.findLastIndex((ii => ii > 0));
-        for (const [Qi, zi] of ei.entries()) {
-          const ii = "word" === zi.kind,
-            ei = Ri[Qi];
-          zi.delayMs = ni;
-          for (let Ri = 0; Di && Ri < ei; Ri++) {
+          return rt
+        }(tt),
+        wt = [];
+      let ct = [];
+      for (const kt of Zt) "space" !== kt.kind && (ct.push(kt), it.test(kt.text) && (wt.push(ct), ct = []));
+      wt.push(ct);
+      const bt = [];
+      let mt = 0;
+      for (const kt of wt) {
+        var yt, Ft;
+        const tt = null !== (yt = null === (Ft = kt.at(-1)) || void 0 === Ft ? void 0 : Ft.text) && void 0 !== yt ? yt : "",
+          rt = Wt.test(tt),
+          Bt = ft.test(tt),
+          St = kt.map((tt => "word" === tt.kind ? Ot(tt.text) : 1)),
+          Zt = St.findLastIndex((tt => tt > 0));
+        for (const [Wt, ft] of kt.entries()) {
+          const tt = "word" === ft.kind,
+            kt = St[Wt];
+          ft.delayMs = mt;
+          for (let St = 0; Ut && St < kt; St++) {
             const {
-              intonation: Wi
-            } = Di;
-            let mi = di > 0 ? -Wi.declineSemitones * (Qi / di) : 0;
-            mi += Ti(`${gi(zi.text)}|${Ri}`) * Wi.variationSemitones;
-            const Xi = Math.min(1, Wi.variationSemitones);
-            let Yi = Di.glideSemitones,
-              si = 1;
-            Ui && (mi += Wi.exclaimLiftSemitones, si *= li), ui && Qi === di && (mi += Wi.questionRiseSemitones * (ei > 1 ? .5 + .5 * Ri / (ei - 1) : 1), Ri === ei - 1 && (Yi = Math.abs(Yi) + Wi.questionRiseSemitones / 2)), ii && ri(zi.text) && (mi += Ii * Xi, si *= Gi), ei > 1 && 0 === Ri && (mi += Si * Xi, si *= vi), ji.push({
-              atMs: ni + Ri * Zi,
-              semitones: mi,
-              glideSemitones: Yi,
-              durationMs: Ri < ei - 1 ? Math.min(Di.durationMs, Zi * Pi) : Di.durationMs,
-              level: si
+              intonation: Nt
+            } = Ut;
+            let gt = Zt > 0 ? -Nt.declineSemitones * (Wt / Zt) : 0;
+            gt += ht(`${jt(ft.text)}|${St}`) * Nt.variationSemitones;
+            const it = Math.min(1, Nt.variationSemitones);
+            let Kt = Ut.glideSemitones,
+              Xt = 1;
+            Bt && (gt += Nt.exclaimLiftSemitones, Xt *= Lt), rt && Wt === Zt && (gt += Nt.questionRiseSemitones * (kt > 1 ? .5 + .5 * St / (kt - 1) : 1), St === kt - 1 && (Kt = Math.abs(Kt) + Nt.questionRiseSemitones / 2)), tt && Pt(ft.text) && (gt += Dt * it, Xt *= Yt), kt > 1 && 0 === St && (gt += xt * it, Xt *= dt), bt.push({
+              atMs: mt + St * Mt,
+              semitones: gt,
+              glideSemitones: Kt,
+              durationMs: St < kt - 1 ? Math.min(Ut.durationMs, Mt * nt) : Ut.durationMs,
+              level: Xt
             })
           }
-          ni += ei * Zi + (Xi.test(zi.text) ? mi : Yi.test(zi.text) ? Wi : 0)
+          mt += kt * Mt + (it.test(ft.text) ? gt : Kt.test(ft.text) ? Nt : 0)
         }
       }
       return {
-        pieces: di.map((ii => "space" === ii.kind ? ii : "icon" === ii.kind ? {
+        pieces: Zt.map((tt => "space" === tt.kind ? tt : "icon" === tt.kind ? {
           kind: "icon",
-          icon: ii.text,
-          delayMs: ii.delayMs
+          icon: tt.text,
+          delayMs: tt.delayMs
         } : {
           kind: "word",
-          text: ii.text,
-          delayMs: ii.delayMs
+          text: tt.text,
+          delayMs: tt.delayMs
         })),
-        blips: ji
+        blips: bt
       }
     }
-    var ji = Ui(1470),
-      ni = Ui(1521),
-      Vi = Ui(2618);
+    var bt = Bt(1452),
+      mt = Bt(1503),
+      yt = Bt(2579);
 
-    function Hi(ii) {
-      if ("string" === typeof ii) return ii;
-      const ui = ni.d.get().getCurrentLanguageCode();
-      return (0, ji.w)(ui, ii.translationKey, (0, ji.t)(ii.params, Vi.d.shown))
+    function Ft(tt) {
+      if ("string" === typeof tt) return tt;
+      const rt = mt.d.get().getCurrentLanguageCode();
+      return (0, bt.r)(rt, tt.translationKey, (0, bt.n)(tt.params, yt.c.shown))
     }
 
-    function Ei(ii) {
-      const ui = void 0 === ii.voice ? null : (0, ei.n)(ii.voice),
-        Ui = ui && (0, ei.m)(ui);
+    function pt(tt) {
+      const rt = void 0 === tt.voice ? null : (0, kt.q)(tt.voice),
+        Bt = rt && (0, kt.m)(rt);
       return {
-        plan: ki(Hi(ii.line), Ui),
-        synth: Ui
+        plan: ct(Ft(tt.line), Bt),
+        synth: Bt
       }
     }
 
-    function fi(ii) {
-      const ui = [];
-      let Ui = [];
-      for (const [Ri, Wi] of ii.entries()) {
-        var ei;
-        "space" === Wi.kind && (" " !== Wi.text || "icon" !== (null === (ei = ii[Ri + 1]) || void 0 === ei ? void 0 : ei.kind)) ? (Ui.length > 0 && ui.push(Ui), ui.push([Wi]), Ui = []) : Ui.push(Wi)
+    function st(tt) {
+      const rt = [];
+      let Bt = [];
+      for (const [St, Nt] of tt.entries()) {
+        var kt;
+        "space" === Nt.kind && (" " !== Nt.text || "icon" !== (null === (kt = tt[St + 1]) || void 0 === kt ? void 0 : kt.kind)) ? (Bt.length > 0 && rt.push(Bt), rt.push([Nt]), Bt = []) : Bt.push(Nt)
       }
-      return Ui.length > 0 && ui.push(Ui), ui
+      return Bt.length > 0 && rt.push(Bt), rt
     }
   },
-  65253: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => su
+  65144: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Zr
     });
-    var ei = Ui(44148),
-      Ri = Ui(3983),
-      Wi = Ui(10096),
-      mi = Ui(10003);
-    const li = Wi.j.map((ii => {
-        const ui = (0, Wi.g)(ii.source, ii.reach).map((ii => mi.n[ii].id)),
-          Ui = "water" === ii.family;
+    var kt = Bt(44211),
+      St = Bt(3846),
+      Nt = Bt(10081),
+      gt = Bt(9997);
+    const Lt = Nt.n.map((tt => {
+        const rt = (0, Nt.j)(tt.source, tt.reach).map((tt => gt.k[tt].id)),
+          Bt = "water" === tt.family;
         return Object.freeze({
-          name: ii.kind,
-          family: ii.family,
-          reach: ii.reach,
-          stepTicks: Ui ? 5 : 10,
-          slopeDistance: Ui ? 4 : 2,
-          sourceId: mi.n[ii.source].id,
-          fallingId: mi.n[(0, Wi.f)(ii.source)].id,
-          flowingIds: Object.freeze(ui),
-          makesSources: "placedWater" === ii.kind,
-          stillId: mi.n[ii.still].id
+          name: tt.kind,
+          family: tt.family,
+          reach: tt.reach,
+          stepTicks: Bt ? 5 : 10,
+          slopeDistance: Bt ? 4 : 2,
+          sourceId: gt.k[tt.source].id,
+          fallingId: gt.k[(0, Nt.i)(tt.source)].id,
+          flowingIds: Object.freeze(rt),
+          makesSources: "placedWater" === tt.kind,
+          stillId: gt.k[tt.still].id
         })
       })),
-      Gi = new Map;
-    for (const Ou of li) Gi.set(Ou.sourceId, Object.freeze({
-      kind: Ou,
+      Yt = new Map;
+    for (const Xr of Lt) Yt.set(Xr.sourceId, Object.freeze({
+      kind: Xr,
       state: "source",
       distance: 0
-    })), Gi.set(Ou.fallingId, Object.freeze({
-      kind: Ou,
+    })), Yt.set(Xr.fallingId, Object.freeze({
+      kind: Xr,
       state: "falling",
       distance: 0
-    })), Ou.flowingIds.forEach(((ii, ui) => {
-      Gi.set(ii, Object.freeze({
-        kind: Ou,
+    })), Xr.flowingIds.forEach(((tt, rt) => {
+      Yt.set(tt, Object.freeze({
+        kind: Xr,
         state: "flowing",
-        distance: ui + 1
+        distance: rt + 1
       }))
     }));
-    const Ii = new Uint8Array(65536);
-    for (const [Ou, tu] of Gi) Ii[Ou] = "source" === tu.state ? 1 : 2;
-    const vi = new Map;
-    for (const Ou of li) vi.set(Ou.stillId, Ou.family);
-    mi.n.Obsidian.id, mi.n["Messy Stone"].id;
+    const Dt = new Uint8Array(65536);
+    for (const [Xr, Qr] of Yt) Dt[Xr] = "source" === Qr.state ? 1 : 2;
+    const dt = new Map;
+    for (const Xr of Lt) dt.set(Xr.stillId, Xr.family);
+    gt.k.Obsidian.id, gt.k["Messy Stone"].id;
 
-    function Si(ii, ui) {
-      return ui && "water" === ii ? 2 : 0
+    function xt(tt, rt) {
+      return rt && "water" === tt ? 2 : 0
     }
 
-    function Pi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Di() + 1,
-        ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wi.e,
-        Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Wi.c;
-      const ei = new Uint8Array(ii);
-      for (const Wi of li) {
-        const mi = ("water" === Wi.family ? 1 : 2) << 4,
-          li = ui && "water" === Wi.family ? 128 : 0,
-          Ii = mi | li | Si(Wi.family, ui);
-        for (const ui of [Wi.stillId, Wi.sourceId]) ui < ii && (ei[ui] = Ii);
-        for (const ui of [Wi.fallingId, ...Wi.flowingIds]) ui < ii && (ei[ui] = Ui ? mi | li | 64 | ("flowing" !== (Ri = Gi.get(ui)).state ? 0 : 2 + Math.round(12 * Ri.distance / Ri.kind.reach)) : Ii)
+    function nt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ut() + 1,
+        rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nt.g,
+        Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Nt.d;
+      const kt = new Uint8Array(tt);
+      for (const Nt of Lt) {
+        const gt = ("water" === Nt.family ? 1 : 2) << 4,
+          Lt = rt && "water" === Nt.family ? 128 : 0,
+          Dt = gt | Lt | xt(Nt.family, rt);
+        for (const rt of [Nt.stillId, Nt.sourceId]) rt < tt && (kt[rt] = Dt);
+        for (const rt of [Nt.fallingId, ...Nt.flowingIds]) rt < tt && (kt[rt] = Bt ? gt | Lt | 64 | ("flowing" !== (St = Yt.get(rt)).state ? 0 : 2 + Math.round(12 * St.distance / St.kind.reach)) : Dt)
       }
-      var Ri;
-      return ei
+      var St;
+      return kt
     }
 
-    function Di() {
-      let ii = 0;
-      for (const ui of li) ii = Math.max(ii, ui.stillId, ui.sourceId, ui.fallingId, ...ui.flowingIds);
-      return ii
+    function Ut() {
+      let tt = 0;
+      for (const rt of Lt) tt = Math.max(tt, rt.stillId, rt.sourceId, rt.fallingId, ...rt.flowingIds);
+      return tt
     }
-    var Zi = Ui(65245),
-      Xi = Ui(45319);
-    class Qi {
+    var Mt = Bt(65131),
+      it = Bt(45329);
+    class Wt {
       constructor() {
-        this.bounds = new Int32Array(6 * Xi.f), this.next = new Float64Array(4 * Xi.f), this.sent = new Float64Array(4 * Xi.f), this.Qy = 0, this.midX = 0, this.midY = 0, this.midZ = 0
+        this.bounds = new Int32Array(6 * it.i), this.next = new Float64Array(4 * it.i), this.sent = new Float64Array(4 * it.i), this.QV = 0, this.midX = 0, this.midY = 0, this.midZ = 0
       }
-      NS(ii, ui, Ui, ei, Ri) {
-        this.midX = ii + ei / 2, this.midY = ui + Ri / 2, this.midZ = Ui + ei / 2;
-        const Wi = this.bounds;
-        for (let mi = 0; mi < Wi.length; mi += 6) Wi[mi] = Wi[mi + 1] = Wi[mi + 2] = 2147483647, Wi[mi + 3] = Wi[mi + 4] = Wi[mi + 5] = -2147483648
+      Gx(tt, rt, Bt, kt, St) {
+        this.midX = tt + kt / 2, this.midY = rt + St / 2, this.midZ = Bt + kt / 2;
+        const Nt = this.bounds;
+        for (let gt = 0; gt < Nt.length; gt += 6) Nt[gt] = Nt[gt + 1] = Nt[gt + 2] = 2147483647, Nt[gt + 3] = Nt[gt + 4] = Nt[gt + 5] = -2147483648
       }
-      add(ii, ui, Ui, ei) {
-        const Ri = (ii >= this.midX ? 1 : 0) | (Ui >= this.midY ? 2 : 0) | (ei >= this.midZ ? 4 : 0),
-          Wi = this.bounds,
-          mi = 6 * Ri;
-        Wi[mi] = Math.min(Wi[mi], ii), Wi[mi + 1] = Math.min(Wi[mi + 1], ui), Wi[mi + 2] = Math.min(Wi[mi + 2], ei), Wi[mi + 3] = Math.max(Wi[mi + 3], ii), Wi[mi + 4] = Math.max(Wi[mi + 4], Ui), Wi[mi + 5] = Math.max(Wi[mi + 5], ei)
+      add(tt, rt, Bt, kt) {
+        const St = (tt >= this.midX ? 1 : 0) | (Bt >= this.midY ? 2 : 0) | (kt >= this.midZ ? 4 : 0),
+          Nt = this.bounds,
+          gt = 6 * St;
+        Nt[gt] = Math.min(Nt[gt], tt), Nt[gt + 1] = Math.min(Nt[gt + 1], rt), Nt[gt + 2] = Math.min(Nt[gt + 2], kt), Nt[gt + 3] = Math.max(Nt[gt + 3], tt), Nt[gt + 4] = Math.max(Nt[gt + 4], Bt), Nt[gt + 5] = Math.max(Nt[gt + 5], kt)
       }
-      finish(ii) {
-        const ui = this.bounds,
-          Ui = this.next;
-        Ui.fill(0);
-        let ei = 0;
-        for (let Ri = 0; Ri < ui.length; Ri += 6) {
-          if (ui[Ri] > ui[Ri + 3]) continue;
-          const ii = ui[Ri + 3] + 1 - ui[Ri],
-            Wi = ui[Ri + 4] + 1 - ui[Ri + 1],
-            mi = ui[Ri + 5] + 1 - ui[Ri + 2],
-            li = 4 * ei;
-          Ui[li] = ui[Ri] + ii / 2, Ui[li + 1] = ui[Ri + 1] + Wi / 2, Ui[li + 2] = ui[Ri + 2] + mi / 2, Ui[li + 3] = Math.sqrt(ii * ii + Wi * Wi + mi * mi) / 2 + 8, ei++
+      finish(tt) {
+        const rt = this.bounds,
+          Bt = this.next;
+        Bt.fill(0);
+        let kt = 0;
+        for (let St = 0; St < rt.length; St += 6) {
+          if (rt[St] > rt[St + 3]) continue;
+          const tt = rt[St + 3] + 1 - rt[St],
+            Nt = rt[St + 4] + 1 - rt[St + 1],
+            gt = rt[St + 5] + 1 - rt[St + 2],
+            Lt = 4 * kt;
+          Bt[Lt] = rt[St] + tt / 2, Bt[Lt + 1] = rt[St + 1] + Nt / 2, Bt[Lt + 2] = rt[St + 2] + gt / 2, Bt[Lt + 3] = Math.sqrt(tt * tt + Nt * Nt + gt * gt) / 2 + 8, kt++
         }
-        this.send(ii, ei)
+        this.send(tt, kt)
       }
-      clear(ii) {
-        this.next.fill(0), this.send(ii, 0)
+      clear(tt) {
+        this.next.fill(0), this.send(tt, 0)
       }
-      send(ii, ui) {
+      send(tt, rt) {
         const {
-          next: Ui,
-          sent: ei
+          next: Bt,
+          sent: kt
         } = this;
-        let Ri = ui === this.Qy;
-        for (let Wi = 0; Ri && Wi < Ui.length; Wi++) Ri = Ui[Wi] === ei[Wi];
-        Ri || (ei.set(Ui), this.Qy = ui, ii.setLavaLights(ei, ui))
+        let St = rt === this.QV;
+        for (let Nt = 0; St && Nt < Bt.length; Nt++) St = Bt[Nt] === kt[Nt];
+        St || (kt.set(Bt), this.QV = rt, tt.setLavaLights(kt, rt))
       }
     }
-    var zi = Ui(65258);
-    const Yi = 16,
-      di = Math.sqrt(16 / 24),
-      si = .05,
-      Oi = [
+    var ft = Bt(65147);
+    const Kt = 16,
+      Zt = Math.sqrt(16 / 24),
+      Xt = .05,
+      Qt = [
         [240, 110, 32],
         [232, 98, 26]
       ],
-      ti = {
+      wt = {
         power: [0, 0],
         lift: 0,
         spread: 0,
         count: 1,
-        blendMode: Ri.d.Standard,
+        blendMode: St.b.Standard,
         soft: !1
       },
-      Ti = {
-        colours: Oi,
+      ht = {
+        colours: Qt,
         alpha: 1,
         size: [.08, .09],
         life: [2, 2],
-        ...ti,
+        ...wt,
         hold: .95
       },
-      qi = {
-        ...Ti,
-        life: [di, di],
+      Ot = {
+        ...ht,
+        life: [Zt, Zt],
         lift: -24,
         hold: .7
       };
 
-    function gi(ii) {
-      return Math.sqrt(2 * (ii / 4 - si) / 24)
+    function jt(tt) {
+      return Math.sqrt(2 * (tt / 4 - Xt) / 24)
     }
 
-    function ri(ii) {
-      const ui = mi.n[ii];
-      return 0 !== ii && !ui.model && !ui.lP && !ui.transTex
+    function Pt(tt) {
+      const rt = gt.k[tt];
+      return 0 !== tt && !rt.model && !rt.Mn && !rt.transTex
     }
-    const ki = [(0, Zi.f)(0, ...Oi), (0, Zi.f)(.35, [228, 92, 24], [220, 84, 22]), (0, Zi.f)(.85, [206, 70, 18], [198, 64, 16]), (0, Zi.f)(1, [196, 62, 16], [188, 56, 14])],
-      ji = {
-        ...ti,
-        ramp: ki,
+    const ct = [(0, Mt.j)(0, ...Qt), (0, Mt.j)(.35, [228, 92, 24], [220, 84, 22]), (0, Mt.j)(.85, [206, 70, 18], [198, 64, 16]), (0, Mt.j)(1, [196, 62, 16], [188, 56, 14])],
+      bt = {
+        ...wt,
+        ramp: ct,
         size: [.09, .12],
         life: [.8, 1.4],
         shrinkFrom: .82
       },
-      ni = [0, 0, 0];
-    var Vi = function(ii) {
-      return ii[ii.Free = 0] = "Free", ii[ii.Hanging = 1] = "Hanging", ii[ii.Falling = 2] = "Falling", ii
-    }(Vi || {});
+      mt = [0, 0, 0];
+    var yt = function(tt) {
+      return tt[tt.Free = 0] = "Free", tt[tt.Hanging = 1] = "Hanging", tt[tt.Falling = 2] = "Falling", tt
+    }(yt || {});
 
-    function Hi() {
+    function Ft() {
       return {
-        xs: new Int32Array(Yi),
-        ys: new Int32Array(Yi),
-        zs: new Int32Array(Yi),
-        ceilings: new Uint16Array(Yi)
+        xs: new Int32Array(Kt),
+        ys: new Int32Array(Kt),
+        zs: new Int32Array(Kt),
+        ceilings: new Uint16Array(Kt)
       }
     }
-    class Ei {
-      constructor(ii, ui) {
-        this.lava = ii, this.fluidColumn = ui, this.hang = new Zi.e(Ti, 4, ni), this.land = new Zi.e(ji, 4, ni), this.falls = Array.from({
+    class pt {
+      constructor(tt, rt) {
+        this.lava = tt, this.fluidColumn = rt, this.hang = new Mt.i(ht, 4, mt), this.land = new Mt.i(bt, 4, mt), this.falls = Array.from({
           length: 33
-        }, ((ii, ui) => new Zi.e(function(ii) {
-          if (0 === ii) return qi;
-          const ui = gi(ii) + .05;
+        }, ((tt, rt) => new Mt.i(function(tt) {
+          if (0 === tt) return Ot;
+          const rt = jt(tt) + .05;
           return {
-            ...qi,
-            life: [ui, ui],
+            ...Ot,
+            life: [rt, rt],
             hold: .9
           }
-        }(ui), 4, ni))), this.live = Hi(), this.count = 0, this.next = Hi(), this.seen = 0, this.budget = 0, this.drips = Array.from({
+        }(rt), 4, mt))), this.live = Ft(), this.count = 0, this.next = Ft(), this.seen = 0, this.budget = 0, this.drips = Array.from({
           length: 4
         }, (() => ({
-          phase: Vi.Free,
+          phase: yt.Free,
           timer: 0,
           at: [0, 0, 0],
           drop: 0,
@@ -387,102 +387,102 @@ export const modules = {
       beginSweep() {
         this.seen = 0
       }
-      consider(ii, ui, Ui, ei) {
-        let Ri = Ui;
-        for (; Ri > Ui - 2 + 1 && this.lava[ii.getBlockId(ui, Ri - 1, ei)];) Ri--;
-        const Wi = Ri - 1,
-          mi = ii.getBlockId(ui, Wi, ei);
-        if (!(0, zi.h)(mi) || !this.dripsUnder(ii, ui, Wi, ei)) return;
+      consider(tt, rt, Bt, kt) {
+        let St = Bt;
+        for (; St > Bt - 2 + 1 && this.lava[tt.getBlockId(rt, St - 1, kt)];) St--;
+        const Nt = St - 1,
+          gt = tt.getBlockId(rt, Nt, kt);
+        if (!(0, ft.i)(gt) || !this.dripsUnder(tt, rt, Nt, kt)) return;
         this.seen++;
-        const li = this.seen <= Yi ? this.seen - 1 : Math.floor(Math.random() * this.seen);
-        if (li < Yi) {
-          const ii = this.next;
-          ii.xs[li] = ui, ii.ys[li] = Wi, ii.zs[li] = ei, ii.ceilings[li] = mi
+        const Lt = this.seen <= Kt ? this.seen - 1 : Math.floor(Math.random() * this.seen);
+        if (Lt < Kt) {
+          const tt = this.next;
+          tt.xs[Lt] = rt, tt.ys[Lt] = Nt, tt.zs[Lt] = kt, tt.ceilings[Lt] = gt
         }
       }
       endSweep() {
-        this.count = Math.min(this.seen, Yi);
-        const ii = this.next;
-        this.next = this.live, this.live = ii
+        this.count = Math.min(this.seen, Kt);
+        const tt = this.next;
+        this.next = this.live, this.live = tt
       }
-      update(ii, ui, Ui) {
-        this.active > 0 && this.step(ii, ui, Ui), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * ui, 1), this.budget >= 1 && this.active < 4 && this.start(ii, Ui) && this.budget--) : this.budget = 0
+      update(tt, rt, Bt) {
+        this.active > 0 && this.step(tt, rt, Bt), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * rt, 1), this.budget >= 1 && this.active < 4 && this.start(tt, Bt) && this.budget--) : this.budget = 0
       }
       reset() {
         this.count = 0, this.budget = 0;
-        for (const ii of this.drips) ii.phase = Vi.Free;
+        for (const tt of this.drips) tt.phase = yt.Free;
         this.active = 0, this.hang.dispose(), this.land.dispose();
-        for (const ii of this.falls) ii.dispose()
+        for (const tt of this.falls) tt.dispose()
       }
-      dripsUnder(ii, ui, Ui, ei) {
-        return 0 === ii.getBlockId(ui, Ui - 1, ei) && ii.isBlockInLoadedChunk(ui, Ui - 1, ei)
+      dripsUnder(tt, rt, Bt, kt) {
+        return 0 === tt.getBlockId(rt, Bt - 1, kt) && tt.isBlockInLoadedChunk(rt, Bt - 1, kt)
       }
-      start(ii, ui) {
-        const Ui = Math.floor(Math.random() * this.count),
-          ei = this.live,
-          Ri = ei.xs[Ui],
-          Wi = ei.ys[Ui],
-          li = ei.zs[Ui];
-        if (ii.getBlockId(Ri, Wi, li) !== ei.ceilings[Ui] || !this.lava[ii.getBlockId(Ri, Wi + 1, li)] || !this.dripsUnder(ii, Ri, Wi, li)) return !1;
-        const Gi = this.drips.find((ii => ii.phase === Vi.Free)),
-          Ii = Gi.at;
-        if (Ii[0] = Ri + .5 + .35 * (2 * Math.random() - 1), Ii[1] = Wi - si, Ii[2] = li + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(ii, Ii, ui)) return !1;
-        Gi.phase = Vi.Hanging, Gi.timer = 2, Gi.drop = 0, Gi.speck = !1;
-        let vi = 0;
-        for (let Si = Wi - 2; Si > Wi - 1 - 8; Si--) {
-          const ui = ii.getBlockId(Ri, Si, li);
-          if (0 !== ui) {
-            if (mi.n[ui].lP) {
-              const Ui = !ri(vi) && ui < this.fluidColumn.length && ii.drawsLoweredFluidTops() ? 15 & this.fluidColumn[ui] : 0;
-              Gi.drop = Math.ceil((16 * (Wi - Si - 1) + Ui) / 4);
+      start(tt, rt) {
+        const Bt = Math.floor(Math.random() * this.count),
+          kt = this.live,
+          St = kt.xs[Bt],
+          Nt = kt.ys[Bt],
+          Lt = kt.zs[Bt];
+        if (tt.getBlockId(St, Nt, Lt) !== kt.ceilings[Bt] || !this.lava[tt.getBlockId(St, Nt + 1, Lt)] || !this.dripsUnder(tt, St, Nt, Lt)) return !1;
+        const Yt = this.drips.find((tt => tt.phase === yt.Free)),
+          Dt = Yt.at;
+        if (Dt[0] = St + .5 + .35 * (2 * Math.random() - 1), Dt[1] = Nt - Xt, Dt[2] = Lt + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(tt, Dt, rt)) return !1;
+        Yt.phase = yt.Hanging, Yt.timer = 2, Yt.drop = 0, Yt.speck = !1;
+        let dt = 0;
+        for (let xt = Nt - 2; xt > Nt - 1 - 8; xt--) {
+          const rt = tt.getBlockId(St, xt, Lt);
+          if (0 !== rt) {
+            if (gt.k[rt].Mn) {
+              const Bt = !Pt(dt) && rt < this.fluidColumn.length && tt.drawsLoweredFluidTops() ? 15 & this.fluidColumn[rt] : 0;
+              Yt.drop = Math.ceil((16 * (Nt - xt - 1) + Bt) / 4);
               break
             }
-            if (ii.isSolidToPlayerBlockId(ui)) {
-              Gi.speck = (0, zi.h)(ui), Gi.drop = 4 * (Wi - Si - (Gi.speck ? 1 : 0));
+            if (tt.isSolidToPlayerBlockId(rt)) {
+              Yt.speck = (0, ft.i)(rt), Yt.drop = 4 * (Nt - xt - (Yt.speck ? 1 : 0));
               break
             }
-            vi = ui
-          } else vi = ui
+            dt = rt
+          } else dt = rt
         }
         return this.active++, !0
       }
-      step(ii, ui, Ui) {
-        for (const ei of this.drips) {
-          if (ei.phase === Vi.Free) continue;
-          if (ei.timer -= ui, ei.timer > 0) continue;
-          if (ei.phase === Vi.Hanging) {
-            this.falls[ei.drop].emit(ii, ei.at, Ui) && (ei.phase = Vi.Falling, ei.timer = ei.drop ? gi(ei.drop) + .05 : di);
+      step(tt, rt, Bt) {
+        for (const kt of this.drips) {
+          if (kt.phase === yt.Free) continue;
+          if (kt.timer -= rt, kt.timer > 0) continue;
+          if (kt.phase === yt.Hanging) {
+            this.falls[kt.drop].emit(tt, kt.at, Bt) && (kt.phase = yt.Falling, kt.timer = kt.drop ? jt(kt.drop) + .05 : Zt);
             continue
           }
-          const Ri = this.at;
-          Ri[0] = ei.at[0], Ri[1] = ei.at[1] + si - ei.drop / 4 + .03, Ri[2] = ei.at[2], ei.speck && !this.land.emit(ii, Ri, Ui) || (ei.phase = Vi.Free, this.active--)
+          const St = this.at;
+          St[0] = kt.at[0], St[1] = kt.at[1] + Xt - kt.drop / 4 + .03, St[2] = kt.at[2], kt.speck && !this.land.emit(tt, St, Bt) || (kt.phase = yt.Free, this.active--)
         }
       }
     }
-    class fi {
+    class st {
       constructor() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.marginMs = ii, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.marginMs = tt, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
       get isIn() {
         return this.in
       }
-      update(ii, ui, Ui) {
-        if (ii === this.in) return !1;
-        if (this.in = ii, ii) {
-          const ii = Ui - this.outSinceMs;
-          return this.fresh = Number.isNaN(ii) || ii >= 1e3 - this.marginMs, this.inSinceMs = Ui, !1
+      update(tt, rt, Bt) {
+        if (tt === this.in) return !1;
+        if (this.in = tt, tt) {
+          const tt = Bt - this.outSinceMs;
+          return this.fresh = Number.isNaN(tt) || tt >= 1e3 - this.marginMs, this.inSinceMs = Bt, !1
         }
-        const ei = Ui - this.inSinceMs;
-        this.outSinceMs = Ui;
-        const Ri = this.marginMs;
-        return ui && ei >= 250 - Ri && (this.fresh || ei >= 1500 - Ri)
+        const kt = Bt - this.inSinceMs;
+        this.outSinceMs = Bt;
+        const St = this.marginMs;
+        return rt && kt >= 250 - St && (this.fresh || kt >= 1500 - St)
       }
       reset() {
         this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
     }
-    class Ni {
+    class Ct {
       constructor() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
@@ -492,19 +492,19 @@ export const modules = {
       get busy() {
         return this.held || this.inSinceMs !== 1 / 0
       }
-      update(ii, ui, Ui) {
-        return ii ? (this.outSinceMs = -1 / 0, this.redip && Ui - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = Ui), Ui - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = Ui), Ui - this.outSinceMs >= (ui ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = Ui), !1))
+      update(tt, rt, Bt) {
+        return tt ? (this.outSinceMs = -1 / 0, this.redip && Bt - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = Bt), Bt - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = Bt), Bt - this.outSinceMs >= (rt ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = Bt), !1))
       }
-      lift(ii) {
-        this.reset(), this.redip = !0, this.dryFromMs = ii
+      lift(tt) {
+        this.reset(), this.redip = !0, this.dryFromMs = tt
       }
       reset() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
     }
-    class yi {
-      constructor(ii, ui) {
-        this.localPlayerId = ii, this.lava = ui, this.hold = new Ni, this.surface = new fi(100)
+    class Vt {
+      constructor(tt, rt) {
+        this.localPlayerId = tt, this.lava = rt, this.hold = new Ct, this.surface = new st(100)
       }
       get isInside() {
         return this.hold.isIn
@@ -512,143 +512,143 @@ export const modules = {
       get busy() {
         return this.hold.busy
       }
-      update(ii, ui) {
-        const Ui = this.inLava(ii);
-        if (this.surface.update(Ui, !0, ui) && this.hold.isIn) return this.hold.lift(ui), ii.setLavaMuffle(!1), !0;
-        const ei = !Ui && this.hold.isIn && ii.isAlive(this.localPlayerId) && this.bodyInLava(ii);
-        return !!this.hold.update(Ui, ei, ui) && (ii.setLavaMuffle(this.hold.isIn), !0)
+      update(tt, rt) {
+        const Bt = this.inLava(tt);
+        if (this.surface.update(Bt, !0, rt) && this.hold.isIn) return this.hold.lift(rt), tt.setLavaMuffle(!1), !0;
+        const kt = !Bt && this.hold.isIn && tt.isAlive(this.localPlayerId) && this.bodyInLava(tt);
+        return !!this.hold.update(Bt, kt, rt) && (tt.setLavaMuffle(this.hold.isIn), !0)
       }
-      reset(ii) {
-        this.hold.isIn && ii.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
+      reset(tt) {
+        this.hold.isIn && tt.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
       }
-      inLava(ii) {
-        const ui = ii.getCameraPosition(),
-          Ui = Math.floor(ui[0]),
-          ei = Math.floor(ui[1]),
-          Ri = Math.floor(ui[2]);
-        return !!(Number.isFinite(Ui) && Number.isFinite(ei) && Number.isFinite(Ri)) && (0 !== this.lava[ii.getBlockId(Ui, ei, Ri)] && ii.isAlive(this.localPlayerId))
+      inLava(tt) {
+        const rt = tt.getCameraPosition(),
+          Bt = Math.floor(rt[0]),
+          kt = Math.floor(rt[1]),
+          St = Math.floor(rt[2]);
+        return !!(Number.isFinite(Bt) && Number.isFinite(kt) && Number.isFinite(St)) && (0 !== this.lava[tt.getBlockId(Bt, kt, St)] && tt.isAlive(this.localPlayerId))
       }
-      bodyInLava(ii) {
-        const ui = ii.getPositionView(this.localPlayerId);
-        if (!ui) return !1;
-        const Ui = Math.floor(ui[0]),
-          ei = Math.floor(ui[1]),
-          Ri = Math.floor(ui[2]);
-        return 0 !== this.lava[ii.getBlockId(Ui, ei, Ri)] || 0 !== this.lava[ii.getBlockId(Ui, ei + 1, Ri)]
+      bodyInLava(tt) {
+        const rt = tt.getPositionView(this.localPlayerId);
+        if (!rt) return !1;
+        const Bt = Math.floor(rt[0]),
+          kt = Math.floor(rt[1]),
+          St = Math.floor(rt[2]);
+        return 0 !== this.lava[tt.getBlockId(Bt, kt, St)] || 0 !== this.lava[tt.getBlockId(Bt, kt + 1, St)]
       }
     }
-    var Ki = Ui(914),
-      ci = Ui(13801),
-      oi = Ui(31);
-    const Fi = [.5, .75],
-      xi = [.9, 1.1],
-      ai = Ki.e.oD * Ki.e.playerEyeToHeightRatio;
-    class Ai {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bi;
-        this.localPlayerId = ii, this.ambientLoops = ui, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
+    var Tt = Bt(931),
+      ut = Bt(13672),
+      Jt = Bt(19);
+    const At = [.5, .75],
+      qt = [.9, 1.1],
+      zt = Tt.h.gM * Tt.h.playerEyeToHeightRatio;
+    class lt {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : et;
+        this.localPlayerId = tt, this.ambientLoops = rt, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
           [0, 0, 0],
           [0, 0, 0]
         ], this.ear = [0, 0, 0], this.upStretch = 1, this.downStretch = 1, this.nearest = [0, 0, 0], this.nearestSq = 1 / 0, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.popAt = [0, 0, 0], this.popSettings = {
-          Ki: this.popAt,
+          ut: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0, this.relevel = () => {
-          var ii, ui;
-          null === (ii = this.loops[0]) || void 0 === ii || ii.setRelativeVolume(this.levels[0]), null === (ui = this.loops[1]) || void 0 === ui || ui.setRelativeVolume(this.levels[1])
+          var tt, rt;
+          null === (tt = this.loops[0]) || void 0 === tt || tt.setRelativeVolume(this.levels[0]), null === (rt = this.loops[1]) || void 0 === rt || rt.setRelativeVolume(this.levels[1])
         }
       }
-      beginSweep(ii, ui, Ui) {
-        Bi(this.ear, ii[0], ii[1] + ai, ii[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - ui, .001)), this.upStretch = Math.max(1, 9 / Math.max(Ui + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
+      beginSweep(tt, rt, Bt) {
+        It(this.ear, tt[0], tt[1] + zt, tt[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - rt, .001)), this.upStretch = Math.max(1, 9 / Math.max(Bt + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
       }
-      offer(ii, ui, Ui, ei) {
+      offer(tt, rt, Bt, kt) {
         if (!this.loopsOn) return;
-        const Ri = this.earSq(ii + .5, ui + 1, Ui + .5);
-        Ri < this.nearestSq && (this.nearestSq = Ri, Bi(this.nearest, ii + .5, ui + 1, Ui + .5), Bi(this.nearestCell, ii, ui, Ui), this.nearestId = ei)
+        const St = this.earSq(tt + .5, rt + 1, Bt + .5);
+        St < this.nearestSq && (this.nearestSq = St, It(this.nearest, tt + .5, rt + 1, Bt + .5), It(this.nearestCell, tt, rt, Bt), this.nearestId = kt)
       }
-      endSweep(ii, ui, Ui, ei) {
-        const Ri = this.nearestSq < 81;
-        this.loopsOn && (Ri || ei) ? (Ri || (Bi(this.nearest, this.ear[0], this.ear[1] - ai, this.ear[2]), this.nearestId = -1), this.loops[1] && Ji(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < Ji(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), wi(this.secondCell, this.firstCell), this.secondId = this.firstId, wi(this.second, this.placed[1])), this.place(ii, 0, this.nearest, ei ? .6 : 0), wi(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(ii, ui, Ui) ? this.place(ii, 1, this.second) : this.stopLoop(1)) : this.stop()
+      endSweep(tt, rt, Bt, kt) {
+        const St = this.nearestSq < 81;
+        this.loopsOn && (St || kt) ? (St || (It(this.nearest, this.ear[0], this.ear[1] - zt, this.ear[2]), this.nearestId = -1), this.loops[1] && Ht(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < Ht(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), vt(this.secondCell, this.firstCell), this.secondId = this.firstId, vt(this.second, this.placed[1])), this.place(tt, 0, this.nearest, kt ? .6 : 0), vt(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(tt, rt, Bt) ? this.place(tt, 1, this.second) : this.stopLoop(1)) : this.stop()
       }
-      pop(ii, ui) {
-        var Ui;
-        if (Ji(ui[0], ui[1], ui[2], this.ear) > 36) return;
-        const ei = (0, ci.d)("lavaPop");
-        ei && (wi(this.popAt, ui), null === (Ui = ii.playSound(this.localPlayerId, ei, Li(Fi), Li(xi), this.popSettings)) || void 0 === Ui || Ui.setPannerAttr(Mi))
+      pop(tt, rt) {
+        var Bt;
+        if (Ht(rt[0], rt[1], rt[2], this.ear) > 36) return;
+        const kt = (0, ut.g)("lavaPop");
+        kt && (vt(this.popAt, rt), null === (Bt = tt.playSound(this.localPlayerId, kt, Gt(At), Gt(qt), this.popSettings)) || void 0 === Bt || Bt.setPannerAttr(ot))
       }
-      loopAt(ii) {
-        return this.loops[ii] ? this.placed[ii] : null
+      loopAt(tt) {
+        return this.loops[tt] ? this.placed[tt] : null
       }
       stop() {
-        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (oi.h.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (oi.h.unsubscribe(this.adWatch), this.adWatch = null)
+        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (Jt.g.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (Jt.g.unsubscribe(this.adWatch), this.adWatch = null)
       }
-      pickSecond(ii, ui, Ui) {
+      pickSecond(tt, rt, Bt) {
         let {
-          xs: ei,
-          ys: Ri,
-          zs: Wi,
-          blockIds: mi
-        } = ui, li = -1, Gi = 81;
-        for (let Xi = 0; Xi < Ui; Xi++) {
-          const ii = ei[Xi] + .5,
-            ui = Ri[Xi] + 1,
-            Ui = Wi[Xi] + .5;
-          if (Ji(ii, ui, Ui, this.nearest) < 25) continue;
-          const mi = this.earSq(ii, ui, Ui);
-          mi < Gi && (Gi = mi, li = Xi)
+          xs: kt,
+          ys: St,
+          zs: Nt,
+          blockIds: gt
+        } = rt, Lt = -1, Yt = 81;
+        for (let it = 0; it < Bt; it++) {
+          const tt = kt[it] + .5,
+            rt = St[it] + 1,
+            Bt = Nt[it] + .5;
+          if (Ht(tt, rt, Bt, this.nearest) < 25) continue;
+          const gt = this.earSq(tt, rt, Bt);
+          gt < Yt && (Yt = gt, Lt = it)
         }
-        const [Ii, vi, Si] = this.secondCell, [Pi, Di, Zi] = this.second;
-        return !!(this.loops[1] && ii.getBlockId(Ii, vi, Si) === this.secondId && 0 === ii.getBlockId(Ii, vi + 1, Si) && Ji(Pi, Di, Zi, this.nearest) >= 25 && Math.sqrt(this.earSq(Pi, Di, Zi)) < Math.min(9, Math.sqrt(Gi) + 2)) || !(li < 0) && (Bi(this.secondCell, ei[li], Ri[li], Wi[li]), this.secondId = mi[li], Bi(this.second, ei[li] + .5, Ri[li] + 1, Wi[li] + .5), !0)
+        const [Dt, dt, xt] = this.secondCell, [nt, Ut, Mt] = this.second;
+        return !!(this.loops[1] && tt.getBlockId(Dt, dt, xt) === this.secondId && 0 === tt.getBlockId(Dt, dt + 1, xt) && Ht(nt, Ut, Mt, this.nearest) >= 25 && Math.sqrt(this.earSq(nt, Ut, Mt)) < Math.min(9, Math.sqrt(Yt) + 2)) || !(Lt < 0) && (It(this.secondCell, kt[Lt], St[Lt], Nt[Lt]), this.secondId = gt[Lt], It(this.second, kt[Lt] + .5, St[Lt] + 1, Nt[Lt] + .5), !0)
       }
-      place(ii, ui, Ui) {
-        let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const Ri = Math.sqrt(this.earSq(Ui[0], Ui[1], Ui[2])),
-          Wi = Math.max(0, Math.min(1, (9 - Ri) / 5)),
-          mi = Math.sqrt(Ji(Ui[0], Ui[1] + ai, Ui[2], this.ear)),
-          li = Math.max(ei, .6 * Wi * Math.min(1, 4 / mi));
-        wi(this.placed[ui], Ui);
-        const Gi = this.loops[ui];
-        Gi ? Math.abs(li - this.levels[ui]) > .002 && (this.levels[ui] = li, Gi.setRelativeVolume(li)) : (this.levels[ui] = li, this.loops[ui] = ii.playSound(this.localPlayerId, "lavaNear", li, 1, void 0, !0), this.volumeWatch ??= oi.h.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= oi.h.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
+      place(tt, rt, Bt) {
+        let kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const St = Math.sqrt(this.earSq(Bt[0], Bt[1], Bt[2])),
+          Nt = Math.max(0, Math.min(1, (9 - St) / 5)),
+          gt = Math.sqrt(Ht(Bt[0], Bt[1] + zt, Bt[2], this.ear)),
+          Lt = Math.max(kt, .6 * Nt * Math.min(1, 4 / gt));
+        vt(this.placed[rt], Bt);
+        const Yt = this.loops[rt];
+        Yt ? Math.abs(Lt - this.levels[rt]) > .002 && (this.levels[rt] = Lt, Yt.setRelativeVolume(Lt)) : (this.levels[rt] = Lt, this.loops[rt] = tt.playSound(this.localPlayerId, "lavaNear", Lt, 1, void 0, !0), this.volumeWatch ??= Jt.g.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= Jt.g.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
       }
-      earSq(ii, ui, Ui) {
-        const ei = ui - this.ear[1];
-        return (ii - this.ear[0]) ** 2 + (ei * (ei > 0 ? this.upStretch : this.downStretch)) ** 2 + (Ui - this.ear[2]) ** 2
+      earSq(tt, rt, Bt) {
+        const kt = rt - this.ear[1];
+        return (tt - this.ear[0]) ** 2 + (kt * (kt > 0 ? this.upStretch : this.downStretch)) ** 2 + (Bt - this.ear[2]) ** 2
       }
-      stopLoop(ii) {
-        var ui;
-        null === (ui = this.loops[ii]) || void 0 === ui || ui.stop(), this.loops[ii] = null
+      stopLoop(tt) {
+        var rt;
+        null === (rt = this.loops[tt]) || void 0 === rt || rt.stop(), this.loops[tt] = null
       }
     }
-    const Mi = {
+    const ot = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function bi() {
+    function et() {
       return !0
     }
 
-    function Ji(ii, ui, Ui, ei) {
-      return (ii - ei[0]) ** 2 + (ui - ei[1]) ** 2 + (Ui - ei[2]) ** 2
+    function Ht(tt, rt, Bt, kt) {
+      return (tt - kt[0]) ** 2 + (rt - kt[1]) ** 2 + (Bt - kt[2]) ** 2
     }
 
-    function wi(ii, ui) {
-      ii[0] = ui[0], ii[1] = ui[1], ii[2] = ui[2]
+    function vt(tt, rt) {
+      tt[0] = rt[0], tt[1] = rt[1], tt[2] = rt[2]
     }
 
-    function Bi(ii, ui, Ui, ei) {
-      ii[0] = ui, ii[1] = Ui, ii[2] = ei
+    function It(tt, rt, Bt, kt) {
+      tt[0] = rt, tt[1] = Bt, tt[2] = kt
     }
 
-    function Li(ii) {
-      let [ui, Ui] = ii;
-      return ui + Math.random() * (Ui - ui)
+    function Gt(tt) {
+      let [rt, Bt] = tt;
+      return rt + Math.random() * (Bt - rt)
     }
-    const Ci = 17,
-      iu = Math.ceil(4.25),
-      uu = 64,
-      Uu = 6 - .3 * Math.SQRT2,
-      eu = {
+    const Rt = 17,
+      Et = Math.ceil(4.25),
+      tr = 64,
+      rr = 6 - .3 * Math.SQRT2,
+      Br = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -660,10 +660,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: Ri.d.Add,
+        blendMode: St.b.Add,
         soft: !1
       },
-      Ru = {
+      kr = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -675,10 +675,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: Ri.d.Add,
+        blendMode: St.b.Add,
         soft: !1
       },
-      Wu = {
+      Sr = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -690,52 +690,52 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: Ri.d.Standard,
+        blendMode: St.b.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      mu = {
-        ...Wu,
+      Nr = {
+        ...Sr,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      lu = [.45, 0, .45],
-      Gu = [.04, 0, .04],
-      Iu = [.08, 0, .08],
-      vu = [.35, 0, .35];
+      gr = [.45, 0, .45],
+      Lr = [.04, 0, .04],
+      Yr = [.08, 0, .08],
+      Dr = [.35, 0, .35];
 
-    function Su(ii, ui) {
-      return Math.ceil((ui * ii.life[1] + 1) * ii.count)
+    function dr(tt, rt) {
+      return Math.ceil((rt * tt.life[1] + 1) * tt.count)
     }
-    const Pu = Su(eu, 4),
-      Du = Su(Ru, .5),
-      Zu = Su(Wu, .5),
-      Xu = Su(mu, .6);
+    const xr = dr(Br, 4),
+      nr = dr(kr, .5),
+      Ur = dr(Sr, .5),
+      Mr = dr(Nr, .6);
 
-    function Qu(ii, ui, Ui, ei, Ri, Wi, mi) {
-      ii.xs[ui] = Ui, ii.ys[ui] = ei, ii.zs[ui] = Ri, ii.blockIds[ui] = Wi, ii.surfaceYs[ui] = mi
+    function ir(tt, rt, Bt, kt, St, Nt, gt) {
+      tt.xs[rt] = Bt, tt.ys[rt] = kt, tt.zs[rt] = St, tt.blockIds[rt] = Nt, tt.surfaceYs[rt] = gt
     }
 
-    function zu() {
+    function Wr() {
       return {
-        xs: new Int32Array(uu),
-        ys: new Int32Array(uu),
-        zs: new Int32Array(uu),
-        blockIds: new Uint16Array(uu),
-        surfaceYs: new Float32Array(uu)
+        xs: new Int32Array(tr),
+        ys: new Int32Array(tr),
+        zs: new Int32Array(tr),
+        blockIds: new Uint16Array(tr),
+        surfaceYs: new Float32Array(tr)
       }
     }
-    class Yu {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = ii, this.sounds = ui, this.lava = new Uint8Array(65536), this.fluidColumn = Pi(), this.embers = new Zi.e(eu, Pu, lu), this.pops = new Zi.e(Ru, Du, Gu), this.popSmoke = new Zi.e(Wu, Zu, Iu), this.smoke = new Zi.e(mu, Xu, vu), this.drips = new Ei(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = zu(), this.count = 0, this.next = zu(), this.seen = 0, this.nearLive = zu(), this.nearCount = 0, this.nearNext = zu(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(iu * Ci), this.heights = new Int32Array(iu * Ci), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new Qi;
-        for (const Ui of function(ii) {
-            return li.filter((ui => ui.family === ii)).flatMap((ii => [ii.stillId, ii.sourceId, ii.fallingId, ...ii.flowingIds]))
-          }("lava")) this.lava[Ui] = 1;
-        this.eye = ui ? new yi(ii, this.lava) : null
+    class fr {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = tt, this.sounds = rt, this.lava = new Uint8Array(65536), this.fluidColumn = nt(), this.embers = new Mt.i(Br, xr, gr), this.pops = new Mt.i(kr, nr, Lr), this.popSmoke = new Mt.i(Sr, Ur, Yr), this.smoke = new Mt.i(Nr, Mr, Dr), this.drips = new pt(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = Wr(), this.count = 0, this.next = Wr(), this.seen = 0, this.nearLive = Wr(), this.nearCount = 0, this.nearNext = Wr(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Et * Rt), this.heights = new Int32Array(Et * Rt), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new Wt;
+        for (const Bt of function(tt) {
+            return Lt.filter((rt => rt.family === tt)).flatMap((tt => [tt.stillId, tt.sourceId, tt.fallingId, ...tt.flowingIds]))
+          }("lava")) this.lava[Bt] = 1;
+        this.eye = rt ? new Vt(tt, this.lava) : null
       }
       get sourceCount() {
         return this.count
@@ -743,283 +743,283 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.drawsParticles = !1, this.drips.reset(), this.smoke.hide()
       }
-      onAfterRender(ii, ui) {
+      onAfterRender(tt, rt) {
         this.frame++;
-        const Ui = ii.particlesEnabled();
-        if (!Ui && !this.sounds) return void this.reset(ii);
-        const ei = this.eye;
-        ei && (this.lavaNear || ei.busy) && ei.update(ii, performance.now()) && (this.lastSweepMs = -1 / 0);
-        const Ri = Ui && this.drawsParticles;
-        if (this.dripping && !Ri && this.drips.reset(), this.dripping = Ri, this.band < 4) this.sweepBand(ii);
+        const Bt = tt.particlesEnabled();
+        if (!Bt && !this.sounds) return void this.reset(tt);
+        const kt = this.eye;
+        kt && (this.lavaNear || kt.busy) && kt.update(tt, performance.now()) && (this.lastSweepMs = -1 / 0);
+        const St = Bt && this.drawsParticles;
+        if (this.dripping && !St && this.drips.reset(), this.dripping = St, this.band < 4) this.sweepBand(tt);
         else {
-          const ui = performance.now();
-          if (ui - this.lastSweepMs >= 500) {
-            const Ui = ii.getPositionView(this.localPlayerId);
-            if (!Ui) return void this.reset(ii);
-            this.lastSweepMs = ui, this.startSweep(Ui), this.sweepBand(ii)
+          const rt = performance.now();
+          if (rt - this.lastSweepMs >= 500) {
+            const Bt = tt.getPositionView(this.localPlayerId);
+            if (!Bt) return void this.reset(tt);
+            this.lastSweepMs = rt, this.startSweep(Bt), this.sweepBand(tt)
           }
         }
-        const Wi = Math.min(ui, 250) / 1e3;
-        this.emit(ii, Wi, Ui), Ri && this.drips.update(ii, Wi, this.frame)
+        const Nt = Math.min(rt, 250) / 1e3;
+        this.emit(tt, Nt, Bt), St && this.drips.update(tt, Nt, this.frame)
       }
-      dispose(ii) {
-        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(ii)
+      dispose(tt) {
+        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(tt)
       }
-      reset(ii) {
-        var ui, Ui;
-        this.lights.clear(ii), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (ui = this.eye) || void 0 === ui || ui.reset(ii), null === (Ui = this.sounds) || void 0 === Ui || Ui.stop()
+      reset(tt) {
+        var rt, Bt;
+        this.lights.clear(tt), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (rt = this.eye) || void 0 === rt || rt.reset(tt), null === (Bt = this.sounds) || void 0 === Bt || Bt.stop()
       }
-      startSweep(ii) {
-        var ui;
-        this.x0 = Math.floor(ii[0]) - 8, this.y0 = Math.floor(ii[1]) - 5, this.z0 = Math.floor(ii[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = ii[0], this.ear[1] = ii[1] + ai, this.ear[2] = ii[2], this.feetY = ii[1], this.band = 0, this.lights.NS(this.x0, this.y0, this.z0, Ci, 9), this.drips.beginSweep(), null === (ui = this.sounds) || void 0 === ui || ui.beginSweep(ii, this.y0, this.y0 + 5 + 3)
+      startSweep(tt) {
+        var rt;
+        this.x0 = Math.floor(tt[0]) - 8, this.y0 = Math.floor(tt[1]) - 5, this.z0 = Math.floor(tt[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = tt[0], this.ear[1] = tt[1] + zt, this.ear[2] = tt[2], this.feetY = tt[1], this.band = 0, this.lights.Gx(this.x0, this.y0, this.z0, Rt, 9), this.drips.beginSweep(), null === (rt = this.sounds) || void 0 === rt || rt.beginSweep(tt, this.y0, this.y0 + 5 + 3)
       }
-      sweepBand(ii) {
+      sweepBand(tt) {
         const {
-          ids: ui,
-          heights: Ui,
-          next: ei,
-          nearNext: Ri,
-          ear: Wi,
-          x0: mi,
-          y0: li
-        } = this, Gi = this.z0 + this.band * iu, Ii = Math.min(Gi + iu, this.z0 + Ci), vi = (Ii - Gi) * Ci;
-        ii.readColumnTops(mi, Gi, mi + Ci, Ii, li, li + 9, this.lava, ui, Ui);
-        const Si = ii.drawsLoweredFluidTops();
-        for (let Qi = 0; Qi < vi; Qi++) {
-          var Pi;
-          const Ii = ui[Qi];
-          if (0 === Ii) continue;
+          ids: rt,
+          heights: Bt,
+          next: kt,
+          nearNext: St,
+          ear: Nt,
+          x0: gt,
+          y0: Lt
+        } = this, Yt = this.z0 + this.band * Et, Dt = Math.min(Yt + Et, this.z0 + Rt), dt = (Dt - Yt) * Rt;
+        tt.readColumnTops(gt, Yt, gt + Rt, Dt, Lt, Lt + 9, this.lava, rt, Bt);
+        const xt = tt.drawsLoweredFluidTops();
+        for (let Wt = 0; Wt < dt; Wt++) {
+          var nt;
+          const Dt = rt[Wt];
+          if (0 === Dt) continue;
           this.lavaSeen = !0;
-          const vi = mi + Qi % Ci,
-            Di = Ui[Qi],
-            Zi = Gi + Math.floor(Qi / Ci);
-          if (this.lights.add(vi, li, Di, Zi), this.dripping && this.drips.consider(ii, vi, Di, Zi), !ii.isBlockInLoadedChunk(vi, Di + 1, Zi) || 0 !== ii.getBlockId(vi, Di + 1, Zi)) continue;
-          null === (Pi = this.sounds) || void 0 === Pi || Pi.offer(vi, Di, Zi, Ii), this.seen++;
-          const Xi = this.seen <= uu ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            zi = Di + 1 - (Si ? (15 & this.fluidColumn[Ii]) / 16 : 0);
-          Xi < uu && Qu(ei, Xi, vi, Di, Zi, Ii, zi);
-          const Yi = vi + .5 - Wi[0],
-            di = Zi + .5 - Wi[2],
-            si = Math.max(Math.abs(zi - Wi[1]), Math.abs(zi - this.feetY));
-          if (Yi * Yi + si * si + di * di <= Uu * Uu) {
+          const dt = gt + Wt % Rt,
+            Ut = Bt[Wt],
+            Mt = Yt + Math.floor(Wt / Rt);
+          if (this.lights.add(dt, Lt, Ut, Mt), this.dripping && this.drips.consider(tt, dt, Ut, Mt), !tt.isBlockInLoadedChunk(dt, Ut + 1, Mt) || 0 !== tt.getBlockId(dt, Ut + 1, Mt)) continue;
+          null === (nt = this.sounds) || void 0 === nt || nt.offer(dt, Ut, Mt, Dt), this.seen++;
+          const it = this.seen <= tr ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            ft = Ut + 1 - (xt ? (15 & this.fluidColumn[Dt]) / 16 : 0);
+          it < tr && ir(kt, it, dt, Ut, Mt, Dt, ft);
+          const Kt = dt + .5 - Nt[0],
+            Zt = Mt + .5 - Nt[2],
+            Xt = Math.max(Math.abs(ft - Nt[1]), Math.abs(ft - this.feetY));
+          if (Kt * Kt + Xt * Xt + Zt * Zt <= rr * rr) {
             this.nearSeen++;
-            const ii = this.nearSeen <= uu ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            ii < uu && Qu(Ri, ii, vi, Di, Zi, Ii, zi)
+            const tt = this.nearSeen <= tr ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            tt < tr && ir(St, tt, dt, Ut, Mt, Dt, ft)
           }
         }
-        var Di, Zi, Xi;
-        (this.band++, 4 === this.band) && (this.lights.finish(ii), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, uu), this.next = this.live, this.live = ei, this.nearCount = Math.min(this.nearSeen, uu), this.nearNext = this.nearLive, this.nearLive = Ri, this.drips.endSweep(), null === (Di = this.sounds) || void 0 === Di || Di.endSweep(ii, ei, this.count, null !== (Zi = null === (Xi = this.eye) || void 0 === Xi ? void 0 : Xi.isInside) && void 0 !== Zi && Zi))
+        var Ut, Mt, it;
+        (this.band++, 4 === this.band) && (this.lights.finish(tt), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, tr), this.next = this.live, this.live = kt, this.nearCount = Math.min(this.nearSeen, tr), this.nearNext = this.nearLive, this.nearLive = St, this.drips.endSweep(), null === (Ut = this.sounds) || void 0 === Ut || Ut.endSweep(tt, kt, this.count, null !== (Mt = null === (it = this.eye) || void 0 === it ? void 0 : it.isInside) && void 0 !== Mt && Mt))
       }
-      emit(ii, ui, Ui) {
-        const ei = this.count;
-        if (0 === ei) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var Ri;
-        (this.emberBudget = du(this.emberBudget, ei, 3, 4, ui), this.popBudget = du(this.popBudget, this.nearCount, 14, .5, ui), this.smokeBudget = du(this.smokeBudget, ei, 6, .6, ui), Ui && this.emberBudget >= 1 && this.pickCell(ii, this.live, ei, 0) && this.embers.emit(ii, this.centre, this.frame) && this.emberBudget--, Ui && this.smokeBudget >= 1 && this.pickCell(ii, this.live, ei, 0) && this.smoke.emit(ii, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(ii, this.nearLive, this.nearCount, .3) && (!Ui || this.pops.emit(ii, this.centre, this.frame))) && (Ui && this.popSmoke.emit(ii, this.centre, this.frame), null === (Ri = this.sounds) || void 0 === Ri || Ri.pop(ii, this.centre), this.popBudget--)
+      emit(tt, rt, Bt) {
+        const kt = this.count;
+        if (0 === kt) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var St;
+        (this.emberBudget = Kr(this.emberBudget, kt, 3, 4, rt), this.popBudget = Kr(this.popBudget, this.nearCount, 14, .5, rt), this.smokeBudget = Kr(this.smokeBudget, kt, 6, .6, rt), Bt && this.emberBudget >= 1 && this.pickCell(tt, this.live, kt, 0) && this.embers.emit(tt, this.centre, this.frame) && this.emberBudget--, Bt && this.smokeBudget >= 1 && this.pickCell(tt, this.live, kt, 0) && this.smoke.emit(tt, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(tt, this.nearLive, this.nearCount, .3) && (!Bt || this.pops.emit(tt, this.centre, this.frame))) && (Bt && this.popSmoke.emit(tt, this.centre, this.frame), null === (St = this.sounds) || void 0 === St || St.pop(tt, this.centre), this.popBudget--)
       }
-      pickCell(ii, ui, Ui, ei) {
-        const Ri = Math.floor(Math.random() * Ui),
-          Wi = ui.xs[Ri],
-          mi = ui.ys[Ri],
-          li = ui.zs[Ri];
-        if (ii.getBlockId(Wi, mi, li) !== ui.blockIds[Ri] || 0 !== ii.getBlockId(Wi, mi + 1, li)) return !1;
-        const Gi = this.centre;
-        return Gi[0] = Wi + .5 + ei * (2 * Math.random() - 1), Gi[1] = ui.surfaceYs[Ri], Gi[2] = li + .5 + ei * (2 * Math.random() - 1), !0
+      pickCell(tt, rt, Bt, kt) {
+        const St = Math.floor(Math.random() * Bt),
+          Nt = rt.xs[St],
+          gt = rt.ys[St],
+          Lt = rt.zs[St];
+        if (tt.getBlockId(Nt, gt, Lt) !== rt.blockIds[St] || 0 !== tt.getBlockId(Nt, gt + 1, Lt)) return !1;
+        const Yt = this.centre;
+        return Yt[0] = Nt + .5 + kt * (2 * Math.random() - 1), Yt[1] = rt.surfaceYs[St], Yt[2] = Lt + .5 + kt * (2 * Math.random() - 1), !0
       }
     }
 
-    function du(ii, ui, Ui, ei, Ri) {
-      return Math.min(ii + Math.min(ui / Ui, ei) * Ri, 2)
+    function Kr(tt, rt, Bt, kt, St) {
+      return Math.min(tt + Math.min(rt / Bt, kt) * St, 2)
     }
 
-    function su(ii, ui) {
-      let Ui;
-      const Ri = new Yu(ii, new Ai(ii, ui));
+    function Zr(tt, rt) {
+      let Bt;
+      const St = new fr(tt, new lt(tt, rt));
       return {
-        onCreate(ii) {
-          Ui = ii, (0, ei.e)() && Ri.drawNoParticles()
+        onCreate(tt) {
+          Bt = tt, (0, kt.e)() && St.drawNoParticles()
         },
-        onAfterRender(ii) {
-          Ri.onAfterRender(Ui, ii)
+        onAfterRender(tt) {
+          St.onAfterRender(Bt, tt)
         },
         onClose() {
-          Ri.dispose(Ui)
+          St.dispose(Bt)
         }
       }
     }
   },
-  65245: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ei,
-      e: () => li,
-      f: () => Ri
+  65131: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt,
+      i: () => Lt,
+      j: () => St
     });
-    const ei = 1 / .6;
+    const kt = 1 / .6;
 
-    function Ri(ii, ui, Ui) {
+    function St(tt, rt, Bt) {
       return {
-        at: ii,
-        colours: [ui, Ui],
+        at: tt,
+        colours: [rt, Bt],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const Wi = {
+    const Nt = {
       kind: "smokePuff"
     };
 
-    function mi(ii) {
+    function gt(tt) {
       const [
-        [ui, Ui, ei],
-        [Ri, Wi, mi]
-      ] = ii.colours, [li, Gi] = "number" === typeof ii.alpha ? [ii.alpha, ii.alpha] : ii.alpha, Ii = {
-        minColor: [ui, Ui, ei, li],
-        maxColor: [Ri, Wi, mi, Gi]
-      }, vi = [{
+        [rt, Bt, kt],
+        [St, Nt, gt]
+      ] = tt.colours, [Lt, Yt] = "number" === typeof tt.alpha ? [tt.alpha, tt.alpha] : tt.alpha, Dt = {
+        minColor: [rt, Bt, kt, Lt],
+        maxColor: [St, Nt, gt, Yt]
+      }, dt = [{
         timeFraction: 0,
-        ...Ii
+        ...Dt
       }];
-      return ii.hold && vi.push({
-        timeFraction: ii.hold,
-        ...Ii
-      }), vi.push({
+      return tt.hold && dt.push({
+        timeFraction: tt.hold,
+        ...Dt
+      }), dt.push({
         timeFraction: 1,
-        minColor: [ui, Ui, ei, 0],
-        maxColor: [Ri, Wi, mi, 0]
-      }), vi
+        minColor: [rt, Bt, kt, 0],
+        maxColor: [St, Nt, gt, 0]
+      }), dt
     }
-    class li {
-      constructor(ii, ui, Ui) {
-        this.style = ii, this.capacity = ui, this.half = Ui, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class Lt {
+      constructor(tt, rt, Bt) {
+        this.style = tt, this.capacity = rt, this.half = Bt, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ii, ui, Ui) {
-        var ei;
-        let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Ui === this.lastFrame) return !1;
-        if (this.lastFrame = Ui, this.hidden) return !0;
+      emit(tt, rt, Bt) {
+        var kt;
+        let St = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Bt === this.lastFrame) return !1;
+        if (this.lastFrame = Bt, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const Wi = null !== (ei = this.particles) && void 0 !== ei ? ei : this.make(ii, ui, Ui);
-        return Wi && (Wi.moveTo(ui, this.half), Wi.emit(Ri)), !0
+        const Nt = null !== (kt = this.particles) && void 0 !== kt ? kt : this.make(tt, rt, Bt);
+        return Nt && (Nt.moveTo(rt, this.half), Nt.emit(St)), !0
       }
-      make(ii, ui, Ui) {
-        if (Ui - this.failedFrame < this.retryFrames && Ui >= this.failedFrame) return null;
-        const Ri = ii.createParticles(function(ii, ui) {
-          var Ui, Ri;
+      make(tt, rt, Bt) {
+        if (Bt - this.failedFrame < this.retryFrames && Bt >= this.failedFrame) return null;
+        const St = tt.createParticles(function(tt, rt) {
+          var Bt, St;
           return {
-            texture: null !== (Ui = ii.texture) && void 0 !== Ui ? Ui : ii.soft ? Wi : "square_particle",
-            capacity: ui,
-            minLifeTime: ii.life[0] / ei,
-            maxLifeTime: ii.life[1] / ei,
-            minEmitPower: ii.power[0] * ei,
-            maxEmitPower: ii.power[1] * ei,
-            minSize: ii.size[0],
-            maxSize: ii.size[1],
+            texture: null !== (Bt = tt.texture) && void 0 !== Bt ? Bt : tt.soft ? Nt : "square_particle",
+            capacity: rt,
+            minLifeTime: tt.life[0] / kt,
+            maxLifeTime: tt.life[1] / kt,
+            minEmitPower: tt.power[0] * kt,
+            maxEmitPower: tt.power[1] * kt,
+            minSize: tt.size[0],
+            maxSize: tt.size[1],
             emitRate: 0,
-            gravity: [0, ii.lift * ei * ei, 0],
-            dir1: [-ii.spread, 1, -ii.spread],
-            dir2: [ii.spread, 1, ii.spread],
-            colorGradients: ii.ramp ? (Ri = ii.ramp, Ri.map((ii => {
+            gravity: [0, tt.lift * kt * kt, 0],
+            dir1: [-tt.spread, 1, -tt.spread],
+            dir2: [tt.spread, 1, tt.spread],
+            colorGradients: tt.ramp ? (St = tt.ramp, St.map((tt => {
               let {
-                at: ui,
+                at: rt,
                 colours: [
-                  [Ui, ei, Ri],
-                  [Wi, mi, li]
+                  [Bt, kt, St],
+                  [Nt, gt, Lt]
                 ],
-                alpha: Gi
-              } = ii;
+                alpha: Yt
+              } = tt;
               return {
-                timeFraction: ui,
-                minColor: [Ui, ei, Ri, Gi],
-                maxColor: [Wi, mi, li, Gi]
+                timeFraction: rt,
+                minColor: [Bt, kt, St, Yt],
+                maxColor: [Nt, gt, Lt, Yt]
               }
-            }))) : mi(ii),
-            blendMode: ii.blendMode,
-            shrinkFrom: ii.shrinkFrom
+            }))) : gt(tt),
+            blendMode: tt.blendMode,
+            shrinkFrom: tt.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: ui,
+          pos: rt,
           half: this.half
         });
-        return Ri.isLive() ? (this.retryFrames = 0, this.particles = Ri, Ri) : (Ri.dispose(), this.failedFrame = Ui, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return St.isLive() ? (this.retryFrames = 0, this.particles = St, St) : (St.dispose(), this.failedFrame = Bt, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ii;
-        null === (ii = this.particles) || void 0 === ii || ii.stop(), this.particles = null, this.retryFrames = 0
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  44148: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi
+  44211: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => gt
     });
-    var ei = Ui(966),
-      Ri = Ui(121);
-    const Wi = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
+    var kt = Bt(969),
+      St = Bt(112);
+    const Nt = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
 
-    function mi() {
-      return "undefined" !== typeof window && (ii = (0, Ri.isMobile)(), ui = (0, ei.b)(), ii && null !== ui && Wi.has(ui));
-      var ii, ui
+    function gt() {
+      return "undefined" !== typeof window && (tt = (0, St.isMobile)(), rt = (0, kt.b)(), tt && null !== rt && Nt.has(rt));
+      var tt, rt
     }
   },
-  65258: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      h: () => li
+  65147: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Yt,
+      i: () => Lt
     });
-    var ei = Ui(10003),
-      Ri = Ui(10045),
-      Wi = Ui(10052);
-    const mi = Ri.o.map((ii => {
+    var kt = Bt(9997),
+      St = Bt(10039),
+      Nt = Bt(10047);
+    const gt = St.q.map((tt => {
       let {
-        dx: ui,
-        dz: Ui
-      } = ii;
-      return [ui, 0, Ui]
+        dx: rt,
+        dz: Bt
+      } = tt;
+      return [rt, 0, Bt]
     }));
 
-    function li(ii) {
-      const ui = ei.n[ii];
-      return !!ui && ii !== ei.e && !ui.model && !ui.lP && !1 !== ui.solid && !ui.dF
+    function Lt(tt) {
+      const rt = kt.k[tt];
+      return !!rt && tt !== kt.b && !rt.model && !rt.Mn && !1 !== rt.solid && !rt.AJ
     }
-    class Gi {
-      constructor(ii) {
-        this.model = ii, this.reshapeOffsets = [...mi, [0, -1, 0]]
+    class Yt {
+      constructor(tt) {
+        this.model = tt, this.reshapeOffsets = [...gt, [0, -1, 0]]
       }
-      handles(ii) {
-        const ui = ei.n[ii];
-        return (null === ui || void 0 === ui ? void 0 : ui.model) === this.model && void 0 !== ui.attachedTop
+      handles(tt) {
+        const rt = kt.k[tt];
+        return (null === rt || void 0 === rt ? void 0 : rt.model) === this.model && void 0 !== rt.attachedTop
       }
-      affects(ii) {
-        return this.handles(ii) || li(ii) || (0, Wi.l)(ei.n[ii])
+      affects(tt) {
+        return this.handles(tt) || Lt(tt) || (0, Nt.q)(kt.k[tt])
       }
-      shape(ii, ui, Ui, mi, Gi) {
-        let Ii = this.handles(ii(ui, Ui + 1, mi)) ? Ri.i : 0;
-        return Ri.o.forEach(((Gi, vi) => {
+      shape(tt, rt, Bt, gt, Yt) {
+        let Dt = this.handles(tt(rt, Bt + 1, gt)) ? St.j : 0;
+        return St.q.forEach(((Yt, dt) => {
           let {
-            dx: Si,
-            dz: Pi
-          } = Gi;
-          const Di = ii(ui + Si, Ui, mi + Pi);
-          (this.handles(Di) || li(Di) || function(ii, ui) {
-            const Ui = ei.n[ii];
-            return (0, Wi.l)(Ui) && (0, Wi.j)(Ui.meta.rot) === (0 !== Ri.o[ui].dx)
-          }(Di, vi)) && (Ii |= 1 << vi)
-        })), (0, ei.q)((0, Ri.l)(ei.n[Gi].meta.rootName, Ii))
+            dx: xt,
+            dz: nt
+          } = Yt;
+          const Ut = tt(rt + xt, Bt, gt + nt);
+          (this.handles(Ut) || Lt(Ut) || function(tt, rt) {
+            const Bt = kt.k[tt];
+            return (0, Nt.q)(Bt) && (0, Nt.l)(Bt.meta.rot) === (0 !== St.q[rt].dx)
+          }(Ut, dt)) && (Dt |= 1 << dt)
+        })), (0, kt.o)((0, St.n)(kt.k[Yt].meta.rootName, Dt))
       }
     }
   },
-  8182: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      h: () => ei,
-      l: () => Wi,
-      m: () => Gi,
-      n: () => mi
+  8150: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => St,
+      g: () => kt,
+      j: () => Nt,
+      m: () => Yt,
+      q: () => gt
     });
-    const ei = ["sine", "triangle", "square", "sawtooth"],
-      Ri = 55,
-      Wi = {
+    const kt = ["sine", "triangle", "square", "sawtooth"],
+      St = 55,
+      Nt = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1158,39 +1158,39 @@ export const modules = {
         }
       };
 
-    function mi(ii) {
-      return "string" !== typeof ii ? ii : Object.hasOwn(Wi, ii) ? Wi[ii] : null
+    function gt(tt) {
+      return "string" !== typeof tt ? tt : Object.hasOwn(Nt, tt) ? Nt[tt] : null
     }
 
-    function li(ii, ui, Ui) {
-      return Math.min(Ui, Math.max(ui, ii))
+    function Lt(tt, rt, Bt) {
+      return Math.min(Bt, Math.max(rt, tt))
     }
 
-    function Gi(ii) {
-      const ui = li(ii.durationMs, 10, 500),
-        Ui = li(ii.attackMs, 0, ui),
+    function Yt(tt) {
+      const rt = Lt(tt.durationMs, 10, 500),
+        Bt = Lt(tt.attackMs, 0, rt),
         {
-          intonation: Ri
-        } = ii;
+          intonation: St
+        } = tt;
       return {
-        waveform: ei.includes(ii.waveform) ? ii.waveform : "sine",
-        pitchHz: li(ii.pitchHz, 20, 4e3),
-        glideSemitones: li(ii.glideSemitones, -24, 24),
-        durationMs: ui,
-        attackMs: Ui,
-        releaseMs: li(ii.releaseMs, 0, ui - Ui),
-        lowpassHz: null === ii.lowpassHz ? null : li(ii.lowpassHz, 20, 2e4),
-        volume: li(ii.volume, 0, 2),
+        waveform: kt.includes(tt.waveform) ? tt.waveform : "sine",
+        pitchHz: Lt(tt.pitchHz, 20, 4e3),
+        glideSemitones: Lt(tt.glideSemitones, -24, 24),
+        durationMs: rt,
+        attackMs: Bt,
+        releaseMs: Lt(tt.releaseMs, 0, rt - Bt),
+        lowpassHz: null === tt.lowpassHz ? null : Lt(tt.lowpassHz, 20, 2e4),
+        volume: Lt(tt.volume, 0, 2),
         intonation: {
-          variationSemitones: li(Ri.variationSemitones, 0, 6),
-          declineSemitones: li(Ri.declineSemitones, 0, 12),
-          questionRiseSemitones: li(Ri.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: li(Ri.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Lt(St.variationSemitones, 0, 6),
+          declineSemitones: Lt(St.declineSemitones, 0, 12),
+          questionRiseSemitones: Lt(St.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Lt(St.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: li(ii.syllableMs, 25, 200)
+        syllableMs: Lt(tt.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

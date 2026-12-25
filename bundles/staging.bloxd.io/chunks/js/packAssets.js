@@ -1,293 +1,293 @@
 export const id = 62;
 export const ids = [62, 298];
 export const modules = {
-  39548: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      packDisplayName: () => Xi,
-      packModelMessage: () => Qi,
-      packModelSummary: () => Yi,
-      refusedPackModels: () => zi
+  39605: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      packDisplayName: () => it,
+      packModelMessage: () => Wt,
+      packModelSummary: () => Kt,
+      refusedPackModels: () => ft
     });
-    var ei = Ui(6510),
-      Ri = Ui(6513);
-    const Wi = "DRACO",
-      mi = 0,
-      li = 1,
-      Gi = 0,
-      Ii = 1,
-      vi = 32768;
+    var kt = Bt(6344),
+      St = Bt(6348);
+    const Nt = "DRACO",
+      gt = 0,
+      Lt = 1,
+      Yt = 0,
+      Dt = 1,
+      dt = 32768;
 
-    function Si(ii) {
-      const ui = new DataView(ii.buffer, ii.byteOffset, ii.byteLength);
-      let Ui = 0;
-      const ei = () => {
-          if (Ui >= ii.byteLength) throw new RangeError("past the stream");
-          return ii[Ui++]
+    function xt(tt) {
+      const rt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+      let Bt = 0;
+      const kt = () => {
+          if (Bt >= tt.byteLength) throw new RangeError("past the stream");
+          return tt[Bt++]
         },
-        Ri = () => {
-          if (Ui + 4 > ii.byteLength) throw new RangeError("past the stream");
-          const ei = ui.getUint32(Ui, !0);
-          return Ui += 4, ei
+        St = () => {
+          if (Bt + 4 > tt.byteLength) throw new RangeError("past the stream");
+          const kt = rt.getUint32(Bt, !0);
+          return Bt += 4, kt
         },
-        Si = () => {
-          let ii = 0;
-          for (let ui = 0; ui < 35; ui += 7) {
-            const Ui = ei();
-            if (ii += (127 & Ui) * 2 ** ui, 0 === (128 & Ui)) return ii
+        xt = () => {
+          let tt = 0;
+          for (let rt = 0; rt < 35; rt += 7) {
+            const Bt = kt();
+            if (tt += (127 & Bt) * 2 ** rt, 0 === (128 & Bt)) return tt
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let ii = 0; ii < Wi.length; ii++)
-          if (ei() !== Wi.charCodeAt(ii)) return null;
-        const ui = ei(),
-          Pi = ei(),
-          Di = ei(),
-          Zi = ei(),
-          Xi = ei() | ei() << 8;
-        if (2 !== ui) return null;
-        0 !== (Xi & vi) && function(ii, ui, Ui) {
-          const ei = () => {
-              ui(Ui())
+        for (let tt = 0; tt < Nt.length; tt++)
+          if (kt() !== Nt.charCodeAt(tt)) return null;
+        const rt = kt(),
+          nt = kt(),
+          Ut = kt(),
+          Mt = kt(),
+          it = kt() | kt() << 8;
+        if (2 !== rt) return null;
+        0 !== (it & dt) && function(tt, rt, Bt) {
+          const kt = () => {
+              rt(Bt())
             },
-            Ri = () => {
-              let Ui = 1,
-                Ri = !0;
-              for (; Ui > 0;) {
-                Ui--, Ri || ei(), Ri = !1;
-                const Wi = ii();
-                for (let Ui = 0; Ui < Wi; Ui++) ei(), ui(ii());
-                Ui += ii()
+            St = () => {
+              let Bt = 1,
+                St = !0;
+              for (; Bt > 0;) {
+                Bt--, St || kt(), St = !1;
+                const Nt = tt();
+                for (let Bt = 0; Bt < Nt; Bt++) kt(), rt(tt());
+                Bt += tt()
               }
             },
-            Wi = ii();
-          for (let mi = 0; mi < Wi; mi++) ii(), Ri();
-          Ri()
-        }(Si, (ui => {
-          if (Ui + ui > ii.byteLength) throw new RangeError("past the stream");
-          Ui += ui
-        }), ei);
-        const Qi = Pi < 2 ? Ri : Si;
-        if (Di === mi) return {
+            Nt = tt();
+          for (let gt = 0; gt < Nt; gt++) tt(), St();
+          St()
+        }(xt, (rt => {
+          if (Bt + rt > tt.byteLength) throw new RangeError("past the stream");
+          Bt += rt
+        }), kt);
+        const Wt = nt < 2 ? St : xt;
+        if (Ut === gt) return {
           faces: 0,
-          vertices: Ri(),
-          minor: Pi
+          vertices: St(),
+          minor: nt
         };
-        if (Di !== li) return null;
-        if (Zi === Gi) {
+        if (Ut !== Lt) return null;
+        if (Mt === Yt) {
           return {
-            faces: Qi(),
-            vertices: Qi(),
-            minor: Pi
+            faces: Wt(),
+            vertices: Wt(),
+            minor: nt
           }
         }
-        if (Zi !== Ii) return null;
-        ei(), Pi < 2 && Si();
-        const zi = Si();
+        if (Mt !== Dt) return null;
+        kt(), nt < 2 && xt();
+        const ft = xt();
         return {
-          faces: Si(),
-          vertices: zi,
-          minor: Pi
+          faces: xt(),
+          vertices: ft,
+          minor: nt
         }
       } catch {
         return null
       }
     }
 
-    function Pi(ii, ui, Ui) {
-      var ei, Ri;
-      if (null === (ei = null === (Ri = ii.extensionsUsed) || void 0 === Ri ? void 0 : Ri.includes("KHR_draco_mesh_compression")) || void 0 === ei || !ei) return null;
-      for (const Xi of null !== (Wi = ii.meshes) && void 0 !== Wi ? Wi : []) {
-        var Wi;
-        for (const ei of Xi.primitives) {
-          var mi, li, Gi, Ii, vi, Pi;
-          const Ri = null === (mi = ei.extensions) || void 0 === mi ? void 0 : mi.KHR_draco_mesh_compression;
-          if ("object" !== typeof Ri || null === Ri) continue;
-          const Wi = null === (li = ii.bufferViews) || void 0 === li ? void 0 : li[Ri.bufferView];
-          if (null === ui || void 0 === Wi) return Di;
-          const Xi = null !== (Gi = Wi.byteOffset) && void 0 !== Gi ? Gi : 0,
-            Qi = Si(ui.subarray(Xi, Xi + Wi.byteLength));
-          if (null === Qi && !Ui) continue;
-          const zi = null !== (Ii = ii.accessors) && void 0 !== Ii ? Ii : [],
-            Yi = null === (vi = zi[ei.attributes.POSITION]) || void 0 === vi ? void 0 : vi.count,
-            di = void 0 === ei.indices ? 0 : null === (Pi = zi[ei.indices]) || void 0 === Pi ? void 0 : Pi.count;
-          if (null === Qi || void 0 === Yi || void 0 === di || 3 * Qi.faces !== di || Qi.vertices > Yi) return Di;
-          if (Ui && Qi.minor < 2) return Zi
+    function nt(tt, rt, Bt) {
+      var kt, St;
+      if (null === (kt = null === (St = tt.extensionsUsed) || void 0 === St ? void 0 : St.includes("KHR_draco_mesh_compression")) || void 0 === kt || !kt) return null;
+      for (const it of null !== (Nt = tt.meshes) && void 0 !== Nt ? Nt : []) {
+        var Nt;
+        for (const kt of it.primitives) {
+          var gt, Lt, Yt, Dt, dt, nt;
+          const St = null === (gt = kt.extensions) || void 0 === gt ? void 0 : gt.KHR_draco_mesh_compression;
+          if ("object" !== typeof St || null === St) continue;
+          const Nt = null === (Lt = tt.bufferViews) || void 0 === Lt ? void 0 : Lt[St.bufferView];
+          if (null === rt || void 0 === Nt) return Ut;
+          const it = null !== (Yt = Nt.byteOffset) && void 0 !== Yt ? Yt : 0,
+            Wt = xt(rt.subarray(it, it + Nt.byteLength));
+          if (null === Wt && !Bt) continue;
+          const ft = null !== (Dt = tt.accessors) && void 0 !== Dt ? Dt : [],
+            Kt = null === (dt = ft[kt.attributes.POSITION]) || void 0 === dt ? void 0 : dt.count,
+            Zt = void 0 === kt.indices ? 0 : null === (nt = ft[kt.indices]) || void 0 === nt ? void 0 : nt.count;
+          if (null === Wt || void 0 === Kt || void 0 === Zt || 3 * Wt.faces !== Zt || Wt.vertices > Kt) return Ut;
+          if (Bt && Wt.minor < 2) return Mt
         }
       }
       return null
     }
-    const Di = "has a Draco stream whose counts don't match its accessors",
-      Zi = "has a Draco stream too old to decode: export it again";
+    const Ut = "has a Draco stream whose counts don't match its accessors",
+      Mt = "has a Draco stream too old to decode: export it again";
 
-    function Xi(ii) {
-      var ui;
-      return null !== (ui = ii.name) && void 0 !== ui ? ui : ii.fromFolderName || ii.id
+    function it(tt) {
+      var rt;
+      return null !== (rt = tt.name) && void 0 !== rt ? rt : tt.fromFolderName || tt.id
     }
 
-    function Qi(ii, ui, Ui) {
-      return `Texture pack "${ii}": model "${ui}" was not loaded because it ${Ui}. The default model is used instead.`
+    function Wt(tt, rt, Bt) {
+      return `Texture pack "${tt}": model "${rt}" was not loaded because it ${Bt}. The default model is used instead.`
     }
 
-    function zi(ii, ui, Ui) {
+    function ft(tt, rt, Bt) {
       let {
-        strictDraco: Wi = !1
+        strictDraco: Nt = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const mi = {};
-      for (const [li, Gi] of Object.entries(ui)) {
-        let ui;
-        if (Gi.startsWith("data:")) try {
-          const ii = new Uint8Array((0, Ri.n)(Gi));
-          if (ui = (0, ei.b)(ii), null === ui) {
+      const gt = {};
+      for (const [Lt, Yt] of Object.entries(rt)) {
+        let rt;
+        if (Yt.startsWith("data:")) try {
+          const tt = new Uint8Array((0, St.s)(Yt));
+          if (rt = (0, kt.d)(tt), null === rt) {
             const {
-              json: Ui,
-              bin: ei
-            } = (0, Ri.u)(ii);
-            ui = Pi(Ui, ei, Wi)
+              json: Bt,
+              bin: kt
+            } = (0, St.z)(tt);
+            rt = nt(Bt, kt, Nt)
           }
         } catch {
-          ui = "is not a binary glTF 2.0 file"
-        } else ui = "loads data from outside the file";
-        ui && (mi[li] = ui, Ui && console.warn(Qi(ii, li, ui)))
+          rt = "is not a binary glTF 2.0 file"
+        } else rt = "loads data from outside the file";
+        rt && (gt[Lt] = rt, Bt && console.warn(Wt(tt, Lt, rt)))
       }
-      return mi
+      return gt
     }
 
-    function Yi(ii, ui) {
-      const Ui = Object.keys(ui);
-      if (0 === Ui.length) return null;
-      if (1 === Ui.length) return Qi(ii, Ui[0], ui[Ui[0]]);
-      const ei = Ui.map((ii => `"${ii}" ${ui[ii]}`)).join("; ");
-      return `Texture pack "${ii}": ${Ui.length} models were not loaded (${ei}). The default models are used instead.`
+    function Kt(tt, rt) {
+      const Bt = Object.keys(rt);
+      if (0 === Bt.length) return null;
+      if (1 === Bt.length) return Wt(tt, Bt[0], rt[Bt[0]]);
+      const kt = Bt.map((tt => `"${tt}" ${rt[tt]}`)).join("; ");
+      return `Texture pack "${tt}": ${Bt.length} models were not loaded (${kt}). The default models are used instead.`
     }
   },
-  66351: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      packAssets: () => Yi
+  66206: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      packAssets: () => Kt
     });
-    var ei = Ui(3057),
-      Ri = Ui(3045),
-      Wi = Ui(6506),
-      mi = Ui(39548),
-      li = Ui(6536),
-      Gi = Ui(6561);
+    var kt = Bt(3013),
+      St = Bt(2998),
+      Nt = Bt(6339),
+      gt = Bt(39605),
+      Lt = Bt(6380),
+      Yt = Bt(6406);
 
-    function Ii(ii, ui, Ui, ei) {
-      const Ri = `${(0,li.b)(ii,ui)}|sheets${Ui}`;
-      return ei === Gi.e ? Ri : `${Ri}|layers${ei}`
+    function Dt(tt, rt, Bt, kt) {
+      const St = `${(0,Lt.d)(tt,rt)}|sheets${Bt}`;
+      return kt === Yt.e ? St : `${St}|layers${kt}`
     }
-    var vi = Ui(6566),
-      Si = Ui(6484),
-      Pi = Ui(6473),
-      Di = Ui(6541);
-    var Zi = Ui(55555);
-    const Xi = 256;
-    let Qi = null,
-      zi = null;
+    var dt = Bt(6413),
+      xt = Bt(6325),
+      nt = Bt(6317),
+      Ut = Bt(6389);
+    var Mt = Bt(55430);
+    const it = 256;
+    let Wt = null,
+      ft = null;
 
-    function Yi(ii) {
-      var ui;
-      let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gi.e;
-      if ((null === (ui = Qi) || void 0 === ui ? void 0 : ui.pack) === ii.pack && Qi.maxLayerWidth === Ui) return Qi.assets;
-      const Yi = (0, Zi.d)(ii.pack, (0, Zi.h)(ii));
-      if (null === Yi || !(0, Ri.j)(Yi)) return Promise.resolve(null);
-      const si = async function(ii, ui, Ui) {
-        var Zi;
-        const Qi = null !== (Zi = ii.textureOverrides) && void 0 !== Zi ? Zi : {},
+    function Kt(tt) {
+      var rt;
+      let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yt.e;
+      if ((null === (rt = Wt) || void 0 === rt ? void 0 : rt.pack) === tt.pack && Wt.maxLayerWidth === Bt) return Wt.assets;
+      const Kt = (0, Mt.f)(tt.pack, (0, Mt.k)(tt));
+      if (null === Kt || !(0, St.j)(Kt)) return Promise.resolve(null);
+      const Xt = async function(tt, rt, Bt) {
+        var Mt;
+        const Wt = null !== (Mt = tt.textureOverrides) && void 0 !== Mt ? Mt : {},
           {
-            id: Yi,
-            version: si
-          } = ii.metaData,
-          Oi = ui && Yi !== ei.m.CUSTOM,
-          ti = {};
-        Oi && (zi = ti);
-        let Ti, qi, gi = Oi ? await async function(ii, ui, Ui, ei) {
-          const Ri = Ii(ii, ui, Ui, Gi.e),
-            Wi = Ii(ii, ui, Ui, ei),
-            mi = await (0, li.h)((ii => ii === Ri || ii === Wi));
-          return null !== mi && (ei === Gi.e || mi.blockAtlasWidth <= ei) ? mi : null
-        }(Yi, si, Xi, Ui): null;
-        if (null === gi) {
+            id: Kt,
+            version: Xt
+          } = tt.metaData,
+          Qt = rt && Kt !== kt.t.CUSTOM,
+          wt = {};
+        Qt && (ft = wt);
+        let ht, Ot, jt = Qt ? await async function(tt, rt, Bt, kt) {
+          const St = Dt(tt, rt, Bt, Yt.e),
+            Nt = Dt(tt, rt, Bt, kt),
+            gt = await (0, Lt.h)((tt => tt === St || tt === Nt));
+          return null !== gt && (kt === Yt.e || gt.blockAtlasWidth <= kt) ? gt : null
+        }(Kt, Xt, it, Bt): null;
+        if (null === jt) {
           const {
-            blockMetadata: ii,
-            getDefaultTexture: ui,
-            textureNameToIndex: Wi
-          } = await (0, Ri.l)(), mi = (0, Si.d)(ii, ((ii, Ui) => ({
-            url: di(Qi, ui, ii, "block" === Ui ? Pi.h.BLOCK : Pi.h.ITEM)
-          }))), Gi = await
-          function(ii, ui, Ui, ei, Ri, Wi) {
-            return (0, Di.e)((mi => mi.WasmTextureWorker.generateRequired(ii, ui, Ui, ei, Ri, Wi)))
-          }(ii, Wi, mi, Yi === ei.c, Ui, Xi), vi = Gi.assets;
-          gi = {
-            ...vi,
+            blockMetadata: tt,
+            getDefaultTexture: rt,
+            textureNameToIndex: Nt
+          } = await (0, St.o)(), gt = (0, xt.b)(tt, ((tt, Bt) => ({
+            url: Zt(Wt, rt, tt, "block" === Bt ? nt.f.BLOCK : nt.f.ITEM)
+          }))), Yt = await
+          function(tt, rt, Bt, kt, St, Nt) {
+            return (0, Ut.c)((gt => gt.WasmTextureWorker.generateRequired(tt, rt, Bt, kt, St, Nt)))
+          }(tt, Nt, gt, Kt === kt.d, Bt, it), dt = Yt.assets;
+          jt = {
+            ...dt,
             averageColors: {}
-          }, Ti = Gi.averageColors(), Oi && (qi = Ti.then((async ii => {
-            null !== ii && zi === ti && await
-            function(ii, ui, Ui, ei, Ri) {
-              return (0, li.j)(Ii(ii, ui, ei, Ri), Ui)
-            }(Yi, si, {
-              ...vi,
-              averageColors: ii
-            }, Xi, Gi.layerCap)
+          }, ht = Yt.averageColors(), Qt && (Ot = ht.then((async tt => {
+            null !== tt && ft === wt && await
+            function(tt, rt, Bt, kt, St) {
+              return (0, Lt.j)(Dt(tt, rt, kt, St), Bt)
+            }(Kt, Xt, {
+              ...dt,
+              averageColors: tt
+            }, it, Yt.layerCap)
           })))
         }
-        return function(ii, ui) {
-          var Ui, ei;
-          let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Gi = ii.averageColors, 0 === Object.keys(null !== Gi && void 0 !== Gi ? Gi : {}).length ? null : ii.averageColors)),
-            li = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Gi;
-          const Ii = null !== (Ui = ui.textureOverrides) && void 0 !== Ui ? Ui : {},
-            Si = null !== (ei = ui.modelOverrides) && void 0 !== ei ? ei : {},
-            Pi = 0 === Object.keys(Si).length ? {} : (0, mi.refusedPackModels)((0, mi.packDisplayName)(ui.metaData), Si, !0, {
+        return function(tt, rt) {
+          var Bt, kt;
+          let St = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Yt = tt.averageColors, 0 === Object.keys(null !== Yt && void 0 !== Yt ? Yt : {}).length ? null : tt.averageColors)),
+            Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Yt;
+          const Dt = null !== (Bt = rt.textureOverrides) && void 0 !== Bt ? Bt : {},
+            xt = null !== (kt = rt.modelOverrides) && void 0 !== kt ? kt : {},
+            nt = 0 === Object.keys(xt).length ? {} : (0, gt.refusedPackModels)((0, gt.packDisplayName)(rt.metaData), xt, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Di,
-              rotatedBlockTextures: Zi
-            } = ii,
-            Xi = (0, Wi.e)((ii => void 0 === Pi[ii] && Si[ii] || null)),
-            Qi = ii => {
-              var ui, Ui;
-              return null !== (ui = null !== (Ui = Di[ii]) && void 0 !== Ui ? Ui : Zi[ii]) && void 0 !== ui ? ui : null
+              animatedBlockTextures: Ut,
+              rotatedBlockTextures: Mt
+            } = tt,
+            it = (0, Nt.b)((tt => void 0 === nt[tt] && xt[tt] || null)),
+            Wt = tt => {
+              var rt, Bt;
+              return null !== (rt = null !== (Bt = Ut[tt]) && void 0 !== Bt ? Bt : Mt[tt]) && void 0 !== rt ? rt : null
             };
           return {
             terrain: {
-              atlasSheets: ii.blockAtlasArr,
-              texture: Qi
+              atlasSheets: tt.blockAtlasArr,
+              texture: Wt
             },
-            sheetPixels: [...ii.blockAtlasPixels],
-            heldUntil: li,
-            sheetLayout: ii.imagesPerAtlas,
-            sheetWidth: ii.blockAtlasWidth,
-            armourAtlasUrl: ii.armourAtlas,
-            texture: ii => {
-              var ui, Ui;
-              return null !== (ui = null !== (Ui = Qi(ii)) && void 0 !== Ui ? Ui : (0, vi.c)(Ii, ii)) && void 0 !== ui ? ui : null
+            sheetPixels: [...tt.blockAtlasPixels],
+            heldUntil: Lt,
+            sheetLayout: tt.imagesPerAtlas,
+            sheetWidth: tt.blockAtlasWidth,
+            armourAtlasUrl: tt.armourAtlas,
+            texture: tt => {
+              var rt, Bt;
+              return null !== (rt = null !== (Bt = Wt(tt)) && void 0 !== Bt ? Bt : (0, dt.f)(Dt, tt)) && void 0 !== rt ? rt : null
             },
-            model: Xi,
-            averageColours: Ri
+            model: it,
+            averageColours: St
           }
-        }(gi, ii, Ti, qi)
-      }(Yi, null === ii.gameSource, Ui), Oi = {
-        pack: ii.pack,
-        maxLayerWidth: Ui,
-        assets: si
+        }(jt, tt, ht, Ot)
+      }(Kt, null === tt.gameSource, Bt), Qt = {
+        pack: tt.pack,
+        maxLayerWidth: Bt,
+        assets: Xt
       };
-      return Qi = Oi, si.catch((() => {
-        Qi === Oi && (Qi = null)
-      })), si
+      return Wt = Qt, Xt.catch((() => {
+        Wt === Qt && (Wt = null)
+      })), Xt
     }
 
-    function di(ii, ui, ei, Ri) {
-      const Wi = (0, vi.b)(ii, ei);
-      if (Wi) return Wi;
+    function Zt(tt, rt, kt, St) {
+      const Nt = (0, dt.b)(tt, kt);
+      if (Nt) return Nt;
       try {
-        return ui(ei, Ri).url
+        return rt(kt, St).url
       } catch {
-        return Ui(6618)
+        return Bt(6459)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

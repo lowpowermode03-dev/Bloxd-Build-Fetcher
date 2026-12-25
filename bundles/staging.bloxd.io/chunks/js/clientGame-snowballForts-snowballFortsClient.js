@@ -1,79 +1,79 @@
 export const id = 34;
 export const ids = [34];
 export const modules = {
-  39508: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri
+  39546: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St
     });
-    var ei = Ui(80);
+    var kt = Bt(69);
 
-    function Ri(ii, ui) {
-      (0, ei.useLayoutEffect)((() => {
-        if (!ui) return;
-        const Ui = document.documentElement.classList;
-        return Ui.add(ii), () => {
-          Ui.remove(ii)
+    function St(tt, rt) {
+      (0, kt.useLayoutEffect)((() => {
+        if (!rt) return;
+        const Bt = document.documentElement.classList;
+        return Bt.add(tt), () => {
+          Bt.remove(tt)
         }
-      }), [ii, ui])
+      }), [tt, rt])
     }
   },
-  65732: (ii, ui, Ui) => {
-    function ei(ii, ui, Ui) {
-      var ei;
+  65587: (tt, rt, Bt) => {
+    function kt(tt, rt, Bt) {
+      var kt;
       const {
-        width: Ri,
-        height: Wi
-      } = Ui, mi = null !== (ei = ii.text) && void 0 !== ei ? ei : ii, li = (mi.x / 100 - .5) * Ri, Gi = (mi.y / 100 - .5) * Wi, Ii = Ri / 2 - ui.x;
-      if (null !== ii.text && Math.abs(li) <= Ii && Gi >= ui.top - Wi / 2 && Gi <= Wi / 2 - ui.bottom) return {
-        x: mi.x,
-        y: mi.y
+        width: St,
+        height: Nt
+      } = Bt, gt = null !== (kt = tt.text) && void 0 !== kt ? kt : tt, Lt = (gt.x / 100 - .5) * St, Yt = (gt.y / 100 - .5) * Nt, Dt = St / 2 - rt.x;
+      if (null !== tt.text && Math.abs(Lt) <= Dt && Yt >= rt.top - Nt / 2 && Yt <= Nt / 2 - rt.bottom) return {
+        x: gt.x,
+        y: gt.y
       };
-      const vi = Math.min(0 === li ? 1 / 0 : Ii / Math.abs(li), Gi > 0 ? (Wi / 2 - ui.bottom) / Gi : Gi < 0 ? (ui.top - Wi / 2) / Gi : 1 / 0);
-      return !Number.isFinite(vi) || vi < 0 ? {
+      const dt = Math.min(0 === Lt ? 1 / 0 : Dt / Math.abs(Lt), Yt > 0 ? (Nt / 2 - rt.bottom) / Yt : Yt < 0 ? (rt.top - Nt / 2) / Yt : 1 / 0);
+      return !Number.isFinite(dt) || dt < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + li * vi / Ri * 100,
-        y: 50 + Gi * vi / Wi * 100
+        x: 50 + Lt * dt / St * 100,
+        y: 50 + Yt * dt / Nt * 100
       }
     }
-    Ui.d(ui, {
-      c: () => ei
+    Bt.d(rt, {
+      e: () => kt
     })
   },
-  66065: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => wu
+  65912: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Hr
     });
-    let ei = function(ii) {
-      return ii[ii.Info = 0] = "Info", ii[ii.Own = 1] = "Own", ii[ii.Present = 2] = "Present", ii[ii.Urgent = 3] = "Urgent", ii
+    let kt = function(tt) {
+      return tt[tt.Info = 0] = "Info", tt[tt.Own = 1] = "Own", tt[tt.Present = 2] = "Present", tt[tt.Urgent = 3] = "Urgent", tt
     }({});
-    const Ri = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      Wi = 2.5,
-      mi = 1500,
-      li = {
+    const St = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      Nt = 2.5,
+      gt = 1500,
+      Lt = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var Gi = Ui(80),
-      Ii = Ui(4573),
-      vi = Ui(65815),
-      Si = Ui(65821),
-      Pi = Ui(1320),
-      Di = Ui.n(Pi),
-      Zi = Ui(42352),
-      Xi = Ui(1470),
-      Qi = Ui(6929),
-      zi = Ui(1928),
-      Yi = Ui(39508),
-      di = Ui(42359),
-      si = Ui(31),
-      Oi = Ui(45),
-      ti = Ui(65367);
-    const Ti = 180,
-      qi = {
+    var Yt = Bt(69),
+      Dt = Bt(4453),
+      dt = Bt(65683),
+      xt = Bt(65685),
+      nt = Bt(1313),
+      Ut = Bt.n(nt),
+      Mt = Bt(42447),
+      it = Bt(1452),
+      Wt = Bt(6755),
+      ft = Bt(1895),
+      Kt = Bt(39546),
+      Zt = Bt(42459),
+      Xt = Bt(19),
+      Qt = Bt(31),
+      wt = Bt(65263);
+    const ht = 180,
+      Ot = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -81,80 +81,80 @@ export const modules = {
         waiting: []
       };
 
-    function gi(ii, ui, Ui) {
-      const [, , ...ei] = ii;
-      return [ui, Ui, ...ei]
+    function jt(tt, rt, Bt) {
+      const [, , ...kt] = tt;
+      return [rt, Bt, ...kt]
     }
 
-    function ri(ii, ui, Ui) {
-      const ei = JSON.stringify(ui.wire[1]),
-        Ri = ii.waiting.filter((ii => JSON.stringify(ii.wire[1]) !== ei)),
-        Wi = ui.wire[5],
-        mi = Ri.findIndex((ii => ii.wire[5] < Wi)),
-        li = -1 === mi ? [...Ri, ui] : [...Ri.slice(0, mi), ui, ...Ri.slice(mi)];
-      if (li.length > 4) {
-        const ii = li[li.length - 1].wire[5];
-        li.splice(li.findIndex((ui => ui.wire[5] === ii)), 1)
+    function Pt(tt, rt, Bt) {
+      const kt = JSON.stringify(rt.wire[1]),
+        St = tt.waiting.filter((tt => JSON.stringify(tt.wire[1]) !== kt)),
+        Nt = rt.wire[5],
+        gt = St.findIndex((tt => tt.wire[5] < Nt)),
+        Lt = -1 === gt ? [...St, rt] : [...St.slice(0, gt), rt, ...St.slice(gt)];
+      if (Lt.length > 4) {
+        const tt = Lt[Lt.length - 1].wire[5];
+        Lt.splice(Lt.findIndex((rt => rt.wire[5] === tt)), 1)
       }
       const {
-        plate: Gi
-      } = ii, Ii = null !== Gi && Gi.until > Ui ? {
-        ...Gi,
-        until: Math.max(Ui, Math.min(Gi.until, ii.plateShownAt + 1800))
-      } : Gi;
+        plate: Yt
+      } = tt, Dt = null !== Yt && Yt.until > Bt ? {
+        ...Yt,
+        until: Math.max(Bt, Math.min(Yt.until, tt.plateShownAt + 1800))
+      } : Yt;
       return {
-        ...ii,
-        plate: Ii,
-        waiting: li
+        ...tt,
+        plate: Dt,
+        waiting: Lt
       }
     }
 
-    function ki(ii, ui) {
-      let Ui = ii;
-      if (Ui.big && ui >= Ui.big.until + Ti && (Ui = {
-          ...Ui,
+    function ct(tt, rt) {
+      let Bt = tt;
+      if (Bt.big && rt >= Bt.big.until + ht && (Bt = {
+          ...Bt,
           big: null
-        }), Ui.plate && ui < Ui.plate.until + Ti) return Ui;
-      const ei = Ui.waiting.filter((ii => ui - ii.at < 8e3));
-      if (0 === ei.length) return null === Ui.plate && 0 === Ui.waiting.length ? Ui : {
-        ...Ui,
+        }), Bt.plate && rt < Bt.plate.until + ht) return Bt;
+      const kt = Bt.waiting.filter((tt => rt - tt.at < 8e3));
+      if (0 === kt.length) return null === Bt.plate && 0 === Bt.waiting.length ? Bt : {
+        ...Bt,
         plate: null,
         waiting: []
       };
-      const [Ri, ...Wi] = ei, mi = Wi.length > 0 ? Math.min(Ri.wire[3], 1800) : Ri.wire[3];
+      const [St, ...Nt] = kt, gt = Nt.length > 0 ? Math.min(St.wire[3], 1800) : St.wire[3];
       return {
-        ...Ui,
+        ...Bt,
         plate: {
-          ...Ri,
-          until: ui + mi
+          ...St,
+          until: rt + gt
         },
-        plateShownAt: ui,
-        waiting: Wi
+        plateShownAt: rt,
+        waiting: Nt
       }
     }
-    const ji = "fortsRoundChanged",
-      ni = "fortsSelfChanged",
-      Vi = "fortsToastChanged",
-      Hi = "fortsMarkersChanged",
-      Ei = "fortsRoundEndChanged",
-      fi = "fortsFrozenByChanged",
-      Ni = "fortsItemChanged",
-      yi = "fortsBoardChanged",
-      Ki = "fortsIntroChanged",
-      ci = ["", !1, 0, 0, [], null],
-      oi = "snowballFortsHintsSeen";
+    const bt = "fortsRoundChanged",
+      mt = "fortsSelfChanged",
+      yt = "fortsToastChanged",
+      Ft = "fortsMarkersChanged",
+      pt = "fortsRoundEndChanged",
+      st = "fortsFrozenByChanged",
+      Ct = "fortsItemChanged",
+      Vt = "fortsBoardChanged",
+      Tt = "fortsIntroChanged",
+      ut = ["", !1, 0, 0, [], null],
+      Jt = "snowballFortsHintsSeen";
 
-    function Fi() {
-      var ii;
-      return null !== (ii = Oi.i.getItem(oi)) && void 0 !== ii ? ii : []
+    function At() {
+      var tt;
+      return null !== (tt = Qt.i.getItem(Jt)) && void 0 !== tt ? tt : []
     }
 
-    function xi(ii) {
-      var ui;
-      const Ui = ii[1][0];
-      return null !== (ui = Ri.find((ii => ii === Ui))) && void 0 !== ui ? ui : null
+    function qt(tt) {
+      var rt;
+      const Bt = tt[1][0];
+      return null !== (rt = St.find((tt => tt === Bt))) && void 0 !== rt ? rt : null
     }
-    class ai {
+    class zt {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -165,7 +165,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = qi, this.intro = {
+        }, this.toasts = Ot, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -181,154 +181,154 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: ci,
+          wire: ut,
           startsAt: 0
         }, this.toastKey = 0, this.moveKey = 0, this.moveAt = 0, this.toastTimer = 0
       }
-      receiveRound(ii) {
-        const ui = "round" === ii[0] && "starting" !== ii[5] ? (0, ti.b)(ii[4], this.round.endsAt) : 0;
+      receiveRound(tt) {
+        const rt = "round" === tt[0] && "starting" !== tt[5] ? (0, wt.c)(tt[4], this.round.endsAt) : 0;
         this.round = {
-          wire: ii,
-          endsAt: ui,
-          move: this.lineMove(ii)
-        }, "round" === ii[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === ii[0] && this.receiveBoard(ci), si.h.dS(ji, this.round, !0)
+          wire: tt,
+          endsAt: rt,
+          move: this.lineMove(tt)
+        }, "round" === tt[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === tt[0] && this.receiveBoard(ut), Xt.g.Fx(bt, this.round, !0)
       }
-      lineMove(ii) {
-        const ui = this.round.wire;
-        if ("round" !== ii[0] || "starting" === ii[5]) return null;
-        if ("round" !== ui[0] || "starting" === ui[5] || ui[2] === ii[2]) return this.round.move;
-        const Ui = ii[2] - ui[2],
-          ei = Ui > 0 ? "Ice" : "Snow",
-          Ri = Math.abs(Ui),
-          Wi = performance.now(),
-          mi = this.round.move,
-          li = (null === mi || void 0 === mi ? void 0 : mi.gainer) === ei && Wi - this.moveAt < 100;
-        return this.moveAt = Wi, {
-          gainer: ei,
-          rows: li ? mi.rows + Ri : Ri,
+      lineMove(tt) {
+        const rt = this.round.wire;
+        if ("round" !== tt[0] || "starting" === tt[5]) return null;
+        if ("round" !== rt[0] || "starting" === rt[5] || rt[2] === tt[2]) return this.round.move;
+        const Bt = tt[2] - rt[2],
+          kt = Bt > 0 ? "Ice" : "Snow",
+          St = Math.abs(Bt),
+          Nt = performance.now(),
+          gt = this.round.move,
+          Lt = (null === gt || void 0 === gt ? void 0 : gt.gainer) === kt && Nt - this.moveAt < 100;
+        return this.moveAt = Nt, {
+          gainer: kt,
+          rows: Lt ? gt.rows + St : St,
           key: ++this.moveKey
         }
       }
-      receiveSelf(ii) {
-        let [, , ui, Ui, ei] = ii;
-        const Ri = performance.now(),
-          Wi = this.self.frozenEndsAt > Ri;
+      receiveSelf(tt) {
+        let [, , rt, Bt, kt] = tt;
+        const St = performance.now(),
+          Nt = this.self.frozenEndsAt > St;
         this.self = {
-          frozenEndsAt: ui > 0 ? Ri + ui : 0,
-          frozenMs: ui > 0 ? Wi ? this.self.frozenMs : ui : 1,
-          thawing: Ui,
-          protectedEndsAt: ei > 0 ? Ri + ei : 0
-        }, si.h.dS(ni, this.self, !0)
+          frozenEndsAt: rt > 0 ? St + rt : 0,
+          frozenMs: rt > 0 ? Nt ? this.self.frozenMs : rt : 1,
+          thawing: Bt,
+          protectedEndsAt: kt > 0 ? St + kt : 0
+        }, Xt.g.Fx(mt, this.self, !0)
       }
-      receiveToast(ii) {
-        const ui = this.unseenOnly(ii);
-        ui && this.setToasts(function(ii, ui, Ui, Ri) {
-          const Wi = {
-            wire: ui,
-            key: Ui,
-            at: Ri,
-            until: Ri + ui[3]
+      receiveToast(tt) {
+        const rt = this.unseenOnly(tt);
+        rt && this.setToasts(function(tt, rt, Bt, St) {
+          const Nt = {
+            wire: rt,
+            key: Bt,
+            at: St,
+            until: St + rt[3]
           };
-          if ("big" === ui[0]) {
-            if (ui[5] === ei.Urgent || Ri - ii.lastBigAt >= 15e3) {
+          if ("big" === rt[0]) {
+            if (rt[5] === kt.Urgent || St - tt.lastBigAt >= 15e3) {
               const {
-                big: ui
-              } = ii;
-              return ki({
-                ...null !== ui && ui.until - Ri > ui.wire[3] / 2 && ui.wire[5] !== ei.Urgent ? ri(ii, {
-                  ...ui,
-                  at: Ri,
-                  wire: gi(ui.wire, "plate", ui.wire[1])
-                }, Ri) : ii,
-                big: Wi,
-                lastBigAt: Ri
-              }, Ri)
+                big: rt
+              } = tt;
+              return ct({
+                ...null !== rt && rt.until - St > rt.wire[3] / 2 && rt.wire[5] !== kt.Urgent ? Pt(tt, {
+                  ...rt,
+                  at: St,
+                  wire: jt(rt.wire, "plate", rt.wire[1])
+                }, St) : tt,
+                big: Nt,
+                lastBigAt: St
+              }, St)
             }
-            return ki(ri(ii, {
-              ...Wi,
-              wire: gi(ui, "plate", ui[1])
-            }, Ri), Ri)
+            return ct(Pt(tt, {
+              ...Nt,
+              wire: jt(rt, "plate", rt[1])
+            }, St), St)
           }
-          return ki(ri(ii, Wi, Ri), Ri)
-        }(this.toasts, ui, ++this.toastKey, performance.now()))
+          return ct(Pt(tt, Nt, St), St)
+        }(this.toasts, rt, ++this.toastKey, performance.now()))
       }
-      receiveIntro(ii) {
-        let [ui, Ui, ei, Ri] = ii;
+      receiveIntro(tt) {
+        let [rt, Bt, kt, St] = tt;
         this.intro = {
-          map: ui,
-          isNew: Ui,
-          modifier: ei,
+          map: rt,
+          isNew: Bt,
+          modifier: kt,
           key: this.intro.key + 1,
-          until: performance.now() + Ri
-        }, si.h.dS(Ki, this.intro, !0)
+          until: performance.now() + St
+        }, Xt.g.Fx(Tt, this.intro, !0)
       }
-      receiveMarkers(ii) {
-        this.markers = ii, this.markersAt = performance.now(), si.h.dS(Hi, this.markers, !0)
+      receiveMarkers(tt) {
+        this.markers = tt, this.markersAt = performance.now(), Xt.g.Fx(Ft, this.markers, !0)
       }
-      receiveRoundEnd(ii) {
-        const ui = "roundEnd" === ii[0] ? performance.now() + ii[6] : 0;
+      receiveRoundEnd(tt) {
+        const rt = "roundEnd" === tt[0] ? performance.now() + tt[6] : 0;
         this.roundEnd = {
-          wire: ii,
+          wire: tt,
           key: this.roundEnd.key + 1,
-          closesAt: ui
-        }, si.h.dS(Ei, this.roundEnd, !0)
+          closesAt: rt
+        }, Xt.g.Fx(pt, this.roundEnd, !0)
       }
-      receiveItem(ii) {
-        let [ui, Ui, ei, Ri] = ii;
+      receiveItem(tt) {
+        let [rt, Bt, kt, St] = tt;
         this.item = {
-          item: ui,
-          charges: Ui,
-          endsAt: performance.now() + ei,
-          ms: Math.max(1, Ri)
-        }, si.h.dS(Ni, this.item, !0)
+          item: rt,
+          charges: Bt,
+          endsAt: performance.now() + kt,
+          ms: Math.max(1, St)
+        }, Xt.g.Fx(Ct, this.item, !0)
       }
-      receiveBoard(ii) {
+      receiveBoard(tt) {
         this.board = {
-          wire: ii,
-          startsAt: (0, ti.b)(ii[2], this.board.startsAt)
-        }, si.h.dS(yi, this.board, !0)
+          wire: tt,
+          startsAt: (0, wt.c)(tt[2], this.board.startsAt)
+        }, Xt.g.Fx(Vt, this.board, !0)
       }
-      receiveFrozenBy(ii) {
-        this.frozenBy = ii, si.h.dS(fi, this.frozenBy, !0)
+      receiveFrozenBy(tt) {
+        this.frozenBy = tt, Xt.g.Fx(st, this.frozenBy, !0)
       }
-      unseenOnly(ii) {
-        const ui = xi(ii);
-        return ui && Fi().includes(ui) ? "warmGot" === ui ? gi(ii, ii[0], ["warmReady"]) : null : ii
+      unseenOnly(tt) {
+        const rt = qt(tt);
+        return rt && At().includes(rt) ? "warmGot" === rt ? jt(tt, tt[0], ["warmReady"]) : null : tt
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(ii) {
-        var ui;
+      setToasts(tt) {
+        var rt;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: Ui
-        } = ii;
-        Ui && Ui.key !== (null === (ui = this.toasts.plate) || void 0 === ui ? void 0 : ui.key) && function(ii) {
-          const ui = xi(ii),
-            Ui = Fi();
-          ui && !Ui.includes(ui) && Oi.i.setItem(oi, [...Ui, ui])
-        }(Ui.wire), ii !== this.toasts && (this.toasts = ii, si.h.dS(Vi, this.toasts, !0));
-        const ei = function(ii) {
-          const ui = [ii.big, ii.plate].filter((ii => null !== ii)).map((ii => ii.until + Ti));
-          return ui.length > 0 ? Math.min(...ui) : null
-        }(ii);
-        null !== ei && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(ki(this.toasts, performance.now()))
-        }), Math.max(0, ei - performance.now())))
+          plate: Bt
+        } = tt;
+        Bt && Bt.key !== (null === (rt = this.toasts.plate) || void 0 === rt ? void 0 : rt.key) && function(tt) {
+          const rt = qt(tt),
+            Bt = At();
+          rt && !Bt.includes(rt) && Qt.i.setItem(Jt, [...Bt, rt])
+        }(Bt.wire), tt !== this.toasts && (this.toasts = tt, Xt.g.Fx(yt, this.toasts, !0));
+        const kt = function(tt) {
+          const rt = [tt.big, tt.plate].filter((tt => null !== tt)).map((tt => tt.until + ht));
+          return rt.length > 0 ? Math.min(...rt) : null
+        }(tt);
+        null !== kt && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(ct(this.toasts, performance.now()))
+        }), Math.max(0, kt - performance.now())))
       }
     }
-    const Ai = {
+    const lt = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      Mi = {
+      ot = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      bi = {
+      et = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -342,7 +342,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      Ji = {
+      Ht = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -412,7 +412,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      wi = {
+      vt = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -430,12 +430,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      Bi = {
+      It = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      Li = {
+      Gt = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -443,79 +443,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function Ci(ii) {
-      return ii.length > 12 ? `${ii.slice(0,12)}\u2026` : ii
+    function Rt(tt) {
+      return tt.length > 12 ? `${tt.slice(0,12)}\u2026` : tt
     }
-    var iu = Ui(1366);
+    var Et = Bt(1338);
 
-    function uu(ii) {
+    function tr(tt) {
       let {
-        className: ui
-      } = ii;
-      return (0, iu.jsx)("svg", {
-        className: ui,
+        className: rt
+      } = tt;
+      return (0, Et.jsx)("svg", {
+        className: rt,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, iu.jsx)("g", {
+        children: (0, Et.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((ii => (0, iu.jsxs)("g", {
-            transform: `rotate(${ii})`,
-            children: [(0, iu.jsx)("line", {
+          children: [0, 60, 120].map((tt => (0, Et.jsxs)("g", {
+            transform: `rotate(${tt})`,
+            children: [(0, Et.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, iu.jsx)("polyline", {
+            }), (0, Et.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, iu.jsx)("polyline", {
+            }), (0, Et.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, ii)))
+          }, tt)))
         })
       })
     }
 
-    function Uu(ii) {
+    function rr(tt) {
       let {
-        className: ui
-      } = ii;
-      return (0, iu.jsxs)("svg", {
-        className: ui,
+        className: rt
+      } = tt;
+      return (0, Et.jsxs)("svg", {
+        className: rt,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, iu.jsx)("circle", {
+        children: [(0, Et.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, iu.jsx)("circle", {
+        }), (0, Et.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, iu.jsx)("rect", {
+        }), (0, Et.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, iu.jsx)("circle", {
+        }), (0, Et.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, iu.jsx)("circle", {
+        }), (0, Et.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, iu.jsx)("path", {
+        }), (0, Et.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, iu.jsx)("rect", {
+        }), (0, Et.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -525,48 +525,48 @@ export const modules = {
       })
     }
 
-    function eu(ii) {
+    function Br(tt) {
       let {
-        className: ui
-      } = ii;
-      return (0, iu.jsxs)("svg", {
-        className: ui,
+        className: rt
+      } = tt;
+      return (0, Et.jsxs)("svg", {
+        className: rt,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, iu.jsx)("rect", {
+        children: [(0, Et.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, iu.jsx)("rect", {
+        }), (0, Et.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, iu.jsx)("rect", {
+        }), (0, Et.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, iu.jsx)("path", {
+        }), (0, Et.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function Ru(ii) {
+    function kr(tt) {
       let {
-        className: ui
-      } = ii;
-      return (0, iu.jsx)("svg", {
-        className: ui,
+        className: rt
+      } = tt;
+      return (0, Et.jsx)("svg", {
+        className: rt,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, iu.jsx)("path", {
+        children: (0, Et.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -575,12 +575,12 @@ export const modules = {
         })
       })
     }
-    const Wu = {
+    const Sr = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      mu = {
+      Nr = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -590,141 +590,141 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      lu = (0, Gi.memo)((function(ii) {
+      gr = (0, Yt.memo)((function(tt) {
         let {
-          store: ui
-        } = ii;
+          store: rt
+        } = tt;
         const {
-          t: Ui
-        } = (0, Xi.H)(), ei = (0, zi.i)(Ei, ui.roundEnd), Ri = Math.max(0, Math.ceil((0, di.f)(ei.closesAt))), {
-          wire: Wi
-        } = ei, mi = "roundEnd" === Wi[0];
-        if ((0, Yi.d)("FortsStateRoundOver", mi), !mi) return null;
-        const [, li, Gi, Ii, vi, Si, , Pi, Zi, Qi] = Wi, si = function(ii, ui) {
-          let [, , Ui, ei, Ri, , , , , , Wi] = ui;
-          if (!Ui) return "suddenDeathTime" === Wi ? ii("snowballFortsHud:decidedLevel") : "";
-          const mi = ii(Ai[Ui]),
-            li = ii(Ai["Ice" === Ui ? "Snow" : "Ice"]),
-            Gi = "Ice" === Ui ? ei : Ri - ei;
-          switch (Wi) {
+          t: Bt
+        } = (0, it.B)(), kt = (0, ft.g)(pt, rt.roundEnd), St = Math.max(0, Math.ceil((0, Zt.h)(kt.closesAt))), {
+          wire: Nt
+        } = kt, gt = "roundEnd" === Nt[0];
+        if ((0, Kt.b)("FortsStateRoundOver", gt), !gt) return null;
+        const [, Lt, Yt, Dt, dt, xt, , nt, Mt, Wt] = Nt, Xt = function(tt, rt) {
+          let [, , Bt, kt, St, , , , , , Nt] = rt;
+          if (!Bt) return "suddenDeathTime" === Nt ? tt("snowballFortsHud:decidedLevel") : "";
+          const gt = tt(lt[Bt]),
+            Lt = tt(lt["Ice" === Bt ? "Snow" : "Ice"]),
+            Yt = "Ice" === Bt ? kt : St - kt;
+          switch (Nt) {
             case "fort":
-              return ii("snowballFortsHud:decidedFort", {
-                team: mi,
-                loser: li
+              return tt("snowballFortsHud:decidedFort", {
+                team: gt,
+                loser: Lt
               });
             case "ground":
-              return ii("snowballFortsHud:decidedGround", {
-                team: mi,
-                won: Gi,
-                lost: Ri - Gi
+              return tt("snowballFortsHud:decidedGround", {
+                team: gt,
+                won: Yt,
+                lost: St - Yt
               });
             case "suddenDeath":
-              return ii("snowballFortsHud:decidedSuddenDeath", {
-                team: mi
+              return tt("snowballFortsHud:decidedSuddenDeath", {
+                team: gt
               });
             case "suddenDeathTime":
-              return ii("snowballFortsHud:decidedSuddenDeathTime", {
-                team: mi
+              return tt("snowballFortsHud:decidedSuddenDeathTime", {
+                team: gt
               });
             case "teamLeft":
-              return ii("snowballFortsHud:decidedTeamLeft", {
-                team: mi,
-                loser: li
+              return tt("snowballFortsHud:decidedTeamLeft", {
+                team: gt,
+                loser: Lt
               });
             default:
-              return ii("snowballFortsHud:teamWins", {
-                team: mi
+              return tt("snowballFortsHud:teamWins", {
+                team: gt
               })
           }
-        }(Ui, Wi);
-        return (0, iu.jsxs)("div", {
-          className: Di()("FortsRoundEnd", `Result-${li}`, Gi && `Winner-${Gi}`),
-          children: [(0, iu.jsx)("div", {
+        }(Bt, Nt);
+        return (0, Et.jsxs)("div", {
+          className: Ut()("FortsRoundEnd", `Result-${Lt}`, Yt && `Winner-${Yt}`),
+          children: [(0, Et.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, iu.jsx)("div", {
+            children: (0, Et.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, iu.jsx)("span", {
-                children: Ui(Wu[li])
+              children: (0, Et.jsx)("span", {
+                children: Bt(Sr[Lt])
               })
             })
-          }), si && (0, iu.jsx)("div", {
+          }), Xt && (0, Et.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: si
-          }), (0, iu.jsxs)("div", {
+            children: Xt
+          }), (0, Et.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, iu.jsx)(uu, {
+            children: [(0, Et.jsx)(tr, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, iu.jsxs)("div", {
+            }), (0, Et.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, iu.jsx)("i", {
+              children: [(0, Et.jsx)("i", {
                 style: {
-                  width: Ii / vi * 100 + "%"
+                  width: Dt / dt * 100 + "%"
                 }
-              }), (0, iu.jsx)("b", {
+              }), (0, Et.jsx)("b", {
                 style: {
-                  left: Ii / vi * 100 + "%"
+                  left: Dt / dt * 100 + "%"
                 }
               })]
-            }), (0, iu.jsx)(Uu, {
+            }), (0, Et.jsx)(rr, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, iu.jsx)("div", {
+          }), (0, Et.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: Ui("snowballFortsHud:youStats", {
-              freezes: Zi,
-              thaws: Qi
+            children: Bt("snowballFortsHud:youStats", {
+              freezes: Mt,
+              thaws: Wt
             })
-          }), Si.length > 0 && (0, iu.jsx)("div", {
+          }), xt.length > 0 && (0, Et.jsx)("div", {
             className: "FortsAwards",
-            children: Si.map((ii => {
-              let [ui, ei, Ri, Wi] = ii;
-              return (0, iu.jsxs)("div", {
-                className: Di()("FortsAward", `Team-${Wi}`),
-                children: [(0, iu.jsx)("div", {
+            children: xt.map((tt => {
+              let [rt, kt, St, Nt] = tt;
+              return (0, Et.jsxs)("div", {
+                className: Ut()("FortsAward", `Team-${Nt}`),
+                children: [(0, Et.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: Ui(mu[ui].title)
-                }), (0, iu.jsx)("div", {
-                  className: Di()("FortsAwardName", {
-                    Long: ei.length > 14
+                  children: Bt(Nr[rt].title)
+                }), (0, Et.jsx)("div", {
+                  className: Ut()("FortsAwardName", {
+                    Long: kt.length > 14
                   }),
-                  children: ei
-                }), (0, iu.jsx)("div", {
+                  children: kt
+                }), (0, Et.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: Ui(mu[ui].count, {
-                    count: Ri
+                  children: Bt(Nr[rt].count, {
+                    count: St
                   })
                 })]
-              }, ui)
+              }, rt)
             }))
-          }), (0, iu.jsxs)("div", {
+          }), (0, Et.jsxs)("div", {
             className: "FortsNextRound",
-            children: [Ui("snowballFortsHud:toLobby", {
-              seconds: Ri
-            }), Pi && (0, iu.jsx)("b", {
-              children: Ui("snowballFortsHud:nextMap", {
-                map: Pi
+            children: [Bt("snowballFortsHud:toLobby", {
+              seconds: St
+            }), nt && (0, Et.jsx)("b", {
+              children: Bt("snowballFortsHud:nextMap", {
+                map: nt
               })
             })]
           })]
-        }, ei.key)
+        }, kt.key)
       }));
-    var Gu = Ui(22),
-      Iu = Ui(1859);
-    const vu = {
+    var Lr = Bt(13),
+      Yr = Bt(1825);
+    const Dr = {
       gift: {
-        Icon: eu,
+        Icon: Br,
         fill: "Gold"
       },
       crate: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsx)("rect", {
+            children: [(0, Et.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -732,11 +732,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, iu.jsx)("rect", {
+            }), (0, Et.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -745,7 +745,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, iu.jsx)("rect", {
+            }), (0, Et.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -757,34 +757,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsx)("path", {
+            children: [(0, Et.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, iu.jsx)("circle", {
+            }), (0, Et.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -796,27 +796,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsx)("path", {
+            children: [(0, Et.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -828,25 +828,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsxs)("g", {
+            children: [(0, Et.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, iu.jsx)("path", {
+              children: [(0, Et.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, iu.jsx)("path", {
+              }), (0, Et.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, iu.jsx)("ellipse", {
+            }), (0, Et.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -854,19 +854,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, iu.jsx)("circle", {
+            }), (0, Et.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, iu.jsx)("circle", {
+            }), (0, Et.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, iu.jsx)("circle", {
+            }), (0, Et.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -877,45 +877,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsx)("path", {
+            children: [(0, Et.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, iu.jsx)("circle", {
+            }), (0, Et.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, iu.jsx)("circle", {
+            }), (0, Et.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -928,21 +928,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsx)("path", {
+            children: [(0, Et.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -951,27 +951,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: uu,
+        Icon: tr,
         fill: "Ice"
       },
       snowman: {
-        Icon: Uu,
+        Icon: rr,
         fill: "Ice"
       },
       star: {
-        Icon: Ru,
+        Icon: kr,
         fill: "Pine"
       },
       wall: {
-        Icon: function(ii) {
+        Icon: function(tt) {
           let {
-            className: ui
-          } = ii;
-          return (0, iu.jsxs)("svg", {
-            className: ui,
+            className: rt
+          } = tt;
+          return (0, Et.jsxs)("svg", {
+            className: rt,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iu.jsx)("rect", {
+            children: [(0, Et.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -979,7 +979,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, iu.jsx)("path", {
+            }), (0, Et.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -990,709 +990,709 @@ export const modules = {
       }
     };
 
-    function Su(ii) {
+    function dr(tt) {
       let {
-        icon: ui,
-        className: Ui
-      } = ii;
-      if (!ui || !(ui in vu)) return null;
+        icon: rt,
+        className: Bt
+      } = tt;
+      if (!rt || !(rt in Dr)) return null;
       const {
-        Icon: ei,
-        fill: Ri
-      } = vu[ui];
-      return (0, iu.jsx)("div", {
-        className: `FortsBadge Fill-${Ri}${Ui?` ${Ui}`:""}`,
-        children: (0, iu.jsx)(ei, {})
+        Icon: kt,
+        fill: St
+      } = Dr[rt];
+      return (0, Et.jsx)("div", {
+        className: `FortsBadge Fill-${St}${Bt?` ${Bt}`:""}`,
+        children: (0, Et.jsx)(kt, {})
       })
     }
-    const Pu = "snowballFortsIntroShown";
+    const xr = "snowballFortsIntroShown";
 
-    function Du(ii) {
-      var ui;
-      const Ui = (0, zi.i)(Ki, ii.intro),
-        [ei, Ri] = (0, Gi.useState)(null);
-      (0, Gi.useEffect)((() => {
-        var ii;
-        const ui = performance.now();
-        if (Ui.until <= ui) return;
-        const ei = null !== (ii = Oi.i.getItem(Pu)) && void 0 !== ii ? ii : 0;
-        Oi.i.setItem(Pu, ei + 1);
-        const Wi = ei < 3;
-        Ri({
-          view: Ui,
-          card: Wi,
-          until: Wi ? ui + 11e3 : Ui.until,
-          closableAt: ui + 1e3
+    function nr(tt) {
+      var rt;
+      const Bt = (0, ft.g)(Tt, tt.intro),
+        [kt, St] = (0, Yt.useState)(null);
+      (0, Yt.useEffect)((() => {
+        var tt;
+        const rt = performance.now();
+        if (Bt.until <= rt) return;
+        const kt = null !== (tt = Qt.i.getItem(xr)) && void 0 !== tt ? tt : 0;
+        Qt.i.setItem(xr, kt + 1);
+        const Nt = kt < 3;
+        St({
+          view: Bt,
+          card: Nt,
+          until: Nt ? rt + 11e3 : Bt.until,
+          closableAt: rt + 1e3
         })
-      }), [Ui]);
+      }), [Bt]);
       return {
-        shown: function(ii) {
-          const [, ui] = (0, Gi.useState)(0);
-          return (0, Gi.useEffect)((() => {
-            const Ui = ii - performance.now();
-            if (Ui <= 0) return;
-            const ei = window.setTimeout((() => {
-              ui((ii => ii + 1))
-            }), Ui);
+        shown: function(tt) {
+          const [, rt] = (0, Yt.useState)(0);
+          return (0, Yt.useEffect)((() => {
+            const Bt = tt - performance.now();
+            if (Bt <= 0) return;
+            const kt = window.setTimeout((() => {
+              rt((tt => tt + 1))
+            }), Bt);
             return () => {
-              window.clearTimeout(ei)
+              window.clearTimeout(kt)
             }
-          }), [ii]), ii > performance.now()
-        }(null !== (ui = null === ei || void 0 === ei ? void 0 : ei.until) && void 0 !== ui ? ui : 0) ? ei : null,
-        close: (0, Gi.useCallback)((() => {
-          Ri(null)
+          }), [tt]), tt > performance.now()
+        }(null !== (rt = null === kt || void 0 === kt ? void 0 : kt.until) && void 0 !== rt ? rt : 0) ? kt : null,
+        close: (0, Yt.useCallback)((() => {
+          St(null)
         }), [])
       }
     }
 
-    function Zu(ii) {
+    function Ur(tt) {
       let {
-        view: ui
-      } = ii;
+        view: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Xi.H)();
-      return (0, iu.jsxs)(iu.Fragment, {
-        children: [ui.map, ui.isNew && (0, iu.jsx)("span", {
+        t: Bt
+      } = (0, it.B)();
+      return (0, Et.jsxs)(Et.Fragment, {
+        children: [rt.map, rt.isNew && (0, Et.jsx)("span", {
           className: "FortsNewMap",
-          children: Ui("clientGameLobby:new")
-        }), ui.modifier && `${ui.map?" \xb7 ":""}${Ui(bi[ui.modifier].name)}`]
+          children: Bt("clientGameLobby:new")
+        }), rt.modifier && `${rt.map?" \xb7 ":""}${Bt(et[rt.modifier].name)}`]
       })
     }
 
-    function Xu(ii) {
-      var ui, Ui;
+    function Mr(tt) {
+      var rt, Bt;
       let {
-        shown: ei,
-        team: Ri,
-        close: Wi
-      } = ii;
+        shown: kt,
+        team: St,
+        close: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, Xi.H)(), {
-        isTouchScreen: li
-      } = (0, Gu.j)(["isTouchScreen"]), Ii = (0, Iu.v)(), [vi, Si] = (0, Gi.useState)(null), {
-        top: Pi
-      } = (0, Qi.M)(vi), Zi = null !== (ui = null === ei || void 0 === ei ? void 0 : ei.card) && void 0 !== ui && ui;
-      (0, Yi.d)("FortsStateIntro", Zi);
-      const zi = null !== (Ui = null === ei || void 0 === ei ? void 0 : ei.closableAt) && void 0 !== Ui ? Ui : 0;
-      if ((0, Gi.useEffect)((() => {
-          if (!Zi) return;
-          const ii = () => {
-            performance.now() >= zi && Wi()
+        t: gt
+      } = (0, it.B)(), {
+        isTouchScreen: Lt
+      } = (0, Lr.j)(["isTouchScreen"]), Dt = (0, Yr.x)(), [dt, xt] = (0, Yt.useState)(null), {
+        top: nt
+      } = (0, Wt.L)(dt), Mt = null !== (rt = null === kt || void 0 === kt ? void 0 : kt.card) && void 0 !== rt && rt;
+      (0, Kt.b)("FortsStateIntro", Mt);
+      const ft = null !== (Bt = null === kt || void 0 === kt ? void 0 : kt.closableAt) && void 0 !== Bt ? Bt : 0;
+      if ((0, Yt.useEffect)((() => {
+          if (!Mt) return;
+          const tt = () => {
+            performance.now() >= ft && Nt()
           };
-          return window.addEventListener("pointerdown", ii, !0), () => {
-            window.removeEventListener("pointerdown", ii, !0)
+          return window.addEventListener("pointerdown", tt, !0), () => {
+            window.removeEventListener("pointerdown", tt, !0)
           }
-        }), [Zi, zi, Wi]), !Zi || !ei) return null;
-      const di = Boolean(ei.view.map || ei.view.modifier);
-      return (0, iu.jsxs)("div", {
-        ref: Si,
-        className: Di()("FortsIntro", `Team-${Ri}`),
-        style: null === Pi ? void 0 : {
-          top: `max(${Pi}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [Mt, ft, Nt]), !Mt || !kt) return null;
+      const Zt = Boolean(kt.view.map || kt.view.modifier);
+      return (0, Et.jsxs)("div", {
+        ref: xt,
+        className: Ut()("FortsIntro", `Team-${St}`),
+        style: null === nt ? void 0 : {
+          top: `max(${nt}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [di && (0, iu.jsx)("div", {
+        children: [Zt && (0, Et.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, iu.jsx)(Zu, {
-            view: ei.view
+          children: (0, Et.jsx)(Ur, {
+            view: kt.view
           })
-        }), (0, iu.jsx)("div", {
+        }), (0, Et.jsx)("div", {
           className: "FortsIntroLead",
-          children: mi("snowballFortsHud:youreOn")
-        }), (0, iu.jsxs)("div", {
+          children: gt("snowballFortsHud:youreOn")
+        }), (0, Et.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === Ri ? (0, iu.jsx)(uu, {
+          children: ["Ice" === St ? (0, Et.jsx)(tr, {
             className: "FortsIntroCrest"
-          }) : (0, iu.jsx)(Uu, {
+          }) : (0, Et.jsx)(rr, {
             className: "FortsIntroCrest"
-          }), mi(Ai[Ri])]
-        }), (0, iu.jsx)("div", {
+          }), gt(lt[St])]
+        }), (0, Et.jsx)("div", {
           className: "FortsIntroGoal",
-          children: mi("snowballFortsHud:introGoal")
-        }), (0, iu.jsxs)("div", {
+          children: gt("snowballFortsHud:introGoal")
+        }), (0, Et.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, iu.jsx)(zu, {
+          children: [(0, Et.jsx)(Wr, {
             icon: "snowflake",
-            text: mi("snowballFortsHud:stepThrow")
-          }), (0, iu.jsx)(zu, {
+            text: gt("snowballFortsHud:stepThrow")
+          }), (0, Et.jsx)(Wr, {
             icon: "wall",
-            text: mi("snowballFortsHud:stepBuild")
-          }), (0, iu.jsx)(zu, {
+            text: gt("snowballFortsHud:stepBuild")
+          }), (0, Et.jsx)(Wr, {
             icon: "snowman",
-            text: mi("snowballFortsHud:stepThaw")
+            text: gt("snowballFortsHud:stepThaw")
           })]
-        }), !Ii && (0, iu.jsx)("div", {
+        }), !Dt && (0, Et.jsx)("div", {
           className: "FortsIntroClose",
-          children: mi(li ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: gt(Lt ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, ei.view.key)
+      }, kt.view.key)
     }
 
-    function Qu(ii) {
+    function ir(tt) {
       let {
-        shown: ui,
-        team: Ui
-      } = ii;
+        shown: rt,
+        team: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Xi.H)();
-      if (!ui || ui.card) return null;
-      const Ri = Boolean(ui.view.map || ui.view.modifier);
-      return (0, iu.jsxs)("div", {
-        className: Di()("FortsTeamChip", `Team-${Ui}`),
-        children: ["Ice" === Ui ? (0, iu.jsx)(uu, {
+        t: kt
+      } = (0, it.B)();
+      if (!rt || rt.card) return null;
+      const St = Boolean(rt.view.map || rt.view.modifier);
+      return (0, Et.jsxs)("div", {
+        className: Ut()("FortsTeamChip", `Team-${Bt}`),
+        children: ["Ice" === Bt ? (0, Et.jsx)(tr, {
           className: "FortsTeamChipCrest"
-        }) : (0, iu.jsx)(Uu, {
+        }) : (0, Et.jsx)(rr, {
           className: "FortsTeamChipCrest"
-        }), (0, iu.jsx)("b", {
-          children: ei(Ai[Ui])
-        }), Ri && (0, iu.jsx)("span", {
-          children: (0, iu.jsx)(Zu, {
-            view: ui.view
+        }), (0, Et.jsx)("b", {
+          children: kt(lt[Bt])
+        }), St && (0, Et.jsx)("span", {
+          children: (0, Et.jsx)(Ur, {
+            view: rt.view
           })
         })]
-      }, ui.view.key)
+      }, rt.view.key)
     }
 
-    function zu(ii) {
+    function Wr(tt) {
       let {
-        icon: ui,
-        text: Ui
-      } = ii;
-      return (0, iu.jsxs)("div", {
+        icon: rt,
+        text: Bt
+      } = tt;
+      return (0, Et.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, iu.jsx)(Su, {
-          icon: ui,
+        children: [(0, Et.jsx)(dr, {
+          icon: rt,
           className: "FortsStepBadge"
-        }), (0, iu.jsx)("span", {
-          children: Ui
+        }), (0, Et.jsx)("span", {
+          children: Bt
         })]
       })
     }
-    var Yu = Ui(65374),
-      du = Ui(65376);
+    var fr = Bt(65271),
+      Kr = Bt(65275);
 
-    function su(ii) {
+    function Zr(tt) {
       let {
-        store: ui,
-        roundOver: Ui
-      } = ii;
+        store: rt,
+        roundOver: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Xi.H)(), {
-        wire: Ri,
-        startsAt: Wi
-      } = (0, zi.i)(yi, ui.board), [mi, li, , Gi, , Ii] = Ri, vi = Gi > 0;
-      return !mi || Ui && !vi ? null : (0, iu.jsx)(Yu.e, {
-        status: (0, iu.jsx)(du.j, {
-          waiting: vi,
-          waitingFor: Gi,
-          startsAt: Wi,
-          lead: (0, iu.jsxs)(iu.Fragment, {
-            children: [mi, li && (0, iu.jsx)("span", {
+        t: kt
+      } = (0, it.B)(), {
+        wire: St,
+        startsAt: Nt
+      } = (0, ft.g)(Vt, rt.board), [gt, Lt, , Yt, , Dt] = St, dt = Yt > 0;
+      return !gt || Bt && !dt ? null : (0, Et.jsx)(fr.d, {
+        status: (0, Et.jsx)(Kr.h, {
+          waiting: dt,
+          waitingFor: Yt,
+          startsAt: Nt,
+          lead: (0, Et.jsxs)(Et.Fragment, {
+            children: [gt, Lt && (0, Et.jsx)("span", {
               className: "FortsNewMap",
-              children: ei("clientGameLobby:new")
+              children: kt("clientGameLobby:new")
             })]
           }),
-          children: Ii ? (0, iu.jsx)(tu, {
-            prize: Ii
+          children: Dt ? (0, Et.jsx)(Qr, {
+            prize: Dt
           }) : void 0
         }),
         cards: null
       })
     }
 
-    function Ou(ii) {
+    function Xr(tt) {
       let {
-        store: ui
-      } = ii;
+        store: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Xi.H)(), ei = (0, zi.i)(yi, ui.board).wire[4];
-      return 0 === ei.length ? null : (0, iu.jsxs)("div", {
+        t: Bt
+      } = (0, it.B)(), kt = (0, ft.g)(Vt, rt.board).wire[4];
+      return 0 === kt.length ? null : (0, Et.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, iu.jsxs)("div", {
+        children: [(0, Et.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, iu.jsx)(Ru, {
+          children: [(0, Et.jsx)(kr, {
             className: "FortsStarBoardIcon"
-          }), Ui("snowballFortsHud:starBoard")]
-        }), ei.map(((ii, ui) => {
-          let [Ui, ei] = ii;
-          return (0, iu.jsxs)("div", {
+          }), Bt("snowballFortsHud:starBoard")]
+        }), kt.map(((tt, rt) => {
+          let [Bt, kt] = tt;
+          return (0, Et.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, iu.jsx)("b", {
-              children: ui + 1
-            }), (0, iu.jsx)("span", {
-              children: Ui
-            }), (0, iu.jsxs)("em", {
-              children: ["\u2b50 ", ei]
+            children: [(0, Et.jsx)("b", {
+              children: rt + 1
+            }), (0, Et.jsx)("span", {
+              children: Bt
+            }), (0, Et.jsxs)("em", {
+              children: ["\u2b50 ", kt]
             })]
-          }, Ui)
-        })), (0, iu.jsx)("div", {
+          }, Bt)
+        })), (0, Et.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: Ui("snowballFortsHud:starBoardHint")
+          children: Bt("snowballFortsHud:starBoardHint")
         })]
       })
     }
 
-    function tu(ii) {
+    function Qr(tt) {
       let {
-        prize: [ui, Ui]
-      } = ii;
+        prize: [rt, Bt]
+      } = tt;
       const {
-        t: ei
-      } = (0, Xi.H)();
-      return ui >= Ui ? (0, iu.jsxs)("span", {
+        t: kt
+      } = (0, it.B)();
+      return rt >= Bt ? (0, Et.jsxs)("span", {
         className: "FortsPrize FortsPrizeEarned",
-        children: [(0, iu.jsx)(eu, {
+        children: [(0, Et.jsx)(Br, {
           className: "FortsPrizeIcon"
-        }), ei("snowballFortsHud:prizeEarned")]
-      }) : (0, iu.jsxs)("span", {
+        }), kt("snowballFortsHud:prizeEarned")]
+      }) : (0, Et.jsxs)("span", {
         className: "FortsPrize",
-        children: [(0, iu.jsx)(eu, {
+        children: [(0, Et.jsx)(Br, {
           className: "FortsPrizeIcon"
-        }), (0, iu.jsx)("span", {
-          children: ei("snowballFortsHud:prizeGoal", {
-            target: Ui
+        }), (0, Et.jsx)("span", {
+          children: kt("snowballFortsHud:prizeGoal", {
+            target: Bt
           })
-        }), (0, iu.jsxs)("span", {
+        }), (0, Et.jsxs)("span", {
           className: "FortsPrizeProgress",
-          children: [(0, iu.jsx)("span", {
+          children: [(0, Et.jsx)("span", {
             className: "FortsPrizeBar",
-            children: (0, iu.jsx)("span", {
+            children: (0, Et.jsx)("span", {
               className: "FortsPrizeFill",
               style: {
-                width: ui / Ui * 100 + "%"
+                width: rt / Bt * 100 + "%"
               }
             })
-          }), (0, iu.jsxs)("span", {
+          }), (0, Et.jsxs)("span", {
             className: "FortsPrizeCount",
-            children: [ui, "/", Ui]
+            children: [rt, "/", Bt]
           })]
         })]
       })
     }
-    const Tu = {
+    const wr = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function qu(ii) {
+    function hr(tt) {
       let {
-        store: ui
-      } = ii;
+        store: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Xi.H)(), ei = (0, zi.i)(Ni, ui.item), Ri = (0, di.f)(ei.endsAt);
-      if (!ei.item || Ri <= 0) return null;
-      const Wi = li[ei.item];
-      return (0, iu.jsxs)("div", {
-        className: Di()("FortsItemChip", `Item-${ei.item}`),
-        children: [(0, iu.jsx)(Su, {
-          icon: ei.item,
+        t: Bt
+      } = (0, it.B)(), kt = (0, ft.g)(Ct, rt.item), St = (0, Zt.h)(kt.endsAt);
+      if (!kt.item || St <= 0) return null;
+      const Nt = Lt[kt.item];
+      return (0, Et.jsxs)("div", {
+        className: Ut()("FortsItemChip", `Item-${kt.item}`),
+        children: [(0, Et.jsx)(dr, {
+          icon: kt.item,
           className: "FortsItemBadge"
-        }), (0, iu.jsxs)("div", {
+        }), (0, Et.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, iu.jsxs)("div", {
+          children: [(0, Et.jsxs)("div", {
             className: "FortsItemName",
-            children: [Ui(Mi[ei.item]), Wi > 0 && (0, iu.jsx)("span", {
+            children: [Bt(ot[kt.item]), Nt > 0 && (0, Et.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: Wi
-              }, ((ii, ui) => (0, iu.jsx)("i", {
-                className: Di()({
-                  Spent: ui >= ei.charges
+                length: Nt
+              }, ((tt, rt) => (0, Et.jsx)("i", {
+                className: Ut()({
+                  Spent: rt >= kt.charges
                 })
-              }, ui)))
+              }, rt)))
             })]
-          }), (0, iu.jsx)("div", {
+          }), (0, Et.jsx)("div", {
             className: "FortsItemHint",
-            children: Ui(Tu[ei.item])
-          }), (0, iu.jsx)("div", {
+            children: Bt(wr[kt.item])
+          }), (0, Et.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, iu.jsx)("i", {
+            children: (0, Et.jsx)("i", {
               style: {
-                animationDuration: `${ei.ms}ms`,
-                animationDelay: `${Math.round(1e3*Ri-ei.ms)}ms`
+                animationDuration: `${kt.ms}ms`,
+                animationDelay: `${Math.round(1e3*St-kt.ms)}ms`
               }
             })
           })]
         })]
-      }, `${ei.item}${ei.endsAt}`)
+      }, `${kt.item}${kt.endsAt}`)
     }
-    const hu = (0, Gi.forwardRef)((function(ii, ui) {
+    const Or = (0, Yt.forwardRef)((function(tt, rt) {
         let {
-          item: Ui
-        } = ii;
+          item: Bt
+        } = tt;
         const {
-          t: ei
-        } = (0, Xi.H)(), {
-          Icon: Ri,
-          fill: Wi
-        } = vu[Ui && Ui in vu ? Ui : "crate"];
-        return (0, iu.jsxs)("div", {
-          ref: ui,
+          t: kt
+        } = (0, it.B)(), {
+          Icon: St,
+          fill: Nt
+        } = Dr[Bt && Bt in Dr ? Bt : "crate"];
+        return (0, Et.jsxs)("div", {
+          ref: rt,
           className: "FortsMarker Kind-crate",
-          children: [(0, iu.jsx)("div", {
-            className: `FortsCrateBadge Fill-${Wi}`,
-            children: (0, iu.jsx)(Ri, {
+          children: [(0, Et.jsx)("div", {
+            className: `FortsCrateBadge Fill-${Nt}`,
+            children: (0, Et.jsx)(St, {
               className: "FortsMarkerIcon"
             })
-          }), (0, iu.jsx)("span", {
-            children: ei(Ui && Ui in Mi ? Mi[Ui] : "snowballFortsHud:grab")
+          }), (0, Et.jsx)("span", {
+            children: kt(Bt && Bt in ot ? ot[Bt] : "snowballFortsHud:grab")
           })]
         })
       })),
-      gu = "--fortsTopBarBottom",
-      ru = 2 * Math.PI * 15;
+      jr = "--fortsTopBarBottom",
+      Pr = 2 * Math.PI * 15;
 
-    function ku(ii) {
+    function cr(tt) {
       let {
-        store: ui,
-        reticle: Ui,
-        markers: ei
-      } = ii;
-      const Ri = (0, zi.i)(ji, ui.round),
-        Wi = (0, zi.i)(ni, ui.self),
-        mi = (0, zi.i)(Vi, ui.toasts),
-        li = (0, zi.i)(Hi, ui.markers),
-        Gi = (0, zi.i)(fi, ui.frozenBy),
-        Ii = "roundEnd" === (0, zi.i)(Ei, ui.roundEnd).wire[0],
-        vi = "round" === Ri.wire[0] ? Ri.wire[1] : null,
-        Si = Du(ui);
-      return (0, iu.jsxs)(iu.Fragment, {
-        children: [(0, iu.jsx)(fu, {
-          wire: li,
-          markers: ei
-        }), (0, iu.jsx)(Eu, {
-          self: Wi,
-          frozenByName: Gi[0],
-          markers: ei
-        }), (0, iu.jsx)(Hu, {
-          reticle: Ui
-        }), vi && (0, iu.jsx)(Xu, {
-          shown: Si.shown,
-          team: vi,
-          close: Si.close
-        }), (0, iu.jsx)(lu, {
-          store: ui
-        }), (0, iu.jsx)(Nu, {
-          toast: mi.big,
+        store: rt,
+        reticle: Bt,
+        markers: kt
+      } = tt;
+      const St = (0, ft.g)(bt, rt.round),
+        Nt = (0, ft.g)(mt, rt.self),
+        gt = (0, ft.g)(yt, rt.toasts),
+        Lt = (0, ft.g)(Ft, rt.markers),
+        Yt = (0, ft.g)(st, rt.frozenBy),
+        Dt = "roundEnd" === (0, ft.g)(pt, rt.roundEnd).wire[0],
+        dt = "round" === St.wire[0] ? St.wire[1] : null,
+        xt = nr(rt);
+      return (0, Et.jsxs)(Et.Fragment, {
+        children: [(0, Et.jsx)(ar, {
+          wire: Lt,
+          markers: kt
+        }), (0, Et.jsx)(pr, {
+          self: Nt,
+          frozenByName: Yt[0],
+          markers: kt
+        }), (0, Et.jsx)(Fr, {
+          reticle: Bt
+        }), dt && (0, Et.jsx)(Mr, {
+          shown: xt.shown,
+          team: dt,
+          close: xt.close
+        }), (0, Et.jsx)(gr, {
+          store: rt
+        }), (0, Et.jsx)(sr, {
+          toast: gt.big,
           className: "FortsBig"
-        }), !Ii && (0, iu.jsx)(ju, {
-          round: Ri,
-          markers: ei,
-          intro: Si.shown
-        }), !vi && (0, iu.jsx)(su, {
-          store: ui,
-          roundOver: Ii
-        }), !vi && !Ii && (0, iu.jsx)(Ou, {
-          store: ui
-        }), (0, iu.jsxs)(Zi.g, {
-          children: [(0, iu.jsx)(qu, {
-            store: ui
-          }), (0, iu.jsx)(Nu, {
-            toast: mi.plate,
+        }), !Dt && (0, Et.jsx)(br, {
+          round: St,
+          markers: kt,
+          intro: xt.shown
+        }), !dt && (0, Et.jsx)(Zr, {
+          store: rt,
+          roundOver: Dt
+        }), !dt && !Dt && (0, Et.jsx)(Xr, {
+          store: rt
+        }), (0, Et.jsxs)(Mt.i, {
+          children: [(0, Et.jsx)(hr, {
+            store: rt
+          }), (0, Et.jsx)(sr, {
+            toast: gt.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const ju = (0, Gi.memo)((function(ii) {
+    const br = (0, Yt.memo)((function(tt) {
       let {
-        round: ui,
-        markers: Ui,
-        intro: ei
-      } = ii;
+        round: rt,
+        markers: Bt,
+        intro: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Xi.H)(), [Wi, mi] = (0, Gi.useState)(null), {
-        top: li
-      } = (0, Qi.M)(Wi), Ii = "round" === ui.wire[0] ? ui.wire[5] : null;
-      if ((0, Gi.useLayoutEffect)((() => {
-          if (!Wi) return;
-          const ii = Wi.querySelector(".FortsClock"),
-            ui = () => {
-              var ui, ei;
-              const Ri = (null !== ii && void 0 !== ii ? ii : Wi).getBoundingClientRect().bottom;
-              Ui.setTopBarBottom(Ri), Ui.refreshRootFont();
-              const mi = null !== (ui = null === (ei = Wi.offsetParent) || void 0 === ei ? void 0 : ei.getBoundingClientRect().top) && void 0 !== ui ? ui : 0;
-              document.documentElement.style.setProperty(gu, `${Math.ceil(Ri-mi)}px`)
+        t: St
+      } = (0, it.B)(), [Nt, gt] = (0, Yt.useState)(null), {
+        top: Lt
+      } = (0, Wt.L)(Nt), Dt = "round" === rt.wire[0] ? rt.wire[5] : null;
+      if ((0, Yt.useLayoutEffect)((() => {
+          if (!Nt) return;
+          const tt = Nt.querySelector(".FortsClock"),
+            rt = () => {
+              var rt, kt;
+              const St = (null !== tt && void 0 !== tt ? tt : Nt).getBoundingClientRect().bottom;
+              Bt.setTopBarBottom(St), Bt.refreshRootFont();
+              const gt = null !== (rt = null === (kt = Nt.offsetParent) || void 0 === kt ? void 0 : kt.getBoundingClientRect().top) && void 0 !== rt ? rt : 0;
+              document.documentElement.style.setProperty(jr, `${Math.ceil(St-gt)}px`)
             };
-          ui();
-          const ei = new ResizeObserver(ui);
-          return ei.observe(Wi), null === ii || void 0 === ii || ii.addEventListener("transitionend", ui), ii && ei.observe(ii), () => {
-            ei.disconnect(), null === ii || void 0 === ii || ii.removeEventListener("transitionend", ui), Ui.setTopBarBottom(0), document.documentElement.style.removeProperty(gu)
+          rt();
+          const kt = new ResizeObserver(rt);
+          return kt.observe(Nt), null === tt || void 0 === tt || tt.addEventListener("transitionend", rt), tt && kt.observe(tt), () => {
+            kt.disconnect(), null === tt || void 0 === tt || tt.removeEventListener("transitionend", rt), Bt.setTopBarBottom(0), document.documentElement.style.removeProperty(jr)
           }
-        }), [Wi, li, Ii, Ui]), "round" !== ui.wire[0]) return null;
-      const [, vi, Si, Pi, , Zi] = ui.wire, zi = Si / Pi * 100;
-      return (0, iu.jsxs)("div", {
-        ref: mi,
-        className: Di()("FortsTopBar", `You-${vi}`, `Phase-${Zi}`),
-        style: null === li ? void 0 : {
-          top: li
+        }), [Nt, Lt, Dt, Bt]), "round" !== rt.wire[0]) return null;
+      const [, dt, xt, nt, , Mt] = rt.wire, ft = xt / nt * 100;
+      return (0, Et.jsxs)("div", {
+        ref: gt,
+        className: Ut()("FortsTopBar", `You-${dt}`, `Phase-${Mt}`),
+        style: null === Lt ? void 0 : {
+          top: Lt
         },
-        children: [(0, iu.jsxs)("div", {
+        children: [(0, Et.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, iu.jsx)(uu, {
+          children: [(0, Et.jsx)(tr, {
             className: "FortsCrestIcon"
-          }), (0, iu.jsx)("span", {
-            children: Ri("snowballFortsHud:ice")
-          }), "Ice" === vi && (0, iu.jsx)("em", {
-            children: Ri("snowballFortsHud:you")
+          }), (0, Et.jsx)("span", {
+            children: St("snowballFortsHud:ice")
+          }), "Ice" === dt && (0, Et.jsx)("em", {
+            children: St("snowballFortsHud:you")
           })]
-        }), (0, iu.jsx)(nu, {
+        }), (0, Et.jsx)(mr, {
           team: "Ice",
-          rows: Si,
-          leading: 2 * Si > Pi,
-          move: ui.move
-        }), (0, iu.jsxs)("div", {
+          rows: xt,
+          leading: 2 * xt > nt,
+          move: rt.move
+        }), (0, Et.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, iu.jsx)("div", {
+          children: [(0, Et.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${zi}%`
+              width: `${ft}%`
             }
-          }), (0, iu.jsx)("div", {
+          }), (0, Et.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${zi}%`
+              left: `${ft}%`
             }
-          }, Si)]
-        }), (0, iu.jsx)(nu, {
+          }, xt)]
+        }), (0, Et.jsx)(mr, {
           team: "Snow",
-          rows: Pi - Si,
-          leading: 2 * Si < Pi,
-          move: ui.move
-        }), (0, iu.jsxs)("div", {
+          rows: nt - xt,
+          leading: 2 * xt < nt,
+          move: rt.move
+        }), (0, Et.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, iu.jsx)(Uu, {
+          children: [(0, Et.jsx)(rr, {
             className: "FortsCrestIcon"
-          }), (0, iu.jsx)("span", {
-            children: Ri("snowballFortsHud:snow")
-          }), "Snow" === vi && (0, iu.jsx)("em", {
-            children: Ri("snowballFortsHud:you")
+          }), (0, Et.jsx)("span", {
+            children: St("snowballFortsHud:snow")
+          }), "Snow" === dt && (0, Et.jsx)("em", {
+            children: St("snowballFortsHud:you")
           })]
-        }), (0, iu.jsx)(Vu, {
-          round: ui
-        }), (0, iu.jsx)(Qu, {
-          shown: ei,
-          team: vi
+        }), (0, Et.jsx)(yr, {
+          round: rt
+        }), (0, Et.jsx)(ir, {
+          shown: kt,
+          team: dt
         })]
       })
     }));
 
-    function nu(ii) {
-      var ui, Ui;
+    function mr(tt) {
+      var rt, Bt;
       let {
-        team: ei,
-        rows: Ri,
-        leading: Wi,
-        move: mi
-      } = ii;
-      const li = (null === mi || void 0 === mi ? void 0 : mi.gainer) === ei ? mi : null,
-        [Ii, vi] = (0, Gi.useState)(null !== (ui = null === li || void 0 === li ? void 0 : li.key) && void 0 !== ui ? ui : 0),
-        Si = null !== li && li.key !== Ii;
-      return (0, iu.jsxs)("div", {
-        className: Di()("FortsRowsHeld", ei, {
-          Leading: Wi
+        team: kt,
+        rows: St,
+        leading: Nt,
+        move: gt
+      } = tt;
+      const Lt = (null === gt || void 0 === gt ? void 0 : gt.gainer) === kt ? gt : null,
+        [Dt, dt] = (0, Yt.useState)(null !== (rt = null === Lt || void 0 === Lt ? void 0 : Lt.key) && void 0 !== rt ? rt : 0),
+        xt = null !== Lt && Lt.key !== Dt;
+      return (0, Et.jsxs)("div", {
+        className: Ut()("FortsRowsHeld", kt, {
+          Leading: Nt
         }),
-        children: [(0, iu.jsx)("b", {
-          className: Di()({
-            Gained: Si
+        children: [(0, Et.jsx)("b", {
+          className: Ut()({
+            Gained: xt
           }),
-          children: Ri
-        }, `rows${null!==(Ui=null===li||void 0===li?void 0:li.key)&&void 0!==Ui?Ui:0}`), Si && (0, iu.jsxs)("span", {
+          children: St
+        }, `rows${null!==(Bt=null===Lt||void 0===Lt?void 0:Lt.key)&&void 0!==Bt?Bt:0}`), xt && (0, Et.jsxs)("span", {
           className: "FortsRowsGain",
           onAnimationEnd: () => {
-            vi(li.key)
+            dt(Lt.key)
           },
-          children: ["+", li.rows]
-        }, `gain${li.key}`)]
+          children: ["+", Lt.rows]
+        }, `gain${Lt.key}`)]
       })
     }
 
-    function Vu(ii) {
+    function yr(tt) {
       let {
-        round: ui
-      } = ii;
+        round: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Xi.H)(), ei = Math.max(0, Math.ceil((0, di.f)(ui.endsAt)));
-      if ("round" !== ui.wire[0]) return null;
-      const Ri = ui.wire[5],
-        Wi = "starting" === Ri ? Math.ceil(ui.wire[4] / 1e3) : ei,
-        mi = "starting" !== Ri && ei <= 10;
-      return (0, iu.jsxs)("div", {
-        className: Di()("FortsClock", {
-          Urgent: mi
+        t: Bt
+      } = (0, it.B)(), kt = Math.max(0, Math.ceil((0, Zt.h)(rt.endsAt)));
+      if ("round" !== rt.wire[0]) return null;
+      const St = rt.wire[5],
+        Nt = "starting" === St ? Math.ceil(rt.wire[4] / 1e3) : kt,
+        gt = "starting" !== St && kt <= 10;
+      return (0, Et.jsxs)("div", {
+        className: Ut()("FortsClock", {
+          Urgent: gt
         }),
-        children: ["blizzard" === Ri && (0, iu.jsx)("span", {
+        children: ["blizzard" === St && (0, Et.jsx)("span", {
           className: "FortsClockTag",
-          children: Ui("snowballFortsHud:blizzard")
-        }), "suddenDeath" === Ri && (0, iu.jsx)("span", {
+          children: Bt("snowballFortsHud:blizzard")
+        }), "suddenDeath" === St && (0, Et.jsx)("span", {
           className: "FortsClockTag",
-          children: Ui("snowballFortsHud:suddenDeath")
-        }), (0, iu.jsxs)("span", {
+          children: Bt("snowballFortsHud:suddenDeath")
+        }), (0, Et.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(Wi / 60), ":", String(Wi % 60).padStart(2, "0")]
-        }, mi ? Wi : "time")]
+          children: [Math.floor(Nt / 60), ":", String(Nt % 60).padStart(2, "0")]
+        }, gt ? Nt : "time")]
       })
     }
-    const Hu = (0, Gi.memo)((function(ii) {
+    const Fr = (0, Yt.memo)((function(tt) {
       let {
-        reticle: ui
-      } = ii;
-      return (0, iu.jsxs)("div", {
+        reticle: rt
+      } = tt;
+      return (0, Et.jsxs)("div", {
         className: "FortsReticle",
-        ref: ui.bindElement,
-        children: [(0, iu.jsxs)("svg", {
+        ref: rt.bindElement,
+        children: [(0, Et.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, iu.jsx)("circle", {
+          children: [(0, Et.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, iu.jsx)("circle", {
+          }), (0, Et.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: ru
+              strokeDasharray: Pr
             }
-          }), (0, iu.jsx)("circle", {
+          }), (0, Et.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, iu.jsx)("path", {
+          }), (0, Et.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, iu.jsx)(uu, {
+        }), (0, Et.jsx)(tr, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function Eu(ii) {
+    function pr(tt) {
       let {
-        self: ui,
-        frozenByName: Ui,
-        markers: ei
-      } = ii;
+        self: rt,
+        frozenByName: Bt,
+        markers: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Xi.H)(), Wi = (0, di.f)(ui.frozenEndsAt), mi = 0 !== ui.frozenEndsAt && Wi > 0, li = (0, di.f)(ui.protectedEndsAt) > 0 && 0 !== ui.protectedEndsAt;
-      return (0, Yi.d)("FortsStateFrozen", mi), mi ? (0, iu.jsxs)("div", {
-        className: Di()("FortsFrozen", {
-          Thawing: ui.thawing
+        t: St
+      } = (0, it.B)(), Nt = (0, Zt.h)(rt.frozenEndsAt), gt = 0 !== rt.frozenEndsAt && Nt > 0, Lt = (0, Zt.h)(rt.protectedEndsAt) > 0 && 0 !== rt.protectedEndsAt;
+      return (0, Kt.b)("FortsStateFrozen", gt), gt ? (0, Et.jsxs)("div", {
+        className: Ut()("FortsFrozen", {
+          Thawing: rt.thawing
         }),
-        children: [(0, iu.jsx)("div", {
+        children: [(0, Et.jsx)("div", {
           className: "FortsFrost"
-        }), (0, iu.jsxs)("div", {
+        }), (0, Et.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, iu.jsxs)("div", {
+          children: [(0, Et.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, iu.jsx)(uu, {
+            children: [(0, Et.jsx)(tr, {
               className: "FortsFrozenIcon"
-            }), Ri("snowballFortsHud:frozen")]
-          }), Ui && (0, iu.jsxs)("div", {
+            }), St("snowballFortsHud:frozen")]
+          }), Bt && (0, Et.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, iu.jsx)("span", {
+            children: [(0, Et.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: ei.bindArrow,
+              ref: kt.bindArrow,
               children: "\u25b2"
-            }), Ri("snowballFortsHud:frozenBy", {
-              name: Ci(Ui)
+            }), St("snowballFortsHud:frozenBy", {
+              name: Rt(Bt)
             })]
-          }), (0, iu.jsxs)("div", {
+          }), (0, Et.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, iu.jsx)("div", {
+            children: [(0, Et.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, iu.jsx)("i", {
+              children: (0, Et.jsx)("i", {
                 style: {
-                  animationDuration: `${ui.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*Wi-ui.frozenMs)}ms`
+                  animationDuration: `${rt.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*Nt-rt.frozenMs)}ms`
                 }
-              }, ui.frozenEndsAt)
-            }), (0, iu.jsx)("b", {
+              }, rt.frozenEndsAt)
+            }), (0, Et.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(Wi)
+              children: Math.ceil(Nt)
             })]
-          }), (0, iu.jsx)("div", {
+          }), (0, Et.jsx)("div", {
             className: "FortsFrozenHint",
-            children: ui.thawing ? Ri("snowballFortsHud:thawing") : Ri("snowballFortsHud:friendCanThawFaster")
+            children: rt.thawing ? St("snowballFortsHud:thawing") : St("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : li ? (0, iu.jsx)("div", {
+      }) : Lt ? (0, Et.jsx)("div", {
         className: "FortsSafe",
-        children: Ri("snowballFortsHud:safe")
+        children: St("snowballFortsHud:safe")
       }) : null
     }
-    const fu = (0, Gi.memo)((function(ii) {
+    const ar = (0, Yt.memo)((function(tt) {
       let {
-        wire: ui,
-        markers: Ui
-      } = ii;
+        wire: rt,
+        markers: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Xi.H)();
-      return (0, iu.jsxs)("div", {
-        ref: Ui.bindRoot,
+        t: kt
+      } = (0, it.B)();
+      return (0, Et.jsxs)("div", {
+        ref: Bt.bindRoot,
         className: "FortsMarkers",
-        children: [(0, iu.jsxs)("div", {
-          ref: Ui.bindThawBar,
+        children: [(0, Et.jsxs)("div", {
+          ref: Bt.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, iu.jsx)("span", {
-            children: ei("snowballFortsHud:thawingFriend")
-          }), (0, iu.jsx)("div", {
+          children: [(0, Et.jsx)("span", {
+            children: kt("snowballFortsHud:thawingFriend")
+          }), (0, Et.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, iu.jsx)("div", {
+            children: (0, Et.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, iu.jsx)("b", {
+          }), (0, Et.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, iu.jsx)("svg", {
+        }), (0, Et.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: ui.map(((ii, ui) => {
-            let [ei] = ii;
-            return "frozenFriend" === ei ? (0, iu.jsxs)("g", {
-              ref: Ui.bindRing(ui),
-              children: [(0, iu.jsx)("path", {
+          children: rt.map(((tt, rt) => {
+            let [kt] = tt;
+            return "frozenFriend" === kt ? (0, Et.jsxs)("g", {
+              ref: Bt.bindRing(rt),
+              children: [(0, Et.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, iu.jsx)("path", {
+              }), (0, Et.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${ei}${ui}`) : null
+            }, `${kt}${rt}`) : null
           }))
-        }), ui.map(((ii, ui) => {
-          let [Ri, , , , , , Wi] = ii;
-          return "crate" === Ri ? (0, iu.jsx)(hu, {
-            ref: Ui.bindMarker(ui),
-            item: null !== Wi && void 0 !== Wi ? Wi : ""
-          }, `${Ri}${ui}`) : "present" === Ri ? (0, iu.jsxs)("div", {
-            ref: Ui.bindMarker(ui),
+        }), rt.map(((tt, rt) => {
+          let [St, , , , , , Nt] = tt;
+          return "crate" === St ? (0, Et.jsx)(Or, {
+            ref: Bt.bindMarker(rt),
+            item: null !== Nt && void 0 !== Nt ? Nt : ""
+          }, `${St}${rt}`) : "present" === St ? (0, Et.jsxs)("div", {
+            ref: Bt.bindMarker(rt),
             className: "FortsMarker Kind-present",
-            children: [(0, iu.jsx)(eu, {
+            children: [(0, Et.jsx)(Br, {
               className: "FortsMarkerIcon"
-            }), (0, iu.jsx)("span", {
-              children: ei("snowballFortsHud:grab")
+            }), (0, Et.jsx)("span", {
+              children: kt("snowballFortsHud:grab")
             })]
-          }, `${Ri}${ui}`) : (0, iu.jsxs)("div", {
-            ref: Ui.bindMarker(ui),
+          }, `${St}${rt}`) : (0, Et.jsxs)("div", {
+            ref: Bt.bindMarker(rt),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, iu.jsxs)("div", {
+            children: [(0, Et.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, iu.jsx)(uu, {
+              children: [(0, Et.jsx)(tr, {
                 className: "FortsMarkerIcon"
-              }), (0, iu.jsx)("svg", {
+              }), (0, Et.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, iu.jsx)("circle", {
+                children: (0, Et.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1700,144 +1700,144 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, iu.jsx)("span", {
+            }), (0, Et.jsx)("span", {
               className: "FortsThawOut",
-              children: ei("snowballFortsHud:thaw")
-            }), (0, iu.jsx)("span", {
+              children: kt("snowballFortsHud:thaw")
+            }), (0, Et.jsx)("span", {
               className: "FortsThawBlocked",
-              children: ei("snowballFortsHud:thawBlocked")
-            }), (0, iu.jsxs)("span", {
+              children: kt("snowballFortsHud:thawBlocked")
+            }), (0, Et.jsxs)("span", {
               className: "FortsThawIn",
-              children: [ei("snowballFortsHud:thawStay"), " ", (0, iu.jsx)("b", {
+              children: [kt("snowballFortsHud:thawStay"), " ", (0, Et.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${Ri}${ui}`)
+          }, `${St}${rt}`)
         }))]
       })
     }));
 
-    function Nu(ii) {
+    function sr(tt) {
       let {
-        toast: ui,
-        className: Ui
-      } = ii;
+        toast: rt,
+        className: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Xi.H)(), Ri = function(ii) {
-        const [, ui] = (0, Gi.useState)(0);
-        (0, Gi.useEffect)((() => {
-          if (!ii) return;
-          const Ui = [ii.until, ii.until + Ti].map((ii => window.setTimeout((() => {
-            ui((ii => ii + 1))
-          }), Math.max(0, ii - performance.now()))));
+        t: kt
+      } = (0, it.B)(), St = function(tt) {
+        const [, rt] = (0, Yt.useState)(0);
+        (0, Yt.useEffect)((() => {
+          if (!tt) return;
+          const Bt = [tt.until, tt.until + ht].map((tt => window.setTimeout((() => {
+            rt((tt => tt + 1))
+          }), Math.max(0, tt - performance.now()))));
           return () => {
-            for (const ii of Ui) window.clearTimeout(ii)
+            for (const tt of Bt) window.clearTimeout(tt)
           }
-        }), [ii]);
-        const Ui = performance.now();
-        if (!ii || Ui >= ii.until + Ti) return "hidden";
-        return Ui >= ii.until ? "leaving" : "shown"
-      }(ui);
-      if ("hidden" === Ri || !ui) return null;
-      const [, Wi, mi, , li] = ui.wire, {
-        title: Ii,
-        detail: vi
-      } = function(ii, ui) {
-        switch (ui[0]) {
+        }), [tt]);
+        const Bt = performance.now();
+        if (!tt || Bt >= tt.until + ht) return "hidden";
+        return Bt >= tt.until ? "leaving" : "shown"
+      }(rt);
+      if ("hidden" === St || !rt) return null;
+      const [, Nt, gt, , Lt] = rt.wire, {
+        title: Dt,
+        detail: dt
+      } = function(tt, rt) {
+        switch (rt[0]) {
           case "countdown":
             return {
-              title: String(ui[1]), detail: ""
+              title: String(rt[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: ii(Ji[ui[1]].title), detail: ii("snowballFortsHud:toastMomentSoon", {
-                seconds: ui[2]
+              title: tt(Ht[rt[1]].title), detail: tt("snowballFortsHud:toastMomentSoon", {
+                seconds: rt[2]
               })
             };
           case "moment":
             return {
-              title: ii(Ji[ui[1]].title), detail: ii(Ji[ui[1]].detail)
+              title: tt(Ht[rt[1]].title), detail: tt(Ht[rt[1]].detail)
             };
           case "modifier": {
-            const Ui = bi[ui[1]];
+            const Bt = et[rt[1]];
             return {
-              title: ii("snowballFortsHud:toastModifier", {
-                name: ii(Ui.name)
+              title: tt("snowballFortsHud:toastModifier", {
+                name: tt(Bt.name)
               }),
-              detail: ii(Ui.detail)
+              detail: tt(Bt.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: ii("streakLost" === ui[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: ii("snowballFortsHud:toastStreakEnded", {
-                by: Ci(ui[1]),
-                name: Ci(ui[2]),
-                rows: ui[3]
+              title: tt("streakLost" === rt[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: tt("snowballFortsHud:toastStreakEnded", {
+                by: Rt(rt[1]),
+                name: Rt(rt[2]),
+                rows: rt[3]
               })
             };
           case "streakYou":
             return {
-              title: ii("snowballFortsHud:toastStreakYou", {
-                count: ui[1]
-              }), detail: ii("snowballFortsHud:toastStreakYouDetail")
+              title: tt("snowballFortsHud:toastStreakYou", {
+                count: rt[1]
+              }), detail: tt("snowballFortsHud:toastStreakYouDetail")
             };
           case "crateDrop":
             return {
-              title: ui[1] ? ii("snowballFortsHud:toastCrateFor", {
-                team: ii(Ai[ui[1]])
-              }) : ii("snowballFortsHud:toastCrateDrop"), detail: ii(ui[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: rt[1] ? tt("snowballFortsHud:toastCrateFor", {
+                team: tt(lt[rt[1]])
+              }) : tt("snowballFortsHud:toastCrateDrop"), detail: tt(rt[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: ii("snowballFortsHud:toastAlreadyHaveItem", {
-                item: ii(Mi[ui[1]])
-              }), detail: ii("snowballFortsHud:toastLeaveForTeammate")
+              title: tt("snowballFortsHud:toastAlreadyHaveItem", {
+                item: tt(ot[rt[1]])
+              }), detail: tt("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: ii(Bi[ui[0]], {
-                item: ii(Mi[ui[1]])
+              title: tt(It[rt[0]], {
+                item: tt(ot[rt[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: ii("snowballFortsHud:toastEnemyHasItem", {
-                name: Ci(ui[1]),
-                item: ii(Mi[ui[2]])
-              }), detail: ii("snowballFortsHud:toastFreezeBeforeUse")
+              title: tt("snowballFortsHud:toastEnemyHasItem", {
+                name: Rt(rt[1]),
+                item: tt(ot[rt[2]])
+              }), detail: tt("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === ui[1] ? ii("snowballFortsHud:toastMistletoeThawedOne") : ii("snowballFortsHud:toastMistletoeThawedMany", {
-                count: ui[1]
-              }), detail: ii("snowballFortsHud:toastTeamwork")
+              title: 1 === rt[1] ? tt("snowballFortsHud:toastMistletoeThawedOne") : tt("snowballFortsHud:toastMistletoeThawedMany", {
+                count: rt[1]
+              }), detail: tt("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return ui[2] ? {
-              title: ii("snowballFortsHud:toastPresentForYou"),
-              detail: ii("snowballFortsHud:toastPresentGrab", {
-                rows: ui[3]
+            return rt[2] ? {
+              title: tt("snowballFortsHud:toastPresentForYou"),
+              detail: tt("snowballFortsHud:toastPresentGrab", {
+                rows: rt[3]
               })
             } : {
-              title: ii("snowballFortsHud:toastPresentFor", {
-                team: ii(Ai[ui[1]])
+              title: tt("snowballFortsHud:toastPresentFor", {
+                team: tt(lt[rt[1]])
               }),
-              detail: ii("snowballFortsHud:toastPresentHeadStart")
+              detail: tt("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: ii("snowballFortsHud:toastGotPresent"), detail: ii("snowballFortsHud:toastPresentMoves", {
-                rows: ui[1]
+              title: tt("snowballFortsHud:toastGotPresent"), detail: tt("snowballFortsHud:toastPresentMoves", {
+                rows: rt[1]
               })
             };
           case "almostThere":
             return {
-              title: ii("snowballFortsHud:toastAlmostThere"), detail: ii("snowballFortsHud:toastPushInto", {
-                team: ii(Ai[ui[1]])
+              title: tt("snowballFortsHud:toastAlmostThere"), detail: tt("snowballFortsHud:toastPushInto", {
+                team: tt(lt[rt[1]])
               })
             };
           case "thawedYou":
@@ -1845,361 +1845,361 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [Ui, ei] = Li[ui[0]];
+            const [Bt, kt] = Gt[rt[0]];
             return {
-              title: ii(Ui, {
-                name: Ci(ui[1])
+              title: tt(Bt, {
+                name: Rt(rt[1])
               }),
-              detail: ii(ei)
+              detail: tt(kt)
             }
           }
           default: {
-            const [Ui, ei] = wi[ui[0]];
+            const [Bt, kt] = vt[rt[0]];
             return {
-              title: ii(Ui),
-              detail: ei ? ii(ei) : ""
+              title: tt(Bt),
+              detail: kt ? tt(kt) : ""
             }
           }
         }
-      }(ei, Wi), Si = (0, iu.jsxs)("div", {
-        className: Di()(Ui, `Tone-${mi}`, {
-          Leaving: "leaving" === Ri,
-          HasIcon: !!li
+      }(kt, Nt), xt = (0, Et.jsxs)("div", {
+        className: Ut()(Bt, `Tone-${gt}`, {
+          Leaving: "leaving" === St,
+          HasIcon: !!Lt
         }),
-        children: [(0, iu.jsx)(Su, {
-          icon: li,
-          className: `${Ui}Badge`
-        }), (0, iu.jsxs)("div", {
-          className: `${Ui}Text`,
-          children: [(0, iu.jsx)("div", {
-            className: `${Ui}Title`,
-            children: Ii
-          }), vi && (0, iu.jsx)("div", {
-            className: `${Ui}Detail`,
-            children: vi
+        children: [(0, Et.jsx)(dr, {
+          icon: Lt,
+          className: `${Bt}Badge`
+        }), (0, Et.jsxs)("div", {
+          className: `${Bt}Text`,
+          children: [(0, Et.jsx)("div", {
+            className: `${Bt}Title`,
+            children: Dt
+          }), dt && (0, Et.jsx)("div", {
+            className: `${Bt}Detail`,
+            children: dt
           })]
         })]
-      }, ui.key);
-      return "FortsPlate" === Ui ? (0, iu.jsx)("div", {
-        className: Di()("FortsPlateWrap", {
-          Leaving: "leaving" === Ri
+      }, rt.key);
+      return "FortsPlate" === Bt ? (0, Et.jsx)("div", {
+        className: Ut()("FortsPlateWrap", {
+          Leaving: "leaving" === St
         }),
-        children: Si
-      }, ui.key) : Si
+        children: xt
+      }, rt.key) : xt
     }
-    var yu = Ui(65478),
-      Ku = Ui(65732);
-    const cu = {
+    var Cr = Bt(65358),
+      Vr = Bt(65587);
+    const Tr = {
       frozenFriend: 0,
       crate: 1,
       present: 2
     };
-    class ou {
-      constructor(ii, ui, Ui) {
-        this.api = ii, this.localPlayerId = ui, this.store = Ui, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class ur {
+      constructor(tt, rt, Bt) {
+        this.api = tt, this.localPlayerId = rt, this.store = Bt, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = Fu(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = ii => {
-          this.bar = ii ? {
-            root: ii,
-            fill: ii.querySelector(".FortsThawBarFill"),
-            seconds: ii.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = Jr(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = tt => {
+          this.bar = tt ? {
+            root: tt,
+            fill: tt.querySelector(".FortsThawBarFill"),
+            seconds: tt.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = ii => {
-          this.root = ii, this.shownSelfFrozen = !1
-        }, this.bindArrow = ii => {
-          this.arrow = ii, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.vY = () => {
+        }, this.bindRoot = tt => {
+          this.root = tt, this.shownSelfFrozen = !1
+        }, this.bindArrow = tt => {
+          this.arrow = tt, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.jK = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = Fu()
-        }, window.addEventListener("resize", this.vY)
+          }, this.rootFontPx = Jr()
+        }, window.addEventListener("resize", this.jK)
       }
-      bindMarker(ii) {
-        let ui = this.refs.get(ii);
-        return ui || (ui = ui => {
-          this.shownFlags.delete(ii), this.shownEdgeDeg.delete(ii), ui ? this.markers.set(ii, {
-            marker: ui,
-            meter: ui.querySelector(".FortsThawMeterFill"),
-            seconds: ui.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(ii)
-        }, this.refs.set(ii, ui)), ui
+      bindMarker(tt) {
+        let rt = this.refs.get(tt);
+        return rt || (rt = rt => {
+          this.shownFlags.delete(tt), this.shownEdgeDeg.delete(tt), rt ? this.markers.set(tt, {
+            marker: rt,
+            meter: rt.querySelector(".FortsThawMeterFill"),
+            seconds: rt.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(tt)
+        }, this.refs.set(tt, rt)), rt
       }
-      bindRing(ii) {
-        let ui = this.ringRefs.get(ii);
-        return ui || (ui = ui => {
-          ui ? this.rings.set(ii, {
-            group: ui,
-            paths: [...ui.querySelectorAll("path")]
-          }) : this.rings.delete(ii)
-        }, this.ringRefs.set(ii, ui)), ui
+      bindRing(tt) {
+        let rt = this.ringRefs.get(tt);
+        return rt || (rt = rt => {
+          rt ? this.rings.set(tt, {
+            group: rt,
+            paths: [...rt.querySelectorAll("path")]
+          }) : this.rings.delete(tt)
+        }, this.ringRefs.set(tt, rt)), rt
       }
-      setTopBarBottom(ii) {
-        this.topBarBottom = ii
+      setTopBarBottom(tt) {
+        this.topBarBottom = tt
       }
       refreshRootFont() {
-        this.rootFontPx = Fu()
+        this.rootFontPx = Jr()
       }
-      frame(ii) {
-        const ui = (50 - ii.screenBandPct.y) / 100 * this.viewport.height,
-          Ui = {
+      frame(tt) {
+        const rt = (50 - tt.screenBandPct.y) / 100 * this.viewport.height,
+          Bt = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + ui
+            bottom: 22 + rt
           },
-          ei = this.api.checkValid(this.localPlayerId) ? this.api.bY(this.localPlayerId) : null,
-          Ri = performance.now(),
-          mi = this.store.self.frozenEndsAt > Ri;
-        this.root && mi !== this.shownSelfFrozen && (this.shownSelfFrozen = mi, this.root.classList.toggle("SelfFrozen", mi)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((ii => {
-          let [ui] = ii;
-          return "frozenFriend" === ui
+          kt = this.api.checkValid(this.localPlayerId) ? this.api.wZ(this.localPlayerId) : null,
+          St = performance.now(),
+          gt = this.store.self.frozenEndsAt > St;
+        this.root && gt !== this.shownSelfFrozen && (this.shownSelfFrozen = gt, this.root.classList.toggle("SelfFrozen", gt)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((tt => {
+          let [rt] = tt;
+          return "frozenFriend" === rt
         })).length));
-        let li = -1;
+        let Lt = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const Gi = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          Ii = this.store.markers.map(((ii, ui) => ui)).sort(((ii, ui) => {
-            var Ui, ei;
-            return (null !== (Ui = cu[this.store.markers[ii][0]]) && void 0 !== Ui ? Ui : 9) - (null !== (ei = cu[this.store.markers[ui][0]]) && void 0 !== ei ? ei : 9)
+        const Yt = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          Dt = this.store.markers.map(((tt, rt) => rt)).sort(((tt, rt) => {
+            var Bt, kt;
+            return (null !== (Bt = Tr[this.store.markers[tt][0]]) && void 0 !== Bt ? Bt : 9) - (null !== (kt = Tr[this.store.markers[rt][0]]) && void 0 !== kt ? kt : 9)
           }));
-        for (const vi of Ii) {
-          const [ui, Ii, Si, Pi, Di, Zi] = this.store.markers[vi], Xi = this.markers.get(vi);
-          if (!Xi) continue;
-          this.target[0] = Ii, this.target[1] = Si + 3.3, this.target[2] = Pi;
-          const Qi = ii.projectWorldPosToViewport(this.target),
-            zi = null !== Qi && void 0 !== Qi ? Qi : ii.projectWorldPosToScreenPos(this.target),
-            Yi = (0, Ku.c)({
-              x: zi.x,
-              y: zi.y,
-              text: Qi
-            }, Ui, this.viewport),
-            di = !Qi || Yi.x !== zi.x || Yi.y !== zi.y;
-          if (di && this.touch && Yi.y > 55 && (Yi.x = Math.min(Yi.x, 78)), di) {
-            this.spreadOnEdge(Yi);
-            const ii = Math.round(180 * Math.atan2((Yi.y - 50) / 100 * this.viewport.height, (Yi.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(vi) !== ii && (this.shownEdgeDeg.set(vi, ii), Xi.marker.style.setProperty("--edgeDeg", 5 * ii + "deg"))
+        for (const dt of Dt) {
+          const [rt, Dt, xt, nt, Ut, Mt] = this.store.markers[dt], it = this.markers.get(dt);
+          if (!it) continue;
+          this.target[0] = Dt, this.target[1] = xt + 3.3, this.target[2] = nt;
+          const Wt = tt.projectWorldPosToViewport(this.target),
+            ft = null !== Wt && void 0 !== Wt ? Wt : tt.projectWorldPosToScreenPos(this.target),
+            Kt = (0, Vr.e)({
+              x: ft.x,
+              y: ft.y,
+              text: Wt
+            }, Bt, this.viewport),
+            Zt = !Wt || Kt.x !== ft.x || Kt.y !== ft.y;
+          if (Zt && this.touch && Kt.y > 55 && (Kt.x = Math.min(Kt.x, 78)), Zt) {
+            this.spreadOnEdge(Kt);
+            const tt = Math.round(180 * Math.atan2((Kt.y - 50) / 100 * this.viewport.height, (Kt.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(dt) !== tt && (this.shownEdgeDeg.set(dt, tt), it.marker.style.setProperty("--edgeDeg", 5 * tt + "deg"))
           }
-          di || this.spreadOnScreen(Yi);
-          const si = !di && Math.hypot((Yi.x - 50) / 100 * this.viewport.width, (Yi.y - 50) / 100 * this.viewport.height) < Gi;
-          if (this.showFlags(vi, Xi.marker, di, si), (0, yu.b)(Xi.marker, Math.round(100 * Yi.x) / 100, Math.round(100 * Yi.y) / 100), "frozenFriend" === ui) {
-            const ui = ei && !mi ? Math.hypot(ei[0] - Ii, ei[2] - Pi) : 1 / 0,
-              Ui = this.runThaw(vi, Xi, ui <= Wi, Di, Zi, Ri);
-            ui <= Wi && (li = Math.max(li, Ui)), this.drawRing(vi, ii, Ii, Si, Pi, ui)
+          Zt || this.spreadOnScreen(Kt);
+          const Xt = !Zt && Math.hypot((Kt.x - 50) / 100 * this.viewport.width, (Kt.y - 50) / 100 * this.viewport.height) < Yt;
+          if (this.showFlags(dt, it.marker, Zt, Xt), (0, Cr.c)(it.marker, Math.round(100 * Kt.x) / 100, Math.round(100 * Kt.y) / 100), "frozenFriend" === rt) {
+            const rt = kt && !gt ? Math.hypot(kt[0] - Dt, kt[2] - nt) : 1 / 0,
+              Bt = this.runThaw(dt, it, rt <= Nt, Ut, Mt, St);
+            rt <= Nt && (Lt = Math.max(Lt, Bt)), this.drawRing(dt, tt, Dt, xt, nt, rt)
           }
         }
-        this.showBar(li), this.turnArrow(ii.cameraHeading)
+        this.showBar(Lt), this.turnArrow(tt.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.vY), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.jK), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(ii, ui, Ui, ei, Ri, Wi) {
-        let li = this.thaw.get(ii);
-        li || (li = {
+      runThaw(tt, rt, Bt, kt, St, Nt) {
+        let Lt = this.thaw.get(tt);
+        Lt || (Lt = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(ii, li)), Ui && !li.inRange && (li.enteredAt = Wi);
-        let Gi = 0;
-        var Ii;
-        (Ri && (Gi = ei + (Wi - this.store.markersAt) / mi * 100), Ui && (Gi = Math.max(Gi, (Wi - li.enteredAt) / mi * 100)), Gi = Ui || Ri ? Math.min(100, Math.max(Gi, li.shownPct)) : 0, Ui !== li.inRange && (li.inRange = Ui, ui.marker.classList.toggle("InRange", Ui)), Math.round(Gi) !== Math.round(li.shownPct)) && (null === (Ii = ui.meter) || void 0 === Ii || Ii.style.setProperty("stroke-dashoffset", String(100 - Math.round(Gi))));
-        li.shownPct = Gi;
-        const vi = xu(Gi);
-        return ui.seconds && vi !== li.seconds && (li.seconds = vi, ui.seconds.textContent = vi), Gi
+        }, this.thaw.set(tt, Lt)), Bt && !Lt.inRange && (Lt.enteredAt = Nt);
+        let Yt = 0;
+        var Dt;
+        (St && (Yt = kt + (Nt - this.store.markersAt) / gt * 100), Bt && (Yt = Math.max(Yt, (Nt - Lt.enteredAt) / gt * 100)), Yt = Bt || St ? Math.min(100, Math.max(Yt, Lt.shownPct)) : 0, Bt !== Lt.inRange && (Lt.inRange = Bt, rt.marker.classList.toggle("InRange", Bt)), Math.round(Yt) !== Math.round(Lt.shownPct)) && (null === (Dt = rt.meter) || void 0 === Dt || Dt.style.setProperty("stroke-dashoffset", String(100 - Math.round(Yt))));
+        Lt.shownPct = Yt;
+        const dt = Ar(Yt);
+        return rt.seconds && dt !== Lt.seconds && (Lt.seconds = dt, rt.seconds.textContent = dt), Yt
       }
-      showFlags(ii, ui, Ui, ei) {
-        const Ri = (Ui ? 1 : 0) | (ei ? 2 : 0);
-        this.shownFlags.get(ii) === Ri && this.shownMarkerEls.get(ii) === ui || (this.shownFlags.set(ii, Ri), this.shownMarkerEls.set(ii, ui), ui.classList.toggle("AtEdge", Ui), ui.classList.toggle("NearCentre", ei))
+      showFlags(tt, rt, Bt, kt) {
+        const St = (Bt ? 1 : 0) | (kt ? 2 : 0);
+        this.shownFlags.get(tt) === St && this.shownMarkerEls.get(tt) === rt || (this.shownFlags.set(tt, St), this.shownMarkerEls.set(tt, rt), rt.classList.toggle("AtEdge", Bt), rt.classList.toggle("NearCentre", kt))
       }
-      spreadOnScreen(ii) {
+      spreadOnScreen(tt) {
         const {
-          width: ui,
-          height: Ui
+          width: rt,
+          height: Bt
         } = this.viewport;
-        for (let ei = 0; ei < 4; ei++) {
-          const ei = this.screenPlaced.find((ei => Math.hypot((ei.x - ii.x) / 100 * ui, (ei.y - ii.y) / 100 * Ui) < 52));
-          if (!ei) break;
-          const Ri = ii.x >= ei.x ? 1 : -1;
-          ii.x = Math.max(2, Math.min(98, ei.x + Ri * (60 / ui) * 100))
+        for (let kt = 0; kt < 4; kt++) {
+          const kt = this.screenPlaced.find((kt => Math.hypot((kt.x - tt.x) / 100 * rt, (kt.y - tt.y) / 100 * Bt) < 52));
+          if (!kt) break;
+          const St = tt.x >= kt.x ? 1 : -1;
+          tt.x = Math.max(2, Math.min(98, kt.x + St * (60 / rt) * 100))
         }
         this.screenPlaced.push({
-          x: ii.x,
-          y: ii.y
+          x: tt.x,
+          y: tt.y
         })
       }
-      spreadOnEdge(ii) {
+      spreadOnEdge(tt) {
         const {
-          width: ui,
-          height: Ui
-        } = this.viewport, ei = Math.abs(ii.x - 50) / 100 >= Math.abs(ii.y - 50) / 100 - .001 && (ii.x < 10 || ii.x > 90);
-        for (let Ri = 0; Ri < 6; Ri++) {
-          if (!this.edgePlaced.some((ei => Math.hypot((ei.x - ii.x) / 100 * ui, (ei.y - ii.y) / 100 * Ui) < 48))) break;
-          ei ? ii.y = Math.min(90, ii.y + 48 / Ui * 100) : ii.x = Math.min(90, ii.x + 48 / ui * 100)
+          width: rt,
+          height: Bt
+        } = this.viewport, kt = Math.abs(tt.x - 50) / 100 >= Math.abs(tt.y - 50) / 100 - .001 && (tt.x < 10 || tt.x > 90);
+        for (let St = 0; St < 6; St++) {
+          if (!this.edgePlaced.some((kt => Math.hypot((kt.x - tt.x) / 100 * rt, (kt.y - tt.y) / 100 * Bt) < 48))) break;
+          kt ? tt.y = Math.min(90, tt.y + 48 / Bt * 100) : tt.x = Math.min(90, tt.x + 48 / rt * 100)
         }
         this.edgePlaced.push({
-          x: ii.x,
-          y: ii.y
+          x: tt.x,
+          y: tt.y
         })
       }
-      showBar(ii) {
-        var ui;
+      showBar(tt) {
+        var rt;
         if (!this.bar) return;
-        const Ui = Math.round(ii);
-        if (Ui === this.barShownPct) return;
-        const ei = Ui >= 0;
-        if (ei !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", ei), this.barShownPct = Ui, Ui < 0) return;
-        null === (ui = this.bar.fill) || void 0 === ui || ui.style.setProperty("transform", `scaleX(${Ui/100})`);
-        const Ri = xu(ii);
-        this.bar.seconds && Ri !== this.barSeconds && (this.barSeconds = Ri, this.bar.seconds.textContent = Ri)
+        const Bt = Math.round(tt);
+        if (Bt === this.barShownPct) return;
+        const kt = Bt >= 0;
+        if (kt !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", kt), this.barShownPct = Bt, Bt < 0) return;
+        null === (rt = this.bar.fill) || void 0 === rt || rt.style.setProperty("transform", `scaleX(${Bt/100})`);
+        const St = Ar(tt);
+        this.bar.seconds && St !== this.barSeconds && (this.barSeconds = St, this.bar.seconds.textContent = St)
       }
-      keepThawFor(ii) {
-        ii !== this.shownCount && (this.shownCount = ii, this.thaw.clear())
+      keepThawFor(tt) {
+        tt !== this.shownCount && (this.shownCount = tt, this.thaw.clear())
       }
-      drawRing(ii, ui, Ui, ei, Ri, mi) {
-        var li;
-        const Gi = this.rings.get(ii);
-        if (!Gi) return;
-        const Ii = mi <= Wi;
-        Gi.group.classList.contains("InRange") !== Ii && Gi.group.classList.toggle("InRange", Ii);
-        let vi = "";
-        if (mi <= 24) {
-          let ii = !1;
-          for (let mi = 0; mi <= 40; mi++) {
-            const li = mi / 40 * Math.PI * 2;
-            this.target[0] = Ui + Math.cos(li) * Wi, this.target[1] = ei + .06, this.target[2] = Ri + Math.sin(li) * Wi;
-            const Gi = ui.projectWorldPosToViewport(this.target);
-            Gi ? (vi += `${ii?"L":"M"}${Gi.x.toFixed(2)} ${Gi.y.toFixed(2)}`, ii = !0) : ii = !1
+      drawRing(tt, rt, Bt, kt, St, gt) {
+        var Lt;
+        const Yt = this.rings.get(tt);
+        if (!Yt) return;
+        const Dt = gt <= Nt;
+        Yt.group.classList.contains("InRange") !== Dt && Yt.group.classList.toggle("InRange", Dt);
+        let dt = "";
+        if (gt <= 24) {
+          let tt = !1;
+          for (let gt = 0; gt <= 40; gt++) {
+            const Lt = gt / 40 * Math.PI * 2;
+            this.target[0] = Bt + Math.cos(Lt) * Nt, this.target[1] = kt + .06, this.target[2] = St + Math.sin(Lt) * Nt;
+            const Yt = rt.projectWorldPosToViewport(this.target);
+            Yt ? (dt += `${tt?"L":"M"}${Yt.x.toFixed(2)} ${Yt.y.toFixed(2)}`, tt = !0) : tt = !1
           }
         }
-        if ((null === (li = Gi.paths[0]) || void 0 === li ? void 0 : li.getAttribute("d")) !== vi)
-          for (const Wi of Gi.paths) Wi.setAttribute("d", vi)
+        if ((null === (Lt = Yt.paths[0]) || void 0 === Lt ? void 0 : Lt.getAttribute("d")) !== dt)
+          for (const Nt of Yt.paths) Nt.setAttribute("d", dt)
       }
-      turnArrow(ii) {
-        const [ui, Ui, ei] = this.store.frozenBy;
-        if (!this.arrow || !ui || !this.api.checkValid(this.localPlayerId)) return;
-        const Ri = this.api.bY(this.localPlayerId),
-          Wi = Math.round(180 * (Math.atan2(Ui - Ri[0], ei - Ri[2]) - ii) / Math.PI);
-        Wi !== this.shownArrowDeg && (this.shownArrowDeg = Wi, this.arrow.style.transform = `rotate(${Wi}deg)`)
+      turnArrow(tt) {
+        const [rt, Bt, kt] = this.store.frozenBy;
+        if (!this.arrow || !rt || !this.api.checkValid(this.localPlayerId)) return;
+        const St = this.api.wZ(this.localPlayerId),
+          Nt = Math.round(180 * (Math.atan2(Bt - St[0], kt - St[2]) - tt) / Math.PI);
+        Nt !== this.shownArrowDeg && (this.shownArrowDeg = Nt, this.arrow.style.transform = `rotate(${Nt}deg)`)
       }
     }
-    const Fu = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      xu = ii => `${Math.max(0,(100-ii)/100*1.5).toFixed(1)}s`;
-    Ui(914).e.clientTicksPerSecond;
-    var au = Ui(39235);
-    const Au = "FortsHudActive";
-    class Mu {
-      constructor(ii, ui, Ui) {
-        this.api = ii, this.localPlayerId = ui, this.store = Ui, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const Jr = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      Ar = tt => `${Math.max(0,(100-tt)/100*1.5).toFixed(1)}s`;
+    Bt(931).h.clientTicksPerSecond;
+    var qr = Bt(39300);
+    const zr = "FortsHudActive";
+    class lr {
+      constructor(tt, rt, Bt) {
+        this.api = tt, this.localPlayerId = rt, this.store = Bt, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = ii => {
-          this.element = ii, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = ii => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = tt => {
+          this.element = tt, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = tt => {
           let {
-            duration: ui
-          } = ii;
-          if (!(ui >= 300) || !this.holdsLauncher()) return;
-          const Ui = performance.now();
-          this.firedAt = Ui, this.readyAt = Ui + ui, this.fireMs = ui
-        }, this.onTouchEnd = ii => {
-          const ui = ii.changedTouches[0];
-          ui && ii.target instanceof HTMLCanvasElement && (this.tap = {
-            x: ui.clientX,
-            y: ui.clientY,
+            duration: rt
+          } = tt;
+          if (!(rt >= 300) || !this.holdsLauncher()) return;
+          const Bt = performance.now();
+          this.firedAt = Bt, this.readyAt = Bt + rt, this.fireMs = rt
+        }, this.onTouchEnd = tt => {
+          const rt = tt.changedTouches[0];
+          rt && tt.target instanceof HTMLCanvasElement && (this.tap = {
+            x: rt.clientX,
+            y: rt.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(Au), this.barToken = si.h.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(zr), this.barToken = Xt.g.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const ii = this.element;
-        if (!ii) return;
-        const ui = performance.now(),
-          Ui = this.store.self.frozenEndsAt > ui,
-          ei = Math.max(0, this.readyAt - ui),
-          Ri = Math.round(48 * (1 - Math.min(1, ei / this.fireMs))) / 48;
-        Ri !== this.shownFill && (this.shownFill = Ri, ii.style.setProperty("--fortsReload", String(Ri)));
-        const Wi = 0 === ei;
-        Wi !== this.shownReady && (Wi && !1 === this.shownReady && !Ui && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = Wi, ii.classList.toggle("Ready", Wi)), Ui !== this.shownFrozen && (this.shownFrozen = Ui, ii.classList.toggle("Frozen", Ui));
-        const mi = (0, au.e)();
-        mi !== this.shownTapAim && (this.shownTapAim = mi, ii.classList.toggle("TapAim", mi)), Wi || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const li = mi && this.tapPlaced && ui < this.tapShownUntil;
-        li !== this.shownTapVisible && (this.shownTapVisible = li, ii.classList.toggle("TapShown", li))
+        const tt = this.element;
+        if (!tt) return;
+        const rt = performance.now(),
+          Bt = this.store.self.frozenEndsAt > rt,
+          kt = Math.max(0, this.readyAt - rt),
+          St = Math.round(48 * (1 - Math.min(1, kt / this.fireMs))) / 48;
+        St !== this.shownFill && (this.shownFill = St, tt.style.setProperty("--fortsReload", String(St)));
+        const Nt = 0 === kt;
+        Nt !== this.shownReady && (Nt && !1 === this.shownReady && !Bt && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = Nt, tt.classList.toggle("Ready", Nt)), Bt !== this.shownFrozen && (this.shownFrozen = Bt, tt.classList.toggle("Frozen", Bt));
+        const gt = (0, qr.d)();
+        gt !== this.shownTapAim && (this.shownTapAim = gt, tt.classList.toggle("TapAim", gt)), Nt || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const Lt = gt && this.tapPlaced && rt < this.tapShownUntil;
+        Lt !== this.shownTapVisible && (this.shownTapVisible = Lt, tt.classList.toggle("TapShown", Lt))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const ii = performance.now();
-        if (!(this.store.self.frozenEndsAt > ii) && this.holdsLauncher()) {
-          if ((0, au.e)()) {
-            if (ii - this.tap.at > 150) return;
+        const tt = performance.now();
+        if (!(this.store.self.frozenEndsAt > tt) && this.holdsLauncher()) {
+          if ((0, qr.d)()) {
+            if (tt - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          ii >= this.readyAt - 50 || ii - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          tt >= this.readyAt - 50 || tt - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const ii of this.timers.values()) window.clearTimeout(ii);
-        si.h.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const tt of this.timers.values()) window.clearTimeout(tt);
+        Xt.g.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(Au), this.element = null
+        }), document.body.classList.remove(zr), this.element = null
       }
       holdsLauncher() {
-        var ii;
-        return "Snowball Launcher" === (null === (ii = this.api.jK(this.localPlayerId)) || void 0 === ii ? void 0 : ii.name)
+        var tt;
+        return "Snowball Launcher" === (null === (tt = this.api.gJ(this.localPlayerId)) || void 0 === tt ? void 0 : tt.name)
       }
       placeAtTap() {
-        const ii = this.element;
-        ii && (this.tapPlaced = !0, ii.style.setProperty("--fortsTapX", `${this.tap.x}px`), ii.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const tt = this.element;
+        tt && (this.tapPlaced = !0, tt.style.setProperty("--fortsTapX", `${this.tap.x}px`), tt.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(ii, ui) {
-        const Ui = this.element;
-        Ui && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + ui), Ui.classList.remove(ii), Ui.offsetWidth, Ui.classList.add(ii), window.clearTimeout(this.timers.get(ii)), this.timers.set(ii, window.setTimeout((() => {
-          Ui.classList.remove(ii)
-        }), ui)))
+      flash(tt, rt) {
+        const Bt = this.element;
+        Bt && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + rt), Bt.classList.remove(tt), Bt.offsetWidth, Bt.classList.add(tt), window.clearTimeout(this.timers.get(tt)), this.timers.set(tt, window.setTimeout((() => {
+          Bt.classList.remove(tt)
+        }), rt)))
       }
     }
-    class bu {
-      constructor(ii) {
-        this.api = ii, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class or {
+      constructor(tt) {
+        this.api = tt, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(ii, ui) {
-        const Ui = document.createElement("div");
-        Ui.className = "FortsSplat Froze", Ui.hidden = !0;
-        for (let Ri = 0; Ri < 8; Ri++) {
-          const ii = document.createElement("i");
-          ii.style.rotate = 45 * Ri + "deg", Ui.append(ii)
+      add(tt, rt) {
+        const Bt = document.createElement("div");
+        Bt.className = "FortsSplat Froze", Bt.hidden = !0;
+        for (let St = 0; St < 8; St++) {
+          const tt = document.createElement("i");
+          tt.style.rotate = 45 * St + "deg", Bt.append(tt)
         }
-        const ei = document.createElement("b");
-        ei.textContent = "FROZEN!", Ui.append(ei), this.root.append(Ui), this.splats.push({
-          element: Ui,
-          victimId: ii,
-          feet: ui,
+        const kt = document.createElement("b");
+        kt.textContent = "FROZEN!", Bt.append(kt), this.root.append(Bt), this.splats.push({
+          element: Bt,
+          victimId: tt,
+          feet: rt,
           until: performance.now() + 800
         })
       }
-      frame(ii) {
+      frame(tt) {
         if (0 === this.splats.length) return;
-        const ui = performance.now();
-        this.splats = this.splats.filter((Ui => {
-          var ei;
-          if (ui >= Ui.until) return Ui.element.remove(), !1;
-          const Ri = null !== (ei = this.api.getPositionView(Ui.victimId)) && void 0 !== ei ? ei : Ui.feet;
-          this.target[0] = Ri[0], this.target[1] = Ri[1] + 1.1, this.target[2] = Ri[2];
-          const Wi = ii.projectWorldPosToViewport(this.target);
-          return (0, yu.c)(Ui.element, !Wi), Wi && (0, yu.b)(Ui.element, Wi.x, Wi.y), !0
+        const rt = performance.now();
+        this.splats = this.splats.filter((Bt => {
+          var kt;
+          if (rt >= Bt.until) return Bt.element.remove(), !1;
+          const St = null !== (kt = this.api.getPositionView(Bt.victimId)) && void 0 !== kt ? kt : Bt.feet;
+          this.target[0] = St[0], this.target[1] = St[1] + 1.1, this.target[2] = St[2];
+          const Nt = tt.projectWorldPosToViewport(this.target);
+          return (0, Cr.e)(Bt.element, !Nt), Nt && (0, Cr.c)(Bt.element, Nt.x, Nt.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const Ju = {
-      ...Si.f,
+    const er = {
+      ...xt.f,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2210,264 +2210,264 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const wu = function(ii, ui, Ui, ei) {
+    const Hr = function(tt, rt, Bt, kt) {
       let {
-        localPlayerId: Ri
-      } = ei;
-      const Wi = new ai;
-      let mi = null,
-        li = null,
-        Si = null,
-        Pi = null,
-        Di = null;
+        localPlayerId: St
+      } = kt;
+      const Nt = new zt;
+      let gt = null,
+        Lt = null,
+        xt = null,
+        nt = null,
+        Ut = null;
       return {
-        onCreate: ii => {
-          mi = new Mu(ii, Ri, Wi), li = new ou(ii, Ri, Wi), Si = new bu(ii), Pi = new vi.d(ii, Ju), Di = (0, Ii.J)((0, Gi.createElement)(ku, {
-            store: Wi,
-            reticle: mi,
-            markers: li
+        onCreate: tt => {
+          gt = new lr(tt, St, Nt), Lt = new ur(tt, St, Nt), xt = new or(tt), nt = new dt.e(tt, er), Ut = (0, Dt.R)((0, Yt.createElement)(cr, {
+            store: Nt,
+            reticle: gt,
+            markers: Lt
           }))
         },
         onClose: () => {
-          var ii, ui, Ui, ei, Ri;
-          null === (ii = Di) || void 0 === ii || ii(), null === (ui = mi) || void 0 === ui || ui.dispose(), mi = null, null === (Ui = li) || void 0 === Ui || Ui.dispose(), li = null, null === (ei = Si) || void 0 === ei || ei.dispose(), Si = null, null === (Ri = Pi) || void 0 === Ri || Ri.dispose(), Pi = null, Wi.dispose()
+          var tt, rt, Bt, kt, St;
+          null === (tt = Ut) || void 0 === tt || tt(), null === (rt = gt) || void 0 === rt || rt.dispose(), gt = null, null === (Bt = Lt) || void 0 === Bt || Bt.dispose(), Lt = null, null === (kt = xt) || void 0 === kt || kt.dispose(), xt = null, null === (St = nt) || void 0 === St || St.dispose(), nt = null, Nt.dispose()
         },
-        onAfterRender: (ii, ui) => {
-          var Ui, ei, Ri, Gi;
-          null === (Ui = mi) || void 0 === Ui || Ui.frame(), null === (ei = li) || void 0 === ei || ei.frame(ui), null === (Ri = Si) || void 0 === Ri || Ri.frame(ui), null === (Gi = Pi) || void 0 === Gi || Gi.onAfterRender(ui.cameraPosition, function(ii) {
-            const ui = ii.round.wire;
-            return "round" !== ui[0] ? 0 : "blizzard" === ui[5] || "suddenDeath" === ui[5] ? 1 : .25
-          }(Wi))
+        onAfterRender: (tt, rt) => {
+          var Bt, kt, St, Yt;
+          null === (Bt = gt) || void 0 === Bt || Bt.frame(), null === (kt = Lt) || void 0 === kt || kt.frame(rt), null === (St = xt) || void 0 === St || St.frame(rt), null === (Yt = nt) || void 0 === Yt || Yt.onAfterRender(rt.cameraPosition, function(tt) {
+            const rt = tt.round.wire;
+            return "round" !== rt[0] ? 0 : "blizzard" === rt[5] || "suddenDeath" === rt[5] ? 1 : .25
+          }(Nt))
         },
-        onPlayerClick: ii => {
-          var ui;
-          ii === Ri && (null === (ui = mi) || void 0 === ui || ui.clicked())
+        onPlayerClick: tt => {
+          var rt;
+          tt === St && (null === (rt = gt) || void 0 === rt || rt.clicked())
         },
-        onReceivedMessageFromServer: (ii, ui) => {
-          switch (ii) {
+        onReceivedMessageFromServer: (tt, rt) => {
+          switch (tt) {
             case "fortsRound":
-              Wi.receiveRound(ui);
+              Nt.receiveRound(rt);
               break;
             case "fortsSelf":
-              Wi.receiveSelf(ui);
+              Nt.receiveSelf(rt);
               break;
             case "fortsToast":
-              Wi.receiveToast(ui);
+              Nt.receiveToast(rt);
               break;
             case "fortsIntro":
-              Wi.receiveIntro(ui);
+              Nt.receiveIntro(rt);
               break;
             case "fortsHit": {
-              var Ui, ei;
-              const [ii, Ri, Wi, li] = ui;
-              null === (Ui = mi) || void 0 === Ui || Ui.hit(), null === (ei = Si) || void 0 === ei || ei.add(ii, [Ri, Wi, li]);
+              var Bt, kt;
+              const [tt, St, Nt, Lt] = rt;
+              null === (Bt = gt) || void 0 === Bt || Bt.hit(), null === (kt = xt) || void 0 === kt || kt.add(tt, [St, Nt, Lt]);
               break
             }
             case "fortsFrozenBy":
-              Wi.receiveFrozenBy(ui);
+              Nt.receiveFrozenBy(rt);
               break;
             case "fortsMarkers":
-              Wi.receiveMarkers(ui);
+              Nt.receiveMarkers(rt);
               break;
             case "fortsBoard":
-              Wi.receiveBoard(ui);
+              Nt.receiveBoard(rt);
               break;
             case "fortsItem":
-              Wi.receiveItem(ui);
+              Nt.receiveItem(rt);
               break;
             case "fortsRoundEnd":
-              Wi.receiveRoundEnd(ui)
+              Nt.receiveRoundEnd(rt)
           }
         }
       }
     }
   },
-  65245: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ei,
-      e: () => li,
-      f: () => Ri
+  65131: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt,
+      i: () => Lt,
+      j: () => St
     });
-    const ei = 1 / .6;
+    const kt = 1 / .6;
 
-    function Ri(ii, ui, Ui) {
+    function St(tt, rt, Bt) {
       return {
-        at: ii,
-        colours: [ui, Ui],
+        at: tt,
+        colours: [rt, Bt],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const Wi = {
+    const Nt = {
       kind: "smokePuff"
     };
 
-    function mi(ii) {
+    function gt(tt) {
       const [
-        [ui, Ui, ei],
-        [Ri, Wi, mi]
-      ] = ii.colours, [li, Gi] = "number" === typeof ii.alpha ? [ii.alpha, ii.alpha] : ii.alpha, Ii = {
-        minColor: [ui, Ui, ei, li],
-        maxColor: [Ri, Wi, mi, Gi]
-      }, vi = [{
+        [rt, Bt, kt],
+        [St, Nt, gt]
+      ] = tt.colours, [Lt, Yt] = "number" === typeof tt.alpha ? [tt.alpha, tt.alpha] : tt.alpha, Dt = {
+        minColor: [rt, Bt, kt, Lt],
+        maxColor: [St, Nt, gt, Yt]
+      }, dt = [{
         timeFraction: 0,
-        ...Ii
+        ...Dt
       }];
-      return ii.hold && vi.push({
-        timeFraction: ii.hold,
-        ...Ii
-      }), vi.push({
+      return tt.hold && dt.push({
+        timeFraction: tt.hold,
+        ...Dt
+      }), dt.push({
         timeFraction: 1,
-        minColor: [ui, Ui, ei, 0],
-        maxColor: [Ri, Wi, mi, 0]
-      }), vi
+        minColor: [rt, Bt, kt, 0],
+        maxColor: [St, Nt, gt, 0]
+      }), dt
     }
-    class li {
-      constructor(ii, ui, Ui) {
-        this.style = ii, this.capacity = ui, this.half = Ui, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class Lt {
+      constructor(tt, rt, Bt) {
+        this.style = tt, this.capacity = rt, this.half = Bt, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ii, ui, Ui) {
-        var ei;
-        let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Ui === this.lastFrame) return !1;
-        if (this.lastFrame = Ui, this.hidden) return !0;
+      emit(tt, rt, Bt) {
+        var kt;
+        let St = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Bt === this.lastFrame) return !1;
+        if (this.lastFrame = Bt, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const Wi = null !== (ei = this.particles) && void 0 !== ei ? ei : this.make(ii, ui, Ui);
-        return Wi && (Wi.moveTo(ui, this.half), Wi.emit(Ri)), !0
+        const Nt = null !== (kt = this.particles) && void 0 !== kt ? kt : this.make(tt, rt, Bt);
+        return Nt && (Nt.moveTo(rt, this.half), Nt.emit(St)), !0
       }
-      make(ii, ui, Ui) {
-        if (Ui - this.failedFrame < this.retryFrames && Ui >= this.failedFrame) return null;
-        const Ri = ii.createParticles(function(ii, ui) {
-          var Ui, Ri;
+      make(tt, rt, Bt) {
+        if (Bt - this.failedFrame < this.retryFrames && Bt >= this.failedFrame) return null;
+        const St = tt.createParticles(function(tt, rt) {
+          var Bt, St;
           return {
-            texture: null !== (Ui = ii.texture) && void 0 !== Ui ? Ui : ii.soft ? Wi : "square_particle",
-            capacity: ui,
-            minLifeTime: ii.life[0] / ei,
-            maxLifeTime: ii.life[1] / ei,
-            minEmitPower: ii.power[0] * ei,
-            maxEmitPower: ii.power[1] * ei,
-            minSize: ii.size[0],
-            maxSize: ii.size[1],
+            texture: null !== (Bt = tt.texture) && void 0 !== Bt ? Bt : tt.soft ? Nt : "square_particle",
+            capacity: rt,
+            minLifeTime: tt.life[0] / kt,
+            maxLifeTime: tt.life[1] / kt,
+            minEmitPower: tt.power[0] * kt,
+            maxEmitPower: tt.power[1] * kt,
+            minSize: tt.size[0],
+            maxSize: tt.size[1],
             emitRate: 0,
-            gravity: [0, ii.lift * ei * ei, 0],
-            dir1: [-ii.spread, 1, -ii.spread],
-            dir2: [ii.spread, 1, ii.spread],
-            colorGradients: ii.ramp ? (Ri = ii.ramp, Ri.map((ii => {
+            gravity: [0, tt.lift * kt * kt, 0],
+            dir1: [-tt.spread, 1, -tt.spread],
+            dir2: [tt.spread, 1, tt.spread],
+            colorGradients: tt.ramp ? (St = tt.ramp, St.map((tt => {
               let {
-                at: ui,
+                at: rt,
                 colours: [
-                  [Ui, ei, Ri],
-                  [Wi, mi, li]
+                  [Bt, kt, St],
+                  [Nt, gt, Lt]
                 ],
-                alpha: Gi
-              } = ii;
+                alpha: Yt
+              } = tt;
               return {
-                timeFraction: ui,
-                minColor: [Ui, ei, Ri, Gi],
-                maxColor: [Wi, mi, li, Gi]
+                timeFraction: rt,
+                minColor: [Bt, kt, St, Yt],
+                maxColor: [Nt, gt, Lt, Yt]
               }
-            }))) : mi(ii),
-            blendMode: ii.blendMode,
-            shrinkFrom: ii.shrinkFrom
+            }))) : gt(tt),
+            blendMode: tt.blendMode,
+            shrinkFrom: tt.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: ui,
+          pos: rt,
           half: this.half
         });
-        return Ri.isLive() ? (this.retryFrames = 0, this.particles = Ri, Ri) : (Ri.dispose(), this.failedFrame = Ui, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return St.isLive() ? (this.retryFrames = 0, this.particles = St, St) : (St.dispose(), this.failedFrame = Bt, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ii;
-        null === (ii = this.particles) || void 0 === ii || ii.stop(), this.particles = null, this.retryFrames = 0
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  65815: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri
+  65683: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => St
     });
-    var ei = Ui(121);
-    class Ri {
-      constructor(ii, ui) {
-        this.api = ii, this.style = ui, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, ei.isMobile)() ? ui.touch : ui.desktop;
+    var kt = Bt(112);
+    class St {
+      constructor(tt, rt) {
+        this.api = tt, this.style = rt, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, kt.isMobile)() ? rt.touch : rt.desktop;
         const {
-          half: Ui,
-          low: Ri,
-          high: Wi
-        } = ui.box;
-        this.boxHalfExtents = [Ui, (Wi - Ri) / 2, Ui]
+          half: Bt,
+          low: St,
+          high: Nt
+        } = rt.box;
+        this.boxHalfExtents = [Bt, (Nt - St) / 2, Bt]
       }
-      onAfterRender(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Ui = performance.now(),
-          ei = 0 === this.lastMs ? 0 : Math.min(Ui - this.lastMs, 250) / 1e3;
-        this.lastMs = Ui;
+      onAfterRender(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Bt = performance.now(),
+          kt = 0 === this.lastMs ? 0 : Math.min(Bt - this.lastMs, 250) / 1e3;
+        this.lastMs = Bt;
         const {
-          half: Ri,
-          low: Wi,
-          high: mi
-        } = this.style.box, li = Math.hypot(ii[0] - this.last[0], ii[1] - this.last[1], ii[2] - this.last[2]) > Ri;
-        if (this.last[0] = ii[0], this.last[1] = ii[1], this.last[2] = ii[2], li && this.dispose(), (li || Ui >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Ui + 250, this.roofed = this.hasRoof(ii)), !this.api.particlesEnabled()) return void this.dispose();
-        const Gi = this.tier.perS * ui;
-        if (this.roofed || Gi <= 0) return void(this.budget = 0);
-        const Ii = this.at;
-        let vi;
-        Ii[0] = ii[0], Ii[1] = ii[1] + (Wi + mi) / 2, Ii[2] = ii[2], this.system ? (this.budget = Math.min(this.budget + Gi * ei, Gi / 4), vi = Math.floor(this.budget), this.budget -= vi) : (this.system = this.api.createParticles({
+          half: St,
+          low: Nt,
+          high: gt
+        } = this.style.box, Lt = Math.hypot(tt[0] - this.last[0], tt[1] - this.last[1], tt[2] - this.last[2]) > St;
+        if (this.last[0] = tt[0], this.last[1] = tt[1], this.last[2] = tt[2], Lt && this.dispose(), (Lt || Bt >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Bt + 250, this.roofed = this.hasRoof(tt)), !this.api.particlesEnabled()) return void this.dispose();
+        const Yt = this.tier.perS * rt;
+        if (this.roofed || Yt <= 0) return void(this.budget = 0);
+        const Dt = this.at;
+        let dt;
+        Dt[0] = tt[0], Dt[1] = tt[1] + (Nt + gt) / 2, Dt[2] = tt[2], this.system ? (this.budget = Math.min(this.budget + Yt * kt, Yt / 4), dt = Math.floor(this.budget), this.budget -= dt) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: Ii,
+          pos: Dt,
           half: this.boxHalfExtents
-        }), vi = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), vi > 0 && (this.system.moveTo(Ii, this.boxHalfExtents), this.system.emit(vi))
+        }), dt = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), dt > 0 && (this.system.moveTo(Dt, this.boxHalfExtents), this.system.emit(dt))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var ii;
-        null === (ii = this.system) || void 0 === ii || ii.dispose(), this.system = null
+        var tt;
+        null === (tt = this.system) || void 0 === tt || tt.dispose(), this.system = null
       }
-      hasRoof(ii) {
-        let [ui, Ui, ei] = ii;
-        const Ri = Math.floor(ui),
-          Wi = Math.floor(ei);
-        let mi = 0;
-        for (let li = Math.floor(Ui) + 1; li <= Math.floor(Ui) + this.style.box.high; li++)
-          if (mi = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Ri, li, Wi)) ? mi + 1 : 0, mi >= this.style.roofThickness) return !0;
+      hasRoof(tt) {
+        let [rt, Bt, kt] = tt;
+        const St = Math.floor(rt),
+          Nt = Math.floor(kt);
+        let gt = 0;
+        for (let Lt = Math.floor(Bt) + 1; Lt <= Math.floor(Bt) + this.style.box.high; Lt++)
+          if (gt = this.api.isSolidToPlayerBlockId(this.api.getBlockId(St, Lt, Nt)) ? gt + 1 : 0, gt >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  65821: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Si,
-      f: () => Gi
+  65685: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => xt,
+      f: () => Yt
     });
-    var ei = Ui(3983),
-      Ri = Ui(65245);
+    var kt = Bt(3846),
+      St = Bt(65131);
 
-    function Wi(ii, ui, Ui, ei) {
-      let [Ri, Wi, mi] = ii;
+    function Nt(tt, rt, Bt, kt) {
+      let [St, Nt, gt] = tt;
       return [{
         timeFraction: 0,
-        minColor: [Ri, Wi, mi, 0]
+        minColor: [St, Nt, gt, 0]
       }, {
-        timeFraction: Ui,
-        minColor: [Ri, Wi, mi, ui]
+        timeFraction: Bt,
+        minColor: [St, Nt, gt, rt]
       }, {
-        timeFraction: ei,
-        minColor: [Ri, Wi, mi, ui]
+        timeFraction: kt,
+        minColor: [St, Nt, gt, rt]
       }, {
         timeFraction: 1,
-        minColor: [Ri, Wi, mi, 0]
+        minColor: [St, Nt, gt, 0]
       }]
     }
-    const mi = [8, 12],
-      li = .3,
-      Gi = {
+    const gt = [8, 12],
+      Lt = .3,
+      Yt = {
         box: {
           half: 20,
           low: -2,
@@ -2485,24 +2485,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: mi[0] / Ri.c,
-          maxLifeTime: mi[1] / Ri.c,
-          minEmitPower: 1.1 * Ri.c * .8,
-          maxEmitPower: 1.1 * Ri.c * 1.2,
+          minLifeTime: gt[0] / St.e,
+          maxLifeTime: gt[1] / St.e,
+          minEmitPower: 1.1 * St.e * .8,
+          maxEmitPower: 1.1 * St.e * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [li, -1, li],
-          colorGradients: Wi([245, 250, 255], .9, .12, .85),
-          blendMode: ei.d.Standard
+          dir2: [Lt, -1, Lt],
+          colorGradients: Nt([245, 250, 255], .9, .12, .85),
+          blendMode: kt.b.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      Ii = [.9, 1.2],
-      vi = [.04, .1],
-      Si = {
+      Dt = [.9, 1.2],
+      dt = [.04, .1],
+      xt = {
         box: {
           half: 16,
           low: -2,
@@ -2518,48 +2518,48 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: Ii[0] / Ri.c,
-          maxLifeTime: Ii[1] / Ri.c,
-          minEmitPower: 14 * Ri.c * .9,
-          maxEmitPower: 14 * Ri.c * 1.1,
+          minLifeTime: Dt[0] / St.e,
+          maxLifeTime: Dt[1] / St.e,
+          minEmitPower: 14 * St.e * .9,
+          maxEmitPower: 14 * St.e * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [vi[0], -1, vi[0]],
-          dir2: [vi[1], -1, vi[1]],
-          colorGradients: Wi([190, 210, 235], .6, .08, .9),
-          blendMode: ei.d.Standard
+          dir1: [dt[0], -1, dt[0]],
+          dir2: [dt[1], -1, dt[1]],
+          colorGradients: Nt([190, 210, 235], .6, .08, .9),
+          blendMode: kt.b.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  65478: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      c: () => Wi
+  65358: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      e: () => Nt
     });
-    const ei = new WeakMap;
+    const kt = new WeakMap;
 
-    function Ri(ii) {
-      let ui = ei.get(ii);
-      return ui || (ui = {
-        hidden: ii.hidden,
+    function St(tt) {
+      let rt = kt.get(tt);
+      return rt || (rt = {
+        hidden: tt.hidden,
         x: NaN,
         y: NaN
-      }, ei.set(ii, ui)), ui
+      }, kt.set(tt, rt)), rt
     }
 
-    function Wi(ii, ui) {
-      const Ui = Ri(ii);
-      Ui.hidden !== ui && (Ui.hidden = ui, ii.hidden = ui)
+    function Nt(tt, rt) {
+      const Bt = St(tt);
+      Bt.hidden !== rt && (Bt.hidden = rt, tt.hidden = rt)
     }
 
-    function mi(ii, ui, Ui) {
-      const ei = Ri(ii);
-      ei.x === ui && ei.y === Ui || (ei.x = ui, ei.y = Ui, ii.style.translate = `${ui}vw ${Ui}vh`)
+    function gt(tt, rt, Bt) {
+      const kt = St(tt);
+      kt.x === rt && kt.y === Bt || (kt.x = rt, kt.y = Bt, tt.style.translate = `${rt}vw ${Bt}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

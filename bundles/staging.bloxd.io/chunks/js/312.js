@@ -1,264 +1,264 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  41820: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ni,
-      i: () => wi,
-      k: () => Ji,
-      o: () => bi,
-      r: () => ci,
-      v: () => Mi,
-      w: () => ai
+  41861: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => mt,
+      e: () => vt,
+      h: () => Ht,
+      i: () => et,
+      k: () => ut,
+      m: () => ot,
+      n: () => zt
     });
-    var ei = Ui(914),
-      Ri = Ui(121),
-      Wi = Ui(829),
-      mi = Ui(978),
-      li = Ui(6252),
-      Gi = Ui(7145),
-      Ii = Ui(1194),
-      vi = Ui(1620),
-      Si = Ui(7152),
-      Pi = Ui(3144),
-      Di = Ui(7160),
-      Zi = Ui(41828),
-      Xi = Ui(41834),
-      Qi = Ui(41840);
-    const zi = 1048576,
-      Yi = 1024 * zi,
-      di = 400 * zi,
-      si = 147456,
-      Oi = .5,
-      ti = 2048,
-      Ti = 1.5 * Yi,
-      qi = 768 * zi,
-      gi = 560 * zi;
+    var kt = Bt(931),
+      St = Bt(112),
+      Nt = Bt(855),
+      gt = Bt(976),
+      Lt = Bt(6106),
+      Yt = Bt(6967),
+      Dt = Bt(1178),
+      dt = Bt(1601),
+      xt = Bt(6969),
+      nt = Bt(3097),
+      Ut = Bt(6977),
+      Mt = Bt(41863),
+      it = Bt(41872),
+      Wt = Bt(41880);
+    const ft = 1048576,
+      Kt = 1024 * ft,
+      Zt = 400 * ft,
+      Xt = 147456,
+      Qt = .5,
+      wt = 2048,
+      ht = 1.5 * Kt,
+      Ot = 768 * ft,
+      jt = 560 * ft;
 
-    function ri(ii, ui) {
+    function Pt(tt, rt) {
       const {
-        os: Ui,
-        deviceMemory: ei
-      } = ii;
-      if (ii.oldIosLowMem) return {
-        footprintBytes: gi,
+        os: Bt,
+        deviceMemory: kt
+      } = tt;
+      if (tt.oldIosLowMem) return {
+        footprintBytes: jt,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === Ui) switch ((0, mi.h)(ii)) {
+      if ("ios" === Bt) switch ((0, gt.c)(tt)) {
         case "ipad_m":
           return {
-            footprintBytes: ji(Zi.e, ui), basis: "ipad-m", namesLimit: !1
+            footprintBytes: bt(Mt.b, rt), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: qi, basis: "ipad", namesLimit: !0
+            footprintBytes: Ot, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: Ti, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: ht, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: qi, basis: "iphone", namesLimit: !0
+            footprintBytes: Ot, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof ei && Number.isFinite(ei) && ei > 0 ? {
-        footprintBytes: ei * Yi * Oi,
-        basis: `memory-${ei}`,
+      return "number" === typeof kt && Number.isFinite(kt) && kt > 0 ? {
+        footprintBytes: kt * Kt * Qt,
+        basis: `memory-${kt}`,
         namesLimit: !0
-      } : "android" === Ui ? {
-        footprintBytes: qi,
+      } : "android" === Bt ? {
+        footprintBytes: Ot,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: ji(Zi.l, ui),
+        footprintBytes: bt(Mt.j, rt),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function ki(ii) {
-      var ui;
-      return di + (0, Xi.g)(null !== (ui = ii.jsFloor) && void 0 !== ui ? ui : null) - Xi.d
+    function ct(tt) {
+      var rt;
+      return Zt + (0, it.l)(null !== (rt = tt.jsFloor) && void 0 !== rt ? rt : null) - it.i
     }
 
-    function ji(ii) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : di) + ii * si
+    function bt(tt) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zt) + tt * Xt
     }
 
-    function ni() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : yi(),
-        ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wi.siteUsed;
-      if ("android" !== ii.os || "mobileAndroid" === ui) return !0;
+    function mt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Vt(),
+        rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nt.siteUsed;
+      if ("android" !== tt.os || "mobileAndroid" === rt) return !0;
       const {
-        footprintBytes: Ui,
-        basis: ei
-      } = ri(ii, ki(ii));
-      return "android" === ei || Ui > 2 * Yi
+        footprintBytes: Bt,
+        basis: kt
+      } = Pt(tt, ct(tt));
+      return "android" === kt || Bt > 2 * Kt
     }
 
-    function Vi(ii, ui) {
-      const Ui = Math.min(ii, ji(Zi.e, ui));
-      return ui + Math.max(0, Ui - ui) / 2
+    function yt(tt, rt) {
+      const Bt = Math.min(tt, bt(Mt.b, rt));
+      return rt + Math.max(0, Bt - rt) / 2
     }
 
-    function Hi(ii, ui, Ui) {
-      var Ri, Wi, mi, Gi, Ii;
-      let vi = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Pi = ki(ii);
+    function Ft(tt, rt, Bt) {
+      var St, Nt, gt, Yt, Dt;
+      let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const nt = ct(tt);
       let {
-        footprintBytes: Xi,
-        basis: Qi,
-        namesLimit: zi
-      } = ri(ii, Pi);
-      Ui && (Xi = Vi(Xi, Pi), Qi += "+killed", zi = !0), null !== ui && ji(ui, Pi) < Xi && (Xi = ji(ui, Pi), Qi += "+learned", zi = !0), Qi += (0, Di.w)(null !== (Ri = ii.x32) && void 0 !== Ri ? Ri : null) + (0, Si.j)(null !== (Wi = ii.lowRam) && void 0 !== Wi ? Wi : null) + (0, li.c)(null !== (mi = ii.jsFloor) && void 0 !== mi ? mi : null), "fix" === ii.x32 && ji(ti, Pi) < Xi && (Xi = ji(ti, Pi), zi = !0), vi && (Xi = Vi(Xi, Pi), Qi += "+refused", zi = !0);
-      const Yi = function(ii) {
-          let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : di;
-          const Ui = Math.floor((ii - ui) / si);
-          return Math.min(Zi.e, Math.max(Zi.h, Ui))
-        }(Xi, Pi),
-        Oi = zi && Yi < Zi.e ? Math.min(Yi, Zi.g) : Yi,
-        Ti = (0, Zi.p)(Oi);
+        footprintBytes: it,
+        basis: Wt,
+        namesLimit: ft
+      } = Pt(tt, nt);
+      Bt && (it = yt(it, nt), Wt += "+killed", ft = !0), null !== rt && bt(rt, nt) < it && (it = bt(rt, nt), Wt += "+learned", ft = !0), Wt += (0, Ut.C)(null !== (St = tt.x32) && void 0 !== St ? St : null) + (0, xt.k)(null !== (Nt = tt.lowRam) && void 0 !== Nt ? Nt : null) + (0, Lt.f)(null !== (gt = tt.jsFloor) && void 0 !== gt ? gt : null), "fix" === tt.x32 && bt(wt, nt) < it && (it = bt(wt, nt), ft = !0), dt && (it = yt(it, nt), Wt += "+refused", ft = !0);
+      const Kt = function(tt) {
+          let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zt;
+          const Bt = Math.floor((tt - rt) / Xt);
+          return Math.min(Mt.b, Math.max(Mt.h, Bt))
+        }(it, nt),
+        Qt = ft && Kt < Mt.b ? Math.min(Kt, Mt.e) : Kt,
+        ht = (0, Mt.n)(Qt);
       return {
-        footprintBytes: Xi,
-        shedFootprintBytes: zi ? Math.max(Xi, ji(Oi, Pi)) : null,
-        chunkCap: Oi,
-        maxHorizDistance: null !== (Gi = null === Ti || void 0 === Ti ? void 0 : Ti.horizontal) && void 0 !== Gi ? Gi : ei.e.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (Ii = null === Ti || void 0 === Ti ? void 0 : Ti.vertical) && void 0 !== Ii ? Ii : ei.e.maxChunkVertAddDistance,
-        basis: Qi
+        footprintBytes: it,
+        shedFootprintBytes: ft ? Math.max(it, bt(Qt, nt)) : null,
+        chunkCap: Qt,
+        maxHorizDistance: null !== (Yt = null === ht || void 0 === ht ? void 0 : ht.horizontal) && void 0 !== Yt ? Yt : kt.h.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (Dt = null === ht || void 0 === ht ? void 0 : ht.vertical) && void 0 !== Dt ? Dt : kt.h.maxChunkVertAddDistance,
+        basis: Wt
       }
     }
-    let Ei = null,
-      fi = null,
-      Ni = null;
+    let pt = null,
+      st = null,
+      Ct = null;
 
-    function yi() {
-      var ii, ui, Ui;
-      return Ei ??= {
-        os: (0, Ri.getOperatingSystem)(),
+    function Vt() {
+      var tt, rt, Bt;
+      return pt ??= {
+        os: (0, St.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, mi.l)(),
-        oldIosLowMem: (0, Pi.i)()
+        ...(0, gt.d)(),
+        oldIosLowMem: (0, nt.e)()
       }, {
-        ...Ei,
-        x32: null !== (ii = (0, Di.v)()) && void 0 !== ii ? ii : void 0,
-        lowRam: null !== (ui = (0, Si.f)()) && void 0 !== ui ? ui : void 0,
-        jsFloor: null !== (Ui = (0, li.b)()) && void 0 !== Ui ? Ui : void 0
+        ...pt,
+        x32: null !== (tt = (0, Ut.A)()) && void 0 !== tt ? tt : void 0,
+        lowRam: null !== (rt = (0, xt.h)()) && void 0 !== rt ? rt : void 0,
+        jsFloor: null !== (Bt = (0, Lt.e)()) && void 0 !== Bt ? Bt : void 0
       }
     }
 
-    function Ki() {
-      return Hi(yi(), (0, Gi.f)(), (0, Ii.R)("wasm").length > 0, ai())
+    function Tt() {
+      return Ft(Vt(), (0, Yt.g)(), (0, Dt.Y)("wasm").length > 0, zt())
     }
 
-    function ci() {
-      return Ni ??= (0, Qi.k)(Hi(yi(), null, !1, ai()).chunkCap), Ni
+    function ut() {
+      return Ct ??= (0, Wt.j)(Ft(Vt(), null, !1, zt()).chunkCap), Ct
     }
-    const oi = "wasmMemoryRecord",
-      Fi = {
+    const Jt = "wasmMemoryRecord",
+      At = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function xi() {
-      let ii = null;
+    function qt() {
+      let tt = null;
       try {
-        var ui;
-        ii = JSON.parse(null !== (ui = (0, vi.l)((0, vi.s)(), oi)) && void 0 !== ui ? ui : "null")
+        var rt;
+        tt = JSON.parse(null !== (rt = (0, dt.p)((0, dt.v)(), Jt)) && void 0 !== rt ? rt : "null")
       } catch {
-        return Fi
+        return At
       }
-      if ("object" !== typeof ii || null === ii) return Fi;
+      if ("object" !== typeof tt || null === tt) return At;
       const {
-        halvedAt: Ui,
-        reloadSpent: ei
-      } = ii;
+        halvedAt: Bt,
+        reloadSpent: kt
+      } = tt;
       return {
-        halvedAt: "number" === typeof Ui && Number.isFinite(Ui) ? Ui : null,
-        reloadSpent: !0 === ei
+        halvedAt: "number" === typeof Bt && Number.isFinite(Bt) ? Bt : null,
+        reloadSpent: !0 === kt
       }
     }
 
-    function ai() {
-      return null !== xi().halvedAt
+    function zt() {
+      return null !== qt().halvedAt
     }
 
-    function Ai(ii) {
-      const ui = (0, vi.s)(),
-        Ui = JSON.stringify(ii);
+    function lt(tt) {
+      const rt = (0, dt.v)(),
+        Bt = JSON.stringify(tt);
       try {
-        null === ui || void 0 === ui || ui.setItem(oi, Ui)
+        null === rt || void 0 === rt || rt.setItem(Jt, Bt)
       } catch {
         return !1
       }
-      return (0, vi.l)(ui, oi) === Ui
+      return (0, dt.p)(rt, Jt) === Bt
     }
 
-    function Mi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Ui = xi();
-      return null === Ui.halvedAt ? Ai({
-        halvedAt: ii,
-        reloadSpent: ui
-      }) ? (Ni = null, fi = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Ui.reloadSpent ? "spent" : Ai({
-        ...Ui,
+    function ot() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        rt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Bt = qt();
+      return null === Bt.halvedAt ? lt({
+        halvedAt: tt,
+        reloadSpent: rt
+      }) ? (Ct = null, st = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Bt.reloadSpent ? "spent" : lt({
+        ...Bt,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function bi() {
-      return fi ??= Ki(), fi
+    function et() {
+      return st ??= Tt(), st
     }
 
-    function Ji() {
-      var ii;
-      return (null !== (ii = fi) && void 0 !== ii ? ii : Ki()).basis
+    function Ht() {
+      var tt;
+      return (null !== (tt = st) && void 0 !== tt ? tt : Tt()).basis
     }
 
-    function wi(ii, ui) {
-      return ii.setChunkCap(ui.chunkCap)
+    function vt(tt, rt) {
+      return tt.setChunkCap(rt.chunkCap)
     }
   },
-  41834: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Si,
-      d: () => mi,
-      g: () => vi,
-      j: () => Ii
+  41872: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => xt,
+      i: () => gt,
+      l: () => dt,
+      m: () => Dt
     });
-    var ei = Ui(41550);
-    const Ri = 216 * ei.h,
-      Wi = 92 * ei.d,
-      mi = 64 * ei.h,
-      li = 136 * ei.h,
-      Gi = 16 * ei.h;
+    var kt = Bt(41610);
+    const St = 216 * kt.f,
+      Nt = 92 * kt.e,
+      gt = 64 * kt.f,
+      Lt = 136 * kt.f,
+      Yt = 16 * kt.f;
 
-    function Ii() {
-      var ii, ui;
-      return null !== (ii = null === (ui = performance.memory) || void 0 === ui ? void 0 : ui.ZY) && void 0 !== ii ? ii : null
+    function Dt() {
+      var tt, rt;
+      return null !== (tt = null === (rt = performance.memory) || void 0 === rt ? void 0 : rt.bK) && void 0 !== tt ? tt : null
     }
 
-    function vi(ii) {
-      return "floor" === ii ? li : mi
+    function dt(tt) {
+      return "floor" === tt ? Lt : gt
     }
-    class Si {
-      constructor(ii, ui) {
-        this.budgetBytes = ii, this.reads = ui, this.estimate = null, this.shedAt = null
+    class xt {
+      constructor(tt, rt) {
+        this.budgetBytes = tt, this.reads = rt, this.estimate = null, this.shedAt = null
       }
-      read(ii) {
-        var ui;
-        const Ui = this.reads.storedChunks(),
-          ei = this.reads.gpuBytes(),
-          mi = Math.max(null !== (ui = this.reads.jsHeapBytes()) && void 0 !== ui ? ui : 0, this.reads.jsHeapFloorBytes),
-          li = Ri + ii + mi + ei + Ui * Wi;
+      read(tt) {
+        var rt;
+        const Bt = this.reads.storedChunks(),
+          kt = this.reads.gpuBytes(),
+          gt = Math.max(null !== (rt = this.reads.jsHeapBytes()) && void 0 !== rt ? rt : 0, this.reads.jsHeapFloorBytes),
+          Lt = St + tt + gt + kt + Bt * Nt;
         this.estimate = {
-          wasmBytes: ii,
-          jsHeapBytes: mi,
-          gpuBytes: ei,
-          storedChunks: Ui,
-          totalBytes: li
+          wasmBytes: tt,
+          jsHeapBytes: gt,
+          gpuBytes: kt,
+          storedChunks: Bt,
+          totalBytes: Lt
         }
       }
       last() {
@@ -266,36 +266,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: ii,
-          budgetBytes: ui,
-          shedAt: Ui
+          estimate: tt,
+          budgetBytes: rt,
+          shedAt: Bt
         } = this;
-        return !(null === ii || null === ui || ii.totalBytes < ui || null !== Ui && ii.totalBytes < Ui + Gi) && (this.shedAt = ii.totalBytes, !0)
+        return !(null === tt || null === rt || tt.totalBytes < rt || null !== Bt && tt.totalBytes < Bt + Yt) && (this.shedAt = tt.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: ii,
-          budgetBytes: ui
+          estimate: tt,
+          budgetBytes: rt
         } = this;
-        return null === ii ? null : `estimate ${(0,ei.k)(ii.totalBytes)} MiB of budget ${null===ui?"none":(0,ei.k)(ui)}: wasm ${(0,ei.k)(ii.wasmBytes)} js ${(0,ei.k)(ii.jsHeapBytes)} gpu ${(0,ei.k)(ii.gpuBytes)} chunks ${ii.storedChunks}`
+        return null === tt ? null : `estimate ${(0,kt.g)(tt.totalBytes)} MiB of budget ${null===rt?"none":(0,kt.g)(rt)}: wasm ${(0,kt.g)(tt.wasmBytes)} js ${(0,kt.g)(tt.jsHeapBytes)} gpu ${(0,kt.g)(tt.gpuBytes)} chunks ${tt.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: ii,
-          budgetBytes: ui
+          estimate: tt,
+          budgetBytes: rt
         } = this;
         return {
-          ...null === ii ? {} : {
-            footprintMiB: Number((0, ei.k)(ii.totalBytes)),
-            footprintJsMiB: Number((0, ei.k)(ii.jsHeapBytes)),
-            gpuMiB: Number((0, ei.k)(ii.gpuBytes)),
-            storedChunks: ii.storedChunks
+          ...null === tt ? {} : {
+            footprintMiB: Number((0, kt.g)(tt.totalBytes)),
+            footprintJsMiB: Number((0, kt.g)(tt.jsHeapBytes)),
+            gpuMiB: Number((0, kt.g)(tt.gpuBytes)),
+            storedChunks: tt.storedChunks
           },
-          footprintBudgetMiB: null === ui ? -1 : Number((0, ei.k)(ui))
+          footprintBudgetMiB: null === rt ? -1 : Number((0, kt.g)(rt))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

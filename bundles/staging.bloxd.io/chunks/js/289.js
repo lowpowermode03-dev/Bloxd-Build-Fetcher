@@ -1,283 +1,283 @@
 export const id = 289;
 export const ids = [289];
 export const modules = {
-  41600: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ti,
-      g: () => qi,
-      k: () => ri
+  41661: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => ht,
+      c: () => Ot,
+      g: () => Pt
     });
-    var ei = Ui(41589),
-      Ri = Ui(6763),
-      Wi = Ui(41607),
-      mi = Ui(6772);
-    const li = new(Ui(41611).b)(new URL(Ui.p + Ui.u(43), Ui.b), {
+    var kt = Bt(41648),
+      St = Bt(6592),
+      Nt = Bt(41664),
+      gt = Bt(6595);
+    const Lt = new(Bt(41667).e)(new URL(Bt.p + Bt.u(43), Bt.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var Gi = Ui(1129),
-      Ii = Ui(121);
-    const vi = 3e4,
-      Si = 1e4;
-    let Pi = null,
-      Di = !1,
-      Zi = 0;
-    const Xi = new Map;
-    const Qi = !1;
+    var Yt = Bt(1110),
+      Dt = Bt(112);
+    const dt = 3e4,
+      xt = 1e4;
+    let nt = null,
+      Ut = !1,
+      Mt = 0;
+    const it = new Map;
+    const Wt = !1;
 
-    function zi() {
-      return !Di && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Ii.isWebKit)()
+    function ft() {
+      return !Ut && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Dt.isWebKit)()
     }
 
-    function Yi(ii) {
-      var ui;
-      Di || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ii}`), Di = !0, null === (ui = Pi) || void 0 === ui || ui.then((ii => {
-        ii.terminate()
-      }), (() => {})), Pi = null;
-      for (const Ui of Xi.values()) Ui("failed");
-      Xi.clear()
+    function Kt(tt) {
+      var rt;
+      Ut || console.warn(`[loading-character] pictures are taken on the page, as their worker ${tt}`), Ut = !0, null === (rt = nt) || void 0 === rt || rt.then((tt => {
+        tt.terminate()
+      }), (() => {})), nt = null;
+      for (const Bt of it.values()) Bt("failed");
+      it.clear()
     }
 
-    function di() {
-      return Pi ??= (async () => {
-        const ii = await async function() {
-          return await li.ready(), li.start()
-        }(), ui = new Promise(((ui, Ui) => {
-          ii.onmessage = Ui => {
-            var ei;
+    function Zt() {
+      return nt ??= (async () => {
+        const tt = await async function() {
+          return await Lt.ready(), Lt.start()
+        }(), rt = new Promise(((rt, Bt) => {
+          tt.onmessage = Bt => {
+            var kt;
             let {
-              data: Ri
-            } = Ui;
-            "started" !== Ri.type ? "failed" !== Ri.type ? (null === (ei = Xi.get(Ri.id)) || void 0 === ei || ei(Ri.url), Xi.delete(Ri.id)) : Yi(`failed a picture (${Ri.message})`) : ui(ii)
-          }, ii.onerror = ii => {
-            ii.preventDefault();
-            const ui = ii.message || "its script did not load or run";
-            Yi(`stopped (${ui})`), Ui(new Error(ui))
+              data: St
+            } = Bt;
+            "started" !== St.type ? "failed" !== St.type ? (null === (kt = it.get(St.id)) || void 0 === kt || kt(St.url), it.delete(St.id)) : Kt(`failed a picture (${St.message})`) : rt(tt)
+          }, tt.onerror = tt => {
+            tt.preventDefault();
+            const rt = tt.message || "its script did not load or run";
+            Kt(`stopped (${rt})`), Bt(new Error(rt))
           }
         }));
-        return (0, Gi.n)(ui, vi, `did not start in ${vi/1e3} s`).catch((ui => {
-          throw ii.terminate(), ui
+        return (0, Yt.i)(rt, dt, `did not start in ${dt/1e3} s`).catch((rt => {
+          throw tt.terminate(), rt
         }))
-      })(), Pi
+      })(), nt
     }
-    const si = 480,
-      Oi = {
+    const Xt = 480,
+      Qt = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function ti(ii, ui) {
+    function wt(tt, rt) {
       try {
-        performance.measure(ii, {
-          start: ui,
+        performance.measure(tt, {
+          start: rt,
           end: performance.now()
         })
       } catch {}
     }
 
-    function Ti(ii) {
-      const ui = Math.min(ii.width, Math.round(ii.height * Ri.f));
+    function ht(tt) {
+      const rt = Math.min(tt.width, Math.round(tt.height * St.g));
       return {
-        canvas: ii,
-        x: Math.round((ii.width - ui) / 2),
-        width: ui,
+        canvas: tt,
+        x: Math.round((tt.width - rt) / 2),
+        width: rt,
         y: 0,
-        height: ii.height
+        height: tt.height
       }
     }
 
-    function qi(ii, ui, Ui, Ri) {
-      return new Promise((Wi => {
-        let li = !1;
-        const vi = Ri => {
-          (0, ei.e)((() => {
-            if (!ui() || !ii.isConnected) return void Wi();
-            const ei = Ti(ii),
-              Pi = gi(ei);
-            if (null === Pi) return void Wi();
-            if ("OS" === Ui.wanted(Pi.height)) return Ui.OS(), void Wi();
-            const si = (0, mi.s)(),
-              qi = () => {
-                Ri > 1 && ui() ? vi(Ri - 1) : Wi()
+    function Ot(tt, rt, Bt, St) {
+      return new Promise((Nt => {
+        let Lt = !1;
+        const dt = St => {
+          (0, kt.c)((() => {
+            if (!rt() || !tt.isConnected) return void Nt();
+            const kt = ht(tt),
+              nt = jt(kt);
+            if (null === nt) return void Nt();
+            if ("Vx" === Bt.wanted(nt.height)) return Bt.Vx(), void Nt();
+            const Xt = (0, gt.p)(),
+              Ot = () => {
+                St > 1 && rt() ? dt(St - 1) : Nt()
               },
-              ki = ii => {
-                const ui = performance.now();
-                Ui.taken(ii, Pi.height, si), ti(Oi.keep, ui)
+              ct = tt => {
+                const rt = performance.now();
+                Bt.taken(tt, nt.height, Xt), wt(Qt.keep, rt)
               },
-              ji = performance.now(),
-              ni = !li && Qi && zi() ? function(ii, ui) {
+              bt = performance.now(),
+              mt = !Lt && Wt && ft() ? function(tt, rt) {
                 const {
-                  canvas: Ui,
-                  x: ei,
-                  width: Ri
-                } = ii;
+                  canvas: Bt,
+                  x: kt,
+                  width: St
+                } = tt;
                 try {
-                  if ((0, Ii.isBlink)()) {
-                    const ii = {
-                      resizeWidth: ui.width,
-                      resizeHeight: ui.height,
+                  if ((0, Dt.isBlink)()) {
+                    const tt = {
+                      resizeWidth: rt.width,
+                      resizeHeight: rt.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(Ui, ei, 0, Ri, Ui.height, ii).then((ii => ({
-                      bitmap: ii,
+                    return createImageBitmap(Bt, kt, 0, St, Bt.height, tt).then((tt => ({
+                      bitmap: tt,
                       crop: {
                         x: 0,
-                        width: ii.width
+                        width: tt.width
                       }
                     })))
                   }
-                  return createImageBitmap(Ui).then((ii => ({
-                    bitmap: ii,
+                  return createImageBitmap(Bt).then((tt => ({
+                    bitmap: tt,
                     crop: {
-                      x: ei,
-                      width: Ri
+                      x: kt,
+                      width: St
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(ei, Pi) : null;
-            if (null === ni) {
-              const ii = ri(ei);
-              return ti(Oi.page, ji), null === ii ? void qi() : (ki(ii), void Wi())
+              }(kt, nt) : null;
+            if (null === mt) {
+              const tt = Pt(kt);
+              return wt(Qt.page, bt), null === tt ? void Ot() : (ct(tt), void Nt())
             }
-            ti(Oi.snapshot, ji);
+            wt(Qt.snapshot, bt);
             (async () => {
-              let ii;
+              let tt;
               try {
-                ii = await ni
+                tt = await mt
               } catch {
-                return li = !0, void qi()
+                return Lt = !0, void Ot()
               }
-              const ui = await async function(ii, ui, Ui, ei) {
-                let Ri = null;
-                if (!Di) try {
-                  Ri = await di()
-                } catch (vi) {
-                  Yi(`did not start (${String(vi)})`)
+              const rt = await async function(tt, rt, Bt, kt) {
+                let St = null;
+                if (!Ut) try {
+                  St = await Zt()
+                } catch (dt) {
+                  Kt(`did not start (${String(dt)})`)
                 }
-                if (null === Ri || Di) return ii.close(), "failed";
-                const Wi = ++Zi,
-                  mi = new Promise((ii => {
-                    Xi.set(Wi, ii)
+                if (null === St || Ut) return tt.close(), "failed";
+                const Nt = ++Mt,
+                  gt = new Promise((tt => {
+                    it.set(Nt, tt)
                   })),
-                  li = {
+                  Lt = {
                     type: "picture",
-                    id: Wi,
-                    bitmap: ii,
-                    crop: ui,
-                    width: Ui,
-                    height: ei
+                    id: Nt,
+                    bitmap: tt,
+                    crop: rt,
+                    width: Bt,
+                    height: kt
                   };
                 try {
-                  Ri.postMessage(li, [ii])
-                } catch (vi) {
-                  return Xi.delete(Wi), ii.close(), Yi(`refused a picture (${String(vi)})`), "failed"
+                  St.postMessage(Lt, [tt])
+                } catch (dt) {
+                  return it.delete(Nt), tt.close(), Kt(`refused a picture (${String(dt)})`), "failed"
                 }
-                const Ii = `did not answer in ${Si/1e3} s`;
-                return (0, Gi.n)(mi, Si, Ii).catch((() => (Yi(Ii), "failed")))
-              }(ii.bitmap, ii.crop, Pi.width, Pi.height).catch((() => "failed"));
-              ti(Oi.worker, ji), null !== ui && "failed" !== ui ? (ki(ui), Wi()) : qi()
+                const Dt = `did not answer in ${xt/1e3} s`;
+                return (0, Yt.i)(gt, xt, Dt).catch((() => (Kt(Dt), "failed")))
+              }(tt.bitmap, tt.crop, nt.width, nt.height).catch((() => "failed"));
+              wt(Qt.worker, bt), null !== rt && "failed" !== rt ? (ct(rt), Nt()) : Ot()
             })()
           }))
         };
-        vi(Ri)
+        dt(St)
       }))
     }
 
-    function gi(ii) {
+    function jt(tt) {
       let {
-        width: ui,
-        height: Ui
-      } = ii;
-      if (ui <= 0 || Ui <= 0) return null;
-      const ei = Math.min(1, si / Ui);
+        width: rt,
+        height: Bt
+      } = tt;
+      if (rt <= 0 || Bt <= 0) return null;
+      const kt = Math.min(1, Xt / Bt);
       return {
-        width: Math.max(1, Math.round(ui * ei)),
-        height: Math.max(1, Math.round(Ui * ei))
+        width: Math.max(1, Math.round(rt * kt)),
+        height: Math.max(1, Math.round(Bt * kt))
       }
     }
 
-    function ri(ii) {
-      const ui = gi(ii);
-      if (null === ui) return null;
+    function Pt(tt) {
+      const rt = jt(tt);
+      if (null === rt) return null;
       const {
-        canvas: Ui,
-        x: ei,
-        width: Ri,
-        y: mi,
-        height: li
-      } = ii, Gi = document.createElement("canvas");
-      Gi.width = ui.width, Gi.height = ui.height;
-      const Ii = Gi.getContext("2d", {
+        canvas: Bt,
+        x: kt,
+        width: St,
+        y: gt,
+        height: Lt
+      } = tt, Yt = document.createElement("canvas");
+      Yt.width = rt.width, Yt.height = rt.height;
+      const Dt = Yt.getContext("2d", {
         willReadFrequently: !0
       });
-      return Ii ? (Ii.drawImage(Ui, ei, mi, Ri, li, 0, 0, Gi.width, Gi.height), (0, Wi.b)(Ii.getImageData(0, 0, Gi.width, Gi.height).data) ? Gi.toDataURL("image/webp", .85) : null) : null
+      return Dt ? (Dt.drawImage(Bt, kt, gt, St, Lt, 0, 0, Yt.width, Yt.height), (0, Nt.c)(Dt.getImageData(0, 0, Yt.width, Yt.height).data) ? Yt.toDataURL("image/webp", .85) : null) : null
     }
   },
-  41607: (ii, ui, Ui) => {
-    function ei(ii) {
-      for (let ui = 3; ui < ii.length; ui += 4)
-        if (0 !== ii[ui]) return !0;
+  41664: (tt, rt, Bt) => {
+    function kt(tt) {
+      for (let rt = 3; rt < tt.length; rt += 4)
+        if (0 !== tt[rt]) return !0;
       return !1
     }
-    Ui.d(ui, {
-      b: () => ei
+    Bt.d(rt, {
+      c: () => kt
     })
   },
-  39391: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ii
+  39436: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt,
+      i: () => Dt
     });
-    var ei = Ui(2067),
-      Ri = Ui(4785);
+    var kt = Bt(2018),
+      St = Bt(4675);
 
-    function Wi(ii) {
-      var ui;
+    function Nt(tt) {
+      var rt;
       return {
-        ...Ri.e.store,
-        yaw: Ri.e.store.yaw + (null !== (ui = ei.b[ii].previewYaw) && void 0 !== ui ? ui : 0)
+        ...St.d.store,
+        yaw: St.d.store.yaw + (null !== (rt = kt.c[tt].previewYaw) && void 0 !== rt ? rt : 0)
       }
     }
 
-    function mi(ii, ui) {
-      ii instanceof Promise ? ii.then(ui).catch((ii => {
-        console.error("Couldn't open the preview", ii)
-      })) : ui(ii)
+    function gt(tt, rt) {
+      tt instanceof Promise ? tt.then(rt).catch((tt => {
+        console.error("Couldn't open the preview", tt)
+      })) : rt(tt)
     }
-    class li {
-      constructor(ii) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, mi(ii, (ii => {
-          this.closed ? ii.close() : (this.opened = ii, null !== this.size && ii.resize(this.size.width, this.size.height), null !== this.view && ii.show(this.view))
+    class Lt {
+      constructor(tt) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, gt(tt, (tt => {
+          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
         }))
       }
-      show(ii) {
-        var ui;
-        this.view = ii, null === (ui = this.opened) || void 0 === ui || ui.show(ii)
+      show(tt) {
+        var rt;
+        this.view = tt, null === (rt = this.opened) || void 0 === rt || rt.show(tt)
       }
-      resize(ii, ui) {
-        var Ui;
+      resize(tt, rt) {
+        var Bt;
         this.size = {
-          width: ii,
-          height: ui
-        }, null === (Ui = this.opened) || void 0 === Ui || Ui.resize(ii, ui)
+          width: tt,
+          height: rt
+        }, null === (Bt = this.opened) || void 0 === Bt || Bt.resize(tt, rt)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    class Gi {
-      constructor(ii) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ii).then((ii => ii.ready)), mi(ii, (ii => {
-          if (this.closed) ii.close();
+    class Yt {
+      constructor(tt) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), gt(tt, (tt => {
+          if (this.closed) tt.close();
           else {
-            this.opened = ii, null !== this.size && ii.resize(...this.size);
-            for (const [ui, Ui] of this.cosmetics) ii.setCosmetic(ui, Ui);
-            null !== this.armour && ii.setArmour(this.armour), this.still && ii.setStill(!0), this.sceneShown && ii.showScene(!0), this.parked && ii.setParked(!0)
+            this.opened = tt, null !== this.size && tt.resize(...this.size);
+            for (const [rt, Bt] of this.cosmetics) tt.setCosmetic(rt, Bt);
+            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.sceneShown && tt.showScene(!0), this.parked && tt.setParked(!0)
           }
         }))
       }
@@ -285,85 +285,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ii, ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui ? void 0 : ui.isReady()) && void 0 !== ii && ii
+        var tt, rt;
+        return null !== (tt = null === (rt = this.opened) || void 0 === rt ? void 0 : rt.isReady()) && void 0 !== tt && tt
       }
-      setCosmetic(ii, ui) {
-        var Ui;
-        this.cosmetics.set(ii, ui), null === (Ui = this.opened) || void 0 === Ui || Ui.setCosmetic(ii, ui)
+      setCosmetic(tt, rt) {
+        var Bt;
+        this.cosmetics.set(tt, rt), null === (Bt = this.opened) || void 0 === Bt || Bt.setCosmetic(tt, rt)
       }
-      setNametag(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setNametag(ii)
+      setNametag(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setNametag(tt)
       }
-      playEmote(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.playEmote(ii)
+      playEmote(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.playEmote(tt)
       }
-      setArmour(ii) {
-        var ui;
-        this.armour = ii, null === (ui = this.opened) || void 0 === ui || ui.setArmour(ii)
+      setArmour(tt) {
+        var rt;
+        this.armour = tt, null === (rt = this.opened) || void 0 === rt || rt.setArmour(tt)
       }
-      showScene(ii) {
-        var ui;
-        this.sceneShown = ii, null === (ui = this.opened) || void 0 === ui || ui.showScene(ii)
+      showScene(tt) {
+        var rt;
+        this.sceneShown = tt, null === (rt = this.opened) || void 0 === rt || rt.showScene(tt)
       }
-      setParked(ii) {
-        var ui;
-        this.parked = ii, null === (ui = this.opened) || void 0 === ui || ui.setParked(ii)
+      setParked(tt) {
+        var rt;
+        this.parked = tt, null === (rt = this.opened) || void 0 === rt || rt.setParked(tt)
       }
-      setStill(ii) {
-        var ui;
-        this.still = ii, null === (ui = this.opened) || void 0 === ui || ui.setStill(ii)
+      setStill(tt) {
+        var rt;
+        this.still = tt, null === (rt = this.opened) || void 0 === rt || rt.setStill(tt)
       }
-      setOrbit(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setOrbit(ii)
+      setOrbit(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setOrbit(tt)
       }
       resetCamera() {
-        var ii;
-        null === (ii = this.opened) || void 0 === ii || ii.resetCamera()
+        var tt;
+        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
       }
-      setZoom(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setZoom(ii)
+      setZoom(tt) {
+        var rt;
+        null === (rt = this.opened) || void 0 === rt || rt.setZoom(tt)
       }
-      async untilDrawn(ii) {
-        var ui;
-        await this.ready, await (null === (ui = this.opened) || void 0 === ui ? void 0 : ui.untilDrawn(ii))
+      async untilDrawn(tt) {
+        var rt;
+        await this.ready, await (null === (rt = this.opened) || void 0 === rt ? void 0 : rt.untilDrawn(tt))
       }
       async untilShown() {
-        var ii, ui;
-        await this.ready, await (null === (ii = this.opened) || void 0 === ii || null === (ui = ii.untilShown) || void 0 === ui ? void 0 : ui.call(ii))
+        var tt, rt;
+        await this.ready, await (null === (tt = this.opened) || void 0 === tt || null === (rt = tt.untilShown) || void 0 === rt ? void 0 : rt.call(tt))
       }
       drawWaitState() {
-        var ii, ui, Ui;
+        var tt, rt, Bt;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (ii = null === (ui = (Ui = this.opened).drawWaitState) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : {}
+        } : null !== (tt = null === (rt = (Bt = this.opened).drawWaitState) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : {}
       }
       cantDraw() {
-        var ii, ui, Ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui || null === (Ui = ui.cantDraw) || void 0 === Ui ? void 0 : Ui.call(ui)) && void 0 !== ii && ii
+        var tt, rt, Bt;
+        return null !== (tt = null === (rt = this.opened) || void 0 === rt || null === (Bt = rt.cantDraw) || void 0 === Bt ? void 0 : Bt.call(rt)) && void 0 !== tt && tt
       }
       resize() {
-        for (var ii, ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
-        this.size = Ui, null === (ii = this.opened) || void 0 === ii || ii.resize(...Ui)
+        for (var tt, rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
+        this.size = Bt, null === (tt = this.opened) || void 0 === tt || tt.resize(...Bt)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    const Ii = new class {
+    const Dt = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ii) {
-        this.host = ii
+      setHost(tt) {
+        this.host = tt
       }
-      setDefaultHost(ii) {
-        this.makeDefault = ii
+      setDefaultHost(tt) {
+        this.makeDefault = tt
       }
       hostNow() {
         return this.current()
@@ -375,207 +375,207 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ii) {
-        return new li(this.current().openMob(ii))
+      openMob(tt) {
+        return new Lt(this.current().openMob(tt))
       }
-      openPet(ii) {
-        return new li(this.current().openPet(ii))
+      openPet(tt) {
+        return new Lt(this.current().openPet(tt))
       }
-      openMobLineup(ii) {
-        return new li(this.current().openMobLineup(ii))
+      openMobLineup(tt) {
+        return new Lt(this.current().openMobLineup(tt))
       }
       client() {
         return this.current().client
       }
-      openCharacter(ii, ui) {
-        return new Gi(this.current().openCharacter(ii, ui))
+      openCharacter(tt, rt) {
+        return new Yt(this.current().openCharacter(tt, rt))
       }
     }
   },
-  39387: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei.c,
-      e: () => Wi,
-      i: () => ei.e
+  39432: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => kt.e,
+      e: () => Nt,
+      h: () => kt.i
     });
-    var ei = Ui(39391);
-    class Ri {
+    var kt = Bt(39436);
+    class St {
       constructor() {
         this.client = "wasm"
       }
-      open(ii) {
-        return Ui.e(231).then((() => Ui(13439))).then((ii => ii.loadWasmPreviews())).then((() => {
-          const ui = ei.e.hostNow();
-          if (ui === this) throw new Error("the wasm client's previews set no host");
-          return ii(ui)
+      open(tt) {
+        return Bt.e(231).then((() => Bt(13360))).then((tt => tt.loadWasmPreviews())).then((() => {
+          const rt = kt.i.hostNow();
+          if (rt === this) throw new Error("the wasm client's previews set no host");
+          return tt(rt)
         }))
       }
-      openMob(ii) {
-        return this.open((ui => ui.openMob(ii)))
+      openMob(tt) {
+        return this.open((rt => rt.openMob(tt)))
       }
-      openPet(ii) {
-        return this.open((ui => ui.openPet(ii)))
+      openPet(tt) {
+        return this.open((rt => rt.openPet(tt)))
       }
-      openMobLineup(ii) {
-        return this.open((ui => ui.openMobLineup(ii)))
+      openMobLineup(tt) {
+        return this.open((rt => rt.openMobLineup(tt)))
       }
-      openCharacter(ii, ui) {
-        return this.open((Ui => Ui.openCharacter(ii, ui)))
+      openCharacter(tt, rt) {
+        return this.open((Bt => Bt.openCharacter(tt, rt)))
       }
     }
 
-    function Wi(ii) {
-      return ei.e.openMobLineup(ii)
+    function Nt(tt) {
+      return kt.i.openMobLineup(tt)
     }
-    ei.e.setDefaultHost((() => new Ri))
+    kt.i.setDefaultHost((() => new St))
   },
-  41589: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => ti,
-      E: () => qi,
-      e: () => Hi,
-      g: () => di,
-      i: () => Vi,
-      m: () => gi,
-      n: () => Oi,
-      q: () => Ti,
-      r: () => si,
-      s: () => Ei,
-      t: () => ri,
-      x: () => ki
+  41648: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      A: () => Pt,
+      D: () => ct,
+      E: () => wt,
+      I: () => Ot,
+      c: () => Ft,
+      e: () => Zt,
+      f: () => yt,
+      j: () => jt,
+      m: () => Qt,
+      o: () => ht,
+      s: () => Xt,
+      w: () => pt
     });
-    var ei = Ui(7442);
-    const Ri = 30,
-      Wi = 4,
-      mi = 10,
-      li = 5,
-      Gi = 3;
-    let Ii = 0,
-      vi = [],
-      Si = !1,
-      Pi = !1,
-      Di = null,
-      Zi = !1,
-      Xi = Number.NEGATIVE_INFINITY,
-      Qi = [],
-      zi = [],
-      Yi = [];
+    var kt = Bt(7323);
+    const St = 30,
+      Nt = 4,
+      gt = 10,
+      Lt = 5,
+      Yt = 3;
+    let Dt = 0,
+      dt = [],
+      xt = !1,
+      nt = !1,
+      Ut = null,
+      Mt = !1,
+      it = Number.NEGATIVE_INFINITY,
+      Wt = [],
+      ft = [],
+      Kt = [];
 
-    function di() {
-      0 === Ii && (Si = !1, Pi = !1, Di = null, Zi = !1), Ii++;
-      let ii = !1;
+    function Zt() {
+      0 === Dt && (xt = !1, nt = !1, Ut = null, Mt = !1), Dt++;
+      let tt = !1;
       return () => {
-        ii || (ii = !0, Ii--)
+        tt || (tt = !0, Dt--)
       }
     }
 
-    function si() {
-      var ii;
-      let ui = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ri,
-        Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      Ii + vi.length === 0 && (Si = !1);
-      const ei = {
-        fps: ui,
-        costAware: null !== (ii = Ui.costAware) && void 0 !== ii && ii
+    function Xt() {
+      var tt;
+      let rt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : St,
+        Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      Dt + dt.length === 0 && (xt = !1);
+      const kt = {
+        fps: rt,
+        costAware: null !== (tt = Bt.costAware) && void 0 !== tt && tt
       };
-      return ei.costAware && !vi.some(ji) && (zi = []), vi.push(ei), () => {
-        const ii = vi.indexOf(ei);
-        ii >= 0 && vi.splice(ii, 1)
+      return kt.costAware && !dt.some(bt) && (ft = []), dt.push(kt), () => {
+        const tt = dt.indexOf(kt);
+        tt >= 0 && dt.splice(tt, 1)
       }
     }
 
-    function Oi(ii) {
-      ii && !Pi && (Pi = !0, Di = performance.now())
+    function Qt(tt) {
+      tt && !nt && (nt = !0, Ut = performance.now())
     }
 
-    function ti() {
-      return Di
+    function wt() {
+      return Ut
     }
 
-    function Ti(ii) {
-      Zi = ii
+    function ht(tt) {
+      Mt = tt
     }
 
-    function qi() {
-      return Zi
+    function Ot() {
+      return Mt
     }
 
-    function gi(ii) {
-      Si = ii
+    function jt(tt) {
+      xt = tt
     }
 
-    function ri() {
-      return Ii > 0
+    function Pt() {
+      return Dt > 0
     }
 
-    function ki(ii) {
-      if ((0, ei.b)(ii), Ii + vi.length > 0) {
-        const ui = ni() ? zi.length < Gi ? 0 : Math.min(...zi) : 0;
-        if (Si || ii - Xi < function(ii, ui) {
-            return Math.max(1e3 / ii, mi * ui)
-          }(Math.min(Ii > 0 ? Ri : 1 / 0, ...vi.map((ii => ii.fps))), ui) - Wi) return !1
+    function ct(tt) {
+      if ((0, kt.d)(tt), Dt + dt.length > 0) {
+        const rt = mt() ? ft.length < Yt ? 0 : Math.min(...ft) : 0;
+        if (xt || tt - it < function(tt, rt) {
+            return Math.max(1e3 / tt, gt * rt)
+          }(Math.min(Dt > 0 ? St : 1 / 0, ...dt.map((tt => tt.fps))), rt) - Nt) return !1
       }
-      return Xi = ii, !0
+      return it = tt, !0
     }
 
-    function ji(ii) {
-      return ii.costAware
+    function bt(tt) {
+      return tt.costAware
     }
 
-    function ni() {
-      return 0 === Ii && vi.length > 0 && vi.every(ji)
+    function mt() {
+      return 0 === Dt && dt.length > 0 && dt.every(bt)
     }
 
-    function Vi() {
-      const ii = {
+    function yt() {
+      const tt = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return Yi.push(ii), () => (Yi = Yi.filter((ui => ui !== ii)), ii)
+      return Kt.push(tt), () => (Kt = Kt.filter((rt => rt !== tt)), tt)
     }
 
-    function Hi(ii) {
-      return Qi.push(ii), () => {
-        Qi = Qi.filter((ui => ui !== ii))
+    function Ft(tt) {
+      return Wt.push(tt), () => {
+        Wt = Wt.filter((rt => rt !== tt))
       }
     }
 
-    function Ei(ii) {
-      ni() && (zi.push(ii), zi.length > li && zi.shift());
-      for (const ei of Yi) ei.draws++, ei.costMs += ii, ei.maxMs = Math.max(ei.maxMs, ii);
-      if (0 === Qi.length) return;
-      const ui = Qi;
-      Qi = [];
-      for (const ei of ui) try {
-        ei()
-      } catch (Ui) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Ui)
+    function pt(tt) {
+      mt() && (ft.push(tt), ft.length > Lt && ft.shift());
+      for (const kt of Kt) kt.draws++, kt.costMs += tt, kt.maxMs = Math.max(kt.maxMs, tt);
+      if (0 === Wt.length) return;
+      const rt = Wt;
+      Wt = [];
+      for (const kt of rt) try {
+        kt()
+      } catch (Bt) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Bt)
       }
     }
   },
-  41611: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  41667: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => St
     });
-    const ei = {
-      wait: function(ii) {
-        return new Promise((ui => {
-          setTimeout(ui, ii)
+    const kt = {
+      wait: function(tt) {
+        return new Promise((rt => {
+          setTimeout(rt, tt)
         }))
       },
       stallMs: 2e4
     };
-    class Ri {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ei;
-        this.url = ii, this.options = ui, this.timing = Ui, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ii
+    class St {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kt;
+        this.url = tt, this.options = rt, this.timing = Bt, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = tt
       }
       ready() {
         if (null === this.fetched) {
-          const ii = new AbortController;
-          this.fetchAbort = ii, this.fetched = this.fetchWithRetries(ii.signal).then((ui => (this.fetchAbort === ii && (this.fetchAbort = null), ui)))
+          const tt = new AbortController;
+          this.fetchAbort = tt, this.fetched = this.fetchWithRetries(tt.signal).then((rt => (this.fetchAbort === tt && (this.fetchAbort = null), rt)))
         }
         return this.fetched
       }
@@ -591,51 +591,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ii) {
-        for (let ui = 0;; ui++) {
-          const Ui = new URL(this.url);
-          if (ui > 0 && Ui.searchParams.set("cache-bust", `${Date.now()}-${ui}`), await this.fetchWhole(Ui, ii)) return this.scriptUrl = Ui, !0;
-          if (ui >= 3 || ii.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** ui), ii.aborted) return !1
+      async fetchWithRetries(tt) {
+        for (let rt = 0;; rt++) {
+          const Bt = new URL(this.url);
+          if (rt > 0 && Bt.searchParams.set("cache-bust", `${Date.now()}-${rt}`), await this.fetchWhole(Bt, tt)) return this.scriptUrl = Bt, !0;
+          if (rt >= 3 || tt.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** rt), tt.aborted) return !1
         }
       }
-      async fetchWhole(ii, ui) {
-        const Ui = new AbortController;
-        let ei;
-        const Ri = () => {
-            clearTimeout(ei), ei = setTimeout((() => {
-              Ui.abort()
+      async fetchWhole(tt, rt) {
+        const Bt = new AbortController;
+        let kt;
+        const St = () => {
+            clearTimeout(kt), kt = setTimeout((() => {
+              Bt.abort()
             }), this.timing.stallMs)
           },
-          Wi = () => {
-            Ui.abort()
+          Nt = () => {
+            Bt.abort()
           };
-        ui.addEventListener("abort", Wi, {
+        rt.addEventListener("abort", Nt, {
           once: !0
-        }), Ri();
+        }), St();
         try {
-          var mi;
-          const ui = await fetch(ii, {
-            signal: Ui.signal
+          var gt;
+          const rt = await fetch(tt, {
+            signal: Bt.signal
           });
-          if (!ui.ok) return !1;
-          const ei = null === (mi = ui.body) || void 0 === mi ? void 0 : mi.getReader();
-          if (!ei) return !1;
+          if (!rt.ok) return !1;
+          const kt = null === (gt = rt.body) || void 0 === gt ? void 0 : gt.getReader();
+          if (!kt) return !1;
           for (;;) {
             const {
-              done: ii
-            } = await ei.read();
-            if (ii) return !0;
-            Ri()
+              done: tt
+            } = await kt.read();
+            if (tt) return !0;
+            St()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(ei), ui.removeEventListener("abort", Wi)
+          clearTimeout(kt), rt.removeEventListener("abort", Nt)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

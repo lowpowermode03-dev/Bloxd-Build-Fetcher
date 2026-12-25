@@ -1,176 +1,176 @@
 export const id = 207;
 export const ids = [207];
 export const modules = {
-  10636: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ki,
-      e: () => ji,
-      f: () => qi,
-      h: () => Ti
+  10644: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => ct,
+      f: () => bt,
+      j: () => Ot,
+      k: () => ht
     });
-    var ei = Ui(6185);
-    const Ri = 8,
-      Wi = 3,
-      mi = 1,
-      li = 2,
-      Gi = 4,
-      Ii = 8,
-      vi = 16,
-      Si = 32,
-      Pi = 64,
-      Di = 128,
-      Zi = 256,
-      Xi = 512,
-      Qi = 1024,
-      zi = 2048,
-      Yi = 16384,
-      di = 32768,
-      si = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", ei.o, ei.k];
+    var kt = Bt(6052);
+    const St = 8,
+      Nt = 3,
+      gt = 1,
+      Lt = 2,
+      Yt = 4,
+      Dt = 8,
+      dt = 16,
+      xt = 32,
+      nt = 64,
+      Ut = 128,
+      Mt = 256,
+      it = 512,
+      Wt = 1024,
+      ft = 2048,
+      Kt = 16384,
+      Zt = 32768,
+      Xt = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", kt.l, kt.j];
 
-    function Oi(ii) {
-      if (!ii) return 0;
-      const ui = si.indexOf(ii);
-      if (ui <= 0) throw new Error(`"${ii}" is not a shader pack hook function`);
-      return ui
+    function Qt(tt) {
+      if (!tt) return 0;
+      const rt = Xt.indexOf(tt);
+      if (rt <= 0) throw new Error(`"${tt}" is not a shader pack hook function`);
+      return rt
     }
 
-    function ti(ii) {
-      if (0 === ii) return null;
-      const ui = si[ii];
-      if (void 0 === ui) throw new Error(`${ii} is not a shader pack hook function id`);
-      return ui
+    function wt(tt) {
+      if (0 === tt) return null;
+      const rt = Xt[tt];
+      if (void 0 === rt) throw new Error(`${tt} is not a shader pack hook function id`);
+      return rt
     }
 
-    function Ti(ii) {
-      const ui = ei.e.length;
+    function ht(tt) {
+      const rt = kt.d.length;
       return {
-        strict: ii >= ui,
-        program: ei.e[ii % ui]
+        strict: tt >= rt,
+        program: kt.d[tt % rt]
       }
     }
 
-    function qi(ii) {
-      return Number(ii.strict) * ei.e.length + ei.e.indexOf(ii.program)
+    function Ot(tt) {
+      return Number(tt.strict) * kt.d.length + kt.d.indexOf(tt.program)
     }
 
-    function gi(ii) {
-      return "" === ii ? [] : ii.split(" ")
+    function jt(tt) {
+      return "" === tt ? [] : tt.split(" ")
     }
 
-    function ri(ii) {
-      if (null === ii) return 0;
-      if (ii === ei.o) return Zi;
-      if (ii === ei.k) return Xi;
-      throw new Error(`"${ii}" is not what bloxdSky calls`)
+    function Pt(tt) {
+      if (null === tt) return 0;
+      if (tt === kt.l) return Mt;
+      if (tt === kt.j) return it;
+      throw new Error(`"${tt}" is not what bloxdSky calls`)
     }
 
-    function ki(ii) {
-      const ui = {
-        variantFlags: new Uint16Array(Ri),
-        hooks: new Uint8Array(Ri * Wi),
-        moduleCodes: Array(Ri).fill(""),
-        reads: Array(2 * Ri).fill("")
+    function ct(tt) {
+      const rt = {
+        variantFlags: new Uint16Array(St),
+        hooks: new Uint8Array(St * Nt),
+        moduleCodes: Array(St).fill(""),
+        reads: Array(2 * St).fill("")
       };
-      for (const Ui of ii) {
-        const ii = qi(Ui.key),
-          ei = (ii, ui) => null === Ui.hooks.surface || Ui.reads.fragment.includes(ii) ? 0 : ui;
-        ui.variantFlags[ii] = (Ui.sceneDepth ? mi : 0) | (Ui.movesVertices ? li : 0) | (Ui.sunShadow ? Gi : 0) | (Ui.airShadow ? Ii : 0) | (Ui.discards ? vi : 0) | ei("localPosition", Si) | ei("enchantSpeed", Pi) | ei("enchantTier", Di) | ri(Ui.sky) | (Ui.noise ? Qi : 0) | (Ui.stars ? zi : 0) | (Ui.texel ? Yi : 0) | (Ui.skyCells ? di : 0), ui.hooks[ii * Wi] = Oi(Ui.hooks.vertex), ui.hooks[ii * Wi + 1] = Oi(Ui.hooks.surface), ui.hooks[ii * Wi + 2] = Oi(Ui.hooks.light), ui.moduleCodes[ii] = Ui.moduleCode, ui.reads[2 * ii] = Ui.reads.vertex.join(" "), ui.reads[2 * ii + 1] = Ui.reads.fragment.join(" ")
+      for (const Bt of tt) {
+        const tt = Ot(Bt.key),
+          kt = (tt, rt) => null === Bt.hooks.surface || Bt.reads.fragment.includes(tt) ? 0 : rt;
+        rt.variantFlags[tt] = (Bt.sceneDepth ? gt : 0) | (Bt.movesVertices ? Lt : 0) | (Bt.sunShadow ? Yt : 0) | (Bt.airShadow ? Dt : 0) | (Bt.discards ? dt : 0) | kt("localPosition", xt) | kt("enchantSpeed", nt) | kt("enchantTier", Ut) | Pt(Bt.sky) | (Bt.noise ? Wt : 0) | (Bt.stars ? ft : 0) | (Bt.texel ? Kt : 0) | (Bt.skyCells ? Zt : 0), rt.hooks[tt * Nt] = Qt(Bt.hooks.vertex), rt.hooks[tt * Nt + 1] = Qt(Bt.hooks.surface), rt.hooks[tt * Nt + 2] = Qt(Bt.hooks.light), rt.moduleCodes[tt] = Bt.moduleCode, rt.reads[2 * tt] = Bt.reads.vertex.join(" "), rt.reads[2 * tt + 1] = Bt.reads.fragment.join(" ")
       }
-      if (ii.some((ii => void 0 !== ii.retryModuleCode))) {
-        const Ui = Array(Ri).fill("");
-        for (const ui of ii) Ui[qi(ui.key)] = ui.retryModuleCode ?? "";
-        ui.moduleCodes.push(...Ui)
+      if (tt.some((tt => void 0 !== tt.retryModuleCode))) {
+        const Bt = Array(St).fill("");
+        for (const rt of tt) Bt[Ot(rt.key)] = rt.retryModuleCode ?? "";
+        rt.moduleCodes.push(...Bt)
       }
-      return ui
+      return rt
     }
 
-    function ji(ii) {
+    function bt(tt) {
       const {
-        hooks: ui,
-        moduleCodes: Ui,
-        reads: Si
-      } = ii;
-      return Array.from(ii.variantFlags, ((ii, Pi) => {
-        const Di = Pi * Wi,
-          si = Ui[Ri + Pi];
+        hooks: rt,
+        moduleCodes: Bt,
+        reads: xt
+      } = tt;
+      return Array.from(tt.variantFlags, ((tt, nt) => {
+        const Ut = nt * Nt,
+          Xt = Bt[St + nt];
         return {
-          key: Ti(Pi),
+          key: ht(nt),
           hooks: {
-            vertex: ti(ui[Di]),
-            surface: ti(ui[Di + 1]),
-            light: ti(ui[Di + 2])
+            vertex: wt(rt[Ut]),
+            surface: wt(rt[Ut + 1]),
+            light: wt(rt[Ut + 2])
           },
-          moduleCode: Ui[Pi],
-          sceneDepth: 0 !== (ii & mi),
-          sunShadow: 0 !== (ii & Gi),
-          airShadow: 0 !== (ii & Ii),
-          movesVertices: 0 !== (ii & li),
-          discards: 0 !== (ii & vi),
-          sky: 0 !== (ii & Zi) ? ei.o : 0 !== (ii & Xi) ? ei.k : null,
-          noise: 0 !== (ii & Qi),
-          stars: 0 !== (ii & zi),
-          texel: 0 !== (ii & Yi),
-          skyCells: 0 !== (ii & di),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Ui[Pi]),
+          moduleCode: Bt[nt],
+          sceneDepth: 0 !== (tt & gt),
+          sunShadow: 0 !== (tt & Yt),
+          airShadow: 0 !== (tt & Dt),
+          movesVertices: 0 !== (tt & Lt),
+          discards: 0 !== (tt & dt),
+          sky: 0 !== (tt & Mt) ? kt.l : 0 !== (tt & it) ? kt.j : null,
+          noise: 0 !== (tt & Wt),
+          stars: 0 !== (tt & ft),
+          texel: 0 !== (tt & Kt),
+          skyCells: 0 !== (tt & Zt),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Bt[nt]),
           reads: {
-            vertex: gi(Si[2 * Pi]),
-            fragment: gi(Si[2 * Pi + 1])
+            vertex: jt(xt[2 * nt]),
+            fragment: jt(xt[2 * nt + 1])
           },
-          ...si ? {
-            retryModuleCode: si
+          ...Xt ? {
+            retryModuleCode: Xt
           } : {}
         }
       }))
     }
   },
-  41954: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => li,
-      E: () => Gi,
-      F: () => mi,
-      H: () => di,
-      L: () => Qi,
-      N: () => zi,
-      Q: () => Yi,
-      b: () => Ri,
-      d: () => ei,
-      e: () => Xi,
-      h: () => Di,
-      l: () => si,
-      o: () => vi,
-      s: () => Si,
-      t: () => Wi,
-      x: () => Ii
+  42008: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      D: () => Lt,
+      H: () => Yt,
+      K: () => gt,
+      M: () => Zt,
+      P: () => Wt,
+      Q: () => ft,
+      R: () => Kt,
+      e: () => St,
+      i: () => kt,
+      k: () => it,
+      n: () => Ut,
+      o: () => Xt,
+      q: () => dt,
+      u: () => xt,
+      w: () => Nt,
+      z: () => Dt
     });
-    const ei = 3,
-      Ri = 0,
-      Wi = 1,
-      mi = 2,
-      li = {
+    const kt = 3,
+      St = 0,
+      Nt = 1,
+      gt = 2,
+      Lt = {
         uniform: 3,
-        XD: 4,
+        cU: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      Gi = 10,
-      Ii = {
+      Yt = 10,
+      Dt = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      vi = {
+      dt = {
         texture: 14,
         sampler: 15
       },
-      Si = 256,
-      Pi = "BloxdPackInputs",
-      Di = "bloxdPackInputs",
-      Zi = [{
+      xt = 256,
+      nt = "BloxdPackInputs",
+      Ut = "bloxdPackInputs",
+      Mt = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -195,93 +195,93 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Xi = 80;
+      it = 80;
 
-    function Qi() {
-      const ii = Zi.map((ii => {
+    function Wt() {
+      const tt = Mt.map((tt => {
           let {
-            name: ui,
-            type: Ui
-          } = ii;
-          return `    ${ui}: ${Ui},\n`
+            name: rt,
+            type: Bt
+          } = tt;
+          return `    ${rt}: ${Bt},\n`
         })).join(""),
-        ui = `@group(${ei})`,
-        Ui = vi;
-      return `struct ${Pi} {\n${ii}}\n${ui} @binding(${Ri}) var<uniform> ${Di}: ${Pi};\n${ui} @binding(${Ui.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${ui} @binding(${Ui.sampler}) var bloxdNoiseSampler: sampler;\n`
+        rt = `@group(${kt})`,
+        Bt = dt;
+      return `struct ${nt} {\n${tt}}\n${rt} @binding(${St}) var<uniform> ${Ut}: ${nt};\n${rt} @binding(${Bt.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${rt} @binding(${Bt.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function zi() {
-      const ii = new Uint8Array(Si * Si * 4);
-      for (let ui = 0; ui < ii.length; ui++) {
-        let Ui = ui ^ ui >>> 16;
-        Ui = Math.imul(Ui, 2146121005), Ui ^= Ui >>> 15, Ui = Math.imul(Ui, 2221713035), ii[ui] = (Ui ^ Ui >>> 16) >>> 24
+    function ft() {
+      const tt = new Uint8Array(xt * xt * 4);
+      for (let rt = 0; rt < tt.length; rt++) {
+        let Bt = rt ^ rt >>> 16;
+        Bt = Math.imul(Bt, 2146121005), Bt ^= Bt >>> 15, Bt = Math.imul(Bt, 2221713035), tt[rt] = (Bt ^ Bt >>> 16) >>> 24
       }
-      return ii
+      return tt
     }
 
-    function Yi(ii, ui) {
-      const Ui = new DataView(ii, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Xi),
-        [ei, Ri, Wi, mi, li, Gi] = Zi;
-      Ui.setFloat32(ei.offset, ui.seconds, !0), Ui.setUint32(Ri.offset, ui.lit ? 1 : 0, !0);
-      for (let Ii = 0; Ii < 3; Ii++) Ui.setInt32(Wi.offset + 4 * Ii, ui.renderOffset[Ii], !0), Ui.setFloat32(mi.offset + 4 * Ii, ui.sunDirection[Ii], !0), Ui.setFloat32(li.offset + 4 * Ii, ui.eyePosition[Ii], !0), Ui.setFloat32(Gi.offset + 4 * Ii, ui.shadowDirection[Ii], !0)
+    function Kt(tt, rt) {
+      const Bt = new DataView(tt, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, it),
+        [kt, St, Nt, gt, Lt, Yt] = Mt;
+      Bt.setFloat32(kt.offset, rt.seconds, !0), Bt.setUint32(St.offset, rt.lit ? 1 : 0, !0);
+      for (let Dt = 0; Dt < 3; Dt++) Bt.setInt32(Nt.offset + 4 * Dt, rt.renderOffset[Dt], !0), Bt.setFloat32(gt.offset + 4 * Dt, rt.sunDirection[Dt], !0), Bt.setFloat32(Lt.offset + 4 * Dt, rt.eyePosition[Dt], !0), Bt.setFloat32(Yt.offset + 4 * Dt, rt.shadowDirection[Dt], !0)
     }
 
-    function di(ii) {
-      const ui = new Uint32Array(Math.max(1, ii.length));
-      return ii.forEach(((ii, Ui) => {
+    function Zt(tt) {
+      const rt = new Uint32Array(Math.max(1, tt.length));
+      return tt.forEach(((tt, Bt) => {
         let {
-          id: ei,
-          rotation: Ri
-        } = ii;
-        ui[Ui] = 65535 & ei | (3 & Ri) << 16
-      })), ui
+          id: kt,
+          rotation: St
+        } = tt;
+        rt[Bt] = 65535 & kt | (3 & St) << 16
+      })), rt
     }
-    const si = {
+    const Xt = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  54656: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      SHADER_PACK_BUILT_IN_PRESETS: () => Ri.b,
-      SHADER_PACK_INPUTS_BINDING: () => mi.b,
-      SHADER_PACK_INPUTS_GROUP: () => mi.d,
-      SHADER_PACK_INPUTS_SIZE: () => mi.e,
-      SHADER_PACK_INPUTS_VAR: () => mi.h,
-      SHADER_PACK_MODES: () => mi.l,
-      SHADER_PACK_NOISE_BINDINGS: () => mi.o,
-      SHADER_PACK_NOISE_SIZE: () => mi.s,
-      SHADER_PACK_PROGRAMS: () => ei.e,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => mi.t,
-      SHADER_PACK_SKY_BINDINGS: () => mi.x,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => mi.A,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => mi.E,
-      SHADER_PACK_TEXTURES_BINDING: () => mi.F,
-      SKY_ACCESSOR: () => ei.h,
-      SKY_DEFAULT_ACCESSOR: () => ei.k,
-      SKY_HOOK: () => ei.o,
-      builtInPresetId: () => Ri.e,
-      builtInPresetLevers: () => Ri.g,
-      builtInPresetRunsIn: () => Ri.j,
-      encodeTextureLayers: () => mi.H,
-      flattenVariants: () => Wi.d,
-      hasPlantlessTwin: () => Ri.m,
-      isBuiltInPreset: () => Ri.q,
-      isVariantOff: () => ei.q,
-      packRunsIn: () => ei.u,
-      pagePackRunsIn: () => Ri.r,
-      shaderPackInputsWgsl: () => mi.L,
-      shaderPackNoiseTexels: () => mi.N,
-      shaderPackVariantKeys: () => ei.x,
-      variantKeyId: () => ei.B,
-      writeShaderPackInputs: () => mi.Q
+  54506: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => St.d,
+      SHADER_PACK_INPUTS_BINDING: () => gt.e,
+      SHADER_PACK_INPUTS_GROUP: () => gt.i,
+      SHADER_PACK_INPUTS_SIZE: () => gt.k,
+      SHADER_PACK_INPUTS_VAR: () => gt.n,
+      SHADER_PACK_MODES: () => gt.o,
+      SHADER_PACK_NOISE_BINDINGS: () => gt.q,
+      SHADER_PACK_NOISE_SIZE: () => gt.u,
+      SHADER_PACK_PROGRAMS: () => kt.d,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => gt.w,
+      SHADER_PACK_SKY_BINDINGS: () => gt.z,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => gt.D,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => gt.H,
+      SHADER_PACK_TEXTURES_BINDING: () => gt.K,
+      SKY_ACCESSOR: () => kt.g,
+      SKY_DEFAULT_ACCESSOR: () => kt.j,
+      SKY_HOOK: () => kt.l,
+      builtInPresetId: () => St.e,
+      builtInPresetLevers: () => St.g,
+      builtInPresetRunsIn: () => St.i,
+      encodeTextureLayers: () => gt.M,
+      flattenVariants: () => Nt.b,
+      hasPlantlessTwin: () => St.l,
+      isBuiltInPreset: () => St.n,
+      isVariantOff: () => kt.p,
+      packRunsIn: () => kt.s,
+      pagePackRunsIn: () => St.o,
+      shaderPackInputsWgsl: () => gt.P,
+      shaderPackNoiseTexels: () => gt.Q,
+      shaderPackVariantKeys: () => kt.u,
+      variantKeyId: () => kt.y,
+      writeShaderPackInputs: () => gt.R
     });
-    var ei = Ui(6185),
-      Ri = Ui(6183),
-      Wi = Ui(10636),
-      mi = Ui(41954)
+    var kt = Bt(6052),
+      St = Bt(6046),
+      Nt = Bt(10644),
+      gt = Bt(42008)
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

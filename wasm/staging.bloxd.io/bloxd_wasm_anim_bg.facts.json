@@ -2,17 +2,17 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "staging.bloxd.io",
-  "build": "4rici8.5a649d89",
-  "url": "https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.7806736491851fd3b34d.wasm",
-  "sha256": "3177526810935da3a50e9464e9f1f723ac4d5be4530adabc25af1090bf6ac5d1",
-  "analyzed_at": "2026-12-25T00:02:15+09:00",
+  "build": "bh5xp.f7492d1c",
+  "url": "https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.3c6b0f9a84301dbf75c9.wasm",
+  "sha256": "28a0c4feaa7d2beb551d2cca0e97647691cdaf5c0ebe9e36d5e86eab0d5f1817",
+  "analyzed_at": "2026-12-26T06:01:44+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
   "schema": 1,
   "header": {
    "version": 1,
-   "size": 429190
+   "size": 429398
   },
   "sections": [
    {
@@ -77,7 +77,7 @@
    {
     "id": 11,
     "name": "data",
-    "bytes": 171243,
+    "bytes": 171451,
     "count": 23
    },
    {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "XvY5",
-    "name": "qQJo",
+    "module": "gjqS",
+    "name": "Q4gi",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "XvY5",
-    "name": "Jv1O",
+    "module": "gjqS",
+    "name": "SlU2",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "XvY5",
-    "name": "i97p",
+    "module": "gjqS",
+    "name": "Oq0P",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "XvY5",
-    "name": "e1DD",
+    "module": "gjqS",
+    "name": "ktpj",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "XvY5",
-    "name": "YbYu",
+    "module": "gjqS",
+    "name": "tR2c",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,40 +176,16 @@
   ],
   "exports": [
    {
-    "name": "zndq",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
-   },
-   {
-    "name": "OqvP",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "ayj6",
+    "name": "pEl2",
     "kind": "func",
     "index": 213,
     "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "vQA2",
+    "name": "akFM",
     "kind": "func",
     "index": 237,
     "type": "(i32 i32 i32) -> ()"
-   },
-   {
-    "name": "kwo7",
-    "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "Yf0O",
-    "kind": "func",
-    "index": 223,
-    "type": "(i32 i32 i32 i32) -> (i32)"
    },
    {
     "name": "memory",
@@ -218,22 +194,46 @@
     "type": ""
    },
    {
-    "name": "vDIB",
-    "kind": "func",
-    "index": 228,
-    "type": "(i32 i32 i32) -> (i32 i32)"
-   },
-   {
-    "name": "q5xx",
+    "name": "uJiJ",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
    },
    {
-    "name": "kKcJ",
+    "name": "nEnk",
+    "kind": "func",
+    "index": 223,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "SlYs",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "S0Ko",
+    "kind": "func",
+    "index": 261,
+    "type": "() -> ()"
+   },
+   {
+    "name": "cEEI",
     "kind": "global",
     "index": 2,
     "type": ""
+   },
+   {
+    "name": "HaN8",
+    "kind": "func",
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "h9oM",
+    "kind": "func",
+    "index": 228,
+    "type": "(i32 i32 i32) -> (i32 i32)"
    }
   ],
   "globals": [
@@ -247,13 +247,13 @@
     "index": 1,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1220088"
+    "init": "i32.const 1220296"
    },
    {
     "index": 2,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1220572"
+    "init": "i32.const 1220780"
    }
   ],
   "memories": [
@@ -283,7 +283,7 @@
   },
   "data": {
    "segments": 23,
-   "bytes": 171046,
+   "bytes": 171254,
    "details": [
     {
      "mode": 0,
@@ -293,96 +293,96 @@
     {
      "mode": 0,
      "offset": "i32.const 1198912",
-     "bytes": 6149
+     "bytes": 6357
     },
     {
      "mode": 0,
-     "offset": "i32.const 1205072",
+     "offset": "i32.const 1205280",
      "bytes": 77
     },
     {
      "mode": 0,
-     "offset": "i32.const 1205160",
+     "offset": "i32.const 1205368",
      "bytes": 139
     },
     {
      "mode": 0,
-     "offset": "i32.const 1205312",
+     "offset": "i32.const 1205520",
      "bytes": 641
     },
     {
      "mode": 0,
-     "offset": "i32.const 1205963",
+     "offset": "i32.const 1206171",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1205976",
+     "offset": "i32.const 1206184",
      "bytes": 4361
     },
     {
      "mode": 0,
-     "offset": "i32.const 1210348",
+     "offset": "i32.const 1210556",
      "bytes": 131
     },
     {
      "mode": 0,
-     "offset": "i32.const 1210491",
+     "offset": "i32.const 1210699",
      "bytes": 11
     },
     {
      "mode": 0,
-     "offset": "i32.const 1210514",
+     "offset": "i32.const 1210722",
      "bytes": 12
     },
     {
      "mode": 0,
-     "offset": "i32.const 1210544",
+     "offset": "i32.const 1210752",
      "bytes": 1089
     },
     {
      "mode": 0,
-     "offset": "i32.const 1211644",
+     "offset": "i32.const 1211852",
      "bytes": 128
     },
     {
      "mode": 0,
-     "offset": "i32.const 1211801",
+     "offset": "i32.const 1212009",
      "bytes": 8
     },
     {
      "mode": 0,
-     "offset": "i32.const 1211856",
+     "offset": "i32.const 1212064",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1211894",
+     "offset": "i32.const 1212102",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1211921",
+     "offset": "i32.const 1212129",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1212018",
+     "offset": "i32.const 1212226",
      "bytes": 2789
     },
     {
      "mode": 0,
-     "offset": "i32.const 1214873",
+     "offset": "i32.const 1215081",
      "bytes": 51
     },
     {
      "mode": 0,
-     "offset": "i32.const 1214936",
+     "offset": "i32.const 1215144",
      "bytes": 912
     },
     {
      "mode": 0,
-     "offset": "i32.const 1215859",
+     "offset": "i32.const 1216067",
      "bytes": 101
     }
    ],
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "930611e91735d7c3.821",
+   "module_name": "3fc1e4a70189b376.821",
    "producers": {}
   },
   "strings": [
@@ -1240,7 +1240,7 @@
     "text": "multiple statements are not supportedput a ?: inside the true branch of another ?: in parenthesesarrays are not supportedmaterial references are not supportedtexture references are not supportedgeomet"
    },
    {
-    "len": 270,
+    "len": 268,
     "text": "target must be the name of a mob or vehicleBad Unicode escapeJSON nested too deeplyExpected ',' or ']' after array elementUnexpected end of JSON inputtruefalsenullUnexpected tokenNo number after minus"
    },
    {
@@ -1248,8 +1248,8 @@
     "text": "called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777"
    },
    {
-    "len": 138,
-    "text": "not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set \"target\" to the mob or vehicle it animates=V"
+    "len": 136,
+    "text": "not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set \"target\" to the mob or vehicle it animates"
    },
    {
     "len": 114,
@@ -1260,8 +1260,28 @@
     "text": "{ \"name\": \"bit\", \"clip\": \"drill_spin\", \"rate\": \"spin\", \"bones\": [\"Drill\", \"Drill2\", \"Drill3\", \"Drill4\"] },"
    },
    {
+    "len": 105,
+    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs"
+   },
+   {
+    "len": 105,
+    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/pattern.rs"
+   },
+   {
+    "len": 103,
+    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/mod.rs"
+   },
+   {
+    "len": 101,
+    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs"
+   },
+   {
     "len": 101,
     "text": "groundSpeedforwardSpeedintentSpeedverticalSpeedturnRateoccupiedonGroundinFluidcrouchingaiminghitAngle"
+   },
+   {
+    "len": 98,
+    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/str.rs"
    },
    {
     "len": 94,
@@ -1297,10 +1317,6 @@
    },
    {
     "len": 79,
-    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs"
-   },
-   {
-    "len": 79,
     "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/pattern.rs"
    },
    {
@@ -1313,19 +1329,11 @@
    },
    {
     "len": 77,
-    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/mod.rs"
-   },
-   {
-    "len": 77,
     "text": "L must divide a cycle evenly into at most 32 parts (1, 0.5, 0.333, 0.25, ...)"
    },
    {
     "len": 76,
     "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs"
-   },
-   {
-    "len": 75,
-    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/string.rs"
    },
    {
     "len": 75,
@@ -1342,10 +1350,6 @@
    {
     "len": 72,
     "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs"
-   },
-   {
-    "len": 72,
-    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/str.rs"
    },
    {
     "len": 71,
@@ -1408,6 +1412,10 @@
     "text": "variablesthe filetargetlayersbloxd.animation.binding.1"
    },
    {
+    "len": 54,
+    "text": "cannot modify the panic hook from a panicking threadMW"
+   },
+   {
     "len": 53,
     "text": "4: another variable has this name in a different case"
    },
@@ -1418,10 +1426,6 @@
    {
     "len": 52,
     "text": "3: vector elements must be numbers or Molang strings"
-   },
-   {
-    "len": 52,
-    "text": "cannot modify the panic hook from a panicking thread"
    },
    {
     "len": 51,
@@ -1462,10 +1466,6 @@
    {
     "len": 46,
     "text": "assertion failed: psize >= size + min_overhead"
-   },
-   {
-    "len": 46,
-    "text": "assertion failed: psize <= size + max_overhead"
    }
   ],
   "parse_errors": [],
@@ -1522,6 +1522,15 @@
    "at": "2026-12-25T00:02:15+09:00",
    "size": 429190,
    "sha256": "3177526810935da3",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "bh5xp.f7492d1c",
+   "at": "2026-12-26T06:01:44+09:00",
+   "size": 429398,
+   "sha256": "28a0c4feaa7d2beb",
    "functions": 258,
    "exports": 10,
    "imports": 5

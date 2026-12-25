@@ -1,1710 +1,1710 @@
 export const id = 350;
 export const ids = [350];
 export const modules = {
-  44484: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Fu
+  44521: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Jr
     });
-    var ei = Ui(80),
-      Ri = Ui(96),
-      Wi = Ui(1320),
-      mi = Ui.n(Wi),
-      li = Ui(4729),
-      Gi = Ui(42062),
-      Ii = Ui(1470),
-      vi = Ui(39098),
-      Si = Ui(7335),
-      Pi = Ui(44491),
-      Di = Ui(44423),
-      Zi = Ui(1939),
-      Xi = Ui(1815),
-      Qi = Ui(1845),
-      zi = Ui(44496),
-      Yi = Ui(44410),
-      di = Ui(424),
-      si = Ui(159);
-    const Oi = 5;
+    var kt = Bt(69),
+      St = Bt(91),
+      Nt = Bt(1313),
+      gt = Bt.n(Nt),
+      Lt = Bt(4610),
+      Yt = Bt(42143),
+      Dt = Bt(1452),
+      dt = Bt(39160),
+      xt = Bt(7197),
+      nt = Bt(44529),
+      Ut = Bt(44464),
+      Mt = Bt(1902),
+      it = Bt(1787),
+      Wt = Bt(1815),
+      ft = Bt(44532),
+      Kt = Bt(44458),
+      Zt = Bt(455),
+      Xt = Bt(147);
+    const Qt = 5;
 
-    function ti(ii, ui) {
-      return null !== ui && ii.achName.toLowerCase() === ui.toLowerCase()
+    function wt(tt, rt) {
+      return null !== rt && tt.achName.toLowerCase() === rt.toLowerCase()
     }
-    var Ti = Ui(5855),
-      qi = Ui(5197),
-      gi = Ui(1397),
-      ri = Ui(2209),
-      ki = Ui(44505),
-      ji = Ui(1366);
+    var ht = Bt(5731),
+      Ot = Bt(5077),
+      jt = Bt(1366),
+      Pt = Bt(2153),
+      ct = Bt(44539),
+      bt = Bt(1338);
 
-    function ni(ii) {
+    function mt(tt) {
       let {
-        friends: ui,
-        achievementKey: Ui,
-        companion: Ri
-      } = ii;
+        friends: rt,
+        achievementKey: Bt,
+        companion: St
+      } = tt;
       const {
-        t: Wi,
-        selectedLanguage: li
-      } = (0, Ii.H)(), {
-        userContext: Gi
-      } = (0, gi.d)(), [vi, Si] = (0, ei.useState)(null), [Pi, Di] = (0, ei.useState)(null), Zi = (0, ei.useRef)(!0);
-      (0, ei.useEffect)((() => (Zi.current = !0, () => {
-        Zi.current = !1
+        t: Nt,
+        selectedLanguage: Lt
+      } = (0, Dt.B)(), {
+        userContext: Yt
+      } = (0, jt.e)(), [dt, xt] = (0, kt.useState)(null), [nt, Ut] = (0, kt.useState)(null), Mt = (0, kt.useRef)(!0);
+      (0, kt.useEffect)((() => (Mt.current = !0, () => {
+        Mt.current = !1
       })), []);
-      const Xi = function(ii, ui, Ui) {
-        const ei = (0, si.e)(ii.achHeld, ui);
-        if (!ei) return null;
-        const Ri = ei.achNamed.map((ui => ii.achFriends[ui]));
-        null !== ei.achWith && (Ri.push(ii.achFriends[ei.achWith]), Ri.sort(((ii, ui) => ii.achName.localeCompare(ui.achName))));
-        const Wi = ii => ti(ii, Ui),
-          mi = Ri.some(Wi),
-          li = mi ? ei.achCount - 1 : ei.achCount;
-        return 0 === li ? null : {
-          count: li,
-          named: Ri.filter((ii => !Wi(ii))).slice(0, Oi),
-          others: mi
+      const it = function(tt, rt, Bt) {
+        const kt = (0, Xt.c)(tt.achHeld, rt);
+        if (!kt) return null;
+        const St = kt.achNamed.map((rt => tt.achFriends[rt]));
+        null !== kt.achWith && (St.push(tt.achFriends[kt.achWith]), St.sort(((tt, rt) => tt.achName.localeCompare(rt.achName))));
+        const Nt = tt => wt(tt, Bt),
+          gt = St.some(Nt),
+          Lt = gt ? kt.achCount - 1 : kt.achCount;
+        return 0 === Lt ? null : {
+          count: Lt,
+          named: St.filter((tt => !Nt(tt))).slice(0, Qt),
+          others: gt
         }
-      }(ui, Ui, Ri);
-      if (!Xi) return null;
-      const zi = (null === vi || void 0 === vi ? void 0 : vi.key) === Ui ? function(ii, ui) {
-          return ii.filter((ii => !ti(ii, ui)))
-        }(vi.friends, Ri) : null,
-        Yi = zi && zi.length > 0 ? zi : null,
-        di = null !== Yi && void 0 !== Yi ? Yi : Xi.named,
-        Ti = Yi ? 0 : Xi.count - Xi.named.length,
-        qi = Yi ? Yi.length : Xi.count;
-      return (0, ji.jsxs)("div", {
+      }(rt, Bt, St);
+      if (!it) return null;
+      const ft = (null === dt || void 0 === dt ? void 0 : dt.key) === Bt ? function(tt, rt) {
+          return tt.filter((tt => !wt(tt, rt)))
+        }(dt.friends, St) : null,
+        Kt = ft && ft.length > 0 ? ft : null,
+        Zt = null !== Kt && void 0 !== Kt ? Kt : it.named,
+        ht = Kt ? 0 : it.count - it.named.length,
+        Ot = Kt ? Kt.length : it.count;
+      return (0, bt.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, ji.jsxs)("span", {
+        children: [(0, bt.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, ji.jsx)(Qi.e, {
+          children: [(0, bt.jsx)(Wt.b, {
             name: "user-group"
-          }), Vi(Wi, qi.toLocaleString(li.code), 1 === qi, Xi.others)]
-        }), di.length > 0 && (0, ji.jsxs)("span", {
-          className: mi()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== Yi
+          }), yt(Nt, Ot.toLocaleString(Lt.code), 1 === Ot, it.others)]
+        }), Zt.length > 0 && (0, bt.jsxs)("span", {
+          className: gt()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== Kt
           }),
-          children: [di.map((ii => (0, ji.jsx)(Hi, {
-            friend: ii
-          }, ii.achName))), Ti > 0 && (0, ji.jsx)("button", {
+          children: [Zt.map((tt => (0, bt.jsx)(Ft, {
+            friend: tt
+          }, tt.achName))), ht > 0 && (0, bt.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: Pi === Ui,
+            disabled: nt === Bt,
             onClick: () => {
-              if (Pi === Ui) return;
-              const ii = Ui;
-              Di(ii), (0, ki.b)(Gi, ii).then((ui => {
-                Zi.current && ui && ui.length > 0 && Si({
-                  key: ii,
-                  friends: ui
+              if (nt === Bt) return;
+              const tt = Bt;
+              Ut(tt), (0, ct.c)(Yt, tt).then((rt => {
+                Mt.current && rt && rt.length > 0 && xt({
+                  key: tt,
+                  friends: rt
                 })
-              })).catch((ii => {
-                console.error("Failed to load an achievement's friends", ii), Zi.current && ri.h.showMessage({
+              })).catch((tt => {
+                console.error("Failed to load an achievement's friends", tt), Mt.current && Pt.m.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                Zi.current && Di((ui => ui === ii ? null : ui))
+                Mt.current && Ut((rt => rt === tt ? null : rt))
               }))
             },
-            children: Wi("achievements:friendsMore", {
-              count: Ti.toLocaleString(li.code)
+            children: Nt("achievements:friendsMore", {
+              count: ht.toLocaleString(Lt.code)
             })
           })]
         })]
       })
     }
 
-    function Vi(ii, ui, Ui, ei) {
-      return ei ? Ui ? ii("achievements:otherFriendsHaveOne") : ii("achievements:otherFriendsHaveMany", {
-        count: ui
-      }) : Ui ? ii("achievements:friendsHaveOne") : ii("achievements:friendsHaveMany", {
-        count: ui
+    function yt(tt, rt, Bt, kt) {
+      return kt ? Bt ? tt("achievements:otherFriendsHaveOne") : tt("achievements:otherFriendsHaveMany", {
+        count: rt
+      }) : Bt ? tt("achievements:friendsHaveOne") : tt("achievements:friendsHaveMany", {
+        count: rt
       })
     }
 
-    function Hi(ii) {
+    function Ft(tt) {
       let {
-        friend: ui
-      } = ii;
-      const Ui = (0, ei.useRef)(null);
-      return (0, ei.useEffect)((() => () => {
-        qi.c.release(Ui)
-      }), []), (0, ji.jsx)("button", {
-        ref: Ui,
+        friend: rt
+      } = tt;
+      const Bt = (0, kt.useRef)(null);
+      return (0, kt.useEffect)((() => () => {
+        Ot.d.release(Bt)
+      }), []), (0, bt.jsx)("button", {
+        ref: Bt,
         type: "button",
         className: "AchievementFriendName",
-        [qi.g]: !0,
+        [Ot.e]: !0,
         onClick: () => {
-          const ii = (0, Ti.e)(ui.achName);
-          qi.c.toggle(Ui, {
-            playerSocialPreview: null !== ii && void 0 !== ii ? ii : Ei(ui),
+          const tt = (0, ht.b)(rt.achName);
+          Ot.d.toggle(Bt, {
+            playerSocialPreview: null !== tt && void 0 !== tt ? tt : pt(rt),
             isFriend: !0,
-            showLocation: void 0 !== ii,
-            anchor: Ui.current
+            showLocation: void 0 !== tt,
+            anchor: Bt.current
           })
         },
-        children: ui.achName
+        children: rt.achName
       })
     }
 
-    function Ei(ii) {
+    function pt(tt) {
       return {
         isError: !1,
-        name: ii.achName,
-        urlId: ii.achUrlId,
+        name: tt.achName,
+        urlId: tt.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: di.d,
+        nameColour: Zt.c,
         location: {
           status: "offline"
         }
       }
     }
-    var fi = Ui(42034),
-      Ni = Ui(44418),
-      yi = Ui(44472),
-      Ki = Ui(44399),
-      ci = Ui(44433),
-      oi = Ui(42056),
-      Fi = Ui(1557);
+    var st = Bt(42105),
+      Ct = Bt(44461),
+      Vt = Bt(44509),
+      Tt = Bt(44447),
+      ut = Bt(44471),
+      Jt = Bt(42139),
+      At = Bt(1540);
 
-    function xi(ii) {
+    function qt(tt) {
       let {
-        badge: ui,
-        snapshot: Ui,
-        context: Ri,
-        shownKey: Wi,
-        onShowTier: li,
-        onClose: Gi,
-        nowMs: vi
-      } = ii;
+        badge: rt,
+        snapshot: Bt,
+        context: St,
+        shownKey: Nt,
+        onShowTier: Lt,
+        onClose: Yt,
+        nowMs: dt
+      } = tt;
       const {
-        t: Pi,
-        selectedLanguage: Xi
-      } = (0, Ii.H)(), di = (0, Di.B)(ui, Wi), si = (0, Di.y)(ui, di), Oi = null === di.unlockedAt, ti = (0, oi.n)(Pi, di), Ti = Oi ? di : ui.next, qi = null === Ti || null === Ti.countsIn || Ti.hidden ? null : (0, oi.j)(Pi, Ti.countsIn, Ti.scope, Ti.countsInMaxPerMinute), gi = Ri.rarities.get(di.key), ri = Oi || di.toClaim ? (0, oi.S)(Pi, Xi.code, di.xp) : null, ki = (0, Ni.g)(Pi, Xi.code, di, vi), Vi = (0, ei.useRef)(null), Hi = (0, ei.useRef)(null), {
-        after: Ei
-      } = (0, Si.e)(Vi, "y", di.key), yi = (0, ei.useRef)(!0);
-      return (0, ei.useEffect)((() => {
-        var ii;
-        null === Wi || yi.current || (null === (ii = Hi.current) || void 0 === ii || ii.focus());
-        yi.current = !1
-      }), [Wi]), (0, ji.jsxs)(Fi.e, {
+        t: nt,
+        selectedLanguage: it
+      } = (0, Dt.B)(), Zt = (0, Ut.t)(rt, Nt), Xt = (0, Ut.p)(rt, Zt), Qt = null === Zt.unlockedAt, wt = (0, Jt.j)(nt, Zt), ht = Qt ? Zt : rt.next, Ot = null === ht || null === ht.countsIn || ht.hidden ? null : (0, Jt.h)(nt, ht.countsIn, ht.scope, ht.countsInMaxPerMinute), jt = St.rarities.get(Zt.key), Pt = Qt || Zt.toClaim ? (0, Jt.M)(nt, it.code, Zt.xp) : null, ct = (0, Ct.k)(nt, it.code, Zt, dt), yt = (0, kt.useRef)(null), Ft = (0, kt.useRef)(null), {
+        after: pt
+      } = (0, xt.g)(yt, "y", Zt.key), Vt = (0, kt.useRef)(!0);
+      return (0, kt.useEffect)((() => {
+        var tt;
+        null === Nt || Vt.current || (null === (tt = Ft.current) || void 0 === tt || tt.focus());
+        Vt.current = !1
+      }), [Nt]), (0, bt.jsxs)(At.d, {
         level: 3,
         size: "medium",
         surface: "panel",
-        ref: Vi,
-        className: mi()("AchievementCabinetDetail", (0, Yi.g)(di.difficulty), {
-          MoreBelow: Ei
+        ref: yt,
+        className: gt()("AchievementCabinetDetail", (0, Kt.e)(Zt.difficulty), {
+          MoreBelow: pt
         }),
-        children: [(0, ji.jsx)(Zi.N, {
+        children: [(0, bt.jsx)(Mt.R, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: Pi("notifications:close"),
-          onClick: Gi,
-          children: (0, ji.jsx)(Qi.e, {
+          ariaLabel: nt("notifications:close"),
+          onClick: Yt,
+          children: (0, bt.jsx)(Wt.b, {
             name: "xmark"
           })
-        }), (0, ji.jsxs)("div", {
-          ref: Hi,
+        }), (0, bt.jsxs)("div", {
+          ref: Ft,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, ji.jsx)(fi.c, {
+          children: [(0, bt.jsx)(st.c, {
             className: "AchievementCabinetDetailIcon",
-            scope: di.scope,
-            id: di.id,
-            locked: Oi,
-            hidden: di.hidden
-          }), (0, ji.jsxs)("div", {
+            scope: Zt.scope,
+            id: Zt.id,
+            locked: Qt,
+            hidden: Zt.hidden
+          }), (0, bt.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, ji.jsx)("span", {
+            children: [(0, bt.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, oi.I)(Pi, di)
-            }), (0, ji.jsxs)("span", {
+              children: (0, Jt.B)(nt, Zt)
+            }), (0, bt.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, ji.jsx)("span", {
-                children: (0, oi.B)(Pi, di.scope)
-              }), di.tier && (0, ji.jsx)("span", {
-                children: (0, oi.F)(Pi, di.tier)
-              }), (0, ji.jsx)(Yi.e, {
-                difficulty: di.difficulty
-              }), null !== ri && (0, ji.jsx)("span", {
-                children: ri
-              }), di.toClaim && (0, ji.jsx)("span", {
+              children: [(0, bt.jsx)("span", {
+                children: (0, Jt.t)(nt, Zt.scope)
+              }), Zt.tier && (0, bt.jsx)("span", {
+                children: (0, Jt.w)(nt, Zt.tier)
+              }), (0, bt.jsx)(Kt.b, {
+                difficulty: Zt.difficulty
+              }), null !== Pt && (0, bt.jsx)("span", {
+                children: Pt
+              }), Zt.toClaim && (0, bt.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: Pi("achievements:toClaimTag")
-              }), null !== ki && (0, ji.jsx)("span", {
-                children: ki
+                children: nt("achievements:toClaimTag")
+              }), null !== ct && (0, bt.jsx)("span", {
+                children: ct
               })]
             })]
           })]
-        }), (ti || null !== qi) && (0, ji.jsxs)("p", {
+        }), (wt || null !== Ot) && (0, bt.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [ti, null !== qi && (0, ji.jsx)(Mi, {
-            text: qi
+          children: [wt, null !== Ot && (0, bt.jsx)(ot, {
+            text: Ot
           })]
-        }), (0, ji.jsx)(ai, {
-          view: di
-        }), gi && (0, ji.jsx)(ci.c, {
-          rarity: gi
-        }), null !== di.companion && (0, ji.jsxs)("span", {
+        }), (0, bt.jsx)(zt, {
+          view: Zt
+        }), jt && (0, bt.jsx)(ut.e, {
+          rarity: jt
+        }), null !== Zt.companion && (0, bt.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, ji.jsx)(Qi.e, {
+          children: [(0, bt.jsx)(Wt.b, {
             name: "user-group"
-          }), Pi("achievements:earnedWith", {
-            name: di.companion
+          }), nt("achievements:earnedWith", {
+            name: Zt.companion
           })]
-        }), Ri.friends && (0, ji.jsx)(ni, {
-          friends: Ri.friends,
-          achievementKey: di.key,
-          companion: di.companion
-        }), (Ri.claims || Ri.saveShowcase) && (0, ji.jsxs)("div", {
-          className: mi()("AchievementCabinetDetailActions", {
-            Hidden: Oi
+        }), St.friends && (0, bt.jsx)(mt, {
+          friends: St.friends,
+          achievementKey: Zt.key,
+          companion: Zt.companion
+        }), (St.claims || St.saveShowcase) && (0, bt.jsxs)("div", {
+          className: gt()("AchievementCabinetDetailActions", {
+            Hidden: Qt
           }),
-          children: [Ri.claims && (0, ji.jsx)(zi.e, {
-            badge: ui,
-            claims: Ri.claims,
+          children: [St.claims && (0, bt.jsx)(ft.h, {
+            badge: rt,
+            claims: St.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== ui.face.unlockedAt && Ri.saveShowcase && (0, ji.jsx)(bi, {
-            badge: ui,
-            snapshot: Ui,
-            save: Ri.saveShowcase
+          }), null !== rt.face.unlockedAt && St.saveShowcase && (0, bt.jsx)(et, {
+            badge: rt,
+            snapshot: Bt,
+            save: St.saveShowcase
           })]
-        }), si.length > 0 && (0, ji.jsx)("ol", {
+        }), Xt.length > 0 && (0, bt.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: si.map((ii => (0, ji.jsx)("li", {
-            children: (0, ji.jsx)(Ai, {
-              view: ii,
-              next: ii === ui.next,
+          children: Xt.map((tt => (0, bt.jsx)("li", {
+            children: (0, bt.jsx)(lt, {
+              view: tt,
+              next: tt === rt.next,
               onPick: () => {
-                li(ii.key)
+                Lt(tt.key)
               }
             })
-          }, ii.key)))
+          }, tt.key)))
         })]
       })
     }
 
-    function ai(ii) {
+    function zt(tt) {
       let {
-        view: ui
-      } = ii;
+        view: rt
+      } = tt;
       const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, Ii.H)();
-      return null !== ui.unlockedAt ? (0, ji.jsx)("span", {
+        t: Bt,
+        selectedLanguage: kt
+      } = (0, Dt.B)();
+      return null !== rt.unlockedAt ? (0, bt.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: ui.undated ? Ui("achievements:earned") : Ui("achievements:unlockedOn", {
-          date: (0, oi.e)(ei.code, ui.unlockedAt)
+        children: rt.undated ? Bt("achievements:earned") : Bt("achievements:unlockedOn", {
+          date: (0, Jt.c)(kt.code, rt.unlockedAt)
         })
-      }) : ui.hidden ? (0, ji.jsx)("span", {
+      }) : rt.hidden ? (0, bt.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: Ui("achievements:secretProgress")
-      }) : ui.progress && (0, ji.jsx)(Ki.d, {
-        value: ui.progress.value,
-        target: ui.progress.target
+        children: Bt("achievements:secretProgress")
+      }) : rt.progress && (0, bt.jsx)(Tt.c, {
+        value: rt.progress.value,
+        target: rt.progress.target
       })
     }
 
-    function Ai(ii) {
+    function lt(tt) {
       let {
-        view: ui,
-        next: Ui,
-        onPick: ei
-      } = ii;
+        view: rt,
+        next: Bt,
+        onPick: kt
+      } = tt;
       const {
-        t: Ri,
-        selectedLanguage: Wi
-      } = (0, Ii.H)(), li = null === ui.unlockedAt, Gi = li ? (0, oi.S)(Ri, Wi.code, ui.xp) : ui.undated ? Ri("achievements:earned") : (0, oi.e)(Wi.code, ui.unlockedAt);
-      return (0, ji.jsxs)("button", {
+        t: St,
+        selectedLanguage: Nt
+      } = (0, Dt.B)(), Lt = null === rt.unlockedAt, Yt = Lt ? (0, Jt.M)(St, Nt.code, rt.xp) : rt.undated ? St("achievements:earned") : (0, Jt.c)(Nt.code, rt.unlockedAt);
+      return (0, bt.jsxs)("button", {
         type: "button",
-        className: mi()("AchievementCabinetTier", (0, Yi.g)(ui.difficulty), {
-          Locked: li,
-          Next: Ui
+        className: gt()("AchievementCabinetTier", (0, Kt.e)(rt.difficulty), {
+          Locked: Lt,
+          Next: Bt
         }),
-        onClick: ei,
-        children: [(0, ji.jsx)(fi.c, {
-          scope: ui.scope,
-          id: ui.id,
-          locked: li,
-          hidden: ui.hidden,
+        onClick: kt,
+        children: [(0, bt.jsx)(st.c, {
+          scope: rt.scope,
+          id: rt.id,
+          locked: Lt,
+          hidden: rt.hidden,
           lockBadge: !1
-        }), (0, ji.jsxs)("span", {
+        }), (0, bt.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, ji.jsxs)("span", {
+          children: [(0, bt.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, ji.jsx)("span", {
-              children: (0, oi.I)(Ri, ui)
-            }), (0, ji.jsxs)("span", {
+            children: [(0, bt.jsx)("span", {
+              children: (0, Jt.B)(St, rt)
+            }), (0, bt.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, ji.jsx)(Yi.e, {
-                difficulty: ui.difficulty
-              }), null !== Gi && (0, ji.jsxs)("span", {
-                children: [Gi, ui.toClaim && (0, ji.jsxs)(ji.Fragment, {
-                  children: [" \xb7 ", (0, ji.jsx)("span", {
+              children: [(0, bt.jsx)(Kt.b, {
+                difficulty: rt.difficulty
+              }), null !== Yt && (0, bt.jsxs)("span", {
+                children: [Yt, rt.toClaim && (0, bt.jsxs)(bt.Fragment, {
+                  children: [" \xb7 ", (0, bt.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: Ri("achievements:toClaimTag")
+                    children: St("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, ji.jsx)("span", {
+          }), (0, bt.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, oi.n)(Ri, ui)
-          }), Ui && (0, ji.jsx)(ai, {
-            view: ui
+            children: (0, Jt.j)(St, rt)
+          }), Bt && (0, bt.jsx)(zt, {
+            view: rt
           })]
         })]
       })
     }
 
-    function Mi(ii) {
+    function ot(tt) {
       let {
-        text: ui
-      } = ii;
-      return (0, ji.jsx)(Xi.i, {
+        text: rt
+      } = tt;
+      return (0, bt.jsx)(it.h, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, ji.jsx)("div", {
+        tooltipInner: (0, bt.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: ui
+          children: rt
         }),
-        children: (0, ji.jsx)("button", {
+        children: (0, bt.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": ui,
-          children: (0, ji.jsx)(Qi.e, {
+          "aria-label": rt,
+          children: (0, bt.jsx)(Wt.b, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function bi(ii) {
+    function et(tt) {
       let {
-        badge: ui,
-        snapshot: Ui,
-        save: Ri
-      } = ii;
+        badge: rt,
+        snapshot: Bt,
+        save: St
+      } = tt;
       const {
-        t: Wi
-      } = (0, Ii.H)(), [mi, li] = (0, ei.useState)(!1), vi = (0, yi.e)(), [Si, Pi] = (0, ei.useState)(null), zi = ii => (0, Di.d)(ui, ii), Yi = Ui.showcase.some(zi), di = !Yi && Ui.showcase.length >= Gi.e;
-      return (0, ji.jsxs)(ji.Fragment, {
-        children: [(0, ji.jsx)(Xi.i, {
-          tooltipInner: Wi("achievements:showcaseFull"),
-          hideTooltip: !di,
-          children: (0, ji.jsxs)(Zi.U, {
+        t: Nt
+      } = (0, Dt.B)(), [gt, Lt] = (0, kt.useState)(!1), dt = (0, Vt.h)(), [xt, nt] = (0, kt.useState)(null), ft = tt => (0, Ut.c)(rt, tt), Kt = Bt.showcase.some(ft), Zt = !Kt && Bt.showcase.length >= Yt.e;
+      return (0, bt.jsxs)(bt.Fragment, {
+        children: [(0, bt.jsx)(it.h, {
+          tooltipInner: Nt("achievements:showcaseFull"),
+          hideTooltip: !Zt,
+          children: (0, bt.jsxs)(Mt.X, {
             className: "AchievementCabinetDetailAction",
-            active: Yi,
-            disabled: di || mi || vi,
+            active: Kt,
+            disabled: Zt || gt || dt,
             onClick: () => {
-              const ii = ui.face.key;
-              li(!0), Pi(null), Ri(Yi ? Ui.showcase.filter((ii => !zi(ii))) : [...Ui.showcase, ii]).catch((ui => {
-                console.warn("Couldn't save the achievement showcase", ui), Pi(ii)
+              const tt = rt.face.key;
+              Lt(!0), nt(null), St(Kt ? Bt.showcase.filter((tt => !ft(tt))) : [...Bt.showcase, tt]).catch((rt => {
+                console.warn("Couldn't save the achievement showcase", rt), nt(tt)
               })).finally((() => {
-                li(!1)
+                Lt(!1)
               }))
             },
-            children: [(0, ji.jsx)(Qi.e, {
+            children: [(0, bt.jsx)(Wt.b, {
               name: "star"
-            }), Wi(Yi ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), Nt(Kt ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), Si === ui.face.key && (0, ji.jsx)("span", {
+        }), xt === rt.face.key && (0, bt.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: Wi("achievements:showcaseFailed")
+          children: Nt("achievements:showcaseFailed")
         })]
       })
     }
-    var Ji = Ui(171);
-    const wi = (0, ei.memo)((function(ii) {
+    var Ht = Bt(155);
+    const vt = (0, kt.memo)((function(tt) {
       let {
-        badge: ui,
-        rarities: Ui,
-        picked: ei,
-        onPick: Ri,
-        dragProps: Wi,
-        endsIn: li = null,
-        caption: Gi = null
-      } = ii;
+        badge: rt,
+        rarities: Bt,
+        picked: kt,
+        onPick: St,
+        dragProps: Nt,
+        endsIn: Lt = null,
+        caption: Yt = null
+      } = tt;
       const {
-        t: vi,
-        selectedLanguage: Si
-      } = (0, Ii.H)(), {
-        face: Pi
-      } = ui, Zi = ui.tiers.length > 1, Xi = Ui.get(Pi.key), Qi = (0, Di.l)(ui), zi = null !== Qi, Yi = [(0, oi.I)(vi, Pi), ...Xi ? [(0, oi.z)(vi, Si.code, Xi)] : [], ...zi ? [vi("achievements:toClaimTag")] : [], ...li ? [(0, oi.s)(vi, Si.code, li)] : [], ...null !== Gi ? [Gi] : []].join(" \xb7 ");
-      return (0, ji.jsxs)("button", {
-        ...Wi,
+        t: dt,
+        selectedLanguage: xt
+      } = (0, Dt.B)(), {
+        face: nt
+      } = rt, Mt = rt.tiers.length > 1, it = Bt.get(nt.key), Wt = (0, Ut.h)(rt), ft = null !== Wt, Kt = [(0, Jt.B)(dt, nt), ...it ? [(0, Jt.r)(dt, xt.code, it)] : [], ...ft ? [dt("achievements:toClaimTag")] : [], ...Lt ? [(0, Jt.p)(dt, xt.code, Lt)] : [], ...null !== Yt ? [Yt] : []].join(" \xb7 ");
+      return (0, bt.jsxs)("button", {
+        ...Nt,
         type: "button",
-        className: mi()("AchievementCabinetBadge", {
-          Picked: ei,
-          ToClaim: zi
+        className: gt()("AchievementCabinetBadge", {
+          Picked: kt,
+          ToClaim: ft
         }),
-        "aria-pressed": ei,
-        title: Yi,
-        onClick: ii => {
-          Ri(ui.key, ii.currentTarget)
+        "aria-pressed": kt,
+        title: Kt,
+        onClick: tt => {
+          St(rt.key, tt.currentTarget)
         },
-        children: [(0, ji.jsxs)("span", {
+        children: [(0, bt.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, ji.jsx)(fi.c, {
-            scope: Pi.scope,
-            id: Pi.id,
-            locked: null === Pi.unlockedAt,
-            hidden: Pi.hidden,
+          children: [(0, bt.jsx)(st.c, {
+            scope: nt.scope,
+            id: nt.id,
+            locked: null === nt.unlockedAt,
+            hidden: nt.hidden,
             lockBadge: !1
-          }), Qi && (0, ji.jsx)("span", {
-            className: mi()("AchievementCabinetBadgeClaim", {
-              Here: Qi.here
+          }), Wt && (0, bt.jsx)("span", {
+            className: gt()("AchievementCabinetBadgeClaim", {
+              Here: Wt.here
             })
-          }), li && (0, ji.jsx)("span", {
+          }), Lt && (0, bt.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, oi.G)(vi, Si.code, li)
-          }), Zi && (0, ji.jsx)("span", {
+            children: (0, Jt.A)(dt, xt.code, Lt)
+          }), Mt && (0, bt.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: ui.tiers.map((ii => (0, ji.jsx)("span", {
-              className: mi()("AchievementCabinetBadgeTier", {
-                Earned: null !== ii.unlockedAt,
-                ToClaim: ii.toClaim
+            children: rt.tiers.map((tt => (0, bt.jsx)("span", {
+              className: gt()("AchievementCabinetBadgeTier", {
+                Earned: null !== tt.unlockedAt,
+                ToClaim: tt.toClaim
               })
-            }, ii.key)))
+            }, tt.key)))
           })]
-        }), null !== Gi && (0, ji.jsx)("span", {
+        }), null !== Yt && (0, bt.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: Gi
+          children: Yt
         })]
       })
-    }), Bi);
+    }), It);
 
-    function Bi(ii, ui) {
+    function It(tt, rt) {
       let {
-        endsIn: Ui = null,
-        ...ei
-      } = ii, {
-        endsIn: Ri = null,
-        ...Wi
-      } = ui;
-      return (0, Ji.nd)(ei, Wi) && (0, Ji.nd)(Ui, Ri)
+        endsIn: Bt = null,
+        ...kt
+      } = tt, {
+        endsIn: St = null,
+        ...Nt
+      } = rt;
+      return (0, Ht.cd)(kt, Nt) && (0, Ht.cd)(Bt, St)
     }
-    var Li = Ui(44425);
+    var Gt = Bt(44468);
 
-    function Ci(ii) {
+    function Rt(tt) {
       let {
-        snapshot: ui,
-        set: Ui,
-        badges: ei,
-        summary: Ri,
-        retiresAtMs: Wi,
-        nowMs: li,
-        rarities: Gi,
-        picked: vi,
-        onPick: Si,
-        dragProps: Pi,
-        sectionRef: Di
-      } = ii;
+        snapshot: rt,
+        set: Bt,
+        badges: kt,
+        summary: St,
+        retiresAtMs: Nt,
+        nowMs: Lt,
+        rarities: Yt,
+        picked: dt,
+        onPick: xt,
+        dragProps: nt,
+        sectionRef: Ut
+      } = tt;
       const {
-        t: Zi,
-        selectedLanguage: Xi
-      } = (0, Ii.H)(), zi = Xi.code, Yi = (0, Li.x)(ui, Ui.scope), di = null === Wi || Ri.mastered ? null : (0, Ni.c)(Wi, li), si = Zi("achievements:toClaim", {
-        count: Ri.toClaim.toLocaleString(zi)
+        t: Mt,
+        selectedLanguage: it
+      } = (0, Dt.B)(), ft = it.code, Kt = (0, Gt.w)(rt, Bt.scope), Zt = null === Nt || St.mastered ? null : (0, Ct.c)(Nt, Lt), Xt = Mt("achievements:toClaim", {
+        count: St.toClaim.toLocaleString(ft)
       });
-      return (0, ji.jsxs)("section", {
-        ref: Di,
+      return (0, bt.jsxs)("section", {
+        ref: Ut,
         className: "AchievementCabinetShelf",
-        children: [(0, ji.jsxs)("div", {
+        children: [(0, bt.jsxs)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: [Ri.mastered && (0, ji.jsx)(Qi.e, {
+          children: [St.mastered && (0, bt.jsx)(Wt.b, {
             name: "crown"
-          }), (0, ji.jsx)("span", {
-            children: (0, oi.B)(Zi, Ui.scope)
-          }), Yi > 0 && (0, ji.jsx)("span", {
+          }), (0, bt.jsx)("span", {
+            children: (0, Jt.t)(Mt, Bt.scope)
+          }), Kt > 0 && (0, bt.jsx)("span", {
             className: "AchievementCabinetShelfSecrets",
-            children: 1 === Yi ? Zi("achievements:secretsEarnedOne") : Zi("achievements:secretsEarnedMany", {
-              count: Yi.toLocaleString(zi)
+            children: 1 === Kt ? Mt("achievements:secretsEarnedOne") : Mt("achievements:secretsEarnedMany", {
+              count: Kt.toLocaleString(ft)
             })
-          }), di && (0, ji.jsx)("span", {
+          }), Zt && (0, bt.jsx)("span", {
             className: "AchievementCabinetShelfEndsIn",
-            children: (0, oi.s)(Zi, zi, di)
-          }), (0, ji.jsx)("span", {
-            className: mi()("AchievementCabinetShelfCount", {
-              Mastered: Ri.mastered
+            children: (0, Jt.p)(Mt, ft, Zt)
+          }), (0, bt.jsx)("span", {
+            className: gt()("AchievementCabinetShelfCount", {
+              Mastered: St.mastered
             }),
-            children: Zi("achievements:unlockedCount", {
-              unlocked: Ri.unlocked,
-              total: Ri.total
+            children: Mt("achievements:unlockedCount", {
+              unlocked: St.unlocked,
+              total: St.total
             })
-          }), Ri.toClaim > 0 && (0, ji.jsx)("span", {
+          }), St.toClaim > 0 && (0, bt.jsx)("span", {
             className: "AchievementCabinetShelfClaim",
-            title: si,
-            "aria-label": si,
-            children: Ri.toClaim.toLocaleString(zi)
+            title: Xt,
+            "aria-label": Xt,
+            children: St.toClaim.toLocaleString(ft)
           })]
-        }), (0, ji.jsx)(Fi.e, {
+        }), (0, bt.jsx)(At.d, {
           level: 3,
           surface: "panel",
           className: "AchievementCabinetShelfItems",
-          children: ei.map((ii => {
-            const ui = (0, Ni.d)(ii, li);
-            return (0, ji.jsx)(wi, {
-              badge: ii,
-              rarities: Gi,
-              picked: ii === vi,
-              onPick: Si,
-              dragProps: Pi(ii),
-              endsIn: null === ui || ui === Wi ? null : (0, Ni.c)(ui, li)
-            }, ii.key)
+          children: kt.map((tt => {
+            const rt = (0, Ct.e)(tt, Lt);
+            return (0, bt.jsx)(vt, {
+              badge: tt,
+              rarities: Yt,
+              picked: tt === dt,
+              onPick: xt,
+              dragProps: nt(tt),
+              endsIn: null === rt || rt === Nt ? null : (0, Ct.c)(rt, Lt)
+            }, tt.key)
           }))
         })]
       })
     }
 
-    function iu(ii) {
+    function Et(tt) {
       let {
-        groups: ui,
-        rarities: Ui,
-        picked: ei,
-        onPick: Ri,
-        dragProps: Wi
-      } = ii;
+        groups: rt,
+        rarities: Bt,
+        picked: kt,
+        onPick: St,
+        dragProps: Nt
+      } = tt;
       const {
-        t: mi,
-        selectedLanguage: li
-      } = (0, Ii.H)();
-      return (0, ji.jsxs)("section", {
+        t: gt,
+        selectedLanguage: Lt
+      } = (0, Dt.B)();
+      return (0, bt.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, ji.jsx)("div", {
+        children: [(0, bt.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, ji.jsx)("span", {
-            children: mi("achievements:limitedTime")
+          children: (0, bt.jsx)("span", {
+            children: gt("achievements:limitedTime")
           })
-        }), ui.map((ii => {
-          var ui;
+        }), rt.map((tt => {
+          var rt;
           let {
-            set: Gi,
-            badges: Ii
-          } = ii;
-          return (0, ji.jsxs)("div", {
+            set: Yt,
+            badges: Dt
+          } = tt;
+          return (0, bt.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [Gi && (0, ji.jsx)("span", {
+            children: [Yt && (0, bt.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, oi.B)(mi, Gi.scope)
-            }), (0, ji.jsx)(Fi.e, {
+              children: (0, Jt.t)(gt, Yt.scope)
+            }), (0, bt.jsx)(At.d, {
               level: 3,
               surface: "panel",
               className: "AchievementCabinetShelfItems",
-              children: Ii.map((ii => {
-                const ui = (0, Ni.k)(ii.face.definition);
-                return (0, ji.jsx)(wi, {
-                  badge: ii,
-                  rarities: Ui,
-                  picked: ii === ei,
-                  onPick: Ri,
-                  dragProps: Wi(ii),
-                  caption: null === ui ? null : (0, oi.g)(li.code, ui)
-                }, ii.key)
+              children: Dt.map((tt => {
+                const rt = (0, Ct.o)(tt.face.definition);
+                return (0, bt.jsx)(vt, {
+                  badge: tt,
+                  rarities: Bt,
+                  picked: tt === kt,
+                  onPick: St,
+                  dragProps: Nt(tt),
+                  caption: null === rt ? null : (0, Jt.f)(Lt.code, rt)
+                }, tt.key)
               }))
             })]
-          }, null !== (ui = null === Gi || void 0 === Gi ? void 0 : Gi.scope) && void 0 !== ui ? ui : "")
+          }, null !== (rt = null === Yt || void 0 === Yt ? void 0 : Yt.scope) && void 0 !== rt ? rt : "")
         }))]
       })
     }
-    var uu = Ui(44513),
-      Uu = Ui(39107);
+    var tr = Bt(44545),
+      rr = Bt(39169);
 
-    function eu(ii) {
+    function Br(tt) {
       let {
-        tabs: ui,
-        onPick: Ui
-      } = ii;
-      const Ri = (0, ei.useRef)(null),
-        Wi = ui.map((ii => ii.value)).join(),
+        tabs: rt,
+        onPick: Bt
+      } = tt;
+      const St = (0, kt.useRef)(null),
+        Nt = rt.map((tt => tt.value)).join(),
         {
-          before: li,
-          after: Gi
-        } = (0, Si.e)(Ri, "x", Wi),
-        Ii = (ii, ui) => {
-          const Ui = Ri.current,
-            ei = ii * Ui.clientWidth * .75,
-            Wi = (0, Si.d)(Ui, "x", Ui.scrollLeft + ei),
-            mi = ii < 0 ? Ui.firstElementChild : Ui.lastElementChild;
-          (ii < 0 ? !Wi.before : !Wi.after) && mi instanceof HTMLElement && document.activeElement === ui && ui.matches(":focus-visible") && mi.focus({
+          before: Lt,
+          after: Yt
+        } = (0, xt.g)(St, "x", Nt),
+        Dt = (tt, rt) => {
+          const Bt = St.current,
+            kt = tt * Bt.clientWidth * .75,
+            Nt = (0, xt.c)(Bt, "x", Bt.scrollLeft + kt),
+            gt = tt < 0 ? Bt.firstElementChild : Bt.lastElementChild;
+          (tt < 0 ? !Nt.before : !Nt.after) && gt instanceof HTMLElement && document.activeElement === rt && rt.matches(":focus-visible") && gt.focus({
             preventScroll: !0
-          }), Ui.scrollBy({
-            left: ei,
+          }), Bt.scrollBy({
+            left: kt,
             behavior: "smooth"
           })
         };
-      return (0, ji.jsxs)("div", {
+      return (0, bt.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [li && (0, ji.jsx)(Ru, {
+        children: [Lt && (0, bt.jsx)(kr, {
           direction: -1,
-          onClick: Ii
-        }), (0, ji.jsx)("div", {
-          ref: Ri,
-          className: mi()("AchievementSetPicker", {
-            FadeBefore: li,
-            FadeAfter: Gi
+          onClick: Dt
+        }), (0, bt.jsx)("div", {
+          ref: St,
+          className: gt()("AchievementSetPicker", {
+            FadeBefore: Lt,
+            FadeAfter: Yt
           }),
-          children: ui.map((ii => (0, ji.jsxs)("button", {
+          children: rt.map((tt => (0, bt.jsxs)("button", {
             type: "button",
             className: "AchievementSetPickerChip",
-            onMouseDown: Zi.$,
+            onMouseDown: Mt.hb,
             onClick: () => {
-              Ui(ii.value)
+              Bt(tt.value)
             },
-            children: [(0, ji.jsx)(Uu.b, {
-              icon: ii.icon
-            }), ii.label]
-          }, ii.value)))
-        }), Gi && (0, ji.jsx)(Ru, {
+            children: [(0, bt.jsx)(rr.b, {
+              icon: tt.icon
+            }), tt.label]
+          }, tt.value)))
+        }), Yt && (0, bt.jsx)(kr, {
           direction: 1,
-          onClick: Ii
+          onClick: Dt
         })]
       })
     }
 
-    function Ru(ii) {
+    function kr(tt) {
       let {
-        direction: ui,
-        onClick: Ui
-      } = ii;
+        direction: rt,
+        onClick: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Ii.H)();
-      return (0, ji.jsx)("button", {
+        t: kt
+      } = (0, Dt.B)();
+      return (0, bt.jsx)("button", {
         type: "button",
-        className: mi()("AchievementSetPickerArrow", ui < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": ei(ui < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: gt()("AchievementSetPickerArrow", rt < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": kt(rt < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: ii => {
-          Ui(ui, ii.currentTarget)
+        onClick: tt => {
+          Bt(rt, tt.currentTarget)
         },
-        children: (0, ji.jsx)(Qi.e, {
-          name: ui < 0 ? "caret-left" : "caret-right"
+        children: (0, bt.jsx)(Wt.b, {
+          name: rt < 0 ? "caret-left" : "caret-right"
         })
       })
     }
-    var Wu = Ui(44517);
-    const mu = "Held";
+    var Sr = Bt(44547);
+    const Nr = "Held";
 
-    function lu(ii) {
-      return ii.classList.contains(mu)
+    function gr(tt) {
+      return tt.classList.contains(Nr)
     }
 
-    function Gu(ii) {
-      ii.classList.remove(mu), ii.style.flexBasis = ""
+    function Lr(tt) {
+      tt.classList.remove(Nr), tt.style.flexBasis = ""
     }
 
-    function Iu(ii, ui, Ui) {
-      const ei = function(ii, ui, Ui) {
-        const ei = ii.scrollHeight - ui.offsetHeight - Ui;
-        return ii.scrollTop + ii.clientHeight - ei
-      }(ii, ui, Ui);
-      return ei <= 0 ? null : Math.max(0, Math.ceil(ei - Ui))
+    function Yr(tt, rt, Bt) {
+      const kt = function(tt, rt, Bt) {
+        const kt = tt.scrollHeight - rt.offsetHeight - Bt;
+        return tt.scrollTop + tt.clientHeight - kt
+      }(tt, rt, Bt);
+      return kt <= 0 ? null : Math.max(0, Math.ceil(kt - Bt))
     }
 
-    function vu(ii, ui) {
-      null !== ui ? (ii.classList.add(mu), ii.style.flexBasis = `${ui}px`) : Gu(ii)
+    function Dr(tt, rt) {
+      null !== rt ? (tt.classList.add(Nr), tt.style.flexBasis = `${rt}px`) : Lr(tt)
     }
 
-    function Su(ii, ui, Ui) {
-      if (!lu(ui)) return;
-      const ei = Iu(ii, ui, Ui);
-      (null === ei || ei < ui.offsetHeight) && vu(ui, ei)
+    function dr(tt, rt, Bt) {
+      if (!gr(rt)) return;
+      const kt = Yr(tt, rt, Bt);
+      (null === kt || kt < rt.offsetHeight) && Dr(rt, kt)
     }
 
-    function Pu(ii, ui, Ui) {
-      const Ri = (0, ei.useRef)(null),
-        Wi = (0, ei.useCallback)((() => parseFloat(getComputedStyle(ui.current).rowGap) || 0), [ui]),
-        mi = (0, ei.useCallback)((() => {
-          var ui, Ui, ei;
-          ui = ii.current, Ui = Ri.current, ei = Wi(), Ui.offsetHeight > 0 && vu(Ui, Iu(ui, Ui, ei))
-        }), [ii, Wi]),
-        li = (0, ei.useCallback)((() => {
-          Gu(Ri.current)
+    function xr(tt, rt, Bt) {
+      const St = (0, kt.useRef)(null),
+        Nt = (0, kt.useCallback)((() => parseFloat(getComputedStyle(rt.current).rowGap) || 0), [rt]),
+        gt = (0, kt.useCallback)((() => {
+          var rt, Bt, kt;
+          rt = tt.current, Bt = St.current, kt = Nt(), Bt.offsetHeight > 0 && Dr(Bt, Yr(rt, Bt, kt))
+        }), [tt, Nt]),
+        Lt = (0, kt.useCallback)((() => {
+          Lr(St.current)
         }), []),
-        Gi = (0, ei.useCallback)((() => {
-          lu(Ri.current) && Su(ii.current, Ri.current, Wi())
-        }), [ii, Wi]);
-      return (0, ei.useEffect)((() => {
-        const ei = ii.current,
-          mi = ui.current;
-        if (null === ei || null === mi) return;
-        let li = 0;
-        const Gi = new ResizeObserver((() => {
-          cancelAnimationFrame(li), li = requestAnimationFrame((() => {
-            const ii = Ri.current;
-            null !== ii && lu(ii) && (window.matchMedia(Ui).matches ? Su(ei, ii, Wi()) : Gu(ii))
+        Yt = (0, kt.useCallback)((() => {
+          gr(St.current) && dr(tt.current, St.current, Nt())
+        }), [tt, Nt]);
+      return (0, kt.useEffect)((() => {
+        const kt = tt.current,
+          gt = rt.current;
+        if (null === kt || null === gt) return;
+        let Lt = 0;
+        const Yt = new ResizeObserver((() => {
+          cancelAnimationFrame(Lt), Lt = requestAnimationFrame((() => {
+            const tt = St.current;
+            null !== tt && gr(tt) && (window.matchMedia(Bt).matches ? dr(kt, tt, Nt()) : Lr(tt))
           }))
         }));
-        return Gi.observe(ei), Gi.observe(mi), () => {
-          Gi.disconnect(), cancelAnimationFrame(li)
+        return Yt.observe(kt), Yt.observe(gt), () => {
+          Yt.disconnect(), cancelAnimationFrame(Lt)
         }
-      }), [ii, ui, Ui, Wi]), {
-        spaceRef: Ri,
-        closing: mi,
-        release: li,
-        onShelvesScroll: Gi
+      }), [tt, rt, Bt, Nt]), {
+        spaceRef: St,
+        closing: gt,
+        release: Lt,
+        onShelvesScroll: Yt
       }
     }
 
-    function Du(ii, ui, Ui) {
-      const ei = [...ii];
-      return Ui < ei.length ? [ei[ui], ei[Ui]] = [ei[Ui], ei[ui]] : ei.push(...ei.splice(ui, 1)), ei
+    function nr(tt, rt, Bt) {
+      const kt = [...tt];
+      return Bt < kt.length ? [kt[rt], kt[Bt]] = [kt[Bt], kt[rt]] : kt.push(...kt.splice(rt, 1)), kt
     }
 
-    function Zu(ii, ui, Ui) {
-      let ei;
-      if ("shelf" === ui.from) {
-        if (null === ui.badge.face.unlockedAt || "off" === Ui) return null;
-        ei = function(ii, ui, Ui) {
-          const ei = ii.findIndex((ii => (0, Di.d)(ui, ii))),
-            Ri = [...ii];
-          return -1 !== ei ? (Ri[ei] = ui.face.key, Du(Ri, ei, Ui)) : (Ui < Ri.length ? Ri[Ui] = ui.face.key : Ri.push(ui.face.key), Ri)
-        }(ii, ui.badge, Ui)
+    function Ur(tt, rt, Bt) {
+      let kt;
+      if ("shelf" === rt.from) {
+        if (null === rt.badge.face.unlockedAt || "off" === Bt) return null;
+        kt = function(tt, rt, Bt) {
+          const kt = tt.findIndex((tt => (0, Ut.c)(rt, tt))),
+            St = [...tt];
+          return -1 !== kt ? (St[kt] = rt.face.key, nr(St, kt, Bt)) : (Bt < St.length ? St[Bt] = rt.face.key : St.push(rt.face.key), St)
+        }(tt, rt.badge, Bt)
       } else {
-        if (ui.index < 0 || ui.index >= ii.length) return null;
+        if (rt.index < 0 || rt.index >= tt.length) return null;
         const {
-          index: Ri
-        } = ui;
-        ei = "off" === Ui ? ii.filter(((ii, ui) => ui !== Ri)) : Du(ii, Ri, Ui)
+          index: St
+        } = rt;
+        kt = "off" === Bt ? tt.filter(((tt, rt) => rt !== St)) : nr(tt, St, Bt)
       }
-      return ei.length === ii.length && ei.every(((ui, Ui) => ui === ii[Ui])) || ei.length > Gi.e ? null : ei
+      return kt.length === tt.length && kt.every(((rt, Bt) => rt === tt[Bt])) || kt.length > Yt.e ? null : kt
     }
-    const Xu = 400,
-      Qu = 8,
-      zu = 24,
-      Yu = 48,
-      du = .84,
-      su = 50,
-      Ou = "data-achievement-drop",
-      tu = {
+    const Mr = 400,
+      ir = 8,
+      Wr = 24,
+      fr = 48,
+      Kr = .84,
+      Zr = 50,
+      Xr = "data-achievement-drop",
+      Qr = {
         phase: "idle"
       },
-      Tu = {
+      wr = {
         type: "none"
       };
 
-    function qu(ii, ui) {
+    function hr(tt, rt) {
       return {
-        state: ii,
-        effect: ui
+        state: tt,
+        effect: rt
       }
     }
 
-    function hu(ii) {
-      return qu(tu, "dragging" === ii.phase ? {
+    function Or(tt) {
+      return hr(Qr, "dragging" === tt.phase ? {
         type: "cancel"
-      } : "pending" === ii.phase ? {
+      } : "pending" === tt.phase ? {
         type: "release"
-      } : Tu)
+      } : wr)
     }
 
-    function gu(ii, ui, Ui) {
-      return Math.hypot(ui - ii.startX, Ui - ii.startY) > Qu
+    function jr(tt, rt, Bt) {
+      return Math.hypot(rt - tt.startX, Bt - tt.startY) > ir
     }
 
-    function ru(ii) {
-      return String(ii)
+    function Pr(tt) {
+      return String(tt)
     }
-    var ku = Ui(13405);
-    const ju = 600,
-      nu = 150;
+    var cr = Bt(13329);
+    const br = 600,
+      mr = 150;
 
-    function Vu(ii, ui) {
-      var Ui, ei, Ri;
-      return "off" === (Ri = null === (Ui = document.elementFromPoint(ii, ui)) || void 0 === Ui || null === (ei = Ui.closest(`[${Ou}]`)) || void 0 === ei ? void 0 : ei.getAttribute(Ou)) || "row" === Ri ? Ri : null !== Ri && void 0 !== Ri && /^\d+$/.test(Ri) ? Number(Ri) : null
+    function yr(tt, rt) {
+      var Bt, kt, St;
+      return "off" === (St = null === (Bt = document.elementFromPoint(tt, rt)) || void 0 === Bt || null === (kt = Bt.closest(`[${Xr}]`)) || void 0 === kt ? void 0 : kt.getAttribute(Xr)) || "row" === St ? St : null !== St && void 0 !== St && /^\d+$/.test(St) ? Number(St) : null
     }
 
-    function Hu(ii) {
-      const ui = new AbortController;
-      window.addEventListener("click", (Ui => {
-        Ui.target instanceof Node && ii.contains(Ui.target) && (Ui.preventDefault(), Ui.stopPropagation()), ui.abort()
+    function Fr(tt) {
+      const rt = new AbortController;
+      window.addEventListener("click", (Bt => {
+        Bt.target instanceof Node && tt.contains(Bt.target) && (Bt.preventDefault(), Bt.stopPropagation()), rt.abort()
       }), {
         capture: !0,
-        signal: ui.signal
+        signal: rt.signal
       }), setTimeout((() => {
-        ui.abort()
-      }), ju)
+        rt.abort()
+      }), br)
     }
 
-    function Eu(ii, ui, Ui, ei, Ri, Wi, mi) {
-      let li, Gi = tu,
-        Ii = 0,
-        vi = 0,
-        Si = null,
-        Pi = {
-          x: ii.clientX,
-          y: ii.clientY
+    function pr(tt, rt, Bt, kt, St, Nt, gt) {
+      let Lt, Yt = Qr,
+        Dt = 0,
+        dt = 0,
+        xt = null,
+        nt = {
+          x: tt.clientX,
+          y: tt.clientY
         },
-        Di = !1,
-        Zi = !1;
-      const Xi = new AbortController,
-        Qi = ii.target instanceof Node && ii.target !== ui ? ii.target : null;
-      null === Qi || void 0 === Qi || Qi.addEventListener("touchmove", Ri, {
+        Ut = !1,
+        Mt = !1;
+      const it = new AbortController,
+        Wt = tt.target instanceof Node && tt.target !== rt ? tt.target : null;
+      null === Wt || void 0 === Wt || Wt.addEventListener("touchmove", St, {
         passive: !1,
-        signal: Xi.signal
+        signal: it.signal
       });
-      const zi = () => {
-          if (null === Si) return null;
-          const ii = (ui = Pi.x, Ui = Pi.y, ei = Si.height, {
-            x: ui,
-            y: Ui - zu - ei / 2
+      const ft = () => {
+          if (null === xt) return null;
+          const tt = (rt = nt.x, Bt = nt.y, kt = xt.height, {
+            x: rt,
+            y: Bt - Wr - kt / 2
           });
-          var ui, Ui, ei;
-          Si.moveTo(ii.x, ii.y);
-          const Ri = Vu(ii.x, ii.y);
-          return Zi = "number" === typeof Ri || "row" === Ri, "row" === Ri ? null : Ri
+          var rt, Bt, kt;
+          xt.moveTo(tt.x, tt.y);
+          const St = yr(tt.x, tt.y);
+          return Mt = "number" === typeof St || "row" === St, "row" === St ? null : St
         },
-        Yi = (ii, ui) => {
-          Pi = {
-            x: ii,
-            y: ui
-          }, Wi().over(Ui, zi())
+        Kt = (tt, rt) => {
+          nt = {
+            x: tt,
+            y: rt
+          }, Nt().over(Bt, ft())
         },
-        di = ii => {
-          const ui = ii - vi;
-          if (vi = ii, Ii = requestAnimationFrame(di), null === ei || !Di || Zi) return;
-          const Ui = ei.getBoundingClientRect(),
-            Ri = ei.scrollTop;
-          ei.scrollTop += function(ii, ui, Ui, ei) {
-            const Ri = Math.min(Yu, (Ui - ui) / 3);
-            if (Ri <= 0) return 0;
-            const Wi = ii < ui + Ri ? -(ui + Ri - ii) : ii > Ui - Ri ? ii - (Ui - Ri) : 0;
-            if (0 === Wi) return 0;
-            const mi = Math.ceil(du * Math.min(ei, su) * Math.min(1, Math.abs(Wi) / Ri));
-            return Math.sign(Wi) * mi
-          }(Pi.y, Ui.top, Ui.bottom, ui), ei.scrollTop !== Ri && Yi(Pi.x, Pi.y)
+        Zt = tt => {
+          const rt = tt - dt;
+          if (dt = tt, Dt = requestAnimationFrame(Zt), null === kt || !Ut || Mt) return;
+          const Bt = kt.getBoundingClientRect(),
+            St = kt.scrollTop;
+          kt.scrollTop += function(tt, rt, Bt, kt) {
+            const St = Math.min(fr, (Bt - rt) / 3);
+            if (St <= 0) return 0;
+            const Nt = tt < rt + St ? -(rt + St - tt) : tt > Bt - St ? tt - (Bt - St) : 0;
+            if (0 === Nt) return 0;
+            const gt = Math.ceil(Kr * Math.min(kt, Zr) * Math.min(1, Math.abs(Nt) / St));
+            return Math.sign(Nt) * gt
+          }(nt.y, Bt.top, Bt.bottom, rt), kt.scrollTop !== St && Kt(nt.x, nt.y)
         },
-        si = ii => {
-          var Ui;
-          clearTimeout(li), cancelAnimationFrame(Ii), Xi.abort(), null === (Ui = Si) || void 0 === Ui || Ui.remove(), Si = null, ii && Hu(ui), mi()
+        Xt = tt => {
+          var Bt;
+          clearTimeout(Lt), cancelAnimationFrame(Dt), it.abort(), null === (Bt = xt) || void 0 === Bt || Bt.remove(), xt = null, tt && Fr(rt), gt()
         },
-        Oi = ii => {
-          switch (ii.type) {
+        Qt = tt => {
+          switch (tt.type) {
             case "none":
               return;
             case "wait":
-              return void(li = setTimeout((() => {
-                ti({
+              return void(Lt = setTimeout((() => {
+                wt({
                   type: "hold"
                 })
-              }), Xu));
+              }), Mr));
             case "release":
-              return void si(!1);
+              return void Xt(!1);
             case "pickUp":
-              return ku.h.play("badgePickedUp"), Si = function(ii) {
-                var ui, Ui;
-                const ei = null !== (ui = ii.querySelector(".AchievementIcon")) && void 0 !== ui ? ui : ii,
-                  Ri = document.createElement("div");
-                Ri.className = "AchievementShowcaseTouchDragBadge", Ri.style.fontSize = getComputedStyle(ii).fontSize, Ri.append(ei.cloneNode(!0)), (null !== (Ui = ii.closest(".AchievementCabinetView")) && void 0 !== Ui ? Ui : document.body).append(Ri);
-                const Wi = Ri.getBoundingClientRect();
+              return cr.f.play("badgePickedUp"), xt = function(tt) {
+                var rt, Bt;
+                const kt = null !== (rt = tt.querySelector(".AchievementIcon")) && void 0 !== rt ? rt : tt,
+                  St = document.createElement("div");
+                St.className = "AchievementShowcaseTouchDragBadge", St.style.fontSize = getComputedStyle(tt).fontSize, St.append(kt.cloneNode(!0)), (null !== (Bt = tt.closest(".AchievementCabinetView")) && void 0 !== Bt ? Bt : document.body).append(St);
+                const Nt = St.getBoundingClientRect();
                 return {
-                  height: Wi.height,
-                  moveTo: (ii, ui) => {
-                    Ri.style.transform = `translate(${ii-Wi.left-Wi.width/2}px, ${ui-Wi.top-Wi.height/2}px)`
+                  height: Nt.height,
+                  moveTo: (tt, rt) => {
+                    St.style.transform = `translate(${tt-Nt.left-Nt.width/2}px, ${rt-Nt.top-Nt.height/2}px)`
                   },
                   remove: () => {
-                    Ri.remove()
+                    St.remove()
                   }
                 }
-              }(ui), Wi().pickUp(Ui), Yi(ii.x, ii.y), void(Ii = requestAnimationFrame((ii => {
-                vi = ii, di(ii)
+              }(rt), Nt().pickUp(Bt), Kt(tt.x, tt.y), void(Dt = requestAnimationFrame((tt => {
+                dt = tt, Zt(tt)
               })));
             case "drag":
-              return Di = ii.moved, void Yi(ii.x, ii.y);
+              return Ut = tt.moved, void Kt(tt.x, tt.y);
             case "drop": {
-              Pi = {
-                x: ii.x,
-                y: ii.y
+              nt = {
+                x: tt.x,
+                y: tt.y
               };
-              const ui = zi();
-              return si(!0), void Wi().drop(Ui, ui)
+              const rt = ft();
+              return Xt(!0), void Nt().drop(Bt, rt)
             }
             case "cancel":
-              return si(!0), void Wi().cancel();
+              return Xt(!0), void Nt().cancel();
             case "tap":
-              return si(!1), Wi().cancel(), ui.click(), void Hu(ui)
+              return Xt(!1), Nt().cancel(), rt.click(), void Fr(rt)
           }
         },
-        ti = ii => {
-          const ui = function(ii, ui) {
-            switch (ui.type) {
+        wt = tt => {
+          const rt = function(tt, rt) {
+            switch (rt.type) {
               case "press": {
-                if ("idle" !== ii.phase) return qu(ii, Tu);
+                if ("idle" !== tt.phase) return hr(tt, wr);
                 const {
-                  pointerId: Ui,
-                  x: ei,
-                  y: Ri
-                } = ui;
-                return qu({
+                  pointerId: Bt,
+                  x: kt,
+                  y: St
+                } = rt;
+                return hr({
                   phase: "pending",
-                  pointerId: Ui,
-                  startX: ei,
-                  startY: Ri,
-                  x: ei,
-                  y: Ri
+                  pointerId: Bt,
+                  startX: kt,
+                  startY: St,
+                  x: kt,
+                  y: St
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === ii.phase || ui.pointerId === ii.pointerId ? qu(ii, Tu) : hu(ii);
+                return "idle" === tt.phase || rt.pointerId === tt.pointerId ? hr(tt, wr) : Or(tt);
               case "move": {
-                if ("idle" === ii.phase || ui.pointerId !== ii.pointerId) return qu(ii, Tu);
+                if ("idle" === tt.phase || rt.pointerId !== tt.pointerId) return hr(tt, wr);
                 const {
-                  x: Ui,
-                  y: ei
-                } = ui;
-                if ("pending" === ii.phase) return gu(ii, Ui, ei) ? hu(ii) : qu({
-                  ...ii,
-                  x: Ui,
-                  y: ei
-                }, Tu);
-                const Ri = ii.moved || gu(ii, Ui, ei);
-                return qu({
-                  ...ii,
-                  moved: Ri
+                  x: Bt,
+                  y: kt
+                } = rt;
+                if ("pending" === tt.phase) return jr(tt, Bt, kt) ? Or(tt) : hr({
+                  ...tt,
+                  x: Bt,
+                  y: kt
+                }, wr);
+                const St = tt.moved || jr(tt, Bt, kt);
+                return hr({
+                  ...tt,
+                  moved: St
                 }, {
                   type: "drag",
-                  x: Ui,
-                  y: ei,
-                  moved: Ri
+                  x: Bt,
+                  y: kt,
+                  moved: St
                 })
               }
               case "hold":
-                return "pending" !== ii.phase ? qu(ii, Tu) : qu({
+                return "pending" !== tt.phase ? hr(tt, wr) : hr({
                   phase: "dragging",
-                  pointerId: ii.pointerId,
-                  startX: ii.startX,
-                  startY: ii.startY,
+                  pointerId: tt.pointerId,
+                  startX: tt.startX,
+                  startY: tt.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: ii.x,
-                  y: ii.y
+                  x: tt.x,
+                  y: tt.y
                 });
               case "up":
-                return "idle" === ii.phase || ui.pointerId !== ii.pointerId ? qu(ii, Tu) : "pending" === ii.phase ? qu(tu, {
+                return "idle" === tt.phase || rt.pointerId !== tt.pointerId ? hr(tt, wr) : "pending" === tt.phase ? hr(Qr, {
                   type: "release"
-                }) : qu(tu, ii.moved || gu(ii, ui.x, ui.y) ? {
+                }) : hr(Qr, tt.moved || jr(tt, rt.x, rt.y) ? {
                   type: "drop",
-                  x: ui.x,
-                  y: ui.y
+                  x: rt.x,
+                  y: rt.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === ii.phase || void 0 !== ui.pointerId && ui.pointerId !== ii.pointerId ? qu(ii, Tu) : hu(ii)
+                return "idle" === tt.phase || void 0 !== rt.pointerId && rt.pointerId !== tt.pointerId ? hr(tt, wr) : Or(tt)
             }
-          }(Gi, ii);
-          Gi = ui.state, Oi(ui.effect)
+          }(Yt, tt);
+          Yt = rt.state, Qt(rt.effect)
         },
         {
-          signal: Ti
-        } = Xi;
-      return window.addEventListener("pointerdown", (ii => {
-        ti({
+          signal: ht
+        } = it;
+      return window.addEventListener("pointerdown", (tt => {
+        wt({
           type: "pointerDown",
-          pointerId: ii.pointerId
+          pointerId: tt.pointerId
         })
       }), {
         capture: !0,
-        signal: Ti
-      }), window.addEventListener("pointermove", (ii => {
-        ti({
+        signal: ht
+      }), window.addEventListener("pointermove", (tt => {
+        wt({
           type: "move",
-          pointerId: ii.pointerId,
-          x: ii.clientX,
-          y: ii.clientY
+          pointerId: tt.pointerId,
+          x: tt.clientX,
+          y: tt.clientY
         })
       }), {
-        signal: Ti
-      }), window.addEventListener("pointerup", (ii => {
-        ti({
+        signal: ht
+      }), window.addEventListener("pointerup", (tt => {
+        wt({
           type: "up",
-          pointerId: ii.pointerId,
-          x: ii.clientX,
-          y: ii.clientY
+          pointerId: tt.pointerId,
+          x: tt.clientX,
+          y: tt.clientY
         })
       }), {
-        signal: Ti
-      }), window.addEventListener("pointercancel", (ii => {
-        ti({
+        signal: ht
+      }), window.addEventListener("pointercancel", (tt => {
+        wt({
           type: "cancel",
-          pointerId: ii.pointerId
+          pointerId: tt.pointerId
         })
       }), {
-        signal: Ti
-      }), window.addEventListener("contextmenu", (ii => {
-        ii.preventDefault()
+        signal: ht
+      }), window.addEventListener("contextmenu", (tt => {
+        tt.preventDefault()
       }), {
         capture: !0,
-        signal: Ti
+        signal: ht
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && ti({
+        document.hidden && wt({
           type: "cancel"
         })
       }), {
-        signal: Ti
+        signal: ht
       }), window.addEventListener("blur", (() => {
-        ti({
+        wt({
           type: "cancel"
         })
       }), {
-        signal: Ti
-      }), ti({
+        signal: ht
+      }), wt({
         type: "press",
-        pointerId: ii.pointerId,
-        x: ii.clientX,
-        y: ii.clientY
+        pointerId: tt.pointerId,
+        x: tt.clientX,
+        y: tt.clientY
       }), {
-        dispatch: ti,
-        dragging: () => "dragging" === Gi.phase
+        dispatch: wt,
+        dragging: () => "dragging" === Yt.phase
       }
     }
 
-    function fu(ii, ui, Ui) {
-      const [Ri, Wi] = (0, ei.useState)(null), [mi, li] = (0, ei.useState)(null), [Gi, Ii] = (0, ei.useState)((() => window.matchMedia("(pointer: fine)").matches)), vi = (0, ei.useRef)(void 0), Si = (0, ei.useCallback)((() => {
-        clearTimeout(vi.current), Wi(null), li(null)
-      }), []), Pi = function(ii, ui) {
-        const Ui = (0, ei.useRef)(ui);
-        Ui.current = ui;
-        const Ri = (0, ei.useRef)(null),
-          Wi = (0, ei.useCallback)((() => {
-            var ii;
-            null === (ii = Ri.current) || void 0 === ii || ii.dispatch({
+    function ar(tt, rt, Bt) {
+      const [St, Nt] = (0, kt.useState)(null), [gt, Lt] = (0, kt.useState)(null), [Yt, Dt] = (0, kt.useState)((() => window.matchMedia("(pointer: fine)").matches)), dt = (0, kt.useRef)(void 0), xt = (0, kt.useCallback)((() => {
+        clearTimeout(dt.current), Nt(null), Lt(null)
+      }), []), nt = function(tt, rt) {
+        const Bt = (0, kt.useRef)(rt);
+        Bt.current = rt;
+        const St = (0, kt.useRef)(null),
+          Nt = (0, kt.useCallback)((() => {
+            var tt;
+            null === (tt = St.current) || void 0 === tt || tt.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, ei.useEffect)((() => Wi), [Wi]);
-        const mi = (0, ei.useRef)({
+        (0, kt.useEffect)((() => Nt), [Nt]);
+        const gt = (0, kt.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, ei.useEffect)((() => {
-          const ui = ii.current;
-          if (null === ui) return;
-          const Ui = new AbortController,
+        (0, kt.useEffect)((() => {
+          const rt = tt.current;
+          if (null === rt) return;
+          const Bt = new AbortController,
             {
-              signal: ei
-            } = Ui;
-          return ui.addEventListener("scroll", (() => {
-            mi.current.lastScrollAt = performance.now()
+              signal: kt
+            } = Bt;
+          return rt.addEventListener("scroll", (() => {
+            gt.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: ei
-          }), ui.addEventListener("pointercancel", (() => {
-            mi.current.swiped = !0
+            signal: kt
+          }), rt.addEventListener("pointercancel", (() => {
+            gt.current.swiped = !0
           }), {
-            signal: ei
+            signal: kt
           }), window.addEventListener("pointerup", (() => {
-            mi.current.swiped = !1
+            gt.current.swiped = !1
           }), {
-            signal: ei
+            signal: kt
           }), () => {
-            Ui.abort()
+            Bt.abort()
           }
-        }), [ii]);
-        const li = (0, ei.useCallback)((ii => {
-            var ui;
-            null !== (ui = Ri.current) && void 0 !== ui && ui.dragging() && ii.cancelable && ii.preventDefault()
+        }), [tt]);
+        const Lt = (0, kt.useCallback)((tt => {
+            var rt;
+            null !== (rt = St.current) && void 0 !== rt && rt.dragging() && tt.cancelable && tt.preventDefault()
           }), []),
-          Gi = (0, ei.useCallback)((ii => {
-            null === ii || void 0 === ii || ii.addEventListener("touchmove", li, {
+          Yt = (0, kt.useCallback)((tt => {
+            null === tt || void 0 === tt || tt.addEventListener("touchmove", Lt, {
               passive: !1
             })
-          }), [li]);
+          }), [Lt]);
         return {
-          press: (0, ei.useCallback)(((ui, ei, Wi) => {
-            if (!ui.isPrimary || null !== Ri.current) return;
-            if (mi.current.swiped && performance.now() - mi.current.lastScrollAt < nu) return;
-            const Gi = Eu(ui, ei, Wi, ii.current, li, (() => Ui.current), (() => {
-              Ri.current === Gi && (Ri.current = null)
+          press: (0, kt.useCallback)(((rt, kt, Nt) => {
+            if (!rt.isPrimary || null !== St.current) return;
+            if (gt.current.swiped && performance.now() - gt.current.lastScrollAt < mr) return;
+            const Yt = pr(rt, kt, Nt, tt.current, Lt, (() => Bt.current), (() => {
+              St.current === Yt && (St.current = null)
             }));
-            Ri.current = Gi
-          }), [ii, li]),
-          cancel: Wi,
-          scrollBlocker: Gi
+            St.current = Yt
+          }), [tt, Lt]),
+          cancel: Nt,
+          scrollBlocker: Yt
         }
-      }(Ui, {
-        pickUp: Wi,
-        over: (ui, Ui) => {
-          li(null !== Ui && null !== Zu(ii, ui, Ui) ? Ui : null)
+      }(Bt, {
+        pickUp: Nt,
+        over: (rt, Bt) => {
+          Lt(null !== Bt && null !== Ur(tt, rt, Bt) ? Bt : null)
         },
-        drop: (Ui, ei) => {
-          const Ri = null === ei ? null : Zu(ii, Ui, ei);
-          Si(), null !== Ri && (null === ui || void 0 === ui || ui(Ri))
+        drop: (Bt, kt) => {
+          const St = null === kt ? null : Ur(tt, Bt, kt);
+          xt(), null !== St && (null === rt || void 0 === rt || rt(St))
         },
-        cancel: Si
-      }), Di = ii.join("\n"), {
-        cancel: Zi
-      } = Pi;
-      (0, ei.useEffect)((() => {
-        Zi(), clearTimeout(vi.current), Wi(null), li(null)
-      }), [Di, Zi]);
-      const Xi = ui => null === Ri ? null : Zu(ii, Ri, ui),
-        Qi = ii => ({
-          [Ou]: ru(ii),
-          onDragOver: ui => {
-            ui.currentTarget.contains(ui.target) && (ui.stopPropagation(), null !== Xi(ii) ? (ui.preventDefault(), ui.dataTransfer.dropEffect = "move", li(ii)) : li(null))
+        cancel: xt
+      }), Ut = tt.join("\n"), {
+        cancel: Mt
+      } = nt;
+      (0, kt.useEffect)((() => {
+        Mt(), clearTimeout(dt.current), Nt(null), Lt(null)
+      }), [Ut, Mt]);
+      const it = rt => null === St ? null : Ur(tt, St, rt),
+        Wt = tt => ({
+          [Xr]: Pr(tt),
+          onDragOver: rt => {
+            rt.currentTarget.contains(rt.target) && (rt.stopPropagation(), null !== it(tt) ? (rt.preventDefault(), rt.dataTransfer.dropEffect = "move", Lt(tt)) : Lt(null))
           },
-          onDragLeave: ui => {
-            (function(ii) {
+          onDragLeave: rt => {
+            (function(tt) {
               const {
-                relatedTarget: ui,
-                currentTarget: Ui,
-                clientX: ei,
-                clientY: Ri
-              } = ii;
-              if (ui instanceof Node) return !Ui.contains(ui);
-              const Wi = Ui.getBoundingClientRect();
-              return ei < Wi.left || ei >= Wi.right || Ri < Wi.top || Ri >= Wi.bottom
-            })(ui) && li((ui => ui === ii ? null : ui))
+                relatedTarget: rt,
+                currentTarget: Bt,
+                clientX: kt,
+                clientY: St
+              } = tt;
+              if (rt instanceof Node) return !Bt.contains(rt);
+              const Nt = Bt.getBoundingClientRect();
+              return kt < Nt.left || kt >= Nt.right || St < Nt.top || St >= Nt.bottom
+            })(rt) && Lt((rt => rt === tt ? null : rt))
           },
-          onDrop: Ui => {
-            Ui.preventDefault(), Ui.stopPropagation();
-            const ei = Xi(ii);
-            Si(), null !== ei && (null === ui || void 0 === ui || ui(ei))
+          onDrop: Bt => {
+            Bt.preventDefault(), Bt.stopPropagation();
+            const kt = it(tt);
+            xt(), null !== kt && (null === rt || void 0 === rt || rt(kt))
           }
         }),
         {
-          press: zi,
-          scrollBlocker: Yi
-        } = Pi,
-        di = (0, ei.useCallback)((ii => ({
-          ref: Yi,
-          draggable: Gi,
-          onPointerDown: ui => {
-            Ii("mouse" === ui.pointerType), "mouse" !== ui.pointerType && zi(ui.nativeEvent, ui.currentTarget, ii)
+          press: ft,
+          scrollBlocker: Kt
+        } = nt,
+        Zt = (0, kt.useCallback)((tt => ({
+          ref: Kt,
+          draggable: Yt,
+          onPointerDown: rt => {
+            Dt("mouse" === rt.pointerType), "mouse" !== rt.pointerType && ft(rt.nativeEvent, rt.currentTarget, tt)
           },
-          onDragStart: ui => {
-            ! function(ii) {
-              ii.dataTransfer.effectAllowed = "move", ii.dataTransfer.setData("text/plain", "")
-            }(ui), clearTimeout(vi.current), vi.current = setTimeout((() => {
-              Wi(ii)
+          onDragStart: rt => {
+            ! function(tt) {
+              tt.dataTransfer.effectAllowed = "move", tt.dataTransfer.setData("text/plain", "")
+            }(rt), clearTimeout(dt.current), dt.current = setTimeout((() => {
+              Nt(tt)
             }))
           },
-          onDragEnd: Si
-        })), [Yi, Gi, zi, Si]),
-        si = (0, ei.useMemo)((() => {
-          const ii = new WeakMap;
-          return ui => {
-            let Ui = ii.get(ui);
-            return void 0 === Ui && (Ui = di({
+          onDragEnd: xt
+        })), [Kt, Yt, ft, xt]),
+        Xt = (0, kt.useMemo)((() => {
+          const tt = new WeakMap;
+          return rt => {
+            let Bt = tt.get(rt);
+            return void 0 === Bt && (Bt = Zt({
               from: "shelf",
-              badge: ui
-            }), ii.set(ui, Ui)), Ui
+              badge: rt
+            }), tt.set(rt, Bt)), Bt
           }
-        }), [di]);
+        }), [Zt]);
       return {
-        shelfBadge: ii => null !== ui && null !== ii.face.unlockedAt ? si(ii) : void 0,
-        slot: (ii, Ui) => ({
-          props: null === ui ? {} : {
-            ...Ui ? di({
+        shelfBadge: tt => null !== rt && null !== tt.face.unlockedAt ? Xt(tt) : void 0,
+        slot: (tt, Bt) => ({
+          props: null === rt ? {} : {
+            ...Bt ? Zt({
               from: "showcase",
-              index: ii
+              index: tt
             }) : {},
-            ...Qi(ii)
+            ...Wt(tt)
           },
-          dragged: "showcase" === (null === Ri || void 0 === Ri ? void 0 : Ri.from) && Ri.index === ii,
-          target: null !== Xi(ii),
-          over: mi === ii
+          dragged: "showcase" === (null === St || void 0 === St ? void 0 : St.from) && St.index === tt,
+          target: null !== it(tt),
+          over: gt === tt
         }),
-        row: () => null === ui ? {} : {
-          [Ou]: ru("row"),
-          onDragOver: ii => {
-            ii.stopPropagation(), li(null)
+        row: () => null === rt ? {} : {
+          [Xr]: Pr("row"),
+          onDragOver: tt => {
+            tt.stopPropagation(), Lt(null)
           },
-          onDrop: ii => {
-            ii.stopPropagation()
+          onDrop: tt => {
+            tt.stopPropagation()
           }
         },
-        off: () => null === ui ? {} : Qi("off")
+        off: () => null === rt ? {} : Wt("off")
       }
     }
-    const Nu = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
-      yu = .6,
-      Ku = 120,
-      cu = "creatorGames";
+    const sr = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      Cr = .6,
+      Vr = 120,
+      Tr = "creatorGames";
 
-    function ou(ii, ui) {
-      return ui.offsetHeight + (parseFloat(getComputedStyle(ii).rowGap) || 0)
+    function ur(tt, rt) {
+      return rt.offsetHeight + (parseFloat(getComputedStyle(tt).rowGap) || 0)
     }
 
-    function Fu(ii) {
+    function Jr(tt) {
       let {
-        snapshot: ui,
-        context: Ui,
-        openOnKey: Wi = null,
-        tabsInMenuBar: Zi
-      } = ii;
+        snapshot: rt,
+        context: Bt,
+        openOnKey: Nt = null,
+        tabsInMenuBar: Mt
+      } = tt;
       const {
-        t: Xi
-      } = (0, Ii.H)(), [Qi, zi] = (0, ei.useState)(null), Yi = (0, ei.useRef)(null), di = (0, ei.useRef)(null), si = (0, ei.useRef)(null), Oi = (0, ei.useRef)(null), ti = (0, ei.useRef)(null), Ti = (0, ei.useRef)(null), qi = (0, Ni.p)(ui.shown.sets), gi = (0, ei.useMemo)((() => (0, Di.o)(ui, qi)), [ui, qi]), ri = gi.map((ii => ii.scope)).join(), ki = void 0 === ui.otherPlayer || null !== Ui.saveShowcase, ni = function(ii, ui) {
-        const [Ui, Ri] = (0, ei.useState)(null), Wi = ui && !1 !== Ui, {
-          cabinet: mi,
-          column: li,
-          showcase: Gi,
-          shelves: Ii
-        } = ii;
-        (0, ei.useLayoutEffect)((() => {
-          const ii = mi.current,
-            ui = li.current,
-            Ui = Gi.current;
-          if (null === ii || null === ui || null === Ui) return;
-          const ei = () => {
-            const ei = window.matchMedia(Nu).matches ? ii.clientHeight * yu : 0;
-            Ri(ui.clientHeight - ei - ou(ui, Ui) >= Ku)
+        t: it
+      } = (0, Dt.B)(), [Wt, ft] = (0, kt.useState)(null), Kt = (0, kt.useRef)(null), Zt = (0, kt.useRef)(null), Xt = (0, kt.useRef)(null), Qt = (0, kt.useRef)(null), wt = (0, kt.useRef)(null), ht = (0, kt.useRef)(null), Ot = (0, Ct.u)(rt.shown.sets), jt = (0, kt.useMemo)((() => (0, Ut.i)(rt, Ot)), [rt, Ot]), Pt = jt.map((tt => tt.scope)).join(), ct = void 0 === rt.otherPlayer || null !== Bt.saveShowcase, mt = function(tt, rt) {
+        const [Bt, St] = (0, kt.useState)(null), Nt = rt && !1 !== Bt, {
+          cabinet: gt,
+          column: Lt,
+          showcase: Yt,
+          shelves: Dt
+        } = tt;
+        (0, kt.useLayoutEffect)((() => {
+          const tt = gt.current,
+            rt = Lt.current,
+            Bt = Yt.current;
+          if (null === tt || null === rt || null === Bt) return;
+          const kt = () => {
+            const kt = window.matchMedia(sr).matches ? tt.clientHeight * Cr : 0;
+            St(rt.clientHeight - kt - ur(rt, Bt) >= Vr)
           };
-          ei();
-          const Wi = new ResizeObserver(ei);
-          return Wi.observe(ui), Wi.observe(Ui), () => {
-            Wi.disconnect()
+          kt();
+          const Nt = new ResizeObserver(kt);
+          return Nt.observe(rt), Nt.observe(Bt), () => {
+            Nt.disconnect()
           }
-        }), [mi, li, Gi, Wi]);
-        const vi = (0, ei.useRef)(null);
-        return (0, ei.useLayoutEffect)((() => {
-          if (null === Ui) return;
-          const ii = vi.current;
-          if (vi.current = Wi, !1 !== ii || !Wi) return;
-          const ui = li.current,
-            ei = Gi.current,
-            Ri = Ii.current,
-            mi = null === Ri || void 0 === Ri ? void 0 : Ri.querySelector(".AchievementCabinetBadge.Picked");
-          if (ui && ei && Ri && mi) {
-            const ii = mi.getBoundingClientRect(),
-              Ui = Ri.getBoundingClientRect().top - ii.top;
-            Ui > 0 && Ui < ou(ui, ei) + ii.height && (Ri.scrollTop -= Ui)
+        }), [gt, Lt, Yt, Nt]);
+        const dt = (0, kt.useRef)(null);
+        return (0, kt.useLayoutEffect)((() => {
+          if (null === Bt) return;
+          const tt = dt.current;
+          if (dt.current = Nt, !1 !== tt || !Nt) return;
+          const rt = Lt.current,
+            kt = Yt.current,
+            St = Dt.current,
+            gt = null === St || void 0 === St ? void 0 : St.querySelector(".AchievementCabinetBadge.Picked");
+          if (rt && kt && St && gt) {
+            const tt = gt.getBoundingClientRect(),
+              Bt = St.getBoundingClientRect().top - tt.top;
+            Bt > 0 && Bt < ur(rt, kt) + tt.height && (St.scrollTop -= Bt)
           }
-        }), [li, Gi, Ii, Wi, Ui]), Wi
+        }), [Lt, Yt, Dt, Nt, Bt]), Nt
       }({
-        cabinet: ti,
-        column: si,
-        showcase: Oi,
-        shelves: Yi
-      }, ki && ui.showcase.length > 0), Vi = (0, ei.useMemo)((() => (0, Ni.e)(ui, qi)), [ui, qi]), {
-        after: Hi
-      } = (0, Si.e)(Yi, "y", `${ri}|${ni}|${Vi.length>0}`), {
-        saveShowcase: Ei
-      } = Ui, Ki = (0, yi.e)(), ci = fu(ui.showcase, Ei && !Ki ? ii => {
-        Ei(ii).catch((ii => {
-          console.warn("Couldn't save the achievement showcase", ii)
+        cabinet: wt,
+        column: Xt,
+        showcase: Qt,
+        shelves: Kt
+      }, ct && rt.showcase.length > 0), yt = (0, kt.useMemo)((() => (0, Ct.h)(rt, Ot)), [rt, Ot]), {
+        after: Ft
+      } = (0, xt.g)(Kt, "y", `${Pt}|${mt}|${yt.length>0}`), {
+        saveShowcase: pt
+      } = Bt, Tt = (0, Vt.h)(), ut = ar(rt.showcase, pt && !Tt ? tt => {
+        pt(tt).catch((tt => {
+          console.warn("Couldn't save the achievement showcase", tt)
         }))
-      } : null, Yi), Fi = (0, ei.useMemo)((() => gi.map((ii => ({
-        set: ii,
-        badges: (0, Di.z)(ui, ii, qi),
-        summary: (0, Li.A)(ui, ii, qi),
-        retiresAtMs: (0, Ni.l)(ii)
-      })))), [ui, gi, qi]), ai = (0, ei.useMemo)((() => [...Fi, ...Vi].flatMap((ii => ii.badges))), [Fi, Vi]), [Ai] = (0, ei.useState)((() => null !== Wi && (0, Di.i)(ai, Wi) ? Wi : null)), [Mi, bi] = (0, ei.useState)((() => {
-        const ii = null === Ai ? null : (0, Di.i)(ai, Ai);
-        return null === Ai || null === ii || ii.face.key === Ai ? null : {
-          badgeKey: ii.key,
-          tierKey: Ai
+      } : null, Kt), At = (0, kt.useMemo)((() => jt.map((tt => ({
+        set: tt,
+        badges: (0, Ut.s)(rt, tt, Ot),
+        summary: (0, Gt.B)(rt, tt, Ot),
+        retiresAtMs: (0, Ct.r)(tt)
+      })))), [rt, jt, Ot]), zt = (0, kt.useMemo)((() => [...At, ...yt].flatMap((tt => tt.badges))), [At, yt]), [lt] = (0, kt.useState)((() => null !== Nt && (0, Ut.g)(zt, Nt) ? Nt : null)), [ot, et] = (0, kt.useState)((() => {
+        const tt = null === lt ? null : (0, Ut.g)(zt, lt);
+        return null === lt || null === tt || tt.face.key === lt ? null : {
+          badgeKey: tt.key,
+          tierKey: lt
         }
-      })), [Ji, wi] = (0, ei.useState)(null !== Ai), [Bi, Uu] = (0, ei.useState)((() => ({
-        withRecord: ui.hasRecord,
-        key: null !== Ai && void 0 !== Ai ? Ai : (0, Di.w)(ui, Fi[0].badges)
+      })), [Ht, vt] = (0, kt.useState)(null !== lt), [It, rr] = (0, kt.useState)((() => ({
+        withRecord: rt.hasRecord,
+        key: null !== lt && void 0 !== lt ? lt : (0, Ut.o)(rt, At[0].badges)
       })));
-      !Bi.withRecord && ui.hasRecord && Uu({
+      !It.withRecord && rt.hasRecord && rr({
         withRecord: !0,
-        key: null !== Ai && void 0 !== Ai ? Ai : (0, Di.w)(ui, Fi[0].badges)
-      }), (0, ei.useEffect)((() => {
-        if (null === Ai) return;
-        const ii = requestAnimationFrame((() => {
-          var ii;
-          const ui = null === (ii = Yi.current) || void 0 === ii ? void 0 : ii.querySelector(".AchievementCabinetBadge.Picked");
-          null === ui || void 0 === ui || ui.scrollIntoView({
-            block: window.matchMedia(Nu).matches ? "start" : "nearest"
+        key: null !== lt && void 0 !== lt ? lt : (0, Ut.o)(rt, At[0].badges)
+      }), (0, kt.useEffect)((() => {
+        if (null === lt) return;
+        const tt = requestAnimationFrame((() => {
+          var tt;
+          const rt = null === (tt = Kt.current) || void 0 === tt ? void 0 : tt.querySelector(".AchievementCabinetBadge.Picked");
+          null === rt || void 0 === rt || rt.scrollIntoView({
+            block: window.matchMedia(sr).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(ii)
+          cancelAnimationFrame(tt)
         }
       }), []);
-      const Ru = Pu(Yi, di, Nu),
-        mu = Ru.release,
-        lu = null !== Qi && void 0 !== Qi ? Qi : Bi.key,
-        Gu = null === lu ? null : (0, Di.i)(ai, lu),
-        Iu = (0, ei.useCallback)(((ii, ui) => {
-          mu(), zi(ii), bi(null), wi(!0), null !== ui && window.matchMedia(Nu).matches && requestAnimationFrame((() => {
-            ui.scrollIntoView({
+      const kr = xr(Kt, Zt, sr),
+        Nr = kr.release,
+        gr = null !== Wt && void 0 !== Wt ? Wt : It.key,
+        Lr = null === gr ? null : (0, Ut.g)(zt, gr),
+        Yr = (0, kt.useCallback)(((tt, rt) => {
+          Nr(), ft(tt), et(null), vt(!0), null !== rt && window.matchMedia(sr).matches && requestAnimationFrame((() => {
+            rt.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
-        }), [mu]),
-        vu = Fi.map((ii => {
+        }), [Nr]),
+        Dr = At.map((tt => {
           let {
-            set: ui,
-            summary: Ui
-          } = ii;
+            set: rt,
+            summary: Bt
+          } = tt;
           return {
-            value: ui.scope,
-            icon: Ui.mastered ? "crown" : ui.scope === li.mb ? "user" : "gamepad",
-            label: (0, oi.B)(Xi, ui.scope)
+            value: rt.scope,
+            icon: Bt.mastered ? "crown" : rt.scope === Lt.db ? "user" : "gamepad",
+            label: (0, Jt.t)(it, rt.scope)
           }
         }));
-      (0, Wu.h)(ui).length > 0 && vu.push({
-        value: cu,
+      (0, Sr.g)(rt).length > 0 && Dr.push({
+        value: Tr,
         icon: "hammer",
-        label: Xi("achievements:creatorGames")
+        label: it("achievements:creatorGames")
       });
-      const Su = (0, Pi.b)({
-          pages: vu.map((ii => ii.value)),
-          bodyRef: Yi,
-          innerRef: di,
-          tabsRef: Ti,
-          mountedCount: vu.length,
+      const dr = (0, nt.e)({
+          pages: Dr.map((tt => tt.value)),
+          bodyRef: Kt,
+          innerRef: Zt,
+          tabsRef: ht,
+          mountedCount: Dr.length,
           lastMounted: null
         }),
-        Du = ii => {
-          if (ii !== cu) {
-            var ui, Ui;
-            const ei = Fi.find((ui => ui.set.scope === ii)).badges,
-              Ri = null !== (ui = (0, Di.s)(ei)) && void 0 !== ui ? ui : null === (Ui = ei[0]) || void 0 === Ui ? void 0 : Ui.key;
-            Ri && (zi(Ri), bi(null))
+        nr = tt => {
+          if (tt !== Tr) {
+            var rt, Bt;
+            const kt = At.find((rt => rt.set.scope === tt)).badges,
+              St = null !== (rt = (0, Ut.m)(kt)) && void 0 !== rt ? rt : null === (Bt = kt[0]) || void 0 === Bt ? void 0 : Bt.key;
+            St && (ft(St), et(null))
           }
-          mu(), (0, Ri.flushSync)((() => {
-            wi(!1)
-          })), Su.jumpTo(ii)
+          Nr(), (0, St.flushSync)((() => {
+            vt(!1)
+          })), dr.jumpTo(tt)
         },
-        Zu = ki && (0, ji.jsxs)("div", {
-          ...ci.row(),
-          ref: Oi,
+        Ur = ct && (0, bt.jsxs)("div", {
+          ...ut.row(),
+          ref: Qt,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: Gi.e
-          }, ((ii, Ui) => {
-            const ei = Ui < ui.showcase.length ? (0, Li.k)(ui, ui.showcase[Ui]) : null,
-              Ri = ci.slot(Ui, null !== ei),
-              Wi = {
-                ...Ri.props,
-                className: mi()("AchievementCabinetShowcaseSlot", {
-                  Dragged: Ri.dragged,
-                  DropTarget: Ri.target,
-                  DropOver: Ri.over
+            length: Yt.e
+          }, ((tt, Bt) => {
+            const kt = Bt < rt.showcase.length ? (0, Gt.k)(rt, rt.showcase[Bt]) : null,
+              St = ut.slot(Bt, null !== kt),
+              Nt = {
+                ...St.props,
+                className: gt()("AchievementCabinetShowcaseSlot", {
+                  Dragged: St.dragged,
+                  DropTarget: St.target,
+                  DropOver: St.over
                 })
               };
-            return ei ? (0, ji.jsx)("button", {
-              ...Wi,
+            return kt ? (0, bt.jsx)("button", {
+              ...Nt,
               type: "button",
-              onClick: ii => {
-                Iu(ei.key, ni ? null : ii.currentTarget)
+              onClick: tt => {
+                Yr(kt.key, mt ? null : tt.currentTarget)
               },
-              children: (0, ji.jsx)(fi.c, {
-                scope: ei.scope,
-                id: ei.id,
+              children: (0, bt.jsx)(st.c, {
+                scope: kt.scope,
+                id: kt.id,
                 locked: !1
               })
-            }, Ui) : (0, ji.jsx)("span", {
-              ...Wi
-            }, Ui)
-          })), (0, ji.jsx)("span", {
+            }, Bt) : (0, bt.jsx)("span", {
+              ...Nt
+            }, Bt)
+          })), (0, bt.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: Xi("achievements:showcaseLabel")
+            children: it("achievements:showcaseLabel")
           })]
         });
-      return (0, ji.jsxs)("div", {
-        ref: ti,
-        className: mi()("AchievementCabinetView", {
-          SheetOpen: Ji && null !== Gu
+      return (0, bt.jsxs)("div", {
+        ref: wt,
+        className: gt()("AchievementCabinetView", {
+          SheetOpen: Ht && null !== Lr
         }),
-        children: [!Zi && (0, ji.jsx)(eu, {
-          tabs: vu,
-          onPick: Du
-        }), (0, ji.jsxs)("div", {
+        children: [!Mt && (0, bt.jsx)(Br, {
+          tabs: Dr,
+          onPick: nr
+        }), (0, bt.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, ji.jsxs)("div", {
-            ...ci.off(),
-            ref: si,
+          children: [(0, bt.jsxs)("div", {
+            ...ut.off(),
+            ref: Xt,
             className: "AchievementCabinetShelvesColumn",
-            children: [ni && Zu, (0, ji.jsx)("div", {
-              ...Su.scrollerProps,
+            children: [mt && Ur, (0, bt.jsx)("div", {
+              ...dr.scrollerProps,
               onScroll: () => {
-                Ru.onShelvesScroll(), Su.scrollerProps.onScroll()
+                kr.onShelvesScroll(), dr.scrollerProps.onScroll()
               },
-              ref: Yi,
-              className: mi()("AchievementCabinetShelves", {
-                MoreBelow: Hi
+              ref: Kt,
+              className: gt()("AchievementCabinetShelves", {
+                MoreBelow: Ft
               }),
-              children: (0, ji.jsxs)("div", {
-                ref: di,
+              children: (0, bt.jsxs)("div", {
+                ref: Zt,
                 className: "AchievementCabinetShelvesInner",
-                children: [Zi && (0, ji.jsx)(vi.d, {
-                  tabs: vu,
-                  value: Su.lit,
-                  ariaLabel: Xi("achievements:tab"),
+                children: [Mt && (0, bt.jsx)(dt.d, {
+                  tabs: Dr,
+                  value: dr.lit,
+                  ariaLabel: it("achievements:tab"),
                   reselectable: !0,
-                  onChange: Du,
-                  rowRef: Ti
-                }), !ni && Zu, Fi.map((ii => {
+                  onChange: nr,
+                  rowRef: ht
+                }), !mt && Ur, At.map((tt => {
                   let {
-                    set: ei,
-                    badges: Ri,
-                    summary: Wi,
-                    retiresAtMs: mi
-                  } = ii;
-                  return (0, ji.jsx)(Ci, {
-                    snapshot: ui,
-                    set: ei,
-                    badges: Ri,
-                    summary: Wi,
-                    retiresAtMs: mi,
-                    nowMs: qi,
-                    rarities: Ui.rarities,
-                    picked: Gu,
-                    onPick: Iu,
-                    dragProps: ci.shelfBadge,
-                    sectionRef: Su.sectionRef(ei.scope)
-                  }, ei.scope)
-                })), Vi.length > 0 && (0, ji.jsx)(iu, {
-                  groups: Vi,
-                  rarities: Ui.rarities,
-                  picked: Gu,
-                  onPick: Iu,
-                  dragProps: ci.shelfBadge
-                }), (0, ji.jsx)("div", {
-                  ref: Su.sectionRef(cu),
-                  children: (0, ji.jsx)(uu.c, {
-                    snapshot: ui
+                    set: kt,
+                    badges: St,
+                    summary: Nt,
+                    retiresAtMs: gt
+                  } = tt;
+                  return (0, bt.jsx)(Rt, {
+                    snapshot: rt,
+                    set: kt,
+                    badges: St,
+                    summary: Nt,
+                    retiresAtMs: gt,
+                    nowMs: Ot,
+                    rarities: Bt.rarities,
+                    picked: Lr,
+                    onPick: Yr,
+                    dragProps: ut.shelfBadge,
+                    sectionRef: dr.sectionRef(kt.scope)
+                  }, kt.scope)
+                })), yt.length > 0 && (0, bt.jsx)(Et, {
+                  groups: yt,
+                  rarities: Bt.rarities,
+                  picked: Lr,
+                  onPick: Yr,
+                  dragProps: ut.shelfBadge
+                }), (0, bt.jsx)("div", {
+                  ref: dr.sectionRef(Tr),
+                  children: (0, bt.jsx)(tr.e, {
+                    snapshot: rt
                   })
-                }), (0, ji.jsx)("div", {
-                  ref: Ru.spaceRef,
+                }), (0, bt.jsx)("div", {
+                  ref: kr.spaceRef,
                   className: "AchievementCabinetSheetSpace"
                 })]
               })
             })]
-          }), Gu && (0, ji.jsx)(xi, {
-            badge: Gu,
-            snapshot: ui,
-            context: Ui,
-            shownKey: (null === Mi || void 0 === Mi ? void 0 : Mi.badgeKey) === Gu.key ? Mi.tierKey : null,
-            onShowTier: ii => {
-              bi({
-                badgeKey: Gu.key,
-                tierKey: ii
+          }), Lr && (0, bt.jsx)(qt, {
+            badge: Lr,
+            snapshot: rt,
+            context: Bt,
+            shownKey: (null === ot || void 0 === ot ? void 0 : ot.badgeKey) === Lr.key ? ot.tierKey : null,
+            onShowTier: tt => {
+              et({
+                badgeKey: Lr.key,
+                tierKey: tt
               })
             },
             onClose: () => {
-              Ru.closing(), wi(!1)
+              kr.closing(), vt(!1)
             },
-            nowMs: qi
-          }, Gu.key)]
+            nowMs: Ot
+          }, Lr.key)]
         })]
       })
     }
   },
-  44496: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Si,
-      e: () => vi,
-      f: () => Ii
+  44532: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => xt,
+      h: () => dt,
+      j: () => Dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1470),
-      Wi = Ui(1939),
-      mi = Ui(44423),
-      li = Ui(42056),
-      Gi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1452),
+      Nt = Bt(1902),
+      gt = Bt(44464),
+      Lt = Bt(42139),
+      Yt = Bt(1338);
 
-    function Ii(ii) {
-      const [ui, Ui] = (0, ei.useState)(null), [Ri, Wi] = (0, ei.useState)(null);
+    function Dt(tt) {
+      const [rt, Bt] = (0, kt.useState)(null), [St, Nt] = (0, kt.useState)(null);
       return {
-        claiming: ui === ii,
-        failed: Ri === ii,
-        send: ui => {
-          Ui(ii), Wi(null), ui().catch((ui => {
-            console.warn("Couldn't claim achievements", ui), Wi(ii)
+        claiming: rt === tt,
+        failed: St === tt,
+        send: rt => {
+          Bt(tt), Nt(null), rt().catch((rt => {
+            console.warn("Couldn't claim achievements", rt), Nt(tt)
           })).finally((() => {
-            Ui((ui => ui === ii ? null : ui))
+            Bt((rt => rt === tt ? null : rt))
           }))
         }
       }
     }
 
-    function vi(ii) {
+    function dt(tt) {
       let {
-        badge: ui,
-        claims: Ui,
-        className: ei,
-        failedClassName: vi
-      } = ii;
+        badge: rt,
+        claims: Bt,
+        className: kt,
+        failedClassName: dt
+      } = tt;
       const {
-        t: Si,
-        selectedLanguage: Pi
-      } = (0, Ri.H)(), Di = Ii(ui.key), Zi = (0, mi.l)(ui);
-      return Zi ? Zi.here ? (0, Gi.jsxs)(Gi.Fragment, {
-        children: [(0, Gi.jsx)(Wi.j, {
-          className: ei,
-          disabled: Di.claiming,
+        t: xt,
+        selectedLanguage: nt
+      } = (0, St.B)(), Ut = Dt(rt.key), Mt = (0, gt.h)(rt);
+      return Mt ? Mt.here ? (0, Yt.jsxs)(Yt.Fragment, {
+        children: [(0, Yt.jsx)(Nt.l, {
+          className: kt,
+          disabled: Ut.claiming,
           onClick: () => {
-            Di.send((() => Ui.claim(Zi.keys)))
+            Ut.send((() => Bt.claim(Mt.keys)))
           },
-          children: [Si("achievements:claim"), ...(0, li.O)(Si, Pi.code, Zi.xp, Zi.rewards)].join(" \xb7 ")
-        }), Di.failed && (0, Gi.jsx)("span", {
-          className: vi,
-          children: Si("achievements:claimFailed")
+          children: [xt("achievements:claim"), ...(0, Lt.F)(xt, nt.code, Mt.xp, Mt.rewards)].join(" \xb7 ")
+        }), Ut.failed && (0, Yt.jsx)("span", {
+          className: dt,
+          children: xt("achievements:claimFailed")
         })]
-      }) : (0, Gi.jsx)(Wi.j, {
-        className: ei,
+      }) : (0, Yt.jsx)(Nt.l, {
+        className: kt,
         disabled: !0,
-        children: Si("achievements:claimIn", {
-          game: (0, li.B)(Si, ui.face.scope)
+        children: xt("achievements:claimIn", {
+          game: (0, Lt.t)(xt, rt.face.scope)
         })
       }) : null
     }
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        snapshot: ui,
-        claims: Ui,
-        className: ei,
-        failedClassName: mi
-      } = ii;
+        snapshot: rt,
+        claims: Bt,
+        className: kt,
+        failedClassName: gt
+      } = tt;
       const {
-        t: li,
-        selectedLanguage: vi
-      } = (0, Ri.H)(), Si = Ii("all"), Pi = ui.claimable.length;
-      return 0 === Pi ? null : (0, Gi.jsxs)(Gi.Fragment, {
-        children: [(0, Gi.jsx)(Wi.j, {
-          className: ei,
-          disabled: Si.claiming,
+        t: Lt,
+        selectedLanguage: dt
+      } = (0, St.B)(), xt = Dt("all"), nt = rt.claimable.length;
+      return 0 === nt ? null : (0, Yt.jsxs)(Yt.Fragment, {
+        children: [(0, Yt.jsx)(Nt.l, {
+          className: kt,
+          disabled: xt.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(Pi)
+            value: String(nt)
           },
           onClick: () => {
-            Si.send(Ui.claimAll)
+            xt.send(Bt.claimAll)
           },
-          children: li("achievements:claimAll", {
-            count: Pi.toLocaleString(vi.code)
+          children: Lt("achievements:claimAll", {
+            count: nt.toLocaleString(dt.code)
           })
-        }), Si.failed && (0, Gi.jsx)("span", {
-          className: mi,
-          children: li("achievements:claimFailed")
+        }), xt.failed && (0, Yt.jsx)("span", {
+          className: gt,
+          children: Lt("achievements:claimFailed")
         })]
       })
     }
   },
-  44513: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Xi,
-      e: () => Di
+  44545: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => it,
+      f: () => Ut
     });
-    Ui(44408);
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1470),
-      li = Ui(1557),
-      Gi = Ui(42034),
-      Ii = Ui(44399),
-      vi = Ui(42056),
-      Si = Ui(44517),
-      Pi = Ui(1366);
+    Bt(44453);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1452),
+      Lt = Bt(1540),
+      Yt = Bt(42105),
+      Dt = Bt(44447),
+      dt = Bt(42139),
+      xt = Bt(44547),
+      nt = Bt(1338);
 
-    function Di() {
+    function Ut() {
       const {
-        t: ii
-      } = (0, mi.H)();
-      return (0, Pi.jsx)("span", {
+        t: tt
+      } = (0, gt.B)();
+      return (0, nt.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: ii("achievements:unverifiedHint"),
-        children: ii("achievements:unverified")
+        title: tt("achievements:unverifiedHint"),
+        children: tt("achievements:unverified")
       })
     }
 
-    function Zi(ii) {
+    function Mt(tt) {
       let {
-        snapshot: ui
-      } = ii;
+        snapshot: rt
+      } = tt;
       const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, mi.H)(), Ri = ei.code, li = (0, Si.h)(ui);
-      return (0, Pi.jsxs)("div", {
+        t: Bt,
+        selectedLanguage: kt
+      } = (0, gt.B)(), St = kt.code, Lt = (0, xt.g)(rt);
+      return (0, nt.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, Pi.jsx)("p", {
+        children: [(0, nt.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === li.length ? Ui("achievements:creatorGamesEmpty") : Ui((0, vi._)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), li.map((ii => (0, Pi.jsxs)("section", {
-          className: Wi()("AchievementCreatorGame", {
-            Current: ii.current
+          children: 0 === Lt.length ? Bt("achievements:creatorGamesEmpty") : Bt((0, dt.U)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), Lt.map((tt => (0, nt.jsxs)("section", {
+          className: Nt()("AchievementCreatorGame", {
+            Current: tt.current
           }),
-          children: [(0, Pi.jsxs)("div", {
+          children: [(0, nt.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, Pi.jsx)("span", {
+            children: [(0, nt.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: ii.name
-            }), (0, Pi.jsx)(Di, {}), (0, Pi.jsx)("span", {
+              children: tt.name
+            }), (0, nt.jsx)(Ut, {}), (0, nt.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === ii.total ? Ui("achievements:creatorUnlockedCount", {
-                count: ii.unlocked.toLocaleString(Ri)
-              }) : Ui("achievements:unlockedCount", {
-                unlocked: ii.unlocked.toLocaleString(Ri),
-                total: ii.total.toLocaleString(Ri)
+              children: null === tt.total ? Bt("achievements:creatorUnlockedCount", {
+                count: tt.unlocked.toLocaleString(St)
+              }) : Bt("achievements:unlockedCount", {
+                unlocked: tt.unlocked.toLocaleString(St),
+                total: tt.total.toLocaleString(St)
               })
             })]
-          }), ii.achievements.map((ii => (0, Pi.jsx)(Qi, {
-            view: ii
-          }, ii.key)))]
-        }, ii.scope)))]
+          }), tt.achievements.map((tt => (0, nt.jsx)(Wt, {
+            view: tt
+          }, tt.key)))]
+        }, tt.scope)))]
       })
     }
-    const Xi = (0, ei.memo)((function(ii) {
+    const it = (0, kt.memo)((function(tt) {
       let {
-        snapshot: ui
-      } = ii;
+        snapshot: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, mi.H)();
-      return 0 === (0, Si.h)(ui).length ? null : (0, Pi.jsxs)("section", {
+        t: Bt
+      } = (0, gt.B)();
+      return 0 === (0, xt.g)(rt).length ? null : (0, nt.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, Pi.jsx)("h3", {
+        children: [(0, nt.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: Ui("achievements:creatorGames")
-        }), (0, Pi.jsx)(Zi, {
-          snapshot: ui
+          children: Bt("achievements:creatorGames")
+        }), (0, nt.jsx)(Mt, {
+          snapshot: rt
         })]
       })
     }));
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        view: ui
-      } = ii;
+        view: rt
+      } = tt;
       const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, mi.H)(), Ri = null === ui.unlockedAt;
-      return (0, Pi.jsxs)(li.e, {
+        t: Bt,
+        selectedLanguage: kt
+      } = (0, gt.B)(), St = null === rt.unlockedAt;
+      return (0, nt.jsxs)(Lt.d, {
         level: 2,
-        surface: Ri ? "panel" : "card",
-        className: Wi()("AchievementRow", {
-          Locked: Ri
+        surface: St ? "panel" : "card",
+        className: Nt()("AchievementRow", {
+          Locked: St
         }),
-        children: [(0, Pi.jsx)(Gi.c, {
+        children: [(0, nt.jsx)(Yt.c, {
           className: "AchievementRowIcon",
-          scope: ui.scope,
-          id: ui.id,
-          locked: Ri
-        }), (0, Pi.jsxs)("div", {
+          scope: rt.scope,
+          id: rt.id,
+          locked: St
+        }), (0, nt.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Pi.jsx)("span", {
+          children: [(0, nt.jsx)("span", {
             className: "AchievementRowTitle",
-            children: ui.title
-          }), (0, Pi.jsx)("span", {
+            children: rt.title
+          }), (0, nt.jsx)("span", {
             className: "AchievementRowDescription",
-            children: ui.description
-          }), (0, Pi.jsxs)("div", {
+            children: rt.description
+          }), (0, nt.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [ui.progress && (0, Pi.jsx)(Ii.d, {
-              value: ui.progress.value,
-              target: ui.progress.target
-            }), null !== ui.unlockedAt && (0, Pi.jsx)("span", {
-              children: Ui("achievements:unlockedOn", {
-                date: (0, vi.e)(ei.code, ui.unlockedAt)
+            children: [rt.progress && (0, nt.jsx)(Dt.c, {
+              value: rt.progress.value,
+              target: rt.progress.target
+            }), null !== rt.unlockedAt && (0, nt.jsx)("span", {
+              children: Bt("achievements:unlockedOn", {
+                date: (0, dt.c)(kt.code, rt.unlockedAt)
               })
             })]
           })]
@@ -1712,491 +1712,491 @@ export const modules = {
       })
     }
   },
-  44448: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => vi
+  44498: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(41650),
-      mi = Ui(1470),
-      li = Ui(1845),
-      Gi = Ui(42056),
-      Ii = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(41701),
+      gt = Bt(1452),
+      Lt = Bt(1815),
+      Yt = Bt(42139),
+      Dt = Bt(1338);
 
-    function vi(ii) {
+    function dt(tt) {
       let {
-        level: ui,
-        totalXp: Ui,
-        wide: ei = !1
-      } = ii;
+        level: rt,
+        totalXp: Bt,
+        wide: kt = !1
+      } = tt;
       const {
-        t: vi,
-        selectedLanguage: Si
-      } = (0, mi.H)();
-      if (!Wi.b) return null;
-      const Pi = Si.code,
-        Di = (0, Gi.Z)(vi, Pi, ui);
-      let Zi;
-      return ei ? Zi = Di : void 0 !== Ui && (Zi = vi("achievements:xp", {
-        xp: Ui.toLocaleString(Pi)
-      })), (0, Ii.jsxs)("div", {
-        className: Ri()("AchievementLevelChip", {
-          Wide: ei
+        t: dt,
+        selectedLanguage: xt
+      } = (0, gt.B)();
+      if (!Nt.b) return null;
+      const nt = xt.code,
+        Ut = (0, Yt.Q)(dt, nt, rt);
+      let Mt;
+      return kt ? Mt = Ut : void 0 !== Bt && (Mt = dt("achievements:xp", {
+        xp: Bt.toLocaleString(nt)
+      })), (0, Dt.jsxs)("div", {
+        className: St()("AchievementLevelChip", {
+          Wide: kt
         }),
-        title: Di,
-        children: [(0, Ii.jsxs)("span", {
+        title: Ut,
+        children: [(0, Dt.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, Wi.i)(ui.level)
+            color: (0, Nt.i)(rt.level)
           },
-          children: [(0, Ii.jsx)(li.e, {
+          children: [(0, Dt.jsx)(Lt.b, {
             name: "trophy"
-          }), vi("achievements:accountLevel", {
-            level: ui.level.toLocaleString(Pi)
+          }), dt("achievements:accountLevel", {
+            level: rt.level.toLocaleString(nt)
           })]
-        }), (ei || void 0 !== Zi) && (0, Ii.jsxs)("span", {
+        }), (kt || void 0 !== Mt) && (0, Dt.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [ei && (0, Ii.jsx)("span", {
+          children: [kt && (0, Dt.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, Ii.jsx)("span", {
+            children: (0, Dt.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * ui.xpIntoLevel / ui.xpForNextLevel + "%"
+                width: 100 * rt.xpIntoLevel / rt.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== Zi && (0, Ii.jsx)("span", {
+          }), void 0 !== Mt && (0, Dt.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: Zi
+            children: Mt
           })]
         })]
       })
     }
   },
-  44454: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi
+  44502: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt
     });
-    const ei = 64;
-    var Ri = Ui(1996),
-      Wi = Ui(1399),
-      mi = Ui(5476),
-      li = Ui(42068);
-    async function Gi(ii) {
-      const ui = await Wi.userContextManager.getCurrentUserContext(),
-        Ui = [];
+    const kt = 64;
+    var St = Bt(1960),
+      Nt = Bt(1375),
+      gt = Bt(5359),
+      Lt = Bt(42152);
+    async function Yt(tt) {
+      const rt = await Nt.userContextManager.getCurrentUserContext(),
+        Bt = [];
       try {
-        for (let Wi = 0; Wi < ii.length; Wi += ei) {
-          const li = {
-              achKeys: ii.slice(Wi, Wi + ei)
+        for (let Nt = 0; Nt < tt.length; Nt += kt) {
+          const Lt = {
+              achKeys: tt.slice(Nt, Nt + kt)
             },
-            Gi = await Ri.d.makeSocialApiRequest("/social/claim-achievements", ui, li, {
+            Yt = await St.e.makeSocialApiRequest("/social/claim-achievements", rt, Lt, {
               retries: 0
             });
-          if (Ui.push(...Gi.achClaimed), Gi.achPass) {
+          if (Bt.push(...Yt.achClaimed), Yt.achPass) {
             const {
-              achPassSeasonId: ii,
-              achPassXp: Ui,
-              achPassGainedXp: ei
-            } = Gi.achPass;
-            mi.b.noteClaimedXp(ui, ii, Ui, ei)
+              achPassSeasonId: tt,
+              achPassXp: Bt,
+              achPassGainedXp: kt
+            } = Yt.achPass;
+            gt.d.noteClaimedXp(rt, tt, Bt, kt)
           }
         }
       } finally {
-        (0, li.invalidatePlayerAchievements)()
+        (0, Lt.invalidatePlayerAchievements)()
       }
-      return Ui
+      return Bt
     }
   },
-  44472: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Si,
-      e: () => vi
+  44509: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => xt,
+      h: () => dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1996),
-      Wi = Ui(1399),
-      mi = Ui(42068);
-    let li = 0;
-    const Gi = new Set;
+    var kt = Bt(69),
+      St = Bt(1960),
+      Nt = Bt(1375),
+      gt = Bt(42152);
+    let Lt = 0;
+    const Yt = new Set;
 
-    function Ii(ii) {
-      li = ii;
-      for (const ui of Gi) ui()
+    function Dt(tt) {
+      Lt = tt;
+      for (const rt of Yt) rt()
     }
 
-    function vi() {
-      const [ii, ui] = (0, ei.useState)(li > 0);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          ui(li > 0)
+    function dt() {
+      const [tt, rt] = (0, kt.useState)(Lt > 0);
+      return (0, kt.useEffect)((() => {
+        const tt = () => {
+          rt(Lt > 0)
         };
-        return ii(), Gi.add(ii), () => {
-          Gi.delete(ii)
+        return tt(), Yt.add(tt), () => {
+          Yt.delete(tt)
         }
-      }), []), ii
+      }), []), tt
     }
-    async function Si(ii) {
-      Ii(li + 1);
+    async function xt(tt) {
+      Dt(Lt + 1);
       try {
-        const ui = {
-            achKeys: [...ii]
+        const rt = {
+            achKeys: [...tt]
           },
-          Ui = await Ri.d.makeSocialApiRequest("/social/set-achievement-showcase", await Wi.userContextManager.getCurrentUserContext(), ui, {
+          Bt = await St.e.makeSocialApiRequest("/social/set-achievement-showcase", await Nt.userContextManager.getCurrentUserContext(), rt, {
             retries: 0
           });
-        return (0, mi.invalidatePlayerAchievements)(), Ui.achShowcase
+        return (0, gt.invalidatePlayerAchievements)(), Bt.achShowcase
       } finally {
-        Ii(li - 1)
+        Dt(Lt - 1)
       }
     }
   },
-  44517: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi,
-      h: () => Wi
+  44547: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => gt,
+      g: () => Nt
     });
-    var ei = Ui(4724);
+    var kt = Bt(4607);
 
-    function Ri(ii, ui) {
-      let Ui = 0;
-      for (const Wi in ii.unlocks) {
-        var Ri;
-        (null === (Ri = (0, ei.k)(Wi)) || void 0 === Ri ? void 0 : Ri.scope) === ui && Ui++
+    function St(tt, rt) {
+      let Bt = 0;
+      for (const Nt in tt.unlocks) {
+        var St;
+        (null === (St = (0, kt.l)(Nt)) || void 0 === St ? void 0 : St.scope) === rt && Bt++
       }
-      return Ui
+      return Bt
     }
 
-    function Wi(ii) {
+    function Nt(tt) {
       const {
-        creatorSet: ui
-      } = ii, Ui = [];
-      if (ui) {
+        creatorSet: rt
+      } = tt, Bt = [];
+      if (rt) {
         const {
-          scope: Wi,
-          name: mi
-        } = ui.game, li = ui.achievements.map((ui => {
-          const Ui = (0, ei.c)(Wi, ui.id),
-            Ri = Object.hasOwn(ii.unlocks, Ui) ? ii.unlocks[Ui] : null,
-            mi = Object.hasOwn(ii.counters, Ui) ? ii.counters[Ui] : 0;
+          scope: Nt,
+          name: gt
+        } = rt.game, Lt = rt.achievements.map((rt => {
+          const Bt = (0, kt.f)(Nt, rt.id),
+            St = Object.hasOwn(tt.unlocks, Bt) ? tt.unlocks[Bt] : null,
+            gt = Object.hasOwn(tt.counters, Bt) ? tt.counters[Bt] : 0;
           return {
-            key: Ui,
-            scope: Wi,
-            id: ui.id,
-            title: ui.title,
-            description: ui.description,
-            unlockedAt: Ri,
-            progress: null === Ri && void 0 !== ui.target ? {
-              value: Math.min(mi, ui.target),
-              target: ui.target
+            key: Bt,
+            scope: Nt,
+            id: rt.id,
+            title: rt.title,
+            description: rt.description,
+            unlockedAt: St,
+            progress: null === St && void 0 !== rt.target ? {
+              value: Math.min(gt, rt.target),
+              target: rt.target
             } : null
           }
         }));
-        Ui.push({
-          scope: Wi,
-          name: mi,
+        Bt.push({
+          scope: Nt,
+          name: gt,
           current: !0,
-          unlocked: Ri(ii, Wi),
-          total: li.length,
-          achievements: [...li.filter((ii => null !== ii.unlockedAt)), ...li.filter((ii => null === ii.unlockedAt))]
+          unlocked: St(tt, Nt),
+          total: Lt.length,
+          achievements: [...Lt.filter((tt => null !== tt.unlockedAt)), ...Lt.filter((tt => null === tt.unlockedAt))]
         })
       }
-      for (const ei of ii.creatorGames) ei.scope !== (null === ui || void 0 === ui ? void 0 : ui.game.scope) && Ui.push({
-        scope: ei.scope,
-        name: ei.name,
+      for (const kt of tt.creatorGames) kt.scope !== (null === rt || void 0 === rt ? void 0 : rt.game.scope) && Bt.push({
+        scope: kt.scope,
+        name: kt.name,
         current: !1,
-        unlocked: Ri(ii, ei.scope),
+        unlocked: St(tt, kt.scope),
         total: null,
         achievements: []
       });
-      return Ui
+      return Bt
     }
 
-    function mi(ii, ui) {
-      const Ui = (0, ei.k)(ui);
-      if (!Ui || !(0, ei.g)(Ui.scope)) return null;
-      const [Ri] = Wi(ii), mi = null !== Ri && void 0 !== Ri && Ri.current && Ri.scope === Ui.scope ? Ri.achievements.find((ii => ii.key === ui)) : void 0;
-      return mi ? {
-        ...mi,
-        gameName: Ri.name
+    function gt(tt, rt) {
+      const Bt = (0, kt.l)(rt);
+      if (!Bt || !(0, kt.i)(Bt.scope)) return null;
+      const [St] = Nt(tt), gt = null !== St && void 0 !== St && St.current && St.scope === Bt.scope ? St.achievements.find((tt => tt.key === rt)) : void 0;
+      return gt ? {
+        ...gt,
+        gameName: St.name
       } : null
     }
   },
-  44505: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      f: () => Gi
+  44539: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => dt,
+      f: () => Yt
     });
-    var ei = Ui(80),
-      Ri = Ui(1996),
-      Wi = Ui(1397);
-    const mi = 6e4;
-    let li = null;
+    var kt = Bt(69),
+      St = Bt(1960),
+      Nt = Bt(1366);
+    const gt = 6e4;
+    let Lt = null;
 
-    function Gi() {
+    function Yt() {
       const {
-        userContext: ii,
-        isUserContextUpdating: ui
-      } = (0, Wi.d)(), [Ui, Gi] = (0, ei.useState)(null);
-      return (0, ei.useEffect)((() => {
-        if (ui) return;
-        let Ui = !0;
-        return Gi(null),
-          function(ii, ui) {
-            var Ui;
-            if ((null === (Ui = li) || void 0 === Ui ? void 0 : Ui.userContext) === ii && ui - li.requestedAtMs < mi) return li.response;
-            const ei = Ri.d.makeSocialApiRequest("/social/get-friends-achievements", ii, {}),
-              Wi = {
-                userContext: ii,
-                response: ei,
-                requestedAtMs: ui
+        userContext: tt,
+        isUserContextUpdating: rt
+      } = (0, Nt.e)(), [Bt, Yt] = (0, kt.useState)(null);
+      return (0, kt.useEffect)((() => {
+        if (rt) return;
+        let Bt = !0;
+        return Yt(null),
+          function(tt, rt) {
+            var Bt;
+            if ((null === (Bt = Lt) || void 0 === Bt ? void 0 : Bt.userContext) === tt && rt - Lt.requestedAtMs < gt) return Lt.response;
+            const kt = St.e.makeSocialApiRequest("/social/get-friends-achievements", tt, {}),
+              Nt = {
+                userContext: tt,
+                response: kt,
+                requestedAtMs: rt
               };
-            return li = Wi, ei.catch((() => {
-              li === Wi && (li = null)
-            })), ei
-          }(ii, Date.now()).then((ii => {
-            Ui && null !== ii.achHeld && Gi(ii)
-          })).catch((ii => {
-            console.error("Failed to load friends' achievements", ii)
+            return Lt = Nt, kt.catch((() => {
+              Lt === Nt && (Lt = null)
+            })), kt
+          }(tt, Date.now()).then((tt => {
+            Bt && null !== tt.achHeld && Yt(tt)
+          })).catch((tt => {
+            console.error("Failed to load friends' achievements", tt)
           })), () => {
-            Ui = !1
+            Bt = !1
           }
-      }), [ui, ii]), Ui
+      }), [rt, tt]), Bt
     }
-    let Ii = null;
+    let Dt = null;
 
-    function vi(ii, ui) {
-      if (Ii) return Ii(ui);
-      const Ui = {
-        achKey: ui
+    function dt(tt, rt) {
+      if (Dt) return Dt(rt);
+      const Bt = {
+        achKey: rt
       };
-      return Ri.d.makeSocialApiRequest("/social/get-achievement-friends", ii, Ui).then((ii => ii.achFriends))
+      return St.e.makeSocialApiRequest("/social/get-achievement-friends", tt, Bt).then((tt => tt.achFriends))
     }
   },
-  44463: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      c: () => Si,
-      e: () => Pi
+  44506: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => dt,
+      e: () => xt,
+      g: () => nt
     });
-    var ei = Ui(80),
-      Ri = Ui(42039),
-      Wi = Ui(44350),
-      mi = Ui(44454),
-      li = Ui(44472),
-      Gi = Ui(44425),
-      Ii = Ui(44481);
-    const vi = {
-        saveShowcase: li.d,
-        claim: mi.c
+    var kt = Bt(69),
+      St = Bt(42123),
+      Nt = Bt(44406),
+      gt = Bt(44502),
+      Lt = Bt(44509),
+      Yt = Bt(44468),
+      Dt = Bt(44513);
+    const dt = {
+        saveShowcase: Lt.e,
+        claim: gt.d
       },
-      Si = {
+      xt = {
         achAll: !0
       };
 
-    function Pi(ii, ui) {
-      const [Ui, mi] = (0, ei.useState)(null), li = (0, ei.useRef)(ii);
-      (0, ei.useEffect)((() => {
-        li.current = ii
-      }), [ii]);
-      const vi = (0, Ii.d)(),
-        Si = (0, ei.useMemo)((() => {
-          var ui;
-          if (null === ii || void 0 === ii || !ii.achView || !ii.achAll) return null;
-          const ei = (null === Ui || void 0 === Ui ? void 0 : Ui.over) === ii ? Ui : null,
-            mi = null === (ui = ii.achOwnClaimable) || void 0 === ui ? void 0 : ui.filter((ii => !(null !== ei && void 0 !== ei && ei.claimed.includes(ii))));
-          let li;
-          if (mi && ii.achOwnAll) li = function(ii, ui, Ui, ei) {
-            var mi;
-            const li = {
-              ...ui.achClaims
+    function nt(tt, rt) {
+      const [Bt, gt] = (0, kt.useState)(null), Lt = (0, kt.useRef)(tt);
+      (0, kt.useEffect)((() => {
+        Lt.current = tt
+      }), [tt]);
+      const dt = (0, Dt.b)(),
+        xt = (0, kt.useMemo)((() => {
+          var rt;
+          if (null === tt || void 0 === tt || !tt.achView || !tt.achAll) return null;
+          const kt = (null === Bt || void 0 === Bt ? void 0 : Bt.over) === tt ? Bt : null,
+            gt = null === (rt = tt.achOwnClaimable) || void 0 === rt ? void 0 : rt.filter((tt => !(null !== kt && void 0 !== kt && kt.claimed.includes(tt))));
+          let Lt;
+          if (gt && tt.achOwnAll) Lt = function(tt, rt, Bt, kt) {
+            var gt;
+            const Lt = {
+              ...rt.achClaims
             };
-            for (const Ri of Object.keys(ui.achUnlocks)) Object.hasOwn(li, Ri) || Ui.includes(Ri) || (li[Ri] = 0);
-            return (0, Wi.e)({
-              hasRecord: (null !== (mi = ii.achView.achXp) && void 0 !== mi ? mi : 0) > 0 || Object.keys(ui.achUnlocks).length > 0,
-              releasedScopes: ii.achReleasedScopes,
+            for (const St of Object.keys(rt.achUnlocks)) Object.hasOwn(Lt, St) || Bt.includes(St) || (Lt[St] = 0);
+            return (0, Nt.e)({
+              hasRecord: (null !== (gt = tt.achView.achXp) && void 0 !== gt ? gt : 0) > 0 || Object.keys(rt.achUnlocks).length > 0,
+              releasedScopes: tt.achReleasedScopes,
               scopes: [],
               rewardScopes: [],
-              unlocks: ui.achUnlocks,
-              claims: li,
-              counters: ui.achCounters,
-              showcase: ii.achView.achShowcase,
+              unlocks: rt.achUnlocks,
+              claims: Lt,
+              counters: rt.achCounters,
+              showcase: tt.achView.achShowcase,
               creatorGames: [],
               creatorSet: null,
               companions: {}
-            }, Ri.g, ei)
-          }(ii, ii.achOwnAll, mi, vi);
+            }, St.d, kt)
+          }(tt, tt.achOwnAll, gt, dt);
           else {
-            const ui = (0, Gi.d)(ii.achView, ii.achAll, ii.achReleasedScopes);
-            li = mi ? function(ii, ui, Ui) {
-              const ei = {
-                ...ii.claims
+            const rt = (0, Yt.e)(tt.achView, tt.achAll, tt.achReleasedScopes);
+            Lt = gt ? function(tt, rt, Bt) {
+              const kt = {
+                ...tt.claims
               };
-              for (const Ri of ui) delete ei[Ri];
-              const Wi = ui.filter((ii => Ri.g.givesClaimAt(ii, Ui))),
-                mi = Wi.filter((ii => Ri.g.isClaimableIn(ii, [])));
+              for (const St of rt) delete kt[St];
+              const Nt = rt.filter((tt => St.d.givesClaimAt(tt, Bt))),
+                gt = Nt.filter((tt => St.d.isClaimableIn(tt, [])));
               return {
-                ...ii,
-                hasRecord: ii.xp > 0 || Object.keys(ii.unlocks).length > 0,
-                claims: ei,
-                unclaimed: Wi,
-                claimable: mi
+                ...tt,
+                hasRecord: tt.xp > 0 || Object.keys(tt.unlocks).length > 0,
+                claims: kt,
+                unclaimed: Nt,
+                claimable: gt
               }
-            }(ui, mi, vi) : ui
+            }(rt, gt, dt) : rt
           }
-          return null !== ei && void 0 !== ei && ei.showcase ? {
-            ...li,
-            showcase: ei.showcase
-          } : li
-        }), [ii, Ui, vi]);
-      if (!ui) return {
-        snapshot: Si,
+          return null !== kt && void 0 !== kt && kt.showcase ? {
+            ...Lt,
+            showcase: kt.showcase
+          } : Lt
+        }), [tt, Bt, dt]);
+      if (!rt) return {
+        snapshot: xt,
         saveShowcase: null,
         claims: null
       };
-      const Pi = ii => {
-          const ui = li.current;
-          ui && mi((Ui => ii((null === Ui || void 0 === Ui ? void 0 : Ui.over) === ui ? Ui : {
-            over: ui,
+      const nt = tt => {
+          const rt = Lt.current;
+          rt && gt((Bt => tt((null === Bt || void 0 === Bt ? void 0 : Bt.over) === rt ? Bt : {
+            over: rt,
             showcase: null,
             claimed: []
           })))
         },
-        Di = async ii => {
-          if (ii.length > 0) {
-            const Ui = await ui.claim(ii);
-            Pi((ii => ({
-              ...ii,
-              claimed: [...ii.claimed, ...Ui]
+        Ut = async tt => {
+          if (tt.length > 0) {
+            const Bt = await rt.claim(tt);
+            nt((tt => ({
+              ...tt,
+              claimed: [...tt.claimed, ...Bt]
             })))
           }
         };
       return {
-        snapshot: Si,
-        saveShowcase: async ii => {
-          const Ui = await ui.saveShowcase(ii);
-          Pi((ii => ({
-            ...ii,
-            showcase: Ui
+        snapshot: xt,
+        saveShowcase: async tt => {
+          const Bt = await rt.saveShowcase(tt);
+          nt((tt => ({
+            ...tt,
+            showcase: Bt
           })))
         },
         claims: {
-          claim: Di,
+          claim: Ut,
           claimAll: () => {
-            var ii;
-            return Di(null !== (ii = null === Si || void 0 === Si ? void 0 : Si.claimable) && void 0 !== ii ? ii : [])
+            var tt;
+            return Ut(null !== (tt = null === xt || void 0 === xt ? void 0 : xt.claimable) && void 0 !== tt ? tt : [])
           }
         }
       }
     }
   },
-  44481: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi
+  44513: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => gt
     });
-    var ei = Ui(80),
-      Ri = Ui(44394),
-      Wi = Ui(5450);
+    var kt = Bt(69),
+      St = Bt(44439),
+      Nt = Bt(5331);
 
-    function mi() {
-      const [ii, ui] = (0, ei.useState)(Wi.z);
-      return (0, ei.useEffect)((() => (0, Ri.d)((() => {
-        ui((0, Wi.z)())
-      }))), []), ii
+    function gt() {
+      const [tt, rt] = (0, kt.useState)(Nt.w);
+      return (0, kt.useEffect)((() => (0, St.c)((() => {
+        rt((0, Nt.w)())
+      }))), []), tt
     }
   },
-  44491: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  44529: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => St
     });
-    var ei = Ui(80);
+    var kt = Bt(69);
 
-    function Ri(ii) {
+    function St(tt) {
       let {
-        pages: ui,
-        bodyRef: Ui,
-        innerRef: Ri,
-        tabsRef: Wi,
-        mountedCount: mi,
-        lastMounted: li,
-        placeFocused: Gi
-      } = ii;
-      const Ii = (0, ei.useRef)(new Map),
-        [vi, Si] = (0, ei.useState)(null),
-        Pi = (0, ei.useRef)(vi),
-        Di = (0, ei.useRef)(0),
-        [Zi, Xi] = (0, ei.useState)(ui[0]),
-        Qi = null !== vi && void 0 !== vi ? vi : ui.includes(Zi) ? Zi : ui[0],
-        zi = (0, ei.useRef)(Gi);
-      zi.current = Gi;
-      const Yi = ii => {
-          Pi.current = ii, Si(ii)
+        pages: rt,
+        bodyRef: Bt,
+        innerRef: St,
+        tabsRef: Nt,
+        mountedCount: gt,
+        lastMounted: Lt,
+        placeFocused: Yt
+      } = tt;
+      const Dt = (0, kt.useRef)(new Map),
+        [dt, xt] = (0, kt.useState)(null),
+        nt = (0, kt.useRef)(dt),
+        Ut = (0, kt.useRef)(0),
+        [Mt, it] = (0, kt.useState)(rt[0]),
+        Wt = null !== dt && void 0 !== dt ? dt : rt.includes(Mt) ? Mt : rt[0],
+        ft = (0, kt.useRef)(Yt);
+      ft.current = Yt;
+      const Kt = tt => {
+          nt.current = tt, xt(tt)
         },
-        di = ii => {
-          var ui;
-          const ei = Ui.current,
-            Ri = Ii.current.get(ii);
-          void 0 !== Ri && (!0 !== (null === (ui = zi.current) || void 0 === ui ? void 0 : ui.call(zi, Ri)) && (null === Ri.previousElementSibling ? ei.scrollTop = 0 : Ri.scrollIntoView({
+        Zt = tt => {
+          var rt;
+          const kt = Bt.current,
+            St = Dt.current.get(tt);
+          void 0 !== St && (!0 !== (null === (rt = ft.current) || void 0 === rt ? void 0 : rt.call(ft, St)) && (null === St.previousElementSibling ? kt.scrollTop = 0 : St.scrollIntoView({
             block: "start"
-          })), Di.current = ei.scrollTop)
+          })), Ut.current = kt.scrollTop)
         },
-        si = () => {
-          null !== Pi.current && di(Pi.current)
+        Xt = () => {
+          null !== nt.current && Zt(nt.current)
         },
-        Oi = () => {
-          const ii = Ui.current,
-            ei = ii.getBoundingClientRect().top,
-            Ri = ui.map((ii => {
-              var ui, Ui;
-              return (null !== (ui = null === (Ui = Ii.current.get(ii)) || void 0 === Ui ? void 0 : Ui.getBoundingClientRect().top) && void 0 !== ui ? ui : 1 / 0) - ei
+        Qt = () => {
+          const tt = Bt.current,
+            kt = tt.getBoundingClientRect().top,
+            St = rt.map((tt => {
+              var rt, Bt;
+              return (null !== (rt = null === (Bt = Dt.current.get(tt)) || void 0 === Bt ? void 0 : Bt.getBoundingClientRect().top) && void 0 !== rt ? rt : 1 / 0) - kt
             })),
-            Wi = null === li && ii.scrollTop + ii.clientHeight >= ii.scrollHeight - 1;
-          Xi(ui[function(ii, ui) {
-            if (ui) return ii.length - 1;
-            const Ui = ii.findLastIndex((ii => ii <= 1));
-            return Math.max(0, Ui)
-          }(Ri, Wi)])
+            Nt = null === Lt && tt.scrollTop + tt.clientHeight >= tt.scrollHeight - 1;
+          it(rt[function(tt, rt) {
+            if (rt) return tt.length - 1;
+            const Bt = tt.findLastIndex((tt => tt <= 1));
+            return Math.max(0, Bt)
+          }(St, Nt)])
         },
-        ti = () => {
-          null !== Pi.current && (Yi(null), Oi())
+        wt = () => {
+          null !== nt.current && (Kt(null), Qt())
         };
-      (0, ei.useLayoutEffect)((() => {
-        null === Pi.current || ui.includes(Pi.current) || ti()
-      })), (0, ei.useLayoutEffect)((() => {
-        const ii = Pi.current;
-        null !== ii && (null === li || ui.indexOf(li) < ui.indexOf(ii)) && di(ii)
-      }), [mi]), (0, ei.useEffect)((() => {
-        const ii = new ResizeObserver(si);
-        return ii.observe(Ui.current), ii.observe(Ri.current), () => {
-          ii.disconnect()
+      (0, kt.useLayoutEffect)((() => {
+        null === nt.current || rt.includes(nt.current) || wt()
+      })), (0, kt.useLayoutEffect)((() => {
+        const tt = nt.current;
+        null !== tt && (null === Lt || rt.indexOf(Lt) < rt.indexOf(tt)) && Zt(tt)
+      }), [gt]), (0, kt.useEffect)((() => {
+        const tt = new ResizeObserver(Xt);
+        return tt.observe(Bt.current), tt.observe(St.current), () => {
+          tt.disconnect()
         }
       }), []);
-      const Ti = (0, ei.useRef)(new Map);
+      const ht = (0, kt.useRef)(new Map);
       return {
-        lit: Qi,
-        held: vi,
-        jumpTo: ii => {
-          Yi(ii), di(ii)
+        lit: Wt,
+        held: dt,
+        jumpTo: tt => {
+          Kt(tt), Zt(tt)
         },
-        placeHeld: si,
-        sectionRef: ii => {
-          let ui = Ti.current.get(ii);
-          return void 0 === ui && (ui = ui => {
-            ui ? Ii.current.set(ii, ui) : Ii.current.delete(ii)
-          }, Ti.current.set(ii, ui)), ui
+        placeHeld: Xt,
+        sectionRef: tt => {
+          let rt = ht.current.get(tt);
+          return void 0 === rt && (rt = rt => {
+            rt ? Dt.current.set(tt, rt) : Dt.current.delete(tt)
+          }, ht.current.set(tt, rt)), rt
         },
         scrollerProps: {
           onScroll: () => {
-            null === Pi.current ? Oi() : Math.abs(Ui.current.scrollTop - Di.current) > 1 && ti()
+            null === nt.current ? Qt() : Math.abs(Bt.current.scrollTop - Ut.current) > 1 && wt()
           },
-          onClick: ii => {
-            var ui;
-            null !== (ui = Wi.current) && void 0 !== ui && ui.contains(ii.target) || ti()
+          onClick: tt => {
+            var rt;
+            null !== (rt = Nt.current) && void 0 !== rt && rt.contains(tt.target) || wt()
           },
-          onFocus: ii => {
-            var ui;
-            const Ui = null === Pi.current ? null : Ii.current.get(Pi.current);
-            !Ui || Ui.contains(ii.target) || null !== (ui = Wi.current) && void 0 !== ui && ui.contains(ii.target) || ti()
+          onFocus: tt => {
+            var rt;
+            const Bt = null === nt.current ? null : Dt.current.get(nt.current);
+            !Bt || Bt.contains(tt.target) || null !== (rt = Nt.current) && void 0 !== rt && rt.contains(tt.target) || wt()
           }
         }
       }
@@ -2204,4 +2204,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

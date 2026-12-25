@@ -1,141 +1,141 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  13663: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => ki
+  13547: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => ct
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(2020),
-      li = Ui(1308),
-      Gi = Ui(143),
-      Ii = Ui(1470),
-      vi = Ui(2631),
-      Si = Ui(1939),
-      Pi = Ui(2013),
-      Di = Ui(6858),
-      Zi = Ui(1845),
-      Xi = Ui(6801),
-      Qi = Ui(1366);
-    const zi = 2;
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(69),
+      gt = Bt(1989),
+      Lt = Bt(1304),
+      Yt = Bt(136),
+      Dt = Bt(1452),
+      dt = Bt(2591),
+      xt = Bt(1902),
+      nt = Bt(1977),
+      Ut = Bt(6663),
+      Mt = Bt(1815),
+      it = Bt(6609),
+      Wt = Bt(1338);
+    const ft = 2;
 
-    function Yi(ii) {
-      return "firstPartyGame" === ii.type ? {
+    function Kt(tt) {
+      return "firstPartyGame" === tt.type ? {
         type: "game",
-        gameNameWithVariation: ii.gameNameWithVariation
+        gameNameWithVariation: tt.gameNameWithVariation
       } : {
         type: "preview",
-        preview: ii.preview
+        preview: tt.preview
       }
     }
 
-    function di(ii) {
+    function Zt(tt) {
       let {
-        game: ui,
-        showPlaceholder: Ui
-      } = ii;
-      return null !== ui ? (0, Qi.jsx)(Xi.g, {
-        source: Yi(ui),
+        game: rt,
+        showPlaceholder: Bt
+      } = tt;
+      return null !== rt ? (0, Wt.jsx)(it.i, {
+        source: Kt(rt),
         gameWidth: "100%",
         useLongRatio: !0,
         entrySource: "customGamePlace"
-      }) : Ui ? (0, Qi.jsx)(Xi.c, {
+      }) : Bt ? (0, Wt.jsx)(it.e, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function si(ii) {
-      var ui;
+    function Xt(tt) {
+      var rt;
       let {
-        category: Ui,
-        title: ei,
-        tintColour: Ri,
-        layout: Wi,
-        gameCount: mi,
-        games: li,
-        landscape: Gi = !1
-      } = ii;
-      const Ii = null !== (ui = null === li || void 0 === li ? void 0 : li.slice(0, mi)) && void 0 !== ui ? ui : [],
-        vi = {
-          "--custom-game-place-tint": Ri
+        category: Bt,
+        title: kt,
+        tintColour: St,
+        layout: Nt,
+        gameCount: gt,
+        games: Lt,
+        landscape: Yt = !1
+      } = tt;
+      const Dt = null !== (rt = null === Lt || void 0 === Lt ? void 0 : Lt.slice(0, gt)) && void 0 !== rt ? rt : [],
+        dt = {
+          "--custom-game-place-tint": St
         },
-        Si = Wi.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        Di = Wi.bigTiles ? 1 : zi;
-      return (0, Qi.jsxs)("div", {
+        xt = Nt.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        Ut = Nt.bigTiles ? 1 : ft;
+      return (0, Wt.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: vi,
-        children: [(0, Qi.jsx)("h2", {
+        style: dt,
+        children: [(0, Wt.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, Qi.jsxs)(Pi.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(Ui)}`,
+          children: (0, Wt.jsxs)(nt.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(Bt)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, Qi.jsx)("span", {
-              children: ei
-            }), (0, Qi.jsx)(Zi.e, {
+            children: [(0, Wt.jsx)("span", {
+              children: kt
+            }), (0, Wt.jsx)(Mt.b, {
               name: "arrow-up"
             })]
           })
-        }), (0, Qi.jsx)("div", {
+        }), (0, Wt.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${Gi?Wi.columnCount:Di}, ${Gi?Si:"minmax(0, 1fr)"})`,
-            rowGap: Gi && Wi.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${Yt?Nt.columnCount:Ut}, ${Yt?xt:"minmax(0, 1fr)"})`,
+            rowGap: Yt && Nt.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: mi
-          }, ((ii, ui) => {
-            var Ui;
-            return (0, Qi.jsx)(di, {
-              game: null !== (Ui = Ii[ui]) && void 0 !== Ui ? Ui : null,
-              showPlaceholder: !li
-            }, ui)
+            length: gt
+          }, ((tt, rt) => {
+            var Bt;
+            return (0, Wt.jsx)(Zt, {
+              game: null !== (Bt = Dt[rt]) && void 0 !== Bt ? Bt : null,
+              showPlaceholder: !Lt
+            }, rt)
           }))
         })]
       })
     }
-    const Oi = {
-      parkourPlace: ii => (0, Qi.jsxs)("div", {
+    const Qt = {
+      parkourPlace: tt => (0, Wt.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, Qi.jsxs)("div", {
+        children: [(0, Wt.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, Qi.jsxs)("div", {
+          children: [(0, Wt.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, Qi.jsxs)("div", {
+            children: [(0, Wt.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [ii(0), ii(2)]
-            }), ii(1)]
-          }), ii(4)]
-        }), (0, Qi.jsxs)("div", {
+              children: [tt(0), tt(2)]
+            }), tt(1)]
+          }), tt(4)]
+        }), (0, Wt.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [ii(3), ii(5)]
+          children: [tt(3), tt(5)]
         })]
       }),
-      holidayPlace: ii => (0, Qi.jsx)("div", {
+      holidayPlace: tt => (0, Wt.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, Qi.jsxs)("div", {
+        children: (0, Wt.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [ii(0), ii(1)]
+          children: [tt(0), tt(1)]
         })
       })
     };
 
-    function ti(ii) {
+    function wt(tt) {
       let {
-        place: ui,
-        categories: Ui
-      } = ii;
-      return Oi[ui]((ii => {
-        const ui = Ui[ii];
-        return (0, Qi.jsx)(si, {
-          ...ui,
+        place: rt,
+        categories: Bt
+      } = tt;
+      return Qt[rt]((tt => {
+        const rt = Bt[tt];
+        return (0, Wt.jsx)(Xt, {
+          ...rt,
           landscape: !0
-        }, ui.id)
+        }, rt.id)
       }))
     }
-    const Ti = {
+    const ht = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -156,364 +156,364 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var qi = Ui(1390),
-      gi = Ui(13617);
-    const ri = !1;
+    var Ot = Bt(1357),
+      jt = Bt(13514);
+    const Pt = !1;
 
-    function ki() {
-      var ii;
+    function ct() {
+      var tt;
       const {
-        t: ui
-      } = (0, Ii.H)(), Ui = (0, mi.C)(), ei = (0, qi.y)(), Zi = (0, Di.e)({
+        t: rt
+      } = (0, Dt.B)(), Bt = (0, gt.x)(), kt = (0, Ot.y)(), Mt = (0, Ut.c)({
         refresh: !0
-      }), Xi = function(ii) {
-        const [ui, Ui] = (0, Wi.useState)((() => Date.now())), ei = (0, li.o)(ii) ? (0, li.f)(ii, ui) : null;
-        return (0, Wi.useEffect)((() => {
-          if (null === ei) return;
-          const ii = setTimeout((() => {
-            Ui(Date.now())
-          }), Math.min(ei, vi.e));
+      }), it = function(tt) {
+        const [rt, Bt] = (0, Nt.useState)((() => Date.now())), kt = (0, Lt.p)(tt) ? (0, Lt.j)(tt, rt) : null;
+        return (0, Nt.useEffect)((() => {
+          if (null === kt) return;
+          const tt = setTimeout((() => {
+            Bt(Date.now())
+          }), Math.min(kt, dt.e));
           return () => {
-            clearTimeout(ii)
+            clearTimeout(tt)
           }
-        }), [ei]), ri && (0, li.o)(ii) ? (0, li.n)(ii, ui) : null
-      }(Ui.customGamePlace), zi = Ui.customGamePlace;
-      if (!(0, li.o)(zi)) return (0, Qi.jsx)(Pi.NavigatePreserveSearch, {
+        }), [kt]), Pt && (0, Lt.p)(tt) ? (0, Lt.o)(tt, rt) : null
+      }(Bt.customGamePlace), ft = Bt.customGamePlace;
+      if (!(0, Lt.p)(ft)) return (0, Wt.jsx)(nt.NavigatePreserveSearch, {
         to: "/"
       });
-      const Yi = Gi.d[zi],
-        di = li.c[zi],
-        Oi = null !== (ii = null === Zi || void 0 === Zi ? void 0 : Zi[zi]) && void 0 !== ii ? ii : null,
-        ki = Ti[zi],
-        ji = di.map(((ii, Ui) => {
-          var ei;
+      const Kt = Yt.d[ft],
+        Zt = Lt.e[ft],
+        Qt = null !== (tt = null === Mt || void 0 === Mt ? void 0 : Mt[ft]) && void 0 !== tt ? tt : null,
+        ct = ht[ft],
+        bt = Zt.map(((tt, Bt) => {
+          var kt;
           return {
-            id: ii.id,
-            category: ii.category,
-            title: ui(ii.displayTranslationKey),
-            tintColour: ii.tintColour,
-            layout: ki[Ui],
-            gameCount: ii.maxGames,
-            games: null !== (ei = null === Oi || void 0 === Oi ? void 0 : Oi[ii.id]) && void 0 !== ei ? ei : null
+            id: tt.id,
+            category: tt.category,
+            title: rt(tt.displayTranslationKey),
+            tintColour: tt.tintColour,
+            layout: ct[Bt],
+            gameCount: tt.maxGames,
+            games: null !== (kt = null === Qt || void 0 === Qt ? void 0 : Qt[tt.id]) && void 0 !== kt ? kt : null
           }
         }));
-      return (0, Qi.jsxs)("div", {
-        className: Ri()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === zi
+      return (0, Wt.jsxs)("div", {
+        className: St()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === ft
         }),
-        children: [(0, Qi.jsx)("div", {
+        children: [(0, Wt.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${zi}/${Yi.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${ft}/${Kt.largePicture}.png)`
           }
-        }), (0, Qi.jsx)("h1", {
+        }), (0, Wt.jsx)("h1", {
           className: "VisuallyHidden",
-          children: ui(Yi.title)
-        }), (0, Qi.jsx)("div", {
+          children: rt(Kt.title)
+        }), (0, Wt.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, Qi.jsx)(Si.b, {
-            onClick: () => (0, Pi.navigatePreserveSearch)("/"),
-            children: ui("homePage:backToGames")
+          children: (0, Wt.jsx)(xt.e, {
+            onClick: () => (0, nt.navigatePreserveSearch)("/"),
+            children: rt("homePage:backToGames")
           })
-        }), !ei && (0, Qi.jsx)(ti, {
-          place: zi,
-          categories: ji
-        }), ei && (0, Qi.jsx)("div", {
-          className: Ri()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: ji.map((ii => (0, Qi.jsx)(si, {
-            ...ii
-          }, ii.id)))
-        }), null !== Xi && (0, Qi.jsx)(gi.b, {
-          eventName: Xi,
+        }), !kt && (0, Wt.jsx)(wt, {
+          place: ft,
+          categories: bt
+        }), kt && (0, Wt.jsx)("div", {
+          className: St()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: bt.map((tt => (0, Wt.jsx)(Xt, {
+            ...tt
+          }, tt.id)))
+        }), null !== it && (0, Wt.jsx)(jt.c, {
+          eventName: it,
           inPlace: !0
         })]
       })
     }
   },
-  13617: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => si
+  13514: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Xt
     });
-    var ei = Ui(1557),
-      Ri = Ui(1313),
-      Wi = Ui(1320),
-      mi = Ui.n(Wi),
-      li = Ui(80),
-      Gi = Ui(1996),
-      Ii = Ui(5259),
-      vi = Ui(1470),
-      Si = Ui(4056),
-      Pi = Ui(1956),
-      Di = Ui(5191),
-      Zi = Ui(4933),
-      Xi = Ui(5328),
-      Qi = Ui(1397),
-      zi = Ui(1366);
-    const Yi = 15e3,
-      di = 2500;
+    var kt = Bt(1540),
+      St = Bt(1307),
+      Nt = Bt(1313),
+      gt = Bt.n(Nt),
+      Lt = Bt(69),
+      Yt = Bt(1960),
+      Dt = Bt(5139),
+      dt = Bt(1452),
+      xt = Bt(3932),
+      nt = Bt(1912),
+      Ut = Bt(5068),
+      Mt = Bt(4815),
+      it = Bt(5200),
+      Wt = Bt(1366),
+      ft = Bt(1338);
+    const Kt = 15e3,
+      Zt = 2500;
 
-    function si(ii) {
-      var ui;
+    function Xt(tt) {
+      var rt;
       let {
-        eventName: Ui,
-        inPlace: Wi = !1,
-        children: si
-      } = ii;
+        eventName: Bt,
+        inPlace: Nt = !1,
+        children: Xt
+      } = tt;
       const {
-        t: ti
-      } = (0, vi.H)(), Ti = Ri.e[Ui], [qi, gi] = (0, li.useState)((() => Date.now() >= Ti.endsAt.getTime())), [ri, ki] = (0, li.useState)("overall"), ji = function(ii, ui) {
+        t: wt
+      } = (0, dt.B)(), ht = St.e[Bt], [Ot, jt] = (0, Lt.useState)((() => Date.now() >= ht.endsAt.getTime())), [Pt, ct] = (0, Lt.useState)("overall"), bt = function(tt, rt) {
         const {
-          userContext: Ui,
-          isUserContextUpdating: ei
-        } = (0, Qi.d)(), Ri = `${ii}:${ui}`, [Wi, mi] = (0, li.useState)({
-          requestKey: Ri,
+          userContext: Bt,
+          isUserContextUpdating: kt
+        } = (0, Wt.e)(), St = `${tt}:${rt}`, [Nt, gt] = (0, Lt.useState)({
+          requestKey: St,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, li.useEffect)((() => {
-          if (ei) return;
-          let Wi, li = !1;
-          const Ii = async () => {
+        return (0, Lt.useEffect)((() => {
+          if (kt) return;
+          let Nt, Lt = !1;
+          const Dt = async () => {
             if ("visible" === document.visibilityState) try {
-              const ei = await Gi.d.getGameEventLeaderboard(Ui, {
-                event: ii,
-                scope: ui
+              const kt = await Yt.e.getGameEventLeaderboard(Bt, {
+                event: tt,
+                scope: rt
               });
-              li || mi({
-                requestKey: Ri,
+              Lt || gt({
+                requestKey: St,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: ei
+                  leaderboard: kt
                 }
               })
             } catch {
-              li || mi((ii => ii.requestKey === Ri && "loaded" === ii.leaderboard.status ? ii : {
-                requestKey: Ri,
+              Lt || gt((tt => tt.requestKey === St && "loaded" === tt.leaderboard.status ? tt : {
+                requestKey: St,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            li || (Wi = setTimeout(Ii, Yi))
+            Lt || (Nt = setTimeout(Dt, Kt))
           };
-          return Ii(), () => {
-            li = !0, clearTimeout(Wi)
+          return Dt(), () => {
+            Lt = !0, clearTimeout(Nt)
           }
-        }), [ii, ui, Ri, Ui, ei]), Wi.requestKey === Ri ? Wi.leaderboard : {
+        }), [tt, rt, St, Bt, kt]), Nt.requestKey === St ? Nt.leaderboard : {
           status: "loading"
         }
-      }(Ui, ri), ni = function(ii) {
-        const ui = (0, li.useRef)(null),
-          Ui = (0, li.useRef)(0),
-          ei = (0, li.useRef)(),
-          [Ri, Wi] = (0, li.useState)({});
-        return (0, li.useEffect)((() => {
-          const Ri = null === ii || void 0 === ii ? void 0 : ii.entries;
-          if (!Ri) return;
-          const mi = new Map(Ri.map((ii => [ii.player.name, ii.value]))),
-            li = ui.current;
-          if (ui.current = mi, null === li) return;
-          const Gi = {};
-          for (const [ii, ui] of mi) {
-            const ei = li.get(ii);
-            void 0 !== ei && ui > ei && (Gi[ii] = {
-              amount: ui - ei,
-              key: Ui.current++
+      }(Bt, Pt), mt = function(tt) {
+        const rt = (0, Lt.useRef)(null),
+          Bt = (0, Lt.useRef)(0),
+          kt = (0, Lt.useRef)(),
+          [St, Nt] = (0, Lt.useState)({});
+        return (0, Lt.useEffect)((() => {
+          const St = null === tt || void 0 === tt ? void 0 : tt.entries;
+          if (!St) return;
+          const gt = new Map(St.map((tt => [tt.player.name, tt.value]))),
+            Lt = rt.current;
+          if (rt.current = gt, null === Lt) return;
+          const Yt = {};
+          for (const [tt, rt] of gt) {
+            const kt = Lt.get(tt);
+            void 0 !== kt && rt > kt && (Yt[tt] = {
+              amount: rt - kt,
+              key: Bt.current++
             })
           }
-          0 !== Object.keys(Gi).length && (Wi(Gi), clearTimeout(ei.current), ei.current = setTimeout((() => {
-            Wi({})
-          }), di))
-        }), [ii]), (0, li.useEffect)((() => () => {
-          clearTimeout(ei.current)
-        }), []), Ri
-      }("loaded" === ji.status ? ji.leaderboard : null), Vi = function(ii) {
-        const [ui, Ui] = (0, li.useState)(null), ei = "loaded" === ii.status ? ii.leaderboard.goalProgress : void 0;
-        return (0, li.useEffect)((() => {
-          ei && Ui(ei)
-        }), [ei]), ui
-      }(ji), Hi = Si.f[`profileEffect_${Ti.prizePack}`], Ei = Hi ? null : (0, Ii.c)(Ti.prizePack);
-      if (qi) return null;
-      const fi = "loaded" === ji.status ? ji.leaderboard : null,
-        Ni = null !== (ui = null === fi || void 0 === fi ? void 0 : fi.entries) && void 0 !== ui ? ui : null,
-        yi = null !== fi && void 0 !== fi && fi.own && null !== Ni && !Ni.some((ii => ii.isOwn)) ? fi.own : null;
-      return (0, zi.jsx)("section", {
-        className: mi()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: Wi
+          0 !== Object.keys(Yt).length && (Nt(Yt), clearTimeout(kt.current), kt.current = setTimeout((() => {
+            Nt({})
+          }), Zt))
+        }), [tt]), (0, Lt.useEffect)((() => () => {
+          clearTimeout(kt.current)
+        }), []), St
+      }("loaded" === bt.status ? bt.leaderboard : null), yt = function(tt) {
+        const [rt, Bt] = (0, Lt.useState)(null), kt = "loaded" === tt.status ? tt.leaderboard.goalProgress : void 0;
+        return (0, Lt.useEffect)((() => {
+          kt && Bt(kt)
+        }), [kt]), rt
+      }(bt), Ft = xt.c[`profileEffect_${ht.prizePack}`], pt = Ft ? null : (0, Dt.b)(ht.prizePack);
+      if (Ot) return null;
+      const st = "loaded" === bt.status ? bt.leaderboard : null,
+        Ct = null !== (rt = null === st || void 0 === st ? void 0 : st.entries) && void 0 !== rt ? rt : null,
+        Vt = null !== st && void 0 !== st && st.own && null !== Ct && !Ct.some((tt => tt.isOwn)) ? st.own : null;
+      return (0, ft.jsx)("section", {
+        className: gt()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: Nt
         }),
-        children: (0, zi.jsxs)(ei.e, {
+        children: (0, ft.jsxs)(kt.d, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, zi.jsxs)("div", {
+          children: [(0, ft.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, zi.jsxs)("div", {
+            children: [(0, ft.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, zi.jsxs)("span", {
+              children: [(0, ft.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, zi.jsx)("span", {
+                children: [(0, ft.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), ti("gameEvents:live")]
-              }), (0, zi.jsxs)("span", {
+                }), wt("gameEvents:live")]
+              }), (0, ft.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [ti("gameEvents:endsIn"), (0, zi.jsx)(Zi.d, {
-                  toTime: Ti.endsAt,
+                children: [wt("gameEvents:endsIn"), (0, ft.jsx)(Mt.b, {
+                  toTime: ht.endsAt,
                   onReachEndOfCountdown: () => {
-                    gi(!0)
+                    jt(!0)
                   }
                 })]
               })]
-            }), (0, zi.jsx)("h2", {
+            }), (0, ft.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: ti(Ti.titleKey)
-            }), Ti.descriptionKey && (0, zi.jsx)("p", {
+              children: wt(ht.titleKey)
+            }), ht.descriptionKey && (0, ft.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: ti(Ti.descriptionKey)
-            }), (0, zi.jsxs)("div", {
+              children: wt(ht.descriptionKey)
+            }), (0, ft.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, zi.jsxs)("div", {
+              children: [(0, ft.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(Hi || Ei) && (0, zi.jsxs)("div", {
+                children: [(Ft || pt) && (0, ft.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [Hi && (0, zi.jsx)(Hi, {}), Ei && (0, zi.jsx)("img", {
+                  children: [Ft && (0, ft.jsx)(Ft, {}), pt && (0, ft.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: Ei,
+                    src: pt,
                     alt: ""
                   })]
-                }), (0, zi.jsxs)("div", {
+                }), (0, ft.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, zi.jsx)("div", {
+                  children: [(0, ft.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: ti("gameEvents:prize")
-                  }), (0, zi.jsx)("div", {
+                    children: wt("gameEvents:prize")
+                  }), (0, ft.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: ti(Ti.prizeNameKey)
+                    children: wt(ht.prizeNameKey)
                   })]
                 })]
-              }), (0, zi.jsx)(Oi, {
-                event: Ti,
-                progress: Vi
+              }), (0, ft.jsx)(Qt, {
+                event: ht,
+                progress: yt
               })]
             })]
-          }), (0, zi.jsxs)("div", {
+          }), (0, ft.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, zi.jsxs)("div", {
+            children: [(0, ft.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, zi.jsx)("h3", {
+              children: [(0, ft.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: ti(Ti.leaderboard.titleKey)
-              }), (0, zi.jsx)(Xi.e, {
-                ariaLabel: ti("gameEvents:leaderboardScope"),
-                options: Ri.c.map((ii => ({
-                  value: ii,
-                  label: ti(`gameEvents:${ii}Scope`)
+                children: wt(ht.leaderboard.titleKey)
+              }), (0, ft.jsx)(it.c, {
+                ariaLabel: wt("gameEvents:leaderboardScope"),
+                options: St.d.map((tt => ({
+                  value: tt,
+                  label: wt(`gameEvents:${tt}Scope`)
                 }))),
-                value: ri,
-                onChange: ki
+                value: Pt,
+                onChange: ct
               })]
-            }), "loading" === ji.status && (0, zi.jsx)("div", {
+            }), "loading" === bt.status && (0, ft.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, zi.jsx)(Pi.e, {})
-            }), ("unavailable" === ji.status || "loaded" === ji.status && null === Ni) && (0, zi.jsx)("div", {
+              children: (0, ft.jsx)(nt.c, {})
+            }), ("unavailable" === bt.status || "loaded" === bt.status && null === Ct) && (0, ft.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: ti("gameEvents:leaderboardUnavailable")
-            }), null !== Ni && 0 === Ni.length && (0, zi.jsx)("div", {
+              children: wt("gameEvents:leaderboardUnavailable")
+            }), null !== Ct && 0 === Ct.length && (0, ft.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: ti("friends" === ri ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== Ni && Ni.length > 0 && (0, zi.jsx)("ol", {
+              children: wt("friends" === Pt ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== Ct && Ct.length > 0 && (0, ft.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: Ni.map((ii => {
-                const ui = ni[ii.player.name];
-                return (0, zi.jsxs)("li", {
-                  className: mi()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: ii.isOwn,
-                    GameEventPanelRowTop: ii.rank <= 3
+              children: Ct.map((tt => {
+                const rt = mt[tt.player.name];
+                return (0, ft.jsxs)("li", {
+                  className: gt()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: tt.isOwn,
+                    GameEventPanelRowTop: tt.rank <= 3
                   }),
-                  children: [(0, zi.jsxs)("span", {
+                  children: [(0, ft.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", ii.rank]
-                  }), (0, zi.jsx)("div", {
+                    children: ["#", tt.rank]
+                  }), (0, ft.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, zi.jsx)(Di.h, {
+                    children: (0, ft.jsx)(Ut.i, {
                       playerSocialPreview: {
-                        ...ii.player,
+                        ...tt.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== ui && (0, zi.jsxs)("span", {
+                  }), void 0 !== rt && (0, ft.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", ui.amount.toLocaleString()]
-                  }, ui.key), (0, zi.jsx)("span", {
+                    children: ["+", rt.amount.toLocaleString()]
+                  }, rt.key), (0, ft.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: ii.value.toLocaleString()
+                    children: tt.value.toLocaleString()
                   })]
-                }, ii.player.name)
+                }, tt.player.name)
               }))
-            }), yi && (0, zi.jsxs)("div", {
+            }), Vt && (0, ft.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, zi.jsxs)("span", {
+              children: [(0, ft.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", yi.rank.toLocaleString()]
-              }), (0, zi.jsx)("span", {
+                children: ["#", Vt.rank.toLocaleString()]
+              }), (0, ft.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: ti("gameEvents:yourPlace")
-              }), (0, zi.jsx)("span", {
+                children: wt("gameEvents:yourPlace")
+              }), (0, ft.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: yi.value.toLocaleString()
+                children: Vt.value.toLocaleString()
               })]
             })]
-          }), si]
+          }), Xt]
         })
       })
     }
 
-    function Oi(ii) {
+    function Qt(tt) {
       let {
-        event: ui,
-        progress: Ui
-      } = ii;
+        event: rt,
+        progress: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, vi.H)(), Ri = null !== Ui && ui.prizeGoals.some(((ii, ui) => Ui[ui] >= ii.target));
-      let Wi = 1 === ui.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return Ri && (Wi = "gameEvents:prizeEarned"), (0, zi.jsxs)("div", {
+        t: kt
+      } = (0, dt.B)(), St = null !== Bt && rt.prizeGoals.some(((tt, rt) => Bt[rt] >= tt.target));
+      let Nt = 1 === rt.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return St && (Nt = "gameEvents:prizeEarned"), (0, ft.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, zi.jsx)("div", {
+        children: [(0, ft.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: ei(Wi)
-        }), (0, zi.jsx)("div", {
+          children: kt(Nt)
+        }), (0, ft.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: ui.prizeGoals.map(((ii, ui) => {
-            const Ri = null === Ui ? null : Math.min(Ui[ui], ii.target);
-            return (0, zi.jsxs)(li.Fragment, {
-              children: [ui > 0 && (0, zi.jsx)("div", {
+          children: rt.prizeGoals.map(((tt, rt) => {
+            const St = null === Bt ? null : Math.min(Bt[rt], tt.target);
+            return (0, ft.jsxs)(Lt.Fragment, {
+              children: [rt > 0 && (0, ft.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: ei("gameEvents:goalsOr")
-              }), (0, zi.jsxs)("div", {
-                className: mi()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: Ri === ii.target
+                children: kt("gameEvents:goalsOr")
+              }), (0, ft.jsxs)("div", {
+                className: gt()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: St === tt.target
                 }),
-                children: [(0, zi.jsx)("span", {
+                children: [(0, ft.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: ei(ii.labelKey)
-                }), (0, zi.jsxs)("div", {
+                  children: kt(tt.labelKey)
+                }), (0, ft.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, zi.jsx)("div", {
+                  children: [(0, ft.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== Ri && void 0 !== Ri ? Ri : 0) / ii.target * 100 + "%"
+                      width: (null !== St && void 0 !== St ? St : 0) / tt.target * 100 + "%"
                     }
-                  }), null !== Ri && (0, zi.jsxs)("span", {
+                  }), null !== St && (0, ft.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [Ri.toLocaleString(), " / ", ii.target.toLocaleString()]
+                    children: [St.toLocaleString(), " / ", tt.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, ii.board)
+            }, tt.board)
           }))
         })]
       })
@@ -521,4 +521,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

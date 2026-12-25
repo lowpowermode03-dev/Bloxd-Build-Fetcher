@@ -1,58 +1,58 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  42084: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      e: () => li,
-      h: () => Ii,
-      k: () => Gi,
-      l: () => di
+  42171: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => dt,
+      f: () => Lt,
+      i: () => Dt,
+      j: () => Yt,
+      k: () => Zt
     });
-    var ei = Ui(467),
-      Ri = Ui(2373),
-      Wi = Ui(8128);
-    class mi {
-      constructor(ii, ui) {
-        this.width = ii, this.capacity = ui, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ii * ui)
+    var kt = Bt(469),
+      St = Bt(2329),
+      Nt = Bt(8095);
+    class gt {
+      constructor(tt, rt) {
+        this.width = tt, this.capacity = rt, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(tt * rt)
       }
-      push(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Ui = this.data,
-          ei = this.next * this.width;
-        for (let Ri = 0; Ri < this.width; Ri++) Ui[ei + Ri] = ii[ui + Ri];
+      push(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Bt = this.data,
+          kt = this.next * this.width;
+        for (let St = 0; St < this.width; St++) Bt[kt + St] = tt[rt + St];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const Ui = [],
-          ei = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Ri = 0; Ri < this.size; Ri++) {
-          const Wi = (ei + Ri) % this.capacity * this.width;
-          this.data[Wi + ii] >= ui && Ui.push(Array.from(this.data.subarray(Wi, Wi + this.width)))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const Bt = [],
+          kt = (this.next - this.size + this.capacity) % this.capacity;
+        for (let St = 0; St < this.size; St++) {
+          const Nt = (kt + St) % this.capacity * this.width;
+          this.data[Nt + tt] >= rt && Bt.push(Array.from(this.data.subarray(Nt, Nt + this.width)))
         }
-        return Ui
+        return Bt
       }
       lines() {
-        return this.rows().map((ii => ii.join(",")))
+        return this.rows().map((tt => tt.join(",")))
       }
     }
-    const li = 16,
-      Gi = {
+    const Lt = 16,
+      Yt = {
         idle: 0,
-        OS: 1,
-        Fii: 2,
-        xii: 3,
-        KD: 4
+        Vx: 1,
+        ott: 2,
+        ett: 3,
+        kM: 4
       },
-      Ii = {
+      Dt = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      vi = {
+      dt = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -66,91 +66,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      Si = 12e3,
-      Pi = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Di = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      Zi = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      Xi = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Qi = ["nowMs", "change", "count"];
+      xt = 12e3,
+      nt = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      Ut = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      Mt = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      it = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      Wt = ["nowMs", "change", "count"];
 
-    function zi(ii) {
-      return "js" === ii ? vi.jsClient : vi.wasmClient
+    function ft(tt) {
+      return "js" === tt ? dt.jsClient : dt.wasmClient
     }
-    class Yi {
+    class Kt {
       constructor() {
-        this.steps = new mi(li, Si), this.events = new mi(Di.length, Si), this.frames = new mi(Zi.length, Si), this.cameraSets = new mi(Wi.q, 256), this.changes = new mi(Qi.length, 256)
+        this.steps = new gt(Lt, xt), this.events = new gt(Ut.length, xt), this.frames = new gt(Mt.length, xt), this.cameraSets = new gt(Nt.s, 256), this.changes = new gt(Wt.length, 256)
       }
     }
-    const di = new class {
+    const Zt = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(Di.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(Ut.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(ii, ui) {
-        this.startedClient = ii, this.startedAtMs = performance.now(), null !== this.rings ? this.change(zi(ii)) : ui && this.allocate()
+      start(tt, rt) {
+        this.startedClient = tt, this.startedAtMs = performance.now(), null !== this.rings ? this.change(ft(tt)) : rt && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(vi.lockGained)
+        this.allocate(), this.change(dt.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new Yi, null !== this.startedClient && this.changeAt(this.startedAtMs, zi(this.startedClient), 1))
+        null === this.rings && (this.rings = new Kt, null !== this.startedClient && this.changeAt(this.startedAtMs, ft(this.startedClient), 1))
       }
-      step(ii, ui) {
-        var Ui;
-        ii[ui + 6] !== Gi.KD && (null === (Ui = this.rings) || void 0 === Ui || Ui.steps.push(ii, ui))
+      step(tt, rt) {
+        var Bt;
+        tt[rt + 6] !== Yt.kM && (null === (Bt = this.rings) || void 0 === Bt || Bt.steps.push(tt, rt))
       }
-      cameraSet(ii, ui) {
-        var Ui;
-        null === (Ui = this.rings) || void 0 === Ui || Ui.cameraSets.push(ii, ui)
+      cameraSet(tt, rt) {
+        var Bt;
+        null === (Bt = this.rings) || void 0 === Bt || Bt.cameraSets.push(tt, rt)
       }
-      mouseMove(ii, ui) {
-        const Ui = this.rings;
-        if (null === Ui) return;
-        const ei = this.sample;
-        ei[0] = ii.timeStamp, ei[1] = performance.now(), ei[2] = ii.movementX, ei[3] = ii.movementY, ei[4] = ui ? 1 : 0, Ui.events.push(ei)
+      mouseMove(tt, rt) {
+        const Bt = this.rings;
+        if (null === Bt) return;
+        const kt = this.sample;
+        kt[0] = tt.timeStamp, kt[1] = performance.now(), kt[2] = tt.movementX, kt[3] = tt.movementY, kt[4] = rt ? 1 : 0, Bt.events.push(kt)
       }
-      frame(ii, ui, Ui, ei) {
-        const Ri = this.rings;
-        if (null === Ri || ei === Ii.none) return;
-        const Wi = this.sample;
-        Wi[0] = performance.now(), Wi[1] = ii, Wi[2] = ui, Wi[3] = Ui, Wi[4] = ei, Ri.frames.push(Wi)
+      frame(tt, rt, Bt, kt) {
+        const St = this.rings;
+        if (null === St || kt === Dt.none) return;
+        const Nt = this.sample;
+        Nt[0] = performance.now(), Nt[1] = tt, Nt[2] = rt, Nt[3] = Bt, Nt[4] = kt, St.frames.push(Nt)
       }
-      change(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), ii, ui)
+      change(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), tt, rt)
       }
-      changeAt(ii, ui, Ui) {
-        const ei = this.rings;
-        if (null === ei) return;
-        const Ri = this.sample;
-        Ri[0] = ii, Ri[1] = ui, Ri[2] = Ui, ei.changes.push(Ri)
+      changeAt(tt, rt, Bt) {
+        const kt = this.rings;
+        if (null === kt) return;
+        const St = this.sample;
+        St[0] = tt, St[1] = rt, St[2] = Bt, kt.changes.push(St)
       }
       dumpText() {
-        var ii, ui;
-        const Ui = this.rings;
-        return [`look records (${this.startedClient}): ${Pi.join(",")}`, ...null !== (ii = null === Ui || void 0 === Ui ? void 0 : Ui.steps.lines()) && void 0 !== ii ? ii : [], `mousemove events: ${Di.join(",")}`, ...null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.events.lines()) && void 0 !== ui ? ui : []].join("\n")
+        var tt, rt;
+        const Bt = this.rings;
+        return [`look records (${this.startedClient}): ${nt.join(",")}`, ...null !== (tt = null === Bt || void 0 === Bt ? void 0 : Bt.steps.lines()) && void 0 !== tt ? tt : [], `mousemove events: ${Ut.join(",")}`, ...null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.events.lines()) && void 0 !== rt ? rt : []].join("\n")
       }
-      toJson(ii, ui) {
-        var Ui;
-        const Ri = ii - 6e4,
-          Wi = this.rings,
-          mi = function(ii, ui) {
-            var Ui;
-            let ei = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const Wi = null !== (Ui = null === ii || void 0 === ii ? void 0 : ii.rows(ei, Ri)) && void 0 !== Ui ? Ui : [];
+      toJson(tt, rt) {
+        var Bt;
+        const St = tt - 6e4,
+          Nt = this.rings,
+          gt = function(tt, rt) {
+            var Bt;
+            let kt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const Nt = null !== (Bt = null === tt || void 0 === tt ? void 0 : tt.rows(kt, St)) && void 0 !== Bt ? Bt : [];
             return {
-              columns: ui,
-              fromMs: 0 === Wi.length ? null : Wi[0][ei],
-              rows: Wi
+              columns: rt,
+              fromMs: 0 === Nt.length ? null : Nt[0][kt],
+              rows: Nt
             }
           };
         return {
-          version: ei.b,
-          client: null !== (Ui = this.startedClient) && void 0 !== Ui ? Ui : "not started",
+          version: kt.d,
+          client: null !== (Bt = this.startedClient) && void 0 !== Bt ? Bt : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: ii,
+          savedAtMs: tt,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -159,66 +159,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          ED: null !== document.pointerLockElement,
+          IU: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...ui,
-          outcomes: Gi,
-          frameKinds: Ii,
-          changes: vi,
-          lookSteps: mi(null === Wi || void 0 === Wi ? void 0 : Wi.steps, Pi),
-          mouseMoves: mi(null === Wi || void 0 === Wi ? void 0 : Wi.events, Di, 1),
-          frames: mi(null === Wi || void 0 === Wi ? void 0 : Wi.frames, Zi),
-          cameraSets: mi(null === Wi || void 0 === Wi ? void 0 : Wi.cameraSets, Xi),
-          pageChanges: mi(null === Wi || void 0 === Wi ? void 0 : Wi.changes, Qi)
+          ...rt,
+          outcomes: Yt,
+          frameKinds: Dt,
+          changes: dt,
+          lookSteps: gt(null === Nt || void 0 === Nt ? void 0 : Nt.steps, nt),
+          mouseMoves: gt(null === Nt || void 0 === Nt ? void 0 : Nt.events, Ut, 1),
+          frames: gt(null === Nt || void 0 === Nt ? void 0 : Nt.frames, Mt),
+          cameraSets: gt(null === Nt || void 0 === Nt ? void 0 : Nt.cameraSets, it),
+          pageChanges: gt(null === Nt || void 0 === Nt ? void 0 : Nt.changes, Wt)
         }
       }
-      save(ii) {
-        const ui = JSON.stringify(this.toJson(performance.now(), ii));
-        (0, Ri.c)(new Blob([ui], {
+      save(tt) {
+        const rt = JSON.stringify(this.toJson(performance.now(), tt));
+        (0, St.d)(new Blob([rt], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  42076: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      LOOK_DEBUG_HEADER: () => Si,
-      endLookDebugTake: () => Yi,
-      saveLookCapture: () => di,
-      startLookDebug: () => zi
+  42163: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      LOOK_DEBUG_HEADER: () => xt,
+      endLookDebugTake: () => Kt,
+      saveLookCapture: () => Zt,
+      startLookDebug: () => ft
     });
-    var ei = Ui(8128),
-      Ri = Ui(1653),
-      Wi = Ui(2573);
-    const mi = new Map(Object.entries(ei.x).map((ii => {
-      let [ui, Ui] = ii;
-      return [Ui, ui]
+    var kt = Bt(8095),
+      St = Bt(1652),
+      Nt = Bt(2525);
+    const gt = new Map(Object.entries(kt.A).map((tt => {
+      let [rt, Bt] = tt;
+      return [Bt, rt]
     })));
 
-    function li(ii) {
-      return (0, Wi.u)(ii).toFixed(1)
+    function Lt(tt) {
+      return (0, Nt.v)(tt).toFixed(1)
     }
 
-    function Gi(ii, ui) {
-      return `camera set by ${mi.get(ii[ui+1])}: heading ${`${li(ii[ui+2])} -> ${li(ii[ui+4])}`} deg, pitch ${`${li(ii[ui+3])} -> ${li(ii[ui+5])}`} deg, at ${ii[ui].toFixed(1)} ms`
+    function Yt(tt, rt) {
+      return `camera set by ${gt.get(tt[rt+1])}: heading ${`${Lt(tt[rt+2])} -> ${Lt(tt[rt+4])}`} deg, pitch ${`${Lt(tt[rt+3])} -> ${Lt(tt[rt+5])}`} deg, at ${tt[rt].toFixed(1)} ms`
     }
-    var Ii = Ui(42084),
-      vi = Ui(1202);
-    const Si = 2;
+    var Dt = Bt(42171),
+      dt = Bt(1198);
+    const xt = 2;
 
-    function Pi(ii) {
-      return Number.isFinite(ii) ? String(Math.round(10 * ii) / 10) : String(ii)
+    function nt(tt) {
+      return Number.isFinite(tt) ? String(Math.round(10 * tt) / 10) : String(tt)
     }
 
-    function Di(ii) {
-      return Number.isFinite(ii) ? ii.toFixed(1) : String(ii)
+    function Ut(tt) {
+      return Number.isFinite(tt) ? tt.toFixed(1) : String(tt)
     }
-    class Zi {
+    class Mt {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.Fii = 0, this.pastLimit = 0, this.lockSkips = 0, this.KD = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.ott = 0, this.pastLimit = 0, this.lockSkips = 0, this.kM = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.Fii > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.ott > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -227,150 +227,150 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.Fii > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.ott > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class Xi {
+    class it {
       constructor() {
-        var ii = this;
-        this.topicOn = (0, Ri.q)("look"), this.remote = (0, Ri.u)(), this.tally = new Zi, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(ui) {
-          let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (Ii.l.step(ui, Ui), !ii.topicOn) return;
-          const ei = ui[Ui],
-            Ri = ui[Ui + 1],
-            Wi = ui[Ui + 2],
-            mi = ui[Ui + 3],
-            li = ui[Ui + 4],
-            Gi = ui[Ui + 5],
-            vi = ui[Ui + 6],
-            Si = ui[Ui + 7],
-            Zi = ui[Ui + 8],
-            Xi = ui[Ui + 9],
-            Qi = ii.tally;
-          switch (Qi.frames++, Qi.menuFrames += ui[Ui + 10], Qi.frozenFrames += ui[Ui + 11], Qi.locklessFrames += ui[Ui + 12], Qi.unpointedDrops += ui[Ui + 13], Qi.menuDrops += ui[Ui + 14], Qi.frozenDrops += ui[Ui + 15], vi) {
-            case Ii.k.idle:
-              return void Qi.idle++;
-            case Ii.k.KD:
-              return void Qi.KD++;
-            case Ii.k.xii:
-              return Qi.lockSkips++, void(0 === Wi && 0 === mi || ii.outlier(`lock skip dropped raw (${Pi(Wi)}, ${Pi(mi)}) at ${Di(ei)} ms`))
+        var tt = this;
+        this.topicOn = (0, St.p)("look"), this.remote = (0, St.q)(), this.tally = new Mt, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(rt) {
+          let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (Dt.k.step(rt, Bt), !tt.topicOn) return;
+          const kt = rt[Bt],
+            St = rt[Bt + 1],
+            Nt = rt[Bt + 2],
+            gt = rt[Bt + 3],
+            Lt = rt[Bt + 4],
+            Yt = rt[Bt + 5],
+            dt = rt[Bt + 6],
+            xt = rt[Bt + 7],
+            Mt = rt[Bt + 8],
+            it = rt[Bt + 9],
+            Wt = tt.tally;
+          switch (Wt.frames++, Wt.menuFrames += rt[Bt + 10], Wt.frozenFrames += rt[Bt + 11], Wt.locklessFrames += rt[Bt + 12], Wt.unpointedDrops += rt[Bt + 13], Wt.menuDrops += rt[Bt + 14], Wt.frozenDrops += rt[Bt + 15], dt) {
+            case Dt.j.idle:
+              return void Wt.idle++;
+            case Dt.j.kM:
+              return void Wt.kM++;
+            case Dt.j.ett:
+              return Wt.lockSkips++, void(0 === Nt && 0 === gt || tt.outlier(`lock skip dropped raw (${nt(Nt)}, ${nt(gt)}) at ${Ut(kt)} ms`))
           }
-          Qi.looked++, Number.isFinite(Ri) && (Qi.dtMin = Math.min(Qi.dtMin, Ri), Qi.dtMax = Math.max(Qi.dtMax, Ri), Qi.dtSum += Ri, Ri > 0 && (Qi.peakRate = Math.max(Qi.peakRate, Math.hypot(li, Gi) / Ri))), Qi.raw[0] += Wi, Qi.raw[1] += mi, 0 === Wi && 0 === mi || Qi.rawFrames++, Qi.turned[0] += li, Qi.turned[1] += Gi;
-          const zi = Math.abs(Wi) > Xi || Math.abs(mi) > Xi,
-            Yi = `raw (${Pi(Wi)}, ${Pi(mi)}) over ${Di(Ri)} ms, limit ${Pi(Xi)}, filter v (${Si.toFixed(3)}, ${Zi.toFixed(3)}) px/ms, at ${Di(ei)} ms`;
-          vi === Ii.k.Fii ? (Qi.Fii++, ii.outlier(`spike put right: ${Yi} -> turned (${Pi(li)}, ${Pi(Gi)})`)) : zi ? (Qi.pastLimit++, ii.outlier(`kept past limit: ${Yi}`)) : Ri > 50 && (Qi.longFrames++, ii.remote || ii.outlier(`long frame: ${Yi}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ii => {
-          this.pointerType = ii.pointerType, this.pointerMoved = "pointermove" === ii.type
-        }, this.onMouseMove = ii => {
-          var ui;
-          const Ui = null !== document.pointerLockElement;
-          if (Ii.l.mouseMove(ii, Ui), !this.topicOn) return;
-          const ei = this.tally,
+          Wt.looked++, Number.isFinite(St) && (Wt.dtMin = Math.min(Wt.dtMin, St), Wt.dtMax = Math.max(Wt.dtMax, St), Wt.dtSum += St, St > 0 && (Wt.peakRate = Math.max(Wt.peakRate, Math.hypot(Lt, Yt) / St))), Wt.raw[0] += Nt, Wt.raw[1] += gt, 0 === Nt && 0 === gt || Wt.rawFrames++, Wt.turned[0] += Lt, Wt.turned[1] += Yt;
+          const ft = Math.abs(Nt) > it || Math.abs(gt) > it,
+            Kt = `raw (${nt(Nt)}, ${nt(gt)}) over ${Ut(St)} ms, limit ${nt(it)}, filter v (${xt.toFixed(3)}, ${Mt.toFixed(3)}) px/ms, at ${Ut(kt)} ms`;
+          dt === Dt.j.ott ? (Wt.ott++, tt.outlier(`spike put right: ${Kt} -> turned (${nt(Lt)}, ${nt(Yt)})`)) : ft ? (Wt.pastLimit++, tt.outlier(`kept past limit: ${Kt}`)) : St > 50 && (Wt.longFrames++, tt.remote || tt.outlier(`long frame: ${Kt}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = tt => {
+          this.pointerType = tt.pointerType, this.pointerMoved = "pointermove" === tt.type
+        }, this.onMouseMove = tt => {
+          var rt;
+          const Bt = null !== document.pointerLockElement;
+          if (Dt.k.mouseMove(tt, Bt), !this.topicOn) return;
+          const kt = this.tally,
             {
-              movementX: Ri,
-              movementY: Wi
-            } = ii;
-          ei.events++, ei.pointers.set(this.pointerType, (null !== (ui = ei.pointers.get(this.pointerType)) && void 0 !== ui ? ui : 0) + 1);
-          const mi = Math.max(Math.abs(Ri), Math.abs(Wi));
-          ei.eventMax = Math.max(ei.eventMax, mi), mi > 0 && ("touch" !== this.pointerType || this.pointerMoved) && ei.pointerMoves++, mi >= 200 && (ei.bigEvents++, this.eventOutlier(`big mousemove (${Ri}, ${Wi}) at ${Di(ii.timeStamp)} ms, lock ${Ui?"held":"free"}`))
+              movementX: St,
+              movementY: Nt
+            } = tt;
+          kt.events++, kt.pointers.set(this.pointerType, (null !== (rt = kt.pointers.get(this.pointerType)) && void 0 !== rt ? rt : 0) + 1);
+          const gt = Math.max(Math.abs(St), Math.abs(Nt));
+          kt.eventMax = Math.max(kt.eventMax, gt), gt > 0 && ("touch" !== this.pointerType || this.pointerMoved) && kt.pointerMoves++, gt >= 200 && (kt.bigEvents++, this.eventOutlier(`big mousemove (${St}, ${Nt}) at ${Ut(tt.timeStamp)} ms, lock ${Bt?"held":"free"}`))
         }, this.onLockChange = () => {
-          const ii = document.pointerLockElement;
-          ii ? Ii.l.lockGained() : Ii.l.change(Ii.b.lockLost), this.topicOn && (0, Ri.m)("look", `pointer lock ${ii?`gained (${ii.tagName.toLowerCase()})`:"lost"} at ${Di(performance.now())} ms`)
+          const tt = document.pointerLockElement;
+          tt ? Dt.k.lockGained() : Dt.k.change(Dt.d.lockLost), this.topicOn && (0, St.l)("look", `pointer lock ${tt?`gained (${tt.tagName.toLowerCase()})`:"lost"} at ${Ut(performance.now())} ms`)
         }, this.onLockError = () => {
-          Ii.l.change(Ii.b.lockError), this.topicOn && (0, Ri.m)("look", `pointer lock request failed at ${Di(performance.now())} ms`)
+          Dt.k.change(Dt.d.lockError), this.topicOn && (0, St.l)("look", `pointer lock request failed at ${Ut(performance.now())} ms`)
         }, this.onVisibility = () => {
-          Ii.l.change("hidden" === document.visibilityState ? Ii.b.hidden : Ii.b.visible), this.topicOn && (0, Ri.m)("look", `page ${document.visibilityState} at ${Di(performance.now())} ms`)
+          Dt.k.change("hidden" === document.visibilityState ? Dt.d.hidden : Dt.d.visible), this.topicOn && (0, St.l)("look", `page ${document.visibilityState} at ${Ut(performance.now())} ms`)
         }, this.onFocus = () => {
-          Ii.l.change(Ii.b.focus)
+          Dt.k.change(Dt.d.focus)
         }, this.onBlur = () => {
-          Ii.l.change(Ii.b.blur)
+          Dt.k.change(Dt.d.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const ii = this.tally;
-          if (this.tally = new Zi, !ii.moved()) return;
-          if (this.remote && !ii.hasEvent()) {
-            const ui = performance.now();
-            if (!ii.unlooked() || ui - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = ui
+          const tt = this.tally;
+          if (this.tally = new Mt, !tt.moved()) return;
+          if (this.remote && !tt.hasEvent()) {
+            const rt = performance.now();
+            if (!tt.unlooked() || rt - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = rt
           }
-          const ui = ii.looked > 0 ? ii.dtSum / ii.looked : NaN,
-            Ui = [`${ii.frames} frames (${ii.looked} looked, ${ii.idle} idle${"wasm"===Ii.l.client?`, ${ii.KD} carried`:""})`, `dt avg ${Di(ui)} min ${Di(ii.dtMin)} max ${Di(ii.dtMax)}, ${ii.longFrames} long`, `${ii.events} mousemoves (max ${Pi(ii.eventMax)} px, ${ii.bigEvents} big)`, `raw (${Pi(ii.raw[0])}, ${Pi(ii.raw[1])}) turned (${Pi(ii.turned[0])}, ${Pi(ii.turned[1])})`, `peak ${ii.peakRate.toFixed(2)} px/ms`, `put right ${ii.Fii}, past limit ${ii.pastLimit}, lock skips ${ii.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          ii.dropped > 0 && Ui.push(`${ii.dropped} doubled spike copies dropped`), ii.cameraSets > 0 && Ui.push(`${ii.cameraSets} camera sets`), ii.cameraSetsLost > 0 && Ui.push(`${ii.cameraSetsLost} camera set records lost`), ii.lost > 0 && Ui.push(`${ii.lost} records lost`), ii.suppressed > 0 && Ui.push(`${ii.suppressed} outlier lines not shown`), (0, Ri.m)("look", `1s: ${Ui.join("; ")}`);
-          const ei = [];
-          ii.events > 0 && ei.push(`moves by pointer: ${Array.from(ii.pointers,(ii=>{let[ui,Ui]=ii;return`${ui} ${Ui}`})).join(", ")}`), "wasm" === Ii.l.client && ei.push(`menu ${ii.menuFrames}, frozen ${ii.frozenFrames}, lockless ${ii.locklessFrames} frames`, `moves dropped: unpointed ${ii.unpointedDrops}, menu ${ii.menuDrops}, frozen ${ii.frozenDrops}`), ei.length > 0 && (!this.remote || ii.inputWorthLogging()) && (0, Ri.m)("look", `1s input: ${ei.join("; ")}`)
+          const rt = tt.looked > 0 ? tt.dtSum / tt.looked : NaN,
+            Bt = [`${tt.frames} frames (${tt.looked} looked, ${tt.idle} idle${"wasm"===Dt.k.client?`, ${tt.kM} carried`:""})`, `dt avg ${Ut(rt)} min ${Ut(tt.dtMin)} max ${Ut(tt.dtMax)}, ${tt.longFrames} long`, `${tt.events} mousemoves (max ${nt(tt.eventMax)} px, ${tt.bigEvents} big)`, `raw (${nt(tt.raw[0])}, ${nt(tt.raw[1])}) turned (${nt(tt.turned[0])}, ${nt(tt.turned[1])})`, `peak ${tt.peakRate.toFixed(2)} px/ms`, `put right ${tt.ott}, past limit ${tt.pastLimit}, lock skips ${tt.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          tt.dropped > 0 && Bt.push(`${tt.dropped} doubled spike copies dropped`), tt.cameraSets > 0 && Bt.push(`${tt.cameraSets} camera sets`), tt.cameraSetsLost > 0 && Bt.push(`${tt.cameraSetsLost} camera set records lost`), tt.lost > 0 && Bt.push(`${tt.lost} records lost`), tt.suppressed > 0 && Bt.push(`${tt.suppressed} outlier lines not shown`), (0, St.l)("look", `1s: ${Bt.join("; ")}`);
+          const kt = [];
+          tt.events > 0 && kt.push(`moves by pointer: ${Array.from(tt.pointers,(tt=>{let[rt,Bt]=tt;return`${rt} ${Bt}`})).join(", ")}`), "wasm" === Dt.k.client && kt.push(`menu ${tt.menuFrames}, frozen ${tt.frozenFrames}, lockless ${tt.locklessFrames} frames`, `moves dropped: unpointed ${tt.unpointedDrops}, menu ${tt.menuDrops}, frozen ${tt.frozenDrops}`), kt.length > 0 && (!this.remote || tt.inputWorthLogging()) && (0, St.l)("look", `1s input: ${kt.join("; ")}`)
         }
       }
-      start(ii, ui) {
-        if (Ii.l.start(ii, null !== document.pointerLockElement), this.takes = ui, this.topicOn) {
+      start(tt, rt) {
+        if (Dt.k.start(tt, null !== document.pointerLockElement), this.takes = rt, this.topicOn) {
           const {
-            screen: ui
+            screen: rt
           } = window;
-          (0, Ri.m)("look", `start: ${ii} client, dpr ${window.devicePixelRatio}, screen ${ui.width}x${ui.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+          (0, St.l)("look", `start: ${tt} client, dpr ${window.devicePixelRatio}, screen ${rt.width}x${rt.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
         }
         if (!this.started) {
-          if (this.started = !0, (0, vi.e)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const ii of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ii, this.onPointer, {
+          if (this.started = !0, (0, dt.b)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const tt of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(tt, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, Ri.l)("look", (() => Ii.l.dumpText()))
+          this.topicOn && !this.remote && (0, St.i)("look", (() => Dt.k.dumpText()))
         }
       }
-      outlier(ii) {
-        const ui = this.tally;
-        ui.outliers >= 20 ? ui.suppressed++ : (ui.outliers++, (0, Ri.m)("look", ii))
+      outlier(tt) {
+        const rt = this.tally;
+        rt.outliers >= 20 ? rt.suppressed++ : (rt.outliers++, (0, St.l)("look", tt))
       }
-      eventOutlier(ii) {
-        const ui = this.tally;
-        ui.eventLines >= 10 ? ui.suppressed++ : (ui.eventLines++, (0, Ri.m)("look", ii))
+      eventOutlier(tt) {
+        const rt = this.tally;
+        rt.eventLines >= 10 ? rt.suppressed++ : (rt.eventLines++, (0, St.l)("look", tt))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const ii = this.takes.look();
-        if (ii.length >= Si) {
-          this.counted(Ii.b.stepsLost, ii[0]), this.counted(Ii.b.droppedCopies, ii[1]);
-          for (let ui = Si; ui + Ii.e <= ii.length; ui += Ii.e) this.record(ii, ui)
+        const tt = this.takes.look();
+        if (tt.length >= xt) {
+          this.counted(Dt.d.stepsLost, tt[0]), this.counted(Dt.d.droppedCopies, tt[1]);
+          for (let rt = xt; rt + Dt.f <= tt.length; rt += Dt.f) this.record(tt, rt)
         }
-        const ui = this.takes.cameraSets();
-        if (ui.length >= ei.p) {
-          this.counted(Ii.b.cameraSetsLost, ui[0]);
-          for (let ii = ei.p; ii + ei.q <= ui.length; ii += ei.q) Ii.l.cameraSet(ui, ii), this.topicOn && (this.tally.cameraSets++, this.outlier(Gi(ui, ii)))
+        const rt = this.takes.cameraSets();
+        if (rt.length >= kt.q) {
+          this.counted(Dt.d.cameraSetsLost, rt[0]);
+          for (let tt = kt.q; tt + kt.s <= rt.length; tt += kt.s) Dt.k.cameraSet(rt, tt), this.topicOn && (this.tally.cameraSets++, this.outlier(Yt(rt, tt)))
         }
       }
-      counted(ii, ui) {
-        if (0 === ui) return;
-        if (Ii.l.change(ii, ui), !this.topicOn) return;
-        const Ui = this.tally;
-        ii === Ii.b.droppedCopies ? Ui.dropped += ui : ii === Ii.b.stepsLost ? Ui.lost += ui : Ui.cameraSetsLost += ui
+      counted(tt, rt) {
+        if (0 === rt) return;
+        if (Dt.k.change(tt, rt), !this.topicOn) return;
+        const Bt = this.tally;
+        tt === Dt.d.droppedCopies ? Bt.dropped += rt : tt === Dt.d.stepsLost ? Bt.lost += rt : Bt.cameraSetsLost += rt
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let Qi = null;
+    let Wt = null;
 
-    function zi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return Qi ??= new Xi, Qi.start(ii, ui), Qi.record
+    function ft(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return Wt ??= new it, Wt.start(tt, rt), Wt.record
     }
 
-    function Yi() {
-      var ii;
-      null === (ii = Qi) || void 0 === ii || ii.endTake()
+    function Kt() {
+      var tt;
+      null === (tt = Wt) || void 0 === tt || tt.endTake()
     }
-    async function di(ii) {
-      var ui;
-      null === (ui = Qi) || void 0 === ui || ui.takeRecords();
+    async function Zt(tt) {
+      var rt;
+      null === (rt = Wt) || void 0 === rt || rt.takeRecords();
       const {
-        clientHintsRead: ei,
-        debugDeviceLines: Ri
-      } = await Ui.e(38).then((() => Ui(10739)));
-      await ei, Ii.l.save({
-        ...ii,
-        device: Ri()
+        clientHintsRead: kt,
+        debugDeviceLines: St
+      } = await Bt.e(38).then((() => Bt(10725)));
+      await kt, Dt.k.save({
+        ...tt,
+        device: St()
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

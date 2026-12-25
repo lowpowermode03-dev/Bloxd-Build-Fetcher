@@ -1,237 +1,237 @@
 export const id = 64;
 export const ids = [64];
 export const modules = {
-  44325: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi,
-      c: () => Wi,
-      e: () => Ri
+  44369: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Yt,
+      e: () => Nt,
+      f: () => St
     });
-    const ei = 6e3;
+    const kt = 6e3;
 
-    function Ri(ii, ui) {
-      return [Math.floor(ii[0] / ui) * ui, Math.floor(ii[1] / ui) * ui, Math.floor(ii[2] / ui) * ui]
+    function St(tt, rt) {
+      return [Math.floor(tt[0] / rt) * rt, Math.floor(tt[1] / rt) * rt, Math.floor(tt[2] / rt) * rt]
     }
 
-    function Wi(ii) {
-      const ui = (null !== ii && void 0 !== ii ? ii : "").match(/-?\d+(?:\.\d+)?/g);
-      return ui && ui.length >= 3 ? [Number(ui[0]), Number(ui[1]), Number(ui[2])] : null
+    function Nt(tt) {
+      const rt = (null !== tt && void 0 !== tt ? tt : "").match(/-?\d+(?:\.\d+)?/g);
+      return rt && rt.length >= 3 ? [Number(rt[0]), Number(rt[1]), Number(rt[2])] : null
     }
 
-    function mi(ii, ui) {
-      return ii === ui ? String(ii) : `${ii}-${ui}`
+    function gt(tt, rt) {
+      return tt === rt ? String(tt) : `${tt}-${rt}`
     }
 
-    function li(ii, ui, Ui, ei) {
-      const Ri = [];
-      let Wi = new Map;
-      for (let mi = ii[2]; mi < ii[2] + ui; mi++) {
-        const li = new Map;
-        let Gi = ii[0];
-        for (; Gi < ii[0] + ui;) {
-          const Ri = ei(Gi, Ui, mi);
-          let Ii = Gi;
-          for (; Ii + 1 < ii[0] + ui && ei(Ii + 1, Ui, mi) === Ri;) Ii++;
-          if (null !== Ri) {
-            const ii = `${Gi} ${Ii} ${Ri}`,
-              ui = Wi.get(ii);
-            ui ? (ui.z1 = mi, Wi.delete(ii), li.set(ii, ui)) : li.set(ii, {
-              x0: Gi,
-              x1: Ii,
-              z0: mi,
-              z1: mi,
-              name: Ri
+    function Lt(tt, rt, Bt, kt) {
+      const St = [];
+      let Nt = new Map;
+      for (let gt = tt[2]; gt < tt[2] + rt; gt++) {
+        const Lt = new Map;
+        let Yt = tt[0];
+        for (; Yt < tt[0] + rt;) {
+          const St = kt(Yt, Bt, gt);
+          let Dt = Yt;
+          for (; Dt + 1 < tt[0] + rt && kt(Dt + 1, Bt, gt) === St;) Dt++;
+          if (null !== St) {
+            const tt = `${Yt} ${Dt} ${St}`,
+              rt = Nt.get(tt);
+            rt ? (rt.z1 = gt, Nt.delete(tt), Lt.set(tt, rt)) : Lt.set(tt, {
+              x0: Yt,
+              x1: Dt,
+              z0: gt,
+              z1: gt,
+              name: St
             })
           }
-          Gi = Ii + 1
+          Yt = Dt + 1
         }
-        Ri.push(...Wi.values()), Wi = li
+        St.push(...Nt.values()), Nt = Lt
       }
-      return Ri.push(...Wi.values()), Ri.sort(((ii, ui) => ii.z0 - ui.z0 || ii.x0 - ui.x0)).map((ii => `x${mi(ii.x0,ii.x1)} z${mi(ii.z0,ii.z1)} ${ii.name}`))
+      return St.push(...Nt.values()), St.sort(((tt, rt) => tt.z0 - rt.z0 || tt.x0 - rt.x0)).map((tt => `x${gt(tt.x0,tt.x1)} z${gt(tt.z0,tt.z1)} ${tt.name}`))
     }
 
-    function Gi(ii, ui, Ui, Ri) {
-      let Wi = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ei;
-      const Gi = [ii[0] + ui - 1, ii[1] + ui - 1, ii[2] + ui - 1],
-        Ii = null !== Ri && Ri.every(((ui, Ui) => Math.floor(ui) >= ii[Ui] && Math.floor(ui) <= Gi[Ui])),
-        vi = [`The chunk from ${ii.join(" ")} to ${Gi.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== Ri && vi.push(`The player's feet are at ${Ri.map(Math.floor).join(" ")}, ${Ii?"in this chunk":"outside this chunk"}.`);
-      const Si = [];
-      for (let ei = ii[1]; ei <= Gi[1]; ei++) {
-        const Ri = li(ii, ui, ei, Ui).join("; "),
-          Wi = Si[Si.length - 1];
-        (null === Wi || void 0 === Wi ? void 0 : Wi.boxes) === Ri ? Wi.to = ei : Si.push({
-          from: ei,
-          to: ei,
-          boxes: Ri
+    function Yt(tt, rt, Bt, St) {
+      let Nt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kt;
+      const Yt = [tt[0] + rt - 1, tt[1] + rt - 1, tt[2] + rt - 1],
+        Dt = null !== St && St.every(((rt, Bt) => Math.floor(rt) >= tt[Bt] && Math.floor(rt) <= Yt[Bt])),
+        dt = [`The chunk from ${tt.join(" ")} to ${Yt.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== St && dt.push(`The player's feet are at ${St.map(Math.floor).join(" ")}, ${Dt?"in this chunk":"outside this chunk"}.`);
+      const xt = [];
+      for (let kt = tt[1]; kt <= Yt[1]; kt++) {
+        const St = Lt(tt, rt, kt, Bt).join("; "),
+          Nt = xt[xt.length - 1];
+        (null === Nt || void 0 === Nt ? void 0 : Nt.boxes) === St ? Nt.to = kt : xt.push({
+          from: kt,
+          to: kt,
+          boxes: St
         })
       }
-      const Pi = Si.filter((ii => "" !== ii.boxes));
-      0 === Pi.length && vi.push("It is all air.");
-      let Di = vi.join("\n").length;
-      for (const ei of Pi) {
-        const ii = `y${mi(ei.from,ei.to)}: ${ei.boxes}`;
-        if (Di += ii.length + 1, Di > Wi) {
-          vi.push(`Cut short: the layers from y${ei.from} up aren't shown, as there are too many blocks.`);
+      const nt = xt.filter((tt => "" !== tt.boxes));
+      0 === nt.length && dt.push("It is all air.");
+      let Ut = dt.join("\n").length;
+      for (const kt of nt) {
+        const tt = `y${gt(kt.from,kt.to)}: ${kt.boxes}`;
+        if (Ut += tt.length + 1, Ut > Nt) {
+          dt.push(`Cut short: the layers from y${kt.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        vi.push(ii)
+        dt.push(tt)
       }
-      return vi.join("\n")
+      return dt.join("\n")
     }
   },
-  13291: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri
+  13192: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => St
     });
-    var ei = Ui(22);
+    var kt = Bt(13);
 
-    function Ri() {
-      return !ei.c.get("isTouchScreen") && null !== document.pointerLockElement
+    function St() {
+      return !kt.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  42631: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      e: () => Wi,
-      g: () => Ri
+  42726: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => gt,
+      d: () => Nt,
+      e: () => St
     });
-    const ei = [.25, .5, 1, 2, 4, 8, 16];
+    const kt = [.25, .5, 1, 2, 4, 8, 16];
 
-    function Ri(ii, ui) {
-      const Ui = ei;
-      let Ri = Ui.indexOf(ii);
-      return -1 === Ri && (Ri = Ui.findIndex((ui => ui >= ii)), -1 === Ri && (Ri = Ui.length - 1)), "up" === ui ? Ui[Math.min(Ri + 1, Ui.length - 1)] : Ui[Math.max(Ri - 1, 0)]
+    function St(tt, rt) {
+      const Bt = kt;
+      let St = Bt.indexOf(tt);
+      return -1 === St && (St = Bt.findIndex((rt => rt >= tt)), -1 === St && (St = Bt.length - 1)), "up" === rt ? Bt[Math.min(St + 1, Bt.length - 1)] : Bt[Math.max(St - 1, 0)]
     }
 
-    function Wi(ii) {
-      return ii <= ei[0]
+    function Nt(tt) {
+      return tt <= kt[0]
     }
 
-    function mi(ii) {
-      return ii >= ei[ei.length - 1]
+    function gt(tt) {
+      return tt >= kt[kt.length - 1]
     }
   },
-  13197: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li,
-      e: () => Wi,
-      f: () => mi,
-      j: () => Gi
+  13083: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Lt,
+      f: () => Nt,
+      h: () => gt,
+      i: () => Yt
     });
-    var ei = Ui(2633);
+    var kt = Bt(2600);
 
-    function Ri() {
-      var ii, ui;
-      return null !== (ii = null === (ui = ei.e.get("_spectatorHud")) || void 0 === ui ? void 0 : ui.watchingId) && void 0 !== ii ? ii : null
+    function St() {
+      var tt, rt;
+      return null !== (tt = null === (rt = kt.c.get("_spectatorHud")) || void 0 === rt ? void 0 : rt.watchingId) && void 0 !== tt ? tt : null
     }
 
-    function Wi() {
-      return null !== Ri()
+    function Nt() {
+      return null !== St()
     }
 
-    function mi(ii) {
+    function gt(tt) {
       return function() {
-        Wi() || ii(...arguments)
+        Nt() || tt(...arguments)
       }
     }
 
-    function li(ii, ui) {
-      if (null === ii || void 0 === ii) return !1;
-      const Ui = Ri();
-      return null === Ui ? ui(ii) : `${ii}` === `${Ui}`
+    function Lt(tt, rt) {
+      if (null === tt || void 0 === tt) return !1;
+      const Bt = St();
+      return null === Bt ? rt(tt) : `${tt}` === `${Bt}`
     }
 
-    function Gi(ii) {
-      let ui = Ri();
-      return ei.e.subscribe("_spectatorHud", (() => {
-        const Ui = Ri();
-        Ui !== ui && (ui = Ui, ii(Ui))
+    function Yt(tt) {
+      let rt = St();
+      return kt.c.subscribe("_spectatorHud", (() => {
+        const Bt = St();
+        Bt !== rt && (rt = Bt, tt(Bt))
       }))
     }
   },
-  41748: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      g: () => mi
+  41799: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt,
+      d: () => gt
     });
-    var ei = Ui(6602);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(6444);
+    let St = null,
+      Nt = null;
 
-    function mi() {
-      return Wi ??= Ui.e(304).then((() => Ui(41578))).then((ii => {
+    function gt() {
+      return Nt ??= Bt.e(304).then((() => Bt(41632))).then((tt => {
         let {
-          ITEM_SPRITES: ui,
-          ITEM_SPRITES_WITHOUT_FILE: Ui,
-          ITEM_FILES_WITHOUT_SPRITE: Wi
-        } = ii;
-        Ri = function(ii, ui, Ui) {
-          const Ri = new Set,
-            Wi = (0, ei.v)(ui);
-          let mi = 0;
-          for (const [ei, li] of ii.entries()) ei === Wi[mi] ? mi++ : Ri.add(li);
-          if ("" !== Ui)
-            for (const li of Ui.split(ei.r)) Ri.add(li);
-          return Ri
-        }(ui.split(ei.r), Ui, Wi)
-      }), (ii => {
-        throw Wi = null, ii
-      })), Wi
+          ITEM_SPRITES: rt,
+          ITEM_SPRITES_WITHOUT_FILE: Bt,
+          ITEM_FILES_WITHOUT_SPRITE: Nt
+        } = tt;
+        St = function(tt, rt, Bt) {
+          const St = new Set,
+            Nt = (0, kt.z)(rt);
+          let gt = 0;
+          for (const [kt, Lt] of tt.entries()) kt === Nt[gt] ? gt++ : St.add(Lt);
+          if ("" !== Bt)
+            for (const Lt of Bt.split(kt.t)) St.add(Lt);
+          return St
+        }(rt.split(kt.t), Bt, Nt)
+      }), (tt => {
+        throw Nt = null, tt
+      })), Nt
     }
 
-    function li(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = Ri) || void 0 === Ui ? void 0 : Ui.has(ii)) && void 0 !== ui && ui
+    function Lt(tt) {
+      var rt, Bt;
+      return null !== (rt = null === (Bt = St) || void 0 === Bt ? void 0 : Bt.has(tt)) && void 0 !== rt && rt
     }
   },
-  8095: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => si,
-      g: () => zi
+  8070: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Xt,
+      i: () => ft
     });
-    var ei = Ui(1737),
-      Ri = Ui(31);
-    var Wi = Ui(171);
-    var mi = Ui(458);
-    var li = Ui(4500),
-      Gi = Ui(8104),
-      Ii = Ui(8131),
-      vi = Ui(7912);
-    class Si {
-      constructor(ii, ui, Ui, ei, Ri, Wi) {
-        this.id = ii, this.type = ui, this.parameters = Ui, this.tearDownNotification = ei, this.onDonePromise = Ri, this.resolveRequest = Wi
+    var kt = Bt(1730),
+      St = Bt(19);
+    var Nt = Bt(155);
+    var gt = Bt(467);
+    var Lt = Bt(4381),
+      Yt = Bt(8079),
+      Dt = Bt(8100),
+      dt = Bt(7870);
+    class xt {
+      constructor(tt, rt, Bt, kt, St, Nt) {
+        this.id = tt, this.type = rt, this.parameters = Bt, this.tearDownNotification = kt, this.onDonePromise = St, this.resolveRequest = Nt
       }
     }
-    const Pi = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class Di {
-      constructor(ii, ui, Ui, ei, Ri, Wi) {
-        this.id = ii, this.type = ui, this.parameters = Ui, this.resolveRequest = ei, this.onDonePromise = Ri, this.tearDownNotification = Wi, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const mi = zi[ui];
-        if (!mi) throw console.error(`No QTE implementation registered for type: ${ui}`), new Error(`No QTE implementation registered for type: ${ui}`);
-        this.implementation = new mi(Ui, (ii => {
-          this.isCompleted = !0, this.resolveRequest(ii)
+    const nt = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Ut {
+      constructor(tt, rt, Bt, kt, St, Nt) {
+        this.id = tt, this.type = rt, this.parameters = Bt, this.resolveRequest = kt, this.onDonePromise = St, this.tearDownNotification = Nt, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const gt = ft[rt];
+        if (!gt) throw console.error(`No QTE implementation registered for type: ${rt}`), new Error(`No QTE implementation registered for type: ${rt}`);
+        this.implementation = new gt(Bt, (tt => {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = Ri.h.subscribe("QTEMouseState", (ii => {
+        this.mouseSub = St.g.subscribe("QTEMouseState", (tt => {
           let {
-            isDown: ui
-          } = ii;
-          this.isCompleted || this.implementation.handleMouseInput(ui)
-        })), this.stopInputActions = (0, Ii.f)((ii => {
-          this.isCompleted || !Pi.has(ii.action) && !(0, Ii.c)(ii) || this.implementation.handleMouseInput(ii.down)
-        })), this.tickSub = Ri.h.subscribe("noaTick", (ii => {
+            isDown: rt
+          } = tt;
+          this.isCompleted || this.implementation.handleMouseInput(rt)
+        })), this.stopInputActions = (0, Dt.g)((tt => {
+          this.isCompleted || !nt.has(tt.action) && !(0, Dt.f)(tt) || this.implementation.handleMouseInput(tt.down)
+        })), this.tickSub = St.g.subscribe("noaTick", (tt => {
           if (this.isCompleted) return;
-          const ui = ii / 1e3;
-          this.implementation.handleTick(ui)
-        })), this.stopShellTicks = (0, Gi.A)((() => {
-          this.isCompleted || this.implementation.handleTick(li.r / 1e3)
+          const rt = tt / 1e3;
+          this.implementation.handleTick(rt)
+        })), this.stopShellTicks = (0, Yt.u)((() => {
+          this.isCompleted || this.implementation.handleTick(Lt.n / 1e3)
         }))
       }
       cleanup() {
-        var ii, ui;
-        this.mouseSub && (Ri.h.unsubscribe(this.mouseSub), this.mouseSub = null), null === (ii = this.stopInputActions) || void 0 === ii || ii.call(this), this.stopInputActions = null, null === (ui = this.stopShellTicks) || void 0 === ui || ui.call(this), this.stopShellTicks = null, this.tickSub && (Ri.h.unsubscribe(this.tickSub), this.tickSub = null)
+        var tt, rt;
+        this.mouseSub && (St.g.unsubscribe(this.mouseSub), this.mouseSub = null), null === (tt = this.stopInputActions) || void 0 === tt || tt.call(this), this.stopInputActions = null, null === (rt = this.stopShellTicks) || void 0 === rt || rt.call(this), this.stopShellTicks = null, this.tickSub && (St.g.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -243,28 +243,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const Zi = new ei.b,
-      Xi = new Map;
-    let Qi = null;
-    const zi = {
+    const Mt = new kt.c,
+      it = new Map;
+    let Wt = null;
+    const ft = {
       progressBar: class {
-        constructor(ii, ui, Ui) {
-          var ei, Ri, Wi, mi;
-          this.resolveRequest = ui, this.tearDownNotification = Ui, this.progress = 0, this.NW = void 0, this.yW = void 0, this.KW = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const li = ii;
-          this.NW = null !== (ei = li.NW) && void 0 !== ei ? ei : .075, this.yW = null !== (Ri = li.yW) && void 0 !== Ri ? Ri : 1, this.progress = null !== (Wi = li.fW) && void 0 !== Wi ? Wi : 30, this.KW = null !== (mi = li.KW) && void 0 !== mi && mi, this.parameters = li
+        constructor(tt, rt, Bt) {
+          var kt, St, Nt, gt;
+          this.resolveRequest = rt, this.tearDownNotification = Bt, this.progress = 0, this.zN = void 0, this.lN = void 0, this.oN = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const Lt = tt;
+          this.zN = null !== (kt = Lt.zN) && void 0 !== kt ? kt : .075, this.lN = null !== (St = Lt.lN) && void 0 !== St ? St : 1, this.progress = null !== (Nt = Lt.qN) && void 0 !== Nt ? Nt : 30, this.oN = null !== (gt = Lt.oN) && void 0 !== gt && gt, this.parameters = Lt
         }
-        handleMouseInput(ii) {
-          ii && !this.isCompleted && (this.clickCount++, this.progress += this.yW, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(tt) {
+          tt && !this.isCompleted && (this.clickCount++, this.progress += this.lN, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.NW, this.KW && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.zN, this.oN && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(ii) {
-          this.isCompleted = !0, this.resolveRequest(ii)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return {
@@ -282,30 +282,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(ii, ui, Ui) {
-          var ei;
-          this.resolveRequest = ui, this.tearDownNotification = Ui, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = ii, this.timeWindowMs = null !== (ei = this.parameters.FW) && void 0 !== ei ? ei : 3e3, this.startTime = Date.now()
+        constructor(tt, rt, Bt) {
+          var kt;
+          this.resolveRequest = rt, this.tearDownNotification = Bt, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = tt, this.timeWindowMs = null !== (kt = this.parameters.vN) && void 0 !== kt ? kt : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(ii) {
-          if (!ii || this.isCompleted) return;
+        handleMouseInput(tt) {
+          if (!tt || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(ii) {
-          this.isCompleted = !0, this.resolveRequest(ii)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
-          const ii = Date.now() - this.startTime,
-            ui = Math.max(0, this.timeWindowMs - ii);
+          const tt = Date.now() - this.startTime,
+            rt = Math.max(0, this.timeWindowMs - tt);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: ui,
-              FW: this.timeWindowMs
+              timeRemaining: rt,
+              vN: this.timeWindowMs
             },
             isActive: !0
           }
@@ -315,49 +315,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(ii, ui, Ui) {
-          var ei;
-          this.resolveRequest = ui, this.tearDownNotification = Ui, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const Ri = ii;
+        constructor(tt, rt, Bt) {
+          var kt;
+          this.resolveRequest = rt, this.tearDownNotification = Bt, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const St = tt;
           this.parameters = {
-            ...Ri,
-            MW: Wi.c.clamp(Ri.MW, .05, 1)
-          }, this.progress = null !== (ei = Ri.fW) && void 0 !== ei ? ei : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...St,
+            tg: Nt.c.clamp(St.tg, .05, 1)
+          }, this.progress = null !== (kt = St.qN) && void 0 !== kt ? kt : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(ii) {
-          this.isMouseDown = ii
+        handleMouseInput(tt) {
+          this.isMouseDown = tt
         }
-        handleTick(ii) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(ii))
+        handleTick(tt) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(tt))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const ii = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += ii * this.parameters.bW * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const tt = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += tt * this.parameters.rg * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const ii = Wi.c.clamp(1 - .7 * this.parameters.JW, 0, 1.4);
-          return Math.floor(60 * ii + 40 * Math.random())
+          const tt = Nt.c.clamp(1 - .7 * this.parameters.Bg, 0, 1.4);
+          return Math.floor(60 * tt + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.wW : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = Wi.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const ii = this.parameters.MW / 2,
-            ui = ii,
-            Ui = 1 - ii;
-          this.catchZonePosition <= ui ? (this.catchZonePosition = ui, this.catchZoneVelocity = 0) : this.catchZonePosition >= Ui && (this.catchZonePosition = Ui, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.kg : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = Nt.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const tt = this.parameters.tg / 2,
+            rt = tt,
+            Bt = 1 - tt;
+          this.catchZonePosition <= rt ? (this.catchZonePosition = rt, this.catchZoneVelocity = 0) : this.catchZonePosition >= Bt && (this.catchZonePosition = Bt, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const ii = this.parameters.MW / 2;
-          return this.moverPosition >= this.catchZonePosition - ii && this.moverPosition <= this.catchZonePosition + ii
+          const tt = this.parameters.tg / 2;
+          return this.moverPosition >= this.catchZonePosition - tt && this.moverPosition <= this.catchZonePosition + tt
         }
-        updateProgress(ii) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.BW * ii : this.progress -= this.parameters.pW * ii, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.KW && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(tt) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.Sg * tt : this.progress -= this.parameters.Ng * tt, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.oN && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(ii) {
-          this.isCompleted = !0, this.resolveRequest(ii)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return {
@@ -365,7 +365,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              MW: this.parameters.MW,
+              tg: this.parameters.tg,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -378,38 +378,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(ii, ui, Ui) {
-          var ei, Ri, mi, li, Gi;
-          this.resolveRequest = ui, this.tearDownNotification = Ui, this.startTime = void 0, this.speed = void 0, this.im = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const Ii = ii;
+        constructor(tt, rt, Bt) {
+          var kt, St, gt, Lt, Yt;
+          this.resolveRequest = rt, this.tearDownNotification = Bt, this.startTime = void 0, this.speed = void 0, this.Lg = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const Dt = tt;
           this.parameters = {
-            ...Ii,
-            speed: null !== (ei = Ii.speed) && void 0 !== ei ? ei : .5,
-            im: Wi.c.clamp(Ii.im, .05, 1),
-            label: null !== (Ri = Ii.label) && void 0 !== Ri ? Ri : [{
+            ...Dt,
+            speed: null !== (kt = Dt.speed) && void 0 !== kt ? kt : .5,
+            Lg: Nt.c.clamp(Dt.Lg, .05, 1),
+            label: null !== (St = Dt.label) && void 0 !== St ? St : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (mi = Ii.icon) && void 0 !== mi ? mi : null,
-            scale: null !== (li = Ii.scale) && void 0 !== li ? li : 1,
-            rotation: null !== (Gi = Ii.rotation) && void 0 !== Gi ? Gi : 0
-          }, this.speed = this.parameters.speed, this.im = this.parameters.im, this.startTime = Date.now()
+            icon: null !== (gt = Dt.icon) && void 0 !== gt ? gt : null,
+            scale: null !== (Lt = Dt.scale) && void 0 !== Lt ? Lt : 1,
+            rotation: null !== (Yt = Dt.rotation) && void 0 !== Yt ? Yt : 0
+          }, this.speed = this.parameters.speed, this.Lg = this.parameters.Lg, this.startTime = Date.now()
         }
-        handleMouseInput(ii) {
-          if (ii) {
+        handleMouseInput(tt) {
+          if (tt) {
             this.updateMarkerPosition();
-            const ii = Math.abs(this.markerPosition - .5) <= this.im / 2;
-            this.complete(ii)
+            const tt = Math.abs(this.markerPosition - .5) <= this.Lg / 2;
+            this.complete(tt)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const ii = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = ii <= .5 ? 2 * ii : 2 - 2 * ii
+          const tt = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = tt <= .5 ? 2 * tt : 2 - 2 * tt
         }
-        complete(ii) {
-          this.isCompleted = !0, this.resolveRequest(ii)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -426,29 +426,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(ii, ui, Ui) {
-          this.resolveRequest = ui, this.tearDownNotification = Ui, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = ii, this.shrinkStartTime = Date.now()
+        constructor(tt, rt, Bt) {
+          this.resolveRequest = rt, this.tearDownNotification = Bt, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = tt, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(ii) {
-          if (!ii || this.isCompleted) return;
-          const ui = this.getOuterCircleProgress();
-          if (ui <= this.parameters.Wm && ui >= -this.parameters.Wm) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Um) return void this.complete(!0)
+        handleMouseInput(tt) {
+          if (!tt || this.isCompleted) return;
+          const rt = this.getOuterCircleProgress();
+          if (rt <= this.parameters.xg && rt >= -this.parameters.xg) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Dg) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, mi.C)(this.parameters.lm) && this.misses > this.parameters.lm ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, gt.D)(this.parameters.ng) && this.misses > this.parameters.ng ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.Wm && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.xg && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Rm
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.dg
         }
-        complete(ii) {
-          this.isCompleted = !0, this.resolveRequest(ii)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return {
@@ -457,7 +457,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              Um: this.parameters.Um,
+              Dg: this.parameters.Dg,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -470,61 +470,61 @@ export const modules = {
       }
     };
 
-    function Yi() {
-      (0, vi.g)(li.x.Qte, Qi ? li.x.Qte : 0), Qi ? Ri.h.dS("qteStateUpdated", Qi.getState()) : Ri.h.dS("qteStateUpdated", {
+    function Kt() {
+      (0, dt.g)(Lt.r.Qte, Wt ? Lt.r.Qte : 0), Wt ? St.g.Fx("qteStateUpdated", Wt.getState()) : St.g.Fx("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class di {
-      constructor(ii, ui) {
-        this.resultPromise = ii, this.tearDownQTE = ui
+    class Zt {
+      constructor(tt, rt) {
+        this.resultPromise = tt, this.tearDownQTE = rt
       }
-      static create(ii, ui, Ui) {
-        const ei = Promise.race([ii, ui]);
-        return new di(ei, Ui)
+      static create(tt, rt, Bt) {
+        const kt = Promise.race([tt, rt]);
+        return new Zt(kt, Bt)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class si {
-      static queueQTE(ii, ui, Ui) {
-        let ei, Ri;
-        const Wi = new Promise((ii => {
-            ei = ii
+    class Xt {
+      static queueQTE(tt, rt, Bt) {
+        let kt, St;
+        const Nt = new Promise((tt => {
+            kt = tt
           })),
-          mi = new Promise((ii => {
-            Ri = () => {
-              ii("qteTornDown")
+          gt = new Promise((tt => {
+            St = () => {
+              tt("qteTornDown")
             }
           })),
-          li = Promise.race([Wi, mi]).then((() => {})),
-          Gi = new Si(ii, ui, Ui, Ri, li, ei);
-        return Xi.set(ii, Gi), Zi.enqueue(Gi), Qi || this.processNextQTE(), di.create(Wi, mi, Ri)
+          Lt = Promise.race([Nt, gt]).then((() => {})),
+          Yt = new xt(tt, rt, Bt, St, Lt, kt);
+        return it.set(tt, Yt), Mt.enqueue(Yt), Wt || this.processNextQTE(), Zt.create(Nt, gt, St)
       }
       static async processNextQTE() {
-        if (Qi || Zi.isEmpty()) return void(Zi.isEmpty() && Qi && (Qi = null, Yi()));
-        const ii = await Zi.dequeue();
-        if (!Xi.has(ii.id)) return void await this.processNextQTE();
-        Xi.delete(ii.id);
-        const ui = new Di(ii.id, ii.type, ii.parameters, ii.resolveRequest, ii.onDonePromise, ii.tearDownNotification);
-        Qi = ui, Yi();
+        if (Wt || Mt.isEmpty()) return void(Mt.isEmpty() && Wt && (Wt = null, Kt()));
+        const tt = await Mt.dequeue();
+        if (!it.has(tt.id)) return void await this.processNextQTE();
+        it.delete(tt.id);
+        const rt = new Ut(tt.id, tt.type, tt.parameters, tt.resolveRequest, tt.onDonePromise, tt.tearDownNotification);
+        Wt = rt, Kt();
         try {
-          await ui.waitUntilDone()
-        } catch (Ui) {
-          console.error("Error while waiting for QTE to resolve:", Ui.stack)
+          await rt.waitUntilDone()
+        } catch (Bt) {
+          console.error("Error while waiting for QTE to resolve:", Bt.stack)
         }
-        Qi === ui && (Qi.cleanup(), Qi = null, Yi()), await this.processNextQTE()
+        Wt === rt && (Wt.cleanup(), Wt = null, Kt()), await this.processNextQTE()
       }
-      static cancelQTE(ii) {
-        if (Qi && Qi.id === ii) return Qi.tearDown(), Qi = null, Yi(), void this.processNextQTE();
-        const ui = Xi.get(ii);
-        ui && (Xi.delete(ii), ui.tearDownNotification())
+      static cancelQTE(tt) {
+        if (Wt && Wt.id === tt) return Wt.tearDown(), Wt = null, Kt(), void this.processNextQTE();
+        const rt = it.get(tt);
+        rt && (it.delete(tt), rt.tearDownNotification())
       }
       static getCurrentState() {
-        return Qi ? Qi.getState() : {
+        return Wt ? Wt.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -532,72 +532,72 @@ export const modules = {
         }
       }
       static reset() {
-        Qi && (Qi.tearDown(), Qi = null), Xi.forEach(((ii, ui) => {
-          this.cancelQTE(ui)
-        })), Zi.emptyQueue(), Xi.clear(), Yi()
+        Wt && (Wt.tearDown(), Wt = null), it.forEach(((tt, rt) => {
+          this.cancelQTE(rt)
+        })), Mt.emptyQueue(), it.clear(), Kt()
       }
     }
   },
-  13623: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi
+  13519: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Nt
     });
-    let ei = null,
-      Ri = null;
+    let kt = null,
+      St = null;
 
-    function Wi() {
-      return ei ??= Promise.all([Ui.e(307), Ui.e(1)]).then((() => Ui(44436))).then((ii => (Ri = ii, ii)), (ii => {
-        throw ei = null, ii
-      })), ei
+    function Nt() {
+      return kt ??= Promise.all([Bt.e(307), Bt.e(1)]).then((() => Bt(44480))).then((tt => (St = tt, tt)), (tt => {
+        throw kt = null, tt
+      })), kt
     }
   },
-  13180: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  13071: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St
     });
-    var ei = Ui(1529);
+    var kt = Bt(1512);
 
-    function Ri(ii, ui) {
-      var Ui, Ri;
+    function St(tt, rt) {
+      var Bt, St;
       try {
-        const Ui = (0, ei.c)();
-        if ("function" === typeof Ui) {
-          const ei = new Ui(ii, ui);
-          if (ei.type === ii) return ei
+        const Bt = (0, kt.c)();
+        if ("function" === typeof Bt) {
+          const kt = new Bt(tt, rt);
+          if (kt.type === tt) return kt
         }
       } catch {}
-      const Wi = document.createEvent("Event");
-      return Wi.initEvent(ii, null !== (Ui = null === ui || void 0 === ui ? void 0 : ui.bubbles) && void 0 !== Ui && Ui, null !== (Ri = null === ui || void 0 === ui ? void 0 : ui.cancelable) && void 0 !== Ri && Ri), Wi
+      const Nt = document.createEvent("Event");
+      return Nt.initEvent(tt, null !== (Bt = null === rt || void 0 === rt ? void 0 : rt.bubbles) && void 0 !== Bt && Bt, null !== (St = null === rt || void 0 === rt ? void 0 : rt.cancelable) && void 0 !== St && St), Nt
     }
   },
-  44272: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      attachPlayGameSources: () => ER,
-      playGameSources: () => HR
+  44347: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      attachPlayGameSources: () => aS,
+      playGameSources: () => pS
     });
-    var ei = Ui(2616),
-      Ri = Ui(42813),
-      Wi = Ui(8104),
-      mi = Ui(41913),
-      li = Ui(44255),
-      Gi = Ui(4547),
-      Ii = Ui(2633);
+    var kt = Bt(2571),
+      St = Bt(42907),
+      Nt = Bt(8079),
+      gt = Bt(41968),
+      Lt = Bt(44326),
+      Yt = Bt(4429),
+      Dt = Bt(2600);
 
-    function vi(ii) {
-      return (0, Gi.i)(Ii.e.get("_spectatorHud"), ii, Ii.e.get(ii))
+    function dt(tt) {
+      return (0, Yt.e)(Dt.c.get("_spectatorHud"), tt, Dt.c.get(tt))
     }
-    var Si = Ui(31),
-      Pi = Ui(2640);
-    const Di = (0, Pi.m)((function() {
-        var ii, ui, Ui, ei;
+    var xt = Bt(19),
+      nt = Bt(2610);
+    const Ut = (0, nt.n)((function() {
+        var tt, rt, Bt, kt;
         return {
-          health: null !== (ii = vi("_health")) && void 0 !== ii ? ii : null,
-          maxHealth: null !== (ui = vi("_totalMaxHealth")) && void 0 !== ui ? ui : null,
-          shield: null !== (Ui = vi("_shield")) && void 0 !== Ui ? Ui : null,
-          maxShield: null !== (ei = vi("maxShield")) && void 0 !== ei ? ei : null
+          health: null !== (tt = dt("_health")) && void 0 !== tt ? tt : null,
+          maxHealth: null !== (rt = dt("_totalMaxHealth")) && void 0 !== rt ? rt : null,
+          shield: null !== (Bt = dt("_shield")) && void 0 !== Bt ? Bt : null,
+          maxShield: null !== (kt = dt("maxShield")) && void 0 !== kt ? kt : null
         }
-      }), [], (0, Pi.k)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
-      Zi = [{
+      }), [], (0, nt.k)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
+      Mt = [{
         canFly: !1,
         flying: !1
       }, {
@@ -611,291 +611,291 @@ export const modules = {
         flying: !0
       }];
 
-    function Xi(ii, ui) {
-      return Zi[(ii ? 2 : 0) + (ui ? 1 : 0)]
+    function it(tt, rt) {
+      return Mt[(tt ? 2 : 0) + (rt ? 1 : 0)]
     }
-    const Qi = (0, Pi.m)((function() {
-      var ii;
-      return null !== (ii = vi("_aura")) && void 0 !== ii ? ii : null
-    }), [], (0, Pi.k)("_aura", "_spectatorHud"));
-    const zi = (0, Pi.d)("chatRemoved");
-    class Yi {
+    const Wt = (0, nt.n)((function() {
+      var tt;
+      return null !== (tt = dt("_aura")) && void 0 !== tt ? tt : null
+    }), [], (0, nt.k)("_aura", "_spectatorHud"));
+    const ft = (0, nt.e)("chatRemoved");
+    class Kt {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const Ui = this.shown;
-        return ii !== this.needed && (this.needed = ii, this.neededSince = ui, null === ii && (this.shown = null)), this.shown !== this.needed && ui - this.neededSince > 200 && (this.shown = this.needed), this.shown !== Ui
+      update(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const Bt = this.shown;
+        return tt !== this.needed && (this.needed = tt, this.neededSince = rt, null === tt && (this.shown = null)), this.shown !== this.needed && rt - this.neededSince > 200 && (this.shown = this.needed), this.shown !== Bt
       }
     }
 
-    function di(ii) {
+    function Zt(tt) {
       return [{
-        translationKey: `touchKeys:${ii}`
+        translationKey: `touchKeys:${tt}`
       }]
     }
-    const si = {
-      open: di("open"),
-      close: di("close"),
-      milk: di("milk"),
-      shear: di("shear"),
-      tame: di("tame"),
-      feed: di("feed"),
-      ride: di("ride")
+    const Xt = {
+      open: Zt("open"),
+      close: Zt("close"),
+      milk: Zt("milk"),
+      shear: Zt("shear"),
+      tame: Zt("tame"),
+      feed: Zt("feed"),
+      ride: Zt("ride")
     };
-    var Oi = Ui(8128),
-      ti = Ui(8120),
-      Ti = Ui(43952),
-      qi = Ui(43975),
-      gi = Ui(44279),
-      ri = Ui(43964);
-    (0, ri.l)(Oi.Dc.Chat, (ii => {
-      if (ii.payloadKind !== ti.Jc.Msgpack) return;
-      const ui = function(ii) {
-        if (null === ii || "object" !== typeof ii || !("content" in ii)) return null;
+    var Qt = Bt(8095),
+      wt = Bt(8087),
+      ht = Bt(44007),
+      Ot = Bt(44031),
+      jt = Bt(44349),
+      Pt = Bt(44019);
+    (0, Pt.h)(Qt.Pc.Chat, (tt => {
+      if (tt.payloadKind !== wt.oc.Msgpack) return;
+      const rt = function(tt) {
+        if (null === tt || "object" !== typeof tt || !("content" in tt)) return null;
         const {
-          chatMsgId: ui,
-          worldCodeLineId: Ui,
-          content: ei,
-          chatterEId: Ri,
-          chatterObjectsToReplay: Wi,
-          worldCodeOutput: mi
-        } = ii;
+          chatMsgId: rt,
+          worldCodeLineId: Bt,
+          content: kt,
+          chatterEId: St,
+          chatterObjectsToReplay: Nt,
+          worldCodeOutput: gt
+        } = tt;
         return {
-          serverChatMsgId: null !== ui && void 0 !== ui ? ui : void 0,
-          worldCodeLineId: null !== Ui && void 0 !== Ui ? Ui : void 0,
-          content: ei,
-          chatterEId: void 0 === Ri || null === Ri ? void 0 : String(Ri),
-          chatterObjectsToReplay: Wi,
-          worldCodeOutput: null !== mi && void 0 !== mi ? mi : void 0
+          serverChatMsgId: null !== rt && void 0 !== rt ? rt : void 0,
+          worldCodeLineId: null !== Bt && void 0 !== Bt ? Bt : void 0,
+          content: kt,
+          chatterEId: void 0 === St || null === St ? void 0 : String(St),
+          chatterObjectsToReplay: Nt,
+          worldCodeOutput: null !== gt && void 0 !== gt ? gt : void 0
         }
-      }((0, Ti.c)(ii.payload));
-      null !== ui && Si.h.dS("chat", ui, !0)
-    })), (0, ri.l)(Oi.Dc.ChatRemoved, (ii => {
-      if (ii.payloadKind === ti.Jc.Msgpack) {
+      }((0, ht.c)(tt.payload));
+      null !== rt && xt.g.Fx("chat", rt, !0)
+    })), (0, Pt.h)(Qt.Pc.ChatRemoved, (tt => {
+      if (tt.payloadKind === wt.oc.Msgpack) {
         const {
-          chatMsgId: ui
-        } = (0, Ti.c)(ii.payload);
-        Si.h.dS("chatRemoved", ui, !0)
+          chatMsgId: rt
+        } = (0, ht.c)(tt.payload);
+        xt.g.Fx("chatRemoved", rt, !0)
       }
     }));
-    const ki = {
-      chatReceived: (ji = function(ii) {
-        var ui, Ui, ei;
+    const ct = {
+      chatReceived: (bt = function(tt) {
+        var rt, Bt, kt;
         return {
-          id: ii,
-          name: null !== (ui = gi.f.getName(ii)) && void 0 !== ui ? ui : null,
-          local: (0, qi.f)() === ii,
-          profileEffect: null !== (Ui = null === (ei = (0, gi.i)(ii)) || void 0 === ei ? void 0 : ei.profileEffect) && void 0 !== Ui ? Ui : null
+          id: tt,
+          name: null !== (rt = jt.g.getName(tt)) && void 0 !== rt ? rt : null,
+          local: (0, Ot.e)() === tt,
+          profileEffect: null !== (Bt = null === (kt = (0, jt.j)(tt)) || void 0 === kt ? void 0 : kt.profileEffect) && void 0 !== Bt ? Bt : null
         }
       }, {
-        watch: ii => (0, Si.k)("chat", (ui => {
+        watch: tt => (0, xt.j)("chat", (rt => {
           let {
-            serverChatMsgId: Ui,
-            worldCodeLineId: ei,
-            content: Ri,
-            chatterEId: Wi,
-            chatterObjectsToReplay: mi,
-            worldCodeOutput: li
-          } = ui;
-          null !== li && void 0 !== li && li.consoleOnly || ii({
-            serverChatMsgId: null !== Ui && void 0 !== Ui ? Ui : null,
-            worldCodeLineId: null !== ei && void 0 !== ei ? ei : null,
-            content: Ri,
-            author: Wi ? ji(Wi) : null,
-            hiddenFromReplay: !0 === mi
+            serverChatMsgId: Bt,
+            worldCodeLineId: kt,
+            content: St,
+            chatterEId: Nt,
+            chatterObjectsToReplay: gt,
+            worldCodeOutput: Lt
+          } = rt;
+          null !== Lt && void 0 !== Lt && Lt.consoleOnly || tt({
+            serverChatMsgId: null !== Bt && void 0 !== Bt ? Bt : null,
+            worldCodeLineId: null !== kt && void 0 !== kt ? kt : null,
+            content: St,
+            author: Nt ? bt(Nt) : null,
+            hiddenFromReplay: !0 === gt
           })
         }))
       }),
-      chatRemoved: zi
+      chatRemoved: ft
     };
-    var ji;
-    const ni = {
-      sendChatMessage(ii) {
-        var ui, Ui;
+    var bt;
+    const mt = {
+      sendChatMessage(tt) {
+        var rt, Bt;
         let {
-          Bv: ei,
-          channelName: Ri
-        } = ii;
-        return null !== (ui = null === (Ui = (0, mi.k)()) || void 0 === Ui ? void 0 : Ui.clientApi.sendChat(ei, Ri)) && void 0 !== ui && ui
+          Lx: kt,
+          channelName: St
+        } = tt;
+        return null !== (rt = null === (Bt = (0, gt.l)()) || void 0 === Bt ? void 0 : Bt.clientApi.sendChat(kt, St)) && void 0 !== rt && rt
       }
     };
-    var Vi = Ui(914),
-      Hi = Ui(43919),
-      Ei = Ui(2573);
-    const fi = [0, 0, 0],
-      Ni = {
-        codeBlockClickable(ii) {
-          var ui;
-          const Ui = (0, mi.k)();
-          if (null === Ui || void 0 === Ui || !Ui.isSessionLive) return !1;
-          const ei = Ui.api;
-          if (0 !== (Hi.v.playerFlags(ei.apiView, 0) & Hi.yd.Crouching)) return !1;
-          const Ri = ei.queries.directorEntity(ei.localId) >= Hi.Ab.BYTES ? ei.memoryData(ei.scratch(), Hi.Ab.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === Ri) return !1;
-          for (let Wi = 0; Wi < 3; Wi++) fi[Wi] = Hi.Ab.feet(Ri, 0, Wi);
-          return fi[1] += Hi.Ab.eyeHeight(Ri, 0),
-            function(ii, ui, Ui) {
-              return (0, Ei.m)(ii, ui) < Ui
-            }(fi, ii, null !== (ui = Ii.e.get("blockReach")) && void 0 !== ui ? ui : Vi.e.xD)
+    var yt = Bt(931),
+      Ft = Bt(43977),
+      pt = Bt(2525);
+    const st = [0, 0, 0],
+      Ct = {
+        codeBlockClickable(tt) {
+          var rt;
+          const Bt = (0, gt.l)();
+          if (null === Bt || void 0 === Bt || !Bt.isSessionLive) return !1;
+          const kt = Bt.api;
+          if (0 !== (Ft.u.playerFlags(kt.apiView, 0) & Ft.Hd.Crouching)) return !1;
+          const St = kt.queries.directorEntity(kt.localId) >= Ft.sb.BYTES ? kt.memoryData(kt.scratch(), Ft.sb.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === St) return !1;
+          for (let Nt = 0; Nt < 3; Nt++) st[Nt] = Ft.sb.feet(St, 0, Nt);
+          return st[1] += Ft.sb.eyeHeight(St, 0),
+            function(tt, rt, Bt) {
+              return (0, pt.l)(tt, rt) < Bt
+            }(st, tt, null !== (rt = Dt.c.get("blockReach")) && void 0 !== rt ? rt : yt.h.YM)
         }
       },
-      yi = {
-        clickCodeBlock(ii) {
-          var ui;
-          null === (ui = (0, mi.k)()) || void 0 === ui || ui.clickCodeBlock(ii)
+      Vt = {
+        clickCodeBlock(tt) {
+          var rt;
+          null === (rt = (0, gt.l)()) || void 0 === rt || rt.clickCodeBlock(tt)
         }
       };
-    var Ki = Ui(43935),
-      ci = Ui(44288),
-      oi = Ui(162);
-    const Fi = ["description", "label"];
-    var xi = Ui(8095),
-      ai = Ui(43943),
-      Ai = Ui(43931),
-      Mi = Ui(43950);
+    var Tt = Bt(43988),
+      ut = Bt(44352),
+      Jt = Bt(153);
+    const At = ["description", "label"];
+    var qt = Bt(8070),
+      zt = Bt(44e3),
+      lt = Bt(43985),
+      ot = Bt(44005);
 
-    function bi(ii) {
-      if (null === ii) return null;
-      const ui = [];
-      for (const Ui of ii) {
-        const ii = Object.keys(Ui)[0];
-        if ("Te" === ii) {
+    function et(tt) {
+      if (null === tt) return null;
+      const rt = [];
+      for (const Bt of tt) {
+        const tt = Object.keys(Bt)[0];
+        if ("ck" === tt) {
           const {
-            str: ii,
-            style: ei,
-            clickableUrl: Ri
-          } = Ui.Te, Wi = Object.keys(ii)[0], mi = ii[Wi];
-          "string" !== Wi && "styledEntityName" !== Wi && "styledTranslatedText" !== Wi || ui.push({
-            str: mi,
-            style: ei,
-            clickableUrl: Ri
+            str: tt,
+            style: kt,
+            clickableUrl: St
+          } = Bt.ck, Nt = Object.keys(tt)[0], gt = tt[Nt];
+          "string" !== Nt && "styledEntityName" !== Nt && "styledTranslatedText" !== Nt || rt.push({
+            str: gt,
+            style: kt,
+            clickableUrl: St
           })
-        } else ui.push(Ui[ii])
+        } else rt.push(Bt[tt])
       }
-      return ui
+      return rt
     }
-    const Ji = {
-      screenPos(ii) {
-        var ui, Ui;
-        return null !== (ui = null === (Ui = (0, mi.k)()) || void 0 === Ui ? void 0 : Ui.renderFrame.projectWorldPosToScreenPos(ii)) && void 0 !== ui ? ui : {
+    const Ht = {
+      screenPos(tt) {
+        var rt, Bt;
+        return null !== (rt = null === (Bt = (0, gt.l)()) || void 0 === Bt ? void 0 : Bt.renderFrame.projectWorldPosToScreenPos(tt)) && void 0 !== rt ? rt : {
           x: 0,
           y: 0
         }
       }
     };
-    let wi = !1;
+    let vt = !1;
 
-    function Bi() {
-      wi || (wi = !0, (0, ri.l)(Oi.Dc.ProgressBarUpdate, (ii => {
-        const ui = (0, Mi.l)(ii);
-        (0, Mi.e)(ui) && Si.h.dS("progressBarUpdate", ui, !0)
-      })), (0, ri.l)(ai.u, (ii => {
-        const ui = (0, Mi.h)(ai.u, ii);
-        ui && Si.h.dS("middleScreenBarInitiate", {
-          duration: ui.dR,
-          sR: ui.sR,
-          horizBarRemOffset: ui.tR
+    function It() {
+      vt || (vt = !0, (0, Pt.h)(Qt.Pc.ProgressBarUpdate, (tt => {
+        const rt = (0, ot.f)(tt);
+        (0, ot.c)(rt) && xt.g.Fx("progressBarUpdate", rt, !0)
+      })), (0, Pt.h)(zt.A, (tt => {
+        const rt = (0, ot.e)(zt.A, tt);
+        rt && xt.g.Fx("middleScreenBarInitiate", {
+          duration: rt.QS,
+          wS: rt.wS,
+          horizBarRemOffset: rt.hS
         }, !0)
-      })), (0, ri.l)(Oi.Dc.RemoveMiddleScreenBar, (() => {
-        Si.h.dS("middleScreenBarRemove")
-      })), (0, ri.l)(ai.ab, (ii => {
-        const ui = (0, Mi.h)(ai.ab, ii);
-        if (ui) {
-          var Ui;
-          const ii = ui.Mu ? null === (Ui = (0, mi.k)()) || void 0 === Ui ? void 0 : Ui.renderFrame.projectDirectionToScreenPos(ui.Mu) : void 0;
-          Si.h.dS("sendHitmarker", {
-            kR: ui.kR,
-            screenPos: ii
+      })), (0, Pt.h)(Qt.Pc.RemoveMiddleScreenBar, (() => {
+        xt.g.Fx("middleScreenBarRemove")
+      })), (0, Pt.h)(zt.fb, (tt => {
+        const rt = (0, ot.e)(zt.fb, tt);
+        if (rt) {
+          var Bt;
+          const tt = rt.Rr ? null === (Bt = (0, gt.l)()) || void 0 === Bt ? void 0 : Bt.renderFrame.projectDirectionToScreenPos(rt.Rr) : void 0;
+          xt.g.Fx("sendHitmarker", {
+            mS: rt.mS,
+            screenPos: tt
           }, !0)
         }
-      })), (0, ri.l)(ai.fb, (ii => {
-        const ui = (0, Mi.h)(ai.fb, ii);
-        if (ui) {
+      })), (0, Pt.h)(zt.nb, (tt => {
+        const rt = (0, ot.e)(zt.nb, tt);
+        if (rt) {
           const {
-            id: ii,
-            position: Ui,
-            style: ei,
-            te: Ri,
-            ge: Wi
-          } = ui;
-          Si.h.dS("setDirectionArrow", {
-            id: ii,
-            position: Ui,
-            style: ei,
-            text: bi(Ri),
-            ge: Wi
+            id: tt,
+            position: Bt,
+            style: kt,
+            Pk: St,
+            yk: Nt
+          } = rt;
+          xt.g.Fx("setDirectionArrow", {
+            id: tt,
+            position: Bt,
+            style: kt,
+            text: et(St),
+            yk: Nt
           }, !0)
         }
-      })), (0, ri.l)(ai.d, (ii => {
-        const ui = (0, Mi.h)(ai.d, ii);
-        ui && Si.h.dS("clearDirectionArrow", {
-          id: ui.id
+      })), (0, Pt.h)(zt.i, (tt => {
+        const rt = (0, ot.e)(zt.i, tt);
+        rt && xt.g.Fx("clearDirectionArrow", {
+          id: rt.id
         }, !0)
-      })), (0, ri.l)(ai.q, (ii => {
-        const ui = (0, Mi.h)(ai.q, ii);
-        ui && Si.h.dS("flyingMiddleMessage", {
-          content: bi(ui.HR),
-          ER: ui.ER,
-          fR: ui.fR
+      })), (0, Pt.h)(zt.s, (tt => {
+        const rt = (0, ot.e)(zt.s, tt);
+        rt && xt.g.Fx("flyingMiddleMessage", {
+          content: et(rt.aS),
+          sS: rt.sS,
+          CS: rt.CS
         }, !0)
-      })), (0, ri.l)(Oi.Dc.WorldVariation, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ("string" === typeof ui) {
-          const ii = ui === oi.h ? null : {
-            message: `Currently loaded as variation: ${ui}`,
+      })), (0, Pt.h)(Qt.Pc.WorldVariation, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ("string" === typeof rt) {
+          const tt = rt === Jt.f ? null : {
+            message: `Currently loaded as variation: ${rt}`,
             type: "Warning"
           };
-          Si.h.dS("showPermanentBottomMessage", ii, !0)
+          xt.g.Fx("showPermanentBottomMessage", tt, !0)
         }
-      })), (0, ri.l)(ai.G, (ii => {
-        const ui = (0, Mi.h)(ai.G, ii);
-        ui && function(ii, ui) {
+      })), (0, Pt.h)(zt.L, (tt => {
+        const rt = (0, ot.e)(zt.L, tt);
+        rt && function(tt, rt) {
           const {
-            type: Ui,
-            params: ei
-          } = function(ii) {
-            const ui = ii.type;
+            type: Bt,
+            params: kt
+          } = function(tt) {
+            const rt = tt.type;
             return {
-              type: ui,
-              params: ii[ui]
+              type: rt,
+              params: tt[rt]
             }
-          }(ui), Ri = {
-            ...ei
+          }(rt), St = {
+            ...kt
           };
-          for (const Wi of Fi) Ri[Wi] && (Ri[Wi] = bi(Ri[Wi]));
-          xi.c.queueQTE(ii, Ui, Ri).getResult().then((ui => {
-            var Ui;
-            "boolean" === typeof ui && (null === (Ui = (0, mi.k)()) || void 0 === Ui || Ui.send(Ai.e.QteResponse, {
-              qteId: ii,
-              qteResponse: ui
+          for (const Nt of At) St[Nt] && (St[Nt] = et(St[Nt]));
+          qt.e.queueQTE(tt, Bt, St).getResult().then((rt => {
+            var Bt;
+            "boolean" === typeof rt && (null === (Bt = (0, gt.l)()) || void 0 === Bt || Bt.send(lt.e.QteResponse, {
+              qteId: tt,
+              qteResponse: rt
             }))
           }))
-        }(ui.id, ui.nW)
-      })), (0, ri.l)(ai.W, (ii => {
-        const ui = (0, Mi.h)(ai.W, ii);
-        "number" === typeof ui && xi.c.cancelQTE(ui)
-      })), (0, ri.f)((() => {
-        xi.c.reset()
-      })), (0, ri.j)((() => {
-        xi.c.reset()
-      })), (0, ri.l)(Oi.Dc.EditItemCraftingRecipes, (ii => {
-        const ui = (0, Mi.l)(ii);
-        (0, Mi.e)(ui) && Si.h.dS("craftingRecipesEdited", {
-          itemName: ui.craftingRecipeItemName,
-          recipesForItem: ui.recipesForItem
+        }(rt.id, rt.VN)
+      })), (0, Pt.h)(zt.bb, (tt => {
+        const rt = (0, ot.e)(zt.bb, tt);
+        "number" === typeof rt && qt.e.cancelQTE(rt)
+      })), (0, Pt.c)((() => {
+        qt.e.reset()
+      })), (0, Pt.e)((() => {
+        qt.e.reset()
+      })), (0, Pt.h)(Qt.Pc.EditItemCraftingRecipes, (tt => {
+        const rt = (0, ot.f)(tt);
+        (0, ot.c)(rt) && xt.g.Fx("craftingRecipesEdited", {
+          itemName: rt.craftingRecipeItemName,
+          recipesForItem: rt.recipesForItem
         })
-      })), (0, ri.l)(ai.S, (ii => {
-        const ui = (0, Mi.h)(ai.S, ii);
-        ui && Si.h.dS("craftingRecipesEdited", {
-          itemName: ui.Gm,
+      })), (0, Pt.h)(zt._, (tt => {
+        const rt = (0, ot.e)(zt._, tt);
+        rt && xt.g.Fx("craftingRecipesEdited", {
+          itemName: rt.Ug,
           recipesForItem: []
         })
       })))
     }
-    var Li = Ui(22);
-    const Ci = [{
+    var Gt = Bt(13);
+    const Rt = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -909,1919 +909,1919 @@ export const modules = {
       movesFly: !0
     }];
 
-    function iu(ii) {
-      return Hi.v.playerFlags(ii.api.apiView, 0)
+    function Et(tt) {
+      return Ft.u.playerFlags(tt.api.apiView, 0)
     }
-    const uu = {
-        freeCamera: (0, qi.c)((ii => () => {
-          const ui = ii.isSessionLive && 0 !== (iu(ii) & Hi.yd.FreeCamMoves),
-            Ui = ii.freeCameraAllowed() && null === Li.c.get("scriptedCameraFacing");
-          return Ci[(Ui ? 2 : 0) + (ui ? 1 : 0)]
-        }), Ci[0], (ii => (0, Wi.w)(ii)))
+    const tr = {
+        freeCamera: (0, Ot.d)((tt => () => {
+          const rt = tt.isSessionLive && 0 !== (Et(tt) & Ft.Hd.FreeCamMoves),
+            Bt = tt.freeCameraAllowed() && null === Gt.e.get("scriptedCameraFacing");
+          return Rt[(Bt ? 2 : 0) + (rt ? 1 : 0)]
+        }), Rt[0], (tt => (0, Nt.r)(tt)))
       },
-      Uu = {
-        setFreeCameraMovesFly: ii => {
-          var ui;
-          null === (ui = (0, mi.k)()) || void 0 === ui || ui.setFreeCameraMovesFly(ii)
+      rr = {
+        setFreeCameraMovesFly: tt => {
+          var rt;
+          null === (rt = (0, gt.l)()) || void 0 === rt || rt.setFreeCameraMovesFly(tt)
         }
       },
-      eu = {
+      Br = {
         freeCameraPos: () => {
-          const ii = (0, mi.k)();
-          return null !== ii && void 0 !== ii && ii.isSessionLive && ii.renderFrame.hasView && 0 !== (iu(ii) & Hi.yd.FreeCam) ? ii.renderFrame.cameraPosition : null
+          const tt = (0, gt.l)();
+          return null !== tt && void 0 !== tt && tt.isSessionLive && tt.renderFrame.hasView && 0 !== (Et(tt) & Ft.Hd.FreeCam) ? tt.renderFrame.cameraPosition : null
         }
       };
-    var Ru = Ui(2591);
-    let Wu = !1,
-      mu = !1;
+    var kr = Bt(2542);
+    let Sr = !1,
+      Nr = !1;
 
-    function lu() {
-      const ii = (0, mi.k)();
-      if (null === ii || void 0 === ii || !ii.isSessionLive) return void(Wu = !1);
-      const ui = 0 !== (Hi.v.playerFlags(ii.api.apiView, 0) & Hi.yd.FreeCam);
-      ui !== Wu && (Wu = ui, function(ii) {
-        var ui, Ui;
-        const ei = (0, Ru.m)(null !== (ui = null === (Ui = Ru.x.toggleFreeCam) || void 0 === Ui ? void 0 : Ui[0]) && void 0 !== ui ? ui : null);
-        Si.h.dS("showBottomMessage", {
-          message: `Free Camera ${ii?"Enabled":"Disabled"}${ei?` - Press ${ei} to toggle`:""}`,
+    function gr() {
+      const tt = (0, gt.l)();
+      if (null === tt || void 0 === tt || !tt.isSessionLive) return void(Sr = !1);
+      const rt = 0 !== (Ft.u.playerFlags(tt.api.apiView, 0) & Ft.Hd.FreeCam);
+      rt !== Sr && (Sr = rt, function(tt) {
+        var rt, Bt;
+        const kt = (0, kr.j)(null !== (rt = null === (Bt = kr.t.toggleFreeCam) || void 0 === Bt ? void 0 : Bt[0]) && void 0 !== rt ? rt : null);
+        xt.g.Fx("showBottomMessage", {
+          message: `Free Camera ${tt?"Enabled":"Disabled"}${kt?` - Press ${kt} to toggle`:""}`,
           timeoutLength: 2e3,
           type: "Warning"
         })
-      }(ui))
+      }(rt))
     }
-    var Gu = Ui(171),
-      Iu = Ui(9997);
-    var vu = Ui(44291),
-      Su = Ui(43973);
-    const Pu = {
+    var Lr = Bt(155),
+      Yr = Bt(9991);
+    var Dr = Bt(44356),
+      dr = Bt(44027);
+    const xr = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let Du = "off";
+    let nr = "off";
 
-    function Zu(ii) {
-      var ui;
-      return null === ii ? null : {
-        label: null !== (ui = (0, vu.e)(ii, "interactionPrompt")) && void 0 !== ui ? ui : null
+    function Ur(tt) {
+      var rt;
+      return null === tt ? null : {
+        label: null !== (rt = (0, Dr.e)(tt, "interactionPrompt")) && void 0 !== rt ? rt : null
       }
     }
-    const Xu = new Map([
-      [Hi.tc.Open, {
-        label: si.open
+    const Mr = new Map([
+      [Ft.wc.Open, {
+        label: Xt.open
       }],
-      [Hi.tc.Close, {
-        label: si.close
+      [Ft.wc.Close, {
+        label: Xt.close
       }],
-      [Hi.tc.Milk, {
-        label: si.milk
+      [Ft.wc.Milk, {
+        label: Xt.milk
       }],
-      [Hi.tc.Shear, {
-        label: si.shear
+      [Ft.wc.Shear, {
+        label: Xt.shear
       }],
-      [Hi.tc.Tame, {
-        label: si.tame
+      [Ft.wc.Tame, {
+        label: Xt.tame
       }],
-      [Hi.tc.Feed, {
-        label: si.feed
+      [Ft.wc.Feed, {
+        label: Xt.feed
       }],
-      [Hi.tc.Ride, {
-        label: si.ride
+      [Ft.wc.Ride, {
+        label: Xt.ride
       }]
     ]);
-    class Qu {
+    class ir {
       constructor() {
-        this.target = Pu, this.ov = Hi.Wc, this.optionName = null, this.pickaxe = new Yi
+        this.target = xr, this.Id = Ft.cd, this.optionName = null, this.pickaxe = new Kt
       }
-      read(ii) {
-        var ui;
-        const Ui = Hi.v.targetBlockId(ii.api.apiView, 0);
-        Ui !== this.ov && (this.ov = Ui, this.optionName = Ui === Hi.Wc ? null : `${ii.tables.getMetaInfo(Ui).rootName}CrosshairText`);
-        const ei = null === this.optionName ? null : null !== (ui = ii.tables.getClientOption(this.optionName)) && void 0 !== ui ? ui : null;
-        this.pickaxe.update(function(ii, ui) {
-          var Ui, ei, Ri;
-          if (0 === (Hi.v.playerFlags(ii.api.apiView, 0) & Hi.yd.Breaking) || ui === Hi.Wc || 0 === ui) return null;
+      read(tt) {
+        var rt;
+        const Bt = Ft.u.targetBlockId(tt.api.apiView, 0);
+        Bt !== this.Id && (this.Id = Bt, this.optionName = Bt === Ft.cd ? null : `${tt.tables.getMetaInfo(Bt).rootName}CrosshairText`);
+        const kt = null === this.optionName ? null : null !== (rt = tt.tables.getClientOption(this.optionName)) && void 0 !== rt ? rt : null;
+        this.pickaxe.update(function(tt, rt) {
+          var Bt, kt, St;
+          if (0 === (Ft.u.playerFlags(tt.api.apiView, 0) & Ft.Hd.Breaking) || rt === Ft.cd || 0 === rt) return null;
           const {
-            tables: Wi
-          } = ii;
-          if (!0 === Wi.getClientOption("creative")) return null;
-          const mi = Wi.nameOfId(ui),
-            li = null === (Ui = ii.items.held()) || void 0 === Ui ? void 0 : Ui.name,
-            Gi = null !== (ei = Wi.getItemStat(mi, "harvestLevel")) && void 0 !== ei ? ei : 0;
-          return (0, Gu.vc)({
-            blockHarvestType: Wi.getDefaultItemStat(mi, "harvestType"),
-            blockHarvestLevel: Wi.getDefaultItemStat(mi, "harvestLevel"),
-            harvestLevel: Gi,
-            heldToolType: void 0 === li ? void 0 : Wi.getDefaultItemStat(li, "harvests"),
-            heldToolLevel: void 0 === li ? void 0 : Wi.getDefaultItemStat(li, "level")
-          }) && null !== (Ri = Iu.p[Gi]) && void 0 !== Ri ? Ri : null
-        }(ii, Ui)), ii.watchPromptPick(Du);
-        const Ri = "touch" === Du ? function(ii) {
-          var ui;
-          const Ui = ii.interactLabel;
-          return Ui === Hi.tc.Entity ? Zu(ii.promptEntity) : Ui === Hi.tc.TameWith ? {
-            label: (ei = ii.tables.nameOfId(ii.interactIcon), [{
+            tables: Nt
+          } = tt;
+          if (!0 === Nt.getClientOption("creative")) return null;
+          const gt = Nt.nameOfId(rt),
+            Lt = null === (Bt = tt.items.held()) || void 0 === Bt ? void 0 : Bt.name,
+            Yt = null !== (kt = Nt.getItemStat(gt, "harvestLevel")) && void 0 !== kt ? kt : 0;
+          return (0, Lr.mc)({
+            blockHarvestType: Nt.getDefaultItemStat(gt, "harvestType"),
+            blockHarvestLevel: Nt.getDefaultItemStat(gt, "harvestLevel"),
+            harvestLevel: Yt,
+            heldToolType: void 0 === Lt ? void 0 : Nt.getDefaultItemStat(Lt, "harvests"),
+            heldToolLevel: void 0 === Lt ? void 0 : Nt.getDefaultItemStat(Lt, "level")
+          }) && null !== (St = Yr.h[Yt]) && void 0 !== St ? St : null
+        }(tt, Bt)), tt.watchPromptPick(nr);
+        const St = "touch" === nr ? function(tt) {
+          var rt;
+          const Bt = tt.interactLabel;
+          return Bt === Ft.wc.Entity ? Ur(tt.promptEntity) : Bt === Ft.wc.TameWith ? {
+            label: (kt = tt.tables.nameOfId(tt.interactIcon), [{
               translationKey: "touchKeys:tameWith"
             }, " ", {
-              icon: ei
+              icon: kt
             }])
-          } : null !== (ui = Xu.get(Ui)) && void 0 !== ui ? ui : null;
-          var ei
-        }(ii) : Zu(ii.promptEntity);
-        return this.target = (0, Pi.p)(this.target, {
-          interactPrompt: Ri,
-          blockText: ei,
+          } : null !== (rt = Mr.get(Bt)) && void 0 !== rt ? rt : null;
+          var kt
+        }(tt) : Ur(tt.promptEntity);
+        return this.target = (0, nt.q)(this.target, {
+          interactPrompt: St,
+          blockText: kt,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let zu = null;
-    const Yu = {
+    let Wr = null;
+    const fr = {
         current: () => {
-          var ii, ui;
-          return null !== (ii = null === (ui = zu) || void 0 === ui ? void 0 : ui.target) && void 0 !== ii ? ii : Pu
+          var tt, rt;
+          return null !== (tt = null === (rt = Wr) || void 0 === rt ? void 0 : rt.target) && void 0 !== tt ? tt : xr
         },
-        watch: ii => {
-          let ui = null;
-          const Ui = (0, qi.j)((Ui => {
-            const ei = new Qu;
-            ui = ei, zu = ei;
-            let Ri = ei.read(Ui);
-            ii(Ri);
-            const mi = (0, Wi.A)((() => {
-              const ui = ei.read(Ui);
-              ui !== Ri && (Ri = ui, ii(ui))
+        watch: tt => {
+          let rt = null;
+          const Bt = (0, Ot.g)((Bt => {
+            const kt = new ir;
+            rt = kt, Wr = kt;
+            let St = kt.read(Bt);
+            tt(St);
+            const gt = (0, Nt.u)((() => {
+              const rt = kt.read(Bt);
+              rt !== St && (St = rt, tt(rt))
             }));
             return () => {
-              mi(), Ui.watchPromptPick("off")
+              gt(), Bt.watchPromptPick("off")
             }
           }));
           return () => {
-            Ui(), zu === ui && (zu = null)
+            Bt(), Wr === rt && (Wr = null)
           }
         }
       },
-      du = new class {
+      Kr = new class {
         constructor() {
-          let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = ii
+          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = tt
         }
-        read(ii, ui, Ui) {
-          const ei = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
-            Ri = Math.max(0, this.shown - Math.max(0, ii - ei) / 1500);
-          if (ui) {
-            ii - this.lastBreakingAt > 200 && (this.breakingSince = ii), this.lastBreakingAt = ii;
-            const ui = Math.min(1, Math.max(0, Ui));
-            this.shown = ii - this.breakingSince < this.settleMs ? Math.min(Ri, ui) : ui
-          } else this.shown = Ri;
-          return this.lastReadAt = ii, this.shown
+        read(tt, rt, Bt) {
+          const kt = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
+            St = Math.max(0, this.shown - Math.max(0, tt - kt) / 1500);
+          if (rt) {
+            tt - this.lastBreakingAt > 200 && (this.breakingSince = tt), this.lastBreakingAt = tt;
+            const rt = Math.min(1, Math.max(0, Bt));
+            this.shown = tt - this.breakingSince < this.settleMs ? Math.min(St, rt) : rt
+          } else this.shown = St;
+          return this.lastReadAt = tt, this.shown
         }
         reset() {
           this.shown = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY
         }
       }(100);
-    const su = {
-        health: Di,
-        aura: Qi,
-        hotbar: Su.b.states.hotbar,
-        heldItemAim: Su.b.states.heldItemAim,
-        crouching: (0, qi.c)((ii => function(ii) {
-          const ui = () => 0 !== (Hi.v.playerFlags(ii.apiView, 0) & Hi.yd.Crouching);
+    const Zr = {
+        health: Ut,
+        aura: Wt,
+        hotbar: dr.d.states.hotbar,
+        heldItemAim: dr.d.states.heldItemAim,
+        crouching: (0, Ot.d)((tt => function(tt) {
+          const rt = () => 0 !== (Ft.u.playerFlags(tt.apiView, 0) & Ft.Hd.Crouching);
           return {
-            current: ui,
-            watch(ii) {
-              let Ui = ui();
-              return (0, Wi.w)((() => {
-                const ei = ui();
-                ei !== Ui && (Ui = ei, ii(ei))
+            current: rt,
+            watch(tt) {
+              let Bt = rt();
+              return (0, Nt.r)((() => {
+                const kt = rt();
+                kt !== Bt && (Bt = kt, tt(kt))
               }))
             }
           }
-        }(ii.api).current), !1, (ii => (0, Wi.w)(ii))),
-        flight: (0, qi.c)((ii => () => function(ii) {
-          const ui = Hi.v.playerFlags(ii.apiView, 0);
-          return Xi(0 !== (ui & Hi.yd.CanFly), 0 !== (ui & Hi.yd.Flying))
-        }(ii.api)), Xi(!1, !1), (ii => (0, Wi.w)(ii))),
-        gliderBoostFuel: (0, qi.c)((ii => () => Hi.v.gliderBoostFuel(ii.api.apiView, 0)), 0, (ii => (0, Wi.w)(ii))),
-        crosshairTarget: Yu
+        }(tt.api).current), !1, (tt => (0, Nt.r)(tt))),
+        flight: (0, Ot.d)((tt => () => function(tt) {
+          const rt = Ft.u.playerFlags(tt.apiView, 0);
+          return it(0 !== (rt & Ft.Hd.CanFly), 0 !== (rt & Ft.Hd.Flying))
+        }(tt.api)), it(!1, !1), (tt => (0, Nt.r)(tt))),
+        gliderBoostFuel: (0, Ot.d)((tt => () => Ft.u.gliderBoostFuel(tt.api.apiView, 0)), 0, (tt => (0, Nt.r)(tt))),
+        crosshairTarget: fr
       },
-      Ou = {
-        hotbarSlotRequested: Su.b.events.hotbarSlotRequested,
-        hotbarScrolled: Su.b.events.hotbarScrolled,
-        numberKeyPressed: Su.b.events.numberKeyPressed,
-        shotDamageToShow: (tu = ii => !0 === (0, vu.e)(ii, "showDamageAmounts"), {
-          watch: ii => (0, Si.k)("shotPlayer", (ui => {
+      Xr = {
+        hotbarSlotRequested: dr.d.events.hotbarSlotRequested,
+        hotbarScrolled: dr.d.events.hotbarScrolled,
+        numberKeyPressed: dr.d.events.numberKeyPressed,
+        shotDamageToShow: (Qr = tt => !0 === (0, Dr.e)(tt, "showDamageAmounts"), {
+          watch: tt => (0, xt.j)("shotPlayer", (rt => {
             let {
-              playerId: Ui,
-              damage: ei,
-              wasCrit: Ri,
-              distance: Wi
-            } = ui;
-            tu(Ui) && ii({
-              damage: ei,
-              wasCrit: Ri,
-              distance: Wi
+              playerId: Bt,
+              damage: kt,
+              wasCrit: St,
+              distance: Nt
+            } = rt;
+            Qr(Bt) && tt({
+              damage: kt,
+              wasCrit: St,
+              distance: Nt
             })
           }))
         })
       };
-    var tu;
-    const Tu = {
-        selectHotbarSlot: Su.b.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: ii => {
-          Du = ii
+    var Qr;
+    const wr = {
+        selectHotbarSlot: dr.d.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: tt => {
+          nr = tt
         }
       },
-      qu = {
+      hr = {
         momentumFrac: function() {
-          var ii, ui, Ui;
-          const ei = (0, mi.k)(),
-            Ri = null === ei || void 0 === ei || null === (ii = ei.items.held()) || void 0 === ii || null === (ui = ii.attributes) || void 0 === ui || null === (Ui = ui.customAttributes) || void 0 === Ui ? void 0 : Ui.enchantments;
-          if (null === ei || null === Ri || void 0 === Ri || !Ri.Momentum) return du.reset(), 0;
-          const Wi = ei.api.apiView,
-            li = 0 !== (Hi.v.playerFlags(Wi, 0) & Hi.yd.Breaking);
-          return du.read(performance.now(), li, Hi.v.momentumFrac(Wi, 0))
+          var tt, rt, Bt;
+          const kt = (0, gt.l)(),
+            St = null === kt || void 0 === kt || null === (tt = kt.items.held()) || void 0 === tt || null === (rt = tt.attributes) || void 0 === rt || null === (Bt = rt.customAttributes) || void 0 === Bt ? void 0 : Bt.enchantments;
+          if (null === kt || null === St || void 0 === St || !St.Momentum) return Kr.reset(), 0;
+          const Nt = kt.api.apiView,
+            Lt = 0 !== (Ft.u.playerFlags(Nt, 0) & Ft.Hd.Breaking);
+          return Kr.read(performance.now(), Lt, Ft.u.momentumFrac(Nt, 0))
         }
       };
-    var hu = Ui(43924);
-    const gu = {
-      lobbyManage(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.LobbyManage, ii)
+    var Or = Bt(43982);
+    const jr = {
+      lobbyManage(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.LobbyManage, tt)
       }
     };
-    var ru = Ui(780),
-      ku = Ui(42232),
-      ju = Ui(13291),
-      nu = Ui(2190),
-      Vu = Ui(4500),
-      Hu = Ui(8131);
-    let Eu = !1;
+    var Pr = Bt(799),
+      cr = Bt(42306),
+      br = Bt(13192),
+      mr = Bt(2127),
+      yr = Bt(4381),
+      Fr = Bt(8100);
+    let pr = !1;
 
-    function fu(ii) {
-      Eu = ii
+    function ar(tt) {
+      pr = tt
     }
 
-    function Nu() {
-      "inGame" !== Li.c.get("gameState") || (0, nu.q)() || Si.h.dS("ctrlCrouchWithoutFullscreen")
+    function sr() {
+      "inGame" !== Gt.e.get("gameState") || (0, mr.s)() || xt.g.Fx("ctrlCrouchWithoutFullscreen")
     }
-    let yu = !1;
-    const Ku = {
+    let Cr = !1;
+    const Vr = {
         OpenEmoteWheel: () => {
-          fu(!0), yu = !0, queueMicrotask((() => {
-            yu && (yu = !1, Si.h.dS("requestEmoteWheelHoldOpen"))
+          ar(!0), Cr = !0, queueMicrotask((() => {
+            Cr && (Cr = !1, xt.g.Fx("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          Si.h.dS("toggleFullCoordinateOverlay")
+          xt.g.Fx("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, ku.e)() || Si.h.dS("YKeyPressed")
+          (0, cr.c)() || xt.g.Fx("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, ku.e)() || Si.h.dS("XKeyPressed")
+          (0, cr.c)() || xt.g.Fx("XKeyPressed")
         },
-        CtrlCrouch: Nu,
+        CtrlCrouch: sr,
         "primary-fire": () => {
-          Si.h.dS("mouseState", {
-            lv: ru.d.DownFirePrimary,
+          xt.g.Fx("mouseState", {
+            nd: Pr.d.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          Si.h.dS("mouseState", {
-            lv: ru.d.DownFireSecondary,
+          xt.g.Fx("mouseState", {
+            nd: Pr.d.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          Si.h.dS("mouseState", {
-            lv: ru.d.TouchDownLong,
+          xt.g.Fx("mouseState", {
+            nd: Pr.d.TouchDownLong,
             isDown: !0
           })
         }
       },
-      cu = {
+      Tr = {
         OpenEmoteWheel: () => {
-          fu(!1), yu ? (yu = !1, (0, ju.e)() || Si.h.dS("requestEmoteWheelHoldOpen")) : Si.h.dS("requestEmoteWheelHoldRelease")
+          ar(!1), Cr ? (Cr = !1, (0, br.c)() || xt.g.Fx("requestEmoteWheelHoldOpen")) : xt.g.Fx("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: Nu,
+        CtrlCrouch: sr,
         "primary-fire": () => {
-          Si.h.dS("mouseState", {
-            lv: ru.d.UpFirePrimary,
+          xt.g.Fx("mouseState", {
+            nd: Pr.d.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          Si.h.dS("mouseState", {
-            lv: ru.d.UpFireSecondary,
+          xt.g.Fx("mouseState", {
+            nd: Pr.d.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          Si.h.dS("mouseState", {
-            lv: ru.d.UpFirePrimary,
+          xt.g.Fx("mouseState", {
+            nd: Pr.d.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let ou = !1;
+    let ur = !1;
 
-    function Fu() {
-      ou || (ou = !0, (0, Hu.f)((ii => {
-        if ((0, Ri.b)()) return;
-        const ui = (0, Hu.c)(ii) ? "primary-fire" : ii.action;
-        var Ui;
-        if (ii.down) {
-          if (0 === (ii.flags & Vu.b.Synthetic)) {
-            var ei;
-            null === (ei = Ku[ui]) || void 0 === ei || ei.call(Ku)
+    function Jr() {
+      ur || (ur = !0, (0, Fr.g)((tt => {
+        if ((0, St.d)()) return;
+        const rt = (0, Fr.f)(tt) ? "primary-fire" : tt.action;
+        var Bt;
+        if (tt.down) {
+          if (0 === (tt.flags & yr.e.Synthetic)) {
+            var kt;
+            null === (kt = Vr[rt]) || void 0 === kt || kt.call(Vr)
           }
-        } else null === (Ui = cu[ui]) || void 0 === Ui || Ui.call(cu)
+        } else null === (Bt = Tr[rt]) || void 0 === Bt || Bt.call(Tr)
       })))
     }
-    var xu = Ui(476),
-      au = Ui(1329),
-      Au = Ui(121),
-      Mu = Ui(4578),
-      bu = Ui(45),
-      Ju = Ui(44098),
-      wu = Ui(44294),
-      Bu = Ui(1771),
-      pu = Ui(4528);
-    let Lu = !1;
-    const Cu = {
-      sendCodeCollab(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.CodeCollab, (0, Ai.r)(ii), (0, pu.j)(ii))
+    var Ar = Bt(471),
+      qr = Bt(1316),
+      zr = Bt(112),
+      lr = Bt(4468),
+      or = Bt(31),
+      er = Bt(44170),
+      Hr = Bt(44358),
+      vr = Bt(1759),
+      Ir = Bt(4403);
+    let Gr = !1;
+    const Rr = {
+      sendCodeCollab(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.CodeCollab, (0, lt.q)(tt), (0, Ir.h)(tt))
       }
     };
-    var iU = Ui(4597),
-      uU = Ui(13180);
-    let UU = null,
-      eU = !1,
-      RU = null;
+    var Er = Bt(4481),
+      tB = Bt(13071);
+    let rB = null,
+      BB = !1,
+      kB = null;
 
-    function WU() {
-      return "inGame" === Li.c.get("gameState") && !(0, ku.e)()
+    function SB() {
+      return "inGame" === Gt.e.get("gameState") && !(0, cr.c)()
     }
-    const mU = {
-        OpenInventory: ii => {
-          (0, nu.M)(ii, "inventory", (0, hu.m)())
+    const NB = {
+        OpenInventory: tt => {
+          (0, mr.H)(tt, "inventory", (0, Or.n)())
         },
-        OpenShop: ii => {
-          UU && WU() && (0, nu.T)(ii, xu.r.SHOP, !UU.shopIsEmpty(Ii.e.get("shopInfo")))
+        OpenShop: tt => {
+          rB && SB() && (0, mr.O)(tt, Ar.j.SHOP, !rB.shopIsEmpty(Dt.c.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: ii => {
-          var ui, Ui;
-          WU() && (0, nu.W)(ii, (0, iU.c)({
-            lobbyLeaderboardInfo: Ii.e.get("lobbyLeaderboardInfo"),
-            lobbyManage: Ii.e.get("lobbyManage")
-          }), null !== (ui = null === (Ui = UU) || void 0 === Ui ? void 0 : Ui.getClientGameLeaderboardKey()) && void 0 !== ui ? ui : null)
+        OpenLobbyLeaderboard: tt => {
+          var rt, Bt;
+          SB() && (0, mr.S)(tt, (0, Er.e)({
+            lobbyLeaderboardInfo: Dt.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: Dt.c.get("lobbyManage")
+          }), null !== (rt = null === (Bt = rB) || void 0 === Bt ? void 0 : Bt.getClientGameLeaderboardKey()) && void 0 !== rt ? rt : null)
         },
-        OpenTasksAndLeaderboard: ii => {
-          var ui;
-          const Ui = null === (ui = UU) || void 0 === ui ? void 0 : ui.getClientGameMapKey();
-          Ui ? (0, nu._)(ii, !0, Ui) : (0, nu.M)(ii, "retentionFeatures", !(!Ii.e.get("_tasks") && !Ii.e.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: tt => {
+          var rt;
+          const Bt = null === (rt = rB) || void 0 === rt ? void 0 : rt.getClientGameMapKey();
+          Bt ? (0, mr.W)(tt, !0, Bt) : (0, mr.H)(tt, "retentionFeatures", !(!Dt.c.get("_tasks") && !Dt.c.get("_availableLeaderboards")))
         },
-        OpenInviteLink: Mu.c,
-        OpenCodeEditor: ii => {
-          WU() && function(ii) {
-            const ui = (0, mi.k)(),
-              Ui = null !== ui && void 0 !== ui && ui.isSessionLive ? ui.api : null,
-              ei = Ui ? Ui.bY(Ui.localId) : null;
-            (0, nu.$)(ii, null !== ei && (0, pu.f)((0, Bu.b)()), (() => {
-              (0, pu.p)(ei, "key")
+        OpenInviteLink: lr.f,
+        OpenCodeEditor: tt => {
+          SB() && function(tt) {
+            const rt = (0, gt.l)(),
+              Bt = null !== rt && void 0 !== rt && rt.isSessionLive ? rt.api : null,
+              kt = Bt ? Bt.wZ(Bt.localId) : null;
+            (0, mr.X)(tt, null !== kt && (0, Ir.f)((0, vr.b)()), (() => {
+              (0, Ir.l)(kt, "key")
             }))
-          }(ii)
+          }(tt)
         },
         HideUi: () => {
-          Si.h.dS("showUi", !1)
+          xt.g.Fx("showUi", !1)
         }
       },
-      lU = {
+      gB = {
         HideUi: () => {
-          Si.h.dS("showUi", !0)
+          xt.g.Fx("showUi", !0)
         }
       };
 
-    function GU() {
-      eU || (eU = !0, Ui.e(229).then((() => Ui(65220))).then((ii => {
-        UU = ii
-      }), (ii => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", ii)
-      })), (0, Ju.L)((ii => {
-        ii || !(0, Ju.i)() || (0, Au.isMobile)() || !bu.i.getItem("disableFullscreen") || (0, nu.q)() || (au.h.openEscMenu(), (0, wu.f)())
-      })), (0, Hu.f)((ii => {
+    function LB() {
+      BB || (BB = !0, Bt.e(229).then((() => Bt(65081))).then((tt => {
+        rB = tt
+      }), (tt => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", tt)
+      })), (0, er.F)((tt => {
+        tt || !(0, er.k)() || (0, zr.isMobile)() || !or.i.getItem("disableFullscreen") || (0, mr.s)() || (qr.g.openEscMenu(), (0, Hr.g)())
+      })), (0, Fr.g)((tt => {
         let {
-          action: ui,
-          down: Ui,
-          press: ei
-        } = ii;
-        var Wi, mi;
-        (0, Ri.b)() || (Ui ? null === (Wi = mU[ui]) || void 0 === Wi || Wi.call(mU, function(ii) {
-          var ui;
-          if (0 === ii || (null === (ui = RU) || void 0 === ui ? void 0 : ui.press) !== ii) {
-            const ui = {
-              press: ii,
-              event: (0, uU.b)("inputAction")
+          action: rt,
+          down: Bt,
+          press: kt
+        } = tt;
+        var Nt, gt;
+        (0, St.d)() || (Bt ? null === (Nt = NB[rt]) || void 0 === Nt || Nt.call(NB, function(tt) {
+          var rt;
+          if (0 === tt || (null === (rt = kB) || void 0 === rt ? void 0 : rt.press) !== tt) {
+            const rt = {
+              press: tt,
+              event: (0, tB.b)("inputAction")
             };
-            RU = ui, queueMicrotask((() => {
-              RU === ui && (RU = null)
+            kB = rt, queueMicrotask((() => {
+              kB === rt && (kB = null)
             }))
           }
-          return RU.event
-        }(ei)) : null === (mi = lU[ui]) || void 0 === mi || mi.call(lU))
+          return kB.event
+        }(kt)) : null === (gt = gB[rt]) || void 0 === gt || gt.call(gB))
       })))
     }
 
-    function IU(ii) {
+    function YB(tt) {
       let {
-        taskId: ui,
-        progress: Ui
-      } = ii;
-      const ei = Ii.e.get("_tasks");
-      null !== ei && void 0 !== ei && ei[ui] && Ii.e.apply({
+        taskId: rt,
+        progress: Bt
+      } = tt;
+      const kt = Dt.c.get("_tasks");
+      null !== kt && void 0 !== kt && kt[rt] && Dt.c.apply({
         _tasks: {
-          ...ei,
-          [ui]: {
-            ...ei[ui],
-            progress: Ui
+          ...kt,
+          [rt]: {
+            ...kt[rt],
+            progress: Bt
           }
         }
       })
     }
-    Si.h.subscribe("clientTaskProgress", (ii => {
-      IU(ii)
+    xt.g.subscribe("clientTaskProgress", (tt => {
+      YB(tt)
     }));
-    var vU = Ui(764),
-      SU = Ui(138),
-      PU = Ui(1755),
-      DU = Ui(2013),
-      ZU = Ui(42208);
-    var XU = Ui(1803),
-      QU = Ui(1537);
-    const zU = new Map;
+    var DB = Bt(778),
+      dB = Bt(131),
+      xB = Bt(1745),
+      nB = Bt(1977),
+      UB = Bt(42292);
+    var MB = Bt(1781),
+      iB = Bt(1518);
+    const WB = new Map;
 
-    function YU() {
-      Si.h.dS("clearUiRequests");
-      for (const ii of zU.values()) ii.tearDownNotification();
-      zU.clear()
+    function fB() {
+      xt.g.Fx("clearUiRequests");
+      for (const tt of WB.values()) tt.tearDownNotification();
+      WB.clear()
     }
-    const dU = {
-      completeTask(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.CompleteTask, (0, Ai.t)(ii))
+    const KB = {
+      completeTask(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.CompleteTask, (0, lt.r)(tt))
       },
-      setServerCookie(ii) {
-        var ui;
+      setServerCookie(tt) {
+        var rt;
         let {
-          key: Ui,
-          value: ei
-        } = ii;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.GeneralCookieSet, (0, Ai.C)({
-          wG: Ui,
-          pG: ei
+          key: Bt,
+          value: kt
+        } = tt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.GeneralCookieSet, (0, lt.z)({
+          RY: Bt,
+          EY: kt
         }))
       },
-      achievementRequest(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.AchievementRequest, (0, Ai.g)(JSON.stringify(ii)))
+      achievementRequest(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.AchievementRequest, (0, lt.g)(JSON.stringify(tt)))
       },
-      answerUiRequest(ii) {
-        var ui;
+      answerUiRequest(tt) {
+        var rt;
         let {
-          id: Ui,
-          accepted: ei
-        } = ii;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.UiRequestResp, (0, Ai.hb)({
-          zv: Ui,
-          Yv: ei,
-          dv: 5
+          id: Bt,
+          accepted: kt
+        } = tt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.UiRequestResp, (0, lt.eb)({
+          hd: Bt,
+          Od: kt,
+          jd: 5
         }))
       },
-      chooseRewardedAd(ii) {
-        var ui;
+      chooseRewardedAd(tt) {
+        var rt;
         let {
-          id: Ui,
-          accepted: ei
-        } = ii;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.UiRequestResponded, (0, Ai.eb)({
-          id: Ui,
-          accepted: ei
+          id: Bt,
+          accepted: kt
+        } = tt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.UiRequestResponded, (0, lt.ab)({
+          id: Bt,
+          accepted: kt
         }))
       },
-      answerCreatorPurchase(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.CreatorPurchaseAnswer, (0, Ai.v)(ii))
+      answerCreatorPurchase(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.CreatorPurchaseAnswer, (0, lt.t)(tt))
       },
-      requestLeaderboard(ii) {
-        var ui;
+      requestLeaderboard(tt) {
+        var rt;
         let {
-          category: Ui,
-          timeframe: ei,
-          seeTop: Ri
-        } = ii;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.LeaderboardRequest, {
-          category: Ui,
-          timeframe: ei,
-          seeTop: Ri
+          category: Bt,
+          timeframe: kt,
+          seeTop: St
+        } = tt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.LeaderboardRequest, {
+          category: Bt,
+          timeframe: kt,
+          seeTop: St
         })
       }
     };
-    let sU = !1;
+    let ZB = !1;
 
-    function OU() {
-      sU || (sU = !0, (0, ri.l)(ai.j, (ii => {
-        const ui = (0, Mi.h)(ai.j, ii);
-        "string" === typeof ui && Promise.resolve().then((() => Ui(5493))).then((ii => {
+    function XB() {
+      ZB || (ZB = !0, (0, Pt.h)(zt.q, (tt => {
+        const rt = (0, ot.e)(zt.q, tt);
+        "string" === typeof rt && Promise.resolve().then((() => Bt(5375))).then((tt => {
           let {
-            onCosmeticPackGranted: Ui
-          } = ii;
-          Ui(ui)
+            onCosmeticPackGranted: Bt
+          } = tt;
+          Bt(rt)
         }))
-      })), (0, ri.l)(ai.db, (ii => {
-        const ui = (0, Mi.h)(ai.db, ii);
-        "number" === typeof ui && Si.h.dS("serverUpdating", Date.now() + ui, !0)
-      })), (0, ri.l)(ai.F, (ii => {
-        const ui = (0, Mi.h)(ai.F, ii);
-        if ((0, Mi.e)(ui)) {
+      })), (0, Pt.h)(zt.jb, (tt => {
+        const rt = (0, ot.e)(zt.jb, tt);
+        "number" === typeof rt && xt.g.Fx("serverUpdating", Date.now() + rt, !0)
+      })), (0, Pt.h)(zt.K, (tt => {
+        const rt = (0, ot.e)(zt.K, tt);
+        if ((0, ot.c)(rt)) {
           const {
-            qi: ii,
-            gi: Ui
-          } = ui;
-          ! function(ii) {
+            Ot: tt,
+            jt: Bt
+          } = rt;
+          ! function(tt) {
             let {
-              qi: ui,
-              gi: Ui
-            } = ii;
-            const ei = null !== ui && void 0 !== ui ? ui : (0, Bu.b)().gameNameWithVariation;
-            (0, vU.D)(ei) && ((0, ZU.l)(), (0, PU.jb)((() => {
-              console.log("Received matchmaking order from game server to game", ui), (0, Li.h)("inGameReplay"), (0, DU.navigatePreserveSearch)((0, SU.b)(ei, null !== Ui && void 0 !== Ui ? Ui : void 0))
+              Ot: rt,
+              jt: Bt
+            } = tt;
+            const kt = null !== rt && void 0 !== rt ? rt : (0, vr.b)().gameNameWithVariation;
+            (0, DB.y)(kt) && ((0, UB.k)(), (0, xB.nb)((() => {
+              console.log("Received matchmaking order from game server to game", rt), (0, Gt.i)("inGameReplay"), (0, nB.navigatePreserveSearch)((0, dB.c)(kt, null !== Bt && void 0 !== Bt ? Bt : void 0))
             }), "video_start"))
           }({
-            qi: "string" === typeof ii ? ii : null,
-            gi: "string" === typeof Ui ? Ui : null
+            Ot: "string" === typeof tt ? tt : null,
+            jt: "string" === typeof Bt ? Bt : null
           })
         }
-      })), (0, ri.l)(Oi.Dc.NewUiRequest, (ii => {
-        const ui = (0, Mi.l)(ii);
-        (0, Mi.e)(ui) && "number" === typeof ui.id && (0, Mi.e)(ui.clientParameters) && function(ii, ui) {
-          Si.h.dS("newUiRequest", {
-            id: ii,
-            clientParameters: ui
+      })), (0, Pt.h)(Qt.Pc.NewUiRequest, (tt => {
+        const rt = (0, ot.f)(tt);
+        (0, ot.c)(rt) && "number" === typeof rt.id && (0, ot.c)(rt.clientParameters) && function(tt, rt) {
+          xt.g.Fx("newUiRequest", {
+            id: tt,
+            clientParameters: rt
           }, !0)
-        }(ui.id, ui.clientParameters)
-      })), (0, ri.l)(ai.Z, (ii => {
-        const ui = (0, Mi.h)(ai.Z, ii);
-        "number" === typeof ui && function(ii) {
-          Si.h.dS("removeUiRequest", ii, !0);
-          const ui = zU.get(ii);
-          ui && (ui.tearDownNotification(), zU.delete(ii))
-        }(ui)
-      })), (0, ri.j)(YU), (0, ri.l)(Oi.Dc.UiRequestPopup, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ((0, Mi.e)(ui) && "number" === typeof ui.id && ("string" === typeof ui.text || (0, Mi.e)(ui.text) && "string" === typeof ui.text.translationKey)) {
-          const ii = ui.id;
-          ! function(ii, ui, Ui, Ri) {
-            const Wi = "string" === typeof ui ? {
-                translationKey: ui
-              } : ui,
-              mi = XU.NotificationProvider.showPromptPopup({
-                title: Wi.translationKey,
+        }(rt.id, rt.clientParameters)
+      })), (0, Pt.h)(zt.cb, (tt => {
+        const rt = (0, ot.e)(zt.cb, tt);
+        "number" === typeof rt && function(tt) {
+          xt.g.Fx("removeUiRequest", tt, !0);
+          const rt = WB.get(tt);
+          rt && (rt.tearDownNotification(), WB.delete(tt))
+        }(rt)
+      })), (0, Pt.e)(fB), (0, Pt.h)(Qt.Pc.UiRequestPopup, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ((0, ot.c)(rt) && "number" === typeof rt.id && ("string" === typeof rt.text || (0, ot.c)(rt.text) && "string" === typeof rt.text.translationKey)) {
+          const tt = rt.id;
+          ! function(tt, rt, Bt, St) {
+            const Nt = "string" === typeof rt ? {
+                translationKey: rt
+              } : rt,
+              gt = MB.NotificationProvider.showPromptPopup({
+                title: Nt.translationKey,
                 textOpts: {
-                  title: (0, QU.m)(Wi.params, ei.gameBridge.latest("hiddenPlayerNames"))
+                  title: (0, iB.i)(Nt.params, kt.gameBridge.latest("hiddenPlayerNames"))
                 },
                 confirmText: "general:yes",
                 cancelText: "general:no",
-                tone: Ui ? "destructive" : "default",
+                tone: Bt ? "destructive" : "default",
                 unlockPointerKey: "uiRequestPopup"
               });
-            zU.set(ii, mi), mi.getResult().then((ui => {
-              zU.delete(ii), "notificationTornDown" !== ui && Ri(ui)
+            WB.set(tt, gt), gt.getResult().then((rt => {
+              WB.delete(tt), "notificationTornDown" !== rt && St(rt)
             }))
-          }(ii, ui.text, !0 === ui.destructive, (ui => {
-            dU.answerUiRequest({
-              id: ii,
-              accepted: ui
+          }(tt, rt.text, !0 === rt.destructive, (rt => {
+            KB.answerUiRequest({
+              id: tt,
+              accepted: rt
             })
           }))
         }
-      })), (0, ri.l)(Oi.Dc.TopRightHelper, (ii => {
-        const ui = (0, Mi.l)(ii);
-        void 0 !== ui && Si.h.dS("TopRightHelper", ui, !0)
-      })), (0, ri.l)(Oi.Dc.TaskProgress, (ii => {
-        const ui = (0, Mi.l)(ii);
-        (0, Mi.e)(ui) && "string" === typeof ui.taskId && "number" === typeof ui.progress && IU({
-          taskId: ui.taskId,
-          progress: ui.progress
+      })), (0, Pt.h)(Qt.Pc.TopRightHelper, (tt => {
+        const rt = (0, ot.f)(tt);
+        void 0 !== rt && xt.g.Fx("TopRightHelper", rt, !0)
+      })), (0, Pt.h)(Qt.Pc.TaskProgress, (tt => {
+        const rt = (0, ot.f)(tt);
+        (0, ot.c)(rt) && "string" === typeof rt.taskId && "number" === typeof rt.progress && YB({
+          taskId: rt.taskId,
+          progress: rt.progress
         })
       })))
     }
-    const tU = Vi.e.cD / 2,
-      TU = [tU, -tU, -tU, -tU, tU, tU, -tU, tU],
-      qU = [0, 0, 0];
+    const QB = yt.h.NM / 2,
+      wB = [QB, -QB, -QB, -QB, QB, QB, -QB, QB],
+      hB = [0, 0, 0];
 
-    function hU(ii, ui, Ui) {
-      for (let ei = 0; ei < ii.length; ei += 2)
-        if (ii[ei] === ui && ii[ei + 1] === Ui) return !0;
+    function OB(tt, rt, Bt) {
+      for (let kt = 0; kt < tt.length; kt += 2)
+        if (tt[kt] === rt && tt[kt + 1] === Bt) return !0;
       return !1
     }
-    const gU = {
+    const jB = {
       blocksStandingOn: function() {
-        const ii = (0, mi.k)();
-        if (null === ii) return [];
+        const tt = (0, gt.l)();
+        if (null === tt) return [];
         const {
-          api: ui,
-          chunks: Ui,
-          tables: ei
-        } = ii;
-        if (!ui.readPosition(ui.localId, qU)) return [];
-        const [Ri, Wi, li] = qU, Gi = Math.ceil(Wi) - 1, Ii = [], vi = [];
-        for (let mi = 0; mi < TU.length; mi += 2) {
-          const ii = Ri + TU[mi],
-            ui = li + TU[mi + 1];
-          if (Number.isInteger(ii) || Number.isInteger(ui)) continue;
-          const Wi = Math.floor(ii),
-            Si = Math.floor(ui);
-          if (hU(vi, Wi, Si)) continue;
-          const Pi = Ui.ov(Wi, Gi, Si);
-          ei.isSolidBlockId(Pi) && (vi.push(Wi, Si), Ii.push(ei.nameOfId(Pi)))
+          api: rt,
+          chunks: Bt,
+          tables: kt
+        } = tt;
+        if (!rt.readPosition(rt.localId, hB)) return [];
+        const [St, Nt, Lt] = hB, Yt = Math.ceil(Nt) - 1, Dt = [], dt = [];
+        for (let gt = 0; gt < wB.length; gt += 2) {
+          const tt = St + wB[gt],
+            rt = Lt + wB[gt + 1];
+          if (Number.isInteger(tt) || Number.isInteger(rt)) continue;
+          const Nt = Math.floor(tt),
+            xt = Math.floor(rt);
+          if (OB(dt, Nt, xt)) continue;
+          const nt = Bt.Id(Nt, Yt, xt);
+          kt.isSolidBlockId(nt) && (dt.push(Nt, xt), Dt.push(kt.nameOfId(nt)))
         }
-        return Ii
+        return Dt
       },
       dropAhead: function() {
-        const ii = (0, mi.k)();
-        return null !== ii && 0 !== (Hi.v.playerFlags(ii.api.apiView, 0) & Hi.yd.DropAhead)
+        const tt = (0, gt.l)();
+        return null !== tt && 0 !== (Ft.u.playerFlags(tt.api.apiView, 0) & Ft.Hd.DropAhead)
       }
     };
-    var rU = Ui(42631),
-      kU = Ui(44070),
-      jU = Ui(10475),
-      nU = Ui(43981);
-    const VU = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      HU = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var PB = Bt(42726),
+      cB = Bt(44124),
+      bB = Bt(10473),
+      mB = Bt(44037);
+    const yB = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      FB = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function EU() {
-      const ii = new Set;
+    function pB() {
+      const tt = new Set;
       return {
-        add: ui => (ii.add(ui), () => {
-          ii.delete(ui)
+        add: rt => (tt.add(rt), () => {
+          tt.delete(rt)
         }),
         fire() {
-          for (const ui of ii) ui()
+          for (const rt of tt) rt()
         }
       }
     }
-    const fU = Object.freeze([]);
+    const aB = Object.freeze([]);
 
-    function NU(ii, ui) {
-      let Ui, {
-        rereads: ei,
-        followLocalId: Ri
-      } = ui;
-      const mi = () => (Ui = (0, Pi.p)(Ui, ii()), Ui);
+    function sB(tt, rt) {
+      let Bt, {
+        rereads: kt,
+        followLocalId: St
+      } = rt;
+      const gt = () => (Bt = (0, nt.q)(Bt, tt()), Bt);
       return {
-        current: mi,
-        watch(ii) {
-          const ui = (0, gi.c)((ui => {
-            ei(ui) && ii(mi())
+        current: gt,
+        watch(tt) {
+          const rt = (0, jt.d)((rt => {
+            kt(rt) && tt(gt())
           }));
-          if (!Ri) return ui;
-          let Ui = (0, qi.f)();
-          const li = (0, Wi.A)((() => {
-            const ui = (0, qi.f)();
-            ui !== Ui && (Ui = ui, ii(mi()))
+          if (!St) return rt;
+          let Bt = (0, Ot.e)();
+          const Lt = (0, Nt.u)((() => {
+            const rt = (0, Ot.e)();
+            rt !== Bt && (Bt = rt, tt(gt()))
           }));
           return () => {
-            ui(), li()
+            rt(), Lt()
           }
         }
       }
     }
-    const yU = {
-        players: NU((function() {
-          const ii = gi.f.ids(),
-            ui = {};
-          for (const Wi of ii) {
-            var Ui, ei, Ri;
-            ui[Wi] = {
-              name: null !== (Ui = gi.f.getName(Wi)) && void 0 !== Ui ? Ui : null,
-              ranks: null !== (ei = gi.f.getSetting(Wi, "ranks")) && void 0 !== ei ? ei : fU,
-              cosmetics: null !== (Ri = (0, gi.i)(Wi)) && void 0 !== Ri ? Ri : null
+    const CB = {
+        players: sB((function() {
+          const tt = jt.g.ids(),
+            rt = {};
+          for (const Nt of tt) {
+            var Bt, kt, St;
+            rt[Nt] = {
+              name: null !== (Bt = jt.g.getName(Nt)) && void 0 !== Bt ? Bt : null,
+              ranks: null !== (kt = jt.g.getSetting(Nt, "ranks")) && void 0 !== kt ? kt : aB,
+              cosmetics: null !== (St = (0, jt.j)(Nt)) && void 0 !== St ? St : null
             }
           }
           return {
-            ids: ii,
-            byId: ui,
-            localId: (0, qi.f)()
+            ids: tt,
+            byId: rt,
+            localId: (0, Ot.e)()
           }
         }), {
-          rereads: ii => "roster" !== ii.kind || ii.members || ii.settings.has("ranks"),
+          rereads: tt => "roster" !== tt.kind || tt.members || tt.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: NU((function() {
-          const ii = {};
-          for (const Ri of gi.f.ids()) {
-            var ui, Ui, ei;
-            ii[Ri] = {
-              colour: null !== (ui = gi.f.getSetting(Ri, "colorInLobbyLeaderboard")) && void 0 !== ui ? ui : null,
-              values: null !== (Ui = gi.f.getSetting(Ri, "lobbyLeaderboardValues")) && void 0 !== Ui ? Ui : null,
-              tags: null !== (ei = gi.f.getSetting(Ri, "lobbyLeaderboardTags")) && void 0 !== ei ? ei : null
+        lobbyLeaderboardRows: sB((function() {
+          const tt = {};
+          for (const St of jt.g.ids()) {
+            var rt, Bt, kt;
+            tt[St] = {
+              colour: null !== (rt = jt.g.getSetting(St, "colorInLobbyLeaderboard")) && void 0 !== rt ? rt : null,
+              values: null !== (Bt = jt.g.getSetting(St, "lobbyLeaderboardValues")) && void 0 !== Bt ? Bt : null,
+              tags: null !== (kt = jt.g.getSetting(St, "lobbyLeaderboardTags")) && void 0 !== kt ? kt : null
             }
           }
-          return ii
+          return tt
         }), {
-          rereads: function(ii) {
-            if ("roster" !== ii.kind) return "reset" === ii.kind;
+          rereads: function(tt) {
+            if ("roster" !== tt.kind) return "reset" === tt.kind;
             const {
-              members: ui,
-              settings: Ui
-            } = ii;
-            return ui || Ui.has("colorInLobbyLeaderboard") || Ui.has("lobbyLeaderboardValues") || Ui.has("lobbyLeaderboardTags")
+              members: rt,
+              settings: Bt
+            } = tt;
+            return rt || Bt.has("colorInLobbyLeaderboard") || Bt.has("lobbyLeaderboardValues") || Bt.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      KU = {
+      VB = {
         cosmeticsUpdated: {
-          watch: ii => (0, gi.c)((ui => {
-            if ("cosmetics" !== ui.kind) return;
-            const Ui = (0, qi.f)();
-            ii(ui.updates.map((ii => {
+          watch: tt => (0, jt.d)((rt => {
+            if ("cosmetics" !== rt.kind) return;
+            const Bt = (0, Ot.e)();
+            tt(rt.updates.map((tt => {
               let {
-                mU: ui,
-                lU: ei,
-                GU: Ri
-              } = ii;
+                nB: rt,
+                UB: kt,
+                iB: St
+              } = tt;
               return {
-                local: ui === Ui,
-                lU: ei,
-                GU: Ri
+                local: rt === Bt,
+                UB: kt,
+                iB: St
               }
             })))
           }))
         }
       };
-    var cU = Ui(6083),
-      oU = Ui(2365),
-      FU = Ui(1198),
-      xU = Ui(44161);
-    let aU = !1,
-      AU = null;
-    var MU = Ui(39341),
-      bU = Ui(42478);
-    const JU = {
-      setShopOpen(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.ShopMenuChanged, (0, Ai.Y)(ii))
+    var TB = Bt(5939),
+      uB = Bt(2320),
+      JB = Bt(1187),
+      AB = Bt(44232);
+    let qB = !1,
+      zB = null;
+    var lB = Bt(39383),
+      oB = Bt(42590);
+    const eB = {
+      setShopOpen(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.ShopMenuChanged, (0, lt.X)(tt))
       },
-      buyShopItem(ii) {
-        var ui;
+      buyShopItem(tt) {
+        var rt;
         let {
-          categoryKey: Ui,
-          itemKey: ei,
-          userInput: Ri
-        } = ii;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.send(Ai.e.ItemBought, {
-          categoryKey: Ui,
-          itemKey: ei,
-          shopVersion: Ii.e.get("_shopVersion"),
-          userInput: Ri
+          categoryKey: Bt,
+          itemKey: kt,
+          userInput: St
+        } = tt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.ItemBought, {
+          categoryKey: Bt,
+          itemKey: kt,
+          shopVersion: Dt.c.get("_shopVersion"),
+          userInput: St
         })
       },
-      saveBedwarsQuickBuy(ii) {
-        var ui;
+      saveBedwarsQuickBuy(tt) {
+        var rt;
         let {
-          pins: Ui
-        } = ii;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.clientApi.sendMessageToServer(MU.e, {
-          bedwarsQuickBuyPins: Ui
+          pins: Bt
+        } = tt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.clientApi.sendMessageToServer(lB.b, {
+          bedwarsQuickBuyPins: Bt
         })
       },
-      setLobbyPromoShown(ii) {
-        var ui;
-        null === (ui = (0, mi.k)()) || void 0 === ui || ui.clientApi.sendMessageToServer(bU.j, {
-          shown: ii
+      setLobbyPromoShown(tt) {
+        var rt;
+        null === (rt = (0, gt.l)()) || void 0 === rt || rt.clientApi.sendMessageToServer(oB.k, {
+          shown: tt
         })
       }
     };
-    let wU = !1;
-    var BU = Ui(7912);
-    const pU = Vu.x.LookFrozen | Vu.x.ClicksSuppressed;
+    let HB = !1;
+    var vB = Bt(7870);
+    const IB = yr.r.LookFrozen | yr.r.ClicksSuppressed;
 
-    function LU(ii, ui) {
-      var Ui;
-      null !== (Ui = (0, mi.k)()) && void 0 !== Ui && Ui.send(ii, ui) || console.warn(`[bloxd-wasm-client] message ${ii} not sent: no live game or the core's command ring is full`)
-    }(0, ri.l)(ai.gb, (ii => {
-      const ui = (0, Mi.h)(ai.gb, ii);
-      void 0 !== ui && Si.h.dS("setDiscordReportKey", ui)
+    function GB(tt, rt) {
+      var Bt;
+      null !== (Bt = (0, gt.l)()) && void 0 !== Bt && Bt.send(tt, rt) || console.warn(`[bloxd-wasm-client] message ${tt} not sent: no live game or the core's command ring is full`)
+    }(0, Pt.h)(zt.qb, (tt => {
+      const rt = (0, ot.e)(zt.qb, tt);
+      void 0 !== rt && xt.g.Fx("setDiscordReportKey", rt)
     }));
-    const CU = {
-      ignorePlayer(ii) {
-        LU(Ai.e.IgnoreUser, (0, Ai.G)({
-          uI: ii
+    const RB = {
+      ignorePlayer(tt) {
+        GB(lt.e.IgnoreUser, (0, lt.C)({
+          kD: tt
         }))
       },
-      reportPlayer(ii) {
+      reportPlayer(tt) {
         let {
-          playerId: ui,
-          chatMsgId: Ui,
-          contextChatMsgIds: ei,
-          policy: Ri,
-          details: Wi
-        } = ii;
-        LU(Ai.e.UserReport, (0, Ai.pb)({
-          xv: ui,
-          av: Ui,
-          policy: Ri,
-          GI: Wi,
-          Av: ei
+          playerId: rt,
+          chatMsgId: Bt,
+          contextChatMsgIds: kt,
+          policy: St,
+          details: Nt
+        } = tt;
+        GB(lt.e.UserReport, (0, lt.sb)({
+          Rd: rt,
+          Ed: Bt,
+          policy: St,
+          dD: Nt,
+          Bx: kt
         }))
       },
-      reportWorldCodeChat(ii) {
+      reportWorldCodeChat(tt) {
         let {
-          chatMsgId: ui,
-          policy: Ui,
-          details: ei
-        } = ii;
-        LU(Ai.e.UserReport, (0, Ai.pb)({
-          xv: "",
-          av: ui,
-          policy: Ui,
-          GI: ei,
-          Av: []
+          chatMsgId: rt,
+          policy: Bt,
+          details: kt
+        } = tt;
+        GB(lt.e.UserReport, (0, lt.sb)({
+          Rd: "",
+          Ed: rt,
+          policy: Bt,
+          dD: kt,
+          Bx: []
         }))
       },
-      requestDiscordReportKey(ii) {
-        LU(Ai.e.ReqDiscordReportKey, (0, Ai.S)(ii))
+      requestDiscordReportKey(tt) {
+        GB(lt.e.ReqDiscordReportKey, (0, lt.Q)(tt))
       },
-      reportLobbyOrGame(ii) {
+      reportLobbyOrGame(tt) {
         let {
-          target: ui,
-          policy: Ui,
-          details: ei
-        } = ii;
-        "customGame" === ui ? LU(Ai.e.CustomGameReport, (0, Ai.z)({
-          policy: Ui,
-          GI: ei
-        })) : LU(Ai.e.LobbyReport, (0, Ai.K)({
-          policy: Ui,
-          GI: ei
+          target: rt,
+          policy: Bt,
+          details: kt
+        } = tt;
+        "customGame" === rt ? GB(lt.e.CustomGameReport, (0, lt.u)({
+          policy: Bt,
+          dD: kt
+        })) : GB(lt.e.LobbyReport, (0, lt.E)({
+          policy: Bt,
+          dD: kt
         }))
       },
-      updateMyCosmetic(ii) {
-        LU(Ai.e.UpdateMyCosmetic, (0, Ai.nb)(ii))
+      updateMyCosmetic(tt) {
+        GB(lt.e.UpdateMyCosmetic, (0, lt.ob)(tt))
       },
-      holdEmoteWheel(ii) {
-        !ii || Eu ? (0, BU.g)(pU, ii ? pU : 0) : Si.h.dS("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(tt) {
+        !tt || pr ? (0, vB.g)(IB, tt ? IB : 0) : xt.g.Fx("requestEmoteWheelHoldRelease")
       }
     };
-    var ie = Ui(44303),
-      ue = Ui(10003);
-    const Ue = [0, 0, 0],
-      ee = [0, 0, 0],
-      Re = [0, 0, 0],
-      We = {
-        blockAtViewPoint(ii) {
+    var EB = Bt(44360),
+      tk = Bt(9997);
+    const rk = [0, 0, 0],
+      Bk = [0, 0, 0],
+      kk = [0, 0, 0],
+      Sk = {
+        blockAtViewPoint(tt) {
           let {
-            x: ui,
-            y: Ui
-          } = ii;
-          const ei = (0, mi.k)();
-          if (null === ei || void 0 === ei || !ei.renderFrame.hasView) return null;
+            x: rt,
+            y: Bt
+          } = tt;
+          const kt = (0, gt.l)();
+          if (null === kt || void 0 === kt || !kt.renderFrame.hasView) return null;
           const {
-            renderFrame: Ri,
-            clientApi: Wi,
-            api: li
-          } = ei;
-          let Gi = 0;
-          return function(ii, ui, Ui, ei, Ri, Wi) {
-            const mi = [Math.floor(ui[0]), Math.floor(ui[1]), Math.floor(ui[2])],
-              li = [0, 0, 0],
-              Gi = [1 / 0, 1 / 0, 1 / 0],
-              Ii = [1 / 0, 1 / 0, 1 / 0];
-            for (let Pi = 0; Pi < 3; Pi++) li[Pi] = Math.sign(Ui[Pi]), 0 !== li[Pi] && (Ii[Pi] = Math.abs(1 / Ui[Pi]), Gi[Pi] = (mi[Pi] + (li[Pi] > 0 ? 1 : 0) - ui[Pi]) / Ui[Pi]);
-            let vi = 0,
-              Si = Math.abs(Ui[0]) > Math.abs(Ui[1]) ? 0 : 1;
-            for (Math.abs(Ui[2]) > Math.abs(Ui[Si]) && (Si = 2); vi <= ei;) {
-              if (ii(mi[0], mi[1], mi[2])) return Ri[0] = mi[0], Ri[1] = mi[1], Ri[2] = mi[2], Wi[0] = 0, Wi[1] = 0, Wi[2] = 0, Wi[Si] = -li[Si], !0;
-              Si = Gi[0] < Gi[1] ? 0 : 1, Gi[2] < Gi[Si] && (Si = 2), vi = Gi[Si], mi[Si] += li[Si], Gi[Si] += Ii[Si]
+            renderFrame: St,
+            clientApi: Nt,
+            api: Lt
+          } = kt;
+          let Yt = 0;
+          return function(tt, rt, Bt, kt, St, Nt) {
+            const gt = [Math.floor(rt[0]), Math.floor(rt[1]), Math.floor(rt[2])],
+              Lt = [0, 0, 0],
+              Yt = [1 / 0, 1 / 0, 1 / 0],
+              Dt = [1 / 0, 1 / 0, 1 / 0];
+            for (let nt = 0; nt < 3; nt++) Lt[nt] = Math.sign(Bt[nt]), 0 !== Lt[nt] && (Dt[nt] = Math.abs(1 / Bt[nt]), Yt[nt] = (gt[nt] + (Lt[nt] > 0 ? 1 : 0) - rt[nt]) / Bt[nt]);
+            let dt = 0,
+              xt = Math.abs(Bt[0]) > Math.abs(Bt[1]) ? 0 : 1;
+            for (Math.abs(Bt[2]) > Math.abs(Bt[xt]) && (xt = 2); dt <= kt;) {
+              if (tt(gt[0], gt[1], gt[2])) return St[0] = gt[0], St[1] = gt[1], St[2] = gt[2], Nt[0] = 0, Nt[1] = 0, Nt[2] = 0, Nt[xt] = -Lt[xt], !0;
+              xt = Yt[0] < Yt[1] ? 0 : 1, Yt[2] < Yt[xt] && (xt = 2), dt = Yt[xt], gt[xt] += Lt[xt], Yt[xt] += Dt[xt]
             }
             return !1
-          }(((ii, ui, Ui) => (Gi = Wi.getBlockId(ii, ui, Ui), 0 !== Gi)), Ri.cameraPosition, function(ii, ui, Ui, ei) {
-            const Ri = 2 * ui - 1,
-              Wi = 1 - 2 * Ui,
-              mi = ii(0) - Ri * ii(3),
-              li = ii(4) - Ri * ii(7),
-              Gi = ii(8) - Ri * ii(11),
-              Ii = ii(1) - Wi * ii(3),
-              vi = ii(5) - Wi * ii(7),
-              Si = ii(9) - Wi * ii(11);
-            ei[0] = li * Si - Gi * vi, ei[1] = Gi * Ii - mi * Si, ei[2] = mi * vi - li * Ii;
-            const Pi = ei[0] * ii(3) + ei[1] * ii(7) + ei[2] * ii(11) < 0 ? -1 : 1,
-              Di = Math.hypot(ei[0], ei[1], ei[2]) * Pi;
-            return ei[0] /= Di, ei[1] /= Di, ei[2] /= Di, ei
-          }((ii => Hi.v.viewProj(li.apiView, 0, ii)), ui, Ui, Ue), 128, ee, Re) ? {
-            pos: [ee[0], ee[1], ee[2]],
-            normal: [Re[0], Re[1], Re[2]],
-            name: (0, ue.j)(Gi)
+          }(((tt, rt, Bt) => (Yt = Nt.getBlockId(tt, rt, Bt), 0 !== Yt)), St.cameraPosition, function(tt, rt, Bt, kt) {
+            const St = 2 * rt - 1,
+              Nt = 1 - 2 * Bt,
+              gt = tt(0) - St * tt(3),
+              Lt = tt(4) - St * tt(7),
+              Yt = tt(8) - St * tt(11),
+              Dt = tt(1) - Nt * tt(3),
+              dt = tt(5) - Nt * tt(7),
+              xt = tt(9) - Nt * tt(11);
+            kt[0] = Lt * xt - Yt * dt, kt[1] = Yt * Dt - gt * xt, kt[2] = gt * dt - Lt * Dt;
+            const nt = kt[0] * tt(3) + kt[1] * tt(7) + kt[2] * tt(11) < 0 ? -1 : 1,
+              Ut = Math.hypot(kt[0], kt[1], kt[2]) * nt;
+            return kt[0] /= Ut, kt[1] /= Ut, kt[2] /= Ut, kt
+          }((tt => Ft.u.viewProj(Lt.apiView, 0, tt)), rt, Bt, rk), 128, Bk, kk) ? {
+            pos: [Bk[0], Bk[1], Bk[2]],
+            normal: [kk[0], kk[1], kk[2]],
+            name: (0, tk.h)(Yt)
           } : null
         }
       },
-      me = {
-        setBlockHighlight(ii) {
-          var ui;
-          null === (ui = (0, mi.k)()) || void 0 === ui || ui.setBlockHighlight(ii)
+      Nk = {
+        setBlockHighlight(tt) {
+          var rt;
+          null === (rt = (0, gt.l)()) || void 0 === rt || rt.setBlockHighlight(tt)
         }
       };
-    var le = Ui(2622),
-      Ge = Ui(44188),
-      Ie = Ui(44143),
-      ve = Ui(44311),
-      Se = Ui(2789),
-      Pe = Ui(952);
-    const De = {
+    var gk = Bt(2582),
+      Lk = Bt(44262),
+      Yk = Bt(44209),
+      Dk = Bt(44362),
+      dk = Bt(2764),
+      xk = Bt(956);
+    const nk = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 4,
         asked: new Set
       },
-      Ze = {
+      Uk = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * De.fallbackRem,
+        fallbackRem: .9 * nk.fallbackRem,
         asked: new Set
       },
-      Xe = 2e3,
-      Qe = 4;
-    let ze = [],
-      Ye = !1,
-      de = !1,
-      se = !1;
-    const Oe = new Set,
-      te = [];
-    let Te = 0,
-      qe = null;
+      Mk = 2e3,
+      ik = 4;
+    let Wk = [],
+      fk = !1,
+      Kk = !1,
+      Zk = !1;
+    const Xk = new Set,
+      Qk = [];
+    let wk = 0,
+      hk = null;
 
-    function he() {
-      return Ye && (0, Ge.i)()
+    function Ok() {
+      return fk && (0, Lk.j)()
     }
 
-    function ge() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ei.gameBridge.latest("inventory");
-      if (se && !de) {
-        for (const Ui of ii.player) {
-          var ui;
-          if (null !== Ui) re(null !== (ui = Ui.icon) && void 0 !== ui ? ui : Ui.name, De)
+    function jk() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kt.gameBridge.latest("inventory");
+      if (Zk && !Kk) {
+        for (const Bt of tt.player) {
+          var rt;
+          if (null !== Bt) Pk(null !== (rt = Bt.icon) && void 0 !== rt ? rt : Bt.name, nk)
         }
-        for (const ii of [...Hi.L, ...ze]) re(ii, Ze);
-        je()
+        for (const tt of [...Ft.I, ...Wk]) Pk(tt, Uk);
+        bk()
       }
     }
 
-    function re(ii, ui) {
-      ui.asked.has(ii) || Oe.has(ii) || ("model" === ei.gameBridge.lookup("itemIcon", ii).kind ? (ui.asked.add(ii), te.push({
-        name: ii,
-        slot: ui
-      })) : Oe.add(ii))
+    function Pk(tt, rt) {
+      rt.asked.has(tt) || Xk.has(tt) || ("model" === kt.gameBridge.lookup("itemIcon", tt).kind ? (rt.asked.add(tt), Qk.push({
+        name: tt,
+        slot: rt
+      })) : Xk.add(tt))
     }
 
-    function ke(ii) {
-      ze = ii, ge()
+    function ck(tt) {
+      Wk = tt, jk()
     }
 
-    function je() {
-      !se || de || null !== qe || 0 === te.length || Te >= Qe || (qe = (0, Pe.f)((() => {
-        qe = null;
-        const ii = te.shift();
-        void 0 !== ii && se && (Te++, async function(ii, ui) {
-          var Ui, Ri;
-          if (await (0, Ge.t)(), !se) return void ui.asked.delete(ii);
-          if (!(0, Ge.i)()) return void(de = !0);
-          const Wi = window.devicePixelRatio,
-            mi = null !== (Ui = null === (Ri = document.querySelector(ui.icon)) || void 0 === Ri ? void 0 : Ri.getBoundingClientRect().width) && void 0 !== Ui ? Ui : 0,
-            li = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            Gi = Math.round((mi > 0 ? mi : ui.fallbackRem * li) * Wi);
+    function bk() {
+      !Zk || Kk || null !== hk || 0 === Qk.length || wk >= ik || (hk = (0, xk.c)((() => {
+        hk = null;
+        const tt = Qk.shift();
+        void 0 !== tt && Zk && (wk++, async function(tt, rt) {
+          var Bt, St;
+          if (await (0, Lk.w)(), !Zk) return void rt.asked.delete(tt);
+          if (!(0, Lk.j)()) return void(Kk = !0);
+          const Nt = window.devicePixelRatio,
+            gt = null !== (Bt = null === (St = document.querySelector(rt.icon)) || void 0 === St ? void 0 : St.getBoundingClientRect().width) && void 0 !== Bt ? Bt : 0,
+            Lt = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            Yt = Math.round((gt > 0 ? gt : rt.fallbackRem * Lt) * Nt);
           try {
-            await ei.gameBridge.query("blockIcon", {
-              name: ii,
-              size: Gi,
-              lineWidth: (0, Se.b)(Wi)
-            }) || ui.asked.delete(ii)
+            await kt.gameBridge.query("blockIcon", {
+              name: tt,
+              size: Yt,
+              lineWidth: (0, dk.b)(Nt)
+            }) || rt.asked.delete(tt)
           } catch {
-            ui.asked.delete(ii)
+            rt.asked.delete(tt)
           }
-        }(ii.name, ii.slot).finally((() => {
-          Te--, je()
-        })), je())
+        }(tt.name, tt.slot).finally((() => {
+          wk--, bk()
+        })), bk())
       }), {
-        timeoutMs: Xe
+        timeoutMs: Mk
       }))
     }
-    var ne = Ui(9990),
-      Ve = Ui(8158);
-    const He = "particle-",
-      Ee = new Set(Ve.d);
+    var mk = Bt(9987),
+      yk = Bt(8128);
+    const Fk = "particle-",
+      pk = new Set(yk.c);
 
-    function fe(ii) {
-      return Ee.has(ii)
+    function ak(tt) {
+      return pk.has(tt)
     }
-    var Ne = Ui(44318),
-      ye = Ui(6599),
-      Ke = Ui(6602);
-    let ce = null,
-      oe = null;
+    var sk = Bt(44365),
+      Ck = Bt(6439),
+      Vk = Bt(6444);
+    let Tk = null,
+      uk = null;
 
-    function Fe(ii) {
-      const ui = ii.startsWith(Ke.i),
-        Ui = ii.startsWith(Ke.k),
-        [ei, Ri = ei, Wi = ei] = (ui ? ii.slice(Ke.i.length) : Ui ? ii.slice(Ke.k.length) : ii).split(Ke.g);
+    function Jk(tt) {
+      const rt = tt.startsWith(Vk.i),
+        Bt = tt.startsWith(Vk.k),
+        [kt, St = kt, Nt = kt] = (rt ? tt.slice(Vk.i.length) : Bt ? tt.slice(Vk.k.length) : tt).split(Vk.h);
       return {
-        top: ei,
-        left: Ri,
-        right: Wi,
-        half: ui,
-        pane: Ui
+        top: kt,
+        left: St,
+        right: Nt,
+        half: rt,
+        pane: Bt
       }
     }
 
-    function xe(ii) {
-      const ui = null === ce ? void 0 : (0, ye.c)(ii),
-        Ui = void 0 === ui ? 0 : ce.codes[ui];
-      return 0 === Ui ? void 0 : ce.pool[Ui - 1]
+    function Ak(tt) {
+      const rt = null === Tk ? void 0 : (0, Ck.b)(tt),
+        Bt = void 0 === rt ? 0 : Tk.codes[rt];
+      return 0 === Bt ? void 0 : Tk.pool[Bt - 1]
     }
-    var ae = Ui(6591),
-      Ae = Ui(13623);
-    let Me = null,
-      be = null;
+    var qk = Bt(6435),
+      zk = Bt(13519);
+    let lk = null,
+      ek = null;
 
-    function Je(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = be) || void 0 === Ui ? void 0 : Ui.drawnBlockModelIconUrl(ii)) && void 0 !== ui ? ui : null
+    function Hk(tt) {
+      var rt, Bt;
+      return null !== (rt = null === (Bt = ek) || void 0 === Bt ? void 0 : Bt.drawnBlockModelIconUrl(tt)) && void 0 !== rt ? rt : null
     }
-    var we = Ui(44094),
-      Be = Ui(44195);
-    let pe = null,
-      Le = !1,
-      Ce = null,
-      iR = null,
-      uR = null;
+    var vk = Bt(44164),
+      Ik = Bt(44268);
+    let Gk = null,
+      Rk = !1,
+      Ek = null,
+      tS = null,
+      rS = null;
 
-    function UR() {
-      return pe ??= Ui.e(9).then((() => Ui(39557))).then((ii => (Le && (Le = !1, (0, le.d)()), {
-        rotated: ii.rotatedBlockTextures,
-        animated: ii.animatedBlockTextures,
-        layout: ii
-      })), (ii => (pe = null, Le = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", ii), null))), pe
+    function BS() {
+      return Gk ??= Bt.e(9).then((() => Bt(39609))).then((tt => (Rk && (Rk = !1, (0, gk.c)()), {
+        rotated: tt.rotatedBlockTextures,
+        animated: tt.animatedBlockTextures,
+        layout: tt
+      })), (tt => (Gk = null, Rk = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", tt), null))), Gk
     }
-    async function eR() {
-      if (null === Ce) {
-        iR ??= async function() {
+    async function kS() {
+      if (null === Ek) {
+        tS ??= async function() {
           try {
-            const [ii, ui] = await Promise.all([UR(), (0, we.b)()]);
-            null !== ii && (Ce = new Be.d(ui, ii.layout))
-          } catch (ii) {
-            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", ii)
+            const [tt, rt] = await Promise.all([BS(), (0, vk.b)()]);
+            null !== tt && (Ek = new Ik.b(rt, tt.layout))
+          } catch (tt) {
+            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", tt)
           }
         }();
-        const ii = iR;
-        uR ??= new Promise((ui => {
-          const Ui = setTimeout(ui, 250);
-          ii.then((() => {
-            clearTimeout(Ui), ui()
+        const tt = tS;
+        rS ??= new Promise((rt => {
+          const Bt = setTimeout(rt, 250);
+          tt.then((() => {
+            clearTimeout(Bt), rt()
           }))
-        })), await uR
+        })), await rS
       }
-      return Ce
+      return Ek
     }
-    var RR = Ui(41723),
-      WR = Ui(41744);
-    const mR = "item:";
-    let lR = null,
-      GR = null,
-      IR = null,
-      vR = !1;
+    var SS = Bt(41774),
+      NS = Bt(41794);
+    const gS = "item:";
+    let LS = null,
+      YS = null,
+      DS = null,
+      dS = !1;
 
-    function SR() {
-      return vR || (vR = !0, (Me ??= Ui.e(3).then((() => Ui(65235))).then((ii => (be = ii, !0)), (ii => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", ii), !1))), Me).then((ii => {
-        ii && (0, le.d)()
-      }))), IR ??= Promise.all([(0, ae.h)(), (oe ??= Ui.e(0).then((() => Ui(65233))).then((ii => {
+    function xS() {
+      return dS || (dS = !0, (lk ??= Bt.e(3).then((() => Bt(65114))).then((tt => (ek = tt, !0)), (tt => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", tt), !1))), lk).then((tt => {
+        tt && (0, gk.c)()
+      }))), DS ??= Promise.all([(0, qk.g)(), (uk ??= Bt.e(0).then((() => Bt(65105))).then((tt => {
         let {
-          BLOCK_FACE_RUNS: ui,
-          BLOCK_FACES: Ui,
-          MAX_FACE_ITEM_ID: ei
-        } = ii;
-        ce = {
-          codes: (0, Ke.y)(ui, ei + 1),
-          pool: Ui.split(Ke.r).map(Fe)
+          BLOCK_FACE_RUNS: rt,
+          BLOCK_FACES: Bt,
+          MAX_FACE_ITEM_ID: kt
+        } = tt;
+        Tk = {
+          codes: (0, Vk.A)(rt, kt + 1),
+          pool: Bt.split(Vk.t).map(Jk)
         }
-      }), (ii => {
-        throw oe = null, ii
-      })), oe), (0, WR.e)(), Ui.e(288).then((() => Ui(39328)))]).then((ii => {
-        let [, , ui, Ui] = ii;
-        ui.followBundledTextures(), lR = ui, GR = Ui, (0, le.d)()
-      }), (ii => {
-        IR = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", ii)
-      })), IR
+      }), (tt => {
+        throw uk = null, tt
+      })), uk), (0, NS.g)(), Bt.e(288).then((() => Bt(39372)))]).then((tt => {
+        let [, , rt, Bt] = tt;
+        rt.followBundledTextures(), LS = rt, YS = Bt, (0, gk.c)()
+      }), (tt => {
+        DS = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", tt)
+      })), DS
     }
 
-    function PR(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = (0, RR.k)()) || void 0 === Ui ? void 0 : Ui.textureUrl(ii)) && void 0 !== ui ? ui : lR.itemSpriteUrl(ii)
+    function nS(tt) {
+      var rt, Bt;
+      return null !== (rt = null === (Bt = (0, SS.j)()) || void 0 === Bt ? void 0 : Bt.textureUrl(tt)) && void 0 !== rt ? rt : LS.itemSpriteUrl(tt)
     }
 
-    function DR(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = (0, RR.k)()) || void 0 === Ui ? void 0 : Ui.textureUrl(ii)) && void 0 !== ui ? ui : null
+    function US(tt) {
+      var rt, Bt;
+      return null !== (rt = null === (Bt = (0, SS.j)()) || void 0 === Bt ? void 0 : Bt.textureUrl(tt)) && void 0 !== rt ? rt : null
     }
 
-    function ZR(ii) {
-      var ui;
-      return null !== (ui = DR(ii)) && void 0 !== ui ? ui : lR.blockTextureUrl(ii)
+    function MS(tt) {
+      var rt;
+      return null !== (rt = US(tt)) && void 0 !== rt ? rt : LS.blockTextureUrl(tt)
     }
 
-    function XR(ii) {
-      var ui;
-      return null !== (ui = (0, ae.e)(ii)) && void 0 !== ui ? ui : ii
+    function iS(tt) {
+      var rt;
+      return null !== (rt = (0, qk.d)(tt)) && void 0 !== rt ? rt : tt
     }
 
-    function QR(ii) {
-      const ui = (0, RR.k)();
-      return null !== ui && (null !== ui.textureUrl(XR(ii)) || function(ii) {
-        var ui, Ui;
-        return null !== (ui = null === (Ui = be) || void 0 === Ui ? void 0 : Ui.blockModelIconModels(ii)) && void 0 !== ui ? ui : [ii]
-      }(ii).some((ii => null !== ui.modelUrl(ii))))
+    function WS(tt) {
+      const rt = (0, SS.j)();
+      return null !== rt && (null !== rt.textureUrl(iS(tt)) || function(tt) {
+        var rt, Bt;
+        return null !== (rt = null === (Bt = ek) || void 0 === Bt ? void 0 : Bt.blockModelIconModels(tt)) && void 0 !== rt ? rt : [tt]
+      }(tt).some((tt => null !== rt.modelUrl(tt))))
     }
 
-    function zR(ii) {
-      return void 0 !== (0, ye.c)(ii) ? ii : /^[1-9][0-9]*$/.test(ii) ? (0, ye.d)(Number(ii)) : void 0
+    function fS(tt) {
+      return void 0 !== (0, Ck.b)(tt) ? tt : /^[1-9][0-9]*$/.test(tt) ? (0, Ck.d)(Number(tt)) : void 0
     }
 
-    function YR(ii) {
-      var ui;
-      if (ii.startsWith(mR)) {
-        var Ui;
-        const ui = (0, ae.e)(ii.slice(5));
-        return null !== (Ui = void 0 === ui ? null : PR(ui)) && void 0 !== Ui ? Ui : lR.notFoundUrl()
+    function KS(tt) {
+      var rt;
+      if (tt.startsWith(gS)) {
+        var Bt;
+        const rt = (0, qk.d)(tt.slice(5));
+        return null !== (Bt = void 0 === rt ? null : nS(rt)) && void 0 !== Bt ? Bt : LS.notFoundUrl()
       }
-      return null !== (ui = lR.particleUrl(ii)) && void 0 !== ui ? ui : lR.notFoundUrl()
+      return null !== (rt = LS.particleUrl(tt)) && void 0 !== rt ? rt : LS.notFoundUrl()
     }
 
-    function dR(ii, ui) {
+    function ZS(tt, rt) {
       let {
-        half: Ui,
-        pane: ei
-      } = ui;
-      return ei ? "PaneBlock" : "StairsBlock" === ii ? ii : Ui ? "SlabBlock" : "CubeBlock"
+        half: Bt,
+        pane: kt
+      } = rt;
+      return kt ? "PaneBlock" : "StairsBlock" === tt ? tt : Bt ? "SlabBlock" : "CubeBlock"
     }
-    const sR = {
-        async blockIcon(ii) {
-          var ui;
+    const XS = {
+        async blockIcon(tt) {
+          var rt;
           let {
-            name: Ui,
-            size: ei,
-            lineWidth: Ri
-          } = ii;
-          await SR();
-          const Wi = null !== (ui = zR(Ui)) && void 0 !== ui ? ui : Ui,
-            mi = function(ii, ui, Ui) {
-              return null !== be && be.hasBlockModelIcon(ii) ? be.getBlockModelIconUrl(ii, ui, Ui) : null
-            }(Wi, ei, Ri);
-          if (null !== mi) return mi;
-          const li = xe(Wi),
-            Gi = (0, ye.c)(Wi),
-            Ii = void 0 === Gi || null === GR ? void 0 : GR.itemTypeNameOf(Gi);
-          if (null === lR || void 0 === li) return "";
-          const vi = await eR(),
-            Si = [li.top, li.left, li.right].some((ii => null === ZR(ii))),
-            Pi = Si ? await UR() : null;
-          if (Si && null === Pi) return "";
-          const Di = ii => {
-              var ui;
-              const Ui = DR(ii);
-              if (null !== Ui) return Ui;
-              const ei = function(ii, ui) {
-                var Ui, ei, Ri;
-                return null !== (Ui = null !== (ei = null !== (Ri = ZR(ii)) && void 0 !== Ri ? Ri : null === ui || void 0 === ui ? void 0 : ui.rotated[ii]) && void 0 !== ei ? ei : null === ui || void 0 === ui ? void 0 : ui.animated[ii]) && void 0 !== Ui ? Ui : lR.notFoundUrl()
-              }(ii, Pi);
-              return null !== (ui = null === vi || void 0 === vi ? void 0 : vi.cell(ii, ei)) && void 0 !== ui ? ui : ei
+            name: Bt,
+            size: kt,
+            lineWidth: St
+          } = tt;
+          await xS();
+          const Nt = null !== (rt = fS(Bt)) && void 0 !== rt ? rt : Bt,
+            gt = function(tt, rt, Bt) {
+              return null !== ek && ek.hasBlockModelIcon(tt) ? ek.getBlockModelIconUrl(tt, rt, Bt) : null
+            }(Nt, kt, St);
+          if (null !== gt) return gt;
+          const Lt = Ak(Nt),
+            Yt = (0, Ck.b)(Nt),
+            Dt = void 0 === Yt || null === YS ? void 0 : YS.itemTypeNameOf(Yt);
+          if (null === LS || void 0 === Lt) return "";
+          const dt = await kS(),
+            xt = [Lt.top, Lt.left, Lt.right].some((tt => null === MS(tt))),
+            nt = xt ? await BS() : null;
+          if (xt && null === nt) return "";
+          const Ut = tt => {
+              var rt;
+              const Bt = US(tt);
+              if (null !== Bt) return Bt;
+              const kt = function(tt, rt) {
+                var Bt, kt, St;
+                return null !== (Bt = null !== (kt = null !== (St = MS(tt)) && void 0 !== St ? St : null === rt || void 0 === rt ? void 0 : rt.rotated[tt]) && void 0 !== kt ? kt : null === rt || void 0 === rt ? void 0 : rt.animated[tt]) && void 0 !== Bt ? Bt : LS.notFoundUrl()
+              }(tt, nt);
+              return null !== (rt = null === dt || void 0 === dt ? void 0 : dt.cell(tt, kt)) && void 0 !== rt ? rt : kt
             },
-            Zi = {
-              top: Di(li.top),
-              left: Di(li.left),
-              right: Di(li.right),
-              itemType: dR(Ii, li)
+            Mt = {
+              top: Ut(Lt.top),
+              left: Ut(Lt.left),
+              right: Ut(Lt.right),
+              itemType: ZS(Dt, Lt)
             },
-            Xi = (0, RR.i)(),
-            Qi = 0 === Xi ? Wi : `${Wi}#${Xi}`;
-          return (await (0, Ae.d)()).drawBlockIconUrl(Qi, ei, Ri, (() => Zi))
+            it = (0, SS.f)(),
+            Wt = 0 === it ? Nt : `${Nt}#${it}`;
+          return (await (0, zk.d)()).drawBlockIconUrl(Wt, kt, St, (() => Mt))
         }
       },
-      OR = {
-        itemIcon: function(ii) {
-          var ui, Ui, Ri, Wi;
-          if (null === lR) return SR(), ei.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ii);
-          if (fe(ii)) return {
+      QS = {
+        itemIcon: function(tt) {
+          var rt, Bt, St, Nt;
+          if (null === LS) return xS(), kt.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(tt);
+          if (ak(tt)) return {
             kind: "icon",
-            url: null !== (Ui = null !== (Ri = null === (Wi = (0, RR.k)()) || void 0 === Wi ? void 0 : Wi.textureUrl(ii)) && void 0 !== Ri ? Ri : lR.ingameIconUrl(ii)) && void 0 !== Ui ? Ui : lR.notFoundUrl()
+            url: null !== (Bt = null !== (St = null === (Nt = (0, SS.j)()) || void 0 === Nt ? void 0 : Nt.textureUrl(tt)) && void 0 !== St ? St : LS.ingameIconUrl(tt)) && void 0 !== Bt ? Bt : LS.notFoundUrl()
           };
-          if (ii.startsWith(He)) return {
+          if (tt.startsWith(Fk)) return {
             kind: "icon",
-            url: YR(ii.slice(9))
+            url: KS(tt.slice(9))
           };
-          if (0 === (0, ye.h)()) return (0, Ne.d)(), ei.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ii);
-          const mi = null !== (ui = zR(ii)) && void 0 !== ui ? ui : ii,
-            li = (0, ye.c)(mi),
-            Gi = void 0 === li ? void 0 : GR.itemTypeNameOf(li);
-          if (void 0 !== xe(mi)) return {
+          if (0 === (0, Ck.e)()) return (0, sk.e)(), kt.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(tt);
+          const gt = null !== (rt = fS(tt)) && void 0 !== rt ? rt : tt,
+            Lt = (0, Ck.b)(gt),
+            Yt = void 0 === Lt ? void 0 : YS.itemTypeNameOf(Lt);
+          if (void 0 !== Ak(gt)) return {
             kind: "drawnBlock"
           };
-          const Ii = function(ii) {
-            var ui;
-            return null !== (ui = PR(XR(ii))) && void 0 !== ui ? ui : lR.notFoundUrl()
-          }(mi);
-          if (function(ii) {
-              return null !== be && be.hasBlockModelIcon(ii)
-            }(mi) && !QR(mi)) return {
+          const Dt = function(tt) {
+            var rt;
+            return null !== (rt = nS(iS(tt))) && void 0 !== rt ? rt : LS.notFoundUrl()
+          }(gt);
+          if (function(tt) {
+              return null !== ek && ek.hasBlockModelIcon(tt)
+            }(gt) && !WS(gt)) return {
             kind: "model",
-            url: Ii,
-            drawn: Je(mi)
+            url: Dt,
+            drawn: Hk(gt)
           };
-          if ("Gun" === Gi) return {
+          if ("Gun" === Yt) return {
             kind: "gun",
-            url: Ii
+            url: Dt
           };
-          if (void 0 !== li && "GrayscaleArmour" === GR.itemTypeOf(li) || Object.hasOwn(ne.d, mi)) {
-            var vi;
-            const ui = null !== (vi = (0, ne.f)(ii)) && void 0 !== vi ? vi : (0, ne.f)(mi);
-            if (ui) return {
+          if (void 0 !== Lt && "GrayscaleArmour" === YS.itemTypeOf(Lt) || Object.hasOwn(mk.e, gt)) {
+            var dt;
+            const rt = null !== (dt = (0, mk.g)(tt)) && void 0 !== dt ? dt : (0, mk.g)(gt);
+            if (rt) return {
               kind: "item",
-              url: Ii,
-              tint: ui
+              url: Dt,
+              tint: rt
             }
           }
           return {
             kind: "item",
-            url: Ii
+            url: Dt
           }
         },
-        hasIcon: function(ii) {
-          return void 0 !== zR(ii) || fe(ii) || ii.startsWith(He)
+        hasIcon: function(tt) {
+          return void 0 !== fS(tt) || ak(tt) || tt.startsWith(Fk)
         },
-        isItemName: function(ii) {
-          return void 0 !== zR(ii)
+        isItemName: function(tt) {
+          return void 0 !== fS(tt)
         }
       };
 
-    function tR() {
-      (0, ei.installPageSources)({
+    function wS() {
+      (0, kt.installPageSources)({
         commands: {
-          ...ei.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: Ie.l,
-          prewarmCreativeIcons: ke
+          ...kt.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: Yk.r,
+          prewarmCreativeIcons: ck
         },
-        queries: sR,
+        queries: XS,
         lookups: {
-          ...ei.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...OR,
-          lT: Ie.e,
-          drawCallStats: ve.g,
-          iconsDrawAhead: he
+          ...kt.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...QS,
+          eZ: Yk.h,
+          drawCallStats: Dk.g,
+          iconsDrawAhead: Ok
         }
-      }), (0, le.d)(), SR(), (0, Au.isWebKit)() || (0, Ge.t)(), Ye || (Ye = !0, Si.h.subscribe("gameJoined", (() => {
-        var ii;
-        se = !1, null === (ii = qe) || void 0 === ii || ii(), qe = null;
+      }), (0, gk.c)(), xS(), (0, zr.isWebKit)() || (0, Lk.w)(), fk || (fk = !0, xt.g.subscribe("gameJoined", (() => {
+        var tt;
+        Zk = !1, null === (tt = hk) || void 0 === tt || tt(), hk = null;
         for (const {
-            name: ui,
-            slot: Ui
+            name: rt,
+            slot: Bt
           }
-          of te.splice(0)) Ui.asked.delete(ui)
-      })), Si.h.subscribe("gamePlayable", (() => {
-        se = !0, ge()
-      })), ei.gameBridge.subscribe("inventory", ge), ei.gameBridge.subscribe("itemIconsVersion", (() => {
-        Oe.clear(), ge()
+          of Qk.splice(0)) Bt.asked.delete(rt)
+      })), xt.g.subscribe("gamePlayable", (() => {
+        Zk = !0, jk()
+      })), kt.gameBridge.subscribe("inventory", jk), kt.gameBridge.subscribe("itemIconsVersion", (() => {
+        Xk.clear(), jk()
       })))
     }
-    var TR = Ui(442),
-      qR = Ui(44325);
+    var hS = Bt(461),
+      OS = Bt(44369);
 
-    function hR(ii) {
-      return ii.map(Math.floor).join(" ")
+    function jS(tt) {
+      return tt.map(Math.floor).join(" ")
     }
 
-    function gR(ii) {
-      return null === ii.amount || 1 === ii.amount ? ii.name : `${ii.amount} ${ii.name}`
+    function PS(tt) {
+      return null === tt.amount || 1 === tt.amount ? tt.name : `${tt.amount} ${tt.name}`
     }
-    var rR = Ui(43984);
+    var cS = Bt(44046);
 
-    function kR(ii) {
-      var ui, Ui, ei;
-      if (!ii) return rR.h;
-      const Ri = ii.playerFeet();
-      if (!Ri) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function bS(tt) {
+      var rt, Bt, kt;
+      if (!tt) return cS.e;
+      const St = tt.playerFeet();
+      if (!St) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: Wi,
-        heldSlot: mi
-      } = ii.inventory();
-      return function(ii) {
-        const ui = [];
-        null !== ii.game && ui.push(`Game: ${ii.game}.`);
-        const Ui = null === ii.health ? "" : `, health ${Math.round(ii.health)}${null===ii.maxHealth?"":` of ${Math.round(ii.maxHealth)}`}`;
-        ui.push(`The player (the creator) stands at ${hR(ii.position)}${Ui}, ${ii.creative?"in":"not in"} creative mode.`);
-        const ei = ii.slots[ii.heldSlot];
-        ui.push(ei ? `Holding (slot ${ii.heldSlot}): ${gR(ei)}.` : `Holding nothing (slot ${ii.heldSlot} is empty).`);
-        const Ri = ii.slots.flatMap(((ii, ui) => ii ? [`slot ${ui}: ${gR(ii)}`] : []));
-        ui.push(Ri.length > 0 ? `Inventory: ${Ri.join(", ")}.` : "Inventory: empty.");
-        const Wi = ui => Math.hypot(ui.position[0] - ii.position[0], ui.position[1] - ii.position[1], ui.position[2] - ii.position[2]),
-          mi = [...ii.nearby].sort(((ii, ui) => Wi(ii) - Wi(ui)));
-        if (0 === mi.length) ui.push("No other players or mobs are near enough to see.");
+        slots: Nt,
+        heldSlot: gt
+      } = tt.inventory();
+      return function(tt) {
+        const rt = [];
+        null !== tt.game && rt.push(`Game: ${tt.game}.`);
+        const Bt = null === tt.health ? "" : `, health ${Math.round(tt.health)}${null===tt.maxHealth?"":` of ${Math.round(tt.maxHealth)}`}`;
+        rt.push(`The player (the creator) stands at ${jS(tt.position)}${Bt}, ${tt.creative?"in":"not in"} creative mode.`);
+        const kt = tt.slots[tt.heldSlot];
+        rt.push(kt ? `Holding (slot ${tt.heldSlot}): ${PS(kt)}.` : `Holding nothing (slot ${tt.heldSlot} is empty).`);
+        const St = tt.slots.flatMap(((tt, rt) => tt ? [`slot ${rt}: ${PS(tt)}`] : []));
+        rt.push(St.length > 0 ? `Inventory: ${St.join(", ")}.` : "Inventory: empty.");
+        const Nt = rt => Math.hypot(rt.position[0] - tt.position[0], rt.position[1] - tt.position[1], rt.position[2] - tt.position[2]),
+          gt = [...tt.nearby].sort(((tt, rt) => Nt(tt) - Nt(rt)));
+        if (0 === gt.length) rt.push("No other players or mobs are near enough to see.");
         else {
-          ui.push("Near them, nearest first:");
-          for (const ii of mi.slice(0, 20)) {
-            const Ui = "player" === ii.kind ? `player "${ii.name||"?"}"` : ii.name && ii.name !== ii.kind ? `${ii.kind} "${ii.name}"` : ii.kind,
-              ei = Math.round(Wi(ii));
-            ui.push(`- ${Ui} at ${hR(ii.position)}, ${ei} block${1===ei?"":"s"} away`)
+          rt.push("Near them, nearest first:");
+          for (const tt of gt.slice(0, 20)) {
+            const Bt = "player" === tt.kind ? `player "${tt.name||"?"}"` : tt.name && tt.name !== tt.kind ? `${tt.kind} "${tt.name}"` : tt.kind,
+              kt = Math.round(Nt(tt));
+            rt.push(`- ${Bt} at ${jS(tt.position)}, ${kt} block${1===kt?"":"s"} away`)
           }
-          mi.length > 20 && ui.push(`- and ${mi.length-20} more further away`)
+          gt.length > 20 && rt.push(`- and ${gt.length-20} more further away`)
         }
-        return ii.droppedItems > 0 && ui.push(`${ii.droppedItems} dropped item${1===ii.droppedItems?" is":"s are"} on the ground nearby.`), ui.join("\n")
+        return tt.droppedItems > 0 && rt.push(`${tt.droppedItems} dropped item${1===tt.droppedItems?" is":"s are"} on the ground nearby.`), rt.join("\n")
       }({
-        game: null !== (ui = (0, Bu.b)().gameNameWithVariation) && void 0 !== ui ? ui : null,
-        position: Ri,
-        health: null !== (Ui = Ii.e.get("_health")) && void 0 !== Ui ? Ui : null,
-        maxHealth: null !== (ei = Ii.e.get("_totalMaxHealth")) && void 0 !== ei ? ei : null,
-        creative: !0 === Ii.e.get("creative"),
-        heldSlot: mi,
-        slots: Wi,
-        nearby: ii.nearby(),
-        droppedItems: ii.droppedItems()
+        game: null !== (rt = (0, vr.b)().gameNameWithVariation) && void 0 !== rt ? rt : null,
+        position: St,
+        health: null !== (Bt = Dt.c.get("_health")) && void 0 !== Bt ? Bt : null,
+        maxHealth: null !== (kt = Dt.c.get("_totalMaxHealth")) && void 0 !== kt ? kt : null,
+        creative: !0 === Dt.c.get("creative"),
+        heldSlot: gt,
+        slots: Nt,
+        nearby: tt.nearby(),
+        droppedItems: tt.droppedItems()
       })
     }
 
-    function jR(ii) {
-      if (null === ii || void 0 === ii || !ii.isCoreRunning) return null;
+    function mS(tt) {
+      if (null === tt || void 0 === tt || !tt.isCoreRunning) return null;
       const {
-        api: ui,
-        chunks: Ui,
-        items: ei,
-        tables: Ri
-      } = ii;
+        api: rt,
+        chunks: Bt,
+        items: kt,
+        tables: St
+      } = tt;
       return {
         playerFeet() {
-          const ii = ui.bY(ui.localId);
-          return null !== ii && void 0 !== ii && ii.every(Number.isFinite) ? ii : null
+          const tt = rt.wZ(rt.localId);
+          return null !== tt && void 0 !== tt && tt.every(Number.isFinite) ? tt : null
         },
-        chunkBlocks: ii => Ui.isLoaded(ii[0], ii[1], ii[2]) ? (ii, ui, ei) => Ui.ov(ii, ui, ei) : null,
-        blockName: ii => Ri.nameOfId(ii),
+        chunkBlocks: tt => Bt.isLoaded(tt[0], tt[1], tt[2]) ? (tt, rt, kt) => Bt.Id(tt, rt, kt) : null,
+        blockName: tt => St.nameOfId(tt),
         inventory: () => ({
-          slots: ei.playerItems().map((ii => ii ? {
-            name: ii.name,
-            amount: ii.amount
+          slots: kt.playerItems().map((tt => tt ? {
+            name: tt.name,
+            amount: tt.amount
           } : null)),
-          heldSlot: ei.selectedSlot
+          heldSlot: kt.selectedSlot
         }),
         nearby() {
-          const Ui = [];
-          for (let Ri = 0; Ri < ui.idStr.length; Ri++) {
-            var ei;
-            const Wi = ui.idStr[Ri],
-              mi = ui.serverIds[Ri],
-              li = ui.kinds[Ri];
-            if (null === Wi || ui.isLocal(mi) || li >>> Hi.b !== Hi.r.Lifeform) continue;
-            const Gi = ui.bY(mi),
-              Ii = TR.f[li & Hi.f];
-            Gi && void 0 !== Ii && Ui.push({
-              kind: "Player" === Ii ? "player" : Ii,
-              name: null !== (ei = ii.clientApi.getEntityName(Wi)) && void 0 !== ei ? ei : null,
-              position: Gi
+          const Bt = [];
+          for (let St = 0; St < rt.idStr.length; St++) {
+            var kt;
+            const Nt = rt.idStr[St],
+              gt = rt.serverIds[St],
+              Lt = rt.kinds[St];
+            if (null === Nt || rt.isLocal(gt) || Lt >>> Ft.d !== Ft.s.Lifeform) continue;
+            const Yt = rt.wZ(gt),
+              Dt = hS.g[Lt & Ft.e];
+            Yt && void 0 !== Dt && Bt.push({
+              kind: "Player" === Dt ? "player" : Dt,
+              name: null !== (kt = tt.clientApi.getEntityName(Nt)) && void 0 !== kt ? kt : null,
+              position: Yt
             })
           }
-          return Ui
+          return Bt
         },
         droppedItems() {
-          let ii = 0;
-          for (let Ui = 0; Ui < ui.idStr.length; Ui++) null !== ui.idStr[Ui] && ui.kinds[Ui] >>> Hi.b === Hi.r.Item && ii++;
-          return ii
+          let tt = 0;
+          for (let Bt = 0; Bt < rt.idStr.length; Bt++) null !== rt.idStr[Bt] && rt.kinds[Bt] >>> Ft.d === Ft.s.Item && tt++;
+          return tt
         }
       }
     }
-    const nR = {
-        worldCodeAiChunk: ii => Promise.resolve(function(ii, ui) {
-          if (!ii) return rR.d;
-          const Ui = ii.playerFeet();
-          if (!Ui) return "The player isn't in the world yet, so no blocks can be seen.";
-          const ei = Vi.e.HS,
-            Ri = (0, qR.e)(null !== ui && void 0 !== ui ? ui : Ui, ei),
-            Wi = ii.chunkBlocks(Ri);
-          return Wi ? (0, qR.b)(Ri, ei, ((ui, Ui, ei) => {
-            const Ri = Wi(ui, Ui, ei);
-            return 0 === Ri ? null : ii.blockName(Ri).split("|")[0]
-          }), Ui) : `The chunk from ${Ri.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${Ui.map(Math.floor).join(" ")}.`
-        }(jR((0, mi.k)()), ii)),
-        worldCodeAiGameState: () => Promise.resolve(kR(jR((0, mi.k)())))
+    const yS = {
+        worldCodeAiChunk: tt => Promise.resolve(function(tt, rt) {
+          if (!tt) return cS.b;
+          const Bt = tt.playerFeet();
+          if (!Bt) return "The player isn't in the world yet, so no blocks can be seen.";
+          const kt = yt.h.vx,
+            St = (0, OS.f)(null !== rt && void 0 !== rt ? rt : Bt, kt),
+            Nt = tt.chunkBlocks(St);
+          return Nt ? (0, OS.c)(St, kt, ((rt, Bt, kt) => {
+            const St = Nt(rt, Bt, kt);
+            return 0 === St ? null : tt.blockName(St).split("|")[0]
+          }), Bt) : `The chunk from ${St.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${Bt.map(Math.floor).join(" ")}.`
+        }(mS((0, gt.l)()), tt)),
+        worldCodeAiGameState: () => Promise.resolve(bS(mS((0, gt.l)())))
       },
-      VR = function(ii) {
-        const ui = EU(),
-          ei = EU(),
-          Ri = new Set,
-          Wi = new Set,
-          mi = () => {
-            var ui, Ui;
-            return null !== (ui = null === (Ui = ii.runtime()) || void 0 === Ui ? void 0 : Ui.currentViewer) && void 0 !== ui ? ui : null
+      FS = function(tt) {
+        const rt = pB(),
+          kt = pB(),
+          St = new Set,
+          Nt = new Set,
+          gt = () => {
+            var rt, Bt;
+            return null !== (rt = null === (Bt = tt.runtime()) || void 0 === Bt ? void 0 : Bt.currentViewer) && void 0 !== rt ? rt : null
           };
-        let li = null,
-          Gi = null;
-        const Ii = (ii, ui) => ({
-            current: ii,
-            watch(Ui) {
-              let ei = ii();
-              return ui.add((() => {
-                const ui = ii();
-                ui !== ei && (ei = ui, Ui(ui))
+        let Lt = null,
+          Yt = null;
+        const Dt = (tt, rt) => ({
+            current: tt,
+            watch(Bt) {
+              let kt = tt();
+              return rt.add((() => {
+                const rt = tt();
+                rt !== kt && (kt = rt, Bt(rt))
               }))
             }
           }),
-          vi = ii => ({
-            watch: ui => (ii.add(ui), () => {
-              ii.delete(ui)
+          dt = tt => ({
+            watch: rt => (tt.add(rt), () => {
+              tt.delete(rt)
             })
           }),
-          Di = ii => {
-            const ui = mi(),
-              Ui = null === ui || void 0 === ui ? void 0 : ui.view;
-            ui && Ui && ui.seek(Math.max(0, Math.min(Ui.totalTicks - 1, Ui.xS + ii * ti._d)))
+          Ut = tt => {
+            const rt = gt(),
+              Bt = null === rt || void 0 === rt ? void 0 : rt.view;
+            rt && Bt && rt.seek(Math.max(0, Math.min(Bt.totalTicks - 1, Bt.kn + tt * wt.Gd)))
           },
-          Zi = {
-            replay: Ii((() => {
-              var ii;
-              const ui = mi(),
-                Ui = null !== (ii = null === ui || void 0 === ui ? void 0 : ui.view) && void 0 !== ii ? ii : null;
-              return null === ui || null === Ui || Ui.state === ti.Jd.None ? (li = null, null) : (li = (0, Pi.p)(li, {
-                id: ui.id,
-                xS: Ui.xS,
-                totalTicks: Ui.totalTicks,
-                ZP: ti._d,
-                playing: Ui.state === ti.Jd.Playing,
-                speed: Ui.speed,
-                cameraMode: Ui.cameraMode,
-                freecam: "freecam" === Ui.cameraMode
-              }), li)
-            }), ui),
-            replayEdits: Ii((() => {
-              var ii;
-              const ui = mi(),
-                Ui = null !== (ii = null === ui || void 0 === ui ? void 0 : ui.view) && void 0 !== ii ? ii : null;
-              return null === ui || null === Ui || Ui.state === ti.Jd.None ? (Gi = null, null) : (Gi = (0, Pi.p)(Gi, {
-                cameraKeyframes: [...ui.keyframes],
-                playbackMark: Ui.mark,
-                fileName: ui.fileName,
-                unsavedChanges: ui.unsavedChanges,
-                suggestSaveAs: ui.suggestSaveAs
-              }), Gi)
-            }), ui),
-            replayRecorder: Ii((() => {
-              var ui, Ui;
-              return null !== (ui = null === (Ui = ii.runtime()) || void 0 === Ui ? void 0 : Ui.recorder.current) && void 0 !== ui ? ui : nU.b.states.replayRecorder.current()
-            }), ei),
+          Mt = {
+            replay: Dt((() => {
+              var tt;
+              const rt = gt(),
+                Bt = null !== (tt = null === rt || void 0 === rt ? void 0 : rt.view) && void 0 !== tt ? tt : null;
+              return null === rt || null === Bt || Bt.state === wt.rd.None ? (Lt = null, null) : (Lt = (0, nt.q)(Lt, {
+                id: rt.id,
+                kn: Bt.kn,
+                totalTicks: Bt.totalTicks,
+                hn: wt.Gd,
+                playing: Bt.state === wt.rd.Playing,
+                speed: Bt.speed,
+                cameraMode: Bt.cameraMode,
+                freecam: "freecam" === Bt.cameraMode
+              }), Lt)
+            }), rt),
+            replayEdits: Dt((() => {
+              var tt;
+              const rt = gt(),
+                Bt = null !== (tt = null === rt || void 0 === rt ? void 0 : rt.view) && void 0 !== tt ? tt : null;
+              return null === rt || null === Bt || Bt.state === wt.rd.None ? (Yt = null, null) : (Yt = (0, nt.q)(Yt, {
+                cameraKeyframes: [...rt.keyframes],
+                playbackMark: Bt.mark,
+                fileName: rt.fileName,
+                unsavedChanges: rt.unsavedChanges,
+                suggestSaveAs: rt.suggestSaveAs
+              }), Yt)
+            }), rt),
+            replayRecorder: Dt((() => {
+              var rt, Bt;
+              return null !== (rt = null === (Bt = tt.runtime()) || void 0 === Bt ? void 0 : Bt.recorder.current) && void 0 !== rt ? rt : mB.b.states.replayRecorder.current()
+            }), kt),
             replayVideoExporting: {
-              current: kU.c,
-              watch: ii => (0, Si.k)("replayViewer|videoExportChanged", (() => {
-                ii((0, kU.c)())
+              current: cB.b,
+              watch: tt => (0, xt.j)("replayViewer|videoExportChanged", (() => {
+                tt((0, cB.b)())
               }))
             }
           },
-          Xi = {
-            replayUiActionRequested: vi(Wi),
-            replayViewerRequested: vi(Ri)
+          it = {
+            replayUiActionRequested: dt(Nt),
+            replayViewerRequested: dt(St)
           },
-          Qi = ii => {
-            for (const ui of Ri) ui(ii)
+          Wt = tt => {
+            for (const rt of St) rt(tt)
           },
-          zi = () => {
-            var ei;
-            !0 === (null === (ei = mi()) || void 0 === ei ? void 0 : ei.isOpen) && Promise.all([Ui.e(138), Ui.e(93)]).then((() => Ui(65224))).then((Ui => {
+          ft = () => {
+            var kt;
+            !0 === (null === (kt = gt()) || void 0 === kt ? void 0 : kt.isOpen) && Promise.all([Bt.e(138), Bt.e(93)]).then((() => Bt(65090))).then((Bt => {
               let {
-                startWasmReplayVideoExport: ei
-              } = Ui;
-              return ei({
-                viewer: mi,
+                startWasmReplayVideoExport: kt
+              } = Bt;
+              return kt({
+                viewer: gt,
                 canvas: () => {
-                  var ui, Ui;
-                  return null !== (ui = null === (Ui = ii.canvas) || void 0 === Ui ? void 0 : Ui.call(ii)) && void 0 !== ui ? ui : null
+                  var rt, Bt;
+                  return null !== (rt = null === (Bt = tt.canvas) || void 0 === Bt ? void 0 : Bt.call(tt)) && void 0 !== rt ? rt : null
                 },
-                watchViewer: ui.add,
-                requestViewer: Qi
+                watchViewer: rt.add,
+                requestViewer: Wt
               })
-            }), (ii => {
-              console.error("Couldn't load the video export", ii), XU.NotificationProvider.showAlertPopup({
+            }), (tt => {
+              console.error("Couldn't load the video export", tt), MB.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((ii => {
-              console.error("The video export failed", ii)
+            })).catch((tt => {
+              console.error("The video export failed", tt)
             }))
           },
-          Yi = {
-            replayAction(ii) {
-              if ((0, kU.c)()) return;
-              const ui = mi();
-              switch (ii) {
+          Kt = {
+            replayAction(tt) {
+              if ((0, cB.b)()) return;
+              const rt = gt();
+              switch (tt) {
                 case "replaySkipBack":
-                  Di(-1);
+                  Ut(-1);
                   break;
                 case "replaySkipForward":
-                  Di(1);
+                  Ut(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== ui && void 0 !== ui && ui.view && ui.setSpeed((0, rU.g)(ui.view.speed, "replaySpeedUp" === ii ? "up" : "down"));
+                  null !== rt && void 0 !== rt && rt.view && rt.setSpeed((0, PB.e)(rt.view.speed, "replaySpeedUp" === tt ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === ui || void 0 === ui || ui.addKeyframe()
+                  null === rt || void 0 === rt || rt.addKeyframe()
               }
             },
-            setReplayPlaying(ii) {
-              var ui, Ui;
-              (0, kU.c)() || (ii ? null === (ui = mi()) || void 0 === ui || ui.play() : null === (Ui = mi()) || void 0 === Ui || Ui.pause())
+            setReplayPlaying(tt) {
+              var rt, Bt;
+              (0, cB.b)() || (tt ? null === (rt = gt()) || void 0 === rt || rt.play() : null === (Bt = gt()) || void 0 === Bt || Bt.pause())
             },
-            seekReplay(ii) {
-              var ui;
+            seekReplay(tt) {
+              var rt;
               let {
-                xS: Ui,
-                ignorePlaybackMark: ei
-              } = ii;
-              null === (ui = mi()) || void 0 === ui || ui.seek(Ui, null !== ei && void 0 !== ei && ei)
+                kn: Bt,
+                ignorePlaybackMark: kt
+              } = tt;
+              null === (rt = gt()) || void 0 === rt || rt.seek(Bt, null !== kt && void 0 !== kt && kt)
             },
-            setReplayCameraMode(ii) {
-              var ui;
-              null === (ui = mi()) || void 0 === ui || ui.setCameraMode(ii)
+            setReplayCameraMode(tt) {
+              var rt;
+              null === (rt = gt()) || void 0 === rt || rt.setCameraMode(tt)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(ii) {
-              var ui;
-              null === (ui = mi()) || void 0 === ui || ui.setKeyframe(ii)
+            setReplayCameraKeyframe(tt) {
+              var rt;
+              null === (rt = gt()) || void 0 === rt || rt.setKeyframe(tt)
             },
-            moveReplayCameraKeyframe(ii) {
-              var ui;
+            moveReplayCameraKeyframe(tt) {
+              var rt;
               let {
-                from: Ui,
-                to: ei
-              } = ii;
-              null === (ui = mi()) || void 0 === ui || ui.moveKeyframe(Ui, ei)
+                from: Bt,
+                to: kt
+              } = tt;
+              null === (rt = gt()) || void 0 === rt || rt.moveKeyframe(Bt, kt)
             },
-            deleteReplayCameraKeyframes(ii) {
-              var ui;
+            deleteReplayCameraKeyframes(tt) {
+              var rt;
               let {
-                start: Ui,
-                end: ei
-              } = ii;
-              null === (ui = mi()) || void 0 === ui || ui.deleteKeyframes(Ui, ei)
+                start: Bt,
+                end: kt
+              } = tt;
+              null === (rt = gt()) || void 0 === rt || rt.deleteKeyframes(Bt, kt)
             },
-            setReplayPlaybackMark(ii) {
-              var ui;
-              null === (ui = mi()) || void 0 === ui || ui.setMark(ii)
+            setReplayPlaybackMark(tt) {
+              var rt;
+              null === (rt = gt()) || void 0 === rt || rt.setMark(tt)
             },
             playReplayFromStart() {
-              var ii;
-              null === (ii = mi()) || void 0 === ii || ii.playFromStart()
+              var tt;
+              null === (tt = gt()) || void 0 === tt || tt.playFromStart()
             },
-            cropReplay(ii) {
-              var ui, Ui;
+            cropReplay(tt) {
+              var rt, Bt;
               let {
-                start: ei,
-                end: Ri
-              } = ii;
-              return !(0, kU.c)() && (null !== (ui = null === (Ui = mi()) || void 0 === Ui ? void 0 : Ui.crop(ei, Ri)) && void 0 !== ui && ui)
+                start: kt,
+                end: St
+              } = tt;
+              return !(0, cB.b)() && (null !== (rt = null === (Bt = gt()) || void 0 === Bt ? void 0 : Bt.crop(kt, St)) && void 0 !== rt && rt)
             },
-            holdReplayForShaderPackFailure(ii) {
-              const ui = mi();
-              ui && (ui.holdForShaderPackFailure(), function(ii) {
-                Ui.e(166).then((() => Ui(42198))).then((ui => {
+            holdReplayForShaderPackFailure(tt) {
+              const rt = gt();
+              rt && (rt.holdForShaderPackFailure(), function(tt) {
+                Bt.e(166).then((() => Bt(42281))).then((rt => {
                   let {
-                    shaderPackPage: Ui
-                  } = ui;
-                  Ui.block(ii)
-                })).catch((ii => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", ii)
+                    shaderPackPage: Bt
+                  } = rt;
+                  Bt.block(tt)
+                })).catch((tt => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", tt)
                 }))
-              }(ii))
+              }(tt))
             },
             exportReplayVideo() {
-              zi()
+              ft()
             },
             toggleRecording() {
-              var ui;
-              null === (ui = ii.runtime()) || void 0 === ui || ui.recorder.toggleRecording()
+              var rt;
+              null === (rt = tt.runtime()) || void 0 === rt || rt.recorder.toggleRecording()
             },
             saveClip() {
-              var ui;
-              null === (ui = ii.runtime()) || void 0 === ui || ui.recorder.saveClip()
+              var rt;
+              null === (rt = tt.runtime()) || void 0 === rt || rt.recorder.saveClip()
             },
-            setRecorderPrefs(ui) {
-              var Ui;
+            setRecorderPrefs(rt) {
+              var Bt;
               let {
-                clipping: ei,
-                clipSeconds: Ri
-              } = ui;
-              null === (Ui = ii.runtime()) || void 0 === Ui || Ui.recorder.setPrefs(ei, Ri)
+                clipping: kt,
+                clipSeconds: St
+              } = rt;
+              null === (Bt = tt.runtime()) || void 0 === Bt || Bt.recorder.setPrefs(kt, St)
             },
-            setReplayViewerOpen(ui) {
-              var Ui;
-              (0, ku.h)(ui) && (null === (Ui = ii.runtime()) || void 0 === Ui || Ui.recorder.viewerShown(ui))
+            setReplayViewerOpen(rt) {
+              var Bt;
+              (0, cr.g)(rt) && (null === (Bt = tt.runtime()) || void 0 === Bt || Bt.recorder.viewerShown(rt))
             },
-            recordFlyingMiddleText(ui) {
-              var Ui;
+            recordFlyingMiddleText(rt) {
+              var Bt;
               let {
-                content: ei,
-                ER: Ri,
-                angle: Wi,
-                fR: mi
-              } = ui;
-              null === (Ui = ii.runtime()) || void 0 === Ui || Ui.recorder.recordFlyingText(JSON.stringify(ei), Ri, Wi, mi)
+                content: kt,
+                sS: St,
+                angle: Nt,
+                CS: gt
+              } = rt;
+              null === (Bt = tt.runtime()) || void 0 === Bt || Bt.recorder.recordFlyingText(JSON.stringify(kt), St, Nt, gt)
             },
-            dragReplayCamera(ui) {
-              var Ui;
+            dragReplayCamera(rt) {
+              var Bt;
               let {
-                dx: ei,
-                dy: Ri
-              } = ui;
-              null === (Ui = ii.freecam()) || void 0 === Ui || Ui.drag(ei, Ri)
+                dx: kt,
+                dy: St
+              } = rt;
+              null === (Bt = tt.freecam()) || void 0 === Bt || Bt.drag(kt, St)
             },
-            moveReplayFreecam(ui) {
-              var Ui;
-              null === (Ui = ii.freecam()) || void 0 === Ui || Ui.move(ui)
+            moveReplayFreecam(rt) {
+              var Bt;
+              null === (Bt = tt.freecam()) || void 0 === Bt || Bt.move(rt)
             },
-            holdReplayFreecamVertical(ui) {
-              var Ui;
+            holdReplayFreecamVertical(rt) {
+              var Bt;
               let {
-                action: ei,
-                held: Ri
-              } = ui;
-              null === (Ui = ii.freecam()) || void 0 === Ui || Ui.holdVertical(ei, Ri)
+                action: kt,
+                held: St
+              } = rt;
+              null === (Bt = tt.freecam()) || void 0 === Bt || Bt.holdVertical(kt, St)
             }
           },
-          di = ii => {
-            var ui;
-            const Ui = mi(),
-              ei = null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.view) && void 0 !== ui ? ui : null;
-            VU.has(ii) ? (ii => {
-              for (const ui of Wi) ui(ii)
-            })(ii) : HU.has(ii) ? Yi.replayAction(ii) : "replayPlayPause" === ii ? Ui && ei && ei.state !== ti.Jd.None && Yi.setReplayPlaying(ei.state !== ti.Jd.Playing) : "replayChangeCameraMode" === ii ? null === Ui || void 0 === Ui || Ui.cycleCameraMode() : "replayExit" === ii ? !0 === (null === Ui || void 0 === Ui ? void 0 : Ui.inPlayback) && (0, Bu.m)((0, jU.e)()) : "replayExportVideo" === ii && zi()
+          Zt = tt => {
+            var rt;
+            const Bt = gt(),
+              kt = null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.view) && void 0 !== rt ? rt : null;
+            yB.has(tt) ? (tt => {
+              for (const rt of Nt) rt(tt)
+            })(tt) : FB.has(tt) ? Kt.replayAction(tt) : "replayPlayPause" === tt ? Bt && kt && kt.state !== wt.rd.None && Kt.setReplayPlaying(kt.state !== wt.rd.Playing) : "replayChangeCameraMode" === tt ? null === Bt || void 0 === Bt || Bt.cycleCameraMode() : "replayExit" === tt ? !0 === (null === Bt || void 0 === Bt ? void 0 : Bt.inPlayback) && (0, vr.m)((0, bB.e)()) : "replayExportVideo" === tt && ft()
           };
-        let si = !1;
+        let Xt = !1;
         return {
-          states: Zi,
-          events: Xi,
-          commands: Yi,
+          states: Mt,
+          events: it,
+          commands: Kt,
           lookups: {
             replayCamera() {
-              var ui, Ui, ei;
-              return !0 !== (null === (ui = mi()) || void 0 === ui ? void 0 : ui.isOpen) ? null : null !== (Ui = null === (ei = ii.cameraView) || void 0 === ei ? void 0 : ei.call(ii)) && void 0 !== Ui ? Ui : null
+              var rt, Bt, kt;
+              return !0 !== (null === (rt = gt()) || void 0 === rt ? void 0 : rt.isOpen) ? null : null !== (Bt = null === (kt = tt.cameraView) || void 0 === kt ? void 0 : kt.call(tt)) && void 0 !== Bt ? Bt : null
             },
             leaveGameReloadsPage() {
-              var ii;
-              return !0 === (null === (ii = mi()) || void 0 === ii ? void 0 : ii.inPlayback)
+              var tt;
+              return !0 === (null === (tt = gt()) || void 0 === tt ? void 0 : tt.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var ii;
-              const Ui = !0 === (null === (ii = mi()) || void 0 === ii ? void 0 : ii.inPlayback);
-              Ui !== si && (si = Ui, Si.h.dS("connectedGameChanged")), ui.fire()
+              var tt;
+              const Bt = !0 === (null === (tt = gt()) || void 0 === tt ? void 0 : tt.inPlayback);
+              Bt !== Xt && (Xt = Bt, xt.g.Fx("connectedGameChanged")), rt.fire()
             },
-            recorderChanged: ei.fire,
-            keyDown: ii => {
-              var ui;
-              switch (ii) {
+            recorderChanged: kt.fire,
+            keyDown: tt => {
+              var rt;
+              switch (tt) {
                 case "recordGame":
-                  return void Yi.toggleRecording();
+                  return void Kt.toggleRecording();
                 case "recordClip":
-                  return void((0, ku.e)() || Yi.saveClip())
-              }(0, kU.c)() || ("replayViewerOpen" !== ii ? ii.startsWith("replay") && ((0, ku.e)() || !0 === (null === (ui = mi()) || void 0 === ui ? void 0 : ui.inPlayback)) && di(ii) : Qi("toggle"))
+                  return void((0, cr.c)() || Kt.saveClip())
+              }(0, cB.b)() || ("replayViewerOpen" !== tt ? tt.startsWith("replay") && ((0, cr.c)() || !0 === (null === (rt = gt()) || void 0 === rt ? void 0 : rt.inPlayback)) && Zt(tt) : Wt("toggle"))
             }
           }
         }
       }({
-        runtime: Ri.p,
+        runtime: St.o,
         cameraView: () => {
-          var ii;
-          const ui = null === (ii = (0, mi.k)()) || void 0 === ii ? void 0 : ii.renderFrame;
-          if (!ui) return null;
-          const [Ui, ei, Ri] = ui.cameraPosition, [Wi, li, Gi] = ui.cameraDirection;
+          var tt;
+          const rt = null === (tt = (0, gt.l)()) || void 0 === tt ? void 0 : tt.renderFrame;
+          if (!rt) return null;
+          const [Bt, kt, St] = rt.cameraPosition, [Nt, Lt, Yt] = rt.cameraDirection;
           return {
-            position: [Ui, ei, Ri],
-            direction: [Wi, li, Gi]
+            position: [Bt, kt, St],
+            direction: [Nt, Lt, Yt]
           }
         },
         canvas: () => {
-          var ii, ui, Ui;
-          return null !== (ii = null === (ui = (Ui = (0, Wi.N)()).canvas) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : null
+          var tt, rt, Bt;
+          return null !== (tt = null === (rt = (Bt = (0, Nt.G)()).canvas) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : null
         },
-        freecam: Ri.l
+        freecam: St.l
       }),
-      HR = {
+      pS = {
         states: {
-          ...su,
-          ...hu.j,
-          ...VR.states,
-          ...yU,
-          ...uu
+          ...Zr,
+          ...Or.j,
+          ...FS.states,
+          ...CB,
+          ...tr
         },
         events: {
-          ...Ou,
-          ...ki,
-          ...hu.f,
-          ...ci.c,
-          ...ie.l,
-          ...VR.events,
-          ...KU,
-          ...Ki.j
+          ...Xr,
+          ...ct,
+          ...Or.f,
+          ...ut.e,
+          ...EB.j,
+          ...FS.events,
+          ...VB,
+          ...Tt.k
         },
         commands: {
-          ...yi,
-          ...Tu,
-          ...ni,
-          ...hu.d,
-          ...dU,
-          ...CU,
-          ...Ki.h,
-          ...Cu,
-          ...VR.commands,
-          ...JU,
-          ...Uu,
-          ...me,
-          ...gu
+          ...Vt,
+          ...wr,
+          ...mt,
+          ...Or.c,
+          ...KB,
+          ...RB,
+          ...Tt.i,
+          ...Rr,
+          ...FS.commands,
+          ...eB,
+          ...rr,
+          ...Nk,
+          ...jr
         },
         queries: {
-          ...hu.i,
-          ...nR
+          ...Or.h,
+          ...yS
         },
         lookups: {
-          ...qu,
-          ...Ji,
-          ...ie.o,
-          ...VR.lookups,
-          ...Ni,
-          ...gU,
-          ...We,
-          ...eu
+          ...hr,
+          ...Ht,
+          ...EB.k,
+          ...FS.lookups,
+          ...Ct,
+          ...jB,
+          ...Sk,
+          ...Br
         }
       };
 
-    function ER() {
-      (0, li.i)(ri.n), (0, Ri.r)(VR.feed), (0, ci.f)(), OU(), wU || (wU = !0, (0, ri.l)(ai.r, (ii => {
-        const ui = (0, Mi.h)(ai.r, ii);
-        (0, Mi.e)(ui) && Si.h.dS("showShopFromServer", {
-          toggle: ui.kW,
-          jW: ui.jW
+    function aS() {
+      (0, Lt.f)(Pt.i), (0, St.s)(FS.feed), (0, ut.g)(), XB(), HB || (HB = !0, (0, Pt.h)(zt.w, (tt => {
+        const rt = (0, ot.e)(zt.w, tt);
+        (0, ot.c)(rt) && xt.g.Fx("showShopFromServer", {
+          toggle: rt.sN,
+          CN: rt.CN
         }, !0)
-      })), (0, ri.l)(Oi.Dc.OverShopInfo, (ii => {
-        const ui = (0, Mi.l)(ii);
-        (0, Mi.e)(ui) && Si.h.dS("overShopInfo", ui.info, !0)
-      })), (0, ri.l)(Oi.Dc.ShowShopTutorial, (() => {
-        Si.h.dS("showShopTutorial", null, !0)
-      }))), aU || (aU = !0, (0, ri.f)((() => {
-        var ii;
-        (0, cU.resetLeaveEvents)(), null === (ii = AU) || void 0 === ii || ii(), AU = (0, ri.c)() ? (0, FU.onVisitSessionGameServerConnected)(ri.c) : null, (0, ri.c)() || Si.h.wZ()
-      })), (0, ri.l)(Oi.Dc.SetCookie, (ii => {
-        const ui = (0, Mi.l)(ii),
-          Ui = (0, Bu.b)().gameNameWithVariation;
-        (0, Mi.e)(ui) && "string" === typeof ui.key && null !== Ui && (0, oU.setCookie)(Ui, ui.key, ui.value)
-      })), (0, ri.l)(Oi.Dc.LeaveValues, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ((0, Mi.e)(ui) && "string" === typeof ui.leaveEventType) {
+      })), (0, Pt.h)(Qt.Pc.OverShopInfo, (tt => {
+        const rt = (0, ot.f)(tt);
+        (0, ot.c)(rt) && xt.g.Fx("overShopInfo", rt.info, !0)
+      })), (0, Pt.h)(Qt.Pc.ShowShopTutorial, (() => {
+        xt.g.Fx("showShopTutorial", null, !0)
+      }))), qB || (qB = !0, (0, Pt.c)((() => {
+        var tt;
+        (0, TB.resetLeaveEvents)(), null === (tt = zB) || void 0 === tt || tt(), zB = (0, Pt.b)() ? (0, JB.onVisitSessionGameServerConnected)(Pt.b) : null, (0, Pt.b)() || xt.g.jW()
+      })), (0, Pt.h)(Qt.Pc.SetCookie, (tt => {
+        const rt = (0, ot.f)(tt),
+          Bt = (0, vr.b)().gameNameWithVariation;
+        (0, ot.c)(rt) && "string" === typeof rt.key && null !== Bt && (0, uB.setCookie)(Bt, rt.key, rt.value)
+      })), (0, Pt.h)(Qt.Pc.LeaveValues, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ((0, ot.c)(rt) && "string" === typeof rt.leaveEventType) {
           const {
-            leaveEventType: ii,
-            category: Ui,
-            subCategory: ei,
-            value: Ri
-          } = ui;
-          (0, cU.updateLeaveValue)({
-            leaveEventType: ii,
-            category: Ui,
-            subCategory: ei,
-            value: Ri
+            leaveEventType: tt,
+            category: Bt,
+            subCategory: kt,
+            value: St
+          } = rt;
+          (0, TB.updateLeaveValue)({
+            leaveEventType: tt,
+            category: Bt,
+            subCategory: kt,
+            value: St
           })
         }
-      })), (0, ri.l)(Oi.Dc.CustomAnalyticsEvent, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ((0, Mi.e)(ui) && "string" === typeof ui.cat1) {
+      })), (0, Pt.h)(Qt.Pc.CustomAnalyticsEvent, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ((0, ot.c)(rt) && "string" === typeof rt.cat1) {
           const {
-            cat1: ii,
-            cat2: Ui,
-            cat3: ei,
-            value: Ri
-          } = ui;
-          (0, cU.logCustomAnalyticsEvent)({
-            cat1: ii,
-            cat2: Ui,
-            cat3: ei,
-            value: Ri
+            cat1: tt,
+            cat2: Bt,
+            cat3: kt,
+            value: St
+          } = rt;
+          (0, TB.logCustomAnalyticsEvent)({
+            cat1: tt,
+            cat2: Bt,
+            cat3: kt,
+            value: St
           })
         }
-      })), (0, ri.l)(Oi.Dc.ProgressionEvent, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ((0, Mi.e)(ui)) {
+      })), (0, Pt.h)(Qt.Pc.ProgressionEvent, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ((0, ot.c)(rt)) {
           const {
-            type: ii,
-            location1: Ui,
-            location2: ei,
-            location3: Ri,
-            score: Wi
-          } = ui;
-          (0, cU.logProgressionEvent)({
-            type: ii,
-            location1: Ui,
-            location2: ei,
-            location3: Ri,
-            score: Wi
+            type: tt,
+            location1: Bt,
+            location2: kt,
+            location3: St,
+            score: Nt
+          } = rt;
+          (0, TB.logProgressionEvent)({
+            type: tt,
+            location1: Bt,
+            location2: kt,
+            location3: St,
+            score: Nt
           })
         }
-      })), (0, ri.l)(Oi.Dc.ResourceEvent, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ((0, Mi.e)(ui)) {
+      })), (0, Pt.h)(Qt.Pc.ResourceEvent, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ((0, ot.c)(rt)) {
           const {
-            type: ii,
-            resourceType: Ui,
-            amount: ei,
-            category: Ri,
-            itemName: Wi
-          } = ui;
-          (0, cU.logResourceEvent)({
-            type: ii,
-            resourceType: Ui,
-            amount: ei,
-            category: Ri,
-            itemName: Wi
+            type: tt,
+            resourceType: Bt,
+            amount: kt,
+            category: St,
+            itemName: Nt
+          } = rt;
+          (0, TB.logResourceEvent)({
+            type: tt,
+            resourceType: Bt,
+            amount: kt,
+            category: St,
+            itemName: Nt
           })
         }
-      })), (0, ri.l)(Oi.Dc.LeaderboardResponse, (ii => {
-        const ui = (0, Mi.l)(ii);
-        if ((0, Mi.e)(ui)) {
+      })), (0, Pt.h)(Qt.Pc.LeaderboardResponse, (tt => {
+        const rt = (0, ot.f)(tt);
+        if ((0, ot.c)(rt)) {
           const {
-            category: ii,
-            timeframe: Ui,
-            seeTop: ei,
-            data: Ri
-          } = ui;
-          Si.h.dS("leaderboardResponse", {
-            category: ii,
-            timeframe: Ui,
-            seeTop: ei,
-            data: Ri
+            category: tt,
+            timeframe: Bt,
+            seeTop: kt,
+            data: St
+          } = rt;
+          xt.g.Fx("leaderboardResponse", {
+            category: tt,
+            timeframe: Bt,
+            seeTop: kt,
+            data: St
           })
         }
-      })), (0, ri.l)(ai.x, (ii => {
-        const ui = (0, Mi.h)(ai.x, ii);
-        "string" === typeof ui && (0, xU.d)(ii.conn, ui)
-      })), (0, ri.l)(ai.A, (ii => {
-        const ui = (0, Mi.h)(ai.A, ii);
-        "string" === typeof ui && console.error(`[logErrorToConsole]: ${ui}`)
-      }))), Bi(), (0, ie.d)(), Lu || (Lu = !0, (0, ri.l)(ai.h, (ii => {
-        const ui = (0, Mi.h)(ai.h, ii);
-        void 0 !== ui && (0, pu.q)(ui)
-      }))), GU(), Fu(), mu || (mu = !0, (0, Wi.w)(lu)), ei.gameBridge.attach(HR), tR()
+      })), (0, Pt.h)(zt.E, (tt => {
+        const rt = (0, ot.e)(zt.E, tt);
+        "string" === typeof rt && (0, AB.c)(tt.conn, rt)
+      })), (0, Pt.h)(zt.F, (tt => {
+        const rt = (0, ot.e)(zt.F, tt);
+        "string" === typeof rt && console.error(`[logErrorToConsole]: ${rt}`)
+      }))), It(), (0, EB.e)(), Gr || (Gr = !0, (0, Pt.h)(zt.m, (tt => {
+        const rt = (0, ot.e)(zt.m, tt);
+        void 0 !== rt && (0, Ir.n)(rt)
+      }))), LB(), Jr(), Nr || (Nr = !0, (0, Nt.r)(gr)), kt.gameBridge.attach(pS), wS()
     }
   },
-  41744: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      e: () => li
+  41794: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt,
+      g: () => Lt
     });
-    var ei = Ui(41748);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(41799);
+    let St = null,
+      Nt = null;
 
-    function mi() {
-      return Ri ??= Ui.e(86).then((() => Ui(44560))).catch((ii => {
-        throw Ri = null, ii
-      })), Ri
+    function gt() {
+      return St ??= Bt.e(86).then((() => Bt(44592))).catch((tt => {
+        throw St = null, tt
+      })), St
     }
 
-    function li() {
-      return Wi ??= Promise.all([mi(), (0, ei.g)()]).then((ii => {
-        let [ui] = ii;
-        return ui
-      }), (ii => {
-        throw Wi = null, ii
-      })), Wi
+    function Lt() {
+      return Nt ??= Promise.all([gt(), (0, kt.d)()]).then((tt => {
+        let [rt] = tt;
+        return rt
+      }), (tt => {
+        throw Nt = null, tt
+      })), Nt
     }
   },
-  9990: (ii, ui, Ui) => {
-    function ei(ii) {
-      let ui = Wi[ii];
-      const Ui = ii.split(" ");
-      if (Ui.splice(Ui.length - 2, 2), Ui.length > 0) {
-        const ii = Ui.join(" "),
-          ei = Ri[ii];
-        ei && (ui = ei)
+  9987: (tt, rt, Bt) => {
+    function kt(tt) {
+      let rt = Nt[tt];
+      const Bt = tt.split(" ");
+      if (Bt.splice(Bt.length - 2, 2), Bt.length > 0) {
+        const tt = Bt.join(" "),
+          kt = St[tt];
+        kt && (rt = kt)
       }
-      return ui
+      return rt
     }
-    Ui.d(ui, {
-      d: () => Wi,
-      f: () => ei
+    Bt.d(rt, {
+      e: () => Nt,
+      g: () => kt
     });
-    const Ri = {
+    const St = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -2839,7 +2839,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      Wi = {
+      Nt = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -2847,33 +2847,33 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  42478: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      f: () => Ri,
-      g: () => Wi,
-      j: () => li,
-      m: () => Gi
+  42590: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      f: () => St,
+      i: () => Nt,
+      k: () => Lt,
+      o: () => Yt
     });
-    var ei = Ui(780);
-    const Ri = "Plugin|LobbyPromo|Offer",
-      Wi = "Plugin|LobbyPromo|Open",
-      mi = "Plugin|LobbyPromo|Close",
-      li = "lobbyPromoShown";
+    var kt = Bt(799);
+    const St = "Plugin|LobbyPromo|Offer",
+      Nt = "Plugin|LobbyPromo|Open",
+      gt = "Plugin|LobbyPromo|Close",
+      Lt = "lobbyPromoShown";
 
-    function Gi(ii) {
-      if (null === ii || "object" !== typeof ii) return null;
-      const ui = ii.pack;
-      return (0, ei.G)(ui) ? {
-        pack: ui
+    function Yt(tt) {
+      if (null === tt || "object" !== typeof tt) return null;
+      const rt = tt.pack;
+      return (0, kt.C)(rt) ? {
+        pack: rt
       } : null
     }
   },
-  10161: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  10144: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt
     });
-    const ei = {
+    const kt = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -3033,20 +3033,20 @@ export const modules = {
       }
     }
   },
-  39341: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei,
-      g: () => Ri
+  39383: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt,
+      f: () => St
     });
-    const ei = "bedwarsQuickBuy",
-      Ri = ["damage", "protection", "generator"]
+    const kt = "bedwarsQuickBuy",
+      St = ["damage", "protection", "generator"]
   },
-  8158: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  8128: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => kt
     });
-    const ei = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const kt = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

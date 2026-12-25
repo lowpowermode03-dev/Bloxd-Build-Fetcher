@@ -1,196 +1,196 @@
 export const id = 348;
 export const ids = [348];
 export const modules = {
-  44279: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Pi,
-      f: () => Gi,
-      i: () => vi
+  44349: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => nt,
+      g: () => Yt,
+      j: () => dt
     });
-    var ei = Ui(2618),
-      Ri = Ui(1605),
-      Wi = Ui(43943),
-      mi = Ui(43950),
-      li = Ui(43964);
-    const Gi = new class {
+    var kt = Bt(2579),
+      St = Bt(1588),
+      Nt = Bt(44e3),
+      gt = Bt(44005),
+      Lt = Bt(44019);
+    const Yt = new class {
       constructor() {
         this.members = new Map
       }
-      apply(ii) {
-        const ui = {
+      apply(tt) {
+        const rt = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const ei of ii.KR) {
-          let ii = this.members.get(ei.cR);
-          if (ii || (ii = {
+        for (const kt of tt.qS) {
+          let tt = this.members.get(kt.zS);
+          if (tt || (tt = {
               name: null,
               settings: {}
-            }, this.members.set(ei.cR, ii), ui.added.push(ei.cR)), null !== ei.oR && (ii.name = ei.oR), null !== ei.FR || ei.xR.length > 0) {
-            const Ui = null === ei.FR ? {} : JSON.parse(ei.FR);
-            Object.assign(ii.settings, Ui);
-            for (const ui of ei.xR) delete ii.settings[ui], Ui[ui] = void 0;
-            ui.settingChanges.push({
-              playerId: ei.cR,
-              settings: Ui
+            }, this.members.set(kt.zS, tt), rt.added.push(kt.zS)), null !== kt.lS && (tt.name = kt.lS), null !== kt.oS || kt.eS.length > 0) {
+            const Bt = null === kt.oS ? {} : JSON.parse(kt.oS);
+            Object.assign(tt.settings, Bt);
+            for (const rt of kt.eS) delete tt.settings[rt], Bt[rt] = void 0;
+            rt.settingChanges.push({
+              playerId: kt.zS,
+              settings: Bt
             })
           }
         }
-        for (const ei of ii.aR) {
-          const ii = this.members.get(ei);
-          var Ui;
-          if (ii) this.members.delete(ei), ui.removed.push({
-            playerId: ei,
-            name: null !== (Ui = ii.name) && void 0 !== Ui ? Ui : void 0
+        for (const kt of tt.HS) {
+          const tt = this.members.get(kt);
+          var Bt;
+          if (tt) this.members.delete(kt), rt.removed.push({
+            playerId: kt,
+            name: null !== (Bt = tt.name) && void 0 !== Bt ? Bt : void 0
           })
         }
-        return ui
+        return rt
       }
-      has(ii) {
-        return this.members.has(ii)
+      has(tt) {
+        return this.members.has(tt)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ii) {
-        var ui, Ui;
-        return null !== (ui = null === (Ui = this.members.get(ii)) || void 0 === Ui ? void 0 : Ui.name) && void 0 !== ui ? ui : void 0
+      getName(tt) {
+        var rt, Bt;
+        return null !== (rt = null === (Bt = this.members.get(tt)) || void 0 === Bt ? void 0 : Bt.name) && void 0 !== rt ? rt : void 0
       }
-      getSettings(ii) {
-        var ui;
-        return null === (ui = this.members.get(ii)) || void 0 === ui ? void 0 : ui.settings
+      getSettings(tt) {
+        var rt;
+        return null === (rt = this.members.get(tt)) || void 0 === rt ? void 0 : rt.settings
       }
-      getSetting(ii, ui) {
-        var Ui;
-        return null === (Ui = this.members.get(ii)) || void 0 === Ui ? void 0 : Ui.settings[ui]
+      getSetting(tt, rt) {
+        var Bt;
+        return null === (Bt = this.members.get(tt)) || void 0 === Bt ? void 0 : Bt.settings[rt]
       }
       clear() {
         this.members.clear()
       }
     };
-    let Ii = {};
+    let Dt = {};
 
-    function vi(ii) {
-      return Ii[ii]
+    function dt(tt) {
+      return Dt[tt]
     }
-    const Si = new Ri.b;
+    const xt = new St.d;
 
-    function Pi(ii) {
-      return Si.add(ii)
+    function nt(tt) {
+      return xt.add(tt)
     }
 
-    function Di(ii) {
-      Si.callEach(ii, "a roster listener")
-    }(0, li.l)(Wi._, (ii => {
-      const ui = (0, mi.h)(Wi._, ii);
-      if (void 0 === ui) return;
-      const Ui = ui.KR.some((ii => {
+    function Ut(tt) {
+      xt.callEach(tt, "a roster listener")
+    }(0, Lt.h)(Nt.eb, (tt => {
+      const rt = (0, gt.e)(Nt.eb, tt);
+      if (void 0 === rt) return;
+      const Bt = rt.qS.some((tt => {
           let {
-            cR: ui,
-            oR: Ui
-          } = ii;
-          return null !== Ui && Gi.has(ui) && Gi.getName(ui) !== Ui
+            zS: rt,
+            lS: Bt
+          } = tt;
+          return null !== Bt && Yt.has(rt) && Yt.getName(rt) !== Bt
         })),
         {
-          added: Ri,
-          removed: li,
-          settingChanges: Ii
-        } = Gi.apply(ui),
-        vi = new Set;
-      for (const ei of Ii)
-        for (const ii in ei.settings) vi.add(ii);
-      const Si = Ui || Ri.length > 0 || li.length > 0;
-      (Si || vi.has("hideNameSeed")) && function() {
-        const ii = new Map;
-        for (const ui of Gi.ids()) {
-          const Ui = Gi.getName(ui),
-            ei = Gi.getSetting(ui, "hideNameSeed");
-          void 0 !== Ui && void 0 !== ei && null !== ei && ii.set(Ui, ei)
+          added: St,
+          removed: Lt,
+          settingChanges: Dt
+        } = Yt.apply(rt),
+        dt = new Set;
+      for (const kt of Dt)
+        for (const tt in kt.settings) dt.add(tt);
+      const xt = Bt || St.length > 0 || Lt.length > 0;
+      (xt || dt.has("hideNameSeed")) && function() {
+        const tt = new Map;
+        for (const rt of Yt.ids()) {
+          const Bt = Yt.getName(rt),
+            kt = Yt.getSetting(rt, "hideNameSeed");
+          void 0 !== Bt && void 0 !== kt && null !== kt && tt.set(Bt, kt)
         }
-        ei.d.replaceAll(ii)
-      }(), Di({
+        kt.c.replaceAll(tt)
+      }(), Ut({
         kind: "roster",
-        members: Si,
-        settings: vi
+        members: xt,
+        settings: dt
       })
-    })), (0, li.l)(Wi.M, (ii => {
-      const ui = (0, mi.h)(Wi.M, ii);
-      if (void 0 !== ui) {
+    })), (0, Lt.h)(Nt.T, (tt => {
+      const rt = (0, gt.e)(Nt.T, tt);
+      if (void 0 !== rt) {
         for (const {
-            mU: ii,
-            lU: Ui,
-            GU: ei
+            nB: tt,
+            UB: Bt,
+            iB: kt
           }
-          of ui) Ii[ii] = {
-          ...Ii[ii],
-          [Ui]: ei
+          of rt) Dt[tt] = {
+          ...Dt[tt],
+          [Bt]: kt
         };
-        Di({
+        Ut({
           kind: "cosmetics",
-          updates: ui
+          updates: rt
         })
       }
-    })), (0, li.f)((() => {
-      Gi.clear(), Ii = {}, ei.d.clear(), Di({
+    })), (0, Lt.c)((() => {
+      Yt.clear(), Dt = {}, kt.c.clear(), Ut({
         kind: "reset",
         resume: !1
       })
-    })), (0, li.j)((() => {
-      Gi.clear(), Di({
+    })), (0, Lt.e)((() => {
+      Yt.clear(), Ut({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  55546: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      packetTapSource: () => Pi
+  55421: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      packetTapSource: () => nt
     });
-    var ei = Ui(2633),
-      Ri = Ui(43919),
-      Wi = Ui(8104),
-      mi = Ui(44279),
-      li = Ui(41913),
-      Gi = Ui(22),
-      Ii = (Ui(1771), Ui(42334), Ui(8120));
+    var kt = Bt(2600),
+      St = Bt(43977),
+      Nt = Bt(8079),
+      gt = Bt(44349),
+      Lt = Bt(41968),
+      Yt = Bt(13),
+      Dt = (Bt(1759), Bt(42423), Bt(8087));
 
-    function vi(ii) {
-      const ui = ii.host(),
-        Ui = [],
-        ei = [NaN, NaN, NaN];
-      let Wi = Number.MAX_SAFE_INTEGER,
-        mi = !1;
-      if (null !== ui && void 0 !== ui && ui.isCoreRunning)
-        if (ui.api.readPosition(ui.api.localId, ei)) {
-          mi = ui.chunks.isLoaded(ei[0], ei[1], ei[2]);
-          const ii = ui.api.apiView;
-          Wi = Math.max(Math.abs(Ri.v.localVel(ii, 0, 0)), Math.abs(Ri.v.localVel(ii, 0, 1)), Math.abs(Ri.v.localVel(ii, 0, 2))), mi || Ui.push("the player's chunk isn't stored")
-        } else Ui.push("the local player hasn't spawned");
-      else Ui.push("no game session");
-      const li = ii.header();
-      let vi = !0;
-      if (ii.rendererBound()) {
-        var Si, Pi;
-        const ii = null !== (Si = null === li || void 0 === li ? void 0 : li.firstView) && void 0 !== Si ? Si : Ii.ob.NotYet,
-          ui = null !== (Pi = null === li || void 0 === li ? void 0 : li.renderPending) && void 0 !== Pi ? Pi : 0;
-        ii === Ii.ob.NotYet && (vi = !1, Ui.push("the first view hasn't drawn")), 0 !== ui && (vi = !1, Ui.push(`${ui} renderer jobs pending`))
+    function dt(tt) {
+      const rt = tt.host(),
+        Bt = [],
+        kt = [NaN, NaN, NaN];
+      let Nt = Number.MAX_SAFE_INTEGER,
+        gt = !1;
+      if (null !== rt && void 0 !== rt && rt.isCoreRunning)
+        if (rt.api.readPosition(rt.api.localId, kt)) {
+          gt = rt.chunks.isLoaded(kt[0], kt[1], kt[2]);
+          const tt = rt.api.apiView;
+          Nt = Math.max(Math.abs(St.u.localVel(tt, 0, 0)), Math.abs(St.u.localVel(tt, 0, 1)), Math.abs(St.u.localVel(tt, 0, 2))), gt || Bt.push("the player's chunk isn't stored")
+        } else Bt.push("the local player hasn't spawned");
+      else Bt.push("no game session");
+      const Lt = tt.header();
+      let dt = !0;
+      if (tt.rendererBound()) {
+        var xt, nt;
+        const tt = null !== (xt = null === Lt || void 0 === Lt ? void 0 : Lt.firstView) && void 0 !== xt ? xt : Dt.$.NotYet,
+          rt = null !== (nt = null === Lt || void 0 === Lt ? void 0 : Lt.renderPending) && void 0 !== nt ? nt : 0;
+        tt === Dt.$.NotYet && (dt = !1, Bt.push("the first view hasn't drawn")), 0 !== rt && (dt = !1, Bt.push(`${rt} renderer jobs pending`))
       }
-      const Di = mi ? 0 : 1;
+      const Ut = gt ? 0 : 1;
       return {
-        gameState: Gi.c.get("gameState"),
-        playerChunkReady: mi,
-        pendingChunks: Di,
+        gameState: Yt.e.get("gameState"),
+        playerChunkReady: gt,
+        pendingChunks: Ut,
         pendingByQueue: {
-          playerChunk: Di
+          playerChunk: Ut
         },
-        sceneReady: vi,
-        notReady: Ui,
-        playerPosition: ei,
-        playerSpeed: Wi
+        sceneReady: dt,
+        notReady: Bt,
+        playerPosition: kt,
+        playerSpeed: Nt
       }
     }
-    const Si = [
+    const xt = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function Pi(ii) {
-      const ui = () => {
-          const ii = (0, li.k)();
-          return null !== ii && void 0 !== ii && ii.isCoreRunning ? ii : null
+    function nt(tt) {
+      const rt = () => {
+          const tt = (0, Lt.l)();
+          return null !== tt && void 0 !== tt && tt.isCoreRunning ? tt : null
         },
-        Ui = [0, 0, 0];
+        Bt = [0, 0, 0];
       return {
         loadState: () => {
-          const Ui = vi({
-              host: li.k,
-              ...ii
+          const Bt = dt({
+              host: Lt.l,
+              ...tt
             }),
-            ei = ui(),
-            [Wi, mi, Gi] = Ui.playerPosition;
-          let Ii = 0;
-          if (ei && Number.isFinite(Wi) && Number.isFinite(mi) && Number.isFinite(Gi))
-            for (const [ii, ui, li] of Si) ei.chunks.isLoaded(Wi + ii * Ri.H, mi + ui * Ri.H, Gi + li * Ri.H) || Ii++;
-          else Ii = 1;
+            kt = rt(),
+            [Nt, gt, Yt] = Bt.playerPosition;
+          let Dt = 0;
+          if (kt && Number.isFinite(Nt) && Number.isFinite(gt) && Number.isFinite(Yt))
+            for (const [tt, rt, Lt] of xt) kt.chunks.isLoaded(Nt + tt * St.C, gt + rt * St.C, Yt + Lt * St.C) || Dt++;
+          else Dt = 1;
           return {
-            ...Ui,
-            pendingChunks: Ii,
+            ...Bt,
+            pendingChunks: Dt,
             pendingByQueue: {
-              ...Ui.pendingByQueue,
-              toRequest: Ii,
+              ...Bt.pendingByQueue,
+              toRequest: Dt,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var ui, Ui;
-          return null !== (ui = null === (Ui = ii.header()) || void 0 === Ui ? void 0 : Ui.tickIndex) && void 0 !== ui ? ui : null
+          var rt, Bt;
+          return null !== (rt = null === (Bt = tt.header()) || void 0 === Bt ? void 0 : Bt.tickIndex) && void 0 !== rt ? rt : null
         },
         pose: () => {
-          const ii = ui();
-          if (null === ii || void 0 === ii || !ii.api.readPosition(ii.api.localId, Ui)) return null;
-          const ei = ii.api.apiView;
+          const tt = rt();
+          if (null === tt || void 0 === tt || !tt.api.readPosition(tt.api.localId, Bt)) return null;
+          const kt = tt.api.apiView;
           return {
-            p: [Ui[0], Ui[1], Ui[2]],
-            h: Ri.v.heading(ei, 0),
-            pi: Ri.v.pitch(ei, 0)
+            p: [Bt[0], Bt[1], Bt[2]],
+            h: St.u.heading(kt, 0),
+            pi: St.u.pitch(kt, 0)
           }
         },
         eye: () => {
-          const ii = ui();
-          if (!ii) return null;
-          const Ui = ii.api.apiView;
-          return [Ri.v.Jii(Ui, 0, 0), Ri.v.Jii(Ui, 0, 1), Ri.v.Jii(Ui, 0, 2)]
+          const tt = rt();
+          if (!tt) return null;
+          const Bt = tt.api.apiView;
+          return [St.u.Rtt(Bt, 0, 0), St.u.Rtt(Bt, 0, 1), St.u.Rtt(Bt, 0, 2)]
         },
-        look: ii => {
-          const Ui = ui();
-          return !!Ui && (Ui.clientApi.turnCamera([ii[0], ii[1], ii[2]], 0), !0)
+        look: tt => {
+          const Bt = rt();
+          return !!Bt && (Bt.clientApi.turnCamera([tt[0], tt[1], tt[2]], 0), !0)
         },
-        move: ii => {
-          var Ui;
-          const ei = ui();
-          return null !== (Ui = null === ei || void 0 === ei ? void 0 : ei.padMove(ii.x, ii.y, ii.speed, ii.headingOffset, ii.padBits, 0)) && void 0 !== Ui && Ui
+        move: tt => {
+          var Bt;
+          const kt = rt();
+          return null !== (Bt = null === kt || void 0 === kt ? void 0 : kt.padMove(tt.x, tt.y, tt.speed, tt.headingOffset, tt.padBits, 0)) && void 0 !== Bt && Bt
         },
-        blockAt: (ii, Ui, ei) => {
-          const Ri = ui();
-          return Ri ? Ri.chunks.ov(ii, Ui, ei) : null
+        blockAt: (tt, Bt, kt) => {
+          const St = rt();
+          return St ? St.chunks.Id(tt, Bt, kt) : null
         },
-        roomPlayers: () => mi.f.ids().length,
+        roomPlayers: () => gt.g.ids().length,
         otherPlayerNames: () => {
-          var ii;
-          const Ui = null === (ii = ui()) || void 0 === ii ? void 0 : ii.api.localId;
-          return mi.f.ids().filter((ii => +ii !== Ui)).map((ii => mi.f.getName(ii))).filter((ii => !!ii))
+          var tt;
+          const Bt = null === (tt = rt()) || void 0 === tt ? void 0 : tt.api.localId;
+          return gt.g.ids().filter((tt => +tt !== Bt)).map((tt => gt.g.getName(tt))).filter((tt => !!tt))
         },
-        clientOption: ii => ei.e.values[ii],
-        onTicks: ii => (0, Wi.C)((ui => {
-          ui > 0 && ii()
+        clientOption: tt => kt.c.values[tt],
+        onTicks: tt => (0, Nt.y)((rt => {
+          rt > 0 && tt()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

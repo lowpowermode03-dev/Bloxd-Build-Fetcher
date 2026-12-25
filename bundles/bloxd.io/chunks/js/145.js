@@ -1,231 +1,231 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  8225: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi,
-      f: () => Pi,
-      i: () => Di,
-      k: () => Ii,
-      l: () => Xi,
-      n: () => Si,
-      p: () => Zi,
-      t: () => vi
+  8193: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Wt,
+      e: () => nt,
+      f: () => Ut,
+      j: () => Dt,
+      n: () => it,
+      o: () => xt,
+      r: () => Mt,
+      u: () => dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1996),
-      Wi = Ui(5062),
-      mi = Ui(1397);
-    const li = {
+    var kt = Bt(69),
+      St = Bt(1960),
+      Nt = Bt(4957),
+      gt = Bt(1366);
+    const Lt = {
         kind: "loading"
       },
-      Gi = "own";
-    const Ii = new class {
+      Yt = "own";
+    const Dt = new class {
       constructor() {
         this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
       getState() {
         return this.states
       }
-      subscribe(ii) {
-        return this.listeners.add(ii), () => {
-          this.listeners.delete(ii)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
-      load(ii, ui, Ui) {
-        ii !== this.userContext && (this.userContext = ii, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const ei = this.states.get(ui);
-        if (this.fetching.has(ui) || "loaded" === (null === ei || void 0 === ei ? void 0 : ei.kind) && !Ui) return;
-        this.fetching.add(ui), "loaded" !== (null === ei || void 0 === ei ? void 0 : ei.kind) && this.set(ui, li);
-        const Wi = ui === Gi ? {} : {
-            dbId: ui
+      load(tt, rt, Bt) {
+        tt !== this.userContext && (this.userContext = tt, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const kt = this.states.get(rt);
+        if (this.fetching.has(rt) || "loaded" === (null === kt || void 0 === kt ? void 0 : kt.kind) && !Bt) return;
+        this.fetching.add(rt), "loaded" !== (null === kt || void 0 === kt ? void 0 : kt.kind) && this.set(rt, Lt);
+        const Nt = rt === Yt ? {} : {
+            dbId: rt
           },
-          mi = this.generations.get(ui),
-          Ii = Ui => {
-            var ei;
-            ii === this.userContext && (this.fetching.delete(ui), mi === this.generations.get(ui) && ("loaded" !== Ui.kind && "loaded" === (null === (ei = this.states.get(ui)) || void 0 === ei ? void 0 : ei.kind) || this.set(ui, Ui)))
+          gt = this.generations.get(rt),
+          Dt = Bt => {
+            var kt;
+            tt === this.userContext && (this.fetching.delete(rt), gt === this.generations.get(rt) && ("loaded" !== Bt.kind && "loaded" === (null === (kt = this.states.get(rt)) || void 0 === kt ? void 0 : kt.kind) || this.set(rt, Bt)))
           };
-        Ri.d.makeSocialApiRequest("/social/creator-monetisation/status", ii, Wi, {
+        St.e.makeSocialApiRequest("/social/creator-monetisation/status", tt, Nt, {
           retries: 2
-        }).then((ii => {
-          Ii("ok" === ii.outcome ? {
+        }).then((tt => {
+          Dt("ok" === tt.outcome ? {
             kind: "loaded",
-            status: ii.status
+            status: tt.status
           } : {
             kind: "error"
           })
-        })).catch((ii => {
-          console.error("Failed to load creator monetisation status", ii), Ii({
+        })).catch((tt => {
+          console.error("Failed to load creator monetisation status", tt), Dt({
             kind: "error"
           })
         }))
       }
-      answered(ii, ui) {
-        ii === this.userContext && (this.setAnswer(ui.dbId, ui), this.setAnswer(Gi, ui))
+      answered(tt, rt) {
+        tt === this.userContext && (this.setAnswer(rt.dbId, rt), this.setAnswer(Yt, rt))
       }
-      setAnswer(ii, ui) {
-        var Ui;
-        this.generations.set(ii, (null !== (Ui = this.generations.get(ii)) && void 0 !== Ui ? Ui : 0) + 1), this.set(ii, {
+      setAnswer(tt, rt) {
+        var Bt;
+        this.generations.set(tt, (null !== (Bt = this.generations.get(tt)) && void 0 !== Bt ? Bt : 0) + 1), this.set(tt, {
           kind: "loaded",
-          status: ui
+          status: rt
         })
       }
-      set(ii, ui) {
-        this.states = new Map(this.states).set(ii, ui);
-        for (const Ui of this.listeners) Ui()
+      set(tt, rt) {
+        this.states = new Map(this.states).set(tt, rt);
+        for (const Bt of this.listeners) Bt()
       }
     };
 
-    function vi(ii) {
-      var ui;
+    function dt(tt) {
+      var rt;
       let {
-        refresh: Ui = !1
+        refresh: Bt = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: Ri,
-        isUserContextUpdating: vi
-      } = (0, mi.d)(), Si = null !== ii && void 0 !== ii ? ii : Gi, Pi = (0, Wi.d)(Ii);
-      return (0, ei.useEffect)((() => {
-        vi || Ii.load(Ri, Si, Ui)
-      }), [Ri, vi, Si, Ui]), null !== (ui = Pi.get(Si)) && void 0 !== ui ? ui : li
+        userContext: St,
+        isUserContextUpdating: dt
+      } = (0, gt.e)(), xt = null !== tt && void 0 !== tt ? tt : Yt, nt = (0, Nt.c)(Dt);
+      return (0, kt.useEffect)((() => {
+        dt || Dt.load(St, xt, Bt)
+      }), [St, dt, xt, Bt]), null !== (rt = nt.get(xt)) && void 0 !== rt ? rt : Lt
     }
-    const Si = {
+    const xt = {
       icon: "file-lines",
       labelKey: "creatorMonetise:accept",
       lineKey: "creatorMonetise:acceptLine"
     };
-    const Pi = new class {
+    const nt = new class {
         constructor() {
           this.prefetched = null
         }
-        prefetch(ii) {
-          const ui = {
-            userContext: ii,
-            response: this.fetch(ii)
+        prefetch(tt) {
+          const rt = {
+            userContext: tt,
+            response: this.fetch(tt)
           };
-          this.prefetched = ui;
-          const Ui = () => {
-            this.prefetched === ui && (this.prefetched = null)
+          this.prefetched = rt;
+          const Bt = () => {
+            this.prefetched === rt && (this.prefetched = null)
           };
-          return ui.response.then((ii => {
-            "ok" !== ii.outcome && Ui()
-          }), Ui), Ui
+          return rt.response.then((tt => {
+            "ok" !== tt.outcome && Bt()
+          }), Bt), Bt
         }
-        load(ii) {
-          const ui = this.prefetched;
-          return this.prefetched = null, (null === ui || void 0 === ui ? void 0 : ui.userContext) === ii ? ui.response : this.fetch(ii)
+        load(tt) {
+          const rt = this.prefetched;
+          return this.prefetched = null, (null === rt || void 0 === rt ? void 0 : rt.userContext) === tt ? rt.response : this.fetch(tt)
         }
-        fetch(ii) {
-          const ui = Ri.d.makeSocialApiRequest("/social/creator-monetisation/agreement", ii, {}, {
+        fetch(tt) {
+          const rt = St.e.makeSocialApiRequest("/social/creator-monetisation/agreement", tt, {}, {
             retries: 2
           });
-          return ui.catch((ii => {
-            console.error("Failed to load the creator agreement", ii)
-          })), ui
+          return rt.catch((tt => {
+            console.error("Failed to load the creator agreement", tt)
+          })), rt
         }
       },
-      Di = ["accountLogin", "creatorRank"];
+      Ut = ["accountLogin", "creatorRank"];
 
-    function Zi(ii, ui) {
+    function Mt(tt, rt) {
       const {
-        userContext: Ui
-      } = (0, mi.d)(), Ri = null !== ii.agreement ? 0 : Di.filter((ui => !ii.requirements[ui])).length, Wi = ui && 0 === Ri;
-      return (0, ei.useEffect)((() => {
-        if (Wi) return Pi.prefetch(Ui)
-      }), [Wi, Ui]), {
-        unmetCount: Ri,
-        canAccept: Wi
+        userContext: Bt
+      } = (0, gt.e)(), St = null !== tt.agreement ? 0 : Ut.filter((rt => !tt.requirements[rt])).length, Nt = rt && 0 === St;
+      return (0, kt.useEffect)((() => {
+        if (Nt) return nt.prefetch(Bt)
+      }), [Nt, Bt]), {
+        unmetCount: St,
+        canAccept: Nt
       }
     }
 
-    function Xi(ii, ui) {
-      var Ui;
-      return ii("creatorMonetise:creatorTitle", {
-        name: null !== (Ui = ui.name) && void 0 !== Ui ? Ui : ui.dbId
+    function it(tt, rt) {
+      var Bt;
+      return tt("creatorMonetise:creatorTitle", {
+        name: null !== (Bt = rt.name) && void 0 !== Bt ? Bt : rt.dbId
       })
     }
-    async function Qi(ii, ui) {
-      return await Ri.d.makeSocialApiRequest("/social/creator-monetisation/accept", ii, {
-        agreementVersion: ui
+    async function Wt(tt, rt) {
+      return await St.e.makeSocialApiRequest("/social/creator-monetisation/accept", tt, {
+        agreementVersion: rt
       }, {
         retries: 1
       })
     }
   },
-  8219: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => qi
+  8184: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Ot
     });
-    var ei = Ui(2020),
-      Ri = Ui(80),
-      Wi = Ui(1470),
-      mi = Ui(1397),
-      li = Ui(1390),
-      Gi = Ui(2886),
-      Ii = Ui(2013),
-      vi = Ui(1956),
-      Si = Ui(1382),
-      Pi = Ui(1329),
-      Di = Ui(1939),
-      Zi = Ui(5668),
-      Xi = Ui(2038),
-      Qi = Ui(1845),
-      zi = Ui(1366);
+    var kt = Bt(1989),
+      St = Bt(69),
+      Nt = Bt(1452),
+      gt = Bt(1366),
+      Lt = Bt(1357),
+      Yt = Bt(2856),
+      Dt = Bt(1977),
+      dt = Bt(1912),
+      xt = Bt(1353),
+      nt = Bt(1316),
+      Ut = Bt(1902),
+      Mt = Bt(5543),
+      it = Bt(2002),
+      Wt = Bt(1815),
+      ft = Bt(1338);
 
-    function Yi(ii) {
+    function Kt(tt) {
       let {
-        tab: ui,
-        icon: Ui,
-        active: ei,
-        rainbow: Ri = !1,
-        className: Wi,
-        children: mi
-      } = ii;
-      const li = (0, Ii.useNavigatePreserveSearch)(),
-        Gi = Ri ? Di.K : Di.U;
-      return (0, zi.jsxs)(Gi, {
-        className: Wi,
-        active: ei,
-        href: Xi.A[ui],
+        tab: rt,
+        icon: Bt,
+        active: kt,
+        rainbow: St = !1,
+        className: Nt,
+        children: gt
+      } = tt;
+      const Lt = (0, Dt.useNavigatePreserveSearch)(),
+        Yt = St ? Ut.O : Ut.X;
+      return (0, ft.jsxs)(Yt, {
+        className: Nt,
+        active: kt,
+        href: it.s[rt],
         onClick: () => {
-          li(Xi.A[ui])
+          Lt(it.s[rt])
         },
-        children: [(0, zi.jsx)(Qi.e, {
-          name: Ui
-        }), mi]
+        children: [(0, ft.jsx)(Wt.b, {
+          name: Bt
+        }), gt]
       })
     }
-    var di = Ui(1320),
-      si = Ui.n(di),
-      Oi = Ui(8225);
+    var Zt = Bt(1313),
+      Xt = Bt.n(Zt),
+      Qt = Bt(8193);
 
-    function ti(ii) {
+    function wt(tt) {
       let {
-        active: ui,
-        isPortrait: Ui
-      } = ii;
+        active: rt,
+        isPortrait: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Wi.H)(), Ri = (0, Oi.t)();
-      if ("loaded" !== Ri.kind) return null;
-      const mi = "monetiseOnboarding" === Ri.status.tab;
-      return (0, zi.jsxs)(Yi, {
+        t: kt
+      } = (0, Nt.B)(), St = (0, Qt.u)();
+      if ("loaded" !== St.kind) return null;
+      const gt = "monetiseOnboarding" === St.status.tab;
+      return (0, ft.jsxs)(Kt, {
         tab: "monetise",
         icon: "sparkle",
-        active: ui,
-        rainbow: mi,
-        className: si()({
-          StudioMonetiseTab: mi
+        active: rt,
+        rainbow: gt,
+        className: Xt()({
+          StudioMonetiseTab: gt
         }),
-        children: [mi && (0, zi.jsx)("span", {
-          className: si()("StudioMonetiseTabLabel", {
-            StudioMonetiseTabLabelShimmer: !ui
+        children: [gt && (0, ft.jsx)("span", {
+          className: Xt()("StudioMonetiseTabLabel", {
+            StudioMonetiseTabLabelShimmer: !rt
           }),
-          children: ei("creatorMonetise:tab")
-        }), !mi && !Ui && ei("creatorMonetise:tab")]
+          children: kt("creatorMonetise:tab")
+        }), !gt && !Bt && kt("creatorMonetise:tab")]
       })
     }
-    const Ti = [{
+    const ht = [{
       id: "myGames",
       icon: "joystick",
       title: "studio:myGames"
@@ -239,69 +239,69 @@ export const modules = {
       title: "general:docs"
     }];
 
-    function qi() {
+    function Ot() {
       const {
-        t: ii
-      } = (0, Wi.H)(), ui = (0, Ii.useNavigatePreserveSearch)(), Ui = (0, ei.x)(), {
-        isUserContextUpdating: Qi
-      } = (0, mi.d)(), di = (0, Gi.j)("studio"), si = (0, li.y)(), Oi = (qi = Ui.pathname).startsWith(Xi.z) ? null : qi.startsWith(Xi.A.docs) ? "docs" : qi.startsWith(Xi.A.leaderboard) ? "leaderboard" : qi.startsWith(Xi.A.monetise) ? "monetise" : "myGames";
-      var qi;
-      const gi = function(ii) {
-        return ii.startsWith(Xi.z) ? {
+        t: tt
+      } = (0, Nt.B)(), rt = (0, Dt.useNavigatePreserveSearch)(), Bt = (0, kt.q)(), {
+        isUserContextUpdating: Wt
+      } = (0, gt.e)(), Zt = (0, Yt.k)("studio"), Xt = (0, Lt.y)(), Qt = (Ot = Bt.pathname).startsWith(it.r) ? null : Ot.startsWith(it.s.docs) ? "docs" : Ot.startsWith(it.s.leaderboard) ? "leaderboard" : Ot.startsWith(it.s.monetise) ? "monetise" : "myGames";
+      var Ot;
+      const jt = function(tt) {
+        return tt.startsWith(it.r) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: Xi.A.myGames
+          to: it.s.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(Ui.pathname);
-      return (0, Ri.useEffect)((() => {
-        Pi.h.close({
+      }(Bt.pathname);
+      return (0, St.useEffect)((() => {
+        nt.g.close({
           gameState: "studio"
         })
-      }), []), (0, zi.jsxs)("div", {
+      }), []), (0, ft.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [di && (0, zi.jsx)("aside", {
+        children: [Zt && (0, ft.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, zi.jsx)(Zi.b, {})
-        }), (0, zi.jsxs)("div", {
+          children: (0, ft.jsx)(Mt.b, {})
+        }), (0, ft.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, zi.jsxs)("div", {
+          children: [(0, ft.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, zi.jsx)(Si.d, {
+            children: [(0, ft.jsx)(xt.c, {
               show: !0,
-              socialBarIsDocked: di
-            }), (0, zi.jsxs)("nav", {
+              socialBarIsDocked: Zt
+            }), (0, ft.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, zi.jsx)(Di.b, {
-                icon: gi.icon,
+              children: [(0, ft.jsx)(Ut.e, {
+                icon: jt.icon,
                 onClick: () => {
-                  ui(gi.to)
+                  rt(jt.to)
                 },
-                children: ii(gi.title)
-              }), (0, zi.jsxs)("div", {
+                children: tt(jt.title)
+              }), (0, ft.jsxs)("div", {
                 className: "StudioNavTabs",
-                children: [Ti.map((ui => (0, zi.jsx)(Yi, {
-                  tab: ui.id,
-                  icon: ui.icon,
-                  active: Oi === ui.id,
-                  children: !si && ii(ui.title)
-                }, ui.id))), (0, zi.jsx)(ti, {
-                  active: "monetise" === Oi,
-                  isPortrait: si
+                children: [ht.map((rt => (0, ft.jsx)(Kt, {
+                  tab: rt.id,
+                  icon: rt.icon,
+                  active: Qt === rt.id,
+                  children: !Xt && tt(rt.title)
+                }, rt.id))), (0, ft.jsx)(wt, {
+                  active: "monetise" === Qt,
+                  isPortrait: Xt
                 })]
               })]
             })]
-          }), (0, zi.jsxs)("main", {
+          }), (0, ft.jsxs)("main", {
             className: "StudioBottom",
-            children: [Qi && (0, zi.jsx)("div", {
+            children: [Wt && (0, ft.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, zi.jsx)(vi.e, {})
-            }), !Qi && (0, zi.jsx)("div", {
+              children: (0, ft.jsx)(dt.c, {})
+            }), !Wt && (0, ft.jsx)("div", {
               className: "StudioContent",
-              children: (0, zi.jsx)(ei.g, {})
+              children: (0, ft.jsx)(kt.f, {})
             })]
           })]
         })]
@@ -310,4 +310,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

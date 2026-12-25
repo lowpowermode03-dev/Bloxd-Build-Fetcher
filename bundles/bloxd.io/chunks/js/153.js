@@ -1,256 +1,256 @@
 export const id = 153;
 export const ids = [153];
 export const modules = {
-  38911: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  38970: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(7335),
-      li = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(69),
+      gt = Bt(7197),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        locked: ui,
-        children: Ui
-      } = ii;
-      const ei = (0, Wi.useRef)(null),
-        Gi = (0, mi.e)(ei, "y");
-      return (0, li.jsx)("div", {
-        ref: ei,
-        className: Ri()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Gi.before,
-          CreateCustomLobbyBodyMoreBelow: Gi.after
+        locked: rt,
+        children: Bt
+      } = tt;
+      const kt = (0, Nt.useRef)(null),
+        Yt = (0, gt.g)(kt, "y");
+      return (0, Lt.jsx)("div", {
+        ref: kt,
+        className: St()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: Yt.before,
+          CreateCustomLobbyBodyMoreBelow: Yt.after
         }),
-        "data-pad-ignore": ui || void 0,
-        children: Ui
+        "data-pad-ignore": rt || void 0,
+        children: Bt
       })
     }
   },
-  42121: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      showFirstWorldSetupV2Popup: () => Qi
+  42209: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      showFirstWorldSetupV2Popup: () => Wt
     });
-    Ui(8293), Ui(38891);
-    var ei = Ui(7387),
-      Ri = Ui(80),
-      Wi = Ui(3097),
-      mi = Ui(1470),
-      li = Ui(1803),
-      Gi = Ui(38911),
-      Ii = Ui(8298),
-      vi = Ui(1939),
-      Si = Ui(1590),
-      Pi = Ui(3028),
-      Di = Ui(38902),
-      Zi = Ui(7384),
-      Xi = Ui(1366);
+    Bt(8237), Bt(38954);
+    var kt = Bt(7251),
+      St = Bt(69),
+      Nt = Bt(3063),
+      gt = Bt(1452),
+      Lt = Bt(1781),
+      Yt = Bt(38970),
+      Dt = Bt(8241),
+      dt = Bt(1902),
+      xt = Bt(1577),
+      nt = Bt(2976),
+      Ut = Bt(38962),
+      Mt = Bt(7243),
+      it = Bt(1338);
 
-    function Qi(ii) {
-      const ui = {
+    function Wt(tt) {
+      const rt = {
         requested: !1,
         closed: !1
       };
-      li.NotificationProvider.showCustomPopup({
-        body: Ui => (0, Xi.jsx)(zi, {
-          flow: ui,
-          close: Ui,
-          ...ii
+      Lt.NotificationProvider.showCustomPopup({
+        body: Bt => (0, it.jsx)(ft, {
+          flow: rt,
+          close: Bt,
+          ...tt
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          ui.closed = !0, ui.requested || (0, Zi.l)("none")
+          rt.closed = !0, rt.requested || (0, Mt.m)("none")
         }
       })
     }
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        flow: ui,
-        close: Ui,
-        onCreating: li,
-        onCreated: Qi,
-        onFailedClosed: zi,
-        join: Yi
-      } = ii;
+        flow: rt,
+        close: Bt,
+        onCreating: Lt,
+        onCreated: Wt,
+        onFailedClosed: ft,
+        join: Kt
+      } = tt;
       const {
-        t: di
-      } = (0, mi.H)(), [si, Oi] = (0, Ri.useState)(ei.t), [ti, Ti] = (0, Ri.useState)(!1), [qi, gi] = (0, Ri.useState)(""), ri = (0, Pi.d)();
-      (0, Ri.useEffect)((() => {
-        (0, Zi.q)()
+        t: Zt
+      } = (0, gt.B)(), [Xt, Qt] = (0, St.useState)(kt.r), [wt, ht] = (0, St.useState)(!1), [Ot, jt] = (0, St.useState)(""), Pt = (0, nt.d)();
+      (0, St.useEffect)((() => {
+        (0, Mt.v)()
       }), []);
-      const ki = ii => ({
-        isEnabled: () => si.plugins[ii],
-        GV: ui => {
-          (0, Zi.m)({
-            plugin: ii,
-            enabled: ui
-          }), Oi({
-            ...si,
+      const ct = tt => ({
+        isEnabled: () => Xt.plugins[tt],
+        Wy: rt => {
+          (0, Mt.o)({
+            plugin: tt,
+            enabled: rt
+          }), Qt({
+            ...Xt,
             plugins: {
-              ...si.plugins,
-              [ii]: ui
+              ...Xt.plugins,
+              [tt]: rt
             }
           })
         }
       });
-      return (0, Xi.jsxs)("div", {
+      return (0, it.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, Xi.jsx)(Si.c, {
-          children: di("homePage:myWorld")
-        }), (0, Xi.jsx)(Gi.b, {
-          locked: ti,
-          children: (0, Xi.jsxs)("div", {
+        children: [(0, it.jsx)(xt.e, {
+          children: Zt("homePage:myWorld")
+        }), (0, it.jsx)(Yt.b, {
+          locked: wt,
+          children: (0, it.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, Xi.jsx)(Di.e, {
-              value: si.defaultGamemode,
-              onChange: ii => {
-                (0, ei.v)(ii) && ii !== si.defaultGamemode && ((0, Zi.m)({
-                  defaultGamemode: ii
-                }), Oi({
-                  ...si,
-                  defaultGamemode: ii
+            children: [(0, it.jsx)(Ut.e, {
+              value: Xt.defaultGamemode,
+              onChange: tt => {
+                (0, kt.t)(tt) && tt !== Xt.defaultGamemode && ((0, Mt.o)({
+                  defaultGamemode: tt
+                }), Qt({
+                  ...Xt,
+                  defaultGamemode: tt
                 }))
               },
               showAll: !1,
-              disabled: ti
-            }), (0, Xi.jsx)(Di.f, {
-              mapTypes: ei.h,
-              value: si.mapType,
-              onChange: ii => {
-                (0, ei.z)(ii) && ii !== si.mapType && ((0, Zi.m)({
-                  mapType: ii
-                }), Oi({
-                  ...si,
-                  mapType: ii
+              disabled: wt
+            }), (0, it.jsx)(Ut.f, {
+              mapTypes: kt.j,
+              value: Xt.mapType,
+              onChange: tt => {
+                (0, kt.u)(tt) && tt !== Xt.mapType && ((0, Mt.o)({
+                  mapType: tt
+                }), Qt({
+                  ...Xt,
+                  mapType: tt
                 }))
               },
               showAll: !1,
-              disabled: ti
-            }), (0, Xi.jsx)(Ii.e, {
+              disabled: wt
+            }), (0, it.jsx)(Dt.b, {
               callbacks: {
-                dayNight: ki("dayNight"),
-                fallDamage: ki("fallDamage"),
-                survivalGuns: ki("survivalGuns")
+                dayNight: ct("dayNight"),
+                fallDamage: ct("fallDamage"),
+                survivalGuns: ct("survivalGuns")
               },
-              disabled: ti,
+              disabled: wt,
               advancedMode: !1
             })]
           })
-        }), (0, Xi.jsxs)("div", {
+        }), (0, it.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, Xi.jsx)(vi.j, {
+          children: [(0, it.jsx)(dt.l, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: ti,
+            loading: wt,
             onClick: () => {
-              ui.requested = !0, Ti(!0), li(!0), gi(""), (0, Zi.n)(si), Wi.e.createPersonalWorld(si).then((ii => {
-                li(!1);
-                const ei = Qi(ii);
-                !ui.closed && ri.current ? (Ui(), Yi(ii)) : ei || (0, Zi.l)("OS")
-              }), (ii => {
-                if (console.error("Failed to create personal world:", ii), li(!1), ui.requested = !1, ui.closed || !ri.current) return (0, Zi.l)("none"), void zi(ii);
-                gi(ii.message), Ti(!1)
+              rt.requested = !0, ht(!0), Lt(!0), jt(""), (0, Mt.r)(Xt), Nt.d.createPersonalWorld(Xt).then((tt => {
+                Lt(!1);
+                const kt = Wt(tt);
+                !rt.closed && Pt.current ? (Bt(), Kt(tt)) : kt || (0, Mt.m)("Vx")
+              }), (tt => {
+                if (console.error("Failed to create personal world:", tt), Lt(!1), rt.requested = !1, rt.closed || !Pt.current) return (0, Mt.m)("none"), void ft(tt);
+                jt(tt.message), ht(!1)
               }))
             },
-            children: di("general:play")
-          }), qi && (0, Xi.jsx)("div", {
+            children: Zt("general:play")
+          }), Ot && (0, it.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: qi
+            children: Ot
           })]
         })]
       })
     }
   },
-  8298: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi
+  8241: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(7387),
-      mi = Ui(1470),
-      li = Ui(1557),
-      Gi = Ui(1366);
-    const Ii = [...Wi.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(7251),
+      gt = Bt(1452),
+      Lt = Bt(1540),
+      Yt = Bt(1338);
+    const Dt = [...Nt.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function vi(ii) {
+    function dt(tt) {
       const {
-        disabled: ui,
-        hideWrapper: Ui
-      } = ii, {
-        t: ei
-      } = (0, mi.H)(), Ri = (ii.advancedMode ? Ii.map((ui => [ui, ii.callbacks[ui]])) : Wi.i.map((ui => [ui, ii.callbacks[ui]]))).map((ii => {
-        let [Ui, ei] = ii;
-        return (0, Gi.jsx)(Si, {
-          plugin: Ui,
-          callbacks: ei,
-          disabled: ui
-        }, Ui)
+        disabled: rt,
+        hideWrapper: Bt
+      } = tt, {
+        t: kt
+      } = (0, gt.B)(), St = (tt.advancedMode ? Dt.map((rt => [rt, tt.callbacks[rt]])) : Nt.l.map((rt => [rt, tt.callbacks[rt]]))).map((tt => {
+        let [Bt, kt] = tt;
+        return (0, Yt.jsx)(xt, {
+          plugin: Bt,
+          callbacks: kt,
+          disabled: rt
+        }, Bt)
       }));
-      return Ui ? (0, Gi.jsx)("div", {
+      return Bt ? (0, Yt.jsx)("div", {
         className: "PluginsGrid",
-        children: Ri
-      }) : (0, Gi.jsxs)("div", {
+        children: St
+      }) : (0, Yt.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Gi.jsx)("div", {
+        children: [(0, Yt.jsx)("div", {
           className: "SectionTitle",
-          children: ei("worldBuilder:pluginsSection")
-        }), (0, Gi.jsx)(li.e, {
+          children: kt("worldBuilder:pluginsSection")
+        }), (0, Yt.jsx)(Lt.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: Ri
+          children: St
         })]
       })
     }
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        plugin: ui,
+        plugin: rt,
         callbacks: {
-          isEnabled: Ui,
-          GV: ei
+          isEnabled: Bt,
+          Wy: kt
         },
-        disabled: Wi
-      } = ii;
+        disabled: Nt
+      } = tt;
       const {
-        t: Ii
-      } = (0, mi.H)(), vi = Ui();
-      return (0, Gi.jsxs)(li.e, {
+        t: Dt
+      } = (0, gt.B)(), dt = Bt();
+      return (0, Yt.jsxs)(Lt.d, {
         level: 2,
-        className: Ri()("PluginCard", {
-          PluginCardEnabled: vi,
-          PluginCardDisabledForm: Wi
+        className: St()("PluginCard", {
+          PluginCardEnabled: dt,
+          PluginCardDisabledForm: Nt
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": Wi || void 0,
+        "aria-disabled": Nt || void 0,
         onClick: () => {
-          Wi || ei(!vi)
+          Nt || kt(!dt)
         },
-        children: [(0, Gi.jsx)("div", {
+        children: [(0, Yt.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Gi.jsx)("img", {
-            src: `/textures/games/classic/customGames/${ui}.png`,
-            alt: ui
+          children: (0, Yt.jsx)("img", {
+            src: `/textures/games/classic/customGames/${rt}.png`,
+            alt: rt
           })
-        }), (0, Gi.jsxs)("div", {
+        }), (0, Yt.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Gi.jsx)("div", {
+          children: [(0, Yt.jsx)("div", {
             className: "PluginCardTitle",
-            children: Ii(Pi[ui])
-          }), (0, Gi.jsx)("div", {
+            children: Dt(nt[rt])
+          }), (0, Yt.jsx)("div", {
             className: "PluginCardDescription",
-            children: Ii(Di[ui])
+            children: Dt(Ut[rt])
           })]
-        }), (0, Gi.jsx)("span", {
+        }), (0, Yt.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Ii(vi ? "general:on" : "general:off")
+          children: Dt(dt ? "general:on" : "general:off")
         })]
       })
     }
-    const Pi = {
+    const nt = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -259,7 +259,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Di = {
+      Ut = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -269,99 +269,99 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  38902: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      f: () => Si
+  38962: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => dt,
+      f: () => xt
     });
-    var ei = Ui(1557),
-      Ri = (Ui(80), Ui(1320)),
-      Wi = Ui.n(Ri),
-      mi = Ui(7387),
-      li = Ui(476),
-      Gi = Ui(1470),
-      Ii = Ui(1366);
+    var kt = Bt(1540),
+      St = (Bt(69), Bt(1313)),
+      Nt = Bt.n(St),
+      gt = Bt(7251),
+      Lt = Bt(471),
+      Yt = Bt(1452),
+      Dt = Bt(1338);
 
-    function vi(ii) {
+    function dt(tt) {
       let {
-        value: ui,
-        onChange: Ui,
-        showAll: Ri,
-        disabled: vi = !1
-      } = ii;
+        value: rt,
+        onChange: Bt,
+        showAll: St,
+        disabled: dt = !1
+      } = tt;
       const {
-        t: Si
-      } = (0, Gi.H)();
-      return (0, Ii.jsxs)("div", {
-        className: Wi()("BloxdForm GamemodeForm", {
-          BasicOptions: !Ri
+        t: xt
+      } = (0, Yt.B)();
+      return (0, Dt.jsxs)("div", {
+        className: Nt()("BloxdForm GamemodeForm", {
+          BasicOptions: !St
         }),
-        children: [(0, Ii.jsx)("div", {
+        children: [(0, Dt.jsx)("div", {
           className: "SectionTitle",
-          children: Si("classic:defaultGamemode")
-        }), (0, Ii.jsx)(ei.e, {
+          children: xt("classic:defaultGamemode")
+        }), (0, Dt.jsx)(kt.d, {
           level: 2,
           className: "SectionBody",
-          children: mi.D.map((ii => Ri || (0, mi.v)(ii) ? (0, Ii.jsx)("button", {
+          children: gt.x.map((tt => St || (0, gt.t)(tt) ? (0, Dt.jsx)("button", {
             type: "button",
-            className: Wi()("WorldGamemode", {
-              Selected: ui === ii
+            className: Nt()("WorldGamemode", {
+              Selected: rt === tt
             }),
-            disabled: vi,
+            disabled: dt,
             onClick: () => {
-              Ui(ii)
+              Bt(tt)
             },
             style: {
-              "--background-image": `url(${li.I[ii]})`
+              "--background-image": `url(${Lt.w[tt]})`
             },
-            children: li.E[ii]
-          }, ii) : null))
+            children: Lt.v[tt]
+          }, tt) : null))
         })]
       })
     }
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        mapTypes: ui,
-        value: Ui,
-        onChange: Ri,
-        showAll: vi,
-        disabled: Si = !1,
-        children: Pi
-      } = ii;
+        mapTypes: rt,
+        value: Bt,
+        onChange: St,
+        showAll: dt,
+        disabled: xt = !1,
+        children: nt
+      } = tt;
       const {
-        t: Di
-      } = (0, Gi.H)();
-      return (0, Ii.jsxs)("div", {
-        className: Wi()("BloxdForm MapTypeForm", {
-          BasicOptions: !vi
+        t: Ut
+      } = (0, Yt.B)();
+      return (0, Dt.jsxs)("div", {
+        className: Nt()("BloxdForm MapTypeForm", {
+          BasicOptions: !dt
         }),
-        children: [(0, Ii.jsx)("div", {
+        children: [(0, Dt.jsx)("div", {
           className: "SectionTitle",
-          children: Di("customLobby:mapType")
-        }), (0, Ii.jsx)(ei.e, {
+          children: Ut("customLobby:mapType")
+        }), (0, Dt.jsx)(kt.d, {
           level: 2,
           className: "SectionBody",
-          children: ui.map((ii => vi || (0, mi.z)(ii) ? (0, Ii.jsx)("button", {
+          children: rt.map((tt => dt || (0, gt.u)(tt) ? (0, Dt.jsx)("button", {
             type: "button",
-            className: Wi()("MapType", {
-              Selected: Ui === ii
+            className: Nt()("MapType", {
+              Selected: Bt === tt
             }),
-            disabled: Si,
+            disabled: xt,
             onClick: () => {
-              Ri(ii)
+              St(tt)
             },
             style: {
-              "--background-image": `url(${li.n[ii]})`
+              "--background-image": `url(${Lt.h[tt]})`
             },
-            children: li.k[ii]
-          }, ii) : null))
-        }), Pi]
+            children: Lt.g[tt]
+          }, tt) : null))
+        }), nt]
       })
     }
   },
-  8293: () => {},
-  38891: () => {}
+  8237: () => {},
+  38954: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

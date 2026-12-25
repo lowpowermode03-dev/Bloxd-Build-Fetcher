@@ -1,587 +1,587 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  39514: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => ti,
-      e: () => qi,
-      i: () => Ti
+  39555: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => wt,
+      d: () => Ot,
+      f: () => ht
     });
-    var ei = Ui(80),
-      Ri = Ui(476),
-      Wi = Ui(4538),
-      mi = Ui(1557),
-      li = Ui(1939),
-      Gi = Ui(1845),
-      Ii = Ui(1470),
-      vi = Ui(22),
-      Si = Ui(1347),
-      Pi = Ui(39517),
-      Di = Ui(10422),
-      Zi = Ui(39519);
-    const Xi = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var kt = Bt(69),
+      St = Bt(471),
+      Nt = Bt(4414),
+      gt = Bt(1540),
+      Lt = Bt(1902),
+      Yt = Bt(1815),
+      Dt = Bt(1452),
+      dt = Bt(13),
+      xt = Bt(1326),
+      nt = Bt(39561),
+      Ut = Bt(10418),
+      Mt = Bt(39567);
+    const it = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function Qi(ii, ui) {
-      const Ui = 0 === ii.kills ? null : ui(1 === ii.kills && ii.finalKill ? "postMatch:potgFinalKill" : Xi[Math.min(ii.kills, Xi.length - 1)]);
-      if (0 === ii.beds) return null !== Ui && void 0 !== Ui ? Ui : "";
-      if (null === Ui) return 1 === ii.beds ? ui("postMatch:potgBedBreak") : ui("postMatch:potgBedBreaks", {
-        count: String(ii.beds)
+    function Wt(tt, rt) {
+      const Bt = 0 === tt.kills ? null : rt(1 === tt.kills && tt.finalKill ? "postMatch:potgFinalKill" : it[Math.min(tt.kills, it.length - 1)]);
+      if (0 === tt.beds) return null !== Bt && void 0 !== Bt ? Bt : "";
+      if (null === Bt) return 1 === tt.beds ? rt("postMatch:potgBedBreak") : rt("postMatch:potgBedBreaks", {
+        count: String(tt.beds)
       });
-      const ei = 1 === ii.beds ? ui("postMatch:potgBedBreakJoined") : ui("postMatch:potgBedBreaks", {
-        count: String(ii.beds)
+      const kt = 1 === tt.beds ? rt("postMatch:potgBedBreakJoined") : rt("postMatch:potgBedBreaks", {
+        count: String(tt.beds)
       });
-      return ui("postMatch:potgKillsAndBeds", {
-        kills: Ui,
-        beds: ei
+      return rt("postMatch:potgKillsAndBeds", {
+        kills: Bt,
+        beds: kt
       })
     }
-    var zi = Ui(39523),
-      Yi = Ui(1366);
-    let di = null;
-    const si = new Set;
+    var ft = Bt(39569),
+      Kt = Bt(1338);
+    let Zt = null;
+    const Xt = new Set;
 
-    function Oi() {
-      const ii = Ti(),
-        ui = function() {
-          const [ii, ui] = (0, ei.useState)(di);
-          return (0, ei.useEffect)((() => {
-            const ii = () => {
-              ui(di)
+    function Qt() {
+      const tt = ht(),
+        rt = function() {
+          const [tt, rt] = (0, kt.useState)(Zt);
+          return (0, kt.useEffect)((() => {
+            const tt = () => {
+              rt(Zt)
             };
-            return si.add(ii), ii(), () => {
-              si.delete(ii)
+            return Xt.add(tt), tt(), () => {
+              Xt.delete(tt)
             }
-          }), []), ii
+          }), []), tt
         }(),
-        Ui = (0, zi.j)(),
-        Ri = (0, Pi.e)(),
+        Bt = (0, ft.j)(),
+        St = (0, nt.c)(),
         {
-          isUiHidden: Wi
-        } = (0, vi.j)(["isUiHidden"]);
-      return null === ii || ui === ii.key || Ui || Ri || Wi ? null : ii
+          isUiHidden: Nt
+        } = (0, dt.j)(["isUiHidden"]);
+      return null === tt || rt === tt.key || Bt || St || Nt ? null : tt
     }
 
-    function ti() {
-      const ii = Oi(),
-        ui = function() {
+    function wt() {
+      const tt = Qt(),
+        rt = function() {
           const {
-            isTouchScreen: ii,
-            menuStack: ui
-          } = (0, vi.j)(["isTouchScreen", "menuStack"]);
-          return !ii && (0, Si.h)(ui) && !(0, Si.k)(ui, Ri.r.SHOP) && !(0, Si.k)(ui, Ri.r.WORLD_CODE)
+            isTouchScreen: tt,
+            menuStack: rt
+          } = (0, dt.j)(["isTouchScreen", "menuStack"]);
+          return !tt && (0, xt.f)(rt) && !(0, xt.j)(rt, St.j.SHOP) && !(0, xt.j)(rt, St.j.WORLD_CODE)
         }(),
         {
-          crosshairGameView: Ui
-        } = (0, vi.j)(["crosshairGameView"]);
-      return null === ii || !ui || Ui ? null : (0, Yi.jsx)("div", {
+          crosshairGameView: Bt
+        } = (0, dt.j)(["crosshairGameView"]);
+      return null === tt || !rt || Bt ? null : (0, Kt.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, Yi.jsx)(qi, {
-          offer: ii,
+        children: (0, Kt.jsx)(Ot, {
+          offer: tt,
           close: () => {
-            ! function(ii) {
-              di = ii;
-              for (const ui of si) ui()
-            }(ii.key)
+            ! function(tt) {
+              Zt = tt;
+              for (const rt of Xt) rt()
+            }(tt.key)
           }
         })
       })
     }
 
-    function Ti() {
-      const ii = (0, Wi.o)("matchReplay");
-      return null !== ii && (0, Di.e)(ii.key) ? null : ii
+    function ht() {
+      const tt = (0, Nt.n)("matchReplay");
+      return null !== tt && (0, Ut.e)(tt.key) ? null : tt
     }
 
-    function qi(ii) {
+    function Ot(tt) {
       let {
-        offer: ui,
-        close: Ui
-      } = ii;
+        offer: rt,
+        close: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Ii.H)();
-      return (0, Yi.jsxs)(mi.e, {
+        t: kt
+      } = (0, Dt.B)();
+      return (0, Kt.jsxs)(gt.d, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== ui.play && (0, Yi.jsxs)("div", {
+        children: [null !== rt.play && (0, Kt.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, Yi.jsx)("div", {
+          children: [(0, Kt.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: ei("postMatch:playOfTheGame", {
-              name: ui.play.name
+            children: kt("postMatch:playOfTheGame", {
+              name: rt.play.name
             })
-          }), (0, Yi.jsx)("div", {
+          }), (0, Kt.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: Qi(ui.play, ei)
+            children: Wt(rt.play, kt)
           })]
-        }), (0, Yi.jsxs)(li.f, {
+        }), (0, Kt.jsxs)(Lt.j, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var ii, Ui;
-            (0, Di.m)(ui.key, null !== (ii = null === (Ui = ui.play) || void 0 === Ui ? void 0 : Ui.playerEntityId) && void 0 !== ii ? ii : null).catch(Zi.f)
+            var tt, Bt;
+            (0, Ut.h)(rt.key, null !== (tt = null === (Bt = rt.play) || void 0 === Bt ? void 0 : Bt.playerEntityId) && void 0 !== tt ? tt : null).catch(Mt.d)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, Yi.jsx)(Gi.e, {
+          children: [(0, Kt.jsx)(Yt.b, {
             name: "play"
-          }), " ", null !== ui.play ? ei("postMatch:watch") : ei("postMatch:watchMatch")]
-        }), void 0 !== Ui && (0, Yi.jsx)(li.h, {
+          }), " ", null !== rt.play ? kt("postMatch:watch") : kt("postMatch:watchMatch")]
+        }), void 0 !== Bt && (0, Kt.jsx)(Lt.k, {
           className: "MatchReplayCardClose",
-          onClick: Ui,
+          onClick: Bt,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  39523: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Qi,
-      i: () => zi,
-      j: () => Gi,
-      n: () => vi,
-      o: () => Pi,
-      q: () => Xi
+  39569: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Wt,
+      h: () => ft,
+      j: () => Yt,
+      m: () => dt,
+      o: () => nt,
+      s: () => it
     });
-    var ei = Ui(80),
-      Ri = Ui(1605),
-      Wi = Ui(22);
-    let mi = !1;
-    const li = new Ri.b;
+    var kt = Bt(69),
+      St = Bt(1588),
+      Nt = Bt(13);
+    let gt = !1;
+    const Lt = new St.d;
 
-    function Gi() {
-      const [ii, ui] = (0, ei.useState)(mi);
-      return (0, ei.useEffect)((() => (ui(mi), li.add(ui))), []), ii
+    function Yt() {
+      const [tt, rt] = (0, kt.useState)(gt);
+      return (0, kt.useEffect)((() => (rt(gt), Lt.add(rt))), []), tt
     }
-    const Ii = 800;
+    const Dt = 800;
 
-    function vi(ii) {
-      return di(ii + Ii)
+    function dt(tt) {
+      return Zt(tt + Dt)
     }
-    const Si = 600;
+    const xt = 600;
 
-    function Pi(ii) {
-      return di(ii + Si)
+    function nt(tt) {
+      return Zt(tt + xt)
     }
-    let Di = 0,
-      Zi = 0;
+    let Ut = 0,
+      Mt = 0;
 
-    function Xi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Yi(Di + 1, Zi), () => {
-          Yi(Di - 1, Zi)
+    function it(tt) {
+      (0, kt.useEffect)((() => {
+        if (tt) return Kt(Ut + 1, Mt), () => {
+          Kt(Ut - 1, Mt)
         }
-      }), [ii])
+      }), [tt])
     }
 
-    function Qi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Wi.c.set({
+    function Wt(tt) {
+      (0, kt.useEffect)((() => {
+        if (tt) return Nt.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Wi.c.set({
+          Nt.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [ii])
+      }), [tt])
     }
 
-    function zi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Yi(Di, Zi + 1), () => {
-          Yi(Di, Zi - 1)
+    function ft(tt) {
+      (0, kt.useEffect)((() => {
+        if (tt) return Kt(Ut, Mt + 1), () => {
+          Kt(Ut, Mt - 1)
         }
-      }), [ii])
+      }), [tt])
     }
 
-    function Yi(ii, ui) {
-      Di = ii, Zi = ui, Wi.c.set({
-        isUiHiddenByPostMatch: ii > 0
+    function Kt(tt, rt) {
+      Ut = tt, Mt = rt, Nt.e.set({
+        isUiHiddenByPostMatch: tt > 0
       });
-      const Ui = ii + ui > 0;
-      Ui !== mi && (mi = Ui, li.forEach((ii => {
-        ii(Ui)
+      const Bt = tt + rt > 0;
+      Bt !== gt && (gt = Bt, Lt.forEach((tt => {
+        tt(Bt)
       })))
     }
 
-    function di(ii) {
-      const [ui, Ui] = (0, ei.useState)(null);
-      return (0, ei.useEffect)((() => {
-        const ui = ii - performance.now();
-        if (ui <= 0) return void Ui(ii);
-        const ei = window.setTimeout((() => {
-          Ui(ii)
-        }), ui);
+    function Zt(tt) {
+      const [rt, Bt] = (0, kt.useState)(null);
+      return (0, kt.useEffect)((() => {
+        const rt = tt - performance.now();
+        if (rt <= 0) return void Bt(tt);
+        const kt = window.setTimeout((() => {
+          Bt(tt)
+        }), rt);
         return () => {
-          window.clearTimeout(ei)
+          window.clearTimeout(kt)
         }
-      }), [ii]), ui === ii || performance.now() >= ii
+      }), [tt]), rt === tt || performance.now() >= tt
     }
   },
-  39519: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      f: () => li,
-      g: () => mi
+  39567: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt,
+      d: () => Lt,
+      f: () => gt
     });
-    var ei = Ui(1803),
-      Ri = Ui(10435);
-    const Wi = "Failed to load recording";
+    var kt = Bt(1781),
+      St = Bt(10429);
+    const Nt = "Failed to load recording";
 
-    function mi(ii, ui, Ui) {
-      var Wi;
-      console.error(ui), ei.NotificationProvider.showAlertPopup({
-        title: ii,
-        subtitle: null !== (Wi = (0, Ri.j)(ui)) && void 0 !== Wi ? Wi : Ui,
+    function gt(tt, rt, Bt) {
+      var Nt;
+      console.error(rt), kt.NotificationProvider.showAlertPopup({
+        title: tt,
+        subtitle: null !== (Nt = (0, St.i)(rt)) && void 0 !== Nt ? Nt : Bt,
         confirmText: "OK"
       })
     }
 
-    function li(ii) {
-      mi(Wi, ii, Ri.c.cantOpen.text)
+    function Lt(tt) {
+      gt(Nt, tt, St.c.cantOpen.text)
     }
   },
-  39517: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  39561: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Nt
     });
-    var ei = Ui(2659),
-      Ri = Ui(6901);
+    var kt = Bt(2625),
+      St = Bt(6732);
 
-    function Wi() {
-      const ii = (0, Ri.k)(),
-        ui = (0, ei.i)("replay", (ii => null !== ii));
-      return ii || ui
+    function Nt() {
+      const tt = (0, St.j)(),
+        rt = (0, kt.e)("replay", (tt => null !== tt));
+      return tt || rt
     }
   },
-  42398: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi
+  42503: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt
     });
-    var ei = Ui(13197),
-      Ri = Ui(2659),
-      Wi = Ui(1928);
+    var kt = Bt(13083),
+      St = Bt(2625),
+      Nt = Bt(1895);
 
-    function mi(ii) {
-      (0, Ri.c)("shotDamageToShow", ii);
-      const ui = (0, ei.f)(ii);
-      (0, Wi.h)("yourAttackHit", ui), (0, Wi.h)("localGunHitmarker", ii), (0, Wi.h)("damagedByOtherPlayer", ui)
+    function gt(tt) {
+      (0, St.c)("shotDamageToShow", tt);
+      const rt = (0, kt.h)(tt);
+      (0, Nt.e)("yourAttackHit", rt), (0, Nt.e)("localGunHitmarker", tt), (0, Nt.e)("damagedByOtherPlayer", rt)
     }
   },
-  42357: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  42455: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt
     });
-    var ei = Ui(138),
-      Ri = Ui(22),
-      Wi = Ui(2659),
-      mi = Ui(1755),
-      li = Ui(2013);
+    var kt = Bt(131),
+      St = Bt(13),
+      Nt = Bt(2625),
+      gt = Bt(1745),
+      Lt = Bt(1977);
 
-    function Gi() {
-      const ii = (0, li.useNavigatePreserveSearch)(),
+    function Yt() {
+      const tt = (0, Lt.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: ui,
-          review: Ui
-        } = (0, Wi.j)("connectedGame");
+          gameNameWithVariation: rt,
+          review: Bt
+        } = (0, Nt.h)("connectedGame");
       return () => {
-        Ui ? (0, li.navigateToHomePage)() : (0, mi.jb)((() => {
-          (0, Ri.h)("inGameReplay"), ii((0, ei.b)(ui))
+        Bt ? (0, Lt.navigateToHomePage)() : (0, gt.nb)((() => {
+          (0, St.i)("inGameReplay"), tt((0, kt.c)(rt))
         }), "video_start")
       }
     }
   },
-  13363: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  13272: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt
     });
-    var ei = Ui(22),
-      Ri = Ui(3043),
-      Wi = Ui(1803),
-      mi = Ui(1859),
-      li = Ui(6975);
-    const Gi = async () => {
-      if ((0, mi.l)()) {
-        if (!0 !== await Wi.NotificationProvider.showPromptPopup({
+    var kt = Bt(13),
+      St = Bt(2991),
+      Nt = Bt(1781),
+      gt = Bt(1825),
+      Lt = Bt(6799);
+    const Yt = async () => {
+      if ((0, gt.j)()) {
+        if (!0 !== await Nt.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== ei.c.get("gameState")) return
+          }).getResult() || "inGame" !== kt.e.get("gameState")) return
       }
-      const ii = await (0, li.b)();
-      "stay" !== ii && "inGame" === ei.c.get("gameState") && ("save" === ii && (0, li.g)(), (0, Ri.e)())
+      const tt = await (0, Lt.d)();
+      "stay" !== tt && "inGame" === kt.e.get("gameState") && ("save" === tt && (0, Lt.i)(), (0, St.h)())
     }
   },
-  65333: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => uU
+  65216: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => tB
     });
-    var ei = Ui(80);
-    const Ri = "bedwarsLobby";
-    var Wi = Ui(4573),
-      mi = Ui(65337),
-      li = Ui(1320),
-      Gi = Ui.n(li),
-      Ii = Ui(476),
-      vi = Ui(764),
-      Si = Ui(424),
-      Pi = Ui(1329),
-      Di = Ui(13363),
-      Zi = Ui(2659),
-      Xi = Ui(1845),
-      Qi = Ui(2579),
-      zi = Ui(1939),
-      Yi = Ui(1470),
-      di = Ui(65347),
-      si = Ui(65353),
-      Oi = Ui(2778),
-      ti = Ui(42359),
-      Ti = Ui(65361),
-      qi = Ui(39361),
-      gi = Ui(1366);
-    const ri = "bedwarsOverlays:",
-      ki = {
-        void: `${ri}diedVoid`,
-        fall: `${ri}diedFall`,
-        mob: `${ri}diedMob`,
+    var kt = Bt(69);
+    const St = "bedwarsLobby";
+    var Nt = Bt(4453),
+      gt = Bt(65224),
+      Lt = Bt(1313),
+      Yt = Bt.n(Lt),
+      Dt = Bt(471),
+      dt = Bt(778),
+      xt = Bt(455),
+      nt = Bt(1316),
+      Ut = Bt(13272),
+      Mt = Bt(2625),
+      it = Bt(1815),
+      Wt = Bt(2532),
+      ft = Bt(1902),
+      Kt = Bt(1452),
+      Zt = Bt(65239),
+      Xt = Bt(65246),
+      Qt = Bt(2755),
+      wt = Bt(42459),
+      ht = Bt(65254),
+      Ot = Bt(39397),
+      jt = Bt(1338);
+    const Pt = "bedwarsOverlays:",
+      ct = {
+        void: `${Pt}diedVoid`,
+        fall: `${Pt}diedFall`,
+        mob: `${Pt}diedMob`,
         other: "respawnPage:youDied"
       };
 
-    function ji(ii, ui) {
-      return ii(ki["player" === ui ? "other" : ui])
+    function bt(tt, rt) {
+      return tt(ct["player" === rt ? "other" : rt])
     }
 
-    function ni(ii, ui) {
-      const [, Ui, ei, Ri, Wi] = ui;
-      return "spectated" === Ui ? "" === Ri ? ii(`${ri}matchOver`) : ii(`${ri}teamWins`, {
-        team: (0, qi.m)(ii, Ri)
-      }) : "win" === Ui ? ii(`${ri}victory`) : 0 === ei || Wi.length <= 2 ? ii(`${ri}defeat`) : ii(`${ri}placeTitle`, {
-        place: String(ei)
+    function mt(tt, rt) {
+      const [, Bt, kt, St, Nt] = rt;
+      return "spectated" === Bt ? "" === St ? tt(`${Pt}matchOver`) : tt(`${Pt}teamWins`, {
+        team: (0, Ot.m)(tt, St)
+      }) : "win" === Bt ? tt(`${Pt}victory`) : 0 === kt || Nt.length <= 2 ? tt(`${Pt}defeat`) : tt(`${Pt}placeTitle`, {
+        place: String(kt)
       })
     }
 
-    function Vi(ii) {
-      var ui;
-      const Ui = null === (ui = (0, Ti.h)(ii, "hud").wire) || void 0 === ui ? void 0 : ui[0],
+    function yt(tt) {
+      var rt;
+      const Bt = null === (rt = (0, ht.f)(tt, "hud").wire) || void 0 === rt ? void 0 : rt[0],
         {
-          wire: ei,
-          lobbyAt: Ri
-        } = (0, Ti.h)(ii, "roundEnd"),
-        Wi = (0, ti.h)(Ri) > 0;
-      return "ended" === Ui && "roundEnd" === ei[0] && "spectated" !== ei[1] && Wi ? ei : null
+          wire: kt,
+          lobbyAt: St
+        } = (0, ht.f)(tt, "roundEnd"),
+        Nt = (0, wt.j)(St) > 0;
+      return "ended" === Bt && "roundEnd" === kt[0] && "spectated" !== kt[1] && Nt ? kt : null
     }
 
-    function Hi(ii) {
+    function Ft(tt) {
       let {
-        result: ui
-      } = ii;
+        result: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Yi.H)(), ei = ui[3];
-      return (0, gi.jsxs)("div", {
-        className: Gi()("BedwarsResultHeading", {
-          Won: "win" === ui[1]
+        t: Bt
+      } = (0, Kt.B)(), kt = rt[3];
+      return (0, jt.jsxs)("div", {
+        className: Yt()("BedwarsResultHeading", {
+          Won: "win" === rt[1]
         }),
-        children: [(0, gi.jsx)("div", {
+        children: [(0, jt.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: ni(Ui, ui)
-        }), "" !== ei && (0, gi.jsx)("div", {
+          children: mt(Bt, rt)
+        }), "" !== kt && (0, jt.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, qi.q)(ei),
-          children: Ui(`${ri}teamWins`, {
-            team: (0, qi.m)(Ui, ei)
+          style: (0, Ot.n)(kt),
+          children: Bt(`${Pt}teamWins`, {
+            team: (0, Ot.m)(Bt, kt)
           })
         })]
       })
     }
 
-    function Ei(ii) {
+    function pt(tt) {
       let {
-        team: ui,
-        gone: Ui = !1
-      } = ii;
-      return (0, gi.jsx)("span", {
-        className: Gi()("BedwarsBedIcon", {
-          Gone: Ui
+        team: rt,
+        gone: Bt = !1
+      } = tt;
+      return (0, jt.jsx)("span", {
+        className: Yt()("BedwarsBedIcon", {
+          Gone: Bt
         }),
-        children: (0, gi.jsx)(Oi.c, {
-          itemName: (0, qi.h)(ui),
+        children: (0, jt.jsx)(Qt.e, {
+          itemName: (0, Ot.i)(rt),
           amount: 0
         })
       })
     }
 
-    function fi(ii) {
-      var ui;
+    function st(tt) {
+      var rt;
       let {
-        store: Ui,
-        titleKey: ei
-      } = ii;
+        store: Bt,
+        titleKey: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Yi.H)(), mi = (0, Ti.h)(Ui, "leaderboard"), li = (0, Ti.h)(Ui, "spectators"), vi = (0, si.p)(), [, Si = "", Zi = "", Qi = "", , Oi = []] = null !== (ui = (0, Ti.h)(Ui, "hud").wire) && void 0 !== ui ? ui : [], ti = Oi.filter((ii => ii[3] > 0)), ki = (0, qi.I)(ti, Qi);
-      return (0, gi.jsx)(di.l, {
+        t: St
+      } = (0, Kt.B)(), gt = (0, ht.f)(Bt, "leaderboard"), Lt = (0, ht.f)(Bt, "spectators"), dt = (0, Xt.r)(), [, xt = "", Mt = "", Wt = "", , Qt = []] = null !== (rt = (0, ht.f)(Bt, "hud").wire) && void 0 !== rt ? rt : [], wt = Qt.filter((tt => tt[3] > 0)), ct = (0, Ot.J)(wt, Wt);
+      return (0, jt.jsx)(Zt.f, {
         titleId: "bedwarsBoardTitle",
-        title: Ri(`${ri}${ei}`),
-        className: Gi()("BedwarsBoard", {
-          BedwarsBoardCols3: yi(Oi.length)
+        title: St(`${Pt}${kt}`),
+        className: Yt()("BedwarsBoard", {
+          BedwarsBoardCols3: Vt(Qt.length)
         }),
-        leading: (0, gi.jsxs)(zi.N, {
+        leading: (0, jt.jsxs)(ft.R, {
           className: "BedwarsBoardLeave",
           onClick: () => {
-            (0, Di.b)()
+            (0, Ut.d)()
           },
-          children: [(0, gi.jsx)(Xi.e, {
+          children: [(0, jt.jsx)(it.b, {
             name: "arrow-left"
-          }), " ", Ri(`${ri}leave`)]
+          }), " ", St(`${Pt}leave`)]
         }),
-        meta: (0, gi.jsxs)(gi.Fragment, {
-          children: [Si && (0, gi.jsx)("span", {
-            children: Si
-          }), Zi && (0, gi.jsx)("span", {
+        meta: (0, jt.jsxs)(jt.Fragment, {
+          children: [xt && (0, jt.jsx)("span", {
+            children: xt
+          }), Mt && (0, jt.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: Zi
+            children: Mt
           })]
         }),
-        footer: (0, gi.jsxs)(gi.Fragment, {
-          children: [(0, gi.jsx)("span", {
+        footer: (0, jt.jsxs)(jt.Fragment, {
+          children: [(0, jt.jsx)("span", {
             className: "BedwarsBoardWatching",
-            children: li.length > 0 && (0, gi.jsxs)(gi.Fragment, {
-              children: [(0, gi.jsx)(Xi.e, {
+            children: Lt.length > 0 && (0, jt.jsxs)(jt.Fragment, {
+              children: [(0, jt.jsx)(it.b, {
                 name: "eye"
-              }), " ", Ri(`${ri}watching`, {
-                count: li.length
-              }), " ", (0, gi.jsx)("span", {
+              }), " ", St(`${Pt}watching`, {
+                count: Lt.length
+              }), " ", (0, jt.jsx)("span", {
                 className: "BedwarsBoardWatchingNames",
-                children: li.map(vi).join(", ")
+                children: Lt.map(dt).join(", ")
               })]
             })
-          }), (0, gi.jsx)(zi.e, {
+          }), (0, jt.jsx)(ft.g, {
             onClick: () => {
-              (0, Wi.i)(), Pi.h.openPage(Ii.r.LOBBY_LEADERBOARD)
+              (0, Nt.p)(), nt.g.openPage(Dt.j.LOBBY_LEADERBOARD)
             },
-            children: Ri(`${ri}lobbyAndPlayers`)
+            children: St(`${Pt}lobbyAndPlayers`)
           })]
         }),
-        children: ki.map((ii => (0, gi.jsx)(Ni, {
-          team: ii,
-          mine: ii[0] === Qi,
-          rows: mi.filter((ui => ui[2] === ii[0]))
-        }, ii[0])))
+        children: ct.map((tt => (0, jt.jsx)(Ct, {
+          team: tt,
+          mine: tt[0] === Wt,
+          rows: gt.filter((rt => rt[2] === tt[0]))
+        }, tt[0])))
       })
     }
 
-    function Ni(ii) {
+    function Ct(tt) {
       let {
-        team: [ui, Ui, ei, , Ri],
-        mine: Wi,
-        rows: mi
-      } = ii;
+        team: [rt, Bt, kt, , St],
+        mine: Nt,
+        rows: gt
+      } = tt;
       const {
-        t: li
-      } = (0, Yi.H)(), Ii = (0, si.p)(), vi = (0, si.l)(), Si = (0, Zi.j)("lobbyLeaderboardRows"), Pi = (0, Zi.j)("players"), Di = [{
+        t: Lt
+      } = (0, Kt.B)(), Dt = (0, Xt.r)(), dt = (0, Xt.j)(), xt = (0, Mt.h)("lobbyLeaderboardRows"), nt = (0, Mt.h)("players"), Ut = [{
         key: "name",
-        header: (0, gi.jsxs)("span", {
+        header: (0, jt.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, gi.jsxs)("span", {
+          children: [(0, jt.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, gi.jsx)(Ei, {
-              team: ui,
-              gone: "gone" === Ui
-            }), (0, qi.m)(li, ui), Wi && (0, gi.jsxs)("span", {
+            children: [(0, jt.jsx)(pt, {
+              team: rt,
+              gone: "gone" === Bt
+            }), (0, Ot.m)(Lt, rt), Nt && (0, jt.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", li(`${ri}you`)]
+              children: [" \xb7 ", Lt(`${Pt}you`)]
             })]
-          }), (0, gi.jsxs)("span", {
+          }), (0, jt.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== Ui && (0, gi.jsxs)(gi.Fragment, {
-              children: [(0, gi.jsx)(Xi.e, {
+            children: ["gone" !== Bt && (0, jt.jsxs)(jt.Fragment, {
+              children: [(0, jt.jsx)(it.b, {
                 name: "check"
-              }), " ", li(`${ri}bed`)]
-            }), "gone" === Ui && !Ri && li(`${ri}alive`, {
-              players: String(ei)
-            }), "gone" === Ui && Ri && li(`${ri}out`)]
+              }), " ", Lt(`${Pt}bed`)]
+            }), "gone" === Bt && !St && Lt(`${Pt}alive`, {
+              players: String(kt)
+            }), "gone" === Bt && St && Lt(`${Pt}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, gi.jsx)("abbr", {
-          title: li(`${ri}kills`),
-          children: li(`${ri}killsShort`)
+        header: (0, jt.jsx)("abbr", {
+          title: Lt(`${Pt}kills`),
+          children: Lt(`${Pt}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, gi.jsx)("abbr", {
-          title: li(`${ri}finalKills`),
-          children: li(`${ri}finalKillsShort`)
+        header: (0, jt.jsx)("abbr", {
+          title: Lt(`${Pt}finalKills`),
+          children: Lt(`${Pt}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, gi.jsx)("abbr", {
-          title: li(`${ri}bedsBroken`),
-          children: li(`${ri}bedsShort`)
+        header: (0, jt.jsx)("abbr", {
+          title: Lt(`${Pt}bedsBroken`),
+          children: Lt(`${Pt}bedsShort`)
         })
       }];
-      return (0, gi.jsx)(di.i, {
+      return (0, jt.jsx)(Zt.e, {
         card: !0,
-        className: Gi()("BedwarsBoardCard", {
-          Mine: Wi
+        className: Yt()("BedwarsBoardCard", {
+          Mine: Nt
         }),
-        columns: Di,
-        teamStyle: (0, qi.q)(ui),
-        rows: mi,
-        getRowKey: ii => ii[0],
-        renderRow: ii => {
-          let [ui, Ui, , ei, Ri, Wi, mi] = ii;
-          return (0, gi.jsx)(di.e, {
-            playerId: ui,
-            name: Ki(Pi.byId[ui], Ii(Ui)),
-            mine: ui === vi,
-            dead: "alive" !== mi,
-            note: ci(Si[ui]),
-            values: [ei, Ri, Wi]
+        columns: Ut,
+        teamStyle: (0, Ot.n)(rt),
+        rows: gt,
+        getRowKey: tt => tt[0],
+        renderRow: tt => {
+          let [rt, Bt, , kt, St, Nt, gt] = tt;
+          return (0, jt.jsx)(Zt.d, {
+            playerId: rt,
+            name: Tt(nt.byId[rt], Dt(Bt)),
+            mine: rt === dt,
+            dead: "alive" !== gt,
+            note: ut(xt[rt]),
+            values: [kt, St, Nt]
           })
         }
       })
     }
 
-    function yi(ii) {
-      return 3 === ii || 5 === ii || 6 === ii
+    function Vt(tt) {
+      return 3 === tt || 5 === tt || 6 === tt
     }
 
-    function Ki(ii, ui) {
-      var Ui;
-      if ((null === ii || void 0 === ii ? void 0 : ii.name) !== ui) return ui;
-      const ei = null === (Ui = ii.cosmetics) || void 0 === Ui ? void 0 : Ui.nameColour;
-      return (0, gi.jsx)(Qi.b, {
-        text: (0, vi.s)(ii.ranks, ui, ei === Si.d ? void 0 : ei)
+    function Tt(tt, rt) {
+      var Bt;
+      if ((null === tt || void 0 === tt ? void 0 : tt.name) !== rt) return rt;
+      const kt = null === (Bt = tt.cosmetics) || void 0 === Bt ? void 0 : Bt.nameColour;
+      return (0, jt.jsx)(Wt.c, {
+        text: (0, dt.p)(tt.ranks, rt, kt === xt.c ? void 0 : kt)
       })
     }
 
-    function ci(ii) {
-      var ui, Ui;
-      const ei = null === ii || void 0 === ii || null === (ui = ii.values) || void 0 === ui ? void 0 : ui.rank,
-        Ri = null === ii || void 0 === ii || null === (Ui = ii.values) || void 0 === Ui ? void 0 : Ui.mmrDisplay;
-      return void 0 === ei || void 0 === Ri ? null : (0, gi.jsxs)(gi.Fragment, {
-        children: [(0, gi.jsx)(Qi.b, {
-          text: ei
-        }), " \xb7 ", (0, gi.jsx)(Qi.b, {
-          text: Ri
+    function ut(tt) {
+      var rt, Bt;
+      const kt = null === tt || void 0 === tt || null === (rt = tt.values) || void 0 === rt ? void 0 : rt.rank,
+        St = null === tt || void 0 === tt || null === (Bt = tt.values) || void 0 === Bt ? void 0 : Bt.mmrDisplay;
+      return void 0 === kt || void 0 === St ? null : (0, jt.jsxs)(jt.Fragment, {
+        children: [(0, jt.jsx)(Wt.c, {
+          text: kt
+        }), " \xb7 ", (0, jt.jsx)(Wt.c, {
+          text: St
         })]
       })
     }
-    var oi = Ui(65367);
-    const Fi = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var Jt = Bt(65263);
+    const At = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function xi(ii) {
-      return `bedwars:${ii}`
+    function qt(tt) {
+      return `bedwars:${tt}`
     }
-    class ai extends Ti.e {
+    class zt extends ht.c {
       constructor() {
-        super(xi, {
+        super(qt, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -607,1401 +607,1401 @@ export const modules = {
           death: null
         })
       }
-      oS(ii, ui) {
-        switch (ii) {
+      rn(tt, rt) {
+        switch (tt) {
           case "bedwarsHud":
-            return this.receiveHud(ui), !0;
-          case Ri: {
-            const ii = ui;
+            return this.receiveHud(rt), !0;
+          case St: {
+            const tt = rt;
             return this.set("lobby", {
-              wire: ii,
-              startsAt: "lobby" === ii[0] ? (0, oi.b)(ii[2], this.get("lobby").startsAt) : 0
+              wire: tt,
+              startsAt: "lobby" === tt[0] ? (0, Jt.c)(tt[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const ii = ui;
+            const tt = rt;
             return this.set("roundEnd", {
-              wire: ii,
-              lobbyAt: "roundEnd" === ii[0] ? performance.now() + ii[9] : 0
+              wire: tt,
+              lobbyAt: "roundEnd" === tt[0] ? performance.now() + tt[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard": {
-            const [ii, Ui] = ui;
-            return this.set("leaderboard", ii), this.set("spectators", Ui), !0
+            const [tt, Bt] = rt;
+            return this.set("leaderboard", tt), this.set("spectators", Bt), !0
           }
           case "bedwarsEvent":
-            return this.receiveEvent(ui), !0;
+            return this.receiveEvent(rt), !0;
           default:
             return !1
         }
       }
-      receiveHud(ii) {
-        var ui, Ui;
-        const ei = this.get("hud"),
-          Ri = (null === (ui = ei.wire) || void 0 === ui ? void 0 : ui[0]) === ii[0];
-        if (ei.wire && !Ri && "lobby" === ii[0]) {
-          for (const ii of Fi) this.set(ii, null);
+      receiveHud(tt) {
+        var rt, Bt;
+        const kt = this.get("hud"),
+          St = (null === (rt = kt.wire) || void 0 === rt ? void 0 : rt[0]) === tt[0];
+        if (kt.wire && !St && "lobby" === tt[0]) {
+          for (const tt of At) this.set(tt, null);
           this.set("eliminations", [])
         }
-        const Wi = new Map(Ri && ei.wire ? ei.wire[6].map(((ii, ui) => {
-            let [Ui] = ii;
-            return [Ui, ei.scheduleAt[ui]]
+        const Nt = new Map(St && kt.wire ? kt.wire[6].map(((tt, rt) => {
+            let [Bt] = tt;
+            return [Bt, kt.scheduleAt[rt]]
           })) : []),
-          [mi, li] = ii[7],
-          Gi = ii[8],
-          Ii = Ri ? null === (Ui = ei.wire) || void 0 === Ui ? void 0 : Ui[8] : null,
-          vi = null !== Gi && (null === Ii || void 0 === Ii ? void 0 : Ii[0]) === Gi[0] && Ii[1] === Gi[1];
+          [gt, Lt] = tt[7],
+          Yt = tt[8],
+          Dt = St ? null === (Bt = kt.wire) || void 0 === Bt ? void 0 : Bt[8] : null,
+          dt = null !== Yt && (null === Dt || void 0 === Dt ? void 0 : Dt[0]) === Yt[0] && Dt[1] === Yt[1];
         this.set("hud", {
-          wire: ii,
-          scheduleAt: ii[6].map((ii => {
-            var ui;
-            let [Ui, ei] = ii;
-            return (0, oi.b)(ei, null !== (ui = Wi.get(Ui)) && void 0 !== ui ? ui : 0)
+          wire: tt,
+          scheduleAt: tt[6].map((tt => {
+            var rt;
+            let [Bt, kt] = tt;
+            return (0, Jt.c)(kt, null !== (rt = Nt.get(Bt)) && void 0 !== rt ? rt : 0)
           })),
-          shrinkAt: "scheduled" === mi ? (0, oi.b)(li, ei.shrinkAt) : 0,
-          matchEventAt: null === Gi ? 0 : (0, oi.b)(Gi[2], vi ? ei.matchEventAt : 0)
+          shrinkAt: "scheduled" === gt ? (0, Jt.c)(Lt, kt.shrinkAt) : 0,
+          matchEventAt: null === Yt ? 0 : (0, Jt.c)(Yt[2], dt ? kt.matchEventAt : 0)
         })
       }
-      receiveEvent(ii) {
-        switch (ii[0]) {
+      receiveEvent(tt) {
+        switch (tt[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(ii)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(tt)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(ii));
+            this.set("bedDestroyed", this.entry(tt));
             break;
           case "teamEliminated": {
-            const ui = this.entry(ii);
-            this.set("teamEliminated", ui), this.set("eliminations", [...this.get("eliminations"), ui]);
+            const rt = this.entry(tt);
+            this.set("teamEliminated", rt), this.set("eliminations", [...this.get("eliminations"), rt]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(ii));
+            this.set("upgrade", this.entry(tt));
             break;
           case "alarm":
-            this.set("alarm", this.entry(ii));
+            this.set("alarm", this.entry(tt));
             break;
           case "death":
-            this.set("death", this.entry(ii))
+            this.set("death", this.entry(tt))
         }
       }
     }
-    var Ai = Ui(65374),
-      Mi = Ui(65376),
-      bi = Ui(65407);
+    var lt = Bt(65271),
+      ot = Bt(65275),
+      et = Bt(65297);
 
-    function Ji(ii) {
+    function Ht(tt) {
       let {
-        store: ui,
-        votes: Ui,
-        mode: ei
-      } = ii;
-      const Ri = (0, Ti.h)(ui, "lobby");
-      if ("lobby" !== Ri.wire[0]) return null;
-      const Wi = Ri.wire;
-      return (0, gi.jsx)(Ai.e, {
-        status: (0, gi.jsx)(wi, {
-          wire: Wi,
-          startsAt: Ri.startsAt
+        store: rt,
+        votes: Bt,
+        mode: kt
+      } = tt;
+      const St = (0, ht.f)(rt, "lobby");
+      if ("lobby" !== St.wire[0]) return null;
+      const Nt = St.wire;
+      return (0, jt.jsx)(lt.d, {
+        status: (0, jt.jsx)(vt, {
+          wire: Nt,
+          startsAt: St.startsAt
         }),
-        cards: Wi[7].length > 0 && (0, gi.jsx)(bi.c, {
-          maps: Wi[7],
-          myVoteWeight: Wi[8],
-          mapAdd: Wi[9],
-          votes: Ui,
-          imageDir: ei.mapImageDir,
+        cards: Nt[7].length > 0 && (0, jt.jsx)(et.e, {
+          maps: Nt[7],
+          myVoteWeight: Nt[8],
+          mapAdd: Nt[9],
+          votes: Bt,
+          imageDir: kt.mapImageDir,
           className: "BedwarsVoteStrip",
-          mutationLabel: ii => "" === ii ? null : ii
+          mutationLabel: tt => "" === tt ? null : tt
         })
       })
     }
-    const wi = (0, ei.memo)((function(ii) {
+    const vt = (0, kt.memo)((function(tt) {
       let {
-        wire: ui,
-        startsAt: Ui
-      } = ii;
-      const [, ei, , Ri, Wi, mi, li] = ui, {
-        t: Gi
-      } = (0, Yi.H)();
-      return (0, gi.jsxs)(Mi.j, {
-        waiting: "waiting" === ei,
-        startsAt: Ui,
-        children: [mi.length > 0 && (0, gi.jsxs)("span", {
+        wire: rt,
+        startsAt: Bt
+      } = tt;
+      const [, kt, , St, Nt, gt, Lt] = rt, {
+        t: Yt
+      } = (0, Kt.B)();
+      return (0, jt.jsxs)(ot.h, {
+        waiting: "waiting" === kt,
+        startsAt: Bt,
+        children: [gt.length > 0 && (0, jt.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, gi.jsx)("span", {
+          children: [(0, jt.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: mi.map((ii => {
-              let [ui, Ui, ei] = ii;
-              return (0, gi.jsx)(Mi.d, {
+            children: gt.map((tt => {
+              let [rt, Bt, kt] = tt;
+              return (0, jt.jsx)(ot.c, {
                 className: "BedwarsLobbyPad",
-                label: li === ui ? (0, qi.m)(Gi, ui) : void 0,
-                title: (0, qi.m)(Gi, ui),
-                count: Ui,
-                cap: ei,
-                mine: li === ui,
-                style: (0, qi.q)(ui)
-              }, ui)
+                label: Lt === rt ? (0, Ot.m)(Yt, rt) : void 0,
+                title: (0, Ot.m)(Yt, rt),
+                count: Bt,
+                cap: kt,
+                mine: Lt === rt,
+                style: (0, Ot.n)(rt)
+              }, rt)
             }))
-          }), (0, gi.jsx)(Mi.n, {
-            onPad: "" !== li
+          }), (0, jt.jsx)(ot.l, {
+            onPad: "" !== Lt
           })]
-        }), 0 === mi.length && (0, gi.jsx)(Mi.h, {
-          count: Ri,
-          max: Wi
+        }), 0 === gt.length && (0, jt.jsx)(ot.e, {
+          count: St,
+          max: Nt
         })]
       })
     }));
-    var Bi = Ui(1928),
-      Li = Ui(42275),
-      Ci = Ui(22),
-      iu = Ui(2760),
-      uu = Ui(1557),
-      Uu = Ui(6929),
-      eu = Ui(1390),
-      Ru = Ui(1148),
-      Wu = Ui(65415),
-      mu = Ui(65385),
-      lu = Ui(65418);
+    var It = Bt(1895),
+      Gt = Bt(42356),
+      Rt = Bt(13),
+      Et = Bt(2734),
+      tr = Bt(1540),
+      rr = Bt(6755),
+      Br = Bt(1357),
+      kr = Bt(1117),
+      Sr = Bt(65301),
+      Nr = Bt(65279),
+      gr = Bt(65307);
 
-    function Gu(ii) {
+    function Lr(tt) {
       let {
-        moments: ui
-      } = ii;
+        moments: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Yi.H)(), {
-        isTouchScreen: ei
-      } = (0, Ci.j)(["isTouchScreen"]), {
-        bedLost: Ri,
-        stamp: Wi
-      } = ui;
-      return (0, gi.jsxs)(gi.Fragment, {
-        children: [null !== Ri && (0, gi.jsx)("div", {
+        t: Bt
+      } = (0, Kt.B)(), {
+        isTouchScreen: kt
+      } = (0, Rt.j)(["isTouchScreen"]), {
+        bedLost: St,
+        stamp: Nt
+      } = rt;
+      return (0, jt.jsxs)(jt.Fragment, {
+        children: [null !== St && (0, jt.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, Ri), null !== Wi && (0, gi.jsx)(lu.b, {
-          place: ei ? "BelowCrosshair" : "OverHotbar",
-          children: (0, gi.jsxs)("div", {
+        }, St), null !== Nt && (0, jt.jsx)(gr.b, {
+          place: kt ? "BelowCrosshair" : "OverHotbar",
+          children: (0, jt.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, gi.jsxs)(uu.e, {
+            children: [(0, jt.jsxs)(tr.d, {
               as: "b",
               level: 3,
               className: "BedwarsFinalKillLabel SmallTextBold",
-              children: [(0, gi.jsx)(Xi.e, {
+              children: [(0, jt.jsx)(it.b, {
                 name: "skull"
-              }), Ui(`${qi.g}finalKill`)]
-            }), (0, gi.jsx)("span", {
+              }), Bt(`${Ot.f}finalKill`)]
+            }), (0, jt.jsx)("span", {
               className: "SmallTextBold",
-              children: Wi.victimName
+              children: Nt.victimName
             })]
-          }, Wi.id)
+          }, Nt.id)
         })]
       })
     }
 
-    function Iu(ii) {
+    function Yr(tt) {
       let {
-        myTeam: ui
-      } = ii;
+        myTeam: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Yi.H)();
-      return (0, gi.jsxs)("div", {
+        t: Bt
+      } = (0, Kt.B)();
+      return (0, jt.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, gi.jsxs)("div", {
+        children: [(0, jt.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, gi.jsx)("span", {
+          children: [(0, jt.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, gi.jsx)(Oi.c, {
-              itemName: (0, qi.h)(ui),
+            children: (0, jt.jsx)(Qt.e, {
+              itemName: (0, Ot.i)(rt),
               amount: 0
             })
-          }), Ui(`${qi.g}yourBedDestroyed`)]
-        }), (0, gi.jsx)("div", {
+          }), Bt(`${Ot.f}yourBedDestroyed`)]
+        }), (0, jt.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: Ui(`${qi.g}noMoreRespawns`)
+          children: Bt(`${Ot.f}noMoreRespawns`)
         })]
       })
     }
 
-    function vu(ii) {
+    function Dr(tt) {
       let {
-        hud: ui,
-        wire: Ui,
-        moments: Ri,
-        matchEvents: Wi,
-        onToastsUnder: mi
-      } = ii;
-      const [li, Ii] = (0, ei.useState)(null), [vi, Si] = (0, ei.useState)(null), {
-        top: Pi
-      } = (0, Uu.M)(vi, li), {
-        isTouchScreen: Di
-      } = (0, Ci.j)(["isTouchScreen"]), Zi = (0, Ru.n)(eu.s) && Di;
-      (0, Wu.e)(vi, Pi), (0, mu.d)(vi, Pi, mi);
-      const [, , , Xi, , Qi, zi, Yi, di] = Ui, si = null !== Ri.toast && (0, gi.jsx)(Qu, {
-        toast: Ri.toast
-      }, `toast-${Ri.toast.id}`), Oi = "scheduled" === Yi[0] && (0 === zi.length || ui.shrinkAt < ui.scheduleAt[0]);
-      return (0, gi.jsxs)("div", {
-        ref: Ii,
+        hud: rt,
+        wire: Bt,
+        moments: St,
+        matchEvents: Nt,
+        onToastsUnder: gt
+      } = tt;
+      const [Lt, Dt] = (0, kt.useState)(null), [dt, xt] = (0, kt.useState)(null), {
+        top: nt
+      } = (0, rr.L)(dt, Lt), {
+        isTouchScreen: Ut
+      } = (0, Rt.j)(["isTouchScreen"]), Mt = (0, kr.n)(Br.u) && Ut;
+      (0, Sr.c)(dt, nt), (0, Nr.c)(dt, nt, gt);
+      const [, , , it, , Wt, ft, Kt, Zt] = Bt, Xt = null !== St.toast && (0, jt.jsx)(ir, {
+        toast: St.toast
+      }, `toast-${St.toast.id}`), Qt = "scheduled" === Kt[0] && (0 === ft.length || rt.shrinkAt < rt.scheduleAt[0]);
+      return (0, jt.jsxs)("div", {
+        ref: Dt,
         className: "BedwarsTopHud",
-        style: null === Pi ? void 0 : {
-          top: Pi
+        style: null === nt ? void 0 : {
+          top: nt
         },
-        children: [(0, gi.jsxs)("div", {
-          ref: Si,
+        children: [(0, jt.jsxs)("div", {
+          ref: xt,
           className: "BedwarsTopStatus",
-          children: [(0, gi.jsx)("div", {
+          children: [(0, jt.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: (0, qi.I)(Qi, Xi).map((ii => (0, gi.jsx)(Su, {
-              team: ii,
-              mine: ii[0] === Xi,
-              flashing: Ri.flashes.has(ii[0])
-            }, ii[0])))
-          }), (0, gi.jsxs)("div", {
-            className: Gi()("BedwarsPhaseRow", {
-              Events: Wi
+            children: (0, Ot.J)(Wt, it).map((tt => (0, jt.jsx)(dr, {
+              team: tt,
+              mine: tt[0] === it,
+              flashing: St.flashes.has(tt[0])
+            }, tt[0])))
+          }), (0, jt.jsxs)("div", {
+            className: Yt()("BedwarsPhaseRow", {
+              Events: Nt
             }),
-            children: [zi.length > 0 && !Oi && (0, gi.jsx)(Pu, {
-              phase: zi[0][0],
-              endsAt: ui.scheduleAt[0]
-            }), "collapsing" === Yi[0] && (0, gi.jsx)(Zu, {
+            children: [ft.length > 0 && !Qt && (0, jt.jsx)(xr, {
+              phase: ft[0][0],
+              endsAt: rt.scheduleAt[0]
+            }), "collapsing" === Kt[0] && (0, jt.jsx)(Ur, {
               endsAt: 0
-            }), Oi && (0, gi.jsx)(Zu, {
-              endsAt: ui.shrinkAt
-            }), null !== di && (0, gi.jsx)(Du, {
-              matchEvent: di,
-              endsAt: ui.matchEventAt
+            }), Qt && (0, jt.jsx)(Ur, {
+              endsAt: rt.shrinkAt
+            }), null !== Zt && (0, jt.jsx)(nr, {
+              matchEvent: Zt,
+              endsAt: rt.matchEventAt
             })]
-          }), Zi && (0, gi.jsxs)("div", {
+          }), Mt && (0, jt.jsxs)("div", {
             className: "BedwarsToastSlot",
-            children: [(0, gi.jsx)(Qu, {
-              toast: Xu,
+            children: [(0, jt.jsx)(ir, {
+              toast: Mr,
               sizer: !0
-            }), si]
+            }), Xt]
           })]
-        }), null !== Ri.bedLost && (0, gi.jsx)(Iu, {
-          myTeam: Xi
-        }, `bed-${Ri.bedLost}`), !Zi && si]
+        }), null !== St.bedLost && (0, jt.jsx)(Yr, {
+          myTeam: it
+        }, `bed-${St.bedLost}`), !Mt && Xt]
       })
     }
 
-    function Su(ii) {
+    function dr(tt) {
       let {
-        team: ui,
-        mine: Ui,
-        flashing: ei
-      } = ii;
+        team: rt,
+        mine: Bt,
+        flashing: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Yi.H)(), {
-        isTouchScreen: Wi
-      } = (0, Ci.j)(["isTouchScreen"]), [mi, li, Ii, vi, Si] = ui, Pi = "gone" !== li;
-      return (0, gi.jsxs)(uu.e, {
+        t: St
+      } = (0, Kt.B)(), {
+        isTouchScreen: Nt
+      } = (0, Rt.j)(["isTouchScreen"]), [gt, Lt, Dt, dt, xt] = rt, nt = "gone" !== Lt;
+      return (0, jt.jsxs)(tr.d, {
         level: 3,
-        className: Gi()("BedwarsTeamChip", {
-          Mine: Ui,
-          Out: Si,
-          NoBed: !Pi && !Si,
-          Flash: ei
+        className: Yt()("BedwarsTeamChip", {
+          Mine: Bt,
+          Out: xt,
+          NoBed: !nt && !xt,
+          Flash: kt
         }),
-        style: (0, qi.q)(mi),
-        children: [Si && (0, gi.jsx)(Xi.e, {
+        style: (0, Ot.n)(gt),
+        children: [xt && (0, jt.jsx)(it.b, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !Si && Pi && (0, gi.jsx)("span", {
+        }), !xt && nt && (0, jt.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, gi.jsx)(Oi.c, {
-            itemName: (0, qi.h)(mi),
+          children: (0, jt.jsx)(Qt.e, {
+            itemName: (0, Ot.i)(gt),
             amount: 0
           })
-        }), !Si && !Pi && (0, gi.jsx)("span", {
+        }), !xt && !nt && (0, jt.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: Ii
-        }), !Si && vi > 1 && (0, gi.jsx)("span", {
+          children: Dt
+        }), !xt && dt > 1 && (0, jt.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: vi
-          }, ((ii, ui) => (0, gi.jsx)("i", {
-            className: Gi()({
-              On: ui < Ii
+            length: dt
+          }, ((tt, rt) => (0, jt.jsx)("i", {
+            className: Yt()({
+              On: rt < Dt
             })
-          }, ui)))
-        }), Ui && !Wi && (0, gi.jsx)("span", {
+          }, rt)))
+        }), Bt && !Nt && (0, jt.jsx)("span", {
           className: "BedwarsYouTag",
-          children: Ri(`${qi.g}you`)
+          children: St(`${Ot.f}you`)
         })]
       })
     }
 
-    function Pu(ii) {
+    function xr(tt) {
       let {
-        phase: ui,
-        endsAt: Ui
-      } = ii;
+        phase: rt,
+        endsAt: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Yi.H)(), Ri = (0, ti.h)(Ui), Wi = (0, qi.C)(ui);
-      return (0, gi.jsxs)(uu.e, {
+        t: kt
+      } = (0, Kt.B)(), St = (0, wt.j)(Bt), Nt = (0, Ot.D)(rt);
+      return (0, jt.jsxs)(tr.d, {
         level: 3,
         surface: "hud",
-        className: Gi()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === ui,
-          Pulse: Ri <= 10
+        className: Yt()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === rt,
+          Pulse: St <= 10
         }),
-        children: [null !== Wi && (0, gi.jsx)("span", {
+        children: [null !== Nt && (0, jt.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, gi.jsx)(Oi.c, {
-            itemName: Wi,
+          children: (0, jt.jsx)(Qt.e, {
+            itemName: Nt,
             amount: 0
           })
-        }), null === Wi && (0, gi.jsx)(Xi.e, {
-          name: (0, qi.z)(ui),
+        }), null === Nt && (0, jt.jsx)(it.b, {
+          name: (0, Ot.A)(rt),
           className: "BedwarsPhaseIcon"
-        }), (0, gi.jsx)("span", {
-          children: (0, qi.k)(ei, ui)
-        }), (0, gi.jsx)("b", {
-          children: (0, ti.d)(Ri)
+        }), (0, jt.jsx)("span", {
+          children: (0, Ot.j)(kt, rt)
+        }), (0, jt.jsx)("b", {
+          children: (0, wt.e)(St)
         })]
       })
     }
 
-    function Du(ii) {
+    function nr(tt) {
       let {
-        matchEvent: ui,
-        endsAt: Ui
-      } = ii;
+        matchEvent: rt,
+        endsAt: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Yi.H)(), Ri = (0, ti.h)(Ui), [Wi, mi, , li, Ii] = ui, vi = ei(`${qi.g}matchEvent_${Wi}`), Si = "running" === mi;
-      return (0, gi.jsxs)(uu.e, {
+        t: kt
+      } = (0, Kt.B)(), St = (0, wt.j)(Bt), [Nt, gt, , Lt, Dt] = rt, dt = kt(`${Ot.f}matchEvent_${Nt}`), xt = "running" === gt;
+      return (0, jt.jsxs)(tr.d, {
         level: 3,
         surface: "hud",
-        className: Gi()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
-          Pulse: !Si && Ri <= 10
+        className: Yt()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
+          Pulse: !xt && St <= 10
         }),
         style: {
-          "--event": Ii
+          "--event": Dt
         },
-        children: [(0, gi.jsx)("span", {
+        children: [(0, jt.jsx)("span", {
           className: "BedwarsEventIcon",
-          children: (0, gi.jsx)(iu.d, {
-            icon: li,
+          children: (0, jt.jsx)(Et.c, {
+            icon: Lt,
             style: {
-              color: Ii,
+              color: Dt,
               fontSize: "1em"
             }
           })
-        }), !Si && (0, gi.jsx)("span", {
-          children: ei(`${qi.g}matchEventIn`, {
-            name: vi
+        }), !xt && (0, jt.jsx)("span", {
+          children: kt(`${Ot.f}matchEventIn`, {
+            name: dt
           })
-        }), Si && (0, gi.jsxs)(gi.Fragment, {
-          children: [(0, gi.jsx)("span", {
+        }), xt && (0, jt.jsxs)(jt.Fragment, {
+          children: [(0, jt.jsx)("span", {
             className: "BedwarsEventName",
-            children: vi
-          }), (0, gi.jsx)(Xi.e, {
+            children: dt
+          }), (0, jt.jsx)(it.b, {
             name: "shield-halved",
             className: "BedwarsEventSafeIcon"
-          }), (0, gi.jsx)("span", {
+          }), (0, jt.jsx)("span", {
             className: "BedwarsEventSafe",
-            children: ei(`${qi.g}bedsSafe`)
+            children: kt(`${Ot.f}bedsSafe`)
           })]
-        }), (0, gi.jsx)("b", {
-          children: (0, ti.d)(Ri)
+        }), (0, jt.jsx)("b", {
+          children: (0, wt.e)(St)
         })]
       })
     }
 
-    function Zu(ii) {
+    function Ur(tt) {
       let {
-        endsAt: ui
-      } = ii;
+        endsAt: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Yi.H)(), ei = (0, ti.h)(ui);
-      return (0, gi.jsxs)(uu.e, {
+        t: Bt
+      } = (0, Kt.B)(), kt = (0, wt.j)(rt);
+      return (0, jt.jsxs)(tr.d, {
         level: 3,
         surface: "hud",
-        className: Gi()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== ui && ei <= 10
+        className: Yt()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== rt && kt <= 10
         }),
-        children: [(0, gi.jsx)(Xi.e, {
+        children: [(0, jt.jsx)(it.b, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, gi.jsx)("span", {
-          children: Ui(0 === ui ? `${qi.g}arenaCollapsing` : `${qi.g}arenaCollapse`)
-        }), 0 !== ui && (0, gi.jsx)("b", {
-          children: (0, ti.d)(ei)
+        }), (0, jt.jsx)("span", {
+          children: Bt(0 === rt ? `${Ot.f}arenaCollapsing` : `${Ot.f}arenaCollapse`)
+        }), 0 !== rt && (0, jt.jsx)("b", {
+          children: (0, wt.e)(kt)
         })]
       })
     }
-    const Xu = {
+    const Mr = {
       id: 0,
       at: 0,
       accent: {
         tone: "Red"
       },
-      iconItem: (0, qi.h)("Red"),
+      iconItem: (0, Ot.i)("Red"),
       title: "\xa0",
       sub: ""
     };
 
-    function Qu(ii) {
+    function ir(tt) {
       let {
-        toast: ui,
-        sizer: Ui = !1
-      } = ii;
+        toast: rt,
+        sizer: Bt = !1
+      } = tt;
       const {
-        accent: ei,
-        iconItem: Ri,
-        icon: Wi = "arrow-up",
-        title: mi,
-        sub: li
-      } = ui, Ii = "team" in ei ? ei.team : null;
-      return (0, gi.jsxs)(uu.e, {
+        accent: kt,
+        iconItem: St,
+        icon: Nt = "arrow-up",
+        title: gt,
+        sub: Lt
+      } = rt, Dt = "team" in kt ? kt.team : null;
+      return (0, jt.jsxs)(tr.d, {
         level: 3,
         surface: "hud",
-        className: Gi()("BedwarsToast SmallTextBold", "tone" in ei ? ei.tone : "Team", {
-          BedwarsToastSizer: Ui
+        className: Yt()("BedwarsToast SmallTextBold", "tone" in kt ? kt.tone : "Team", {
+          BedwarsToastSizer: Bt
         }),
-        style: null === Ii ? void 0 : (0, qi.q)(Ii),
-        "aria-hidden": Ui || void 0,
-        children: [null !== Ri && (0, gi.jsx)("span", {
+        style: null === Dt ? void 0 : (0, Ot.n)(Dt),
+        "aria-hidden": Bt || void 0,
+        children: [null !== St && (0, jt.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, gi.jsx)(Oi.c, {
-            itemName: Ri,
+          children: (0, jt.jsx)(Qt.e, {
+            itemName: St,
             amount: 0
           })
-        }), null === Ri && (0, gi.jsx)(Xi.e, {
-          name: Wi,
+        }), null === St && (0, jt.jsx)(it.b, {
+          name: Nt,
           className: "BedwarsToastIcon"
-        }), (0, gi.jsx)("span", {
+        }), (0, jt.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: mi
-        }), "" !== li && (0, gi.jsx)("span", {
+          children: gt
+        }), "" !== Lt && (0, jt.jsx)("span", {
           className: "BedwarsToastSub",
-          children: li
+          children: Lt
         })]
       })
     }
-    var zu = Ui(1347),
-      Yu = Ui(4538),
-      du = Ui(42352),
-      su = Ui(65420);
-    const Ou = "BedwarsWalletAboveBars";
-    let tu = 1;
+    var Wr = Bt(1326),
+      fr = Bt(4414),
+      Kr = Bt(42447),
+      Zr = Bt(65309);
+    const Xr = "BedwarsWalletAboveBars";
+    let Qr = 1;
 
-    function Tu() {
-      const ii = (0, Yu.o)("currencyAmounts");
-      return ii ? (0, gi.jsx)(du.g, {
+    function wr() {
+      const tt = (0, fr.n)("currencyAmounts");
+      return tt ? (0, jt.jsx)(Kr.i, {
         placement: "statBars",
-        children: (0, gi.jsx)(qu, {
-          currencies: ii
+        children: (0, jt.jsx)(hr, {
+          currencies: tt
         })
       }) : null
     }
 
-    function qu(ii) {
+    function hr(tt) {
       let {
-        currencies: ui
-      } = ii;
-      const [Ui, Ri] = (0, ei.useState)(null), [Wi, mi] = (0, ei.useState)(null), li = function(ii, ui) {
-        const [Ui, Ri] = (0, ei.useState)(!1);
-        return (0, ei.useLayoutEffect)((() => {
-          const Ui = null === ii || void 0 === ii ? void 0 : ii.closest(".BottomScreenStatBarList");
-          if (!ii || !ui || !Ui) return;
-          const ei = () => {
-            const ei = Ui.getBoundingClientRect(),
-              Wi = Ui.querySelector(".BottomScreenStatBarWrapper"),
-              mi = ei.left + ui.getBoundingClientRect().width,
-              li = Wi ? Wi.getBoundingClientRect().left - 8 : ei.right;
-            Ri(li - mi < ii.scrollWidth)
+        currencies: rt
+      } = tt;
+      const [Bt, St] = (0, kt.useState)(null), [Nt, gt] = (0, kt.useState)(null), Lt = function(tt, rt) {
+        const [Bt, St] = (0, kt.useState)(!1);
+        return (0, kt.useLayoutEffect)((() => {
+          const Bt = null === tt || void 0 === tt ? void 0 : tt.closest(".BottomScreenStatBarList");
+          if (!tt || !rt || !Bt) return;
+          const kt = () => {
+            const kt = Bt.getBoundingClientRect(),
+              Nt = Bt.querySelector(".BottomScreenStatBarWrapper"),
+              gt = kt.left + rt.getBoundingClientRect().width,
+              Lt = Nt ? Nt.getBoundingClientRect().left - 8 : kt.right;
+            St(Lt - gt < tt.scrollWidth)
           };
-          ei();
-          const Wi = new ResizeObserver(ei);
-          Wi.observe(Ui), Wi.observe(ii), Wi.observe(ui);
-          const mi = new MutationObserver(ei);
-          return mi.observe(Ui, {
+          kt();
+          const Nt = new ResizeObserver(kt);
+          Nt.observe(Bt), Nt.observe(tt), Nt.observe(rt);
+          const gt = new MutationObserver(kt);
+          return gt.observe(Bt, {
             childList: !0
           }), () => {
-            Wi.disconnect(), mi.disconnect()
+            Nt.disconnect(), gt.disconnect()
           }
-        }), [ii, ui]), (0, ei.useEffect)((() => (document.body.classList.toggle(Ou, Ui), () => {
-          document.body.classList.remove(Ou)
-        })), [Ui]), Ui
-      }(Ui, Wi), vi = function(ii) {
-        const ui = (0, Zi.i)("inventory", qi.v),
-          Ui = (0, ei.useRef)(!1);
-        null === ui ? Ui.current = !1 : !Ui.current && (0, qi.w)(ii, ui) && (Ui.current = !0);
-        const Ri = Ui.current ? ui : null;
-        return (0, ei.useMemo)((() => (0, qi.L)(ii, Ri)), [ii, Ri])
-      }(ui), Si = function(ii) {
-        var ui, Ui;
-        const Ri = (0, zu.k)((0, Pi.l)(), Ii.r.SHOP),
-          [Wi, mi] = (0, ei.useState)([]),
-          li = (0, ei.useRef)({}),
-          Gi = (0, ei.useRef)({}),
-          vi = (0, ei.useRef)(0);
-        (0, ei.useEffect)((() => {
-          let ui = !1;
-          for (const ei of qi.c) {
-            const Wi = ii[ei],
-              mi = li.current[ei];
-            var Ui;
-            if (li.current[ei] = Wi, void 0 !== mi && Wi > mi && !Ri) Gi.current[ei] = (null !== (Ui = Gi.current[ei]) && void 0 !== Ui ? Ui : 0) + Wi - mi, ui = !0
+        }), [tt, rt]), (0, kt.useEffect)((() => (document.body.classList.toggle(Xr, Bt), () => {
+          document.body.classList.remove(Xr)
+        })), [Bt]), Bt
+      }(Bt, Nt), dt = function(tt) {
+        const rt = (0, Mt.e)("inventory", Ot.u),
+          Bt = (0, kt.useRef)(!1);
+        null === rt ? Bt.current = !1 : !Bt.current && (0, Ot.x)(tt, rt) && (Bt.current = !0);
+        const St = Bt.current ? rt : null;
+        return (0, kt.useMemo)((() => (0, Ot.N)(tt, St)), [tt, St])
+      }(rt), xt = function(tt) {
+        var rt, Bt;
+        const St = (0, Wr.j)((0, nt.m)(), Dt.j.SHOP),
+          [Nt, gt] = (0, kt.useState)([]),
+          Lt = (0, kt.useRef)({}),
+          Yt = (0, kt.useRef)({}),
+          dt = (0, kt.useRef)(0);
+        (0, kt.useEffect)((() => {
+          let rt = !1;
+          for (const kt of Ot.e) {
+            const Nt = tt[kt],
+              gt = Lt.current[kt];
+            var Bt;
+            if (Lt.current[kt] = Nt, void 0 !== gt && Nt > gt && !St) Yt.current[kt] = (null !== (Bt = Yt.current[kt]) && void 0 !== Bt ? Bt : 0) + Nt - gt, rt = !0
           }
-          ui && (window.clearTimeout(vi.current), vi.current = window.setTimeout((() => {
-            const ii = performance.now(),
-              ui = qi.c.flatMap((ui => {
-                var Ui;
-                const ei = null !== (Ui = Gi.current[ui]) && void 0 !== Ui ? Ui : 0;
-                return ei > 0 ? [{
-                  id: tu++,
-                  currency: ui,
-                  amount: ei,
-                  until: ii + 1200
+          rt && (window.clearTimeout(dt.current), dt.current = window.setTimeout((() => {
+            const tt = performance.now(),
+              rt = Ot.e.flatMap((rt => {
+                var Bt;
+                const kt = null !== (Bt = Yt.current[rt]) && void 0 !== Bt ? Bt : 0;
+                return kt > 0 ? [{
+                  id: Qr++,
+                  currency: rt,
+                  amount: kt,
+                  until: tt + 1200
                 }] : []
               }));
-            Gi.current = {}, mi((Ui => [...Ui.filter((ui => {
+            Yt.current = {}, gt((Bt => [...Bt.filter((rt => {
               let {
-                until: Ui
-              } = ui;
-              return Ui > ii
-            })), ...ui]))
+                until: Bt
+              } = rt;
+              return Bt > tt
+            })), ...rt]))
           }), 600))
-        }), [ii, Ri]), (0, ei.useEffect)((() => () => {
-          window.clearTimeout(vi.current)
+        }), [tt, St]), (0, kt.useEffect)((() => () => {
+          window.clearTimeout(dt.current)
         }), []);
-        const Si = performance.now(),
-          Di = Wi.filter((ii => {
+        const xt = performance.now(),
+          Ut = Nt.filter((tt => {
             let {
-              until: ui
-            } = ii;
-            return ui > Si
+              until: rt
+            } = tt;
+            return rt > xt
           }));
-        return (0, su.b)(null !== (ui = null === (Ui = Di[0]) || void 0 === Ui ? void 0 : Ui.until) && void 0 !== ui ? ui : 0), Di
-      }((0, ei.useMemo)((() => (0, qi.L)(ui, null)), [ui]));
-      return (0, gi.jsxs)(gi.Fragment, {
-        children: [(0, gi.jsx)("span", {
-          ref: mi,
+        return (0, Zr.b)(null !== (rt = null === (Bt = Ut[0]) || void 0 === Bt ? void 0 : Bt.until) && void 0 !== rt ? rt : 0), Ut
+      }((0, kt.useMemo)((() => (0, Ot.N)(rt, null)), [rt]));
+      return (0, jt.jsxs)(jt.Fragment, {
+        children: [(0, jt.jsx)("span", {
+          ref: gt,
           className: "BedwarsWalletReach"
-        }), (0, gi.jsx)("div", {
-          ref: Ri,
-          className: Gi()("BedwarsWallet", {
-            AboveBars: li
+        }), (0, jt.jsx)("div", {
+          ref: St,
+          className: Yt()("BedwarsWallet", {
+            AboveBars: Lt
           }),
-          children: qi.c.map((ii => {
-            const ui = vi[ii];
-            return (0, gi.jsxs)(uu.e, {
+          children: Ot.e.map((tt => {
+            const rt = dt[tt];
+            return (0, jt.jsxs)(tr.d, {
               level: 3,
               surface: "hud",
-              className: Gi()("BedwarsWalletChip", {
-                Zero: 0 === ui
+              className: Yt()("BedwarsWalletChip", {
+                Zero: 0 === rt
               }),
-              children: [(0, gi.jsx)("span", {
+              children: [(0, jt.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, gi.jsx)(Oi.c, {
-                  itemName: ii,
+                children: (0, jt.jsx)(Qt.e, {
+                  itemName: tt,
                   amount: 0
                 })
-              }), (0, gi.jsx)("span", {
+              }), (0, jt.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: ui
-              }), Si.filter((ui => ui.currency === ii)).map((ii => (0, gi.jsx)("span", {
+                children: rt
+              }), xt.filter((rt => rt.currency === tt)).map((tt => (0, jt.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${ii.amount}`
-              }, ii.id)))]
-            }, ii)
+                children: `+${tt.amount}`
+              }, tt.id)))]
+            }, tt)
           }))
         })]
       })
     }
-    var hu = Ui(42398),
-      gu = Ui(65423);
-    const ru = {
+    var Or = Bt(42503),
+      jr = Bt(65315);
+    const Pr = {
       shown: null,
       waiting: []
     };
 
-    function ku(ii) {
-      if (ii.length <= 4) return ii;
-      const ui = ii.reduce(((ii, ui) => ui.at < ii.at ? ui : ii));
-      return ii.filter((ii => ii !== ui))
+    function cr(tt) {
+      if (tt.length <= 4) return tt;
+      const rt = tt.reduce(((tt, rt) => rt.at < tt.at ? rt : tt));
+      return tt.filter((tt => tt !== rt))
     }
-    let ju = 1;
+    let br = 1;
 
-    function nu(ii, ui) {
-      var Ui, Ri;
+    function mr(tt, rt) {
+      var Bt, St;
       const {
-        t: Wi
-      } = (0, Yi.H)(), mi = (0, si.p)(), li = (0, si.l)(), [Gi, Ii] = (0, ei.useState)(ru), vi = (0, ei.useRef)(0), Si = (0, ei.useRef)(0);
-      (0, ei.useEffect)((() => {
-        if (ui) return () => {
-          Si.current = performance.now()
+        t: Nt
+      } = (0, Kt.B)(), gt = (0, Xt.r)(), Lt = (0, Xt.j)(), [Yt, Dt] = (0, kt.useState)(Pr), dt = (0, kt.useRef)(0), xt = (0, kt.useRef)(0);
+      (0, kt.useEffect)((() => {
+        if (rt) return () => {
+          xt.current = performance.now()
         }
-      }), [ui]);
-      const [, Pi] = (0, ei.useReducer)((ii => ii + 1), 0), [Di, Xi] = (0, ei.useState)(new Map), [Qi, zi] = (0, ei.useState)(null), [di, Oi] = (0, ei.useState)(null), ti = (0, ei.useRef)(null);
-      ti.current ??= Vu(ii.get("hud"));
-      const Ti = ii => {
-        const ui = performance.now();
-        Ii((Ui => function(ii, ui) {
+      }), [rt]);
+      const [, nt] = (0, kt.useReducer)((tt => tt + 1), 0), [Ut, it] = (0, kt.useState)(new Map), [Wt, ft] = (0, kt.useState)(null), [Zt, Qt] = (0, kt.useState)(null), wt = (0, kt.useRef)(null);
+      wt.current ??= yr(tt.get("hud"));
+      const ht = tt => {
+        const rt = performance.now();
+        Dt((Bt => function(tt, rt) {
           return {
-            ...ii,
-            waiting: ku([...ii.waiting, ui])
+            ...tt,
+            waiting: cr([...tt.waiting, rt])
           }
-        }(Ui, {
-          ...ii,
-          id: ju++,
-          at: ui
+        }(Bt, {
+          ...tt,
+          id: br++,
+          at: rt
         })))
       };
-      (0, hu.c)((() => {
-        const ii = performance.now(),
-          ui = vi.current <= ii;
-        vi.current = ii + 4e3, ui && Pi()
+      (0, Or.c)((() => {
+        const tt = performance.now(),
+          rt = dt.current <= tt;
+        dt.current = tt + 4e3, rt && nt()
       }));
-      const gi = ii => {
-          Xi((ui => new Map(ui).set(ii, performance.now() + 1600)))
+      const jt = tt => {
+          it((rt => new Map(rt).set(tt, performance.now() + 1600)))
         },
-        ki = (0, ei.useRef)(null);
-      (0, Zi.c)("localPlayerAliveSet", (ui => {
-        var Ui;
-        if (!ui) return void(ki.current ??= performance.now());
-        const ei = ii.get("death"),
-          Ri = ki.current;
-        if (ki.current = null, null === Ri || !ei || !(0, gu.e)(ei.at, Ri)) return;
-        const [, li, Gi, Si, Pi, Di, , , Zi] = ei.wire;
-        if (Zi || "match" !== (null === (Ui = ii.get("hud").wire) || void 0 === Ui ? void 0 : Ui[0])) return;
-        const Xi = "player" === li && "" !== Gi,
-          Qi = {
-            id: ju++,
+        ct = (0, kt.useRef)(null);
+      (0, Mt.c)("localPlayerAliveSet", (rt => {
+        var Bt;
+        if (!rt) return void(ct.current ??= performance.now());
+        const kt = tt.get("death"),
+          St = ct.current;
+        if (ct.current = null, null === St || !kt || !(0, jr.e)(kt.at, St)) return;
+        const [, Lt, Yt, xt, nt, Ut, , , Mt] = kt.wire;
+        if (Mt || "match" !== (null === (Bt = tt.get("hud").wire) || void 0 === Bt ? void 0 : Bt[0])) return;
+        const it = "player" === Lt && "" !== Yt,
+          Wt = {
+            id: br++,
             at: performance.now(),
-            accent: Xi ? {
-              team: Pi
+            accent: it ? {
+              team: nt
             } : {
               tone: "Red"
             },
-            iconItem: Xi && "" !== Di ? Di : null,
+            iconItem: it && "" !== Ut ? Ut : null,
             icon: "skull",
-            title: Xi ? Wi("respawnPage:killedBy", {
-              name: mi(Si)
-            }) : ji(Wi, li),
-            sub: Xi ? Di : "" === Si ? "" : Wi(`${ri}lastHitBy`, {
-              name: mi(Si)
+            title: it ? Nt("respawnPage:killedBy", {
+              name: gt(xt)
+            }) : bt(Nt, Lt),
+            sub: it ? Ut : "" === xt ? "" : Nt(`${Pt}lastHitBy`, {
+              name: gt(xt)
             })
           };
-        vi.current = 0, Ii((ii => function(ii, ui) {
+        dt.current = 0, Dt((tt => function(tt, rt) {
           return {
             shown: {
-              toast: ui,
-              until: ui.at + 3e3
+              toast: rt,
+              until: rt.at + 3e3
             },
-            waiting: ii.waiting
+            waiting: tt.waiting
           }
-        }(ii, Qi)))
-      })), (0, Bi.h)(xi("bedDestroyed"), (ii => {
-        if (!ii) return;
-        const [, ui, Ui, , ei, , Ri] = ii.wire;
-        Ri ? zi({
+        }(tt, Wt)))
+      })), (0, It.e)(qt("bedDestroyed"), (tt => {
+        if (!tt) return;
+        const [, rt, Bt, , kt, , St] = tt.wire;
+        St ? ft({
           until: performance.now() + 2500,
-          value: ii.seq
-        }) : (gi(ui), "phase" !== Ui && Ti({
+          value: tt.seq
+        }) : (jt(rt), "phase" !== Bt && ht({
           accent: {
-            team: ui
+            team: rt
           },
-          iconItem: (0, qi.h)(ui),
-          title: Wi(`${qi.g}bedDestroyed`, {
-            team: (0, qi.m)(Wi, ui)
+          iconItem: (0, Ot.i)(rt),
+          title: Nt(`${Ot.f}bedDestroyed`, {
+            team: (0, Ot.m)(Nt, rt)
           }),
-          sub: "" === ei ? "" : Wi(`${qi.g}byPlayer`, {
-            name: mi(ei)
+          sub: "" === kt ? "" : Nt(`${Ot.f}byPlayer`, {
+            name: gt(kt)
           })
         }))
-      })), (0, Bi.h)(xi("teamEliminated"), (ui => {
-        var Ui;
-        const ei = null === (Ui = ii.get("hud").wire) || void 0 === Ui ? void 0 : Ui[3];
-        if (!ui || ui.wire[1] === ei) return;
-        const Ri = ui.wire[1];
-        gi(Ri), Ti({
+      })), (0, It.e)(qt("teamEliminated"), (rt => {
+        var Bt;
+        const kt = null === (Bt = tt.get("hud").wire) || void 0 === Bt ? void 0 : Bt[3];
+        if (!rt || rt.wire[1] === kt) return;
+        const St = rt.wire[1];
+        jt(St), ht({
           accent: {
-            team: Ri
+            team: St
           },
-          iconItem: (0, qi.h)(Ri),
-          title: Wi(`${qi.g}teamEliminated`, {
-            team: (0, qi.m)(Wi, Ri)
+          iconItem: (0, Ot.i)(St),
+          title: Nt(`${Ot.f}teamEliminated`, {
+            team: (0, Ot.m)(Nt, St)
           }),
           sub: ""
         })
-      })), (0, Bi.h)(xi("finalKills"), (ii => {
-        const ui = ii.at(-1);
-        ui && ui.wire[1] === li && Oi({
+      })), (0, It.e)(qt("finalKills"), (tt => {
+        const rt = tt.at(-1);
+        rt && rt.wire[1] === Lt && Qt({
           until: performance.now() + 1800,
           value: {
-            id: ui.seq,
-            victimName: mi(ui.wire[5])
+            id: rt.seq,
+            victimName: gt(rt.wire[5])
           }
         })
-      })), (0, Bi.h)(xi("upgrade"), (ii => {
-        if (!ii) return;
-        const [, ui, Ui, ei, Ri] = ii.wire;
-        if (ui === li) return;
-        const Gi = (0, qi.u)(Wi, ei, Ri);
-        Ti({
+      })), (0, It.e)(qt("upgrade"), (tt => {
+        if (!tt) return;
+        const [, rt, Bt, kt, St] = tt.wire;
+        if (rt === Lt) return;
+        const Yt = (0, Ot.q)(Nt, kt, St);
+        ht({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === ui ? Wi(`${qi.g}upgradeFree`, {
-            upgrade: Gi
-          }) : Wi(`${qi.g}upgradeBought`, {
-            name: mi(Ui),
-            upgrade: Gi
+          title: "" === rt ? Nt(`${Ot.f}upgradeFree`, {
+            upgrade: Yt
+          }) : Nt(`${Ot.f}upgradeBought`, {
+            name: gt(Bt),
+            upgrade: Yt
           }),
           sub: ""
         })
-      })), (0, Bi.h)(xi("hud"), (ii => {
-        var ui;
-        const Ui = Vu(ii),
-          ei = performance.now();
-        if ("match" === (null === (ui = ii.wire) || void 0 === ui ? void 0 : ui[0]))
-          for (const [mi, li] of null !== (Ri = ti.current) && void 0 !== Ri ? Ri : []) {
-            var Ri;
-            !Ui.has(mi) && li <= ei + 2e3 && Ti({
+      })), (0, It.e)(qt("hud"), (tt => {
+        var rt;
+        const Bt = yr(tt),
+          kt = performance.now();
+        if ("match" === (null === (rt = tt.wire) || void 0 === rt ? void 0 : rt[0]))
+          for (const [gt, Lt] of null !== (St = wt.current) && void 0 !== St ? St : []) {
+            var St;
+            !Bt.has(gt) && Lt <= kt + 2e3 && ht({
               accent: {
-                tone: "bedsGone" === mi ? "Red" : "Cyan"
+                tone: "bedsGone" === gt ? "Red" : "Cyan"
               },
-              iconItem: (0, qi.C)(mi),
-              title: (0, qi.k)(Wi, mi),
-              sub: Wi(`${qi.g}phaseReached_${mi}`)
+              iconItem: (0, Ot.D)(gt),
+              title: (0, Ot.j)(Nt, gt),
+              sub: Nt(`${Ot.f}phaseReached_${gt}`)
             })
           }
-        ti.current = Ui
+        wt.current = Bt
       }));
-      const ni = performance.now(),
-        Vi = vi.current > ni,
-        Hi = Vi || ui,
+      const mt = performance.now(),
+        yt = dt.current > mt,
+        Ft = yt || rt,
         {
-          shown: Ei
-        } = Gi,
-        fi = null !== Ei && Ei.until > ni;
-      (0, ei.useEffect)((() => {
-        const ii = performance.now();
-        Ii((Ui => function(ii, ui, Ui) {
+          shown: pt
+        } = Yt,
+        st = null !== pt && pt.until > mt;
+      (0, kt.useEffect)((() => {
+        const tt = performance.now();
+        Dt((Bt => function(tt, rt, Bt) {
           const {
-            shown: ei,
-            waiting: Ri
-          } = ii, Wi = null !== ei && ei.until > ui;
-          if (Ui > ui) return Wi ? {
+            shown: kt,
+            waiting: St
+          } = tt, Nt = null !== kt && kt.until > rt;
+          if (Bt > rt) return Nt ? {
             shown: null,
-            waiting: ku([ei.toast, ...Ri])
-          } : ii;
-          if (Wi) return ii;
-          const mi = Ri.filter((ii => {
+            waiting: cr([kt.toast, ...St])
+          } : tt;
+          if (Nt) return tt;
+          const gt = St.filter((tt => {
             let {
-              at: ei
-            } = ii;
-            return ui - Math.max(ei, Ui) < 15e3
+              at: kt
+            } = tt;
+            return rt - Math.max(kt, Bt) < 15e3
           }));
-          if (0 === mi.length) return null === ei && 0 === Ri.length ? ii : ru;
-          const [li, ...Gi] = mi;
+          if (0 === gt.length) return null === kt && 0 === St.length ? tt : Pr;
+          const [Lt, ...Yt] = gt;
           return {
             shown: {
-              toast: li,
-              until: ui + (Gi.length > 0 ? 2e3 : 3e3)
+              toast: Lt,
+              until: rt + (Yt.length > 0 ? 2e3 : 3e3)
             },
-            waiting: Gi
+            waiting: Yt
           }
-        }(Ui, ii, ui ? 1 / 0 : Math.max(vi.current, Si.current))))
-      }), [Gi, fi, Vi, ui]);
-      const Ni = new Map([...Di].filter((ii => {
-          let [, ui] = ii;
-          return ui > ni
+        }(Bt, tt, rt ? 1 / 0 : Math.max(dt.current, xt.current))))
+      }), [Yt, st, yt, rt]);
+      const Ct = new Map([...Ut].filter((tt => {
+          let [, rt] = tt;
+          return rt > mt
         }))),
-        yi = [fi ? Ei.until : 0, ...Ni.values(), null !== (Ui = null === Qi || void 0 === Qi ? void 0 : Qi.until) && void 0 !== Ui ? Ui : 0, null !== (Ri = null === di || void 0 === di ? void 0 : di.until) && void 0 !== Ri ? Ri : 0, Vi && Gi.waiting.length > 0 ? vi.current : 0].filter((ii => ii > ni));
-      return (0, su.b)(yi.length > 0 ? Math.min(...yi) : 0), {
-        toast: fi && !Hi ? Ei.toast : null,
-        flashes: Ni,
-        bedLost: Qi && Qi.until > ni ? Qi.value : null,
-        stamp: di && di.until > ni ? di.value : null
+        Vt = [st ? pt.until : 0, ...Ct.values(), null !== (Bt = null === Wt || void 0 === Wt ? void 0 : Wt.until) && void 0 !== Bt ? Bt : 0, null !== (St = null === Zt || void 0 === Zt ? void 0 : Zt.until) && void 0 !== St ? St : 0, yt && Yt.waiting.length > 0 ? dt.current : 0].filter((tt => tt > mt));
+      return (0, Zr.b)(Vt.length > 0 ? Math.min(...Vt) : 0), {
+        toast: st && !Ft ? pt.toast : null,
+        flashes: Ct,
+        bedLost: Wt && Wt.until > mt ? Wt.value : null,
+        stamp: Zt && Zt.until > mt ? Zt.value : null
       }
     }
 
-    function Vu(ii) {
-      var ui, Ui;
-      return new Map((null !== (ui = null === (Ui = ii.wire) || void 0 === Ui ? void 0 : Ui[6]) && void 0 !== ui ? ui : []).map(((ui, Ui) => {
-        let [ei] = ui;
-        return [ei, ii.scheduleAt[Ui]]
+    function yr(tt) {
+      var rt, Bt;
+      return new Map((null !== (rt = null === (Bt = tt.wire) || void 0 === Bt ? void 0 : Bt[6]) && void 0 !== rt ? rt : []).map(((rt, Bt) => {
+        let [kt] = rt;
+        return [kt, tt.scheduleAt[Bt]]
       })))
     }
 
-    function Hu(ii) {
+    function Fr(tt) {
       let {
-        store: ui,
-        mode: Ui
-      } = ii;
-      const Ri = (0, Ti.h)(ui, "hud"),
-        Wi = (0, si.m)(),
-        [mi, li] = (0, ei.useState)(!1),
-        Gi = nu(ui, mi),
+        store: rt,
+        mode: Bt
+      } = tt;
+      const St = (0, ht.f)(rt, "hud"),
+        Nt = (0, Xt.n)(),
+        [gt, Lt] = (0, kt.useState)(!1),
+        Yt = mr(rt, gt),
         {
-          t: Ii
-        } = (0, Yi.H)();
-      ! function(ii, ui) {
-        (0, ei.useEffect)((() => (0, Li.q)({
-          mark: (Ui, ei) => function(ii, ui, Ui, ei) {
-            const Ri = null === ui.victim.id ? (0, qi.E)(ui.withItem) : null;
-            if (null !== Ri) return {
+          t: Dt
+        } = (0, Kt.B)();
+      ! function(tt, rt) {
+        (0, kt.useEffect)((() => (0, Gt.v)({
+          mark: (Bt, kt) => function(tt, rt, Bt, kt) {
+            const St = null === rt.victim.id ? (0, Ot.F)(rt.withItem) : null;
+            if (null !== St) return {
               tag: null,
               className: "BedwarsBedRow",
-              victimName: ei(`${qi.g}bedRow`, {
-                team: (0, qi.m)(ei, Ri)
+              victimName: kt(`${Ot.f}bedRow`, {
+                team: (0, Ot.m)(kt, St)
               })
             };
-            const Wi = ui.killer.id !== ui.victim.id && ii.get("leaderboard").some((ii => {
-              let [Ui] = ii;
-              return Ui === ui.killer.id
+            const Nt = rt.killer.id !== rt.victim.id && tt.get("leaderboard").some((tt => {
+              let [Bt] = tt;
+              return Bt === rt.killer.id
             }));
-            return ii.get("finalKills").some((ii => {
+            return tt.get("finalKills").some((tt => {
               let {
-                at: ei,
-                wire: Ri
-              } = ii;
-              return Ri[4] === ui.victim.id && (!Wi || Ri[1] === ui.killer.id) && Math.abs(ei - Ui) < 1e3
+                at: kt,
+                wire: St
+              } = tt;
+              return St[4] === rt.victim.id && (!Nt || St[1] === rt.killer.id) && Math.abs(kt - Bt) < 1e3
             })) ? {
-              tag: ei(`${qi.g}finalTag`),
+              tag: kt(`${Ot.f}finalTag`),
               className: null,
               victimName: null
             } : null
-          }(ii, Ui, ei, ui)
-        })), [ii, ui]), (0, Bi.h)(xi("finalKills"), Li.m)
-      }(ui, Ii);
-      const vi = Ri.wire;
-      if (!vi || "match" !== vi[0] || Wi) return null;
-      const Si = vi[4];
-      return (0, gi.jsxs)("div", {
+          }(tt, Bt, kt, rt)
+        })), [tt, rt]), (0, It.e)(qt("finalKills"), Gt.p)
+      }(rt, Dt);
+      const dt = St.wire;
+      if (!dt || "match" !== dt[0] || Nt) return null;
+      const xt = dt[4];
+      return (0, jt.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, gi.jsx)(vu, {
-          hud: Ri,
-          wire: vi,
-          moments: Gi,
-          matchEvents: Ui.matchEvents,
-          onToastsUnder: li
-        }), !Si && (0, gi.jsxs)(gi.Fragment, {
-          children: [Ui.wallet && (0, gi.jsx)(Tu, {}), (0, gi.jsx)(Gu, {
-            moments: Gi
+        children: [(0, jt.jsx)(Dr, {
+          hud: St,
+          wire: dt,
+          moments: Yt,
+          matchEvents: Bt.matchEvents,
+          onToastsUnder: Lt
+        }), !xt && (0, jt.jsxs)(jt.Fragment, {
+          children: [Bt.wallet && (0, jt.jsx)(wr, {}), (0, jt.jsx)(Lr, {
+            moments: Yt
           })]
         })]
       })
     }
-    var Eu = Ui(65430),
-      fu = Ui(39523),
-      Nu = Ui(65435);
+    var pr = Bt(65321),
+      ar = Bt(39569),
+      sr = Bt(65327);
 
-    function yu(ii) {
-      var ui;
+    function Cr(tt) {
+      var rt;
       let {
-        store: Ui,
-        state: ei,
-        noTierLossKey: Ri
-      } = ii;
+        store: Bt,
+        state: kt,
+        noTierLossKey: St
+      } = tt;
       const {
-        t: Wi
-      } = (0, Yi.H)(), mi = (0, si.p)(), li = (0, gu.f)((0, Ti.h)(Ui, "death"), ei.alive), Ii = (0, Ti.h)(Ui, "hud").wire, vi = Vi(Ui);
-      (0, fu.i)(ei.showing);
-      const [, Si = "other", Pi = "", Di = "", Zi = "", Xi = "", Qi = []] = null !== li && void 0 !== li ? li : [], zi = "player" === Si && "" !== Pi, di = null === Ii || void 0 === Ii || null === (ui = Ii[5].find((ii => {
-        let [ui] = ii;
-        return ui === Ii[3]
-      }))) || void 0 === ui ? void 0 : ui[1], ti = zi && (0, gi.jsxs)(gi.Fragment, {
-        children: [Xi && (0, gi.jsxs)(gi.Fragment, {
-          children: [(0, gi.jsx)("span", {
+        t: Nt
+      } = (0, Kt.B)(), gt = (0, Xt.r)(), Lt = (0, jr.i)((0, ht.f)(Bt, "death"), kt.alive), Dt = (0, ht.f)(Bt, "hud").wire, dt = yt(Bt);
+      (0, ar.h)(kt.showing);
+      const [, xt = "other", nt = "", Ut = "", Mt = "", it = "", Wt = []] = null !== Lt && void 0 !== Lt ? Lt : [], ft = "player" === xt && "" !== nt, Zt = null === Dt || void 0 === Dt || null === (rt = Dt[5].find((tt => {
+        let [rt] = tt;
+        return rt === Dt[3]
+      }))) || void 0 === rt ? void 0 : rt[1], wt = ft && (0, jt.jsxs)(jt.Fragment, {
+        children: [it && (0, jt.jsxs)(jt.Fragment, {
+          children: [(0, jt.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, gi.jsx)(Oi.c, {
-              itemName: Xi,
+            children: (0, jt.jsx)(Qt.e, {
+              itemName: it,
               amount: 0
             })
-          }), (0, gi.jsx)("span", {
+          }), (0, jt.jsx)("span", {
             className: "BedwarsDeathWeapon",
-            children: Xi
-          }), (0, gi.jsx)("span", {
+            children: it
+          }), (0, jt.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, gi.jsx)(Ei, {
-          team: Zi
-        }), (0, gi.jsx)("span", {
-          children: (0, qi.m)(Wi, Zi)
+        }), (0, jt.jsx)(pt, {
+          team: Mt
+        }), (0, jt.jsx)("span", {
+          children: (0, Ot.m)(Nt, Mt)
         })]
-      }), ki = !zi && "" !== Di && Wi(`${ri}lastHitBy`, {
-        name: mi(Di)
+      }), ct = !ft && "" !== Ut && Nt(`${Pt}lastHitBy`, {
+        name: gt(Ut)
       });
-      return (0, gi.jsxs)("div", {
+      return (0, jt.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: zi ? (0, qi.q)(Zi) : void 0,
-        children: [vi && (0, gi.jsx)(uu.e, {
+        style: ft ? (0, Ot.n)(Mt) : void 0,
+        children: [dt && (0, jt.jsx)(tr.d, {
           level: 3,
           surface: "panel",
           className: "BedwarsDeathResult",
-          children: (0, gi.jsx)(Hi, {
-            result: vi
+          children: (0, jt.jsx)(Ft, {
+            result: dt
           })
-        }), (0, gi.jsx)(Nu.d, {
-          killerId: zi ? Pi : null,
-          eyebrow: zi && Wi(`${ri}killedBy`),
-          title: zi ? mi(Di) : ji(Wi, Si),
-          detail: ti || ki,
-          state: ei
-        }), (0, gi.jsxs)("div", {
+        }), (0, jt.jsx)(sr.b, {
+          killerId: ft ? nt : null,
+          eyebrow: ft && Nt(`${Pt}killedBy`),
+          title: ft ? gt(Ut) : bt(Nt, xt),
+          detail: wt || ct,
+          state: kt
+        }), (0, jt.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [Ii && di && (0, gi.jsxs)(uu.e, {
+          children: [Dt && Zt && (0, jt.jsxs)(tr.d, {
             as: "span",
             level: 3,
             surface: "card",
-            className: Gi()("BedwarsDeathChip SmallTextBold", "gone" === di ? "Bad" : "Good"),
-            children: [(0, gi.jsx)(Ei, {
-              team: Ii[3],
-              gone: "gone" === di
-            }), Wi("gone" === di ? `${ri}bedGoneLastLife` : `${ri}bedSafe`)]
-          }), li && Qi.map((ii => (0, gi.jsx)(Ku, {
-            loss: ii
-          }, ii[0]))), li && 0 === Qi.length && (0, gi.jsx)(uu.e, {
+            className: Yt()("BedwarsDeathChip SmallTextBold", "gone" === Zt ? "Bad" : "Good"),
+            children: [(0, jt.jsx)(pt, {
+              team: Dt[3],
+              gone: "gone" === Zt
+            }), Nt("gone" === Zt ? `${Pt}bedGoneLastLife` : `${Pt}bedSafe`)]
+          }), Lt && Wt.map((tt => (0, jt.jsx)(Vr, {
+            loss: tt
+          }, tt[0]))), Lt && 0 === Wt.length && (0, jt.jsx)(tr.d, {
             as: "span",
             level: 3,
             surface: "card",
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: Wi(`${ri}${Ri}`)
+            children: Nt(`${Pt}${St}`)
           })]
-        }), (0, gi.jsx)("div", {
+        }), (0, jt.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: ei.status
+          children: kt.status
         })]
       })
     }
 
-    function Ku(ii) {
+    function Vr(tt) {
       let {
-        loss: [ui, Ui, ei]
-      } = ii;
+        loss: [rt, Bt, kt]
+      } = tt;
       const {
-        t: Ri
-      } = (0, Yi.H)();
-      return (0, gi.jsxs)(uu.e, {
+        t: St
+      } = (0, Kt.B)();
+      return (0, jt.jsxs)(tr.d, {
         as: "span",
         level: 3,
         surface: "card",
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== ei && (0, gi.jsx)("span", {
+        children: ["" !== kt && (0, jt.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, gi.jsx)(Oi.c, {
-            itemName: `${ei} ${ui}`,
+          children: (0, jt.jsx)(Qt.e, {
+            itemName: `${kt} ${rt}`,
             amount: 0
           })
-        }), Ri(`${ri}tool_${ui}`), ": ", (0, gi.jsx)("s", {
-          children: Ui
-        }), "" !== ei && ` \u2192 ${ei}`]
+        }), St(`${Pt}tool_${rt}`), ": ", (0, jt.jsx)("s", {
+          children: Bt
+        }), "" !== kt && ` \u2192 ${kt}`]
       })
     }
 
-    function cu(ii) {
-      var ui;
+    function Tr(tt) {
+      var rt;
       let {
-        store: Ui,
-        actions: Ri,
-        showing: Wi
-      } = ii;
+        store: Bt,
+        actions: St,
+        showing: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, Yi.H)(), li = (0, Ti.h)(Ui, "hud").wire, Gi = (0, Ti.h)(Ui, "eliminations"), Ii = (0, Ti.h)(Ui, "leaderboard"), vi = Vi(Ui), Si = (0, si.l)(), [Pi, Di] = (0, ei.useState)(null);
-      (0, ei.useLayoutEffect)((() => {
-        const ii = null === Pi || void 0 === Pi ? void 0 : Pi.parentElement;
-        if (!Pi || !ii) return;
-        const ui = () => {
-          ii.style.setProperty("--bwCardWidth", `${Pi.offsetWidth+1}px`);
-          const ui = [...ii.querySelectorAll(".RespawnActionLabel")].some((ii => ii.offsetHeight > 1.6 * parseFloat(getComputedStyle(ii).fontSize)));
-          ii.classList.toggle("BedwarsEliminatedWrapped", ui)
+        t: gt
+      } = (0, Kt.B)(), Lt = (0, ht.f)(Bt, "hud").wire, Yt = (0, ht.f)(Bt, "eliminations"), Dt = (0, ht.f)(Bt, "leaderboard"), dt = yt(Bt), xt = (0, Xt.j)(), [nt, Ut] = (0, kt.useState)(null);
+      (0, kt.useLayoutEffect)((() => {
+        const tt = null === nt || void 0 === nt ? void 0 : nt.parentElement;
+        if (!nt || !tt) return;
+        const rt = () => {
+          tt.style.setProperty("--bwCardWidth", `${nt.offsetWidth+1}px`);
+          const rt = [...tt.querySelectorAll(".RespawnActionLabel")].some((tt => tt.offsetHeight > 1.6 * parseFloat(getComputedStyle(tt).fontSize)));
+          tt.classList.toggle("BedwarsEliminatedWrapped", rt)
         };
-        ui();
-        const Ui = new ResizeObserver(ui);
-        Ui.observe(Pi), Ui.observe(ii);
-        const ei = ii.querySelector(".BedwarsEliminatedActions");
-        return ei && Ui.observe(ei), () => {
-          Ui.disconnect()
+        rt();
+        const Bt = new ResizeObserver(rt);
+        Bt.observe(nt), Bt.observe(tt);
+        const kt = tt.querySelector(".BedwarsEliminatedActions");
+        return kt && Bt.observe(kt), () => {
+          Bt.disconnect()
         }
-      }), [Pi]);
-      const Zi = null !== li && (null !== vi || "match" === li[0] && li[4]) && "" !== li[3];
-      if ((0, fu.i)(Wi && Zi), !li || !Zi) return (0, gi.jsx)(gi.Fragment, {
-        children: Ri
+      }), [nt]);
+      const Mt = null !== Lt && (null !== dt || "match" === Lt[0] && Lt[4]) && "" !== Lt[3];
+      if ((0, ar.h)(Nt && Mt), !Lt || !Mt) return (0, jt.jsx)(jt.Fragment, {
+        children: St
       });
-      const Qi = li[3],
-        zi = null === (ui = Gi.find((ii => ii.wire[1] === Qi))) || void 0 === ui ? void 0 : ui.wire,
-        di = Ii.find((ii => ii[0] === Si));
-      return (0, gi.jsxs)("div", {
+      const Wt = Lt[3],
+        ft = null === (rt = Yt.find((tt => tt.wire[1] === Wt))) || void 0 === rt ? void 0 : rt.wire,
+        Zt = Dt.find((tt => tt[0] === xt));
+      return (0, jt.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, gi.jsxs)(uu.e, {
+        children: [(0, jt.jsxs)(tr.d, {
           level: 3,
           surface: "panel",
-          ref: Di,
+          ref: Ut,
           className: "BedwarsEliminatedCard",
-          children: [vi && (0, gi.jsx)(Hi, {
-            result: vi
-          }), !vi && (0, gi.jsxs)(gi.Fragment, {
-            children: [(0, gi.jsxs)("div", {
+          children: [dt && (0, jt.jsx)(Ft, {
+            result: dt
+          }), !dt && (0, jt.jsxs)(jt.Fragment, {
+            children: [(0, jt.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, gi.jsx)(Xi.e, {
+              children: [(0, jt.jsx)(it.b, {
                 name: "skull"
-              }), mi(`${ri}eliminated`)]
-            }), (0, gi.jsxs)("div", {
+              }), gt(`${Pt}eliminated`)]
+            }), (0, jt.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [zi && (0, gi.jsxs)(gi.Fragment, {
-                children: ["#", zi[2], " ", (0, gi.jsx)("span", {
-                  children: mi(`${ri}ofTeams`, {
-                    teams: String(zi[3])
+              children: [ft && (0, jt.jsxs)(jt.Fragment, {
+                children: ["#", ft[2], " ", (0, jt.jsx)("span", {
+                  children: gt(`${Pt}ofTeams`, {
+                    teams: String(ft[3])
                   })
                 })]
-              }), !zi && (0, gi.jsx)("span", {
-                children: mi(`${ri}teamPlaysOn`)
+              }), !ft && (0, jt.jsx)("span", {
+                children: gt(`${Pt}teamPlaysOn`)
               })]
             })]
-          }), di && (0, gi.jsxs)("div", {
+          }), Zt && (0, jt.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, gi.jsx)(si.k, {
+            children: [(0, jt.jsx)(Xt.i, {
               surface: "card",
-              value: String(di[4]),
-              label: mi(`${ri}finalKills`)
-            }), (0, gi.jsx)(si.k, {
+              value: String(Zt[4]),
+              label: gt(`${Pt}finalKills`)
+            }), (0, jt.jsx)(Xt.i, {
               surface: "card",
-              value: String(di[5]),
-              label: mi(`${ri}bedsBroken`)
-            }), (0, gi.jsx)(si.k, {
+              value: String(Zt[5]),
+              label: gt(`${Pt}bedsBroken`)
+            }), (0, jt.jsx)(Xt.i, {
               surface: "card",
-              value: String(di[3]),
-              label: mi(`${ri}kills`)
+              value: String(Zt[3]),
+              label: gt(`${Pt}kills`)
             })]
           })]
-        }), (0, gi.jsx)("div", {
+        }), (0, jt.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: Ri
+          children: St
         })]
       })
     }
-    var ou = Ui(3043),
-      Fu = Ui(39514),
-      xu = Ui(6938),
-      au = Ui(42357),
-      Au = Ui(39285),
-      Mu = Ui(7291),
-      bu = Ui(65441);
+    var ur = Bt(2991),
+      Jr = Bt(39555),
+      Ar = Bt(6764),
+      qr = Bt(42455),
+      zr = Bt(39339),
+      lr = Bt(7135),
+      or = Bt(65334);
 
-    function Ju(ii) {
-      var ui;
+    function er(tt) {
+      var rt;
       let {
-        store: Ui
-      } = ii;
-      const Ri = (0, Ti.h)(Ui, "roundEnd"),
-        [Wi, , , mi = ""] = null !== (ui = (0, Ti.h)(Ui, "hud").wire) && void 0 !== ui ? ui : [],
-        li = (0, Zi.j)("localPlayerAlive"),
-        Gi = (0, ti.h)(Ri.lobbyAt),
-        Ii = (0, si.m)(),
-        [vi, Si] = (0, ei.useState)(0),
+        store: Bt
+      } = tt;
+      const St = (0, ht.f)(Bt, "roundEnd"),
+        [Nt, , , gt = ""] = null !== (rt = (0, ht.f)(Bt, "hud").wire) && void 0 !== rt ? rt : [],
+        Lt = (0, Mt.h)("localPlayerAlive"),
+        Yt = (0, wt.j)(St.lobbyAt),
+        Dt = (0, Xt.n)(),
+        [dt, xt] = (0, kt.useState)(0),
         {
-          isUiHidden: Pi
-        } = (0, Ci.j)(["isUiHidden"]),
-        Di = !1 === (0, xu.h)(),
-        Xi = "roundEnd" === Ri.wire[0] && "ended" === Wi && li && Gi > 0 && !Ii && vi !== Ri.lobbyAt && !Pi && Di;
-      return (0, fu.q)(Xi), (0, gi.jsx)(Au.d, {
-        showing: Xi,
+          isUiHidden: nt
+        } = (0, Rt.j)(["isUiHidden"]),
+        Ut = !1 === (0, Ar.l)(),
+        it = "roundEnd" === St.wire[0] && "ended" === Nt && Lt && Yt > 0 && !Dt && dt !== St.lobbyAt && !nt && Ut;
+      return (0, ar.s)(it), (0, jt.jsx)(zr.d, {
+        showing: it,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === Ri.wire[0] && (0, gi.jsx)(wu, {
-          wire: Ri.wire,
-          myTeam: mi,
-          secondsLeft: Gi,
+        children: "roundEnd" === St.wire[0] && (0, jt.jsx)(Hr, {
+          wire: St.wire,
+          myTeam: gt,
+          secondsLeft: Yt,
           close: () => {
-            Si(Ri.lobbyAt)
+            xt(St.lobbyAt)
           }
         })
       })
     }
 
-    function wu(ii) {
+    function Hr(tt) {
       let {
-        wire: ui,
-        myTeam: Ui,
-        secondsLeft: Ri,
-        close: Wi
-      } = ii;
+        wire: rt,
+        myTeam: Bt,
+        secondsLeft: St,
+        close: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, Yi.H)(), li = (0, au.b)(), Ii = (0, Fu.i)(), [vi] = (0, ei.useState)((() => performance.now())), Si = (0, fu.n)(vi), [, Pi, , Di, Zi, Qi, di, Oi, ti, Ti] = ui;
-      return (0, gi.jsx)(Mu.d, {
-        close: Wi,
+        t: gt
+      } = (0, Kt.B)(), Lt = (0, qr.d)(), Dt = (0, Jr.f)(), [dt] = (0, kt.useState)((() => performance.now())), xt = (0, ar.m)(dt), [, nt, , Ut, Mt, Wt, Zt, Qt, wt, ht] = rt;
+      return (0, jt.jsx)(lr.d, {
+        close: Nt,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, gi.jsxs)("section", {
-          className: Gi()("BedwarsResults", "win" === Pi ? "Won" : "Lost"),
+        children: (0, jt.jsxs)("section", {
+          className: Yt()("BedwarsResults", "win" === nt ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, gi.jsxs)("header", {
+          children: [(0, jt.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, gi.jsx)(si.h, {
-              children: ni(mi, ui)
-            }), "spectated" !== Pi && "" !== Di && (0, gi.jsx)("div", {
+            children: [(0, jt.jsx)(Xt.e, {
+              children: mt(gt, rt)
+            }), "spectated" !== nt && "" !== Ut && (0, jt.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, qi.q)(Di),
-              children: mi(`${ri}teamWins`, {
-                team: (0, qi.m)(mi, Di)
+              style: (0, Ot.n)(Ut),
+              children: gt(`${Pt}teamWins`, {
+                team: (0, Ot.m)(gt, Ut)
               })
             })]
-          }), (0, gi.jsxs)("div", {
+          }), (0, jt.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [Qi && (0, gi.jsx)(Bu, {
-              mvp: Qi
-            }), "spectated" !== Pi && (0, gi.jsxs)("div", {
+            children: [Wt && (0, jt.jsx)(vr, {
+              mvp: Wt
+            }), "spectated" !== nt && (0, jt.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, gi.jsx)(si.k, {
+              children: [(0, jt.jsx)(Xt.i, {
                 surface: "hud",
-                value: String(Oi),
-                label: mi(`${ri}finalKills`)
-              }), (0, gi.jsx)(si.k, {
+                value: String(Qt),
+                label: gt(`${Pt}finalKills`)
+              }), (0, jt.jsx)(Xt.i, {
                 surface: "hud",
-                value: String(ti),
-                label: mi(`${ri}bedsBroken`)
-              }), (0, gi.jsx)(si.k, {
+                value: String(wt),
+                label: gt(`${Pt}bedsBroken`)
+              }), (0, jt.jsx)(Xt.i, {
                 surface: "hud",
-                value: String(di),
-                label: mi(`${ri}kills`)
+                value: String(Zt),
+                label: gt(`${Pt}kills`)
               })]
-            }), Zi.length > 0 && (0, gi.jsx)("ol", {
+            }), Mt.length > 0 && (0, jt.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: Zi.map((ii => (0, gi.jsx)(pu, {
-                entry: ii,
-                mine: ii[0] === Ui && "spectated" !== Pi
-              }, ii[0])))
+              children: Mt.map((tt => (0, jt.jsx)(Ir, {
+                entry: tt,
+                mine: tt[0] === Bt && "spectated" !== nt
+              }, tt[0])))
             })]
-          }), (0, gi.jsxs)("div", {
+          }), (0, jt.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, gi.jsxs)(zi.N, {
-              onClick: ou.e,
-              disabled: !Si,
+            children: [(0, jt.jsxs)(ft.R, {
+              onClick: ur.h,
+              disabled: !xt,
               touchPressOn: "pointerup",
-              children: [(0, gi.jsx)(Xi.e, {
+              children: [(0, jt.jsx)(it.b, {
                 name: "door-open"
-              }), " ", mi(`${ri}leave`)]
-            }), (0, gi.jsx)(zi.e, {
-              onClick: Wi,
-              disabled: !Si,
+              }), " ", gt(`${Pt}leave`)]
+            }), (0, jt.jsx)(ft.g, {
+              onClick: Nt,
+              disabled: !xt,
               touchPressOn: "pointerup",
-              children: mi("sessionBasedGame:stayInLobby")
-            }), (0, gi.jsxs)(zi.j, {
+              children: gt("sessionBasedGame:stayInLobby")
+            }), (0, jt.jsxs)(ft.l, {
               className: "BedwarsResultsPlayAgain",
-              onClick: li,
-              disabled: !Si,
+              onClick: Lt,
+              disabled: !xt,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, gi.jsx)(bu.b, {
-                secondsLeft: Ri,
-                totalSeconds: Math.round(Ti / 1e3),
+              children: [(0, jt.jsx)(or.e, {
+                secondsLeft: St,
+                totalSeconds: Math.round(ht / 1e3),
                 done: !1
-              }), mi("respawnPage:playAgain")]
+              }), gt("respawnPage:playAgain")]
             })]
-          }), null !== Ii && (0, gi.jsx)(Fu.e, {
-            offer: Ii
+          }), null !== Dt && (0, jt.jsx)(Jr.d, {
+            offer: Dt
           })]
         })
       })
     }
 
-    function Bu(ii) {
+    function vr(tt) {
       let {
-        mvp: [ui, Ui, ei, , , Ri, Wi]
-      } = ii;
+        mvp: [rt, Bt, kt, , , St, Nt]
+      } = tt;
       const {
-        t: mi
-      } = (0, Yi.H)(), li = (0, si.p)();
-      return (0, gi.jsxs)(uu.e, {
+        t: gt
+      } = (0, Kt.B)(), Lt = (0, Xt.r)();
+      return (0, jt.jsxs)(tr.d, {
         level: 3,
         surface: "panel",
         className: "BedwarsResultsMvp",
-        style: (0, qi.q)(ei),
-        children: [(0, gi.jsx)("span", {
+        style: (0, Ot.n)(kt),
+        children: [(0, jt.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, gi.jsx)(Xi.e, {
+          children: (0, jt.jsx)(it.b, {
             name: "crown"
           })
-        }), (0, gi.jsx)("div", {
+        }), (0, jt.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, gi.jsx)(si.e, {
-            playerId: ui
+          children: (0, jt.jsx)(Xt.d, {
+            playerId: rt
           })
-        }), (0, gi.jsx)("div", {
+        }), (0, jt.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: mi(`${ri}mvp`)
-        }), (0, gi.jsx)("div", {
+          children: gt(`${Pt}mvp`)
+        }), (0, jt.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: li(Ui)
-        }), (0, gi.jsx)("div", {
+          children: Lt(Bt)
+        }), (0, jt.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: mi(`${ri}mvpStats`, {
-            finalKills: String(Ri),
-            beds: String(Wi)
+          children: gt(`${Pt}mvpStats`, {
+            finalKills: String(St),
+            beds: String(Nt)
           })
         })]
       })
     }
 
-    function pu(ii) {
+    function Ir(tt) {
       let {
-        entry: [ui, Ui],
-        mine: ei
-      } = ii;
+        entry: [rt, Bt],
+        mine: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Yi.H)();
-      return (0, gi.jsxs)("li", {
-        className: Gi()("BedwarsResultsPlace SmallTextBold", {
-          Mine: ei
+        t: St
+      } = (0, Kt.B)();
+      return (0, jt.jsxs)("li", {
+        className: Yt()("BedwarsResultsPlace SmallTextBold", {
+          Mine: kt
         }),
-        style: (0, qi.q)(ui),
-        children: [(0, gi.jsxs)("span", {
+        style: (0, Ot.n)(rt),
+        children: [(0, jt.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", Ui]
-        }), (0, gi.jsx)(Ei, {
-          team: ui
-        }), (0, gi.jsx)("span", {
+          children: ["#", Bt]
+        }), (0, jt.jsx)(pt, {
+          team: rt
+        }), (0, jt.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: (0, qi.m)(Ri, ui)
+          children: (0, Ot.m)(St, rt)
         })]
       })
     }
 
-    function Lu(ii) {
-      var ui, Ui;
+    function Gr(tt) {
+      var rt, Bt;
       let {
-        store: Ri,
-        mode: mi
-      } = ii;
-      const li = "lobby" !== (null !== (ui = null === (Ui = (0, Ti.h)(Ri, "hud").wire) || void 0 === Ui ? void 0 : Ui[0]) && void 0 !== ui ? ui : "lobby");
-      return (0, Eu.e)(li), (0, ei.useEffect)((() => {
-        const ii = (0, Wi.H)((ii => (0, gi.jsx)(yu, {
-            store: Ri,
-            state: ii,
-            noTierLossKey: mi.noTierLossKey
+        store: St,
+        mode: gt
+      } = tt;
+      const Lt = "lobby" !== (null !== (rt = null === (Bt = (0, ht.f)(St, "hud").wire) || void 0 === Bt ? void 0 : Bt[0]) && void 0 !== rt ? rt : "lobby");
+      return (0, pr.e)(Lt), (0, kt.useEffect)((() => {
+        const tt = (0, Nt.Q)((tt => (0, jt.jsx)(Cr, {
+            store: St,
+            state: tt,
+            noTierLossKey: gt.noTierLossKey
           })), {
             closesOnRespawn: !0
           }),
-          ui = (0, Wi.A)(((ii, ui) => (0, gi.jsx)(cu, {
-            store: Ri,
-            actions: ii,
-            showing: ui
+          rt = (0, Nt.H)(((tt, rt) => (0, jt.jsx)(Tr, {
+            store: St,
+            actions: tt,
+            showing: rt
           })));
         return () => {
-          ii(), ui()
+          tt(), rt()
         }
-      }), [Ri, mi.noTierLossKey]), (0, gi.jsx)(Ju, {
-        store: Ri
+      }), [St, gt.noTierLossKey]), (0, jt.jsx)(er, {
+        store: St
       })
     }
 
-    function Cu(ii) {
-      return (0, gi.jsxs)(gi.Fragment, {
-        children: [(0, gi.jsx)(Hu, {
-          ...ii
-        }), (0, gi.jsx)(Lu, {
-          ...ii
-        }), (0, gi.jsx)(Ji, {
-          ...ii
+    function Rr(tt) {
+      return (0, jt.jsxs)(jt.Fragment, {
+        children: [(0, jt.jsx)(Fr, {
+          ...tt
+        }), (0, jt.jsx)(Gr, {
+          ...tt
+        }), (0, jt.jsx)(Ht, {
+          ...tt
         })]
       })
     }
-    const iU = "BedwarsUi";
-    class uU {
-      constructor(ii) {
-        this.mode = ii, this.store = new ai, this.votes = null, this.unregisterUi = null
+    const Er = "BedwarsUi";
+    class tB {
+      constructor(tt) {
+        this.mode = tt, this.store = new zt, this.votes = null, this.unregisterUi = null
       }
-      open(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        document.body.classList.add(iU);
-        const Ui = (0, mi.e)(ii);
-        this.votes = Ui, this.unregisterUi = (0, Wi.J)((0, ei.createElement)(ei.Fragment, null, (0, ei.createElement)(Cu, {
+      open(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        document.body.classList.add(Er);
+        const Bt = (0, gt.c)(tt);
+        this.votes = Bt, this.unregisterUi = (0, Nt.R)((0, kt.createElement)(kt.Fragment, null, (0, kt.createElement)(Rr, {
           store: this.store,
-          votes: Ui,
+          votes: Bt,
           mode: this.mode
-        }), ui), {
-          content: (0, ei.createElement)(fi, {
+        }), rt), {
+          content: (0, kt.createElement)(st, {
             store: this.store,
             titleKey: this.mode.boardTitleKey
           })
         })
       }
       close() {
-        var ii, ui;
-        document.body.classList.remove(iU), null === (ii = this.unregisterUi) || void 0 === ii || ii.call(this), this.unregisterUi = null, null === (ui = this.votes) || void 0 === ui || ui.dispose(), this.votes = null
+        var tt, rt;
+        document.body.classList.remove(Er), null === (tt = this.unregisterUi) || void 0 === tt || tt.call(this), this.unregisterUi = null, null === (rt = this.votes) || void 0 === rt || rt.dispose(), this.votes = null
       }
-      oS(ii, ui) {
-        if (this.store.oS(ii, ui) && ii === Ri) {
-          var Ui;
-          const ii = this.store.get("lobby").wire;
-          null === (Ui = this.votes) || void 0 === Ui || Ui.onCards("lobby" === ii[0] ? ii[7] : [])
+      rn(tt, rt) {
+        if (this.store.rn(tt, rt) && tt === St) {
+          var Bt;
+          const tt = this.store.get("lobby").wire;
+          null === (Bt = this.votes) || void 0 === Bt || Bt.onCards("lobby" === tt[0] ? tt[7] : [])
         }
       }
     }
   },
-  39361: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      C: () => Pi,
-      E: () => Gi,
-      I: () => vi,
-      L: () => Yi,
-      c: () => Wi,
-      g: () => Ri,
-      h: () => li,
-      k: () => Si,
-      m: () => Ii,
-      q: () => mi,
-      u: () => Xi,
-      v: () => Qi,
-      w: () => di,
-      z: () => Di
+  39397: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      A: () => Ut,
+      D: () => nt,
+      F: () => Yt,
+      J: () => dt,
+      N: () => Kt,
+      e: () => Nt,
+      f: () => St,
+      i: () => Lt,
+      j: () => xt,
+      m: () => Dt,
+      n: () => gt,
+      q: () => it,
+      u: () => Wt,
+      x: () => Zt
     });
-    var ei = Ui(171);
-    const Ri = "bedwarsHud:",
-      Wi = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var kt = Bt(155);
+    const St = "bedwarsHud:",
+      Nt = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function mi(ii) {
-      if ("" !== ii) return {
-        "--team": (0, ei.M)(ii),
-        "--teamText": (0, ei.N)(ii)
+    function gt(tt) {
+      if ("" !== tt) return {
+        "--team": (0, kt.J)(tt),
+        "--teamText": (0, kt.K)(tt)
       }
     }
 
-    function li(ii) {
-      return `${(0,ei.K)(ii)} Bed`
+    function Lt(tt) {
+      return `${(0,kt.H)(tt)} Bed`
     }
 
-    function Gi(ii) {
-      const ui = /^_?(\w+) Bed$/.exec(ii);
-      return ui ? (0, ei.B)(ui[1]) : null
+    function Yt(tt) {
+      const rt = /^_?(\w+) Bed$/.exec(tt);
+      return rt ? (0, kt.z)(rt[1]) : null
     }
 
-    function Ii(ii, ui) {
-      return ii(`${Ri}team_${ui}`)
+    function Dt(tt, rt) {
+      return tt(`${St}team_${rt}`)
     }
 
-    function vi(ii, ui) {
-      return [...ii.filter((ii => {
-        let [Ui] = ii;
-        return Ui === ui
-      })), ...ii.filter((ii => {
-        let [Ui] = ii;
-        return Ui !== ui
+    function dt(tt, rt) {
+      return [...tt.filter((tt => {
+        let [Bt] = tt;
+        return Bt === rt
+      })), ...tt.filter((tt => {
+        let [Bt] = tt;
+        return Bt !== rt
       }))]
     }
 
-    function Si(ii, ui) {
-      return ii(`${Ri}phase_${ui}`)
+    function xt(tt, rt) {
+      return tt(`${St}phase_${rt}`)
     }
 
-    function Pi(ii) {
-      switch (ii) {
+    function nt(tt) {
+      switch (tt) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -2020,98 +2020,98 @@ export const modules = {
       }
     }
 
-    function Di(ii) {
-      return "slowerRespawns" === ii ? "hourglass" : "shield-halved"
+    function Ut(tt) {
+      return "slowerRespawns" === tt ? "hourglass" : "shield-halved"
     }
-    const Zi = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const Mt = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function Xi(ii, ui, Ui) {
-      return Zi.has(ui) ? ii(`${Ri}upgrade_${ui}`, {
-        level: (0, ei.F)(Ui)
-      }) : ii("alarm" === ui && Ui >= 2 ? `${Ri}upgrade_recallAlarm` : `${Ri}upgrade_${ui}`)
+    function it(tt, rt, Bt) {
+      return Mt.has(rt) ? tt(`${St}upgrade_${rt}`, {
+        level: (0, kt.B)(Bt)
+      }) : tt("alarm" === rt && Bt >= 2 ? `${St}upgrade_recallAlarm` : `${St}upgrade_${rt}`)
     }
 
-    function Qi(ii) {
-      return ii.chest ? null : Wi.map((ui => {
-        let Ui = 0;
-        for (const Ri of ii.player) {
-          var ei;
-          if ((null === Ri || void 0 === Ri ? void 0 : Ri.name) === ui) Ui += null !== (ei = Ri.amount) && void 0 !== ei ? ei : 1
+    function Wt(tt) {
+      return tt.chest ? null : Nt.map((rt => {
+        let Bt = 0;
+        for (const St of tt.player) {
+          var kt;
+          if ((null === St || void 0 === St ? void 0 : St.name) === rt) Bt += null !== (kt = St.amount) && void 0 !== kt ? kt : 1
         }
-        return Ui
+        return Bt
       })).join(",")
     }
 
-    function zi(ii) {
-      return ii.split(",").map(Number)
+    function ft(tt) {
+      return tt.split(",").map(Number)
     }
 
-    function Yi(ii, ui) {
-      const Ui = null === ui ? void 0 : zi(ui);
-      return Object.fromEntries(Wi.map(((ui, ei) => {
-        var Ri;
-        const Wi = ii[ui],
-          mi = null !== (Ri = null === Wi || void 0 === Wi ? void 0 : Wi.amount) && void 0 !== Ri ? Ri : 0,
-          li = null === Wi || void 0 === Wi ? void 0 : Wi.inventoryAmount;
-        return [ui, Ui && void 0 !== li ? Math.max(0, mi + Ui[ei] - li) : mi]
+    function Kt(tt, rt) {
+      const Bt = null === rt ? void 0 : ft(rt);
+      return Object.fromEntries(Nt.map(((rt, kt) => {
+        var St;
+        const Nt = tt[rt],
+          gt = null !== (St = null === Nt || void 0 === Nt ? void 0 : Nt.amount) && void 0 !== St ? St : 0,
+          Lt = null === Nt || void 0 === Nt ? void 0 : Nt.inventoryAmount;
+        return [rt, Bt && void 0 !== Lt ? Math.max(0, gt + Bt[kt] - Lt) : gt]
       })))
     }
 
-    function di(ii, ui) {
-      const Ui = zi(ui);
-      return Wi.every(((ui, ei) => {
-        var Ri;
-        return (null === (Ri = ii[ui]) || void 0 === Ri ? void 0 : Ri.inventoryAmount) === Ui[ei]
+    function Zt(tt, rt) {
+      const Bt = ft(rt);
+      return Nt.every(((rt, kt) => {
+        var St;
+        return (null === (St = tt[rt]) || void 0 === St ? void 0 : St.inventoryAmount) === Bt[kt]
       }))
     }
   },
-  65327: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi
+  65208: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt
     });
-    var ei = Ui(171),
-      Ri = Ui(42620);
-    const Wi = ["Leaf Bed", "_Leaf Bed Head", ...ei.Cc.flatMap((ii => [`${ii} Bed`, `_${ii} Bed Head`, `${ii} Strongbed`, `_${ii} Strongbed Head`]))];
+    var kt = Bt(155),
+      St = Bt(42714);
+    const Nt = ["Leaf Bed", "_Leaf Bed Head", ...kt.sc.flatMap((tt => [`${tt} Bed`, `_${tt} Bed Head`, `${tt} Strongbed`, `_${tt} Strongbed Head`]))];
 
-    function mi() {
-      let ii;
+    function gt() {
+      let tt;
       return {
-        onCreate(ui) {
-          ii = ui
+        onCreate(rt) {
+          tt = rt
         },
-        altVetoBlocks: Wi,
-        onPlayerAttemptAltAction(ui, Ui, ei, Wi, mi, li) {
-          var Gi, Ii;
-          if ((0, Ri.e)(ii.getMetaInfo(mi).rootName) && (!ii.isEntityInteractable(li) && (function(ii) {
-              return "CubeBlock" === ii || "SlabBlock" === ii || "StairsBlock" === ii
-            }(Ii = null === (Gi = ii.jK(ui)) || void 0 === Gi ? void 0 : Gi.typeObj.type) || "TwoDBlock" === Ii))) return "preventAction"
+        altVetoBlocks: Nt,
+        onPlayerAttemptAltAction(rt, Bt, kt, Nt, gt, Lt) {
+          var Yt, Dt;
+          if ((0, St.c)(tt.getMetaInfo(gt).rootName) && (!tt.isEntityInteractable(Lt) && (function(tt) {
+              return "CubeBlock" === tt || "SlabBlock" === tt || "StairsBlock" === tt
+            }(Dt = null === (Yt = tt.gJ(rt)) || void 0 === Yt ? void 0 : Yt.typeObj.type) || "TwoDBlock" === Dt))) return "preventAction"
         }
       }
     }
   },
-  42620: (ii, ui, Ui) => {
-    function ei(ii) {
-      return ii.includes("Leaf Bed")
+  42714: (tt, rt, Bt) => {
+    function kt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function Ri(ii) {
-      return / Bed(?: Head)?(?:\||$)/.test(ii) && !ei(ii)
+    function St(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !kt(tt)
     }
 
-    function Wi(ii) {
-      return ii.includes(" Strongbed")
+    function Nt(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function mi(ii) {
-      return ei(ii) || Ri(ii) || Wi(ii)
+    function gt(tt) {
+      return kt(tt) || St(tt) || Nt(tt)
     }
-    Ui.d(ui, {
-      e: () => mi,
-      i: () => ei,
-      l: () => Wi,
-      p: () => Ri
+    Bt.d(rt, {
+      c: () => gt,
+      e: () => kt,
+      i: () => Nt,
+      m: () => St
     })
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,42 +1,42 @@
 export const id = 197;
 export const ids = [197];
 export const modules = {
-  10538: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => Zi
+  10554: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Mt
     });
-    var ei = Ui(1956),
-      Ri = Ui(80),
-      Wi = Ui(135),
-      mi = Ui(2020),
-      li = Ui(771),
-      Gi = Ui(476),
-      Ii = Ui(2456);
-    const vi = new URL(li.o[Gi.b.PRODUCTION]),
-      Si = vi.origin,
-      Pi = [Ii.d, ...[vi.hostname, ...Gi.M].flatMap((ii => "bloxd.dev" === ii ? [ii] : [ii, `www.${ii}`]))].map((ii => `https://${ii}`));
-    var Di = Ui(1366);
+    var kt = Bt(1912),
+      St = Bt(69),
+      Nt = Bt(122),
+      gt = Bt(1989),
+      Lt = Bt(782),
+      Yt = Bt(471),
+      Dt = Bt(2421);
+    const dt = new URL(Lt.o[Yt.b.PRODUCTION]),
+      xt = dt.origin,
+      nt = [Dt.e, ...[dt.hostname, ...Yt.B].flatMap((tt => "bloxd.dev" === tt ? [tt] : [tt, `www.${tt}`]))].map((tt => `https://${tt}`));
+    var Ut = Bt(1338);
 
-    function Zi() {
-      const ii = (0, mi.C)();
-      return (0, Ri.useEffect)((() => {
-        const ui = Wi.currentUrl.getSearchParam("code");
-        Wi.currentUrl.removeSearchParam("code"), null === ui && (console.error("No authorization code found in the URL"), window.close());
-        const Ui = {
-          type: `oauth_authentication_${ii.providerName}`,
-          code: ui
+    function Mt() {
+      const tt = (0, gt.x)();
+      return (0, St.useEffect)((() => {
+        const rt = Nt.currentUrl.getSearchParam("code");
+        Nt.currentUrl.removeSearchParam("code"), null === rt && (console.error("No authorization code found in the URL"), window.close());
+        const Bt = {
+          type: `oauth_authentication_${tt.providerName}`,
+          code: rt
         };
-        for (const ii of (Ri = window.location.origin) === Si ? Pi : [Ri]) {
-          var ei;
-          null === (ei = window.opener) || void 0 === ei || ei.postMessage(Ui, ii)
+        for (const tt of (St = window.location.origin) === xt ? nt : [St]) {
+          var kt;
+          null === (kt = window.opener) || void 0 === kt || kt.postMessage(Bt, tt)
         }
-        var Ri;
+        var St;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, Di.jsx)("div", {
+      })), (0, Ut.jsx)("div", {
         className: "AuthCallback",
-        children: (0, Di.jsx)(ei.e, {
+        children: (0, Ut.jsx)(kt.c, {
           showFace: !0,
           loading: !0
         })
@@ -45,4 +45,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

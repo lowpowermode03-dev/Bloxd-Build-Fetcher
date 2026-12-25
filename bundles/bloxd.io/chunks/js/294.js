@@ -1,423 +1,423 @@
 export const id = 294;
 export const ids = [293, 294, 316];
 export const modules = {
-  42026: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Qi,
-      f: () => Di,
-      i: () => Xi
+  42099: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Wt,
+      h: () => Ut,
+      i: () => it
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(4724),
-      mi = Ui(42039),
-      li = Ui(42062),
-      Gi = Ui(1470),
-      Ii = Ui(42034),
-      vi = Ui(42056),
-      Si = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(4607),
+      gt = Bt(42123),
+      Lt = Bt(42143),
+      Yt = Bt(1452),
+      Dt = Bt(42105),
+      dt = Bt(42139),
+      xt = Bt(1338);
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        achievementKey: ui,
-        unlockedAt: Ui
-      } = ii;
+        achievementKey: rt,
+        unlockedAt: Bt
+      } = tt;
       const {
-        t: ei,
-        selectedLanguage: Ri
-      } = (0, Gi.H)(), li = (0, Wi.k)(ui), Pi = mi.g.getDefinition(ui);
-      if (!li || !Pi) return null;
-      const Di = null === Ui ? Pi.title : `${Pi.title}\n${ei("achievements:unlockedOn",{date:(0,vi.e)(Ri.code,Ui)})}`;
-      return (0, Si.jsx)("span", {
+        t: kt,
+        selectedLanguage: St
+      } = (0, Yt.B)(), Lt = (0, Nt.l)(rt), nt = gt.d.getDefinition(rt);
+      if (!Lt || !nt) return null;
+      const Ut = null === Bt ? nt.title : `${nt.title}\n${kt("achievements:unlockedOn",{date:(0,dt.c)(St.code,Bt)})}`;
+      return (0, xt.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Di,
-        children: (0, Si.jsx)(Ii.c, {
-          scope: li.scope,
-          id: li.name,
+        title: Ut,
+        children: (0, xt.jsx)(Dt.c, {
+          scope: Lt.scope,
+          id: Lt.name,
           locked: !1
         })
       })
     }
 
-    function Di(ii) {
-      var ui;
+    function Ut(tt) {
+      var rt;
       let {
-        unlock: Ui,
-        onPick: ei
-      } = ii;
+        unlock: Bt,
+        onPick: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Gi.H)(), Wi = null === Ui.achKey ? null : mi.g.getDefinition(Ui.achKey);
-      if (null !== Ui.achKey && !Wi) return null;
-      const li = null !== Ui.achKey ? (0, Si.jsx)(Pi, {
-        achievementKey: Ui.achKey,
-        unlockedAt: Ui.achUnlockedAt
-      }) : (0, Si.jsx)("span", {
+        t: St
+      } = (0, Yt.B)(), Nt = null === Bt.achKey ? null : gt.d.getDefinition(Bt.achKey);
+      if (null !== Bt.achKey && !Nt) return null;
+      const Lt = null !== Bt.achKey ? (0, xt.jsx)(nt, {
+        achievementKey: Bt.achKey,
+        unlockedAt: Bt.achUnlockedAt
+      }) : (0, xt.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Ri("achievements:secretTitle"),
-        children: (0, Si.jsx)(Zi, {
-          scope: Ui.achScope
+        title: St("achievements:secretTitle"),
+        children: (0, xt.jsx)(Mt, {
+          scope: Bt.achScope
         })
       });
-      return ei ? (0, Si.jsx)("button", {
+      return kt ? (0, xt.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (ui = null === Wi || void 0 === Wi ? void 0 : Wi.title) && void 0 !== ui ? ui : Ri("achievements:secretTitle"),
-        onClick: ei,
-        children: li
-      }) : li
+        "aria-label": null !== (rt = null === Nt || void 0 === Nt ? void 0 : Nt.title) && void 0 !== rt ? rt : St("achievements:secretTitle"),
+        onClick: kt,
+        children: Lt
+      }) : Lt
     }
 
-    function Zi(ii) {
+    function Mt(tt) {
       let {
-        scope: ui
-      } = ii;
-      return (0, Si.jsx)(Ii.c, {
-        scope: ui,
+        scope: rt
+      } = tt;
+      return (0, xt.jsx)(Dt.c, {
+        scope: rt,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function Xi(ii) {
-      return mi.g.getKnownKeys(ii)
+    function it(tt) {
+      return gt.d.getKnownKeys(tt)
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        showcase: ui,
-        compact: Ui = !1,
-        showsEmptySlots: ei = !1,
-        onPick: Wi
-      } = ii;
-      const Gi = Xi(ui);
-      return (0, Si.jsx)("div", {
-        className: Ri()("AchievementShowcaseBanner", {
-          Compact: Ui
+        showcase: rt,
+        compact: Bt = !1,
+        showsEmptySlots: kt = !1,
+        onPick: Nt
+      } = tt;
+      const Yt = it(rt);
+      return (0, xt.jsx)("div", {
+        className: St()("AchievementShowcaseBanner", {
+          Compact: Bt
         }),
         children: Array.from({
-          length: ei ? li.e : Gi.length
-        }, ((ii, ui) => {
-          const ei = ui < Gi.length ? Gi[ui] : null,
-            li = null === ei ? null : mi.g.getDefinition(ei),
-            Ii = (0, Si.jsxs)(Si.Fragment, {
-              children: [null !== ei && (0, Si.jsx)(Pi, {
-                achievementKey: ei,
+          length: kt ? Lt.e : Yt.length
+        }, ((tt, rt) => {
+          const kt = rt < Yt.length ? Yt[rt] : null,
+            Lt = null === kt ? null : gt.d.getDefinition(kt),
+            Dt = (0, xt.jsxs)(xt.Fragment, {
+              children: [null !== kt && (0, xt.jsx)(nt, {
+                achievementKey: kt,
                 unlockedAt: null
-              }), !Ui && li && (0, Si.jsx)("span", {
+              }), !Bt && Lt && (0, xt.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: li.title
+                children: Lt.title
               })]
             });
-          return Wi && null !== ei && li ? (0, Si.jsx)("button", {
+          return Nt && null !== kt && Lt ? (0, xt.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": li.title,
+            "aria-label": Lt.title,
             onClick: () => {
-              Wi(ei)
+              Nt(kt)
             },
-            children: Ii
-          }, ei) : (0, Si.jsx)("div", {
-            className: Ri()("AchievementShowcaseSlot", {
-              Empty: null === li
+            children: Dt
+          }, kt) : (0, xt.jsx)("div", {
+            className: St()("AchievementShowcaseSlot", {
+              Empty: null === Lt
             }),
-            children: Ii
-          }, null !== ei && void 0 !== ei ? ei : `empty${ui}`)
+            children: Dt
+          }, null !== kt && void 0 !== kt ? kt : `empty${rt}`)
         }))
       })
     }
   },
-  42017: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      ProfileCardAchievements: () => Pi,
-      default: () => Si
+  42086: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      ProfileCardAchievements: () => nt,
+      default: () => xt
     });
-    Ui(42023);
-    var ei = Ui(41650),
-      Ri = Ui(1470),
-      Wi = Ui(1845),
-      mi = Ui(42026),
-      li = Ui(42056),
-      Gi = Ui(42068),
-      Ii = Ui(42074),
-      vi = Ui(1366);
+    Bt(42091);
+    var kt = Bt(41701),
+      St = Bt(1452),
+      Nt = Bt(1815),
+      gt = Bt(42099),
+      Lt = Bt(42139),
+      Yt = Bt(42152),
+      Dt = Bt(42157),
+      dt = Bt(1338);
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        player: ui
-      } = ii;
-      const Ui = (0, Gi.usePlayerAchievements)((0, Gi.getPlayerAchievementsRequest)(ui));
-      return "loaded" === Ui.status && null !== Ui.response.achView && (0, Ii.l)(Ui.response.achView, !1) ? (0, vi.jsx)(Pi, {
-        view: Ui.response.achView
+        player: rt
+      } = tt;
+      const Bt = (0, Yt.usePlayerAchievements)((0, Yt.getPlayerAchievementsRequest)(rt));
+      return "loaded" === Bt.status && null !== Bt.response.achView && (0, Dt.n)(Bt.response.achView, !1) ? (0, dt.jsx)(nt, {
+        view: Bt.response.achView
       }) : null
     }
 
-    function Pi(ii) {
-      var ui;
+    function nt(tt) {
+      var rt;
       let {
-        view: Ui
-      } = ii;
+        view: Bt
+      } = tt;
       const {
-        t: Gi,
-        selectedLanguage: Ii
-      } = (0, Ri.H)();
-      if (!ei.b && 0 === Ui.achShowcase.length) return null;
-      const Si = (0, ei.l)(null !== (ui = Ui.achXp) && void 0 !== ui ? ui : 0);
-      return (0, vi.jsxs)("div", {
+        t: Yt,
+        selectedLanguage: Dt
+      } = (0, St.B)();
+      if (!kt.b && 0 === Bt.achShowcase.length) return null;
+      const xt = (0, kt.m)(null !== (rt = Bt.achXp) && void 0 !== rt ? rt : 0);
+      return (0, dt.jsxs)("div", {
         className: "ProfileCardAchievements",
-        children: [ei.b && (0, vi.jsxs)("span", {
+        children: [kt.b && (0, dt.jsxs)("span", {
           className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, li.Z)(Gi, Ii.code, Si),
+          title: (0, Lt.Q)(Yt, Dt.code, xt),
           style: {
-            color: (0, ei.i)(Si.level)
+            color: (0, kt.i)(xt.level)
           },
-          children: [(0, vi.jsx)(Wi.e, {
+          children: [(0, dt.jsx)(Nt.b, {
             name: "trophy"
-          }), Gi("achievements:accountLevel", {
-            level: Si.level.toLocaleString(Ii.code)
+          }), Yt("achievements:accountLevel", {
+            level: xt.level.toLocaleString(Dt.code)
           })]
-        }), (0, vi.jsx)(mi.b, {
-          showcase: Ui.achShowcase,
+        }), (0, dt.jsx)(gt.d, {
+          showcase: Bt.achShowcase,
           compact: !0
         })]
       })
     }
   },
-  42068: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      getPlayerAchievementsRequest: () => Oi,
-      invalidatePlayerAchievements: () => Xi,
-      prefetchPlayerAchievements: () => ti,
-      usePlayerAchievements: () => Ti
+  42152: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      getPlayerAchievementsRequest: () => Qt,
+      invalidatePlayerAchievements: () => it,
+      prefetchPlayerAchievements: () => wt,
+      usePlayerAchievements: () => ht
     });
-    var ei = Ui(80),
-      Ri = Ui(2240),
-      Wi = Ui.n(Ri),
-      mi = Ui(433),
-      li = Ui(458),
-      Gi = Ui(2396),
-      Ii = Ui(1996),
-      vi = Ui(2248),
-      Si = Ui(2246),
-      Pi = Ui(1397);
-    const Di = new(Wi())({
+    var kt = Bt(69),
+      St = Bt(2188),
+      Nt = Bt.n(St),
+      gt = Bt(459),
+      Lt = Bt(467),
+      Yt = Bt(2362),
+      Dt = Bt(1960),
+      dt = Bt(2200),
+      xt = Bt(2194),
+      nt = Bt(1366);
+    const Ut = new(Nt())({
         ttl: 6e4,
         max: 100
       }),
-      Zi = new Set;
+      Mt = new Set;
 
-    function Xi() {
-      Di.clear();
-      for (const ii of Zi) ii()
+    function it() {
+      Ut.clear();
+      for (const tt of Mt) tt()
     }
 
-    function Qi(ii) {
-      var ui, Ui, ei;
-      return `${null!==(ui=ii.playerUrlId)&&void 0!==ui?ui:""}|${null!==(Ui=ii.playerLowerCaseName)&&void 0!==Ui?Ui:""}|${null!==(ei=ii.achScope)&&void 0!==ei?ei:""}|${!0===ii.achAll}`
+    function Wt(tt) {
+      var rt, Bt, kt;
+      return `${null!==(rt=tt.playerUrlId)&&void 0!==rt?rt:""}|${null!==(Bt=tt.playerLowerCaseName)&&void 0!==Bt?Bt:""}|${null!==(kt=tt.achScope)&&void 0!==kt?kt:""}|${!0===tt.achAll}`
     }
-    const zi = new Set([420, 435]),
-      Yi = new WeakSet;
-    const di = 1500;
+    const ft = new Set([420, 435]),
+      Kt = new WeakSet;
+    const Zt = 1500;
 
-    function si(ii, ui) {
-      const Ui = Qi(ui),
-        ei = Di.get(Ui);
-      if ((null === ei || void 0 === ei ? void 0 : ei.userContext) === ii) return ei.response;
-      const Ri = async function(ii, ui) {
+    function Xt(tt, rt) {
+      const Bt = Wt(rt),
+        kt = Ut.get(Bt);
+      if ((null === kt || void 0 === kt ? void 0 : kt.userContext) === tt) return kt.response;
+      const St = async function(tt, rt) {
         try {
-          return await ii()
-        } catch (ei) {
-          var Ui;
-          if (!(ei instanceof mi.d) || 429 !== ei.httpCode) throw ei;
-          if (await (0, li.I)((0, vi.i)(Math.max(di, null !== (Ui = ei.retryAfterMs) && void 0 !== Ui ? Ui : 0))), !ui()) throw Yi.add(ei), ei;
-          return ii()
+          return await tt()
+        } catch (kt) {
+          var Bt;
+          if (!(kt instanceof gt.c) || 429 !== kt.httpCode) throw kt;
+          if (await (0, Lt.I)((0, dt.l)(Math.max(Zt, null !== (Bt = kt.retryAfterMs) && void 0 !== Bt ? Bt : 0))), !rt()) throw Kt.add(kt), kt;
+          return tt()
         }
-      }((() => Ii.d.makeSocialApiRequest("/social/get-player-achievements", ii, ui)), (() => {
-        var ii;
-        return (null === (ii = Di.get(Ui)) || void 0 === ii ? void 0 : ii.response) === Ri
-      })).then((ii => function(ii) {
-        var ui, Ui;
-        return null === ii.achView ? ii : {
-          ...ii,
-          achReleasedScopes: null !== (ui = ii.achReleasedScopes) && void 0 !== ui ? ui : [],
-          achOwnAll: null !== (Ui = ii.achOwnAll) && void 0 !== Ui ? Ui : null
+      }((() => Dt.e.makeSocialApiRequest("/social/get-player-achievements", tt, rt)), (() => {
+        var tt;
+        return (null === (tt = Ut.get(Bt)) || void 0 === tt ? void 0 : tt.response) === St
+      })).then((tt => function(tt) {
+        var rt, Bt;
+        return null === tt.achView ? tt : {
+          ...tt,
+          achReleasedScopes: null !== (rt = tt.achReleasedScopes) && void 0 !== rt ? rt : [],
+          achOwnAll: null !== (Bt = tt.achOwnAll) && void 0 !== Bt ? Bt : null
         }
-      }(ii)));
-      return Di.set(Ui, {
-        userContext: ii,
-        response: Ri
-      }), Ri.catch((ii => {
-        var ui;
-        ! function(ii) {
-          ii instanceof mi.d && zi.has(ii.httpCode) || ii instanceof Error && Yi.has(ii) || (0, Gi.reportClientError)("uncaught", ii, `achievements_${(0,Si.f)(ii)}`)
-        }(ii), (null === (ui = Di.get(Ui)) || void 0 === ui ? void 0 : ui.response) === Ri && Di.delete(Ui)
-      })), Ri
+      }(tt)));
+      return Ut.set(Bt, {
+        userContext: tt,
+        response: St
+      }), St.catch((tt => {
+        var rt;
+        ! function(tt) {
+          tt instanceof gt.c && ft.has(tt.httpCode) || tt instanceof Error && Kt.has(tt) || (0, Yt.reportClientError)("uncaught", tt, `achievements_${(0,xt.g)(tt)}`)
+        }(tt), (null === (rt = Ut.get(Bt)) || void 0 === rt ? void 0 : rt.response) === St && Ut.delete(Bt)
+      })), St
     }
 
-    function Oi(ii) {
-      return ii.urlId ? {
-        playerUrlId: ii.urlId
+    function Qt(tt) {
+      return tt.urlId ? {
+        playerUrlId: tt.urlId
       } : {
-        playerLowerCaseName: ii.name.toLowerCase()
+        playerLowerCaseName: tt.name.toLowerCase()
       }
     }
 
-    function ti(ii, ui) {
-      si(ii, Oi(ui))
+    function wt(tt, rt) {
+      Xt(tt, Qt(rt))
     }
 
-    function Ti(ii) {
+    function ht(tt) {
       const {
-        userContext: ui,
-        isUserContextUpdating: Ui
-      } = (0, Pi.d)(), Ri = null === ii || void 0 === ii ? void 0 : ii.playerUrlId, Wi = null === ii || void 0 === ii ? void 0 : ii.playerLowerCaseName, mi = null === ii || void 0 === ii ? void 0 : ii.achScope, li = null === ii || void 0 === ii ? void 0 : ii.achAll, Gi = ii && Qi(ii), [Ii, vi] = (0, ei.useState)({
+        userContext: rt,
+        isUserContextUpdating: Bt
+      } = (0, nt.e)(), St = null === tt || void 0 === tt ? void 0 : tt.playerUrlId, Nt = null === tt || void 0 === tt ? void 0 : tt.playerLowerCaseName, gt = null === tt || void 0 === tt ? void 0 : tt.achScope, Lt = null === tt || void 0 === tt ? void 0 : tt.achAll, Yt = tt && Wt(tt), [Dt, dt] = (0, kt.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [Si, Di] = (0, ei.useState)(0);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          Di((ii => ii + 1))
+      }), [xt, Ut] = (0, kt.useState)(0);
+      return (0, kt.useEffect)((() => {
+        const tt = () => {
+          Ut((tt => tt + 1))
         };
-        return Zi.add(ii), () => {
-          Zi.delete(ii)
+        return Mt.add(tt), () => {
+          Mt.delete(tt)
         }
-      }), []), (0, ei.useEffect)((() => {
-        if (null === Gi || Ui) return;
-        let ii = !0;
-        return vi((ii => ii.key === Gi && ii.userContext === ui && "loaded" === ii.state.status ? ii : {
-          key: Gi,
-          userContext: ui,
+      }), []), (0, kt.useEffect)((() => {
+        if (null === Yt || Bt) return;
+        let tt = !0;
+        return dt((tt => tt.key === Yt && tt.userContext === rt && "loaded" === tt.state.status ? tt : {
+          key: Yt,
+          userContext: rt,
           state: {
             status: "loading"
           }
-        })), si(ui, {
-          playerUrlId: Ri,
-          playerLowerCaseName: Wi,
-          achScope: mi,
-          achAll: li
-        }).then((Ui => {
-          ii && vi({
-            key: Gi,
-            userContext: ui,
+        })), Xt(rt, {
+          playerUrlId: St,
+          playerLowerCaseName: Nt,
+          achScope: gt,
+          achAll: Lt
+        }).then((Bt => {
+          tt && dt({
+            key: Yt,
+            userContext: rt,
             state: {
               status: "loaded",
-              response: Ui
+              response: Bt
             }
           })
-        })).catch((Ui => {
-          console.error("Failed to load player achievements", Ui), ii && vi({
-            key: Gi,
-            userContext: ui,
+        })).catch((Bt => {
+          console.error("Failed to load player achievements", Bt), tt && dt({
+            key: Yt,
+            userContext: rt,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          ii = !1
+          tt = !1
         }
-      }), [Gi, Ui, ui, Si]), Ii.key === Gi ? Ii.state : {
+      }), [Yt, Bt, rt, xt]), Dt.key === Yt ? Dt.state : {
         status: "loading"
       }
     }
   },
-  42074: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi,
-      e: () => Gi,
-      f: () => Si,
-      g: () => Ii,
-      j: () => mi,
-      l: () => li
+  42157: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => nt,
+      d: () => Yt,
+      g: () => xt,
+      h: () => Dt,
+      k: () => gt,
+      n: () => Lt
     });
-    var ei = Ui(42039),
-      Ri = Ui(4729),
-      Wi = Ui(4724);
+    var kt = Bt(42123),
+      St = Bt(4610),
+      Nt = Bt(4607);
 
-    function mi(ii) {
-      return ii.achRecent.length > 0 || ii.achSets.some((ii => ii.achUnlocked > 0))
+    function gt(tt) {
+      return tt.achRecent.length > 0 || tt.achSets.some((tt => tt.achUnlocked > 0))
     }
 
-    function li(ii, ui) {
-      var Ui;
-      return ui || (null !== (Ui = ii.achXp) && void 0 !== Ui ? Ui : 0) > 0 || mi(ii)
+    function Lt(tt, rt) {
+      var Bt;
+      return rt || (null !== (Bt = tt.achXp) && void 0 !== Bt ? Bt : 0) > 0 || gt(tt)
     }
 
-    function Gi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ei.g;
-      const mi = [],
-        li = [];
-      let Gi = 0;
-      for (const ei of ii) {
-        const ii = Ui.getDefinition(ei);
-        ii && Ui.givesClaimAt(ei, ui) && (Ui.isClaimableIn(ei, []) ? (mi.push(ei), Gi += (0, Ri.fb)(ii)) : li.push((0, Wi.k)(ei).scope))
+    function Yt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kt.d;
+      const gt = [],
+        Lt = [];
+      let Yt = 0;
+      for (const kt of tt) {
+        const tt = Bt.getDefinition(kt);
+        tt && Bt.givesClaimAt(kt, rt) && (Bt.isClaimableIn(kt, []) ? (gt.push(kt), Yt += (0, St.Z)(tt)) : Lt.push((0, Nt.l)(kt).scope))
       }
-      if (0 === mi.length && 0 === li.length) return null;
-      const Ii = new Set(li);
+      if (0 === gt.length && 0 === Lt.length) return null;
+      const Dt = new Set(Lt);
       return {
-        keys: mi,
-        xp: Gi,
-        inGames: li.length,
-        inGameScope: 1 === Ii.size ? [...Ii][0] : null
+        keys: gt,
+        xp: Yt,
+        inGames: Lt.length,
+        inGameScope: 1 === Dt.size ? [...Dt][0] : null
       }
     }
 
-    function Ii(ii) {
-      return ii.achSets.filter((ii => ii.achScope !== Ri.mb && ii.achUnlocked > 0)).sort(((ii, ui) => ui.achUnlocked - ii.achUnlocked || ui.achUnlocked / ui.achTotal - ii.achUnlocked / ii.achTotal))
+    function Dt(tt) {
+      return tt.achSets.filter((tt => tt.achScope !== St.db && tt.achUnlocked > 0)).sort(((tt, rt) => rt.achUnlocked - tt.achUnlocked || rt.achUnlocked / rt.achTotal - tt.achUnlocked / tt.achTotal))
     }
-    const vi = 4;
+    const dt = 4;
 
-    function Si(ii) {
-      return ii > vi + 1 ? vi : ii
+    function xt(tt) {
+      return tt > dt + 1 ? dt : tt
     }
 
-    function Pi(ii) {
-      return ii.achRecent.filter((ui => null === ui.achKey || !ii.achShowcase.includes(ui.achKey)))
+    function nt(tt) {
+      return tt.achRecent.filter((rt => null === rt.achKey || !tt.achShowcase.includes(rt.achKey)))
     }
   },
-  41650: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri,
-      e: () => Xi,
-      i: () => Zi,
-      l: () => Si
+  41701: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      f: () => it,
+      i: () => Mt,
+      m: () => xt
     });
-    var ei = Ui(39455);
-    const Ri = !1,
-      Wi = 12e3,
-      mi = 101,
-      li = ei.d,
-      Gi = (() => {
-        const ii = (Wi / 1e3) ** (1 / (mi - 2)),
-          ui = 1e3 / li,
-          Ui = [0, 0];
-        for (let ei = 2; ei <= mi; ei++) Ui.push(Ui[ei - 1] + Math.round(ui * ii ** (ei - 2)) * li);
-        return Ui
+    var kt = Bt(39491);
+    const St = !1,
+      Nt = 12e3,
+      gt = 101,
+      Lt = kt.e,
+      Yt = (() => {
+        const tt = (Nt / 1e3) ** (1 / (gt - 2)),
+          rt = 1e3 / Lt,
+          Bt = [0, 0];
+        for (let kt = 2; kt <= gt; kt++) Bt.push(Bt[kt - 1] + Math.round(rt * tt ** (kt - 2)) * Lt);
+        return Bt
       })();
 
-    function Ii(ii) {
-      return ii < mi ? Gi[ii + 1] - Gi[ii] : Wi
+    function Dt(tt) {
+      return tt < gt ? Yt[tt + 1] - Yt[tt] : Nt
     }
 
-    function vi(ii) {
-      return ii <= mi ? Gi[Math.max(ii, 1)] : Gi[mi] + (ii - mi) * Wi
+    function dt(tt) {
+      return tt <= gt ? Yt[Math.max(tt, 1)] : Yt[gt] + (tt - gt) * Nt
     }
 
-    function Si(ii) {
-      let ui;
-      if (ii >= Gi[mi]) ui = mi + Math.floor((ii - Gi[mi]) / Wi);
+    function xt(tt) {
+      let rt;
+      if (tt >= Yt[gt]) rt = gt + Math.floor((tt - Yt[gt]) / Nt);
       else
-        for (ui = 1; Gi[ui + 1] <= ii;) ui++;
+        for (rt = 1; Yt[rt + 1] <= tt;) rt++;
       return {
-        level: ui,
-        xpIntoLevel: ii - vi(ui),
-        xpForNextLevel: Ii(ui)
+        level: rt,
+        xpIntoLevel: tt - dt(rt),
+        xpForNextLevel: Dt(rt)
       }
     }
-    const Pi = [
+    const nt = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -427,7 +427,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Di = {
+      Ut = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -438,69 +438,69 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function Zi(ii) {
-      return Di[function(ii) {
-        var ui;
-        return (null !== (ui = Pi.findLast((ui => {
-          let [, Ui] = ui;
-          return ii >= Ui
-        }))) && void 0 !== ui ? ui : Pi[0])[0]
-      }(ii)]
+    function Mt(tt) {
+      return Ut[function(tt) {
+        var rt;
+        return (null !== (rt = nt.findLast((rt => {
+          let [, Bt] = rt;
+          return tt >= Bt
+        }))) && void 0 !== rt ? rt : nt[0])[0]
+      }(tt)]
     }
-    const Xi = "trophy"
+    const it = "trophy"
   },
-  42062: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi,
-      e: () => li,
-      g: () => Pi,
-      i: () => Ii,
-      m: () => Di
+  42143: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Yt,
+      e: () => Lt,
+      f: () => nt,
+      i: () => Dt,
+      m: () => Ut
     });
-    var ei = Ui(159),
-      Ri = Ui(4724),
-      Wi = Ui(4729),
-      mi = Ui(4722);
-    const li = 3,
-      Gi = 64,
-      Ii = 20,
-      vi = 64,
-      Si = 1;
+    var kt = Bt(147),
+      St = Bt(4607),
+      Nt = Bt(4610),
+      gt = Bt(4603);
+    const Lt = 3,
+      Yt = 64,
+      Dt = 20,
+      dt = 64,
+      xt = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "allowanceFullAt", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function Pi() {
+    function nt() {
       return {
-        unlocks: (0, ei.j)(),
-        claims: (0, ei.j)(),
-        counters: (0, ei.j)(),
+        unlocks: (0, kt.f)(),
+        claims: (0, kt.f)(),
+        counters: (0, kt.f)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, ei.j)(),
-        companions: (0, ei.j)(),
+        seeds: (0, kt.f)(),
+        companions: (0, kt.f)(),
         announcedOutOfGame: [],
-        allowanceFullAt: (0, ei.j)(),
-        schema: Si,
-        unknownFields: (0, ei.j)()
+        allowanceFullAt: (0, kt.f)(),
+        schema: xt,
+        unknownFields: (0, kt.f)()
       }
     }
 
-    function Di(ii) {
-      const ui = new Set(ii.filter((ii => {
-          var ui;
-          return "string" === typeof ii && (null === (ui = (0, Ri.k)(ii)) || void 0 === ui ? void 0 : ui.scope) === Wi.mb
+    function Ut(tt) {
+      const rt = new Set(tt.filter((tt => {
+          var rt;
+          return "string" === typeof tt && (null === (rt = (0, St.l)(tt)) || void 0 === rt ? void 0 : rt.scope) === Nt.db
         }))),
-        Ui = mi.d.filter((ii => ui.has(ii)));
-      return [...new Set([...Ui, ...ui])].slice(0, vi)
+        Bt = gt.h.filter((tt => rt.has(tt)));
+      return [...new Set([...Bt, ...rt])].slice(0, dt)
     }
   },
-  39455: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  39491: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => kt
     });
-    const ei = 10
+    const kt = 10
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

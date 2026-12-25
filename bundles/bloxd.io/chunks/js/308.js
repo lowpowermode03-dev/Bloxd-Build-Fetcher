@@ -1,54 +1,54 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  41618: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      rasterNametag: () => mi
+  41675: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      rasterNametag: () => gt
     });
-    var ei = Ui(41621),
-      Ri = Ui(41629),
-      Wi = Ui(41715);
-    async function mi(ii) {
-      var ui;
-      await Wi.g.load();
-      const Ui = {
-          name: ii.name,
+    var kt = Bt(41681),
+      St = Bt(41685),
+      Nt = Bt(41770);
+    async function gt(tt) {
+      var rt;
+      await Nt.l.load();
+      const Bt = {
+          name: tt.name,
           info: null,
-          colour: null !== (ui = ii.nameColour) && void 0 !== ui ? ui : "default",
-          ranks: ii.ranks,
+          colour: null !== (rt = tt.nameColour) && void 0 !== rt ? rt : "default",
+          ranks: tt.ranks,
           effects: [],
           health: null,
-          jv: null,
+          ud: null,
           hideNameSeed: null,
-          player: !ii.isYou && void 0 === ii.relation
+          player: !tt.isYou && void 0 === tt.relation
         },
-        mi = document.createElement("canvas");
-      mi.getContext("2d", {
+        gt = document.createElement("canvas");
+      gt.getContext("2d", {
         willReadFrequently: !0
       });
-      const [li, Gi] = (0, Ri.e)((0, Ri.i)(ei.b.Nametag, Ui), mi, !0);
-      return 0 === li || 0 === Gi ? null : {
-        src: mi.toDataURL("image/png"),
-        width: li,
-        height: Gi
+      const [Lt, Yt] = (0, St.b)((0, St.f)(kt.e.Nametag, Bt), gt, !0);
+      return 0 === Lt || 0 === Yt ? null : {
+        src: gt.toDataURL("image/png"),
+        width: Lt,
+        height: Yt
       }
     }
   },
-  41638: (ii, ui, Ui) => {
-    function ei(ii, ui, Ui) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ii, ui).getContext("2d", Ui);
-      const ei = document.createElement("canvas");
-      return ei.width = ii, ei.height = ui, ei.getContext("2d", Ui)
+  41688: (tt, rt, Bt) => {
+    function kt(tt, rt, Bt) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(tt, rt).getContext("2d", Bt);
+      const kt = document.createElement("canvas");
+      return kt.width = tt, kt.height = rt, kt.getContext("2d", Bt)
     }
 
-    function Ri(ii, ui) {
-      return ii.getContext("2d", ui)
+    function St(tt, rt) {
+      return tt.getContext("2d", rt)
     }
-    Ui.d(ui, {
-      e: () => Ri,
-      h: () => ei
+    Bt.d(rt, {
+      d: () => St,
+      h: () => kt
     })
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

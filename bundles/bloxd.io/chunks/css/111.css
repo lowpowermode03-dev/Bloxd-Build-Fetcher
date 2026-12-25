@@ -2818,6 +2818,11 @@ html.TouchHotbar .TouchComponentsButtons {
   z-index: 4
 }
 
+.RightElements.RightElementsTouchscreen[data-panel-over-keys] .RightInfoDiv.Scrollable,
+.RightElements.RightElementsTouchscreen[data-panel-over-keys] .RightInfoDiv.Scrollable .RightInfoDivInner {
+  pointer-events: none
+}
+
 .RightElements .TopRightElements {
   display: flex;
   gap: 1rem;

@@ -1,368 +1,368 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  10403: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Xi,
-      c: () => Qi,
-      f: () => di,
-      g: () => Zi,
-      h: () => zi
+  10399: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => it,
+      h: () => Wt,
+      i: () => Zt,
+      k: () => Mt,
+      m: () => ft
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1470),
-      mi = Ui(2659),
-      li = Ui(1845),
-      Gi = Ui(4460),
-      Ii = Ui(2579),
-      vi = Ui(10405),
-      Si = Ui(10410),
-      Pi = Ui(10417),
-      Di = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1452),
+      gt = Bt(2625),
+      Lt = Bt(1815),
+      Yt = Bt(4343),
+      Dt = Bt(2532),
+      dt = Bt(10406),
+      xt = Bt(10409),
+      nt = Bt(10414),
+      Ut = Bt(1338);
 
-    function Zi(ii) {
-      var ui;
+    function Mt(tt) {
+      var rt;
       let {
-        report: Ui,
-        group: ei
-      } = ii;
-      const Ri = null === (ui = Ui.teamLabels) || void 0 === ui ? void 0 : ui[ei.team];
-      return (0, Di.jsxs)("span", {
+        report: Bt,
+        group: kt
+      } = tt;
+      const St = null === (rt = Bt.teamLabels) || void 0 === rt ? void 0 : rt[kt.team];
+      return (0, Ut.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === ei.colour ? void 0 : (0, Pi.e)(ei.colour)
+          "--teamColour": null === kt.colour ? void 0 : (0, nt.e)(kt.colour)
         },
-        children: [void 0 !== Ri && (0, Di.jsx)(Ii.b, {
-          text: Ri
-        }), void 0 === Ri && ei.team]
+        children: [void 0 !== St && (0, Ut.jsx)(Dt.c, {
+          text: St
+        }), void 0 === St && kt.team]
       })
     }
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        row: ui
-      } = ii;
+        row: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return ui.isMvp || ui.isSvp ? (0, Di.jsx)("span", {
-        className: Ri()("PostMatchTag", ui.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: Ui(ui.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: Bt
+      } = (0, Nt.B)();
+      return rt.isMvp || rt.isSvp ? (0, Ut.jsx)("span", {
+        className: St()("PostMatchTag", rt.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: Bt(rt.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        row: ui
-      } = ii;
+        row: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return !0 !== ui.left ? null : (0, Di.jsx)("span", {
+        t: Bt
+      } = (0, Nt.B)();
+      return !0 !== rt.left ? null : (0, Ut.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: Ui("postMatch:left")
+        children: Bt("postMatch:left")
       })
     }
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        row: ui
-      } = ii;
+        row: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return ui.isViewer ? (0, Di.jsx)("span", {
+        t: Bt
+      } = (0, Nt.B)();
+      return rt.isViewer ? (0, Ut.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: Ui("postMatch:you")
+        children: Bt("postMatch:you")
       }) : null
     }
-    const Yi = 6;
+    const Kt = 6;
 
-    function di(ii) {
+    function Zt(tt) {
       let {
-        view: ui,
-        lobbyOutfits: Ui
-      } = ii;
-      const ei = ui.groups.flatMap((ii => {
-        if (ui.report.teams || ii.rows.length <= Yi) return [{
-          key: ii.team,
-          group: ii
+        view: rt,
+        lobbyOutfits: Bt
+      } = tt;
+      const kt = rt.groups.flatMap((tt => {
+        if (rt.report.teams || tt.rows.length <= Kt) return [{
+          key: tt.team,
+          group: tt
         }];
-        const Ui = Math.ceil(ii.rows.length / 2);
+        const Bt = Math.ceil(tt.rows.length / 2);
         return [{
-          key: `${ii.team}-1`,
+          key: `${tt.team}-1`,
           group: {
-            ...ii,
-            rows: ii.rows.slice(0, Ui)
+            ...tt,
+            rows: tt.rows.slice(0, Bt)
           }
         }, {
-          key: `${ii.team}-2`,
+          key: `${tt.team}-2`,
           group: {
-            ...ii,
-            rows: ii.rows.slice(Ui)
+            ...tt,
+            rows: tt.rows.slice(Bt)
           }
         }]
       }));
-      return (0, Di.jsx)("div", {
-        className: Ri()("PostMatchScoreboard", {
-          SingleTable: 1 === ei.length
+      return (0, Ut.jsx)("div", {
+        className: St()("PostMatchScoreboard", {
+          SingleTable: 1 === kt.length
         }),
-        children: ei.map((ii => (0, Di.jsx)(si, {
-          view: ui,
-          group: ii.group,
-          lobbyOutfits: Ui
-        }, ii.key)))
+        children: kt.map((tt => (0, Ut.jsx)(Xt, {
+          view: rt,
+          group: tt.group,
+          lobbyOutfits: Bt
+        }, tt.key)))
       })
     }
 
-    function si(ii) {
-      var ui;
+    function Xt(tt) {
+      var rt;
       let {
-        view: Ui,
-        group: ei,
-        lobbyOutfits: Ii
-      } = ii;
+        view: Bt,
+        group: kt,
+        lobbyOutfits: Dt
+      } = tt;
       const {
-        t: Pi
-      } = (0, Wi.H)(), Yi = (0, mi.f)("players", vi.b), di = Ii ? Yi : vi.b, {
-        columns: si
-      } = Ui.report, Oi = !Ui.report.teams;
-      return (0, Di.jsxs)("table", {
-        className: Ri()("PostMatchTable", {
-          Won: ei.won
+        t: nt
+      } = (0, Nt.B)(), Kt = (0, gt.d)("players", dt.d), Zt = Dt ? Kt : dt.d, {
+        columns: Xt
+      } = Bt.report, Qt = !Bt.report.teams;
+      return (0, Ut.jsxs)("table", {
+        className: St()("PostMatchTable", {
+          Won: kt.won
         }),
         style: {
-          "--teamColour": null !== (ui = ei.colour) && void 0 !== ui ? ui : void 0
+          "--teamColour": null !== (rt = kt.colour) && void 0 !== rt ? rt : void 0
         },
-        children: [(0, Di.jsx)("thead", {
-          children: (0, Di.jsxs)("tr", {
-            children: [(0, Di.jsxs)("th", {
+        children: [(0, Ut.jsx)("thead", {
+          children: (0, Ut.jsxs)("tr", {
+            children: [(0, Ut.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [Oi && Pi("postMatch:player"), !Oi && (0, Di.jsxs)("span", {
+              children: [Qt && nt("postMatch:player"), !Qt && (0, Ut.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, Di.jsx)(Zi, {
-                  report: Ui.report,
-                  group: ei
-                }), ei.won && (0, Di.jsx)(li.e, {
+                children: [(0, Ut.jsx)(Mt, {
+                  report: Bt.report,
+                  group: kt
+                }), kt.won && (0, Ut.jsx)(Lt.b, {
                   name: "trophy"
                 })]
               })]
-            }), si.map((ii => (0, Di.jsx)("th", {
-              children: (0, Di.jsx)(Si.b, {
-                column: ii
+            }), Xt.map((tt => (0, Ut.jsx)("th", {
+              children: (0, Ut.jsx)(xt.d, {
+                column: tt
               })
-            }, ii.key)))]
+            }, tt.key)))]
           })
-        }), (0, Di.jsx)("tbody", {
-          children: ei.rows.map((ii => {
-            const ui = (0, vi.m)(ii, di.byId);
-            return (0, Di.jsxs)("tr", {
-              className: Ri()({
-                IsLocal: ii.isLocal,
-                Won: ii.won,
-                Left: !0 === ii.left
+        }), (0, Ut.jsx)("tbody", {
+          children: kt.rows.map((tt => {
+            const rt = (0, dt.v)(tt, Zt.byId);
+            return (0, Ut.jsxs)("tr", {
+              className: St()({
+                IsLocal: tt.isLocal,
+                Won: tt.won,
+                Left: !0 === tt.left
               }),
-              children: [(0, Di.jsx)("td", {
+              children: [(0, Ut.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, Di.jsxs)("div", {
+                children: (0, Ut.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [Oi && (0, Di.jsx)("span", {
+                  children: [Qt && (0, Ut.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, vi.j)(ii)
-                  }), (0, Di.jsx)("span", {
+                    children: (0, dt.r)(tt)
+                  }), (0, Ut.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: ui && (0, Di.jsx)(Gi.b, {
-                      cosmetics: ui
+                    children: rt && (0, Ut.jsx)(Yt.c, {
+                      cosmetics: rt
                     })
-                  }), (0, Di.jsx)("span", {
+                  }), (0, Ut.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: ii.name
-                  }), (0, Di.jsx)(zi, {
-                    row: ii
-                  }), (0, Di.jsx)(Xi, {
-                    row: ii
-                  }), (0, Di.jsx)(Qi, {
-                    row: ii
+                    children: tt.name
+                  }), (0, Ut.jsx)(ft, {
+                    row: tt
+                  }), (0, Ut.jsx)(it, {
+                    row: tt
+                  }), (0, Ut.jsx)(Wt, {
+                    row: tt
                   })]
                 })
-              }), si.map((ui => {
-                var Ui;
-                return (0, Di.jsx)("td", {
-                  children: null !== (Ui = ii.stats[ui.key]) && void 0 !== Ui ? Ui : 0
-                }, ui.key)
+              }), Xt.map((rt => {
+                var Bt;
+                return (0, Ut.jsx)("td", {
+                  children: null !== (Bt = tt.stats[rt.key]) && void 0 !== Bt ? Bt : 0
+                }, rt.key)
               }))]
-            }, ii.index)
+            }, tt.index)
           }))
         })]
       })
     }
   },
-  10410: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  10409: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt
     });
-    var ei = Ui(1845),
-      Ri = Ui(2778),
-      Wi = Ui(2579),
-      mi = Ui(1366);
+    var kt = Bt(1815),
+      St = Bt(2755),
+      Nt = Bt(2532),
+      gt = Bt(1338);
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        column: ui
-      } = ii;
-      const Ui = ui.icon;
-      return void 0 === Ui ? null : "item" in Ui ? (0, mi.jsx)("span", {
+        column: rt
+      } = tt;
+      const Bt = rt.icon;
+      return void 0 === Bt ? null : "item" in Bt ? (0, gt.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, mi.jsx)(Ri.c, {
-          itemName: Ui.item,
+        children: (0, gt.jsx)(St.e, {
+          itemName: Bt.item,
           amount: 0
         })
-      }) : (0, mi.jsx)(ei.e, {
+      }) : (0, gt.jsx)(kt.b, {
         className: "PostMatchStatIcon",
-        name: Ui.icon
+        name: Bt.icon
       })
     }
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        column: ui
-      } = ii;
-      return (0, mi.jsxs)("span", {
+        column: rt
+      } = tt;
+      return (0, gt.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, mi.jsx)(li, {
-          column: ui
-        }), (0, mi.jsx)("span", {
+        children: [(0, gt.jsx)(Lt, {
+          column: rt
+        }), (0, gt.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, mi.jsx)(Wi.b, {
-            text: ui.label
+          children: (0, gt.jsx)(Nt.c, {
+            text: rt.label
           })
         })]
       })
     }
   },
-  10397: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi,
-      g: () => zi
+  10394: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Wt,
+      f: () => ft
     });
-    var ei = Ui(10403),
-      Ri = Ui(80),
-      Wi = Ui(1320),
-      mi = Ui.n(Wi),
-      li = Ui(2659),
-      Gi = Ui(1845),
-      Ii = Ui(4460),
-      vi = Ui(2579),
-      Si = Ui(10405),
-      Pi = Ui(10410),
-      Di = Ui(7335),
-      Zi = Ui(1366);
+    var kt = Bt(10399),
+      St = Bt(69),
+      Nt = Bt(1313),
+      gt = Bt.n(Nt),
+      Lt = Bt(2625),
+      Yt = Bt(1815),
+      Dt = Bt(4343),
+      dt = Bt(2532),
+      xt = Bt(10406),
+      nt = Bt(10409),
+      Ut = Bt(7197),
+      Mt = Bt(1338);
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        view: ui,
-        lobbyOutfits: Ui
-      } = ii;
-      const Wi = (0, li.f)("players", Si.b),
-        Xi = Ui ? Wi : Si.b,
-        Qi = ui.advanced,
-        [zi, Yi] = (0, Ri.useState)((() => new Set)),
-        di = ui.groups.flatMap((ii => ii.rows)),
-        si = (0, Ri.useRef)(null),
+        view: rt,
+        lobbyOutfits: Bt
+      } = tt;
+      const Nt = (0, Lt.d)("players", xt.d),
+        it = Bt ? Nt : xt.d,
+        Wt = rt.advanced,
+        [ft, Kt] = (0, St.useState)((() => new Set)),
+        Zt = rt.groups.flatMap((tt => tt.rows)),
+        Xt = (0, St.useRef)(null),
         {
-          after: Oi
-        } = (0, Di.e)(si, "x");
-      return (0, Zi.jsx)("div", {
-        ref: si,
-        className: mi()("PostMatchAdvanced", {
-          MoreRight: Oi
+          after: Qt
+        } = (0, Ut.g)(Xt, "x");
+      return (0, Mt.jsx)("div", {
+        ref: Xt,
+        className: gt()("PostMatchAdvanced", {
+          MoreRight: Qt
         }),
-        children: (0, Zi.jsxs)("table", {
+        children: (0, Mt.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, Zi.jsx)("thead", {
-            children: (0, Zi.jsxs)("tr", {
-              children: [(0, Zi.jsx)("th", {
+          children: [(0, Mt.jsx)("thead", {
+            children: (0, Mt.jsxs)("tr", {
+              children: [(0, Mt.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), di.map((ii => {
-                var ui;
-                const Ui = (0, Si.m)(ii, Xi.byId);
-                return (0, Zi.jsxs)("th", {
-                  className: mi()("PostMatchAdvancedPlayer", {
-                    IsLocal: ii.isLocal,
-                    Left: !0 === ii.left
+              }), Zt.map((tt => {
+                var rt;
+                const Bt = (0, xt.v)(tt, it.byId);
+                return (0, Mt.jsxs)("th", {
+                  className: gt()("PostMatchAdvancedPlayer", {
+                    IsLocal: tt.isLocal,
+                    Left: !0 === tt.left
                   }),
                   style: {
-                    "--teamColour": null !== (ui = ii.colour) && void 0 !== ui ? ui : void 0
+                    "--teamColour": null !== (rt = tt.colour) && void 0 !== rt ? rt : void 0
                   },
-                  children: [(0, Zi.jsx)("span", {
+                  children: [(0, Mt.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: Ui && (0, Zi.jsx)(Ii.b, {
-                      cosmetics: Ui
+                    children: Bt && (0, Mt.jsx)(Dt.c, {
+                      cosmetics: Bt
                     })
-                  }), (0, Zi.jsx)("span", {
+                  }), (0, Mt.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: ii.name
-                  }), (0, Zi.jsx)(ei.h, {
-                    row: ii
-                  }), (0, Zi.jsx)(ei.b, {
-                    row: ii
-                  }), (0, Zi.jsx)(ei.c, {
-                    row: ii
+                    children: tt.name
+                  }), (0, Mt.jsx)(kt.m, {
+                    row: tt
+                  }), (0, Mt.jsx)(kt.e, {
+                    row: tt
+                  }), (0, Mt.jsx)(kt.h, {
+                    row: tt
                   })]
-                }, ii.index)
+                }, tt.index)
               }))]
             })
-          }), (0, Zi.jsx)("tbody", {
-            children: Qi.map((ii => {
-              const ui = zi.has(ii.key);
-              return (0, Zi.jsxs)(Ri.Fragment, {
-                children: [(0, Zi.jsx)("tr", {
+          }), (0, Mt.jsx)("tbody", {
+            children: Wt.map((tt => {
+              const rt = ft.has(tt.key);
+              return (0, Mt.jsxs)(St.Fragment, {
+                children: [(0, Mt.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, Zi.jsx)("th", {
-                    colSpan: di.length + 1,
-                    children: (0, Zi.jsxs)("button", {
+                  children: (0, Mt.jsx)("th", {
+                    colSpan: Zt.length + 1,
+                    children: (0, Mt.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !ui,
+                      "aria-expanded": !rt,
                       onClick: () => {
-                        const Ui = new Set(zi);
-                        ui ? Ui.delete(ii.key) : Ui.add(ii.key), Yi(Ui)
+                        const Bt = new Set(ft);
+                        rt ? Bt.delete(tt.key) : Bt.add(tt.key), Kt(Bt)
                       },
-                      children: [(0, Zi.jsx)(Gi.e, {
+                      children: [(0, Mt.jsx)(Yt.b, {
                         name: "angle-down",
-                        className: mi()("PostMatchAdvancedChevron", {
-                          Folded: ui
+                        className: gt()("PostMatchAdvancedChevron", {
+                          Folded: rt
                         })
-                      }), (0, Zi.jsx)(vi.b, {
-                        text: ii.label
+                      }), (0, Mt.jsx)(dt.c, {
+                        text: tt.label
                       })]
                     })
                   })
-                }), !ui && ii.columns.map((ii => (0, Zi.jsxs)("tr", {
-                  children: [(0, Zi.jsx)("th", {
+                }), !rt && tt.columns.map((tt => (0, Mt.jsxs)("tr", {
+                  children: [(0, Mt.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, Zi.jsx)(Pi.b, {
-                      column: ii
+                    children: (0, Mt.jsx)(nt.d, {
+                      column: tt
                     })
-                  }), di.map((ui => {
-                    var Ui;
-                    return (0, Zi.jsx)("td", {
-                      className: mi()({
-                        IsLocal: ui.isLocal,
-                        Left: !0 === ui.left
+                  }), Zt.map((rt => {
+                    var Bt;
+                    return (0, Mt.jsx)("td", {
+                      className: gt()({
+                        IsLocal: rt.isLocal,
+                        Left: !0 === rt.left
                       }),
-                      children: (null !== (Ui = ui.stats[ii.key]) && void 0 !== Ui ? Ui : 0).toLocaleString()
-                    }, ui.index)
+                      children: (null !== (Bt = rt.stats[tt.key]) && void 0 !== Bt ? Bt : 0).toLocaleString()
+                    }, rt.index)
                   }))]
-                }, ii.key)))]
-              }, ii.key)
+                }, tt.key)))]
+              }, tt.key)
             }))
           })]
         })
       })
     }
-    const Qi = {
+    const Wt = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,99 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        report: ui,
-        view: Ui,
-        advancedOpen: Ri,
-        lobbyOutfits: Wi = !0
-      } = ii;
-      return (0, Zi.jsxs)("div", {
+        report: rt,
+        view: Bt,
+        advancedOpen: St,
+        lobbyOutfits: Nt = !0
+      } = tt;
+      return (0, Mt.jsxs)("div", {
         className: "PostMatchBody",
-        children: [Ri && (0, Zi.jsx)(Xi, {
-          view: Ui,
-          lobbyOutfits: Wi
-        }), !Ri && ui.columns.length > 0 && (0, Zi.jsx)(ei.f, {
-          view: Ui,
-          lobbyOutfits: Wi
+        children: [St && (0, Mt.jsx)(it, {
+          view: Bt,
+          lobbyOutfits: Nt
+        }), !St && rt.columns.length > 0 && (0, Mt.jsx)(kt.i, {
+          view: Bt,
+          lobbyOutfits: Nt
         })]
       })
     }
   },
-  10405: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Si,
-      c: () => Qi,
-      d: () => Pi,
-      h: () => li,
-      i: () => Ii,
-      j: () => vi,
-      m: () => Di,
-      o: () => zi,
-      r: () => Xi,
-      s: () => mi
+  10406: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      C: () => gt,
+      d: () => xt,
+      g: () => Wt,
+      i: () => nt,
+      m: () => Lt,
+      p: () => Dt,
+      r: () => dt,
+      v: () => Ut,
+      x: () => ft,
+      y: () => it
     });
-    var ei = Ui(171),
-      Ri = Ui(7465);
-    const Wi = 4;
+    var kt = Bt(155),
+      St = Bt(7341);
+    const Nt = 4;
 
-    function mi(ii) {
-      return Math.min(ii.winners.length, Wi)
+    function gt(tt) {
+      return Math.min(tt.winners.length, Nt)
     }
 
-    function li(ii, ui) {
-      var Ui;
-      let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Wi = new Set(ii.winnerIndices),
-        mi = new Set(ii.svpIndices),
-        li = ii.players.map(((Ui, li) => {
-          var Gi;
+    function Lt(tt, rt) {
+      var Bt;
+      let St = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Nt = new Set(tt.winnerIndices),
+        gt = new Set(tt.svpIndices),
+        Lt = tt.players.map(((Bt, Lt) => {
+          var Yt;
           return {
-            ...Ui,
-            index: li,
-            isLocal: null !== ui && Ui.id === ui,
-            isViewer: null !== Ri && Ri !== ui && Ui.id === Ri,
-            won: Wi.has(li),
-            isMvp: ii.mvpIndex === li,
-            isSvp: mi.has(li),
-            colour: ii.teams && null !== Ui.team && null !== (Gi = (0, ei.lb)(Ui.team)) && void 0 !== Gi ? Gi : null
+            ...Bt,
+            index: Lt,
+            isLocal: null !== rt && Bt.id === rt,
+            isViewer: null !== St && St !== rt && Bt.id === St,
+            won: Nt.has(Lt),
+            isMvp: tt.mvpIndex === Lt,
+            isSvp: gt.has(Lt),
+            colour: tt.teams && null !== Bt.team && null !== (Yt = (0, kt.bb)(Bt.team)) && void 0 !== Yt ? Yt : null
           }
         })),
-        Ii = null !== (Ui = li.find((ii => ii.isLocal))) && void 0 !== Ui ? Ui : null,
-        vi = ii.teams ? function(ii) {
-          const ui = new Map;
-          for (const ei of ii) {
-            var Ui;
-            const ii = null !== (Ui = ei.team) && void 0 !== Ui ? Ui : "";
-            let Ri = ui.get(ii);
-            void 0 === Ri && (Ri = {
-              team: ii,
-              colour: ei.colour,
+        Dt = null !== (Bt = Lt.find((tt => tt.isLocal))) && void 0 !== Bt ? Bt : null,
+        dt = tt.teams ? function(tt) {
+          const rt = new Map;
+          for (const kt of tt) {
+            var Bt;
+            const tt = null !== (Bt = kt.team) && void 0 !== Bt ? Bt : "";
+            let St = rt.get(tt);
+            void 0 === St && (St = {
+              team: tt,
+              colour: kt.colour,
               won: !1,
               rows: []
-            }, ui.set(ii, Ri)), Ri.won ||= ei.won, Ri.rows.push(ei)
+            }, rt.set(tt, St)), St.won ||= kt.won, St.rows.push(kt)
           }
-          return [...ui.values()]
-        }(li) : [{
+          return [...rt.values()]
+        }(Lt) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: li
+          rows: Lt
         }];
       return {
-        report: ii,
-        result: Gi(ii, Ii),
-        rows: li,
-        local: Ii,
-        groups: vi,
-        winners: li.filter((ii => ii.won && !0 !== ii.left)),
-        winningGroup: ii.teams ? vi.find((ii => ii.won)) : void 0,
-        advanced: Zi(ii, li)
+        report: tt,
+        result: Yt(tt, Dt),
+        rows: Lt,
+        local: Dt,
+        groups: dt,
+        winners: Lt.filter((tt => tt.won && !0 !== tt.left)),
+        winningGroup: tt.teams ? dt.find((tt => tt.won)) : void 0,
+        advanced: Mt(tt, Lt)
       }
     }
 
-    function Gi(ii, ui) {
-      switch (ii.outcome) {
+    function Yt(tt, rt) {
+      switch (tt.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +470,108 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === ui ? "over" : ui.won ? "victory" : "defeat"
+          return null === rt ? "over" : rt.won ? "victory" : "defeat"
       }
     }
 
-    function Ii(ii) {
-      return ii.players.some((ii => null !== ii.place))
+    function Dt(tt) {
+      return tt.players.some((tt => null !== tt.place))
     }
 
-    function vi(ii) {
-      var ui;
-      return !0 === ii.left ? ii.index + 1 : null !== (ui = ii.place) && void 0 !== ui ? ui : ii.index + 1
+    function dt(tt) {
+      var rt;
+      return !0 === tt.left ? tt.index + 1 : null !== (rt = tt.place) && void 0 !== rt ? rt : tt.index + 1
     }
-    const Si = {
+    const xt = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Pi(ii, ui) {
-      var Ui, ei;
-      const Wi = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
-      return Wi ? Object.entries((0, Ri.l)(Wi)) : null !== (ei = ii.cosmetics) && void 0 !== ei ? ei : []
+    function nt(tt, rt) {
+      var Bt, kt;
+      const Nt = null === (Bt = rt[tt.id]) || void 0 === Bt ? void 0 : Bt.cosmetics;
+      return Nt ? Object.entries((0, St.n)(Nt)) : null !== (kt = tt.cosmetics) && void 0 !== kt ? kt : []
     }
 
-    function Di(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
-      return ei || (void 0 !== ii.cosmetics ? Object.fromEntries(ii.cosmetics) : void 0)
+    function Ut(tt, rt) {
+      var Bt;
+      const kt = null === (Bt = rt[tt.id]) || void 0 === Bt ? void 0 : Bt.cosmetics;
+      return kt || (void 0 !== tt.cosmetics ? Object.fromEntries(tt.cosmetics) : void 0)
     }
 
-    function Zi(ii, ui) {
-      return ii.advanced.map((ii => ({
-        ...ii,
-        columns: ii.columns.filter((ii => ui.some((ui => {
-          var Ui;
-          return 0 !== (null !== (Ui = ui.stats[ii.key]) && void 0 !== Ui ? Ui : 0)
+    function Mt(tt, rt) {
+      return tt.advanced.map((tt => ({
+        ...tt,
+        columns: tt.columns.filter((tt => rt.some((rt => {
+          var Bt;
+          return 0 !== (null !== (Bt = rt.stats[tt.key]) && void 0 !== Bt ? Bt : 0)
         }))))
-      }))).filter((ii => ii.columns.length > 0))
+      }))).filter((tt => tt.columns.length > 0))
     }
 
-    function Xi(ii) {
-      var ui;
-      const Ui = null === (ui = ii.winningGroup) || void 0 === ui ? void 0 : ui.rows;
-      return ii.groups.every((ii => 1 === ii.rows.length)) && 1 === (null === Ui || void 0 === Ui ? void 0 : Ui.length) && !0 !== Ui[0].left ? Ui[0] : void 0
+    function it(tt) {
+      var rt;
+      const Bt = null === (rt = tt.winningGroup) || void 0 === rt ? void 0 : rt.rows;
+      return tt.groups.every((tt => 1 === tt.rows.length)) && 1 === (null === Bt || void 0 === Bt ? void 0 : Bt.length) && !0 !== Bt[0].left ? Bt[0] : void 0
     }
-    const Qi = 3e3;
+    const Wt = 3e3;
 
-    function zi(ii) {
-      return "coop" !== ii.outcome
+    function ft(tt) {
+      return "coop" !== tt.outcome
     }
   },
-  10417: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      f: () => Ii
+  10414: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Yt,
+      h: () => Dt
     });
-    var ei = Ui(8154);
-    const Ri = "#35436e",
-      Wi = 3,
-      mi = "#35436e",
-      li = 4.5;
+    var kt = Bt(8120);
+    const St = "#35436e",
+      Nt = 3,
+      gt = "#35436e",
+      Lt = 4.5;
 
-    function Gi(ii) {
-      return vi(ii, Ri, Wi)
+    function Yt(tt) {
+      return dt(tt, St, Nt)
     }
 
-    function Ii(ii) {
-      return vi(ii, mi, li)
+    function Dt(tt) {
+      return dt(tt, gt, Lt)
     }
 
-    function vi(ii, ui, Ui) {
-      const Ri = Si((0, ei.e)(ui)),
-        Wi = ii => {
-          return ui = Si(ii), ei = Ri, (Math.max(ui, ei) + .05) / (Math.min(ui, ei) + .05) >= Ui;
-          var ui, ei
+    function dt(tt, rt, Bt) {
+      const St = xt((0, kt.c)(rt)),
+        Nt = tt => {
+          return rt = xt(tt), kt = St, (Math.max(rt, kt) + .05) / (Math.min(rt, kt) + .05) >= Bt;
+          var rt, kt
         },
-        mi = (0, ei.e)(ii);
-      if (Wi(mi)) return ii;
-      for (let li = 5; li < 100; li += 5) {
-        const ii = (0, ei.e)((0, ei.f)(mi.map((ii => ii + (255 - ii) * li / 100))));
-        if (Wi(ii)) return (0, ei.f)(ii)
+        gt = (0, kt.c)(tt);
+      if (Nt(gt)) return tt;
+      for (let Lt = 5; Lt < 100; Lt += 5) {
+        const tt = (0, kt.c)((0, kt.g)(gt.map((tt => tt + (255 - tt) * Lt / 100))));
+        if (Nt(tt)) return (0, kt.g)(tt)
       }
       return "#ffffff"
     }
 
-    function Si(ii) {
-      const [ui, Ui, ei] = ii.map((ii => {
-        const ui = ii / 255;
-        return ui <= .03928 ? ui / 12.92 : ((ui + .055) / 1.055) ** 2.4
+    function xt(tt) {
+      const [rt, Bt, kt] = tt.map((tt => {
+        const rt = tt / 255;
+        return rt <= .03928 ? rt / 12.92 : ((rt + .055) / 1.055) ** 2.4
       }));
-      return .2126 * ui + .7152 * Ui + .0722 * ei
+      return .2126 * rt + .7152 * Bt + .0722 * kt
     }
   },
-  10450: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi,
-      h: () => Wi
+  10447: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => gt,
+      e: () => Nt
     });
-    var ei = Ui(10435);
-    let Ri = {
+    var kt = Bt(10429);
+    let St = {
       open: async () => {
-        throw new Error(ei.c.viewerLoadFailed.text)
+        throw new Error(kt.c.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +579,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function Wi(ii) {
-      Ri = ii
+    function Nt(tt) {
+      St = tt
     }
 
-    function mi() {
-      return Ri
+    function gt() {
+      return St
     }
   },
-  10435: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      d: () => Ii,
-      h: () => vi,
-      j: () => Gi
+  10429: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      f: () => Dt,
+      h: () => dt,
+      i: () => Yt
     });
-    var ei = Ui(31);
-    const Ri = 1500,
-      Wi = 1e3,
-      mi = {
+    var kt = Bt(19);
+    const St = 1500,
+      Nt = 1e3,
+      gt = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      li = new Set(Object.values(mi).filter((ii => "Error" === ii.type)).map((ii => ii.text)));
+      Lt = new Set(Object.values(gt).filter((tt => "Error" === tt.type)).map((tt => tt.text)));
 
-    function Gi(ii) {
-      return ii instanceof Error && li.has(ii.message) ? ii.message : void 0
+    function Yt(tt) {
+      return tt instanceof Error && Lt.has(tt.message) ? tt.message : void 0
     }
 
-    function Ii(ii) {
-      ei.h.dS("hideBottomMessage", ii.text)
+    function Dt(tt) {
+      kt.g.Fx("hideBottomMessage", tt.text)
     }
 
-    function vi(ii) {
-      var ui;
-      const Ui = null !== (ui = ii.timeoutMs) && void 0 !== ui ? ui : "Error" === ii.type ? Ri : Wi;
-      ei.h.dS("showBottomMessage", {
-        message: ii.text,
-        timeoutLength: Ui,
-        type: ii.type
+    function dt(tt) {
+      var rt;
+      const Bt = null !== (rt = tt.timeoutMs) && void 0 !== rt ? rt : "Error" === tt.type ? St : Nt;
+      kt.g.Fx("showBottomMessage", {
+        message: tt.text,
+        timeoutLength: Bt,
+        type: tt.type
       })
     }
   },
-  8154: (ii, ui, Ui) => {
-    function ei(ii) {
-      return `#${[0,1,2].map((ui=>Math.round(Math.min(255,Math.max(0,ii[ui]))).toString(16).padStart(2,"0"))).join("")}`
+  8120: (tt, rt, Bt) => {
+    function kt(tt) {
+      return `#${[0,1,2].map((rt=>Math.round(Math.min(255,Math.max(0,tt[rt]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Ri(ii) {
-      return [parseInt(ii.slice(1, 3), 16), parseInt(ii.slice(3, 5), 16), parseInt(ii.slice(5, 7), 16)]
+    function St(tt) {
+      return [parseInt(tt.slice(1, 3), 16), parseInt(tt.slice(3, 5), 16), parseInt(tt.slice(5, 7), 16)]
     }
-    Ui.d(ui, {
-      e: () => Ri,
-      f: () => ei
+    Bt.d(rt, {
+      c: () => St,
+      g: () => kt
     })
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

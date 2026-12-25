@@ -1,130 +1,130 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  44072: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      reportLowDroppedToClassic: () => Di,
-      reportShaderPackCouldntRun: () => Si,
-      reportShaderPackFailedInGame: () => Pi,
-      reportShaderPackSession: () => Zi
+  44130: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      reportLowDroppedToClassic: () => Ut,
+      reportShaderPackCouldntRun: () => xt,
+      reportShaderPackFailedInGame: () => nt,
+      reportShaderPackSession: () => Mt
     });
-    var ei = Ui(433),
-      Ri = Ui(910),
-      Wi = Ui(1982),
-      mi = Ui(2396),
-      li = Ui(1996),
-      Gi = Ui(42208),
-      Ii = Ui(1198),
-      vi = Ui(42198);
+    var kt = Bt(459),
+      St = Bt(928),
+      Nt = Bt(1951),
+      gt = Bt(2362),
+      Lt = Bt(1960),
+      Yt = Bt(42292),
+      Dt = Bt(1187),
+      dt = Bt(42281);
 
-    function Si(ii) {
-      (0, mi.reportClientError)("matchmake_failed", ii, ei.i[ei.i.SHADER_PACK])
+    function xt(tt) {
+      (0, gt.reportClientError)("matchmake_failed", tt, kt.n[kt.n.SHADER_PACK])
     }
 
-    function Pi() {
-      Si("shaderPack:failedToCompile"), vi.shaderPackPage.loadActivePreset().then((async ii => {
-        if (null !== ii && void 0 !== ii && ii.presetCopy) {
+    function nt() {
+      xt("shaderPack:failedToCompile"), dt.shaderPackPage.loadActivePreset().then((async tt => {
+        if (null !== tt && void 0 !== tt && tt.presetCopy) {
           const {
-            turnOffFailedPreset: ui
-          } = await Ui.e(200).then((() => Ui(10646)));
-          await ui(ii.presetCopy)
-        } else if (null !== ii && void 0 !== ii && ii.fromTestArm) {
+            turnOffFailedPreset: rt
+          } = await Bt.e(200).then((() => Bt(10649)));
+          await rt(tt.presetCopy)
+        } else if (null !== tt && void 0 !== tt && tt.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: ii
-          } = await Promise.resolve().then((() => Ui(6167)));
-          ii()
+            noteShaderPackPresetV2LowFailed: tt
+          } = await Promise.resolve().then((() => Bt(6027)));
+          tt()
         }
-      })).catch((ii => {
-        console.error("Failed to turn off the shader pack preset", ii)
+      })).catch((tt => {
+        console.error("Failed to turn off the shader pack preset", tt)
       }))
     }
 
-    function Di() {
-      Si("shaderPack:lowDroppedToClassic"), vi.shaderPackPage.loadActivePreset().then((async ii => {
-        if (null !== ii && void 0 !== ii && ii.presetCopy) {
+    function Ut() {
+      xt("shaderPack:lowDroppedToClassic"), dt.shaderPackPage.loadActivePreset().then((async tt => {
+        if (null !== tt && void 0 !== tt && tt.presetCopy) {
           const {
-            turnOffFailedPreset: ui
-          } = await Ui.e(200).then((() => Ui(10646)));
-          await ui(ii.presetCopy)
-        } else if (null !== ii && void 0 !== ii && ii.fromTestArm) {
+            turnOffFailedPreset: rt
+          } = await Bt.e(200).then((() => Bt(10649)));
+          await rt(tt.presetCopy)
+        } else if (null !== tt && void 0 !== tt && tt.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: ii
-          } = await Promise.resolve().then((() => Ui(6167)));
-          ii()
+            noteShaderPackPresetV2LowDroppedOnGl: tt
+          } = await Promise.resolve().then((() => Bt(6027)));
+          tt()
         }
-      })).catch((ii => {
-        console.error("Failed to turn off the Low WebGL2 dropped", ii)
+      })).catch((tt => {
+        console.error("Failed to turn off the Low WebGL2 dropped", tt)
       }))
     }
-    async function Zi(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = await vi.shaderPackPage.preload()) || void 0 === Ui ? void 0 : Ui.listing,
-        mi = (0, Gi.b)();
-      ei && null !== mi && await li.d.reportShaderPackSession(ii, {
-        packId: ei.packId,
-        sourceHash: ei.sourceHash,
-        game: (0, Wi.c)(ui, Ri.L, "other"),
-        playSessionId: mi,
-        visitSessionId: (0, Ii.getVisitSessionId)()
+    async function Mt(tt, rt) {
+      var Bt;
+      const kt = null === (Bt = await dt.shaderPackPage.preload()) || void 0 === Bt ? void 0 : Bt.listing,
+        gt = (0, Yt.c)();
+      kt && null !== gt && await Lt.e.reportShaderPackSession(tt, {
+        packId: kt.packId,
+        sourceHash: kt.sourceHash,
+        game: (0, Nt.f)(rt, St.D, "other"),
+        playSessionId: gt,
+        visitSessionId: (0, Dt.getVisitSessionId)()
       })
     }
   },
-  42208: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi,
-      e: () => vi,
-      i: () => Di,
-      l: () => Si
+  42292: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => nt,
+      f: () => dt,
+      g: () => Ut,
+      k: () => xt
     });
-    var ei = Ui(171),
-      Ri = Ui(1125),
-      Wi = Ui(1200),
-      mi = Ui(45);
-    const li = {
+    var kt = Bt(155),
+      St = Bt(1108),
+      Nt = Bt(1196),
+      gt = Bt(31);
+    const Lt = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Gi = "playSessionGameNameWithVariation",
-      Ii = "wasMatchmakePlayer";
+      Yt = "playSessionGameNameWithVariation",
+      Dt = "wasMatchmakePlayer";
 
-    function vi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mi.l;
-      (0, Wi.i)(ii, li)
+    function dt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m;
+      (0, Nt.g)(tt, Lt)
     }
 
-    function Si() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mi.l).setItem(Ii, !0)
+    function xt() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m).setItem(Dt, !0)
     }
 
-    function Pi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mi.l;
-      return (0, Wi.e)(ii, li)
+    function nt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m;
+      return (0, Nt.d)(tt, Lt)
     }
 
-    function Di(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mi.l;
-      const Ui = (0, Wi.e)(ui, li),
-        vi = function(ii) {
-          const ui = ii.getItem(Gi);
-          return "string" !== typeof ui ? null : ui
-        }(ui),
-        Si = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mi.l).getItem(Ii)
-        }(ui);
-      let Pi;
-      return Pi = null !== Ui && null !== vi && (0, Wi.h)(ui, li) && function(ii, ui, Ui) {
-          const Ri = (0, ei.Lb)(ii),
-            Wi = (0, ei.Lb)(ui),
-            mi = (0, ei.Fb)(ii),
-            li = (0, ei.Fb)(ui);
-          return !(Ri !== Wi || !Ui) || Ri === Wi && mi === li
-        }(vi, ii, Si) ? Ui : (0, Ri.d)(), (0, Wi.j)(ui, li, Pi), ui.setItem(Gi, ii),
+    function Ut(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gt.m;
+      const Bt = (0, Nt.d)(rt, Lt),
+        dt = function(tt) {
+          const rt = tt.getItem(Yt);
+          return "string" !== typeof rt ? null : rt
+        }(rt),
+        xt = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m).getItem(Dt)
+        }(rt);
+      let nt;
+      return nt = null !== Bt && null !== dt && (0, Nt.f)(rt, Lt) && function(tt, rt, Bt) {
+          const St = (0, kt.Ab)(tt),
+            Nt = (0, kt.Ab)(rt),
+            gt = (0, kt.ub)(tt),
+            Lt = (0, kt.ub)(rt);
+          return !(St !== Nt || !Bt) || St === Nt && gt === Lt
+        }(dt, tt, xt) ? Bt : (0, St.e)(), (0, Nt.j)(rt, Lt, nt), rt.setItem(Yt, tt),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mi.l).removeItem(Ii)
-        }(ui), Pi
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m).removeItem(Dt)
+        }(rt), nt
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

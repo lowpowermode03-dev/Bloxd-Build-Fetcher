@@ -1,472 +1,472 @@
 export const id = 370;
 export const ids = [369, 370];
 export const modules = {
-  55178: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      _DDSTextureLoader: () => Wi
+  55032: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      _DDSTextureLoader: () => Nt
     });
-    var ei = Ui(43405),
-      Ri = Ui(55161);
-    class Wi {
+    var kt = Bt(43495),
+      St = Bt(55019);
+    class Nt {
       constructor() {
         this.supportCascades = !0
       }
-      loadCubeData(ii, ui, Ui, Wi) {
-        const mi = ui.FX();
-        let li, Gi = !1,
-          Ii = 1e3;
-        if (Array.isArray(ii))
-          for (let ei = 0; ei < ii.length; ei++) {
-            const Ui = ii[ei];
-            li = Ri.DDSTools.GetDDSInfo(Ui), ui.width = li.width, ui.height = li.height, Gi = (li.isRGB || li.isLuminance || li.mipmapCount > 1) && ui.generateMipMaps, mi._unpackFlipY(li.isCompressed), Ri.DDSTools.UploadDDSLevels(mi, ui, Ui, li, Gi, 6, -1, ei), li.isFourCC || 1 !== li.mipmapCount ? Ii = li.mipmapCount - 1 : mi.generateMipMapsForCubemap(ui)
+      loadCubeData(tt, rt, Bt, Nt) {
+        const gt = rt.eW();
+        let Lt, Yt = !1,
+          Dt = 1e3;
+        if (Array.isArray(tt))
+          for (let kt = 0; kt < tt.length; kt++) {
+            const Bt = tt[kt];
+            Lt = St.DDSTools.GetDDSInfo(Bt), rt.width = Lt.width, rt.height = Lt.height, Yt = (Lt.isRGB || Lt.isLuminance || Lt.mipmapCount > 1) && rt.generateMipMaps, gt._unpackFlipY(Lt.isCompressed), St.DDSTools.UploadDDSLevels(gt, rt, Bt, Lt, Yt, 6, -1, kt), Lt.isFourCC || 1 !== Lt.mipmapCount ? Dt = Lt.mipmapCount - 1 : gt.generateMipMapsForCubemap(rt)
           } else {
-            const Wi = ii;
-            li = Ri.DDSTools.GetDDSInfo(Wi), ui.width = li.width, ui.height = li.height, Ui && (li.sphericalPolynomial = new ei.g), Gi = (li.isRGB || li.isLuminance || li.mipmapCount > 1) && ui.generateMipMaps, mi._unpackFlipY(li.isCompressed), Ri.DDSTools.UploadDDSLevels(mi, ui, Wi, li, Gi, 6), li.isFourCC || 1 !== li.mipmapCount ? Ii = li.mipmapCount - 1 : mi.generateMipMapsForCubemap(ui, !1)
+            const Nt = tt;
+            Lt = St.DDSTools.GetDDSInfo(Nt), rt.width = Lt.width, rt.height = Lt.height, Bt && (Lt.sphericalPolynomial = new kt.h), Yt = (Lt.isRGB || Lt.isLuminance || Lt.mipmapCount > 1) && rt.generateMipMaps, gt._unpackFlipY(Lt.isCompressed), St.DDSTools.UploadDDSLevels(gt, rt, Nt, Lt, Yt, 6), Lt.isFourCC || 1 !== Lt.mipmapCount ? Dt = Lt.mipmapCount - 1 : gt.generateMipMapsForCubemap(rt, !1)
           }
-        mi._setCubeMapTextureParams(ui, Gi, Ii), ui.isReady = !0, ui.onLoadedObservable.notifyObservers(ui), ui.onLoadedObservable.clear(), Wi && Wi({
+        gt._setCubeMapTextureParams(rt, Yt, Dt), rt.isReady = !0, rt.onLoadedObservable.notifyObservers(rt), rt.onLoadedObservable.clear(), Nt && Nt({
           isDDS: !0,
-          width: ui.width,
-          info: li,
-          data: ii,
-          texture: ui
+          width: rt.width,
+          info: Lt,
+          data: tt,
+          texture: rt
         })
       }
-      loadData(ii, ui, Ui) {
-        const ei = Ri.DDSTools.GetDDSInfo(ii),
-          Wi = (ei.isRGB || ei.isLuminance || ei.mipmapCount > 1) && ui.generateMipMaps && Math.max(ei.width, ei.height) >> ei.mipmapCount - 1 === 1;
-        Ui(ei.width, ei.height, Wi, ei.isFourCC, (() => {
-          Ri.DDSTools.UploadDDSLevels(ui.FX(), ui, ii, ei, Wi, 1)
+      loadData(tt, rt, Bt) {
+        const kt = St.DDSTools.GetDDSInfo(tt),
+          Nt = (kt.isRGB || kt.isLuminance || kt.mipmapCount > 1) && rt.generateMipMaps && Math.max(kt.width, kt.height) >> kt.mipmapCount - 1 === 1;
+        Bt(kt.width, kt.height, Nt, kt.isFourCC, (() => {
+          St.DDSTools.UploadDDSLevels(rt.eW(), rt, tt, kt, Nt, 1)
         }))
       }
     }
   },
-  55166: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ii
+  55022: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Dt
     });
-    var ei = Ui(43414),
-      Ri = Ui(43429),
-      Wi = Ui(43405),
-      mi = Ui(43423),
-      li = Ui(43489);
-    class Gi {
-      constructor(ii, ui, Ui, ei) {
-        this.name = ii, this.worldAxisForNormal = ui, this.worldAxisForFileX = Ui, this.worldAxisForFileY = ei
+    var kt = Bt(43504),
+      St = Bt(43519),
+      Nt = Bt(43495),
+      gt = Bt(43508),
+      Lt = Bt(43572);
+    class Yt {
+      constructor(tt, rt, Bt, kt) {
+        this.name = tt, this.worldAxisForNormal = rt, this.worldAxisForFileX = Bt, this.worldAxisForFileY = kt
       }
     }
-    class Ii {
-      static _NearestPow2Floor(ii) {
-        return ii <= 1 ? 1 : 1 << Math.floor(Math.log2(ii))
+    class Dt {
+      static _NearestPow2Floor(tt) {
+        return tt <= 1 ? 1 : 1 << Math.floor(Math.log2(tt))
       }
-      static ConvertCubeMapTextureToSphericalPolynomial(ii) {
-        if (!ii.isCube) return null;
-        ii.aui()?.FX().flushFramebuffer();
-        const ui = ii.getSize().width,
-          Ui = ii._sphericalPolynomialTargetSize,
-          ei = Ui > 0 ? this._NearestPow2Floor(Ui) : 0,
-          Ri = !ii.noMipmap && !0 === ii._texture?.generateMipMaps,
-          Wi = ei > 0 && ei < ui && Ri,
-          mi = Wi ? Math.max(0, Math.round(Math.log2(ui / ei))) : 0,
-          li = Wi ? Math.max(1, Math.floor(ui / Math.pow(2, mi))) : ui,
-          Gi = ii.readPixels(0, mi, void 0, !1),
-          Ii = ii.readPixels(1, mi, void 0, !1);
-        let vi, Si;
-        ii.isRenderTarget ? (vi = ii.readPixels(3, mi, void 0, !1), Si = ii.readPixels(2, mi, void 0, !1)) : (vi = ii.readPixels(2, mi, void 0, !1), Si = ii.readPixels(3, mi, void 0, !1));
-        const Pi = ii.readPixels(4, mi, void 0, !1),
-          Di = ii.readPixels(5, mi, void 0, !1),
-          Zi = ii.gammaSpace,
-          Xi = ei > 0 && ei < ui && !Wi;
-        return new Promise((ii => {
-          Promise.all([Ii, Gi, vi, Si, Pi, Di]).then((Ui => {
-            let [Ri, Wi, mi, Gi, Ii, vi] = Ui, Si = li;
-            if (Xi) {
-              const ii = 4;
-              Ri = this._DownsampleFace(Ri, ui, ei, ii), Wi = this._DownsampleFace(Wi, ui, ei, ii), mi = this._DownsampleFace(mi, ui, ei, ii), Gi = this._DownsampleFace(Gi, ui, ei, ii), Ii = this._DownsampleFace(Ii, ui, ei, ii), vi = this._DownsampleFace(vi, ui, ei, ii), Si = ei
+      static ConvertCubeMapTextureToSphericalPolynomial(tt) {
+        if (!tt.isCube) return null;
+        tt.ert()?.eW().flushFramebuffer();
+        const rt = tt.getSize().width,
+          Bt = tt._sphericalPolynomialTargetSize,
+          kt = Bt > 0 ? this._NearestPow2Floor(Bt) : 0,
+          St = !tt.noMipmap && !0 === tt._texture?.generateMipMaps,
+          Nt = kt > 0 && kt < rt && St,
+          gt = Nt ? Math.max(0, Math.round(Math.log2(rt / kt))) : 0,
+          Lt = Nt ? Math.max(1, Math.floor(rt / Math.pow(2, gt))) : rt,
+          Yt = tt.readPixels(0, gt, void 0, !1),
+          Dt = tt.readPixels(1, gt, void 0, !1);
+        let dt, xt;
+        tt.isRenderTarget ? (dt = tt.readPixels(3, gt, void 0, !1), xt = tt.readPixels(2, gt, void 0, !1)) : (dt = tt.readPixels(2, gt, void 0, !1), xt = tt.readPixels(3, gt, void 0, !1));
+        const nt = tt.readPixels(4, gt, void 0, !1),
+          Ut = tt.readPixels(5, gt, void 0, !1),
+          Mt = tt.gammaSpace,
+          it = kt > 0 && kt < rt && !Nt;
+        return new Promise((tt => {
+          Promise.all([Dt, Yt, dt, xt, nt, Ut]).then((Bt => {
+            let [St, Nt, gt, Yt, Dt, dt] = Bt, xt = Lt;
+            if (it) {
+              const tt = 4;
+              St = this._DownsampleFace(St, rt, kt, tt), Nt = this._DownsampleFace(Nt, rt, kt, tt), gt = this._DownsampleFace(gt, rt, kt, tt), Yt = this._DownsampleFace(Yt, rt, kt, tt), Dt = this._DownsampleFace(Dt, rt, kt, tt), dt = this._DownsampleFace(dt, rt, kt, tt), xt = kt
             }
-            const Pi = {
-              size: Si,
-              right: Wi,
-              left: Ri,
-              up: mi,
-              down: Gi,
-              front: Ii,
-              back: vi,
+            const nt = {
+              size: xt,
+              right: Nt,
+              left: St,
+              up: gt,
+              down: Yt,
+              front: Dt,
+              back: dt,
               format: 5,
-              type: Ri instanceof Float32Array ? 1 : 0,
-              gammaSpace: Zi
+              type: St instanceof Float32Array ? 1 : 0,
+              gammaSpace: Mt
             };
-            ii(this.ConvertCubeMapToSphericalPolynomial(Pi))
+            tt(this.ConvertCubeMapToSphericalPolynomial(nt))
           }))
         }))
       }
-      static _AreaElement(ii, ui) {
-        return Math.atan2(ii * ui, Math.sqrt(ii * ii + ui * ui + 1))
+      static _AreaElement(tt, rt) {
+        return Math.atan2(tt * rt, Math.sqrt(tt * tt + rt * rt + 1))
       }
-      static _DownsampleFace(ii, ui, Ui, ei) {
-        const Ri = ii instanceof Float32Array ? ii : Float32Array.from(ii),
-          Wi = Ui * Ui * ei,
-          mi = new Float32Array(Wi),
-          li = ui / Ui,
-          Gi = 1 / (li * li);
-        for (let vi = 0; vi < Ui; vi++) {
-          const ii = Math.floor(vi * li),
-            Wi = Math.floor((vi + 1) * li);
-          for (let Ii = 0; Ii < Ui; Ii++) {
-            const Si = Math.floor(Ii * li),
-              Pi = Math.floor((Ii + 1) * li),
-              Di = (vi * Ui + Ii) * ei;
-            for (let Ui = 0; Ui < ei; Ui++) {
-              let li = 0;
-              for (let mi = ii; mi < Wi; mi++)
-                for (let ii = Si; ii < Pi; ii++) li += Ri[(mi * ui + ii) * ei + Ui];
-              mi[Di + Ui] = li * Gi
+      static _DownsampleFace(tt, rt, Bt, kt) {
+        const St = tt instanceof Float32Array ? tt : Float32Array.from(tt),
+          Nt = Bt * Bt * kt,
+          gt = new Float32Array(Nt),
+          Lt = rt / Bt,
+          Yt = 1 / (Lt * Lt);
+        for (let dt = 0; dt < Bt; dt++) {
+          const tt = Math.floor(dt * Lt),
+            Nt = Math.floor((dt + 1) * Lt);
+          for (let Dt = 0; Dt < Bt; Dt++) {
+            const xt = Math.floor(Dt * Lt),
+              nt = Math.floor((Dt + 1) * Lt),
+              Ut = (dt * Bt + Dt) * kt;
+            for (let Bt = 0; Bt < kt; Bt++) {
+              let Lt = 0;
+              for (let gt = tt; gt < Nt; gt++)
+                for (let tt = xt; tt < nt; tt++) Lt += St[(gt * rt + tt) * kt + Bt];
+              gt[Ut + Bt] = Lt * Yt
             }
           }
         }
-        if (ii instanceof Float32Array) return mi;
-        const Ii = new(0, ii.constructor)(Wi);
-        for (let vi = 0; vi < Wi; vi++) Ii[vi] = mi[vi] + .5 | 0;
-        return Ii
+        if (tt instanceof Float32Array) return gt;
+        const Dt = new(0, tt.constructor)(Nt);
+        for (let dt = 0; dt < Nt; dt++) Dt[dt] = gt[dt] + .5 | 0;
+        return Dt
       }
-      static ConvertCubeMapToSphericalPolynomial(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Ui = ui > 0 ? this._NearestPow2Floor(ui) : 0;
-        if (Ui > 0 && ii.size > Ui) {
-          const ui = 5 === ii.format ? 4 : 3,
-            ei = ["right", "left", "up", "down", "front", "back"],
-            Ri = {};
-          for (const Wi of ei) Ri[Wi] = this._DownsampleFace(ii[Wi], ii.size, Ui, ui);
-          ii = {
-            ...ii,
-            ...Ri,
-            size: Ui
+      static ConvertCubeMapToSphericalPolynomial(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Bt = rt > 0 ? this._NearestPow2Floor(rt) : 0;
+        if (Bt > 0 && tt.size > Bt) {
+          const rt = 5 === tt.format ? 4 : 3,
+            kt = ["right", "left", "up", "down", "front", "back"],
+            St = {};
+          for (const Nt of kt) St[Nt] = this._DownsampleFace(tt[Nt], tt.size, Bt, rt);
+          tt = {
+            ...tt,
+            ...St,
+            size: Bt
           }
         }
-        const ei = new Wi.e;
-        let Gi = 0;
-        const Ii = 2 / ii.size,
-          vi = Ii,
-          Si = .5 * Ii,
-          Pi = Si - 1;
-        for (let Wi = 0; Wi < 6; Wi++) {
-          const ui = this._FileFaces[Wi],
-            Ui = ii[ui.name];
-          let Di = Pi;
-          const Zi = 5 === ii.format ? 4 : 3;
-          for (let Wi = 0; Wi < ii.size; Wi++) {
-            let Xi = Pi;
-            for (let vi = 0; vi < ii.size; vi++) {
-              const Pi = ui.worldAxisForFileX.scale(Xi).add(ui.worldAxisForFileY.scale(Di)).add(ui.worldAxisForNormal);
-              Pi.normalize();
-              const Qi = this._AreaElement(Xi - Si, Di - Si) - this._AreaElement(Xi - Si, Di + Si) - this._AreaElement(Xi + Si, Di - Si) + this._AreaElement(Xi + Si, Di + Si);
-              let zi = Ui[Wi * ii.size * Zi + vi * Zi + 0],
-                Yi = Ui[Wi * ii.size * Zi + vi * Zi + 1],
-                di = Ui[Wi * ii.size * Zi + vi * Zi + 2];
-              isNaN(zi) && (zi = 0), isNaN(Yi) && (Yi = 0), isNaN(di) && (di = 0), 0 === ii.type && (zi /= 255, Yi /= 255, di /= 255), ii.gammaSpace && (zi = Math.pow((0, Ri.d)(zi), mi.i), Yi = Math.pow((0, Ri.d)(Yi), mi.i), di = Math.pow((0, Ri.d)(di), mi.i));
-              const si = this.MAX_HDRI_VALUE;
+        const kt = new Nt.d;
+        let Yt = 0;
+        const Dt = 2 / tt.size,
+          dt = Dt,
+          xt = .5 * Dt,
+          nt = xt - 1;
+        for (let Nt = 0; Nt < 6; Nt++) {
+          const rt = this._FileFaces[Nt],
+            Bt = tt[rt.name];
+          let Ut = nt;
+          const Mt = 5 === tt.format ? 4 : 3;
+          for (let Nt = 0; Nt < tt.size; Nt++) {
+            let it = nt;
+            for (let dt = 0; dt < tt.size; dt++) {
+              const nt = rt.worldAxisForFileX.scale(it).add(rt.worldAxisForFileY.scale(Ut)).add(rt.worldAxisForNormal);
+              nt.normalize();
+              const Wt = this._AreaElement(it - xt, Ut - xt) - this._AreaElement(it - xt, Ut + xt) - this._AreaElement(it + xt, Ut - xt) + this._AreaElement(it + xt, Ut + xt);
+              let ft = Bt[Nt * tt.size * Mt + dt * Mt + 0],
+                Kt = Bt[Nt * tt.size * Mt + dt * Mt + 1],
+                Zt = Bt[Nt * tt.size * Mt + dt * Mt + 2];
+              isNaN(ft) && (ft = 0), isNaN(Kt) && (Kt = 0), isNaN(Zt) && (Zt = 0), 0 === tt.type && (ft /= 255, Kt /= 255, Zt /= 255), tt.gammaSpace && (ft = Math.pow((0, St.e)(ft), gt.g), Kt = Math.pow((0, St.e)(Kt), gt.g), Zt = Math.pow((0, St.e)(Zt), gt.g));
+              const Xt = this.MAX_HDRI_VALUE;
               if (this.PRESERVE_CLAMPED_COLORS) {
-                const ii = Math.max(zi, Yi, di);
-                if (ii > si) {
-                  const ui = si / ii;
-                  zi *= ui, Yi *= ui, di *= ui
+                const tt = Math.max(ft, Kt, Zt);
+                if (tt > Xt) {
+                  const rt = Xt / tt;
+                  ft *= rt, Kt *= rt, Zt *= rt
                 }
-              } else zi = (0, Ri.d)(zi, 0, si), Yi = (0, Ri.d)(Yi, 0, si), di = (0, Ri.d)(di, 0, si);
-              const Oi = new li.b(zi, Yi, di);
-              ei.addLight(Pi, Oi, Qi), Gi += Qi, Xi += Ii
+              } else ft = (0, St.e)(ft, 0, Xt), Kt = (0, St.e)(Kt, 0, Xt), Zt = (0, St.e)(Zt, 0, Xt);
+              const Qt = new Lt.c(ft, Kt, Zt);
+              kt.addLight(nt, Qt, Wt), Yt += Wt, it += Dt
             }
-            Di += vi
+            Ut += dt
           }
         }
-        const Di = 6 * (4 * Math.PI) / 6 / Gi;
-        return ei.scaleInPlace(Di), ei.convertIncidentRadianceToIrradiance(), ei.convertIrradianceToLambertianRadiance(), Wi.g.FromHarmonics(ei)
+        const Ut = 6 * (4 * Math.PI) / 6 / Yt;
+        return kt.scaleInPlace(Ut), kt.convertIncidentRadianceToIrradiance(), kt.convertIrradianceToLambertianRadiance(), Nt.h.FromHarmonics(kt)
       }
     }
-    Ii._FileFaces = [new Gi("right", new ei.p(1, 0, 0), new ei.p(0, 0, -1), new ei.p(0, -1, 0)), new Gi("left", new ei.p(-1, 0, 0), new ei.p(0, 0, 1), new ei.p(0, -1, 0)), new Gi("up", new ei.p(0, 1, 0), new ei.p(1, 0, 0), new ei.p(0, 0, 1)), new Gi("down", new ei.p(0, -1, 0), new ei.p(1, 0, 0), new ei.p(0, 0, -1)), new Gi("front", new ei.p(0, 0, 1), new ei.p(1, 0, 0), new ei.p(0, -1, 0)), new Gi("back", new ei.p(0, 0, -1), new ei.p(-1, 0, 0), new ei.p(0, -1, 0))], Ii.MAX_HDRI_VALUE = 4096, Ii.PRESERVE_CLAMPED_COLORS = !1
+    Dt._FileFaces = [new Yt("right", new kt.o(1, 0, 0), new kt.o(0, 0, -1), new kt.o(0, -1, 0)), new Yt("left", new kt.o(-1, 0, 0), new kt.o(0, 0, 1), new kt.o(0, -1, 0)), new Yt("up", new kt.o(0, 1, 0), new kt.o(1, 0, 0), new kt.o(0, 0, 1)), new Yt("down", new kt.o(0, -1, 0), new kt.o(1, 0, 0), new kt.o(0, 0, -1)), new Yt("front", new kt.o(0, 0, 1), new kt.o(1, 0, 0), new kt.o(0, -1, 0)), new Yt("back", new kt.o(0, 0, -1), new kt.o(-1, 0, 0), new kt.o(0, -1, 0))], Dt.MAX_HDRI_VALUE = 4096, Dt.PRESERVE_CLAMPED_COLORS = !1
   },
-  55161: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      DDSTools: () => Zi
+  55019: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      DDSTools: () => Mt
     });
-    var ei = Ui(43429),
-      Ri = Ui(43288),
-      Wi = Ui(55166),
-      mi = Ui(43527);
-    const li = 131072,
-      Gi = 131072;
+    var kt = Bt(43519),
+      St = Bt(43394),
+      Nt = Bt(55022),
+      gt = Bt(43603);
+    const Lt = 131072,
+      Yt = 131072;
 
-    function Ii(ii) {
-      return ii.charCodeAt(0) + (ii.charCodeAt(1) << 8) + (ii.charCodeAt(2) << 16) + (ii.charCodeAt(3) << 24)
+    function Dt(tt) {
+      return tt.charCodeAt(0) + (tt.charCodeAt(1) << 8) + (tt.charCodeAt(2) << 16) + (tt.charCodeAt(3) << 24)
     }
-    const vi = Ii("DXT1"),
-      Si = Ii("DXT3"),
-      Pi = Ii("DXT5"),
-      Di = Ii("DX10");
-    class Zi {
-      static GetDDSInfo(ii) {
-        const ui = new Int32Array(ii.buffer, ii.byteOffset, 31),
-          Ui = new Int32Array(ii.buffer, ii.byteOffset, 35);
-        let ei = 1;
-        ui[2] & li && (ei = Math.max(1, ui[7]));
-        const Ri = ui[21],
-          Wi = Ri === Di ? Ui[32] : 0;
-        let mi = 0;
-        switch (Ri) {
+    const dt = Dt("DXT1"),
+      xt = Dt("DXT3"),
+      nt = Dt("DXT5"),
+      Ut = Dt("DX10");
+    class Mt {
+      static GetDDSInfo(tt) {
+        const rt = new Int32Array(tt.buffer, tt.byteOffset, 31),
+          Bt = new Int32Array(tt.buffer, tt.byteOffset, 35);
+        let kt = 1;
+        rt[2] & Lt && (kt = Math.max(1, rt[7]));
+        const St = rt[21],
+          Nt = St === Ut ? Bt[32] : 0;
+        let gt = 0;
+        switch (St) {
           case 113:
-            mi = 2;
+            gt = 2;
             break;
           case 116:
-            mi = 1;
+            gt = 1;
             break;
-          case Di:
-            if (10 === Wi) {
-              mi = 2;
+          case Ut:
+            if (10 === Nt) {
+              gt = 2;
               break
             }
-            if (2 === Wi) {
-              mi = 1;
+            if (2 === Nt) {
+              gt = 1;
               break
             }
         }
         return {
-          width: ui[4],
-          height: ui[3],
-          mipmapCount: ei,
-          isFourCC: 4 === (4 & ui[20]),
-          isRGB: 64 === (64 & ui[20]),
-          isLuminance: (ui[20] & Gi) === Gi,
-          isCube: 512 === (512 & ui[28]),
-          isCompressed: Ri === vi || Ri === Si || Ri === Pi,
-          dxgiFormat: Wi,
-          textureType: mi
+          width: rt[4],
+          height: rt[3],
+          mipmapCount: kt,
+          isFourCC: 4 === (4 & rt[20]),
+          isRGB: 64 === (64 & rt[20]),
+          isLuminance: (rt[20] & Yt) === Yt,
+          isCube: 512 === (512 & rt[28]),
+          isCompressed: St === dt || St === xt || St === nt,
+          dxgiFormat: Nt,
+          textureType: gt
         }
       }
-      static _GetHalfFloatAsFloatRGBAArrayBuffer(ii, ui, Ui, ei, Ri, Wi) {
-        const li = new Float32Array(ei),
-          Gi = new Uint16Array(Ri, Ui);
-        let Ii = 0;
-        for (let vi = 0; vi < ui; vi++)
-          for (let ui = 0; ui < ii; ui++) {
-            const Ui = 4 * (ui + vi * ii);
-            li[Ii] = (0, mi.d)(Gi[Ui]), li[Ii + 1] = (0, mi.d)(Gi[Ui + 1]), li[Ii + 2] = (0, mi.d)(Gi[Ui + 2]), Zi.StoreLODInAlphaChannel ? li[Ii + 3] = Wi : li[Ii + 3] = (0, mi.d)(Gi[Ui + 3]), Ii += 4
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(tt, rt, Bt, kt, St, Nt) {
+        const Lt = new Float32Array(kt),
+          Yt = new Uint16Array(St, Bt);
+        let Dt = 0;
+        for (let dt = 0; dt < rt; dt++)
+          for (let rt = 0; rt < tt; rt++) {
+            const Bt = 4 * (rt + dt * tt);
+            Lt[Dt] = (0, gt.b)(Yt[Bt]), Lt[Dt + 1] = (0, gt.b)(Yt[Bt + 1]), Lt[Dt + 2] = (0, gt.b)(Yt[Bt + 2]), Mt.StoreLODInAlphaChannel ? Lt[Dt + 3] = Nt : Lt[Dt + 3] = (0, gt.b)(Yt[Bt + 3]), Dt += 4
           }
-        return li
+        return Lt
       }
-      static _GetHalfFloatRGBAArrayBuffer(ii, ui, Ui, ei, Ri, Wi) {
-        if (Zi.StoreLODInAlphaChannel) {
-          const li = new Uint16Array(ei),
-            Gi = new Uint16Array(Ri, Ui);
-          let Ii = 0;
-          for (let Ui = 0; Ui < ui; Ui++)
-            for (let ui = 0; ui < ii; ui++) {
-              const ei = 4 * (ui + Ui * ii);
-              li[Ii] = Gi[ei], li[Ii + 1] = Gi[ei + 1], li[Ii + 2] = Gi[ei + 2], li[Ii + 3] = (0, mi.f)(Wi), Ii += 4
+      static _GetHalfFloatRGBAArrayBuffer(tt, rt, Bt, kt, St, Nt) {
+        if (Mt.StoreLODInAlphaChannel) {
+          const Lt = new Uint16Array(kt),
+            Yt = new Uint16Array(St, Bt);
+          let Dt = 0;
+          for (let Bt = 0; Bt < rt; Bt++)
+            for (let rt = 0; rt < tt; rt++) {
+              const kt = 4 * (rt + Bt * tt);
+              Lt[Dt] = Yt[kt], Lt[Dt + 1] = Yt[kt + 1], Lt[Dt + 2] = Yt[kt + 2], Lt[Dt + 3] = (0, gt.h)(Nt), Dt += 4
             }
-          return li
+          return Lt
         }
-        return new Uint16Array(Ri, Ui, ei)
+        return new Uint16Array(St, Bt, kt)
       }
-      static _GetFloatRGBAArrayBuffer(ii, ui, Ui, ei, Ri, Wi) {
-        if (Zi.StoreLODInAlphaChannel) {
-          const mi = new Float32Array(ei),
-            li = new Float32Array(Ri, Ui);
-          let Gi = 0;
-          for (let Ui = 0; Ui < ui; Ui++)
-            for (let ui = 0; ui < ii; ui++) {
-              const ei = 4 * (ui + Ui * ii);
-              mi[Gi] = li[ei], mi[Gi + 1] = li[ei + 1], mi[Gi + 2] = li[ei + 2], mi[Gi + 3] = Wi, Gi += 4
+      static _GetFloatRGBAArrayBuffer(tt, rt, Bt, kt, St, Nt) {
+        if (Mt.StoreLODInAlphaChannel) {
+          const gt = new Float32Array(kt),
+            Lt = new Float32Array(St, Bt);
+          let Yt = 0;
+          for (let Bt = 0; Bt < rt; Bt++)
+            for (let rt = 0; rt < tt; rt++) {
+              const kt = 4 * (rt + Bt * tt);
+              gt[Yt] = Lt[kt], gt[Yt + 1] = Lt[kt + 1], gt[Yt + 2] = Lt[kt + 2], gt[Yt + 3] = Nt, Yt += 4
             }
-          return mi
+          return gt
         }
-        return new Float32Array(Ri, Ui, ei)
+        return new Float32Array(St, Bt, kt)
       }
-      static _GetFloatAsHalfFloatRGBAArrayBuffer(ii, ui, Ui, ei, Ri, Wi) {
-        const li = new Uint16Array(ei),
-          Gi = new Float32Array(Ri, Ui);
-        let Ii = 0;
-        for (let vi = 0; vi < ui; vi++)
-          for (let ui = 0; ui < ii; ui++) li[Ii] = (0, mi.f)(Gi[Ii]), li[Ii + 1] = (0, mi.f)(Gi[Ii + 1]), li[Ii + 2] = (0, mi.f)(Gi[Ii + 2]), Zi.StoreLODInAlphaChannel ? li[Ii + 3] = (0, mi.f)(Wi) : li[Ii + 3] = (0, mi.f)(Gi[Ii + 3]), Ii += 4;
-        return li
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(tt, rt, Bt, kt, St, Nt) {
+        const Lt = new Uint16Array(kt),
+          Yt = new Float32Array(St, Bt);
+        let Dt = 0;
+        for (let dt = 0; dt < rt; dt++)
+          for (let rt = 0; rt < tt; rt++) Lt[Dt] = (0, gt.h)(Yt[Dt]), Lt[Dt + 1] = (0, gt.h)(Yt[Dt + 1]), Lt[Dt + 2] = (0, gt.h)(Yt[Dt + 2]), Mt.StoreLODInAlphaChannel ? Lt[Dt + 3] = (0, gt.h)(Nt) : Lt[Dt + 3] = (0, gt.h)(Yt[Dt + 3]), Dt += 4;
+        return Lt
       }
-      static _GetFloatAsUIntRGBAArrayBuffer(ii, ui, Ui, Ri, Wi, mi) {
-        const li = new Uint8Array(Ri),
-          Gi = new Float32Array(Wi, Ui);
-        let Ii = 0;
-        for (let vi = 0; vi < ui; vi++)
-          for (let ui = 0; ui < ii; ui++) {
-            const Ui = 4 * (ui + vi * ii);
-            li[Ii] = 255 * (0, ei.d)(Gi[Ui]), li[Ii + 1] = 255 * (0, ei.d)(Gi[Ui + 1]), li[Ii + 2] = 255 * (0, ei.d)(Gi[Ui + 2]), Zi.StoreLODInAlphaChannel ? li[Ii + 3] = mi : li[Ii + 3] = 255 * (0, ei.d)(Gi[Ui + 3]), Ii += 4
+      static _GetFloatAsUIntRGBAArrayBuffer(tt, rt, Bt, St, Nt, gt) {
+        const Lt = new Uint8Array(St),
+          Yt = new Float32Array(Nt, Bt);
+        let Dt = 0;
+        for (let dt = 0; dt < rt; dt++)
+          for (let rt = 0; rt < tt; rt++) {
+            const Bt = 4 * (rt + dt * tt);
+            Lt[Dt] = 255 * (0, kt.e)(Yt[Bt]), Lt[Dt + 1] = 255 * (0, kt.e)(Yt[Bt + 1]), Lt[Dt + 2] = 255 * (0, kt.e)(Yt[Bt + 2]), Mt.StoreLODInAlphaChannel ? Lt[Dt + 3] = gt : Lt[Dt + 3] = 255 * (0, kt.e)(Yt[Bt + 3]), Dt += 4
           }
-        return li
+        return Lt
       }
-      static _GetHalfFloatAsUIntRGBAArrayBuffer(ii, ui, Ui, Ri, Wi, li) {
-        const Gi = new Uint8Array(Ri),
-          Ii = new Uint16Array(Wi, Ui);
-        let vi = 0;
-        for (let Si = 0; Si < ui; Si++)
-          for (let ui = 0; ui < ii; ui++) {
-            const Ui = 4 * (ui + Si * ii);
-            Gi[vi] = 255 * (0, ei.d)((0, mi.d)(Ii[Ui])), Gi[vi + 1] = 255 * (0, ei.d)((0, mi.d)(Ii[Ui + 1])), Gi[vi + 2] = 255 * (0, ei.d)((0, mi.d)(Ii[Ui + 2])), Zi.StoreLODInAlphaChannel ? Gi[vi + 3] = li : Gi[vi + 3] = 255 * (0, ei.d)((0, mi.d)(Ii[Ui + 3])), vi += 4
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(tt, rt, Bt, St, Nt, Lt) {
+        const Yt = new Uint8Array(St),
+          Dt = new Uint16Array(Nt, Bt);
+        let dt = 0;
+        for (let xt = 0; xt < rt; xt++)
+          for (let rt = 0; rt < tt; rt++) {
+            const Bt = 4 * (rt + xt * tt);
+            Yt[dt] = 255 * (0, kt.e)((0, gt.b)(Dt[Bt])), Yt[dt + 1] = 255 * (0, kt.e)((0, gt.b)(Dt[Bt + 1])), Yt[dt + 2] = 255 * (0, kt.e)((0, gt.b)(Dt[Bt + 2])), Mt.StoreLODInAlphaChannel ? Yt[dt + 3] = Lt : Yt[dt + 3] = 255 * (0, kt.e)((0, gt.b)(Dt[Bt + 3])), dt += 4
           }
-        return Gi
+        return Yt
       }
-      static _GetRGBAArrayBuffer(ii, ui, Ui, ei, Ri, Wi, mi, li, Gi) {
-        const Ii = new Uint8Array(ei),
-          vi = new Uint8Array(Ri, Ui);
-        let Si = 0;
-        for (let Pi = 0; Pi < ui; Pi++)
-          for (let ui = 0; ui < ii; ui++) {
-            const Ui = 4 * (ui + Pi * ii);
-            Ii[Si] = vi[Ui + Wi], Ii[Si + 1] = vi[Ui + mi], Ii[Si + 2] = vi[Ui + li], Ii[Si + 3] = vi[Ui + Gi], Si += 4
+      static _GetRGBAArrayBuffer(tt, rt, Bt, kt, St, Nt, gt, Lt, Yt) {
+        const Dt = new Uint8Array(kt),
+          dt = new Uint8Array(St, Bt);
+        let xt = 0;
+        for (let nt = 0; nt < rt; nt++)
+          for (let rt = 0; rt < tt; rt++) {
+            const Bt = 4 * (rt + nt * tt);
+            Dt[xt] = dt[Bt + Nt], Dt[xt + 1] = dt[Bt + gt], Dt[xt + 2] = dt[Bt + Lt], Dt[xt + 3] = dt[Bt + Yt], xt += 4
           }
-        return Ii
+        return Dt
       }
-      static _ExtractLongWordOrder(ii) {
-        return 0 === ii || 255 === ii || -16777216 === ii ? 0 : 1 + Zi._ExtractLongWordOrder(ii >> 8)
+      static _ExtractLongWordOrder(tt) {
+        return 0 === tt || 255 === tt || -16777216 === tt ? 0 : 1 + Mt._ExtractLongWordOrder(tt >> 8)
       }
-      static _GetRGBArrayBuffer(ii, ui, Ui, ei, Ri, Wi, mi, li) {
-        const Gi = new Uint8Array(ei),
-          Ii = new Uint8Array(Ri, Ui);
-        let vi = 0;
-        for (let Si = 0; Si < ui; Si++)
-          for (let ui = 0; ui < ii; ui++) {
-            const Ui = 3 * (ui + Si * ii);
-            Gi[vi] = Ii[Ui + Wi], Gi[vi + 1] = Ii[Ui + mi], Gi[vi + 2] = Ii[Ui + li], vi += 3
+      static _GetRGBArrayBuffer(tt, rt, Bt, kt, St, Nt, gt, Lt) {
+        const Yt = new Uint8Array(kt),
+          Dt = new Uint8Array(St, Bt);
+        let dt = 0;
+        for (let xt = 0; xt < rt; xt++)
+          for (let rt = 0; rt < tt; rt++) {
+            const Bt = 3 * (rt + xt * tt);
+            Yt[dt] = Dt[Bt + Nt], Yt[dt + 1] = Dt[Bt + gt], Yt[dt + 2] = Dt[Bt + Lt], dt += 3
           }
-        return Gi
+        return Yt
       }
-      static _GetLuminanceArrayBuffer(ii, ui, Ui, ei, Ri) {
-        const Wi = new Uint8Array(ei),
-          mi = new Uint8Array(Ri, Ui);
-        let li = 0;
-        for (let Gi = 0; Gi < ui; Gi++)
-          for (let ui = 0; ui < ii; ui++) {
-            const Ui = ui + Gi * ii;
-            Wi[li] = mi[Ui], li++
+      static _GetLuminanceArrayBuffer(tt, rt, Bt, kt, St) {
+        const Nt = new Uint8Array(kt),
+          gt = new Uint8Array(St, Bt);
+        let Lt = 0;
+        for (let Yt = 0; Yt < rt; Yt++)
+          for (let rt = 0; rt < tt; rt++) {
+            const Bt = rt + Yt * tt;
+            Nt[Lt] = gt[Bt], Lt++
           }
-        return Wi
+        return Nt
       }
-      static UploadDDSLevels(ii, ui, Ui, ei, mi, Gi) {
-        let Ii = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
-          Xi = arguments.length > 7 ? arguments[7] : void 0,
-          Qi = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          zi = null;
-        ei.sphericalPolynomial && (zi = []);
-        const Yi = !!ii.getCaps().s3tc;
-        ui.generateMipMaps = mi;
-        const di = new Int32Array(Ui.buffer, Ui.byteOffset, 31);
-        let si, Oi, ti, Ti, qi, gi, ri, ki = 0,
-          ji = 0,
-          ni = 1;
-        if (542327876 !== di[0]) return void Ri.d.Error("Invalid magic number in DDS header");
-        if (!ei.isFourCC && !ei.isRGB && !ei.isLuminance) return void Ri.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
-        if (ei.isCompressed && !Yi) return void Ri.d.Error("Compressed textures are not supported on this platform.");
-        let Vi = di[22];
-        Ti = di[1] + 4;
-        let Hi = !1;
-        if (ei.isFourCC) switch (si = di[21], si) {
-          case vi:
-            ni = 8, ji = 33777;
+      static UploadDDSLevels(tt, rt, Bt, kt, gt, Yt) {
+        let Dt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          it = arguments.length > 7 ? arguments[7] : void 0,
+          Wt = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          ft = null;
+        kt.sphericalPolynomial && (ft = []);
+        const Kt = !!tt.getCaps().s3tc;
+        rt.generateMipMaps = gt;
+        const Zt = new Int32Array(Bt.buffer, Bt.byteOffset, 31);
+        let Xt, Qt, wt, ht, Ot, jt, Pt, ct = 0,
+          bt = 0,
+          mt = 1;
+        if (542327876 !== Zt[0]) return void St.d.Error("Invalid magic number in DDS header");
+        if (!kt.isFourCC && !kt.isRGB && !kt.isLuminance) return void St.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (kt.isCompressed && !Kt) return void St.d.Error("Compressed textures are not supported on this platform.");
+        let yt = Zt[22];
+        ht = Zt[1] + 4;
+        let Ft = !1;
+        if (kt.isFourCC) switch (Xt = Zt[21], Xt) {
+          case dt:
+            mt = 8, bt = 33777;
             break;
-          case Si:
-            ni = 16, ji = 33778;
+          case xt:
+            mt = 16, bt = 33778;
             break;
-          case Pi:
-            ni = 16, ji = 33779;
+          case nt:
+            mt = 16, bt = 33779;
             break;
           case 113:
-            Hi = !0, Vi = 64;
+            Ft = !0, yt = 64;
             break;
           case 116:
-            Hi = !0, Vi = 128;
+            Ft = !0, yt = 128;
             break;
-          case Di: {
-            Ti += 20;
-            let ii = !1;
-            switch (ei.dxgiFormat) {
+          case Ut: {
+            ht += 20;
+            let tt = !1;
+            switch (kt.dxgiFormat) {
               case 10:
-                Hi = !0, Vi = 64, ii = !0;
+                Ft = !0, yt = 64, tt = !0;
                 break;
               case 2:
-                Hi = !0, Vi = 128, ii = !0;
+                Ft = !0, yt = 128, tt = !0;
                 break;
               case 88:
-                ei.isRGB = !0, ei.isFourCC = !1, Vi = 32, ii = !0
+                kt.isRGB = !0, kt.isFourCC = !1, yt = 32, tt = !0
             }
-            if (ii) break
+            if (tt) break
           }
           default:
-            return void Ri.d.Error(["Unsupported FourCC code:", (Ei = si, String.fromCharCode(255 & Ei, Ei >> 8 & 255, Ei >> 16 & 255, Ei >> 24 & 255))])
+            return void St.d.Error(["Unsupported FourCC code:", (pt = Xt, String.fromCharCode(255 & pt, pt >> 8 & 255, pt >> 16 & 255, pt >> 24 & 255))])
         }
-        var Ei;
-        const fi = Zi._ExtractLongWordOrder(di[23]),
-          Ni = Zi._ExtractLongWordOrder(di[24]),
-          yi = Zi._ExtractLongWordOrder(di[25]),
-          Ki = Zi._ExtractLongWordOrder(di[26]);
-        Hi && (ji = ii._getRGBABufferInternalSizedFormat(ei.textureType)), gi = 1, di[2] & li && !1 !== mi && (gi = Math.max(1, di[7]));
-        const ci = Xi || 0,
-          oi = ii.getCaps();
-        for (let Ri = ci; Ri < Gi; Ri++) {
-          for (Oi = di[4], ti = di[3], ri = 0; ri < gi; ++ri) {
-            if (-1 === Ii || Ii === ri) {
-              const Wi = -1 === Ii ? ri : 0;
-              if (!ei.isCompressed && ei.isFourCC) {
-                ui.format = 5, ki = Oi * ti * 4;
-                let ei = null;
-                if (ii._badOS || ii._badDesktopOS || !oi.textureHalfFloat && !oi.textureFloat) 128 === Vi ? (ei = Zi._GetFloatAsUIntRGBAArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, Wi), zi && 0 == Wi && zi.push(Zi._GetFloatRGBAArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, Wi))) : 64 === Vi && (ei = Zi._GetHalfFloatAsUIntRGBAArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, Wi), zi && 0 == Wi && zi.push(Zi._GetHalfFloatAsFloatRGBAArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, Wi))), ui.type = 0;
+        var pt;
+        const st = Mt._ExtractLongWordOrder(Zt[23]),
+          Ct = Mt._ExtractLongWordOrder(Zt[24]),
+          Vt = Mt._ExtractLongWordOrder(Zt[25]),
+          Tt = Mt._ExtractLongWordOrder(Zt[26]);
+        Ft && (bt = tt._getRGBABufferInternalSizedFormat(kt.textureType)), jt = 1, Zt[2] & Lt && !1 !== gt && (jt = Math.max(1, Zt[7]));
+        const ut = it || 0,
+          Jt = tt.getCaps();
+        for (let St = ut; St < Yt; St++) {
+          for (Qt = Zt[4], wt = Zt[3], Pt = 0; Pt < jt; ++Pt) {
+            if (-1 === Dt || Dt === Pt) {
+              const Nt = -1 === Dt ? Pt : 0;
+              if (!kt.isCompressed && kt.isFourCC) {
+                rt.format = 5, ct = Qt * wt * 4;
+                let kt = null;
+                if (tt._badOS || tt._badDesktopOS || !Jt.textureHalfFloat && !Jt.textureFloat) 128 === yt ? (kt = Mt._GetFloatAsUIntRGBAArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, Nt), ft && 0 == Nt && ft.push(Mt._GetFloatRGBAArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, Nt))) : 64 === yt && (kt = Mt._GetHalfFloatAsUIntRGBAArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, Nt), ft && 0 == Nt && ft.push(Mt._GetHalfFloatAsFloatRGBAArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, Nt))), rt.type = 0;
                 else {
-                  const ii = oi.textureFloat && (Qi && oi.textureFloatLinearFiltering || !Qi),
-                    Ri = oi.textureHalfFloat && (Qi && oi.textureHalfFloatLinearFiltering || !Qi),
-                    mi = (128 === Vi || 64 === Vi && !Ri) && ii ? 1 : (64 === Vi || 128 === Vi && !ii) && Ri ? 2 : 0;
-                  let li, Gi = null;
-                  if (128 === Vi) switch (mi) {
+                  const tt = Jt.textureFloat && (Wt && Jt.textureFloatLinearFiltering || !Wt),
+                    St = Jt.textureHalfFloat && (Wt && Jt.textureHalfFloatLinearFiltering || !Wt),
+                    gt = (128 === yt || 64 === yt && !St) && tt ? 1 : (64 === yt || 128 === yt && !tt) && St ? 2 : 0;
+                  let Lt, Yt = null;
+                  if (128 === yt) switch (gt) {
                     case 1:
-                      li = Zi._GetFloatRGBAArrayBuffer, Gi = null;
+                      Lt = Mt._GetFloatRGBAArrayBuffer, Yt = null;
                       break;
                     case 2:
-                      li = Zi._GetFloatAsHalfFloatRGBAArrayBuffer, Gi = Zi._GetFloatRGBAArrayBuffer;
+                      Lt = Mt._GetFloatAsHalfFloatRGBAArrayBuffer, Yt = Mt._GetFloatRGBAArrayBuffer;
                       break;
                     case 0:
-                      li = Zi._GetFloatAsUIntRGBAArrayBuffer, Gi = Zi._GetFloatRGBAArrayBuffer
-                  } else switch (mi) {
+                      Lt = Mt._GetFloatAsUIntRGBAArrayBuffer, Yt = Mt._GetFloatRGBAArrayBuffer
+                  } else switch (gt) {
                     case 1:
-                      li = Zi._GetHalfFloatAsFloatRGBAArrayBuffer, Gi = null;
+                      Lt = Mt._GetHalfFloatAsFloatRGBAArrayBuffer, Yt = null;
                       break;
                     case 2:
-                      li = Zi._GetHalfFloatRGBAArrayBuffer, Gi = Zi._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      Lt = Mt._GetHalfFloatRGBAArrayBuffer, Yt = Mt._GetHalfFloatAsFloatRGBAArrayBuffer;
                       break;
                     case 0:
-                      li = Zi._GetHalfFloatAsUIntRGBAArrayBuffer, Gi = Zi._GetHalfFloatAsFloatRGBAArrayBuffer
+                      Lt = Mt._GetHalfFloatAsUIntRGBAArrayBuffer, Yt = Mt._GetHalfFloatAsFloatRGBAArrayBuffer
                   }
-                  ui.type = mi, ei = li(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, Wi), zi && 0 == Wi && zi.push(Gi ? Gi(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, Wi) : ei)
+                  rt.type = gt, kt = Lt(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, Nt), ft && 0 == Nt && ft.push(Yt ? Yt(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, Nt) : kt)
                 }
-                ei && ii._uploadDataToTextureDirectly(ui, ei, Ri, Wi)
-              } else if (ei.isRGB) ui.type = 0, 24 === Vi ? (ui.format = 4, ki = Oi * ti * 3, qi = Zi._GetRGBArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, fi, Ni, yi), ii._uploadDataToTextureDirectly(ui, qi, Ri, Wi)) : (ui.format = 5, ki = Oi * ti * 4, qi = Zi._GetRGBAArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer, fi, Ni, yi, Ki), ii._uploadDataToTextureDirectly(ui, qi, Ri, Wi));
-              else if (ei.isLuminance) {
-                const ei = ii._getUnpackAlignement(),
-                  mi = Oi;
-                ki = Math.floor((Oi + ei - 1) / ei) * ei * (ti - 1) + mi, qi = Zi._GetLuminanceArrayBuffer(Oi, ti, Ui.byteOffset + Ti, ki, Ui.buffer), ui.format = 1, ui.type = 0, ii._uploadDataToTextureDirectly(ui, qi, Ri, Wi)
-              } else ki = Math.max(4, Oi) / 4 * Math.max(4, ti) / 4 * ni, qi = new Uint8Array(Ui.buffer, Ui.byteOffset + Ti, ki), ui.type = 0, ii._uploadCompressedDataToTextureDirectly(ui, ji, Oi, ti, qi, Ri, Wi)
+                kt && tt._uploadDataToTextureDirectly(rt, kt, St, Nt)
+              } else if (kt.isRGB) rt.type = 0, 24 === yt ? (rt.format = 4, ct = Qt * wt * 3, Ot = Mt._GetRGBArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, st, Ct, Vt), tt._uploadDataToTextureDirectly(rt, Ot, St, Nt)) : (rt.format = 5, ct = Qt * wt * 4, Ot = Mt._GetRGBAArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer, st, Ct, Vt, Tt), tt._uploadDataToTextureDirectly(rt, Ot, St, Nt));
+              else if (kt.isLuminance) {
+                const kt = tt._getUnpackAlignement(),
+                  gt = Qt;
+                ct = Math.floor((Qt + kt - 1) / kt) * kt * (wt - 1) + gt, Ot = Mt._GetLuminanceArrayBuffer(Qt, wt, Bt.byteOffset + ht, ct, Bt.buffer), rt.format = 1, rt.type = 0, tt._uploadDataToTextureDirectly(rt, Ot, St, Nt)
+              } else ct = Math.max(4, Qt) / 4 * Math.max(4, wt) / 4 * mt, Ot = new Uint8Array(Bt.buffer, Bt.byteOffset + ht, ct), rt.type = 0, tt._uploadCompressedDataToTextureDirectly(rt, bt, Qt, wt, Ot, St, Nt)
             }
-            Ti += Vi ? Oi * ti * (Vi / 8) : ki, Oi *= .5, ti *= .5, Oi = Math.max(1, Oi), ti = Math.max(1, ti)
+            ht += yt ? Qt * wt * (yt / 8) : ct, Qt *= .5, wt *= .5, Qt = Math.max(1, Qt), wt = Math.max(1, wt)
           }
-          if (void 0 !== Xi) break
+          if (void 0 !== it) break
         }
-        zi && zi.length > 0 ? ei.sphericalPolynomial = Wi.e.ConvertCubeMapToSphericalPolynomial({
-          size: di[4],
-          right: zi[0],
-          left: zi[1],
-          up: zi[2],
-          down: zi[3],
-          front: zi[4],
-          back: zi[5],
+        ft && ft.length > 0 ? kt.sphericalPolynomial = Nt.b.ConvertCubeMapToSphericalPolynomial({
+          size: Zt[4],
+          right: ft[0],
+          left: ft[1],
+          up: ft[2],
+          down: ft[3],
+          front: ft[4],
+          back: ft[5],
           format: 5,
           type: 1,
           gammaSpace: !1
-        }) : ei.sphericalPolynomial = void 0
+        }) : kt.sphericalPolynomial = void 0
       }
     }
-    Zi.StoreLODInAlphaChannel = !1
+    Mt.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

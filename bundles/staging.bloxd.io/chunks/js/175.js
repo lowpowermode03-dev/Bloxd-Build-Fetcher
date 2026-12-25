@@ -1,172 +1,172 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  43834: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => zu
+  43885: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Wr
     });
-    Ui(8242), Ui(9931), Ui(9902);
-    var ei = Ui(80),
-      Ri = Ui(1470),
-      Wi = Ui(8144),
-      mi = Ui(1845),
-      li = Ui(1956),
-      Gi = Ui(2013),
-      Ii = Ui(1939),
-      vi = Ui(2038),
-      Si = Ui(9925),
-      Pi = Ui(9929),
-      Di = Ui(8225),
-      Zi = Ui(9952),
-      Xi = Ui(1557),
-      Qi = Ui(1807),
-      zi = Ui(1397),
-      Yi = Ui(952),
-      di = Ui(1320),
-      si = Ui.n(di),
-      Oi = Ui(9974),
-      ti = Ui(5328),
-      Ti = Ui(2304),
-      qi = Ui(7470),
-      gi = Ui(10212),
-      ri = Ui(9966),
-      ki = Ui(1366);
-    const ji = 40,
-      ni = (0, ei.memo)((function(ii) {
+    Bt(8197), Bt(9944), Bt(9907);
+    var kt = Bt(69),
+      St = Bt(1452),
+      Nt = Bt(8113),
+      gt = Bt(1815),
+      Lt = Bt(1912),
+      Yt = Bt(1977),
+      Dt = Bt(1902),
+      dt = Bt(2002),
+      xt = Bt(9931),
+      nt = Bt(9938),
+      Ut = Bt(8193),
+      Mt = Bt(9968),
+      it = Bt(1540),
+      Wt = Bt(1784),
+      ft = Bt(1366),
+      Kt = Bt(956),
+      Zt = Bt(1313),
+      Xt = Bt.n(Zt),
+      Qt = Bt(9982),
+      wt = Bt(5200),
+      ht = Bt(2241),
+      Ot = Bt(7350),
+      jt = Bt(10192),
+      Pt = Bt(9979),
+      ct = Bt(1338);
+    const bt = 40,
+      mt = (0, kt.memo)((function(tt) {
         let {
-          name: ui,
-          assets: Ui,
-          picked: ei,
-          onPick: Ri
-        } = ii;
-        const Wi = (0, Oi.l)(ui) ? (0, ri.g)(ui) : ui;
-        return (0, ki.jsx)("button", {
+          name: rt,
+          assets: Bt,
+          picked: kt,
+          onPick: St
+        } = tt;
+        const Nt = (0, Qt.i)(rt) ? (0, Pt.g)(rt) : rt;
+        return (0, ct.jsx)("button", {
           type: "button",
-          className: si()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: ei
+          className: Xt()("CreatorProductIconTile", {
+            CreatorProductIconTilePicked: kt
           }),
-          title: Wi,
-          "aria-label": Wi,
-          "aria-pressed": ei,
+          title: Nt,
+          "aria-label": Nt,
+          "aria-pressed": kt,
           onClick: () => {
-            Ri(ui)
+            St(rt)
           },
-          children: (0, ki.jsx)(gi.d, {
-            name: ui,
-            assets: Ui
+          children: (0, ct.jsx)(jt.c, {
+            name: rt,
+            assets: Bt
           })
         })
       }));
 
-    function Vi(ii) {
+    function yt(tt) {
       let {
-        names: ui,
-        assets: Ui,
-        picked: ei,
-        onPick: Ri
-      } = ii;
-      const Wi = (0, qi.b)();
-      return (0, ki.jsx)("div", {
+        names: rt,
+        assets: Bt,
+        picked: kt,
+        onPick: St
+      } = tt;
+      const Nt = (0, Ot.b)();
+      return (0, ct.jsx)("div", {
         className: "CreatorProductIconGrid",
-        children: (Wi ? ui : ui.slice(0, ji)).map((ii => (0, ki.jsx)(ni, {
-          name: ii,
-          assets: Ui,
-          picked: ii === ei,
-          onPick: Ri
-        }, ii)))
+        children: (Nt ? rt : rt.slice(0, bt)).map((tt => (0, ct.jsx)(mt, {
+          name: tt,
+          assets: Bt,
+          picked: tt === kt,
+          onPick: St
+        }, tt)))
       })
     }
 
-    function Hi(ii) {
+    function Ft(tt) {
       let {
-        picked: ui,
-        assets: Ui,
-        onPick: Wi
-      } = ii;
+        picked: rt,
+        assets: Bt,
+        onPick: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, Ri.H)(), [li, Gi] = (0, ei.useState)((() => (0, Oi.l)(ui) ? "symbols" : "items")), [Ii, vi] = (0, ei.useState)(""), Si = (0, ri.k)(Ii), Pi = "" !== Si, {
-        shown: Di,
-        total: Zi
-      } = (0, ei.useMemo)((() => (0, ri.b)(li, Si)), [li, Si]), Xi = (0, ei.useMemo)((() => [{
+        t: gt
+      } = (0, St.B)(), [Lt, Yt] = (0, kt.useState)((() => (0, Qt.i)(rt) ? "symbols" : "items")), [Dt, dt] = (0, kt.useState)(""), xt = (0, Pt.i)(Dt), nt = "" !== xt, {
+        shown: Ut,
+        total: Mt
+      } = (0, kt.useMemo)((() => (0, Pt.b)(Lt, xt)), [Lt, xt]), it = (0, kt.useMemo)((() => [{
         value: "items",
-        label: mi("creatorMonetise:iconKind_items")
+        label: gt("creatorMonetise:iconKind_items")
       }, {
         value: "symbols",
-        label: mi("creatorMonetise:iconKind_symbols")
-      }]), [mi]);
-      return (0, ki.jsxs)("div", {
+        label: gt("creatorMonetise:iconKind_symbols")
+      }]), [gt]);
+      return (0, ct.jsxs)("div", {
         className: "CreatorProductIconPicker",
-        children: [(0, ki.jsx)(Ti.c, {
+        children: [(0, ct.jsx)(ht.e, {
           className: "CreatorProductIconSearch",
-          placeholderText: mi("creatorMonetise:iconSearch"),
-          ariaLabel: mi("creatorMonetise:iconSearch"),
-          onValueChange: vi,
+          placeholderText: gt("creatorMonetise:iconSearch"),
+          ariaLabel: gt("creatorMonetise:iconSearch"),
+          onValueChange: dt,
           enterKeyHint: "search",
           passEscape: !0
-        }), !Pi && (0, ki.jsx)(ti.e, {
+        }), !nt && (0, ct.jsx)(wt.c, {
           className: "CreatorProductIconKind",
-          options: Xi,
-          value: li,
-          onChange: Gi,
-          ariaLabel: mi("creatorMonetise:iconKindLabel")
-        }), 0 === Zi && (0, ki.jsx)("div", {
+          options: it,
+          value: Lt,
+          onChange: Yt,
+          ariaLabel: gt("creatorMonetise:iconKindLabel")
+        }), 0 === Mt && (0, ct.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: mi("creatorMonetise:iconNone")
-        }), (0, ki.jsx)(Vi, {
-          names: Di,
-          assets: Ui,
-          picked: ui,
-          onPick: Wi
-        }, Pi ? `search:${Si}` : li), Di.length < Zi && (0, ki.jsx)("div", {
+          children: gt("creatorMonetise:iconNone")
+        }), (0, ct.jsx)(yt, {
+          names: Ut,
+          assets: Bt,
+          picked: rt,
+          onPick: Nt
+        }, nt ? `search:${xt}` : Lt), Ut.length < Mt && (0, ct.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: mi(Pi ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: Di.length,
-            total: Zi.toLocaleString()
+          children: gt(nt ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
+            shown: Ut.length,
+            total: Mt.toLocaleString()
           })
         })]
       })
     }
-    var Ei = Ui(9960),
-      fi = Ui(8280),
-      Ni = Ui(782),
-      yi = Ui(4418),
-      Ki = Ui(5711),
-      ci = Ui(5753);
+    var pt = Bt(9974),
+      st = Bt(8223),
+      Ct = Bt(808),
+      Vt = Bt(4310),
+      Tt = Bt(5585),
+      ut = Bt(5620);
 
-    function oi(ii) {
+    function Jt(tt) {
       let {
-        code: ui
-      } = ii;
+        code: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Ri.H)(), [Wi, li] = (0, ci.k)(), Gi = (0, ei.useRef)(null), Ii = Ui(Wi ? "general:copied" : "general:copy");
-      return (0, ki.jsxs)("div", {
+        t: Bt
+      } = (0, St.B)(), [Nt, Lt] = (0, ut.l)(), Yt = (0, kt.useRef)(null), Dt = Bt(Nt ? "general:copied" : "general:copy");
+      return (0, ct.jsxs)("div", {
         className: "CodeSnippet",
-        children: [(0, ki.jsx)("pre", {
-          ref: Gi,
+        children: [(0, ct.jsx)("pre", {
+          ref: Yt,
           className: "CodeSnippetText",
-          children: ui
-        }), (0, ki.jsx)("button", {
+          children: rt
+        }), (0, ct.jsx)("button", {
           type: "button",
-          className: si()("CodeSnippetCopy", {
-            CodeSnippetCopied: Wi
+          className: Xt()("CodeSnippetCopy", {
+            CodeSnippetCopied: Nt
           }),
-          title: Ii,
-          "aria-label": Ii,
+          title: Dt,
+          "aria-label": Dt,
           onClick: () => {
-            (0, Ki.j)(ui).then(li, (ii => {
-              console.error("Failed to copy a code snippet", ii), document.getSelection().selectAllChildren(Gi.current)
+            (0, Tt.l)(rt).then(Lt, (tt => {
+              console.error("Failed to copy a code snippet", tt), document.getSelection().selectAllChildren(Yt.current)
             }))
           },
-          children: (0, ki.jsx)(mi.e, {
-            name: Wi ? "check" : "file-clipboard"
+          children: (0, ct.jsx)(gt.b, {
+            name: Nt ? "check" : "file-clipboard"
           })
         })]
       })
     }
-    var Fi = Ui(10185);
-    const xi = {
+    var At = Bt(10157);
+    const qt = {
       product: {
         promptMethod: "api.promptProductPurchase",
         callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
@@ -179,633 +179,633 @@ export const modules = {
       }
     };
 
-    function ai(ii, ui, Ui) {
-      const ei = JSON.stringify(ui),
+    function zt(tt, rt, Bt) {
+      const kt = JSON.stringify(rt),
         {
-          promptMethod: Ri,
-          callback: Wi,
-          idParam: mi
-        } = xi[ii];
-      return [`// ${Ui.prompt}`, `// ${Ri}(playerId, ${ei})`, "", Wi, `\tif (${mi} === ${ei}) {`, `\t\t// ${Ui.grant}`, "\t}", "}"].join("\n")
+          promptMethod: St,
+          callback: Nt,
+          idParam: gt
+        } = qt[tt];
+      return [`// ${Bt.prompt}`, `// ${St}(playerId, ${kt})`, "", Nt, `\tif (${gt} === ${kt}) {`, `\t\t// ${Bt.grant}`, "\t}", "}"].join("\n")
     }
 
-    function Ai(ii) {
+    function lt(tt) {
       let {
-        kind: ui,
-        sku: Ui
-      } = ii;
+        kind: rt,
+        sku: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Ri.H)();
-      return (0, ki.jsxs)(ki.Fragment, {
-        children: [(0, ki.jsx)(oi, {
-          code: ai(ui, Ui, {
-            prompt: ei(`creatorMonetise:codePrompt_${ui}`),
-            grant: ei(`creatorMonetise:codeGrant_${ui}`)
+        t: kt
+      } = (0, St.B)();
+      return (0, ct.jsxs)(ct.Fragment, {
+        children: [(0, ct.jsx)(Jt, {
+          code: zt(rt, Bt, {
+            prompt: kt(`creatorMonetise:codePrompt_${rt}`),
+            grant: kt(`creatorMonetise:codeGrant_${rt}`)
           })
-        }), (0, ki.jsxs)("a", {
+        }), (0, ct.jsxs)("a", {
           className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: Fi.k,
+          href: At.h,
           target: "_blank",
           rel: "noopener noreferrer",
-          onClick: ii => {
-            (0, yi.h)(ii, `${Ni.d}${Fi.k}`)
+          onClick: tt => {
+            (0, Vt.e)(tt, `${Ct.e}${At.h}`)
           },
-          children: [ei("creatorMonetise:codeExample"), (0, ki.jsx)(mi.e, {
+          children: [kt("creatorMonetise:codeExample"), (0, ct.jsx)(gt.b, {
             name: "arrow-up-right-from-square"
           })]
         })]
       })
     }
-    var Mi = Ui(10227),
-      bi = Ui(10195);
+    var ot = Bt(10207),
+      et = Bt(10174);
 
-    function Ji(ii) {
+    function Ht(tt) {
       let {
-        kind: ui,
-        product: Ui,
-        statusAction: Wi,
-        form: li,
-        assets: Gi,
-        skuFollowsName: vi,
-        iconFollowsName: Si,
-        showCode: Pi,
-        problemOf: Di,
-        update: Xi,
-        showProblem: Qi,
-        onSkuTyped: zi,
-        onPickIcon: Yi
-      } = ii;
+        kind: rt,
+        product: Bt,
+        statusAction: Nt,
+        form: Lt,
+        assets: Yt,
+        skuFollowsName: dt,
+        iconFollowsName: xt,
+        showCode: nt,
+        problemOf: Ut,
+        update: it,
+        showProblem: Wt,
+        onSkuTyped: ft,
+        onPickIcon: Kt
+      } = tt;
       const {
-        t: di
-      } = (0, Ri.H)(), si = (0, ei.useRef)(null), Oi = null === Ui, ti = "membership" === ui && null != (null === Ui || void 0 === Ui ? void 0 : Ui.live), qi = Di("icon");
-      return (0, ki.jsxs)("div", {
+        t: Zt
+      } = (0, St.B)(), Xt = (0, kt.useRef)(null), Qt = null === Bt, wt = "membership" === rt && null != (null === Bt || void 0 === Bt ? void 0 : Bt.live), Ot = Ut("icon");
+      return (0, ct.jsxs)("div", {
         className: "CreatorProductEditorForm",
-        children: [null !== Ui && (0, ki.jsx)(Mi.h, {
-          product: Ui,
-          action: Wi
-        }), (0, ki.jsxs)("div", {
+        children: [null !== Bt && (0, ct.jsx)(ot.i, {
+          product: Bt,
+          action: Nt
+        }), (0, ct.jsxs)("div", {
           className: "CreatorProductEditorTop",
           "data-pad-initial-area": !0,
-          children: [(0, ki.jsxs)(Ii.U, {
+          children: [(0, ct.jsxs)(Dt.X, {
             className: "CreatorProductEditorIcon",
-            ariaLabel: di("creatorMonetise:iconChange"),
-            onClick: Yi,
-            children: [(0, ki.jsx)(gi.d, {
-              name: li.icon,
-              assets: Gi
-            }), (0, ki.jsx)("span", {
+            ariaLabel: Zt("creatorMonetise:iconChange"),
+            onClick: Kt,
+            children: [(0, ct.jsx)(jt.c, {
+              name: Lt.icon,
+              assets: Yt
+            }), (0, ct.jsx)("span", {
               className: "CreatorProductEditorIconLabel",
-              children: (0, ki.jsx)(mi.e, {
+              children: (0, ct.jsx)(gt.b, {
                 name: "pen"
               })
             })]
-          }), (0, ki.jsx)(fi.g, {
-            label: di("creatorMonetise:nameLabel"),
-            problem: Di("name"),
-            children: (0, ki.jsx)(Ti.c, {
+          }), (0, ct.jsx)(st.g, {
+            label: Zt("creatorMonetise:nameLabel"),
+            problem: Ut("name"),
+            children: (0, ct.jsx)(ht.e, {
               className: "CreatorProductEditorInput",
-              defaultValue: li.name,
-              maxLength: Zi.o,
-              placeholderText: di(`creatorMonetise:namePlaceholder_${ui}`),
-              onValueChange: ii => {
-                const Ui = Si ? {
-                  icon: (0, Ei.i)(ui, ii)
+              defaultValue: Lt.name,
+              maxLength: Mt.q,
+              placeholderText: Zt(`creatorMonetise:namePlaceholder_${rt}`),
+              onValueChange: tt => {
+                const Bt = xt ? {
+                  icon: (0, pt.n)(rt, tt)
                 } : {};
-                if (!vi) return void Xi({
-                  name: ii,
-                  ...Ui
+                if (!dt) return void it({
+                  name: tt,
+                  ...Bt
                 });
-                const ei = (0, Ei.j)(ii);
-                si.current && (si.current.value = ei), Xi({
-                  name: ii,
-                  ...Ui,
-                  sku: ei
+                const kt = (0, pt.p)(tt);
+                Xt.current && (Xt.current.value = kt), it({
+                  name: tt,
+                  ...Bt,
+                  sku: kt
                 })
               },
               onBlur: () => {
-                Qi("name")
+                Wt("name")
               }
             })
           })]
-        }), null !== qi && (0, ki.jsx)(fi.g, {
-          problem: qi
-        }), (0, ki.jsx)(fi.g, {
-          label: di(`creatorMonetise:descriptionLabel_${ui}`),
-          caption: li.description.length >= .75 * Zi.e ? `${li.description.length} / ${Zi.e}` : void 0,
-          problem: Di("description"),
-          children: (0, ki.jsx)(Ti.c, {
+        }), null !== Ot && (0, ct.jsx)(st.g, {
+          problem: Ot
+        }), (0, ct.jsx)(st.g, {
+          label: Zt(`creatorMonetise:descriptionLabel_${rt}`),
+          caption: Lt.description.length >= .75 * Mt.g ? `${Lt.description.length} / ${Mt.g}` : void 0,
+          problem: Ut("description"),
+          children: (0, ct.jsx)(ht.e, {
             className: "CreatorProductEditorInput CreatorProductEditorDescription",
             useTextarea: !0,
-            defaultValue: li.description,
-            maxLength: Zi.e,
-            placeholderText: di(`creatorMonetise:descriptionPlaceholder_${ui}`),
-            onValueChange: ii => {
-              Xi({
-                description: ii
+            defaultValue: Lt.description,
+            maxLength: Mt.g,
+            placeholderText: Zt(`creatorMonetise:descriptionPlaceholder_${rt}`),
+            onValueChange: tt => {
+              it({
+                description: tt
               })
             },
             onBlur: () => {
-              Qi("description")
+              Wt("description")
             }
           })
-        }), (0, ki.jsx)(wi, {
-          kind: ui,
-          price: li.price,
-          locked: ti,
-          problem: Di("price"),
-          onChange: ii => {
-            Xi({
-              price: ii
+        }), (0, ct.jsx)(vt, {
+          kind: rt,
+          price: Lt.price,
+          locked: wt,
+          problem: Ut("price"),
+          onChange: tt => {
+            it({
+              price: tt
             })
           },
           onBlur: () => {
-            Qi("price")
+            Wt("price")
           }
-        }), (0, ki.jsxs)(fi.g, {
-          label: di("creatorMonetise:skuLabel"),
-          caption: Oi ? di("creatorMonetise:skuHint") : void 0,
-          problem: Di("sku"),
-          children: [Oi && (0, ki.jsx)(Ti.c, {
+        }), (0, ct.jsxs)(st.g, {
+          label: Zt("creatorMonetise:skuLabel"),
+          caption: Qt ? Zt("creatorMonetise:skuHint") : void 0,
+          problem: Ut("sku"),
+          children: [Qt && (0, ct.jsx)(ht.e, {
             className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: si,
-            defaultValue: li.sku,
-            maxLength: Zi.r,
-            placeholderText: "membership" === ui ? "vip" : "speed_boost",
+            domRef: Xt,
+            defaultValue: Lt.sku,
+            maxLength: Mt.u,
+            placeholderText: "membership" === rt ? "vip" : "speed_boost",
             autoCapitalize: "none",
             autoCorrect: "off",
-            onValueChange: ii => {
-              zi(), Xi({
-                sku: ii
+            onValueChange: tt => {
+              ft(), it({
+                sku: tt
               })
             },
             onBlur: () => {
-              Qi("sku")
+              Wt("sku")
             }
-          }), !Oi && (0, ki.jsx)("div", {
+          }), !Qt && (0, ct.jsx)("div", {
             className: "CreatorProductEditorSkuText",
-            children: li.sku
+            children: Lt.sku
           })]
-        }), Pi && (0, ki.jsx)(fi.g, {
-          label: di("creatorMonetise:codeLabel"),
-          children: (0, ki.jsx)(Ai, {
-            kind: ui,
-            sku: li.sku
+        }), nt && (0, ct.jsx)(st.g, {
+          label: Zt("creatorMonetise:codeLabel"),
+          children: (0, ct.jsx)(lt, {
+            kind: rt,
+            sku: Lt.sku
           })
         })]
       })
     }
 
-    function wi(ii) {
+    function vt(tt) {
       let {
-        kind: ui,
-        price: Ui,
-        locked: ei,
-        problem: Wi,
-        onChange: mi,
-        onBlur: li
-      } = ii;
+        kind: rt,
+        price: Bt,
+        locked: kt,
+        problem: Nt,
+        onChange: gt,
+        onBlur: Lt
+      } = tt;
       const {
-        t: Gi
-      } = (0, Ri.H)();
-      return (0, ki.jsx)(fi.g, {
-        label: Gi(`creatorMonetise:priceLabel_${ui}`),
-        caption: Gi(ei ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${ui}`, Ei.d),
-        problem: Wi,
-        children: (0, ki.jsxs)("div", {
+        t: Yt
+      } = (0, St.B)();
+      return (0, ct.jsx)(st.g, {
+        label: Yt(`creatorMonetise:priceLabel_${rt}`),
+        caption: Yt(kt ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${rt}`, pt.h),
+        problem: Nt,
+        children: (0, ct.jsxs)("div", {
           className: "CreatorProductEditorPrice",
-          children: [(0, ki.jsx)(bi.b, {
-            kind: ui
-          }), ei && (0, ki.jsx)("div", {
+          children: [(0, ct.jsx)(et.e, {
+            kind: rt
+          }), kt && (0, ct.jsx)("div", {
             className: "CreatorProductEditorPriceLocked",
-            children: Ui
-          }), !ei && (0, ki.jsx)(Ti.c, {
+            children: Bt
+          }), !kt && (0, ct.jsx)(ht.e, {
             className: "CreatorProductEditorInput",
-            defaultValue: Ui,
+            defaultValue: Bt,
             inputMode: "numeric",
-            maxLength: Zi.q[ui].max.toLocaleString("en").length + 1,
-            ariaLabel: Gi(`creatorMonetise:priceLabel_${ui}`),
-            onValueChange: mi,
-            onBlur: li
+            maxLength: Mt.t[rt].max.toLocaleString("en").length + 1,
+            ariaLabel: Yt(`creatorMonetise:priceLabel_${rt}`),
+            onValueChange: gt,
+            onBlur: Lt
           })]
         })
       })
     }
-    var Bi = Ui(10203),
-      Li = Ui(10176),
-      Ci = Ui(9941);
+    var It = Bt(10187),
+      Gt = Bt(10148),
+      Rt = Bt(9957);
 
-    function iu(ii) {
+    function Et(tt) {
       let {
-        kind: ui,
-        game: Ui,
-        product: Wi,
-        assets: mi,
-        onSaved: li,
-        close: Gi
-      } = ii;
+        kind: rt,
+        game: Bt,
+        product: Nt,
+        assets: gt,
+        onSaved: Lt,
+        close: Yt
+      } = tt;
       const {
-        t: vi
-      } = (0, Ri.H)(), {
-        userContext: Si
-      } = (0, zi.d)(), Pi = null === Wi, [Di, Zi] = (0, ei.useState)((() => null === Wi ? (0, Ei.s)(ui) : (0, Ei.c)(Wi))), [Xi, di] = (0, ei.useState)(new Set), [si, Oi] = (0, ei.useState)(!1), [ti, Ti] = (0, ei.useState)(!1), [qi, gi] = (0, ei.useState)(!1), [ji, ni] = (0, ei.useState)(!1), [Vi, fi] = (0, ei.useState)(!1), [Ni, yi] = (0, ei.useState)(null);
-      (0, ei.useEffect)((() => {
-        if (Pi) return (0, Yi.f)((() => {
-          (0, ri.e)()
+        t: dt
+      } = (0, St.B)(), {
+        userContext: xt
+      } = (0, ft.e)(), nt = null === Nt, [Ut, Mt] = (0, kt.useState)((() => null === Nt ? (0, pt.x)(rt) : (0, pt.d)(Nt))), [it, Zt] = (0, kt.useState)(new Set), [Xt, Qt] = (0, kt.useState)(!1), [wt, ht] = (0, kt.useState)(!1), [Ot, jt] = (0, kt.useState)(!1), [bt, mt] = (0, kt.useState)(!1), [yt, st] = (0, kt.useState)(!1), [Ct, Vt] = (0, kt.useState)(null);
+      (0, kt.useEffect)((() => {
+        if (nt) return (0, Kt.c)((() => {
+          (0, Pt.e)()
         }))
-      }), [Pi]);
-      const Ki = (0, Ei.e)(ui, Di, Pi ? Ui.products : null),
-        ci = Object.keys(Ki).length > 0,
-        oi = (0, Ei.q)(Wi, Di),
-        Fi = ii => {
-          yi(null), Zi((ui => ({
-            ...ui,
-            ...ii
+      }), [nt]);
+      const Tt = (0, pt.l)(rt, Ut, nt ? Bt.products : null),
+        ut = Object.keys(Tt).length > 0,
+        Jt = (0, pt.r)(Nt, Ut),
+        At = tt => {
+          Vt(null), Mt((rt => ({
+            ...rt,
+            ...tt
           })))
         },
-        xi = ii => {
-          li(ii), Gi()
+        qt = tt => {
+          Lt(tt), Yt()
         },
-        ai = ii => {
-          fi(!0), yi(null), (0, Ci.v)(Si, {
-            schematicId: Ui.schematicId,
-            sku: Di.sku,
-            kind: ui,
-            listing: ii,
-            ...null === Wi ? {} : {
-              expectedVersion: Wi.version
+        zt = tt => {
+          st(!0), Vt(null), (0, Rt.x)(xt, {
+            schematicId: Bt.schematicId,
+            sku: Ut.sku,
+            kind: rt,
+            listing: tt,
+            ...null === Nt ? {} : {
+              expectedVersion: Nt.version
             }
-          }).then((Ui => {
-            if ("saved" !== Ui.outcome) {
-              if ("conflict" === Ui.outcome && null !== Ui.product) {
-                if (Ui.product.kind === ui && (0, Ei.r)(Ui.product, ii) && null === Ui.product.rejectionReason) return void xi(Ui.product);
-                li(Ui.product)
+          }).then((Bt => {
+            if ("saved" !== Bt.outcome) {
+              if ("conflict" === Bt.outcome && null !== Bt.product) {
+                if (Bt.product.kind === rt && (0, pt.v)(Bt.product, tt) && null === Bt.product.rejectionReason) return void qt(Bt.product);
+                Lt(Bt.product)
               }
-              yi((0, Ei.m)(Ui, Pi)), fi(!1)
-            } else xi(Ui.product)
-          })).catch((ii => {
-            console.error("Failed to save a creator product", ii), yi({
+              Vt((0, pt.q)(Bt, nt)), st(!1)
+            } else qt(Bt.product)
+          })).catch((tt => {
+            console.error("Failed to save a creator product", tt), Vt({
               field: null,
               key: "creatorMonetise:saveFailed"
-            }), fi(!1)
+            }), st(!1)
           }))
         },
-        Ai = null === Wi ? null : Wi.live,
-        Mi = null !== Wi && null !== Ai && (null !== Wi.draft || (0, Li.k)(Wi)) && (0, ki.jsx)(Ii.U, {
+        lt = null === Nt ? null : Nt.live,
+        ot = null !== Nt && null !== lt && (null !== Nt.draft || (0, Gt.m)(Nt)) && (0, ct.jsx)(Dt.X, {
           className: "CreatorProductEditorBackToLive",
-          disabled: Vi,
+          disabled: yt,
           onClick: () => {
-            ai(Ai)
+            zt(lt)
           },
-          children: vi(null === Wi.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
+          children: dt(null === Nt.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
         }),
-        bi = ii => {
-          fi(!0), yi(null), ii.then((ii => {
+        et = tt => {
+          st(!0), Vt(null), tt.then((tt => {
             const {
-              product: ui,
-              problemKey: Ui
-            } = "deleted" in ii ? {
+              product: rt,
+              problemKey: Bt
+            } = "deleted" in tt ? {
               product: null,
               problemKey: "creatorMonetise:saveConflict"
-            } : ii;
-            null !== Ui || null === ui ? (null !== ui && li(ui), ni(!1), yi({
+            } : tt;
+            null !== Bt || null === rt ? (null !== rt && Lt(rt), mt(!1), Vt({
               field: null,
-              key: null !== Ui && void 0 !== Ui ? Ui : "creatorMonetise:saveFailed"
-            }), fi(!1)) : xi(ui)
+              key: null !== Bt && void 0 !== Bt ? Bt : "creatorMonetise:saveFailed"
+            }), st(!1)) : qt(rt)
           }))
         },
-        wi = null !== Ni && null === Ni.field && (0, ki.jsx)("div", {
+        vt = null !== Ct && null === Ct.field && (0, ct.jsx)("div", {
           className: "CreatorProductEditorAnswer",
-          children: vi(Ni.key, Ei.d)
+          children: dt(Ct.key, pt.h)
         }),
-        iu = null !== Wi && (0, ki.jsxs)(ki.Fragment, {
-          children: [Mi, (0, ki.jsx)(Bi.b, {
-            product: Wi,
-            disabled: Vi,
+        Et = null !== Nt && (0, ct.jsxs)(ct.Fragment, {
+          children: [ot, (0, ct.jsx)(It.b, {
+            product: Nt,
+            disabled: yt,
             asDeveloper: !1,
             askStop: () => {
-              yi(null), ni(!0)
+              Vt(null), mt(!0)
             },
-            act: bi
+            act: et
           })]
         }),
-        uu = `creatorMonetise:${Pi?"add":"edit"}Title_${ui}`;
-      return ji && null !== Wi ? (0, ki.jsx)(Bi.e, {
-        product: Wi,
-        saving: Vi,
-        answer: wi,
-        act: bi,
+        tr = `creatorMonetise:${nt?"add":"edit"}Title_${rt}`;
+      return bt && null !== Nt ? (0, ct.jsx)(It.e, {
+        product: Nt,
+        saving: yt,
+        answer: vt,
+        act: et,
         onKeep: () => {
-          ni(!1)
+          mt(!1)
         }
-      }) : (0, ki.jsxs)(Qi.h, {
-        close: Gi,
+      }) : (0, ct.jsxs)(Wt.g, {
+        close: Yt,
         className: "CreatorProductEditor",
-        title: ti ? "creatorMonetise:iconTitle" : uu,
+        title: wt ? "creatorMonetise:iconTitle" : tr,
         padStartsOn: "content",
-        confirm: ti ? void 0 : {
+        confirm: wt ? void 0 : {
           text: "creatorMonetise:sendForReview",
-          disabled: oi || Vi,
-          loading: Vi,
+          disabled: Jt || yt,
+          loading: yt,
           onClick: () => {
-            ci ? di(new Set(Object.keys(Ki))) : ai((0, Ei.g)(Di))
+            ut ? Zt(new Set(Object.keys(Tt))) : zt((0, pt.m)(Ut))
           }
         },
-        cancel: ti ? {
+        cancel: wt ? {
           text: "general:back",
           onClick: () => {
-            Ti(!1)
+            ht(!1)
           }
         } : {
           text: "general:cancel",
-          onClick: Gi
+          onClick: Yt
         },
-        footer: wi,
-        children: [ti && (0, ki.jsx)(Hi, {
-          picked: Di.icon,
-          assets: mi,
-          onPick: ii => {
-            Fi({
-              icon: ii
-            }), gi(!0), Ti(!1)
+        footer: vt,
+        children: [wt && (0, ct.jsx)(Ft, {
+          picked: Ut.icon,
+          assets: gt,
+          onPick: tt => {
+            At({
+              icon: tt
+            }), jt(!0), ht(!1)
           }
-        }), !ti && (0, ki.jsx)(Ji, {
-          kind: ui,
-          product: Wi,
-          statusAction: iu,
-          form: Di,
-          assets: mi,
-          skuFollowsName: Pi && !si,
-          iconFollowsName: Pi && !qi,
-          showCode: void 0 === Ki.sku,
-          problemOf: ii => {
-            if ((null === Ni || void 0 === Ni ? void 0 : Ni.field) === ii) return vi(Ni.key, Ei.d);
-            const ui = Xi.has(ii) ? Ki[ii] : void 0;
-            return void 0 === ui ? null : vi(ui, Ei.d)
+        }), !wt && (0, ct.jsx)(Ht, {
+          kind: rt,
+          product: Nt,
+          statusAction: Et,
+          form: Ut,
+          assets: gt,
+          skuFollowsName: nt && !Xt,
+          iconFollowsName: nt && !Ot,
+          showCode: void 0 === Tt.sku,
+          problemOf: tt => {
+            if ((null === Ct || void 0 === Ct ? void 0 : Ct.field) === tt) return dt(Ct.key, pt.h);
+            const rt = it.has(tt) ? Tt[tt] : void 0;
+            return void 0 === rt ? null : dt(rt, pt.h)
           },
-          update: Fi,
-          showProblem: ii => {
-            di((ui => new Set([...ui, ii])))
+          update: At,
+          showProblem: tt => {
+            Zt((rt => new Set([...rt, tt])))
           },
           onSkuTyped: () => {
-            Oi(!0)
+            Qt(!0)
           },
           onPickIcon: () => {
-            Ti(!0)
+            ht(!0)
           }
         })]
       })
     }
-    var uu = Ui(10188);
-    const Uu = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
+    var tr = Bt(10166);
+    const rr = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
 
-    function eu(ii) {
+    function Br(tt) {
       let {
-        TE: ui
-      } = ii;
+        Xp: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Ri.H)();
-      return (0, ki.jsxs)(Xi.e, {
+        t: Bt
+      } = (0, St.B)();
+      return (0, ct.jsxs)(it.d, {
         level: 2,
         surface: "card",
         className: "CreatorProductEmpty",
-        children: [(0, ki.jsx)("ol", {
+        children: [(0, ct.jsx)("ol", {
           className: "CreatorProductEmptySteps",
-          children: Uu.map(((ii, ui) => (0, ki.jsxs)("li", {
-            children: [(0, ki.jsx)("span", {
+          children: rr.map(((tt, rt) => (0, ct.jsxs)("li", {
+            children: [(0, ct.jsx)("span", {
               className: "CreatorProductEmptyStepNumber",
-              children: ui + 1
-            }), Ui(`creatorMonetise:${ii}`)]
-          }, ii)))
-        }), (0, ki.jsxs)(Ii.j, {
+              children: rt + 1
+            }), Bt(`creatorMonetise:${tt}`)]
+          }, tt)))
+        }), (0, ct.jsxs)(Dt.l, {
           className: "CreatorProductEmptyAdd",
-          onClick: ui,
-          children: [(0, ki.jsx)(mi.e, {
+          onClick: rt,
+          children: [(0, ct.jsx)(gt.b, {
             name: "plus"
-          }), Ui("creatorMonetise:add_product")]
+          }), Bt("creatorMonetise:add_product")]
         })]
       })
     }
 
-    function Ru(ii) {
-      var ui;
+    function kr(tt) {
+      var rt;
       let {
-        kind: Ui,
-        game: Wi,
-        countBySku: li,
-        assets: Gi,
-        canEdit: vi,
-        isDeveloper: Si,
-        onProduct: Pi,
-        onDeleted: Di
-      } = ii;
+        kind: Bt,
+        game: Nt,
+        countBySku: Lt,
+        assets: Yt,
+        canEdit: dt,
+        isDeveloper: xt,
+        onProduct: nt,
+        onDeleted: Ut
+      } = tt;
       const {
-        t: Xi
-      } = (0, Ri.H)(), [Qi, zi] = (0, ei.useState)(void 0), Yi = (0, ei.useMemo)((() => (0, Li.y)(Wi.products.filter((ii => ii.kind === Ui)))), [Wi.products, Ui]), di = Yi.filter((ii => "approved" === ii.status || "pendingReview" === ii.status)).length >= Zi.j[Ui], si = vi && "product" === Ui && 0 === Yi.length, Oi = (0, ei.useCallback)((ii => {
-        zi(ii)
-      }), []), ti = (0, ei.useCallback)((() => {
-        zi(null)
-      }), []), Ti = (0, ei.useCallback)((() => {
-        zi(void 0)
-      }), []), qi = void 0 === Qi || null === Qi ? null : null !== (ui = Yi.find((ii => ii.sku === Qi))) && void 0 !== ui ? ui : null;
-      return (0, ki.jsxs)("section", {
+        t: it
+      } = (0, St.B)(), [Wt, ft] = (0, kt.useState)(void 0), Kt = (0, kt.useMemo)((() => (0, Gt.z)(Nt.products.filter((tt => tt.kind === Bt)))), [Nt.products, Bt]), Zt = Kt.filter((tt => "approved" === tt.status || "pendingReview" === tt.status)).length >= Mt.k[Bt], Xt = dt && "product" === Bt && 0 === Kt.length, Qt = (0, kt.useCallback)((tt => {
+        ft(tt)
+      }), []), wt = (0, kt.useCallback)((() => {
+        ft(null)
+      }), []), ht = (0, kt.useCallback)((() => {
+        ft(void 0)
+      }), []), Ot = void 0 === Wt || null === Wt ? null : null !== (rt = Kt.find((tt => tt.sku === Wt))) && void 0 !== rt ? rt : null;
+      return (0, ct.jsxs)("section", {
         className: "StudioMonetiseSection",
-        children: [(0, ki.jsxs)("div", {
+        children: [(0, ct.jsxs)("div", {
           className: "CreatorProductListHead",
-          children: [(0, ki.jsxs)("div", {
+          children: [(0, ct.jsxs)("div", {
             className: "CreatorProductListTitle",
-            children: [(0, ki.jsxs)("h2", {
+            children: [(0, ct.jsxs)("h2", {
               className: "StudioMonetiseSectionTitle",
-              children: [(0, ki.jsx)(bi.b, {
-                kind: Ui
-              }), Xi(`creatorMonetise:${Ui}sTitle`)]
-            }), 0 === Yi.length && (0, ki.jsx)("p", {
+              children: [(0, ct.jsx)(et.e, {
+                kind: Bt
+              }), it(`creatorMonetise:${Bt}sTitle`)]
+            }), 0 === Kt.length && (0, ct.jsx)("p", {
               className: "StudioMonetiseSectionIntro",
-              children: Xi(`creatorMonetise:${Ui}sBody`)
+              children: it(`creatorMonetise:${Bt}sBody`)
             })]
-          }), vi && !si && (0, ki.jsxs)(Ii.e, {
+          }), dt && !Xt && (0, ct.jsxs)(Dt.g, {
             className: "CreatorProductListAdd",
-            disabled: di,
-            onClick: ti,
-            children: [(0, ki.jsx)(mi.e, {
+            disabled: Zt,
+            onClick: wt,
+            children: [(0, ct.jsx)(gt.b, {
               name: "plus"
-            }), Xi(`creatorMonetise:add_${Ui}`)]
+            }), it(`creatorMonetise:add_${Bt}`)]
           })]
-        }), vi && di && (0, ki.jsx)("div", {
+        }), dt && Zt && (0, ct.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Xi(`creatorMonetise:full_${Ui}`, {
-            count: Zi.j[Ui]
+          children: it(`creatorMonetise:full_${Bt}`, {
+            count: Mt.k[Bt]
           })
-        }), 0 === Yi.length && !vi && (0, ki.jsx)("div", {
+        }), 0 === Kt.length && !dt && (0, ct.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Xi(`creatorMonetise:none_${Ui}`)
-        }), si && (0, ki.jsx)(eu, {
-          TE: ti
-        }), Yi.length > 0 && (0, ki.jsx)("ul", {
+          children: it(`creatorMonetise:none_${Bt}`)
+        }), Xt && (0, ct.jsx)(Br, {
+          Xp: wt
+        }), Kt.length > 0 && (0, ct.jsx)("ul", {
           className: "CreatorProductRows",
-          children: Yi.map((ii => {
-            var ui;
-            return (0, ki.jsx)(uu.b, {
-              product: ii,
-              count: null === li ? null : null !== (ui = li.get(ii.sku)) && void 0 !== ui ? ui : 0,
-              assets: Gi,
-              isDeveloper: Si,
-              onEdit: vi ? Oi : void 0,
-              onProduct: Pi,
-              onDeleted: Di
-            }, ii.sku)
+          children: Kt.map((tt => {
+            var rt;
+            return (0, ct.jsx)(tr.e, {
+              product: tt,
+              count: null === Lt ? null : null !== (rt = Lt.get(tt.sku)) && void 0 !== rt ? rt : 0,
+              assets: Yt,
+              isDeveloper: xt,
+              onEdit: dt ? Qt : void 0,
+              onProduct: nt,
+              onDeleted: Ut
+            }, tt.sku)
           }))
-        }), void 0 !== Qi && (null === Qi || null !== qi) && (0, ki.jsx)(iu, {
-          kind: Ui,
-          game: Wi,
-          product: qi,
-          assets: Gi,
-          onSaved: Pi,
-          close: Ti
+        }), void 0 !== Wt && (null === Wt || null !== Ot) && (0, ct.jsx)(Et, {
+          kind: Bt,
+          game: Nt,
+          product: Ot,
+          assets: Yt,
+          onSaved: nt,
+          close: ht
         })]
       })
     }
-    var Wu = Ui(476),
-      mu = Ui(4469),
-      lu = Ui(9910);
-    const Gu = [{
+    var Sr = Bt(471),
+      Nr = Bt(4354),
+      gr = Bt(9921);
+    const Lr = [{
         id: "superGems",
-        icon: (0, ki.jsx)(mu.k, {}),
+        icon: (0, ct.jsx)(Nr.i, {}),
         lead: !0
       }, {
         id: "members",
-        icon: (0, ki.jsx)(mi.e, {
+        icon: (0, ct.jsx)(gt.b, {
           name: "user-group"
         })
       }, {
         id: "coresDelegated",
-        icon: (0, ki.jsx)(mu.d, {})
+        icon: (0, ct.jsx)(Nr.f, {})
       }],
-      Iu = [{
+      Yr = [{
         id: "total",
-        icon: (0, ki.jsx)(mi.e, {
+        icon: (0, ct.jsx)(gt.b, {
           name: "coins"
         }),
         lead: !0
-      }, ...lu.e];
+      }, ...gr.i];
 
-    function vu(ii) {
+    function Dr(tt) {
       let {
-        label: ui,
-        icon: Ui,
-        value: ei,
-        lead: Ri
-      } = ii;
-      return (0, ki.jsxs)(Xi.e, {
+        label: rt,
+        icon: Bt,
+        value: kt,
+        lead: St
+      } = tt;
+      return (0, ct.jsxs)(it.d, {
         level: 2,
         surface: "card",
         as: "li",
-        className: si()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: Ri
+        className: Xt()("StudioMonetiseSalesStat", {
+          StudioMonetiseSalesStatLead: St
         }),
-        children: [(0, ki.jsxs)("span", {
+        children: [(0, ct.jsxs)("span", {
           className: "StudioMonetiseSalesStatLabel",
-          children: [Ui, ui]
-        }), (0, ki.jsx)("span", {
+          children: [Bt, rt]
+        }), (0, ct.jsx)("span", {
           className: "StudioMonetiseSalesStatValue",
-          children: ei
+          children: kt
         })]
       })
     }
 
-    function Su(ii) {
+    function dr(tt) {
       let {
-        state: ui,
-        hasApproved: Ui,
-        earnings: ei
-      } = ii;
+        state: rt,
+        hasApproved: Bt,
+        earnings: kt
+      } = tt;
       const {
-        t: Wi
-      } = (0, Ri.H)(), li = "loaded" === ui.status && (ui.data.superGems > 0 || ui.data.bySku.length > 0);
-      return Ui || li || "error" === ui.status ? (0, ki.jsxs)("section", {
+        t: Nt
+      } = (0, St.B)(), Lt = "loaded" === rt.status && (rt.data.superGems > 0 || rt.data.bySku.length > 0);
+      return Bt || Lt || "error" === rt.status ? (0, ct.jsxs)("section", {
         className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, ki.jsxs)("h2", {
+        children: [(0, ct.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, ki.jsx)(mi.e, {
+          children: [(0, ct.jsx)(gt.b, {
             name: "coins"
-          }), Wi("creatorMonetise:salesTitle")]
-        }), (0, ki.jsx)("ul", {
+          }), Nt("creatorMonetise:salesTitle")]
+        }), (0, ct.jsx)("ul", {
           className: "StudioMonetiseSalesStats",
-          children: Gu.map((ii => {
+          children: Lr.map((tt => {
             let {
-              id: Ui,
-              icon: ei,
-              lead: Ri
-            } = ii;
-            return (0, ki.jsx)(vu, {
-              label: Wi(`creatorMonetise:sales_${Ui}`),
-              icon: ei,
-              value: "loaded" === ui.status ? ui.data[Ui].toLocaleString() : "\u2026",
-              lead: Ri
-            }, Ui)
+              id: Bt,
+              icon: kt,
+              lead: St
+            } = tt;
+            return (0, ct.jsx)(Dr, {
+              label: Nt(`creatorMonetise:sales_${Bt}`),
+              icon: kt,
+              value: "loaded" === rt.status ? rt.data[Bt].toLocaleString() : "\u2026",
+              lead: St
+            }, Bt)
           }))
-        }), "error" === ui.status && (0, ki.jsx)("p", {
+        }), "error" === rt.status && (0, ct.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: Wi("creatorMonetise:salesFailed")
-        }), null !== ei && (0, ki.jsxs)(ki.Fragment, {
-          children: [(0, ki.jsx)("ul", {
+          children: Nt("creatorMonetise:salesFailed")
+        }), null !== kt && (0, ct.jsxs)(ct.Fragment, {
+          children: [(0, ct.jsx)("ul", {
             className: "StudioMonetiseSalesStats",
-            children: Iu.map((ii => {
+            children: Yr.map((tt => {
               let {
-                id: ui,
-                icon: Ui,
-                lead: Ri
-              } = ii;
-              return (0, ki.jsx)(vu, {
-                label: Wi(`creatorMonetise:earningsPerPlayer_${ui}`),
-                icon: Ui,
-                value: (0, lu.g)(ei[ui]),
-                lead: Ri
-              }, ui)
+                id: rt,
+                icon: Bt,
+                lead: St
+              } = tt;
+              return (0, ct.jsx)(Dr, {
+                label: Nt(`creatorMonetise:earningsPerPlayer_${rt}`),
+                icon: Bt,
+                value: (0, gr.l)(kt[rt]),
+                lead: St
+              }, rt)
             }))
-          }), (0, ki.jsx)("p", {
+          }), (0, ct.jsx)("p", {
             className: "StudioMonetiseSalesNote",
-            children: Wi("creatorMonetise:earningsPerPlayerNote", {
-              days: Wu.tb
+            children: Nt("creatorMonetise:earningsPerPlayerNote", {
+              days: Sr.mb
             })
           })]
-        }), null === ei && (0, ki.jsx)("p", {
+        }), null === kt && (0, ct.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: Wi("creatorMonetise:earningsPerPlayerNone", {
-            days: Wu.tb
+          children: Nt("creatorMonetise:earningsPerPlayerNone", {
+            days: Sr.mb
           })
         })]
       }) : null
     }
-    const Pu = [];
+    const xr = [];
 
-    function Du(ii) {
+    function nr(tt) {
       let {
-        status: ui
-      } = ii;
+        status: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Ri.H)(), [Wi, li] = (0, ei.useState)(!1), Gi = (0, Di.p)(ui, !0).canAccept, Pi = (0, ki.jsxs)(ki.Fragment, {
-        children: [(0, ki.jsx)(mi.e, {
-          name: Di.n.icon
-        }), Ui(Di.n.labelKey)]
+        t: Bt
+      } = (0, St.B)(), [Nt, Lt] = (0, kt.useState)(!1), Yt = (0, Ut.r)(rt, !0).canAccept, nt = (0, ct.jsxs)(ct.Fragment, {
+        children: [(0, ct.jsx)(gt.b, {
+          name: Ut.o.icon
+        }), Bt(Ut.o.labelKey)]
       });
-      return (0, ki.jsxs)("div", {
+      return (0, ct.jsxs)("div", {
         className: "StudioGameMonetiseEnable",
-        children: [(0, ki.jsx)("p", {
-          children: Ui(null !== ui.agreement ? "creatorMonetise:reacceptLine" : Di.n.lineKey)
-        }), Gi && (0, ki.jsx)(Ii.j, {
+        children: [(0, ct.jsx)("p", {
+          children: Bt(null !== rt.agreement ? "creatorMonetise:reacceptLine" : Ut.o.lineKey)
+        }), Yt && (0, ct.jsx)(Dt.l, {
           onClick: () => {
-            li(!0)
+            Lt(!0)
           },
-          children: Pi
-        }), !Gi && (0, ki.jsx)(Ii.j, {
-          to: vi.A.monetise,
-          children: Pi
-        }), Wi && (0, ki.jsx)(Si.c, {
+          children: nt
+        }), !Yt && (0, ct.jsx)(Dt.l, {
+          to: dt.s.monetise,
+          children: nt
+        }), Nt && (0, ct.jsx)(xt.d, {
           close: () => {
-            li(!1)
+            Lt(!1)
           },
           mode: {
             kind: "accept"
@@ -814,210 +814,210 @@ export const modules = {
       })
     }
 
-    function Zu(ii) {
+    function Ur(tt) {
       let {
-        schematicId: ui,
-        gameName: Ui,
-        published: Gi,
-        earnings: Ii,
-        isOwner: vi,
-        isDeveloper: Si
-      } = ii;
+        schematicId: rt,
+        gameName: Bt,
+        published: Yt,
+        earnings: Dt,
+        isOwner: dt,
+        isDeveloper: xt
+      } = tt;
       const {
-        t: Pi
-      } = (0, Ri.H)(), {
-        state: Di,
-        onProduct: Zi,
-        onDeleted: Xi
-      } = (0, Ci.y)(ui), Qi = (0, Ci.F)(ui), zi = (0, ei.useMemo)((() => "loaded" === Qi.status ? new Map(Qi.data.bySku.map((ii => {
+        t: nt
+      } = (0, St.B)(), {
+        state: Ut,
+        onProduct: Mt,
+        onDeleted: it
+      } = (0, Rt.A)(rt), Wt = (0, Rt.H)(rt), ft = (0, kt.useMemo)((() => "loaded" === Wt.status ? new Map(Wt.data.bySku.map((tt => {
         let {
-          sku: ui,
-          count: Ui
-        } = ii;
-        return [ui, Ui]
-      }))) : null), [Qi]), Yi = (0, Wi.d)(), di = "loaded" === Di.status ? Di.data.products : Pu, si = (0, ei.useMemo)((() => ({
-        schematicId: ui,
-        name: Ui,
-        published: Gi,
-        products: di
-      })), [ui, Ui, Gi, di]);
-      if ("loading" === Di.status) return (0, ki.jsx)("div", {
+          sku: rt,
+          count: Bt
+        } = tt;
+        return [rt, Bt]
+      }))) : null), [Wt]), Kt = (0, Nt.d)(), Zt = "loaded" === Ut.status ? Ut.data.products : xr, Xt = (0, kt.useMemo)((() => ({
+        schematicId: rt,
+        name: Bt,
+        published: Yt,
+        products: Zt
+      })), [rt, Bt, Yt, Zt]);
+      if ("loading" === Ut.status) return (0, ct.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, ki.jsx)(li.e, {})
+        children: (0, ct.jsx)(Lt.c, {})
       });
-      if ("error" === Di.status) return (0, ki.jsx)("div", {
+      if ("error" === Ut.status) return (0, ct.jsx)("div", {
         className: "StudioPageMessage",
-        children: Pi("creatorMonetise:productsFailed")
+        children: nt("creatorMonetise:productsFailed")
       });
-      const Oi = di.some((ii => "approved" === ii.status)),
-        ti = Si && !vi && di.some((ii => (0, Li.j)(ii)));
-      return (0, ki.jsxs)(ki.Fragment, {
-        children: [ti && (0, ki.jsx)("div", {
+      const Qt = Zt.some((tt => "approved" === tt.status)),
+        wt = xt && !dt && Zt.some((tt => (0, Gt.k)(tt)));
+      return (0, ct.jsxs)(ct.Fragment, {
+        children: [wt && (0, ct.jsx)("div", {
           className: "StudioMonetiseDevNote SmallTextLight",
-          children: Pi("creatorMonetise:devOnly")
-        }), Oi && !Gi && (0, ki.jsxs)("div", {
+          children: nt("creatorMonetise:devOnly")
+        }), Qt && !Yt && (0, ct.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, ki.jsx)(mi.e, {
+          children: [(0, ct.jsx)(gt.b, {
             name: "lock"
-          }), Pi("creatorMonetise:gameUnpublished")]
-        }), (0, ki.jsx)(Su, {
-          state: Qi,
-          hasApproved: Oi,
-          earnings: Ii
-        }), (0, ki.jsx)(Ru, {
+          }), nt("creatorMonetise:gameUnpublished")]
+        }), (0, ct.jsx)(dr, {
+          state: Wt,
+          hasApproved: Qt,
+          earnings: Dt
+        }), (0, ct.jsx)(kr, {
           kind: "product",
-          game: si,
-          countBySku: zi,
-          assets: Yi,
-          canEdit: vi,
-          isDeveloper: Si,
-          onProduct: Zi,
-          onDeleted: Xi
-        }), (0, ki.jsx)(Ru, {
+          game: Xt,
+          countBySku: ft,
+          assets: Kt,
+          canEdit: dt,
+          isDeveloper: xt,
+          onProduct: Mt,
+          onDeleted: it
+        }), (0, ct.jsx)(kr, {
           kind: "membership",
-          game: si,
-          countBySku: zi,
-          assets: Yi,
-          canEdit: vi,
-          isDeveloper: Si,
-          onProduct: Zi,
-          onDeleted: Xi
-        }), Si && !vi && (0, ki.jsx)(Xu, {
-          ownerDbId: Di.data.ownerDbId
+          game: Xt,
+          countBySku: ft,
+          assets: Kt,
+          canEdit: dt,
+          isDeveloper: xt,
+          onProduct: Mt,
+          onDeleted: it
+        }), xt && !dt && (0, ct.jsx)(Mr, {
+          ownerDbId: Ut.data.ownerDbId
         })]
       })
     }
 
-    function Xu(ii) {
+    function Mr(tt) {
       let {
-        ownerDbId: ui
-      } = ii;
+        ownerDbId: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Ri.H)();
-      return (0, ki.jsxs)(Gi.LinkPreserveSearch, {
+        t: Bt
+      } = (0, St.B)();
+      return (0, ct.jsxs)(Yt.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, Fi.d)(ui),
-        children: [Ui("creatorMonetise:creatorDashboard"), (0, ki.jsx)(mi.e, {
+        to: (0, At.d)(rt),
+        children: [Bt("creatorMonetise:creatorDashboard"), (0, ct.jsx)(gt.b, {
           name: "arrow-right"
         })]
       })
     }
 
-    function Qu(ii) {
+    function ir(tt) {
       let {
-        isDeveloper: ui,
-        ...Ui
-      } = ii;
+        isDeveloper: rt,
+        ...Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Ri.H)(), Wi = (0, Di.t)(void 0, {
+        t: kt
+      } = (0, St.B)(), Nt = (0, Ut.u)(void 0, {
         refresh: !0
       });
-      if ("loading" === Wi.kind) return (0, ki.jsx)("div", {
+      if ("loading" === Nt.kind) return (0, ct.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, ki.jsx)(li.e, {})
+        children: (0, ct.jsx)(Lt.c, {})
       });
-      if ("error" === Wi.kind) return (0, ki.jsx)("div", {
+      if ("error" === Nt.kind) return (0, ct.jsx)("div", {
         className: "StudioPageMessage",
-        children: ei("creatorMonetise:failedToLoad")
+        children: kt("creatorMonetise:failedToLoad")
       });
       const {
-        tab: mi
-      } = Wi.status;
-      return (0, ki.jsxs)(ki.Fragment, {
-        children: ["monetiseManage" === mi && (0, ki.jsx)(Zu, {
-          ...Ui,
+        tab: gt
+      } = Nt.status;
+      return (0, ct.jsxs)(ct.Fragment, {
+        children: ["monetiseManage" === gt && (0, ct.jsx)(Ur, {
+          ...Bt,
           isOwner: !0,
-          isDeveloper: ui
-        }), "monetiseRevoked" === mi && (0, ki.jsx)(Pi.e, {
-          status: Wi.status
-        }), "monetiseOnboarding" === mi && (0, ki.jsx)(Du, {
-          status: Wi.status
+          isDeveloper: rt
+        }), "monetiseRevoked" === gt && (0, ct.jsx)(nt.d, {
+          status: Nt.status
+        }), "monetiseOnboarding" === gt && (0, ct.jsx)(nr, {
+          status: Nt.status
         })]
       })
     }
 
-    function zu(ii) {
+    function Wr(tt) {
       let {
-        isOwner: ui,
-        isDeveloper: Ui,
-        ...ei
-      } = ii;
-      return (0, ki.jsxs)("div", {
+        isOwner: rt,
+        isDeveloper: Bt,
+        ...kt
+      } = tt;
+      return (0, ct.jsxs)("div", {
         className: "StudioMonetise StudioGameMonetise",
-        children: [ui && (0, ki.jsx)(Qu, {
-          ...ei,
-          isDeveloper: Ui
-        }), !ui && (0, ki.jsx)(Zu, {
-          ...ei,
+        children: [rt && (0, ct.jsx)(ir, {
+          ...kt,
+          isDeveloper: Bt
+        }), !rt && (0, ct.jsx)(Ur, {
+          ...kt,
           isOwner: !1,
-          isDeveloper: Ui
+          isDeveloper: Bt
         })]
       })
     }
   },
-  9910: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Si,
-      e: () => vi,
-      g: () => Ii
+  9921: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => xt,
+      i: () => dt,
+      l: () => Dt
     });
-    var ei = Ui(9905),
-      Ri = Ui(764),
-      Wi = Ui(1470),
-      mi = Ui(4469),
-      li = Ui(1815),
-      Gi = Ui(1366);
+    var kt = Bt(9915),
+      St = Bt(778),
+      Nt = Bt(1452),
+      gt = Bt(4354),
+      Lt = Bt(1787),
+      Yt = Bt(1338);
 
-    function Ii(ii) {
-      const ui = (0, ei.e)(ii);
-      return 0 === ui ? (0, Ri.Q)(Math.round(ii)) : ii.toLocaleString(void 0, {
-        minimumFractionDigits: ui,
-        maximumFractionDigits: ui
+    function Dt(tt) {
+      const rt = (0, kt.b)(tt);
+      return 0 === rt ? (0, St.J)(Math.round(tt)) : tt.toLocaleString(void 0, {
+        minimumFractionDigits: rt,
+        maximumFractionDigits: rt
       })
     }
-    const vi = [{
+    const dt = [{
       id: "superGems",
-      icon: (0, Gi.jsx)(mi.k, {})
+      icon: (0, Yt.jsx)(gt.i, {})
     }, {
       id: "memberCores",
-      icon: (0, Gi.jsx)(mi.d, {})
+      icon: (0, Yt.jsx)(gt.f, {})
     }];
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        earnings: ui
-      } = ii;
+        earnings: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return null === ui ? (0, Gi.jsx)("td", {
+        t: Bt
+      } = (0, Nt.B)();
+      return null === rt ? (0, Yt.jsx)("td", {
         children: "-"
-      }) : (0, Gi.jsxs)("td", {
+      }) : (0, Yt.jsxs)("td", {
         className: "StudioLeaderboardEarnings",
-        children: [(0, Gi.jsx)("div", {
+        children: [(0, Yt.jsx)("div", {
           className: "StudioLeaderboardEarningsTotal",
-          children: Ii(ui.total)
-        }), (0, Gi.jsx)("div", {
+          children: Dt(rt.total)
+        }), (0, Yt.jsx)("div", {
           className: "StudioLeaderboardEarningsParts",
-          children: vi.map((ii => {
+          children: dt.map((tt => {
             let {
-              id: ei,
-              icon: Ri
-            } = ii;
-            const Wi = Ui(`creatorMonetise:earningsPerPlayer_${ei}`),
-              mi = Ii(ui[ei]);
-            return (0, Gi.jsx)(li.i, {
-              tooltipInner: Wi,
+              id: kt,
+              icon: St
+            } = tt;
+            const Nt = Bt(`creatorMonetise:earningsPerPlayer_${kt}`),
+              gt = Dt(rt[kt]);
+            return (0, Yt.jsx)(Lt.h, {
+              tooltipInner: Nt,
               hoverOnly: !0,
-              children: (0, Gi.jsxs)("span", {
+              children: (0, Yt.jsxs)("span", {
                 className: "StudioLeaderboardEarningsPart",
                 role: "img",
-                "aria-label": `${Wi}: ${mi}`,
-                children: [Ri, mi]
+                "aria-label": `${Nt}: ${gt}`,
+                children: [St, gt]
               })
-            }, ei)
+            }, kt)
           }))
         })]
       })
@@ -1025,4 +1025,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

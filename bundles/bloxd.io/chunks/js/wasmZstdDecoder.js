@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ii = __webpack_require__.u,
-        ui = __webpack_require__.e,
-        Ui = {},
-        ei = {};
-      __webpack_require__.u = function(ui) {
-        return ii(ui) + (Ui.hasOwnProperty(ui) ? "?" + Ui[ui] : "")
-      }, __webpack_require__.e = function(Ri) {
-        return ui(Ri).catch((function(ui) {
-          var Wi = ei.hasOwnProperty(Ri) ? ei[Ri] : 4;
-          if (Wi < 1) {
-            var mi = ii(Ri);
-            if (ui.message = "Loading chunk " + Ri + " failed after 4 retries.\n(" + mi + ")", ui.request = mi, Ui[Ri] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete ei[Ri]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === ui.code) {
-              var li = __webpack_require__.miniCssF(Ri);
-              ui.message = ui.message.replace("Loading chunk", "Loading CSS chunk").replace(mi, li), ui.request = li, "function" === typeof reportError ? reportError(ui) : console.error(ui);
-              var Gi = [];
-              return __webpack_require__.f.j(Ri, Gi), Promise.all(Gi)
+      var tt = __webpack_require__.u,
+        rt = __webpack_require__.e,
+        Bt = {},
+        kt = {};
+      __webpack_require__.u = function(rt) {
+        return tt(rt) + (Bt.hasOwnProperty(rt) ? "?" + Bt[rt] : "")
+      }, __webpack_require__.e = function(St) {
+        return rt(St).catch((function(rt) {
+          var Nt = kt.hasOwnProperty(St) ? kt[St] : 4;
+          if (Nt < 1) {
+            var gt = tt(St);
+            if (rt.message = "Loading chunk " + St + " failed after 4 retries.\n(" + gt + ")", rt.request = gt, Bt[St] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete kt[St]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === rt.code) {
+              var Lt = __webpack_require__.miniCssF(St);
+              rt.message = rt.message.replace("Loading chunk", "Loading CSS chunk").replace(gt, Lt), rt.request = Lt, "function" === typeof reportError ? reportError(rt) : console.error(rt);
+              var Yt = [];
+              return __webpack_require__.f.j(St, Yt), Promise.all(Yt)
             }
-            throw ui
+            throw rt
           }
-          return new Promise((function(ii) {
-            var ui = 4 - Wi + 1;
+          return new Promise((function(tt) {
+            var rt = 4 - Nt + 1;
             setTimeout((function() {
-              var ui = "cache-bust=" + Date.now();
-              Ui[Ri] = ui, ei[Ri] = Wi - 1, ii(__webpack_require__.e(Ri))
-            }), function(ii) {
-              return 500 * Math.pow(2, ii)
-            }(ui))
+              var rt = "cache-bust=" + Date.now();
+              Bt[St] = rt, kt[St] = Nt - 1, tt(__webpack_require__.e(St))
+            }), function(tt) {
+              return 500 * Math.pow(2, tt)
+            }(rt))
           }))
         }))
       }
     }
   })();
 
-  function ii(ii) {
-    return ii instanceof Error ? ii.message : String(ii)
+  function tt(tt) {
+    return tt instanceof Error ? tt.message : String(tt)
   }
-  const ui = ArrayBuffer,
-    Ui = Uint8Array,
-    ei = Uint16Array,
-    Ri = Int16Array,
-    Wi = Int32Array,
-    mi = (ii, ui, ei) => {
-      if (Ui.prototype.slice) return Ui.prototype.slice.call(ii, ui, ei);
-      (null == ui || ui < 0) && (ui = 0), (null == ei || ei > ii.length) && (ei = ii.length);
-      const Ri = new Ui(ei - ui);
-      return Ri.set(ii.subarray(ui, ei)), Ri
+  const rt = ArrayBuffer,
+    Bt = Uint8Array,
+    kt = Uint16Array,
+    St = Int16Array,
+    Nt = Int32Array,
+    gt = (tt, rt, kt) => {
+      if (Bt.prototype.slice) return Bt.prototype.slice.call(tt, rt, kt);
+      (null == rt || rt < 0) && (rt = 0), (null == kt || kt > tt.length) && (kt = tt.length);
+      const St = new Bt(kt - rt);
+      return St.set(tt.subarray(rt, kt)), St
     },
-    li = (ii, ui, ei, Ri) => {
-      if (Ui.prototype.fill) return Ui.prototype.fill.call(ii, ui, ei, Ri);
-      for ((null == ei || ei < 0) && (ei = 0), (null == Ri || Ri > ii.length) && (Ri = ii.length); ei < Ri; ++ei) ii[ei] = ui;
-      return ii
+    Lt = (tt, rt, kt, St) => {
+      if (Bt.prototype.fill) return Bt.prototype.fill.call(tt, rt, kt, St);
+      for ((null == kt || kt < 0) && (kt = 0), (null == St || St > tt.length) && (St = tt.length); kt < St; ++kt) tt[kt] = rt;
+      return tt
     },
-    Gi = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Ii = (ii, ui, Ui) => {
-      const ei = new Error(ui || Gi[ii]);
-      if (ei.code = ii, Error.captureStackTrace && Error.captureStackTrace(ei, Ii), !Ui) throw ei;
-      return ei
+    Yt = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    Dt = (tt, rt, Bt) => {
+      const kt = new Error(rt || Yt[tt]);
+      if (kt.code = tt, Error.captureStackTrace && Error.captureStackTrace(kt, Dt), !Bt) throw kt;
+      return kt
     },
-    vi = (ii, ui, Ui) => {
-      let ei = 0,
-        Ri = 0;
-      for (; ei < Ui; ++ei) Ri |= ii[ui++] << (ei << 3);
-      return Ri
+    dt = (tt, rt, Bt) => {
+      let kt = 0,
+        St = 0;
+      for (; kt < Bt; ++kt) St |= tt[rt++] << (kt << 3);
+      return St
     },
-    Si = (ii, ui) => {
-      const ei = ii[0] | ii[1] << 8 | ii[2] << 16;
-      if (3126568 == ei && 253 == ii[3]) {
-        const ei = ii[4],
-          Ri = ei >> 5 & 1,
-          mi = ei >> 2 & 1,
-          li = 3 & ei,
-          Gi = ei >> 6;
-        8 & ei && Ii(0);
-        let Si = 6 - Ri;
-        const Pi = 3 == li ? 4 : li,
-          Di = vi(ii, Si, Pi);
-        Si += Pi;
-        const Zi = Gi ? 1 << Gi : Ri,
-          Xi = vi(ii, Si, Zi) + (1 == Gi && 256);
-        let Qi = Xi;
-        if (!Ri) {
-          const ui = 1 << 10 + (ii[5] >> 3);
-          Qi = ui + (ui >> 3) * (7 & ii[5])
+    xt = (tt, rt) => {
+      const kt = tt[0] | tt[1] << 8 | tt[2] << 16;
+      if (3126568 == kt && 253 == tt[3]) {
+        const kt = tt[4],
+          St = kt >> 5 & 1,
+          gt = kt >> 2 & 1,
+          Lt = 3 & kt,
+          Yt = kt >> 6;
+        8 & kt && Dt(0);
+        let xt = 6 - St;
+        const nt = 3 == Lt ? 4 : Lt,
+          Ut = dt(tt, xt, nt);
+        xt += nt;
+        const Mt = Yt ? 1 << Yt : St,
+          it = dt(tt, xt, Mt) + (1 == Yt && 256);
+        let Wt = it;
+        if (!St) {
+          const rt = 1 << 10 + (tt[5] >> 3);
+          Wt = rt + (rt >> 3) * (7 & tt[5])
         }
-        Qi > 2145386496 && Ii(1);
-        const zi = new Ui((1 == ui ? Xi || Qi : ui ? 0 : Qi) + 12);
-        return zi[0] = 1, zi[4] = 4, zi[8] = 8, {
-          b: Si + Zi,
+        Wt > 2145386496 && Dt(1);
+        const ft = new Bt((1 == rt ? it || Wt : rt ? 0 : Wt) + 12);
+        return ft[0] = 1, ft[4] = 4, ft[8] = 8, {
+          b: xt + Mt,
           y: 0,
           l: 0,
-          d: Di,
-          w: ui && 1 != ui ? ui : zi.subarray(12),
-          e: Qi,
-          o: new Wi(zi.buffer, 0, 3),
-          u: Xi,
-          c: mi,
-          m: Math.min(131072, Qi)
+          d: Ut,
+          w: rt && 1 != rt ? rt : ft.subarray(12),
+          e: Wt,
+          o: new Nt(ft.buffer, 0, 3),
+          u: it,
+          c: gt,
+          m: Math.min(131072, Wt)
         }
       }
-      if (25481893 == (ei >> 4 | ii[3] << 20)) return 8 + (((Ri = ii)[mi = 4] | Ri[mi + 1] << 8 | Ri[mi + 2] << 16 | Ri[mi + 3] << 24) >>> 0);
-      var Ri, mi;
-      Ii(0)
+      if (25481893 == (kt >> 4 | tt[3] << 20)) return 8 + (((St = tt)[gt = 4] | St[gt + 1] << 8 | St[gt + 2] << 16 | St[gt + 3] << 24) >>> 0);
+      var St, gt;
+      Dt(0)
     },
-    Pi = ii => {
-      let ui = 0;
-      for (; 1 << ui <= ii; ++ui);
-      return ui - 1
+    nt = tt => {
+      let rt = 0;
+      for (; 1 << rt <= tt; ++rt);
+      return rt - 1
     },
-    Di = (ii, Wi, mi) => {
-      let li = 4 + (Wi << 3);
-      const Gi = 5 + (15 & ii[Wi]);
-      Gi > mi && Ii(3);
-      const vi = 1 << Gi;
-      let Si = vi,
-        Di = -1,
-        Zi = -1,
-        Xi = -1,
-        Qi = vi;
-      const zi = new ui(512 + (vi << 2)),
-        Yi = new Ri(zi, 0, 256),
-        di = new ei(zi, 0, 256),
-        si = new ei(zi, 512, vi),
-        Oi = 512 + (vi << 1),
-        ti = new Ui(zi, Oi, vi),
-        Ti = new Ui(zi, Oi + vi);
-      for (; Di < 255 && Si > 0;) {
-        const ui = Pi(Si + 1),
-          Ui = li >> 3,
-          ei = (1 << ui + 1) - 1;
-        let Ri = (ii[Ui] | ii[Ui + 1] << 8 | ii[Ui + 2] << 16) >> (7 & li) & ei;
-        const Wi = (1 << ui) - 1,
-          mi = ei - Si - 1,
-          Gi = Ri & Wi;
-        if (Gi < mi ? (li += ui, Ri = Gi) : (li += ui + 1, Ri > Wi && (Ri -= mi)), Yi[++Di] = --Ri, -1 == Ri ? (Si += Ri, ti[--Qi] = Di) : Si -= Ri, !Ri)
+    Ut = (tt, Nt, gt) => {
+      let Lt = 4 + (Nt << 3);
+      const Yt = 5 + (15 & tt[Nt]);
+      Yt > gt && Dt(3);
+      const dt = 1 << Yt;
+      let xt = dt,
+        Ut = -1,
+        Mt = -1,
+        it = -1,
+        Wt = dt;
+      const ft = new rt(512 + (dt << 2)),
+        Kt = new St(ft, 0, 256),
+        Zt = new kt(ft, 0, 256),
+        Xt = new kt(ft, 512, dt),
+        Qt = 512 + (dt << 1),
+        wt = new Bt(ft, Qt, dt),
+        ht = new Bt(ft, Qt + dt);
+      for (; Ut < 255 && xt > 0;) {
+        const rt = nt(xt + 1),
+          Bt = Lt >> 3,
+          kt = (1 << rt + 1) - 1;
+        let St = (tt[Bt] | tt[Bt + 1] << 8 | tt[Bt + 2] << 16) >> (7 & Lt) & kt;
+        const Nt = (1 << rt) - 1,
+          gt = kt - xt - 1,
+          Yt = St & Nt;
+        if (Yt < gt ? (Lt += rt, St = Yt) : (Lt += rt + 1, St > Nt && (St -= gt)), Kt[++Ut] = --St, -1 == St ? (xt += St, wt[--Wt] = Ut) : xt -= St, !St)
           do {
-            const ui = li >> 3;
-            Zi = (ii[ui] | ii[ui + 1] << 8) >> (7 & li) & 3, li += 2, Di += Zi
-          } while (3 == Zi)
-      }(Di > 255 || Si) && Ii(0);
-      let qi = 0;
-      const gi = (vi >> 1) + (vi >> 3) + 3,
-        ri = vi - 1;
-      for (let ui = 0; ui <= Di; ++ui) {
-        const ii = Yi[ui];
-        if (ii < 1) di[ui] = -ii;
+            const rt = Lt >> 3;
+            Mt = (tt[rt] | tt[rt + 1] << 8) >> (7 & Lt) & 3, Lt += 2, Ut += Mt
+          } while (3 == Mt)
+      }(Ut > 255 || xt) && Dt(0);
+      let Ot = 0;
+      const jt = (dt >> 1) + (dt >> 3) + 3,
+        Pt = dt - 1;
+      for (let rt = 0; rt <= Ut; ++rt) {
+        const tt = Kt[rt];
+        if (tt < 1) Zt[rt] = -tt;
         else
-          for (Xi = 0; Xi < ii; ++Xi) {
-            ti[qi] = ui;
+          for (it = 0; it < tt; ++it) {
+            wt[Ot] = rt;
             do {
-              qi = qi + gi & ri
-            } while (qi >= Qi)
+              Ot = Ot + jt & Pt
+            } while (Ot >= Wt)
           }
       }
-      for (qi && Ii(0), Xi = 0; Xi < vi; ++Xi) {
-        const ii = di[ti[Xi]]++,
-          ui = Ti[Xi] = Gi - Pi(ii);
-        si[Xi] = (ii << ui) - vi
+      for (Ot && Dt(0), it = 0; it < dt; ++it) {
+        const tt = Zt[wt[it]]++,
+          rt = ht[it] = Yt - nt(tt);
+        Xt[it] = (tt << rt) - dt
       }
-      return [li + 7 >> 3, {
-        b: Gi,
-        s: ti,
-        n: Ti,
-        t: si
+      return [Lt + 7 >> 3, {
+        b: Yt,
+        s: wt,
+        n: ht,
+        t: Xt
       }]
     },
-    Zi = Di(new Ui([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Xi = Di(new Ui([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Qi = Di(new Ui([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    zi = (ii, ui) => {
-      const Ui = ii.length,
-        ei = new Wi(Ui);
-      for (let Ri = 0; Ri < Ui; ++Ri) ei[Ri] = ui, ui += 1 << ii[Ri];
-      return ei
+    Mt = Ut(new Bt([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    it = Ut(new Bt([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Wt = Ut(new Bt([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    ft = (tt, rt) => {
+      const Bt = tt.length,
+        kt = new Nt(Bt);
+      for (let St = 0; St < Bt; ++St) kt[St] = rt, rt += 1 << tt[St];
+      return kt
     },
-    Yi = new Ui(new Wi([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    di = zi(Yi, 0),
-    si = new Ui(new Wi([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Oi = zi(si, 3),
-    ti = (ii, ui, Ui) => {
-      const ei = ii.length,
-        Ri = ui.length,
-        Wi = ii[ei - 1],
-        mi = (1 << Ui.b) - 1,
-        li = -Ui.b;
-      Wi || Ii(0);
-      let Gi = 0,
-        vi = Ui.b,
-        Si = (ei << 3) - 8 + Pi(Wi) - vi,
-        Di = -1;
-      for (; Si > li && Di < Ri;) {
-        const ei = Si >> 3;
-        Gi = (Gi << vi | (ii[ei] | ii[ei + 1] << 8 | ii[ei + 2] << 16) >> (7 & Si)) & mi, ui[++Di] = Ui.s[Gi], Si -= vi = Ui.n[Gi]
+    Kt = new Bt(new Nt([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    Zt = ft(Kt, 0),
+    Xt = new Bt(new Nt([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    Qt = ft(Xt, 3),
+    wt = (tt, rt, Bt) => {
+      const kt = tt.length,
+        St = rt.length,
+        Nt = tt[kt - 1],
+        gt = (1 << Bt.b) - 1,
+        Lt = -Bt.b;
+      Nt || Dt(0);
+      let Yt = 0,
+        dt = Bt.b,
+        xt = (kt << 3) - 8 + nt(Nt) - dt,
+        Ut = -1;
+      for (; xt > Lt && Ut < St;) {
+        const kt = xt >> 3;
+        Yt = (Yt << dt | (tt[kt] | tt[kt + 1] << 8 | tt[kt + 2] << 16) >> (7 & xt)) & gt, rt[++Ut] = Bt.s[Yt], xt -= dt = Bt.n[Yt]
       }
-      Si == li && Di + 1 == Ri || Ii(0)
+      xt == Lt && Ut + 1 == St || Dt(0)
     },
-    Ti = (ii, ui, Ui) => {
-      let ei = 6;
-      const Ri = ui.length + 3 >> 2,
-        Wi = Ri << 1,
-        mi = Ri + Wi;
-      ti(ii.subarray(ei, ei += ii[0] | ii[1] << 8), ui.subarray(0, Ri), Ui), ti(ii.subarray(ei, ei += ii[2] | ii[3] << 8), ui.subarray(Ri, Wi), Ui), ti(ii.subarray(ei, ei += ii[4] | ii[5] << 8), ui.subarray(Wi, mi), Ui), ti(ii.subarray(ei), ui.subarray(mi), Ui)
+    ht = (tt, rt, Bt) => {
+      let kt = 6;
+      const St = rt.length + 3 >> 2,
+        Nt = St << 1,
+        gt = St + Nt;
+      wt(tt.subarray(kt, kt += tt[0] | tt[1] << 8), rt.subarray(0, St), Bt), wt(tt.subarray(kt, kt += tt[2] | tt[3] << 8), rt.subarray(St, Nt), Bt), wt(tt.subarray(kt, kt += tt[4] | tt[5] << 8), rt.subarray(Nt, gt), Bt), wt(tt.subarray(kt), rt.subarray(gt), Bt)
     },
-    qi = (ii, ui, Ri) => {
-      let Wi = ui.b;
-      const Gi = ii[Wi],
-        vi = Gi >> 1 & 3;
-      ui.l = 1 & Gi;
-      const Si = Gi >> 3 | ii[Wi + 1] << 5 | ii[Wi + 2] << 13,
-        zi = (Wi += 3) + Si;
-      if (1 == vi) {
-        if (Wi >= ii.length) return;
-        return ui.b = Wi + 1, Ri ? (li(Ri, ii[Wi], ui.y, ui.y += Si), Ri) : li(new Ui(Si), ii[Wi])
+    Ot = (tt, rt, St) => {
+      let Nt = rt.b;
+      const Yt = tt[Nt],
+        dt = Yt >> 1 & 3;
+      rt.l = 1 & Yt;
+      const xt = Yt >> 3 | tt[Nt + 1] << 5 | tt[Nt + 2] << 13,
+        ft = (Nt += 3) + xt;
+      if (1 == dt) {
+        if (Nt >= tt.length) return;
+        return rt.b = Nt + 1, St ? (Lt(St, tt[Nt], rt.y, rt.y += xt), St) : Lt(new Bt(xt), tt[Nt])
       }
-      if (!(zi > ii.length)) {
-        if (0 == vi) return ui.b = zi, Ri ? (Ri.set(ii.subarray(Wi, zi), ui.y), ui.y += Si, Ri) : mi(ii, Wi, zi);
-        if (2 == vi) {
-          const Gi = ii[Wi],
-            vi = 3 & Gi,
-            Si = Gi >> 2 & 3;
-          let qi = Gi >> 4,
-            gi = 0,
-            ri = 0;
-          vi < 2 ? 1 & Si ? qi |= ii[++Wi] << 4 | (2 & Si && ii[++Wi] << 12) : qi = Gi >> 3 : (ri = Si, Si < 2 ? (qi |= (63 & ii[++Wi]) << 4, gi = ii[Wi] >> 6 | ii[++Wi] << 2) : 2 == Si ? (qi |= ii[++Wi] << 4 | (3 & ii[++Wi]) << 12, gi = ii[Wi] >> 2 | ii[++Wi] << 6) : (qi |= ii[++Wi] << 4 | (63 & ii[++Wi]) << 12, gi = ii[Wi] >> 6 | ii[++Wi] << 2 | ii[++Wi] << 10)), ++Wi;
-          let ki = Ri ? Ri.subarray(ui.y, ui.y + ui.m) : new Ui(ui.m),
-            ji = ki.length - qi;
-          if (ji < 0 && Ii(0), 0 == vi) ki.set(ii.subarray(Wi, Wi += qi), ji);
-          else if (1 == vi) li(ki, ii[Wi++], ji);
+      if (!(ft > tt.length)) {
+        if (0 == dt) return rt.b = ft, St ? (St.set(tt.subarray(Nt, ft), rt.y), rt.y += xt, St) : gt(tt, Nt, ft);
+        if (2 == dt) {
+          const Yt = tt[Nt],
+            dt = 3 & Yt,
+            xt = Yt >> 2 & 3;
+          let Ot = Yt >> 4,
+            jt = 0,
+            Pt = 0;
+          dt < 2 ? 1 & xt ? Ot |= tt[++Nt] << 4 | (2 & xt && tt[++Nt] << 12) : Ot = Yt >> 3 : (Pt = xt, xt < 2 ? (Ot |= (63 & tt[++Nt]) << 4, jt = tt[Nt] >> 6 | tt[++Nt] << 2) : 2 == xt ? (Ot |= tt[++Nt] << 4 | (3 & tt[++Nt]) << 12, jt = tt[Nt] >> 2 | tt[++Nt] << 6) : (Ot |= tt[++Nt] << 4 | (63 & tt[++Nt]) << 12, jt = tt[Nt] >> 6 | tt[++Nt] << 2 | tt[++Nt] << 10)), ++Nt;
+          let ct = St ? St.subarray(rt.y, rt.y + rt.m) : new Bt(rt.m),
+            bt = ct.length - Ot;
+          if (bt < 0 && Dt(0), 0 == dt) ct.set(tt.subarray(Nt, Nt += Ot), bt);
+          else if (1 == dt) Lt(ct, tt[Nt++], bt);
           else {
-            let Ri = ui.h;
-            if (2 == vi) {
-              const mi = ((ii, ui) => {
-                let Ri = 0,
-                  Wi = -1;
-                const mi = new Ui(292),
-                  Gi = ii[ui],
-                  vi = mi.subarray(0, 256),
-                  Si = mi.subarray(256, 268),
-                  Zi = new ei(mi.buffer, 268);
-                if (Gi < 128) {
-                  const [Ui, ei] = Di(ii, ui + 1, 6), Ri = Ui << 3, mi = ii[ui += Gi];
-                  mi || Ii(0);
-                  let li = 0,
-                    Si = 0,
-                    Zi = ei.b,
-                    Xi = Zi,
-                    Qi = (++ui << 3) - 8 + Pi(mi);
-                  for (; Wi > 254 && Ii(0), Qi -= Zi, !(Qi < Ri);) {
-                    let ui = Qi >> 3;
-                    if (li += (ii[ui] | ii[ui + 1] << 8) >> (7 & Qi) & (1 << Zi) - 1, vi[++Wi] = ei.s[li], Qi -= Xi, Qi < Ri) break;
-                    ui = Qi >> 3, Si += (ii[ui] | ii[ui + 1] << 8) >> (7 & Qi) & (1 << Xi) - 1, vi[++Wi] = ei.s[Si], Zi = ei.n[li], li = ei.t[li], Xi = ei.n[Si], Si = ei.t[Si]
-                  }++Wi > 255 && Ii(0)
+            let St = rt.h;
+            if (2 == dt) {
+              const gt = ((tt, rt) => {
+                let St = 0,
+                  Nt = -1;
+                const gt = new Bt(292),
+                  Yt = tt[rt],
+                  dt = gt.subarray(0, 256),
+                  xt = gt.subarray(256, 268),
+                  Mt = new kt(gt.buffer, 268);
+                if (Yt < 128) {
+                  const [Bt, kt] = Ut(tt, rt + 1, 6), St = Bt << 3, gt = tt[rt += Yt];
+                  gt || Dt(0);
+                  let Lt = 0,
+                    xt = 0,
+                    Mt = kt.b,
+                    it = Mt,
+                    Wt = (++rt << 3) - 8 + nt(gt);
+                  for (; Nt > 254 && Dt(0), Wt -= Mt, !(Wt < St);) {
+                    let rt = Wt >> 3;
+                    if (Lt += (tt[rt] | tt[rt + 1] << 8) >> (7 & Wt) & (1 << Mt) - 1, dt[++Nt] = kt.s[Lt], Wt -= it, Wt < St) break;
+                    rt = Wt >> 3, xt += (tt[rt] | tt[rt + 1] << 8) >> (7 & Wt) & (1 << it) - 1, dt[++Nt] = kt.s[xt], Mt = kt.n[Lt], Lt = kt.t[Lt], it = kt.n[xt], xt = kt.t[xt]
+                  }++Nt > 255 && Dt(0)
                 } else {
-                  for (Wi = Gi - 127; Ri < Wi; Ri += 2) {
-                    const Ui = ii[++ui];
-                    vi[Ri] = Ui >> 4, vi[Ri + 1] = 15 & Ui
-                  }++ui
+                  for (Nt = Yt - 127; St < Nt; St += 2) {
+                    const Bt = tt[++rt];
+                    dt[St] = Bt >> 4, dt[St + 1] = 15 & Bt
+                  }++rt
                 }
-                let Xi = 0;
-                for (Ri = 0; Ri < Wi; ++Ri) {
-                  const ii = vi[Ri];
-                  ii > 11 && Ii(0), Xi += ii && 1 << ii - 1
+                let it = 0;
+                for (St = 0; St < Nt; ++St) {
+                  const tt = dt[St];
+                  tt > 11 && Dt(0), it += tt && 1 << tt - 1
                 }
-                const Qi = Pi(Xi) + 1,
-                  zi = 1 << Qi,
-                  Yi = zi - Xi;
-                for (Yi & Yi - 1 && Ii(0), vi[Wi++] = Pi(Yi) + 1, Ri = 0; Ri < Wi; ++Ri) {
-                  const ii = vi[Ri];
-                  ++Si[vi[Ri] = ii && Qi + 1 - ii]
+                const Wt = nt(it) + 1,
+                  ft = 1 << Wt,
+                  Kt = ft - it;
+                for (Kt & Kt - 1 && Dt(0), dt[Nt++] = nt(Kt) + 1, St = 0; St < Nt; ++St) {
+                  const tt = dt[St];
+                  ++xt[dt[St] = tt && Wt + 1 - tt]
                 }
-                const di = new Ui(zi << 1),
-                  si = di.subarray(0, zi),
-                  Oi = di.subarray(zi);
-                for (Zi[Qi] = 0, Ri = Qi; Ri > 0; --Ri) {
-                  const ii = Zi[Ri];
-                  li(Oi, Ri, ii, Zi[Ri - 1] = ii + Si[Ri] * (1 << Qi - Ri))
+                const Zt = new Bt(ft << 1),
+                  Xt = Zt.subarray(0, ft),
+                  Qt = Zt.subarray(ft);
+                for (Mt[Wt] = 0, St = Wt; St > 0; --St) {
+                  const tt = Mt[St];
+                  Lt(Qt, St, tt, Mt[St - 1] = tt + xt[St] * (1 << Wt - St))
                 }
-                for (Zi[0] != zi && Ii(0), Ri = 0; Ri < Wi; ++Ri) {
-                  const ii = vi[Ri];
-                  if (ii) {
-                    const ui = Zi[ii];
-                    li(si, Ri, ui, Zi[ii] = ui + (1 << Qi - ii))
+                for (Mt[0] != ft && Dt(0), St = 0; St < Nt; ++St) {
+                  const tt = dt[St];
+                  if (tt) {
+                    const rt = Mt[tt];
+                    Lt(Xt, St, rt, Mt[tt] = rt + (1 << Wt - tt))
                   }
                 }
-                return [ui, {
-                  n: Oi,
-                  b: Qi,
-                  s: si
+                return [rt, {
+                  n: Qt,
+                  b: Wt,
+                  s: Xt
                 }]
-              })(ii, Wi);
-              gi += Wi - (Wi = mi[0]), ui.h = Ri = mi[1]
-            } else Ri || Ii(0);
-            (ri ? Ti : ti)(ii.subarray(Wi, Wi += gi), ki.subarray(ji), Ri)
+              })(tt, Nt);
+              jt += Nt - (Nt = gt[0]), rt.h = St = gt[1]
+            } else St || Dt(0);
+            (Pt ? ht : wt)(tt.subarray(Nt, Nt += jt), ct.subarray(bt), St)
           }
-          let ni = ii[Wi++];
-          if (ni) {
-            255 == ni ? ni = 32512 + (ii[Wi++] | ii[Wi++] << 8) : ni > 127 && (ni = ni - 128 << 8 | ii[Wi++]);
-            const li = ii[Wi++];
-            3 & li && Ii(0);
-            const Gi = [Xi, Qi, Zi];
-            for (let Ri = 2; Ri > -1; --Ri) {
-              const mi = li >> 2 + (Ri << 1) & 3;
-              if (1 == mi) {
-                const ui = new Ui([0, 0, ii[Wi++]]);
-                Gi[Ri] = {
-                  s: ui.subarray(2, 3),
-                  n: ui.subarray(0, 1),
-                  t: new ei(ui.buffer, 0, 1),
+          let mt = tt[Nt++];
+          if (mt) {
+            255 == mt ? mt = 32512 + (tt[Nt++] | tt[Nt++] << 8) : mt > 127 && (mt = mt - 128 << 8 | tt[Nt++]);
+            const Lt = tt[Nt++];
+            3 & Lt && Dt(0);
+            const Yt = [it, Wt, Mt];
+            for (let St = 2; St > -1; --St) {
+              const gt = Lt >> 2 + (St << 1) & 3;
+              if (1 == gt) {
+                const rt = new Bt([0, 0, tt[Nt++]]);
+                Yt[St] = {
+                  s: rt.subarray(2, 3),
+                  n: rt.subarray(0, 1),
+                  t: new kt(rt.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == mi ? [Wi, Gi[Ri]] = Di(ii, Wi, 9 - (1 & Ri)) : 3 == mi && (ui.t || Ii(0), Gi[Ri] = ui.t[Ri])
+              } else 2 == gt ? [Nt, Yt[St]] = Ut(tt, Nt, 9 - (1 & St)) : 3 == gt && (rt.t || Dt(0), Yt[St] = rt.t[St])
             }
-            const [vi, Si, ti] = ui.t = Gi, Ti = ii[zi - 1];
-            Ti || Ii(0);
-            let qi = (zi << 3) - 8 + Pi(Ti) - ti.b,
-              gi = qi >> 3,
-              ri = 0,
-              Vi = (ii[gi] | ii[gi + 1] << 8) >> (7 & qi) & (1 << ti.b) - 1;
-            gi = (qi -= Si.b) >> 3;
-            let Hi = (ii[gi] | ii[gi + 1] << 8) >> (7 & qi) & (1 << Si.b) - 1;
-            gi = (qi -= vi.b) >> 3;
-            let Ei = (ii[gi] | ii[gi + 1] << 8) >> (7 & qi) & (1 << vi.b) - 1;
-            for (++ni; --ni;) {
-              const Ui = ti.s[Vi],
-                ei = ti.n[Vi],
-                Ri = vi.s[Ei],
-                Wi = vi.n[Ei],
-                mi = Si.s[Hi],
-                li = Si.n[Hi];
-              gi = (qi -= mi) >> 3;
-              const Gi = 1 << mi;
-              let Pi = Gi + ((ii[gi] | ii[gi + 1] << 8 | ii[gi + 2] << 16 | ii[gi + 3] << 24) >>> (7 & qi) & Gi - 1);
-              gi = (qi -= si[Ri]) >> 3;
-              let Di = Oi[Ri] + ((ii[gi] | ii[gi + 1] << 8 | ii[gi + 2] << 16) >> (7 & qi) & (1 << si[Ri]) - 1);
-              gi = (qi -= Yi[Ui]) >> 3;
-              const Zi = di[Ui] + ((ii[gi] | ii[gi + 1] << 8 | ii[gi + 2] << 16) >> (7 & qi) & (1 << Yi[Ui]) - 1);
-              if ((qi < 0 || ji + Zi > ki.length || ri + Zi + Di > ki.length) && Ii(0), gi = (qi -= ei) >> 3, Vi = ti.t[Vi] + ((ii[gi] | ii[gi + 1] << 8) >> (7 & qi) & (1 << ei) - 1), gi = (qi -= Wi) >> 3, Ei = vi.t[Ei] + ((ii[gi] | ii[gi + 1] << 8) >> (7 & qi) & (1 << Wi) - 1), gi = (qi -= li) >> 3, Hi = Si.t[Hi] + ((ii[gi] | ii[gi + 1] << 8) >> (7 & qi) & (1 << li) - 1), Pi > 3) ui.o[2] = ui.o[1], ui.o[1] = ui.o[0], ui.o[0] = Pi -= 3;
+            const [dt, xt, wt] = rt.t = Yt, ht = tt[ft - 1];
+            ht || Dt(0);
+            let Ot = (ft << 3) - 8 + nt(ht) - wt.b,
+              jt = Ot >> 3,
+              Pt = 0,
+              yt = (tt[jt] | tt[jt + 1] << 8) >> (7 & Ot) & (1 << wt.b) - 1;
+            jt = (Ot -= xt.b) >> 3;
+            let Ft = (tt[jt] | tt[jt + 1] << 8) >> (7 & Ot) & (1 << xt.b) - 1;
+            jt = (Ot -= dt.b) >> 3;
+            let pt = (tt[jt] | tt[jt + 1] << 8) >> (7 & Ot) & (1 << dt.b) - 1;
+            for (++mt; --mt;) {
+              const Bt = wt.s[yt],
+                kt = wt.n[yt],
+                St = dt.s[pt],
+                Nt = dt.n[pt],
+                gt = xt.s[Ft],
+                Lt = xt.n[Ft];
+              jt = (Ot -= gt) >> 3;
+              const Yt = 1 << gt;
+              let nt = Yt + ((tt[jt] | tt[jt + 1] << 8 | tt[jt + 2] << 16 | tt[jt + 3] << 24) >>> (7 & Ot) & Yt - 1);
+              jt = (Ot -= Xt[St]) >> 3;
+              let Ut = Qt[St] + ((tt[jt] | tt[jt + 1] << 8 | tt[jt + 2] << 16) >> (7 & Ot) & (1 << Xt[St]) - 1);
+              jt = (Ot -= Kt[Bt]) >> 3;
+              const Mt = Zt[Bt] + ((tt[jt] | tt[jt + 1] << 8 | tt[jt + 2] << 16) >> (7 & Ot) & (1 << Kt[Bt]) - 1);
+              if ((Ot < 0 || bt + Mt > ct.length || Pt + Mt + Ut > ct.length) && Dt(0), jt = (Ot -= kt) >> 3, yt = wt.t[yt] + ((tt[jt] | tt[jt + 1] << 8) >> (7 & Ot) & (1 << kt) - 1), jt = (Ot -= Nt) >> 3, pt = dt.t[pt] + ((tt[jt] | tt[jt + 1] << 8) >> (7 & Ot) & (1 << Nt) - 1), jt = (Ot -= Lt) >> 3, Ft = xt.t[Ft] + ((tt[jt] | tt[jt + 1] << 8) >> (7 & Ot) & (1 << Lt) - 1), nt > 3) rt.o[2] = rt.o[1], rt.o[1] = rt.o[0], rt.o[0] = nt -= 3;
               else {
-                const ii = Pi - (0 != Zi);
-                ii ? (Pi = 3 == ii ? ui.o[0] - 1 : ui.o[ii], ii > 1 && (ui.o[2] = ui.o[1]), ui.o[1] = ui.o[0], ui.o[0] = Pi) : Pi = ui.o[0]
+                const tt = nt - (0 != Mt);
+                tt ? (nt = 3 == tt ? rt.o[0] - 1 : rt.o[tt], tt > 1 && (rt.o[2] = rt.o[1]), rt.o[1] = rt.o[0], rt.o[0] = nt) : nt = rt.o[0]
               }
-              for (let ii = 0; ii < Zi; ++ii) ki[ri + ii] = ki[ji + ii];
-              ri += Zi, ji += Zi;
-              let Xi = ri - Pi;
-              if (Xi < 0) {
-                let ii = -Xi;
-                const Ui = ui.e + Xi;
-                Ui < 0 && Ii(4), ii > Di && (ii = Di);
-                for (let ei = 0; ei < ii; ++ei) ki[ri + ei] = ui.w[Ui + ei];
-                ri += ii, Di -= ii, Xi = 0
+              for (let tt = 0; tt < Mt; ++tt) ct[Pt + tt] = ct[bt + tt];
+              Pt += Mt, bt += Mt;
+              let it = Pt - nt;
+              if (it < 0) {
+                let tt = -it;
+                const Bt = rt.e + it;
+                Bt < 0 && Dt(4), tt > Ut && (tt = Ut);
+                for (let kt = 0; kt < tt; ++kt) ct[Pt + kt] = rt.w[Bt + kt];
+                Pt += tt, Ut -= tt, it = 0
               }
-              for (let ii = 0; ii < Di; ++ii) ki[ri + ii] = ki[Xi + ii];
-              ri += Di
+              for (let tt = 0; tt < Ut; ++tt) ct[Pt + tt] = ct[it + tt];
+              Pt += Ut
             }
-            if (ri != ji)
-              for (; ji < ki.length;) ki[ri++] = ki[ji++];
-            else ri = ki.length;
-            Ri ? ui.y += ri : ki = mi(ki, 0, ri)
-          } else if (Ri) {
-            if (ui.y += qi, ji)
-              for (let ii = 0; ii < qi; ++ii) ki[ii] = ki[ji + ii]
-          } else ji && (ki = mi(ki, ji));
-          return ui.b = zi, ki
+            if (Pt != bt)
+              for (; bt < ct.length;) ct[Pt++] = ct[bt++];
+            else Pt = ct.length;
+            St ? rt.y += Pt : ct = gt(ct, 0, Pt)
+          } else if (St) {
+            if (rt.y += Ot, bt)
+              for (let tt = 0; tt < Ot; ++tt) ct[tt] = ct[bt + tt]
+          } else bt && (ct = gt(ct, bt));
+          return rt.b = ft, ct
         }
-        Ii(2)
+        Dt(2)
       }
     };
-  class gi {
+  class jt {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ii) {
-      this.size = ii
+    constructor(tt) {
+      this.size = tt
     }
-    push(ii) {
+    push(tt) {
       if (this.done) return;
-      if (this.parts.push(ii), this.held += ii.length, this.held < this.needed) return;
-      const ui = ((ii, ui) => {
-        if (1 == ii.length) return ii[0];
-        const ei = new Ui(ui);
-        for (let Ui = 0, Ri = 0; Ui < ii.length; ++Ui) {
-          const ui = ii[Ui];
-          ei.set(ui, Ri), Ri += ui.length
+      if (this.parts.push(tt), this.held += tt.length, this.held < this.needed) return;
+      const rt = ((tt, rt) => {
+        if (1 == tt.length) return tt[0];
+        const kt = new Bt(rt);
+        for (let Bt = 0, St = 0; Bt < tt.length; ++Bt) {
+          const rt = tt[Bt];
+          kt.set(rt, St), St += rt.length
         }
-        return ei
+        return kt
       })(this.parts, this.held);
-      let ei = this.st;
-      if (!ei) {
-        const ii = Si(ui, new Ui(0));
-        "number" != typeof ii && ii.u === this.size || Ii(0, `not a zstd frame of ${this.size} bytes`), ei = this.st = Si(ui, 1), ei.e = 0, this.output = ei.w
+      let kt = this.st;
+      if (!kt) {
+        const tt = xt(rt, new Bt(0));
+        "number" != typeof tt && tt.u === this.size || Dt(0, `not a zstd frame of ${this.size} bytes`), kt = this.st = xt(rt, 1), kt.e = 0, this.output = kt.w
       }
       for (;;) {
-        const ii = ui.length - ei.b;
-        if (ii < 3) {
+        const tt = rt.length - kt.b;
+        if (tt < 3) {
           this.needed = 3;
           break
         }
-        const Ui = ui[ei.b],
-          Ri = Ui >> 1 & 3;
-        3 == Ri && Ii(2);
-        const Wi = Ui >> 3 | ui[ei.b + 1] << 5 | ui[ei.b + 2] << 13;
-        Wi > ei.m && Ii(0), 0 == Ri && ei.y + Wi > ei.u && Ii(0);
-        const mi = 1 == Ri ? 4 : 3 + Wi;
-        if (ii < mi) {
-          this.needed = mi;
+        const Bt = rt[kt.b],
+          St = Bt >> 1 & 3;
+        3 == St && Dt(2);
+        const Nt = Bt >> 3 | rt[kt.b + 1] << 5 | rt[kt.b + 2] << 13;
+        Nt > kt.m && Dt(0), 0 == St && kt.y + Nt > kt.u && Dt(0);
+        const gt = 1 == St ? 4 : 3 + Nt;
+        if (tt < gt) {
+          this.needed = gt;
           break
         }
-        if (qi(ui, ei, ei.w) || Ii(5), ei.e = ei.y, (ei.y > ei.u || ei.l && ei.y != ei.u) && Ii(0), ei.l) {
+        if (Ot(rt, kt, kt.w) || Dt(5), kt.e = kt.y, (kt.y > kt.u || kt.l && kt.y != kt.u) && Dt(0), kt.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = ei.y;
-      const Ri = ui.subarray(ei.b);
-      this.parts = Ri.length ? [Ri] : [], this.held = Ri.length, ei.b = 0
+      this.decoded = kt.y;
+      const St = rt.subarray(kt.b);
+      this.parts = St.length ? [St] : [], this.held = St.length, kt.b = 0
     }
   }
-  class ri {
+  class Pt {
     post;
     href = "";
-    gS = null;
+    Ax = null;
     given = 0;
     stopped = !1;
-    constructor(ii) {
-      this.post = ii
+    constructor(tt) {
+      this.post = tt
     }
-    take(ui) {
+    take(rt) {
       if (!this.stopped) try {
-        this.answer(ui)
-      } catch (Ui) {
-        this.stop(Ui instanceof RangeError ? `out of memory decoding ${this.href}: ${ii(Ui)}` : `${this.href} did not decode: ${ii(Ui)}`)
+        this.answer(rt)
+      } catch (Bt) {
+        this.stop(Bt instanceof RangeError ? `out of memory decoding ${this.href}: ${tt(Bt)}` : `${this.href} did not decode: ${tt(Bt)}`)
       }
     }
-    answer(ii) {
-      if (null === this.gS) {
-        const [ui, Ui] = ii;
-        return this.href = ui, void(this.gS = new gi(Ui))
+    answer(tt) {
+      if (null === this.Ax) {
+        const [rt, Bt] = tt;
+        return this.href = rt, void(this.Ax = new jt(Bt))
       }
-      if (null === ii) return void this.stop(`${this.href} ended before its module did`);
-      const ui = this.gS;
-      ui.push(ii);
+      if (null === tt) return void this.stop(`${this.href} ended before its module did`);
+      const rt = this.Ax;
+      rt.push(tt);
       const {
-        output: Ui,
-        decoded: ei
-      } = ui;
-      if (null !== Ui && ei > this.given) {
-        const ii = Ui.slice(this.given, ei).buffer;
-        this.given = ei, this.post(ii, [ii])
+        output: Bt,
+        decoded: kt
+      } = rt;
+      if (null !== Bt && kt > this.given) {
+        const tt = Bt.slice(this.given, kt).buffer;
+        this.given = kt, this.post(tt, [tt])
       }
-      ui.done && this.stop(!0)
+      rt.done && this.stop(!0)
     }
-    stop(ii) {
-      this.stopped = !0, this.post(ii)
+    stop(tt) {
+      this.stopped = !0, this.post(tt)
     }
   }
-  const ki = globalThis.WorkerGlobalScope;
-  if (void 0 !== ki && globalThis instanceof ki) {
-    const ii = globalThis,
-      ui = new ri((function(ui) {
-        let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ii.postMessage(ui, Ui)
+  const ct = globalThis.WorkerGlobalScope;
+  if (void 0 !== ct && globalThis instanceof ct) {
+    const tt = globalThis,
+      rt = new Pt((function(rt) {
+        let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        tt.postMessage(rt, Bt)
       }));
-    ii.addEventListener("message", (ii => {
+    tt.addEventListener("message", (tt => {
       let {
-        data: Ui
-      } = ii;
-      ui.take(Ui)
+        data: Bt
+      } = tt;
+      rt.take(Bt)
     }))
   }
 })();

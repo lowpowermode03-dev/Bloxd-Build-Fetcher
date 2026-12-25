@@ -1,80 +1,80 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  10405: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Si,
-      c: () => Qi,
-      d: () => Pi,
-      h: () => li,
-      i: () => Ii,
-      j: () => vi,
-      m: () => Di,
-      o: () => zi,
-      r: () => Xi,
-      s: () => mi
+  10406: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      C: () => gt,
+      d: () => xt,
+      g: () => Wt,
+      i: () => nt,
+      m: () => Lt,
+      p: () => Dt,
+      r: () => dt,
+      v: () => Ut,
+      x: () => ft,
+      y: () => it
     });
-    var ei = Ui(171),
-      Ri = Ui(7465);
-    const Wi = 4;
+    var kt = Bt(155),
+      St = Bt(7341);
+    const Nt = 4;
 
-    function mi(ii) {
-      return Math.min(ii.winners.length, Wi)
+    function gt(tt) {
+      return Math.min(tt.winners.length, Nt)
     }
 
-    function li(ii, ui) {
-      var Ui;
-      let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Wi = new Set(ii.winnerIndices),
-        mi = new Set(ii.svpIndices),
-        li = ii.players.map(((Ui, li) => {
-          var Gi;
+    function Lt(tt, rt) {
+      var Bt;
+      let St = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Nt = new Set(tt.winnerIndices),
+        gt = new Set(tt.svpIndices),
+        Lt = tt.players.map(((Bt, Lt) => {
+          var Yt;
           return {
-            ...Ui,
-            index: li,
-            isLocal: null !== ui && Ui.id === ui,
-            isViewer: null !== Ri && Ri !== ui && Ui.id === Ri,
-            won: Wi.has(li),
-            isMvp: ii.mvpIndex === li,
-            isSvp: mi.has(li),
-            colour: ii.teams && null !== Ui.team && null !== (Gi = (0, ei.lb)(Ui.team)) && void 0 !== Gi ? Gi : null
+            ...Bt,
+            index: Lt,
+            isLocal: null !== rt && Bt.id === rt,
+            isViewer: null !== St && St !== rt && Bt.id === St,
+            won: Nt.has(Lt),
+            isMvp: tt.mvpIndex === Lt,
+            isSvp: gt.has(Lt),
+            colour: tt.teams && null !== Bt.team && null !== (Yt = (0, kt.bb)(Bt.team)) && void 0 !== Yt ? Yt : null
           }
         })),
-        Ii = null !== (Ui = li.find((ii => ii.isLocal))) && void 0 !== Ui ? Ui : null,
-        vi = ii.teams ? function(ii) {
-          const ui = new Map;
-          for (const ei of ii) {
-            var Ui;
-            const ii = null !== (Ui = ei.team) && void 0 !== Ui ? Ui : "";
-            let Ri = ui.get(ii);
-            void 0 === Ri && (Ri = {
-              team: ii,
-              colour: ei.colour,
+        Dt = null !== (Bt = Lt.find((tt => tt.isLocal))) && void 0 !== Bt ? Bt : null,
+        dt = tt.teams ? function(tt) {
+          const rt = new Map;
+          for (const kt of tt) {
+            var Bt;
+            const tt = null !== (Bt = kt.team) && void 0 !== Bt ? Bt : "";
+            let St = rt.get(tt);
+            void 0 === St && (St = {
+              team: tt,
+              colour: kt.colour,
               won: !1,
               rows: []
-            }, ui.set(ii, Ri)), Ri.won ||= ei.won, Ri.rows.push(ei)
+            }, rt.set(tt, St)), St.won ||= kt.won, St.rows.push(kt)
           }
-          return [...ui.values()]
-        }(li) : [{
+          return [...rt.values()]
+        }(Lt) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: li
+          rows: Lt
         }];
       return {
-        report: ii,
-        result: Gi(ii, Ii),
-        rows: li,
-        local: Ii,
-        groups: vi,
-        winners: li.filter((ii => ii.won && !0 !== ii.left)),
-        winningGroup: ii.teams ? vi.find((ii => ii.won)) : void 0,
-        advanced: Zi(ii, li)
+        report: tt,
+        result: Yt(tt, Dt),
+        rows: Lt,
+        local: Dt,
+        groups: dt,
+        winners: Lt.filter((tt => tt.won && !0 !== tt.left)),
+        winningGroup: tt.teams ? dt.find((tt => tt.won)) : void 0,
+        advanced: Mt(tt, Lt)
       }
     }
 
-    function Gi(ii, ui) {
-      switch (ii.outcome) {
+    function Yt(tt, rt) {
+      switch (tt.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,508 +82,508 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === ui ? "over" : ui.won ? "victory" : "defeat"
+          return null === rt ? "over" : rt.won ? "victory" : "defeat"
       }
     }
 
-    function Ii(ii) {
-      return ii.players.some((ii => null !== ii.place))
+    function Dt(tt) {
+      return tt.players.some((tt => null !== tt.place))
     }
 
-    function vi(ii) {
-      var ui;
-      return !0 === ii.left ? ii.index + 1 : null !== (ui = ii.place) && void 0 !== ui ? ui : ii.index + 1
+    function dt(tt) {
+      var rt;
+      return !0 === tt.left ? tt.index + 1 : null !== (rt = tt.place) && void 0 !== rt ? rt : tt.index + 1
     }
-    const Si = {
+    const xt = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Pi(ii, ui) {
-      var Ui, ei;
-      const Wi = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
-      return Wi ? Object.entries((0, Ri.l)(Wi)) : null !== (ei = ii.cosmetics) && void 0 !== ei ? ei : []
+    function nt(tt, rt) {
+      var Bt, kt;
+      const Nt = null === (Bt = rt[tt.id]) || void 0 === Bt ? void 0 : Bt.cosmetics;
+      return Nt ? Object.entries((0, St.n)(Nt)) : null !== (kt = tt.cosmetics) && void 0 !== kt ? kt : []
     }
 
-    function Di(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
-      return ei || (void 0 !== ii.cosmetics ? Object.fromEntries(ii.cosmetics) : void 0)
+    function Ut(tt, rt) {
+      var Bt;
+      const kt = null === (Bt = rt[tt.id]) || void 0 === Bt ? void 0 : Bt.cosmetics;
+      return kt || (void 0 !== tt.cosmetics ? Object.fromEntries(tt.cosmetics) : void 0)
     }
 
-    function Zi(ii, ui) {
-      return ii.advanced.map((ii => ({
-        ...ii,
-        columns: ii.columns.filter((ii => ui.some((ui => {
-          var Ui;
-          return 0 !== (null !== (Ui = ui.stats[ii.key]) && void 0 !== Ui ? Ui : 0)
+    function Mt(tt, rt) {
+      return tt.advanced.map((tt => ({
+        ...tt,
+        columns: tt.columns.filter((tt => rt.some((rt => {
+          var Bt;
+          return 0 !== (null !== (Bt = rt.stats[tt.key]) && void 0 !== Bt ? Bt : 0)
         }))))
-      }))).filter((ii => ii.columns.length > 0))
+      }))).filter((tt => tt.columns.length > 0))
     }
 
-    function Xi(ii) {
-      var ui;
-      const Ui = null === (ui = ii.winningGroup) || void 0 === ui ? void 0 : ui.rows;
-      return ii.groups.every((ii => 1 === ii.rows.length)) && 1 === (null === Ui || void 0 === Ui ? void 0 : Ui.length) && !0 !== Ui[0].left ? Ui[0] : void 0
+    function it(tt) {
+      var rt;
+      const Bt = null === (rt = tt.winningGroup) || void 0 === rt ? void 0 : rt.rows;
+      return tt.groups.every((tt => 1 === tt.rows.length)) && 1 === (null === Bt || void 0 === Bt ? void 0 : Bt.length) && !0 !== Bt[0].left ? Bt[0] : void 0
     }
-    const Qi = 3e3;
+    const Wt = 3e3;
 
-    function zi(ii) {
-      return "coop" !== ii.outcome
+    function ft(tt) {
+      return "coop" !== tt.outcome
     }
   },
-  10417: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      f: () => Ii
+  10414: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Yt,
+      h: () => Dt
     });
-    var ei = Ui(8154);
-    const Ri = "#35436e",
-      Wi = 3,
-      mi = "#35436e",
-      li = 4.5;
+    var kt = Bt(8120);
+    const St = "#35436e",
+      Nt = 3,
+      gt = "#35436e",
+      Lt = 4.5;
 
-    function Gi(ii) {
-      return vi(ii, Ri, Wi)
+    function Yt(tt) {
+      return dt(tt, St, Nt)
     }
 
-    function Ii(ii) {
-      return vi(ii, mi, li)
+    function Dt(tt) {
+      return dt(tt, gt, Lt)
     }
 
-    function vi(ii, ui, Ui) {
-      const Ri = Si((0, ei.e)(ui)),
-        Wi = ii => {
-          return ui = Si(ii), ei = Ri, (Math.max(ui, ei) + .05) / (Math.min(ui, ei) + .05) >= Ui;
-          var ui, ei
+    function dt(tt, rt, Bt) {
+      const St = xt((0, kt.c)(rt)),
+        Nt = tt => {
+          return rt = xt(tt), kt = St, (Math.max(rt, kt) + .05) / (Math.min(rt, kt) + .05) >= Bt;
+          var rt, kt
         },
-        mi = (0, ei.e)(ii);
-      if (Wi(mi)) return ii;
-      for (let li = 5; li < 100; li += 5) {
-        const ii = (0, ei.e)((0, ei.f)(mi.map((ii => ii + (255 - ii) * li / 100))));
-        if (Wi(ii)) return (0, ei.f)(ii)
+        gt = (0, kt.c)(tt);
+      if (Nt(gt)) return tt;
+      for (let Lt = 5; Lt < 100; Lt += 5) {
+        const tt = (0, kt.c)((0, kt.g)(gt.map((tt => tt + (255 - tt) * Lt / 100))));
+        if (Nt(tt)) return (0, kt.g)(tt)
       }
       return "#ffffff"
     }
 
-    function Si(ii) {
-      const [ui, Ui, ei] = ii.map((ii => {
-        const ui = ii / 255;
-        return ui <= .03928 ? ui / 12.92 : ((ui + .055) / 1.055) ** 2.4
+    function xt(tt) {
+      const [rt, Bt, kt] = tt.map((tt => {
+        const rt = tt / 255;
+        return rt <= .03928 ? rt / 12.92 : ((rt + .055) / 1.055) ** 2.4
       }));
-      return .2126 * ui + .7152 * Ui + .0722 * ei
+      return .2126 * rt + .7152 * Bt + .0722 * kt
     }
   },
-  10504: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      c: () => Ii
+  10505: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      g: () => Yt,
+      c: () => Dt
     });
-    var ei = Ui(7820),
-      Ri = Ui(1470),
-      Wi = Ui(1939),
-      mi = Ui(7315),
-      li = Ui(1366);
+    var kt = Bt(7762),
+      St = Bt(1452),
+      Nt = Bt(1902),
+      gt = Bt(7174),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        title: ui,
-        owner: Ui,
-        goBack: Gi,
-        children: Ii
-      } = ii;
+        title: rt,
+        owner: Bt,
+        goBack: Yt,
+        children: Dt
+      } = tt;
       const {
-        t: vi
-      } = (0, Ri.H)();
-      return (0, mi.d)(Gi), (0, li.jsxs)("div", {
+        t: dt
+      } = (0, St.B)();
+      return (0, gt.e)(Yt), (0, Lt.jsxs)("div", {
         className: "MatchListPage",
-        children: [(0, li.jsx)("div", {
+        children: [(0, Lt.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, li.jsx)("div", {
+          children: (0, Lt.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${ei})`
+              backgroundImage: `url(${kt})`
             }
           })
-        }), (0, li.jsx)("div", {
+        }), (0, Lt.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, li.jsx)(Wi.b, {
-            onClick: Gi,
-            children: vi("general:back")
+          children: (0, Lt.jsx)(Nt.e, {
+            onClick: Yt,
+            children: dt("general:back")
           })
-        }), (0, li.jsxs)("div", {
+        }), (0, Lt.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, li.jsxs)("h1", {
+          children: [(0, Lt.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [ui, null !== Ui && (0, li.jsx)("span", {
+            children: [rt, null !== Bt && (0, Lt.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: Ui
+              children: Bt
             })]
-          }), Ii]
+          }), Dt]
         })]
       })
     }
 
-    function Ii(ii) {
+    function Dt(tt) {
       let {
-        children: ui
-      } = ii;
-      return (0, li.jsx)("div", {
+        children: rt
+      } = tt;
+      return (0, Lt.jsx)("div", {
         className: "MatchListPageMessage",
-        children: ui
+        children: rt
       })
     }
   },
-  10515: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Di,
-      e: () => Xi,
-      i: () => Zi
+  10524: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Ut,
+      f: () => it,
+      h: () => Mt
     });
-    Ui(10390);
-    var ei = Ui(80),
-      Ri = Ui(10495),
-      Wi = Ui(1470),
-      mi = Ui(1803),
-      li = Ui(1970),
-      Gi = Ui(1939),
-      Ii = Ui(1845),
-      vi = Ui(10486),
-      Si = Ui(10480),
-      Pi = Ui(1366);
+    Bt(10388);
+    var kt = Bt(69),
+      St = Bt(10501),
+      Nt = Bt(1452),
+      gt = Bt(1781),
+      Lt = Bt(1938),
+      Yt = Bt(1902),
+      Dt = Bt(1815),
+      dt = Bt(10480),
+      xt = Bt(10477),
+      nt = Bt(1338);
 
-    function Di(ii) {
+    function Ut(tt) {
       let {
-        clips: ui,
-        saver: Ui,
-        goTo: mi,
-        openFullList: Gi
-      } = ii;
+        clips: rt,
+        saver: Bt,
+        goTo: gt,
+        openFullList: Yt
+      } = tt;
       const {
-        t: Ii
-      } = (0, Wi.H)(), [vi, Si] = (0, ei.useState)(!1), Di = Zi(ui);
-      if (0 === Di.length) return null;
-      const Qi = Di.length > Ri.g && !vi;
-      return (0, Pi.jsxs)("div", {
+        t: Dt
+      } = (0, Nt.B)(), [dt, xt] = (0, kt.useState)(!1), Ut = Mt(rt);
+      if (0 === Ut.length) return null;
+      const Wt = Ut.length > St.f && !dt;
+      return (0, nt.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, Pi.jsx)("div", {
+        children: [(0, nt.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: Ii("matchHistory:savedMatches")
-        }), (0, Pi.jsx)(Xi, {
-          clips: Qi ? Di.slice(0, Ri.g) : Di,
-          saver: Ui,
-          goTo: mi
-        }), Qi && (0, Pi.jsx)("button", {
+          children: Dt("matchHistory:savedMatches")
+        }), (0, nt.jsx)(it, {
+          clips: Wt ? Ut.slice(0, St.f) : Ut,
+          saver: Bt,
+          goTo: gt
+        }), Wt && (0, nt.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === Gi ? Si(!0) : Gi()
+            null === Yt ? xt(!0) : Yt()
           },
-          ...(0, li.getAnalyticsClickAttributes)({
+          ...(0, Lt.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: Ii("matchHistory:seeMore")
+          children: Dt("matchHistory:seeMore")
         })]
       })
     }
 
-    function Zi(ii) {
+    function Mt(tt) {
       const {
-        removed: ui
-      } = (0, vi.q)();
-      return ii.filter((ii => !ui.has(ii.key)))
+        removed: rt
+      } = (0, dt.l)();
+      return tt.filter((tt => !rt.has(tt.key)))
     }
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        clips: ui,
-        saver: Ui,
-        goTo: Ri
-      } = ii;
+        clips: rt,
+        saver: Bt,
+        goTo: St
+      } = tt;
       const {
-        t: Di,
-        selectedLanguage: Zi
-      } = (0, Wi.H)(), [Xi, Qi] = (0, ei.useState)(new Set), [zi] = (0, ei.useState)(Date.now), Yi = (0, Wi.s)(Zi.code, "homePage:profileTimeAgo");
-      return (0, Pi.jsx)("div", {
+        t: Ut,
+        selectedLanguage: Mt
+      } = (0, Nt.B)(), [it, Wt] = (0, kt.useState)(new Set), [ft] = (0, kt.useState)(Date.now), Kt = (0, Nt.m)(Mt.code, "homePage:profileTimeAgo");
+      return (0, nt.jsx)("div", {
         className: "MatchHistoryRows",
-        children: ui.map((ii => {
-          const ui = (0, Si.v)(ii.game);
-          return (0, Pi.jsxs)("div", {
+        children: rt.map((tt => {
+          const rt = (0, xt.w)(tt.game);
+          return (0, nt.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, Pi.jsxs)("button", {
+            children: [(0, nt.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                Ri((0, Si.A)(ii.key, ii.game))
+                St((0, xt.E)(tt.key, tt.game))
               },
-              ...(0, li.getAnalyticsClickAttributes)({
+              ...(0, Lt.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: ii.game
+                value: tt.game
               }),
-              children: [(0, Pi.jsx)(Ii.e, {
+              children: [(0, nt.jsx)(Dt.b, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, Pi.jsxs)("span", {
+              }), (0, nt.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, Pi.jsx)("span", {
+                children: [(0, nt.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === ui ? ii.game : Di(ui)
-                }), (0, Pi.jsx)("span", {
+                  children: null === rt ? tt.game : Ut(rt)
+                }), (0, nt.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: Di("homePage:profileTimeAgo", {
-                    time: (0, Si.C)(Yi, ii.at, zi)
+                  children: Ut("homePage:profileTimeAgo", {
+                    time: (0, xt.H)(Kt, tt.at, ft)
                   })
                 })]
-              }), (0, Pi.jsx)("span", {
+              }), (0, nt.jsx)("span", {
                 className: "VisuallyHidden",
-                children: Di("matchHistory:watch")
+                children: Ut("matchHistory:watch")
               })]
-            }), null !== Ui && (0, Pi.jsx)(Gi.N, {
+            }), null !== Bt && (0, nt.jsx)(Yt.R, {
               className: "SavedMatchRowRemove",
-              ariaLabel: Di("matchHistory:removeSaved"),
-              title: Di("matchHistory:removeSaved"),
+              ariaLabel: Ut("matchHistory:removeSaved"),
+              title: Ut("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: Xi.has(ii.clipId),
+              loading: it.has(tt.clipId),
               onClick: () => {
-                !async function(ii, ui) {
+                !async function(tt, rt) {
                   const {
-                    clipId: Ui
-                  } = ui;
-                  if (!0 !== await mi.NotificationProvider.showPromptPopup({
+                    clipId: Bt
+                  } = rt;
+                  if (!0 !== await gt.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  Qi((ii => new Set([...ii, Ui])));
-                  const ei = await ii.remove(Ui);
-                  Qi((ii => {
-                    const ui = new Set(ii);
-                    return ui.delete(Ui), ui
-                  })), ei ? (0, vi.i)(ui.key) : mi.NotificationProvider.showAlertPopup({
+                  Wt((tt => new Set([...tt, Bt])));
+                  const kt = await tt.remove(Bt);
+                  Wt((tt => {
+                    const rt = new Set(tt);
+                    return rt.delete(Bt), rt
+                  })), kt ? (0, dt.e)(rt.key) : gt.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(Ui, ii)
+                }(Bt, tt)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: ii.game
+                value: tt.game
               },
-              children: (0, Pi.jsx)(Ii.e, {
+              children: (0, nt.jsx)(Dt.b, {
                 name: "trash-can"
               })
             })]
-          }, ii.clipId)
+          }, tt.clipId)
         }))
       })
     }
   },
-  10510: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => Oi
+  10517: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => Qt
     });
-    Ui(10390);
-    var ei = Ui(80),
-      Ri = Ui(2020),
-      Wi = Ui(10486),
-      mi = Ui(2616),
-      li = Ui(1329),
-      Gi = Ui(1470),
-      Ii = Ui(1845),
-      vi = Ui(1956),
-      Si = Ui(2013),
-      Pi = Ui(1939),
-      Di = Ui(1397),
-      Zi = Ui(5203),
-      Xi = Ui(10504),
-      Qi = Ui(7832),
-      zi = Ui(10507),
-      Yi = Ui(10480),
-      di = Ui(10515),
-      si = Ui(1366);
+    Bt(10388);
+    var kt = Bt(69),
+      St = Bt(1989),
+      Nt = Bt(10480),
+      gt = Bt(2571),
+      Lt = Bt(1316),
+      Yt = Bt(1452),
+      Dt = Bt(1815),
+      dt = Bt(1912),
+      xt = Bt(1977),
+      nt = Bt(1902),
+      Ut = Bt(1366),
+      Mt = Bt(5086),
+      it = Bt(10505),
+      Wt = Bt(7783),
+      ft = Bt(10510),
+      Kt = Bt(10477),
+      Zt = Bt(10524),
+      Xt = Bt(1338);
 
-    function Oi() {
-      var ii;
+    function Qt() {
+      var tt;
       const {
-        t: ui
-      } = (0, Gi.H)(), Ui = (0, Si.useNavigatePreserveSearch)(), Oi = (0, Ri.x)(), {
-        urlId: ti = ""
-      } = (0, Ri.C)(), {
-        userContext: Ti,
-        isUserContextUpdating: qi
-      } = (0, Di.d)(), [gi, ri] = (0, ei.useState)({
+        t: rt
+      } = (0, Yt.B)(), Bt = (0, xt.useNavigatePreserveSearch)(), Qt = (0, St.q)(), {
+        urlId: wt = ""
+      } = (0, St.x)(), {
+        userContext: ht,
+        isUserContextUpdating: Ot
+      } = (0, Ut.e)(), [jt, Pt] = (0, kt.useState)({
         status: "loading"
-      }), [ki, ji] = (0, ei.useState)(0), ni = (0, Wi.q)().version, Vi = (0, ei.useRef)(null);
-      (0, ei.useEffect)((() => {
-        mi.gameBridge.send("leaveGame", {
+      }), [ct, bt] = (0, kt.useState)(0), mt = (0, Nt.l)().version, yt = (0, kt.useRef)(null);
+      (0, kt.useEffect)((() => {
+        gt.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), li.h.close({
+        }), Lt.g.close({
           gameState: "landingPage"
         })
-      }), [Oi.key]), (0, ei.useEffect)((() => {
-        if (qi) return void(Vi.current = null);
-        let ii = !1;
-        const ui = Vi.current,
-          Ui = null !== ui && ui.urlId === ti && ui.userContext === Ti && ui.attempt === ki;
-        return Vi.current = {
-          urlId: ti,
-          userContext: Ti,
-          attempt: ki
-        }, ri((ii => Ui && "loaded" === ii.status ? ii : {
+      }), [Qt.key]), (0, kt.useEffect)((() => {
+        if (Ot) return void(yt.current = null);
+        let tt = !1;
+        const rt = yt.current,
+          Bt = null !== rt && rt.urlId === wt && rt.userContext === ht && rt.attempt === ct;
+        return yt.current = {
+          urlId: wt,
+          userContext: ht,
+          attempt: ct
+        }, Pt((tt => Bt && "loaded" === tt.status ? tt : {
           status: "loading"
-        })), ni > 0 && Zi.d.invalidate({
-          urlId: ti
-        }), Zi.d.get(Ti, {
-          urlId: ti
-        }).then((ui => {
-          ii || ri({
+        })), mt > 0 && Mt.b.invalidate({
+          urlId: wt
+        }), Mt.b.get(ht, {
+          urlId: wt
+        }).then((rt => {
+          tt || Pt({
             status: "loaded",
-            profile: ui
+            profile: rt
           })
-        }), (ui => {
-          console.warn("Failed to load the profile of a Saved matches page", ui), ii || ri((ii => Ui && "loaded" === ii.status ? ii : {
+        }), (rt => {
+          console.warn("Failed to load the profile of a Saved matches page", rt), tt || Pt((tt => Bt && "loaded" === tt.status ? tt : {
             status: "failed"
           }))
         })), () => {
-          ii = !0
+          tt = !0
         }
-      }), [ti, Ti, qi, ki, ni]);
-      const Hi = "loaded" !== gi.status || qi ? null : gi.profile,
-        Ei = null !== (ii = null === Hi || void 0 === Hi ? void 0 : Hi.player.name) && void 0 !== ii ? ii : null,
-        fi = null !== Ei && Ti.getPlayerName().toLowerCase() === Ei.toLowerCase(),
-        Ni = null === Hi ? null : (0, Yi.I)(Hi),
-        yi = (0, di.i)(null !== Ni && void 0 !== Ni ? Ni : []),
-        Ki = (0, Qi.h)(Oi.pathname);
-      return (0, si.jsxs)(Xi.e, {
-        title: ui("matchHistory:savedMatches"),
-        owner: null === Ei || fi ? null : Ei,
+      }), [wt, ht, Ot, ct, mt]);
+      const Ft = "loaded" !== jt.status || Ot ? null : jt.profile,
+        pt = null !== (tt = null === Ft || void 0 === Ft ? void 0 : Ft.player.name) && void 0 !== tt ? tt : null,
+        st = null !== pt && ht.getPlayerName().toLowerCase() === pt.toLowerCase(),
+        Ct = null === Ft ? null : (0, Kt.O)(Ft),
+        Vt = (0, Zt.h)(null !== Ct && void 0 !== Ct ? Ct : []),
+        Tt = (0, Wt.k)(Qt.pathname);
+      return (0, Xt.jsxs)(it.g, {
+        title: rt("matchHistory:savedMatches"),
+        owner: null === pt || st ? null : pt,
         goBack: () => {
-          const ii = (0, Si.getPreviousLocation)();
-          qi ? (0, Si.navigateToHomePage)() : null === ii || ii.startsWith("/play") ? Ui(Ki) : Ui(-1)
+          const tt = (0, xt.getPreviousLocation)();
+          Ot ? (0, xt.navigateToHomePage)() : null === tt || tt.startsWith("/play") ? Bt(Tt) : Bt(-1)
         },
-        children: ["failed" === gi.status && (0, si.jsxs)(Xi.c, {
-          children: [(0, si.jsx)(Ii.e, {
+        children: ["failed" === jt.status && (0, Xt.jsxs)(it.c, {
+          children: [(0, Xt.jsx)(Dt.b, {
             name: "face-dizzy"
-          }), (0, si.jsx)("div", {
-            children: ui("matchHistory:loadFailed")
-          }), (0, si.jsx)(Pi.e, {
+          }), (0, Xt.jsx)("div", {
+            children: rt("matchHistory:loadFailed")
+          }), (0, Xt.jsx)(nt.g, {
             onClick: () => {
-              ji(ki + 1)
+              bt(ct + 1)
             },
-            children: ui("general:tryAgain")
+            children: rt("general:tryAgain")
           })]
-        }), "failed" !== gi.status && null === Hi && (0, si.jsx)(Xi.c, {
-          children: (0, si.jsx)(vi.e, {})
-        }), null !== Hi && !0 === Hi.savedMatchesHidden && (0, si.jsx)("div", {
+        }), "failed" !== jt.status && null === Ft && (0, Xt.jsx)(it.c, {
+          children: (0, Xt.jsx)(dt.c, {})
+        }), null !== Ft && !0 === Ft.savedMatchesHidden && (0, Xt.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: ui("matchHistory:hidden", {
-            name: Hi.player.name
+          children: rt("matchHistory:hidden", {
+            name: Ft.player.name
           })
-        }), null !== Hi && !0 !== Hi.savedMatchesHidden && 0 === yi.length && (0, si.jsx)("div", {
+        }), null !== Ft && !0 !== Ft.savedMatchesHidden && 0 === Vt.length && (0, Xt.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: ui("matchHistory:savedEmpty")
-        }), yi.length > 0 && (0, si.jsx)(di.e, {
-          clips: yi,
-          saver: fi ? zi.f : null,
-          goTo: Ui
-        }, `${ti}:${String(fi)}`)]
+          children: rt("matchHistory:savedEmpty")
+        }), Vt.length > 0 && (0, Xt.jsx)(Zt.f, {
+          clips: Vt,
+          saver: st ? ft.g : null,
+          goTo: Bt
+        }, `${wt}:${String(st)}`)]
       })
     }
   },
-  10430: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Xi,
-      h: () => Zi,
-      k: () => Di,
-      o: () => Si,
-      q: () => Pi
+  10426: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => it,
+      f: () => Mt,
+      j: () => Ut,
+      l: () => xt,
+      o: () => nt
     });
-    var ei = Ui(10443),
-      Ri = Ui(433),
-      Wi = Ui(1996),
-      mi = Ui(135),
-      li = Ui(1399),
-      Gi = Ui(10435);
-    const Ii = "~potg",
-      vi = "~start";
+    var kt = Bt(10437),
+      St = Bt(459),
+      Nt = Bt(1960),
+      gt = Bt(122),
+      Lt = Bt(1375),
+      Yt = Bt(10429);
+    const Dt = "~potg",
+      dt = "~start";
 
-    function Si(ii, ui) {
+    function xt(tt, rt) {
       const {
-        from: Ui,
-        followEntityId: Ri
-      } = ui, Wi = null !== Ri && ei.e.test(Ri) ? `~${Ri}` : "";
-      return "start" === Ui ? "" === Wi ? ii : `${ii}${vi}${Wi}` : `${ii}${Ii}${Wi}`
+        from: Bt,
+        followEntityId: St
+      } = rt, Nt = null !== St && kt.b.test(St) ? `~${St}` : "";
+      return "start" === Bt ? "" === Nt ? tt : `${tt}${dt}${Nt}` : `${tt}${Dt}${Nt}`
     }
 
-    function Pi() {
-      const ii = mi.currentUrl.getSearchParam(mi.MATCH_REPLAY_PARAM);
-      return null === ii ? null : (mi.currentUrl.removeSearchParam(mi.MATCH_REPLAY_PARAM), function(ii) {
-        const ui = ii.includes(vi),
-          Ui = ui ? vi : Ii,
-          Ri = ii.indexOf(Ui),
-          Wi = Ri < 0 ? ii : ii.slice(0, Ri);
-        if (!(0, ei.m)(Wi)) return null;
-        if (Ri < 0) return {
-          key: Wi,
+    function nt() {
+      const tt = gt.currentUrl.getSearchParam(gt.MATCH_REPLAY_PARAM);
+      return null === tt ? null : (gt.currentUrl.removeSearchParam(gt.MATCH_REPLAY_PARAM), function(tt) {
+        const rt = tt.includes(dt),
+          Bt = rt ? dt : Dt,
+          St = tt.indexOf(Bt),
+          Nt = St < 0 ? tt : tt.slice(0, St);
+        if (!(0, kt.g)(Nt)) return null;
+        if (St < 0) return {
+          key: Nt,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const mi = ii.slice(Ri + Ui.length);
-        return "" === mi || mi.startsWith("~") ? {
-          key: Wi,
+        const gt = tt.slice(St + Bt.length);
+        return "" === gt || gt.startsWith("~") ? {
+          key: Nt,
           start: {
-            from: ui ? "start" : "playOfTheGame",
-            followEntityId: ei.e.test(mi.slice(1)) ? mi.slice(1) : null
+            from: rt ? "start" : "playOfTheGame",
+            followEntityId: kt.b.test(gt.slice(1)) ? gt.slice(1) : null
           }
         } : null
-      }(ii))
+      }(tt))
     }
 
-    function Di() {
-      return mi.currentUrl.getSearchParam(mi.MATCH_REPLAY_PARAM)
+    function Ut() {
+      return gt.currentUrl.getSearchParam(gt.MATCH_REPLAY_PARAM)
     }
 
-    function Zi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Di();
-      if (null === ui) return ii;
-      const Ui = new URL(ii, window.location.origin);
-      return Ui.searchParams.set(mi.MATCH_REPLAY_PARAM, ui), Ui.pathname + Ui.search + Ui.hash
+    function Mt(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ut();
+      if (null === rt) return tt;
+      const Bt = new URL(tt, window.location.origin);
+      return Bt.searchParams.set(gt.MATCH_REPLAY_PARAM, rt), Bt.pathname + Bt.search + Bt.hash
     }
-    async function Xi(ii) {
-      (0, Gi.h)(Gi.c.matchDownloading);
+    async function it(tt) {
+      (0, Yt.h)(Yt.c.matchDownloading);
       try {
         return {
-          bytes: await Wi.d.getMatchReplay(await li.userContextManager.getCurrentUserContext(), ii),
+          bytes: await Nt.e.getMatchReplay(await Lt.userContextManager.getCurrentUserContext(), tt),
           source: {
-            fileName: ii.slice(ii.lastIndexOf("/") + 1),
-            matchKey: ii
+            fileName: tt.slice(tt.lastIndexOf("/") + 1),
+            matchKey: tt
           }
         }
-      } catch (ui) {
-        const ii = ui instanceof Ri.d && 435 === ui.httpCode && (0, ei.k)(ui.responseBody) ? Gi.c.matchNotKept : Gi.c.matchDownloadFailed;
-        throw new Error(ii.text, {
-          cause: ui
+      } catch (rt) {
+        const tt = rt instanceof St.c && 435 === rt.httpCode && (0, kt.f)(rt.responseBody) ? Yt.c.matchNotKept : Yt.c.matchDownloadFailed;
+        throw new Error(tt.text, {
+          cause: rt
         })
       } finally {
-        (0, Gi.d)(Gi.c.matchDownloading)
+        (0, Yt.f)(Yt.c.matchDownloading)
       }
     }
   },
-  10435: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      d: () => Ii,
-      h: () => vi,
-      j: () => Gi
+  10429: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      f: () => Dt,
+      h: () => dt,
+      i: () => Yt
     });
-    var ei = Ui(31);
-    const Ri = 1500,
-      Wi = 1e3,
-      mi = {
+    var kt = Bt(19);
+    const St = 1500,
+      Nt = 1e3,
+      gt = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -692,71 +692,71 @@ export const modules = {
           type: "Error"
         }
       },
-      li = new Set(Object.values(mi).filter((ii => "Error" === ii.type)).map((ii => ii.text)));
+      Lt = new Set(Object.values(gt).filter((tt => "Error" === tt.type)).map((tt => tt.text)));
 
-    function Gi(ii) {
-      return ii instanceof Error && li.has(ii.message) ? ii.message : void 0
+    function Yt(tt) {
+      return tt instanceof Error && Lt.has(tt.message) ? tt.message : void 0
     }
 
-    function Ii(ii) {
-      ei.h.dS("hideBottomMessage", ii.text)
+    function Dt(tt) {
+      kt.g.Fx("hideBottomMessage", tt.text)
     }
 
-    function vi(ii) {
-      var ui;
-      const Ui = null !== (ui = ii.timeoutMs) && void 0 !== ui ? ui : "Error" === ii.type ? Ri : Wi;
-      ei.h.dS("showBottomMessage", {
-        message: ii.text,
-        timeoutLength: Ui,
-        type: ii.type
+    function dt(tt) {
+      var rt;
+      const Bt = null !== (rt = tt.timeoutMs) && void 0 !== rt ? rt : "Error" === tt.type ? St : Nt;
+      kt.g.Fx("showBottomMessage", {
+        message: tt.text,
+        timeoutLength: Bt,
+        type: tt.type
       })
     }
   },
-  8154: (ii, ui, Ui) => {
-    function ei(ii) {
-      return `#${[0,1,2].map((ui=>Math.round(Math.min(255,Math.max(0,ii[ui]))).toString(16).padStart(2,"0"))).join("")}`
+  8120: (tt, rt, Bt) => {
+    function kt(tt) {
+      return `#${[0,1,2].map((rt=>Math.round(Math.min(255,Math.max(0,tt[rt]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Ri(ii) {
-      return [parseInt(ii.slice(1, 3), 16), parseInt(ii.slice(3, 5), 16), parseInt(ii.slice(5, 7), 16)]
+    function St(tt) {
+      return [parseInt(tt.slice(1, 3), 16), parseInt(tt.slice(3, 5), 16), parseInt(tt.slice(5, 7), 16)]
     }
-    Ui.d(ui, {
-      e: () => Ri,
-      f: () => ei
+    Bt.d(rt, {
+      c: () => St,
+      g: () => kt
     })
   },
-  10443: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      i: () => mi,
-      k: () => Ri,
-      m: () => Pi
+  10437: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt,
+      e: () => gt,
+      f: () => St,
+      g: () => nt
     });
-    const ei = {
+    const kt = {
       reason: "matchNotKept"
     };
 
-    function Ri(ii) {
-      return "object" === typeof ii && null !== ii && ii.reason === ei.reason
+    function St(tt) {
+      return "object" === typeof tt && null !== tt && tt.reason === kt.reason
     }
-    const Wi = "replays/m/",
-      mi = 7776e6,
-      li = "A-Za-z0-9_",
-      Gi = new RegExp(`^${Wi.replace(/\//g,"\\/")}\\d{8}\\/[${li}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const Nt = "replays/m/",
+      gt = 7776e6,
+      Lt = "A-Za-z0-9_",
+      Yt = new RegExp(`^${Nt.replace(/\//g,"\\/")}\\d{8}\\/[${Lt}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Ii(ii) {
-      return "string" === typeof ii && Gi.test(ii)
+    function Dt(tt) {
+      return "string" === typeof tt && Yt.test(tt)
     }
-    const vi = /^[0-9A-Za-z_-]{1,24}$/;
-    const Si = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Gi.source})|(${Si.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const dt = /^[0-9A-Za-z_-]{1,24}$/;
+    const xt = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Yt.source})|(${xt.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function Pi(ii) {
-      return Ii(ii) || function(ii) {
-        return "string" === typeof ii && Si.test(ii)
-      }(ii)
+    function nt(tt) {
+      return Dt(tt) || function(tt) {
+        return "string" === typeof tt && xt.test(tt)
+      }(tt)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

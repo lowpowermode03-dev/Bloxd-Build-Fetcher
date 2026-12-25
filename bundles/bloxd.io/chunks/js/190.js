@@ -1,77 +1,77 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  10507: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ii,
-      f: () => li
+  10510: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Dt,
+      g: () => Lt
     });
-    var ei = Ui(1996),
-      Ri = Ui(10480),
-      Wi = Ui(10489),
-      mi = Ui(10486);
-    const li = {
-      save: mi.p,
-      remove: mi.m
+    var kt = Bt(1960),
+      St = Bt(10477),
+      Nt = Bt(10488),
+      gt = Bt(10480);
+    const Lt = {
+      save: gt.k,
+      remove: gt.g
     };
 
-    function Gi(ii) {
-      const ui = new Error(`Social answered with no ${ii}`);
-      return console.error(ui), ui
+    function Yt(tt) {
+      const rt = new Error(`Social answered with no ${tt}`);
+      return console.error(rt), rt
     }
 
-    function Ii(ii, ui, Ui) {
+    function Dt(tt, rt, Bt) {
       return {
-        async getPage(Ui, Wi) {
-          const mi = await ei.d.getMatchHistory(ii, ui, Ui, Wi);
-          if (!(0, Ri.h)(mi)) throw Gi("match history page");
-          return mi
+        async getPage(Bt, Nt) {
+          const gt = await kt.e.getMatchHistory(tt, rt, Bt, Nt);
+          if (!(0, St.k)(gt)) throw Yt("match history page");
+          return gt
         },
-        async getReport(Wi) {
-          const mi = await ei.d.getMatchReport(ii, Wi, Ui ? null : ui);
-          if (!(0, Ri.q)(mi)) throw Gi("match report");
-          return mi
+        async getReport(Nt) {
+          const gt = await kt.e.getMatchReport(tt, Nt, Bt ? null : rt);
+          if (!(0, St.q)(gt)) throw Yt("match report");
+          return gt
         },
-        saver: Ui && (0, Wi.d)(ii.type) ? li : null
+        saver: Bt && (0, Nt.b)(tt.type) ? Lt : null
       }
     }
   },
-  10480: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Vi,
-      C: () => di,
-      E: () => ti,
-      H: () => Ti,
-      I: () => Hi,
-      J: () => qi,
-      b: () => Yi,
-      e: () => Zi,
-      g: () => gi,
-      h: () => Xi,
-      k: () => Oi,
-      o: () => zi,
-      q: () => Qi,
-      s: () => ki,
-      v: () => si,
-      x: () => ri,
-      y: () => ni,
-      z: () => ji
+  10477: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      A: () => mt,
+      C: () => bt,
+      E: () => yt,
+      H: () => Zt,
+      J: () => wt,
+      M: () => ht,
+      O: () => Ft,
+      R: () => Ot,
+      c: () => Kt,
+      d: () => Mt,
+      g: () => jt,
+      k: () => it,
+      o: () => Qt,
+      p: () => ft,
+      q: () => Wt,
+      t: () => ct,
+      w: () => Xt,
+      z: () => Pt
     });
-    var ei = Ui(171),
-      Ri = Ui(159),
-      Wi = Ui(433),
-      mi = Ui(10443),
-      li = Ui(138),
-      Gi = Ui(143),
-      Ii = Ui(10430),
-      vi = Ui(10405),
-      Si = Ui(10417);
-    const Pi = {
+    var kt = Bt(155),
+      St = Bt(147),
+      Nt = Bt(459),
+      gt = Bt(10437),
+      Lt = Bt(131),
+      Yt = Bt(136),
+      Dt = Bt(10426),
+      dt = Bt(10406),
+      xt = Bt(10414);
+    const nt = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      Di = {
+      Ut = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -84,144 +84,144 @@ export const modules = {
         }
       };
 
-    function Zi(ii) {
-      const ui = null === ii.team ? void 0 : (0, ei.lb)(ii.team),
-        Ui = void 0 === ui ? null : (0, Si.e)(ui);
+    function Mt(tt) {
+      const rt = null === tt.team ? void 0 : (0, kt.bb)(tt.team),
+        Bt = void 0 === rt ? null : (0, xt.e)(rt);
       return {
-        result: ii.result,
-        resultKey: null === ii.result ? null : Pi[ii.result],
-        teamColour: Ui,
-        teamName: null === Ui ? null : ii.team,
-        place: ii.left ? null : ii.place,
-        kd: (Wi = ii.kills, mi = ii.deaths, null === Wi || null === mi ? null : {
-          kills: Wi,
-          deaths: mi,
-          ratio: 0 === mi ? 0 === Wi ? "0.00" : null : (Wi / mi).toFixed(2)
+        result: tt.result,
+        resultKey: null === tt.result ? null : nt[tt.result],
+        teamColour: Bt,
+        teamName: null === Bt ? null : tt.team,
+        place: tt.left ? null : tt.place,
+        kd: (Nt = tt.kills, gt = tt.deaths, null === Nt || null === gt ? null : {
+          kills: Nt,
+          deaths: gt,
+          ratio: 0 === gt ? 0 === Nt ? "0.00" : null : (Nt / gt).toFixed(2)
         }),
-        stats: ii.stats.flatMap((ii => {
-          const ui = (0, Ri.e)(Di, ii.key);
-          return void 0 === ui ? [] : [{
-            key: ii.key,
-            value: ii.value,
-            ...ui
+        stats: tt.stats.flatMap((tt => {
+          const rt = (0, St.c)(Ut, tt.key);
+          return void 0 === rt ? [] : [{
+            key: tt.key,
+            value: tt.value,
+            ...rt
           }]
         })),
-        award: ii.award,
-        potg: null !== ii.potgEntityId,
-        saved: ii.saved,
-        left: ii.left
+        award: tt.award,
+        potg: null !== tt.potgEntityId,
+        saved: tt.saved,
+        left: tt.left
       };
-      var Wi, mi
+      var Nt, gt
     }
 
-    function Xi(ii) {
-      return Array.isArray(null === ii || void 0 === ii ? void 0 : ii.entries)
+    function it(tt) {
+      return Array.isArray(null === tt || void 0 === tt ? void 0 : tt.entries)
     }
 
-    function Qi(ii) {
-      const ui = ii,
-        Ui = null === ui || void 0 === ui ? void 0 : ui.report;
-      return void 0 !== (null === ui || void 0 === ui ? void 0 : ui.potg) && [null === Ui || void 0 === Ui ? void 0 : Ui.players, null === Ui || void 0 === Ui ? void 0 : Ui.winnerIndices, null === Ui || void 0 === Ui ? void 0 : Ui.svpIndices, null === Ui || void 0 === Ui ? void 0 : Ui.columns, null === Ui || void 0 === Ui ? void 0 : Ui.advanced].every((ii => Array.isArray(ii)))
+    function Wt(tt) {
+      const rt = tt,
+        Bt = null === rt || void 0 === rt ? void 0 : rt.report;
+      return void 0 !== (null === rt || void 0 === rt ? void 0 : rt.potg) && [null === Bt || void 0 === Bt ? void 0 : Bt.players, null === Bt || void 0 === Bt ? void 0 : Bt.winnerIndices, null === Bt || void 0 === Bt ? void 0 : Bt.svpIndices, null === Bt || void 0 === Bt ? void 0 : Bt.columns, null === Bt || void 0 === Bt ? void 0 : Bt.advanced].every((tt => Array.isArray(tt)))
     }
 
-    function zi(ii) {
-      return ii instanceof Wi.d && 435 === ii.httpCode && (0, mi.k)(ii.responseBody)
+    function ft(tt) {
+      return tt instanceof Nt.c && 435 === tt.httpCode && (0, gt.f)(tt.responseBody)
     }
 
-    function Yi(ii) {
-      const ui = Math.max(0, Math.round(ii / 1e3)),
-        Ui = Math.floor(ui / 3600),
-        ei = Math.floor(ui % 3600 / 60),
-        Ri = String(ui % 60).padStart(2, "0");
-      return Ui > 0 ? `${Ui}:${String(ei).padStart(2,"0")}:${Ri}` : `${ei}:${Ri}`
+    function Kt(tt) {
+      const rt = Math.max(0, Math.round(tt / 1e3)),
+        Bt = Math.floor(rt / 3600),
+        kt = Math.floor(rt % 3600 / 60),
+        St = String(rt % 60).padStart(2, "0");
+      return Bt > 0 ? `${Bt}:${String(kt).padStart(2,"0")}:${St}` : `${kt}:${St}`
     }
 
-    function di(ii, ui, Ui) {
-      return (0, ei.W)(ii, ui, Ui)
+    function Zt(tt, rt, Bt) {
+      return (0, kt.O)(tt, rt, Bt)
     }
 
-    function si(ii) {
-      var ui, Ui;
-      const ei = Gi.d,
-        Wi = null !== (ui = (0, Ri.e)(ei, ii)) && void 0 !== ui ? ui : (0, Ri.e)(ei, ii.split("_")[0]);
-      return null !== (Ui = null === Wi || void 0 === Wi ? void 0 : Wi.title) && void 0 !== Ui ? Ui : null
+    function Xt(tt) {
+      var rt, Bt;
+      const kt = Yt.d,
+        Nt = null !== (rt = (0, St.c)(kt, tt)) && void 0 !== rt ? rt : (0, St.c)(kt, tt.split("_")[0]);
+      return null !== (Bt = null === Nt || void 0 === Nt ? void 0 : Nt.title) && void 0 !== Bt ? Bt : null
     }
 
-    function Oi(ii, ui, Ui) {
-      return !ui && ii + mi.i < Ui
+    function Qt(tt, rt, Bt) {
+      return !rt && tt + gt.e < Bt
     }
 
-    function ti(ii, ui) {
-      return null !== ui && void 0 !== ui ? ui : ii
+    function wt(tt, rt) {
+      return null !== rt && void 0 !== rt ? rt : tt
     }
 
-    function Ti(ii, ui, Ui) {
-      var ei;
-      const Ri = null !== (ei = Ui.saved.get(ii)) && void 0 !== ei ? ei : ui;
-      return null !== Ri && Ui.removed.has(Ri) ? null : Ri
+    function ht(tt, rt, Bt) {
+      var kt;
+      const St = null !== (kt = Bt.saved.get(tt)) && void 0 !== kt ? kt : rt;
+      return null !== St && Bt.removed.has(St) ? null : St
     }
 
-    function qi(ii, ui) {
-      const Ui = Ti(ii.key, ii.savedKey, ui),
-        ei = null !== Ui;
-      return ei === ii.saved && Ui === ii.savedKey ? ii : {
-        ...ii,
-        saved: ei,
-        savedKey: Ui
+    function Ot(tt, rt) {
+      const Bt = ht(tt.key, tt.savedKey, rt),
+        kt = null !== Bt;
+      return kt === tt.saved && Bt === tt.savedKey ? tt : {
+        ...tt,
+        saved: kt,
+        savedKey: Bt
       }
     }
 
-    function gi(ii) {
-      var ui;
-      const Ui = null === ii.viewerIndex || ii.viewerIndex === ii.ownerIndex ? void 0 : ii.report.players[ii.viewerIndex];
-      return (0, vi.h)(ii.report, ri(ii), null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.id) && void 0 !== ui ? ui : null)
+    function jt(tt) {
+      var rt;
+      const Bt = null === tt.viewerIndex || tt.viewerIndex === tt.ownerIndex ? void 0 : tt.report.players[tt.viewerIndex];
+      return (0, dt.m)(tt.report, Pt(tt), null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.id) && void 0 !== rt ? rt : null)
     }
 
-    function ri(ii) {
-      var ui, Ui;
-      return null === ii.ownerIndex ? null : null !== (ui = null === (Ui = ii.report.players[ii.ownerIndex]) || void 0 === Ui ? void 0 : Ui.id) && void 0 !== ui ? ui : null
+    function Pt(tt) {
+      var rt, Bt;
+      return null === tt.ownerIndex ? null : null !== (rt = null === (Bt = tt.report.players[tt.ownerIndex]) || void 0 === Bt ? void 0 : Bt.id) && void 0 !== rt ? rt : null
     }
 
-    function ki(ii) {
-      return null !== ii.potg && null !== ii.potg.playerIndex && ii.potg.playerIndex === ii.viewerIndex
+    function ct(tt) {
+      return null !== tt.potg && null !== tt.potg.playerIndex && tt.potg.playerIndex === tt.viewerIndex
     }
 
-    function ji(ii) {
-      var ui, Ui, ei, Ri;
-      const Wi = null !== (ui = null === (Ui = ii.potg) || void 0 === Ui ? void 0 : Ui.playerIndex) && void 0 !== ui ? ui : null;
-      return null === Wi ? null : null !== (ei = null === (Ri = ii.report.players[Wi]) || void 0 === Ri ? void 0 : Ri.name) && void 0 !== ei ? ei : null
+    function bt(tt) {
+      var rt, Bt, kt, St;
+      const Nt = null !== (rt = null === (Bt = tt.potg) || void 0 === Bt ? void 0 : Bt.playerIndex) && void 0 !== rt ? rt : null;
+      return null === Nt ? null : null !== (kt = null === (St = tt.report.players[Nt]) || void 0 === St ? void 0 : St.name) && void 0 !== kt ? kt : null
     }
 
-    function ni(ii) {
-      var ui;
-      return null === ii.potg ? null : null !== (ui = Reflect.get(ii.potg, "entityId")) && void 0 !== ui ? ui : null
+    function mt(tt) {
+      var rt;
+      return null === tt.potg ? null : null !== (rt = Reflect.get(tt.potg, "entityId")) && void 0 !== rt ? rt : null
     }
 
-    function Vi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+    function yt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
         from: "start",
         followEntityId: null
       };
-      return (0, Ii.h)((0, li.b)(ui), (0, Ii.o)(ii, Ui))
+      return (0, Dt.f)((0, Lt.c)(rt), (0, Dt.l)(tt, Bt))
     }
 
-    function Hi(ii) {
-      return void 0 === ii.highlights || !0 === ii.savedMatchesHidden ? null : ii.highlights
+    function Ft(tt) {
+      return void 0 === tt.highlights || !0 === tt.savedMatchesHidden ? null : tt.highlights
     }
   },
-  10489: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      h: () => Wi
+  10488: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      d: () => Nt
     });
-    var ei = Ui(1182);
+    var kt = Bt(1156);
 
-    function Ri(ii) {
-      return null !== ii && ii !== ei.d.ANONYMOUS
+    function St(tt) {
+      return null !== tt && tt !== kt.c.ANONYMOUS
     }
 
-    function Wi(ii) {
-      switch (ii) {
+    function Nt(tt) {
+      switch (tt) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -261,48 +261,48 @@ export const modules = {
       }
     }
   },
-  10486: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      i: () => Si,
-      m: () => Gi,
-      p: () => li,
-      q: () => Pi
+  10480: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => dt,
+      e: () => xt,
+      g: () => Yt,
+      k: () => Lt,
+      l: () => nt
     });
-    var ei = Ui(1996),
-      Ri = Ui(1399),
-      Wi = Ui(80),
-      mi = Ui(1605);
-    async function li(ii) {
+    var kt = Bt(1960),
+      St = Bt(1375),
+      Nt = Bt(69),
+      gt = Bt(1588);
+    async function Lt(tt) {
       try {
-        return await ei.d.saveMatchHighlight(await Ri.userContextManager.getCurrentUserContext(), ii)
-      } catch (ui) {
-        return console.warn("Couldn't save the match", ui), {
+        return await kt.e.saveMatchHighlight(await St.userContextManager.getCurrentUserContext(), tt)
+      } catch (rt) {
+        return console.warn("Couldn't save the match", rt), {
           error: "failed"
         }
       }
     }
-    async function Gi(ii) {
+    async function Yt(tt) {
       try {
-        return await ei.d.removeMatchHighlight(await Ri.userContextManager.getCurrentUserContext(), ii), !0
-      } catch (ui) {
-        return console.warn("Couldn't remove the saved match", ui), !1
+        return await kt.e.removeMatchHighlight(await St.userContextManager.getCurrentUserContext(), tt), !0
+      } catch (rt) {
+        return console.warn("Couldn't remove the saved match", rt), !1
       }
     }
-    const Ii = new class {
-      constructor(ii) {
-        this.value = ii, this.listeners = new mi.b
+    const Dt = new class {
+      constructor(tt) {
+        this.value = tt, this.listeners = new gt.d
       }
       get() {
         return this.value
       }
-      set(ii) {
-        this.value = ii, this.listeners.forEach((ii => {
-          ii()
+      set(tt) {
+        this.value = tt, this.listeners.forEach((tt => {
+          tt()
         }))
       }
-      subscribe(ii) {
-        return this.listeners.add(ii)
+      subscribe(tt) {
+        return this.listeners.add(tt)
       }
     }({
       saved: new Map,
@@ -310,53 +310,53 @@ export const modules = {
       version: 0
     });
 
-    function vi(ii, ui) {
+    function dt(tt, rt) {
       const {
-        saved: Ui,
-        removed: ei,
-        version: Ri
-      } = Ii.get(), Wi = new Set(ei);
-      Wi.delete(ui), Ii.set({
-        saved: new Map(Ui).set(ii, ui),
-        removed: Wi,
-        version: Ri + 1
+        saved: Bt,
+        removed: kt,
+        version: St
+      } = Dt.get(), Nt = new Set(kt);
+      Nt.delete(rt), Dt.set({
+        saved: new Map(Bt).set(tt, rt),
+        removed: Nt,
+        version: St + 1
       })
     }
 
-    function Si(ii) {
+    function xt(tt) {
       const {
-        saved: ui,
-        removed: Ui,
-        version: ei
-      } = Ii.get();
-      Ii.set({
-        saved: ui,
-        removed: new Set(Ui).add(ii),
-        version: ei + 1
+        saved: rt,
+        removed: Bt,
+        version: kt
+      } = Dt.get();
+      Dt.set({
+        saved: rt,
+        removed: new Set(Bt).add(tt),
+        version: kt + 1
       })
     }
 
-    function Pi() {
-      return function(ii) {
-        const [ui, Ui] = (0, Wi.useState)((() => ii.get()));
-        return (0, Wi.useEffect)((() => {
-          const ui = () => {
-            Ui((() => ii.get()))
+    function nt() {
+      return function(tt) {
+        const [rt, Bt] = (0, Nt.useState)((() => tt.get()));
+        return (0, Nt.useEffect)((() => {
+          const rt = () => {
+            Bt((() => tt.get()))
           };
-          return ui(), ii.subscribe(ui)
-        }), [ii]), ui
-      }(Ii)
+          return rt(), tt.subscribe(rt)
+        }), [tt]), rt
+      }(Dt)
     }
   },
-  10495: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      g: () => ei
+  10501: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => St,
+      f: () => kt
     });
-    const ei = 3,
-      Ri = 20
+    const kt = 3,
+      St = 20
   },
-  10390: () => {}
+  10388: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

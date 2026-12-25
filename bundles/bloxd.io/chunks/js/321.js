@@ -1,155 +1,155 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  54736: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      PostMatchWinners: () => Di
+  54576: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      PostMatchWinners: () => Ut
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(39387),
-      li = Ui(42145),
-      Gi = Ui(42167),
-      Ii = Ui(2659),
-      vi = Ui(10405),
-      Si = Ui(10403),
-      Pi = Ui(1366);
-    const Di = (0, ei.memo)((function(ii) {
-      var ui, Ui;
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(39432),
+      Lt = Bt(42235),
+      Yt = Bt(42248),
+      Dt = Bt(2625),
+      dt = Bt(10406),
+      xt = Bt(10399),
+      nt = Bt(1338);
+    const Ut = (0, kt.memo)((function(tt) {
+      var rt, Bt;
       let {
-        view: Ri
-      } = ii;
-      const Di = (0, Ii.j)("players"),
-        Zi = (0, ei.useRef)(null),
-        Xi = Ri.winners.slice(0, (0, vi.s)(Ri)),
-        Qi = Ri.winners.length - Xi.length,
-        zi = (0, ei.useMemo)((() => Xi.map((ii => ({
-          cosmetics: (0, vi.d)(ii, Di.byId),
+        view: St
+      } = tt;
+      const Ut = (0, Dt.h)("players"),
+        Mt = (0, kt.useRef)(null),
+        it = St.winners.slice(0, (0, dt.C)(St)),
+        Wt = St.winners.length - it.length,
+        ft = (0, kt.useMemo)((() => it.map((tt => ({
+          cosmetics: (0, dt.i)(tt, Ut.byId),
           size: 1.15,
-          lH: null,
-          animation: li.j
-        })))), [Ri.report]),
-        Yi = (0, ei.useMemo)((() => ({
-          figures: zi,
-          shown: zi.map((() => !0))
-        })), [zi]);
-      return (0, Gi.d)(Zi, mi.e, Yi), (0, Pi.jsxs)("div", {
+          YF: null,
+          animation: Lt.g
+        })))), [St.report]),
+        Kt = (0, kt.useMemo)((() => ({
+          figures: ft,
+          shown: ft.map((() => !0))
+        })), [ft]);
+      return (0, Yt.e)(Mt, gt.e, Kt), (0, nt.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": Xi.length,
-          "--teamColour": null !== (ui = null === (Ui = Xi[0]) || void 0 === Ui ? void 0 : Ui.colour) && void 0 !== ui ? ui : void 0
+          "--figures": it.length,
+          "--teamColour": null !== (rt = null === (Bt = it[0]) || void 0 === Bt ? void 0 : Bt.colour) && void 0 !== rt ? rt : void 0
         },
-        children: [(0, Pi.jsx)("div", {
+        children: [(0, nt.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, Pi.jsx)("div", {
+          children: (0, nt.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: Zi
+            ref: Mt
           })
-        }), (0, Pi.jsx)("div", {
+        }), (0, nt.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: Xi.map((ii => (0, Pi.jsxs)("div", {
-            className: Wi()("PostMatchWinnersName", {
-              IsLocal: ii.isLocal
+          children: it.map((tt => (0, nt.jsxs)("div", {
+            className: Nt()("PostMatchWinnersName", {
+              IsLocal: tt.isLocal
             }),
-            children: [(0, Pi.jsx)("span", {
+            children: [(0, nt.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: ii.name
-            }), (0, Pi.jsx)(Si.b, {
-              row: ii
+              children: tt.name
+            }), (0, nt.jsx)(xt.e, {
+              row: tt
             })]
-          }, ii.index)))
-        }), Qi > 0 && (0, Pi.jsxs)("div", {
+          }, tt.index)))
+        }), Wt > 0 && (0, nt.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", Qi]
+          children: ["+", Wt]
         })]
       })
     }))
   },
-  42167: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi
+  42248: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Nt
     });
-    var ei = Ui(80),
-      Ri = Ui(6035);
+    var kt = Bt(69),
+      St = Bt(5898);
 
-    function Wi(ii, ui, Ui) {
-      const Wi = (0, ei.useRef)(null),
+    function Nt(tt, rt, Bt) {
+      const Nt = (0, kt.useRef)(null),
         {
-          width: mi,
-          height: li
-        } = (0, Ri.b)(ii);
-      (0, ei.useEffect)((() => {
-        const Ui = ui(ii.current);
-        return Wi.current = Ui, () => {
-          Ui.close(), Wi.current = null
+          width: gt,
+          height: Lt
+        } = (0, St.d)(tt);
+      (0, kt.useEffect)((() => {
+        const Bt = rt(tt.current);
+        return Nt.current = Bt, () => {
+          Bt.close(), Nt.current = null
         }
-      }), [ii, ui]), (0, ei.useEffect)((() => {
-        mi <= 0 || li <= 0 || Wi.current.resize(mi, li)
-      }), [mi, li]), (0, ei.useEffect)((() => {
-        Wi.current.show(Ui)
-      }), [Ui])
+      }), [tt, rt]), (0, kt.useEffect)((() => {
+        gt <= 0 || Lt <= 0 || Nt.current.resize(gt, Lt)
+      }), [gt, Lt]), (0, kt.useEffect)((() => {
+        Nt.current.show(Bt)
+      }), [Bt])
     }
   },
-  42145: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi,
-      f: () => Si,
-      j: () => Gi
+  42235: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => nt,
+      e: () => xt,
+      g: () => Yt
     });
-    var ei = Ui(42159),
-      Ri = Ui(42154);
+    var kt = Bt(42243),
+      St = Bt(42239);
 
-    function Wi(ii, ui) {
-      let [Ui, ei, Ri] = ii;
-      return [0, .5, 1].map((ii => ({
-        timeFraction: ii,
+    function Nt(tt, rt) {
+      let [Bt, kt, St] = tt;
+      return [0, .5, 1].map((tt => ({
+        timeFraction: tt,
         rotation: {
-          Fe: "catmull-rom-spline",
-          point: [Ui, ei, Ri + (.5 === ii ? ui : 0)]
+          lk: "catmull-rom-spline",
+          point: [Bt, kt, St + (.5 === tt ? rt : 0)]
         }
       })))
     }
 
-    function mi(ii, ui, Ui) {
+    function gt(tt, rt, Bt) {
       return {
-        Ne: 3200,
+        uk: 3200,
         loop: !0,
-        Ke: {
+        Ak: {
           Root: {
-            timeline: [0, .5, 1].map((ii => ({
-              timeFraction: ii,
+            timeline: [0, .5, 1].map((tt => ({
+              timeFraction: tt,
               position: {
-                Fe: "catmull-rom-spline",
-                point: [0, .5 === ii ? .18 : 0, 0]
+                lk: "catmull-rom-spline",
+                point: [0, .5 === tt ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((ii => ({
-              timeFraction: ii,
+            timeline: [0, .25, .75, 1].map((tt => ({
+              timeFraction: tt,
               rotation: {
-                Fe: "catmull-rom-spline",
-                point: [0, .25 === ii ? .12 : .75 === ii ? -.12 : 0, 0]
+                lk: "catmull-rom-spline",
+                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Wi(ii, Ui)
+            timeline: Nt(tt, Bt)
           },
           ArmRightMesh: {
-            timeline: Wi(ui, -Ui)
+            timeline: Nt(rt, -Bt)
           }
         }
       }
     }
-    const li = mi([0, 0, 0], [0, 0, 0], .07),
-      Gi = (0, Ri.d)((0, ei.d)(li), "mobIdle"),
-      Ii = mi([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      vi = mi([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      Si = (0, Ri.d)((0, ei.d)(Ii), "gunReady"),
-      Pi = (0, Ri.d)((0, ei.d)(vi), "gunAimed")
+    const Lt = gt([0, 0, 0], [0, 0, 0], .07),
+      Yt = (0, St.d)((0, kt.d)(Lt), "mobIdle"),
+      Dt = gt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      dt = gt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xt = (0, St.d)((0, kt.d)(Dt), "gunReady"),
+      nt = (0, St.d)((0, kt.d)(dt), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

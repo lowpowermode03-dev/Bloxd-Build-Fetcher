@@ -1,195 +1,195 @@
 export const id = 152;
 export const ids = [152];
 export const modules = {
-  8286: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Pi,
-      f: () => Si,
-      i: () => Di
+  8228: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => nt,
+      g: () => xt,
+      j: () => Ut
     });
-    var ei = Ui(1557),
-      Ri = (Ui(8293), Ui(1470)),
-      Wi = Ui(1320),
-      mi = Ui.n(Wi),
-      li = Ui(1815),
-      Gi = (Ui(80), Ui(7103)),
-      Ii = Ui(1845),
-      vi = Ui(1366);
+    var kt = Bt(1540),
+      St = (Bt(8237), Bt(1452)),
+      Nt = Bt(1313),
+      gt = Bt.n(Nt),
+      Lt = Bt(1787),
+      Yt = (Bt(69), Bt(6920)),
+      Dt = Bt(1815),
+      dt = Bt(1338);
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        children: ui,
-        label: Ui,
-        className: Wi,
-        circleInfoText: Gi,
-        disabled: Si,
-        onLabelClick: Pi
-      } = ii;
+        children: rt,
+        label: Bt,
+        className: Nt,
+        circleInfoText: Yt,
+        disabled: xt,
+        onLabelClick: nt
+      } = tt;
       const {
-        t: Di
-      } = (0, Ri.H)(), Zi = (0, vi.jsxs)(ei.e, {
+        t: Ut
+      } = (0, St.B)(), Mt = (0, dt.jsxs)(kt.d, {
         level: 2,
         surface: "panel",
-        className: mi()("Label", {
-          ClickableLabel: void 0 !== Pi
+        className: gt()("Label", {
+          ClickableLabel: void 0 !== nt
         }),
-        onClick: Pi,
-        children: [Di(Ui), Gi && (0, vi.jsx)(Ii.e, {
+        onClick: nt,
+        children: [Ut(Bt), Yt && (0, dt.jsx)(Dt.b, {
           name: "circle-info"
         })]
       });
-      return (0, vi.jsxs)("div", {
-        className: mi()("LabeledInput", {
-          [Wi]: Wi,
-          DisabledLabelInput: Si
+      return (0, dt.jsxs)("div", {
+        className: gt()("LabeledInput", {
+          [Nt]: Nt,
+          DisabledLabelInput: xt
         }),
-        children: [Gi && (0, vi.jsx)(li.i, {
-          tooltipInner: (0, vi.jsx)("div", {
+        children: [Yt && (0, dt.jsx)(Lt.h, {
+          tooltipInner: (0, dt.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: Di(Gi)
+            children: Ut(Yt)
           }),
-          children: Zi
-        }), !Gi && Zi, ui]
+          children: Mt
+        }), !Yt && Mt, rt]
       })
     }
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        checked: ui,
-        setChecked: Ui,
-        disabled: Ri = !1,
-        ariaLabel: Wi
-      } = ii;
-      return (0, vi.jsx)(ei.e, {
+        checked: rt,
+        setChecked: Bt,
+        disabled: St = !1,
+        ariaLabel: Nt
+      } = tt;
+      return (0, dt.jsx)(kt.d, {
         level: 2,
         surface: "panel",
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": Ri || void 0,
-        onClick: ii => {
-          Ri || Ui(!ui)
+        "aria-disabled": St || void 0,
+        onClick: tt => {
+          St || Bt(!rt)
         },
-        children: (0, vi.jsx)(Gi.d, {
-          checked: ui,
-          onChange: ii => {
-            Ui(ii.target.checked)
+        children: (0, dt.jsx)(Yt.e, {
+          checked: rt,
+          onChange: tt => {
+            Bt(tt.target.checked)
           },
-          disabled: Ri,
-          ariaLabel: Wi
+          disabled: St,
+          ariaLabel: Nt
         })
       })
     }
 
-    function Di(ii) {
+    function Ut(tt) {
       let {
-        checked: ui,
-        setChecked: Ui,
-        disabled: ei
-      } = ii;
-      return (0, vi.jsx)("div", {
-        className: mi()("SwitchContainer", {
-          SwitchContainerDisabled: ei
+        checked: rt,
+        setChecked: Bt,
+        disabled: kt
+      } = tt;
+      return (0, dt.jsx)("div", {
+        className: gt()("SwitchContainer", {
+          SwitchContainerDisabled: kt
         }),
         onClick: () => {
-          ei || Ui(!ui)
+          kt || Bt(!rt)
         },
-        children: (0, vi.jsx)(Gi.d, {
-          checked: ui,
-          onChange: ii => {
-            Ui(ii.target.checked)
+        children: (0, dt.jsx)(Yt.e, {
+          checked: rt,
+          onChange: tt => {
+            Bt(tt.target.checked)
           },
-          disabled: !!ei
+          disabled: !!kt
         })
       })
     }
   },
-  8298: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi
+  8241: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(7387),
-      mi = Ui(1470),
-      li = Ui(1557),
-      Gi = Ui(1366);
-    const Ii = [...Wi.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(7251),
+      gt = Bt(1452),
+      Lt = Bt(1540),
+      Yt = Bt(1338);
+    const Dt = [...Nt.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function vi(ii) {
+    function dt(tt) {
       const {
-        disabled: ui,
-        hideWrapper: Ui
-      } = ii, {
-        t: ei
-      } = (0, mi.H)(), Ri = (ii.advancedMode ? Ii.map((ui => [ui, ii.callbacks[ui]])) : Wi.i.map((ui => [ui, ii.callbacks[ui]]))).map((ii => {
-        let [Ui, ei] = ii;
-        return (0, Gi.jsx)(Si, {
-          plugin: Ui,
-          callbacks: ei,
-          disabled: ui
-        }, Ui)
+        disabled: rt,
+        hideWrapper: Bt
+      } = tt, {
+        t: kt
+      } = (0, gt.B)(), St = (tt.advancedMode ? Dt.map((rt => [rt, tt.callbacks[rt]])) : Nt.l.map((rt => [rt, tt.callbacks[rt]]))).map((tt => {
+        let [Bt, kt] = tt;
+        return (0, Yt.jsx)(xt, {
+          plugin: Bt,
+          callbacks: kt,
+          disabled: rt
+        }, Bt)
       }));
-      return Ui ? (0, Gi.jsx)("div", {
+      return Bt ? (0, Yt.jsx)("div", {
         className: "PluginsGrid",
-        children: Ri
-      }) : (0, Gi.jsxs)("div", {
+        children: St
+      }) : (0, Yt.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Gi.jsx)("div", {
+        children: [(0, Yt.jsx)("div", {
           className: "SectionTitle",
-          children: ei("worldBuilder:pluginsSection")
-        }), (0, Gi.jsx)(li.e, {
+          children: kt("worldBuilder:pluginsSection")
+        }), (0, Yt.jsx)(Lt.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: Ri
+          children: St
         })]
       })
     }
 
-    function Si(ii) {
+    function xt(tt) {
       let {
-        plugin: ui,
+        plugin: rt,
         callbacks: {
-          isEnabled: Ui,
-          GV: ei
+          isEnabled: Bt,
+          Wy: kt
         },
-        disabled: Wi
-      } = ii;
+        disabled: Nt
+      } = tt;
       const {
-        t: Ii
-      } = (0, mi.H)(), vi = Ui();
-      return (0, Gi.jsxs)(li.e, {
+        t: Dt
+      } = (0, gt.B)(), dt = Bt();
+      return (0, Yt.jsxs)(Lt.d, {
         level: 2,
-        className: Ri()("PluginCard", {
-          PluginCardEnabled: vi,
-          PluginCardDisabledForm: Wi
+        className: St()("PluginCard", {
+          PluginCardEnabled: dt,
+          PluginCardDisabledForm: Nt
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": Wi || void 0,
+        "aria-disabled": Nt || void 0,
         onClick: () => {
-          Wi || ei(!vi)
+          Nt || kt(!dt)
         },
-        children: [(0, Gi.jsx)("div", {
+        children: [(0, Yt.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Gi.jsx)("img", {
-            src: `/textures/games/classic/customGames/${ui}.png`,
-            alt: ui
+          children: (0, Yt.jsx)("img", {
+            src: `/textures/games/classic/customGames/${rt}.png`,
+            alt: rt
           })
-        }), (0, Gi.jsxs)("div", {
+        }), (0, Yt.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Gi.jsx)("div", {
+          children: [(0, Yt.jsx)("div", {
             className: "PluginCardTitle",
-            children: Ii(Pi[ui])
-          }), (0, Gi.jsx)("div", {
+            children: Dt(nt[rt])
+          }), (0, Yt.jsx)("div", {
             className: "PluginCardDescription",
-            children: Ii(Di[ui])
+            children: Dt(Ut[rt])
           })]
-        }), (0, Gi.jsx)("span", {
+        }), (0, Yt.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Ii(vi ? "general:on" : "general:off")
+          children: Dt(dt ? "general:on" : "general:off")
         })]
       })
     }
-    const Pi = {
+    const nt = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -198,7 +198,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Di = {
+      Ut = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -208,432 +208,432 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  8315: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ii
+  8259: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1470),
-      mi = Ui(1845),
-      li = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1452),
+      gt = Bt(1815),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        textKey: ui,
-        allowed: Ui
-      } = ii;
+        textKey: rt,
+        allowed: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Wi.H)();
-      return (0, li.jsxs)("li", {
-        className: Ri()("PolicyListItem", Ui ? "Allowed" : "NotAllowed"),
-        children: [(0, li.jsx)(mi.e, {
-          name: Ui ? "check" : "x"
-        }), (0, li.jsx)("span", {
-          children: ei(ui)
+        t: kt
+      } = (0, Nt.B)();
+      return (0, Lt.jsxs)("li", {
+        className: St()("PolicyListItem", Bt ? "Allowed" : "NotAllowed"),
+        children: [(0, Lt.jsx)(gt.b, {
+          name: Bt ? "check" : "x"
+        }), (0, Lt.jsx)("span", {
+          children: kt(rt)
         })]
       })
     }
 
-    function Ii(ii) {
+    function Dt(tt) {
       let {
-        allowed: ui,
-        notAllowed: Ui
-      } = ii;
-      return (0, li.jsxs)("ul", {
+        allowed: rt,
+        notAllowed: Bt
+      } = tt;
+      return (0, Lt.jsxs)("ul", {
         className: "PolicyList",
-        children: [ui.map((ii => (0, li.jsx)(Gi, {
-          textKey: ii,
+        children: [rt.map((tt => (0, Lt.jsx)(Yt, {
+          textKey: tt,
           allowed: !0
-        }, ii))), Ui.map((ii => (0, li.jsx)(Gi, {
-          textKey: ii,
+        }, tt))), Bt.map((tt => (0, Lt.jsx)(Yt, {
+          textKey: tt,
           allowed: !1
-        }, ii)))]
+        }, tt)))]
       })
     }
   },
-  8309: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Qi,
-      f: () => zi
+  8253: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Wt,
+      c: () => ft
     });
-    var ei = Ui(80),
-      Ri = Ui(3993),
-      Wi = Ui(1470),
-      mi = Ui(8286),
-      li = Ui(1845),
-      Gi = Ui(1807),
-      Ii = Ui(1939),
-      vi = Ui(8311),
-      Si = Ui(8315),
-      Pi = Ui(1366);
-    const Di = Ri.E.map((ii => `worldBuilder:publishingPolicy_${ii}`)),
-      Zi = Object.keys(Ri.H).map((ii => `worldBuilder:publishingPolicy_${ii}`));
+    var kt = Bt(69),
+      St = Bt(3856),
+      Nt = Bt(1452),
+      gt = Bt(8228),
+      Lt = Bt(1815),
+      Yt = Bt(1784),
+      Dt = Bt(1902),
+      dt = Bt(8256),
+      xt = Bt(8259),
+      nt = Bt(1338);
+    const Ut = St.G.map((tt => `worldBuilder:publishingPolicy_${tt}`)),
+      Mt = Object.keys(St.I).map((tt => `worldBuilder:publishingPolicy_${tt}`));
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        onScrolledToEnd: ui
-      } = ii;
-      return (0, Pi.jsx)(vi.e, {
+        onScrolledToEnd: rt
+      } = tt;
+      return (0, nt.jsx)(dt.c, {
         className: "PublishingPolicyRows",
-        onScrolledToEnd: ui,
-        children: (0, Pi.jsx)(Si.d, {
-          allowed: Di,
-          notAllowed: Zi
+        onScrolledToEnd: rt,
+        children: (0, nt.jsx)(xt.e, {
+          allowed: Ut,
+          notAllowed: Mt
         })
       })
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        onAnswer: ui
-      } = ii;
-      const [Ui, Ri] = (0, ei.useState)(!1), [Wi, li] = (0, ei.useState)(!1), Ii = (0, ei.useCallback)((() => {
-        li(!0)
+        onAnswer: rt
+      } = tt;
+      const [Bt, St] = (0, kt.useState)(!1), [Nt, Lt] = (0, kt.useState)(!1), Dt = (0, kt.useCallback)((() => {
+        Lt(!0)
       }), []);
-      return (0, Pi.jsxs)(Gi.h, {
+      return (0, nt.jsxs)(Yt.g, {
         close: () => {
-          ui(!1)
+          rt(!1)
         },
         className: "PublishingPolicyPopup",
         title: "worldBuilder:publishingPolicy",
         padStartsOn: "content",
         confirm: {
           text: "worldBuilder:publishAsGame",
-          disabled: !Ui,
+          disabled: !Bt,
           onClick: () => {
-            ui(!0)
+            rt(!0)
           }
         },
         cancel: {
           text: "general:cancel",
           onClick: () => {
-            ui(!1)
+            rt(!1)
           }
         },
-        children: [(0, Pi.jsx)(Xi, {
-          onScrolledToEnd: Ii
-        }), (0, Pi.jsx)(mi.f, {
+        children: [(0, nt.jsx)(it, {
+          onScrolledToEnd: Dt
+        }), (0, nt.jsx)(gt.g, {
           className: "PublishingPolicyAgree",
-          label: Wi ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-          disabled: !Wi,
+          label: Nt ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+          disabled: !Nt,
           onLabelClick: () => {
-            Ri(!Ui)
+            St(!Bt)
           },
-          children: (0, Pi.jsx)(mi.d, {
-            checked: Ui,
-            setChecked: Ri,
-            disabled: !Wi
+          children: (0, nt.jsx)(gt.c, {
+            checked: Bt,
+            setChecked: St,
+            disabled: !Nt
           })
         })]
       })
     }
 
-    function zi() {
+    function ft() {
       const {
-        t: ii
-      } = (0, Wi.H)(), [ui, Ui] = (0, ei.useState)(!1);
-      return (0, Pi.jsxs)(Pi.Fragment, {
-        children: [(0, Pi.jsxs)(Ii.U, {
+        t: tt
+      } = (0, Nt.B)(), [rt, Bt] = (0, kt.useState)(!1);
+      return (0, nt.jsxs)(nt.Fragment, {
+        children: [(0, nt.jsxs)(Dt.X, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            Ui(!0)
+            Bt(!0)
           },
-          children: [(0, Pi.jsx)(li.e, {
+          children: [(0, nt.jsx)(Lt.b, {
             name: "shield-halved"
-          }), " ", ii("worldBuilder:publishingPolicy")]
-        }), ui && (0, Pi.jsx)(Gi.h, {
+          }), " ", tt("worldBuilder:publishingPolicy")]
+        }), rt && (0, nt.jsx)(Yt.g, {
           close: () => {
-            Ui(!1)
+            Bt(!1)
           },
           exitButton: !0,
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
-          children: (0, Pi.jsx)(Xi, {})
+          children: (0, nt.jsx)(it, {})
         })]
       })
     }
   },
-  8280: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Xi,
-      g: () => Qi,
-      h: () => Yi
+  8223: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => it,
+      g: () => Wt,
+      h: () => Kt
     });
-    Ui(80);
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(476),
-      mi = Ui(7387),
-      li = Ui(780),
-      Gi = Ui(8286),
-      Ii = Ui(5583),
-      vi = Ui(1845),
-      Si = Ui(1470),
-      Pi = Ui(8298),
-      Di = Ui(1557),
-      Zi = Ui(1366);
+    Bt(69);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(471),
+      gt = Bt(7251),
+      Lt = Bt(799),
+      Yt = Bt(8228),
+      Dt = Bt(5453),
+      dt = Bt(1815),
+      xt = Bt(1452),
+      nt = Bt(8241),
+      Ut = Bt(1540),
+      Mt = Bt(1338);
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        icon: ui,
-        title: Ui,
-        disabled: ei,
-        children: Wi
-      } = ii;
-      return (0, Zi.jsxs)(Di.e, {
+        icon: rt,
+        title: Bt,
+        disabled: kt,
+        children: Nt
+      } = tt;
+      return (0, Mt.jsxs)(Ut.d, {
         level: 3,
         surface: "control",
-        className: Ri()("ManageCard", {
-          ManageCardDisabled: ei
+        className: St()("ManageCard", {
+          ManageCardDisabled: kt
         }),
-        children: [(0, Zi.jsxs)("div", {
+        children: [(0, Mt.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, Zi.jsx)("div", {
+          children: [(0, Mt.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, Zi.jsx)(vi.e, {
-              name: ui
+            children: (0, Mt.jsx)(dt.b, {
+              name: rt
             })
-          }), (0, Zi.jsx)("div", {
-            children: (0, Zi.jsx)("h2", {
+          }), (0, Mt.jsx)("div", {
+            children: (0, Mt.jsx)("h2", {
               className: "ManageCardTitle",
-              children: Ui
+              children: Bt
             })
           })]
-        }), (0, Zi.jsxs)("div", {
+        }), (0, Mt.jsxs)("div", {
           className: "ManageCardBody",
-          children: [Wi, ei && (0, Zi.jsx)("div", {
+          children: [Nt, kt && (0, Mt.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        label: ui,
-        caption: Ui,
-        problem: ei,
-        children: Ri
-      } = ii;
-      return (0, Zi.jsxs)("div", {
+        label: rt,
+        caption: Bt,
+        problem: kt,
+        children: St
+      } = tt;
+      return (0, Mt.jsxs)("div", {
         className: "ManageStackedField",
-        children: [void 0 !== ui && (0, Zi.jsx)("div", {
+        children: [void 0 !== rt && (0, Mt.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: ui
-        }), Ri, ei && (0, Zi.jsx)("div", {
+          children: rt
+        }), St, kt && (0, Mt.jsx)("div", {
           className: "ManageStackedFieldProblem",
-          children: ei
-        }), !ei && Ui && (0, Zi.jsx)("div", {
+          children: kt
+        }), !kt && Bt && (0, Mt.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: Ui
+          children: Bt
         })]
       })
     }
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        label: ui,
-        caption: Ui,
-        disabled: ei,
-        children: Wi
-      } = ii;
-      return (0, Zi.jsxs)("div", {
-        className: Ri()("ManageField", {
-          ManageFieldDisabled: ei
+        label: rt,
+        caption: Bt,
+        disabled: kt,
+        children: Nt
+      } = tt;
+      return (0, Mt.jsxs)("div", {
+        className: St()("ManageField", {
+          ManageFieldDisabled: kt
         }),
-        children: [(0, Zi.jsxs)("div", {
+        children: [(0, Mt.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, Zi.jsx)("div", {
+          children: [(0, Mt.jsx)("div", {
             className: "ManageFieldLabel",
-            children: ui
-          }), (0, Zi.jsx)("div", {
+            children: rt
+          }), (0, Mt.jsx)("div", {
             className: "ManageFieldCaption",
-            children: Ui
+            children: Bt
           })]
-        }), (0, Zi.jsx)("div", {
+        }), (0, Mt.jsx)("div", {
           className: "ManageFieldControl",
-          children: Wi
+          children: Nt
         })]
       })
     }
 
-    function Yi(ii) {
-      var ui, Ui;
+    function Kt(tt) {
+      var rt, Bt;
       let {
-        schematicData: ei,
-        updateSchematicData: Ri,
-        publishFormEnabled: vi,
-        formEnabled: Di
-      } = ii;
+        schematicData: kt,
+        updateSchematicData: St,
+        publishFormEnabled: dt,
+        formEnabled: Ut
+      } = tt;
       const {
-        t: Qi
-      } = (0, Si.H)(), Yi = !vi, di = {
+        t: Wt
+      } = (0, xt.B)(), Kt = !dt, Zt = {
         tpRequests: {
-          isEnabled: () => !ei.disableTpRequests,
-          GV: ii => Ri("disableTpRequests", !ii)
+          isEnabled: () => !kt.disableTpRequests,
+          Wy: tt => St("disableTpRequests", !tt)
         },
         spawnProtection: {
-          isEnabled: () => !ei.disableSpawnProtection,
-          GV: ii => Ri("disableSpawnProtection", !ii)
+          isEnabled: () => !kt.disableSpawnProtection,
+          Wy: tt => St("disableSpawnProtection", !tt)
         },
         spawnReset: {
-          isEnabled: () => !!ei.enableSpawnReset,
-          GV: ii => Ri("enableSpawnReset", ii)
+          isEnabled: () => !!kt.enableSpawnReset,
+          Wy: tt => St("enableSpawnReset", tt)
         },
         smpMarketplace: {
-          isEnabled: () => !!ei.enableSmpMarketplace,
-          GV: ii => Ri("enableSmpMarketplace", ii)
+          isEnabled: () => !!kt.enableSmpMarketplace,
+          Wy: tt => St("enableSmpMarketplace", tt)
         },
         survivalGuns: {
-          isEnabled: () => !!ei.enableSurvivalGuns,
-          GV: ii => Ri("enableSurvivalGuns", ii)
+          isEnabled: () => !!kt.enableSurvivalGuns,
+          Wy: tt => St("enableSurvivalGuns", tt)
         },
         fallDamage: {
-          isEnabled: () => !ei.disableFallDamage,
-          GV: ii => Ri("disableFallDamage", !ii)
+          isEnabled: () => !kt.disableFallDamage,
+          Wy: tt => St("disableFallDamage", !tt)
         },
         dayNight: {
-          isEnabled: () => !!ei.enableDayNight,
-          GV: ii => Ri("enableDayNight", ii)
+          isEnabled: () => !!kt.enableDayNight,
+          Wy: tt => St("enableDayNight", tt)
         }
       };
-      return (0, Zi.jsxs)(Zi.Fragment, {
-        children: [!1 === ei.schematicContainsSpawnBlock && (0, Zi.jsx)("div", {
+      return (0, Mt.jsxs)(Mt.Fragment, {
+        children: [!1 === kt.schematicContainsSpawnBlock && (0, Mt.jsx)("div", {
           className: "ManageWarningBanner",
-          children: Qi("worldBuilder:mustContainSpawnBlock")
-        }), (0, Zi.jsxs)("div", {
+          children: Wt("worldBuilder:mustContainSpawnBlock")
+        }), (0, Mt.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, Zi.jsxs)(Xi, {
+          children: [(0, Mt.jsxs)(it, {
             icon: "globe",
-            title: Qi("worldBuilder:worldRulesSection"),
-            disabled: !Di,
-            children: [(0, Zi.jsx)(zi, {
-              label: Qi("classic:defaultGamemode"),
-              caption: Qi("classic:defaultGamemodeDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Ii.e, {
+            title: Wt("worldBuilder:worldRulesSection"),
+            disabled: !Ut,
+            children: [(0, Mt.jsx)(ft, {
+              label: Wt("classic:defaultGamemode"),
+              caption: Wt("classic:defaultGamemodeDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Dt.e, {
                 controlClassName: "ManageDropdown",
-                options: mi.D.map((ii => ({
-                  value: ii,
-                  label: Wi.E[ii]
+                options: gt.x.map((tt => ({
+                  value: tt,
+                  label: Nt.v[tt]
                 }))),
-                value: ei.defaultGamemode,
-                onChange: ii => Ri("defaultGamemode", ii.value)
+                value: kt.defaultGamemode,
+                onChange: tt => St("defaultGamemode", tt.value)
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:voidDeathHeight"),
-              caption: Qi("classic:voidDeathHeightDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsxs)("div", {
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:voidDeathHeight"),
+              caption: Wt("classic:voidDeathHeightDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, Zi.jsx)("input", {
+                children: [(0, Mt.jsx)("input", {
                   type: "number",
-                  max: li.M,
-                  value: null !== (ui = ei.voidDeathHeight) && void 0 !== ui ? ui : "",
-                  onChange: ii => {
-                    const ui = parseInt(ii.target.value);
-                    Ri("voidDeathHeight", ui)
+                  max: Lt.F,
+                  value: null !== (rt = kt.voidDeathHeight) && void 0 !== rt ? rt : "",
+                  onChange: tt => {
+                    const rt = parseInt(tt.target.value);
+                    St("voidDeathHeight", rt)
                   }
-                }), (0, Zi.jsx)("span", {
+                }), (0, Mt.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Qi("worldBuilder:blocksUnit")
+                  children: Wt("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:worldBorder"),
-              caption: Qi("classic:worldBorderDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsxs)("div", {
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:worldBorder"),
+              caption: Wt("classic:worldBorderDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, Zi.jsx)("input", {
+                children: [(0, Mt.jsx)("input", {
                   type: "number",
-                  min: li.R,
-                  max: li.N,
-                  placeholder: Qi("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (Ui = ei.worldBorder) && void 0 !== Ui ? Ui : "",
-                  onChange: ii => {
-                    const ui = parseInt(ii.target.value);
-                    Ri("worldBorder", isNaN(ui) ? null : ui)
+                  min: Lt.R,
+                  max: Lt.J,
+                  placeholder: Wt("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (Bt = kt.worldBorder) && void 0 !== Bt ? Bt : "",
+                  onChange: tt => {
+                    const rt = parseInt(tt.target.value);
+                    St("worldBorder", isNaN(rt) ? null : rt)
                   }
-                }), (0, Zi.jsx)("span", {
+                }), (0, Mt.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Qi("worldBuilder:blocksUnit")
+                  children: Wt("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:disableMobs"),
-              caption: Qi("classic:disableMobsDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Gi.i, {
-                checked: ei.disableMobs,
-                setChecked: ii => Ri("disableMobs", ii),
-                disabled: Yi
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:disableMobs"),
+              caption: Wt("classic:disableMobsDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Yt.j, {
+                checked: kt.disableMobs,
+                setChecked: tt => St("disableMobs", tt),
+                disabled: Kt
               })
             })]
-          }), (0, Zi.jsxs)(Xi, {
+          }), (0, Mt.jsxs)(it, {
             icon: "user-group",
-            title: Qi("worldBuilder:playerAndLobbySection"),
-            disabled: !Di,
-            children: [(0, Zi.jsx)(zi, {
-              label: Qi("classic:disableKeepInventory"),
-              caption: Qi("classic:disableKeepInventoryDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Gi.i, {
-                checked: ei.disableKeepInventory,
-                setChecked: ii => Ri("disableKeepInventory", ii),
-                disabled: Yi
+            title: Wt("worldBuilder:playerAndLobbySection"),
+            disabled: !Ut,
+            children: [(0, Mt.jsx)(ft, {
+              label: Wt("classic:disableKeepInventory"),
+              caption: Wt("classic:disableKeepInventoryDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Yt.j, {
+                checked: kt.disableKeepInventory,
+                setChecked: tt => St("disableKeepInventory", tt),
+                disabled: Kt
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:persistInventory"),
-              caption: Qi("classic:persistInventoryDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Ii.e, {
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:persistInventory"),
+              caption: Wt("classic:persistInventoryDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Dt.e, {
                 controlClassName: "ManageDropdown",
-                options: mi.m.map((ii => ({
-                  value: ii,
-                  label: Wi.i[ii]
+                options: gt.n.map((tt => ({
+                  value: tt,
+                  label: Nt.f[tt]
                 }))),
-                value: ei.persistInventory,
-                onChange: ii => Ri("persistInventory", ii.value)
+                value: kt.persistInventory,
+                onChange: tt => St("persistInventory", tt.value)
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:persistWorld"),
-              caption: Qi("classic:persistWorldDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Gi.i, {
-                checked: ei.persistWorld,
-                setChecked: ii => Ri("persistWorld", ii),
-                disabled: Yi
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:persistWorld"),
+              caption: Wt("classic:persistWorldDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Yt.j, {
+                checked: kt.persistWorld,
+                setChecked: tt => St("persistWorld", tt),
+                disabled: Kt
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:disableLobbySpawn"),
-              caption: Qi("classic:disableLobbySpawnDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Gi.i, {
-                checked: ei.disableLobbySpawn,
-                setChecked: ii => Ri("disableLobbySpawn", ii),
-                disabled: Yi
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:disableLobbySpawn"),
+              caption: Wt("classic:disableLobbySpawnDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Yt.j, {
+                checked: kt.disableLobbySpawn,
+                setChecked: tt => St("disableLobbySpawn", tt),
+                disabled: Kt
               })
-            }), (0, Zi.jsx)(zi, {
-              label: Qi("classic:hideLobbyCode"),
-              caption: Qi("classic:hideLobbyCodeDescription"),
-              disabled: Yi,
-              children: (0, Zi.jsx)(Gi.i, {
-                checked: ei.hideLobbyCode,
-                setChecked: ii => Ri("hideLobbyCode", ii),
-                disabled: Yi
+            }), (0, Mt.jsx)(ft, {
+              label: Wt("classic:hideLobbyCode"),
+              caption: Wt("classic:hideLobbyCodeDescription"),
+              disabled: Kt,
+              children: (0, Mt.jsx)(Yt.j, {
+                checked: kt.hideLobbyCode,
+                setChecked: tt => St("hideLobbyCode", tt),
+                disabled: Kt
               })
             })]
           })]
-        }), (0, Zi.jsx)(Xi, {
+        }), (0, Mt.jsx)(it, {
           icon: "layer-group",
-          title: Qi("worldBuilder:pluginsSection"),
-          disabled: !Di,
-          children: (0, Zi.jsx)(Pi.e, {
-            callbacks: di,
-            disabled: Yi,
+          title: Wt("worldBuilder:pluginsSection"),
+          disabled: !Ut,
+          children: (0, Mt.jsx)(nt.b, {
+            callbacks: Zt,
+            disabled: Kt,
             advancedMode: !0,
             hideWrapper: !0
           })
@@ -641,150 +641,150 @@ export const modules = {
       })
     }
   },
-  8273: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      h: () => Yu,
-      c: () => zu,
-      d: () => Qu,
-      j: () => du
+  8220: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      j: () => fr,
+      c: () => Wr,
+      g: () => ir,
+      l: () => Kr
     });
-    var ei = Ui(80),
-      Ri = Ui(1803),
-      Wi = Ui(1939),
-      mi = Ui(2304),
-      li = Ui(1470),
-      Gi = Ui(1956),
-      Ii = Ui(1815),
-      vi = Ui(1845),
-      Si = Ui(764),
-      Pi = Ui(8280),
-      Di = Ui(8304),
-      Zi = Ui(1320),
-      Xi = Ui.n(Zi),
-      Qi = Ui(2091),
-      zi = Ui(1996),
-      Yi = Ui(3028),
-      di = Ui(1397),
-      si = Ui(8251),
-      Oi = Ui(8324),
-      ti = Ui(7103),
-      Ti = Ui(1948),
-      qi = Ui(8319),
-      gi = Ui(8315),
-      ri = Ui(1590),
-      ki = Ui(2396),
-      ji = Ui(433),
-      ni = Ui(2246);
-    const Vi = 2048,
-      Hi = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
-      Ei = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
-    class fi extends Error {}
-    class Ni extends Error {}
-    class yi extends Error {}
-    var Ki = Ui(1366);
-    const ci = 50,
-      oi = .3;
+    var kt = Bt(69),
+      St = Bt(1781),
+      Nt = Bt(1902),
+      gt = Bt(2241),
+      Lt = Bt(1452),
+      Yt = Bt(1912),
+      Dt = Bt(1787),
+      dt = Bt(1815),
+      xt = Bt(778),
+      nt = Bt(8223),
+      Ut = Bt(8247),
+      Mt = Bt(1313),
+      it = Bt.n(Mt),
+      Wt = Bt(2036),
+      ft = Bt(1960),
+      Kt = Bt(2976),
+      Zt = Bt(1366),
+      Xt = Bt(8199),
+      Qt = Bt(8263),
+      wt = Bt(6920),
+      ht = Bt(1908),
+      Ot = Bt(8261),
+      jt = Bt(8259),
+      Pt = Bt(1577),
+      ct = Bt(2362),
+      bt = Bt(459),
+      mt = Bt(2194);
+    const yt = 2048,
+      Ft = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
+      pt = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
+    class st extends Error {}
+    class Ct extends Error {}
+    class Vt extends Error {}
+    var Tt = Bt(1338);
+    const ut = 50,
+      Jt = .3;
 
-    function Fi(ii, ui) {
-      const Ui = document.createElement("canvas"),
+    function At(tt, rt) {
+      const Bt = document.createElement("canvas"),
         {
-          width: ei,
-          height: Ri
-        } = function(ii, ui) {
-          const Ui = Math.min(1, Vi / Math.max(ii, ui));
+          width: kt,
+          height: St
+        } = function(tt, rt) {
+          const Bt = Math.min(1, yt / Math.max(tt, rt));
           return {
-            width: Math.max(1, Math.round(ii * Ui)),
-            height: Math.max(1, Math.round(ui * Ui))
+            width: Math.max(1, Math.round(tt * Bt)),
+            height: Math.max(1, Math.round(rt * Bt))
           }
-        }(ii.naturalWidth, ii.naturalHeight);
-      Ui.width = ei, Ui.height = Ri;
-      const Wi = Ui.getContext("2d");
-      if (!Wi) throw new Error(`No 2d context for a ${ei}x${Ri} canvas`);
-      Wi.imageSmoothingQuality = "high", Wi.drawImage(ii, 0, 0, ei, Ri);
-      let mi = .92,
-        li = Ui.toDataURL("image/jpeg", mi);
-      for (; .75 * li.length > ui && mi > .05;) mi -= .05, li = Ui.toDataURL("image/jpeg", mi);
-      if (!li.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${ei}x${Ri} canvas`);
+        }(tt.naturalWidth, tt.naturalHeight);
+      Bt.width = kt, Bt.height = St;
+      const Nt = Bt.getContext("2d");
+      if (!Nt) throw new Error(`No 2d context for a ${kt}x${St} canvas`);
+      Nt.imageSmoothingQuality = "high", Nt.drawImage(tt, 0, 0, kt, St);
+      let gt = .92,
+        Lt = Bt.toDataURL("image/jpeg", gt);
+      for (; .75 * Lt.length > rt && gt > .05;) gt -= .05, Lt = Bt.toDataURL("image/jpeg", gt);
+      if (!Lt.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${kt}x${St} canvas`);
       return {
-        dataUrl: li,
-        finalQuality: mi
+        dataUrl: Lt,
+        finalQuality: gt
       }
     }
-    async function xi(ii) {
-      const ui = await
-      function(ii) {
-        return new Promise(((ui, Ui) => {
-          const ei = new FileReader;
-          ei.onload = () => ui(ei.result), ei.onerror = () => {
-            var ii;
-            return Ui(null !== (ii = ei.error) && void 0 !== ii ? ii : new Error("Couldn't read the file"))
-          }, ei.readAsDataURL(ii)
+    async function qt(tt) {
+      const rt = await
+      function(tt) {
+        return new Promise(((rt, Bt) => {
+          const kt = new FileReader;
+          kt.onload = () => rt(kt.result), kt.onerror = () => {
+            var tt;
+            return Bt(null !== (tt = kt.error) && void 0 !== tt ? tt : new Error("Couldn't read the file"))
+          }, kt.readAsDataURL(tt)
         }))
-      }(ii), Ui = await
-      function(ii) {
-        return new Promise(((ui, Ui) => {
-          const ei = new Image;
-          ei.onload = () => ui(ei), ei.onerror = () => Ui(new yi("Failed to load image")), ei.src = ii
+      }(tt), Bt = await
+      function(tt) {
+        return new Promise(((rt, Bt) => {
+          const kt = new Image;
+          kt.onload = () => rt(kt), kt.onerror = () => Bt(new Vt("Failed to load image")), kt.src = tt
         }))
-      }(ui);
-      if (0 === Ui.naturalWidth || 0 === Ui.naturalHeight) throw new yi(`Image has no size (${Ui.naturalWidth}x${Ui.naturalHeight})`);
-      if (Ui.naturalHeight > Ui.naturalWidth) throw new fi;
-      const ei = 1024 * ci,
+      }(rt);
+      if (0 === Bt.naturalWidth || 0 === Bt.naturalHeight) throw new Vt(`Image has no size (${Bt.naturalWidth}x${Bt.naturalHeight})`);
+      if (Bt.naturalHeight > Bt.naturalWidth) throw new st;
+      const kt = 1024 * ut,
         {
-          dataUrl: Ri,
-          finalQuality: Wi
-        } = Fi(Ui, ei);
-      if (Math.ceil(.75 * Ri.length) > ei) throw new Ni;
+          dataUrl: St,
+          finalQuality: Nt
+        } = At(Bt, kt);
+      if (Math.ceil(.75 * St.length) > kt) throw new Ct;
       return {
-        base64Jpg: Ri,
-        heavilyCompressed: Wi < oi
+        base64Jpg: St,
+        heavilyCompressed: Nt < Jt
       }
     }
 
-    function ai(ii) {
-      var ui;
+    function zt(tt) {
+      var rt;
       let {
-        schematicId: Ui,
-        hasReadUploadPolicy: Ri,
-        onPolicyValidationError: Gi,
-        onThumbnailReady: Ii
-      } = ii;
+        schematicId: Bt,
+        hasReadUploadPolicy: St,
+        onPolicyValidationError: Yt,
+        onThumbnailReady: Dt
+      } = tt;
       const {
-        t: Pi
-      } = (0, li.H)(), [Di, Zi] = (0, ei.useState)(null), [Qi, zi] = (0, ei.useState)(""), [Yi, di] = (0, ei.useState)(""), [si, Ti] = (0, ei.useState)(!0), [qi, gi] = (0, ei.useState)(!1), ri = (0, ei.useRef)(!1), [Vi, ci] = (0, ei.useState)(null), [oi, Fi] = (0, ei.useState)(!1), [ai, Ai] = (0, ei.useState)(!1), Mi = (0, ei.useRef)(0), bi = ii => (ci(null), Fi(!1), Zi(null), zi(ii), ++Mi.current), {
-        getRootProps: Ji,
-        getInputProps: wi,
-        isDragActive: Bi
-      } = (0, Oi.b)({
+        t: nt
+      } = (0, Lt.B)(), [Ut, Mt] = (0, kt.useState)(null), [Wt, ft] = (0, kt.useState)(""), [Kt, Zt] = (0, kt.useState)(""), [Xt, ht] = (0, kt.useState)(!0), [Ot, jt] = (0, kt.useState)(!1), Pt = (0, kt.useRef)(!1), [yt, ut] = (0, kt.useState)(null), [Jt, At] = (0, kt.useState)(!1), [zt, lt] = (0, kt.useState)(!1), ot = (0, kt.useRef)(0), et = tt => (ut(null), At(!1), Mt(null), ft(tt), ++ot.current), {
+        getRootProps: Ht,
+        getInputProps: vt,
+        isDragActive: It
+      } = (0, Qt.b)({
         accept: {
-          "image/*": Hi
+          "image/*": Ft
         },
         multiple: !1,
-        onDropRejected: ii => {
-          ii.some((ii => ii.errors.some((ii => "file-invalid-type" === ii.code)))) && (bi(""), ci(Pi("feedback:fileTypeImages")))
+        onDropRejected: tt => {
+          tt.some((tt => tt.errors.some((tt => "file-invalid-type" === tt.code)))) && (et(""), ut(nt("feedback:fileTypeImages")))
         },
-        onDrop: async ii => {
-          if (0 === ii.length) return;
-          const ui = ii[0],
-            Ui = bi(ui.name);
+        onDrop: async tt => {
+          if (0 === tt.length) return;
+          const rt = tt[0],
+            Bt = et(rt.name);
           try {
-            const ii = await xi(ui);
-            if (Ui !== Mi.current) return;
-            Zi(ii), Fi(ii.heavilyCompressed)
-          } catch (ei) {
-            if (Ui !== Mi.current) return;
-            const ii = function(ii, ui) {
-              if (ii instanceof fi) return {
+            const tt = await qt(rt);
+            if (Bt !== ot.current) return;
+            Mt(tt), At(tt.heavilyCompressed)
+          } catch (kt) {
+            if (Bt !== ot.current) return;
+            const tt = function(tt, rt) {
+              if (tt instanceof st) return {
                 key: "thumbnail:portraitImagesNotAllowed",
                 reportCode: null
               };
-              if (ii instanceof Ni) return {
+              if (tt instanceof Ct) return {
                 key: "thumbnail:couldNotCompressImage",
                 reportCode: null
               };
-              if (ii instanceof yi) {
-                const ii = ui.name.toLowerCase();
-                return Ei.has(ui.type) || Hi.some((ui => ii.endsWith(ui))) ? {
+              if (tt instanceof Vt) {
+                const tt = rt.name.toLowerCase();
+                return pt.has(rt.type) || Ft.some((rt => tt.endsWith(rt))) ? {
                   key: "thumbnail:failedToUploadImage",
                   reportCode: "thumbnail_decode"
                 } : {
@@ -796,308 +796,308 @@ export const modules = {
                 key: "thumbnail:failedToUploadImage",
                 reportCode: "thumbnail_process"
               }
-            }(ei, ui);
-            null !== ii.reportCode && (0, ki.reportClientError)("uncaught", ei, ii.reportCode), ci(Pi(ii.key, ii.params))
+            }(kt, rt);
+            null !== tt.reportCode && (0, ct.reportClientError)("uncaught", kt, tt.reportCode), ut(nt(tt.key, tt.params))
           }
         },
         useFsAccessApi: !1
-      }), Li = Qi.length <= 30 ? Qi : `${Qi.slice(0,27)}...`, Ci = null !== (ui = null === Di || void 0 === Di ? void 0 : Di.base64Jpg) && void 0 !== ui ? ui : null, iu = Yi.trim(), uu = iu.length >= Si.l && iu.length <= Si.h, Uu = ai && !Di && !Vi, eu = ai && !uu;
-      return (0, Ki.jsxs)("div", {
+      }), Gt = Wt.length <= 30 ? Wt : `${Wt.slice(0,27)}...`, Rt = null !== (rt = null === Ut || void 0 === Ut ? void 0 : Ut.base64Jpg) && void 0 !== rt ? rt : null, Et = Kt.trim(), tr = Et.length >= xt.h && Et.length <= xt.d, rr = zt && !Ut && !yt, Br = zt && !tr;
+      return (0, Tt.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, Ki.jsxs)("div", {
-          ...Ji({
-            className: Xi()("ThumbnailUploadDropzone", {
-              ActiveDrag: Bi,
-              ValidationError: Uu
+        children: [(0, Tt.jsxs)("div", {
+          ...Ht({
+            className: it()("ThumbnailUploadDropzone", {
+              ActiveDrag: It,
+              ValidationError: rr
             })
           }),
-          children: [(0, Ki.jsx)("input", {
-            ...wi()
-          }), !Bi && Ci ? (0, Ki.jsxs)(Ki.Fragment, {
-            children: [(0, Ki.jsxs)("div", {
+          children: [(0, Tt.jsx)("input", {
+            ...vt()
+          }), !It && Rt ? (0, Tt.jsxs)(Tt.Fragment, {
+            children: [(0, Tt.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, Ki.jsxs)("div", {
+              children: [(0, Tt.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, Ki.jsx)("div", {
+                children: [(0, Tt.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, Ki.jsx)("div", {
+                }), (0, Tt.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, Ki.jsx)("img", {
-                    src: Ci,
+                  children: (0, Tt.jsx)("img", {
+                    src: Rt,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, Ki.jsxs)("div", {
+              }), (0, Tt.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, Ki.jsx)("div", {
+                children: [(0, Tt.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, Ki.jsx)("div", {
+                }), (0, Tt.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, Ki.jsx)("img", {
-                    src: Ci,
+                  children: (0, Tt.jsx)("img", {
+                    src: Rt,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, Ki.jsxs)("div", {
-              children: [(0, Ki.jsx)("div", {
+            }), (0, Tt.jsxs)("div", {
+              children: [(0, Tt.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: Li
-              }), (0, Ki.jsx)("div", {
+                children: Gt
+              }), (0, Tt.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: Pi("thumbnail:preview")
+                children: nt("thumbnail:preview")
               })]
             })]
-          }) : (0, Ki.jsxs)(Ki.Fragment, {
-            children: [(0, Ki.jsx)("div", {
+          }) : (0, Tt.jsxs)(Tt.Fragment, {
+            children: [(0, Tt.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, Ki.jsx)(vi.e, {
+              children: (0, Tt.jsx)(dt.b, {
                 name: "image"
               })
-            }), (0, Ki.jsx)("div", {
+            }), (0, Tt.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: Pi("thumbnail:dragImageHere")
+              children: nt("thumbnail:dragImageHere")
             })]
           })]
-        }), Uu && (0, Ki.jsx)("div", {
+        }), rr && (0, Tt.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Pi("thumbnail:imageRequired")
-        }), (0, Ki.jsx)(mi.c, {
-          className: Xi()("ThumbnailUploadNameInput", {
-            ValidationError: eu
+          children: nt("thumbnail:imageRequired")
+        }), (0, Tt.jsx)(gt.e, {
+          className: it()("ThumbnailUploadNameInput", {
+            ValidationError: Br
           }),
-          placeholderText: Pi("thumbnail:thumbnailName"),
-          defaultValue: Yi,
-          onValueChange: ii => {
-            di(ii)
+          placeholderText: nt("thumbnail:thumbnailName"),
+          defaultValue: Kt,
+          onValueChange: tt => {
+            Zt(tt)
           },
-          maxLength: Si.h
-        }), eu && (0, Ki.jsx)("div", {
+          maxLength: xt.d
+        }), Br && (0, Tt.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Pi("thumbnail:nameRequired", {
-            min: Si.l,
-            max: Si.h
+          children: nt("thumbnail:nameRequired", {
+            min: xt.h,
+            max: xt.d
           })
-        }), (0, Ki.jsxs)("label", {
+        }), (0, Tt.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, Ki.jsx)(ti.d, {
-            checked: si,
-            onChange: ii => {
-              Ti(ii.target.checked)
+          children: [(0, Tt.jsx)(wt.e, {
+            checked: Xt,
+            onChange: tt => {
+              ht(tt.target.checked)
             }
-          }), Pi("thumbnail:setAsThumbnailOnceApproved")]
-        }), oi && (0, Ki.jsx)("div", {
+          }), nt("thumbnail:setAsThumbnailOnceApproved")]
+        }), Jt && (0, Tt.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: Pi("thumbnail:heavyCompressionWarning")
-        }), Vi && (0, Ki.jsx)("div", {
+          children: nt("thumbnail:heavyCompressionWarning")
+        }), yt && (0, Tt.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Vi
-        }), (0, Ki.jsx)(Wi.j, {
-          disabled: qi,
+          children: yt
+        }), (0, Tt.jsx)(Nt.l, {
+          disabled: Ot,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (Ai(!0), !ri.current && Di && uu && Ri) {
-              ri.current = !0, gi(!0), ci(null);
+            if (lt(!0), !Pt.current && Ut && tr && St) {
+              Pt.current = !0, jt(!0), ut(null);
               try {
-                await Ii(Di.base64Jpg, iu, si ? Ui : null)
-              } catch (ii) {
-                const ui = function(ii) {
-                  var ui;
-                  if (ii instanceof ji.d && ii.errorMessageForUser) return {
-                    key: ii.errorMessageForUser,
-                    params: null !== (ui = ii.errorMessageTranslationParams) && void 0 !== ui ? ui : void 0,
+                await Dt(Ut.base64Jpg, Et, Xt ? Bt : null)
+              } catch (tt) {
+                const rt = function(tt) {
+                  var rt;
+                  if (tt instanceof bt.c && tt.errorMessageForUser) return {
+                    key: tt.errorMessageForUser,
+                    params: null !== (rt = tt.errorMessageTranslationParams) && void 0 !== rt ? rt : void 0,
                     reportCode: null
                   };
-                  const Ui = `thumbnail_upload_${(0,ni.f)(ii)}`;
-                  return ii instanceof ji.d && 429 === ii.httpCode ? {
+                  const Bt = `thumbnail_upload_${(0,mt.g)(tt)}`;
+                  return tt instanceof bt.c && 429 === tt.httpCode ? {
                     key: "homePage:changeNameTooFast",
-                    reportCode: Ui
-                  } : (0, ni.b)(ii) ? {
+                    reportCode: Bt
+                  } : (0, mt.d)(tt) ? {
                     key: "homePage:onboardingNameNoAccount",
-                    reportCode: Ui
+                    reportCode: Bt
                   } : {
                     key: "thumbnail:failedToUploadImage",
-                    reportCode: Ui
+                    reportCode: Bt
                   }
-                }(ii);
-                null !== ui.reportCode && (0, ki.reportClientError)("uncaught", ii, ui.reportCode), ci(Pi(ui.key, ui.params))
+                }(tt);
+                null !== rt.reportCode && (0, ct.reportClientError)("uncaught", tt, rt.reportCode), ut(nt(rt.key, rt.params))
               } finally {
-                ri.current = !1, gi(!1)
+                Pt.current = !1, jt(!1)
               }
-            } else Ri || Gi()
+            } else St || Yt()
           },
-          children: Pi(qi ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: nt(Ot ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const Ai = 2e3;
+    const lt = 2e3;
 
-    function Mi(ii) {
+    function ot(tt) {
       let {
-        schematicId: ui,
-        ownedThumbnailCount: Ui,
-        onClose: Ri,
-        onThumbnailReady: Wi
-      } = ii;
+        schematicId: rt,
+        ownedThumbnailCount: Bt,
+        onClose: St,
+        onThumbnailReady: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, li.H)(), {
-        userContext: Ii
-      } = (0, di.d)(), [Pi, Di] = (0, ei.useState)(!1), [Zi, Qi] = (0, ei.useState)(!1), [zi, Yi] = (0, ei.useState)(!1), si = (0, ei.useRef)(), {
-        loading: Oi,
-        eligibility: ki
-      } = (0, qi.d)(), ji = (0, qi.h)();
-      (0, ei.useEffect)((() => () => {
-        clearTimeout(si.current)
+        t: gt
+      } = (0, Lt.B)(), {
+        userContext: Dt
+      } = (0, Zt.e)(), [nt, Ut] = (0, kt.useState)(!1), [Mt, Wt] = (0, kt.useState)(!1), [ft, Kt] = (0, kt.useState)(!1), Xt = (0, kt.useRef)(), {
+        loading: Qt,
+        eligibility: ct
+      } = (0, Ot.d)(), bt = (0, Ot.g)();
+      (0, kt.useEffect)((() => () => {
+        clearTimeout(Xt.current)
       }), []);
-      const ni = [];
-      Ii.isLoggedIn() || ni.push(mi("thumbnail:mustBeLoggedInToUpload")), Ui >= Si.X && ni.push(mi("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: Si.X
+      const mt = [];
+      Dt.isLoggedIn() || mt.push(gt("thumbnail:mustBeLoggedInToUpload")), Bt >= xt.S && mt.push(gt("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: xt.S
       }));
-      const Vi = null === ki || void 0 === ki ? void 0 : ki.thumbnailUploadWait;
-      if (Vi && ni.push(ji("accountAge" === Vi.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", Vi.until)), !Pi && ni.length > 0) return (0, Ki.jsxs)(Ki.Fragment, {
-        children: [(0, Ki.jsx)(ri.c, {
+      const yt = null === ct || void 0 === ct ? void 0 : ct.thumbnailUploadWait;
+      if (yt && mt.push(bt("accountAge" === yt.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", yt.until)), !nt && mt.length > 0) return (0, Tt.jsxs)(Tt.Fragment, {
+        children: [(0, Tt.jsx)(Pt.e, {
           role: "heading",
           "aria-level": 1,
-          children: mi("thumbnail:cannotUploadThumbnail")
-        }), (0, Ki.jsx)("div", {
+          children: gt("thumbnail:cannotUploadThumbnail")
+        }), (0, Tt.jsx)("div", {
           className: "ThumbnailUploaderInner",
-          children: ni.map((ii => (0, Ki.jsxs)("div", {
+          children: mt.map((tt => (0, Tt.jsxs)("div", {
             className: "CannotUploadThumbnailItem",
-            children: [(0, Ki.jsx)(vi.e, {
+            children: [(0, Tt.jsx)(dt.b, {
               name: "triangle-exclamation"
-            }), (0, Ki.jsx)("span", {
-              children: ii
+            }), (0, Tt.jsx)("span", {
+              children: tt
             })]
-          }, ii)))
+          }, tt)))
         })]
       });
-      if (Oi) return (0, Ki.jsxs)(Ki.Fragment, {
-        children: [(0, Ki.jsx)(ri.c, {
+      if (Qt) return (0, Tt.jsxs)(Tt.Fragment, {
+        children: [(0, Tt.jsx)(Pt.e, {
           role: "heading",
           "aria-level": 1,
-          children: mi("thumbnail:uploadThumbnail")
-        }), (0, Ki.jsx)("div", {
+          children: gt("thumbnail:uploadThumbnail")
+        }), (0, Tt.jsx)("div", {
           className: "ThumbnailUploaderInner",
-          children: (0, Ki.jsx)(Gi.e, {})
+          children: (0, Tt.jsx)(Yt.c, {})
         })]
       });
-      return (0, Ki.jsxs)(Ki.Fragment, {
-        children: [(0, Ki.jsx)(ri.c, {
+      return (0, Tt.jsxs)(Tt.Fragment, {
+        children: [(0, Tt.jsx)(Pt.e, {
           role: "heading",
           "aria-level": 1,
-          children: mi("thumbnail:uploadThumbnail")
-        }), (0, Ki.jsxs)("div", {
-          className: Xi()("ThumbnailUploaderInner", {
-            ThumbnailUploaderSuccess: Pi
+          children: gt("thumbnail:uploadThumbnail")
+        }), (0, Tt.jsxs)("div", {
+          className: it()("ThumbnailUploaderInner", {
+            ThumbnailUploaderSuccess: nt
           }),
-          children: [Pi && (0, Ki.jsxs)("div", {
+          children: [nt && (0, Tt.jsxs)("div", {
             className: "ThumbnailUploadSuccessOverlay",
-            children: [(0, Ki.jsxs)("div", {
+            children: [(0, Tt.jsxs)("div", {
               className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-              children: [(0, Ki.jsx)(vi.e, {
+              children: [(0, Tt.jsx)(dt.b, {
                 name: "check"
-              }), (0, Ki.jsx)(Ti.c, {})]
-            }), (0, Ki.jsx)("div", {
+              }), (0, Tt.jsx)(ht.e, {})]
+            }), (0, Tt.jsx)("div", {
               className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-              children: mi("thumbnail:thumbnailUploaded")
+              children: gt("thumbnail:thumbnailUploaded")
             })]
-          }), (0, Ki.jsxs)("div", {
+          }), (0, Tt.jsxs)("div", {
             className: "ThumbnailUploaderBody",
-            children: [(0, Ki.jsxs)("div", {
+            children: [(0, Tt.jsxs)("div", {
               className: "ThumbnailUploaderLeft",
-              children: [(0, Ki.jsx)("h3", {
+              children: [(0, Tt.jsx)("h3", {
                 className: "SchematicPopupSubtitle",
-                children: mi("thumbnail:chooseImage", {
-                  maxSizeKb: ci
+                children: gt("thumbnail:chooseImage", {
+                  maxSizeKb: ut
                 })
-              }), (0, Ki.jsx)(ai, {
-                schematicId: ui,
-                hasReadUploadPolicy: Zi,
+              }), (0, Tt.jsx)(zt, {
+                schematicId: rt,
+                hasReadUploadPolicy: Mt,
                 onPolicyValidationError: () => {
-                  Yi(!0)
+                  Kt(!0)
                 },
-                onThumbnailReady: async (ii, ui, Ui) => {
-                  await Wi(ii, ui, Ui), Di(!0), si.current = setTimeout(Ri, Ai)
+                onThumbnailReady: async (tt, rt, Bt) => {
+                  await Nt(tt, rt, Bt), Ut(!0), Xt.current = setTimeout(St, lt)
                 }
               })]
-            }), (0, Ki.jsxs)("div", {
+            }), (0, Tt.jsxs)("div", {
               className: "ThumbnailUploadPolicy",
-              children: [(0, Ki.jsx)("h3", {
+              children: [(0, Tt.jsx)("h3", {
                 className: "ThumbnailUploadPolicyTitle",
-                children: mi("thumbnail:uploadPolicy")
-              }), (0, Ki.jsx)(gi.d, {
+                children: gt("thumbnail:uploadPolicy")
+              }), (0, Tt.jsx)(jt.e, {
                 allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
                 notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-              }), (0, Ki.jsxs)("label", {
-                className: Xi()("ThumbnailUploadCheckbox Policy", {
-                  ValidationError: zi && !Zi
+              }), (0, Tt.jsxs)("label", {
+                className: it()("ThumbnailUploadCheckbox Policy", {
+                  ValidationError: ft && !Mt
                 }),
-                children: [(0, Ki.jsx)(ti.d, {
-                  checked: Zi,
-                  onChange: ii => {
-                    Qi(ii.target.checked)
+                children: [(0, Tt.jsx)(wt.e, {
+                  checked: Mt,
+                  onChange: tt => {
+                    Wt(tt.target.checked)
                   }
-                }), mi("thumbnail:agreeToUploadPolicy")]
-              }), zi && !Zi && (0, Ki.jsx)("div", {
+                }), gt("thumbnail:agreeToUploadPolicy")]
+              }), ft && !Mt && (0, Tt.jsx)("div", {
                 className: "ThumbnailPolicyError",
-                children: mi("thumbnail:policyRequired")
+                children: gt("thumbnail:policyRequired")
               })]
             })]
           })]
         })]
       })
     }
-    var bi = Ui(1557);
+    var et = Bt(1540);
 
-    function Ji(ii) {
+    function Ht(tt) {
       let {
-        imageUrl: ui,
-        thumbnailName: Ui,
-        onClose: ei
-      } = ii;
+        imageUrl: rt,
+        thumbnailName: Bt,
+        onClose: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, li.H)();
-      return (0, Ki.jsxs)("div", {
+        t: St
+      } = (0, Lt.B)();
+      return (0, Tt.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, Ki.jsx)(ri.c, {
-          children: Ri("thumbnail:deleteThumbnail")
-        }), (0, Ki.jsxs)(bi.e, {
+        children: [(0, Tt.jsx)(Pt.e, {
+          children: St("thumbnail:deleteThumbnail")
+        }), (0, Tt.jsxs)(et.d, {
           level: 3,
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== ui && (0, Ki.jsx)("img", {
+          children: [null !== rt && (0, Tt.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: ui,
-            alt: Ui
-          }), (0, Ki.jsx)("div", {
+            src: rt,
+            alt: Bt
+          }), (0, Tt.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: Ui
+            children: Bt
           })]
-        }), (0, Ki.jsx)("div", {
+        }), (0, Tt.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: Ri("thumbnail:deleteThumbnailConfirmation")
-        }), (0, Ki.jsxs)("div", {
+          children: St("thumbnail:deleteThumbnailConfirmation")
+        }), (0, Tt.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, Ki.jsxs)(Wi.N, {
+          children: [(0, Tt.jsxs)(Nt.R, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => ei(!0),
-            children: [(0, Ki.jsx)(vi.e, {
+            onClick: () => kt(!0),
+            children: [(0, Tt.jsx)(dt.b, {
               name: "trash-can"
-            }), " ", Ri("general:delete")]
-          }), (0, Ki.jsx)(Wi.f, {
+            }), " ", St("general:delete")]
+          }), (0, Tt.jsx)(Nt.j, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => ei(!1),
-            children: Ri("general:cancel")
+            onClick: () => kt(!1),
+            children: St("general:cancel")
           })]
         })]
       })
     }
-    var wi = Ui(159);
-    const Bi = ["thumbnail:policyFollowGuidelines"],
-      Li = {
+    var vt = Bt(147);
+    const It = ["thumbnail:policyFollowGuidelines"],
+      Gt = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1119,836 +1119,836 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: Bi,
+          policyRows: It,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: Bi,
+          policyRows: It,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: Bi,
+          policyRows: It,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function Ci(ii) {
+    function Rt(tt) {
       let {
-        rejectedThumbnails: ui,
-        isAcknowledging: Ui,
-        onAcknowledge: ei
-      } = ii;
+        rejectedThumbnails: rt,
+        isAcknowledging: Bt,
+        onAcknowledge: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, li.H)();
-      return (0, Ki.jsxs)("div", {
+        t: St
+      } = (0, Lt.B)();
+      return (0, Tt.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, Ki.jsx)("div", {
+        children: [(0, Tt.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: Ri("thumbnail:rejectedByModerators")
-        }), ui.map((ii => (0, Ki.jsx)(iu, {
-          rejected: ii
-        }, ii.thumbnail.id))), (0, Ki.jsx)(Wi.j, {
+          children: St("thumbnail:rejectedByModerators")
+        }), rt.map((tt => (0, Tt.jsx)(Et, {
+          rejected: tt
+        }, tt.thumbnail.id))), (0, Tt.jsx)(Nt.l, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: ei,
-          disabled: Ui,
-          children: Ui ? (0, Ki.jsx)(Gi.e, {}) : Ri("thumbnail:gotIt")
+          onClick: kt,
+          disabled: Bt,
+          children: Bt ? (0, Tt.jsx)(Yt.c, {}) : St("thumbnail:gotIt")
         })]
       })
     }
 
-    function iu(ii) {
-      var ui;
+    function Et(tt) {
+      var rt;
       let {
         rejected: {
-          thumbnail: Ui,
-          rejection: ei
+          thumbnail: Bt,
+          rejection: kt
         }
-      } = ii;
+      } = tt;
       const {
-        t: Ri
-      } = (0, li.H)(), Wi = null !== (ui = (0, wi.e)(Li, ei.policyId)) && void 0 !== ui ? ui : Li["custom-game-bad-thumbnail"], mi = new Date(ei.at).toLocaleDateString();
-      return (0, Ki.jsxs)("div", {
+        t: St
+      } = (0, Lt.B)(), Nt = null !== (rt = (0, vt.c)(Gt, kt.policyId)) && void 0 !== rt ? rt : Gt["custom-game-bad-thumbnail"], gt = new Date(kt.at).toLocaleDateString();
+      return (0, Tt.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, Ki.jsxs)("div", {
+        children: [(0, Tt.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== Ui.preview && (0, Ki.jsx)("img", {
-            src: Ui.preview,
-            alt: Ui.name
-          }), null === Ui.preview && (0, Ki.jsx)(vi.e, {
+          children: [null !== Bt.preview && (0, Tt.jsx)("img", {
+            src: Bt.preview,
+            alt: Bt.name
+          }), null === Bt.preview && (0, Tt.jsx)(dt.b, {
             name: "image-slash"
           })]
-        }), (0, Ki.jsxs)("div", {
+        }), (0, Tt.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, Ki.jsx)("div", {
+          children: [(0, Tt.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: Ui.name
-          }), (0, Ki.jsx)("div", {
-            children: null !== ei.gameName ? Ri("thumbnail:rejectedGameAndDate", {
-              game: ei.gameName,
-              date: mi
-            }) : mi
-          }), null !== ei.reason && (0, Ki.jsx)("div", {
-            children: Ri("creatorModeration:moderatorNote", {
-              reason: ei.reason
+            children: Bt.name
+          }), (0, Tt.jsx)("div", {
+            children: null !== kt.gameName ? St("thumbnail:rejectedGameAndDate", {
+              game: kt.gameName,
+              date: gt
+            }) : gt
+          }), null !== kt.reason && (0, Tt.jsx)("div", {
+            children: St("creatorModeration:moderatorNote", {
+              reason: kt.reason
             })
-          }), Wi.policyRows.length > 0 && (0, Ki.jsx)("ul", {
+          }), Nt.policyRows.length > 0 && (0, Tt.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: Wi.policyRows.map((ii => (0, Ki.jsxs)("li", {
-              children: [(0, Ki.jsx)(vi.e, {
+            children: Nt.policyRows.map((tt => (0, Tt.jsxs)("li", {
+              children: [(0, Tt.jsx)(dt.b, {
                 name: "x"
-              }), (0, Ki.jsx)("span", {
-                children: Ri(ii)
+              }), (0, Tt.jsx)("span", {
+                children: St(tt)
               })]
-            }, ii)))
-          }), (0, Ki.jsxs)("div", {
-            children: [null !== Wi.example && null === ei.reason && `${Ri(Wi.example)} `, Ri(Wi.fix)]
+            }, tt)))
+          }), (0, Tt.jsxs)("div", {
+            children: [null !== Nt.example && null === kt.reason && `${St(Nt.example)} `, St(Nt.fix)]
           })]
         })]
       })
     }
-    var uu = Ui(1478);
+    var tr = Bt(1465);
 
-    function Uu(ii) {
-      return null !== ii.preview ? ii.preview : ii.approved ? `${uu.clientSideServerUrls.s3Url}/${(0,Qi.c)(ii.id)}` : null
+    function rr(tt) {
+      return null !== tt.preview ? tt.preview : tt.approved ? `${tr.clientSideServerUrls.s3Url}/${(0,Wt.h)(tt.id)}` : null
     }
 
-    function eu(ii) {
-      return null !== ii.pendingKey ? {
-        pendingKey: ii.pendingKey
+    function Br(tt) {
+      return null !== tt.pendingKey ? {
+        pendingKey: tt.pendingKey
       } : {
-        thumbnailId: ii.id
+        thumbnailId: tt.id
       }
     }
 
-    function Ru(ii) {
-      var ui, Ui;
+    function kr(tt) {
+      var rt, Bt;
       let {
-        schematicData: mi,
-        updateSchematicData: Ii,
-        publishFormEnabled: Si,
-        onClose: Pi
-      } = ii;
+        schematicData: gt,
+        updateSchematicData: Dt,
+        publishFormEnabled: xt,
+        onClose: nt
+      } = tt;
       const {
-        t: Di
-      } = (0, li.H)(), {
-        userContext: Zi,
-        isUserContextUpdating: Qi
-      } = (0, di.d)(), Oi = (0, Yi.d)(), [ti, Ti] = (0, ei.useState)([]), [qi, gi] = (0, ei.useState)([]), [ri, ki] = (0, ei.useState)(!0), [ji, ni] = (0, ei.useState)(!1), [Vi, Hi] = (0, ei.useState)(null !== (ui = mi.customThumbnailId) && void 0 !== ui ? ui : null), [Ei, fi] = (0, ei.useState)(null), Ni = (0, ei.useRef)(null !== (Ui = mi.customThumbnailId) && void 0 !== Ui ? Ui : null), yi = (0, ei.useRef)(0), ci = (0, ei.useRef)(null), oi = (0, ei.useRef)(null), Fi = (0, ei.useRef)(null), xi = (0, ei.useRef)(!1);
+        t: Ut
+      } = (0, Lt.B)(), {
+        userContext: Mt,
+        isUserContextUpdating: Wt
+      } = (0, Zt.e)(), Qt = (0, Kt.d)(), [wt, ht] = (0, kt.useState)([]), [Ot, jt] = (0, kt.useState)([]), [Pt, ct] = (0, kt.useState)(!0), [bt, mt] = (0, kt.useState)(!1), [yt, Ft] = (0, kt.useState)(null !== (rt = gt.customThumbnailId) && void 0 !== rt ? rt : null), [pt, st] = (0, kt.useState)(null), Ct = (0, kt.useRef)(null !== (Bt = gt.customThumbnailId) && void 0 !== Bt ? Bt : null), Vt = (0, kt.useRef)(0), ut = (0, kt.useRef)(null), Jt = (0, kt.useRef)(null), At = (0, kt.useRef)(null), qt = (0, kt.useRef)(!1);
 
-      function ai(ii, ui) {
-        Fi.current && (clearTimeout(Fi.current), Fi.current = null), fi(ii), null !== ii && ui && (Fi.current = setTimeout((() => {
-          fi(null), Fi.current = null
+      function zt(tt, rt) {
+        At.current && (clearTimeout(At.current), At.current = null), st(tt), null !== tt && rt && (At.current = setTimeout((() => {
+          st(null), At.current = null
         }), 5e3))
-      }(0, ei.useEffect)((() => () => {
-        clearTimeout(oi.current), clearTimeout(Fi.current)
+      }(0, kt.useEffect)((() => () => {
+        clearTimeout(Jt.current), clearTimeout(At.current)
       }), []);
-      const Ai = (0, ei.useCallback)((() => {
-        ki(!0), zi.d.getOwnedThumbnails(Zi).then((ii => {
-          const ui = [],
-            Ui = [];
-          for (const ei of ii.thumbnails) ei.rejection ? ui.push({
-            thumbnail: ei,
-            rejection: ei.rejection
-          }) : Ui.push(ei);
-          ui.sort(((ii, ui) => ui.rejection.at - ii.rejection.at)), Ui.sort(((ii, ui) => {
-            const Ui = ii.approved ? 1 : 0,
-              ei = (ui.approved ? 1 : 0) - Ui;
-            return 0 !== ei ? ei : ui.lastUpdatedAt - ii.lastUpdatedAt
-          })), gi(ui), Ti(Ui)
-        })).catch((ii => {
-          console.error("Failed to fetch thumbnails:", ii)
+      const lt = (0, kt.useCallback)((() => {
+        ct(!0), ft.e.getOwnedThumbnails(Mt).then((tt => {
+          const rt = [],
+            Bt = [];
+          for (const kt of tt.thumbnails) kt.rejection ? rt.push({
+            thumbnail: kt,
+            rejection: kt.rejection
+          }) : Bt.push(kt);
+          rt.sort(((tt, rt) => rt.rejection.at - tt.rejection.at)), Bt.sort(((tt, rt) => {
+            const Bt = tt.approved ? 1 : 0,
+              kt = (rt.approved ? 1 : 0) - Bt;
+            return 0 !== kt ? kt : rt.lastUpdatedAt - tt.lastUpdatedAt
+          })), jt(rt), ht(Bt)
+        })).catch((tt => {
+          console.error("Failed to fetch thumbnails:", tt)
         })).finally((() => {
-          ki(!1)
+          ct(!1)
         }))
-      }), [Zi]);
-      async function wi(ii, ui, Ui) {
-        return zi.d.uploadSchematicThumbnail(Zi, ii, ui, Ui).then((() => {
-          ai({
-            text: Di("thumbnail:uploadedAwaitingModeration"),
+      }), [Mt]);
+      async function vt(tt, rt, Bt) {
+        return ft.e.uploadSchematicThumbnail(Mt, tt, rt, Bt).then((() => {
+          zt({
+            text: Ut("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), Ai()
+          }, !0), lt()
         }))
       }
 
-      function Bi() {
-        yi.current = Date.now(), oi.current = null;
-        const ii = ci.current;
-        ci.current = null, ai({
-          text: Di("thumbnail:settingThumbnail"),
+      function It() {
+        Vt.current = Date.now(), Jt.current = null;
+        const tt = ut.current;
+        ut.current = null, zt({
+          text: Ut("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), zi.d.setSchematicThumbnail(Zi, mi.schematicId, ii).then((() => {
-          Oi.current && (ai({
-            text: Di("thumbnail:thumbnailUpdated"),
+        }, !1), ft.e.setSchematicThumbnail(Mt, gt.schematicId, tt).then((() => {
+          Qt.current && (zt({
+            text: Ut("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), Ni.current = ii, Ii("customThumbnailId", ii), Ii("customThumbnailBlurhash", void 0), Ii("customThumbnailVariants", void 0))
-        })).catch((ii => {
-          Oi.current && (ai({
-            text: ii.errorMessageForUser ? Di(ii.errorMessageForUser, ii.errorMessageTranslationParams) : Di("thumbnail:failedToSetThumbnail"),
+          }, !0), Ct.current = tt, Dt("customThumbnailId", tt), Dt("customThumbnailBlurhash", void 0), Dt("customThumbnailVariants", void 0))
+        })).catch((tt => {
+          Qt.current && (zt({
+            text: tt.errorMessageForUser ? Ut(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Ut("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), Hi(Ni.current))
+          }, !0), Ft(Ct.current))
         }))
       }
 
-      function Li(ii) {
-        Hi(ii), ci.current = ii;
-        const ui = Date.now() - yi.current;
-        ui >= 1e3 ? Bi() : (ai({
-          text: Di("thumbnail:settingThumbnail"),
+      function Gt(tt) {
+        Ft(tt), ut.current = tt;
+        const rt = Date.now() - Vt.current;
+        rt >= 1e3 ? It() : (zt({
+          text: Ut("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), oi.current || (oi.current = setTimeout((() => {
-          Bi()
-        }), 1e3 - ui)))
+        }, !1), Jt.current || (Jt.current = setTimeout((() => {
+          It()
+        }), 1e3 - rt)))
       }
-      return (0, ei.useEffect)((() => {
-        !1 === Qi && Ai()
-      }), [Qi, Ai]), (0, Ki.jsxs)("div", {
+      return (0, kt.useEffect)((() => {
+        !1 === Wt && lt()
+      }), [Wt, lt]), (0, Tt.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, Ki.jsxs)("div", {
+        children: [(0, Tt.jsxs)("div", {
           className: "SectionTitle",
-          children: [Di("thumbnail:gameThumbnail"), Ei && (0, Ki.jsx)("span", {
-            className: Xi()("ThumbnailActionMsg", `ThumbnailActionMsg--${Ei.type}`),
-            children: Ei.text
+          children: [Ut("thumbnail:gameThumbnail"), pt && (0, Tt.jsx)("span", {
+            className: it()("ThumbnailActionMsg", `ThumbnailActionMsg--${pt.type}`),
+            children: pt.text
           })]
-        }), (0, Ki.jsxs)(bi.e, {
+        }), (0, Tt.jsxs)(et.d, {
           level: 2,
           className: "SectionBody",
-          children: [qi.length > 0 && (0, Ki.jsx)(Ci, {
-            rejectedThumbnails: qi,
-            isAcknowledging: ji,
+          children: [Ot.length > 0 && (0, Tt.jsx)(Rt, {
+            rejectedThumbnails: Ot,
+            isAcknowledging: bt,
             onAcknowledge: async function() {
-              ni(!0);
-              const ii = await Promise.allSettled(qi.map((ii => {
+              mt(!0);
+              const tt = await Promise.allSettled(Ot.map((tt => {
                 let {
-                  thumbnail: ui
-                } = ii;
-                return zi.d.deleteSchematicThumbnail(Zi, eu(ui))
+                  thumbnail: rt
+                } = tt;
+                return ft.e.deleteSchematicThumbnail(Mt, Br(rt))
               })));
-              if (!Oi.current) return;
-              ni(!1);
-              const ui = ii.filter((ii => "rejected" === ii.status));
-              ui.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", ui), ai({
-                text: Di("thumbnail:failedToHideRejections"),
+              if (!Qt.current) return;
+              mt(!1);
+              const rt = tt.filter((tt => "rejected" === tt.status));
+              rt.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", rt), zt({
+                text: Ut("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), Ai()
+              }, !0)), lt()
             }
-          }), (0, Ki.jsxs)("div", {
+          }), (0, Tt.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, Ki.jsxs)(bi.e, {
+            children: [(0, Tt.jsxs)(et.d, {
               level: 3,
               surface: "raised",
-              className: Xi()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === Vi
+              className: it()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === yt
               }),
-              onClick: () => Li(null),
-              children: [(0, Ki.jsx)(si.b, {
+              onClick: () => Gt(null),
+              children: [(0, Tt.jsx)(Xt.d, {
                 game: {
-                  schematicId: mi.schematicId,
-                  imageBlurhash: mi.imageBlurhash
+                  schematicId: gt.schematicId,
+                  imageBlurhash: gt.imageBlurhash
                 }
-              }), (0, Ki.jsx)("div", {
+              }), (0, Tt.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: Di("general:default")
+                children: Ut("general:default")
               })]
-            }), ri && (0, Ki.jsx)(Gi.e, {}), ti.map((ii => {
-              var ui;
-              const Ui = Uu(ii);
-              return (0, Ki.jsxs)(bi.e, {
+            }), Pt && (0, Tt.jsx)(Yt.c, {}), wt.map((tt => {
+              var rt;
+              const Bt = rr(tt);
+              return (0, Tt.jsxs)(et.d, {
                 level: 3,
                 surface: "raised",
-                className: Xi()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: ii.approved && Vi === ii.id,
-                  ThumbnailGridItemPending: !ii.approved
+                className: it()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: tt.approved && yt === tt.id,
+                  ThumbnailGridItemPending: !tt.approved
                 }),
                 onClick: () => {
-                  ii.approved && Li(ii.id)
+                  tt.approved && Gt(tt.id)
                 },
-                children: [null !== Ui && (0, Ki.jsx)("img", {
-                  src: Ui,
-                  alt: ii.name
-                }), (0, Ki.jsx)(Wi.N, {
+                children: [null !== Bt && (0, Tt.jsx)("img", {
+                  src: Bt,
+                  alt: tt.name
+                }), (0, Tt.jsx)(Nt.R, {
                   className: "ThumbnailDeleteButton",
-                  onClick: ui => async function(ii, ui) {
-                    ii.stopPropagation();
-                    const Ui = await Ri.NotificationProvider.showCustomPopup({
-                        body: ii => (0, Ki.jsx)(Ji, {
-                          imageUrl: Uu(ui),
-                          thumbnailName: ui.name,
-                          onClose: ui => {
-                            ui && (xi.current = !0), ii()
+                  onClick: rt => async function(tt, rt) {
+                    tt.stopPropagation();
+                    const Bt = await St.NotificationProvider.showCustomPopup({
+                        body: tt => (0, Tt.jsx)(Ht, {
+                          imageUrl: rr(rt),
+                          thumbnailName: rt.name,
+                          onClose: rt => {
+                            rt && (qt.current = !0), tt()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: Pi
+                        onClose: nt
                       }).getResult(),
-                      ei = xi.current;
-                    xi.current = !1, ei && !0 === Ui && (Oi.current && ai({
-                      text: Di("thumbnail:deletingThumbnail"),
+                      kt = qt.current;
+                    qt.current = !1, kt && !0 === Bt && (Qt.current && zt({
+                      text: Ut("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), zi.d.deleteSchematicThumbnail(Zi, eu(ui)).then((() => {
-                      Oi.current && (ai({
-                        text: Di("thumbnail:thumbnailDeleted"),
+                    }, !1), ft.e.deleteSchematicThumbnail(Mt, Br(rt)).then((() => {
+                      Qt.current && (zt({
+                        text: Ut("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== ui.id && Ni.current === ui.id && Li(null), Ai())
-                    })).catch((ii => {
-                      Oi.current && ai({
-                        text: ii.errorMessageForUser ? Di(ii.errorMessageForUser, ii.errorMessageTranslationParams) : Di("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== rt.id && Ct.current === rt.id && Gt(null), lt())
+                    })).catch((tt => {
+                      Qt.current && zt({
+                        text: tt.errorMessageForUser ? Ut(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Ut("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(ui, ii),
-                  children: (0, Ki.jsx)(vi.e, {
+                  }(rt, tt),
+                  children: (0, Tt.jsx)(dt.b, {
                     name: "trash-can"
                   })
-                }), ii.approved && (0, Ki.jsx)("div", {
+                }), tt.approved && (0, Tt.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: ii.name
-                }), !ii.approved && (0, Ki.jsx)("div", {
+                  children: tt.name
+                }), !tt.approved && (0, Tt.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, Ki.jsx)(vi.e, {
+                  children: (0, Tt.jsx)(dt.b, {
                     name: "hourglass-clock"
                   })
-                }), !ii.approved && (0, Ki.jsxs)("div", {
+                }), !tt.approved && (0, Tt.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [ii.name, (0, Ki.jsx)("br", {}), Di("thumbnail:pendingApproval")]
+                  children: [tt.name, (0, Tt.jsx)("br", {}), Ut("thumbnail:pendingApproval")]
                 })]
-              }, null !== (ui = ii.id) && void 0 !== ui ? ui : ii.pendingKey)
-            })), (0, Ki.jsxs)("div", {
-              className: Xi()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !Si
+              }, null !== (rt = tt.id) && void 0 !== rt ? rt : tt.pendingKey)
+            })), (0, Tt.jsxs)("div", {
+              className: it()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !xt
               }),
               onClick: () => {
-                Si && function(ii) {
+                xt && function(tt) {
                   let {
-                    schematicId: ui,
-                    ownedThumbnailCount: Ui,
-                    onThumbnailReady: ei,
-                    onClose: Wi
-                  } = ii;
-                  Ri.NotificationProvider.showCustomPopup({
-                    body: ii => (0, Ki.jsx)(Mi, {
-                      schematicId: ui,
-                      ownedThumbnailCount: Ui,
-                      onClose: ii,
-                      onThumbnailReady: ei
+                    schematicId: rt,
+                    ownedThumbnailCount: Bt,
+                    onThumbnailReady: kt,
+                    onClose: Nt
+                  } = tt;
+                  St.NotificationProvider.showCustomPopup({
+                    body: tt => (0, Tt.jsx)(ot, {
+                      schematicId: rt,
+                      ownedThumbnailCount: Bt,
+                      onClose: tt,
+                      onThumbnailReady: kt
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: Wi,
+                    onClose: Nt,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: mi.schematicId,
-                  ownedThumbnailCount: ti.length,
-                  onThumbnailReady: wi,
-                  onClose: Pi
+                  schematicId: gt.schematicId,
+                  ownedThumbnailCount: wt.length,
+                  onThumbnailReady: vt,
+                  onClose: nt
                 })
               },
-              children: [(0, Ki.jsx)(vi.e, {
+              children: [(0, Tt.jsx)(dt.b, {
                 name: "plus"
-              }), (0, Ki.jsx)("div", {
+              }), (0, Tt.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: Di("thumbnail:uploadThumbnail")
+                children: Ut("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var Wu = Ui(3057),
-      mu = Ui(8353),
-      lu = Ui(8357),
-      Gu = Ui(8360);
+    var Sr = Bt(3013),
+      Nr = Bt(8299),
+      gr = Bt(8304),
+      Lr = Bt(8312);
 
-    function Iu(ii) {
+    function Yr(tt) {
       let {
-        schematicData: ui,
-        setTexturePack: Ui,
-        initializeTexturePack: Ri,
-        publishFormEnabled: Wi
-      } = ii;
+        schematicData: rt,
+        setTexturePack: Bt,
+        initializeTexturePack: St,
+        publishFormEnabled: Nt
+      } = tt;
       const {
-        t: mi
-      } = (0, li.H)(), [Gi, Ii] = (0, ei.useState)(null), [vi, Si] = (0, ei.useState)(null), [Pi, Di] = (0, ei.useState)(!1), Zi = (0, Yi.d)(), Qi = Wi && !Pi, zi = ui.customTexturePackKey;
+        t: gt
+      } = (0, Lt.B)(), [Yt, Dt] = (0, kt.useState)(null), [dt, xt] = (0, kt.useState)(null), [nt, Ut] = (0, kt.useState)(!1), Mt = (0, Kt.d)(), Wt = Nt && !nt, ft = rt.customTexturePackKey;
 
-      function di(ii) {
-        var ui;
-        Ii(ii.metaData.id), Si(null !== (ui = ii.metaData.fromFolderName) && void 0 !== ui ? ui : null), (ii.metaData.id !== Wu.m.CUSTOM || ii.metaData.fromFolderName) && Ui(ii)
+      function Zt(tt) {
+        var rt;
+        Dt(tt.metaData.id), xt(null !== (rt = tt.metaData.fromFolderName) && void 0 !== rt ? rt : null), (tt.metaData.id !== Sr.t.CUSTOM || tt.metaData.fromFolderName) && Bt(tt)
       }
-      return (0, ei.useEffect)((() => {
-        zi && (Di(!0), (0, mu.d)(zi).then((ii => {
-          var ui;
-          Zi.current && (ii ? (Ii(ii.metaData.id), Si(null !== (ui = ii.metaData.fromFolderName) && void 0 !== ui ? ui : null), Ri(ii)) : console.error(`No texture pack at ${zi}`))
-        })).catch((ii => {
-          console.error("Error fetching texture pack: ", ii)
+      return (0, kt.useEffect)((() => {
+        ft && (Ut(!0), (0, Nr.c)(ft).then((tt => {
+          var rt;
+          Mt.current && (tt ? (Dt(tt.metaData.id), xt(null !== (rt = tt.metaData.fromFolderName) && void 0 !== rt ? rt : null), St(tt)) : console.error(`No texture pack at ${ft}`))
+        })).catch((tt => {
+          console.error("Error fetching texture pack: ", tt)
         })).finally((() => {
-          Di(!1)
+          Ut(!1)
         })))
-      }), [zi, Ri, Zi]), (0, Ki.jsxs)("div", {
+      }), [ft, St, Mt]), (0, Tt.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, Ki.jsx)("div", {
+        children: [(0, Tt.jsx)("div", {
           className: "SectionTitle",
-          children: mi("customTexturePack:customTexturePack")
-        }), (0, Ki.jsxs)("div", {
+          children: gt("customTexturePack:customTexturePack")
+        }), (0, Tt.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, Ki.jsx)(bi.e, {
+          children: [(0, Tt.jsx)(et.d, {
             level: 3,
-            className: Xi()("TexturePack", {
-              Selected: null === Gi && !Pi,
-              Disabled: !Qi
+            className: it()("TexturePack", {
+              Selected: null === Yt && !nt,
+              Disabled: !Wt
             }),
             onClick: () => {
-              Qi && (Ii(null), Ui(null), Si(null))
+              Wt && (Dt(null), Bt(null), xt(null))
             },
-            children: (0, Ki.jsx)("div", {
+            children: (0, Tt.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(Wu.m).map((ii => (0, Ki.jsx)(lu.h, {
-            id: ii,
-            isSelected: ii === Gi,
-            setSelected: di,
-            disabled: !Qi
-          }, ii)))]
-        }), Gi === Wu.m.CUSTOM && (0, Ki.jsx)(Gu.c, {
-          folderName: vi,
-          onTexturePackUpdated: di,
-          disabled: !Qi,
+          }), Object.values(Sr.t).map((tt => (0, Tt.jsx)(gr.f, {
+            id: tt,
+            isSelected: tt === Yt,
+            setSelected: Zt,
+            disabled: !Wt
+          }, tt)))]
+        }), Yt === Sr.t.CUSTOM && (0, Tt.jsx)(Lr.c, {
+          folderName: dt,
+          onTexturePackUpdated: Zt,
+          disabled: !Wt,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var vu = Ui(8396),
-      Su = Ui(476),
-      Pu = Ui(8286),
-      Du = Ui(5583);
+    var Dr = Bt(8348),
+      dr = Bt(471),
+      xr = Bt(8228),
+      nr = Bt(5453);
 
-    function Zu(ii) {
-      var ui;
+    function Ur(tt) {
+      var rt;
       let {
-        gameCategory: Ui,
-        setGameCategory: ei,
-        disabled: Ri
-      } = ii;
-      const mi = null !== (ui = (0, Su.Gb)(Ui)) && void 0 !== ui ? ui : "other";
-      return (0, Ki.jsxs)("div", {
+        gameCategory: Bt,
+        setGameCategory: kt,
+        disabled: St
+      } = tt;
+      const gt = null !== (rt = (0, dr.zb)(Bt)) && void 0 !== rt ? rt : "other";
+      return (0, Tt.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, Ki.jsx)(Pu.f, {
+        children: [(0, Tt.jsx)(xr.g, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: Ri,
-          children: (0, Ki.jsx)(Du.e, {
-            options: Su.rb.map((ii => ({
-              value: ii,
-              label: Su.pb[ii]
+          disabled: St,
+          children: (0, Tt.jsx)(nr.e, {
+            options: dr.kb.map((tt => ({
+              value: tt,
+              label: dr.jb[tt]
             }))),
-            value: mi,
-            onChange: ii => {
-              ii.value !== mi && ei(Su.kb[ii.value][0])
+            value: gt,
+            onChange: tt => {
+              tt.value !== gt && kt(dr.cb[tt.value][0])
             }
           })
-        }), (0, Ki.jsx)(Pu.f, {
+        }), (0, Tt.jsx)(xr.g, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: Ri,
-          children: (0, Ki.jsx)(bi.e, {
+          disabled: St,
+          children: (0, Tt.jsx)(et.d, {
             level: 2,
             surface: "panel",
             className: "GameCategoryOptions",
-            children: Su.kb[mi].map((ii => (0, Ki.jsx)(Wi.U, {
-              active: ii === Ui,
+            children: dr.cb[gt].map((tt => (0, Tt.jsx)(Nt.X, {
+              active: tt === Bt,
               onClick: () => {
-                ei(ii)
+                kt(tt)
               },
-              children: (0, Su.Db)(ii)
-            }, ii)))
+              children: (0, dr.vb)(tt)
+            }, tt)))
           })
         })]
       })
     }
-    var Xu = Ui(8309);
+    var Mr = Bt(8253);
 
-    function Qu(ii) {
+    function ir(tt) {
       let {
-        editor: ui,
-        onClose: Ui
-      } = ii;
+        editor: rt,
+        onClose: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, li.H)(), {
-        schematicData: Ri,
-        updateSchematicData: Wi,
-        publishFormEnabled: Gi,
-        formEnabled: Ii
-      } = ui;
-      return (0, Ki.jsxs)(Ki.Fragment, {
-        children: [(0, Ki.jsxs)(Pi.d, {
+        t: kt
+      } = (0, Lt.B)(), {
+        schematicData: St,
+        updateSchematicData: Nt,
+        publishFormEnabled: Yt,
+        formEnabled: Dt
+      } = rt;
+      return (0, Tt.jsxs)(Tt.Fragment, {
+        children: [(0, Tt.jsxs)(nt.e, {
           icon: "pen-to-square",
-          title: ei("worldBuilder:basicsSection"),
-          disabled: !Ii,
-          children: [(0, Ki.jsx)(Pi.g, {
-            label: ei("general:name"),
-            caption: ei("worldBuilder:schematicNameTagsHint"),
-            children: (0, Ki.jsx)(mi.c, {
+          title: kt("worldBuilder:basicsSection"),
+          disabled: !Dt,
+          children: [(0, Tt.jsx)(nt.g, {
+            label: kt("general:name"),
+            caption: kt("worldBuilder:schematicNameTagsHint"),
+            children: (0, Tt.jsx)(gt.e, {
               className: "SchematicPageName",
-              defaultValue: Ri.name,
-              onValueChange: ii => Wi("name", ii),
-              placeholderText: ei("worldBuilder:schematicNamePlaceholder"),
-              maxLength: Si.jb
+              defaultValue: St.name,
+              onValueChange: tt => Nt("name", tt),
+              placeholderText: kt("worldBuilder:schematicNamePlaceholder"),
+              maxLength: xt.jb
             })
-          }), (0, Ki.jsx)(Pi.g, {
-            label: ei("general:description"),
-            children: (0, Ki.jsx)(mi.c, {
+          }), (0, Tt.jsx)(nt.g, {
+            label: kt("general:description"),
+            children: (0, Tt.jsx)(gt.e, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: Ri.description,
-              onValueChange: ii => Wi("description", ii),
-              placeholderText: ei("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: Si.hb
+              defaultValue: St.description,
+              onValueChange: tt => Nt("description", tt),
+              placeholderText: kt("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: xt.hb
             })
-          }), (0, Ki.jsx)(Zu, {
-            gameCategory: Ri.gameCategory,
-            setGameCategory: ii => Wi("gameCategory", ii),
-            disabled: !Gi
-          }), !0 === Ri.gamePublished && (0, Ki.jsx)(Ru, {
-            schematicData: Ri,
-            updateSchematicData: Wi,
-            publishFormEnabled: Gi,
+          }), (0, Tt.jsx)(Ur, {
+            gameCategory: St.gameCategory,
+            setGameCategory: tt => Nt("gameCategory", tt),
+            disabled: !Yt
+          }), !0 === St.gamePublished && (0, Tt.jsx)(kr, {
+            schematicData: St,
+            updateSchematicData: Nt,
+            publishFormEnabled: Yt,
             onClose: function() {
-              null === Ui || void 0 === Ui || Ui()
+              null === Bt || void 0 === Bt || Bt()
             }
-          }), (0, Ki.jsx)(Xu.f, {})]
-        }), (0, Ki.jsx)(Pi.h, {
-          schematicData: Ri,
-          updateSchematicData: Wi,
-          publishFormEnabled: Gi,
-          formEnabled: Ii
-        }), !0 === Ri.gamePublished && (0, Ki.jsx)(Pi.d, {
+          }), (0, Tt.jsx)(Mr.c, {})]
+        }), (0, Tt.jsx)(nt.h, {
+          schematicData: St,
+          updateSchematicData: Nt,
+          publishFormEnabled: Yt,
+          formEnabled: Dt
+        }), !0 === St.gamePublished && (0, Tt.jsx)(nt.e, {
           icon: "palette",
-          title: ei("worldBuilder:texturePackSection"),
-          disabled: !Ii,
-          children: (0, Ki.jsx)(Iu, {
-            schematicData: Ri,
-            setTexturePack: ui.setTexturePack,
-            initializeTexturePack: ui.initializeTexturePack,
-            publishFormEnabled: Gi
+          title: kt("worldBuilder:texturePackSection"),
+          disabled: !Dt,
+          children: (0, Tt.jsx)(Yr, {
+            schematicData: St,
+            setTexturePack: rt.setTexturePack,
+            initializeTexturePack: rt.initializeTexturePack,
+            publishFormEnabled: Yt
           })
         })]
       })
     }
 
-    function zu(ii) {
+    function Wr(tt) {
       let {
-        editor: ui
-      } = ii;
+        editor: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, li.H)(), {
-        schematicData: ei,
-        formEnabled: Ri,
-        hasUnsavedChanges: mi,
-        publishSuspendedUntil: Si
-      } = ui, Pi = (0, qi.l)(), Di = !0 === ei.gamePublished ? Si : null, Zi = Ri && mi && null === Di;
-      return (0, Ki.jsxs)("footer", {
+        t: Bt
+      } = (0, Lt.B)(), {
+        schematicData: kt,
+        formEnabled: St,
+        hasUnsavedChanges: gt,
+        publishSuspendedUntil: xt
+      } = rt, nt = (0, Ot.j)(), Ut = !0 === kt.gamePublished ? xt : null, Mt = St && gt && null === Ut;
+      return (0, Tt.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== Di && (0, Ki.jsx)("div", {
+        children: [null !== Ut && (0, Tt.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: Pi(Di)
-        }), Ri && mi && null === Di && (0, Ki.jsxs)("div", {
+          children: nt(Ut)
+        }), St && gt && null === Ut && (0, Tt.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, Ki.jsx)("span", {
+          children: [(0, Tt.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), Ui("worldBuilder:unsavedChanges")]
-        }), (0, Ki.jsx)(Ii.i, {
-          tooltipInner: (0, Ki.jsx)("div", {
+          }), Bt("worldBuilder:unsavedChanges")]
+        }), (0, Tt.jsx)(Dt.h, {
+          tooltipInner: (0, Tt.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: Ui(Ri && !mi ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: Bt(St && !gt ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, Ki.jsxs)(Wi.e, {
+          children: (0, Tt.jsxs)(Nt.g, {
             className: "SaveChangesButton",
-            onClick: () => ui.saveSchematic(ei.gamePublished),
-            disabled: !Zi,
-            children: [(0, Ki.jsxs)("span", {
-              className: Ri ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, Ki.jsx)(vi.e, {
+            onClick: () => rt.saveSchematic(kt.gamePublished),
+            disabled: !Mt,
+            children: [(0, Tt.jsxs)("span", {
+              className: St ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, Tt.jsx)(dt.b, {
                 name: "wrench"
-              }), " ", Ui("worldBuilder:saveChanges")]
-            }), !Ri && (0, Ki.jsx)(Gi.e, {})]
+              }), " ", Bt("worldBuilder:saveChanges")]
+            }), !St && (0, Tt.jsx)(Yt.c, {})]
           })
         })]
       })
     }
 
-    function Yu(ii) {
+    function fr(tt) {
       let {
-        schematic: ui,
-        onSchematicUpdate: Ui,
-        onClose: Ri,
-        inSourceWorld: mi,
-        presetGameCategory: Gi
-      } = ii;
+        schematic: rt,
+        onSchematicUpdate: Bt,
+        onClose: St,
+        inSourceWorld: gt,
+        presetGameCategory: Yt
+      } = tt;
       const {
-        t: Ii
-      } = (0, li.H)();
+        t: Dt
+      } = (0, Lt.B)();
 
-      function vi() {
-        null === Ri || void 0 === Ri || Ri()
+      function dt() {
+        null === St || void 0 === St || St()
       }
-      const Si = (0, vu.b)(ui, {
-        onNavigateAway: vi,
-        inSourceWorld: mi,
-        presetGameCategory: Gi
+      const xt = (0, Dr.e)(rt, {
+        onNavigateAway: dt,
+        inSourceWorld: gt,
+        presetGameCategory: Yt
       });
-      return (0, ei.useEffect)((() => {
-        null === Ui || void 0 === Ui || Ui(Si.schematicData)
-      }), [Si.schematicData, Ui]), (0, Ki.jsxs)("div", {
+      return (0, kt.useEffect)((() => {
+        null === Bt || void 0 === Bt || Bt(xt.schematicData)
+      }), [xt.schematicData, Bt]), (0, Tt.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, Ki.jsxs)("div", {
+        children: [(0, Tt.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, Ki.jsx)(Wi.b, {
-            onClick: vi,
-            children: Ii("worldBuilder:back")
-          }), (0, Ki.jsx)(Pi.d, {
+          children: [(0, Tt.jsx)(Nt.e, {
+            onClick: dt,
+            children: Dt("worldBuilder:back")
+          }), (0, Tt.jsx)(nt.e, {
             icon: "rocket-launch",
-            title: Ii("worldBuilder:actionsSection"),
-            disabled: !Si.formEnabled,
-            children: (0, Ki.jsx)(Di.c, {
-              editor: Si
+            title: Dt("worldBuilder:actionsSection"),
+            disabled: !xt.formEnabled,
+            children: (0, Tt.jsx)(Ut.d, {
+              editor: xt
             })
-          }), (0, Ki.jsx)(Qu, {
-            editor: Si,
-            onClose: vi
+          }), (0, Tt.jsx)(ir, {
+            editor: xt,
+            onClose: dt
           })]
-        }), (0, Ki.jsx)(zu, {
-          editor: Si
+        }), (0, Tt.jsx)(Wr, {
+          editor: xt
         })]
       })
     }
 
-    function du(ii) {
+    function Kr(tt) {
       let {
-        schematic: ui,
-        onSchematicUpdate: Ui,
-        onClose: ei,
-        inSourceWorld: Wi,
-        presetGameCategory: mi
-      } = ii;
-      Ri.NotificationProvider.showCustomPopup({
-        body: ii => (0, Ki.jsx)(Yu, {
-          schematic: ui,
-          onSchematicUpdate: Ui,
-          onClose: ii,
-          inSourceWorld: Wi,
-          presetGameCategory: mi
+        schematic: rt,
+        onSchematicUpdate: Bt,
+        onClose: kt,
+        inSourceWorld: Nt,
+        presetGameCategory: gt
+      } = tt;
+      St.NotificationProvider.showCustomPopup({
+        body: tt => (0, Tt.jsx)(fr, {
+          schematic: rt,
+          onSchematicUpdate: Bt,
+          onClose: tt,
+          inSourceWorld: Nt,
+          presetGameCategory: gt
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: ei,
+        onClose: kt,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  8304: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Xi
+  8247: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => it
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1470),
-      li = Ui(1845),
-      Gi = Ui(1939),
-      Ii = Ui(1815),
-      vi = Ui(1956),
-      Si = Ui(8309),
-      Pi = Ui(1807),
-      Di = Ui(8319),
-      Zi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1452),
+      Lt = Bt(1815),
+      Yt = Bt(1902),
+      Dt = Bt(1787),
+      dt = Bt(1912),
+      xt = Bt(8253),
+      nt = Bt(1784),
+      Ut = Bt(8261),
+      Mt = Bt(1338);
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        editor: ui,
-        className: Ui,
-        publishRefusal: Ri = null
-      } = ii;
+        editor: rt,
+        className: Bt,
+        publishRefusal: St = null
+      } = tt;
       const {
-        t: Xi
-      } = (0, mi.H)(), {
-        schematicData: Qi,
-        formEnabled: zi,
-        publishFormEnabled: Yi,
-        publishSuspendedUntil: di
-      } = ui, si = !zi || !Yi, Oi = (0, Di.l)(), [ti, Ti] = (0, ei.useState)(!1), qi = () => {
-        Ti(!1)
+        t: it
+      } = (0, gt.B)(), {
+        schematicData: Wt,
+        formEnabled: ft,
+        publishFormEnabled: Kt,
+        publishSuspendedUntil: Zt
+      } = rt, Xt = !ft || !Kt, Qt = (0, Ut.j)(), [wt, ht] = (0, kt.useState)(!1), Ot = () => {
+        ht(!1)
       };
-      return (0, Zi.jsxs)("div", {
-        className: Wi()("PublishButtonContainer", Ui),
-        children: [ui.canEditSourceWorld && (0, Zi.jsxs)(Gi.e, {
-          onClick: ui.editSourceWorld,
-          disabled: !zi,
-          children: [(0, Zi.jsx)(li.e, {
+      return (0, Mt.jsxs)("div", {
+        className: Nt()("PublishButtonContainer", Bt),
+        children: [rt.canEditSourceWorld && (0, Mt.jsxs)(Yt.g, {
+          onClick: rt.editSourceWorld,
+          disabled: !ft,
+          children: [(0, Mt.jsx)(Lt.b, {
             name: "edit"
-          }), " ", Xi("worldBuilder:editSourceWorld")]
-        }), !Qi.gamePublished && (0, Zi.jsx)(Ii.i, {
-          tooltipInner: (0, Zi.jsx)("div", {
+          }), " ", it("worldBuilder:editSourceWorld")]
+        }), !Wt.gamePublished && (0, Mt.jsx)(Dt.h, {
+          tooltipInner: (0, Mt.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== Ri && void 0 !== Ri ? Ri : Xi("worldBuilder:publishAsGameDescription")
+            children: null !== St && void 0 !== St ? St : it("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, Zi.jsxs)(Gi.j, {
+          children: (0, Mt.jsxs)(Yt.l, {
             onClick: () => {
-              if (!0 !== Qi.isStarterAutoExport) return ui.saveSchematic(!0);
-              Ti(!0)
+              if (!0 !== Wt.isStarterAutoExport) return rt.saveSchematic(!0);
+              ht(!0)
             },
-            disabled: si || null !== Ri || null !== di,
-            children: [(0, Zi.jsx)(li.e, {
+            disabled: Xt || null !== St || null !== Zt,
+            children: [(0, Mt.jsx)(Lt.b, {
               name: "rocket-launch"
-            }), " ", Xi("worldBuilder:publishAsGame"), " ", (0, Zi.jsx)(li.e, {
+            }), " ", it("worldBuilder:publishAsGame"), " ", (0, Mt.jsx)(Lt.b, {
               name: "info-circle"
             })]
           })
-        }), !0 === Qi.gamePublished && (0, Zi.jsxs)(Zi.Fragment, {
-          children: [(0, Zi.jsx)(Ii.i, {
-            tooltipInner: (0, Zi.jsx)("div", {
+        }), !0 === Wt.gamePublished && (0, Mt.jsxs)(Mt.Fragment, {
+          children: [(0, Mt.jsx)(Dt.h, {
+            tooltipInner: (0, Mt.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: Xi("worldBuilder:unpublishAsGameDescription")
+              children: it("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, Zi.jsxs)(Gi.N, {
-              onClick: ui.unpublishSchematic,
-              disabled: si,
-              children: [(0, Zi.jsx)(li.e, {
+            children: (0, Mt.jsxs)(Yt.R, {
+              onClick: rt.unpublishSchematic,
+              disabled: Xt,
+              children: [(0, Mt.jsx)(Lt.b, {
                 name: "rocket-launch"
-              }), " ", Xi("worldBuilder:unpublishAsGame"), " ", (0, Zi.jsx)(li.e, {
+              }), " ", it("worldBuilder:unpublishAsGame"), " ", (0, Mt.jsx)(Lt.b, {
                 name: "info-circle"
               })]
             })
-          }), (0, Zi.jsxs)(Gi.e, {
-            onClick: ui.playGame,
-            disabled: si,
-            children: [(0, Zi.jsx)(li.e, {
+          }), (0, Mt.jsxs)(Yt.g, {
+            onClick: rt.playGame,
+            disabled: Xt,
+            children: [(0, Mt.jsx)(Lt.b, {
               name: "joystick"
-            }), " ", Xi("general:playGame")]
+            }), " ", it("general:playGame")]
           })]
-        }), !zi && (0, Zi.jsx)(vi.e, {
+        }), !ft && (0, Mt.jsx)(dt.c, {
           loaderType: "Secondary"
-        }), !Qi.gamePublished && null !== di && (0, Zi.jsx)("div", {
+        }), !Wt.gamePublished && null !== Zt && (0, Mt.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: Oi(di)
-        }), ui.askingPublishingPolicy && (0, Zi.jsx)(Si.b, {
-          onAnswer: ui.answerPublishingPolicy
-        }), ti && (0, Zi.jsx)(Pi.h, {
-          close: qi,
+          children: Qt(Zt)
+        }), rt.askingPublishingPolicy && (0, Mt.jsx)(xt.b, {
+          onAnswer: rt.answerPublishingPolicy
+        }), wt && (0, Mt.jsx)(nt.g, {
+          close: Ot,
           title: "worldBuilder:exportBeforePublish",
           confirm: {
             text: "general:ok",
-            onClick: qi
+            onClick: Ot
           }
         })]
       })
     }
   },
-  8353: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi,
-      g: () => Wi
+  8299: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      e: () => Nt
     });
-    var ei = Ui(1478),
-      Ri = Ui(1996);
-    async function Wi(ii, ui) {
+    var kt = Bt(1465),
+      St = Bt(1960);
+    async function Nt(tt, rt) {
       try {
-        return await Ri.d.getGame(ii, ui, !0)
-      } catch (Ui) {
-        if ((0, Ri.f)(Ui)) throw Ui;
-        return console.error("Failed to get game, asking again", Ui), await Ri.d.getGame(ii, ui, !0)
+        return await St.e.getGame(tt, rt, !0)
+      } catch (Bt) {
+        if ((0, St.i)(Bt)) throw Bt;
+        return console.error("Failed to get game, asking again", Bt), await St.e.getGame(tt, rt, !0)
       }
     }
-    async function mi(ii) {
-      const ui = await fetch(`${ei.clientSideServerUrls.s3Url}/${ii}`, {
+    async function gt(tt) {
+      const rt = await fetch(`${kt.clientSideServerUrls.s3Url}/${tt}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === ui.status || 403 === ui.status) return null;
-      if (!ui.ok) throw new Error(`Failed to download the texture pack (${ui.status})`);
-      return await ui.json()
+      if (404 === rt.status || 403 === rt.status) return null;
+      if (!rt.ok) throw new Error(`Failed to download the texture pack (${rt.status})`);
+      return await rt.json()
     }
   },
-  8319: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li,
-      h: () => Gi,
-      l: () => Ii
+  8261: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Lt,
+      g: () => Yt,
+      j: () => Dt
     });
-    var ei = Ui(80),
-      Ri = Ui(1996),
-      Wi = Ui(1470),
-      mi = Ui(1397);
+    var kt = Bt(69),
+      St = Bt(1960),
+      Nt = Bt(1452),
+      gt = Bt(1366);
 
-    function li() {
-      let ii = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function Lt() {
+      let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: ui
-      } = (0, mi.d)(), [Ui, Wi] = (0, ei.useState)((() => ({
-        loading: ii && ui.isLoggedIn(),
+        userContext: rt
+      } = (0, gt.e)(), [Bt, Nt] = (0, kt.useState)((() => ({
+        loading: tt && rt.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, ei.useEffect)((() => {
-          if (!ii || !ui.isLoggedIn()) return void Wi({
+      if ((0, kt.useEffect)((() => {
+          if (!tt || !rt.isLoggedIn()) return void Nt({
             loading: !1,
             eligibility: null
           });
-          let Ui = !1;
-          return Ri.d.getCreatorEligibility(ui).then((ii => {
-            Ui || Wi({
+          let Bt = !1;
+          return St.e.getCreatorEligibility(rt).then((tt => {
+            Bt || Nt({
               loading: !1,
-              eligibility: ii
+              eligibility: tt
             })
-          })).catch((ii => {
-            console.warn("Failed to load creator eligibility", ii), Ui || Wi({
+          })).catch((tt => {
+            console.warn("Failed to load creator eligibility", tt), Bt || Nt({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            Ui = !0
+            Bt = !0
           }
-        }), [ui, ii]), null === Ui.eligibility) return Ui;
-      const li = Date.now(),
+        }), [rt, tt]), null === Bt.eligibility) return Bt;
+      const Lt = Date.now(),
         {
-          thumbnailUploadWait: Gi,
-          publishSuspendedUntil: Ii
-        } = Ui.eligibility;
+          thumbnailUploadWait: Yt,
+          publishSuspendedUntil: Dt
+        } = Bt.eligibility;
       return {
-        loading: Ui.loading,
+        loading: Bt.loading,
         eligibility: {
-          thumbnailUploadWait: null !== Gi && Gi.until > li ? Gi : null,
-          publishSuspendedUntil: null !== Ii && Ii > li ? Ii : null
+          thumbnailUploadWait: null !== Yt && Yt.until > Lt ? Yt : null,
+          publishSuspendedUntil: null !== Dt && Dt > Lt ? Dt : null
         }
       }
     }
 
-    function Gi() {
+    function Yt() {
       const {
-        t: ii,
-        selectedLanguage: ui
-      } = (0, Wi.H)();
-      return (Ui, ei) => ii(Ui, {
-        date: (0, Wi.g)(ui.code, Ui, ei, {
+        t: tt,
+        selectedLanguage: rt
+      } = (0, Nt.B)();
+      return (Bt, kt) => tt(Bt, {
+        date: (0, Nt.e)(rt.code, Bt, kt, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function Ii() {
+    function Dt() {
       const {
-        t: ii,
-        selectedLanguage: ui
-      } = (0, Wi.H)();
-      return Ui => {
-        const ei = "worldBuilder:publishSuspended";
-        return ii(ei, {
-          date: (0, Wi.g)(ui.code, ei, Ui, {
+        t: tt,
+        selectedLanguage: rt
+      } = (0, Nt.B)();
+      return Bt => {
+        const kt = "worldBuilder:publishSuspended";
+        return tt(kt, {
+          date: (0, Nt.e)(rt.code, kt, Bt, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1957,122 +1957,122 @@ export const modules = {
       }
     }
   },
-  8396: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => di
+  8348: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Zt
     });
-    var ei = Ui(80),
-      Ri = Ui(138),
-      Wi = Ui(162),
-      mi = Ui(433),
-      li = Ui(3993),
-      Gi = Ui(2046),
-      Ii = Ui(22),
-      vi = Ui(2616),
-      Si = Ui(1996),
-      Pi = Ui(3097),
-      Di = Ui(1803),
-      Zi = Ui(2209),
-      Xi = Ui(1397),
-      Qi = Ui(2013),
-      zi = Ui(8319);
+    var kt = Bt(69),
+      St = Bt(131),
+      Nt = Bt(153),
+      gt = Bt(459),
+      Lt = Bt(3856),
+      Yt = Bt(2005),
+      Dt = Bt(13),
+      dt = Bt(2571),
+      xt = Bt(1960),
+      nt = Bt(3063),
+      Ut = Bt(1781),
+      Mt = Bt(2153),
+      it = Bt(1366),
+      Wt = Bt(1977),
+      ft = Bt(8261);
 
-    function Yi(ii, ui) {
+    function Kt(tt, rt) {
       return {
-        schematicId: ii.schematicId,
-        name: ii.name,
-        description: ii.description,
-        gamePublished: ui,
-        gameCategory: ii.gameCategory,
-        defaultGamemode: ii.defaultGamemode,
-        voidDeathHeight: ii.voidDeathHeight,
-        disableKeepInventory: ii.disableKeepInventory,
-        disableTpRequests: ii.disableTpRequests,
-        disableLobbySpawn: ii.disableLobbySpawn,
-        disableMobs: ii.disableMobs,
-        disableSpawnProtection: ii.disableSpawnProtection,
-        disableFallDamage: ii.disableFallDamage,
-        worldBorder: ii.worldBorder,
-        hideLobbyCode: ii.hideLobbyCode,
-        enableSmpMarketplace: ii.enableSmpMarketplace,
-        enableSurvivalGuns: ii.enableSurvivalGuns,
-        enableSpawnReset: ii.enableSpawnReset,
-        enableDayNight: ii.enableDayNight,
-        persistWorld: ii.persistWorld,
-        persistInventory: ii.persistInventory
+        schematicId: tt.schematicId,
+        name: tt.name,
+        description: tt.description,
+        gamePublished: rt,
+        gameCategory: tt.gameCategory,
+        defaultGamemode: tt.defaultGamemode,
+        voidDeathHeight: tt.voidDeathHeight,
+        disableKeepInventory: tt.disableKeepInventory,
+        disableTpRequests: tt.disableTpRequests,
+        disableLobbySpawn: tt.disableLobbySpawn,
+        disableMobs: tt.disableMobs,
+        disableSpawnProtection: tt.disableSpawnProtection,
+        disableFallDamage: tt.disableFallDamage,
+        worldBorder: tt.worldBorder,
+        hideLobbyCode: tt.hideLobbyCode,
+        enableSmpMarketplace: tt.enableSmpMarketplace,
+        enableSurvivalGuns: tt.enableSurvivalGuns,
+        enableSpawnReset: tt.enableSpawnReset,
+        enableDayNight: tt.enableDayNight,
+        persistWorld: tt.persistWorld,
+        persistInventory: tt.persistInventory
       }
     }
 
-    function di(ii) {
-      var ui, Ui;
+    function Zt(tt) {
+      var rt, Bt;
       let {
-        onNavigateAway: di,
-        inSourceWorld: si = !1,
-        canManage: Oi = !0,
-        presetGameCategory: ti = null
+        onNavigateAway: Zt,
+        inSourceWorld: Xt = !1,
+        canManage: Qt = !0,
+        presetGameCategory: wt = null
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: Ti
-      } = (0, Xi.d)(), qi = (0, Qi.useNavigatePreserveSearch)(), [gi, ri] = (0, ei.useState)({
-        ...ii,
-        gameCategory: null !== ti && void 0 !== ti ? ti : ii.gameCategory
-      }), [ki, ji] = (0, ei.useState)("Enter"), [ni, Vi] = (0, ei.useState)(void 0), [Hi, Ei] = (0, ei.useState)(!1), fi = (0, ei.useRef)(Yi(ii, ii.gamePublished)), Ni = (0, ei.useRef)(void 0), yi = "Enter" === ki, Ki = null !== (ui = null === (Ui = (0, zi.d)(Oi).eligibility) || void 0 === Ui ? void 0 : Ui.publishSuspendedUntil) && void 0 !== ui ? ui : null, ci = Ti.playerHasRank("developer") || Ti.playerHasRank("admin") || "Enter" === ki && !1 !== gi.schematicContainsSpawnBlock, oi = void 0 !== ni && ni !== Ni.current || JSON.stringify(Yi(gi, gi.gamePublished)) !== JSON.stringify(fi.current);
+        userContext: ht
+      } = (0, it.e)(), Ot = (0, Wt.useNavigatePreserveSearch)(), [jt, Pt] = (0, kt.useState)({
+        ...tt,
+        gameCategory: null !== wt && void 0 !== wt ? wt : tt.gameCategory
+      }), [ct, bt] = (0, kt.useState)("Enter"), [mt, yt] = (0, kt.useState)(void 0), [Ft, pt] = (0, kt.useState)(!1), st = (0, kt.useRef)(Kt(tt, tt.gamePublished)), Ct = (0, kt.useRef)(void 0), Vt = "Enter" === ct, Tt = null !== (rt = null === (Bt = (0, ft.d)(Qt).eligibility) || void 0 === Bt ? void 0 : Bt.publishSuspendedUntil) && void 0 !== rt ? rt : null, ut = ht.playerHasRank("developer") || ht.playerHasRank("admin") || "Enter" === ct && !1 !== jt.schematicContainsSpawnBlock, Jt = void 0 !== mt && mt !== Ct.current || JSON.stringify(Kt(jt, jt.gamePublished)) !== JSON.stringify(st.current);
 
-      function Fi(ii, ui) {
-        ri((Ui => ({
-          ...Ui,
-          [ii]: ui
+      function At(tt, rt) {
+        Pt((Bt => ({
+          ...Bt,
+          [tt]: rt
         })))
       }
-      const xi = (0, ei.useCallback)((ii => {
-        Ni.current = ii, Vi(ii)
+      const qt = (0, kt.useCallback)((tt => {
+        Ct.current = tt, yt(tt)
       }), []);
 
-      function ai() {
-        return (0, Gi.z)((0, Wi.A)(gi.schematicId), gi)
+      function zt() {
+        return (0, Yt.w)((0, Nt.z)(jt.schematicId), jt)
       }
 
-      function Ai(ii, ui) {
-        ji("Loading");
-        const Ui = Yi(gi, ii),
-          ei = ni !== Ni.current ? ni : void 0;
-        Si.d.updateSchematic(Ti, Ui, ei, ui).then((ui => {
+      function lt(tt, rt) {
+        bt("Loading");
+        const Bt = Kt(jt, tt),
+          kt = mt !== Ct.current ? mt : void 0;
+        xt.e.updateSchematic(ht, Bt, kt, rt).then((rt => {
           let {
-            customTexturePackKey: ei
-          } = ui;
-          ji("Success"), Fi("customTexturePackKey", ei), fi.current = Ui, Ni.current = void 0, Vi(void 0), !ii || gi.gamePublished || di || Zi.h.showGamePublished(gi.name, ai()), setTimeout((() => {
-            Fi("gamePublished", ii), ji("Enter")
+            customTexturePackKey: kt
+          } = rt;
+          bt("Success"), At("customTexturePackKey", kt), st.current = Bt, Ct.current = void 0, yt(void 0), !tt || jt.gamePublished || Zt || Mt.m.showGamePublished(jt.name, zt()), setTimeout((() => {
+            At("gamePublished", tt), bt("Enter")
           }), 1e3)
-        })).catch((ii => {
-          if (ii instanceof mi.d && ii.errorMessageForUser === li.L && void 0 === ui) return ji("Enter"), void Ei(!0);
-          var Ui;
-          (console.error("Failed to save schematic:", ii), ji("Error"), ii instanceof mi.d && ii.errorMessageForUser) && Di.NotificationProvider.showAlertPopup({
+        })).catch((tt => {
+          if (tt instanceof gt.c && tt.errorMessageForUser === Lt.K && void 0 === rt) return bt("Enter"), void pt(!0);
+          var Bt;
+          (console.error("Failed to save schematic:", tt), bt("Error"), tt instanceof gt.c && tt.errorMessageForUser) && Ut.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: ii.errorMessageForUser,
+            subtitle: tt.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (Ui = ii.errorMessageTranslationParams) && void 0 !== Ui ? Ui : void 0
+              subtitle: null !== (Bt = tt.errorMessageTranslationParams) && void 0 !== Bt ? Bt : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            ji("Enter")
+            bt("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: gi,
-        updateSchematicData: Fi,
-        setTexturePack: Vi,
-        initializeTexturePack: xi,
-        updateState: ki,
-        formEnabled: yi,
-        publishFormEnabled: ci,
-        hasUnsavedChanges: oi,
-        publishSuspendedUntil: Ki,
-        canEditSourceWorld: !si,
-        saveSchematic: Ai,
+        schematicData: jt,
+        updateSchematicData: At,
+        setTexturePack: yt,
+        initializeTexturePack: qt,
+        updateState: ct,
+        formEnabled: Vt,
+        publishFormEnabled: ut,
+        hasUnsavedChanges: Jt,
+        publishSuspendedUntil: Tt,
+        canEditSourceWorld: !Xt,
+        saveSchematic: lt,
         unpublishSchematic: function() {
-          Di.NotificationProvider.showPromptPopup({
+          Ut.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -2080,69 +2080,69 @@ export const modules = {
             cancelText: "general:cancel",
             tone: "destructive",
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((ii => {
-            !0 === ii && Ai(!1)
+          }).getResult().then((tt => {
+            !0 === tt && lt(!1)
           }))
         },
-        askingPublishingPolicy: Hi,
-        answerPublishingPolicy: function(ii) {
-          Ei(!1), ii && Ai(!0, li.N)
+        askingPublishingPolicy: Ft,
+        answerPublishingPolicy: function(tt) {
+          pt(!1), tt && lt(!0, Lt.L)
         },
         editSourceWorld: function() {
-          ji("Loading"), Pi.e.getSourceWorld(gi.schematicId).then((ii => {
-            vi.gameBridge.send("leaveGame", {
+          bt("Loading"), nt.d.getSourceWorld(jt.schematicId).then((tt => {
+            dt.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, Ii.h)("other"), qi((0, Ri.b)("classic", ii)), null === di || void 0 === di || di()
-          })).catch((ii => {
-            console.error("Failed to get source world:", ii), ji("Error"), setTimeout((() => {
-              ji("Enter")
+            }), (0, Dt.i)("other"), Ot((0, St.c)("classic", tt)), null === Zt || void 0 === Zt || Zt()
+          })).catch((tt => {
+            console.error("Failed to get source world:", tt), bt("Error"), setTimeout((() => {
+              bt("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          vi.gameBridge.send("leaveGame", {
+          dt.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), qi(ai()), null === di || void 0 === di || di()
+          }), Ot(zt()), null === Zt || void 0 === Zt || Zt()
         }
       }
     }
   },
-  8311: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi
+  8256: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Yt
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(7335),
-      li = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(7197),
+      Lt = Bt(1338);
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        children: ui,
-        className: Ui,
-        padDefaultFocus: Ri = !1,
-        onScrolledToEnd: Gi
-      } = ii;
-      const Ii = (0, ei.useRef)(null),
+        children: rt,
+        className: Bt,
+        padDefaultFocus: St = !1,
+        onScrolledToEnd: Yt
+      } = tt;
+      const Dt = (0, kt.useRef)(null),
         {
-          after: vi
-        } = (0, mi.e)(Ii, "y");
-      return (0, ei.useEffect)((() => {
-        vi || null === Gi || void 0 === Gi || Gi()
-      }), [vi, Gi]), (0, li.jsx)("div", {
-        ref: Ii,
-        className: Wi()("ScrollToEndText", Ui, {
-          ScrollToEndTextMoreBelow: vi
+          after: dt
+        } = (0, gt.g)(Dt, "y");
+      return (0, kt.useEffect)((() => {
+        dt || null === Yt || void 0 === Yt || Yt()
+      }), [dt, Yt]), (0, Lt.jsx)("div", {
+        ref: Dt,
+        className: Nt()("ScrollToEndText", Bt, {
+          ScrollToEndTextMoreBelow: dt
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        "data-pad-default-focus": Ri || void 0,
-        children: ui
+        "data-pad-default-focus": St || void 0,
+        children: rt
       })
     }
   },
-  8293: () => {}
+  8237: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,668 +1,668 @@
 export const id = 317;
 export const ids = [316, 317];
 export const modules = {
-  44410: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      g: () => li
+  44458: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt,
+      e: () => Lt
     });
-    var ei = Ui(4729),
-      Ri = Ui(1470),
-      Wi = Ui(42056),
-      mi = Ui(1366);
+    var kt = Bt(4610),
+      St = Bt(1452),
+      Nt = Bt(42139),
+      gt = Bt(1338);
 
-    function li(ii) {
-      return `AchievementDifficulty-${ii}`
+    function Lt(tt) {
+      return `AchievementDifficulty-${tt}`
     }
 
-    function Gi(ii) {
+    function Yt(tt) {
       let {
-        difficulty: ui,
-        labelShown: Ui = !0
-      } = ii;
+        difficulty: rt,
+        labelShown: Bt = !0
+      } = tt;
       const {
-        t: Gi
-      } = (0, Ri.H)(), Ii = ei.d.indexOf(ui) + 1;
-      return (0, mi.jsxs)("span", {
-        className: `AchievementDifficultyPips ${li(ui)}`,
-        children: [(0, mi.jsx)("span", {
+        t: Yt
+      } = (0, St.B)(), Dt = kt.c.indexOf(rt) + 1;
+      return (0, gt.jsxs)("span", {
+        className: `AchievementDifficultyPips ${Lt(rt)}`,
+        children: [(0, gt.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: ei.d.map(((ii, ui) => (0, mi.jsx)("span", {
-            className: ui < Ii ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, ii)))
-        }), (0, mi.jsx)("span", {
-          className: Ui ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, Wi.o)(Gi, ui)
+          children: kt.c.map(((tt, rt) => (0, gt.jsx)("span", {
+            className: rt < Dt ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, tt)))
+        }), (0, gt.jsx)("span", {
+          className: Bt ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, Nt.m)(Yt, rt)
         })]
       })
     }
   },
-  44399: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li
+  44447: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1470),
-      mi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1452),
+      gt = Bt(1338);
 
-    function li(ii) {
+    function Lt(tt) {
       let {
-        value: ui,
-        target: Ui,
-        compact: ei = !1
-      } = ii;
+        value: rt,
+        target: Bt,
+        compact: kt = !1
+      } = tt;
       const {
-        t: li,
-        selectedLanguage: Gi
-      } = (0, Wi.H)(), Ii = li("achievements:progress", {
-        value: ui.toLocaleString(Gi.code),
-        target: Ui.toLocaleString(Gi.code)
+        t: Lt,
+        selectedLanguage: Yt
+      } = (0, Nt.B)(), Dt = Lt("achievements:progress", {
+        value: rt.toLocaleString(Yt.code),
+        target: Bt.toLocaleString(Yt.code)
       });
-      return (0, mi.jsxs)("div", {
-        className: Ri()("AchievementProgress", {
-          Compact: ei
+      return (0, gt.jsxs)("div", {
+        className: St()("AchievementProgress", {
+          Compact: kt
         }),
-        children: [(0, mi.jsx)("div", {
+        children: [(0, gt.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Ui,
-          "aria-valuenow": ui,
-          "aria-valuetext": Ii,
-          children: (0, mi.jsx)("div", {
+          "aria-valuemax": Bt,
+          "aria-valuenow": rt,
+          "aria-valuetext": Dt,
+          children: (0, gt.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*ui/Ui)}%`
+              width: `${Math.min(100,100*rt/Bt)}%`
             }
           })
-        }), (0, mi.jsx)("span", {
+        }), (0, gt.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: Ii
+          children: Dt
         })]
       })
     }
   },
-  44433: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Ii
+  44471: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => Dt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1470),
-      mi = Ui(1845),
-      li = Ui(42056),
-      Gi = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1452),
+      gt = Bt(1815),
+      Lt = Bt(42139),
+      Yt = Bt(1338);
 
-    function Ii(ii) {
+    function Dt(tt) {
       let {
-        rarity: ui,
-        className: Ui
-      } = ii;
+        rarity: rt,
+        className: Bt
+      } = tt;
       const {
-        t: ei,
-        selectedLanguage: Ii
-      } = (0, Wi.H)();
-      return (0, Gi.jsxs)("span", {
-        className: Ri()("AchievementRarityLabel", `AchievementRarity-${ui.tier}`, Ui),
-        children: [(0, Gi.jsx)(mi.e, {
+        t: kt,
+        selectedLanguage: Dt
+      } = (0, Nt.B)();
+      return (0, Yt.jsxs)("span", {
+        className: St()("AchievementRarityLabel", `AchievementRarity-${rt.tier}`, Bt),
+        children: [(0, Yt.jsx)(gt.b, {
           name: "gem"
-        }), (0, li.z)(ei, Ii.code, ui)]
+        }), (0, Lt.r)(kt, Dt.code, rt)]
       })
     }
   },
-  44423: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      B: () => Zi,
-      E: () => vi,
-      d: () => Di,
-      f: () => Si,
-      i: () => Qi,
-      l: () => li,
-      o: () => Pi,
-      s: () => zi,
-      w: () => Yi,
-      y: () => Xi,
-      z: () => Ii
+  44464: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Ut,
+      f: () => xt,
+      g: () => Wt,
+      h: () => Lt,
+      i: () => nt,
+      m: () => ft,
+      o: () => Kt,
+      p: () => it,
+      s: () => Dt,
+      t: () => Mt,
+      u: () => dt
     });
-    var ei = Ui(4729),
-      Ri = Ui(44390),
-      Wi = Ui(44425);
+    var kt = Bt(4610),
+      St = Bt(44436),
+      Nt = Bt(44468);
 
-    function mi(ii) {
-      var ui, Ui;
-      const ei = ii.filter((ii => null !== ii.unlockedAt)),
-        Ri = null !== (ui = ei.at(-1)) && void 0 !== ui ? ui : ii[0],
-        Wi = null !== (Ui = ii.slice(null === Ri.unlockedAt ? 0 : ii.indexOf(Ri) + 1).find((ii => null === ii.unlockedAt))) && void 0 !== Ui ? Ui : null,
-        mi = ei.filter((ii => ii.toClaim));
+    function gt(tt) {
+      var rt, Bt;
+      const kt = tt.filter((tt => null !== tt.unlockedAt)),
+        St = null !== (rt = kt.at(-1)) && void 0 !== rt ? rt : tt[0],
+        Nt = null !== (Bt = tt.slice(null === St.unlockedAt ? 0 : tt.indexOf(St) + 1).find((tt => null === tt.unlockedAt))) && void 0 !== Bt ? Bt : null,
+        gt = kt.filter((tt => tt.toClaim));
       return {
-        key: ii[0].key,
-        tiers: ii,
-        face: Ri,
-        next: Wi,
-        toClaim: mi
+        key: tt[0].key,
+        tiers: tt,
+        face: St,
+        next: Nt,
+        toClaim: gt
       }
     }
 
-    function li(ii) {
-      if (0 === ii.toClaim.length) return null;
-      const ui = ii.toClaim.filter((ii => ii.claimableHere)),
-        Ui = ui.length > 0 ? ui : ii.toClaim;
-      let ei = 0;
-      for (const Ri of Ui) ei += Ri.xp;
+    function Lt(tt) {
+      if (0 === tt.toClaim.length) return null;
+      const rt = tt.toClaim.filter((tt => tt.claimableHere)),
+        Bt = rt.length > 0 ? rt : tt.toClaim;
+      let kt = 0;
+      for (const St of Bt) kt += St.xp;
       return {
-        keys: ui.map((ii => ii.key)),
-        xp: ei,
-        rewards: (0, Ri.k)(Ui.map((ii => ii.reward))),
-        here: ui.length > 0
+        keys: rt.map((tt => tt.key)),
+        xp: kt,
+        rewards: (0, St.k)(Bt.map((tt => tt.reward))),
+        here: rt.length > 0
       }
     }
 
-    function Gi(ii) {
-      let ui = null;
-      for (const Ui of ii.toClaim) Ui.claimableHere && (null === ui || Ui.unlockedAt > ui) && (ui = Ui.unlockedAt);
-      return ui
+    function Yt(tt) {
+      let rt = null;
+      for (const Bt of tt.toClaim) Bt.claimableHere && (null === rt || Bt.unlockedAt > rt) && (rt = Bt.unlockedAt);
+      return rt
     }
 
-    function Ii(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Si((0, Wi.t)(ii, ui, Ui).filter((ii => !(0, ei.nb)(ii.definition, Ui))), (0, ei.eb)(ui))
+    function Dt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return xt((0, Nt.t)(tt, rt, Bt).filter((tt => !(0, kt.eb)(tt.definition, Bt))), (0, kt.W)(rt))
     }
 
-    function vi(ii, ui) {
-      return (0, ei.ib)(ii, ui).length > 0
+    function dt(tt, rt) {
+      return (0, kt.bb)(tt, rt).length > 0
     }
 
-    function Si(ii, ui) {
-      const Ui = new Map(ii.map((ii => [ii.id, ii]))),
-        ei = new Map;
-      for (const Wi of ui) {
-        const ii = Wi.ids.flatMap((ii => {
-          var ui;
-          return null !== (ui = Ui.get(ii)) && void 0 !== ui ? ui : []
+    function xt(tt, rt) {
+      const Bt = new Map(tt.map((tt => [tt.id, tt]))),
+        kt = new Map;
+      for (const Nt of rt) {
+        const tt = Nt.ids.flatMap((tt => {
+          var rt;
+          return null !== (rt = Bt.get(tt)) && void 0 !== rt ? rt : []
         }));
-        for (const ui of Wi.ids) ei.set(ui, ii)
+        for (const rt of Nt.ids) kt.set(rt, tt)
       }
-      const Ri = [];
-      for (const Wi of ii) {
-        const ii = ei.get(Wi.id);
-        ii ? ii[0] === Wi && Ri.push(mi(ii)) : Ri.push(mi([Wi]))
+      const St = [];
+      for (const Nt of tt) {
+        const tt = kt.get(Nt.id);
+        tt ? tt[0] === Nt && St.push(gt(tt)) : St.push(gt([Nt]))
       }
-      return Ri
+      return St
     }
 
-    function Pi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const Ui = ii.scopes.filter((ii => ii !== ei.mb)),
-        Ri = ii => {
-          if (ii.scope === ei.mb) return Ui.length;
-          const ui = Ui.indexOf(ii.scope);
-          return -1 === ui ? Ui.length + 1 : ui
+    function nt(tt) {
+      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const Bt = tt.scopes.filter((tt => tt !== kt.db)),
+        St = tt => {
+          if (tt.scope === kt.db) return Bt.length;
+          const rt = Bt.indexOf(tt.scope);
+          return -1 === rt ? Bt.length + 1 : rt
         };
-      return ii.shown.sets.filter((ii => vi(ii, ui))).sort(((ii, ui) => Ri(ii) - Ri(ui)))
+      return tt.shown.sets.filter((tt => dt(tt, rt))).sort(((tt, rt) => St(tt) - St(rt)))
     }
 
-    function Di(ii, ui) {
-      return ii.tiers.some((ii => ii.key === ui))
+    function Ut(tt, rt) {
+      return tt.tiers.some((tt => tt.key === rt))
     }
 
-    function Zi(ii, ui) {
-      var Ui;
-      return null !== (Ui = ii.tiers.find((ii => ii.key === ui))) && void 0 !== Ui ? Ui : ii.face
+    function Mt(tt, rt) {
+      var Bt;
+      return null !== (Bt = tt.tiers.find((tt => tt.key === rt))) && void 0 !== Bt ? Bt : tt.face
     }
 
-    function Xi(ii, ui) {
-      return ii.tiers.filter((ii => ii !== ui))
+    function it(tt, rt) {
+      return tt.tiers.filter((tt => tt !== rt))
     }
 
-    function Qi(ii, ui) {
-      var Ui;
-      return null !== (Ui = ii.find((ii => Di(ii, ui)))) && void 0 !== Ui ? Ui : null
+    function Wt(tt, rt) {
+      var Bt;
+      return null !== (Bt = tt.find((tt => Ut(tt, rt)))) && void 0 !== Bt ? Bt : null
     }
 
-    function zi(ii) {
-      var ui, Ui;
-      let ei = null;
-      for (const mi of ii) {
-        var Ri;
+    function ft(tt) {
+      var rt, Bt;
+      let kt = null;
+      for (const gt of tt) {
+        var St;
         const {
-          next: ii
-        } = mi;
-        if (!ii || !(0, Wi.z)(ii)) continue;
-        const ui = null === (Ri = ei) || void 0 === Ri ? void 0 : Ri.next;
-        (!ui || (0, Wi.h)(ii, ui) < 0) && (ei = mi)
+          next: tt
+        } = gt;
+        if (!tt || !(0, Nt.y)(tt)) continue;
+        const rt = null === (St = kt) || void 0 === St ? void 0 : St.next;
+        (!rt || (0, Nt.h)(tt, rt) < 0) && (kt = gt)
       }
-      return null !== (ui = null === (Ui = ei) || void 0 === Ui ? void 0 : Ui.key) && void 0 !== ui ? ui : null
+      return null !== (rt = null === (Bt = kt) || void 0 === Bt ? void 0 : Bt.key) && void 0 !== rt ? rt : null
     }
 
-    function Yi(ii, ui) {
-      var Ui, ei, Ri, mi, li;
-      let Ii = null;
-      for (const Wi of ui) {
-        const ii = Gi(Wi);
-        null !== ii && (null === Ii || ii > Ii.at) && (Ii = {
-          key: Wi.key,
-          at: ii
+    function Kt(tt, rt) {
+      var Bt, kt, St, gt, Lt;
+      let Dt = null;
+      for (const Nt of rt) {
+        const tt = Yt(Nt);
+        null !== tt && (null === Dt || tt > Dt.at) && (Dt = {
+          key: Nt.key,
+          at: tt
         })
       }
-      if (Ii) return Ii.key;
-      const vi = null === (Ui = ui[0]) || void 0 === Ui ? void 0 : Ui.face.scope,
-        Si = void 0 !== vi && ii.scopes.includes(vi) ? zi(ui) : null;
-      if (null !== Si) return Si;
-      const Pi = null !== (ei = null !== (Ri = null !== (mi = ui.find((ii => {
+      if (Dt) return Dt.key;
+      const dt = null === (Bt = rt[0]) || void 0 === Bt ? void 0 : Bt.face.scope,
+        xt = void 0 !== dt && tt.scopes.includes(dt) ? ft(rt) : null;
+      if (null !== xt) return xt;
+      const nt = null !== (kt = null !== (St = null !== (gt = rt.find((tt => {
         let {
-          next: ui
-        } = ii;
-        return null !== ui && (0, Wi.z)(ui)
-      }))) && void 0 !== mi ? mi : ui.find((ii => {
+          next: rt
+        } = tt;
+        return null !== rt && (0, Nt.y)(rt)
+      }))) && void 0 !== gt ? gt : rt.find((tt => {
         let {
-          next: ui
-        } = ii;
-        return null !== ui && !ui.hidden
-      }))) && void 0 !== Ri ? Ri : ui.find((ii => {
+          next: rt
+        } = tt;
+        return null !== rt && !rt.hidden
+      }))) && void 0 !== St ? St : rt.find((tt => {
         let {
-          next: ui
-        } = ii;
-        return null !== ui
-      }))) && void 0 !== ei ? ei : ui[0];
-      return null !== (li = null === Pi || void 0 === Pi ? void 0 : Pi.key) && void 0 !== li ? li : null
+          next: rt
+        } = tt;
+        return null !== rt
+      }))) && void 0 !== kt ? kt : rt[0];
+      return null !== (Lt = null === nt || void 0 === nt ? void 0 : nt.key) && void 0 !== Lt ? Lt : null
     }
   },
-  44376: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Si,
-      f: () => Ii,
-      g: () => Di
+  44422: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => xt,
+      g: () => Dt,
+      i: () => Ut
     });
-    var ei = Ui(80),
-      Ri = Ui(44385);
+    var kt = Bt(69),
+      St = Bt(44427);
 
-    function Wi(ii) {
+    function Nt(tt) {
       let {
-        achRarities: ui
-      } = ii;
-      return new Map(Object.entries(ui).map((ii => {
-        let [ui, {
-          achPercent: Ui,
-          achTier: ei
-        }] = ii;
-        return [ui, {
-          percent: Ui,
-          tier: ei
+        achRarities: rt
+      } = tt;
+      return new Map(Object.entries(rt).map((tt => {
+        let [rt, {
+          achPercent: Bt,
+          achTier: kt
+        }] = tt;
+        return [rt, {
+          percent: Bt,
+          tier: kt
         }]
       })))
     }
-    var mi = Ui(1996),
-      li = Ui(1399),
-      Gi = Ui(22);
+    var gt = Bt(1960),
+      Lt = Bt(1375),
+      Yt = Bt(13);
 
-    function Ii() {
-      const [ii, ui] = (0, ei.useState)((() => Ri.achievementClientState.getSnapshot()));
-      return (0, ei.useEffect)((() => (ui(Ri.achievementClientState.getSnapshot()), Ri.achievementClientState.subscribe((() => {
-        ui(Ri.achievementClientState.getSnapshot())
-      })))), []), ii
+    function Dt() {
+      const [tt, rt] = (0, kt.useState)((() => St.achievementClientState.getSnapshot()));
+      return (0, kt.useEffect)((() => (rt(St.achievementClientState.getSnapshot()), St.achievementClientState.subscribe((() => {
+        rt(St.achievementClientState.getSnapshot())
+      })))), []), tt
     }
-    const vi = new class {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = ii, this.now = ui, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const dt = new class {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = tt, this.now = rt, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(ii) {
-        return this.listeners.add(ii), () => {
-          this.listeners.delete(ii)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
       load() {
-        const ii = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && ii - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ii, this.fetchRarities().then((ii => {
-          this.mocked || this.set(Wi(ii))
-        }), (ii => {
-          console.error("Failed to load achievement rarities", ii)
+        const tt = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && tt - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = tt, this.fetchRarities().then((tt => {
+          this.mocked || this.set(Nt(tt))
+        }), (tt => {
+          console.error("Failed to load achievement rarities", tt)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(ii) {
-        this.mocked = !0, this.set(Wi(ii))
+      setMock(tt) {
+        this.mocked = !0, this.set(Nt(tt))
       }
-      set(ii) {
-        this.rarities = ii;
-        for (const ui of this.listeners) ui()
+      set(tt) {
+        this.rarities = tt;
+        for (const rt of this.listeners) rt()
       }
-    }((async () => mi.d.makeSocialApiRequest("/social/get-achievement-rarity", await li.userContextManager.getCurrentUserContext())));
+    }((async () => gt.e.makeSocialApiRequest("/social/get-achievement-rarity", await Lt.userContextManager.getCurrentUserContext())));
 
-    function Si() {
-      const [ii, ui] = (0, ei.useState)((() => vi.get()));
-      return (0, ei.useEffect)((() => (vi.load(), ui(vi.get()), vi.subscribe((() => {
-        ui(vi.get())
-      })))), []), ii
+    function xt() {
+      const [tt, rt] = (0, kt.useState)((() => dt.get()));
+      return (0, kt.useEffect)((() => (dt.load(), rt(dt.get()), dt.subscribe((() => {
+        rt(dt.get())
+      })))), []), tt
     }
-    const Pi = (0, ei.createContext)(null);
+    const nt = (0, kt.createContext)(null);
 
-    function Di() {
-      const ii = (0, ei.useContext)(Pi),
+    function Ut() {
+      const tt = (0, kt.useContext)(nt),
         {
-          gameState: ui
-        } = (0, Gi.j)(["gameState"]),
+          gameState: rt
+        } = (0, Yt.j)(["gameState"]),
         {
-          hasRecord: Ui
-        } = Ii();
-      return null !== ii && void 0 !== ii ? ii : "inGame" === ui && Ui
+          hasRecord: Bt
+        } = Dt();
+      return null !== tt && void 0 !== tt ? tt : "inGame" === rt && Bt
     }
   },
-  44418: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Si,
-      d: () => Xi,
-      e: () => si,
-      g: () => Yi,
-      k: () => zi,
-      l: () => Qi,
-      p: () => Oi
+  44461: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => xt,
+      e: () => it,
+      h: () => Xt,
+      k: () => Kt,
+      o: () => ft,
+      r: () => Wt,
+      u: () => Qt
     });
-    var ei = Ui(80),
-      Ri = Ui(4729),
-      Wi = Ui(44423),
-      mi = Ui(42056),
-      li = Ui(44425);
-    const Gi = 6e4,
-      Ii = 60 * Gi,
-      vi = 24 * Ii;
+    var kt = Bt(69),
+      St = Bt(4610),
+      Nt = Bt(44464),
+      gt = Bt(42139),
+      Lt = Bt(44468);
+    const Yt = 6e4,
+      Dt = 60 * Yt,
+      dt = 24 * Dt;
 
-    function Si(ii, ui) {
-      const Ui = ii - ui;
-      return Ui <= 0 ? null : Ui >= vi ? {
+    function xt(tt, rt) {
+      const Bt = tt - rt;
+      return Bt <= 0 ? null : Bt >= dt ? {
         unit: "days",
-        count: Math.floor(Ui / vi)
-      } : Ui >= Ii ? {
+        count: Math.floor(Bt / dt)
+      } : Bt >= Dt ? {
         unit: "hours",
-        count: Math.floor(Ui / Ii)
+        count: Math.floor(Bt / Dt)
       } : {
         unit: "minutes",
-        count: Math.max(1, Math.floor(Ui / Gi))
+        count: Math.max(1, Math.floor(Bt / Yt))
       }
     }
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        retiresAt: ui
-      } = ii;
-      return void 0 === ui ? null : Date.parse(ui)
+        retiresAt: rt
+      } = tt;
+      return void 0 === rt ? null : Date.parse(rt)
     }
 
-    function Di(ii) {
-      return ii.hidesCountdown ? null : Pi(ii)
+    function Ut(tt) {
+      return tt.hidesCountdown ? null : nt(tt)
     }
 
-    function Zi(ii, ui) {
-      return (0, Ri.nb)(ii, ui) ? null : Di(ii)
+    function Mt(tt, rt) {
+      return (0, St.eb)(tt, rt) ? null : Ut(tt)
     }
 
-    function Xi(ii, ui) {
-      let Ui = null;
-      for (const ei of ii.tiers) {
-        const ii = null === ei.unlockedAt ? Zi(ei.definition, ui) : null;
-        null !== ii && (null === Ui || ii < Ui) && (Ui = ii)
+    function it(tt, rt) {
+      let Bt = null;
+      for (const kt of tt.tiers) {
+        const tt = null === kt.unlockedAt ? Mt(kt.definition, rt) : null;
+        null !== tt && (null === Bt || tt < Bt) && (Bt = tt)
       }
-      return Ui
+      return Bt
     }
 
-    function Qi(ii) {
-      const ui = Object.values(ii.achievements).map((ii => {
-        var ui;
-        return null !== (ui = Di(ii)) && void 0 !== ui ? ui : Number.NaN
+    function Wt(tt) {
+      const rt = Object.values(tt.achievements).map((tt => {
+        var rt;
+        return null !== (rt = Ut(tt)) && void 0 !== rt ? rt : Number.NaN
       }));
-      return ui.length > 0 && !Number.isNaN(ui[0]) && ui.every((ii => ii === ui[0])) ? ui[0] : null
+      return rt.length > 0 && !Number.isNaN(rt[0]) && rt.every((tt => tt === rt[0])) ? rt[0] : null
     }
 
-    function zi(ii) {
-      if (void 0 === ii.retiresAt) return null;
-      const ui = void 0 === ii.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(ii.addedAt);
-      return Math.max(ui, Date.parse(ii.retiresAt) - vi)
+    function ft(tt) {
+      if (void 0 === tt.retiresAt) return null;
+      const rt = void 0 === tt.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(tt.addedAt);
+      return Math.max(rt, Date.parse(tt.retiresAt) - dt)
     }
 
-    function Yi(ii, ui, Ui, ei) {
+    function Kt(tt, rt, Bt, kt) {
       let {
-        definition: Wi,
-        unlockedAt: li
-      } = Ui;
-      const Gi = null === li ? Zi(Wi, ei) : null,
-        Ii = null === Gi ? null : Si(Gi, ei);
-      if (null !== Ii) return (0, mi.s)(ii, ui, Ii);
-      if (!(0, Ri.nb)(Wi, ei)) return null;
-      const vi = zi(Wi);
-      return null === vi ? ii("achievements:limitedTime") : ii("achievements:limitedTimeOn", {
-        date: (0, mi.g)(ui, vi)
+        definition: Nt,
+        unlockedAt: Lt
+      } = Bt;
+      const Yt = null === Lt ? Mt(Nt, kt) : null,
+        Dt = null === Yt ? null : xt(Yt, kt);
+      if (null !== Dt) return (0, gt.p)(tt, rt, Dt);
+      if (!(0, St.eb)(Nt, kt)) return null;
+      const dt = ft(Nt);
+      return null === dt ? tt("achievements:limitedTime") : tt("achievements:limitedTimeOn", {
+        date: (0, gt.f)(rt, dt)
       })
     }
 
-    function di(ii, ui, Ui) {
-      const ei = Object.keys(ui.achievements).filter((ii => (0, Ri.nb)(ui.achievements[ii], Ui))).map((Ui => (0, li.o)(ii, ui, Ui))).filter((ii => null !== ii.unlockedAt)),
-        mi = Object.keys(ui.counters).map((ii => ({
-          counter: ii,
-          ids: (0, Ri.S)(ui, ii)
+    function Zt(tt, rt, Bt) {
+      const kt = Object.keys(rt.achievements).filter((tt => (0, St.eb)(rt.achievements[tt], Bt))).map((Bt => (0, Lt.n)(tt, rt, Bt))).filter((tt => null !== tt.unlockedAt)),
+        gt = Object.keys(rt.counters).map((tt => ({
+          counter: tt,
+          ids: (0, St.H)(rt, tt)
         })));
-      return (0, Wi.f)(ei, mi)
+      return (0, Nt.f)(kt, gt)
     }
 
-    function si(ii, ui) {
-      const Ui = [],
-        ei = [];
-      for (const Ri of ii.shown.sets) {
-        const mi = di(ii, Ri, ui);
-        0 !== mi.length && ((0, Wi.E)(Ri, ui) ? Ui.push(...mi) : ei.push({
-          set: Ri,
-          badges: mi
+    function Xt(tt, rt) {
+      const Bt = [],
+        kt = [];
+      for (const St of tt.shown.sets) {
+        const gt = Zt(tt, St, rt);
+        0 !== gt.length && ((0, Nt.u)(St, rt) ? Bt.push(...gt) : kt.push({
+          set: St,
+          badges: gt
         }))
       }
-      return Ui.length > 0 ? [{
+      return Bt.length > 0 ? [{
         set: null,
-        badges: Ui
-      }, ...ei] : ei
+        badges: Bt
+      }, ...kt] : kt
     }
 
-    function Oi(ii) {
-      const [ui, Ui] = (0, ei.useState)(Date.now);
-      let Wi = Number.POSITIVE_INFINITY;
-      for (const ei of ii)
-        for (const ii of Object.values(ei.achievements)) {
-          const Ui = (0, Ri.nb)(ii, ui) ? null : Pi(ii);
-          Wi = Math.min(Wi, null !== Ui && void 0 !== Ui ? Ui : Number.POSITIVE_INFINITY)
+    function Qt(tt) {
+      const [rt, Bt] = (0, kt.useState)(Date.now);
+      let Nt = Number.POSITIVE_INFINITY;
+      for (const kt of tt)
+        for (const tt of Object.values(kt.achievements)) {
+          const Bt = (0, St.eb)(tt, rt) ? null : nt(tt);
+          Nt = Math.min(Nt, null !== Bt && void 0 !== Bt ? Bt : Number.POSITIVE_INFINITY)
         }
-      return (0, ei.useEffect)((() => {
-        if (Wi === Number.POSITIVE_INFINITY) return;
-        const ii = setTimeout((() => {
-          Ui(Date.now())
-        }), Math.min(Gi, Wi - ui));
+      return (0, kt.useEffect)((() => {
+        if (Nt === Number.POSITIVE_INFINITY) return;
+        const tt = setTimeout((() => {
+          Bt(Date.now())
+        }), Math.min(Yt, Nt - rt));
         return () => {
-          clearTimeout(ii)
+          clearTimeout(tt)
         }
-      }), [ui, Wi]), ui
+      }), [rt, Nt]), rt
     }
   },
-  44425: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => si,
-      E: () => gi,
-      d: () => Zi,
-      h: () => Ti,
-      k: () => zi,
-      o: () => Di,
-      q: () => Qi,
-      t: () => di,
-      x: () => Xi,
-      z: () => ti
+  44468: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      B: () => Xt,
+      C: () => jt,
+      e: () => Mt,
+      h: () => ht,
+      k: () => ft,
+      n: () => Ut,
+      q: () => Wt,
+      t: () => Zt,
+      w: () => it,
+      y: () => wt
     });
-    var ei = Ui(159),
-      Ri = Ui(4729),
-      Wi = Ui(4724),
-      mi = Ui(42039),
-      li = Ui(44359),
-      Gi = Ui(41650),
-      Ii = Ui(4716);
-    const vi = new Map;
+    var kt = Bt(147),
+      St = Bt(4610),
+      Nt = Bt(4607),
+      gt = Bt(42123),
+      Lt = Bt(44411),
+      Yt = Bt(41701),
+      Dt = Bt(4598);
+    const dt = new Map;
 
-    function Si(ii) {
-      let ui = vi.get(ii);
-      if (!ui) {
-        ui = new Map;
-        for (const Ui of (0, Ri.eb)(ii)) Ui.ids.forEach(((ii, ei) => {
-          ui.set(ii, {
-            index: ei + 1,
-            count: Ui.ids.length
+    function xt(tt) {
+      let rt = dt.get(tt);
+      if (!rt) {
+        rt = new Map;
+        for (const Bt of (0, St.W)(tt)) Bt.ids.forEach(((tt, kt) => {
+          rt.set(tt, {
+            index: kt + 1,
+            count: Bt.ids.length
           })
         }));
-        vi.set(ii, ui)
+        dt.set(tt, rt)
       }
-      return ui
+      return rt
     }
 
-    function Pi(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ui.progress) || void 0 === Ui ? void 0 : Ui.counter;
-      return ii.scope === Ri.mb && void 0 !== ei && Ri.F.includes(ei)
+    function nt(tt, rt) {
+      var Bt;
+      const kt = null === (Bt = rt.progress) || void 0 === Bt ? void 0 : Bt.counter;
+      return tt.scope === St.db && void 0 !== kt && St.t.includes(kt)
     }
 
-    function Di(ii, ui, Ui) {
-      var li, Gi, Ii, vi;
-      const Di = ui.achievements[Ui],
-        Zi = (0, Wi.c)(ui.scope, Ui),
-        Xi = Object.hasOwn(ii.unlocks, Zi) ? ii.unlocks[Zi] : null,
-        Qi = ii.unclaimed.includes(Zi),
-        zi = null !== (li = null === (Gi = Di.progress) || void 0 === Gi ? void 0 : Gi.target) && void 0 !== li ? li : 0,
-        Yi = Di.progress && (0, Wi.c)(ui.scope, Di.progress.counter),
-        di = Yi && Object.hasOwn(ii.counters, Yi) ? ii.counters[Yi] : 0,
-        si = void 0 !== ii.otherPlayer,
-        Oi = !si && null === Xi && void 0 !== Di.progress && zi > 1;
+    function Ut(tt, rt, Bt) {
+      var Lt, Yt, Dt, dt;
+      const Ut = rt.achievements[Bt],
+        Mt = (0, Nt.f)(rt.scope, Bt),
+        it = Object.hasOwn(tt.unlocks, Mt) ? tt.unlocks[Mt] : null,
+        Wt = tt.unclaimed.includes(Mt),
+        ft = null !== (Lt = null === (Yt = Ut.progress) || void 0 === Yt ? void 0 : Yt.target) && void 0 !== Lt ? Lt : 0,
+        Kt = Ut.progress && (0, Nt.f)(rt.scope, Ut.progress.counter),
+        Zt = Kt && Object.hasOwn(tt.counters, Kt) ? tt.counters[Kt] : 0,
+        Xt = void 0 !== tt.otherPlayer,
+        Qt = !Xt && null === it && void 0 !== Ut.progress && ft > 1;
       return {
-        key: Zi,
-        scope: ui.scope,
-        id: Ui,
-        definition: Di,
-        difficulty: (0, Ri.R)(Di),
-        xp: (0, Ri.fb)(Di),
-        unlockedAt: Xi,
-        undated: si && null !== Xi,
-        toClaim: Qi,
-        claimableHere: Qi && mi.g.isClaimableIn(Zi, ii.rewardScopes),
-        reward: mi.g.getReward(Zi),
-        progress: Oi ? {
-          value: Math.min(di, zi),
-          target: zi
+        key: Mt,
+        scope: rt.scope,
+        id: Bt,
+        definition: Ut,
+        difficulty: (0, St.E)(Ut),
+        xp: (0, St.Z)(Ut),
+        unlockedAt: it,
+        undated: Xt && null !== it,
+        toClaim: Wt,
+        claimableHere: Wt && gt.d.isClaimableIn(Mt, tt.rewardScopes),
+        reward: gt.d.getReward(Mt),
+        progress: Qt ? {
+          value: Math.min(Zt, ft),
+          target: ft
         } : null,
-        tier: null !== (Ii = Si(ui).get(Ui)) && void 0 !== Ii ? Ii : null,
-        hidden: null === Xi && !0 === Di.secret,
-        meta: Pi(ui, Di),
-        progressLimit: (0, Ri.T)(ui, Di),
-        companion: null === Xi ? null : null !== (vi = (0, ei.e)(ii.companions, Zi)) && void 0 !== vi ? vi : null,
-        countsIn: (0, Ri.N)(ui, Ui),
-        countsInMaxPerMinute: (0, Ri.V)(ui, Di)
+        tier: null !== (Dt = xt(rt).get(Bt)) && void 0 !== Dt ? Dt : null,
+        hidden: null === it && !0 === Ut.secret,
+        meta: nt(rt, Ut),
+        progressLimit: (0, St.L)(rt, Ut),
+        companion: null === it ? null : null !== (dt = (0, kt.c)(tt.companions, Mt)) && void 0 !== dt ? dt : null,
+        countsIn: (0, St.D)(rt, Bt),
+        countsInMaxPerMinute: (0, St.O)(rt, Ut)
       }
     }
 
-    function Zi(ii, ui, Ui) {
-      var Ri, Wi;
-      const Ii = (0, ei.j)();
-      for (const ei of ui.achUnlocked) Ii[ei] = 0;
+    function Mt(tt, rt, Bt) {
+      var St, Nt;
+      const Dt = (0, kt.f)();
+      for (const kt of rt.achUnlocked) Dt[kt] = 0;
       return {
         hasRecord: !0,
-        releasedScopes: Ui,
-        shown: (0, li.c)(mi.g, Ui).shown,
+        releasedScopes: Bt,
+        shown: (0, Lt.c)(gt.d, Bt).shown,
         scopes: [],
         rewardScopes: [],
-        unlocks: Ii,
-        claims: Ii,
-        counters: (0, ei.j)(),
-        xp: null !== (Ri = ii.achXp) && void 0 !== Ri ? Ri : 0,
-        level: (0, Gi.l)(null !== (Wi = ii.achXp) && void 0 !== Wi ? Wi : 0),
+        unlocks: Dt,
+        claims: Dt,
+        counters: (0, kt.f)(),
+        xp: null !== (St = tt.achXp) && void 0 !== St ? St : 0,
+        level: (0, Yt.m)(null !== (Nt = tt.achXp) && void 0 !== Nt ? Nt : 0),
         unclaimed: [],
         claimable: [],
-        showcase: ii.achShowcase,
+        showcase: tt.achShowcase,
         creatorGames: [],
         creatorSet: null,
-        companions: (0, ei.j)(),
+        companions: (0, kt.f)(),
         otherPlayer: {
-          secrets: ui.achSecrets
+          secrets: rt.achSecrets
         }
       }
     }
 
-    function Xi(ii, ui) {
-      var Ui, Ri, Wi;
-      return null !== (Ui = (0, ei.e)(null !== (Ri = null === (Wi = ii.otherPlayer) || void 0 === Wi ? void 0 : Wi.secrets) && void 0 !== Ri ? Ri : {}, ui)) && void 0 !== Ui ? Ui : 0
+    function it(tt, rt) {
+      var Bt, St, Nt;
+      return null !== (Bt = (0, kt.c)(null !== (St = null === (Nt = tt.otherPlayer) || void 0 === Nt ? void 0 : Nt.secrets) && void 0 !== St ? St : {}, rt)) && void 0 !== Bt ? Bt : 0
     }
 
-    function Qi(ii) {
-      const ui = new Map;
+    function Wt(tt) {
+      const rt = new Map;
       for (const {
-          definition: ei
+          definition: kt
         }
-        of ii) {
-        var Ui;
-        if (ei.hint) ui.set(ei.hint, (null !== (Ui = ui.get(ei.hint)) && void 0 !== Ui ? Ui : 0) + 1)
+        of tt) {
+        var Bt;
+        if (kt.hint) rt.set(kt.hint, (null !== (Bt = rt.get(kt.hint)) && void 0 !== Bt ? Bt : 0) + 1)
       }
-      return [...ui]
+      return [...rt]
     }
 
-    function zi(ii, ui) {
-      const Ui = (0, Wi.k)(ui),
-        ei = Ui && ii.shown.getAchievementSet(Ui.scope);
-      return ei && Object.hasOwn(ei.achievements, Ui.name) ? Di(ii, ei, Ui.name) : null
+    function ft(tt, rt) {
+      const Bt = (0, Nt.l)(rt),
+        kt = Bt && tt.shown.getAchievementSet(Bt.scope);
+      return kt && Object.hasOwn(kt.achievements, Bt.name) ? Ut(tt, kt, Bt.name) : null
     }
 
-    function Yi(ii, ui) {
-      return (0, Ii.f)(ui) || Object.hasOwn(ii.unlocks, ui)
+    function Kt(tt, rt) {
+      return (0, Dt.e)(rt) || Object.hasOwn(tt.unlocks, rt)
     }
 
-    function di(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(ui.achievements).map((Ui => Di(ii, ui, Ui))).filter((ui => Yi(ii, ui.key) && (!(0, Ri.nb)(ui.definition, Ui) || null !== ui.unlockedAt)))
+    function Zt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(rt.achievements).map((Bt => Ut(tt, rt, Bt))).filter((rt => Kt(tt, rt.key) && (!(0, St.eb)(rt.definition, Bt) || null !== rt.unlockedAt)))
     }
 
-    function si(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        ei = 0,
-        mi = 0,
-        li = 0;
-      const Gi = [];
-      for (const Ii of (0, Ri.ib)(ui, Ui)) {
-        const Ui = (0, Wi.c)(ui.scope, Ii);
-        if (!Yi(ii, Ui)) continue;
-        Gi.push(Ii);
-        const vi = (0, Ri.fb)(ui.achievements[Ii]);
-        li += vi, Object.hasOwn(ii.unlocks, Ui) && (ei++, mi += Object.hasOwn(ii.claims, Ui) ? vi : 0)
+    function Xt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        kt = 0,
+        gt = 0,
+        Lt = 0;
+      const Yt = [];
+      for (const Dt of (0, St.bb)(rt, Bt)) {
+        const Bt = (0, Nt.f)(rt.scope, Dt);
+        if (!Kt(tt, Bt)) continue;
+        Yt.push(Dt);
+        const dt = (0, St.Z)(rt.achievements[Dt]);
+        Lt += dt, Object.hasOwn(tt.unlocks, Bt) && (kt++, gt += Object.hasOwn(tt.claims, Bt) ? dt : 0)
       }
-      return ei = Math.min(Gi.length, ei + Xi(ii, ui.scope)), {
-        scope: ui.scope,
-        unlocked: ei,
-        total: Gi.length,
-        toClaim: ii.unclaimed.filter((ii => {
-          const Ui = (0, Wi.k)(ii);
-          return (null === Ui || void 0 === Ui ? void 0 : Ui.scope) === ui.scope && Gi.includes(Ui.name)
+      return kt = Math.min(Yt.length, kt + it(tt, rt.scope)), {
+        scope: rt.scope,
+        unlocked: kt,
+        total: Yt.length,
+        toClaim: tt.unclaimed.filter((tt => {
+          const Bt = (0, Nt.l)(tt);
+          return (null === Bt || void 0 === Bt ? void 0 : Bt.scope) === rt.scope && Yt.includes(Bt.name)
         })).length,
-        earnedXp: mi,
-        totalXp: li,
-        fraction: 0 === Gi.length ? 0 : ei / Gi.length,
-        mastered: Gi.length > 0 && ei === Gi.length
+        earnedXp: gt,
+        totalXp: Lt,
+        fraction: 0 === Yt.length ? 0 : kt / Yt.length,
+        mastered: Yt.length > 0 && kt === Yt.length
       }
     }
 
-    function Oi(ii) {
-      return null === ii.progress ? 0 : ii.progress.value / ii.progress.target
+    function Qt(tt) {
+      return null === tt.progress ? 0 : tt.progress.value / tt.progress.target
     }
 
-    function ti(ii) {
-      return null === ii.unlockedAt && !ii.hidden && !(0, Ri.nb)(ii.definition) && null !== ii.progress && ii.progress.value > 0
+    function wt(tt) {
+      return null === tt.unlockedAt && !tt.hidden && !(0, St.eb)(tt.definition) && null !== tt.progress && tt.progress.value > 0
     }
 
-    function Ti(ii, ui) {
-      return Oi(ui) - Oi(ii) || ii.xp - ui.xp
+    function ht(tt, rt) {
+      return Qt(rt) - Qt(tt) || tt.xp - rt.xp
     }
-    const qi = [
+    const Ot = [
       [10, "X"],
       [9, "IX"],
       [5, "V"],
@@ -670,173 +670,173 @@ export const modules = {
       [1, "I"]
     ];
 
-    function gi(ii) {
-      let ui = ii,
-        Ui = "";
-      for (const [ei, Ri] of qi)
-        for (; ui >= ei;) Ui += Ri, ui -= ei;
-      return Ui
+    function jt(tt) {
+      let rt = tt,
+        Bt = "";
+      for (const [kt, St] of Ot)
+        for (; rt >= kt;) Bt += St, rt -= kt;
+      return Bt
     }
   },
-  42068: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      getPlayerAchievementsRequest: () => Oi,
-      invalidatePlayerAchievements: () => Xi,
-      prefetchPlayerAchievements: () => ti,
-      usePlayerAchievements: () => Ti
+  42152: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      getPlayerAchievementsRequest: () => Qt,
+      invalidatePlayerAchievements: () => it,
+      prefetchPlayerAchievements: () => wt,
+      usePlayerAchievements: () => ht
     });
-    var ei = Ui(80),
-      Ri = Ui(2240),
-      Wi = Ui.n(Ri),
-      mi = Ui(433),
-      li = Ui(458),
-      Gi = Ui(2396),
-      Ii = Ui(1996),
-      vi = Ui(2248),
-      Si = Ui(2246),
-      Pi = Ui(1397);
-    const Di = new(Wi())({
+    var kt = Bt(69),
+      St = Bt(2188),
+      Nt = Bt.n(St),
+      gt = Bt(459),
+      Lt = Bt(467),
+      Yt = Bt(2362),
+      Dt = Bt(1960),
+      dt = Bt(2200),
+      xt = Bt(2194),
+      nt = Bt(1366);
+    const Ut = new(Nt())({
         ttl: 6e4,
         max: 100
       }),
-      Zi = new Set;
+      Mt = new Set;
 
-    function Xi() {
-      Di.clear();
-      for (const ii of Zi) ii()
+    function it() {
+      Ut.clear();
+      for (const tt of Mt) tt()
     }
 
-    function Qi(ii) {
-      var ui, Ui, ei;
-      return `${null!==(ui=ii.playerUrlId)&&void 0!==ui?ui:""}|${null!==(Ui=ii.playerLowerCaseName)&&void 0!==Ui?Ui:""}|${null!==(ei=ii.achScope)&&void 0!==ei?ei:""}|${!0===ii.achAll}`
+    function Wt(tt) {
+      var rt, Bt, kt;
+      return `${null!==(rt=tt.playerUrlId)&&void 0!==rt?rt:""}|${null!==(Bt=tt.playerLowerCaseName)&&void 0!==Bt?Bt:""}|${null!==(kt=tt.achScope)&&void 0!==kt?kt:""}|${!0===tt.achAll}`
     }
-    const zi = new Set([420, 435]),
-      Yi = new WeakSet;
-    const di = 1500;
+    const ft = new Set([420, 435]),
+      Kt = new WeakSet;
+    const Zt = 1500;
 
-    function si(ii, ui) {
-      const Ui = Qi(ui),
-        ei = Di.get(Ui);
-      if ((null === ei || void 0 === ei ? void 0 : ei.userContext) === ii) return ei.response;
-      const Ri = async function(ii, ui) {
+    function Xt(tt, rt) {
+      const Bt = Wt(rt),
+        kt = Ut.get(Bt);
+      if ((null === kt || void 0 === kt ? void 0 : kt.userContext) === tt) return kt.response;
+      const St = async function(tt, rt) {
         try {
-          return await ii()
-        } catch (ei) {
-          var Ui;
-          if (!(ei instanceof mi.d) || 429 !== ei.httpCode) throw ei;
-          if (await (0, li.I)((0, vi.i)(Math.max(di, null !== (Ui = ei.retryAfterMs) && void 0 !== Ui ? Ui : 0))), !ui()) throw Yi.add(ei), ei;
-          return ii()
+          return await tt()
+        } catch (kt) {
+          var Bt;
+          if (!(kt instanceof gt.c) || 429 !== kt.httpCode) throw kt;
+          if (await (0, Lt.I)((0, dt.l)(Math.max(Zt, null !== (Bt = kt.retryAfterMs) && void 0 !== Bt ? Bt : 0))), !rt()) throw Kt.add(kt), kt;
+          return tt()
         }
-      }((() => Ii.d.makeSocialApiRequest("/social/get-player-achievements", ii, ui)), (() => {
-        var ii;
-        return (null === (ii = Di.get(Ui)) || void 0 === ii ? void 0 : ii.response) === Ri
-      })).then((ii => function(ii) {
-        var ui, Ui;
-        return null === ii.achView ? ii : {
-          ...ii,
-          achReleasedScopes: null !== (ui = ii.achReleasedScopes) && void 0 !== ui ? ui : [],
-          achOwnAll: null !== (Ui = ii.achOwnAll) && void 0 !== Ui ? Ui : null
+      }((() => Dt.e.makeSocialApiRequest("/social/get-player-achievements", tt, rt)), (() => {
+        var tt;
+        return (null === (tt = Ut.get(Bt)) || void 0 === tt ? void 0 : tt.response) === St
+      })).then((tt => function(tt) {
+        var rt, Bt;
+        return null === tt.achView ? tt : {
+          ...tt,
+          achReleasedScopes: null !== (rt = tt.achReleasedScopes) && void 0 !== rt ? rt : [],
+          achOwnAll: null !== (Bt = tt.achOwnAll) && void 0 !== Bt ? Bt : null
         }
-      }(ii)));
-      return Di.set(Ui, {
-        userContext: ii,
-        response: Ri
-      }), Ri.catch((ii => {
-        var ui;
-        ! function(ii) {
-          ii instanceof mi.d && zi.has(ii.httpCode) || ii instanceof Error && Yi.has(ii) || (0, Gi.reportClientError)("uncaught", ii, `achievements_${(0,Si.f)(ii)}`)
-        }(ii), (null === (ui = Di.get(Ui)) || void 0 === ui ? void 0 : ui.response) === Ri && Di.delete(Ui)
-      })), Ri
+      }(tt)));
+      return Ut.set(Bt, {
+        userContext: tt,
+        response: St
+      }), St.catch((tt => {
+        var rt;
+        ! function(tt) {
+          tt instanceof gt.c && ft.has(tt.httpCode) || tt instanceof Error && Kt.has(tt) || (0, Yt.reportClientError)("uncaught", tt, `achievements_${(0,xt.g)(tt)}`)
+        }(tt), (null === (rt = Ut.get(Bt)) || void 0 === rt ? void 0 : rt.response) === St && Ut.delete(Bt)
+      })), St
     }
 
-    function Oi(ii) {
-      return ii.urlId ? {
-        playerUrlId: ii.urlId
+    function Qt(tt) {
+      return tt.urlId ? {
+        playerUrlId: tt.urlId
       } : {
-        playerLowerCaseName: ii.name.toLowerCase()
+        playerLowerCaseName: tt.name.toLowerCase()
       }
     }
 
-    function ti(ii, ui) {
-      si(ii, Oi(ui))
+    function wt(tt, rt) {
+      Xt(tt, Qt(rt))
     }
 
-    function Ti(ii) {
+    function ht(tt) {
       const {
-        userContext: ui,
-        isUserContextUpdating: Ui
-      } = (0, Pi.d)(), Ri = null === ii || void 0 === ii ? void 0 : ii.playerUrlId, Wi = null === ii || void 0 === ii ? void 0 : ii.playerLowerCaseName, mi = null === ii || void 0 === ii ? void 0 : ii.achScope, li = null === ii || void 0 === ii ? void 0 : ii.achAll, Gi = ii && Qi(ii), [Ii, vi] = (0, ei.useState)({
+        userContext: rt,
+        isUserContextUpdating: Bt
+      } = (0, nt.e)(), St = null === tt || void 0 === tt ? void 0 : tt.playerUrlId, Nt = null === tt || void 0 === tt ? void 0 : tt.playerLowerCaseName, gt = null === tt || void 0 === tt ? void 0 : tt.achScope, Lt = null === tt || void 0 === tt ? void 0 : tt.achAll, Yt = tt && Wt(tt), [Dt, dt] = (0, kt.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [Si, Di] = (0, ei.useState)(0);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          Di((ii => ii + 1))
+      }), [xt, Ut] = (0, kt.useState)(0);
+      return (0, kt.useEffect)((() => {
+        const tt = () => {
+          Ut((tt => tt + 1))
         };
-        return Zi.add(ii), () => {
-          Zi.delete(ii)
+        return Mt.add(tt), () => {
+          Mt.delete(tt)
         }
-      }), []), (0, ei.useEffect)((() => {
-        if (null === Gi || Ui) return;
-        let ii = !0;
-        return vi((ii => ii.key === Gi && ii.userContext === ui && "loaded" === ii.state.status ? ii : {
-          key: Gi,
-          userContext: ui,
+      }), []), (0, kt.useEffect)((() => {
+        if (null === Yt || Bt) return;
+        let tt = !0;
+        return dt((tt => tt.key === Yt && tt.userContext === rt && "loaded" === tt.state.status ? tt : {
+          key: Yt,
+          userContext: rt,
           state: {
             status: "loading"
           }
-        })), si(ui, {
-          playerUrlId: Ri,
-          playerLowerCaseName: Wi,
-          achScope: mi,
-          achAll: li
-        }).then((Ui => {
-          ii && vi({
-            key: Gi,
-            userContext: ui,
+        })), Xt(rt, {
+          playerUrlId: St,
+          playerLowerCaseName: Nt,
+          achScope: gt,
+          achAll: Lt
+        }).then((Bt => {
+          tt && dt({
+            key: Yt,
+            userContext: rt,
             state: {
               status: "loaded",
-              response: Ui
+              response: Bt
             }
           })
-        })).catch((Ui => {
-          console.error("Failed to load player achievements", Ui), ii && vi({
-            key: Gi,
-            userContext: ui,
+        })).catch((Bt => {
+          console.error("Failed to load player achievements", Bt), tt && dt({
+            key: Yt,
+            userContext: rt,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          ii = !1
+          tt = !1
         }
-      }), [Gi, Ui, ui, Si]), Ii.key === Gi ? Ii.state : {
+      }), [Yt, Bt, rt, xt]), Dt.key === Yt ? Dt.state : {
         status: "loading"
       }
     }
   },
-  42484: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      g: () => ei,
-      k: () => li
+  42593: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => St,
+      f: () => kt,
+      h: () => Lt
     });
-    const ei = "Plugin|Achievements",
-      Ri = 8,
-      Wi = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const kt = "Plugin|Achievements",
+      St = 8,
+      Nt = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function mi(ii) {
-      return "object" === typeof ii && null !== ii && !Array.isArray(ii)
+    function gt(tt) {
+      return "object" === typeof tt && null !== tt && !Array.isArray(tt)
     }
 
-    function li(ii) {
-      return mi(ii) && Wi.includes(ii.achKind) ? ii : (console.warn("Ignored a malformed achievements message"), null)
+    function Lt(tt) {
+      return gt(tt) && Nt.includes(tt.achKind) ? tt : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  44408: () => {}
+  44453: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,21 +1,21 @@
 export const id = 261;
 export const ids = [261];
 export const modules = {
-  13785: (ii, ui, Ui) => {
-    Ui.r(ui);
-    var ei = Ui(8195),
-      Ri = Ui(13794),
-      Wi = Ui(13801),
-      mi = Ui(2298);
-    let li = null;
-    (0, mi.c)((ii => {
-      li ??= new ei.Howl({
-        src: [...(0, Wi.n)("uiClick").src]
+  13661: (tt, rt, Bt) => {
+    Bt.r(rt);
+    var kt = Bt(8159),
+      St = Bt(13665),
+      Nt = Bt(13672),
+      gt = Bt(2235);
+    let Lt = null;
+    (0, gt.b)((tt => {
+      Lt ??= new kt.Howl({
+        src: [...(0, Nt.v)("uiClick").src]
       });
-      const ui = li.play(Ri.b);
-      (0, Ri.c)(li, .5 * ii, ui)
+      const rt = Lt.play(St.e);
+      (0, St.f)(Lt, .5 * tt, rt)
     }))
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

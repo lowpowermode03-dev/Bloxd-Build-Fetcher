@@ -1,93 +1,93 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  42044: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      e: () => Pi,
-      f: () => Si
+  42126: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => dt,
+      f: () => nt,
+      j: () => xt
     });
-    var ei = Ui(4729);
+    var kt = Bt(4610);
 
-    function Ri(ii) {
-      return Number.isInteger(ii) && ii > 0 && ii <= ei.t
+    function St(tt) {
+      return Number.isInteger(tt) && tt > 0 && tt <= kt.n
     }
 
-    function Wi(ii, ui, Ui, Wi) {
-      const Gi = (0, ei.ub)(ui);
-      return void 0 === ui.reward || Wi && Ri(ui.reward) || Gi.push(`reward must be an integer 1-${ei.t}, in a set with a reward`), (0, ei.qb)(ii) || Gi.push(`id must match ${ei.f} and not be a prototype key`), ui.progress && (Object.hasOwn(Ui, ui.progress.counter) || Gi.push(`progress counter "${ui.progress.counter}" is not declared`), (0, ei.sb)(ui.progress.target, ei.J) || Gi.push(`progress target must be an integer ${ei.J}-${ei.p}`)), void 0 === ui.xp || Number.isInteger(ui.xp) && ui.xp > 0 && ui.xp <= ei.z || Gi.push(`xp must be an integer 1-${ei.z}`), void 0 === ui.category || ei.c.includes(ui.category) || Gi.push(`category must be one of ${ei.c.join(", ")}`), void 0 !== ui.addedAt && Number.isNaN(Date.parse(ui.addedAt)) && Gi.push("addedAt must be an ISO date"), li(ui.retiresAt) || Gi.push(mi), Gi.map((ui => `${ii}: ${ui}`))
+    function Nt(tt, rt, Bt, Nt) {
+      const Yt = (0, kt.lb)(rt);
+      return void 0 === rt.reward || Nt && St(rt.reward) || Yt.push(`reward must be an integer 1-${kt.n}, in a set with a reward`), (0, kt.fb)(tt) || Yt.push(`id must match ${kt.e} and not be a prototype key`), rt.progress && (Object.hasOwn(Bt, rt.progress.counter) || Yt.push(`progress counter "${rt.progress.counter}" is not declared`), (0, kt.jb)(rt.progress.target, kt.v) || Yt.push(`progress target must be an integer ${kt.v}-${kt.l}`)), void 0 === rt.xp || Number.isInteger(rt.xp) && rt.xp > 0 && rt.xp <= kt.r || Yt.push(`xp must be an integer 1-${kt.r}`), void 0 === rt.category || kt.b.includes(rt.category) || Yt.push(`category must be one of ${kt.b.join(", ")}`), void 0 !== rt.addedAt && Number.isNaN(Date.parse(rt.addedAt)) && Yt.push("addedAt must be an ISO date"), Lt(rt.retiresAt) || Yt.push(gt), Yt.map((rt => `${tt}: ${rt}`))
     }
-    const mi = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const gt = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function li(ii) {
-      return void 0 === ii || /(Z|[+-]\d\d:\d\d)$/.test(ii) && !Number.isNaN(Date.parse(ii))
+    function Lt(tt) {
+      return void 0 === tt || /(Z|[+-]\d\d:\d\d)$/.test(tt) && !Number.isNaN(Date.parse(tt))
     }
 
-    function Gi(ii, ui) {
-      return void 0 === ui || void 0 !== ii.retiresAt && Date.parse(ii.retiresAt) <= Date.parse(ui) ? ii : {
-        ...ii,
-        retiresAt: ui
+    function Yt(tt, rt) {
+      return void 0 === rt || void 0 !== tt.retiresAt && Date.parse(tt.retiresAt) <= Date.parse(rt) ? tt : {
+        ...tt,
+        retiresAt: rt
       }
     }
-    const Ii = function(ii) {
-        var ui, Ui, Ii, vi, Si;
-        const Pi = null !== (ui = ii.counters) && void 0 !== ui ? ui : {},
-          Di = function(ii) {
-            const ui = [],
-              Ui = ii.scope === ei.mb;
-            (0, ei.qb)(ii.scope) || ui.push(`scope must match ${ei.f} and not be a prototype key`), Ui !== (ii.games === ei.C) ? ui.push(`games is "${ei.C}" exactly for the ${ei.mb} set`) : 0 === ii.games.length && ui.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ii.launchedAt)) && ui.push("launchedAt must be an ISO date"), li(ii.retiresAt) || ui.push(mi), void 0 === ii.killsPerVictim || Number.isInteger(ii.killsPerVictim) && ii.killsPerVictim > 0 || ui.push("killsPerVictim must be a positive integer");
+    const Dt = function(tt) {
+        var rt, Bt, Dt, dt, xt;
+        const nt = null !== (rt = tt.counters) && void 0 !== rt ? rt : {},
+          Ut = function(tt) {
+            const rt = [],
+              Bt = tt.scope === kt.db;
+            (0, kt.fb)(tt.scope) || rt.push(`scope must match ${kt.e} and not be a prototype key`), Bt !== (tt.games === kt.s) ? rt.push(`games is "${kt.s}" exactly for the ${kt.db} set`) : 0 === tt.games.length && rt.push("games must list at least one analytics id"), Number.isNaN(Date.parse(tt.launchedAt)) && rt.push("launchedAt must be an ISO date"), Lt(tt.retiresAt) || rt.push(gt), void 0 === tt.killsPerVictim || Number.isInteger(tt.killsPerVictim) && tt.killsPerVictim > 0 || rt.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: Ri = null
-            } = ii;
-            null === Ri || Number.isInteger(Ri) && Ri > 0 || ui.push("seedVersion must be a positive integer");
-            for (const Wi in ii.counters) {
-              (0, ei.qb)(Wi) || ui.push(`counter ${Wi} must match ${ei.f} and not be a prototype key`);
+              seedVersion: St = null
+            } = tt;
+            null === St || Number.isInteger(St) && St > 0 || rt.push("seedVersion must be a positive integer");
+            for (const Nt in tt.counters) {
+              (0, kt.fb)(Nt) || rt.push(`counter ${Nt} must match ${kt.e} and not be a prototype key`);
               const {
-                kind: Ri = "sum",
-                mirrorsStat: mi,
-                mirrorsMatch: li,
-                maxPerMinute: Gi,
-                burstMinutes: Ii,
-                counts: vi,
-                skipsCreative: Si,
-                showsMaxPerMinute: Pi
-              } = ii.counters[Wi];
-              Si && !Ui && ui.push(`counter ${Wi}: only the ${ei.mb} set's counters skip creative (achievementsPlugin)`), "derived" !== Ri || Ui && ei.F.includes(Wi) || ui.push(`counter ${Wi}: only the ${ei.mb} set has derived counters, named ${ei.F.join(", ")}`), void 0 === mi || !Ui && "derived" !== Ri && 0 !== mi.length || ui.push(`counter ${Wi}: only a game set's stored counters mirror a stat`), void 0 === li || !Ui && "sum" === Ri && "won" === li === ("matchResults" === vi) || ui.push(`counter ${Wi}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === Gi ? Ui && "sum" === Ri : "sum" !== Ri || !(Number.isInteger(Gi) && Gi > 0)) && ui.push(`counter ${Wi}: the ${ei.mb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === Ii || void 0 !== Gi && Number.isInteger(Ii) && Ii >= 1 || ui.push(`counter ${Wi}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), Pi && void 0 === Gi && ui.push(`counter ${Wi}: only a counter with a maxPerMinute shows it`), void 0 !== vi && "sum" !== Ri && ui.push(`counter ${Wi}: only a "sum" counter counts events`)
+                kind: St = "sum",
+                mirrorsStat: gt,
+                mirrorsMatch: Lt,
+                maxPerMinute: Yt,
+                burstMinutes: Dt,
+                counts: dt,
+                skipsCreative: xt,
+                showsMaxPerMinute: nt
+              } = tt.counters[Nt];
+              xt && !Bt && rt.push(`counter ${Nt}: only the ${kt.db} set's counters skip creative (achievementsPlugin)`), "derived" !== St || Bt && kt.t.includes(Nt) || rt.push(`counter ${Nt}: only the ${kt.db} set has derived counters, named ${kt.t.join(", ")}`), void 0 === gt || !Bt && "derived" !== St && 0 !== gt.length || rt.push(`counter ${Nt}: only a game set's stored counters mirror a stat`), void 0 === Lt || !Bt && "sum" === St && "won" === Lt === ("matchResults" === dt) || rt.push(`counter ${Nt}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === Yt ? Bt && "sum" === St : "sum" !== St || !(Number.isInteger(Yt) && Yt > 0)) && rt.push(`counter ${Nt}: the ${kt.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === Dt || void 0 !== Yt && Number.isInteger(Dt) && Dt >= 1 || rt.push(`counter ${Nt}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), nt && void 0 === Yt && rt.push(`counter ${Nt}: only a counter with a maxPerMinute shows it`), void 0 !== dt && "sum" !== St && rt.push(`counter ${Nt}: only a "sum" counter counts events`)
             }
-            return ui
-          }(ii),
-          Zi = null !== (Ui = ii.reward) && void 0 !== Ui ? Ui : null,
-          Xi = Zi && function(ii, ui) {
-            return !ui && ei.v.includes(ii.currency) && ei.d.every((ui => {
-              var Ui;
-              return Ri(null === (Ui = ii.byDifficulty) || void 0 === Ui ? void 0 : Ui[ui])
+            return rt
+          }(tt),
+          Mt = null !== (Bt = tt.reward) && void 0 !== Bt ? Bt : null,
+          it = Mt && function(tt, rt) {
+            return !rt && kt.q.includes(tt.currency) && kt.c.every((rt => {
+              var Bt;
+              return St(null === (Bt = tt.byDifficulty) || void 0 === Bt ? void 0 : Bt[rt])
             }))
-          }(Zi, ii.scope === ei.mb) ? Zi : null;
-        null !== Zi && null === Xi && Di.push(`reward: only a game set pays one, in a known currency, an integer 1-${ei.t} for each difficulty`);
-        const Qi = li(ii.retiresAt) ? ii.retiresAt : void 0,
-          zi = {};
-        for (const ei in ii.achievements) {
-          const ui = Wi(ei, ii.achievements[ei], Pi, null !== Zi);
-          0 === ui.length && (zi[ei] = Gi(ii.achievements[ei], Qi)), Di.push(...ui)
+          }(Mt, tt.scope === kt.db) ? Mt : null;
+        null !== Mt && null === it && Ut.push(`reward: only a game set pays one, in a known currency, an integer 1-${kt.n} for each difficulty`);
+        const Wt = Lt(tt.retiresAt) ? tt.retiresAt : void 0,
+          ft = {};
+        for (const kt in tt.achievements) {
+          const rt = Nt(kt, tt.achievements[kt], nt, null !== Mt);
+          0 === rt.length && (ft[kt] = Yt(tt.achievements[kt], Wt)), Ut.push(...rt)
         }
-        if (Di.length > 0) {
-          const ui = `Invalid achievement set "${ii.scope}":\n${Di.join("\n")}`;
-          0, console.error(ui)
+        if (Ut.length > 0) {
+          const rt = `Invalid achievement set "${tt.scope}":\n${Ut.join("\n")}`;
+          0, console.error(rt)
         }
         return {
-          scope: ii.scope,
-          games: ii.games,
-          earnIn: null !== (Ii = ii.earnIn) && void 0 !== Ii ? Ii : "publicLobbies",
-          seedVersion: null !== (vi = ii.seedVersion) && void 0 !== vi ? vi : null,
-          killsPerVictim: null !== (Si = ii.killsPerVictim) && void 0 !== Si ? Si : 3,
-          reward: Xi,
-          launchedAt: ii.launchedAt,
-          counters: Pi,
-          achievements: zi
+          scope: tt.scope,
+          games: tt.games,
+          earnIn: null !== (Dt = tt.earnIn) && void 0 !== Dt ? Dt : "publicLobbies",
+          seedVersion: null !== (dt = tt.seedVersion) && void 0 !== dt ? dt : null,
+          killsPerVictim: null !== (xt = tt.killsPerVictim) && void 0 !== xt ? xt : 3,
+          reward: it,
+          launchedAt: tt.launchedAt,
+          counters: nt,
+          achievements: ft
         }
       }({
-        scope: ei.mb,
-        games: ei.C,
+        scope: kt.db,
+        games: kt.s,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -685,128 +685,128 @@ export const modules = {
           }
         }
       }),
-      vi = [{
-        set: Ii
+      dt = [{
+        set: Dt
       }],
-      Si = vi.map((ii => {
+      xt = dt.map((tt => {
         let {
-          set: ui
-        } = ii;
-        return ui.scope
+          set: rt
+        } = tt;
+        return rt.scope
       }));
 
-    function Pi(ii, ui) {
-      var Ui;
-      let ei = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const Ri = null === (Ui = vi.find((ui => ui.set.scope === ii))) || void 0 === Ui ? void 0 : Ui.set;
-      return void 0 !== Ri && Object.hasOwn("achievement" === ei ? Ri.achievements : Ri.counters, ui)
+    function nt(tt, rt) {
+      var Bt;
+      let kt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const St = null === (Bt = dt.find((rt => rt.set.scope === tt))) || void 0 === Bt ? void 0 : Bt.set;
+      return void 0 !== St && Object.hasOwn("achievement" === kt ? St.achievements : St.counters, rt)
     }
   },
-  42049: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => li,
-      e: () => mi,
-      g: () => Gi,
-      j: () => Wi
+  42134: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Lt,
+      d: () => gt,
+      h: () => Yt,
+      k: () => Nt
     });
-    var ei = Ui(2080),
-      Ri = Ui(4729);
+    var kt = Bt(2028),
+      St = Bt(4610);
 
-    function Wi(ii) {
-      return null !== function(ii) {
-        return (0, ei.f)(ii)
-      }(ii)
+    function Nt(tt) {
+      return null !== function(tt) {
+        return (0, kt.c)(tt)
+      }(tt)
     }
 
-    function mi(ii, ui) {
-      return Wi(ui) ? (0, Ri.fb)(ii) : 0
+    function gt(tt, rt) {
+      return Nt(rt) ? (0, St.Z)(tt) : 0
     }
 
-    function li(ii, ui, Ui) {
-      return null !== ui || mi(ii, Ui) > 0
+    function Lt(tt, rt, Bt) {
+      return null !== rt || gt(tt, Bt) > 0
     }
 
-    function Gi(ii) {
-      let ui = null;
+    function Yt(tt) {
+      let rt = null;
       for (const {
-          startsAtMs: Ui,
-          endsAtMs: Ri
+          startsAtMs: Bt,
+          endsAtMs: St
         }
-        of ei.k)
-        for (const ei of [Ui, Ri]) ei > ii && (null === ui || ei < ui) && (ui = ei);
-      return ui
+        of kt.o)
+        for (const kt of [Bt, St]) kt > tt && (null === rt || kt < rt) && (rt = kt);
+      return rt
     }
   },
-  42039: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li,
-      g: () => Gi
+  42123: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt,
+      d: () => Yt
     });
-    var ei = Ui(4724),
-      Ri = Ui(4729),
-      Wi = Ui(42044),
-      mi = Ui(42049);
-    class li {
-      constructor(ii) {
-        this.sets = ii, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const ui = ii.filter((ii => ii.games === Ri.C));
-        if (1 !== ui.length) throw new Error(`Expected one global achievement set, got ${ui.length}`);
-        this.globalSet = ui[0];
-        for (const Ui of ii) this.add(Ui);
-        for (const Ui of this.setsByGame.values()) Ui.sort(((ii, ui) => ii.games.length - ui.games.length))
+    var kt = Bt(4607),
+      St = Bt(4610),
+      Nt = Bt(42126),
+      gt = Bt(42134);
+    class Lt {
+      constructor(tt) {
+        this.sets = tt, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const rt = tt.filter((tt => tt.games === St.s));
+        if (1 !== rt.length) throw new Error(`Expected one global achievement set, got ${rt.length}`);
+        this.globalSet = rt[0];
+        for (const Bt of tt) this.add(Bt);
+        for (const Bt of this.setsByGame.values()) Bt.sort(((tt, rt) => tt.games.length - rt.games.length))
       }
-      add(ii) {
-        if (this.setByScope.has(ii.scope) || (0, ei.g)(ii.scope)) throw new Error(`Achievement set scope ${ii.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(ii.scope, ii), ii.games !== Ri.C)
-          for (const Ui of ii.games) {
-            var ui;
-            const ei = null !== (ui = this.setsByGame.get(Ui)) && void 0 !== ui ? ui : [];
-            ei.push(ii), this.setsByGame.set(Ui, ei)
+      add(tt) {
+        if (this.setByScope.has(tt.scope) || (0, kt.i)(tt.scope)) throw new Error(`Achievement set scope ${tt.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(tt.scope, tt), tt.games !== St.s)
+          for (const Bt of tt.games) {
+            var rt;
+            const kt = null !== (rt = this.setsByGame.get(Bt)) && void 0 !== rt ? rt : [];
+            kt.push(tt), this.setsByGame.set(Bt, kt)
           }
       }
-      getAchievementSet(ii) {
-        var ui;
-        return null !== (ui = this.setByScope.get(ii)) && void 0 !== ui ? ui : null
+      getAchievementSet(tt) {
+        var rt;
+        return null !== (rt = this.setByScope.get(tt)) && void 0 !== rt ? rt : null
       }
-      getAchievementSetsForGame(ii) {
-        var ui;
-        return null !== (ui = this.setsByGame.get(ii)) && void 0 !== ui ? ui : []
+      getAchievementSetsForGame(tt) {
+        var rt;
+        return null !== (rt = this.setsByGame.get(tt)) && void 0 !== rt ? rt : []
       }
-      getModeKey(ii) {
-        var ui, Ui;
-        return null !== (ui = null === (Ui = this.getAchievementSetsForGame(ii)[0]) || void 0 === Ui ? void 0 : Ui.scope) && void 0 !== ui ? ui : ii
+      getModeKey(tt) {
+        var rt, Bt;
+        return null !== (rt = null === (Bt = this.getAchievementSetsForGame(tt)[0]) || void 0 === Bt ? void 0 : Bt.scope) && void 0 !== rt ? rt : tt
       }
-      getDefinition(ii) {
-        const ui = (0, ei.k)(ii),
-          Ui = ui && this.getAchievementSet(ui.scope);
-        return Ui && Object.hasOwn(Ui.achievements, ui.name) ? Ui.achievements[ui.name] : null
+      getDefinition(tt) {
+        const rt = (0, kt.l)(tt),
+          Bt = rt && this.getAchievementSet(rt.scope);
+        return Bt && Object.hasOwn(Bt.achievements, rt.name) ? Bt.achievements[rt.name] : null
       }
-      getReward(ii) {
-        const ui = (0, ei.k)(ii),
-          Ui = ui && this.getAchievementSet(ui.scope);
-        return Ui ? (0, Ri.Y)(Ui, ui.name) : null
+      getReward(tt) {
+        const rt = (0, kt.l)(tt),
+          Bt = rt && this.getAchievementSet(rt.scope);
+        return Bt ? (0, St.R)(Bt, rt.name) : null
       }
-      givesClaimAt(ii, ui) {
-        const Ui = this.getDefinition(ii);
-        return null !== Ui && (0, mi.b)(Ui, this.getReward(ii), ui)
+      givesClaimAt(tt, rt) {
+        const Bt = this.getDefinition(tt);
+        return null !== Bt && (0, gt.b)(Bt, this.getReward(tt), rt)
       }
-      isClaimableIn(ii, ui) {
-        var Ui;
-        if (null === this.getReward(ii)) return !0;
-        const Ri = null === (Ui = (0, ei.k)(ii)) || void 0 === Ui ? void 0 : Ui.scope;
-        return void 0 !== Ri && ui.includes(Ri)
+      isClaimableIn(tt, rt) {
+        var Bt;
+        if (null === this.getReward(tt)) return !0;
+        const St = null === (Bt = (0, kt.l)(tt)) || void 0 === Bt ? void 0 : Bt.scope;
+        return void 0 !== St && rt.includes(St)
       }
-      getKnownKeys(ii) {
-        return ii.filter((ii => null !== this.getDefinition(ii)))
+      getKnownKeys(tt) {
+        return tt.filter((tt => null !== this.getDefinition(tt)))
       }
     }
-    const Gi = new li(Wi.b.map((ii => {
+    const Yt = new Lt(Nt.d.map((tt => {
       let {
-        set: ui
-      } = ii;
-      return ui
-    })).sort(((ii, ui) => Number(ui.games === Ri.C) - Number(ii.games === Ri.C) || (ii.scope < ui.scope ? -1 : ii.scope > ui.scope ? 1 : 0))))
+        set: rt
+      } = tt;
+      return rt
+    })).sort(((tt, rt) => Number(rt.games === St.s) - Number(tt.games === St.s) || (tt.scope < rt.scope ? -1 : tt.scope > rt.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

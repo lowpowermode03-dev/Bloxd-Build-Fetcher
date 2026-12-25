@@ -1,414 +1,414 @@
 export const id = 165;
 export const ids = [165, 167, 204, 205, 209];
 export const modules = {
-  8378: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ei.h,
-      e: () => Ri,
-      i: () => ei.p
+  8330: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt.g,
+      f: () => St,
+      i: () => kt.l
     });
-    var ei = Ui(8383);
-    const Ri = [!1, !0].flatMap((ii => ["terrain", "liquid", "model", "sky"].map((ui => ({
-      strict: ii,
-      program: ui
+    var kt = Bt(8334);
+    const St = [!1, !0].flatMap((tt => ["terrain", "liquid", "model", "sky"].map((rt => ({
+      strict: tt,
+      program: rt
     })))))
   },
-  10652: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      forgetOwnShaderPack: () => Oi,
-      forgetShaderPackActiveHint: () => fi,
-      isOtherApiVersion: () => ni,
-      isShaderPackActive: () => ki,
-      loadOwnShaderPack: () => si,
-      pageShaderPackValidationVersion: () => Vi,
-      reconcileStoredShaderPackHint: () => Ei,
-      removeShaderPack: () => gi,
-      removeShaderPackIf: () => ri,
-      replaceShaderPack: () => ti,
-      restoreOwnShaderPack: () => di,
-      saveShaderPack: () => zi,
-      shaderPackNeedsCheck: () => Hi,
-      storedPackOutcome: () => ji,
-      storedShaderPackFiles: () => Zi,
-      switchShaderPack: () => Yi,
-      toStoredShaderPack: () => Di
+  10652: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      forgetOwnShaderPack: () => Qt,
+      forgetShaderPackActiveHint: () => st,
+      isOtherApiVersion: () => mt,
+      isShaderPackActive: () => ct,
+      loadOwnShaderPack: () => Xt,
+      pageShaderPackValidationVersion: () => yt,
+      reconcileStoredShaderPackHint: () => pt,
+      removeShaderPack: () => jt,
+      removeShaderPackIf: () => Pt,
+      replaceShaderPack: () => wt,
+      restoreOwnShaderPack: () => Zt,
+      saveShaderPack: () => ft,
+      shaderPackNeedsCheck: () => Ft,
+      storedPackOutcome: () => bt,
+      storedShaderPackFiles: () => Mt,
+      switchShaderPack: () => Kt,
+      toStoredShaderPack: () => Ut
     });
-    var ei = Ui(8383),
-      Ri = Ui(8378),
-      Wi = Ui(45),
-      mi = Ui(6174),
-      li = Ui(1085),
-      Gi = Ui(6131),
-      Ii = Ui(10660),
-      vi = Ui(10630);
-    const Si = "shaderPackOwn";
-    let Pi = null;
+    var kt = Bt(8334),
+      St = Bt(8330),
+      Nt = Bt(31),
+      gt = Bt(6035),
+      Lt = Bt(1073),
+      Yt = Bt(5990),
+      Dt = Bt(10657),
+      dt = Bt(10638);
+    const xt = "shaderPackOwn";
+    let nt = null;
 
-    function Di(ii, ui, Ui) {
+    function Ut(tt, rt, Bt) {
       return {
-        manifest: ii.manifest,
-        files: (0, ei.z)(ii.files),
-        validation: ui,
-        ...Ui && {
-          listing: Ui
+        manifest: tt.manifest,
+        files: (0, kt.p)(tt.files),
+        validation: rt,
+        ...Bt && {
+          listing: Bt
         }
       }
     }
 
-    function Zi(ii) {
-      return Object.keys(ii.files).map((ui => ({
-        path: ui,
-        source: ii.files[ui]
+    function Mt(tt) {
+      return Object.keys(tt.files).map((rt => ({
+        path: rt,
+        source: tt.files[rt]
       })))
     }
-    let Xi = Promise.resolve();
+    let it = Promise.resolve();
 
-    function Qi(ii) {
-      const ui = Xi.then(ii);
-      return Xi = ui.catch((() => {})), ui
+    function Wt(tt) {
+      const rt = it.then(tt);
+      return it = rt.catch((() => {})), rt
     }
 
-    function zi(ii, ui) {
-      return Qi((async () => {
-        const Ui = await Ti(ii, ui);
-        return Ui && void 0 === ii.preset && await Wi.g.removeItem(Si), Ui
+    function ft(tt, rt) {
+      return Wt((async () => {
+        const Bt = await ht(tt, rt);
+        return Bt && void 0 === tt.preset && await Nt.e.removeItem(xt), Bt
       }))
     }
 
-    function Yi(ii, ui) {
-      return Qi((async () => {
-        const Ui = await (0, Ii.g)(!0);
-        return !(null !== Ui && void 0 === Ui.preset && !await Wi.g.setItem(Si, Ui)) && (null === ii ? (await qi(), !0) : Ti(ii, ui))
+    function Kt(tt, rt) {
+      return Wt((async () => {
+        const Bt = await (0, Dt.g)(!0);
+        return !(null !== Bt && void 0 === Bt.preset && !await Nt.e.setItem(xt, Bt)) && (null === tt ? (await Ot(), !0) : ht(tt, rt))
       }))
     }
 
-    function di(ii) {
-      return Qi((async () => {
-        var ui;
-        const Ui = null !== (ui = await Wi.g.getItem(Si)) && void 0 !== ui ? ui : null;
-        return null !== Ui && await Ti(Ui, ii) ? (await Wi.g.removeItem(Si), Ui) : null
+    function Zt(tt) {
+      return Wt((async () => {
+        var rt;
+        const Bt = null !== (rt = await Nt.e.getItem(xt)) && void 0 !== rt ? rt : null;
+        return null !== Bt && await ht(Bt, tt) ? (await Nt.e.removeItem(xt), Bt) : null
       }))
     }
-    async function si() {
-      var ii;
-      return null !== (ii = await Wi.g.getItem(Si)) && void 0 !== ii ? ii : null
+    async function Xt() {
+      var tt;
+      return null !== (tt = await Nt.e.getItem(xt)) && void 0 !== tt ? tt : null
     }
 
-    function Oi() {
-      return Qi((async () => {
-        await Wi.g.removeItem(Si)
-      }))
-    }
-
-    function ti(ii, ui, Ui) {
-      return Qi((async () => JSON.stringify(await (0, Ii.g)()) === JSON.stringify(ii) && (null === ui ? (await qi(), !0) : Ti(ui, Ui))))
-    }
-    async function Ti(ii, ui) {
-      const Ui = await Wi.g.setItem(Ii.d, ii);
-      return Ui && Ni(ii, ui), Ui
-    }
-    async function qi() {
-      await Wi.g.removeItem(Ii.d), (0, li.j)(null)
-    }
-
-    function gi() {
-      return Qi(qi)
-    }
-
-    function ri(ii) {
-      return Qi((async () => {
-        const ui = await (0, Ii.g)(!0);
-        return !(null === ui || !ii(ui)) && (await qi(), !0)
+    function Qt() {
+      return Wt((async () => {
+        await Nt.e.removeItem(xt)
       }))
     }
 
-    function ki(ii, ui) {
-      return "active" === ji(ii, ui).kind
+    function wt(tt, rt, Bt) {
+      return Wt((async () => JSON.stringify(await (0, Dt.g)()) === JSON.stringify(tt) && (null === rt ? (await Ot(), !0) : ht(rt, Bt))))
+    }
+    async function ht(tt, rt) {
+      const Bt = await Nt.e.setItem(Dt.c, tt);
+      return Bt && Ct(tt, rt), Bt
+    }
+    async function Ot() {
+      await Nt.e.removeItem(Dt.c), (0, Lt.f)(null)
     }
 
-    function ji(ii, ui) {
-      var Ui;
-      if (null === ii) return {
+    function jt() {
+      return Wt(Ot)
+    }
+
+    function Pt(tt) {
+      return Wt((async () => {
+        const rt = await (0, Dt.g)(!0);
+        return !(null === rt || !tt(rt)) && (await Ot(), !0)
+      }))
+    }
+
+    function ct(tt, rt) {
+      return "active" === bt(tt, rt).kind
+    }
+
+    function bt(tt, rt) {
+      var Bt;
+      if (null === tt) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, mi.k)(ii)) return {
+      if ((0, gt.m)(tt)) return {
         kind: "active"
       };
-      if (ni(ii)) return {
+      if (mt(tt)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Ui = ii.validation) || void 0 === Ui ? void 0 : Ui.ok) && (ii.validation.failedInGame || !ii.validation.fromRecheck)) return {
+      if (!1 === (null === (Bt = tt.validation) || void 0 === Bt ? void 0 : Bt.ok) && (tt.validation.failedInGame || !tt.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === ui) return {
+      if (null === rt) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const ei = Hi(ii, ui);
-      return !ei && ii.validation.ok ? {
+      const kt = Ft(tt, rt);
+      return !kt && tt.validation.ok ? {
         kind: "active"
-      } : void 0 !== ii.preset ? {
+      } : void 0 !== tt.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: ei ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: kt ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function ni(ii) {
-      return !(0, Ri.i)(ii.manifest.apiVersion)
+    function mt(tt) {
+      return !(0, St.i)(tt.manifest.apiVersion)
     }
 
-    function Vi(ii) {
-      return Pi ??= ii.Py((0, vi.shaderPackTextures)()), Pi
+    function yt(tt) {
+      return nt ??= tt.YV((0, dt.shaderPackTextures)()), nt
     }
 
-    function Hi(ii, ui) {
-      var Ui;
-      return (null === (Ui = ii.validation) || void 0 === Ui ? void 0 : Ui.headerVersion) !== Vi(ui)
+    function Ft(tt, rt) {
+      var Bt;
+      return (null === (Bt = tt.validation) || void 0 === Bt ? void 0 : Bt.headerVersion) !== yt(rt)
     }
 
-    function Ei(ii) {
-      return Qi((async () => {
-        const ui = await (0, Ii.g)(!0);
-        (null !== ii || null !== ui && null !== (0, mi.n)(ui)) && Ni(ui, ii)
+    function pt(tt) {
+      return Wt((async () => {
+        const rt = await (0, Dt.g)(!0);
+        (null !== tt || null !== rt && null !== (0, gt.q)(rt)) && Ct(rt, tt)
       }))
     }
 
-    function fi() {
-      return Qi((async () => {
-        (0, li.j)(null)
+    function st() {
+      return Wt((async () => {
+        (0, Lt.f)(null)
       }))
     }
 
-    function Ni(ii, ui) {
-      null !== ii && ki(ii, ui) && !(0, Gi.shaderPackPresetTestStopsForcing)(ii) ? (0, li.j)(null !== (0, mi.n)(ii) ? "builtIn" : "active") : (0, li.j)(null)
+    function Ct(tt, rt) {
+      null !== tt && ct(tt, rt) && !(0, Yt.shaderPackPresetTestStopsForcing)(tt) ? (0, Lt.f)(null !== (0, gt.q)(tt) ? "builtIn" : "active") : (0, Lt.f)(null)
     }
   },
-  10660: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      g: () => Wi
+  10657: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => St,
+      g: () => Nt
     });
-    var ei = Ui(45);
-    const Ri = "shaderPack";
-    async function Wi() {
-      var ii;
-      let ui = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (ii = await ei.g.getItem(Ri, ui)) && void 0 !== ii ? ii : null
+    var kt = Bt(31);
+    const St = "shaderPack";
+    async function Nt() {
+      var tt;
+      let rt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (tt = await kt.e.getItem(St, rt)) && void 0 !== tt ? tt : null
     }
   },
-  10630: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      shaderPackTextures: () => li
+  10638: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => gt,
+      shaderPackTextures: () => Lt
     });
-    var ei = Ui(8383);
-    let Ri = null,
-      Wi = null;
+    var kt = Bt(8334);
+    let St = null,
+      Nt = null;
 
-    function mi() {
-      return Wi ??= Promise.all([Ui.e(101), Ui.e(178)]).then((() => Ui(43852))).then((ii => {
+    function gt() {
+      return Nt ??= Promise.all([Bt.e(101), Bt.e(178)]).then((() => Bt(43893))).then((tt => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ui,
-          textureNameToIndex: Ui,
-          textureAnimationData: Wi
-        } = ii;
-        return Ri ??= (0, ei.j)(Ui, Wi, ui), Ri
-      })), Wi
+          FORMER_BLOCK_IMAGE_NAMES: rt,
+          textureNameToIndex: Bt,
+          textureAnimationData: Nt
+        } = tt;
+        return St ??= (0, kt.h)(Bt, Nt, rt), St
+      })), Nt
     }
 
-    function li() {
-      if (null === Ri) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Ri
+    function Lt() {
+      if (null === St) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return St
     }
   },
-  8383: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Pi,
-      c: () => li,
-      e: () => mi,
-      h: () => ei,
-      j: () => Xi,
-      n: () => Si,
-      p: () => Ri,
-      s: () => Wi,
-      w: () => Ii,
-      z: () => vi
+  8334: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => Lt,
+      e: () => gt,
+      g: () => kt,
+      h: () => it,
+      k: () => xt,
+      l: () => St,
+      m: () => Nt,
+      o: () => Dt,
+      p: () => dt,
+      q: () => nt
     });
-    const ei = 5;
+    const kt = 5;
 
-    function Ri(ii) {
-      return ii === ei
+    function St(tt) {
+      return tt === kt
     }
 
-    function Wi(ii) {
-      return [...ii.features]
+    function Nt(tt) {
+      return [...tt.features]
     }
-    const mi = 262144,
-      li = 256,
-      Gi = 256;
+    const gt = 262144,
+      Lt = 256,
+      Yt = 256;
 
-    function Ii(ii) {
-      if ("object" !== typeof ii || null === ii || Array.isArray(ii)) return "The pack has no files.";
-      const ui = [];
-      for (const [Ui, ei] of Object.entries(ii)) {
-        if ("string" !== typeof ei) return `${Ui} isn't text.`;
-        ui.push({
-          path: Ui,
-          source: ei
+    function Dt(tt) {
+      if ("object" !== typeof tt || null === tt || Array.isArray(tt)) return "The pack has no files.";
+      const rt = [];
+      for (const [Bt, kt] of Object.entries(tt)) {
+        if ("string" !== typeof kt) return `${Bt} isn't text.`;
+        rt.push({
+          path: Bt,
+          source: kt
         })
       }
-      return ui.sort(((ii, ui) => Si(ii.path, ui.path))),
-        function(ii) {
-          if (0 === ii.length) return "The pack has no .wgsl files.";
-          if (ii.length > li) return `The pack has more than ${li} .wgsl files.`;
-          const ui = new Set;
+      return rt.sort(((tt, rt) => xt(tt.path, rt.path))),
+        function(tt) {
+          if (0 === tt.length) return "The pack has no .wgsl files.";
+          if (tt.length > Lt) return `The pack has more than ${Lt} .wgsl files.`;
+          const rt = new Set;
           for (const {
-              path: Ui
+              path: Bt
             }
-            of ii) {
-            const ii = Di(Ui);
-            if (null !== ii) return ii;
-            if (ui.has(Ui)) return `The pack has two files at ${Ui}.`;
-            ui.add(Ui)
+            of tt) {
+            const tt = Ut(Bt);
+            if (null !== tt) return tt;
+            if (rt.has(Bt)) return `The pack has two files at ${Bt}.`;
+            rt.add(Bt)
           }
-          return Pi(ii) > mi ? `The pack's .wgsl files are over ${mi/1024} KB in total.` : null
-        }(ui) ?? ui
+          return nt(tt) > gt ? `The pack's .wgsl files are over ${gt/1024} KB in total.` : null
+        }(rt) ?? rt
     }
 
-    function vi(ii) {
-      const ui = {};
-      for (const Ui of ii) ui[Ui.path] = Ui.source;
-      return ui
+    function dt(tt) {
+      const rt = {};
+      for (const Bt of tt) rt[Bt.path] = Bt.source;
+      return rt
     }
 
-    function Si(ii, ui) {
-      return ii < ui ? -1 : ii > ui ? 1 : 0
+    function xt(tt, rt) {
+      return tt < rt ? -1 : tt > rt ? 1 : 0
     }
 
-    function Pi(ii) {
-      const ui = new TextEncoder;
-      let Ui = 0;
+    function nt(tt) {
+      const rt = new TextEncoder;
+      let Bt = 0;
       for (const {
-          source: ei
+          source: kt
         }
-        of ii) Ui += ui.encode(ei).byteLength;
-      return Ui
+        of tt) Bt += rt.encode(kt).byteLength;
+      return Bt
     }
 
-    function Di(ii) {
-      if (!ii.toLowerCase().endsWith(".wgsl")) return `${ii} isn't a .wgsl file.`;
-      if (ii.length > Gi) return `A file path is over ${Gi} characters.`;
-      if (ii.includes("\\") || /[\u0000-\u001f]/.test(ii)) return `${ii} isn't a valid file path.`;
-      return ii.split("/").some((ii => "" === ii || "." === ii || ".." === ii)) ? `${ii} isn't a valid file path.` : null
+    function Ut(tt) {
+      if (!tt.toLowerCase().endsWith(".wgsl")) return `${tt} isn't a .wgsl file.`;
+      if (tt.length > Yt) return `A file path is over ${Yt} characters.`;
+      if (tt.includes("\\") || /[\u0000-\u001f]/.test(tt)) return `${tt} isn't a valid file path.`;
+      return tt.split("/").some((tt => "" === tt || "." === tt || ".." === tt)) ? `${tt} isn't a valid file path.` : null
     }
-    const Zi = /^(.*)\[rot\[([1-4])$/;
+    const Mt = /^(.*)\[rot\[([1-4])$/;
 
-    function Xi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const ei = new Map;
-      ui.forEach(((ii, ui) => {
+    function it(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const kt = new Map;
+      rt.forEach(((tt, rt) => {
         let {
-          numAnimStates: Ui,
-          animStartIdx: Ri
-        } = ii;
-        for (let Wi = 1; Wi < Ui; Wi++) ei.set(Ri + Wi - 1, ui)
+          numAnimStates: Bt,
+          animStartIdx: St
+        } = tt;
+        for (let Nt = 1; Nt < Bt; Nt++) kt.set(St + Nt - 1, rt)
       }));
-      const Ri = Object.entries(ii),
-        Wi = new Map;
-      for (const [Xi, Qi] of Ri) {
-        const ii = Zi.exec(Xi);
-        "1" === ii?.[2] && Wi.set(ii[1], Qi + 1)
+      const St = Object.entries(tt),
+        Nt = new Map;
+      for (const [it, Wt] of St) {
+        const tt = Mt.exec(it);
+        "1" === tt?.[2] && Nt.set(tt[1], Wt + 1)
       }
-      const mi = ii => {
-          const ui = Zi.exec(ii);
-          return ui && Wi.has(ui[1]) ? {
-            root: ui[1],
-            rotation: Number(ui[2]) - 1
+      const gt = tt => {
+          const rt = Mt.exec(tt);
+          return rt && Nt.has(rt[1]) ? {
+            root: rt[1],
+            rotation: Number(rt[2]) - 1
           } : null
         },
-        li = new Set(Ri.map((ii => {
-          let [ui] = ii;
-          return mi(ui)?.root ?? ui
+        Lt = new Set(St.map((tt => {
+          let [rt] = tt;
+          return gt(rt)?.root ?? rt
         }))),
-        Gi = (ii, Ui) => {
-          const ei = ii.replace(/_?0$/, "");
-          return (ui[Ui]?.numAnimStates ?? 0) > 1 && !li.has(ei) ? ei : ii
+        Yt = (tt, Bt) => {
+          const kt = tt.replace(/_?0$/, "");
+          return (rt[Bt]?.numAnimStates ?? 0) > 1 && !Lt.has(kt) ? kt : tt
         },
-        Ii = new Map;
-      for (const [Zi, Xi] of Ri) Ii.set(Xi, Gi(mi(Zi)?.root ?? Zi, Xi));
-      const vi = Ri.reduce(((ii, ui) => {
-          let [, Ui] = ui;
-          return Math.max(ii, Ui + 1)
+        Dt = new Map;
+      for (const [Mt, it] of St) Dt.set(it, Yt(gt(Mt)?.root ?? Mt, it));
+      const dt = St.reduce(((tt, rt) => {
+          let [, Bt] = rt;
+          return Math.max(tt, Bt + 1)
         }), 0),
-        Si = Array.from({
-          length: vi
-        }, ((ii, ui) => ({
-          id: ui + 1,
+        xt = Array.from({
+          length: dt
+        }, ((tt, rt) => ({
+          id: rt + 1,
           rotation: 0
         }))),
-        Pi = new Map,
-        Di = new Map;
-      for (const [Zi, Xi] of Ri) {
-        const ii = mi(Zi),
-          ui = ei.get(Xi);
-        if (void 0 !== ui) {
-          const Ui = Ii.get(ui);
-          Di.set(Zi, {
-            name: Zi,
-            texture: Ui,
+        nt = new Map,
+        Ut = new Map;
+      for (const [Mt, it] of St) {
+        const tt = gt(Mt),
+          rt = kt.get(it);
+        if (void 0 !== rt) {
+          const Bt = Dt.get(rt);
+          Ut.set(Mt, {
+            name: Mt,
+            texture: Bt,
             kind: "frame"
-          }), ii && !Di.has(ii.root) && Di.set(ii.root, {
-            name: ii.root,
-            texture: Ui,
+          }), tt && !Ut.has(tt.root) && Ut.set(tt.root, {
+            name: tt.root,
+            texture: Bt,
             kind: "frame"
           });
           continue
         }
-        const Ui = Ii.get(Xi),
-          Ri = ii?.root ?? Zi;
-        if (Ui !== Ri && Di.set(Ri, {
-            name: Ri,
-            texture: Ui,
+        const Bt = Dt.get(it),
+          St = tt?.root ?? Mt;
+        if (Bt !== St && Ut.set(St, {
+            name: St,
+            texture: Bt,
             kind: "frame"
-          }), ii) {
-          const ui = Wi.get(ii.root);
-          Si[Xi] = {
-            id: ui,
-            rotation: ii.rotation
-          }, Pi.set(Ui, ui), Di.set(Zi, {
-            name: Zi,
-            texture: Ui,
+          }), tt) {
+          const rt = Nt.get(tt.root);
+          xt[it] = {
+            id: rt,
+            rotation: tt.rotation
+          }, nt.set(Bt, rt), Ut.set(Mt, {
+            name: Mt,
+            texture: Bt,
             kind: "rotation"
           })
-        } else Pi.set(Ui, Xi + 1)
+        } else nt.set(Bt, it + 1)
       }
-      for (const Zi of Pi.keys()) Di.delete(Zi);
-      for (const [Zi, Xi] of Ui) {
-        const ii = Pi.get(Xi);
-        void 0 === ii || Pi.has(Zi) || (Pi.set(Zi, ii), Di.delete(Zi))
+      for (const Mt of nt.keys()) Ut.delete(Mt);
+      for (const [Mt, it] of Bt) {
+        const tt = nt.get(it);
+        void 0 === tt || nt.has(Mt) || (nt.set(Mt, tt), Ut.delete(Mt))
       }
       return {
-        named: [...Pi].sort(((ii, ui) => {
-          let [Ui] = ii, [ei] = ui;
-          return Ui < ei ? -1 : Ui > ei ? 1 : 0
-        })).map((ii => {
-          let [ui, Ui] = ii;
+        named: [...nt].sort(((tt, rt) => {
+          let [Bt] = tt, [kt] = rt;
+          return Bt < kt ? -1 : Bt > kt ? 1 : 0
+        })).map((tt => {
+          let [rt, Bt] = tt;
           return {
-            name: ui,
-            id: Ui
+            name: rt,
+            id: Bt
           }
         })),
-        aliases: [...Di.values()],
-        layers: Si
+        aliases: [...Ut.values()],
+        layers: xt
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

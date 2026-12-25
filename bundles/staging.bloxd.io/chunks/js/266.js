@@ -1,331 +1,331 @@
 export const id = 266;
 export const ids = [266];
 export const modules = {
-  42307: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi,
-      c: () => Xi,
-      e: () => vi,
-      g: () => li,
-      h: () => Si,
-      i: () => Zi,
-      m: () => mi,
-      q: () => Di
+  42386: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt,
+      d: () => it,
+      e: () => dt,
+      g: () => Lt,
+      i: () => xt,
+      m: () => Mt,
+      n: () => gt,
+      p: () => Ut
     });
-    var ei = Ui(7205);
-    let Ri = !1;
-    const Wi = new Set;
+    var kt = Bt(7030);
+    let St = !1;
+    const Nt = new Set;
 
-    function mi(ii) {
-      if (ii !== Ri) {
-        Ri = ii;
-        for (const ii of Wi) ii()
+    function gt(tt) {
+      if (tt !== St) {
+        St = tt;
+        for (const tt of Nt) tt()
       }
     }
 
-    function li(ii) {
-      return Wi.add(ii), () => {
-        Wi.delete(ii)
+    function Lt(tt) {
+      return Nt.add(tt), () => {
+        Nt.delete(tt)
       }
     }
 
-    function Gi() {
-      return Ri
+    function Yt() {
+      return St
     }
-    const Ii = new Set;
+    const Dt = new Set;
 
-    function vi() {
-      for (const ii of Ii) ii()
+    function dt() {
+      for (const tt of Dt) tt()
     }
 
-    function Si(ii) {
-      return Ii.add(ii), () => {
-        Ii.delete(ii)
+    function xt(tt) {
+      return Dt.add(tt), () => {
+        Dt.delete(tt)
       }
     }
-    let Pi = null;
+    let nt = null;
 
-    function Di(ii) {
-      Pi = ii
+    function Ut(tt) {
+      nt = tt
     }
 
-    function Zi() {
-      null !== Pi ? Pi() : console.warn("Chat button tapped with no chat box mounted")
+    function Mt() {
+      null !== nt ? nt() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function Xi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return Ri || (0, ei.h)(ii)
+    function it() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return St || (0, kt.i)(tt)
     }
   },
-  42258: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Ri,
-      f: () => Wi
+  42338: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St,
+      f: () => Nt
     });
-    let ei = [];
+    let kt = [];
 
-    function Ri(ii) {
-      ei.push(ii)
+    function St(tt) {
+      kt.push(tt)
     }
 
-    function Wi() {
-      for (let ui = 0; ui < ei.length; ui++) try {
-        ei[ui]()
-      } catch (ii) {
-        console.error("Error in a game reset callback:", ii)
+    function Nt() {
+      for (let rt = 0; rt < kt.length; rt++) try {
+        kt[rt]()
+      } catch (tt) {
+        console.error("Error in a game reset callback:", tt)
       }
-      ei = []
+      kt = []
     }
   },
-  42471: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => di,
-      d: () => Yi,
-      f: () => Qi,
-      h: () => zi
+  42579: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Zt,
+      e: () => Kt,
+      h: () => Wt,
+      j: () => ft
     });
-    var ei = Ui(42476),
-      Ri = Ui(42478);
-    const Wi = "Plugin|SeasonPass|RewardsCredited",
-      mi = 40;
-    const li = "Plugin|CreatorPurchases";
-    var Gi = Ui(13822),
-      Ii = Ui(42484),
-      vi = Ui(4733),
-      Si = Ui(2616),
-      Pi = Ui(1771),
-      Di = Ui(42258),
-      Zi = Ui(31);
-    let Xi = null;
+    var kt = Bt(42586),
+      St = Bt(42590);
+    const Nt = "Plugin|SeasonPass|RewardsCredited",
+      gt = 40;
+    const Lt = "Plugin|CreatorPurchases";
+    var Yt = Bt(13688),
+      Dt = Bt(42593),
+      dt = Bt(4617),
+      xt = Bt(2571),
+      nt = Bt(1759),
+      Ut = Bt(42338),
+      Mt = Bt(19);
+    let it = null;
 
-    function Qi(ii) {
-      Xi = ii
+    function Wt(tt) {
+      it = tt
     }
 
-    function zi() {
-      const ii = Xi;
-      return Xi = null, ii
+    function ft() {
+      const tt = it;
+      return it = null, tt
     }
 
-    function Yi(ii) {
-      return "refetchCode" === ii || ii === ei.e || ii === ei.d || "devDownloadJson" === ii || ii.startsWith("Plugin")
+    function Kt(tt) {
+      return "refetchCode" === tt || tt === kt.f || tt === kt.b || "devDownloadJson" === tt || tt.startsWith("Plugin")
     }
 
-    function di(ii, ui) {
-      if ("refetchCode" !== ii)
-        if (ii !== ei.e)
-          if (ii !== ei.d)
-            if ("Plugin|WorldBuilder|WorldLinked" !== ii)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== ii)
-                if (ii !== Ri.f && ii !== Ri.g && ii !== Ri.c)
-                  if (ii !== Ii.g)
-                    if (ii !== Wi) {
-                      if (ii === li) {
-                        if (null === (0, Pi.b)().websocketUrl) return;
-                        let ei = !1;
-                        return (0, Di.c)((() => {
-                          ei = !0
-                        })), void Promise.all([Ui.e(103), Ui.e(102), Ui.e(104), Ui.e(100), Ui.e(176)]).then((() => Ui(55125))).then((ii => {
+    function Zt(tt, rt) {
+      if ("refetchCode" !== tt)
+        if (tt !== kt.f)
+          if (tt !== kt.b)
+            if ("Plugin|WorldBuilder|WorldLinked" !== tt)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== tt)
+                if (tt !== St.f && tt !== St.i && tt !== St.c)
+                  if (tt !== Dt.f)
+                    if (tt !== Nt) {
+                      if (tt === Lt) {
+                        if (null === (0, nt.b)().websocketUrl) return;
+                        let kt = !1;
+                        return (0, Ut.b)((() => {
+                          kt = !0
+                        })), void Promise.all([Bt.e(103), Bt.e(102), Bt.e(104), Bt.e(100), Bt.e(176)]).then((() => Bt(54987))).then((tt => {
                           let {
-                            onCreatorPurchaseGameMessage: Ui
-                          } = ii;
-                          ei || Ui(ui)
-                        })).catch((Ui => {
-                          console.error(`Game message ${ii} failed`, Ui);
-                          const Ri = ui;
-                          ei || "prompt" !== Ri.cpMsg || Si.gameBridge.send("answerCreatorPurchase", {
-                            Lv: Ri.cpPromptId,
+                            onCreatorPurchaseGameMessage: Bt
+                          } = tt;
+                          kt || Bt(rt)
+                        })).catch((Bt => {
+                          console.error(`Game message ${tt} failed`, Bt);
+                          const St = rt;
+                          kt || "prompt" !== St.cpMsg || xt.gameBridge.send("answerCreatorPurchase", {
+                            Dx: St.cpPromptId,
                             accepted: !1,
-                            Cv: 0
+                            nx: 0
                           })
                         }))
                       }
-                      if (ii !== Gi.i) Promise.all([Ui.e(155), Ui.e(152), Ui.e(150)]).then((() => Ui(55129))).then((Ui => {
+                      if (tt !== Yt.k) Promise.all([Bt.e(155), Bt.e(152), Bt.e(150)]).then((() => Bt(54996))).then((Bt => {
                         let {
-                          runClientGameMessage: ei
-                        } = Ui;
-                        ei(ii, ui)
-                      })).catch((ui => {
-                        console.error(`Game message ${ii} failed`, ui)
+                          runClientGameMessage: kt
+                        } = Bt;
+                        kt(tt, rt)
+                      })).catch((rt => {
+                        console.error(`Game message ${tt} failed`, rt)
                       }));
                       else {
-                        const ei = (0, Gi.d)(ui);
-                        if (null === ei) return;
-                        Ui.e(264).then((() => Ui(13809))).then((ii => {
+                        const kt = (0, Yt.d)(rt);
+                        if (null === kt) return;
+                        Bt.e(264).then((() => Bt(13677))).then((tt => {
                           let {
-                            openRankBenefitPopup: ui
-                          } = ii;
-                          ui(ei)
-                        })).catch((ui => {
-                          console.error(`Game message ${ii} failed`, ui)
+                            openRankBenefitPopup: rt
+                          } = tt;
+                          rt(kt)
+                        })).catch((rt => {
+                          console.error(`Game message ${tt} failed`, rt)
                         }))
                       }
                     } else {
-                      const ei = function(ii) {
-                        if (!Array.isArray(ii)) return null;
-                        const ui = ii.filter((ii => "string" === typeof(null === ii || void 0 === ii ? void 0 : ii.name) && "number" === typeof(null === ii || void 0 === ii ? void 0 : ii.amount))).slice(0, mi).map((ii => {
+                      const kt = function(tt) {
+                        if (!Array.isArray(tt)) return null;
+                        const rt = tt.filter((tt => "string" === typeof(null === tt || void 0 === tt ? void 0 : tt.name) && "number" === typeof(null === tt || void 0 === tt ? void 0 : tt.amount))).slice(0, gt).map((tt => {
                           let {
-                            name: ui,
-                            amount: Ui
-                          } = ii;
+                            name: rt,
+                            amount: Bt
+                          } = tt;
                           return {
-                            name: ui,
-                            amount: Ui
+                            name: rt,
+                            amount: Bt
                           }
                         }));
-                        return ui.length > 0 ? ui : null
-                      }(ui);
-                      if (null === ei) return;
-                      Ui.e(367).then((() => Ui(55121))).then((ii => {
+                        return rt.length > 0 ? rt : null
+                      }(rt);
+                      if (null === kt) return;
+                      Bt.e(367).then((() => Bt(54983))).then((tt => {
                         let {
-                          openSeasonPassRewardsCreditedPopup: ui
-                        } = ii;
-                        ui(ei)
-                      })).catch((ui => {
-                        console.error(`Game message ${ii} failed`, ui)
+                          openSeasonPassRewardsCreditedPopup: rt
+                        } = tt;
+                        rt(kt)
+                      })).catch((rt => {
+                        console.error(`Game message ${tt} failed`, rt)
                       }))
                     }
-      else(0, vi.d)() && Promise.all([Ui.e(315), Ui.e(309), Ui.e(293)]).then((() => Ui(44385))).then((ii => {
+      else(0, dt.b)() && Promise.all([Bt.e(315), Bt.e(309), Bt.e(293)]).then((() => Bt(44427))).then((tt => {
         let {
-          achievementClientState: Ui
-        } = ii;
-        Ui.applyServerMessage(ui)
-      })).catch((ii => {
-        console.error("Achievements message failed", ii)
+          achievementClientState: Bt
+        } = tt;
+        Bt.applyServerMessage(rt)
+      })).catch((tt => {
+        console.error("Achievements message failed", tt)
       }));
-      else Ui.e(366).then((() => Ui(55113))).then((Ui => {
+      else Bt.e(366).then((() => Bt(54974))).then((Bt => {
         let {
-          handleLobbyPromoMessage: ei
-        } = Ui;
-        ei(ii, ui)
-      })).catch((ui => {
-        console.error(`Game message ${ii} failed`, ui)
+          handleLobbyPromoMessage: kt
+        } = Bt;
+        kt(tt, rt)
+      })).catch((rt => {
+        console.error(`Game message ${tt} failed`, rt)
       }));
-      else Zi.h.dS("showPetUi", ui);
-      else Zi.h.dS("WorldLinkedSchematic", ui);
-      else Zi.h.dS("codeBlockRun", ui);
-      else Zi.h.dS("worldCodeCallbackActivity", ui);
-      else Zi.h.dS("refetchCode")
+      else Mt.g.Fx("showPetUi", rt);
+      else Mt.g.Fx("WorldLinkedSchematic", rt);
+      else Mt.g.Fx("codeBlockRun", rt);
+      else Mt.g.Fx("worldCodeCallbackActivity", rt);
+      else Mt.g.Fx("refetchCode")
     }
   },
-  42478: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      f: () => Ri,
-      g: () => Wi,
-      j: () => li,
-      m: () => Gi
+  42590: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => gt,
+      f: () => St,
+      i: () => Nt,
+      k: () => Lt,
+      o: () => Yt
     });
-    var ei = Ui(780);
-    const Ri = "Plugin|LobbyPromo|Offer",
-      Wi = "Plugin|LobbyPromo|Open",
-      mi = "Plugin|LobbyPromo|Close",
-      li = "lobbyPromoShown";
+    var kt = Bt(799);
+    const St = "Plugin|LobbyPromo|Offer",
+      Nt = "Plugin|LobbyPromo|Open",
+      gt = "Plugin|LobbyPromo|Close",
+      Lt = "lobbyPromoShown";
 
-    function Gi(ii) {
-      if (null === ii || "object" !== typeof ii) return null;
-      const ui = ii.pack;
-      return (0, ei.G)(ui) ? {
-        pack: ui
+    function Yt(tt) {
+      if (null === tt || "object" !== typeof tt) return null;
+      const rt = tt.pack;
+      return (0, kt.C)(rt) ? {
+        pack: rt
       } : null
     }
   },
-  42484: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      g: () => ei,
-      k: () => li
+  42593: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => St,
+      f: () => kt,
+      h: () => Lt
     });
-    const ei = "Plugin|Achievements",
-      Ri = 8,
-      Wi = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const kt = "Plugin|Achievements",
+      St = 8,
+      Nt = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function mi(ii) {
-      return "object" === typeof ii && null !== ii && !Array.isArray(ii)
+    function gt(tt) {
+      return "object" === typeof tt && null !== tt && !Array.isArray(tt)
     }
 
-    function li(ii) {
-      return mi(ii) && Wi.includes(ii.achKind) ? ii : (console.warn("Ignored a malformed achievements message"), null)
+    function Lt(tt) {
+      return gt(tt) && Nt.includes(tt.achKind) ? tt : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  13822: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Gi,
-      g: () => mi,
-      i: () => ei
+  13688: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Yt,
+      h: () => gt,
+      k: () => kt
     });
-    const ei = "Plugin|RankBenefits|Popup",
-      Ri = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      Wi = 32,
-      mi = 4e3,
-      li = 200;
+    const kt = "Plugin|RankBenefits|Popup",
+      St = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      Nt = 32,
+      gt = 4e3,
+      Lt = 200;
 
-    function Gi(ii) {
-      if ("object" !== typeof ii || null === ii) return null;
+    function Yt(tt) {
+      if ("object" !== typeof tt || null === tt) return null;
       const {
-        benefit: ui,
-        titleKey: Ui,
-        textKey: ei,
-        params: mi,
-        lapsed: Gi,
-        textKeyNoPurchase: Ii,
-        details: vi,
-        noteKey: Si,
-        onlyWhereSold: Pi,
-        limitLine: Di
-      } = ii;
-      if (Zi = ui, !Ri.includes(Zi) || "string" !== typeof Ui || "string" !== typeof ei || "boolean" !== typeof Gi) return null;
-      var Zi;
-      const Xi = {};
-      if ("object" === typeof mi && null !== mi)
-        for (const [Ri, Wi] of Object.entries(mi)) "string" !== typeof Wi && "number" !== typeof Wi || (Xi[Ri] = Wi);
-      const Qi = Array.isArray(vi) ? vi.filter((ii => "string" === typeof ii)).slice(0, Wi) : [];
+        benefit: rt,
+        titleKey: Bt,
+        textKey: kt,
+        params: gt,
+        lapsed: Yt,
+        textKeyNoPurchase: Dt,
+        details: dt,
+        noteKey: xt,
+        onlyWhereSold: nt,
+        limitLine: Ut
+      } = tt;
+      if (Mt = rt, !St.includes(Mt) || "string" !== typeof Bt || "string" !== typeof kt || "boolean" !== typeof Yt) return null;
+      var Mt;
+      const it = {};
+      if ("object" === typeof gt && null !== gt)
+        for (const [St, Nt] of Object.entries(gt)) "string" !== typeof Nt && "number" !== typeof Nt || (it[St] = Nt);
+      const Wt = Array.isArray(dt) ? dt.filter((tt => "string" === typeof tt)).slice(0, Nt) : [];
       return {
-        benefit: ui,
-        titleKey: Ui,
-        textKey: ei,
-        params: Xi,
-        lapsed: Gi,
-        ..."string" === typeof Ii ? {
-          textKeyNoPurchase: Ii
+        benefit: rt,
+        titleKey: Bt,
+        textKey: kt,
+        params: it,
+        lapsed: Yt,
+        ..."string" === typeof Dt ? {
+          textKeyNoPurchase: Dt
         } : {},
-        ...Qi.length > 0 ? {
-          details: Qi
+        ...Wt.length > 0 ? {
+          details: Wt
         } : {},
-        ..."string" === typeof Si ? {
-          noteKey: Si
+        ..."string" === typeof xt ? {
+          noteKey: xt
         } : {},
-        ...!0 === Pi ? {
-          onlyWhereSold: Pi
+        ...!0 === nt ? {
+          onlyWhereSold: nt
         } : {},
-        ..."string" === typeof Di && "" !== Di ? {
-          limitLine: Di.slice(0, li)
+        ..."string" === typeof Ut && "" !== Ut ? {
+          limitLine: Ut.slice(0, Lt)
         } : {}
       }
     }
   },
-  42476: (ii, ui, Ui) => {
-    function ei(ii) {
-      return "error" === ii || "notStarted" === ii
+  42586: (tt, rt, Bt) => {
+    function kt(tt) {
+      return "error" === tt || "notStarted" === tt
     }
-    Ui.d(ui, {
-      d: () => Gi,
-      e: () => li,
-      i: () => Wi,
-      m: () => mi,
-      q: () => ei,
-      r: () => Ri
+    Bt.d(rt, {
+      b: () => Yt,
+      f: () => Lt,
+      j: () => Nt,
+      k: () => gt,
+      m: () => kt,
+      q: () => St
     });
-    const Ri = {
+    const St = {
         logs: "worldCodeLogsInChat",
         errors: "worldCodeErrorsInChat"
       },
-      Wi = "init";
-    const mi = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      li = "worldCodeCallbackActivity",
-      Gi = "codeBlockRun"
+      Nt = "init";
+    const gt = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      Lt = "worldCodeCallbackActivity",
+      Yt = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

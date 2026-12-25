@@ -1,57 +1,57 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  44195: (ii, ui, Ui) => {
-    function ei(ii) {
-      return "string" === typeof ii ? ii : ii.key
+  44268: (tt, rt, Bt) => {
+    function kt(tt) {
+      return "string" === typeof tt ? tt : tt.key
     }
-    Ui.d(ui, {
-      d: () => Ri,
-      e: () => ei
+    Bt.d(rt, {
+      b: () => St,
+      f: () => kt
     });
-    class Ri {
-      constructor(ii, ui) {
-        this.layout = ui, this.layers = new Map;
-        const Ui = ii.split("\n"),
-          ei = ui.imagesPerAtlas.reduce(((ii, ui) => ii + ui), 0);
-        Ui.length === ei && ui.blockAtlasUrls.length === ui.imagesPerAtlas.length ? Ui.forEach(((ii, ui) => {
-          this.layers.set(ii, ui)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${Ui.length} texture names for the built atlas's ${ei} layers`)
+    class St {
+      constructor(tt, rt) {
+        this.layout = rt, this.layers = new Map;
+        const Bt = tt.split("\n"),
+          kt = rt.imagesPerAtlas.reduce(((tt, rt) => tt + rt), 0);
+        Bt.length === kt && rt.blockAtlasUrls.length === rt.imagesPerAtlas.length ? Bt.forEach(((tt, rt) => {
+          this.layers.set(tt, rt)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${Bt.length} texture names for the built atlas's ${kt} layers`)
       }
-      cell(ii, ui) {
-        const Ui = this.layers.get(ii);
-        if (void 0 === Ui) return null;
+      cell(tt, rt) {
+        const Bt = this.layers.get(tt);
+        if (void 0 === Bt) return null;
         const {
-          blockAtlasUrls: ei,
-          imagesPerAtlas: Ri,
-          blockAtlasWidth: Wi
+          blockAtlasUrls: kt,
+          imagesPerAtlas: St,
+          blockAtlasWidth: Nt
         } = this.layout;
-        let mi = 0,
-          li = Ui;
-        for (; li >= Ri[mi];) li -= Ri[mi], mi++;
+        let gt = 0,
+          Lt = Bt;
+        for (; Lt >= St[gt];) Lt -= St[gt], gt++;
         return {
-          key: `atlas:${Ui}`,
-          sheetUrl: ei[mi],
-          top: li * Wi,
-          size: Wi,
-          fileUrl: ui
+          key: `atlas:${Bt}`,
+          sheetUrl: kt[gt],
+          top: Lt * Nt,
+          size: Nt,
+          fileUrl: rt
         }
       }
     }
   },
-  44204: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Zi,
-      i: () => Di,
-      l: () => vi,
-      m: () => Si,
-      o: () => Gi,
-      p: () => Ii,
-      s: () => li
+  44270: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Mt,
+      e: () => Ut,
+      f: () => dt,
+      j: () => xt,
+      k: () => Yt,
+      l: () => Dt,
+      m: () => Lt
     });
-    var ei = Ui(1653),
-      Ri = Ui(31);
-    const Wi = {
+    var kt = Bt(1652),
+      St = Bt(19);
+    const Nt = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -64,352 +64,352 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function mi() {
-      return (0, ei.q)("frame")
+    function gt() {
+      return (0, kt.p)("frame")
     }
 
-    function li(ii, ui) {
-      if (!mi()) return ui();
-      const Ui = performance.now();
+    function Lt(tt, rt) {
+      if (!gt()) return rt();
+      const Bt = performance.now();
       try {
-        return ui()
+        return rt()
       } finally {
-        const ui = performance.now() - Ui;
-        Wi[ii] += ui, Wi.maxMs = Math.max(Wi.maxMs, ui)
+        const rt = performance.now() - Bt;
+        Nt[tt] += rt, Nt.maxMs = Math.max(Nt.maxMs, rt)
       }
     }
 
-    function Gi(ii) {
-      mi() && (ii ? Wi.modelPageDraws++ : Wi.pageDraws++)
+    function Yt(tt) {
+      gt() && (tt ? Nt.modelPageDraws++ : Nt.pageDraws++)
     }
 
-    function Ii() {
-      mi() && Wi.workerDraws++
+    function Dt() {
+      gt() && Nt.workerDraws++
     }
 
-    function vi() {
-      mi() && Wi.workerAskedMs < 0 && (Wi.workerAskedMs = performance.now())
+    function dt() {
+      gt() && Nt.workerAskedMs < 0 && (Nt.workerAskedMs = performance.now())
     }
 
-    function Si() {
-      mi() && Wi.workerStartedMs < 0 && (Wi.workerStartedMs = performance.now())
+    function xt() {
+      gt() && Nt.workerStartedMs < 0 && (Nt.workerStartedMs = performance.now())
     }
-    let Pi = null;
+    let nt = null;
 
-    function Di() {
-      return Pi
+    function Ut() {
+      return nt
     }
 
-    function Zi() {
+    function Mt() {
       return {
-        ...Wi
+        ...Nt
       }
     }
-    Ri.h.subscribe("gameJoined", (() => {
-      mi() && (Wi.maxMs = 0, Pi = {
-        atJoin: Zi(),
+    St.g.subscribe("gameJoined", (() => {
+      gt() && (Nt.maxMs = 0, nt = {
+        atJoin: Mt(),
         joinedMs: performance.now()
       })
     }))
   },
-  44188: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => xi,
-      g: () => ai,
-      i: () => ni,
-      l: () => Fi,
-      m: () => ri,
-      p: () => ki,
-      t: () => Vi
+  44262: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => qt,
+      i: () => zt,
+      j: () => mt,
+      n: () => At,
+      o: () => Pt,
+      s: () => ct,
+      w: () => yt
     });
-    var ei = Ui(812),
-      Ri = Ui(121);
-    const Wi = new(Ui(41611).b)(new URL(Ui.p + Ui.u(2), Ui.b), {
+    var kt = Bt(831),
+      St = Bt(112);
+    const Nt = new(Bt(41667).e)(new URL(Bt.p + Bt.u(2), Bt.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var mi = Ui(1129),
-      li = Ui(3047),
-      Gi = Ui(44195),
-      Ii = Ui(44204);
-    const vi = 1e4,
-      Si = 3e4,
-      Pi = 2e3,
-      Di = 1e4;
-    let Zi = null,
-      Xi = null,
-      Qi = null,
-      zi = 0,
-      Yi = !1,
-      di = 0;
-    const si = new Map;
-    let Oi = null;
-    const ti = new Map,
-      Ti = new Map,
-      qi = new Map,
-      gi = new Map;
+    var gt = Bt(1110),
+      Lt = Bt(3001),
+      Yt = Bt(44268),
+      Dt = Bt(44270);
+    const dt = 1e4,
+      xt = 3e4,
+      nt = 2e3,
+      Ut = 1e4;
+    let Mt = null,
+      it = null,
+      Wt = null,
+      ft = 0,
+      Kt = !1,
+      Zt = 0;
+    const Xt = new Map;
+    let Qt = null;
+    const wt = new Map,
+      ht = new Map,
+      Ot = new Map,
+      jt = new Map;
 
-    function ri(ii) {
-      const ui = new Promise(((ui, Ui) => {
-        const ei = new Image;
-        ei.crossOrigin = "anonymous", ei.fetchPriority = "high", ei.onload = () => {
-          ui(ei)
-        }, ei.onerror = () => {
-          Ui(new Error(`A block icon's texture did not load: ${ii.slice(0,100)}`))
-        }, ei.src = ii
+    function Pt(tt) {
+      const rt = new Promise(((rt, Bt) => {
+        const kt = new Image;
+        kt.crossOrigin = "anonymous", kt.fetchPriority = "high", kt.onload = () => {
+          rt(kt)
+        }, kt.onerror = () => {
+          Bt(new Error(`A block icon's texture did not load: ${tt.slice(0,100)}`))
+        }, kt.src = tt
       }));
-      return (0, li.h)(ui)
+      return (0, Lt.g)(rt)
     }
 
-    function ki(ii) {
-      let ui = gi.get(ii);
-      if (void 0 === ui) {
-        ui = (0, mi.n)(ri(ii), Di, "the block atlas sheet timed out"), gi.set(ii, ui);
-        const Ui = () => {
-          gi.delete(ii)
+    function ct(tt) {
+      let rt = jt.get(tt);
+      if (void 0 === rt) {
+        rt = (0, gt.i)(Pt(tt), Ut, "the block atlas sheet timed out"), jt.set(tt, rt);
+        const Bt = () => {
+          jt.delete(tt)
         };
-        ui.then(Ui, Ui)
+        rt.then(Bt, Bt)
       }
-      return ui
+      return rt
     }
 
-    function ji(ii) {
-      var ui, Ui;
-      Yi || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${ii}`), Yi = !0, null === (ui = Zi) || void 0 === ui || ui.terminate(), Zi = null, Xi = null, ti.clear(), qi.clear(), Ti.clear();
-      for (const ei of si.values()) ei(null);
-      si.clear(), null === (Ui = Oi) || void 0 === Ui || Ui()
+    function bt(tt) {
+      var rt, Bt;
+      Kt || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${tt}`), Kt = !0, null === (rt = Mt) || void 0 === rt || rt.terminate(), Mt = null, it = null, wt.clear(), Ot.clear(), ht.clear();
+      for (const kt of Xt.values()) kt(null);
+      Xt.clear(), null === (Bt = Qt) || void 0 === Bt || Bt()
     }
 
-    function ni() {
-      return null !== Xi
+    function mt() {
+      return null !== it
     }
 
-    function Vi() {
-      return (0, Ii.l)(), Qi ??= async function() {
+    function yt() {
+      return (0, Dt.f)(), Wt ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === ei.c.ios_icon_worker_v1 && (0, Ri.isWebKit)()) return;
+        if ("page" === kt.d.ios_icon_worker_v1 && (0, St.isWebKit)()) return;
         try {
-          Zi = await async function() {
-            return await Wi.ready(), Wi.start()
+          Mt = await async function() {
+            return await Nt.ready(), Nt.start()
           }()
-        } catch (li) {
-          return void ji(`did not start (${String(li)})`)
+        } catch (Lt) {
+          return void bt(`did not start (${String(Lt)})`)
         }
-        let ii = () => {};
-        const ui = new Promise((ui => {
-          ii = ui
+        let tt = () => {};
+        const rt = new Promise((rt => {
+          tt = rt
         }));
-        Zi.onmessage = ui => {
+        Mt.onmessage = rt => {
           let {
-            data: Ui
-          } = ui;
-          if ("started" === Ui.type) Xi = Zi, (0, Ii.m)(), ii();
-          else if ("failed" === Ui.type) ji(`failed a draw (${Ui.message})`);
+            data: Bt
+          } = rt;
+          if ("started" === Bt.type) it = Mt, (0, Dt.j)(), tt();
+          else if ("failed" === Bt.type) bt(`failed a draw (${Bt.message})`);
           else {
-            var ei;
-            const ii = si.get(Ui.id);
-            ii && ("drawn" === Ui.type && (0, Ii.p)(), ii(Ui), si.delete(Ui.id)), null === (ei = Oi) || void 0 === ei || ei()
+            var kt;
+            const tt = Xt.get(Bt.id);
+            tt && ("drawn" === Bt.type && (0, Dt.l)(), tt(Bt), Xt.delete(Bt.id)), null === (kt = Qt) || void 0 === kt || kt()
           }
-        }, Zi.onerror = ui => {
-          ui.preventDefault(), ji(`stopped (${ui.message||"its script did not load or run"})`), ii()
+        }, Mt.onerror = rt => {
+          rt.preventDefault(), bt(`stopped (${rt.message||"its script did not load or run"})`), tt()
         };
-        const Ui = `did not start in ${Si/1e3} s`;
-        await (0, mi.n)(ui, Si, Ui).catch((() => {
-          ji(Ui)
+        const Bt = `did not start in ${xt/1e3} s`;
+        await (0, gt.i)(rt, xt, Bt).catch((() => {
+          bt(Bt)
         }))
-      }(), Qi
+      }(), Wt
     }
 
-    function Hi() {
-      if (null !== Oi || 0 === si.size) return;
-      const ii = new Promise((ii => {
-          Oi = ii
+    function Ft() {
+      if (null !== Qt || 0 === Xt.size) return;
+      const tt = new Promise((tt => {
+          Qt = tt
         })),
-        ui = `did not answer in ${vi/1e3} s`;
-      (0, mi.n)(ii, vi, ui).then((() => {
-        Oi = null, Hi()
+        rt = `did not answer in ${dt/1e3} s`;
+      (0, gt.i)(tt, dt, rt).then((() => {
+        Qt = null, Ft()
       }), (() => {
-        Oi = null, ji(ui)
+        Qt = null, bt(rt)
       }))
     }
 
-    function Ei(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      ii.postMessage(ui, Ui)
+    function pt(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      tt.postMessage(rt, Bt)
     }
 
-    function fi(ii, ui, Ui) {
-      let ei = ii.get(ui);
-      return void 0 === ei && (ei = Ui(), ei.catch((() => {
-        ii.get(ui) === ei && ii.delete(ui)
-      })), ii.set(ui, ei)), ei
+    function st(tt, rt, Bt) {
+      let kt = tt.get(rt);
+      return void 0 === kt && (kt = Bt(), kt.catch((() => {
+        tt.get(rt) === kt && tt.delete(rt)
+      })), tt.set(rt, kt)), kt
     }
-    async function Ni(ii, ui, Ui) {
+    async function Ct(tt, rt, Bt) {
       try {
-        const ei = await createImageBitmap(ui);
-        Ei(ii, Ui(ei), [ei])
-      } catch (ei) {
-        ji(`could not take an image (${String(ei)})`)
+        const kt = await createImageBitmap(rt);
+        pt(tt, Bt(kt), [kt])
+      } catch (kt) {
+        bt(`could not take an image (${String(kt)})`)
       }
     }
 
-    function yi(ii, ui) {
-      const Ui = (0, Gi.e)(ui);
-      return fi(ti, Ui, (async () => {
-        if ("string" !== typeof ui) try {
+    function Vt(tt, rt) {
+      const Bt = (0, Yt.f)(rt);
+      return st(wt, Bt, (async () => {
+        if ("string" !== typeof rt) try {
           return void await
-          function(ii, ui) {
+          function(tt, rt) {
             let {
-              sheetUrl: Ui,
-              key: ei,
-              top: Ri,
-              size: Wi
-            } = ui, mi = qi.get(Ui);
-            if (void 0 === mi) {
-              const ui = [];
-              mi = {
-                cells: ui,
-                sent: Ki(ii, Ui, ui)
-              }, qi.set(Ui, mi)
+              sheetUrl: Bt,
+              key: kt,
+              top: St,
+              size: Nt
+            } = rt, gt = Ot.get(Bt);
+            if (void 0 === gt) {
+              const rt = [];
+              gt = {
+                cells: rt,
+                sent: Tt(tt, Bt, rt)
+              }, Ot.set(Bt, gt)
             }
-            return mi.cells.push({
-              key: ei,
-              top: Ri,
-              size: Wi
-            }), mi.sent
-          }(ii, ui)
+            return gt.cells.push({
+              key: kt,
+              top: St,
+              size: Nt
+            }), gt.sent
+          }(tt, rt)
         } catch {}
-        const ei = await ri("string" === typeof ui ? ui : ui.fileUrl);
-        await Ni(ii, ei, (ii => ({
+        const kt = await Pt("string" === typeof rt ? rt : rt.fileUrl);
+        await Ct(tt, kt, (tt => ({
           type: "texture",
-          key: Ui,
-          bitmap: ii
+          key: Bt,
+          bitmap: tt
         })))
       }))
     }
-    async function Ki(ii, ui, Ui) {
+    async function Tt(tt, rt, Bt) {
       try {
-        const ei = await createImageBitmap(await ki(ui));
-        Ei(ii, {
+        const kt = await createImageBitmap(await ct(rt));
+        pt(tt, {
           type: "sheet",
-          bitmap: ei,
-          cells: Ui
-        }, [ei])
+          bitmap: kt,
+          cells: Bt
+        }, [kt])
       } finally {
-        qi.delete(ui)
+        Ot.delete(rt)
       }
     }
-    async function ci(ii, ui) {
-      Vi();
-      const Ui = Xi;
-      if (null === Ui) return null;
-      if (await ii(Ui), Xi !== Ui) return null;
-      const ei = await oi(Ui, ui);
-      return "drawn" === (null === ei || void 0 === ei ? void 0 : ei.type) ? ei.url : null
+    async function ut(tt, rt) {
+      yt();
+      const Bt = it;
+      if (null === Bt) return null;
+      if (await tt(Bt), it !== Bt) return null;
+      const kt = await Jt(Bt, rt);
+      return "drawn" === (null === kt || void 0 === kt ? void 0 : kt.type) ? kt.url : null
     }
 
-    function oi(ii, ui, Ui) {
-      const ei = ++di;
-      return new Promise((Ri => {
-        si.set(ei, Ri), Ei(ii, ui(ei), Ui), Hi()
+    function Jt(tt, rt, Bt) {
+      const kt = ++Zt;
+      return new Promise((St => {
+        Xt.set(kt, St), pt(tt, rt(kt), Bt), Ft()
       }))
     }
-    async function Fi(ii, ui, Ui) {
-      const ei = Vi();
-      if (Yi) return "no_worker";
-      if (zi > 0) return "late";
-      let Ri = !1;
-      const Wi = (async () => {
-        var Wi;
-        if (null === Xi && await ei, null === Xi || Ri) return "no_worker";
-        const mi = ii.slice(),
-          li = await oi(Xi, (ii => ({
+    async function At(tt, rt, Bt) {
+      const kt = yt();
+      if (Kt) return "no_worker";
+      if (ft > 0) return "late";
+      let St = !1;
+      const Nt = (async () => {
+        var Nt;
+        if (null === it && await kt, null === it || St) return "no_worker";
+        const gt = tt.slice(),
+          Lt = await Jt(it, (tt => ({
             type: "levels",
-            id: ii,
-            png: mi,
-            flipY: ui,
-            bleed: Ui
-          })), [mi.buffer]);
-        return "levels" !== (null === li || void 0 === li ? void 0 : li.type) ? "no_worker" : null !== (Wi = li.image) && void 0 !== Wi ? Wi : "unread"
+            id: tt,
+            png: gt,
+            flipY: rt,
+            bleed: Bt
+          })), [gt.buffer]);
+        return "levels" !== (null === Lt || void 0 === Lt ? void 0 : Lt.type) ? "no_worker" : null !== (Nt = Lt.image) && void 0 !== Nt ? Nt : "unread"
       })();
       try {
-        return await (0, mi.n)(Wi, Pi, `no levels in ${Pi/1e3} s`)
-      } catch (li) {
-        if (!(li instanceof mi.f)) throw li;
-        Ri = !0, zi++;
-        const ii = () => {
-          zi--
+        return await (0, gt.i)(Nt, nt, `no levels in ${nt/1e3} s`)
+      } catch (Lt) {
+        if (!(Lt instanceof gt.f)) throw Lt;
+        St = !0, ft++;
+        const tt = () => {
+          ft--
         };
-        return Wi.then(ii, ii), "late"
+        return Nt.then(tt, tt), "late"
       }
     }
 
-    function xi(ii, ui, Ui) {
-      return ci((ui => Promise.all([ii.top, ii.left, ii.right].map((ii => yi(ui, ii))))), (ei => {
+    function qt(tt, rt, Bt) {
+      return ut((rt => Promise.all([tt.top, tt.left, tt.right].map((tt => Vt(rt, tt))))), (kt => {
         const {
-          top: Ri,
-          left: Wi,
-          right: mi,
-          itemType: li
-        } = ii;
+          top: St,
+          left: Nt,
+          right: gt,
+          itemType: Lt
+        } = tt;
         return {
           type: "draw",
-          id: ei,
-          top: (0, Gi.e)(Ri),
-          left: (0, Gi.e)(Wi),
-          right: (0, Gi.e)(mi),
-          itemType: li,
-          size: ui,
-          outlineWidth: Ui
+          id: kt,
+          top: (0, Yt.f)(St),
+          left: (0, Yt.f)(Nt),
+          right: (0, Yt.f)(gt),
+          itemType: Lt,
+          size: rt,
+          outlineWidth: Bt
         }
       }))
     }
 
-    function ai(ii, ui, Ui, ei) {
-      return ci((Ui => function(ii, ui, Ui) {
-        return fi(Ti, ui, (async () => {
+    function zt(tt, rt, Bt, kt) {
+      return ut((Bt => function(tt, rt, Bt) {
+        return st(ht, rt, (async () => {
           const {
-            texture: ei,
-            ...Ri
-          } = await Ui();
-          await Ni(ii, await ri(ei), (ii => ({
+            texture: kt,
+            ...St
+          } = await Bt();
+          await Ct(tt, await Pt(kt), (tt => ({
             type: "model",
-            name: ui,
-            bitmap: ii,
-            geometry: Ri
+            name: rt,
+            bitmap: tt,
+            geometry: St
           })))
         }))
-      }(Ui, ii, ui)), (ui => ({
+      }(Bt, tt, rt)), (rt => ({
         type: "drawModel",
-        id: ui,
-        name: ii,
-        size: Ui,
-        outlineWidth: ei
+        id: rt,
+        name: tt,
+        size: Bt,
+        outlineWidth: kt
       })))
     }
   },
-  41611: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  41667: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => St
     });
-    const ei = {
-      wait: function(ii) {
-        return new Promise((ui => {
-          setTimeout(ui, ii)
+    const kt = {
+      wait: function(tt) {
+        return new Promise((rt => {
+          setTimeout(rt, tt)
         }))
       },
       stallMs: 2e4
     };
-    class Ri {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ei;
-        this.url = ii, this.options = ui, this.timing = Ui, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ii
+    class St {
+      constructor(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kt;
+        this.url = tt, this.options = rt, this.timing = Bt, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = tt
       }
       ready() {
         if (null === this.fetched) {
-          const ii = new AbortController;
-          this.fetchAbort = ii, this.fetched = this.fetchWithRetries(ii.signal).then((ui => (this.fetchAbort === ii && (this.fetchAbort = null), ui)))
+          const tt = new AbortController;
+          this.fetchAbort = tt, this.fetched = this.fetchWithRetries(tt.signal).then((rt => (this.fetchAbort === tt && (this.fetchAbort = null), rt)))
         }
         return this.fetched
       }
@@ -425,51 +425,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ii) {
-        for (let ui = 0;; ui++) {
-          const Ui = new URL(this.url);
-          if (ui > 0 && Ui.searchParams.set("cache-bust", `${Date.now()}-${ui}`), await this.fetchWhole(Ui, ii)) return this.scriptUrl = Ui, !0;
-          if (ui >= 3 || ii.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** ui), ii.aborted) return !1
+      async fetchWithRetries(tt) {
+        for (let rt = 0;; rt++) {
+          const Bt = new URL(this.url);
+          if (rt > 0 && Bt.searchParams.set("cache-bust", `${Date.now()}-${rt}`), await this.fetchWhole(Bt, tt)) return this.scriptUrl = Bt, !0;
+          if (rt >= 3 || tt.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** rt), tt.aborted) return !1
         }
       }
-      async fetchWhole(ii, ui) {
-        const Ui = new AbortController;
-        let ei;
-        const Ri = () => {
-            clearTimeout(ei), ei = setTimeout((() => {
-              Ui.abort()
+      async fetchWhole(tt, rt) {
+        const Bt = new AbortController;
+        let kt;
+        const St = () => {
+            clearTimeout(kt), kt = setTimeout((() => {
+              Bt.abort()
             }), this.timing.stallMs)
           },
-          Wi = () => {
-            Ui.abort()
+          Nt = () => {
+            Bt.abort()
           };
-        ui.addEventListener("abort", Wi, {
+        rt.addEventListener("abort", Nt, {
           once: !0
-        }), Ri();
+        }), St();
         try {
-          var mi;
-          const ui = await fetch(ii, {
-            signal: Ui.signal
+          var gt;
+          const rt = await fetch(tt, {
+            signal: Bt.signal
           });
-          if (!ui.ok) return !1;
-          const ei = null === (mi = ui.body) || void 0 === mi ? void 0 : mi.getReader();
-          if (!ei) return !1;
+          if (!rt.ok) return !1;
+          const kt = null === (gt = rt.body) || void 0 === gt ? void 0 : gt.getReader();
+          if (!kt) return !1;
           for (;;) {
             const {
-              done: ii
-            } = await ei.read();
-            if (ii) return !0;
-            Ri()
+              done: tt
+            } = await kt.read();
+            if (tt) return !0;
+            St()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(ei), ui.removeEventListener("abort", Wi)
+          clearTimeout(kt), rt.removeEventListener("abort", Nt)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

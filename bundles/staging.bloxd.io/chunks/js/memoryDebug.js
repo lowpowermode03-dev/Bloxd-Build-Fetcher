@@ -1,167 +1,167 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  7998: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      startMemoryDebug: () => Ti
+  7974: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      startMemoryDebug: () => ht
     });
-    var ei = Ui(3390),
-      Ri = Ui(1653);
-    const Wi = 6e4,
-      mi = 5,
-      li = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const Gi = 900,
-      Ii = 30;
-    const vi = 2e3,
-      Si = 20,
-      Pi = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class Di {
-      constructor(ii) {
-        this.startMs = ii, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var kt = Bt(3299),
+      St = Bt(1652);
+    const Nt = 6e4,
+      gt = 5,
+      Lt = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const Yt = 900,
+      Dt = 30;
+    const dt = 2e3,
+      xt = 20,
+      nt = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class Ut {
+      constructor(tt) {
+        this.startMs = tt, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(ii) {
+      sample(tt) {
         this.samples++;
-        for (const Ui of Pi) {
-          const ei = Zi(ii[Ui]);
-          var ui;
-          if (null !== ei) this.peak.set(Ui, Math.max(null !== (ui = this.peak.get(Ui)) && void 0 !== ui ? ui : ei, ei))
+        for (const Bt of nt) {
+          const kt = Mt(tt[Bt]);
+          var rt;
+          if (null !== kt) this.peak.set(Bt, Math.max(null !== (rt = this.peak.get(Bt)) && void 0 !== rt ? rt : kt, kt))
         }
       }
-      inGame(ii, ui) {
-        this.sample(ui), null === this.inGameMs && (this.inGameMs = ii, this.inGameFootprintMiB = Zi(ui.footprintMiB), this.inGameGpuMiB = Zi(ui.gpuMiB))
+      inGame(tt, rt) {
+        this.sample(rt), null === this.inGameMs && (this.inGameMs = tt, this.inGameFootprintMiB = Mt(rt.footprintMiB), this.inGameGpuMiB = Mt(rt.gpuMiB))
       }
-      due(ii) {
-        return null !== this.inGameMs ? ii - this.inGameMs >= 6e4 ? "settled" : null : ii - this.startMs >= 3e5 ? "unplayable" : null
+      due(tt) {
+        return null !== this.inGameMs ? tt - this.inGameMs >= 6e4 ? "settled" : null : tt - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(ii, ui) {
-        const Ui = [`join peak (${ii}): joinS=${Xi(ui-this.startMs)}`];
-        null !== this.inGameMs && Ui.push(`inGameS=${Xi(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Ui.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Ui.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Ui.push(`samples=${this.samples}`);
-        for (const ei of Pi) {
-          const ii = this.peak.get(ei);
-          void 0 !== ii && Ui.push(`${ei}=${ii}`)
+      line(tt, rt) {
+        const Bt = [`join peak (${tt}): joinS=${it(rt-this.startMs)}`];
+        null !== this.inGameMs && Bt.push(`inGameS=${it(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Bt.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Bt.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Bt.push(`samples=${this.samples}`);
+        for (const kt of nt) {
+          const tt = this.peak.get(kt);
+          void 0 !== tt && Bt.push(`${kt}=${tt}`)
         }
-        return Ui.join(" ")
+        return Bt.join(" ")
       }
     }
 
-    function Zi(ii) {
-      return "number" === typeof ii && Number.isFinite(ii) ? ii : null
+    function Mt(tt) {
+      return "number" === typeof tt && Number.isFinite(tt) ? tt : null
     }
 
-    function Xi(ii) {
-      return Math.round(ii / 100) / 10
+    function it(tt) {
+      return Math.round(tt / 100) / 10
     }
-    var Qi = Ui(22),
-      zi = Ui(1194),
-      Yi = Ui(31);
-    const di = [];
-    let si = 0,
-      Oi = null,
-      ti = 0;
+    var Wt = Bt(13),
+      ft = Bt(1178),
+      Kt = Bt(19);
+    const Zt = [];
+    let Xt = 0,
+      Qt = null,
+      wt = 0;
 
-    function Ti() {
-      (0, Ri.u)() && (0, Ri.B)(ri), gi(), setInterval(gi, Wi),
+    function ht() {
+      (0, St.q)() && (0, St.x)(Pt), jt(), setInterval(jt, Nt),
         function() {
-          let ii = Qi.c.get("gameState");
-          (0, Qi.g)(ii) && ji();
-          Yi.h.subscribe("appManagerUpdated|gameState", (ui => {
-            const Ui = function(ii, ui, Ui, ei) {
-              return ei.loading(ui) && !ei.loading(ii) ? Ui ? "restart" : "start" : Ui ? ei.inGame(ui) ? "inGame" : ei.loading(ui) ? null : "end" : null
-            }(ii, ui, null !== Oi, ki);
-            if (ii = ui, "restart" !== Ui && "end" !== Ui || ni("left"), "start" === Ui || "restart" === Ui) ji();
-            else if ("inGame" === Ui) {
-              var ei;
-              null === (ei = Oi) || void 0 === ei || ei.peak.inGame(performance.now(), qi().snapshot)
+          let tt = Wt.e.get("gameState");
+          (0, Wt.h)(tt) && bt();
+          Kt.g.subscribe("appManagerUpdated|gameState", (rt => {
+            const Bt = function(tt, rt, Bt, kt) {
+              return kt.loading(rt) && !kt.loading(tt) ? Bt ? "restart" : "start" : Bt ? kt.inGame(rt) ? "inGame" : kt.loading(rt) ? null : "end" : null
+            }(tt, rt, null !== Qt, ct);
+            if (tt = rt, "restart" !== Bt && "end" !== Bt || mt("left"), "start" === Bt || "restart" === Bt) bt();
+            else if ("inGame" === Bt) {
+              var kt;
+              null === (kt = Qt) || void 0 === kt || kt.peak.inGame(performance.now(), Ot().snapshot)
             }
           }))
         }()
     }
 
-    function qi() {
-      var ii;
+    function Ot() {
+      var tt;
       const {
-        client: ui,
-        playedS: Ui,
-        snapshot: Ri
-      } = (0, zi.t)(), Wi = null !== (ii = Ri.wasmMainMiB) && void 0 !== ii ? ii : function() {
+        client: rt,
+        playedS: Bt,
+        snapshot: St
+      } = (0, ft.w)(), Nt = null !== (tt = St.wasmMainMiB) && void 0 !== tt ? tt : function() {
         try {
-          return (0, zi.U)((0, ei.o)().buffer.byteLength)
+          return (0, ft.bb)((0, kt.q)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: ui,
-        playedS: Ui,
+        client: rt,
+        playedS: Bt,
         hidden: document.hidden,
         snapshot: {
-          ...Ri,
-          wasmMainMiB: Wi
+          ...St,
+          wasmMainMiB: Nt
         }
       }
     }
 
-    function gi() {
-      const ii = qi(),
-        ui = function(ii) {
+    function jt() {
+      const tt = Ot(),
+        rt = function(tt) {
           let {
-            client: ui,
-            playedS: Ui,
-            hidden: ei,
-            snapshot: Ri
-          } = ii;
-          const Wi = [`client=${null!==ui&&void 0!==ui?ui:"none"}`];
-          null !== Ui && Wi.push(`playedS=${Ui}`);
-          const mi = Ri.pageAgeS;
-          "number" === typeof mi && Wi.push(`pageAgeS=${mi}`), Wi.push("hidden=" + (ei ? 1 : 0));
-          for (const Ii of li) {
-            const ii = Ri[Ii];
-            "number" === typeof ii && Number.isFinite(ii) && Wi.push(`${Ii}=${ii}`)
+            client: rt,
+            playedS: Bt,
+            hidden: kt,
+            snapshot: St
+          } = tt;
+          const Nt = [`client=${null!==rt&&void 0!==rt?rt:"none"}`];
+          null !== Bt && Nt.push(`playedS=${Bt}`);
+          const gt = St.pageAgeS;
+          "number" === typeof gt && Nt.push(`pageAgeS=${gt}`), Nt.push("hidden=" + (kt ? 1 : 0));
+          for (const Dt of Lt) {
+            const tt = St[Dt];
+            "number" === typeof tt && Number.isFinite(tt) && Nt.push(`${Dt}=${tt}`)
           }
-          const Gi = Ri.recState;
-          return "string" === typeof Gi && Wi.push(`recState=${Gi}`), Wi.join(" ")
-        }(ii);
-      if (!(0, Ri.u)()) return void(0, Ri.m)("memory", ui);
-      di.push(ui);
-      const Ui = si < Ii && function(ii) {
+          const Yt = St.recState;
+          return "string" === typeof Yt && Nt.push(`recState=${Yt}`), Nt.join(" ")
+        }(tt);
+      if (!(0, St.q)()) return void(0, St.l)("memory", rt);
+      Zt.push(rt);
+      const Bt = Xt < Dt && function(tt) {
         let {
-          client: ui,
-          playedS: Ui,
-          hidden: ei,
-          snapshot: Ri
-        } = ii;
-        return "home" === ui && !0 === Ri.afterJoin && !ei && null !== Ui && Ui < Gi
-      }(ii);
-      Ui && si++, (Ui || di.length >= mi) && ri()
+          client: rt,
+          playedS: Bt,
+          hidden: kt,
+          snapshot: St
+        } = tt;
+        return "home" === rt && !0 === St.afterJoin && !kt && null !== Bt && Bt < Yt
+      }(tt);
+      Bt && Xt++, (Bt || Zt.length >= gt) && Pt()
     }
 
-    function ri() {
-      for (const ii of di.splice(0))(0, Ri.m)("memory", ii)
+    function Pt() {
+      for (const tt of Zt.splice(0))(0, St.l)("memory", tt)
     }
-    const ki = {
-      loading: Qi.g,
-      inGame: ii => "inGame" === ii
+    const ct = {
+      loading: Wt.h,
+      inGame: tt => "inGame" === tt
     };
 
-    function ji() {
-      if (ti >= Si) return;
-      const ii = new Di(performance.now());
-      ii.sample(qi().snapshot);
-      const ui = setInterval((() => {
-        ii.sample(qi().snapshot);
-        const ui = ii.due(performance.now());
-        null !== ui && ni(ui)
-      }), vi);
-      Oi = {
-        peak: ii,
-        timer: ui
+    function bt() {
+      if (wt >= xt) return;
+      const tt = new Ut(performance.now());
+      tt.sample(Ot().snapshot);
+      const rt = setInterval((() => {
+        tt.sample(Ot().snapshot);
+        const rt = tt.due(performance.now());
+        null !== rt && mt(rt)
+      }), dt);
+      Qt = {
+        peak: tt,
+        timer: rt
       }
     }
 
-    function ni(ii) {
-      null !== Oi && (clearInterval(Oi.timer), ti++, (0, Ri.m)("memory", Oi.peak.line(ii, performance.now())), Oi = null)
+    function mt(tt) {
+      null !== Qt && (clearInterval(Qt.timer), wt++, (0, St.l)("memory", Qt.peak.line(tt, performance.now())), Qt = null)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

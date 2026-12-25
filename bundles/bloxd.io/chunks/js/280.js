@@ -1,248 +1,248 @@
 export const id = 280;
 export const ids = [279, 280];
 export const modules = {
-  42105: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      GiftOpening: () => Gu
+  42194: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      GiftOpening: () => Lr
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1470),
-      li = Ui(22),
-      Gi = Ui(1970),
-      Ii = Ui(4785),
-      vi = Ui(7291),
-      Si = Ui(1939),
-      Pi = Ui(1845),
-      Di = Ui(4469),
-      Zi = Ui(4776),
-      Xi = Ui(4460),
-      Qi = Ui(1397),
-      zi = Ui(6420),
-      Yi = Ui(1366);
-    const di = {
+    var kt = Bt(69),
+      St = Bt(1313),
+      Nt = Bt.n(St),
+      gt = Bt(1452),
+      Lt = Bt(13),
+      Yt = Bt(1938),
+      Dt = Bt(4675),
+      dt = Bt(7135),
+      xt = Bt(1902),
+      nt = Bt(1815),
+      Ut = Bt(4354),
+      Mt = Bt(4670),
+      it = Bt(4343),
+      Wt = Bt(1366),
+      ft = Bt(6239),
+      Kt = Bt(1338);
+    const Zt = {
       festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
       sweater: "\u2744"
     };
 
-    function si(ii) {
+    function Xt(tt) {
       let {
-        wrap: ui,
-        className: Ui,
-        rootRef: ei,
-        bodyRef: Ri,
-        lidRef: mi,
-        seamRef: li
-      } = ii;
-      const Gi = di[ui];
-      return (0, Yi.jsxs)("div", {
-        className: Wi()("GiftBox", `GiftBoxWrap_${ui}`, Ui),
-        ref: ei,
-        children: [(0, Yi.jsx)("div", {
+        wrap: rt,
+        className: Bt,
+        rootRef: kt,
+        bodyRef: St,
+        lidRef: gt,
+        seamRef: Lt
+      } = tt;
+      const Yt = Zt[rt];
+      return (0, Kt.jsxs)("div", {
+        className: Nt()("GiftBox", `GiftBoxWrap_${rt}`, Bt),
+        ref: kt,
+        children: [(0, Kt.jsx)("div", {
           className: "GiftBoxPlinth"
-        }), (0, Yi.jsxs)("div", {
+        }), (0, Kt.jsxs)("div", {
           className: "GiftBoxBody",
-          ref: Ri,
-          children: [(0, Yi.jsxs)("div", {
+          ref: St,
+          children: [(0, Kt.jsxs)("div", {
             className: "GiftBoxCube",
-            children: [(0, Yi.jsxs)("div", {
+            children: [(0, Kt.jsxs)("div", {
               className: "GiftBoxFace GiftBoxFront",
-              children: [Gi && (0, Yi.jsx)("span", {
+              children: [Yt && (0, Kt.jsx)("span", {
                 className: "GiftBoxPrint",
-                children: Gi
-              }), "blocks" === ui && (0, Yi.jsxs)("svg", {
+                children: Yt
+              }), "blocks" === rt && (0, Kt.jsxs)("svg", {
                 className: "GiftBoxCracks",
                 viewBox: "0 0 100 80",
                 "aria-hidden": !0,
-                children: [(0, Yi.jsx)("polyline", {
+                children: [(0, Kt.jsx)("polyline", {
                   points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, Yi.jsx)("polyline", {
+                }), (0, Kt.jsx)("polyline", {
                   points: "44,18 24,26 14,44"
-                }), (0, Yi.jsx)("polyline", {
+                }), (0, Kt.jsx)("polyline", {
                   points: "56,30 78,36 90,58"
                 })]
               })]
-            }), (0, Yi.jsx)("div", {
+            }), (0, Kt.jsx)("div", {
               className: "GiftBoxFace GiftBoxSide"
-            }), (0, Yi.jsxs)("div", {
+            }), (0, Kt.jsxs)("div", {
               className: "GiftBoxLid",
-              ref: mi,
-              children: [(0, Yi.jsx)("div", {
+              ref: gt,
+              children: [(0, Kt.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, Yi.jsx)("div", {
+              }), (0, Kt.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, Yi.jsx)("div", {
+              }), (0, Kt.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, Yi.jsxs)("div", {
+              }), (0, Kt.jsxs)("div", {
                 className: "GiftBoxBow",
-                children: [(0, Yi.jsx)("div", {
+                children: [(0, Kt.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, Yi.jsx)("div", {
+                }), (0, Kt.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, Yi.jsx)("div", {
+                }), (0, Kt.jsx)("div", {
                   className: "GiftBoxBowKnot"
                 })]
               })]
             })]
-          }), (0, Yi.jsx)("div", {
+          }), (0, Kt.jsx)("div", {
             className: "GiftBoxSeam",
-            ref: li
+            ref: Lt
           })]
         })]
       })
     }
-    var Oi = Ui(7078),
-      ti = Ui(5342),
-      Ti = Ui(4054);
+    var Qt = Bt(6889),
+      wt = Bt(5222),
+      ht = Bt(3929);
 
-    function qi(ii, ui) {
-      const [Ui] = ui.cosmeticPacks;
-      return void 0 !== Ui ? (0, Ti.k)(Ui) : ui.superDays > 0 ? ii("paymentHistory:superRankDays", {
-        count: ui.superDays
-      }) : ui.hyperDays > 0 ? ii("paymentHistory:hyperRankDays", {
-        count: ui.hyperDays
-      }) : void 0 !== ui.seasonPassLevel ? ii("paymentHistory:seasonPassLevel", {
-        level: ui.seasonPassLevel
-      }) : ii("paymentHistory:premiumCurrency", {
-        count: ui.premiumCurrency
+    function Ot(tt, rt) {
+      const [Bt] = rt.cosmeticPacks;
+      return void 0 !== Bt ? (0, ht.h)(Bt) : rt.superDays > 0 ? tt("paymentHistory:superRankDays", {
+        count: rt.superDays
+      }) : rt.hyperDays > 0 ? tt("paymentHistory:hyperRankDays", {
+        count: rt.hyperDays
+      }) : void 0 !== rt.seasonPassLevel ? tt("paymentHistory:seasonPassLevel", {
+        level: rt.seasonPassLevel
+      }) : tt("paymentHistory:premiumCurrency", {
+        count: rt.premiumCurrency
       })
     }
 
-    function gi(ii) {
-      var ui, Ui;
+    function jt(tt) {
+      var rt, Bt;
       const {
-        t: ei
-      } = (0, mi.H)(), Ri = (0, ti.g)(null !== (ui = ii.message) && void 0 !== ui ? ui : "");
-      return null === Ri ? null : ei(Ri.key, {
-        name: ii.recipientName,
-        tier: null !== (Ui = ii.tierLabel) && void 0 !== Ui ? Ui : ""
+        t: kt
+      } = (0, gt.B)(), St = (0, wt.g)(null !== (rt = tt.message) && void 0 !== rt ? rt : "");
+      return null === St ? null : kt(St.key, {
+        name: tt.recipientName,
+        tier: null !== (Bt = tt.tierLabel) && void 0 !== Bt ? Bt : ""
       })
     }
 
-    function ri(ii) {
+    function Pt(tt) {
       let {
-        gift: ui,
-        shown: Ui
-      } = ii;
+        gift: rt,
+        shown: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, mi.H)(), Ri = gi(ui);
-      return (0, Yi.jsxs)("div", {
-        className: Wi()("GiftOpeningCard", {
-          GiftOpeningCardShown: Ui
+        t: kt
+      } = (0, gt.B)(), St = jt(rt);
+      return (0, Kt.jsxs)("div", {
+        className: Nt()("GiftOpeningCard", {
+          GiftOpeningCardShown: Bt
         }),
-        children: [(0, Yi.jsx)("div", {
+        children: [(0, Kt.jsx)("div", {
           className: "GiftOpeningItem SmallTextBold",
-          children: qi(ei, ui.items)
-        }), null !== Ri && (0, Yi.jsx)("div", {
+          children: Ot(kt, rt.items)
+        }), null !== St && (0, Kt.jsx)("div", {
           className: "GiftOpeningCardMessage SmallTextLight",
-          children: Ri
-        }), (0, Yi.jsx)("div", {
+          children: St
+        }), (0, Kt.jsx)("div", {
           className: "GiftOpeningFrom SmallTextLight",
-          children: ui.senderName
+          children: rt.senderName
         })]
       })
     }
 
-    function ki(ii) {
+    function ct(tt) {
       let {
-        gift: ui
-      } = ii;
-      const Ui = gi(ui);
-      return null === Ui ? null : (0, Yi.jsx)("div", {
+        gift: rt
+      } = tt;
+      const Bt = jt(rt);
+      return null === Bt ? null : (0, Kt.jsx)("div", {
         className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${Ui}"`
+        children: `"${Bt}"`
       })
     }
 
-    function ji(ii) {
+    function bt(tt) {
       let {
-        gift: ui,
-        preview: Ui,
-        analyticsValue: ei,
-        onReplay: Ri,
-        onClose: Wi
-      } = ii;
+        gift: rt,
+        preview: Bt,
+        analyticsValue: kt,
+        onReplay: St,
+        onClose: Nt
+      } = tt;
       const {
-        t: Ii
-      } = (0, mi.H)(), {
-        gameState: vi
-      } = (0, li.j)(["gameState"]), Di = !Ui && ui.items.cosmeticPacks.length > 0 && !(0, li.e)(vi);
-      return (0, Yi.jsxs)("div", {
+        t: Dt
+      } = (0, gt.B)(), {
+        gameState: dt
+      } = (0, Lt.j)(["gameState"]), Ut = !Bt && rt.items.cosmeticPacks.length > 0 && !(0, Lt.g)(dt);
+      return (0, Kt.jsxs)("div", {
         className: "GiftOpeningButtons",
-        children: [Ui && (0, Yi.jsxs)(Si.e, {
+        children: [Bt && (0, Kt.jsxs)(xt.g, {
           className: "GiftOpeningButton",
           touchPressOn: "pointerup",
-          onClick: Ri,
-          children: [(0, Yi.jsx)(Pi.e, {
+          onClick: St,
+          children: [(0, Kt.jsx)(nt.b, {
             name: "rotate-right"
-          }), " ", Ii("giftOpening:replay")]
-        }), Di && (0, Yi.jsx)(Si.e, {
+          }), " ", Dt("giftOpening:replay")]
+        }), Ut && (0, Kt.jsx)(xt.g, {
           className: "GiftOpeningButton",
           padDefaultFocus: !0,
           touchPressOn: "pointerup",
           onClick: () => {
-            (0, Gi.reportAnalyticsClick)({
+            (0, Yt.reportAnalyticsClick)({
               id: "gift.open_customise",
-              value: ei
-            }), (0, Ti.q)(), Wi()
+              value: kt
+            }), (0, ht.o)(), Nt()
           },
-          children: Ii("general:customize")
-        }), (0, Yi.jsx)(Si.e, {
+          children: Dt("general:customize")
+        }), (0, Kt.jsx)(xt.g, {
           className: "GiftOpeningButton",
-          padDefaultFocus: !Di,
+          padDefaultFocus: !Ut,
           touchPressOn: "pointerup",
-          onClick: Wi,
-          children: Ii(Ui ? "giftOpening:back" : "giftOpening:done")
+          onClick: Nt,
+          children: Dt(Bt ? "giftOpening:back" : "giftOpening:done")
         })]
       })
     }
-    var ni = Ui(39004);
-    const Vi = {
+    var mt = Bt(39058);
+    const yt = {
         1: "harp_pling",
         2: "exp_levelup",
         3: "trumpetFlare"
       },
-      Hi = {
+      Ft = {
         wobble: "chestClose",
         pop: "chestOpen",
         sparkle: "exp_collect"
       },
-      Ei = {
+      pt = {
         wobble: .55,
         pop: .8,
         sparkle: .4,
         sting: .7
       };
 
-    function fi(ii, ui) {
-      return "sting" === ii ? Vi[ui] : Hi[ii]
+    function st(tt, rt) {
+      return "sting" === tt ? yt[rt] : Ft[tt]
     }
 
-    function Ni(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+    function Ct(tt, rt) {
+      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
       try {
-        ni.soundManager.play(fi(ii, ui), Ei[ii]).rate(Math.pow(2, 2 * Ui / 12))
-      } catch (ei) {
-        console.warn("[gift-opening] a sound failed to play", ei)
+        mt.soundManager.play(st(tt, rt), pt[tt]).rate(Math.pow(2, 2 * Bt / 12))
+      } catch (kt) {
+        console.warn("[gift-opening] a sound failed to play", kt)
       }
     }
-    const yi = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class Ki {
-      constructor(ii, ui) {
-        this.parts = ii, this.options = ui, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+    const Vt = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class Tt {
+      constructor(tt, rt) {
+        this.parts = tt, this.options = rt, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
       }
-      setPhase(ii) {
-        this.phase = ii, this.options.onPhase(ii)
+      setPhase(tt) {
+        this.phase = tt, this.options.onPhase(tt)
       }
-      at(ii, ui) {
-        this.timers.push(setTimeout(ui, ii))
+      at(tt, rt) {
+        this.timers.push(setTimeout(rt, tt))
       }
-      animate(ii, ui, Ui) {
-        this.animations.push(ii.animate(ui, {
+      animate(tt, rt, Bt) {
+        this.animations.push(tt.animate(rt, {
           fill: "forwards",
-          ...Ui
+          ...Bt
         }))
       }
       markOpened() {
@@ -250,9 +250,9 @@ export const modules = {
       }
       arrive() {
         const {
-          timeline: ii,
-          reducedMotion: ui
-        } = this.options, Ui = ui ? [{
+          timeline: tt,
+          reducedMotion: rt
+        } = this.options, Bt = rt ? [{
           opacity: 0
         }, {
           opacity: 1
@@ -270,10 +270,10 @@ export const modules = {
         }, {
           transform: "none"
         }];
-        this.animate(this.parts.body, Ui, {
-          duration: ui ? 200 : ii.arriveMs,
+        this.animate(this.parts.body, Bt, {
+          duration: rt ? 200 : tt.arriveMs,
           fill: "none"
-        }), this.at(ui ? 200 : ii.arriveMs, (() => {
+        }), this.at(rt ? 200 : tt.arriveMs, (() => {
           this.setPhase("wait")
         }))
       }
@@ -303,105 +303,105 @@ export const modules = {
           transform: "none"
         }], {
           duration: 300
-        }), Ni("sting", this.options.tier), this.at(300, (() => {
+        }), Ct("sting", this.options.tier), this.at(300, (() => {
           this.setPhase("done")
         }))
       }
       charge() {
         const {
-          timeline: ii,
-          tier: ui,
-          fx: Ui
+          timeline: tt,
+          tier: rt,
+          fx: Bt
         } = this.options;
         this.setPhase("charge");
-        const ei = ii.wobbles,
-          Ri = ii.burstAt,
-          Wi = (ii.chargeMs - 80) / ei.length,
-          mi = [{
+        const kt = tt.wobbles,
+          St = tt.burstAt,
+          Nt = (tt.chargeMs - 80) / kt.length,
+          gt = [{
             transform: "none",
             offset: 0
           }, {
             transform: "scale(1.06, 0.92)",
-            offset: 80 / Ri
+            offset: 80 / St
           }];
-        ei.forEach(((ii, Ui) => {
-          const ei = 80 + Ui * Wi;
-          mi.push({
-            transform: `rotate(${ii}deg) translateX(${.3*ii}px)`,
-            offset: (ei + .3 * Wi) / Ri
-          }), mi.push({
-            transform: `rotate(${-ii}deg) translateX(${.3*-ii}px)`,
-            offset: (ei + .75 * Wi) / Ri
-          }), this.at(ei, (() => {
-            Ni("wobble", ui, Ui)
+        kt.forEach(((tt, Bt) => {
+          const kt = 80 + Bt * Nt;
+          gt.push({
+            transform: `rotate(${tt}deg) translateX(${.3*tt}px)`,
+            offset: (kt + .3 * Nt) / St
+          }), gt.push({
+            transform: `rotate(${-tt}deg) translateX(${.3*-tt}px)`,
+            offset: (kt + .75 * Nt) / St
+          }), this.at(kt, (() => {
+            Ct("wobble", rt, Bt)
           }))
-        })), mi.push({
+        })), gt.push({
           transform: "rotate(0deg)",
-          offset: ii.chargeMs / Ri
-        }), mi.push({
+          offset: tt.chargeMs / St
+        }), gt.push({
           transform: "scale(1.12, 0.84)",
-          offset: (ii.chargeMs + 40) / Ri
-        }), mi.push({
+          offset: (tt.chargeMs + 40) / St
+        }), gt.push({
           transform: "scale(1.12, 0.84)",
           offset: 1
-        }), this.animate(this.parts.body, mi, {
-          duration: Ri
+        }), this.animate(this.parts.body, gt, {
+          duration: St
         });
-        const li = [{
+        const Lt = [{
           opacity: 0,
           transform: "translate(-50%, -50%) scale(0.6)"
         }];
-        ei.forEach(((ii, ui) => {
-          const Ui = (ui + 1) / (ei.length + .5);
-          li.push({
-            opacity: Ui,
-            transform: `translate(-50%, -50%) scale(${.7+.5*Ui})`,
-            offset: (80 + (ui + 1) * Wi) / Ri
+        kt.forEach(((tt, rt) => {
+          const Bt = (rt + 1) / (kt.length + .5);
+          Lt.push({
+            opacity: Bt,
+            transform: `translate(-50%, -50%) scale(${.7+.5*Bt})`,
+            offset: (80 + (rt + 1) * Nt) / St
           })
-        })), li.push({
+        })), Lt.push({
           opacity: 1,
           transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, li, {
-          duration: Ri,
+        }), this.animate(this.parts.seam, Lt, {
+          duration: St,
           easing: "linear"
         });
-        const Gi = this.parts.box.querySelector(".GiftBoxCracks");
-        Gi && this.animate(Gi, [{
+        const Yt = this.parts.box.querySelector(".GiftBoxCracks");
+        Yt && this.animate(Yt, [{
           opacity: 0
         }, {
           opacity: 1
         }], {
-          duration: Ri,
+          duration: St,
           easing: "steps(3, end)"
         });
         const {
-          x: Ii,
-          y: vi
+          x: Dt,
+          y: dt
         } = this.boxCentre();
-        null === Ui || void 0 === Ui || Ui.charge(Ii, vi, ii.chargeMs), this.at(Ri, (() => {
-          this.burst(Ri)
+        null === Bt || void 0 === Bt || Bt.charge(Dt, dt, tt.chargeMs), this.at(St, (() => {
+          this.burst(St)
         }))
       }
       boxCentre() {
-        const ii = this.parts.box.getBoundingClientRect();
+        const tt = this.parts.box.getBoundingClientRect();
         return {
-          x: ii.left + ii.width / 2,
-          y: ii.top + .45 * ii.height,
-          floorY: ii.bottom
+          x: tt.left + tt.width / 2,
+          y: tt.top + .45 * tt.height,
+          floorY: tt.bottom
         }
       }
-      burst(ii) {
+      burst(tt) {
         const {
-          timeline: ui,
-          tier: Ui,
-          fx: ei
+          timeline: rt,
+          tier: Bt,
+          fx: kt
         } = this.options;
         if (this.popped) return;
         this.popped = !0, this.markOpened();
-        const Ri = ui => Math.max(0, ui - ii),
-          Wi = {
+        const St = rt => Math.max(0, rt - tt),
+          Nt = {
             duration: 620,
-            easing: yi
+            easing: Vt
           };
         this.animate(this.parts.lid, [{
           transform: "translateY(-0.36em)"
@@ -410,15 +410,15 @@ export const modules = {
           offset: .55
         }, {
           transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], Wi);
-        for (const Ii of this.parts.lid.querySelectorAll(":scope > *")) this.animate(Ii, [{
+        }], Nt);
+        for (const Dt of this.parts.lid.querySelectorAll(":scope > *")) this.animate(Dt, [{
           opacity: 1
         }, {
           opacity: 1,
           offset: .55
         }, {
           opacity: 0
-        }], Wi);
+        }], Nt);
         if (this.animate(this.parts.body, [{
             transform: "scale(1.12, 0.84)"
           }, {
@@ -437,11 +437,11 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3)"
           }], {
             duration: 380,
-            easing: yi
-          }), ui.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            easing: Vt
+          }), rt.flashAlpha > 0 && this.animate(this.parts.flash, [{
             opacity: 0
           }, {
-            opacity: ui.flashAlpha,
+            opacity: rt.flashAlpha,
             offset: .2
           }, {
             opacity: 0
@@ -456,7 +456,7 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3.6)"
           }], {
             duration: 520,
-            easing: yi
+            easing: Vt
           }), this.animate(this.parts.beam, [{
             opacity: 0,
             transform: "translateX(-50%) scaleY(0)"
@@ -469,17 +469,17 @@ export const modules = {
             transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
           }], {
             duration: 900,
-            easing: yi
-          }), ui.kickPx > 0) {
-          const ii = ui.kickPx;
+            easing: Vt
+          }), rt.kickPx > 0) {
+          const tt = rt.kickPx;
           this.animate(this.parts.shake, [{
             transform: "none"
           }, {
-            transform: `translate(${ii}px, ${-ii}px)`
+            transform: `translate(${tt}px, ${-tt}px)`
           }, {
-            transform: `translate(${.7*-ii}px, ${.5*ii}px)`
+            transform: `translate(${.7*-tt}px, ${.5*tt}px)`
           }, {
-            transform: `translate(${.4*ii}px, ${.3*ii}px)`
+            transform: `translate(${.4*tt}px, ${.3*tt}px)`
           }, {
             transform: "none"
           }], {
@@ -488,25 +488,25 @@ export const modules = {
             fill: "none"
           })
         }
-        Ni("pop", Ui), Ni("sparkle", Ui, 2);
+        Ct("pop", Bt), Ct("sparkle", Bt, 2);
         const {
-          x: mi,
-          y: li,
-          floorY: Gi
+          x: gt,
+          y: Lt,
+          floorY: Yt
         } = this.boxCentre();
-        null === ei || void 0 === ei || ei.burst(mi, li, ui.burstParticles, Gi), this.at(Ri(ui.revealAt), (() => {
+        null === kt || void 0 === kt || kt.burst(gt, Lt, rt.burstParticles, Yt), this.at(St(rt.revealAt), (() => {
           this.reveal()
-        })), this.at(Ri(ui.cardAt), (() => {
+        })), this.at(St(rt.cardAt), (() => {
           this.setPhase("card")
-        })), this.at(Ri(ui.buttonsAt), (() => {
+        })), this.at(St(rt.buttonsAt), (() => {
           this.setPhase("done")
         }))
       }
       reveal() {
         const {
-          timeline: ii,
-          tier: ui,
-          fx: Ui
+          timeline: tt,
+          tier: rt,
+          fx: Bt
         } = this.options;
         this.setPhase("reveal"), this.animate(this.parts.character, [{
           opacity: 0,
@@ -520,7 +520,7 @@ export const modules = {
           transform: "none"
         }], {
           duration: 520,
-          easing: yi
+          easing: Vt
         }), this.animate(this.parts.body, [{
           opacity: 1,
           transform: "none"
@@ -531,31 +531,31 @@ export const modules = {
           duration: 420,
           delay: 120,
           easing: "ease-in"
-        }), Ni("sting", ui), null === Ui || void 0 === Ui || Ui.linger(this.boxCentre().x, ii.buttonsAt - ii.revealAt + 1500, ii.rain)
+        }), Ct("sting", rt), null === Bt || void 0 === Bt || Bt.linger(this.boxCentre().x, tt.buttonsAt - tt.revealAt + 1500, tt.rain)
       }
       skip() {
-        var ii;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (ii = this.options.fx) || void 0 === ii || ii.clear());
+        var tt;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (tt = this.options.fx) || void 0 === tt || tt.clear());
         this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
       }
       cancelAnimations() {
-        for (const ii of this.animations) ii.cancel();
+        for (const tt of this.animations) tt.cancel();
         this.animations = []
       }
       clearTimers() {
-        for (const ii of this.timers) clearTimeout(ii);
+        for (const tt of this.timers) clearTimeout(tt);
         this.timers = []
       }
       dispose() {
         this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
       }
     }
-    var ci = Ui(5350);
-    const oi = {
+    var ut = Bt(5224);
+    const Jt = {
       2: 500,
       3: 1200
     };
-    const Fi = {
+    const At = {
       1: {
         arriveMs: 450,
         wobbles: [5, 9],
@@ -597,71 +597,71 @@ export const modules = {
       }
     };
 
-    function xi(ii) {
-      const ui = Fi[ii];
+    function qt(tt) {
+      const rt = At[tt];
       return {
-        ...ui,
-        burstAt: ui.chargeMs + ui.hitStopMs
+        ...rt,
+        burstAt: rt.chargeMs + rt.hitStopMs
       }
     }
-    const ai = {
+    const zt = {
       1: "#5ab8ff",
       2: "#b673ff",
       3: "#ffc83d"
     };
 
-    function Ai(ii, ui, Ui) {
-      const ei = document.createElement("canvas"),
-        Ri = Math.ceil(ii * ui);
-      ei.width = Ri, ei.height = Ri;
-      const Wi = ei.getContext("2d");
-      return Wi && Ui(Wi, Ri), {
-        image: ei
+    function lt(tt, rt, Bt) {
+      const kt = document.createElement("canvas"),
+        St = Math.ceil(tt * rt);
+      kt.width = St, kt.height = St;
+      const Nt = kt.getContext("2d");
+      return Nt && Bt(Nt, St), {
+        image: kt
       }
     }
 
-    function Mi(ii, ui) {
-      return Ai(16, ui, ((ui, Ui) => {
-        ui.fillStyle = ii, ui.fillRect(.3 * Ui, 0, .4 * Ui, Ui)
+    function ot(tt, rt) {
+      return lt(16, rt, ((rt, Bt) => {
+        rt.fillStyle = tt, rt.fillRect(.3 * Bt, 0, .4 * Bt, Bt)
       }))
     }
 
-    function bi(ii, ui, Ui) {
-      return Ai(14, Ui, ((Ui, ei) => {
-        Ui.fillStyle = ui, Ui.fillRect(0, 0, ei, ei), Ui.fillStyle = ii, Ui.fillRect(0, 0, ei, .35 * ei)
+    function et(tt, rt, Bt) {
+      return lt(14, Bt, ((Bt, kt) => {
+        Bt.fillStyle = rt, Bt.fillRect(0, 0, kt, kt), Bt.fillStyle = tt, Bt.fillRect(0, 0, kt, .35 * kt)
       }))
     }
 
-    function Ji(ii, ui) {
-      return Ai(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, ui, ((ui, Ui) => {
-        const ei = Ui / 2;
-        ui.fillStyle = ii, ui.beginPath();
-        for (let ii = 0; ii < 10; ii++) {
-          const Ui = ii % 2 === 0 ? ei : .45 * ei,
-            Ri = -Math.PI / 2 + ii * Math.PI / 5;
-          ui.lineTo(ei + Math.cos(Ri) * Ui, ei + Math.sin(Ri) * Ui)
+    function Ht(tt, rt) {
+      return lt(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, rt, ((rt, Bt) => {
+        const kt = Bt / 2;
+        rt.fillStyle = tt, rt.beginPath();
+        for (let tt = 0; tt < 10; tt++) {
+          const Bt = tt % 2 === 0 ? kt : .45 * kt,
+            St = -Math.PI / 2 + tt * Math.PI / 5;
+          rt.lineTo(kt + Math.cos(St) * Bt, kt + Math.sin(St) * Bt)
         }
-        ui.closePath(), ui.fill()
+        rt.closePath(), rt.fill()
       }))
     }
 
-    function wi(ii, ui) {
-      return Ai(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, ui, ((ui, Ui) => {
-        const ei = ui.createRadialGradient(Ui / 2, Ui / 2, 0, Ui / 2, Ui / 2, Ui / 2);
-        ei.addColorStop(0, "rgba(255,255,255,1)"), ei.addColorStop(.25, ii), ei.addColorStop(1, "rgba(0,0,0,0)"), ui.fillStyle = ei, ui.fillRect(0, 0, Ui, Ui)
+    function vt(tt, rt) {
+      return lt(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, rt, ((rt, Bt) => {
+        const kt = rt.createRadialGradient(Bt / 2, Bt / 2, 0, Bt / 2, Bt / 2, Bt / 2);
+        kt.addColorStop(0, "rgba(255,255,255,1)"), kt.addColorStop(.25, tt), kt.addColorStop(1, "rgba(0,0,0,0)"), rt.fillStyle = kt, rt.fillRect(0, 0, Bt, Bt)
       }))
     }
-    const Bi = {
-      classic: ii => [Mi("#e63946", ii), Mi("#ffffff", ii), Mi("#ffd166", ii), Mi("#2a9d8f", ii), Ji("#ffd166", ii, 14)],
-      blocks: ii => [bi("#6abe30", "#8a5a33", ii), bi("#8a5a33", "#6d4426", ii), bi("#9da3a6", "#7b8083", ii), bi("#7ff3f0", "#3fb7c0", ii)],
-      sweater: ii => [wi("#ffffff", ii, 18), wi("#dff3ff", ii, 12), Ji("#ffffff", ii, 12)],
-      festive: ii => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((ui => function(ii, ui) {
-        return Ai(26, ui, ((ui, Ui) => {
-          ui.font = `${Math.round(.8*Ui)}px sans-serif`, ui.textAlign = "center", ui.textBaseline = "middle", ui.fillText(ii, Ui / 2, Ui / 2 + .05 * Ui)
+    const It = {
+      classic: tt => [ot("#e63946", tt), ot("#ffffff", tt), ot("#ffd166", tt), ot("#2a9d8f", tt), Ht("#ffd166", tt, 14)],
+      blocks: tt => [et("#6abe30", "#8a5a33", tt), et("#8a5a33", "#6d4426", tt), et("#9da3a6", "#7b8083", tt), et("#7ff3f0", "#3fb7c0", tt)],
+      sweater: tt => [vt("#ffffff", tt, 18), vt("#dff3ff", tt, 12), Ht("#ffffff", tt, 12)],
+      festive: tt => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((rt => function(tt, rt) {
+        return lt(26, rt, ((rt, Bt) => {
+          rt.font = `${Math.round(.8*Bt)}px sans-serif`, rt.textAlign = "center", rt.textBaseline = "middle", rt.fillText(tt, Bt / 2, Bt / 2 + .05 * Bt)
         }))
-      }(ui, ii)))
+      }(rt, tt)))
     };
-    const Li = {
+    const Gt = {
       classic: {
         gravity: 1e3,
         speed: [380, 760],
@@ -696,510 +696,510 @@ export const modules = {
       }
     };
 
-    function Ci(ii) {
-      let [ui, Ui] = ii;
-      return ui + Math.random() * (Ui - ui)
+    function Rt(tt) {
+      let [rt, Bt] = tt;
+      return rt + Math.random() * (Bt - rt)
     }
 
-    function iu(ii) {
-      return ii[Math.floor(Math.random() * ii.length)]
+    function Et(tt) {
+      return tt[Math.floor(Math.random() * tt.length)]
     }
-    class uu {
-      constructor(ii, ui) {
-        var Ui, ei, Ri;
-        this.canvas = ii, this.options = ui, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.xS = ii => {
-          const ui = Math.min(ii - this.lastAt, 50);
-          this.lastAt = ii, this.spawnLingering(ui), this.step(ui), this.draw();
-          const Ui = ii < this.embersUntil || ii < this.rainUntil;
-          this.frame = this.particles.length > 0 || Ui ? requestAnimationFrame(this.xS) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = ii.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, ui.phone ? 1.5 : 2), this.sprites = (Ui = ui.wrap, ei = ai[ui.tier], Ri = this.scale, {
-          burst: Bi[Ui](Ri),
-          spark: wi(ei, Ri),
-          rain: [Ji("#ffc83d", Ri, 16), Mi("#ffc83d", Ri), Mi("#fff1b8", Ri)]
+    class tr {
+      constructor(tt, rt) {
+        var Bt, kt, St;
+        this.canvas = tt, this.options = rt, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.kn = tt => {
+          const rt = Math.min(tt - this.lastAt, 50);
+          this.lastAt = tt, this.spawnLingering(rt), this.step(rt), this.draw();
+          const Bt = tt < this.embersUntil || tt < this.rainUntil;
+          this.frame = this.particles.length > 0 || Bt ? requestAnimationFrame(this.kn) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = tt.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, rt.phone ? 1.5 : 2), this.sprites = (Bt = rt.wrap, kt = zt[rt.tier], St = this.scale, {
+          burst: It[Bt](St),
+          spark: vt(kt, St),
+          rain: [Ht("#ffc83d", St, 16), ot("#ffc83d", St), ot("#fff1b8", St)]
         }), this.resize()
       }
       resize() {
         const {
-          clientWidth: ii,
-          clientHeight: ui
+          clientWidth: tt,
+          clientHeight: rt
         } = this.canvas;
-        this.canvas.width = Math.round(ii * this.scale), this.canvas.height = Math.round(ui * this.scale)
+        this.canvas.width = Math.round(tt * this.scale), this.canvas.height = Math.round(rt * this.scale)
       }
-      count(ii) {
-        return Math.round(this.options.phone ? ii / 2 : ii)
+      count(tt) {
+        return Math.round(this.options.phone ? tt / 2 : tt)
       }
-      add(ii) {
+      add(tt) {
         this.particles.push({
           motion: "fall",
-          lN: 0,
-          mN: 0,
+          vx: 0,
+          XM: 0,
           gravity: 0,
           drag: 0,
           rotation: Math.random() * Math.PI * 2,
           spin: 0,
           flutterSpeed: 0,
-          fromX: ii.x,
-          fromY: ii.y,
-          toX: ii.x,
-          toY: ii.y,
+          fromX: tt.x,
+          fromY: tt.y,
+          toX: tt.x,
+          toY: tt.y,
           floorY: 1 / 0,
           additive: !1,
-          ...ii,
+          ...tt,
           flutter: Math.random() * Math.PI * 2,
           ageMs: 0
         }), this.wake()
       }
-      charge(ii, ui, Ui) {
-        for (let ei = 0; ei < this.count(18 + 8 * this.options.tier); ei++) {
-          const ei = Math.random() * Math.PI * 2,
-            Ri = Ci([120, 240]);
+      charge(tt, rt, Bt) {
+        for (let kt = 0; kt < this.count(18 + 8 * this.options.tier); kt++) {
+          const kt = Math.random() * Math.PI * 2,
+            St = Rt([120, 240]);
           this.add({
             sprite: this.sprites.spark,
             motion: "converge",
-            x: ii,
-            y: ui,
-            fromX: ii + Math.cos(ei) * Ri,
-            fromY: ui + Math.sin(ei) * Ri,
-            size: Ci([.5, 1]),
-            lifeMs: Ui * Ci([.55, 1]),
+            x: tt,
+            y: rt,
+            fromX: tt + Math.cos(kt) * St,
+            fromY: rt + Math.sin(kt) * St,
+            size: Rt([.5, 1]),
+            lifeMs: Bt * Rt([.55, 1]),
             additive: !0
           })
         }
       }
-      burst(ii, ui, Ui, ei) {
-        const Ri = Li[this.options.wrap];
-        for (let Wi = 0; Wi < this.count(Ui); Wi++) {
-          const Ui = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            Wi = Ci(Ri.speed);
+      burst(tt, rt, Bt, kt) {
+        const St = Gt[this.options.wrap];
+        for (let Nt = 0; Nt < this.count(Bt); Nt++) {
+          const Bt = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            Nt = Rt(St.speed);
           this.add({
-            sprite: iu(this.sprites.burst),
-            x: ii + 30 * (Math.random() - .5),
-            y: ui,
-            lN: Math.cos(Ui) * Wi,
-            mN: Math.sin(Ui) * Wi,
-            gravity: Ri.gravity,
-            drag: Ri.drag,
+            sprite: Et(this.sprites.burst),
+            x: tt + 30 * (Math.random() - .5),
+            y: rt,
+            vx: Math.cos(Bt) * Nt,
+            XM: Math.sin(Bt) * Nt,
+            gravity: St.gravity,
+            drag: St.drag,
             spin: 14 * (Math.random() - .5),
-            flutterSpeed: Ri.flutter ? Ci([8, 16]) : 0,
-            size: Ci([.7, 1.15]),
-            lifeMs: Ci(Ri.lifeMs),
-            floorY: Ri.bounce ? ei : 1 / 0
+            flutterSpeed: St.flutter ? Rt([8, 16]) : 0,
+            size: Rt([.7, 1.15]),
+            lifeMs: Rt(St.lifeMs),
+            floorY: St.bounce ? kt : 1 / 0
           })
         }
-        for (let Wi = 0; Wi < this.count(16 + 8 * this.options.tier); Wi++) {
-          const Ui = Math.random() * Math.PI * 2,
-            ei = Ci([300, 900]);
+        for (let Nt = 0; Nt < this.count(16 + 8 * this.options.tier); Nt++) {
+          const Bt = Math.random() * Math.PI * 2,
+            kt = Rt([300, 900]);
           this.add({
             sprite: this.sprites.spark,
-            x: ii,
-            y: ui,
-            lN: Math.cos(Ui) * ei,
-            mN: Math.sin(Ui) * ei,
+            x: tt,
+            y: rt,
+            vx: Math.cos(Bt) * kt,
+            XM: Math.sin(Bt) * kt,
             gravity: 200,
             drag: .05,
-            size: Ci([.4, .9]),
-            lifeMs: Ci([350, 700]),
+            size: Rt([.4, .9]),
+            lifeMs: Rt([350, 700]),
             additive: !0
           })
         }
       }
-      linger(ii, ui, Ui) {
-        const ei = performance.now();
-        this.embersX = ii, this.embersUntil = ei + ui, this.rainUntil = Ui ? ei + Math.min(ui, 1800) : 0, this.wake()
+      linger(tt, rt, Bt) {
+        const kt = performance.now();
+        this.embersX = tt, this.embersUntil = kt + rt, this.rainUntil = Bt ? kt + Math.min(rt, 1800) : 0, this.wake()
       }
-      spawnLingering(ii) {
+      spawnLingering(tt) {
         const {
-          clientWidth: ui,
-          clientHeight: Ui
-        } = this.canvas, ei = performance.now(), Ri = (ei < this.embersUntil ? this.count(14) : 0) + (ei < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += Ri * ii / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, ei < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: iu(this.sprites.rain),
-          x: Math.random() * ui,
+          clientWidth: rt,
+          clientHeight: Bt
+        } = this.canvas, kt = performance.now(), St = (kt < this.embersUntil ? this.count(14) : 0) + (kt < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += St * tt / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, kt < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: Et(this.sprites.rain),
+          x: Math.random() * rt,
           y: -20,
-          lN: 60 * (Math.random() - .5),
-          mN: Ci([160, 320]),
+          vx: 60 * (Math.random() - .5),
+          XM: Rt([160, 320]),
           gravity: 500,
           drag: .2,
           spin: 8 * (Math.random() - .5),
-          flutterSpeed: Ci([6, 12]),
-          size: Ci([.6, 1]),
+          flutterSpeed: Rt([6, 12]),
+          size: Rt([.6, 1]),
           lifeMs: 2200
         }) : this.add({
           sprite: this.sprites.spark,
           motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(ui, 420),
-          y: Ui * Ci([.55, .8]),
-          lN: 20 * (Math.random() - .5),
-          mN: -Ci([30, 70]),
+          x: this.embersX + (Math.random() - .5) * Math.min(rt, 420),
+          y: Bt * Rt([.55, .8]),
+          vx: 20 * (Math.random() - .5),
+          XM: -Rt([30, 70]),
           drag: .6,
-          size: Ci([.3, .6]),
-          lifeMs: Ci([1200, 2e3]),
+          size: Rt([.3, .6]),
+          lifeMs: Rt([1200, 2e3]),
           additive: !0
         })
       }
       clear() {
-        var ii;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (ii = this.context) || void 0 === ii || ii.clearRect(0, 0, this.canvas.width, this.canvas.height)
+        var tt;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (tt = this.context) || void 0 === tt || tt.clearRect(0, 0, this.canvas.width, this.canvas.height)
       }
       stop() {
         this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
       }
       wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.xS), this.canvas.style.visibility = "visible")
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.kn), this.canvas.style.visibility = "visible")
       }
-      step(ii) {
-        const ui = ii / 1e3;
-        let Ui = 0;
-        for (const ei of this.particles)
-          if (ei.ageMs += ii, !(ei.ageMs >= ei.lifeMs)) {
-            if ("converge" === ei.motion) {
-              const ii = ei.ageMs / ei.lifeMs,
-                ui = ii * ii * ii;
-              ei.x = ei.fromX + (ei.toX - ei.fromX) * ui, ei.y = ei.fromY + (ei.toY - ei.fromY) * ui
+      step(tt) {
+        const rt = tt / 1e3;
+        let Bt = 0;
+        for (const kt of this.particles)
+          if (kt.ageMs += tt, !(kt.ageMs >= kt.lifeMs)) {
+            if ("converge" === kt.motion) {
+              const tt = kt.ageMs / kt.lifeMs,
+                rt = tt * tt * tt;
+              kt.x = kt.fromX + (kt.toX - kt.fromX) * rt, kt.y = kt.fromY + (kt.toY - kt.fromY) * rt
             } else {
-              const ii = Math.pow(1 - ei.drag, ui);
-              ei.lN *= ii, ei.mN = ei.mN * ii + ei.gravity * ui, ei.x += ei.lN * ui, ei.y += ei.mN * ui, ei.y > ei.floorY && ei.mN > 0 && (ei.y = ei.floorY, ei.mN *= -.35, ei.lN *= .6, ei.floorY = 1 / 0)
+              const tt = Math.pow(1 - kt.drag, rt);
+              kt.vx *= tt, kt.XM = kt.XM * tt + kt.gravity * rt, kt.x += kt.vx * rt, kt.y += kt.XM * rt, kt.y > kt.floorY && kt.XM > 0 && (kt.y = kt.floorY, kt.XM *= -.35, kt.vx *= .6, kt.floorY = 1 / 0)
             }
-            ei.rotation += ei.spin * ui, ei.flutter += ei.flutterSpeed * ui, this.particles[Ui++] = ei
-          } this.particles.length = Ui
+            kt.rotation += kt.spin * rt, kt.flutter += kt.flutterSpeed * rt, this.particles[Bt++] = kt
+          } this.particles.length = Bt
       }
       draw() {
-        const ii = this.context;
-        if (ii) {
-          ii.setTransform(1, 0, 0, 1, 0, 0), ii.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const ui of this.particles) {
-            const Ui = ui.ageMs / ui.lifeMs,
-              ei = "converge" === ui.motion ? .35 + .65 * Ui : Math.min(1, 4 * (1 - Ui)),
-              Ri = ui.size,
-              Wi = Math.cos(ui.rotation) * Ri,
-              mi = Math.sin(ui.rotation) * Ri,
-              li = 0 === ui.flutterSpeed ? 1 : Math.cos(ui.flutter);
-            ii.globalAlpha = ei, ii.globalCompositeOperation = ui.additive ? "lighter" : "source-over", ii.setTransform(Wi * li, mi * li, -mi, Wi, ui.x * this.scale, ui.y * this.scale);
+        const tt = this.context;
+        if (tt) {
+          tt.setTransform(1, 0, 0, 1, 0, 0), tt.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const rt of this.particles) {
+            const Bt = rt.ageMs / rt.lifeMs,
+              kt = "converge" === rt.motion ? .35 + .65 * Bt : Math.min(1, 4 * (1 - Bt)),
+              St = rt.size,
+              Nt = Math.cos(rt.rotation) * St,
+              gt = Math.sin(rt.rotation) * St,
+              Lt = 0 === rt.flutterSpeed ? 1 : Math.cos(rt.flutter);
+            tt.globalAlpha = kt, tt.globalCompositeOperation = rt.additive ? "lighter" : "source-over", tt.setTransform(Nt * Lt, gt * Lt, -gt, Nt, rt.x * this.scale, rt.y * this.scale);
             const {
-              image: Gi
-            } = ui.sprite;
-            ii.drawImage(Gi, -Gi.width / 2, -Gi.height / 2)
+              image: Yt
+            } = rt.sprite;
+            tt.drawImage(Yt, -Yt.width / 2, -Yt.height / 2)
           }
-          ii.globalAlpha = 1, ii.globalCompositeOperation = "source-over"
+          tt.globalAlpha = 1, tt.globalCompositeOperation = "source-over"
         }
       }
     }
-    var Uu = Ui(4404),
-      eu = Ui(2059),
-      Ru = Ui(2067),
-      Wu = Ui(3302);
-    var mu = Ui(4800);
-    const lu = 5e3;
+    var rr = Bt(4298),
+      Br = Bt(2016),
+      kr = Bt(2018),
+      Sr = Bt(3236);
+    var Nr = Bt(4688);
+    const gr = 5e3;
 
-    function Gu(ii) {
+    function Lr(tt) {
       let {
-        request: ui
-      } = ii;
+        request: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, mi.H)(), {
-        userContext: Ri
-      } = (0, Qi.d)(), {
-        gift: di,
-        preview: ti
-      } = ui, {
-        isTouchScreen: Ti
-      } = (0, li.j)(["isTouchScreen"]), qi = function(ii) {
-        var ui;
-        const Ui = ci.f.find((ui => ui.id === ii));
-        return null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.id) && void 0 !== ui ? ui : "classic"
-      }(di.wrap), gi = (Vi = di.gems) >= oi[3] ? 3 : Vi >= oi[2] ? 2 : 1;
-      var Vi;
-      const Hi = `${qi}:t${gi}`,
-        [Ei] = (0, ei.useState)((() => function(ii, ui) {
-          const [Ui] = ii.cosmeticPacks;
-          let ei = null;
-          if ((0, Uu.e)(ii) ? ei = "rank" : void 0 === Ui && ii.premiumCurrency > 0 && (ei = "gems"), void 0 === Ui) return {
-            cosmetics: ui,
-            badge: ei
+        t: Bt
+      } = (0, gt.B)(), {
+        userContext: St
+      } = (0, Wt.e)(), {
+        gift: Zt,
+        preview: wt
+      } = rt, {
+        isTouchScreen: ht
+      } = (0, Lt.j)(["isTouchScreen"]), Ot = function(tt) {
+        var rt;
+        const Bt = ut.f.find((rt => rt.id === tt));
+        return null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.id) && void 0 !== rt ? rt : "classic"
+      }(Zt.wrap), jt = (yt = Zt.gems) >= Jt[3] ? 3 : yt >= Jt[2] ? 2 : 1;
+      var yt;
+      const Ft = `${Ot}:t${jt}`,
+        [pt] = (0, kt.useState)((() => function(tt, rt) {
+          const [Bt] = tt.cosmeticPacks;
+          let kt = null;
+          if ((0, rr.f)(tt) ? kt = "rank" : void 0 === Bt && tt.premiumCurrency > 0 && (kt = "gems"), void 0 === Bt) return {
+            cosmetics: rt,
+            badge: kt
           };
-          const Ri = (0, eu.h)(Ui),
-            Wi = void 0 === Ri ? void 0 : Ru.b[Ri];
-          if (void 0 !== Wi) return {
-            cosmetics: Wi.cosmetics,
-            badge: ei
+          const St = (0, Br.f)(Bt),
+            Nt = void 0 === St ? void 0 : kr.c[St];
+          if (void 0 !== Nt) return {
+            cosmetics: Nt.cosmetics,
+            badge: kt
           };
-          const mi = {
-              ...ui
+          const gt = {
+              ...rt
             },
-            li = new Set;
-          for (const Gi of (0, Wu.d)(Ui)) {
-            const [ii, ui] = Gi.split("|");
-            li.has(ii) || (li.add(ii), mi[ii] = ui)
+            Lt = new Set;
+          for (const Yt of (0, Sr.j)(Bt)) {
+            const [tt, rt] = Yt.split("|");
+            Lt.has(tt) || (Lt.add(tt), gt[tt] = rt)
           }
           return {
-            cosmetics: mi,
-            badge: ei
+            cosmetics: gt,
+            badge: kt
           }
-        }(di.items, {
-          ...Ri.getPlayerCosmetics()
+        }(Zt.items, {
+          ...St.getPlayerCosmetics()
         }))),
-        [Ni, yi] = (0, ei.useState)("arrive"),
-        [Fi, Ai] = (0, ei.useState)(0),
-        [Mi, bi] = (0, ei.useState)(!1),
-        [Ji, wi] = (0, ei.useState)(!1),
-        [Bi, Li] = (0, ei.useState)(!1),
-        Ci = (0, ei.useRef)(null),
-        iu = (0, ei.useRef)(null),
-        Gu = {
-          box: (0, ei.useRef)(null),
-          body: (0, ei.useRef)(null),
-          lid: (0, ei.useRef)(null),
-          seam: (0, ei.useRef)(null),
-          character: (0, ei.useRef)(null),
-          ring: (0, ei.useRef)(null),
-          beam: (0, ei.useRef)(null),
-          flash: (0, ei.useRef)(null),
-          shake: (0, ei.useRef)(null),
-          canvas: (0, ei.useRef)(null)
+        [Ct, Vt] = (0, kt.useState)("arrive"),
+        [At, lt] = (0, kt.useState)(0),
+        [ot, et] = (0, kt.useState)(!1),
+        [Ht, vt] = (0, kt.useState)(!1),
+        [It, Gt] = (0, kt.useState)(!1),
+        Rt = (0, kt.useRef)(null),
+        Et = (0, kt.useRef)(null),
+        Lr = {
+          box: (0, kt.useRef)(null),
+          body: (0, kt.useRef)(null),
+          lid: (0, kt.useRef)(null),
+          seam: (0, kt.useRef)(null),
+          character: (0, kt.useRef)(null),
+          ring: (0, kt.useRef)(null),
+          beam: (0, kt.useRef)(null),
+          flash: (0, kt.useRef)(null),
+          shake: (0, kt.useRef)(null),
+          canvas: (0, kt.useRef)(null)
         };
-      (0, zi.g)("paused"), (0, ei.useEffect)((() => {
-        const ii = setTimeout((() => {
-          Li(!0)
-        }), lu);
+      (0, ft.e)("paused"), (0, kt.useEffect)((() => {
+        const tt = setTimeout((() => {
+          Gt(!0)
+        }), gr);
         return () => {
-          clearTimeout(ii)
+          clearTimeout(tt)
         }
-      }), []), (0, ei.useEffect)((() => {
-        const ii = (0, mu.e)(),
-          Ui = Gu.canvas.current,
-          ei = Ui && !ii ? new uu(Ui, {
-            wrap: qi,
-            tier: gi,
-            phone: Ti
+      }), []), (0, kt.useEffect)((() => {
+        const tt = (0, Nr.d)(),
+          Bt = Lr.canvas.current,
+          kt = Bt && !tt ? new tr(Bt, {
+            wrap: Ot,
+            tier: jt,
+            phone: ht
           }) : null,
-          Ri = () => {
-            null === ei || void 0 === ei || ei.resize()
+          St = () => {
+            null === kt || void 0 === kt || kt.resize()
           };
-        window.addEventListener("resize", Ri),
-          function(ii) {
-            for (const ui of ["wobble", "pop", "sparkle", "sting"]) ni.soundManager.preload(fi(ui, ii))
-          }(gi), yi("arrive");
-        const Wi = new Ki({
-          box: Gu.box.current,
-          body: Gu.body.current,
-          lid: Gu.lid.current,
-          seam: Gu.seam.current,
-          character: Gu.character.current,
-          ring: Gu.ring.current,
-          beam: Gu.beam.current,
-          flash: Gu.flash.current,
-          shake: Gu.shake.current
+        window.addEventListener("resize", St),
+          function(tt) {
+            for (const rt of ["wobble", "pop", "sparkle", "sting"]) mt.soundManager.preload(st(rt, tt))
+          }(jt), Vt("arrive");
+        const Nt = new Tt({
+          box: Lr.box.current,
+          body: Lr.body.current,
+          lid: Lr.lid.current,
+          seam: Lr.seam.current,
+          character: Lr.character.current,
+          ring: Lr.ring.current,
+          beam: Lr.beam.current,
+          flash: Lr.flash.current,
+          shake: Lr.shake.current
         }, {
-          tier: gi,
-          timeline: xi(gi),
-          reducedMotion: ii,
-          fx: ei,
-          onPhase: yi,
+          tier: jt,
+          timeline: qt(jt),
+          reducedMotion: tt,
+          fx: kt,
+          onPhase: Vt,
           onOpened: () => {
-            var ii;
-            ti || ((0, Gi.reportAnalyticsClick)({
+            var tt;
+            wt || ((0, Yt.reportAnalyticsClick)({
               id: "gift.open_anim",
-              value: Hi
-            }), null === (ii = ui.onOpened) || void 0 === ii || ii.call(ui))
+              value: Ft
+            }), null === (tt = rt.onOpened) || void 0 === tt || tt.call(rt))
           }
         });
-        return iu.current = Wi, Wi.arrive(), () => {
-          window.removeEventListener("resize", Ri), Wi.dispose(), ei && (! function(ii) {
-            if (ii.frameMs.length < 10) return;
-            const ui = [...ii.frameMs].sort(((ii, ui) => ii - ui)),
-              Ui = {
-                frames: ui.length,
-                medianFps: Math.round(1e3 / Math.max(ui[Math.floor(ui.length / 2)], 1)),
-                p95FrameMs: Math.round(ui[Math.floor(.95 * ui.length)])
+        return Et.current = Nt, Nt.arrive(), () => {
+          window.removeEventListener("resize", St), Nt.dispose(), kt && (! function(tt) {
+            if (tt.frameMs.length < 10) return;
+            const rt = [...tt.frameMs].sort(((tt, rt) => tt - rt)),
+              Bt = {
+                frames: rt.length,
+                medianFps: Math.round(1e3 / Math.max(rt[Math.floor(rt.length / 2)], 1)),
+                p95FrameMs: Math.round(rt[Math.floor(.95 * rt.length)])
               };
-            window.giftOpeningFrames = Ui, console.info("[gift-opening] frames", Ui)
-          }(ei), ei.stop())
+            window.giftOpeningFrames = Bt, console.info("[gift-opening] frames", Bt)
+          }(kt), kt.stop())
         }
-      }), [Fi]);
-      const Iu = () => {
-          (0, Oi.e)(ui)
+      }), [At]);
+      const Yr = () => {
+          (0, Qt.b)(rt)
         },
-        vu = () => {
-          var ii;
-          ti || (0, Gi.reportAnalyticsClick)({
+        Dr = () => {
+          var tt;
+          wt || (0, Yt.reportAnalyticsClick)({
             id: "gift.open_skip",
-            value: `${Hi}:${Ni}`
-          }), null === (ii = iu.current) || void 0 === ii || ii.skip()
+            value: `${Ft}:${Ct}`
+          }), null === (tt = Et.current) || void 0 === tt || tt.skip()
         },
-        Su = Mi || Bi,
-        Pu = "arrive" === Ni || "wait" === Ni || "charge" === Ni,
-        Du = "charge" === Ni || "reveal" === Ni || "card" === Ni || "wait" === Ni && Su,
-        Zu = {
-          "--gift-tier": ai[gi]
+        dr = ot || It,
+        xr = "arrive" === Ct || "wait" === Ct || "charge" === Ct,
+        nr = "charge" === Ct || "reveal" === Ct || "card" === Ct || "wait" === Ct && dr,
+        Ur = {
+          "--gift-tier": zt[jt]
         };
-      return (0, Yi.jsx)(vi.d, {
+      return (0, Kt.jsx)(dt.d, {
         className: "GiftOpeningScreen",
-        close: "done" === Ni ? Iu : Du ? vu : () => {},
+        close: "done" === Ct ? Yr : nr ? Dr : () => {},
         togglePointerLock: !0,
         forcePointerUnlock: !0,
         globallyUniqueKey: "giftOpening",
         closeOnPressBackground: !1,
-        children: (0, Yi.jsxs)("div", {
-          className: Wi()("GiftOpening", `GiftOpeningTier${gi}`, `GiftOpeningPhase_${Ni}`),
-          style: Zu,
-          ref: Gu.shake,
-          children: [(0, Yi.jsx)("div", {
+        children: (0, Kt.jsxs)("div", {
+          className: Nt()("GiftOpening", `GiftOpeningTier${jt}`, `GiftOpeningPhase_${Ct}`),
+          style: Ur,
+          ref: Lr.shake,
+          children: [(0, Kt.jsx)("div", {
             className: "GiftOpeningBackdrop"
-          }), (0, Yi.jsx)("div", {
+          }), (0, Kt.jsx)("div", {
             className: "GiftOpeningRays"
-          }), (0, Yi.jsxs)("div", {
+          }), (0, Kt.jsxs)("div", {
             className: "GiftOpeningStage",
-            children: [(0, Yi.jsx)("div", {
+            children: [(0, Kt.jsx)("div", {
               className: "GiftOpeningBeam",
-              ref: Gu.beam
-            }), (0, Yi.jsxs)("div", {
+              ref: Lr.beam
+            }), (0, Kt.jsxs)("div", {
               className: "GiftOpeningCharacter",
-              ref: Gu.character,
-              children: [(0, Yi.jsx)(Zi.b, {
-                ref: Ci,
+              ref: Lr.character,
+              children: [(0, Kt.jsx)(Mt.e, {
+                ref: Rt,
                 framing: "store",
                 owner: "other",
-                turntableFromYaw: Pu ? null : Ii.e.store.yaw,
+                turntableFromYaw: xr ? null : Dt.d.store.yaw,
                 onReady: () => {
-                  var ii, ui;
-                  null === (ii = Ci.current) || void 0 === ii || ii.resetCamera(), null === (ui = Ci.current) || void 0 === ui || ui.setAllCosmetics(Ei.cosmetics)
+                  var tt, rt;
+                  null === (tt = Rt.current) || void 0 === tt || tt.resetCamera(), null === (rt = Rt.current) || void 0 === rt || rt.setAllCosmetics(pt.cosmetics)
                 },
                 onDrawn: () => {
-                  bi(!0)
+                  et(!0)
                 },
                 onSetupFailed: () => {
-                  wi(!0)
+                  vt(!0)
                 }
-              }), !Pu && Ji && (0, Yi.jsx)("div", {
+              }), !xr && Ht && (0, Kt.jsx)("div", {
                 className: "GiftOpeningHead",
-                children: (0, Yi.jsx)(Xi.b, {
-                  cosmetics: Ei.cosmetics
+                children: (0, Kt.jsx)(it.c, {
+                  cosmetics: pt.cosmetics
                 })
-              }), Ei.badge && (0, Yi.jsx)("div", {
+              }), pt.badge && (0, Kt.jsx)("div", {
                 className: "GiftOpeningBadge",
-                children: "gems" === Ei.badge ? (0, Yi.jsx)(Di.k, {}) : (0, Yi.jsx)(Pi.e, {
+                children: "gems" === pt.badge ? (0, Kt.jsx)(Ut.i, {}) : (0, Kt.jsx)(nt.b, {
                   name: "bolt"
                 })
               })]
-            }), (0, Yi.jsx)(si, {
-              wrap: qi,
-              className: Wi()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === Ni
+            }), (0, Kt.jsx)(Xt, {
+              wrap: Ot,
+              className: Nt()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === Ct
               }),
-              rootRef: Gu.box,
-              bodyRef: Gu.body,
-              lidRef: Gu.lid,
-              seamRef: Gu.seam
-            }), (0, Yi.jsx)("div", {
+              rootRef: Lr.box,
+              bodyRef: Lr.body,
+              lidRef: Lr.lid,
+              seamRef: Lr.seam
+            }), (0, Kt.jsx)("div", {
               className: "GiftOpeningRing",
-              ref: Gu.ring
+              ref: Lr.ring
             })]
-          }), (0, Yi.jsx)("canvas", {
+          }), (0, Kt.jsx)("canvas", {
             className: "GiftOpeningFx",
-            ref: Gu.canvas
-          }), (0, Yi.jsx)("div", {
+            ref: Lr.canvas
+          }), (0, Kt.jsx)("div", {
             className: "GiftOpeningFlash",
-            ref: Gu.flash
-          }), Pu && (0, Yi.jsxs)("div", {
+            ref: Lr.flash
+          }), xr && (0, Kt.jsxs)("div", {
             className: "GiftOpeningTitle",
-            children: [(0, Yi.jsx)("div", {
+            children: [(0, Kt.jsx)("div", {
               className: "SmallTextBold",
-              children: Ui("giftOpening:sentYou", {
-                name: di.senderName
+              children: Bt("giftOpening:sentYou", {
+                name: Zt.senderName
               })
-            }), (0, Yi.jsx)(ki, {
-              gift: di
+            }), (0, Kt.jsx)(ct, {
+              gift: Zt
             })]
-          }), "wait" === Ni && Su && (0, Yi.jsx)("div", {
+          }), "wait" === Ct && dr && (0, Kt.jsx)("div", {
             className: "GiftOpeningHint SmallTextBold",
-            children: Ui("giftOpening:tapToOpen")
-          }), (0, Yi.jsx)(ri, {
-            gift: di,
-            shown: "card" === Ni || "done" === Ni
-          }), "done" !== Ni && (0, Yi.jsx)("button", {
+            children: Bt("giftOpening:tapToOpen")
+          }), (0, Kt.jsx)(Pt, {
+            gift: Zt,
+            shown: "card" === Ct || "done" === Ct
+          }), "done" !== Ct && (0, Kt.jsx)("button", {
             type: "button",
             className: "GiftOpeningTap",
             "data-pad-default-focus": !0,
-            "aria-label": Ui("giftOpening:tapToOpen"),
+            "aria-label": Bt("giftOpening:tapToOpen"),
             onClick: () => {
-              var ii;
-              ("wait" !== Ni || Su) && (null === (ii = iu.current) || void 0 === ii || ii.tap())
+              var tt;
+              ("wait" !== Ct || dr) && (null === (tt = Et.current) || void 0 === tt || tt.tap())
             }
-          }), Du && (0, Yi.jsxs)(Si.f, {
+          }), nr && (0, Kt.jsxs)(xt.j, {
             className: "GiftOpeningSkip",
-            onClick: vu,
-            children: [Ui("giftOpening:skip"), " ", (0, Yi.jsx)(Pi.e, {
+            onClick: Dr,
+            children: [Bt("giftOpening:skip"), " ", (0, Kt.jsx)(nt.b, {
               name: "arrow-right"
             })]
-          }), "done" === Ni && (0, Yi.jsx)(ji, {
-            gift: di,
-            preview: ti,
-            analyticsValue: Hi,
+          }), "done" === Ct && (0, Kt.jsx)(bt, {
+            gift: Zt,
+            preview: wt,
+            analyticsValue: Ft,
             onReplay: () => {
-              Ai(Fi + 1)
+              lt(At + 1)
             },
-            onClose: Iu
+            onClose: Yr
           })]
         })
       })
     }
   },
-  39004: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      soundManager: () => zi,
-      soundVolumes: () => Xi
+  39058: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      soundManager: () => ft,
+      soundVolumes: () => it
     });
-    var ei = Ui(13801),
-      Ri = Ui(8195),
-      Wi = Ui(13794),
-      mi = Ui(39007),
-      li = Ui(39046),
-      Gi = Ui(31),
-      Ii = Ui(22),
-      vi = Ui(39015),
-      Si = Ui(39018),
-      Pi = Ui(39022),
-      Di = Ui(39034),
-      Zi = Ui(39041);
-    const Xi = {
+    var kt = Bt(13672),
+      St = Bt(8159),
+      Nt = Bt(13665),
+      gt = Bt(39064),
+      Lt = Bt(39109),
+      Yt = Bt(19),
+      Dt = Bt(13),
+      dt = Bt(39069),
+      xt = Bt(39073),
+      nt = Bt(39075),
+      Ut = Bt(39091),
+      Mt = Bt(39103);
+    const it = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class Qi {
-      constructor(ii, ui) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new li.d, this._volumeMultiplier.setMultiplierType("globalVolume", ui), this._howl = (0, mi.countDecodesAs)(new Ri.Howl({
-          src: [...(0, ei.n)(ii).src],
+    class Wt {
+      constructor(tt, rt) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new Lt.e, this._volumeMultiplier.setMultiplierType("globalVolume", rt), this._howl = (0, gt.countDecodesAs)(new St.Howl({
+          src: [...(0, kt.v)(tt).src],
           pool: 15
         }), "sound")
       }
       play() {
-        const ii = this._howl.play(Wi.b);
-        (0, Wi.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), ii);
-        const ui = {
+        const tt = this._howl.play(Nt.e);
+        (0, Nt.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), tt);
+        const rt = {
           stop: () => {
-            var Ui;
-            return null === (Ui = this.liveHowl()) || void 0 === Ui || Ui.stop(ii), ui
+            var Bt;
+            return null === (Bt = this.liveHowl()) || void 0 === Bt || Bt.stop(tt), rt
           },
-          fade: (Ui, ei, Ri) => {
-            var Wi;
-            return null === (Wi = this.liveHowl()) || void 0 === Wi || Wi.fade(Ui, ei, Ri, ii), ui
+          fade: (Bt, kt, St) => {
+            var Nt;
+            return null === (Nt = this.liveHowl()) || void 0 === Nt || Nt.fade(Bt, kt, St, tt), rt
           },
-          rate: Ui => {
-            var ei;
-            return null === (ei = this.liveHowl()) || void 0 === ei || ei.rate(Ui, ii), ui
+          rate: Bt => {
+            var kt;
+            return null === (kt = this.liveHowl()) || void 0 === kt || kt.rate(Bt, tt), rt
           },
-          setRelativeVolume: Ui => {
-            if (Ui > 1) throw new Error("Volume should be <= 1");
-            const ei = Ii.c.get("soundOnFromAd") ? Ui : 0,
-              Ri = this.liveHowl();
-            return Ri && (0, Wi.c)(Ri, Math.min(1, ei * this._volumeMultiplier.getTotalMultipliedVal()), ii), ui
+          setRelativeVolume: Bt => {
+            if (Bt > 1) throw new Error("Volume should be <= 1");
+            const kt = Dt.e.get("soundOnFromAd") ? Bt : 0,
+              St = this.liveHowl();
+            return St && (0, Nt.f)(St, Math.min(1, kt * this._volumeMultiplier.getTotalMultipliedVal()), tt), rt
           }
         };
-        return ui
+        return rt
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1208,70 +1208,70 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Wi.f)(this._howl, (() => {
+        (0, Nt.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(ii) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ii), this._howl.volume(ii)
+      setGlobalVolume(tt) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", tt), this._howl.volume(tt)
       }
     }
-    const zi = new class {
+    const ft = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gi.h.subscribe("appManagerUpdated|soundVolume", (ii => {
-          for (const ui of Object.values(this.stereoSounds)) ui.setGlobalVolume(ii)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Yt.g.subscribe("appManagerUpdated|soundVolume", (tt => {
+          for (const rt of Object.values(this.stereoSounds)) rt.setGlobalVolume(tt)
         }))
       }
-      play(ii, ui) {
-        const Ui = this.loadSound(this.stereoSounds, ii).play();
-        return Ui.setRelativeVolume(ui), Ui
+      play(tt, rt) {
+        const Bt = this.loadSound(this.stereoSounds, tt).play();
+        return Bt.setRelativeVolume(rt), Bt
       }
-      preload(ii) {
-        const ui = (0, ei.i)(ii) ? [ii] : (0, ei.r)(ii);
-        if (0 === ui.length) throw new Error(`Invalid sound name ${ii} (no sound has it or starts with it)`);
-        for (const Ui of ui) this.loadSound(this.stereoSounds, Ui)
+      preload(tt) {
+        const rt = (0, kt.q)(tt) ? [tt] : (0, kt.y)(tt);
+        if (0 === rt.length) throw new Error(`Invalid sound name ${tt} (no sound has it or starts with it)`);
+        for (const Bt of rt) this.loadSound(this.stereoSounds, Bt)
       }
-      preloadAtIdle(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pi.f;
-        const Ui = ii.filter((ii => !this.idlePreloads.has(ii)));
-        for (const Ri of Ui) this.idlePreloads.add(Ri);
-        const ei = this.idlePreloadGeneration;
-        (0, Si.b)(Ui, {
-          ...ui,
-          YU: () => ei !== this.idlePreloadGeneration,
-          fetchFile: ii => {
-            this.idlePreloads.delete(ii);
+      preloadAtIdle(tt) {
+        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nt.c;
+        const Bt = tt.filter((tt => !this.idlePreloads.has(tt)));
+        for (const St of Bt) this.idlePreloads.add(St);
+        const kt = this.idlePreloadGeneration;
+        (0, xt.c)(Bt, {
+          ...rt,
+          PB: () => kt !== this.idlePreloadGeneration,
+          fetchFile: tt => {
+            this.idlePreloads.delete(tt);
             try {
-              return this.preload(ii), Promise.resolve()
-            } catch (ui) {
-              return Promise.reject(ui)
+              return this.preload(tt), Promise.resolve()
+            } catch (rt) {
+              return Promise.reject(rt)
             }
           }
         })
       }
-      loadSound(ii, ui) {
-        const Ui = ii[ui];
-        if (Ui) return Ui;
-        const Ri = this.makeSound(ii, ui);
-        for (const mi of null !== (Wi = (0, ei.j)(ui)) && void 0 !== Wi ? Wi : []) {
-          var Wi;
-          ii[mi] || this.makeSound(ii, mi)
+      loadSound(tt, rt) {
+        const Bt = tt[rt];
+        if (Bt) return Bt;
+        const St = this.makeSound(tt, rt);
+        for (const gt of null !== (Nt = (0, kt.t)(rt)) && void 0 !== Nt ? Nt : []) {
+          var Nt;
+          tt[gt] || this.makeSound(tt, gt)
         }
-        return Ri
+        return St
       }
-      makeSound(ii, ui) {
-        (0, Di.b)(ui);
-        const Ui = new Qi(ui, Ii.c.get("soundVolume"));
-        return ii[ui] = Ui, Ui
+      makeSound(tt, rt) {
+        (0, Ut.c)(rt);
+        const Bt = new Wt(rt, Dt.e.get("soundVolume"));
+        return tt[rt] = Bt, Bt
       }
       freeSoundsAfterGame() {
-        (0, Zi.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Mt.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [ii, ui] of Object.entries(this.stereoSounds)) !vi.d.has((0, ei.e)(ii)) && ui.loaded() && (ui.unloadOnceIdle(), delete this.stereoSounds[ii])
+        for (const [tt, rt] of Object.entries(this.stereoSounds)) !dt.b.has((0, kt.k)(tt)) && rt.loaded() && (rt.unloadOnceIdle(), delete this.stereoSounds[tt])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

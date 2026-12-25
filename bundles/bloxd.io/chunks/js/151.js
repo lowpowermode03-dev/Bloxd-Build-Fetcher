@@ -1,295 +1,295 @@
 export const id = 151;
 export const ids = [151];
 export const modules = {
-  10315: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return ii.active.reduce(((ii, ui) => ii + ui.cores), ui)
+  10302: (tt, rt, Bt) => {
+    function kt(tt, rt) {
+      return tt.active.reduce(((tt, rt) => tt + rt.cores), rt)
     }
 
-    function Ri(ii, ui, Ui) {
-      const Ri = ui - ii.freeCores;
-      if (Ri <= 0) return null;
-      const Wi = ei(ii, ui);
-      if (ii.ownedCores < ui) return {
-        shortBy: Ri,
+    function St(tt, rt, Bt) {
+      const St = rt - tt.freeCores;
+      if (St <= 0) return null;
+      const Nt = kt(tt, rt);
+      if (tt.ownedCores < rt) return {
+        shortBy: St,
         kind: "ownTooFew",
-        owned: ii.ownedCores,
-        delegated: Wi - ui,
-        upgradeTo: Wi
+        owned: tt.ownedCores,
+        delegated: Nt - rt,
+        upgradeTo: Nt
       };
-      const mi = Wi - ii.ownedCores;
-      let li = 0;
-      const Gi = [],
-        Ii = [];
-      for (const ei of ii.active) ei.unlocked || ei.lockedUntil <= Ui ? (li += ei.cores, Gi.push(ei)) : Ii.push(ei);
-      if (li >= mi) return {
-        shortBy: Ri,
+      const gt = Nt - tt.ownedCores;
+      let Lt = 0;
+      const Yt = [],
+        Dt = [];
+      for (const kt of tt.active) kt.unlocked || kt.lockedUntil <= Bt ? (Lt += kt.cores, Yt.push(kt)) : Dt.push(kt);
+      if (Lt >= gt) return {
+        shortBy: St,
         kind: "freeable",
-        upgradeTo: Wi
+        upgradeTo: Nt
       };
-      Ii.sort(((ii, ui) => ii.lockedUntil - ui.lockedUntil));
-      let vi = Ui;
-      for (const ei of Ii) {
-        if (li >= mi && ei.lockedUntil > vi) break;
-        vi = ei.lockedUntil, Gi.push(ei), li += ei.cores
+      Dt.sort(((tt, rt) => tt.lockedUntil - rt.lockedUntil));
+      let dt = Bt;
+      for (const kt of Dt) {
+        if (Lt >= gt && kt.lockedUntil > dt) break;
+        dt = kt.lockedUntil, Yt.push(kt), Lt += kt.cores
       }
-      Gi.sort(((ii, ui) => ui.cores - ii.cores));
-      const Si = [];
-      let Pi = 0,
-        Di = 0;
-      for (const [ei, Qi] of Gi.entries()) {
-        if (Pi >= mi) break;
-        Si.push(Qi), Pi += Qi.cores, Di = ei
+      Yt.sort(((tt, rt) => rt.cores - tt.cores));
+      const xt = [];
+      let nt = 0,
+        Ut = 0;
+      for (const [kt, Wt] of Yt.entries()) {
+        if (nt >= gt) break;
+        xt.push(Wt), nt += Wt.cores, Ut = kt
       }
-      const Zi = Si[Si.length - 1],
-        Xi = Gi.findLast(((ii, ui) => ui > Di && Pi - Zi.cores + ii.cores >= mi));
-      return void 0 !== Xi && (Si[Si.length - 1] = Xi), {
-        shortBy: Ri,
+      const Mt = xt[xt.length - 1],
+        it = Yt.findLast(((tt, rt) => rt > Ut && nt - Mt.cores + tt.cores >= gt));
+      return void 0 !== it && (xt[xt.length - 1] = it), {
+        shortBy: St,
         kind: "locked",
-        until: vi,
-        toEnd: Si,
-        upgradeTo: Wi
+        until: dt,
+        toEnd: xt,
+        upgradeTo: Nt
       }
     }
 
-    function Wi(ii, ui) {
-      return ui && "ownTooFew" === (null === ii || void 0 === ii ? void 0 : ii.kind) && 0 === ii.owned && 0 === ii.delegated
+    function Nt(tt, rt) {
+      return rt && "ownTooFew" === (null === tt || void 0 === tt ? void 0 : tt.kind) && 0 === tt.owned && 0 === tt.delegated
     }
 
-    function mi(ii) {
-      return "ownTooFew" === ii.kind && 0 === ii.owned && ii.delegated > 0
+    function gt(tt) {
+      return "ownTooFew" === tt.kind && 0 === tt.owned && tt.delegated > 0
     }
-    Ui.d(ui, {
-      b: () => Ri,
-      d: () => mi,
-      g: () => ei,
-      j: () => Wi
+    Bt.d(rt, {
+      c: () => St,
+      e: () => gt,
+      f: () => kt,
+      i: () => Nt
     })
   },
-  10267: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => ci
+  10255: (tt, rt, Bt) => {
+    Bt.r(rt), Bt.d(rt, {
+      default: () => ut
     });
-    var ei = Ui(80),
-      Ri = Ui(10270),
-      Wi = Ui(10278),
-      mi = Ui(10292),
-      li = Ui(10297),
-      Gi = Ui(7820),
-      Ii = Ui(1470),
-      vi = Ui(1845),
-      Si = Ui(1956),
-      Pi = Ui(10304),
-      Di = Ui(1939),
-      Zi = Ui(10242),
-      Xi = Ui(1397),
-      Qi = Ui(5097),
-      zi = Ui(10313),
-      Yi = Ui(10315),
-      di = Ui(10318),
-      si = Ui(10324),
-      Oi = Ui(10337),
-      ti = Ui(5180),
-      Ti = Ui(10341),
-      qi = Ui(1366);
+    var kt = Bt(69),
+      St = Bt(10262),
+      Nt = Bt(10264),
+      gt = Bt(10280),
+      Lt = Bt(10287),
+      Yt = Bt(7762),
+      Dt = Bt(1452),
+      dt = Bt(1815),
+      xt = Bt(1912),
+      nt = Bt(10291),
+      Ut = Bt(1902),
+      Mt = Bt(10233),
+      it = Bt(1366),
+      Wt = Bt(4987),
+      ft = Bt(10294),
+      Kt = Bt(10302),
+      Zt = Bt(10308),
+      Xt = Bt(10315),
+      Qt = Bt(10330),
+      wt = Bt(5057),
+      ht = Bt(10338),
+      Ot = Bt(1338);
 
-    function gi(ii) {
+    function jt(tt) {
       let {
-        noneSold: ui,
-        startOnCores: Ui,
-        loadingLevels: ei
-      } = ii;
+        noneSold: rt,
+        startOnCores: Bt,
+        loadingLevels: kt
+      } = tt;
       const {
-        t: Ri
-      } = (0, Ii.H)(), {
-        plans: Wi,
-        loadFailed: li,
-        retry: Gi,
-        purchaseUnderWay: vi,
-        subscribeHeld: Pi,
-        notice: Di,
-        subscribePlan: Zi
-      } = (0, mi.d)(ti.d);
-      return li ? (0, qi.jsx)(Ti.h, {
-        retry: Gi
-      }) : 0 === (null === Wi || void 0 === Wi ? void 0 : Wi.length) ? ui : null === Wi && 0 === ei.length ? null === ui ? null : (0, qi.jsx)("div", {
+        t: St
+      } = (0, Dt.B)(), {
+        plans: Nt,
+        loadFailed: Lt,
+        retry: Yt,
+        purchaseUnderWay: dt,
+        subscribeHeld: nt,
+        notice: Ut,
+        subscribePlan: Mt
+      } = (0, gt.d)(wt.c);
+      return Lt ? (0, Ot.jsx)(ht.g, {
+        retry: Yt
+      }) : 0 === (null === Nt || void 0 === Nt ? void 0 : Nt.length) ? rt : null === Nt && 0 === kt.length ? null === rt ? null : (0, Ot.jsx)("div", {
         className: "MemberCoresPageMessage",
-        children: (0, qi.jsx)(Si.e, {})
-      }) : (0, qi.jsxs)("section", {
+        children: (0, Ot.jsx)(xt.c, {})
+      }) : (0, Ot.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [(0, qi.jsx)("div", {
+        children: [(0, Ot.jsx)("div", {
           className: "MemberCoresNote",
-          children: Ri("memberCores:getNote")
-        }), (0, qi.jsx)(Ti.d, {
-          plans: Wi,
-          loadingLevels: ei,
-          actionLabel: ii => Ri("payments:subscribe", {
-            price: ii
+          children: St("memberCores:getNote")
+        }), (0, Ot.jsx)(ht.c, {
+          plans: Nt,
+          loadingLevels: kt,
+          actionLabel: tt => St("payments:subscribe", {
+            price: tt
           }),
-          busy: vi,
-          paymentPending: Pi,
-          notice: Di,
+          busy: dt,
+          paymentPending: nt,
+          notice: Ut,
           analyticsClick: {
             id: "store.buy",
             value: "memberCores"
           },
-          startOnCores: Ui,
-          onChoose: ii => {
-            Zi(ii, "memberCores")
+          startOnCores: Bt,
+          onChoose: tt => {
+            Mt(tt, "memberCores")
           }
         })]
       })
     }
-    var ri = Ui(2735),
-      ki = Ui(10283),
-      ji = Ui(5361),
-      ni = Ui(1803),
-      Vi = Ui(2990),
-      Hi = Ui(10332),
-      Ei = Ui(10344);
+    var Pt = Bt(2706),
+      ct = Bt(10271),
+      bt = Bt(5237),
+      mt = Bt(1781),
+      yt = Bt(2939),
+      Ft = Bt(10321),
+      pt = Bt(10340);
 
-    function fi(ii) {
+    function st(tt) {
       let {
-        management: ui,
-        renewalMoves: Ui,
-        ownedCores: Ri,
-        delegations: li
-      } = ii;
+        management: rt,
+        renewalMoves: Bt,
+        ownedCores: St,
+        delegations: Lt
+      } = tt;
       const {
-        t: Gi,
-        selectedLanguage: vi
-      } = (0, Ii.H)(), [Si, Pi] = (0, ei.useState)(!1), {
-        plans: Di,
-        loadFailed: Zi,
-        retry: Xi
-      } = (0, mi.d)(ti.d), {
-        subscription: Qi,
-        levels: zi,
-        movingTo: Yi
-      } = Ui, {
-        busy: di,
-        change: si
-      } = ui, Oi = ii => (0, Hi.d)(vi.code, ii, Qi.info.currentPeriodEnd), gi = null === Di ? null : (0, Wi.i)(Di, zi), fi = zi.every((ii => ii < Ri)), Ni = Qi.actions.planChangedToday;
-      return (0, qi.jsxs)("section", {
+        t: Yt,
+        selectedLanguage: dt
+      } = (0, Dt.B)(), [xt, nt] = (0, kt.useState)(!1), {
+        plans: Ut,
+        loadFailed: Mt,
+        retry: it
+      } = (0, gt.d)(wt.c), {
+        subscription: Wt,
+        levels: ft,
+        movingTo: Kt
+      } = Bt, {
+        busy: Zt,
+        change: Xt
+      } = rt, Qt = tt => (0, Ft.d)(dt.code, tt, Wt.info.currentPeriodEnd), jt = null === Ut ? null : (0, Nt.f)(Ut, ft), st = ft.every((tt => tt < St)), Ct = Wt.actions.planChangedToday;
+      return (0, Ot.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [null !== Yi && (0, qi.jsxs)("div", {
+        children: [null !== Kt && (0, Ot.jsxs)("div", {
           className: "MemberCoresNote",
-          children: [Gi("memberCores:movingTo", {
-            cores: (0, ri.C)(Yi),
-            date: Oi("memberCores:movingTo")
-          }), Qi.actions.cancelChangeAtRenewal && (0, qi.jsxs)(qi.Fragment, {
-            children: [" ", (0, qi.jsx)(Vi.d, {
-              disabled: di,
+          children: [Yt("memberCores:movingTo", {
+            cores: (0, Pt.K)(Kt),
+            date: Qt("memberCores:movingTo")
+          }), Wt.actions.cancelChangeAtRenewal && (0, Ot.jsxs)(Ot.Fragment, {
+            children: [" ", (0, Ot.jsx)(yt.e, {
+              disabled: Zt,
               analyticsClick: {
                 id: "store.member_cores_renewal",
                 value: "keep"
               },
               onClick: () => {
-                si({
+                Xt({
                   changeAtRenewalTo: null
                 })
               },
-              children: Gi("memberCores:keepPlan", {
-                cores: (0, ri.C)(Ri)
+              children: Yt("memberCores:keepPlan", {
+                cores: (0, Pt.K)(St)
               })
             })]
           })]
-        }), !Si && zi.length > 0 && 0 !== (null === gi || void 0 === gi ? void 0 : gi.length) && (0, qi.jsx)(Vi.d, {
+        }), !xt && ft.length > 0 && 0 !== (null === jt || void 0 === jt ? void 0 : jt.length) && (0, Ot.jsx)(yt.e, {
           className: "MemberCoresRenewalLink",
-          disabled: di || Ni,
+          disabled: Zt || Ct,
           onClick: () => {
-            Pi(!0)
+            nt(!0)
           },
-          children: fi ? Gi("memberCores:moveDown") : Gi("memberCores:changeAtRenewal", {
-            date: Oi("memberCores:changeAtRenewal")
+          children: st ? Yt("memberCores:moveDown") : Yt("memberCores:changeAtRenewal", {
+            date: Qt("memberCores:changeAtRenewal")
           })
-        }), Si && Zi && (0, qi.jsx)(Ti.h, {
-          retry: Xi
-        }), Si && !Zi && (0, qi.jsx)(Ti.d, {
-          plans: gi,
-          loadingLevels: zi,
-          actionLabel: () => Gi("memberCores:moveOn", {
-            date: Oi("memberCores:moveOn")
+        }), xt && Mt && (0, Ot.jsx)(ht.g, {
+          retry: it
+        }), xt && !Mt && (0, Ot.jsx)(ht.c, {
+          plans: jt,
+          loadingLevels: ft,
+          actionLabel: () => Yt("memberCores:moveOn", {
+            date: Qt("memberCores:moveOn")
           }),
-          busy: di,
+          busy: Zt,
           notice: null,
-          closed: Ni,
+          closed: Ct,
           analyticsClick: {
             id: "store.member_cores_renewal",
             value: "move"
           },
           quiet: !0,
-          startOnCores: Math.max(...zi),
-          onChoose: ii => {
-            si({
-              changeAtRenewalTo: ii.pkg.productId
-            }, (() => async function(ii, ui, Ui, ei, Ri) {
-              const Wi = (0, ri.C)(ii.cores),
-                mi = (0, ri.C)(ui),
-                li = Ui.length > 0,
-                Gi = 1 === Ui.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
-                vi = (0, ji.d)(((ii, ui) => (0, Ii.C)(ei, ii, ui)), ii.pkg, "long");
-              return !0 === await ni.NotificationProvider.showPromptPopup({
+          startOnCores: Math.max(...ft),
+          onChoose: tt => {
+            Xt({
+              changeAtRenewalTo: tt.pkg.productId
+            }, (() => async function(tt, rt, Bt, kt, St) {
+              const Nt = (0, Pt.K)(tt.cores),
+                gt = (0, Pt.K)(rt),
+                Lt = Bt.length > 0,
+                Yt = 1 === Bt.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
+                dt = (0, bt.f)(((tt, rt) => (0, Dt.w)(kt, tt, rt)), tt.pkg, "long");
+              return !0 === await mt.NotificationProvider.showPromptPopup({
                 title: "memberCores:moveTitle",
-                subtitle: li ? Gi : "memberCores:moveKeeps",
+                subtitle: Lt ? Yt : "memberCores:moveKeeps",
                 textOpts: {
                   title: {
-                    cores: Wi,
-                    date: (0, Hi.d)(ei, "memberCores:moveTitle", Ri)
+                    cores: Nt,
+                    date: (0, Ft.d)(kt, "memberCores:moveTitle", St)
                   },
-                  subtitle: li ? {
-                    owned: mi,
-                    cores: Wi,
-                    price: vi,
-                    memberships: (0, Ei.b)(ei, Gi, Ui)
+                  subtitle: Lt ? {
+                    owned: gt,
+                    cores: Nt,
+                    price: dt,
+                    memberships: (0, pt.b)(kt, Yt, Bt)
                   } : {
-                    owned: mi,
-                    cores: Wi,
-                    price: vi
+                    owned: gt,
+                    cores: Nt,
+                    price: dt
                   },
                   confirmText: {
-                    cores: Wi
+                    cores: Nt
                   },
                   cancelText: {
-                    cores: mi
+                    cores: gt
                   }
                 },
                 confirmText: "memberCores:moveConfirm",
                 confirmTooltip: "",
                 cancelText: "memberCores:keepPlan",
                 cancelTooltip: "",
-                tone: li ? "destructive" : "neutral",
+                tone: Lt ? "destructive" : "neutral",
                 unlockPointerKey: "memberCoresRenewalMove"
               }).getResult()
-            }(ii, Ri, (0, ki.d)(li, ii.cores), vi.code, Qi.info.currentPeriodEnd))).then((ii => {
-              Pi(ii)
+            }(tt, St, (0, ct.e)(Lt, tt.cores), dt.code, Wt.info.currentPeriodEnd))).then((tt => {
+              nt(tt)
             }))
           }
         })]
       })
     }
-    var Ni = Ui(10347),
-      yi = Ui(5961);
+    var Ct = Bt(10344),
+      Vt = Bt(5817);
 
-    function Ki(ii) {
-      var ui;
+    function Tt(tt) {
+      var rt;
       let {
-        whereToLook: Ui
-      } = ii;
+        whereToLook: Bt
+      } = tt;
       const {
-        t: ei
-      } = (0, Ii.H)(), Ri = null !== (ui = (0, di.c)()) && void 0 !== ui ? ui : [];
-      return 0 !== Ri.length || Ui ? (0, qi.jsxs)("section", {
+        t: kt
+      } = (0, Dt.B)(), St = null !== (rt = (0, Zt.h)()) && void 0 !== rt ? rt : [];
+      return 0 !== St.length || Bt ? (0, Ot.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [0 === Ri.length && (0, qi.jsx)("div", {
+        children: [0 === St.length && (0, Ot.jsx)("div", {
           className: "MemberCoresNote",
-          children: ei("memberCores:emptyNote")
-        }), Ri.length > 0 && (0, qi.jsxs)(qi.Fragment, {
-          children: [(0, qi.jsx)("h2", {
+          children: kt("memberCores:emptyNote")
+        }), St.length > 0 && (0, Ot.jsxs)(Ot.Fragment, {
+          children: [(0, Ot.jsx)("h2", {
             className: "MemberCoresSectionTitle",
-            children: ei("memberCores:storePitch")
-          }), (0, qi.jsx)(zi.c, {
-            games: Ri,
+            children: kt("memberCores:storePitch")
+          }), (0, Ot.jsx)(ft.b, {
+            games: St,
             layout: "page",
             analyticsValue: "page_game"
           })]
@@ -297,250 +297,250 @@ export const modules = {
       }) : null
     }
 
-    function ci() {
-      var ii, ui, Ui, zi, ti;
+    function ut() {
+      var tt, rt, Bt, ft, wt;
       const {
-        t: Ti
-      } = (0, Ii.H)(), {
-        isUserContextUpdating: ri
-      } = (0, Xi.d)(), {
-        data: ki,
-        failed: ji
-      } = (0, Ri.g)(), ni = (0, li.d)(Wi.u, !0), Vi = (0, mi.g)(ni), Hi = (0, mi.f)(ni), Ei = (0, yi.f)(), ci = (0, Zi.c)(null !== (ii = null === Ei || void 0 === Ei ? void 0 : Ei.gamePath) && void 0 !== ii ? ii : null), [oi, Fi] = (0, ei.useState)(!1), xi = null !== (ui = null === ki || void 0 === ki ? void 0 : ki.active) && void 0 !== ui ? ui : [], ai = (0, Wi.q)(ni.subscription, null !== (Ui = null === Hi || void 0 === Hi ? void 0 : Hi.movingTo) && void 0 !== Ui ? Ui : null, xi), Ai = ni.loaded && null === ni.subscription, Mi = (0, di.g)(Ai), bi = (0, Ri.e)(ki, ni), Ji = null === ki && (!ji || ri), wi = null !== ki && 0 === ki.ownedCores && 0 === xi.length, Bi = null !== Ei && null !== ki && ki.freeCores >= Ei.cores, Li = null === Ei || null === ki ? 0 : (0, Yi.g)(ki, Ei.cores), Ci = (0, qi.jsx)("div", {
+        t: ht
+      } = (0, Dt.B)(), {
+        isUserContextUpdating: Pt
+      } = (0, it.e)(), {
+        data: ct,
+        failed: bt
+      } = (0, St.h)(), mt = (0, Lt.f)(Nt.l, !0), yt = (0, gt.h)(mt), Ft = (0, gt.g)(mt), pt = (0, Vt.g)(), ut = (0, Mt.b)(null !== (tt = null === pt || void 0 === pt ? void 0 : pt.gamePath) && void 0 !== tt ? tt : null), [Jt, At] = (0, kt.useState)(!1), qt = null !== (rt = null === ct || void 0 === ct ? void 0 : ct.active) && void 0 !== rt ? rt : [], zt = (0, Nt.j)(mt.subscription, null !== (Bt = null === Ft || void 0 === Ft ? void 0 : Ft.movingTo) && void 0 !== Bt ? Bt : null, qt), lt = mt.loaded && null === mt.subscription, ot = (0, Zt.j)(lt), et = (0, St.e)(ct, mt), Ht = null === ct && (!bt || Pt), vt = null !== ct && 0 === ct.ownedCores && 0 === qt.length, It = null !== pt && null !== ct && ct.freeCores >= pt.cores, Gt = null === pt || null === ct ? 0 : (0, Kt.f)(ct, pt.cores), Rt = (0, Ot.jsx)("div", {
         className: "MemberCoresPageMessage",
-        children: (0, qi.jsx)("div", {
+        children: (0, Ot.jsx)("div", {
           className: "MemberCoresPageMessageText",
-          children: Ti("memberCores:noCores")
+          children: ht("memberCores:noCores")
         })
       });
-      return (0, qi.jsxs)("div", {
+      return (0, Ot.jsxs)("div", {
         className: "MemberCoresPage",
-        children: [(0, qi.jsx)("div", {
+        children: [(0, Ot.jsx)("div", {
           className: "MemberCoresPageBackground",
-          children: (0, qi.jsx)("div", {
+          children: (0, Ot.jsx)("div", {
             className: "MemberCoresPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Gi})`
+              backgroundImage: `url(${Yt})`
             }
           })
-        }), (0, qi.jsx)("div", {
+        }), (0, Ot.jsx)("div", {
           className: "MemberCoresPageHeader",
-          children: (0, qi.jsx)(Di.b, {
-            onClick: ci,
-            children: null === Ei ? Ti("general:back") : Ti("memberCores:backToGame", {
-              game: Ei.gameName
+          children: (0, Ot.jsx)(Ut.e, {
+            onClick: ut,
+            children: null === pt ? ht("general:back") : ht("memberCores:backToGame", {
+              game: pt.gameName
             })
           })
-        }), (0, qi.jsxs)("div", {
+        }), (0, Ot.jsxs)("div", {
           className: "MemberCoresPageBody",
-          children: [(0, qi.jsx)("h1", {
+          children: [(0, Ot.jsx)("h1", {
             className: "MemberCoresPageTitle FullyFancyText",
-            children: Ti("memberCores:title")
-          }), Ji && (0, qi.jsx)("div", {
+            children: ht("memberCores:title")
+          }), Ht && (0, Ot.jsx)("div", {
             className: "MemberCoresPageMessage",
-            children: (0, qi.jsx)(Si.e, {})
-          }), null === ki && !Ji && (0, qi.jsxs)("div", {
+            children: (0, Ot.jsx)(xt.c, {})
+          }), null === ct && !Ht && (0, Ot.jsxs)("div", {
             className: "MemberCoresPageMessage",
-            children: [(0, qi.jsx)(vi.e, {
+            children: [(0, Ot.jsx)(dt.b, {
               name: "face-dizzy"
-            }), (0, qi.jsx)("div", {
+            }), (0, Ot.jsx)("div", {
               className: "MemberCoresPageMessageText",
-              children: Ti("memberCores:loadFailed")
-            }), (0, qi.jsx)(Di.e, {
+              children: ht("memberCores:loadFailed")
+            }), (0, Ot.jsx)(Ut.g, {
               className: "MemberCoresButton",
-              loading: oi,
+              loading: Jt,
               onClick: () => {
-                Fi(!0), Ri.b.refresh().finally((() => {
-                  Fi(!1)
+                At(!0), St.b.refresh().finally((() => {
+                  At(!1)
                 }))
               },
-              children: Ti("general:tryAgain")
+              children: ht("general:tryAgain")
             })]
-          }), null !== ki && (0, qi.jsxs)(qi.Fragment, {
-            children: [(ki.ownedCores > 0 || null !== ni.subscription || ni.loadFailed) && (0, qi.jsxs)("section", {
+          }), null !== ct && (0, Ot.jsxs)(Ot.Fragment, {
+            children: [(ct.ownedCores > 0 || null !== mt.subscription || mt.loadFailed) && (0, Ot.jsxs)("section", {
               className: "MemberCoresSummary",
-              children: [ki.ownedCores > 0 && (0, qi.jsx)("div", {
+              children: [ct.ownedCores > 0 && (0, Ot.jsx)("div", {
                 className: "MemberCoresCount",
-                children: (0, qi.jsx)(Oi.d, {
-                  mine: ki,
+                children: (0, Ot.jsx)(Qt.c, {
+                  mine: ct,
                   amountClassName: "MemberCoresCountFree"
                 })
-              }), (0, qi.jsx)(Pi.b, {
-                management: ni,
-                backsMemberships: xi.length > 0
-              }), (null === (zi = null !== Hi && void 0 !== Hi ? Hi : Vi) || void 0 === zi ? void 0 : zi.subscription.actions.planChangedToday) && (0, qi.jsx)("div", {
+              }), (0, Ot.jsx)(nt.e, {
+                management: mt,
+                backsMemberships: qt.length > 0
+              }), (null === (ft = null !== Ft && void 0 !== Ft ? Ft : yt) || void 0 === ft ? void 0 : ft.subscription.actions.planChangedToday) && (0, Ot.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Ti(Qi.g)
+                children: ht(Wt.j)
               })]
-            }), Bi && (0, qi.jsxs)("div", {
+            }), It && (0, Ot.jsxs)("div", {
               className: "MemberCoresReturn",
-              children: [(0, qi.jsx)(Di.j, {
+              children: [(0, Ot.jsx)(Ut.l, {
                 className: "MemberCoresButton MemberCoresReturnToJoin",
                 analyticsClick: {
                   id: "creator_purchase.back_to_join",
-                  value: Ei.sku
+                  value: pt.sku
                 },
-                onClick: ci,
-                children: Ti("memberCores:backToGame", {
-                  game: Ei.gameName
+                onClick: ut,
+                children: ht("memberCores:backToGame", {
+                  game: pt.gameName
                 })
-              }), (0, qi.jsx)("div", {
+              }), (0, Ot.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Ti("memberCores:joinOnReturn", {
-                  membership: Ei.membership
+                children: ht("memberCores:joinOnReturn", {
+                  membership: pt.membership
                 })
               })]
-            }), null !== Hi && (0, qi.jsx)(fi, {
-              management: ni,
-              renewalMoves: Hi,
-              ownedCores: ki.ownedCores,
-              delegations: xi
-            }), xi.length > 0 && (0, qi.jsxs)("section", {
+            }), null !== Ft && (0, Ot.jsx)(st, {
+              management: mt,
+              renewalMoves: Ft,
+              ownedCores: ct.ownedCores,
+              delegations: qt
+            }), qt.length > 0 && (0, Ot.jsxs)("section", {
               className: "MemberCoresSection",
-              children: [(0, qi.jsx)("h2", {
+              children: [(0, Ot.jsx)("h2", {
                 className: "MemberCoresSectionTitle",
-                children: Ti("memberCores:memberships")
-              }), bi && (0, qi.jsx)("div", {
+                children: ht("memberCores:memberships")
+              }), et && (0, Ot.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Ti("memberCores:coresEnded")
-              }), (0, qi.jsx)("div", {
+                children: ht("memberCores:coresEnded")
+              }), (0, Ot.jsx)("div", {
                 className: "MemberCoresList",
-                children: xi.map((ii => {
-                  var ui;
-                  return (0, qi.jsx)(si.c, {
-                    delegation: ii,
-                    endsAt: null !== (ui = ai.get(ii.delegationId)) && void 0 !== ui ? ui : null
-                  }, ii.delegationId)
+                children: qt.map((tt => {
+                  var rt;
+                  return (0, Ot.jsx)(Xt.b, {
+                    delegation: tt,
+                    endsAt: null !== (rt = zt.get(tt.delegationId)) && void 0 !== rt ? rt : null
+                  }, tt.delegationId)
                 }))
               })]
-            }), null !== Vi && (0, qi.jsx)(Ni.c, {
-              upgrading: Vi,
-              startOnCores: Li,
+            }), null !== yt && (0, Ot.jsx)(Ct.b, {
+              upgrading: yt,
+              startOnCores: Gt,
               saysWhyClosed: !1
-            }), Ai && (0, qi.jsx)(gi, {
-              noneSold: wi ? Ci : null,
-              startOnCores: Li,
-              loadingLevels: null !== (ti = null === Mi || void 0 === Mi ? void 0 : Mi.levels) && void 0 !== ti ? ti : []
-            }), wi && !Ai && Ci, (Mi || ki.freeCores > 0) && !Bi && (0, qi.jsx)(Ki, {
-              whereToLook: ki.freeCores > 0
+            }), lt && (0, Ot.jsx)(jt, {
+              noneSold: vt ? Rt : null,
+              startOnCores: Gt,
+              loadingLevels: null !== (wt = null === ot || void 0 === ot ? void 0 : ot.levels) && void 0 !== wt ? wt : []
+            }), vt && !lt && Rt, (ot || ct.freeCores > 0) && !It && (0, Ot.jsx)(Tt, {
+              whereToLook: ct.freeCores > 0
             })]
           })]
         })]
       })
     }
   },
-  10344: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  10340: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => St
     });
-    var ei = Ui(1470);
+    var kt = Bt(1452);
 
-    function Ri(ii, ui, Ui) {
-      const Ri = (0, ei.s)(ii, ui),
-        Wi = Ui.map((ii => {
+    function St(tt, rt, Bt) {
+      const St = (0, kt.m)(tt, rt),
+        Nt = Bt.map((tt => {
           let {
-            membershipName: ui,
-            game: Ui
-          } = ii;
-          return null === Ui ? ui : (0, ei.C)(Ri, "memberCores:membershipInGame", {
-            membership: ui,
-            game: Ui.name
+            membershipName: rt,
+            game: Bt
+          } = tt;
+          return null === Bt ? rt : (0, kt.w)(St, "memberCores:membershipInGame", {
+            membership: rt,
+            game: Bt.name
           })
         }));
-      return new Intl.ListFormat(Ri, {
+      return new Intl.ListFormat(St, {
         type: "conjunction"
-      }).format(Wi)
+      }).format(Nt)
     }
   },
-  8251: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi
+  8199: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => nt
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(1956),
-      li = Ui(5526),
-      Gi = Ui(829),
-      Ii = Ui(5444),
-      vi = Ui(6831),
-      Si = Ui(1366);
+    var kt = Bt(1313),
+      St = Bt.n(kt),
+      Nt = Bt(1815),
+      gt = Bt(1912),
+      Lt = Bt(5407),
+      Yt = Bt(855),
+      Dt = Bt(5314),
+      dt = Bt(6635),
+      xt = Bt(1338);
 
-    function Pi(ii) {
+    function nt(tt) {
       let {
-        game: ui
-      } = ii;
-      const Ui = (0, Gi.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        ei = (0, Ii.c)(ui, Ui),
-        Pi = (0, li.f)(ei),
-        Di = void 0 !== Pi.blurhash;
-      return (0, Si.jsxs)("div", {
+        game: rt
+      } = tt;
+      const Bt = (0, Yt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kt = (0, Dt.g)(rt, Bt),
+        nt = (0, Lt.c)(kt),
+        Ut = void 0 !== nt.blurhash;
+      return (0, xt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Pi.isLoading && !Di && (0, Si.jsx)(mi.e, {
+        children: [nt.isLoading && !Ut && (0, xt.jsx)(gt.c, {
           loaderType: "Secondary"
-        }), !Pi.failed && (null !== Pi.src || Di) && (0, Si.jsx)("div", {
-          className: Ri()("SchematicImage", vi.j, {
-            SchematicImageFadeIn: Pi.fadeIn && !Di
+        }), !nt.failed && (null !== nt.src || Ut) && (0, xt.jsx)("div", {
+          className: St()("SchematicImage", dt.h, {
+            SchematicImageFadeIn: nt.fadeIn && !Ut
           }),
-          style: (0, vi.g)(Pi),
-          children: (0, Si.jsx)(vi.d, {
-            image: Pi
+          style: (0, dt.g)(nt),
+          children: (0, xt.jsx)(dt.c, {
+            image: nt
           })
-        }), Pi.failed && (0, Si.jsx)("div", {
+        }), nt.failed && (0, xt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Si.jsx)(Wi.e, {
+          children: (0, xt.jsx)(Nt.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10248: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => li
+  10237: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Lt
     });
-    var ei = Ui(80),
-      Ri = Ui(2020),
-      Wi = Ui(2616),
-      mi = Ui(1329);
+    var kt = Bt(69),
+      St = Bt(1989),
+      Nt = Bt(2571),
+      gt = Bt(1316);
 
-    function li() {
-      const ii = (0, Ri.x)();
-      (0, ei.useEffect)((() => {
-        Wi.gameBridge.send("leaveGame", {
+    function Lt() {
+      const tt = (0, St.q)();
+      (0, kt.useEffect)((() => {
+        Nt.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), mi.h.close({
+        }), gt.g.close({
           gameState: "landingPage"
         })
-      }), [ii.key])
+      }), [tt.key])
     }
   },
-  10242: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi
+  10233: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt
     });
-    var ei = Ui(778),
-      Ri = Ui(2013),
-      Wi = Ui(7315),
-      mi = Ui(10248),
-      li = Ui(1397);
+    var kt = Bt(790),
+      St = Bt(1977),
+      Nt = Bt(7174),
+      gt = Bt(10237),
+      Lt = Bt(1366);
 
-    function Gi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      const ui = (0, Ri.useNavigatePreserveSearch)(),
+    function Yt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      const rt = (0, St.useNavigatePreserveSearch)(),
         {
-          userContext: Ui
-        } = (0, li.d)();
-      (0, mi.b)();
-      const Gi = () => {
-        const Wi = (0, Ri.getPreviousLocation)();
-        null !== ii ? ui(Wi === ii ? -1 : ii) : null === Wi || Wi.startsWith("/play") ? ui((0, ei.k)({
-          name: Ui.getPlayerName()
-        })) : ui(-1)
+          userContext: Bt
+        } = (0, Lt.e)();
+      (0, gt.b)();
+      const Yt = () => {
+        const Nt = (0, St.getPreviousLocation)();
+        null !== tt ? rt(Nt === tt ? -1 : tt) : null === Nt || Nt.startsWith("/play") ? rt((0, kt.h)({
+          name: Bt.getPlayerName()
+        })) : rt(-1)
       };
-      return (0, Wi.d)(Gi), Gi
+      return (0, Nt.e)(Yt), Yt
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

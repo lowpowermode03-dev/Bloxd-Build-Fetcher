@@ -1,79 +1,79 @@
 export const id = 124;
 export const ids = [122, 124];
 export const modules = {
-  43984: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei,
-      h: () => Ri
+  44046: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt,
+      e: () => St
     });
-    const ei = "The world isn't loaded, so no blocks can be seen.",
-      Ri = "The world isn't loaded, so nothing in it can be seen."
+    const kt = "The world isn't loaded, so no blocks can be seen.",
+      St = "The world isn't loaded, so nothing in it can be seen."
   },
-  8128: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      $b: () => ri,
-      Ab: () => xi,
-      B: () => Zi,
-      Bb: () => Ai,
-      Bc: () => Ri,
-      Cb: () => Mi,
-      Dc: () => vu,
-      E: () => yi,
-      G: () => lu,
-      Gb: () => ai,
-      H: () => Qi,
-      I: () => Ni,
-      Jb: () => bi,
-      M: () => fi,
-      Mb: () => Wu,
-      O: () => mi,
-      Pb: () => eu,
-      Rb: () => iu,
-      S: () => li,
-      Ub: () => Ji,
-      W: () => ei,
-      Yb: () => Li,
-      Zb: () => wi,
-      _: () => Wi,
-      ac: () => ki,
-      b: () => Ti,
-      bb: () => Hi,
-      d: () => ti,
-      db: () => Su,
-      dc: () => Fi,
-      f: () => Oi,
-      fb: () => Pi,
-      g: () => di,
-      gb: () => Di,
-      hc: () => oi,
-      i: () => si,
-      kb: () => Si,
-      kc: () => Bi,
-      l: () => Xi,
-      mb: () => vi,
-      mc: () => Ru,
-      nc: () => Ci,
-      p: () => ni,
-      pb: () => Gi,
-      pc: () => uu,
-      q: () => ji,
-      qc: () => Uu,
-      r: () => Iu,
-      sb: () => Ei,
-      sc: () => Ki,
-      t: () => Yi,
-      tb: () => Ii,
-      w: () => zi,
-      wb: () => gi,
-      wc: () => ci,
-      x: () => Vi,
-      yc: () => mu,
-      z: () => Gu,
-      zb: () => qi
+  8095: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      $b: () => Gt,
+      A: () => yt,
+      Bb: () => jt,
+      Bc: () => rr,
+      D: () => Lr,
+      Db: () => Ot,
+      Ec: () => Tt,
+      F: () => Mt,
+      G: () => Vt,
+      Gc: () => ut,
+      Hb: () => qt,
+      I: () => gr,
+      Jb: () => lt,
+      Kb: () => ot,
+      Kc: () => Nr,
+      L: () => Wt,
+      Mc: () => St,
+      Ob: () => zt,
+      P: () => Ct,
+      Pb: () => et,
+      Pc: () => Dr,
+      R: () => st,
+      Sb: () => Sr,
+      T: () => gt,
+      Tb: () => Br,
+      Ub: () => Et,
+      X: () => Lt,
+      Y: () => kt,
+      Yb: () => Ht,
+      Z: () => Nt,
+      ab: () => Ft,
+      b: () => ht,
+      bc: () => vt,
+      c: () => wt,
+      dc: () => Pt,
+      e: () => Qt,
+      eb: () => dr,
+      h: () => Zt,
+      hb: () => nt,
+      hc: () => ct,
+      jc: () => At,
+      kb: () => Ut,
+      l: () => Xt,
+      lb: () => xt,
+      m: () => it,
+      mc: () => Jt,
+      pb: () => dt,
+      q: () => mt,
+      qc: () => It,
+      rb: () => Yt,
+      s: () => bt,
+      ub: () => pt,
+      uc: () => kr,
+      w: () => Yr,
+      wc: () => Rt,
+      x: () => Kt,
+      xb: () => Dt,
+      y: () => ft,
+      yc: () => tr
     });
-    const ei = 38,
-      Ri = 33.333333333333336,
-      Wi = {
+    const kt = 38,
+      St = 33.333333333333336,
+      Nt = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -113,30 +113,30 @@ export const modules = {
         RenderDrawUs: 36,
         RenderEmitUs: 37
       },
-      mi = {
+      gt = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      li = {
+      Lt = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Gi = {
+      Yt = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      Ii = {
+      Dt = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      vi = {
+      dt = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -148,12 +148,12 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      Si = {
+      xt = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      Pi = 18,
-      Di = {
+      nt = 18,
+      Ut = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -173,13 +173,13 @@ export const modules = {
         WorldgenKept: 16,
         WorldgenReplaced: 17
       },
-      Zi = {
+      Mt = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      Xi = {
+      it = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -190,27 +190,27 @@ export const modules = {
         UndoAgeMs: 14,
         Words: 15
       },
-      Qi = {
+      Wt = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      zi = {
+      ft = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      Yi = {
+      Kt = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      di = {
+      Zt = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -221,17 +221,17 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      si = {
+      Xt = {
         Low: 0,
         Default: 1,
         High: 2
       },
-      Oi = 16,
-      ti = 262144,
-      Ti = 524288,
-      qi = 8,
-      gi = 1,
-      ri = {
+      Qt = 16,
+      wt = 262144,
+      ht = 524288,
+      Ot = 8,
+      jt = 1,
+      Pt = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -242,22 +242,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      ki = {
+      ct = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      ji = 6,
-      ni = 1,
-      Vi = {
+      bt = 6,
+      mt = 1,
+      yt = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      Hi = {
+      Ft = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -285,12 +285,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Ei = {
+      pt = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      fi = {
+      st = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -344,7 +344,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Ni = {
+      Ct = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -354,10 +354,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      yi = 4,
-      Ki = 4,
-      ci = 65535,
-      oi = {
+      Vt = 4,
+      Tt = 4,
+      ut = 65535,
+      Jt = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -370,7 +370,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Fi = {
+      At = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -378,12 +378,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      xi = 88,
-      ai = 0,
-      Ai = 24,
-      Mi = 48,
-      bi = 80,
-      Ji = {
+      qt = 88,
+      zt = 0,
+      lt = 24,
+      ot = 48,
+      et = 80,
+      Ht = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -394,18 +394,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      wi = {
+      vt = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Bi = {
+      It = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Li = {
+      Gt = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -423,34 +423,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Ci = {
+      Rt = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      iu = 65535,
-      uu = {
+      Et = 65535,
+      tr = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      Uu = {
+      rr = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      eu = 2,
-      Ru = {
+      Br = 2,
+      kr = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Wu = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      mu = {
+      Sr = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Nr = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -464,7 +464,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      lu = {
+      gr = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -491,7 +491,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Gu = {
+      Lr = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -649,8 +649,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      Iu = 8,
-      vu = {
+      Yr = 8,
+      Dr = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -676,332 +676,332 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      Su = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      dr = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  43935: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Xi,
-      h: () => di,
-      j: () => Yi,
-      m: () => Qi
+  43988: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      e: () => it,
+      i: () => Zt,
+      k: () => Kt,
+      m: () => Wt
     });
-    var ei = Ui(31),
-      Ri = Ui(43937),
-      Wi = Ui(41913),
-      mi = Ui(43943),
-      li = Ui(43931),
-      Gi = Ui(43950),
-      Ii = Ui(43964);
+    var kt = Bt(19),
+      St = Bt(43997),
+      Nt = Bt(41968),
+      gt = Bt(44e3),
+      Lt = Bt(43985),
+      Yt = Bt(44005),
+      Dt = Bt(44019);
 
-    function vi(ii) {
-      var ui, Ui;
-      const ei = (0, Wi.k)();
-      return ei ? null === (ui = (0, Ri.e)(ei.api, ii[0], ii[1], ii[2])) || void 0 === ui || null === (Ui = ui.persisted) || void 0 === Ui ? void 0 : Ui.shared : void 0
+    function dt(tt) {
+      var rt, Bt;
+      const kt = (0, Nt.l)();
+      return kt ? null === (rt = (0, St.d)(kt.api, tt[0], tt[1], tt[2])) || void 0 === rt || null === (Bt = rt.persisted) || void 0 === Bt ? void 0 : Bt.shared : void 0
     }
 
-    function Si(ii) {
-      return `${ii[0]},${ii[1]},${ii[2]}`
+    function xt(tt) {
+      return `${tt[0]},${tt[1]},${tt[2]}`
     }
-    const Pi = new Map;
-    let Di = null,
-      Zi = 0;
+    const nt = new Map;
+    let Ut = null,
+      Mt = 0;
 
-    function Xi() {
-      return Zi
+    function it() {
+      return Mt
     }
 
-    function Qi(ii) {
-      const ui = null !== Di && Di.key === Si(ii.pos) ? Di.type : null;
-      if (null === ui) return ii;
-      let Ui = null;
-      if ("Iron" === ui) {
+    function Wt(tt) {
+      const rt = null !== Ut && Ut.key === xt(tt.pos) ? Ut.type : null;
+      if (null === rt) return tt;
+      let Bt = null;
+      if ("Iron" === rt) {
         const {
-          cachedPasskey: ui,
-          ...ei
-        } = zi(ii.pos);
-        Ui = {
-          iI: null !== ui && void 0 !== ui ? ui : [0, 0, 0, 0],
-          ...ei
+          cachedPasskey: rt,
+          ...kt
+        } = ft(tt.pos);
+        Bt = {
+          BD: null !== rt && void 0 !== rt ? rt : [0, 0, 0, 0],
+          ...kt
         }
       }
       return {
-        ...ii,
-        type: ui,
-        ironChest: Ui
+        ...tt,
+        type: rt,
+        ironChest: Bt
       }
     }
 
-    function zi(ii) {
-      const ui = vi(ii),
-        Ui = null === ui || void 0 === ui ? void 0 : ui.ownerDbId,
-        ei = function(ii) {
-          var ui;
-          let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vi(ii);
-          const ei = Si(ii),
-            Ri = Pi.get(ei);
-          return Ri ? Ri.lastOpened < (null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.passkeyLastUpdated) && void 0 !== ui ? ui : 0) ? (Pi.delete(ei), null) : [...Ri.iI] : null
-        }(ii, ui);
-      return void 0 === Ui ? {
-        cachedPasskey: ei
+    function ft(tt) {
+      const rt = dt(tt),
+        Bt = null === rt || void 0 === rt ? void 0 : rt.ownerDbId,
+        kt = function(tt) {
+          var rt;
+          let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt(tt);
+          const kt = xt(tt),
+            St = nt.get(kt);
+          return St ? St.lastOpened < (null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.passkeyLastUpdated) && void 0 !== rt ? rt : 0) ? (nt.delete(kt), null) : [...St.BD] : null
+        }(tt, rt);
+      return void 0 === Bt ? {
+        cachedPasskey: kt
       } : {
-        ownerDbId: Ui,
-        cachedPasskey: ei
+        ownerDbId: Bt,
+        cachedPasskey: kt
       }
-    }(0, Ii.l)(mi.b, (ii => {
-      const ui = (0, Gi.h)(mi.b, ii);
-      if (!(0, Gi.e)(ui) || ui.Re) return;
-      if (Zi++, !ui.CU || null === ui.Ue) return void(Di = null);
-      const Ui = Si(ui.Ue);
-      Di = {
-        key: Ui,
-        type: ui.ue
-      }, null !== ui.ee && Pi.set(Ui, {
-        iI: [...ui.ee],
+    }(0, Dt.h)(gt.e, (tt => {
+      const rt = (0, Yt.e)(gt.e, tt);
+      if (!(0, Yt.c)(rt) || rt.nk) return;
+      if (Mt++, !rt.Lk || null === rt.dk) return void(Ut = null);
+      const Bt = xt(rt.dk);
+      Ut = {
+        key: Bt,
+        type: rt.Dk
+      }, null !== rt.xk && nt.set(Bt, {
+        BD: [...rt.xk],
         lastOpened: Date.now()
       })
-    })), (0, Ii.f)((() => {
-      Pi.clear(), Di = null, Zi++
-    })), (0, Ii.j)((() => {
-      ei.h.dS("gameConnectionResumed"), null !== Di && (Di = null, Zi++, ei.h.dS("chestToggleFromServer", !1, !0))
+    })), (0, Dt.c)((() => {
+      nt.clear(), Ut = null, Mt++
+    })), (0, Dt.e)((() => {
+      kt.g.Fx("gameConnectionResumed"), null !== Ut && (Ut = null, Mt++, kt.g.Fx("chestToggleFromServer", !1, !0))
     }));
-    const Yi = {
+    const Kt = {
         boardEditRequested: {
-          watch: ii => (0, ei.k)("EditBoard", (ui => {
+          watch: tt => (0, kt.j)("EditBoard", (rt => {
             let {
-              pos: Ui
-            } = ui;
-            if (null === Ui) return void ii(null);
-            const ei = (0, Wi.k)(),
-              Ri = (0, Wi.p)();
-            ei && Ri && ii(Ri.readBoardToEdit(ei.api, ei.chunks, Ui))
+              pos: Bt
+            } = rt;
+            if (null === Bt) return void tt(null);
+            const kt = (0, Nt.l)(),
+              St = (0, Nt.A)();
+            kt && St && tt(St.readBoardToEdit(kt.api, kt.chunks, Bt))
           }))
         },
         ironChestOpenRequested: {
-          watch: ii => (0, ei.k)("OpenIronChest", (ui => {
+          watch: tt => (0, kt.j)("OpenIronChest", (rt => {
             let {
-              pos: Ui
-            } = ui;
-            ii(function(ii) {
+              pos: Bt
+            } = rt;
+            tt(function(tt) {
               return {
-                pos: ii,
-                ...zi(ii)
+                pos: tt,
+                ...ft(tt)
               }
-            }(Ui))
+            }(Bt))
           }))
         }
       },
-      di = {
-        writeOnBoard(ii) {
-          var ui;
+      Zt = {
+        writeOnBoard(tt) {
+          var rt;
           let {
-            pos: Ui,
-            text: ei,
-            Rv: Ri,
-            textSize: mi
-          } = ii;
-          null === (ui = (0, Wi.k)()) || void 0 === ui || ui.send(li.e.UpdateBoard, (0, li.lb)({
-            Uv: Ui,
-            ev: ei,
-            Rv: Ri,
-            Wv: mi
+            pos: Bt,
+            text: kt,
+            Dd: St,
+            textSize: gt
+          } = tt;
+          null === (rt = (0, Nt.l)()) || void 0 === rt || rt.send(Lt.e.UpdateBoard, (0, Lt.gb)({
+            Ld: Bt,
+            Yd: kt,
+            Dd: St,
+            dd: gt
           }))
         },
-        writeBook(ii) {
-          var ui;
+        writeBook(tt) {
+          var rt;
           let {
-            pages: Ui,
-            title: ei,
-            published: Ri
-          } = ii;
-          null === (ui = (0, Wi.k)()) || void 0 === ui || ui.send(li.e.UpdateBook, (0, li.mb)({
-            UI: Ui,
-            eI: ei,
-            RI: Ri
+            pages: Bt,
+            title: kt,
+            published: St
+          } = tt;
+          null === (rt = (0, Nt.l)()) || void 0 === rt || rt.send(Lt.e.UpdateBook, (0, Lt.kb)({
+            SD: Bt,
+            ND: kt,
+            gD: St
           }))
         },
-        writeNameTag(ii) {
-          var ui;
-          null === (ui = (0, Wi.k)()) || void 0 === ui || ui.send(li.e.UpdateNameTag, ii)
+        writeNameTag(tt) {
+          var rt;
+          null === (rt = (0, Nt.l)()) || void 0 === rt || rt.send(Lt.e.UpdateNameTag, tt)
         },
-        setCustomLobbyBlock(ii) {
+        setCustomLobbyBlock(tt) {
           let {
-            pos: ui,
-            blockName: Ui
-          } = ii;
-          const ei = (0, Wi.p)(),
-            Ri = (0, Wi.k)();
-          ei && Ri && Ri.send(li.e.SetCustomLobbyBlock, (0, li.V)({
-            ov: ei.blockIdOf(Ui),
-            cv: ui
+            pos: rt,
+            blockName: Bt
+          } = tt;
+          const kt = (0, Nt.A)(),
+            St = (0, Nt.l)();
+          kt && St && St.send(Lt.e.SetCustomLobbyBlock, (0, Lt.U)({
+            Id: kt.blockIdOf(Bt),
+            vd: rt
           }))
         }
       }
   },
-  43975: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Si,
-      f: () => mi,
-      j: () => vi
+  44031: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => xt,
+      e: () => gt,
+      g: () => dt
     });
-    var ei = Ui(43919),
-      Ri = Ui(8104),
-      Wi = Ui(41913);
+    var kt = Bt(43977),
+      St = Bt(8079),
+      Nt = Bt(41968);
 
-    function mi() {
-      var ii;
-      const ui = null === (ii = (0, Wi.k)()) || void 0 === ii ? void 0 : ii.api.localId;
-      return void 0 === ui || ui === ei.Sc ? null : String(ui)
+    function gt() {
+      var tt;
+      const rt = null === (tt = (0, Nt.l)()) || void 0 === tt ? void 0 : tt.api.localId;
+      return void 0 === rt || rt === kt.ad ? null : String(rt)
     }
-    const li = new Set;
-    let Gi = null;
+    const Lt = new Set;
+    let Yt = null;
 
-    function Ii() {
-      const ii = (0, Wi.k)();
-      if (null === ii) return;
-      let ui = null;
-      for (const ei of li) try {
-        ei.follow(ii)
-      } catch (Ui) {
-        ui ??= {
-          error: Ui
+    function Dt() {
+      const tt = (0, Nt.l)();
+      if (null === tt) return;
+      let rt = null;
+      for (const kt of Lt) try {
+        kt.follow(tt)
+      } catch (Bt) {
+        rt ??= {
+          error: Bt
         }
       }
-      if (null !== ui) throw ui.error
+      if (null !== rt) throw rt.error
     }
 
-    function vi(ii) {
-      let ui = null,
-        Ui = null,
-        ei = !1;
-      const mi = {
-        follow(Ri) {
-          if (ei || Ri === ui) return;
-          const Wi = Ui;
-          if (ui = Ri, Ui = null, null === Wi || void 0 === Wi || Wi(), ei) return;
-          const mi = ii(Ri);
-          ei ? mi() : Ui = mi
+    function dt(tt) {
+      let rt = null,
+        Bt = null,
+        kt = !1;
+      const gt = {
+        follow(St) {
+          if (kt || St === rt) return;
+          const Nt = Bt;
+          if (rt = St, Bt = null, null === Nt || void 0 === Nt || Nt(), kt) return;
+          const gt = tt(St);
+          kt ? gt() : Bt = gt
         }
       };
-      li.add(mi), Gi ??= (0, Ri.w)(Ii);
-      const vi = () => {
-          var ii;
-          (ei = !0, li.delete(mi), 0 === li.size) && (null === (ii = Gi) || void 0 === ii || ii(), Gi = null);
-          const Ri = Ui;
-          ui = null, Ui = null, null === Ri || void 0 === Ri || Ri()
+      Lt.add(gt), Yt ??= (0, St.r)(Dt);
+      const dt = () => {
+          var tt;
+          (kt = !0, Lt.delete(gt), 0 === Lt.size) && (null === (tt = Yt) || void 0 === tt || tt(), Yt = null);
+          const St = Bt;
+          rt = null, Bt = null, null === St || void 0 === St || St()
         },
-        Si = (0, Wi.k)();
-      if (null !== Si) try {
-        mi.follow(Si)
-      } catch (Pi) {
-        throw vi(), Pi
+        xt = (0, Nt.l)();
+      if (null !== xt) try {
+        gt.follow(xt)
+      } catch (nt) {
+        throw dt(), nt
       }
-      return vi
+      return dt
     }
 
-    function Si(ii, ui, Ui) {
+    function xt(tt, rt, Bt) {
       return {
         current: () => {
-          const Ui = (0, Wi.k)();
-          return null === Ui ? ui : ii(Ui)()
+          const Bt = (0, Nt.l)();
+          return null === Bt ? rt : tt(Bt)()
         },
-        watch: ui => vi((ei => {
-          const Ri = ii(ei);
-          let Wi = Ri();
-          return ui(Wi), Ui((() => {
-            const ii = Ri();
-            ii !== Wi && (Wi = ii, ui(ii))
+        watch: rt => dt((kt => {
+          const St = tt(kt);
+          let Nt = St();
+          return rt(Nt), Bt((() => {
+            const tt = St();
+            tt !== Nt && (Nt = tt, rt(tt))
           }))
         }))
       }
     }
   },
-  43973: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ii
+  44027: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Dt
     });
-    var ei = Ui(41913),
-      Ri = Ui(43975),
-      Wi = Ui(43981);
+    var kt = Bt(41968),
+      St = Bt(44031),
+      Nt = Bt(44037);
 
-    function mi() {
-      var ii, ui;
-      return null !== (ii = null === (ui = (0, ei.k)()) || void 0 === ui ? void 0 : ui.itemBridgeSources) && void 0 !== ii ? ii : Wi.b
+    function gt() {
+      var tt, rt;
+      return null !== (tt = null === (rt = (0, kt.l)()) || void 0 === rt ? void 0 : rt.itemBridgeSources) && void 0 !== tt ? tt : Nt.b
     }
 
-    function li(ii) {
+    function Lt(tt) {
       return {
-        current: () => mi().states[ii].current(),
-        watch: ui => (0, Ri.j)((Ui => {
-          const ei = Ui.itemBridgeSources.states[ii];
-          return ui(ei.current()), ei.watch(ui)
+        current: () => gt().states[tt].current(),
+        watch: rt => (0, St.g)((Bt => {
+          const kt = Bt.itemBridgeSources.states[tt];
+          return rt(kt.current()), kt.watch(rt)
         }))
       }
     }
 
-    function Gi(ii) {
+    function Yt(tt) {
       return {
-        watch: ui => (0, Ri.j)((Ui => Ui.itemBridgeSources.events[ii].watch(ui)))
+        watch: rt => (0, St.g)((Bt => Bt.itemBridgeSources.events[tt].watch(rt)))
       }
     }
-    const Ii = {
+    const Dt = {
       states: {
-        inventory: li("inventory"),
-        hotbar: li("hotbar"),
-        crafting: li("crafting"),
-        heldItemAim: li("heldItemAim")
+        inventory: Lt("inventory"),
+        hotbar: Lt("hotbar"),
+        crafting: Lt("crafting"),
+        heldItemAim: Lt("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Gi("hotbarSlotRequested"),
-        hotbarScrolled: Gi("hotbarScrolled"),
-        numberKeyPressed: Gi("numberKeyPressed"),
-        inventoryDropRequested: Gi("inventoryDropRequested"),
-        chestToggled: Gi("chestToggled"),
-        chestRefreshed: Gi("chestRefreshed"),
-        inventorySynced: Gi("inventorySynced"),
-        enchantingTableOpened: Gi("enchantingTableOpened")
+        hotbarSlotRequested: Yt("hotbarSlotRequested"),
+        hotbarScrolled: Yt("hotbarScrolled"),
+        numberKeyPressed: Yt("numberKeyPressed"),
+        inventoryDropRequested: Yt("inventoryDropRequested"),
+        chestToggled: Yt("chestToggled"),
+        chestRefreshed: Yt("chestRefreshed"),
+        inventorySynced: Yt("inventorySynced"),
+        enchantingTableOpened: Yt("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: ii => mi().commands.selectHotbarSlot(ii),
-        removeInventoryItem: ii => mi().commands.removeInventoryItem(ii),
-        swapInventorySlots: ii => mi().commands.swapInventorySlots(ii),
-        moveInventoryItem: ii => mi().commands.moveInventoryItem(ii),
-        quickMoveInventoryItem: ii => mi().commands.quickMoveInventoryItem(ii),
-        closeChest: ii => mi().commands.closeChest(ii),
-        focusCrafting: ii => mi().commands.focusCrafting(ii),
-        craftRecipe: ii => mi().commands.craftRecipe(ii),
-        salvageItem: ii => mi().commands.salvageItem(ii),
-        enchantItem: ii => mi().commands.enchantItem(ii)
+        selectHotbarSlot: tt => gt().commands.selectHotbarSlot(tt),
+        removeInventoryItem: tt => gt().commands.removeInventoryItem(tt),
+        swapInventorySlots: tt => gt().commands.swapInventorySlots(tt),
+        moveInventoryItem: tt => gt().commands.moveInventoryItem(tt),
+        quickMoveInventoryItem: tt => gt().commands.quickMoveInventoryItem(tt),
+        closeChest: tt => gt().commands.closeChest(tt),
+        focusCrafting: tt => gt().commands.focusCrafting(tt),
+        craftRecipe: tt => gt().commands.craftRecipe(tt),
+        salvageItem: tt => gt().commands.salvageItem(tt),
+        enchantItem: tt => gt().commands.enchantItem(tt)
       },
       queries: {
-        enchantingOffer: ii => mi().queries.enchantingOffer(ii)
+        enchantingOffer: tt => gt().queries.enchantingOffer(tt)
       }
     }
   },
-  43981: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  44037: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Yt
     });
-    var ei = Ui(43984),
-      Ri = Ui(42439);
+    var kt = Bt(44046),
+      St = Bt(42542);
 
-    function Wi(ii) {
+    function Nt(tt) {
       return {
-        current: () => ii,
+        current: () => tt,
         watch: () => () => {}
       }
     }
 
-    function mi() {}
-    const li = Object.freeze([0, 0, 0]),
-      Gi = {
+    function gt() {}
+    const Lt = Object.freeze([0, 0, 0]),
+      Yt = {
         states: {
-          health: Wi({
+          health: Nt({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: Wi({
+          inventory: Nt({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -1009,59 +1009,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: Wi({
+          hotbar: Nt({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: Wi({
+          stationItems: Nt({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: Wi({}),
-          creativeVisibility: Wi({
+          itemInfo: Nt({}),
+          creativeVisibility: Nt({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: Wi(null),
-          heldItemAim: Wi({
+          aura: Nt(null),
+          heldItemAim: Nt({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: Wi(!1),
-          gliderBoostFuel: Wi(0),
-          flight: Wi({
+          crouching: Nt(!1),
+          gliderBoostFuel: Nt(0),
+          flight: Nt({
             canFly: !1,
             flying: !1
           }),
-          crafting: Wi({
+          crafting: Nt({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: Wi({
+          players: Nt({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: Wi({}),
-          fullInventory: Wi(!1),
-          crosshairTarget: Wi({
+          lobbyLeaderboardRows: Nt({}),
+          fullInventory: Nt(!1),
+          crosshairTarget: Nt({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: Wi(!0),
-          freeCamera: Wi({
+          localPlayerAlive: Nt(!0),
+          freeCamera: Nt({
             allowed: !1,
             movesFly: !1
           }),
-          replay: Wi(null),
-          replayEdits: Wi(null),
-          replayRecorder: Wi(Ri.c),
-          replayVideoExporting: Wi(!1)
+          replay: Nt(null),
+          replayEdits: Nt(null),
+          replayRecorder: Nt(St.d),
+          replayVideoExporting: Nt(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -1126,92 +1126,92 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: mi,
+          selectHotbarSlot: gt,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: mi,
-          setInventoryOpen: mi,
-          changeIronChestPasskey: mi,
-          dragReplayCamera: mi,
-          applyTemporaryThirdPerson: mi,
-          holdEmoteWheel: mi,
-          recordFlyingMiddleText: mi,
-          focusCrafting: mi,
+          closeChest: gt,
+          setInventoryOpen: gt,
+          changeIronChestPasskey: gt,
+          dragReplayCamera: gt,
+          applyTemporaryThirdPerson: gt,
+          holdEmoteWheel: gt,
+          recordFlyingMiddleText: gt,
+          focusCrafting: gt,
           craftRecipe: () => ({
-            YS: 0,
-            hG: null,
+            yx: 0,
+            mY: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: mi,
-          setShopOpen: mi,
-          buyShopItem: mi,
-          saveBedwarsQuickBuy: mi,
-          setLobbyPromoShown: mi,
-          lobbyManage: mi,
+          enchantItem: gt,
+          setShopOpen: gt,
+          buyShopItem: gt,
+          saveBedwarsQuickBuy: gt,
+          setLobbyPromoShown: gt,
+          lobbyManage: gt,
           sendChatMessage: () => !1,
-          ignorePlayer: mi,
-          reportPlayer: mi,
-          reportWorldCodeChat: mi,
-          requestDiscordReportKey: mi,
-          reportLobbyOrGame: mi,
-          playEmote: mi,
-          updateMyCosmetic: mi,
-          writeOnBoard: mi,
-          writeBook: mi,
-          writeNameTag: mi,
-          setCustomLobbyBlock: mi,
-          openIronChest: mi,
-          sendCodeCollab: mi,
-          clickCodeBlock: mi,
-          bindCustomButtonKeys: mi,
-          pressCustomButton: mi,
-          moveReplayFreecam: mi,
-          holdReplayFreecamVertical: mi,
-          respawn: mi,
-          wakeUp: mi,
-          requestLeaderboard: mi,
-          completeTask: mi,
-          setServerCookie: mi,
-          achievementRequest: mi,
-          answerUiRequest: mi,
-          chooseRewardedAd: mi,
-          answerCreatorPurchase: mi,
-          setCameraZoom: mi,
-          setFreeCameraMovesFly: mi,
-          setBlockHighlight: mi,
-          setCrosshairInteractPrompt: mi,
-          setLookSensitivity: mi,
-          replayAction: mi,
-          setReplayPlaying: mi,
-          seekReplay: mi,
-          setReplayCameraMode: mi,
-          syncReplayCameraMode: mi,
-          setReplayCameraKeyframe: mi,
-          moveReplayCameraKeyframe: mi,
-          deleteReplayCameraKeyframes: mi,
-          setReplayPlaybackMark: mi,
-          playReplayFromStart: mi,
+          ignorePlayer: gt,
+          reportPlayer: gt,
+          reportWorldCodeChat: gt,
+          requestDiscordReportKey: gt,
+          reportLobbyOrGame: gt,
+          playEmote: gt,
+          updateMyCosmetic: gt,
+          writeOnBoard: gt,
+          writeBook: gt,
+          writeNameTag: gt,
+          setCustomLobbyBlock: gt,
+          openIronChest: gt,
+          sendCodeCollab: gt,
+          clickCodeBlock: gt,
+          bindCustomButtonKeys: gt,
+          pressCustomButton: gt,
+          moveReplayFreecam: gt,
+          holdReplayFreecamVertical: gt,
+          respawn: gt,
+          wakeUp: gt,
+          requestLeaderboard: gt,
+          completeTask: gt,
+          setServerCookie: gt,
+          achievementRequest: gt,
+          answerUiRequest: gt,
+          chooseRewardedAd: gt,
+          answerCreatorPurchase: gt,
+          setCameraZoom: gt,
+          setFreeCameraMovesFly: gt,
+          setBlockHighlight: gt,
+          setCrosshairInteractPrompt: gt,
+          setLookSensitivity: gt,
+          replayAction: gt,
+          setReplayPlaying: gt,
+          seekReplay: gt,
+          setReplayCameraMode: gt,
+          syncReplayCameraMode: gt,
+          setReplayCameraKeyframe: gt,
+          moveReplayCameraKeyframe: gt,
+          deleteReplayCameraKeyframes: gt,
+          setReplayPlaybackMark: gt,
+          playReplayFromStart: gt,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: mi,
-          exportReplayVideo: mi,
-          toggleRecording: mi,
-          saveClip: mi,
-          setRecorderPrefs: mi,
-          setReplayViewerOpen: mi
+          holdReplayForShaderPackFailure: gt,
+          exportReplayVideo: gt,
+          toggleRecording: gt,
+          saveClip: gt,
+          setRecorderPrefs: gt,
+          setReplayViewerOpen: gt
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => ei.d,
-          worldCodeAiGameState: () => ei.h
+          worldCodeAiChunk: () => kt.b,
+          worldCodeAiGameState: () => kt.e
         },
         lookups: {
-          localPos: () => li,
+          localPos: () => Lt,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -1229,368 +1229,368 @@ export const modules = {
         }
       }
   },
-  43924: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => gi,
-      f: () => qi,
-      i: () => ri,
-      j: () => Ti,
-      m: () => Oi
+  43982: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      c: () => jt,
+      f: () => Ot,
+      h: () => Pt,
+      j: () => ht,
+      n: () => Qt
     });
-    var ei = Ui(43987),
-      Ri = Ui(764),
-      Wi = Ui(2633),
-      mi = Ui(2640),
-      li = Ui(6599),
-      Gi = Ui(42444),
-      Ii = Ui(1771),
-      vi = Ui(41913),
-      Si = Ui(7912),
-      Pi = Ui(4500),
-      Di = Ui(43931),
-      Zi = Ui(43935),
-      Xi = Ui(43973);
-    let Qi = null;
+    var kt = Bt(44054),
+      St = Bt(778),
+      Nt = Bt(2600),
+      gt = Bt(2610),
+      Lt = Bt(6439),
+      Yt = Bt(42548),
+      Dt = Bt(1759),
+      dt = Bt(41968),
+      xt = Bt(7870),
+      nt = Bt(4381),
+      Ut = Bt(43985),
+      Mt = Bt(43988),
+      it = Bt(44027);
+    let Wt = null;
 
-    function zi(ii) {
-      const ui = new Map,
-        Ui = Ui => {
-          if ("string" !== typeof Ui) return;
-          let ei = ui.get(Ui);
-          return void 0 === ei && (ei = ii(Ui), void 0 !== ei && ui.set(Ui, ei)), ei
+    function ft(tt) {
+      const rt = new Map,
+        Bt = Bt => {
+          if ("string" !== typeof Bt) return;
+          let kt = rt.get(Bt);
+          return void 0 === kt && (kt = tt(Bt), void 0 !== kt && rt.set(Bt, kt)), kt
         };
       return new Proxy({}, {
-        get: (ii, ui) => Ui(ui),
-        has: (ii, ui) => void 0 !== Ui(ui)
+        get: (tt, rt) => Bt(rt),
+        has: (tt, rt) => void 0 !== Bt(rt)
       })
     }
 
-    function Yi(ii) {
-      const ui = (0, li.c)(ii);
-      return void 0 !== ui && (0, li.d)(ui) === ii
+    function Kt(tt) {
+      const rt = (0, Lt.b)(tt);
+      return void 0 !== rt && (0, Lt.d)(rt) === tt
     }
 
-    function di(ii) {
-      var ui;
-      const Ui = null === (ui = (0, vi.k)()) || void 0 === ui ? void 0 : ui.tables;
-      if (void 0 === Ui || !Yi(ii)) return;
-      const ei = {
-          displayName: Ui.getDisplayName(ii)
+    function Zt(tt) {
+      var rt;
+      const Bt = null === (rt = (0, dt.l)()) || void 0 === rt ? void 0 : rt.tables;
+      if (void 0 === Bt || !Kt(tt)) return;
+      const kt = {
+          displayName: Bt.getDisplayName(tt)
         },
-        Ri = Ui.getItemStat(ii, "description");
-      void 0 !== Ri && null !== Ri && (ei.description = Ri);
+        St = Bt.getItemStat(tt, "description");
+      void 0 !== St && null !== St && (kt.description = St);
       const {
-        rootName: Wi
-      } = Ui.getMetaInfo(ii);
-      Wi !== ii && (ei.rootName = Wi);
-      const mi = Ui.getItemStat(ii, "armourReduction");
-      return void 0 !== mi && null !== mi && (ei.armourReduction = mi), ei
-    }(0, vi.r)((ii => {
-      Qi = ii
+        rootName: Nt
+      } = Bt.getMetaInfo(tt);
+      Nt !== tt && (kt.rootName = Nt);
+      const gt = Bt.getItemStat(tt, "armourReduction");
+      return void 0 !== gt && null !== gt && (kt.armourReduction = gt), kt
+    }(0, dt.D)((tt => {
+      Wt = tt
     }));
-    const si = (0, mi.g)("DisplayName", "Description");
+    const Xt = (0, gt.h)("DisplayName", "Description");
 
-    function Oi() {
-      return Boolean(Wi.e.get("useInventory") && Wi.e.get("useFullInventory"))
+    function Qt() {
+      return Boolean(Nt.c.get("useInventory") && Nt.c.get("useFullInventory"))
     }
-    let ti = null;
-    const Ti = {
+    let wt = null;
+    const ht = {
         inventory: function() {
-          const ii = Xi.b.states.inventory;
-          let ui = null;
-          const Ui = ii => {
-            var Ui;
-            return null === ii.chest ? ii : ((null === (Ui = ui) || void 0 === Ui ? void 0 : Ui.from) === ii && ui.chestVersion === (0, Zi.d)() || (ui = {
-              from: ii,
-              chestVersion: (0, Zi.d)(),
+          const tt = it.d.states.inventory;
+          let rt = null;
+          const Bt = tt => {
+            var Bt;
+            return null === tt.chest ? tt : ((null === (Bt = rt) || void 0 === Bt ? void 0 : Bt.from) === tt && rt.chestVersion === (0, Mt.e)() || (rt = {
+              from: tt,
+              chestVersion: (0, Mt.e)(),
               view: {
-                ...ii,
-                chest: (0, Zi.m)(ii.chest)
+                ...tt,
+                chest: (0, Mt.m)(tt.chest)
               }
-            }), ui.view)
+            }), rt.view)
           };
           return {
-            current: () => Ui(ii.current()),
-            watch: ui => ii.watch((ii => {
-              ui(Ui(ii))
+            current: () => Bt(tt.current()),
+            watch: rt => tt.watch((tt => {
+              rt(Bt(tt))
             }))
           }
         }(),
-        crafting: Xi.b.states.crafting,
+        crafting: it.d.states.crafting,
         stationItems: {
           current() {
-            var ii;
-            return (null === (ii = ti) || void 0 === ii ? void 0 : ii.namesVersion) !== (0, li.h)() && (ti = {
-              namesVersion: (0, li.h)(),
+            var tt;
+            return (null === (tt = wt) || void 0 === tt ? void 0 : tt.namesVersion) !== (0, Lt.e)() && (wt = {
+              namesVersion: (0, Lt.e)(),
               items: {
-                enchantable: zi((ii => {
-                  const ui = (0, li.c)(ii);
-                  return void 0 !== ui && null !== Qi && Qi.enchantmentPerksOf(ui).length > 0 || void 0
+                enchantable: ft((tt => {
+                  const rt = (0, Lt.b)(tt);
+                  return void 0 !== rt && null !== Wt && Wt.enchantmentPerksOf(rt).length > 0 || void 0
                 })),
-                salvageable: zi((ii => !(!Yi(ii) || null === (0, Gi.e)(ii)) || void 0))
+                salvageable: ft((tt => !(!Kt(tt) || null === (0, Yt.b)(tt)) || void 0))
               }
-            }), ti.items
+            }), wt.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let ii = null;
-          const ui = () => {
-            var ui;
-            return (null === (ui = ii) || void 0 === ui ? void 0 : ui.namesVersion) !== (0, li.h)() && (ii = {
-              namesVersion: (0, li.h)(),
-              infos: zi(di)
-            }), ii.infos
+          let tt = null;
+          const rt = () => {
+            var rt;
+            return (null === (rt = tt) || void 0 === rt ? void 0 : rt.namesVersion) !== (0, Lt.e)() && (tt = {
+              namesVersion: (0, Lt.e)(),
+              infos: ft(Zt)
+            }), tt.infos
           };
           return {
-            current: ui,
-            watch: Ui => (0, mi.t)((ei => {
-              ei.some(si) && (ii = null, Ui(ui()))
+            current: rt,
+            watch: Bt => (0, gt.t)((kt => {
+              kt.some(Xt) && (tt = null, Bt(rt()))
             }))
           }
         }(),
-        creativeVisibility: (0, mi.m)((function() {
-          const ii = {};
-          for (const Ri of null !== (ui = null === (Ui = Qi) || void 0 === Ui ? void 0 : Ui.creativeItemIds()) && void 0 !== ui ? ui : []) {
-            var ui, Ui, mi, Gi;
-            const Ii = (0, li.d)(Ri);
-            if (void 0 === Ii) continue;
-            const vi = null !== (mi = Wi.e.get((0, ei.f)(Ii, "showInCreativeInven"))) && void 0 !== mi ? mi : null === (Gi = Qi) || void 0 === Gi ? void 0 : Gi.showInCreativeInvenOf(Ri);
-            "boolean" === typeof vi && (ii[Ii] = vi)
+        creativeVisibility: (0, gt.n)((function() {
+          const tt = {};
+          for (const St of null !== (rt = null === (Bt = Wt) || void 0 === Bt ? void 0 : Bt.creativeItemIds()) && void 0 !== rt ? rt : []) {
+            var rt, Bt, gt, Yt;
+            const Dt = (0, Lt.d)(St);
+            if (void 0 === Dt) continue;
+            const dt = null !== (gt = Nt.c.get((0, kt.c)(Dt, "showInCreativeInven"))) && void 0 !== gt ? gt : null === (Yt = Wt) || void 0 === Yt ? void 0 : Yt.showInCreativeInvenOf(St);
+            "boolean" === typeof dt && (tt[Dt] = dt)
           }
           return {
-            publicLobby: (0, Ri.G)((0, Ii.b)().lobbyName),
-            shownInGame: ii
+            publicLobby: (0, St.A)((0, Dt.b)().lobbyName),
+            shownInGame: tt
           }
-        }), ["connectedGameChanged"], (0, mi.g)("ShowInCreativeInven")),
-        fullInventory: (0, mi.m)(Oi, [], (0, mi.k)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, gt.h)("ShowInCreativeInven")),
+        fullInventory: (0, gt.n)(Qt, [], (0, gt.k)("useInventory", "useFullInventory"))
       },
-      qi = {
-        inventoryDropRequested: Xi.b.events.inventoryDropRequested,
-        chestToggled: Xi.b.events.chestToggled,
-        chestRefreshed: Xi.b.events.chestRefreshed,
-        inventorySynced: Xi.b.events.inventorySynced,
-        enchantingTableOpened: Xi.b.events.enchantingTableOpened
+      Ot = {
+        inventoryDropRequested: it.d.events.inventoryDropRequested,
+        chestToggled: it.d.events.chestToggled,
+        chestRefreshed: it.d.events.chestRefreshed,
+        inventorySynced: it.d.events.inventorySynced,
+        enchantingTableOpened: it.d.events.enchantingTableOpened
       },
-      gi = {
-        removeInventoryItem: Xi.b.commands.removeInventoryItem,
-        swapInventorySlots: Xi.b.commands.swapInventorySlots,
-        moveInventoryItem: Xi.b.commands.moveInventoryItem,
-        quickMoveInventoryItem: Xi.b.commands.quickMoveInventoryItem,
-        closeChest: Xi.b.commands.closeChest,
-        setInventoryOpen(ii) {
-          (0, Si.g)(Pi.x.InventoryOpen, ii ? Pi.x.InventoryOpen : 0)
+      jt = {
+        removeInventoryItem: it.d.commands.removeInventoryItem,
+        swapInventorySlots: it.d.commands.swapInventorySlots,
+        moveInventoryItem: it.d.commands.moveInventoryItem,
+        quickMoveInventoryItem: it.d.commands.quickMoveInventoryItem,
+        closeChest: it.d.commands.closeChest,
+        setInventoryOpen(tt) {
+          (0, xt.g)(nt.r.InventoryOpen, tt ? nt.r.InventoryOpen : 0)
         },
-        focusCrafting: Xi.b.commands.focusCrafting,
-        craftRecipe: Xi.b.commands.craftRecipe,
-        salvageItem: Xi.b.commands.salvageItem,
-        enchantItem: Xi.b.commands.enchantItem,
-        changeIronChestPasskey(ii) {
-          var ui;
+        focusCrafting: it.d.commands.focusCrafting,
+        craftRecipe: it.d.commands.craftRecipe,
+        salvageItem: it.d.commands.salvageItem,
+        enchantItem: it.d.commands.enchantItem,
+        changeIronChestPasskey(tt) {
+          var rt;
           let {
-            pos: Ui,
-            iI: ei
-          } = ii;
-          null === (ui = (0, vi.k)()) || void 0 === ui || ui.send(Di.e.ChangeIronChestPasskey, (0, Di.n)({
-            Ue: Ui,
-            iI: ei
+            pos: Bt,
+            BD: kt
+          } = tt;
+          null === (rt = (0, dt.l)()) || void 0 === rt || rt.send(Ut.e.ChangeIronChestPasskey, (0, Ut.k)({
+            dk: Bt,
+            BD: kt
           }))
         },
-        openIronChest(ii) {
-          var ui;
+        openIronChest(tt) {
+          var rt;
           let {
-            pos: Ui,
-            iI: ei
-          } = ii;
-          null === (ui = (0, vi.k)()) || void 0 === ui || ui.send(Di.e.OpenIronChest, (0, Di.O)({
-            Ue: Ui,
-            iI: ei
+            pos: Bt,
+            BD: kt
+          } = tt;
+          null === (rt = (0, dt.l)()) || void 0 === rt || rt.send(Ut.e.OpenIronChest, (0, Ut.I)({
+            dk: Bt,
+            BD: kt
           }))
         }
       },
-      ri = {
-        enchantingOffer: Xi.b.queries.enchantingOffer
+      Pt = {
+        enchantingOffer: it.d.queries.enchantingOffer
       }
   },
-  43937: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ii,
-      h: () => Gi,
-      j: () => li
+  43997: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Dt,
+      g: () => Yt,
+      k: () => Lt
     });
-    var ei = Ui(1545),
-      Ri = Ui(43919);
-    const Wi = new TextDecoder,
-      mi = new TextEncoder;
+    var kt = Bt(1525),
+      St = Bt(43977);
+    const Nt = new TextDecoder,
+      gt = new TextEncoder;
 
-    function li(ii, ui) {
-      const Ui = ii.queries.entityName(ui);
-      if (Ui === Ri.Fc) return;
-      const mi = ii.memoryData(ii.scratch(), 4 + Ui, 4, "entity_name's answer");
-      if (!mi) return;
-      const li = mi.getUint32(0, !0),
-        Gi = Wi.decode(new Uint8Array(mi.buffer, mi.byteOffset + 4, Ui));
-      return (0, ei.e)(Gi, !1, li === Ri.Kd ? null : li)
+    function Lt(tt, rt) {
+      const Bt = tt.queries.entityName(rt);
+      if (Bt === St.Jc) return;
+      const gt = tt.memoryData(tt.scratch(), 4 + Bt, 4, "entity_name's answer");
+      if (!gt) return;
+      const Lt = gt.getUint32(0, !0),
+        Yt = Nt.decode(new Uint8Array(gt.buffer, gt.byteOffset + 4, Bt));
+      return (0, kt.c)(Yt, !1, Lt === St.Yd ? null : Lt)
     }
 
-    function Gi(ii, ui, Ui) {
-      const ei = mi.encode(Ui);
-      if (ei.length > Ri.Eb) return !1;
-      const Wi = ii.memoryView(Uint8Array, ii.scratch(), ei.length, "has_effect's name");
-      return !!Wi && (Wi.set(ei), 1 === ii.queries.hasEffect(ui, ei.length))
+    function Yt(tt, rt, Bt) {
+      const kt = gt.encode(Bt);
+      if (kt.length > St.Eb) return !1;
+      const Nt = tt.memoryView(Uint8Array, tt.scratch(), kt.length, "has_effect's name");
+      return !!Nt && (Nt.set(kt), 1 === tt.queries.hasEffect(rt, kt.length))
     }
 
-    function Ii(ii, ui, Ui, ei) {
-      const mi = ii.queries.blockData(ui, Ui, ei);
-      if (mi === Ri.Fc) return;
-      const li = ii.memoryView(Uint8Array, ii.scratch(), mi, "block_data's answer");
-      return li ? JSON.parse(Wi.decode(li)) : void 0
+    function Dt(tt, rt, Bt, kt) {
+      const gt = tt.queries.blockData(rt, Bt, kt);
+      if (gt === St.Jc) return;
+      const Lt = tt.memoryView(Uint8Array, tt.scratch(), gt, "block_data's answer");
+      return Lt ? JSON.parse(Nt.decode(Lt)) : void 0
     }
   },
-  41884: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei,
-      f: () => vi,
-      h: () => mi,
-      i: () => Ri,
-      l: () => li,
-      m: () => Ii
+  41927: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => kt,
+      d: () => dt,
+      e: () => gt,
+      i: () => St,
+      j: () => Lt,
+      m: () => Dt
     });
-    class ei extends Error {
+    class kt extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function Ri(ii) {
-      return ii instanceof RangeError && /call stack/i.test(ii.message) || ii instanceof Error && "InternalError" === ii.name && /recursion/i.test(ii.message)
+    function St(tt) {
+      return tt instanceof RangeError && /call stack/i.test(tt.message) || tt instanceof Error && "InternalError" === tt.name && /recursion/i.test(tt.message)
     }
-    const Wi = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const Nt = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function mi(ii) {
-      var ui;
-      return ii instanceof WebAssembly.RuntimeError || ii instanceof ei || Ri(ii) && Wi.test(null !== (ui = ii.stack) && void 0 !== ui ? ui : "")
-    }
-
-    function li(ii, ui) {
-      if (mi(ii)) throw ii;
-      console.error(ui, ii)
+    function gt(tt) {
+      var rt;
+      return tt instanceof WebAssembly.RuntimeError || tt instanceof kt || St(tt) && Nt.test(null !== (rt = tt.stack) && void 0 !== rt ? rt : "")
     }
 
-    function Gi(ii, ui, Ui, Ri, Wi) {
-      if (ui % Ri !== 0 || ui + Ui > ii.byteLength) throw new ei(`${Wi}: ${Ui} bytes at ${ui}, ${Ri}-aligned, outside ${ii.byteLength} bytes of memory`)
+    function Lt(tt, rt) {
+      if (gt(tt)) throw tt;
+      console.error(rt, tt)
     }
 
-    function Ii(ii, ui, Ui, ei, Ri) {
-      return 0 === Ui ? null : (Gi(ui, Ui, ei * ii.BYTES_PER_ELEMENT, ii.BYTES_PER_ELEMENT, Ri), new ii(ui, Ui, ei))
+    function Yt(tt, rt, Bt, St, Nt) {
+      if (rt % St !== 0 || rt + Bt > tt.byteLength) throw new kt(`${Nt}: ${Bt} bytes at ${rt}, ${St}-aligned, outside ${tt.byteLength} bytes of memory`)
     }
 
-    function vi(ii, ui, Ui, ei, Ri) {
-      return 0 === ui ? null : (Gi(ii, ui, Ui, ei, Ri), new DataView(ii, ui, Ui))
+    function Dt(tt, rt, Bt, kt, St) {
+      return 0 === Bt ? null : (Yt(rt, Bt, kt * tt.BYTES_PER_ELEMENT, tt.BYTES_PER_ELEMENT, St), new tt(rt, Bt, kt))
+    }
+
+    function dt(tt, rt, Bt, kt, St) {
+      return 0 === rt ? null : (Yt(tt, rt, Bt, kt, St), new DataView(tt, rt, Bt))
     }
   },
-  41913: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei,
-      h: () => zi,
-      k: () => Xi,
-      l: () => Qi,
-      m: () => Pi,
-      n: () => Di,
-      p: () => vi,
-      r: () => Si,
-      u: () => Zi
+  41968: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      A: () => dt,
+      D: () => xt,
+      F: () => Mt,
+      e: () => kt,
+      h: () => ft,
+      l: () => it,
+      p: () => Wt,
+      t: () => nt,
+      x: () => Ut
     });
-    class ei extends Error {
-      constructor(ii) {
-        super(`the join's code did not load: ${ii instanceof Error?ii.message:String(ii)}`, {
-          cause: ii
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ii || void 0 === ii ? void 0 : ii.request
+    class kt extends Error {
+      constructor(tt) {
+        super(`the join's code did not load: ${tt instanceof Error?tt.message:String(tt)}`, {
+          cause: tt
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === tt || void 0 === tt ? void 0 : tt.request
       }
     }
-    let Ri = null,
-      Wi = null,
-      mi = null;
-    const li = [];
-    let Gi = null;
+    let St = null,
+      Nt = null,
+      gt = null;
+    const Lt = [];
+    let Yt = null;
 
-    function Ii(ii, ui) {
+    function Dt(tt, rt) {
       try {
-        ii(ui)
-      } catch (Ui) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Ui)
+        tt(rt)
+      } catch (Bt) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Bt)
       }
     }
 
-    function vi() {
-      return Gi
+    function dt() {
+      return Yt
     }
 
-    function Si(ii) {
-      null === Gi ? li.push(ii) : Ii(ii, Gi)
+    function xt(tt) {
+      null === Yt ? Lt.push(tt) : Dt(tt, Yt)
     }
 
-    function Pi(ii) {
-      return Ri ??= Promise.all([Ui.e(101), Ui.e(138), Ui.e(224), Ui.e(105), Ui.e(262), Ui.e(166), Ui.e(303), Ui.e(288), Ui.e(136), Ui.e(344), Ui.e(345), Ui.e(307), Ui.e(110), Ui.e(112), Ui.e(287), Ui.e(170), Ui.e(266), Ui.e(59), Ui.e(126), Ui.e(346), Ui.e(332), Ui.e(302), Ui.e(347), Ui.e(81)]).then((() => Ui(45313))).then((ui => {
-        ui.loadAudio(ii), Gi = ui;
-        for (const ii of li.splice(0)) Ii(ii, ui);
-        return ui
-      })).catch((ii => {
-        throw Ri = null, ii
-      })), Ri
+    function nt(tt) {
+      return St ??= Promise.all([Bt.e(101), Bt.e(138), Bt.e(224), Bt.e(105), Bt.e(262), Bt.e(166), Bt.e(303), Bt.e(288), Bt.e(136), Bt.e(344), Bt.e(345), Bt.e(307), Bt.e(110), Bt.e(112), Bt.e(287), Bt.e(170), Bt.e(266), Bt.e(59), Bt.e(126), Bt.e(346), Bt.e(332), Bt.e(302), Bt.e(347), Bt.e(81)]).then((() => Bt(45324))).then((rt => {
+        rt.loadAudio(tt), Yt = rt;
+        for (const tt of Lt.splice(0)) Dt(tt, rt);
+        return rt
+      })).catch((tt => {
+        throw St = null, tt
+      })), St
     }
-    async function Di(ii, ui) {
+    async function Ut(tt, rt) {
       try {
-        const Ui = await Pi(ii);
-        await Ui.loadClientGame(ui)
-      } catch (Ui) {
-        throw new ei(Ui)
+        const Bt = await nt(tt);
+        await Bt.loadClientGame(rt)
+      } catch (Bt) {
+        throw new kt(Bt)
       }
     }
 
-    function Zi(ii, ui) {
-      Wi = {
-        running: ii,
-        shell: ui
+    function Mt(tt, rt) {
+      Nt = {
+        running: tt,
+        shell: rt
       }
     }
 
-    function Xi() {
-      return mi
+    function it() {
+      return gt
     }
-    async function Qi(ii) {
-      const ui = Wi;
-      if ((null === ui || void 0 === ui ? void 0 : ui.running) !== ii) throw new Error("the core's session has ended");
-      const Ui = await Pi(ui.shell.audio).catch((ii => {
-        throw new ei(ii)
+    async function Wt(tt) {
+      const rt = Nt;
+      if ((null === rt || void 0 === rt ? void 0 : rt.running) !== tt) throw new Error("the core's session has ended");
+      const Bt = await nt(rt.shell.audio).catch((tt => {
+        throw new kt(tt)
       }));
-      if (null !== mi) return mi;
-      if (Wi !== ui || ii.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (mi = Ui.startGameHost(ii, ui.shell), null === mi) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return mi
+      if (null !== gt) return gt;
+      if (Nt !== rt || tt.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (gt = Bt.startGameHost(tt, rt.shell), null === gt) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return gt
     }
 
-    function zi() {
-      null !== mi && (null !== Gi ? Gi.endGameHost(mi) : mi.closeGame()), mi = null, Wi = null
+    function ft() {
+      null !== gt && (null !== Yt ? Yt.endGameHost(gt) : gt.closeGame()), gt = null, Nt = null
     }
   },
-  43987: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      f: () => li
+  44054: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      b: () => Nt,
+      c: () => Lt
     });
-    var ei = Ui(171),
-      Ri = Ui(10086);
-    const Wi = new Set(Ri.f),
-      mi = new Map;
+    var kt = Bt(155),
+      St = Bt(10072);
+    const Nt = new Set(St.m),
+      gt = new Map;
 
-    function li(ii, ui) {
-      let Ui = mi.get(ui);
-      void 0 === Ui && (Ui = new Map, mi.set(ui, Ui));
-      let Ri = Ui.get(ii);
-      return void 0 === Ri && (Ri = `${ii}${(0,ei.p)(ui)}`, Ui.set(ii, Ri)), Ri
+    function Lt(tt, rt) {
+      let Bt = gt.get(rt);
+      void 0 === Bt && (Bt = new Map, gt.set(rt, Bt));
+      let St = Bt.get(tt);
+      return void 0 === St && (St = `${tt}${(0,kt.o)(rt)}`, Bt.set(tt, St)), St
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);

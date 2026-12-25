@@ -1,649 +1,649 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  10382: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ki,
-      f: () => ji
+  10386: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => ct,
+      g: () => bt
     });
-    Ui(10390);
-    var ei = Ui(80),
-      Ri = Ui(1470),
-      Wi = Ui(1803),
-      mi = Ui(1590),
-      li = Ui(1320),
-      Gi = Ui.n(li),
-      Ii = Ui(1939),
-      vi = Ui(1845),
-      Si = Ui(1956),
-      Pi = Ui(10397),
-      Di = Ui(10422),
-      Zi = Ui(10480),
-      Xi = Ui(10486),
-      Qi = Ui(1815),
-      zi = Ui(1366);
+    Bt(10388);
+    var kt = Bt(69),
+      St = Bt(1452),
+      Nt = Bt(1781),
+      gt = Bt(1577),
+      Lt = Bt(1313),
+      Yt = Bt.n(Lt),
+      Dt = Bt(1902),
+      dt = Bt(1815),
+      xt = Bt(1912),
+      nt = Bt(10394),
+      Ut = Bt(10418),
+      Mt = Bt(10477),
+      it = Bt(10480),
+      Wt = Bt(1787),
+      ft = Bt(1338);
 
-    function Yi(ii) {
+    function Kt(tt) {
       let {
-        className: ui
-      } = ii;
+        className: rt
+      } = tt;
       const {
-        t: Ui
-      } = (0, Ri.H)();
-      return (0, zi.jsx)(Qi.i, {
+        t: Bt
+      } = (0, St.B)();
+      return (0, ft.jsx)(Wt.h, {
         delayShow: 0,
         tapToggles: !0,
-        tooltipInner: (0, zi.jsx)("div", {
+        tooltipInner: (0, ft.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: Ui("matchHistory:potgMeaning")
+          children: Bt("matchHistory:potgMeaning")
         }),
-        children: (0, zi.jsx)("button", {
+        children: (0, ft.jsx)("button", {
           type: "button",
-          className: Gi()("PotgTerm", ui),
-          "aria-label": Ui("matchHistory:potgMeaning"),
-          children: Ui("matchHistory:potg")
+          className: Yt()("PotgTerm", rt),
+          "aria-label": Bt("matchHistory:potgMeaning"),
+          children: Bt("matchHistory:potg")
         })
       })
     }
-    var di = Ui(10489);
+    var Zt = Bt(10488);
 
-    function si(ii) {
+    function Xt(tt) {
       let {
-        save: ui,
-        game: Ui,
-        className: ei
-      } = ii;
+        save: rt,
+        game: Bt,
+        className: kt
+      } = tt;
       const {
-        t: Wi
-      } = (0, Ri.H)(), {
-        view: mi
-      } = ui;
-      return (0, zi.jsxs)(Ii.f, {
-        className: Gi()("SaveMatchButton", ei, {
-          Saved: mi.saved
+        t: Nt
+      } = (0, St.B)(), {
+        view: gt
+      } = rt;
+      return (0, ft.jsxs)(Dt.j, {
+        className: Yt()("SaveMatchButton", kt, {
+          Saved: gt.saved
         }),
-        disabled: mi.disabled,
-        loading: mi.loading,
-        onClick: ui.save,
+        disabled: gt.disabled,
+        loading: gt.loading,
+        onClick: rt.save,
         analyticsClick: {
           id: "match_history.save",
-          value: Ui
+          value: Bt
         },
-        children: [(0, zi.jsx)(vi.e, {
+        children: [(0, ft.jsx)(dt.b, {
           name: "bookmark"
-        }), " ", Wi(mi.saved ? "matchHistory:saved" : "matchHistory:save")]
+        }), " ", Nt(gt.saved ? "matchHistory:saved" : "matchHistory:save")]
       })
     }
 
-    function Oi(ii) {
+    function Qt(tt) {
       let {
-        source: ui,
-        matchKey: Ui,
-        entry: Wi,
-        now: mi,
-        goTo: li
-      } = ii;
+        source: rt,
+        matchKey: Bt,
+        entry: Nt,
+        now: gt,
+        goTo: Lt
+      } = tt;
       const {
-        t: Gi
-      } = (0, Ri.H)(), [vi, Pi] = (0, ei.useState)({
+        t: Yt
+      } = (0, St.B)(), [dt, nt] = (0, kt.useState)({
         status: "loading"
-      }), [Di, Xi] = (0, ei.useState)(0);
-      return (0, ei.useEffect)((() => {
-        let ii = !1;
-        return Pi({
+      }), [Ut, it] = (0, kt.useState)(0);
+      return (0, kt.useEffect)((() => {
+        let tt = !1;
+        return nt({
           status: "loading"
-        }), ui.getReport(Ui).then((ui => {
-          ii || Pi({
+        }), rt.getReport(Bt).then((rt => {
+          tt || nt({
             status: "loaded",
-            view: ui
+            view: rt
           })
-        }), (ui => {
-          ii || Pi({
-            status: (0, Zi.o)(ui) ? "gone" : "failed"
+        }), (rt => {
+          tt || nt({
+            status: (0, Mt.p)(rt) ? "gone" : "failed"
           })
         })), () => {
-          ii = !0
+          tt = !0
         }
-      }), [ui, Ui, Di]), (0, zi.jsxs)("div", {
+      }), [rt, Bt, Ut]), (0, ft.jsxs)("div", {
         className: "MatchReportScreen",
-        children: ["loading" === vi.status && (0, zi.jsx)("div", {
+        children: ["loading" === dt.status && (0, ft.jsx)("div", {
           className: "MatchReportCentred",
-          children: (0, zi.jsx)(Si.e, {})
-        }), "gone" === vi.status && (0, zi.jsx)("div", {
+          children: (0, ft.jsx)(xt.c, {})
+        }), "gone" === dt.status && (0, ft.jsx)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: Gi("matchHistory:matchGone")
-        }), "failed" === vi.status && (0, zi.jsxs)("div", {
+          children: Yt("matchHistory:matchGone")
+        }), "failed" === dt.status && (0, ft.jsxs)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: [Gi("matchHistory:reportFailed"), (0, zi.jsx)(Ii.f, {
+          children: [Yt("matchHistory:reportFailed"), (0, ft.jsx)(Dt.j, {
             onClick: () => {
-              Xi(Di + 1)
+              it(Ut + 1)
             },
-            children: Gi("matchHistory:tryAgain")
+            children: Yt("matchHistory:tryAgain")
           })]
-        }), "loaded" === vi.status && (0, zi.jsx)(ti, {
-          view: vi.view,
-          entry: Wi,
-          now: mi,
-          goTo: li,
-          saver: ui.saver
+        }), "loaded" === dt.status && (0, ft.jsx)(wt, {
+          view: dt.view,
+          entry: Nt,
+          now: gt,
+          goTo: Lt,
+          saver: rt.saver
         })]
       })
     }
 
-    function ti(ii) {
-      var ui;
+    function wt(tt) {
+      var rt;
       let {
-        view: Ui,
-        entry: Wi,
-        now: mi,
-        goTo: li,
-        saver: Si
-      } = ii;
+        view: Bt,
+        entry: Nt,
+        now: gt,
+        goTo: Lt,
+        saver: xt
+      } = tt;
       const {
-        t: Qi,
-        selectedLanguage: di
-      } = (0, Ri.H)(), si = (0, ei.useMemo)((() => (0, Zi.g)(Ui)), [Ui]), [Oi, ti] = (0, ei.useState)(!1), [qi, gi] = (0, ei.useState)(!1), [ri, ki] = (0, ei.useState)(null), ji = (0, Zi.H)(Ui.key, null !== (ui = null === Wi || void 0 === Wi ? void 0 : Wi.savedKey) && void 0 !== ui ? ui : null, (0, Xi.q)()), ni = (0, Zi.E)(Ui.key, ji), Vi = (0, Zi.k)(Ui.endedAt, null !== ji, mi) || (0, Di.e)(ni), Hi = null !== Si ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", Ei = (0, Zi.v)(Ui.game), fi = [null === Ei ? Ui.game : Qi(Ei), (0, Ri.g)(di.code, "matchHistory:title", Ui.endedAt, {
+        t: Wt,
+        selectedLanguage: Zt
+      } = (0, St.B)(), Xt = (0, kt.useMemo)((() => (0, Mt.g)(Bt)), [Bt]), [Qt, wt] = (0, kt.useState)(!1), [Ot, jt] = (0, kt.useState)(!1), [Pt, ct] = (0, kt.useState)(null), bt = (0, Mt.M)(Bt.key, null !== (rt = null === Nt || void 0 === Nt ? void 0 : Nt.savedKey) && void 0 !== rt ? rt : null, (0, it.l)()), mt = (0, Mt.J)(Bt.key, bt), yt = (0, Mt.o)(Bt.endedAt, null !== bt, gt) || (0, Ut.e)(mt), Ft = null !== xt ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", pt = (0, Mt.w)(Bt.game), st = [null === pt ? Bt.game : Wt(pt), (0, St.e)(Zt.code, "matchHistory:title", Bt.endedAt, {
         dateStyle: "medium",
         timeStyle: "short"
-      }), (0, Zi.b)(Ui.lengthMs)].join(" \xb7 "), Ni = si.advanced.length > 0, yi = (0, Zi.z)(Ui), Ki = (0, Zi.s)(Ui) ? Ii.j : Ii.f, ci = ii => {
-        Vi ? gi(!0) : li((0, Zi.A)(ni, Ui.game, null === ii ? {
+      }), (0, Mt.c)(Bt.lengthMs)].join(" \xb7 "), Ct = Xt.advanced.length > 0, Vt = (0, Mt.C)(Bt), Tt = (0, Mt.t)(Bt) ? Dt.l : Dt.j, ut = tt => {
+        yt ? jt(!0) : Lt((0, Mt.E)(mt, Bt.game, null === tt ? {
           from: "start",
-          followEntityId: (0, Zi.x)(Ui)
+          followEntityId: (0, Mt.z)(Bt)
         } : {
           from: "playOfTheGame",
-          followEntityId: ii
+          followEntityId: tt
         }))
       };
-      return (0, zi.jsxs)(zi.Fragment, {
-        children: [(0, zi.jsxs)("div", {
-          className: Gi()("MatchReportHeader", `Result-${si.result}`),
-          children: [(0, zi.jsxs)("div", {
+      return (0, ft.jsxs)(ft.Fragment, {
+        children: [(0, ft.jsxs)("div", {
+          className: Yt()("MatchReportHeader", `Result-${Xt.result}`),
+          children: [(0, ft.jsxs)("div", {
             className: "MatchReportTitle",
-            children: [(0, zi.jsx)("div", {
+            children: [(0, ft.jsx)("div", {
               className: "MatchReportResult FullyFancyText",
-              children: Qi(Pi.c[si.result])
-            }), (0, zi.jsx)("div", {
+              children: Wt(nt.e[Xt.result])
+            }), (0, ft.jsx)("div", {
               className: "MatchReportInfo SmallTextLight",
-              children: fi
-            }), null !== yi && (0, zi.jsxs)("div", {
+              children: st
+            }), null !== Vt && (0, ft.jsxs)("div", {
               className: "MatchReportPotg SmallTextLight",
-              children: [(0, zi.jsx)(vi.e, {
+              children: [(0, ft.jsx)(dt.b, {
                 name: "trophy",
                 className: "MatchReportPotgIcon"
-              }), (0, zi.jsx)(Yi, {}), (0, zi.jsx)("span", {
+              }), (0, ft.jsx)(Kt, {}), (0, ft.jsx)("span", {
                 className: "MatchReportPotgName",
-                children: yi
+                children: Vt
               })]
             })]
-          }), (0, zi.jsxs)("div", {
+          }), (0, ft.jsxs)("div", {
             className: "MatchReportActions",
-            children: [(0, zi.jsxs)(Ii.f, {
-              className: Gi()("MatchReportAction", {
-                Expired: Vi
+            children: [(0, ft.jsxs)(Dt.j, {
+              className: Yt()("MatchReportAction", {
+                Expired: yt
               }),
               onClick: () => {
-                ci(null)
+                ut(null)
               },
-              title: Vi ? Qi(Hi) : void 0,
+              title: yt ? Wt(Ft) : void 0,
               analyticsClick: {
                 id: "match_history.watch",
-                value: Vi ? "expired" : Ui.game
+                value: yt ? "expired" : Bt.game
               },
-              children: [(0, zi.jsx)(vi.e, {
+              children: [(0, ft.jsx)(dt.b, {
                 name: "play"
-              }), " ", Qi("matchHistory:watch")]
-            }), null !== Ui.potg && (0, zi.jsxs)(Ki, {
-              className: Gi()("MatchReportAction", {
-                Expired: Vi
+              }), " ", Wt("matchHistory:watch")]
+            }), null !== Bt.potg && (0, ft.jsxs)(Tt, {
+              className: Yt()("MatchReportAction", {
+                Expired: yt
               }),
               onClick: () => {
-                ci((0, Zi.y)(Ui))
+                ut((0, Mt.A)(Bt))
               },
-              title: Qi(Vi ? Hi : "matchHistory:viewPotg"),
-              ariaLabel: Qi("matchHistory:viewPotg"),
+              title: Wt(yt ? Ft : "matchHistory:viewPotg"),
+              ariaLabel: Wt("matchHistory:viewPotg"),
               analyticsClick: {
                 id: "match_history.watch_potg",
-                value: Vi ? "expired" : Ui.game
+                value: yt ? "expired" : Bt.game
               },
-              children: [(0, zi.jsx)(vi.e, {
+              children: [(0, ft.jsx)(dt.b, {
                 name: "trophy"
-              }), " ", Qi("matchHistory:potg")]
-            }), null !== Si && (null !== ji || !Vi) && (0, zi.jsx)(Ti, {
-              saver: Si,
-              matchKey: Ui.key,
-              game: Ui.game,
-              saved: null !== ji,
-              onNote: ki
-            }), Ni && (0, zi.jsxs)(Ii.f, {
+              }), " ", Wt("matchHistory:potg")]
+            }), null !== xt && (null !== bt || !yt) && (0, ft.jsx)(ht, {
+              saver: xt,
+              matchKey: Bt.key,
+              game: Bt.game,
+              saved: null !== bt,
+              onNote: ct
+            }), Ct && (0, ft.jsxs)(Dt.j, {
               className: "MatchReportAction",
               onClick: () => {
-                ti(!Oi)
+                wt(!Qt)
               },
               analyticsClick: {
                 id: "match_history.advanced",
-                value: Oi ? "close" : "open"
+                value: Qt ? "close" : "open"
               },
-              children: [(0, zi.jsx)(vi.e, {
-                name: Oi ? "arrow-left" : "list"
-              }), " ", Qi(Oi ? "postMatch:backToResults" : "postMatch:advancedStats")]
+              children: [(0, ft.jsx)(dt.b, {
+                name: Qt ? "arrow-left" : "list"
+              }), " ", Wt(Qt ? "postMatch:backToResults" : "postMatch:advancedStats")]
             })]
-          }), null !== ri && (0, zi.jsx)("div", {
+          }), null !== Pt && (0, ft.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: ri
-          }), Vi && qi && (0, zi.jsx)("div", {
+            children: Pt
+          }), yt && Ot && (0, ft.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: Qi(Hi)
+            children: Wt(Ft)
           })]
-        }), (0, zi.jsx)(Pi.g, {
-          report: Ui.report,
-          view: si,
-          advancedOpen: Oi,
+        }), (0, ft.jsx)(nt.f, {
+          report: Bt.report,
+          view: Xt,
+          advancedOpen: Qt,
           lobbyOutfits: !1
         })]
       })
     }
 
-    function Ti(ii) {
+    function ht(tt) {
       let {
-        saver: ui,
-        matchKey: Ui,
-        game: Wi,
-        saved: mi,
-        onNote: li
-      } = ii;
-      const Gi = function(ii, ui, Ui) {
+        saver: rt,
+        matchKey: Bt,
+        game: Nt,
+        saved: gt,
+        onNote: Lt
+      } = tt;
+      const Yt = function(tt, rt, Bt) {
         const {
-          t: Wi
-        } = (0, Ri.H)(), [mi, li] = (0, ei.useState)(Ui ? "saved" : "idle");
-        (0, ei.useEffect)((() => {
-          li(Ui ? "saved" : "idle")
-        }), [Ui]);
-        const Gi = (0, di.h)(mi);
+          t: Nt
+        } = (0, St.B)(), [gt, Lt] = (0, kt.useState)(Bt ? "saved" : "idle");
+        (0, kt.useEffect)((() => {
+          Lt(Bt ? "saved" : "idle")
+        }), [Bt]);
+        const Yt = (0, Zt.d)(gt);
         return {
-          view: Gi,
-          note: null === Gi.note ? null : Wi(Gi.note.key),
+          view: Yt,
+          note: null === Yt.note ? null : Nt(Yt.note.key),
           save: () => {
-            li("saving"), ii.save(ui).then((ii => {
-              "ok" in ii ? (li("saved"), (0, Xi.e)(ui, ii.clip.key)) : "notPlayed" === ii.error ? li("failed") : li(ii.error)
+            Lt("saving"), tt.save(rt).then((tt => {
+              "ok" in tt ? (Lt("saved"), (0, it.c)(rt, tt.clip.key)) : "notPlayed" === tt.error ? Lt("failed") : Lt(tt.error)
             }))
           }
         }
-      }(ui, Ui, mi);
-      return (0, ei.useEffect)((() => {
-        li(Gi.note)
-      }), [Gi.note, li]), (0, zi.jsx)(si, {
-        save: Gi,
-        game: Wi,
+      }(rt, Bt, gt);
+      return (0, kt.useEffect)((() => {
+        Lt(Yt.note)
+      }), [Yt.note, Lt]), (0, ft.jsx)(Xt, {
+        save: Yt,
+        game: Nt,
         className: "MatchReportAction"
       })
     }
-    var qi = Ui(10492);
-    const gi = "MatchHistoryPopup";
+    var Ot = Bt(10495);
+    const jt = "MatchHistoryPopup";
 
-    function ri(ii) {
+    function Pt(tt) {
       let {
-        name: ui,
-        isOwnProfile: Ui,
-        source: Wi,
-        start: li,
-        goTo: Gi,
-        close: Ii,
-        back: vi
-      } = ii;
+        name: rt,
+        isOwnProfile: Bt,
+        source: Nt,
+        start: Lt,
+        goTo: Yt,
+        close: Dt,
+        back: dt
+      } = tt;
       const {
-        t: Si
-      } = (0, Ri.H)(), [Pi, Di] = (0, ei.useState)("match" === li.kind ? li.entry : null), [Zi] = (0, ei.useState)(Date.now), Xi = "list" === li.kind, Qi = (0, ei.useRef)(null), Yi = (0, ei.useRef)(0);
-      (0, ei.useLayoutEffect)((() => {
-        null !== Qi.current && (Qi.current.scrollTop = null === Pi ? Yi.current : 0)
-      }), [Pi]), vi.current = () => !(!Xi || null === Pi) && (Di(null), !0);
-      return (0, zi.jsxs)("div", {
-        ref: Qi,
+        t: xt
+      } = (0, St.B)(), [nt, Ut] = (0, kt.useState)("match" === Lt.kind ? Lt.entry : null), [Mt] = (0, kt.useState)(Date.now), it = "list" === Lt.kind, Wt = (0, kt.useRef)(null), Kt = (0, kt.useRef)(0);
+      (0, kt.useLayoutEffect)((() => {
+        null !== Wt.current && (Wt.current.scrollTop = null === nt ? Kt.current : 0)
+      }), [nt]), dt.current = () => !(!it || null === nt) && (Ut(null), !0);
+      return (0, ft.jsxs)("div", {
+        ref: Wt,
         className: "MatchHistoryOverlay",
-        children: [Xi && (0, zi.jsxs)("div", {
+        children: [it && (0, ft.jsxs)("div", {
           className: "MatchHistoryOverlayList",
-          hidden: null !== Pi,
-          children: [(0, zi.jsx)(mi.c, {
-            children: Si("matchHistory:title")
-          }), (0, zi.jsx)(qi.c, {
-            texts: ki(Si, ui, Ui),
-            source: Wi,
-            now: Zi,
-            onOpen: ii => {
-              var ui, Ui;
-              Yi.current = null !== (ui = null === (Ui = Qi.current) || void 0 === Ui ? void 0 : Ui.scrollTop) && void 0 !== ui ? ui : 0, Di(ii)
+          hidden: null !== nt,
+          children: [(0, ft.jsx)(gt.e, {
+            children: xt("matchHistory:title")
+          }), (0, ft.jsx)(Ot.d, {
+            texts: ct(xt, rt, Bt),
+            source: Nt,
+            now: Mt,
+            onOpen: tt => {
+              var rt, Bt;
+              Kt.current = null !== (rt = null === (Bt = Wt.current) || void 0 === Bt ? void 0 : Bt.scrollTop) && void 0 !== rt ? rt : 0, Ut(tt)
             }
           })]
-        }), null !== Pi && (0, zi.jsx)(Oi, {
-          source: Wi,
-          matchKey: Pi.key,
-          entry: Pi,
-          now: Zi,
-          goTo: ii => {
-            Ii(), Gi(ii)
+        }), null !== nt && (0, ft.jsx)(Qt, {
+          source: Nt,
+          matchKey: nt.key,
+          entry: nt,
+          now: Mt,
+          goTo: tt => {
+            Dt(), Yt(tt)
           }
-        }, Pi.key)]
+        }, nt.key)]
       })
     }
 
-    function ki(ii, ui, Ui) {
+    function ct(tt, rt, Bt) {
       return {
-        hidden: ii("matchHistory:hidden", {
-          name: ui
+        hidden: tt("matchHistory:hidden", {
+          name: rt
         }),
-        empty: ii(Ui ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
+        empty: tt(Bt ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
       }
     }
 
-    function ji(ii) {
-      const ui = {
+    function bt(tt) {
+      const rt = {
         current: () => !1
       };
-      let Ui = () => {};
-      const ei = () => {
-        ui.current() || Ui()
+      let Bt = () => {};
+      const kt = () => {
+        rt.current() || Bt()
       };
-      Wi.NotificationProvider.showCustomPopup({
-        body: ei => (Ui = ei, (0, zi.jsx)(ri, {
-          ...ii,
-          close: ei,
-          back: ui
+      Nt.NotificationProvider.showCustomPopup({
+        body: kt => (Bt = kt, (0, ft.jsx)(Pt, {
+          ...tt,
+          close: kt,
+          back: rt
         })),
-        middleScreenPopupClassName: gi,
-        onExitButton: ei,
-        dismiss: ei
+        middleScreenPopupClassName: jt,
+        onExitButton: kt,
+        dismiss: kt
       })
     }
   },
-  10492: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi,
-      d: () => Xi
+  10495: (tt, rt, Bt) => {
+    Bt.d(rt, {
+      d: () => Wt,
+      e: () => it
     });
-    Ui(10390);
-    var ei = Ui(80),
-      Ri = Ui(10495),
-      Wi = Ui(1470),
-      mi = Ui(1970),
-      li = Ui(1939),
-      Gi = Ui(1320),
-      Ii = Ui.n(Gi),
-      vi = Ui(1845),
-      Si = Ui(10480),
-      Pi = Ui(10486),
-      Di = Ui(1366);
+    Bt(10388);
+    var kt = Bt(69),
+      St = Bt(10501),
+      Nt = Bt(1452),
+      gt = Bt(1938),
+      Lt = Bt(1902),
+      Yt = Bt(1313),
+      Dt = Bt.n(Yt),
+      dt = Bt(1815),
+      xt = Bt(10477),
+      nt = Bt(10480),
+      Ut = Bt(1338);
 
-    function Zi(ii) {
-      var ui, Ui, ei;
+    function Mt(tt) {
+      var rt, Bt, kt;
       let {
-        entry: Ri,
-        now: li,
-        onOpen: Gi
-      } = ii;
+        entry: St,
+        now: Lt,
+        onOpen: Yt
+      } = tt;
       const {
-        t: Zi,
-        selectedLanguage: Xi
-      } = (0, Wi.H)(), Qi = (0, Si.J)(Ri, (0, Pi.q)()), zi = (0, Si.e)(Qi), Yi = (0, Wi.s)(Xi.code, "homePage:profileTimeAgo"), di = (0, Si.v)(Qi.game), si = [null === di ? Qi.game : Zi(di), Zi("homePage:profileTimeAgo", {
-        time: (0, Si.C)(Yi, Qi.endedAt, li)
-      }), (0, Si.b)(Qi.lengthMs)].join(" \xb7 ");
-      return (0, Di.jsxs)("button", {
+        t: Mt,
+        selectedLanguage: it
+      } = (0, Nt.B)(), Wt = (0, xt.R)(St, (0, nt.l)()), ft = (0, xt.d)(Wt), Kt = (0, Nt.m)(it.code, "homePage:profileTimeAgo"), Zt = (0, xt.w)(Wt.game), Xt = [null === Zt ? Wt.game : Mt(Zt), Mt("homePage:profileTimeAgo", {
+        time: (0, xt.H)(Kt, Wt.endedAt, Lt)
+      }), (0, xt.c)(Wt.lengthMs)].join(" \xb7 ");
+      return (0, Ut.jsxs)("button", {
         type: "button",
-        className: Ii()("MatchHistoryRow", `Result-${null!==(ui=zi.result)&&void 0!==ui?ui:"none"}`),
+        className: Dt()("MatchHistoryRow", `Result-${null!==(rt=ft.result)&&void 0!==rt?rt:"none"}`),
         onClick: () => {
-          Gi(Qi)
+          Yt(Wt)
         },
-        ...(0, mi.getAnalyticsClickAttributes)({
+        ...(0, gt.getAnalyticsClickAttributes)({
           id: "profile.match_history_open",
-          value: Qi.game
+          value: Wt.game
         }),
-        children: [(0, Di.jsxs)("span", {
+        children: [(0, Ut.jsxs)("span", {
           className: "MatchHistoryRowMain",
-          children: [(0, Di.jsxs)("span", {
+          children: [(0, Ut.jsxs)("span", {
             className: "MatchHistoryRowTop",
-            children: [null !== zi.resultKey && (0, Di.jsx)("span", {
+            children: [null !== ft.resultKey && (0, Ut.jsx)("span", {
               className: "MatchHistoryRowResult",
-              children: Zi(zi.resultKey)
-            }), null !== zi.place && (0, Di.jsx)("span", {
+              children: Mt(ft.resultKey)
+            }), null !== ft.place && (0, Ut.jsx)("span", {
               className: "MatchHistoryRowPlace",
-              children: Zi("matchHistory:place", {
-                place: zi.place
+              children: Mt("matchHistory:place", {
+                place: ft.place
               })
-            }), null !== zi.teamColour && (0, Di.jsx)("span", {
+            }), null !== ft.teamColour && (0, Ut.jsx)("span", {
               className: "MatchHistoryRowTeam",
               style: {
-                "--teamColour": zi.teamColour
+                "--teamColour": ft.teamColour
               },
-              title: null !== (Ui = zi.teamName) && void 0 !== Ui ? Ui : void 0,
-              children: (0, Di.jsx)("span", {
+              title: null !== (Bt = ft.teamName) && void 0 !== Bt ? Bt : void 0,
+              children: (0, Ut.jsx)("span", {
                 className: "VisuallyHidden",
-                children: Zi("matchHistory:teamName", {
-                  team: zi.teamName
+                children: Mt("matchHistory:teamName", {
+                  team: ft.teamName
                 })
               })
-            }), null !== zi.award && (0, Di.jsx)("span", {
-              className: Ii()("PostMatchTag", `Tag-${zi.award}`),
-              children: Zi("mvp" === zi.award ? "postMatch:mvp" : "postMatch:svp")
-            }), zi.potg && (0, Di.jsxs)("span", {
+            }), null !== ft.award && (0, Ut.jsx)("span", {
+              className: Dt()("PostMatchTag", `Tag-${ft.award}`),
+              children: Mt("mvp" === ft.award ? "postMatch:mvp" : "postMatch:svp")
+            }), ft.potg && (0, Ut.jsxs)("span", {
               className: "MatchHistoryRowPotg",
-              title: Zi("matchHistory:potgMeaning"),
-              children: [(0, Di.jsx)(vi.e, {
+              title: Mt("matchHistory:potgMeaning"),
+              children: [(0, Ut.jsx)(dt.b, {
                 name: "trophy"
-              }), " ", Zi("matchHistory:potg")]
-            }), zi.left && (0, Di.jsx)("span", {
+              }), " ", Mt("matchHistory:potg")]
+            }), ft.left && (0, Ut.jsx)("span", {
               className: "PostMatchTag Tag-left",
-              children: Zi("postMatch:left")
-            }), zi.saved && (0, Di.jsxs)("span", {
+              children: Mt("postMatch:left")
+            }), ft.saved && (0, Ut.jsxs)("span", {
               className: "MatchHistoryRowSaved",
-              title: Zi("matchHistory:saved"),
-              children: [(0, Di.jsx)(vi.e, {
+              title: Mt("matchHistory:saved"),
+              children: [(0, Ut.jsx)(dt.b, {
                 name: "bookmark"
-              }), (0, Di.jsx)("span", {
+              }), (0, Ut.jsx)("span", {
                 className: "VisuallyHidden",
-                children: Zi("matchHistory:saved")
+                children: Mt("matchHistory:saved")
               })]
             })]
-          }), (0, Di.jsx)("span", {
+          }), (0, Ut.jsx)("span", {
             className: "MatchHistoryRowInfo SmallTextLight",
-            children: si
+            children: Xt
           })]
-        }), null !== zi.kd && (0, Di.jsxs)("span", {
+        }), null !== ft.kd && (0, Ut.jsxs)("span", {
           className: "MatchHistoryRowKd",
-          children: [(0, Di.jsxs)("span", {
+          children: [(0, Ut.jsxs)("span", {
             className: "MatchHistoryRowKdValue",
-            children: [zi.kd.kills, " / ", zi.kd.deaths]
-          }), (0, Di.jsxs)("span", {
+            children: [ft.kd.kills, " / ", ft.kd.deaths]
+          }), (0, Ut.jsxs)("span", {
             className: "MatchHistoryRowKdRatio SmallTextLight",
-            children: [null !== (ei = zi.kd.ratio) && void 0 !== ei ? ei : Zi("matchHistory:perfectKd"), " ", Zi("matchHistory:kd")]
+            children: [null !== (kt = ft.kd.ratio) && void 0 !== kt ? kt : Mt("matchHistory:perfectKd"), " ", Mt("matchHistory:kd")]
           })]
-        }), zi.stats.length > 0 && (0, Di.jsx)("span", {
+        }), ft.stats.length > 0 && (0, Ut.jsx)("span", {
           className: "MatchHistoryRowStats",
-          children: zi.stats.map((ii => (0, Di.jsxs)("span", {
+          children: ft.stats.map((tt => (0, Ut.jsxs)("span", {
             className: "MatchHistoryRowStat",
-            title: Zi(ii.labelKey),
-            children: [(0, Di.jsx)(vi.e, {
-              name: ii.icon,
+            title: Mt(tt.labelKey),
+            children: [(0, Ut.jsx)(dt.b, {
+              name: tt.icon,
               className: "MatchHistoryRowStatIcon"
-            }), (0, Di.jsx)("span", {
+            }), (0, Ut.jsx)("span", {
               className: "MatchHistoryRowStatValue",
-              children: ii.value
-            }), (0, Di.jsx)("span", {
+              children: tt.value
+            }), (0, Ut.jsx)("span", {
               className: "MatchHistoryRowStatName SmallTextLight",
-              children: Zi(ii.labelKey)
-            }), (0, Di.jsx)("span", {
+              children: Mt(tt.labelKey)
+            }), (0, Ut.jsx)("span", {
               className: "MatchHistoryRowStatShortName SmallTextLight",
               "aria-hidden": !0,
-              children: Zi(ii.shortLabelKey)
+              children: Mt(tt.shortLabelKey)
             })]
-          }, ii.key)))
+          }, tt.key)))
         })]
       })
     }
 
-    function Xi(ii) {
+    function it(tt) {
       let {
-        className: ui,
-        title: Ui,
-        texts: Gi,
-        source: Ii,
-        onOpen: vi,
-        onSeeMore: Si,
-        seeMoreAnalytics: Pi
-      } = ii;
+        className: rt,
+        title: Bt,
+        texts: Yt,
+        source: Dt,
+        onOpen: dt,
+        onSeeMore: xt,
+        seeMoreAnalytics: nt
+      } = tt;
       const {
-        t: Xi
-      } = (0, Wi.H)(), [Qi, Yi] = (0, ei.useState)({
+        t: it
+      } = (0, Nt.B)(), [Wt, Kt] = (0, kt.useState)({
         status: "loading"
-      }), [di, si] = (0, ei.useState)(0), [Oi, ti] = (0, ei.useState)(Date.now);
-      (0, ei.useEffect)((() => {
-        let ii = !1;
-        return Yi({
+      }), [Zt, Xt] = (0, kt.useState)(0), [Qt, wt] = (0, kt.useState)(Date.now);
+      (0, kt.useEffect)((() => {
+        let tt = !1;
+        return Kt({
           status: "loading"
-        }), Ii.getPage(null, Ri.g).then((ui => {
-          ii || (ti(Date.now()), Yi({
+        }), Dt.getPage(null, St.f).then((rt => {
+          tt || (wt(Date.now()), Kt({
             status: "loaded",
-            page: ui
+            page: rt
           }))
-        }), (ui => {
-          console.warn(`Failed to load ${Ui}`, ui), ii || Yi({
+        }), (rt => {
+          console.warn(`Failed to load ${Bt}`, rt), tt || Kt({
             status: "failed"
           })
         })), () => {
-          ii = !0
+          tt = !0
         }
-      }), [Ii, di, Ui]);
-      const Ti = "loaded" === Qi.status ? Qi.page : null;
-      return (0, Di.jsxs)("div", {
-        className: `ProfileMatchList ${ui}`,
-        children: [(0, Di.jsx)("div", {
+      }), [Dt, Zt, Bt]);
+      const ht = "loaded" === Wt.status ? Wt.page : null;
+      return (0, Ut.jsxs)("div", {
+        className: `ProfileMatchList ${rt}`,
+        children: [(0, Ut.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: Ui
-        }), !0 === (null === Ti || void 0 === Ti ? void 0 : Ti.hidden) && (0, Di.jsx)("div", {
+          children: Bt
+        }), !0 === (null === ht || void 0 === ht ? void 0 : ht.hidden) && (0, Ut.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: Gi.hidden
-        }), null !== Ti && !Ti.hidden && 0 === Ti.entries.length && (0, Di.jsx)("div", {
+          children: Yt.hidden
+        }), null !== ht && !ht.hidden && 0 === ht.entries.length && (0, Ut.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: Gi.empty
-        }), "failed" === Qi.status && (0, Di.jsxs)("div", {
+          children: Yt.empty
+        }), "failed" === Wt.status && (0, Ut.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [Xi("matchHistory:loadFailed"), (0, Di.jsx)(li.f, {
+          children: [it("matchHistory:loadFailed"), (0, Ut.jsx)(Lt.j, {
             onClick: () => {
-              si(di + 1)
+              Xt(Zt + 1)
             },
-            children: Xi("matchHistory:tryAgain")
+            children: it("matchHistory:tryAgain")
           })]
-        }), ("loading" === Qi.status || null !== Ti && Ti.entries.length > 0) && (0, Di.jsxs)("div", {
+        }), ("loading" === Wt.status || null !== ht && ht.entries.length > 0) && (0, Ut.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: ["loading" === Qi.status && (0, Di.jsx)(zi, {
-            count: Ri.g
-          }), null === Ti || void 0 === Ti ? void 0 : Ti.entries.slice(0, Ri.g).map((ii => (0, Di.jsx)(Zi, {
-            entry: ii,
-            now: Oi,
-            onOpen: vi
-          }, ii.key)))]
-        }), null !== Ti && null !== Ti.cursor && Ti.entries.length > 0 && (0, Di.jsx)("button", {
+          children: ["loading" === Wt.status && (0, Ut.jsx)(ft, {
+            count: St.f
+          }), null === ht || void 0 === ht ? void 0 : ht.entries.slice(0, St.f).map((tt => (0, Ut.jsx)(Mt, {
+            entry: tt,
+            now: Qt,
+            onOpen: dt
+          }, tt.key)))]
+        }), null !== ht && null !== ht.cursor && ht.entries.length > 0 && (0, Ut.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: Si,
-          ...(0, mi.getAnalyticsClickAttributes)(Pi),
-          children: Xi("matchHistory:seeMore")
+          onClick: xt,
+          ...(0, gt.getAnalyticsClickAttributes)(nt),
+          children: it("matchHistory:seeMore")
         })]
       })
     }
 
-    function Qi(ii) {
+    function Wt(tt) {
       let {
-        texts: ui,
-        source: Ui,
-        now: mi,
-        onOpen: Gi
-      } = ii;
+        texts: rt,
+        source: Bt,
+        now: gt,
+        onOpen: Yt
+      } = tt;
       const {
-        t: Ii
-      } = (0, Wi.H)(), [vi, Si] = (0, ei.useState)({
+        t: Dt
+      } = (0, Nt.B)(), [dt, xt] = (0, kt.useState)({
         entries: [],
         cursor: null,
         status: "loading",
         hidden: !1
-      }), [Pi, Xi] = (0, ei.useState)({
+      }), [nt, it] = (0, kt.useState)({
         cursor: null,
         n: 0
       });
-      return (0, ei.useEffect)((() => {
-        let ii = !1;
-        return Si((ii => ({
-          ...ii,
+      return (0, kt.useEffect)((() => {
+        let tt = !1;
+        return xt((tt => ({
+          ...tt,
           status: "loading"
-        }))), Ui.getPage(Pi.cursor, Ri.e).then((ui => {
-          ii || Si((ii => ({
-            entries: null === Pi.cursor ? ui.entries : [...ii.entries, ...ui.entries],
-            cursor: ui.cursor,
+        }))), Bt.getPage(nt.cursor, St.d).then((rt => {
+          tt || xt((tt => ({
+            entries: null === nt.cursor ? rt.entries : [...tt.entries, ...rt.entries],
+            cursor: rt.cursor,
             status: "loaded",
-            hidden: ui.hidden
+            hidden: rt.hidden
           })))
         }), (() => {
-          ii || Si((ii => ({
-            ...ii,
+          tt || xt((tt => ({
+            ...tt,
             status: "failed"
           })))
         })), () => {
-          ii = !0
+          tt = !0
         }
-      }), [Ui, Pi]), (0, Di.jsxs)("div", {
+      }), [Bt, nt]), (0, Ut.jsxs)("div", {
         className: "MatchListPaged",
-        children: [vi.hidden && (0, Di.jsx)("div", {
+        children: [dt.hidden && (0, Ut.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: ui.hidden
-        }), !vi.hidden && "loaded" === vi.status && 0 === vi.entries.length && (0, Di.jsx)("div", {
+          children: rt.hidden
+        }), !dt.hidden && "loaded" === dt.status && 0 === dt.entries.length && (0, Ut.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: ui.empty
-        }), (0, Di.jsxs)("div", {
+          children: rt.empty
+        }), (0, Ut.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: [vi.entries.map((ii => (0, Di.jsx)(Zi, {
-            entry: ii,
-            now: mi,
-            onOpen: Gi
-          }, ii.key))), "loading" === vi.status && (0, Di.jsx)(zi, {
-            count: 0 === vi.entries.length ? 5 : 2
+          children: [dt.entries.map((tt => (0, Ut.jsx)(Mt, {
+            entry: tt,
+            now: gt,
+            onOpen: Yt
+          }, tt.key))), "loading" === dt.status && (0, Ut.jsx)(ft, {
+            count: 0 === dt.entries.length ? 5 : 2
           })]
-        }), "failed" === vi.status && (0, Di.jsxs)("div", {
+        }), "failed" === dt.status && (0, Ut.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [Ii("matchHistory:loadFailed"), (0, Di.jsx)(li.f, {
+          children: [Dt("matchHistory:loadFailed"), (0, Ut.jsx)(Lt.j, {
             onClick: () => {
-              Xi({
-                cursor: Pi.cursor,
-                n: Pi.n + 1
+              it({
+                cursor: nt.cursor,
+                n: nt.n + 1
               })
             },
-            children: Ii("matchHistory:tryAgain")
+            children: Dt("matchHistory:tryAgain")
           })]
-        }), "loaded" === vi.status && null !== vi.cursor && (0, Di.jsx)(li.f, {
+        }), "loaded" === dt.status && null !== dt.cursor && (0, Ut.jsx)(Lt.j, {
           className: "MatchHistoryShowMore",
           onClick: () => {
-            Xi({
-              cursor: vi.cursor,
-              n: Pi.n + 1
+            it({
+              cursor: dt.cursor,
+              n: nt.n + 1
             })
           },
-          children: Ii("matchHistory:loadMore")
+          children: Dt("matchHistory:loadMore")
         })]
       })
     }
 
-    function zi(ii) {
+    function ft(tt) {
       let {
-        count: ui
-      } = ii;
-      return (0, Di.jsx)(Di.Fragment, {
+        count: rt
+      } = tt;
+      return (0, Ut.jsx)(Ut.Fragment, {
         children: Array.from({
-          length: ui
-        }, ((ii, ui) => (0, Di.jsx)("div", {
+          length: rt
+        }, ((tt, rt) => (0, Ut.jsx)("div", {
           className: "MatchHistoryRow Placeholder",
           "aria-hidden": !0
-        }, ui)))
+        }, rt)))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const tt in modules) Object.freeze(modules[tt]);
